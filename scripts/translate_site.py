@@ -128,6 +128,8 @@ def collect(dist: Path) -> dict[str, set[str]]:
 
 SCRIPT_STRINGS = {
     # stayodds-hotel-tabs.js (tab cards)
+    "Share", "Copy link", "Making image…", "Link copied", "Image saved", "Couldn't make the image, so the link was copied instead",
+    "Share this insight as an image", "Copy a link to this insight", "GUEST INSIGHTS", "Guest scores from 20+ reviews",
     "Our stay, guests and critics", "guest reviews: what they love and warn about", "What guests love and warn about",
     "Best months, room tips and good to know", "a night, from. Pick dates for live prices", "Pick dates for live prices", "Open →",
     # stayodds-hotel-acc.js
