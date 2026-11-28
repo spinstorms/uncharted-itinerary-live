@@ -396,7 +396,7 @@ def write_insights(dist: Path, hotels: list[dict[str, Any]], template: str, comp
     # brand and group tabs: a small index plus one file per tab, loaded only when its tab is opened
     bi = brand_insights(hotels, compute)
     (out / "brands").mkdir(parents=True, exist_ok=True)
-    index = {"order": bi["order"], "groups": bi["groups"], "all": bi["all"],
+    index = {"order": bi["order"], "groups": bi["groups"], "all": bi["all"], "value": bi["value"], "bandMedians": bi["bandMedians"],
              "tabs": {k: {"name": v["name"], "kind": v["kind"], "n": v["n"], "median": v["median"]} for k, v in bi["tabs"].items()}}
     (out / "brands" / "index.json").write_text(json.dumps(index, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     for k, v in bi["tabs"].items():
@@ -500,6 +500,27 @@ def brand_insights(hotels: list[dict[str, Any]], compute, min_hotels: int = 5) -
                     "beaten": ({"id": alts[h["id"]][0]["id"], "name": alts[h["id"]][0]["name"], "g": alts[h["id"]][0]["g"]}
                                if alts.get(h["id"]) else None)}})
 
+    # value for money: each hotel against the typical guest score of all StayOdds hotels at the same price level
+    band_g: dict[str, list] = defaultdict(list)
+    for r in rows:
+        if r["out"]["band"]:
+            band_g[r["out"]["band"]].append(r["out"]["g"])
+    band_med = {b: st.median(v) for b, v in band_g.items() if len(v) >= 8}
+    for r in rows:
+        o_ = r["out"]
+        o_["vs"] = round(o_["g"] - band_med[o_["band"]], 1) if o_["band"] in band_med and o_["gbp"] else None
+
+    def value_of(hs: list[dict[str, Any]]) -> dict[str, Any] | None:
+        priced = [x for x in hs if x["vs"] is not None]
+        if len(priced) < 3:
+            return None
+        best = max(priced, key=lambda x: (x["vs"], x["g"]))
+        worst = min(priced, key=lambda x: (x["vs"], x["g"]))
+        return {"n": len(priced), "price": round(st.median(x["gbp"] for x in priced)), "vs": round(st.mean(x["vs"] for x in priced), 1),
+                "beats": sum(1 for x in priced if x["vs"] > 0),
+                "best": {k: best[k] for k in ("id", "name", "g", "gbp", "vs", "where")},
+                "worst": {k: worst[k] for k in ("id", "name", "g", "gbp", "vs", "where")}}
+
     def stats(vals):
         vals = sorted(vals)
         q = st.quantiles(vals, n=4) if len(vals) > 1 else [vals[0]] * 3
@@ -527,12 +548,13 @@ def brand_insights(hotels: list[dict[str, Any]], compute, min_hotels: int = 5) -
                "water": {"n": len(wat), "free": sum(1 for w in wat if w == "Free bottled water")} if wat else None,
                "local": {"n": len(local), "topQuarter": top_q}, "bands": bands,
                "ours": [x for x in hs if x["ours"] is not None], "tel": [x for x in hs if x["tel"] is not None],
-               "beaten": [x for x in hs if x["beaten"]]}
+               "beaten": [x for x in hs if x["beaten"]], "value": value_of(hs)}
         if kind == "group":
             mb: dict[str, list] = defaultdict(list)
             for x in hs:
-                mb[x["brand"]].append(x["g"])
-            out["members"] = sorted(({"brand": b, **stats(v)} for b, v in mb.items()), key=lambda x: (-x["median"], -x["n"]))
+                mb[x["brand"]].append(x)
+            out["members"] = sorted(({"brand": b, **stats([x["g"] for x in v]), "value": value_of(v)} for b, v in mb.items()),
+                                    key=lambda x: (-x["median"], -x["n"]))
         return out
 
     tabs = {}
@@ -557,4 +579,9 @@ def brand_insights(hotels: list[dict[str, Any]], compute, min_hotels: int = 5) -
         tabs[k]["place"] = {"rank": i, "of": len(brand_keys)}
     order = brand_keys and sorted(brand_keys, key=lambda k: (-tabs[k]["n"], tabs[k]["name"]))
     groups = sorted((k for k, v in tabs.items() if v["kind"] == "group"), key=lambda k: tabs[k]["name"])
-    return {"tabs": tabs, "order": order or [], "groups": groups, "all": stats([r["out"]["g"] for r in rows])}
+    # price against quality, brand by brand (brands with 3+ priced hotels): the typical price, and how far its
+    # hotels score above or below other hotels at the same price level
+    value = sorted(({"key": k, "brand": tabs[k]["name"], "group": BRAND_GROUP.get(tabs[k]["name"], ""), **tabs[k]["value"]}
+                    for k in brand_keys if tabs[k].get("value")), key=lambda x: (-x["vs"], x["price"]))
+    return {"tabs": tabs, "order": order or [], "groups": groups, "all": stats([r["out"]["g"] for r in rows]),
+            "value": value, "bandMedians": band_med}
