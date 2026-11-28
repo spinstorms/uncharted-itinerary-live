@@ -11,6 +11,10 @@
   css.textContent =
     ".so-btabs{display:flex;flex-direction:column;gap:8px;margin:2px 0 0;min-width:0;max-width:100%}" +
     ".so-btabs-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;min-width:0;max-width:100%;padding:2px 2px 4px}" +
+    ".so-btab{flex:none;display:inline-flex;align-items:center;gap:6px;border:1.5px solid var(--line);background:#fff;color:var(--ink);border-radius:999px;padding:8px 13px;font:600 13.5px/1 inherit;cursor:pointer;white-space:nowrap}" +
+    ".so-btab small{font-weight:700;color:var(--muted);font-size:11.5px}" +
+    ".so-btab:hover{border-color:#E8501A}" +
+    ".so-btab[aria-selected=true]{background:#E8501A;border-color:#E8501A;color:#fff}.so-btab[aria-selected=true] small{color:#fff}" +
     ".so-bsep{width:1px;height:28px;background:var(--line);margin:0 4px}.so-bpicked:empty{display:none}" +
     ".so-ball{display:inline-flex;align-items:center;gap:6px;border:2px solid #E8501A;background:#fff;color:#C2410C;border-radius:999px;padding:7px 14px;font:700 13.5px/1 inherit;cursor:pointer;white-space:nowrap}" +
     ".so-ball[aria-expanded=true]{background:#FFF1E8}" +
