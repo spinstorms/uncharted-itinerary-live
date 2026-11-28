@@ -85,7 +85,7 @@ def rewrite_html_for_stayodds(html: str, page_kind: str) -> str:
 
     # languages: one small script + per-language JSON, no per-language page copies
     if "so2-details-jump" in html and "stayodds-hotel-tabs.js" not in html and "</body>" in html:
-        html = html.replace("</body>", '  <script src="/assets/stayodds-hotel-tabs.js?v=1" defer></script>\n</body>', 1)
+        html = html.replace("</body>", '  <script src="/assets/stayodds-hotel-tabs.js?v=2" defer></script>\n</body>', 1)
     if "stayodds-bands.js" not in html and "</body>" in html:
         html = html.replace("</body>", '  <script src="/assets/stayodds-bands.js?v=1" defer></script>\n</body>', 1)
     if "stayodds-light.css" not in html and "</head>" in html:
