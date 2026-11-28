@@ -25,7 +25,34 @@ BRAND_NORMALISE = {
     "IHG / Six Senses": "Six Senses", "Accor / Raffles": "Raffles", "The Ritz-Carlton": "Ritz-Carlton",
     "Ritz-Carlton Reserve": "Ritz-Carlton",
 }
-NOT_A_BRAND = {"Independent", "Boutique", "Leading Hotels of the World", "Small Luxury Hotels", "Relais & Châteaux", ""}
+NOT_A_BRAND = {"Independent", "Boutique", "Leading Hotels of the World", "Small Luxury Hotels", "Relais & Châteaux", "",
+               "Boutique Ultra-Luxury", "SLH", "Marriott Bonvoy", "Marriott", "IHG", "Hyatt", "Design Hotels"}
+# the same brand written different ways in the data ("Marriott / St. Regis", "Bulgari Hotels" ...)
+BRAND_ALIAS = {
+    "Ritz-Carlton Reserve": "Ritz-Carlton", "The Ritz-Carlton": "Ritz-Carlton", "Rosewood Hotels & Resorts": "Rosewood",
+    "Bulgari Hotels": "Bulgari", "COMO Hotels": "COMO", "Oberoi": "The Oberoi", "Capella Hotels": "Capella",
+    "Conrad Hotels": "Conrad", "EDITION Hotels": "EDITION", "Luxury Collection": "The Luxury Collection",
+    "Marriott Luxury Collection": "The Luxury Collection", "JW": "JW Marriott", "Sofitel Legend": "Sofitel",
+    "Auberge Resorts": "Auberge Resorts Collection", "Leading Hotels": "Leading Hotels of the World", "SLH": "Small Luxury Hotels",
+}
+# hotel groups: brand -> parent company, for the group tabs on /insights/
+BRAND_GROUP = {
+    "Ritz-Carlton": "Marriott", "St. Regis": "Marriott", "W Hotels": "Marriott", "The Luxury Collection": "Marriott",
+    "Bulgari": "Marriott", "EDITION": "Marriott", "JW Marriott": "Marriott", "Courtyard by Marriott": "Marriott",
+    "Waldorf Astoria": "Hilton", "Conrad": "Hilton", "LXR": "Hilton", "Canopy by Hilton": "Hilton", "Tapestry Collection by Hilton": "Hilton",
+    "Park Hyatt": "Hyatt", "Andaz": "Hyatt", "Alila": "Hyatt", "Grand Hyatt": "Hyatt", "Hyatt Regency": "Hyatt",
+    "Hyatt Centric": "Hyatt", "Hyatt Zilara": "Hyatt", "Thompson Hotels": "Hyatt",
+    "Six Senses": "IHG", "Regent": "IHG", "InterContinental": "IHG", "Kimpton": "IHG", "Vignette Collection (IHG)": "IHG",
+    "Raffles": "Accor", "Fairmont": "Accor", "Sofitel": "Accor", "Orient Express": "Accor",
+}
+
+
+def canonical_brand(raw: str | None) -> str:
+    b = str(raw or "").strip()
+    if " / " in b:  # "Marriott / St. Regis" -> "St. Regis", "IHG / Six Senses" -> "Six Senses"
+        b = b.split(" / ", 1)[1].strip()
+    b = BRAND_NORMALISE.get(b, b)
+    return BRAND_ALIAS.get(b, b)
 
 
 def _guest(h: dict[str, Any]) -> tuple[int | None, int | None]:
@@ -123,7 +150,7 @@ def _data(hotels: list[dict[str, Any]], compute) -> dict[str, Any]:
         g, rc = _guest(h)
         o = compute(h)
         rows.append({"h": h, "g": g, "rc": rc, "c": o.get("critic100"), "awards": _awards(h),
-                     "brand": BRAND_NORMALISE.get(h.get("brand") or "", h.get("brand") or "")})
+                     "brand": canonical_brand(h.get("brand"))})
     guests = [r for r in rows if r["g"] is not None]
 
     # award winners guests rank lowest in their country (10+ hotels)
@@ -366,6 +393,14 @@ def write_insights(dist: Path, hotels: list[dict[str, Any]], template: str, comp
                 lambda m: m.group(1) + "How guests rate luxury hotels: rankings by destination, brand and price, critics versus guests, and guests' favourites." + m.group(2), h2)
     out = dist / "insights"
     out.mkdir(parents=True, exist_ok=True)
+    # brand and group tabs: a small index plus one file per tab, loaded only when its tab is opened
+    bi = brand_insights(hotels, compute)
+    (out / "brands").mkdir(parents=True, exist_ok=True)
+    index = {"order": bi["order"], "groups": bi["groups"], "all": bi["all"],
+             "tabs": {k: {"name": v["name"], "kind": v["kind"], "n": v["n"], "median": v["median"]} for k, v in bi["tabs"].items()}}
+    (out / "brands" / "index.json").write_text(json.dumps(index, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    for k, v in bi["tabs"].items():
+        (out / "brands" / f"{k}.json").write_text(json.dumps(v, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     (out / "index.html").write_text(
         h2 + '<main><div style="max-width:960px;margin:0 auto;padding:28px 16px 56px">' + page + "</div></main>" + foot + "</body>\n</html>\n",
         encoding="utf-8",
@@ -435,3 +470,91 @@ def nearby_compare(hotels: list[dict[str, Any]], limit: int = 5, max_km: float =
         if near:
             out[h["id"]] = near[:limit]
     return out
+
+
+def brand_insights(hotels: list[dict[str, Any]], compute, min_hotels: int = 5) -> dict[str, Any]:
+    """Per brand and per hotel group (Marriott, Hilton, Hyatt, IHG, Accor): every rated hotel ranked, where each sits
+    against its own country, awards, price, free water, our stays, the Telegraph and nearby hotels guests rate higher.
+    Only guest scores from 20+ reviews; a brand or group needs `min_hotels` rated hotels."""
+    ranks = guest_ranks(hotels)
+    alts = better_alternatives(hotels, limit=1)
+    rows = []
+    for h in hotels:
+        g, rc = _guest(h)
+        if g is None:
+            continue
+        b = canonical_brand(h.get("brand"))
+        o = compute(h)
+        tel = next((int(e["normalized100"]) for e in h.get("editorialRatings") or []
+                    if "telegraph" in str(e.get("sourceName") or "").lower() and e.get("normalized100") is not None), None)
+        loc = (ranks.get(h["id"]) or {}).get("area") or {}
+        rows.append({
+            "h": h, "brand": b, "group": BRAND_GROUP.get(b, ""),
+            "out": {"id": h["id"], "name": h["name"], "where": _city(h) or _country(h), "country": _country(h), "g": g, "rc": rc,
+                    "local": {"rank": loc.get("rank"), "of": loc.get("of"), "in": loc.get("group")} if loc.get("of") else None,
+                    "gbp": (h.get("priceSnapshot") or {}).get("nightlyGbp"), "band": _price_band(h) or "",
+                    "awards": [a for a in _awards(h) if re.search(r"in the World|MICHELIN Key|Forbes Five-Star", a)][:2],
+                    "ours": int(o["ours100"]) if o.get("firstHand") and o.get("ours100") is not None else None,
+                    "tel": tel, "water": ((h.get("itwf") or {}).get("status") or ""),
+                    "brand": b,
+                    "beaten": ({"id": alts[h["id"]][0]["id"], "name": alts[h["id"]][0]["name"], "g": alts[h["id"]][0]["g"]}
+                               if alts.get(h["id"]) else None)}})
+
+    def stats(vals):
+        vals = sorted(vals)
+        q = st.quantiles(vals, n=4) if len(vals) > 1 else [vals[0]] * 3
+        return {"n": len(vals), "median": st.median(vals), "q1": round(q[0], 1), "q3": round(q[2], 1), "min": vals[0], "max": vals[-1]}
+
+    def block(name: str, kind: str, rs: list[dict[str, Any]]) -> dict[str, Any]:
+        hs = sorted((r["out"] for r in rs), key=lambda x: (-x["g"], -x["rc"], x["name"]))
+        by_c: dict[str, list] = defaultdict(list)
+        for x in hs:
+            by_c[x["country"]].append(x["g"])
+        countries = sorted(({"country": c, "n": len(v), "median": st.median(v)} for c, v in by_c.items() if len(v) >= 2),
+                           key=lambda x: (-x["median"], -x["n"]))
+        aw = [x["g"] for x in hs if x["awards"]]
+        no = [x["g"] for x in hs if not x["awards"]]
+        wat = [x["water"] for x in hs if x["water"]]
+        local = [x for x in hs if x["local"]]
+        top_q = sum(1 for x in local if x["local"]["rank"] <= max(1, round(x["local"]["of"] / 4)))
+        by_b: dict[str, list] = defaultdict(list)
+        for x in hs:
+            if x["band"]:
+                by_b[x["band"]].append(x["g"])
+        bands = [{"band": lbl, "n": len(by_b[lbl]), "median": st.median(by_b[lbl])} for _, _, lbl in PRICE_BANDS if by_b.get(lbl)]
+        out = {"name": name, "kind": kind, **stats([x["g"] for x in hs]), "hotels": hs, "countries": countries,
+               "awards": {"with": stats(aw) if aw else None, "without": stats(no) if no else None},
+               "water": {"n": len(wat), "free": sum(1 for w in wat if w == "Free bottled water")} if wat else None,
+               "local": {"n": len(local), "topQuarter": top_q}, "bands": bands,
+               "ours": [x for x in hs if x["ours"] is not None], "tel": [x for x in hs if x["tel"] is not None],
+               "beaten": [x for x in hs if x["beaten"]]}
+        if kind == "group":
+            mb: dict[str, list] = defaultdict(list)
+            for x in hs:
+                mb[x["brand"]].append(x["g"])
+            out["members"] = sorted(({"brand": b, **stats(v)} for b, v in mb.items()), key=lambda x: (-x["median"], -x["n"]))
+        return out
+
+    tabs = {}
+    by_brand: dict[str, list] = defaultdict(list)
+    by_group: dict[str, list] = defaultdict(list)
+    for r in rows:
+        if r["brand"] and r["brand"] not in NOT_A_BRAND:
+            by_brand[r["brand"]].append(r)
+        if r["group"]:
+            by_group[r["group"]].append(r)
+    import unicodedata
+    slug = lambda t: re.sub(r"[^a-z0-9]+", "-", unicodedata.normalize("NFKD", t).encode("ascii", "ignore").decode().lower().replace("&", "and")).strip("-")
+    for b, rs in by_brand.items():
+        if len(rs) >= min_hotels:
+            tabs[slug(b)] = block(b, "brand", rs)
+    for g_, rs in by_group.items():
+        if len(rs) >= min_hotels:
+            tabs["group-" + slug(g_)] = block(g_ + " (all brands)", "group", rs)
+    # league position among brands (by median, then size)
+    brand_keys = sorted((k for k, v in tabs.items() if v["kind"] == "brand"), key=lambda k: (-tabs[k]["median"], -tabs[k]["n"]))
+    for i, k in enumerate(brand_keys, 1):
+        tabs[k]["place"] = {"rank": i, "of": len(brand_keys)}
+    order = brand_keys and sorted(brand_keys, key=lambda k: (-tabs[k]["n"], tabs[k]["name"]))
+    groups = sorted((k for k, v in tabs.items() if v["kind"] == "group"), key=lambda k: tabs[k]["name"])
+    return {"tabs": tabs, "order": order or [], "groups": groups, "all": stats([r["out"]["g"] for r in rows])}
