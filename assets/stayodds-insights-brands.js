@@ -10,7 +10,17 @@
   var css = document.createElement("style");
   css.textContent =
     ".so-btabs{display:flex;flex-direction:column;gap:8px;margin:2px 0 0;min-width:0;max-width:100%}" +
-    ".so-btabs-row{display:flex;gap:8px;overflow-x:auto;min-width:0;max-width:100%;padding:2px 2px 8px;scrollbar-width:thin;-webkit-overflow-scrolling:touch}" +
+    // wide screens: every chip wraps onto rows, so nothing hides off to the side
+    ".so-btabs-row{display:flex;flex-wrap:wrap;gap:8px;min-width:0;max-width:100%;padding:2px 2px 6px}" +
+    ".so-bscroll{position:relative;min-width:0}.so-bnav{display:none}" +
+    // phones: one swipeable row, with a fade, an arrow button and a 'swipe for more' line so it's obvious there's more
+    "@media (max-width:760px){.so-btabs-row{flex-wrap:nowrap;overflow-x:auto;scroll-snap-type:x proximity;-webkit-overflow-scrolling:touch;scrollbar-width:none;padding-right:56px}" +
+    ".so-btabs-row::-webkit-scrollbar{display:none}.so-btab{scroll-snap-align:start}" +
+    ".so-bscroll:after{content:'';position:absolute;right:0;top:0;bottom:6px;width:64px;background:linear-gradient(90deg,rgba(246,239,230,0),#F6EFE6 70%);pointer-events:none}" +
+    ".so-bscroll.at-end:after,.so-bscroll.at-end .so-bnav{display:none}" +
+    ".so-bnav{display:flex;position:absolute;right:2px;top:2px;z-index:2;width:38px;height:38px;border-radius:19px;border:1.5px solid #E8501A;background:#fff;color:#C2410C;align-items:center;justify-content:center;font:800 18px/1 inherit;cursor:pointer;box-shadow:0 4px 12px rgba(0,0,0,.12)}" +
+    ".so-bhint{font-weight:600;letter-spacing:0;text-transform:none;color:#C2410C;margin-left:6px}}" +
+    "@media (min-width:761px){.so-bhint{display:none}}" +
     ".so-btabs-lbl{font-size:11.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}" +
     ".so-btab{flex:none;display:inline-flex;align-items:center;gap:6px;border:1.5px solid var(--line);background:#fff;color:var(--ink);border-radius:999px;padding:8px 13px;font:600 13.5px/1 inherit;cursor:pointer;white-space:nowrap}" +
     ".so-btab small{font-weight:700;color:var(--muted);font-size:11.5px}" +
@@ -200,9 +210,16 @@
   }
   function row(label, items) {
     var l = document.createElement("div"); l.className = "so-btabs-lbl"; l.textContent = label;
+    var hint = document.createElement("span"); hint.className = "so-bhint"; hint.textContent = "swipe for more \u2192"; l.appendChild(hint);
+    var box = document.createElement("div"); box.className = "so-bscroll";
     var r = document.createElement("div"); r.className = "so-btabs-row";
     items.forEach(function (x) { r.appendChild(x); });
-    tabsBox.appendChild(l); tabsBox.appendChild(r);
+    var nav = document.createElement("button"); nav.type = "button"; nav.className = "so-bnav"; nav.setAttribute("aria-label", "Show more " + label.toLowerCase()); nav.textContent = "\u203a";
+    nav.addEventListener("click", function () { r.scrollBy({ left: r.clientWidth * 0.8, behavior: "smooth" }); });
+    function edge() { var end = r.scrollLeft + r.clientWidth >= r.scrollWidth - 4; box.classList.toggle("at-end", end); hint.style.visibility = end ? "hidden" : ""; }
+    r.addEventListener("scroll", edge, { passive: true }); window.addEventListener("resize", edge); setTimeout(edge, 50);
+    box.appendChild(r); box.appendChild(nav);
+    tabsBox.appendChild(l); tabsBox.appendChild(box);
   }
   fetch(BASE + "index.json").then(function (r) { return r.json(); }).then(function (d) {
     idx = d;
