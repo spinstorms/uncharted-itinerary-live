@@ -10,22 +10,23 @@
   var css = document.createElement("style");
   css.textContent =
     ".so-btabs{display:flex;flex-direction:column;gap:8px;margin:2px 0 0;min-width:0;max-width:100%}" +
-    // wide screens: every chip wraps onto rows, so nothing hides off to the side
-    ".so-btabs-row{display:flex;flex-wrap:wrap;gap:8px;min-width:0;max-width:100%;padding:2px 2px 6px}" +
-    ".so-bscroll{position:relative;min-width:0}.so-bnav{display:none}" +
-    // phones: one swipeable row, with a fade, an arrow button and a 'swipe for more' line so it's obvious there's more
-    "@media (max-width:760px){.so-btabs-row{flex-wrap:nowrap;overflow-x:auto;scroll-snap-type:x proximity;-webkit-overflow-scrolling:touch;scrollbar-width:none;padding-right:56px}" +
-    ".so-btabs-row::-webkit-scrollbar{display:none}.so-btab{scroll-snap-align:start}" +
-    ".so-bscroll:after{content:'';position:absolute;right:0;top:0;bottom:6px;width:64px;background:linear-gradient(90deg,rgba(246,239,230,0),#F6EFE6 70%);pointer-events:none}" +
-    ".so-bscroll.at-end:after,.so-bscroll.at-end .so-bnav{display:none}" +
-    ".so-bnav{display:flex;position:absolute;right:2px;top:2px;z-index:2;width:38px;height:38px;border-radius:19px;border:1.5px solid #E8501A;background:#fff;color:#C2410C;align-items:center;justify-content:center;font:800 18px/1 inherit;cursor:pointer;box-shadow:0 4px 12px rgba(0,0,0,.12)}" +
-    ".so-bhint{font-weight:600;letter-spacing:0;text-transform:none;color:#C2410C;margin-left:6px}}" +
-    "@media (min-width:761px){.so-bhint{display:none}}" +
-    ".so-btabs-lbl{font-size:11.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}" +
-    ".so-btab{flex:none;display:inline-flex;align-items:center;gap:6px;border:1.5px solid var(--line);background:#fff;color:var(--ink);border-radius:999px;padding:8px 13px;font:600 13.5px/1 inherit;cursor:pointer;white-space:nowrap}" +
-    ".so-btab small{font-weight:700;color:var(--muted);font-size:11.5px}" +
-    ".so-btab:hover{border-color:#E8501A}" +
-    ".so-btab[aria-selected=true]{background:#E8501A;border-color:#E8501A;color:#fff}.so-btab[aria-selected=true] small{color:#fff}" +
+    ".so-btabs-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;min-width:0;max-width:100%;padding:2px 2px 4px}" +
+    ".so-bsep{width:1px;height:28px;background:var(--line);margin:0 4px}.so-bpicked:empty{display:none}" +
+    ".so-ball{display:inline-flex;align-items:center;gap:6px;border:2px solid #E8501A;background:#fff;color:#C2410C;border-radius:999px;padding:7px 14px;font:700 13.5px/1 inherit;cursor:pointer;white-space:nowrap}" +
+    ".so-ball[aria-expanded=true]{background:#FFF1E8}" +
+    ".so-bpanel{background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:0 16px 40px rgba(0,0,0,.12);padding:16px;margin-top:6px}" +
+    ".so-bpanel-head{display:flex;gap:10px;align-items:center;justify-content:space-between;margin-bottom:10px}" +
+    ".so-bpanel input{flex:1;max-width:360px;border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;font:500 15px inherit}" +
+    ".so-bclose{border:0;background:none;font:600 14px inherit;color:var(--ink2);cursor:pointer;padding:8px}" +
+    ".so-bgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px 18px}" +
+    ".so-bitem{display:flex;justify-content:space-between;gap:8px;text-align:left;border:0;border-bottom:1px solid #F3ECE2;background:none;padding:8px 2px;font:500 14.5px inherit;color:var(--ink);cursor:pointer}" +
+    ".so-bitem:hover{color:#C2410C}.so-bitem small{color:var(--muted);font-weight:700}.so-bitem[hidden]{display:none}.so-bnone{color:var(--ink2);margin:8px 2px}" +
+    "@media (max-width:900px){.so-bgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}" +
+    // phones: groups + "All N brands" only; the list opens as a full-screen sheet
+    "@media (max-width:760px){.so-btop,.so-bsep{display:none}" +
+    ".so-bpanel{position:fixed;inset:0;z-index:1000;margin:0;border-radius:0;overflow-y:auto;padding:16px 16px 40px}" +
+    ".so-bpanel-head{position:sticky;top:-16px;background:#fff;padding:12px 0;margin-top:-12px}.so-bgrid{grid-template-columns:1fr}}" +
+    "body.so-sheet-open{overflow:hidden}" +
     ".so-brand{display:grid;gap:22px;grid-template-columns:minmax(0,1fr);min-width:0;max-width:100%}.so-brand>section{min-width:0}.so-row[hidden]{display:none}" +
     ".so-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}" +
     ".so-stat{border:1px solid var(--line);border-radius:14px;padding:14px 16px}" +
@@ -201,33 +202,82 @@
     fetch(BASE + key + ".json").then(function (r) { return r.json(); }).then(function (d) { render(key, d); },
       function () { view.innerHTML = '<section class="panel"><p class="sub">Couldn’t load this brand. Please try again.</p></section>'; });
   }
-  function chip(key, label, count) {
-    var b = document.createElement("button"); b.type = "button"; b.className = "so-btab"; b.setAttribute("role", "tab");
+  function chip(key, label, count, cls) {
+    var b = document.createElement("button"); b.type = "button"; b.className = "so-btab" + (cls ? " " + cls : ""); b.setAttribute("role", "tab");
     b.textContent = label;
     if (count) { var s = document.createElement("small"); s.textContent = count; b.appendChild(s); }
-    b.addEventListener("click", function () { select(key, true); });
+    b.addEventListener("click", function () { closeAll(); select(key, true); });
     btns[key] = b; return b;
   }
-  function row(label, items) {
-    var l = document.createElement("div"); l.className = "so-btabs-lbl"; l.textContent = label;
-    var hint = document.createElement("span"); hint.className = "so-bhint"; hint.textContent = "swipe for more \u2192"; l.appendChild(hint);
-    var box = document.createElement("div"); box.className = "so-bscroll";
+  // Layout B (Nov 2026): one row: All hotels, the groups, the biggest brands, then "All N brands" which opens
+  // a panel listing every brand with search (a full-screen sheet on phones).
+  var allBtn, panelEl, searchEl, picked;
+  function closeAll() { if (panelEl) { panelEl.hidden = true; allBtn.setAttribute("aria-expanded", "false"); document.body.classList.remove("so-sheet-open"); } }
+  function build(d) {
     var r = document.createElement("div"); r.className = "so-btabs-row";
-    items.forEach(function (x) { r.appendChild(x); });
-    var nav = document.createElement("button"); nav.type = "button"; nav.className = "so-bnav"; nav.setAttribute("aria-label", "Show more " + label.toLowerCase()); nav.textContent = "\u203a";
-    nav.addEventListener("click", function () { r.scrollBy({ left: r.clientWidth * 0.8, behavior: "smooth" }); });
-    function edge() { var end = r.scrollLeft + r.clientWidth >= r.scrollWidth - 4; box.classList.toggle("at-end", end); hint.style.visibility = end ? "hidden" : ""; }
-    r.addEventListener("scroll", edge, { passive: true }); window.addEventListener("resize", edge); setTimeout(edge, 50);
-    box.appendChild(r); box.appendChild(nav);
-    tabsBox.appendChild(l); tabsBox.appendChild(box);
+    r.appendChild(chip("all", "All hotels"));
+    d.groups.forEach(function (k) { r.appendChild(chip(k, d.tabs[k].name.replace(" (all brands)", ""), d.tabs[k].n)); });
+    var sep = document.createElement("span"); sep.className = "so-bsep"; r.appendChild(sep);
+    var top = d.order.slice(0, 4);
+    top.forEach(function (k) { r.appendChild(chip(k, d.tabs[k].name, d.tabs[k].n, "so-btop")); });
+    picked = document.createElement("span"); picked.className = "so-bpicked"; r.appendChild(picked);
+    allBtn = document.createElement("button"); allBtn.type = "button"; allBtn.className = "so-ball";
+    allBtn.setAttribute("aria-expanded", "false"); allBtn.textContent = "All " + d.order.length + " brands ▾";
+    r.appendChild(allBtn);
+    tabsBox.appendChild(r);
+    // the panel: search + every brand in columns
+    panelEl = document.createElement("div"); panelEl.className = "so-bpanel"; panelEl.hidden = true;
+    panelEl.setAttribute("role", "dialog"); panelEl.setAttribute("aria-label", "All brands");
+    var head = document.createElement("div"); head.className = "so-bpanel-head";
+    searchEl = document.createElement("input"); searchEl.type = "search"; searchEl.placeholder = "Search " + d.order.length + " brands…";
+    searchEl.setAttribute("aria-label", "Search brands");
+    var close = document.createElement("button"); close.type = "button"; close.className = "so-bclose"; close.textContent = "Close ✕";
+    close.addEventListener("click", closeAll);
+    head.appendChild(searchEl); head.appendChild(close);
+    var grid = document.createElement("div"); grid.className = "so-bgrid";
+    var items = d.order.slice().sort(function (a, b) { return d.tabs[a].name.localeCompare(d.tabs[b].name); }).map(function (k) {
+      var b = document.createElement("button"); b.type = "button"; b.className = "so-bitem";
+      b.innerHTML = "<span>" + esc(d.tabs[k].name) + "</span><small>" + d.tabs[k].n + "</small>";
+      b.addEventListener("click", function () { closeAll(); select(k, true); window.scrollTo({ top: tabsBox.getBoundingClientRect().top + scrollY - 90, behavior: "smooth" }); });
+      grid.appendChild(b); return { k: k, el: b, name: d.tabs[k].name.toLowerCase() };
+    });
+    var none = document.createElement("p"); none.className = "so-bnone"; none.textContent = "No brand matches that."; none.hidden = true;
+    searchEl.addEventListener("input", function () {
+      var q = searchEl.value.trim().toLowerCase(), shown = 0;
+      items.forEach(function (it) { var ok = !q || it.name.indexOf(q) >= 0; it.el.hidden = !ok; if (ok) shown++; });
+      none.hidden = shown > 0;
+    });
+    panelEl.appendChild(head); panelEl.appendChild(grid); panelEl.appendChild(none);
+    tabsBox.appendChild(panelEl);
+    allBtn.addEventListener("click", function () {
+      var open = panelEl.hidden;
+      if (!open) return closeAll();
+      panelEl.hidden = false; allBtn.setAttribute("aria-expanded", "true");
+      if (window.matchMedia("(max-width:760px)").matches) document.body.classList.add("so-sheet-open");
+      searchEl.value = ""; searchEl.dispatchEvent(new Event("input"));
+      setTimeout(function () { searchEl.focus(); }, 30);
+    });
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape") closeAll(); });
+    document.addEventListener("click", function (e) { if (!panelEl.hidden && !panelEl.contains(e.target) && e.target !== allBtn) closeAll(); });
   }
+  // a brand that isn't in the row shows as its own chip beside "All N brands" while it's open
+  var baseSelect = select;
+  select = function (key, push) {
+    if (picked) {
+      picked.innerHTML = "";
+      if (idx && key !== "all" && idx.order.indexOf(key) >= 4 && idx.tabs[key]) {
+        var c = document.createElement("button"); c.type = "button"; c.className = "so-btab"; c.setAttribute("aria-selected", "true");
+        c.textContent = idx.tabs[key].name; var sm = document.createElement("small"); sm.textContent = idx.tabs[key].n; c.appendChild(sm);
+        picked.appendChild(c);
+      }
+    }
+    baseSelect(key, push);
+  };
   fetch(BASE + "index.json").then(function (r) { return r.json(); }).then(function (d) {
     idx = d;
     addAllValue(d);
-    row("Hotel groups", [chip("all", "All hotels")].concat(d.groups.map(function (k) { return chip(k, d.tabs[k].name.replace(" (all brands)", ""), d.tabs[k].n); })));
-    row("Brands", d.order.map(function (k) { return chip(k, d.tabs[k].name, d.tabs[k].n); }));
+    build(d);
     var m = location.hash.match(/brand=([a-z0-9-]+)/);
     select(m && d.tabs[m[1]] ? m[1] : "all", false);
-    if (m && d.tabs[m[1]]) btns[m[1]].scrollIntoView({ block: "nearest", inline: "center" });
   }).catch(function () { tabsBox.remove(); view.remove(); });
 })();
