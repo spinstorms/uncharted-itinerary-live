@@ -121,7 +121,7 @@
     }
     // 3. league table
     var rows = d.hotels.map(function (h, i) {
-      var chips = (h.local ? '<span class="so-chip k">' + ord(h.local.rank) + " of " + h.local.of + " in " + esc(h.local["in"]) + "</span>" : "") +
+      var chips = (h.local ? '<button type="button" class="so-chip k" data-rank-hotel="' + esc(h.id) + '" title="See the full list" style="border:0;cursor:pointer;font:inherit;font-size:11px;font-weight:600">' + ord(h.local.rank) + " of " + h.local.of + " in " + esc(h.local["in"]) + " \u203a</button>" : "") +
         (h.awards || []).map(function (a) { return '<span class="so-chip">' + esc(a) + "</span>"; }).join("") +
         (h.ours != null ? '<span class="so-chip">Our stay ' + h.ours + "</span>" : "");
       return '<div class="so-row"' + (i >= 15 ? ' data-more hidden' : "") + '><span class="r">' + (i + 1) + "</span><span>" + link(h) + '<span class="w">' + esc(h.where) + " · " + n(h.rc) + " reviews" + (group ? " · " + esc(h.brand) : "") + "</span>" + chips + "</span>" + bar(h.g) + '<span class="s">' + h.g + "</span></div>";

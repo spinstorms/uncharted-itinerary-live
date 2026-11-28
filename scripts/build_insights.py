@@ -101,6 +101,66 @@ def _rank_rows(rows: list, label: str) -> dict[str, dict[str, Any]]:
             for i, (h, g, rc) in enumerate(ordered, 1)}
 
 
+def _slug(*parts: str) -> str:
+    import unicodedata
+    t = "-".join(p for p in parts if p)
+    t = unicodedata.normalize("NFKD", t).encode("ascii", "ignore").decode().lower().replace("&", "and").replace("£", "")
+    return re.sub(r"[^a-z0-9]+", "-", t).strip("-")
+
+
+def rank_lists(hotels: list[dict[str, Any]]) -> dict[str, Any]:
+    """The full lists behind every "3rd of 28" on hotel pages and in insights, so each can be opened in full.
+    Returns {"lists": {slug: {"title", "rows": [...]}}, "hotels": {hotel_id: {"area": slug, "price": slug}}}."""
+    gr = guest_ranks(hotels)
+    by_id = {h["id"]: h for h in hotels}
+    members: dict[str, list] = defaultdict(list)
+    titles: dict[str, str] = {}
+    hotel_keys: dict[str, dict[str, str]] = {}
+    for hid, r in gr.items():
+        h = by_id[hid]
+        a = r.get("area")
+        if a:
+            k = _slug("area", *a["key"].split("|"))
+            titles[k] = f'{a["group"]} hotels on StayOdds'
+            members[k].append(hid)
+            hotel_keys.setdefault(hid, {})["area"] = k
+        pr = r.get("price")
+        if pr:
+            k = _slug("price", pr.get("where") or "worldwide", pr["group"])
+            titles[k] = f'Hotels {pr["group"]} a night' + (f' in {pr["where"]}' if pr.get("where") else ", worldwide")
+            members[k].append(hid)
+            hotel_keys.setdefault(hid, {})["price"] = k
+    # every country with enough rated hotels gets a list too (insights quote "59th of 59 in Japan")
+    cc: dict[str, int] = defaultdict(int)
+    for h in hotels:
+        if _guest(h)[0] is not None and _country(h):
+            cc[_country(h)] += 1
+    for c, k_ in cc.items():
+        if k_ >= AREA_MIN:
+            titles.setdefault(_slug("area", "country", c), f"{c} hotels on StayOdds")
+    # every rated hotel that belongs to each referenced list (not only those whose own area it is)
+    want = set(titles)
+    full: dict[str, list] = defaultdict(list)
+    for h in hotels:
+        g, rc = _guest(h)
+        if g is None:
+            continue
+        cands = [_slug("area", "city", _country(h), _city(h)) if _city(h) else "", _slug("area", "country", _country(h)) if _country(h) else "",
+                 _slug("area", "region", h.get("region") or "") if h.get("region") else ""]
+        band = _price_band(h)
+        if band:
+            cands += [_slug("price", h.get("region") or "", band) if h.get("region") else "", _slug("price", "worldwide", band)]
+        for k in cands:
+            if k and k in want:
+                full[k].append({"id": h["id"], "name": h["name"], "where": _city(h) or _country(h), "g": g, "rc": rc,
+                                "gbp": (h.get("priceSnapshot") or {}).get("nightlyGbp")})
+    lists = {}
+    for k, rows in full.items():
+        rows.sort(key=lambda x: (-x["g"], -x["rc"], x["name"]))
+        lists[k] = {"title": titles[k], "rows": rows}
+    return {"lists": lists, "hotels": hotel_keys}
+
+
 def guest_ranks(hotels: list[dict[str, Any]]) -> dict[str, dict[str, Any]]:
     """{hotel_id: {"area": rank, "price": rank or absent}} for every hotel with a guest score (20+ reviews).
 
@@ -393,6 +453,12 @@ def write_insights(dist: Path, hotels: list[dict[str, Any]], template: str, comp
                 lambda m: m.group(1) + "How guests rate luxury hotels: rankings by destination, brand and price, critics versus guests, and guests' favourites." + m.group(2), h2)
     out = dist / "insights"
     out.mkdir(parents=True, exist_ok=True)
+    # the full list behind every "Nth of N" (hotel pages, insights): one small file per list + a hotel -> lists map
+    rl = rank_lists(hotels)
+    (out / "ranks").mkdir(parents=True, exist_ok=True)
+    (out / "ranks" / "hotels.json").write_text(json.dumps(rl["hotels"], separators=(",", ":")), encoding="utf-8")
+    for k, v in rl["lists"].items():
+        (out / "ranks" / f"{k}.json").write_text(json.dumps(v, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     # brand and group tabs: a small index plus one file per tab, loaded only when its tab is opened
     bi = brand_insights(hotels, compute)
     (out / "brands").mkdir(parents=True, exist_ok=True)
