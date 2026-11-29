@@ -1,0 +1,2309 @@
+{
+ "source": "LiteAPI /data/hotels (free), approved by Oliver 29 Nov 2026",
+ "hotels": [
+  {
+   "liteapiId": "lp2153f",
+   "name": "Thompson Chicago, by Hyatt",
+   "brand": "Thompson Hotels",
+   "city": "Chicago",
+   "country": "United States",
+   "lat": 41.901599,
+   "lng": -87.62728
+  },
+  {
+   "liteapiId": "lp8b05d",
+   "name": "The Beekman, A Thompson Hotel, by Hyatt",
+   "brand": "Thompson Hotels",
+   "city": "New York",
+   "country": "United States",
+   "lat": 40.711154,
+   "lng": -74.006676
+  },
+  {
+   "liteapiId": "lp65764f2c",
+   "name": "Thompson Washington DC, by Hyatt",
+   "brand": "Thompson Hotels",
+   "city": "Washington",
+   "country": "United States",
+   "lat": 38.874729,
+   "lng": -77.002548
+  },
+  {
+   "liteapiId": "lp25478",
+   "name": "Gild Hall, A Thompson Hotel, by Hyatt",
+   "brand": "Thompson Hotels",
+   "city": "New York",
+   "country": "United States",
+   "lat": 40.707927,
+   "lng": -74.007244
+  },
+  {
+   "liteapiId": "lp97976",
+   "name": "Thompson Nashville, by Hyatt",
+   "brand": "Thompson Hotels",
+   "city": "Nashville",
+   "country": "United States",
+   "lat": 36.15211,
+   "lng": -86.784203
+  },
+  {
+   "liteapiId": "lp8ff96",
+   "name": "Thompson Seattle, by Hyatt",
+   "brand": "Thompson Hotels",
+   "city": "Seattle",
+   "country": "United States",
+   "lat": 47.610354,
+   "lng": -122.341264
+  },
+  {
+   "liteapiId": "lp6556c7ec",
+   "name": "Thompson San Antonio - Riverwalk, by Hyatt",
+   "brand": "Thompson Hotels",
+   "city": "San Antonio",
+   "country": "United States",
+   "lat": 29.431496,
+   "lng": -98.491305
+  },
+  {
+   "liteapiId": "lp6554b37a",
+   "name": "Thompson Dallas, by Hyatt",
+   "brand": "Thompson Hotels",
+   "city": "Dallas",
+   "country": "United States",
+   "lat": 32.781338,
+   "lng": -96.802477
+  },
+  {
+   "liteapiId": "lp2c423",
+   "name": "Thompson Zihuatanejo, A Beach Resort, by Hyatt",
+   "brand": "Thompson Hotels",
+   "city": "Zihuatanejo",
+   "country": "Mexico",
+   "lat": 17.631047,
+   "lng": -101.546105
+  },
+  {
+   "liteapiId": "lp656ca142",
+   "name": "Thompson Houston, by Hyatt",
+   "brand": "Thompson Hotels",
+   "city": "Houston",
+   "country": "United States",
+   "lat": 29.760531,
+   "lng": -95.382442
+  },
+  {
+   "liteapiId": "lp65759c71",
+   "name": "Thompson Palm Springs, By Hyatt",
+   "brand": "Thompson Hotels",
+   "city": "Palm Springs",
+   "country": "United States",
+   "lat": 33.828832,
+   "lng": -116.54666
+  },
+  {
+   "liteapiId": "lp3a4af",
+   "name": "Hyatt Ziva Jardín Tropical Tenerife",
+   "brand": "Hyatt Ziva",
+   "city": "Adeje",
+   "country": "Spain",
+   "lat": 28.075445,
+   "lng": -16.734495
+  },
+  {
+   "liteapiId": "lp6ff64",
+   "name": "Hyatt Zilara Rose Hall Adults Only - All Inclusive",
+   "brand": "Hyatt Zilara",
+   "city": "Montego Bay",
+   "country": "Jamaica",
+   "lat": 18.523176,
+   "lng": -77.829959
+  },
+  {
+   "liteapiId": "lp3385c",
+   "name": "Hyatt Zilara Riviera Maya Adults Only All-Inclusive",
+   "brand": "Hyatt Zilara",
+   "city": "Playa del Carmen",
+   "country": "Mexico",
+   "lat": 20.696917,
+   "lng": -87.016506
+  },
+  {
+   "liteapiId": "lp6fe97",
+   "name": "Hyatt Ziva Rose Hall - All Inclusive",
+   "brand": "Hyatt Ziva",
+   "city": "Montego Bay",
+   "country": "Jamaica",
+   "lat": 18.523511,
+   "lng": -77.827867
+  },
+  {
+   "liteapiId": "lp655d760f",
+   "name": "Hyatt Ziva Puerto Vallarta - All Inclusive",
+   "brand": "Hyatt Ziva",
+   "city": "Puerto Vallarta",
+   "country": "Mexico",
+   "lat": 20.584034,
+   "lng": -105.24353
+  },
+  {
+   "liteapiId": "lp3ae47",
+   "name": "Hyatt Ziva Corfu",
+   "brand": "Hyatt Ziva",
+   "city": "Gouvia",
+   "country": "Greece",
+   "lat": 39.658174,
+   "lng": 19.844055
+  },
+  {
+   "liteapiId": "lp93104",
+   "name": "Andaz Ottawa Byward Market, By Hyatt",
+   "brand": "Andaz",
+   "city": "Ottawa",
+   "country": "Canada",
+   "lat": 45.4288,
+   "lng": -75.6909
+  },
+  {
+   "liteapiId": "lp19c3a3",
+   "name": "Andaz Munich Schwabinger Tor, By Hyatt",
+   "brand": "Andaz",
+   "city": "Munich",
+   "country": "Germany",
+   "lat": 48.173452,
+   "lng": 11.585667
+  },
+  {
+   "liteapiId": "lpb56f7",
+   "name": "Andaz Singapore, By Hyatt",
+   "brand": "Andaz",
+   "city": "Singapore",
+   "country": "Singapore",
+   "lat": 1.299395,
+   "lng": 103.858219
+  },
+  {
+   "liteapiId": "lp669a5",
+   "name": "Andaz Amsterdam, Prinsengracht, By Hyatt",
+   "brand": "Andaz",
+   "city": "Amsterdam",
+   "country": "Netherlands",
+   "lat": 52.367857,
+   "lng": 4.882831
+  },
+  {
+   "liteapiId": "lp4262f",
+   "name": "Andaz Savannah, By Hyatt",
+   "brand": "Andaz",
+   "city": "Savannah",
+   "country": "United States",
+   "lat": 32.080858,
+   "lng": -81.093535
+  },
+  {
+   "liteapiId": "lp655767f9",
+   "name": "Andaz Prague, By Hyatt",
+   "brand": "Andaz",
+   "city": "Prague",
+   "country": "Czech Republic",
+   "lat": 50.085709,
+   "lng": 14.430439
+  },
+  {
+   "liteapiId": "lp2952e",
+   "name": "Andaz London Liverpool Street, By Hyatt",
+   "brand": "Andaz",
+   "city": "London",
+   "country": "United Kingdom",
+   "lat": 51.517412,
+   "lng": -0.082178
+  },
+  {
+   "liteapiId": "lp19e30",
+   "name": "Andaz West Hollywood, By Hyatt",
+   "brand": "Andaz",
+   "city": "West Hollywood",
+   "country": "United States",
+   "lat": 34.09531,
+   "lng": -118.372941
+  },
+  {
+   "liteapiId": "lp22a40",
+   "name": "Andaz Miami Beach Resort & Spa",
+   "brand": "Andaz",
+   "city": "Miami Beach",
+   "country": "United States",
+   "lat": 25.81283,
+   "lng": -80.122907
+  },
+  {
+   "liteapiId": "lp605af",
+   "name": "Andaz Xintiandi, Shanghai, By Hyatt",
+   "brand": "Andaz",
+   "city": "Shanghai",
+   "country": "China",
+   "lat": 31.222154,
+   "lng": 121.475808
+  },
+  {
+   "liteapiId": "lp4c277",
+   "name": "Andaz Napa, By Hyatt",
+   "brand": "Andaz",
+   "city": "Napa",
+   "country": "United States",
+   "lat": 38.29754,
+   "lng": -122.28923
+  },
+  {
+   "liteapiId": "lp65728c27",
+   "name": "Andaz Macau, By Hyatt",
+   "brand": "Andaz",
+   "city": "Macau",
+   "country": "Macau",
+   "lat": 22.14401,
+   "lng": 113.556769
+  },
+  {
+   "liteapiId": "lp3c75a",
+   "name": "Andaz San Diego, By Hyatt",
+   "brand": "Andaz",
+   "city": "San Diego",
+   "country": "United States",
+   "lat": 32.713711,
+   "lng": -117.158808
+  },
+  {
+   "liteapiId": "lp946f6",
+   "name": "Andaz Scottsdale Resort & Bungalows",
+   "brand": "Andaz",
+   "city": "Scottsdale",
+   "country": "United States",
+   "lat": 33.526007,
+   "lng": -111.92595
+  },
+  {
+   "liteapiId": "lp655853cc",
+   "name": "Andaz Doha, by Hyatt",
+   "brand": "Andaz",
+   "city": "Doha",
+   "country": "Qatar",
+   "lat": 25.324924,
+   "lng": 51.537556
+  },
+  {
+   "liteapiId": "lp55637",
+   "name": "Andaz 5th Avenue, By Hyatt",
+   "brand": "Andaz",
+   "city": "New York",
+   "country": "United States",
+   "lat": 40.752786,
+   "lng": -73.981079
+  },
+  {
+   "liteapiId": "lp65574bcd",
+   "name": "Andaz Condesa Mexico City, By Hyatt",
+   "brand": "Andaz",
+   "city": "Mexico City",
+   "country": "Mexico",
+   "lat": 19.407855,
+   "lng": -99.168146
+  },
+  {
+   "liteapiId": "lp655645fb",
+   "name": "Andaz Xiamen, By Hyatt",
+   "brand": "Andaz",
+   "city": "Xiamen",
+   "country": "China",
+   "lat": 24.471,
+   "lng": 118.11
+  },
+  {
+   "liteapiId": "lp6557a0c0",
+   "name": "The Madrid EDITION",
+   "brand": "EDITION",
+   "city": "Madrid",
+   "country": "Spain",
+   "lat": 40.4177,
+   "lng": -3.70575
+  },
+  {
+   "liteapiId": "lp65576c1e",
+   "name": "The Reykjavik EDITION",
+   "brand": "EDITION",
+   "city": "Reykjavík",
+   "country": "Iceland",
+   "lat": 64.150539,
+   "lng": -21.932114
+  },
+  {
+   "liteapiId": "lpe7ee0",
+   "name": "The Shanghai EDITION",
+   "brand": "EDITION",
+   "city": "Shanghai",
+   "country": "China",
+   "lat": 31.237754,
+   "lng": 121.485984
+  },
+  {
+   "liteapiId": "lp1f940",
+   "name": "The London EDITION",
+   "brand": "EDITION",
+   "city": "London",
+   "country": "United Kingdom",
+   "lat": 51.516925,
+   "lng": -0.136739
+  },
+  {
+   "liteapiId": "lp65585093",
+   "name": "The Tampa EDITION",
+   "brand": "EDITION",
+   "city": "Tampa",
+   "country": "United States",
+   "lat": 27.943609,
+   "lng": -82.45084
+  },
+  {
+   "liteapiId": "lp9d5d0",
+   "name": "The Sanya EDITION",
+   "brand": "EDITION",
+   "city": "Sanya",
+   "country": "China",
+   "lat": 18.326912,
+   "lng": 109.734959
+  },
+  {
+   "liteapiId": "lp656caf52",
+   "name": "The Rome EDITION",
+   "brand": "EDITION",
+   "city": "Rome",
+   "country": "Italy",
+   "lat": 41.905388,
+   "lng": 12.490621
+  },
+  {
+   "liteapiId": "lp53fd7",
+   "name": "Alila Diwa Goa - A Hyatt Brand",
+   "brand": "Alila",
+   "city": "Majorda",
+   "country": "India",
+   "lat": 15.306254,
+   "lng": 73.91174
+  },
+  {
+   "liteapiId": "lp85501",
+   "name": "Alila Solo",
+   "brand": "Alila",
+   "city": "Solo",
+   "country": "Indonesia",
+   "lat": -7.559141,
+   "lng": 110.786331
+  },
+  {
+   "liteapiId": "lp655d5c20",
+   "name": "Alila Manggis",
+   "brand": "Alila",
+   "city": "Candidasa",
+   "country": "Indonesia",
+   "lat": -8.500157,
+   "lng": 115.53802
+  },
+  {
+   "liteapiId": "lp22143",
+   "name": "Hyatt Hotel Canberra - A Park Hyatt Hotel",
+   "brand": "Park Hyatt",
+   "city": "Canberra",
+   "country": "Australia",
+   "lat": -35.299365,
+   "lng": 149.124908
+  },
+  {
+   "liteapiId": "lp1e6597",
+   "name": "Park Hyatt Doha, Msheireb Downtown",
+   "brand": "Park Hyatt",
+   "city": "Doha",
+   "country": "Qatar",
+   "lat": 25.28413,
+   "lng": 51.527743
+  },
+  {
+   "liteapiId": "lp2fd66",
+   "name": "Park Hyatt Mendoza Hotel, Casino & Spa",
+   "brand": "Park Hyatt",
+   "city": "Mendoza",
+   "country": "Argentina",
+   "lat": -32.889063,
+   "lng": -68.845876
+  },
+  {
+   "liteapiId": "lp6653e",
+   "name": "Park Hyatt Chennai",
+   "brand": "Park Hyatt",
+   "city": "Chennai",
+   "country": "India",
+   "lat": 13.011013,
+   "lng": 80.223464
+  },
+  {
+   "liteapiId": "lp34d87",
+   "name": "Park Hyatt Milano",
+   "brand": "Park Hyatt",
+   "city": "Milan",
+   "country": "Italy",
+   "lat": 45.465543,
+   "lng": 9.188925
+  },
+  {
+   "liteapiId": "lp6860f",
+   "name": "Park Hyatt Busan",
+   "brand": "Park Hyatt",
+   "city": "Busan",
+   "country": "South Korea",
+   "lat": 35.15651,
+   "lng": 129.14165
+  },
+  {
+   "liteapiId": "lp88ad9",
+   "name": "Park Hyatt Guangzhou",
+   "brand": "Park Hyatt",
+   "city": "Guangzhou",
+   "country": "China",
+   "lat": 23.118316,
+   "lng": 113.321621
+  },
+  {
+   "liteapiId": "lp3d064",
+   "name": "Palacio Duhau - Park Hyatt Buenos Aires",
+   "brand": "Park Hyatt",
+   "city": "Buenos Aires",
+   "country": "Argentina",
+   "lat": -34.589468,
+   "lng": -58.386366
+  },
+  {
+   "liteapiId": "lp1d189",
+   "name": "Park Hyatt Aviara",
+   "brand": "Park Hyatt",
+   "city": "Carlsbad",
+   "country": "United States",
+   "lat": 33.099402,
+   "lng": -117.285297
+  },
+  {
+   "liteapiId": "lp224385",
+   "name": "Park Hyatt Niseko Hanazono",
+   "brand": "Park Hyatt",
+   "city": "Kutchan",
+   "country": "Japan",
+   "lat": 42.889164,
+   "lng": 140.698978
+  },
+  {
+   "liteapiId": "lp2215e",
+   "name": "Park Hyatt Toronto",
+   "brand": "Park Hyatt",
+   "city": "Toronto",
+   "country": "Canada",
+   "lat": 43.669305,
+   "lng": -79.394853
+  },
+  {
+   "liteapiId": "lp19e3e",
+   "name": "Park Hyatt Chicago",
+   "brand": "Park Hyatt",
+   "city": "Chicago",
+   "country": "United States",
+   "lat": 41.896838,
+   "lng": -87.625178
+  },
+  {
+   "liteapiId": "lp6556ab4e",
+   "name": "Park Hyatt Shenzhen",
+   "brand": "Park Hyatt",
+   "city": "Shenzhen",
+   "country": "China",
+   "lat": 22.532068,
+   "lng": 114.055203
+  },
+  {
+   "liteapiId": "lp22140",
+   "name": "Park Hyatt Beaver Creek Resort and Spa, Vail Valley",
+   "brand": "Park Hyatt",
+   "city": "Beaver Creek",
+   "country": "United States",
+   "lat": 39.604921,
+   "lng": -106.515246
+  },
+  {
+   "liteapiId": "lp1b93f",
+   "name": "Park Hyatt Washington",
+   "brand": "Park Hyatt",
+   "city": "Washington",
+   "country": "United States",
+   "lat": 38.905491,
+   "lng": -77.051215
+  },
+  {
+   "liteapiId": "lp41a74",
+   "name": "Park Hyatt Beijing",
+   "brand": "Park Hyatt",
+   "city": "Beijing",
+   "country": "China",
+   "lat": 39.907319,
+   "lng": 116.459201
+  },
+  {
+   "liteapiId": "lp656d41f7",
+   "name": "Park Hyatt Marrakech",
+   "brand": "Park Hyatt",
+   "city": "Marrakech",
+   "country": "Morocco",
+   "lat": 31.591866,
+   "lng": -7.935822
+  },
+  {
+   "liteapiId": "lp76c98",
+   "name": "Park Hyatt Sanya Sunny Bay Resort",
+   "brand": "Park Hyatt",
+   "city": "Sanya",
+   "country": "China",
+   "lat": 18.190196,
+   "lng": 109.611712
+  },
+  {
+   "liteapiId": "lp9ac7e",
+   "name": "Park Hyatt Hangzhou",
+   "brand": "Park Hyatt",
+   "city": "Hangzhou",
+   "country": "China",
+   "lat": 30.253714,
+   "lng": 120.214972
+  },
+  {
+   "liteapiId": "lp6555a76e",
+   "name": "Park Hyatt Suzhou",
+   "brand": "Park Hyatt",
+   "city": "Suzhou",
+   "country": "China",
+   "lat": 31.316125,
+   "lng": 120.71496
+  },
+  {
+   "liteapiId": "lp5c96a",
+   "name": "Park Hyatt Ningbo Resort & Spa",
+   "brand": "Park Hyatt",
+   "city": "Mozhizhen",
+   "country": "China",
+   "lat": 29.767735,
+   "lng": 121.641408
+  },
+  {
+   "liteapiId": "lp61227",
+   "name": "The St. Regis Doha",
+   "brand": "St. Regis",
+   "city": "Doha",
+   "country": "Qatar",
+   "lat": 25.350406,
+   "lng": 51.52781
+  },
+  {
+   "liteapiId": "lp655c3",
+   "name": "The St. Regis Mumbai",
+   "brand": "St. Regis",
+   "city": "Mumbai",
+   "country": "India",
+   "lat": 18.993899,
+   "lng": 72.82463
+  },
+  {
+   "liteapiId": "lp840d6",
+   "name": "St. Regis Macao",
+   "brand": "St. Regis",
+   "city": "Macau",
+   "country": "Macau",
+   "lat": 22.147234,
+   "lng": 113.564343
+  },
+  {
+   "liteapiId": "lp655894a1",
+   "name": "The St. Regis Marsa Arabia Island, The Pearl Qatar",
+   "brand": "St. Regis",
+   "city": "Doha",
+   "country": "Qatar",
+   "lat": 25.369321,
+   "lng": 51.543705
+  },
+  {
+   "liteapiId": "lp63905",
+   "name": "The St. Regis Le Morne Resort, Mauritius",
+   "brand": "St. Regis",
+   "city": "Le Morne",
+   "country": "Mauritius",
+   "lat": -20.461354,
+   "lng": 57.310266
+  },
+  {
+   "liteapiId": "lpcad7e",
+   "name": "The St. Regis New Capital Cairo",
+   "brand": "St. Regis",
+   "city": "Cairo",
+   "country": "Egypt",
+   "lat": 30.006612,
+   "lng": 31.729034
+  },
+  {
+   "liteapiId": "lp200482",
+   "name": "The St. Regis Amman",
+   "brand": "St. Regis",
+   "city": "Amman",
+   "country": "Jordan",
+   "lat": 31.958057,
+   "lng": 35.878014
+  },
+  {
+   "liteapiId": "lp3f9b2",
+   "name": "The St. Regis Singapore",
+   "brand": "St. Regis",
+   "city": "Singapore",
+   "country": "Singapore",
+   "lat": 1.30571,
+   "lng": 103.826171
+  },
+  {
+   "liteapiId": "lp791b8",
+   "name": "The St. Regis Istanbul",
+   "brand": "St. Regis",
+   "city": "Istanbul",
+   "country": "Turkey",
+   "lat": 41.047472,
+   "lng": 28.992912
+  },
+  {
+   "liteapiId": "lp906b3",
+   "name": "The St. Regis Kuala Lumpur",
+   "brand": "St. Regis",
+   "city": "Kuala Lumpur",
+   "country": "Malaysia",
+   "lat": 3.136959,
+   "lng": 101.689019
+  },
+  {
+   "liteapiId": "lp6165d",
+   "name": "The St. Regis Shenzhen",
+   "brand": "St. Regis",
+   "city": "Shenzhen",
+   "country": "China",
+   "lat": 22.541879,
+   "lng": 114.106354
+  },
+  {
+   "liteapiId": "lp570a2",
+   "name": "The St. Regis Osaka",
+   "brand": "St. Regis",
+   "city": "Osaka",
+   "country": "Japan",
+   "lat": 34.683434,
+   "lng": 135.500981
+  },
+  {
+   "liteapiId": "lp7162a",
+   "name": "The St. Regis Chengdu",
+   "brand": "St. Regis",
+   "city": "Chengdu",
+   "country": "China",
+   "lat": 30.661038,
+   "lng": 104.074425
+  },
+  {
+   "liteapiId": "lp5a22b",
+   "name": "The St. Regis Bangkok",
+   "brand": "St. Regis",
+   "city": "Bangkok",
+   "country": "Thailand",
+   "lat": 13.739343,
+   "lng": 100.540266
+  },
+  {
+   "liteapiId": "lp5d5e1",
+   "name": "The St Regis Shanghai Jingan",
+   "brand": "St. Regis",
+   "city": "Shanghai",
+   "country": "China",
+   "lat": 31.231014,
+   "lng": 121.456309
+  },
+  {
+   "liteapiId": "lp22792",
+   "name": "The St. Regis Florence",
+   "brand": "St. Regis",
+   "city": "Florence",
+   "country": "Italy",
+   "lat": 43.772088,
+   "lng": 11.245071
+  },
+  {
+   "liteapiId": "lp89eba",
+   "name": "The St. Regis Bal Harbour Resort",
+   "brand": "St. Regis",
+   "city": "Miami Beach",
+   "country": "United States",
+   "lat": 25.888302,
+   "lng": -80.122999
+  },
+  {
+   "liteapiId": "lp6557a96d",
+   "name": "The St. Regis Kuwait",
+   "brand": "St. Regis",
+   "city": "Kuwait",
+   "country": "Kuwait",
+   "lat": 29.36157,
+   "lng": 47.96212
+  },
+  {
+   "liteapiId": "lp65585318",
+   "name": "The St. Regis Jakarta",
+   "brand": "St. Regis",
+   "city": "Jakarta",
+   "country": "Indonesia",
+   "lat": -6.20651,
+   "lng": 106.82748
+  },
+  {
+   "liteapiId": "lp5a0ce",
+   "name": "The St. Regis Toronto",
+   "brand": "St. Regis",
+   "city": "Toronto",
+   "country": "Canada",
+   "lat": 43.649914,
+   "lng": -79.380435
+  },
+  {
+   "liteapiId": "lp30f81",
+   "name": "The St. Regis Mardavall Mallorca Resort",
+   "brand": "St. Regis",
+   "city": "Portals Nous",
+   "country": "Spain",
+   "lat": 39.528391,
+   "lng": 2.550952
+  },
+  {
+   "liteapiId": "lp656d3e79",
+   "name": "The St. Regis La Bahia Blanca Resort - Tamuda Bay",
+   "brand": "St. Regis",
+   "city": "Fnidek",
+   "country": "Morocco",
+   "lat": 35.774547,
+   "lng": -5.346533
+  },
+  {
+   "liteapiId": "lp1ad312",
+   "name": "The St. Regis Zhuhai",
+   "brand": "St. Regis",
+   "city": "Zhuhai",
+   "country": "China",
+   "lat": 22.171671,
+   "lng": 113.526641
+  },
+  {
+   "liteapiId": "lp5017e",
+   "name": "St. Regis Deer Valley",
+   "brand": "St. Regis",
+   "city": "Park City",
+   "country": "United States",
+   "lat": 40.638043,
+   "lng": -111.477083
+  },
+  {
+   "liteapiId": "lp656d89e2",
+   "name": "The St. Regis Riyadh",
+   "brand": "St. Regis",
+   "city": "Riyadh",
+   "country": "Saudi Arabia",
+   "lat": 24.667347,
+   "lng": 46.626019
+  },
+  {
+   "liteapiId": "lp5ed9a",
+   "name": "The St. Regis Tianjin",
+   "brand": "St. Regis",
+   "city": "Tianjin",
+   "country": "China",
+   "lat": 39.129295,
+   "lng": 117.198629
+  },
+  {
+   "liteapiId": "lp656ca229",
+   "name": "The St. Regis Chicago",
+   "brand": "St. Regis",
+   "city": "Chicago",
+   "country": "United States",
+   "lat": 41.887543,
+   "lng": -87.61749
+  },
+  {
+   "liteapiId": "lp5fc36",
+   "name": "The St. Regis Sanya Yalong Bay Resort",
+   "brand": "St. Regis",
+   "city": "Sanya",
+   "country": "China",
+   "lat": 18.216173,
+   "lng": 109.616635
+  },
+  {
+   "liteapiId": "lp39832",
+   "name": "The St. Regis San Francisco",
+   "brand": "St. Regis",
+   "city": "San Francisco",
+   "country": "United States",
+   "lat": 37.78598,
+   "lng": -122.401571
+  },
+  {
+   "liteapiId": "lp65574156",
+   "name": "The St. Regis Qingdao",
+   "brand": "St. Regis",
+   "city": "Qingdao",
+   "country": "China",
+   "lat": 36.0565,
+   "lng": 120.3699
+  },
+  {
+   "liteapiId": "lp97396",
+   "name": "The St. Regis Lhasa Resort",
+   "brand": "St. Regis",
+   "city": "Lhasa",
+   "country": "China",
+   "lat": 29.646498,
+   "lng": 91.140953
+  },
+  {
+   "liteapiId": "lp65765ed8",
+   "name": "The St. Regis Longboat Key Resort",
+   "brand": "St. Regis",
+   "city": "Longboat Key",
+   "country": "United States",
+   "lat": 27.351856,
+   "lng": -82.611953
+  },
+  {
+   "liteapiId": "lp671fa",
+   "name": "The Ritz-Carlton Abu Dhabi, Grand Canal",
+   "brand": "The Ritz-Carlton",
+   "city": "Abu Dhabi",
+   "country": "United Arab Emirates",
+   "lat": 24.41173,
+   "lng": 54.48446
+  },
+  {
+   "liteapiId": "lp1dac2",
+   "name": "The Ritz-Carlton, Millenia Singapore",
+   "brand": "The Ritz-Carlton",
+   "city": "Singapore",
+   "country": "Singapore",
+   "lat": 1.290401,
+   "lng": 103.860031
+  },
+  {
+   "liteapiId": "lp22ad4",
+   "name": "The Ritz-Carlton, Kuala Lumpur",
+   "brand": "The Ritz-Carlton",
+   "city": "Kuala Lumpur",
+   "country": "Malaysia",
+   "lat": 3.146804,
+   "lng": 101.715409
+  },
+  {
+   "liteapiId": "lpa2792",
+   "name": "The Ritz-Carlton Jeddah",
+   "brand": "The Ritz-Carlton",
+   "city": "Jeddah",
+   "country": "Saudi Arabia",
+   "lat": 21.524825,
+   "lng": 39.151766
+  },
+  {
+   "liteapiId": "lp60b93",
+   "name": "The Ritz-Carlton, Riyadh",
+   "brand": "The Ritz-Carlton",
+   "city": "Riyadh",
+   "country": "Saudi Arabia",
+   "lat": 24.665816,
+   "lng": 46.630579
+  },
+  {
+   "liteapiId": "lp26ae2a",
+   "name": "The Ritz-Carlton, Perth",
+   "brand": "The Ritz-Carlton",
+   "city": "Perth",
+   "country": "Australia",
+   "lat": -31.958197,
+   "lng": 115.858414
+  },
+  {
+   "liteapiId": "lp65b29",
+   "name": "The Ritz-Carlton, Vienna",
+   "brand": "The Ritz-Carlton",
+   "city": "Vienna",
+   "country": "Austria",
+   "lat": 48.202511,
+   "lng": 16.376112
+  },
+  {
+   "liteapiId": "lp52c67",
+   "name": "The Ritz-Carlton Ras Al Khaimah, Al Wadi Desert",
+   "brand": "The Ritz-Carlton",
+   "city": "Ras al Khaimah",
+   "country": "United Arab Emirates",
+   "lat": 25.584408,
+   "lng": 55.834847
+  },
+  {
+   "liteapiId": "lp380ed",
+   "name": "The Nile Ritz-Carlton, Cairo",
+   "brand": "The Ritz-Carlton",
+   "city": "Cairo",
+   "country": "Egypt",
+   "lat": 30.046078,
+   "lng": 31.232562
+  },
+  {
+   "liteapiId": "lp6557b60b",
+   "name": "The Ritz-Carlton, Amman",
+   "brand": "The Ritz-Carlton",
+   "city": "Amman",
+   "country": "Jordan",
+   "lat": 31.961001,
+   "lng": 35.879872
+  },
+  {
+   "liteapiId": "lp3da85",
+   "name": "Sharq Village & Spa, a Ritz-Carlton Hotel",
+   "brand": "The Ritz-Carlton",
+   "city": "Doha",
+   "country": "Qatar",
+   "lat": 25.284302,
+   "lng": 51.557035
+  },
+  {
+   "liteapiId": "lp5387a",
+   "name": "The Ritz-Carlton Shanghai, Pudong",
+   "brand": "The Ritz-Carlton",
+   "city": "Shanghai",
+   "country": "China",
+   "lat": 31.236215,
+   "lng": 121.501
+  },
+  {
+   "liteapiId": "lp32ee7",
+   "name": "The Ritz-Carlton, Santiago",
+   "brand": "The Ritz-Carlton",
+   "city": "Santiago",
+   "country": "Chile",
+   "lat": -33.416073,
+   "lng": -70.595317
+  },
+  {
+   "liteapiId": "lp30592",
+   "name": "The Ritz-Carlton Jakarta, Mega Kuningan",
+   "brand": "The Ritz-Carlton",
+   "city": "Jakarta",
+   "country": "Indonesia",
+   "lat": -6.228971,
+   "lng": 106.8272
+  },
+  {
+   "liteapiId": "lp6c19d",
+   "name": "The Ritz-Carlton, Chengdu",
+   "brand": "The Ritz-Carlton",
+   "city": "Chengdu",
+   "country": "China",
+   "lat": 30.664056,
+   "lng": 104.06956
+  },
+  {
+   "liteapiId": "lp1ebca",
+   "name": "The Ritz-Carlton Osaka",
+   "brand": "The Ritz-Carlton",
+   "city": "Osaka",
+   "country": "Japan",
+   "lat": 34.698472,
+   "lng": 135.492765
+  },
+  {
+   "liteapiId": "lp6b68b",
+   "name": "The Ritz-Carlton, Bangalore",
+   "brand": "The Ritz-Carlton",
+   "city": "Bangalore",
+   "country": "India",
+   "lat": 12.967601,
+   "lng": 77.601542
+  },
+  {
+   "liteapiId": "lp29de7",
+   "name": "The Ritz-Carlton, New Orleans",
+   "brand": "The Ritz-Carlton",
+   "city": "New Orleans",
+   "country": "United States",
+   "lat": 29.95482,
+   "lng": -90.071178
+  },
+  {
+   "liteapiId": "lp1e675",
+   "name": "The Ritz-Carlton, San Francisco",
+   "brand": "The Ritz-Carlton",
+   "city": "San Francisco",
+   "country": "United States",
+   "lat": 37.79174,
+   "lng": -122.407324
+  },
+  {
+   "liteapiId": "lp3e6e6",
+   "name": "The Ritz-Carlton Jakarta, Pacific Place",
+   "brand": "The Ritz-Carlton",
+   "city": "Jakarta",
+   "country": "Indonesia",
+   "lat": -6.22366,
+   "lng": 106.809781
+  },
+  {
+   "liteapiId": "lp240dec",
+   "name": "The Ritz-Carlton, Pune",
+   "brand": "The Ritz-Carlton",
+   "city": "Pune",
+   "country": "India",
+   "lat": 18.552419,
+   "lng": 73.890245
+  },
+  {
+   "liteapiId": "lp1ab24",
+   "name": "The Ritz-Carlton Atlanta",
+   "brand": "The Ritz-Carlton",
+   "city": "Atlanta",
+   "country": "United States",
+   "lat": 33.758527,
+   "lng": -84.387518
+  },
+  {
+   "liteapiId": "lp59437",
+   "name": "The Ritz-Carlton, Toronto",
+   "brand": "The Ritz-Carlton",
+   "city": "Toronto",
+   "country": "Canada",
+   "lat": 43.645606,
+   "lng": -79.387331
+  },
+  {
+   "liteapiId": "lp6556e8f8",
+   "name": "The Ritz-Carlton, Turks & Caicos",
+   "brand": "The Ritz-Carlton",
+   "city": "Providenciales",
+   "country": "Turks and Caicos Islands",
+   "lat": 21.79991,
+   "lng": -72.168326
+  },
+  {
+   "liteapiId": "lp43dc6",
+   "name": "The Ritz-Carlton, Tysons Corner",
+   "brand": "The Ritz-Carlton",
+   "city": "Mc Lean",
+   "country": "United States",
+   "lat": 38.924393,
+   "lng": -77.223456
+  },
+  {
+   "liteapiId": "lp3b0be",
+   "name": "The Ritz-Carlton Maui, Kapalua",
+   "brand": "The Ritz-Carlton",
+   "city": "Kapalua",
+   "country": "United States",
+   "lat": 20.999816,
+   "lng": -156.655071
+  },
+  {
+   "liteapiId": "lp3cf60",
+   "name": "The Ritz-Carlton, Fort Lauderdale",
+   "brand": "The Ritz-Carlton",
+   "city": "Fort Lauderdale",
+   "country": "United States",
+   "lat": 26.122891,
+   "lng": -80.104172
+  },
+  {
+   "liteapiId": "lp2e58b",
+   "name": "The Ritz-Carlton Bacara, Santa Barbara",
+   "brand": "The Ritz-Carlton",
+   "city": "Goleta",
+   "country": "United States",
+   "lat": 34.433981,
+   "lng": -119.920475
+  },
+  {
+   "liteapiId": "lp3dae2",
+   "name": "The Ritz-Carlton, Tokyo",
+   "brand": "The Ritz-Carlton",
+   "city": "Tokyo",
+   "country": "Japan",
+   "lat": 35.666057,
+   "lng": 139.73117
+  },
+  {
+   "liteapiId": "lp1ddcd",
+   "name": "The Ritz Carlton, Pentagon City",
+   "brand": "The Ritz-Carlton",
+   "city": "Arlington",
+   "country": "United States",
+   "lat": 38.862606,
+   "lng": -77.060246
+  },
+  {
+   "liteapiId": "lp2cc73",
+   "name": "The Ritz-Carlton Orlando, Grande Lakes",
+   "brand": "The Ritz-Carlton",
+   "city": "Orlando",
+   "country": "United States",
+   "lat": 28.405257,
+   "lng": -81.429052
+  },
+  {
+   "liteapiId": "lp1c4dc",
+   "name": "The Ritz-Carlton Hotel de la Paix, Geneva",
+   "brand": "The Ritz-Carlton",
+   "city": "Geneva",
+   "country": "Switzerland",
+   "lat": 46.207915,
+   "lng": 6.14867
+  },
+  {
+   "liteapiId": "lp22ad7",
+   "name": "The Ritz-Carlton, Montreal",
+   "brand": "The Ritz-Carlton",
+   "city": "Montréal",
+   "country": "Canada",
+   "lat": 45.500209,
+   "lng": -73.578041
+  },
+  {
+   "liteapiId": "lp29de8",
+   "name": "The Ritz-Carlton, Philadelphia",
+   "brand": "The Ritz-Carlton",
+   "city": "Philadelphia",
+   "country": "United States",
+   "lat": 39.951222,
+   "lng": -75.164058
+  },
+  {
+   "liteapiId": "lp1cdea",
+   "name": "The Ritz-Carlton, Rancho Mirage",
+   "brand": "The Ritz-Carlton",
+   "city": "Rancho Mirage",
+   "country": "United States",
+   "lat": 33.767403,
+   "lng": -116.457361
+  },
+  {
+   "liteapiId": "lp2f698",
+   "name": "The Ritz-Carlton, Half Moon Bay",
+   "brand": "The Ritz-Carlton",
+   "city": "Half Moon Bay",
+   "country": "United States",
+   "lat": 37.434841,
+   "lng": -122.440358
+  },
+  {
+   "liteapiId": "lp1e227",
+   "name": "The Ritz-Carlton, Marina del Rey",
+   "brand": "The Ritz-Carlton",
+   "city": "Marina Del Rey",
+   "country": "United States",
+   "lat": 33.984324,
+   "lng": -118.450588
+  },
+  {
+   "liteapiId": "lp1e9f4",
+   "name": "The Ritz-Carlton, Amelia Island",
+   "brand": "The Ritz-Carlton",
+   "city": "Fernandina Beach",
+   "country": "United States",
+   "lat": 30.59388,
+   "lng": -81.444447
+  },
+  {
+   "liteapiId": "lp1be75",
+   "name": "The Ritz-Carlton, Denver",
+   "brand": "The Ritz-Carlton",
+   "city": "Denver",
+   "country": "United States",
+   "lat": 39.749619,
+   "lng": -104.991767
+  },
+  {
+   "liteapiId": "lp307ef",
+   "name": "The Ritz-Carlton, Sarasota",
+   "brand": "The Ritz-Carlton",
+   "city": "Sarasota",
+   "country": "United States",
+   "lat": 27.337343,
+   "lng": -82.549097
+  },
+  {
+   "liteapiId": "lp219ea5",
+   "name": "The Ritz-Carlton, Xi'an",
+   "brand": "The Ritz-Carlton",
+   "city": "Xi'an",
+   "country": "China",
+   "lat": 34.224925,
+   "lng": 108.896189
+  },
+  {
+   "liteapiId": "lp3f15c",
+   "name": "The Ritz-Carlton Bal Harbour, Miami",
+   "brand": "The Ritz-Carlton",
+   "city": "Miami Beach",
+   "country": "United States",
+   "lat": 25.898842,
+   "lng": -80.123578
+  },
+  {
+   "liteapiId": "lp29deb",
+   "name": "The Ritz-Carlton, Wolfsburg",
+   "brand": "The Ritz-Carlton",
+   "city": "Wolfsburg",
+   "country": "Germany",
+   "lat": 52.433193,
+   "lng": 10.78998
+  },
+  {
+   "liteapiId": "lp396e1f",
+   "name": "The Ritz-Carlton Rabat, Dar Es Salam",
+   "brand": "The Ritz-Carlton",
+   "city": "Rabat",
+   "country": "Morocco",
+   "lat": 33.918792,
+   "lng": -6.843708
+  },
+  {
+   "liteapiId": "lp2fbf8",
+   "name": "The Ritz-Carlton, Boston",
+   "brand": "The Ritz-Carlton",
+   "city": "Boston",
+   "country": "United States",
+   "lat": 42.353143,
+   "lng": -71.063238
+  },
+  {
+   "liteapiId": "lp19e15",
+   "name": "Four Seasons Hotel Sydney",
+   "brand": "Four Seasons",
+   "city": "Sydney",
+   "country": "Australia",
+   "lat": -33.861654,
+   "lng": 151.207854
+  },
+  {
+   "liteapiId": "lp3de68",
+   "name": "Four Seasons Hotel Alexandria At San Stefano",
+   "brand": "Four Seasons",
+   "city": "Alexandria",
+   "country": "Egypt",
+   "lat": 31.245838,
+   "lng": 29.965864
+  },
+  {
+   "liteapiId": "lp6005d",
+   "name": "Four Seasons Hotel Guangzhou",
+   "brand": "Four Seasons",
+   "city": "Guangzhou",
+   "country": "China",
+   "lat": 23.117931,
+   "lng": 113.323457
+  },
+  {
+   "liteapiId": "lp3280c",
+   "name": "Four Seasons Hotel Riyadh",
+   "brand": "Four Seasons",
+   "city": "Riyadh",
+   "country": "Saudi Arabia",
+   "lat": 24.711915,
+   "lng": 46.675643
+  },
+  {
+   "liteapiId": "lp8d896",
+   "name": "Four Seasons Hotel Casablanca",
+   "brand": "Four Seasons",
+   "city": "Casablanca",
+   "country": "Morocco",
+   "lat": 33.599143,
+   "lng": -7.663549
+  },
+  {
+   "liteapiId": "lpe9d4e",
+   "name": "Four Seasons Hotel Bengaluru at Embassy ONE",
+   "brand": "Four Seasons",
+   "city": "Bangalore",
+   "country": "India",
+   "lat": 13.01978,
+   "lng": 77.58428
+  },
+  {
+   "liteapiId": "lp22763",
+   "name": "Danieli, Venezia, A Four Seasons Hotel",
+   "brand": "Four Seasons",
+   "city": "Venice",
+   "country": "Italy",
+   "lat": 45.433884,
+   "lng": 12.342099
+  },
+  {
+   "liteapiId": "lp3705c",
+   "name": "Four Seasons Hotel Doha",
+   "brand": "Four Seasons",
+   "city": "Doha",
+   "country": "Qatar",
+   "lat": 25.324535,
+   "lng": 51.538947
+  },
+  {
+   "liteapiId": "lp3280b",
+   "name": "Four Seasons Hotel Amman",
+   "brand": "Four Seasons",
+   "city": "Amman",
+   "country": "Jordan",
+   "lat": 31.962057,
+   "lng": 35.881101
+  },
+  {
+   "liteapiId": "lp2c1c8",
+   "name": "Four Seasons Hotel The Westcliff",
+   "brand": "Four Seasons",
+   "city": "Johannesburg",
+   "country": "South Africa",
+   "lat": -26.171087,
+   "lng": 28.0327
+  },
+  {
+   "liteapiId": "lp34119",
+   "name": "Four Seasons Hotel Hampshire",
+   "brand": "Four Seasons",
+   "city": "Winchfield",
+   "country": "United Kingdom",
+   "lat": 51.25786,
+   "lng": -0.894678
+  },
+  {
+   "liteapiId": "lp2dde9",
+   "name": "Four Seasons Hotel Prague",
+   "brand": "Four Seasons",
+   "city": "Prague",
+   "country": "Czech Republic",
+   "lat": 50.087783,
+   "lng": 14.414569
+  },
+  {
+   "liteapiId": "lp65571282",
+   "name": "Four Seasons New Orleans",
+   "brand": "Four Seasons",
+   "city": "New Orleans",
+   "country": "United States",
+   "lat": 29.949838,
+   "lng": -90.063453
+  },
+  {
+   "liteapiId": "lp1fd698",
+   "name": "Four Seasons Hotel One Dalton Street, Boston",
+   "brand": "Four Seasons",
+   "city": "Boston",
+   "country": "United States",
+   "lat": 42.34577,
+   "lng": -71.08401
+  },
+  {
+   "liteapiId": "lp1b824",
+   "name": "Four Seasons Chicago",
+   "brand": "Four Seasons",
+   "city": "Chicago",
+   "country": "United States",
+   "lat": 41.899309,
+   "lng": -87.62518
+  },
+  {
+   "liteapiId": "lp6a5de",
+   "name": "Four Seasons Hotel Shenzhen",
+   "brand": "Four Seasons",
+   "city": "Shenzhen",
+   "country": "China",
+   "lat": 22.532824,
+   "lng": 114.059677
+  },
+  {
+   "liteapiId": "lp5f704",
+   "name": "Four Seasons Baltimore",
+   "brand": "Four Seasons",
+   "city": "Baltimore",
+   "country": "United States",
+   "lat": 39.28253,
+   "lng": -76.602205
+  },
+  {
+   "liteapiId": "lp2787b",
+   "name": "Four Seasons Resort Oahu at Ko Olina",
+   "brand": "Four Seasons",
+   "city": "Kapolei",
+   "country": "United States",
+   "lat": 21.339464,
+   "lng": -158.125148
+  },
+  {
+   "liteapiId": "lp3fd12",
+   "name": "Four Seasons St. Louis",
+   "brand": "Four Seasons",
+   "city": "Saint Louis",
+   "country": "United States",
+   "lat": 38.633383,
+   "lng": -90.184525
+  },
+  {
+   "liteapiId": "lp426f5",
+   "name": "Four Seasons Hotel Seattle",
+   "brand": "Four Seasons",
+   "city": "Seattle",
+   "country": "United States",
+   "lat": 47.607631,
+   "lng": -122.339408
+  },
+  {
+   "liteapiId": "lp1fd64",
+   "name": "Four Seasons Hotel Atlanta",
+   "brand": "Four Seasons",
+   "city": "Atlanta",
+   "country": "United States",
+   "lat": 33.786442,
+   "lng": -84.385359
+  },
+  {
+   "liteapiId": "lp1ef37",
+   "name": "Four Seasons Resort Palm Beach",
+   "brand": "Four Seasons",
+   "city": "Palm Beach",
+   "country": "United States",
+   "lat": 26.618462,
+   "lng": -80.038002
+  },
+  {
+   "liteapiId": "lp57061",
+   "name": "Four Seasons Hotel Denver",
+   "brand": "Four Seasons",
+   "city": "Denver",
+   "country": "United States",
+   "lat": 39.746373,
+   "lng": -104.998464
+  },
+  {
+   "liteapiId": "lp1c17e",
+   "name": "Four Seasons Hotel Houston",
+   "brand": "Four Seasons",
+   "city": "Houston",
+   "country": "United States",
+   "lat": 29.754184,
+   "lng": -95.362595
+  },
+  {
+   "liteapiId": "lp1c19f",
+   "name": "Four Seasons Boston",
+   "brand": "Four Seasons",
+   "city": "Boston",
+   "country": "United States",
+   "lat": 42.352032,
+   "lng": -71.069036
+  },
+  {
+   "liteapiId": "lp3997e",
+   "name": "Four Seasons Hotel Silicon Valley at East Palo Alto",
+   "brand": "Four Seasons",
+   "city": "Palo Alto",
+   "country": "United States",
+   "lat": 37.460328,
+   "lng": -122.142375
+  },
+  {
+   "liteapiId": "lp2a20b",
+   "name": "Four Seasons Resort Scottsdale at Troon North",
+   "brand": "Four Seasons",
+   "city": "Scottsdale",
+   "country": "United States",
+   "lat": 33.73177,
+   "lng": -111.852935
+  },
+  {
+   "liteapiId": "lp6dab6",
+   "name": "Four Seasons Resort Orlando at Walt Disney World Resort",
+   "brand": "Four Seasons",
+   "city": "Orlando",
+   "country": "United States",
+   "lat": 28.402511,
+   "lng": -81.545586
+  },
+  {
+   "liteapiId": "lpc35fb",
+   "name": "Four Seasons Hotel Kuala Lumpur",
+   "brand": "Four Seasons",
+   "city": "Kuala Lumpur",
+   "country": "Malaysia",
+   "lat": 3.157914,
+   "lng": 101.713725
+  },
+  {
+   "liteapiId": "lp1c1fc",
+   "name": "Four Seasons Hotel Austin",
+   "brand": "Four Seasons",
+   "city": "Austin",
+   "country": "United States",
+   "lat": 30.262331,
+   "lng": -97.741976
+  },
+  {
+   "liteapiId": "lp656d2ee5",
+   "name": "Four Seasons Hotel Rabat at Kasr Al Bahr",
+   "brand": "Four Seasons",
+   "city": "Rabat",
+   "country": "Morocco",
+   "lat": 34.020461,
+   "lng": -6.854604
+  },
+  {
+   "liteapiId": "lp52ffc",
+   "name": "Four Seasons Resort Vail",
+   "brand": "Four Seasons",
+   "city": "Vail",
+   "country": "United States",
+   "lat": 39.643408,
+   "lng": -106.379129
+  },
+  {
+   "liteapiId": "lp1de2e",
+   "name": "Four Seasons Resort Rancho Encantado Santa Fe",
+   "brand": "Four Seasons",
+   "city": "Rancho Encantado",
+   "country": "United States",
+   "lat": 35.799755,
+   "lng": -105.921957
+  },
+  {
+   "liteapiId": "lp65b86",
+   "name": "Four Seasons Hotel Beijing",
+   "brand": "Four Seasons",
+   "city": "Beijing",
+   "country": "China",
+   "lat": 39.95016,
+   "lng": 116.466646
+  },
+  {
+   "liteapiId": "lp340ca",
+   "name": "Four Seasons Resort Jackson Hole",
+   "brand": "Four Seasons",
+   "city": "Teton Village",
+   "country": "United States",
+   "lat": 43.589347,
+   "lng": -110.826882
+  },
+  {
+   "liteapiId": "lp4cc58",
+   "name": "Four Seasons Hotel Mumbai",
+   "brand": "Four Seasons",
+   "city": "Mumbai",
+   "country": "India",
+   "lat": 18.994039,
+   "lng": 72.820415
+  },
+  {
+   "liteapiId": "lp426f4",
+   "name": "Four Seasons Hotel Macao",
+   "brand": "Four Seasons",
+   "city": "Cotai",
+   "country": "Macau",
+   "lat": 22.145844,
+   "lng": 113.56358
+  },
+  {
+   "liteapiId": "lp1c176",
+   "name": "Four Seasons Washington DC",
+   "brand": "Four Seasons",
+   "city": "Washington",
+   "country": "United States",
+   "lat": 38.904643,
+   "lng": -77.057349
+  },
+  {
+   "liteapiId": "lp19f84",
+   "name": "Four Seasons Resort The Biltmore Santa Barbara",
+   "brand": "Four Seasons",
+   "city": "Santa Barbara",
+   "country": "United States",
+   "lat": 34.417597,
+   "lng": -119.641934
+  },
+  {
+   "liteapiId": "lp82798",
+   "name": "Conrad Jabal Omar Makkah",
+   "brand": "Conrad",
+   "city": "Makkah",
+   "country": "Saudi Arabia",
+   "lat": 21.419191,
+   "lng": 39.821746
+  },
+  {
+   "liteapiId": "lp1f85b",
+   "name": "Conrad Istanbul Bosphorus",
+   "brand": "Conrad",
+   "city": "Istanbul",
+   "country": "Turkey",
+   "lat": 41.047042,
+   "lng": 29.009088
+  },
+  {
+   "liteapiId": "lp5c6f5",
+   "name": "Conrad Abu Dhabi Etihad Towers",
+   "brand": "Conrad",
+   "city": "Abu Dhabi",
+   "country": "United Arab Emirates",
+   "lat": 24.458327,
+   "lng": 54.321776
+  },
+  {
+   "liteapiId": "lp6556d569",
+   "name": "Conrad Las Vegas At Resorts World",
+   "brand": "Conrad",
+   "city": "Las Vegas",
+   "country": "United States",
+   "lat": 36.134069,
+   "lng": -115.166726
+  },
+  {
+   "liteapiId": "lp68263",
+   "name": "Conrad Dubai",
+   "brand": "Conrad",
+   "city": "Dubai",
+   "country": "United Arab Emirates",
+   "lat": 25.225711822509766,
+   "lng": 55.28412628173828
+  },
+  {
+   "liteapiId": "lp867bc",
+   "name": "Conrad Manila",
+   "brand": "Conrad",
+   "city": "Manila",
+   "country": "Philippines",
+   "lat": 14.532047,
+   "lng": 120.980522
+  },
+  {
+   "liteapiId": "lp3c0b5",
+   "name": "Conrad Shanghai",
+   "brand": "Conrad",
+   "city": "Shanghai",
+   "country": "China",
+   "lat": 31.234337,
+   "lng": 121.476391
+  },
+  {
+   "liteapiId": "lp62a2e",
+   "name": "Conrad Macao",
+   "brand": "Conrad",
+   "city": "Macau",
+   "country": "Macau",
+   "lat": 22.146509,
+   "lng": 113.564386
+  },
+  {
+   "liteapiId": "lp32511",
+   "name": "Conrad Bangkok",
+   "brand": "Conrad",
+   "city": "Bangkok",
+   "country": "Thailand",
+   "lat": 13.738549,
+   "lng": 100.547803
+  },
+  {
+   "liteapiId": "lp60042",
+   "name": "Conrad London St James",
+   "brand": "Conrad",
+   "city": "London",
+   "country": "United Kingdom",
+   "lat": 51.499418,
+   "lng": -0.132993
+  },
+  {
+   "liteapiId": "lp65583f78",
+   "name": "Conrad Rabat Arzana",
+   "brand": "Conrad",
+   "city": "Rabat",
+   "country": "Morocco",
+   "lat": 33.901222,
+   "lng": -6.999917
+  },
+  {
+   "liteapiId": "lp21530",
+   "name": "Conrad Singapore Marina Bay",
+   "brand": "Conrad",
+   "city": "Singapore",
+   "country": "Singapore",
+   "lat": 1.293434,
+   "lng": 103.858432
+  },
+  {
+   "liteapiId": "lp3643b",
+   "name": "Conrad Hong Kong",
+   "brand": "Conrad",
+   "city": "Hong Kong",
+   "country": "Hong Kong",
+   "lat": 22.277131,
+   "lng": 114.165279
+  },
+  {
+   "liteapiId": "lpb1787",
+   "name": "Conrad Bengaluru",
+   "brand": "Conrad",
+   "city": "Bangalore",
+   "country": "India",
+   "lat": 12.975241,
+   "lng": 77.620894
+  },
+  {
+   "liteapiId": "lp656db99a",
+   "name": "Conrad Bahrain Financial Harbour",
+   "brand": "Conrad",
+   "city": "Manama",
+   "country": "Bahrain",
+   "lat": 26.238508,
+   "lng": 50.575826
+  },
+  {
+   "liteapiId": "lp1abe0",
+   "name": "JW Marriott Kuala Lumpur",
+   "brand": "JW Marriott",
+   "city": "Kuala Lumpur",
+   "country": "Malaysia",
+   "lat": 3.147645,
+   "lng": 101.713099
+  },
+  {
+   "liteapiId": "lp376a3",
+   "name": "JW Marriott Hotel Berlin",
+   "brand": "JW Marriott",
+   "city": "Berlin",
+   "country": "Germany",
+   "lat": 52.507403,
+   "lng": 13.363618
+  },
+  {
+   "liteapiId": "lp38fc6",
+   "name": "JW Marriott Mumbai Juhu",
+   "brand": "JW Marriott",
+   "city": "Mumbai",
+   "country": "India",
+   "lat": 19.101958,
+   "lng": 72.826561
+  },
+  {
+   "liteapiId": "lp31c69",
+   "name": "JW Marriott Hotel Cairo",
+   "brand": "JW Marriott",
+   "city": "Cairo",
+   "country": "Egypt",
+   "lat": 30.072149,
+   "lng": 31.433929
+  },
+  {
+   "liteapiId": "lp38fc3",
+   "name": "JW Marriott Hotel Bangkok",
+   "brand": "JW Marriott",
+   "city": "Bangkok",
+   "country": "Thailand",
+   "lat": 13.742142,
+   "lng": 100.552146
+  },
+  {
+   "liteapiId": "lp5a354",
+   "name": "JW Marriott Panama",
+   "brand": "JW Marriott",
+   "city": "Panama City",
+   "country": "Panama",
+   "lat": 8.974607,
+   "lng": -79.507085
+  },
+  {
+   "liteapiId": "lp5b405",
+   "name": "JW Marriott Hotel Chandigarh",
+   "brand": "JW Marriott",
+   "city": "Chandīgarh",
+   "country": "India",
+   "lat": 30.726629,
+   "lng": 76.767016
+  },
+  {
+   "liteapiId": "lp55882",
+   "name": "JW Marriott Indianapolis",
+   "brand": "JW Marriott",
+   "city": "Indianapolis",
+   "country": "United States",
+   "lat": 39.766531,
+   "lng": -86.167547
+  },
+  {
+   "liteapiId": "lp1bf51",
+   "name": "JW Marriott Grosvenor House London",
+   "brand": "JW Marriott",
+   "city": "London",
+   "country": "United Kingdom",
+   "lat": 51.509654,
+   "lng": -0.154436
+  },
+  {
+   "liteapiId": "lp9d949",
+   "name": "JW Marriott Hotel Kolkata",
+   "brand": "JW Marriott",
+   "city": "Kolkata",
+   "country": "India",
+   "lat": 22.548246,
+   "lng": 88.3997
+  },
+  {
+   "liteapiId": "lp655708c4",
+   "name": "Waldorf Astoria Kuwait",
+   "brand": "Waldorf Astoria",
+   "city": "Kuwait",
+   "country": "Kuwait",
+   "lat": 29.302385,
+   "lng": 47.942183
+  },
+  {
+   "liteapiId": "lp6d88d",
+   "name": "Waldorf Astoria Dubai Palm Jumeirah",
+   "brand": "Waldorf Astoria",
+   "city": "Dubai",
+   "country": "United Arab Emirates",
+   "lat": 25.134658813476562,
+   "lng": 55.15041732788086
+  },
+  {
+   "liteapiId": "lp1faa9",
+   "name": "Waldorf Astoria Versailles - Trianon Palace",
+   "brand": "Waldorf Astoria",
+   "city": "Versailles",
+   "country": "France",
+   "lat": 48.810368,
+   "lng": 2.120318
+  },
+  {
+   "liteapiId": "lp68892",
+   "name": "Waldorf Astoria Ras Al Khaimah",
+   "brand": "Waldorf Astoria",
+   "city": "Ras al Khaimah",
+   "country": "United Arab Emirates",
+   "lat": 25.685131072998047,
+   "lng": 55.77383804321289
+  },
+  {
+   "liteapiId": "lp6558954b",
+   "name": "Waldorf Astoria Doha West Bay",
+   "brand": "Waldorf Astoria",
+   "city": "Doha",
+   "country": "Qatar",
+   "lat": 25.327229,
+   "lng": 51.533108
+  },
+  {
+   "liteapiId": "lp4129b",
+   "name": "Waldorf Astoria Cairo Heliopolis",
+   "brand": "Waldorf Astoria",
+   "city": "Cairo",
+   "country": "Egypt",
+   "lat": 30.107071,
+   "lng": 31.365312
+  },
+  {
+   "liteapiId": "lp1b9e7",
+   "name": "Rome Cavalieri, A Waldorf Astoria Hotel",
+   "brand": "Waldorf Astoria",
+   "city": "Rome",
+   "country": "Italy",
+   "lat": 41.918812,
+   "lng": 12.445836
+  },
+  {
+   "liteapiId": "lp6d0e4",
+   "name": "Waldorf Astoria Beijing",
+   "brand": "Waldorf Astoria",
+   "city": "Beijing",
+   "country": "China",
+   "lat": 39.915999,
+   "lng": 116.414036
+  },
+  {
+   "liteapiId": "lp4c753",
+   "name": "The Roosevelt Hotel New Orleans - Waldorf Astoria Hotels & Resorts",
+   "brand": "Waldorf Astoria",
+   "city": "New Orleans",
+   "country": "United States",
+   "lat": 29.953882,
+   "lng": -90.071564
+  },
+  {
+   "liteapiId": "lp6be7e",
+   "name": "Waldorf Astoria Jerusalem",
+   "brand": "Waldorf Astoria",
+   "city": "Jerusalem",
+   "country": "Israel",
+   "lat": 31.777495,
+   "lng": 35.22249
+  },
+  {
+   "liteapiId": "lp4b248",
+   "name": "Waldorf Astoria Orlando - An Official Walt Disney World Hotel",
+   "brand": "Waldorf Astoria",
+   "city": "Orlando",
+   "country": "United States",
+   "lat": 28.353087,
+   "lng": -81.533448
+  },
+  {
+   "liteapiId": "lp64a40",
+   "name": "Waldorf Astoria Panama",
+   "brand": "Waldorf Astoria",
+   "city": "Panama City",
+   "country": "Panama",
+   "lat": 8.976761,
+   "lng": -79.524906
+  },
+  {
+   "liteapiId": "lp3fd32",
+   "name": "1 Hotel South Beach",
+   "brand": "1 Hotels",
+   "city": "Miami Beach",
+   "country": "United States",
+   "lat": 25.799316,
+   "lng": -80.127505
+  },
+  {
+   "liteapiId": "lp94214",
+   "name": "1 Hotel Brooklyn Bridge",
+   "brand": "1 Hotels",
+   "city": "Brooklyn",
+   "country": "United States",
+   "lat": 40.701697,
+   "lng": -73.995777
+  },
+  {
+   "liteapiId": "lp65576337",
+   "name": "1 Hotel Nashville",
+   "brand": "1 Hotels",
+   "city": "Nashville",
+   "country": "United States",
+   "lat": 36.157269,
+   "lng": -86.780108
+  },
+  {
+   "liteapiId": "lp758a1",
+   "name": "1 Hotel Central Park",
+   "brand": "1 Hotels",
+   "city": "New York",
+   "country": "United States",
+   "lat": 40.764832,
+   "lng": -73.976823
+  },
+  {
+   "liteapiId": "lp72d85",
+   "name": "1 Hotel Toronto",
+   "brand": "1 Hotels",
+   "city": "Toronto",
+   "country": "Canada",
+   "lat": 43.64283,
+   "lng": -79.401743
+  },
+  {
+   "liteapiId": "lp3b48b",
+   "name": "1 Hotel Seattle",
+   "brand": "1 Hotels",
+   "city": "Seattle",
+   "country": "United States",
+   "lat": 47.617848,
+   "lng": -122.338013
+  },
+  {
+   "liteapiId": "lp33b44",
+   "name": "1 Hotel Copenhagen",
+   "brand": "1 Hotels",
+   "city": "Copenhagen",
+   "country": "Denmark",
+   "lat": 55.680705,
+   "lng": 12.571921
+  },
+  {
+   "liteapiId": "lp34f87",
+   "name": "Pendry Chicago",
+   "brand": "Pendry",
+   "city": "Chicago",
+   "country": "United States",
+   "lat": 41.886574,
+   "lng": -87.62482
+  },
+  {
+   "liteapiId": "lp9aa02",
+   "name": "Pendry San Diego",
+   "brand": "Pendry",
+   "city": "San Diego",
+   "country": "United States",
+   "lat": 32.709395,
+   "lng": -117.159466
+  },
+  {
+   "liteapiId": "lpa2aa8",
+   "name": "Sagamore Pendry Baltimore",
+   "brand": "Pendry",
+   "city": "Baltimore",
+   "country": "United States",
+   "lat": 39.281718,
+   "lng": -76.592047
+  },
+  {
+   "liteapiId": "lp655812e1",
+   "name": "Pendry Washington DC - The Wharf",
+   "brand": "Pendry",
+   "city": "Washington",
+   "country": "United States",
+   "lat": 38.877565,
+   "lng": -77.022411
+  },
+  {
+   "liteapiId": "lp1c1cd",
+   "name": "Pendry Newport Beach",
+   "brand": "Pendry",
+   "city": "Newport Beach",
+   "country": "United States",
+   "lat": 33.619833,
+   "lng": -117.875598
+  },
+  {
+   "liteapiId": "lp65571c84",
+   "name": "Pendry Park City",
+   "brand": "Pendry",
+   "city": "Park City",
+   "country": "United States",
+   "lat": 40.68375,
+   "lng": -111.55646
+  },
+  {
+   "liteapiId": "lp1b57bf",
+   "name": "Nobu Hotel Los Cabos",
+   "brand": "Nobu Hotels",
+   "city": "Cabo San Lucas",
+   "country": "Mexico",
+   "lat": 22.896977,
+   "lng": -109.982345
+  },
+  {
+   "liteapiId": "lp37911",
+   "name": "The Langham Melbourne",
+   "brand": "Langham",
+   "city": "Melbourne",
+   "country": "Australia",
+   "lat": -37.820785,
+   "lng": 144.966118
+  },
+  {
+   "liteapiId": "lp32b14",
+   "name": "The Langham Sydney",
+   "brand": "Langham",
+   "city": "Sydney",
+   "country": "Australia",
+   "lat": -33.860522,
+   "lng": 151.2036
+  },
+  {
+   "liteapiId": "lp6530f",
+   "name": "The Langham, Shenzhen",
+   "brand": "Langham",
+   "city": "Shenzhen",
+   "country": "China",
+   "lat": 22.536884,
+   "lng": 114.020888
+  },
+  {
+   "liteapiId": "lp1e911",
+   "name": "The Langham Huntington, Pasadena",
+   "brand": "Langham",
+   "city": "Pasadena",
+   "country": "United States",
+   "lat": 34.120842,
+   "lng": -118.133293
+  },
+  {
+   "liteapiId": "lp753b1",
+   "name": "Langham Place Xiamen",
+   "brand": "Langham",
+   "city": "Xiamen",
+   "country": "China",
+   "lat": 24.50635,
+   "lng": 118.178034
+  },
+  {
+   "liteapiId": "lp6f6fa",
+   "name": "Langham Place, Guangzhou",
+   "brand": "Langham",
+   "city": "Guangzhou",
+   "country": "China",
+   "lat": 23.099493,
+   "lng": 113.3515
+  },
+  {
+   "liteapiId": "lp39a98",
+   "name": "Rosewood Inn of the Anasazi",
+   "brand": "Rosewood",
+   "city": "Santa Fe",
+   "country": "United States",
+   "lat": 35.688042,
+   "lng": -105.937411
+  },
+  {
+   "liteapiId": "lp21537",
+   "name": "Rosewood Mansion on Turtle Creek",
+   "brand": "Rosewood",
+   "city": "Dallas",
+   "country": "United States",
+   "lat": 32.804299,
+   "lng": -96.80732
+  },
+  {
+   "liteapiId": "lp4b5e6",
+   "name": "Rosewood Sand Hill",
+   "brand": "Rosewood",
+   "city": "Menlo Park",
+   "country": "United States",
+   "lat": 37.419806,
+   "lng": -122.212982
+  },
+  {
+   "liteapiId": "lp65583856",
+   "name": "Six Senses Crans-Montana",
+   "brand": "Six Senses",
+   "city": "Crans-Montana",
+   "country": "Switzerland",
+   "lat": 46.308115,
+   "lng": 7.465607
+  },
+  {
+   "liteapiId": "lp6573161e",
+   "name": "Six Senses Southern Dunes, The Red Sea",
+   "brand": "Six Senses",
+   "city": "Khuff",
+   "country": "Saudi Arabia",
+   "lat": 25.379732,
+   "lng": 37.333463
+  },
+  {
+   "liteapiId": "lp555a1",
+   "name": "Mandarin Oriental Al Faisaliah, Riyadh",
+   "brand": "Mandarin Oriental",
+   "city": "Riyadh",
+   "country": "Saudi Arabia",
+   "lat": 24.689458,
+   "lng": 46.684628
+  },
+  {
+   "liteapiId": "lp39ecc",
+   "name": "Mandarin Oriental, Santiago",
+   "brand": "Mandarin Oriental",
+   "city": "Santiago",
+   "country": "Chile",
+   "lat": -33.404231,
+   "lng": -70.583484
+  },
+  {
+   "liteapiId": "lp1c4dd",
+   "name": "Mandarin Oriental, Geneva",
+   "brand": "Mandarin Oriental",
+   "city": "Geneva",
+   "country": "Switzerland",
+   "lat": 46.205551,
+   "lng": 6.141076
+  },
+  {
+   "liteapiId": "lp67ebf",
+   "name": "Mandarin Oriental, Guangzhou",
+   "brand": "Mandarin Oriental",
+   "city": "Guangzhou",
+   "country": "China",
+   "lat": 23.134714,
+   "lng": 113.333413
+  },
+  {
+   "liteapiId": "lp7c848",
+   "name": "Mandarin Oriental, Taipei",
+   "brand": "Mandarin Oriental",
+   "city": "Taipei",
+   "country": "Taiwan",
+   "lat": 25.055302,
+   "lng": 121.548696
+  },
+  {
+   "liteapiId": "lp8a395",
+   "name": "Mandarin Oriental, Barcelona",
+   "brand": "Mandarin Oriental",
+   "city": "Barcelona",
+   "country": "Spain",
+   "lat": 41.391089,
+   "lng": 2.166581
+  },
+  {
+   "liteapiId": "lp55ce1",
+   "name": "Mandarin Oriental, Macau",
+   "brand": "Mandarin Oriental",
+   "city": "Macau",
+   "country": "Macau",
+   "lat": 22.183997,
+   "lng": 113.547006
+  },
+  {
+   "liteapiId": "lp2a9aa",
+   "name": "Mandarin Oriental, Miami",
+   "brand": "Mandarin Oriental",
+   "city": "Miami",
+   "country": "United States",
+   "lat": 25.76533,
+   "lng": -80.1853
+  },
+  {
+   "liteapiId": "lp3278e",
+   "name": "Mandarin Oriental Palace, Luzern",
+   "brand": "Mandarin Oriental",
+   "city": "Luzern",
+   "country": "Switzerland",
+   "lat": 47.055235,
+   "lng": 8.319756
+  },
+  {
+   "liteapiId": "lp4282e",
+   "name": "Mandarin Oriental, Boston",
+   "brand": "Mandarin Oriental",
+   "city": "Boston",
+   "country": "United States",
+   "lat": 42.348803,
+   "lng": -71.081719
+  },
+  {
+   "liteapiId": "lp3ddb8",
+   "name": "Mandarin Oriental, Prague",
+   "brand": "Mandarin Oriental",
+   "city": "Prague",
+   "country": "Czech Republic",
+   "lat": 50.08532,
+   "lng": 14.405316
+  },
+  {
+   "liteapiId": "lp5feb0",
+   "name": "Mandarin Oriental Conservatorium, Amsterdam",
+   "brand": "Mandarin Oriental",
+   "city": "Amsterdam",
+   "country": "Netherlands",
+   "lat": 52.358587,
+   "lng": 4.878488
+  }
+ ]
+}

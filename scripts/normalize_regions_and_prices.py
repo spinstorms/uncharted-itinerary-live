@@ -103,6 +103,7 @@ COUNTRY_TO_MACRO_REGION: dict[str, str] = {
     "UAE": "Middle East",
     "Oman": "Middle East",
     "Qatar": "Middle East",
+    "Kuwait": "Middle East",
     "Saudi Arabia": "Middle East",
     "Jordan": "Middle East",
     "Bahrain": "Middle East",

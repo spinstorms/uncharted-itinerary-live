@@ -1,0 +1,27 @@
+name: Add approved expansion batch
+
+# Adds the hotels in data/expansion-batch1.json (approved by Oliver) to Supabase. Free: no paid API is called here.
+on:
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Only show what would be added"
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+jobs:
+  add:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Add the batch
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
+        run: python3 scripts/add_expansion_batch.py ${{ inputs.dry_run && '--dry-run' || '' }}
