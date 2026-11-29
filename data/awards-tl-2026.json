@@ -1,0 +1,860 @@
+{
+ "source": "https://www.travelandleisure.com/worlds-best-awards-top-100-hotels-in-the-world-11952519",
+ "award_body": "Travel + Leisure World's Best Awards",
+ "year": "2026",
+ "published": "2026-07-07",
+ "hotels": [
+  {
+   "rank": 1,
+   "name": "Patina Osaka",
+   "published": "OSAKA, JAPAN",
+   "honours": "NO. 1 CITY HOTEL IN ASIA",
+   "property": "patina-osaka"
+  },
+  {
+   "rank": 2,
+   "name": "Baros Maldives",
+   "published": "MALÉ, MALDIVES",
+   "honours": "NO. 1 RESORT IN ASIA",
+   "new": {
+    "city": "Malé Atoll",
+    "country": "Maldives",
+    "brand": ""
+   }
+  },
+  {
+   "rank": 3,
+   "name": "Joali Maldives",
+   "published": "RAA ATOLL, MALDIVES",
+   "honours": "NO. 2 RESORT IN ASIA",
+   "property": "joali-maldives"
+  },
+  {
+   "rank": 4,
+   "name": "Lion Sands Game Reserve",
+   "published": "SABI SAND GAME RESERVE, SOUTH AFRICA",
+   "honours": "NO. 1 SAFARI LODGE IN AFRICA",
+   "new": {
+    "city": "Sabi Sand Game Reserve",
+    "country": "South Africa",
+    "brand": ""
+   }
+  },
+  {
+   "rank": 5,
+   "name": "Capella Ubud, Bali",
+   "published": "BALI, INDONESIA",
+   "honours": "NO. 3 RESORT IN ASIA · NO. 1 RESORT IN INDONESIA",
+   "property": "capella-ubud"
+  },
+  {
+   "rank": 6,
+   "name": "Ta'aktana, a Luxury Collection Resort & Spa, Labuan Bajo",
+   "published": "LABUAN BAJO, INDONESIA",
+   "honours": "NO. 4 RESORT IN ASIA · NO. 2 RESORT IN INDONESIA",
+   "property": "taaktana-labuan-bajo"
+  },
+  {
+   "rank": 7,
+   "name": "The Singular Patagonia",
+   "published": "PUERTO BORIES, CHILE",
+   "honours": "NO. 1 RESORT IN SOUTH AMERICA",
+   "property": "the-singular-patagonia"
+  },
+  {
+   "rank": 8,
+   "name": "Castiglion del Bosco, a Rosewood Hotel",
+   "published": "MONTALCINO, ITALY",
+   "honours": "NO. 1 RESORT IN ITALY, NO. 1 RESORT IN EUROPE",
+   "property": "rosewood-castiglion-del-bosco"
+  },
+  {
+   "rank": 8,
+   "name": "Waldorf Astoria Maldives Ithaafushi",
+   "published": "SOUTH MALÉ ATOLL, MALDIVES",
+   "honours": "NO. 5 RESORT IN ASIA",
+   "property": "waldorf-astoria-maldives"
+  },
+  {
+   "rank": 10,
+   "name": "The Ritz-Carlton, Bali",
+   "published": "BALI, INDONESIA",
+   "honours": "NO. 6 RESORT IN ASIA · NO. 3 RESORT IN INDONESIA",
+   "property": "ritz-carlton-bali"
+  },
+  {
+   "rank": 11,
+   "name": "Mandarin Oriental, Bangkok",
+   "published": "BANGKOK, THAILAND",
+   "honours": "NO. 2 CITY HOTEL IN ASIA · NO. 1 CITY HOTEL IN BANGKOK",
+   "property": "mandarin-oriental-bangkok"
+  },
+  {
+   "rank": 12,
+   "name": "La Mamounia",
+   "published": "MARRAKESH, MOROCCO",
+   "honours": "NO. 1 CITY HOTEL IN NORTH AFRICA AND THE MIDDLE EAST",
+   "property": "la-mamounia-marrakech"
+  },
+  {
+   "rank": 13,
+   "name": "Raffles Bali",
+   "published": "BALI, INDONESIA",
+   "honours": "NO. 7 RESORT IN ASIA · NO. 4 RESORT IN INDONESIA",
+   "property": "raffles-bali"
+  },
+  {
+   "rank": 14,
+   "name": "The Mulia",
+   "published": "BALI, INDONESIA",
+   "honours": "NO. 8 RESORT IN ASIA · NO. 5 RESORT IN INDONESIA",
+   "new": {
+    "city": "Nusa Dua, Bali",
+    "country": "Indonesia",
+    "brand": ""
+   }
+  },
+  {
+   "rank": 15,
+   "name": "Elewana The Manor at Ngorongoro",
+   "published": "NGORONGORO CONSERVATION AREA. TANZANIA",
+   "honours": "NO. 2 SAFARI LODGE IN AFRICA",
+   "new": {
+    "city": "Ngorongoro Conservation Area",
+    "country": "Tanzania",
+    "brand": "Elewana"
+   }
+  },
+  {
+   "rank": 16,
+   "name": "Six Senses Crans-Montana",
+   "published": "CRANS-MONTANA, SWITZERLAND",
+   "honours": "NO. 2 RESORT IN EUROPE",
+   "property": "lite:lp65583856"
+  },
+  {
+   "rank": 17,
+   "name": "Vakkaru Maldives",
+   "published": "VAKKARU ISLAND, MALDIVES",
+   "honours": "NO. 9 RESORT IN ASIA",
+   "property": "vakkaru-maldives"
+  },
+  {
+   "rank": 18,
+   "name": "Estancia Vik José Ignacio",
+   "published": "JOSÉ IGNACIO, URUGUAY",
+   "honours": "NO. 2 RESORT IN SOUTH AMERICA",
+   "new": {
+    "city": "José Ignacio",
+    "country": "Uruguay",
+    "brand": ""
+   }
+  },
+  {
+   "rank": 19,
+   "name": "Appellation Healdsburg",
+   "published": "HEALDSBURG, CALIFORNIA",
+   "honours": "NO. 1 RESORT IN THE CONTINENTAL U.S. · NO. 1 RESORT IN CALIFORNIA",
+   "new": {
+    "city": "Healdsburg, California",
+    "country": "United States",
+    "brand": ""
+   }
+  },
+  {
+   "rank": 19,
+   "name": "The Oberoi, Mumbai",
+   "published": "MUMBAI, INDIA",
+   "honours": "NO. 3 CITY HOTEL IN ASIA · NO. 1 CITY HOTEL IN INDIA",
+   "property": "the-oberoi-mumbai"
+  },
+  {
+   "rank": 21,
+   "name": "Six Senses Yao Noi",
+   "published": "YAO NOI, THAILAND",
+   "honours": "NO. 10 RESORT IN ASIA · NO. 1 RESORT IN THAILAND",
+   "property": "six-senses-yao-noi"
+  },
+  {
+   "rank": 22,
+   "name": "Elewana Serengeti Migration Camp",
+   "published": "SERENGETI NATIONAL PARK, TANZANIA",
+   "honours": "NO. 3 SAFARI LODGE IN AFRICA",
+   "new": {
+    "city": "Serengeti National Park",
+    "country": "Tanzania",
+    "brand": "Elewana"
+   }
+  },
+  {
+   "rank": 22,
+   "name": "Il Sereno Lago di Como",
+   "published": "TORNO, ITALY",
+   "honours": "NO. 3 RESORT IN EUROPE · NO. 2 RESORT IN ITALY",
+   "property": "il-sereno"
+  },
+  {
+   "rank": 24,
+   "name": "Fouquet’s Saint-Barth",
+   "published": "GUSTAVIA, ST. BART'S",
+   "honours": "NO. 1 RESORT IN THE CARIBBEAN, BERMUDA, BAHAMAS",
+   "new": {
+    "city": "Gustavia",
+    "country": "Saint Barthélemy",
+    "brand": ""
+   }
+  },
+  {
+   "rank": 24,
+   "name": "Rosewood Miramar Beach",
+   "published": "MONTECITO, CALIFORNIA",
+   "honours": "NO. 2 RESORT IN THE CONTINENTAL U.S. · NO. 2 RESORT IN CALIFORNIA",
+   "property": "rosewood-miramar-beach"
+  },
+  {
+   "rank": 26,
+   "name": "Jumeirah Bali",
+   "published": "BALI, INDONESIA",
+   "honours": "NO. 11 RESORT IN ASIA",
+   "property": "jumana-bali-ungasan"
+  },
+  {
+   "rank": 27,
+   "name": "EQ",
+   "published": "KUALA LUMPUR, MALAYSIA",
+   "honours": "NO. 4 CITY HOTEL IN ASIA",
+   "new": {
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "brand": ""
+   }
+  },
+  {
+   "rank": 28,
+   "name": "Nayara Tented Camp",
+   "published": "ARENAL VOLCANO NATIONAL PARK, COSTA RICA",
+   "honours": "NO. 1 RESORT IN CENTRAL AMERICA",
+   "property": "nayara-tented-camp-costa-rica"
+  },
+  {
+   "rank": 29,
+   "name": "Regent Hong Kong",
+   "published": "HONG KONG, CHINA",
+   "honours": "NO. 5 CITY HOTEL IN ASIA",
+   "property": "regent-hong-kong"
+  },
+  {
+   "rank": 30,
+   "name": "The Lodge at Blue Sky, Auberge Collection",
+   "published": "PARK CITY, UTAH",
+   "honours": "NO. 3 RESORT IN THE CONTINENTAL U.S. · NO. 1 RESORT IN UTAH",
+   "property": "the-lodge-at-blue-sky-auberge-resorts-collection"
+  },
+  {
+   "rank": 31,
+   "name": "Alila Villas Uluwatu",
+   "published": "BALI, INDONESIA",
+   "honours": "NO. 12 RESORT IN ASIA",
+   "property": "alila-villas-uluwatu"
+  },
+  {
+   "rank": 31,
+   "name": "Four Seasons Resort Tamarindo, Mexico",
+   "published": "JALISCO, MEXICO",
+   "honours": "NO. 1 RESORT IN MEXICO",
+   "property": "four-seasons-tamarindo"
+  },
+  {
+   "rank": 33,
+   "name": "Hotel Belmar",
+   "published": "MONTEVERDE, COSTA RICA",
+   "honours": "NO. 2 RESORT IN CENTRAL AMERICA",
+   "new": {
+    "city": "Monteverde",
+    "country": "Costa Rica",
+    "brand": ""
+   }
+  },
+  {
+   "rank": 34,
+   "name": "Mandarin Oriental, Shenzhen",
+   "published": "SHENZHEN, CHINA",
+   "honours": "NO. 6 CITY HOTEL IN ASIA",
+   "property": "mandarin-oriental-shenzhen"
+  },
+  {
+   "rank": 35,
+   "name": "Cape Cadogan Boutique Hotel",
+   "published": "CAPE TOWN, SOUTH AFRICA",
+   "honours": "NO. 1 CITY HOTEL IN AFRICA",
+   "new": {
+    "city": "Cape Town",
+    "country": "South Africa",
+    "brand": ""
+   }
+  },
+  {
+   "rank": 35,
+   "name": "Xigera Safari Lodge",
+   "published": "OKAVANGO DELTA, BOTSWANA",
+   "honours": "NO. 4 SAFARI LODGE IN AFRICA",
+   "property": "xigera-safari-lodge-botswana"
+  },
+  {
+   "rank": 37,
+   "name": "Anantara Golden Triangle Elephant Camp & Resort",
+   "published": "CHIANG RAI, THAILAND",
+   "honours": "NO. 13 RESORT IN ASIA · NO. 2 RESORT IN THAILAND",
+   "property": "anantara-golden-triangle-elephant-camp-and-resort"
+  },
+  {
+   "rank": 37,
+   "name": "Susurros del Corazón, Auberge Collection",
+   "published": "PUNTA DE MITA, MEXICO",
+   "honours": "NO. 2 RESORT IN MEXICO",
+   "property": "susurros-del-corazon-auberge"
+  },
+  {
+   "rank": 39,
+   "name": "Awasi Atacama",
+   "published": "SAN PEDRO DE ATACAMA, CHILE",
+   "honours": "NO. 3 RESORT IN SOUTH AMERICA",
+   "property": "awasi-atacama-chile"
+  },
+  {
+   "rank": 39,
+   "name": "Rosewood Bangkok",
+   "published": "BANGKOK, THAILAND",
+   "honours": "NO. 7 CITY HOTEL IN ASIA · NO. 2 CITY HOTEL IN BANGKOK",
+   "property": "rosewood-bangkok"
+  },
+  {
+   "rank": 41,
+   "name": "The Nai Harn",
+   "published": "PHUKET, THAILAND",
+   "honours": "NO. 3 RESORT IN THAILAND",
+   "new": {
+    "city": "Phuket",
+    "country": "Thailand",
+    "brand": ""
+   }
+  },
+  {
+   "rank": 42,
+   "name": "Chiang Mai Marriott Hotel",
+   "published": "CHIANG MAI, THAILAND",
+   "honours": "NO. 8 CITY HOTEL IN ASIA",
+   "new": {
+    "city": "Chiang Mai",
+    "country": "Thailand",
+    "brand": "Marriott"
+   }
+  },
+  {
+   "rank": 43,
+   "name": "Tokoriki Island Resort",
+   "published": "TOKORIKI ISLAND, FIJI",
+   "honours": "NO. 1 RESORT IN THE SOUTH PACIFIC",
+   "new": {
+    "city": "Tokoriki Island",
+    "country": "Fiji",
+    "brand": ""
+   }
+  },
+  {
+   "rank": 44,
+   "name": "Zadun Los Cabos, a Ritz-Carlton Reserve",
+   "published": "SAN JOSÉ DEL CABO, MEXICO",
+   "honours": "NO. 3 RESORT IN MEXICO",
+   "property": "zadun-ritz-carlton-reserve"
+  },
+  {
+   "rank": 45,
+   "name": "Mandapa, a Ritz-Carlton Reserve",
+   "published": "BALI, INDONESIA",
+   "honours": "NO. 14 RESORT IN ASIA",
+   "property": "mandapa-ubud"
+  },
+  {
+   "rank": 46,
+   "name": "Bahia Vik José Ignacio",
+   "published": "JOSÉ IGNACIO, URUGUAY",
+   "honours": "",
+   "new": {
+    "city": "José Ignacio",
+    "country": "Uruguay",
+    "brand": ""
+   }
+  },
+  {
+   "rank": 47,
+   "name": "Raffles Hotel Le Royal",
+   "published": "PHNOM PENH, CAMBODIA",
+   "honours": "NO. 9 CITY HOTEL IN ASIA",
+   "new": {
+    "city": "Phnom Penh",
+    "country": "Cambodia",
+    "brand": "Raffles"
+   }
+  },
+  {
+   "rank": 47,
+   "name": "Rosewood Villa Magna",
+   "published": "MADRID, SPAIN",
+   "honours": "NO. 1 CITY HOTEL IN MADRID · NO. 1 CITY HOTEL IN EUROPE",
+   "property": "rosewood-villa-magna-madrid"
+  },
+  {
+   "rank": 47,
+   "name": "Tensing Pen",
+   "published": "NEGRIL, JAMAICA",
+   "honours": "NO. 2 RESORT IN THE CARIBBEAN, BERMUDA, BAHAMAS",
+   "new": {
+    "city": "Negril",
+    "country": "Jamaica",
+    "brand": ""
+   }
+  },
+  {
+   "rank": 50,
+   "name": "Regent Beijing",
+   "published": "BEIJING, CHINA",
+   "honours": "NO. 10 CITY HOTEL IN ASIA",
+   "new": {
+    "city": "Beijing",
+    "country": "China",
+    "brand": "Regent"
+   }
+  },
+  {
+   "rank": 51,
+   "name": "Four Seasons Resort Palm Beach",
+   "published": "PALM BEACH, FLORIDA",
+   "honours": "NO. 4 RESORT IN THE CONTINENTAL U.S. · NO. 1 RESORT IN FLORIDA",
+   "property": "lite:lp1ef37"
+  },
+  {
+   "rank": 52,
+   "name": "Hotel Albatross",
+   "published": "OCEAN GROVE, NEW JERSEY",
+   "honours": "NO. 1 INN IN THE CONTINENTAL U.S.",
+   "new": {
+    "city": "Ocean Grove, New Jersey",
+    "country": "United States",
+    "brand": ""
+   }
+  },
+  {
+   "rank": 53,
+   "name": "Cap Karoso",
+   "published": "SUMBA, INDONESIA",
+   "honours": "NO. 15 RESORT IN ASIA",
+   "property": "cap-karoso-sumba"
+  },
+  {
+   "rank": 53,
+   "name": "Upper House Shanghai",
+   "published": "SHANGHAI, CHINA",
+   "honours": "NO. 11 CITY HOTEL IN ASIA",
+   "property": "the-middle-house-shanghai"
+  },
+  {
+   "rank": 55,
+   "name": "XV Beacon",
+   "published": "BOSTON, MASSACHUSETTS",
+   "honours": "NO. 1 CITY HOTEL IN THE CONTINENTAL U.S. · NO. 1 CITY HOTEL IN BOSTON",
+   "new": {
+    "city": "Boston, Massachusetts",
+    "country": "United States",
+    "brand": ""
+   }
+  },
+  {
+   "rank": 56,
+   "name": "Quisisana Resort",
+   "published": "LOVELL, MAINE",
+   "honours": "NO. 5 RESORT IN THE CONTINENTAL U.S. · NO. 1 RESORT IN NEW ENGLAND",
+   "new": {
+    "city": "Lovell, Maine",
+    "country": "United States",
+    "brand": ""
+   }
+  },
+  {
+   "rank": 56,
+   "name": "The St. Regis Bali Resort",
+   "published": "BALI, INDONESIA",
+   "honours": "",
+   "property": "st-regis-bali"
+  },
+  {
+   "rank": 58,
+   "name": "Ayana Resort Bali",
+   "published": "BALI, INDONESIA",
+   "honours": "",
+   "new": {
+    "city": "Bali",
+    "country": "Indonesia",
+    "brand": ""
+   }
+  },
+  {
+   "rank": 58,
+   "name": "Chatrium Grand Bangkok",
+   "published": "BANGKOK, THAILAND",
+   "honours": "NO. 12 CITY HOTEL IN ASIA · NO. 3 CITY HOTEL IN BANGKOK",
+   "new": {
+    "city": "Bangkok",
+    "country": "Thailand",
+    "brand": ""
+   }
+  },
+  {
+   "rank": 58,
+   "name": "Grand Hotel Excelsior Vittoria",
+   "published": "SORRENTO, ITALY",
+   "honours": "NO. 4 RESORT IN EUROPE · NO. 3 RESORT IN ITALY",
+   "new": {
+    "city": "Sorrento",
+    "country": "Italy",
+    "brand": ""
+   }
+  },
+  {
+   "rank": 58,
+   "name": "Mandarin Oriental, Paris",
+   "published": "PARIS, FRANCE",
+   "honours": "NO. 2 CITY HOTEL IN EUROPE",
+   "property": "mandarin-oriental-paris"
+  },
+  {
+   "rank": 58,
+   "name": "Regent Phu Quoc",
+   "published": "PHU QUOC, VIETNAM",
+   "honours": "NO. 1 RESORT IN SOUTHEAST ASIA",
+   "property": "regent-phu-quoc"
+  },
+  {
+   "rank": 58,
+   "name": "The Ritz-Carlton Bal Harbour, Miami",
+   "published": "BAL HARBOUR, FLORIDA",
+   "honours": "NO. 6 RESORT IN THE CONTINENTAL U.S. · NO. 1 RESORT IN GREATER MIAMI",
+   "property": "lite:lp3f15c"
+  },
+  {
+   "rank": 64,
+   "name": "Gibb's Farm",
+   "published": "KARATU, TANZANIA",
+   "honours": "NO. 5 SAFARI LODGE IN AFRICA",
+   "new": {
+    "city": "Karatu",
+    "country": "Tanzania",
+    "brand": ""
+   }
+  },
+  {
+   "rank": 65,
+   "name": "Sofitel Barú Cartagena Beach Resort",
+   "published": "ISLA BARÚ, COLOMBIA",
+   "honours": "NO. 5 RESORT IN SOUTH AMERICA",
+   "new": {
+    "city": "Isla Barú, Cartagena",
+    "country": "Colombia",
+    "brand": "Sofitel"
+   }
+  },
+  {
+   "rank": 66,
+   "name": "Awasi Santa Catarina",
+   "published": "SANTA CATERINA, BRAZIL",
+   "honours": "NO. 6 RESORT IN SOUTH AMERICA",
+   "property": "awasi-santa-catarina"
+  },
+  {
+   "rank": 66,
+   "name": "Virunga Lodge",
+   "published": "VOLCANOES NATIONAL PARK, RWANDA",
+   "honours": "NO. 6 SAFARI LODGE IN AFRICA",
+   "new": {
+    "city": "Volcanoes National Park",
+    "country": "Rwanda",
+    "brand": ""
+   }
+  },
+  {
+   "rank": 68,
+   "name": "Rosewood Luang Prabang",
+   "published": "NAUEA VILLAGE, LAOS",
+   "honours": "NO. 2 RESORT IN SOUTHEAST ASIA",
+   "property": "rosewood-luang-prabang"
+  },
+  {
+   "rank": 68,
+   "name": "Shangri-La Boracay",
+   "published": "BORACAY, PHILIPPINES",
+   "honours": "NO. 3 RESORT IN SOUTHEAST ASIA",
+   "new": {
+    "city": "Boracay",
+    "country": "Philippines",
+    "brand": "Shangri-La"
+   }
+  },
+  {
+   "rank": 70,
+   "name": "Mashpi Lodge",
+   "published": "MASHPI, ECUADOR",
+   "honours": "NO. 7 RESORT IN SOUTH AMERICA",
+   "property": "mashpi-lodge"
+  },
+  {
+   "rank": 71,
+   "name": "Collegio alla Querce, Auberge Collection",
+   "published": "FLORENCE, ITALY",
+   "honours": "NO. 3 CITY HOTEL IN EUROPE · NO. 1 CITY HOTEL IN FLORENCE",
+   "property": "collegio-alla-querce-florence"
+  },
+  {
+   "rank": 72,
+   "name": "The Oberoi Amarvilas, Agra",
+   "published": "AGRA, INDIA",
+   "honours": "NO. 1 RESORT IN INDIA",
+   "property": "oberoi-amarvilas-agra"
+  },
+  {
+   "rank": 73,
+   "name": "Awasi Iguazú",
+   "published": "PUERTO IGUAZÚ, ARGENTINA",
+   "honours": "NO. 8 RESORT IN SOUTH AMERICA",
+   "property": "awasi-iguazu"
+  },
+  {
+   "rank": 74,
+   "name": "andBeyond Bateleur Camp",
+   "published": "MAASAI MARA NATIONAL RESERVE, KENYA",
+   "honours": "NO. 7 SAFARI LODGE IN AFRICA",
+   "new": {
+    "city": "Maasai Mara National Reserve",
+    "country": "Kenya",
+    "brand": "andBeyond"
+   }
+  },
+  {
+   "rank": 74,
+   "name": "The Ritz-Carlton, Bangkok",
+   "published": "BANGKOK, THAILAND",
+   "honours": "NO. 13 CITY HOTEL IN ASIA · NO. 4 CITY HOTEL IN BANGKOK",
+   "property": "the-ritz-carlton-bangkok"
+  },
+  {
+   "rank": 74,
+   "name": "The Stafford London",
+   "published": "LONDON, ENGLAND",
+   "honours": "NO. 1 CITY HOTEL IN LONDON · NO. 4 CITY HOTEL IN EUROPE",
+   "new": {
+    "city": "London",
+    "country": "United Kingdom",
+    "brand": ""
+   }
+  },
+  {
+   "rank": 77,
+   "name": "Cottar's 1920s Camp",
+   "published": "MAASAI MARA",
+   "honours": "NO. 8 SAFARI LODGE IN AFRICA",
+   "new": {
+    "city": "Maasai Mara",
+    "country": "Kenya",
+    "brand": ""
+   }
+  },
+  {
+   "rank": 77,
+   "name": "Royal Mansour Marrakech",
+   "published": "MARRAKESH, MOROCCO",
+   "honours": "NO. 2 CITY HOTEL IN NORTH AFRICA AND THE MIDDLE EAST",
+   "property": "royal-mansour-marrakech"
+  },
+  {
+   "rank": 79,
+   "name": "Auberge du Soleil, Auberge Collection",
+   "published": "NAPA VALLEY, CALIFORNIA",
+   "honours": "NO. 7 RESORT IN THE CONTINENTAL U.S. · NO. 3 RESORT IN CALIFORNIA",
+   "property": "auberge-du-soleil-napa"
+  },
+  {
+   "rank": 80,
+   "name": "Capella Bangkok",
+   "published": "BANGKOK, THAILAND",
+   "honours": "NO. 14 CITY HOTEL IN ASIA · NO. 5 CITY HOTEL IN BANGKOK",
+   "property": "capella-bangkok"
+  },
+  {
+   "rank": 81,
+   "name": "Anantara Layan Phuket Resort",
+   "published": "PHUKET, THAILAND",
+   "honours": "NO. 4 RESORT IN THAILAND",
+   "new": {
+    "city": "Phuket",
+    "country": "Thailand",
+    "brand": "Anantara"
+   }
+  },
+  {
+   "rank": 81,
+   "name": "The Fifth Avenue Hotel",
+   "published": "NEW YORK, NEW YORK",
+   "honours": "NO. 2 CITY HOTEL IN THE CONTINENTAL U.S. · NO. 1 CITY HOTEL IN NEW YORK",
+   "property": "the-fifth-avenue-hotel-new-york"
+  },
+  {
+   "rank": 83,
+   "name": "Triple Creek Ranch",
+   "published": "DARBY, MONTANA",
+   "honours": "NO. 8 RESORT IN THE CONTINENTAL U.S. · NO. 1 RESORT IN MONTANA",
+   "property": "triple-creek-ranch"
+  },
+  {
+   "rank": 84,
+   "name": "Rosewood Phnom Penh",
+   "published": "PHNOM PENH, CAMBODIA",
+   "honours": "NO. 15 CITY HOTEL IN ASIA",
+   "property": "rosewood-phnom-penh"
+  },
+  {
+   "rank": 84,
+   "name": "The Dolli at Acropolis",
+   "published": "ATHENS, GREECE",
+   "honours": "NO. 5 CITY HOTEL IN EUROPE · NO. 1 CITY HOTEL IN ATHENS",
+   "property": "the-dolli-at-acropolis"
+  },
+  {
+   "rank": 86,
+   "name": "W Bali-Seminyak",
+   "published": "BALI, INDONESIA",
+   "honours": "",
+   "property": "w-bali-seminyak"
+  },
+  {
+   "rank": 87,
+   "name": "Tamarack Resort",
+   "published": "TAMARACK, IDAHO",
+   "honours": "NO. 9 RESORT IN THE CONTINENTAL U.S. · NO. 1 RESORT IN THE WEST",
+   "new": {
+    "city": "Tamarack, Idaho",
+    "country": "United States",
+    "brand": ""
+   }
+  },
+  {
+   "rank": 88,
+   "name": "The Leela Palace Udaipur",
+   "published": "UDAIPUR, INDIA",
+   "honours": "NO. 2 RESORT IN INDIA",
+   "property": "the-leela-palace-udaipur-udaipurs-only"
+  },
+  {
+   "rank": 89,
+   "name": "Canaves Epitome",
+   "published": "SANTORINI, GREECE",
+   "honours": "NO. 1 RESORT IN GREECE · NO. 5 RESORT IN EUROPE",
+   "property": "canaves-oia-epitome"
+  },
+  {
+   "rank": 90,
+   "name": "Masai Mara Sopa Lodge",
+   "published": "MAASAI MARA NATIONAL RESERVE, KENYA",
+   "honours": "NO. 9 SAFARI LODGE IN AFRICA",
+   "new": {
+    "city": "Maasai Mara National Reserve",
+    "country": "Kenya",
+    "brand": ""
+   }
+  },
+  {
+   "rank": 90,
+   "name": "Saxon Hotel, Villas & Spa",
+   "published": "JOHANNESBURG, SOUTH AFRICA",
+   "honours": "NO. 2 CITY HOTEL IN AFRICA",
+   "new": {
+    "city": "Johannesburg",
+    "country": "South Africa",
+    "brand": ""
+   }
+  },
+  {
+   "rank": 92,
+   "name": "Park Hyatt Jakarta",
+   "published": "JAKARTA, INDONESIA",
+   "honours": "",
+   "property": "park-hyatt-jakarta"
+  },
+  {
+   "rank": 92,
+   "name": "Wildflower Farms, Auberge Collection",
+   "published": "GARDINER, NEW YORK",
+   "honours": "NO. 10 RESORT IN THE CONTINENTAL U.S. · NO. 1 RESORT IN NEW YORK STATE",
+   "property": "wildflower-farms-auberge-collection"
+  },
+  {
+   "rank": 94,
+   "name": "Lebua at State Tower",
+   "published": "BANGKOK, THAILAND",
+   "honours": "",
+   "new": {
+    "city": "Bangkok",
+    "country": "Thailand",
+    "brand": ""
+   }
+  },
+  {
+   "rank": 95,
+   "name": "The Ritz-Carlton, Istanbul",
+   "published": "ISTANBUL, TURKEY",
+   "honours": "NO. 6 CITY HOTEL IN EUROPE · NO. 1 CITY HOTEL IN ISTANBUL",
+   "new": {
+    "city": "Istanbul",
+    "country": "Turkey",
+    "brand": "The Ritz-Carlton"
+   }
+  },
+  {
+   "rank": 96,
+   "name": "Casa de Sierra Nevada, A Belmond Hotel, San Miguel de Allende",
+   "published": "SAN MIGUEL DE ALLENDE, MEXICO",
+   "honours": "NO. 1 CITY HOTEL IN MEXICO",
+   "property": "casa-de-sierra-nevada-a-belmond-hotel"
+  },
+  {
+   "rank": 97,
+   "name": "Nayara Gardens",
+   "published": "ARENAL VOLCANO NATIONAL PARK, COSTA RICA",
+   "honours": "NO. 3 RESORT IN CENTRAL AMERICA",
+   "property": "nayara-gardens"
+  },
+  {
+   "rank": 98,
+   "name": "Le Bristol Paris",
+   "published": "PARIS, FRANCE",
+   "honours": "NO. 7 CITY HOTEL IN EUROPE · NO. 2 CITY HOTEL IN PARIS",
+   "property": "le-bristol-paris"
+  },
+  {
+   "rank": 99,
+   "name": "The Norumbega",
+   "published": "CAMDEN, MAINE",
+   "honours": "",
+   "new": {
+    "city": "Camden, Maine",
+    "country": "United States",
+    "brand": ""
+   }
+  },
+  {
+   "rank": 100,
+   "name": "Le Barthélemy Hotel & Spa",
+   "published": "ST. BART'S",
+   "honours": "NO. 3 RESORT IN THE CARIBBEAN, BERMUDA, BAHAMAS",
+   "property": "le-barthelemy-st-barth"
+  }
+ ]
+}
