@@ -78,6 +78,11 @@ API sources:
 6. 29 Nov 17:12: queued, all running on their own: complete-hotels full (46286368719), then traveller-voices with `tripadvisor_calls=300` (pending; it publishes); set-card-photos and fetch-gallery also running.
    **Next agent:** check those runs succeeded. Then run set-card-photos once more, so the 38 T+L hotels get thumbnails, and publish-stayodds. 1 Dec: Google step (see above).
 
+7. 29 Nov 17:50: Aman check against aman.com. Added the 5 open Aman hotels we lacked: Amanvari, Amanwana, Amantaka, Amanwella and Aman Sveti Stefan (`data/aman-missing-2026-11.json`, `scripts/add_named_hotels.py`).
+   - Aman Summer Palace is already in Supabase.
+   - For Oliver to decide: "Amankora Paro" duplicates Amankora. "Aman Villas at Nusa Dua" isn't on aman.com any more (likely no longer Aman). Amanera and Amangani are marked "reopening soon".
+   **Next agent:** after the pending traveller-voices run, run complete-hotels (`quick=false`) once more so these 5 get LiteAPI data. Then set-card-photos, then publish.
+
 ## Other open items
 - Translations: Spanish and Portuguese done; the other 9 languages are 0–3%. A daily check is scheduled.
 - After Apple approves: send the iOS over-the-air update, and replace the App Store iPad/iPhone screenshots (`mockups` branch, `store/`).
