@@ -1295,6 +1295,42 @@
       "source": "official",
       "site": "https://www.aman.com/resorts/amanwana",
       "note": "hotel's official website (checked by eye; no Wikimedia Commons photo of Amanwana)"
+    },
+    "andbeyond-bateleur-camp": {
+      "url": "https://www.andbeyond.com/wp-content/uploads/sites/5/Kenya-Bateleur-Camp-Guest-delight-room-sundowners-with-butler.jpg",
+      "source": "official",
+      "site": "https://www.andbeyond.com/our-lodges/africa/kenya/masai-mara-national-reserve/andbeyond-bateleur-camp/",
+      "note": "hotel's official website (checked by eye)"
+    },
+    "gibb-s-farm": {
+      "url": "https://www.gibbsfarm.com/wp-content/uploads/Gibbs-Farm-restaurant-path-1.jpg",
+      "source": "official",
+      "site": "https://www.gibbsfarm.com/",
+      "note": "hotel's official website (checked by eye)"
+    },
+    "virunga-lodge": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/1-Virunga_Lodge_Aerila_ViewSinamatella_-_Rwanda_-_Virunga_-_20180915_-_1054.jpg/1280px-1-Virunga_Lodge_Aerila_ViewSinamatella_-_Rwanda_-_Virunga_-_20180915_-_1054.jpg",
+      "source": "commons",
+      "license_source": "wikimedia|CC BY-SA 4.0|Wikimedia Commons|https://commons.wikimedia.org/wiki/File:1-Virunga_Lodge_Aerila_ViewSinamatella_-_Rwanda_-_Virunga_-_20180915_-_1054.jpg",
+      "note": "Wikimedia Commons CC BY-SA 4.0 aerial view of Virunga Lodge (checked by eye)"
+    },
+    "regent-beijing": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Regent_Hotel_Beijing.jpg/1280px-Regent_Hotel_Beijing.jpg",
+      "source": "commons",
+      "license_source": "wikimedia|CC BY-SA 3.0|Daniel Case|https://commons.wikimedia.org/wiki/File:Regent_Hotel_Beijing.jpg",
+      "note": "Wikimedia Commons CC BY-SA 3.0 exterior of Regent Hotel Beijing (checked by eye)"
+    },
+    "lion-sands-game-reserve": {
+      "url": "https://pub-0edf677c4a7d41119f1de0184f26b8b0.r2.dev/cus1pddzucdveahk9vru.webp?v=2026-02-26T12%3A21%3A27.169Z",
+      "source": "official",
+      "site": "https://www.lionsands.com/",
+      "note": "hotel's official website (checked by eye)"
+    },
+    "cottar-s-1920s-camp": {
+      "url": "https://cdn.prod.website-files.com/68c101c4d478f8b11488e56e/68fce1d73ee4990498d07b56_Cottar%27s-Safaris-bar-mess.jpg",
+      "source": "official",
+      "site": "https://cottars.com/1920s-camp",
+      "note": "hotel's official website (checked by eye)"
     }
   }
 }
