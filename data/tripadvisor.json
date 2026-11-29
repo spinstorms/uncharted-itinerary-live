@@ -440,6 +440,17 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "aman-sveti-stefan": {
+   "locationId": 1549107,
+   "name": "Aman Sveti Stefan",
+   "rating": 4.4,
+   "reviewCount": 418,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g304097-d1549107-Reviews-Aman_Sveti_Stefan-Sveti_Stefan_Budva_Municipality.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-11-29"
+  },
   "aman-tokyo": {
    "locationId": 7371377,
    "name": "Aman Tokyo",
@@ -637,6 +648,50 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g297390-d324869-Reviews-Amansara-Siem_Reap_Siem_Reap_Province.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "amantaka": {
+   "locationId": 1503487,
+   "name": "Amantaka",
+   "rating": 4.7,
+   "reviewCount": 266,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g295415-d1503487-Reviews-Amantaka-Luang_Prabang_Luang_Prabang_Province.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-11-29"
+  },
+  "amanvari": {
+   "locationId": 34355353,
+   "name": "Amanvari",
+   "rating": 5.0,
+   "reviewCount": 1,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g150773-d34355353-Reviews-Amanvari-Los_Cabos_Baja_California_Sur.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-11-29"
+  },
+  "amanwana": {
+   "locationId": 307998,
+   "name": "Amanwana",
+   "rating": 4.7,
+   "reviewCount": 174,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g1820453-d307998-Reviews-Amanwana-Moyo_Island_West_Nusa_Tenggara.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-11-29"
+  },
+  "amanwella": {
+   "locationId": 553221,
+   "name": "Amanwella",
+   "rating": 4.5,
+   "reviewCount": 497,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g304142-d553221-Reviews-Amanwella-Tangalle_Southern_Province.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-11-29"
   },
   "amanyangyun": {
    "locationId": 13194980,
