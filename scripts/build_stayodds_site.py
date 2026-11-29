@@ -80,16 +80,29 @@ def so_gallery(hid: str) -> list[dict]:
     return (_GALLERY.get(hid) or {}).get("photos") or []
 
 
-def so_photo_strip(h: dict, raw_thumb: str) -> str:
-    """Photo-first hotel pages: a row of the hotel's own photos (LiteAPI gallery) under the hero."""
-    pics = [p["u"] for p in so_gallery(h["id"]) if p.get("u") and p["u"] != raw_thumb][:4]
+def so_big(u: str) -> str:
+    """Larger copy of a gallery photo for the full-screen viewer (same host, no extra cost to us)."""
+    return re.sub(r"/max\d+(x\d+)?/", "/max1280x900/", u) if "bstatic.com" in u else u
+
+
+def so_photo_strip(h: dict, raw_thumb: str, hero_src: str = "") -> str:
+    """Photo-first hotel pages: a row of the hotel's own photos under the hero. Every photo opens full size."""
+    pics = [p["u"] for p in so_gallery(h["id"]) if p.get("u") and p["u"] != raw_thumb]
     if len(pics) < 2:
         return ""
-    imgs = "".join(
-        f'<img src="{esc(p)}" alt="{esc(h["name"])}, photo {i + 1}" loading="lazy" decoding="async" referrerpolicy="no-referrer" />'
-        for i, p in enumerate(pics)
-    )
-    return f'<div class="so2-photos">{imgs}</div>'
+    allp = ([hero_src] if hero_src else []) + pics
+    big = json.dumps([so_big(u) for u in allp])
+    off = 1 if hero_src else 0
+    shown = pics[:4]
+    extra = len(pics) - len(shown)
+    btns = []
+    for i, p in enumerate(shown):
+        more = f'<span class="so2-more">+{extra}</span>' if (i == len(shown) - 1 and extra > 0) else ""
+        btns.append(
+            f'<button type="button" class="so2-ph" data-ph="{i + off}" aria-label="{esc(h["name"])}, open photo {i + 1 + off}">'
+            f'<img src="{esc(p)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" />{more}</button>'
+        )
+    return f"<div class=\"so2-photos\" data-photos='{esc(big)}' data-name=\"{esc(h['name'])}\">{''.join(btns)}</div>"
 
 
 def _marriott_camref() -> str:
@@ -1987,7 +2000,7 @@ def render_seo_page(
             <img src="{esc(img_src)}" alt="{esc(h['name'])}" fetchpriority="high" decoding="async" />
             {yt_overlay(h, inline=True)}
           </div>
-          {so_photo_strip(h, raw_thumb)}
+          {so_photo_strip(h, raw_thumb, img_src if img_src.startswith('http') else '/' + img_src.lstrip('./').lstrip('/'))}
           {(f'<p class="photo-credit" style="font-size:11.5px;color:var(--ink-muted,#76736c);margin:6px 2px 0;"><a href="{esc(h["photoCredit"]["url"])}" target="_blank" rel="noopener" style="color:inherit;">{esc(h["photoCredit"]["text"])}</a></p>') if h.get("photoCredit") else ""}
           <div class="detail-hero-badges">
             <span class="tag {'tag-accent' if o['firstHand'] else 'tag-slate'}">{esc(o['tierLabel'])}</span>

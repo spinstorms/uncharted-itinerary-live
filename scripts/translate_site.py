@@ -127,6 +127,8 @@ def collect(dist: Path) -> dict[str, set[str]]:
 
 
 SCRIPT_STRINGS = {
+    # stayodds-photo-viewer.js
+    "Previous photo", "Next photo", "Photo", "photo", "Photos",
     # stayodds-hotel-tabs.js (tab cards)
     "· see all →", "this hotel", "Couldn’t load this list", "Please try again.",
     "Close ✕", "No brand matches that.",

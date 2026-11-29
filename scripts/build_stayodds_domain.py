@@ -88,6 +88,8 @@ def rewrite_html_for_stayodds(html: str, page_kind: str) -> str:
         html = html.replace("</body>", '  <script src="/assets/stayodds-hotel-tabs.js?v=3" defer></script>\n</body>', 1)
     if 'id="guest-rank"' in html and "stayodds-rank-list.js" not in html and "</body>" in html:
         html = html.replace("</body>", '  <script src="/assets/stayodds-rank-list.js?v=1" defer></script>\n</body>', 1)
+    if "so2-photos" in html and "stayodds-photo-viewer.js" not in html and "</body>" in html:
+        html = html.replace("</body>", '  <script src="/assets/stayodds-photo-viewer.js?v=1" defer></script>\n</body>', 1)
     if "stayodds-bands.js" not in html and "</body>" in html:
         html = html.replace("</body>", '  <script src="/assets/stayodds-bands.js?v=1" defer></script>\n</body>', 1)
     if "stayodds-light.css" not in html and "</head>" in html:
