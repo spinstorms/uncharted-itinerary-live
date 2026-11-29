@@ -102,7 +102,16 @@ def has(p: dict) -> bool:
     return isinstance(p.get("lat"), (int, float)) and isinstance(p.get("lng"), (int, float)) and not (abs(p["lat"]) < 0.01 and abs(p["lng"]) < 0.01)
 
 
+def apply_audit() -> None:
+    a = json.loads((ROOT / "data" / "pin-audit.json").read_text(encoding="utf-8"))
+    for f in a["moved"]:
+        sb("PATCH", f"/rest/v1/properties?id=eq.{urllib.parse.quote(f['id'])}", {"lat": f["new"][0], "lng": f["new"][1]}, {"Prefer": "return=minimal"})
+    print(f"Saved {len(a['moved'])} pins from data/pin-audit.json ({a['checkedAt']})")
+
+
 def main() -> None:
+    if "--apply-audit" in sys.argv:
+        return apply_audit()
     write = "--write" in sys.argv
     key = os.environ.get("NUITEE_API_KEY", "")
     props = sb_all("properties", "id,name,city,country,lat,lng,nuitee_hotel_id")

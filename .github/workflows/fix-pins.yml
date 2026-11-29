@@ -7,6 +7,10 @@ on:
         description: "Save corrected pins to Supabase and publish"
         type: boolean
         default: false
+      apply_audit:
+        description: "Skip the check; save the moves already in data/pin-audit.json"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -30,13 +34,21 @@ jobs:
         with:
           python-version: "3.12"
       - name: Check pins against LiteAPI and OpenStreetMap (both free)
-        run: python3 scripts/fix_pins.py ${{ inputs.write && '--write' || '' }}
+        run: python3 scripts/fix_pins.py ${{ inputs.apply_audit && '--apply-audit' || (inputs.write && '--write' || '') }}
+      - name: Save the audit (report only)
+        if: ${{ !inputs.write && !inputs.apply_audit }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/pin-audit.json
+          git commit -m "chore: map pin audit (report only)" || exit 0
+          for i in 1 2 3 4 5; do git pull --rebase -X ours origin main && git push origin main && exit 0; sleep $((i * 10)); done
       - name: Rebuild site data from Supabase (free)
-        if: inputs.write
+        if: inputs.write || inputs.apply_audit
         run: python3 scripts/build_stayodds_site.py --data-only
       - name: Commit results
         id: commit
-        if: inputs.write
+        if: inputs.write || inputs.apply_audit
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -50,7 +62,7 @@ jobs:
           done
           exit 1
       - name: Publish stayodds.com
-        if: inputs.write && steps.commit.outputs.pushed == 'true'
+        if: (inputs.write || inputs.apply_audit) && steps.commit.outputs.pushed == 'true'
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh workflow run publish-stayodds.yml --ref main
