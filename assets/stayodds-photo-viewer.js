@@ -8,7 +8,7 @@
     ".so2-ph{all:unset;position:relative;cursor:zoom-in;display:block;border-radius:12px;overflow:hidden}" +
     ".so2-ph img{transition:transform .25s}.so2-ph:hover img{transform:scale(1.04)}" +
     ".so2-ph:focus-visible{outline:3px solid #E8501A;outline-offset:2px}" +
-    ".so2-more{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(20,16,12,.55);color:#fff;font:800 22px Poppins,system-ui,sans-serif}" +
+    ".so2-ph>.so2-phmore{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(20,16,12,.55);color:#fff;font:800 22px Poppins,system-ui,sans-serif}" +
     ".detail-hero .yt-stage>img{cursor:zoom-in}" +
     ".so-pv{position:fixed;inset:0;z-index:2147483000;background:rgba(12,10,8,.94);display:flex;flex-direction:column;color:#fff;font-family:Poppins,system-ui,sans-serif}" +
     ".so-pv-top{display:flex;justify-content:space-between;align-items:center;padding:14px 18px;font-size:15px;font-weight:600;gap:12px}" +

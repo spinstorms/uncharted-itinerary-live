@@ -97,7 +97,7 @@ def so_photo_strip(h: dict, raw_thumb: str, hero_src: str = "") -> str:
     extra = len(pics) - len(shown)
     btns = []
     for i, p in enumerate(shown):
-        more = f'<span class="so2-more">+{extra}</span>' if (i == len(shown) - 1 and extra > 0) else ""
+        more = f'<span class="so2-phmore">+{extra}</span>' if (i == len(shown) - 1 and extra > 0) else ""
         btns.append(
             f'<button type="button" class="so2-ph" data-ph="{i + off}" aria-label="{esc(h["name"])}, open photo {i + 1 + off}">'
             f'<img src="{esc(p)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" />{more}</button>'
