@@ -12,6 +12,9 @@ on:
       langs:
         description: "Languages as a JSON list (blank = all 11)"
         default: ""
+concurrency:
+  group: translate-site
+  cancel-in-progress: false
 
 permissions:
   contents: write
