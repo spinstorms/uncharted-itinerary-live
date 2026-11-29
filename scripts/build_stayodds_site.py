@@ -1489,7 +1489,7 @@ def render_seo_page(
             else:
                 rel_note = f"{pct_diff}% above the {med_scope} luxury median (£{med_gbp:,}/nt across {med_cnt} priced stays)."
         else:
-            rel_note = f"Indicative nightly benchmark (checked {snap.get('checkedAt') or 'recently'}) — click Booking.com for exact dates."
+            rel_note = "Indicative nightly benchmark — pick your dates for live prices."
         trip_tiles.append(
             f'<div class="detail-trip-tile">'
             f'<span class="detail-trip-kicker">Indicative Nightly Rate</span>'
@@ -1853,7 +1853,7 @@ def render_seo_page(
                 <button type="button" class="{live_btn_cls}" id="detailLiveRateBtn" data-nuitee-id="{esc(h.get("nuiteeHotelId") or "")}">Check Live Rate</button>
               </div>
               <div class="date-rate-status" id="detailLiveRateStatus">
-                {f"Indicative: <strong>{esc(h['priceSnapshot']['label'])}</strong> (updated {esc(h['priceSnapshot'].get('checkedAt', ''))})" if h.get("priceSnapshot") else date_hint}
+                {f"Indicative: <strong>{esc(h['priceSnapshot']['label'])}</strong>" if h.get("priceSnapshot") else date_hint}
               </div>
             </div>
           </section>
