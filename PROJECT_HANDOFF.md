@@ -90,6 +90,20 @@ API sources:
    - Pins: missing for Amanvari and Amanwella.
    **Next agent:** find credited, openly licensed photos (Wikimedia Commons) for Amanwana and Amanwella via `data/card-photo-overrides.json`, check Amanvari's photo, and add pins only from a real geocoder or official source.
 
+## App changes (full list: `RELEASE-NEXT.md` in stayscore-app, newest first)
+All of these are live on Android by over-the-air update. iOS gets them in one update after Apple approves 1.0 (build 15, commit `d997efc`, runtime 1.0.0; no new build needed):
+- No 'last updated/checked' dates by guest ratings or on Insights; no price date on the website.
+- Guest score box says "Guests" and lists every source (Tripadvisor, Google, booking guests) with counts; app cache v24.
+- Android sheets (share, ranked list, brand picker) clear the status bar (`lib/useSheetTop.ts`).
+- Hotel tabs scroll to their section. On the website, "more video reviews / awards" links open the right tab.
+- New share cards (hotel, head to head, top 3; square, wide, story) with the hotel's photo, all sources, ranks, price and winner/reasons (`ShareCardV2.tsx`, `lib/shareCard.ts`, reads `stayodds.com/data/share-facts.json`).
+- Full-screen photo viewer (`PhotoViewerModal.tsx`).
+- Ranked lists open from every "Nth of N"; brand picker B; brand and group Insights with price-vs-quality panels; share/copy on every insight; tab cards; translations; orange title bars; Family filter; refreshed ratings; language sheet fix.
+- After approval: replace the App Store iPad/iPhone screenshots (`mockups` branch, `store/`).
+Workflow: app check = `mockups.yml` (wait for "Typecheck" success). Android OTA = append a line to `ota.txt` that starts with a 21-character timestamp ("2026-12-01 10:00 UTC message").
+
+9. 29 Nov 19:00, for the next agent: find YouTube reviews for the 5 new Aman hotels, especially Amanvari. Oliver says Ryan Walker has a video about being turned away at the new Mexico one. My first web search found nothing. Search YouTube (in a browser if needed), check each video is real through YouTube oEmbed and that its title names the hotel, then add it to Supabase `youtube_reviews` (the same rules as `add_award_hotels.py youtube`). Also look for openly licensed photos and real pins for Amanwana and Amanwella.
+
 ## Other open items
 - Translations: Spanish and Portuguese done; the other 9 languages are 0–3%. A daily check is scheduled.
 - After Apple approves: send the iOS over-the-air update, and replace the App Store iPad/iPhone screenshots (`mockups` branch, `store/`).
