@@ -120,6 +120,28 @@
   document.querySelectorAll("a[href='#so2-dates'], a[href='#dates']").forEach(function (a) {
     if (!a.closest(".so-tab-panel")) a.addEventListener("click", function (e) { e.preventDefault(); show(3, true); });
   });
+  // Any link to a section inside a closed tab (e.g. "3 more video reviews", "+2 more awards"): open that tab, then go there
+  function goTo(target) {
+    var p = target.closest && target.closest(".so-tab-panel");
+    if (p) TABS.forEach(function (t, i) { if (t.panel === p) show(i, false); });
+    if (target.tagName === "DETAILS") target.open = true;
+    var head = document.querySelector(".site-header, header");
+    var off = (head && getComputedStyle(head).position === "sticky" ? head.offsetHeight : 0) + 16;
+    requestAnimationFrame(function () {
+      window.scrollTo({ top: window.scrollY + target.getBoundingClientRect().top - off, behavior: "smooth" });
+    });
+  }
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest && e.target.closest('a[href^="#"]');
+    if (!a || a.closest(".so-tabs")) return;
+    var id = a.getAttribute("href").slice(1);
+    if (!id || id === "full-details" || id === "so2-dates" || id === "dates") return;
+    var target = document.getElementById(id);
+    if (!target || !target.closest(".so-tab-panel")) return;
+    e.preventDefault();
+    goTo(target);
+    if (history.replaceState) history.replaceState(null, "", "#" + id);
+  });
   if (location.hash) {
     var target = document.querySelector(location.hash);
     var p = target && target.closest && target.closest(".so-tab-panel");
