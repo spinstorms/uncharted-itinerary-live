@@ -28,7 +28,7 @@
 </style>
 <div class="gi"><div class="wrap">
 <header>
-  <div class="eyebrow">StayOdds insights · updated __DATE__</div>
+  <div class="eyebrow">StayOdds insights</div>
   <h1>How guests really rate luxury hotels</h1>
   <p>What __NHOTELS__ luxury hotels look like when you put real guest reviews next to the critics, the awards, the price and the destination. Every chart uses hotels with a guest score from 20 or more reviews, and every rank is among the hotels on StayOdds.</p>
 </header>
@@ -282,7 +282,7 @@ function drawAll(){
       <b>${esc(w.brand)}</b><span style="background:var(--track);border-radius:99px;height:12px;overflow:hidden"><i style="display:block;height:100%;width:${w.pct}%;background:${w.pct >= 90 ? '#16A34A' : w.pct >= 70 ? '#F59E0B' : '#DC2626'};border-radius:99px"></i></span>
       <span style="text-align:right">${w.pct}% <span style="color:var(--muted)">of ${w.n}</span></span></div>`).join('');
   document.getElementById('waterCharged').innerHTML = (D.waterCharged || []).map((w) => `${link(w)} <span style="color:var(--muted)">(${esc(w.status.toLowerCase())})</span>`).join(' · ') || 'none found';
-  document.getElementById('valueSub').textContent = `Hotels guests rate 95 or higher (300+ reviews), cheapest first. Each price was checked on ${D.valueChecked || 'our last check'} for 2 nights, 2 adults on three dates about 1, 2 and 4 months ahead; we show the middle price per night, and only for hotels whose booking listing we confirmed is the same hotel. Prices change, so check your own dates.`;
+  document.getElementById('valueSub').textContent = `Hotels guests rate 95 or higher (300+ reviews), cheapest first. Each price was checked for 2 nights, 2 adults on three dates about 1, 2 and 4 months ahead; we show the middle price per night, and only for hotels whose booking listing we confirmed is the same hotel. Prices change, so check your own dates.`;
   document.getElementById('valueList').innerHTML = (D.value || []).map((v) =>
     `<li>${link(v)} <span style="color:var(--ink2)">· ${esc(v.where)}</span> · <b style="color:var(--accent)">${v.g}</b>/100 · about <b>${gbp(v.gbp)}</b>/night <span style="color:var(--muted)">(${v.rc.toLocaleString('en-GB')} reviews)</span><br><span style="font-size:12px;color:var(--muted)">Sample dates: ${v.dates.map(esc).join(' · ')}</span></li>`).join('');
 }
