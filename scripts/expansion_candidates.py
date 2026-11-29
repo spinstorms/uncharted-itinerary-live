@@ -140,7 +140,7 @@ def main() -> int:
             if ids:
                 params["chainIds"] = ",".join(ids[:20])
             else:
-                params["hotelName"] = kws[0]
+                params["hotelName"] = kws[0].lstrip("^")
             res = get("/data/hotels", params, key)
             calls += 1
             for h in (res or {}).get("data") or []:
@@ -162,8 +162,8 @@ def main() -> int:
                 continue  # no real guest reviews to rank by
             if NOT_HOTEL.search(n) or re.search(r"vr_pm|property management", norm(h.get("chain") or "")):
                 continue  # residences / holiday rentals, not the hotel
-            if h.get("stars") is not None and float(h.get("stars") or 0) < 4.5:
-                continue  # LiteAPI lists it below 5 stars
+            if h.get("stars") is not None and float(h.get("stars") or 0) < 4.0:
+                continue  # LiteAPI lists it below 4 stars
             cands.append(h)
         cands.sort(key=lambda h: -(h.get("reviewCount") or 0))
         take = cands[:quota]
@@ -191,6 +191,9 @@ def main() -> int:
         w.writeheader()
         w.writerows(picked)
     print(f"Done: {len(picked)} candidates from {calls} free LiteAPI calls")
+    print("=====CSV=====")
+    for r in picked:
+        print("ROW\t" + "\t".join("" if r[k] is None else str(r[k]) for k in r))
     return 0
 
 
