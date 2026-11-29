@@ -1,10 +1,10 @@
 {
-  "checkedAt": "2026-11-25T18:47:33Z",
+  "checkedAt": "2026-11-29T16:47:48Z",
   "counts": {
-    "verified": 1125,
-    "conflict": 11,
-    "unchecked": 13,
-    "mismatch": 14
+    "verified": 1448,
+    "conflict": 10,
+    "unchecked": 11,
+    "mismatch": 15
   },
   "mismatch": [
     {
@@ -96,19 +96,27 @@
       "status": "mismatch"
     },
     {
+      "id": "tourists",
+      "name": "TOURISTS",
+      "liteapiId": "lp657327a9",
+      "liteapiName": "NYC Cozy Private Bedroom with Free Parking & Near Subway - Business & Tourists",
+      "km": 214.3,
+      "status": "mismatch"
+    },
+    {
+      "id": "the-ritz-carlton-naples",
+      "name": "The Ritz-Carlton, Naples",
+      "liteapiId": "lp1e675",
+      "liteapiName": "The Ritz-Carlton, San Francisco",
+      "km": 4000.2,
+      "status": "mismatch"
+    },
+    {
       "id": "hotel-du-palais",
       "name": "Hôtel du Palais",
       "liteapiId": "lp86c7c",
       "liteapiName": "Grand Hôtel Du Palais Royal",
       "km": 668.6,
-      "status": "mismatch"
-    },
-    {
-      "id": "hotel-tannenhof",
-      "name": "Hotel Tannenhof",
-      "liteapiId": "lp753d3",
-      "liteapiName": "Alpines Lifestyle Hotel Tannenhof",
-      "km": 221.2,
       "status": "mismatch"
     },
     {
@@ -200,14 +208,6 @@
       "liteapiName": "Awasi Patagônia",
       "km": 29.8,
       "status": "conflict"
-    },
-    {
-      "id": "the-beaumont-hotel",
-      "name": "The Beaumont Hotel",
-      "liteapiId": "lp87d1a",
-      "liteapiName": "The Beaumont Hotel",
-      "km": 405.7,
-      "status": "conflict"
     }
   ],
   "unchecked": [
@@ -236,14 +236,6 @@
       "status": "unchecked"
     },
     {
-      "id": "w-algarve",
-      "name": "W Algarve",
-      "liteapiId": "lp655cadce",
-      "liteapiName": "Stunning Oceanview Algarve Villa 12 Bedrooms Quinta Beachfront Marinha",
-      "km": 8.4,
-      "status": "unchecked"
-    },
-    {
       "id": "waldorf-astoria-maldives",
       "name": "Waldorf Astoria Maldives Ithaafushi",
       "liteapiId": "lp1c5085",
@@ -260,27 +252,11 @@
       "status": "unchecked"
     },
     {
-      "id": "airelles-courchevel",
-      "name": "Airelles Courchevel, Les Airelles",
-      "liteapiId": "lp655bdfd2",
-      "liteapiName": "Chalet Hôtel Les Airelles",
-      "km": 7.1,
-      "status": "unchecked"
-    },
-    {
       "id": "kuda-villingili-maldives",
       "name": "Kuda Villingili Resort Maldives",
       "liteapiId": "lp65570da1",
       "liteapiName": "Kuda Villingili Maldives, Free Return Transfers 03 nights & above",
       "km": 7.9,
-      "status": "unchecked"
-    },
-    {
-      "id": "iberostar-playa-gaviotas-park-fuerteventura",
-      "name": "Iberostar Waves Gaviotas Park",
-      "liteapiId": "lp41841",
-      "liteapiName": "",
-      "km": null,
       "status": "unchecked"
     },
     {
@@ -297,6 +273,14 @@
       "liteapiId": "lp7a168",
       "liteapiName": "Rosewood Cape Kidnappers",
       "km": 5.4,
+      "status": "unchecked"
+    },
+    {
+      "id": "the-lowell",
+      "name": "The Lowell",
+      "liteapiId": "lp1cf66",
+      "liteapiName": "Lowell Hotel",
+      "km": 9.6,
       "status": "unchecked"
     },
     {
