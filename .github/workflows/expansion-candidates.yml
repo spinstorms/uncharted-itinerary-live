@@ -1,0 +1,25 @@
+name: Expansion candidates (read-only, free LiteAPI)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  candidates:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build candidate list (no Supabase writes, no paid endpoints)
+        env:
+          NUITEE_API_KEY: ${{ secrets.NUITEE_API_KEY }}
+        run: python3 scripts/expansion_candidates.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: expansion-candidates
+          path: expansion/
