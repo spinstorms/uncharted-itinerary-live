@@ -61,11 +61,9 @@ API sources:
    - Four Seasons Lion Palace St. Petersburg was dropped (the brand left Russia).
 2. **Travel + Leisure World's Best 2026 top 100** (`data/awards-tl-2026.json`): all 100 tagged "No. N Hotel in the World (2026)"; 38 missing hotels added with only their published name and place (run 46284780067).
 3. **Completion:** run 46278828003 filled the 256 (311 photos, 253 guest scores, 428 facts) but failed at its save step; that step is fixed. Quick re-run 46284098777 saved and published.
-4. **In progress:**
-   - `traveller-voices` run 46284132798: Tripadvisor capped at 1,000 locations; Google skips, because November's free calls are used up.
-   - Then `complete-hotels` (full) run 46286368719, which LiteAPI-matches the 38 T+L hotels.
+4. **Done:** `traveller-voices` run 46284132798 billed 347 Tripadvisor locations (about $5.21 at $0.015) and matched 260 hotels (1,308 stored in total). Google spent nothing (November's free calls are used up). **Running:** `complete-hotels` (full) run 46286368719 LiteAPI-matches the 38 T+L hotels.
 5. **Still to do:**
-   - Re-run `traveller-voices` (`tripadvisor_calls=1000`) after step 4 to pick up Tripadvisor for the T+L hotels.
+   - After run 46286368719: run `traveller-voices` with `tripadvisor_calls=300`, only if some T+L hotels still lack Tripadvisor; it skips hotels already checked.
    - Run `set-card-photos` → `fetch-gallery` → `publish-stayodds`.
    - On or after 1 Dec: run `traveller-voices` with `tripadvisor_calls=0` for Google ratings within the free calls, then refresh the app's bundled `google-ratings.json` and send an Android over-the-air update.
    - Check new hotel pages, insights brand tabs and `share-facts.json`.
