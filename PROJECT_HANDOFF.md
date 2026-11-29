@@ -106,6 +106,21 @@ Workflow: app check = `mockups.yml` (wait for "Typecheck" success). Android OTA 
 
 9. 29 Nov 19:00, for the next agent: find YouTube reviews for the 5 new Aman hotels, especially Amanvari. Oliver says Ryan Walker has a video about being turned away at the new Mexico one. My first web search found nothing. Search YouTube (in a browser if needed), check each video is real through YouTube oEmbed and that its title names the hotel, then add it to Supabase `youtube_reviews` (the same rules as `add_award_hotels.py youtube`). Also look for openly licensed photos and real pins for Amanwana and Amanwella.
 
+10. 29 Nov 19:11 (Antigravity): completed step 9 for the 5 new Aman hotels:
+    - **YouTube reviews** (all oEmbed HTTP 200 verified, upserted into Supabase `youtube_reviews`; all 5 Aman hotels now have 3 reviews each):
+      - `amanvari` (+3): Ryan Walker (`tHu95ET56PQ` "Amanvari Called the Police on Me"), Ticket to Luxury (`gMWePZ-a89s` "We Try AMANVARI - Mexico’s 1st AMAN Ultra Luxury Resort"), Arthur's Luxury Escape (`0byWGnlb2OY` "After 6 Aman Resorts, Where Does Mexico’s $9,000/Night Amanvari Rank?").
+      - `aman-sveti-stefan` (+2, joining Luxury Travel Expert): Details in Luxury (`yOAELcbwrhU`), WorldTravelAdventurers (`BWzkuAS-JVE`).
+      - `amanwana`, `amantaka`, `amanwella` already had 3 verified reviews each.
+    - **Photos** (visually inspected and saved to `data/card-photo-overrides.json` + 800x450 WebP via `scripts/set_card_photos.py`, and patched in Supabase `properties`):
+      - `amanvari`: checked existing Wikimedia Commons photo (`File:Amanvari_-_Aman_Resorts.jpg`, CC BY 4.0) — confirmed genuine Amanvari Baja California Sur resort.
+      - `amanwella`: added Wikimedia Commons CC BY 2.0 infinity-pool photo by Richard Shaw (`File:Amanwella,_Sri_Lanka_-_5605528964.jpg`).
+      - `amanwana`: no Wikimedia Commons photo of Amanwana exists; added official `aman.com` aerial photo (`Amanwana_Moyo Island_Landscape.jpg`, `source: "official"`, `image_license_source: "hotel_official_site"`).
+    - **Real pins** patched in Supabase `properties`:
+      - `amanvari`: `23.6143301, -109.6022102` (Costa Palmas estuary shoreline, verified via `tabi.place/place/IfA6BEWzeMIvuiHXgBzo`, 0.9 mi NW of Four Seasons Los Cabos at Costa Palmas).
+      - `amanwella`: `6.00889, 80.776659` (OpenStreetMap `way/392611963` "aman wella road", Kadurupokuna/Godellawela, Tangalle).
+    - **Next:** trigger `sync-and-deploy.yml` + `publish-stayodds.yml` so Supabase changes publish to `stayodds.com`. 1 Dec: run `traveller-voices` with `tripadvisor_calls=0` for free Google ratings, refresh app's bundled `google-ratings.json`, and push Android OTA.
+
+
 ## Things that run on their own (nothing else is scheduled)
 | What | When | Cost |
 |---|---|---|

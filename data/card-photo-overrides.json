@@ -1283,6 +1283,18 @@
       "source": "commons",
       "note": "the hotel in the Rantum dunes",
       "license_source": "wikimedia|CC BY-SA 3.0|Jörg Rathmer|https://commons.wikimedia.org/wiki/File:S%C3%B6lringhof.jpg"
+    },
+    "amanwella": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Amanwella%2C_Sri_Lanka_-_5605528964.jpg/1280px-Amanwella%2C_Sri_Lanka_-_5605528964.jpg",
+      "source": "commons",
+      "license_source": "wikimedia|CC BY 2.0|Richard Shaw|https://commons.wikimedia.org/wiki/File:Amanwella,_Sri_Lanka_-_5605528964.jpg",
+      "note": "Wikimedia Commons CC BY 2.0 (Richard Shaw) — infinity pool & ocean (checked by eye)"
+    },
+    "amanwana": {
+      "url": "https://www.aman.com/sites/default/files/2022-07/Amanwana_Moyo%20Island_Landscape.jpg",
+      "source": "official",
+      "site": "https://www.aman.com/resorts/amanwana",
+      "note": "hotel's official website (checked by eye; no Wikimedia Commons photo of Amanwana)"
     }
   }
 }
