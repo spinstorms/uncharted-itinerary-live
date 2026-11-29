@@ -85,6 +85,8 @@ jobs:
           git add data/
           if git diff --cached --quiet; then echo "pushed=false" >> "$GITHUB_OUTPUT"; exit 0; fi
           git commit -m "chore: real guest comments and traveller links"
+          echo "Leftover changes outside data/ (set aside, not committed):"; git status --short | grep -v '^??' || true
+          git stash push --include-untracked -q -- . ':!data' 2>/dev/null || git stash push --include-untracked -q || true
           for i in 1 2 3 4 5; do
             git pull --rebase -X ours origin main && git push origin main && { echo "pushed=true" >> "$GITHUB_OUTPUT"; exit 0; }
             sleep $((i * 10))
