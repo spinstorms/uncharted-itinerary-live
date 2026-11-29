@@ -69,6 +69,15 @@ API sources:
    - Check new hotel pages, insights brand tabs and `share-facts.json`.
    - Report match counts and the exact Tripadvisor spend to Oliver.
 
+## Step-by-step log (newest last; add to this for every project)
+1. 29 Nov: audited costs and pipeline; Oliver approved the batch and the caps.
+2. 29 Nov: free LiteAPI candidate list (257) → approval sheet → 256 added to Supabase.
+3. 29 Nov: complete-hotels (free) filled photos, scores and facts; save step fixed; quick re-run published.
+4. 29 Nov: Tripadvisor run: 347 locations billed (~$5.21), 260 matched; Google $0.
+5. 29 Nov: T+L top 100: 38 added, 100 award tags.
+6. 29 Nov 17:12: queued, all running on their own: complete-hotels full (46286368719), then traveller-voices with `tripadvisor_calls=300` (pending; it publishes); set-card-photos and fetch-gallery also running.
+   **Next agent:** check those runs succeeded. Then run set-card-photos once more, so the 38 T+L hotels get thumbnails, and publish-stayodds. 1 Dec: Google step (see above).
+
 ## Other open items
 - Translations: Spanish and Portuguese done; the other 9 languages are 0–3%. A daily check is scheduled.
 - After Apple approves: send the iOS over-the-air update, and replace the App Store iPad/iPhone screenshots (`mockups` branch, `store/`).
