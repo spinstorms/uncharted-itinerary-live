@@ -24,3 +24,9 @@ jobs:
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
           SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
         run: python3 scripts/add_tl_awards.py ${{ inputs.dry_run && '--dry-run' || '' }}
+      - name: Add hotels named on official sources (Aman, Nov 2026)
+        if: ${{ !inputs.dry_run }}
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
+        run: python3 scripts/add_named_hotels.py data/aman-missing-2026-11.json
