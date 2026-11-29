@@ -107,7 +107,7 @@ def rewrite_html_for_stayodds(html: str, page_kind: str) -> str:
     html = re.sub(r"url\(['\"]?(?:\.\./)+assets/", "url('/assets/", html)
     html = re.sub(r'data-hero-base=["\'](?:\.\./)+assets/', 'data-hero-base="/assets/', html)
     html = html.replace('import("../../assets/stayodds-share-card.js', 'import("/assets/stayodds-share-card.js')
-    html = re.sub(r'styles\.min\.css\?v=\d+', 'styles.min.css?v=47', html)
+    html = re.sub(r'styles\.min\.css\?v=\d+', 'styles.min.css?v=48', html)
 
     # 3. Cross-domain navigation links to The Uncharted Itinerary Hub
     for hub_section in ("cameras", "links", "about", "faq", "contact", "privacy"):
@@ -286,7 +286,7 @@ def write_404_page(out_dir: Path) -> None:
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Page Not Found — StayOdds.</title>
   <link rel="icon" type="image/svg+xml" href="/assets/stayodds-favicon.svg?v=4" />
-  <link rel="stylesheet" href="/assets/styles.min.css?v=47" />
+  <link rel="stylesheet" href="/assets/styles.min.css?v=48" />
 {STAYODDS_GA4_SNIPPET}
   <link rel="stylesheet" href="/assets/stayodds-light.css?v=5" />
   <script src="/assets/stayodds-i18n.js?v=3" defer></script>
@@ -454,6 +454,14 @@ def main() -> None:
     from build_stayodds_site import compute_stayodds_py
 
     list_paths += write_insights(DIST, hotels, load_template("hotels/index.html"), compute_stayodds_py)
+    # share cards (website and apps): every hotel's sources, ranks, price and photo in one small file
+    from build_insights import share_facts
+    from build_stayodds_site import get_best_months_py
+
+    (DIST / "data" / "share-facts.json").write_text(
+        json.dumps(share_facts(hotels, compute_stayodds_py, get_best_months_py, ROOT), separators=(",", ":"), ensure_ascii=False),
+        encoding="utf-8",
+    )
     from build_holidays import write_holidays
 
     list_paths += write_holidays(DIST, hotels, load_template("hotels/index.html"))

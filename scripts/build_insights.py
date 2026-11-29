@@ -651,3 +651,67 @@ def brand_insights(hotels: list[dict[str, Any]], compute, min_hotels: int = 5) -
                     for k in brand_keys if tabs[k].get("value")), key=lambda x: (-x["vs"], x["price"]))
     return {"tabs": tabs, "order": order or [], "groups": groups, "all": stats([r["out"]["g"] for r in rows]),
             "value": value, "bandMedians": band_med}
+
+
+def share_facts(hotels: list[dict[str, Any]], compute, best_months, root: Path) -> dict[str, Any]:
+    """Everything a share card shows for each hotel, in one small file (stayodds.com/data/share-facts.json):
+    photo saved on our site, StayOdds score, every guest rating source with its review count, critics and awards,
+    our own stay, guest ranks (area and price), price and best months. Only real data; missing parts are left out."""
+    ranks = guest_ranks(hotels)
+    out: dict[str, Any] = {}
+    for h in hotels:
+        pid = h["id"]
+        try:
+            o = compute(h) or {}
+        except Exception:  # noqa: BLE001
+            o = {}
+        photo = ""
+        for rel in (f"assets/card-photos/{pid}.webp", f"assets/thumbs/{pid}.webp"):
+            if (root / rel).exists():
+                photo = rel
+                break
+        lic = ((h.get("verifiedGuest") or {}).get("licensed") or {})
+        src = [[p.get("name"), p.get("rating"), p.get("scale"), p.get("reviewCount") or 0] for p in (lic.get("sources") or [])]
+        if not src and lic.get("rating") is not None:
+            src = [[lic.get("sourceName") or "Guest reviews", lic.get("rating"), lic.get("scale") or 10, lic.get("reviewCount") or 0]]
+        crit = []
+        for e in o.get("scoredEditorial") or []:
+            raw = str(e.get("rawScore") or "").split(" (")[0]
+            crit.append(f"{e.get('sourceName')} {raw}".strip())
+        for a in h.get("officialAwards") or []:
+            if a.get("label"):
+                crit.append(str(a["label"]))
+        r = ranks.get(pid) or {}
+        ar, pr = r.get("area"), r.get("price")
+        where = ", ".join(x for x in (h.get("location"), h.get("country")) if x)
+        rec: dict[str, Any] = {"n": h.get("name"), "w": where}
+        brand = canonical_brand(h.get("brand"))
+        if brand and brand.lower() not in ("independent", "independent & boutique"):
+            rec["b"] = brand
+        if photo:
+            rec["p"] = photo
+        if o.get("greatStayOdds") is not None:
+            rec["s"] = o["greatStayOdds"]
+        if src:
+            rec["g"] = src
+        if crit:
+            rec["c"] = crit[:3]
+        if o.get("firstHand") and o.get("personalScoreLabel"):
+            rec["u"] = o["personalScoreLabel"]
+        elif h.get("visitedByUs"):
+            rec["u"] = "visited"
+        if ar:
+            rec["ar"] = [ar.get("rank"), ar.get("of"), ar.get("group")]
+        if pr:
+            rec["pr"] = [pr.get("rank"), pr.get("of"), pr.get("group"), pr.get("where")]
+        gbp = (h.get("priceSnapshot") or {}).get("nightlyGbp")
+        if gbp:
+            rec["gbp"] = gbp
+        try:
+            bm = best_months(h)[0]
+            if bm:
+                rec["bm"] = bm
+        except Exception:  # noqa: BLE001
+            pass
+        out[pid] = rec
+    return out

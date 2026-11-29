@@ -1038,7 +1038,7 @@ function statusPillColors(tone) {
 }
 
 /* ==================== Render VS Card (1:1 or 9:16) ==================== */
-export function renderVsCanvas(canvas, hotelA, hotelB, oddsA, oddsB, format = "1:1") {
+function legacy_renderVsCanvas(canvas, hotelA, hotelB, oddsA, oddsB, format = "1:1") {
   const isStory = format === "9:16";
   const W = 1080;
   const H = isStory ? 1920 : 1080;
@@ -1373,7 +1373,7 @@ export function renderVsCanvas(canvas, hotelA, hotelB, oddsA, oddsB, format = "1
 }
 
 /* ==================== Render Single-Hotel Card (1:1 or 9:16) ==================== */
-export function renderSingleHotelCanvas(canvas, hotel, odds, format = "1:1") {
+function legacy_renderSingleHotelCanvas(canvas, hotel, odds, format = "1:1") {
   const isStory = format === "9:16";
   const W = 1080;
   const H = isStory ? 1920 : 1080;
@@ -1643,8 +1643,8 @@ function ensureModalDom() {
     <div class="so-share-modal-card">
       <div class="so-share-modal-head">
         <div>
-          <span class="so-share-eyebrow">BRANDED STAYODDS EXPORT</span>
-          <h3 id="soShareModalTitle">Share Verified Scorecard</h3>
+          <span class="so-share-eyebrow">STAYODDS SHARE CARD</span>
+          <h3 id="soShareModalTitle">Share</h3>
         </div>
         <button type="button" class="so-share-close" id="soShareCloseBtn" aria-label="Close share dialog">&times;</button>
       </div>
@@ -1654,8 +1654,12 @@ function ensureModalDom() {
           <strong>1:1 Feed</strong>
           <small>1080 &times; 1080 (X / IG / Reddit)</small>
         </button>
+        <button type="button" class="so-format-pill" data-so-format="16:9" role="tab" aria-selected="false">
+          <strong>16:9 Wide</strong>
+          <small>1920 &times; 1080 (X / LinkedIn / YouTube)</small>
+        </button>
         <button type="button" class="so-format-pill" data-so-format="9:16" role="tab" aria-selected="false">
-          <strong>9:16 Story + QR</strong>
+          <strong>9:16 Story</strong>
           <small>1080 &times; 1920 (Stories / WhatsApp)</small>
         </button>
       </div>
@@ -1728,6 +1732,7 @@ function openModalInternal({ title, filePrefix, deepLink, tweetText, redditMarkd
   const rerender = () => {
     renderFn(canvas, currentFormat);
     canvas.classList.toggle("is-story", currentFormat === "9:16");
+    canvas.classList.toggle("is-wide", currentFormat === "16:9");
     wrap.querySelectorAll("[data-so-format]").forEach((btn) => {
       const active = btn.dataset.soFormat === currentFormat;
       btn.classList.toggle("active", active);
@@ -1735,7 +1740,7 @@ function openModalInternal({ title, filePrefix, deepLink, tweetText, redditMarkd
     });
   };
 
-  const imagesReady = Promise.all((preloadHotels || []).map((h) => loadSameOriginHotelImg(h))).then(() => {
+  const imagesReady = v2Prep(preloadHotels || []).then(() => {
     if (wrap.style.display === "flex") rerender();
   });
 
@@ -1748,7 +1753,7 @@ function openModalInternal({ title, filePrefix, deepLink, tweetText, redditMarkd
 
   wrap.querySelector("#soDownloadPngBtn").onclick = async () => {
     await imagesReady.catch(() => {});
-    const filename = `${filePrefix}-${currentFormat === "9:16" ? "story-9x16" : "feed-1x1"}.png`;
+    const filename = `${filePrefix}-${currentFormat === "9:16" ? "story-9x16" : currentFormat === "16:9" ? "wide-16x9" : "square-1x1"}.png`;
     canvas.toBlob(async (blob) => {
       if (!blob) {
         showToast("Could not generate PNG.");
@@ -1818,7 +1823,7 @@ export function openVsShareModal(hotelA, hotelB, oddsA, oddsB) {
 }
 
 /* ==================== Render 3-Hotel Comparison Card (1:1 or 9:16) ==================== */
-export function renderThreeWayCanvas(canvas, hotelA, hotelB, hotelC, oddsA, oddsB, oddsC, format = "1:1") {
+function legacy_renderThreeWayCanvas(canvas, hotelA, hotelB, hotelC, oddsA, oddsB, oddsC, format = "1:1") {
   const isStory = format === "9:16";
   const W = 1080;
   const H = isStory ? 1920 : 1080;
@@ -2191,4 +2196,588 @@ export function openSingleHotelShareModal(hotel, odds) {
     preloadHotels: [hotel],
     renderFn: (canvas, fmt) => renderSingleHotelCanvas(canvas, hotel, odds, fmt),
   });
+}
+
+/* ==================== Share cards v2 (Nov 2026): light sand, real photo, every source named ====================
+ * Square 1:1 (1080x1080), wide 16:9 (1920x1080) and story 9:16 (1080x1920) for one hotel, two or three.
+ * Every number comes from /data/share-facts.json (built from the same data as the hotel pages) or the page's own odds.
+ */
+const V2 = {
+  ink: "#1B1A17",
+  sub: "#4A443C",
+  muted: "#6B6257",
+  orange: "#E8501A",
+  deep: "#C2410C",
+  quiet: "#B4A596",
+  bg0: "#FFF8F2",
+  bg1: "#FFE6D6",
+};
+let SHARE_FACTS = null;
+let SHARE_FACTS_P = null;
+function loadShareFacts() {
+  if (SHARE_FACTS) return Promise.resolve(SHARE_FACTS);
+  if (!SHARE_FACTS_P) {
+    SHARE_FACTS_P = fetch("/data/share-facts.json", { cache: "force-cache" })
+      .then((r) => (r.ok ? r.json() : {}))
+      .catch(() => ({}))
+      .then((j) => (SHARE_FACTS = j || {}));
+  }
+  return SHARE_FACTS_P;
+}
+let KEY_IMG = null;
+let KEY_P = null;
+function loadKeyImg() {
+  if (!KEY_P) KEY_P = loadImgOnce("/assets/stayodds-favicon-128.png").then((i) => (KEY_IMG = i));
+  return KEY_P;
+}
+function loadV2Fonts() {
+  if (!document.fonts || !document.fonts.load) return Promise.resolve();
+  return Promise.all([800, 700, 600, 400].map((w) => document.fonts.load(`${w} 40px Poppins`).catch(() => {}))).catch(() => {});
+}
+export function v2Prep(hotels) {
+  return Promise.all([loadShareFacts(), loadKeyImg(), loadV2Fonts(), ...hotels.map((h) => v2LoadPhoto(h))]);
+}
+const V2_PHOTO = new Map();
+function v2LoadPhoto(h) {
+  if (!h || !h.id) return Promise.resolve(null);
+  if (V2_PHOTO.has(h.id)) {
+    const v = V2_PHOTO.get(h.id);
+    return v instanceof Promise ? v : Promise.resolve(v);
+  }
+  const p = loadShareFacts().then(async (facts) => {
+    const f = facts[h.id] || {};
+    const urls = [];
+    if (f.p) urls.push(toSameOriginUrl(f.p));
+    getCandidatePhotoUrls(h).forEach((u) => urls.includes(u) || urls.push(u));
+    for (const u of urls.filter(Boolean)) {
+      const img = await loadImgOnce(u);
+      if (img) {
+        V2_PHOTO.set(h.id, img);
+        return img;
+      }
+    }
+    V2_PHOTO.set(h.id, null);
+    return null;
+  });
+  V2_PHOTO.set(h.id, p);
+  return p;
+}
+function v2Photo(h) {
+  const v = h && V2_PHOTO.get(h.id);
+  return v && !(v instanceof Promise) ? v : null;
+}
+
+const tr = (s) => (typeof window !== "undefined" && window.soT ? window.soT(s) : s);
+const num = (n) => Number(n || 0).toLocaleString("en-GB");
+const ord = (n) => {
+  const s = ["th", "st", "nd", "rd"], v = n % 100;
+  return n + (s[(v - 20) % 10] || s[v] || s[0]);
+};
+const fmtRating = (r, scale) => {
+  const x = Number(r);
+  const t = Number.isInteger(x) ? String(x) : x.toFixed(1).replace(/\.0$/, "");
+  return `${t}/${Number(scale) === 5 ? 5 : 10}`;
+};
+const srcName = (n) => (/booking/i.test(n || "") ? "verified booking guests" : n || "guests");
+
+/** Facts for one hotel: the share-facts file first, then whatever the page passed in. */
+function v2Facts(h, o) {
+  const f = (SHARE_FACTS && SHARE_FACTS[h.id]) || {};
+  const score = o && o.greatStayOdds != null ? o.greatStayOdds : f.s != null ? f.s : null;
+  let g = f.g || [];
+  if (!g.length && o && o.verifiedGuest && o.verifiedGuest.rating != null) {
+    g = [["Guest reviews", o.verifiedGuest.rating, o.verifiedGuest.scale || 10, o.verifiedGuest.reviewCount || 0]];
+  }
+  g = g.slice().sort((a, b) => (b[3] || 0) - (a[3] || 0));
+  const reviews = g.reduce((t, s) => t + (Number(s[3]) || 0), 0);
+  const tot = g.reduce((t, s) => t + (Number(s[3]) || 0), 0);
+  const guest100 = g.length
+    ? Math.round(
+        tot > 0
+          ? g.reduce((t, s) => t + (Number(s[1]) / Number(s[2] || 10)) * 100 * (Number(s[3]) || 0), 0) / tot
+          : g.reduce((t, s) => t + (Number(s[1]) / Number(s[2] || 10)) * 100, 0) / g.length
+      )
+    : null;
+  let crit = f.c || [];
+  if (!crit.length && o && o.critic100 != null) crit = [`Critics ${o.critic100}/100`];
+  const ours = f.u && f.u !== "visited" ? f.u : o && o.firstHand && o.personalScoreLabel ? o.personalScoreLabel : null;
+  const visited = !!(f.u || (o && (o.firstHand || o.visited)));
+  const gbp = f.gbp || (h.priceSnapshot && h.priceSnapshot.nightlyGbp) || null;
+  const where = f.w || [h.location, h.country].filter(Boolean).join(", ");
+  const st = getPropertyStatusMeta(h);
+  return { name: f.n || h.name, where, brand: f.b || "", score, g, reviews, guest100, crit, ours, visited, ar: f.ar, pr: f.pr, gbp, bm: f.bm, st };
+}
+
+/* ---------- drawing helpers ---------- */
+function v2Bg(ctx, W, H) {
+  const g = ctx.createLinearGradient(0, 0, W * 0.55, H);
+  g.addColorStop(0, V2.bg0);
+  g.addColorStop(1, V2.bg1);
+  ctx.fillStyle = g;
+  ctx.fillRect(0, 0, W, H);
+}
+function v2Font(w, s) {
+  return `${w} ${s}px ${FONT_STACK}`;
+}
+function v2Header(ctx, x, y, w, sz, tag) {
+  if (KEY_IMG) ctx.drawImage(KEY_IMG, x, y, sz, sz);
+  ctx.textBaseline = "middle";
+  ctx.font = v2Font(800, Math.round(sz * 1.06));
+  ctx.fillStyle = V2.ink;
+  const tx = x + (KEY_IMG ? sz + 10 : 0);
+  ctx.fillText("StayOdds", tx, y + sz / 2 + 1);
+  const ww = ctx.measureText("StayOdds").width;
+  ctx.fillStyle = V2.orange;
+  ctx.fillText(".", tx + ww, y + sz / 2 + 1);
+  ctx.font = v2Font(700, Math.round(sz * 0.5));
+  ctx.fillStyle = V2.deep;
+  if (ctx.letterSpacing !== undefined) ctx.letterSpacing = "2px";
+  const tw = ctx.measureText(tag).width;
+  ctx.fillText(tag, x + w - tw, y + sz / 2 + 1);
+  if (ctx.letterSpacing !== undefined) ctx.letterSpacing = "0px";
+  ctx.textBaseline = "alphabetic";
+  return sz;
+}
+/** Text runs: [{t, b (bold), c (colour)}]. Returns width. */
+function v2Runs(ctx, runs, fs, draw, x, y) {
+  let cx = x || 0;
+  for (const r of runs) {
+    ctx.font = v2Font(r.b ? 700 : 600, fs);
+    if (draw) {
+      ctx.fillStyle = r.c || V2.ink;
+      ctx.fillText(r.t, cx, y);
+    }
+    cx += ctx.measureText(r.t).width;
+  }
+  return cx - (x || 0);
+}
+/** Lays out pills (wrapping); draws when draw=true. Returns height used. */
+function v2Pills(ctx, pills, x, y, maxW, fs, draw) {
+  const padX = Math.round(fs * 0.85), padY = Math.round(fs * 0.55), gap = Math.round(fs * 0.5);
+  const h = fs + padY * 2;
+  let cx = x, cy = y;
+  for (const p of pills) {
+    let w = v2Runs(ctx, p, fs, false) + padX * 2;
+    if (w > maxW) w = maxW;
+    if (cx > x && cx + w > x + maxW) {
+      cx = x;
+      cy += h + gap;
+    }
+    if (draw) {
+      fillRoundRect(ctx, cx, cy, w, h, h / 2, "#FFFFFF");
+      ctx.save();
+      roundRectPath(ctx, cx, cy, w, h, h / 2);
+      ctx.clip();
+      ctx.textBaseline = "middle";
+      v2Runs(ctx, p, fs, true, cx + padX, cy + h / 2 + 1);
+      ctx.textBaseline = "alphabetic";
+      ctx.restore();
+    }
+    cx += w + gap;
+  }
+  return pills.length ? cy - y + h : 0;
+}
+function v2Wrap(ctx, text, maxW, font, maxLines) {
+  ctx.font = font;
+  return wrapLines(ctx, text, maxW, maxLines);
+}
+function v2Text(ctx, text, x, y, maxW, fs, weight, color, lh, maxLines, draw) {
+  const lines = v2Wrap(ctx, text, maxW, v2Font(weight, fs), maxLines);
+  if (draw) {
+    ctx.fillStyle = color;
+    lines.forEach((ln, i) => ctx.fillText(ln, x, y + fs + i * lh));
+  }
+  return lines.length ? fs + (lines.length - 1) * lh + Math.round(fs * 0.25) : 0;
+}
+/** Rich paragraph with bold runs, wrapped. runs: [{t,b,c}] */
+function v2Para(ctx, runs, x, y, maxW, fs, lh, draw) {
+  const words = [];
+  runs.forEach((r) => String(r.t).split(/(\s+)/).forEach((w) => w && words.push({ ...r, t: w })));
+  let cx = x, line = 0;
+  for (const w of words) {
+    ctx.font = v2Font(w.b ? 700 : 400, fs);
+    const ww = ctx.measureText(w.t).width;
+    if (/^\s+$/.test(w.t) && cx === x) continue;
+    if (cx + ww > x + maxW && !/^\s+$/.test(w.t)) {
+      cx = x;
+      line++;
+    }
+    if (draw) {
+      ctx.fillStyle = w.c || V2.ink;
+      ctx.fillText(w.t, cx, y + fs + line * lh);
+    }
+    cx += ww;
+  }
+  return fs + line * lh + Math.round(fs * 0.3);
+}
+function v2PhotoBox(ctx, img, x, y, w, h, r, opts = {}) {
+  ctx.save();
+  roundRectPath(ctx, x, y, w, h, r);
+  ctx.clip();
+  if (img && img.naturalWidth) {
+    const ir = img.naturalWidth / img.naturalHeight, br = w / h;
+    let sx = 0, sy = 0, sw = img.naturalWidth, sh = img.naturalHeight;
+    if (ir > br) {
+      sw = sh * br;
+      sx = (img.naturalWidth - sw) / 2;
+    } else {
+      sh = sw / br;
+      sy = (img.naturalHeight - sh) / 2;
+    }
+    ctx.drawImage(img, sx, sy, sw, sh, x, y, w, h);
+  } else {
+    const g = ctx.createLinearGradient(x, y, x + w, y + h);
+    g.addColorStop(0, "#FBD9C4");
+    g.addColorStop(1, "#F6C3A5");
+    ctx.fillStyle = g;
+    ctx.fillRect(x, y, w, h);
+  }
+  if (opts.footer) {
+    const fs = opts.fs || 19;
+    if (img) {
+      const g = ctx.createLinearGradient(0, y + h - fs * 4, 0, y + h);
+      g.addColorStop(0, "rgba(0,0,0,0)");
+      g.addColorStop(1, "rgba(0,0,0,0.58)");
+      ctx.fillStyle = g;
+      ctx.fillRect(x, y + h - fs * 4, w, fs * 4);
+    }
+    ctx.font = v2Font(600, fs);
+    ctx.fillStyle = img ? "#FFFFFF" : V2.deep;
+    const by = y + h - fs * 0.95;
+    ctx.fillText("stayodds.com", x + fs * 1.15, by);
+    const t = tr("Real ratings only, nothing made up");
+    ctx.fillText(t, x + w - fs * 1.15 - ctx.measureText(t).width, by);
+  }
+  if (opts.badge) {
+    const fs = opts.badgeFs || 17;
+    ctx.font = v2Font(800, fs);
+    const bw = ctx.measureText(opts.badge).width + fs * 1.4, bh = fs * 1.9;
+    fillRoundRect(ctx, x + fs * 0.8, y + fs * 0.8, bw, bh, bh / 2, opts.badgeColor || V2.orange);
+    ctx.fillStyle = "#FFFFFF";
+    ctx.textBaseline = "middle";
+    ctx.fillText(opts.badge, x + fs * 1.5, y + fs * 0.8 + bh / 2 + 1);
+    ctx.textBaseline = "alphabetic";
+  }
+  ctx.restore();
+}
+function v2Footer(ctx, x, y, w, fs) {
+  ctx.font = v2Font(600, fs);
+  ctx.fillStyle = V2.muted;
+  ctx.fillText("stayodds.com", x, y);
+  const t = tr("Real ratings only, nothing made up");
+  ctx.fillText(t, x + w - ctx.measureText(t).width, y);
+}
+
+/* ---------- content ---------- */
+const B = (t) => ({ t, b: true, c: V2.deep });
+const T = (t) => ({ t });
+function v2SourcePill(s) {
+  return [B(fmtRating(s[1], s[2])), T(` ${srcName(s[0])}${s[3] ? ` · ${num(s[3])} ${tr("reviews")}` : ""}`)];
+}
+function v2RankPills(F) {
+  const out = [];
+  if (F.ar && F.ar[0]) out.push([B(ord(F.ar[0])), T(` of ${F.ar[1]} in ${F.ar[2]}`)]);
+  if (F.pr && F.pr[0]) out.push([B(ord(F.pr[0])), T(` of ${F.pr[1]} ${F.pr[2]} in ${F.pr[3]}`)]);
+  return out;
+}
+function v2SinglePills(F) {
+  const p = F.g.slice(0, 2).map(v2SourcePill);
+  if (F.crit.length) p.push([B(tr("Critics")), T(` ${F.crit[0]}`)]);
+  if (F.ours) p.push([B(tr("Our stay")), T(` ${F.ours}`)]);
+  p.push(...v2RankPills(F));
+  const pb = [];
+  if (F.gbp) pb.push(T(`${tr("From")} `), B(`£${num(F.gbp)}`), T(` ${tr("a night")}`));
+  if (F.bm) pb.push(T(`${pb.length ? " · " : ""}${tr("best")} ${F.bm}`));
+  if (pb.length) p.push(pb);
+  return p;
+}
+function v2BuiltFrom(F) {
+  const parts = [];
+  if (F.reviews) parts.push(`Built from ${num(F.reviews)} guest reviews (${F.g.map((s) => srcName(s[0]).replace(/^verified /, "verified ")).join(", ")})`);
+  else if (F.g.length) parts.push(`Built from guest ratings on ${F.g.map((s) => srcName(s[0])).join(", ")}`);
+  else parts.push("No guest ratings with enough reviews yet");
+  const extra = [];
+  if (F.crit.length) extra.push(`critics (${F.crit.slice(0, 2).join(", ")})`);
+  if (F.ours) extra.push("our own stay");
+  let s = parts[0] + (extra.length ? `, plus ${extra.join(" and ")}.` : ".");
+  const missing = [];
+  if (!F.crit.length) missing.push("No published critic score yet");
+  if (!F.visited) missing.push(missing.length ? "we haven't stayed yet" : "We haven't stayed yet");
+  if (missing.length) s += ` ${missing.join(", and ")}.`;
+  return s;
+}
+function v2ScoreText(F) {
+  return F.score != null ? `${F.score}%` : "—";
+}
+
+/* ---------- single hotel ---------- */
+export function renderSingleHotelCanvas(canvas, hotel, odds, format = "1:1") {
+  const W = format === "16:9" ? 1920 : 1080;
+  const H = format === "9:16" ? 1920 : 1080;
+  canvas.width = W;
+  canvas.height = H;
+  const ctx = canvas.getContext("2d");
+  const F = v2Facts(hotel, odds);
+  const img = v2Photo(hotel);
+  v2Bg(ctx, W, H);
+  const pills = v2SinglePills(F);
+  const sub = [F.where, F.brand].filter(Boolean).join(" · ");
+  const status = F.st && F.st.tone === "danger" ? `${F.st.operatingStatus}` : "";
+
+  if (format === "16:9") {
+    const pad = 64, colW = 900;
+    v2Header(ctx, pad, pad, colW, 40, tr("STAYODDS SCORE"));
+    // measure the left column, then centre it
+    const block = (draw, y0) => {
+      let y = y0;
+      ctx.font = v2Font(800, 210);
+      if (draw) {
+        ctx.fillStyle = V2.orange;
+        ctx.fillText(v2ScoreText(F), pad - 6, y + 175);
+      }
+      y += 200;
+      y += v2Text(ctx, F.name, pad, y, colW, 60, 800, V2.ink, 64, 2, draw) + 4;
+      y += v2Text(ctx, sub, pad, y, colW, 25, 400, V2.sub, 32, 1, draw) + 22;
+      if (status) y += v2Text(ctx, status, pad, y, colW, 24, 700, "#B91C1C", 30, 1, draw) + 10;
+      y += v2Pills(ctx, pills, pad, y, colW, 23, draw) + 20;
+      y += v2Text(ctx, v2BuiltFrom(F), pad, y, colW, 20, 400, V2.muted, 28, 3, draw);
+      return y - y0;
+    };
+    const top = pad + 40 + 30, avail = H - pad - top;
+    const hgt = block(false, 0);
+    block(true, top + Math.max(0, (avail - hgt) / 2));
+    v2PhotoBox(ctx, img, pad + colW + 56, pad, W - (pad + colW + 56) - pad, H - pad * 2, 32, { footer: true, fs: 20 });
+    return;
+  }
+
+  const story = format === "9:16";
+  const pad = story ? 64 : 52;
+  const cw = W - pad * 2;
+  let y = story ? 80 : 52;
+  v2Header(ctx, pad, y, cw, story ? 40 : 34, tr("STAYODDS SCORE"));
+  y += (story ? 40 : 34) + (story ? 36 : 20);
+  if (story) {
+    ctx.font = v2Font(800, 250);
+    ctx.fillStyle = V2.orange;
+    ctx.fillText(v2ScoreText(F), pad - 8, y + 210);
+    y += 240;
+    y += v2Text(ctx, F.name, pad, y, cw, 70, 800, V2.ink, 74, 2, true) + 6;
+    y += v2Text(ctx, sub, pad, y, cw, 28, 400, V2.sub, 34, 1, true) + 26;
+  } else {
+    ctx.font = v2Font(800, 160);
+    const sw = ctx.measureText(v2ScoreText(F)).width;
+    ctx.fillStyle = V2.orange;
+    ctx.fillText(v2ScoreText(F), pad - 6, y + 134);
+    const nx = pad + sw + 22, nw = W - pad - nx;
+    const nh = v2Text(ctx, F.name, nx, 0, nw, 48, 800, V2.ink, 52, 2, false);
+    const ny = y + 134 - nh - 34;
+    v2Text(ctx, F.name, nx, ny, nw, 48, 800, V2.ink, 52, 2, true);
+    v2Text(ctx, sub, nx, ny + nh + 2, nw, 21, 400, V2.sub, 26, 1, true);
+    y += 156;
+  }
+  if (status) y += v2Text(ctx, status, pad, y, cw, story ? 26 : 21, 700, "#B91C1C", 30, 1, true) + 8;
+  const pfs = story ? 26 : 21;
+  y += v2Pills(ctx, pills, pad, y, cw, pfs, true) + (story ? 24 : 16);
+  y += v2Text(ctx, v2BuiltFrom(F), pad, y, cw, story ? 23 : 18, 400, V2.muted, story ? 32 : 25, 3, true) + (story ? 24 : 14);
+  const bottom = H - (story ? 64 : 40);
+  v2PhotoBox(ctx, img, pad, y, cw, Math.max(120, bottom - y), story ? 34 : 28, { footer: true, fs: story ? 22 : 19 });
+}
+
+/* ---------- comparisons ---------- */
+function v2Verdict(list) {
+  // list: [{h, F}]
+  const scored = list.filter((e) => e.F.score != null && !(e.F.st && e.F.st.tone === "danger"));
+  const closed = list.filter((e) => e.F.st && e.F.st.tone === "danger");
+  const out = { winner: null, title: "", runs: [], badge: null, quiet: [] };
+  const anyCrit = list.some((e) => e.F.crit.length);
+  const anyVisit = list.some((e) => e.F.visited);
+  const tail = [];
+  if (!anyCrit) tail.push("No critic scores yet");
+  if (!anyVisit) tail.push(tail.length ? "we haven't stayed at these" : "We haven't stayed at these");
+  const tailRun = tail.length ? [{ t: ` ${tail.join(", and ")}.`, c: V2.muted }] : [];
+  const names = list.map((e) => e.F.name);
+  if (closed.length) {
+    out.runs.push({ t: `${closed[0].F.name} is ${closed[0].F.st.operatingStatus}. ` });
+  }
+  scored.sort((a, b) => b.F.score - a.F.score);
+  const top = scored[0], second = scored[1];
+  const mostRev = list.slice().sort((a, b) => b.F.reviews - a.F.reviews)[0];
+  const cheapest = list.filter((e) => e.F.gbp).sort((a, b) => a.F.gbp - b.F.gbp)[0];
+  if (top && second && top.F.score > second.F.score) {
+    out.winner = top.h.id;
+    out.badge = { id: top.h.id, t: tr("Winner") };
+    const margin = top.F.score - second.F.score;
+    out.title = list.length === 2
+      ? `${top.F.name} wins, ${top.F.score}% to ${second.F.score}%`
+      : `${top.F.name} comes out on top at ${top.F.score}%`;
+    const why = [];
+    if (top.F.guest100 != null && second.F.guest100 != null && top.F.guest100 !== second.F.guest100) {
+      const a = top.F.g[0], b = second.F.g[0];
+      if (a && b && a[0] === b[0]) why.push(`guests on ${srcName(a[0])} rate it ${fmtRating(a[1], a[2])} against ${fmtRating(b[1], b[2])}`);
+      else why.push(`guests rate it ${top.F.guest100}% against ${second.F.guest100}%`);
+    }
+    if (top.F.crit.length && !second.F.crit.length) why.push(`it has ${top.F.crit[0]}`);
+    else if (top.F.crit.length && second.F.crit.length) why.push(`critics back it (${top.F.crit[0]})`);
+    if (top.F.ours) why.push(`we stayed and scored it ${top.F.ours}`);
+    if (top.F.reviews > second.F.reviews * 1.5 && second.F.reviews) why.push(`${num(top.F.reviews - second.F.reviews)} more reviews back it up`);
+    out.runs.push({ t: "The difference: ", b: true });
+    out.runs.push({ t: `${top.F.name} leads by ` }, { t: `${margin} point${margin === 1 ? "" : "s"}`, b: true, c: V2.deep });
+    out.runs.push({ t: why.length ? `: ${why.slice(0, 2).join(", and ")}.` : "." });
+    if (top.F.gbp && second.F.gbp && top.F.gbp !== second.F.gbp) {
+      const d = Math.abs(top.F.gbp - second.F.gbp);
+      out.runs.push({ t: top.F.gbp < second.F.gbp ? ` It's also £${num(d)} a night cheaper.` : ` It costs £${num(d)} a night more.` });
+    }
+  } else if (scored.length >= 2) {
+    const tied = scored.filter((e) => e.F.score === top.F.score);
+    const pct = `${top.F.score}%`;
+    if (tied.length < list.length) out.quiet = list.filter((e) => !tied.includes(e)).map((e) => e.h.id);
+    out.title = tied.length === list.length
+      ? list.length === 2 ? `A dead heat at ${pct}` : `A three-way tie at ${pct}`
+      : `Two hotels share the top spot at ${pct}`;
+    const tm = tied.slice().sort((a, b) => b.F.reviews - a.F.reviews);
+    const most = tm[0], next = tm[1];
+    out.badge = { id: most.h.id, t: tr("Most reviewed") };
+    const priced = tied.filter((e) => e.F.gbp).sort((a, b) => a.F.gbp - b.F.gbp);
+    const cheap = priced[0], dear = priced[1];
+    const sents = [];
+    let s1 = "";
+    if (most.F.reviews && next) {
+      s1 = tied.length === 2
+        ? `${most.F.name} has ${num(most.F.reviews - next.F.reviews)} more reviews behind it`
+        : `${most.F.name} has the most reviews behind it`;
+    }
+    if (cheap && dear && cheap.F.gbp !== dear.F.gbp) {
+      const d = `£${num(dear.F.gbp - cheap.F.gbp)}`;
+      if (cheap === most && s1) s1 += tied.length === 2 ? ` and costs ${d} less a night` : ` and the lowest price`;
+      else sents.push(tied.length === 2 ? `${cheap.F.name} is ${d} a night cheaper` : `${cheap.F.name} has the lowest price`);
+    }
+    if (s1) sents.unshift(s1);
+    const crit = tied.filter((e) => e.F.crit.length);
+    if (crit.length && crit.length < tied.length) sents.push(`${crit[0].F.name} also has ${crit[0].F.crit[0]}`);
+    out.runs.push({ t: "The difference: ", b: true });
+    out.runs.push({ t: `${tied.length === 2 ? "Both" : "All three"} score ` }, { t: pct, b: true, c: V2.deep });
+    out.runs.push({ t: sents.length ? `. ${sents.join(". ")}.` : "." });
+  } else {
+    out.title = names.join(" vs ");
+    out.runs.push({ t: "Compare every rating source side by side." });
+  }
+  out.runs.push(...tailRun);
+  return out;
+}
+function v2ColPills(F, max) {
+  const p = [];
+  if (F.g.length === 1) {
+    const s = F.g[0];
+    p.push([B(`${srcName(s[0]).replace(/^./, (c) => c.toUpperCase())} ${fmtRating(s[1], s[2])}`), T(s[3] ? ` · ${num(s[3])} ${tr("reviews")}` : "")]);
+  } else if (F.g.length > 1) {
+    p.push([B(`${tr("Guests")} ${F.guest100}%`), T(` · ${num(F.reviews)} ${tr("reviews")}, ${F.g.length} ${tr("sources")}`)]);
+  }
+  if (F.crit.length) p.push([B(tr("Critics")), T(` ${F.crit[0]}`)]);
+  if (F.ours) p.push([B(tr("Our stay")), T(` ${F.ours}`)]);
+  p.push(...v2RankPills(F));
+  return p.slice(0, max);
+}
+function v2Column(ctx, e, x, y, w, photoH, s, verdict, draw, row) {
+  const F = e.F;
+  const isWin = verdict.winner === e.h.id;
+  const quiet = (verdict.winner && !isWin) || (verdict.quiet || []).includes(e.h.id);
+  const badge = verdict.badge && verdict.badge.id === e.h.id ? verdict.badge.t : "";
+  const fs = (n) => Math.round(n * s);
+  let ix = x, iy = y, iw = w;
+  if (row) {
+    const pw = Math.round(w * 0.46);
+    if (draw) v2PhotoBox(ctx, v2Photo(e.h), x, y, pw, photoH, fs(22), { badge, badgeFs: fs(16) });
+    ix = x + pw + fs(26);
+    iw = w - pw - fs(26);
+  } else {
+    if (draw) v2PhotoBox(ctx, v2Photo(e.h), x, y, w, photoH, fs(22), { badge, badgeFs: fs(16) });
+    iy = y + photoH + fs(18);
+  }
+  // info block
+  const info = (d, y0) => {
+    let yy = y0;
+    const sfs = fs(isWin ? 96 : 84);
+    ctx.font = v2Font(800, sfs);
+    if (d) {
+      ctx.fillStyle = quiet ? V2.quiet : V2.orange;
+      ctx.fillText(v2ScoreText(F), ix - 2, yy + sfs * 0.82);
+    }
+    yy += sfs * 0.9 + fs(6);
+    yy += v2Text(ctx, F.name, ix, yy, iw, fs(28), 800, V2.ink, fs(32), 2, d);
+    const sub = `${F.where}${F.gbp ? ` · ${tr("from")} £${num(F.gbp)} ${tr("a night")}` : ""}`;
+    yy += v2Text(ctx, sub, ix, yy, iw, fs(17), 400, V2.sub, fs(22), 2, d) + fs(10);
+    if (F.st && F.st.tone === "danger") yy += v2Text(ctx, F.st.operatingStatus, ix, yy, iw, fs(17), 700, "#B91C1C", fs(22), 1, d) + fs(6);
+    yy += v2Pills(ctx, v2ColPills(F, row ? 3 : 4), ix, yy, iw, fs(17), d);
+    return yy - y0;
+  };
+  if (row) {
+    const h = info(false, 0);
+    info(draw, y + Math.max(0, (photoH - h) / 2));
+    return photoH;
+  }
+  return photoH + fs(18) + info(draw, iy);
+}
+function v2Compare(canvas, entries, format) {
+  const W = format === "16:9" ? 1920 : 1080;
+  const H = format === "9:16" ? 1920 : 1080;
+  canvas.width = W;
+  canvas.height = H;
+  const ctx = canvas.getContext("2d");
+  const list = entries.map(([h, o]) => ({ h, F: v2Facts(h, o) }));
+  const verdict = v2Verdict(list);
+  const n = list.length;
+  const tag = n === 2 ? tr("HEAD TO HEAD") : tr("TOP 3 COMPARED");
+  v2Bg(ctx, W, H);
+  const story = format === "9:16", wide = format === "16:9";
+  const pad = wide ? 64 : story ? 56 : 48;
+  const cw = W - pad * 2;
+  let y = wide ? 56 : story ? 72 : 48;
+  const hs = wide ? 38 : story ? 40 : 32;
+  v2Header(ctx, pad, y, cw, hs, tag);
+  y += hs + (story ? 30 : 20);
+  const tfs = wide ? 44 : story ? 52 : 34;
+  y += v2Text(ctx, verdict.title, pad, y, cw, tfs, 800, V2.ink, tfs * 1.1, 2, true) + (story ? 24 : 16);
+  // bottom: verdict box + footer
+  const vfs = wide ? 22 : story ? 25 : 19;
+  const vpadX = Math.round(vfs * 1.2), vpadY = Math.round(vfs * 0.9);
+  const vh = v2Para(ctx, verdict.runs, 0, 0, cw - vpadX * 2, vfs, vfs * 1.38, false) + vpadY * 2;
+  const ffs = wide ? 19 : story ? 21 : 17;
+  const footY = H - (story ? 52 : wide ? 44 : 36);
+  const vy = footY - ffs - (story ? 26 : 18) - vh;
+  fillRoundRect(ctx, pad, vy, cw, vh, 18, "#FFFFFF");
+  v2Para(ctx, verdict.runs, pad + vpadX, vy + vpadY - 2, cw - vpadX * 2, vfs, vfs * 1.38, true);
+  v2Footer(ctx, pad, footY, cw, ffs);
+  // middle: hotels
+  const top = y, bottom = vy - (story ? 30 : 20), avail = bottom - top;
+  if (story) {
+    const gap = n === 2 ? 44 : 28;
+    const rowH = Math.min(n === 2 ? 560 : 400, (avail - gap * (n - 1)) / n);
+    const s = n === 2 ? 1.15 : 1.0;
+    const total = rowH * n + gap * (n - 1);
+    let ry = top + (avail - total) / 2;
+    for (const e of list) {
+      v2Column(ctx, e, pad, ry, cw, rowH, s, verdict, true, true);
+      ry += rowH + gap;
+    }
+    return;
+  }
+  const gap = wide ? 40 : n === 2 ? 28 : 20;
+  const colW = (cw - gap * (n - 1)) / n;
+  const s = wide ? (n === 2 ? 1.35 : 1.08) : n === 2 ? 1.0 : 0.82;
+  // photo height: as tall as fits after the tallest info block
+  const infoH = Math.max(...list.map((e) => v2Column(ctx, e, 0, 0, colW, 0, s, verdict, false, false)));
+  const photoH = Math.max(160, Math.min(wide ? 470 : 400, avail - infoH));
+  let cx = pad;
+  const colTotal = photoH + infoH;
+  const cy = top + Math.max(0, (avail - colTotal) / 2);
+  for (const e of list) {
+    v2Column(ctx, e, cx, cy, colW, photoH, s, verdict, true, false);
+    cx += colW + gap;
+  }
+}
+export function renderVsCanvas(canvas, hotelA, hotelB, oddsA, oddsB, format = "1:1") {
+  v2Compare(canvas, [[hotelA, oddsA], [hotelB, oddsB]], format);
+}
+export function renderThreeWayCanvas(canvas, hotelA, hotelB, hotelC, oddsA, oddsB, oddsC, format = "1:1") {
+  v2Compare(canvas, [[hotelA, oddsA], [hotelB, oddsB], [hotelC, oddsC]], format);
 }

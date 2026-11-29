@@ -6104,6 +6104,16 @@ html.is-embedded .stayodds-site-header + .hub-tabs-bar .hub-tab.active {
   max-width: 270px;
 }
 
+.so-share-canvas.is-wide {
+  max-width: 100%;
+}
+.so-share-preview-wrap {
+  background: #F3ECE2 !important;
+}
+.so-share-format-row {
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+}
+
 .so-share-toast {
   display: none;
   margin-bottom: 12px;
