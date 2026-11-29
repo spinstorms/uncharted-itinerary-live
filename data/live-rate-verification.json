@@ -1,9 +1,9 @@
 {
-  "checkedAt": "2026-11-29T17:27:43Z",
+  "checkedAt": "2026-11-29T18:21:19Z",
   "counts": {
-    "verified": 1441,
+    "verified": 1434,
     "conflict": 11,
-    "unchecked": 11,
+    "unchecked": 24,
     "mismatch": 16
   },
   "mismatch": [
@@ -300,6 +300,14 @@
       "status": "unchecked"
     },
     {
+      "id": "gorgeous-george-hotel",
+      "name": "Gorgeous George Hotel",
+      "liteapiId": "lp1c5dfc",
+      "liteapiName": "",
+      "km": null,
+      "status": "unchecked"
+    },
+    {
       "id": "rosewood-mandarina",
       "name": "Rosewood Mandarina",
       "liteapiId": "lp6584638d",
@@ -313,6 +321,102 @@
       "liteapiId": "lp6557080d",
       "liteapiName": "BodyHoliday - All inclusive",
       "km": 1.5,
+      "status": "unchecked"
+    },
+    {
+      "id": "the-london-edition",
+      "name": "The London EDITION",
+      "liteapiId": "lp1f940",
+      "liteapiName": "",
+      "km": null,
+      "status": "unchecked"
+    },
+    {
+      "id": "the-st-regis-florence",
+      "name": "The St. Regis Florence",
+      "liteapiId": "lp22792",
+      "liteapiName": "",
+      "km": null,
+      "status": "unchecked"
+    },
+    {
+      "id": "the-ritz-carlton-fort-lauderdale",
+      "name": "The Ritz-Carlton, Fort Lauderdale",
+      "liteapiId": "lp3cf60",
+      "liteapiName": "",
+      "km": null,
+      "status": "unchecked"
+    },
+    {
+      "id": "the-ritz-carlton-half-moon-bay",
+      "name": "The Ritz-Carlton, Half Moon Bay",
+      "liteapiId": "lp2f698",
+      "liteapiName": "",
+      "km": null,
+      "status": "unchecked"
+    },
+    {
+      "id": "four-seasons-st-louis",
+      "name": "Four Seasons St. Louis",
+      "liteapiId": "lp3fd12",
+      "liteapiName": "",
+      "km": null,
+      "status": "unchecked"
+    },
+    {
+      "id": "jw-marriott-mumbai-juhu",
+      "name": "JW Marriott Mumbai Juhu",
+      "liteapiId": "lp38fc6",
+      "liteapiName": "",
+      "km": null,
+      "status": "unchecked"
+    },
+    {
+      "id": "jw-marriott-panama",
+      "name": "JW Marriott Panama",
+      "liteapiId": "lp5a354",
+      "liteapiName": "",
+      "km": null,
+      "status": "unchecked"
+    },
+    {
+      "id": "jw-marriott-hotel-bangkok",
+      "name": "JW Marriott Hotel Bangkok",
+      "liteapiId": "lp38fc3",
+      "liteapiName": "",
+      "km": null,
+      "status": "unchecked"
+    },
+    {
+      "id": "mandarin-oriental-guangzhou",
+      "name": "Mandarin Oriental, Guangzhou",
+      "liteapiId": "lp67ebf",
+      "liteapiName": "",
+      "km": null,
+      "status": "unchecked"
+    },
+    {
+      "id": "andaz-scottsdale-resort-bungalows",
+      "name": "Andaz Scottsdale Resort & Bungalows",
+      "liteapiId": "lp946f6",
+      "liteapiName": "",
+      "km": null,
+      "status": "unchecked"
+    },
+    {
+      "id": "hyatt-zilara-rose-hall-adults-only-all-inclusive",
+      "name": "Hyatt Zilara Rose Hall Adults Only - All Inclusive",
+      "liteapiId": "lp6ff64",
+      "liteapiName": "",
+      "km": null,
+      "status": "unchecked"
+    },
+    {
+      "id": "the-ritz-carlton-pentagon-city",
+      "name": "The Ritz Carlton, Pentagon City",
+      "liteapiId": "lp1ddcd",
+      "liteapiName": "",
+      "km": null,
       "status": "unchecked"
     }
   ]

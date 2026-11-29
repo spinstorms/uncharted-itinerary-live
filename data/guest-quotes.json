@@ -4981,6 +4981,55 @@
   "waterMentions": [],
   "waterChecked": 2
  },
+ "bahia-vik-jose-ignacio": {
+  "fetched": "2026-11-29",
+  "provider": "LiteAPI (Nuitée)",
+  "reviewsInFeed": 34,
+  "quotes": [
+   {
+    "date": "2025-04-17",
+    "source": "Verified booking guest",
+    "score": 10.0,
+    "travellerType": "",
+    "headline": "Espectacular todo",
+    "liked": "El lugar es bellísimo. Las instalaciones y el personal son geniales. Nos sorprendió que no tenga Lobby. El desayuno exquisito y gruten free!!",
+    "disliked": "",
+    "language": "en"
+   },
+   {
+    "date": "2025-04-15",
+    "source": "Verified booking guest",
+    "score": 6.0,
+    "travellerType": "",
+    "headline": "Disappointing!",
+    "liked": "Play Vik has the perfect location and the architecture is really spectacular in this particular setting. However, the hotel really needs lots of TLC. It is looking VERY tired. Outdoor and indoor sofas need to be re-uphostered and or cleaned. Screens need to be changed. The plaster from our sink was broken. The corner of the vanity was damaged by water and the veneer peeling … Need i say more? (I have take photos). No…",
+    "disliked": "",
+    "language": "en"
+   },
+   {
+    "date": "2025-04-14",
+    "source": "Verified booking guest",
+    "score": 10.0,
+    "travellerType": "",
+    "headline": "",
+    "liked": "Tudo maravilhoso, lugar, vista, tamanho dos quartos, pressao da água, staff... Meu unico ponto é a gastronomia que é mto ruim. O café da manhã muito modesto, croissaint triste, sem crocância... O restaurante tinha um gnocchi um dos piores que ja comi, nem.consegui terminar, o peixe cheirava mal e o pure era amargo. Muito ruim. Nem quis tomar cafe novamente e nunca mais comeria no hotel.",
+    "disliked": "",
+    "language": "en"
+   },
+   {
+    "date": "2025-04-02",
+    "source": "Tripadvisor",
+    "score": 10.0,
+    "travellerType": "Friends getaway",
+    "headline": "My favorite hotel in my own country",
+    "liked": "Im uruguayan and I stayed over at playa vik with a friend for one night at the end of march. We were already in punta del este and when I told my friend about this place, we decided on the spot to stay there on Sunday, instead of leaving for Montevideo. The day was perfect for march and we swam on the pool all day, watched the sunset and it was perfect, and at night swimming with the star like lights is truly a dream…",
+    "disliked": "",
+    "language": "en"
+   }
+  ],
+  "waterMentions": [],
+  "waterChecked": 2
+ },
  "ballyfin-demesne": {
   "fetched": "2026-11-25",
   "provider": "LiteAPI (Nuitée)",
@@ -14730,6 +14779,25 @@
   "waterMentions": [],
   "waterChecked": 2
  },
+ "elewana-the-manor-at-ngorongoro": {
+  "fetched": "2026-11-29",
+  "provider": "LiteAPI (Nuitée)",
+  "reviewsInFeed": 4,
+  "quotes": [
+   {
+    "date": "2024-09-18",
+    "source": "Verified booking guest",
+    "score": 10.0,
+    "travellerType": "review category business travellers",
+    "headline": "An incredible place to stay near the Ngorongoro Crater",
+    "liked": "We liked everything at the Manor. Altus, the GM has put together an incredible experience for their guest. The staff was incredibly attentive, going above and beyond to please us. Charles, who was our main person there, left us a warm bath ready for when we got back from safari and set up a special private dinner for us. The property, overall, was picturesque; the photos aren't able to show how beautiful this propert…",
+    "disliked": "We liked everything",
+    "language": "en"
+   }
+  ],
+  "waterMentions": [],
+  "waterChecked": 2
+ },
  "eliamos-villas-hotel-and-spa": {
   "fetched": "2026-11-25",
   "provider": "LiteAPI (Nuitée)",
@@ -16515,6 +16583,61 @@
    }
   ],
   "waterMentions": [],
+  "waterChecked": 2
+ },
+ "fouquets-saint-barth": {
+  "fetched": "2026-11-29",
+  "provider": "LiteAPI (Nuitée)",
+  "reviewsInFeed": 61,
+  "quotes": [
+   {
+    "date": "2025-08-01",
+    "source": "Verified booking guest",
+    "score": 10.0,
+    "travellerType": "family with children",
+    "headline": "",
+    "liked": "We loved this hotel, however there were no locks on the door of one of the bedrooms in our suite. The room could be accessed from the outside. The hotel is on a beautiful hilltop but, we couldn’t let our kids sleep in that room. The hotel had no way to rectify. The hotel and staff are amazing but that would be a consideration for not returning to the 3 bedroom suite.",
+    "disliked": "",
+    "language": "en"
+   },
+   {
+    "date": "2025-07-31",
+    "source": "Verified booking guest",
+    "score": 10.0,
+    "travellerType": "",
+    "headline": "",
+    "liked": "It was an amazing and an unforgettable experience from start to finish. The staff of the hotel and the beach club went out of their way to make sure our stay was memorable and comfortable, starting with a welcome bottle of Moët to celebrate our anniversary. The front desk staff was terrific. They arranged the rental car to be delivered to the hotel and picked up from the hotel at the end of our stay. The valet servic…",
+    "disliked": "",
+    "language": "en"
+   },
+   {
+    "date": "2025-07-24",
+    "source": "Verified booking guest",
+    "score": 10.0,
+    "travellerType": "family with children",
+    "headline": "",
+    "liked": "This property provided an exceptional guest experience. The meticulous attention to detail within the accommodations, designed to enhance the overall vacation experience, was truly remarkable. Furthermore, the logistical planning and transportation arrangements were flawlessly executed. We anticipate a return visit to St. Barth, and to the GYP SEA HOTEL",
+    "disliked": "",
+    "language": "en"
+   },
+   {
+    "date": "2025-06-25",
+    "source": "Verified booking guest",
+    "score": 10.0,
+    "travellerType": "",
+    "headline": "",
+    "liked": "Excellent staff and service. Highly recommend.",
+    "disliked": "",
+    "language": "en"
+   }
+  ],
+  "waterMentions": [
+   {
+    "date": "2017-05-29",
+    "source": "Verified booking guest",
+    "text": "The first thing that impressed me was the customer service, starting with the free airport shuttle with a driver offering a cool bottle of water on a hot day."
+   }
+  ],
   "waterChecked": 2
  },
  "four-seasons-astir-palace-athens": {
@@ -45018,6 +45141,66 @@
   "waterMentions": [],
   "waterChecked": 2
  },
+ "regent-beijing": {
+  "fetched": "2026-11-29",
+  "provider": "LiteAPI (Nuitée)",
+  "reviewsInFeed": 649,
+  "quotes": [
+   {
+    "date": "2026-11-20",
+    "source": "Verified booking guest",
+    "score": 4.0,
+    "travellerType": "couple",
+    "headline": "Avoid if you cant sleep in warm rooms with no air conditioning.",
+    "liked": "Location and value",
+    "disliked": "No ac and very warm rooms",
+    "language": "en"
+   },
+   {
+    "date": "2026-11-19",
+    "source": "Verified booking guest",
+    "score": 4.0,
+    "travellerType": "solo traveller",
+    "headline": "Disappointed",
+    "liked": "",
+    "disliked": "Small lobby. Freezing cold in the lobby. Room: was cold and couldn’t get the temperature up so they placed a standalone heater.",
+    "language": "en"
+   },
+   {
+    "date": "2026-11-18",
+    "source": "Verified booking guest",
+    "score": 10.0,
+    "travellerType": "solo traveller",
+    "headline": "Great hotel in perfect location",
+    "liked": "Luxurious hotel with great service and very large breakfast buffet",
+    "disliked": "Warm room but staff provided fan and opened windows - great service",
+    "language": "en"
+   },
+   {
+    "date": "2026-11-14",
+    "source": "Verified booking guest",
+    "score": 2.0,
+    "travellerType": "family with children",
+    "headline": "",
+    "liked": "Location",
+    "disliked": "The room requires renovation old and outdated, AC was also not working correctly.",
+    "language": "en"
+   }
+  ],
+  "waterMentions": [
+   {
+    "date": "2026-09-01",
+    "source": "Verified booking guest",
+    "text": "The amenities were good, and they provided plenty of complimentary water, coffee, and tea."
+   },
+   {
+    "date": "2026-04-29",
+    "source": "Verified booking guest",
+    "text": "When we were waiting for our taxis in the lobby, bellboy brought us bottles of water free of charge, which wasn’t an expensive but a very well thought out gesture."
+   }
+  ],
+  "waterChecked": 2
+ },
  "regent-hong-kong": {
   "fetched": "2026-11-25",
   "provider": "LiteAPI (Nuitée)",
@@ -55628,6 +55811,55 @@
     "headline": "Luxurious Adult Getaway",
     "liked": "The staff was very attentive and welcoming. I loved the coffee in the room, the comfy robes and the luggage tags they gave us. The pool is especially beautiful. The room was luxurious and comfortable. Complimentary transportation to 7 falls and other nearby sites was also available.",
     "disliked": "The food we had was delicious but all the restaurants are very expensive. I would have loved to bring my kids and grandkids here in the future but the cost of food ($19.00 kids chicken fingers) makes it undoable.",
+    "language": "en"
+   }
+  ],
+  "waterMentions": [],
+  "waterChecked": 2
+ },
+ "the-burman-hotel": {
+  "fetched": "2026-11-29",
+  "provider": "LiteAPI (Nuitée)",
+  "reviewsInFeed": 7,
+  "quotes": [
+   {
+    "date": "2025-09-17",
+    "source": "Verified booking guest",
+    "score": 10.0,
+    "travellerType": "",
+    "headline": "Great hotel, fantastic staff.",
+    "liked": "Elegant hotel in a great location in the old town. Room not huge but large enough and very comfortable with every possible amenity. Great breakfast. Fantastic staff - very helpful and friendly. Great attention to detail. I would highly recommend this hotel.",
+    "disliked": "",
+    "language": "en"
+   },
+   {
+    "date": "2025-09-13",
+    "source": "Verified booking guest",
+    "score": 10.0,
+    "travellerType": "",
+    "headline": "",
+    "liked": "When we go back to Tallin we definitely will stay in this beautiful hotel again. Very happy. As it was only new there were a couple of hiccups but all was fabulous.",
+    "disliked": "",
+    "language": "en"
+   },
+   {
+    "date": "2025-08-29",
+    "source": "Verified booking guest",
+    "score": 10.0,
+    "travellerType": "",
+    "headline": "Perfect stay in every way",
+    "liked": "I can’t praise this hotel enough! It’s all in the details. Next level breakfast and the bakery brings a nice touch. Will only stay here from now on when in Tallinn, 10/10. The spa is very peaceful and great massages.",
+    "disliked": "",
+    "language": "en"
+   },
+   {
+    "date": "2025-07-28",
+    "source": "Verified booking guest",
+    "score": 10.0,
+    "travellerType": "",
+    "headline": "",
+    "liked": "The hotel is outstanding, refine and elegant. The rooms are comfortable and the staff is knowledgeable and helpful. Breakfast was over and above my expectations. The only thing they need to improve is in make is sustainable, there is many plastic waste when it come to shampoo and soap. Also my room didn’t have a full length mirror.",
+    "disliked": "",
     "language": "en"
    }
   ],
@@ -70640,6 +70872,61 @@
    }
   ],
   "waterMentions": [],
+  "waterChecked": 2
+ },
+ "westin-bora-bora": {
+  "fetched": "2026-11-29",
+  "provider": "LiteAPI (Nuitée)",
+  "reviewsInFeed": 132,
+  "quotes": [
+   {
+    "date": "2026-11-14",
+    "source": "Verified booking guest",
+    "score": 10.0,
+    "travellerType": "couple",
+    "headline": "Everybody should have a brief time in the Bora Bora paradise k",
+    "liked": "Unbelievably beautiful natural surroundings. Facilities blend with natural environment. Chilled atmosphere. Great for relaxing or being a little more adventurous with water based trips and activities. Novelty of over water bungalows. Staff are incredibly responsive and helpful. Sufficient dining options. Great buffet breakfast.",
+    "disliked": "It is exactly as advertised.",
+    "language": "en"
+   },
+   {
+    "date": "2026-10-12",
+    "source": "Verified booking guest",
+    "score": 9.0,
+    "travellerType": "couple",
+    "headline": "À stop in paradise",
+    "liked": "Breakfast was an excellent buffet in a very pleasant area face to the Lagoon. People very nice and helpful. Best polynésien show of all resorts",
+    "disliked": "Wine is Too expensive.",
+    "language": "en"
+   },
+   {
+    "date": "2026-09-09",
+    "source": "Verified booking guest",
+    "score": 7.0,
+    "travellerType": "couple",
+    "headline": "Stunning Setting, Disappointing Service",
+    "liked": "Our bungalow was amazing and the resort itself is beautiful The bar for sunset/at night is amazing, staff is attentive and very good Good breakfast buffet but the coffee was bad except for the Iced Latte which was drinkable",
+    "disliked": "Terrible service! Poorly trained staff, not a lot of food choices between the lunch and dinner menus and the Asian set menus at their signature restaurant was disappointing It’s Bora Bora and you pay for the name but it’s very overpriced",
+    "language": "en"
+   },
+   {
+    "date": "2026-08-22",
+    "source": "Verified booking guest",
+    "score": 10.0,
+    "travellerType": "couple",
+    "headline": "A little piece of paradise",
+    "liked": "The Westin Bora Bora Resort and Spa is a little piece of paradise. White sand beaches, warm blue water and exceptional overwater bungalows to stay in were just superb. The buffet breakfast was amazing with everything from fresh croissants and fruit to French toast and waffles. All the staff are so friendly and attentive. We even spotted a sea turtle in the lagoon!",
+    "disliked": "An afternoon yoga class (instead of just an early morning class) would have been nice.",
+    "language": "en"
+   }
+  ],
+  "waterMentions": [
+   {
+    "date": "2025-02-19",
+    "source": "Verified booking guest",
+    "text": "They had refillable water bottles at check in and water filling stations throughout the resort."
+   }
+  ],
   "waterChecked": 2
  },
  "whatley-manor-hotel-and-spa": {
