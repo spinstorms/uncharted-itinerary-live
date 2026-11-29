@@ -188,9 +188,13 @@ def gemini(items: list[str], lang_name: str, key: str) -> list[str] | None:
         "contents": [{"parts": [{"text": prompt}]}],
         "generationConfig": {"temperature": 0.2, "responseMimeType": "application/json"},
     }).encode("utf-8")
-    model = os.environ.get("GEMINI_TRANSLATE_MODEL", "gemini-flash-lite-latest")
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
-    for attempt in range(5):
+    for attempt in range(8):
+        with MODEL_LOCK:
+            if MODEL_I[0] >= len(MODELS):
+                QUOTA_HIT.set()
+                return None
+            model = MODELS[MODEL_I[0]]
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
         req = urllib.request.Request(url, data=body, method="POST",
                                      headers={"Content-Type": "application/json", "X-goog-api-key": key})
         try:
@@ -205,23 +209,46 @@ def gemini(items: list[str], lang_name: str, key: str) -> list[str] | None:
                 msg = e.read().decode("utf-8", "ignore")
                 # Free tier: a per-DAY limit means stop until tomorrow; a per-minute
                 # limit just means wait and retry.
-                if "PerDay" in msg or attempt == 4:
-                    QUOTA_HIT.set()
-                    qid = re.findall(r'"quotaId":\s*"([^"]+)"', msg)
-                    print(f"  [stop] Gemini daily quota reached ({', '.join(sorted(set(qid))) or 'no id'})", flush=True)
-                    return None
+                if "PerDay" in msg or attempt == 7:
+                    # each free model has its own daily allowance: move on to the next one
+                    with MODEL_LOCK:
+                        if MODEL_I[0] < len(MODELS) and MODELS[MODEL_I[0]] == model:
+                            MODEL_I[0] += 1
+                            nxt = MODELS[MODEL_I[0]] if MODEL_I[0] < len(MODELS) else None
+                            print(f"  [quota] {model} used up for today; {'switching to ' + nxt if nxt else 'no free models left'}", flush=True)
+                        if MODEL_I[0] >= len(MODELS):
+                            QUOTA_HIT.set()
+                            print("  [stop] Gemini daily quota reached on every free model", flush=True)
+                            return None
+                    continue
                 wait = re.findall(r'"retryDelay":\s*"(\d+)', msg)
                 time.sleep(int(wait[0]) + 2 if wait else 20 * (attempt + 1))
                 continue
             if e.code in (500, 502, 503, 504):
                 time.sleep(4 * (attempt + 1))
                 continue
-            print(f"  [warn] HTTP {e.code}: {e.read()[:200]!r}", flush=True)
+            if e.code in (400, 404) and b"model" in (err := e.read()).lower():
+                with MODEL_LOCK:
+                    if MODEL_I[0] < len(MODELS) and MODELS[MODEL_I[0]] == model:
+                        MODEL_I[0] += 1
+                        print(f"  [model] {model} not available; trying the next free model", flush=True)
+                continue
+            print(f"  [warn] HTTP {e.code}", flush=True)
             return None
         except Exception as e:  # noqa: BLE001
             print(f"  [warn] {e}", flush=True)
             time.sleep(2)
     return None
+
+
+# Free-tier models, each with its own daily allowance (no billing on this key). Tried in order.
+MODELS = [m.strip() for m in os.environ.get(
+    "GEMINI_TRANSLATE_MODELS",
+    os.environ.get("GEMINI_TRANSLATE_MODEL", "") or
+    "gemini-flash-lite-latest,gemini-2.5-flash-lite,gemini-2.0-flash-lite,gemini-2.0-flash,gemini-2.5-flash,gemini-flash-latest",
+).split(",") if m.strip()]
+MODEL_I = [0]
+MODEL_LOCK = threading.Lock()
 
 
 def translate(dist: Path, langs: list[str], budget_s: int) -> None:
