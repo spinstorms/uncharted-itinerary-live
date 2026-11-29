@@ -3313,7 +3313,7 @@ def main() -> None:
         return u if u.startswith("http") else f"https://uncharteditinerary.com/{u.lstrip('/')}" if u else ""
     (ROOT / "data" / "app-photos.json").write_text(
         json.dumps({"updatedAt": now_iso, "photos": {h["id"]: _abs(h.get("thumbnail")) for h in directory if h.get("thumbnail")},
-                    "galleries": {k: [p["u"] for p in v.get("photos", [])[:6]] for k, v in (_GALLERY or {}).items()}},
+                    "galleries": {k: [p["u"] for p in v.get("photos", [])[:12]] for k, v in (_GALLERY or {}).items()}},
                    separators=(",", ":"), ensure_ascii=False),
         encoding="utf-8",
     )
