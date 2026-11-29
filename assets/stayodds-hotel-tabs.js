@@ -77,7 +77,14 @@
       t.btn.setAttribute("aria-selected", i === j ? "true" : "false");
       t.panel.hidden = i !== j;
     });
-    if (scroll) wrap.scrollIntoView({ behavior: "smooth", block: "start" });
+    if (scroll) {
+      var r = TABS[i].panel.getBoundingClientRect();
+      if (r.top > window.innerHeight * 0.55 || r.top < 0) {
+        var head = document.querySelector(".site-header, header");
+        var off = (head && getComputedStyle(head).position === "sticky" ? head.offsetHeight : 0) + 12;
+        window.scrollTo({ top: window.scrollY + r.top - off - 8, behavior: "smooth" });
+      }
+    }
   }
   function span(cls, text) { var e = document.createElement("span"); e.className = cls; e.textContent = text; return e; }
   TABS.forEach(function (t, i) {
@@ -90,7 +97,7 @@
     b.appendChild(span("so-tab-s", SUB[t.key]));
     b.appendChild(span("so-tab-o", "Open →"));
     t.btn = b;
-    b.addEventListener("click", function () { show(i, false); });
+    b.addEventListener("click", function () { show(i, true); });
     bar.appendChild(b);
   });
   // Best months can be drawn by another script after this one runs: add the number when it appears.
