@@ -3,6 +3,10 @@ name: Normalize hotel regions (free)
 on:
   workflow_dispatch:
 
+permissions:
+  contents: write
+  actions: write
+
 concurrency:
   group: complete-hotels
   cancel-in-progress: false
@@ -21,3 +25,24 @@ jobs:
           python-version: "3.11"
       - name: Put every hotel into one of the 8 map regions (Supabase only, no paid APIs)
         run: python3 scripts/normalize_regions_and_prices.py --regions-only
+      - name: Rebuild site data from Supabase (free)
+        run: python3 scripts/build_stayodds_site.py --data-only
+      - name: Commit results
+        id: commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if git diff --cached --quiet; then echo "pushed=false" >> "$GITHUB_OUTPUT"; exit 0; fi
+          git commit -m "chore: hotel regions normalized"
+          git stash push --include-untracked -q || true
+          for i in 1 2 3 4 5; do
+            git pull --rebase -X ours origin main && git push origin main && { echo "pushed=true" >> "$GITHUB_OUTPUT"; exit 0; }
+            sleep $((i * 10))
+          done
+          exit 1
+      - name: Publish stayodds.com
+        if: steps.commit.outputs.pushed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run publish-stayodds.yml --ref main
