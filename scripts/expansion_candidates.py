@@ -35,24 +35,24 @@ BASE = "https://api.liteapi.travel/v3.0"
 BRANDS: list[tuple[str, int, str, list[str]]] = [
     ("Thompson", 12, r"thompson", ["thompson"]),
     ("Hyatt Zilara / Ziva", 8, r"zilara|ziva", ["zilara", "ziva"]),
-    ("Andaz", 12, r"^andaz", ["andaz"]),
+    ("Andaz", 20, r"^andaz", ["andaz"]),
     ("EDITION", 12, r"edition", ["edition"]),
     ("Alila", 8, r"^alila", ["alila"]),
     ("Park Hyatt", 25, r"park hyatt", ["park hyatt"]),
-    ("St. Regis", 30, r"st ?regis", ["st regis"]),
-    ("Ritz-Carlton", 40, r"ritz[- ]carlton", ["ritz carlton"]),
-    ("Four Seasons", 35, r"^four seasons", ["four seasons"]),
+    ("St. Regis", 33, r"st ?regis", ["st regis"]),
+    ("Ritz-Carlton", 45, r"ritz[- ]carlton", ["ritz carlton"]),
+    ("Four Seasons", 40, r"^four seasons", ["four seasons"]),
     ("Conrad", 15, r"^conrad", ["conrad"]),
     ("JW Marriott", 10, r"jw marriott", ["jw marriott"]),
-    ("Waldorf Astoria", 10, r"waldorf", ["waldorf astoria"]),
-    ("1 Hotels", 6, r"^1 hotels?", ["^1 hotel"]),
+    ("Waldorf Astoria", 12, r"waldorf", ["waldorf astoria"]),
+    ("1 Hotels", 8, r"^1 hotels?", ["^1 hotel"]),
     ("Pendry", 6, r"pendry", ["pendry"]),
     ("Montage", 4, r"^montage", ["montage"]),
     ("Nobu", 6, r"nobu", ["nobu hotel", "nobu ryokan", "nobu"]),
-    ("Langham", 6, r"langham", ["langham"]),
+    ("Langham", 6, r"langham", ["^the langham", "^langham"]),
     ("Rosewood", 5, r"rosewood", ["rosewood"]),
     ("Six Senses", 6, r"six senses", ["six senses"]),
-    ("Mandarin Oriental", 8, r"mandarin oriental", ["mandarin oriental"]),
+    ("Mandarin Oriental", 12, r"mandarin oriental", ["mandarin oriental"]),
 ]
 
 # where luxury brands operate; LiteAPI wants a country per call
@@ -84,7 +84,12 @@ def norm(s: str) -> str:
     return re.sub(r"\s+", " ", re.sub(r"[^a-z0-9 ]+", " ", s)).strip()
 
 
-NOT_HOTEL = re.compile(r"\b(residence|residences|apartment|apartments|condo|condominium|villa rental|vacation|private home|serviced)\b")
+NOT_HOTEL = re.compile(r"\b(residence|residences|apartment|apartments|condo|condominium|villa rental|vacation|private home|serviced|family suites|club by)\b")
+
+
+def compact(s: str) -> str:
+    s = re.sub(r"(?i)\b(the|hotel|resort|by hyatt|a hyatt brand)\b", "", s or "")
+    return re.sub(r"[^a-z0-9]+", "", unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower())
 
 
 def brand_ok(n: str, kws: list[str]) -> bool:
@@ -113,6 +118,7 @@ def main() -> int:
     OUT.mkdir(exist_ok=True)
     existing = json.loads((ROOT / "data" / "stayodds-directory.json").read_text(encoding="utf-8"))["hotels"]
     have_ids = {str(h.get("nuiteeHotelId")) for h in existing if h.get("nuiteeHotelId")}
+    have_compact = {compact(h["name"]) for h in existing}
     have_pts = [(norm(h["name"]), (h.get("lat"), h.get("lng"))) for h in existing]
 
     chains = (get("/data/chains", {}, key) or {}).get("data") or []
@@ -156,10 +162,12 @@ def main() -> int:
                 continue
             n = norm(h.get("name"))
             pt = (h.get("latitude"), h.get("longitude"))
+            if compact(h.get("name")) in have_compact:
+                continue  # same hotel name already in StayOdds (any distance)
             if any(km(pt, p) < 3 and (n in en or en in n or len(set(n.split()) & set(en.split())) >= 3) for en, p in have_pts):
                 continue  # already in StayOdds under another id
-            if not h.get("reviewCount"):
-                continue  # no real guest reviews to rank by
+            if (h.get("reviewCount") or 0) < 30:
+                continue  # too few real guest reviews to rank by
             if NOT_HOTEL.search(n) or re.search(r"vr_pm|property management", norm(h.get("chain") or "")):
                 continue  # residences / holiday rentals, not the hotel
             if h.get("stars") is not None and float(h.get("stars") or 0) < 4.0:
