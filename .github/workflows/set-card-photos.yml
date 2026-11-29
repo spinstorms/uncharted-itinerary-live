@@ -34,6 +34,8 @@ jobs:
         env:
           NUITEE_API_KEY: ${{ secrets.NUITEE_API_KEY }}
         run: python3 scripts/optimize_thumbnails.py
+      - name: Save the last hotel photos still loaded from other servers (free, needed for share cards)
+        run: python3 scripts/cache_missing_photos.py
       - name: Commit
         env:
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
