@@ -92,6 +92,12 @@ API sources:
    - Pins: missing for Amanvari and Amanwella.
    **Next agent:** find credited, openly licensed photos (Wikimedia Commons) for Amanwana and Amanwella via `data/card-photo-overrides.json`, check Amanvari's photo, and add pins only from a real geocoder or official source.
 
+10. 29 Nov 23:30 (Claude): **Map region fix.** The map showed one-hotel chips ("Thailand (1)", "Bali & Indonesia (1)", "Los Angeles & Americas (3)", "Indian Ocean & Africa (1)") because 6 hotels had non-standard `properties.region` values (The Siam, The Heights Melasti, Eden Rock, Giraffe Manor, The Sun Rose, Aman New York).
+   - `normalize_regions_and_prices.py`: added Saint Barthélemy, United States/USA, Canada.
+   - New free workflow `normalize-regions.yml`: puts every Supabase hotel into one of the 8 regions, rebuilds data (`--data-only`), commits and publishes. Runs 46323122111 (15 records fixed; 7 Costa Rica and 1 Belize lodges moved from "Caribbean & Mexico" to "Americas", matching the country rules) and the follow-up rebuild.
+   - Guards so it can't come back: `build_stayodds_site.py` `_canon_region()`; app `lib/payload.ts` `canonRegion()`; app cache key v25. Android OTA sent (commit c3715a8).
+   - The map's region list must only ever hold the 8 regions. If a new hotel is added, run `normalize-regions` afterwards.
+
 ## App changes (full list: `RELEASE-NEXT.md` in stayscore-app, newest first)
 All of these are live on Android by over-the-air update. iOS gets them in one update after Apple approves 1.0 (build 15, commit `d997efc`, runtime 1.0.0; no new build needed):
 - No 'last updated/checked' dates by guest ratings or on Insights; no price date on the website.
