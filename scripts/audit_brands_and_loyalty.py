@@ -133,8 +133,8 @@ def audit_hotels(hotels):
         if "element by westin" in nl and bl == "westin":
             errors.append(f"{hid}: Element by Westin tagged as 'Westin' (would falsely trigger Marriott Luminous)")
 
-        # 7. Catch Design Hotels (note: Cap Karoso IS verified Bonvoy, warn on any new Design Hotels)
-        if "design hotels" in bl and hid != "cap-karoso-sumba":
+        # 7. Catch Design Hotels (note: Cap Karoso & Aurua Yangshuo Sugar House are verified Bonvoy; warn on any new Design Hotels)
+        if "design hotels" in bl and hid not in ("cap-karoso-sumba", "alila-yangshuo"):
             warnings.append(f"{hid}: Design Hotels member ({brand!r}) — manually verify Marriott Bonvoy participation")
 
         # 8. Catch accidental Peninsula Papagayo -> The Peninsula or Capella Lodge -> Capella Hotels in raw brand
