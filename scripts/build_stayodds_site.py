@@ -70,6 +70,21 @@ except Exception:
     _BAD_LOCAL_THUMBS = set()
 
 
+
+_MACRO_REGIONS = {"Europe", "Asia", "Maldives & Indian Ocean", "Australia & Pacific", "Americas", "Caribbean & Mexico", "Middle East", "Africa"}
+
+
+def _canon_region(country, region):
+    """Keep only the 8 map regions so a stray value (e.g. 'Thailand') never becomes its own chip."""
+    r = (region or "").strip()
+    if r in _MACRO_REGIONS:
+        return r
+    import sys as _s
+    _s.path.insert(0, str(ROOT / "scripts"))
+    from normalize_regions_and_prices import resolve_macro_region
+    return resolve_macro_region(country or "", r)
+
+
 def so_gallery(hid: str) -> list[dict]:
     global _GALLERY
     if _GALLERY is None:
@@ -3195,7 +3210,7 @@ def main() -> None:
             "name": p["name"],
             "location": p["city"],
             "country": p["country"],
-            "region": p["region"],
+            "region": _canon_region(p.get("country"), p.get("region")),
             "lat": p.get("lat"),
             "lng": p.get("lng"),
             "brand": p.get("brand", ""),

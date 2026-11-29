@@ -352,11 +352,8 @@ def build_master_250() -> list[dict[str, Any]]:
         if h["id"] in seen_ids or h["name"].lower() in seen_names:
             continue
         iso2 = COUNTRY_TO_ISO2.get((h.get("country") or "").lower(), "US")
-        region = h.get("region", "Global")
-        if region == "Americas & Caribbean":
-            region = "Los Angeles & Americas"
-        elif region == "Africa & Middle East":
-            region = "Indian Ocean & Africa"
+        from normalize_regions_and_prices import resolve_macro_region
+        region = resolve_macro_region(h.get("country") or "", h.get("region") or "")
         seen_ids.add(h["id"])
         seen_names.add(h["name"].lower())
         master.append({**h, "region": region, "iso2": iso2, "visitedByUs": False})

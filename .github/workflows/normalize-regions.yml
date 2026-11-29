@@ -1,0 +1,23 @@
+name: Normalize hotel regions (free)
+
+on:
+  workflow_dispatch:
+
+concurrency:
+  group: complete-hotels
+  cancel-in-progress: false
+
+jobs:
+  regions:
+    runs-on: ubuntu-latest
+    env:
+      SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+      SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
+      SUPABASE_PUBLISHABLE_KEY: ${{ secrets.SUPABASE_PUBLISHABLE_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Put every hotel into one of the 8 map regions (Supabase only, no paid APIs)
+        run: python3 scripts/normalize_regions_and_prices.py --regions-only
