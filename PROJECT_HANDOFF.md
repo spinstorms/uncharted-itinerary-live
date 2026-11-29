@@ -83,6 +83,13 @@ API sources:
    - For Oliver to decide: "Amankora Paro" duplicates Amankora. "Aman Villas at Nusa Dua" isn't on aman.com any more (likely no longer Aman). Amanera and Amangani are marked "reopening soon".
    **Next agent:** after the pending traveller-voices run, run complete-hotels (`quick=false`) once more so these 5 get LiteAPI data. Then set-card-photos, then publish.
 
+8. 29 Nov 18:55: Aman fill finished (complete-hotels run 46291514313; traveller-voices run 46291563736: Tripadvisor 9 locations billed, 6 hotels matched; Google $0).
+   - LiteAPI has no safe match for any of the 5 Aman hotels, so there are no live prices or LiteAPI guest scores.
+   - Tripadvisor: Amanwana 4.7 (174), Amantaka 4.7 (266), Amanwella 4.5 (497), Aman Sveti Stefan 4.4 (418), Amanvari 5.0 (1 review, below the 20-review minimum, so no guest score).
+   - Photos: Wikimedia for Amantaka, Sveti Stefan and Amanvari (check that Amanvari's is the right place). Amanwana and Amanwella have none yet.
+   - Pins: missing for Amanvari and Amanwella.
+   **Next agent:** find credited, openly licensed photos (Wikimedia Commons) for Amanwana and Amanwella via `data/card-photo-overrides.json`, check Amanvari's photo, and add pins only from a real geocoder or official source.
+
 ## Other open items
 - Translations: Spanish and Portuguese done; the other 9 languages are 0–3%. A daily check is scheduled.
 - After Apple approves: send the iOS over-the-air update, and replace the App Store iPad/iPhone screenshots (`mockups` branch, `store/`).
