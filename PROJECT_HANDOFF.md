@@ -1,5 +1,7 @@
 # StayOdds: project handoff (29 Nov 2026)
 
+> **Every agent: update this file as you go.** Add each step you take to the step-by-step log below, with the date, what you ran (workflow and run id), the result and what's left. Commit it after each step.
+
 A summary for the next agent. Read this first; only open the files it points to.
 
 ## What StayOdds is
@@ -103,6 +105,16 @@ All of these are live on Android by over-the-air update. iOS gets them in one up
 Workflow: app check = `mockups.yml` (wait for "Typecheck" success). Android OTA = append a line to `ota.txt` that starts with a 21-character timestamp ("2026-12-01 10:00 UTC message").
 
 9. 29 Nov 19:00, for the next agent: find YouTube reviews for the 5 new Aman hotels, especially Amanvari. Oliver says Ryan Walker has a video about being turned away at the new Mexico one. My first web search found nothing. Search YouTube (in a browser if needed), check each video is real through YouTube oEmbed and that its title names the hotel, then add it to Supabase `youtube_reviews` (the same rules as `add_award_hotels.py youtube`). Also look for openly licensed photos and real pins for Amanwana and Amanwella.
+
+## Things that run on their own (nothing else is scheduled)
+| What | When | Cost |
+|---|---|---|
+| `sync-and-deploy.yml`: Supabase sync, AI write-ups for new YouTube videos, deploy | every 2 h | small Gemini charge for new videos (Oliver approved) |
+| `translate-site.yml`: 11 languages | daily 09:23 UTC | free (Gemini free tier, rotates models) |
+| `sync-price-snapshots.yml`: LiteAPI price guide | Mondays 04:15 UTC | free |
+| `supabase-keepalive.yml` | Mon & Thu 09:00 UTC | free |
+| Claude check-in: daily translation progress report | 30 Nov 10:00 London (Claude session only) | Claude usage. Antigravity should do this check daily instead: count `data/i18n-cache/*.json` entries against 46,617 strings and report. |
+Nothing paid (Tripadvisor, Google ratings) runs on a schedule. Those run only when started by hand, within Oliver's caps.
 
 ## Other open items
 - Translations: Spanish and Portuguese done; the other 9 languages are 0–3%. A daily check is scheduled.
