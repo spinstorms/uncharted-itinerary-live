@@ -39,14 +39,13 @@ BRANDS: list[tuple[str, int, str, list[str]]] = [
     ("EDITION", 12, r"edition", ["edition"]),
     ("Alila", 8, r"^alila", ["alila"]),
     ("Park Hyatt", 25, r"park hyatt", ["park hyatt"]),
-    ("St. Regis", 30, r"st\.? ?regis", ["st. regis", "st regis"]),
-    ("Ritz-Carlton", 35, r"ritz[- ]carlton", ["ritz-carlton", "ritz carlton"]),
-    ("Four Seasons", 30, r"four seasons", ["four seasons"]),
-    ("Aman", 3, r"^aman", ["aman"]),
-    ("Conrad", 12, r"^conrad", ["conrad"]),
+    ("St. Regis", 30, r"st ?regis", ["st regis"]),
+    ("Ritz-Carlton", 40, r"ritz[- ]carlton", ["ritz carlton"]),
+    ("Four Seasons", 35, r"^four seasons", ["four seasons"]),
+    ("Conrad", 15, r"^conrad", ["conrad"]),
     ("JW Marriott", 10, r"jw marriott", ["jw marriott"]),
     ("Waldorf Astoria", 10, r"waldorf", ["waldorf astoria"]),
-    ("1 Hotels", 6, r"^1 hotels?", ["1 hotel"]),
+    ("1 Hotels", 6, r"^1 hotels?", ["^1 hotel"]),
     ("Pendry", 6, r"pendry", ["pendry"]),
     ("Montage", 4, r"^montage", ["montage"]),
     ("Nobu", 6, r"nobu", ["nobu hotel", "nobu ryokan", "nobu"]),
@@ -82,7 +81,20 @@ def get(path: str, params: dict, key: str) -> dict | None:
 
 def norm(s: str) -> str:
     s = unicodedata.normalize("NFKD", s or "").encode("ascii", "ignore").decode().lower()
-    return re.sub(r"[^a-z0-9 ]+", " ", s).strip()
+    return re.sub(r"\s+", " ", re.sub(r"[^a-z0-9 ]+", " ", s)).strip()
+
+
+NOT_HOTEL = re.compile(r"\b(residence|residences|apartment|apartments|condo|condominium|villa rental|vacation|private home|serviced)\b")
+
+
+def brand_ok(n: str, kws: list[str]) -> bool:
+    for k in kws:
+        if k.startswith("^"):
+            if n.startswith(k[1:]):
+                return True
+        elif k in n:
+            return True
+    return False
 
 
 def km(a: tuple, b: tuple) -> float:
@@ -121,9 +133,7 @@ def main() -> int:
         if world and world.get("data"):
             for h in world["data"]:
                 n = norm(h.get("name") or "")
-                if any(k.replace(".", "") in n.replace(".", "") for k in kws) and not h.get("deletedAt"):
-                    if brand == "Aman" and not re.match(r"^aman", n):
-                        continue
+                if brand_ok(n, kws) and not h.get("deletedAt"):
                     pool[str(h.get("id"))] = h
         for cc in loop:
             params = {"countryCode": cc, "limit": 200}
@@ -135,10 +145,8 @@ def main() -> int:
             calls += 1
             for h in (res or {}).get("data") or []:
                 n = norm(h.get("name") or "")
-                if not any(k.replace(".", "") in n.replace(".", "") for k in kws):
+                if not brand_ok(n, kws):
                     continue  # the hotel's own name must carry the brand
-                if brand == "Aman" and not re.match(r"^aman", n):
-                    continue
                 if h.get("deletedAt"):
                     continue
                 pool[str(h.get("id"))] = h
@@ -152,6 +160,10 @@ def main() -> int:
                 continue  # already in StayOdds under another id
             if not h.get("reviewCount"):
                 continue  # no real guest reviews to rank by
+            if NOT_HOTEL.search(n) or re.search(r"vr_pm|property management", norm(h.get("chain") or "")):
+                continue  # residences / holiday rentals, not the hotel
+            if h.get("stars") is not None and float(h.get("stars") or 0) < 4.5:
+                continue  # LiteAPI lists it below 5 stars
             cands.append(h)
         cands.sort(key=lambda h: -(h.get("reviewCount") or 0))
         take = cands[:quota]
