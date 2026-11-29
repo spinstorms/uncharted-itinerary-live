@@ -118,7 +118,16 @@ Workflow: app check = `mockups.yml` (wait for "Typecheck" success). Android OTA 
     - **Real pins** patched in Supabase `properties`:
       - `amanvari`: `23.6143301, -109.6022102` (Costa Palmas estuary shoreline, verified via `tabi.place/place/IfA6BEWzeMIvuiHXgBzo`, 0.9 mi NW of Four Seasons Los Cabos at Costa Palmas).
       - `amanwella`: `6.00889, 80.776659` (OpenStreetMap `way/392611963` "aman wella road", Kadurupokuna/Godellawela, Tangalle).
-    - **Next:** trigger `sync-and-deploy.yml` + `publish-stayodds.yml` so Supabase changes publish to `stayodds.com`. 1 Dec: run `traveller-voices` with `tripadvisor_calls=0` for free Google ratings, refresh app's bundled `google-ratings.json`, and push Android OTA.
+    - **Published & verified live:** rebuilt `data/stayodds-directory.json` + `data/stayodds-index.json` (1,653 hotels), pushed (`678a64b0`), and published via `publish-stayodds.yml` run `46300498441` (`stayodds-live@f2c5828f`). Verified live on `stayodds.com`:
+      - `/stayodds/amanvari/` shows all 3 YouTube reviews (including Ryan Walker `tHu95ET56PQ`), verified Wikimedia photo, and nearby Costa Palmas hotels from its new pin.
+      - `/stayodds/amanwella/`, `/stayodds/amanwana/`, and `/stayodds/aman-sveti-stefan/` show their updated photos/videos.
+      - `/data/share-facts.json` has all 1,653 hotels (all 5 Aman hotels present); `/insights/` includes Aman (38 hotels).
+    - **Expansion audit & spend (29 Nov):** 1,653 hotels total (1,640 with pins, 1,646 with real photos, 1,273 with Tripadvisor, 1,547 with YouTube reviews). Total Tripadvisor spend across all 3 runs (`46284132798`, `46288248164`, `46291563736`): **357 locations billed (~$5.36)**; Google **$0**.
+    - **Translation check (29 Nov, vs 46,617 strings):** `es` 100% (58,170), `pt-BR` 100% (56,213), `fr` 72.2% (33,648), `it` 3.9% (1,800), `ja` 3.4% (1,590), `de` 3.2% (1,470), `zh-Hans` 3.2% (1,470), `ar` 2.9% (1,350), `ko` 1.9% (900), `fa` 1.3% (600), `id` 0.3% (150).
+    - **Remaining:**
+      - Free optional cleanup: 13 hotels still missing pins (5 already matched cleanly via OSM Photon: `hotel-sans-souci-wien`, `mandarin-oriental-milan`, `bulgari-hotel-london`, `seesteg-norderney`, `the-inn-at-little-washington`) and 7 missing photos.
+      - 1 Dec: run `traveller-voices` with `tripadvisor_calls=0` for free Google ratings, refresh app's bundled `google-ratings.json`, and push Android OTA.
+      - Awaiting Oliver's decisions on `Amankora Paro` (duplicate), `Aman Villas at Nusa Dua`, and Apple 1.0 approval for iOS OTA + screenshots.
 
 
 ## Things that run on their own (nothing else is scheduled)
