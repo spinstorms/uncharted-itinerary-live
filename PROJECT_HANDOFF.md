@@ -1,0 +1,77 @@
+# StayOdds: project handoff (29 Nov 2026)
+
+A summary for the next agent. Read this first; only open the files it points to.
+
+## What StayOdds is
+Luxury-hotel data site (stayodds.com) plus an Expo app (iOS + Android), run by Oliver (The Uncharted Itinerary, a UK luxury travel YouTuber). Each hotel gets a StayOdds % built from real sources only: guest ratings, critics, and Oliver's own stays.
+
+## Owner's rules (do not break)
+1. **No invented data.** Save only what an API or published source returned. Anything missing stays null. `price_tier` stays empty (prices come only from live checks). Awards are shown by name and never turned into points.
+2. **Paid APIs need Oliver's OK.** Nothing paid runs on a schedule. Caps:
+   - Tripadvisor: at most $15 a run (`--max-calls 1000`; billed per location returned, up to 3 per search).
+   - Google ratings: free monthly calls only. `fetch_google_ratings.py` enforces this; never pass `--allow-paid`.
+   - Exception: the automatic AI write-ups and posting for new YouTube videos keep running.
+3. **Free fixes need no approval.** Every change must reach the website and both apps.
+4. **Images:** galleries are linked directly from third-party URLs (LiteAPI/cupid, bstatic, or credited Wikimedia Commons). One 800x450 WebP thumbnail per hotel lives in this repo (`assets/thumbs/`, `assets/card-photos/`), so share cards can draw it. **Never** upload images to Supabase Storage, and never use other publications' photos (e.g. Travel + Leisure).
+5. **Never type Oliver's passwords or 2FA codes.** Confirm irreversible clicks first.
+6. **iOS:** version 1.0 is in Apple review. Send over-the-air updates to Android only until it's approved; then run the app's "Over-the-air update" workflow with "Include iOS" ticked. No native build is needed (runtime 1.0.0).
+
+## Repos
+| Repo | What |
+|---|---|
+| `spinstorms/uncharted-itinerary-live` (this repo, `main`) | Data pipeline, site build, workflows |
+| `spinstorms/stayodds-live` | Published site output (written by `publish-stayodds.yml`) |
+| `spinstorms/stayscore-app` (branch `app-duo-foldables-and-website-parity`) | Expo app. `RELEASE-NEXT.md` lists everything since iOS build 15. |
+
+## Supabase schema (`supabase/migrations/001_stayodds_schema.sql`)
+- `properties`: `id` (slug), name, brand, city, country, region (macro region), lat/lng, tier (`first_hand_verified` / `short_preview` / `global_directory`), `visited_by_founder`, `google_place_id`, `nuitee_hotel_id` (LiteAPI), `price_tier` (empty), `hero_image_url` (third-party URL), `image_license_source`.
+- `property_facts`: standout, watch_out, pool, beach, renovation year, transfers, red flags.
+- `founder_reviews`: Oliver's own scores and verdicts.
+- `licensed_guest_scores`: one row per source (`liteapi`/booking guests, `tripadvisor`); rating, scale, normalized_100, review_count. Google is not allowed here; Google ratings live in `data/google-ratings.json`.
+- `editorial_ratings` (critics with a published score), `youtube_reviews`, `official_awards` (unique on property_id + award_body + label), `booking_links`, `api_daily_usage` (the live Google function's counter; 002 migration).
+- Edge functions: `live-google-rating` (capped 30 a day; shares Google's free 1,000 a month), `live-hotel-rates`.
+
+## Data flow
+Supabase → `scripts/sync.py` (in `sync-and-deploy.yml`, every 2 h) writes `data/*.json` → `scripts/build_stayodds_site.py` (hotel pages, `data/stayodds-directory.json`, index files) → `scripts/build_stayodds_domain.py` builds `.stayodds-dist` (insights, share-facts, rank lists, translations) → `publish-stayodds.yml` pushes it to `stayodds-live`.
+
+The app reads Supabase at runtime (12 h cache, key `stayodds_supabase_cache_v24`) plus `stayodds.com/data/share-facts.json`, `/insights/ranks/`, and `/insights/brands/`. Tripadvisor and Google ratings files are also bundled in the app at `assets/data/`. So **new hotels need no app rebuild**. Bundled Google ratings refresh only with an over-the-air update: append a line to the app's `ota.txt` that starts with a 21-character timestamp.
+
+Score: a guest score combined from every source, weighted by review count (`combined_guest_score` in the site build, `lib/payload.ts` in the app), then critics and Oliver's stay; `compute_stayodds_py` / `lib/scoring.ts`.
+
+## Main workflows (`.github/workflows/`)
+| Workflow | Paid? | Does |
+|---|---|---|
+| `sync-and-deploy.yml` | YouTube AI write-ups only | Sync Supabase, video summaries, deploy (every 2 h) |
+| `complete-hotels.yml` | free | LiteAPI match/photo/pin/guest score/facts, Wikimedia, OSM pins, free Google place ids, awards, YouTube, guest comments, id checks, rebuild, commit, publish. Concurrency group `complete-hotels`, shared with `traveller-voices`; only one run can wait, and a new one replaces it. |
+| `traveller-voices.yml` | **Tripadvisor + Google** | Guest comments, Forbes/Telegraph/LaListe, Tripadvisor (`tripadvisor_calls`), Google ratings (free calls only), rebuild, publish |
+| `set-card-photos.yml` | free | 800x450 thumbnails into `assets/thumbs` (`optimize_thumbnails.py`, `cache_missing_photos.py`) |
+| `fetch-gallery.yml` | free | LiteAPI galleries into `data/hotel-gallery.json` |
+| `publish-stayodds.yml` | free | Build and publish the site |
+| `translate-site.yml` | free (Gemini free tier, rotates models) | 11 languages, daily 09:23 UTC |
+| `expansion-candidates.yml`, `add-expansion-batch.yml`, `add-tl-awards.yml` | free | The expansion described below |
+
+API sources:
+- **LiteAPI/Nuitée:** `/data/hotels`, `/data/hotel` and `/data/reviews` are free. Avoid `/data/places` ($0.01) and `/data/hotel/highlights` ($0.02).
+- **Google Places:** id-only search is free. Place Details Enterprise (rating) is free for 1,000 a month, then $20 per 1,000.
+- **Tripadvisor (Terra):** about $0.015 per location returned.
+
+## Expansion status (29 Nov 2026)
+1. **Brand batch:** 256 hotels from free LiteAPI data (`data/expansion-batch1.json`; approval sheet https://claude.ai/artifact/5UkBWv2cZvJ4LaUnBCeTQg). Added to Supabase (run 46278736462).
+   - Covers Thompson, Zilara/Ziva, Andaz, EDITION, Alila, Park Hyatt, St. Regis, Ritz-Carlton, Four Seasons, Conrad, JW Marriott, Waldorf, 1 Hotels, Pendry, Langham, Rosewood, Six Senses, Nobu and Mandarin Oriental.
+   - Four Seasons Lion Palace St. Petersburg was dropped (the brand left Russia).
+2. **Travel + Leisure World's Best 2026 top 100** (`data/awards-tl-2026.json`): all 100 tagged "No. N Hotel in the World (2026)"; 38 missing hotels added with only their published name and place (run 46284780067).
+3. **Completion:** run 46278828003 filled the 256 (311 photos, 253 guest scores, 428 facts) but failed at its save step; that step is fixed. Quick re-run 46284098777 saved and published.
+4. **In progress:**
+   - `traveller-voices` run 46284132798: Tripadvisor capped at 1,000 locations; Google skips, because November's free calls are used up.
+   - Then `complete-hotels` (full) run 46286368719, which LiteAPI-matches the 38 T+L hotels.
+5. **Still to do:**
+   - Re-run `traveller-voices` (`tripadvisor_calls=1000`) after step 4 to pick up Tripadvisor for the T+L hotels.
+   - Run `set-card-photos` → `fetch-gallery` → `publish-stayodds`.
+   - On or after 1 Dec: run `traveller-voices` with `tripadvisor_calls=0` for Google ratings within the free calls, then refresh the app's bundled `google-ratings.json` and send an Android over-the-air update.
+   - Check new hotel pages, insights brand tabs and `share-facts.json`.
+   - Report match counts and the exact Tripadvisor spend to Oliver.
+
+## Other open items
+- Translations: Spanish and Portuguese done; the other 9 languages are 0–3%. A daily check is scheduled.
+- After Apple approves: send the iOS over-the-air update, and replace the App Store iPad/iPhone screenshots (`mockups` branch, `store/`).
+- Design canvases (claude.ai artifacts): website mock-ups 1SjmSiVNvSTj3ouzHugpsn, promo visuals 8r9dJbEoqHhYFBoPM5rKbL.
