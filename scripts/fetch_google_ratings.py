@@ -30,6 +30,9 @@ OUT = ROOT / "data" / "google-ratings.json"
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--max-calls", type=int, default=1500)
+    ap.add_argument("--monthly-free", type=int, default=1000,
+                    help="Google's free Place Details Enterprise calls a month; this run never goes past what is left of them")
+    ap.add_argument("--allow-paid", action="store_true", help="ignore the free allowance (only when Oliver asks)")
     ap.add_argument("--refresh-days", type=int, default=180)
     args = ap.parse_args()
     key = os.environ.get("GOOGLE_PLACES_API_KEY", "").strip()
@@ -52,6 +55,22 @@ def main() -> int:
         store["hotels"].pop(k, None)  # its Google listing was a different place
     props = [p for p in sb_all("properties", "id,name,google_place_id") if p.get("google_place_id") and p["id"] not in wrong]
     todo = [p for p in props if not fresh((store["hotels"].get(p["id"]) or {}).get("fetched"))]
+    if not args.allow_paid:
+        # calls already used this calendar month: ratings this script fetched + the live rating function's counter
+        month = date.today().isoformat()[:7]
+        used = sum(1 for v in store["hotels"].values() if str(v.get("fetched") or "")[:7] == month)
+        try:
+            used += sum(int(r.get("request_count") or 0) for r in sb_all("api_daily_usage", "service,usage_date,request_count")
+                        if r.get("service") == "google_places_details" and str(r.get("usage_date") or "")[:7] == month)
+        except Exception as e:  # noqa: BLE001
+            print(f"Google ratings: could not read the live usage counter ({e}) - stopping to be safe")
+            return 0
+        left = max(0, args.monthly_free - used - 25)  # small safety margin
+        print(f"Google ratings: {used} free calls already used in {month}; {left} left this run")
+        args.max_calls = min(args.max_calls, left)
+        if args.max_calls <= 0:
+            print("Google ratings: no free calls left this month - skipped (nothing paid)")
+            return 0
     print(f"Google ratings: {len(todo)} hotels to check (budget {args.max_calls})")
     stamp = datetime.now(timezone.utc).date().isoformat()
     calls = got = 0
