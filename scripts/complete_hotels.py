@@ -159,7 +159,10 @@ def main() -> int:
     print(f"{len(props)} properties | {len(used)} with a LiteAPI id")
 
     # ---- 1. match missing ids
-    todo = [p for p in props if not p.get("nuitee_hotel_id") and not p.get("visited_by_founder")]
+    # hotels whose LiteAPI link was found to be a different hotel stay unlinked until checked by hand
+    cov_p = Path(__file__).resolve().parent.parent / "data" / "live-rate-coverage.json"
+    blocked = set((json.loads(cov_p.read_text(encoding="utf-8")).get("blockLiveRates") or {}) if cov_p.exists() else ())
+    todo = [p for p in props if not p.get("nuitee_hotel_id") and not p.get("visited_by_founder") and p["id"] not in blocked]
     print(f"Matching {len(todo)} properties without a LiteAPI id...")
 
     def job(p):
