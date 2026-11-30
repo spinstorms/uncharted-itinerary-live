@@ -33,6 +33,26 @@ LISTS = [
         "official_total": 100,
     },
     {
+        "slug": "travel-leisure-worlds-best-hotels-2026",
+        "title": "Travel + Leisure World's Best Awards 2026 — Top 100 Hotels in the World",
+        "h1": "Travel + Leisure World's Best 2026: Top 100 Hotels",
+        "sub": "Travel + Leisure readers' top 100 hotels in the world, in published order, with guest scores and video reviews.",
+        "short": "T+L World's Best 100",
+        "source": "https://www.travelandleisure.com/worlds-best-awards-top-100-hotels-in-the-world-11952519",
+        "source_name": "Travel + Leisure World's Best Awards",
+        "official_total": 100,
+    },
+    {
+        "slug": "laliste-top-1000-hotels-2026",
+        "title": "LA LISTE Top 1000 Hotels 2026 — Ranked by LA LISTE Score",
+        "h1": "LA LISTE Top 1000 Hotels 2026",
+        "sub": "Hotels in LA LISTE's 2026 world ranking, ordered by their published LA LISTE score.",
+        "short": "LA LISTE Top 1000",
+        "source": "https://www.laliste.com/hotels/top-1000",
+        "source_name": "LA LISTE",
+        "official_total": 1477,
+    },
+    {
         "slug": "michelin-3-keys-2026",
         "title": "2026 MICHELIN 3 Keys Hotels — Every Three-Key Hotel Ranked by Guest Score",
         "h1": "2026 MICHELIN Guide: 3 Keys",
@@ -60,11 +80,13 @@ LISTS = [
         "short": "MICHELIN 1 Key 2026",
         "source": MICHELIN_URL,
         "source_name": "MICHELIN Guide",
-        "official_total": 2020,
+        "official_total": 2017,
     },
 ]
 MAP_SCOPE = {
     "worlds-50-best-hotels-2026": "w50",
+    "travel-leisure-worlds-best-hotels-2026": "tl100",
+    "laliste-top-1000-hotels-2026": "laliste",
     "michelin-3-keys-2026": "michelin3",
     "michelin-2-keys-2026": "michelin2",
     "michelin-1-key-2026": "michelin1",
@@ -77,7 +99,7 @@ MICHELIN_ABOUT = (
     "<ul><li><strong>One Key</strong>: &ldquo;a very special stay&rdquo;</li>"
     "<li><strong>Two Keys</strong>: &ldquo;an exceptional stay&rdquo;</li>"
     "<li><strong>Three Keys</strong>: &ldquo;an extraordinary stay&rdquo;</li></ul>"
-    "<p>The 2026 selection has 155 Three-Key, 657 Two-Key and 2,020 One-Key hotels worldwide. "
+    "<p>The 2026 selection has 155 Three-Key, 657 Two-Key and 2,017 One-Key hotels worldwide. "
     'Sources: <a href="https://guide.michelin.com/us/en/article/travel/one-two-three-michelin-keys-hotels-have-own-distinction-michelin-guide" target="_blank" rel="noopener">MICHELIN Guide: what the Keys mean</a>, '
     f'<a href="{MICHELIN_URL}" target="_blank" rel="noopener">MICHELIN Guide 2026 selection</a>.</p>'
 )
@@ -89,6 +111,21 @@ W50_ABOUT = (
     "three years and upload proof of the stay, and cannot vote for hotels they own or have a financial interest in. "
     "Voting is confidential and independently adjudicated by Deloitte. Ranks 51&ndash;100 are published as the extended list.</p>"
     '<p>Source: <a href="https://www.the50.com/hotels/best-in-the-world/how-the-voting-works.html" target="_blank" rel="noopener">The World&rsquo;s 50 Best Hotels: how the voting works</a>.</p>'
+)
+
+TL_ABOUT = (
+    "<h2>About the Travel + Leisure World&rsquo;s Best Awards</h2>"
+    "<p>The World&rsquo;s Best Awards are voted by Travel + Leisure readers each year. Hotels are rated on their "
+    "rooms and facilities, location, service, food and overall value. StayOdds shows the published 2026 top 100 "
+    "hotels in the world in their published order; the photos and scores on StayOdds are our own sources, not T+L&rsquo;s.</p>"
+    '<p>Source: <a href="https://www.travelandleisure.com/worlds-best-awards-top-100-hotels-in-the-world-11952519" target="_blank" rel="noopener">Travel + Leisure: The 100 best hotels in the world (2026)</a>.</p>'
+)
+LL_ABOUT = (
+    "<h2>About LA LISTE</h2>"
+    "<p>LA LISTE ranks hotels by combining hundreds of guidebooks and publications with millions of online reviews into "
+    "one score out of 100. Its 2026 hotel ranking covers the top 1,000 positions, with ties. StayOdds shows each hotel&rsquo;s "
+    "published LA LISTE score as an award, linked to its LA LISTE page.</p>"
+    '<p>Source: <a href="https://www.laliste.com/hotels/top-1000" target="_blank" rel="noopener">LA LISTE Top 1000 Hotels 2026</a>.</p>'
 )
 
 
@@ -117,6 +154,23 @@ def michelin_keys(h: dict[str, Any]) -> int | None:
     return None
 
 
+def tl_rank(h: dict[str, Any]) -> int | None:
+    for a in _awards(h):
+        if "LEISURE" in a.get("awardBody", "").upper():
+            m = re.search(r"No\.\s*(\d+)\s+Hotel in the World", a.get("label", ""))
+            if m:
+                return int(m.group(1))
+    return None
+
+
+def laliste_score(h: dict[str, Any]) -> float | None:
+    for a in _awards(h):
+        if "LISTE" in a.get("awardBody", "").upper():
+            m = re.search(r"(\d+(?:\.\d+)?)\s*/\s*100", a.get("label", ""))
+            return float(m.group(1)) if m else 0.0
+    return None
+
+
 def guest100(h: dict[str, Any]) -> int | None:
     g = ((h.get("verifiedGuest") or {}).get("licensed") or {}).get("normalized100")
     return int(g) if g is not None else None
@@ -132,6 +186,12 @@ def select(lst: dict[str, Any], hotels: list[dict[str, Any]]) -> list[dict[str, 
     if slug.startswith("worlds"):
         rows = [(w50_rank(h), h) for h in hotels]
         return [h for r, h in sorted((r for r in rows if r[0] is not None), key=lambda r: r[0])]
+    if slug.startswith("travel-leisure"):
+        rows = [(tl_rank(h), h) for h in hotels]
+        return [h for r, h in sorted((r for r in rows if r[0] is not None), key=lambda r: r[0])]
+    if slug.startswith("laliste"):
+        rows = [h for h in hotels if laliste_score(h) is not None]
+        return sorted(rows, key=lambda h: (-(laliste_score(h) or 0), -(guest100(h) or -1), h["name"].lower()))
     want = 3 if "3-keys" in slug else 2 if "2-keys" in slug else 1
     rows = [h for h in hotels if michelin_keys(h) == want]
     return sorted(rows, key=lambda h: (-(guest100(h) or -1), h["name"].lower()))
@@ -208,9 +268,12 @@ def _row(rank_label: str, h: dict[str, Any]) -> str:
 def render(lst: dict[str, Any], hotels: list[dict[str, Any]], head: str, foot: str) -> str:
     rows = select(lst, hotels)
     is_rank = lst["slug"].startswith("worlds")
+    is_tl = lst["slug"].startswith("travel-leisure")
+    is_ll = lst["slug"].startswith("laliste")
     items = []
     for i, h in enumerate(rows, 1):
-        items.append(_row(str(w50_rank(h)) if is_rank else str(i), h))
+        lab = str(w50_rank(h)) if is_rank else str(tl_rank(h)) if is_tl else (f"{laliste_score(h):g}" if is_ll and laliste_score(h) else str(i))
+        items.append(_row(lab, h))
     present = len(rows)
     total = lst["official_total"]
     if is_rank:
@@ -221,15 +284,18 @@ def render(lst: dict[str, Any], hotels: list[dict[str, Any]], head: str, foot: s
             if not gaps
             else f"{present} of {total} ranked hotels are listed so far; still to add: No. {', '.join(gaps)}."
         )
+    elif is_tl:
+        note = f"{present} of {total} hotels on the Travel + Leisure list are in StayOdds, in published order."
+    elif is_ll:
+        note = (f"{present} hotels from LA LISTE's 2026 hotel ranking ({total:,} hotels including ties), "
+                "ordered by their published LA LISTE score out of 100.")
     elif total == 657:
         note = (
-            f"{present} two-Key hotels are listed so far out of {total} in the 2026 selection. "
-            "We are adding the rest in stages; one-Key hotels are not part of this list."
+            f"{present} of the {total} two-Key hotels in the 2026 selection."
         )
-    elif total == 2020:
+    elif total == 2017:
         note = (
-            f"{present} one-Key hotels from the StayOdds directory. The full 2026 selection has {total:,} one-Key hotels; "
-            "this list shows the ones we already cover."
+            f"{present} of the {total:,} one-Key hotels in the 2026 selection."
         )
     else:
         note = f"{present} of {total} three-Key hotels are listed."
@@ -267,7 +333,7 @@ def render(lst: dict[str, Any], hotels: list[dict[str, Any]], head: str, foot: s
         f'<nav class="al-tabs" aria-label="Award lists">{tabs}</nav>'
         f'<div class="al-actions"><a class="al-btn" href="/hotels/?scope={MAP_SCOPE[lst["slug"]]}">View these hotels on the map &rarr;</a></div>'
         f'<ol class="al-list">{"".join(items)}</ol>'
-        f'<section class="al-about">{W50_ABOUT if is_rank else MICHELIN_ABOUT}</section></div></main>'
+        f'<section class="al-about">{W50_ABOUT if is_rank else (TL_ABOUT if is_tl else (LL_ABOUT if is_ll else MICHELIN_ABOUT))}</section></div></main>'
     )
     return head.replace("</head>", PAGE_CSS + ld + "\n</head>", 1) + body + foot + "</body>\n</html>\n"
 

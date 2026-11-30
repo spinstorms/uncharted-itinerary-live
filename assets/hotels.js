@@ -37,7 +37,7 @@ function getOdds(h) {
 const state = {
   hotels: [],
   scope: "all", // "all" | "visited" | "global" (legacy: "michelin" | "w50" | "dining" | "michelin1-3")
-  awards: [], // multi-select award filters: "keys" | "stars" | "w50" | "forbes5"
+  awards: [], // multi-select award filters: "keys" | "stars" | "w50" | "tl100" | "laliste" | "forbes5"
   awardMatch: "all", // "all" = hotel must have every selected award, "any" = at least one
   region: "All",
   brand: "All",
@@ -223,6 +223,26 @@ function hasMichelinKey(h) {
   return getMichelinKeyCount(h) != null;
 }
 
+function getTLRank(h) {
+  for (const a of h.officialAwards || []) {
+    if (/travel\s*\+\s*leisure/i.test(a.awardBody || "")) {
+      const m = String(a.label || "").match(/No\.\s*(\d+)\s+Hotel in the World/i);
+      if (m) return Number(m[1]);
+    }
+  }
+  return null;
+}
+
+function getLaListeScore(h) {
+  for (const a of h.officialAwards || []) {
+    if (/la\s*liste/i.test(`${a.awardBody || ""} ${a.label || ""}`)) {
+      const m = String(a.label || "").match(/(\d+(?:\.\d+)?)\s*\/\s*100/);
+      return m ? Number(m[1]) : 0;
+    }
+  }
+  return null;
+}
+
 function hasW50Best(h) {
   return getW50BestRank(h) != null;
 }
@@ -290,6 +310,8 @@ const AWARD_FILTERS = [
   { id: "keys", label: "MICHELIN Keys", test: (h) => hasMichelinKey(h) },
   { id: "stars", label: "MICHELIN-starred restaurant", test: (h) => hasStarRestaurant(h) },
   { id: "w50", label: "World's 50 Best", test: (h) => hasW50Best(h) },
+  { id: "tl100", label: "T+L World's Best 100", test: (h) => getTLRank(h) != null },
+  { id: "laliste", label: "LA LISTE Top 1000", test: (h) => getLaListeScore(h) != null },
   { id: "forbes5", label: "Forbes Five-Star", test: (h) => getForbesRank(h) === 5 },
 ];
 
@@ -300,7 +322,7 @@ function applyAwardFilters(list) {
 }
 
 function migrateLegacyScope() {
-  const legacy = { michelin: "keys", w50: "w50", dining: "stars" };
+  const legacy = { michelin: "keys", w50: "w50", dining: "stars", tl100: "tl100", laliste: "laliste" };
   if (legacy[state.scope]) {
     if (!state.awards.includes(legacy[state.scope])) state.awards = [...state.awards, legacy[state.scope]];
     state.scope = "all";
@@ -317,6 +339,8 @@ function getScopeBaseHotels() {
   if (state.scope === "michelin") return state.hotels.filter(hasMichelinKey);
   if (state.scope === "w50") return state.hotels.filter(hasW50Best);
   if (state.scope === "dining") return state.hotels.filter(hasStarRestaurant);
+  if (state.scope === "tl100") return state.hotels.filter((h) => getTLRank(h) != null);
+  if (state.scope === "laliste") return state.hotels.filter((h) => getLaListeScore(h) != null);
   const mk = /^michelin([123])$/.exec(state.scope || "");
   if (mk) return state.hotels.filter((h) => getMichelinKeyCount(h) === Number(mk[1]));
   return state.hotels;
@@ -1293,7 +1317,7 @@ async function boot() {
   const hasExplicitUrlFilter = Boolean(
     params.get("region") || params.get("scope") || params.get("awards") || params.get("style") || params.get("month")
   );
-  if (["all", "visited", "global", "michelin", "w50", "dining", "michelin3", "michelin2", "michelin1"].includes(params.get("scope"))) {
+  if (["all", "visited", "global", "michelin", "w50", "dining", "michelin3", "michelin2", "michelin1", "tl100", "laliste"].includes(params.get("scope"))) {
     state.scope = params.get("scope");
   }
   if (params.get("awards")) state.awards = params.get("awards").split(",").filter((a) => AWARD_FILTERS.some((f) => f.id === a));
@@ -1497,7 +1521,7 @@ async function boot() {
       const saved = readSavedMapState();
       if (saved) {
         suppressMapSave = true;
-        if (["all", "visited", "global", "michelin", "w50", "dining", "michelin3", "michelin2", "michelin1"].includes(saved.scope)) state.scope = saved.scope;
+        if (["all", "visited", "global", "michelin", "w50", "dining", "michelin3", "michelin2", "michelin1", "tl100", "laliste"].includes(saved.scope)) state.scope = saved.scope;
         if (Array.isArray(saved.awards)) state.awards = saved.awards.filter((a) => AWARD_FILTERS.some((f) => f.id === a));
         if (saved.awardMatch === "any") state.awardMatch = "any";
         migrateLegacyScope();

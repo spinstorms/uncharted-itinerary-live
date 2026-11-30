@@ -26,7 +26,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from add_award_hotels import sb, sb_all, upsert  # noqa: E402
 from add_expansion_batch import slugify  # noqa: E402
-from complete_hotels import BRANDW, km, similarity, words  # noqa: E402
+from complete_hotels import BRANDW, km  # noqa: E402
 from enrich_missing_hotels import COUNTRY_TO_ISO2  # noqa: E402
 from normalize_regions_and_prices import resolve_macro_region  # noqa: E402
 
@@ -58,13 +58,33 @@ def country_names(props: list[dict]) -> dict[str, str]:
     return inv
 
 
-def name_ok(ours: str, theirs: str, town: str, strong: bool) -> bool:
-    a, b = words(ours), words(theirs)
-    ca, cb = a - SOFT - words(town), b - SOFT - words(town)
-    if ca and cb and not (ca & cb):
-        return False
-    s = similarity(a, b)
-    return s >= (0.75 if strong else 0.5)
+GEN = {"the", "hotel", "hotels", "resort", "resorts", "spa", "and", "a", "an", "by", "at", "de", "du", "des", "la", "le",
+       "les", "el", "il", "of", "in", "on", "relais", "chateaux", "collection", "luxury", "member", "design", "villas", "suites",
+       "lodge", "retreat", "house", "boutique", "experiences", "evok", "slh", "small", "leading"}
+COUNTRY_ALIAS = {"usa": "US", "united states of america": "US", "uk": "GB", "england": "GB", "scotland": "GB",
+                 "st. barths": "BL", "st barths": "BL", "saint barthelemy": "BL", "saint barthélemy": "BL", "uae": "AE",
+                 "turks & caicos": "TC", "turks and caicos": "TC", "the bahamas": "BS", "bvi": "VG", "british virgin islands": "VG"}
+
+
+def tok(s: str) -> set[str]:
+    import re
+    import unicodedata
+    s = unicodedata.normalize("NFKD", s or "").encode("ascii", "ignore").decode().lower().replace("&", " and ").replace(".", "").replace("'", "").replace("’", "")
+    return {t for t in re.split(r"[^a-z0-9]+", s) if t}
+
+
+def iso_of(country: str) -> str:
+    c = (country or "").strip().lower()
+    return COUNTRY_ALIAS.get(c) or COUNTRY_TO_ISO2.get(c, "") or c
+
+
+def name_score(ours: str, theirs: str, place: str) -> float:
+    """Overlap of the words that make each name distinctive (brand words kept; town, country and filler dropped)."""
+    drop = GEN | tok(place)
+    ca, cb = tok(ours) - drop, tok(theirs) - drop
+    if not ca or not cb:
+        return 1.0 if tok(ours) - GEN == tok(theirs) - GEN and tok(ours) - GEN else 0.0
+    return len(ca & cb) / len(ca | cb)
 
 
 def main() -> int:
@@ -77,27 +97,28 @@ def main() -> int:
 
     # ------------------------------------------------------------------ MICHELIN Keys
     rows = json.loads((ROOT / "data" / "michelin-keys-2026-full.json").read_text(encoding="utf-8"))
-    claimed: dict[str, str] = {}
-    new_props, tags, matched, unsure = [], [], 0, []
-    for path, keys, name, town, cc, lat, lng in rows:
-        hit, best_d = None, 9e9
+    pairs = []
+    for i, (path, keys, name, town, cc, lat, lng) in enumerate(rows):
         for p in pinned:
             d = km(lat, lng, p["lat"], p["lng"])
-            if d <= 1.0 and name_ok(p["name"], name, town, False) and d < best_d:
-                hit, best_d = p, d
-        if not hit:
-            for p in pinned:
-                d = km(lat, lng, p["lat"], p["lng"])
-                if d <= 25 and name_ok(p["name"], name, town, True) and d < best_d:
-                    hit, best_d = p, d
-        if hit and hit["id"] in claimed:
-            unsure.append(f"{name} ({town}) and {claimed[hit['id']]} both look like {hit['id']} - added as its own hotel")
-            hit = None
-        if hit:
-            pid = hit["id"]
-            claimed[pid] = name
-            matched += 1
-        else:
+            if d > 25:
+                continue
+            sc = name_score(p["name"], name, f"{town} {p.get('city') or ''} {p.get('country') or ''}")
+            if (d <= 1.0 and sc >= 0.5) or sc >= 0.75:
+                pairs.append((sc - d / 100, i, p["id"]))
+    pairs.sort(reverse=True)
+    row_to_pid: dict[int, str] = {}
+    taken: set[str] = set()
+    for sc, i, pid in pairs:
+        if i in row_to_pid or pid in taken:
+            continue
+        row_to_pid[i] = pid
+        taken.add(pid)
+    new_props, tags, unsure = [], [], []
+    matched = len(row_to_pid)
+    for i, (path, keys, name, town, cc, lat, lng) in enumerate(rows):
+        pid = row_to_pid.get(i)
+        if not pid:
             country = inv.get((cc or "").upper()) or TOWN_COUNTRY.get(town.lower())
             if not country:
                 near = min(pinned, key=lambda p: km(lat, lng, p["lat"], p["lng"]))
@@ -116,7 +137,6 @@ def main() -> int:
                 "tier": "global_directory", "visited_by_founder": False, "price_tier": "",
                 "hero_image_url": "", "image_license_source": "",
             })
-            pinned.append({"id": pid, "name": name, "city": town, "country": country, "lat": lat, "lng": lng})
         tags.append({"property_id": pid, "award_body": "MICHELIN Guide", "label": LABEL[int(keys)], "award_year": "2026",
                      "normalized_100": NORM[int(keys)], "source_url": MICHELIN_BASE + path, "verified_at": now})
     print(f"MICHELIN Keys: {len(rows)} hotels; {matched} already in StayOdds, {len(new_props)} to add")
@@ -134,9 +154,10 @@ def main() -> int:
         rest = slug[len("hotel-"):].rsplit("-", 1)[0]
         nslug = slugify(name)
         town = rest[len(nslug) + 1:].replace("-", " ").title() if rest.startswith(nslug + "-") else ""
-        hits = [p for p in everyone if (p.get("country") or "").lower() == country.lower() and name_ok(p["name"], name, town, True)]
+        hits = [p for p in everyone if iso_of(p.get("country") or "") == cc
+                and name_score(p["name"], name, f"{town} {p.get('city') or ''} {p.get('country') or ''} {country}") >= 0.75]
         if len(hits) > 1 and town:
-            hits = [p for p in hits if words(town) & (words(p.get("city") or "") | words(p["name"]))] or hits
+            hits = [p for p in hits if tok(town) & (tok(p.get("city") or "") | tok(p["name"]))] or hits
         if hits:
             ll_matched += 1
             continue
