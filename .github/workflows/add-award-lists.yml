@@ -30,7 +30,12 @@ jobs:
         with:
           python-version: "3.12"
       - name: Match the lists to StayOdds and add the missing hotels
-        run: python3 -u scripts/add_key_and_laliste_hotels.py ${{ inputs.write && '' || '--dry-run' }}
+        run: |
+          if [ "${{ inputs.write }}" = "true" ]; then
+            python3 -u scripts/add_key_and_laliste_hotels.py
+          else
+            python3 -u scripts/add_key_and_laliste_hotels.py --dry-run
+          fi
       - name: Tag LA LISTE scores from the live pages
         if: inputs.write
         run: python3 -u scripts/laliste_awards.py
