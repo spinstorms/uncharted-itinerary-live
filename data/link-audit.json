@@ -1,0 +1,191 @@
+[
+ {
+  "id": "the-ritz-carlton-naples",
+  "name": "The Ritz-Carlton, Naples",
+  "old_id": "lp1e675",
+  "old_name": "The Ritz-Carlton, San Francisco",
+  "km": 4000,
+  "new_id": "lp1c73c",
+  "new_name": "The Ritz-Carlton Naples"
+ },
+ {
+  "id": "the-battery",
+  "name": "The Battery",
+  "old_id": "lpb54fe",
+  "old_name": "Omni Hotel at the Battery Atlanta",
+  "km": 3423,
+  "new_id": null,
+  "new_name": null
+ },
+ {
+  "id": "the-plaza-new-york",
+  "name": "The Plaza",
+  "old_id": "lp65563783",
+  "old_name": "The Plaza Hotel Pioneer Park",
+  "km": 3062,
+  "new_id": "lp6556d4bf",
+  "new_name": "Riu Plaza Manhattan Times Square"
+ },
+ {
+  "id": "the-mark-new-york",
+  "name": "The Mark Hotel",
+  "old_id": "lp1abaa",
+  "old_name": "Adam's Mark Hotel & Conference Center",
+  "km": 1756,
+  "new_id": "lp1c91c",
+  "new_name": "The Mark"
+ },
+ {
+  "id": "amandari-ubud",
+  "name": "Amandari",
+  "old_id": "lp655b0144",
+  "old_name": "Wisma Amandari",
+  "km": 1152,
+  "new_id": null,
+  "new_name": null
+ },
+ {
+  "id": "macakizi-bodrum",
+  "name": "Maçakızı",
+  "old_id": "lp6582fc35",
+  "old_name": "Maçakızı yatch",
+  "km": 895,
+  "new_id": null,
+  "new_name": null
+ },
+ {
+  "id": "hotel-du-palais",
+  "name": "Hôtel du Palais",
+  "old_id": "lp86c7c",
+  "old_name": "Grand Hôtel Du Palais Royal",
+  "km": 669,
+  "new_id": "lp1c148",
+  "new_name": "Hôtel du Palais Biarritz, in The Unbound Collection by Hyatt"
+ },
+ {
+  "id": "the-johri-jaipur",
+  "name": "The Johri",
+  "old_id": "lp65578cf3",
+  "old_name": "FabHotel Johri Regency, Malviya Nagar",
+  "km": 439,
+  "new_id": null,
+  "new_name": null
+ },
+ {
+  "id": "the-beaumont-hotel",
+  "name": "The Beaumont Hotel",
+  "old_id": "lp87d1a",
+  "old_name": "The Beaumont Hotel",
+  "km": 406,
+  "new_id": "lp76eb6",
+  "new_name": "The Beaumont Mayfair"
+ },
+ {
+  "id": "villa-deste-como",
+  "name": "Villa d'Este",
+  "old_id": "lp44564",
+  "old_name": "Villa d'Este",
+  "km": 336,
+  "new_id": null,
+  "new_name": null
+ },
+ {
+  "id": "hotel-du-couvent-nice",
+  "name": "Hôtel du Couvent",
+  "old_id": "lp655aa5af",
+  "old_name": "L'hôtel du Couvent",
+  "km": 244,
+  "new_id": "lp656ca52e",
+  "new_name": "Hotel Du Couvent, A Luxury Collection Hotel, Nice,  France"
+ },
+ {
+  "id": "chateau-du-grand-luce",
+  "name": "Château du Grand-Lucé",
+  "old_id": "lp656b5955",
+  "old_name": "Chateau du Grand Lucay",
+  "km": 243,
+  "new_id": null,
+  "new_name": null
+ },
+ {
+  "id": "hotel-tannenhof",
+  "name": "Hotel Tannenhof",
+  "old_id": "lp753d3",
+  "old_name": "Alpines Lifestyle Hotel Tannenhof",
+  "km": 221,
+  "new_id": "lp28aa99",
+  "new_name": "Hotel Tannenhof*****Superior"
+ },
+ {
+  "id": "the-boatshed-waiheke",
+  "name": "The Boatshed",
+  "old_id": "lp657d719a",
+  "old_name": "The Boatshed, Luxury Waterfront Accommodation",
+  "km": 113,
+  "new_id": null,
+  "new_name": null
+ },
+ {
+  "id": "sujan-jawai-india",
+  "name": "SUJÁN JAWAI",
+  "old_id": "lp6570093a",
+  "old_name": "SUJÁN JAWAI - Relais & Chateaux",
+  "km": 76,
+  "new_id": null,
+  "new_name": null
+ },
+ {
+  "id": "manor-house-castle-combe",
+  "name": "The Manor House, Castle Combe",
+  "old_id": "lpbfb5c",
+  "old_name": "The Manor House At Celtic Manor",
+  "km": 50,
+  "new_id": null,
+  "new_name": null
+ },
+ {
+  "id": "hotel-du-cap-eden-roc",
+  "name": "Hotel du Cap-Eden-Roc",
+  "old_id": "lp874eb",
+  "old_name": "Grand-Hôtel du Cap-Ferrat, A Four Seasons Hotel",
+  "km": 22,
+  "new_id": null,
+  "new_name": null
+ },
+ {
+  "id": "raas-devigarh",
+  "name": "RAAS Devigarh",
+  "old_id": "lp5e5fb",
+  "old_name": "RAAS Devigarh",
+  "km": 19,
+  "new_id": null,
+  "new_name": null
+ },
+ {
+  "id": "the-okura-tokyo",
+  "name": "The Okura Tokyo",
+  "old_id": "lp254e5",
+  "old_name": "Hotel Okura Tokyo Bay",
+  "km": 13,
+  "new_id": null,
+  "new_name": null
+ },
+ {
+  "id": "nayara-bocas-del-toro",
+  "name": "Nayara Bocas del Toro",
+  "old_id": "lp655534e9",
+  "old_name": "NAYARA Bocas del Toro",
+  "km": 12,
+  "new_id": "lp655b016a",
+  "new_name": "Nayara Bocas del Toro"
+ },
+ {
+  "id": "al-maha-dubai",
+  "name": "Al Maha, a Luxury Collection Desert Resort",
+  "old_id": "lp29c62",
+  "old_name": "Al Maha, A Luxury Collection Desert Resort & Spa, Dubai",
+  "km": 7,
+  "new_id": null,
+  "new_name": null
+ }
+]
