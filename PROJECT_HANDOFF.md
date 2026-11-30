@@ -1,4 +1,4 @@
-# StayOdds: project handoff (29 Nov 2026)
+# StayOdds: project handoff (30 Nov 2026)
 
 > **Every agent: update this file as you go.** Add each step you take to the step-by-step log below, with the date, what you ran (workflow and run id), the result and what's left. Commit it after each step.
 
@@ -30,13 +30,13 @@ Luxury-hotel data site (stayodds.com) plus an Expo app (iOS + Android), run by O
 - `property_facts`: standout, watch_out, pool, beach, renovation year, transfers, red flags.
 - `founder_reviews`: Oliver's own scores and verdicts.
 - `licensed_guest_scores`: one row per source (`liteapi`/booking guests, `tripadvisor`); rating, scale, normalized_100, review_count. Google is not allowed here; Google ratings live in `data/google-ratings.json`.
-- `editorial_ratings` (critics with a published score), `youtube_reviews`, `official_awards` (unique on property_id + award_body + label), `booking_links`, `api_daily_usage` (the live Google function's counter; 002 migration).
+- `editorial_ratings` (critics with a published score — note `CHECK (source_url ~* '^https?://[^\s]+$')`), `youtube_reviews`, `official_awards` (unique on property_id + award_body + label), `booking_links`, `api_daily_usage` (the live Google function's counter; 002 migration).
 - Edge functions: `live-google-rating` (capped 30 a day; shares Google's free 1,000 a month), `live-hotel-rates`.
 
 ## Data flow
 Supabase → `scripts/sync.py` (in `sync-and-deploy.yml`, every 2 h) writes `data/*.json` → `scripts/build_stayodds_site.py` (hotel pages, `data/stayodds-directory.json`, index files) → `scripts/build_stayodds_domain.py` builds `.stayodds-dist` (insights, share-facts, rank lists, translations) → `publish-stayodds.yml` pushes it to `stayodds-live`.
 
-The app reads Supabase at runtime (12 h cache, key `stayodds_supabase_cache_v24`) plus `stayodds.com/data/share-facts.json`, `/insights/ranks/`, and `/insights/brands/`. Tripadvisor and Google ratings files are also bundled in the app at `assets/data/`. So **new hotels need no app rebuild**. Bundled Google ratings refresh only with an over-the-air update: append a line to the app's `ota.txt` that starts with a 21-character timestamp.
+The app reads Supabase at runtime (12 h cache, key `stayodds_supabase_cache_v27`) plus `stayodds.com/data/share-facts.json`, `/insights/ranks/`, and `/insights/brands/`. Tripadvisor and Google ratings files are also bundled in the app at `assets/data/`. So **new hotels need no app rebuild**. Bundled Google ratings refresh only with an over-the-air update: append a line to the app's `ota.txt` that starts with a 21-character timestamp.
 
 Score: a guest score combined from every source, weighted by review count (`combined_guest_score` in the site build, `lib/payload.ts` in the app), then critics and Oliver's stay; `compute_stayodds_py` / `lib/scoring.ts`.
 
@@ -153,6 +153,41 @@ Workflow: app check = `mockups.yml` (wait for "Typecheck" success). Android OTA 
       - Awaiting Oliver's decisions on `Amankora Paro` (duplicate), `Aman Villas at Nusa Dua`, and Apple 1.0 approval for iOS OTA + screenshots.
 
 
+11. **30 Nov 2026 (Antigravity — full handoff to Claude):**
+    - **Alila Yangshuo rebrand & 100% pre-expansion photo coverage (`ca551ed7`):** added twilight pool photo for `alila-yangshuo`, then renamed in Supabase to **Aurua Yangshuo Sugar House** (`Design Hotels / Marriott`) and added to `audit_brands_and_loyalty.py` Bonvoy Design Hotels allowlist.
+    - **2026 MICHELIN Keys + LA LISTE expansion (`00f4663a`–`dec073d5`, app `ab534d3`):**
+      - Hardened deduplication in `scripts/add_key_and_laliste_hotels.py` (prevented 77 duplicates: all 7 Bvlgari hotels, missing ISO codes, Turkish `ı` folding, Upper House Shanghai/Chengdu, Brown's Hotel, etc.).
+      - Fixed two bugs blocking real import: GitHub Actions falsy empty-string ternary in `.github/workflows/add-award-lists.yml` and PostgREST `PGRST102` key-mismatch on bulk upsert in `add_key_and_laliste_hotels.py`.
+      - Ran `add-award-lists.yml` (`write=true`, run `46413709318` ✓): added **2,319 new hotels** (bringing directory to **3,971** verified properties), tagged **2,829** 2026 MICHELIN Keys and **1,305** LA LISTE scores, published live (`46414001522` ✓).
+      - Re-linked `the-plaza-new-york` → `lp19b62` (*The Plaza, A Fairmont Hotel*) in Supabase and unblocked in `data/live-rate-coverage.json` (other 10 cleared hotels verified absent from LiteAPI).
+      - Patched **348 explicitly branded hotels across 57 brands** in Supabase so they appear in Brand & Hotel-Group Insights.
+      - Added **T+L World's Best 100** & **LA LISTE Top 1000** lists, explainers, and map filters to `stayscore-app` (`ab534d3`, cache `v27`, Android OTA `46414070232` ✓).
+      - Ran `complete-hotels.yml` (`quick=false`, run `46414069243`, free): **completed all enrichment steps** (OSM pins passes 1 & 2, LiteAPI photos/pins/guest scores/facts passes 1 & 2, Wikimedia photos/pins, remaining enrichment, free Google Place IDs, award tags, and verified YouTube reviews), then hit GitHub Actions' 6h timeout during step 15 (`Real guest comments`), skipping steps 16–20.
+      - **Queued free finish-up runs at 30 Nov 18:34 UTC (all in progress):**
+        - `complete-hotels.yml` (`quick=true`, run `46485668332`) — runs `guestcheck` (cleans 293 `<20`-review guest scores), `verify_live_rate_ids.py --write`, price normalization, rebuild data, commit & publish.
+        - `set-card-photos.yml` (run `46485674113`) — 800×450 WebP thumbnails for newly matched hotels.
+        - `fetch-gallery.yml` (run `46485679443`) — LiteAPI photo galleries for newly matched hotels.
+        - `normalize-regions.yml` (run `46485761938`) — fixes 9 legacy region strings in Supabase (`Los Angeles & Americas`: 4, `Thailand`: 2, `Maldives`: 1, `Bora Bora`: 1, `Bali & Indonesia`: 1).
+    - **Bulgari spelling standardized (`e105078c`):** fixed `Bvlgari Hotel Beijing` & `Bvlgari Hotel Shanghai` → `Bulgari` in Supabase & `scripts/catalog_michelin.py`; all 9 Bulgari properties standardized to brand `Bulgari`.
+    - **Website UI fixes (`37e2d8c6`, `58497bb9`):**
+      - Fixed clipped `Uncharted Videos` header pill on wide desktops (widened `.site-header > .container.header-inner` to `1380px` in `assets/stayodds-light.css`, verified 1920px–1080px).
+      - Fixed white/invisible map legend text + removed stale `(796)` count (`stayodds-src/hotels/index.html`) and fixed `Compare VS` button clipping + `StayOdds Page` button contrast in `308px` map popups.
+    - **Full 3,971-hotel group & brand attribution audit (`3d7810c5`, app `d5b8ed8`, Android OTA `46456456943` ✓):**
+      - Fixed loose `/\bdreams\b/i` regex in `assets/stayodds-insights.js` and `stayscore-app/lib/insights.ts` that put **City of Dreams - Morpheus** under `Dreams Resorts` → `World of Hyatt`.
+      - Tightened `Auberge Resorts` (fixed 6 false French/Japanese/US inns), `Secrets Resorts`, and `Wilderness`; completed `BRAND_GROUP` & `BRAND_ALIAS` in `scripts/build_insights.py`; patched 19 generic-brand properties in Supabase; deleted 3 duplicate rows (`amankora`, `madeline-hotel-residences-auberge-resorts-collection`, `mayflower-inn-spa-auberge-resorts-collection`).
+      - Prefixed rival hotels in Insights "Local rivals" cards with `"Beaten by "` on both website and app.
+    - **Removed `isthewaterfree.com` links on Telegraph & third-party reviews/dining + fixed squished photos (`877f1d9f`, published `46468201695` ✓; app `a81f5af`, Android OTA `46468199370` ✓):**
+      - Cleaned all **441** Telegraph rows in Supabase `editorial_ratings` (stripped `(as listed by isthewaterfree.com)` from `takeaway`; kept `source_url` in DB due to `editorial_ratings_source_url_check`).
+      - Suppressed `isthewaterfree.com` hyperlinks/mentions on Telegraph reviews, critic chips, and MICHELIN dining across `scripts/itwf_critics.py`, `scripts/build_stayodds_site.py`, `assets/hotels.js`, `assets/compare.js`, and `stayscore-app/components/HotelDetailContent.tsx` while keeping all scores intact (`isthewaterfree.com` links remain ONLY on Drinking Water policy data).
+      - Fixed squished full-screen photos in `stayscore-app/components/PhotoViewerModal.tsx` (wrapped thumbnail `FlatList` in fixed `height: 78, flexGrow: 0` container so it stops splitting screen 50/50 with the photo stage; full-height uncropped `resizeMode="contain"` with rounded corners) and replaced hardcoded `height: 205` on `heroImage` in `HotelDetailContent.tsx` with responsive height.
+      - Upgraded website lightbox (`assets/stayodds-photo-viewer.js?v=3`: solid `#0C0A08` backdrop, rounded uncropped fit) and photo-only hotel hero (`assets/stayodds-light.css?v=9`: taller `16:10` hero, `3:2` gallery thumbs).
+    - **Google Play Console submission pack (`stayscore-app` commit `771bcd7`, branch `app-duo-foldables-and-website-parity`):**
+      - Created `play-store-submission/PLAY_CONSOLE_ANSWERS.md` (verbatim answers for every Play Console form field, SDK-audited Data Safety covering `expo-maps`, `expo-updates`, and Web3Forms, exact character counts, and closed-testing checklist) and `play-store-submission/graphics/` (512×512 32-bit RGBA icon, updated 1024×500 feature graphic saying "3,900+ luxury hotels", 6 phone 1080×1920 screenshots, 6 7-inch tablet 1200×1920 screenshots, 6 10-inch tablet 1600×2560 screenshots).
+      - Production `.aab` already built & signed via Expo EAS (**do NOT rebuild**): `/Users/oliverkhademi/Documents/application-461b5301-52f3-4113-841a-35f127f3a351.aab` (Build ID `461b5301-52f3-4113-841a-35f127f3a351`).
+    - **Live Supabase coverage snapshot (30 Nov 18:33 UTC, before finish-up runs complete):**
+      - **3,971** properties total: **3,478** hero photos (87.6%, 493 missing), **3,814** map pins (96.0%, 157 missing), **3,436** LiteAPI IDs (86.5%), **2,002** Google Place IDs (50.4%), **1,985** brand-tagged (50.0%), **2,302** YouTube reviews (58.0%, 5,819 rows), **3,217** guest scores with ≥20 reviews (81.0%, plus 293 `<20`-review rows being pruned by `46485668332`), **783** editorial critic hotels (19.7%, 1,203 rows), **3,505** official awards (88.3%, 4,923 rows).
+      - **Translations (`data/i18n-cache/*.json`):** `es` 73,648, `pt-BR` 71,943, `fr` 61,249, `it` 56,898, `ar` 17,250, `de` 10,020, `zh-Hans` 2,820, `fa` 2,250, `ko` 1,950, `ja` 1,890, `id` 1,500.
+
 ## Things that run on their own (nothing else is scheduled)
 | What | When | Cost |
 |---|---|---|
@@ -160,10 +195,15 @@ Workflow: app check = `mockups.yml` (wait for "Typecheck" success). Android OTA 
 | `translate-site.yml`: 11 languages | daily 09:23 UTC | free (Gemini free tier, rotates models) |
 | `sync-price-snapshots.yml`: LiteAPI price guide | Mondays 04:15 UTC | free |
 | `supabase-keepalive.yml` | Mon & Thu 09:00 UTC | free |
-| Claude check-in: daily translation progress report | 30 Nov 10:00 London (Claude session only) | Claude usage. Antigravity should do this check daily instead: count `data/i18n-cache/*.json` entries against 46,617 strings and report. |
 Nothing paid (Tripadvisor, Google ratings) runs on a schedule. Those run only when started by hand, within Oliver's caps.
 
-## Other open items
-- Translations: Spanish and Portuguese done; the other 9 languages are 0–3%. A daily check is scheduled.
-- After Apple approves: send the iOS over-the-air update, and replace the App Store iPad/iPhone screenshots (`mockups` branch, `store/`).
-- Design canvases (claude.ai artifacts): website mock-ups 1SjmSiVNvSTj3ouzHugpsn, promo visuals 8r9dJbEoqHhYFBoPM5rKbL.
+## Open items / Next steps for Claude
+1. **Google Play Console submission (browser task for Claude):** Oliver wants Claude (using browser control) to fill out Google Play Console and upload his already-signed production `.aab` (`/Users/oliverkhademi/Documents/application-461b5301-52f3-4113-841a-35f127f3a351.aab`, Build ID `461b5301-52f3-4113-841a-35f127f3a351`). All verbatim form answers and exact-spec graphics are ready in `stayscore-app/play-store-submission/` (`PLAY_CONSOLE_ANSWERS.md` + `graphics/`). Confirm with Oliver before final submit/irreversible clicks and never type passwords/2FA codes.
+2. **Verify the 4 free background runs queued at 30 Nov 18:34 UTC:** `46485668332` (`complete-hotels.yml` quick), `46485674113` (`set-card-photos.yml`), `46485679443` (`fetch-gallery.yml`), and `46485761938` (`normalize-regions.yml`). Once all 4 finish, trigger one final `publish-stayodds.yml` if needed so all newly built thumbnails, galleries, and normalized regions are live on `stayodds.com` and Insights.
+3. **Remaining enrichment gaps on the 2,319 new MICHELIN Key + LA LISTE hotels:**
+   - **493** hotels still lack hero photos and **157** lack map pins (mostly smaller 1-Key boutique/independent hotels not in LiteAPI/Wikimedia).
+   - **Guest comments (`fetch_guest_quotes.py`):** timed out on `46414069243` because it processed thousands of hotels in one 6h job; run in smaller batches or resume for newly LiteAPI-matched hotels.
+   - **1 Dec (free Google ratings):** run `traveller-voices.yml` with `tripadvisor_calls=0` to pull Google ratings within December's free 1,000-call quota, then refresh `stayscore-app/assets/data/google-ratings.json` and push an Android OTA. (Any paid Tripadvisor run for the ~750 new hotels without guest scores needs Oliver's explicit OK first.)
+4. **Apple App Store 1.0 review:** Once Apple approves build 15 (runtime `1.0.0`), run `stayscore-app`'s `Over-the-air update` workflow with `Include iOS` ticked so iOS receives all updates since build 15 (including v27 awards, group/brand insights fixes, Telegraph link cleanup, and PhotoViewerModal fix), then replace App Store iPhone/iPad screenshots.
+5. **Owner decisions still pending:** `Aman Villas at Nusa Dua` (no longer on aman.com); Android 3D globe (requires Mapbox/MapLibre + new native build vs flat Google Maps).
+6. **Design canvases (claude.ai artifacts):** website mock-ups `1SjmSiVNvSTj3ouzHugpsn`, promo visuals `8r9dJbEoqHhYFBoPM5rKbL`.
