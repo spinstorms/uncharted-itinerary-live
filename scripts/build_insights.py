@@ -30,20 +30,30 @@ NOT_A_BRAND = {"Independent", "Boutique", "Leading Hotels of the World", "Small 
 # the same brand written different ways in the data ("Marriott / St. Regis", "Bulgari Hotels" ...)
 BRAND_ALIAS = {
     "Ritz-Carlton Reserve": "Ritz-Carlton", "The Ritz-Carlton": "Ritz-Carlton", "Rosewood Hotels & Resorts": "Rosewood",
-    "Bulgari Hotels": "Bulgari", "COMO Hotels": "COMO", "Oberoi": "The Oberoi", "Capella Hotels": "Capella",
-    "Conrad Hotels": "Conrad", "EDITION Hotels": "EDITION", "Luxury Collection": "The Luxury Collection",
+    "Rosewood Hotels": "Rosewood", "Bulgari Hotels": "Bulgari", "COMO Hotels": "COMO", "Oberoi": "The Oberoi",
+    "Capella Hotels": "Capella", "Conrad Hotels": "Conrad", "EDITION Hotels": "EDITION", "Luxury Collection": "The Luxury Collection",
     "Marriott Luxury Collection": "The Luxury Collection", "JW": "JW Marriott", "Sofitel Legend": "Sofitel",
-    "Auberge Resorts": "Auberge Resorts Collection", "Leading Hotels": "Leading Hotels of the World", "SLH": "Small Luxury Hotels",
+    "Auberge Resorts": "Auberge Resorts Collection", "Auberge": "Auberge Resorts Collection",
+    "Leading Hotels of the World": "Leading Hotels of the World", "LHW": "Leading Hotels of the World",
+    "SLH": "Small Luxury Hotels", "Small Luxury Hotels of the World": "Small Luxury Hotels",
+    "LXR Hotels & Resorts": "LXR", "Taj Hotels": "Taj", "Montage Hotels": "Montage",
+    "Maybourne Group": "Maybourne", "&Beyond": "andBeyond", "Hoshinoya": "HOSHINOYA",
 }
 # hotel groups: brand -> parent company, for the group tabs on /insights/
 BRAND_GROUP = {
     "Ritz-Carlton": "Marriott", "St. Regis": "Marriott", "W Hotels": "Marriott", "The Luxury Collection": "Marriott",
     "Bulgari": "Marriott", "EDITION": "Marriott", "JW Marriott": "Marriott", "Courtyard by Marriott": "Marriott",
-    "Waldorf Astoria": "Hilton", "Conrad": "Hilton", "LXR": "Hilton", "Canopy by Hilton": "Hilton", "Tapestry Collection by Hilton": "Hilton",
+    "Autograph Collection": "Marriott", "Tribute Portfolio": "Marriott", "Westin": "Marriott",
+    "Le Méridien": "Marriott", "Sheraton": "Marriott", "Marriott Hotels": "Marriott",
+    "Waldorf Astoria": "Hilton", "Conrad": "Hilton", "LXR": "Hilton", "Curio Collection": "Hilton",
+    "Canopy by Hilton": "Hilton", "Tapestry Collection by Hilton": "Hilton",
     "Park Hyatt": "Hyatt", "Andaz": "Hyatt", "Alila": "Hyatt", "Grand Hyatt": "Hyatt", "Hyatt Regency": "Hyatt",
-    "Hyatt Centric": "Hyatt", "Hyatt Zilara": "Hyatt", "Thompson Hotels": "Hyatt",
-    "Six Senses": "IHG", "Regent": "IHG", "InterContinental": "IHG", "Kimpton": "IHG", "Vignette Collection (IHG)": "IHG",
-    "Raffles": "Accor", "Fairmont": "Accor", "Sofitel": "Accor", "Orient Express": "Accor",
+    "Hyatt Centric": "Hyatt", "Hyatt Zilara": "Hyatt", "Hyatt Ziva": "Hyatt", "Thompson Hotels": "Hyatt",
+    "Unbound Collection": "Hyatt", "Secrets Resorts": "Hyatt", "Dreams Resorts": "Hyatt", "Zoëtry": "Hyatt",
+    "Alua Hotels": "Hyatt",
+    "Six Senses": "IHG", "Regent": "IHG", "InterContinental": "IHG", "Kimpton": "IHG",
+    "Vignette Collection (IHG)": "IHG", "Crowne Plaza": "IHG", "Hotel Indigo": "IHG",
+    "Raffles": "Accor", "Fairmont": "Accor", "Sofitel": "Accor", "Orient Express": "Accor", "Banyan Tree": "Accor",
 }
 
 

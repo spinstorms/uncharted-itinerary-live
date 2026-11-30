@@ -147,7 +147,7 @@
       var bt = d.beaten.slice().sort(function (a, b) { return (b.beaten.g - b.g) - (a.beaten.g - a.g); }).slice(0, 8);
       out.push(panel("Local rivals", "Where a nearby hotel beats " + esc(nm), d.beaten.length + " of " + d.n + " " + esc(nm) + " hotels have a hotel nearby, at the same price or less, that guests rate at least 2 points higher. The biggest gaps:",
         '<div class="ideas">' + bt.map(function (h) {
-          return '<div class="idea"><h3>' + (h.beaten.g - h.g) + ' points</h3><p>' + link(h) + " " + h.g + "<br>" + '<a href="/stayodds/' + esc(h.beaten.id) + '/">' + esc(h.beaten.name) + "</a> " + h.beaten.g + "</p></div>";
+          return '<div class="idea"><h3>' + (h.beaten.g - h.g) + ' points</h3><p>' + link(h) + " " + h.g + '<br><span style="color:#64748B">Beaten by</span> <a href="/stayodds/' + esc(h.beaten.id) + '/">' + esc(h.beaten.name) + "</a> " + h.beaten.g + "</p></div>";
         }).join("") + "</div>", "b-" + key + "-rivals"));
     }
     // 7. our stays

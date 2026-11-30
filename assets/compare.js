@@ -26,7 +26,7 @@ import {
   buildHotelQuickSummary,
   exportHotelsToCsv,
   parseNaturalTripQuery,
-} from "./stayodds-insights.js?v=9";
+} from "./stayodds-insights.js?v=10";
 
 const I = (name, size = 13) => svgIcon(name, size);
 

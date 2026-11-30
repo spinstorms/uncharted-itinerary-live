@@ -49,7 +49,7 @@ export function normalizeBrandName(hotel) {
   if (/park\s*hyatt/i.test(safeCombo)) return "Park Hyatt";
   if (/cheval\s*blanc/i.test(safeCombo)) return "Cheval Blanc";
   if (/raffles/i.test(safeCombo)) return "Raffles";
-  if (/auberge/i.test(safeCombo)) return "Auberge Resorts";
+  if (/\bauberge\b/i.test(safeRaw) || /\bauberge\s+(?:resorts?|collection|du\s+soleil)\b/i.test(name)) return "Auberge Resorts";
   if (/oetker|le\s+bristol|eden\s+rock|hotel\s+du\s+cap-eden-roc|brenners|lanesborough|jumby\s+bay/i.test(safeCombo)) return "Oetker Collection";
   if (/dorchester|the\s+lana|hotel\s+bel-air|beverly\s+hills\s+hotel|le\s+meurice|plaza\s+ath[eé]n[eé]e|eden\s+rome|principe\s+di\s+savoia|coworth\s+park/i.test(safeCombo)) return "Dorchester Collection";
   if (/maybourne|claridge|the\s+connaught|the\s+berkeley|the\s+emory|maybourne\s+riviera/i.test(safeCombo)) return "Maybourne";
@@ -87,24 +87,28 @@ export function normalizeBrandName(hotel) {
   if (/courtyard\s+by\s+marriott/i.test(safeCombo)) return "Courtyard by Marriott";
   if (/tapestry\s+collection/i.test(safeCombo)) return "Tapestry Collection by Hilton";
   if (/canopy\s+by\s+hilton/i.test(safeCombo)) return "Canopy by Hilton";
+  if (/curio\s+collection/i.test(safeCombo)) return "Curio Collection";
   if (/lxr\b/i.test(safeCombo)) return "LXR Hotels & Resorts";
   if (/\bthe\s+peninsula\b/i.test(safeCombo) || /^peninsula$/i.test(safeRaw)) return "The Peninsula";
   if (/sofitel/i.test(safeCombo)) return "Sofitel";
+  if (/orient\s+express/i.test(safeCombo)) return "Orient Express";
   if (/banyan\s+tree/i.test(safeCombo)) return "Banyan Tree";
   if (/shangri-?la/i.test(safeCombo)) return "Shangri-La";
   if (/kempinski/i.test(safeCombo)) return "Kempinski";
   if (/singita/i.test(safeCombo)) return "Singita";
   if (/andbeyond|&beyond/i.test(safeCombo)) return "&Beyond";
-  if (/wilderness\b/i.test(safeCombo)) return "Wilderness";
-  if (/secrets\b|impression.*secrets/i.test(safeCombo)) return "Secrets Resorts";
-  if (/\bdreams\b/i.test(safeCombo)) return "Dreams Resorts";
+  if (/\bwilderness\b/i.test(safeRaw) || /^wilderness\s+/i.test(name)) return "Wilderness";
+  if (/\bsecrets\b/i.test(safeRaw) || /^secrets\s+|impression.*secrets|\bby\s+secrets\b/i.test(name)) return "Secrets Resorts";
+  if (/\bdreams\s+resorts?\b/i.test(safeRaw) || (/^dreams\s+/i.test(name) && !/city\s+of\s+dreams/i.test(name))) return "Dreams Resorts";
   if (/\balua\b/i.test(safeCombo)) return "Alua Hotels";
   if (/zo[eë]try/i.test(safeCombo)) return "Zoëtry";
   if (/excellence\b/i.test(safeCombo)) return "Excellence Collection";
   if (/sandals|beaches\s+turks/i.test(safeCombo)) return "Sandals / Beaches";
   if (/hyatt\s+zilara|hyatt\s+ziva/i.test(safeCombo)) return "Hyatt All-Inclusive";
+  if (/grand\s+hyatt/i.test(safeCombo)) return "Grand Hyatt";
   if (/hyatt\s+regency/i.test(safeCombo)) return "Hyatt Regency";
   if (/hyatt\s+centric/i.test(safeCombo)) return "Hyatt Centric";
+  if (/unbound\s+collection/i.test(safeCombo)) return "Unbound Collection";
   if (/thompson/i.test(safeCombo)) return "Thompson Hotels";
   if (/viceroy/i.test(safeCombo)) return "Viceroy";
   if (/montage/i.test(safeCombo)) return "Montage";
@@ -144,8 +148,10 @@ const BRAND_PARENT_GROUP = {
   "Park Hyatt": "World of Hyatt",
   "Alila": "World of Hyatt",
   "Andaz": "World of Hyatt",
+  "Grand Hyatt": "World of Hyatt",
   "Hyatt Regency": "World of Hyatt",
   "Hyatt Centric": "World of Hyatt",
+  "Unbound Collection": "World of Hyatt",
   "Thompson Hotels": "World of Hyatt",
   "Secrets Resorts": "World of Hyatt",
   "Dreams Resorts": "World of Hyatt",
@@ -156,6 +162,7 @@ const BRAND_PARENT_GROUP = {
   "Waldorf Astoria": "Hilton Honors",
   "Conrad": "Hilton Honors",
   "LXR Hotels & Resorts": "Hilton Honors",
+  "Curio Collection": "Hilton Honors",
   "Tapestry Collection by Hilton": "Hilton Honors",
   "Canopy by Hilton": "Hilton Honors",
   // Note: Small Luxury Hotels (SLH) is NOT blanket-mapped to Hilton Honors (only select properties opt in).
@@ -170,6 +177,7 @@ const BRAND_PARENT_GROUP = {
   "Raffles": "Accor",
   "Fairmont": "Accor",
   "Sofitel": "Accor",
+  "Orient Express": "Accor",
   "Banyan Tree": "Accor",
   "Belmond": "LVMH Hospitality",
   "Cheval Blanc": "LVMH Hospitality",
