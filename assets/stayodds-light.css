@@ -43,10 +43,12 @@ html .detail-top-band{background:linear-gradient(180deg,#F3EBDC 0%,rgba(251,247,
 html .detail-breadcrumb,html .detail-breadcrumb a,html .detail-breadcrumb strong,html .detail-breadcrumb span{color:var(--so-ink)!important}
 html .so2-photos{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:8px}
 html .so2-photos img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:12px;display:block;background:#EDE5D6}
-/* header never runs into itself: no nav icons on smaller desktops, longer languages fit, and a last-resort clip */
-@media (max-width:1600px){html .site-header .nav-links a svg{display:none!important}html .site-header .nav-links a{padding-left:9px!important;padding-right:9px!important}html .site-header .nav-links{gap:2px!important}}
-@media (max-width:1300px){html .site-header .nav-uncharted-pill{display:none!important}}
-html .site-header .nav-links{min-width:0;overflow:hidden}
+/* header never runs into itself: wider header container fits icons + Uncharted Videos + EN cleanly on desktop */
+html .site-header>.container.header-inner{max-width:1380px;gap:12px}
+html .site-header .nav-links{min-width:0;overflow:hidden;gap:4px!important}
+html .site-header .nav-links a{padding-left:9px!important;padding-right:9px!important;white-space:nowrap;flex-shrink:0}
+@media (max-width:1360px){html .site-header .nav-links a svg{display:none!important}html .site-header .nav-links a{padding-left:8px!important;padding-right:8px!important}html .site-header .nav-links{gap:2px!important}}
+@media (max-width:1160px){html .site-header .nav-uncharted-pill{display:none!important}}
 html .site-header .header-actions,html .site-header .stayodds-brand-group,html #so-lang{flex-shrink:0}
 /* map page: orange band above the map (like the app's Watch page), light frame round the map */
 html .map-search-hero{background:linear-gradient(135deg,#E8501A 0%,#F2763F 100%)!important}
