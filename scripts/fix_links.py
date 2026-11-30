@@ -26,7 +26,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from add_award_hotels import sb, sb_all  # noqa: E402
 from complete_hotels import EXTRA_ISO, best_match, km, similarity, words  # noqa: E402
 from enrich_missing_hotels import COUNTRY_TO_ISO2, strip_accents  # noqa: E402
-from fix_pins import has, lite_point  # noqa: E402
+from fix_pins import GENERIC, has, lite_point  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 WRONG_KM = 5.0
@@ -35,6 +35,21 @@ WRONG_KM = 5.0
 OWNER_PINS = {"heights-melasti-bali": (-8.8426125, 115.1554219)}
 # hotels Oliver asked to remove
 REMOVE = {"tourists"}
+
+
+SOFT = GENERIC | {"relais", "chateaux", "chateau", "member", "design", "hotels", "unbound", "hyatt", "marriott",
+                  "hilton", "in", "of", "all", "inclusive", "superior", "boutique", "palace", "by", "an", "slh"}
+
+
+def extra_words(ours: dict, theirs: str) -> set[str]:
+    """Words in their name that ours (with its town and country) doesn't have."""
+    mine = words(ours["name"]) | words(ours.get("city") or "") | words(ours.get("country") or "")
+    return {w for w in words(theirs) if w not in SOFT and not w.isdigit()} - mine
+
+
+def same_hotel(ours: dict, theirs: str) -> bool:
+    core = words(ours["name"]) - SOFT
+    return bool(core & words(theirs)) and not extra_words(ours, theirs)
 
 
 def q(pid: str) -> str:
@@ -61,11 +76,17 @@ def main() -> None:
     bad = []
     for p in linked:
         lp = lite.get(p["id"])
-        if lp and km(p["lat"], p["lng"], lp["lat"], lp["lng"]) > WRONG_KM:
-            bad.append((p, lp, km(p["lat"], p["lng"], lp["lat"], lp["lng"])))
+        if not lp:
+            continue
+        d = km(p["lat"], p["lng"], lp["lat"], lp["lng"])
+        # same name and within 80 km: the right hotel, LiteAPI's own location is just rough
+        if d > WRONG_KM and not (d <= 80 and same_hotel(p, lp["name"])):
+            bad.append((p, lp, d))
     print(f"{len(linked)} linked hotels checked; {len(bad)} linked to a hotel more than {WRONG_KM:.0f} km away")
 
     used = {str(p["nuitee_hotel_id"]) for p in props if p.get("nuitee_hotel_id")}
+    gp_ = ROOT / "data" / "hotel-gallery.json"
+    gallery = json.loads(gp_.read_text(encoding="utf-8")) if gp_.exists() else {}
     report = []
     for p, lp, d in sorted(bad, key=lambda x: -x[2]):
         cn = strip_accents(str(p.get("country") or "")).lower().strip()
@@ -73,8 +94,16 @@ def main() -> None:
         m, why = best_match(p, iso2, key, used)
         new_id = None
         if m and isinstance(m.get("latitude"), (int, float)) and km(p["lat"], p["lng"], m["latitude"], m["longitude"]) <= 1.0 \
-                and similarity(words(p["name"]), words(str(m.get("name") or ""))) >= 0.75:
+                and similarity(words(p["name"]), words(str(m.get("name") or ""))) >= 0.75 and len(extra_words(p, str(m.get("name") or ""))) <= 1:
             new_id = str(m["id"])
+        else:
+            # the photo gallery may already know the right LiteAPI record (matched by name)
+            gid = next((sect[p["id"]].get("liteapiId") for sect in gallery.values()
+                        if isinstance(sect, dict) and isinstance(sect.get(p["id"]), dict)), None)
+            gp = lite_point({"nuitee_hotel_id": gid}, key) if gid and gid != p["nuitee_hotel_id"] and gid not in used else None
+            if gp and km(p["lat"], p["lng"], gp["lat"], gp["lng"]) <= 1.0 and same_hotel(p, gp["name"]):
+                m, new_id = {"name": gp["name"]}, str(gid)
+        if new_id:
             used.add(new_id)
         report.append({"id": p["id"], "name": p["name"], "old_id": p["nuitee_hotel_id"], "old_name": lp["name"], "km": round(d),
                        "new_id": new_id, "new_name": (m or {}).get("name") if new_id else None})
