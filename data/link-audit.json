@@ -23,8 +23,8 @@
   "old_id": "lp65563783",
   "old_name": "The Plaza Hotel Pioneer Park",
   "km": 3062,
-  "new_id": "lp6556d4bf",
-  "new_name": "Riu Plaza Manhattan Times Square"
+  "new_id": null,
+  "new_name": null
  },
  {
   "id": "the-mark-new-york",
@@ -126,15 +126,6 @@
   "new_name": null
  },
  {
-  "id": "sujan-jawai-india",
-  "name": "SUJÁN JAWAI",
-  "old_id": "lp6570093a",
-  "old_name": "SUJÁN JAWAI - Relais & Chateaux",
-  "km": 76,
-  "new_id": null,
-  "new_name": null
- },
- {
   "id": "manor-house-castle-combe",
   "name": "The Manor House, Castle Combe",
   "old_id": "lpbfb5c",
@@ -153,38 +144,11 @@
   "new_name": null
  },
  {
-  "id": "raas-devigarh",
-  "name": "RAAS Devigarh",
-  "old_id": "lp5e5fb",
-  "old_name": "RAAS Devigarh",
-  "km": 19,
-  "new_id": null,
-  "new_name": null
- },
- {
   "id": "the-okura-tokyo",
   "name": "The Okura Tokyo",
   "old_id": "lp254e5",
   "old_name": "Hotel Okura Tokyo Bay",
   "km": 13,
-  "new_id": null,
-  "new_name": null
- },
- {
-  "id": "nayara-bocas-del-toro",
-  "name": "Nayara Bocas del Toro",
-  "old_id": "lp655534e9",
-  "old_name": "NAYARA Bocas del Toro",
-  "km": 12,
-  "new_id": "lp655b016a",
-  "new_name": "Nayara Bocas del Toro"
- },
- {
-  "id": "al-maha-dubai",
-  "name": "Al Maha, a Luxury Collection Desert Resort",
-  "old_id": "lp29c62",
-  "old_name": "Al Maha, A Luxury Collection Desert Resort & Spa, Dubai",
-  "km": 7,
   "new_id": null,
   "new_name": null
  }
