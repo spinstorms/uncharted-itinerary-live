@@ -107,6 +107,14 @@ API sources:
    - Also a junk directory hotel named "TOURISTS" (an NYC private bedroom listing) should be removed — ask Oliver.
    - App: cache key v26, Android OTA sent (commit 7010115).
 
+12. 30 Nov 02:00–02:30 (Claude): **Links, junk hotel, app map polish.**
+   - `scripts/fix_links.py` + `fix-links.yml` (free): checks every LiteAPI link against the (now checked) pin; a link more than 5 km away is wrong unless the names match and it's within 80 km (LiteAPI's own pin is rough). Re-matched 6 (Ritz-Carlton Naples, The Mark, Hôtel du Palais, Hôtel du Couvent, The Beaumont, Hotel Tannenhof); cleared 11 (The Plaza, Villa d'Este, Amandari, Hotel du Cap-Eden-Roc, The Okura Tokyo, The Battery, The Johri, The Boatshed, Manor House Castle Combe, Maçakızı, Château du Grand-Lucé). For each: removed the wrong record's guest score, facts, hero photo/thumbnail, gallery and price snapshot; cleared ones are in `blockLiveRates`, and `complete_hotels.py` now skips them when matching. Old links: `data/link-audit.json`.
+   - **Next agent:** find the right LiteAPI record for the 11 cleared hotels by hand (e.g. The Plaza NY), then remove them from `blockLiveRates` and run complete-hotels so they get photos/guest scores back. Hotels whose hero photo was cleared need set-card-photos.
+   - Removed the junk "TOURISTS" hotel. The Heights Melasti pin set from Oliver's plus code (5544+X53 Ungasan → -8.8426125, 115.1554219).
+   - App (stayscore-app 7e15831, OTA e5452a9, Android): small 13pt dot pins instead of key badges; map tab background dark so no light strip shows above the map; on wide-but-short windows (Duo "attach"/half-open, landscape phones) the map panels dock left at 360pt and drop the legend/chips; Insights shows two columns from 800pt wide (open Duo).
+   - Android globe: not possible with Google Maps in expo-maps (flat map only). It would need a different map engine (Mapbox or MapLibre, which have a globe) and a new native Android build, not an OTA. Oliver to decide.
+   - The white bar above the map on the open Duo: if it remains after this update it's drawn by iOS itself (window title bar), which the app can't resize.
+
 ## App changes (full list: `RELEASE-NEXT.md` in stayscore-app, newest first)
 All of these are live on Android by over-the-air update. iOS gets them in one update after Apple approves 1.0 (build 15, commit `d997efc`, runtime 1.0.0; no new build needed):
 - No 'last updated/checked' dates by guest ratings or on Insights; no price date on the website.
