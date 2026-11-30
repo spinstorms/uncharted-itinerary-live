@@ -58,19 +58,73 @@ def country_names(props: list[dict]) -> dict[str, str]:
     return inv
 
 
-GEN = {"the", "hotel", "hotels", "resort", "resorts", "spa", "and", "a", "an", "by", "at", "de", "du", "des", "la", "le",
+GEN = {"the", "hotel", "hotels", "resort", "resorts", "spa", "and", "a", "an", "by", "at", "de", "di", "du", "des", "la", "le",
        "les", "el", "il", "of", "in", "on", "relais", "chateaux", "collection", "luxury", "member", "design", "villas", "suites",
        "lodge", "retreat", "house", "boutique", "experiences", "evok", "slh", "small", "leading"}
-COUNTRY_ALIAS = {"usa": "US", "united states of america": "US", "uk": "GB", "england": "GB", "scotland": "GB",
-                 "st. barths": "BL", "st barths": "BL", "saint barthelemy": "BL", "saint barthélemy": "BL", "uae": "AE",
-                 "turks & caicos": "TC", "turks and caicos": "TC", "the bahamas": "BS", "bvi": "VG", "british virgin islands": "VG"}
+GEN_CORE = GEN | {
+    "golf", "wellness", "mountain", "wildlife", "residences", "residence",
+    "private", "game", "reserve", "beach", "island", "hideaway", "cultural",
+    "guest", "houses", "restaurants", "restaurant", "cellars", "alpine", "life",
+    "aktiv", "wellnesshotel", "como", "maison", "palazzo", "castello",
+    "chateau", "superior", "alsace", "provence", "sylt", "var", "surrey",
+    "city", "dreams", "sanctuary", "estate",
+}
+COUNTRY_ALIAS = {
+    "usa": "US", "united states of america": "US", "uk": "GB", "england": "GB", "scotland": "GB",
+    "st. barths": "BL", "st barths": "BL", "saint barthelemy": "BL", "saint barthélemy": "BL", "uae": "AE",
+    "turks & caicos": "TC", "turks and caicos": "TC", "the bahamas": "BS", "bvi": "VG", "british virgin islands": "VG",
+    "guadeloupe": "GP", "martinique": "MQ", "trinidad and tobago": "TT",
+    "virgin islands (us)": "VI", "u.s. virgin islands": "VI", "us virgin islands": "VI",
+    "macau": "MO", "macao": "MO", "hong kong": "HK", "taiwan": "TW",
+    "curacao": "CW", "curaçao": "CW", "aruba": "AW", "cayman islands": "KY", "bermuda": "BM", "puerto rico": "PR",
+    "french polynesia": "PF", "reunion": "RE", "réunion": "RE",
+    "montenegro": "ME", "croatia": "HR", "iceland": "IS", "malta": "MT", "cyprus": "CY",
+}
+for _iso, _cname in EXTRA_COUNTRIES.items():
+    COUNTRY_ALIAS.setdefault(_cname.lower(), _iso)
+
+import re as _re
+import unicodedata as _ud
+
+_STRIP_PAREN = _re.compile(r"\(formerly[^)]*\)", _re.I)
+_STRIP_SUFFIX = _re.compile(
+    r"(?:,\s*|\s+-\s+|\s*:\s*|\s+)(?:"
+    r"(?:a\s+|an\s+)?rocco\s+forte\s+hotel"
+    r"|dorchester\s+collection"
+    r"|auberge\s+resorts?\s+collection"
+    r"|(?:a\s+)?belmond\s+hotel"
+    r"|fontenille\s+collection"
+    r"|lungarno\s+collection"
+    r"|ein\s+mitglied\s+der\s+hommage[^\n,]*"
+    r"|hommage\s+luxury\s+hotels?\s+collection"
+    r"|(?:a\s+)?small\s+luxury\s+hotels?(?:\s+of\s+the\s+world|\s+and\s+dining\s+room)?"
+    r"|(?:an?\s+)?slh\s+hotel"
+    r"|by\s+hyatt|by\s+pearl\s+resorts|by\s+hilton|by\s+marriott|by\s+ihg"
+    r"|(?:an?\s+)?all[- ]inclusive(?:\s+wellness)?\s+(?:experience|resort)"
+    r"|adults?\s+only"
+    r"|(?:a\s+)?luxury\s+collection\s+(?:hotel|resort)(?:\s*(?:&|and)\s*spa)?"
+    r"|un\s+h[oô]tel\s*(?:&|and)\s*spa\s+l['’]?occitane(?:\s+en\s+provence)?"
+    r"|(?:a\s+)?francis\s+ford\s+coppola\s+hideaway"
+    r"|d\.d\.|hotel\s+tower\s+\d+"
+    r"|luxury\s+spa\s+retreat\s*(?:&|and)\s*cultural\s+hideaway"
+    r"|gesundheitsresort\s+schwarzwald"
+    r"|award\s+winning\s+queenstown\s+luxury\s+boutique\s+lodge"
+    r"|at\s+kingdom\s+center|salzburg\s+mountain\s+resort|deer\s+valley|valle\s+sagrado"
+    r"|norwood\s+bungalow|burel\s+panorama\s+hotel"
+    r")",
+    _re.I,
+)
 
 
 def tok(s: str) -> set[str]:
-    import re
-    import unicodedata
-    s = unicodedata.normalize("NFKD", s or "").encode("ascii", "ignore").decode().lower().replace("&", " and ").replace(".", "").replace("'", "").replace("’", "")
-    return {t for t in re.split(r"[^a-z0-9]+", s) if t}
+    s = _STRIP_PAREN.sub(" ", s or "")
+    s = _STRIP_SUFFIX.sub(" ", s)
+    s = s.replace("ı", "i").replace("İ", "I").replace("ß", "ss")
+    s = _ud.normalize("NFKD", s).encode("ascii", "ignore").decode().lower()
+    s = s.replace("bvlgari", "bulgari").replace("riverlodge", "river lodge")
+    s = s.replace("&", " and ").replace(".", " ").replace("'", "").replace("’", "")
+    s = _re.sub(r"\bst\b", "saint", s)
+    return {t for t in _re.split(r"[^a-z0-9]+", s) if t}
 
 
 def iso_of(country: str) -> str:
@@ -83,14 +137,25 @@ def name_score(ours: str, theirs: str, place: str) -> float:
     drop = GEN | tok(place)
     ca, cb = tok(ours) - drop, tok(theirs) - drop
     if not ca or not cb:
-        return 1.0 if tok(ours) - GEN == tok(theirs) - GEN and tok(ours) - GEN else 0.0
+        ca2, cb2 = tok(ours) - GEN, tok(theirs) - GEN
+        return 1.0 if ca2 and ca2 == cb2 else 0.0
     return len(ca & cb) / len(ca | cb)
+
+
+def core_equal(ours: str, theirs: str, place: str) -> bool:
+    """True when distinctive hotel-name words match exactly after stripping non-brand collection/amenity tags."""
+    drop = GEN_CORE | tok(place)
+    ca, cb = tok(ours) - drop, tok(theirs) - drop
+    if not ca or not cb:
+        ca, cb = tok(ours) - GEN_CORE, tok(theirs) - GEN_CORE
+    return bool(ca) and ca == cb
 
 
 def main() -> int:
     dry = "--dry-run" in sys.argv
     props = sb_all("properties", "id,name,city,country,lat,lng")
     ids = {p["id"] for p in props}
+    props_by_id = {p["id"]: p for p in props}
     inv = country_names(props)
     pinned = [p for p in props if isinstance(p.get("lat"), (int, float)) and isinstance(p.get("lng"), (int, float))]
     now = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
@@ -103,9 +168,15 @@ def main() -> int:
             d = km(lat, lng, p["lat"], p["lng"])
             if d > 25:
                 continue
-            sc = name_score(p["name"], name, f"{town} {p.get('city') or ''} {p.get('country') or ''}")
-            if (d <= 1.0 and sc >= 0.5) or sc >= 0.75:
-                pairs.append((sc - d / 100, i, p["id"]))
+            place = f"{town} {p.get('city') or ''} {p.get('country') or ''}"
+            sc = name_score(p["name"], name, place)
+            ce = core_equal(p["name"], name, place)
+            if (d <= 1.0 and (sc >= 0.5 or ce)) or (d <= 5.0 and (sc >= 0.75 or ce)) or sc >= 0.75:
+                pairs.append(((0.95 if ce and sc < 0.75 else sc) - d / 100, i, p["id"]))
+        # Exact slug match in the same country (catches rough/missing pins or brand renames keeping old slug)
+        slug_hit = props_by_id.get(slugify(name))
+        if slug_hit and (not cc or iso_of(slug_hit.get("country") or "") == cc.upper()):
+            pairs.append((0.92, i, slug_hit["id"]))
     pairs.sort(reverse=True)
     row_to_pid: dict[int, str] = {}
     taken: set[str] = set()
@@ -154,10 +225,29 @@ def main() -> int:
         rest = slug[len("hotel-"):].rsplit("-", 1)[0]
         nslug = slugify(name)
         town = rest[len(nslug) + 1:].replace("-", " ").title() if rest.startswith(nslug + "-") else ""
-        hits = [p for p in everyone if iso_of(p.get("country") or "") == cc
-                and name_score(p["name"], name, f"{town} {p.get('city') or ''} {p.get('country') or ''} {country}") >= 0.75]
+        hits = []
+        for p in everyone:
+            if iso_of(p.get("country") or "") != cc:
+                continue
+            p_city = p.get("city") or ""
+            place_all = f"{town} {p_city} {p.get('country') or ''} {country}"
+            if name_score(p["name"], name, place_all) >= 0.75:
+                hits.append(p)
+                continue
+            # core_equal: only drop the shared/country place (never another city's name!)
+            shared_place = f"{p.get('country') or ''} {country}"
+            if town and p_city and (tok(town) & tok(p_city)):
+                shared_place += f" {town} {p_city}"
+            elif not town or not p_city:
+                shared_place += f" {town} {p_city}"
+            if core_equal(p["name"], name, shared_place):
+                hits.append(p)
         if len(hits) > 1 and town:
             hits = [p for p in hits if tok(town) & (tok(p.get("city") or "") | tok(p["name"]))] or hits
+        if not hits:
+            slug_hit = props_by_id.get(nslug)
+            if slug_hit and iso_of(slug_hit.get("country") or "") == cc:
+                hits = [slug_hit]
         if hits:
             ll_matched += 1
             continue
