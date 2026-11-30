@@ -1,0 +1,61 @@
+name: Add MICHELIN Key + LA LISTE hotels (free)
+
+on:
+  workflow_dispatch:
+    inputs:
+      write:
+        description: "Save to Supabase and publish (off = report only)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: complete-hotels
+  cancel-in-progress: false
+
+jobs:
+  add:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+      SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
+      SUPABASE_PUBLISHABLE_KEY: ${{ secrets.SUPABASE_PUBLISHABLE_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Match the lists to StayOdds and add the missing hotels
+        run: python3 -u scripts/add_key_and_laliste_hotels.py ${{ inputs.write && '' || '--dry-run' }}
+      - name: Tag LA LISTE scores from the live pages
+        if: inputs.write
+        run: python3 -u scripts/laliste_awards.py
+      - name: Regions
+        if: inputs.write
+        run: python3 scripts/normalize_regions_and_prices.py --regions-only
+      - name: Rebuild site data
+        if: inputs.write
+        run: python3 scripts/build_stayodds_site.py --data-only
+      - name: Commit
+        id: commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if git diff --cached --quiet; then echo "pushed=false" >> "$GITHUB_OUTPUT"; exit 0; fi
+          git commit -m "chore: MICHELIN Key + LA LISTE hotels${{ inputs.write && ' added' || ' (report)' }}"
+          git stash push --include-untracked -q || true
+          for i in 1 2 3 4 5; do
+            git pull --rebase -X ours origin main && git push origin main && { echo "pushed=true" >> "$GITHUB_OUTPUT"; exit 0; }
+            sleep $((i * 10))
+          done
+          exit 1
+      - name: Publish
+        if: inputs.write && steps.commit.outputs.pushed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run publish-stayodds.yml --ref main
