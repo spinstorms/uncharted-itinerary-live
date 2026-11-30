@@ -7,6 +7,10 @@ on:
         description: "Save corrected pins to Supabase and publish"
         type: boolean
         default: false
+      recheck:
+        description: "Only recheck the doubtful hotels from the last audit"
+        type: boolean
+        default: false
       apply_audit:
         description: "Skip the check; save the moves already in data/pin-audit.json"
         type: boolean
@@ -34,7 +38,7 @@ jobs:
         with:
           python-version: "3.12"
       - name: Check pins against LiteAPI and OpenStreetMap (both free)
-        run: python3 scripts/fix_pins.py ${{ inputs.apply_audit && '--apply-audit' || (inputs.write && '--write' || '') }}
+        run: python3 scripts/fix_pins.py ${{ inputs.apply_audit && '--apply-audit' || (inputs.write && '--write' || '') }} ${{ inputs.recheck && '--recheck' || '' }}
       - name: Save the audit (report only)
         if: ${{ !inputs.write && !inputs.apply_audit }}
         run: |

@@ -64,6 +64,8 @@ def variants(name: str) -> list[str]:
     w = [x for x in re.split(r"\s+", out[1]) if x.lower().strip("&") not in GENERIC]
     if w:
         out.append(" ".join(w))
+        if out[1].lower().startswith("the "):
+            out.append("The " + " ".join(w))
     return [v for v in dict.fromkeys(out) if len(v) >= 3]
 
 
@@ -109,6 +111,41 @@ def apply_audit() -> None:
     print(f"Saved {len(a['moved'])} pins from data/pin-audit.json ({a['checkedAt']})")
 
 
+def decide(p: dict, lp: dict | None, moves: list, unsure: list, wrong_lite: list, lite_min: float = 0.6) -> int:
+    """Returns 1 when the pin is already right."""
+    P = (p["lat"], p["lng"]) if has(p) else None
+    L = (lp["lat"], lp["lng"]) if lp and name_score(p["name"], lp["name"], p.get("city") or "") >= lite_min else None
+    op = osm_point(p)
+    O = (op["lat"], op["lng"]) if op else None
+    if O and P and km(*P, *O) > OSM_MAX_KM and not (L and km(*L, *O) <= 2):
+        O = None  # a namesake far away
+    ref = O or P
+    if lp and ref and km(lp["lat"], lp["lng"], *ref) > 15:
+        wrong_lite.append({"id": p["id"], "name": p["name"], "lite_id": p.get("nuitee_hotel_id"), "lite_name": lp["name"], "km": round(km(lp["lat"], lp["lng"], *ref))})
+        L = None
+    target, why = None, ""
+    if O and L:
+        if km(*O, *L) <= 2:
+            target, why = O, "openstreetmap+liteapi agree"
+        elif P and (km(*P, *O) <= 0.3 or km(*P, *L) <= 0.3):
+            target, why = P, "keep"
+        else:
+            unsure.append({"id": p["id"], "name": p["name"], "why": f"OSM and LiteAPI {km(*O, *L):.1f} km apart", "pin": P, "osm": O, "lite": L})
+            return 0
+    elif O:
+        target, why = O, f"openstreetmap ({op['name']})"
+    elif L and (P is None or km(*P, *L) <= 15):
+        target, why = L, f"liteapi ({lp['name']})"
+    else:
+        unsure.append({"id": p["id"], "name": p["name"], "why": "no confident source", "pin": P, "city": p.get("city"), "country": p.get("country")})
+        return 0
+    d = km(*P, *target) if P else None
+    if d is None or d > MOVE_KM:
+        moves.append({"id": p["id"], "name": p["name"], "source": why, "old": P, "new": target, "moved_km": None if d is None else round(d, 2)})
+        return 0
+    return 1
+
+
 def main() -> None:
     if "--apply-audit" in sys.argv:
         return apply_audit()
@@ -123,42 +160,23 @@ def main() -> None:
     print(f"LiteAPI answered for {sum(1 for v in lite.values() if v)} hotels; now OpenStreetMap for every hotel (about 1 a second)", flush=True)
 
     moves, right, unsure, wrong_lite = [], 0, [], []
+    old = None
+    if "--recheck" in sys.argv:
+        # recheck only the doubtful ones from the last audit, with a stricter LiteAPI name match
+        old = json.loads((ROOT / "data" / "pin-audit.json").read_text(encoding="utf-8"))
+        only = {f["id"] for f in old["moved"] if f["source"].startswith("liteapi")} | {u["id"] for u in old["unsure"]}
+        props = [p for p in props if p["id"] in only]
+        print(f"Rechecking {len(props)} doubtful hotels", flush=True)
     for n, p in enumerate(props, 1):
         if n % 100 == 0:
             print(f"  ...{n}/{len(props)}", flush=True)
-        P = (p["lat"], p["lng"]) if has(p) else None
-        lp = lite.get(p["id"])
-        L = (lp["lat"], lp["lng"]) if lp and name_score(p["name"], lp["name"], p.get("city") or "") >= 0.6 else None
-        op = osm_point(p)
-        O = (op["lat"], op["lng"]) if op else None
-        if O and P and km(*P, *O) > OSM_MAX_KM and not (L and km(*L, *O) <= 2):
-            O = None  # a namesake far away
-        ref = O or P
-        if lp and ref and km(lp["lat"], lp["lng"], *ref) > 15:
-            wrong_lite.append({"id": p["id"], "name": p["name"], "lite_id": p.get("nuitee_hotel_id"), "lite_name": lp["name"], "km": round(km(lp["lat"], lp["lng"], *ref))})
-            L = None
-        target, why = None, ""
-        if O and L:
-            if km(*O, *L) <= 2:
-                target, why = O, "openstreetmap+liteapi agree"
-            elif P and (km(*P, *O) <= 0.3 or km(*P, *L) <= 0.3):
-                target, why = P, "keep"
-            else:
-                unsure.append({"id": p["id"], "name": p["name"], "why": f"OSM and LiteAPI {km(*O, *L):.1f} km apart", "pin": P, "osm": O, "lite": L})
-                continue
-        elif O:
-            target, why = O, f"openstreetmap ({op['name']})"
-        elif L and (P is None or km(*P, *L) <= 15):
-            target, why = L, f"liteapi ({lp['name']})"
-        else:
-            unsure.append({"id": p["id"], "name": p["name"], "why": "no confident source", "pin": P, "city": p.get("city"), "country": p.get("country")})
-            continue
-        d = km(*P, *target) if P else None
-        if d is None or d > MOVE_KM:
-            moves.append({"id": p["id"], "name": p["name"], "source": why, "old": P, "new": target, "moved_km": None if d is None else round(d, 2)})
-        else:
-            right += 1
-
+        right += decide(p, lite.get(p["id"]), moves, unsure, wrong_lite, 0.7 if old else 0.6)
+    if old:
+        ids = {p["id"] for p in props}
+        keep = lambda L: [x for x in L if x["id"] not in ids]  # noqa: E731
+        moves, unsure = keep(old["moved"]) + moves, keep(old["unsure"]) + unsure
+        wrong_lite = keep(old["wrongLiteapi"]) + wrong_lite
+        right += old["right"]
     moves.sort(key=lambda f: -(f["moved_km"] or 999))
     for f in moves:
         print(f"MOVE {f['moved_km']} km | {f['name']} | {f['source']} | {f['old']} -> {f['new']}")
