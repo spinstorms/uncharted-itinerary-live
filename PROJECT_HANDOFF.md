@@ -98,6 +98,15 @@ API sources:
    - Guards so it can't come back: `build_stayodds_site.py` `_canon_region()`; app `lib/payload.ts` `canonRegion()`; app cache key v25. Android OTA sent (commit c3715a8).
    - The map's region list must only ever hold the 8 regions. If a new hotel is added, run `normalize-regions` afterwards.
 
+11. 30 Nov 00:00–02:00 (Claude): **Map pin audit and fix.** Many pins were rough or wrong (old hand-typed coordinates; e.g. The Ungasan 1 km off, Thyme 311 km off, The Lowell in the Bronx). Not caused by the 3D map.
+   - `scripts/fix_pins.py` + `fix-pins.yml` (free): compares every pin with LiteAPI `/data/hotel` and OpenStreetMap Nominatim; moves a pin only when sources agree; writes `data/pin-audit.json` (`--recheck` redoes only doubtful ones; `apply_audit` saves the moves in that file, rebuilds data and publishes).
+   - Run 1 (OpenStreetMap + LiteAPI agree, or OSM alone): 303 pins saved. Full first audit kept in `data/pin-audit-full.json`.
+   - Run 2 (Google Maps, read in the built-in browser from each hotel's `googlePlaceId`, Oliver asked for this): 288 doubtful hotels checked; 177 pins saved after a hand check. Left alone on purpose: Amankora (several lodges), Meliá Fuerteventura (Google matched Paradisus), Aman Summer Palace (Google pin is central Beijing), Fouquet's Saint-Barth, Maia Resort Quy Nhon, Dunton Hot Springs, Singita Grumeti.
+   - **Still unconfirmed:** The Heights Melasti (no Google place ID, no OSM entry; Oliver can confirm from his stay).
+   - **LiteAPI linked to the wrong hotel (prices likely wrong too, not fixed yet):** Ritz-Carlton Naples (→ San Francisco), The Plaza (→ Plaza Hotel Pioneer Park), The Mark (→ Adam's Mark), The Battery, Amandari (→ Wisma Amandari), Villa d'Este, Hôtel du Palais, Maçakızı, The Johri, The Beaumont, Château du Grand-Lucé, Hôtel du Couvent, Hotel Tannenhof, The Boatshed, The Manor House Castle Combe, Hotel du Cap-Eden-Roc. Full list: `wrongLiteapi` in `data/pin-audit-full.json`. **Next agent:** clear or re-match these `nuitee_hotel_id`s (free) after Oliver agrees.
+   - Also a junk directory hotel named "TOURISTS" (an NYC private bedroom listing) should be removed — ask Oliver.
+   - App: cache key v26, Android OTA sent (commit 7010115).
+
 ## App changes (full list: `RELEASE-NEXT.md` in stayscore-app, newest first)
 All of these are live on Android by over-the-air update. iOS gets them in one update after Apple approves 1.0 (build 15, commit `d997efc`, runtime 1.0.0; no new build needed):
 - No 'last updated/checked' dates by guest ratings or on Insights; no price date on the website.
