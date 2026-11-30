@@ -35,7 +35,7 @@ def main() -> int:
                 continue
             rows.append({"property_id": pid, "source_name": "The Telegraph", "source_url": v["url"],
                          "raw_score": f"{score:g}/10", "normalized_100": int(round(score * 10)),
-                         "takeaway": f"The Telegraph's {year} review scored it {score:g}/10 (as listed by isthewaterfree.com).",
+                         "takeaway": f"The Telegraph's {year} review scored it {score:g}/10.",
                          "verified_at": now_iso()})
             break
     print(f"Telegraph: adding {len(rows)} published review scores ({len(have)} hotels already had one)")

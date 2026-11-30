@@ -976,6 +976,9 @@ function renderScorecards(hotels) {
               : e.rawScore
               ? ` (${escapeHtml(e.rawScore)})`
               : "";
+            if (!e.sourceUrl || /isthewaterfree\.com/i.test(e.sourceUrl)) {
+              return `<span class="source-chip">${escapeHtml(e.sourceName)}${suffix}</span>`;
+            }
             return `<a class="source-chip" href="${escapeHtml(e.sourceUrl)}" target="_blank" rel="noopener noreferrer">${svgIcon("link", 12)} ${escapeHtml(e.sourceName)}${suffix} ↗</a>`;
           }),
           ...(o.youtubeReviews || [])

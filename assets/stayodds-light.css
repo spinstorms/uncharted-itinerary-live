@@ -38,11 +38,13 @@ html .tf-card-body .tf-summary-lead{font-weight:500!important;color:var(--so-ink
 html .tf-score-badge{background:rgba(255,255,255,.95)!important;color:var(--so-ink)!important;box-shadow:0 4px 12px rgba(7,19,35,.15)}
 html .tf-score-badge strong{color:var(--so-ink)!important}
 html .tf-score-badge small{color:#C2410C!important}
-/* hotel pages: no dark band, extra photos under the hero */
+/* hotel pages: no dark band, generous 16:10 photo hero and clean 3:2 gallery strip */
 html .detail-top-band{background:linear-gradient(180deg,#F3EBDC 0%,rgba(251,247,239,0) 100%)!important}
 html .detail-breadcrumb,html .detail-breadcrumb a,html .detail-breadcrumb strong,html .detail-breadcrumb span{color:var(--so-ink)!important}
+html .detail-hero .yt-stage:not(:has(.yt-play-btn)){aspect-ratio:16/10!important;border-radius:16px!important}
+html .detail-hero .yt-stage>img{width:100%!important;height:100%!important;object-fit:cover!important}
 html .so2-photos{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:8px}
-html .so2-photos img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:12px;display:block;background:#EDE5D6}
+html .so2-photos img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:12px;display:block;background:#EDE5D6}
 /* header never runs into itself: wider header container fits icons + Uncharted Videos + EN cleanly on desktop */
 html .site-header>.container.header-inner{max-width:1380px;gap:12px}
 html .site-header .nav-links{min-width:0;overflow:hidden;gap:4px!important}

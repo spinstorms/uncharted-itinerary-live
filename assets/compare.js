@@ -1749,9 +1749,11 @@ function renderLeaderboard() {
                <strong style="font-size:12px;"><a href="${escapeHtml(o.unverifiedEditorial[0].sourceUrl)}" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:underline;">Awarded ↗</a></strong>`
             : o.editorialRatings.length > 0
             ? `<small>Editorial Review</small>
-               <strong style="font-size:13px;"><a href="${escapeHtml(o.editorialRatings[0].sourceUrl)}" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:underline;">${escapeHtml(
-                 o.editorialRatings[0].sourceName
-               )} ↗</a></strong>`
+               <strong style="font-size:13px;">${
+                 !o.editorialRatings[0].sourceUrl || /isthewaterfree\.com/i.test(o.editorialRatings[0].sourceUrl)
+                   ? escapeHtml(o.editorialRatings[0].sourceName)
+                   : `<a href="${escapeHtml(o.editorialRatings[0].sourceUrl)}" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:underline;">${escapeHtml(o.editorialRatings[0].sourceName)} ↗</a>`
+               }</strong>`
             : `<small>Published Critics</small>
                <strong>—</strong>`;
 
@@ -1769,6 +1771,9 @@ function renderLeaderboard() {
               : e.rawScore
               ? ` (${escapeHtml(e.rawScore)})`
               : "";
+            if (!e.sourceUrl || /isthewaterfree\.com/i.test(e.sourceUrl)) {
+              return `<span class="source-chip">${escapeHtml(e.sourceName)}${suffix}</span>`;
+            }
             return `<a class="source-chip" href="${escapeHtml(e.sourceUrl)}" target="_blank" rel="noopener noreferrer">${I("link",12)} ${escapeHtml(
               e.sourceName
             )}${suffix} ↗</a>`;

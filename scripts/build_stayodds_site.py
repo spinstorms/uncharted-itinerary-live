@@ -1284,10 +1284,17 @@ def render_seo_page(
         else:
             tag_html = '<span class="tag">Editorial</span>'
             sc_html = '<strong>Review</strong><span>Read Article ↗</span>'
+        _ed_url = str(e.get("sourceUrl") or "")
+        _ed_is_itwf = "isthewaterfree.com" in _ed_url.lower()
+        _ed_title = (
+            f'<h4>{esc(e["sourceName"])}</h4>'
+            if (not _ed_url or _ed_is_itwf)
+            else f'<h4><a href="{esc(_ed_url)}" target="_blank" rel="noopener noreferrer">{esc(e["sourceName"])} ↗</a></h4>'
+        )
         editorial_parts.append(
             f'<article class="channel-row"><div class="channel-row-head"><div>'
             f'{tag_html}'
-            f'<h4><a href="{esc(e["sourceUrl"])}" target="_blank" rel="noopener noreferrer">{esc(e["sourceName"])} ↗</a></h4>'
+            f'{_ed_title}'
             f'</div><div class="channel-row-score">{sc_html}</div></div>{tk}</article>'
         )
     editorial_html = "".join(editorial_parts)
@@ -1551,12 +1558,19 @@ def render_seo_page(
 
     if h.get("dining"):
         _d = h["dining"]
+        _d_items = " · ".join(
+            (
+                f'{esc(r["name"])} ({esc(r["distinction"])})'
+                if (not r.get("url") or "isthewaterfree.com" in str(r.get("url")).lower())
+                else f'<a href="{esc(r["url"])}" target="_blank" rel="noopener noreferrer">{esc(r["name"])}</a> ({esc(r["distinction"])})'
+            )
+            for r in _d
+        )
         trip_tiles.append(
             '<div class="detail-trip-tile">'
             '<span class="detail-trip-kicker">Dine at the hotel</span>'
             f'<strong class="detail-trip-val">{esc(_d[0]["name"])}: {esc(_d[0]["distinction"])}</strong>'
-            '<span class="detail-trip-sub">' + " · ".join(f'<a href="{esc(r["url"])}" target="_blank" rel="noopener noreferrer">{esc(r["name"])}</a> ({esc(r["distinction"])})' for r in _d)
-            + ('. Source: MICHELIN Guide, via isthewaterfree.com.' if 'isthewaterfree' in _d[0].get("url", "") else '. Source: MICHELIN Guide.') + '</span></div>'
+            f'<span class="detail-trip-sub">{_d_items}. Source: MICHELIN Guide.</span></div>'
         )
 
     # Drinking water: isthewaterfree.com's checked policy first, else what guests say in our reviews feed
@@ -1880,7 +1894,11 @@ def render_seo_page(
         _n = len(o["ytReviews"])
         _chips.append(f'<a class="so2-chip is-video" href="#more-reviews" data-open-tab="reviews">&#9654; {_n} more video review{"s" if _n != 1 else ""}</a>')
     for _r in (h.get("dining") or [])[:2]:
-        _chips.append(f'<a class="so2-chip is-award" href="{esc(_r["url"])}" target="_blank" rel="noopener noreferrer">{esc(_r["name"])} · {esc(_r["distinction"])}</a>')
+        _rurl = str(_r.get("url") or "")
+        if not _rurl or "isthewaterfree.com" in _rurl.lower():
+            _chips.append(f'<span class="so2-chip is-award">{esc(_r["name"])} · {esc(_r["distinction"])}</span>')
+        else:
+            _chips.append(f'<a class="so2-chip is-award" href="{esc(_rurl)}" target="_blank" rel="noopener noreferrer">{esc(_r["name"])} · {esc(_r["distinction"])}</a>')
     for _a in o["awards"][:3]:
         _chips.append(f'<a class="so2-chip is-award" href="{esc(_a["sourceUrl"])}" target="_blank" rel="noopener noreferrer">{ICO_TROPHY} {esc(_a["label"])}</a>')
     _known = " ".join(a["label"] for a in o["awards"]).lower()
@@ -1888,7 +1906,7 @@ def render_seo_page(
                   if re.search(r"cond[eé] nast|travel \+ leisure|gault|la liste", c, re.I)
                   and not (re.search(r"la liste", c, re.I) and "laliste" in _known)]
     for _c in _itwf_crit[:2]:
-        _chips.append(f'<a class="so2-chip is-award" href="{esc(h["itwf"]["url"])}" target="_blank" rel="noopener">{ICO_TROPHY} {esc(_c)}</a>')
+        _chips.append(f'<span class="so2-chip is-award">{ICO_TROPHY} {esc(_c)}</span>')
     _rest = max(0, len(o["awards"]) - 3) + len(o["editorial"])
     if _rest:
         _chips.append(f'<a class="so2-chip" href="#more-reviews" data-open-tab="reviews">+{_rest} more award{"s" if _rest != 1 else ""} &amp; critic review{"s" if _rest != 1 else ""}</a>')
