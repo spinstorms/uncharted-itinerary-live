@@ -31,20 +31,6 @@
    "moved_km": 23.14
   },
   {
-   "id": "amankora-bhutan",
-   "name": "Amankora",
-   "source": "openstreetmap (Amankora)",
-   "old": [
-    27.4792,
-    89.3879
-   ],
-   "new": [
-    27.4784688,
-    89.612621
-   ],
-   "moved_km": 22.17
-  },
-  {
    "id": "xigera-safari-lodge-botswana",
    "name": "Xigera Safari Lodge",
    "source": "openstreetmap+liteapi agree",
@@ -71,34 +57,6 @@
     73.7496262
    ],
    "moved_km": 18.64
-  },
-  {
-   "id": "joali-being-maldives",
-   "name": "JOALI BEING",
-   "source": "liteapi (JOALI BEING)",
-   "old": [
-    5.4394,
-    72.8632
-   ],
-   "new": [
-    5.507355,
-    72.96894
-   ],
-   "moved_km": 13.93
-  },
-  {
-   "id": "melia-fuerteventura",
-   "name": "Meliá Fuerteventura",
-   "source": "openstreetmap (Paradisus by Meliá Fuerteventura)",
-   "old": [
-    28.049508,
-    -14.343216
-   ],
-   "new": [
-    28.1370729,
-    -14.2451186
-   ],
-   "moved_km": 13.69
   },
   {
    "id": "patina-maldives",
@@ -129,34 +87,6 @@
    "moved_km": 10.11
   },
   {
-   "id": "nayara-bocas-del-toro",
-   "name": "Nayara Bocas del Toro",
-   "source": "liteapi (NAYARA Bocas del Toro)",
-   "old": [
-    9.2678,
-    -82.2951
-   ],
-   "new": [
-    9.34068,
-    -82.240797
-   ],
-   "moved_km": 10.06
-  },
-  {
-   "id": "the-lowell",
-   "name": "The Lowell",
-   "source": "liteapi (Lowell Hotel)",
-   "old": [
-    40.8259788,
-    -73.8870952
-   ],
-   "new": [
-    40.76574,
-    -73.96925
-   ],
-   "moved_km": 9.63
-  },
-  {
    "id": "six-senses-zighy-bay",
    "name": "Six Senses Zighy Bay",
    "source": "openstreetmap+liteapi agree",
@@ -185,20 +115,6 @@
    "moved_km": 8.8
   },
   {
-   "id": "cap-karoso-sumba",
-   "name": "Cap Karoso, Sumba",
-   "source": "liteapi (Cap Karoso Sumba - a member of Design Hotels)",
-   "old": [
-    -9.5707,
-    118.9993
-   ],
-   "new": [
-    -9.52892,
-    118.9356
-   ],
-   "moved_km": 8.39
-  },
-  {
    "id": "le-meridien-maldives",
    "name": "Le Méridien Maldives Resort & Spa",
    "source": "openstreetmap+liteapi agree",
@@ -211,20 +127,6 @@
     73.5890147
    ],
    "moved_km": 8.11
-  },
-  {
-   "id": "kuda-villingili-maldives",
-   "name": "Kuda Villingili Resort Maldives",
-   "source": "liteapi (Kuda Villingili Maldives, Free Return Transfers 03 nights & above)",
-   "old": [
-    4.3504,
-    73.5973
-   ],
-   "new": [
-    4.377647,
-    73.663068
-   ],
-   "moved_km": 7.9
   },
   {
    "id": "st-regis-maldives",
@@ -255,20 +157,6 @@
    "moved_km": 6.38
   },
   {
-   "id": "rosewood-mandarina",
-   "name": "Rosewood Mandarina",
-   "source": "liteapi (Rosewood Mandarina)",
-   "old": [
-    21.0281,
-    -105.2916
-   ],
-   "new": [
-    20.99403,
-    -105.32604
-   ],
-   "moved_km": 5.21
-  },
-  {
    "id": "waldorf-astoria-maldives",
    "name": "Waldorf Astoria Maldives Ithaafushi",
    "source": "openstreetmap+liteapi agree",
@@ -281,34 +169,6 @@
     73.3837552
    ],
    "moved_km": 5.04
-  },
-  {
-   "id": "st-regis-costa-mujeres",
-   "name": "The St. Regis Costa Mujeres Resort, Cancun",
-   "source": "liteapi (The St Regis Costa Mujeres Resort, Cancun)",
-   "old": [
-    21.2584,
-    -86.8037
-   ],
-   "new": [
-    21.213101,
-    -86.802414
-   ],
-   "moved_km": 5.04
-  },
-  {
-   "id": "kudadoo-maldives",
-   "name": "Kudadoo Maldives Private Island",
-   "source": "liteapi (Kudadoo Maldives Private Island– Luxury All inclusive)",
-   "old": [
-    5.5419,
-    73.4439
-   ],
-   "new": [
-    5.5027,
-    73.43355
-   ],
-   "moved_km": 4.51
   },
   {
    "id": "four-seasons-costa-palmas",
@@ -367,62 +227,6 @@
    "moved_km": 3.96
   },
   {
-   "id": "w-punta-cana-all-inclusive",
-   "name": "W Punta Cana, Adult All-Inclusive",
-   "source": "liteapi (W Punta Cana, Adult All-Inclusive)",
-   "old": [
-    18.8136,
-    -68.5844
-   ],
-   "new": [
-    18.836319,
-    -68.606821
-   ],
-   "moved_km": 3.46
-  },
-  {
-   "id": "the-vines-resort-mendoza",
-   "name": "The Vines Resort & Spa",
-   "source": "liteapi (The Vines Resort & Spa)",
-   "old": [
-    -33.6317,
-    -69.2591
-   ],
-   "new": [
-    -33.604898,
-    -69.240646
-   ],
-   "moved_km": 3.44
-  },
-  {
-   "id": "nekajui-ritz-carlton-reserve-costa-rica",
-   "name": "Nekajui, a Ritz-Carlton Reserve",
-   "source": "liteapi (Nekajui Peninsula Papagayo, a Ritz-Carlton Reserve Residence)",
-   "old": [
-    10.6425,
-    -85.6562
-   ],
-   "new": [
-    10.630347,
-    -85.683366
-   ],
-   "moved_km": 3.26
-  },
-  {
-   "id": "zoetry-agua-punta-cana",
-   "name": "Zoëtry Agua Punta Cana",
-   "source": "liteapi (Zoetry Agua Punta Cana - All Inclusive)",
-   "old": [
-    18.8178,
-    -68.5877
-   ],
-   "new": [
-    18.836774,
-    -68.61098
-   ],
-   "moved_km": 3.23
-  },
-  {
    "id": "montage-palmetto-bluff",
    "name": "Montage Palmetto Bluff",
    "source": "openstreetmap+liteapi agree",
@@ -435,20 +239,6 @@
     -80.883911
    ],
    "moved_km": 3.18
-  },
-  {
-   "id": "the-lindis-ahuriri",
-   "name": "The Lindis",
-   "source": "liteapi (The Lindis)",
-   "old": [
-    -44.39076,
-    169.661639
-   ],
-   "new": [
-    -44.369649,
-    169.635083
-   ],
-   "moved_km": 3.16
   },
   {
    "id": "conrad-punta-de-mita",
@@ -493,20 +283,6 @@
    "moved_km": 2.96
   },
   {
-   "id": "zadun-ritz-carlton-reserve",
-   "name": "Zadún, a Ritz-Carlton Reserve",
-   "source": "liteapi (Zadun Los Cabos, a Ritz-Carlton Reserve)",
-   "old": [
-    23.0419,
-    -109.6484
-   ],
-   "new": [
-    23.068508,
-    -109.646861
-   ],
-   "moved_km": 2.96
-  },
-  {
    "id": "secrets-playa-blanca-costa-mujeres",
    "name": "Secrets Playa Blanca Costa Mujeres",
    "source": "openstreetmap+liteapi agree",
@@ -521,20 +297,6 @@
    "moved_km": 2.69
   },
   {
-   "id": "joali-maldives",
-   "name": "JOALI Maldives",
-   "source": "liteapi (JOALI Maldives)",
-   "old": [
-    5.6056,
-    72.9767
-   ],
-   "new": [
-    5.607787,
-    72.9527
-   ],
-   "moved_km": 2.67
-  },
-  {
    "id": "goldwynn-resort-bahamas",
    "name": "Goldwynn Resort & Residences",
    "source": "openstreetmap+liteapi agree",
@@ -547,48 +309,6 @@
     -77.3845715
    ],
    "moved_km": 2.63
-  },
-  {
-   "id": "tamarack-resort",
-   "name": "Tamarack Resort",
-   "source": "liteapi (Tamarack Resort)",
-   "old": [
-    44.6845884,
-    -116.1434326
-   ],
-   "new": [
-    44.672715,
-    -116.115509
-   ],
-   "moved_km": 2.57
-  },
-  {
-   "id": "longitude-131-uluru",
-   "name": "Longitude 131°",
-   "source": "liteapi (Longitude 131)",
-   "old": [
-    -25.250359,
-    131.008058
-   ],
-   "new": [
-    -25.241805,
-    130.985319
-   ],
-   "moved_km": 2.48
-  },
-  {
-   "id": "susurros-del-corazon-auberge",
-   "name": "Susurros del Corazón, Auberge Resorts Collection",
-   "source": "liteapi (Susurros del Corazón, Auberge Collection)",
-   "old": [
-    20.7512,
-    -105.4581
-   ],
-   "new": [
-    20.756615,
-    -105.481117
-   ],
-   "moved_km": 2.47
   },
   {
    "id": "casa-de-campo-resort-villas",
@@ -675,62 +395,6 @@
    "moved_km": 2.31
   },
   {
-   "id": "the-bodrum-edition",
-   "name": "The Bodrum EDITION",
-   "source": "liteapi (The Bodrum EDITION)",
-   "old": [
-    37.1157,
-    27.2856
-   ],
-   "new": [
-    37.115437,
-    27.31162
-   ],
-   "moved_km": 2.31
-  },
-  {
-   "id": "eden-roc-cap-cana",
-   "name": "Eden Roc Cap Cana",
-   "source": "liteapi (Eden Roc Cap Cana)",
-   "old": [
-    18.4631,
-    -68.4041
-   ],
-   "new": [
-    18.454507,
-    -68.423551
-   ],
-   "moved_km": 2.26
-  },
-  {
-   "id": "four-seasons-koh-samui",
-   "name": "Four Seasons Resort Koh Samui",
-   "source": "liteapi (Four Seasons Resort Koh Samui)",
-   "old": [
-    9.5746,
-    99.9365
-   ],
-   "new": [
-    9.571081,
-    99.916577
-   ],
-   "moved_km": 2.22
-  },
-  {
-   "id": "one-and-only-moonlight-basin",
-   "name": "One&Only Moonlight Basin",
-   "source": "liteapi (One&Only Moonlight Basin)",
-   "old": [
-    45.3029,
-    -111.4256
-   ],
-   "new": [
-    45.322769,
-    -111.428265
-   ],
-   "moved_km": 2.22
-  },
-  {
    "id": "kasbah-tamadot-morocco",
    "name": "Kasbah Tamadot",
    "source": "openstreetmap+liteapi agree",
@@ -759,20 +423,6 @@
    "moved_km": 2.14
   },
   {
-   "id": "four-seasons-cabo-del-sol",
-   "name": "Four Seasons Resort and Residences Cabo San Lucas at Cabo Del Sol",
-   "source": "liteapi (Four Seasons Resort Cabo Del Sol)",
-   "old": [
-    22.9271,
-    -109.8266
-   ],
-   "new": [
-    22.9115,
-    -109.838195
-   ],
-   "moved_km": 2.1
-  },
-  {
    "id": "six-senses-uluwatu",
    "name": "Six Senses Uluwatu, Bali",
    "source": "openstreetmap+liteapi agree",
@@ -785,48 +435,6 @@
     115.1299307
    ],
    "moved_km": 2.06
-  },
-  {
-   "id": "rock-house-turks-caicos",
-   "name": "Rock House",
-   "source": "liteapi (Rock House)",
-   "old": [
-    21.7998,
-    -72.2266
-   ],
-   "new": [
-    21.78565,
-    -72.2394
-   ],
-   "moved_km": 2.05
-  },
-  {
-   "id": "four-seasons-peninsula-papagayo",
-   "name": "Four Seasons Resort Peninsula Papagayo",
-   "source": "liteapi (Four Seasons Resort Peninsula Papagayo, Costa Rica)",
-   "old": [
-    10.6256,
-    -85.6766
-   ],
-   "new": [
-    10.611481,
-    -85.688387
-   ],
-   "moved_km": 2.03
-  },
-  {
-   "id": "sebali-nusa-penida",
-   "name": "The Sebali Penida Beach Resort",
-   "source": "liteapi (The Sebali Penida Beach Resort)",
-   "old": [
-    -8.6806,
-    115.5122
-   ],
-   "new": [
-    -8.677471,
-    115.530285
-   ],
-   "moved_km": 2.02
   },
   {
    "id": "six-senses-fiji",
@@ -883,48 +491,6 @@
     98.6254708
    ],
    "moved_km": 1.9
-  },
-  {
-   "id": "four-seasons-resort-the-nam-hai-hoi-an",
-   "name": "Four Seasons Resort The Nam Hai, Hoi An",
-   "source": "liteapi (Four Seasons The Nam Hai, Hoi An, Vietnam)",
-   "old": [
-    15.940699,
-    108.306456
-   ],
-   "new": [
-    15.92743,
-    108.316333
-   ],
-   "moved_km": 1.81
-  },
-  {
-   "id": "capella-ubud",
-   "name": "Capella Ubud, Bali",
-   "source": "liteapi (Capella Ubud, Bali)",
-   "old": [
-    -8.4317,
-    115.2654
-   ],
-   "new": [
-    -8.44766,
-    115.263266
-   ],
-   "moved_km": 1.79
-  },
-  {
-   "id": "rancho-valencia-san-diego",
-   "name": "Rancho Valencia Resort & Spa",
-   "source": "liteapi (Rancho Valencia Resort and Spa)",
-   "old": [
-    33.0055,
-    -117.1778
-   ],
-   "new": [
-    32.991096,
-    -117.185981
-   ],
-   "moved_km": 1.77
   },
   {
    "id": "montage-deer-valley",
@@ -995,62 +561,6 @@
     10.2568246
    ],
    "moved_km": 1.68
-  },
-  {
-   "id": "four-seasons-desroches-island",
-   "name": "Four Seasons Resort Seychelles at Desroches Island",
-   "source": "liteapi (Four Seasons Resort Seychelles at Desroches Island)",
-   "old": [
-    -5.6897,
-    53.6634
-   ],
-   "new": [
-    -5.697656,
-    53.650486
-   ],
-   "moved_km": 1.68
-  },
-  {
-   "id": "son-bunyola-mallorca",
-   "name": "Son Bunyola Hotel & Villas",
-   "source": "liteapi (Son Bunyola Hotel & Villas)",
-   "old": [
-    39.6878,
-    2.5236
-   ],
-   "new": [
-    39.694529,
-    2.541086
-   ],
-   "moved_km": 1.67
-  },
-  {
-   "id": "mandarin-oriental-costa-navarino",
-   "name": "Mandarin Oriental, Costa Navarino",
-   "source": "liteapi (Mandarin Oriental, Costa Navarino)",
-   "old": [
-    36.9395,
-    21.6946
-   ],
-   "new": [
-    36.934759,
-    21.712333
-   ],
-   "moved_km": 1.66
-  },
-  {
-   "id": "hiliwatu-ubud",
-   "name": "Hiliwatu, Bali Ubud, a Tribute Portfolio Resort",
-   "source": "liteapi (Hiliwatu, Bali Ubud, A Tribute Portfolio Resort)",
-   "old": [
-    -8.4235,
-    115.261
-   ],
-   "new": [
-    -8.425263404846191,
-    115.27593994140625
-   ],
-   "moved_km": 1.65
   },
   {
    "id": "twin-farms-vermont",
@@ -1137,20 +647,6 @@
    "moved_km": 1.53
   },
   {
-   "id": "naviva-four-seasons-punta-mita",
-   "name": "Naviva, A Four Seasons Resort, Punta Mita",
-   "source": "liteapi (Naviva, A Four Seasons Resort, Punta Mita, Mexico - All Inclusive)",
-   "old": [
-    20.7751,
-    -105.5342
-   ],
-   "new": [
-    20.787572,
-    -105.528098
-   ],
-   "moved_km": 1.53
-  },
-  {
    "id": "higashiyama-niseko-village-ritz-carlton-reserve",
    "name": "Higashiyama Niseko Village, a Ritz-Carlton Reserve",
    "source": "openstreetmap+liteapi agree",
@@ -1221,62 +717,6 @@
    "moved_km": 1.41
   },
   {
-   "id": "le-bora-bora",
-   "name": "Le Bora Bora",
-   "source": "liteapi (Bora-Bora)",
-   "old": [
-    -16.501,
-    -151.74
-   ],
-   "new": [
-    -16.506215,
-    -151.751946
-   ],
-   "moved_km": 1.4
-  },
-  {
-   "id": "esperanza-auberge-cabo",
-   "name": "Esperanza, Auberge Resorts Collection",
-   "source": "liteapi (Esperanza, Auberge Collection)",
-   "old": [
-    22.9056,
-    -109.8654
-   ],
-   "new": [
-    22.90164,
-    -109.85253
-   ],
-   "moved_km": 1.39
-  },
-  {
-   "id": "andaz-peninsula-papagayo",
-   "name": "Andaz Costa Rica Resort at Peninsula Papagayo",
-   "source": "liteapi (Andaz Peninsula Papagayo Resort, Costa Rica, by Hyatt)",
-   "old": [
-    10.6295,
-    -85.6578
-   ],
-   "new": [
-    10.641617,
-    -85.658777
-   ],
-   "moved_km": 1.35
-  },
-  {
-   "id": "riviera-maya-edition-kanai",
-   "name": "The Riviera Maya EDITION at Kanai",
-   "source": "liteapi (The Riviera Maya EDITION at Kanai)",
-   "old": [
-    20.7082,
-    -86.9961
-   ],
-   "new": [
-    20.718149,
-    -86.988858
-   ],
-   "moved_km": 1.34
-  },
-  {
    "id": "silversands-grenada",
    "name": "Silversands Grenada",
    "source": "openstreetmap+liteapi agree",
@@ -1333,20 +773,6 @@
    "moved_km": 1.31
   },
   {
-   "id": "maroma-belmond-riviera-maya",
-   "name": "Maroma, A Belmond Hotel, Riviera Maya",
-   "source": "liteapi (Maroma, A Belmond Hotel, Riviera Maya)",
-   "old": [
-    20.7289,
-    -86.9681
-   ],
-   "new": [
-    20.740234,
-    -86.965753
-   ],
-   "moved_km": 1.28
-  },
-  {
    "id": "cape-weligama-sri-lanka",
    "name": "Cape Weligama",
    "source": "openstreetmap+liteapi agree",
@@ -1371,20 +797,6 @@
    "new": [
     37.0781365,
     -8.3023632
-   ],
-   "moved_km": 1.25
-  },
-  {
-   "id": "nihi-sumba",
-   "name": "NIHI Sumba",
-   "source": "liteapi (NIHI Sumba - 50 Best Hotels of the World)",
-   "old": [
-    -9.7669,
-    119.3733
-   ],
-   "new": [
-    -9.777879,
-    119.375952
    ],
    "moved_km": 1.25
   },
@@ -1501,20 +913,6 @@
    "moved_km": 1.12
   },
   {
-   "id": "etereo-auberge-riviera-maya",
-   "name": "Etéreo, Auberge Resorts Collection",
-   "source": "liteapi (Etéreo, Auberge Collection)",
-   "old": [
-    20.7131,
-    -86.9907
-   ],
-   "new": [
-    20.720944,
-    -86.983999
-   ],
-   "moved_km": 1.12
-  },
-  {
    "id": "st-regis-kanai-riviera-maya",
    "name": "The St. Regis Kanai Resort, Riviera Maya",
    "source": "openstreetmap+liteapi agree",
@@ -1613,20 +1011,6 @@
    "moved_km": 1.05
   },
   {
-   "id": "al-maha-dubai",
-   "name": "Al Maha, a Luxury Collection Desert Resort",
-   "source": "liteapi (Al Maha, A Luxury Collection Desert Resort & Spa, Dubai)",
-   "old": [
-    24.8325,
-    55.6644
-   ],
-   "new": [
-    24.823288,
-    55.66253
-   ],
-   "moved_km": 1.04
-  },
-  {
    "id": "the-ungasan-bali",
    "name": "The Ungasan Clifftop Resort",
    "source": "openstreetmap+liteapi agree",
@@ -1697,48 +1081,6 @@
    "moved_km": 0.96
   },
   {
-   "id": "chileno-bay-auberge-cabo",
-   "name": "Chileno Bay Resort & Residences, Auberge Resorts Collection",
-   "source": "liteapi (Chileno Bay Resort & Residences, Auberge Collection)",
-   "old": [
-    22.947432,
-    -109.808516
-   ],
-   "new": [
-    22.95396,
-    -109.802355
-   ],
-   "moved_km": 0.96
-  },
-  {
-   "id": "baumaniere-les-baux-de-provence",
-   "name": "Baumanière Les Baux-de-Provence",
-   "source": "liteapi (Baumanière - Les Baux de Provence)",
-   "old": [
-    43.740064,
-    4.788683
-   ],
-   "new": [
-    43.746874,
-    4.795548
-   ],
-   "moved_km": 0.94
-  },
-  {
-   "id": "sani-resort",
-   "name": "Sani Resort",
-   "source": "liteapi (Porto Sani)",
-   "old": [
-    40.0905629,
-    23.3116561
-   ],
-   "new": [
-    40.099027,
-    23.311669
-   ],
-   "moved_km": 0.94
-  },
-  {
    "id": "kimpton-seafire-grand-cayman",
    "name": "Kimpton Seafire Resort + Spa",
    "source": "openstreetmap+liteapi agree",
@@ -1781,48 +1123,6 @@
    "moved_km": 0.9
   },
   {
-   "id": "st-regis-cap-cana",
-   "name": "The St. Regis Cap Cana Resort",
-   "source": "liteapi (The St. Regis Cap Cana Resort)",
-   "old": [
-    18.4619,
-    -68.4091
-   ],
-   "new": [
-    18.456149,
-    -68.415118
-   ],
-   "moved_km": 0.9
-  },
-  {
-   "id": "lux-marijani-zanzibar",
-   "name": "LUX Marijani, Zanzibar",
-   "source": "liteapi (LUX* Marijani Zanzibar)",
-   "old": [
-    -5.9301,
-    39.3599
-   ],
-   "new": [
-    -5.922973,
-    39.356286
-   ],
-   "moved_km": 0.89
-  },
-  {
-   "id": "chable-maroma",
-   "name": "Chablé Maroma",
-   "source": "liteapi (Chablé Maroma)",
-   "old": [
-    20.7337,
-    -86.9639
-   ],
-   "new": [
-    20.729368,
-    -86.970931
-   ],
-   "moved_km": 0.88
-  },
-  {
    "id": "soneva-jani",
    "name": "Soneva Jani",
    "source": "openstreetmap+liteapi agree",
@@ -1849,20 +1149,6 @@
     57.3102825
    ],
    "moved_km": 0.87
-  },
-  {
-   "id": "one-and-only-reethi-rah",
-   "name": "One&Only Reethi Rah",
-   "source": "liteapi (One&Only Reethi Rah)",
-   "old": [
-    4.5131,
-    73.3694
-   ],
-   "new": [
-    4.520415,
-    73.366978
-   ],
-   "moved_km": 0.86
   },
   {
    "id": "ashford-castle",
@@ -1949,20 +1235,6 @@
    "moved_km": 0.78
   },
   {
-   "id": "cali-mykonos",
-   "name": "Cali Mykonos",
-   "source": "liteapi (Cali Mykonos)",
-   "old": [
-    37.442944,
-    25.425848
-   ],
-   "new": [
-    37.437753,
-    25.419916
-   ],
-   "moved_km": 0.78
-  },
-  {
    "id": "sanctuary-cap-cana",
    "name": "Sanctuary Cap Cana, a Luxury Collection Resort",
    "source": "openstreetmap+liteapi agree",
@@ -1991,20 +1263,6 @@
    "moved_km": 0.76
   },
   {
-   "id": "wild-coast-tented-lodge",
-   "name": "Wild Coast Tented Lodge",
-   "source": "liteapi (Wild Coast Tented Lodge - Relais and Chateaux - All Inclusive)",
-   "old": [
-    6.2623,
-    81.4149
-   ],
-   "new": [
-    6.261357,
-    81.40812
-   ],
-   "moved_km": 0.76
-  },
-  {
    "id": "pendry-west-hollywood",
    "name": "The Sun Rose West Hollywood",
    "source": "openstreetmap (The Sun Rose West Hollywood)",
@@ -2015,34 +1273,6 @@
    "new": [
     34.0948284,
     -118.3734953
-   ],
-   "moved_km": 0.75
-  },
-  {
-   "id": "rosewood-bermuda",
-   "name": "Rosewood Bermuda",
-   "source": "liteapi (Rosewood Bermuda)",
-   "old": [
-    32.3337,
-    -64.6967
-   ],
-   "new": [
-    32.339444,
-    -64.70079
-   ],
-   "moved_km": 0.75
-  },
-  {
-   "id": "sandals-royal-curacao",
-   "name": "Sandals Royal Curaçao",
-   "source": "liteapi (Sandals Royal Curacao All Inclusive Adults Only)",
-   "old": [
-    12.0644,
-    -68.8495
-   ],
-   "new": [
-    12.068012,
-    -68.843674
    ],
    "moved_km": 0.75
   },
@@ -2103,20 +1333,6 @@
    "moved_km": 0.71
   },
   {
-   "id": "one-and-only-portonovi",
-   "name": "One&Only Portonovi",
-   "source": "liteapi (One&Only Portonovi)",
-   "old": [
-    42.4326,
-    18.6064
-   ],
-   "new": [
-    42.435286,
-    18.598569
-   ],
-   "moved_km": 0.71
-  },
-  {
    "id": "four-seasons-hotel-minneapolis",
    "name": "Four Seasons Hotel Minneapolis",
    "source": "openstreetmap+liteapi agree",
@@ -2127,20 +1343,6 @@
    "new": [
     44.98163,
     -93.2693556
-   ],
-   "moved_km": 0.7
-  },
-  {
-   "id": "bucuti-tara-beach-resort-aruba",
-   "name": "Bucuti & Tara Beach Resort",
-   "source": "liteapi (Bucuti & Tara Boutique Beach Resort - Adult Only)",
-   "old": [
-    12.5419,
-    -70.0561
-   ],
-   "new": [
-    12.539682,
-    -70.062137
    ],
    "moved_km": 0.7
   },
@@ -2187,20 +1389,6 @@
    "moved_km": 0.66
   },
   {
-   "id": "sensei-lanai-four-seasons",
-   "name": "Sensei Lanai, A Four Seasons Resort",
-   "source": "liteapi (Sensei Lanai, A Four Seasons Resort)",
-   "old": [
-    20.8371,
-    -156.9125
-   ],
-   "new": [
-    20.835275,
-    -156.918538
-   ],
-   "moved_km": 0.66
-  },
-  {
    "id": "amangani-jackson-hole",
    "name": "Amangani",
    "source": "openstreetmap (Amangani)",
@@ -2239,20 +1427,6 @@
    "new": [
     20.7073402,
     -105.3003869
-   ],
-   "moved_km": 0.65
-  },
-  {
-   "id": "french-coco-martinique",
-   "name": "French Coco Luxury Boutique Hotel",
-   "source": "liteapi (French Coco)",
-   "old": [
-    14.7604,
-    -60.9163
-   ],
-   "new": [
-    14.760507,
-    -60.910302
    ],
    "moved_km": 0.65
   },
@@ -2351,34 +1525,6 @@
    "new": [
     23.1204288,
     113.3179702
-   ],
-   "moved_km": 0.63
-  },
-  {
-   "id": "monastero-santa-rosa-amalfi",
-   "name": "Monastero Santa Rosa Hotel & Spa",
-   "source": "liteapi (Monastero Santa Rosa Hotel & Spa)",
-   "old": [
-    40.6152,
-    14.5754
-   ],
-   "new": [
-    40.620726,
-    14.576985
-   ],
-   "moved_km": 0.63
-  },
-  {
-   "id": "pine-cay-turks-caicos",
-   "name": "Pine Cay",
-   "source": "liteapi (Pine Cay, Turks and Caicos)",
-   "old": [
-    21.8789,
-    -72.0947
-   ],
-   "new": [
-    21.873885,
-    -72.097527
    ],
    "moved_km": 0.63
   },
@@ -2491,20 +1637,6 @@
    "new": [
     22.5390891,
     114.0155634
-   ],
-   "moved_km": 0.6
-  },
-  {
-   "id": "la-casa-que-canta-zihuatanejo",
-   "name": "La Casa Que Canta",
-   "source": "liteapi (La Casa Que Canta)",
-   "old": [
-    17.6309,
-    -101.5529
-   ],
-   "new": [
-    17.635388,
-    -101.549769
    ],
    "moved_km": 0.6
   },
@@ -2705,20 +1837,6 @@
    "moved_km": 0.54
   },
   {
-   "id": "hacienda-altagracia-auberge",
-   "name": "Hacienda AltaGracia, Auberge Resorts Collection",
-   "source": "liteapi (Hacienda AltaGracia, Auberge Collection)",
-   "old": [
-    9.3389,
-    -83.5786
-   ],
-   "new": [
-    9.334368,
-    -83.576863
-   ],
-   "moved_km": 0.54
-  },
-  {
    "id": "element-by-westin-ubud",
    "name": "Element by Westin Bali Ubud",
    "source": "openstreetmap (Element by Westin Bali Ubud)",
@@ -2873,20 +1991,6 @@
    "moved_km": 0.5
   },
   {
-   "id": "bawah-reserve",
-   "name": "Bawah Reserve",
-   "source": "liteapi (Bawah Reserve)",
-   "old": [
-    2.5178,
-    106.0472
-   ],
-   "new": [
-    2.513705,
-    106.049071
-   ],
-   "moved_km": 0.5
-  },
-  {
    "id": "st-regis-bali",
    "name": "The St. Regis Bali Resort",
    "source": "openstreetmap+liteapi agree",
@@ -2911,20 +2015,6 @@
    "new": [
     31.2432569,
     121.4847583
-   ],
-   "moved_km": 0.49
-  },
-  {
-   "id": "excellence-oyster-bay",
-   "name": "Excellence Oyster Bay",
-   "source": "liteapi (Excellence Oyster Bay - Adults Only All Inclusive)",
-   "old": [
-    18.4947,
-    -77.6382
-   ],
-   "new": [
-    18.490971,
-    -77.635728
    ],
    "moved_km": 0.49
   },
@@ -2967,20 +2057,6 @@
    "new": [
     31.2385571,
     121.4968072
-   ],
-   "moved_km": 0.48
-  },
-  {
-   "id": "the-edge-bali",
-   "name": "The Edge Bali",
-   "source": "liteapi (The Edge Bali)",
-   "old": [
-    -8.8442,
-    115.1286
-   ],
-   "new": [
-    -8.846019,
-    115.124638
    ],
    "moved_km": 0.48
   },
@@ -3111,34 +2187,6 @@
    "moved_km": 0.45
   },
   {
-   "id": "nizuc-resort-spa-cancun",
-   "name": "NIZUC Resort & Spa",
-   "source": "liteapi (NIZUC Resort & Spa)",
-   "old": [
-    21.0352,
-    -86.7834
-   ],
-   "new": [
-    21.033715,
-    -86.787336
-   ],
-   "moved_km": 0.44
-  },
-  {
-   "id": "mauna-lani-auberge-hawaii",
-   "name": "Mauna Lani, Auberge Resorts Collection",
-   "source": "liteapi (Mauna Lani, Auberge Collection)",
-   "old": [
-    19.9422,
-    -155.8648
-   ],
-   "new": [
-    19.945907,
-    -155.866307
-   ],
-   "moved_km": 0.44
-  },
-  {
    "id": "regent-bali-canggu",
    "name": "Regent Bali Canggu",
    "source": "openstreetmap+liteapi agree",
@@ -3163,20 +2211,6 @@
    "new": [
     25.2110406,
     55.234673
-   ],
-   "moved_km": 0.43
-  },
-  {
-   "id": "mandapa-ubud",
-   "name": "Mandapa, a Ritz-Carlton Reserve",
-   "source": "liteapi (Mandapa, a Ritz-Carlton Reserve)",
-   "old": [
-    -8.4819,
-    115.2463
-   ],
-   "new": [
-    -8.485686,
-    115.245633
    ],
    "moved_km": 0.43
   },
@@ -3219,62 +2253,6 @@
    "new": [
     37.1022057,
     -8.3764367
-   ],
-   "moved_km": 0.42
-  },
-  {
-   "id": "four-seasons-jimbaran",
-   "name": "Four Seasons Resort Bali at Jimbaran Bay",
-   "source": "liteapi (Four Seasons Resort Bali at Jimbaran Bay)",
-   "old": [
-    -8.7863,
-    115.1561
-   ],
-   "new": [
-    -8.783895,
-    115.159038
-   ],
-   "moved_km": 0.42
-  },
-  {
-   "id": "casa-polanco-mexico-city",
-   "name": "Casa Polanco",
-   "source": "liteapi (Casa Polanco Hotel Boutique)",
-   "old": [
-    19.4293,
-    -99.1938
-   ],
-   "new": [
-    19.429118,
-    -99.197758
-   ],
-   "moved_km": 0.42
-  },
-  {
-   "id": "alila-mayakoba",
-   "name": "Alila Mayakoba",
-   "source": "liteapi (Alila Mayakoba by Hyatt)",
-   "old": [
-    20.6881,
-    -87.0226
-   ],
-   "new": [
-    20.684528,
-    -87.021192
-   ],
-   "moved_km": 0.42
-  },
-  {
-   "id": "vik-chile",
-   "name": "Vik Chile",
-   "source": "liteapi (Vik Chile)",
-   "old": [
-    -34.5387203,
-    -71.2343407
-   ],
-   "new": [
-    -34.538989,
-    -71.229762
    ],
    "moved_km": 0.42
   },
@@ -3461,34 +2439,6 @@
    "moved_km": 0.36
   },
   {
-   "id": "four-seasons-sayan",
-   "name": "Four Seasons Resort Bali at Sayan",
-   "source": "liteapi (Four Seasons Resort Bali at Sayan)",
-   "old": [
-    -8.5042,
-    115.2422
-   ],
-   "new": [
-    -8.501039,
-    115.241658
-   ],
-   "moved_km": 0.36
-  },
-  {
-   "id": "villa-bokeh",
-   "name": "Villa Bokéh",
-   "source": "liteapi (Villa Bokeh - Relais & Chateaux)",
-   "old": [
-    14.542522,
-    -90.739761
-   ],
-   "new": [
-    14.542214,
-    -90.743097
-   ],
-   "moved_km": 0.36
-  },
-  {
    "id": "the-st-regis-chengdu",
    "name": "The St. Regis Chengdu",
    "source": "openstreetmap+liteapi agree",
@@ -3513,20 +2463,6 @@
    "new": [
     37.1252312,
     27.4126216
-   ],
-   "moved_km": 0.34
-  },
-  {
-   "id": "bask-gili-meno",
-   "name": "BASK Gili Meno",
-   "source": "liteapi (BASK GILI MENO)",
-   "old": [
-    -8.3522,
-    116.0517
-   ],
-   "new": [
-    -8.349154,
-    116.052192
    ],
    "moved_km": 0.34
   },
@@ -3629,20 +2565,6 @@
    "moved_km": 0.33
   },
   {
-   "id": "belmond-caruso-amalfi",
-   "name": "Caruso, A Belmond Hotel",
-   "source": "liteapi (Caruso, A Belmond Hotel, Amalfi Coast)",
-   "old": [
-    40.6486,
-    14.6147
-   ],
-   "new": [
-    40.651523,
-    14.614036
-   ],
-   "moved_km": 0.33
-  },
-  {
    "id": "aman-kyoto",
    "name": "Aman Kyoto",
    "source": "openstreetmap (Aman Kyoto)",
@@ -3741,62 +2663,6 @@
    "moved_km": 0.32
   },
   {
-   "id": "post-ranch-inn",
-   "name": "Post Ranch Inn",
-   "source": "liteapi (Post Ranch Inn)",
-   "old": [
-    36.2305,
-    -121.7731
-   ],
-   "new": [
-    36.229726,
-    -121.769626
-   ],
-   "moved_km": 0.32
-  },
-  {
-   "id": "one-and-only-le-saint-geran",
-   "name": "One&Only Le Saint Géran",
-   "source": "liteapi (One&Only Le Saint Géran, Mauritius)",
-   "old": [
-    -20.1636,
-    57.7568
-   ],
-   "new": [
-    -20.160694,
-    57.756988
-   ],
-   "moved_km": 0.32
-  },
-  {
-   "id": "o2-beach-club-barbados",
-   "name": "O2 Beach Club & Spa",
-   "source": "liteapi (O2 Beach Club & Spa All Inclusive by Ocean Hotels)",
-   "old": [
-    13.0659,
-    -59.5665
-   ],
-   "new": [
-    13.06668,
-    -59.569368
-   ],
-   "moved_km": 0.32
-  },
-  {
-   "id": "casa-chameleon-las-catalinas",
-   "name": "Casa Chameleon Las Catalinas",
-   "source": "liteapi (Casa Chameleon Hotel Las Catalinas - Adults Only)",
-   "old": [
-    10.478935,
-    -85.7847897
-   ],
-   "new": [
-    10.481707,
-    -85.785476
-   ],
-   "moved_km": 0.32
-  },
-  {
    "id": "jumeirah-al-naseem",
    "name": "Jumeirah Al Naseem",
    "source": "openstreetmap+liteapi agree",
@@ -3821,34 +2687,6 @@
    "new": [
     33.9203645,
     -6.8409148
-   ],
-   "moved_km": 0.31
-  },
-  {
-   "id": "round-hill-jamaica",
-   "name": "Round Hill Hotel and Villas",
-   "source": "liteapi (Round Hill Hotel & Villas)",
-   "old": [
-    18.4547,
-    -78.0063
-   ],
-   "new": [
-    18.457471,
-    -78.00606
-   ],
-   "moved_km": 0.31
-  },
-  {
-   "id": "cavallo-point-lodge",
-   "name": "Cavallo Point Lodge",
-   "source": "liteapi (Cavallo Point)",
-   "old": [
-    37.8376806,
-    -122.4794021
-   ],
-   "new": [
-    37.834908,
-    -122.479836
    ],
    "moved_km": 0.31
   },
@@ -3895,48 +2733,6 @@
    "moved_km": 0.3
   },
   {
-   "id": "courtyard-seminyak",
-   "name": "Courtyard by Marriott Bali Seminyak Resort",
-   "source": "liteapi (Courtyard by Marriott Bali Seminyak Resort)",
-   "old": [
-    -8.6939,
-    115.1642
-   ],
-   "new": [
-    -8.691949,
-    115.162362
-   ],
-   "moved_km": 0.3
-  },
-  {
-   "id": "rosewood-baha-mar",
-   "name": "Rosewood Baha Mar",
-   "source": "liteapi (Rosewood Baha Mar)",
-   "old": [
-    25.0706,
-    -77.3976
-   ],
-   "new": [
-    25.067904,
-    -77.39769
-   ],
-   "moved_km": 0.3
-  },
-  {
-   "id": "pink-sands-harbour-island",
-   "name": "Pink Sands Resort",
-   "source": "liteapi (Pink Sands Resort)",
-   "old": [
-    25.5021,
-    -76.6317
-   ],
-   "new": [
-    25.503608,
-    -76.634161
-   ],
-   "moved_km": 0.3
-  },
-  {
    "id": "four-seasons-mauritius-anahita",
    "name": "Four Seasons Resort Mauritius at Anahita",
    "source": "openstreetmap+liteapi agree",
@@ -3979,62 +2775,6 @@
    "moved_km": 0.29
   },
   {
-   "id": "w-sardinia",
-   "name": "W Sardinia — Poltu Quatu",
-   "source": "liteapi (W Sardinia - Poltu Quatu)",
-   "old": [
-    41.1378,
-    9.4959
-   ],
-   "new": [
-    41.135229,
-    9.496737
-   ],
-   "moved_km": 0.29
-  },
-  {
-   "id": "grand-fiesta-americana-coral-beach-cancun",
-   "name": "Grand Fiesta Americana Coral Beach Cancún All Inclusive Spa & Resort",
-   "source": "liteapi (Grand Fiesta Americana Coral Beach Cancun - All Inclusive)",
-   "old": [
-    21.1343,
-    -86.7479
-   ],
-   "new": [
-    21.135345,
-    -86.745322
-   ],
-   "moved_km": 0.29
-  },
-  {
-   "id": "soneva-fushi",
-   "name": "Soneva Fushi",
-   "source": "liteapi (Soneva Fushi)",
-   "old": [
-    5.1117,
-    73.0778
-   ],
-   "new": [
-    5.112082,
-    73.080304
-   ],
-   "moved_km": 0.28
-  },
-  {
-   "id": "rosewood-san-miguel-de-allende",
-   "name": "Rosewood San Miguel de Allende",
-   "source": "liteapi (Rosewood San Miguel De Allende)",
-   "old": [
-    20.9096,
-    -100.7478
-   ],
-   "new": [
-    20.909077,
-    -100.745155
-   ],
-   "moved_km": 0.28
-  },
-  {
    "id": "hoshinoya-okinawa",
    "name": "HOSHINOYA Okinawa",
    "source": "openstreetmap+liteapi agree",
@@ -4059,20 +2799,6 @@
    "new": [
     11.2779669,
     -60.6960221
-   ],
-   "moved_km": 0.27
-  },
-  {
-   "id": "1-hotel-hanalei-bay-kauai",
-   "name": "1 Hotel Hanalei Bay",
-   "source": "liteapi (1 Hotel Hanalei Bay)",
-   "old": [
-    22.2229,
-    -159.4958
-   ],
-   "new": [
-    22.220825,
-    -159.497194
    ],
    "moved_km": 0.27
   },
@@ -4203,20 +2929,6 @@
    "moved_km": 0.25
   },
   {
-   "id": "oil-nut-bay-bvi",
-   "name": "Oil Nut Bay",
-   "source": "liteapi (Oil Nut Bay)",
-   "old": [
-    18.5015,
-    -64.3316
-   ],
-   "new": [
-    18.499743,
-    -64.330056
-   ],
-   "moved_km": 0.25
-  },
-  {
    "id": "rosewood-phuket",
    "name": "Rosewood Phuket",
    "source": "openstreetmap+liteapi agree",
@@ -4287,20 +2999,6 @@
    "moved_km": 0.24
   },
   {
-   "id": "gorgeous-george-hotel",
-   "name": "Gorgeous George Hotel",
-   "source": "liteapi (Gorgeous George by Design Hotels ™)",
-   "old": [
-    -33.923606,
-    18.417511
-   ],
-   "new": [
-    -33.923606,
-    18.420086
-   ],
-   "moved_km": 0.24
-  },
-  {
    "id": "conrad-bora-bora-nui",
    "name": "Conrad Bora Bora Nui",
    "source": "openstreetmap+liteapi agree",
@@ -4339,20 +3037,6 @@
    "new": [
     22.1484385,
     113.5528182
-   ],
-   "moved_km": 0.23
-  },
-  {
-   "id": "pretty-beach-house",
-   "name": "Pretty Beach House",
-   "source": "liteapi (Pretty Beach House)",
-   "old": [
-    -33.531767,
-    151.34537
-   ],
-   "new": [
-    -33.530313,
-    151.347185
    ],
    "moved_km": 0.23
   },
@@ -4507,34 +3191,6 @@
    "new": [
     5.2350822,
     73.1117974
-   ],
-   "moved_km": 0.21
-  },
-  {
-   "id": "sublime-comporta-portugal",
-   "name": "Sublime Comporta",
-   "source": "liteapi (Sublime Comporta)",
-   "old": [
-    38.277668,
-    -8.699165
-   ],
-   "new": [
-    38.278937,
-    -8.700957
-   ],
-   "moved_km": 0.21
-  },
-  {
-   "id": "four-seasons-bangkok",
-   "name": "Four Seasons Hotel Bangkok at Chao Phraya River",
-   "source": "liteapi (Four Seasons Hotel Bangkok at Chao Phraya River)",
-   "old": [
-    13.7135,
-    100.5112
-   ],
-   "new": [
-    13.7119,
-    100.5101
    ],
    "moved_km": 0.21
   },
@@ -4819,34 +3475,6 @@
    "moved_km": 0.19
   },
   {
-   "id": "secrets-la-romana-resort-and-spa",
-   "name": "Secrets La Romana Resort & Spa",
-   "source": "liteapi (Secrets La Romana Resort & Spa  - Adults Only - All Inclusive)",
-   "old": [
-    18.3784,
-    -68.8451
-   ],
-   "new": [
-    18.376751,
-    -68.845415
-   ],
-   "moved_km": 0.19
-  },
-  {
-   "id": "four-seasons-maui",
-   "name": "Four Seasons Resort Maui at Wailea",
-   "source": "liteapi (Four Seasons Resort Maui at Wailea)",
-   "old": [
-    20.6801,
-    -156.4426
-   ],
-   "new": [
-    20.678999,
-    -156.441203
-   ],
-   "moved_km": 0.19
-  },
-  {
    "id": "manor-house-castle-combe",
    "name": "The Manor House, Castle Combe",
    "source": "openstreetmap (The Manor House)",
@@ -5015,20 +3643,6 @@
    "moved_km": 0.18
   },
   {
-   "id": "palm-heights-grand-cayman",
-   "name": "Palm Heights",
-   "source": "liteapi (Palm Heights)",
-   "old": [
-    19.3274,
-    -81.3804
-   ],
-   "new": [
-    19.327757,
-    -81.382086
-   ],
-   "moved_km": 0.18
-  },
-  {
    "id": "mango-bay-resort",
    "name": "Mango Bay Resort",
    "source": "openstreetmap+liteapi agree",
@@ -5169,34 +3783,6 @@
    "moved_km": 0.17
   },
   {
-   "id": "harbour-village-beach-club-bonaire",
-   "name": "Harbour Village Beach Club",
-   "source": "liteapi (Harbour Village Beach Club)",
-   "old": [
-    12.1642,
-    -68.2849
-   ],
-   "new": [
-    12.163278,
-    -68.286137
-   ],
-   "moved_km": 0.17
-  },
-  {
-   "id": "susana-balbo-winemakers-house-and-spa-suites-relais-and-chat",
-   "name": "Susana Balbo Winemaker's House & Spa Suites – Relais & Châteaux",
-   "source": "liteapi (Susana Balbo Winemaker's House - Relais & Chateaux)",
-   "old": [
-    -32.989975,
-    -68.887397
-   ],
-   "new": [
-    -32.989577,
-    -68.885627
-   ],
-   "moved_km": 0.17
-  },
-  {
    "id": "cordial-mogan-playa-gran-canaria",
    "name": "Hotel Cordial Mogán Playa",
    "source": "openstreetmap+liteapi agree",
@@ -5291,20 +3877,6 @@
    "new": [
     31.6198214,
     -8.0173351
-   ],
-   "moved_km": 0.16
-  },
-  {
-   "id": "four-seasons-landaa-giraavaru",
-   "name": "Four Seasons Resort Maldives at Landaa Giraavaru",
-   "source": "liteapi (Four Seasons Maldives at Landaa Giraavaru)",
-   "old": [
-    5.2862,
-    73.1118
-   ],
-   "new": [
-    5.285478,
-    73.1131
    ],
    "moved_km": 0.16
   },
@@ -5505,34 +4077,6 @@
    "moved_km": 0.14
   },
   {
-   "id": "gleneagles-scotland",
-   "name": "The Gleneagles Hotel",
-   "source": "liteapi (The Gleneagles Hotel)",
-   "old": [
-    56.2836,
-    -3.7519
-   ],
-   "new": [
-    56.283787,
-    -3.754086
-   ],
-   "moved_km": 0.14
-  },
-  {
-   "id": "zaborin-niseko",
-   "name": "Zaborin",
-   "source": "liteapi (Zaborin)",
-   "old": [
-    42.904616,
-    140.677359
-   ],
-   "new": [
-    42.903398,
-    140.677357
-   ],
-   "moved_km": 0.14
-  },
-  {
    "id": "meadowood-napa-valley",
    "name": "Meadowood Napa Valley",
    "source": "openstreetmap+liteapi agree",
@@ -5631,48 +4175,6 @@
    "moved_km": 0.13
   },
   {
-   "id": "capella-bangkok",
-   "name": "Capella Bangkok",
-   "source": "liteapi (Capella Bangkok)",
-   "old": [
-    13.7114,
-    100.5112
-   ],
-   "new": [
-    13.712069,
-    100.510191
-   ],
-   "moved_km": 0.13
-  },
-  {
-   "id": "passalacqua-lake-como",
-   "name": "Passalacqua",
-   "source": "liteapi (Passalacqua)",
-   "old": [
-    45.8594,
-    9.0989
-   ],
-   "new": [
-    45.860546,
-    9.099201
-   ],
-   "moved_km": 0.13
-  },
-  {
-   "id": "hammock-cove-antigua",
-   "name": "Hammock Cove Antigua",
-   "source": "liteapi (Hammock Cove Antigua - All Inclusive - Adults Only)",
-   "old": [
-    17.0994,
-    -61.6789
-   ],
-   "new": [
-    17.100504,
-    -61.678425
-   ],
-   "moved_km": 0.13
-  },
-  {
    "id": "ritz-carlton-maldives-fari",
    "name": "The Ritz-Carlton Maldives, Fari Islands",
    "source": "openstreetmap+liteapi agree",
@@ -5739,20 +4241,6 @@
    "new": [
     51.8778167,
     -9.5804801
-   ],
-   "moved_km": 0.12
-  },
-  {
-   "id": "the-datai-langkawi",
-   "name": "The Datai Langkawi",
-   "source": "liteapi (The Datai Langkawi)",
-   "old": [
-    6.4227,
-    99.6716
-   ],
-   "new": [
-    6.422559,
-    99.67052
    ],
    "moved_km": 0.12
   }
