@@ -245,7 +245,8 @@ def gemini(items: list[str], lang_name: str, key: str) -> list[str] | None:
 MODELS = [m.strip() for m in os.environ.get(
     "GEMINI_TRANSLATE_MODELS",
     os.environ.get("GEMINI_TRANSLATE_MODEL", "") or
-    "gemini-flash-lite-latest,gemini-2.5-flash-lite,gemini-2.0-flash-lite,gemini-2.0-flash,gemini-2.5-flash,gemini-flash-latest",
+    # 2.0/2.5 models are retired for this key (HTTP 404 "no longer available", checked 30 Nov 2026)
+    "gemini-3.1-flash-lite-preview,gemini-3.1-flash-lite,gemini-flash-lite-latest,gemini-3-flash-preview,gemini-flash-latest",
 ).split(",") if m.strip()]
 MODEL_I = [0]
 MODEL_LOCK = threading.Lock()
