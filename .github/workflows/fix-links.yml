@@ -1,0 +1,55 @@
+name: Fix wrong LiteAPI links (free)
+
+on:
+  workflow_dispatch:
+    inputs:
+      write:
+        description: "Save the fixes to Supabase and publish"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: complete-hotels
+  cancel-in-progress: false
+
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    env:
+      SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+      SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
+      SUPABASE_PUBLISHABLE_KEY: ${{ secrets.SUPABASE_PUBLISHABLE_KEY }}
+      NUITEE_API_KEY: ${{ secrets.NUITEE_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check every LiteAPI link against the hotel's pin (free)
+        run: python3 -u scripts/fix_links.py ${{ inputs.write && '--write' || '' }}
+      - name: Rebuild site data from Supabase (free)
+        if: inputs.write
+        run: python3 scripts/build_stayodds_site.py --data-only
+      - name: Commit results
+        id: commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A data/ assets/thumbs/
+          if git diff --cached --quiet; then echo "pushed=false" >> "$GITHUB_OUTPUT"; exit 0; fi
+          git commit -m "chore: LiteAPI links checked${{ inputs.write && ' and fixed' || '' }}"
+          git stash push --include-untracked -q || true
+          for i in 1 2 3 4 5; do
+            git pull --rebase -X ours origin main && git push origin main && { echo "pushed=true" >> "$GITHUB_OUTPUT"; exit 0; }
+            sleep $((i * 10))
+          done
+          exit 1
+      - name: Publish stayodds.com
+        if: inputs.write && steps.commit.outputs.pushed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run publish-stayodds.yml --ref main
