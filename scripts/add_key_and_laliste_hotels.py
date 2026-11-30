@@ -258,7 +258,8 @@ def main() -> int:
             continue
         ids.add(pid)
         row = {"id": pid, "name": name, "brand": "", "city": town, "country": country,
-               "region": resolve_macro_region(country, ""), "tier": "global_directory", "visited_by_founder": False,
+               "region": resolve_macro_region(country, ""), "lat": None, "lng": None,
+               "tier": "global_directory", "visited_by_founder": False,
                "price_tier": "", "hero_image_url": "", "image_license_source": ""}
         ll_new.append(row)
         everyone.append(row)
@@ -271,22 +272,25 @@ def main() -> int:
             print("  +", r["id"], "|", r["name"], "|", r["city"], r["country"], r["region"])
         return 0
 
-    for i in range(0, len(new_props + ll_new), 200):
-        upsert("properties", (new_props + ll_new)[i:i + 200], "id")
+    for batch_list in (new_props, ll_new):
+        for i in range(0, len(batch_list), 200):
+            upsert("properties", batch_list[i:i + 200], "id")
+    # dedupe tags by (property_id, award_body, label) so PostgreSQL ON CONFLICT never hits duplicate keys in one batch
+    dedup_tags = list({(t["property_id"], t["award_body"], t["label"]): t for t in tags}.values())
     # a hotel holds one Key level: replace any older MICHELIN Key tag with the 2026 one
     have: dict[str, set[str]] = {}
     for r in sb_all("official_awards", "property_id,award_body,label"):
         if r["award_body"] == "MICHELIN Guide" and "Key" in (r["label"] or ""):
             have.setdefault(r["property_id"], set()).add(r["label"])
-    for t in tags:
+    for t in dedup_tags:
         old = have.get(t["property_id"], set()) - {t["label"]}
         for lab in old:
             sb("DELETE", f"/rest/v1/official_awards?property_id=eq.{urllib.parse.quote(t['property_id'])}"
                          f"&award_body=eq.{urllib.parse.quote('MICHELIN Guide')}&label=eq.{urllib.parse.quote(lab)}",
                None, {"Prefer": "return=minimal"})
-    for i in range(0, len(tags), 300):
-        upsert("official_awards", tags[i:i + 300], "property_id,award_body,label")
-    print(f"Saved: {len(new_props)} MICHELIN hotels, {len(ll_new)} LA LISTE hotels, {len(tags)} Key tags")
+    for i in range(0, len(dedup_tags), 300):
+        upsert("official_awards", dedup_tags[i:i + 300], "property_id,award_body,label")
+    print(f"Saved: {len(new_props)} MICHELIN hotels, {len(ll_new)} LA LISTE hotels, {len(dedup_tags)} Key tags")
     return 0
 
 
