@@ -159,14 +159,21 @@ html .leaflet-container .map-popup-actions a.btn-primary{color:#FFFFFF!important
 html .leaflet-container .map-popup-actions a.btn-outline,html .leaflet-container .map-popup-actions button.btn-outline{color:var(--so-ink)!important;border-color:var(--so-line)!important;background:#FFFFFF!important}
 html .leaflet-container .map-popup-actions a.btn-outline:hover,html .leaflet-container .map-popup-actions button.btn-outline:hover{color:var(--so-coral)!important;border-color:var(--so-coral)!important}
 
-/* Guest Insights Page (/insights/) -> ShareCardV2 Apricot Data Cards */
-html .gi{--bg:#FAF6F0;--panel:#FFEFE4;--ink:#1B1A17;--ink2:#4A443C;--muted:#6B6257;--line:#F2D7C3;--track:#FFFFFF;--accent:#E8501A;--accent-soft:#FFFFFF;background:var(--so-sand)!important;color:var(--so-ink)!important}
-html .gi .panel{background:var(--so-apricot)!important;border:1px solid var(--so-line)!important;border-radius:22px!important;box-shadow:0 6px 18px rgba(27,26,23,.04)!important}
-html .gi .idea,html .gi .mod,html .gi .b-stat{background:#FFFFFF!important;border:1px solid var(--so-line)!important;border-radius:16px!important}
+/* Guest Insights Page (/insights/) -> 2-Column Desktop Grid + High-Contrast White Panels */
+html .gi{--bg:#F2E9DD;--panel:#FFFFFF;--ink:#141210;--ink2:#3A342E;--muted:#5E554B;--line:#E2D3C3;--track:#F4ECE2;--accent:#E8501A;--accent-soft:#FFF3EA;background:#F2E9DD!important;color:#141210!important}
+html .gi main>div{max-width:1320px!important}
+html .gi .wrap{max-width:1280px!important;display:grid!important;gap:20px!important}
+@media (min-width:960px){
+  html .gi .wrap{grid-template-columns:repeat(2,minmax(0,1fr))!important;align-items:start!important}
+  html .gi .wrap>header,html .gi .wrap>.so-btabs,html .gi .wrap>.so-brand{grid-column:1 / -1!important}
+  html .gi .so-brand{grid-template-columns:repeat(2,minmax(0,1fr))!important;align-items:start!important}
+}
+html .gi .panel{background:#FFFFFF!important;border:1px solid #DFCFC0!important;border-radius:22px!important;box-shadow:0 8px 24px rgba(27,26,23,.06)!important}
+html .gi .idea,html .gi .mod,html .gi .b-stat{background:#FAF6F0!important;border:1px solid #E5D6C6!important;border-radius:16px!important}
 html .gi .mod .big,html .gi .b-stat .big{color:var(--so-coral)!important}
 html .gi .eyebrow{color:var(--so-deep)!important}
-html .gi .tag{background:#FFFFFF!important;color:var(--so-deep)!important;border:1px solid var(--so-line)!important}
-html .gi .b-chip{background:var(--so-apricot)!important;border-color:var(--so-line)!important;color:var(--so-ink)!important}
+html .gi .tag{background:#FFF4EC!important;color:var(--so-deep)!important;border:1px solid #F2D7C3!important}
+html .gi .b-chip{background:#FFFFFF!important;border-color:#DFCFC0!important;color:var(--so-ink)!important}
 html .gi .b-chip.on,html .gi .b-chip[aria-pressed="true"]{background:var(--so-coral)!important;border-color:var(--so-coral)!important;color:#FFFFFF!important}
 
 /* Holidays & Award Lists (/holidays/, /lists/) -> ShareCardV2 Apricot Cards */
@@ -179,6 +186,18 @@ html .al-badge{background:#FFFFFF!important;color:var(--so-deep)!important;borde
 
 /* Brands Leaderboard (/brands/) -> ShareCardV2 Apricot Cards */
 html .brand-card,html .brands-card,html .brands-table-wrap,html .brand-spotlight-card{background:var(--so-apricot)!important;border:1px solid var(--so-line)!important;border-radius:22px!important}
+
+/* Highlighted "Plan Trip" Header Button */
+html .site-header .nav-trips-pill{
+  display:inline-flex!important;align-items:center!important;gap:5px!important;
+  padding:8px 15px!important;border-radius:999px!important;
+  background:#E8501A!important;color:#FFFFFF!important;border:1.5px solid #E8501A!important;
+  font-weight:800!important;font-size:13px!important;text-decoration:none!important;
+  box-shadow:0 6px 16px rgba(232,80,26,.24)!important;white-space:nowrap!important;
+}
+html .site-header .nav-trips-pill:hover,html .site-header .nav-trips-pill.active{
+  background:#C2410C!important;border-color:#C2410C!important;color:#FFFFFF!important;
+}
 
 /* Injected "+ Add to Trip" Pill on Hotel Pages */
 .so-trip-add-btn{

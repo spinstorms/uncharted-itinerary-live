@@ -967,9 +967,9 @@ function renderPickBox(compared) {
   }
 
   const winThumb = resolveThumb(top.h.thumbnail);
-  const runner = rest[0] || null;
-  const isClearWin = top.odds != null && (!runner || runner.odds == null || top.odds > runner.odds);
-  const margin = isClearWin && runner && runner.odds != null ? top.odds - runner.odds : null;
+  const runner = second || null;
+  const isClearWin = top.score != null && (!runner || runner.score == null || top.score > runner.score);
+  const winMargin = isClearWin && margin != null && margin > 0 ? margin : null;
   const winStatus = top.o?.statusBadge || "StayOdds Pick";
 
   return `
@@ -986,15 +986,15 @@ function renderPickBox(compared) {
         <div class="h2h-pick-photo">
           ${winThumb ? `<img src="${esc(winThumb)}" alt="${esc(top.h.name)}" loading="lazy" />` : ""}
           <span class="h2h-pick-badge">${isClearWin ? "★ STAYODDS PICK" : "★ CLOSE CALL"}</span>
-          ${margin != null && margin > 0 ? `<span class="h2h-pick-margin">+${margin} pts ahead</span>` : ""}
+          ${winMargin != null ? `<span class="h2h-pick-margin">+${winMargin} pts ahead</span>` : ""}
         </div>
         <div>
           <div class="h2h-pick-score-row">
-            <span class="h2h-pick-pct">${top.odds != null ? `${top.odds}%` : "—"}</span>
+            <span class="h2h-pick-pct">${top.score != null ? `${top.score}%` : "—"}</span>
             <span class="h2h-pick-status">${esc(winStatus)}</span>
           </div>
           <div class="h2h-pick-name">${isClearWin ? esc(top.h.name) : title}</div>
-          <div class="h2h-pick-loc">${esc(top.h.location || "")}${top.h.country ? `, ${esc(top.h.country)}` : ""}${runner ? ` · vs ${esc(runner.h.name)}${runner.odds != null ? ` (${runner.odds}%)` : ""}` : ""}</div>
+          <div class="h2h-pick-loc">${esc(top.h.location || "")}${top.h.country ? `, ${esc(top.h.country)}` : ""}${runner ? ` · vs ${esc(runner.h.name)}${runner.score != null ? ` (${runner.score}%)` : ""}` : ""}</div>
         </div>
       </div>
       <div class="h2h-pick-pills">

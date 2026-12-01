@@ -43,7 +43,7 @@
       var pill = document.createElement('a');
       pill.href = '/trips/';
       pill.className = 'nav-trips-pill' + (isTripsPage ? ' active' : '');
-      pill.innerHTML = '<span>Trips</span><span class="so-trips-count"></span>';
+      pill.innerHTML = '<span>🧳 Plan Trip</span><span class="so-trips-count"></span>';
       actions.insertBefore(pill, actions.firstChild);
     }
     var mobNav = document.querySelector('#mobileNav');

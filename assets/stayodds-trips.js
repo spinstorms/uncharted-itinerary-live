@@ -332,10 +332,131 @@
     ctx.closePath();
   }
 
+  var CARTO_KEY = 'cb1_5db3_1_c3957b21042bb79553569521';
+
+  function lat2tileY(lat, z) {
+    var rad = (lat * Math.PI) / 180;
+    return ((1 - Math.log(Math.tan(rad) + 1 / Math.cos(rad)) / Math.PI) / 2) * Math.pow(2, z);
+  }
+  function lng2tileX(lng, z) {
+    return ((lng + 180) / 360) * Math.pow(2, z);
+  }
+
+  async function drawRouteMapCanvas(ctx, geo, mx, my, mw, mh) {
+    ctx.save();
+    rrPath(ctx, mx, my, mw, mh, 22);
+    ctx.clip();
+    ctx.fillStyle = '#E8EEF2';
+    ctx.fillRect(mx, my, mw, mh);
+
+    if (geo.length) {
+      var lats = geo.map(function (s) { return s.hotel.lat; });
+      var lngs = geo.map(function (s) { return s.hotel.lng; });
+      var minLat = Math.min.apply(null, lats), maxLat = Math.max.apply(null, lats);
+      var minLng = Math.min.apply(null, lngs), maxLng = Math.max.apply(null, lngs);
+      var cLat = (minLat + maxLat) / 2;
+      var cLng = (minLng + maxLng) / 2;
+      var spanLat = Math.max(0.18, (maxLat - minLat) * 1.45);
+      var spanLng = Math.max(0.24, (maxLng - minLng) * 1.45);
+      var z = 9;
+      for (var cand = 11; cand >= 2; cand--) {
+        var pxX = (lng2tileX(cLng + spanLng / 2, cand) - lng2tileX(cLng - spanLng / 2, cand)) * 256;
+        var pxY = Math.abs(lat2tileY(cLat - spanLat / 2, cand) - lat2tileY(cLat + spanLat / 2, cand)) * 256;
+        if (pxX <= mw * 0.86 && pxY <= mh * 0.82) { z = cand; break; }
+        z = cand;
+      }
+      if (geo.length === 1) z = 9;
+      var cxT = lng2tileX(cLng, z);
+      var cyT = lat2tileY(cLat, z);
+      var nTiles = Math.pow(2, z);
+      var tMinX = Math.floor(cxT - mw / 512) - 1;
+      var tMaxX = Math.ceil(cxT + mw / 512) + 1;
+      var tMinY = Math.max(0, Math.floor(cyT - mh / 512) - 1);
+      var tMaxY = Math.min(nTiles - 1, Math.ceil(cyT + mh / 512) + 1);
+      var jobs = [];
+      for (var tx = tMinX; tx <= tMaxX; tx++) {
+        for (var ty = tMinY; ty <= tMaxY; ty++) {
+          var wrapX = ((tx % nTiles) + nTiles) % nTiles;
+          var url = 'https://basemaps.cartocdn.com/rastertiles/voyager/' + z + '/' + wrapX + '/' + ty + '@2x.png?key=' + CARTO_KEY;
+          jobs.push({ tx: tx, ty: ty, p: loadImg(url) });
+        }
+      }
+      var tiles = await Promise.all(jobs.map(function (j) { return j.p; }));
+      jobs.forEach(function (j, idx) {
+        var im = tiles[idx];
+        if (!im) return;
+        var dx = mx + mw / 2 + (j.tx - cxT) * 256;
+        var dy = my + mh / 2 + (j.ty - cyT) * 256;
+        ctx.drawImage(im, dx, dy, 256, 256);
+      });
+
+      var pts = geo.map(function (s) {
+        return {
+          stopNumber: s.stopNumber,
+          loc: s.hotel.location,
+          x: mx + mw / 2 + (lng2tileX(s.hotel.lng, z) - cxT) * 256,
+          y: my + mh / 2 + (lat2tileY(s.hotel.lat, z) - cyT) * 256,
+        };
+      });
+
+      if (pts.length >= 2) {
+        ctx.save();
+        ctx.strokeStyle = '#E8501A';
+        ctx.lineWidth = 5;
+        ctx.setLineDash([12, 9]);
+        ctx.lineCap = 'round';
+        ctx.beginPath();
+        pts.forEach(function (p, idx) {
+          if (idx === 0) ctx.moveTo(p.x, p.y);
+          else ctx.lineTo(p.x, p.y);
+        });
+        ctx.stroke();
+        ctx.restore();
+      }
+
+      pts.forEach(function (p) {
+        ctx.save();
+        ctx.beginPath();
+        ctx.arc(p.x, p.y, 18, 0, Math.PI * 2);
+        ctx.fillStyle = '#E8501A';
+        ctx.fill();
+        ctx.lineWidth = 3.5;
+        ctx.strokeStyle = '#FFFFFF';
+        ctx.stroke();
+        ctx.fillStyle = '#FFFFFF';
+        ctx.font = '900 17px Poppins, system-ui, sans-serif';
+        ctx.textAlign = 'center';
+        ctx.textBaseline = 'middle';
+        ctx.fillText(String(p.stopNumber), p.x, p.y + 1);
+        ctx.restore();
+      });
+
+      // Attribution pill
+      ctx.save();
+      ctx.fillStyle = 'rgba(255,255,255,0.85)';
+      rrPath(ctx, mx + mw - 186, my + mh - 28, 176, 20, 10);
+      ctx.fill();
+      ctx.fillStyle = '#4A443C';
+      ctx.font = '600 11px Poppins, system-ui, sans-serif';
+      ctx.textAlign = 'right';
+      ctx.fillText('© OpenStreetMap · CARTO', mx + mw - 18, my + mh - 14);
+      ctx.restore();
+    }
+    ctx.restore();
+
+    ctx.save();
+    rrPath(ctx, mx, my, mw, mh, 22);
+    ctx.strokeStyle = '#E5CBB5';
+    ctx.lineWidth = 2;
+    ctx.stroke();
+    ctx.restore();
+  }
+
   async function exportShareCardPng(trip, schedule) {
     if (!schedule.length) return;
-    showToast('Rendering Share Image…');
-    var W = 1080, H = 1080;
+    showToast('Rendering Share Image with Route Map…');
+    var geo = schedule.filter(function (s) { return typeof s.hotel.lat === 'number' && typeof s.hotel.lng === 'number'; });
+    var W = 1080, H = geo.length ? 1350 : 1080;
     var canvas = document.createElement('canvas');
     canvas.width = W;
     canvas.height = H;
@@ -371,28 +492,34 @@
 
     ctx.fillStyle = '#1B1A17';
     ctx.font = '900 48px Poppins, system-ui, sans-serif';
-    ctx.fillText(String(trip.name || 'My Trip').slice(0, 26), 56, 160);
+    ctx.fillText(String(trip.name || 'My Trip').slice(0, 26), 56, 158);
 
     if (avgOdds != null) {
       ctx.textAlign = 'right';
       ctx.fillStyle = '#E8501A';
       ctx.font = '900 76px Poppins, system-ui, sans-serif';
-      ctx.fillText(avgOdds + '%', W - 56, 168);
+      ctx.fillText(avgOdds + '%', W - 56, 166);
       ctx.fillStyle = '#C2410C';
       ctx.font = '800 14px Poppins, system-ui, sans-serif';
-      ctx.fillText('AVG STAYODDS', W - 56, 192);
+      ctx.fillText('AVG STAYODDS', W - 56, 190);
       ctx.textAlign = 'left';
     }
 
     var dateSpan = schedule[0].rangeLabel.split('–')[0].trim() + ' – ' + schedule[schedule.length - 1].rangeLabel.split('–')[1].trim();
     ctx.fillStyle = '#4A443C';
     ctx.font = '700 22px Poppins, system-ui, sans-serif';
-    ctx.fillText(schedule.length + ' Stops  ·  ' + totalNights + ' Nights  ·  ' + dateSpan + (hasEst ? '  ·  Est. ' + fmtMoney(estSum) : ''), 56, 206);
+    ctx.fillText(schedule.length + ' Stops  ·  ' + totalNights + ' Nights  ·  ' + dateSpan + (hasEst ? '  ·  Est. ' + fmtMoney(estSum) : ''), 56, 204);
+
+    var y = 236;
+    if (geo.length) {
+      var mapH = 310;
+      await drawRouteMapCanvas(ctx, geo, 56, y, W - 112, mapH);
+      y += mapH + 22;
+    }
 
     var shown = schedule.slice(0, 4);
     var imgs = await Promise.all(shown.map(function (s) { return loadImg(thumbUrl(s.hotel)); }));
-    var y = 248;
-    var cardH = 166;
+    var cardH = 160;
     for (var i = 0; i < shown.length; i++) {
       var s = shown[i];
       var o = oddsFor(s.hotel);
@@ -406,7 +533,7 @@
       ctx.restore();
 
       // Photo thumbnail
-      var px = 72, py = y + 16, pw = 188, ph = cardH - 32;
+      var px = 72, py = y + 14, pw = 184, ph = cardH - 28;
       ctx.save();
       rrPath(ctx, px, py, pw, ph, 16);
       ctx.clip();
@@ -432,35 +559,35 @@
       // Text
       var tx = px + pw + 24;
       ctx.fillStyle = '#1B1A17';
-      ctx.font = '800 26px Poppins, system-ui, sans-serif';
-      ctx.fillText(String(s.hotel.name).slice(0, 32), tx, y + 60);
+      ctx.font = '800 25px Poppins, system-ui, sans-serif';
+      ctx.fillText(String(s.hotel.name).slice(0, 32), tx, y + 58);
       ctx.fillStyle = '#4A443C';
-      ctx.font = '600 19px Poppins, system-ui, sans-serif';
-      ctx.fillText((s.hotel.location + ', ' + s.hotel.country).slice(0, 42), tx, y + 96);
+      ctx.font = '600 18px Poppins, system-ui, sans-serif';
+      ctx.fillText((s.hotel.location + ', ' + s.hotel.country).slice(0, 42), tx, y + 92);
       ctx.fillStyle = '#C2410C';
-      ctx.font = '800 18px Poppins, system-ui, sans-serif';
-      ctx.fillText(s.rangeLabel + '  ·  ' + s.nights + ' nights', tx, y + 132);
+      ctx.font = '800 17px Poppins, system-ui, sans-serif';
+      ctx.fillText(s.rangeLabel + '  ·  ' + s.nights + ' nights', tx, y + 128);
 
       // Score
       if (o != null) {
         ctx.textAlign = 'right';
         ctx.fillStyle = '#E8501A';
-        ctx.font = '900 46px Poppins, system-ui, sans-serif';
-        ctx.fillText(o + '%', W - 82, y + 94);
+        ctx.font = '900 44px Poppins, system-ui, sans-serif';
+        ctx.fillText(o + '%', W - 82, y + 90);
         ctx.fillStyle = '#C2410C';
         ctx.font = '800 12px Poppins, system-ui, sans-serif';
-        ctx.fillText('STAYODDS', W - 82, y + 114);
+        ctx.fillText('STAYODDS', W - 82, y + 110);
         ctx.textAlign = 'left';
       }
-      y += cardH + 18;
+      y += cardH + 16;
     }
 
     // Footer
     ctx.fillStyle = '#6B6257';
     ctx.font = '700 19px Poppins, system-ui, sans-serif';
-    ctx.fillText('stayodds.com/trips', 56, H - 40);
+    ctx.fillText('stayodds.com/trips', 56, H - 36);
     ctx.textAlign = 'right';
-    ctx.fillText('Real ratings only, nothing made up', W - 56, H - 40);
+    ctx.fillText('Real ratings only, nothing made up', W - 56, H - 36);
     ctx.textAlign = 'left';
 
     var slug = String(trip.name || 'trip').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'trip';
@@ -478,16 +605,43 @@
     }, 'image/png');
   }
 
-  function renderMap(schedule) {
+  var leafletFallbackLoaded = false;
+  function renderMap(schedule, attempt) {
     var mapEl = document.getElementById('tbMap');
-    if (!mapEl || typeof window.L === 'undefined') return;
+    if (!mapEl) return;
+    if (typeof window.L === 'undefined') {
+      if (!leafletFallbackLoaded) {
+        leafletFallbackLoaded = true;
+        var s = document.createElement('script');
+        s.src = 'https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js';
+        s.onload = function () { renderMap(schedule, 1); };
+        document.head.appendChild(s);
+      } else if ((attempt || 0) < 10) {
+        setTimeout(function () { renderMap(schedule, (attempt || 0) + 1); }, 250);
+      }
+      return;
+    }
     var geo = schedule.filter(function (s) { return typeof s.hotel.lat === 'number' && typeof s.hotel.lng === 'number'; });
     if (!map) {
       map = window.L.map(mapEl, { zoomControl: true, scrollWheelZoom: false }).setView([15, 30], 2);
-      window.L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png', {
-        attribution: '&copy; OpenStreetMap &copy; CARTO',
-        maxZoom: 18,
-      }).addTo(map);
+      var carto = window.L.tileLayer(
+        'https://basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png?key=' + CARTO_KEY,
+        {
+          attribution: '&copy; OpenStreetMap &copy; CARTO',
+          maxZoom: 19,
+        }
+      );
+      var fellBack = false;
+      carto.on('tileerror', function () {
+        if (fellBack || !map) return;
+        fellBack = true;
+        try { map.removeLayer(carto); } catch (_) {}
+        window.L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+          attribution: '&copy; OpenStreetMap contributors',
+          maxZoom: 19,
+        }).addTo(map);
+      });
+      carto.addTo(map);
       mapLayerGroup = window.L.layerGroup().addTo(map);
     }
     mapLayerGroup.clearLayers();
@@ -518,7 +672,8 @@
     } else {
       map.fitBounds(window.L.latLngBounds(coords).pad(0.28));
     }
-    setTimeout(function () { if (map) map.invalidateSize(); }, 100);
+    setTimeout(function () { if (map) map.invalidateSize(); }, 120);
+    setTimeout(function () { if (map) map.invalidateSize(); }, 450);
   }
 
   function render() {
@@ -566,15 +721,20 @@
     var estTotal = hasCost ? hSum + tSum : null;
     var startIso = trip.startDate || defaultStartDate(trip.month);
 
-    var currencyPills = CURRENCIES.map(function (c) {
-      var on = activeCurrency === c.code;
-      return '<button type="button" class="tb-m' + (on ? ' on' : '') + '" style="' + (on ? 'background:#1B1A17;border-color:#1B1A17;color:#FFFFFF' : '') + '" data-currency="' + c.code + '">' + esc(c.label) + '</button>';
-    }).join('');
+    var currencySelectHtml =
+      '<label class="tb-select-pill" title="Display currency">💱 <select id="tbCurrencySelect" aria-label="Currency">' +
+      CURRENCIES.map(function (c) {
+        return '<option value="' + c.code + '"' + (activeCurrency === c.code ? ' selected' : '') + '>' + esc(c.label) + '</option>';
+      }).join('') +
+      '</select></label>';
 
-    var monthPills = '<button type="button" class="tb-m' + (!trip.month ? ' on' : '') + '" data-month="0">Any</button>' +
+    var monthSelectHtml =
+      '<label class="tb-select-pill" title="Target travel month">🌤 <select id="tbMonthSelect" aria-label="Travel month">' +
+      '<option value="0"' + (!trip.month ? ' selected' : '') + '>Any month</option>' +
       MONTHS.map(function (m, i) {
-        return '<button type="button" class="tb-m' + (trip.month === i + 1 ? ' on' : '') + '" data-month="' + (i + 1) + '">' + m + '</button>';
-      }).join('');
+        return '<option value="' + (i + 1) + '"' + (trip.month === i + 1 ? ' selected' : '') + '>' + m + '</option>';
+      }).join('') +
+      '</select></label>';
 
     var timelineHtml = !schedule.length
       ? '<div class="tb-empty-stops"><strong>No hotels added yet</strong><p>Click "+ Add Hotels" above to add stays to your route.</p></div>'
@@ -654,17 +814,17 @@
           (avgOdds != null ? '<div class="tb-avg"><strong>' + avgOdds + '%</strong><small>AVG STAYODDS</small></div>' : '') +
         '</div>' +
         '<div class="tb-meta-row">' +
-          '<label class="tb-date-pill">📅 Start: <input type="date" id="tbStartDate" value="' + esc(startIso) + '"/></label>' +
-          '<span class="tb-stat-pill">🌙 ' + schedule.length + ' stops · ' + totalNights + ' nights</span>' +
-          (estTotal != null ? '<span class="tb-stat-pill">💵 Est. ' + fmtMoney(estTotal) + (tSum > 0 ? ' (incl. ' + fmtMoney(tSum) + ' transit)' : '') + '</span>' : '') +
+          '<label class="tb-date-pill">📅 <input type="date" id="tbStartDate" value="' + esc(startIso) + '"/></label>' +
+          monthSelectHtml +
+          currencySelectHtml +
+          '<span class="tb-stat-pill">🌙 ' + schedule.length + ' stops · ' + totalNights + 'n</span>' +
+          (estTotal != null ? '<span class="tb-stat-pill">Est. ' + fmtMoney(estTotal) + '</span>' : '') +
         '</div>' +
-        '<div class="tb-months">' + currencyPills + '</div>' +
-        '<div class="tb-months">' + monthPills + '</div>' +
         '<div class="tb-actions">' +
           '<button type="button" class="tb-btn-primary" id="tbAddHotelsBtn">+ Add Hotels</button>' +
-          '<button type="button" class="tb-btn-deep" style="background:#1B1A17" id="tbShareImgBtn"' + (!schedule.length ? ' disabled' : '') + '>🖼 Share Image</button>' +
-          '<button type="button" class="tb-btn-deep" id="tbCalBtn"' + (!schedule.length ? ' disabled' : '') + '>📅 Save to Calendar (.ics)</button>' +
-          '<button type="button" class="tb-btn-outline" id="tbExportBtn"' + (!schedule.length ? ' disabled' : '') + '>↗ Export Trip</button>' +
+          '<button type="button" class="tb-btn-deep" style="background:#1B1A17" id="tbShareImgBtn"' + (!schedule.length ? ' disabled' : '') + '>🖼 Share Card + Map</button>' +
+          '<button type="button" class="tb-btn-outline" id="tbCalBtn"' + (!schedule.length ? ' disabled' : '') + '>📅 Calendar (.ics)</button>' +
+          '<button type="button" class="tb-btn-outline" id="tbExportBtn"' + (!schedule.length ? ' disabled' : '') + '>↗ Text</button>' +
           '<button type="button" class="tb-btn-outline" id="tbCompareBtn"' + (schedule.length < 2 ? ' disabled' : '') + '>⇄ Compare</button>' +
           '<button type="button" class="tb-btn-icon" id="tbDeleteBtn" title="Delete trip">🗑</button>' +
         '</div>' +
@@ -817,15 +977,23 @@
       });
     }
 
-    document.querySelectorAll('[data-month]').forEach(function (b) {
-      b.addEventListener('click', function () {
-        var m = Number(b.getAttribute('data-month'));
+    var monthSel = document.getElementById('tbMonthSelect');
+    if (monthSel) {
+      monthSel.addEventListener('change', function () {
+        var m = Number(monthSel.value);
         trip.month = m;
         if (m) trip.startDate = defaultStartDate(m);
         saveStore();
         render();
       });
-    });
+    }
+
+    var curSel = document.getElementById('tbCurrencySelect');
+    if (curSel) {
+      curSel.addEventListener('change', function () {
+        setCurrency(curSel.value);
+      });
+    }
 
     var addBtn = document.getElementById('tbAddHotelsBtn');
     if (addBtn) addBtn.addEventListener('click', function () { pickerOpen = true; renderPickerModal(); });

@@ -137,7 +137,7 @@ def write_trips(dist: Path, shell_html: str) -> list[str]:
         count=1,
     )
     head_part = head_part.replace('class="active"', "")
-    head_part = head_part.replace("</head>", TRIPS_CSS + "\n</head>", 1)
+    head_part = head_part.replace("</head>", TRIPS_CSS.replace("</style>", ".tb-select-pill{display:inline-flex;align-items:center;gap:5px;padding:6px 11px;border-radius:999px;background:#FFFFFF;border:1px solid #F2D7C3;font-size:13px;font-weight:800;color:#1B1A17}.tb-select-pill select{border:0;background:transparent;font:inherit;font-weight:800;color:#1B1A17;cursor:pointer;outline:none}\n</style>") + "\n</head>", 1)
 
     # Strip hotels.js from footer so only stayodds-trips.js mounts on /trips/
     foot_part = re.sub(r'<script[^>]*hotels\.js[^>]*></script>', "", foot_part)
@@ -148,7 +148,7 @@ def write_trips(dist: Path, shell_html: str) -> list[str]:
     )
     foot_part = foot_part.replace(
         "</body>",
-        leaflet_tag + '  <script src="/assets/stayodds-trips.js?v=2" defer></script>\n</body>',
+        leaflet_tag + '  <script src="/assets/stayodds-trips.js?v=3" defer></script>\n</body>',
         1,
     )
 
