@@ -133,7 +133,7 @@
     fetchingLive = true;
     var cur = activeCurrency;
     var btn = document.getElementById('tbLiveRatesBtn');
-    if (btn) { btn.disabled = true; btn.textContent = '⚡ Checking live prices…'; }
+    if (btn) { btn.disabled = true; btn.textContent = 'Checking live prices…'; }
 
     // Fetch up to 3 stops concurrently so the trip totals populate rapidly
     var queue = targets.slice();
@@ -791,14 +791,13 @@
 
     var tabsHtml = store.trips.map(function (t) {
       var on = trip && trip.id === t.id;
-      return '<button type="button" class="tb-trip-pill' + (on ? ' on' : '') + '" data-select-trip="' + esc(t.id) + '">🧳 ' + esc(t.name) + ' <span class="tb-cnt">' + (t.hotelIds ? t.hotelIds.length : 0) + '</span></button>';
+      return '<button type="button" class="tb-trip-pill' + (on ? ' on' : '') + '" data-select-trip="' + esc(t.id) + '">' + esc(t.name) + ' <span class="tb-cnt">' + (t.hotelIds ? t.hotelIds.length : 0) + '</span></button>';
     }).join('') + '<button type="button" class="tb-trip-new" id="tbNewTripBtn">+ New Trip</button>';
 
     if (!trip) {
       root.innerHTML =
         '<div class="tb-tabs">' + tabsHtml + '</div>' +
         '<div class="tb-empty">' +
-          '<div class="tb-empty-ico">✈️</div>' +
           '<h2>Start your first luxury itinerary</h2>' +
           '<p>Pick hotels across all ' + allHotels.length.toLocaleString() + ' stays, get live multi-night room pricing, plot them on the route map, add flights or transfers, then save straight to Calendar (.ics).</p>' +
           '<button type="button" class="tb-btn-primary" id="tbEmptyCreateBtn">+ Create Custom Trip</button>' +
@@ -832,14 +831,14 @@
     var hasLiveCapable = schedule.some(function (s) { return Boolean(s.hotel && s.hotel.nuiteeHotelId); });
 
     var currencySelectHtml =
-      '<label class="tb-select-pill" title="Display currency">💱 <select id="tbCurrencySelect" aria-label="Currency">' +
+      '<label class="tb-select-pill" title="Display currency"><select id="tbCurrencySelect" aria-label="Currency">' +
       CURRENCIES.map(function (c) {
         return '<option value="' + c.code + '"' + (activeCurrency === c.code ? ' selected' : '') + '>' + esc(c.label) + '</option>';
       }).join('') +
       '</select></label>';
 
     var monthSelectHtml =
-      '<label class="tb-select-pill" title="Target travel month">🌤 <select id="tbMonthSelect" aria-label="Travel month">' +
+      '<label class="tb-select-pill" title="Target travel month"><select id="tbMonthSelect" aria-label="Travel month">' +
       '<option value="0"' + (!trip.month ? ' selected' : '') + '>Any month</option>' +
       MONTHS.map(function (m, i) {
         return '<option value="' + (i + 1) + '"' + (trip.month === i + 1 ? ' selected' : '') + '>' + m + '</option>';
@@ -861,7 +860,6 @@
             legHtml =
               '<div class="tb-conn"><div class="tb-conn-line"></div>' +
               '<button type="button" class="tb-leg' + (leg ? ' has-leg' : '') + '" data-edit-leg="' + esc(h.id) + '|' + esc(nx.hotel.id) + '">' +
-                '<span class="tb-leg-ico">' + (mo ? mo.emoji : '✈') + '</span>' +
                 '<span class="tb-leg-body">' +
                   (leg && mo
                     ? '<strong>' + esc(mo.label) + ' · ' + esc(h.location) + ' → ' + esc(nx.hotel.location) + '</strong>' +
@@ -875,11 +873,11 @@
           }
           var priceBlock = s.isLive && s.liveRate
             ? '<div class="tb-rate-wrap">' +
-                '<span class="tb-live-pill">⚡ Live · ' + esc(fmtLocal(s.liveRate.total)) + ' (' + s.nights + 'n · ' + esc(fmtLocal(s.liveRate.perNight)) + '/nt' + (s.liveRate.refundable ? ' · Refundable' : '') + ')</span>' +
+                '<span class="tb-live-pill">Live · ' + esc(fmtLocal(s.liveRate.total)) + ' (' + s.nights + 'n · ' + esc(fmtLocal(s.liveRate.perNight)) + '/nt' + (s.liveRate.refundable ? ' · Refundable' : '') + ')</span>' +
                 '<label class="tb-rate-lbl" title="Override nightly rate">' + esc(curSym()) + '<input type="number" min="0" step="25" class="tb-rate-inp" data-rate="' + esc(h.id) + '" value="' + s.liveRate.perNight + '" placeholder="rate"/>/nt</label>' +
               '</div>'
             : '<div class="tb-rate-wrap">' +
-                (fetchingLive && h.nuiteeHotelId ? '<span class="tb-live-pill is-loading">⚡ Checking live rate…</span>' : '<span>Est. ' + (s.costLocal != null ? esc(fmtLocal(s.costLocal)) : '—') + '</span>') + ' · ' +
+                (fetchingLive && h.nuiteeHotelId ? '<span class="tb-live-pill is-loading">Checking live rate…</span>' : '<span>Est. ' + (s.costLocal != null ? esc(fmtLocal(s.costLocal)) : '—') + '</span>') + ' · ' +
                 '<label class="tb-rate-lbl">' + esc(curSym()) + '<input type="number" min="0" step="25" class="tb-rate-inp" data-rate="' + esc(h.id) + '" value="' + (s.rateLocal != null ? s.rateLocal : '') + '" placeholder="rate"/>/nt</label>' +
               '</div>';
 
@@ -917,7 +915,7 @@
     var summaryStrip = [
       schedule.length + ' ' + (schedule.length === 1 ? 'Stop' : 'Stops'),
       totalNights + ' ' + (totalNights === 1 ? 'Night' : 'Nights'),
-      estTotalLocal != null ? (liveCount > 0 ? '⚡ ' : 'Est. ') + fmtLocal(estTotalLocal) : null,
+      estTotalLocal != null ? (liveCount > 0 ? 'Live ' : 'Est. ') + fmtLocal(estTotalLocal) : null,
       avgOdds != null ? avgOdds + '% Avg StayOdds' : null,
     ].filter(Boolean).join(' · ');
 
@@ -931,20 +929,20 @@
           (avgOdds != null ? '<div class="tb-avg"><strong>' + avgOdds + '%</strong><small>AVG STAYODDS</small></div>' : '') +
         '</div>' +
         '<div class="tb-meta-row">' +
-          '<label class="tb-date-pill">📅 <input type="date" id="tbStartDate" value="' + esc(startIso) + '"/></label>' +
+          '<label class="tb-date-pill"><input type="date" id="tbStartDate" value="' + esc(startIso) + '"/></label>' +
           monthSelectHtml +
           currencySelectHtml +
-          '<span class="tb-stat-pill">🌙 ' + schedule.length + ' stops · ' + totalNights + 'n</span>' +
-          (estTotalLocal != null ? '<span class="tb-stat-pill">' + (liveCount > 0 ? '⚡ ' : 'Est. ') + esc(fmtLocal(estTotalLocal)) + '</span>' : '') +
+          '<span class="tb-stat-pill">' + schedule.length + ' stops · ' + totalNights + 'n</span>' +
+          (estTotalLocal != null ? '<span class="tb-stat-pill">' + (liveCount > 0 ? 'Live ' : 'Est. ') + esc(fmtLocal(estTotalLocal)) + '</span>' : '') +
         '</div>' +
         '<div class="tb-actions">' +
           '<button type="button" class="tb-btn-primary" id="tbAddHotelsBtn">+ Add Hotels</button>' +
-          (hasLiveCapable ? '<button type="button" class="tb-btn-live" id="tbLiveRatesBtn"' + (fetchingLive ? ' disabled' : '') + '>' + (fetchingLive ? '⚡ Checking live prices…' : (liveCount > 0 ? '⚡ Refresh Live Prices' : '⚡ Get Live Prices')) + '</button>' : '') +
-          '<button type="button" class="tb-btn-deep" style="background:#1B1A17" id="tbShareImgBtn"' + (!schedule.length ? ' disabled' : '') + '>🖼 Share Card + Map</button>' +
-          '<button type="button" class="tb-btn-outline" id="tbCalBtn"' + (!schedule.length ? ' disabled' : '') + '>📅 Calendar (.ics)</button>' +
-          '<button type="button" class="tb-btn-outline" id="tbExportBtn"' + (!schedule.length ? ' disabled' : '') + '>↗ Text</button>' +
-          '<button type="button" class="tb-btn-outline" id="tbCompareBtn"' + (schedule.length < 2 ? ' disabled' : '') + '>⇄ Compare</button>' +
-          '<button type="button" class="tb-btn-icon" id="tbDeleteBtn" title="Delete trip">🗑</button>' +
+          (hasLiveCapable ? '<button type="button" class="tb-btn-live" id="tbLiveRatesBtn"' + (fetchingLive ? ' disabled' : '') + '>' + (fetchingLive ? 'Checking live prices…' : (liveCount > 0 ? 'Refresh Live Prices' : 'Get Live Prices')) + '</button>' : '') +
+          '<button type="button" class="tb-btn-deep" style="background:#1B1A17" id="tbShareImgBtn"' + (!schedule.length ? ' disabled' : '') + '>Share Card + Map</button>' +
+          '<button type="button" class="tb-btn-outline" id="tbCalBtn"' + (!schedule.length ? ' disabled' : '') + '>Calendar (.ics)</button>' +
+          '<button type="button" class="tb-btn-outline" id="tbExportBtn"' + (!schedule.length ? ' disabled' : '') + '>Text Export</button>' +
+          '<button type="button" class="tb-btn-outline" id="tbCompareBtn"' + (schedule.length < 2 ? ' disabled' : '') + '>Compare</button>' +
+          '<button type="button" class="tb-btn-outline" id="tbDeleteBtn" title="Delete trip">Delete</button>' +
         '</div>' +
         '<div id="tbToast" class="tb-toast" style="display:none"></div>' +
       '</div>' +
@@ -1025,7 +1023,7 @@
     modal.style.display = 'flex';
     document.getElementById('tbLegRoute').textContent = editingLeg.from.location + ' → ' + editingLeg.to.location;
     document.getElementById('tbLegModes').innerHTML = MODES.map(function (m) {
-      return '<button type="button" class="tb-m' + (editingLeg.mode === m.key ? ' on' : '') + '" data-leg-mode="' + m.key + '">' + m.emoji + ' ' + m.label + '</button>';
+      return '<button type="button" class="tb-m' + (editingLeg.mode === m.key ? ' on' : '') + '" data-leg-mode="' + m.key + '">' + m.label + '</button>';
     }).join('');
     document.getElementById('tbLegCarrier').value = editingLeg.carrier || '';
     document.getElementById('tbLegDuration').value = editingLeg.duration || '';
