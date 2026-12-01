@@ -317,12 +317,12 @@ function initMap() {
 }
 
 const AWARD_FILTERS = [
-  { id: "keys", label: "MICHELIN Keys", test: (h) => hasMichelinKey(h) },
-  { id: "stars", label: "MICHELIN-starred restaurant", test: (h) => hasStarRestaurant(h) },
-  { id: "w50", label: "World's 50 Best", test: (h) => hasW50Best(h) },
-  { id: "tl100", label: "T+L World's Best 100", test: (h) => getTLRank(h) != null },
-  { id: "laliste", label: "LA LISTE Top 1000", test: (h) => getLaListeScore(h) != null },
-  { id: "forbes5", label: "Forbes Five-Star", test: (h) => getForbesRank(h) === 5 },
+  { id: "keys", badge: "KEY", tone: "michelin", label: "MICHELIN Keys", test: (h) => hasMichelinKey(h) },
+  { id: "stars", badge: "★", tone: "michelin", label: "MICHELIN Dining", test: (h) => hasStarRestaurant(h) },
+  { id: "w50", badge: "50", tone: "gold", label: "World's 50 Best", test: (h) => hasW50Best(h) },
+  { id: "tl100", badge: "T+L", tone: "ink", label: "T+L Best 100", test: (h) => getTLRank(h) != null },
+  { id: "laliste", badge: "LL", tone: "ink", label: "LA LISTE 1000", test: (h) => getLaListeScore(h) != null },
+  { id: "forbes5", badge: "5★", tone: "gold", label: "Forbes Five-Star", test: (h) => getForbesRank(h) === 5 },
 ];
 
 function applyAwardFilters(list) {
@@ -521,7 +521,7 @@ function renderScopeTabs() {
     const on = state.awards.includes(f.id);
     const cnt = base.filter(f.test).length;
     return cnt || on
-      ? `<button class="scope-pill award-pill ${on ? "active" : ""}" data-award="${f.id}" type="button" aria-pressed="${on}">${on ? "&#10003; " : ""}${escapeHtml(f.label)} (${cnt})</button>`
+      ? `<button class="scope-pill award-pill is-award-tile ${on ? "active" : ""}" data-award="${f.id}" type="button" aria-pressed="${on}"><span class="award-emblem is-${f.tone}">${escapeHtml(f.badge)}</span><span>${escapeHtml(f.label)}</span><span class="award-cnt">${cnt}</span></button>`
       : "";
   }).join("");
   const matchCnt = applyAwardFilters(base).length;
@@ -602,13 +602,26 @@ function renderRegionPills() {
   for (const r of present) {
     if (!ordered.includes(r)) ordered.push(r);
   }
+  const regionBannerMap = {
+    All: "/assets/banners/seychelles.jpg",
+    "Maldives & Indian Ocean": "/assets/banners/maldives.jpg",
+    Asia: "/assets/banners/bali.jpg",
+    "Australia & Pacific": "/assets/banners/bora-bora.jpg",
+  };
   const regions = ["All", ...ordered];
   container.innerHTML = regions
     .map((r) => {
       const cnt = r === "All" ? scoped.length : scoped.filter((h) => h.region === r).length;
-      return `<button class="pill ${state.region === r ? "active" : ""}" data-region="${escapeHtml(
+      const sampleHotel = r === "All" ? null : scoped.find((h) => h.region === r && h.thumbnail);
+      const rawThumb = regionBannerMap[r] || (sampleHotel?.thumbnail ? (sampleHotel.thumbnail.startsWith("http") || sampleHotel.thumbnail.startsWith("/") ? sampleHotel.thumbnail : `/${sampleHotel.thumbnail}`) : "/assets/banners/seychelles.jpg");
+      const shortLbl = r === "All" ? "All Regions" : r.split("&")[0].trim();
+      return `<button class="pill region-story-btn ${state.region === r ? "active" : ""}" data-region="${escapeHtml(
         r
-      )}" role="tab">${escapeHtml(r)} (${cnt})</button>`;
+      )}" role="tab"><span class="region-story-ring"><img class="region-story-thumb" src="${escapeHtml(
+        rawThumb
+      )}" alt="" loading="lazy" /></span><span class="region-story-lbl">${escapeHtml(
+        shortLbl
+      )}</span><span class="region-story-cnt">${cnt}</span></button>`;
     })
     .join("");
 

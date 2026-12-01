@@ -361,4 +361,32 @@ html .site-header .nav-trips-pill:hover,html .site-header .nav-trips-pill.active
 .h2h-arena-card{border-radius:24px!important;border:1px solid #EADFD2!important;box-shadow:0 10px 30px rgba(23,21,19,.05)!important}
 .h2h-date-bar{background:#FAF6F0!important;border:1px solid #EADFD2!important;border-radius:16px!important;padding:10px 14px!important}
 
+/* World Map Page: Dark Espresso Map Cockpit + Circular Destination Storyline */
+.map-search-hero{background:transparent!important;border:0!important;padding:18px 0 8px!important}
+.map-search-hero-inner{background:#1D1916!important;border:1px solid #2E2722!important;border-radius:26px!important;padding:24px 28px!important;color:#FFFFFF!important;box-shadow:0 18px 42px rgba(23,21,19,.14)!important}
+.map-search-title{color:#FFFFFF!important;font-size:clamp(22px,3vw,30px)!important;margin:4px 0 6px!important}
+.map-search-sub{color:rgba(255,255,255,.78)!important;margin:0!important}
+.map-search-hero .discover-prompt-pill{background:rgba(255,255,255,.14)!important;border:1px solid rgba(255,255,255,.22)!important;color:#FFFFFF!important}
+.map-search-hero .discover-prompt-pill:hover{background:rgba(255,255,255,.24)!important}
+.map-toolbar{display:flex;flex-direction:column;gap:12px;align-items:stretch!important}
+#regionPills{display:flex!important;flex-wrap:nowrap!important;overflow-x:auto!important;gap:12px!important;padding:6px 2px 8px!important;scrollbar-width:none}
+#regionPills::-webkit-scrollbar{display:none}
+.pill.region-story-btn{display:inline-flex!important;flex-direction:column!important;align-items:center!important;gap:4px!important;flex:0 0 auto!important;min-width:76px!important;padding:6px 8px!important;border-radius:18px!important;background:transparent!important;border:1.5px solid transparent!important;color:#1B1A17!important;cursor:pointer;transition:transform .15s ease,background .15s ease}
+.pill.region-story-btn:hover{transform:translateY(-2px);background:#FFF4EC!important}
+.pill.region-story-btn.active{background:#FFEFE4!important;border-color:#E8501A!important;color:#1B1A17!important}
+.region-story-ring{width:54px;height:54px;border-radius:50%;padding:2.5px;border:2px solid #DFCFC0;display:inline-flex;align-items:center;justify-content:center;overflow:hidden;background:#FFFFFF}
+.pill.region-story-btn.active .region-story-ring{border-color:#E8501A;border-width:2.5px;box-shadow:0 6px 16px rgba(232,80,26,.24)}
+.region-story-thumb{width:100%;height:100%;border-radius:50%;object-fit:cover}
+.region-story-lbl{font-size:11.5px;font-weight:800;color:#1B1A17;line-height:1.15;white-space:nowrap}
+.region-story-cnt{font-size:10px;font-weight:700;color:#6B6257;line-height:1}
+.pill.region-story-btn.active .region-story-lbl,.pill.region-story-btn.active .region-story-cnt{color:#C2410C}
+.scope-pill.award-pill.is-award-tile{display:inline-flex!important;align-items:center!important;gap:7px!important;padding:6px 12px 6px 6px!important;border-radius:14px!important;background:#FFFFFF!important;border:1px solid #EADFD2!important;color:#1B1A17!important;font-weight:700!important}
+.scope-pill.award-pill.is-award-tile.active{background:#1D1916!important;border-color:#1D1916!important;color:#FFFFFF!important}
+.award-emblem{display:inline-flex;align-items:center;justify-content:center;min-width:28px;height:24px;padding:0 6px;border-radius:8px;font-size:10px;font-weight:900;letter-spacing:.04em;color:#FFFFFF}
+.award-emblem.is-michelin{background:#C8102E}
+.award-emblem.is-gold{background:#B45309}
+.award-emblem.is-ink{background:#1D1916}
+.scope-pill.award-pill.is-award-tile.active .award-emblem.is-ink{background:#E8501A}
+.award-cnt{font-size:11px;font-weight:700;opacity:.68}
+
 
