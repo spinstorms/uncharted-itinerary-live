@@ -73,8 +73,8 @@ html .score-bar-row>.score-bar-track{grid-area:bar;width:100%!important}
 html .score-bar-row>.score-bar-val{grid-area:val;text-align:right}
 /* score badge sits left, clear of the heart */
 html .scorecard-badge-overall{left:12px!important;right:auto!important;max-width:calc(100% - 70px)}
-/* hotel pages: price button quieter than the score (prices live in the last tab) */
-html .so2-actions .check-prices-btn,html .so2-actions .btn-primary.check-prices-btn{background:#FFFFFF!important;color:#1F8A4C!important;border:1.5px solid #BFE3CC!important;box-shadow:none!important}
+/* hotel pages: vibrant ShareCardV2 orange pill CTA */
+html .so2-actions .check-prices-btn,html .so2-actions .btn-primary.check-prices-btn{background:#E8501A!important;color:#FFFFFF!important;border:0!important;border-radius:999px!important;box-shadow:0 6px 16px rgba(232,80,26,.22)!important}
 /* orange title band on every page with a plain title header (same as the map page) */
 html,html body{overflow-x:clip}
 html .so-band{position:relative;isolation:isolate;background:transparent!important;color:#FFFFFF!important;box-shadow:none!important;clip-path:none!important;padding:26px 0 28px!important;margin-bottom:22px!important;border:0!important;border-radius:0!important}
@@ -84,3 +84,16 @@ html .so-band .al-eyebrow,html .so-band .eyebrow{color:#FFE7DA!important}
 html .so-band a.btn,html .so-band .btn{background:#FFFFFF!important;color:#E8501A!important;border-color:#FFFFFF!important}
 html .compare-mode-banner.so-band,html .brands-banner.so-band{background:linear-gradient(135deg,#E8501A 0%,#F2763F 100%)!important;padding:30px 0!important}
 html .compare-mode-banner.so-band::before,html .brands-banner.so-band::before{display:none}
+/* ShareCardV2 editorial parity for Explore, Directory, and Compare VS cards */
+html .tf-card,html .scorecard-card,html .h2h-card{background:#FFEFE4!important;border:1px solid #F2D7C3!important;border-radius:22px!important;box-shadow:0 6px 18px rgba(27,26,23,.05)!important;color:#1B1A17!important}
+html .tf-card:hover,html .scorecard-card:hover{border-color:#E8501A!important;box-shadow:0 12px 26px rgba(232,80,26,.12)!important}
+html .tf-card-media,html .scorecard-media{border-radius:16px!important;overflow:hidden!important}
+html .tf-card-title a,html .scorecard-title,html .h2h-card-head h3{color:#1B1A17!important;font-weight:800!important}
+html .tf-score-badge{background:#FFFFFF!important;border:1px solid #F2D7C3!important;border-radius:999px!important}
+html .tf-score-badge strong{color:#E8501A!important;font-weight:900!important}
+html .tf-card-actions .btn-outline,html .h2h-card .btn-outline{background:#FFFFFF!important;border-color:#F2D7C3!important;border-radius:999px!important;color:#1B1A17!important}
+html .tf-card-actions .btn-primary,html .h2h-card .btn-primary{background:#E8501A!important;border-color:#E8501A!important;border-radius:999px!important;color:#FFFFFF!important}
+html .h2h-odds-strip,html .h2h-metric,html .h2h-status-strip,html .h2h-room-tip-box{background:#FFFFFF!important;border-color:#F2D7C3!important;border-radius:16px!important}
+html .h2h-metric.is-best strong{color:#E8501A!important}
+html .h2h-pick{background:#FFEFE4!important;border:1px solid #F2D7C3!important;border-top:4px solid #E8501A!important;border-radius:22px!important;color:#1B1A17!important}
+html .h2h-card-head img{border-radius:16px!important}
