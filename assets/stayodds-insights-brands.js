@@ -9,15 +9,23 @@
   var general = [].slice.call(wrap.querySelectorAll("section.panel"));
   var css = document.createElement("style");
   css.textContent =
-    ".so-btabs{display:flex;flex-direction:column;gap:8px;margin:2px 0 0;min-width:0;max-width:100%}" +
-    ".so-btabs-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;min-width:0;max-width:100%;padding:2px 2px 4px}" +
-    ".so-btab{flex:none;display:inline-flex;align-items:center;gap:6px;border:1.5px solid var(--line);background:#fff;color:var(--ink);border-radius:999px;padding:8px 13px;font:600 13.5px/1 inherit;cursor:pointer;white-space:nowrap}" +
-    ".so-btab small{font-weight:700;color:var(--muted);font-size:11.5px}" +
-    ".so-btab:hover{border-color:#E8501A}" +
-    ".so-btab[aria-selected=true]{background:#E8501A;border-color:#E8501A;color:#fff}.so-btab[aria-selected=true] small{color:#fff}" +
-    ".so-bsep{width:1px;height:28px;background:var(--line);margin:0 4px}.so-bpicked:empty{display:none}" +
-    ".so-ball{display:inline-flex;align-items:center;gap:6px;border:2px solid #E8501A;background:#fff;color:#C2410C;border-radius:999px;padding:7px 14px;font:700 13.5px/1 inherit;cursor:pointer;white-space:nowrap}" +
-    ".so-ball[aria-expanded=true]{background:#FFF1E8}" +
+    ".so-btabs{display:flex;flex-direction:column;gap:8px;margin:6px 0 6px;min-width:0;max-width:100%}" +
+    ".so-btabs-row{display:flex;flex-wrap:nowrap;overflow-x:auto;gap:12px;align-items:flex-start;min-width:0;max-width:100%;padding:6px 2px 10px;scrollbar-width:none}" +
+    ".so-btabs-row::-webkit-scrollbar{display:none}" +
+    ".so-btab{flex:none;display:inline-flex;flex-direction:column;align-items:center;gap:5px;border:0;background:transparent;color:var(--ink);padding:4px 6px;width:78px;font:700 11.5px/1.2 inherit;cursor:pointer;text-align:center;transition:transform .15s ease}" +
+    ".so-btab:hover{transform:translateY(-2px)}" +
+    ".so-btab-ring{width:58px;height:58px;border-radius:50%;padding:3px;border:2px solid #DFCFC0;background:#FFFFFF;display:flex;align-items:center;justify-content:center;overflow:hidden;box-shadow:0 4px 12px rgba(27,26,23,.06);transition:border-color .15s ease,box-shadow .15s ease}" +
+    ".so-btab-ring.is-all{background:#1D1916;color:#FF8C5A;font-size:20px}" +
+    ".so-btab-ring img{width:42px;height:42px;object-fit:contain;display:block}" +
+    ".so-btab-mono{width:44px;height:44px;border-radius:50%;background:#1D1916;color:#FF8C5A;display:flex;align-items:center;justify-content:center;font:900 13px/1 inherit;letter-spacing:.04em}" +
+    ".so-btab-lbl{display:block;max-width:74px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:#1B1A17;font-weight:700}" +
+    ".so-btab small{font-weight:600;color:var(--muted);font-size:10.5px;line-height:1}" +
+    ".so-btab[aria-selected=true] .so-btab-ring{border-color:#E8501A;border-width:2.5px;box-shadow:0 6px 16px rgba(232,80,26,.25)}" +
+    ".so-btab[aria-selected=true] .so-btab-lbl{color:#E8501A;font-weight:800}" +
+    ".so-bsep{width:1px;height:46px;align-self:center;background:var(--line);margin:0 2px;flex:none}.so-bpicked:empty{display:none}" +
+    ".so-ball{flex:none;display:inline-flex;flex-direction:column;align-items:center;gap:5px;border:0;background:transparent;color:#C2410C;padding:4px 6px;width:78px;font:800 11.5px/1.2 inherit;cursor:pointer;text-align:center}" +
+    ".so-ball-ring{width:58px;height:58px;border-radius:50%;border:2px solid #E8501A;background:#FFEFE4;color:#E8501A;display:flex;align-items:center;justify-content:center;font:900 13px/1 inherit}" +
+    ".so-ball[aria-expanded=true] .so-ball-ring{background:#E8501A;color:#FFFFFF}" +
     ".so-bpanel{background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:0 16px 40px rgba(0,0,0,.12);padding:16px;margin-top:6px}" +
     ".so-bpanel-head{display:flex;gap:10px;align-items:center;justify-content:space-between;margin-bottom:10px}" +
     ".so-bpanel input{flex:1;max-width:360px;border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;font:500 15px inherit}" +
@@ -206,9 +214,55 @@
     fetch(BASE + key + ".json").then(function (r) { return r.json(); }).then(function (d) { render(key, d); },
       function () { view.innerHTML = '<section class="panel"><p class="sub">Couldn’t load this brand. Please try again.</p></section>'; });
   }
+  function logoForKey(k) {
+    var clean = String(k || "").replace(/^group-/, "");
+    var map = {
+      accor: "accor",
+      hilton: "hilton-honors",
+      hyatt: "world-of-hyatt",
+      ihg: "ihg-one-rewards",
+      marriott: "marriott-bonvoy",
+      "four-seasons": "four-seasons",
+      "ritz-carlton": "ritz-carlton",
+      "st-regis": "st-regis",
+      "mandarin-oriental": "mandarin-oriental",
+      aman: "aman",
+      rosewood: "rosewood",
+      bulgari: "bulgari-hotels",
+      "park-hyatt": "park-hyatt",
+      "six-senses": "six-senses",
+      belmond: "belmond",
+      oneandonly: "oneandonly"
+    };
+    return "/assets/brand-logos/" + (map[clean] || clean) + ".png";
+  }
+  function initialsFor(name) {
+    var words = String(name || "").replace(/[^A-Za-z0-9\s&]/g, "").trim().split(/\s+/).filter(Boolean);
+    if (!words.length) return "H";
+    if (words.length === 1) return words[0].slice(0, 2).toUpperCase();
+    return (words[0][0] + words[1][0]).toUpperCase();
+  }
+  function makeRing(key, label) {
+    var ring = document.createElement("span");
+    ring.className = "so-btab-ring" + (key === "all" ? " is-all" : "");
+    if (key === "all") {
+      ring.textContent = "✦";
+      return ring;
+    }
+    var img = document.createElement("img");
+    img.src = logoForKey(key);
+    img.alt = label;
+    img.loading = "lazy";
+    img.onerror = function () {
+      ring.innerHTML = '<span class="so-btab-mono">' + esc(initialsFor(label)) + "</span>";
+    };
+    ring.appendChild(img);
+    return ring;
+  }
   function chip(key, label, count, cls) {
     var b = document.createElement("button"); b.type = "button"; b.className = "so-btab" + (cls ? " " + cls : ""); b.setAttribute("role", "tab");
-    b.textContent = label;
+    b.appendChild(makeRing(key, label));
+    var lbl = document.createElement("span"); lbl.className = "so-btab-lbl"; lbl.textContent = label; b.appendChild(lbl);
     if (count) { var s = document.createElement("small"); s.textContent = count; b.appendChild(s); }
     b.addEventListener("click", function () { closeAll(); select(key, true); });
     btns[key] = b; return b;
@@ -226,7 +280,8 @@
     top.forEach(function (k) { r.appendChild(chip(k, d.tabs[k].name, d.tabs[k].n, "so-btop")); });
     picked = document.createElement("span"); picked.className = "so-bpicked"; r.appendChild(picked);
     allBtn = document.createElement("button"); allBtn.type = "button"; allBtn.className = "so-ball";
-    allBtn.setAttribute("aria-expanded", "false"); allBtn.textContent = "All " + d.order.length + " brands ▾";
+    allBtn.setAttribute("aria-expanded", "false");
+    allBtn.innerHTML = '<span class="so-ball-ring">+' + d.order.length + '</span><span class="so-btab-lbl">All brands</span>';
     r.appendChild(allBtn);
     tabsBox.appendChild(r);
     // the panel: search + every brand in columns
@@ -262,7 +317,7 @@
       setTimeout(function () { searchEl.focus(); }, 30);
     });
     document.addEventListener("keydown", function (e) { if (e.key === "Escape") closeAll(); });
-    document.addEventListener("click", function (e) { if (!panelEl.hidden && !panelEl.contains(e.target) && e.target !== allBtn) closeAll(); });
+    document.addEventListener("click", function (e) { if (!panelEl.hidden && !panelEl.contains(e.target) && !allBtn.contains(e.target)) closeAll(); });
   }
   // a brand that isn't in the row shows as its own chip beside "All N brands" while it's open
   var baseSelect = select;
@@ -271,7 +326,9 @@
       picked.innerHTML = "";
       if (idx && key !== "all" && idx.order.indexOf(key) >= 4 && idx.tabs[key]) {
         var c = document.createElement("button"); c.type = "button"; c.className = "so-btab"; c.setAttribute("aria-selected", "true");
-        c.textContent = idx.tabs[key].name; var sm = document.createElement("small"); sm.textContent = idx.tabs[key].n; c.appendChild(sm);
+        c.appendChild(makeRing(key, idx.tabs[key].name));
+        var lbl = document.createElement("span"); lbl.className = "so-btab-lbl"; lbl.textContent = idx.tabs[key].name; c.appendChild(lbl);
+        var sm = document.createElement("small"); sm.textContent = idx.tabs[key].n; c.appendChild(sm);
         picked.appendChild(c);
       }
     }
