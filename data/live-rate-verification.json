@@ -1,10 +1,10 @@
 {
-  "checkedAt": "2026-11-30T20:16:57Z",
+  "checkedAt": "2026-12-01T10:21:34Z",
   "counts": {
-    "verified": 3340,
-    "unchecked": 104,
+    "verified": 3446,
     "conflict": 5,
-    "mismatch": 5
+    "mismatch": 6,
+    "unchecked": 6
   },
   "mismatch": [
     {
@@ -13,6 +13,22 @@
       "liteapiId": "lp6570093a",
       "liteapiName": "SUJÁN JAWAI - Relais & Chateaux",
       "km": 75.6,
+      "status": "mismatch"
+    },
+    {
+      "id": "hotel-du-palais",
+      "name": "Hôtel du Palais",
+      "liteapiId": "lp86c7c",
+      "liteapiName": "Grand Hôtel Du Palais Royal",
+      "km": 668.6,
+      "status": "mismatch"
+    },
+    {
+      "id": "tourists",
+      "name": "TOURISTS",
+      "liteapiId": "lp657327a9",
+      "liteapiName": "NYC Cozy Private Bedroom with Free Parking & Near Subway - Business & Tourists",
+      "km": 214.3,
       "status": "mismatch"
     },
     {
@@ -32,14 +48,6 @@
       "status": "mismatch"
     },
     {
-      "id": "tourists",
-      "name": "TOURISTS",
-      "liteapiId": "lp657327a9",
-      "liteapiName": "NYC Cozy Private Bedroom with Free Parking & Near Subway - Business & Tourists",
-      "km": 214.3,
-      "status": "mismatch"
-    },
-    {
       "id": "the-ritz-carlton-naples",
       "name": "The Ritz-Carlton, Naples",
       "liteapiId": "lp1e675",
@@ -49,14 +57,6 @@
     }
   ],
   "conflict": [
-    {
-      "id": "soneva-secret-maldives",
-      "name": "Soneva Secret",
-      "liteapiId": "lp65892383",
-      "liteapiName": "Soneva Secret",
-      "km": 8089.4,
-      "status": "conflict"
-    },
     {
       "id": "janu-tokyo",
       "name": "Janu Tokyo",
@@ -82,6 +82,14 @@
       "status": "conflict"
     },
     {
+      "id": "villa-deste-como",
+      "name": "Villa d'Este",
+      "liteapiId": "lp44564",
+      "liteapiName": "Villa d'Este",
+      "km": 336.0,
+      "status": "conflict"
+    },
+    {
       "id": "the-beaumont-hotel",
       "name": "The Beaumont Hotel",
       "liteapiId": "lp87d1a",
@@ -92,267 +100,11 @@
   ],
   "unchecked": [
     {
-      "id": "halekulani-okinawa",
-      "name": "Halekulani Okinawa",
-      "liteapiId": "lp1ca2bf",
-      "liteapiName": "",
-      "km": null,
-      "status": "unchecked"
-    },
-    {
-      "id": "portrait-milano",
-      "name": "Portrait Milano",
-      "liteapiId": "lp6558521f",
-      "liteapiName": "",
-      "km": null,
-      "status": "unchecked"
-    },
-    {
-      "id": "raffles-london-owo",
-      "name": "Raffles London at The OWO",
-      "liteapiId": "lp656d27ab",
-      "liteapiName": "",
-      "km": null,
-      "status": "unchecked"
-    },
-    {
-      "id": "raffles-seychelles",
-      "name": "Raffles Seychelles",
-      "liteapiId": "lp5a001",
-      "liteapiName": "",
-      "km": null,
-      "status": "unchecked"
-    },
-    {
-      "id": "six-senses-zil-pasyon",
-      "name": "Six Senses Zil Pasyon",
-      "liteapiId": "lp97538",
-      "liteapiName": "",
-      "km": null,
-      "status": "unchecked"
-    },
-    {
-      "id": "w-punta-cana-all-inclusive",
-      "name": "W Punta Cana, Adult All-Inclusive",
-      "liteapiId": "lp657348d9",
-      "liteapiName": "",
-      "km": null,
-      "status": "unchecked"
-    },
-    {
-      "id": "borgo-santandrea-amalfi",
-      "name": "Borgo Santandrea",
-      "liteapiId": "lp3cbbc",
-      "liteapiName": "",
-      "km": null,
-      "status": "unchecked"
-    },
-    {
-      "id": "hotel-du-couvent-nice",
-      "name": "Hôtel du Couvent",
-      "liteapiId": "lp656ca52e",
-      "liteapiName": "",
-      "km": null,
-      "status": "unchecked"
-    },
-    {
-      "id": "four-seasons-hotel-las-vegas",
-      "name": "Four Seasons Hotel Las Vegas",
-      "liteapiId": "lp27e6e",
-      "liteapiName": "",
-      "km": null,
-      "status": "unchecked"
-    },
-    {
-      "id": "oberoi-udaivilas",
-      "name": "The Oberoi Udaivilas, Udaipur",
-      "liteapiId": "lp309d5",
-      "liteapiName": "",
-      "km": null,
-      "status": "unchecked"
-    },
-    {
       "id": "bodyholiday-saint-lucia",
       "name": "BodyHoliday Saint Lucia",
       "liteapiId": "lp6557080d",
       "liteapiName": "BodyHoliday - All inclusive",
       "km": 1.0,
-      "status": "unchecked"
-    },
-    {
-      "id": "interalpen-hotel-tyrol",
-      "name": "Interalpen-Hotel Tyrol",
-      "liteapiId": "lp520ad",
-      "liteapiName": "",
-      "km": null,
-      "status": "unchecked"
-    },
-    {
-      "id": "park-hyatt-chennai",
-      "name": "Park Hyatt Chennai",
-      "liteapiId": "lp6653e",
-      "liteapiName": "",
-      "km": null,
-      "status": "unchecked"
-    },
-    {
-      "id": "torel-palace-lisbon",
-      "name": "Torel Palace Lisbon",
-      "liteapiId": "lp6e0aa",
-      "liteapiName": "",
-      "km": null,
-      "status": "unchecked"
-    },
-    {
-      "id": "four-seasons-hotel-shenzhen",
-      "name": "Four Seasons Hotel Shenzhen",
-      "liteapiId": "lp6a5de",
-      "liteapiName": "",
-      "km": null,
-      "status": "unchecked"
-    },
-    {
-      "id": "hotel-capo-la-gala",
-      "name": "Hotel Capo La Gala",
-      "liteapiId": "lpa54be",
-      "liteapiName": "",
-      "km": null,
-      "status": "unchecked"
-    },
-    {
-      "id": "28-degrees-byron-bay",
-      "name": "28 Degrees Byron Bay",
-      "liteapiId": "lp8b62b",
-      "liteapiName": "",
-      "km": null,
-      "status": "unchecked"
-    },
-    {
-      "id": "pendry-san-diego",
-      "name": "Pendry San Diego",
-      "liteapiId": "lp9aa02",
-      "liteapiName": "",
-      "km": null,
-      "status": "unchecked"
-    },
-    {
-      "id": "mandarin-oriental-santiago",
-      "name": "Mandarin Oriental, Santiago",
-      "liteapiId": "lp39ecc",
-      "liteapiName": "",
-      "km": null,
-      "status": "unchecked"
-    },
-    {
-      "id": "decu-downtown",
-      "name": "Decu Downtown",
-      "liteapiId": "lpae18f",
-      "liteapiName": "",
-      "km": null,
-      "status": "unchecked"
-    },
-    {
-      "id": "riggs-washington-dc",
-      "name": "Riggs Washington DC",
-      "liteapiId": "lp25078",
-      "liteapiName": "",
-      "km": null,
-      "status": "unchecked"
-    },
-    {
-      "id": "castell-son-claret",
-      "name": "Castell Son Claret",
-      "liteapiId": "lp6e462",
-      "liteapiName": "",
-      "km": null,
-      "status": "unchecked"
-    },
-    {
-      "id": "byblos-art-hotel-villa-amista",
-      "name": "Byblos Art Hotel Villa Amistà",
-      "liteapiId": "lp65888619",
-      "liteapiName": "",
-      "km": null,
-      "status": "unchecked"
-    },
-    {
-      "id": "la-villa-calvi",
-      "name": "La Villa Calvi",
-      "liteapiId": "lp63a3a",
-      "liteapiName": "",
-      "km": null,
-      "status": "unchecked"
-    },
-    {
-      "id": "van-oys-maastricht-retreat",
-      "name": "Van Oys Maastricht Retreat",
-      "liteapiId": "lp6573b7a8",
-      "liteapiName": "",
-      "km": null,
-      "status": "unchecked"
-    },
-    {
-      "id": "elements-of-byron",
-      "name": "Elements of Byron",
-      "liteapiId": "lp85c89",
-      "liteapiName": "",
-      "km": null,
-      "status": "unchecked"
-    },
-    {
-      "id": "chateau-du-sureau",
-      "name": "Chateau du Sureau",
-      "liteapiId": "lpc6059",
-      "liteapiName": "",
-      "km": null,
-      "status": "unchecked"
-    },
-    {
-      "id": "conversas-de-alpendre",
-      "name": "Conversas de Alpendre",
-      "liteapiId": "lp74e57",
-      "liteapiName": "",
-      "km": null,
-      "status": "unchecked"
-    },
-    {
-      "id": "villa-le-prata-residenza-del-vescovo",
-      "name": "Villa le Prata - Residenza del Vescovo",
-      "liteapiId": "lp6557b215",
-      "liteapiName": "",
-      "km": null,
-      "status": "unchecked"
-    },
-    {
-      "id": "zannier-le-chalet",
-      "name": "Zannier Le Chalet ",
-      "liteapiId": "lp6c158",
-      "liteapiName": "",
-      "km": null,
-      "status": "unchecked"
-    },
-    {
-      "id": "vico-milano",
-      "name": "Vico Milano ",
-      "liteapiId": "lp655766d4",
-      "liteapiName": "",
-      "km": null,
-      "status": "unchecked"
-    },
-    {
-      "id": "villa-deste-como",
-      "name": "Villa d'Este",
-      "liteapiId": "lp65742140",
-      "liteapiName": "Lodge Golf Villa d'Este",
-      "km": 8.8,
-      "status": "unchecked"
-    },
-    {
-      "id": "coworth-park-dorchester-collection",
-      "name": "Coworth Park, Dorchester Collection",
-      "liteapiId": "lp74f7f",
-      "liteapiName": "",
-      "km": null,
       "status": "unchecked"
     },
     {
@@ -364,554 +116,26 @@
       "status": "unchecked"
     },
     {
-      "id": "il-salviatino-firenze",
-      "name": "Il Salviatino Firenze",
-      "liteapiId": "lp4eba2",
-      "liteapiName": "",
-      "km": null,
+      "id": "hacienda-bambusa",
+      "name": "Hacienda Bambusa",
+      "liteapiId": "lp6583dee0",
+      "liteapiName": "Hacienda Bambusa",
+      "km": 9.2,
       "status": "unchecked"
     },
     {
-      "id": "the-hotel-chalet",
-      "name": "The Hotel Chalet",
-      "liteapiId": "lp1a59c",
-      "liteapiName": "",
-      "km": null,
+      "id": "banyan-tree-ringha",
+      "name": "Banyan Tree Ringha",
+      "liteapiId": "lp38693",
+      "liteapiName": "Banyan Tree Ringha",
+      "km": 8.9,
       "status": "unchecked"
     },
     {
-      "id": "hotel-atlantic-hamburg-autograph-collection",
-      "name": "Hotel Atlantic Hamburg, Autograph Collection",
-      "liteapiId": "lp1ab2b",
-      "liteapiName": "",
-      "km": null,
-      "status": "unchecked"
-    },
-    {
-      "id": "campos-polanco",
-      "name": "Campos Polanco",
-      "liteapiId": "lp6557181a",
-      "liteapiName": "",
-      "km": null,
-      "status": "unchecked"
-    },
-    {
-      "id": "desierto-azul",
-      "name": "Desierto Azul",
-      "liteapiId": "lp6557ef63",
-      "liteapiName": "",
-      "km": null,
-      "status": "unchecked"
-    },
-    {
-      "id": "inkaterra-hacienda-urubamba",
-      "name": "Inkaterra Hacienda Urubamba",
-      "liteapiId": "lp86029",
-      "liteapiName": "",
-      "km": null,
-      "status": "unchecked"
-    },
-    {
-      "id": "atemporal-by-andean",
-      "name": "Atemporal by Andean",
-      "liteapiId": "lp978d7",
-      "liteapiName": "",
-      "km": null,
-      "status": "unchecked"
-    },
-    {
-      "id": "galopina",
-      "name": "Galopina",
-      "liteapiId": "lp656b83f5",
-      "liteapiName": "",
-      "km": null,
-      "status": "unchecked"
-    },
-    {
-      "id": "la-reserve-1785-canggu-adults-only",
-      "name": "La Reserve 1785 Canggu - Adults Only",
-      "liteapiId": "lp655897a0",
-      "liteapiName": "",
-      "km": null,
-      "status": "unchecked"
-    },
-    {
-      "id": "epoque",
-      "name": "Epoque",
-      "liteapiId": "lp597f4",
-      "liteapiName": "",
-      "km": null,
-      "status": "unchecked"
-    },
-    {
-      "id": "palazzo-avino",
-      "name": "Palazzo Avino",
-      "liteapiId": "lp71b4b",
-      "liteapiName": "",
-      "km": null,
-      "status": "unchecked"
-    },
-    {
-      "id": "gardena-grodnerhof-hotel-spa",
-      "name": "Gardena Grödnerhof Hotel & Spa",
-      "liteapiId": "lp4454c",
-      "liteapiName": "",
-      "km": null,
-      "status": "unchecked"
-    },
-    {
-      "id": "ansitz-steinbock",
-      "name": "Ansitz Steinbock",
-      "liteapiId": "lpf9379",
-      "liteapiName": "",
-      "km": null,
-      "status": "unchecked"
-    },
-    {
-      "id": "hotel-awa",
-      "name": "Hotel AWA",
-      "liteapiId": "lp977a6",
-      "liteapiName": "",
-      "km": null,
-      "status": "unchecked"
-    },
-    {
-      "id": "hotel-clermont",
-      "name": "Hotel Clermont ",
-      "liteapiId": "lpbda9c",
-      "liteapiName": "",
-      "km": null,
-      "status": "unchecked"
-    },
-    {
-      "id": "sala-samui-choengmon-beach-resort",
-      "name": "SALA Samui Choengmon Beach Resort",
-      "liteapiId": "lp4e9cc",
-      "liteapiName": "",
-      "km": null,
-      "status": "unchecked"
-    },
-    {
-      "id": "palazzo-pascal",
-      "name": "Palazzo Pascal",
-      "liteapiId": "lp8b0b9",
-      "liteapiName": "",
-      "km": null,
-      "status": "unchecked"
-    },
-    {
-      "id": "inkaterra-la-casona",
-      "name": "Inkaterra La Casona",
-      "liteapiId": "lp9a931",
-      "liteapiName": "",
-      "km": null,
-      "status": "unchecked"
-    },
-    {
-      "id": "casa-cipriani-milano",
-      "name": "Casa Cipriani Milano",
-      "liteapiId": "lp656cb360",
-      "liteapiName": "",
-      "km": null,
-      "status": "unchecked"
-    },
-    {
-      "id": "boutiquehotel-weisses-rossl",
-      "name": "Boutiquehotel Weisses Rössl",
-      "liteapiId": "lp46e8d",
-      "liteapiName": "",
-      "km": null,
-      "status": "unchecked"
-    },
-    {
-      "id": "hotel-landhaus-wachtelhof",
-      "name": "Hotel Landhaus Wachtelhof",
-      "liteapiId": "lp6e243",
-      "liteapiName": "",
-      "km": null,
-      "status": "unchecked"
-    },
-    {
-      "id": "hotel-dollenberg",
-      "name": "Hotel Dollenberg",
-      "liteapiId": "lp655a4f6e",
-      "liteapiName": "",
-      "km": null,
-      "status": "unchecked"
-    },
-    {
-      "id": "hotel-pacai",
-      "name": "Hotel Pacai",
-      "liteapiId": "lpd3806",
-      "liteapiName": "",
-      "km": null,
-      "status": "unchecked"
-    },
-    {
-      "id": "the-ritz-carlton-okinawa",
-      "name": "The Ritz-Carlton, Okinawa",
-      "liteapiId": "lp63de7",
-      "liteapiName": "",
-      "km": null,
-      "status": "unchecked"
-    },
-    {
-      "id": "the-lafayette-hotel-and-club",
-      "name": "The LaFayette Hotel and Club",
-      "liteapiId": "lp28156",
-      "liteapiName": "",
-      "km": null,
-      "status": "unchecked"
-    },
-    {
-      "id": "post-hotel-spa",
-      "name": "Post Hotel & Spa",
-      "liteapiId": "lp2a37b",
-      "liteapiName": "",
-      "km": null,
-      "status": "unchecked"
-    },
-    {
-      "id": "golden-rock-resort",
-      "name": "Golden Rock Resort",
-      "liteapiId": "lp6556efda",
-      "liteapiName": "",
-      "km": null,
-      "status": "unchecked"
-    },
-    {
-      "id": "the-idle-rocks",
-      "name": "The Idle Rocks ",
-      "liteapiId": "lp65783e77",
-      "liteapiName": "",
-      "km": null,
-      "status": "unchecked"
-    },
-    {
-      "id": "vermelho-melides",
-      "name": "Vermelho Melides",
-      "liteapiId": "lp656ced25",
-      "liteapiName": "",
-      "km": null,
-      "status": "unchecked"
-    },
-    {
-      "id": "guild-house-philadelphia",
-      "name": "Guild House Philadelphia",
-      "liteapiId": "lp6557ec80",
-      "liteapiName": "",
-      "km": null,
-      "status": "unchecked"
-    },
-    {
-      "id": "the-old-rectory",
-      "name": "The Old Rectory",
-      "liteapiId": "lp656b3740",
-      "liteapiName": "",
-      "km": null,
-      "status": "unchecked"
-    },
-    {
-      "id": "la-co-o-rniche",
-      "name": "La Co(o)rniche",
-      "liteapiId": "lp655a4967",
-      "liteapiName": "",
-      "km": null,
-      "status": "unchecked"
-    },
-    {
-      "id": "waldorf-astoria-helsinki",
-      "name": "Waldorf Astoria Helsinki",
-      "liteapiId": "lp656d9dfc",
-      "liteapiName": "",
-      "km": null,
-      "status": "unchecked"
-    },
-    {
-      "id": "the-lodhi",
-      "name": "The Lodhi",
-      "liteapiId": "lp4be05",
-      "liteapiName": "",
-      "km": null,
-      "status": "unchecked"
-    },
-    {
-      "id": "maximilian",
-      "name": "Maximilian",
-      "liteapiId": "lp74f16",
-      "liteapiName": "",
-      "km": null,
-      "status": "unchecked"
-    },
-    {
-      "id": "hubertus-mountain-refugio-allgau",
-      "name": "HUBERTUS Mountain Refugio Allgäu",
-      "liteapiId": "lp1d588c",
-      "liteapiName": "",
-      "km": null,
-      "status": "unchecked"
-    },
-    {
-      "id": "gibbston-valley-lodge-and-spa",
-      "name": "Gibbston Valley Lodge and Spa",
-      "liteapiId": "lp23377a",
-      "liteapiName": "",
-      "km": null,
-      "status": "unchecked"
-    },
-    {
-      "id": "glenlo-abbey-hotel",
-      "name": "Glenlo Abbey Hotel",
-      "liteapiId": "lp1c688",
-      "liteapiName": "",
-      "km": null,
-      "status": "unchecked"
-    },
-    {
-      "id": "palace-elisabeth-hvar",
-      "name": "Palace Elisabeth Hvar",
-      "liteapiId": "lp3d6eb",
-      "liteapiName": "",
-      "km": null,
-      "status": "unchecked"
-    },
-    {
-      "id": "sofitel-bangkok-sukhumvit",
-      "name": "Sofitel Bangkok Sukhumvit",
-      "liteapiId": "lp4bf89",
-      "liteapiName": "",
-      "km": null,
-      "status": "unchecked"
-    },
-    {
-      "id": "shila",
-      "name": "Shila",
-      "liteapiId": "lp65557e1d",
-      "liteapiName": "",
-      "km": null,
-      "status": "unchecked"
-    },
-    {
-      "id": "ana-intercontinental-appi-kogen-resort",
-      "name": "ANA InterContinental Appi Kogen Resort",
-      "liteapiId": "lp65578c6a",
-      "liteapiName": "",
-      "km": null,
-      "status": "unchecked"
-    },
-    {
-      "id": "intercontinental-tashkent-an-ihg-hotel",
-      "name": "InterContinental Tashkent, an IHG Hotel",
-      "liteapiId": "lp6558af0a",
-      "liteapiName": "",
-      "km": null,
-      "status": "unchecked"
-    },
-    {
-      "id": "broadwick-soho",
-      "name": "Broadwick Soho",
-      "liteapiId": "lp656d262a",
-      "liteapiName": "",
-      "km": null,
-      "status": "unchecked"
-    },
-    {
-      "id": "riad-fes",
-      "name": "Riad Fes",
-      "liteapiId": "lp5e6b2",
-      "liteapiName": "",
-      "km": null,
-      "status": "unchecked"
-    },
-    {
-      "id": "hotel-copernicus",
-      "name": "Hotel Copernicus",
-      "liteapiId": "lp36f36",
-      "liteapiName": "",
-      "km": null,
-      "status": "unchecked"
-    },
-    {
-      "id": "goldene-rose-karthaus",
-      "name": "Goldene Rose Karthaus",
-      "liteapiId": "lp6b09a",
-      "liteapiName": "",
-      "km": null,
-      "status": "unchecked"
-    },
-    {
-      "id": "providence",
-      "name": "Providence",
-      "liteapiId": "lp8c4bf",
-      "liteapiName": "",
-      "km": null,
-      "status": "unchecked"
-    },
-    {
-      "id": "les-deux-tours",
-      "name": "Les Deux Tours",
-      "liteapiId": "lp65783fb3",
-      "liteapiName": "",
-      "km": null,
-      "status": "unchecked"
-    },
-    {
-      "id": "riad-mayfez-suites-spa",
-      "name": "Riad Mayfez Suites & Spa",
-      "liteapiId": "lpe8fce",
-      "liteapiName": "",
-      "km": null,
-      "status": "unchecked"
-    },
-    {
-      "id": "finca-serena-mallorca",
-      "name": "Finca Serena Mallorca",
-      "liteapiId": "lp1c7154",
-      "liteapiName": "",
-      "km": null,
-      "status": "unchecked"
-    },
-    {
-      "id": "sendero-hotel",
-      "name": "Sendero Hotel",
-      "liteapiId": "lp65589ccc",
-      "liteapiName": "",
-      "km": null,
-      "status": "unchecked"
-    },
-    {
-      "id": "palacio-de-los-duques-gran-melia",
-      "name": "Palacio de los Duques, Gran Meliá",
-      "liteapiId": "lp1e32e",
-      "liteapiName": "",
-      "km": null,
-      "status": "unchecked"
-    },
-    {
-      "id": "intercontinental-yokohama-pier-8",
-      "name": "InterContinental Yokohama Pier 8",
-      "liteapiId": "lp2671e4",
-      "liteapiName": "",
-      "km": null,
-      "status": "unchecked"
-    },
-    {
-      "id": "lango-design-hotel-spa",
-      "name": "Lango Design Hotel & Spa",
-      "liteapiId": "lpb82b5",
-      "liteapiName": "",
-      "km": null,
-      "status": "unchecked"
-    },
-    {
-      "id": "pan-pacific-london",
-      "name": "Pan Pacific London",
-      "liteapiId": "lp655717d5",
-      "liteapiName": "",
-      "km": null,
-      "status": "unchecked"
-    },
-    {
-      "id": "square-nine-hotel",
-      "name": "Square Nine Hotel",
-      "liteapiId": "lp5b890",
-      "liteapiName": "",
-      "km": null,
-      "status": "unchecked"
-    },
-    {
-      "id": "vilalara-grand-hotel-algarve",
-      "name": "Vilalara Grand Hotel Algarve",
-      "liteapiId": "lp2c7cb",
-      "liteapiName": "",
-      "km": null,
-      "status": "unchecked"
-    },
-    {
-      "id": "room-mate-helen-berger",
-      "name": "Room Mate Helen Berger",
-      "liteapiId": "lp35affe",
-      "liteapiName": "",
-      "km": null,
-      "status": "unchecked"
-    },
-    {
-      "id": "fasano-las-piedras-punta-del-este",
-      "name": "Fasano Las Piedras Punta Del Este",
-      "liteapiId": "lp59a72",
-      "liteapiName": "",
-      "km": null,
-      "status": "unchecked"
-    },
-    {
-      "id": "ms-collection-aveiro-palacete-valdemouro",
-      "name": "MS Collection Aveiro - Palacete Valdemouro",
-      "liteapiId": "lp656cf05c",
-      "liteapiName": "",
-      "km": null,
-      "status": "unchecked"
-    },
-    {
-      "id": "shangri-la-shougang-park-beijing",
-      "name": "Shangri-La Shougang Park, Beijing",
-      "liteapiId": "lp655762aa",
-      "liteapiName": "",
-      "km": null,
-      "status": "unchecked"
-    },
-    {
-      "id": "hotel-weisses-roessl",
-      "name": "Hotel Weisses Roessl",
-      "liteapiId": "lp3f9cd",
-      "liteapiName": "",
-      "km": null,
-      "status": "unchecked"
-    },
-    {
-      "id": "the-porter-house-hotel-sydney-mgallery",
-      "name": "The Porter House Hotel Sydney - MGallery",
-      "liteapiId": "lp6557d43c",
-      "liteapiName": "",
-      "km": null,
-      "status": "unchecked"
-    },
-    {
-      "id": "sri-panwa-phuket-luxury-pool-villa-hotel",
-      "name": "Sri Panwa Phuket Luxury Pool Villa Hotel",
-      "liteapiId": "lp3ca2c",
-      "liteapiName": "",
-      "km": null,
-      "status": "unchecked"
-    },
-    {
-      "id": "citizen-house-hotel",
-      "name": "Citizen House Hotel",
-      "liteapiId": "lp65865af1",
-      "liteapiName": "",
-      "km": null,
-      "status": "unchecked"
-    },
-    {
-      "id": "birkenhead-house",
-      "name": "Birkenhead House",
-      "liteapiId": "lp6556dd1d",
-      "liteapiName": "",
-      "km": null,
-      "status": "unchecked"
-    },
-    {
-      "id": "sextantio-le-grotte-della-civita",
-      "name": "Sextantio Le Grotte della Civita",
-      "liteapiId": "lp562ef",
-      "liteapiName": "",
-      "km": null,
-      "status": "unchecked"
-    },
-    {
-      "id": "locanda-rossa",
-      "name": "Locanda Rossa",
-      "liteapiId": "lp5ca0f",
-      "liteapiName": "",
+      "id": "the-leela-palace-bengaluru-garden-city-s-only-modern-palace-hotel",
+      "name": "The Leela Palace Bengaluru - Garden City's Only Modern Palace Hotel",
+      "liteapiId": "lp3084c",
+      "liteapiName": "The Leela Palace Bengaluru",
       "km": null,
       "status": "unchecked"
     },
