@@ -1943,6 +1943,7 @@ def render_seo_page(
               <a class="btn btn-outline" href="../../compare/?a={esc(slug)}">Compare</a>
               <button type="button" class="btn btn-outline shortlist-btn" data-shortlist-id="{esc(slug)}" data-resort-name="{esc(h['name'])}" aria-pressed="false">&#9825; Save</button>
               <button type="button" class="btn btn-outline" id="shareHotelCardBtn">{ICO_CAM} Share Card</button>
+              <a class="btn btn-outline" href="/insights/">&#128202; Insights</a>
             </div>
           </div>"""
 
