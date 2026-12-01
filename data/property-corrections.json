@@ -148,7 +148,14 @@
       "region": "Australia & Pacific"
     },
     "park-hyatt-maldives": {
-      "region": "Maldives & Indian Ocean"
+      "region": "Maldives & Indian Ocean",
+      "brand": "Park Hyatt"
+    },
+    "bulgari-resort-bali": {
+      "brand": "Bulgari"
+    },
+    "bulgari-resort-dubai": {
+      "brand": "Bulgari"
     },
     "singita-kruger": {
       "region": "Africa"
