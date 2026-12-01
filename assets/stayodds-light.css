@@ -54,13 +54,19 @@ html .so-band .al-eyebrow,html .so-band .eyebrow,html .map-search-hero .map-sear
 html .so-band p,html .map-search-hero .map-search-sub{color:var(--so-ink-2)!important}
 html .so-band a.btn,html .so-band .btn{background:var(--so-coral)!important;color:#FFFFFF!important;border-color:var(--so-coral)!important;border-radius:999px!important;font-weight:800!important}
 
-/* Home Hero: Full-Width Edge-to-Edge Banner + Airbnb Search Pill */
+/* Home Hero: Clean Minimal Editorial Banner + Prominent Trip Planner CTA */
 html .discover-hero-section{background:transparent!important;padding:0!important;margin:0!important;width:100%!important}
-html .discover-hero-canvas{max-width:none!important;width:100%!important;margin:0!important;border-radius:0!important;overflow:hidden!important;box-shadow:none!important}
-html .hero-bg-scrim{background:linear-gradient(rgba(20,14,10,.14) 0%,rgba(20,14,10,.16) 45%,rgba(20,14,10,.52) 100%)!important}
+html .discover-hero-canvas{max-width:none!important;width:100%!important;margin:0!important;border-radius:0!important;overflow:hidden!important;box-shadow:none!important;min-height:420px!important}
+html .discover-hero-inner{padding-top:38px!important;padding-bottom:36px!important}
+html .discover-hero-title{margin-bottom:14px!important}
+html .hero-bg-scrim{background:linear-gradient(rgba(20,14,10,.16) 0%,rgba(20,14,10,.18) 45%,rgba(20,14,10,.54) 100%)!important}
 html .discover-hero-section h1,html .discover-hero-section p{text-shadow:0 2px 14px rgba(15,10,6,.45)}
 html .discover-prompt-pill{background:rgba(255,255,255,.92)!important;color:var(--so-ink)!important;border:1px solid rgba(255,255,255,.65)!important;border-radius:999px!important;text-shadow:none!important;font-weight:700!important}
 html .discover-prompt-pill:hover{background:var(--so-apricot)!important;color:var(--so-deep)!important}
+html .discover-mode-link.is-trip-hero-cta{background:var(--so-coral)!important;color:#FFFFFF!important;border:1px solid rgba(255,255,255,.45)!important;border-radius:999px!important;padding:9px 18px!important;font-weight:800!important;box-shadow:0 6px 18px rgba(232,80,26,.35)!important;text-decoration:none!important}
+html .discover-mode-link.is-trip-hero-cta:hover{background:var(--so-deep)!important;color:#FFFFFF!important}
+html #consensusGrid{display:grid!important;grid-template-columns:repeat(auto-fill,minmax(320px,1fr))!important;gap:18px!important;align-items:stretch!important}
+html #consensusGrid>.tier-divider,html #consensusGrid>.leaderboard-pager,html #consensusGrid>.directory-pager{grid-column:1 / -1!important}
 
 /* Footer */
 html .site-footer{background:var(--so-apricot)!important;color:var(--so-ink)!important;border-top:1px solid var(--so-line)}

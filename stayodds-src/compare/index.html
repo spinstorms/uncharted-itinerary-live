@@ -129,17 +129,14 @@
     <section class="discover-hero-section" id="discoverHeroSection">
       <div class="discover-hero-canvas" style="--hero-bg: url('../assets/banners/maldives.jpg');" data-hero-rotate="1" data-hero-base="../assets/banners/" data-hero-start="0">
         <div class="container discover-hero-inner">
-          <div class="discover-hero-eyebrow" id="consensusSummaryStat">1118 Verified Luxury Hotels &bull; 36 Uncharted YouTube Stays</div>
-          <h1 class="discover-hero-title">Where should you stay next?</h1>
-          <p class="discover-hero-sub">
-            Describe your ideal trip in plain English &mdash; get instant summaries, best weather months, and specific rooms to book.
-          </p>
+          <div class="discover-hero-eyebrow" id="consensusSummaryStat">3,967 Verified Luxury Hotels</div>
+          <h1 class="discover-hero-title">Where to next?</h1>
 
           <div class="discover-search-shell" id="smartTripFinderBar">
             <form class="discover-search-form" id="smartTripForm" autocomplete="off">
               <div class="discover-search-input-wrap">
                 <svg class="discover-search-ico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7.5"/><line x1="20.5" y1="20.5" x2="16.35" y2="16.35"/></svg>
-                <input type="text" id="smartTripInput" class="discover-search-input" placeholder="Try &ldquo;Sunny Caribbean in January&rdquo;, &ldquo;Canary Islands under £500&rdquo;, or any hotel name&hellip;" aria-label="Describe your ideal hotel or trip in plain English" />
+                <input type="text" id="smartTripInput" class="discover-search-input" placeholder="Sunny Caribbean in Jan, Maldives overwater, Tokyo&hellip;" aria-label="Describe your ideal hotel or trip in plain English" />
                 <button type="button" id="smartTripClearBtn" class="discover-search-clear" aria-label="Clear search" hidden>&times;</button>
               </div>
               <button type="submit" class="btn btn-primary discover-search-submit">Find Hotels</button>
@@ -147,8 +144,7 @@
 
             <div class="discover-prompts-row" aria-label="Popular trip ideas">
               <button type="button" class="discover-prompt-pill" data-trip-prompt="I want to stay in the Caribbean in sunny weather in January">Caribbean in January</button>
-              <button type="button" class="discover-prompt-pill" data-trip-prompt="Canary Islands winter sun under £500">Canary Islands under &pound;500</button>
-              <button type="button" class="discover-prompt-pill" data-trip-prompt="Adults-only island resort in Maldives in February">Adults-only Maldives</button>
+              <button type="button" class="discover-prompt-pill" data-trip-prompt="Adults-only island resort in Maldives in February">Maldives Overwater</button>
               <button type="button" class="discover-prompt-pill" data-trip-prompt="Top 50 luxury hotels in Japan">Top 50 in Japan</button>
               <button type="button" class="discover-prompt-pill" data-trip-prompt="Family beach resort in Bali in July">Bali in July</button>
             </div>
@@ -157,62 +153,55 @@
           </div>
 
           <div class="discover-quick-nav">
+            <a class="discover-mode-link is-trip-hero-cta" href="../trips/">
+              Multi-Hotel Trip Planner &rarr;
+            </a>
             <button type="button" class="discover-mode-link" id="heroSwitchToCompareBtn">
-              <svg class="so-ico" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="7.5" height="16" rx="1.8"/><rect x="13.5" y="4" width="7.5" height="16" rx="1.8"/></svg>
-              Compare Hotels Head-to-Head &rarr;
+              Compare Head-to-Head &rarr;
             </button>
             <a class="discover-mode-link" href="../hotels/" id="heroOpenMapLink">
-              <svg class="so-ico" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="2.75"/></svg>
-              Explore All 1118 on World Map &rarr;
+              3D &amp; World Map &rarr;
             </a>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Prominent Home Page Feature: Multi-Hotel Trip Planner with Live Pricing -->
+    <!-- Sleek Compact Home Trip Planner Strip -->
     <section class="home-trip-feature-section" id="homeTripPlannerFeature">
       <div class="container">
         <div class="htf-card">
           <div class="htf-copy">
-            <span class="htf-eyebrow">NEW &bull; INTERACTIVE TRIP PLANNER</span>
-            <h2 class="htf-title">Build your multi-hotel route with live pricing</h2>
+            <span class="htf-eyebrow">TRIP PLANNER</span>
+            <h2 class="htf-title">Plan multi-hotel trips with live pricing</h2>
             <p class="htf-sub">
-              String together luxury hotels across one itinerary, check live multi-night room rates in GBP, EUR or USD, plot every transfer on an interactive route map, and export a Share Card + Map or Calendar (.ics).
+              String together luxury hotels, check live nightly rates in GBP, EUR or USD, map your route, and export a Share Card + Map.
             </p>
-            <div class="htf-pills">
-              <span class="htf-pill">Live Multi-Night Prices</span>
-              <span class="htf-pill">Interactive Route Map</span>
-              <span class="htf-pill">GBP &middot; EUR &middot; USD</span>
-              <span class="htf-pill">Share Card + Map</span>
-              <span class="htf-pill">Calendar (.ics)</span>
-            </div>
             <div class="htf-cta-row">
               <a class="btn btn-primary htf-primary-btn" href="../trips/">Open Trip Planner &rarr;</a>
-              <span class="htf-note">Free &middot; Saves automatically in your browser</span>
             </div>
           </div>
 
           <div class="htf-starters">
-            <div class="htf-starters-label">1-CLICK STARTER ROUTES</div>
+            <div class="htf-starters-label">1-TAP STARTER ROUTES</div>
             <a class="htf-starter-card" href="../trips/?starter=thailand">
               <div>
                 <strong>Thailand Escape</strong>
-                <span>Jan &middot; 3 top-rated stays across Bangkok, Samui &amp; Phuket</span>
+                <span>Bangkok &middot; Koh Samui &middot; Phuket</span>
               </div>
               <em>Launch &rarr;</em>
             </a>
             <a class="htf-starter-card" href="../trips/?starter=maldives">
               <div>
                 <strong>Maldives Luxury</strong>
-                <span>Feb &middot; 3 overwater &amp; island villas with live pricing</span>
+                <span>3 overwater &amp; island villas</span>
               </div>
               <em>Launch &rarr;</em>
             </a>
             <a class="htf-starter-card" href="../trips/?starter=japan">
               <div>
                 <strong>Japan Highlights</strong>
-                <span>Oct &middot; 3 flagship hotels across Kyoto &amp; Tokyo</span>
+                <span>Kyoto &amp; Tokyo flagships</span>
               </div>
               <em>Launch &rarr;</em>
             </a>
@@ -666,6 +655,6 @@
 
   <script src="../assets/stayodds-feedback.js?v=4" defer></script>
   <script src="../assets/stayodds-video.js?v=2" defer></script>
-  <script type="module" src="../assets/compare.js?v=34"></script>
+  <script type="module" src="../assets/compare.js?v=35"></script>
 </body>
 </html>

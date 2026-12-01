@@ -717,25 +717,30 @@ function renderH2HCard(h, allCompared) {
     : "";
 
   return `
-    <article class="h2h-card ${trackCls}" data-resort-name="${escapeHtml(h.name)}">
-      <div class="h2h-card-head">
-        <span class="yt-media"><img src="${escapeHtml(resolveThumb(h.thumbnail))}" alt="${escapeHtml(h.name)}" decoding="async" />${ytOverlay(h, "mini")}</span>
-        <div>
-          <span class="tag ${o.scoreTrack === "verified" ? "tag-accent" : "tag-slate"}">${escapeHtml(o.scoreTrackLabel)}</span>
-          <h3><a class="consensus-title-link" href="${getSeoHref(h)}">${escapeHtml(h.name)}</a></h3>
-          <div class="scorecard-location">${escapeHtml(h.location)}, ${escapeHtml(h.country)}${h.brand && !/^independent$/i.test(h.brand) ? ` &bull; ${escapeHtml(h.brand)}` : ""}</div>
+    <article class="h2h-card so-opt-a-card ${trackCls}" data-resort-name="${escapeHtml(h.name)}">
+      <div class="so-opt-a-head">
+        <div class="so-opt-a-score">
+          <strong class="so-opt-a-pct">${o.greatStayOdds != null ? `${o.greatStayOdds}%` : "★"}</strong>
+          <span class="so-opt-a-lbl">${escapeHtml(o.scoreTrack === "verified" ? "VERIFIED" : "STAYODDS")}</span>
+        </div>
+        <div class="so-opt-a-id">
+          <h3 class="tf-card-title"><a class="consensus-title-link" href="${getSeoHref(h)}">${escapeHtml(h.name)}</a></h3>
+          <div class="tf-card-meta">${escapeHtml(h.location)}, ${escapeHtml(h.country)}${h.brand && !/^independent$/i.test(h.brand) ? ` &bull; ${escapeHtml(h.brand)}` : ""}</div>
         </div>
       </div>
 
-      <div class="h2h-odds-strip">
-        <div class="odds-big">
-          <strong>${o.greatStayOdds != null ? `${o.greatStayOdds}%` : o.officialAwards.length ? "Awarded" : "Open"}</strong>
-          <span>${escapeHtml(o.scoreTrack === "verified" ? "★ Uncharted Verified" : o.marketSourceCount === 1 ? "StayOdds • 1 Source" : o.marketSourceCount >= 2 ? `StayOdds • ${o.marketSourceCount} Sources` : "StayOdds")}</span>
-        </div>
-        <div class="index-big">
-          <strong>${escapeHtml(o.founderVsMarketDelta != null ? `${o.founderVsMarketDelta > 0 ? "+" : ""}${o.founderVsMarketDelta} pts` : o.opinionGap.deltaLabel)}</strong>
-          <span>${o.firstHand ? "Uncharted vs Consensus" : "Opinion Gap"}</span>
-        </div>
+      <div class="so-opt-a-photo">
+        <a href="${getSeoHref(h)}">
+          <img src="${escapeHtml(resolveThumb(h.thumbnail))}" alt="${escapeHtml(h.name)}" decoding="async" />
+        </a>
+        ${ytOverlay(h, "mini")}
+      </div>
+
+      <div class="so-opt-a-pills">
+        ${o.verifiedGuest ? `<span class="so-opt-a-pill"><b>${o.verifiedGuest.rating.toFixed(1)}/${o.verifiedGuest.scale}</b> Guests</span>` : ""}
+        ${o.personalScoreLabel ? `<span class="so-opt-a-pill is-deep">Our Stay <b>${escapeHtml(o.personalScoreLabel)}</b></span>` : `<span class="so-opt-a-pill is-deep">${escapeHtml(o.scoreTrackLabel)}</span>`}
+        ${o.officialAwards?.[0]?.label ? `<span class="so-opt-a-pill is-deep">${escapeHtml(o.officialAwards[0].label)}</span>` : ""}
+        ${o.founderVsMarketDelta != null ? `<span class="so-opt-a-pill">${o.founderVsMarketDelta > 0 ? "+" : ""}${o.founderVsMarketDelta} pts vs Consensus</span>` : ""}
       </div>
 
       ${
@@ -1873,77 +1878,60 @@ function renderLeaderboard() {
           .filter(Boolean)
           .join("");
 
+        const guestPill = o.verifiedGuest
+          ? `<span class="so-opt-a-pill"><b>${o.verifiedGuest.rating.toFixed(1)}/${o.verifiedGuest.scale}</b> Guests</span>`
+          : "";
+        const stayOrCriticPill = o.personalScoreLabel
+          ? `<span class="so-opt-a-pill is-deep">Our Stay <b>${escapeHtml(o.personalScoreLabel)}</b></span>`
+          : `<span class="so-opt-a-pill is-deep">${escapeHtml(o.scoreTrackLabel)}</span>`;
+        const weatherPill = `<span class="so-opt-a-pill" title="${escapeHtml(climate.reason)}">Best: ${escapeHtml(climate.label)}</span>`;
+        const awardPill = o.officialAwards?.[0]?.label
+          ? `<span class="so-opt-a-pill is-deep">${escapeHtml(o.officialAwards[0].label)}</span>`
+          : "";
+        const pricePill = priceInfo.label
+          ? `<span class="so-opt-a-pill is-deep">${escapeHtml(priceInfo.label)}</span>`
+          : "";
+
         return `${dividerHtml}
-          <article class="consensus-row-card ${trackCls}" data-resort-name="${escapeHtml(h.name)}">
-            <div class="consensus-rank-col">
-              <span class="consensus-rank-num">#${i + 1}</span>
-              <div class="consensus-chance-ring ${trackCls}">
-                <strong>${o.greatStayOdds != null ? `${o.greatStayOdds}%` : o.officialAwards.length ? "Award" : "Open"}</strong>
-                <span>${o.scoreTrack === "verified" ? "Verified" : "StayOdds"}</span>
+          <article class="tf-card so-opt-a-card so-dir-sharecard ${trackCls}" data-resort-name="${escapeHtml(h.name)}">
+            <div class="so-opt-a-head">
+              <div class="so-opt-a-score">
+                <strong class="so-opt-a-pct">${o.greatStayOdds != null ? `${o.greatStayOdds}%` : "★"}</strong>
+                <span class="so-opt-a-lbl">#${i + 1} &middot; ${o.scoreTrack === "verified" ? "VERIFIED" : "STAYODDS"}</span>
               </div>
-              <div class="consensus-index-chip">
-                ${
-                  o.personalScoreLabel
-                    ? `<strong>${escapeHtml(o.personalScoreLabel)}</strong> Uncharted`
-                    : o.marketSourceCount > 0
-                    ? `<strong>${o.marketSourceCount}</strong> source${o.marketSourceCount === 1 ? "" : "s"}`
-                    : o.officialAwards.length
-                    ? `<strong>${o.officialAwards.length}</strong> award${o.officialAwards.length === 1 ? "" : "s"}`
-                    : "Live Google"
-                }
+              <div class="so-opt-a-id">
+                <h3 class="tf-card-title">
+                  <a class="consensus-title-link" href="${getSeoHref(h)}">${escapeHtml(h.name)}</a>
+                </h3>
+                <div class="tf-card-meta">
+                  <span>${escapeHtml(h.location)}, ${escapeHtml(h.country)}${h.brand && !/^independent$/i.test(h.brand) ? ` &middot; ${escapeHtml(h.brand)}` : ""}</span>
+                </div>
               </div>
+              <button type="button" class="so-opt-a-heart shortlist-btn" data-shortlist-id="${escapeHtml(h.id)}" data-shortlist-icon-only="1" data-resort-name="${escapeHtml(h.name)}" aria-label="Save ${escapeHtml(h.name)} to shortlist" aria-pressed="false" title="Save to shortlist">&#9825;</button>
             </div>
 
-            <div class="consensus-main-col">
-              <div class="meta-line">
-                <span class="tag ${o.scoreTrack === "verified" ? "tag-accent" : "tag-slate"}">${escapeHtml(o.scoreTrackLabel)}</span>
-                ${
-                  o.founderVsMarketLabel
-                    ? `<span class="founder-delta-pill ${deltaToneCls}">${escapeHtml(o.founderVsMarketLabel)}</span>`
-                    : ""
-                }
-                ${secondaryTopBadge}
-                ${priceInfo.label ? `<span class="price-chip-indicative">${escapeHtml(priceInfo.label)}</span>` : ""}
-                <span>${escapeHtml(h.location)}, ${escapeHtml(h.country)}</span>
+            <div class="tf-card-media so-opt-a-photo">
+              <a href="${getSeoHref(h)}">
+                <img src="${escapeHtml(resolveThumb(h.thumbnail))}" alt="${escapeHtml(h.name)}" loading="lazy" decoding="async" />
+              </a>
+              ${ytOverlay(h)}
+            </div>
+
+            <div class="tf-card-body so-opt-a-body">
+              <div class="so-opt-a-pills">
+                ${guestPill}
+                ${stayOrCriticPill}
+                ${weatherPill}
+                ${awardPill}
+                ${pricePill}
               </div>
 
-              <h3 class="consensus-title">
-                <a class="consensus-title-link" href="${getSeoHref(h)}">${escapeHtml(h.name)}</a>
-              </h3>
-
-              <div class="card-quick-summary">
-                <p class="card-qs-text"><strong>${I("sparkles")} Summary:</strong> ${escapeHtml(summary.paragraph)}</p>
-                ${
-                  summary.roomTip
-                    ? `<p class="card-qs-room"><strong>${I("bed")} ${escapeHtml(summary.roomTip.label)}:</strong> ${escapeHtml(summary.roomTip.text)}</p>`
-                    : ""
-                }
-              </div>
-
-              <div class="three-pillar-strip is-three-col">
-                <div class="pillar-box is-ours">
-                  <small>${o.firstHand ? "Uncharted Stay (70%)" : "Uncharted Channel"}</small>
-                  <strong>${
-                    o.personalScoreLabel
-                      ? escapeHtml(o.personalScoreLabel)
-                      : o.visited
-                      ? h.coverageType === "Short Tour"
-                        ? "Short Tour"
-                        : "Filmed Video"
-                      : "Not Filmed"
-                  }</strong>
-                </div>
-                <div class="pillar-box is-critics">
-                  ${criticBoxHtml}
-                </div>
-                <div class="pillar-box is-google">
-                  <small>Guest Reviews${o.marketOdds != null && o.firstHand ? ` · Cons ${o.marketOdds}%` : ""}</small>
-                  <strong>${o.verifiedGuest ? `${o.verifiedGuest.rating.toFixed(1)} / ${o.verifiedGuest.scale}` : "Open Breakdown"}</strong>
-                </div>
+              <div class="tf-summary-box">
+                <p class="tf-summary-lead">${escapeHtml(summary.headline || summary.paragraph)}</p>
               </div>
 
               <details class="card-details-expander">
-                <summary>Details, Perks &amp; Sources &#9662;</summary>
+                <summary>More details &amp; sources &#9662;</summary>
                 <div class="card-details-body">
                   <div class="meta-line" style="margin-bottom:8px;">${secondaryMetaPills}</div>
                   ${keyFactChips ? `<div class="card-key-facts-strip" style="margin-bottom:8px;">${keyFactChips}</div>` : ""}
@@ -1956,26 +1944,11 @@ function renderLeaderboard() {
                   </div>
                 </div>
               </details>
-            </div>
 
-            <div class="consensus-cta-col">
-              <div class="consensus-thumb-wrap">
-                <a href="${getSeoHref(h)}">
-                  <img class="consensus-thumb" src="${escapeHtml(resolveThumb(h.thumbnail))}" alt="${escapeHtml(h.name)}" loading="lazy" decoding="async" />
-                </a>
-                ${ytOverlay(h)}
-                <button type="button" class="card-heart-fab shortlist-btn" data-shortlist-id="${escapeHtml(h.id)}" data-shortlist-icon-only="1" data-resort-name="${escapeHtml(h.name)}" aria-label="Save ${escapeHtml(h.name)} to shortlist" aria-pressed="false" title="Save to shortlist">&#9825;</button>
-              </div>
-              <a class="btn btn-primary" href="${getSeoHref(h)}">Full Breakdown &rarr;</a>
-              ${
-                reviewHref
-                  ? `${ytWatchBtn(h, `${isShortOnly ? "Watch Short" : "Watch Review"}`)}`
-                  : ""
-              }
-              ${checkPricesBtn(h)}
-              <div style="display:flex;gap:6px;">
-                <button type="button" class="btn btn-outline shortlist-btn" style="flex:1;padding:6px 8px;font-size:12px;" data-shortlist-id="${escapeHtml(h.id)}" data-shortlist-compact="1" data-resort-name="${escapeHtml(h.name)}" aria-pressed="false">&#9825; Save</button>
-                <button class="copy-link-btn" style="flex:1;" data-compare-id="${escapeHtml(h.id)}" type="button">VS &uarr;</button>
+              <div class="tf-card-actions" style="display:flex;flex-wrap:wrap;gap:6px;align-items:center;">
+                <a class="btn btn-primary" href="${getSeoHref(h)}" style="font-size:12.5px;padding:8px 13px;">Full Breakdown &rarr;</a>
+                <button class="btn btn-outline" style="font-size:12.5px;padding:8px 12px;" data-compare-id="${escapeHtml(h.id)}" type="button">Compare VS</button>
+                ${checkPricesBtn(h, true)}
               </div>
             </div>
           </article>
