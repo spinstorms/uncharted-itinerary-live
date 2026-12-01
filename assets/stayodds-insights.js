@@ -144,7 +144,8 @@ const BRAND_PARENT_GROUP = {
   "Courtyard by Marriott": "Marriott Bonvoy",
   "Element by Westin": "Marriott Bonvoy",
   "Tribute Portfolio": "Marriott Bonvoy",
-  // Note: Bulgari Hotels does NOT participate in Marriott Bonvoy points/status.
+  "Bulgari Hotels": "Marriott Bonvoy", // Part of Marriott group AND its own separate category (pointsProgram stays null below)
+  "Bulgari": "Marriott Bonvoy",
   "Park Hyatt": "World of Hyatt",
   "Alila": "World of Hyatt",
   "Andaz": "World of Hyatt",
