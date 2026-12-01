@@ -339,5 +339,11 @@ html .site-header .nav-trips-pill:hover,html .site-header .nav-trips-pill.active
   .discover-hero-canvas.is-editorial-v1::before{background:linear-gradient(180deg,rgba(14,16,20,.68) 0%,rgba(14,16,20,.56) 55%,rgba(14,16,20,.78) 100%)!important}
   .hero-v1-top-row{margin-bottom:18px}
 }
+.h2h-matchups-drawer{background:#FFFFFF;border:1px solid #E6D8C8;border-radius:16px;padding:10px 15px;margin-bottom:12px}
+.h2h-matchups-summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px;cursor:pointer;font-size:13px;font-weight:700;color:#4A443C}
+.h2h-matchups-summary::-webkit-details-marker{display:none}
+.h2h-matchups-toggle{color:#E8501A;font-weight:800;white-space:nowrap}
+.h2h-matchups-drawer[open] .h2h-matchups-summary{margin-bottom:10px}
+.h2h-matchups-drawer[open] .h2h-matchups-toggle{opacity:.75}
 
 
