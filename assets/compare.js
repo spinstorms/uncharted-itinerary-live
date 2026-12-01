@@ -1747,12 +1747,12 @@ function renderLeaderboard() {
         if (shouldInsertDivider && !insertedGlobalDivider && !isVisitedProperty(h) && i > 0) {
           insertedGlobalDivider = true;
           dividerHtml = `
-            <div class="directory-section-divider">
+            <div class="directory-section-divider" style="grid-column: 1 / -1; background: #FFF8F2; border: 1px solid #F2D7C3; color: #1B1A17; border-radius: 18px; padding: 14px 18px; display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;">
               <div>
-                <strong>Global Luxury Directory &bull; ${totalGlobalInList.toLocaleString("en-GB")} Additional Hotels</strong>
-                <span>Verified critic scores, official awards, and real guest ratings from around the world.</span>
+                <strong style="color: #1B1A17; display: block; font-size: 1rem;">Global Luxury Directory &bull; ${totalGlobalInList.toLocaleString("en-GB")} Additional Hotels</strong>
+                <span style="color: #6B6257; font-size: 0.88rem;">Verified critic scores, official awards, and real guest ratings from around the world.</span>
               </div>
-              <span class="tag tag-teal">All ${totalGlobalInList} Ranked Below</span>
+              <span class="tag" style="background: #FFEFE4; color: #C2410C; border: 1px solid #F2D7C3; font-weight: 700;">All ${totalGlobalInList} Ranked Below</span>
             </div>
           `;
         }
