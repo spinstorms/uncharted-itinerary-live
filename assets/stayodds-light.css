@@ -62,8 +62,8 @@ html .discover-prompt-pill{background:rgba(255,255,255,.92)!important;color:var(
 html .discover-prompt-pill:hover{background:var(--so-apricot)!important;color:var(--so-deep)!important}
 html .discover-mode-link.is-trip-hero-cta{background:var(--so-coral)!important;color:#FFFFFF!important;border:1px solid rgba(255,255,255,.45)!important;border-radius:999px!important;padding:9px 18px!important;font-weight:800!important;box-shadow:0 6px 18px rgba(232,80,26,.35)!important;text-decoration:none!important}
 html .discover-mode-link.is-trip-hero-cta:hover{background:var(--so-deep)!important;color:#FFFFFF!important}
-html #consensusGrid{display:grid!important;grid-template-columns:repeat(auto-fill,minmax(320px,1fr))!important;gap:18px!important;align-items:stretch!important}
-html #consensusGrid>.tier-divider,html #consensusGrid>.leaderboard-pager,html #consensusGrid>.directory-pager{grid-column:1 / -1!important}
+html #consensusGrid,html #consensusList{display:grid!important;grid-template-columns:repeat(auto-fill,minmax(330px,1fr))!important;gap:18px!important;align-items:stretch!important}
+html #consensusGrid>.tier-divider,html #consensusGrid>.leaderboard-pager,html #consensusGrid>.directory-pager,html #consensusList>.tier-divider,html #consensusList>.leaderboard-pager,html #consensusList>.directory-pager,html #consensusList>.dir-signpost-bar{grid-column:1 / -1!important}
 
 /* Footer */
 html .site-footer{background:var(--so-apricot)!important;color:var(--so-ink)!important;border-top:1px solid var(--so-line)}
