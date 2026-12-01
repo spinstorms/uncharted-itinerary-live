@@ -84,8 +84,8 @@ def rewrite_html_for_stayodds(html: str, page_kind: str) -> str:
     html = html.replace("stayodds_v4_bright_og_hero_1200x630.png", "stayodds_v5_og_hero_1200x630.png")
 
     # languages: one small script + per-language JSON, no per-language page copies
-    if "so2-details-jump" in html and "stayodds-hotel-tabs.js" not in html and "</body>" in html:
-        html = html.replace("</body>", '  <script src="/assets/stayodds-hotel-tabs.js?v=6" defer></script>\n</body>', 1)
+    if ("so2-details-jump" in html or "so2-share-pills" in html) and "stayodds-hotel-tabs.js" not in html and "</body>" in html:
+        html = html.replace("</body>", '  <script src="/assets/stayodds-hotel-tabs.js?v=7" defer></script>\n</body>', 1)
     if 'id="guest-rank"' in html and "stayodds-rank-list.js" not in html and "</body>" in html:
         html = html.replace("</body>", '  <script src="/assets/stayodds-rank-list.js?v=1" defer></script>\n</body>', 1)
     if "so2-photos" in html and "stayodds-photo-viewer.js" not in html and "</body>" in html:
@@ -93,9 +93,9 @@ def rewrite_html_for_stayodds(html: str, page_kind: str) -> str:
     if "stayodds-bands.js" not in html and "</body>" in html:
         html = html.replace("</body>", '  <script src="/assets/stayodds-bands.js?v=1" defer></script>\n</body>', 1)
     if "stayodds-trip-nav.js" not in html and "</body>" in html:
-        html = html.replace("</body>", '  <script src="/assets/stayodds-trip-nav.js?v=2" defer></script>\n</body>', 1)
+        html = html.replace("</body>", '  <script src="/assets/stayodds-trip-nav.js?v=3" defer></script>\n</body>', 1)
     if "stayodds-light.css" not in html and "</head>" in html:
-        html = html.replace("</head>", '  <link rel="stylesheet" href="/assets/stayodds-light.css?v=13" />\n</head>', 1)
+        html = html.replace("</head>", '  <link rel="stylesheet" href="/assets/stayodds-light.css?v=14" />\n</head>', 1)
     if "stayodds-i18n.js" not in html and "</head>" in html:
         html = html.replace("</head>", '  <script src="/assets/stayodds-i18n.js?v=3" defer></script>\n</head>', 1)
     # 2. Root-absolute assets, favicons, data preloads & banner CSS vars
@@ -131,6 +131,7 @@ def rewrite_html_for_stayodds(html: str, page_kind: str) -> str:
     html = re.sub(r'href=["\'](?:\.\./)+stayodds/', 'href="/stayodds/', html)
     html = re.sub(r'href=["\'](?:\.\./)+destinations/', 'href="/destinations/', html)
     html = re.sub(r'href=["\'](?:\.\./)+lists/', 'href="/lists/', html)
+    html = re.sub(r'href=["\'](?:\.\./)+trips/', 'href="/trips/', html)
 
     # On root_compare (/index.html), replace "./" self-links with "/"
     if page_kind == "root_compare":

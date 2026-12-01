@@ -137,7 +137,17 @@ def write_trips(dist: Path, shell_html: str) -> list[str]:
         count=1,
     )
     head_part = head_part.replace('class="active"', "")
-    head_part = head_part.replace("</head>", TRIPS_CSS.replace("</style>", ".tb-select-pill{display:inline-flex;align-items:center;gap:5px;padding:6px 11px;border-radius:999px;background:#FFFFFF;border:1px solid #F2D7C3;font-size:13px;font-weight:800;color:#1B1A17}.tb-select-pill select{border:0;background:transparent;font:inherit;font-weight:800;color:#1B1A17;cursor:pointer;outline:none}\n</style>") + "\n</head>", 1)
+    extra_trips_css = (
+        ".tb-select-pill{display:inline-flex;align-items:center;gap:5px;padding:6px 11px;border-radius:999px;background:#FAF5EE;border:1px solid #DFCFC0;font-size:13px;font-weight:800;color:#141210}"
+        ".tb-select-pill select{border:0;background:transparent;font:inherit;font-weight:800;color:#141210;cursor:pointer;outline:none}"
+        ".tb-summary,.tb-stop,.tb-budget,.tb-empty,.tb-empty-stops{background:#FFFFFF!important;border-color:#DFCFC0!important;box-shadow:0 8px 22px rgba(27,26,23,.05)}"
+        ".tb-live-pill{display:inline-flex;align-items:center;gap:5px;padding:4px 10px;border-radius:999px;background:#DCFCE7;border:1px solid #86EFAC;color:#166534;font-size:12px;font-weight:800}"
+        ".tb-live-pill.is-loading{background:#FFF4EC;border-color:#F2D7C3;color:#9A3412}"
+        ".tb-btn-live{padding:10px 15px;border-radius:14px;font-size:13px;font-weight:800;cursor:pointer;border:1.5px solid #16A34A;background:#ECFDF5;color:#166534}"
+        ".tb-btn-live:disabled{opacity:.55;cursor:wait}"
+        "\n</style>"
+    )
+    head_part = head_part.replace("</head>", TRIPS_CSS.replace("</style>", extra_trips_css) + "\n</head>", 1)
 
     # Strip hotels.js from footer so only stayodds-trips.js mounts on /trips/
     foot_part = re.sub(r'<script[^>]*hotels\.js[^>]*></script>', "", foot_part)
@@ -148,7 +158,7 @@ def write_trips(dist: Path, shell_html: str) -> list[str]:
     )
     foot_part = foot_part.replace(
         "</body>",
-        leaflet_tag + '  <script src="/assets/stayodds-trips.js?v=3" defer></script>\n</body>',
+        leaflet_tag + '  <script src="/assets/stayodds-trips.js?v=4" defer></script>\n</body>',
         1,
     )
 

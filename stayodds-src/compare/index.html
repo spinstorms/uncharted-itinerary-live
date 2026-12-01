@@ -170,6 +170,57 @@
       </div>
     </section>
 
+    <!-- Prominent Home Page Feature: Multi-Hotel Trip Planner with Live Pricing -->
+    <section class="home-trip-feature-section" id="homeTripPlannerFeature">
+      <div class="container">
+        <div class="htf-card">
+          <div class="htf-copy">
+            <span class="htf-eyebrow">NEW &bull; INTERACTIVE TRIP PLANNER</span>
+            <h2 class="htf-title">Build your multi-hotel route with live pricing</h2>
+            <p class="htf-sub">
+              String together luxury hotels across one itinerary, check live multi-night room rates in GBP, EUR or USD, plot every transfer on an interactive route map, and export a Share Card + Map or Calendar (.ics).
+            </p>
+            <div class="htf-pills">
+              <span class="htf-pill">&#9889; Live Multi-Night Prices</span>
+              <span class="htf-pill">&#128506; Interactive Route Map</span>
+              <span class="htf-pill">&#128177; GBP &middot; EUR &middot; USD</span>
+              <span class="htf-pill">&#128444; Share Card + Map</span>
+              <span class="htf-pill">&#128197; Calendar (.ics)</span>
+            </div>
+            <div class="htf-cta-row">
+              <a class="btn btn-primary htf-primary-btn" href="../trips/">&#129523; Open Trip Planner &rarr;</a>
+              <span class="htf-note">Free &middot; Saves automatically in your browser</span>
+            </div>
+          </div>
+
+          <div class="htf-starters">
+            <div class="htf-starters-label">1-CLICK STARTER ROUTES</div>
+            <a class="htf-starter-card" href="../trips/?starter=thailand">
+              <div>
+                <strong>Thailand Escape</strong>
+                <span>Jan &middot; 3 top-rated stays across Bangkok, Samui &amp; Phuket</span>
+              </div>
+              <em>Launch &rarr;</em>
+            </a>
+            <a class="htf-starter-card" href="../trips/?starter=maldives">
+              <div>
+                <strong>Maldives Luxury</strong>
+                <span>Feb &middot; 3 overwater &amp; island villas with live pricing</span>
+              </div>
+              <em>Launch &rarr;</em>
+            </a>
+            <a class="htf-starter-card" href="../trips/?starter=japan">
+              <div>
+                <strong>Japan Highlights</strong>
+                <span>Oct &middot; 3 flagship hotels across Kyoto &amp; Tokyo</span>
+              </div>
+              <em>Launch &rarr;</em>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- Calm Results Grid for Discover Mode -->
     <section class="trip-finder-section" id="tripFinderSection">
       <div class="container">
@@ -373,8 +424,8 @@
           </div>
         </div>
 
-        <!-- Compact Primary Toolbar (Search + Status + Indicative Price + Sort + More Filters Drawer Toggle) -->
-        <div class="controls-bar controls-bar-compact">
+        <!-- Clean Primary Toolbar (Search + Budget + Sort + Filters + View Toggle) -->
+        <div class="controls-bar controls-bar-compact so-clean-toolbar">
           <div class="controls-search-group" style="flex:1;min-width:240px;">
             <div class="search-wrap" style="flex:1;">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
@@ -384,81 +435,60 @@
 
           <div class="scorecard-filters" style="gap:8px;flex-wrap:wrap;">
             <select id="verdictFilter" class="select-control" aria-label="Filter by StayOdds status">
-              <option value="All">Status: All</option>
-              <option value="Strong Agreement">Strong Agreement (2+ Sources)</option>
-              <option value="Mostly Aligned">Mostly Aligned (2+ Sources)</option>
-              <option value="Opinions Differ">Opinions Differ (See Why)</option>
+              <option value="All">All Statuses</option>
               <option value="First-Hand Verified">Uncharted Verified</option>
-              <option value="1 Data Source">1 Data Source (Single Feed)</option>
               <option value="Award-Winning">Award-Winning</option>
+              <option value="Strong Agreement">Strong Agreement</option>
+              <option value="Mostly Aligned">Mostly Aligned</option>
+              <option value="Opinions Differ">Opinions Differ</option>
+              <option value="1 Data Source">1 Data Source</option>
             </select>
-            <select id="priceTierFilter" class="select-control" aria-label="Filter by indicative nightly budget">
-              <option value="all">Indicative Price: Any</option>
-              <option value="under500">Under &pound;500 / night</option>
-              <option value="500to1000">&pound;500 – &pound;1,000 / night</option>
-              <option value="1000to1800">&pound;1,000 – &pound;1,800 / night</option>
-              <option value="1800plus">&pound;1,800+ / night</option>
+            <select id="priceTierFilter" class="select-control" aria-label="Filter by nightly budget">
+              <option value="all">Any Price</option>
+              <option value="under500">Under &pound;500/nt</option>
+              <option value="500to1000">&pound;500–&pound;1,000/nt</option>
+              <option value="1000to1800">&pound;1,000–&pound;1,800/nt</option>
+              <option value="1800plus">&pound;1,800+/nt</option>
             </select>
             <select id="consensusSort" class="select-control" aria-label="Sort StayOdds directory">
-              <option value="visited">Sort: Uncharted Videos First</option>
+              <option value="visited">Sort: Uncharted Stays First</option>
               <option value="odds">Sort: Highest StayOdds %</option>
-              <option value="award_50best">Awards: World&rsquo;s 50 Best (#1 &rarr; #100)</option>
-              <option value="award_michelin">Awards: MICHELIN Keys (3 &rarr; 1 Key)</option>
-              <option value="award_forbes">Awards: Forbes Star Tier (5-Star &rarr; Rec.)</option>
-              <option value="gap">Sort: Biggest Uncharted vs. Consensus Gap</option>
-              <option value="price_asc">Sort: Indicative Price (Low &rarr; High)</option>
-              <option value="reviews">Sort: Most Verified Guest Reviews</option>
-              <option value="pillar_rooms">Pillar: Best Rooms (Uncharted Stay)</option>
-              <option value="pillar_service">Pillar: Best Service (Uncharted Stay)</option>
-              <option value="pillar_food">Pillar: Best Food (Uncharted Stay)</option>
-              <option value="pillar_grounds">Pillar: Best Vibe (Uncharted Stay)</option>
-              <option value="pillar_value">Pillar: Best Value (Uncharted Stay)</option>
-              <option value="name">Sort: A–Z Name</option>
+              <option value="award_50best">World&rsquo;s 50 Best (#1 &rarr; #100)</option>
+              <option value="award_michelin">MICHELIN Keys (3 &rarr; 1)</option>
+              <option value="award_forbes">Forbes Star Tier</option>
+              <option value="price_asc">Price: Low &rarr; High</option>
+              <option value="reviews">Most Guest Reviews</option>
+              <option value="gap">Biggest Opinion Gap</option>
+              <option value="pillar_rooms">Best Rooms</option>
+              <option value="pillar_service">Best Service</option>
+              <option value="pillar_food">Best Food</option>
+              <option value="pillar_grounds">Best Vibe</option>
+              <option value="pillar_value">Best Value</option>
+              <option value="name">Name A–Z</option>
             </select>
-            <div class="more-filters-wrap">
-              <button type="button" class="btn btn-outline more-filters-toggle-btn" id="compareMoreFiltersBtn" aria-expanded="false" aria-controls="compareMoreFiltersDrawer">
-                <svg class="so-ico" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="6" x2="20" y2="6"/><circle cx="9" cy="6" r="2" fill="currentColor"/><line x1="4" y1="12" x2="20" y2="12"/><circle cx="15" cy="12" r="2" fill="currentColor"/><line x1="4" y1="18" x2="20" y2="18"/><circle cx="11" cy="18" r="2" fill="currentColor"/></svg>
-                More Filters <span class="filter-count-badge" id="compareFilterCountBadge" hidden>0</span>
-              </button>
-              <div class="more-filters-preview-popover" id="compareFiltersPreviewPopover" role="region" aria-label="Quick preview of hidden filters">
-                <div class="mfp-head">
-                  <span>Power Filters Inside</span>
-                  <span>Click any to apply</span>
-                </div>
-                <p class="mfp-sub">Filter by exact World&rsquo;s 50 Best (#1–50 / #1–100), MICHELIN Keys (3&rarr;1), Travel Style, Best Dry Month &amp; Loyalty Perks.</p>
-                <div class="mfp-chips">
-                  <button type="button" class="mfp-chip" data-quick-preset="50best_50">Top 50 (#1–50)</button>
-                  <button type="button" class="mfp-chip" data-quick-preset="50best_100">Top 100 (#1–100)</button>
-                  <button type="button" class="mfp-chip" data-quick-preset="michelin">MICHELIN Keys (3&rarr;1)</button>
-                  <button type="button" class="mfp-chip" data-quick-preset="michelin_3">3 Keys Only</button>
-                  <button type="button" class="mfp-chip" data-quick-preset="style_island">Beach Resorts</button>
-                  <button type="button" class="mfp-chip" data-quick-preset="budget_under500">Under &pound;500/nt</button>
-                  <button type="button" class="mfp-chip" data-open-more-drawer="1">Open All Filters &darr;</button>
-                </div>
-              </div>
-            </div>
+            <button type="button" class="btn btn-outline more-filters-toggle-btn" id="compareMoreFiltersBtn" aria-expanded="false" aria-controls="compareMoreFiltersDrawer">
+              <svg class="so-ico" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="6" x2="20" y2="6"/><circle cx="9" cy="6" r="2" fill="currentColor"/><line x1="4" y1="12" x2="20" y2="12"/><circle cx="15" cy="12" r="2" fill="currentColor"/><line x1="4" y1="18" x2="20" y2="18"/><circle cx="11" cy="18" r="2" fill="currentColor"/></svg>
+              Filters <span class="filter-count-badge" id="compareFilterCountBadge" hidden>0</span>
+            </button>
             <div class="view-toggle" role="group" aria-label="Switch StayOdds layout">
               <button class="view-toggle-btn active" id="consensusViewCardsBtn" type="button">Cards</button>
               <button class="view-toggle-btn" id="consensusViewTableBtn" type="button">Table</button>
             </div>
-            <button type="button" class="so-request-btn" data-open-resort-request>+ Request</button>
           </div>
         </div>
 
-        <!-- Clean 8 Macro Regions Strip -->
+        <!-- Clean Macro Regions Strip -->
         <div class="filter-pills macro-region-pills" id="consensusRegionPills" role="tablist" aria-label="Filter by macro region" style="margin-bottom:10px;"></div>
 
-        <!-- 1-Click Quick Filter Presets Strip -->
+        <!-- Streamlined Quick Filters Strip -->
         <div class="quick-presets-bar" id="compareQuickPresets" role="group" aria-label="Quick filter presets">
-          <span class="quick-presets-label">Quick Filters:</span>
-          <button type="button" class="quick-preset-pill" data-quick-preset="50best_50">Top 50 (#1&rarr;50)</button>
-          <button type="button" class="quick-preset-pill" data-quick-preset="50best_100">Top 100 (#1&rarr;100)</button>
+          <span class="quick-presets-label">Quick:</span>
+          <button type="button" class="quick-preset-pill" data-quick-preset="50best_50">Top 50</button>
           <button type="button" class="quick-preset-pill" data-quick-preset="michelin">MICHELIN Keys</button>
-          <button type="button" class="quick-preset-pill" data-quick-preset="michelin_3">3 Keys</button>
           <button type="button" class="quick-preset-pill" data-quick-preset="style_island">Beach Resorts</button>
           <button type="button" class="quick-preset-pill" data-quick-preset="adults">Adults-Only</button>
           <button type="button" class="quick-preset-pill" data-quick-preset="budget_under500">Under &pound;500/nt</button>
-          <button type="button" class="quick-preset-pill preset-more-cta" data-open-more-drawer="1">Travel Style, Months &amp; Perks&hellip;</button>
+          <button type="button" class="quick-preset-pill preset-more-cta" data-open-more-drawer="1">More Filters &darr;</button>
         </div>
 
         <!-- Active Secondary Filter Chips Bar -->
@@ -636,6 +666,6 @@
 
   <script src="../assets/stayodds-feedback.js?v=4" defer></script>
   <script src="../assets/stayodds-video.js?v=2" defer></script>
-  <script type="module" src="../assets/compare.js?v=33"></script>
+  <script type="module" src="../assets/compare.js?v=34"></script>
 </body>
 </html>

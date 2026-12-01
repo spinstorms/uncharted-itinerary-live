@@ -139,7 +139,12 @@
     var target = document.getElementById(id);
     if (!target || !target.closest(".so-tab-panel")) return;
     e.preventDefault();
+    var innerTab = a.getAttribute("data-open-tab");
     goTo(target);
+    if (innerTab) {
+      var tabBtn = target.querySelector('[data-tab="' + innerTab + '"]');
+      if (tabBtn) tabBtn.click();
+    }
     if (history.replaceState) history.replaceState(null, "", "#" + id);
   });
   if (location.hash) {

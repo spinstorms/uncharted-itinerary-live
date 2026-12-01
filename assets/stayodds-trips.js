@@ -78,6 +78,105 @@
   var pickerOpen = false;
   var pickerQuery = '';
 
+  // Live multi-night hotel rates via StayOdds Supabase Edge Function (LiteAPI real-time feed)
+  var LIVE_RATES_URL = 'https://yfupehkygkkccybefuam.supabase.co/functions/v1/live-hotel-rates';
+  var liveRateCache = Object.create(null); // key -> { status: 'ok', total, perNight, nights, currency, refundable } | { status: 'none' }
+  var liveFetchSeq = 0;
+  var fetchingLive = false;
+  var lastFetchedSig = '';
+
+  function liveRateKey(nid, checkIn, checkOut, currency) {
+    return nid + '|' + checkIn + '|' + checkOut + '|' + currency;
+  }
+
+  function fmtLocal(amt) {
+    return curSym() + Math.round(amt).toLocaleString();
+  }
+
+  function createStarterByQuery(queryStr) {
+    var q = String(queryStr || '').toLowerCase();
+    var tpl = STARTERS.find(function (s) { return s.query === q; });
+    if (!tpl) return false;
+    var picks = allHotels.filter(function (h) {
+      return (h.location + ' ' + h.country + ' ' + (h.region || '')).toLowerCase().indexOf(tpl.query) !== -1;
+    }).sort(function (a, b2) { return (oddsFor(b2) || 0) - (oddsFor(a) || 0); }).slice(0, 3);
+    if (!picks.length) return false;
+    var nights = {};
+    picks.forEach(function (h) { nights[h.id] = 4; });
+    var t = {
+      id: 'trip-' + Date.now(),
+      name: tpl.name,
+      month: tpl.month,
+      startDate: defaultStartDate(tpl.month),
+      hotelIds: picks.map(function (h) { return h.id; }),
+      nightsByHotel: nights,
+      rateByHotel: {},
+      legsByPair: {},
+    };
+    store.trips.unshift(t);
+    store.activeId = t.id;
+    saveStore();
+    return true;
+  }
+
+  async function fetchLiveRatesForSchedule(schedule, force) {
+    if (!schedule || !schedule.length) return;
+    var targets = schedule.filter(function (s) {
+      var nid = s.hotel && s.hotel.nuiteeHotelId;
+      if (!nid) return false;
+      var k = liveRateKey(nid, s.checkIn, s.checkOut, activeCurrency);
+      return force || !liveRateCache[k];
+    });
+    if (!targets.length) return;
+
+    var seq = ++liveFetchSeq;
+    fetchingLive = true;
+    var cur = activeCurrency;
+    var btn = document.getElementById('tbLiveRatesBtn');
+    if (btn) { btn.disabled = true; btn.textContent = '⚡ Checking live prices…'; }
+
+    // Fetch up to 3 stops concurrently so the trip totals populate rapidly
+    var queue = targets.slice();
+    async function worker() {
+      while (queue.length && seq === liveFetchSeq) {
+        var s = queue.shift();
+        var nid = s.hotel.nuiteeHotelId;
+        var k = liveRateKey(nid, s.checkIn, s.checkOut, cur);
+        try {
+          var url =
+            LIVE_RATES_URL +
+            '?hotel_ids=' + encodeURIComponent(nid) +
+            '&checkin=' + encodeURIComponent(s.checkIn) +
+            '&checkout=' + encodeURIComponent(s.checkOut) +
+            '&adults=2&currency=' + encodeURIComponent(cur);
+          var res = await fetch(url);
+          var data = res.ok ? await res.json() : null;
+          var r = data && data.rates && data.rates[nid];
+          if (r && typeof r.total === 'number' && r.total > 0) {
+            liveRateCache[k] = {
+              status: 'ok',
+              total: Math.round(r.total),
+              perNight: Math.round(r.perNight || r.total / Math.max(1, s.nights)),
+              nights: Number(r.nights || s.nights),
+              currency: String(r.currency || cur),
+              refundable: Boolean(r.refundable),
+            };
+          } else {
+            liveRateCache[k] = { status: 'none' };
+          }
+        } catch (_) {
+          liveRateCache[k] = { status: 'none' };
+        }
+      }
+    }
+
+    await Promise.all([worker(), worker(), worker()]);
+    if (seq === liveFetchSeq) {
+      fetchingLive = false;
+      render(true);
+    }
+  }
+
   function esc(s) {
     return String(s == null ? '' : s)
       .replace(/&/g, '&amp;')
@@ -173,7 +272,12 @@
       var checkOut = addDays(cursor, nights);
       cursor = checkOut;
       var custom = trip.rateByHotel && trip.rateByHotel[id];
-      var rate = custom > 0 ? custom : parseRate(h);
+      var liveEntry = h.nuiteeHotelId ? liveRateCache[liveRateKey(h.nuiteeHotelId, checkIn, checkOut, activeCurrency)] : null;
+      var liveRate = liveEntry && liveEntry.status === 'ok' ? liveEntry : null;
+      var rate = custom > 0 ? custom : liveRate ? toUsd(liveRate.perNight) : parseRate(h);
+      var costUsd = custom > 0 ? custom * nights : liveRate ? toUsd(liveRate.total) : rate != null ? rate * nights : null;
+      var costLocal = custom > 0 ? fromUsd(custom * nights) : liveRate ? liveRate.total : costUsd != null ? fromUsd(costUsd) : null;
+      var rateLocal = custom > 0 ? fromUsd(custom) : liveRate ? liveRate.perNight : rate != null ? fromUsd(rate) : null;
       out.push({
         hotel: h,
         stopNumber: idx + 1,
@@ -182,7 +286,11 @@
         checkOut: checkOut,
         rangeLabel: shortDate(checkIn) + ' – ' + shortDate(checkOut),
         rate: rate,
-        cost: rate != null ? rate * nights : null,
+        cost: costUsd,
+        costLocal: costLocal,
+        rateLocal: rateLocal,
+        isLive: Boolean(!custom && liveRate),
+        liveRate: liveRate,
       });
     });
     return out;
@@ -676,7 +784,7 @@
     setTimeout(function () { if (map) map.invalidateSize(); }, 450);
   }
 
-  function render() {
+  function render(skipAutoFetch) {
     var root = document.getElementById('tbApp');
     if (!root) return;
     var trip = activeTrip();
@@ -692,7 +800,7 @@
         '<div class="tb-empty">' +
           '<div class="tb-empty-ico">✈️</div>' +
           '<h2>Start your first luxury itinerary</h2>' +
-          '<p>Pick hotels across all ' + allHotels.length.toLocaleString() + ' stays, plot them on the route map, add flights or transfers between stops, then save straight to Calendar (.ics).</p>' +
+          '<p>Pick hotels across all ' + allHotels.length.toLocaleString() + ' stays, get live multi-night room pricing, plot them on the route map, add flights or transfers, then save straight to Calendar (.ics).</p>' +
           '<button type="button" class="tb-btn-primary" id="tbEmptyCreateBtn">+ Create Custom Trip</button>' +
           '<div class="tb-starter-kicker">OR START WITH A CURATED ROUTE</div>' +
           '<div class="tb-starters">' +
@@ -709,17 +817,19 @@
     var totalNights = schedule.reduce(function (a, b) { return a + b.nights; }, 0);
     var oddsList = schedule.map(function (s) { return oddsFor(s.hotel); }).filter(function (v) { return v != null; });
     var avgOdds = oddsList.length ? Math.round(oddsList.reduce(function (a, b) { return a + b; }, 0) / oddsList.length) : null;
-    var hSum = 0, tSum = 0, hasCost = false;
+    var hSumLocal = 0, tSumLocal = 0, hasCost = false, liveCount = 0;
     schedule.forEach(function (s, idx) {
-      if (s.cost != null) { hSum += s.cost; hasCost = true; }
+      if (s.costLocal != null) { hSumLocal += s.costLocal; hasCost = true; }
+      if (s.isLive) liveCount++;
       var nx = schedule[idx + 1];
       if (nx && trip.legsByPair) {
         var lg = trip.legsByPair[pairKey(s.hotel.id, nx.hotel.id)];
-        if (lg && lg.cost > 0) { tSum += lg.cost; hasCost = true; }
+        if (lg && lg.cost > 0) { tSumLocal += fromUsd(lg.cost); hasCost = true; }
       }
     });
-    var estTotal = hasCost ? hSum + tSum : null;
+    var estTotalLocal = hasCost ? hSumLocal + tSumLocal : null;
     var startIso = trip.startDate || defaultStartDate(trip.month);
+    var hasLiveCapable = schedule.some(function (s) { return Boolean(s.hotel && s.hotel.nuiteeHotelId); });
 
     var currencySelectHtml =
       '<label class="tb-select-pill" title="Display currency">💱 <select id="tbCurrencySelect" aria-label="Currency">' +
@@ -763,6 +873,16 @@
               '</button>' +
               '<div class="tb-conn-line"></div></div>';
           }
+          var priceBlock = s.isLive && s.liveRate
+            ? '<div class="tb-rate-wrap">' +
+                '<span class="tb-live-pill">⚡ Live · ' + esc(fmtLocal(s.liveRate.total)) + ' (' + s.nights + 'n · ' + esc(fmtLocal(s.liveRate.perNight)) + '/nt' + (s.liveRate.refundable ? ' · Refundable' : '') + ')</span>' +
+                '<label class="tb-rate-lbl" title="Override nightly rate">' + esc(curSym()) + '<input type="number" min="0" step="25" class="tb-rate-inp" data-rate="' + esc(h.id) + '" value="' + s.liveRate.perNight + '" placeholder="rate"/>/nt</label>' +
+              '</div>'
+            : '<div class="tb-rate-wrap">' +
+                (fetchingLive && h.nuiteeHotelId ? '<span class="tb-live-pill is-loading">⚡ Checking live rate…</span>' : '<span>Est. ' + (s.costLocal != null ? esc(fmtLocal(s.costLocal)) : '—') + '</span>') + ' · ' +
+                '<label class="tb-rate-lbl">' + esc(curSym()) + '<input type="number" min="0" step="25" class="tb-rate-inp" data-rate="' + esc(h.id) + '" value="' + (s.rateLocal != null ? s.rateLocal : '') + '" placeholder="rate"/>/nt</label>' +
+              '</div>';
+
           return (
             '<div class="tb-stop">' +
               '<div class="tb-stop-head">' +
@@ -774,10 +894,7 @@
                 '<div class="tb-stop-info">' +
                   '<a class="tb-stop-name" href="/stayodds/' + encodeURIComponent(h.id) + '/">' + esc(h.name) + '</a>' +
                   '<div class="tb-stop-loc">' + esc(h.location) + ', ' + esc(h.country) + '</div>' +
-                  '<div class="tb-rate-wrap">' +
-                    '<span>Est. ' + (s.cost != null ? fmtMoney(s.cost) : '—') + '</span> · ' +
-                    '<label class="tb-rate-lbl">' + esc(curSym()) + '<input type="number" min="0" step="25" class="tb-rate-inp" data-rate="' + esc(h.id) + '" value="' + (s.rate != null ? fromUsd(s.rate) : '') + '" placeholder="rate"/>/nt</label>' +
-                  '</div>' +
+                  priceBlock +
                 '</div>' +
                 '<div class="tb-stop-odds"><strong>' + (o != null ? o + '%' : '—') + '</strong><small>STAYODDS</small></div>' +
               '</div>' +
@@ -800,7 +917,7 @@
     var summaryStrip = [
       schedule.length + ' ' + (schedule.length === 1 ? 'Stop' : 'Stops'),
       totalNights + ' ' + (totalNights === 1 ? 'Night' : 'Nights'),
-      estTotal != null ? 'Est. ' + fmtMoney(estTotal) : null,
+      estTotalLocal != null ? (liveCount > 0 ? '⚡ ' : 'Est. ') + fmtLocal(estTotalLocal) : null,
       avgOdds != null ? avgOdds + '% Avg StayOdds' : null,
     ].filter(Boolean).join(' · ');
 
@@ -818,10 +935,11 @@
           monthSelectHtml +
           currencySelectHtml +
           '<span class="tb-stat-pill">🌙 ' + schedule.length + ' stops · ' + totalNights + 'n</span>' +
-          (estTotal != null ? '<span class="tb-stat-pill">Est. ' + fmtMoney(estTotal) + '</span>' : '') +
+          (estTotalLocal != null ? '<span class="tb-stat-pill">' + (liveCount > 0 ? '⚡ ' : 'Est. ') + esc(fmtLocal(estTotalLocal)) + '</span>' : '') +
         '</div>' +
         '<div class="tb-actions">' +
           '<button type="button" class="tb-btn-primary" id="tbAddHotelsBtn">+ Add Hotels</button>' +
+          (hasLiveCapable ? '<button type="button" class="tb-btn-live" id="tbLiveRatesBtn"' + (fetchingLive ? ' disabled' : '') + '>' + (fetchingLive ? '⚡ Checking live prices…' : (liveCount > 0 ? '⚡ Refresh Live Prices' : '⚡ Get Live Prices')) + '</button>' : '') +
           '<button type="button" class="tb-btn-deep" style="background:#1B1A17" id="tbShareImgBtn"' + (!schedule.length ? ' disabled' : '') + '>🖼 Share Card + Map</button>' +
           '<button type="button" class="tb-btn-outline" id="tbCalBtn"' + (!schedule.length ? ' disabled' : '') + '>📅 Calendar (.ics)</button>' +
           '<button type="button" class="tb-btn-outline" id="tbExportBtn"' + (!schedule.length ? ' disabled' : '') + '>↗ Text</button>' +
@@ -836,12 +954,12 @@
             '<div id="tbMap" class="tb-map"></div>' +
             '<div class="tb-map-strip">' + esc(summaryStrip || 'Add hotels to plot your route') + '</div>' +
           '</div>' +
-          (estTotal != null
+          (estTotalLocal != null
             ? '<div class="tb-budget">' +
-                '<div class="tb-kicker">ESTIMATED TRIP BUDGET (' + esc(activeCurrency) + ')</div>' +
-                '<div class="tb-b-row"><span>Hotels (' + totalNights + ' nights)</span><strong>' + fmtMoney(hSum) + '</strong></div>' +
-                '<div class="tb-b-row"><span>Flights &amp; Transfers</span><strong>' + fmtMoney(tSum) + '</strong></div>' +
-                '<div class="tb-b-row tb-b-tot"><span>Estimated Total</span><strong>' + fmtMoney(estTotal) + '</strong></div>' +
+                '<div class="tb-kicker">' + (liveCount > 0 ? 'LIVE + ESTIMATED TRIP BUDGET (' + esc(activeCurrency) + ')' : 'ESTIMATED TRIP BUDGET (' + esc(activeCurrency) + ')') + '</div>' +
+                '<div class="tb-b-row"><span>Hotels (' + totalNights + ' nights' + (liveCount > 0 ? ' · ' + liveCount + '/' + schedule.length + ' live' : '') + ')</span><strong>' + esc(fmtLocal(hSumLocal)) + '</strong></div>' +
+                '<div class="tb-b-row"><span>Flights &amp; Transfers</span><strong>' + esc(fmtLocal(tSumLocal)) + '</strong></div>' +
+                '<div class="tb-b-row tb-b-tot"><span>' + (liveCount === schedule.length && schedule.length > 0 ? 'Live Trip Total' : 'Estimated Total') + '</span><strong>' + esc(fmtLocal(estTotalLocal)) + '</strong></div>' +
               '</div>'
             : '') +
         '</div>' +
@@ -850,6 +968,14 @@
 
     renderMap(schedule);
     bindEvents(trip, schedule);
+
+    if (!skipAutoFetch && hasLiveCapable) {
+      var sig = schedule.map(function (s) { return (s.hotel.nuiteeHotelId || '') + ':' + s.checkIn + ':' + s.checkOut; }).join('|') + '|' + activeCurrency;
+      if (sig !== lastFetchedSig) {
+        lastFetchedSig = sig;
+        fetchLiveRatesForSchedule(schedule, false);
+      }
+    }
   }
 
   function renderPickerModal() {
@@ -997,6 +1123,11 @@
 
     var addBtn = document.getElementById('tbAddHotelsBtn');
     if (addBtn) addBtn.addEventListener('click', function () { pickerOpen = true; renderPickerModal(); });
+    var liveBtn = document.getElementById('tbLiveRatesBtn');
+    if (liveBtn) liveBtn.addEventListener('click', function () {
+      lastFetchedSig = '';
+      fetchLiveRatesForSchedule(schedule, true);
+    });
     var shareImgBtn = document.getElementById('tbShareImgBtn');
     if (shareImgBtn) shareImgBtn.addEventListener('click', function () { exportShareCardPng(trip, schedule); });
     var calBtn = document.getElementById('tbCalBtn');
@@ -1144,6 +1275,14 @@
     .then(function (d) {
       allHotels = Array.isArray(d) ? d : (d.hotels || []);
       allHotels.forEach(function (h) { byId.set(h.id, h); });
+      try {
+        var sp = new URLSearchParams(location.search).get('starter');
+        if (sp && createStarterByQuery(sp)) {
+          var clean = new URL(location.href);
+          clean.searchParams.delete('starter');
+          history.replaceState({}, '', clean.toString());
+        }
+      } catch (_) {}
       wireStaticModals();
       render();
     })

@@ -1847,28 +1847,86 @@ def render_seo_page(
         so_gap_html = ""
 
     so_ring = (
-        f'<div class="so2-ring" style="background:conic-gradient(#FF5D22 0 {so_odds}%,#F1E7E0 {so_odds}% 100%)">'
+        f'<div class="so2-ring">'
         f'<div><b>{so_odds}%</b><span>StayOdds</span></div></div>' if so_odds is not None else
         '<div class="so2-ring"><div><b>—</b><span>StayOdds</span></div></div>'
     )
     price_bits = ""
     if (h.get("priceSnapshot") or {}).get("nightlyGbp"):
         price_bits = f" · from £{int(h['priceSnapshot']['nightlyGbp']):,}"
+
+    # ShareCard info pills right under the hotel name — every pill clicks straight to its detail section
+    _spills: list[str] = []
+    if vg and vg.get("rating"):
+        _spills.append(
+            f'<a class="so2-spill is-guest" href="#more-reviews" title="Read guest reviews &amp; sources">'
+            f'<b>&#9733; {vg["rating"]:g}/{int(vg.get("scale", 10))}</b>'
+            f'<span>{so_n_reviews:,} guests</span></a>'
+        )
+    if o["firstHand"] and o.get("personalScore25") is not None:
+        _spills.append(
+            f'<a class="so2-spill is-ours" href="#full-details" title="See our filmed stay scorecard">'
+            f'<b>{fmt_score_num(o["personalScore25"])}/{o["personalScoreMax"]}</b>'
+            f'<span>Our stay</span></a>'
+        )
+    elif o.get("critic100") is not None and scored_ed:
+        _pc0 = scored_ed[0]
+        _spills.append(
+            f'<a class="so2-spill" href="#full-details" title="See critic scores &amp; breakdown">'
+            f'<b>{esc(_pc0.get("rawScore") or str(o["critic100"]) + "/100")}</b>'
+            f'<span>{esc(_pc0.get("sourceName") or "Critics")}</span></a>'
+        )
+    if so_area.get("rank") and so_area.get("of") and so_area.get("group"):
+        _spills.append(
+            f'<a class="so2-spill" href="#guest-rank" title="See how guests rank it nearby">'
+            f'<b>#{int(so_area["rank"])} of {int(so_area["of"])}</b>'
+            f'<span>in {esc(so_area["group"])}</span></a>'
+        )
+    if best_months_lbl:
+        _spills.append(
+            f'<a class="so2-spill" href="#before-book" title="See best months &amp; room tips">'
+            f'<b>&#9728; {esc(best_months_lbl)}</b>'
+            f'<span>Best weather</span></a>'
+        )
+    if price_summary_str:
+        _spills.append(
+            f'<a class="so2-spill" href="#so2-dates" title="Check live rates for your dates">'
+            f'<b>{esc(price_summary_str)}</b>'
+            f'<span>Live dates</span></a>'
+        )
+    if o["awards"]:
+        _a0 = o["awards"][0]["label"]
+        _a_extra = f" +{len(o['awards']) - 1}" if len(o["awards"]) > 1 else ""
+        _spills.append(
+            f'<a class="so2-spill is-award" href="#more-reviews" data-open-tab="reviews" title="See official awards &amp; critic links">'
+            f'<b>{ICO_TROPHY} {esc(_a0)}{esc(_a_extra)}</b></a>'
+        )
+    if o["ytReviews"] or review_href:
+        _vn = (1 if review_href else 0) + len(o["ytReviews"])
+        _spills.append(
+            f'<a class="so2-spill is-video" href="#more-reviews" data-open-tab="reviews" title="Watch video reviews">'
+            f'<b>&#9654; {_vn} video review{"s" if _vn != 1 else ""}</b></a>'
+        )
+    so_share_pills_html = (
+        '<div class="so2-share-pills" aria-label="Quick hotel facts — tap any pill for full breakdown">'
+        + "".join(_spills)
+        + '</div>'
+    ) if _spills else ""
+
     so_hero_html = f"""
           <div class="so2-score">{so_ring}<div class="so2-verdict"><strong>{esc(so_verdict)}</strong><span>{esc(so_sub)}</span></div></div>
+          {so_share_pills_html}
           {so_gap_html}
-          <a class="so2-details-jump" href="#full-details">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12l4 4 4-4M12 8v8"/></svg>
-            <span><strong>Score explained below</strong><small>What guests and critics say, best months, room tips and rivals</small></span>
-          </a>
           <div class="so2-actions">
-            <a class="so2-btn-price" id="detailPrimaryBookingBtn" data-base-url="{esc(h['bookingUrl'])}" href="{esc(h['bookingUrl'])}" target="_blank" rel="{primary_book_rel}">Check prices{price_bits} &nearr;</a>
-            {yt_watch_btn(h, "Watch our " + ("Short" if h.get("coverageType") == "Short Tour" else "review"), "btn btn-outline btn-yt-hero") if review_href else ""}
-            <a class="btn btn-outline" href="../../compare/?a={esc(slug)}">Compare</a>
-            <button type="button" class="btn btn-outline shortlist-btn" data-shortlist-id="{esc(slug)}" data-resort-name="{esc(h['name'])}" aria-pressed="false">&#9825; Save</button>
-            <button type="button" class="btn btn-outline" id="shareHotelCardBtn">{ICO_CAM} Share</button>
+            <a class="so2-btn-price" id="detailPrimaryBookingBtn" data-base-url="{esc(h['bookingUrl'])}" href="{esc(h['bookingUrl'])}" target="_blank" rel="{primary_book_rel}">Check live prices{price_bits} &nearr;</a>
+            <div class="so2-actions-secondary">
+              {yt_watch_btn(h, "Watch " + ("Short" if h.get("coverageType") == "Short Tour" else "review"), "btn btn-outline btn-yt-hero") if review_href else ""}
+              <a class="btn btn-outline" href="../../compare/?a={esc(slug)}">Compare</a>
+              <button type="button" class="btn btn-outline shortlist-btn" data-shortlist-id="{esc(slug)}" data-resort-name="{esc(h['name'])}" aria-pressed="false">&#9825; Save</button>
+              <button type="button" class="btn btn-outline" id="shareHotelCardBtn">{ICO_CAM} Share</button>
+            </div>
           </div>
-          <section class="so2-dates" aria-label="Choose your dates">
+          <section class="so2-dates" id="so2-dates" aria-label="Choose your dates">
             <div class="so2-dates-head"><strong>When are you going?</strong><span id="soDatesPicked"></span></div>
             <div class="so2-quick" id="soQuickDates" role="group" aria-label="Quick dates"></div>
             <a class="so2-hol-link" href="../../holidays/">See our top hotels for Christmas &amp; holidays &rarr;</a>
@@ -1888,30 +1946,22 @@ def render_seo_page(
           </section>
 {DETAIL_OTA_STRIP}"""
 
-    # Highlights strip (Nov 2026): videos and awards visible up top, details stay in the tab
+    # Extra dining / press distinctions (only if not already covered by top ShareCard pills)
     _chips = []
-    if o["ytReviews"]:
-        _n = len(o["ytReviews"])
-        _chips.append(f'<a class="so2-chip is-video" href="#more-reviews" data-open-tab="reviews">&#9654; {_n} more video review{"s" if _n != 1 else ""}</a>')
     for _r in (h.get("dining") or [])[:2]:
         _rurl = str(_r.get("url") or "")
         if not _rurl or "isthewaterfree.com" in _rurl.lower():
             _chips.append(f'<span class="so2-chip is-award">{esc(_r["name"])} · {esc(_r["distinction"])}</span>')
         else:
             _chips.append(f'<a class="so2-chip is-award" href="{esc(_rurl)}" target="_blank" rel="noopener noreferrer">{esc(_r["name"])} · {esc(_r["distinction"])}</a>')
-    for _a in o["awards"][:3]:
-        _chips.append(f'<a class="so2-chip is-award" href="{esc(_a["sourceUrl"])}" target="_blank" rel="noopener noreferrer">{ICO_TROPHY} {esc(_a["label"])}</a>')
     _known = " ".join(a["label"] for a in o["awards"]).lower()
     _itwf_crit = [c for c in ((h.get("itwf") or {}).get("critics") or [])
                   if re.search(r"cond[eé] nast|travel \+ leisure|gault|la liste", c, re.I)
                   and not (re.search(r"la liste", c, re.I) and "laliste" in _known)]
     for _c in _itwf_crit[:2]:
         _chips.append(f'<span class="so2-chip is-award">{ICO_TROPHY} {esc(_c)}</span>')
-    _rest = max(0, len(o["awards"]) - 3) + len(o["editorial"])
-    if _rest:
-        _chips.append(f'<a class="so2-chip" href="#more-reviews" data-open-tab="reviews">+{_rest} more award{"s" if _rest != 1 else ""} &amp; critic review{"s" if _rest != 1 else ""}</a>')
     so_highlights_html = (
-        '<section class="so2-highlights" aria-label="Videos and awards"><span class="so2-hl-label">Watch &amp; awards</span>'
+        '<section class="so2-highlights" aria-label="Dining and press distinctions"><span class="so2-hl-label">Also noted</span>'
         + "".join(_chips) + "</section>"
     ) if _chips else ""
     _rev_count = (1 if review_href else 0) + len(o["ytReviews"]) + len(o["awards"]) + len(o["editorial"])
@@ -1993,7 +2043,7 @@ def render_seo_page(
   <script>if(window.self!==window.top||location.search.includes("embed=1"))document.documentElement.classList.add("is-embedded");</script>
   <style>.site-header{{background:#071323!important;}}html.is-embedded .site-header,html.is-embedded .site-footer,html.is-embedded .hub-back-link{{display:none!important;}}</style>
   <link rel="stylesheet" href="../../assets/styles.min.css?v=48" />
-  <link rel="stylesheet" href="../../assets/stayodds-hotel.css?v=8" />
+  <link rel="stylesheet" href="../../assets/stayodds-hotel.css?v=9" />
   <script data-goatcounter="https://stayodds.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
   <script type="text/javascript">
       (function(c,l,a,r,i,t,y){{
@@ -2067,7 +2117,7 @@ def render_seo_page(
 
       {so_voices_html}
 
-      <section class="so2-section"><h2 class="so2-h2">Before you book</h2>{trip_context_html}{so_more_facts}</section>
+      <section class="so2-section" id="before-book"><h2 class="so2-h2">Before you book</h2>{trip_context_html}{so_more_facts}</section>
       {so_love_html}
 
       <section class="so2-tabs" data-so2-tabs id="more-reviews">

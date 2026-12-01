@@ -61,8 +61,8 @@
     var m = location.pathname.match(/\/stayodds\/([^/]+)\/?$/);
     if (!m) return;
     var hotelId = decodeURIComponent(m[1]);
-    var host = document.querySelector('.so2-actions');
-    if (!host || host.querySelector('.so-trip-add-btn')) return;
+    var host = document.querySelector('.so2-actions-secondary') || document.querySelector('.so2-actions');
+    if (!host || document.querySelector('.so-trip-add-btn')) return;
 
     var btn = document.createElement('button');
     btn.type = 'button';
