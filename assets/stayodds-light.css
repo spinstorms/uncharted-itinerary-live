@@ -367,11 +367,20 @@ html .map-search-hero .map-search-sub,html .map-search-hero .map-search-hero-cop
 html .map-search-hero .discover-prompt-pill{background:rgba(255,255,255,.14)!important;border:1px solid rgba(255,255,255,.22)!important;color:#FFFFFF!important}
 html .map-search-hero .discover-prompt-pill:hover{background:rgba(255,255,255,.24)!important}
 
-/* Insights Page Header: Clean Rounded Dark Espresso Card (no sharp clipped corners) */
-html .gi .wrap > header{background:#1D1916!important;border:1px solid #2E2722!important;border-radius:26px!important;padding:28px 32px!important;margin:8px 0 14px!important;box-shadow:0 18px 42px rgba(23,21,19,.14)!important;color:#FFFFFF!important}
-html .gi .wrap > header .eyebrow{color:#FF8C5A!important;font-weight:800!important;letter-spacing:.12em!important;text-transform:uppercase!important}
-html .gi .wrap > header h1{color:#FFFFFF!important;margin:6px 0 10px!important}
-html .gi .wrap > header p,html .gi .wrap > header .lead{color:rgba(255,255,255,.84)!important;margin:0!important}
+/* Insights Page Header: Clean Rounded Dark Espresso Card with guaranteed white/coral text */
+html body .gi .wrap > header{--ink:#FFFFFF;--ink2:rgba(255,255,255,.86);--muted:rgba(255,255,255,.72);background:#1D1916!important;border:1px solid #2E2722!important;border-radius:26px!important;padding:28px 32px!important;margin:8px 0 14px!important;box-shadow:0 18px 42px rgba(23,21,19,.14)!important;color:#FFFFFF!important}
+html body .gi .wrap > header .eyebrow{color:#FF8C5A!important;font-weight:800!important;letter-spacing:.12em!important;text-transform:uppercase!important}
+html body .gi .wrap > header h1,html body .gi .wrap > header h1 *{color:#FFFFFF!important;margin:6px 0 10px!important}
+html body .gi .wrap > header p,html body .gi .wrap > header .sub,html body .gi .wrap > header .lead,html body .gi .wrap > header p *{color:rgba(255,255,255,.86)!important;margin:0!important}
+
+/* Lighter, Airier Compare Head-to-Head Box (removes heavy nested borders) */
+html .h2h-box{background:#FFFFFF!important;border:1px solid #EDE3D7!important;border-radius:24px!important;box-shadow:0 6px 20px rgba(27,26,23,.04)!important;padding:20px 22px!important}
+html .h2h-matchups-drawer{background:#FAF6F0!important;border:1px solid #EDE3D7!important;border-radius:14px!important;padding:8px 14px!important;box-shadow:none!important}
+html .h2h-date-bar,html .date-rate-bar{background:transparent!important;border:0!important;border-bottom:1px solid #EFE6DA!important;border-radius:0!important;padding:8px 0 14px!important;margin-bottom:14px!important}
+html .h2h-selectors-enhanced{background:transparent!important;border:0!important;padding:0!important;gap:14px!important}
+html .h2h-selector-card{background:#FAF6F0!important;border:1px solid #EDE3D7!important;border-radius:20px!important;padding:14px!important;box-shadow:none!important}
+html .h2h-selector-card input[type="search"],html .h2h-selector-card input[type="text"],html .h2h-selector-card select{background:#FFFFFF!important;border:1px solid #E5D8C8!important;border-radius:12px!important;box-shadow:none!important;font-size:13.5px!important}
+html .h2h-swap-col .btn-outline,html .h2h-swap-btn{background:#FFFFFF!important;border:1px solid #E5D8C8!important;border-radius:999px!important;box-shadow:0 2px 8px rgba(27,26,23,.05)!important;font-weight:700!important}
 
 .map-toolbar{display:flex;flex-direction:column;gap:12px;align-items:stretch!important}
 #regionPills{display:flex!important;flex-wrap:nowrap!important;overflow-x:auto!important;gap:12px!important;padding:6px 2px 8px!important;scrollbar-width:none}
