@@ -172,6 +172,21 @@ def write_trips(dist: Path, shell_html: str) -> list[str]:
     <div id="tbApp">
       <div class="tb-empty"><p>Loading StayOdds Trip Builder…</p></div>
     </div>
+
+    <section class="tb-summary" aria-label="About the StayOdds Trip Planner" style="margin-top:28px;">
+      <div class="tb-kicker">How Trip Planning Works on StayOdds</div>
+      <h2 style="margin:0;font-size:20px;font-weight:800;color:#1B1A17;">Map Multi-Hotel Luxury Itineraries With Real StayOdds Scores</h2>
+      <p style="margin:0;font-size:14.5px;line-height:1.68;color:#4A443C;">Luxury trips rarely stop at a single hotel &mdash; whether you are pairing Bangkok with Koh Samui, Tokyo with Kyoto and Okinawa, or splitting a Maldives escape across two atolls. The StayOdds Trip Planner lets you combine any of our 3,967 luxury properties onto one satellite route map, track your average trip StayOdds percentage, estimate nightly room and transfer budgets, and export your confirmed stops straight to Apple or Google Calendar (.ics).</p>
+      <p style="margin:0;font-size:14.5px;line-height:1.68;color:#4A443C;">Every hotel added to your itinerary carries its verified guest consensus, official award status, and (where we have personally stayed) our six-category scorecard covering Value, Room, Facilities, Resort Feel, Food, and Service &amp; Communication. Start from a popular regional guide or review our <a href="/methodology/" style="color:#C2410C;font-weight:700;">scoring methodology</a>:</p>
+      <div class="tb-meta-row" style="margin-top:4px;">
+        <a class="tb-stat-pill" href="/destinations/thailand/" style="text-decoration:none;">Thailand Luxury Hotels &rarr;</a>
+        <a class="tb-stat-pill" href="/destinations/maldives/" style="text-decoration:none;">Maldives Resorts &rarr;</a>
+        <a class="tb-stat-pill" href="/destinations/japan/" style="text-decoration:none;">Japan Hotels &amp; Ryokans &rarr;</a>
+        <a class="tb-stat-pill" href="/destinations/italy/" style="text-decoration:none;">Italy Luxury Stays &rarr;</a>
+        <a class="tb-stat-pill" href="/destinations/bali-indonesia/" style="text-decoration:none;">Bali &amp; Indonesia &rarr;</a>
+        <a class="tb-stat-pill" href="/hotels/" style="text-decoration:none;">Full World Map &rarr;</a>
+      </div>
+    </section>
   </main>
 
   <div id="tbPickerModal" class="tb-modal" role="dialog" aria-modal="true" aria-label="Pick hotels">

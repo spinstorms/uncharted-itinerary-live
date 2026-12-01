@@ -1,0 +1,350 @@
+"""Build first-party trust pages for https://stayodds.com:
+  /about/, /methodology/, /contact/, /privacy/, /terms/
+
+Uses the shared StayOdds header/footer shell so light/dark mode, navigation,
+and Poppins typography stay 100% consistent with the rest of stayodds.com.
+"""
+from __future__ import annotations
+
+import re
+from pathlib import Path
+
+TRUST_CSS = """
+<style>
+.so-trust-wrap{max-width:920px;margin:0 auto;padding:32px 20px 68px}
+.so-trust-hero{background:var(--surface,#fff);border:1px solid var(--border,#e2e8f0);border-radius:24px;padding:30px 28px;margin-bottom:24px;box-shadow:0 12px 32px rgba(15,23,42,.06)}
+.so-trust-kicker{display:inline-block;font-size:11.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#e8501a;margin-bottom:8px}
+.so-trust-hero h1{margin:0 0 10px;font-size:clamp(26px,4vw,38px);font-weight:800;letter-spacing:-.025em;line-height:1.15;color:var(--text,#0f172a)}
+.so-trust-hero p{margin:0;font-size:15.5px;line-height:1.65;color:var(--text-muted,#475569)}
+.so-trust-card{background:var(--surface,#fff);border:1px solid var(--border,#e2e8f0);border-radius:20px;padding:24px 26px;margin-bottom:18px}
+.so-trust-card h2{margin:0 0 10px;font-size:20px;font-weight:800;letter-spacing:-.015em;color:var(--text,#0f172a)}
+.so-trust-card h3{margin:16px 0 6px;font-size:16px;font-weight:700;color:var(--text,#0f172a)}
+.so-trust-card p,.so-trust-card li{font-size:14.8px;line-height:1.7;color:var(--text-muted,#334155)}
+.so-trust-card ul,.so-trust-card ol{margin:8px 0 0;padding-left:20px;display:grid;gap:6px}
+.so-trust-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:14px}
+@media (max-width:720px){.so-trust-grid{grid-template-columns:1fr}}
+.so-cat-box{background:var(--surface-2,#faf6f0);border:1px solid var(--border,#f2d7c3);border-radius:16px;padding:15px 16px}
+.so-cat-box strong{display:block;font-size:15px;font-weight:800;color:#c2410c;margin-bottom:4px}
+.so-cat-box span{display:block;font-size:13.8px;line-height:1.55;color:var(--text-muted,#475569)}
+.so-trust-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.so-trust-links a{display:inline-flex;align-items:center;gap:6px;padding:9px 15px;border-radius:999px;border:1px solid var(--border,#e2e8f0);background:var(--surface-2,#faf6f0);color:var(--text,#0f172a);font-size:13.5px;font-weight:700;text-decoration:none}
+.so-trust-links a:hover{border-color:#e8501a;color:#e8501a}
+</style>
+"""
+
+PAGES: dict[str, dict[str, str]] = {
+    "about": {
+        "title": "About StayOdds. — Independent Luxury Hotel Comparisons",
+        "description": "Who runs StayOdds, how our self-funded stays with The Uncharted Itinerary work, and why we compare luxury hotels across critics, guests, and first-hand visits.",
+        "schema_type": "AboutPage",
+        "body": """
+    <div class="so-trust-wrap">
+      <section class="so-trust-hero">
+        <span class="so-trust-kicker">About StayOdds.</span>
+        <h1>Critics vs. Real Guests &mdash; Plus Our Own Self-Funded Stays</h1>
+        <p>StayOdds is an independent luxury hotel comparison platform built by Oliver and the team behind <a href="https://uncharteditinerary.com/">The Uncharted Itinerary</a>. We created StayOdds to solve a simple frustration: glossy awards rarely tell you whether a $1,500-a-night resort actually delivers for real paying guests.</p>
+      </section>
+
+      <section class="so-trust-card">
+        <h2>Why We Built StayOdds</h2>
+        <p>Luxury hotel research usually forces you to bounce between ten tabs &mdash; official awards like MICHELIN Keys and Forbes Five-Star, editorial reviews, Google and Tripadvisor guest scores, loyalty perk programs, and YouTube room tours. StayOdds brings verified public ratings, official awards, and our own filmed first-hand stays into one transparent comparison engine covering <strong>{{TOTAL_HOTELS}} luxury hotels</strong> worldwide.</p>
+        <p>Every property page separates <strong>what critics and awards say</strong> from <strong>what verified guests experience</strong>, highlighting the Hype vs. Reality Opinion Gap so you can see where reputation matches reality &mdash; and where it does not.</p>
+      </section>
+
+      <section class="so-trust-card">
+        <h2>Editorial Independence &amp; Self-Funded Stays</h2>
+        <ul>
+          <li><strong>No pay-to-play rankings:</strong> Hotels cannot pay to be listed higher, remove negative guest sentiment, or alter their StayOdds percentage.</li>
+          <li><strong>Self-funded first-hand reviews:</strong> Properties marked <em>First-Hand Verified</em> reflect real stays filmed and published on <a href="https://www.youtube.com/@TheUnchartedItinerary" target="_blank" rel="noopener noreferrer">@TheUnchartedItinerary</a>. If a property ever provides a media rate or complimentary element, we disclose it clearly in the review.</li>
+          <li><strong>No invented scores:</strong> We never fabricate numeric scores for hotels we have not scored. Where data is missing from a public source, we leave it blank rather than guessing.</li>
+        </ul>
+      </section>
+
+      <section class="so-trust-card">
+        <h2>StayOdds Apps &amp; The Uncharted Itinerary</h2>
+        <p>StayOdds is available on the web at <a href="https://stayodds.com/">stayodds.com</a> and via our native mobile app on <a href="https://apps.apple.com/app/id6839838086" target="_blank" rel="noopener noreferrer">iOS App Store</a> (Android coming soon). For full room tours, honest stay walkthroughs, and long-form written reviews, visit our companion channel hub at <a href="https://uncharteditinerary.com/">uncharteditinerary.com</a>.</p>
+        <div class="so-trust-links">
+          <a href="/methodology/">Read Our Scoring Methodology &rarr;</a>
+          <a href="/hotels/">Explore the World Map &rarr;</a>
+          <a href="/brands/">View Brand Leaderboard &rarr;</a>
+          <a href="/contact/">Contact Us &rarr;</a>
+        </div>
+      </section>
+    </div>
+""",
+    },
+    "methodology": {
+        "title": "StayOdds Methodology — How We Score & Compare Luxury Hotels",
+        "description": "How the StayOdds percentage, Hype vs. Reality Opinion Gap, official award signals, and our 6-category first-hand hotel scorecard are calculated.",
+        "schema_type": "WebPage",
+        "body": """
+    <div class="so-trust-wrap">
+      <section class="so-trust-hero">
+        <span class="so-trust-kicker">Scoring Methodology</span>
+        <h1>How StayOdds Calculates Every Hotel Score</h1>
+        <p>StayOdds is built on transparent, verifiable inputs &mdash; never opaque black-box rankings or sponsored placements. Here is exactly how the StayOdds percentage, Opinion Gap, and our 6-category first-hand scorecard work.</p>
+      </section>
+
+      <section class="so-trust-card">
+        <h2>1. The StayOdds Percentage (0&ndash;100%)</h2>
+        <p>Each hotel&rsquo;s StayOdds score blends only the verified numeric signals available for that property:</p>
+        <ul>
+          <li><strong>Verified Guest Consensus:</strong> Normalized guest ratings from public review platforms (Google Reviews and Tripadvisor, weighted by review volume where available) so real paying travellers carry primary weight.</li>
+          <li><strong>Sourced Editorial Critics &amp; Official Awards:</strong> Direct, linked ratings from established hotel critics alongside official distinctions including MICHELIN Keys (1, 2, or 3 Keys), Forbes Travel Guide Star Awards, The World&rsquo;s 50 Best Hotels, La Liste, and Travel + Leisure World&rsquo;s Best.</li>
+          <li><strong>First-Hand Uncharted Stay Score:</strong> For the {{VISITED_HOTELS}} properties we have personally stayed at and filmed, our own scored stay is blended directly into the StayOdds percentage and clearly badged as <em>First-Hand Verified</em>.</li>
+        </ul>
+      </section>
+
+      <section class="so-trust-card">
+        <h2>2. Our 6-Category First-Hand Scorecard</h2>
+        <p>When we personally stay at a hotel and publish a full scored review, we evaluate six practical pillars that actually determine whether a luxury stay feels worth the nightly rate:</p>
+        <div class="so-trust-grid">
+          <div class="so-cat-box">
+            <strong>1. Value</strong>
+            <span>Does the total experience justify the real cash or points rate, resort fees, transfer costs, and dining prices?</span>
+          </div>
+          <div class="so-cat-box">
+            <strong>2. Room</strong>
+            <span>Suite or villa layout, privacy, soundproofing, bed comfort, bathroom design, maintenance, and natural light.</span>
+          </div>
+          <div class="so-cat-box">
+            <strong>3. Facilities</strong>
+            <span>Pools, beach access and swimability, gym, spa, kids&rsquo; clubs, boats/water sports, and practical on-property amenities.</span>
+          </div>
+          <div class="so-cat-box">
+            <strong>4. Resort Feel</strong>
+            <span>Atmosphere, landscaping, sense of place, crowd density, visual design, and whether the property feels genuinely special.</span>
+          </div>
+          <div class="so-cat-box">
+            <strong>5. Food</strong>
+            <span>Breakfast quality, restaurant variety, execution, pricing fairness, and in-villa or poolside dining consistency.</span>
+          </div>
+          <div class="so-cat-box">
+            <strong>6. Service &amp; Communication</strong>
+            <span>Pre-arrival coordination, butler or concierge responsiveness, warmth, pacing, and how smoothly issues are resolved.</span>
+          </div>
+        </div>
+        <p style="margin-top:14px;"><em>Note on earlier reviews:</em> Earlier filmed stays in our archive recorded Facilities and Resort Feel together under a single Grounds / Vibe score out of 5. We display those legacy stays honestly as recorded and never invent or split numbers retroactively.</p>
+      </section>
+
+      <section class="so-trust-card">
+        <h2>3. Hype vs. Reality (Opinion Gap)</h2>
+        <p>We compare critic and award prestige against real guest ratings. When guest scores run significantly higher than critic expectations, a hotel is flagged as a strong real-world performer; when prestige outpaces guest satisfaction, we highlight the gap so you can check recent guest feedback before booking.</p>
+      </section>
+
+      <section class="so-trust-card">
+        <h2>4. Data Accuracy &amp; Corrections</h2>
+        <p>Hotel ownership, brand affiliations, loyalty perk programs (such as Four Seasons Preferred Partner, Marriott STARS, Virtuoso, or Hyatt Priv&eacute;), and guest scores evolve over time. If you spot an outdated fact or broken link, please <a href="/contact/">contact us</a> and we will verify and update it.</p>
+        <div class="so-trust-links">
+          <a href="/">Compare Hotels Side-by-Side &rarr;</a>
+          <a href="/insights/">Explore Guest Insights &rarr;</a>
+          <a href="/about/">About StayOdds &rarr;</a>
+        </div>
+      </section>
+    </div>
+""",
+    },
+    "contact": {
+        "title": "Contact StayOdds. — Corrections, Methodology & Press",
+        "description": "Contact the StayOdds and The Uncharted Itinerary team for hotel data corrections, resort requests, methodology questions, or press inquiries.",
+        "schema_type": "ContactPage",
+        "body": """
+    <div class="so-trust-wrap">
+      <section class="so-trust-hero">
+        <span class="so-trust-kicker">Contact StayOdds.</span>
+        <h1>Get in Touch With the StayOdds Team</h1>
+        <p>Questions about a hotel score, a resort you want added to the database, or a factual correction? We read every message directly.</p>
+      </section>
+
+      <section class="so-trust-card">
+        <h2>Direct Email</h2>
+        <p>Email us at <a href="mailto:hello@uncharteditinerary.com"><strong>hello@uncharteditinerary.com</strong></a>. We typically reply within 2&ndash;4 business days (a little longer when we are filming on location).</p>
+        <h3>Best reasons to write</h3>
+        <ul>
+          <li><strong>Hotel data corrections:</strong> Renovations, brand changes, loyalty perk updates, or map pin corrections.</li>
+          <li><strong>Resort requests:</strong> Suggest a luxury property to add to StayOdds (you can also use the <em>+ Request a Resort</em> button in the footer).</li>
+          <li><strong>Methodology &amp; press:</strong> Questions about our scoring formula, guest insights datasets, or media quotes.</li>
+          <li><strong>Privacy &amp; legal requests:</strong> Data inquiries, copyright questions, or policy clarifications.</li>
+        </ul>
+      </section>
+
+      <section class="so-trust-card">
+        <h2>Editorial Boundaries</h2>
+        <p>Please note that we do not accept paid placements, sponsored score boosts, or requests to hide verified public guest ratings. All reviews and scores remain editorially independent.</p>
+        <div class="so-trust-links">
+          <a href="/methodology/">Scoring Methodology &rarr;</a>
+          <a href="/about/">About StayOdds &rarr;</a>
+          <a href="/privacy/">Privacy Policy &rarr;</a>
+          <a href="/terms/">Terms of Use &rarr;</a>
+        </div>
+      </section>
+    </div>
+""",
+    },
+    "privacy": {
+        "title": "Privacy Policy — StayOdds.",
+        "description": "Privacy Policy for stayodds.com explaining analytics, Google AdSense advertising cookies, affiliate links, local browser storage, and your privacy choices.",
+        "schema_type": "WebPage",
+        "body": """
+    <div class="so-trust-wrap">
+      <section class="so-trust-hero">
+        <span class="so-trust-kicker">Privacy Policy</span>
+        <h1>StayOdds Privacy &amp; Cookie Policy</h1>
+        <p>Effective date: December 2026 &bull; Applies to <strong>stayodds.com</strong> (operated by The Uncharted Itinerary).</p>
+      </section>
+
+      <section class="so-trust-card">
+        <h2>1. Information We Collect</h2>
+        <p>StayOdds does not require account registration or login to browse, compare hotels, or build trip itineraries.</p>
+        <ul>
+          <li><strong>Local browser storage:</strong> Your saved hotel shortlists, Trip Planner itineraries, and language/display preferences are stored locally in your browser&rsquo;s <code>localStorage</code> and are not sent to our servers unless you explicitly submit a resort request or email us.</li>
+          <li><strong>Contact emails:</strong> If you email <a href="mailto:hello@uncharteditinerary.com">hello@uncharteditinerary.com</a>, we use your email address solely to respond to your inquiry.</li>
+          <li><strong>Analytics:</strong> We use privacy-focused GoatCounter and Google Analytics 4 (GA4) to understand aggregate page traffic, popular destinations, and site performance.</li>
+        </ul>
+      </section>
+
+      <section class="so-trust-card">
+        <h2>2. Advertising &amp; Google AdSense</h2>
+        <p>StayOdds uses Google AdSense to display advertisements. Third-party vendors, including Google, use cookies to serve ads based on a user&rsquo;s prior visits to this website or other websites.</p>
+        <p>Google&rsquo;s use of advertising cookies enables it and its partners to serve ads to you based on your visit to StayOdds and/or other sites on the Internet. You may opt out of personalized advertising at any time by visiting <a href="https://adssettings.google.com/" target="_blank" rel="noopener noreferrer">Google Ads Settings</a> or <a href="https://www.aboutads.info/choices/" target="_blank" rel="noopener noreferrer">aboutads.info</a>.</p>
+      </section>
+
+      <section class="so-trust-card">
+        <h2>3. Affiliate Partners &amp; Outbound Links</h2>
+        <p>Some outbound links to hotel booking platforms (such as Booking.com, Expedia, Hotels.com, Agoda, Trip.com), flights, tours, eSIMs, and travel cards are affiliate links managed via partners including Travelpayouts. When you click an outbound link, that partner&rsquo;s own privacy and cookie policy applies.</p>
+      </section>
+
+      <section class="so-trust-card">
+        <h2>4. Your Rights &amp; Contact</h2>
+        <p>Depending on your region (including UK/EEA GDPR and California CCPA), you may request access to, correction of, or deletion of personal data you have directly shared with us. Contact <a href="mailto:hello@uncharteditinerary.com">hello@uncharteditinerary.com</a> for any privacy request.</p>
+      </section>
+    </div>
+""",
+    },
+    "terms": {
+        "title": "Terms of Use & Affiliate Disclosure — StayOdds.",
+        "description": "Terms of Use, editorial independence statement, pricing disclaimer, and affiliate disclosure for stayodds.com.",
+        "schema_type": "WebPage",
+        "body": """
+    <div class="so-trust-wrap">
+      <section class="so-trust-hero">
+        <span class="so-trust-kicker">Terms of Use</span>
+        <h1>StayOdds Terms of Use &amp; Disclosures</h1>
+        <p>Effective date: December 2026 &bull; By accessing <strong>stayodds.com</strong>, you agree to these terms.</p>
+      </section>
+
+      <section class="so-trust-card">
+        <h2>1. Informational &amp; Editorial Purpose</h2>
+        <p>StayOdds provides luxury hotel comparisons, aggregated public rating snapshots, award references, and first-hand travel commentary for general informational purposes. Hotel rates, room availability, loyalty perks, renovation status, and transfer policies change frequently &mdash; always confirm final booking terms directly with the hotel or your booking provider before paying.</p>
+      </section>
+
+      <section class="so-trust-card">
+        <h2>2. Affiliate &amp; Advertising Disclosure</h2>
+        <p>StayOdds is free to use. We earn revenue through display advertising (Google AdSense) and affiliate commissions when visitors book hotels, flights, tours, eSIMs, or travel products through partner links on this site. This comes at zero extra cost to you and <strong>never</strong> influences our StayOdds percentages, brand rankings, or first-hand hotel scores.</p>
+      </section>
+
+      <section class="so-trust-card">
+        <h2>3. Intellectual Property</h2>
+        <p>Original StayOdds copy, scoring methodology presentation, custom graphics, and first-hand reviews belong to The Uncharted Itinerary / StayOdds. Third-party hotel names, brand trademarks, and official award designations (such as MICHELIN Keys or Forbes Five-Star) belong to their respective owners and are referenced strictly for editorial identification.</p>
+      </section>
+
+      <section class="so-trust-card">
+        <h2>4. Limitation of Liability</h2>
+        <p>We strive for accuracy across all {{TOTAL_HOTELS}} hotel profiles, but StayOdds is provided &ldquo;as is&rdquo; without warranties of any kind. We are not a travel agency or booking merchant and are not responsible for reservations, cancellations, or experiences fulfilled by third-party hotels or booking platforms.</p>
+      </section>
+
+      <section class="so-trust-card">
+        <h2>5. Contact</h2>
+        <p>Questions about these terms can be sent to <a href="mailto:hello@uncharteditinerary.com">hello@uncharteditinerary.com</a>.</p>
+      </section>
+    </div>
+""",
+    },
+}
+
+
+def write_stayodds_trust_pages(
+    dist: Path,
+    shell_html: str,
+    total_hotels: int,
+    visited_hotels: int,
+) -> list[str]:
+    """Generate /about/, /methodology/, /contact/, /privacy/, /terms/ inside dist."""
+    m_head = re.search(r"([\s\S]*?</header>)", shell_html)
+    m_foot = re.search(r"(<footer[\s\S]*)", shell_html)
+    if not m_head or not m_foot:
+        raise RuntimeError("Could not extract header/footer shell for StayOdds trust pages")
+
+    head_tpl = m_head.group(1)
+    foot_tpl = m_foot.group(1)
+    # Remove page-specific scripts/active markers from shell
+    head_tpl = re.sub(r' class="active" aria-current="page"', "", head_tpl)
+    head_tpl = re.sub(r' aria-current="page"', "", head_tpl)
+    foot_tpl = re.sub(r'<script[^>]+src="[^"]*(?:hotels|compare|brands)\.js[^"]*"[^>]*></script>\s*', "", foot_tpl)
+
+    created: list[str] = []
+    for slug, cfg in PAGES.items():
+        url = f"https://stayodds.com/{slug}/"
+        h = head_tpl
+        h = re.sub(r"<title>[\s\S]*?</title>", f"<title>{cfg['title']}</title>", h, count=1)
+        h = re.sub(
+            r'<meta name="description" content="[^"]*"\s*/?>',
+            f'<meta name="description" content="{cfg["description"]}" />',
+            h,
+            count=1,
+        )
+        h = re.sub(
+            r'<link rel="canonical" href="[^"]*"\s*/?>',
+            f'<link rel="canonical" href="{url}" />',
+            h,
+            count=1,
+        )
+        h = re.sub(
+            r'<meta property="og:title" content="[^"]*"\s*/?>',
+            f'<meta property="og:title" content="{cfg["title"]}" />',
+            h,
+            count=1,
+        )
+        h = re.sub(
+            r'<meta property="og:description" content="[^"]*"\s*/?>',
+            f'<meta property="og:description" content="{cfg["description"]}" />',
+            h,
+            count=1,
+        )
+        h = re.sub(
+            r'<meta property="og:url" content="[^"]*"\s*/?>',
+            f'<meta property="og:url" content="{url}" />',
+            h,
+            count=1,
+        )
+        # Replace page-specific JSON-LD with clean trust page JSON-LD
+        ld_json = (
+            '<script type="application/ld+json">\n'
+            "  {\n"
+            '    "@context": "https://schema.org",\n'
+            f'    "@type": "{cfg["schema_type"]}",\n'
+            f'    "name": "{cfg["title"]}",\n'
+            f'    "url": "{url}",\n'
+            '    "publisher": {\n'
+            '      "@type": "Organization",\n'
+            '      "name": "StayOdds by The Uncharted Itinerary",\n'
+            '      "url": "https://stayodds.com/"\n'
+            "    }\n"
+            "  }\n"
+            "  </script>"
+        )
+        h = re.sub(r'<script type="application/ld\+json">[\s\S]*?</script>', ld_json, h, count=1)
+        h = h.replace("</head>", f"{TRUST_CSS}\n</head>", 1)
+
+        body = (
+            cfg["body"]
+            .replace("{{TOTAL_HOTELS}}", f"{total_hotels:,}")
+            .replace("{{VISITED_HOTELS}}", f"{visited_hotels:,}")
+        )
+        page_html = f"{h}\n  <main>\n{body}\n  </main>\n\n  {foot_tpl}"
+        out_dir = dist / slug
+        out_dir.mkdir(parents=True, exist_ok=True)
+        (out_dir / "index.html").write_text(page_html, encoding="utf-8")
+        created.append(f"/{slug}/")
+
+    return created

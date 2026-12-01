@@ -95,7 +95,7 @@ def rewrite_html_for_stayodds(html: str, page_kind: str) -> str:
     if "stayodds-trip-nav.js" not in html and "</body>" in html:
         html = html.replace("</body>", '  <script src="/assets/stayodds-trip-nav.js?v=4" defer></script>\n</body>', 1)
     if "stayodds-light.css" not in html and "</head>" in html:
-        html = html.replace("</head>", '  <link rel="stylesheet" href="/assets/stayodds-light.css?v=18" />\n</head>', 1)
+        html = html.replace("</head>", '  <link rel="stylesheet" href="/assets/stayodds-light.css?v=19" />\n</head>', 1)
     if "stayodds-i18n.js" not in html and "</head>" in html:
         html = html.replace("</head>", '  <script src="/assets/stayodds-i18n.js?v=3" defer></script>\n</head>', 1)
     # 2. Root-absolute assets, favicons, data preloads & banner CSS vars
@@ -112,11 +112,25 @@ def rewrite_html_for_stayodds(html: str, page_kind: str) -> str:
     html = re.sub(r'styles\.min\.css\?v=\d+', 'styles.min.css?v=48', html)
 
     # 3. Cross-domain navigation links to The Uncharted Itinerary Hub
-    for hub_section in ("cameras", "links", "about", "faq", "contact", "privacy"):
+    for hub_section in ("cameras", "links", "faq", "reviews"):
         html = re.sub(
             rf'href=["\'](?:\.\./)+{hub_section}/["\']',
             f'href="{HUB_URL}/{hub_section}/"',
             html,
+        )
+    # First-party StayOdds trust & methodology pages stay on stayodds.com
+    for trust_section in ("about", "methodology", "contact", "privacy", "terms"):
+        html = re.sub(
+            rf'href=["\'](?:(?:\.\./)+|{re.escape(HUB_URL)}/){trust_section}/["\']',
+            f'href="/{trust_section}/"',
+            html,
+        )
+    # Ensure every stayodds.com footer links to /methodology/ and /terms/ locally
+    if 'href="/privacy/"' in html and 'href="/methodology/"' not in html:
+        html = html.replace(
+            '<a href="/privacy/">Privacy Policy</a>',
+            '<a href="/methodology/">Methodology</a>\n          <a href="/privacy/">Privacy Policy</a>\n          <a href="/terms/">Terms of Use</a>',
+            1,
         )
     # Relative links pointing back to the Hub home ("../" or "../../")
     html = re.sub(r'href=["\'](?:\.\./)+["\']', f'href="{HUB_URL}/"', html)
@@ -471,6 +485,10 @@ def main() -> None:
     from build_trips import write_trips
 
     list_paths += write_trips(DIST, load_template("hotels/index.html"))
+
+    from build_stayodds_trust_pages import write_stayodds_trust_pages
+
+    list_paths += write_stayodds_trust_pages(DIST, load_template("hotels/index.html"), total_hotels, visited_hotels)
     # merged duplicates: their old page URL forwards to the hotel we kept
     try:
         merges = json.loads((ROOT / "data" / "property-corrections.json").read_text(encoding="utf-8")).get("merge") or {}

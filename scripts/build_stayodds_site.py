@@ -1100,18 +1100,30 @@ def render_seo_page(
         f'<span class="tag tag-caution">{ICO_ALERT} {esc(rf)}</span>' for rf in (h.get("redFlags") or [])
     )
 
-    # First-hand 5-axis bars matching exact YouTube video categories (/25 total)
+    # First-hand 6-category scorecard (Value, Room, Facilities, Resort Feel, Food, Service & Communication)
+    # Maps cleanly from recorded hotels.json fields without inventing or splitting legacy scores.
     scores_html = ""
     if o["firstHand"] and h.get("scores"):
         s = h["scores"]
-        for lbl, key in [
-            ("Value", "value"),
-            ("Room Quality", "rooms"),
-            ("Vibe / Layout", "grounds"),
-            ("Food", "food"),
-            ("Service", "service"),
-        ]:
-            raw = s.get(key)
+        has_split_grounds = s.get("facilities") is not None or s.get("resortFeel") is not None
+        if has_split_grounds:
+            cat_rows = [
+                ("Value", s.get("value")),
+                ("Room", s.get("room") if s.get("room") is not None else s.get("rooms")),
+                ("Facilities", s.get("facilities")),
+                ("Resort Feel", s.get("resortFeel")),
+                ("Food", s.get("food")),
+                ("Service &amp; Communication", s.get("serviceCommunication") if s.get("serviceCommunication") is not None else s.get("service")),
+            ]
+        else:
+            cat_rows = [
+                ("Value", s.get("value")),
+                ("Room", s.get("room") if s.get("room") is not None else s.get("rooms")),
+                ("Facilities &amp; Resort Feel", s.get("grounds")),
+                ("Food", s.get("food")),
+                ("Service &amp; Communication", s.get("serviceCommunication") if s.get("serviceCommunication") is not None else s.get("service")),
+            ]
+        for lbl, raw in cat_rows:
             if raw is None:
                 continue
             val = float(raw)
@@ -1120,6 +1132,13 @@ def render_seo_page(
                 f'<div class="detail-bar-row"><div class="detail-bar-top"><span>{lbl}</span>'
                 f'<strong>{fmt_score_num(val)} / 5</strong></div><div class="detail-bar-track">'
                 f'<div class="detail-bar-fill" style="width:{pct}%"></div></div></div>'
+            )
+        if scores_html:
+            scores_html += (
+                '<p class="detail-panel-sub" style="margin-top:10px;font-size:12.5px;">'
+                'Scored from our own self-funded stay across our six-category rubric '
+                '(Value, Room, Facilities, Resort Feel, Food, and Service &amp; Communication). '
+                '<a href="/methodology/">How StayOdds scores hotels &rarr;</a></p>'
             )
 
     review_href = ""

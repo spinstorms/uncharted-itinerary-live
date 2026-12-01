@@ -316,4 +316,28 @@ html .site-header .nav-trips-pill:hover,html .site-header .nav-trips-pill.active
 .yt-channel-btn{display:inline-flex;align-items:center;justify-content:center;padding:11px 18px;border-radius:999px;background:#DC2626;color:#FFFFFF!important;font-size:13.5px;font-weight:800;text-decoration:none!important;white-space:nowrap;transition:transform .15s ease,background .15s ease}
 .yt-channel-btn:hover{background:#B91C1C;transform:translateY(-1px)}
 
+/* Option 1 Calm Editorial Hero Banner with Glossy YouTube Play Pill inside Banner */
+.discover-hero-section.is-editorial-v1{padding:18px 0 6px!important;background:transparent!important}
+.discover-hero-canvas.is-editorial-v1{position:relative;border-radius:26px!important;overflow:hidden;min-height:356px!important;padding:30px 36px 34px!important;box-shadow:0 20px 48px rgba(20,18,16,.13)!important;background-size:cover!important;background-position:center!important}
+.discover-hero-canvas.is-editorial-v1::before{content:"";position:absolute;inset:0;background:linear-gradient(95deg,rgba(14,16,20,.80) 0%,rgba(14,16,20,.54) 48%,rgba(14,16,20,.16) 100%)!important;z-index:0}
+.discover-hero-inner.is-editorial-v1{position:relative;z-index:2;display:flex!important;flex-direction:column!important;justify-content:space-between!important;align-items:stretch!important;text-align:left!important;min-height:292px;padding:0!important;max-width:none!important}
+.hero-v1-top-row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:24px}
+.discover-hero-eyebrow.is-v1-pill{margin:0!important;padding:6px 13px!important;border-radius:999px!important;background:rgba(255,255,255,.15)!important;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.24)!important;color:#FFFFFF!important;font-size:11.5px!important;font-weight:700!important;letter-spacing:.1em!important}
+.hero-yt-play-pill{display:inline-flex;align-items:center;gap:9px;padding:7px 15px 7px 8px;border-radius:999px;background:rgba(15,13,12,.74);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.28);color:#FFFFFF!important;font-size:12.5px;font-weight:700;text-decoration:none!important;box-shadow:0 10px 24px rgba(0,0,0,.24);transition:transform .16s ease,background .16s ease}
+.hero-yt-play-pill:hover{background:rgba(15,13,12,.90);transform:translateY(-1px)}
+.hero-yt-play-circle{width:28px;height:28px;border-radius:50%;background:#FF0033;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;box-shadow:0 4px 12px rgba(255,0,51,.48)}
+.hero-yt-play-circle svg{margin-left:2px}
+.hero-v1-main{max-width:650px}
+.discover-hero-title.is-v1-title{margin:0 0 8px!important;font-size:clamp(32px,4.4vw,46px)!important;line-height:1.06!important;text-align:left!important;letter-spacing:-.025em!important;color:#FFFFFF!important}
+.hero-v1-sub{margin:0 0 20px;font-size:15px;line-height:1.52;color:rgba(255,255,255,.88);font-weight:400;max-width:560px}
+.discover-search-shell.is-v1-search{margin:0!important;max-width:640px!important;width:100%!important}
+.discover-prompts-row.is-v1-prompts{justify-content:flex-start!important;margin-top:12px!important}
+.discover-prompts-row.is-v1-prompts .discover-prompt-pill{background:rgba(255,255,255,.16)!important;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.28)!important;color:#FFFFFF!important;font-size:12.5px!important;padding:6px 13px!important}
+.discover-prompts-row.is-v1-prompts .discover-prompt-pill:hover{background:rgba(255,255,255,.28)!important}
+@media (max-width:720px){
+  .discover-hero-canvas.is-editorial-v1{border-radius:20px!important;padding:22px 18px 24px!important;min-height:320px!important}
+  .discover-hero-canvas.is-editorial-v1::before{background:linear-gradient(180deg,rgba(14,16,20,.68) 0%,rgba(14,16,20,.56) 55%,rgba(14,16,20,.78) 100%)!important}
+  .hero-v1-top-row{margin-bottom:18px}
+}
+
 
