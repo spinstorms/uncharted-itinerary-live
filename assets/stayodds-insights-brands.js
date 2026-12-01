@@ -9,6 +9,10 @@
   var general = [].slice.call(wrap.querySelectorAll("section.panel"));
   var css = document.createElement("style");
   css.textContent =
+    ".gi .wrap>header{background:#1D1916!important;border:1px solid #2E2722!important;border-radius:26px!important;padding:28px 32px!important;color:#FFFFFF!important}" +
+    ".gi .wrap>header .eyebrow{color:#FF8C5A!important;-webkit-text-fill-color:#FF8C5A!important}" +
+    ".gi .wrap>header h1,.gi .wrap>header h1 *{color:#FFFFFF!important;-webkit-text-fill-color:#FFFFFF!important}" +
+    ".gi .wrap>header p,.gi .wrap>header p *{color:rgba(255,255,255,.88)!important;-webkit-text-fill-color:rgba(255,255,255,.88)!important}" +
     ".so-btabs{display:flex;flex-direction:column;gap:8px;margin:6px 0 6px;min-width:0;max-width:100%}" +
     ".so-btabs-row{display:flex;flex-wrap:nowrap;overflow-x:auto;gap:12px;align-items:flex-start;min-width:0;max-width:100%;padding:6px 2px 10px;scrollbar-width:none}" +
     ".so-btabs-row::-webkit-scrollbar{display:none}" +
