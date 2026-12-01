@@ -92,8 +92,10 @@ def rewrite_html_for_stayodds(html: str, page_kind: str) -> str:
         html = html.replace("</body>", '  <script src="/assets/stayodds-photo-viewer.js?v=3" defer></script>\n</body>', 1)
     if "stayodds-bands.js" not in html and "</body>" in html:
         html = html.replace("</body>", '  <script src="/assets/stayodds-bands.js?v=1" defer></script>\n</body>', 1)
+    if "stayodds-trip-nav.js" not in html and "</body>" in html:
+        html = html.replace("</body>", '  <script src="/assets/stayodds-trip-nav.js?v=1" defer></script>\n</body>', 1)
     if "stayodds-light.css" not in html and "</head>" in html:
-        html = html.replace("</head>", '  <link rel="stylesheet" href="/assets/stayodds-light.css?v=10" />\n</head>', 1)
+        html = html.replace("</head>", '  <link rel="stylesheet" href="/assets/stayodds-light.css?v=11" />\n</head>', 1)
     if "stayodds-i18n.js" not in html and "</head>" in html:
         html = html.replace("</head>", '  <script src="/assets/stayodds-i18n.js?v=3" defer></script>\n</head>', 1)
     # 2. Root-absolute assets, favicons, data preloads & banner CSS vars
@@ -465,6 +467,9 @@ def main() -> None:
     from build_holidays import write_holidays
 
     list_paths += write_holidays(DIST, hotels, load_template("hotels/index.html"))
+    from build_trips import write_trips
+
+    list_paths += write_trips(DIST, load_template("hotels/index.html"))
     # merged duplicates: their old page URL forwards to the hotel we kept
     try:
         merges = json.loads((ROOT / "data" / "property-corrections.json").read_text(encoding="utf-8")).get("merge") or {}

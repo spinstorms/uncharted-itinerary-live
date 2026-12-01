@@ -1,99 +1,153 @@
-/* StayOdds light theme (Nov 2026): white header, brighter hero, sand page, light footer */
-:root{--so-ink:#1B2A42;--so-ink-2:#4B5768;--so-sand:#FBF7EF;--so-line:#EDE5D6;--so-coral:#E8501A}
-html body.stayodds-warm-canvas,html body{background:var(--so-sand)}
-/* header */
-html .site-header,html .site-header.stayodds-site-header{background:#FFFFFF!important;border-bottom:1px solid var(--so-line)!important;box-shadow:0 1px 0 rgba(27,42,66,.03)!important}
-html .site-header .stayodds-wordmark-lg{color:var(--so-ink)!important}
-html .site-header .nav-links a,html .site-header .stayodds-clean-nav a{color:var(--so-ink)!important}
-html .site-header .nav-links a svg,html .site-header .stayodds-clean-nav a svg{color:var(--so-ink)!important;stroke:currentColor}
-html .site-header .nav-links a.active{background:#F6EFE2!important;color:var(--so-ink)!important}
-html .site-header .nav-links a:hover{background:#FBF3E6!important;color:var(--so-coral)!important}
-html .site-header .nav-uncharted-pill{color:var(--so-coral)!important;background:#FFF1EA!important;border-color:#FFD9C7!important}
-html .site-header .nav-deals-btn{color:var(--so-coral)!important;border-color:var(--so-coral)!important;background:#FFFFFF!important}
-html .site-header .mobile-menu-btn{background:#F6EFE2!important;color:var(--so-ink)!important}
-html .site-header .mobile-menu-btn svg{stroke:var(--so-ink)!important}
-html .site-header .header-actions + div > button,html #so-lang-btn{color:var(--so-ink)!important;border-color:#E2D8C6!important}
+/* StayOdds ShareCardV2 Unified Design System (iOS + Android + Web Parity) */
+:root{
+  --so-ink:#1B1A17;
+  --so-ink-2:#4A443C;
+  --so-muted:#6B6257;
+  --so-sand:#FAF6F0;
+  --so-apricot:#FFEFE4;
+  --so-line:#F2D7C3;
+  --so-coral:#E8501A;
+  --so-deep:#C2410C;
+}
+html,html body,html body.stayodds-warm-canvas{background:var(--so-sand)!important;color:var(--so-ink);overflow-x:clip}
+
+/* Header: warm cream editorial bar matching iOS & Android */
+html .site-header,html .site-header.stayodds-site-header{background:#FAF6F0!important;border-bottom:1px solid var(--so-line)!important;box-shadow:none!important}
+html .site-header>.container.header-inner{max-width:1380px;gap:12px}
+html .site-header .stayodds-wordmark-lg{color:var(--so-ink)!important;font-weight:900!important}
+html .site-header .stayodds-dot{color:var(--so-coral)!important}
+html .site-header .nav-links{min-width:0;overflow:hidden;gap:4px!important}
+html .site-header .nav-links a,html .site-header .stayodds-clean-nav a{color:var(--so-ink)!important;padding-left:10px!important;padding-right:10px!important;white-space:nowrap;flex-shrink:0;border-radius:999px!important;font-weight:700!important}
+html .site-header .nav-links a svg,html .site-header .stayodds-clean-nav a svg{color:var(--so-deep)!important;stroke:currentColor}
+html .site-header .nav-links a.active{background:var(--so-apricot)!important;color:var(--so-deep)!important;border:1px solid var(--so-line)!important}
+html .site-header .nav-links a:hover{background:var(--so-apricot)!important;color:var(--so-coral)!important}
+html .site-header .nav-uncharted-pill{color:var(--so-deep)!important;background:var(--so-apricot)!important;border-color:var(--so-line)!important}
+html .site-header .nav-deals-btn{color:var(--so-coral)!important;border-color:var(--so-coral)!important;background:#FFFFFF!important;border-radius:999px!important;font-weight:800!important}
+html .site-header .nav-trips-pill{background:var(--so-coral)!important;color:#FFFFFF!important;border:1px solid var(--so-coral)!important;border-radius:999px!important;padding:7px 14px!important;font-size:13px!important;font-weight:800!important;display:inline-flex;align-items:center;gap:6px;text-decoration:none!important;white-space:nowrap}
+html .site-header .nav-trips-pill:hover{background:var(--so-deep)!important;color:#FFFFFF!important}
+html .site-header .mobile-menu-btn{background:var(--so-apricot)!important;color:var(--so-ink)!important;border:1px solid var(--so-line)!important}
+html .site-header .mobile-menu-btn svg,html .site-header .mobile-menu-btn svg *{stroke:var(--so-ink)!important;color:var(--so-ink)!important}
+html .site-header .header-actions + div > button,html #so-lang-btn{color:var(--so-ink)!important;border-color:var(--so-line)!important;background:#FFFFFF!important;border-radius:999px!important}
 html .site-header .header-actions + div > button svg{stroke:var(--so-ink)!important}
-html .site-header .mobile-nav,html .mobile-nav{background:#FFFFFF!important;border-top:1px solid var(--so-line)}
+html .site-header .mobile-nav,html .mobile-nav{background:var(--so-sand)!important;border-top:1px solid var(--so-line)}
 html .mobile-nav a{color:var(--so-ink)!important}
 html .mobile-nav a.active{color:var(--so-coral)!important}
+@media (max-width:1360px){html .site-header .nav-links a svg{display:none!important}html .site-header .nav-links a{padding-left:8px!important;padding-right:8px!important}html .site-header .nav-links{gap:2px!important}}
+@media (max-width:1180px){html .site-header .nav-uncharted-pill{display:none!important}}
+html .site-header .header-actions,html .site-header .stayodds-brand-group,html #so-lang{flex-shrink:0}
 
-/* dark promo band -> light */
-html .compare-mode-banner{background:#FFFFFF!important;color:var(--so-ink)!important;border-top:1px solid var(--so-line);border-bottom:1px solid var(--so-line)}
-html .compare-mode-banner *{color:inherit}
-/* footer */
-html .site-footer{background:#F3EBDC!important;color:var(--so-ink)!important;border-top:1px solid var(--so-line)}
+/* Editorial Warm Page Headers (replacing harsh orange full-bleed bands) */
+html .so-band,html .compare-mode-banner,html .compare-mode-banner.so-band,html .brands-banner,html .brands-banner.so-band,html .map-search-hero{
+  position:relative;isolation:isolate;
+  background:var(--so-sand)!important;
+  color:var(--so-ink)!important;
+  box-shadow:none!important;clip-path:none!important;
+  padding:24px 0 18px!important;margin-bottom:12px!important;
+  border-bottom:1px solid var(--so-line)!important;border-top:0!important;border-radius:0!important
+}
+html .so-band::before{display:none!important}
+html .so-band *:not(a):not(button):not(input):not(select),
+html .map-search-hero .map-search-title,
+html .map-search-hero .map-search-sub,
+html .map-search-hero .map-search-hero-copy *{color:var(--so-ink)!important}
+html .so-band .al-eyebrow,html .so-band .eyebrow,html .map-search-hero .map-search-kicker{color:var(--so-deep)!important;letter-spacing:.12em!important;text-transform:uppercase!important;font-weight:800!important}
+html .so-band p,html .map-search-hero .map-search-sub{color:var(--so-ink-2)!important}
+html .so-band a.btn,html .so-band .btn{background:var(--so-coral)!important;color:#FFFFFF!important;border-color:var(--so-coral)!important;border-radius:999px!important;font-weight:800!important}
+
+/* Home Hero: Sunlit Rounded Editorial Banner + Airbnb Search Pill */
+html .discover-hero-section{background:var(--so-sand)!important;padding:18px 16px 10px!important}
+html .discover-hero-canvas{max-width:1280px;margin:0 auto!important;border-radius:28px!important;overflow:hidden!important;box-shadow:0 16px 40px rgba(27,26,23,.12)!important}
+html .hero-bg-scrim{background:linear-gradient(rgba(20,14,10,.14) 0%,rgba(20,14,10,.16) 45%,rgba(20,14,10,.52) 100%)!important}
+html .discover-hero-section h1,html .discover-hero-section p{text-shadow:0 2px 14px rgba(15,10,6,.45)}
+html .discover-prompt-pill{background:rgba(255,255,255,.92)!important;color:var(--so-ink)!important;border:1px solid rgba(255,255,255,.65)!important;border-radius:999px!important;text-shadow:none!important;font-weight:700!important}
+html .discover-prompt-pill:hover{background:var(--so-apricot)!important;color:var(--so-deep)!important}
+
+/* Footer */
+html .site-footer{background:var(--so-apricot)!important;color:var(--so-ink)!important;border-top:1px solid var(--so-line)}
 html .site-footer a{color:var(--so-ink)!important}
 html .site-footer p,html .site-footer li,html .site-footer span{color:var(--so-ink-2)!important}
 html .site-footer h3,html .site-footer h4,html .site-footer strong{color:var(--so-ink)!important}
-/* home hero: brighter photo, shade only near the bottom for the headline */
-html .hero-bg-scrim{background:linear-gradient(rgba(7,19,35,.12) 0%,rgba(7,19,35,.10) 40%,rgba(7,19,35,.48) 100%)!important}
-html .discover-hero-section h1,html .discover-hero-section p{text-shadow:0 2px 14px rgba(7,19,35,.45)}
-html .discover-prompt-pill{background:rgba(255,255,255,.88)!important;color:var(--so-ink)!important;border-color:transparent!important;text-shadow:none!important}
-html .site-header .mobile-menu-btn svg,html .site-header .mobile-menu-btn svg *{stroke:var(--so-ink)!important;color:var(--so-ink)!important}
-/* photo-first cards: the details live on the hotel page */
+
+/* ShareCardV2 Apricot Cards: Home, Explore, Directory, Compare H2H, Partner Strip */
+html .tf-card,html .scorecard-card,html .h2h-card,html .partner-deals-card{
+  background:var(--so-apricot)!important;
+  border:1px solid var(--so-line)!important;
+  border-radius:22px!important;
+  box-shadow:0 6px 18px rgba(27,26,23,.05)!important;
+  color:var(--so-ink)!important
+}
+html .tf-card:hover,html .scorecard-card:hover{border-color:var(--so-coral)!important;box-shadow:0 12px 26px rgba(232,80,26,.12)!important}
+html .tf-card-media,html .scorecard-media{border-radius:16px!important;overflow:hidden!important}
 html .tf-card-body .tf-summary-line,html .tf-card-body .tf-room-box{display:none!important}
 html .tf-card-body .tf-summary-box{background:transparent!important;border:0!important;padding:0!important;margin:4px 0 8px!important}
 html .tf-card-body .tf-summary-lead{font-weight:500!important;color:var(--so-ink-2)!important;font-size:14px!important}
-html .tf-score-badge{background:rgba(255,255,255,.95)!important;color:var(--so-ink)!important;box-shadow:0 4px 12px rgba(7,19,35,.15)}
-html .tf-score-badge strong{color:var(--so-ink)!important}
-html .tf-score-badge small{color:#C2410C!important}
-/* hotel pages: no dark band, generous 16:10 photo hero and clean 3:2 gallery strip */
-html .detail-top-band{background:linear-gradient(180deg,#F3EBDC 0%,rgba(251,247,239,0) 100%)!important}
+html .tf-card-title a,html .scorecard-title,html .h2h-card-head h3{color:var(--so-ink)!important;font-weight:800!important}
+html .tf-score-badge{background:#FFFFFF!important;border:1px solid var(--so-line)!important;border-radius:999px!important;box-shadow:0 4px 12px rgba(27,26,23,.12)!important}
+html .tf-score-badge strong{color:var(--so-coral)!important;font-weight:900!important}
+html .tf-score-badge small{color:var(--so-deep)!important;font-weight:800!important}
+html .tf-card-actions .btn-outline,html .h2h-card .btn-outline{background:#FFFFFF!important;border-color:var(--so-line)!important;border-radius:999px!important;color:var(--so-ink)!important;font-weight:700!important}
+html .tf-card-actions .btn-primary,html .h2h-card .btn-primary,html .btn-primary{background:var(--so-coral)!important;border-color:var(--so-coral)!important;border-radius:999px!important;color:#FFFFFF!important;font-weight:800!important}
+html .h2h-odds-strip,html .h2h-metric,html .h2h-status-strip,html .h2h-room-tip-box{background:#FFFFFF!important;border-color:var(--so-line)!important;border-radius:16px!important}
+html .h2h-metric.is-best strong{color:var(--so-coral)!important}
+html .h2h-pick{background:var(--so-apricot)!important;border:1px solid var(--so-line)!important;border-top:4px solid var(--so-coral)!important;border-radius:22px!important;color:var(--so-ink)!important}
+html .h2h-card-head img{border-radius:16px!important}
+
+/* Hotel Detail Pages */
+html .detail-top-band{background:linear-gradient(180deg,var(--so-apricot) 0%,rgba(250,246,240,0) 100%)!important}
 html .detail-breadcrumb,html .detail-breadcrumb a,html .detail-breadcrumb strong,html .detail-breadcrumb span{color:var(--so-ink)!important}
-html .detail-hero .yt-stage:not(:has(.yt-play-btn)){aspect-ratio:16/10!important;border-radius:16px!important}
+html .detail-hero .yt-stage:not(:has(.yt-play-btn)){aspect-ratio:16/10!important;border-radius:18px!important}
 html .detail-hero .yt-stage>img{width:100%!important;height:100%!important;object-fit:cover!important}
 html .so2-photos{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:8px}
-html .so2-photos img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:12px;display:block;background:#EDE5D6}
-/* header never runs into itself: wider header container fits icons + Uncharted Videos + EN cleanly on desktop */
-html .site-header>.container.header-inner{max-width:1380px;gap:12px}
-html .site-header .nav-links{min-width:0;overflow:hidden;gap:4px!important}
-html .site-header .nav-links a{padding-left:9px!important;padding-right:9px!important;white-space:nowrap;flex-shrink:0}
-@media (max-width:1360px){html .site-header .nav-links a svg{display:none!important}html .site-header .nav-links a{padding-left:8px!important;padding-right:8px!important}html .site-header .nav-links{gap:2px!important}}
-@media (max-width:1160px){html .site-header .nav-uncharted-pill{display:none!important}}
-html .site-header .header-actions,html .site-header .stayodds-brand-group,html #so-lang{flex-shrink:0}
-/* map page: orange band above the map (like the app's Watch page), light frame round the map */
-html .map-search-hero{background:linear-gradient(135deg,#E8501A 0%,#F2763F 100%)!important}
-html .map-search-hero .map-search-title,html .map-search-hero .map-search-sub,html .map-search-hero .map-search-kicker,html .map-search-hero .map-search-hero-copy *{color:#FFFFFF!important}
-html .map-section>.container{background:#FFFFFF!important;border:1px solid var(--so-line)!important;box-shadow:0 10px 30px rgba(27,42,66,.06)!important}
-html .map-section .scope-pill,html .map-section .pill{background:#F6EFE2!important;color:var(--so-ink)!important;border-color:transparent!important}
-html .map-section .scope-pill.active,html .map-section .pill.active{background:var(--so-coral)!important;color:#FFFFFF!important}
-html .map-section .award-row-label{color:var(--so-ink-2)!important}
-html .map-section .map-legend,html .map-section .map-legend span{color:var(--so-ink-2)!important;font-weight:500}
-html .uncharted-popup .leaflet-popup-content{width:308px!important;max-width:calc(100vw - 48px)!important}
-html .map-popup-actions{display:flex!important;flex-wrap:wrap!important;gap:6px!important}
-html .map-popup-actions .btn,html .map-popup-actions a.btn,html .map-popup-actions button.btn{padding:7px 11px!important;font-size:12px!important;line-height:1.25!important;flex:1 1 auto;min-width:0;text-align:center;justify-content:center;white-space:nowrap;box-sizing:border-box}
-html .leaflet-container .map-popup-actions a.btn-primary{color:#FFFFFF!important;background:var(--so-coral)!important;border-color:var(--so-coral)!important}
-html .leaflet-container .map-popup-actions a.btn-outline,html .leaflet-container .map-popup-actions button.btn-outline{color:var(--so-ink)!important;border-color:#D7CBB8!important;background:#FFFFFF!important}
-html .leaflet-container .map-popup-actions a.btn-outline:hover,html .leaflet-container .map-popup-actions button.btn-outline:hover{color:var(--so-coral)!important;border-color:var(--so-coral)!important}
-/* scorecards: label on its own line, so longer languages never run into the bar */
+html .so2-photos img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:12px;display:block;background:var(--so-apricot)}
+html .so2-actions .check-prices-btn,html .so2-actions .btn-primary.check-prices-btn{background:var(--so-coral)!important;color:#FFFFFF!important;border:0!important;border-radius:999px!important;box-shadow:0 6px 16px rgba(232,80,26,.22)!important}
 html .score-bar-row{grid-template-columns:minmax(0,1fr) auto!important;grid-template-areas:"lbl val" "bar bar";row-gap:4px!important;align-items:center}
 html .score-bar-row>.score-bar-label{grid-area:lbl;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;width:auto!important}
 html .score-bar-row>.score-bar-track{grid-area:bar;width:100%!important}
 html .score-bar-row>.score-bar-val{grid-area:val;text-align:right}
-/* score badge sits left, clear of the heart */
 html .scorecard-badge-overall{left:12px!important;right:auto!important;max-width:calc(100% - 70px)}
-/* hotel pages: vibrant ShareCardV2 orange pill CTA */
-html .so2-actions .check-prices-btn,html .so2-actions .btn-primary.check-prices-btn{background:#E8501A!important;color:#FFFFFF!important;border:0!important;border-radius:999px!important;box-shadow:0 6px 16px rgba(232,80,26,.22)!important}
-/* orange title band on every page with a plain title header (same as the map page) */
-html,html body{overflow-x:clip}
-html .so-band{position:relative;isolation:isolate;background:transparent!important;color:#FFFFFF!important;box-shadow:none!important;clip-path:none!important;padding:26px 0 28px!important;margin-bottom:22px!important;border:0!important;border-radius:0!important}
-html .so-band::before{content:"";position:absolute;top:0;bottom:0;left:50%;width:100vw;transform:translateX(-50%);background:linear-gradient(135deg,#E8501A 0%,#F2763F 100%);z-index:-1;pointer-events:none}
-html .so-band *:not(a):not(button):not(input):not(select){color:#FFFFFF!important}
-html .so-band .al-eyebrow,html .so-band .eyebrow{color:#FFE7DA!important}
-html .so-band a.btn,html .so-band .btn{background:#FFFFFF!important;color:#E8501A!important;border-color:#FFFFFF!important}
-html .compare-mode-banner.so-band,html .brands-banner.so-band{background:linear-gradient(135deg,#E8501A 0%,#F2763F 100%)!important;padding:30px 0!important}
-html .compare-mode-banner.so-band::before,html .brands-banner.so-band::before{display:none}
-/* ShareCardV2 editorial parity for Explore, Directory, and Compare VS cards */
-html .tf-card,html .scorecard-card,html .h2h-card{background:#FFEFE4!important;border:1px solid #F2D7C3!important;border-radius:22px!important;box-shadow:0 6px 18px rgba(27,26,23,.05)!important;color:#1B1A17!important}
-html .tf-card:hover,html .scorecard-card:hover{border-color:#E8501A!important;box-shadow:0 12px 26px rgba(232,80,26,.12)!important}
-html .tf-card-media,html .scorecard-media{border-radius:16px!important;overflow:hidden!important}
-html .tf-card-title a,html .scorecard-title,html .h2h-card-head h3{color:#1B1A17!important;font-weight:800!important}
-html .tf-score-badge{background:#FFFFFF!important;border:1px solid #F2D7C3!important;border-radius:999px!important}
-html .tf-score-badge strong{color:#E8501A!important;font-weight:900!important}
-html .tf-card-actions .btn-outline,html .h2h-card .btn-outline{background:#FFFFFF!important;border-color:#F2D7C3!important;border-radius:999px!important;color:#1B1A17!important}
-html .tf-card-actions .btn-primary,html .h2h-card .btn-primary{background:#E8501A!important;border-color:#E8501A!important;border-radius:999px!important;color:#FFFFFF!important}
-html .h2h-odds-strip,html .h2h-metric,html .h2h-status-strip,html .h2h-room-tip-box{background:#FFFFFF!important;border-color:#F2D7C3!important;border-radius:16px!important}
-html .h2h-metric.is-best strong{color:#E8501A!important}
-html .h2h-pick{background:#FFEFE4!important;border:1px solid #F2D7C3!important;border-top:4px solid #E8501A!important;border-radius:22px!important;color:#1B1A17!important}
-html .h2h-card-head img{border-radius:16px!important}
+
+/* World Map Page: Warm Apricot Frame, Pills & Popups */
+html .map-section>.container{background:var(--so-apricot)!important;border:1px solid var(--so-line)!important;border-radius:24px!important;box-shadow:0 10px 30px rgba(27,26,23,.06)!important}
+html .map-section .scope-pill,html .map-section .pill,html .map-section .award-pill{background:#FFFFFF!important;color:var(--so-ink)!important;border:1px solid var(--so-line)!important;border-radius:999px!important;font-weight:700!important}
+html .map-section .scope-pill.active,html .map-section .pill.active,html .map-section .award-pill.active{background:var(--so-coral)!important;color:#FFFFFF!important;border-color:var(--so-coral)!important}
+html .map-section .award-row-label{color:var(--so-deep)!important;font-weight:800!important}
+html .map-section .map-legend,html .map-section .map-legend span{color:var(--so-ink-2)!important;font-weight:600}
+html .uncharted-popup .leaflet-popup-content-wrapper{background:var(--so-apricot)!important;border:1px solid var(--so-line)!important;border-radius:20px!important;color:var(--so-ink)!important}
+html .uncharted-popup .leaflet-popup-tip{background:var(--so-apricot)!important}
+html .uncharted-popup .leaflet-popup-content{width:308px!important;max-width:calc(100vw - 48px)!important}
+html .map-popup-actions{display:flex!important;flex-wrap:wrap!important;gap:6px!important}
+html .map-popup-actions .btn,html .map-popup-actions a.btn,html .map-popup-actions button.btn{padding:7px 11px!important;font-size:12px!important;line-height:1.25!important;flex:1 1 auto;min-width:0;text-align:center;justify-content:center;white-space:nowrap;box-sizing:border-box;border-radius:999px!important}
+html .leaflet-container .map-popup-actions a.btn-primary{color:#FFFFFF!important;background:var(--so-coral)!important;border-color:var(--so-coral)!important}
+html .leaflet-container .map-popup-actions a.btn-outline,html .leaflet-container .map-popup-actions button.btn-outline{color:var(--so-ink)!important;border-color:var(--so-line)!important;background:#FFFFFF!important}
+html .leaflet-container .map-popup-actions a.btn-outline:hover,html .leaflet-container .map-popup-actions button.btn-outline:hover{color:var(--so-coral)!important;border-color:var(--so-coral)!important}
+
+/* Guest Insights Page (/insights/) -> ShareCardV2 Apricot Data Cards */
+html .gi{--bg:#FAF6F0;--panel:#FFEFE4;--ink:#1B1A17;--ink2:#4A443C;--muted:#6B6257;--line:#F2D7C3;--track:#FFFFFF;--accent:#E8501A;--accent-soft:#FFFFFF;background:var(--so-sand)!important;color:var(--so-ink)!important}
+html .gi .panel{background:var(--so-apricot)!important;border:1px solid var(--so-line)!important;border-radius:22px!important;box-shadow:0 6px 18px rgba(27,26,23,.04)!important}
+html .gi .idea,html .gi .mod,html .gi .b-stat{background:#FFFFFF!important;border:1px solid var(--so-line)!important;border-radius:16px!important}
+html .gi .mod .big,html .gi .b-stat .big{color:var(--so-coral)!important}
+html .gi .eyebrow{color:var(--so-deep)!important}
+html .gi .tag{background:#FFFFFF!important;color:var(--so-deep)!important;border:1px solid var(--so-line)!important}
+html .gi .b-chip{background:var(--so-apricot)!important;border-color:var(--so-line)!important;color:var(--so-ink)!important}
+html .gi .b-chip.on,html .gi .b-chip[aria-pressed="true"]{background:var(--so-coral)!important;border-color:var(--so-coral)!important;color:#FFFFFF!important}
+
+/* Holidays & Award Lists (/holidays/, /lists/) -> ShareCardV2 Apricot Cards */
+html .hd-row,html .al-row{background:var(--so-apricot)!important;border:1px solid var(--so-line)!important;border-radius:20px!important;padding:16px!important;margin-bottom:12px!important}
+html .hd-row .al-score,html .al-row .al-score{color:var(--so-coral)!important;font-weight:900!important}
+html .hd-cta,html .hd-q.on,html .hd-f.on,html .hd-r.on{background:var(--so-coral)!important;border-color:var(--so-coral)!important;color:#FFFFFF!important;border-radius:999px!important}
+html .hd-q,html .hd-f,html .hd-r{background:var(--so-apricot)!important;border-color:var(--so-line)!important;color:var(--so-ink)!important;border-radius:16px!important}
+html .hd-picked{color:var(--so-deep)!important;font-weight:800!important}
+html .al-badge{background:#FFFFFF!important;color:var(--so-deep)!important;border:1px solid var(--so-line)!important}
+
+/* Brands Leaderboard (/brands/) -> ShareCardV2 Apricot Cards */
+html .brand-card,html .brands-card,html .brands-table-wrap,html .brand-spotlight-card{background:var(--so-apricot)!important;border:1px solid var(--so-line)!important;border-radius:22px!important}
+
+/* Injected "+ Add to Trip" Pill on Hotel Pages */
+.so-trip-add-btn{
+  display:inline-flex;align-items:center;gap:6px;
+  padding:10px 16px;border-radius:999px;
+  border:1.5px solid var(--so-coral);background:#FFFFFF;color:var(--so-coral);
+  font-weight:800;font-size:13.5px;cursor:pointer;transition:all .15s ease;
+}
+.so-trip-add-btn:hover{background:var(--so-apricot)}
+.so-trip-add-btn.in-trip{background:var(--so-coral);color:#FFFFFF}
