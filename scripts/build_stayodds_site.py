@@ -1923,9 +1923,11 @@ def render_seo_page(
               {yt_watch_btn(h, "Watch " + ("Short" if h.get("coverageType") == "Short Tour" else "review"), "btn btn-outline btn-yt-hero") if review_href else ""}
               <a class="btn btn-outline" href="../../compare/?a={esc(slug)}">Compare</a>
               <button type="button" class="btn btn-outline shortlist-btn" data-shortlist-id="{esc(slug)}" data-resort-name="{esc(h['name'])}" aria-pressed="false">&#9825; Save</button>
-              <button type="button" class="btn btn-outline" id="shareHotelCardBtn">{ICO_CAM} Share</button>
+              <button type="button" class="btn btn-outline" id="shareHotelCardBtn">{ICO_CAM} Share Card</button>
             </div>
-          </div>
+          </div>"""
+
+    so_dates_html = f"""
           <section class="so2-dates" id="so2-dates" aria-label="Choose your dates">
             <div class="so2-dates-head"><strong>When are you going?</strong><span id="soDatesPicked"></span></div>
             <div class="so2-quick" id="soQuickDates" role="group" aria-label="Quick dates"></div>
@@ -2043,7 +2045,7 @@ def render_seo_page(
   <script>if(window.self!==window.top||location.search.includes("embed=1"))document.documentElement.classList.add("is-embedded");</script>
   <style>.site-header{{background:#071323!important;}}html.is-embedded .site-header,html.is-embedded .site-footer,html.is-embedded .hub-back-link{{display:none!important;}}</style>
   <link rel="stylesheet" href="../../assets/styles.min.css?v=48" />
-  <link rel="stylesheet" href="../../assets/stayodds-hotel.css?v=9" />
+  <link rel="stylesheet" href="../../assets/stayodds-hotel.css?v=10" />
   <script data-goatcounter="https://stayodds.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
   <script type="text/javascript">
       (function(c,l,a,r,i,t,y){{
@@ -2092,19 +2094,24 @@ def render_seo_page(
           </div>
         </div>
         <div class="detail-hero-body">
+          <div class="so2-hero-eyebrow">
+            <span class="so2-hero-eyebrow-lbl">StayOdds Score</span>
+            <span class="so2-hero-status">{esc(o['statusBadge'])}</span>
+          </div>
+          {(lambda lg: f'<img class="so2-brand-logo" src="../..{esc(lg[0])}" alt="{esc(lg[1])}" title="{esc(lg[1])}" />' if lg else '')(logo_for_hotel(h.get("brand")))}
+          <h1 class="detail-title">{esc(h['name'])}</h1>
           <div class="meta-line">
             <span>{esc(h['location'])}, {esc(h['country'])}</span>
             {f"<span>&bull;</span><span>{esc(h['brand'])}</span>" if h.get('brand') else ""}
             {f"<span>&bull;</span><span><strong>{esc((h.get('priceSnapshot') or {}).get('label') or h.get('priceRange'))}</strong></span>" if ((h.get('priceSnapshot') or {}).get('label') or h.get('priceRange')) else ""}
           </div>
-          {f'<div class="meta-line" style="margin-top:8px;gap:6px;">{hero_awards_html}</div>' if hero_awards_html else ''}
-          {(lambda lg: f'<img class="so2-brand-logo" src="../..{esc(lg[0])}" alt="{esc(lg[1])}" title="{esc(lg[1])}" />' if lg else '')(logo_for_hotel(h.get("brand")))}
-          <h1 class="detail-title">{esc(h['name'])}</h1>
+          {f'<div class="meta-line" style="margin-top:4px;gap:6px;">{hero_awards_html}</div>' if hero_awards_html else ''}
 
           {so_hero_html}
           {so_highlights_html}
         </div>
       </section>
+      {so_dates_html}
       <div id="full-details" style="scroll-margin-top:84px"></div>
 
       {f'''<section class="detail-section" id="guest-rank">

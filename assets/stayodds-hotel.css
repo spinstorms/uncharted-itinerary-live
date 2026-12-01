@@ -1,34 +1,40 @@
-/* StayOdds hotel page redesign — Crisp white cards on warm sand + clickable ShareCard pills under the hotel name */
-.detail-hero{background:#FFFFFF!important;border:1px solid #DFCFC0!important;border-radius:26px!important;padding:20px!important;gap:24px!important;align-items:start!important;box-shadow:0 12px 32px rgba(27,26,23,.07)!important}
-.detail-hero-media{display:flex;flex-direction:column;gap:10px}
-.detail-hero-media .yt-stage{border-radius:20px!important;overflow:hidden!important}
-.detail-hero-body{background:#FFFFFF!important;border:0!important;border-radius:20px!important;padding:4px 4px 6px!important;color:#141210!important}
-.detail-hero-body .detail-title{color:#141210!important;font-weight:900!important;letter-spacing:-.03em!important;line-height:1.12!important;margin:6px 0 6px!important}
-.detail-hero-body .meta-line{color:#4A443C!important}
-.detail-hero-body .meta-line .tag,.detail-hero-body .tag-accent{background:#FFF5EE!important;color:#C2410C!important;border:1px solid #F2D7C3!important;border-radius:999px!important;font-weight:700!important;padding:5px 11px!important}
-.so2-score{display:flex;gap:16px;align-items:center;flex-wrap:wrap;margin:10px 0 12px;padding:12px 16px;background:#FAF5EE;border:1px solid #E7D9CA;border-radius:18px}
-.so2-ring{width:auto;height:auto;border-radius:0;background:transparent!important;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;flex:none;padding:0 8px 0 0;border-right:1px solid #E5D6C5}
+/* StayOdds hotel page redesign — Style 1: True 16:9 ShareCardV2 Hero (#FFEFE4 warm apricot, giant burnt-orange %, pure-white clickable pills left, clean rounded hero photo right) */
+.detail-hero{background:#FFEFE4!important;border:1px solid #F2D7C3!important;border-radius:28px!important;padding:28px!important;gap:28px!important;align-items:stretch!important;box-shadow:0 14px 36px rgba(27,26,23,.08)!important;display:grid!important;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr)!important}
+.detail-hero-body{order:1;background:transparent!important;border:0!important;border-radius:0!important;padding:0!important;color:#1B1A17!important;display:flex;flex-direction:column;justify-content:space-between;gap:12px}
+.detail-hero-media{order:2;display:flex;flex-direction:column;gap:10px;justify-content:center}
+.detail-hero-media .yt-stage{border-radius:22px!important;overflow:hidden!important;box-shadow:0 10px 26px rgba(27,26,23,.12)!important}
+.detail-hero-badges{display:flex;flex-wrap:wrap;gap:6px;margin-top:2px}
+.detail-hero-badges .tag{background:#FFFFFF!important;color:#4A443C!important;border:1px solid #F2D7C3!important;border-radius:999px!important;font-weight:800!important;font-size:11.5px!important;padding:4px 11px!important}
+.detail-hero-badges .tag-accent{background:#FFFFFF!important;color:#C2410C!important}
+.so2-hero-eyebrow{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.so2-hero-eyebrow-lbl{font-size:11.5px;font-weight:900;letter-spacing:.16em;text-transform:uppercase;color:#C2410C}
+.so2-hero-status{display:inline-flex;align-items:center;padding:4px 11px;border-radius:999px;background:#FFFFFF;font-size:11.5px;font-weight:800;color:#166534;box-shadow:0 2px 6px rgba(27,26,23,.05)}
+.detail-hero-body .detail-title{color:#1B1A17!important;font-weight:900!important;letter-spacing:-.03em!important;line-height:1.1!important;margin:2px 0 4px!important;font-size:clamp(24px,2.8vw,34px)!important}
+.detail-hero-body .meta-line{color:#4A443C!important;font-size:14px;font-weight:600}
+.detail-hero-body .meta-line .tag,.detail-hero-body .tag-accent{background:#FFFFFF!important;color:#C2410C!important;border:1px solid #F2D7C3!important;border-radius:999px!important;font-weight:700!important;padding:5px 11px!important}
+.so2-score{display:flex;gap:18px;align-items:flex-end;flex-wrap:wrap;margin:4px 0 6px;padding:0;background:transparent!important;border:0!important;border-radius:0}
+.so2-ring{width:auto;height:auto;border-radius:0;background:transparent!important;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;flex:none;padding:0;border-right:0}
 .so2-ring>div{width:auto;height:auto;border-radius:0;background:transparent!important;display:flex;flex-direction:column;align-items:flex-start;justify-content:center}
-.so2-ring b{font-size:52px;font-weight:900;line-height:.92;letter-spacing:-.045em;color:#E8501A}
-.so2-ring span{font-size:11px;font-weight:800;color:#9A3412;margin-top:4px;letter-spacing:.1em;text-transform:uppercase}
-.so2-verdict{flex:1 1 210px;min-width:0;display:flex;flex-direction:column;gap:4px}
-.so2-verdict strong{font-size:16.5px;line-height:1.35;color:#141210;font-weight:800}
-.so2-verdict span{font-size:12.5px;color:#4A443C;line-height:1.45}
+.so2-ring b{font-size:clamp(58px,6vw,84px);font-weight:900;line-height:.88;letter-spacing:-.05em;color:#E8501A}
+.so2-ring span{display:none}
+.so2-verdict{flex:1 1 210px;min-width:0;display:flex;flex-direction:column;gap:3px;padding-bottom:4px}
+.so2-verdict strong{font-size:15px;line-height:1.35;color:#1B1A17;font-weight:800}
+.so2-verdict span{font-size:12.5px;color:#6B6257;line-height:1.45}
 
-/* Clickable ShareCard info pills right under the hotel name */
-.so2-share-pills{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
-.so2-spill{display:inline-flex;align-items:center;gap:6px;padding:8px 13px;border-radius:999px;background:#FFFFFF;border:1.5px solid #E2D3C3;color:#141210!important;text-decoration:none!important;font-size:13px;line-height:1.2;transition:border-color .15s ease,transform .15s ease,box-shadow .15s ease,background .15s ease}
-.so2-spill b{font-weight:800;color:#141210;display:inline-flex;align-items:center;gap:4px}
-.so2-spill span{font-size:12px;font-weight:600;color:#574E45}
+/* Clickable Pure-White ShareCard info pills */
+.so2-share-pills{display:flex;flex-wrap:wrap;gap:8px;margin:2px 0 6px}
+.so2-spill{display:inline-flex;align-items:center;gap:6px;padding:8px 13px;border-radius:999px;background:#FFFFFF;border:1px solid rgba(242,215,195,.9);color:#1B1A17!important;text-decoration:none!important;font-size:13px;line-height:1.2;box-shadow:0 2px 8px rgba(27,26,23,.04);transition:border-color .15s ease,transform .15s ease,box-shadow .15s ease,background .15s ease}
+.so2-spill b{font-weight:800;color:#C2410C;display:inline-flex;align-items:center;gap:4px}
+.so2-spill span{font-size:12px;font-weight:600;color:#4A443C}
 .so2-spill::after{content:"›";font-weight:900;font-size:14px;color:#C2410C;margin-left:1px}
-.so2-spill:hover{border-color:#E8501A;background:#FFF7F1;transform:translateY(-1px);box-shadow:0 6px 14px rgba(232,80,26,.12)}
+.so2-spill:hover{border-color:#E8501A;background:#FFFBF8;transform:translateY(-1px);box-shadow:0 6px 14px rgba(232,80,26,.12)}
 .so2-spill.is-guest b,.so2-spill.is-ours b{color:#C2410C}
-.so2-spill.is-award{background:#FFF8F2;border-color:#F0D3BC}
-.so2-spill.is-award b{color:#9A3412}
-.so2-spill.is-video{background:#FFF5F5;border-color:#FECACA}
+.so2-spill.is-award{background:#FFFFFF;border-color:#F0D3BC}
+.so2-spill.is-award b{color:#C2410C}
+.so2-spill.is-video{background:#FFFFFF;border-color:#FECACA}
 .so2-spill.is-video b{color:#DC2626}
 
-.so2-gap{background:#FAF6F0;border:1px solid #E7D9CA;border-radius:16px;padding:13px 16px 12px;margin:0 0 14px}
+.so2-gap{background:#FFFFFF;border:1px solid #F2D7C3;border-radius:16px;padding:12px 15px 11px;margin:2px 0 4px}
 .so2-gap-head{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
 .so2-gap-head span{font-size:13.5px;font-weight:800;color:#141210}
 .so2-gap-head b{font-size:18px;font-weight:900;color:#C2410C}
@@ -43,13 +49,15 @@
 .so2-gap p{margin:6px 0 0;font-size:13px;line-height:1.5;color:#3A342E}
 
 /* Clean 1 Primary CTA + Tidy Secondary Row */
-.so2-actions{display:flex;flex-direction:column;gap:10px;margin-top:4px}
-.so2-btn-price{background:#E8501A!important;color:#fff!important;border:0!important;text-decoration:none;font-weight:800;font-size:15.5px;padding:13px 22px;border-radius:999px!important;display:inline-flex;align-items:center;justify-content:center;min-height:46px;box-shadow:0 8px 18px rgba(232,80,26,.24);width:100%;box-sizing:border-box}
+.so2-actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:4px}
+.so2-btn-price{background:#E8501A!important;color:#fff!important;border:0!important;text-decoration:none;font-weight:900;font-size:14.5px;padding:12px 20px;border-radius:16px!important;display:inline-flex;align-items:center;justify-content:center;min-height:44px;box-shadow:0 8px 18px rgba(232,80,26,.22);flex:1 1 190px;box-sizing:border-box}
 .so2-btn-price:hover{background:#C2410C!important}
 .so2-actions-secondary{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
-.so2-actions .btn-outline{background:#FFFFFF!important;border:1px solid #DFCFC0!important;color:#141210!important;border-radius:999px!important;font-weight:700!important;font-size:13px!important;padding:8px 14px!important;min-height:38px}
+.so2-actions .btn-outline{background:#FFFFFF!important;border:1px solid #F2D7C3!important;color:#1B1A17!important;border-radius:16px!important;font-weight:800!important;font-size:13px!important;padding:10px 14px!important;min-height:44px}
 .so2-actions .btn-outline:hover{border-color:#E8501A!important;color:#C2410C!important}
-.so2-dates{margin-top:14px;background:#FFFFFF;border:1px solid #DFCFC0;border-radius:20px;padding:18px;box-shadow:0 6px 18px rgba(27,26,23,.05)}
+#shareHotelCardBtn{background:#1B1A17!important;border-color:#1B1A17!important;color:#FFFFFF!important}
+#shareHotelCardBtn:hover{background:#342F2A!important;color:#FFFFFF!important}
+.so2-dates{margin-top:18px;background:#FFFFFF;border:1px solid #DFCFC0;border-radius:22px;padding:18px 20px;box-shadow:0 6px 18px rgba(27,26,23,.05)}
 .so2-dates-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px;margin-bottom:10px}
 .so2-dates-head strong{font-size:15px;color:#141210}
 .so2-dates-head span{font-size:13px;font-weight:700;color:#C2410C}
@@ -93,13 +101,12 @@
 .so2-panel .detail-section{margin-top:12px}
 #guest-rank{margin:20px 0}
 #guest-rank .key-facts-panel{background:#FFFFFF;border:1px solid #DFCFC0;border-radius:20px;box-shadow:0 6px 18px rgba(27,26,23,.05)}
-@media (max-width:760px){
-  .detail-hero{padding:0!important;background:transparent!important;border:0!important;box-shadow:none!important;gap:0!important}
-  .detail-hero-media .yt-stage{border-radius:22px 22px 0 0!important}
-  .detail-hero-body{margin-top:-20px;position:relative;z-index:2;border:1px solid #DFCFC0!important;border-radius:24px!important;padding:18px 16px!important;box-shadow:0 -6px 24px rgba(27,26,23,.1)}
-  .so2-ring b{font-size:44px}
-  .so2-verdict strong{font-size:15.5px}
-  .so2-actions-secondary .btn{flex:1 1 auto;justify-content:center}
+@media (max-width:900px){
+  .detail-hero{grid-template-columns:1fr!important;padding:18px!important;gap:18px!important;border-radius:24px!important}
+  .detail-hero-body{order:1}
+  .detail-hero-media{order:2}
+  .so2-ring b{font-size:56px}
+  .so2-actions .btn-outline{flex:1 1 auto;justify-content:center}
 }
 .so2-highlights{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:12px 0 2px}
 .so2-hl-label{font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#574E45;margin-right:4px}
