@@ -6,7 +6,7 @@ from pathlib import Path
 
 TRIPS_CSS = """
 <style>
-.tb-wrap{max-width:1220px;margin:0 auto;padding:24px 18px 64px}
+.tb-wrap{max-width:1400px;margin:0 auto;padding:24px 18px 64px}
 .tb-head{margin-bottom:18px}
 .tb-head .tb-kicker{font-size:11.5px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#C2410C}
 .tb-head h1{font-size:clamp(26px,4vw,36px);font-weight:900;letter-spacing:-.03em;margin:4px 0 6px;color:#1B1A17}
@@ -38,13 +38,13 @@ TRIPS_CSS = """
 .tb-btn-icon{background:#FFFFFF;border-color:#F2D7C3;color:#6B6257;padding:10px 12px}
 .tb-btn-primary:disabled,.tb-btn-deep:disabled,.tb-btn-outline:disabled{opacity:.45;cursor:not-allowed}
 .tb-toast{font-size:13px;font-weight:800;color:#C2410C}
-.tb-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:20px;align-items:start}
-@media (max-width:920px){.tb-grid{grid-template-columns:1fr}}
+.tb-grid{display:grid;grid-template-columns:minmax(0,1.38fr) minmax(0,1fr);gap:22px;align-items:start}
+@media (max-width:960px){.tb-grid{grid-template-columns:1fr}}
 .tb-left{display:grid;gap:14px;position:sticky;top:84px}
-@media (max-width:920px){.tb-left{position:static}}
-.tb-map-card{position:relative;border-radius:22px;overflow:hidden;border:1px solid #F2D7C3;background:#F3ECE2}
-.tb-map{width:100%;height:420px}
-@media (max-width:920px){.tb-map{height:280px}}
+@media (max-width:960px){.tb-left{position:static}}
+.tb-map-card{position:relative;border-radius:24px;overflow:hidden;border:1px solid #F2D7C3;background:#F3ECE2}
+.tb-map{width:100%;height:min(68vh,660px);min-height:520px}
+@media (max-width:960px){.tb-map{height:390px;min-height:360px}}
 .tb-map-strip{position:absolute;left:12px;right:12px;bottom:12px;z-index:450;background:rgba(255,239,228,.96);border:1px solid #F2D7C3;border-radius:14px;padding:9px 14px;text-align:center;font-size:13px;font-weight:800;color:#1B1A17}
 .tb-pin{width:32px;height:32px;border-radius:50%;background:#E8501A;color:#FFFFFF;border:2.5px solid #FFFFFF;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:13px;box-shadow:0 4px 12px rgba(27,26,23,.25)}
 .tb-budget{background:#FFEFE4;border:1px solid #F2D7C3;border-radius:20px;padding:16px;display:grid;gap:8px}
