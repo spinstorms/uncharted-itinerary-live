@@ -206,6 +206,20 @@ Workflow: app check = `mockups.yml` (wait for "Typecheck" success). Android OTA 
       - **EAS OTA & Google Maps Key:** Confirmed `expo-updates` (`runtimeVersion: appVersion`), added `channel` to all `eas.json` profiles, wired `GOOGLE_MAPS_API_KEY` in `app.config.js` and `.github/workflows/eas-build.yml`.
       - **Builds:** Triggering installable EAS Android APK (`preview`, OTA-updateable on `preview` channel). Holding iOS TestFlight (`production` + `submit=true`, OTA-updateable on `production` channel) until Oliver tests natively in Xcode on his Mac first.
 
+13. **1 Dec 2026 03:50 UTC (Antigravity — Follow-up Polish, Crash Fix, Dark Mode, Route Map Export & OTA):**
+    - **Website (`277ac61`, published via `publish-stayodds.yml` run `46570011005` ✓):**
+      - Fixed `SyntaxError: Identifier 'margin' has already been declared` + undefined `rest` in `assets/compare.js?v=33`, restoring the Compare link, home page Discover options, and bottom YouTube Shorts rail.
+      - Upgraded `/trips/` (`assets/stayodds-trips.js?v=3`, `scripts/build_trips.py`): Carto Voyager tile key + OSM fallback + Leaflet CDN fallback, compact Currency & Month `<select>` dropdowns, and real Web Mercator route map embedded in exported Share Card PNG (`drawRouteMapCanvas`).
+      - Upgraded `/insights/` (`assets/stayodds-light.css?v=13`): 2-column desktop grid (`>=960px`, `1320px` container) with pure-white high-contrast panels on warm sand `#F2E9DD`.
+      - Highlighted header `🧳 Plan Trip` pill (`assets/stayodds-trip-nav.js?v=2`, `assets/stayodds-light.css?v=13`).
+    - **Expo App (`stayscore-app`, branch `app-duo-foldables-and-website-parity`, OTA published via `ota.txt`):**
+      - Fixed Android side-rail Trips crash (`components/FloatingTabBar.tsx`: added missing `'(trips)': '/my-trips'` to `TAB_HREF`) and promoted/highlighted Trips right below Home (`app/(tabs)/_layout.tsx`, `components/TripHome.tsx`).
+      - Compacted Duo open top headers into a single inline row and painted Watch `#E8501A` orange behind the Duo right rail (`components/UnchartedHubScreen.tsx`, `app/_layout.tsx`, `holidays.tsx`, `watch.tsx`).
+      - Replaced Trips currency/month strips and 6 action buttons with sleek Currency & Month dropdown modals + 3-button bar (`+ Add Hotels`, `Share Card + Map`, `Export & More`) in `components/TripsBuilderScreen.tsx`.
+      - Embedded real Web Mercator route map snapshot (`lib/staticRouteMap.ts`) into `components/TripShareCardModal.tsx` across `1:1`, `9:16`, and `16:9` PNG exports.
+      - Upgraded Insights (`app/(tabs)/(insights)/insights.tsx`) to crisp pure-white cards on warm linen `#EFE6DA` in light mode + full Dark Mode (`#221E1B` cards on `#12100E`), and added full Dark Mode to Deals (`app/(tabs)/(deals)/deals.tsx`).
+      - Replaced flat orange splash background with a bespoke blurred Maldives twilight + champagne compass rings backdrop (`components/StayOddsSplashOverlay.tsx`, `app.json` `#0B1720`).
+
 ## Things that run on their own (nothing else is scheduled)
 | What | When | Cost |
 |---|---|---|
