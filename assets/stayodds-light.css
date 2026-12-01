@@ -108,7 +108,19 @@ html .tf-score-badge small{color:var(--so-deep)!important;font-weight:800!import
 html .tf-card-actions{margin-top:auto!important;padding-top:4px!important}
 html .tf-card-actions .btn-outline,html .h2h-card .btn-outline,html .scorecard-actions .btn-outline{background:#FFFFFF!important;border-color:#DFCFC0!important;border-radius:999px!important;color:#141210!important;font-weight:700!important}
 html .tf-card-actions .btn-primary,html .h2h-card .btn-primary,html .scorecard-actions .btn-primary,html .btn-primary{background:var(--so-coral)!important;border-color:var(--so-coral)!important;border-radius:999px!important;color:#FFFFFF!important;font-weight:800!important}
-html .h2h-box{background:#FFFFFF!important;border:1px solid #DFCFC0!important;border-radius:26px!important;box-shadow:0 10px 28px rgba(27,26,23,.06)!important;padding:24px!important}
+html .h2h-section{padding-top:10px!important}
+html .methodology-section{padding:10px 0 6px!important}
+html .compare-mode-banner .compare-mode-eyebrow{color:var(--so-deep)!important;font-weight:800!important}
+html .compare-mode-banner .compare-mode-title{color:#141210!important}
+html .compare-mode-banner .compare-mode-sub{color:#4A443C!important}
+html .compare-mode-banner .btn-outline{background:#FFFFFF!important;color:#141210!important;border:1px solid #DFCFC0!important;border-radius:999px!important;font-weight:700!important}
+html .compare-mode-banner .btn-outline:hover{border-color:var(--so-coral)!important;color:var(--so-deep)!important;background:#FFF4EC!important}
+html .h2h-box{background:#FFFFFF!important;border:1px solid #DFCFC0!important;border-radius:26px!important;box-shadow:0 10px 28px rgba(27,26,23,.06)!important;padding:22px 24px!important;color:#141210!important}
+html .h2h-box .section-header{margin-top:0!important;margin-bottom:14px!important;padding:0!important}
+html .h2h-box .section-title,html .directory-section .section-title,html .trip-finder-results-head h2,html .trip-finder-results-head h3{color:#141210!important;margin-top:0!important}
+html .h2h-box .section-subtitle,html .directory-section .section-subtitle,html .trip-finder-results-head p{color:#4A443C!important}
+html .h2h-box .btn-outline,html .h2h-header-actions .btn-outline,html .h2h-box #toggleThreeWayBtn,html .date-rate-bar .btn-outline{background:#FAF5EE!important;color:#141210!important;border:1px solid #DFCFC0!important;border-radius:999px!important;font-weight:700!important}
+html .h2h-box .btn-outline:hover,html .h2h-header-actions .btn-outline:hover,html .h2h-box #toggleThreeWayBtn:hover,html .date-rate-bar .btn-outline:hover{background:#FFF4EC!important;border-color:var(--so-coral)!important;color:var(--so-deep)!important}
 html .h2h-selectors-enhanced{background:#FAF5EE!important;border:1px solid #E5D6C6!important;border-radius:20px!important;padding:16px!important}
 html .h2h-odds-strip,html .h2h-metric,html .h2h-status-strip,html .h2h-room-tip-box{background:#FAF5EE!important;border:1px solid #E5D6C6!important;border-radius:16px!important}
 html .h2h-metric.is-best{background:#FFF4EC!important;border-color:#F2C5A7!important}
