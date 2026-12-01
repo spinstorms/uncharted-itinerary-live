@@ -993,41 +993,47 @@ function renderScorecards(hotels) {
         const takeawayLine = h.whereWeDiffer || h.standout || o.opinionGap.headline || "";
 
         return `
-          <article class="scorecard-card ${trackCls}" data-resort-name="${escapeHtml(h.name)}">
-            <div class="scorecard-media">
+          <article class="scorecard-card so-opt-a-card ${trackCls}" data-resort-name="${escapeHtml(h.name)}">
+            <div class="so-opt-a-head">
+              <div class="so-opt-a-score">
+                <strong class="so-opt-a-pct">${
+                  o.greatStayOdds != null
+                    ? `${o.greatStayOdds}%`
+                    : o.officialAwards.length
+                    ? "★"
+                    : "—"
+                }</strong>
+                <span class="so-opt-a-lbl">${o.scoreTrack === "verified" ? "VERIFIED" : "STAYODDS"}</span>
+              </div>
+              <div class="so-opt-a-id">
+                <h3 class="scorecard-title"><a href="${getSeoHref(h)}">${escapeHtml(h.name)}</a></h3>
+                <div class="scorecard-location">${escapeHtml(h.location)}, ${escapeHtml(h.country)}${h.brand ? ` &bull; ${escapeHtml(h.brand)}` : ""}</div>
+              </div>
+              <button type="button" class="so-opt-a-heart shortlist-btn" data-shortlist-id="${escapeHtml(h.id)}" data-shortlist-icon-only="1" data-resort-name="${escapeHtml(h.name)}" aria-label="Save ${escapeHtml(h.name)} to shortlist" aria-pressed="false" title="Save to shortlist">&#9825;</button>
+            </div>
+
+            <div class="scorecard-media so-opt-a-photo">
               <a href="${getSeoHref(h)}">
                 <img src="${escapeHtml(resolveThumb(h.thumbnail))}" alt="${escapeHtml(h.name)}" loading="lazy" decoding="async" />
               </a>
               ${ytOverlay(h)}
-              <div class="scorecard-badge-overall ${trackCls}">
-                <strong>${
-                  o.greatStayOdds != null
-                    ? `${o.greatStayOdds}%`
-                    : o.officialAwards.length
-                    ? "Award"
-                    : "Open"
-                }</strong>
-                <span>${o.scoreTrack === "verified" ? "Verified" : o.marketSourceCount === 1 ? "StayOdds · 1 src" : "StayOdds"}</span>
-              </div>
-              <button type="button" class="card-heart-fab shortlist-btn" data-shortlist-id="${escapeHtml(h.id)}" data-shortlist-icon-only="1" data-resort-name="${escapeHtml(h.name)}" aria-label="Save ${escapeHtml(h.name)} to shortlist" aria-pressed="false" title="Save to shortlist">&#9825;</button>
               <button class="map-focus-btn" data-focus-id="${escapeHtml(h.id)}" type="button" title="Locate on map">
                 ${svgIcon("mapPin", 13)} Map
               </button>
             </div>
 
-            <div class="scorecard-body">
-              <div class="meta-line">
-                <span class="tag ${o.scoreTrack === "verified" ? "tag-accent" : "tag-slate"}">${escapeHtml(o.scoreTrackLabel)}</span>
-                ${o.personalScoreLabel ? `<span class="tag tag-accent">My Stay ${escapeHtml(o.personalScoreLabel)}</span>` : ""}
+            <div class="scorecard-body so-opt-a-body">
+              <div class="so-opt-a-pills">
+                ${o.verifiedGuest ? `<span class="so-opt-a-pill"><b>${o.verifiedGuest.rating.toFixed(1)}/${o.verifiedGuest.scale}</b> Guests</span>` : ""}
+                <span class="so-opt-a-pill is-deep">${escapeHtml(o.scoreTrackLabel)}</span>
+                ${o.personalScoreLabel ? `<span class="so-opt-a-pill is-deep">My Stay ${escapeHtml(o.personalScoreLabel)}</span>` : ""}
                 ${
                   o.founderVsMarketLabel
                     ? `<span class="founder-delta-pill ${deltaToneCls}">${escapeHtml(o.founderVsMarketLabel)}</span>`
-                    : topAwardChip || (h.brand ? `<span class="tag">${escapeHtml(h.brand)}</span>` : "")
+                    : topAwardChip || ""
                 }
-                ${priceInfo.label ? `<span class="price-chip-indicative">${escapeHtml(priceInfo.label)}</span>` : ""}
+                ${priceInfo.label ? `<span class="so-opt-a-pill is-deep">${escapeHtml(priceInfo.label)}</span>` : ""}
               </div>
-              <h3 class="scorecard-title"><a href="${getSeoHref(h)}">${escapeHtml(h.name)}</a></h3>
-              <div class="scorecard-location">${escapeHtml(h.location)}, ${escapeHtml(h.country)}${h.brand ? ` &bull; ${escapeHtml(h.brand)}` : ""}</div>
 
               ${
                 o.firstHand && s

@@ -966,14 +966,42 @@ function renderPickBox(compared) {
     consider.push(`The guest score for ${esc(top.h.name)} rests on fewer than 100 reviews, so treat it as a guide.`);
   }
 
-  const li = (t) => `<li style="margin:0 0 6px;">${t}</li>`;
+  const winThumb = resolveThumb(top.h.thumbnail);
+  const runner = rest[0] || null;
+  const isClearWin = top.odds != null && (!runner || runner.odds == null || top.odds > runner.odds);
+  const margin = isClearWin && runner && runner.odds != null ? top.odds - runner.odds : null;
+  const winStatus = top.o?.statusBadge || "StayOdds Pick";
+
   return `
-    <div class="h2h-pick" style="margin:0 0 18px;padding:18px 20px;border-radius:16px;border:1px solid var(--line, #e2e8f0);border-top:4px solid #ff5d22;background:var(--card, #fff);">
-      <div style="font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#ff5d22;margin-bottom:4px;">Which should you choose?</div>
-      <div style="font-size:20px;font-weight:900;line-height:1.25;margin-bottom:10px;">${title}</div>
-      <ul style="margin:0;padding-left:18px;font-size:14px;line-height:1.5;">${why.map(li).join("")}</ul>
-      ${consider.length ? `<ul style="margin:10px 0 0;padding-left:18px;font-size:13.5px;line-height:1.5;opacity:.85;">${consider.map(li).join("")}</ul>` : ""}
-      <div style="margin-top:10px;font-size:12px;opacity:.65;">Worked out from the scores, review counts and awards below. Nothing is estimated.</div>
+    <div class="h2h-pick">
+      <div class="h2h-pick-head">
+        <div class="h2h-pick-brand">
+          <img src="/assets/stayodds-favicon.svg" alt="" width="22" height="22" style="border-radius:6px;" />
+          <span>StayOdds<span style="color:#E8501A;">.</span></span>
+          <span class="h2h-pick-kicker">${isClearWin ? "Overall Winner" : "Head-to-Head Verdict"}</span>
+        </div>
+        <button type="button" class="btn btn-primary" onclick="document.getElementById('openShareModalBtn')?.click()" style="font-size:12px;padding:6px 13px;">Share Card</button>
+      </div>
+      <div class="h2h-pick-hero">
+        <div class="h2h-pick-photo">
+          ${winThumb ? `<img src="${esc(winThumb)}" alt="${esc(top.h.name)}" loading="lazy" />` : ""}
+          <span class="h2h-pick-badge">${isClearWin ? "★ STAYODDS PICK" : "★ CLOSE CALL"}</span>
+          ${margin != null && margin > 0 ? `<span class="h2h-pick-margin">+${margin} pts ahead</span>` : ""}
+        </div>
+        <div>
+          <div class="h2h-pick-score-row">
+            <span class="h2h-pick-pct">${top.odds != null ? `${top.odds}%` : "—"}</span>
+            <span class="h2h-pick-status">${esc(winStatus)}</span>
+          </div>
+          <div class="h2h-pick-name">${isClearWin ? esc(top.h.name) : title}</div>
+          <div class="h2h-pick-loc">${esc(top.h.location || "")}${top.h.country ? `, ${esc(top.h.country)}` : ""}${runner ? ` · vs ${esc(runner.h.name)}${runner.odds != null ? ` (${runner.odds}%)` : ""}` : ""}</div>
+        </div>
+      </div>
+      <div class="h2h-pick-pills">
+        ${why.map((t) => `<div class="h2h-pick-pill"><b>✓</b><span>${t}</span></div>`).join("")}
+        ${consider.map((t) => `<div class="h2h-pick-pill is-note"><b>i</b><span>${t}</span></div>`).join("")}
+      </div>
+      <div style="font-size:12px;color:#6B6257;font-weight:600;">stayodds.com · Worked out from the scores, review counts and awards below. Nothing is estimated.</div>
     </div>`;
 }
 
@@ -2525,41 +2553,50 @@ async function boot() {
         const trackCls = o.scoreTrack === "verified" ? "is-verified-track" : "is-market-track";
         const thumbUrl = resolveThumb(h.thumbnail);
         const datedBookingUrl = buildDatedBookingUrl(h.bookingUrl, state.checkin, state.checkout, state.adults);
+        const guestPill = o.verifiedGuest
+          ? `<span class="so-opt-a-pill"><b>${o.verifiedGuest.rating.toFixed(1)}/${o.verifiedGuest.scale}</b> Guests</span>`
+          : "";
+        const weatherPill = summary.bestMonths?.shortLabel
+          ? `<span class="so-opt-a-pill">&#9728; ${escapeHtml(summary.bestMonths.shortLabel)}</span>`
+          : "";
+        const awardPill = o.officialAwards?.[0]?.label
+          ? `<span class="so-opt-a-pill is-deep">${escapeHtml(o.officialAwards[0].label)}</span>`
+          : "";
         return `
-          <article class="tf-card ${trackCls}">
-            <div class="tf-card-media">
+          <article class="tf-card so-opt-a-card ${trackCls}">
+            <div class="so-opt-a-head">
+              <div class="so-opt-a-score">
+                <strong class="so-opt-a-pct">${o.greatStayOdds != null ? `${o.greatStayOdds}%` : "★"}</strong>
+                <span class="so-opt-a-lbl">${o.scoreTrack === "verified" ? "VERIFIED" : "STAYODDS"}</span>
+              </div>
+              <div class="so-opt-a-id">
+                <h4 class="tf-card-title"><a href="${getSeoHref(h)}">${escapeHtml(h.name)}</a></h4>
+                <div class="tf-card-meta">
+                  <span>${escapeHtml(h.location)}, ${escapeHtml(h.country)}${h.brand ? ` · ${escapeHtml(h.brand)}` : ""}</span>
+                </div>
+              </div>
+              <button type="button" class="so-opt-a-heart shortlist-btn ${isSaved ? "is-saved" : ""}" data-shortlist-id="${escapeHtml(h.id)}" data-shortlist-icon-only="1" data-resort-name="${escapeHtml(h.name)}" aria-pressed="${isSaved ? "true" : "false"}" aria-label="${isSaved ? "Remove from shortlist" : "Save to shortlist"}" title="${isSaved ? "Saved in Shortlist" : "Save to Shortlist"}">${isSaved ? "&#9829;" : "&#9825;"}</button>
+            </div>
+            <div class="tf-card-media so-opt-a-photo">
               <a href="${getSeoHref(h)}">
                 <img src="${escapeHtml(thumbUrl)}" alt="${escapeHtml(h.name)}" loading="lazy" decoding="async" />
               </a>
-              <span class="tf-score-badge ${trackCls}">
-                <strong>${o.greatStayOdds != null ? `${o.greatStayOdds}%` : "Live"}</strong>
-                <small>${o.scoreTrack === "verified" ? "&#9733; Uncharted Verified" : "StayOdds"}</small>
-              </span>
-              <button type="button" class="card-heart-fab shortlist-btn ${isSaved ? "is-saved" : ""}" data-shortlist-id="${escapeHtml(h.id)}" data-shortlist-icon-only="1" data-resort-name="${escapeHtml(h.name)}" aria-pressed="${isSaved ? "true" : "false"}" aria-label="${isSaved ? "Remove from shortlist" : "Save to shortlist"}" title="${isSaved ? "Saved in Shortlist" : "Save to Shortlist"}">${isSaved ? "&#9829;" : "&#9825;"}</button>
             </div>
-            <div class="tf-card-body">
-              <div class="tf-card-meta">
-                <span>${escapeHtml(h.location)}, ${escapeHtml(h.country)}</span>
-                ${priceInfo.label ? `<span class="price-chip-indicative">${escapeHtml(priceInfo.label)}</span>` : ""}
+            <div class="tf-card-body so-opt-a-body">
+              <div class="so-opt-a-pills">
+                ${guestPill}
+                ${weatherPill}
+                ${awardPill}
+                ${priceInfo.label ? `<span class="so-opt-a-pill is-deep">${escapeHtml(priceInfo.label)}</span>` : ""}
               </div>
-              <h4 class="tf-card-title"><a href="${getSeoHref(h)}">${escapeHtml(h.name)}</a></h4>
 
               <div class="tf-summary-box">
                 <p class="tf-summary-lead">${escapeHtml(summary.headline)}</p>
-                ${summary.benefit ? `<p class="tf-summary-line is-pro"><strong>${I("check")} Why Guests Love It:</strong> ${escapeHtml(summary.benefit.replace(/^Known for:\s*/i, ""))}</p>` : ""}
-                <p class="tf-summary-line"><strong>${I("sun")} Best Weather:</strong> ${escapeHtml(summary.bestMonths.label)} — ${escapeHtml(summary.bestMonths.reason)}</p>
-                ${summary.watchOut ? `<p class="tf-summary-line is-con"><strong>${I("alert")} Heads-Up:</strong> ${escapeHtml(summary.watchOut)}</p>` : ""}
               </div>
 
-              ${
-                summary.roomTip
-                  ? `<div class="tf-room-box"><strong>${I("bed")} ${escapeHtml(summary.roomTip.label)}:</strong> ${escapeHtml(summary.roomTip.text)}</div>`
-                  : ""
-              }
-
               <div class="tf-card-actions">
-                <a class="btn btn-primary" href="${getSeoHref(h)}" style="font-size:12.5px;padding:7px 12px;">Full Breakdown &rarr;</a>
-                <button type="button" class="btn btn-outline tf-compare-btn" data-tf-compare-id="${escapeHtml(h.id)}" style="font-size:12.5px;padding:7px 11px;">Compare VS</button>
+                <a class="btn btn-primary" href="${getSeoHref(h)}" style="font-size:12.5px;padding:8px 13px;">Full Breakdown &rarr;</a>
+                <button type="button" class="btn btn-outline tf-compare-btn" data-tf-compare-id="${escapeHtml(h.id)}" style="font-size:12.5px;padding:8px 12px;">Compare VS</button>
                 ${checkPricesBtn({ ...h, bookingUrl: datedBookingUrl }, true)}
               </div>
             </div>

@@ -189,6 +189,23 @@ Workflow: app check = `mockups.yml` (wait for "Typecheck" success). Android OTA 
       - **3,971** properties total: **3,478** hero photos (87.6%, 493 missing), **3,814** map pins (96.0%, 157 missing), **3,436** LiteAPI IDs (86.5%), **2,002** Google Place IDs (50.4%), **1,985** brand-tagged (50.0%), **2,302** YouTube reviews (58.0%, 5,819 rows), **3,217** guest scores with ≥20 reviews (81.0%, plus 293 `<20`-review rows being pruned by `46485668332`), **783** editorial critic hotels (19.7%, 1,203 rows), **3,505** official awards (88.3%, 4,923 rows).
       - **Translations (`data/i18n-cache/*.json`):** `es` 73,648, `pt-BR` 71,943, `fr` 61,249, `it` 56,898, `ar` 17,250, `de` 10,020, `zh-Hans` 2,820, `fa` 2,250, `ko` 1,950, `ja` 1,890, `id` 1,500.
 
+12. **1 Dec 2026 (Antigravity — Website & App UI/UX Parity, Duo Fixes, Trips Share Card & Multi-Currency):**
+    - **Website (`uncharted-itinerary-live`, `main` → auto-publishes to `stayodds-live`):**
+      - **Option A ("App Twin") Hotel Cards (`assets/compare.js`, `assets/hotels.js`, `assets/stayodds-light.css?v=12`):** Giant burnt-orange `%` + `VERIFIED`/`STAYODDS` + title above unobstructed `16:10` photo + pure-white metadata pills.
+      - **Full-Width Edge-to-Edge Hero (`assets/stayodds-light.css`):** Restored `.discover-hero-section` and `.discover-hero-canvas` to full viewport width.
+      - **ShareCardV2 Winner Spotlight (`assets/compare.js`, `assets/stayodds-light.css`):** Upgraded H2H `.h2h-pick` to a rich winner spotlight card matching the app.
+      - **Web `/trips/` Upgrades (`scripts/build_trips.py`, `assets/stayodds-trips.js?v=2`):** Removed duplicate Leaflet script injection, cleaned up `map.remove()` on re-render, added 1080×1080 PNG `Share Image` export (`exportShareCardPng`), and added **multi-currency conversion** (`GBP`, `EUR`, `USD`, `AUD`, `CAD`, `CHF`, `JPY`, `SGD`, `AED`) powered by live free ECB Frankfurter rates with offline fallback and `localStorage` persistence across UI, `.ics`, `.txt`, and PNG exports.
+      - Kept existing cream-box / orange-key StayOdds favicons & logo untouched per Oliver's preference.
+    - **Expo App (`stayscore-app`, branch `app-duo-foldables-and-website-parity`):**
+      - **Duo Closed/Open & Contrast Fixes:** Removed triple right-rail inset and fixed 2-column wrapping in `app/(tabs)/(insights)/insights.tsx` (`InsightsColWidthContext`, `TWO_COL_MIN = 620`, higher-contrast ink/borders), `app/(tabs)/(holidays)/holidays.tsx`, `components/TripsBuilderScreen.tsx`, `components/TripHome.tsx`, and `app/(tabs)/(watch)/watch.tsx`.
+      - **Uncharted Hub Menu & Orange Watch Canvas:** Moved `← Home` to a dedicated top row in `components/UnchartedHubScreen.tsx`, added responsive compact mode in `components/UnchartedHubBar.tsx`, and restored YouTube-channel orange (`#E8501A`) on `app/(tabs)/(watch)/watch.tsx` and `_layout.tsx`.
+      - **3D Apple Maps Globe + Lighter Chrome + Unmount Fix:** Restored default `'hybrid'` 3D globe in `app/(tabs)/(map)/map.tsx` with warm light frosted controls, `colorScheme: 'LIGHT'` + `elevation: 'REALISTIC'`, and `mountedRef` + `.catch(() => {})` guards on `setCameraPosition` in `components/map/NativeHotelMap.native.tsx` and `components/TripRouteMap.native.tsx`.
+      - **Orange Splash Background:** Set `#E8501A` around splash artwork in `components/StayOddsSplashOverlay.tsx` and `app.json` (`expo-splash-screen` plugin); removed invalid `android.edgeToEdgeEnabled`.
+      - **Compare Winner Spotlight:** Upgraded `app/(tabs)/(compare)/compare.tsx` overall winner block to ShareCardV2 style with 1-tap `Share Card`.
+      - **Trips Share Card PNG + Multi-Currency:** Added `components/TripShareCardModal.tsx` (`1:1`, `9:16`, `16:9` PNG export via `ViewShot` + `expo-sharing`) and full multi-currency conversion (`GBP`, `EUR`, `USD`, `AUD`, `CAD`, `CHF`, `JPY`, `SGD`, `AED` with live ECB Frankfurter rates) in `lib/tripExport.ts`, `components/TripsBuilderScreen.tsx`, `components/TripRouteMap.native.tsx`, and `components/TripRouteMap.tsx`.
+      - **EAS OTA & Google Maps Key:** Confirmed `expo-updates` (`runtimeVersion: appVersion`), added `channel` to all `eas.json` profiles, wired `GOOGLE_MAPS_API_KEY` in `app.config.js` and `.github/workflows/eas-build.yml`.
+      - **Builds:** Triggering installable EAS Android APK (`preview`, OTA-updateable on `preview` channel). Holding iOS TestFlight (`production` + `submit=true`, OTA-updateable on `production` channel) until Oliver tests natively in Xcode on his Mac first.
+
 ## Things that run on their own (nothing else is scheduled)
 | What | When | Cost |
 |---|---|---|

@@ -54,9 +54,9 @@ html .so-band .al-eyebrow,html .so-band .eyebrow,html .map-search-hero .map-sear
 html .so-band p,html .map-search-hero .map-search-sub{color:var(--so-ink-2)!important}
 html .so-band a.btn,html .so-band .btn{background:var(--so-coral)!important;color:#FFFFFF!important;border-color:var(--so-coral)!important;border-radius:999px!important;font-weight:800!important}
 
-/* Home Hero: Sunlit Rounded Editorial Banner + Airbnb Search Pill */
-html .discover-hero-section{background:var(--so-sand)!important;padding:18px 16px 10px!important}
-html .discover-hero-canvas{max-width:1280px;margin:0 auto!important;border-radius:28px!important;overflow:hidden!important;box-shadow:0 16px 40px rgba(27,26,23,.12)!important}
+/* Home Hero: Full-Width Edge-to-Edge Banner + Airbnb Search Pill */
+html .discover-hero-section{background:transparent!important;padding:0!important;margin:0!important;width:100%!important}
+html .discover-hero-canvas{max-width:none!important;width:100%!important;margin:0!important;border-radius:0!important;overflow:hidden!important;box-shadow:none!important}
 html .hero-bg-scrim{background:linear-gradient(rgba(20,14,10,.14) 0%,rgba(20,14,10,.16) 45%,rgba(20,14,10,.52) 100%)!important}
 html .discover-hero-section h1,html .discover-hero-section p{text-shadow:0 2px 14px rgba(15,10,6,.45)}
 html .discover-prompt-pill{background:rgba(255,255,255,.92)!important;color:var(--so-ink)!important;border:1px solid rgba(255,255,255,.65)!important;border-radius:999px!important;text-shadow:none!important;font-weight:700!important}
@@ -72,24 +72,62 @@ html .site-footer h3,html .site-footer h4,html .site-footer strong{color:var(--s
 html .tf-card,html .scorecard-card,html .h2h-card,html .partner-deals-card{
   background:var(--so-apricot)!important;
   border:1px solid var(--so-line)!important;
-  border-radius:22px!important;
+  border-radius:24px!important;
   box-shadow:0 6px 18px rgba(27,26,23,.05)!important;
   color:var(--so-ink)!important
 }
 html .tf-card:hover,html .scorecard-card:hover{border-color:var(--so-coral)!important;box-shadow:0 12px 26px rgba(232,80,26,.12)!important}
-html .tf-card-media,html .scorecard-media{border-radius:16px!important;overflow:hidden!important}
+html .so-opt-a-card{padding:16px!important;display:flex!important;flex-direction:column!important;gap:12px!important}
+html .so-opt-a-head{display:flex;align-items:flex-start;gap:12px}
+html .so-opt-a-score{flex:none;display:flex;flex-direction:column;align-items:flex-start}
+html .so-opt-a-pct{font-size:48px;font-weight:900;line-height:.92;letter-spacing:-.05em;color:var(--so-coral);display:block}
+html .so-opt-a-lbl{font-size:10px;font-weight:800;letter-spacing:.11em;color:var(--so-deep);margin-top:4px;text-transform:uppercase}
+html .so-opt-a-id{flex:1;min-width:0;padding-top:2px}
+html .so-opt-a-id .tf-card-title,html .so-opt-a-id .scorecard-title{margin:0!important;font-size:17px!important;line-height:1.22!important;font-weight:800!important;color:var(--so-ink)!important}
+html .so-opt-a-id .tf-card-meta,html .so-opt-a-id .scorecard-location{margin:4px 0 0!important;font-size:12.5px!important;color:var(--so-ink-2)!important;line-height:1.35!important}
+html .so-opt-a-heart{flex:none;width:36px;height:36px;border-radius:999px;border:1px solid var(--so-line);background:#FFFFFF;color:var(--so-ink);font-size:17px;line-height:1;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;position:static!important;box-shadow:none!important}
+html .so-opt-a-heart.is-saved{background:#FFF1F2;border-color:#FECDD3;color:#E11D48}
+html .so-opt-a-photo{position:relative;aspect-ratio:16/10!important;height:auto!important;border-radius:18px!important;overflow:hidden!important;background:#F6C9AD;margin:0!important}
+html .so-opt-a-photo a{display:block;width:100%;height:100%}
+html .so-opt-a-photo img{width:100%!important;height:100%!important;object-fit:cover!important;display:block}
+html .so-opt-a-body{padding:0!important;display:flex!important;flex-direction:column!important;gap:10px!important;flex:1}
+html .so-opt-a-pills{display:flex;flex-wrap:wrap;gap:6px}
+html .so-opt-a-pill{display:inline-flex;align-items:center;gap:4px;background:#FFFFFF;border:1px solid var(--so-line);border-radius:999px;padding:4px 10px;font-size:11.5px;font-weight:700;color:var(--so-ink);line-height:1.3}
+html .so-opt-a-pill b{color:var(--so-deep);font-weight:800}
+html .so-opt-a-pill.is-deep{color:var(--so-deep)}
+html .tf-card-media,html .scorecard-media{border-radius:18px!important;overflow:hidden!important}
 html .tf-card-body .tf-summary-line,html .tf-card-body .tf-room-box{display:none!important}
-html .tf-card-body .tf-summary-box{background:transparent!important;border:0!important;padding:0!important;margin:4px 0 8px!important}
-html .tf-card-body .tf-summary-lead{font-weight:500!important;color:var(--so-ink-2)!important;font-size:14px!important}
-html .tf-card-title a,html .scorecard-title,html .h2h-card-head h3{color:var(--so-ink)!important;font-weight:800!important}
+html .tf-card-body .tf-summary-box{background:transparent!important;border:0!important;padding:0!important;margin:0!important}
+html .tf-card-body .tf-summary-lead{font-weight:500!important;color:var(--so-ink-2)!important;font-size:13.5px!important;line-height:1.45!important;margin:0!important}
+html .tf-card-title a,html .scorecard-title a,html .scorecard-title,html .h2h-card-head h3{color:var(--so-ink)!important;font-weight:800!important;text-decoration:none}
+html .tf-card-title a:hover,html .scorecard-title a:hover{color:var(--so-coral)!important}
 html .tf-score-badge{background:#FFFFFF!important;border:1px solid var(--so-line)!important;border-radius:999px!important;box-shadow:0 4px 12px rgba(27,26,23,.12)!important}
 html .tf-score-badge strong{color:var(--so-coral)!important;font-weight:900!important}
 html .tf-score-badge small{color:var(--so-deep)!important;font-weight:800!important}
-html .tf-card-actions .btn-outline,html .h2h-card .btn-outline{background:#FFFFFF!important;border-color:var(--so-line)!important;border-radius:999px!important;color:var(--so-ink)!important;font-weight:700!important}
-html .tf-card-actions .btn-primary,html .h2h-card .btn-primary,html .btn-primary{background:var(--so-coral)!important;border-color:var(--so-coral)!important;border-radius:999px!important;color:#FFFFFF!important;font-weight:800!important}
+html .tf-card-actions{margin-top:auto!important;padding-top:4px!important}
+html .tf-card-actions .btn-outline,html .h2h-card .btn-outline,html .scorecard-actions .btn-outline{background:#FFFFFF!important;border-color:var(--so-line)!important;border-radius:999px!important;color:var(--so-ink)!important;font-weight:700!important}
+html .tf-card-actions .btn-primary,html .h2h-card .btn-primary,html .scorecard-actions .btn-primary,html .btn-primary{background:var(--so-coral)!important;border-color:var(--so-coral)!important;border-radius:999px!important;color:#FFFFFF!important;font-weight:800!important}
 html .h2h-odds-strip,html .h2h-metric,html .h2h-status-strip,html .h2h-room-tip-box{background:#FFFFFF!important;border-color:var(--so-line)!important;border-radius:16px!important}
 html .h2h-metric.is-best strong{color:var(--so-coral)!important}
-html .h2h-pick{background:var(--so-apricot)!important;border:1px solid var(--so-line)!important;border-top:4px solid var(--so-coral)!important;border-radius:22px!important;color:var(--so-ink)!important}
+html .h2h-pick{background:var(--so-apricot)!important;border:1.5px solid var(--so-coral)!important;border-radius:26px!important;color:var(--so-ink)!important;padding:20px 22px!important;box-shadow:0 12px 28px rgba(232,80,26,.1)!important}
+html .h2h-pick-head{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;margin-bottom:14px}
+html .h2h-pick-brand{display:inline-flex;align-items:center;gap:8px;font-weight:900;font-size:15px;color:var(--so-ink)}
+html .h2h-pick-kicker{font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--so-deep)}
+html .h2h-pick-hero{display:grid;grid-template-columns:240px minmax(0,1fr);gap:18px;align-items:center;margin-bottom:14px}
+@media (max-width:720px){html .h2h-pick-hero{grid-template-columns:1fr}}
+html .h2h-pick-photo{position:relative;aspect-ratio:16/10;border-radius:18px;overflow:hidden;background:#F6C9AD}
+html .h2h-pick-photo img{width:100%;height:100%;object-fit:cover;display:block}
+html .h2h-pick-badge{position:absolute;top:10px;left:10px;background:var(--so-coral);color:#FFFFFF;font-size:11px;font-weight:800;padding:4px 10px;border-radius:999px}
+html .h2h-pick-margin{position:absolute;bottom:10px;right:10px;background:rgba(20,18,16,.8);color:#FFFFFF;font-size:11px;font-weight:800;padding:4px 9px;border-radius:999px}
+html .h2h-pick-score-row{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+html .h2h-pick-pct{font-size:56px;font-weight:900;line-height:.95;letter-spacing:-.04em;color:var(--so-coral)}
+html .h2h-pick-status{background:#FFFFFF;border:1px solid var(--so-line);border-radius:999px;padding:4px 11px;font-size:11.5px;font-weight:800;color:var(--so-deep)}
+html .h2h-pick-name{font-size:23px;font-weight:900;line-height:1.18;letter-spacing:-.02em;color:var(--so-ink);margin:6px 0 3px}
+html .h2h-pick-loc{font-size:13.5px;font-weight:600;color:var(--so-ink-2)}
+html .h2h-pick-pills{display:grid;gap:7px;margin-bottom:12px}
+html .h2h-pick-pill{display:flex;align-items:flex-start;gap:8px;background:#FFFFFF;border:1px solid var(--so-line);border-radius:14px;padding:10px 14px;font-size:13.5px;line-height:1.45;font-weight:600;color:var(--so-ink)}
+html .h2h-pick-pill.is-note{background:rgba(255,255,255,.68);font-weight:500;color:var(--so-ink-2)}
+html .h2h-pick-pill b{color:var(--so-coral);font-weight:900}
 html .h2h-card-head img{border-radius:16px!important}
 
 /* Hotel Detail Pages */

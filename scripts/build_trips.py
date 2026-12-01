@@ -141,10 +141,14 @@ def write_trips(dist: Path, shell_html: str) -> list[str]:
 
     # Strip hotels.js from footer so only stayodds-trips.js mounts on /trips/
     foot_part = re.sub(r'<script[^>]*hotels\.js[^>]*></script>', "", foot_part)
+    leaflet_tag = (
+        ""
+        if "leaflet.js" in foot_part
+        else '  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>\n'
+    )
     foot_part = foot_part.replace(
         "</body>",
-        '  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>\n'
-        '  <script src="/assets/stayodds-trips.js?v=1" defer></script>\n</body>',
+        leaflet_tag + '  <script src="/assets/stayodds-trips.js?v=2" defer></script>\n</body>',
         1,
     )
 

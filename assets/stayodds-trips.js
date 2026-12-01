@@ -1,6 +1,60 @@
 /* StayOdds Web Trip Builder v2 — Interactive Route Map, Transport Legs, Dates/Budget, Calendar (.ics) & Export */
 (function () {
   var STORAGE_KEY = 'stayodds_web_trips_v1';
+  var CURRENCY_KEY = 'stayodds_web_trip_currency_v1';
+  var CURRENCIES = [
+    { code: 'GBP', sym: '£', label: '£ GBP' },
+    { code: 'EUR', sym: '€', label: '€ EUR' },
+    { code: 'USD', sym: '$', label: '$ USD' },
+    { code: 'AUD', sym: 'A$', label: 'A$ AUD' },
+    { code: 'CAD', sym: 'C$', label: 'C$ CAD' },
+    { code: 'CHF', sym: 'CHF ', label: 'CHF' },
+    { code: 'JPY', sym: '¥', label: '¥ JPY' },
+    { code: 'SGD', sym: 'S$', label: 'S$ SGD' },
+    { code: 'AED', sym: 'AED ', label: 'AED' },
+  ];
+  var fxRates = { USD: 1, GBP: 0.79, EUR: 0.92, AUD: 1.54, CAD: 1.40, CHF: 0.88, JPY: 152, SGD: 1.34, AED: 3.6725 };
+  var activeCurrency = (function () {
+    try {
+      var saved = localStorage.getItem(CURRENCY_KEY);
+      if (saved && CURRENCIES.some(function (c) { return c.code === saved; })) return saved;
+    } catch (_) {}
+    return 'GBP';
+  })();
+
+  function curSym() {
+    var c = CURRENCIES.find(function (x) { return x.code === activeCurrency; });
+    return c ? c.sym : '£';
+  }
+  function fromUsd(usd) {
+    return Math.round(usd * (fxRates[activeCurrency] || 1));
+  }
+  function toUsd(localAmt) {
+    return Math.round(localAmt / (fxRates[activeCurrency] || 1));
+  }
+  function fmtMoney(usd) {
+    return curSym() + fromUsd(usd).toLocaleString();
+  }
+  function setCurrency(code) {
+    activeCurrency = code;
+    try { localStorage.setItem(CURRENCY_KEY, code); } catch (_) {}
+    render();
+  }
+  function loadFxRates() {
+    fetch('https://api.frankfurter.app/latest?from=USD&to=GBP,EUR,AUD,CAD,CHF,JPY,SGD')
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (d) {
+        if (d && d.rates) {
+          Object.keys(d.rates).forEach(function (k) {
+            var v = Number(d.rates[k]);
+            if (isFinite(v) && v > 0) fxRates[k] = v;
+          });
+          if (allHotels.length) render();
+        }
+      })
+      .catch(function () {});
+  }
+
   var MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
   var MODES = [
     { key: 'flight', label: 'Flight', emoji: '✈' },
@@ -169,7 +223,7 @@
         'Trip: ' + trip.name + ' (Stop ' + s.stopNumber + ' of ' + schedule.length + ')',
         'Stay: ' + s.nights + ' nights (' + s.rangeLabel + ')',
         o != null ? 'StayOdds: ' + o + '%' : '',
-        s.cost != null ? 'Estimated Rate: $' + s.rate.toLocaleString() + '/night (Total ~$' + s.cost.toLocaleString() + ')' : '',
+        s.cost != null ? 'Estimated Rate: ' + fmtMoney(s.rate) + '/night (Total ~' + fmtMoney(s.cost) + ')' : '',
         'Breakdown & live prices: ' + url,
       ].filter(Boolean).join('\n');
       lines.push(
@@ -195,7 +249,7 @@
             leg.carrier ? 'Carrier: ' + leg.carrier : '',
             leg.duration ? 'Duration: ' + leg.duration : '',
             d != null ? 'Distance: ~' + d.toLocaleString() + ' km' : '',
-            leg.cost ? 'Cost: $' + leg.cost.toLocaleString() : '',
+            leg.cost ? 'Cost: ' + fmtMoney(leg.cost) : '',
             leg.notes ? 'Notes: ' + leg.notes : '',
           ].filter(Boolean).join('\n');
           lines.push(
@@ -221,14 +275,14 @@
     if (!schedule.length) return;
     var hSum = 0, tSum = 0;
     var totalNights = schedule.reduce(function (a, b) { return a + b.nights; }, 0);
-    var out = ['✈️ ' + trip.name.toUpperCase() + ' — StayOdds Itinerary', schedule.length + ' stops · ' + totalNights + ' nights', ''];
+    var out = ['✈️ ' + trip.name.toUpperCase() + ' — StayOdds Itinerary', schedule.length + ' stops · ' + totalNights + ' nights · Currency: ' + activeCurrency, ''];
     schedule.forEach(function (s, idx) {
       var h = s.hotel;
       var o = oddsFor(h);
       if (s.cost != null) hSum += s.cost;
       out.push('STOP ' + s.stopNumber + ': ' + h.name + ' (' + h.location + ', ' + h.country + ')');
       out.push('  Dates: ' + s.rangeLabel + ' (' + s.nights + ' nights)');
-      out.push('  StayOdds: ' + (o != null ? o + '%' : '—') + (s.cost != null ? ' · Est. $' + s.cost.toLocaleString() + ' ($' + s.rate + '/nt)' : ''));
+      out.push('  StayOdds: ' + (o != null ? o + '%' : '—') + (s.cost != null ? ' · Est. ' + fmtMoney(s.cost) + ' (' + fmtMoney(s.rate) + '/nt)' : ''));
       out.push('  Link: https://stayodds.com/stayodds/' + encodeURIComponent(h.id) + '/');
       var next = schedule[idx + 1];
       if (next) {
@@ -237,7 +291,7 @@
         if (leg) {
           if (leg.cost) tSum += leg.cost;
           var mo = MODES.find(function (x) { return x.key === leg.mode; }) || MODES[0];
-          out.push('  ↳ ' + mo.emoji + ' ' + mo.label + ': ' + [leg.carrier, leg.duration, d != null ? '~' + d + ' km' : '', leg.cost ? '$' + leg.cost : ''].filter(Boolean).join(' · '));
+          out.push('  ↳ ' + mo.emoji + ' ' + mo.label + ': ' + [leg.carrier, leg.duration, d != null ? '~' + d + ' km' : '', leg.cost ? fmtMoney(leg.cost) : ''].filter(Boolean).join(' · '));
         } else if (d != null) {
           out.push('  ↳ Transfer: ~' + d.toLocaleString() + ' km to ' + next.hotel.location);
         }
@@ -245,7 +299,7 @@
       out.push('');
     });
     if (hSum > 0 || tSum > 0) {
-      out.push('Estimated Total: $' + (hSum + tSum).toLocaleString() + (tSum > 0 ? ' (Hotels $' + hSum.toLocaleString() + ' + Transport $' + tSum.toLocaleString() + ')' : ''));
+      out.push('Estimated Total (' + activeCurrency + '): ' + fmtMoney(hSum + tSum) + (tSum > 0 ? ' (Hotels ' + fmtMoney(hSum) + ' + Transport ' + fmtMoney(tSum) + ')' : ''));
     }
     var top = schedule.slice(0, 3).map(function (s) { return s.hotel.id; });
     var cmp = top.length >= 2 ? 'https://stayodds.com/?' + top.map(function (id, i) { return ['a', 'b', 'c'][i] + '=' + encodeURIComponent(id); }).join('&') : 'https://stayodds.com/';
@@ -255,6 +309,173 @@
     var slug = trip.name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'trip';
     downloadFile('stayodds-' + slug + '-itinerary.txt', txt, 'text/plain;charset=utf-8');
     showToast('Itinerary downloaded & copied to clipboard');
+  }
+
+  function loadImg(url) {
+    return new Promise(function (resolve) {
+      if (!url) { resolve(null); return; }
+      var img = new Image();
+      img.crossOrigin = 'anonymous';
+      img.onload = function () { resolve(img); };
+      img.onerror = function () { resolve(null); };
+      img.src = url;
+    });
+  }
+
+  function rrPath(ctx, x, y, w, h, r) {
+    ctx.beginPath();
+    ctx.moveTo(x + r, y);
+    ctx.arcTo(x + w, y, x + w, y + h, r);
+    ctx.arcTo(x + w, y + h, x, y + h, r);
+    ctx.arcTo(x, y + h, x, y, r);
+    ctx.arcTo(x, y, x + w, y, r);
+    ctx.closePath();
+  }
+
+  async function exportShareCardPng(trip, schedule) {
+    if (!schedule.length) return;
+    showToast('Rendering Share Image…');
+    var W = 1080, H = 1080;
+    var canvas = document.createElement('canvas');
+    canvas.width = W;
+    canvas.height = H;
+    var ctx = canvas.getContext('2d');
+    ctx.fillStyle = '#FFEFE4';
+    ctx.fillRect(0, 0, W, H);
+
+    // Header
+    ctx.fillStyle = '#1B1A17';
+    ctx.font = '900 38px Poppins, system-ui, sans-serif';
+    ctx.fillText('StayOdds', 56, 86);
+    var sw = ctx.measureText('StayOdds').width;
+    ctx.fillStyle = '#E8501A';
+    ctx.fillText('.', 56 + sw, 86);
+    ctx.fillStyle = '#C2410C';
+    ctx.font = '800 18px Poppins, system-ui, sans-serif';
+    ctx.textAlign = 'right';
+    ctx.fillText('TRIP ITINERARY', W - 56, 80);
+    ctx.textAlign = 'left';
+
+    var totalNights = schedule.reduce(function (a, b) { return a + b.nights; }, 0);
+    var oddsVals = schedule.map(function (s) { return oddsFor(s.hotel); }).filter(function (v) { return v != null; });
+    var avgOdds = oddsVals.length ? Math.round(oddsVals.reduce(function (a, b) { return a + b; }, 0) / oddsVals.length) : null;
+    var estSum = 0, hasEst = false;
+    schedule.forEach(function (s, idx) {
+      if (s.cost != null) { estSum += s.cost; hasEst = true; }
+      var nx = schedule[idx + 1];
+      if (nx && trip.legsByPair) {
+        var lg = trip.legsByPair[pairKey(s.hotel.id, nx.hotel.id)];
+        if (lg && lg.cost > 0) { estSum += lg.cost; hasEst = true; }
+      }
+    });
+
+    ctx.fillStyle = '#1B1A17';
+    ctx.font = '900 48px Poppins, system-ui, sans-serif';
+    ctx.fillText(String(trip.name || 'My Trip').slice(0, 26), 56, 160);
+
+    if (avgOdds != null) {
+      ctx.textAlign = 'right';
+      ctx.fillStyle = '#E8501A';
+      ctx.font = '900 76px Poppins, system-ui, sans-serif';
+      ctx.fillText(avgOdds + '%', W - 56, 168);
+      ctx.fillStyle = '#C2410C';
+      ctx.font = '800 14px Poppins, system-ui, sans-serif';
+      ctx.fillText('AVG STAYODDS', W - 56, 192);
+      ctx.textAlign = 'left';
+    }
+
+    var dateSpan = schedule[0].rangeLabel.split('–')[0].trim() + ' – ' + schedule[schedule.length - 1].rangeLabel.split('–')[1].trim();
+    ctx.fillStyle = '#4A443C';
+    ctx.font = '700 22px Poppins, system-ui, sans-serif';
+    ctx.fillText(schedule.length + ' Stops  ·  ' + totalNights + ' Nights  ·  ' + dateSpan + (hasEst ? '  ·  Est. ' + fmtMoney(estSum) : ''), 56, 206);
+
+    var shown = schedule.slice(0, 4);
+    var imgs = await Promise.all(shown.map(function (s) { return loadImg(thumbUrl(s.hotel)); }));
+    var y = 248;
+    var cardH = 166;
+    for (var i = 0; i < shown.length; i++) {
+      var s = shown[i];
+      var o = oddsFor(s.hotel);
+      ctx.save();
+      rrPath(ctx, 56, y, W - 112, cardH, 24);
+      ctx.fillStyle = '#FFFFFF';
+      ctx.fill();
+      ctx.strokeStyle = '#F2D7C3';
+      ctx.lineWidth = 2;
+      ctx.stroke();
+      ctx.restore();
+
+      // Photo thumbnail
+      var px = 72, py = y + 16, pw = 188, ph = cardH - 32;
+      ctx.save();
+      rrPath(ctx, px, py, pw, ph, 16);
+      ctx.clip();
+      ctx.fillStyle = '#F6C9AD';
+      ctx.fillRect(px, py, pw, ph);
+      if (imgs[i]) {
+        var iw = imgs[i].naturalWidth || pw, ih = imgs[i].naturalHeight || ph;
+        var sc = Math.max(pw / iw, ph / ih);
+        ctx.drawImage(imgs[i], px + (pw - iw * sc) / 2, py + (ph - ih * sc) / 2, iw * sc, ih * sc);
+      }
+      ctx.restore();
+
+      // Stop pill
+      ctx.save();
+      rrPath(ctx, px + 10, py + 10, 86, 28, 14);
+      ctx.fillStyle = '#E8501A';
+      ctx.fill();
+      ctx.fillStyle = '#FFFFFF';
+      ctx.font = '900 13px Poppins, system-ui, sans-serif';
+      ctx.fillText('STOP ' + s.stopNumber, px + 24, py + 29);
+      ctx.restore();
+
+      // Text
+      var tx = px + pw + 24;
+      ctx.fillStyle = '#1B1A17';
+      ctx.font = '800 26px Poppins, system-ui, sans-serif';
+      ctx.fillText(String(s.hotel.name).slice(0, 32), tx, y + 60);
+      ctx.fillStyle = '#4A443C';
+      ctx.font = '600 19px Poppins, system-ui, sans-serif';
+      ctx.fillText((s.hotel.location + ', ' + s.hotel.country).slice(0, 42), tx, y + 96);
+      ctx.fillStyle = '#C2410C';
+      ctx.font = '800 18px Poppins, system-ui, sans-serif';
+      ctx.fillText(s.rangeLabel + '  ·  ' + s.nights + ' nights', tx, y + 132);
+
+      // Score
+      if (o != null) {
+        ctx.textAlign = 'right';
+        ctx.fillStyle = '#E8501A';
+        ctx.font = '900 46px Poppins, system-ui, sans-serif';
+        ctx.fillText(o + '%', W - 82, y + 94);
+        ctx.fillStyle = '#C2410C';
+        ctx.font = '800 12px Poppins, system-ui, sans-serif';
+        ctx.fillText('STAYODDS', W - 82, y + 114);
+        ctx.textAlign = 'left';
+      }
+      y += cardH + 18;
+    }
+
+    // Footer
+    ctx.fillStyle = '#6B6257';
+    ctx.font = '700 19px Poppins, system-ui, sans-serif';
+    ctx.fillText('stayodds.com/trips', 56, H - 40);
+    ctx.textAlign = 'right';
+    ctx.fillText('Real ratings only, nothing made up', W - 56, H - 40);
+    ctx.textAlign = 'left';
+
+    var slug = String(trip.name || 'trip').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'trip';
+    canvas.toBlob(function (blob) {
+      if (!blob) return;
+      var url = URL.createObjectURL(blob);
+      var a = document.createElement('a');
+      a.href = url;
+      a.download = 'stayodds-trip-' + slug + '.png';
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      setTimeout(function () { URL.revokeObjectURL(url); }, 1500);
+      showToast('Trip Share Card PNG downloaded');
+    }, 'image/png');
   }
 
   function renderMap(schedule) {
@@ -345,6 +566,11 @@
     var estTotal = hasCost ? hSum + tSum : null;
     var startIso = trip.startDate || defaultStartDate(trip.month);
 
+    var currencyPills = CURRENCIES.map(function (c) {
+      var on = activeCurrency === c.code;
+      return '<button type="button" class="tb-m' + (on ? ' on' : '') + '" style="' + (on ? 'background:#1B1A17;border-color:#1B1A17;color:#FFFFFF' : '') + '" data-currency="' + c.code + '">' + esc(c.label) + '</button>';
+    }).join('');
+
     var monthPills = '<button type="button" class="tb-m' + (!trip.month ? ' on' : '') + '" data-month="0">Any</button>' +
       MONTHS.map(function (m, i) {
         return '<button type="button" class="tb-m' + (trip.month === i + 1 ? ' on' : '') + '" data-month="' + (i + 1) + '">' + m + '</button>';
@@ -369,7 +595,7 @@
                 '<span class="tb-leg-body">' +
                   (leg && mo
                     ? '<strong>' + esc(mo.label) + ' · ' + esc(h.location) + ' → ' + esc(nx.hotel.location) + '</strong>' +
-                      '<small>' + esc([dist != null ? dist.toLocaleString() + ' km' : '', leg.duration, leg.carrier, leg.cost ? '$' + leg.cost.toLocaleString() : ''].filter(Boolean).join(' · ') || 'Click to edit details') + '</small>'
+                      '<small>' + esc([dist != null ? dist.toLocaleString() + ' km' : '', leg.duration, leg.carrier, leg.cost ? fmtMoney(leg.cost) : ''].filter(Boolean).join(' · ') || 'Click to edit details') + '</small>'
                     : '<strong class="tb-leg-add">+ Add transport · ' + esc(h.location) + ' → ' + esc(nx.hotel.location) + '</strong>' +
                       '<small>' + (dist != null ? '~' + dist.toLocaleString() + ' km · ' : '') + 'Flight, seaplane, boat, train or private car</small>') +
                 '</span>' +
@@ -389,8 +615,8 @@
                   '<a class="tb-stop-name" href="/stayodds/' + encodeURIComponent(h.id) + '/">' + esc(h.name) + '</a>' +
                   '<div class="tb-stop-loc">' + esc(h.location) + ', ' + esc(h.country) + '</div>' +
                   '<div class="tb-rate-wrap">' +
-                    '<span>Est. ' + (s.cost != null ? '$' + s.cost.toLocaleString() : '—') + '</span> · ' +
-                    '<label class="tb-rate-lbl">$<input type="number" min="0" step="25" class="tb-rate-inp" data-rate="' + esc(h.id) + '" value="' + (s.rate != null ? s.rate : '') + '" placeholder="rate"/>/nt</label>' +
+                    '<span>Est. ' + (s.cost != null ? fmtMoney(s.cost) : '—') + '</span> · ' +
+                    '<label class="tb-rate-lbl">' + esc(curSym()) + '<input type="number" min="0" step="25" class="tb-rate-inp" data-rate="' + esc(h.id) + '" value="' + (s.rate != null ? fromUsd(s.rate) : '') + '" placeholder="rate"/>/nt</label>' +
                   '</div>' +
                 '</div>' +
                 '<div class="tb-stop-odds"><strong>' + (o != null ? o + '%' : '—') + '</strong><small>STAYODDS</small></div>' +
@@ -414,9 +640,11 @@
     var summaryStrip = [
       schedule.length + ' ' + (schedule.length === 1 ? 'Stop' : 'Stops'),
       totalNights + ' ' + (totalNights === 1 ? 'Night' : 'Nights'),
-      estTotal != null ? 'Est. $' + estTotal.toLocaleString() : null,
+      estTotal != null ? 'Est. ' + fmtMoney(estTotal) : null,
       avgOdds != null ? avgOdds + '% Avg StayOdds' : null,
     ].filter(Boolean).join(' · ');
+
+    if (map) { try { map.remove(); } catch (_) {} map = null; mapLayerGroup = null; }
 
     root.innerHTML =
       '<div class="tb-tabs">' + tabsHtml + '</div>' +
@@ -428,11 +656,13 @@
         '<div class="tb-meta-row">' +
           '<label class="tb-date-pill">📅 Start: <input type="date" id="tbStartDate" value="' + esc(startIso) + '"/></label>' +
           '<span class="tb-stat-pill">🌙 ' + schedule.length + ' stops · ' + totalNights + ' nights</span>' +
-          (estTotal != null ? '<span class="tb-stat-pill">💵 Est. $' + estTotal.toLocaleString() + (tSum > 0 ? ' (incl. $' + tSum.toLocaleString() + ' transit)' : '') + '</span>' : '') +
+          (estTotal != null ? '<span class="tb-stat-pill">💵 Est. ' + fmtMoney(estTotal) + (tSum > 0 ? ' (incl. ' + fmtMoney(tSum) + ' transit)' : '') + '</span>' : '') +
         '</div>' +
+        '<div class="tb-months">' + currencyPills + '</div>' +
         '<div class="tb-months">' + monthPills + '</div>' +
         '<div class="tb-actions">' +
           '<button type="button" class="tb-btn-primary" id="tbAddHotelsBtn">+ Add Hotels</button>' +
+          '<button type="button" class="tb-btn-deep" style="background:#1B1A17" id="tbShareImgBtn"' + (!schedule.length ? ' disabled' : '') + '>🖼 Share Image</button>' +
           '<button type="button" class="tb-btn-deep" id="tbCalBtn"' + (!schedule.length ? ' disabled' : '') + '>📅 Save to Calendar (.ics)</button>' +
           '<button type="button" class="tb-btn-outline" id="tbExportBtn"' + (!schedule.length ? ' disabled' : '') + '>↗ Export Trip</button>' +
           '<button type="button" class="tb-btn-outline" id="tbCompareBtn"' + (schedule.length < 2 ? ' disabled' : '') + '>⇄ Compare</button>' +
@@ -448,19 +678,16 @@
           '</div>' +
           (estTotal != null
             ? '<div class="tb-budget">' +
-                '<div class="tb-kicker">ESTIMATED TRIP BUDGET</div>' +
-                '<div class="tb-b-row"><span>Hotels (' + totalNights + ' nights)</span><strong>$' + hSum.toLocaleString() + '</strong></div>' +
-                '<div class="tb-b-row"><span>Flights &amp; Transfers</span><strong>$' + tSum.toLocaleString() + '</strong></div>' +
-                '<div class="tb-b-row tb-b-tot"><span>Estimated Total</span><strong>$' + estTotal.toLocaleString() + '</strong></div>' +
+                '<div class="tb-kicker">ESTIMATED TRIP BUDGET (' + esc(activeCurrency) + ')</div>' +
+                '<div class="tb-b-row"><span>Hotels (' + totalNights + ' nights)</span><strong>' + fmtMoney(hSum) + '</strong></div>' +
+                '<div class="tb-b-row"><span>Flights &amp; Transfers</span><strong>' + fmtMoney(tSum) + '</strong></div>' +
+                '<div class="tb-b-row tb-b-tot"><span>Estimated Total</span><strong>' + fmtMoney(estTotal) + '</strong></div>' +
               '</div>'
             : '') +
         '</div>' +
         '<div class="tb-right">' + timelineHtml + '</div>' +
       '</div>';
 
-    // Re-init leaflet container cleanly after DOM replacement
-    map = null;
-    mapLayerGroup = null;
     renderMap(schedule);
     bindEvents(trip, schedule);
   }
@@ -516,7 +743,11 @@
     }).join('');
     document.getElementById('tbLegCarrier').value = editingLeg.carrier || '';
     document.getElementById('tbLegDuration').value = editingLeg.duration || '';
-    document.getElementById('tbLegCost').value = editingLeg.cost || '';
+    var costInp = document.getElementById('tbLegCost');
+    if (costInp) {
+      costInp.value = editingLeg.cost || '';
+      costInp.placeholder = 'Cost (' + activeCurrency + ')';
+    }
     document.getElementById('tbLegNotes').value = editingLeg.notes || '';
     document.querySelectorAll('#tbLegModes [data-leg-mode]').forEach(function (b) {
       b.addEventListener('click', function () {
@@ -598,6 +829,8 @@
 
     var addBtn = document.getElementById('tbAddHotelsBtn');
     if (addBtn) addBtn.addEventListener('click', function () { pickerOpen = true; renderPickerModal(); });
+    var shareImgBtn = document.getElementById('tbShareImgBtn');
+    if (shareImgBtn) shareImgBtn.addEventListener('click', function () { exportShareCardPng(trip, schedule); });
     var calBtn = document.getElementById('tbCalBtn');
     if (calBtn) calBtn.addEventListener('click', function () { exportIcs(trip, schedule); });
     var expBtn = document.getElementById('tbExportBtn');
@@ -632,12 +865,18 @@
       });
     });
 
+    document.querySelectorAll('[data-currency]').forEach(function (b) {
+      b.addEventListener('click', function () {
+        setCurrency(b.getAttribute('data-currency'));
+      });
+    });
+
     document.querySelectorAll('[data-rate]').forEach(function (inp) {
       inp.addEventListener('change', function () {
         var id = inp.getAttribute('data-rate');
         var v = Number(inp.value);
         trip.rateByHotel = trip.rateByHotel || {};
-        if (isFinite(v) && v > 0) trip.rateByHotel[id] = Math.round(v);
+        if (isFinite(v) && v > 0) trip.rateByHotel[id] = toUsd(v);
         else delete trip.rateByHotel[id];
         saveStore();
         render();
@@ -679,7 +918,7 @@
           mode: cur.mode || (d != null && d < 80 ? 'transfer' : 'flight'),
           carrier: cur.carrier || '',
           duration: cur.duration || '',
-          cost: cur.cost ? String(cur.cost) : '',
+          cost: cur.cost ? String(fromUsd(cur.cost)) : '',
           notes: cur.notes || '',
         };
         renderLegModal();
@@ -706,7 +945,7 @@
           mode: editingLeg.mode,
           carrier: document.getElementById('tbLegCarrier').value.trim(),
           duration: document.getElementById('tbLegDuration').value.trim(),
-          cost: isFinite(cost) && cost > 0 ? Math.round(cost) : 0,
+          cost: isFinite(cost) && cost > 0 ? toUsd(cost) : 0,
           notes: document.getElementById('tbLegNotes').value.trim(),
         };
         editingLeg = null;
@@ -731,6 +970,7 @@
     }
   }
 
+  loadFxRates();
   fetch('/data/stayodds-index.json')
     .then(function (r) { return r.json(); })
     .then(function (d) {
