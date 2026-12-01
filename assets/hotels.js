@@ -278,7 +278,24 @@ function initMap() {
     preferCanvas: true,
   }).setView([20.0, 20.0], 2);
 
-  const cartoLayer = L.tileLayer(
+  const satImg = L.tileLayer(
+    "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",
+    {
+      attribution: "Tiles &copy; Esri &mdash; Esri, Maxar, Earthstar Geographics",
+      maxZoom: 18,
+    }
+  );
+  const satLabels = L.tileLayer(
+    "https://basemaps.cartocdn.com/rastertiles/voyager_only_labels/{z}/{x}/{y}{r}.png?key=cb1_5db3_1_c3957b21042bb79553569521",
+    {
+      attribution: '&copy; <a href="https://carto.com/">CARTO</a>',
+      maxZoom: 18,
+      pane: "overlayPane",
+    }
+  );
+  const satelliteHybrid = L.layerGroup([satImg, satLabels]);
+
+  const cleanMap = L.tileLayer(
     "https://basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png?key=cb1_5db3_1_c3957b21042bb79553569521",
     {
       attribution:
@@ -287,18 +304,11 @@ function initMap() {
     }
   );
 
-  let switched = false;
-  cartoLayer.on("tileerror", () => {
-    if (switched) return;
-    switched = true;
-    map.removeLayer(cartoLayer);
-    L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
-      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
-      maxZoom: 19,
-    }).addTo(map);
-  });
+  satelliteHybrid.addTo(map);
+  L.control
+    .layers({ "Satellite Hybrid": satelliteHybrid, "Clean Map": cleanMap }, null, { position: "topright", collapsed: true })
+    .addTo(map);
 
-  cartoLayer.addTo(map);
   map.on("moveend zoomend", () => saveMapState());
   map.on("popupopen", () => window.stayOddsShortlist?.syncButtons?.());
   state.map = map;

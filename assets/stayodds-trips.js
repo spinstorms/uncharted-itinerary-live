@@ -732,24 +732,21 @@
     var geo = schedule.filter(function (s) { return typeof s.hotel.lat === 'number' && typeof s.hotel.lng === 'number'; });
     if (!map) {
       map = window.L.map(mapEl, { zoomControl: true, scrollWheelZoom: false }).setView([15, 30], 2);
-      var carto = window.L.tileLayer(
-        'https://basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png?key=' + CARTO_KEY,
-        {
-          attribution: '&copy; OpenStreetMap &copy; CARTO',
-          maxZoom: 19,
-        }
+      var satImg = window.L.tileLayer(
+        'https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',
+        { attribution: 'Tiles &copy; Esri', maxZoom: 18 }
       );
-      var fellBack = false;
-      carto.on('tileerror', function () {
-        if (fellBack || !map) return;
-        fellBack = true;
-        try { map.removeLayer(carto); } catch (_) {}
-        window.L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
-          attribution: '&copy; OpenStreetMap contributors',
-          maxZoom: 19,
-        }).addTo(map);
-      });
-      carto.addTo(map);
+      var satLbl = window.L.tileLayer(
+        'https://basemaps.cartocdn.com/rastertiles/voyager_only_labels/{z}/{x}/{y}{r}.png?key=' + CARTO_KEY,
+        { attribution: '&copy; CARTO', maxZoom: 18, pane: 'overlayPane' }
+      );
+      var satHybrid = window.L.layerGroup([satImg, satLbl]);
+      var cleanMap = window.L.tileLayer(
+        'https://basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png?key=' + CARTO_KEY,
+        { attribution: '&copy; OpenStreetMap &copy; CARTO', maxZoom: 19 }
+      );
+      satHybrid.addTo(map);
+      window.L.control.layers({ 'Satellite': satHybrid, 'Map': cleanMap }, null, { position: 'topright', collapsed: true }).addTo(map);
       mapLayerGroup = window.L.layerGroup().addTo(map);
     }
     mapLayerGroup.clearLayers();

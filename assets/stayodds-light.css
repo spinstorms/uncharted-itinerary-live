@@ -257,3 +257,56 @@ html .site-header .nav-trips-pill:hover,html .site-header .nav-trips-pill.active
 }
 .so-trip-add-btn:hover{background:#FFF4EC}
 .so-trip-add-btn.in-trip{background:var(--so-coral);color:#FFFFFF}
+
+/* Homepage 3-Tile Luxury Bento (Trip Planner · World Satellite Map · Head-to-Head Compare) */
+.home-bento-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+@media (max-width:900px){.home-bento-grid{grid-template-columns:1fr}}
+.hb-tile{display:flex;flex-direction:column;justify-content:space-between;gap:14px;padding:22px;border-radius:24px;border:1px solid #E2D3C3;background:#FFFFFF;text-decoration:none!important;text-align:left;cursor:pointer;font:inherit;box-shadow:0 8px 24px rgba(27,26,23,.06);transition:transform .16s ease,border-color .16s ease,box-shadow .16s ease}
+.hb-tile:hover{transform:translateY(-2px);border-color:#E8501A;box-shadow:0 14px 32px rgba(232,80,26,.12)}
+.hb-tile.is-apricot{background:#FFEFE4;border-color:#F2D7C3}
+.hb-tile.is-map{background:radial-gradient(circle at 75% 28%,rgba(220,234,208,.95) 0 24%,transparent 25%),radial-gradient(circle at 26% 62%,rgba(217,234,211,.9) 0 22%,transparent 23%),linear-gradient(135deg,#C8E1F0 0%,#DCEEF7 55%,#BDD8EA 100%);border-color:#B5D2E3;position:relative}
+.hb-map-dot{width:13px;height:13px;border-radius:50%;background:#E8501A;border:2.5px solid #FFFFFF;box-shadow:0 2px 8px rgba(0,0,0,.22);align-self:flex-end}
+.hb-title{margin:4px 0 6px;font-size:21px;font-weight:800;letter-spacing:-.025em;color:#141210;line-height:1.18}
+.hb-sub{margin:0;font-size:13.5px;line-height:1.5;color:#4A443C}
+.hb-starter-pills{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.hb-starter-pill{display:inline-flex;align-items:center;padding:5px 11px;border-radius:999px;background:#FFFFFF;border:1px solid #F2D7C3;color:#141210!important;font-size:12px;font-weight:700;text-decoration:none!important}
+.hb-starter-pill:hover{border-color:#E8501A;color:#C2410C!important}
+.hb-cta{border-radius:14px!important;font-weight:800!important;font-size:13.5px!important;padding:10px 16px!important;align-self:flex-start}
+.hb-link-cta{font-size:13.5px;font-weight:800;color:#E8501A}
+.hb-vs-mini{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:12px;padding:12px 14px;border-radius:16px;background:#FAF6F0;border:1px solid #EADFD2}
+.hb-vs-mini strong{display:block;font-size:22px;font-weight:900;color:#E8501A;line-height:1}
+.hb-vs-mini span{display:block;font-size:11.5px;font-weight:700;color:#4A443C;margin-top:2px}
+.hb-vs-mini em{font-style:normal;width:30px;height:30px;border-radius:50%;background:#1B1A17;color:#FFFFFF;font-size:11px;font-weight:800;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0}
+
+/* Prominent StayOdds iOS App Store + Android Coming Soon Banner */
+.app-promo-banner{margin-top:16px;padding:18px 22px;border-radius:24px;background:#1B1A17;color:#FFFFFF;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;box-shadow:0 12px 28px rgba(27,26,23,.14)}
+.app-promo-left{display:flex;align-items:center;gap:14px;flex:1 1 320px;min-width:0}
+.app-promo-icon{border-radius:12px;flex-shrink:0}
+.app-promo-badges{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:4px}
+.app-badge-live{padding:3px 9px;border-radius:999px;background:#E8501A;color:#FFFFFF;font-size:11px;font-weight:800;letter-spacing:.03em}
+.app-badge-soon{padding:3px 9px;border-radius:999px;background:rgba(255,255,255,.14);color:#F5ECE2;font-size:11px;font-weight:700}
+.app-promo-title{margin:0;font-size:17px;font-weight:800;color:#FFFFFF;line-height:1.25}
+.app-promo-sub{margin:3px 0 0;font-size:13px;color:rgba(255,255,255,.78);line-height:1.45}
+.app-store-btn{display:inline-flex;align-items:center;justify-content:center;padding:11px 18px;border-radius:999px;background:#FFFFFF;color:#141210!important;font-size:13.5px;font-weight:800;text-decoration:none!important;white-space:nowrap;transition:transform .15s ease,background .15s ease}
+.app-store-btn:hover{background:#FFEFE4;transform:translateY(-1px)}
+
+/* Visual Photo-First Compare Arena Slots */
+.h2h-slot-preview{display:flex;align-items:center;gap:10px;padding:8px 10px;border-radius:16px;background:#FAF6F0;border:1px solid #EADFD2;margin-bottom:8px}
+.h2h-slot-thumb{width:52px;height:52px;border-radius:12px;object-fit:cover;background:#E8DDD0;flex-shrink:0}
+.h2h-slot-meta{flex:1;min-width:0}
+.h2h-slot-name{font-size:13.5px;font-weight:800;color:#141210;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.h2h-slot-loc{font-size:11.5px;color:#5E554B;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:1px}
+.h2h-slot-pct{font-size:22px;font-weight:900;color:#E8501A;letter-spacing:-.04em;flex-shrink:0}
+
+/* Compact No-Image Winner Verdict Strip */
+.h2h-pick.is-compact{display:flex!important;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;padding:15px 18px!important;border-radius:20px!important;background:#FFEFE4!important;border:1.5px solid #F2D7C3!important;margin-bottom:14px!important}
+.h2h-pick-compact-left{display:flex;align-items:center;gap:16px;flex:1 1 320px;min-width:0}
+.h2h-pick-compact-score{display:flex;flex-direction:column;align-items:flex-start;gap:4px;flex-shrink:0}
+.h2h-pick.is-compact .h2h-pick-pct{font-size:38px!important;line-height:.95!important;font-weight:900!important;color:#E8501A!important;letter-spacing:-.04em!important}
+.h2h-pick-lead-pill{display:inline-flex;padding:2px 8px;border-radius:999px;background:#E8501A;color:#FFFFFF;font-size:11px;font-weight:800}
+.h2h-pick-compact-copy{min-width:0;display:flex;flex-direction:column;gap:2px}
+.h2h-pick.is-compact .h2h-pick-kicker{font-size:10.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#C2410C}
+.h2h-pick-compact-line{font-size:13.5px;font-weight:700;color:#141210;line-height:1.4}
+.h2h-pick-compact-note{font-size:12px;color:#5E554B;line-height:1.4}
+.h2h-pick-compact-actions{display:flex;align-items:center;gap:8px;flex-shrink:0}
+

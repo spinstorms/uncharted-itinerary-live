@@ -848,6 +848,24 @@ function renderH2H() {
       state.hotels.find((h) => h.id !== a.id && h.id !== b.id);
     if (c) compared.push(c);
   }
+  const paintSlotPreview = (sel, h) => {
+    const el = qs(sel);
+    if (!el || !h) return;
+    const o = computeStayOdds(h);
+    const thumb = resolveThumb(h.thumbnail);
+    el.innerHTML = `
+      ${thumb ? `<img class="h2h-slot-thumb" src="${escapeHtml(thumb)}" alt="${escapeHtml(h.name)}" loading="lazy" />` : `<div class="h2h-slot-thumb"></div>`}
+      <div class="h2h-slot-meta">
+        <div class="h2h-slot-name">${escapeHtml(h.name)}</div>
+        <div class="h2h-slot-loc">${escapeHtml(h.location || "")}${h.country ? `, ${escapeHtml(h.country)}` : ""}</div>
+      </div>
+      <div class="h2h-slot-pct">${o.greatStayOdds != null ? `${o.greatStayOdds}%` : "—"}</div>
+    `;
+  };
+  paintSlotPreview("#comparePreviewA", a);
+  paintSlotPreview("#comparePreviewB", b);
+  if (compared[2]) paintSlotPreview("#comparePreviewC", compared[2]);
+
   out.innerHTML = compared.map((h) => renderH2HCard(h, compared)).join("");
   const pickEl = qs("#h2hPick");
   if (pickEl) {
@@ -977,36 +995,25 @@ function renderPickBox(compared) {
   const winMargin = isClearWin && margin != null && margin > 0 ? margin : null;
   const winStatus = top.o?.statusBadge || "StayOdds Pick";
 
+  const conciseWhy = why.slice(0, 2).join(" · ");
+  const conciseNote = consider[0] || "";
+
   return `
-    <div class="h2h-pick">
-      <div class="h2h-pick-head">
-        <div class="h2h-pick-brand">
-          <img src="/assets/stayodds-favicon.svg" alt="" width="22" height="22" style="border-radius:6px;" />
-          <span>StayOdds<span style="color:#E8501A;">.</span></span>
-          <span class="h2h-pick-kicker">${isClearWin ? "Overall Winner" : "Head-to-Head Verdict"}</span>
+    <div class="h2h-pick is-compact">
+      <div class="h2h-pick-compact-left">
+        <div class="h2h-pick-compact-score">
+          <span class="h2h-pick-pct">${top.score != null ? `${top.score}%` : "—"}</span>
+          ${winMargin != null ? `<span class="h2h-pick-lead-pill">+${winMargin} pts</span>` : `<span class="h2h-pick-lead-pill">Tied</span>`}
         </div>
-        <button type="button" class="btn btn-primary" onclick="document.getElementById('openShareModalBtn')?.click()" style="font-size:12px;padding:6px 13px;">Share Card</button>
-      </div>
-      <div class="h2h-pick-hero">
-        <div class="h2h-pick-photo">
-          ${winThumb ? `<img src="${esc(winThumb)}" alt="${esc(top.h.name)}" loading="lazy" />` : ""}
-          <span class="h2h-pick-badge">${isClearWin ? "★ STAYODDS PICK" : "★ CLOSE CALL"}</span>
-          ${winMargin != null ? `<span class="h2h-pick-margin">+${winMargin} pts ahead</span>` : ""}
-        </div>
-        <div>
-          <div class="h2h-pick-score-row">
-            <span class="h2h-pick-pct">${top.score != null ? `${top.score}%` : "—"}</span>
-            <span class="h2h-pick-status">${esc(winStatus)}</span>
-          </div>
-          <div class="h2h-pick-name">${isClearWin ? esc(top.h.name) : title}</div>
-          <div class="h2h-pick-loc">${esc(top.h.location || "")}${top.h.country ? `, ${esc(top.h.country)}` : ""}${runner ? ` · vs ${esc(runner.h.name)}${runner.score != null ? ` (${runner.score}%)` : ""}` : ""}</div>
+        <div class="h2h-pick-compact-copy">
+          <div class="h2h-pick-kicker">${isClearWin ? `StayOdds Verdict · ${esc(top.h.name)} Leads` : `StayOdds Verdict · ${esc(winStatus)}`}</div>
+          <div class="h2h-pick-compact-line">${conciseWhy || title}</div>
+          ${conciseNote ? `<div class="h2h-pick-compact-note">${conciseNote}</div>` : ""}
         </div>
       </div>
-      <div class="h2h-pick-pills">
-        ${why.map((t) => `<div class="h2h-pick-pill"><b>✓</b><span>${t}</span></div>`).join("")}
-        ${consider.map((t) => `<div class="h2h-pick-pill is-note"><b>i</b><span>${t}</span></div>`).join("")}
+      <div class="h2h-pick-compact-actions">
+        <button type="button" class="btn btn-primary" onclick="document.getElementById('openShareModalBtn')?.click()" style="font-size:12.5px;padding:8px 14px;border-radius:12px;">Share Card</button>
       </div>
-      <div style="font-size:12px;color:#6B6257;font-weight:600;">stayodds.com · Worked out from the scores, review counts and awards below. Nothing is estimated.</div>
     </div>`;
 }
 
@@ -2655,7 +2662,7 @@ async function boot() {
     setWorkspaceMode("finder", true);
     requestAnimationFrame(() => qs("#smartTripInput")?.focus({ preventScroll: true }));
   };
-  ["#navStayOddsLink", "#mobileCompareLink", "#heroSwitchToCompareBtn"].forEach((sel) =>
+  ["#navStayOddsLink", "#mobileCompareLink", "#heroSwitchToCompareBtn", "#bentoOpenCompareBtn"].forEach((sel) =>
     qs(sel)?.addEventListener("click", goDirectory)
   );
   ["#navTripFinderLink", "#mobileTripFinderLink", "#openTripFinderInlineBtn"].forEach((sel) =>

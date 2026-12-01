@@ -167,43 +167,67 @@
       </div>
     </section>
 
-    <!-- Sleek Compact Home Trip Planner Strip -->
+    <!-- Visual 3-Tile Luxury Bento (Trip Planner · World Map · Compare VS) + iOS/Android App Banner -->
     <section class="home-trip-feature-section" id="homeTripPlannerFeature">
       <div class="container">
-        <div class="htf-card">
-          <div class="htf-copy">
-            <span class="htf-eyebrow">TRIP PLANNER</span>
-            <h2 class="htf-title">Plan multi-hotel trips with live pricing</h2>
-            <p class="htf-sub">
-              String together luxury hotels, check live nightly rates in GBP, EUR or USD, map your route, and export a Share Card + Map.
-            </p>
-            <div class="htf-cta-row">
-              <a class="btn btn-primary htf-primary-btn" href="../trips/">Open Trip Planner &rarr;</a>
+        <div class="home-bento-grid">
+          <!-- 1. Multi-Hotel Trip Planner Tile -->
+          <div class="hb-tile is-apricot">
+            <div>
+              <span class="htf-eyebrow">TRIP PLANNER</span>
+              <h2 class="hb-title">Plan multi-hotel trips</h2>
+              <p class="hb-sub">Live nightly rates in GBP, EUR or USD, satellite route map &amp; Share Card.</p>
+              <div class="hb-starter-pills">
+                <a class="hb-starter-pill" href="../trips/?starter=thailand">Thailand &rarr;</a>
+                <a class="hb-starter-pill" href="../trips/?starter=maldives">Maldives &rarr;</a>
+                <a class="hb-starter-pill" href="../trips/?starter=japan">Japan &rarr;</a>
+              </div>
             </div>
+            <a class="btn btn-primary hb-cta" href="../trips/">Open Trip Planner &rarr;</a>
           </div>
 
-          <div class="htf-starters">
-            <div class="htf-starters-label">1-TAP STARTER ROUTES</div>
-            <a class="htf-starter-card" href="../trips/?starter=thailand">
-              <div>
-                <strong>Thailand Escape</strong>
-                <span>Bangkok &middot; Koh Samui &middot; Phuket</span>
+          <!-- 2. World Satellite Map Tile (Option C) -->
+          <a class="hb-tile is-map" href="../hotels/">
+            <div class="hb-map-dot" aria-hidden="true"></div>
+            <div>
+              <span class="htf-eyebrow">INTERACTIVE SATELLITE MAP</span>
+              <h2 class="hb-title">World Map</h2>
+              <p class="hb-sub">Explore all 3,967 verified luxury hotels, MICHELIN Keys &amp; filmed stays across the globe.</p>
+            </div>
+            <span class="hb-link-cta">Explore 3,967 pins &rarr;</span>
+          </a>
+
+          <!-- 3. Visual Head-to-Head Compare Tile -->
+          <button type="button" class="hb-tile is-compare" id="bentoOpenCompareBtn">
+            <div>
+              <span class="htf-eyebrow">HEAD-TO-HEAD</span>
+              <h2 class="hb-title">Compare 2 or 3 Hotels</h2>
+              <div class="hb-vs-mini">
+                <div><strong>96%</strong><span>Bulgari Bali</span></div>
+                <em>VS</em>
+                <div><strong>97%</strong><span>Aman Tokyo</span></div>
               </div>
-              <em>Launch &rarr;</em>
-            </a>
-            <a class="htf-starter-card" href="../trips/?starter=maldives">
-              <div>
-                <strong>Maldives Luxury</strong>
-                <span>3 overwater &amp; island villas</span>
+            </div>
+            <span class="hb-link-cta">Compare any hotels &rarr;</span>
+          </button>
+        </div>
+
+        <!-- Prominent StayOdds Mobile App Download Banner (iOS Live + Android Coming Soon) -->
+        <div class="app-promo-banner" aria-label="StayOdds mobile apps">
+          <div class="app-promo-left">
+            <img src="../assets/stayodds-favicon.svg?v=4" alt="" width="44" height="44" class="app-promo-icon" />
+            <div>
+              <div class="app-promo-badges">
+                <span class="app-badge-live">Available Now on iOS</span>
+                <span class="app-badge-soon">Android Coming Soon</span>
               </div>
-              <em>Launch &rarr;</em>
-            </a>
-            <a class="htf-starter-card" href="../trips/?starter=japan">
-              <div>
-                <strong>Japan Highlights</strong>
-                <span>Kyoto &amp; Tokyo flagships</span>
-              </div>
-              <em>Launch &rarr;</em>
+              <h3 class="app-promo-title">Get the StayOdds App for iPhone &amp; iPad</h3>
+              <p class="app-promo-sub">Native 3D satellite globe, swipeable Liquid Glass Trip Planner, offline scores &amp; instant hotel Share Cards.</p>
+            </div>
+          </div>
+          <div class="app-promo-actions">
+            <a class="app-store-btn" href="https://apps.apple.com/app/id6839838086" target="_blank" rel="noopener noreferrer">
+              Download on the App Store &nearr;
             </a>
           </div>
         </div>
@@ -329,10 +353,10 @@
 
           <div class="h2h-selectors-enhanced" id="h2hSelectorsWrap">
             <div class="h2h-selector-col">
-              <label class="h2h-selector-label" for="compareSearchA">Hotel A</label>
+              <div class="h2h-slot-preview" id="comparePreviewA"></div>
               <div class="h2h-search-box">
                 <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
-                <input type="text" id="compareSearchA" class="h2h-search-input" placeholder="Search hotel, city, country, or brand…" aria-label="Filter Hotel A options" autocomplete="off" />
+                <input type="text" id="compareSearchA" class="h2h-search-input" placeholder="Change Hotel A…" aria-label="Filter Hotel A options" autocomplete="off" />
                 <button type="button" id="compareClearA" class="h2h-search-clear" aria-label="Clear Hotel A search">&times;</button>
               </div>
               <select id="compareSelectA" class="select-control" aria-label="Select first hotel"></select>
@@ -346,10 +370,10 @@
             </div>
 
             <div class="h2h-selector-col">
-              <label class="h2h-selector-label is-b" for="compareSearchB">Hotel B</label>
+              <div class="h2h-slot-preview" id="comparePreviewB"></div>
               <div class="h2h-search-box">
                 <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
-                <input type="text" id="compareSearchB" class="h2h-search-input" placeholder="Search hotel, city, country, or brand…" aria-label="Filter Hotel B options" autocomplete="off" />
+                <input type="text" id="compareSearchB" class="h2h-search-input" placeholder="Change Hotel B…" aria-label="Filter Hotel B options" autocomplete="off" />
                 <button type="button" id="compareClearB" class="h2h-search-clear" aria-label="Clear Hotel B search">&times;</button>
               </div>
               <select id="compareSelectB" class="select-control" aria-label="Select second hotel"></select>
@@ -366,9 +390,10 @@
                 <label class="h2h-selector-label is-c" for="compareSearchC">Hotel C</label>
                 <button type="button" id="removeHotelCBtn" class="h2h-remove-c-btn" aria-label="Remove 3rd hotel">&times; Remove</button>
               </div>
+              <div class="h2h-slot-preview" id="comparePreviewC"></div>
               <div class="h2h-search-box">
                 <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
-                <input type="text" id="compareSearchC" class="h2h-search-input" placeholder="Search 3rd hotel, city, country, or brand…" aria-label="Filter Hotel C options" autocomplete="off" />
+                <input type="text" id="compareSearchC" class="h2h-search-input" placeholder="Change Hotel C…" aria-label="Filter Hotel C options" autocomplete="off" />
                 <button type="button" id="compareClearC" class="h2h-search-clear" aria-label="Clear Hotel C search">&times;</button>
               </div>
               <select id="compareSelectC" class="select-control" aria-label="Select third hotel"></select>
@@ -655,6 +680,6 @@
 
   <script src="../assets/stayodds-feedback.js?v=4" defer></script>
   <script src="../assets/stayodds-video.js?v=2" defer></script>
-  <script type="module" src="../assets/compare.js?v=36"></script>
+  <script type="module" src="../assets/compare.js?v=37"></script>
 </body>
 </html>
