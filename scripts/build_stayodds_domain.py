@@ -478,6 +478,12 @@ def main() -> None:
         (DIST / "guide").mkdir(parents=True, exist_ok=True)
         shutil.copyfile(guide_src, DIST / "guide" / "index.html")
 
+    # App page (stayodds.com/app/): QR code target from the YouTube advert; features + coming soon
+    app_src = SRC_TEMPLATES / "app" / "index.html"
+    if app_src.is_file():
+        (DIST / "app").mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(app_src, DIST / "app" / "index.html")
+
     for section in ("hotels", "brands"):
         sec_dir = DIST / section
         sec_dir.mkdir(parents=True, exist_ok=True)
@@ -550,6 +556,7 @@ def main() -> None:
         (f"{STAYODDS_URL}/hotels/", "0.9", "weekly"),
         (f"{STAYODDS_URL}/brands/", "0.9", "weekly"),
         (f"{STAYODDS_URL}/guide/", "0.6", "monthly"),
+        (f"{STAYODDS_URL}/app/", "0.8", "monthly"),
     ]
     for lp in list_paths:
         urls.append((f"{STAYODDS_URL}{lp}", "0.9", "weekly"))
