@@ -260,20 +260,19 @@ function renderTicket(deal) {
 
 function renderRow(deal) {
   const mono = monogram(deal.title);
+  const cta = deal.promoCode ? "Use code" : deal.section === "Shopping & Gear" ? "See it" : "Get offer";
   return `
-    <div class="dl-row">
-      <span class="dl-mono" style="background:${mono.colour}" aria-hidden="true">${escapeHtml(mono.letter)}</span>
-      <div>
-        <h3>${escapeHtml(cleanTitle(deal.title))}</h3>
-        ${deal.description ? `<p>${escapeHtml(deal.description)}</p>` : ""}
-        ${deal.promoCode ? `<div class="dl-code dl-code-row"><span>Code</span><code>${escapeHtml(deal.promoCode)}</code><button class="dl-copy" data-copy-code="${escapeHtml(deal.promoCode)}">Copy</button></div>` : ""}
-        ${seenIn(deal)}
-      </div>
-      <div class="dl-row-right">
+    <article class="dl-card">
+      <div class="dl-card-top">
+        <span class="dl-mono" style="background:${mono.colour}" aria-hidden="true">${escapeHtml(mono.letter)}</span>
         ${deal.badge ? `<span class="dl-badge">${escapeHtml(deal.badge)}</span>` : ""}
-        <a class="dl-get" href="${escapeHtml(deal.url)}" target="_blank" rel="sponsored noopener noreferrer">${escapeHtml(deal.promoCode ? "Use code" : deal.section === "Shopping & Gear" ? "See it" : "Get offer")} ↗</a>
       </div>
-    </div>`;
+      <h3>${escapeHtml(cleanTitle(deal.title))}</h3>
+      ${deal.description ? `<p>${escapeHtml(deal.description)}</p>` : ""}
+      ${deal.promoCode ? `<div class="dl-code dl-code-row"><span>Code</span><code>${escapeHtml(deal.promoCode)}</code><button class="dl-copy" data-copy-code="${escapeHtml(deal.promoCode)}">Copy</button></div>` : ""}
+      ${seenIn(deal)}
+      <a class="dl-get" href="${escapeHtml(deal.url)}" target="_blank" rel="sponsored noopener noreferrer">${escapeHtml(cta)} ↗</a>
+    </article>`;
 }
 
 function wireCopyButtons(root) {
@@ -339,7 +338,7 @@ function renderSections() {
         <div class="container">
           <h2>${escapeHtml(sh.title)}</h2>
           <p class="dl-shelf-sub">${escapeHtml(sh.sub)}</p>
-          <div class="dl-list">${items.map(renderRow).join("")}</div>
+          <div class="dl-grid">${items.map(renderRow).join("")}</div>
         </div>
       </section>`);
   }

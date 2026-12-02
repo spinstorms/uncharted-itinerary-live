@@ -56,6 +56,18 @@ REVIEW_CSS = """
 .rev-credit{font-size:12px;color:#64748b;margin:8px 0 0}
 .rev-stay-card{background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:18px 20px;display:flex;flex-direction:column;gap:8px;text-decoration:none;color:inherit}
 .rev-stay-card:hover{border-color:#ff5d22}
+.rev-photo-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:18px}
+.rev-photo-card{display:flex;flex-direction:column;background:#fff;border:1px solid #ece0d3;border-radius:20px;overflow:hidden;text-decoration:none;color:inherit;box-shadow:0 8px 22px rgba(31,26,22,.06);transition:transform .15s ease,box-shadow .15s ease}
+.rev-photo-card:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(31,26,22,.12)}
+.rev-photo-card .ph{position:relative;aspect-ratio:4/3;background:#f2e8dd center/cover no-repeat}
+.rev-photo-card .ph img{width:100%;height:100%;object-fit:cover;display:block}
+.rev-photo-card .sc{position:absolute;left:12px;bottom:12px;background:#e8501a;color:#fff;font-weight:900;font-size:15px;padding:5px 11px;border-radius:999px;box-shadow:0 4px 12px rgba(0,0,0,.25)}
+.rev-photo-card .tx{padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px}
+.rev-photo-card .where{font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#c2410c}
+.rev-photo-card strong{font-size:18px;color:#1f1a16;line-height:1.25}
+.rev-photo-card .sum{font-size:14px;color:#5b524a;line-height:1.5;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.rev-photo-card .go{font-size:13.5px;font-weight:800;color:#e8501a;margin-top:2px}
+.rev-wrap.wide{max-width:1180px}
 </style>
 """
 
@@ -224,7 +236,7 @@ def page_shell(title: str, desc: str, canonical: str, ld_json: str, body: str, d
         </div>
         <div class="footer-links">
           <a href="{HUB_URL}/">Latest Videos</a>
-          <a href="{prefix}reviews/">Written Reviews</a>
+          <a href="{prefix}reviews/">Hotel Reviews</a>
           <a href="{prefix}guides/">Travel Guides</a>
           <a href="{STAYODDS_URL}/">StayOdds.</a>
           <a href="{STAYODDS_URL}/hotels/">Hotel Map &amp; Scores</a>
@@ -425,6 +437,8 @@ def build_post(md_path: Path) -> dict[str, Any]:
         "published_date": pub_date,
         "avg_score": avg_score,
         "stayodds_url": stayodds_url,
+        # card photo for the /reviews/ index (one level up from the post page)
+        "hero": (hero[3:] if hero.startswith("../../") else hero),
     }
 
 
@@ -437,16 +451,19 @@ def build_index(posts: list[dict[str, Any]]) -> None:
     if posts:
         cards = []
         for p in sorted(posts, key=lambda x: x["published_date"], reverse=True):
-            badge = f'{p["avg_score"]}/5 avg' if p["avg_score"] is not None else "First-Hand Review"
+            score = f'{p["avg_score"]}/5' if p["avg_score"] is not None else ""
+            img = (f'<img src="{html.escape(p["hero"])}" alt="{html.escape(p["hotel_name"])}" loading="lazy" decoding="async">'
+                   if p.get("hero") else "")
             cards.append(
-                f'<a class="rev-stay-card" href="./{html.escape(p["slug"])}/">'
-                f'<span style="font-size:12px;font-weight:700;color:#e8501a;">{html.escape(p["destination"])} &bull; {badge}</span>'
-                f'<strong style="font-size:18px;color:#0f172a;">{html.escape(p["hotel_name"])}</strong>'
-                f'<span style="font-size:14px;color:#475569;line-height:1.55;">{html.escape(p["summary"])}</span>'
-                f'<span style="font-size:13px;font-weight:700;color:#c2410c;">Read Full Written Review &rarr;</span>'
+                f'<a class="rev-photo-card" href="./{html.escape(p["slug"])}/">'
+                f'<div class="ph">{img}{f"<span class=sc>{score}</span>" if score else ""}</div>'
+                f'<div class="tx"><span class="where">{html.escape(p["destination"])}</span>'
+                f'<strong>{html.escape(p["hotel_name"])}</strong>'
+                f'<span class="sum">{html.escape(p["summary"])}</span>'
+                f'<span class="go">Read the review &rarr;</span></div>'
                 "</a>"
             )
-        published_cards = f'<section class="rev-card"><h2 style="margin:0 0 14px;">Published Written Reviews ({len(posts)})</h2><div class="rev-grid">{"".join(cards)}</div></section>'
+        published_cards = f'<section style="margin-bottom:28px"><div class="rev-photo-grid">{"".join(cards)}</div></section>'
 
     filmed_cards = []
     for h in visited[:18]:
@@ -466,11 +483,11 @@ def build_index(posts: list[dict[str, Any]]) -> None:
         )
 
     body = f"""
-    <div class="rev-wrap">
-      <section class="rev-card">
-        <span class="faq-kicker is-orange">First-Hand Luxury Hotel Reviews</span>
-        <h1 style="margin:6px 0 10px;font-size:clamp(26px,4vw,38px);">Written Hotel Reviews &amp; First-Hand Stay Notes</h1>
-        <p style="font-size:15.5px;color:#475569;line-height:1.68;margin:0;">Every review on The Uncharted Itinerary comes from our own self-funded stays &mdash; covering six practical categories (<strong>Value</strong>, <strong>Room</strong>, <strong>Facilities</strong>, <strong>Resort Feel</strong>, <strong>Food</strong>, and <strong>Service &amp; Communication</strong>) alongside real logistics like beach entry, water depth, transfers, and honest trade-offs.</p>
+    <div class="rev-wrap wide">
+      <section style="padding:10px 2px 22px">
+        <span class="faq-kicker is-orange">Hotel Reviews</span>
+        <h1 style="margin:6px 0 10px;font-size:clamp(30px,4.6vw,48px);letter-spacing:-.02em;line-height:1.05;">We Stayed. Here&rsquo;s the Honest Verdict.</h1>
+        <p style="font-size:16.5px;color:#5b524a;line-height:1.6;margin:0;max-width:720px;">Every hotel here is one we checked into and filmed ourselves. Each review scores the room, the grounds, the food, the service and the value, with the practical bits that matter: transfers, the beach, Wi-Fi and the honest trade-offs.</p>
       </section>
       {published_cards}
       <section class="rev-card">
@@ -493,7 +510,7 @@ def build_index(posts: list[dict[str, Any]]) -> None:
     REVIEWS_DIR.mkdir(parents=True, exist_ok=True)
     (REVIEWS_DIR / "index.html").write_text(
         page_shell(
-            "Written Luxury Hotel Reviews & Stay Notes | The Uncharted Itinerary",
+            "Hotel Reviews: We Stayed, Here\u2019s the Honest Verdict | The Uncharted Itinerary",
             "Honest, self-funded written luxury hotel reviews covering Value, Room, Facilities, Resort Feel, Food, Service & Communication, transfers, and real pros & cons.",
             f"{HUB_URL}/reviews/",
             ld,
