@@ -1,0 +1,30 @@
+name: Add named hotels (free, no paid API)
+
+on:
+  workflow_dispatch:
+    inputs:
+      file:
+        description: "data/<file>.json with a hotels list"
+        type: string
+        required: true
+      dry_run:
+        description: "Only show what would be added"
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+jobs:
+  add:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Add hotels to Supabase properties
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
+        run: python3 scripts/add_named_hotels.py "${{ inputs.file }}" ${{ inputs.dry_run && '--dry-run' || '' }}
