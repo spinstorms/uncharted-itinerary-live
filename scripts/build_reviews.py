@@ -43,6 +43,17 @@ REVIEW_CSS = """
 .rev-prose ul{padding-left:20px;display:grid;gap:6px}
 .rev-pill-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
 .rev-pill{display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:999px;background:#ffefe4;border:1px solid #f2d7c3;color:#c2410c;font-size:12.5px;font-weight:700;text-decoration:none}
+.rev-facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:14px}
+@media (max-width:640px){.rev-facts{grid-template-columns:1fr}}
+.rev-fact{background:#faf6f0;border:1px solid #f2d7c3;border-radius:14px;padding:11px 14px}
+.rev-fact.wide{grid-column:1/-1}
+.rev-fact b{display:block;font-size:11.5px;text-transform:uppercase;letter-spacing:.06em;color:#c2410c;margin-bottom:3px}
+.rev-fact span{font-size:14.5px;line-height:1.55;color:#334155}
+.rev-hero{width:100%;aspect-ratio:16/8;object-fit:cover;border-radius:18px;display:block;margin:0 0 16px;background:#eadfd3}
+.rev-gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:12px}
+@media (max-width:640px){.rev-gallery{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.rev-gallery img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px;display:block;background:#eadfd3}
+.rev-credit{font-size:12px;color:#64748b;margin:8px 0 0}
 .rev-stay-card{background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:18px 20px;display:flex;flex-direction:column;gap:8px;text-decoration:none;color:inherit}
 .rev-stay-card:hover{border-color:#ff5d22}
 </style>
@@ -236,6 +247,28 @@ def page_shell(title: str, desc: str, canonical: str, ld_json: str, body: str, d
 """
 
 
+def _hotel_media(hid: str) -> tuple[str, list[str]]:
+    """Hero photo (our card photo) and up to 6 gallery photos for a hotel id."""
+    hero = ""
+    try:
+        for h in json.loads((ROOT / "data" / "stayodds-index.json").read_text(encoding="utf-8"))["hotels"]:
+            if h.get("id") == hid:
+                t = h.get("cardPhoto") or h.get("thumbnail") or ""
+                if t and "placeholder" not in t:
+                    hero = t if t.startswith("http") else "../../" + t.lstrip("/")
+                break
+    except Exception:  # noqa: BLE001
+        pass
+    gal: list[str] = []
+    try:
+        g = json.loads((ROOT / "data" / "hotel-gallery.json").read_text(encoding="utf-8"))
+        entry = (g.get("matchedByName") or {}).get(hid) or (g.get("hotels") or {}).get(hid) or {}
+        gal = [p.get("u") for p in entry.get("photos") or [] if p.get("u")][1:7]
+    except Exception:  # noqa: BLE001
+        pass
+    return hero, gal
+
+
 def build_post(md_path: Path) -> dict[str, Any]:
     raw = md_path.read_text(encoding="utf-8")
     if "[CONFIRM" in raw:
@@ -298,6 +331,14 @@ def build_post(md_path: Path) -> dict[str, Any]:
             "</div>"
         )
 
+    hero, gal = _hotel_media(stayodds_slug)
+    hero_block = f'<img class="rev-hero" src="{html.escape(hero)}" alt="{html.escape(hotel_name)}" loading="eager">' if hero else ""
+    gallery_block = (
+        '<section class="rev-card"><h2 style="margin:0 0 4px;font-size:20px;">Around the hotel</h2>'
+        f'<div class="rev-gallery">{"".join(f"<img src=\"{html.escape(u)}\" alt=\"{html.escape(hotel_name)}\" loading=\"lazy\">" for u in gal)}</div>'
+        '<p class="rev-credit">Photos: the hotel. Our own footage is in the video above.</p></section>'
+    ) if gal else ""
+
     url = f"{HUB_URL}/reviews/{slug}/"
     stayodds_url = f"{STAYODDS_URL}/stayodds/{stayodds_slug}/"
 
@@ -327,17 +368,22 @@ def build_post(md_path: Path) -> dict[str, Any]:
         <span class="faq-kicker is-orange">First-Hand Hotel Review &bull; {html.escape(dest)}</span>
         <h1 style="margin:6px 0 10px;font-size:clamp(26px,4vw,38px);line-height:1.18;">{html.escape(hotel_name)} Review</h1>
         <p style="font-size:15.5px;color:#475569;line-height:1.68;margin:0 0 14px;">{html.escape(summary)}</p>
+        {hero_block}
+        <div class="rev-facts">
+          <div class="rev-fact"><b>When we stayed</b><span>{html.escape(str(fm.get("stay_dates") or ("Filmed for our " + pub_date[:4] + " video")))}{(" &middot; " + html.escape(str(fm.get("nights_stayed")))) if fm.get("nights_stayed") else ""}</span></div>
+          <div class="rev-fact"><b>Who paid</b><span>{html.escape(str(fm.get("paid_or_hosted") or "Self-funded"))}</span></div>
+          <div class="rev-fact wide"><b>Room &amp; booking</b><span>{html.escape(str(fm.get("room_booked") or "See the review"))}</span></div>
+        </div>
         <div class="rev-pill-row">
-          <span class="rev-pill">Stay: {html.escape(str(fm.get("stay_dates") or "Verified Stay"))}</span>
-          <span class="rev-pill">Room: {html.escape(str(fm.get("room_booked") or "See review"))}</span>
-          <span class="rev-pill">{html.escape(str(fm.get("paid_or_hosted") or "Self-funded"))}</span>
-          <a class="rev-pill" href="{stayodds_url}" target="_blank" rel="noopener">See StayOdds % &amp; Live Scores &nearr;</a>
+          <a class="rev-pill" href="{stayodds_url}" target="_blank" rel="noopener">See the StayOdds % &amp; live prices &nearr;</a>
         </div>
         {video_block}
         {f'<div class="rev-score-grid">{"".join(score_boxes)}</div>' if score_boxes else ''}
       </div>
 
       {f'<section class="rev-card"><h2 style="margin:0 0 8px;font-size:20px;">Practical Stay Logistics</h2><div class="rev-logistics">{"".join(log_items)}</div></section>' if log_items else ''}
+
+      {gallery_block}
 
       {(f'<section class="rev-card rev-grid"><div><h2 style="margin:0 0 8px;font-size:18px;color:#15803d;">What We Loved</h2><ul>{pros_html}</ul></div><div><h2 style="margin:0 0 8px;font-size:18px;color:#b91c1c;">Honest Trade-Offs</h2><ul>{cons_html}</ul></div></section>') if (pros_html or cons_html) else ''}
 
