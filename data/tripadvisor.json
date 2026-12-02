@@ -7359,6 +7359,17 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "fairmont-windsor-park": {
+   "locationId": 21365965,
+   "name": "Fairmont Windsor Park",
+   "rating": 4.7,
+   "reviewCount": 1097,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g1874997-d21365965-Reviews-Fairmont_Windsor_Park-Englefield_Green_Surrey.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-02"
+  },
   "falkensteiner-schlosshotel-velden": {
    "locationId": 651384,
    "name": "Falkensteiner Schlosshotel Velden",
@@ -19118,6 +19129,17 @@
    "status": "OPEN",
    "fetched": "2026-11-29"
   },
+  "the-langley-a-luxury-collection-hotel-buckinghamshire": {
+   "locationId": 15122661,
+   "name": "The Langley, a Luxury Collection Hotel, Buckinghamshire",
+   "rating": 4.1,
+   "reviewCount": 261,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g2183309-d15122661-Reviews-The_Langley_a_Luxury_Collection_Hotel_Buckinghamshire-Iver_Buckinghamshire.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-02"
+  },
   "the-leela-hyderabad": {
    "locationId": 31918067,
    "name": "The Leela Hyderabad",
@@ -22347,6 +22369,7 @@
   "alila-yangshuo": "2026-11-27",
   "alpen-wellness-resort-hochfirst": "2026-11-25",
   "alpine-falls-ranch": "2026-11-25",
+  "aluka-bingin": "2026-12-02",
   "aman-summer-palace-beijing": "2026-11-27",
   "amanemu-ise-shima": "2026-11-25",
   "amankila-bali": "2026-11-25",
