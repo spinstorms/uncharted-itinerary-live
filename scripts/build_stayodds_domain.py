@@ -61,6 +61,28 @@ _DRIVE_TEMPLATE = """  <script nowprocket data-noptimize="1" data-cfasync="false
   </script>"""
 _TP_CODE, _TP_ID = TP_PROJECTS[TP_DRIVE_PROJECT]
 STAYODDS_DRIVE_SNIPPET = _DRIVE_TEMPLATE.replace("__CODE__", _TP_CODE).replace("__ID__", str(_TP_ID))
+# Same affiliate wrapping as the apps (lib/affiliate.ts): partner booking links become tp.media tracked links
+# on click, even when an ad blocker stops Drive's Switch Links. Patterns from data/travelpayouts-programs.json.
+STAYODDS_DRIVE_SNIPPET += """
+  <script>
+    (function () {
+      var M = "809581", T = "604747", P = [
+        [/(^|\\.)booking\\.com$/, "2076", "84"], [/(^|\\.)agoda\\.com$/, "2854", "104"],
+        [/(^|\\.)hotels\\.com$/, "9123", "637"], [/(^|\\.)expedia\\.[a-z.]+$/, "8645", "594"],
+        [/(^|\\.)trip\\.com$/, "8980", "121"], [/(^|\\.)klook\\.com$/, "4110", "137"],
+        [/(^|\\.)getyourguide\\.[a-z.]+$/, "3965", "108"], [/(^|\\.)airalo\\.com$/, "8310", "541"],
+        [/(^|\\.)kiwitaxi\\.[a-z.]+$/, "647", "1"]];
+      document.addEventListener("click", function (e) {
+        var a = e.target && e.target.closest ? e.target.closest("a[href]") : null;
+        if (!a || !/^https?:/i.test(a.href)) return;
+        var h = a.hostname.toLowerCase();
+        for (var i = 0; i < P.length; i++) if (P[i][0].test(h)) {
+          a.href = "https://tp.media/r?marker=" + M + "&trs=" + T + "&p=" + P[i][1] + "&campaign_id=" + P[i][2] + "&u=" + encodeURIComponent(a.href);
+          return;
+        }
+      }, true);
+    })();
+  </script>"""
 
 EMRLD_SCRIPT_RE = re.compile(
     r'<script\b[^>]*>(?:(?!</script>)[\s\S])*?emrld\.ltd/(?:(?!</script>)[\s\S])*?</script>',
@@ -167,7 +189,7 @@ def rewrite_html_for_stayodds(html: str, page_kind: str) -> str:
 
     # 5. Swap Travelpayouts Drive/Emerald script to the project chosen by TP_DRIVE_PROJECT (the approved "live" one)
     if EMRLD_SCRIPT_RE.search(html):
-        html = EMRLD_SCRIPT_RE.sub(STAYODDS_DRIVE_SNIPPET.strip(), html, count=1)
+        html = EMRLD_SCRIPT_RE.sub(lambda _m: STAYODDS_DRIVE_SNIPPET.strip(), html, count=1)
     elif "</head>" in html:
         html = html.replace("</head>", f"{STAYODDS_DRIVE_SNIPPET}\n</head>", 1)
 
