@@ -4,7 +4,7 @@ hotel_name: "Four Seasons Resort Koh Samui"
 stayodds_slug: four-seasons-koh-samui
 destination: "Koh Samui, Thailand"
 country: "Thailand"
-stay_dates: "Mid to late May 2025, the first stop of our Asia trip"
+stay_dates: "Mid to late May 2025, early in our Asia trip (after W Koh Samui)"
 nights_stayed: ""
 room_booked: "Premier Ocean View Villa (villa 206), one of only two with a heart-shaped pool."
 paid_or_hosted: "Self-funded"
@@ -33,7 +33,7 @@ cons:
 
 ## Quick Verdict
 
-Four Seasons Koh Samui was the first stop of our Asia trip, in the second half of May, and it's a resort I absolutely loved — as an experience. From the moment you check in and look out over the villas to the Gulf of Thailand, the views are mind-blowing, and they follow you to the beach, the pool, breakfast and your own villa pool. The service is some of the best we've had anywhere.
+Four Seasons Koh Samui came early in our Asia trip, in the second half of May, straight after W Koh Samui, and it's a resort I absolutely loved — as an experience. From the moment you check in and look out over the villas to the Gulf of Thailand, the views are mind-blowing, and they follow you to the beach, the pool, breakfast and your own villa pool. The service is some of the best we've had anywhere.
 
 What lets it down is the room. Our villa was dated, buggy and poorly designed in places. So this isn't a hotel you come to for the room — you come for everything around it.
 
