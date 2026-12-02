@@ -102,11 +102,23 @@
    "name": "7Pines Resort Sardinia, part of Destination by Hyatt",
    "fetched": "2026-12-01"
   },
+  "abac-restaurant-hotel": {
+   "rating": 4.4,
+   "reviewCount": 3705,
+   "name": "Restaurant ABaC",
+   "fetched": "2026-12-02"
+  },
   "abadia-retuerta-ledomaine": {
    "rating": 4.7,
    "reviewCount": 955,
    "name": "Abadía Retuerta LeDomaine",
    "fetched": "2026-11-25"
+  },
+  "abbots-grange-manor-house": {
+   "rating": 4.8,
+   "reviewCount": 288,
+   "name": "Abbots Grange Manor House",
+   "fetched": "2026-12-02"
   },
   "abelana-river-lodge": {
    "rating": 4.9,
@@ -119,6 +131,12 @@
    "reviewCount": 2674,
    "name": "Acqualina Resort & Residences On The Beach",
    "fetched": "2026-12-01"
+  },
+  "acro-suites": {
+   "rating": 4.6,
+   "reviewCount": 423,
+   "name": "Acro Suites, an SLH Hotel",
+   "fetched": "2026-12-02"
   },
   "adare-manor-ireland": {
    "rating": 4.9,
@@ -150,6 +168,12 @@
    "name": "Aethos Ericeira",
    "fetched": "2026-12-01"
   },
+  "ahama": {
+   "rating": 3.6,
+   "reviewCount": 162,
+   "name": "Ahama",
+   "fetched": "2026-12-02"
+  },
   "airelles-chateau-de-versailles": {
    "rating": 4.6,
    "reviewCount": 439,
@@ -161,6 +185,12 @@
    "reviewCount": 388,
    "name": "Les Airelles",
    "fetched": "2026-11-25"
+  },
+  "airelles-palladio-venezia": {
+   "rating": 4.5,
+   "reviewCount": 80,
+   "name": "Airelles Palladio Venice",
+   "fetched": "2026-12-02"
   },
   "airelles-saint-tropez-chateau-de-la-messardiere": {
    "rating": 4.7,
@@ -185,6 +215,12 @@
    "reviewCount": 586,
    "name": "Hotel Bergfried",
    "fetched": "2026-11-25"
+  },
+  "al-baleed-resort-salalah-by-anantara": {
+   "rating": 4.7,
+   "reviewCount": 2191,
+   "name": "Al Baleed Resort Salalah by Anantara",
+   "fetched": "2026-12-02"
   },
   "al-bustan-palace-a-ritz-carlton": {
    "rating": 4.7,
@@ -294,6 +330,12 @@
    "name": "Alila Villas Uluwatu",
    "fetched": "2026-11-25"
   },
+  "alila-yangshuo": {
+   "rating": 4.3,
+   "reviewCount": 31,
+   "name": "Alila Yangshuo",
+   "fetched": "2026-12-02"
+  },
   "almanac-barcelona": {
    "rating": 4.6,
    "reviewCount": 1009,
@@ -329,6 +371,12 @@
    "reviewCount": 2044,
    "name": "Althoff Seehotel Überfahrt",
    "fetched": "2026-11-25"
+  },
+  "althoff-st-james-s-hotel-club-mayfair-london": {
+   "rating": 4.3,
+   "reviewCount": 605,
+   "name": "St. James's Hotel & Club by Althoff Collection - Mayfair London",
+   "fetched": "2026-12-02"
   },
   "altira-macau": {
    "rating": 4.5,
@@ -401,6 +449,12 @@
    "reviewCount": 317,
    "name": "Aman Rosa Alpina",
    "fetched": "2026-11-25"
+  },
+  "aman-summer-palace-beijing": {
+   "rating": 4.3,
+   "reviewCount": 60,
+   "name": "Aman at Summer Palace, Beijing",
+   "fetched": "2026-12-02"
   },
   "aman-sveti-stefan": {
    "rating": 4.5,
@@ -544,7 +598,7 @@
    "rating": 5.0,
    "reviewCount": 5,
    "name": "Amanvari",
-   "fetched": "2026-12-01"
+   "fetched": "2026-12-02"
   },
   "amanwana": {
    "rating": 4.7,
@@ -575,6 +629,12 @@
    "reviewCount": 611,
    "name": "Amanzoe",
    "fetched": "2026-11-25"
+  },
+  "amara-sea-your-only-view": {
+   "rating": 4.6,
+   "reviewCount": 1098,
+   "name": "Amara",
+   "fetched": "2026-12-02"
   },
   "ambergris-cay-turks-caicos": {
    "rating": 4.8,
@@ -611,6 +671,12 @@
    "reviewCount": 487,
    "name": "An Lam Retreats Ninh Van Bay",
    "fetched": "2026-11-25"
+  },
+  "ana-intercontinental-appi-kogen-resort": {
+   "rating": 4.4,
+   "reviewCount": 171,
+   "name": "ANA Intercontinental Appi Kōgen Resort",
+   "fetched": "2026-12-02"
   },
   "ana-intercontinental-beppu": {
    "rating": 4.3,
@@ -695,6 +761,12 @@
    "reviewCount": 238,
    "name": "Anantara Stanley & Livingstone Victoria Falls Hotel",
    "fetched": "2026-11-25"
+  },
+  "anantara-the-marker-dublin": {
+   "rating": 4.6,
+   "reviewCount": 3615,
+   "name": "Anantara The Marker Dublin",
+   "fetched": "2026-12-02"
   },
   "anantara-the-palm-dubai-resort": {
    "rating": 4.7,
@@ -858,6 +930,12 @@
    "name": "Andaz Tokyo Toranomon Hills",
    "fetched": "2026-12-01"
   },
+  "andaz-vienna-am-belvedere": {
+   "rating": 4.6,
+   "reviewCount": 2036,
+   "name": "Hyatt Regency Vienna",
+   "fetched": "2026-12-02"
+  },
   "andaz-west-hollywood": {
    "rating": 4.4,
    "reviewCount": 1865,
@@ -893,6 +971,12 @@
    "reviewCount": 245,
    "name": "andBeyond Ngorongoro Crater Lodge",
    "fetched": "2026-12-01"
+  },
+  "andbeyond-phinda-vlei-lodge": {
+   "rating": 4.9,
+   "reviewCount": 56,
+   "name": "andBeyond Phinda Vlei Lodge",
+   "fetched": "2026-12-02"
   },
   "andbeyond-sossusvlei-namibia": {
    "rating": 4.8,
@@ -1008,6 +1092,12 @@
    "name": "Ashford Castle",
    "fetched": "2026-11-25"
   },
+  "astoriya": {
+   "rating": 4.7,
+   "reviewCount": 1953,
+   "name": "Astoriya",
+   "fetched": "2026-12-02"
+  },
   "atelier-playa-mujeres": {
    "rating": 4.8,
    "reviewCount": 9561,
@@ -1032,17 +1122,35 @@
    "name": "Auberge du Soleil",
    "fetched": "2026-11-25"
   },
+  "auberge-la-feniere": {
+   "rating": 3.9,
+   "reviewCount": 295,
+   "name": "La Fenière",
+   "fetched": "2026-12-02"
+  },
   "auberge-saint-antoine": {
    "rating": 4.8,
    "reviewCount": 1128,
    "name": "Auberge Saint-Antoine Relais & Châteaux",
    "fetched": "2026-11-25"
   },
+  "auberge-tokito": {
+   "rating": 4.5,
+   "reviewCount": 48,
+   "name": "Auberge TOKITO",
+   "fetched": "2026-12-02"
+  },
   "aulani-disney-resort-hawaii": {
    "rating": 4.6,
    "reviewCount": 14246,
    "name": "Aulani, A Disney Resort & Spa",
    "fetched": "2026-11-25"
+  },
+  "avalon-coastal-retreat": {
+   "rating": 4.6,
+   "reviewCount": 22,
+   "name": "Avalon Coastal Retreat",
+   "fetched": "2026-12-02"
   },
   "awasi-atacama-chile": {
    "rating": 4.7,
@@ -1074,6 +1182,12 @@
    "name": "Awasi Santa Catarina",
    "fetched": "2026-11-25"
   },
+  "ayan-zalaat": {
+   "rating": 4.6,
+   "reviewCount": 91,
+   "name": "Ayan Zalaat",
+   "fetched": "2026-12-02"
+  },
   "ayana-resort-bali": {
    "rating": 4.7,
    "reviewCount": 11891,
@@ -1085,6 +1199,12 @@
    "reviewCount": 245,
    "name": "Ayurveda Resort Sonnhof",
    "fetched": "2026-12-01"
+  },
+  "azuma-farm-koiwai": {
+   "rating": 4.8,
+   "reviewCount": 16,
+   "name": "AZUMA FARM Koiwai",
+   "fetched": "2026-12-02"
   },
   "azumi-setoda": {
    "rating": 4.6,
@@ -1121,6 +1241,12 @@
    "reviewCount": 328,
    "name": "Ballyfin Demesne",
    "fetched": "2026-11-25"
+  },
+  "ballyvolane-house": {
+   "rating": 4.8,
+   "reviewCount": 176,
+   "name": "Ballyvolane House",
+   "fetched": "2026-12-02"
   },
   "bangkok-marriott-hotel-the-surawongse": {
    "rating": 4.7,
@@ -1194,6 +1320,12 @@
    "name": "Baoase Curaçao",
    "fetched": "2026-11-25"
   },
+  "barcelo-bavaro-palace": {
+   "rating": 4.7,
+   "reviewCount": 62743,
+   "name": "Barceló Bávaro Palace",
+   "fetched": "2026-12-02"
+  },
   "barcelo-corralejo-bay-fuerteventura": {
    "rating": 4.6,
    "reviewCount": 2257,
@@ -1266,6 +1398,12 @@
    "name": "Bawah Reserve",
    "fetched": "2026-11-25"
   },
+  "beach-plum-farm-cottages": {
+   "rating": 4.6,
+   "reviewCount": 78,
+   "name": "Beach Plum Farm Cottages",
+   "fetched": "2026-12-02"
+  },
   "beaches-turks-and-caicos": {
    "rating": 4.4,
    "reviewCount": 5250,
@@ -1284,11 +1422,29 @@
    "name": "Beaverbrook",
    "fetched": "2026-11-25"
   },
+  "beckerwyc-house": {
+   "rating": 4.8,
+   "reviewCount": 16,
+   "name": "Beckerwyc House by Bekkjarvik Gjestgiveri Hotel & Suites",
+   "fetched": "2026-12-02"
+  },
   "bela-vista-hotel-spa": {
    "rating": 4.5,
    "reviewCount": 479,
    "name": "Bela Vista Hotel & Spa",
    "fetched": "2026-12-01"
+  },
+  "belden-house-mews": {
+   "rating": 4.7,
+   "reviewCount": 101,
+   "name": "Belden House & Mews",
+   "fetched": "2026-12-02"
+  },
+  "bellagio-hotel-casino": {
+   "rating": 4.7,
+   "reviewCount": 144802,
+   "name": "Bellagio Hotel & Casino",
+   "fetched": "2026-12-02"
   },
   "bellevue-hotel-and-spa": {
    "rating": 4.8,
@@ -1320,11 +1476,23 @@
    "name": "Sanctuary Lodge, A Belmond Hotel, Machu Picchu",
    "fetched": "2026-11-25"
   },
+  "belvedere-hotel-kingston": {
+   "rating": 4.7,
+   "reviewCount": 148,
+   "name": "The Belvedere Hotel & Spa",
+   "fetched": "2026-12-02"
+  },
   "benesse-house-naoshima": {
    "rating": 4.6,
    "reviewCount": 141,
    "name": "Benesse House Oval",
    "fetched": "2026-11-25"
+  },
+  "bergblick": {
+   "rating": 4.7,
+   "reviewCount": 425,
+   "name": "Hotel Bergblick-SPA 5 Sterne",
+   "fetched": "2026-12-02"
   },
   "bernardus-lodge-and-spa": {
    "rating": 4.7,
@@ -1368,6 +1536,12 @@
    "name": "Blackberry Mountain",
    "fetched": "2026-11-25"
   },
+  "blackbird-byron-bay": {
+   "rating": 4.9,
+   "reviewCount": 187,
+   "name": "Blackbird Byron. Boutique Hinterland Accommodation.",
+   "fetched": "2026-12-02"
+  },
   "blancaneaux-lodge": {
    "rating": 4.8,
    "reviewCount": 237,
@@ -1379,6 +1553,12 @@
    "reviewCount": 99,
    "name": "Blanket Bay",
    "fetched": "2026-11-25"
+  },
+  "blantyre": {
+   "rating": 4.5,
+   "reviewCount": 119,
+   "name": "Blantyre",
+   "fetched": "2026-12-02"
   },
   "bless-hotel-ibiza": {
    "rating": 4.4,
@@ -1458,6 +1638,18 @@
    "name": "Botanic Sanctuary Antwerp",
    "fetched": "2026-11-25"
   },
+  "bottleworks-hotel-indianapolis": {
+   "rating": 4.8,
+   "reviewCount": 823,
+   "name": "Bottleworks Hotel",
+   "fetched": "2026-12-02"
+  },
+  "boutique-hotel-puglia-paragon-700-boutique-hotel-spa": {
+   "rating": 4.5,
+   "reviewCount": 271,
+   "name": "Paragon 700 Boutique Hotel & SPA | Boutique Hotel Ostuni Puglia",
+   "fetched": "2026-12-02"
+  },
   "bovey-castle": {
    "rating": 4.6,
    "reviewCount": 1421,
@@ -1469,6 +1661,12 @@
    "reviewCount": 444,
    "name": "Bowie House, Auberge Collection",
    "fetched": "2026-11-25"
+  },
+  "bratus-hotel": {
+   "rating": 4.8,
+   "reviewCount": 412,
+   "name": "Bratus Hotel",
+   "fetched": "2026-12-02"
   },
   "breidenbacher-hof-dusseldorf": {
    "rating": 4.7,
@@ -1584,6 +1782,12 @@
    "name": "Relais & Châteaux Hotel Bülow Palais",
    "fetched": "2026-11-25"
   },
+  "bungalows-casitas-de-las-flores-in-careyes": {
+   "rating": 4.9,
+   "reviewCount": 41,
+   "name": "Casitas de las Flores",
+   "fetched": "2026-12-02"
+  },
   "burgenstock-hotel-switzerland": {
    "rating": 4.6,
    "reviewCount": 5025,
@@ -1595,6 +1799,12 @@
    "reviewCount": 30692,
    "name": "Jumeirah Burj Al Arab",
    "fetched": "2026-11-25"
+  },
+  "byaku-narai": {
+   "rating": 4.7,
+   "reviewCount": 206,
+   "name": "BYAKU Narai Saikichiya",
+   "fetched": "2026-12-02"
   },
   "byblos-art-hotel-villa-amista": {
    "rating": 4.6,
@@ -1613,6 +1823,12 @@
    "reviewCount": 355,
    "name": "Calabash Hotel",
    "fetched": "2026-11-25"
+  },
+  "calcot-manor": {
+   "rating": 4.7,
+   "reviewCount": 956,
+   "name": "Calcot & Spa",
+   "fetched": "2026-12-02"
   },
   "caldera-house": {
    "rating": 4.6,
@@ -1806,6 +2022,12 @@
    "name": "Carversville Inn | Luxury Bucks County Inn",
    "fetched": "2026-12-01"
   },
+  "casa-1810-hotel-boutique": {
+   "rating": 4.8,
+   "reviewCount": 518,
+   "name": "Casa 1810",
+   "fetched": "2026-12-02"
+  },
   "casa-angelina": {
    "rating": 4.7,
    "reviewCount": 324,
@@ -1817,6 +2039,12 @@
    "reviewCount": 359,
    "name": "Casa Beatnik Country House",
    "fetched": "2026-12-01"
+  },
+  "casa-caban-hayama": {
+   "rating": 4.3,
+   "reviewCount": 15,
+   "name": "Casa CABaN HAYAMA（カーサ キャバン ハヤマ）",
+   "fetched": "2026-12-02"
   },
   "casa-chameleon-las-catalinas": {
    "rating": 4.6,
@@ -1884,11 +2112,23 @@
    "name": "Hotel Casa Hormiga",
    "fetched": "2026-12-01"
   },
+  "casa-mae-hotel": {
+   "rating": 4.6,
+   "reviewCount": 705,
+   "name": "Casa Mãe Hotel",
+   "fetched": "2026-12-02"
+  },
   "casa-maria-luigia-modena": {
    "rating": 4.8,
    "reviewCount": 334,
    "name": "Casa Maria Luigia",
    "fetched": "2026-11-25"
+  },
+  "casa-newton": {
+   "rating": 4.8,
+   "reviewCount": 91,
+   "name": "Casa Newton",
+   "fetched": "2026-12-02"
   },
   "casa-pestagua": {
    "rating": 4.7,
@@ -1949,6 +2189,12 @@
    "reviewCount": 316,
    "name": "Castel Fragsburg",
    "fetched": "2026-11-25"
+  },
+  "castel-maurn": {
+   "rating": 5.0,
+   "reviewCount": 94,
+   "name": "Castel Maurn Dolomites - Exclusive Historic Suites",
+   "fetched": "2026-12-02"
   },
   "castelbrac": {
    "rating": 4.7,
@@ -2088,6 +2334,12 @@
    "name": "Hotel Château du Grand-Lucé",
    "fetched": "2026-11-25"
   },
+  "chateau-du-palanquey": {
+   "rating": 4.9,
+   "reviewCount": 267,
+   "name": "Château du Palanquey & Spa",
+   "fetched": "2026-12-02"
+  },
   "chateau-du-sureau": {
    "rating": 4.8,
    "reviewCount": 155,
@@ -2129,6 +2381,12 @@
    "reviewCount": 1815,
    "name": "Château St. Gerlach",
    "fetched": "2026-12-01"
+  },
+  "chateau-village-castigno": {
+   "rating": 4.6,
+   "reviewCount": 332,
+   "name": "L'hôtel De Castigno",
+   "fetched": "2026-12-02"
   },
   "chateau-voltaire": {
    "rating": 4.6,
@@ -2190,6 +2448,12 @@
    "name": "Cheval Blanc St-Barth",
    "fetched": "2026-11-25"
   },
+  "cheval-old-town-chambers": {
+   "rating": 4.7,
+   "reviewCount": 740,
+   "name": "Old Town Chambers, Autograph Collection",
+   "fetched": "2026-12-02"
+  },
   "chewton-glen-hotel": {
    "rating": 4.6,
    "reviewCount": 1906,
@@ -2213,6 +2477,12 @@
    "reviewCount": 1739,
    "name": "Chileno Bay Resort & Residences, Auberge Collection",
    "fetched": "2026-11-25"
+  },
+  "chiva-som-hua-hin": {
+   "rating": 4.6,
+   "reviewCount": 95,
+   "name": "Chiva-Som Hua Hin Wellness Resort",
+   "fetched": "2026-12-02"
   },
   "ciel-dubai-marina": {
    "rating": 4.7,
@@ -2268,6 +2538,12 @@
    "name": "Clayoquot Wilderness Lodge, Beckons",
    "fetched": "2026-11-25"
   },
+  "cliff-house-hotel-an-slh-hotel": {
+   "rating": 4.5,
+   "reviewCount": 1642,
+   "name": "Cliff House Hotel Ardmore",
+   "fetched": "2026-12-02"
+  },
   "cliveden-house": {
    "rating": 4.6,
    "reviewCount": 4121,
@@ -2321,6 +2597,12 @@
    "reviewCount": 979,
    "name": "Hotel Colon Guanahani",
    "fetched": "2026-11-25"
+  },
+  "columns": {
+   "rating": 4.6,
+   "reviewCount": 1154,
+   "name": "Columns",
+   "fetched": "2026-12-02"
   },
   "commodore-perry-estate-auberge-collection": {
    "rating": 4.5,
@@ -2532,6 +2814,12 @@
    "name": "Conrad Tulum Riviera Maya, an All-Inclusive Resort",
    "fetched": "2026-11-25"
   },
+  "conservatorium-hotel": {
+   "rating": 4.5,
+   "reviewCount": 1864,
+   "name": "Mandarin Oriental Conservatorium, Amsterdam",
+   "fetched": "2026-12-02"
+  },
   "conversas-de-alpendre": {
    "rating": 4.8,
    "reviewCount": 289,
@@ -2586,6 +2874,12 @@
    "name": "Corinthia London",
    "fetched": "2026-11-25"
   },
+  "corinthia-rome": {
+   "rating": 4.8,
+   "reviewCount": 45,
+   "name": "Corinthia Rome",
+   "fetched": "2026-12-02"
+  },
   "corte-della-maesta": {
    "rating": 4.8,
    "reviewCount": 48,
@@ -2616,11 +2910,23 @@
    "name": "Country House Villadorata",
    "fetched": "2026-12-01"
   },
+  "courtyard-by-marriott-chiang-mai": {
+   "rating": 4.8,
+   "reviewCount": 30,
+   "name": "Quan Spa at Chiang Mai Marriott Hotel",
+   "fetched": "2026-12-02"
+  },
   "courtyard-seminyak": {
    "rating": 4.6,
    "reviewCount": 4012,
    "name": "Courtyard by Marriott Bali Seminyak Resort",
    "fetched": "2026-11-25"
+  },
+  "coverley-villa-est-round-hill-hotel-and-villas": {
+   "rating": 4.6,
+   "reviewCount": 723,
+   "name": "Round Hill Hotel and Villas",
+   "fetched": "2026-12-02"
   },
   "cowley-manor-experimental": {
    "rating": 4.3,
@@ -2706,6 +3012,12 @@
    "name": "DAS EDELWEISS Salzburg Mountain Resort",
    "fetched": "2026-11-25"
   },
+  "das-graseck-mountain-hideaway-healthcare": {
+   "rating": 4.7,
+   "reviewCount": 629,
+   "name": "Das Graseck",
+   "fetched": "2026-12-02"
+  },
   "das-kranzbach-hotel-and-wellness-retreat": {
    "rating": 4.8,
    "reviewCount": 1144,
@@ -2758,7 +3070,7 @@
    "rating": 4.0,
    "reviewCount": 3,
    "name": "Deqin Meri Poodom hotel",
-   "fetched": "2026-12-01"
+   "fetched": "2026-12-02"
   },
   "der-birkenhof-spa-and-genuss-resort": {
    "rating": 4.6,
@@ -2790,6 +3102,18 @@
    "name": "Desert Rock Resort",
    "fetched": "2026-11-25"
   },
+  "design-hotel-i-restoran-navis": {
+   "rating": 4.7,
+   "reviewCount": 1256,
+   "name": "Boutique & Design Hotel Navis",
+   "fetched": "2026-12-02"
+  },
+  "diepeschrather-muhle": {
+   "rating": 4.0,
+   "reviewCount": 688,
+   "name": "Diepeschrather Mühle",
+   "fetched": "2026-12-02"
+  },
   "dimora-delle-balze": {
    "rating": 4.7,
    "reviewCount": 183,
@@ -2802,6 +3126,18 @@
    "name": "Do&Co Hotel Vienna",
    "fetched": "2026-12-01"
   },
+  "dolce-vita-hotel-preidlhof": {
+   "rating": 4.7,
+   "reviewCount": 919,
+   "name": "Dolce Vita Hotel Preidlhof",
+   "fetched": "2026-12-02"
+  },
+  "dolkhar-ladakh": {
+   "rating": 4.8,
+   "reviewCount": 216,
+   "name": "Dolkhar Resort",
+   "fetched": "2026-12-02"
+  },
   "domaine-de-manville": {
    "rating": 4.6,
    "reviewCount": 1087,
@@ -2813,6 +3149,12 @@
    "reviewCount": 203,
    "name": "Domaine de Murtoli",
    "fetched": "2026-12-01"
+  },
+  "domaine-de-murtoli-l-hotel-de-la-ferme": {
+   "rating": 4.2,
+   "reviewCount": 203,
+   "name": "Domaine de Murtoli",
+   "fetched": "2026-12-02"
   },
   "domaine-des-etangs": {
    "rating": 4.8,
@@ -2886,6 +3228,18 @@
    "name": "Dusit Thani Kyoto",
    "fetched": "2026-12-01"
   },
+  "dvorets-trezini": {
+   "rating": 4.6,
+   "reviewCount": 205,
+   "name": "Dvorets Trezini",
+   "fetched": "2026-12-02"
+  },
+  "dwarikas-sanctuary": {
+   "rating": 4.7,
+   "reviewCount": 1135,
+   "name": "Dwarika's Sanctuary",
+   "fetched": "2026-12-02"
+  },
   "eala-my-lakeside-dream": {
    "rating": 4.7,
    "reviewCount": 720,
@@ -2927,6 +3281,18 @@
    "reviewCount": 118,
    "name": "Eichardt's Private Hotel",
    "fetched": "2026-11-25"
+  },
+  "el-llorenc-parc-de-la-mar": {
+   "rating": 4.7,
+   "reviewCount": 418,
+   "name": "El Llorenç Parc de la Mar",
+   "fetched": "2026-12-02"
+  },
+  "el-questro-the-homestead": {
+   "rating": 4.5,
+   "reviewCount": 40,
+   "name": "El Questro Homestead",
+   "fetched": "2026-12-02"
   },
   "el-silencio-lodge-and-spa": {
    "rating": 4.8,
@@ -2988,11 +3354,23 @@
    "name": "Emiliano Rio, an SLH Hotel",
    "fetched": "2026-11-25"
   },
+  "emirates-one-only-wolgan-valley": {
+   "rating": 4.6,
+   "reviewCount": 286,
+   "name": "Emirates One&Only Wolgan Valley",
+   "fetched": "2026-12-02"
+  },
   "emirates-palace-abu-dhabi": {
    "rating": 4.8,
    "reviewCount": 32637,
    "name": "Emirates Palace Mandarin Oriental",
    "fetched": "2026-11-25"
+  },
+  "en-hotel": {
+   "rating": 4.7,
+   "reviewCount": 270,
+   "name": "EnHotel Zakopane Kuźnice",
+   "fetched": "2026-12-02"
   },
   "encore-wynn-vegas": {
    "rating": 4.6,
@@ -3030,11 +3408,23 @@
    "name": "ERGON House Athens",
    "fetched": "2026-12-01"
   },
+  "eriro": {
+   "rating": 4.9,
+   "reviewCount": 67,
+   "name": "eriro Alpine Hide",
+   "fetched": "2026-12-02"
+  },
   "ermitage-wellness-spa-hotel": {
    "rating": 4.7,
    "reviewCount": 910,
    "name": "Ermitage Wellness & Spa Hotel",
    "fetched": "2026-12-01"
+  },
+  "erosantorini": {
+   "rating": 4.9,
+   "reviewCount": 62,
+   "name": "Erosantorini",
+   "fetched": "2026-12-02"
   },
   "es-princep": {
    "rating": 4.6,
@@ -3042,11 +3432,29 @@
    "name": "Es Príncep",
    "fetched": "2026-12-01"
   },
+  "es-raco-d-arta": {
+   "rating": 4.6,
+   "reviewCount": 265,
+   "name": "Es Racó d'Artà",
+   "fetched": "2026-12-02"
+  },
+  "es-saadi-marrakech-resort-palace": {
+   "rating": 4.5,
+   "reviewCount": 3054,
+   "name": "Es Saadi palace",
+   "fetched": "2026-12-02"
+  },
   "esencia-riviera-maya": {
    "rating": 4.7,
    "reviewCount": 453,
    "name": "Hotel Esencia",
    "fetched": "2026-11-25"
+  },
+  "espacio-the-hakone-geihinkan-rin-poh-ki-ryu": {
+   "rating": 4.7,
+   "reviewCount": 38,
+   "name": "ESPACIO HAKONE GEIHINNKAN Rin-Po-Ki-Ryu",
+   "fetched": "2026-12-02"
   },
   "espacio-the-jewel-of-waikiki": {
    "rating": 4.6,
@@ -3059,6 +3467,12 @@
    "reviewCount": 1306,
    "name": "Esperanza, Auberge Collection",
    "fetched": "2026-11-25"
+  },
+  "esperit-roca": {
+   "rating": 4.6,
+   "reviewCount": 127,
+   "name": "Hotel Esperit Roca",
+   "fetched": "2026-12-02"
   },
   "estancia-cristina": {
    "rating": 4.9,
@@ -3144,6 +3558,12 @@
    "name": "Fairmont Amman",
    "fetched": "2026-12-01"
   },
+  "fairmont-austin-gold-experience": {
+   "rating": 4.6,
+   "reviewCount": 7499,
+   "name": "Fairmont Austin",
+   "fetched": "2026-12-02"
+  },
   "fairmont-banff-springs": {
    "rating": 4.7,
    "reviewCount": 17831,
@@ -3198,6 +3618,12 @@
    "name": "Fairmont Jaipur",
    "fetched": "2026-11-25"
   },
+  "fairmont-kea-lani-maui": {
+   "rating": 4.7,
+   "reviewCount": 3307,
+   "name": "Fairmont Kea Lani, Maui",
+   "fetched": "2026-12-02"
+  },
   "fairmont-mayakoba": {
    "rating": 4.7,
    "reviewCount": 4110,
@@ -3222,6 +3648,12 @@
    "name": "Fairmont Peace Hotel",
    "fetched": "2026-12-01"
   },
+  "fairmont-riyadh": {
+   "rating": 4.7,
+   "reviewCount": 8470,
+   "name": "Fairmont Riyadh",
+   "fetched": "2026-12-02"
+  },
   "fairmont-royal-york": {
    "rating": 4.4,
    "reviewCount": 13932,
@@ -3245,6 +3677,12 @@
    "reviewCount": 2246,
    "name": "Fairmont Udaipur Palace",
    "fetched": "2026-11-25"
+  },
+  "fairmont-washington-dc-gold-experience": {
+   "rating": 4.6,
+   "reviewCount": 2073,
+   "name": "Fairmont Washington D.C. Georgetown",
+   "fetched": "2026-12-02"
   },
   "fairmont-windsor-park": {
    "rating": 4.6,
@@ -3276,11 +3714,29 @@
    "name": "Fausto by Andean",
    "fetched": "2026-12-01"
   },
+  "feuerstein-nature-family-resort": {
+   "rating": 4.7,
+   "reviewCount": 852,
+   "name": "Feuerstein Nature Family Resort",
+   "fetched": "2026-12-02"
+  },
+  "few-far-luvhondo": {
+   "rating": 5.0,
+   "reviewCount": 29,
+   "name": "Few & Far Luvhondo",
+   "fetched": "2026-12-02"
+  },
   "fiji-marriott-resort-momi-bay": {
    "rating": 4.5,
    "reviewCount": 2629,
    "name": "Fiji Marriott Resort Momi Bay",
    "fetched": "2026-11-25"
+  },
+  "finca-la-donaira": {
+   "rating": 4.9,
+   "reviewCount": 149,
+   "name": "Finca La Donaira",
+   "fetched": "2026-12-02"
   },
   "fingal-hotel": {
    "rating": 4.9,
@@ -3293,6 +3749,12 @@
    "reviewCount": 651,
    "name": "Finolhu, a Seaside Collection Resort",
    "fetched": "2026-11-25"
+  },
+  "fisher-island-club": {
+   "rating": 4.7,
+   "reviewCount": 626,
+   "name": "Fisher Island Club",
+   "fetched": "2026-12-02"
   },
   "flemings-mayfair": {
    "rating": 4.4,
@@ -3383,6 +3845,12 @@
    "reviewCount": 18837,
    "name": "Four Seasons Hotel Cairo at Nile Plaza",
    "fetched": "2026-11-25"
+  },
+  "four-seasons-cartagena": {
+   "rating": 4.5,
+   "reviewCount": 130,
+   "name": "Four Seasons Hotel and Residences Cartagena",
+   "fetched": "2026-12-02"
   },
   "four-seasons-chiang-mai": {
    "rating": 4.7,
@@ -3618,6 +4086,12 @@
    "name": "Four Seasons Hotel Montreal",
    "fetched": "2026-11-25"
   },
+  "four-seasons-hotel-moscow": {
+   "rating": 4.7,
+   "reviewCount": 3204,
+   "name": "Four Seasons Hotel Moscow",
+   "fetched": "2026-12-02"
+  },
   "four-seasons-hotel-mumbai": {
    "rating": 4.5,
    "reviewCount": 15588,
@@ -3852,6 +4326,12 @@
    "name": "Four Seasons Resort and Residences Jackson Hole",
    "fetched": "2026-12-01"
   },
+  "four-seasons-resort-koh-samui": {
+   "rating": 4.8,
+   "reviewCount": 1057,
+   "name": "Four Seasons Resort Koh Samui",
+   "fetched": "2026-12-02"
+  },
   "four-seasons-resort-mallorca-at-formentor": {
    "rating": 4.4,
    "reviewCount": 910,
@@ -3996,6 +4476,18 @@
    "name": "Four Seasons Resort Whistler",
    "fetched": "2026-11-25"
   },
+  "fowlescombe-farm": {
+   "rating": 4.9,
+   "reviewCount": 74,
+   "name": "Fowlescombe Farm",
+   "fetched": "2026-12-02"
+  },
+  "foxhill-manor": {
+   "rating": 4.8,
+   "reviewCount": 166,
+   "name": "Foxhill Manor",
+   "fetched": "2026-12-02"
+  },
   "fregate-island-private": {
    "rating": 4.6,
    "reviewCount": 43,
@@ -4020,6 +4512,12 @@
    "name": "Fufu Hakone",
    "fetched": "2026-11-25"
   },
+  "fufu-karuizawa-wind-in-the-sunshine": {
+   "rating": 4.4,
+   "reviewCount": 221,
+   "name": "FUFU KARUIZAWA Wind in the Sunshine",
+   "fetched": "2026-12-02"
+  },
   "fufu-kawaguchiko": {
    "rating": 4.5,
    "reviewCount": 805,
@@ -4031,6 +4529,12 @@
    "reviewCount": 471,
    "name": "Fufu Nikko",
    "fetched": "2026-11-25"
+  },
+  "fugaku-gunjo": {
+   "rating": 4.4,
+   "reviewCount": 500,
+   "name": "Fugaku Gunjo",
+   "fetched": "2026-12-02"
   },
   "gaia-riverlodge": {
    "rating": 4.9,
@@ -4056,17 +4560,47 @@
    "name": "Galley Bay Resort & Spa",
    "fetched": "2026-11-25"
   },
+  "galopina": {
+   "rating": 5.0,
+   "reviewCount": 130,
+   "name": "Galopina",
+   "fetched": "2026-12-02"
+  },
   "gangtey-lodge": {
    "rating": 4.8,
    "reviewCount": 112,
    "name": "Gangtey Lodge Bhutan",
    "fetched": "2026-11-25"
   },
+  "garrya-mu-cang-chai": {
+   "rating": 4.9,
+   "reviewCount": 1987,
+   "name": "Garrya Mù Cang Chải",
+   "fetched": "2026-12-02"
+  },
   "garrya-tongsai-bay-samui": {
    "rating": 4.8,
    "reviewCount": 1072,
    "name": "Garrya Tongsai Bay Samui",
    "fetched": "2026-11-25"
+  },
+  "genieer-romantikhotel-das-schiff": {
+   "rating": 4.8,
+   "reviewCount": 360,
+   "name": "Geniesser & Romantik Hotel Das Schiff",
+   "fetched": "2026-12-02"
+  },
+  "genieerhotel-bergergut": {
+   "rating": 4.9,
+   "reviewCount": 16,
+   "name": "Wirtshaus & Gourmetrestaurant im BERGERGUT",
+   "fetched": "2026-12-02"
+  },
+  "gesundheitszentrum-park-igls": {
+   "rating": 4.8,
+   "reviewCount": 115,
+   "name": "Park Igls - Medical Spa Resort",
+   "fetched": "2026-12-02"
   },
   "gf-fanabe-tenerife": {
    "rating": 4.4,
@@ -4121,6 +4655,12 @@
    "reviewCount": 1168,
    "name": "Giraffe Manor",
    "fetched": "2026-11-25"
+  },
+  "giza-palace-hotel-spa": {
+   "rating": 4.6,
+   "reviewCount": 910,
+   "name": "Giza Palace",
+   "fetched": "2026-12-02"
   },
   "gleneagles-scotland": {
    "rating": 4.7,
@@ -4362,6 +4902,12 @@
    "name": "Gravetye Manor",
    "fetched": "2026-11-25"
   },
+  "grays-court-hotel-and-the-bow-room-restaurant": {
+   "rating": 4.6,
+   "reviewCount": 538,
+   "name": "Grays Court Hotel and The Bow Room Restaurant",
+   "fetched": "2026-12-02"
+  },
   "grootbos-private-nature-reserve": {
    "rating": 4.8,
    "reviewCount": 791,
@@ -4446,6 +4992,12 @@
    "name": "Hacienda San Angel",
    "fetched": "2026-12-01"
   },
+  "hacienda-vison-hotel": {
+   "rating": 4.8,
+   "reviewCount": 63,
+   "name": "ハシェンダ ヴィソンホテル",
+   "fetched": "2026-12-02"
+  },
   "halcyon-house-cabarita": {
    "rating": 4.4,
    "reviewCount": 343,
@@ -4488,6 +5040,12 @@
    "name": "Hampton Manor",
    "fetched": "2026-11-25"
   },
+  "harbor-house-inn": {
+   "rating": 4.6,
+   "reviewCount": 291,
+   "name": "Harbor House Inn",
+   "fetched": "2026-12-02"
+  },
   "harbour-village-beach-club-bonaire": {
    "rating": 4.6,
    "reviewCount": 189,
@@ -4517,6 +5075,12 @@
    "reviewCount": 23,
    "name": "Helena Bay Lodge",
    "fetched": "2026-12-01"
+  },
+  "hemingways-ol-seki-mara-camp": {
+   "rating": 4.9,
+   "reviewCount": 121,
+   "name": "Hemingways Ol Seki Mara Camp",
+   "fetched": "2026-12-02"
   },
   "heritage-le-telfair-golf-and-wellness": {
    "rating": 4.6,
@@ -4560,11 +5124,29 @@
    "name": "Hipotels Natura Palace",
    "fetched": "2026-11-25"
   },
+  "hitotsu-notojima": {
+   "rating": 4.9,
+   "reviewCount": 48,
+   "name": "一 能登島",
+   "fetched": "2026-12-02"
+  },
   "holiday-house-palm-springs": {
    "rating": 4.7,
    "reviewCount": 454,
    "name": "Holiday House Palm Springs",
    "fetched": "2026-12-01"
+  },
+  "holzleiten-bio-wellness-hotel": {
+   "rating": 4.8,
+   "reviewCount": 1038,
+   "name": "Holzleiten Bio Wellness Hotel",
+   "fetched": "2026-12-02"
+  },
+  "homewood": {
+   "rating": 4.6,
+   "reviewCount": 781,
+   "name": "Homewood",
+   "fetched": "2026-12-02"
   },
   "hoshinoya-fuji": {
    "rating": 4.4,
@@ -4607,6 +5189,12 @@
    "reviewCount": 2002,
    "name": "Hotel Hospes Palacio del Bailío",
    "fetched": "2026-12-01"
+  },
+  "hostellerie-cedre": {
+   "rating": 4.6,
+   "reviewCount": 974,
+   "name": "Cèdre Beaune, A Beauvallon Hotel & Spa",
+   "fetched": "2026-12-02"
   },
   "hotel-1928": {
    "rating": 4.3,
@@ -4668,6 +5256,18 @@
    "name": "Fouquet's New York",
    "fetched": "2026-11-25"
   },
+  "hotel-barriere-le-fouquet-s": {
+   "rating": 4.5,
+   "reviewCount": 864,
+   "name": "Hôtel Barrière Le Fouquet's",
+   "fetched": "2026-12-02"
+  },
+  "hotel-barriere-les-neiges": {
+   "rating": 4.6,
+   "reviewCount": 154,
+   "name": "Hôtel Barrière Les Neiges",
+   "fetched": "2026-12-02"
+  },
   "hotel-bel-air-la": {
    "rating": 4.7,
    "reviewCount": 2565,
@@ -4685,6 +5285,30 @@
    "reviewCount": 541,
    "name": "Hotel Belmar | Luxury Hotel in Monteverde Costa Rica",
    "fetched": "2026-12-01"
+  },
+  "hotel-bennett-charleston": {
+   "rating": 4.6,
+   "reviewCount": 995,
+   "name": "Hotel Bennett",
+   "fetched": "2026-12-02"
+  },
+  "hotel-biaclyn-hakodate": {
+   "rating": 4.9,
+   "reviewCount": 17,
+   "name": "HOTEL BIACLYN HAKODATE",
+   "fetched": "2026-12-02"
+  },
+  "hotel-burg": {
+   "rating": 4.4,
+   "reviewCount": 200,
+   "name": "Hotel Burg",
+   "fetched": "2026-12-02"
+  },
+  "hotel-byblos": {
+   "rating": 4.5,
+   "reviewCount": 629,
+   "name": "Hôtel Byblos",
+   "fetched": "2026-12-02"
   },
   "hotel-cafe-royal": {
    "rating": 4.6,
@@ -4746,11 +5370,23 @@
    "name": "Hotel Cipriani, A Belmond Hotel, Venice",
    "fetched": "2026-11-25"
   },
+  "hotel-d-angleterre-geneva": {
+   "rating": 4.7,
+   "reviewCount": 599,
+   "name": "Hôtel d'Angleterre Genève",
+   "fetched": "2026-12-02"
+  },
   "hotel-dangleterre-copenhagen": {
    "rating": 4.7,
    "reviewCount": 1979,
    "name": "Hotel D'Angleterre",
    "fetched": "2026-11-25"
+  },
+  "hotel-daphne": {
+   "rating": 4.5,
+   "reviewCount": 81,
+   "name": "Hotel Daphne",
+   "fetched": "2026-12-02"
   },
   "hotel-das-cataratas-belmond": {
    "rating": 4.9,
@@ -4763,6 +5399,12 @@
    "reviewCount": 3610,
    "name": "Hôtel de Crillon, A Rosewood Hotel",
    "fetched": "2026-11-25"
+  },
+  "hotel-de-la-plage": {
+   "rating": 4.4,
+   "reviewCount": 534,
+   "name": "Hôtel De La Plage",
+   "fetched": "2026-12-02"
   },
   "hotel-de-la-ville-a-rocco-forte-hotel": {
    "rating": 4.8,
@@ -4782,6 +5424,12 @@
    "name": "Hotel de Russie, a Rocco Forte hotel",
    "fetched": "2026-11-25"
   },
+  "hotel-des-berges": {
+   "rating": 4.9,
+   "reviewCount": 238,
+   "name": "Hôtel des Berges et Spa des Saules [Haeberlin]",
+   "fetched": "2026-12-02"
+  },
   "hotel-du-cap-eden-roc": {
    "rating": 4.6,
    "reviewCount": 1216,
@@ -4799,6 +5447,12 @@
    "reviewCount": 2113,
    "name": "Hôtel du Palais Biarritz - The Unbound Collection by Hyatt",
    "fetched": "2026-11-25"
+  },
+  "hotel-el-vicenc-de-la-mar-adults-only-12": {
+   "rating": 4.7,
+   "reviewCount": 362,
+   "name": "Hotel El Vicenç de la Mar",
+   "fetched": "2026-12-02"
   },
   "hotel-emma": {
    "rating": 4.8,
@@ -4818,6 +5472,12 @@
    "name": "Fauchon L'Hôtel Paris",
    "fetched": "2026-12-01"
   },
+  "hotel-freigold": {
+   "rating": 4.8,
+   "reviewCount": 1263,
+   "name": "Hotel FREIGOLD 4-Sterne-Superior",
+   "fetched": "2026-12-02"
+  },
   "hotel-grande-bretagne-athens": {
    "rating": 4.8,
    "reviewCount": 6867,
@@ -4835,6 +5495,12 @@
    "reviewCount": 531,
    "name": "Hotel Hirschen · Fine Hotel, Restaurant & Spa · Schwarzenberg",
    "fetched": "2026-12-01"
+  },
+  "hotel-icon-hong-kong": {
+   "rating": 4.4,
+   "reviewCount": 5190,
+   "name": "Hotel ICON",
+   "fetched": "2026-12-02"
   },
   "hotel-il-pellicano-tuscany": {
    "rating": 4.6,
@@ -4854,6 +5520,18 @@
    "name": "Hotel Indigo Bintan Lagoi Beach by IHG",
    "fetched": "2026-11-25"
   },
+  "hotel-irada-pune-wine-country": {
+   "rating": 4.6,
+   "reviewCount": 291,
+   "name": "Hotel Irada: India’s First Design Hotel (Marriott)",
+   "fetched": "2026-12-02"
+  },
+  "hotel-katarina": {
+   "rating": 4.9,
+   "reviewCount": 23,
+   "name": "Hotel Katarina",
+   "fetched": "2026-12-02"
+  },
   "hotel-la-perla": {
    "rating": 4.7,
    "reviewCount": 490,
@@ -4865,6 +5543,24 @@
    "reviewCount": 1256,
    "name": "Hotel Lava Beach",
    "fetched": "2026-11-25"
+  },
+  "hotel-le-coucou": {
+   "rating": 4.6,
+   "reviewCount": 125,
+   "name": "Hôtel Le Coucou",
+   "fetched": "2026-12-02"
+  },
+  "hotel-le-temple-borobudur": {
+   "rating": 4.8,
+   "reviewCount": 549,
+   "name": "Hotel Le Temple Borobudur",
+   "fetched": "2026-12-02"
+  },
+  "hotel-le-toiny": {
+   "rating": 4.5,
+   "reviewCount": 229,
+   "name": "Hotel Le Toiny",
+   "fetched": "2026-12-02"
   },
   "hotel-les-trois-rois": {
    "rating": 4.7,
@@ -4883,6 +5579,12 @@
    "reviewCount": 988,
    "name": "Hotel Locarno",
    "fetched": "2026-12-01"
+  },
+  "hotel-lou-pinet-saint-tropez": {
+   "rating": 4.6,
+   "reviewCount": 143,
+   "name": "Hôtel Lou Pinet Saint-Tropez",
+   "fetched": "2026-12-02"
   },
   "hotel-louis-c-jacob": {
    "rating": 4.3,
@@ -4920,11 +5622,35 @@
    "name": "Hotel Miramar Barcelona",
    "fetched": "2026-12-01"
   },
+  "hotel-miramonte": {
+   "rating": 4.5,
+   "reviewCount": 367,
+   "name": "Hotel Miramonte",
+   "fetched": "2026-12-02"
+  },
+  "hotel-montevideo": {
+   "rating": 4.6,
+   "reviewCount": 648,
+   "name": "HOTEL MONTEVIDEO",
+   "fetched": "2026-12-02"
+  },
   "hotel-orania-berlin": {
    "rating": 4.7,
    "reviewCount": 682,
    "name": "Hotel Orania Berlin",
    "fetched": "2026-12-01"
+  },
+  "hotel-oswald-gourmet-spa": {
+   "rating": 4.7,
+   "reviewCount": 815,
+   "name": "Landromantik Hotel Oswald",
+   "fetched": "2026-12-02"
+  },
+  "hotel-otavalo": {
+   "rating": 4.7,
+   "reviewCount": 430,
+   "name": "Hotel Otavalo",
+   "fetched": "2026-12-02"
   },
   "hotel-petit-bois": {
    "rating": 4.9,
@@ -4968,6 +5694,12 @@
    "name": "Hotel Quelle Nature Spa Resort",
    "fetched": "2026-12-01"
   },
+  "hotel-restaurant-origines-par-adrien-descouls": {
+   "rating": 4.8,
+   "reviewCount": 899,
+   "name": "Hôtel Restaurant Origines par Adrien Descouls",
+   "fetched": "2026-12-02"
+  },
   "hotel-sacher-vienna": {
    "rating": 4.5,
    "reviewCount": 14342,
@@ -4979,6 +5711,12 @@
    "reviewCount": 272,
    "name": "Hôtel Sainte Victoire Vauvenargues",
    "fetched": "2026-12-01"
+  },
+  "hotel-san-cristobal": {
+   "rating": 4.6,
+   "reviewCount": 721,
+   "name": "Hotel San Cristóbal",
+   "fetched": "2026-12-02"
   },
   "hotel-san-luis-obispo": {
    "rating": 4.6,
@@ -5010,6 +5748,12 @@
    "name": "Hotel Savoy",
    "fetched": "2026-12-01"
   },
+  "hotel-sevilla": {
+   "rating": 4.2,
+   "reviewCount": 50,
+   "name": "Hotel Sevilla",
+   "fetched": "2026-12-02"
+  },
   "hotel-suite-villa-maria-tenerife": {
    "rating": 4.8,
    "reviewCount": 943,
@@ -5027,6 +5771,18 @@
    "reviewCount": 1249,
    "name": "Hotel Traube Tonbach - Familie Finkbeiner GmbH & Co KG",
    "fetched": "2026-11-25"
+  },
+  "hotel-twentyseven-amsterdam": {
+   "rating": 4.7,
+   "reviewCount": 518,
+   "name": "Hotel TwentySeven",
+   "fetched": "2026-12-02"
+  },
+  "hotel-union-ye": {
+   "rating": 4.8,
+   "reviewCount": 734,
+   "name": "Union Øye",
+   "fetched": "2026-12-02"
   },
   "hotel-unique": {
    "rating": 4.8,
@@ -5118,6 +5874,12 @@
    "name": "Hyatt Hotel Canberra - A Park Hyatt Hotel",
    "fetched": "2026-12-01"
   },
+  "hyatt-place-bangkok-sukhumvit": {
+   "rating": 4.3,
+   "reviewCount": 1982,
+   "name": "Hyatt Place Bangkok Sukhumvit 24",
+   "fetched": "2026-12-02"
+  },
   "hyatt-regency-bali": {
    "rating": 4.7,
    "reviewCount": 3688,
@@ -5129,6 +5891,12 @@
    "reviewCount": 3596,
    "name": "Hyatt Regency Bangkok Sukhumvit",
    "fetched": "2026-11-25"
+  },
+  "hyatt-regency-danang-resort-and-spa": {
+   "rating": 4.5,
+   "reviewCount": 5753,
+   "name": "Hyatt Regency Danang Resort and Spa",
+   "fetched": "2026-12-02"
   },
   "hyatt-regency-kathmandu": {
    "rating": 4.5,
@@ -5262,6 +6030,12 @@
    "name": "il Sereno Hotel",
    "fetched": "2026-11-25"
   },
+  "imperial-hotel-kyoto": {
+   "rating": 4.6,
+   "reviewCount": 111,
+   "name": "Imperial Hotel Kyoto",
+   "fetched": "2026-12-02"
+  },
   "impression-isla-mujeres-by-secrets": {
    "rating": 4.4,
    "reviewCount": 465,
@@ -5346,6 +6120,12 @@
    "name": "Inverlochy Castle, an SLH Hotel",
    "fetched": "2026-12-01"
   },
+  "irene-pool-villa-resort-koh-lipe": {
+   "rating": 4.5,
+   "reviewCount": 222,
+   "name": "Irene Pool Villa Resort Koh Lipe",
+   "fetched": "2026-12-02"
+  },
   "ishara-masai-mara": {
    "rating": 4.9,
    "reviewCount": 135,
@@ -5400,6 +6180,12 @@
    "name": "J.K. Place Roma",
    "fetched": "2026-12-01"
   },
+  "jabali-ridge": {
+   "rating": 4.9,
+   "reviewCount": 73,
+   "name": "JABALI RIDGE",
+   "fetched": "2026-12-02"
+  },
   "jackalope-hotel-mornington": {
    "rating": 4.5,
    "reviewCount": 544,
@@ -5448,11 +6234,29 @@
    "name": "Swallow Manor",
    "fetched": "2026-12-01"
   },
+  "jaya-house-river-park-hotel": {
+   "rating": 4.9,
+   "reviewCount": 1141,
+   "name": "Jaya House River Park Hotel",
+   "fetched": "2026-12-02"
+  },
+  "jean-michel-cousteau-fiji-islands-resort": {
+   "rating": 4.5,
+   "reviewCount": 204,
+   "name": "Jean-Michel Cousteau Resort Fiji",
+   "fetched": "2026-12-02"
+  },
   "jimbaran-puri-a-belmond-hotel-bali": {
    "rating": 4.7,
    "reviewCount": 1226,
    "name": "Jimbaran Puri, A Belmond Hotel, Bali",
    "fetched": "2026-11-25"
+  },
+  "jivana-miyakojima": {
+   "rating": 4.4,
+   "reviewCount": 109,
+   "name": "JIVANA Miyako",
+   "fetched": "2026-12-02"
   },
   "jk-place-capri": {
    "rating": 4.7,
@@ -5556,6 +6360,12 @@
    "name": "Jusandi",
    "fetched": "2026-11-25"
   },
+  "juvet-landscape-hotel": {
+   "rating": 4.8,
+   "reviewCount": 282,
+   "name": "Juvet Landscape Hotel",
+   "fetched": "2026-12-02"
+  },
   "jw-marriott-essex-house-new-york": {
    "rating": 4.4,
    "reviewCount": 2538,
@@ -5646,11 +6456,23 @@
    "name": "K5",
    "fetched": "2026-12-01"
   },
+  "ka-la-i-waikiki-beach-lxr-hotels-resorts": {
+   "rating": 4.4,
+   "reviewCount": 1148,
+   "name": "Ka La'i Waikiki Beach, LXR Hotels & Resorts",
+   "fetched": "2026-12-02"
+  },
   "kahanda-kanda-galle": {
    "rating": 4.6,
    "reviewCount": 323,
    "name": "Kahanda Kanda Galle",
    "fetched": "2026-12-01"
+  },
+  "kahani-paradise": {
+   "rating": 4.5,
+   "reviewCount": 252,
+   "name": "Kahani Paradise",
+   "fetched": "2026-12-02"
   },
   "kalesma-mykonos": {
    "rating": 4.8,
@@ -5754,6 +6576,12 @@
    "name": "Hotel Taschenbergpalais Kempinski Dresden",
    "fetched": "2026-11-25"
   },
+  "kifune-ugenta": {
+   "rating": 4.1,
+   "reviewCount": 543,
+   "name": "Kifune Ugenta",
+   "fetched": "2026-12-02"
+  },
   "kimpton-aysla-mallorca": {
    "rating": 4.7,
    "reviewCount": 485,
@@ -5843,6 +6671,12 @@
    "reviewCount": 448,
    "name": "Koenigshof, a Luxury Collection Hotel, Munich",
    "fetched": "2026-12-01"
+  },
+  "kofuyuden-beniya": {
+   "rating": 4.6,
+   "reviewCount": 153,
+   "name": "Beniya",
+   "fetched": "2026-12-02"
   },
   "kokomo-private-island-fiji": {
    "rating": 4.6,
@@ -5940,6 +6774,12 @@
    "name": "CHENEAUDIÈRE - Hôtel Spa - Relais & Châteaux",
    "fetched": "2026-11-25"
   },
+  "la-dimora-hotel-spa": {
+   "rating": 4.8,
+   "reviewCount": 270,
+   "name": "La Dimora",
+   "fetched": "2026-12-02"
+  },
   "la-ferme-saint-simeon": {
    "rating": 4.3,
    "reviewCount": 534,
@@ -5957,6 +6797,12 @@
    "reviewCount": 525,
    "name": "La Foresteria Planeta Estate",
    "fetched": "2026-12-01"
+  },
+  "la-grenouillere": {
+   "rating": 4.7,
+   "reviewCount": 959,
+   "name": "La Grenouillère",
+   "fetched": "2026-12-02"
   },
   "la-maison": {
    "rating": 4.8,
@@ -6011,6 +6857,12 @@
    "reviewCount": 1940,
    "name": "La Réserve Genève",
    "fetched": "2026-12-01"
+  },
+  "la-reserve-knokke-heist": {
+   "rating": 4.3,
+   "reviewCount": 711,
+   "name": "Hotel La Réserve Resort",
+   "fetched": "2026-12-02"
   },
   "la-reserve-paris": {
    "rating": 4.8,
@@ -6089,6 +6941,18 @@
    "reviewCount": 483,
    "name": "L'Alya Ninh Van Bay",
    "fetched": "2026-11-25"
+  },
+  "landana": {
+   "rating": 4.6,
+   "reviewCount": 343,
+   "name": "L'Andana",
+   "fetched": "2026-12-02"
+  },
+  "landhaus-severin-s-morsum-kliff": {
+   "rating": 4.5,
+   "reviewCount": 505,
+   "name": "Landhaus Severin's Morsum Kliff",
+   "fetched": "2026-12-02"
   },
   "landhaus-stricker": {
    "rating": 4.9,
@@ -6174,6 +7038,12 @@
    "name": "Le Barthélemy Hotel & Spa",
    "fetched": "2026-11-25"
   },
+  "le-blanc-spa-resort-cancun-all-inclusive-adults-only": {
+   "rating": 4.6,
+   "reviewCount": 3033,
+   "name": "Le Blanc Spa Resort Cancun",
+   "fetched": "2026-12-02"
+  },
   "le-bora-bora": {
    "rating": 4.7,
    "reviewCount": 1507,
@@ -6222,11 +7092,23 @@
    "name": "Hôtel Le K2 Chogori",
    "fetched": "2026-11-25"
   },
+  "le-k2-djola": {
+   "rating": 3.8,
+   "reviewCount": 48,
+   "name": "Hotel Le K2 Djola",
+   "fetched": "2026-12-02"
+  },
   "le-k2-palace": {
    "rating": 4.7,
    "reviewCount": 218,
    "name": "Hotel Le K2 Palace",
    "fetched": "2026-11-25"
+  },
+  "le-kaila": {
+   "rating": 4.3,
+   "reviewCount": 132,
+   "name": "Hôtel Le Kaïla",
+   "fetched": "2026-12-02"
   },
   "le-martin-boutique-hotel": {
    "rating": 5.0,
@@ -6263,6 +7145,12 @@
    "reviewCount": 1405,
    "name": "Le Palais Art Hotel Prague",
    "fetched": "2026-12-01"
+  },
+  "le-place-darmes": {
+   "rating": 4.5,
+   "reviewCount": 886,
+   "name": "Hotel Le Place d'Armes",
+   "fetched": "2026-12-02"
   },
   "le-royal-meridien-beach-resort-spa": {
    "rating": 4.6,
@@ -6312,6 +7200,12 @@
    "name": "Legacy Yen Tu Resort & Retreat - MGallery Collection",
    "fetched": "2026-12-01"
   },
+  "leonardslee-house-at-leonardslee-lakes-gardens": {
+   "rating": 4.6,
+   "reviewCount": 25,
+   "name": "Leonardslee House",
+   "fetched": "2026-12-02"
+  },
   "lermitage-beverly-hills": {
    "rating": 4.6,
    "reviewCount": 659,
@@ -6324,11 +7218,23 @@
    "name": "Les Fermes de Marie",
    "fetched": "2026-12-01"
   },
+  "les-lumieres-versailles": {
+   "rating": 4.7,
+   "reviewCount": 194,
+   "name": "Hôtel Les Lumières",
+   "fetched": "2026-12-02"
+  },
   "les-pres-deugenie": {
    "rating": 4.7,
    "reviewCount": 1842,
    "name": "Les Prés d'Eugénie - Relais & Châteaux",
    "fetched": "2026-11-25"
+  },
+  "les-roches": {
+   "rating": 4.5,
+   "reviewCount": 96,
+   "name": "Hôtel Les Roches",
+   "fetched": "2026-12-02"
   },
   "les-roches-blanches": {
    "rating": 4.1,
@@ -6360,6 +7266,12 @@
    "name": "Lesante Cape - The Leading Hotels of the World",
    "fetched": "2026-12-01"
   },
+  "lieperts-cafe-dinner-rooms": {
+   "rating": 4.8,
+   "reviewCount": 291,
+   "name": "Lieperts Café Dinner Rooms",
+   "fetched": "2026-12-02"
+  },
   "lieser-castle-autograph-collection": {
    "rating": 4.5,
    "reviewCount": 1942,
@@ -6372,11 +7284,23 @@
    "name": "Likuliku Lagoon Resort",
    "fetched": "2026-12-01"
   },
+  "lilly-lindenberg": {
+   "rating": 5.0,
+   "reviewCount": 17,
+   "name": "LILLØY LINDENBERG",
+   "fetched": "2026-12-02"
+  },
   "lime-wood-hotel": {
    "rating": 4.7,
    "reviewCount": 1218,
    "name": "Lime Wood Hotel",
    "fetched": "2026-11-25"
+  },
+  "limestone-santorini": {
+   "rating": 4.8,
+   "reviewCount": 119,
+   "name": "Limestone Santorini",
+   "fetched": "2026-12-02"
   },
   "lion-sands-game-reserve": {
    "rating": 4.9,
@@ -6413,6 +7337,12 @@
    "reviewCount": 879,
    "name": "Loden Hotel",
    "fetched": "2026-12-01"
+  },
+  "logis-de-la-cadene": {
+   "rating": 4.7,
+   "reviewCount": 557,
+   "name": "Logis de la Cadène",
+   "fetched": "2026-12-02"
   },
   "loire-valley-lodges": {
    "rating": 4.7,
@@ -6474,6 +7404,18 @@
    "name": "Los Poblanos Historic Inn & Organic Farm",
    "fetched": "2026-11-25"
   },
+  "lost-lindenberg": {
+   "rating": 4.9,
+   "reviewCount": 231,
+   "name": "LOST LINDENBERG",
+   "fetched": "2026-12-02"
+  },
+  "lotte-hotel-st-petersburg": {
+   "rating": 4.8,
+   "reviewCount": 1099,
+   "name": "Lotte Hotel St.Petersburg",
+   "fetched": "2026-12-02"
+  },
   "lovango-resort-and-beach-club": {
    "rating": 4.6,
    "reviewCount": 378,
@@ -6491,6 +7433,18 @@
    "reviewCount": 514,
    "name": "Luisenhöhe - Gesundheitsresort Schwarzwald",
    "fetched": "2026-11-25"
+  },
+  "lume": {
+   "rating": 4.9,
+   "reviewCount": 59,
+   "name": "Lùme",
+   "fetched": "2026-12-02"
+  },
+  "lumiere-with-inspirato": {
+   "rating": 4.8,
+   "reviewCount": 80,
+   "name": "Lumière by Dunton - Relais & Chateaux",
+   "fetched": "2026-12-02"
   },
   "lupaia": {
    "rating": 4.8,
@@ -6570,17 +7524,53 @@
    "name": "The Ocean Resort by Fusion Quy Nhon",
    "fetched": "2026-11-25"
   },
+  "maison-barriere-vendome": {
+   "rating": 4.7,
+   "reviewCount": 120,
+   "name": "Home Barrier Vendôme",
+   "fetched": "2026-12-02"
+  },
   "maison-celeste": {
    "rating": 4.5,
    "reviewCount": 121,
    "name": "Maison Celeste",
    "fetched": "2026-12-01"
   },
+  "maison-douce-epoque-deauville": {
+   "rating": 4.8,
+   "reviewCount": 139,
+   "name": "Maison Douce Epoque - Deauville",
+   "fetched": "2026-12-02"
+  },
+  "maison-maubreuil": {
+   "rating": 4.8,
+   "reviewCount": 383,
+   "name": "Maison Maubreuil",
+   "fetched": "2026-12-02"
+  },
+  "maison-mystique-khao-yai": {
+   "rating": 4.9,
+   "reviewCount": 88,
+   "name": "Maison Mystique",
+   "fetched": "2026-12-02"
+  },
+  "maison-soclo": {
+   "rating": 4.8,
+   "reviewCount": 866,
+   "name": "Hotel SOCLO Toulouse",
+   "fetched": "2026-12-02"
+  },
   "majestic-hotel-and-spa-barcelona": {
    "rating": 4.7,
    "reviewCount": 6421,
    "name": "Majestic Hotel & Spa Barcelona",
    "fetched": "2026-11-25"
+  },
+  "makanyi-private-game-lodge-luxury-safari-south-africa": {
+   "rating": 4.9,
+   "reviewCount": 89,
+   "name": "Home",
+   "fetched": "2026-12-02"
   },
   "malliouhana-anguilla": {
    "rating": 4.7,
@@ -6690,6 +7680,12 @@
    "name": "Mandarin Oriental Bosphorus, Istanbul",
    "fetched": "2026-11-25"
   },
+  "mandarin-oriental-jakarta": {
+   "rating": 4.7,
+   "reviewCount": 9972,
+   "name": "Mandarin Oriental, Jakarta",
+   "fetched": "2026-12-02"
+  },
   "mandarin-oriental-jumeira-dubai": {
    "rating": 4.7,
    "reviewCount": 5401,
@@ -6756,6 +7752,12 @@
    "name": "Mandarin Oriental, Munich",
    "fetched": "2026-11-25"
   },
+  "mandarin-oriental-muscat": {
+   "rating": 4.6,
+   "reviewCount": 1097,
+   "name": "Mandarin Oriental, Muscat",
+   "fetched": "2026-12-02"
+  },
   "mandarin-oriental-new-york": {
    "rating": 4.6,
    "reviewCount": 1895,
@@ -6785,6 +7787,12 @@
    "reviewCount": 371,
    "name": "Mandarin Oriental Pudong, Shanghai",
    "fetched": "2026-12-01"
+  },
+  "mandarin-oriental-punta-negra-mallorca": {
+   "rating": 4.5,
+   "reviewCount": 146,
+   "name": "Mandarin Oriental Punta Negra, Mallorca",
+   "fetched": "2026-12-02"
   },
   "mandarin-oriental-qianmen-beijing": {
    "rating": 4.7,
@@ -6870,6 +7878,12 @@
    "name": "Marina Bay Sands Singapore",
    "fetched": "2026-11-25"
   },
+  "marino-ridge": {
+   "rating": 5.0,
+   "reviewCount": 46,
+   "name": "Marino Ridge",
+   "fetched": "2026-12-02"
+  },
   "maroma-belmond-riviera-maya": {
    "rating": 4.7,
    "reviewCount": 748,
@@ -6900,6 +7914,12 @@
    "name": "Mashpi Lodge",
    "fetched": "2026-11-25"
   },
+  "mason-pattaya": {
+   "rating": 4.8,
+   "reviewCount": 999,
+   "name": "MASON PATTAYA",
+   "fetched": "2026-12-02"
+  },
   "masseria-calderisi": {
    "rating": 4.8,
    "reviewCount": 173,
@@ -6924,11 +7944,23 @@
    "name": "Masseria Torre Maizza",
    "fetched": "2026-11-25"
   },
+  "matetsi-victoria-falls": {
+   "rating": 4.8,
+   "reviewCount": 145,
+   "name": "Matetsi Victoria Falls",
+   "fetched": "2026-12-02"
+  },
   "matild-palace-a-luxury-collection-hotel": {
    "rating": 4.8,
    "reviewCount": 1227,
    "name": "Matild Palace, a Luxury Collection Hotel, Budapest",
    "fetched": "2026-11-25"
+  },
+  "matterhorn-focus": {
+   "rating": 4.9,
+   "reviewCount": 641,
+   "name": "Matterhorn FOCUS Design Hotel",
+   "fetched": "2026-12-02"
   },
   "mauna-kea-beach-hotel-hawaii": {
    "rating": 4.6,
@@ -7002,6 +8034,12 @@
    "name": "MGM Macau",
    "fetched": "2026-12-01"
   },
+  "mharo-khet": {
+   "rating": 4.1,
+   "reviewCount": 123,
+   "name": "Mharo Khet",
+   "fetched": "2026-12-02"
+  },
   "mia-resort-nha-trang": {
    "rating": 4.7,
    "reviewCount": 2758,
@@ -7036,7 +8074,7 @@
    "rating": 5.0,
    "reviewCount": 8,
    "name": "Minaret Station Alpine Lodge",
-   "fetched": "2026-12-01"
+   "fetched": "2026-12-02"
   },
   "monaci-delle-terre-nere": {
    "rating": 4.5,
@@ -7128,6 +8166,18 @@
    "name": "Moor Hall Restaurant with Rooms",
    "fetched": "2026-11-25"
   },
+  "morgans-rock-reserve-ecolodge": {
+   "rating": 4.7,
+   "reviewCount": 180,
+   "name": "Morgan's Rock Reserve and Ecolodge",
+   "fetched": "2026-12-02"
+  },
+  "morukuru-family-de-hoop": {
+   "rating": 4.8,
+   "reviewCount": 128,
+   "name": "Morukuru Family De Hoop",
+   "fetched": "2026-12-02"
+  },
   "mount-nelson-belmond-cape-town": {
    "rating": 4.7,
    "reviewCount": 3462,
@@ -7140,17 +8190,41 @@
    "name": "Mr. C Miami Coconut Grove",
    "fetched": "2026-12-01"
   },
+  "mt-mulligan-lodge": {
+   "rating": 5.0,
+   "reviewCount": 72,
+   "name": "Mt Mulligan Lodge",
+   "fetched": "2026-12-02"
+  },
   "museum-hotel-cappadocia": {
    "rating": 4.5,
    "reviewCount": 1473,
    "name": "Museum Hotel",
    "fetched": "2026-11-25"
   },
+  "mwiba-lodge": {
+   "rating": 4.9,
+   "reviewCount": 59,
+   "name": "Mwiba Lodge",
+   "fetched": "2026-12-02"
+  },
   "mykonos-bliss": {
    "rating": 4.8,
    "reviewCount": 211,
    "name": "Mykonos Bliss | Cozy Suites",
    "fetched": "2026-12-01"
+  },
+  "myoken-ishiharaso": {
+   "rating": 4.6,
+   "reviewCount": 640,
+   "name": "Myoken Ishiharaso",
+   "fetched": "2026-12-02"
+  },
+  "naboa-hotel-tulum": {
+   "rating": 4.9,
+   "reviewCount": 112,
+   "name": "NABOA Hotel",
+   "fetched": "2026-12-02"
   },
   "namale-the-fiji-islands-resort-and-spa": {
    "rating": 4.7,
@@ -7224,6 +8298,12 @@
    "name": "Nekajui Peninsula Papagayo, a Ritz-Carlton Reserve",
    "fetched": "2026-11-25"
   },
+  "neuwirt-hotel-wirtshaus": {
+   "rating": 4.6,
+   "reviewCount": 583,
+   "name": "Neuwirt - Hotel & Wirtshaus",
+   "fetched": "2026-12-02"
+  },
   "nihi-sumba": {
    "rating": 4.6,
    "reviewCount": 912,
@@ -7247,6 +8327,12 @@
    "reviewCount": 235,
    "name": "Nine Orchard",
    "fetched": "2026-11-25"
+  },
+  "nine-skies": {
+   "rating": 4.7,
+   "reviewCount": 158,
+   "name": "Nine Skies by Teardrop Hotels",
+   "fetched": "2026-12-02"
   },
   "nishimuraya-honkan-kinosaki": {
    "rating": 4.6,
@@ -7343,6 +8429,12 @@
    "reviewCount": 97,
    "name": "Numo Mykonos",
    "fetched": "2026-12-01"
+  },
+  "nusfjord-village-resort": {
+   "rating": 4.5,
+   "reviewCount": 1410,
+   "name": "Nusfjord Village & Resort",
+   "fetched": "2026-12-02"
   },
   "o2-beach-club-barbados": {
    "rating": 4.5,
@@ -7506,6 +8598,12 @@
    "name": "Origins Luxury Lodge (Floral)",
    "fetched": "2026-12-01"
   },
+  "osteria-sincerita": {
+   "rating": 4.7,
+   "reviewCount": 27,
+   "name": "OSTERIA SINCERITA（オステリアシンチェリータ）",
+   "fetched": "2026-12-02"
+  },
   "otahuna-lodge-christchurch": {
    "rating": 5.0,
    "reviewCount": 82,
@@ -7518,11 +8616,23 @@
    "name": "Our Habitas AlUla",
    "fetched": "2026-12-01"
   },
+  "paac-ciekocinko-hotel-resort-wellness": {
+   "rating": 4.6,
+   "reviewCount": 971,
+   "name": "Pałac CIEKOCINKO Hotel Resort & Wellness",
+   "fetched": "2026-12-02"
+  },
   "pacuare-lodge": {
    "rating": 4.8,
    "reviewCount": 231,
    "name": "Pacuare Lodge by Böëna",
    "fetched": "2026-11-25"
+  },
+  "paiza-lofts": {
+   "rating": 5.0,
+   "reviewCount": 1,
+   "name": "Paiza Lofts",
+   "fetched": "2026-12-02"
   },
   "palace-hotel-tokyo": {
    "rating": 4.5,
@@ -7535,6 +8645,12 @@
    "reviewCount": 92,
    "name": "Palacete Severo",
    "fetched": "2026-12-01"
+  },
+  "palacio-de-los-angeles": {
+   "rating": 4.9,
+   "reviewCount": 226,
+   "name": "Palacio de los Ángeles, a member of The Leading Hotels of the World",
+   "fetched": "2026-12-02"
   },
   "palacio-del-inka-a-luxury-collection-hotel-cusco": {
    "rating": 4.8,
@@ -7560,6 +8676,12 @@
    "name": "Palazzo Albricci Peregrini luxury hotel - key michelin 2026",
    "fetched": "2026-12-01"
   },
+  "palazzo-fiuggi": {
+   "rating": 4.7,
+   "reviewCount": 158,
+   "name": "Palazzo Fiuggi",
+   "fetched": "2026-12-02"
+  },
   "palazzo-margherita": {
    "rating": 4.4,
    "reviewCount": 240,
@@ -7583,6 +8705,12 @@
    "reviewCount": 56,
    "name": "Palazzo Versace Macau",
    "fetched": "2026-11-25"
+  },
+  "palladium-hotel-mykonos": {
+   "rating": 4.8,
+   "reviewCount": 519,
+   "name": "Palladium Boutique Hotel",
+   "fetched": "2026-12-02"
   },
   "palm-heights-grand-cayman": {
    "rating": 4.8,
@@ -7643,6 +8771,12 @@
    "reviewCount": 1917,
    "name": "Park Hyatt Aviara Resort, Golf Club & Spa",
    "fetched": "2026-12-01"
+  },
+  "park-hyatt-aviara-resort-golf-club-spa": {
+   "rating": 4.7,
+   "reviewCount": 1917,
+   "name": "Park Hyatt Aviara Resort, Golf Club & Spa",
+   "fetched": "2026-12-02"
   },
   "park-hyatt-bangkok": {
    "rating": 4.6,
@@ -7721,6 +8855,12 @@
    "reviewCount": 746,
    "name": "Park Hyatt Kyoto",
    "fetched": "2026-11-25"
+  },
+  "park-hyatt-london-river-thames": {
+   "rating": 4.5,
+   "reviewCount": 434,
+   "name": "Park Hyatt London River Thames",
+   "fetched": "2026-12-02"
   },
   "park-hyatt-maldives": {
    "rating": 4.8,
@@ -7956,6 +9096,12 @@
    "name": "The Peninsula Tokyo",
    "fetched": "2026-11-25"
   },
+  "pensione-america": {
+   "rating": 4.9,
+   "reviewCount": 39,
+   "name": "Pensione America",
+   "fetched": "2026-12-02"
+  },
   "peppers-noosa-resort-villas": {
    "rating": 4.2,
    "reviewCount": 1552,
@@ -7979,6 +9125,12 @@
    "reviewCount": 974,
    "name": "Phulay Bay, a Ritz-Carlton Reserve",
    "fetched": "2026-11-25"
+  },
+  "pickering-house-inn": {
+   "rating": 4.8,
+   "reviewCount": 142,
+   "name": "Pickering House Lake Winnipesaukee",
+   "fetched": "2026-12-02"
   },
   "pikaia-lodge-galapagos": {
    "rating": 4.8,
@@ -8034,6 +9186,12 @@
    "name": "Playa Viva",
    "fetched": "2026-11-25"
   },
+  "ponte-vedra-inn-club": {
+   "rating": 4.7,
+   "reviewCount": 1972,
+   "name": "Ponte Vedra Inn & Club",
+   "fetched": "2026-12-02"
+  },
   "poronui-lodge": {
    "rating": 4.9,
    "reviewCount": 38,
@@ -8052,6 +9210,18 @@
    "name": "Portrait Milano Hotel - Lungarno Collection",
    "fetched": "2026-11-25"
   },
+  "posada-ayana": {
+   "rating": 4.9,
+   "reviewCount": 96,
+   "name": "Posada Ayana",
+   "fetched": "2026-12-02"
+  },
+  "post-lech-arlberg": {
+   "rating": 4.5,
+   "reviewCount": 336,
+   "name": "Post Lech Arlberg",
+   "fetched": "2026-12-02"
+  },
   "post-ranch-inn": {
    "rating": 4.6,
    "reviewCount": 497,
@@ -8064,17 +9234,35 @@
    "name": "Posthotel Achenkirch",
    "fetched": "2026-12-01"
   },
+  "pousada-de-lisboa-praca-do-comercio": {
+   "rating": 4.6,
+   "reviewCount": 777,
+   "name": "Pousada Lisboa Praça do Comércio",
+   "fetched": "2026-12-02"
+  },
   "pretty-beach-house": {
    "rating": 4.9,
    "reviewCount": 55,
    "name": "Pretty Beach House",
    "fetched": "2026-11-25"
   },
+  "primland-auberge-resorts-collection": {
+   "rating": 4.7,
+   "reviewCount": 650,
+   "name": "The Lodge at Primland, Auberge Collection",
+   "fetched": "2026-12-02"
+  },
   "princesa-yaiza-lanzarote": {
    "rating": 4.7,
    "reviewCount": 2754,
    "name": "Princesa Yaiza Suite Hotel Resort",
    "fetched": "2026-11-25"
+  },
+  "prospect-berkshires": {
+   "rating": 4.6,
+   "reviewCount": 83,
+   "name": "Prospect Berkshires",
+   "fetched": "2026-12-02"
   },
   "pudong-shangri-la": {
    "rating": 4.4,
@@ -8106,6 +9294,12 @@
    "name": "Pullman Quay Grand Sydney Harbour",
    "fetched": "2026-12-01"
   },
+  "pumphouse-point": {
+   "rating": 4.6,
+   "reviewCount": 327,
+   "name": "Pumphouse Point",
+   "fetched": "2026-12-02"
+  },
   "punta-tragara": {
    "rating": 4.8,
    "reviewCount": 3931,
@@ -8130,11 +9324,23 @@
    "name": "qualia",
    "fetched": "2026-11-25"
   },
+  "quercus": {
+   "rating": 4.9,
+   "reviewCount": 37,
+   "name": "World of Quercus",
+   "fetched": "2026-12-02"
+  },
   "quinta-da-casa-branca": {
    "rating": 4.8,
    "reviewCount": 523,
    "name": "Quinta da Casa Branca",
    "fetched": "2026-12-01"
+  },
+  "quinta-do-paral": {
+   "rating": 4.9,
+   "reviewCount": 114,
+   "name": "Quinta do Paral - The Wine Hotel",
+   "fetched": "2026-12-02"
   },
   "quisisana-resort": {
    "rating": 5.0,
@@ -8183,6 +9389,12 @@
    "reviewCount": 739,
    "name": "Radisson Collection Hotel, Magdalena Plaza Sevilla",
    "fetched": "2026-12-01"
+  },
+  "raes-on-wategos": {
+   "rating": 4.5,
+   "reviewCount": 804,
+   "name": "Raes on Wategos",
+   "fetched": "2026-12-02"
   },
   "raffles-al-areen-palace-bahrain": {
    "rating": 4.8,
@@ -8280,6 +9492,12 @@
    "name": "Raffles Udaipur",
    "fetched": "2026-11-25"
   },
+  "rakkojae-seoul-main-hanok": {
+   "rating": 4.5,
+   "reviewCount": 122,
+   "name": "Rakkojae Seoul Main Hanok",
+   "fetched": "2026-12-02"
+  },
   "rambagh-palace-jaipur": {
    "rating": 4.7,
    "reviewCount": 9092,
@@ -8363,6 +9581,18 @@
    "reviewCount": 27989,
    "name": "Regent Taipei",
    "fetched": "2026-11-25"
+  },
+  "relais-de-la-poste": {
+   "rating": 4.7,
+   "reviewCount": 40,
+   "name": "RELAIS DE LA POSTE",
+   "fetched": "2026-12-02"
+  },
+  "resort-fontes-episcopi": {
+   "rating": 4.8,
+   "reviewCount": 157,
+   "name": "Organic Farm Resort Fontes Episcopi",
+   "fetched": "2026-12-02"
   },
   "riad-kniza-marrakech": {
    "rating": 4.8,
@@ -8532,6 +9762,12 @@
    "name": "Riva Lofts Florence",
    "fetched": "2026-12-01"
   },
+  "riverview-ranch-retreat-western-adventures": {
+   "rating": 4.8,
+   "reviewCount": 49,
+   "name": "Riverview Ranch Retreat & Western Adventures",
+   "fetched": "2026-12-02"
+  },
   "riviera-maya-edition-kanai": {
    "rating": 4.5,
    "reviewCount": 324,
@@ -8585,6 +9821,18 @@
    "reviewCount": 5718,
    "name": "Rome Cavalieri, A Waldorf Astoria Hotel",
    "fetched": "2026-12-01"
+  },
+  "rosemead-house": {
+   "rating": 4.8,
+   "reviewCount": 261,
+   "name": "Rosemead House",
+   "fetched": "2026-12-02"
+  },
+  "roset-hotel-residence": {
+   "rating": 4.8,
+   "reviewCount": 873,
+   "name": "Roset Hotel & Residence",
+   "fetched": "2026-12-02"
   },
   "rosewood-amsterdam": {
    "rating": 4.3,
@@ -8808,6 +10056,12 @@
    "name": "Royal Champagne Hotel & Spa",
    "fetched": "2026-11-25"
   },
+  "royal-evian-resort": {
+   "rating": 4.8,
+   "reviewCount": 1798,
+   "name": "Hôtel Royal, Evian Resort",
+   "fetched": "2026-12-02"
+  },
   "royal-hideaway-corales-suites-tenerife": {
    "rating": 4.9,
    "reviewCount": 854,
@@ -8831,6 +10085,18 @@
    "reviewCount": 551,
    "name": "Royal Palm Beachcomber Luxury",
    "fetched": "2026-11-25"
+  },
+  "ryotei-hanzuiryo": {
+   "rating": 4.6,
+   "reviewCount": 146,
+   "name": "Ryotei Hanzuiryo",
+   "fetched": "2026-12-02"
+  },
+  "sabi-sabi-earth-lodge": {
+   "rating": 4.9,
+   "reviewCount": 187,
+   "name": "Sabi Sabi Earth Lodge",
+   "fetched": "2026-12-02"
   },
   "saffire-freycinet-tasmania": {
    "rating": 4.8,
@@ -8861,6 +10127,12 @@
    "reviewCount": 1475,
    "name": "Saint James Paris",
    "fetched": "2026-11-25"
+  },
+  "sal-salis-ningaloo-reef-safari-camp": {
+   "rating": 4.6,
+   "reviewCount": 103,
+   "name": "Sal Salis Ningaloo Reef",
+   "fetched": "2026-12-02"
   },
   "sala-phuket-mai-khao-beach-resort": {
    "rating": 4.7,
@@ -8958,6 +10230,18 @@
    "name": "Sandy Lane Hotel",
    "fetched": "2026-11-25"
   },
+  "sani-asterias": {
+   "rating": 4.6,
+   "reviewCount": 153,
+   "name": "Sani Asterias",
+   "fetched": "2026-12-02"
+  },
+  "sani-resort": {
+   "rating": 4.7,
+   "reviewCount": 1310,
+   "name": "Sani Club",
+   "fetched": "2026-12-02"
+  },
   "sankara-hotel-yakushima": {
    "rating": 4.8,
    "reviewCount": 414,
@@ -8975,6 +10259,12 @@
    "reviewCount": 861,
    "name": "Santa Caterina Hotel",
    "fetched": "2026-11-25"
+  },
+  "santa-clara-1728": {
+   "rating": 4.8,
+   "reviewCount": 67,
+   "name": "Santa Clara 1728",
+   "fetched": "2026-12-02"
   },
   "santa-marina-mykonos": {
    "rating": 4.5,
@@ -8994,11 +10284,23 @@
    "name": "Santani Wellness Kandy",
    "fetched": "2026-12-01"
   },
+  "sasaab": {
+   "rating": 4.8,
+   "reviewCount": 102,
+   "name": "Sasaab",
+   "fetched": "2026-12-02"
+  },
   "savoy-palace": {
    "rating": 4.7,
    "reviewCount": 2652,
    "name": "Savoy Palace",
    "fetched": "2026-12-01"
+  },
+  "savute-elephant-lodge-a-belmond-safari-botswana": {
+   "rating": 4.7,
+   "reviewCount": 86,
+   "name": "Savute Elephant Lodge, A Belmond Safari, Botswana",
+   "fetched": "2026-12-02"
   },
   "sax-paris-lxr-hotels-resorts": {
    "rating": 4.5,
@@ -9095,6 +10397,18 @@
    "reviewCount": 475,
    "name": "Sekitei",
    "fetched": "2026-11-25"
+  },
+  "sela-chiangmai": {
+   "rating": 4.5,
+   "reviewCount": 149,
+   "name": "SELA",
+   "fetched": "2026-12-02"
+  },
+  "seminary-hill-orchard-cidery": {
+   "rating": 4.6,
+   "reviewCount": 363,
+   "name": "Seminary Hill Orchard & Cidery",
+   "fetched": "2026-12-02"
   },
   "sensei-lanai-four-seasons": {
    "rating": 4.7,
@@ -9204,6 +10518,12 @@
    "name": "Sheraton Fuerteventura Beach, Golf & Spa Resort",
    "fetched": "2026-11-25"
   },
+  "shiguchi": {
+   "rating": 4.7,
+   "reviewCount": 27,
+   "name": "SHIGUCHI - シグチ",
+   "fetched": "2026-12-02"
+  },
   "shinta-mani-angkor-and-bensley-collection": {
    "rating": 4.8,
    "reviewCount": 853,
@@ -9240,11 +10560,23 @@
    "name": "Silky Oaks Lodge, Beckons",
    "fetched": "2026-11-25"
   },
+  "silvan-safari-lodge": {
+   "rating": 5.0,
+   "reviewCount": 117,
+   "name": "Silvan Safari",
+   "fetched": "2026-12-02"
+  },
   "silversands-grenada": {
    "rating": 4.5,
    "reviewCount": 492,
    "name": "Silversands Grand Anse",
    "fetched": "2026-11-25"
+  },
+  "simose-art-garden-villa": {
+   "rating": 4.5,
+   "reviewCount": 164,
+   "name": "Simose Art Garden Villa",
+   "fetched": "2026-12-02"
   },
   "sindhorn-kempinski-hotel-bangkok": {
    "rating": 4.8,
@@ -9288,11 +10620,23 @@
    "name": "Singita Sabora",
    "fetched": "2026-11-25"
   },
+  "singita-sasakwa": {
+   "rating": 4.7,
+   "reviewCount": 161,
+   "name": "Singita Sasakwa",
+   "fetched": "2026-12-02"
+  },
   "singlethread-farm-inn": {
    "rating": 4.6,
    "reviewCount": 778,
    "name": "SingleThread Farm - Restaurant - Inn",
    "fetched": "2026-11-25"
+  },
+  "singureni-manor-equestrian-retreat": {
+   "rating": 4.8,
+   "reviewCount": 770,
+   "name": "Singureni Manor",
+   "fetched": "2026-12-02"
   },
   "siro-one-zaabeel-dubai": {
    "rating": 4.8,
@@ -9426,6 +10770,18 @@
    "name": "Six Senses Zil Pasyon",
    "fetched": "2026-11-25"
   },
+  "sky-tower-at-solaire-resort": {
+   "rating": 4.6,
+   "reviewCount": 15582,
+   "name": "Solaire Resort",
+   "fetched": "2026-12-02"
+  },
+  "skyra-retreat": {
+   "rating": 4.8,
+   "reviewCount": 14,
+   "name": "Skýra Retreat",
+   "fetched": "2026-12-02"
+  },
   "sls-dubai-hotel-residences": {
    "rating": 4.5,
    "reviewCount": 7736,
@@ -9486,6 +10842,12 @@
    "name": "Old Cataract, Aswan",
    "fetched": "2026-11-25"
   },
+  "sofitel-legend-peoples-grand-hotel-xi-an": {
+   "rating": 4.8,
+   "reviewCount": 56,
+   "name": "索菲特传奇酒店",
+   "fetched": "2026-12-02"
+  },
   "sofitel-legend-santa-clara-cartagena": {
    "rating": 4.9,
    "reviewCount": 5287,
@@ -9497,6 +10859,42 @@
    "reviewCount": 6162,
    "name": "Winter Palace Luxor",
    "fetched": "2026-11-25"
+  },
+  "soho-house-amsterdam": {
+   "rating": 4.4,
+   "reviewCount": 1055,
+   "name": "Soho House Amsterdam",
+   "fetched": "2026-12-02"
+  },
+  "soho-house-austin": {
+   "rating": 4.3,
+   "reviewCount": 311,
+   "name": "Soho House Austin",
+   "fetched": "2026-12-02"
+  },
+  "soho-house-holloway": {
+   "rating": 4.3,
+   "reviewCount": 146,
+   "name": "Soho House Holloway",
+   "fetched": "2026-12-02"
+  },
+  "soho-house-nashville": {
+   "rating": 4.4,
+   "reviewCount": 233,
+   "name": "Soho House Nashville",
+   "fetched": "2026-12-02"
+  },
+  "soho-house-paris": {
+   "rating": 4.2,
+   "reviewCount": 652,
+   "name": "Soho House Paris",
+   "fetched": "2026-12-02"
+  },
+  "sola-boutique-hotel": {
+   "rating": 4.9,
+   "reviewCount": 247,
+   "name": "Sola boutique hotel",
+   "fetched": "2026-12-02"
   },
   "solage-auberge-collection": {
    "rating": 4.7,
@@ -9564,11 +10962,29 @@
    "name": "Sonnenalp Resort",
    "fetched": "2026-11-25"
   },
+  "sonora-resort-relais-chateaux": {
+   "rating": 4.8,
+   "reviewCount": 151,
+   "name": "Sonora Resort | Relais & Châteaux",
+   "fetched": "2026-12-02"
+  },
   "soori-bali": {
    "rating": 4.7,
    "reviewCount": 579,
    "name": "Soori Bali",
    "fetched": "2026-11-25"
+  },
+  "soori-penang": {
+   "rating": 4.8,
+   "reviewCount": 19,
+   "name": "Soori Penang",
+   "fetched": "2026-12-02"
+  },
+  "southall-farm-and-inn": {
+   "rating": 4.4,
+   "reviewCount": 400,
+   "name": "Southall Farm & Inn",
+   "fetched": "2026-12-02"
   },
   "sowaka-kyoto": {
    "rating": 4.7,
@@ -9581,6 +10997,12 @@
    "reviewCount": 1416,
    "name": "Spa & GolfResort Weimarer Land",
    "fetched": "2026-11-25"
+  },
+  "spa-resort-bachmair-weiach": {
+   "rating": 4.6,
+   "reviewCount": 854,
+   "name": "Spa & Resort Bachmair Weißach",
+   "fetched": "2026-12-02"
   },
   "spatia-comporta": {
    "rating": 4.6,
@@ -9714,11 +11136,29 @@
    "name": "STAGE 12 - Hotel by Penz",
    "fetched": "2026-12-01"
   },
+  "star-tower-studio-city-macao": {
+   "rating": 4.0,
+   "reviewCount": 1,
+   "name": "Star Tower",
+   "fetched": "2026-12-02"
+  },
+  "stary-niedzwiedz": {
+   "rating": 4.6,
+   "reviewCount": 242,
+   "name": "Stary Niedzwiedz willa & resto",
+   "fetched": "2026-12-02"
+  },
   "steigenberger-icon-europaischer-hof-baden-baden": {
    "rating": 4.5,
    "reviewCount": 302,
    "name": "Steigenberger Icon Europäischer Hof",
    "fetched": "2026-11-25"
+  },
+  "stein-eriksen-lodge": {
+   "rating": 4.7,
+   "reviewCount": 1727,
+   "name": "Stein Eriksen Lodge Deer Valley",
+   "fetched": "2026-12-02"
   },
   "stillpoint-lodge": {
    "rating": 4.8,
@@ -9731,6 +11171,12 @@
    "reviewCount": 518,
    "name": "Storfjord Hotel",
    "fetched": "2026-11-25"
+  },
+  "strandhaus-spreewald": {
+   "rating": 4.7,
+   "reviewCount": 1123,
+   "name": "STRANDHAUS - Boutique Resort & Spa",
+   "fetched": "2026-12-02"
   },
   "sublime-comporta-portugal": {
    "rating": 4.5,
@@ -9761,6 +11207,18 @@
    "reviewCount": 711,
    "name": "SUJÁN JAWAI Camp",
    "fetched": "2026-11-25"
+  },
+  "sujan-sher-bagh": {
+   "rating": 4.7,
+   "reviewCount": 521,
+   "name": "SUJÁN Sher Bagh, Ranthambhore",
+   "fetched": "2026-12-02"
+  },
+  "sujan-the-serai": {
+   "rating": 4.7,
+   "reviewCount": 839,
+   "name": "SUJÁN The Serai, Jaisalmer",
+   "fetched": "2026-12-02"
   },
   "sundance-resort": {
    "rating": 4.6,
@@ -9906,6 +11364,12 @@
    "name": "Tanah Gajah, a Resort by Hadiprana",
    "fetched": "2026-12-01"
   },
+  "tayuta": {
+   "rating": 4.9,
+   "reviewCount": 51,
+   "name": "TAYUTA",
+   "fetched": "2026-12-02"
+  },
   "telegraphenamt": {
    "rating": 4.5,
    "reviewCount": 511,
@@ -9923,6 +11387,12 @@
    "reviewCount": 411,
    "name": "Tensing Pen Resort",
    "fetched": "2026-12-01"
+  },
+  "teranka-formentera": {
+   "rating": 4.7,
+   "reviewCount": 128,
+   "name": "Teranka Formentera",
+   "fetched": "2026-12-02"
   },
   "terra-dominicata": {
    "rating": 4.8,
@@ -10050,6 +11520,12 @@
    "name": "The Breakers Palm Beach",
    "fetched": "2026-11-25"
   },
+  "the-brecon": {
+   "rating": 4.9,
+   "reviewCount": 165,
+   "name": "The Brecon Adelboden",
+   "fetched": "2026-12-02"
+  },
   "the-burman-hotel": {
    "rating": 4.8,
    "reviewCount": 61,
@@ -10104,6 +11580,12 @@
    "name": "The Carlton, a Rocco Forte hotel",
    "fetched": "2026-11-25"
   },
+  "the-carlton-moscow": {
+   "rating": 4.7,
+   "reviewCount": 3930,
+   "name": "The Carlton, Moscow",
+   "fetched": "2026-12-02"
+  },
   "the-carlyle-new-york": {
    "rating": 4.5,
    "reviewCount": 1263,
@@ -10115,6 +11597,12 @@
    "reviewCount": 305,
    "name": "The Caves Hotel",
    "fetched": "2026-11-25"
+  },
+  "the-celestine-new-orleans": {
+   "rating": 4.4,
+   "reviewCount": 55,
+   "name": "The Celestine",
+   "fetched": "2026-12-02"
   },
   "the-chancery-rosewood": {
    "rating": 4.1,
@@ -10133,6 +11621,12 @@
    "reviewCount": 2835,
    "name": "The Chedi Andermatt",
    "fetched": "2026-11-25"
+  },
+  "the-chedi-lustica-bay": {
+   "rating": 4.8,
+   "reviewCount": 1333,
+   "name": "The Chedi Luštica Bay",
+   "fetched": "2026-12-02"
   },
   "the-chedi-muscat": {
    "rating": 4.6,
@@ -10230,6 +11724,12 @@
    "name": "The Dorchester",
    "fetched": "2026-11-25"
   },
+  "the-douglas": {
+   "rating": 5.0,
+   "reviewCount": 29,
+   "name": "The Douglas Hotel Savannah",
+   "fetched": "2026-12-02"
+  },
   "the-dunlin-auberge-collection": {
    "rating": 4.7,
    "reviewCount": 147,
@@ -10260,6 +11760,12 @@
    "name": "The EVE Hotel Sydney",
    "fetched": "2026-12-01"
   },
+  "the-feathers-hotel-at-woodstock": {
+   "rating": 4.5,
+   "reviewCount": 467,
+   "name": "The Feathers Hotel",
+   "fetched": "2026-12-02"
+  },
   "the-fife-arms": {
    "rating": 4.5,
    "reviewCount": 1327,
@@ -10284,6 +11790,18 @@
    "name": "The Fullerton Bay Hotel Singapore",
    "fetched": "2026-11-25"
   },
+  "the-goring-hotel": {
+   "rating": 4.7,
+   "reviewCount": 1591,
+   "name": "The Goring",
+   "fetched": "2026-12-02"
+  },
+  "the-green-o": {
+   "rating": 4.4,
+   "reviewCount": 48,
+   "name": "The Green O",
+   "fetched": "2026-12-02"
+  },
   "the-greenwich-hotel-new-york": {
    "rating": 4.6,
    "reviewCount": 442,
@@ -10301,6 +11819,12 @@
    "reviewCount": 1538,
    "name": "The Gwen, a Luxury Collection Hotel, Michigan Avenue Chicago",
    "fetched": "2026-12-01"
+  },
+  "the-harper-langham": {
+   "rating": 4.6,
+   "reviewCount": 301,
+   "name": "The Harper",
+   "fetched": "2026-12-02"
   },
   "the-hay-adams-hotel": {
    "rating": 4.6,
@@ -10530,6 +12054,12 @@
    "name": "The Library Samui",
    "fetched": "2026-11-25"
   },
+  "the-lince-braga": {
+   "rating": 4.7,
+   "reviewCount": 183,
+   "name": "The Lince Braga",
+   "fetched": "2026-12-02"
+  },
   "the-lince-santa-clara": {
    "rating": 4.8,
    "reviewCount": 364,
@@ -10571,6 +12101,18 @@
    "reviewCount": 1647,
    "name": "The Lodge at Torrey Pines",
    "fetched": "2026-12-01"
+  },
+  "the-lodge-on-little-st-simons-island": {
+   "rating": 4.8,
+   "reviewCount": 73,
+   "name": "The Lodge on Little St. Simons Island",
+   "fetched": "2026-12-02"
+  },
+  "the-lodge-spa-at-brush-creek-ranch": {
+   "rating": 4.7,
+   "reviewCount": 136,
+   "name": "Lodge & Spa at Brush Creek Ranch",
+   "fetched": "2026-12-02"
   },
   "the-london-edition": {
    "rating": 4.6,
@@ -10620,11 +12162,23 @@
    "name": "The Madrona",
    "fetched": "2026-11-25"
   },
+  "the-manse": {
+   "rating": 4.8,
+   "reviewCount": 23,
+   "name": "The Manse - Luxury Lodge - Hawkes Bay",
+   "fetched": "2026-12-02"
+  },
   "the-mark-new-york": {
    "rating": 4.5,
    "reviewCount": 956,
    "name": "The Mark Hotel",
    "fetched": "2026-11-25"
+  },
+  "the-marlborough-boutique-hotel-vineyard": {
+   "rating": 4.8,
+   "reviewCount": 94,
+   "name": "The Marlborough Boutique Hotel & Vineyard",
+   "fetched": "2026-12-02"
   },
   "the-marquesa-hotel": {
    "rating": 4.8,
@@ -10740,6 +12294,12 @@
    "name": "The Oberoi, Bengaluru",
    "fetched": "2026-11-25"
   },
+  "the-oberoi-grand-kolkata": {
+   "rating": 4.4,
+   "reviewCount": 30266,
+   "name": "The Oberoi Grand, Kolkata",
+   "fetched": "2026-12-02"
+  },
   "the-oberoi-marrakech": {
    "rating": 4.8,
    "reviewCount": 849,
@@ -10763,6 +12323,12 @@
    "reviewCount": 1417,
    "name": "The Oberoi Vanyavilas, Ranthambore",
    "fetched": "2026-12-01"
+  },
+  "the-oberoi-vindhyavilas-wildlife-resort-bandhavgarh": {
+   "rating": 4.8,
+   "reviewCount": 84,
+   "name": "The Oberoi Vindhyavilas, Bandhavgarh",
+   "fetched": "2026-12-02"
   },
   "the-ocean-club-bahamas": {
    "rating": 4.6,
@@ -10890,6 +12456,24 @@
    "name": "The Porter House Hotel Sydney - MGallery Collection",
    "fetched": "2026-12-01"
   },
+  "the-portman-ritz-carlton-shanghai": {
+   "rating": 4.4,
+   "reviewCount": 814,
+   "name": "The Portman Ritz-Carlton, Shanghai",
+   "fetched": "2026-12-02"
+  },
+  "the-potlatch-club-boutique-hotel": {
+   "rating": 4.6,
+   "reviewCount": 54,
+   "name": "The Potlatch Club Boutique Hotel",
+   "fetched": "2026-12-02"
+  },
+  "the-pottinger-hong-kong": {
+   "rating": 4.3,
+   "reviewCount": 353,
+   "name": "The Pottinger Hong Kong",
+   "fetched": "2026-12-02"
+  },
   "the-prince-akatoki-london": {
    "rating": 4.6,
    "reviewCount": 755,
@@ -10908,11 +12492,23 @@
    "name": "The Prospect Hollywood",
    "fetched": "2026-12-01"
   },
+  "the-ranch-at-rock-creek": {
+   "rating": 4.8,
+   "reviewCount": 280,
+   "name": "The Ranch at Rock Creek",
+   "fetched": "2026-12-02"
+  },
   "the-remote-resort": {
    "rating": 4.9,
    "reviewCount": 109,
    "name": "The Remote Resort on Fiji Islands",
    "fetched": "2026-11-25"
+  },
+  "the-reserve-hotel": {
+   "rating": 4.8,
+   "reviewCount": 38,
+   "name": "The Reserve",
+   "fetched": "2026-12-02"
   },
   "the-resort-at-paws-up": {
    "rating": 4.5,
@@ -11051,6 +12647,12 @@
    "reviewCount": 6534,
    "name": "The Ritz-Carlton, Dubai",
    "fetched": "2026-12-01"
+  },
+  "the-ritz-carlton-dubai-international-financial-centre": {
+   "rating": 4.6,
+   "reviewCount": 6857,
+   "name": "The Ritz-Carlton, Dubai International Financial Centre",
+   "fetched": "2026-12-02"
   },
   "the-ritz-carlton-fort-lauderdale": {
    "rating": 4.5,
@@ -11304,6 +12906,18 @@
    "name": "The Royal Crescent Hotel & Spa",
    "fetched": "2026-11-25"
   },
+  "the-royal-hotel": {
+   "rating": 4.7,
+   "reviewCount": 1366,
+   "name": "The Royal Hotel",
+   "fetched": "2026-12-02"
+  },
+  "the-royal-madikwe-luxury-safari-villas": {
+   "rating": 4.9,
+   "reviewCount": 56,
+   "name": "The Royal Madikwe Luxury Safari Villas",
+   "fetched": "2026-12-02"
+  },
   "the-ruma-hotel-and-residences": {
    "rating": 4.6,
    "reviewCount": 2628,
@@ -11321,6 +12935,18 @@
    "reviewCount": 470,
    "name": "The Sanchaya - The Leading Hotels of The World",
    "fetched": "2026-11-25"
+  },
+  "the-sanctuary-at-alba-thermal-springs-spa": {
+   "rating": 4.3,
+   "reviewCount": 9,
+   "name": "The Sanctuary at Alba Thermal Springs & Spa",
+   "fetched": "2026-12-02"
+  },
+  "the-sanctuary-at-kiawah-island-golf-resort": {
+   "rating": 4.6,
+   "reviewCount": 1222,
+   "name": "The Sanctuary at Kiawah Island Golf Resort",
+   "fetched": "2026-12-02"
   },
   "the-sanya-edition": {
    "rating": 4.7,
@@ -11405,6 +13031,12 @@
    "reviewCount": 4732,
    "name": "The St. Regis Abu Dhabi",
    "fetched": "2026-12-01"
+  },
+  "the-st-regis-al-mouj-muscat-resort": {
+   "rating": 4.5,
+   "reviewCount": 1229,
+   "name": "The St. Regis Al Mouj Muscat Resort",
+   "fetched": "2026-12-02"
   },
   "the-st-regis-amman": {
    "rating": 4.6,
@@ -11604,6 +13236,12 @@
    "name": "The St. Regis Toronto",
    "fetched": "2026-12-01"
   },
+  "the-st-regis-venice": {
+   "rating": 4.6,
+   "reviewCount": 1358,
+   "name": "The St. Regis Venice",
+   "fetched": "2026-12-02"
+  },
   "the-st-regis-zhuhai": {
    "rating": 4.3,
    "reviewCount": 75,
@@ -11664,6 +13302,12 @@
    "name": "The Swag",
    "fetched": "2026-11-25"
   },
+  "the-swan-southwold": {
+   "rating": 4.4,
+   "reviewCount": 936,
+   "name": "The Swan Southwold",
+   "fetched": "2026-12-02"
+  },
   "the-taj-mahal-palace-mumbai": {
    "rating": 4.7,
    "reviewCount": 34356,
@@ -11706,6 +13350,12 @@
    "name": "The Twenty Two London",
    "fetched": "2026-11-25"
   },
+  "the-twenty-two-new-york": {
+   "rating": 4.4,
+   "reviewCount": 52,
+   "name": "The Twenty Two New York",
+   "fetched": "2026-12-02"
+  },
   "the-umstead-hotel-and-spa": {
    "rating": 4.6,
    "reviewCount": 2118,
@@ -11723,6 +13373,12 @@
    "reviewCount": 907,
    "name": "Upper House Hong Kong",
    "fetched": "2026-11-25"
+  },
+  "the-veil-hotel": {
+   "rating": 4.3,
+   "reviewCount": 65,
+   "name": "The Veil Hotel Astana",
+   "fetched": "2026-12-02"
   },
   "the-venice-venice-hotel": {
    "rating": 4.4,
@@ -11868,11 +13524,29 @@
    "name": "Tierra Patagonia",
    "fetched": "2026-11-25"
   },
+  "tillingham-winery": {
+   "rating": 4.3,
+   "reviewCount": 383,
+   "name": "Tillingham",
+   "fetched": "2026-12-02"
+  },
   "timbers-kauai-ocean-club-residences": {
    "rating": 4.8,
    "reviewCount": 203,
    "name": "Timbers Kaua‘i - Ocean Club & Residences",
    "fetched": "2026-12-01"
+  },
+  "titilaka-by-andean": {
+   "rating": 4.7,
+   "reviewCount": 364,
+   "name": "Titilaka",
+   "fetched": "2026-12-02"
+  },
+  "tivoli-carvoeiro-algarve-resort": {
+   "rating": 4.5,
+   "reviewCount": 3323,
+   "name": "Tivoli Carvoeiro Algarve Resort",
+   "fetched": "2026-12-02"
   },
   "tivoli-la-caleta-tenerife": {
    "rating": 4.7,
@@ -11928,6 +13602,12 @@
    "name": "Torre del Marqués Hotel Spa & Winery, an SLH Hotel",
    "fetched": "2026-11-25"
   },
+  "torre-di-moravola": {
+   "rating": 4.7,
+   "reviewCount": 25,
+   "name": "Torre di Moravola",
+   "fetched": "2026-12-02"
+  },
   "tortuga-bay-puntacana": {
    "rating": 4.8,
    "reviewCount": 480,
@@ -11964,11 +13644,35 @@
    "name": "Troutbeck",
    "fetched": "2026-12-01"
   },
+  "trump-international-hotel-tower-chicago": {
+   "rating": 3.9,
+   "reviewCount": 3017,
+   "name": "Trump International Hotel & Tower® Chicago",
+   "fetched": "2026-12-02"
+  },
+  "trump-international-hotel-tower-new-york": {
+   "rating": 3.6,
+   "reviewCount": 1118,
+   "name": "Trump International Hotel & Tower New York",
+   "fetched": "2026-12-02"
+  },
   "tschuggen-grand-hotel": {
    "rating": 4.7,
    "reviewCount": 666,
    "name": "Tschuggen Grand Hotel Arosa",
    "fetched": "2026-12-01"
+  },
+  "tsinandali-estate-a-radisson-collection-hotel": {
+   "rating": 4.9,
+   "reviewCount": 3980,
+   "name": "Tsinandali Estate",
+   "fetched": "2026-12-02"
+  },
+  "tsuruko": {
+   "rating": 4.4,
+   "reviewCount": 16,
+   "name": "Tsuruko",
+   "fetched": "2026-12-02"
   },
   "turtle-inn-belize": {
    "rating": 4.7,
@@ -11987,6 +13691,12 @@
    "reviewCount": 111,
    "name": "Twin Farms",
    "fetched": "2026-11-25"
+  },
+  "uma-casa": {
+   "rating": 4.9,
+   "reviewCount": 80,
+   "name": "UMA casa",
+   "fetched": "2026-12-02"
   },
   "umaid-bhawan-palace-jodhpur": {
    "rating": 4.5,
@@ -12024,6 +13734,12 @@
    "name": "Vana Belle, a Luxury Collection Resort, Koh Samui",
    "fetched": "2026-11-25"
   },
+  "vazisubani-estate": {
+   "rating": 4.6,
+   "reviewCount": 360,
+   "name": "Vazisubani Estate",
+   "fetched": "2026-12-02"
+  },
   "velaa-private-island": {
    "rating": 4.8,
    "reviewCount": 241,
@@ -12041,6 +13757,18 @@
    "reviewCount": 160,
    "name": "Verina Astra Hotel",
    "fetched": "2026-12-01"
+  },
+  "version-maquis-citadelle": {
+   "rating": 4.6,
+   "reviewCount": 225,
+   "name": "Hôtel Version Maquis Citadelle",
+   "fetched": "2026-12-02"
+  },
+  "vestige-son-ermita": {
+   "rating": 4.7,
+   "reviewCount": 33,
+   "name": "Vestige Son Ermità",
+   "fetched": "2026-12-02"
   },
   "vetera-matera": {
    "rating": 4.8,
@@ -12089,6 +13817,12 @@
    "reviewCount": 737,
    "name": "Vila Foz Hotel & Spa",
    "fetched": "2026-12-01"
+  },
+  "vila-muhr": {
+   "rating": 5.0,
+   "reviewCount": 49,
+   "name": "VILA MUHR",
+   "fetched": "2026-12-02"
   },
   "vila-vita-parc": {
    "rating": 4.8,
@@ -12174,6 +13908,12 @@
    "name": "Villa Geba",
    "fetched": "2026-12-01"
   },
+  "villa-haute-guais": {
+   "rating": 5.0,
+   "reviewCount": 31,
+   "name": "Haute Guais",
+   "fetched": "2026-12-02"
+  },
   "villa-igiea-a-rocco-forte-hotel": {
    "rating": 4.6,
    "reviewCount": 1819,
@@ -12185,6 +13925,12 @@
    "reviewCount": 37,
    "name": "Villa Julius a Emma P., Luxury Boutique Retreat",
    "fetched": "2026-12-01"
+  },
+  "villa-korta-katarina-winery": {
+   "rating": 4.7,
+   "reviewCount": 344,
+   "name": "Villa Korta Katarina & Winery",
+   "fetched": "2026-12-02"
   },
   "villa-la-coste": {
    "rating": 4.7,
@@ -12227,6 +13973,12 @@
    "reviewCount": 226,
    "name": "Villa Palladio Jaipur",
    "fetched": "2026-12-01"
+  },
+  "villa-rene-lalique": {
+   "rating": 4.9,
+   "reviewCount": 1074,
+   "name": "Villa René Lalique",
+   "fetched": "2026-12-02"
   },
   "villa-san-michele-a-belmond-hotel-florence": {
    "rating": 4.7,
@@ -12504,6 +14256,12 @@
    "name": "Waldorf Astoria Panama",
    "fetched": "2026-12-01"
   },
+  "waldorf-astoria-rabat-sale": {
+   "rating": 4.8,
+   "reviewCount": 191,
+   "name": "Waldorf Astoria Rabat Salé",
+   "fetched": "2026-12-02"
+  },
   "waldorf-astoria-ras-al-khaimah": {
    "rating": 4.7,
    "reviewCount": 6570,
@@ -12521,6 +14279,12 @@
    "reviewCount": 187,
    "name": "Waldorf Astoria Seychelles Platte Island",
    "fetched": "2026-11-25"
+  },
+  "waldorf-astoria-shanghai-qiantan": {
+   "rating": 4.3,
+   "reviewCount": 12,
+   "name": "Waldorf Astoria Shanghai Qiantan",
+   "fetched": "2026-12-02"
   },
   "waldorf-astoria-versailles-trianon-palace": {
    "rating": 4.5,
@@ -12563,6 +14327,12 @@
    "reviewCount": 707,
    "name": "Water Garden Sigiriya",
    "fetched": "2026-12-01"
+  },
+  "weekapaug-inn": {
+   "rating": 4.5,
+   "reviewCount": 290,
+   "name": "Weekapaug Inn",
+   "fetched": "2026-12-02"
   },
   "weissenhaus-private-nature-luxury-resort": {
    "rating": 4.8,
@@ -12642,6 +14412,18 @@
    "name": "Wildflower Farms, Auberge Collection",
    "fetched": "2026-11-25"
   },
+  "winvian": {
+   "rating": 4.6,
+   "reviewCount": 217,
+   "name": "Winvian Farm",
+   "fetched": "2026-12-02"
+  },
+  "wymara-resort-villas-turks-and-caicos": {
+   "rating": 4.7,
+   "reviewCount": 546,
+   "name": "Wymara Resort Turks & Caicos",
+   "fetched": "2026-12-02"
+  },
   "wynn-las-vegas": {
    "rating": 4.7,
    "reviewCount": 66517,
@@ -12664,7 +14446,7 @@
    "rating": 4.8,
    "reviewCount": 18,
    "name": "Xigera Safari Lodge",
-   "fetched": "2026-11-25"
+   "fetched": "2026-12-02"
   },
   "xinalani": {
    "rating": 4.6,
@@ -12676,7 +14458,7 @@
    "rating": 4.8,
    "reviewCount": 4,
    "name": "Xitan Hotel Beijing",
-   "fetched": "2026-11-25"
+   "fetched": "2026-12-02"
   },
   "xv-beacon": {
    "rating": 4.7,
@@ -12689,6 +14471,18 @@
    "reviewCount": 58,
    "name": "Yacht Club at The Boca Raton",
    "fetched": "2026-12-01"
+  },
+  "yanbai-villa-beijing": {
+   "rating": 5.0,
+   "reviewCount": 1,
+   "name": "Beijing Tongbai Mountain Villa",
+   "fetched": "2026-12-02"
+  },
+  "youonejae": {
+   "rating": 4.5,
+   "reviewCount": 62,
+   "name": "You One Jae",
+   "fetched": "2026-12-02"
   },
   "zaborin-niseko": {
    "rating": 4.5,
@@ -12707,6 +14501,12 @@
    "reviewCount": 620,
    "name": "Zannier Bãi San Hô",
    "fetched": "2026-11-25"
+  },
+  "zannier-ile-de-bendor": {
+   "rating": 4.4,
+   "reviewCount": 492,
+   "name": "Zannier Île de Bendor",
+   "fetched": "2026-12-02"
   },
   "zannier-le-chalet": {
    "rating": 4.9,
