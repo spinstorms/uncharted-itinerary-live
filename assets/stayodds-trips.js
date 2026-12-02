@@ -799,7 +799,7 @@
     var tabsHtml = store.trips.map(function (t) {
       var on = trip && trip.id === t.id;
       return '<button type="button" class="tb-trip-pill' + (on ? ' on' : '') + '" data-select-trip="' + esc(t.id) + '">' + esc(t.name) + ' <span class="tb-cnt">' + (t.hotelIds ? t.hotelIds.length : 0) + '</span></button>';
-    }).join('') + '<button type="button" class="tb-trip-new" id="tbNewTripBtn">+ New Trip</button>';
+    }).join('') + (trip ? '<button type="button" class="tb-trip-new" id="tbRenameTripBtn" title="Rename this trip">✎ Rename</button>' : '') + '<button type="button" class="tb-trip-new" id="tbNewTripBtn">+ New Trip</button>';
 
     if (!trip) {
       root.innerHTML =
@@ -1057,6 +1057,18 @@
         render();
       });
     });
+
+    var renameBtn = document.getElementById('tbRenameTripBtn');
+    if (renameBtn && trip) {
+      renameBtn.addEventListener('click', function () {
+        var name = window.prompt('Rename this trip:', trip.name);
+        if (name && name.trim()) {
+          trip.name = name.trim().slice(0, 60);
+          saveStore();
+          render();
+        }
+      });
+    }
 
     function promptNewTrip() {
       var name = window.prompt('Name your trip (e.g. Thailand Island Hopping):');
