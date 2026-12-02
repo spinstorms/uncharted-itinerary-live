@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T20:00:16+00:00",
+ "updatedAt": "2026-12-02T20:03:01+00:00",
  "note": "LiteAPI (Nuitee) hotel photos, licensed for display with bookings. Max 8 per hotel.",
  "matchedByName": [],
  "hotels": {
@@ -6507,6 +6507,27 @@
     {
      "u": "https://static.cupid.travel/hotels/256856908.jpg",
      "c": ""
+    }
+   ]
+  },
+  "andbeyond-phinda-vlei-lodge": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://www.andbeyond.com/wp-content/uploads/sites/5/South-Africa-Phinda-Vlei-Lodge-Aerial-View-of-the-suite-5.jpg",
+     "c": "Suite from above"
+    },
+    {
+     "u": "https://www.andbeyond.com/wp-content/uploads/sites/5/South-Africa-Phinda-Vlei-Lodge-Suite-Private-Pool-editorial-6.jpg",
+     "c": "Suite plunge pool"
+    },
+    {
+     "u": "https://www.andbeyond.com/wp-content/uploads/sites/5/South-Africa-Phinda-Vlei-Lodge-Lounge-Area-9-.jpg",
+     "c": "Lounge"
+    },
+    {
+     "u": "https://www.andbeyond.com/wp-content/uploads/sites/5/South-Africa-Phinda-Vlei-Lodge-firepit-editorial-2.jpg",
+     "c": "Firepit"
     }
    ]
   },
