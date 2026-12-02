@@ -275,3 +275,5 @@ Nothing paid (Tripadvisor, Google ratings) runs on a schedule. Those run only wh
 4. Check budget-Asia workflow run 46800621187.
 
 - 2026-12-02: Play Console — background-location declaration done (video https://youtube.com/shorts/xbHmcVoZcDg) and all 8 pending changes sent to Google for review. Next: closed testing track linked to a Google Group (need group email from Oliver), 12 testers x 14 days, then apply for production.
+
+- 2026-12-02: Added The Langley (Iver), Fairmont Windsor Park (Englefield Green) and Aluka Bingin (Bali, next video) via new `add-named-hotels.yml` (free). Ran `complete-hotels` quick (free LiteAPI/Nuitée photos, pins, guest scores). Oliver approved paid Tripadvisor + Google ratings for these 3 only: new `new-hotels-paid-ratings.yml` (ids input, max 10 calls each; `fetch_google_ratings.py` now has `--only`). Next: Oliver sends his own scores for these 3 to preload.
