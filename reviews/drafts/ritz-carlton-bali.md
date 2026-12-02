@@ -35,7 +35,7 @@ cons:
 
 ## Quick Verdict
 
-The Ritz-Carlton Bali is built on the edge of a 70-metre limestone cliff, and that's its big selling point. You walk through the open-air lobby to a view over the entire resort, then ride a glass lift all the way down, Charlie-and-the-Chocolate-Factory style. It opened in February 2015, so it's newer than the St. Regis next door. It was designed by WATG, with interiors by Bensley-Farnell and landscaping by Belt Collins.
+The Ritz-Carlton Bali is built on the edge of a 70-metre limestone cliff, and that's its big selling point. You walk through the open-air lobby to a view over the entire resort, then ride a glass lift all the way down, Charlie-and-the-Chocolate-Factory style. It opened in February 2015, so it's newer than the St. Regis next door. It was designed by WATG, with landscaping by Belt Collins.
 
 This was my second stay. I prefer it to the St. Regis: the grounds are more beautiful, the beach is calmer and the rooms are better, although both show their age. Our first room had a smell, so we moved to a Pavilion Pool Villa, and I'd happily come back for that villa. The food, though, didn't impress us.
 
