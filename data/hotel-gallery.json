@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T17:34:21+00:00",
+ "updatedAt": "2026-12-02T18:35:18+00:00",
  "note": "LiteAPI (Nuitee) hotel photos, licensed for display with bookings. Max 8 per hotel.",
  "matchedByName": [],
  "hotels": {
@@ -124548,6 +124548,45 @@
     {
      "u": "https://static.cupid.travel/hotels/590873451.jpg",
      "c": ""
+    }
+   ]
+  },
+  "the-wellesley-knightsbridge-a-luxury-collection-hotel-london": {
+   "src": "liteapi",
+   "liteapiId": "lp1c97c",
+   "liteapiName": "Millennium Hotel London Knightsbridge",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/39085415.jpg",
+     "c": "building"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/564104138.jpg",
+     "c": "restaurant"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/564104214.jpg",
+     "c": "restaurant"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/536106592.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/564104217.jpg",
+     "c": "food"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/564104228.jpg",
+     "c": "restaurant"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/536106521.jpg",
+     "c": "hotel room"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/564104231.jpg",
+     "c": "breakfast buffet"
     }
    ]
   },
