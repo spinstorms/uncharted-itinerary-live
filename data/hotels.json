@@ -1,6 +1,50 @@
 {
-  "updatedAt": "2026-11-21T18:57:13Z",
+  "updatedAt": "2026-12-02T19:21:22Z",
   "hotels": [
+    {
+      "videoId": "5H-BBvM9O70",
+      "inLiveFeed": true,
+      "visitedByUs": true,
+      "coverageType": "Full Review",
+      "tier": "first_hand_verified",
+      "reviewedDate": "2026-07-05",
+      "thumbnail": "https://i.ytimg.com/vi/5H-BBvM9O70/hqdefault.jpg",
+      "bookingUrl": "https://www.booking.com/searchresults.html?ss=Aluka+Bingin",
+      "bookingLinks": [
+        {
+          "channelType": "ota_affiliate",
+          "partnerName": "Booking.com",
+          "url": "https://www.booking.com/searchresults.html?ss=Aluka+Bingin",
+          "priority": 1
+        }
+      ],
+      "shorts": [],
+      "verifiedGuest": null,
+      "editorialRatings": [],
+      "youtubeReviews": [],
+      "officialAwards": [],
+      "redFlags": [],
+      "name": "Aluka Bingin",
+      "location": "Bingin, Bali",
+      "country": "Indonesia",
+      "region": "Bali & Indonesia",
+      "lat": -8.8129619,
+      "lng": 115.1131471,
+      "brand": "Boutique",
+      "priceRange": "£150–£170/night",
+      "scores": {
+        "rooms": 4,
+        "grounds": 3,
+        "food": null,
+        "service": 4,
+        "value": 5
+      },
+      "overall": 4.0,
+      "verdict": "Beautiful, very large private villas in Bingin: a villa stay rather than a hotel, with no restaurant or grounds, but brilliant value in one of Bali's most fun areas.",
+      "standout": "Huge villas and a great Bingin location, with cafés, restaurants and pools on the doorstep",
+      "watchOut": "No restaurant or hotel grounds, so plan to eat out in Bingin",
+      "id": "aluka-bingin"
+    },
     {
       "id": "taaktana-labuan-bajo",
       "name": "TA'AKTANA, a Luxury Collection Resort & Spa",
