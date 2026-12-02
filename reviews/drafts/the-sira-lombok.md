@@ -4,9 +4,9 @@ hotel_name: "The Sira, a Luxury Collection Resort & Spa"
 stayodds_slug: the-sira-lombok
 destination: "Sire Beach, Lombok, Indonesia"
 country: "Indonesia"
-stay_dates: "[CONFIRM: Month Year, e.g. February 2026]"
+stay_dates: "Early June 2025"
 nights_stayed: "5 nights"
-room_booked: "A sea-view room on the fifth floor of the main building, then a one-bedroom pool villa by the beach. Booked with Marriott Bonvoy points [CONFIRM: did the villa come from a nightly upgrade award, points or cash?]"
+room_booked: "The whole stay was booked with Marriott Bonvoy points. We started in a sea-view room on the fifth floor, and later moved to a one-bedroom pool villa as a free status upgrade, which we had to ask for more than once."
 paid_or_hosted: "Self-funded"
 youtube_video_id: "dR55gdbs_zo"
 published_date: "2026-12-02"
@@ -22,7 +22,7 @@ scores:
 logistics:
   transfer: "We came over from the Gili Islands. The nearest port is about 15 minutes away, and a private boat can collect you from the hotel's beach. That costs more than the public boats, but it means you can stay on Gili T for dinner and come back at 8pm, after the last public boat. The hotel runs its own transport too, but it is very expensive."
   beach_and_water: "A long, easy sandy beach with a strip of grass and palms along the top. There's no coral underfoot where you walk, but you reach some once you swim out. The waves were stronger than at the Gilis on most of our days, so the pools did more of the work."
-  wifi_and_work: "[CONFIRM FROM STAY NOTES: Wi-Fi in the room, villa and by the pool]"
+  wifi_and_work: "Good Wi-Fi everywhere we went: in the room, the villa, the restaurants and by the pools. The open-air lobby pavilion and the villa gazebo are both nice places to work."
   best_for: "Couples using Marriott points who want a beach villa and a real breakfast, especially as the last stop of a longer Asia trip"
   skip_if: "You want calm swimming in the sea every day, nightlife on the doorstep, or cheap dinners at the hotel"
 pros:
@@ -51,9 +51,9 @@ The arrival itself is a proper moment. You walk up steps lined with sculptures a
 
 ## Value
 
-This is where The Sira really scores. Because it's a newer Marriott property, we booked with Bonvoy points. You can move those across from American Express and other cards, and Marriott regularly runs sales on bought points. A week works out at roughly £700, or about $900, which is very good value for a hotel of this standard with breakfast this good.
+This is where The Sira really scores. Because it's a newer Marriott property, we booked the whole stay with Bonvoy points. You can move those across from American Express and other cards, and Marriott regularly runs sales on bought points. A week works out at roughly £700, or about $900, which is very good value for a hotel of this standard with breakfast this good.
 
-In cash, the main-building rooms were roughly £200–£300 a night when we stayed, and the villas around £500. Platinum Elite members and above may get breakfast thrown in, and nightly upgrade awards are worth trying for a villa.
+The villa wasn't part of the booking. It was a free upgrade thanks to my Bonvoy status, and only after I'd asked several times, so don't be shy about asking. In cash, the main-building rooms were roughly £200–£300 a night when we stayed, and the villas around £500. Platinum Elite members and above may get breakfast thrown in, and nightly upgrade awards are worth trying for a villa.
 
 The one catch is everything else. Lunch, dinner and hotel transport are all expensive, so budget for that rather than be surprised by it.
 
@@ -73,7 +73,7 @@ The beach is long and easy to walk, with grass and palm trees along the top, toi
 
 The grounds are beautiful. They're not on the scale of a Four Seasons or Phulay Bay, but they're bigger than many hotels. At the top end there's a three-bedroom presidential suite with its own large pool on the roof.
 
-[CONFIRM FROM STAY NOTES: gym and spa, if you used them]
+We didn't use the gym; it's tucked away around a corner, a little out of the way. When we stayed in June 2025 the spa was quite limited: massage and treatment rooms, but no water facilities. Marriott's website now lists a vitality pool and a sauna as well, so the spa has probably improved a lot since our visit.
 
 ## Food & Dining
 
