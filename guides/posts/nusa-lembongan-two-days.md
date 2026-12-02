@@ -45,4 +45,4 @@ For a front-row ocean feel without a luxury price, Novi recommends **Indigo Blue
 
 ## Lembongan or Penida?
 
-If you want a relaxing island, choose Lembongan. Penida has the famous viewpoints, but it's much bigger, with bad roads and huge staircases. See our [honest Nusa Penida guide](../nusa-penida-guide/).
+If you want a relaxing island, choose Lembongan. Penida has the famous viewpoints, but it's much bigger, with bad roads and huge staircases. See our [honest Nusa Penida guide](/guides/nusa-penida-guide/).
