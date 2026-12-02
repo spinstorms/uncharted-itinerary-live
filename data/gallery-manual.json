@@ -238,7 +238,9 @@
     "domaine-de-rochevilaine": "https://www.domainerochevilaine.com/_novaimg/4239155-1326323_0_0_4800_3202_1400_934.jpg",
     "jivana-miyakojima": "https://www.jivana-miyako.com/wp-content/themes/jivana-miyako/assets/media/images/front-page/villas-feature.webp",
     "mauritzhof-hotel-munster": "https://www.mauritzhof.de/assets/1_Mauritzhof_Hotel_Hero_Zimmer-2.jpg",
-    "hotel-biaclyn-hakodate": "https://www.biaclyn.com/wp/wp-content/themes/biaclyn/assets/img/home/mv/pc01.webp"
+    "hotel-biaclyn-hakodate": "https://www.biaclyn.com/wp/wp-content/themes/biaclyn/assets/img/home/mv/pc01.webp",
+    "the-barai": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1679746.jpg",
+    "six-senses-london": "https://media.sixsenses.com/B60H3R33/at/jfp8fhnjrb7pwxvc3tnc6t/Exterior_Host.jpg?format=webp&width=1600"
   },
   "galleries": {
     "aluka-bingin": [
@@ -273,6 +275,74 @@
       {
         "u": "https://images.squarespace-cdn.com/content/v1/687e6c66a42edc2a08066908/10596d75-96e1-4a03-8c5a-7de90d36d27c/03.jpg?format=1500w",
         "c": "reception"
+      }
+    ],
+    "the-barai": [
+      {
+        "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1679746.jpg",
+        "c": "Gardens"
+      },
+      {
+        "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1679369.jpg",
+        "c": "Lobby lounge"
+      },
+      {
+        "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1679368.jpg",
+        "c": "Suite terrace"
+      },
+      {
+        "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1679359.jpg",
+        "c": "Suite"
+      },
+      {
+        "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1679356.jpg",
+        "c": "Bedroom"
+      },
+      {
+        "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1679367.jpg",
+        "c": "Living area"
+      },
+      {
+        "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1679752.jpg",
+        "c": "Spa corridor"
+      },
+      {
+        "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1679749.jpg",
+        "c": "Restaurant"
+      }
+    ],
+    "six-senses-london": [
+      {
+        "u": "https://media.sixsenses.com/B60H3R33/at/jfp8fhnjrb7pwxvc3tnc6t/Exterior_Host.jpg?format=webp&width=1600",
+        "c": "The Whiteley"
+      },
+      {
+        "u": "https://media.sixsenses.com/B60H3R33/at/kknq7smv3hh3vqk4nm47545/Courtyard.jpg?format=webp&width=1600",
+        "c": "Courtyard"
+      },
+      {
+        "u": "https://media.sixsenses.com/B60H3R33/at/mfrwpvnk9qw65wc344kjjp/Pool.jpg?format=webp&width=1600",
+        "c": "Pool"
+      },
+      {
+        "u": "https://media.sixsenses.com/B60H3R33/at/wbgfk9rn9pczjnfhb66mr69/Premier_Terrace_Room_View.jpg?format=webp&width=1600",
+        "c": "Premier Terrace Room"
+      },
+      {
+        "u": "https://media.sixsenses.com/B60H3R33/at/rqhvphrv94j6tmmrf285f88/Westbourne_Suite_Living_Room.jpg?format=webp&width=1600",
+        "c": "Westbourne Suite"
+      },
+      {
+        "u": "https://media.sixsenses.com/B60H3R33/at/7w86jg3ccqmwhtqgfk9qhq/Whiteley_Suite_Living_Room_Wide.jpg?format=webp&width=1600",
+        "c": "Whiteley Suite"
+      },
+      {
+        "u": "https://media.sixsenses.com/B60H3R33/at/gwtqk7wc6jgnbz5hwfftgtkz/Whiteley_s_Kitchen_Open_Kitchen_Host.jpg?format=webp&width=1600",
+        "c": "Whiteley's Kitchen"
+      },
+      {
+        "u": "https://media.sixsenses.com/B60H3R33/at/m59f9b7tpzqx4zmqqbw593t/Whiteley_s_Bar_Interiors.jpg?format=webp&width=1600",
+        "c": "Whiteley's Bar"
       }
     ]
   }
