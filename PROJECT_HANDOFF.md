@@ -260,3 +260,16 @@ Nothing paid (Tripadvisor, Google ratings) runs on a schedule. Those run only wh
 2. **App Store Connect `1.0.1` Review:** Build `611987fa-38a3-4bc0-99e2-883f059a9953` (`1.0.1`, runtime `1.0.1` with `expo-updates` enabled) + sRGB Creative Assets + 12-language "What's New" copy are ready; latest dual-platform OTA delivers all Dec 1 UI & data updates automatically to both TestFlight/App Store `1.0.1` (iOS) and `1.0.1` (Android).
 3. **Owner decisions still pending:** `Aman Villas at Nusa Dua` (no longer on aman.com); Android 3D globe (requires Mapbox/MapLibre + new native build vs flat Google Maps).
 4. **Design canvases (claude.ai artifacts):** website mock-ups `1SjmSiVNvSTj3ouzHugpsn`, promo visuals `8r9dJbEoqHhYFBoPM5rKbL`.
+
+## 2 Dec 2026 — app 1.2.0 and website
+
+**Done**
+1. Supabase: `trip_spaces` table + `space_get` / `space_put` functions (`supabase/migrations/003_trip_spaces.sql`), applied in the SQL editor and tested (wrong key refused, table closed to the public).
+2. Website: shared-trip page `stayodds-src/join/index.html` → published at `stayodds.com/join?c=..&k=..` by `build_stayodds_domain.py` (shows the trip's hotels with StayOdds scores from `share-facts.json`, "Open in the StayOdds app", store links).
+3. App 1.2.0 (stayscore-app `c32a8ad`, branch `app-duo-foldables-and-website-parity`): best odds near you (Home, widgets incl. CarPlay/StandBy, Watch, nearby alerts on iOS and Android), watch face complications, sync between devices and shared trips, welcome tour, rating prompt, accessibility labels. Details in the app repo's `CLAUDE_HANDOVER.md`. EAS builds started 2 Dec ~04:00 (iOS auto-submits to TestFlight).
+
+**Left**
+1. Play Console background-location declaration (Android nearby alerts) before 1.2.0 Play review.
+2. Website "best near you" on the map page (location) to match the app.
+3. Store listings in 11 languages.
+4. Check budget-Asia workflow run 46800621187.

@@ -444,6 +444,12 @@ def main() -> None:
     )
     write_compare_alias_redirect(DIST)
 
+    # Shared-trip page (stayodds.com/join?c=..&k=..): opens a trip someone shared from the app
+    join_src = SRC_TEMPLATES / "join" / "index.html"
+    if join_src.is_file():
+        (DIST / "join").mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(join_src, DIST / "join" / "index.html")
+
     for section in ("hotels", "brands"):
         sec_dir = DIST / section
         sec_dir.mkdir(parents=True, exist_ok=True)
