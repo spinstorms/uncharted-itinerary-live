@@ -147,34 +147,81 @@ Deno.serve(async (req: Request) => {
     }
 
     const raw = await apiRes.json();
-    const rates: Record<
-      string,
-      { total: number; perNight: number; currency: string; nights: number; refundable: boolean }
-    > = {};
+    // For each hotel: every offer's ALL-IN price = what you pay online + taxes and fees charged at the hotel
+    // (resort fee, city tax). The cheapest all-in offer is the headline price; the cheapest refundable one is
+    // shown as "flexible from". Older app versions read total / perNight / refundable, which stay all-in.
+    type Offer = {
+      allIn: number;
+      /** the public price (LiteAPI's suggested selling price, what booking sites show) + pay-at-hotel fees */
+      publicAllIn: number;
+      prepaid: number;
+      payAtHotel: number;
+      fees: { name: string; amount: number }[];
+      room: string;
+      board: string;
+      refundable: boolean;
+    };
+    const rates: Record<string, Record<string, unknown>> = {};
 
     for (const row of raw?.data || []) {
       const hid = String(row?.hotelId || "");
       if (!hid) continue;
-      let bestTotal: number | null = null;
-      let refundable = false;
+      const offers: Offer[] = [];
       for (const rt of row?.roomTypes || []) {
-        const amt = Number(rt?.offerRetailRate?.amount);
-        if (Number.isFinite(amt) && amt > 0) {
-          if (bestTotal == null || amt < bestTotal) {
-            bestTotal = amt;
-            refundable = String(rt?.rates?.[0]?.cancellationPolicies?.refundableTag || "").toUpperCase() === "RFN";
+        const prepaid = Number(rt?.offerRetailRate?.amount);
+        if (!Number.isFinite(prepaid) || prepaid <= 0) continue;
+        const r0 = rt?.rates?.[0] || {};
+        const fees: { name: string; amount: number }[] = [];
+        let payAtHotel = 0;
+        for (const tx of r0?.retailRate?.taxesAndFees || []) {
+          const amt = Number(tx?.amount);
+          if (!tx?.included && Number.isFinite(amt) && amt > 0) {
+            // LiteAPI gives these in the hotel's currency when it differs; only add amounts in ours
+            if (!tx?.currency || String(tx.currency).toUpperCase() === currency) {
+              payAtHotel += amt;
+              fees.push({ name: String(tx?.description || "Taxes and fees"), amount: Math.round(amt) });
+            }
           }
         }
+        const sspRaw = r0?.retailRate?.suggestedSellingPrice;
+        const ssp = Number(Array.isArray(sspRaw) ? sspRaw?.[0]?.amount : sspRaw?.amount ?? sspRaw);
+        const publicPrice = Number.isFinite(ssp) && ssp > prepaid ? ssp : prepaid;
+        offers.push({
+          allIn: prepaid + payAtHotel,
+          publicAllIn: publicPrice + payAtHotel,
+          prepaid,
+          payAtHotel,
+          fees,
+          room: String(r0?.name || ""),
+          board: String(r0?.boardName || ""),
+          refundable: String(r0?.cancellationPolicies?.refundableTag || "").toUpperCase() === "RFN",
+        });
       }
-      if (bestTotal != null) {
-        rates[hid] = {
-          total: Math.round(bestTotal),
-          perNight: Math.round(bestTotal / nights),
-          currency,
-          nights,
-          refundable,
-        };
-      }
+      if (!offers.length) continue;
+      offers.sort((a, b) => a.publicAllIn - b.publicAllIn);
+      const best = offers[0];
+      const lowestWholesale = Math.min(...offers.map((o) => o.allIn));
+      const flex = offers.find((o) => o.refundable);
+      const withBreakfast = offers.find((o) => /breakfast|half board|full board|all inclusive/i.test(o.board));
+      rates[hid] = {
+        // headline = public price incl. fees paid at the hotel, so it matches what booking sites show
+        total: Math.round(best.publicAllIn),
+        perNight: Math.round(best.publicAllIn / nights),
+        currency,
+        nights,
+        refundable: best.refundable,
+        prepaid: Math.round(best.publicAllIn - best.payAtHotel),
+        lowestWholesale: Math.round(lowestWholesale),
+        payAtHotel: Math.round(best.payAtHotel),
+        fees: best.fees,
+        room: best.room,
+        board: best.board,
+        offers: offers.length,
+        flexibleTotal: flex ? Math.round(flex.publicAllIn) : null,
+        flexibleRoom: flex ? flex.room : null,
+        breakfastTotal: withBreakfast ? Math.round(withBreakfast.publicAllIn) : null,
+        source: "LiteAPI (Nuitée) live rates",
+      };
     }
 
     const payload = {
