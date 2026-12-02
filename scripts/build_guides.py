@@ -1,0 +1,108 @@
+#!/usr/bin/env python3
+"""Build long-form travel guides from guides/posts/*.md into guides/<slug>/index.html and a /guides/ hub.
+
+Frontmatter: slug, title, summary, youtube_video_id, published_date, updated_date, kicker (e.g. "Bali travel guide").
+Body: Markdown (same subset as the reviews). Written only from Oliver & Novi's own videos.
+"""
+from __future__ import annotations
+
+import html
+import json
+import sys
+from datetime import datetime, timezone
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from build_reviews import HUB_URL, md_to_html, page_shell, parse_frontmatter  # noqa: E402
+
+ROOT = Path(__file__).resolve().parent.parent
+GUIDES = ROOT / "guides"
+POSTS = GUIDES / "posts"
+
+
+def build_post(md: Path) -> dict:
+    fm, body = parse_frontmatter(md.read_text(encoding="utf-8"))
+    slug = str(fm.get("slug") or md.stem)
+    title = str(fm.get("title") or slug)
+    summary = str(fm.get("summary") or "")
+    kicker = str(fm.get("kicker") or "Travel guide")
+    yt = str(fm.get("youtube_video_id") or "")
+    pub = str(fm.get("published_date") or datetime.now(timezone.utc).strftime("%Y-%m-%d"))
+    upd = str(fm.get("updated_date") or pub)
+    url = f"{HUB_URL}/guides/{slug}/"
+    video = (
+        f'<div class="rev-video-wrap"><iframe src="https://www.youtube-nocookie.com/embed/{html.escape(yt)}" '
+        f'title="{html.escape(title)}" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; '
+        'gyroscope; picture-in-picture" allowfullscreen></iframe></div>'
+        if yt else ""
+    )
+    ld = {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": title,
+        "description": summary,
+        "datePublished": pub,
+        "dateModified": upd,
+        "author": {"@type": "Person", "name": "Oliver (The Uncharted Itinerary)"},
+        "publisher": {"@type": "Organization", "name": "The Uncharted Itinerary", "url": f"{HUB_URL}/"},
+        "url": url,
+    }
+    body_html = f"""
+    <div class="rev-wrap">
+      <div class="rev-card">
+        <span class="faq-kicker is-orange">{html.escape(kicker)}</span>
+        <h1 style="margin:6px 0 10px;font-size:clamp(26px,4vw,38px);line-height:1.18;">{html.escape(title)}</h1>
+        <p style="font-size:15.5px;color:#475569;line-height:1.68;margin:0 0 14px;">{html.escape(summary)}</p>
+        {video}
+      </div>
+      <article class="rev-card rev-prose">
+        {md_to_html(body)}
+        <p style="margin-top:24px;padding-top:16px;border-top:1px solid #e2e8f0;font-size:14px;">
+          More from us: <a href="../">all travel guides &rarr;</a> &middot; <a href="../../reviews/">written hotel reviews &rarr;</a>
+        </p>
+      </article>
+    </div>
+"""
+    out = GUIDES / slug
+    out.mkdir(parents=True, exist_ok=True)
+    (out / "index.html").write_text(
+        page_shell(f"{title} | The Uncharted Itinerary", summary, url, json.dumps(ld, indent=2), body_html, depth=2),
+        encoding="utf-8",
+    )
+    return {"slug": slug, "title": title, "summary": summary, "kicker": kicker, "pub": pub}
+
+
+def build_index(posts: list[dict]) -> None:
+    cards = "".join(
+        f'<a class="rev-stay-card" href="{html.escape(p["slug"])}/"><span style="font-size:12px;font-weight:800;color:#c2410c;">'
+        f'{html.escape(p["kicker"])}</span><strong style="font-size:17px;">{html.escape(p["title"])}</strong>'
+        f'<span style="font-size:14px;color:#475569;line-height:1.55;">{html.escape(p["summary"])}</span></a>'
+        for p in sorted(posts, key=lambda x: x["pub"], reverse=True)
+    )
+    body = f"""
+    <div class="rev-wrap">
+      <div class="rev-card">
+        <span class="faq-kicker is-orange">Travel guides</span>
+        <h1 style="margin:6px 0 10px;font-size:clamp(26px,4vw,38px);">Travel Guides From Our Own Trips</h1>
+        <p style="font-size:15.5px;color:#475569;line-height:1.68;margin:0;">Practical, first-hand guides from the places we've filmed: islands, day trips, flights and city stopovers, with real costs and honest tips.</p>
+      </div>
+      <section class="rev-card"><div class="rev-grid">{cards}</div></section>
+    </div>
+"""
+    ld = {"@context": "https://schema.org", "@type": "CollectionPage", "name": "Travel Guides", "url": f"{HUB_URL}/guides/"}
+    (GUIDES / "index.html").write_text(
+        page_shell("Travel Guides From Our Own Trips | The Uncharted Itinerary",
+                   "First-hand travel guides from The Uncharted Itinerary's own trips.",
+                   f"{HUB_URL}/guides/", json.dumps(ld), body, depth=1),
+        encoding="utf-8",
+    )
+
+
+def main() -> None:
+    posts = [build_post(p) for p in sorted(POSTS.glob("*.md"))]
+    build_index(posts)
+    print(f"Built /guides/ hub + {len(posts)} guide(s)")
+
+
+if __name__ == "__main__":
+    main()
