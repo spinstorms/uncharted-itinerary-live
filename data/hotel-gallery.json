@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T19:41:50+00:00",
+ "updatedAt": "2026-12-02T19:56:19+00:00",
  "note": "LiteAPI (Nuitee) hotel photos, licensed for display with bookings. Max 8 per hotel.",
  "matchedByName": [],
  "hotels": {
@@ -11552,6 +11552,43 @@
     }
    ]
   },
+  "beach-plum-farm-cottages": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1307755.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1307756.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1307757.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1307758.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1307759.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1307760.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1307761.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1307762.jpg",
+     "c": ""
+    }
+   ]
+  },
   "beaches-turks-and-caicos": {
    "src": "liteapi",
    "liteapiId": "lp34db8",
@@ -11821,6 +11858,43 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/ex_9d3e880c_z.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "bellagio-hotel-casino": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1350977.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1350978.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1350979.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1350980.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1350981.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1350982.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1350983.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1350984.jpg",
      "c": ""
     }
    ]
@@ -21957,6 +22031,43 @@
     }
    ]
   },
+  "cheval-old-town-chambers": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1625625.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1625612.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1625610.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1625619.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1625618.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1625620.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1625609.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1625611.jpg",
+     "c": ""
+    }
+   ]
+  },
   "chewton-glen-hotel": {
    "src": "liteapi",
    "liteapiId": "lp655a5a38",
@@ -22577,6 +22688,43 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/304495011.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "cleveland-s-fidelity-hotel": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1476669.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1476675.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1476673.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1476671.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1476670.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1476666.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1476667.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1476668.jpg",
      "c": ""
     }
    ]
@@ -29289,6 +29437,43 @@
     }
    ]
   },
+  "eau-palm-beach-resort-spa": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1671398.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1671399.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1671400.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1671401.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1671404.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1646925.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1646933.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1646927.jpg",
+     "c": ""
+    }
+   ]
+  },
   "eclipse-at-half-moon-jamaica": {
    "src": "liteapi",
    "liteapiId": "lp34ce1",
@@ -30435,6 +30620,43 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/ex_4c44cdcd_z.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "en-hotel": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1411753.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1411754.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1411755.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1704806.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1411756.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1411757.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1411758.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1411759.jpg",
      "c": ""
     }
    ]
@@ -40333,6 +40555,43 @@
     }
    ]
   },
+  "genieer-romantikhotel-das-schiff": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1403671.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1403672.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1403673.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1403674.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1403675.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1403676.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1403677.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1403678.jpg",
+     "c": ""
+    }
+   ]
+  },
   "genji-kyoto": {
    "src": "liteapi",
    "liteapiId": "lp6557c7de",
@@ -47221,6 +47480,43 @@
     {
      "u": "https://static.cupid.travel/hotels/546833782.jpg",
      "c": "hotel room"
+    }
+   ]
+  },
+  "hotel-barriere-les-neiges": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1698049.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1698050.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1698064.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1698057.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1698056.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1698051.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1698063.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1698058.jpg",
+     "c": ""
     }
    ]
   },
@@ -57789,6 +58085,43 @@
     }
    ]
   },
+  "intercontinental-osaka": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1506519.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1352721.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1506518.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1506517.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1506520.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1506513.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1506512.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1506511.jpg",
+     "c": ""
+    }
+   ]
+  },
   "intercontinental-phu-quoc": {
    "src": "liteapi",
    "liteapiId": "lpc3368",
@@ -64536,6 +64869,43 @@
     }
    ]
   },
+  "la-posta-vecchia-hotel-ladispoli": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1360734.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1360748.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1360743.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1360737.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1360738.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1360739.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1360745.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1360751.jpg",
+     "c": ""
+    }
+   ]
+  },
   "la-reserve-1785-canggu-adults-only": {
    "src": "liteapi",
    "liteapiId": "lp655897a0",
@@ -70561,6 +70931,43 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/214357889.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "lumiere-with-inspirato": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1093773.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1093774.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1093775.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1093776.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1093777.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1093778.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1093779.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1093780.jpg",
      "c": ""
     }
    ]
@@ -79363,6 +79770,43 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/205944448.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "nobnocket-boutique-inn": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1643333.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1068757.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1643331.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1068758.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1068759.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1643332.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1643329.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1068761.jpg",
      "c": ""
     }
    ]
@@ -94655,6 +95099,43 @@
     }
    ]
   },
+  "royal-evian-resort": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1337913.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1665548.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1665547.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1665546.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1405172.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1405173.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1405174.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1405175.jpg",
+     "c": ""
+    }
+   ]
+  },
   "royal-hainaut": {
    "src": "liteapi",
    "liteapiId": "lp1c548d",
@@ -98672,6 +99153,43 @@
     }
    ]
   },
+  "shanghai-jianyeli-capella-hotel": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1638456.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1638455.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1638457.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1638458.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1638459.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1638460.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1638461.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1638462.jpg",
+     "c": ""
+    }
+   ]
+  },
   "shangri-la-bangkok": {
    "src": "liteapi",
    "liteapiId": "lp1c0bc",
@@ -99998,6 +100516,43 @@
     }
    ]
   },
+  "silvan-safari-lodge": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1463384.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1463385.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1636117.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1636124.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1636123.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1463391.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1636115.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1636122.jpg",
+     "c": ""
+    }
+   ]
+  },
   "silversands-grenada": {
    "src": "liteapi",
    "liteapiId": "lp18cf53",
@@ -100306,6 +100861,43 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/ex_daeaaef3_z.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "six-senses-bhutan": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1252612.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1252613.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1252616.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1252615.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1252666.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1252667.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1252665.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1252617.jpg",
      "c": ""
     }
    ]
@@ -101829,6 +102421,43 @@
     }
    ]
   },
+  "sofitel-legend-peoples-grand-hotel-xi-an": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1706175.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1706176.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1706177.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1706178.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1706179.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1706180.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1706181.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1706182.jpg",
+     "c": ""
+    }
+   ]
+  },
   "sofitel-legend-santa-clara-cartagena": {
    "src": "liteapi",
    "liteapiId": "lp1e6b6",
@@ -102566,6 +103195,43 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/426408136.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "sonora-resort-relais-chateaux": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1477667.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1477668.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1477669.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1477670.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1477671.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1477672.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1477673.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1477674.jpg",
      "c": ""
     }
    ]
@@ -106119,6 +106785,43 @@
     }
    ]
   },
+  "tayuta": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1505803.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1505802.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1505812.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1505801.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1505804.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1505805.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1505806.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1505807.jpg",
+     "c": ""
+    }
+   ]
+  },
   "telegraphenamt": {
    "src": "liteapi",
    "liteapiId": "lp656c488e",
@@ -108999,6 +109702,43 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/450979247.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "the-collective-at-woolsery": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1420659.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1420658.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1355168.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1355169.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1355170.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1355171.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1355172.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1355173.jpg",
      "c": ""
     }
    ]
@@ -115613,6 +116353,43 @@
     }
    ]
   },
+  "the-oberoi-vindhyavilas-wildlife-resort-bandhavgarh": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1530881.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1530882.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1530883.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1530884.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1530885.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1530886.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1530887.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1530888.jpg",
+     "c": ""
+    }
+   ]
+  },
   "the-ocean-club-bahamas": {
    "src": "liteapi",
    "liteapiId": "lp22731",
@@ -116623,6 +117400,43 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/365062193.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "the-pinnacle-kigali": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1589460.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1589461.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1589463.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1589464.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1589465.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1589470.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1589471.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1589473.jpg",
      "c": ""
     }
    ]
@@ -121942,6 +122756,43 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/ex_a0ef47cb_z.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "the-st-regis-dubai-the-palm": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1468551.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1468553.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1468567.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1468552.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1468554.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1468555.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1468556.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1468557.jpg",
      "c": ""
     }
    ]
