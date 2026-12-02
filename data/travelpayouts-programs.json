@@ -1,16 +1,61 @@
 {
-  "updated": "2026-12-02T21:42:43+00:00",
+  "updated": "2026-12-02T21:58:31+00:00",
   "how": "Affiliate link = https://tp.media/r?marker&trs&p&campaign_id + &u=<url-encoded target URL>",
-  "programs": {},
-  "notJoined": {
-    "booking": "HTTP Error 401: Unauthorized",
-    "agoda": "HTTP Error 401: Unauthorized",
-    "expedia": "HTTP Error 401: Unauthorized",
-    "hotels": "HTTP Error 401: Unauthorized",
-    "trip": "HTTP Error 401: Unauthorized",
-    "klook": "HTTP Error 401: Unauthorized",
-    "getyourguide": "HTTP Error 401: Unauthorized",
-    "airalo": "HTTP Error 401: Unauthorized",
-    "kiwitaxi": "HTTP Error 401: Unauthorized"
-  }
+  "programs": {
+    "booking": {
+      "marker": "809581",
+      "trs": "604747",
+      "p": "2076",
+      "campaign_id": "84"
+    },
+    "agoda": {
+      "marker": "809581",
+      "trs": "604747",
+      "p": "2854",
+      "campaign_id": "104"
+    },
+    "expedia": {
+      "marker": "809581",
+      "trs": "604747",
+      "p": "8645",
+      "campaign_id": "594"
+    },
+    "hotels": {
+      "marker": "809581",
+      "trs": "604747",
+      "p": "9123",
+      "campaign_id": "637"
+    },
+    "trip": {
+      "marker": "809581",
+      "trs": "604747",
+      "p": "8980",
+      "campaign_id": "121"
+    },
+    "klook": {
+      "marker": "809581",
+      "trs": "604747",
+      "p": "4110",
+      "campaign_id": "137"
+    },
+    "getyourguide": {
+      "marker": "809581",
+      "trs": "604747",
+      "p": "3965",
+      "campaign_id": "108"
+    },
+    "airalo": {
+      "marker": "809581",
+      "trs": "604747",
+      "p": "8310",
+      "campaign_id": "541"
+    },
+    "kiwitaxi": {
+      "marker": "809581",
+      "trs": "604747",
+      "p": "647",
+      "campaign_id": "1"
+    }
+  },
+  "notJoined": {}
 }
