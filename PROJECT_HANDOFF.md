@@ -333,3 +333,11 @@ Nothing paid (Tripadvisor, Google ratings) runs on a schedule. Those run only wh
 - components/SwipeToDelete.tsx (PanResponder, no native deps): swipe left on a stop or a transport row to delete, 5-second Undo bar.
 - Photos: Barai + Six Senses London done. Michelin Guide pages found for more placeholder hotels in data/michelin-photo-pages.txt (id|url): open each, take tablethotels slideshow images, add to gallery-manual.json. Remaining placeholders without a Michelin page need official sites.
 - Barai on Oliver's widget: database coords were fixed today (~18:30); the phone had cached data. Reopen the app to refresh.
+
+## 2 Dec 2026, 20:05
+- OTA sent (19:46): flight editor, swipe delete, map flight card, data-version refresh. Estimated times marked ≈ (homeTime/widgetSync/FlightTimesStrip). SwipeToDelete no longer captures gestures (so horizontal scrollers in rows win).
+- Swift (next build): car intents no longer use requestConfirmation; StayOddsCarError marked @available(iOS 16).
+- Store name (English, App Store + Play): "StayOdds: Your Travel Sidekick" / subtitle "Hotel scores, trips & flights". Other languages still old; translate once Oliver confirms.
+- Photos: 47 hotels via Michelin Guide pages (tablethotels images) + 6 official sites (Phinda Vlei, Morukuru Beach Lodge, Can Alomar, Casa Mãe, Chalet d'Adrien, Es Saadi). fetch-gallery now triggers apply-pending-reviews (data rebuild incl. data/app-photos.json + data-version.json) then publish.
+- Cavas Wine Lodge = Awasi Mendoza now: merged in property-corrections.json.
+- ~29 still placeholders: mostly chain/brand sites that block (Soho House x7, Belmond Savute, One&Only Wolgan, Fairmont Kea Lani, Andaz Vienna, SO/ St Petersburg, Crown Sydney, Courtyard Chiang Mai), plus Marino Ridge, Grand Luxxe, Villa Orsula, Park Igls, Sonnhof, LUX South Ari, Pine N Peak, Astoria, Hermitage hotel, Fuchun (bad TLS), Takanawa Hanakohro, Blantyre (site gone), Playa Cayo Guillermo, Villa Palladio, Amade Chateau.
