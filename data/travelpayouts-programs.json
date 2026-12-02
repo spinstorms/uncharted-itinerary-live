@@ -1,0 +1,16 @@
+{
+  "updated": "2026-12-02T21:42:43+00:00",
+  "how": "Affiliate link = https://tp.media/r?marker&trs&p&campaign_id + &u=<url-encoded target URL>",
+  "programs": {},
+  "notJoined": {
+    "booking": "HTTP Error 401: Unauthorized",
+    "agoda": "HTTP Error 401: Unauthorized",
+    "expedia": "HTTP Error 401: Unauthorized",
+    "hotels": "HTTP Error 401: Unauthorized",
+    "trip": "HTTP Error 401: Unauthorized",
+    "klook": "HTTP Error 401: Unauthorized",
+    "getyourguide": "HTTP Error 401: Unauthorized",
+    "airalo": "HTTP Error 401: Unauthorized",
+    "kiwitaxi": "HTTP Error 401: Unauthorized"
+  }
+}
