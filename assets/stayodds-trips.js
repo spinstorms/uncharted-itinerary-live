@@ -260,12 +260,22 @@
 
   function pairKey(a, b) { return a + '__' + b; }
 
+  // A hotel can be a stop more than once (e.g. Bangkok → Samui → back to Bangkok).
+  // Repeat stays are stored as '<hotelId>~r<n>' (same as the apps); links and lookups use the base id.
+  var REPEAT_SEP = '~r';
+  function baseId(id) { var i = String(id).indexOf(REPEAT_SEP); return i > 0 ? String(id).slice(0, i) : String(id); }
+  function stopHotel(id) {
+    var h = byId.get(baseId(id));
+    if (!h || id === h.id) return h;
+    return Object.assign({}, h, { id: id });
+  }
+
   function computeSchedule(trip) {
     var start = trip.startDate || defaultStartDate(trip.month);
     var cursor = start;
     var out = [];
     (trip.hotelIds || []).forEach(function (id, idx) {
-      var h = byId.get(id);
+      var h = stopHotel(id);
       if (!h) return;
       var nights = Math.max(1, (trip.nightsByHotel && trip.nightsByHotel[id]) || 3);
       var checkIn = cursor;
@@ -887,7 +897,7 @@
               '<div class="tb-stop-main">' +
                 (photo ? '<img class="tb-thumb" src="' + esc(photo) + '" alt="" loading="lazy"/>' : '<div class="tb-thumb"></div>') +
                 '<div class="tb-stop-info">' +
-                  '<a class="tb-stop-name" href="/stayodds/' + encodeURIComponent(h.id) + '/">' + esc(h.name) + '</a>' +
+                  '<a class="tb-stop-name" href="/stayodds/' + encodeURIComponent(baseId(h.id)) + '/">' + esc(h.name) + '</a>' +
                   '<div class="tb-stop-loc">' + esc(h.location) + ', ' + esc(h.country) + '</div>' +
                   priceBlock +
                 '</div>' +
@@ -902,6 +912,7 @@
                 '<div class="tb-move">' +
                   '<button type="button" data-move="' + esc(h.id) + '|-1"' + (idx === 0 ? ' disabled' : '') + ' title="Move up">↑</button>' +
                   '<button type="button" data-move="' + esc(h.id) + '|1"' + (idx === schedule.length - 1 ? ' disabled' : '') + ' title="Move down">↓</button>' +
+                  '<button type="button" data-again="' + esc(h.id) + '" title="Stay here again later in the trip">↻</button>' +
                   '<button type="button" data-remove="' + esc(h.id) + '" title="Remove">✕</button>' +
                 '</div>' +
               '</div>' +
@@ -1005,7 +1016,7 @@
         if (!t) return;
         var idx = t.hotelIds.indexOf(id);
         if (idx === -1) { t.hotelIds.push(id); t.nightsByHotel[id] = t.nightsByHotel[id] || 3; }
-        else { t.hotelIds.splice(idx, 1); }
+        else { t.hotelIds = t.hotelIds.filter(function (x) { return baseId(x) !== id; }); }
         saveStore();
         renderPickerModal();
         render();
@@ -1190,6 +1201,22 @@
       });
     });
 
+    document.querySelectorAll('[data-again]').forEach(function (b) {
+      b.addEventListener('click', function () {
+        var base = baseId(b.getAttribute('data-again'));
+        var n = 2;
+        while (trip.hotelIds.indexOf(base + REPEAT_SEP + n) !== -1) n += 1;
+        var key = base + REPEAT_SEP + n;
+        trip.hotelIds.push(key);
+        trip.nightsByHotel = trip.nightsByHotel || {};
+        trip.nightsByHotel[key] = trip.nightsByHotel[key] || 1;
+        saveStore();
+        render();
+        var h0 = byId.get(base);
+        showToast('Added ' + (h0 ? h0.name : 'hotel') + ' again as the last stop');
+      });
+    });
+
     document.querySelectorAll('[data-remove]').forEach(function (b) {
       b.addEventListener('click', function () {
         var id = b.getAttribute('data-remove');
@@ -1202,7 +1229,7 @@
     document.querySelectorAll('[data-edit-leg]').forEach(function (b) {
       b.addEventListener('click', function () {
         var parts = b.getAttribute('data-edit-leg').split('|');
-        var from = byId.get(parts[0]), to = byId.get(parts[1]);
+        var from = stopHotel(parts[0]), to = stopHotel(parts[1]);
         if (!from || !to) return;
         var cur = (trip.legsByPair && trip.legsByPair[pairKey(from.id, to.id)]) || {};
         var d = distKm(from, to);
