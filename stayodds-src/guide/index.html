@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/svg+xml" href="/assets/stayodds-favicon.svg?v=4" />
+  <title>StayOdds user guide · every feature on iPhone, iPad, Mac and Android</title>
+  <meta name="description" content="How to use StayOdds: the score, hotels near you, nearby alerts, trips, importing bookings, sharing, widgets, CarPlay, Siri, Apple Watch and Android." />
+  <link rel="canonical" href="https://stayodds.com/guide/" />
+  <meta property="og:title" content="StayOdds user guide" />
+  <meta property="og:description" content="Every StayOdds feature, step by step." />
+  <style>
+    :root { --orange: #E8501A; --ink: #1F1A16; --sub: #6B6158; --sand: #FBF7F2; --card: #FFFFFF; --line: #E6D6C5; --soft: #FFF4EC; }
+    @media (prefers-color-scheme: dark) {
+      :root { --ink: #F5EEE8; --sub: #C9BBAF; --sand: #14110F; --card: #1E1915; --line: #3A302A; --soft: #2A211B; }
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--sand); color: var(--ink); line-height: 1.55; }
+    a { color: var(--orange); }
+    header.top { position: sticky; top: 0; z-index: 5; background: var(--sand); border-bottom: 1px solid var(--line); }
+    header.top .in { max-width: 860px; margin: 0 auto; padding: 12px 18px; display: flex; align-items: center; gap: 14px; }
+    .brand { font-weight: 900; letter-spacing: -0.02em; font-size: 20px; color: var(--ink); text-decoration: none; }
+    .brand span { color: var(--orange); }
+    .platform { margin-left: auto; display: flex; gap: 6px; }
+    .platform button { border: 1px solid var(--line); background: var(--card); color: var(--ink); border-radius: 999px; padding: 6px 12px; font-weight: 700; font-size: 13px; cursor: pointer; }
+    .platform button.on { background: var(--orange); border-color: var(--orange); color: #fff; }
+    main { max-width: 860px; margin: 0 auto; padding: 24px 18px 80px; }
+    h1 { font-size: 34px; line-height: 1.1; margin: 10px 0 8px; letter-spacing: -0.02em; }
+    .lead { color: var(--sub); font-size: 17px; margin: 0 0 18px; }
+    nav.toc { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 14px 18px; margin: 18px 0 26px; columns: 2; column-gap: 28px; }
+    nav.toc a { display: block; color: var(--ink); text-decoration: none; padding: 4px 0; font-weight: 600; font-size: 14.5px; break-inside: avoid; }
+    nav.toc a:hover { color: var(--orange); }
+    @media (max-width: 560px) { nav.toc { columns: 1; } h1 { font-size: 28px; } }
+    section { background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 18px 20px; margin: 16px 0; scroll-margin-top: 70px; }
+    h2 { font-size: 22px; margin: 0 0 6px; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+    h2 .n { background: var(--orange); color: #fff; border-radius: 10px; font-size: 14px; padding: 3px 8px; }
+    h3 { font-size: 16.5px; margin: 16px 0 4px; }
+    p { margin: 6px 0; }
+    ol, ul { padding-left: 22px; margin: 6px 0; }
+    li { margin: 4px 0; }
+    .say { display: block; background: var(--soft); border-left: 4px solid var(--orange); border-radius: 10px; padding: 8px 12px; margin: 10px 0 4px; font-weight: 700; }
+    .tip { background: var(--soft); border-radius: 12px; padding: 10px 12px; margin: 10px 0; font-size: 14.5px; }
+    .tip b { color: var(--orange); }
+    .tag { display: inline-block; font-size: 11.5px; font-weight: 800; border-radius: 999px; padding: 2px 8px; margin-left: 4px; vertical-align: middle; }
+    .ios { background: #E9EEF9; color: #23408E; }
+    .and { background: #E3F4E7; color: #1E6B35; }
+    .soon { background: #FDEBD3; color: #8A4B00; }
+    @media (prefers-color-scheme: dark) { .ios { background: #1F2A44; color: #AFC3FF; } .and { background: #183323; color: #9FE0B2; } .soon { background: #3A2A12; color: #FFC78A; } }
+    table { width: 100%; border-collapse: collapse; margin: 8px 0; font-size: 14.5px; }
+    th, td { text-align: left; padding: 7px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+    th { font-size: 12.5px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--sub); }
+    kbd { font-family: inherit; background: var(--soft); border: 1px solid var(--line); border-radius: 6px; padding: 0 6px; font-weight: 700; }
+    body.only-ios .and-only, body.only-and .ios-only { display: none; }
+    footer { color: var(--sub); font-size: 13px; text-align: center; margin-top: 30px; }
+  </style>
+</head>
+<body>
+  <header class="top">
+    <div class="in">
+      <a class="brand" href="/">StayOdds<span>.</span></a>
+      <div class="platform" role="group" aria-label="Show steps for">
+        <button type="button" data-p="all" class="on">All</button>
+        <button type="button" data-p="ios">iPhone &amp; iPad</button>
+        <button type="button" data-p="and">Android</button>
+      </div>
+    </div>
+  </header>
+  <main>
+    <h1>StayOdds user guide</h1>
+    <p class="lead">Everything the app can do, step by step. Pick your phone above to hide steps that don't apply to you. In the app you can open this guide any time from <b>Home › Guide</b>.</p>
+
+    <nav class="toc" aria-label="Contents">
+      <a href="#score">1. The StayOdds score</a>
+      <a href="#home">2. Home and hotels near you</a>
+      <a href="#alerts">3. Nearby alerts</a>
+      <a href="#hotel">4. A hotel page</a>
+      <a href="#explore">5. Explore, shortlist and compare</a>
+      <a href="#map">6. The map</a>
+      <a href="#trips">7. Planning a trip</a>
+      <a href="#import">8. Importing bookings</a>
+      <a href="#share">9. Plan together and sync devices</a>
+      <a href="#widgets">10. Widgets</a>
+      <a class="ios-only" href="#carplay">11. CarPlay and Mac</a>
+      <a class="ios-only" href="#siri">12. Siri, Shortcuts and Control Centre</a>
+      <a class="ios-only" href="#watch">13. Apple Watch</a>
+      <a href="#more">14. Videos, insights, deals and holidays</a>
+      <a href="#help">15. Tips, the Guide menu and fixes</a>
+    </nav>
+
+    <section id="score">
+      <h2><span class="n">1</span>The StayOdds score</h2>
+      <p>Every hotel gets one percentage: the odds that you'll have a great stay. It is built from three kinds of evidence:</p>
+      <ul>
+        <li><b>Guests:</b> real guest ratings and how many reviews they're based on.</li>
+        <li><b>Critics and awards:</b> lists such as MICHELIN Keys, Forbes, La Liste and Travel + Leisure.</li>
+        <li><b>Our stay:</b> where Uncharted Itinerary has stayed and filmed, our own verdict.</li>
+      </ul>
+      <p>Tap any score in the app to see how it was made. Trips get a score too, from their stops.</p>
+    </section>
+
+    <section id="home">
+      <h2><span class="n">2</span>Home and hotels near you</h2>
+      <p>Home opens on <b>Top StayOdds near you</b>: the best-scoring hotels around where you are, with the score big on each card.</p>
+      <ol>
+        <li>The first time, allow location when asked (or tap <b>Show hotels near me</b> at the end of the welcome tour). Location is only used to find hotels near you.</li>
+        <li>Swipe the cards, or tap one to open the hotel.</li>
+        <li>Tap <b>Map</b> on the card's header to see them all around your blue dot.</li>
+      </ol>
+      <p>The round shortcuts under the search box take you to Trips, YouTube, Top Rated, What's new, <b>Guide</b>, Brands, Insights and Map.</p>
+      <p>Search understands plain English: try <kbd>Bali in May under £400</kbd>.</p>
+    </section>
+
+    <section id="alerts">
+      <h2><span class="n">3</span>Nearby alerts</h2>
+      <p>Get a notification when you're near a high-scoring hotel, for example while driving. You'll hear about each hotel at most once a week.</p>
+      <ol>
+        <li>On Home, tap the <b>Alerts</b> bell next to Map (or <b>Turn on</b> on the alerts card the first time).</li>
+        <li class="ios-only">Allow notifications, then location <b>Always</b> when iPhone asks. iPhone watches a few hotel areas for you and uses very little battery. <span class="tag ios">iPhone</span></li>
+        <li class="and-only">Read the short notice, allow notifications, then choose <b>Allow all the time</b> for location. Android needs this so alerts work while the app is closed. <span class="tag and">Android</span></li>
+        <li>To turn alerts off, tap the bell again.</li>
+      </ol>
+    </section>
+
+    <section id="hotel">
+      <h2><span class="n">4</span>A hotel page</h2>
+      <ul>
+        <li>The score and its breakdown (guests, critics and awards, our stay), photos, and our film if we've stayed.</li>
+        <li><b>Live prices:</b> real room prices for your dates where available.</li>
+        <li><b>Map:</b> jumps straight to the hotel on the map.</li>
+        <li>Save it to your shortlist or add it to a trip from the same page.</li>
+        <li><b>Share</b> makes a score card picture you can send.</li>
+      </ul>
+    </section>
+
+    <section id="explore">
+      <h2><span class="n">5</span>Explore, shortlist and compare</h2>
+      <ul>
+        <li><b>Explore</b> lists every hotel ranked by score, with filters for place, brand, price and month.</li>
+        <li>Saved hotels make your <b>shortlist</b>.</li>
+        <li><b>Compare</b> puts two or three hotels side by side, score against score, and says which wins.</li>
+      </ul>
+    </section>
+
+    <section id="map">
+      <h2><span class="n">6</span>The map</h2>
+      <ul>
+        <li>Every pin shows its score. The drawer at the bottom lists the hotels in view.</li>
+        <li>Tap the <b>arrow</b> button to show your blue dot and the best hotel near you. With location on, the map opens near you.</li>
+        <li>Open the map from a hotel page's <b>Map</b> button to land on that hotel.</li>
+      </ul>
+    </section>
+
+    <section id="trips">
+      <h2><span class="n">7</span>Planning a trip</h2>
+      <ol>
+        <li>Open <b>Trips</b> and tap <b>+ New Trip</b> (or start from a 1-tap starter route).</li>
+        <li>Add hotels with the search bar at the top of the trip. Each one becomes a stop.</li>
+        <li>Set the start date, then use <b>− / +</b> on each stop for the number of nights. Dates fill in automatically.</li>
+        <li>Use the <b>↑ / ↓</b> arrows to reorder stops and <b>✕</b> to remove one.</li>
+        <li><b>Staying somewhere twice?</b> Tap <b>↻</b> on a stop to add the same hotel again as the last stop, for example Bangkok before and after the islands. Each stay has its own nights and price.</li>
+        <li>Between stops, tap <b>+ Add transport</b> for the flight, seaplane, boat, train or transfer, with times, seat and booking reference. <b>Getting there</b> and <b>Going home</b> hold your first and last journeys.</li>
+      </ol>
+      <p>The trip shows its overall score, live prices where available (tap a price to set your own) and the total. Under <b>•••</b> you can also change currency and month, save the trip to your calendar, turn on a check-in countdown<span class="ios-only"> on the Lock Screen</span><span class="and-only"> notification</span>, compare the stops, share it as text or a picture, or delete it.</p>
+    </section>
+
+    <section id="import">
+      <h2><span class="n">8</span>Importing bookings</h2>
+      <p>Let StayOdds build the trip from your confirmations. It reads flights, seaplanes, boats, trains, transfers and hotel stays, and puts them on the timeline in date order.</p>
+      <ol>
+        <li>Open the trip and tap <b>•••</b> › <b>Import bookings</b>.</li>
+        <li>Choose one:
+          <ul>
+            <li><b>Paste copied email:</b> copy the whole confirmation email first.</li>
+            <li><b>Read a screenshot:</b> pick a screenshot of a booking or boarding pass.</li>
+            <li><b>Find in my calendar:</b> finds flights and hotel stays in the coming year.</li>
+          </ul>
+        </li>
+        <li>Check what it found and tap to add it.</li>
+      </ol>
+      <p>Or <b>share</b> a confirmation email or PDF to StayOdds from your mail app or Files. The import opens with it ready.</p>
+      <div class="tip"><b>Private by design:</b> everything is read on your phone and nothing is sent anywhere. Anything it can't read is left blank for you, never guessed. Two bookings at the same hotel on different dates become two stops.</div>
+    </section>
+
+    <section id="share">
+      <h2><span class="n">9</span>Plan together and sync devices</h2>
+      <h3>Plan a trip with someone</h3>
+      <ol>
+        <li>Open the trip, tap <b>•••</b> › <b>Share to plan together</b>.</li>
+        <li>Send the link. They open it in StayOdds (or on stayodds.com if they don't have the app) and can add hotels from their own phone. Changes show up on both.</li>
+      </ol>
+      <h3>Sync my devices</h3>
+      <ol>
+        <li>In the same screen, turn on <b>Sync my devices</b>. Your trips and shortlist then follow you.</li>
+        <li class="ios-only">Your iPhone and iPad with the same Apple Account link by themselves through iCloud Keychain. <span class="tag ios">iPhone &amp; iPad</span></li>
+        <li>To add any other phone, scan the QR code shown there, or paste the link on the other device.</li>
+      </ol>
+    </section>
+
+    <section id="widgets">
+      <h2><span class="n">10</span>Widgets</h2>
+      <div class="ios-only">
+        <h3>Add a widget <span class="tag ios">iPhone &amp; iPad</span></h3>
+        <ol>
+          <li>Touch and hold an empty spot on the Home Screen until the apps jiggle, then tap <b>Edit</b> › <b>Add Widget</b>.</li>
+          <li>Search for <b>StayOdds</b>, swipe through the sizes and tap <b>Add Widget</b>.</li>
+          <li>Lock Screen: touch and hold the Lock Screen › <b>Customise</b> › Lock Screen › tap the widget area › StayOdds.</li>
+          <li>StandBy: charge your iPhone on its side while locked, then touch and hold to add StayOdds.</li>
+          <li>The <b>Hotel Score</b> widget lets you choose the hotel and a style (Photo, Light, Dark or Minimal): touch and hold the widget › <b>Edit Widget</b>.</li>
+        </ol>
+        <table>
+          <tr><th>Widget</th><th>What it shows</th></tr>
+          <tr><td>Trip Countdown</td><td>Days to your next trip, every stop with its score, the next journey, the top hotel there</td></tr>
+          <tr><td>Hotel Score</td><td>A hotel's score and why: guests, critics, our stay</td></tr>
+          <tr><td>Best odds near you</td><td>The highest-scoring hotels around you (also StandBy and CarPlay)</td></tr>
+          <tr><td>Next Flight or Transfer</td><td>Countdown to the next flight, seaplane, boat, train or drive</td></tr>
+          <tr><td>Top Pick Score</td><td>Your best saved hotel, great on the Lock Screen and in StandBy</td></tr>
+          <tr><td>Shortlist Watchlist</td><td>Your top saved hotels side by side</td></tr>
+          <tr><td>Head-to-Head</td><td>The two hotels you last compared and which wins</td></tr>
+          <tr><td>Latest Filmed Review</td><td>Our newest hotel film</td></tr>
+        </table>
+      </div>
+      <div class="and-only">
+        <h3>Add a widget <span class="tag and">Android</span></h3>
+        <ol>
+          <li>Touch and hold an empty spot on your home screen and tap <b>Widgets</b>.</li>
+          <li>Find <b>StayOdds</b>, then drag a widget onto the screen.</li>
+        </ol>
+        <table>
+          <tr><th>Widget</th><th>What it shows</th></tr>
+          <tr><td>Trip Countdown</td><td>Days to go, the trip score and the next journey</td></tr>
+          <tr><td>Hotel Score</td><td>A hotel's score with its breakdown</td></tr>
+          <tr><td>Best odds near you</td><td>The highest-scoring hotels around you</td></tr>
+          <tr><td>Shortlist Watchlist</td><td>Your top saved hotels</td></tr>
+          <tr><td>Latest Filmed Review</td><td>Our newest hotel film</td></tr>
+        </table>
+      </div>
+      <p>Widgets refresh when you open the app. If one looks empty, open StayOdds once.</p>
+    </section>
+
+    <section id="carplay" class="ios-only">
+      <h2><span class="n">11</span>CarPlay and Mac <span class="tag ios">Apple</span></h2>
+      <h3>CarPlay (iOS 26)</h3>
+      <ol>
+        <li>On your iPhone: <b>Settings › General › CarPlay</b> › choose your car › <b>Widgets</b> › <b>Add Widget</b>.</li>
+        <li>Choose <b>StayOdds</b>, for example <b>Best odds near you</b>.</li>
+      </ol>
+      <p>Pair it with <a href="#alerts">nearby alerts</a> to hear about great hotels as you drive past.</p>
+      <h3>Mac</h3>
+      <ol>
+        <li>On a Mac with macOS Sonoma or later, open <b>System Settings › Desktop &amp; Dock</b> and turn on <b>Use iPhone widgets</b>.</li>
+        <li>Right-click the desktop › <b>Edit Widgets</b>, find StayOdds under your iPhone's apps, and drag one onto the desktop.</li>
+      </ol>
+      <p>On Macs with Apple silicon you can also install the full StayOdds app from the Mac App Store.</p>
+    </section>
+
+    <section id="siri" class="ios-only">
+      <h2><span class="n">12</span>Siri, Shortcuts and Control Centre <span class="tag ios">iPhone &amp; iPad</span></h2>
+      <p>There's nothing to set up. Once StayOdds is installed and you've opened it once, just say:</p>
+      <span class="say">"Hey Siri, what's a hotel's score in StayOdds"</span>
+      <p>Siri asks <i>"Which hotel?"</i>. Say the name, for example <i>Soneva Fushi</i>, and Siri reads out its score without opening the app.</p>
+      <span class="say">"Hey Siri, show Bali hotels in StayOdds"</span>
+      <p>Opens StayOdds on the best hotels there. <i>"Find hotels in Japan on StayOdds"</i> works too. Siri knows these places: Bali, Maldives, Thailand, Japan, Dubai, Paris, London, Italy, Greece, Mexico, Bora Bora, Seychelles, Singapore, New York and Morocco. For anywhere else, use search in the app.</p>
+      <span class="say">"Hey Siri, check my next trip in StayOdds"</span>
+      <p>Reads out your next trip, when it starts and its score.</p>
+      <span class="say">"Hey Siri, what is my top hotel in StayOdds"</span>
+      <p>Reads out the best-scoring hotel on your shortlist.</p>
+      <div class="tip"><b>Siri doesn't respond?</b> Open the StayOdds app once after installing or updating, and check that Siri is allowed under <b>Settings › Apps › StayOdds</b>. You can also type to Siri, or find the same actions in the <b>Shortcuts</b> app and Spotlight by searching StayOdds.</div>
+      <h3>Shortcuts app</h3>
+      <p>Open <b>Shortcuts</b>, tap <b>+</b> and search <b>StayOdds</b> to use the actions in your own shortcuts, for example a morning shortcut that reads out your next trip.</p>
+      <h3>Control Centre (iOS 18 and later)</h3>
+      <ol>
+        <li>Swipe down from the top right to open Control Centre, tap <b>+</b> › <b>Add a Control</b>.</li>
+        <li>Search <b>StayOdds</b> and add <b>My trip</b> or <b>Compare</b>. They also work on the Action button and the Lock Screen.</li>
+      </ol>
+    </section>
+
+    <section id="watch" class="ios-only">
+      <h2><span class="n">13</span>Apple Watch <span class="tag ios">Apple Watch</span></h2>
+      <p>The Watch app installs with the iPhone app. If it doesn't, open the <b>Watch</b> app on your iPhone › scroll to <b>Available Apps</b> › StayOdds › <b>Install</b>.</p>
+      <ul>
+        <li>Your trip score and every stop.</li>
+        <li>The top-rated hotels, including near you.</li>
+        <li><b>Travel</b>: every flight, boat and transfer with countdowns, plus the flight timer.</li>
+      </ul>
+      <p>Watch face complications (trip countdown, hotel score, next journey, best near you) <span class="tag soon">Coming soon</span></p>
+    </section>
+
+    <section id="more">
+      <h2><span class="n">14</span>Videos, insights, deals and holidays</h2>
+      <ul>
+        <li><b>YouTube</b>: our hotel films, linked to each hotel's score.</li>
+        <li><b>Insights:</b> rankings by brand and destination.</li>
+        <li><b>Deals</b> and <b>Holidays</b>: offers, and school and bank holiday dates for planning. On a phone they're in the bar at the top of the YouTube screen; on iPad and Mac they're tabs.</li>
+      </ul>
+    </section>
+
+    <section id="help">
+      <h2><span class="n">15</span>Tips, the Guide menu and fixes</h2>
+      <ul>
+        <li>The first time you reach some features, a small tip explains them. Tap <b>Got it</b> to hide it.</li>
+        <li><b>Home › Guide</b> opens this guide, replays the welcome tour or What's new, and can bring all the tips back.</li>
+      </ul>
+      <h3>Something not right?</h3>
+      <ul>
+        <li><b>Updates:</b> small updates arrive by themselves. Close StayOdds fully and open it again (twice) to pick one up.</li>
+        <li><b>Near you shows nothing:</b> check location is allowed for StayOdds in your phone's settings.</li>
+        <li><b>A widget is empty:</b> open the app once so it can refresh.</li>
+      </ul>
+    </section>
+
+    <footer>StayOdds · <a href="/">stayodds.com</a></footer>
+  </main>
+  <script>
+    (function () {
+      var btns = document.querySelectorAll('.platform button');
+      function set(p) {
+        document.body.classList.remove('only-ios', 'only-and');
+        if (p === 'ios') document.body.classList.add('only-ios');
+        if (p === 'and') document.body.classList.add('only-and');
+        btns.forEach(function (b) { b.classList.toggle('on', b.getAttribute('data-p') === p); });
+        try { localStorage.setItem('stayodds_guide_platform', p); } catch (e) {}
+      }
+      btns.forEach(function (b) { b.addEventListener('click', function () { set(b.getAttribute('data-p')); }); });
+      var saved = null;
+      try { saved = localStorage.getItem('stayodds_guide_platform'); } catch (e) {}
+      var ua = navigator.userAgent || '';
+      var guess = /Android/i.test(ua) ? 'and' : /iPhone|iPad|Macintosh/i.test(ua) ? 'ios' : 'all';
+      var q = new URLSearchParams(location.search).get('p');
+      set(q || saved || guess);
+    })();
+  </script>
+</body>
+</html>

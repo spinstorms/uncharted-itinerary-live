@@ -450,6 +450,12 @@ def main() -> None:
         (DIST / "join").mkdir(parents=True, exist_ok=True)
         shutil.copyfile(join_src, DIST / "join" / "index.html")
 
+    # User guide (stayodds.com/guide/): opened from Home › Guide in both apps
+    guide_src = SRC_TEMPLATES / "guide" / "index.html"
+    if guide_src.is_file():
+        (DIST / "guide").mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(guide_src, DIST / "guide" / "index.html")
+
     for section in ("hotels", "brands"):
         sec_dir = DIST / section
         sec_dir.mkdir(parents=True, exist_ok=True)
@@ -521,6 +527,7 @@ def main() -> None:
         (f"{STAYODDS_URL}/", "1.0", "daily"),
         (f"{STAYODDS_URL}/hotels/", "0.9", "weekly"),
         (f"{STAYODDS_URL}/brands/", "0.9", "weekly"),
+        (f"{STAYODDS_URL}/guide/", "0.6", "monthly"),
     ]
     for lp in list_paths:
         urls.append((f"{STAYODDS_URL}{lp}", "0.9", "weekly"))
