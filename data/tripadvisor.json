@@ -704,6 +704,39 @@
    "status": "OPEN",
    "fetched": "2026-12-01"
   },
+  "aloft-bali-kuta-at-beachwalk": {
+   "locationId": 23037467,
+   "name": "Aloft by Marriott Bali Kuta at Beachwalk",
+   "rating": 4.9,
+   "reviewCount": 837,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g297697-d23037467-Reviews-Aloft_by_Marriott_Bali_Kuta_at_Beachwalk-Kuta_Kuta_District.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-02"
+  },
+  "aloft-bangkok-sukhumvit-11": {
+   "locationId": 1849240,
+   "name": "Aloft by Marriott Bangkok Sukhumvit 11",
+   "rating": 4.3,
+   "reviewCount": 4006,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g293916-d1849240-Reviews-Aloft_by_Marriott_Bangkok_Sukhumvit_11-Bangkok.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-02"
+  },
+  "aloft-kuala-lumpur-sentral": {
+   "locationId": 3730389,
+   "name": "Aloft by Marriott Kuala Lumpur Sentral",
+   "rating": 4.4,
+   "reviewCount": 4838,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g298570-d3730389-Reviews-Aloft_by_Marriott_Kuala_Lumpur_Sentral-Kuala_Lumpur_Wilayah_Persekutuan.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-02"
+  },
   "alpenloge-hotel": {
    "locationId": 17568313,
    "name": "Alpenloge Hotel",
@@ -5819,6 +5852,50 @@
    "status": "OPEN",
    "fetched": "2026-12-01"
   },
+  "courtyard-by-marriott-bali-seminyak-resort": {
+   "locationId": 6635852,
+   "name": "Courtyard by Marriott Bali Seminyak Resort",
+   "rating": 4.7,
+   "reviewCount": 5086,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g469404-d6635852-Reviews-Courtyard_by_Marriott_Bali_Seminyak_Resort-Seminyak_Kuta_District.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-02"
+  },
+  "courtyard-by-marriott-bangkok-sukhumvit-20": {
+   "locationId": 25564958,
+   "name": "Courtyard by Marriott Bangkok Sukhumvit 20",
+   "rating": 4.9,
+   "reviewCount": 713,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g293916-d25564958-Reviews-Courtyard_by_Marriott_Bangkok_Sukhumvit_20-Bangkok.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-02"
+  },
+  "courtyard-by-marriott-danang-han-river": {
+   "locationId": 33104303,
+   "name": "Courtyard by Marriott Danang Han River",
+   "rating": 4.7,
+   "reviewCount": 191,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g298085-d33104303-Reviews-Courtyard_by_Marriott_Danang_Han_River-Da_Nang.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-02"
+  },
+  "courtyard-by-marriott-phuket-patong-beach-resort": {
+   "locationId": 26797773,
+   "name": "Courtyard by Marriott Phuket, Patong Beach Resort",
+   "rating": 4.9,
+   "reviewCount": 2225,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g297930-d26797773-Reviews-Courtyard_by_Marriott_Phuket_Patong_Beach_Resort-Patong_Kathu.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-02"
+  },
   "courtyard-seminyak": {
    "locationId": 6635852,
    "name": "Courtyard by Marriott Bali Seminyak Resort",
@@ -6995,6 +7072,17 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g60763-d33032364-Reviews-Faena_New_York-New_York_City_New_York.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-01"
+  },
+  "fairfield-by-marriott-bali-kuta-sunset-road": {
+   "locationId": 18410417,
+   "name": "Fairfield by Marriott Bali Kuta Sunset Road",
+   "rating": 4.8,
+   "reviewCount": 660,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g297697-d18410417-Reviews-Fairfield_by_Marriott_Bali_Kuta_Sunset_Road-Kuta_Kuta_District.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-02"
   },
   "fairmont-ambassador-seoul": {
    "locationId": 22957164,
@@ -10098,6 +10186,50 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "hilton-garden-inn-bali-ngurah-rai-airport": {
+   "locationId": 6937596,
+   "name": "Hilton Garden Inn Bali Ngurah Rai Airport",
+   "rating": 4.1,
+   "reviewCount": 1496,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g562690-d6937596-Reviews-Hilton_Garden_Inn_Bali_Ngurah_Rai_Airport-Tuban_Kuta.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-02"
+  },
+  "hilton-garden-inn-bangkok-silom": {
+   "locationId": 1210401,
+   "name": "Hilton Garden Inn Bangkok Silom",
+   "rating": 4.3,
+   "reviewCount": 4524,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g293916-d1210401-Reviews-Hilton_Garden_Inn_Bangkok_Silom-Bangkok.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-02"
+  },
+  "hilton-garden-inn-da-nang": {
+   "locationId": 25424860,
+   "name": "Hilton Garden Inn Da Nang",
+   "rating": 4.9,
+   "reviewCount": 594,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g298085-d25424860-Reviews-Hilton_Garden_Inn_Da_Nang-Da_Nang.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-02"
+  },
+  "hilton-garden-inn-hanoi": {
+   "locationId": 3532609,
+   "name": "Hilton Garden Inn Hanoi",
+   "rating": 4.4,
+   "reviewCount": 842,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g293924-d3532609-Reviews-Hilton_Garden_Inn_Hanoi-Hanoi.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-02"
+  },
   "hob-knob": {
    "locationId": 33971242,
    "name": "Hob Knob",
@@ -11582,6 +11714,17 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g60763-d4799063-Reviews-Hyatt_Centric_Times_Square_New_York-New_York_City_New_York.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "hyatt-place-kuala-lumpur-bukit-jalil": {
+   "locationId": 25756749,
+   "name": "Hyatt Place Kuala Lumpur Bukit Jalil",
+   "rating": 4.5,
+   "reviewCount": 435,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g298570-d25756749-Reviews-Hyatt_Place_Kuala_Lumpur_Bukit_Jalil-Kuala_Lumpur_Wilayah_Persekutuan.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-02"
   },
   "hyatt-regency-bali": {
    "locationId": 14889591,
@@ -14277,6 +14420,17 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g312659-d302610-Reviews-Mount_Nelson_A_Belmond_Hotel_Cape_Town-Cape_Town_Central_Cape_Town.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "moxy-bangkok-ratchaprasong": {
+   "locationId": 26559639,
+   "name": "Moxy Bangkok Ratchaprasong",
+   "rating": 4.9,
+   "reviewCount": 2112,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g293916-d26559639-Reviews-Moxy_Bangkok_Ratchaprasong-Bangkok.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-02"
   },
   "mykonos-blanc-hotel": {
    "locationId": 250651,
@@ -22343,6 +22497,7 @@
   "corinthia-grand-hotel-astoria-brussels": "2026-11-25",
   "corinthia-grand-hotel-du-boulevard-bucharest": "2026-12-01",
   "cottar-s-1920s-camp": "2026-11-29",
+  "courtyard-by-marriott-chiang-mai": "2026-12-02",
   "covent-garden-hotel-firmdale-hotels": "2026-12-01",
   "cowley-manor-experimental": "2026-12-01",
   "coworth-park-dorchester-collection": "2026-11-25",
@@ -22545,6 +22700,7 @@
   "hotel-unique": "2026-11-25",
   "hotel-wailea-maui": "2026-11-25",
   "hyatt-hotel-canberra-a-park-hyatt-hotel": "2026-11-29",
+  "hyatt-place-bangkok-sukhumvit": "2026-12-02",
   "hyatt-zilara-cancun-google-hoteles": "2026-11-25",
   "hyatt-zilara-riviera-maya-adults-only-all-inclusive": "2026-11-29",
   "hyatt-zilara-rose-hall-adults-only-all-inclusive": "2026-11-29",
@@ -22815,5 +22971,5 @@
   "zadun-ritz-carlton-reserve": "2026-11-25",
   "zoetry-agua-punta-cana": "2026-11-25"
  },
- "updated": "2026-12-01"
+ "updated": "2026-12-02"
 }

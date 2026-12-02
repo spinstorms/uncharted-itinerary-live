@@ -1,10 +1,10 @@
 {
-  "checkedAt": "2026-12-01T10:21:34Z",
+  "checkedAt": "2026-12-02T03:43:59Z",
   "counts": {
-    "verified": 3446,
-    "conflict": 5,
-    "mismatch": 6,
-    "unchecked": 6
+    "verified": 3437,
+    "conflict": 6,
+    "unchecked": 25,
+    "mismatch": 6
   },
   "mismatch": [
     {
@@ -96,15 +96,55 @@
       "liteapiName": "The Beaumont Hotel",
       "km": 405.7,
       "status": "conflict"
+    },
+    {
+      "id": "soneva-secret-maldives",
+      "name": "Soneva Secret",
+      "liteapiId": "lp65892383",
+      "liteapiName": "Soneva Secret",
+      "km": 8120.5,
+      "status": "conflict"
     }
   ],
   "unchecked": [
+    {
+      "id": "raffles-seychelles",
+      "name": "Raffles Seychelles",
+      "liteapiId": "lp5a001",
+      "liteapiName": "",
+      "km": null,
+      "status": "unchecked"
+    },
+    {
+      "id": "iberostar-selection-fuerteventura-palace",
+      "name": "Iberostar Selection Fuerteventura Palace",
+      "liteapiId": "lp65829c5b",
+      "liteapiName": "",
+      "km": null,
+      "status": "unchecked"
+    },
+    {
+      "id": "roca-nivaria-gh-tenerife",
+      "name": "Adrián Hoteles Roca Nivaria GH",
+      "liteapiId": "lp3946b",
+      "liteapiName": "",
+      "km": null,
+      "status": "unchecked"
+    },
     {
       "id": "bodyholiday-saint-lucia",
       "name": "BodyHoliday Saint Lucia",
       "liteapiId": "lp6557080d",
       "liteapiName": "BodyHoliday - All inclusive",
       "km": 1.0,
+      "status": "unchecked"
+    },
+    {
+      "id": "four-seasons-hotel-guangzhou",
+      "name": "Four Seasons Hotel Guangzhou",
+      "liteapiId": "lp6005d",
+      "liteapiName": "",
+      "km": null,
       "status": "unchecked"
     },
     {
@@ -116,11 +156,67 @@
       "status": "unchecked"
     },
     {
+      "id": "epoque",
+      "name": "Epoque",
+      "liteapiId": "lp597f4",
+      "liteapiName": "",
+      "km": null,
+      "status": "unchecked"
+    },
+    {
+      "id": "wedgewood",
+      "name": "Wedgewood",
+      "liteapiId": "lp1b789",
+      "liteapiName": "",
+      "km": null,
+      "status": "unchecked"
+    },
+    {
+      "id": "hotel-new-otani-tokyo-executive-house-zen",
+      "name": "Hotel New Otani Tokyo - Executive House ZEN",
+      "liteapiId": "lp85306",
+      "liteapiName": "",
+      "km": null,
+      "status": "unchecked"
+    },
+    {
+      "id": "tamarind-village",
+      "name": "Tamarind Village",
+      "liteapiId": "lp4b584",
+      "liteapiName": "",
+      "km": null,
+      "status": "unchecked"
+    },
+    {
       "id": "hacienda-bambusa",
       "name": "Hacienda Bambusa",
       "liteapiId": "lp6583dee0",
       "liteapiName": "Hacienda Bambusa",
       "km": 9.2,
+      "status": "unchecked"
+    },
+    {
+      "id": "hotel-dollenberg",
+      "name": "Hotel Dollenberg",
+      "liteapiId": "lp655a4f6e",
+      "liteapiName": "",
+      "km": null,
+      "status": "unchecked"
+    },
+    {
+      "id": "hotel-pacai",
+      "name": "Hotel Pacai",
+      "liteapiId": "lpd3806",
+      "liteapiName": "",
+      "km": null,
+      "status": "unchecked"
+    },
+    {
+      "id": "mett-barcelona",
+      "name": "METT Barcelona",
+      "liteapiId": "lp33d14",
+      "liteapiName": "",
+      "km": null,
       "status": "unchecked"
     },
     {
@@ -132,10 +228,74 @@
       "status": "unchecked"
     },
     {
+      "id": "the-frances-modern-inn",
+      "name": "The Frances Modern Inn",
+      "liteapiId": "lp960c6",
+      "liteapiName": "",
+      "km": null,
+      "status": "unchecked"
+    },
+    {
+      "id": "glenlo-abbey-hotel",
+      "name": "Glenlo Abbey Hotel",
+      "liteapiId": "lp1c688",
+      "liteapiName": "",
+      "km": null,
+      "status": "unchecked"
+    },
+    {
       "id": "the-leela-palace-bengaluru-garden-city-s-only-modern-palace-hotel",
       "name": "The Leela Palace Bengaluru - Garden City's Only Modern Palace Hotel",
       "liteapiId": "lp3084c",
       "liteapiName": "The Leela Palace Bengaluru",
+      "km": null,
+      "status": "unchecked"
+    },
+    {
+      "id": "anantara-mina-ras-al-khaimah-resort",
+      "name": "Anantara Mina Ras Al Khaimah Resort",
+      "liteapiId": "lp656d4710",
+      "liteapiName": "",
+      "km": null,
+      "status": "unchecked"
+    },
+    {
+      "id": "ksar-char-bagh",
+      "name": "Ksar Char-Bagh",
+      "liteapiId": "lpb6342",
+      "liteapiName": "",
+      "km": null,
+      "status": "unchecked"
+    },
+    {
+      "id": "andara-resort-villas",
+      "name": "Andara Resort & Villas",
+      "liteapiId": "lp4ee43",
+      "liteapiName": "",
+      "km": null,
+      "status": "unchecked"
+    },
+    {
+      "id": "the-ritz-carlton-ras-al-khaimah-al-hamra-beach",
+      "name": "The Ritz-Carlton Ras Al Khaimah, Al Hamra Beach",
+      "liteapiId": "lp67d5f",
+      "liteapiName": "",
+      "km": null,
+      "status": "unchecked"
+    },
+    {
+      "id": "fasano-las-piedras-punta-del-este",
+      "name": "Fasano Las Piedras Punta Del Este",
+      "liteapiId": "lp59a72",
+      "liteapiName": "",
+      "km": null,
+      "status": "unchecked"
+    },
+    {
+      "id": "the-corinda-collection",
+      "name": "The Corinda Collection",
+      "liteapiId": "lp2a89c",
+      "liteapiName": "",
       "km": null,
       "status": "unchecked"
     },
