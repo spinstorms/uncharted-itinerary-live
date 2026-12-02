@@ -198,6 +198,7 @@ def page_shell(title: str, desc: str, canonical: str, ld_json: str, body: str, d
       <nav class="nav-links" aria-label="Main site navigation">
         <a href="{prefix}">Home</a>
         <a href="{prefix}reviews/" class="active" aria-current="page">Hotel Reviews</a>
+        <a href="{prefix}guides/">Guides</a>
         <a href="{STAYODDS_URL}/">StayOdds.</a>
         <a href="{STAYODDS_URL}/hotels/">Hotel Map</a>
         <a href="{prefix}about/">About</a>
@@ -224,6 +225,7 @@ def page_shell(title: str, desc: str, canonical: str, ld_json: str, body: str, d
         <div class="footer-links">
           <a href="{HUB_URL}/">Latest Videos</a>
           <a href="{prefix}reviews/">Written Reviews</a>
+          <a href="{prefix}guides/">Travel Guides</a>
           <a href="{STAYODDS_URL}/">StayOdds.</a>
           <a href="{STAYODDS_URL}/hotels/">Hotel Map &amp; Scores</a>
           <a href="{prefix}cameras/">Camera Reviews</a>
