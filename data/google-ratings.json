@@ -3246,6 +3246,12 @@
    "name": "Fairmont Udaipur Palace",
    "fetched": "2026-11-25"
   },
+  "fairmont-windsor-park": {
+   "rating": 4.6,
+   "reviewCount": 1250,
+   "name": "Fairmont Windsor Park",
+   "fetched": "2026-12-02"
+  },
   "falkensteiner-hotel-spa-iadera": {
    "rating": 4.6,
    "reviewCount": 2697,
@@ -10463,6 +10469,12 @@
    "reviewCount": 1567,
    "name": "The Langham, Sydney",
    "fetched": "2026-12-01"
+  },
+  "the-langley-a-luxury-collection-hotel-buckinghamshire": {
+   "rating": 4.5,
+   "reviewCount": 474,
+   "name": "The Langley, a Luxury Collection Hotel, Buckinghamshire",
+   "fetched": "2026-12-02"
   },
   "the-largo": {
    "rating": 4.6,
