@@ -1264,6 +1264,8 @@ def main() -> None:
         if (sec_dir / "index.html").exists():
             sitemap_entries.append((f"{base_url}/{section}/", "weekly", prio))
             for page in sorted(sec_dir.glob("*/index.html")):
+                if 'name="robots" content="noindex"' in page.read_text(encoding="utf-8", errors="ignore"):
+                    continue  # redirect stubs
                 sitemap_entries.append((f"{base_url}/{section}/{page.parent.name}/", "monthly", prio))
 
     url_blocks = "\n".join(
