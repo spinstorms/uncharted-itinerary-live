@@ -208,10 +208,11 @@ function getAllDeals() {
 // Shelves, in the order a traveller needs them. Codes sit on their own row, so a code for an energy
 // company never lands next to the travel cards.
 const SHELVES = [
-  { id: "trip", title: "For your trip", sub: "Data, money, transfers and tours once you're there.", test: (d) => /esim|connect|tour|experience|travel money|transfer/i.test(`${d.category} ${d.title}`) },
+  { id: "trip", title: "For your trip", sub: "Data, money, transfers and tours once you're there.", test: (d) => d.category !== "Our sites" && /esim|connect|tour|experience|travel money|transfer/i.test(`${d.category} ${d.title}`) },
   { id: "getting", title: "Getting there: points, cards & booking", sub: "The cards, points and booking sites that pay for the next stay.", test: (d) => /points|card|hotels? & booking|booking|flight(s)?$|kiwi/i.test(`${d.category} ${d.title}`) && !/pillow|earplug|comfort/i.test(`${d.category} ${d.title}`) },
   { id: "packing", title: "Packing for the trip", sub: "What goes in the case: chargers, trackers, beach kit and comfort for the flight.", test: (d) => /luggage|packing|beach|resort|gadget|tech|comfort/i.test(d.category || "") },
   { id: "kit", title: "Our filming kit", sub: "The cameras and microphones behind every hotel film.", test: (d) => /camera/i.test(d.category || "") },
+  { id: "us", title: "From us", sub: "Our free hotel tools and guides.", test: (d) => d.category === "Our sites" },
   { id: "other", title: "Other perks", sub: "Useful offers that aren't about travel.", test: () => true },
 ];
 const OWN_SITE = /(^|\/\/)([a-z0-9-]+\.)?(uncharteditinerary\.com|stayodds\.com)(\/|$)/i;
@@ -298,7 +299,7 @@ function renderFilters() {
   const all = getAllDeals();
   const search = nav.querySelector(".dl-search");
   for (const sh of SHELVES) {
-    const n = all.filter((d) => !OWN_SITE.test(d.url || "") && shelfOf(d) === sh.id).length;
+    const n = all.filter((d) => (d.category === "Our sites" || !OWN_SITE.test(d.url || "")) && shelfOf(d) === sh.id).length;
     if (!n) continue;
     const a = document.createElement("a");
     a.href = `#dl-${sh.id}`;
@@ -318,7 +319,7 @@ function renderSections() {
   if (!root) return;
   const q = state.searchQuery.trim().toLowerCase();
   const all = getAllDeals()
-    .filter((d) => !OWN_SITE.test(d.url || ""))
+    .filter((d) => (d.category === "Our sites" || !OWN_SITE.test(d.url || "")))
     .filter((d) => {
       if (!q) return true;
       return [d.title, d.category, d.badge, d.description, d.promoCode].filter(Boolean).join(" ").toLowerCase().includes(q);

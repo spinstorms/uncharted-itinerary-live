@@ -894,6 +894,28 @@ def fetch_trending_affiliates_from_sheet(csv_url: str) -> list[dict[str, Any]]:
         return []
 
 
+
+def our_site_links() -> list:
+    """Correct, current links to our own sites for the Deals page ("From us" shelf)."""
+    try:
+        total = int(json.loads((ROOT / "data" / "stayodds-index.json").read_text()).get("totalProperties") or 0)
+    except Exception:
+        total = 0
+    count = f"{total // 100 * 100:,}+" if total >= 200 else "thousands of"
+    base = {"source": "site", "section": "From us", "featured": False, "category": "Our sites", "promoCode": "",
+            "inCurated": False, "mentionedIn": []}
+    return [
+        {**base, "id": "own-stayodds", "title": "StayOdds", "badge": "Free",
+         "description": f"Compare {count} luxury hotels by the odds you'll love your stay.",
+         "url": "https://stayodds.com/", "buttonLabel": "Open"},
+        {**base, "id": "own-hotel-map", "title": "Our hotel map", "badge": "Free",
+         "description": "Every hotel we've stayed in and reviewed, on one map.",
+         "url": "https://uncharteditinerary.com/hotels/", "buttonLabel": "Open"},
+        {**base, "id": "own-cameras", "title": "Travel camera comparison", "badge": "Free",
+         "description": "The cameras we film with, compared side by side.",
+         "url": "https://uncharteditinerary.com/cameras/", "buttonLabel": "Open"},
+    ]
+
 def main() -> None:
     config = json.loads(CONFIG_PATH.read_text(encoding="utf-8"))
     DATA_DIR.mkdir(parents=True, exist_ok=True)
@@ -1196,12 +1218,13 @@ def main() -> None:
         if key in video_link_map:
             c["mentionedIn"] = video_link_map[key]["mentionedIn"]
 
-    # links back to our own sites (old live.uncharteditinerary.com pages, stayodds.com, "300 hotels" lines in old
-    # video descriptions) are not deals, so they never appear on the deals page
+    # links back to our own sites in old video descriptions are often stale (live.uncharteditinerary.com pages,
+    # "300 hotels"), so they're dropped and replaced by one correct, current set of "From us" links
     _own = re.compile(r"(^|//)([a-z0-9-]+\.)?(uncharteditinerary\.com|stayodds\.com)(/|$)", re.I)
     extra_from_videos = [
         item for item in video_link_map.values() if not item["inCurated"] and not _own.search(item.get("url") or "")
     ]
+    extra_from_videos += our_site_links()
 
     affiliates_payload = {
         "updatedAt": now_iso,

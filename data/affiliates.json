@@ -1175,5 +1175,51 @@
       "sortOrder": 65
     }
   ],
-  "fromVideos": []
+  "fromVideos": [
+    {
+      "source": "site",
+      "section": "From us",
+      "featured": false,
+      "category": "Our sites",
+      "promoCode": "",
+      "inCurated": false,
+      "mentionedIn": [],
+      "id": "own-stayodds",
+      "title": "StayOdds",
+      "badge": "Free",
+      "description": "Compare 3,900+ luxury hotels by the odds you'll love your stay.",
+      "url": "https://stayodds.com/",
+      "buttonLabel": "Open"
+    },
+    {
+      "source": "site",
+      "section": "From us",
+      "featured": false,
+      "category": "Our sites",
+      "promoCode": "",
+      "inCurated": false,
+      "mentionedIn": [],
+      "id": "own-hotel-map",
+      "title": "Our hotel map",
+      "badge": "Free",
+      "description": "Every hotel we've stayed in and reviewed, on one map.",
+      "url": "https://uncharteditinerary.com/hotels/",
+      "buttonLabel": "Open"
+    },
+    {
+      "source": "site",
+      "section": "From us",
+      "featured": false,
+      "category": "Our sites",
+      "promoCode": "",
+      "inCurated": false,
+      "mentionedIn": [],
+      "id": "own-cameras",
+      "title": "Travel camera comparison",
+      "badge": "Free",
+      "description": "The cameras we film with, compared side by side.",
+      "url": "https://uncharteditinerary.com/cameras/",
+      "buttonLabel": "Open"
+    }
+  ]
 }
