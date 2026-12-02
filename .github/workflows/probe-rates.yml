@@ -3,11 +3,13 @@ on:
   workflow_dispatch:
     inputs:
       ids: { description: "LiteAPI hotel ids, space separated", required: true }
+      checkin: { description: "Check-in YYYY-MM-DD (blank = 60 days from today)", required: false, default: "" }
+      nights: { description: "Nights", required: false, default: "2" }
 jobs:
   run:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: python3 -u scripts/probe_rates.py ${{ inputs.ids }}
+      - run: python3 -u scripts/probe_rates.py --checkin "${{ inputs.checkin }}" --nights "${{ inputs.nights }}" ${{ inputs.ids }}
         env:
           NUITEE_API_KEY: ${{ secrets.NUITEE_API_KEY }}
