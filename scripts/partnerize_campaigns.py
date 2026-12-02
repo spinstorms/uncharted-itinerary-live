@@ -66,6 +66,24 @@ for pid in ids:
         if camps:
             entry["campaigns"] = camps
             break
+    # the camref (tracking code) is only in each campaign's own details / tracking link: look there too
+    import re as _re
+    for c in entry["campaigns"]:
+        if c.get("camref"):
+            continue
+        cid = c.get("campaign_id")
+        for url in (f"https://api.partnerize.com/user/publisher/{pid}/campaign/{cid}",
+                    f"https://api.partnerize.com/user/publisher/{pid}/campaign/{cid}/tracking_link",
+                    f"https://api.partnerize.com/v3/partner/publishers/{pid}/campaigns/{cid}",
+                    f"https://api.partnerize.com/v3/partner/publishers/{pid}/campaigns/{cid}/participation"):
+            st, data = get(url)
+            txt = json.dumps(data) if data is not None else ""
+            print("campaign probe", url.split('.com')[1], st, json.dumps(shape(data))[:400])
+            m = _re.search(r'"camref"\s*:\s*"([A-Za-z0-9]+)"', txt) or _re.search(r"camref:([A-Za-z0-9]+)", txt)
+            if m:
+                c["camref"] = m.group(1)
+                print("  camref found for", c.get("title"))
+                break
     out["publishers"].append(entry)
 for p in out["publishers"]:
     for c in p["campaigns"]:
