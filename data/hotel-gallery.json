@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T19:56:19+00:00",
+ "updatedAt": "2026-12-02T20:00:16+00:00",
  "note": "LiteAPI (Nuitee) hotel photos, licensed for display with bookings. Max 8 per hotel.",
  "matchedByName": [],
  "hotels": {
@@ -8850,6 +8850,43 @@
     }
    ]
   },
+  "auberge-la-feniere": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1359293.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1359302.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1359294.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1359304.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1359303.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1359295.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1359297.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1359296.jpg",
+     "c": ""
+    }
+   ]
+  },
   "auberge-saint-antoine": {
    "src": "liteapi",
    "liteapiId": "lp347d8",
@@ -8885,6 +8922,39 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/250834982.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "auberge-tokito": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1433301.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1433299.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1433304.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1433300.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1433302.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1433303.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1433305.jpg",
      "c": ""
     }
    ]
@@ -9368,6 +9438,43 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/621662376.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "azuma-farm-koiwai": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1689232.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1645721.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1645720.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1645715.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1645705.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1645706.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1645707.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1645708.jpg",
      "c": ""
     }
    ]
@@ -14157,6 +14264,43 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/536754135.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "boutique-hotel-puglia-paragon-700-boutique-hotel-spa": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1583269.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1309985.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1583270.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1309976.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1309974.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1309977.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1583279.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1583268.jpg",
      "c": ""
     }
    ]
@@ -24636,6 +24780,43 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/506371670.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "conservatorium-hotel": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1084529.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1084528.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1084530.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1084527.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1084533.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1084534.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1084535.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1084536.jpg",
      "c": ""
     }
    ]
@@ -35251,6 +35432,43 @@
     }
    ]
   },
+  "four-seasons-cartagena": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1693412.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1683148.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1683259.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1682812.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1681020.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1680572.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1681131.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1681244.jpg",
+     "c": ""
+    }
+   ]
+  },
   "four-seasons-chiang-mai": {
    "src": "liteapi",
    "liteapiId": "lp1b9b6",
@@ -40588,6 +40806,43 @@
     },
     {
      "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1403678.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "genieerhotel-bergergut": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1620667.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1620693.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1620684.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1620689.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1620690.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1620694.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1620695.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1620697.jpg",
      "c": ""
     }
    ]
@@ -50640,6 +50895,43 @@
     }
    ]
   },
+  "hotel-icon-hong-kong": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1099329.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1099330.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1099331.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1099332.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1099333.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1099335.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1099336.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1099337.jpg",
+     "c": ""
+    }
+   ]
+  },
   "hotel-il-pellicano-tuscany": {
    "src": "liteapi",
    "liteapiId": "lpead5e",
@@ -55585,6 +55877,43 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/ex_aed019c2_z.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "hyakuna-garan": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1706761.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1706762.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1706763.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1706764.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1706765.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1706766.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1706767.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1706768.jpg",
      "c": ""
     }
    ]
@@ -62096,6 +62425,43 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/440649779.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "kifune-ugenta": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1096294.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1096295.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1079129.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1096296.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1096297.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1096298.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1096299.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1096300.jpg",
      "c": ""
     }
    ]
@@ -84179,6 +84545,43 @@
     }
    ]
   },
+  "paradise-city": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1440781.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1440783.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1440782.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1440784.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1440785.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1440786.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1440787.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1440788.jpg",
+     "c": ""
+    }
+   ]
+  },
   "paradise-cove-boutique-hotel": {
    "src": "liteapi",
    "liteapiId": "lp2f7a3",
@@ -85228,6 +85631,43 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/248935820.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "park-hyatt-london-river-thames": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1506256.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1506257.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1506270.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1506258.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1506267.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1506266.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1506259.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1506265.jpg",
      "c": ""
     }
    ]
@@ -94085,6 +94525,43 @@
     }
    ]
   },
+  "rosewood-jeddah-hotel": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1665804.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1665807.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1665829.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1665828.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1665808.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1665810.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1665813.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1665814.jpg",
+     "c": ""
+    }
+   ]
+  },
   "rosewood-kauri-cliffs": {
    "src": "liteapi",
    "liteapiId": "lp7a89b",
@@ -95717,6 +96194,43 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/513155914.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "ryotei-hanzuiryo": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1400086.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1400085.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1400087.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1400088.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1400089.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1400090.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1400091.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1400092.jpg",
      "c": ""
     }
    ]
@@ -104679,6 +105193,43 @@
     }
    ]
   },
+  "stary-niedzwiedz": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1704807.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1704815.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1704816.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1704813.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1704824.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1704820.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1704821.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1704819.jpg",
+     "c": ""
+    }
+   ]
+  },
   "steenberg-hotel": {
    "src": "liteapi",
    "liteapiId": "lp3ebc3",
@@ -110874,6 +111425,43 @@
     }
    ]
   },
+  "the-feathers-hotel-at-woodstock": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1501833.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1501835.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1501832.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1501834.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1501836.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1501837.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1501838.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1501839.jpg",
+     "c": ""
+    }
+   ]
+  },
   "the-fife-arms": {
    "src": "liteapi",
    "liteapiId": "lp6567382b",
@@ -112508,6 +113096,43 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/ex_28bb9c6f_z.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "the-johri-jaipur": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1291588.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1291589.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1291590.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1291591.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1291592.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1291593.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1291594.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1291595.jpg",
      "c": ""
     }
    ]
@@ -116349,6 +116974,43 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/445094482.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "the-oberoi-vanyavilas-wildlife-resort-ranthambore": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1704678.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1106744.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1704679.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1704689.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1704680.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1704683.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1704684.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1704681.jpg",
      "c": ""
     }
    ]
@@ -122370,6 +123032,43 @@
     }
    ]
   },
+  "the-st-regis-al-mouj-muscat-resort": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1647529.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1647542.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1647596.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1647597.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1647598.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1647599.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1647600.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1647601.jpg",
+     "c": ""
+    }
+   ]
+  },
   "the-st-regis-amman": {
    "src": "liteapi",
    "liteapiId": "lp200482",
@@ -122561,6 +123260,43 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/522478024.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "the-st-regis-belgrade": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1477207.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1663488.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1477213.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1477209.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1477208.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1477210.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1663486.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1477216.jpg",
      "c": ""
     }
    ]
@@ -123885,6 +124621,43 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/434776486.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "the-st-regis-venice": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1680012.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1680011.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1605881.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1605873.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1680010.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1605895.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1605900.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1605903.jpg",
      "c": ""
     }
    ]
@@ -126880,6 +127653,43 @@
     }
    ]
   },
+  "tivoli-carvoeiro-algarve-resort": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1636983.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1514925.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1514927.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1514926.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1514935.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1514934.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1514936.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1514932.jpg",
+     "c": ""
+    }
+   ]
+  },
   "tivoli-doelen-amsterdam": {
    "src": "liteapi",
    "liteapiId": "lp2483d",
@@ -128085,6 +128895,43 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/448432699.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "tsuruko": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1640191.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1640192.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1640193.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1640194.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1640195.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1640196.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1640197.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1640198.jpg",
      "c": ""
     }
    ]
@@ -135842,6 +136689,43 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/112249176.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "yanbai-villa-beijing": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1639936.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1639937.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1639948.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1639938.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1639940.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1639943.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1639944.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1639947.jpg",
      "c": ""
     }
    ]
