@@ -40,12 +40,19 @@ jobs:
           HOTEL_BOOKING_SHEET_CSV_URL: ${{ vars.HOTEL_BOOKING_SHEET_CSV_URL }}
         run: python3 scripts/sync.py
 
+      - name: Attach the new video to scores Oliver gave in advance (free, Supabase only)
+        if: hashFiles('data/pending-reviews.json') != ''
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
+        run: python3 scripts/apply_pending_reviews.py || true
+
       - name: Commit updated feed data if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           if ! git diff --quiet data/ sitemap.xml; then
-            git add data/videos.json data/affiliates.json data/hotels.json sitemap.xml
+            git add data/videos.json data/affiliates.json data/hotels.json data/pending-reviews.json sitemap.xml
             git commit -m "chore: auto-sync YouTube videos, hotel map & affiliates"
             git pull --rebase -X ours origin main
             git push origin main
