@@ -260,6 +260,16 @@ def translate(dist: Path, langs: list[str], budget_s: int) -> None:
     counts = Counter(s for strs in pages.values() for s in strs)
     # most-used text first, so a partial run already covers the menus, buttons and shared blocks
     wanted = [s for s, _ in counts.most_common()] + sorted(ui_strings() - set(counts))
+    if os.environ.get("TRANSLATE_SCOPE", "").strip().lower() == "common":
+        # site wording only (menus, buttons, headings, labels shared across pages, app strings):
+        # run for every language before any hotel write-ups, so each language reads properly first
+        common = {s for s, n in counts.items() if n >= COMMON_MIN_PAGES} | ui_strings()
+        # plus everything on the main section pages (home, compare, insights, brands, holidays, deals, videos...)
+        for pk, strs in pages.items():
+            if "__" not in pk:
+                common |= strs
+        wanted = [s for s in wanted if s in common]
+        print(f"Site wording only: {len(wanted)} strings", flush=True)
     deadline = time.time() + budget_s
     print(f"{len(pages)} pages, {len(wanted)} unique strings, {sum(map(len, wanted)):,} characters", flush=True)
     for lang in langs:

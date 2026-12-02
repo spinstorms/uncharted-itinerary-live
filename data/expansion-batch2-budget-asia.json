@@ -1,0 +1,101 @@
+{
+ "source": "Budget and mid-scale Asia hotels suggested by Antigravity (Dec 2026), approved by Oliver 2 Dec 2026. Only name, brand, city and country are taken from that list: pins, photos, guest scores and LiteAPI ids are filled from LiteAPI, OpenStreetMap and Tripadvisor by the workflow; nothing is estimated.",
+ "hotels": [
+  {
+   "name": "Moxy Bangkok Ratchaprasong",
+   "brand": "Moxy Hotels",
+   "city": "Bangkok",
+   "country": "Thailand"
+  },
+  {
+   "name": "Courtyard by Marriott Bangkok Sukhumvit 20",
+   "brand": "Courtyard by Marriott",
+   "city": "Bangkok",
+   "country": "Thailand"
+  },
+  {
+   "name": "Aloft Bangkok Sukhumvit 11",
+   "brand": "Aloft Hotels",
+   "city": "Bangkok",
+   "country": "Thailand"
+  },
+  {
+   "name": "Hilton Garden Inn Bangkok Silom",
+   "brand": "Hilton Garden Inn",
+   "city": "Bangkok",
+   "country": "Thailand"
+  },
+  {
+   "name": "Hyatt Place Bangkok Sukhumvit",
+   "brand": "Hyatt Place",
+   "city": "Bangkok",
+   "country": "Thailand"
+  },
+  {
+   "name": "Courtyard by Marriott Phuket, Patong Beach Resort",
+   "brand": "Courtyard by Marriott",
+   "city": "Patong, Phuket",
+   "country": "Thailand"
+  },
+  {
+   "name": "Courtyard by Marriott Chiang Mai",
+   "brand": "Courtyard by Marriott",
+   "city": "Chiang Mai",
+   "country": "Thailand"
+  },
+  {
+   "name": "Courtyard by Marriott Bali Seminyak Resort",
+   "brand": "Courtyard by Marriott",
+   "city": "Seminyak, Bali",
+   "country": "Indonesia"
+  },
+  {
+   "name": "Aloft Bali Kuta at Beachwalk",
+   "brand": "Aloft Hotels",
+   "city": "Kuta, Bali",
+   "country": "Indonesia"
+  },
+  {
+   "name": "Hilton Garden Inn Bali Ngurah Rai Airport",
+   "brand": "Hilton Garden Inn",
+   "city": "Tuban, Bali",
+   "country": "Indonesia"
+  },
+  {
+   "name": "Fairfield by Marriott Bali Kuta Sunset Road",
+   "brand": "Fairfield by Marriott",
+   "city": "Kuta, Bali",
+   "country": "Indonesia"
+  },
+  {
+   "name": "Courtyard by Marriott Danang Han River",
+   "brand": "Courtyard by Marriott",
+   "city": "Da Nang",
+   "country": "Vietnam"
+  },
+  {
+   "name": "Hilton Garden Inn Da Nang",
+   "brand": "Hilton Garden Inn",
+   "city": "Da Nang",
+   "country": "Vietnam"
+  },
+  {
+   "name": "Hilton Garden Inn Hanoi",
+   "brand": "Hilton Garden Inn",
+   "city": "Hanoi",
+   "country": "Vietnam"
+  },
+  {
+   "name": "Aloft Kuala Lumpur Sentral",
+   "brand": "Aloft Hotels",
+   "city": "Kuala Lumpur",
+   "country": "Malaysia"
+  },
+  {
+   "name": "Hyatt Place Kuala Lumpur Bukit Jalil",
+   "brand": "Hyatt Place",
+   "city": "Kuala Lumpur",
+   "country": "Malaysia"
+  }
+ ]
+}

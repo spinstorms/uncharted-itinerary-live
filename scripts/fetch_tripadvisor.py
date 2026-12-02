@@ -9,6 +9,7 @@ A result is only accepted when the name matches (same strict rule as map pins) A
   --max-calls N   stop after about N locations have been returned (Tripadvisor bills per location: $0.015 each for
                   the first 1,000 a month, so the default 900 caps a run at about $13.50)
   --refresh-days  re-check a hotel only after this many days (default 180)
+  --only ID,ID    check just these hotel ids (e.g. a newly added batch)
 Order: World's 50 Best and MICHELIN Key hotels first, then hotels without a guest score, then the rest.
 Switch off everywhere by setting "enabled": false in data/tripadvisor-settings.json.
 
@@ -109,7 +110,9 @@ def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--max-calls", type=int, default=900)
     ap.add_argument("--refresh-days", type=int, default=180)
+    ap.add_argument("--only", default="", help="comma-separated hotel ids: check just these hotels")
     args = ap.parse_args()
+    only = {x.strip() for x in args.only.split(",") if x.strip()}
     key = os.environ.get("TRIPADVISOR_API_KEY", "").strip()
     if not key:
         print("Tripadvisor: no TRIPADVISOR_API_KEY secret yet - skipped")
@@ -140,7 +143,7 @@ def main() -> int:
             print(f"  dropped earlier match {pid}: '{t.get('name')}' is not the same hotel")
             del store["hotels"][pid]
     todo = [p for p in priority(props)
-            if not fresh((store["hotels"].get(p["id"]) or {}).get("fetched")) and not fresh(store["unmatched"].get(p["id"]))]
+            if (not only or p["id"] in only) and not fresh((store["hotels"].get(p["id"]) or {}).get("fetched")) and not fresh(store["unmatched"].get(p["id"]))]
     print(f"Tripadvisor: {len(todo)} hotels to check, budget {args.max_calls} calls")
     calls = matched = 0
     stamp = datetime.now(timezone.utc).date().isoformat()

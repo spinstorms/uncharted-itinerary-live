@@ -21,7 +21,47 @@ permissions:
   actions: write
 
 jobs:
+  # Approved by Oliver, 2 Dec 2026: site wording (menus, buttons, headings, labels) for every language first,
+  # then hotel write-ups. Same free daily allowance; only the order changes.
+  wording:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix:
+        lang: ${{ fromJSON(inputs.langs || '["de","ja","ko","zh-Hans","id","fa","ar","fr","it","es","pt-BR"]') }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Build the site
+        run: python3 scripts/build_stayodds_domain.py
+      - name: Translate site wording (${{ matrix.lang }})
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          TRANSLATE_SCOPE: common
+          TRANSLATE_BUDGET_SECONDS: "5400"
+          TRANSLATE_THREADS: "4"
+        run: python3 scripts/translate_site.py --translate .stayodds-dist ${{ matrix.lang }}
+      - name: Save translations
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/i18n-cache/${{ matrix.lang }}.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: site wording translations (${{ matrix.lang }})"
+            for i in 1 2 3 4 5; do
+              git pull --rebase -X ours origin main && git push origin main && break
+              sleep $((RANDOM % 20 + 5))
+            done
+          fi
+
   translate:
+    needs: wording
+    if: always()
     runs-on: ubuntu-latest
     timeout-minutes: 350
     strategy:
