@@ -283,19 +283,26 @@ def build_post(md_path: Path) -> dict[str, Any]:
     pub_date = str(fm.get("published_date") or datetime.now(timezone.utc).strftime("%Y-%m-%d"))
     upd_date = str(fm.get("updated_date") or pub_date)
 
-    scores = fm.get("scores") or {}
+    # Scores always come from Oliver's existing StayOdds scores on the website (never re-scored from the review)
+    site_scores = {}
+    try:
+        for h in json.loads((ROOT / "data" / "stayodds-visited.json").read_text(encoding="utf-8"))["hotels"]:
+            if h.get("id") == stayodds_slug:
+                site_scores = h.get("scores") or {}
+                break
+    except Exception:  # noqa: BLE001
+        site_scores = {}
     cat_map = [
         ("Value", "value"),
-        ("Room", "room"),
-        ("Facilities", "facilities"),
-        ("Resort Feel", "resort_feel"),
+        ("Rooms", "rooms"),
+        ("Facilities &amp; Resort Feel", "grounds"),
         ("Food", "food"),
-        ("Service & Communication", "service_communication"),
+        ("Service", "service"),
     ]
     score_boxes = []
     numeric_vals = []
     for label, key in cat_map:
-        val = scores.get(key)
+        val = site_scores.get(key)
         if val is not None:
             fval = float(val)
             numeric_vals.append(fval)

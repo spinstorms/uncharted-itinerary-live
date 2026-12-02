@@ -12,13 +12,6 @@ youtube_video_id: "FrsCQh1hzes"
 published_date: "2026-12-02"
 updated_date: "2026-12-02"
 summary: "Ranked the second-best hotel in the world, and it's easy to see why: lily ponds and water features that make you forget you're in Bangkok, superb pools, riverside restaurants that don't break the bank and a free boat to the mall. Only the busy, less personal service keeps it from number one."
-scores:
-  value: 5
-  room: 4
-  facilities: 5
-  resort_feel: null
-  food: 4
-  service_communication: 4
 logistics:
   transfer: "About 45 minutes to an hour from the airport. Bangkok traffic is heavy, so add time wherever you go. Grab is very good value (around $10–11 from the airport). The hotel's free shuttle boat runs to ICONSIAM mall and the nearest river pier for ferries."
   beach_and_water: "City hotel on the Chao Phraya River. Big outdoor pools with a jacuzzi section; the river itself is brown, but the view is relaxing, especially at night."

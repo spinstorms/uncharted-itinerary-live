@@ -12,13 +12,6 @@ youtube_video_id: "GYA3bGTBlk0"
 published_date: "2026-12-02"
 updated_date: "2026-12-02"
 summary: "A small independent resort that punches well above its weight: one of the best villa pools we've swum in, an open kitchen and underwater bar, no room-service charges and turtles off the beach. Bring water shoes, and don't expect much else to do on the island."
-scores:
-  value: 5
-  room: 4
-  facilities: 5
-  resort_feel: null
-  food: 4
-  service_communication: 4
 logistics:
   transfer: "Gili Meno is the quietest of the three Gili Islands. Arrival is by boat; we came on from here to The Sira on Lombok."
   beach_and_water: "Right on the sea, but there's plenty of coral at the shoreline and in the water, so wear water shoes. The water is warm and great for snorkelling: we swam with turtles and saw lots of reef fish around the underwater statues just along the beach."

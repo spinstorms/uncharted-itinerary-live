@@ -12,13 +12,6 @@ youtube_video_id: "OUBoO0NUats"
 published_date: "2026-12-02"
 updated_date: "2026-12-02"
 summary: "An unforgettable experience — jaw-dropping views from check-in, breakfast and every villa pool, bath-warm sea, the White Lotus bar, and service where everyone knows your name. The villa itself, though, is dated, insect-prone and badly thought out."
-scores:
-  value: 3
-  room: 3
-  facilities: 5
-  resort_feel: null
-  food: 5
-  service_communication: 5
 logistics:
   transfer: ""
   beach_and_water: "The sea was the warmest I've ever swum in and very shallow (you can stand everywhere, even on a paddleboard), but rocky with coral: bring water shoes. In late May it was a little muddy after rain; January–February (Thailand's high season) should bring clearer water."

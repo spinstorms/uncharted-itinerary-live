@@ -12,13 +12,6 @@ youtube_video_id: "pyfGUOlFr3A"
 published_date: "2026-12-02"
 updated_date: "2026-12-02"
 summary: "Fun, Miami-style design, a properly warm main pool, very helpful staff and a pool villa for about £220. It's the top end of Gili T, but still excellent value. Bring insect repellent and water shoes, and don't expect perfect floor tiles."
-scores:
-  value: 5
-  room: 4
-  facilities: 5
-  resort_feel: 5
-  food: 3.75
-  service_communication: 5
 logistics:
   transfer: "Gili Trawangan is the Gili island closest to Lombok; you arrive by boat. Cocana's beach club is across the road from the hotel."
   beach_and_water: "Cocana is on the sunset side, facing Bali. At high tide there's a band of coral to stand on, so bring water shoes. Around 3–4pm at low tide the coral line drops away, there's no current and the water is warm (my watch said 32°C), calm and clear."

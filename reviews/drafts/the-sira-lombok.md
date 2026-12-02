@@ -12,13 +12,6 @@ youtube_video_id: "dR55gdbs_zo"
 published_date: "2026-12-02"
 updated_date: "2026-12-02"
 summary: "The best hotel breakfast we have ever had, beachfront pool villas that feel genuinely exclusive, and strong points value. The trade-offs are pricey food after breakfast, choppier sea than the Gilis and a one-hour trip to town."
-scores:
-  value: 5
-  room: 5
-  facilities: 4
-  resort_feel: null
-  food: 5
-  service_communication: 5
 logistics:
   transfer: "We came over from the Gili Islands. The nearest port is about 15 minutes away, and a private boat can collect you from the hotel's beach. That costs more than the public boats, but it means you can stay on Gili T for dinner and come back at 8pm, after the last public boat. The hotel runs its own transport too, but it is very expensive."
   beach_and_water: "A long, easy sandy beach with a strip of grass and palms along the top. There's no coral underfoot where you walk, but you reach some once you swim out. The waves were stronger than at the Gilis on most of our days, so the pools did more of the work."

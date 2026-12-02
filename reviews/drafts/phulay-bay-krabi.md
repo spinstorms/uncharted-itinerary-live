@@ -12,13 +12,6 @@ youtube_video_id: "-jBV9Gn21ZM"
 published_date: "2026-12-02"
 updated_date: "2026-12-02"
 summary: "The world's first Ritz-Carlton Reserve has my favourite hotel rooms ever: huge, spotless, with 20-foot ceilings and the most comfortable bed I've slept in. Add a butler who appears like a genie, a pool facing the Hangover Part II cliffs, a free vitality pool and the Hong Island boat trip. There's no beach, though."
-scores:
-  value: 4
-  room: 5
-  facilities: 4
-  resort_feel: null
-  food: 4
-  service_communication: 5
 logistics:
   transfer: "Krabi, on the Andaman Sea. Hong Island is about 15 minutes by the hotel's longtail boat."
   beach_and_water: "There's no swimmable beach at the hotel, just sea views and morning yoga by the water. For soft sand and clear water, take the longtail boat to Hong Island; I'd pick it over Maya Bay, and you can actually swim there."

@@ -12,13 +12,6 @@ youtube_video_id: "JV1HuujJJ4k"
 published_date: "2026-12-02"
 updated_date: "2026-12-02"
 summary: "Lush gardens, a 40,000 sq ft saltwater lagoon you can swim across the whole resort, a cloud-like bed, butlers and one of Bali's best breakfasts. The villas are superb; some rooms in the original 2008 building feel their age."
-scores:
-  value: 4
-  room: 4
-  facilities: 5
-  resort_feel: 5
-  food: 5
-  service_communication: 5
 logistics:
   transfer: ""
   beach_and_water: "Very soft sand on Nusa Dua beach, with privacy-screened sunbeds. A reef offshore keeps the water still in the evenings; it was high tide when we filmed. Villas open straight onto the huge saltwater lagoon, which links to the main pool and the beach."

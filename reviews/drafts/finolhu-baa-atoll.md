@@ -12,13 +12,6 @@ youtube_video_id: "8ck7ZCsdtCQ"
 published_date: "2026-12-02"
 updated_date: "2026-12-02"
 summary: "The longest natural sandbank in the Maldives, with a huge calm lagoon on one side and the ocean on the other. There's a lot to do and the water villas are lovely. Get a meal plan (dinner for two can be $250) and wear water shoes to get past the coral."
-scores:
-  value: 5
-  room: 5
-  facilities: 5
-  resort_feel: null
-  food: 4
-  service_communication: 4
 logistics:
   transfer: "Baa Atoll, a UNESCO biosphere reserve. You arrive at a jetty with beaches on both sides, a short walk from reception."
   beach_and_water: "Super-soft powdery sand, but a strip of coral (under about 5 m) runs along the whole shore, so wear water shoes or flip-flops to get in. The lagoon stays calm even with 10-ft waves on the ocean side. In late October rain had clouded the lagoon for a couple of days while the ocean side was crystal clear."

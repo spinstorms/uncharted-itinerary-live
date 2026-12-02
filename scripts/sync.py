@@ -1256,7 +1256,15 @@ def main() -> None:
         (f"{base_url}/faq/", "monthly", "0.85"),
         (f"{base_url}/contact/", "monthly", "0.80"),
         (f"{base_url}/privacy/", "monthly", "0.60"),
+        (f"{base_url}/terms/", "yearly", "0.40"),
     ]
+    # written reviews and travel guides (each folder with an index.html is a real, indexable page)
+    for section, prio in (("reviews", "0.90"), ("guides", "0.85")):
+        sec_dir = ROOT / section
+        if (sec_dir / "index.html").exists():
+            sitemap_entries.append((f"{base_url}/{section}/", "weekly", prio))
+            for page in sorted(sec_dir.glob("*/index.html")):
+                sitemap_entries.append((f"{base_url}/{section}/{page.parent.name}/", "monthly", prio))
 
     url_blocks = "\n".join(
         f"  <url>\n    <loc>{html.escape(loc)}</loc>\n    <lastmod>{today_utc}</lastmod>\n    <changefreq>{freq}</changefreq>\n    <priority>{prio}</priority>\n  </url>"
