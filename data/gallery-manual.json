@@ -1,5 +1,5 @@
 {
-  "note": "LiteAPI ids pinned by hand where the name search fails (checked: same hotel, same address). 'photos' = official photos for hotels LiteAPI doesn't carry. Official photos are saved once as assets/card-photos/<id>.webp by scripts/fetch_official_photos.py.",
+  "note": "LiteAPI ids pinned by hand where the name search fails (checked: same hotel, same address). 'photos' = official photos for hotels LiteAPI doesn't carry. Official photos are saved once as assets/card-photos/<id>.webp by scripts/fetch_official_photos.py. \"galleries\": {id: [{u,c}]} official photo sets used when LiteAPI has none (linked, not stored).",
   "liteapiIds": {
     "the-puli-shanghai": "lp43c54",
     "montage-kapalua-bay": "lp68c89",
@@ -16,7 +16,7 @@
     "club-med-kani": "https://assets.dream.clubmed/pm_7531_489_489441-m310fbj6ax-swhr.jpg",
     "intercontinental-hayman-island": "https://haymanisland.intercontinental.com/wp-content/uploads/2021/06/Untitled-design-2021-06-15T173916.319-1024x758.jpg",
     "calcot-manor": "https://hotelcms-production.imgix.net/calcot.co/wp-content/uploads/2026/04/imgi_42_22_May_Calcot_WR_-55.jpg",
-    "aluka-bingin": "https://images.squarespace-cdn.com/content/v1/687e6c66a42edc2a08066908/251f5b6f-8f05-468f-8608-3c5febf7197e/pool+area+1.jpg",
+    "aluka-bingin": "https://images.squarespace-cdn.com/content/v1/687e6c66a42edc2a08066908/4a154a18-4070-4971-9221-5abfac77f1e4/pool+area+3.jpg",
     "1884-norderney": "https://1884-norderney.de/wp-content/uploads/2023/04/1884_Norderney_Aussenansicht_6.jpg",
     "25hours-hotel-paper-island": "https://pixcdn.co/photos/1920x1080/18241/1824145/1824145536.webp",
     "abac-restaurant-hotel": "https://abacbarcelona.com/media/pages/img-hero-banner-01-2560x1440.webp",
@@ -200,5 +200,41 @@
     "wymara-resort-villas-turks-and-caicos": "https://lirp.cdn-website.com/1ce73612/dms3rep/multi/opt/Wymara+Resort+and+Villas+Turks+and+Caicos-1920w.jpg",
     "youonejae": "https://youonejae.com/images/main/s02_03.png",
     "yufuin-tamanoyu": "https://tamanoyu.co.jp/wp/wp-content/uploads/2025/04/en_slider_1_1.jpg"
+  },
+  "galleries": {
+    "aluka-bingin": [
+      {
+        "u": "https://images.squarespace-cdn.com/content/v1/687e6c66a42edc2a08066908/4a154a18-4070-4971-9221-5abfac77f1e4/pool+area+3.jpg?format=1500w",
+        "c": "pool"
+      },
+      {
+        "u": "https://images.squarespace-cdn.com/content/v1/687e6c66a42edc2a08066908/e472ccfd-0da6-42aa-9b1e-ededdfe97ce5/DSC02621-HDR.jpg?format=1500w",
+        "c": "pool courtyard"
+      },
+      {
+        "u": "https://images.squarespace-cdn.com/content/v1/687e6c66a42edc2a08066908/19787f2a-f085-4dba-8543-663c89889d3c/bedroom+1_3.jpg?format=1500w",
+        "c": "bedroom"
+      },
+      {
+        "u": "https://images.squarespace-cdn.com/content/v1/687e6c66a42edc2a08066908/2add2f81-0a38-423d-af7f-bef7a3d362b5/livingroom+1_5.jpg?format=1500w",
+        "c": "living room"
+      },
+      {
+        "u": "https://images.squarespace-cdn.com/content/v1/687e6c66a42edc2a08066908/251f5b6f-8f05-468f-8608-3c5febf7197e/pool+area+1.jpg?format=1500w",
+        "c": "pool terrace"
+      },
+      {
+        "u": "https://images.squarespace-cdn.com/content/v1/687e6c66a42edc2a08066908/1b6465ef-9f01-4596-8c7c-9bfe5906b113/livingroom+6.jpg?format=1500w",
+        "c": "living and dining"
+      },
+      {
+        "u": "https://images.squarespace-cdn.com/content/v1/687e6c66a42edc2a08066908/847e9cc8-04ca-405c-b97d-2c424985a0ea/pool+1_4.jpg?format=1500w",
+        "c": "pool"
+      },
+      {
+        "u": "https://images.squarespace-cdn.com/content/v1/687e6c66a42edc2a08066908/10596d75-96e1-4a03-8c5a-7de90d36d27c/03.jpg?format=1500w",
+        "c": "reception"
+      }
+    ]
   }
 }

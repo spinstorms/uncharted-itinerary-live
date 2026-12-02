@@ -75,10 +75,12 @@ def main() -> None:
     if os.environ.get("GALLERY_SEARCH"):
         search([q for q in os.environ["GALLERY_SEARCH"].split(";") if q.strip()], key)
         return
-    manual = {}
+    manual, official = {}, {}
     mf = ROOT / "data" / "gallery-manual.json"
     if mf.exists():
-        manual = json.loads(mf.read_text(encoding="utf-8")).get("liteapiIds") or {}
+        mj = json.loads(mf.read_text(encoding="utf-8"))
+        manual = mj.get("liteapiIds") or {}
+        official = mj.get("galleries") or {}  # hand-picked official photo sets (linked from the hotel's own CDN)
     hotels = json.loads((ROOT / "data" / "stayodds-directory.json").read_text(encoding="utf-8"))["hotels"]
     old = json.loads(OUT.read_text(encoding="utf-8")) if OUT.exists() else {"hotels": {}}
     only = set(a for a in sys.argv[1:] if not a.startswith("--"))
@@ -86,6 +88,8 @@ def main() -> None:
 
     def work(h: dict):
         hid = h["id"]
+        if official.get(hid):
+            return hid, {"src": "official", "photos": official[hid][:8]}, None
         if only and hid not in only:
             return hid, old["hotels"].get(hid), None
         if not refresh and not only and old["hotels"].get(hid, {}).get("photos"):

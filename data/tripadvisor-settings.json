@@ -1,9 +1,13 @@
 {
- "enabled": true,
- "pins": {
-  "macakizi-bodrum": {
-   "id": "307427",
-   "query": "Macakizi Hotel Bodrum"
+  "enabled": true,
+  "pins": {
+    "macakizi-bodrum": {
+      "id": "307427",
+      "query": "Macakizi Hotel Bodrum"
+    },
+    "aluka-bingin": {
+      "id": "34342185",
+      "query": "Aluka Bingin"
+    }
   }
- }
 }
