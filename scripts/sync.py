@@ -1196,8 +1196,11 @@ def main() -> None:
         if key in video_link_map:
             c["mentionedIn"] = video_link_map[key]["mentionedIn"]
 
+    # links back to our own sites (old live.uncharteditinerary.com pages, stayodds.com, "300 hotels" lines in old
+    # video descriptions) are not deals, so they never appear on the deals page
+    _own = re.compile(r"(^|//)([a-z0-9-]+\.)?(uncharteditinerary\.com|stayodds\.com)(/|$)", re.I)
     extra_from_videos = [
-        item for item in video_link_map.values() if not item["inCurated"]
+        item for item in video_link_map.values() if not item["inCurated"] and not _own.search(item.get("url") or "")
     ]
 
     affiliates_payload = {

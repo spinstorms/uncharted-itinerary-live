@@ -205,16 +205,26 @@ function getAllDeals() {
   }));
 }
 
-// Shelves: a few clear groups instead of 14 category pills
+// Shelves, in the order a traveller needs them. Codes sit on their own row, so a code for an energy
+// company never lands next to the travel cards.
 const SHELVES = [
-  { id: "codes", title: "Codes to copy", sub: "Copy the code, then tap through. Each one is a real discount or bonus.", test: (d) => Boolean(d.promoCode) },
-  { id: "money", title: "Money, points & hotels", sub: "The cards and booking perks that pay for the next stay.", test: (d) => /points|card|money|hotels? & booking|booking/i.test(d.category || "") },
-  { id: "connected", title: "Stay connected", sub: "Data from the moment the plane lands.", test: (d) => /esim|connect/i.test(d.category || "") },
-  { id: "trip", title: "On the trip", sub: "Transfers, tours and the little things that make a trip easier.", test: (d) => /tour|experience|flight|comfort|perk|creator/i.test(d.category || "") },
-  { id: "kit", title: "Our filming kit", sub: "The cameras and tech behind every hotel film.", test: (d) => /camera|tech|gadget/i.test(d.category || "") },
-  { id: "packing", title: "Packing & beach", sub: "What goes in the case for a resort week.", test: (d) => /luggage|packing|beach|resort/i.test(d.category || "") },
+  { id: "trip", title: "For your trip", sub: "Data, money, transfers and tours once you're there.", test: (d) => /esim|connect|tour|experience|travel money|transfer/i.test(`${d.category} ${d.title}`) },
+  { id: "getting", title: "Getting there: points, cards & booking", sub: "The cards, points and booking sites that pay for the next stay.", test: (d) => /points|card|hotels? & booking|booking|flight(s)?$|kiwi/i.test(`${d.category} ${d.title}`) && !/pillow|earplug|comfort/i.test(`${d.category} ${d.title}`) },
+  { id: "packing", title: "Packing for the trip", sub: "What goes in the case: chargers, trackers, beach kit and comfort for the flight.", test: (d) => /luggage|packing|beach|resort|gadget|tech|comfort/i.test(d.category || "") },
+  { id: "kit", title: "Our filming kit", sub: "The cameras and microphones behind every hotel film.", test: (d) => /camera/i.test(d.category || "") },
+  { id: "other", title: "Other perks", sub: "Useful offers that aren't about travel.", test: () => true },
 ];
+const OWN_SITE = /(^|\/\/)([a-z0-9-]+\.)?(uncharteditinerary\.com|stayodds\.com)(\/|$)/i;
 const MONO_COLOURS = ["#E8501A", "#1F3A5F", "#0F766E", "#7C3AED", "#B45309", "#BE185D", "#334155"];
+
+// "Agoda Hotel Partner (via Travelpayouts)" reads like our admin notes: show the plain name to visitors
+function cleanTitle(t) {
+  return String(t || "")
+    .replace(/\s*\(via Travelpayouts\)/i, "")
+    .replace(/\s+Hotel Partner\b/i, "")
+    .replace(/\s+Partner Program(me)?\b/i, "")
+    .trim();
+}
 
 function monogram(title) {
   const t = String(title || "?").replace(/^the\s+/i, "");
@@ -253,8 +263,9 @@ function renderRow(deal) {
     <div class="dl-row">
       <span class="dl-mono" style="background:${mono.colour}" aria-hidden="true">${escapeHtml(mono.letter)}</span>
       <div>
-        <h3>${escapeHtml(deal.title)}</h3>
+        <h3>${escapeHtml(cleanTitle(deal.title))}</h3>
         ${deal.description ? `<p>${escapeHtml(deal.description)}</p>` : ""}
+        ${deal.promoCode ? `<div class="dl-code dl-code-row"><span>Code</span><code>${escapeHtml(deal.promoCode)}</code><button class="dl-copy" data-copy-code="${escapeHtml(deal.promoCode)}">Copy</button></div>` : ""}
         ${seenIn(deal)}
       </div>
       <div class="dl-row-right">
@@ -287,7 +298,7 @@ function renderFilters() {
   const all = getAllDeals();
   const search = nav.querySelector(".dl-search");
   for (const sh of SHELVES) {
-    const n = sh.id === "codes" ? all.filter(sh.test).length : all.filter((d) => !d.promoCode && shelfOf(d) === sh.id).length;
+    const n = all.filter((d) => !OWN_SITE.test(d.url || "") && shelfOf(d) === sh.id).length;
     if (!n) continue;
     const a = document.createElement("a");
     a.href = `#dl-${sh.id}`;
@@ -298,8 +309,8 @@ function renderFilters() {
 }
 
 function shelfOf(d) {
-  for (const sh of SHELVES.slice(1)) if (sh.test(d)) return sh.id;
-  return d.section === "Shopping & Gear" ? "kit" : "trip";
+  for (const sh of SHELVES) if (sh.test(d)) return sh.id;
+  return "other";
 }
 
 function renderSections() {
@@ -307,6 +318,7 @@ function renderSections() {
   if (!root) return;
   const q = state.searchQuery.trim().toLowerCase();
   const all = getAllDeals()
+    .filter((d) => !OWN_SITE.test(d.url || ""))
     .filter((d) => {
       if (!q) return true;
       return [d.title, d.category, d.badge, d.description, d.promoCode].filter(Boolean).join(" ").toLowerCase().includes(q);
@@ -319,15 +331,14 @@ function renderSections() {
   }
   const html = [];
   for (const sh of SHELVES) {
-    // a deal with a code lives in "Codes to copy" only, so nothing shows twice
-    const items = sh.id === "codes" ? all.filter(sh.test) : all.filter((d) => !d.promoCode && shelfOf(d) === sh.id);
+    const items = all.filter((d) => shelfOf(d) === sh.id);
     if (!items.length) continue;
     html.push(`
       <section class="dl-shelf" id="dl-${sh.id}">
         <div class="container">
           <h2>${escapeHtml(sh.title)}</h2>
           <p class="dl-shelf-sub">${escapeHtml(sh.sub)}</p>
-          ${sh.id === "codes" ? `<div class="dl-tickets">${items.map(renderTicket).join("")}</div>` : `<div class="dl-list">${items.map(renderRow).join("")}</div>`}
+          <div class="dl-list">${items.map(renderRow).join("")}</div>
         </div>
       </section>`);
   }
