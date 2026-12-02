@@ -324,3 +324,12 @@ Nothing paid (Tripadvisor, Google ratings) runs on a schedule. Those run only wh
 - NEXT BUILD (B18): targets/app/StayOddsAppIntents.swift: Siri "Best hotel near me on StayOdds" (last saved location, speaks name/score/distance, asks "Do you want directions?" then opens Maps), "Drive to my hotel with StayOdds" (first stop of the next trip), "Directions to <hotel> with StayOdds". 8 App Shortcuts total (limit 10). Not compiled here (no swiftc): check these on the build.
 - NEXT BUILD (B19): targets/widgets/StayOddsWidgets.swift: new small "Drive to your hotel" widget (trip hotel photo + score, tap = directions); Near Me small widget tap = directions, medium rows get a directions button. All home-screen widgets: .containerBackgroundRemovable(false) (B17).
 - Aluka Bingin scores are live now (data/pending-reviews.json liveNow → scripts/apply_pending_reviews.py, workflow apply-pending-reviews.yml). sync-and-deploy attaches the video when it's published.
+
+## 2 Dec 2026, 20:00 — trip planner fixes (NOT published: Oliver said no app updates until he's ready)
+- App branch has the code, ota.txt NOT touched. When Oliver says go: append a line to ota.txt (or include in the next build).
+- New components/LegEditorSheet.tsx (own state, so typing no longer re-renders the 3,800-line trip screen; slide-up sheet with keyboard handling; no Modal-inside-Modal, which froze iOS when "Change home time" was tapped). Fields: flight number (auto airports), From → To, Date / Departs / Lands (local), flight time; extras folded under "Seat, terminal, booking ref, cost, notes". Typed landing time wins (delays) and updates progress; else flight time; else an estimate from distance (lib/airports.ts estimateFlightMinutes, shown with ≈).
+- lib/airports.ts: Intl formatters cached per zone (big speed-up on Android).
+- Map: tap a flight's label/plane/airport (or line where expo-maps supports onPolylineClick) → details card with local/home times, terminal/seat/ref, "Edit or update times".
+- components/SwipeToDelete.tsx (PanResponder, no native deps): swipe left on a stop or a transport row to delete, 5-second Undo bar.
+- Photos: Barai + Six Senses London done. Michelin Guide pages found for more placeholder hotels in data/michelin-photo-pages.txt (id|url): open each, take tablethotels slideshow images, add to gallery-manual.json. Remaining placeholders without a Michelin page need official sites.
+- Barai on Oliver's widget: database coords were fixed today (~18:30); the phone had cached data. Reopen the app to refresh.
