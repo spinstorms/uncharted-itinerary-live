@@ -9,6 +9,10 @@ on:
         description: "Comma-separated StayOdds hotel ids (Oliver approved)"
         type: string
         required: true
+      max_calls:
+        description: "Most paid calls per service (Oliver approved)"
+        type: string
+        default: "10"
 
 permissions:
   contents: write
@@ -29,7 +33,7 @@ env:
 jobs:
   ratings:
     runs-on: ubuntu-24.04
-    timeout-minutes: 30
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
         with:
@@ -41,10 +45,10 @@ jobs:
         run: python3 scripts/resolve_google_place_ids_and_coords.py
         continue-on-error: true
       - name: Tripadvisor ratings (paid, these ids only)
-        run: python3 scripts/fetch_tripadvisor.py --only "${{ inputs.ids }}" --max-calls 10
+        run: python3 scripts/fetch_tripadvisor.py --only "${{ inputs.ids }}" --max-calls ${{ inputs.max_calls }}
         continue-on-error: true
       - name: Google Maps ratings (paid allowed, these ids only)
-        run: python3 scripts/fetch_google_ratings.py --only "${{ inputs.ids }}" --allow-paid --max-calls 10 --refresh-days 0
+        run: python3 scripts/fetch_google_ratings.py --only "${{ inputs.ids }}" --allow-paid --max-calls ${{ inputs.max_calls }} --refresh-days 0
         continue-on-error: true
       - name: Tripadvisor ratings into the app's database
         run: python3 scripts/sync_tripadvisor_scores.py
