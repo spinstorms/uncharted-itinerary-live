@@ -315,3 +315,6 @@ Nothing paid (Tripadvisor, Google ratings) runs on a schedule. Those run only wh
 - App OTA: components/FlightTimesStrip.tsx: big local depart/land times, flight length, home time and "X is Nh ahead of UK" on every flight row and in the leg editor. Expo publish hit "Service Unavailable" twice; it's being retried.
 - Aluka Bingin scores from Oliver: rooms 4, vibe/grounds 3, service 4, food null (no restaurant), value 5 → overall 4.0 (80%). Stored in data/pending-reviews.json; sync.py applies them to hotels.json when the video (title/description containing "aluka") is published. sync.py also no longer wipes existing scores with None when a Short Tour is upgraded.
 - Pending from Oliver: Fairmont Windsor + Langley scores, app name choice.
+- App: Watch/Deals/Holidays use the new TabStack tone "hub" (frame = page colour #17120F dark / #FBF7F2 light), no orange border. OTA.
+- NEXT BUILD (B17): targets/widgets/StayOddsWidgets.swift now sets .containerBackgroundRemovable(false) on every home-screen widget, so CarPlay/StandBy keep the artwork (CarPlay showed them see-through). Native change: needs the next EAS build, not OTA.
+- CarPlay app: StayOdds doesn't fit an Apple CarPlay category (Driving Task can't be primarily a POI finder). Ideas given to Oliver: Siri/App Intents, Live Activities, widgets, "Drive there" handoff to Maps. Awaiting his pick.
