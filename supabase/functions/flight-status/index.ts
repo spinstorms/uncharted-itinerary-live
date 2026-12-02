@@ -6,6 +6,8 @@
 //        window A: 8 h → 2 h before departure, window B: last 2 h before departure.
 //   3. Atomic monthly cap via try_consume_monthly_quota (AVIATIONSTACK_MONTHLY_CAP, default 90).
 //   4. No key / cap reached / outside window → { status: "estimate" } and the app keeps its free estimate.
+//   5. ?mode=schedule&flight=TG917 (asked only when someone types a flight number into a trip): the usual
+//      departure/arrival times, cached for everyone for 60 days, so each flight number costs ~1 request.
 // Secret (added by Oliver in Supabase → Edge Functions → Secrets): AVIATIONSTACK_KEY
 
 const CORS = {
@@ -52,11 +54,51 @@ async function rest(url: string, key: string, path: string, init: RequestInit = 
   });
 }
 
+const hm = (v: unknown) => (typeof v === "string" && v.length >= 16 ? v.slice(11, 16) : null);
+
+async function consume(sbUrl: string, sbKey: string): Promise<{ allowed: boolean; current_count: number } | null> {
+  const rawCap = Number(Deno.env.get("AVIATIONSTACK_MONTHLY_CAP") ?? "90");
+  const cap = Number.isFinite(rawCap) ? Math.min(Math.max(Math.floor(rawCap), 0), 95) : 90;
+  const q = await rest(sbUrl, sbKey, "rpc/try_consume_monthly_quota", {
+    method: "POST", body: JSON.stringify({ p_service: SERVICE, p_monthly_cap: cap }),
+  });
+  return q.ok ? (await q.json())[0] : null;
+}
+
+// Usual times for a flight number, shared by everyone (row flight_date = 1970-01-01), refreshed every 60 days.
+async function schedule(flight: string): Promise<Response> {
+  if (!/^[A-Z0-9]{2}\d{1,4}[A-Z]?$/.test(flight)) return json({ status: "bad_request" }, 400);
+  const apiKey = Deno.env.get("AVIATIONSTACK_KEY");
+  const sbUrl = (Deno.env.get("SUPABASE_URL") ?? "").replace(/\/$/, "");
+  const sbKey = Deno.env.get("SUPABASE_SERVICE_ROLE_KEY") ?? "";
+  if (!apiKey || !sbUrl || !sbKey) return json({ status: "estimate", reason: "not_configured" });
+  const c = await rest(sbUrl, sbKey, `flight_status_cache?flight_iata=eq.${flight}&flight_date=eq.1970-01-01&select=payload,fetched_at`);
+  const cached = c.ok ? (await c.json())[0] : undefined;
+  if (cached && Date.now() - Date.parse(cached.fetched_at) < 60 * 24 * HOUR) {
+    return cached.payload ? json({ status: "schedule", ...cached.payload }) : json({ status: "estimate", reason: "not_found" });
+  }
+  const quota = await consume(sbUrl, sbKey);
+  if (!quota?.allowed) return cached?.payload ? json({ status: "schedule", ...cached.payload }) : json({ status: "estimate", reason: "cap_reached" });
+  const api = await fetch(`https://api.aviationstack.com/v1/flights?access_key=${encodeURIComponent(apiKey)}&flight_iata=${flight}&limit=5`);
+  const body = api.ok ? await api.json() : null;
+  const rows: any[] = Array.isArray(body?.data) ? body.data : [];
+  const r = rows.find((x) => hm(x?.departure?.scheduled) && hm(x?.arrival?.scheduled)) ?? null;
+  const payload = r
+    ? { fromCode: r.departure?.iata ?? null, toCode: r.arrival?.iata ?? null, departTime: hm(r.departure.scheduled), arriveTime: hm(r.arrival.scheduled), airline: r.airline?.name ?? null }
+    : null;
+  await rest(sbUrl, sbKey, "flight_status_cache", {
+    method: "POST", headers: { Prefer: "resolution=merge-duplicates" },
+    body: JSON.stringify({ flight_iata: flight, flight_date: "1970-01-01", payload, lookups: 1, fetched_at: new Date().toISOString() }),
+  });
+  return payload ? json({ status: "schedule", ...payload }) : json({ status: "estimate", reason: api.ok ? "not_found" : "api_error" });
+}
+
 Deno.serve(async (req: Request) => {
   if (req.method === "OPTIONS") return new Response("ok", { headers: CORS });
   try {
     const u = new URL(req.url);
     const flight = (u.searchParams.get("flight") ?? "").toUpperCase().replace(/\s+/g, "");
+    if (u.searchParams.get("mode") === "schedule") return await schedule(flight);
     const date = u.searchParams.get("date") ?? "";            // local departure date YYYY-MM-DD
     const departUtc = Date.parse(u.searchParams.get("departUtc") ?? "");
     if (!/^[A-Z0-9]{2}\d{1,4}[A-Z]?$/.test(flight) || !/^\d{4}-\d{2}-\d{2}$/.test(date) || !isFinite(departUtc)) {
