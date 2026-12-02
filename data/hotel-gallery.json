@@ -1,14 +1,7 @@
 {
- "updatedAt": "2026-12-02T17:24:41+00:00",
+ "updatedAt": "2026-12-02T17:27:24+00:00",
  "note": "LiteAPI (Nuitee) hotel photos, licensed for display with bookings. Max 8 per hotel.",
- "matchedByName": [
-  {
-   "id": "courtyard-by-marriott-bali-seminyak-resort",
-   "name": "Courtyard by Marriott Bali Seminyak Resort",
-   "liteapiName": "Courtyard by Marriott Bali Seminyak Resort",
-   "liteapiId": "lp7056b"
-  }
- ],
+ "matchedByName": [],
  "hotels": {
   "1-hotel-brooklyn-bridge": {
    "src": "liteapi",
