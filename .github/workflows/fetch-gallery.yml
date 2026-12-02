@@ -51,7 +51,8 @@ jobs:
             git push origin main
             echo "pushed=true" >> "$GITHUB_OUTPUT"
           fi
-      - name: Publish stayodds.com
+      - name: Rebuild the app photo list (data/app-photos.json) and publish stayodds.com
         if: steps.commit.outputs.pushed == 'true'
         env: { GH_TOKEN: "${{ github.token }}" }
-        run: gh workflow run publish-stayodds.yml --ref main
+        # apply-pending-reviews rebuilds site data from Supabase (free), so the apps see new card photos, then publishes
+        run: gh workflow run apply-pending-reviews.yml --ref main
