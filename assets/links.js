@@ -205,47 +205,63 @@ function getAllDeals() {
   }));
 }
 
-function renderDealCard(deal) {
-  const mentions = deal.mentionedIn || [];
-  const isShop = deal.section === "Shopping & Gear";
-  const mentionLabel =
-    mentions.length > 1
-      ? `Featured in ${mentions.length}+ videos`
-      : mentions.length === 1
-      ? `From: ${mentions[0].title.slice(0, 32)}${mentions[0].title.length > 32 ? "…" : ""}`
-      : isShop
-      ? "Travel & filming kit"
-      : "Active offer";
+// Shelves: a few clear groups instead of 14 category pills
+const SHELVES = [
+  { id: "codes", title: "Codes to copy", sub: "Copy the code, then tap through. Each one is a real discount or bonus.", test: (d) => Boolean(d.promoCode) },
+  { id: "money", title: "Money, points & hotels", sub: "The cards and booking perks that pay for the next stay.", test: (d) => /points|card|money|hotels? & booking|booking/i.test(d.category || "") },
+  { id: "connected", title: "Stay connected", sub: "Data from the moment the plane lands.", test: (d) => /esim|connect/i.test(d.category || "") },
+  { id: "trip", title: "On the trip", sub: "Transfers, tours and the little things that make a trip easier.", test: (d) => /tour|experience|flight|comfort|perk|creator/i.test(d.category || "") },
+  { id: "kit", title: "Our filming kit", sub: "The cameras and tech behind every hotel film.", test: (d) => /camera|tech|gadget/i.test(d.category || "") },
+  { id: "packing", title: "Packing & beach", sub: "What goes in the case for a resort week.", test: (d) => /luggage|packing|beach|resort/i.test(d.category || "") },
+];
+const MONO_COLOURS = ["#E8501A", "#1F3A5F", "#0F766E", "#7C3AED", "#B45309", "#BE185D", "#334155"];
 
+function monogram(title) {
+  const t = String(title || "?").replace(/^the\s+/i, "");
+  let h = 0;
+  for (const ch of t) h = (h * 31 + ch.charCodeAt(0)) >>> 0;
+  return { letter: (t.match(/[A-Za-z0-9]/) || ["?"])[0].toUpperCase(), colour: MONO_COLOURS[h % MONO_COLOURS.length] };
+}
+
+function seenIn(deal) {
+  const m = (deal.mentionedIn || [])[0];
+  if (!m || !m.id) return "";
+  const more = (deal.mentionedIn || []).length > 1 ? ` +${deal.mentionedIn.length - 1} more` : "";
+  return `<a class="dl-seen" href="https://www.youtube.com/watch?v=${encodeURIComponent(m.id)}" target="_blank" rel="noopener noreferrer">▶ Seen in: ${escapeHtml(m.title.length > 54 ? m.title.slice(0, 54) + "…" : m.title)}${more}</a>`;
+}
+
+function renderTicket(deal) {
+  const mono = monogram(deal.title);
   return `
-    <article class="deal-card ${deal.featured ? "is-featured" : ""}">
-      <div class="deal-top">
-        <span class="tag">${escapeHtml(deal.category || (isShop ? "Travel Gear" : "Promotion"))}</span>
-        ${deal.badge ? `<span class="tag tag-accent">${escapeHtml(deal.badge)}</span>` : ""}
+    <article class="dl-ticket">
+      <div class="dl-ticket-top">
+        <span class="dl-mono" style="background:${mono.colour}">${escapeHtml(mono.letter)}</span>
+        <div>
+          <div class="dl-ticket-benefit">${escapeHtml(deal.badge || "Offer code")}</div>
+          <div class="dl-ticket-title">${escapeHtml(deal.title)}</div>
+        </div>
       </div>
+      <hr />
+      <div class="dl-code"><code>${escapeHtml(deal.promoCode)}</code><button class="dl-copy" data-copy-code="${escapeHtml(deal.promoCode)}">Copy</button></div>
+      <a class="dl-ticket-link" href="${escapeHtml(deal.url)}" target="_blank" rel="sponsored noopener noreferrer">${escapeHtml(deal.buttonLabel || "Use code")} ↗</a>
+    </article>`;
+}
 
-      <h3 class="deal-title">${escapeHtml(deal.title)}</h3>
-      ${deal.description ? `<p class="deal-desc">${escapeHtml(deal.description)}</p>` : ""}
-
-      ${
-        deal.promoCode
-          ? `<div class="promo-code-row">
-              <span>Code: <span class="promo-code-val">${escapeHtml(deal.promoCode)}</span></span>
-              <button class="copy-code-btn" data-copy-code="${escapeHtml(deal.promoCode)}">Copy Code</button>
-            </div>`
-          : ""
-      }
-
-      <div class="deal-footer">
-        <span class="deal-mentions">${escapeHtml(mentionLabel)}</span>
-        <a class="btn ${isShop ? "btn-outline" : "btn-primary"}" href="${escapeHtml(
-          deal.url
-        )}" target="_blank" rel="sponsored noopener noreferrer">
-          ${escapeHtml(deal.buttonLabel || (isShop ? "Shop Now" : "Claim Offer"))} &nearr;
-        </a>
+function renderRow(deal) {
+  const mono = monogram(deal.title);
+  return `
+    <div class="dl-row">
+      <span class="dl-mono" style="background:${mono.colour}" aria-hidden="true">${escapeHtml(mono.letter)}</span>
+      <div>
+        <h3>${escapeHtml(deal.title)}</h3>
+        ${deal.description ? `<p>${escapeHtml(deal.description)}</p>` : ""}
+        ${seenIn(deal)}
       </div>
-    </article>
-  `;
+      <div class="dl-row-right">
+        ${deal.badge ? `<span class="dl-badge">${escapeHtml(deal.badge)}</span>` : ""}
+        <a class="dl-get" href="${escapeHtml(deal.url)}" target="_blank" rel="sponsored noopener noreferrer">${escapeHtml(deal.promoCode ? "Use code" : deal.section === "Shopping & Gear" ? "See it" : "Get offer")} ↗</a>
+      </div>
+    </div>`;
 }
 
 function wireCopyButtons(root) {
@@ -254,6 +270,8 @@ function wireCopyButtons(root) {
       const code = btn.dataset.copyCode || "";
       try {
         await navigator.clipboard.writeText(code);
+        btn.textContent = "Copied ✓";
+        setTimeout(() => (btn.textContent = "Copy"), 1600);
         showToast(`Copied code: ${code}`);
       } catch {
         showToast(`Promo code: ${code}`);
@@ -263,87 +281,58 @@ function wireCopyButtons(root) {
 }
 
 function renderFilters() {
-  const container = qs("#dealCategoryFilters");
-  if (!container) return;
-
+  const nav = qs("#dlNav");
+  if (!nav) return;
+  nav.querySelectorAll("a[data-shelf]").forEach((a) => a.remove());
   const all = getAllDeals();
-  const counts = new Map();
-  for (const d of all) {
-    const cat = d.category || "Travel & Perks";
-    counts.set(cat, (counts.get(cat) || 0) + 1);
+  const search = nav.querySelector(".dl-search");
+  for (const sh of SHELVES) {
+    const n = sh.id === "codes" ? all.filter(sh.test).length : all.filter((d) => !d.promoCode && shelfOf(d) === sh.id).length;
+    if (!n) continue;
+    const a = document.createElement("a");
+    a.href = `#dl-${sh.id}`;
+    a.dataset.shelf = sh.id;
+    a.textContent = sh.title;
+    nav.insertBefore(a, search);
   }
+}
 
-  const ordered = ["All", ...Array.from(counts.keys())];
-  container.innerHTML = ordered
-    .map((cat) => {
-      const count = cat === "All" ? all.length : counts.get(cat) || 0;
-      const active = state.activeCategory === cat;
-      return `<button class="pill ${active ? "active" : ""}" data-cat="${escapeHtml(
-        cat
-      )}" role="tab" aria-selected="${active}">${escapeHtml(cat)} (${count})</button>`;
-    })
-    .join("");
-
-  container.querySelectorAll(".pill").forEach((btn) => {
-    btn.addEventListener("click", () => {
-      state.activeCategory = btn.dataset.cat || "All";
-      renderFilters();
-      renderSections();
-    });
-  });
+function shelfOf(d) {
+  for (const sh of SHELVES.slice(1)) if (sh.test(d)) return sh.id;
+  return d.section === "Shopping & Gear" ? "kit" : "trip";
 }
 
 function renderSections() {
-  const promosSection = qs("#promotionsSection");
-  const promosGrid = qs("#promotionsGrid");
-  const shopSection = qs("#shoppingSection");
-  const shopGrid = qs("#shoppingGrid");
-  if (!promosGrid || !shopGrid) return;
-
+  const root = qs("#dlShelves");
+  if (!root) return;
   const q = state.searchQuery.trim().toLowerCase();
-  const filtered = getAllDeals().filter((d) => {
-    const catOk = state.activeCategory === "All" || d.category === state.activeCategory;
-    if (!catOk) return false;
-    if (!q) return true;
-    const hay = [d.title, d.section, d.category, d.badge, d.description, d.promoCode]
-      .filter(Boolean)
-      .join(" ")
-      .toLowerCase();
-    return hay.includes(q);
-  });
-
-  const promos = filtered
-    .filter((d) => d.section === "Promotions & Codes")
+  const all = getAllDeals()
+    .filter((d) => {
+      if (!q) return true;
+      return [d.title, d.category, d.badge, d.description, d.promoCode].filter(Boolean).join(" ").toLowerCase().includes(q);
+    })
     .sort((a, b) => Number(b.featured) - Number(a.featured) || (a.sortOrder || 99) - (b.sortOrder || 99));
 
-  const shopping = filtered
-    .filter((d) => d.section === "Shopping & Gear")
-    .sort((a, b) => Number(b.featured) - Number(a.featured) || (a.sortOrder || 99) - (b.sortOrder || 99));
-
-  if (!filtered.length) {
-    promosSection.style.display = "";
-    shopSection.style.display = "none";
-    promosGrid.innerHTML = `<div class="empty-state">No promotions or gear matched "${escapeHtml(
-      state.searchQuery
-    )}". Try clearing your search.</div>`;
+  if (!all.length) {
+    root.innerHTML = `<div class="container"><div class="dl-empty">Nothing matched "${escapeHtml(state.searchQuery)}". Try another word.</div></div>`;
     return;
   }
-
-  if (promos.length) {
-    promosSection.style.display = "";
-    promosGrid.innerHTML = promos.map((d) => renderDealCard(d)).join("");
-    wireCopyButtons(promosGrid);
-  } else {
-    promosSection.style.display = "none";
+  const html = [];
+  for (const sh of SHELVES) {
+    // a deal with a code lives in "Codes to copy" only, so nothing shows twice
+    const items = sh.id === "codes" ? all.filter(sh.test) : all.filter((d) => !d.promoCode && shelfOf(d) === sh.id);
+    if (!items.length) continue;
+    html.push(`
+      <section class="dl-shelf" id="dl-${sh.id}">
+        <div class="container">
+          <h2>${escapeHtml(sh.title)}</h2>
+          <p class="dl-shelf-sub">${escapeHtml(sh.sub)}</p>
+          ${sh.id === "codes" ? `<div class="dl-tickets">${items.map(renderTicket).join("")}</div>` : `<div class="dl-list">${items.map(renderRow).join("")}</div>`}
+        </div>
+      </section>`);
   }
-
-  if (shopping.length) {
-    shopSection.style.display = "";
-    shopGrid.innerHTML = shopping.map((d) => renderDealCard(d)).join("");
-    wireCopyButtons(shopGrid);
-  } else {
-    shopSection.style.display = "none";
-  }
+  root.innerHTML = html.join("");
+  wireCopyButtons(root);
 }
 
 function initCommonUi() {
@@ -451,9 +440,9 @@ async function boot() {
       }
     }
   } catch (err) {
-    const grid = qs("#promotionsGrid");
+    const grid = qs("#dlShelves");
     if (grid) {
-      grid.innerHTML = `<div class="empty-state">Unable to load deals right now. Please refresh in a moment.</div>`;
+      grid.innerHTML = `<div class="dl-empty">Unable to load deals right now. Please refresh in a moment.</div>`;
     }
     console.error("Failed to load affiliates.json:", err);
   }

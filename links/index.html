@@ -148,69 +148,88 @@
   </div>
 
   <main>
-    <section class="affiliate-hero">
-      <div class="container">
-        <div class="hero-banner-card" style="--hero-bg: url('../assets/banners/bali.jpg');" data-hero-rotate="1" data-hero-base="../assets/banners/" data-hero-start="1">
-          <div class="intro-row">
-            <div class="hero-title-group">
-              <img class="hero-emblem" src="../assets/logo.jpg" alt="The Uncharted Itinerary" width="64" height="64" />
-              <div>
-          <h1 class="page-title">Promotions, Offer Codes &amp; Travel Gear</h1>
-          <p class="page-lead">
-            Exclusive travel discounts, referral bonuses, and the exact cameras and gear we pack — neatly separated so you can grab an offer code or shop our kit in seconds.
-          </p>
-          <div class="section-jump-bar">
-            <a class="btn btn-primary" href="#promotionsSection">Promotions &amp; Offer Codes</a>
-            <a class="btn btn-outline" href="#shoppingSection">Shop Travel &amp; Filming Gear</a>
+    <style>
+      .dl { --dl-ink:#1F1A16; --dl-sub:#6B6158; --dl-sand:#FBF7F2; --dl-card:#FFFFFF; --dl-line:#EADFD3; --dl-coral:#E8501A; --dl-soft:#FFF1E8; }
+      .dl-hero { padding: 34px 0 10px; }
+      .dl-kicker { font-size: 12px; font-weight: 800; letter-spacing: .12em; color: var(--dl-coral); text-transform: uppercase; }
+      .dl-hero h1 { font-size: clamp(30px, 4.4vw, 46px); line-height: 1.05; margin: 10px 0 10px; letter-spacing: -.02em; color: var(--dl-ink); max-width: 760px; }
+      .dl-hero p { color: var(--dl-sub); font-size: 17px; max-width: 640px; margin: 0; line-height: 1.55; }
+      .dl-meta { margin-top: 14px; display: flex; gap: 14px; flex-wrap: wrap; align-items: center; color: var(--dl-sub); font-size: 13.5px; }
+      .dl-meta a { color: var(--dl-sub); }
+      .dl-nav { position: sticky; top: 62px; z-index: 5; background: rgba(251,247,242,.94); backdrop-filter: blur(8px); border-bottom: 1px solid var(--dl-line); }
+      .dl-nav .container { display: flex; gap: 8px; align-items: center; padding-top: 10px; padding-bottom: 10px; overflow-x: auto; scrollbar-width: none; }
+      .dl-nav a { white-space: nowrap; text-decoration: none; color: var(--dl-ink); font-weight: 700; font-size: 14px; padding: 8px 14px; border-radius: 999px; border: 1px solid var(--dl-line); background: var(--dl-card); }
+      .dl-nav a:hover { border-color: var(--dl-ink); }
+      .dl-search { margin-left: auto; min-width: 210px; display: flex; align-items: center; gap: 8px; border: 1px solid var(--dl-line); background: var(--dl-card); border-radius: 999px; padding: 7px 14px; }
+      .dl-search input { border: 0; outline: 0; background: transparent; font: inherit; font-size: 14px; width: 100%; color: var(--dl-ink); }
+      .dl-shelf { padding: 30px 0 6px; scroll-margin-top: 120px; }
+      .dl-shelf h2 { font-size: 24px; margin: 0; color: var(--dl-ink); letter-spacing: -.01em; }
+      .dl-shelf .dl-shelf-sub { color: var(--dl-sub); margin: 4px 0 14px; font-size: 15px; }
+      /* code tickets */
+      .dl-tickets { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(270px, 300px); gap: 14px; overflow-x: auto; padding: 4px 2px 14px; scroll-snap-type: x mandatory; }
+      .dl-ticket { scroll-snap-align: start; position: relative; background: var(--dl-card); border: 1px solid var(--dl-line); border-radius: 20px; padding: 16px 16px 14px; display: flex; flex-direction: column; gap: 10px; box-shadow: 0 8px 24px rgba(31,26,22,.06); }
+      .dl-ticket::before, .dl-ticket::after { content: ""; position: absolute; top: 96px; width: 18px; height: 18px; border-radius: 50%; background: var(--dl-sand); border: 1px solid var(--dl-line); }
+      .dl-ticket::before { left: -10px; } .dl-ticket::after { right: -10px; }
+      .dl-ticket-top { display: flex; gap: 12px; align-items: center; }
+      .dl-ticket-benefit { font-size: 22px; font-weight: 900; color: var(--dl-coral); letter-spacing: -.01em; line-height: 1.1; }
+      .dl-ticket-title { font-weight: 800; color: var(--dl-ink); font-size: 15px; }
+      .dl-ticket hr { border: 0; border-top: 2px dashed var(--dl-line); margin: 4px 0; width: 100%; }
+      .dl-code { display: flex; align-items: center; justify-content: space-between; gap: 10px; background: var(--dl-soft); border-radius: 12px; padding: 8px 8px 8px 12px; }
+      .dl-code code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-weight: 800; font-size: 16px; letter-spacing: .06em; color: var(--dl-ink); }
+      .dl-copy { border: 0; background: var(--dl-ink); color: #fff; font-weight: 800; font-size: 13px; border-radius: 999px; padding: 8px 14px; cursor: pointer; }
+      .dl-ticket-link { font-weight: 800; font-size: 14px; color: var(--dl-ink); text-decoration: none; }
+      .dl-ticket-link:hover { color: var(--dl-coral); }
+      /* rows */
+      .dl-list { background: var(--dl-card); border: 1px solid var(--dl-line); border-radius: 20px; overflow: hidden; }
+      .dl-row { display: grid; grid-template-columns: 46px 1fr auto; gap: 14px; align-items: center; padding: 14px 16px; border-top: 1px solid var(--dl-line); }
+      .dl-row:first-child { border-top: 0; }
+      .dl-mono { width: 46px; height: 46px; border-radius: 14px; display: grid; place-items: center; color: #fff; font-weight: 900; font-size: 18px; }
+      .dl-row h3 { font-size: 16px; margin: 0; color: var(--dl-ink); }
+      .dl-row p { margin: 3px 0 0; color: var(--dl-sub); font-size: 14px; line-height: 1.45; }
+      .dl-seen { display: inline-block; margin-top: 5px; font-size: 12.5px; color: var(--dl-sub); text-decoration: none; }
+      .dl-seen:hover { color: var(--dl-coral); }
+      .dl-row-right { display: flex; flex-direction: column; align-items: flex-end; gap: 6px; }
+      .dl-badge { font-size: 12px; font-weight: 800; color: var(--dl-coral); background: var(--dl-soft); border-radius: 999px; padding: 3px 9px; white-space: nowrap; }
+      .dl-get { text-decoration: none; font-weight: 800; font-size: 14px; color: var(--dl-ink); border: 1.5px solid var(--dl-ink); border-radius: 999px; padding: 7px 14px; white-space: nowrap; }
+      .dl-get:hover { background: var(--dl-ink); color: #fff; }
+      .dl-empty { padding: 26px; color: var(--dl-sub); text-align: center; }
+      @media (max-width: 620px) {
+        .dl-row { grid-template-columns: 40px 1fr; }
+        .dl-mono { width: 40px; height: 40px; font-size: 16px; }
+        .dl-row-right { grid-column: 2; flex-direction: row; align-items: center; justify-content: space-between; }
+        .dl-search { min-width: 160px; }
+      }
+      @media (prefers-color-scheme: dark) {
+        html:not(.light) .dl { --dl-ink:#F5EEE8; --dl-sub:#C9BBAF; --dl-sand:#14110F; --dl-card:#1E1915; --dl-line:#3A302A; --dl-soft:#2A211B; }
+        html:not(.light) .dl-nav { background: rgba(20,17,15,.94); }
+        html:not(.light) .dl-copy { background: #F5EEE8; color: #1F1A16; }
+      }
+    </style>
+    <div class="dl">
+      <section class="dl-hero">
+        <div class="container">
+          <div class="dl-kicker">The Uncharted Itinerary · Deals</div>
+          <h1>The codes and kit we actually use</h1>
+          <p>Discount codes, points cards and the cameras behind our hotel films. Only things we use ourselves, each linked to the video it appeared in.</p>
+          <div class="dl-meta">
+            <span id="sheetStatusText">Personally curated</span>
+            <span>·</span>
+            <span id="affiliatesUpdatedText">Loading…</span>
+            <span>·</span>
+            <a href="#disclosureBox">How these links work</a>
           </div>
         </div>
-            </div>
-            <div class="sync-meta">
-          <span id="sheetStatusText">Personally Curated</span>
-          <strong id="affiliatesUpdatedText">Loading deals…</strong>
+      </section>
+      <nav class="dl-nav" aria-label="Deal shelves">
+        <div class="container" id="dlNav">
+          <label class="dl-search">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            <input type="search" id="dealSearch" placeholder="Search Holafly, Amex, Insta360…" aria-label="Search deals" />
+          </label>
         </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="deals-controls-band">
-      <div class="container">
-        <div class="controls-bar">
-          <div class="filter-pills" id="dealCategoryFilters" role="tablist" aria-label="Filter deals by category"></div>
-          <div class="search-wrap">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
-            <input type="search" id="dealSearch" class="search-input" placeholder="Search Holafly, Amex, Marriott, Fuse, Insta360…" aria-label="Search deals" />
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Section 1: Promotions, Offer Codes & Referrals -->
-    <section id="promotionsSection" class="deals-section">
-      <div class="container">
-        <div class="section-header">
-          <div>
-            <h2 class="section-title">Promotions, Offer Codes &amp; Referrals</h2>
-            <p class="section-subtitle">Travel eSIM discounts, points cards, and referral bonuses you can claim right now.</p>
-          </div>
-        </div>
-        <div class="deals-grid" id="promotionsGrid"></div>
-      </div>
-    </section>
-
-    <!-- Section 2: Shopping & Travel Gear -->
-    <section id="shoppingSection" class="deals-section deals-section-bordered">
-      <div class="container">
-        <div class="section-header">
-          <div>
-            <h2 class="section-title">Shop Our Travel &amp; Filming Gear</h2>
-            <p class="section-subtitle">The cameras, lenses, and accessories we actually travel and film resort tours with.</p>
-          </div>
-        </div>
-        <div class="deals-grid" id="shoppingGrid"></div>
-      </div>
-    </section>
+      </nav>
+      <div id="dlShelves"></div>
+    </div>
 
     <!-- Quick Travel & Gear Shorts -->
     <section class="shorts-section" id="linksShortsSection">
@@ -286,6 +305,6 @@
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
   <script src="../assets/stayodds-feedback.js?v=2" defer></script>
-  <script type="module" src="../assets/links.js?v=5"></script>
+  <script type="module" src="../assets/links.js?v=6"></script>
 </body>
 </html>
