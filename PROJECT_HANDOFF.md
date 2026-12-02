@@ -273,3 +273,5 @@ Nothing paid (Tripadvisor, Google ratings) runs on a schedule. Those run only wh
 2. Website "best near you" on the map page (location) to match the app.
 3. Store listings in 11 languages.
 4. Check budget-Asia workflow run 46800621187.
+
+- 2026-12-02: Play Console — background-location declaration done (video https://youtube.com/shorts/xbHmcVoZcDg) and all 8 pending changes sent to Google for review. Next: closed testing track linked to a Google Group (need group email from Oliver), 12 testers x 14 days, then apply for production.
