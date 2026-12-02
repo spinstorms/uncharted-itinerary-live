@@ -1069,6 +1069,46 @@ def main() -> None:
         existing_hotel_vids = {h.get("videoId") for h in hotels_list if h.get("videoId")}
         changed_hotels = False
 
+        # Oliver's own scores given ahead of a video (data/pending-reviews.json) go live with that video:
+        # matched by alias in the video title/description, they set the id, scores and facts of the hotel entry.
+        pending_path = DATA_DIR / "pending-reviews.json"
+        pending = json.loads(pending_path.read_text(encoding="utf-8")) if pending_path.exists() else {}
+        pending_changed = False
+        for pid, pr in (pending.get("reviews") or {}).items():
+            if pr.get("appliedVideoId") or any(h.get("id") == pid and h.get("videoId") for h in hotels_list):
+                continue
+            aliases = [a.lower() for a in pr.get("aliases", [])] or [pr["name"].lower()]
+            for raw in long_entries:
+                text = f"{raw['title']} {raw['description']}".lower()
+                if raw["id"] in existing_hotel_vids or not any(a in text for a in aliases):
+                    continue
+                nh = next((x for x in newly_extracted_hotels if x["videoId"] == raw["id"]), None)
+                if nh is None:
+                    booking_url = f"https://www.booking.com/searchresults.html?ss={urllib.parse.quote_plus(pr['name'])}"
+                    nh = {
+                        "videoId": raw["id"], "inLiveFeed": True, "visitedByUs": True, "coverageType": "Full Review",
+                        "tier": "first_hand_verified", "reviewedDate": raw["publishedDate"],
+                        "thumbnail": f"https://i.ytimg.com/vi/{raw['id']}/hqdefault.jpg",
+                        "bookingUrl": booking_url,
+                        "bookingLinks": [{"channelType": "ota_affiliate", "partnerName": "Booking.com", "url": booking_url, "priority": 1}],
+                        "shorts": [], "verifiedGuest": None, "editorialRatings": [], "youtubeReviews": [],
+                        "officialAwards": [], "redFlags": [],
+                    }
+                    newly_extracted_hotels.append(nh)
+                for k in ("name", "location", "country", "region", "lat", "lng", "brand", "priceRange", "scores", "overall"):
+                    if k in pr:
+                        nh[k] = pr[k]
+                for k in ("verdict", "standout", "watchOut"):
+                    if pr.get(k) and not nh.get(k):
+                        nh[k] = pr[k]
+                nh["id"] = pid
+                pr["appliedVideoId"] = raw["id"]
+                pending_changed = True
+                print(f"Applied Oliver's pending scores for {pid} to video {raw['id']}")
+                break
+        if pending_changed:
+            pending_path.write_text(json.dumps(pending, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+
         for nh in newly_extracted_hotels:
             if nh["videoId"] in existing_hotel_vids:
                 continue
@@ -1087,8 +1127,9 @@ def main() -> None:
                     existing["inLiveFeed"] = True
                     existing["reviewedDate"] = nh["reviewedDate"]
                     existing["thumbnail"] = nh["thumbnail"]
-                    existing["scores"] = nh["scores"]
-                    existing["overall"] = nh["overall"]
+                    if nh.get("scores"):
+                        existing["scores"] = nh["scores"]
+                        existing["overall"] = nh["overall"]
                     existing["verdict"] = nh["verdict"]
                     if nh["standout"]:
                         existing["standout"] = nh["standout"]
