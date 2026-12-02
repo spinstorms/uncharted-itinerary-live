@@ -287,7 +287,12 @@
     "azuma-farm-koiwai": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1689232.jpg",
     "genieerhotel-bergergut": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1620667.jpg",
     "tsuruko": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1640191.jpg",
-    "yanbai-villa-beijing": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1639936.jpg"
+    "yanbai-villa-beijing": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1639936.jpg",
+    "andbeyond-phinda-vlei-lodge": "https://www.andbeyond.com/wp-content/uploads/sites/5/South-Africa-Phinda-Vlei-Lodge-Aerial-View-of-the-suite-5.jpg",
+    "morukuru-family-de-hoop": "https://morukuru.com/wp-content/uploads/2022/04/Morukuru-Beach-Lodge-firepit-with-a-view.jpg",
+    "can-alomar-urban-luxury-retreat": "https://www.canalomarhotel.com/wp-content/uploads/sites/6/2024/07/home-concept-can-alomar-it-mallorca-desktop.jpg",
+    "casa-mae-hotel": "https://images.ctfassets.net/42dqdwcs3kac/3oVc2KVrbFxuKd359PuAKk/3c1a224563e30621be400e9d4a857e75/image00020.jpeg?fm=jpg&w=1600&q=80",
+    "le-chalet-dadrien": "https://chalet-adrien.com/wp-content/uploads/2020/12/chalet_adrien.jpg"
   },
   "galleries": {
     "aluka-bingin": [
@@ -1984,6 +1989,24 @@
       {
         "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1639947.jpg",
         "c": ""
+      }
+    ],
+    "andbeyond-phinda-vlei-lodge": [
+      {
+        "u": "https://www.andbeyond.com/wp-content/uploads/sites/5/South-Africa-Phinda-Vlei-Lodge-Aerial-View-of-the-suite-5.jpg",
+        "c": "Suite from above"
+      },
+      {
+        "u": "https://www.andbeyond.com/wp-content/uploads/sites/5/South-Africa-Phinda-Vlei-Lodge-Suite-Private-Pool-editorial-6.jpg",
+        "c": "Suite plunge pool"
+      },
+      {
+        "u": "https://www.andbeyond.com/wp-content/uploads/sites/5/South-Africa-Phinda-Vlei-Lodge-Lounge-Area-9-.jpg",
+        "c": "Lounge"
+      },
+      {
+        "u": "https://www.andbeyond.com/wp-content/uploads/sites/5/South-Africa-Phinda-Vlei-Lodge-firepit-editorial-2.jpg",
+        "c": "Firepit"
       }
     ]
   }
