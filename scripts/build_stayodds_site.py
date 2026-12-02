@@ -3427,6 +3427,12 @@ def main() -> None:
                    separators=(",", ":"), ensure_ascii=False),
         encoding="utf-8",
     )
+    # tiny file the apps check (a few bytes) to know when the hotel data has really changed, instead of
+    # re-downloading everything from Supabase on a timer
+    import hashlib as _hl
+    _sig = _hl.sha1(json.dumps([[h.get("id"), h.get("lat"), h.get("lng"), h.get("thumbnail"), h.get("overall"), h.get("scores"),
+                                 h.get("name"), h.get("visitedByUs")] for h in directory], sort_keys=True, default=str).encode()).hexdigest()[:16]
+    (ROOT / "data" / "data-version.json").write_text(json.dumps({"v": _sig, "at": now_iso}), encoding="utf-8")
     out_json = ROOT / "data" / "stayodds-directory.json"
     out_json.write_text(
         json.dumps(
