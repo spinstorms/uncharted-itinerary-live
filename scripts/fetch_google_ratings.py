@@ -34,7 +34,9 @@ def main() -> int:
                     help="Google's free Place Details Enterprise calls a month; this run never goes past what is left of them")
     ap.add_argument("--allow-paid", action="store_true", help="ignore the free allowance (only when Oliver asks)")
     ap.add_argument("--refresh-days", type=int, default=180)
+    ap.add_argument("--only", default="", help="comma-separated hotel ids: check just these hotels")
     args = ap.parse_args()
+    only = {x.strip() for x in args.only.split(",") if x.strip()}
     key = os.environ.get("GOOGLE_PLACES_API_KEY", "").strip()
     if not key:
         print("Google ratings: no GOOGLE_PLACES_API_KEY - skipped")
@@ -55,6 +57,9 @@ def main() -> int:
         store["hotels"].pop(k, None)  # its Google listing was a different place
     props = [p for p in sb_all("properties", "id,name,google_place_id") if p.get("google_place_id") and p["id"] not in wrong]
     todo = [p for p in props if not fresh((store["hotels"].get(p["id"]) or {}).get("fetched"))]
+    if only:
+        todo = [p for p in props if p["id"] in only]
+        print(f"Google ratings: only {sorted(only)} -> {len(todo)} with a place id")
     if not args.allow_paid:
         # calls already used this calendar month: ratings this script fetched + the live rating function's counter
         month = date.today().isoformat()[:7]

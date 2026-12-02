@@ -1,0 +1,77 @@
+name: Paid ratings for named new hotels (Tripadvisor + Google, Oliver-approved only)
+
+# Paid: only run when Oliver approves the specific hotels. Calls are limited to the ids given.
+
+on:
+  workflow_dispatch:
+    inputs:
+      ids:
+        description: "Comma-separated StayOdds hotel ids (Oliver approved)"
+        type: string
+        required: true
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: "complete-hotels"
+  cancel-in-progress: false
+
+env:
+  SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+  SUPABASE_PUBLISHABLE_KEY: ${{ secrets.SUPABASE_PUBLISHABLE_KEY }}
+  SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
+  NUITEE_API_KEY: ${{ secrets.NUITEE_API_KEY }}
+  GOOGLE_PLACES_API_KEY: ${{ secrets.GOOGLE_PLACES_API_KEY }}
+  TRIPADVISOR_API_KEY: ${{ secrets.TRIPADVISOR_API_KEY }}
+
+jobs:
+  ratings:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Google place ids (free ids-only lookup)
+        run: python3 scripts/resolve_google_place_ids_and_coords.py
+        continue-on-error: true
+      - name: Tripadvisor ratings (paid, these ids only)
+        run: python3 scripts/fetch_tripadvisor.py --only "${{ inputs.ids }}" --max-calls 10
+        continue-on-error: true
+      - name: Google Maps ratings (paid allowed, these ids only)
+        run: python3 scripts/fetch_google_ratings.py --only "${{ inputs.ids }}" --allow-paid --max-calls 10 --refresh-days 0
+        continue-on-error: true
+      - name: Tripadvisor ratings into the app's database
+        run: python3 scripts/sync_tripadvisor_scores.py
+        continue-on-error: true
+      - name: Hand corrections (data/property-corrections.json)
+        run: python3 scripts/apply_corrections.py
+        continue-on-error: true
+      - name: Rebuild data
+        run: |
+          python3 scripts/normalize_regions_and_prices.py --prices-only
+          python3 scripts/build_stayodds_site.py --data-only
+      - name: Commit results
+        id: commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if git diff --cached --quiet; then echo "pushed=false" >> "$GITHUB_OUTPUT"; exit 0; fi
+          git commit -m "chore: ratings for new hotels ${{ inputs.ids }}"
+          git stash push --include-untracked -q || true
+          for i in 1 2 3 4 5; do
+            git pull --rebase -X ours origin main && git push origin main && { echo "pushed=true" >> "$GITHUB_OUTPUT"; exit 0; }
+            sleep $((i * 10))
+          done
+          exit 1
+      - name: Publish stayodds.com
+        if: steps.commit.outputs.pushed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run publish-stayodds.yml --ref main
