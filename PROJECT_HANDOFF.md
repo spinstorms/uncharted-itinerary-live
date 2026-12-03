@@ -393,3 +393,8 @@ Nothing paid (Tripadvisor, Google ratings) runs on a schedule. Those run only wh
 
 ### 2026-12-03 11:45: design rule from Oliver
 - Beautiful real hotel photos everywhere: Watch app, every complication and Smart Stack card, iPhone Home and Lock Screen, StandBy, CarPlay, Live Activities, Android widgets, notifications where allowed. Never a dot, a blank box or generic place art. Where the system tints, keep the photo and let it tint. Recorded at the top of the next-build tracker.
+
+### 2026-12-03 12:30: TestFlight crash 1.2.0 (29)
+- 00:54:10 on 3 Dec, iPhone19,4, iOS 27.3 beta, about 2 min after launch. SIGABRT on thread 15 from an uncaught ObjC exception thrown inside a CFNetwork callback (libdispatch, then CFNetwork, then CoreFoundation, then objc_exception_throw). No StayOdds frames on that thread. The main thread was doing normal React mounting (RNSScreen layout, border drawing). The local symbolication is garbage (dav1d names on system addresses), so take function names with salt. The likeliest culprit is SDWebImage/expo-image downloads (libavif and libdav1d loaded). Our only native URLSession use is async/await in StayOddsWidgetBridgeModule.swift:101, which would show Swift frames.
+- Expo testflight_crashes needs an ASC API key added in Expo account settings (Oliver pastes it). Observe needs a paid EAS plan.
+- Next build N7: bump expo-image/SDWebImage and add readable crash reporting.
