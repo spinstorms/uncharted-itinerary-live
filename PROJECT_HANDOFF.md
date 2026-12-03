@@ -376,3 +376,7 @@ Nothing paid (Tripadvisor, Google ratings) runs on a schedule. Those run only wh
 ### 2026-12-03 01:15: Drive widget fix (OTA)
 - The iOS Drive widget hands the app `maps://?daddr=lat,lng&q=Name`, and the router read q= as a search. app/+native-intent.tsx now catches maps:, maps.apple.com and daddr links, opens Apple Maps directions and lands on My Trips.
 - Next build N5: an Android "Drive to your hotel" widget that opens Google Maps navigation (Android has no drive widget yet).
+
+### 2026-12-03 08:55: foldable map-first view (OTA) and guide flight tracking
+- When the hinge is half open (useFoldablePosture isTabletop, which covers tent and laptop pose; Android cannot tell them apart), the trip map (TripsBuilderScreen tripGlance, TripRouteMap `glance` prop) hides the top bar, the sheet, the flight pill and card, the note and the Fly and Full Map buttons. Pins show the score only and mid-route flight labels are dropped. A bottom-right chip (trip name and %) restores the split view. Map tab: the same map-only view plus a "N stays" pill; tapping a pin (selectedId change) restores the split view. Flattening or closing the phone resets it.
+- Guide: new "Tracking your flight" table (weeks before, 24h, 8h live status, 4h, in the air estimated from the schedule, landing) and a foldable tip.
