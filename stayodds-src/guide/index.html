@@ -92,7 +92,7 @@
     <section id="new">
       <h2>New in 1.2.0</h2>
       <ul>
-        <li><b>Flights, done properly.</b> Type a flight number and StayOdds fills in the usual airports and times. Flights curve along a realistic route on the trip map, and a boarding-pass card shows local times, when you land in home time and the time difference. <a href="#flights">More</a></li>
+        <li><b>Flights, done properly.</b> Type a flight number and StayOdds fills in the usual airports and times. Flights curve along a realistic route on the trip map, and a boarding-pass card shows local times, when you land in home time and the time difference. <a href="#flights">More</a> · <a href="#tracking">How flight tracking works</a></li>
         <li><b>On the day of a flight:</b> gate, terminal and delays appear in green from 8 hours before take-off.</li>
         <li><b>Reminders:</b> 3 days and 48 hours before each hotel check-in, when online check-in should be open (24 hours before a flight) and 4 hours before take-off. <a href="#reminders">More</a></li>
         <li><b>Trip widget:</b> flip between all your trips with ‹ ›, and see when you land in home time.</li>
@@ -164,6 +164,7 @@
         <li>Every pin shows its score. The drawer at the bottom lists the hotels in view.</li>
         <li>Tap the <b>arrow</b> button to show your blue dot and the best hotel near you. With location on, the map opens near you.</li>
         <li>Open the map from a hotel page's <b>Map</b> button to land on that hotel.</li>
+        <li class="and-only"><b>Foldable phones:</b> half-fold your phone into tent or laptop pose and the map and trip map go map-first: just the pins and their scores, no panels or text. Tap the small pill in the corner (or a pin on the map) to bring the details back. <span class="tag and">Android foldables</span></li>
       </ul>
     </section>
 
@@ -186,6 +187,25 @@
         <li>Flight lines follow a rough version of the real route and avoid closed airspace. A faint line means the times are estimated.</li>
         <li>On the day, from 8 hours before take-off, the gate, terminal and any delay show in green. Always check with your airline too.</li>
       </ol>
+      <h3 id="tracking">Tracking your flight</h3>
+      <p>StayOdds follows each flight through the day, from countdown to landing. It's a travel sidekick, not a radar: it keeps the key facts in one place rather than showing the plane's exact live position.</p>
+      <table>
+        <tr><th>When</th><th>What you see</th></tr>
+        <tr><td>Weeks before</td><td>The next flight sits in a small pill at the top of the trip map with a countdown (<i>in 41 days</i>). Tap it for the boarding-pass card: local departure and landing times, the flight time, <b>Lands … UK</b> (back-home time) and the time difference.</td></tr>
+        <tr><td>24 hours before</td><td>A reminder that online check-in should be open, and the full card opens by itself on the trip map.</td></tr>
+        <tr><td>8 hours before</td><td>StayOdds checks the flight's live status and shows the <b>gate</b>, <b>terminal</b> and any <b>delay</b> in green on the flight card, in the trip list and in the flight's details. It checks again closer to departure, so leave the app open a moment to refresh it.</td></tr>
+        <tr><td>4 hours before</td><td>A reminder that it's time to head to the airport, with the terminal if you added it.</td></tr>
+        <tr><td>In the air</td><td>A plane moves along the flight line on the trip map and the card shows how far along you are (for example <i>62% there</i>). The position is worked out from the scheduled times, so it won't show a late departure or a holding pattern.</td></tr>
+        <tr><td>Landing</td><td>The card shows when you land, in local time and back-home time.</td></tr>
+      </table>
+      <ul>
+        <li>Tap the flight line or a flight label on the trip map to see that flight's card, edit it or update its times.</li>
+        <li>A faint flight line means the times are estimated. Add the real times (or type the flight number) for an accurate countdown.</li>
+        <li class="ios-only">Widgets: <b>Next Flight or Transfer</b> and <b>Trip Countdown</b> show the next flight and when you land in home time, on the Home Screen, Lock Screen, StandBy and CarPlay. <span class="tag ios">iPhone</span></li>
+        <li class="ios-only">Apple Watch: the <b>Travel</b> page lists every flight with a countdown and when you land at home, plus a flight timer you can start at take-off. <span class="tag ios">Apple Watch</span></li>
+        <li class="and-only">The <b>Trip Countdown</b> widget shows your next flight and when you land in home time. <span class="tag and">Android</span></li>
+      </ul>
+      <div class="tip"><b>Always check with your airline.</b> Live status covers most major airlines but not every flight. Gates and times can change at the last minute, and the airline's app or the airport screens have the final word.</div>
       <h3 id="reminders">Reminders</h3>
       <p>StayOdds reminds you automatically, with nothing to set up:</p>
       <ul>
