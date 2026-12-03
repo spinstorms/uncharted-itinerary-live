@@ -411,3 +411,6 @@ Nothing paid (Tripadvisor, Google ratings) runs on a schedule. Those run only wh
 - hasDetailedScore(h): verifiedGuest.licensed.sources >= 2 plus a photo. Every score on Home is filtered by it.
 - Android: ScoreOfTheDay uses a Material You tonal surface (#FFF1EA light / #2E2420 dark), 28dp radius, no shadow, ripple, system font. iOS: white card with a soft shadow.
 - Website homepage has no equivalent sections (static compare page), so no change there.
+
+### 2026-12-03 14:15: Score of the Day rules
+- Requires Tripadvisor AND Google in verifiedGuest.licensed.sources (3-source first), 90%+, plus awards or our stay. Pool = top 20 of our filmed stays alternating with top 20 critics picks (40-day cycle), keyed on the local day. The guests row lists the sources. About 2,491 hotels qualify, 22 of them visited.
