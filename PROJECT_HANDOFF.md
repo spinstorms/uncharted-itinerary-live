@@ -420,3 +420,8 @@ Nothing paid (Tripadvisor, Google ratings) runs on a schedule. Those run only wh
 ### 2026-12-03 14:50: welcome v2 (OTA), trip card + flip clock mock-ups
 - WelcomeTour SEEN_KEY bumped to stayodds_welcome_tour_v2 with score-first slides, so it shows once to all users (Oliver had never seen v1).
 - Canvas https://claude.ai/artifact/2Le698p26Y947MPNTg8Ky4 now also has TripCard (big trip planner card for Home, after Top StayOdds) and FlipClock (compact flip-clock arrival in the top-right corner of the trip map: local landing time, then home time, replacing the white flight box). Awaiting Oliver OK; both are OTA-able JS.
+
+### 2026-12-03 15:20: flip clock, landing alert, Home V3 (all OTA)
+- components/FlipClock.tsx replaces the trip-map flight pill. It shows the landing time local and at home on flip tiles; in the air it counts down to landing with a progress bar, ticking every 15s. Open or mini, remembered in AsyncStorage stayodds_flipclock_mode_v1. Tap opens the full FlightPassCard. The full card no longer auto-opens 24h before.
+- Landing alert ciFL-<id> at arrivalEpochMs (real times only) with local and home time (widgetSync scheduleCheckinReminders).
+- Home V3: search, NearbyTopCard (2+ sources), shortcut chips (were big circles), ScoreOfTheDay beside TripScoreTile (row on wide, stacked on phone), Top StayOdds, rest. AndroidTripHero removed from Home (TripScoreTile is cross-platform, Material tonal).
