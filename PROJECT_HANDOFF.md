@@ -380,3 +380,8 @@ Nothing paid (Tripadvisor, Google ratings) runs on a schedule. Those run only wh
 ### 2026-12-03 08:55: foldable map-first view (OTA) and guide flight tracking
 - When the hinge is half open (useFoldablePosture isTabletop, which covers tent and laptop pose; Android cannot tell them apart), the trip map (TripsBuilderScreen tripGlance, TripRouteMap `glance` prop) hides the top bar, the sheet, the flight pill and card, the note and the Fly and Full Map buttons. Pins show the score only and mid-route flight labels are dropped. A bottom-right chip (trip name and %) restores the split view. Map tab: the same map-only view plus a "N stays" pill; tapping a pin (selectedId change) restores the split view. Flattening or closing the phone resets it.
 - Guide: new "Tracking your flight" table (weeks before, 24h, 8h live status, 4h, in the air estimated from the schedule, landing) and a foldable tip.
+
+### 2026-12-03 09:25: ratings fill-in (paid, Oliver approved) + site links
+- New workflow fill-missing-ratings.yml (paid, run only with approval). Two runs: Tripadvisor 1,550 calls, +897 hotels (now 2,985 of 3,985; the remaining ~1,000 were searched with no confident match). Google 1,582 calls, +1,524 (now 3,951; the 29 without a rating have no Google reviews, and 10 have no place id).
+- The app keeps its own copies of tripadvisor.json, google-ratings.json and guest-ranks.json in stayscore-app/assets/data. They had been stale since 1 Dec, which is why Fairmont Windsor Park showed no Tripadvisor score. Refreshed via OTA. TODO: automate copying these into the app (they only change on ratings runs).
+- Site: "About the app" and "User guide" buttons in the homepage app box, plus app and guide links in the mobile menu and footer.
