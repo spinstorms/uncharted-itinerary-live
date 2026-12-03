@@ -4,6 +4,13 @@
 
 A summary for the next agent. Read this first; only open the files it points to.
 
+
+> ## ⚠️ VERY IMPORTANT: MUST DO IN THE NEXT APP BUILD (Oliver asked more than once; missed in 1.2.0)
+> 1. **Apple Watch shows real hotel photos** for every trip and hotel: the actual hotel's photo (the same source as the widgets, `widgetPhotoUrl`), sent from the phone to the Watch (WCSession transferFile, small JPEG). **Never** use the generic widget_maldives, bali, bora_bora or seychelles artwork as a fallback. With no photo, show a plain dark card.
+> 2. **The Watch Flight Timer is connected to the iPhone.** Start on the Watch starts the iOS flight Live Activity (Lock Screen and Dynamic Island, plane moving along the route). Pause and stop stay in sync both ways.
+> Test both on a real Watch and iPhone before calling them done. Don't mark either done from the code alone.
+
+
 ## What StayOdds is
 Luxury-hotel data site (stayodds.com) plus an Expo app (iOS + Android), run by Oliver (The Uncharted Itinerary, a UK luxury travel YouTuber). Each hotel gets a StayOdds % built from real sources only: guest ratings, critics, and Oliver's own stays.
 
