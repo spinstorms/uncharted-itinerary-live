@@ -390,3 +390,6 @@ Nothing paid (Tripadvisor, Google ratings) runs on a schedule. Those run only wh
 - N6: Watch complications with real photos. The accessoryRectangular complication shows the hotel or trip photo (the same transferred thumbnails as N1) behind the score and countdown, using widgetAccentedRenderingMode(.fullColor) on the image. Full colour in the Smart Stack and on colourful faces; Apple tints it on single-colour faces.
 - Store: new screenshots promo-artwork/final-v2/* plus header and search art (make_store_shots.py, make_header_v2.py in stayscore-app) go on the next version. Header and search can be submitted to the Asset Library separately.
 - Tripadvisor: fetch_tripadvisor.py exits unless TRIPADVISOR_PAID_OK=yes. Workflows set it only when the tripadvisor_ok box is ticked, which needs Oliver OK for that run (monthly refresh or new hotels).
+
+### 2026-12-03 11:45: design rule from Oliver
+- Beautiful real hotel photos everywhere: Watch app, every complication and Smart Stack card, iPhone Home and Lock Screen, StandBy, CarPlay, Live Activities, Android widgets, notifications where allowed. Never a dot, a blank box or generic place art. Where the system tints, keep the photo and let it tint. Recorded at the top of the next-build tracker.
