@@ -425,3 +425,8 @@ Nothing paid (Tripadvisor, Google ratings) runs on a schedule. Those run only wh
 - components/FlipClock.tsx replaces the trip-map flight pill. It shows the landing time local and at home on flip tiles; in the air it counts down to landing with a progress bar, ticking every 15s. Open or mini, remembered in AsyncStorage stayodds_flipclock_mode_v1. Tap opens the full FlightPassCard. The full card no longer auto-opens 24h before.
 - Landing alert ciFL-<id> at arrivalEpochMs (real times only) with local and home time (widgetSync scheduleCheckinReminders).
 - Home V3: search, NearbyTopCard (2+ sources), shortcut chips (were big circles), ScoreOfTheDay beside TripScoreTile (row on wide, stacked on phone), Top StayOdds, rest. AndroidTripHero removed from Home (TripScoreTile is cross-platform, Material tonal).
+
+### 2026-12-03 17:30: demo flights + demo Live Activity (OTA)
+- lib/demoTrip.ts: SHOWCASE_DEMO_META adds example flights to trip_showcase_asia_maldives (TG917 LHR-BKK 9 Jul 2027, TG431 BKK-DPS, fast boat, IW 1830 LOP-LBJ, SQ 949 LBJ-MLE, EK 653 MLE-LHR; notes "Demo flight: example times"). Applied once in the TripsBuilderScreen meta load, only if that trip has no transport. LBJ airport added.
+- They NEVER use Aviationstack: fetchLiveFlight returns null for demo flight+date keys, LegEditorSheet findRoute skips demo legs, and they are in 2027 anyway (the server only answers from 8h before departure).
+- scheduleDemoLiveOnce() in app/_layout: ~10s into the first session (app active), starts a DEMO flight Live Activity (iOS, statusLabel DEMO, 90 min countdown) or the Android countdown notification. Key stayodds_demo_live_v1. DemoLiveBanner on Home shows while it runs, with End.
