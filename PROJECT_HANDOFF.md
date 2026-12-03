@@ -372,3 +372,7 @@ Nothing paid (Tripadvisor, Google ratings) runs on a schedule. Those run only wh
 - N2: The Watch Flight Timer is local only. Make Start also message the phone (WCSession) to start the iOS flight Live Activity with the plane progressing.
 - N3: Watch complications use containerBackground(.clear). Give them a dark brand background for the Smart Stack. On watch faces Apple never shows a background, so that's normal.
 - N4: Add a Handoff userActivity on the Watch trip detail (hotels already have one). A Watch app can't open the iPhone app by itself.
+
+### 2026-12-03 01:15: Drive widget fix (OTA)
+- The iOS Drive widget hands the app `maps://?daddr=lat,lng&q=Name`, and the router read q= as a search. app/+native-intent.tsx now catches maps:, maps.apple.com and daddr links, opens Apple Maps directions and lands on My Trips.
+- Next build N5: an Android "Drive to your hotel" widget that opens Google Maps navigation (Android has no drive widget yet).
