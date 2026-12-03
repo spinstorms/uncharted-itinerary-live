@@ -414,3 +414,5 @@ Nothing paid (Tripadvisor, Google ratings) runs on a schedule. Those run only wh
 
 ### 2026-12-03 14:15: Score of the Day rules
 - Requires Tripadvisor AND Google in verifiedGuest.licensed.sources (3-source first), 90%+, plus awards or our stay. Pool = top 20 of our filmed stays alternating with top 20 critics picks (40-day cycle), keyed on the local day. The guests row lists the sources. About 2,491 hotels qualify, 22 of them visited.
+
+### 2026-12-03 14:50: Home order now: search, near you, shortcut circles (incl. Guide), Score of the Day, Top StayOdds, Android trip card, rest.
