@@ -449,6 +449,50 @@ def write_insights(dist: Path, hotels: list[dict[str, Any]], template: str, comp
                       f"Typical guest score: {pr[0]['median']:g} at {pr[0]['band']}, {pr[-1]['median']:g} at {pr[-1]['band']}.")
     data = {k: d[k] for k in ("disappoint", "brands", "tiers", "scatter", "price", "areas", "favourites", "ours", "rivals",
                               "dining", "water", "waterCharged", "telOver", "telUnder", "telN", "value", "valueChecked")}
+    # headline numbers for the hero, and a photo + brand logo for every hotel the page names (thumbnails are already
+    # on the site; logos are the same files as the brand chart)
+    rated = [(h, *_guest(h)) for h in hotels]
+    rated = [(h, g, rc) for h, g, rc in rated if g is not None]
+    brand_set = {canonical_brand(h.get("brand")) for h, _, _ in rated}
+    brand_set = {b for b in brand_set if b and b not in NOT_A_BRAND}
+    data["stats"] = {
+        "hotels": len(rated),
+        "reviews": sum(rc or 0 for _, _, rc in rated),
+        "brands": len(brand_set),
+        "countries": len({_country(h) for h, _, _ in rated if _country(h)}),
+        "top": sum(1 for _, g, _ in rated if g >= 95),
+    }
+    try:
+        logo_map = json.loads((ROOT / "data" / "brand-logos.json").read_text(encoding="utf-8"))["brands"]
+    except Exception:
+        logo_map = {}
+    by_id = {h.get("id"): h for h in hotels}
+    want: set[str] = set()
+    def _ids(x):
+        if isinstance(x, dict):
+            if isinstance(x.get("id"), str):
+                want.add(x["id"])
+            for v in x.values():
+                _ids(v)
+        elif isinstance(x, list):
+            for v in x:
+                _ids(v)
+    for k in ("disappoint", "price", "favourites", "ours", "rivals", "telOver", "telUnder", "value", "waterCharged"):
+        _ids(data.get(k))
+    photos, hlogos = {}, {}
+    for i in want:
+        h = by_id.get(i)
+        if not h:
+            continue
+        t = str(h.get("thumbnail") or "")
+        if t:
+            photos[i] = t if t.startswith(("http://", "https://", "/")) else "/" + t
+        lg = logo_map.get(canonical_brand(h.get("brand"))) or {}
+        if lg.get("file") and (ROOT / lg["file"]).exists():
+            hlogos[i] = "/" + lg["file"]
+    data["photos"], data["hlogos"] = photos, hlogos
+    # four big photos for the hero: guests' favourites with a photo
+    data["heroPhotos"] = [photos[f["id"]] for f in d["favourites"] if f["id"] in photos][:4]
     page = (page.replace("__DATA__", json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/"))
             .replace("__DATE__", datetime.now(timezone.utc).strftime("%-d %B %Y"))
             .replace("__NHOTELS__", f"{d['n']:,}")

@@ -1,4 +1,73 @@
 <style>
+/* ===== Insights v2 (3 Dec 2026): photo hero with headline numbers, jump chips, tinted section pills, photo rows,
+   richer charts. The previous design is scripts/insights_template.before-redesign.html (git tag
+   insights-before-redesign-2026-12-03). ===== */
+html body .gi .wrap > header.gi-hero{display:grid!important;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:26px;align-items:stretch;padding:30px 32px!important;background:radial-gradient(120% 140% at 0% 0%,#3A2418 0%,#1D1916 55%,#141110 100%)!important;overflow:hidden;position:relative}
+html body .gi .wrap > header.gi-hero h1{font-size:clamp(30px,4.4vw,48px)!important;line-height:1.04!important;letter-spacing:-.025em!important}
+.gi-updated{display:inline-flex;align-items:center;gap:6px;margin-top:14px;font-size:12.5px;font-weight:700;color:#FFB38F;background:rgba(255,139,94,.12);border:1px solid rgba(255,139,94,.28);border-radius:99px;padding:4px 11px}
+.gi-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:20px}
+.gi-stat{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:12px 14px;min-width:0}
+.gi-stat b{display:block;font-size:clamp(22px,2.6vw,32px);font-weight:900;letter-spacing:-.02em;color:#FF8B5E;line-height:1.05;font-variant-numeric:tabular-nums}
+.gi-stat span{display:block;font-size:12px;font-weight:700;color:rgba(255,255,255,.78);margin-top:3px}
+.gi-mosaic{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:10px;min-height:260px}
+.gi-mosaic a{position:relative;border-radius:18px;overflow:hidden;background:#2A231E;display:block}
+.gi-mosaic a:first-child{grid-row:1 / 3}
+.gi-mosaic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.gi-mosaic a:hover img{transform:scale(1.05)}
+.gi-mosaic a::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 45%,rgba(12,10,8,.82) 100%)}
+.gi-mosaic span{position:absolute;left:12px;right:12px;bottom:10px;z-index:1;color:#fff;font-weight:800;font-size:13.5px;line-height:1.2}
+.gi-mosaic span b{display:block;color:#FF8B5E;font-size:22px;font-weight:900}
+@media (max-width:820px){html body .gi .wrap > header.gi-hero{grid-template-columns:1fr}.gi-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.gi-mosaic{min-height:220px}}
+html body .gi .gi-jump{grid-column:1 / -1;display:flex;gap:8px;overflow-x:auto;padding:2px 2px 6px;scrollbar-width:none;position:sticky;top:64px;z-index:5}
+html body .gi .gi-jump a{flex:0 0 auto;display:inline-flex;align-items:center;gap:7px;padding:8px 14px;border-radius:99px;background:#FFFFFF;border:1px solid #E2D3C3;color:#141210;font-weight:800;font-size:13.5px;text-decoration:none;box-shadow:0 4px 12px rgba(27,26,23,.06)}
+html body .gi .gi-jump a i{width:9px;height:9px;border-radius:50%;display:inline-block}
+html body .gi .gi-jump a:hover{border-color:#E8501A;color:#C2410C}
+/* sections: a tinted pill eyebrow and a colour edge, so the page reads as distinct stories */
+html body .gi .panel{--tone:#E8501A;--tone-soft:#FFF1E8;position:relative;overflow:hidden;border-radius:24px!important;padding:24px!important}
+html body .gi .panel::before{content:"";position:absolute;left:0;right:0;top:0;height:5px;background:linear-gradient(90deg,var(--tone),color-mix(in srgb,var(--tone) 40%,#fff))}
+html body .gi .panel > .eyebrow{display:inline-flex!important;align-items:center;gap:6px;background:var(--tone-soft);color:var(--tone)!important;border-radius:99px;padding:4px 11px;font-size:11px!important;letter-spacing:.12em!important}
+html body .gi .panel h2{font-size:24px!important;letter-spacing:-.015em!important;margin-top:10px!important}
+html body .gi .panel.t-brand{--tone:#0F766E;--tone-soft:#E6F4F1}
+html body .gi .panel.t-critic{--tone:#6D28D9;--tone-soft:#F1EBFD}
+html body .gi .panel.t-price{--tone:#15803D;--tone-soft:#E7F6EC}
+html body .gi .panel.t-dest{--tone:#0369A1;--tone-soft:#E6F2FA}
+html body .gi .panel.t-fav{--tone:#B45309;--tone-soft:#FDF2E2}
+html body .gi .panel.t-water{--tone:#0284C7;--tone-soft:#E5F4FC}
+html body .gi .panel.t-red{--tone:#DC2626;--tone-soft:#FDECEC}
+@media (min-width:900px){html body .gi .panel.wide{grid-column:1 / -1}}
+/* photo rows */
+.gi-thumb{width:58px;height:58px;border-radius:14px;object-fit:cover;flex:0 0 auto;background:#EFE6DA;box-shadow:0 4px 10px rgba(27,26,23,.12)}
+.gi-thumb.sm{width:40px;height:40px;border-radius:10px}
+.gi-logo{display:inline-block;height:16px;max-width:86px;object-fit:contain;vertical-align:middle;background:#fff;border:1px solid #EFE4D8;border-radius:6px;padding:2px 5px;margin-left:6px}
+.gi-favs{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:12px;list-style:none;margin:0;padding:0}
+.gi-fav{position:relative;border-radius:18px;overflow:hidden;background:#2A231E;min-height:210px;display:block;color:#fff!important;text-decoration:none!important;box-shadow:0 8px 22px rgba(27,26,23,.14)}
+.gi-fav img.ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.gi-fav:hover img.ph{transform:scale(1.05)}
+.gi-fav::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.25) 0%,rgba(0,0,0,0) 30%,rgba(12,10,8,.85) 100%)}
+.gi-fav .rk{position:absolute;left:10px;top:10px;z-index:1;background:#E8501A;color:#fff;font-weight:900;font-size:13px;border-radius:99px;padding:3px 9px}
+.gi-fav .lg{position:absolute;right:10px;top:10px;z-index:1;height:16px;max-width:80px;object-fit:contain;background:#fff;border-radius:6px;padding:2px 5px}
+.gi-fav .tx{position:absolute;left:12px;right:12px;bottom:10px;z-index:1}
+.gi-fav .tx b{display:block;font-size:26px;font-weight:900;color:#FF8B5E;line-height:1}
+.gi-fav .tx strong{display:block;font-size:14.5px;font-weight:800;line-height:1.2;margin-top:4px}
+.gi-fav .tx small{display:block;font-size:11.5px;opacity:.82;margin-top:2px}
+.gi-row{display:flex;gap:12px;align-items:center}
+html body .gi .gi-updated,html body .gi .gi-updated *{color:#FFB38F!important}
+html body .gi .gi-stat b{color:#FF8B5E!important}
+html body .gi .gi-stat span{color:rgba(255,255,255,.8)!important}
+html body .gi .gi-mosaic a::after{content:""!important;position:absolute!important;inset:0!important;z-index:0;background:linear-gradient(180deg,rgba(0,0,0,0) 40%,rgba(12,10,8,.88) 100%)!important}
+html body .gi .gi-mosaic span{color:#FFFFFF!important;text-shadow:0 1px 3px rgba(0,0,0,.6)}
+html body .gi .gi-mosaic span b{color:#FF8B5E!important}
+html body .gi .gi-fav,html body .gi .gi-fav .tx strong,html body .gi .gi-fav .tx small,html body .gi .gi-fav .rk{color:#FFFFFF!important}
+html body .gi .gi-fav .tx b{color:#FF8B5E!important}
+html body .gi .gi-fav .tx b span{color:#FFFFFF!important}
+/* the site's band colours use a very specific rule; ids win */
+html body #giUpdated,html body #giUpdated *{color:#FFB38F!important}
+html body #giStats .gi-stat b{color:#FF8B5E!important}
+html body #giStats .gi-stat span{color:rgba(255,255,255,.82)!important}
+html body #giMosaic span{color:#FFFFFF!important}
+html body #giMosaic span b{color:#FF8B5E!important}
+</style>
+<style>
 .gi{--bg:#f4f6f9;--panel:#ffffff;--ink:#0f172a;--ink2:#475569;--muted:#8392a6;--line:#e3e8ef;--track:#e9edf3;--accent:#ff5d22;--accent-soft:#ffe3d8;--display:inherit;--body:inherit;color:var(--ink)}
 .gi 
 /* Layout: one reading column of mock-up panels, each panel = one idea, chart first, then what it adds */
@@ -29,11 +98,27 @@
 
 </style>
 <div class="gi"><div class="wrap">
-<header>
-  <div class="eyebrow">StayOdds insights</div>
-  <h1>How guests really rate luxury hotels</h1>
-  <p>What __NHOTELS__ luxury hotels look like when you put real guest reviews next to the critics, the awards, the price and the destination. Every chart uses hotels with a guest score from 20 or more reviews, and every rank is among the hotels on StayOdds.</p>
+<header class="gi-hero">
+  <div style="min-width:0">
+    <div class="eyebrow">StayOdds insights</div>
+    <h1>How guests really rate luxury hotels</h1>
+    <p>What __NHOTELS__ luxury hotels look like when you put real guest reviews next to the critics, the awards, the price and the destination. Every chart uses hotels with a guest score from 20 or more reviews, and every rank is among the hotels on StayOdds.</p>
+    <span class="gi-updated" id="giUpdated">● Updated __DATE__ with the latest guest reviews</span>
+    <div class="gi-stats" id="giStats"></div>
+  </div>
+  <div class="gi-mosaic" id="giMosaic" aria-label="Guests' favourite hotels"></div>
 </header>
+<nav class="gi-jump" aria-label="Jump to a section">
+  <a href="#h1a"><i style="background:#E8501A"></i>Awards vs guests</a>
+  <a href="#brands-chart"><i style="background:#0F766E"></i>Brands</a>
+  <a href="#h4a"><i style="background:#6D28D9"></i>Critics</a>
+  <a href="#price-chart"><i style="background:#15803D"></i>Price</a>
+  <a href="#destinations-chart"><i style="background:#0369A1"></i>Destinations</a>
+  <a href="#favourites"><i style="background:#B45309"></i>Guests' favourites</a>
+  <a href="#next-door"><i style="background:#E8501A"></i>Next-door rivals</a>
+  <a href="#water"><i style="background:#0284C7"></i>Free water</a>
+  <a href="#value"><i style="background:#15803D"></i>Best value</a>
+</nav>
 
 <section class="panel" aria-labelledby="h1a">
   <div class="eyebrow">Guests versus awards</div>
@@ -43,7 +128,7 @@
   <div class="note">Luxury guest scores sit close together (most are between 88 and 98), so a hotel can rank last in its country on a score that is still good. That is why the score and the number of reviews are shown under every rank.</div>
 </section>
 
-<section class="panel" aria-labelledby="h3a">
+<section class="panel t-brand wide" aria-labelledby="h3a">
   <div class="eyebrow" id="brands-chart">Hotel brands</div>
   <h2 id="h3a">How guests rate each luxury brand</h2>
   <p class="sub">Dot = the brand's typical (median) hotel. Thick bar = the middle half of its hotels. Thin line = best to worst hotel. A short bar means a consistent brand. Brands with 8 or more rated hotels.</p>
@@ -51,7 +136,7 @@
   <div class="note">__BRAND_NOTE__ Hover over or tap a brand to see its best and lowest-rated hotel. Brand logos: Wikimedia Commons, Wikipedia, Logopedia and the brands' own websites.</div>
 </section>
 
-<section class="panel" aria-labelledby="h4a">
+<section class="panel t-critic" aria-labelledby="h4a">
   <div class="eyebrow">Critics versus guests</div>
   <h2 id="h4a">Where critics and guests disagree</h2>
   <p class="sub">Every hotel with both a published critic score and a guest score (__NSCATTER__ hotels). Above the line, guests like it more than critics; below it, critics like it more. Orange dots are the six biggest "critics loved it, guests less so" gaps; hover any dot for its name, click to open its page.</p>
@@ -59,7 +144,7 @@
   <div class="note">Critic scores are the published scores linked on each hotel page, converted to a score out of 100.</div>
 </section>
 
-<section class="panel" aria-labelledby="h5a">
+<section class="panel t-fav" aria-labelledby="h5a">
   <div class="eyebrow">Awards</div>
   <h2 id="h5a">Do awards match guest opinion?</h2>
   <p class="sub">Typical guest score by award. Dot = median hotel, bar = middle half.</p>
@@ -68,7 +153,7 @@
 </section>
 
 
-<section class="panel" aria-labelledby="h6a">
+<section class="panel t-price" aria-labelledby="h6a">
   <div class="eyebrow" id="price-chart">Price and value</div>
   <h2 id="h6a">Does paying more buy happier guests?</h2>
   <p class="sub">Guest score by price level. Price level comes from our latest nightly price check for each hotel (a sample date, so treat it as a guide). Dot = typical hotel, thick bar = middle half, thin line = best to worst.</p>
@@ -77,7 +162,7 @@
   <div class="note">__PRICE_NOTE__</div>
 </section>
 
-<section class="panel" aria-labelledby="h7a">
+<section class="panel t-dest wide" aria-labelledby="h7a">
   <div class="eyebrow" id="destinations-chart">Destinations</div>
   <h2 id="h7a">Where guests are happiest</h2>
   <p class="sub">Typical guest score of the StayOdds hotels in each destination with 8 or more rated hotels: a town or island, or the whole country where no single place has 8. Hover or tap a row for its top-rated hotel.</p>
@@ -85,11 +170,11 @@
   <div class="note">Every hotel page shows where that hotel ranks among the others in its area, and among hotels at a similar price.</div>
 </section>
 
-<section class="panel" aria-labelledby="h8a">
+<section class="panel t-fav wide" aria-labelledby="h8a">
   <div class="eyebrow" id="favourites">Guests' favourites</div>
   <h2 id="h8a">The hotels guests rate highest</h2>
   <p class="sub">Highest guest score from 500 or more reviews, so a handful of reviews can't put a hotel at the top. Ties are ordered by number of reviews.</p>
-  <ol id="fav" style="margin:0;padding-left:22px;display:grid;gap:8px"></ol>
+  <ol id="fav" class="gi-favs"></ol>
 </section>
 
 <section class="panel" aria-labelledby="h9a">
@@ -99,14 +184,14 @@
   <div class="ideas" id="rivals"></div>
 </section>
 
-<section class="panel" aria-labelledby="h10a">
+<section class="panel t-red" aria-labelledby="h10a">
   <div class="eyebrow" id="our-stays">Our stays vs guests</div>
   <h2 id="h10a">Where we and other guests disagree most</h2>
   <p class="sub">Our filmed-stay score next to the guest score for the hotels we've stayed in. Below zero: guests liked it more than we did.</p>
   <div id="ours" style="display:grid;gap:8px"></div>
 </section>
 
-<section class="panel" aria-labelledby="h11a">
+<section class="panel t-critic" aria-labelledby="h11a">
   <div class="eyebrow" id="telegraph">The critics</div>
   <h2 id="h11a">The Telegraph vs guests</h2>
   <p class="sub" id="telSub"></p>
@@ -121,7 +206,7 @@
   <p class="note" id="diningNote"></p>
 </section>
 
-<section class="panel" aria-labelledby="h13a">
+<section class="panel t-water" aria-labelledby="h13a">
   <div class="eyebrow" id="water">Is the water free?</div>
   <h2 id="h13a">Which brands give you free bottled water</h2>
   <p class="sub">Share of each brand's hotels where bottled water in the room is free (brands with 8+ checked hotels). Policy data from <a href="https://isthewaterfree.com/" target="_blank" rel="noopener">isthewaterfree.com</a>.</p>
@@ -130,11 +215,11 @@
 </section>
 
 
-<section class="panel" aria-labelledby="h14a">
+<section class="panel t-price" aria-labelledby="h14a">
   <div class="eyebrow" id="value">Best value</div>
   <h2 id="h14a">Guest scores of 95+ for the lowest prices</h2>
   <p class="sub" id="valueSub"></p>
-  <ol id="valueList" style="margin:0;padding-left:22px;display:grid;gap:10px"></ol>
+  <ol id="valueList" style="margin:0;padding:0;list-style:none;display:grid;gap:10px"></ol>
 </section>
 
 <section class="panel" aria-label="For hotels" style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px">
@@ -160,13 +245,24 @@ const ord = (n) => { const s=['th','st','nd','rd'], v=n%100; return n + (s[(v-20
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const NS = 'http://www.w3.org/2000/svg';
 function el(tag, attrs, parent, text){ const n = document.createElementNS(NS, tag); for (const k in attrs) n.setAttribute(k, attrs[k]); if (text != null) n.textContent = text; if (parent) parent.appendChild(n); return n; }
+const PH = D.photos || {}, HL = D.hlogos || {};
+const ph = (id, cls) => PH[id] ? `<img class="gi-thumb ${cls || ''}" src="${esc(PH[id])}" alt="" loading="lazy" decoding="async">` : '';
+const lg = (id) => HL[id] ? `<img class="gi-logo" src="${esc(HL[id])}" alt="" loading="lazy">` : '';
+// hero: headline numbers and guests' favourites in photos
+if (D.stats) {
+  const fmt = (n) => n >= 1e6 ? (n / 1e6).toFixed(1).replace(/\.0$/, '') + 'M' : n >= 1e4 ? Math.round(n / 1e3) + 'k' : n.toLocaleString('en-GB');
+  document.getElementById('giStats').innerHTML = [[fmt(D.stats.hotels), 'luxury hotels'], [fmt(D.stats.reviews), 'guest reviews'], [D.stats.brands, 'brands compared'], [D.stats.countries, 'countries']]
+    .map(([v, l]) => `<div class="gi-stat"><b>${v}</b><span>${l}</span></div>`).join('');
+}
+document.getElementById('giMosaic').innerHTML = (D.favourites || []).filter((f) => PH[f.id]).slice(0, 3).map((f) =>
+  `<a href="${hotelUrl(f.id)}"><img src="${esc(PH[f.id])}" alt="" loading="eager"><span><b>${f.g}</b>${esc(f.name)}</span></a>`).join('');
 
 // Idea 1
 document.getElementById('disappoint').innerHTML = D.disappoint.map((r) => {
   const pct = r.of > 1 ? (r.rank - 1) / (r.of - 1) * 100 : 0;
   const chips = r.awards.map((a) => `<span class="tag">${esc(a.replace(' (2026)', '').replace('in the World', "World's 50 Best").replace(/^No\. (\d+) World's 50 Best$/, "World's 50 Best #$1"))}</span>`).join('');
   return `<div style="display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:10px 18px;align-items:center">
-    <div style="min-width:0"><a href="${hotelUrl(r.id)}" style="font-family:var(--display);font-weight:700;font-size:17px;color:var(--ink);text-decoration:underline;text-decoration-color:var(--accent-soft);text-underline-offset:3px">${esc(r.name)}</a>${chips}</div>
+    <div class="gi-row" style="min-width:0">${ph(r.id)}<div style="min-width:0"><a href="${hotelUrl(r.id)}" style="font-family:var(--display);font-weight:800;font-size:17px;color:var(--ink);text-decoration:none">${esc(r.name)}</a>${lg(r.id)}<div style="margin-top:4px">${chips}</div></div></div>
     <div style="min-width:0"><div style="position:relative;height:14px;border-radius:99px;background:var(--track)" aria-hidden="true">
       <div style="position:absolute;left:0;top:0;bottom:0;width:${pct}%;border-radius:99px;background:var(--accent-soft)"></div>
       <div style="position:absolute;top:50%;left:${pct}%;width:20px;height:20px;margin:-10px 0 0 -10px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 3px var(--panel)"></div></div>
@@ -179,24 +275,31 @@ document.getElementById('disappoint').innerHTML = D.disappoint.map((r) => {
 // shared dot + range chart (Ideas 3 and 5)
 function rangeChart(id, rows, opts){
   const box = document.getElementById(id); box.innerHTML = '';
-  const W = 760, rowH = 30, top = 26, left = opts.left, right = 70, H = top + rows.length * rowH + 30;
+  const W = 760, rowH = 30, top = 26, left = opts.left, right = 84, H = top + rows.length * rowH + 30;
   const svg = el('svg', {viewBox:`0 0 ${W} ${H}`, width:'100%', role:'img', 'aria-label': opts.label, style:'min-width:560px;display:block'}, box);
+  const tone = getComputedStyle(box.closest('.panel') || box).getPropertyValue('--tone').trim() || css('--accent');
+  const gid = 'grad-' + id;
+  const defs = el('defs', {}, svg); const lgr = el('linearGradient', {id:gid, x1:0, x2:1, y1:0, y2:0}, defs);
+  el('stop', {offset:'0%', 'stop-color':tone, 'stop-opacity':.18}, lgr); el('stop', {offset:'100%', 'stop-color':tone, 'stop-opacity':.55}, lgr);
   const x0 = opts.min, x1 = 100, sx = (v) => left + (v - x0) / (x1 - x0) * (W - left - right);
   for (let v = x0; v <= x1; v += 5){
     el('line', {x1:sx(v), x2:sx(v), y1:top-6, y2:H-26, stroke:css('--line'), 'stroke-width':1}, svg);
     el('text', {x:sx(v), y:H-8, 'text-anchor':'middle', 'font-size':11, fill:css('--muted')}, svg, v);
   }
-  el('text', {x:W-right+8, y:top-10, 'font-size':11, fill:css('--muted')}, svg, opts.nLabel);
+  el('text', {x:W-right+6, y:top-10, 'font-size':10.5, 'font-weight':700, fill:css('--muted')}, svg, 'score');
+  el('text', {x:W-right+40, y:top-10, 'font-size':10.5, fill:css('--muted')}, svg, opts.nLabel);
   rows.forEach((r, i) => {
     const y = top + i * rowH + rowH / 2;
     const g = el('g', {tabindex:0}, svg);
-    el('rect', {x:0, y:y-rowH/2, width:W, height:rowH, fill:'transparent'}, g);
-    el('text', {x:left-10, y:y+4, 'text-anchor':'end', 'font-size':12.5, fill:css('--ink')}, g, r.label);
+    el('rect', {x:0, y:y-rowH/2, width:W, height:rowH, rx:8, fill: i % 2 ? 'transparent' : tone, 'fill-opacity': i % 2 ? 0 : .045}, g);
+    el('text', {x:left-10, y:y+4, 'text-anchor':'end', 'font-size':12.5, 'font-weight': i < 3 ? 700 : 400, fill:css('--ink')}, g, r.label);
     if (r.logo){ const im = el('image', {x:2, y:y-10, width:64, height:20, preserveAspectRatio:'xMinYMid meet'}, g); im.setAttributeNS('http://www.w3.org/1999/xlink', 'href', r.logo); im.setAttribute('href', r.logo); }
-    if (r.min != null) el('line', {x1:sx(r.min), x2:sx(r.max), y1:y, y2:y, stroke:css('--muted'), 'stroke-width':2, 'stroke-linecap':'round'}, g);
-    el('rect', {x:sx(r.q1), y:y-5, width:Math.max(4, sx(r.q3)-sx(r.q1)), height:10, rx:5, fill:css('--accent-soft')}, g);
-    el('circle', {cx:sx(r.median), cy:y, r:6, fill:css('--accent'), stroke:css('--panel'), 'stroke-width':2}, g);
-    el('text', {x:W-right+8, y:y+4, 'font-size':12, fill:css('--ink2')}, g, r.n);
+    if (r.min != null) el('line', {x1:sx(r.min), x2:sx(r.max), y1:y, y2:y, stroke:css('--muted'), 'stroke-opacity':.55, 'stroke-width':2, 'stroke-linecap':'round'}, g);
+    el('rect', {x:sx(r.q1), y:y-6, width:Math.max(6, sx(r.q3)-sx(r.q1)), height:12, rx:6, fill:`url(#${gid})`}, g);
+    el('circle', {cx:sx(r.median), cy:y, r:10, fill:tone, 'fill-opacity':.16}, g);
+    el('circle', {cx:sx(r.median), cy:y, r:6.5, fill:tone, stroke:'#FFFFFF', 'stroke-width':2.5}, g);
+    el('text', {x:W-right+6, y:y+4, 'font-size':12.5, 'font-weight':800, fill:tone}, g, Math.round(r.median));
+    el('text', {x:W-right+40, y:y+4, 'font-size':11, fill:css('--muted')}, g, r.n);
     const enter = (e) => showTip(e, r.tip);
     g.addEventListener('mousemove', enter); g.addEventListener('mouseleave', hideTip);
     g.addEventListener('focus', () => { const b = g.getBoundingClientRect(); showTip({clientX:b.left+left, clientY:b.top}, r.tip); }); g.addEventListener('blur', hideTip);
@@ -245,32 +348,34 @@ function drawAll(){
       tip:`<b>${esc(b.band)} a night</b><br>Typical guest score ${b.median}/100 · ${b.n} hotels`})),
       {left:130, min:70, nLabel:'hotels', label:'Guest score by price level'});
     document.getElementById('priceTop').innerHTML = D.price.map((b) => `<div class="idea"><h3>Top rated, ${esc(b.band)}</h3>` +
-      b.top.map((t) => `<p><a href="${hotelUrl(t.id)}" style="color:var(--ink)">${esc(t.name)}</a> · <b>${t.g}</b>/100 <span style="color:var(--muted)">(${t.rc.toLocaleString('en-GB')} reviews)</span></p>`).join('') + '</div>').join('');
+      b.top.map((t) => `<p class="gi-row" style="margin:8px 0 0">${ph(t.id, 'sm')}<span style="min-width:0"><a href="${hotelUrl(t.id)}" style="color:var(--ink);font-weight:700;text-decoration:none">${esc(t.name)}</a><br><b style="color:var(--tone)">${t.g}</b>/100 <span style="color:var(--muted)">· ${t.rc.toLocaleString('en-GB')} reviews</span></span></p>`).join('') + '</div>').join('');
   }
   if (D.areas && D.areas.length){
     rangeChart('areas', D.areas.map((a) => ({label:a.area, n:a.n, median:a.median, q1:a.q1, q3:a.q3, min:a.min, max:a.max,
       tip:`<b>${esc(a.area)}</b><br>Typical guest score ${a.median}/100 · ${a.n} hotels<br>Top rated: ${esc(a.best)}`})),
       {left:210, min:70, nLabel:'hotels', label:'Guest score by destination'});
   }
-  document.getElementById('fav').innerHTML = (D.favourites || []).map((f) =>
-    `<li><a href="${hotelUrl(f.id)}" style="color:var(--ink);font-weight:700">${esc(f.name)}</a> <span style="color:var(--ink2)">· ${esc(f.where)}</span> · <b style="color:var(--accent)">${f.g}</b>/100 <span style="color:var(--muted)">from ${f.rc.toLocaleString('en-GB')} reviews</span></li>`).join('');
+  document.getElementById('fav').innerHTML = (D.favourites || []).map((f, i) =>
+    `<li><a class="gi-fav" href="${hotelUrl(f.id)}">${PH[f.id] ? `<img class="ph" src="${esc(PH[f.id])}" alt="" loading="lazy" decoding="async">` : ''}<span class="rk">#${i + 1}</span>${HL[f.id] ? `<img class="lg" src="${esc(HL[f.id])}" alt="" loading="lazy">` : ''}
+      <span class="tx"><b>${f.g}<span style="font-size:13px;color:#fff;opacity:.8">/100</span></b><strong>${esc(f.name)}</strong><small>${esc(f.where)} · ${f.rc.toLocaleString('en-GB')} reviews</small></span></a></li>`).join('');
 
   // --- more insights ---
   const link = (h) => `<a href="${hotelUrl(h.id)}" style="color:var(--ink);font-weight:700">${esc(h.name)}</a>`;
   const gbp = (n) => '£' + Number(n).toLocaleString('en-GB');
   document.getElementById('rivals').innerHTML = (D.rivals || []).map((r) =>
     `<div class="idea"><span class="tag">${esc(r.where)} · ${r.km} km apart</span><h3>${r.gap} points apart</h3>
-     <p>${link(r.hi)} <b style="color:var(--accent)">${r.hi.g}</b> from ${r.hi.rc.toLocaleString('en-GB')} reviews<br>${link(r.lo)} <b>${r.lo.g}</b> from ${r.lo.rc.toLocaleString('en-GB')} reviews</p></div>`).join('');
+     <p class="gi-row" style="margin:8px 0 0">${ph(r.hi.id, 'sm')}<span>${link(r.hi)} <b style="color:var(--accent)">${r.hi.g}</b> <span style="color:var(--muted)">· ${r.hi.rc.toLocaleString('en-GB')} reviews</span></span></p>
+     <p class="gi-row" style="margin:8px 0 0">${ph(r.lo.id, 'sm')}<span>${link(r.lo)} <b>${r.lo.g}</b> <span style="color:var(--muted)">· ${r.lo.rc.toLocaleString('en-GB')} reviews</span></span></p></div>`).join('');
   document.getElementById('ours').innerHTML = (D.ours || []).map((o) => {
     const w = Math.min(100, Math.abs(o.gap) * 3);
     const neg = o.gap < 0;
-    return `<div style="display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr) 54px;gap:10px;align-items:center;font-size:14px">
-      <span>${link(o)}<br><span style="color:var(--muted);font-size:12px">Us ${o.ours} · Guests ${o.g}</span></span>
+    return `<div style="display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr) 54px;gap:10px;align-items:center;font-size:14px">
+      <span class="gi-row">${ph(o.id, 'sm')}<span>${link(o)}<br><span style="color:var(--muted);font-size:12px">Us ${o.ours} · Guests ${o.g}</span></span></span>
       <span style="display:flex;justify-content:${neg ? 'flex-end' : 'flex-start'};${neg ? 'border-right' : 'border-left'}:2px solid var(--line)"><i style="display:block;height:10px;width:${w}%;border-radius:99px;background:${neg ? 'var(--ink2)' : 'var(--accent)'}"></i></span>
       <b style="text-align:right">${o.gap > 0 ? '+' : ''}${o.gap}</b></div>`;
   }).join('');
   document.getElementById('telSub').textContent = `${D.telN} hotels have a published Telegraph review score. These are the ones where the critic and ${'guests'} disagree most.`;
-  const telCard = (t, over) => `<div class="idea"><span class="tag">${over ? 'Telegraph rates it higher' : 'Guests rate it higher'}</span><h3>${link(t)}</h3><p>Telegraph <b>${t.t}</b> · Guests <b style="color:var(--accent)">${t.g}</b> from ${t.rc.toLocaleString('en-GB')} reviews</p></div>`;
+  const telCard = (t, over) => `<div class="idea"><span class="tag">${over ? 'Telegraph rates it higher' : 'Guests rate it higher'}</span><h3 class="gi-row" style="margin-top:6px">${ph(t.id, 'sm')}<span>${link(t)}</span></h3><p>Telegraph <b>${t.t}</b> · Guests <b style="color:var(--accent)">${t.g}</b> from ${t.rc.toLocaleString('en-GB')} reviews</p></div>`;
   document.getElementById('tel').innerHTML = (D.telOver || []).slice(0, 3).map((t) => telCard(t, true)).join('') + (D.telUnder || []).slice(0, 3).map((t) => telCard(t, false)).join('');
   if (D.dining) {
     const c = (label, x) => `<div class="mod"><div class="lbl">${label}</div><div class="big">${x.median}</div><div class="lbl">typical guest score · ${x.n} hotels · middle half ${x.q1}–${x.q3}</div></div>`;
@@ -286,7 +391,7 @@ function drawAll(){
   document.getElementById('waterCharged').innerHTML = (D.waterCharged || []).map((w) => `${link(w)} <span style="color:var(--muted)">(${esc(w.status.toLowerCase())})</span>`).join(' · ') || 'none found';
   document.getElementById('valueSub').textContent = `Hotels guests rate 95 or higher (300+ reviews), cheapest first. Each price was checked for 2 nights, 2 adults on three dates about 1, 2 and 4 months ahead; we show the middle price per night, and only for hotels whose booking listing we confirmed is the same hotel. Prices change, so check your own dates.`;
   document.getElementById('valueList').innerHTML = (D.value || []).map((v) =>
-    `<li>${link(v)} <span style="color:var(--ink2)">· ${esc(v.where)}</span> · <b style="color:var(--accent)">${v.g}</b>/100 · about <b>${gbp(v.gbp)}</b>/night <span style="color:var(--muted)">(${v.rc.toLocaleString('en-GB')} reviews)</span><br><span style="font-size:12px;color:var(--muted)">Sample dates: ${v.dates.map(esc).join(' · ')}</span></li>`).join('');
+    `<li class="gi-row" style="align-items:flex-start;background:#FAF6F0;border:1px solid #EDE1D3;border-radius:16px;padding:10px"><span style="font-weight:900;color:var(--tone);min-width:22px;font-size:16px;margin-top:2px">${(D.value || []).indexOf(v) + 1}</span>${ph(v.id)}<span style="min-width:0">${link(v)}${lg(v.id)}<br><span style="color:var(--ink2)">${esc(v.where)}</span> · <b style="color:var(--tone)">${v.g}</b>/100 · about <b>${gbp(v.gbp)}</b>/night <span style="color:var(--muted)">(${v.rc.toLocaleString('en-GB')} reviews)</span><br><span style="font-size:12px;color:var(--muted)">Sample dates: ${v.dates.map(esc).join(' · ')}</span></span></li>`).join('');
 }
 drawAll();
 </script>

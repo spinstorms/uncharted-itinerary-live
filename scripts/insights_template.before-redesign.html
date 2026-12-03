@@ -1,0 +1,295 @@
+<style>
+.gi{--bg:#f4f6f9;--panel:#ffffff;--ink:#0f172a;--ink2:#475569;--muted:#8392a6;--line:#e3e8ef;--track:#e9edf3;--accent:#ff5d22;--accent-soft:#ffe3d8;--display:inherit;--body:inherit;color:var(--ink)}
+.gi 
+/* Layout: one reading column of mock-up panels, each panel = one idea, chart first, then what it adds */
+.wrap{max-width:880px;margin:0 auto;display:grid;gap:22px}
+.gi header{background:#1D1916;border:1px solid #2E2722;border-radius:26px;padding:28px 32px;color:#FFFFFF}
+.gi header .eyebrow{color:#FF8C5A!important}
+.gi header h1{font-family:var(--display);font-weight:800;font-size:clamp(26px,5vw,38px);line-height:1.1;letter-spacing:-.02em;margin:6px 0 8px;text-wrap:balance;color:#FFFFFF!important}
+.gi header p{color:rgba(255,255,255,.86)!important;max-width:62ch;margin:0}
+.gi .eyebrow{font-family:var(--display);font-weight:700;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.gi .panel{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:22px;min-width:0}
+.gi .panel h2{font-family:var(--display);font-weight:700;font-size:21px;line-height:1.2;margin:4px 0 4px;text-wrap:balance}
+.gi .panel .sub{color:var(--ink2);margin:0 0 16px;font-size:14px}
+.gi .note{border-top:1px solid var(--line);margin-top:16px;padding-top:12px;font-size:14px;color:var(--ink2)}
+.gi .note b{color:var(--ink)}
+.gi .foot{font-size:12px;color:var(--muted);margin-top:10px}
+.gi .chart{overflow-x:auto}
+.gi svg text{font-family:var(--body)}
+.gi .tip{position:fixed;pointer-events:none;background:var(--ink);color:var(--panel);font-size:12.5px;padding:7px 10px;border-radius:8px;max-width:260px;z-index:20;line-height:1.4}
+.gi .ideas{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.gi .idea{border:1px solid var(--line);border-radius:14px;padding:14px 16px;min-width:0}
+.gi .idea h3{font-family:var(--display);font-size:15.5px;margin:0 0 4px}
+.gi .idea p{margin:0;font-size:13.5px;color:var(--ink2)}
+.gi .tag{display:inline-block;font-size:11px;font-weight:600;padding:2px 8px;border-radius:99px;background:var(--accent-soft);color:var(--ink);margin:0 4px 4px 0}
+.gi .mod{border:1px solid var(--line);border-radius:14px;padding:16px;max-width:420px}
+.gi .mod .big{font-family:var(--display);font-weight:800;font-size:30px;line-height:1}
+.gi .mod .lbl{font-size:13px;color:var(--ink2)}
+.gi :focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+</style>
+<div class="gi"><div class="wrap">
+<header>
+  <div class="eyebrow">StayOdds insights</div>
+  <h1>How guests really rate luxury hotels</h1>
+  <p>What __NHOTELS__ luxury hotels look like when you put real guest reviews next to the critics, the awards, the price and the destination. Every chart uses hotels with a guest score from 20 or more reviews, and every rank is among the hotels on StayOdds.</p>
+</header>
+
+<section class="panel" aria-labelledby="h1a">
+  <div class="eyebrow">Guests versus awards</div>
+  <h2 id="h1a">Award winners guests don't love</h2>
+  <p class="sub">Award-winning hotels that rank lowest with guests in their own country. Each is ranked by guest score against the other hotels in that country on StayOdds (only countries with 10 or more hotels). Left is guests' best, right is guests' worst.</p>
+  <div id="disappoint" style="display:grid;gap:14px"></div>
+  <div class="note">Luxury guest scores sit close together (most are between 88 and 98), so a hotel can rank last in its country on a score that is still good. That is why the score and the number of reviews are shown under every rank.</div>
+</section>
+
+<section class="panel" aria-labelledby="h3a">
+  <div class="eyebrow" id="brands-chart">Hotel brands</div>
+  <h2 id="h3a">How guests rate each luxury brand</h2>
+  <p class="sub">Dot = the brand's typical (median) hotel. Thick bar = the middle half of its hotels. Thin line = best to worst hotel. A short bar means a consistent brand. Brands with 8 or more rated hotels.</p>
+  <div class="chart" id="brands"></div>
+  <div class="note">__BRAND_NOTE__ Hover over or tap a brand to see its best and lowest-rated hotel. Brand logos: Wikimedia Commons, Wikipedia, Logopedia and the brands' own websites.</div>
+</section>
+
+<section class="panel" aria-labelledby="h4a">
+  <div class="eyebrow">Critics versus guests</div>
+  <h2 id="h4a">Where critics and guests disagree</h2>
+  <p class="sub">Every hotel with both a published critic score and a guest score (__NSCATTER__ hotels). Above the line, guests like it more than critics; below it, critics like it more. Orange dots are the six biggest "critics loved it, guests less so" gaps; hover any dot for its name, click to open its page.</p>
+  <div class="chart" id="scatter"></div>
+  <div class="note">Critic scores are the published scores linked on each hotel page, converted to a score out of 100.</div>
+</section>
+
+<section class="panel" aria-labelledby="h5a">
+  <div class="eyebrow">Awards</div>
+  <h2 id="h5a">Do awards match guest opinion?</h2>
+  <p class="sub">Typical guest score by award. Dot = median hotel, bar = middle half.</p>
+  <div class="chart" id="tiers"></div>
+  <div class="note">__TIER_NOTE__</div>
+</section>
+
+
+<section class="panel" aria-labelledby="h6a">
+  <div class="eyebrow" id="price-chart">Price and value</div>
+  <h2 id="h6a">Does paying more buy happier guests?</h2>
+  <p class="sub">Guest score by price level. Price level comes from our latest nightly price check for each hotel (a sample date, so treat it as a guide). Dot = typical hotel, thick bar = middle half, thin line = best to worst.</p>
+  <div class="chart" id="price"></div>
+  <div class="ideas" id="priceTop" style="margin-top:16px"></div>
+  <div class="note">__PRICE_NOTE__</div>
+</section>
+
+<section class="panel" aria-labelledby="h7a">
+  <div class="eyebrow" id="destinations-chart">Destinations</div>
+  <h2 id="h7a">Where guests are happiest</h2>
+  <p class="sub">Typical guest score of the StayOdds hotels in each destination with 8 or more rated hotels: a town or island, or the whole country where no single place has 8. Hover or tap a row for its top-rated hotel.</p>
+  <div class="chart" id="areas"></div>
+  <div class="note">Every hotel page shows where that hotel ranks among the others in its area, and among hotels at a similar price.</div>
+</section>
+
+<section class="panel" aria-labelledby="h8a">
+  <div class="eyebrow" id="favourites">Guests' favourites</div>
+  <h2 id="h8a">The hotels guests rate highest</h2>
+  <p class="sub">Highest guest score from 500 or more reviews, so a handful of reviews can't put a hotel at the top. Ties are ordered by number of reviews.</p>
+  <ol id="fav" style="margin:0;padding-left:22px;display:grid;gap:8px"></ol>
+</section>
+
+<section class="panel" aria-labelledby="h9a">
+  <div class="eyebrow" id="next-door">Next-door rivals</div>
+  <h2 id="h9a">Same street, very different stays</h2>
+  <p class="sub">Hotels within 2 km of each other where guests disagree the most (both with 200+ reviews). Location isn't everything.</p>
+  <div class="ideas" id="rivals"></div>
+</section>
+
+<section class="panel" aria-labelledby="h10a">
+  <div class="eyebrow" id="our-stays">Our stays vs guests</div>
+  <h2 id="h10a">Where we and other guests disagree most</h2>
+  <p class="sub">Our filmed-stay score next to the guest score for the hotels we've stayed in. Below zero: guests liked it more than we did.</p>
+  <div id="ours" style="display:grid;gap:8px"></div>
+</section>
+
+<section class="panel" aria-labelledby="h11a">
+  <div class="eyebrow" id="telegraph">The critics</div>
+  <h2 id="h11a">The Telegraph vs guests</h2>
+  <p class="sub" id="telSub"></p>
+  <div class="ideas" id="tel"></div>
+</section>
+
+<section class="panel" aria-labelledby="h12a">
+  <div class="eyebrow" id="dining">Dining</div>
+  <h2 id="h12a">Does a MICHELIN-starred restaurant mean happier guests?</h2>
+  <p class="sub">Guest scores at hotels with a starred restaurant on site, next to MICHELIN Key hotels without one and every hotel on StayOdds.</p>
+  <div class="ideas" id="diningCards"></div>
+  <p class="note" id="diningNote"></p>
+</section>
+
+<section class="panel" aria-labelledby="h13a">
+  <div class="eyebrow" id="water">Is the water free?</div>
+  <h2 id="h13a">Which brands give you free bottled water</h2>
+  <p class="sub">Share of each brand's hotels where bottled water in the room is free (brands with 8+ checked hotels). Policy data from <a href="https://isthewaterfree.com/" target="_blank" rel="noopener">isthewaterfree.com</a>.</p>
+  <div id="waterBars" style="display:grid;gap:7px"></div>
+  <div class="note"><b>Where guests pay or are rationed:</b> <span id="waterCharged"></span></div>
+</section>
+
+
+<section class="panel" aria-labelledby="h14a">
+  <div class="eyebrow" id="value">Best value</div>
+  <h2 id="h14a">Guest scores of 95+ for the lowest prices</h2>
+  <p class="sub" id="valueSub"></p>
+  <ol id="valueList" style="margin:0;padding-left:22px;display:grid;gap:10px"></ol>
+</section>
+
+<section class="panel" aria-label="For hotels" style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px">
+  <div>
+    <div class="eyebrow">For hotels</div>
+    <h2 style="margin:4px 0 6px">Run a hotel? Ask us for your full comparison.</h2>
+    <p class="sub" style="margin:0">How guests rate you against the hotels next door, the critics and others at your price. Hotels can't pay to change a score.</p>
+  </div>
+  <a href="mailto:hello@uncharteditinerary.com?subject=StayOdds%20hotel%20comparison" style="background:#16A34A;color:#fff;font-weight:700;padding:12px 18px;border-radius:12px;text-decoration:none;white-space:nowrap">Get in touch</a>
+</section>
+
+<p class="foot">Sources: StayOdds hotel scorecards (guest reviews from booking sites and Tripadvisor, published critic scores, World's 50 Best Hotels 2026, MICHELIN Guide 2026 Keys, Forbes Travel Guide 2026, The Telegraph and water policies via isthewaterfree.com, restaurant distinctions from the MICHELIN Guide). Groups and ranks are among hotels on StayOdds only.</p>
+</div>
+</div><div class="tip gi-tip" id="tip" hidden></div>
+<script>
+const D = __DATA__;
+const css = (v) => getComputedStyle(document.querySelector('.gi')).getPropertyValue(v).trim();
+const tip = document.getElementById('tip');
+const hotelUrl = (id) => '/stayodds/' + encodeURIComponent(id) + '/';
+function showTip(e, html){ tip.innerHTML = html; tip.hidden = false; const x = Math.min(e.clientX + 14, innerWidth - 270); tip.style.left = x + 'px'; tip.style.top = (e.clientY + 14) + 'px'; }
+function hideTip(){ tip.hidden = true; }
+const ord = (n) => { const s=['th','st','nd','rd'], v=n%100; return n + (s[(v-20)%10]||s[v]||s[0]); };
+const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const NS = 'http://www.w3.org/2000/svg';
+function el(tag, attrs, parent, text){ const n = document.createElementNS(NS, tag); for (const k in attrs) n.setAttribute(k, attrs[k]); if (text != null) n.textContent = text; if (parent) parent.appendChild(n); return n; }
+
+// Idea 1
+document.getElementById('disappoint').innerHTML = D.disappoint.map((r) => {
+  const pct = r.of > 1 ? (r.rank - 1) / (r.of - 1) * 100 : 0;
+  const chips = r.awards.map((a) => `<span class="tag">${esc(a.replace(' (2026)', '').replace('in the World', "World's 50 Best").replace(/^No\. (\d+) World's 50 Best$/, "World's 50 Best #$1"))}</span>`).join('');
+  return `<div style="display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:10px 18px;align-items:center">
+    <div style="min-width:0"><a href="${hotelUrl(r.id)}" style="font-family:var(--display);font-weight:700;font-size:17px;color:var(--ink);text-decoration:underline;text-decoration-color:var(--accent-soft);text-underline-offset:3px">${esc(r.name)}</a>${chips}</div>
+    <div style="min-width:0"><div style="position:relative;height:14px;border-radius:99px;background:var(--track)" aria-hidden="true">
+      <div style="position:absolute;left:0;top:0;bottom:0;width:${pct}%;border-radius:99px;background:var(--accent-soft)"></div>
+      <div style="position:absolute;top:50%;left:${pct}%;width:20px;height:20px;margin:-10px 0 0 -10px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 3px var(--panel)"></div></div>
+      <div style="display:flex;justify-content:space-between;font-size:11px;color:var(--muted);margin-top:4px"><span>guests' best</span><span>guests' worst</span></div>
+      <button type="button" class="so-rl-btn" data-rank-country="${esc(r.group)}" data-rank-me="${esc(r.id)}" style="font-family:var(--display);font-weight:700;font-size:18px;color:var(--accent);line-height:1.2">${ord(r.rank)} of ${r.of} <span style="font-size:12px;font-weight:700">· see all →</span></button>
+      <div style="font-size:12.5px;color:var(--ink2)">${esc(r.group)} hotels on StayOdds · ${r.guest}/100 from ${r.reviews.toLocaleString('en-GB')} reviews</div></div></div>`;
+}).join('');
+
+
+// shared dot + range chart (Ideas 3 and 5)
+function rangeChart(id, rows, opts){
+  const box = document.getElementById(id); box.innerHTML = '';
+  const W = 760, rowH = 30, top = 26, left = opts.left, right = 70, H = top + rows.length * rowH + 30;
+  const svg = el('svg', {viewBox:`0 0 ${W} ${H}`, width:'100%', role:'img', 'aria-label': opts.label, style:'min-width:560px;display:block'}, box);
+  const x0 = opts.min, x1 = 100, sx = (v) => left + (v - x0) / (x1 - x0) * (W - left - right);
+  for (let v = x0; v <= x1; v += 5){
+    el('line', {x1:sx(v), x2:sx(v), y1:top-6, y2:H-26, stroke:css('--line'), 'stroke-width':1}, svg);
+    el('text', {x:sx(v), y:H-8, 'text-anchor':'middle', 'font-size':11, fill:css('--muted')}, svg, v);
+  }
+  el('text', {x:W-right+8, y:top-10, 'font-size':11, fill:css('--muted')}, svg, opts.nLabel);
+  rows.forEach((r, i) => {
+    const y = top + i * rowH + rowH / 2;
+    const g = el('g', {tabindex:0}, svg);
+    el('rect', {x:0, y:y-rowH/2, width:W, height:rowH, fill:'transparent'}, g);
+    el('text', {x:left-10, y:y+4, 'text-anchor':'end', 'font-size':12.5, fill:css('--ink')}, g, r.label);
+    if (r.logo){ const im = el('image', {x:2, y:y-10, width:64, height:20, preserveAspectRatio:'xMinYMid meet'}, g); im.setAttributeNS('http://www.w3.org/1999/xlink', 'href', r.logo); im.setAttribute('href', r.logo); }
+    if (r.min != null) el('line', {x1:sx(r.min), x2:sx(r.max), y1:y, y2:y, stroke:css('--muted'), 'stroke-width':2, 'stroke-linecap':'round'}, g);
+    el('rect', {x:sx(r.q1), y:y-5, width:Math.max(4, sx(r.q3)-sx(r.q1)), height:10, rx:5, fill:css('--accent-soft')}, g);
+    el('circle', {cx:sx(r.median), cy:y, r:6, fill:css('--accent'), stroke:css('--panel'), 'stroke-width':2}, g);
+    el('text', {x:W-right+8, y:y+4, 'font-size':12, fill:css('--ink2')}, g, r.n);
+    const enter = (e) => showTip(e, r.tip);
+    g.addEventListener('mousemove', enter); g.addEventListener('mouseleave', hideTip);
+    g.addEventListener('focus', () => { const b = g.getBoundingClientRect(); showTip({clientX:b.left+left, clientY:b.top}, r.tip); }); g.addEventListener('blur', hideTip);
+  });
+}
+function drawAll(){
+  rangeChart('brands', D.brands.map((b) => ({label:b.brand, logo:b.logo, n:b.n, median:b.median, q1:b.q1, q3:b.q3, min:b.min, max:b.max,
+    tip:`<b>${esc(b.brand)}</b><br>Typical hotel ${b.median}/100 · ${b.n} hotels<br>Best: ${esc(b.best)}<br>Lowest: ${esc(b.worst)}`})),
+    {left:250, min:70, nLabel:'hotels', label:'Guest score by hotel brand'});
+  const order = ["3 MICHELIN Keys","2 MICHELIN Keys","1 MICHELIN Key","Forbes Five-Star","World's 50 Best Top 100","No major award"];
+  rangeChart('tiers', order.filter((k) => D.tiers[k]).map((k) => ({label:k, n:D.tiers[k].n, median:D.tiers[k].median, q1:D.tiers[k].q1, q3:D.tiers[k].q3,
+    tip:`<b>${esc(k)}</b><br>Typical guest score ${D.tiers[k].median}/100<br>Middle half: ${D.tiers[k].q1.toFixed(0)}–${D.tiers[k].q3.toFixed(0)} · ${D.tiers[k].n} hotels`})),
+    {left:190, min:85, nLabel:'hotels', label:'Guest score by award'});
+  // Idea 4 scatter
+  const box = document.getElementById('scatter'); box.innerHTML = '';
+  const W = 760, H = 460, L = 54, R = 20, T = 16, B = 46;
+  const svg = el('svg', {viewBox:`0 0 ${W} ${H}`, width:'100%', role:'img', 'aria-label':'Critic score against guest score', style:'min-width:520px;display:block'}, box);
+  const xs = (v) => L + (v - 20) / 80 * (W - L - R), ys = (v) => T + (100 - v) / 40 * (H - T - B);
+  for (let v = 20; v <= 100; v += 10){ el('line',{x1:xs(v),x2:xs(v),y1:T,y2:H-B,stroke:css('--line')},svg); el('text',{x:xs(v),y:H-B+18,'text-anchor':'middle','font-size':11,fill:css('--muted')},svg,v); }
+  for (let v = 60; v <= 100; v += 10){ el('line',{x1:L,x2:W-R,y1:ys(v),y2:ys(v),stroke:css('--line')},svg); el('text',{x:L-8,y:ys(v)+4,'text-anchor':'end','font-size':11,fill:css('--muted')},svg,v); }
+  el('line',{x1:xs(60),y1:ys(60),x2:xs(100),y2:ys(100),stroke:css('--ink2'),'stroke-dasharray':'4 4','stroke-width':1.5},svg);
+  el('text',{x:xs(61)+8,y:ys(60)-8,'text-anchor':'start','font-size':11,fill:css('--ink2')},svg,'critics = guests');
+  el('text',{x:(L+W-R)/2,y:H-6,'text-anchor':'middle','font-size':12,fill:css('--ink2')},svg,'Published critic score (out of 100)');
+  el('text',{x:14,y:(T+H-B)/2,'text-anchor':'middle','font-size':12,fill:css('--ink2'),transform:`rotate(-90 14 ${(T+H-B)/2})`},svg,'Guest score (out of 100)');
+  const pts = D.scatter.filter((p) => p.g >= 60).map((p) => ({...p, gap:p.c - p.g}));
+  const labelled = [];
+  const hot = new Set(pts.slice().sort((a,b) => b.gap - a.gap).slice(0, 6).map((p) => p.n));
+  pts.sort((a,b) => hot.has(a.n) - hot.has(b.n)).forEach((p) => {
+    const isHot = hot.has(p.n);
+    const c = el('circle',{cx:xs(p.c),cy:ys(p.g),r:isHot?6:4,fill:isHot?css('--accent'):css('--muted'),'fill-opacity':isHot?1:.55,stroke:css('--panel'),'stroke-width':1.5},svg);
+    const hit = el('circle',{cx:xs(p.c),cy:ys(p.g),r:9,fill:'transparent'},svg);
+    hit.addEventListener('mousemove',(e)=>showTip(e,`<b>${esc(p.n)}</b><br>Critics ${p.c}/100 · Guests ${p.g}/100<br><span style="opacity:.7">Click to open</span>`)); hit.addEventListener('mouseleave',hideTip); if (p.id){ hit.style.cursor='pointer'; hit.addEventListener('click',()=>{ location.href = hotelUrl(p.id); }); }
+    if (isHot) labelled.push(p);
+  });
+  // label orange dots, skipping any label that would overlap one already placed
+  const placed = [];
+  labelled.sort((a, b) => a.g - b.g).forEach((p) => {
+    const y = ys(p.g) + 4, x = xs(p.c) - 9;
+    if (placed.some((q) => Math.abs(q.y - y) < 15 && Math.abs(q.x - x) < 140)) return;
+    placed.push({x, y});
+    el('text',{x,y,'text-anchor':'end','font-size':11.5,'font-weight':600,fill:css('--ink')},svg,p.n);
+  });
+  // price levels
+  if (D.price && D.price.length){
+    rangeChart('price', D.price.map((b) => ({label:b.band, n:b.n, median:b.median, q1:b.q1, q3:b.q3, min:b.min, max:b.max,
+      tip:`<b>${esc(b.band)} a night</b><br>Typical guest score ${b.median}/100 · ${b.n} hotels`})),
+      {left:130, min:70, nLabel:'hotels', label:'Guest score by price level'});
+    document.getElementById('priceTop').innerHTML = D.price.map((b) => `<div class="idea"><h3>Top rated, ${esc(b.band)}</h3>` +
+      b.top.map((t) => `<p><a href="${hotelUrl(t.id)}" style="color:var(--ink)">${esc(t.name)}</a> · <b>${t.g}</b>/100 <span style="color:var(--muted)">(${t.rc.toLocaleString('en-GB')} reviews)</span></p>`).join('') + '</div>').join('');
+  }
+  if (D.areas && D.areas.length){
+    rangeChart('areas', D.areas.map((a) => ({label:a.area, n:a.n, median:a.median, q1:a.q1, q3:a.q3, min:a.min, max:a.max,
+      tip:`<b>${esc(a.area)}</b><br>Typical guest score ${a.median}/100 · ${a.n} hotels<br>Top rated: ${esc(a.best)}`})),
+      {left:210, min:70, nLabel:'hotels', label:'Guest score by destination'});
+  }
+  document.getElementById('fav').innerHTML = (D.favourites || []).map((f) =>
+    `<li><a href="${hotelUrl(f.id)}" style="color:var(--ink);font-weight:700">${esc(f.name)}</a> <span style="color:var(--ink2)">· ${esc(f.where)}</span> · <b style="color:var(--accent)">${f.g}</b>/100 <span style="color:var(--muted)">from ${f.rc.toLocaleString('en-GB')} reviews</span></li>`).join('');
+
+  // --- more insights ---
+  const link = (h) => `<a href="${hotelUrl(h.id)}" style="color:var(--ink);font-weight:700">${esc(h.name)}</a>`;
+  const gbp = (n) => '£' + Number(n).toLocaleString('en-GB');
+  document.getElementById('rivals').innerHTML = (D.rivals || []).map((r) =>
+    `<div class="idea"><span class="tag">${esc(r.where)} · ${r.km} km apart</span><h3>${r.gap} points apart</h3>
+     <p>${link(r.hi)} <b style="color:var(--accent)">${r.hi.g}</b> from ${r.hi.rc.toLocaleString('en-GB')} reviews<br>${link(r.lo)} <b>${r.lo.g}</b> from ${r.lo.rc.toLocaleString('en-GB')} reviews</p></div>`).join('');
+  document.getElementById('ours').innerHTML = (D.ours || []).map((o) => {
+    const w = Math.min(100, Math.abs(o.gap) * 3);
+    const neg = o.gap < 0;
+    return `<div style="display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr) 54px;gap:10px;align-items:center;font-size:14px">
+      <span>${link(o)}<br><span style="color:var(--muted);font-size:12px">Us ${o.ours} · Guests ${o.g}</span></span>
+      <span style="display:flex;justify-content:${neg ? 'flex-end' : 'flex-start'};${neg ? 'border-right' : 'border-left'}:2px solid var(--line)"><i style="display:block;height:10px;width:${w}%;border-radius:99px;background:${neg ? 'var(--ink2)' : 'var(--accent)'}"></i></span>
+      <b style="text-align:right">${o.gap > 0 ? '+' : ''}${o.gap}</b></div>`;
+  }).join('');
+  document.getElementById('telSub').textContent = `${D.telN} hotels have a published Telegraph review score. These are the ones where the critic and ${'guests'} disagree most.`;
+  const telCard = (t, over) => `<div class="idea"><span class="tag">${over ? 'Telegraph rates it higher' : 'Guests rate it higher'}</span><h3>${link(t)}</h3><p>Telegraph <b>${t.t}</b> · Guests <b style="color:var(--accent)">${t.g}</b> from ${t.rc.toLocaleString('en-GB')} reviews</p></div>`;
+  document.getElementById('tel').innerHTML = (D.telOver || []).slice(0, 3).map((t) => telCard(t, true)).join('') + (D.telUnder || []).slice(0, 3).map((t) => telCard(t, false)).join('');
+  if (D.dining) {
+    const c = (label, x) => `<div class="mod"><div class="lbl">${label}</div><div class="big">${x.median}</div><div class="lbl">typical guest score · ${x.n} hotels · middle half ${x.q1}–${x.q3}</div></div>`;
+    document.getElementById('diningCards').innerHTML = c('Starred restaurant on site', D.dining.starred) + c('MICHELIN Key, no starred restaurant', D.dining.keyedNoStar) + c('All StayOdds hotels', D.dining.all);
+    const diff = D.dining.starred.median - D.dining.keyedNoStar.median;
+    document.getElementById('diningNote').innerHTML = diff === 0 ? '<b>No difference.</b> A starred restaurant doesn\'t lift the overall guest score: guests judge the whole stay, not just dinner.'
+      : `<b>${diff > 0 ? 'A small lift' : 'Slightly lower'}:</b> hotels with a starred restaurant score ${Math.abs(diff)} point${Math.abs(diff) === 1 ? '' : 's'} ${diff > 0 ? 'higher' : 'lower'} with guests than other MICHELIN Key hotels.`;
+  } else document.getElementById('dining').closest('section').hidden = true;
+  document.getElementById('waterBars').innerHTML = (D.water || []).map((w) =>
+    `<div style="display:grid;grid-template-columns:150px minmax(0,1fr) 92px;gap:10px;align-items:center;font-size:13.5px">
+      <b>${esc(w.brand)}</b><span style="background:var(--track);border-radius:99px;height:12px;overflow:hidden"><i style="display:block;height:100%;width:${w.pct}%;background:${w.pct >= 90 ? '#16A34A' : w.pct >= 70 ? '#F59E0B' : '#DC2626'};border-radius:99px"></i></span>
+      <span style="text-align:right">${w.pct}% <span style="color:var(--muted)">of ${w.n}</span></span></div>`).join('');
+  document.getElementById('waterCharged').innerHTML = (D.waterCharged || []).map((w) => `${link(w)} <span style="color:var(--muted)">(${esc(w.status.toLowerCase())})</span>`).join(' · ') || 'none found';
+  document.getElementById('valueSub').textContent = `Hotels guests rate 95 or higher (300+ reviews), cheapest first. Each price was checked for 2 nights, 2 adults on three dates about 1, 2 and 4 months ahead; we show the middle price per night, and only for hotels whose booking listing we confirmed is the same hotel. Prices change, so check your own dates.`;
+  document.getElementById('valueList').innerHTML = (D.value || []).map((v) =>
+    `<li>${link(v)} <span style="color:var(--ink2)">· ${esc(v.where)}</span> · <b style="color:var(--accent)">${v.g}</b>/100 · about <b>${gbp(v.gbp)}</b>/night <span style="color:var(--muted)">(${v.rc.toLocaleString('en-GB')} reviews)</span><br><span style="font-size:12px;color:var(--muted)">Sample dates: ${v.dates.map(esc).join(' · ')}</span></li>`).join('');
+}
+drawAll();
+</script>
+<script src="/assets/stayodds-insights-share.js?v=4" defer></script>
+<script src="/assets/stayodds-rank-list.js?v=1" defer></script>
+<script src="/assets/stayodds-insights-brands.js?v=10" defer></script>
