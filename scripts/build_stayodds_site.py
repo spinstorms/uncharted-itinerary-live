@@ -174,7 +174,23 @@ def _ta_ok(pid: str, t: dict[str, Any]) -> bool:
 
 
 TRIPADVISOR = ({k: v for k, v in _load_json("tripadvisor.json").get("hotels", {}).items() if _ta_ok(k, v)}
-               if _load_json("tripadvisor-settings.json").get("enabled", True) else {})  # one switch removes it all  # a guest score needs at least this many verified reviews to be shown
+               if _load_json("tripadvisor-settings.json").get("enabled", True) else {})
+# Tripadvisor ratings with fewer than 20 reviews: listed on the hotel page for information, never counted in any score
+TRIPADVISOR_FEW = ({k: v for k, v in _load_json("tripadvisor.json").get("hotels", {}).items()
+                    if v.get("rating") is not None and 0 < (v.get("reviewCount") or 0) < MIN_GUEST_REVIEWS}
+                   if _load_json("tripadvisor-settings.json").get("enabled", True) else {})
+
+
+def with_listed(vg: dict[str, Any] | None, pid: str) -> dict[str, Any] | None:
+    """Add sources shown for information only (not counted) to a hotel's guest score."""
+    t = TRIPADVISOR_FEW.get(pid)
+    if not t or not vg or not vg.get("licensed"):
+        return vg
+    vg["licensed"]["listed"] = [{
+        "name": "Tripadvisor", "rating": float(t["rating"]), "scale": 5.0, "reviewCount": int(t["reviewCount"]),
+        "url": t.get("url"), "checked": t.get("fetched"), "counted": False, "why": "under 20 reviews",
+    }]
+    return vg  # one switch removes it all  # a guest score needs at least this many verified reviews to be shown
 
 def load_env_local() -> None:
     env_path = ROOT / ".env.local"
@@ -2004,6 +2020,10 @@ def render_seo_page(
             f'<small>({int(sp["reviewCount"]):,})</small></b></div>' if sp.get("reviewCount") else
             f'<div class="so2-row"><span>{esc(sp["name"])}</span><b>{sp["rating"]:g}/{int(sp["scale"])}</b></div>'
             for sp in (vg.get("sources") or [])
+        ) + "".join(
+            f'<div class="so2-row so2-listed"><span>{esc(sp["name"])} <small>(not counted: under 20 reviews)</small></span>'
+            f'<b>{sp["rating"]:g}/{int(sp["scale"])} <small>({int(sp["reviewCount"]):,})</small></b></div>'
+            for sp in (vg.get("listed") or [])
         )
         guests_body = (f'<div class="so2-big">{vg["rating"]}<small>/{int(vg.get("scale", 10))}</small></div>'
                        f'<p class="so2-muted">from {so_n_reviews:,} reviews{", combined by number of reviews" if len(vg.get("sources") or []) > 1 else ""}</p>{src_rows}')
@@ -3353,7 +3373,7 @@ def main() -> None:
             "redFlags": f.get("red_flag_tags") or [],
             "bookingUrl": web_booking,
             "bookingLinks": bks,
-            "verifiedGuest": combined_guest_score(gs, TRIPADVISOR.get(pid), GOOGLE_RATINGS.get(pid)),
+            "verifiedGuest": with_listed(combined_guest_score(gs, TRIPADVISOR.get(pid), GOOGLE_RATINGS.get(pid)), pid),
             "editorialRatings": ed_map.get(pid) or [],
             "youtubeReviews": yt_map.get(pid) or [],
             "officialAwards": awards_map.get(pid) or [],
