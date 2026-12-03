@@ -441,3 +441,9 @@ Nothing paid (Tripadvisor, Google ratings) runs on a schedule. Those run only wh
 - RULE: every new EAS build is made from the latest parity commit, so it carries every OTA design change to date. Before each build, confirm ota.txt's last entry is in the commit being built.
 - components/UpdateReadyBanner.tsx (in app/_layout): expo-updates useUpdates().isUpdatePending shows "A newer StayOdds is ready / Restart" (Updates.reloadAsync). Also checkForUpdateAsync + fetchUpdateAsync on resume, at most every 30 min. Allowed by both stores (JS/asset updates, user-initiated restart).
 - Guide troubleshooting line explains it.
+
+### 3 Dec 2026, 18:30
+- Home version D is live by OTA on iOS and Android: Best near you, then two tall photo tiles (Score of the Day, and Your trip with the trip score, % at the top of each photo; 250px on phones, 300px on iPad/foldables, 340px at 1000px+), then the shortcut chips, a "Plan a trip on the 3D globe" button, then Top StayOdds. Code: ScoreAndTripTiles in components/ScoreOfTheDay.tsx.
+- The UpdateReadyBanner OTA ("A newer StayOdds is ready · Restart") is published.
+- Store screenshots v3 are in stayscore-app/promo-artwork/final-v3 (script make_store_shots_v3.py): drawn iPhone and foldable Duo frames, feature badges, and a hero slide showing both devices. The approved 1.2.0 screenshots are locked, so upload these with the next version.
+- iPad Pro Home mock-ups P1 (magazine with sidebar), P2 (trip globe on the left, feed on the right) and P3 (portrait) are on the design canvas, waiting for Oliver to pick one.
