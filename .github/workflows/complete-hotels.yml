@@ -52,6 +52,7 @@ jobs:
         continue-on-error: true
 
       - name: LiteAPI ids, photos, pins, guest scores and facts
+        continue-on-error: true  # a network timeout here must not stop the publish (it did on 2 Dec)
         run: python3 scripts/complete_hotels.py
 
       - name: Photos and pins from Wikipedia / Wikimedia Commons (open licences, credited)
@@ -90,9 +91,11 @@ jobs:
         continue-on-error: true
 
       - name: Remove guest scores based on fewer than 20 reviews
+        continue-on-error: true  # a network timeout here must not stop the publish (it did on 2 Dec)
         run: python3 scripts/add_award_hotels.py guestcheck
 
       - name: Verify LiteAPI ids against hotel locations
+        continue-on-error: true  # a network timeout here must not stop the publish (it did on 2 Dec)
         run: python3 scripts/verify_live_rate_ids.py --write
 
       - name: Rebuild data
