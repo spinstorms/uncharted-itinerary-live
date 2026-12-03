@@ -447,3 +447,8 @@ Nothing paid (Tripadvisor, Google ratings) runs on a schedule. Those run only wh
 - The UpdateReadyBanner OTA ("A newer StayOdds is ready · Restart") is published.
 - Store screenshots v3 are in stayscore-app/promo-artwork/final-v3 (script make_store_shots_v3.py): drawn iPhone and foldable Duo frames, feature badges, and a hero slide showing both devices. The approved 1.2.0 screenshots are locked, so upload these with the next version.
 - iPad Pro Home mock-ups P1 (magazine with sidebar), P2 (trip globe on the left, feed on the right) and P3 (portrait) are on the design canvas, waiting for Oliver to pick one.
+
+### 3 Dec 2026, 20:40 (app, all by OTA unless noted)
+- Home per device: iPhone (near-you squares, Score of the Day with a reviews box, trip box), Duo folded (one near-you row + score/trip tiles), Duo open (map + flight card left, score + near you right, level), iPad (wide satellite trip map with Fly My Trip and the flight/hotel on it, Score of the Day beside near you, two latest films, coloured section bands; standard top tab bar).
+- Trip planner: half-width side panel on iPad; flight cards are a white airport departures board (split-flap local + UK times); search above the trip pills on narrow screens so the flip clock isn't covered.
+- Next build: all items coded (Live Activities incl. boarding/landed/nights/check-in, Watch photos/flight path/timer/Handoff, photo complications, Android Drive widget + Android 16 flight notification, crash reports). Before building: bump the version to 1.3.0, run `python3 scripts/verify-next-build.py`, and confirm the design with Oliver before any store submission.
