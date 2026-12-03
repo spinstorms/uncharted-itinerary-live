@@ -6,6 +6,10 @@ name: Paid ratings for every hotel still missing Tripadvisor or Google (Oliver-a
 on:
   workflow_dispatch:
     inputs:
+      tripadvisor_ok:
+        description: "Oliver approved paid Tripadvisor calls for this run"
+        type: boolean
+        default: false
       ta_max:
         description: "Most Tripadvisor calls (about $0.015 each)"
         type: string
@@ -46,6 +50,8 @@ jobs:
         run: python3 scripts/resolve_google_place_ids_and_coords.py
         continue-on-error: true
       - name: Tripadvisor ratings (paid, missing hotels)
+        env:
+          TRIPADVISOR_PAID_OK: ${{ inputs.tripadvisor_ok && 'yes' || 'no' }}
         run: python3 scripts/fetch_tripadvisor.py --max-calls ${{ inputs.ta_max }}
         continue-on-error: true
       - name: Google Maps ratings (paid, missing hotels)

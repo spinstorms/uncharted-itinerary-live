@@ -6,6 +6,10 @@ name: Add budget Asia hotels (16, approved)
 on:
   workflow_dispatch:
     inputs:
+      tripadvisor_ok:
+        description: "Oliver approved paid Tripadvisor calls for this run"
+        type: boolean
+        default: false
       dry_run:
         description: "Only show what would be added"
         type: boolean
@@ -63,6 +67,8 @@ jobs:
 
       - name: Tripadvisor ratings for these 16 hotels only (capped at 40 locations)
         if: ${{ !inputs.dry_run }}
+        env:
+          TRIPADVISOR_PAID_OK: ${{ inputs.tripadvisor_ok && 'yes' || 'no' }}
         run: python3 scripts/fetch_tripadvisor.py --max-calls 40 --only "$(python3 scripts/add_budget_asia.py --ids)"
         continue-on-error: true
 

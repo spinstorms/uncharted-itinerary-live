@@ -5,6 +5,10 @@ name: Paid ratings for named new hotels (Tripadvisor + Google, Oliver-approved o
 on:
   workflow_dispatch:
     inputs:
+      tripadvisor_ok:
+        description: "Oliver approved paid Tripadvisor calls for this run"
+        type: boolean
+        default: false
       ids:
         description: "Comma-separated StayOdds hotel ids (Oliver approved)"
         type: string
@@ -45,6 +49,8 @@ jobs:
         run: python3 scripts/resolve_google_place_ids_and_coords.py
         continue-on-error: true
       - name: Tripadvisor ratings (paid, these ids only)
+        env:
+          TRIPADVISOR_PAID_OK: ${{ inputs.tripadvisor_ok && 'yes' || 'no' }}
         run: python3 scripts/fetch_tripadvisor.py --only "${{ inputs.ids }}" --max-calls ${{ inputs.max_calls }}
         continue-on-error: true
       - name: Google Maps ratings (paid allowed, these ids only)
