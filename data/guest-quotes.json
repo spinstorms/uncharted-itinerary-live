@@ -3622,6 +3622,55 @@
   "waterMentions": [],
   "waterChecked": 2
  },
+ "aloft-bali-kuta-at-beachwalk": {
+  "fetched": "2026-12-03",
+  "provider": "LiteAPI (Nuitée)",
+  "reviewsInFeed": 1382,
+  "quotes": [
+   {
+    "date": "2026-11-28",
+    "source": "Verified booking guest",
+    "score": 10.0,
+    "travellerType": "couple",
+    "headline": "We had a wonderful experience overall and would definitely stay here again. Highly recommend!",
+    "liked": "The location was fantastic, with the hotel conveniently connected to a shopping mall, so everything we needed was just a few steps away. There were plenty of places to eat, shop, grab a coffee, and explore, so we never felt bored! The hotel was clean and comfortable, our room was cleaned every day, and the staff were all so lovely, friendly, and helpful. Everything made our stay feel easy and enjoyable.",
+    "disliked": "None",
+    "language": "en"
+   },
+   {
+    "date": "2026-11-28",
+    "source": "Verified booking guest",
+    "score": 10.0,
+    "travellerType": "extended group",
+    "headline": "",
+    "liked": "Good location and staff were friendly. Clean and spacious rooms.",
+    "disliked": "",
+    "language": "en"
+   },
+   {
+    "date": "2026-11-25",
+    "source": "Verified booking guest",
+    "score": 5.0,
+    "travellerType": "couple",
+    "headline": "Mediocre",
+    "liked": "The birthday supprise in the room was lovely and huge thanks for that - totally loved the balloons and the cake provided on our arrival",
+    "disliked": "The breakfast was super unorganised, nothing like Marriott hotel standard!! Staff was terrible and food miss match all over the place, no plates no cups no serving utensils 😱😱😱very disappointing The hotel is only 4.5 years young and many things broken like wc seat, terrace door lock, wallpaper peeling, passage way flooring fraying badly, sun chairs broken at pool. We booked a pool view room and got an outlook to the …",
+    "language": "en"
+   },
+   {
+    "date": "2026-11-22",
+    "source": "Verified booking guest",
+    "score": 7.0,
+    "travellerType": "couple",
+    "headline": "",
+    "liked": "the staff were friendly and helpful. It's convenient with the shopping center next to it.",
+    "disliked": "",
+    "language": "en"
+   }
+  ],
+  "waterMentions": [],
+  "waterChecked": 2
+ },
  "aloft-bangkok-sukhumvit-11": {
   "fetched": "2026-12-02",
   "provider": "LiteAPI (Nuitée)",
@@ -3669,6 +3718,61 @@
    }
   ],
   "waterMentions": [],
+  "waterChecked": 2
+ },
+ "aloft-kuala-lumpur-sentral": {
+  "fetched": "2026-12-03",
+  "provider": "LiteAPI (Nuitée)",
+  "reviewsInFeed": 6392,
+  "quotes": [
+   {
+    "date": "2026-11-27",
+    "source": "Verified booking guest",
+    "score": 8.0,
+    "travellerType": "couple",
+    "headline": "Overall, it was okay. Would consider staying again if the price is reasonable.",
+    "liked": "Strategic location.",
+    "disliked": "The room layout and design could be improved. The sofa was placed at the bottom/back of the TV, which was not very practical or comfortable. It would also be better to provide a handheld shower in addition to the overhead shower for greater convenience",
+    "language": "en"
+   },
+   {
+    "date": "2026-11-26",
+    "source": "Verified booking guest",
+    "score": 9.0,
+    "travellerType": "couple",
+    "headline": "This hotel located at a very strategic location with good facilities",
+    "liked": "Clean & Spacious with very friendly staff",
+    "disliked": "Front desk is too small and lack of prominent signage",
+    "language": "en"
+   },
+   {
+    "date": "2026-11-25",
+    "source": "Verified booking guest",
+    "score": 7.0,
+    "travellerType": "solo traveller",
+    "headline": "Would we stay again - Yes",
+    "liked": "Great location next to KL Sentral. Large room and large comfortable bed and pillows. Nice bathroom design and space. Real coffee and plunger was a bonus in the room. Nice roof top pool",
+    "disliked": "The price of the beer at the roof top bar MYR 120 for 2 beers is a little extortionate. When asked the waiter about it he said \" yea we get that a lot\" 🤔",
+    "language": "en"
+   },
+   {
+    "date": "2026-11-24",
+    "source": "Verified booking guest",
+    "score": 8.0,
+    "travellerType": "couple",
+    "headline": "Excellent location & large rooms with all amenities",
+    "liked": "Proximity to railway station & reachable without crossing any major roads with heave suitcases",
+    "disliked": "A little dim & too many ledges in reception area which can be a bit of a risk for tired travellers",
+    "language": "en"
+   }
+  ],
+  "waterMentions": [
+   {
+    "date": "2026-11-03",
+    "source": "Verified booking guest",
+    "text": "Generous with water bottle for our daily use"
+   }
+  ],
   "waterChecked": 2
  },
  "alpenhof-murnau": {
@@ -15640,6 +15744,66 @@
   "waterMentions": [],
   "waterChecked": 2
  },
+ "bless-hotel-madrid": {
+  "fetched": "2026-12-03",
+  "provider": "LiteAPI (Nuitée)",
+  "reviewsInFeed": 1554,
+  "quotes": [
+   {
+    "date": "2026-11-16",
+    "source": "Verified booking guest",
+    "score": 8.0,
+    "travellerType": "couple",
+    "headline": "",
+    "liked": "Good location, great staff and good design.",
+    "disliked": "The sauna in the spa was never on in the morning (9:30-10 am) so we couldn’t use it properly. We also had a lot of noise from the venue/bar in the hotel and right next to it.",
+    "language": "en"
+   },
+   {
+    "date": "2026-11-16",
+    "source": "Verified booking guest",
+    "score": 7.0,
+    "travellerType": "couple",
+    "headline": "",
+    "liked": "Great location & lovely setting",
+    "disliked": "Nightclub noise from 9-3pm Half the spa shut for renovations Coffee machine didn’t work and no bin, called reception 3 times but they didn’t rectify this?",
+    "language": "en"
+   },
+   {
+    "date": "2026-11-05",
+    "source": "Verified booking guest",
+    "score": 10.0,
+    "travellerType": "extended group",
+    "headline": "Gorgeous property, excellent amenities",
+    "liked": "Handled our special event with extreme class and hospitality. As much as I could hope for and more",
+    "disliked": "",
+    "language": "en"
+   },
+   {
+    "date": "2026-11-04",
+    "source": "Verified booking guest",
+    "score": 2.0,
+    "travellerType": "couple",
+    "headline": "Extremely bad feels like I was cheated this is not a 5 star hotel",
+    "liked": "Location is the best thing",
+    "disliked": "Overall facility was horrible I had all sorts issues in my room from day 1 and all throughout my stay so many things that iI don't want to explain a horrible experience definitely not a 5 star hotel until the checkout which was also a bad experience as the person took forever and didn't seem to know what he was doing. And as I was on my way to airport realized he charged my Amex twice now I have to deal with this.",
+    "language": "en"
+   }
+  ],
+  "waterMentions": [
+   {
+    "date": "2026-08-08",
+    "source": "Verified booking guest",
+    "text": "There was no free water in the room."
+   },
+   {
+    "date": "2026-08-08",
+    "source": "Verified booking guest",
+    "text": "But you could get free water at the reception and they did do turn down service and left chocolates:)"
+   }
+  ],
+  "waterChecked": 2
+ },
  "blind-tiger-asheville": {
   "fetched": "2026-12-01",
   "provider": "LiteAPI (Nuitée)",
@@ -18384,55 +18548,6 @@
     "headline": "outstanding stay during Chinese New Year 2023",
     "liked": "The property is outstanding, that’s clear - it’s Bvlgari. Modern design with luxury furniture brand and traditional accent. But what was really exceptional is the hotel stuff - very friendly and attentive. I traveled on the 9th pregnancy months. The hotel stuff brought to me a special pillow for pregnant women, bevor I even thought to ask for it. Every day we received some gifts from bvlgari cosmetics with a lovely p…",
     "disliked": "It was the best experience. Yes it’s expensive, but it is worth. We will come again!",
-    "language": "en"
-   }
-  ],
-  "waterMentions": [],
-  "waterChecked": 2
- },
- "bulgari-hotel-london": {
-  "fetched": "2026-12-01",
-  "provider": "LiteAPI (Nuitée)",
-  "reviewsInFeed": 338,
-  "quotes": [
-   {
-    "date": "2026-10-30",
-    "source": "Verified booking guest",
-    "score": 10.0,
-    "travellerType": "family with children",
-    "headline": "",
-    "liked": "Very close to haroods and beautiful comfortable plaza",
-    "disliked": "",
-    "language": "en"
-   },
-   {
-    "date": "2026-09-18",
-    "source": "Verified booking guest",
-    "score": 10.0,
-    "travellerType": "extended group",
-    "headline": "Absolutely amazing stay with family",
-    "liked": "Service, facilities was excellent",
-    "disliked": "N/a",
-    "language": "en"
-   },
-   {
-    "date": "2026-09-16",
-    "source": "Verified booking guest",
-    "score": 7.0,
-    "travellerType": "couple",
-    "headline": "Good stay, but inexperienced staff kept it from being a great stay.",
-    "liked": "Location, room comfort (bed,shower,soundproof) and breakfast were all excellent",
-    "disliked": "The only place this property fell shorten on was service. While everyone was very friendly, the majority of the staff was largely inexperienced and not accustomed to working in this class of hotel. I believe this property is operated by Marriott, they could do much better in their hiring practices.",
-    "language": "en"
-   },
-   {
-    "date": "2026-08-30",
-    "source": "Verified booking guest",
-    "score": 10.0,
-    "travellerType": "solo traveller",
-    "headline": "Exceptional in every way, easily one of the best luxury hotels I have ever stayed in.",
-    "liked": "One of the best hotels I have ever stayed in, and I have visited many highly rated luxury hotels around the world. The Bvlgari Hotel London genuinely stands out. The level of service is exceptional and every member of staff goes above and beyond to make you feel welcome and looked after. Nothing ever feels like too much trouble. The attention to detail, professionalism and warmth of the team are on another level. A t…",
-    "disliked": "Honestly, there was very little to fault. The whole experience exceeded our expectations.",
     "language": "en"
    }
   ],
@@ -21907,55 +22022,6 @@
     "text": "We appreciated the bottles of flat and sparkling water which were replace daily in our room, the turn down service and choc…"
    }
   ],
-  "waterChecked": 2
- },
- "casa-chameleon-las-catalinas": {
-  "fetched": "2026-11-25",
-  "provider": "LiteAPI (Nuitée)",
-  "reviewsInFeed": 155,
-  "quotes": [
-   {
-    "date": "2025-11-01",
-    "source": "Tripadvisor",
-    "score": 8.0,
-    "travellerType": "Couples",
-    "headline": "My Experience-Good, not Great",
-    "liked": "I debated whether to give this resort three stars or four stars. My husband and I traveled here through the Labor Day holiday for our anniversary. When we arrived at the resort, it was pouring down raining. The receptionist was working with another couple so we were seated in the lobby, provided a cold towel, coconut water, and a fruit kebab. The lobby was small, but aesthetically pleasing. It had a small gift shop t…",
-    "disliked": "",
-    "language": "en"
-   },
-   {
-    "date": "2025-10-27",
-    "source": "Tripadvisor",
-    "score": 10.0,
-    "travellerType": "Couples",
-    "headline": "A trip to remember!",
-    "liked": "Our stay at Casa Chameleon in Las Catalinas was nothing short of spectacular. If your looking for something very intimate, relaxing & secluded this is where you want to be. From the moment we arrived, the staff at reception were incredibly welcoming & helpful throughout our entire 2 week stay! All the staff on site were absolutely exceptional!! We celebrated both our 30th anniversary & my husband’s birthday & the sta…",
-    "disliked": "",
-    "language": "en"
-   },
-   {
-    "date": "2025-10-25",
-    "source": "Tripadvisor",
-    "score": 10.0,
-    "travellerType": "Couples",
-    "headline": "Best massages ever!",
-    "liked": "Had massages in Costa Rica, Las Catalinas. Best massages I've ever had! The girls are incredibly talented! Perfect after a few days of adventures!",
-    "disliked": "",
-    "language": "en"
-   },
-   {
-    "date": "2025-10-12",
-    "source": "Verified booking guest",
-    "score": 8.0,
-    "travellerType": "partner",
-    "headline": "",
-    "liked": "This property offers gorgeous views from all sides of the resort. They are known for having the best location to view sunsets in the area. The staff are top notch, service is impeccable. We especially enjoyed the wine tasting experience, and poolside service was great. We visited during the rainy season but were lucky with the weather, all mornings were clear and sunny except one. This resort is a great place to reju…",
-    "disliked": "",
-    "language": "en"
-   }
-  ],
-  "waterMentions": [],
   "waterChecked": 2
  },
  "casa-cipriani-milano": {
@@ -31346,6 +31412,104 @@
   "waterMentions": [],
   "waterChecked": 2
  },
+ "courtyard-bangkok-sukhumvit-20": {
+  "fetched": "2026-12-03",
+  "provider": "LiteAPI (Nuitée)",
+  "reviewsInFeed": 613,
+  "quotes": [
+   {
+    "date": "2026-11-16",
+    "source": "Verified booking guest",
+    "score": 7.0,
+    "travellerType": "extended group",
+    "headline": "Overall good",
+    "liked": "Breakfast",
+    "disliked": "The room was small for three adults",
+    "language": "en"
+   },
+   {
+    "date": "2026-11-14",
+    "source": "Verified booking guest",
+    "score": 5.0,
+    "travellerType": "extended group",
+    "headline": "Pleasant",
+    "liked": "Everything . Especially the staffs. Very humble, kind and polite.",
+    "disliked": "The breakfast buffet. They should have more variety",
+    "language": "en"
+   },
+   {
+    "date": "2026-11-13",
+    "source": "Verified booking guest",
+    "score": 10.0,
+    "travellerType": "couple",
+    "headline": "So nice no words",
+    "liked": "The smell and the tidiness of the room and the bed",
+    "disliked": "Everything exceeded my expectations",
+    "language": "en"
+   },
+   {
+    "date": "2026-11-02",
+    "source": "Verified booking guest",
+    "score": 9.0,
+    "travellerType": "solo traveller",
+    "headline": "I had a very comfortable stay with a good experience with all the staff. Very friendly and accomodat",
+    "liked": "Efficient service and was very presentable. The food ordered tasted very good. It was a simple Fried rice but the texture of the rice and the taste made it an wonderful meal",
+    "disliked": "Perhaps some juice to go with it may have made the meal complete",
+    "language": "en"
+   }
+  ],
+  "waterMentions": [],
+  "waterChecked": 2
+ },
+ "courtyard-by-marriott-bali-seminyak-resort": {
+  "fetched": "2026-12-03",
+  "provider": "LiteAPI (Nuitée)",
+  "reviewsInFeed": 4395,
+  "quotes": [
+   {
+    "date": "2026-11-28",
+    "source": "Verified booking guest",
+    "score": 10.0,
+    "travellerType": "couple",
+    "headline": "A beautiful stay with amazing service",
+    "liked": "Very clean and great access to everything",
+    "disliked": "Nothing it was beautiful",
+    "language": "en"
+   },
+   {
+    "date": "2026-11-28",
+    "source": "Verified booking guest",
+    "score": 10.0,
+    "travellerType": "couple",
+    "headline": "A wonderful stay in a beautiful resort.",
+    "liked": "It was extremely clean. The breakfast was amazing and the staff were too.",
+    "disliked": "There were no faults with this property",
+    "language": "en"
+   },
+   {
+    "date": "2026-11-26",
+    "source": "Verified booking guest",
+    "score": 10.0,
+    "travellerType": "couple",
+    "headline": "Exceptional",
+    "liked": "All facilities and staff were excellent",
+    "disliked": "Liked it all",
+    "language": "en"
+   },
+   {
+    "date": "2026-11-26",
+    "source": "Verified booking guest",
+    "score": 8.0,
+    "travellerType": "couple",
+    "headline": "5/5 ✨",
+    "liked": "We had a wonderful stay at this five-star hotel. The rooms were luxurious, clean, and comfortable, and the service was outstanding. The staff were friendly, welcoming, and attentive, making sure every detail was taken care of. The facilities, atmosphere, and overall hospitality exceeded our expectations. Everything was beautifully maintained, making our stay relaxing and memorable. Highly recommended for anyone looki…",
+    "disliked": "Every thing was perfect nothing to complain",
+    "language": "en"
+   }
+  ],
+  "waterMentions": [],
+  "waterChecked": 2
+ },
  "courtyard-by-marriott-bangkok-sukhumvit-20": {
   "fetched": "2026-12-02",
   "provider": "LiteAPI (Nuitée)",
@@ -31426,6 +31590,84 @@
  },
  "courtyard-by-marriott-phuket-patong-beach-resort": {
   "fetched": "2026-12-02",
+  "provider": "LiteAPI (Nuitée)",
+  "reviewsInFeed": 1965,
+  "quotes": [
+   {
+    "date": "2026-11-27",
+    "source": "Verified booking guest",
+    "score": 10.0,
+    "travellerType": "couple",
+    "headline": "Beautiful resort the staff make it amazing.",
+    "liked": "It was amazing. Everything from the facilities, to the staff, the pools were amazing! Everything is close in terms of the beach and everything you neeed……Just a big call out to JJ in tue pool bar - thank you from both of us! Your entertainment was great, and thanks for being so warm and friendly!",
+    "disliked": "I can’t fault anything.",
+    "language": "en"
+   },
+   {
+    "date": "2026-11-24",
+    "source": "Verified booking guest",
+    "score": 10.0,
+    "travellerType": "couple",
+    "headline": "INCREDIBLE STAY! Will be back again 😊",
+    "liked": "EVERYTHING! From the facilities to the service - definitely giving 5 star! Missing it already 🤧",
+    "disliked": "Can’t fault it one bit - although it would be good to get room service as part of all inclusive package.",
+    "language": "en"
+   },
+   {
+    "date": "2026-11-23",
+    "source": "Verified booking guest",
+    "score": 8.0,
+    "travellerType": "solo traveller",
+    "headline": "",
+    "liked": "Great location and staff, thank you to Nemo for looking after us at breakfast. And supervisor Nate from reception team.",
+    "disliked": "Housekeeping staff were clearing and scraping left over plates that were left outside other people’s rooms at 7am. That disturbed the impression and stay experience. Walls between the rooms (and corridors) are very thin.",
+    "language": "en"
+   },
+   {
+    "date": "2026-11-22",
+    "source": "Verified booking guest",
+    "score": 10.0,
+    "travellerType": "family with children",
+    "headline": "Great value for money and excellent for a family holiday.",
+    "liked": "Convenient and very good facilities. All day happy hour at different bars and reasonable prices for food. Loved the variety on the breakfast buffet. Tried their green curry from the room service menu and it was delicious. staff are nice and they did what they can do to make our stay comfortable. My daughter loved the different pools, so she is not bored at the same pool. And the soft serve ice cream next to the pool …",
+    "disliked": "Nothing really.",
+    "language": "en"
+   }
+  ],
+  "waterMentions": [],
+  "waterChecked": 2
+ },
+ "courtyard-danang-han-river": {
+  "fetched": "2026-12-03",
+  "provider": "LiteAPI (Nuitée)",
+  "reviewsInFeed": 7,
+  "quotes": [
+   {
+    "date": "2025-08-02",
+    "source": "Verified booking guest",
+    "score": 10.0,
+    "travellerType": "",
+    "headline": "Great in general",
+    "liked": "Great place to stay. Just 2 things were not convenient for me. Check in was slow and kept asking same questions over and over. Another was elevator. Don't know what happened but the key didn't work and had to change several times. But the elevator kept stopped and got turned off. Except these, everything was perfect. I believe it was temporary issue.",
+    "disliked": "",
+    "language": "en"
+   },
+   {
+    "date": "2025-07-15",
+    "source": "Verified booking guest",
+    "score": 2.0,
+    "travellerType": "",
+    "headline": "BAD HOTEL EVER",
+    "liked": "Been more than 10 years of traveling but this is the first time I have to move out in the middle of the booking cause their bad services. Staffs very unhelpful, no welcome drink, restaurant taste bad, room are not clean as request. General Manager were careless attitude and accused me for complaining to get benefits. They promised to give me the refund for the night that i didnt stay but i am not sure i could still g…",
+    "disliked": "",
+    "language": "en"
+   }
+  ],
+  "waterMentions": [],
+  "waterChecked": 2
+ },
+ "courtyard-phuket-patong-beach": {
+  "fetched": "2026-12-03",
   "provider": "LiteAPI (Nuitée)",
   "reviewsInFeed": 1965,
   "quotes": [
@@ -32974,6 +33216,55 @@
     "headline": "",
     "liked": "We had a wonderful stay at this hotel with our family! Everything was absolutely amazing. The hotel is beautiful, very clean, and the rooms are spacious, comfortable, and beautifully designed. But the highlight for us was definitely the view — absolutely breathtaking! We truly enjoyed our stay and would love to come back again. Highly recommend!",
     "disliked": "",
+    "language": "en"
+   }
+  ],
+  "waterMentions": [],
+  "waterChecked": 2
+ },
+ "das-stue": {
+  "fetched": "2026-12-03",
+  "provider": "LiteAPI (Nuitée)",
+  "reviewsInFeed": 374,
+  "quotes": [
+   {
+    "date": "2026-10-21",
+    "source": "Verified booking guest",
+    "score": 10.0,
+    "travellerType": "couple",
+    "headline": "",
+    "liked": "The hotel is located in a quiet area of Berlin, yet close to all amenities. The hotel is next to Berlin Zoo and if you select one of the Embassy Rooms you have a view of the Zoo which is an additional bonus. The hotel is very comfortable, beautifully appointed and offers excellent facilities. The breakfast and dinner are excellent. It is very difficult to find a fault with this hotel.",
+    "disliked": "Nothing",
+    "language": "en"
+   },
+   {
+    "date": "2026-10-11",
+    "source": "Verified booking guest",
+    "score": 10.0,
+    "travellerType": "couple",
+    "headline": "100% worth it 👍",
+    "liked": "We stayed here for our anniversary. Literally everything exceeded our expectations. The real highlight though was the staff. Everyone was welcoming, warm, and attentive - they really cared about making sure that our stay was perfect Thank you!",
+    "disliked": "",
+    "language": "en"
+   },
+   {
+    "date": "2026-08-16",
+    "source": "Tripadvisor",
+    "score": 8.0,
+    "travellerType": "Couples",
+    "headline": "Stylish vibe, exceptional dining, and a tranquil location",
+    "liked": "Like other SO/ brand hotels, Das Stue leans heavily into a trendy, design-forward aesthetic rather than a classic 5-star atmosphere. The rooms are visually charming and definitely photogenic—complete with fun quirky details like large leather animals—but the rooms sacrifice a bit of functional comfort for the vibe. Location: At the edge of the Tiergarten is ideal—peaceful and green, yet just a quick walk to the Victo…",
+    "disliked": "",
+    "language": "en"
+   },
+   {
+    "date": "2026-08-13",
+    "source": "Verified booking guest",
+    "score": 9.0,
+    "travellerType": "solo traveller",
+    "headline": "Fantastic hospitality",
+    "liked": "What a lovely stay it was! The team was so hospitable, welcoming and attentive to all the needs. Special shout out to the room service and restaurant - it's no great to have such a delicious dinning without even leaving the hotel. Whole experience was incredibly comfortable and the design of the hotel was just so pleasent with the location right at the steps of a sense of nature and calmness in the city :)",
+    "disliked": "Had some issues with AirPlay on the TV and, although the design of the rooms was superb, some shortcomings could be seen (like poorly fixed crack on the wall, chipping floor strips or stains on the armchairs)",
     "language": "en"
    }
   ],
@@ -37443,6 +37734,55 @@
   "waterMentions": [],
   "waterChecked": 2
  },
+ "epic-tower": {
+  "fetched": "2026-12-03",
+  "provider": "LiteAPI (Nuitée)",
+  "reviewsInFeed": 28,
+  "quotes": [
+   {
+    "date": "2026-10-21",
+    "source": "Verified booking guest",
+    "score": 10.0,
+    "travellerType": "couple",
+    "headline": "Brilliant",
+    "liked": "This property exceeded our expectations. The staff couldn’t be more accommodating and friendly. The taxi driver dropped us at the wrong tower and the attendant made it his mission to take our bags and us to the correct one. The room was absolutely fantastic and they went out of their way to show us every convenience in the room, everything was perfect from the free mini bar to the turndown service and even the box of…",
+    "disliked": "It was a little bit easy to get lost in the hotel, but we figured it out after a day",
+    "language": "en"
+   },
+   {
+    "date": "2026-10-18",
+    "source": "Verified booking guest",
+    "score": 10.0,
+    "travellerType": "solo traveller",
+    "headline": "Is a exceptional experience and the vibe is just right , especially some of the services offered are good to have though",
+    "liked": "Room and staff are good",
+    "disliked": "The walking to many locations are abit like 3-5 mins walk , so if one is tired after a whole day of walking outside , may not wana walk further hahaaha",
+    "language": "en"
+   },
+   {
+    "date": "2026-06-09",
+    "source": "Verified booking guest",
+    "score": 10.0,
+    "travellerType": "couple",
+    "headline": "Great fun for a few nights living it up.",
+    "liked": "The rooms are very cool, modern but with a zen twist. The location is great and easy to enjoy all of the night life and shopping around studio city. The staff couldn’t be more helpful.",
+    "disliked": "",
+    "language": "en"
+   },
+   {
+    "date": "2026-05-08",
+    "source": "Verified booking guest",
+    "score": 10.0,
+    "travellerType": "extended group",
+    "headline": "It was unbelievably phenomenal hotel.",
+    "liked": "Everything - from the staff to the facilities !",
+    "disliked": "Nothing",
+    "language": "en"
+   }
+  ],
+  "waterMentions": [],
+  "waterChecked": 2
+ },
  "epoque": {
   "fetched": "2026-12-01",
   "provider": "LiteAPI (Nuitée)",
@@ -39098,6 +39438,55 @@
   "waterMentions": [],
   "waterChecked": 2
  },
+ "fairfield-bali-kuta-sunset-road": {
+  "fetched": "2026-12-03",
+  "provider": "LiteAPI (Nuitée)",
+  "reviewsInFeed": 639,
+  "quotes": [
+   {
+    "date": "2026-11-27",
+    "source": "Verified booking guest",
+    "score": 10.0,
+    "travellerType": "family with children",
+    "headline": "good place to live and explore",
+    "liked": "swimming and breakfast",
+    "disliked": "",
+    "language": "en"
+   },
+   {
+    "date": "2026-11-26",
+    "source": "Verified booking guest",
+    "score": 10.0,
+    "travellerType": "couple",
+    "headline": "A great place to stay",
+    "liked": "Location , friendliness of the staff",
+    "disliked": "Everything was fine",
+    "language": "en"
+   },
+   {
+    "date": "2026-10-25",
+    "source": "Verified booking guest",
+    "score": 10.0,
+    "travellerType": "solo traveller",
+    "headline": "The staff is second to none. The rooms are very comfortable and they spared no expense on super comfortable pillows.",
+    "liked": "",
+    "disliked": "",
+    "language": "en"
+   },
+   {
+    "date": "2026-10-24",
+    "source": "Verified booking guest",
+    "score": 10.0,
+    "travellerType": "couple",
+    "headline": "",
+    "liked": "One of the friendliest hotels I have ever been to, breakfast is great and restaurant has many amazing options. Gym is full of options and meditation area. Spa facilities are great and hotel is a short distance from 2 shopping malls and beach",
+    "disliked": "",
+    "language": "en"
+   }
+  ],
+  "waterMentions": [],
+  "waterChecked": 2
+ },
  "fairfield-by-marriott-bali-kuta-sunset-road": {
   "fetched": "2026-12-02",
   "provider": "LiteAPI (Nuitée)",
@@ -40723,6 +41112,55 @@
     "headline": "Hot tub Time Machine",
     "liked": "The staff are amazing and the hotel with the exception of the gym and swimming pool is beautiful.",
     "disliked": "The spa and pool area is not reflective of a 5-star hotel. It looks like it was last updated in 1987.",
+    "language": "en"
+   }
+  ],
+  "waterMentions": [],
+  "waterChecked": 2
+ },
+ "fairmont-windsor-park": {
+  "fetched": "2026-12-03",
+  "provider": "LiteAPI (Nuitée)",
+  "reviewsInFeed": 1137,
+  "quotes": [
+   {
+    "date": "2026-11-25",
+    "source": "Verified booking guest",
+    "score": 7.0,
+    "travellerType": "family with children",
+    "headline": "Lovely rooms, food and staff – let down by the front desk",
+    "liked": "Great location, and the newer rooms are very comfortable – warm, modern and a welcome change from the draughty rooms you often get in older manor hotels. The restaurants were excellent, and the staff across the hotel were friendly and responsive, with the exception of the front desk.",
+    "disliked": "Check-in was a real letdown. We arrived after 3pm with our three-year-old crying hard in the car. We asked several times to be checked in quickly, but nobody responded and we were left waiting a long time. When we asked for help getting our luggage to the treehouse, that was ignored too. At around £2k a night for a treehouse, that's not the service you expect. The rest of the team was great, but the front desk needs …",
+    "language": "en"
+   },
+   {
+    "date": "2026-11-24",
+    "source": "Verified booking guest",
+    "score": 10.0,
+    "travellerType": "couple",
+    "headline": "Absolutely beautiful",
+    "liked": "The best hotel I have ever stayed at. Absolutely 10/10 all across the board. Even extra magical with the Christmas decor up, Worth every penny. I can’t wait to go back.",
+    "disliked": "None",
+    "language": "en"
+   },
+   {
+    "date": "2026-11-21",
+    "source": "Verified booking guest",
+    "score": 9.0,
+    "travellerType": "family with children",
+    "headline": "The place to go for a celebration!",
+    "liked": "The staff are fabulous. They are polite and very helpful, nothing is too much trouble. The room was well appointed and comfortable. I was left a gift for my birthday, and all the staff had been informed and congratulated me! The pool steam and sauna were lovely.",
+    "disliked": "It is expensive!!",
+    "language": "en"
+   },
+   {
+    "date": "2026-11-09",
+    "source": "Verified booking guest",
+    "score": 8.0,
+    "travellerType": "couple",
+    "headline": "Beautiful hotel, just a shame about our breakfast experience",
+    "liked": "The staff were all lovely and very welcoming. The grounds were beautiful. There were lovely places to sit, for example the Library. Our evening meal in the Windsor Brasserie was excellent.",
+    "disliked": "The overhead shower head needed de-scaling so it wasn’t very good, but the handheld one was excellent. We were disappointed by the breakfast. We could have ordered from the menu rather than the buffet, but nobody came to ask us if we wanted to, and we had to find a member of staff just to get tea and coffee. The hot buffet selection was disappointing, with overcooked bacon, and you had to bend down to get the plates …",
     "language": "en"
    }
   ],
@@ -45050,6 +45488,55 @@
     "text": "Mini bar, snack drawer, beautiful sight through huge windows, complimentary water in glass bottles (very fancy lol), a BEAUTIFUL shower and general bathroom area, a restaurant and bar downstairs, room service… the list goes on."
    }
   ],
+  "waterChecked": 2
+ },
+ "four-seasons-hotel-new-york": {
+  "fetched": "2026-12-03",
+  "provider": "LiteAPI (Nuitée)",
+  "reviewsInFeed": 318,
+  "quotes": [
+   {
+    "date": "2026-11-02",
+    "source": "Verified booking guest",
+    "score": 10.0,
+    "travellerType": "couple",
+    "headline": "",
+    "liked": "As always, the staff (from reception, room-service and cleaning) was fantastic. Always love staying here. Room service food is excellent, rooms are spacious and it always feels like a second home. After having stayed in many hotels in NYC, I will always favour the Four Seasons Downtown.",
+    "disliked": "Nothing! Wish the stay could have been longer!",
+    "language": "en"
+   },
+   {
+    "date": "2026-08-26",
+    "source": "Verified booking guest",
+    "score": 8.0,
+    "travellerType": "couple",
+    "headline": "",
+    "liked": "Location, view.",
+    "disliked": "I'd describe the hotel as okay, but at this price, I expected a \"wow\" factor. I'd previously stayed at a Four Seasons in Taormina, Italy, and expected something similar. The hotel was okay, but nothing more. They offered us a car to take us somewhere, but even though we were there for six days, it was always booked. I went to the wellness center, but to use the sauna, I had to pay extra and schedule an appointment. S…",
+    "language": "en"
+   },
+   {
+    "date": "2026-08-08",
+    "source": "Tripadvisor",
+    "score": 10.0,
+    "travellerType": "Family",
+    "headline": "Another wonderful experience out of Four Seasons property",
+    "liked": "Another great experience at a four season property. Every staff member is friendly and knows your name. They who is trying to make sure you have the best experience.",
+    "disliked": "",
+    "language": "en"
+   },
+   {
+    "date": "2026-08-08",
+    "source": "Tripadvisor",
+    "score": 10.0,
+    "travellerType": "Family",
+    "headline": "Beautiful stay , Amaizing property",
+    "liked": "Absolutely Beautiful Property & Outstanding Four Seasons Service We spent a wonderful week at the Four Seasons Downtown New York with our children, and the experience was exceptional. The concierge team deserves a special mention — the best concierge service we have experienced so far this year! Nothing was ever left unresolved, and every request was handled efficiently and with genuine care. The rooms are beautiful,…",
+    "disliked": "",
+    "language": "en"
+   }
+  ],
+  "waterMentions": [],
   "waterChecked": 2
  },
  "four-seasons-hotel-new-york-downtown": {
@@ -56303,6 +56790,55 @@
   ],
   "waterChecked": 2
  },
+ "hilton-garden-inn-bali-ngurah-rai": {
+  "fetched": "2026-12-03",
+  "provider": "LiteAPI (Nuitée)",
+  "reviewsInFeed": 7745,
+  "quotes": [
+   {
+    "date": "2026-11-28",
+    "source": "Verified booking guest",
+    "score": 8.0,
+    "travellerType": "couple",
+    "headline": "Just a quick overnight transit stay",
+    "liked": "Breakfast and pool",
+    "disliked": "Rooms a little old and tired",
+    "language": "en"
+   },
+   {
+    "date": "2026-11-27",
+    "source": "Verified booking guest",
+    "score": 7.0,
+    "travellerType": "couple",
+    "headline": "Brief overnight convenience",
+    "liked": "Location, cost",
+    "disliked": "Nothing",
+    "language": "en"
+   },
+   {
+    "date": "2026-11-27",
+    "source": "Verified booking guest",
+    "score": 9.0,
+    "travellerType": "couple",
+    "headline": "Clean , tidy room, good value close to airport.",
+    "liked": "Room was great for a short stay before a late flight.",
+    "disliked": "Airport shuttle was advertised but we were informed at check in desk that it had not operated since covid",
+    "language": "en"
+   },
+   {
+    "date": "2026-11-27",
+    "source": "Verified booking guest",
+    "score": 8.0,
+    "travellerType": "solo traveller",
+    "headline": "",
+    "liked": "Lovely big hotel layout. Bed was very comfy.",
+    "disliked": "The takeaway breakfast was underwhelming. The pastries were all hard and un eatable by the time I got to them, probably better to eat in or just skip breakfast all together if you're catching an early flight.",
+    "language": "en"
+   }
+  ],
+  "waterMentions": [],
+  "waterChecked": 2
+ },
  "hilton-garden-inn-bali-ngurah-rai-airport": {
   "fetched": "2026-12-02",
   "provider": "LiteAPI (Nuitée)",
@@ -61625,6 +62161,55 @@
   "waterMentions": [],
   "waterChecked": 2
  },
+ "hotel-furstenhof-leipzig": {
+  "fetched": "2026-12-03",
+  "provider": "LiteAPI (Nuitée)",
+  "reviewsInFeed": 115,
+  "quotes": [
+   {
+    "date": "2025-10-06",
+    "source": "Verified booking guest",
+    "score": 10.0,
+    "travellerType": "",
+    "headline": "",
+    "liked": "Fantastisk flott hotell med perfekt beliggenhet til zoo og sentrum. Eneste minus var støy fra trikk for rom mot hovedgaten.",
+    "disliked": "",
+    "language": "en"
+   },
+   {
+    "date": "2025-10-04",
+    "source": "Verified booking guest",
+    "score": 6.0,
+    "travellerType": "family",
+    "headline": "",
+    "liked": "Zu kleines Frühstücksmenü und 30 € für den Parkplatz im Nebengebäude geht gar nicht.",
+    "disliked": "",
+    "language": "en"
+   },
+   {
+    "date": "2025-08-03",
+    "source": "Verified booking guest",
+    "score": 10.0,
+    "travellerType": "family",
+    "headline": "",
+    "liked": "Alles sehr gut, keine Ablagen für das Gebäck, auch im Bad zu wenig Ablagen. Frühstück für den Preis nicht angemessen z.B. kein frisch gepresster O-Saft, Aufschnitt Standart usw. Personal sehr freundlich, Hotel befindet sich noch im Aufbau, kann noch verbessert werden.",
+    "disliked": "",
+    "language": "en"
+   },
+   {
+    "date": "2025-07-02",
+    "source": "Verified booking guest",
+    "score": 10.0,
+    "travellerType": "",
+    "headline": "",
+    "liked": "das Hotel kann man nur empfehlen- Sehr gute Ausstattung. Sehr freundliches und hilfsbereits Personal. Bei meinem nächsten Besuch werde ich dieses Hotel wieder buchen-",
+    "disliked": "",
+    "language": "en"
+   }
+  ],
+  "waterMentions": [],
+  "waterChecked": 2
+ },
  "hotel-goldener-hirsch": {
   "fetched": "2026-12-01",
   "provider": "LiteAPI (Nuitée)",
@@ -65897,55 +66482,6 @@
     "headline": "Great design, perfect location, clean, cosy single room although awkward layout for suitcase space.",
     "liked": "The design style of the property was great, which is why I chose it. Professional staff. Perfect central location, close to the metro (although cobbled streets to get through if you have large heavy suitcases). The room felt cosy with its styling (I stayed in the single room) although it's layout made it very difficult to put the suitcase anywhere without being in the way. Nice and quiet at night, because it was faci…",
     "disliked": "The layout of the single room made it very difficult to put the suitcase anywhere without being in the way. The bathroom was quite big by comparison although the shower water was splashing everywhere, even with great caution when using it, as there is only a very narrow glass screen which doesn't do much. The windows in the bathroom were extremely difficult to close once opened in order to ventilate the moisture. The…",
-    "language": "en"
-   }
-  ],
-  "waterMentions": [],
-  "waterChecked": 2
- },
- "hotel-sans-souci-wien": {
-  "fetched": "2026-12-01",
-  "provider": "LiteAPI (Nuitée)",
-  "reviewsInFeed": 2229,
-  "quotes": [
-   {
-    "date": "2026-11-10",
-    "source": "Verified booking guest",
-    "score": 10.0,
-    "travellerType": "family with children",
-    "headline": "amazing, magical and definite 5 star",
-    "liked": "Absolutely fabulous",
-    "disliked": "no faults",
-    "language": "en"
-   },
-   {
-    "date": "2026-11-07",
-    "source": "Verified booking guest",
-    "score": 9.0,
-    "travellerType": "solo traveller",
-    "headline": "",
-    "liked": "Great staff . Very comfortable rooms . A very good gym and breakfast was just right",
-    "disliked": "",
-    "language": "en"
-   },
-   {
-    "date": "2026-09-17",
-    "source": "Verified booking guest",
-    "score": 9.0,
-    "travellerType": "family with children",
-    "headline": "",
-    "liked": "every things; excellent breakfast; excellent location; excellent restaurant",
-    "disliked": "The air conditioning doesn´t working very well; very cold Bathroom with a huge window, bathroom vey cold in the morning and evening; without a blckcurtain - very cold",
-    "language": "en"
-   },
-   {
-    "date": "2026-09-13",
-    "source": "Verified booking guest",
-    "score": 10.0,
-    "travellerType": "family with children",
-    "headline": "I would stay here again. The hotel is lovely",
-    "liked": "The hotel staff were lovely as was our room. Love the location for a more quiet less hectic area not far from the chaos of town and sites. They provided us with a lovely boxed snack for our very early 4:00 a.m. checkout to the airport.",
-    "disliked": "Had dinner our last night in their restaurant. I would say it was good but not great. My son ordered the fish but it was a tiny portion.",
     "language": "en"
    }
   ],
@@ -70942,6 +71478,66 @@
   "waterMentions": [],
   "waterChecked": 2
  },
+ "intercontinental-bora-bora-resort-thalasso-spa": {
+  "fetched": "2026-12-03",
+  "provider": "LiteAPI (Nuitée)",
+  "reviewsInFeed": 253,
+  "quotes": [
+   {
+    "date": "2026-08-12",
+    "source": "Tripadvisor",
+    "score": 2.0,
+    "travellerType": "Family",
+    "headline": "Don’t Expect Ambassador Benefits Here",
+    "liked": "I had mentioned that this stay was for a special family occasion and had requested any Ambassador benefits that could help make the experience memorable for my family. However, we did not receive anything, even though I saw in other reviews that many guests were offered something special. I had also requested a room upgrade in advance but never received any response, and my request for a late checkout was declined wi…",
+    "disliked": "",
+    "language": "en"
+   },
+   {
+    "date": "2026-07-22",
+    "source": "Tripadvisor",
+    "score": 2.0,
+    "travellerType": "Family",
+    "headline": "Our Dream Spring Break Turned Into a Nightmare",
+    "liked": "My family of four booked two overwater villas at this hotel from April 1 to April 5, hoping to enjoy a once-in-a-lifetime spring break vacation. However, shortly after checking in on April 1, our 10-year-old daughter slipped in the bathroom. Her foot struck the glass shower door, causing the entire door to shatter. She suffered multiple cuts on her legs and a deep triangular laceration on her foot. The hotel staff pr…",
+    "disliked": "",
+    "language": "en"
+   },
+   {
+    "date": "2026-06-02",
+    "source": "Tripadvisor",
+    "score": 10.0,
+    "travellerType": "Couples",
+    "headline": "10/10 experience, would definitely recommend!!",
+    "liked": "Me and my partner decided to have our wedding ceremony at the Intercontinental and also stayed here and let me just say, this was the best stay I’ve ever had anywhere! The staff who were all so helpful and lovely (big thanks to Leana, Nina and the man at the front desk who checked us in and out - unfortunately I didn’t get his name), and made our big day so easy and stress free. Starting with arrival - we arrived at …",
+    "disliked": "",
+    "language": "en"
+   },
+   {
+    "date": "2026-05-29",
+    "source": "Verified booking guest",
+    "score": 10.0,
+    "travellerType": "solo traveller",
+    "headline": "A dream come true",
+    "liked": "The beautifull location, the watervilla, staff, facilities all. We had a villa with a beautifull view of Mount Otemanu. Everywhere you looked at the resort you had a beautifull view. It all was like a dream come true",
+    "disliked": "Nothing. Maybe some more traditional Tahitian dancing",
+    "language": "en"
+   }
+  ],
+  "waterMentions": [
+   {
+    "date": "2025-11-06",
+    "source": "Verified booking guest",
+    "text": "Everything was perfect but for the money that you pay for the actual overnight I would expect some more complimentary features (ie I wouldn’t expect to pay 10 euros for a 75ml bottle of sparkling water against the average cost of a villa per night)."
+   },
+   {
+    "date": "2025-04-08",
+    "source": "Tripadvisor",
+    "text": "Upon arrival at the airport when we received our flower lei, and then we were given a great water bottle by the resort and taken to the boat shuttle - the wonderful customer service began."
+   }
+  ],
+  "waterChecked": 2
+ },
  "intercontinental-chongqing-raffles-city": {
   "fetched": "2026-12-01",
   "provider": "LiteAPI (Nuitée)",
@@ -71093,55 +71689,6 @@
     "text": "There’s coffee, a kettle and water bottles in the room."
    }
   ],
-  "waterChecked": 2
- },
- "intercontinental-hayman-island": {
-  "fetched": "2026-12-02",
-  "provider": "LiteAPI (Nuitée)",
-  "reviewsInFeed": 386,
-  "quotes": [
-   {
-    "date": "2026-11-26",
-    "source": "Verified booking guest",
-    "score": 7.0,
-    "travellerType": "couple",
-    "headline": "5 star prices for a 4 star hotel",
-    "liked": "The location is second to none. The staff were very friendly and helpful",
-    "disliked": "The whole place is in need of a facelift. All seemed a bit tired. Attention to detail was sadly lacking. Although the staff were very friendly and helpful they lack prefessionalism",
-    "language": "en"
-   },
-   {
-    "date": "2026-11-26",
-    "source": "Verified booking guest",
-    "score": 8.0,
-    "travellerType": "couple",
-    "headline": "",
-    "liked": "Overall, we had a very enjoyable stay at the hotel and came away with a very positive impression. The property has a lot to offer, with plenty of activities and facilities to enjoy, beautiful surroundings and, above all, a very friendly team. As with any hotel, there are naturally a few areas where I feel there is room for improvement, but these do not take away from what was, overall, a lovely experience. The room a…",
-    "disliked": "Room service The only real issue we encountered during our stay was with a room service order. We ordered a salad, which unfortunately arrived in quite a messy condition, as the dressing had leaked out of its container during delivery. It had spilled over the napkins, salt and pepper shakers, plates and even the bag in which the order was delivered. I mentioned this afterwards, and the team were apologetic. They also…",
-    "language": "en"
-   },
-   {
-    "date": "2026-11-13",
-    "source": "Verified booking guest",
-    "score": 10.0,
-    "travellerType": "solo traveller",
-    "headline": "It was relaxing peaceful and outstanding",
-    "liked": "Beautiful location and the amenities are outstanding",
-    "disliked": "I loved everything",
-    "language": "en"
-   },
-   {
-    "date": "2026-11-08",
-    "source": "Verified booking guest",
-    "score": 9.0,
-    "travellerType": "couple",
-    "headline": "Great time away, once in a lifetime experience.",
-    "liked": "Loved the spot , water and weather was great. Staff were excellent and quite and great facilities for a romantic week away, Breakfast and dinner included.",
-    "disliked": "only thing that I didn't like was the cost of extra things to do were very high,",
-    "language": "en"
-   }
-  ],
-  "waterMentions": [],
   "waterChecked": 2
  },
  "intercontinental-kaohsiung": {
@@ -73338,55 +73885,6 @@
     "headline": "Impeccable",
     "liked": "The treatment you get in this hotel is just unbeliavable, it is epic. The lobby staff, reception, cleaning staff, boxing coach Ki, Spa treatments, it is impeccable.",
     "disliked": "",
-    "language": "en"
-   }
-  ],
-  "waterMentions": [],
-  "waterChecked": 2
- },
- "juliana-hotel-brussels": {
-  "fetched": "2026-12-01",
-  "provider": "LiteAPI (Nuitée)",
-  "reviewsInFeed": 1167,
-  "quotes": [
-   {
-    "date": "2026-11-24",
-    "source": "Verified booking guest",
-    "score": 10.0,
-    "travellerType": "solo traveller",
-    "headline": "Great luxurious stay in the middle of Brussels.",
-    "liked": "Great Rooms, great Lobby, great Personal!",
-    "disliked": "—",
-    "language": "en"
-   },
-   {
-    "date": "2026-11-11",
-    "source": "Verified booking guest",
-    "score": 4.0,
-    "travellerType": "couple",
-    "headline": "What could have been good, wasn’t in the end",
-    "liked": "Location and decor",
-    "disliked": "Too much to say",
-    "language": "en"
-   },
-   {
-    "date": "2026-10-27",
-    "source": "Verified booking guest",
-    "score": 10.0,
-    "travellerType": "family with children",
-    "headline": "Recently completed 5 star hotel; should be in Michelin restaurant, central location on quiet square",
-    "liked": "location on quiet square, yet walking distance to major sites. completed 2021 as tasteful combination of 3 18th century town houses. Restaurant should be in Michelin guide. staff as good as it gets. a 5 star hotel worth the stay. Pool.",
-    "disliked": "",
-    "language": "en"
-   },
-   {
-    "date": "2026-10-21",
-    "source": "Verified booking guest",
-    "score": 10.0,
-    "travellerType": "couple",
-    "headline": "Lovely hotel; delightful staff",
-    "liked": "A truly lovely room with a great view. We had a wonderful stay.",
-    "disliked": "Nothing.",
     "language": "en"
    }
   ],
@@ -90543,55 +91041,6 @@
     "headline": "Excellent in Many Ways!",
     "liked": "We had a great stay here-beautiful hotel-excellent location- very helpful staff. We liked walking across the bridge to explore Brickell- some good shopping and restaurants. We had a lovely jr suite with a really large veranda- and enjoyed sitting out there-watching boats go by and looking at the downtown cityscape. The breakfast buffet at the hotel was a treat. Great variety and delicious food. We would love to retur…",
     "disliked": "",
-    "language": "en"
-   }
-  ],
-  "waterMentions": [],
-  "waterChecked": 2
- },
- "mandarin-oriental-milan": {
-  "fetched": "2026-12-01",
-  "provider": "LiteAPI (Nuitée)",
-  "reviewsInFeed": 267,
-  "quotes": [
-   {
-    "date": "2026-10-18",
-    "source": "Verified booking guest",
-    "score": 10.0,
-    "travellerType": "couple",
-    "headline": "",
-    "liked": "Breakfast is exceptional and the staff there are exceptional always exceeding our expectations.",
-    "disliked": "",
-    "language": "en"
-   },
-   {
-    "date": "2026-09-17",
-    "source": "Verified booking guest",
-    "score": 10.0,
-    "travellerType": "solo traveller",
-    "headline": "A league above a 5 star hotel!",
-    "liked": "Truly one of the most exceptional hotel experiences we have ever had! This was our first time staying at a Mandarin Oriental property and it exceeded all our expectations, so much so that it has created a benchmark for what a 5 star hotel should be for us. We came to Milan to celebrate my wifes birthday, and the staff were extremely accommodating with helping arrange a little surprise in the room. The attention to de…",
-    "disliked": "Nothing, for the first time ever i can truly say nothing. It was all perfect! I just wish we had more time to stay here!",
-    "language": "en"
-   },
-   {
-    "date": "2026-07-21",
-    "source": "Verified booking guest",
-    "score": 10.0,
-    "travellerType": "family with children",
-    "headline": "I will come back to the hotel again with my family.",
-    "liked": "The hospitality and the clean mess and the fantastic design of the rooms",
-    "disliked": "Nothing … if you can improve something that is the breakfast, especially the selection of food",
-    "language": "en"
-   },
-   {
-    "date": "2026-07-14",
-    "source": "Verified booking guest",
-    "score": 10.0,
-    "travellerType": "solo traveller",
-    "headline": "We had the most amazing stay. Very short but very sweet!!",
-    "liked": "The calm. The wonderful courtyard garden. And the staff really made it: they were exceptional. Going above and beyond.",
-    "disliked": "Loved every second.",
     "language": "en"
    }
   ],
@@ -123768,6 +124217,61 @@
   "waterMentions": [],
   "waterChecked": 2
  },
+ "side-design-hotel-hamburg": {
+  "fetched": "2026-12-03",
+  "provider": "LiteAPI (Nuitée)",
+  "reviewsInFeed": 2114,
+  "quotes": [
+   {
+    "date": "2026-11-20",
+    "source": "Verified booking guest",
+    "score": 10.0,
+    "travellerType": "family with children",
+    "headline": "",
+    "liked": "True 5☆ service. It houses the best meat eatery in Hamburg and a cool bar",
+    "disliked": "",
+    "language": "en"
+   },
+   {
+    "date": "2026-11-08",
+    "source": "Verified booking guest",
+    "score": 9.0,
+    "travellerType": "family with children",
+    "headline": "",
+    "liked": "Staff, the design, the location, the Meatery restaurant, the pool",
+    "disliked": "The steam bath wasn't working and the sauna was a bit small, everything else was great",
+    "language": "en"
+   },
+   {
+    "date": "2026-10-31",
+    "source": "Verified booking guest",
+    "score": 9.0,
+    "travellerType": "solo traveller",
+    "headline": "",
+    "liked": "nice rooms, great steakhouse within the hotel",
+    "disliked": "",
+    "language": "en"
+   },
+   {
+    "date": "2026-10-27",
+    "source": "Verified booking guest",
+    "score": 6.0,
+    "travellerType": "family with children",
+    "headline": "",
+    "liked": "Facility is comfortable and staff is very nice. The restaurant is very good. Location is central enough",
+    "disliked": "The bed was not comfortable, I woke up with back pain. The restaurent was good but overpriced",
+    "language": "en"
+   }
+  ],
+  "waterMentions": [
+   {
+    "date": "2026-10-09",
+    "source": "Verified booking guest",
+    "text": "Would have preferred an option of still and sparkling water and not just sparkling water ."
+   }
+  ],
+  "waterChecked": 2
+ },
  "siena-house": {
   "fetched": "2026-12-01",
   "provider": "LiteAPI (Nuitée)",
@@ -125439,6 +125943,61 @@
   "reviewsInFeed": 0,
   "quotes": [],
   "waterMentions": [],
+  "waterChecked": 2
+ },
+ "slebech-park-estate": {
+  "fetched": "2026-12-03",
+  "provider": "LiteAPI (Nuitée)",
+  "reviewsInFeed": 124,
+  "quotes": [
+   {
+    "date": "2025-09-28",
+    "source": "Verified booking guest",
+    "score": 10.0,
+    "travellerType": "family",
+    "headline": "",
+    "liked": "Peaceful, friendly - a great place to escape for a weekend. The grounds are lovely and great views of the Cleddau and countryside",
+    "disliked": "",
+    "language": "en"
+   },
+   {
+    "date": "2025-09-25",
+    "source": "Verified booking guest",
+    "score": 10.0,
+    "travellerType": "partner",
+    "headline": "",
+    "liked": "This was such a hidden gem of a find. Cannot wait to go back & stay a bit longer. Such a fabulous place & the staff are all welcoming & friendly.",
+    "disliked": "",
+    "language": "en"
+   },
+   {
+    "date": "2025-09-19",
+    "source": "Verified booking guest",
+    "score": 8.0,
+    "travellerType": "",
+    "headline": "",
+    "liked": "Good: comfortable bed, shower/bath, lovely environment. Poor: no heated towel rail, lack of vegetarian options, produce grown on site not used in restaurant.",
+    "disliked": "",
+    "language": "en"
+   },
+   {
+    "date": "2025-09-13",
+    "source": "Verified booking guest",
+    "score": 2.0,
+    "travellerType": "",
+    "headline": "",
+    "liked": "Arrived at the hotel and checked in. I then asked whether we needed to make a reservation for dinner that night, to be told then restaurant was closed due to staffing issues. As this hotel isn’t close by to any restaurants etc, it was rather inconvenient. I then asked whether there was a bar we could sit in to catch up on emails to which we were told the bar was also closed due to staffing issues. As we were being le…",
+    "disliked": "",
+    "language": "en"
+   }
+  ],
+  "waterMentions": [
+   {
+    "date": "2025-03-28",
+    "source": "Verified booking guest",
+    "text": "Only 1 bottle of water."
+   }
+  ],
   "waterChecked": 2
  },
  "sls-dubai-hotel-residences": {
@@ -130379,6 +130938,55 @@
   ],
   "waterChecked": 2
  },
+ "taj-cape-town-south-africa": {
+  "fetched": "2026-12-03",
+  "provider": "LiteAPI (Nuitée)",
+  "reviewsInFeed": 280,
+  "quotes": [
+   {
+    "date": "2026-11-24",
+    "source": "Verified booking guest",
+    "score": 9.0,
+    "travellerType": "couple",
+    "headline": "Big property-larger than expected which was clean, comfortable and I’d go back again",
+    "liked": "Central location, amazing breakfast and friendly staff",
+    "disliked": "Slight delay checking in but the hotel staff took me to the VIP lounge which was great",
+    "language": "en"
+   },
+   {
+    "date": "2026-11-19",
+    "source": "Verified booking guest",
+    "score": 10.0,
+    "travellerType": "couple",
+    "headline": "",
+    "liked": "Great location and the owner was kind and respectful",
+    "disliked": "",
+    "language": "en"
+   },
+   {
+    "date": "2026-11-11",
+    "source": "Verified booking guest",
+    "score": 10.0,
+    "travellerType": "couple",
+    "headline": "Absolutely Loved It! One Night Wasn't Nearly Enough!",
+    "liked": "What an absolutely wonderful experience! We loved every minute of our stay. There is something really special about this place. From the moment we arrived, we felt comfortable, relaxed and completely spoiled. The apartment is beautiful, luxurious and has such a lovely atmosphere. It was one of those stays where you genuinely wish you had booked a few more nights! Everything about our experience made our time in Cape …",
+    "disliked": "That we only booked one night! We honestly didn't want to leave. Next time we will definitely stay longer.",
+    "language": "en"
+   },
+   {
+    "date": "2026-10-28",
+    "source": "Verified booking guest",
+    "score": 9.0,
+    "travellerType": "couple",
+    "headline": "",
+    "liked": "Great location and large space. Small kitchenette so all you need. It is not expensive so you can't ask for more even though the room and furniture is a bit dated.",
+    "disliked": "",
+    "language": "en"
+   }
+  ],
+  "waterMentions": [],
+  "waterChecked": 2
+ },
  "taj-devi-ratn-resort-spa-jaipur": {
   "fetched": "2026-12-01",
   "provider": "LiteAPI (Nuitée)",
@@ -132436,6 +133044,35 @@
   ],
   "waterChecked": 2
  },
+ "the-barai": {
+  "fetched": "2026-12-03",
+  "provider": "LiteAPI (Nuitée)",
+  "reviewsInFeed": 13,
+  "quotes": [
+   {
+    "date": "2025-12-14",
+    "source": "Verified booking guest",
+    "score": 10.0,
+    "travellerType": "couple",
+    "headline": "Our stay at The Barai was the perfect romantic getaway.",
+    "liked": "staff were superb, the facilities excellent. We particularly liked the butler service by Mai and Bae Kao. Both were exceptional in their job.",
+    "disliked": "not sure",
+    "language": "en"
+   },
+   {
+    "date": "2024-10-14",
+    "source": "Verified booking guest",
+    "score": 10.0,
+    "travellerType": "couple",
+    "headline": "Excellent",
+    "liked": "Excellent service staff, peacefully place.",
+    "disliked": "None",
+    "language": "en"
+   }
+  ],
+  "waterMentions": [],
+  "waterChecked": 2
+ },
  "the-barcelona-edition": {
   "fetched": "2026-11-25",
   "provider": "LiteAPI (Nuitée)",
@@ -133330,55 +133967,6 @@
     "headline": "Luxurious Adult Getaway",
     "liked": "The staff was very attentive and welcoming. I loved the coffee in the room, the comfy robes and the luggage tags they gave us. The pool is especially beautiful. The room was luxurious and comfortable. Complimentary transportation to 7 falls and other nearby sites was also available.",
     "disliked": "The food we had was delicious but all the restaurants are very expensive. I would have loved to bring my kids and grandkids here in the future but the cost of food ($19.00 kids chicken fingers) makes it undoable.",
-    "language": "en"
-   }
-  ],
-  "waterMentions": [],
-  "waterChecked": 2
- },
- "the-burman-hotel": {
-  "fetched": "2026-11-29",
-  "provider": "LiteAPI (Nuitée)",
-  "reviewsInFeed": 7,
-  "quotes": [
-   {
-    "date": "2025-09-17",
-    "source": "Verified booking guest",
-    "score": 10.0,
-    "travellerType": "",
-    "headline": "Great hotel, fantastic staff.",
-    "liked": "Elegant hotel in a great location in the old town. Room not huge but large enough and very comfortable with every possible amenity. Great breakfast. Fantastic staff - very helpful and friendly. Great attention to detail. I would highly recommend this hotel.",
-    "disliked": "",
-    "language": "en"
-   },
-   {
-    "date": "2025-09-13",
-    "source": "Verified booking guest",
-    "score": 10.0,
-    "travellerType": "",
-    "headline": "",
-    "liked": "When we go back to Tallin we definitely will stay in this beautiful hotel again. Very happy. As it was only new there were a couple of hiccups but all was fabulous.",
-    "disliked": "",
-    "language": "en"
-   },
-   {
-    "date": "2025-08-29",
-    "source": "Verified booking guest",
-    "score": 10.0,
-    "travellerType": "",
-    "headline": "Perfect stay in every way",
-    "liked": "I can’t praise this hotel enough! It’s all in the details. Next level breakfast and the bakery brings a nice touch. Will only stay here from now on when in Tallinn, 10/10. The spa is very peaceful and great massages.",
-    "disliked": "",
-    "language": "en"
-   },
-   {
-    "date": "2025-07-28",
-    "source": "Verified booking guest",
-    "score": 10.0,
-    "travellerType": "",
-    "headline": "",
-    "liked": "The hotel is outstanding, refine and elegant. The rooms are comfortable and the staff is knowledgeable and helpful. Breakfast was over and above my expectations. The only thing they need to improve is in make is sustainable, there is many plastic waste when it come to shampoo and soap. Also my room didn’t have a full length mirror.",
-    "disliked": "",
     "language": "en"
    }
   ],
@@ -139359,6 +139947,55 @@
   "waterMentions": [],
   "waterChecked": 2
  },
+ "the-langley-a-luxury-collection-hotel-buckinghamshire": {
+  "fetched": "2026-12-03",
+  "provider": "LiteAPI (Nuitée)",
+  "reviewsInFeed": 160,
+  "quotes": [
+   {
+    "date": "2026-11-16",
+    "source": "Verified booking guest",
+    "score": 8.0,
+    "travellerType": "couple",
+    "headline": "",
+    "liked": "We absolutely loved our stay. We were there to celebrate a birthday, and the staff went out of their way to make it extra special. The spa and gym facilities were excellent, and the staff made us feel very welcome with their warm, engaging manner.",
+    "disliked": "When we arrived, we experienced a cold snap and the heating system wasn’t working properly. Although we had it turned up to full, the room didn’t warm up on the first night. Maintenance responded quickly the following day and looked into it, but the heating still didn’t improve, so we had to use an electric fan heater to supplement it.",
+    "language": "en"
+   },
+   {
+    "date": "2026-11-12",
+    "source": "Verified booking guest",
+    "score": 10.0,
+    "travellerType": "couple",
+    "headline": "Superb",
+    "liked": "Everything was elegant, staff were super friendly and accommodating, and the suite was also excellent.",
+    "disliked": "",
+    "language": "en"
+   },
+   {
+    "date": "2026-07-28",
+    "source": "Tripadvisor",
+    "score": 10.0,
+    "travellerType": "Family",
+    "headline": "Countryside Summer",
+    "liked": "A great place to scape away from the busy life. We enjoyed it a lot and the food is excellent. Children will enjoy it a lot. Pools were lovely and the animals area is super.",
+    "disliked": "",
+    "language": "en"
+   },
+   {
+    "date": "2026-07-18",
+    "source": "Tripadvisor",
+    "score": 6.0,
+    "travellerType": "Couples",
+    "headline": "Disappointing food and attention to detail. Lovely property",
+    "liked": "Our third stay - and whilst the hotel is undeniably one of our favourite breaks outside the city - the food remains disappointing and really just doesn't meet minimum expectations for anywhere of this calibre, and is particularly surprising given its association with the Wellesley where we have stayed a handful of times. I think given the cost of a stay here, the wine list could do with some serious refinement with f…",
+    "disliked": "",
+    "language": "en"
+   }
+  ],
+  "waterMentions": [],
+  "waterChecked": 2
+ },
  "the-largo": {
   "fetched": "2026-12-01",
   "provider": "LiteAPI (Nuitée)",
@@ -141576,55 +142213,6 @@
     "headline": "Too bad we only stayed 2 nights",
     "liked": "We were greeted immediately like we were old friends returning. The staff made us feel not just welcome but pampered... They even wrapped my cell phone charging cord every evening when my room was turned down!",
     "disliked": "Only stayed two nights!",
-    "language": "en"
-   }
-  ],
-  "waterMentions": [],
-  "waterChecked": 2
- },
- "the-middle-house-shanghai": {
-  "fetched": "2026-12-02",
-  "provider": "LiteAPI (Nuitée)",
-  "reviewsInFeed": 149,
-  "quotes": [
-   {
-    "date": "2026-10-29",
-    "source": "Verified booking guest",
-    "score": 10.0,
-    "travellerType": "couple",
-    "headline": "Great hotel in great location",
-    "liked": "Stunning hotel in great location",
-    "disliked": "We are still waiting for our funds to be returned. They over charge your credit card, for us by $2,000 and have not returned this yet, assuming this will come through shortly.",
-    "language": "en"
-   },
-   {
-    "date": "2026-06-03",
-    "source": "Verified booking guest",
-    "score": 10.0,
-    "travellerType": "family with children",
-    "headline": "Beautiful stay very good location",
-    "liked": "Everything",
-    "disliked": "I liked everything",
-    "language": "en"
-   },
-   {
-    "date": "2026-05-10",
-    "source": "Verified booking guest",
-    "score": 10.0,
-    "travellerType": "solo traveller",
-    "headline": "Luxury",
-    "liked": "Beautiful, central , clean",
-    "disliked": "Everything the space and attention to detail the robs were soo nice",
-    "language": "en"
-   },
-   {
-    "date": "2026-04-30",
-    "source": "Verified booking guest",
-    "score": 5.0,
-    "travellerType": "solo traveller",
-    "headline": "",
-    "liked": "The shampoo and conditioner are good. Hair very smooth after shower",
-    "disliked": "Bathroom is very dark, bed head is a tile. High risk bump head.",
     "language": "en"
    }
   ],
@@ -149858,6 +150446,14 @@
   ],
   "waterChecked": 2
  },
+ "the-shinmonzen-kyoto": {
+  "fetched": "2026-12-03",
+  "provider": "LiteAPI (Nuitée)",
+  "reviewsInFeed": 0,
+  "quotes": [],
+  "waterMentions": [],
+  "waterChecked": 2
+ },
  "the-shore-club-turks-and-caicos": {
   "fetched": "2026-11-27",
   "provider": "LiteAPI (Nuitée)",
@@ -154114,6 +154710,55 @@
     "headline": "Amazing property",
     "liked": "Location, the room, staff",
     "disliked": "",
+    "language": "en"
+   }
+  ],
+  "waterMentions": [],
+  "waterChecked": 2
+ },
+ "the-wellesley-knightsbridge-a-luxury-collection-hotel-london": {
+  "fetched": "2026-12-03",
+  "provider": "LiteAPI (Nuitée)",
+  "reviewsInFeed": 3605,
+  "quotes": [
+   {
+    "date": "2026-11-28",
+    "source": "Verified booking guest",
+    "score": 8.0,
+    "travellerType": "extended group",
+    "headline": "Good experience",
+    "liked": "Location. And cleanness",
+    "disliked": "I got room with defect in curtain but eventually the changed it for me",
+    "language": "en"
+   },
+   {
+    "date": "2026-11-27",
+    "source": "Verified booking guest",
+    "score": 7.0,
+    "travellerType": "family with children",
+    "headline": "The perfect location for London shopping and sights",
+    "liked": "The location is incredible! Situated next to Gucci and across from Dior - does it get much better tree r? Just a short walk to Sloane Square, where there are lovely French cafes and the start of the Kings Road. And a stone’s throw from Harrods. The PERFECT spot for some shopping and sightseeing.",
+    "disliked": "Rooms are a little dated and the hotel itself is mainly about the rooms rather than other facilities. The foyer is really just the desk and a small bar, but it wasn’t an issue for us as we were keen to make the most of London anyway. This likely made it much more affordable for the wonderful location.",
+    "language": "en"
+   },
+   {
+    "date": "2026-11-23",
+    "source": "Verified booking guest",
+    "score": 4.0,
+    "travellerType": "couple",
+    "headline": "Great location but didn’t live up to our expectations.",
+    "liked": "We’ve visited at the Millennium Hotel in Sloane St many times over the last 20 years but this time it was disappointing. Only one lift working so a lot of time standing around. Air conditioning in bedroom wasn’t working and the hotel overall was vey tired. There were no staff at the breakfast reception 2 out of the 3 days and our room had dirty wishes not taken away over 2 out of 3 days. The location is excellent but…",
+    "disliked": "We did get an email confirmation after the booking saying there was work being carried out at the hotel to refurbish the rooms. These were on the top floor working down.",
+    "language": "en"
+   },
+   {
+    "date": "2026-11-22",
+    "source": "Verified booking guest",
+    "score": 10.0,
+    "travellerType": "couple",
+    "headline": "Great rooms with freindly staff",
+    "liked": "This hotel is rare in London in that it has reasonably sized rooms. Most London hotels are tiny and very poor value, but the Millenium is better than most. The staff were friendly and helpful, the room was great, and the breakfast was better than most - a full buffet breakfast with cooked stuff, bread ham and cheese, fruits and yoghurt, cereals .... very good !",
+    "disliked": "The only thing I didn't like was the pillows - very hard and not matching the excellence of the rest of the hotel.",
     "language": "en"
    }
   ],
