@@ -405,3 +405,9 @@ Nothing paid (Tripadvisor, Google ratings) runs on a schedule. Those run only wh
 - Guest comments: 3,450 of 3,985 hotels. The 535 without mostly have no booking-partner (LiteAPI) id, the only free source. Google and Tripadvisor review text would be paid (needs Oliver OK).
 - Home score-first redesign mock-up: https://claude.ai/artifact/2Le698p26Y947MPNTg8Ky4 (New Home and a 3-screen welcome). Awaiting Oliver's verdict before building (it is OTA-able).
 - complete-hotels.yml re-run 13:03 (free) for the ~290 missing booking-guest scores. Supabase-backed, so the apps pick them up live.
+
+### 2026-12-03 14:05: Home score-first (OTA, iOS and Android)
+- TripHome order: search, NearbyTopCard (detailed hotels only), ScoreOfTheDay (new components/ScoreOfTheDay.tsx: picks daily from 2+-source hotels at 90%+ with awards or our stay; rows for guests, critics, our stay), Top StayOdds right now (moved up from the bottom, bigger %), then AndroidTripHero (moved down from first), tips, circles, trip and YouTube cards.
+- hasDetailedScore(h): verifiedGuest.licensed.sources >= 2 plus a photo. Every score on Home is filtered by it.
+- Android: ScoreOfTheDay uses a Material You tonal surface (#FFF1EA light / #2E2420 dark), 28dp radius, no shadow, ripple, system font. iOS: white card with a soft shadow.
+- Website homepage has no equivalent sections (static compare page), so no change there.
