@@ -436,3 +436,8 @@ Nothing paid (Tripadvisor, Google ratings) runs on a schedule. Those run only wh
 - Home: chips marginTop 8, near-you title is now "Near you" (one line, auto-shrink), Alerts button label shortened, demo banner one short line.
 - Canvas artboards HomeA/B/C use real photos (Reykjavik EDITION trip hero with countdown and trip score ring, Capella Ubud score of the day, Hotel 41 / Artist Residence / Egerton near you). Awaiting Oliver pick.
 - Next build N8: Live Activity compact island on the Duo. compactLeading = icon only; compactTrailing = Text(timerInterval:countsDown) monospaced with minimumScaleFactor and lineLimit(1) (now Text(style:.relative), which truncates to "1 hr, 29...").
+
+### 2026-12-03 18:25: update-ready banner + build rule
+- RULE: every new EAS build is made from the latest parity commit, so it carries every OTA design change to date. Before each build, confirm ota.txt's last entry is in the commit being built.
+- components/UpdateReadyBanner.tsx (in app/_layout): expo-updates useUpdates().isUpdatePending shows "A newer StayOdds is ready / Restart" (Updates.reloadAsync). Also checkForUpdateAsync + fetchUpdateAsync on resume, at most every 30 min. Allowed by both stores (JS/asset updates, user-initiated restart).
+- Guide troubleshooting line explains it.
