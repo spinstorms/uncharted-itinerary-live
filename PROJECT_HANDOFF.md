@@ -385,3 +385,8 @@ Nothing paid (Tripadvisor, Google ratings) runs on a schedule. Those run only wh
 - New workflow fill-missing-ratings.yml (paid, run only with approval). Two runs: Tripadvisor 1,550 calls, +897 hotels (now 2,985 of 3,985; the remaining ~1,000 were searched with no confident match). Google 1,582 calls, +1,524 (now 3,951; the 29 without a rating have no Google reviews, and 10 have no place id).
 - The app keeps its own copies of tripadvisor.json, google-ratings.json and guest-ranks.json in stayscore-app/assets/data. They had been stale since 1 Dec, which is why Fairmont Windsor Park showed no Tripadvisor score. Refreshed via OTA. TODO: automate copying these into the app (they only change on ratings runs).
 - Site: "About the app" and "User guide" buttons in the homepage app box, plus app and guide links in the mobile menu and footer.
+
+### 2026-12-03 11:40: next-build additions
+- N6: Watch complications with real photos. The accessoryRectangular complication shows the hotel or trip photo (the same transferred thumbnails as N1) behind the score and countdown, using widgetAccentedRenderingMode(.fullColor) on the image. Full colour in the Smart Stack and on colourful faces; Apple tints it on single-colour faces.
+- Store: new screenshots promo-artwork/final-v2/* plus header and search art (make_store_shots.py, make_header_v2.py in stayscore-app) go on the next version. Header and search can be submitted to the Asset Library separately.
+- Tripadvisor: fetch_tripadvisor.py exits unless TRIPADVISOR_PAID_OK=yes. Workflows set it only when the tripadvisor_ok box is ticked, which needs Oliver OK for that run (monthly refresh or new hotels).
