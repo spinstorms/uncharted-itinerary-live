@@ -113,6 +113,11 @@ def main() -> int:
     ap.add_argument("--only", default="", help="comma-separated hotel ids: check just these hotels")
     args = ap.parse_args()
     only = {x.strip() for x in args.only.split(",") if x.strip()}
+    # 3 Dec 2026: Oliver said no more paid Tripadvisor calls. Blocked here so no workflow can spend money on it.
+    # Lift only on Oliver's explicit say-so, by setting TRIPADVISOR_PAID_OK=yes for that one run.
+    if os.environ.get("TRIPADVISOR_PAID_OK", "").strip().lower() != "yes":
+        print("Tripadvisor: paid calls are switched off (Oliver, 3 Dec 2026) - skipped, existing ratings kept")
+        return 0
     key = os.environ.get("TRIPADVISOR_API_KEY", "").strip()
     if not key:
         print("Tripadvisor: no TRIPADVISOR_API_KEY secret yet - skipped")
