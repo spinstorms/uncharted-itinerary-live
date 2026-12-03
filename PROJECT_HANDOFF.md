@@ -430,3 +430,9 @@ Nothing paid (Tripadvisor, Google ratings) runs on a schedule. Those run only wh
 - lib/demoTrip.ts: SHOWCASE_DEMO_META adds example flights to trip_showcase_asia_maldives (TG917 LHR-BKK 9 Jul 2027, TG431 BKK-DPS, fast boat, IW 1830 LOP-LBJ, SQ 949 LBJ-MLE, EK 653 MLE-LHR; notes "Demo flight: example times"). Applied once in the TripsBuilderScreen meta load, only if that trip has no transport. LBJ airport added.
 - They NEVER use Aviationstack: fetchLiveFlight returns null for demo flight+date keys, LegEditorSheet findRoute skips demo legs, and they are in 2027 anyway (the server only answers from 8h before departure).
 - scheduleDemoLiveOnce() in app/_layout: ~10s into the first session (app active), starts a DEMO flight Live Activity (iOS, statusLabel DEMO, 90 min countdown) or the Android countdown notification. Key stayodds_demo_live_v1. DemoLiveBanner on Home shows while it runs, with End.
+
+### 2026-12-03 17:45: draggable flip clock, spacing fixes (OTA); Home versions A/B/C on canvas; N8 Dynamic Island
+- FlipClock: PanResponder drag (6px threshold so taps still work), offset clamped and stored in stayodds_flipclock_offset_v1.
+- Home: chips marginTop 8, near-you title is now "Near you" (one line, auto-shrink), Alerts button label shortened, demo banner one short line.
+- Canvas artboards HomeA/B/C use real photos (Reykjavik EDITION trip hero with countdown and trip score ring, Capella Ubud score of the day, Hotel 41 / Artist Residence / Egerton near you). Awaiting Oliver pick.
+- Next build N8: Live Activity compact island on the Duo. compactLeading = icon only; compactTrailing = Text(timerInterval:countsDown) monospaced with minimumScaleFactor and lineLimit(1) (now Text(style:.relative), which truncates to "1 hr, 29...").
