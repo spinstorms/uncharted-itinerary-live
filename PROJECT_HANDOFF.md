@@ -359,3 +359,9 @@ Nothing paid (Tripadvisor, Google ratings) runs on a schedule. Those run only wh
 - What's New for 1.2.0 is written in all 13 languages in store.config.json and pushed through EAS Metadata.
 - Android 1.2.0 (5) was submitted to Play **internal testing** at 00:42. It didn't auto-submit, so I used the new workflow `.github/workflows/eas-submit.yml`, which submits an existing build id with no rebuild. Run it with `--ref app-duo-foldables-and-website-parity`, because main's app.json lacks the project id. Play production still needs 12 testers for 14 days.
 - OTA refresh at 00:47 (iOS and Android) covers build 29.
+
+### 2026-12-03 01:05: next build list (after Oliver tests 1.2.0 (29)), all native, so no OTA possible
+- N1: Watch trip cards fall back to widget_maldives.jpg (StayOddsWatchApp.swift ~line 193: only maldives, bali, bora_bora and seychelles artwork exists). Send each trip's hotel thumbnail to the Watch (WCSession transferFile, small JPEG) and fall back to a plain dark card.
+- N2: The Watch Flight Timer is local only. Make Start also message the phone (WCSession) to start the iOS flight Live Activity with the plane progressing.
+- N3: Watch complications use containerBackground(.clear). Give them a dark brand background for the Smart Stack. On watch faces Apple never shows a background, so that's normal.
+- N4: Add a Handoff userActivity on the Watch trip detail (hotels already have one). A Watch app can't open the iPhone app by itself.
