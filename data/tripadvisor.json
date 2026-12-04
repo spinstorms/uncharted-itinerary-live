@@ -4485,6 +4485,18 @@
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
   },
+  "boutique-hotel-puglia-paragon-700-boutique-hotel-spa": {
+   "locationId": 20396869,
+   "name": "PARAGON 700 BOUTIQUE HOTEL & SPA",
+   "rating": 4.2,
+   "reviewCount": 155,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g642178-d20396869-Reviews-Paragon_700_Boutique_Hotel_Spa-Ostuni_Province_of_Brindisi_Puglia.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "boutique-hotel-restaurant-krone-regensberg": {
    "locationId": 9794880,
    "name": "Hotel Restaurant Krone Regensberg",
@@ -6649,6 +6661,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g196679-d27430118-Reviews-Chateau_De_Theoule_Hotel_&_Spa-Théoule_sur_Mer_French_Riviera__Cote_d_Azur.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-01"
+  },
+  "chateau-de-valmer": {
+   "locationId": 262076,
+   "name": "CHATEAU DE VALMER",
+   "rating": 4.6,
+   "reviewCount": 440,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g196676-d262076-Reviews-Chateau_de_Valmer-La_Croix_Valmer_French_Riviera_Cote_d_Azur_Provence_Alpes_Cote_d_Azur.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "chateau-de-vault-de-lugny": {
    "locationId": 219790,
@@ -13520,6 +13544,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "guarda-golf-hotel-residences": {
+   "locationId": 1590856,
+   "name": "Guarda Golf Hotel & Residences",
+   "rating": 4.9,
+   "reviewCount": 291,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g198810-d1590856-Reviews-Guarda_Golf_Hotel_Residences-Crans_Montana_Canton_of_Valais_Swiss_Alps.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "gut-steinbach-hotel-chalets-spa": {
    "locationId": 654844,
    "name": "Relais & Chateaux Gut Steinbach Hotel Und Chalets",
@@ -13542,6 +13578,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g1163125-d543607-Reviews-GweGwe_Beach_Lodge-Mkambati_Nature_Reserve_Eastern_Cape.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-01"
+  },
+  "gyp-sea-saint-barth": {
+   "locationId": 10683271,
+   "name": "Gyp Sea Hotel & Beach Houses",
+   "rating": 4.9,
+   "reviewCount": 313,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g1797236-d10683271-Reviews-Gyp_Sea_Hotel_Beach_Houses-Colombier_St_Barthelemy.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "h10-atlantic-sunset-tenerife": {
    "locationId": 15327583,
@@ -16391,6 +16439,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g60864-d249682-Reviews-Hotel_Saint_Vincent-New_Orleans_Louisiana.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-01"
+  },
+  "hotel-sainte-victoire-vauvenargues": {
+   "locationId": 17759215,
+   "name": "HOTEL SAINTE VICTOIRE",
+   "rating": 4.7,
+   "reviewCount": 112,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g644140-d17759215-Reviews-Hotel_Sainte_Victoire-Vauvenargues_Aix_en_Provence_Bouches_du_Rhone_Provence_Alpes_Co.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "hotel-san-cristobal": {
    "locationId": 12140040,
@@ -19392,6 +19452,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g1108624-d1823339-Reviews-La_Co(o)rniche-Pyla_sur_Mer_Gironde.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-03"
+  },
+  "la-dimora-hotel-spa": {
+   "locationId": 664528,
+   "name": "LA DIMORA",
+   "rating": 4.7,
+   "reviewCount": 406,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g661423-d664528-Reviews-La_Dimora-Oletta_Haute_Corse_Corsica.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "la-fantaisie": {
    "locationId": 25456624,
@@ -25309,6 +25381,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g147367-d15517223-Reviews-Palm_Heights-Seven_Mile_Beach_Grand_Cayman.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "palm-house": {
+   "locationId": 31732701,
+   "name": "PALM HOUSE",
+   "rating": 4.7,
+   "reviewCount": 98,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g34530-d31732701-Reviews-Palm_House-Palm_Beach_Florida.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "palma-riad": {
    "locationId": 23674311,
@@ -32597,6 +32681,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "the-brando": {
+   "locationId": 6883544,
+   "name": "THE BRANDO",
+   "rating": 4.8,
+   "reviewCount": 448,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g1888299-d6883544-Reviews-The_Brando-Arue_Tahiti_Society_Islands.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "the-breakers-palm-beach": {
    "locationId": 87501,
    "name": "The Breakers Palm Beach",
@@ -34236,6 +34332,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g2648678-d15612428-Reviews-The_Lodge_at_Blue_Sky_Auberge_Collection-Wanship_Wasatch_Range.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-03"
+  },
+  "the-lodge-at-blue-sky-auberge-resorts-collection": {
+   "locationId": 15612428,
+   "name": "THE LODGE AT BLUE SKY, AUBERGE COLLECTION",
+   "rating": 4.9,
+   "reviewCount": 299,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g2648678-d15612428-Reviews-The_Lodge_at_Blue_Sky_Auberge_Collection-Wanship_Utah.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "the-lodge-at-bow-lake": {
    "locationId": 482452,
@@ -40761,7 +40869,6 @@
   "boca-de-agua-bacalar": "2026-12-01",
   "boen-gard": "2026-12-01",
   "boheme-mykonos-town": "2026-12-01",
-  "boutique-hotel-puglia-paragon-700-boutique-hotel-spa": "2026-12-02",
   "bulgari-hotel-beijing": "2026-11-25",
   "camissa-house": "2026-12-03",
   "cap-menorca": "2026-12-01",
@@ -40770,7 +40877,6 @@
   "castle-elvira": "2026-12-03",
   "cavas-wine-lodge": "2026-12-03",
   "chalet-sofija": "2026-12-01",
-  "chateau-de-valmer": "2026-12-01",
   "chateau-du-palanquey": "2026-12-01",
   "cheval-blanc-randheli": "2026-11-25",
   "chiva-som-hua-hin": "2026-12-01",
@@ -40826,9 +40932,7 @@
   "grand-park-hotel-rovinj-by-maistra-collection": "2026-12-01",
   "grand-velas-boutique-los-cabos": "2026-11-25",
   "grau-roig-andorra": "2026-12-01",
-  "guarda-golf-hotel-residences": "2026-12-01",
   "guild-house-philadelphia": "2026-12-01",
-  "gyp-sea-saint-barth": "2026-12-01",
   "hacienda-vison-hotel": "2026-12-01",
   "hakone-gora-karaku": "2026-12-01",
   "heights-melasti-bali": "2026-11-25",
@@ -40853,7 +40957,6 @@
   "hotel-petit-bois": "2026-12-01",
   "hotel-restaurant-origines-par-adrien-descouls": "2026-12-01",
   "hotel-restaurant-spa-torkel": "2026-12-01",
-  "hotel-sainte-victoire-vauvenargues": "2026-12-01",
   "hotel-sevilla": "2026-12-01",
   "hotel-weisses-roessl": "2026-12-03",
   "iniala-harbour-house": "2026-12-03",
@@ -40880,7 +40983,6 @@
   "ksar-char-bagh": "2026-12-03",
   "kuda-villingili-maldives": "2026-11-25",
   "kudadoo-maldives": "2026-11-25",
-  "la-dimora-hotel-spa": "2026-12-01",
   "la-nauve": "2026-12-03",
   "la-reserve-knokke-heist": "2026-12-01",
   "lagacio-hotel-mountain-residence": "2026-12-03",
@@ -40930,7 +41032,6 @@
   "palazzo-portinari-salviati-residenza-depoca": "2026-11-25",
   "palazzo-roma": "2026-12-03",
   "palazzo-talia": "2026-11-25",
-  "palm-house": "2026-12-03",
   "penmaenuchaf": "2026-12-03",
   "pickering-house-inn": "2026-12-02",
   "posada-del-angel": "2026-12-03",
@@ -40995,7 +41096,6 @@
   "the-andros-boutique-hotel": "2026-12-03",
   "the-ashbee-hotel": "2026-12-03",
   "the-blonde-hedgehog": "2026-12-03",
-  "the-brando": "2026-11-25",
   "the-brant": "2026-12-03",
   "the-breakers": "2026-11-25",
   "the-carlton-milan-a-rocco-forte-hotel": "2026-11-25",
@@ -41011,7 +41111,6 @@
   "the-largo": "2026-12-03",
   "the-lincoln-hotel": "2026-12-03",
   "the-lindis-ahuriri": "2026-11-25",
-  "the-lodge-at-blue-sky-auberge-resorts-collection": "2026-11-25",
   "the-lodge-on-little-st-simons-island": "2026-12-02",
   "the-lodge-spa-at-brush-creek-ranch": "2026-12-02",
   "the-londoner-hotel-macau": "2026-12-03",

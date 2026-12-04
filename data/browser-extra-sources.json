@@ -2770,6 +2770,44 @@
    "type": "critic"
   }
  ],
+ "hotel-barriere-le-fouquet-s": [
+  {
+   "source": "The Telegraph",
+   "score": 9,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/europe/france/paris/hotels/hotel-barriere-le-fouquets-paris/",
+   "checked": "2026-12-04",
+   "byline": "Rooksana Hossenally",
+   "type": "critic"
+  },
+  {
+   "source": "Forbes Travel Guide",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.forbestravelguide.com/hotels/paris-france/hotel-barriere-le-fouquets-paris",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/paris/fouquets-paris",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.2,
+   "scale": 10,
+   "reviews": 404,
+   "url": "https://www.booking.com/hotel/fr/fouquet-s-barriere-paris.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
  "hotel-bel-air-la": [
   {
    "source": "Condé Nast Traveler",
@@ -2832,6 +2870,33 @@
    "scale": 10,
    "reviews": 114,
    "url": "https://www.booking.com/hotel/us/bennett-charleston.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
+ "hotel-bo": [
+  {
+   "source": "Expedia",
+   "score": 9.8,
+   "scale": 10,
+   "reviews": 313,
+   "url": "https://www.expedia.com/San-Cristobal-De-Las-Casas-Hotels-Hotel-Bo.h5224980.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/mexico/s--cristobal-de-las-casas/hotel-bo--san-cristo-bal-de-las-casas",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 180,
+   "url": "https://www.booking.com/hotel/mx/bo.en-gb.html",
    "checked": "2026-12-04"
   }
  ],
@@ -5287,6 +5352,25 @@
    "type": "critic"
   }
  ],
+ "santa-caterina": [
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/italy/pontone/hotel-santa-caterina-amalfi",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 207,
+   "url": "https://www.booking.com/hotel/it/santa-caterina-amalfi.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
  "santa-teresa-rio-mgallery": [
   {
    "source": "Condé Nast Traveler",
@@ -5402,6 +5486,34 @@
    "type": "critic"
   }
  ],
+ "sextantio": [
+  {
+   "source": "The Telegraph",
+   "score": 8,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/europe/italy/hotels/sextantio-albergo-diffuso-hotel/",
+   "checked": "2026-12-04",
+   "byline": "Anna Lebedeva",
+   "type": "critic"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.2,
+   "scale": 10,
+   "reviews": 155,
+   "url": "https://www.expedia.co.uk/Santo-Stefano-Di-Sessanio-Hotels-Sextantio-Albergo-Diffuso.h3624005.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.2,
+   "scale": 10,
+   "reviews": 384,
+   "url": "https://www.booking.com/hotel/it/sextantio-albergo-diffuso.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
  "shirvan-jeddah-autograph-collection": [
   {
    "source": "Expedia",
@@ -5473,6 +5585,35 @@
    "scale": 10,
    "reviews": 102,
    "url": "https://www.expedia.co.uk/Pecatu-Hotels-Six-Senses-Uluwatu.h23617666.Hotel-Information",
+   "checked": "2026-12-04"
+  }
+ ],
+ "six-senses-zighy-bay": [
+  {
+   "source": "The Telegraph",
+   "score": 9,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/middle-east/oman/hotels/six-senses-zighy-bay-hotel/",
+   "checked": "2026-12-04",
+   "byline": "Harriet Jones",
+   "type": "critic"
+  },
+  {
+   "source": "Condé Nast Traveller",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntravellerme.com/hotels/dibba/six-senses-zighy-bay-review",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 281,
+   "url": "https://www.booking.com/hotel/om/six-senses-hideaway-zighy-bay.en-gb.html",
    "checked": "2026-12-04"
   }
  ],
@@ -5643,6 +5784,33 @@
    "scale": 10,
    "reviews": 126,
    "url": "https://www.booking.com/hotel/de/spa-and-gold-hotel-weimarer-land.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
+ "spa-resort-bachmair-weiach": [
+  {
+   "source": "Booking.com",
+   "score": 9,
+   "scale": 10,
+   "reviews": 754,
+   "url": "https://www.booking.com/hotel/de/bachmair-weissach.en-gb.html",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Condé Nast Traveller",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveller.com/hotels/kreuth/spa-and-resort-bachmair-weissach-tegernsee",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 180,
+   "url": "https://www.expedia.com/Kreuth-Hotels-Spa-Resort-Bachmair-Weissach.h4852351.Hotel-Information",
    "checked": "2026-12-04"
   }
  ],
