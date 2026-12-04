@@ -1230,6 +1230,18 @@
    "status": "OPEN",
    "fetched": "2026-11-27"
   },
+  "amanemu-ise-shima": {
+   "locationId": 9776409,
+   "name": "AMANEMU",
+   "rating": 4.2,
+   "reviewCount": 179,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g1019679-d9776409-Reviews-Amanemu-Shima_Mie_Prefecture_Tokai_Chubu.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "amanera-dominican-republic": {
    "locationId": 8658327,
    "name": "Amanera",
@@ -7789,6 +7801,18 @@
    "status": "OPEN",
    "fetched": "2026-12-01"
   },
+  "cristine-bedfor-mahon": {
+   "locationId": 23283436,
+   "name": "CRISTINE BEDFOR",
+   "rating": 4.6,
+   "reviewCount": 67,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g642211-d23283436-Reviews-Cristine_Bedfor-Mao_Menorca_Balearic_Islands.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "critabianca": {
    "locationId": 10311378,
    "name": "Critabianca - Masseria in Salento",
@@ -8304,6 +8328,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g32847-d119389-Reviews-Dive_Palm_Springs-Palm_Springs_Greater_Palm_Springs.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-01"
+  },
+  "do-co-hotel-munich": {
+   "locationId": 23322460,
+   "name": "DO & CO HOTEL MÜNCHEN",
+   "rating": 4.7,
+   "reviewCount": 175,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g187309-d23322460-Reviews-DO_CO_Hotel_Munchen-Munich_Upper_Bavaria_Bavaria.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "do-co-hotel-vienna": {
    "locationId": 607878,
@@ -9927,6 +9963,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g608734-d280770-Reviews-Falsled_Kro-Millinge_Assens.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-01"
+  },
+  "family-nature-resort-moar-gut": {
+   "locationId": 1868331,
+   "name": "FAMILIEN NATUR RESORT MOAR GUT",
+   "rating": 4.8,
+   "reviewCount": 227,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g808078-d1868331-Reviews-Familien_Natur_Resort_Moar_Gut-Grossarl_Austrian_Alps.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "faraway-martha-s-vineyard": {
    "locationId": 115118,
@@ -13849,6 +13897,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "hotel-awa": {
+   "locationId": 10630380,
+   "name": "HOTEL AWA",
+   "rating": 4.6,
+   "reviewCount": 417,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g294299-d10630380-Reviews-Hotel_Awa-Puerto_Varas_Los_Lagos_Region.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "hotel-b": {
    "locationId": 4258724,
    "name": "HOTEL B",
@@ -14119,6 +14179,18 @@
    "ranking": null,
    "awards": [],
    "url": "https://www.tripadvisor.co.uk/Hotel_Review-g33052-d84331-Reviews-Hotel_Casa_Del_Mar-Santa_Monica_California.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "hotel-casa-real-vina-santa-rita": {
+   "locationId": 630235,
+   "name": "Casa Real Hotel at Santa Rita Vineyards",
+   "rating": 4.8,
+   "reviewCount": 184,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g1646581-d630235-Reviews-Casa_Real_Hotel_at_Santa_Rita_Vineyards-Alto_Jahuel_Santiago_Metropolitan_Region.html",
    "status": "OPEN",
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
@@ -14965,6 +15037,18 @@
    "ranking": null,
    "awards": [],
    "url": "https://www.tripadvisor.co.uk/Hotel_Review-g294480-d23738023-Reviews-Hotel_La_Compania_Casco_Antiguo-Panama_City_Panama_Province.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "hotel-la-perla": {
+   "locationId": 233138,
+   "name": "HOTEL LA PERLA",
+   "rating": 4.8,
+   "reviewCount": 733,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g194746-d233138-Reviews-Hotel_La_Perla-Corvara_in_Badia_Province_of_South_Tyrol_Trentino_Alto_Adige.html",
    "status": "OPEN",
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
@@ -20165,6 +20249,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "little-palm-island-florida-keys": {
+   "locationId": 113467,
+   "name": "LITTLE PALM ISLAND",
+   "rating": 4.6,
+   "reviewCount": 1386,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g34393-d113467-Reviews-Little_Palm_Island-Little_Torch_Key_Lower_Keys_Florida_Keys_Florida.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "lizard-island-resort": {
    "locationId": 258042,
    "name": "Lizard Island Resort",
@@ -24527,6 +24623,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g312578-d562891-Reviews-Park_Hyatt_Johannesburg-Johannesburg_Greater_Johannesburg.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-01"
+  },
+  "park-hyatt-kuala-lumpur": {
+   "locationId": 26731851,
+   "name": "PARK HYATT KUALA LUMPUR",
+   "rating": 4.7,
+   "reviewCount": 370,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g298570-d26731851-Reviews-Park_Hyatt_Kuala_Lumpur-Kuala_Lumpur_Wilayah_Persekutuan.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "park-hyatt-kyoto": {
    "locationId": 17637198,
@@ -37343,6 +37451,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "villa-des-orangers-relais-chateaux": {
+   "locationId": 304183,
+   "name": "VILLA DES ORANGERS",
+   "rating": 4.9,
+   "reviewCount": 1014,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g293734-d304183-Reviews-Villa_Des_Orangers-Marrakech_Marrakech_Safi.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "villa-des-pres": {
    "locationId": 27082994,
    "name": "Villa-des-Prés",
@@ -37574,6 +37694,18 @@
    "ranking": null,
    "awards": [],
    "url": "https://www.tripadvisor.co.uk/Hotel_Review-g187896-d246667-Reviews-Belmond_Villa_San_Michele-Fiesole_Tuscany.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "villa-sant-andrea-a-belmond-hotel-taormina-mare": {
+   "locationId": 239201,
+   "name": "Villa Sant'Andrea, A Belmond Hotel, Taormina Mare",
+   "rating": 4.8,
+   "reviewCount": 1072,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g1183006-d239201-Reviews-Villa_Sant_Andrea_A_Belmond_Hotel_Taormina_Mare-Mazzaro_Taormina_Province_of_Messina_S.html",
    "status": "OPEN",
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
@@ -39049,7 +39181,6 @@
   "alpine-falls-ranch": "2026-11-25",
   "aluka-bingin": "2026-12-03",
   "aman-summer-palace-beijing": "2026-11-27",
-  "amanemu-ise-shima": "2026-11-25",
   "amankora-bhutan": "2026-11-25",
   "amanruya-bodrum": "2026-11-25",
   "amanyara-turks-caicos": "2026-11-25",
@@ -39135,7 +39266,6 @@
   "cottar-s-1920s-camp": "2026-11-29",
   "courtyard-by-marriott-chiang-mai": "2026-12-02",
   "coverley-villa-est-round-hill-hotel-and-villas": "2026-12-02",
-  "cristine-bedfor-mahon": "2026-12-01",
   "dar-tantora-the-house-hotel": "2026-12-01",
   "das-achental-resort": "2026-11-25",
   "dasposthotel": "2026-12-01",
@@ -39143,7 +39273,6 @@
   "denis-private-island-seychelles": "2026-12-01",
   "deplar-farm-iceland": "2026-11-25",
   "deqin-meri-poodom": "2026-12-01",
-  "do-co-hotel-munich": "2026-12-01",
   "dolkhar-ladakh": "2026-12-01",
   "domaine-de-murtoli-l-hotel-de-la-ferme": "2026-12-01",
   "dreamers-bnb": "2026-12-01",
@@ -39166,7 +39295,6 @@
   "esplanade-saarbrucken": "2026-12-01",
   "estancia-vik-jose-ignacio": "2026-11-29",
   "etereo-auberge-riviera-maya": "2026-11-25",
-  "family-nature-resort-moar-gut": "2026-11-25",
   "finca-la-donaira": "2026-12-01",
   "forest-side-hotel": "2026-12-01",
   "fouquets-saint-barth": "2026-11-29",
@@ -39207,14 +39335,12 @@
   "hotel-albatross": "2026-11-29",
   "hotel-alpenkonig": "2026-12-01",
   "hotel-amade-chateau": "2026-12-02",
-  "hotel-awa": "2026-12-01",
   "hotel-barriere-fouquets-new-york": "2026-11-25",
   "hotel-barriere-les-neiges": "2026-12-02",
   "hotel-biaclyn-hakodate": "2026-12-01",
   "hotel-burg": "2026-12-01",
   "hotel-can-ferrereta": "2026-12-01",
   "hotel-casa-legado": "2026-12-01",
-  "hotel-casa-real-vina-santa-rita": "2026-12-01",
   "hotel-del-parque": "2026-12-03",
   "hotel-des-berges": "2026-12-01",
   "hotel-el-vicenc-de-la-mar-adults-only-12": "2026-12-02",
@@ -39224,7 +39350,6 @@
   "hotel-henrietta": "2026-12-01",
   "hotel-irada-pune-wine-country": "2026-12-01",
   "hotel-jackson": "2026-12-01",
-  "hotel-la-perla": "2026-12-03",
   "hotel-le-coucou": "2026-12-02",
   "hotel-le-toiny": "2026-12-02",
   "hotel-lou-pinet-saint-tropez": "2026-12-02",
@@ -39299,7 +39424,6 @@
   "lilly-lindenberg": "2026-12-01",
   "limestone-santorini": "2026-12-01",
   "lion-sands-game-reserve": "2026-11-29",
-  "little-palm-island-florida-keys": "2026-11-25",
   "longueville-manor-hotel-and-restaurant": "2026-12-03",
   "lovella-negra-mountain": "2026-12-03",
   "lumiere-with-inspirato": "2026-12-02",
@@ -39342,7 +39466,6 @@
   "palazzo-talia": "2026-11-25",
   "pale-hall-hotel": "2026-12-03",
   "palm-house": "2026-12-03",
-  "park-hyatt-kuala-lumpur": "2026-11-25",
   "patina-maldives": "2026-11-25",
   "penmaenuchaf": "2026-12-03",
   "pickering-house-inn": "2026-12-02",
@@ -39491,7 +39614,6 @@
   "verno-house": "2026-12-03",
   "version-maquis-citadelle": "2026-12-01",
   "vestige-son-ermita": "2026-12-01",
-  "villa-des-orangers-relais-chateaux": "2026-12-03",
   "villa-eden-the-private-retreat": "2026-11-25",
   "villa-fontelunga": "2026-12-03",
   "villa-julius-a-emma-luxury-boutique-retreat": "2026-12-03",

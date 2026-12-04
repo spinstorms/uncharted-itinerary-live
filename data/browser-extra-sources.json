@@ -1157,6 +1157,16 @@
    "checked": "2026-12-04"
   }
  ],
+ "crockfords-hotel-resorts-world-genting-malaysia": [
+  {
+   "source": "Booking.com",
+   "score": 8.2,
+   "scale": 10,
+   "reviews": 177,
+   "url": "https://www.booking.com/hotel/my/resorts-world-genting-crockfords.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
  "daios-cove-crete": [
   {
    "source": "Condé Nast Traveller",
@@ -1268,6 +1278,34 @@
    "scale": 10,
    "reviews": 1002,
    "url": "https://www.expedia.co.uk/Bruges-Hotels-Dukes-Palace-By-Dukes-Hotel-Collection.h1853344.Hotel-Information",
+   "checked": "2026-12-04"
+  }
+ ],
+ "dwarikas-sanctuary": [
+  {
+   "source": "Booking.com",
+   "score": 9.3,
+   "scale": 10,
+   "reviews": 69,
+   "url": "https://www.booking.com/hotel/np/dwarika-39-s-resort-dhulikhel.en-gb.html",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "The Telegraph",
+   "score": 8,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/asia/nepal/hotels/dwarikas-sanctuary-dhulikhel-hotel/",
+   "checked": "2026-12-04",
+   "byline": "Tom Vater",
+   "type": "critic"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.6,
+   "scale": 10,
+   "reviews": 49,
+   "url": "https://www.expedia.com.au/Dhulikhel-Hotels-Dwarikas-Sanctuary-A-Himalayan-Wellness-Retreat.h6538600.Hotel-Information",
    "checked": "2026-12-04"
   }
  ],
@@ -2570,6 +2608,16 @@
    "checked": "2026-12-04"
   }
  ],
+ "hyatt-zilara-riviera-maya-adults-only-all-inclusive": [
+  {
+   "source": "Booking.com",
+   "score": 8.4,
+   "scale": 10,
+   "reviews": 298,
+   "url": "https://www.booking.com/hotel/mx/hyatt-zilara-riviera-maya.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
  "hyatt-zilara-rose-hall-adults-only-all-inclusive": [
   {
    "source": "Expedia",
@@ -3020,6 +3068,34 @@
    "scale": 10,
    "reviews": 35,
    "url": "https://www.expedia.co.uk/Phu-Cat-Hotels-MAIA-RESORT-QUY-NHON.h54012506.Hotel-Information",
+   "checked": "2026-12-04"
+  }
+ ],
+ "maison-albar-limperator": [
+  {
+   "source": "The Telegraph",
+   "score": 9,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/europe/france/languedoc-roussillon/nimes/hotels/maison-albar-l-imperator-hotel/",
+   "checked": "2026-12-04",
+   "byline": "Nicola Leigh Stewart",
+   "type": "critic"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.8,
+   "scale": 10,
+   "reviews": 216,
+   "url": "https://www.expedia.co.uk/Nimes-Hotels-Maison-Albar-Hotels-LImperator.h18632.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.1,
+   "scale": 10,
+   "reviews": 1463,
+   "url": "https://www.booking.com/hotel/fr/imperator-nimes.en-gb.html",
    "checked": "2026-12-04"
   }
  ],
@@ -4341,6 +4417,16 @@
    "checked": "2026-12-04"
   }
  ],
+ "strandhaus-spreewald": [
+  {
+   "source": "Booking.com",
+   "score": 9.2,
+   "scale": 10,
+   "reviews": 371,
+   "url": "https://www.booking.com/hotel/de/strandhaus-zimmer-suiten-im-spreewald.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
  "taj-nadesar-palace-varanasi": [
   {
    "source": "Condé Nast Traveler",
@@ -4722,6 +4808,17 @@
    "reviews": 301,
    "url": "https://www.booking.com/hotel/in/the-leela-palace.en-gb.html",
    "checked": "2026-12-04"
+  }
+ ],
+ "the-mirror-lake-inn-resort-and-spa": [
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/united-states/lake-placid/mirror-lake-inn-resort-and-spa-lake-placid-n-y",
+   "checked": "2026-12-04",
+   "type": "critic"
   }
  ],
  "the-oberoi-vanyavilas-wildlife-resort-ranthambore": [
