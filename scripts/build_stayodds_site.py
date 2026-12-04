@@ -2110,7 +2110,11 @@ def render_seo_page(
         guests_body = (f'<div class="so2-big">{vg["rating"]}<small>/{int(vg.get("scale", 10))}</small></div>'
                        f'<p class="so2-muted">from {so_n_reviews:,} reviews{", combined by number of reviews" if len(vg.get("sources") or []) > 1 else ""}</p>{src_rows}')
     else:
-        guests_body = '<div class="so2-mid">Not enough reviews</div><p class="so2-muted">We show a guest score only from 20+ reviews.</p>'
+        _few = TRIPADVISOR_FEW.get(slug)
+        _few_row = (f'<div class="so2-row so2-listed"><a href="{esc(_few.get("url") or "#")}" target="_blank" rel="noopener">Tripadvisor &nearr;</a>'
+                    f'<b>{float(_few["rating"]):g}/5 <small>({int(_few["reviewCount"]):,} reviews)</small></b></div>'
+                    '<p class="so2-muted">Shown for information only: under 20 reviews is too few to count in the score.</p>') if _few else ""
+        guests_body = '<div class="so2-mid">Not enough reviews</div><p class="so2-muted">We show a guest score only from 20+ reviews.</p>' + _few_row
     critic_rows = "".join(
         f'<div class="so2-row"><a href="{esc(e.get("sourceUrl") or "#")}" target="_blank" rel="noopener">{esc(e["sourceName"])} &nearr;</a>'
         f'<b>{esc(e.get("rawScore") or str(e["normalized100"]) + "/100")}</b></div>'

@@ -1995,6 +1995,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "anantara-uluwatu-bali-resort": {
+   "locationId": 2151983,
+   "name": "Svanata Uluwatu Bali Resort",
+   "rating": 4.4,
+   "reviewCount": 2257,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g1380108-d2151983-Reviews-Svanata_Uluwatu_Bali_Resort-Pecatu_Bukit_Peninsula_Bali.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "anantara-villa-padierna-palace-benahavis-marbella-resort": {
    "locationId": 305573,
    "name": "Anantara Villa Padierna Palace Benahavís Marbella Resort",
@@ -2473,6 +2485,18 @@
    "status": "OPEN",
    "fetched": "2026-12-01"
   },
+  "annandale-coastal-farm": {
+   "locationId": 5999289,
+   "name": "ANNANDALE",
+   "rating": 4.9,
+   "reviewCount": 51,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g285727-d5999289-Reviews-Annandale-Akaroa_Canterbury_Region_South_Island.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "anne-de-bretagne": {
    "locationId": 1101495,
    "name": "Anne de Bretagne",
@@ -2809,14 +2833,27 @@
   },
   "art-paradiso": {
    "locationId": 17636742,
-   "name": "Art Paradiso",
+   "name": "ART PARADISO",
    "rating": 4.9,
    "reviewCount": 14,
    "ranking": null,
    "awards": [],
-   "url": "https://www.tripadvisor.com/Hotel_Review-g297889-d17636742-Reviews-Art_Paradiso-Incheon.html?m=70260",
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g297889-d17636742-Reviews-Art_Paradiso-Incheon.html",
    "status": "OPEN",
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "art-paradiso-paradise-city": {
+   "locationId": 17636742,
+   "name": "ART PARADISO",
+   "rating": 4.9,
+   "reviewCount": 14,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g297889-d17636742-Reviews-Art_Paradiso-Incheon.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "artist-residence-brighton": {
    "locationId": 1162253,
@@ -10186,6 +10223,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "epic-tower": {
+   "locationId": 25448739,
+   "name": "Studio City Epic Tower",
+   "rating": 5,
+   "reviewCount": 1121,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com.tw/Hotel_Review-g664891-d25448739-Reviews-Studio_City_Epic_Tower-Macao.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "epoque": {
    "locationId": 1952911,
    "name": "Epoque Hotel Relais & Chateaux",
@@ -12868,6 +12917,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g2317620-d2340599-Reviews-Frutt_Mountain_Resort-Melchsee_Frutt_Canton_of_Obwalden.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-01"
+  },
+  "fuchun-resort-hotel-fuyang": {
+   "locationId": 305072,
+   "name": "FUCHUN RESORT",
+   "rating": 4.9,
+   "reviewCount": 618,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g681012-d305072-Reviews-Fuchun_Resort-Fuyang_Zhejiang.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "fufu-hakone": {
    "locationId": 23861947,
@@ -16399,14 +16460,15 @@
   },
   "hotel-katarina": {
    "locationId": 34291985,
-   "name": "Hotel Katarina, Orebić Croatia",
-   "rating": 5.0,
+   "name": "HOTEL KATARINA, OREBIĆ CROATIA",
+   "rating": 5,
    "reviewCount": 6,
    "ranking": null,
    "awards": [],
-   "url": "https://www.tripadvisor.com/Hotel_Review-g635772-d34291985-Reviews-Hotel_Katarina_Orebic_Croatia-Orebic_Peljesac_Peninsula.html?m=70260",
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g635772-d34291985-Reviews-Hotel_Katarina_Orebic_Croatia-Orebic_Peljesac_Peninsula_Dubrovnik_Neretva_County_Dalm.html",
    "status": "OPEN",
-   "fetched": "2026-12-01"
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "hotel-ketschauer-hof": {
    "locationId": 1536361,
@@ -18213,14 +18275,15 @@
   },
   "il-delfino-seaside-inn": {
    "locationId": 28163137,
-   "name": "Il Delfino Seaside Inn",
-   "rating": 4.0,
+   "name": "IL DELFINO SEASIDE INN",
+   "rating": 4,
    "reviewCount": 3,
    "ranking": null,
    "awards": [],
-   "url": "https://www.tripadvisor.com/Hotel_Review-g529051-d28163137-Reviews-Il_Delfino_Seaside_Inn-Yamba_New_South_Wales.html?m=70260",
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g529051-d28163137-Reviews-Il_Delfino_Seaside_Inn-Yamba_New_South_Wales.html",
    "status": "OPEN",
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "il-palazzo-experimental": {
    "locationId": 17385839,
@@ -22006,6 +22069,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "leonardslee-house-at-leonardslee-lakes-gardens": {
+   "locationId": 23721505,
+   "name": "LEONARDSLEE HOUSE",
+   "rating": 4.4,
+   "reviewCount": 51,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g580419-d23721505-Reviews-Leonardslee_House-Horsham_Horsham_District_West_Sussex_England.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "lermitage-beverly-hills": {
    "locationId": 76065,
    "name": "L'Ermitage Beverly Hills",
@@ -22844,6 +22919,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g2004180-d1236305-Reviews-Madeline_Hotel_&_Residences_Auberge_Collection-Mountain_Village_Colorado.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-03"
+  },
+  "magee-homestead": {
+   "locationId": 12384316,
+   "name": "MAGEE HOMESTEAD AT BRUSH CREEK RANCH",
+   "rating": 5,
+   "reviewCount": 29,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g60549-d12384316-Reviews-Magee_Homestead-Saratoga_Wyoming.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "magnolia-hotel-spa": {
    "locationId": 186084,
@@ -32783,6 +32870,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "soneva-secret-maldives": {
+   "locationId": 27703269,
+   "name": "SONEVA SECRET",
+   "rating": 5,
+   "reviewCount": 48,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g27706485-d27703269-Reviews-Soneva_Secret-Dhipparufushi.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "song-saa-private-island": {
    "locationId": 2335506,
    "name": "SONG SAA PRIVATE ISLAND",
@@ -36432,6 +36531,18 @@
    "ranking": null,
    "awards": [],
    "url": "https://www.tripadvisor.co.uk/Hotel_Review-g312662-d3684601-Reviews-The_Manor_House-George_Western_Cape.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "the-manse": {
+   "locationId": 3935771,
+   "name": "THE MANSE",
+   "rating": 4.9,
+   "reviewCount": 154,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g255680-d3935771-Reviews-The_Manse-Hastings_Hawke_s_Bay_Region_North_Island.html",
    "status": "OPEN",
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
@@ -40377,6 +40488,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "treetops-lodge-estate": {
+   "locationId": 275649,
+   "name": "TREETOPS LODGE & ESTATE",
+   "rating": 4.6,
+   "reviewCount": 257,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g255111-d275649-Reviews-Treetops_Lodge_Estate-Rotorua_Rotorua_District_Bay_of_Plenty_Region_North_Island.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "triple-creek-ranch": {
    "locationId": 78976,
    "name": "Triple Creek Ranch | Relais & Châteaux",
@@ -43180,11 +43303,8 @@
   "alpine-falls-ranch": "2026-11-25",
   "aluka-bingin": "2026-12-03",
   "aman-summer-palace-beijing": "2026-11-27",
-  "anantara-uluwatu-bali-resort": "2026-11-25",
   "andaz-vienna-am-belvedere": "2026-12-02",
-  "annandale-coastal-farm": "2026-11-25",
   "argini-syros": "2026-12-01",
-  "art-paradiso-paradise-city": "2026-12-01",
   "atami-izusan-karaku": "2026-12-01",
   "auberge-tokito": "2026-12-01",
   "avalon-coastal-retreat": "2026-12-02",
@@ -43207,7 +43327,6 @@
   "el-questro-the-homestead": "2026-12-01",
   "en-hotel": "2026-12-01",
   "enowa-yufu": "2026-11-25",
-  "epic-tower": "2026-12-03",
   "eriro": "2026-12-01",
   "erosantorini": "2026-12-01",
   "espacio-the-hakone-geihinkan-rin-poh-ki-ryu": "2026-12-01",
@@ -43215,7 +43334,6 @@
   "etereo-auberge-riviera-maya": "2026-11-25",
   "four-seasons-cartagena": "2026-12-01",
   "four-seasons-yacht-i": "2026-11-25",
-  "fuchun-resort-hotel-fuyang": "2026-12-03",
   "fufu-tokyo-ginza": "2026-12-01",
   "genieerhotel-bergergut": "2026-12-01",
   "goto-retreat-by-onko-chishin": "2026-12-01",
@@ -43252,14 +43370,12 @@
   "kofuyuden-beniya": "2026-12-01",
   "la-reserve-knokke-heist": "2026-12-01",
   "le-martin-boutique-hotel": "2026-12-03",
-  "leonardslee-house-at-leonardslee-lakes-gardens": "2026-12-01",
   "les-roches": "2026-12-01",
   "lieperts-cafe-dinner-rooms": "2026-12-01",
   "lilly-lindenberg": "2026-12-01",
   "lion-sands-game-reserve": "2026-11-29",
   "lovella-negra-mountain": "2026-12-03",
   "lyla-restaurant-rooms": "2026-12-03",
-  "magee-homestead": "2026-12-03",
   "mandarin-oriental-lake-como": "2026-11-25",
   "mgm-grand": "2026-12-03",
   "montage-kapalua-bay": "2026-11-25",
@@ -43290,7 +43406,6 @@
   "sola-boutique-hotel": "2026-12-01",
   "son-blanc-farmhouse-menorca": "2026-12-03",
   "soneva-kiri": "2026-11-25",
-  "soneva-secret-maldives": "2026-11-25",
   "st-regis-aspen": "2026-11-25",
   "st-regis-bahia-beach-puerto-rico": "2026-11-25",
   "star-tower-studio-city-macao": "2026-12-02",
@@ -43305,7 +43420,6 @@
   "the-dorchester-dorchester-collection": "2026-11-25",
   "the-douglas": "2026-12-01",
   "the-largo": "2026-12-03",
-  "the-manse": "2026-12-01",
   "the-munro-boutique-hotel": "2026-12-03",
   "the-opposite-house-beijing": "2026-11-27",
   "the-potlatch-club-boutique-hotel": "2026-12-01",

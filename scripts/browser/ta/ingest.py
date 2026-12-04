@@ -9,7 +9,7 @@ STOP={'hotel','resort','resorts','luxury','collection','boutique','villas','suit
 def toks(x): x=unicodedata.normalize('NFKD',x).encode('ascii','ignore').decode().lower(); return [w for w in re.split(r'[^a-z0-9]+',x) if len(w)>3 and w not in STOP]
 added=[];skipped=[]
 for k,v in S.items():
-    if v.get('none') or not v.get('r') or not v.get('n') or v['n']<20: skipped.append((k,'no rating')); continue
+    if v.get('none') or not v.get('r') or not v.get('n') or v["n"]<1: skipped.append((k,"no rating")); continue
     nm=v.get('nm') or re.sub(r'\s*\(.*?\)|\s+Gold Experience|,? a Virtuoso Preview Property','',todo.get(k,{}).get('name',k).split(' - ')[0].split(' | ')[0]); tk=toks(nm)
     slug=v['url'].lower()
     hit=sum(1 for w in tk if w in slug or w in v.get('title','').lower())
