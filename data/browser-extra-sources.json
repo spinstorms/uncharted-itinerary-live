@@ -56,6 +56,26 @@
    "type": "critic"
   }
  ],
+ "andaz-amsterdam-prinsengracht": [
+  {
+   "source": "The Telegraph",
+   "score": 8,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/europe/netherlands/amsterdam/hotels/andaz-amsterdam-hotel/",
+   "checked": "2026-12-04",
+   "byline": "Rodney Bolt",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9,
+   "scale": 10,
+   "reviews": 664,
+   "url": "https://www.booking.com/hotel/nl/andaz-amsterdam-prinsengracht.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
  "andaz-bali-by-hyatt": [
   {
    "source": "Booking.com",
@@ -339,6 +359,35 @@
    "note": "listed under former name Bekkjarvik Gjestgiveri (same property, renamed)"
   }
  ],
+ "bless-hotel-madrid": [
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/madrid/bless-hotel-madrid",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 8.8,
+   "scale": 10,
+   "reviews": 1223,
+   "url": "https://www.booking.com/hotel/es/bless-hotel-madrid.en-gb.html",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "The Telegraph",
+   "score": 8,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/europe/spain/madrid/hotels/bless-madrid-hotel/",
+   "checked": "2026-12-04",
+   "byline": "Annie Bennett",
+   "type": "critic"
+  }
+ ],
  "britannia-hotel-trondheim": [
   {
    "source": "Expedia",
@@ -561,6 +610,34 @@
    "type": "critic"
   }
  ],
+ "cliff-house-hotel-an-slh-hotel": [
+  {
+   "source": "Booking.com",
+   "score": 9.1,
+   "scale": 10,
+   "reviews": 619,
+   "url": "https://www.booking.com/hotel/ie/cliff-house.en-gb.html",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.6,
+   "scale": 10,
+   "reviews": 306,
+   "url": "https://www.expedia.com/Ardmore-Hotels-Cliff-House-Hotel.h1853356.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "The Telegraph",
+   "score": 9,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/europe/ireland/east-coast/waterford/hotels/the-cliff-house-hotel/",
+   "checked": "2026-12-04",
+   "byline": "Neil Hegarty",
+   "type": "critic"
+  }
+ ],
  "cocos-hotel-antigua": [
   {
    "source": "Expedia",
@@ -614,6 +691,35 @@
    "url": "https://www.cntraveler.com/hotels/amsterdam/mandarin-oriental-conservatorium-amsterdam",
    "checked": "2026-12-04",
    "type": "critic"
+  }
+ ],
+ "daios-cove-crete": [
+  {
+   "source": "Condé Nast Traveller",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveller.com/hotels/crete/daios-cove-crete-spa-review",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "The Telegraph",
+   "score": 8,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/europe/greece/crete/hotels/daios-cove-hotel/",
+   "checked": "2026-12-04",
+   "byline": "Angelina Villa Clarke",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9,
+   "scale": 10,
+   "reviews": 346,
+   "url": "https://www.booking.com/hotel/gr/daios-cove-luxury-resort-and-villas.en-gb.html",
+   "checked": "2026-12-04"
   }
  ],
  "das-edelweiss": [
@@ -1763,6 +1869,25 @@
    "checked": "2026-12-04"
   }
  ],
+ "le-relais-bernard-loiseau": [
+  {
+   "source": "Booking.com",
+   "score": 9.2,
+   "scale": 10,
+   "reviews": 103,
+   "url": "https://www.booking.com/hotel/fr/relais-bernard-loiseau.html",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/saulieu/le-relais-bernard-loiseau",
+   "checked": "2026-12-04",
+   "type": "critic"
+  }
+ ],
  "legacy-yen-tu-mgallery": [
   {
    "source": "Expedia",
@@ -1952,6 +2077,25 @@
    "scale": 10,
    "reviews": 706,
    "url": "https://www.booking.com/hotel/ca/nita-lake-lodge.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
+ "one-and-only-le-saint-geran": [
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/mauritius/mauritius/pointe-de-flaq/one-only-le-saint-geran",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.2,
+   "scale": 10,
+   "reviews": 361,
+   "url": "https://www.booking.com/hotel/mu/one-only-le-saint-geran-mauritius.en-gb.html",
    "checked": "2026-12-04"
   }
  ],
@@ -2236,6 +2380,14 @@
    "scale": 10,
    "reviews": 897,
    "url": "https://www.expedia.co.uk/Frankfurt-Hotels-Roomers.h2039619.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 8.6,
+   "scale": 10,
+   "reviews": 1132,
+   "url": "https://www.booking.com/hotel/de/roomers.en-gb.html",
    "checked": "2026-12-04"
   }
  ],
