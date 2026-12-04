@@ -801,7 +801,7 @@
     var tabsHtml = store.trips.map(function (t) {
       var on = trip && trip.id === t.id;
       return '<button type="button" class="tb-trip-pill' + (on ? ' on' : '') + '" data-select-trip="' + esc(t.id) + '">' + esc(t.name) + ' <span class="tb-cnt">' + (t.hotelIds ? t.hotelIds.length : 0) + '</span></button>';
-    }).join('') + (trip ? '<button type="button" class="tb-trip-new" id="tbRenameTripBtn" title="Rename this trip">✎ Rename</button>' : '') + '<button type="button" class="tb-trip-new" id="tbNewTripBtn">+ New Trip</button>';
+    }).join('') + (trip ? '<button type="button" class="tb-trip-new" id="tbRenameTripBtn" title="Rename this trip">✎ Rename</button>' : '') + '<button type="button" class="tb-trip-new" id="tbNewTripBtn">+ New Trip</button>' + (store.trips.some(function (t) { return t.id === 'trip_showcase_asia_maldives'; }) ? '' : '<button type="button" class="tb-trip-new" onclick="window.soAddDemoTrip&&window.soAddDemoTrip()" title="See how the trip planner works">+ Demo trip</button>');
 
     if (!trip) {
       root.innerHTML =
@@ -1305,6 +1305,20 @@
     }
   }
 
+  /* Demo trip (same as the apps): added once on a first visit; hide it with Delete, bring it back with "+ Demo trip". */
+  var DEMO_ID = 'trip_showcase_asia_maldives';
+  var DEMO_SEEDED = 'so_demo_trip_seeded_v1';
+  function addDemoTrip() {
+    if (store.trips.some(function (t) { return t.id === DEMO_ID; })) return;
+    var ids = ['capella-bangkok', 'st-regis-bali', 'the-sira-lombok', 'taaktana-labuan-bajo', 'w-maldives'].filter(function (id) { return byId.has(id); });
+    if (!ids.length) return;
+    var nights = {}; ids.forEach(function (id, i) { nights[id] = i === ids.length - 1 ? 4 : 3; });
+    store.trips.push({ id: DEMO_ID, name: 'Grand Asia & Maldives (Demo)', month: 7, startDate: defaultStartDate(7), hotelIds: ids, nightsByHotel: nights, rateByHotel: {}, legsByPair: {}, demo: true });
+    if (!store.activeId) store.activeId = DEMO_ID;
+    saveStore();
+  }
+  window.soAddDemoTrip = function () { addDemoTrip(); store.activeId = DEMO_ID; saveStore(); render(); };
+
   loadFxRates();
   fetch('/data/stayodds-index.json')
     .then(function (r) { return r.json(); })
@@ -1319,6 +1333,7 @@
           history.replaceState({}, '', clean.toString());
         }
       } catch (_) {}
+      try { if (!localStorage.getItem(DEMO_SEEDED)) { addDemoTrip(); localStorage.setItem(DEMO_SEEDED, '1'); } } catch (_) {}
       wireStaticModals();
       render();
     })
