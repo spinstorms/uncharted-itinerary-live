@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T09:50:05Z",
+  "updatedAt": "2026-12-04T10:03:04Z",
   "channel": {
     "channelId": "UCtSEMj7vSYDUYbDeIumnEOw",
     "handle": "@TheUnchartedItinerary",
@@ -7,9 +7,222 @@
     "longFormPlaylistId": "UULFtSEMj7vSYDUYbDeIumnEOw",
     "shortsPlaylistId": "UUSHtSEMj7vSYDUYbDeIumnEOw"
   },
-  "totalVideos": 37,
+  "totalVideos": 38,
   "totalShorts": 80,
   "videos": [
+    {
+      "id": "Zn7Ge20SNsI",
+      "title": "Is This Bingin’s Best Hidden Villa? | Aluka Bingin & Klive Uluwatu",
+      "url": "https://www.youtube.com/watch?v=Zn7Ge20SNsI",
+      "publishedAt": "2026-12-04T10:00:02+00:00",
+      "publishedDate": "2026-12-04",
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/Zn7Ge20SNsI/maxresdefault.jpg",
+      "fallbackThumbnail": "https://i3.ytimg.com/vi/Zn7Ge20SNsI/hqdefault.jpg",
+      "views": 2,
+      "category": "Bali & Indonesia",
+      "location": "Uluwatu, Bali, Indonesia",
+      "chapters": [
+        {
+          "time": "00:00",
+          "seconds": 0,
+          "label": "Intro: 48 hours in Bingin, Uluwatu"
+        },
+        {
+          "time": "01:24",
+          "seconds": 84,
+          "label": "Aluka Bingin 2-bedroom villa tour"
+        },
+        {
+          "time": "04:38",
+          "seconds": 278,
+          "label": "StayOdds app"
+        },
+        {
+          "time": "05:23",
+          "seconds": 323,
+          "label": "Exploring Bingin: Bambu cafe, shops & cookies"
+        },
+        {
+          "time": "07:33",
+          "seconds": 453,
+          "label": "Honest thoughts on Bingin: Traffic & beach construction"
+        },
+        {
+          "time": "09:40",
+          "seconds": 580,
+          "label": "Aluka Bingin 1-bedroom loft villa tour"
+        },
+        {
+          "time": "13:14",
+          "seconds": 794,
+          "label": "Klive Beach Club Uluwatu review"
+        },
+        {
+          "time": "17:03",
+          "seconds": 1023,
+          "label": "48-hour recap & full cost breakdown (villas & beach club)"
+        }
+      ],
+      "summary": {
+        "tldr": "We spent 48 hours navigating the infamous Uluwatu traffic to check out Aluka Bingin and Klive Beach Club, giving you our honest take on South Bali's trendiest area. From touring the beautiful villas to breaking down the local costs and beach changes, here is everything you need to know before booking.",
+        "highlights": [
+          "Full walkthroughs of both the 1-bedroom loft (~£90/night) and 2-bedroom villa (~£140/night) at Aluka Bingin",
+          "A candid look at local realities, including nearby construction noise and the brutal 2-hour Grab car commute",
+          "Walking tour of Bingin's best walkable spots like Bambu cafe, Artisan, and Dang! cookies",
+          "An honest review of Klive Beach Club as a budget-friendly alternative to Sundays Beach Club"
+        ],
+        "bestFor": "Travelers exploring South Bali villas and beach clubs",
+        "aiGenerated": true,
+        "model": "gemini-flash-lite-latest"
+      },
+      "affiliateLinks": [
+        {
+          "title": "⭐ See how Aluka Bingin scores on StayOdds",
+          "section": "Promotions & Codes",
+          "category": "Hotels & Booking",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "",
+          "url": "https://stayodds.com/stayodds/aluka-bingin/"
+        },
+        {
+          "title": "🍎 iPhone app (with Apple Watch & widgets)",
+          "section": "Promotions & Codes",
+          "category": "Travel & Perks",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "",
+          "url": "https://apps.apple.com/app/id6839838086"
+        },
+        {
+          "title": "🌍 Web:  · Android coming soon",
+          "section": "Promotions & Codes",
+          "category": "Travel & Perks",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "",
+          "url": "https://stayodds.com"
+        },
+        {
+          "title": "🎁 All travel deals, eSIM discount codes & our full packing gear",
+          "section": "Promotions & Codes",
+          "category": "Travel & Perks",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "",
+          "url": "https://live.uncharteditinerary.com/links/"
+        },
+        {
+          "title": "Holafly Unlimited Travel eSIM",
+          "section": "Promotions & Codes",
+          "category": "eSIM & Travel",
+          "badge": "Discount Code",
+          "buttonLabel": "Get Holafly Discount",
+          "promoCode": "TRIPREADY",
+          "url": "https://holafly.sjv.io/Tripready"
+        },
+        {
+          "title": "Saily eSIM (by Nord Security)",
+          "section": "Promotions & Codes",
+          "category": "Travel & Perks",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "TRIPREADY",
+          "url": "https://saily.tpx.lu/bIVFTBvq"
+        },
+        {
+          "title": "Airalo Global & Regional eSIMs",
+          "section": "Promotions & Codes",
+          "category": "Travel & Perks",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "",
+          "url": "https://airalo.tpx.lu/WSdkjcJz"
+        },
+        {
+          "title": "Klook Travel Activities & Airport Transfers",
+          "section": "Promotions & Codes",
+          "category": "Travel & Perks",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "",
+          "url": "https://klook.tpx.lu/TsCmTC1L"
+        },
+        {
+          "title": "American Express Preferred Rewards Gold (UK)",
+          "section": "Promotions & Codes",
+          "category": "Points & Cards",
+          "badge": "Bonus Points",
+          "buttonLabel": "Claim Referral Bonus",
+          "promoCode": "",
+          "url": "https://americanexpress.com/en-gb/referral/gold-credit?ref=oLIVEK1B4w"
+        },
+        {
+          "title": "Marriott Bonvoy Currensea Debit Card",
+          "section": "Promotions & Codes",
+          "category": "Points & Cards",
+          "badge": "Up to 2,000 Bonus Pts",
+          "buttonLabel": "Get Card & Bonus",
+          "promoCode": "OKM2ZH",
+          "url": "https://marriottbonvoy.currensea.co.uk/refer-a-friend?utm_source=refer-a-friend&friend-referral-code=OKM2ZH"
+        },
+        {
+          "title": "Wise Multi-Currency Travel Card (spend abroad with no hidden FX fees)",
+          "section": "Promotions & Codes",
+          "category": "Travel & Perks",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "",
+          "url": "https://wise.com/invite/dic/oliverarrashk"
+        },
+        {
+          "title": "Insta360 Luna Ultra, DJI Osmo Pocket 4P, DJI Mic Mini 2 & our full Pocke",
+          "section": "Promotions & Codes",
+          "category": "Travel & Perks",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "",
+          "url": "https://live.uncharteditinerary.com/cameras/"
+        },
+        {
+          "title": "Fuse Energy UK",
+          "section": "Promotions & Codes",
+          "category": "Everyday Perks",
+          "badge": "£100 Credit",
+          "buttonLabel": "Join Fuse Energy",
+          "promoCode": "OLIVER97690",
+          "url": "https://www.fuseenergy.com/"
+        },
+        {
+          "title": "Freetrade Commission-Free Investing",
+          "section": "Promotions & Codes",
+          "category": "Everyday Perks",
+          "badge": "Free Share £3–£200",
+          "buttonLabel": "Get Free Share",
+          "promoCode": "OLIVER97690",
+          "url": "https://magic.freetrade.io/join/oliver/238af2d9"
+        },
+        {
+          "title": "Epidemic Sound — Royalty-Free Music",
+          "section": "Promotions & Codes",
+          "category": "Creator Offers",
+          "badge": "Free Trial Referral",
+          "buttonLabel": "Try Epidemic Sound",
+          "promoCode": "",
+          "url": "https://www.epidemicsound.com/referral/vo2tr9/"
+        },
+        {
+          "title": "TubeBuddy — YouTube Growth Tool",
+          "section": "Promotions & Codes",
+          "category": "Creator Offers",
+          "badge": "Creator Offer",
+          "buttonLabel": "Explore TubeBuddy",
+          "promoCode": "",
+          "url": "https://www.tubebuddy.com/Techinthecar"
+        }
+      ]
+    },
     {
       "id": "E_DfGSAMeTU",
       "title": "Inside Bali’s Ultimate Clifftop Escape: The Ungasan",
