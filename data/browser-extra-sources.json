@@ -1127,6 +1127,16 @@
    "checked": "2026-12-04"
   }
  ],
+ "courtyard-phuket-patong-beach": [
+  {
+   "source": "Expedia",
+   "score": 9.2,
+   "scale": 10,
+   "reviews": 468,
+   "url": "https://www.expedia.co.uk/Phuket-Hotels-Patong-Merlin-Hotel.h1594106.Hotel-Information",
+   "checked": "2026-12-04"
+  }
+ ],
  "coworth-park-dorchester-collection": [
   {
    "source": "The Telegraph",
@@ -2297,6 +2307,24 @@
    "checked": "2026-12-04"
   }
  ],
+ "hotel-la-compania-casco-antiguo": [
+  {
+   "source": "Expedia",
+   "score": 9.8,
+   "scale": 10,
+   "reviews": 389,
+   "url": "https://www.expedia.co.uk/Panama-City-Hotels-Hotel-La-Compania.h71135966.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 508,
+   "url": "https://www.booking.com/hotel/pa/la-compania-in-the-unbound-collection-by-hyatt.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
  "hotel-motto-vienna": [
   {
    "source": "Booking.com",
@@ -3120,6 +3148,33 @@
    "scale": 10,
    "reviews": 216,
    "url": "https://www.expedia.com/Dong-Hoi-Hotels-Melia-Vinpearl-Quang-Binh.h29087980.Hotel-Information",
+   "checked": "2026-12-04"
+  }
+ ],
+ "meneghetti-wine-hotel-and-winery": [
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/bale/meneghetti-wine-hotel-and-winery-istria",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.2,
+   "scale": 10,
+   "reviews": 186,
+   "url": "https://www.booking.com/hotel/hr/villa-meneghetti.en-gb.html",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Hotels.com",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 42,
+   "url": "https://au.hotels.com/ho233448448/meneghetti-wine-hotel-and-winery-bale-croatia/",
    "checked": "2026-12-04"
   }
  ],
@@ -4799,6 +4854,33 @@
    "checked": "2026-12-04"
   }
  ],
+ "the-siam-bangkok": [
+  {
+   "source": "Condé Nast Traveller",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveller.com/hotels/the-siam-bangkok",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.8,
+   "scale": 10,
+   "reviews": 354,
+   "url": "https://www.expedia.co.uk/Bangkok-Hotels-The-Siam.h4694119.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.7,
+   "scale": 10,
+   "reviews": 102,
+   "url": "https://www.booking.com/hotel/th/the-siam.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
  "the-singular-santiago": [
   {
    "source": "Expedia",
@@ -5216,6 +5298,16 @@
    "scale": 10,
    "reviews": 123,
    "url": "https://www.booking.com/hotel/de/wellnesshotel-jagdhof.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
+ "widmann-s-lowen": [
+  {
+   "source": "Booking.com",
+   "score": 8.7,
+   "scale": 10,
+   "reviews": 417,
+   "url": "https://www.booking.com/hotel/de/widmann-s-lapwen.en-gb.html",
    "checked": "2026-12-04"
   }
  ],

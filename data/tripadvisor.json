@@ -5808,6 +5808,18 @@
    "status": "OPEN",
    "fetched": "2026-12-01"
   },
+  "castel-monastero": {
+   "locationId": 1567335,
+   "name": "CASTEL MONASTERO",
+   "rating": 4.4,
+   "reviewCount": 847,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g652035-d1567335-Reviews-Castel_Monastero-Castelnuovo_Berardenga_Tuscany.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "castelbrac": {
    "locationId": 7849554,
    "name": "Castelbrac",
@@ -8921,6 +8933,18 @@
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
   },
+  "elcielo-hotel-restaurant": {
+   "locationId": 23227573,
+   "name": "ELCIELO HOTEL",
+   "rating": 4.7,
+   "reviewCount": 223,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g297478-d23227573-Reviews-Elcielo_Hotel-Medellin_Antioquia_Department.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "element-by-westin-ubud": {
    "locationId": 13399688,
    "name": "Element by Marriott Bali Ubud",
@@ -11742,6 +11766,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "fugaku-gunjo": {
+   "locationId": 2166013,
+   "name": "FUGAKUGUNJO",
+   "rating": 3.7,
+   "reviewCount": 79,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g790340-d2166013-Reviews-Fugakugunjo-Izu_Shizuoka_Prefecture_Tokai_Chubu.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "fuji-speedway-hotel": {
    "locationId": 24895813,
    "name": "Fuji Speedway Hotel",
@@ -14119,6 +14155,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g262035-d628736-Reviews-Hotel_&_Chalet_Aurelio-Lech_Vorarlberg.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-01"
+  },
+  "hotel-cheval-blanc-st-tropez": {
+   "locationId": 197817,
+   "name": "CHEVAL BLANC ST-TROPEZ",
+   "rating": 4.7,
+   "reviewCount": 311,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g187242-d197817-Reviews-Cheval_Blanc_St_Tropez-Saint_Tropez_French_Riviera_Cote_d_Azur_Provence_Alpes_Cote_d_Az.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "hotel-christopher": {
    "locationId": 150630,
@@ -18944,6 +18992,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g187331-d944110-Reviews-Landhaus_Flottbek_Boutique_Hotel-Hamburg.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-03"
+  },
+  "landhaus-severin-s-morsum-kliff": {
+   "locationId": 10686733,
+   "name": "LANDHAUS SEVERIN'S",
+   "rating": 4.3,
+   "reviewCount": 155,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g681064-d10686733-Reviews-Landhaus_Severin_s-Morsum_Sylt_North_Friesian_Islands_Schleswig_Holstein.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "landhaus-stricker": {
    "locationId": 1075741,
@@ -25647,6 +25707,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "qualia-hamilton-island": {
+   "locationId": 736746,
+   "name": "QUALIA RESORT",
+   "rating": 4.7,
+   "reviewCount": 1722,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g255085-d736746-Reviews-Qualia_Resort-Hamilton_Island_Whitsunday_Islands_Queensland.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "quinta-da-casa-branca": {
    "locationId": 234853,
    "name": "Quinta da Casa Branca",
@@ -28522,6 +28594,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "shangri-la-hotel-beijing": {
+   "locationId": 302137,
+   "name": "SHANGRI-LA BEIJING",
+   "rating": 4.9,
+   "reviewCount": 9070,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g294212-d302137-Reviews-Shangri_La_Beijing-Beijing.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "shangri-la-hotel-toronto": {
    "locationId": 3578916,
    "name": "SHANGRI-LA TORONTO",
@@ -28862,6 +28946,18 @@
    "ranking": null,
    "awards": [],
    "url": "https://www.tripadvisor.co.uk/Hotel_Review-g471846-d13347544-Reviews-Silvan_Safari-Sabi_Sand_Game_Reserve_Kruger_National_Park.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "silversands-grenada": {
+   "locationId": 15327796,
+   "name": "SILVERSANDS GRAND ANSE",
+   "rating": 4.7,
+   "reviewCount": 488,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g147296-d15327796-Reviews-Silversands_Grand_Anse-St_George_s_Saint_George_Parish_Grenada.html",
    "status": "OPEN",
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
@@ -30808,6 +30904,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g528747-d282316-Reviews-Terre_Blanche_Hotel_Spa_Golf_Resort-Tourrettes_Fayence.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-01"
+  },
+  "thanda-safari-lodge": {
+   "locationId": 543323,
+   "name": "THANDA SAFARI LODGE",
+   "rating": 4.8,
+   "reviewCount": 506,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g312597-d543323-Reviews-Thanda_Safari_Lodge-Hluhluwe_Zululand_KwaZulu_Natal.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "the-abu-dhabi-edition": {
    "locationId": 13451288,
@@ -38491,6 +38599,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "wilmina-hotel": {
+   "locationId": 23947104,
+   "name": "WILMINA",
+   "rating": 4.5,
+   "reviewCount": 69,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g187323-d23947104-Reviews-Wilmina-Berlin.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "wine-books-lisboa": {
    "locationId": 23804187,
    "name": "Wine & Books Lisboa",
@@ -38990,7 +39110,6 @@
   "casamolle": "2026-11-25",
   "casas-del-xvi-vignette-collection-by-ihg": "2026-12-01",
   "cascioni-eco-retreat": "2026-12-01",
-  "castel-monastero": "2026-12-01",
   "castle-elvira": "2026-12-03",
   "cavas-wine-lodge": "2026-12-03",
   "central-hotel-boutique": "2026-12-01",
@@ -39035,7 +39154,6 @@
   "el-nido-resorts-lagen-island": "2026-12-01",
   "el-portal": "2026-12-01",
   "el-questro-the-homestead": "2026-12-01",
-  "elcielo-hotel-restaurant": "2026-12-01",
   "elewana-the-manor-at-ngorongoro": "2026-11-29",
   "en-hotel": "2026-12-01",
   "enowa-yufu": "2026-11-25",
@@ -39058,7 +39176,6 @@
   "french-coco-martinique": "2026-11-25",
   "fuchun-resort-hotel-fuyang": "2026-12-03",
   "fufu-tokyo-ginza": "2026-12-01",
-  "fugaku-gunjo": "2026-12-01",
   "gaia-riverlodge": "2026-11-25",
   "gajoen": "2026-11-25",
   "gardena-grodnerhof-hotel-spa": "2026-12-01",
@@ -39098,7 +39215,6 @@
   "hotel-can-ferrereta": "2026-12-01",
   "hotel-casa-legado": "2026-12-01",
   "hotel-casa-real-vina-santa-rita": "2026-12-01",
-  "hotel-cheval-blanc-st-tropez": "2026-11-25",
   "hotel-del-parque": "2026-12-03",
   "hotel-des-berges": "2026-12-01",
   "hotel-el-vicenc-de-la-mar-adults-only-12": "2026-12-02",
@@ -39168,7 +39284,6 @@
   "la-residence": "2026-12-03",
   "lagacio-hotel-mountain-residence": "2026-12-03",
   "landana": "2026-12-01",
-  "landhaus-severin-s-morsum-kliff": "2026-12-01",
   "le-chalet-dadrien": "2026-12-03",
   "le-k2-chogori": "2026-11-25",
   "le-kaila": "2026-12-01",
@@ -39237,7 +39352,6 @@
   "post-lech-arlberg": "2026-12-01",
   "predi-son-jaumell": "2026-12-03",
   "prospect-berkshires": "2026-12-01",
-  "qualia-hamilton-island": "2026-11-25",
   "quercus": "2026-12-01",
   "quinta-sao-jose-do-barrilario-douro-wine-hotel-e-spa": "2026-12-03",
   "raffles-at-galaxy-macau": "2026-12-03",
@@ -39271,10 +39385,8 @@
   "setouchi-retreat-by-onko-chishin": "2026-12-03",
   "severins-the-alpine-retreat": "2026-11-25",
   "shanghai-jianyeli-capella-hotel": "2026-12-03",
-  "shangri-la-hotel-beijing": "2026-12-03",
   "shiguchi": "2026-12-01",
   "shishi-iwa-house-karuizawa": "2026-12-03",
-  "silversands-grenada": "2026-11-25",
   "singita-grumeti": "2026-11-25",
   "singita-kwitonda-lodge": "2026-11-25",
   "singita-sabora": "2026-11-25",
@@ -39306,7 +39418,6 @@
   "susurros-del-corazon-auberge": "2026-11-25",
   "tenir-eco-hotel-shymbulak-mountain-resort": "2026-12-03",
   "teranka-formentera": "2026-12-01",
-  "thanda-safari-lodge": "2026-12-03",
   "thatch-caye-a-muyono-resort": "2026-12-03",
   "the-andros-boutique-hotel": "2026-12-03",
   "the-ashbee-hotel": "2026-12-03",
@@ -39395,7 +39506,6 @@
   "waldorf-astoria-seychelles-platte": "2026-11-25",
   "wanosato": "2026-12-03",
   "warehouse-by-the-stay": "2026-12-03",
-  "wilmina-hotel": "2026-12-03",
   "winvian": "2026-12-02",
   "xigera-safari-lodge-botswana": "2026-11-25",
   "xinalani": "2026-11-25",
