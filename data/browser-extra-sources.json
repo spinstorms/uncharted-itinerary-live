@@ -19,6 +19,25 @@
    "type": "critic"
   }
  ],
+ "andaz-munich-schwabinger-tor": [
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/munich/andaz-munich-schwabinger-tor",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 8.9,
+   "scale": 10,
+   "reviews": 1266,
+   "url": "https://www.booking.com/hotel/de/andaz-munich-schwabinger-tor.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
  "andaz-singapore": [
   {
    "source": "Condé Nast Traveler",
@@ -73,6 +92,17 @@
    "reviews": 190,
    "url": "https://www.booking.com/hotel/jp/andaz-tokyo.en-gb.html",
    "checked": "2026-12-04"
+  }
+ ],
+ "andaz-vienna-am-belvedere": [
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/vienna/andaz-vienna-am-belvedere",
+   "checked": "2026-12-04",
+   "type": "critic"
   }
  ],
  "arlo-midtown-building-skydb": [
@@ -148,6 +178,24 @@
    "url": "https://www.cntraveler.com/hotels/shizukuishi/azuma-farm-koiwai",
    "checked": "2026-12-04",
    "type": "critic"
+  }
+ ],
+ "bahia-del-duque-tenerife": [
+  {
+   "source": "Expedia",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 606,
+   "url": "https://www.expedia.co.uk/Adeje-Hotels-Bahia-Del-Duque.h859471.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9,
+   "scale": 10,
+   "reviews": 771,
+   "url": "https://www.booking.com/hotel/es/gran-bahia-del-duque-resort.es.html",
+   "checked": "2026-12-04"
   }
  ],
  "barcelo-corralejo-bay-fuerteventura": [
@@ -250,6 +298,26 @@
    "scale": 10,
    "reviews": 386,
    "url": "https://uk.hotels.com/ho483359/posada-real-castillo-del-buen-amor-topas-spain/",
+   "checked": "2026-12-04"
+  }
+ ],
+ "chateau-de-la-chevre-dor": [
+  {
+   "source": "The Telegraph",
+   "score": 9,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/europe/france/cote-d-azur/hotels/chateau-de-la-chevre-d-or/",
+   "checked": "2026-12-04",
+   "byline": "Amy Louise Bailey",
+   "type": "critic"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 512,
+   "url": "https://www.expedia.co.uk/Monaco-Hotels-Chateau-De-La-Chevre-D-Or.h174801.Hotel-Information",
    "checked": "2026-12-04"
   }
  ],
@@ -500,6 +568,26 @@
    "scale": 10,
    "reviews": 384,
    "url": "https://www.booking.com/hotel/ca/four-seasons-whistler.html",
+   "checked": "2026-12-04"
+  }
+ ],
+ "garrya-mu-cang-chai": [
+  {
+   "source": "The Telegraph",
+   "score": 8,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/asia/vietnam/hotels/garrya-hotel-vietnam/",
+   "checked": "2026-12-04",
+   "byline": "Joshua Zukas",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.2,
+   "scale": 10,
+   "reviews": 143,
+   "url": "https://www.booking.com/hotel/vn/garrya-mu-cang-chai.en-gb.html",
    "checked": "2026-12-04"
   }
  ],
@@ -793,6 +881,24 @@
    "checked": "2026-12-04"
   }
  ],
+ "hotel-bellevue-palace-bern": [
+  {
+   "source": "Expedia",
+   "score": 9.6,
+   "scale": 10,
+   "reviews": 524,
+   "url": "https://www.expedia.co.uk/Bern-Hotels-Bellevue-Palace-Hotel.h20185.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.1,
+   "scale": 10,
+   "reviews": 429,
+   "url": "https://www.booking.com/hotel/ch/bellevue-palace-bern.html",
+   "checked": "2026-12-04"
+  }
+ ],
  "hotel-de-paris-monte-carlo": [
   {
    "source": "Booking.com",
@@ -918,6 +1024,16 @@
    "scale": 10,
    "reviews": 2629,
    "url": "https://www.booking.com/hotel/au/hyatt-canberra.html",
+   "checked": "2026-12-04"
+  }
+ ],
+ "hyatt-place-bangkok-sukhumvit": [
+  {
+   "source": "Expedia",
+   "score": 8.8,
+   "scale": 10,
+   "reviews": 1000,
+   "url": "https://www.expedia.co.uk/Bangkok-Hotels-Hyatt-Place-Bangkok-Sukhumvit.h19663253.Hotel-Information",
    "checked": "2026-12-04"
   }
  ],

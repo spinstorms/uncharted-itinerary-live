@@ -2204,6 +2204,18 @@
    "status": "OPEN",
    "fetched": "2026-12-01"
   },
+  "anticavilla-hotel": {
+   "locationId": 1945646,
+   "name": "ANTICAVILLA",
+   "rating": 4.7,
+   "reviewCount": 762,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g150797-d1945646-Reviews-Anticavilla-Cuernavaca_Central_Mexico_and_Gulf_Coast.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "antiga-casa-buenavista": {
    "locationId": 24155801,
    "name": "Antiga Casa Buenavista",
@@ -2880,6 +2892,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "baccarat-hotel-residences": {
+   "locationId": 7314002,
+   "name": "BACCARAT HOTEL NEW YORK",
+   "rating": 4.7,
+   "reviewCount": 1041,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g60763-d7314002-Reviews-Baccarat_Hotel_New_York-New_York_City_New_York.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "bachleda-residence-zakopane": {
    "locationId": 20088530,
    "name": "Bachleda Residence Zakopane",
@@ -2957,6 +2981,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g7655761-d2060393-Reviews-Ballyfin_Demesne-Ballyfin_County_Laois.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "balzac": {
+   "locationId": 194305,
+   "name": "HÔTEL BALZAC PARIS & SPA IKOÏ",
+   "rating": 4.8,
+   "reviewCount": 229,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g187147-d194305-Reviews-Hotel_Balzac_Paris_Spa_Ikoi-Paris_Ile_de_France.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "bangkok-marriott-hotel-the-surawongse": {
    "locationId": 13341534,
@@ -3712,6 +3748,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g41639-d89750-Reviews-Blantyre-Lenox_Berkshires.html?m=70260",
    "status": "TEMPORARILY_CLOSED",
    "fetched": "2026-12-02"
+  },
+  "bless-hotel-ibiza": {
+   "locationId": 289656,
+   "name": "BLESS IBIZA CALA NOVA",
+   "rating": 4.6,
+   "reviewCount": 1070,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g664650-d289656-Reviews-BLESS_Ibiza_Cala_Nova-Es_Canar_Santa_Eularia_des_Riu_Ibiza_Balearic_Islands.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "bless-hotel-madrid": {
    "locationId": 12877674,
@@ -5494,6 +5542,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g49313-d122618-Reviews-Cataloochee_Ranch-Maggie_Valley_North_Carolina_Mountains.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "cavallo-point-lodge": {
+   "locationId": 1019362,
+   "name": "CAVALLO POINT",
+   "rating": 4.4,
+   "reviewCount": 1810,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g33062-d1019362-Reviews-Cavallo_Point-Sausalito_Marin_County_California.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "cavalta-boutique-hotel": {
    "locationId": 25180439,
@@ -13925,6 +13985,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g194856-d202796-Reviews-Hotel_Pitrizza_Costa_Smeralda-Porto_Cervo_Arzachena.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-03"
+  },
+  "hotel-place-darmes": {
+   "locationId": 254461,
+   "name": "HÔTEL PLACE D'ARMES",
+   "rating": 4.6,
+   "reviewCount": 3865,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g155032-d254461-Reviews-Hotel_Place_d_Armes-Montreal_Quebec.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "hotel-plaza-athenee-paris": {
    "locationId": 188730,
@@ -22510,6 +22582,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "park-hyatt-washington": {
+   "locationId": 84090,
+   "name": "PARK HYATT WASHINGTON D.C.",
+   "rating": 4.5,
+   "reviewCount": 3082,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g28970-d84090-Reviews-Park_Hyatt_Washington_D_C-Washington_DC_District_of_Columbia.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "park-hyatt-zanzibar": {
    "locationId": 7736739,
    "name": "Park Hyatt Zanzibar",
@@ -22907,6 +22991,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g1777483-d6218124-Reviews-Plataran_Komodo_Resort_&_Spa-Labuan_Bajo_Flores.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-03"
+  },
+  "platinum-palace-boutique-hotel-spa": {
+   "locationId": 1792786,
+   "name": "PLATINUM PALACE HOTEL",
+   "rating": 4,
+   "reviewCount": 356,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g274812-d1792786-Reviews-Platinum_Palace_Hotel-Wroclaw_Lower_Silesia_Province_Southern_Poland.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "playa-luxury-cayo-guillermo": {
    "locationId": 20296891,
@@ -28773,6 +28869,18 @@
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
   },
+  "the-chedi-lustica-bay": {
+   "locationId": 13510532,
+   "name": "THE CHEDI LUSTICA BAY",
+   "rating": 4.5,
+   "reviewCount": 388,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g1842339-d13510532-Reviews-The_Chedi_Lustica_Bay-Radovici_Tivat_Municipality.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "the-chedi-muscat": {
    "locationId": 301659,
    "name": "THE CHEDI MUSCAT",
@@ -29138,6 +29246,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g49443-d80600-Reviews-The_Fearrington_House_Inn-Pittsboro_North_Carolina.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-01"
+  },
+  "the-fife-arms": {
+   "locationId": 15663704,
+   "name": "FIFE ARMS",
+   "rating": 4.2,
+   "reviewCount": 615,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g551904-d15663704-Reviews-Fife_Arms-Braemar_Aberdeenshire_Scotland.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "the-fifth-avenue-hotel-new-york": {
    "locationId": 26663114,
@@ -29680,6 +29800,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g13808635-d301651-Reviews-The_Lalu_Sun_Moon_Lake-Yuchi_Nantou.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-03"
+  },
+  "the-lana-dorchester-dubai": {
+   "locationId": 23951862,
+   "name": "THE LANA",
+   "rating": 4.6,
+   "reviewCount": 102,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g295424-d23951862-Reviews-The_Lana_Dorchester_Collection-Dubai_Emirate_of_Dubai.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "the-landmark-london": {
    "locationId": 193105,
@@ -35694,7 +35826,6 @@
   "andbeyond-mnemba-island": "2026-11-25",
   "andbeyond-sossusvlei-namibia": "2026-11-25",
   "annandale-coastal-farm": "2026-11-25",
-  "anticavilla-hotel": "2026-12-01",
   "argini-syros": "2026-12-01",
   "art-legacy-hotel-baixa-chiado": "2026-12-01",
   "art-paradiso-paradise-city": "2026-12-01",
@@ -35711,11 +35842,9 @@
   "awasi-patagonia-chile": "2026-11-25",
   "ayurveda-resort-sonnhof-gmbh-co-kg": "2026-12-03",
   "azur-lodge": "2026-12-01",
-  "baccarat-hotel-residences": "2026-12-01",
   "baglio-oneto": "2026-12-01",
   "bahia-vik-jose-ignacio": "2026-11-29",
   "ballyvolane-house": "2026-12-02",
-  "balzac": "2026-12-01",
   "bank-hotel": "2026-12-01",
   "banyan-tree-ringha": "2026-12-01",
   "baoase-luxury-resort-curacao": "2026-11-25",
@@ -35733,7 +35862,6 @@
   "blackberry-farm-tennessee": "2026-11-25",
   "blackberry-mountain-tennessee": "2026-11-25",
   "blackbird-byron-bay": "2026-12-01",
-  "bless-hotel-ibiza": "2026-12-03",
   "boca-de-agua-bacalar": "2026-12-01",
   "boen-gard": "2026-12-01",
   "boheme-mykonos-town": "2026-12-01",
@@ -35774,7 +35902,6 @@
   "castel-monastero": "2026-12-01",
   "castello-di-reschio-umbria": "2026-11-25",
   "castle-elvira": "2026-12-03",
-  "cavallo-point-lodge": "2026-11-25",
   "cavas-wine-lodge": "2026-12-03",
   "central-hotel-boutique": "2026-12-01",
   "central-park-voorburg": "2026-12-01",
@@ -35976,7 +36103,6 @@
   "hotel-otavalo": "2026-12-01",
   "hotel-petit-bois": "2026-12-01",
   "hotel-piz-buin-klosters": "2026-12-01",
-  "hotel-place-darmes": "2026-12-03",
   "hotel-restaurant-origines-par-adrien-descouls": "2026-12-01",
   "hotel-restaurant-spa-torkel": "2026-12-01",
   "hotel-saint-augustine": "2026-12-01",
@@ -36151,7 +36277,6 @@
   "paradero-todos-santos-exclusive-experiences": "2026-12-03",
   "park-hyatt-beaver-creek-resort-and-spa-vail-valley": "2026-11-29",
   "park-hyatt-kuala-lumpur": "2026-11-25",
-  "park-hyatt-washington": "2026-11-29",
   "parkhotel-egerner-hofe": "2026-11-25",
   "patina-maldives": "2026-11-25",
   "patrick-hellmann-schlosshotel": "2026-11-25",
@@ -36160,7 +36285,6 @@
   "pickering-house-inn": "2026-12-02",
   "pillows-grand-boutique-hotel-ter-borch-zwolle": "2026-12-03",
   "platan-manor": "2026-12-03",
-  "platinum-palace-boutique-hotel-spa": "2026-12-03",
   "pnoe-breathing-life": "2026-12-03",
   "posada-del-angel": "2026-12-03",
   "post-house": "2026-12-03",
@@ -36278,7 +36402,6 @@
   "the-carlton-milan-a-rocco-forte-hotel": "2026-11-25",
   "the-celestine-new-orleans": "2026-12-01",
   "the-chedi-hegra-alula": "2026-12-03",
-  "the-chedi-lustica-bay": "2026-12-01",
   "the-collective-at-woolsery": "2026-12-03",
   "the-colony-hotel": "2026-12-03",
   "the-comodo-bad-gastein": "2026-12-03",
@@ -36287,7 +36410,6 @@
   "the-dorchester-dorchester-collection": "2026-11-25",
   "the-douglas": "2026-12-01",
   "the-feathers-hotel-at-woodstock": "2026-12-01",
-  "the-fife-arms": "2026-11-25",
   "the-georgian": "2026-12-03",
   "the-harper-langham": "2026-12-01",
   "the-heywood-hotel": "2026-12-03",
@@ -36296,7 +36418,6 @@
   "the-hotel-chalet": "2026-12-03",
   "the-islington-hotel": "2026-12-03",
   "the-kumaon": "2026-11-25",
-  "the-lana-dorchester-dubai": "2026-11-25",
   "the-largo": "2026-12-03",
   "the-library-samui": "2026-11-25",
   "the-lincoln-hotel": "2026-12-03",
