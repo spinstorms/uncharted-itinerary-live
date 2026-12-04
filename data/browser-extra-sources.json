@@ -1559,6 +1559,25 @@
    "checked": "2026-12-04"
   }
  ],
+ "dolce-vita-hotel-preidlhof": [
+  {
+   "source": "Booking.com",
+   "score": 9.6,
+   "scale": 10,
+   "reviews": 42,
+   "url": "https://www.booking.com/hotel/it/dolce-vita-preidlhof.en-gb.html",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/preidlhof-luxury-dolcevita-resort",
+   "checked": "2026-12-04",
+   "type": "critic"
+  }
+ ],
  "domaine-de-fontenille-fontenille-collection": [
   {
    "source": "The Telegraph",
@@ -2013,6 +2032,33 @@
    "url": "https://www.cntraveler.com/hotels/united-states/new-york/four-seasons-new-york",
    "checked": "2026-12-04",
    "type": "critic"
+  }
+ ],
+ "four-seasons-hotel-tokyo-at-marunouchi": [
+  {
+   "source": "Condé Nast Traveller",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveller.com/hotels/four-seasons-tokyo-at-marunouchi",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.8,
+   "scale": 10,
+   "reviews": 31,
+   "url": "https://www.expedia.co.uk/Tokyo-Hotels-Four-Seasons-Hotel-Tokyo-At-Marunouchi.h894625.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 133,
+   "url": "https://www.booking.com/hotel/jp/four-seasons-tokyo-at-marunouchi.html",
+   "checked": "2026-12-04"
   }
  ],
  "four-seasons-peninsula-papagayo": [
@@ -3376,6 +3422,24 @@
    "scale": 10,
    "reviews": 3041,
    "url": "https://www.booking.com/hotel/us/kimpton-hotel-theta-times-square.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
+ "kulm-hotel-st-moritz": [
+  {
+   "source": "Expedia",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 113,
+   "url": "https://www.expedia.com/St-Moritz-Hotels-Kulm-Hotel-St-Moritz.h6617916.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.5,
+   "scale": 10,
+   "reviews": 116,
+   "url": "https://www.booking.com/hotel/ch/kulm-st-moritz.en-gb.html",
    "checked": "2026-12-04"
   }
  ],
@@ -5222,6 +5286,16 @@
    "checked": "2026-12-04"
   }
  ],
+ "st-regis-aspen": [
+  {
+   "source": "Expedia",
+   "score": 9.2,
+   "scale": 10,
+   "reviews": 386,
+   "url": "https://www.expedia.co.uk/Aspen-Hotels-The-St-Regis-Aspen-Resort.h5594.Hotel-Information",
+   "checked": "2026-12-04"
+  }
+ ],
  "st-regis-deer-valley": [
   {
    "source": "Condé Nast Traveler",
@@ -5941,6 +6015,26 @@
    "checked": "2026-12-04"
   }
  ],
+ "the-swan-southwold": [
+  {
+   "source": "Booking.com",
+   "score": 9.1,
+   "scale": 10,
+   "reviews": 1407,
+   "url": "https://www.booking.com/hotel/gb/the-swan.en-gb.html",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "The Telegraph",
+   "score": 8,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/europe/united-kingdom/england/east-anglia/suffolk/hotels/the-swan-hotel/",
+   "checked": "2026-12-04",
+   "byline": "Sophie Butler",
+   "type": "critic"
+  }
+ ],
  "the-woodstock-inn-resort": [
   {
    "source": "Condé Nast Traveler",
@@ -6096,6 +6190,24 @@
    "url": "https://www.cntraveler.com/hotels/hotel-urso",
    "checked": "2026-12-04",
    "type": "critic"
+  }
+ ],
+ "viceroy-riviera-maya": [
+  {
+   "source": "Expedia",
+   "score": 9.6,
+   "scale": 10,
+   "reviews": 88,
+   "url": "https://www.expedia.co.uk/Playa-Del-Carmen-Hotels-Viceroy-Riviera-Maya-All-Inclusive.h18361546.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.1,
+   "scale": 10,
+   "reviews": 85,
+   "url": "https://www.booking.com/hotel/mx/viceroy-riviera-maya.en-gb.html",
+   "checked": "2026-12-04"
   }
  ],
  "villa-igiea-a-rocco-forte-hotel": [
