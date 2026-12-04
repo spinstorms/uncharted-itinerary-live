@@ -551,6 +551,33 @@
    "checked": "2026-12-04"
   }
  ],
+ "beverly-hills-hotel": [
+  {
+   "source": "Expedia",
+   "score": 9.8,
+   "scale": 10,
+   "reviews": 867,
+   "url": "https://www.expedia.co.uk/Los-Angeles-Hotels-The-Beverly-Hills-Hotel-Dorchester-Collection.h12057.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/los-angeles/the-beverly-hills-hotel-dorchester-collection",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.1,
+   "scale": 10,
+   "reviews": 170,
+   "url": "https://www.booking.com/hotel/us/the-beverly-hills.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
  "bless-hotel-ibiza": [
   {
    "source": "The Telegraph",
@@ -1478,6 +1505,24 @@
    "checked": "2026-12-04"
   }
  ],
+ "glee-nairobi-a-preferred-lvx-hotel": [
+  {
+   "source": "Expedia",
+   "score": 9.6,
+   "scale": 10,
+   "reviews": 152,
+   "url": "https://www.expedia.com/Nairobi-Hotels-Glee-Nairobi.h99889194.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.2,
+   "scale": 10,
+   "reviews": 745,
+   "url": "https://www.booking.com/hotel/ke/glee-nairobi.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
  "grad-otocec": [
   {
    "source": "The Telegraph",
@@ -1818,6 +1863,33 @@
    "url": "https://www.cntraveler.com/hotels/santa-monica/hotel-casa-del-mar",
    "checked": "2026-12-04",
    "type": "critic"
+  }
+ ],
+ "hotel-clermont": [
+  {
+   "source": "Expedia",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 1024,
+   "url": "https://www.expedia.co.uk/Atlanta-Hotels-Hotel-Clermont.h20646633.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/atlanta/hotel-clermont",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 8.8,
+   "scale": 10,
+   "reviews": 299,
+   "url": "https://www.booking.com/hotel/us/clermont-atlanta.en-gb.html",
+   "checked": "2026-12-04"
   }
  ],
  "hotel-continental": [
@@ -2332,6 +2404,43 @@
    "scale": 10,
    "reviews": 413,
    "url": "https://www.expedia.co.uk/Los-Cabos-Hotels-Las-Ventanas-Al-Paraiso.h41895.Hotel-Information",
+   "checked": "2026-12-04"
+  }
+ ],
+ "lasala-plaza-hotel-adults-only": [
+  {
+   "source": "Condé Nast Traveller",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveller.com/hotels/donostia-gipuzkoa/lasala-plaza-san-sebastian-hotel-review",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.6,
+   "scale": 10,
+   "reviews": 804,
+   "url": "https://www.expedia.co.uk/San-Sebastian-Hotels-Lasala-Plaza-Hotel.h23467248.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "The Telegraph",
+   "score": 9,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/europe/spain/san-sebastian/hotels/lasala-plaza-hotel/",
+   "checked": "2026-12-04",
+   "byline": "Marti Buckley",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.1,
+   "scale": 10,
+   "reviews": 892,
+   "url": "https://www.booking.com/hotel/es/plaza-lasala.en-gb.html",
    "checked": "2026-12-04"
   }
  ],
@@ -3308,6 +3417,33 @@
    "url": "https://www.cntraveller.com/article/sani-resort-halkidiki-greece-hotel-review",
    "checked": "2026-12-04",
    "type": "critic"
+  }
+ ],
+ "santa-teresa-rio-mgallery": [
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/brazil/laranjeiras/hotel-santa-teresa",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 469,
+   "url": "https://www.expedia.co.uk/Rio-De-Janeiro-Hotels-Santa-Teresa-Hotel-RJ-MGallery.h2226944.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.1,
+   "scale": 10,
+   "reviews": 441,
+   "url": "https://www.booking.com/hotel/br/santa-teresa.en-gb.html",
+   "checked": "2026-12-04"
   }
  ],
  "savoy-palace": [
