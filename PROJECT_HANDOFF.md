@@ -574,6 +574,20 @@ Park Hyatt Doha 4.8/1,018, Arlo Midtown 4.7/1,902, Mango Bay Phu Quoc 4.6/2,282,
 Resume: queue.json index 216 (make_batch2.py 216 218, then 218 220 ...; each browser_batch call has a 50 s limit, so 2 searches per call). The google.com tab must keep
 `soStep` in localStorage; clear soTA/soX/soXB after each ingest (done).
 
+## 4 Dec 2026, 07:00 — browser data run, part 4 (Oliver's built-in browser)
+Same method as parts 2–3 (tab-3 google.com, `soStep`, 2 searches per browser_batch, ~20 s apart; no CAPTCHA, no paid API,
+no scores changed). Queue items 216–241 of scripts/browser/ta/queue.json done.
+1. Tripadvisor +12 (tally 173): Fairmont Washington DC (= TA "Fairmont Washington D.C. Georgetown") 4.5/4,086, Taj Nadesar
+   Palace 4.9/1,047, The Berkeley 4.6/1,679, Bellevue Palace Bern 4.7/1,605, Andaz Munich 4.5/1,043, Bahía del Duque
+   4.5/4,074, Garrya Mu Cang Chai 5.0/666, Hyatt Place Bangkok Sukhumvit 4.4/1,259, Chèvre d'Or 4.6/1,142, Paradisus Gran
+   Canaria 4.7/2,108, Swissotel Krasnye Holmy 4.6/1,590, Nita Lake Lodge 4.7/2,664.
+   Skipped: Andaz Vienna Am Belvedere (Google's Tripadvisor hit was Hyatt Regency Vienna — different hotel).
+2. Extra sources +21 rows, 7 more hotels (36 total): e.g. Trump Chicago Telegraph 8/10 by Amber Gibson + Booking 9.4 (1,113)
+   + Expedia 9.6 (2,102); Legacy Yen Tu Telegraph 7/10 by Joshua Zukas; Grau Roig Booking 9.6 (259); W Hong Kong Booking
+   9.0 (583). Welcomhotel Pine N Peak: the queue query ("Welcomhotel By ITC Hotels India") was too vague, re-searched as
+   "Welcomhotel Pine N Peak Pahalgam".
+Resume: queue.json index 242 (make_batch2.py 242 244, ...). Note: item 243 (Eau Palm Beach xb) not yet run.
+
 ## 4 Dec 2026, 04:50 — 1.3.0 builds + logos everywhere (main session)
 - App 1.3.0 built (iOS build 30, Android versionCode 6) from commit 0818eba and auto-submitted (TestFlight + Google Play internal). App Store 1.3.0 listing text + What's New pushed in 13 languages (store.config.json version 1.3.0). Play release notes are in store/google-play/*/release_notes.txt (still to paste into Play Console).
 - N22/N23: 323 airline logos + Boeing/Airbus/Embraer logos bundled into every target (iOS widgets/CarPlay/StandBy/Live Activity, Watch app + complications, Android widget + live notification). No free logo found: Maldivian (Q2), Virgin Australia, China Eastern, China Airlines, SriLankan.

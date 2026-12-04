@@ -131,6 +131,25 @@
    "checked": "2026-12-04"
   }
  ],
+ "eau-palm-beach-resort-spa": [
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/palm-beach/eau-resort-and-spa",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 1000,
+   "url": "https://www.expedia.co.uk/Manalapan-Hotels-Eau-Palm-Beach-Resort-Spa.h8487.Hotel-Information",
+   "checked": "2026-12-04"
+  }
+ ],
  "es-saadi-marrakech-resort-palace": [
   {
    "source": "Expedia",
@@ -235,6 +254,24 @@
    "checked": "2026-12-04"
   }
  ],
+ "grau-roig-andorra": [
+  {
+   "source": "Booking.com",
+   "score": 9.6,
+   "scale": 10,
+   "reviews": 259,
+   "url": "https://www.booking.com/hotel/ad/grau-roig.en-gb.html",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.6,
+   "scale": 10,
+   "reviews": 222,
+   "url": "https://www.expedia.co.uk/Grau-Roig-Hotels-Grau-Roig-Andorra-Boutique-Hotel-Spa.h2172816.Hotel-Information",
+   "checked": "2026-12-04"
+  }
+ ],
  "ham-yard-hotel-firmdale-hotels": [
   {
    "source": "Condé Nast Traveler",
@@ -334,6 +371,60 @@
    "scale": 10,
    "reviews": 1003,
    "url": "https://uk.hotels.com/ho115943/hotel-vier-jahreszeiten-kempinski-munchen-munich-germany/",
+   "checked": "2026-12-04"
+  }
+ ],
+ "le-blanc-spa-resort-cancun-all-inclusive-adults-only": [
+  {
+   "source": "Expedia",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 1005,
+   "url": "https://www.expedia.co.uk/Cancun-Hotels-Le-Blanc-Spa-Resort-Cancun-Adults-Only-All-Inclusive.h27301.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.3,
+   "scale": 10,
+   "reviews": 169,
+   "url": "https://www.booking.com/hotel/mx/le-blanc-spa-resort.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
+ "legacy-yen-tu-mgallery": [
+  {
+   "source": "Expedia",
+   "score": 9.2,
+   "scale": 10,
+   "reviews": 84,
+   "url": "https://www.expedia.co.uk/Uong-Bi-Hotels-Legacy-Yen-Tu-MGallery.h26986139.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "The Telegraph",
+   "score": 7,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/asia/vietnam/hotels/legacy-yen-tu-mgallery-by-sofitel-hotel/",
+   "checked": "2026-12-04",
+   "byline": "Joshua Zukas",
+   "type": "critic"
+  },
+  {
+   "source": "Hotels.com",
+   "score": 9.2,
+   "scale": 10,
+   "reviews": 83,
+   "url": "https://uk.hotels.com/ho864556448/legacy-yen-tu-mgallery-uong-bi-vietnam/",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.2,
+   "scale": 10,
+   "reviews": 358,
+   "url": "https://www.booking.com/hotel/vn/legacy-yen-tu-mgallery-by-sofitel.en-gb.html",
    "checked": "2026-12-04"
   }
  ],
@@ -602,6 +693,43 @@
    "checked": "2026-12-04"
   }
  ],
+ "trump-international-hotel-tower-chicago": [
+  {
+   "source": "The Telegraph",
+   "score": 8,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/north-america/united-states/chicago/hotels/trump-international-hotel-and-tower-chicago/",
+   "checked": "2026-12-04",
+   "byline": "Amber Gibson",
+   "type": "critic"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.6,
+   "scale": 10,
+   "reviews": 2102,
+   "url": "https://www.expedia.co.uk/Chicago-Hotels-Trump-International-Hotel-Tower-Chicago.h1723215.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Forbes Travel Guide",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.forbestravelguide.com/hotels/chicago-illinois/trump-international-hotel-tower-chicago",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 1113,
+   "url": "https://www.booking.com/hotel/us/trump-international-tower-chicago.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
  "tsuruko": [
   {
    "source": "Expedia",
@@ -635,6 +763,33 @@
    "scale": 10,
    "reviews": 138,
    "url": "https://www.expedia.co.uk/Benimantell-Hotels-VIVOOD-Landscape-Hotel-5E-Spa-Adults-Only.h11469528.Hotel-Information",
+   "checked": "2026-12-04"
+  }
+ ],
+ "w-hong-kong": [
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/hong-kong/w-hong-kong",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.2,
+   "scale": 10,
+   "reviews": 1003,
+   "url": "https://www.expedia.co.uk/Kowloon-Hotels-W-Hong-Kong.h2133542.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9,
+   "scale": 10,
+   "reviews": 583,
+   "url": "https://www.booking.com/hotel/hk/w-hong-kong.en-gb.html",
    "checked": "2026-12-04"
   }
  ],
@@ -672,6 +827,41 @@
    "scale": 10,
    "reviews": 16,
    "url": "https://www.booking.com/hotel/cn/waldorf-astoria-shanghai-qiantan.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
+ "welcomhotel-by-itc-hotels-pine-n-peak-pahalgam-premium-resort-overlook": [
+  {
+   "source": "Booking.com",
+   "score": 9.1,
+   "scale": 10,
+   "reviews": 126,
+   "url": "https://www.booking.com/hotel/in/welcomhotel-pine-n-peak-pahalgam.en-gb.html",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/pahalgam/welcomhotel-by-itc-hotels-pine-n-peak-pahalgam",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.2,
+   "scale": 10,
+   "reviews": 29,
+   "url": "https://www.expedia.co.in/Pahalgam-Hotels-Welcomhotel-By-ITC-Hotels.h20944700.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Hotels.com",
+   "score": 9.2,
+   "scale": 10,
+   "reviews": 29,
+   "url": "https://id.hotels.com/en/ho671230400/welcomhotel-by-itc-hotels-pine-n-peak-pahalgam-pahalgam-india/",
    "checked": "2026-12-04"
   }
  ],

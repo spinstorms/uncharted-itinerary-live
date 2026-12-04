@@ -1830,6 +1830,18 @@
    "status": "OPEN",
    "fetched": "2026-11-29"
   },
+  "andaz-munich-schwabinger-tor": {
+   "locationId": 15555300,
+   "name": "Andaz Munich Schwabinger Tor",
+   "rating": 4.5,
+   "reviewCount": 1043,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g187309-d15555300-Reviews-Andaz_Munich_Schwabinger_Tor-Munich_Upper_Bavaria_Bavaria.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "andaz-napa": {
    "locationId": 1370957,
    "name": "Andaz Napa, by Hyatt",
@@ -2814,6 +2826,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g652004-d10051497-Reviews-Baglioni_Masseria_Muzza_Resort_&_Spa-Otranto_Province_of_Lecce.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-01"
+  },
+  "bahia-del-duque-tenerife": {
+   "locationId": 248457,
+   "name": "Gran Hotel Bahía del Duque Resort",
+   "rating": 4.5,
+   "reviewCount": 4074,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g662606-d248457-Reviews-Gran_Hotel_Bahia_del_Duque_Resort-Costa_Adeje_Adeje_Tenerife_Canary_Islands.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "bairro-alto-hotel": {
    "locationId": 548451,
@@ -5495,6 +5519,18 @@
    "ranking": null,
    "awards": [],
    "url": "https://www.tripadvisor.co.uk/Hotel_Review-g656508-d207111-Reviews-Chateau_de_La_Barre-Conflans_sur_Anille_Sarthe_Pays_de_la_Loire.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "chateau-de-la-chevre-dor": {
+   "locationId": 207390,
+   "name": "Château de la Chèvre d'Or",
+   "rating": 4.6,
+   "reviewCount": 1142,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g187222-d207390-Reviews-La_Chevre_D_Or-Eze_French_Riviera_Cote_d_Azur_Provence_Alpes_Cote_d_Azur.html",
    "status": "OPEN",
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
@@ -8666,6 +8702,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "fairmont-washington-dc-gold-experience": {
+   "locationId": 217770,
+   "name": "Fairmont Washington D.C. Georgetown",
+   "rating": 4.5,
+   "reviewCount": 4086,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g28970-d217770-Reviews-Fairmont_Washington_D_C_Georgetown-Washington_DC_District_of_Columbia.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "fairmont-windsor-park": {
    "locationId": 21365965,
    "name": "Fairmont Windsor Park",
@@ -10564,6 +10612,18 @@
    "status": "OPEN",
    "fetched": "2026-12-01"
   },
+  "garrya-mu-cang-chai": {
+   "locationId": 32712599,
+   "name": "Garrya Mù Cang Chải",
+   "rating": 5,
+   "reviewCount": 666,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g23367429-d32712599-Reviews-Garrya_Mu_Cang_Ch_i-La_Pan_Tan_Lao_Cai_Province.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "garrya-nijo-castle-kyoto": {
    "locationId": 21292600,
    "name": "Garrya Nijo Castle Kyoto",
@@ -12384,6 +12444,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "hotel-bellevue-palace-bern": {
+   "locationId": 236358,
+   "name": "Bellevue Palace",
+   "rating": 4.7,
+   "reviewCount": 1605,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g188052-d236358-Reviews-Bellevue_Palace-Bern_Bern_Mittelland_District_Canton_of_Bern.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "hotel-bennett-charleston": {
    "locationId": 27766526,
    "name": "Hotel Bennett Charleston",
@@ -14038,6 +14110,18 @@
    "ranking": null,
    "awards": [],
    "url": "https://www.tripadvisor.co.uk/Hotel_Review-g255057-d256303-Reviews-Hyatt_Hotel_Canberra-Canberra_Australian_Capital_Territory.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "hyatt-place-bangkok-sukhumvit": {
+   "locationId": 12918754,
+   "name": "Hyatt Place Bangkok Sukhumvit 24",
+   "rating": 4.4,
+   "reviewCount": 1259,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g293916-d12918754-Reviews-Hyatt_Place_Bangkok_Sukhumvit_24-Bangkok.html",
    "status": "OPEN",
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
@@ -20079,6 +20163,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "nita-lake-lodge-resort-spa": {
+   "locationId": 681334,
+   "name": "Nita Lake Lodge",
+   "rating": 4.7,
+   "reviewCount": 2664,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g154948-d681334-Reviews-Nita_Lake_Lodge-Whistler_British_Columbia.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "nixe-boutiquehotel-spa": {
    "locationId": 1584285,
    "name": "nixe | Boutiquehotel & Spa",
@@ -21248,6 +21344,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g293962-d1142847-Reviews-Paradise_Road_Tintagel_Colombo-Colombo_Western_Province.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-03"
+  },
+  "paradisus-gran-canaria": {
+   "locationId": 238899,
+   "name": "Paradisus Gran Canaria",
+   "rating": 4.7,
+   "reviewCount": 2108,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g562818-d238899-Reviews-Paradisus_Gran_Canaria-San_Agustin_Maspalomas_San_Bartolome_de_Tirajana_Gran_Canaria_Ca.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "paradisus-palma-real": {
    "locationId": 583034,
@@ -26933,6 +27041,18 @@
    "status": "OPEN",
    "fetched": "2026-11-27"
   },
+  "swissotel-krasnye-holmy": {
+   "locationId": 565555,
+   "name": "Swissotel Krasnye Holmy Moscow",
+   "rating": 4.6,
+   "reviewCount": 1590,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g298484-d565555-Reviews-Swissotel_Krasnye_Holmy_Moscow-Moscow_Central_Russia.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "taaktana-labuan-bajo": {
    "locationId": 27434184,
    "name": "TA'AKTANA, a Luxury Collection Resort & Spa, Labuan Bajo",
@@ -27089,6 +27209,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g304554-d13005940-Reviews-Taj_Mahal_Tower_Mumbai-Mumbai_Maharashtra.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-03"
+  },
+  "taj-nadesar-palace-varanasi": {
+   "locationId": 1235764,
+   "name": "Taj Nadesar Palace",
+   "rating": 4.9,
+   "reviewCount": 1047,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g297685-d1235764-Reviews-Taj_Nadesar_Palace-Varanasi_Varanasi_District_Uttar_Pradesh.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "taj-palace-new-delhi": {
    "locationId": 302181,
@@ -27464,6 +27596,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g60763-d8615610-Reviews-The_Beekman_A_Thompson_Hotel_by_Hyatt-New_York_City_New_York.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-29"
+  },
+  "the-berkeley-london": {
+   "locationId": 187989,
+   "name": "The Berkeley",
+   "rating": 4.6,
+   "reviewCount": 1679,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g186338-d187989-Reviews-The_Berkeley-London_England.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "the-bernic-hotel-new-york-city": {
    "locationId": 8776490,
@@ -34605,7 +34749,6 @@
   "andaz-bali-by-hyatt": "2026-11-25",
   "andaz-condesa-mexico-city": "2026-11-29",
   "andaz-macau": "2026-11-29",
-  "andaz-munich-schwabinger-tor": "2026-11-29",
   "andaz-pattaya-jomtien-beach-by-hyatt": "2026-11-25",
   "andaz-peninsula-papagayo": "2026-11-25",
   "andaz-seoul-gangnam-by-hyatt": "2026-11-25",
@@ -34634,7 +34777,6 @@
   "azur-lodge": "2026-12-01",
   "baccarat-hotel-residences": "2026-12-01",
   "baglio-oneto": "2026-12-01",
-  "bahia-del-duque-tenerife": "2026-11-25",
   "bahia-vik-jose-ignacio": "2026-11-29",
   "ballyvolane-house": "2026-12-02",
   "balzac": "2026-12-01",
@@ -34709,7 +34851,6 @@
   "central-park-voorburg": "2026-12-01",
   "chalet-sofija": "2026-12-01",
   "charlotte-street-hotel-firmdale-hotels": "2026-12-01",
-  "chateau-de-la-chevre-dor": "2026-11-25",
   "chateau-de-la-gaude": "2026-11-25",
   "chateau-de-montcaud": "2026-11-25",
   "chateau-de-valmer": "2026-12-01",
@@ -34798,7 +34939,6 @@
   "estancia-vik-jose-ignacio": "2026-11-29",
   "etereo-auberge-riviera-maya": "2026-11-25",
   "fairmont-royal-palm-marrakesh": "2026-12-03",
-  "fairmont-washington-dc-gold-experience": "2026-12-01",
   "family-nature-resort-moar-gut": "2026-11-25",
   "fasano-las-piedras-punta-del-este": "2026-12-01",
   "finca-la-donaira": "2026-12-01",
@@ -34820,7 +34960,6 @@
   "gaia-riverlodge": "2026-11-25",
   "gajoen": "2026-11-25",
   "gardena-grodnerhof-hotel-spa": "2026-12-01",
-  "garrya-mu-cang-chai": "2026-12-01",
   "genieer-romantikhotel-das-schiff": "2026-12-01",
   "genieerhotel-bergergut": "2026-12-01",
   "gibbston-valley-lodge-and-spa": "2026-12-01",
@@ -34872,7 +35011,6 @@
   "hotel-barriere-fouquets-new-york": "2026-11-25",
   "hotel-barriere-le-fouquet-s": "2026-12-02",
   "hotel-barriere-les-neiges": "2026-12-02",
-  "hotel-bellevue-palace-bern": "2026-12-01",
   "hotel-belmar": "2026-11-29",
   "hotel-biaclyn-hakodate": "2026-12-01",
   "hotel-bo": "2026-12-01",
@@ -34951,7 +35089,6 @@
   "hotel-william-gray": "2026-12-03",
   "hotel-zaza-austin": "2026-12-03",
   "hotel-zaza-dallas": "2026-12-03",
-  "hyatt-place-bangkok-sukhumvit": "2026-12-02",
   "hyatt-zilara-riviera-maya-adults-only-all-inclusive": "2026-11-29",
   "hyatt-ziva-rose-hall-all-inclusive": "2026-11-29",
   "iberostar-grand-el-mirador-tenerife": "2026-11-25",
@@ -35094,7 +35231,6 @@
   "nekajui-ritz-carlton-reserve-costa-rica": "2026-11-25",
   "neri": "2026-12-03",
   "neuwirt-hotel-wirtshaus": "2026-12-01",
-  "nita-lake-lodge-resort-spa": "2026-12-03",
   "nobis-hotel-stockholm": "2026-12-03",
   "nobu-hotel": "2026-12-03",
   "norman": "2026-12-03",
@@ -35124,7 +35260,6 @@
   "palladium-hotel-mykonos": "2026-12-01",
   "palm-house": "2026-12-03",
   "paradero-todos-santos-exclusive-experiences": "2026-12-03",
-  "paradisus-gran-canaria": "2026-11-25",
   "park-hyatt-beaver-creek-resort-and-spa-vail-valley": "2026-11-29",
   "park-hyatt-kuala-lumpur": "2026-11-25",
   "park-hyatt-washington": "2026-11-29",
@@ -35249,9 +35384,7 @@
   "susana-balbo-winemakers-house-and-spa-suites-relais-and-chat": "2026-11-25",
   "sussurro": "2026-12-03",
   "susurros-del-corazon-auberge": "2026-11-25",
-  "swissotel-krasnye-holmy": "2026-12-03",
   "taj-51-buckingham-gate-suites-and-residences": "2026-12-03",
-  "taj-nadesar-palace-varanasi": "2026-12-03",
   "tenir-eco-hotel-shymbulak-mountain-resort": "2026-12-03",
   "teranka-formentera": "2026-12-01",
   "thanda-safari-lodge": "2026-12-03",
@@ -35260,7 +35393,6 @@
   "the-ashbee-hotel": "2026-12-03",
   "the-barai": "2026-12-03",
   "the-beaumont-hotel": "2026-11-25",
-  "the-berkeley-london": "2026-11-25",
   "the-blonde-hedgehog": "2026-12-03",
   "the-brando": "2026-11-25",
   "the-brant": "2026-12-03",
