@@ -116,6 +116,22 @@ def main() -> None:
                 res[hid] = rec
             if bn:
                 by_name.append(bn)
+    # extra photos for thin galleries (official websites, MICHELIN Guide pages): scripts/gallery_boost.py, links only
+    bf = ROOT / "data" / "gallery-boost.json"
+    if bf.exists():
+        boost = json.loads(bf.read_text(encoding="utf-8")).get("hotels") or {}
+        for hid, b in boost.items():
+            if not b or not b.get("photos"):
+                continue
+            rec = res.get(hid) or {"src": b.get("src") or "official", "photos": []}
+            have = {p["u"] for p in rec["photos"]}
+            for p in b["photos"]:
+                if len(rec["photos"]) >= 12:
+                    break
+                if p["u"] not in have:
+                    rec["photos"].append({"u": p["u"], "c": p.get("c") or ""})
+                    have.add(p["u"])
+            res[hid] = rec
     OUT.write_text(json.dumps({"updatedAt": datetime.now(timezone.utc).isoformat(timespec="seconds"),
                                "note": "LiteAPI (Nuitee) hotel photos, licensed for display with bookings. Max 8 per hotel.",
                                "matchedByName": sorted(by_name, key=lambda x: x["id"]),

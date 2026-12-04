@@ -1,0 +1,52 @@
+name: More photos for thin galleries (free, links only)
+
+# Free: no paid APIs. Official hotel websites (>=1200px photos) then MICHELIN Guide pages, for every hotel with
+# fewer than 6 photos. Saves only image addresses (data/gallery-boost.json), then reruns the gallery job, which
+# merges them into data/hotel-gallery.json and republishes the site + app photo list.
+on:
+  workflow_dispatch:
+    inputs:
+      refresh:
+        description: "Re-check hotels already boosted"
+        type: boolean
+        default: false
+  push:
+    branches: [main]
+    paths: [scripts/gallery_boost.py, .github/workflows/gallery-boost.yml, data/michelin-hotel-pages.json]
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: gallery-boost
+  cancel-in-progress: false
+
+jobs:
+  boost:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q pillow
+      - name: Find photos
+        run: python3 scripts/gallery_boost.py ${{ inputs.refresh && '--refresh' || '' }}
+      - name: Commit
+        id: commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/gallery-boost.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: more photos for thin galleries"
+            git pull --rebase -X ours origin main
+            git push origin main
+            echo "pushed=true" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Merge into the galleries and publish
+        if: steps.commit.outputs.pushed == 'true'
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: gh workflow run fetch-gallery.yml --ref main
