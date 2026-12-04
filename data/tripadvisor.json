@@ -2954,6 +2954,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "auberge-la-feniere": {
+   "locationId": 455570,
+   "name": "HÔTEL",
+   "rating": 3.8,
+   "reviewCount": 306,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g608804-d455570-Reviews-Hotel_Auberge_La_Feniere-Cadenet_Luberon_Vaucluse_Provence_Alpes_Cote_d_Azur.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "auberge-saint-antoine": {
    "locationId": 209426,
    "name": "Auberge Saint-Antoine",
@@ -5684,6 +5696,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "casa-clat": {
+   "locationId": 26338194,
+   "name": "CASA CLAT",
+   "rating": 4.5,
+   "reviewCount": 32,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g187881-d26338194-Reviews-Casa_Clat-Cagliari_Province_of_Cagliari_Sardinia.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "casa-cook-el-gouna": {
    "locationId": 18976671,
    "name": "Casa Cook El Gouna",
@@ -5996,6 +6020,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g1214186-d676520-Reviews-Casas_da_Lapa_Nature_&_Spa_Hotel-Lapa_dos_Dinheiros_Guarda_District.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-01"
+  },
+  "casas-del-xvi-vignette-collection-by-ihg": {
+   "locationId": 5828567,
+   "name": "CASAS DEL XVI",
+   "rating": 4.7,
+   "reviewCount": 272,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g147289-d5828567-Reviews-Casas_del_XVI-Santo_Domingo_Santo_Domingo_Province_Dominican_Republic.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "cashel-palace": {
    "locationId": 23253307,
@@ -13821,6 +13857,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "heidelberg-suites": {
+   "locationId": 1147518,
+   "name": "House of Hütter",
+   "rating": 4.5,
+   "reviewCount": 706,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g187286-d1147518-Reviews-House_of_Hutter_Heidelberg_Suites_Spa-Heidelberg_Baden_Wurttemberg.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "heights-house-hotel": {
    "locationId": 23579084,
    "name": "Heights House Hotel",
@@ -18590,6 +18638,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g805488-d12829570-Reviews-Katikies_Mykonos-Agios_Ioannis_Diakoftis_Mykonos.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-03"
+  },
+  "katikies-santorini-gea-house": {
+   "locationId": 231226,
+   "name": "KATIKIES SANTORINI",
+   "rating": 4.8,
+   "reviewCount": 1527,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g482941-d231226-Reviews-Katikies_Santorini-Oia_Santorini_Cyclades_South_Aegean.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "keemala-phuket": {
    "locationId": 7856400,
@@ -26251,6 +26311,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "platan-manor": {
+   "locationId": 2012782,
+   "name": "PLATAN UDVARHAZ",
+   "rating": 4.5,
+   "reviewCount": 57,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g274917-d2012782-Reviews-Platan_Udvarhaz-Tata_Komarom_Esztergom_County_Central_Transdanubia.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "plataran-komodo-resort-spa": {
    "locationId": 6218124,
    "name": "Plataran Komodo Resort & Spa",
@@ -31209,15 +31281,16 @@
    "fetched": "2026-11-25"
   },
   "st-regis-cap-cana": {
-   "locationId": 33421000,
-   "name": "The St Regis Cap Cana Resort",
-   "rating": 5.0,
-   "reviewCount": 1,
+   "locationId": 28445923,
+   "name": "The St. Regis Cap Cana Resort",
+   "rating": 4.2,
+   "reviewCount": 163,
    "ranking": null,
    "awards": [],
-   "url": "https://www.tripadvisor.com/Hotel_Review-g16884615-d33421000-Reviews-The_St_Regis_Cap_Cana_Resort-Cap_Cana_Punta_Cana.html?m=70260",
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g147293-d28445923-Reviews-The_St_Regis_Cap_Cana_Resort-Punta_Cana_La_Altagracia_Province_Dominican_Republic.html",
    "status": "OPEN",
-   "fetched": "2026-11-25"
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "st-regis-deer-valley": {
    "locationId": 1555959,
@@ -33366,6 +33439,18 @@
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
   },
+  "the-harper-langham": {
+   "locationId": 19220136,
+   "name": "THE HARPER",
+   "rating": 4.3,
+   "reviewCount": 361,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g1929832-d19220136-Reviews-The_Harper-Langham_Holt_Norfolk_East_Anglia_England.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "the-hay-adams-hotel": {
    "locationId": 84117,
    "name": "The Hay-Adams",
@@ -35182,6 +35267,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g297565-d1886109-Reviews-The_Remote_Resort_Fiji_Islands-Savusavu_Vanua_Levu.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "the-resort-at-paws-up": {
+   "locationId": 528223,
+   "name": "PAWS UP MONTANA",
+   "rating": 4.5,
+   "reviewCount": 726,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g45199-d528223-Reviews-Paws_Up_Montana-Greenough_Montana.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "the-resort-at-pelican-hill": {
    "locationId": 1146335,
@@ -37198,6 +37295,18 @@
    "status": "OPEN",
    "fetched": "2026-12-01"
   },
+  "the-venice-venice-hotel": {
+   "locationId": 25331703,
+   "name": "THE VENICE VENICE HOTEL",
+   "rating": 4.1,
+   "reviewCount": 55,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g187870-d25331703-Reviews-The_Venice_Venice_Hotel-Venice_Veneto.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "the-victoria": {
    "locationId": 313180,
    "name": "THE VICTORIA",
@@ -38388,6 +38497,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g5561695-d25459586-Reviews-Vermelho_Melides-Melides_Grandola.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-03"
+  },
+  "verno-house": {
+   "locationId": 2156366,
+   "name": "Verno House Budapest Vignette Collection by IHG",
+   "rating": 4.7,
+   "reviewCount": 77,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g274887-d2156366-Reviews-Verno_House_Budapest_Vignette_Collection_by_IHG-Budapest_Central_Hungary.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "vetera-matera": {
    "locationId": 32867935,
@@ -40514,7 +40635,6 @@
   "art-paradiso-paradise-city": "2026-12-01",
   "atami-izusan-karaku": "2026-12-01",
   "au-cur-du-village": "2026-12-01",
-  "auberge-la-feniere": "2026-12-01",
   "auberge-tokito": "2026-12-01",
   "avalon-coastal-retreat": "2026-12-02",
   "awasi-iguazu": "2026-11-25",
@@ -40539,8 +40659,6 @@
   "camissa-house": "2026-12-03",
   "cap-menorca": "2026-12-01",
   "casa-caban-hayama": "2026-12-01",
-  "casa-clat": "2026-12-01",
-  "casas-del-xvi-vignette-collection-by-ihg": "2026-12-01",
   "cascioni-eco-retreat": "2026-12-01",
   "castle-elvira": "2026-12-03",
   "cavas-wine-lodge": "2026-12-03",
@@ -40607,7 +40725,6 @@
   "hacienda-vison-hotel": "2026-12-01",
   "hakone-gora-karaku": "2026-12-01",
   "harbor-house-inn": "2026-12-01",
-  "heidelberg-suites": "2026-12-01",
   "heights-melasti-bali": "2026-11-25",
   "hemingways-ol-seki-mara-camp": "2026-12-01",
   "hilton-frankfurt-gravenbruch": "2026-12-03",
@@ -40653,7 +40770,6 @@
   "juvet-landscape-hotel": "2026-12-01",
   "kamalame-cay-bahamas": "2026-11-25",
   "kamalaya-wellness-sanctuary": "2026-12-03",
-  "katikies-santorini-gea-house": "2026-12-03",
   "katikies-santorini-pelagos-house": "2026-12-03",
   "kin-house-wiltshire": "2026-11-25",
   "kinugawa-keisui": "2026-12-03",
@@ -40715,7 +40831,6 @@
   "palm-house": "2026-12-03",
   "penmaenuchaf": "2026-12-03",
   "pickering-house-inn": "2026-12-02",
-  "platan-manor": "2026-12-03",
   "posada-del-angel": "2026-12-03",
   "predi-son-jaumell": "2026-12-03",
   "prospect-berkshires": "2026-12-01",
@@ -40790,7 +40905,6 @@
   "the-cottages-at-little-saint": "2026-12-03",
   "the-dorchester-dorchester-collection": "2026-11-25",
   "the-douglas": "2026-12-01",
-  "the-harper-langham": "2026-12-01",
   "the-heywood-hotel": "2026-12-03",
   "the-hiramatsu-hotels-resorts-kashikojima": "2026-12-03",
   "the-hornibrook-mansion": "2026-11-25",
@@ -40815,14 +40929,12 @@
   "the-point": "2026-12-03",
   "the-potlatch-club-boutique-hotel": "2026-12-01",
   "the-reserve-hotel": "2026-12-01",
-  "the-resort-at-paws-up": "2026-11-25",
   "the-royal-hotel": "2026-12-01",
   "the-royal-madikwe-luxury-safari-villas": "2026-12-02",
   "the-sandpiper": "2026-12-03",
   "the-singular-santiago": "2026-12-03",
   "the-stavrand-russian-river-valley": "2026-12-03",
   "the-temple-house-chengdu": "2026-11-27",
-  "the-venice-venice-hotel": "2026-12-03",
   "the-white-elephant-palm-beach": "2026-12-03",
   "tillingham-winery": "2026-12-01",
   "timbers-kauai-ocean-club-residences": "2026-12-03",
@@ -40831,7 +40943,6 @@
   "ullrhaus-st-anton": "2026-12-03",
   "vakko-hotel-sumahan-bosphorus": "2026-12-03",
   "velaa-private-island": "2026-11-25",
-  "verno-house": "2026-12-03",
   "version-maquis-citadelle": "2026-12-01",
   "vestige-son-ermita": "2026-12-01",
   "villa-eden-the-private-retreat": "2026-11-25",

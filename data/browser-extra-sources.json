@@ -3087,6 +3087,43 @@
    "checked": "2026-12-04"
   }
  ],
+ "hotel-metropole-venice": [
+  {
+   "source": "The Telegraph",
+   "score": 8,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/europe/italy/veneto/venice/hotels/hotel-metropole/",
+   "checked": "2026-12-04",
+   "byline": "Nicky Swallow",
+   "type": "critic"
+  },
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/venice/hotel-metropole",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Expedia",
+   "score": 9,
+   "scale": 10,
+   "reviews": 801,
+   "url": "https://www.expedia.co.uk/Venice-Hotels-Hotel-Metropole-Venezia.h24473.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 8.6,
+   "scale": 10,
+   "reviews": 391,
+   "url": "https://www.booking.com/hotel/it/metropole-spa-wellness.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
  "hotel-motto-vienna": [
   {
    "source": "Booking.com",
@@ -3750,6 +3787,33 @@
    "checked": "2026-12-04"
   }
  ],
+ "le-couvent-des-minimes-un-hotel-and-spa-loccitane-en-provenc": [
+  {
+   "source": "Expedia",
+   "score": 9.6,
+   "scale": 10,
+   "reviews": 100,
+   "url": "https://www.expedia.co.uk/Mane-Hotels-Le-Couvent-Des-Minimes-Hotel-Spa.h1848330.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/france/mane-en-provence/le-couvent-des-minimes-hotel-and-spa",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.5,
+   "scale": 10,
+   "reviews": 626,
+   "url": "https://www.booking.com/hotel/fr/le-couvent-des-minimes-spa.fr.html",
+   "checked": "2026-12-04"
+  }
+ ],
  "le-germain-charlevoix-hotel-spa": [
   {
    "source": "Expedia",
@@ -3782,6 +3846,24 @@
    "scale": 10,
    "reviews": 996,
    "url": "https://uk.hotels.com/ho463064/hotel-spa-le-germain-charlevoix-baie-st-paul-canada/",
+   "checked": "2026-12-04"
+  }
+ ],
+ "le-place-darmes": [
+  {
+   "source": "Booking.com",
+   "score": 9,
+   "scale": 10,
+   "reviews": 641,
+   "url": "https://www.booking.com/hotel/lu/le-place-d-armes.html",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.6,
+   "scale": 10,
+   "reviews": 548,
+   "url": "https://www.expedia.co.uk/Luxembourg-City-Hotels-Hotel-Le-Place-D-Armes.h3954741.Hotel-Information",
    "checked": "2026-12-04"
   }
  ],
@@ -4985,6 +5067,24 @@
    "checked": "2026-12-04"
   }
  ],
+ "roset-hotel-residence": [
+  {
+   "source": "Expedia",
+   "score": 9.6,
+   "scale": 10,
+   "reviews": 376,
+   "url": "https://www.expedia.com/Bratislava-Hotels-Roset-Hotel-Residence.h2219872.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 1756,
+   "url": "https://www.booking.com/hotel/sk/tulip-house-boutique-hotel-bratislava.html",
+   "checked": "2026-12-04"
+  }
+ ],
  "rosewood-mansion-on-turtle-creek": [
   {
    "source": "Condé Nast Traveler",
@@ -5063,6 +5163,25 @@
    "scale": 10,
    "reviews": 1000,
    "url": "https://uk.hotels.com/ho557668704/sagamore-pendry-baltimore-baltimore-united-states-of-america/",
+   "checked": "2026-12-04"
+  }
+ ],
+ "san-domenico-palace-taormina": [
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/italy/catania/san-domenico-palace-hotel--taormina",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.8,
+   "scale": 10,
+   "reviews": 138,
+   "url": "https://www.booking.com/hotel/it/san-domenico-palace.en-gb.html",
    "checked": "2026-12-04"
   }
  ],
@@ -6282,6 +6401,34 @@
    "scale": 10,
    "reviews": 44,
    "url": "https://www.expedia.co.uk/Tunuyan-Hotels-The-Vines-Resort-Spa.h7256587.Hotel-Information",
+   "checked": "2026-12-04"
+  }
+ ],
+ "the-vineyard-hotel": [
+  {
+   "source": "The Telegraph",
+   "score": 8,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/europe/united-kingdom/england/berkshire/hotels/the-vineyard-hotel/",
+   "checked": "2026-12-04",
+   "byline": "Penny Walker",
+   "type": "critic"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 261,
+   "url": "https://www.expedia.co.uk/Newbury-Hotels-The-Vineyard.h562214.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 8.9,
+   "scale": 10,
+   "reviews": 263,
+   "url": "https://www.booking.com/hotel/gb/thevineyardatstockross.en-gb.html",
    "checked": "2026-12-04"
   }
  ],
