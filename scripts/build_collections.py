@@ -30,6 +30,9 @@ SKI_PLACES = re.compile(
     r"aspen|vail|beaver creek|telluride|jackson hole|park city|deer valley|whistler|niseko|hakuba|tignes|les arcs|"
     r"andermatt|arosa|davos|klosters|saas-fee|obergurgl|sölden|solden|big sky|sun valley", re.I)
 
+# island resorts that have no villas over the water (beach / land villas only)
+NO_WATER_VILLAS = {"the-brando", "soneva-fushi", "banyan-tree-vabbinfaru"}
+
 NOT_A_PALACE = re.compile(
     r"riu palace|b[aá]varo palace|iberostar|\bh10\b|hipotels|gloria palace|palazzo versace|wynn palace|grand lisboa|"
     r"elba palace|minos palace|platinum palace|chateau marmont|chateau whistler|fort lauderdale|palace hotel tokyo|"
@@ -40,8 +43,9 @@ NOT_A_PALACE = re.compile(
 COLLECTIONS: list[dict[str, Any]] = [
     {"slug": "overwater-villas", "title": "Best overwater villas", "short": "Overwater villas",
      "sub": "Villas over the lagoon in the Maldives, French Polynesia and beyond, best StayOdds score first.",
-     "test": lambda h, t: bool(re.search(r"over-?water|water villa|water bungalow|lagoon villa|water pavilion", t))
-     or h.get("country") in ("Maldives", "French Polynesia")},
+     "test": lambda h, t: h.get("id") not in NO_WATER_VILLAS
+     and (bool(re.search(r"over-?water|water villa|water bungalow|lagoon villa|water pavilion|on stilts", t))
+          or h.get("country") in ("Maldives", "French Polynesia"))},
     {"slug": "safari-lodges", "title": "Best safari lodges & camps", "short": "Safari lodges",
      "sub": "Lodges and tented camps in Africa's great game reserves, best StayOdds score first.",
      "test": lambda h, t: h.get("country") in SAFARI_COUNTRIES
@@ -114,7 +118,7 @@ def select(hotels: list[dict[str, Any]], score: Callable[[dict[str, Any]], int |
 CSS = """
 <style>
 .co-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px}
-.co-card{position:relative;border-radius:18px;overflow:hidden;background:#1f2937;aspect-ratio:4/3;box-shadow:0 6px 22px rgba(15,23,42,.14)}
+.co-card{position:relative;border-radius:18px;overflow:hidden;background:linear-gradient(135deg,#0f766e,#0b2540);aspect-ratio:4/3;box-shadow:0 6px 22px rgba(15,23,42,.14)}
 .co-card a{position:absolute;inset:0;color:#fff;text-decoration:none}
 .co-card img.co-ph{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
 .co-card:hover img.co-ph{transform:scale(1.04)}
@@ -137,11 +141,42 @@ CSS = """
 """
 
 
+THUMBS = {p.stem for p in (ROOT / "assets" / "thumbs").glob("*.webp")}
+
+
+def _imgs(h: dict[str, Any], photos: dict[str, list[str]]) -> list[str]:
+    """Best first: our own saved copy, then the hotel's gallery (remote), then its listed thumbnail."""
+    out: list[str] = []
+    if h.get("cardPhoto"):
+        out.append("/" + h["cardPhoto"])
+    if h["id"] in THUMBS:
+        out.append(f"/assets/thumbs/{h['id']}.webp")
+    if (h.get("thumbnail") or "").startswith("assets/"):
+        out.append("/" + h["thumbnail"])
+    out += (photos.get(h["id"]) or [])[:3]
+    if str(h.get("thumbnail") or "").startswith("http"):
+        out.append(h["thumbnail"])
+    seen: list[str] = []
+    for u in out:
+        if u not in seen:
+            seen.append(u)
+    return seen
+
+
 def _img(h: dict[str, Any], photos: dict[str, list[str]]) -> str:
-    if h.get("cardPhoto") or (h.get("thumbnail") or "").startswith("assets/"):
-        return "/" + (h.get("cardPhoto") or h["thumbnail"])
-    ph = photos.get(h["id"]) or []
-    return ph[0] if ph else (h.get("thumbnail") or "")
+    l = _imgs(h, photos)
+    return l[0] if l else ""
+
+
+def _img_tag(h: dict[str, Any], photos: dict[str, list[str]], alt: str) -> str:
+    l = _imgs(h, photos)
+    if not l:
+        return ""
+    rest = "|".join(l[1:])
+    # if a photo fails to load, try the next one; with none left, hide it (the card's colour shows instead)
+    onerr = "var n=(this.dataset.next||'').split('|').filter(Boolean);if(n.length){this.dataset.next=n.slice(1).join('|');this.src=n[0];}else{this.remove();}"
+    return (f'<img class="co-ph" src="{esc(l[0])}" data-next="{esc(rest)}" onerror="{esc(onerr)}" alt="{esc(alt)}" '
+            'loading="lazy" referrerpolicy="no-referrer">')
 
 
 def _card(i: int, h: dict[str, Any], pct: int, photos: dict[str, list[str]], logos: dict[str, str]) -> str:
@@ -149,7 +184,7 @@ def _card(i: int, h: dict[str, Any], pct: int, photos: dict[str, list[str]], log
     logo = logos.get(h.get("brand") or "")
     return (
         f'<li class="co-card"><a href="/stayodds/{esc(h["id"])}/">'
-        + (f'<img class="co-ph" src="{esc(src)}" alt="{esc(h["name"])}" loading="lazy" referrerpolicy="no-referrer">' if src else "")
+        + _img_tag(h, photos, h["name"])
         + '<span class="co-shade"></span>'
         f'<span class="co-rank">{i}</span><span class="co-pct">{pct}%</span>'
         + (f'<span class="co-logo"><img src="{esc(logo)}" alt="{esc(h.get("brand"))}" loading="lazy"></span>' if logo else "")
@@ -216,7 +251,7 @@ def write_collections(dist: Path, hotels: list[dict[str, Any]], template: str, c
     # index
     cards = "".join(
         f'<li class="co-card co-big"><a href="/collections/{c["slug"]}/">'
-        f'<img class="co-ph" src="{esc(_img(sel[c["slug"]][0], photos))}" alt="" loading="lazy" referrerpolicy="no-referrer">'
+        f'{_img_tag(sel[c["slug"]][0], photos, "")}'
         '<span class="co-shade"></span>'
         f'<span class="co-txt"><div class="co-name">{esc(c["title"])}</div><div class="co-loc">{esc(c["sub"])}</div>'
         f'<div class="co-count">{len(sel[c["slug"]])} hotels &rarr;</div></span></a></li>'

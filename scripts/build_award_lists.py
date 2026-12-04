@@ -298,7 +298,8 @@ def render(lst: dict[str, Any], hotels: list[dict[str, Any]], head: str, foot: s
             f"{present} of the {total:,} one-Key hotels in the 2026 selection."
         )
     else:
-        note = f"{present} of {total} three-Key hotels are listed."
+        note = (f"All {total} three-Key hotels in the 2026 selection are listed ({present} entries, as some groups list each property)."
+                if present >= total else f"{present} of {total} three-Key hotels are listed.")
     tabs = "".join(
         f'<a href="/lists/{x["slug"]}/"{" class=on" if x["slug"] == lst["slug"] else ""}>{esc(x["short"])}</a>' for x in LISTS
     )

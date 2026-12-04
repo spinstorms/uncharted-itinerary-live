@@ -82,7 +82,7 @@ CSS = """
 <style>
 .hd-quick{display:flex;gap:8px;overflow-x:auto;padding:2px 0 8px;margin:0 0 14px}
 .hd-q{flex:none;display:flex;flex-direction:column;align-items:flex-start;gap:1px;background:#fff;border:1px solid #D1D5DB;border-radius:12px;padding:9px 14px;cursor:pointer;font:inherit;color:#0F172A;min-height:44px}
-.hd-q b{font-size:14px}.hd-q span{font-size:12px;color:#64748B}
+.hd-q b{font-size:14px}.hd-q span{font-size:12px;color:#475569}
 .hd-q[aria-pressed="true"]{background:#16A34A;border-color:#16A34A;color:#fff}.hd-q[aria-pressed="true"] span{color:#DCFCE7}
 .hd-filters{display:flex;gap:8px;overflow-x:auto;padding:2px 0 6px;margin:0 0 10px}
 .hd-filters button{flex:none;font:inherit;font-size:13.5px;font-weight:700;padding:9px 14px;border-radius:999px;border:1px solid #FDBA74;background:#FFF7ED;color:#9A3412;cursor:pointer;min-height:40px}

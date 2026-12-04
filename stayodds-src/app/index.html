@@ -44,10 +44,11 @@
     .store.ios { background: var(--ink); color: var(--sand); }
     .store.android { border: 1.5px dashed var(--line); color: var(--sub); cursor: default; }
     .store svg { width: 22px; height: 22px; flex: none; }
-    .webnote { margin: 14px 0 0; padding: 12px 14px; border-radius: 14px; background: #FFF4EC; border: 1px solid #F7C9AE; font-size: 15px; color: var(--ink); }
+    .webnote { margin: 14px 0 0; padding: 12px 14px; border-radius: 14px; background: #FFF4EC; border: 1px solid #F7C9AE; font-size: 15px; color: #2A1F17; }
     .webnote a { font-weight: 800; color: var(--orange); white-space: nowrap; }
     .webnote.android { font-size: 16.5px; background: var(--orange); border-color: var(--orange); color: #fff; }
     .webnote.android a { color: #fff; text-decoration: underline; }
+    @media (prefers-color-scheme: dark) { .webnote:not(.android) { background: #2A211B; border-color: #4A382C; color: #F4EDE3; } .webnote:not(.android) a { color: #FF9B6B; } }
     .made { margin-top: 16px; font-size: 14px; color: var(--sub); }
     .made a { font-weight: 700; }
     .shot { border-radius: 22px; overflow: hidden; border: 1px solid var(--line); box-shadow: 0 18px 50px rgba(0,0,0,.12); background: var(--card); }

@@ -404,3 +404,9 @@ html .h2h-swap-col .btn-outline,html .h2h-swap-btn{background:#FFFFFF!important;
 .award-cnt{font-size:11px;font-weight:700;opacity:.68}
 
 
+
+/* Phones: the header has no room for the Plan Trip pill (Trip Builder is in the menu), so the bar never runs off the edge */
+@media (max-width:440px){
+  html .site-header .nav-trips-pill{display:none!important}
+  html #so-lang{margin-left:6px!important}
+}
