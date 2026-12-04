@@ -4093,6 +4093,18 @@
    "status": "OPEN",
    "fetched": "2026-12-01"
   },
+  "biohotel-schwanen": {
+   "locationId": 1548610,
+   "name": "HOTEL SCHWANEN",
+   "rating": 4.7,
+   "reviewCount": 89,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g1549773-d1548610-Reviews-Hotel_Schwanen-Bizau_Bregenzerwald_Vorarlberg_Austrian_Alps.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "birdcage-33-hotel": {
    "locationId": 24141367,
    "name": "Birdcage 33 Hotel",
@@ -12924,6 +12936,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "golden-well-hotel-prague": {
+   "locationId": 277304,
+   "name": "GOLDEN WELL HOTEL",
+   "rating": 4.9,
+   "reviewCount": 2253,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g274707-d277304-Reviews-Golden_Well_Hotel-Prague_Bohemia.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "goldene-rose-karthaus": {
    "locationId": 1168724,
    "name": "Goldene Rose Karthaus",
@@ -15924,6 +15948,18 @@
    "ranking": null,
    "awards": [],
    "url": "https://www.tripadvisor.co.uk/Hotel_Review-g790291-d21506249-Reviews-Hotel_Le_Temple-Borobudur_Magelang_Central_Java_Java.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "hotel-le-toiny": {
+   "locationId": 149811,
+   "name": "HOTEL LE TOINY ST BARTH",
+   "rating": 4.6,
+   "reviewCount": 152,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g6351853-d149811-Reviews-Hotel_Le_Toiny_St_Barth-Toiny_St_Barthelemy.html",
    "status": "OPEN",
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
@@ -25240,6 +25276,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "palacio-de-los-angeles": {
+   "locationId": 34171149,
+   "name": "Hotel Palacio de los Angeles",
+   "rating": 4.6,
+   "reviewCount": 37,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g187512-d34171149-Reviews-Hotel_Palacio_de_los_Angeles-Haro_La_Rioja.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "palacio-de-los-duques-gran-melia": {
    "locationId": 228529,
    "name": "Palacio de los Duques Gran Meliá - The Leading Hotels of the World",
@@ -26953,6 +27001,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g1021467-d25044240-Reviews-Praia_do_Canal_Nature_Retreat-Aljezur_Faro_District.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-03"
+  },
+  "predi-son-jaumell": {
+   "locationId": 2578711,
+   "name": "PREDI SON JAUMELL HOTEL RURAL",
+   "rating": 4.7,
+   "reviewCount": 488,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g580281-d2578711-Reviews-Predi_Son_Jaumell_Hotel_Rural-Capdepera_Majorca_Balearic_Islands.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "prestonfield-house": {
    "locationId": 189563,
@@ -32184,6 +32244,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "susurros-del-corazon-auberge": {
+   "locationId": 24096328,
+   "name": "Susurros Del Corazón, Auberge Collection",
+   "rating": 4.9,
+   "reviewCount": 338,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g499443-d24096328-Reviews-Susurros_Del_Corazon_Auberge_Collection-Punta_de_Mita_Pacific_Coast.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "sutton-place-hotel-vancouver": {
    "locationId": 155846,
    "name": "The Sutton Place Hotel Vancouver",
@@ -33983,6 +34055,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g1390807-d23243930-Reviews-The_Hiramatsu_Hotels_&_Resorts_Karuizawa_Miyota-Miyota_machi_Kitasaku_gun.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "the-hornibrook-mansion": {
+   "locationId": 73179,
+   "name": "THE EMPRESS OF LITTLE ROCK",
+   "rating": 4.9,
+   "reviewCount": 382,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g60766-d73179-Reviews-The_Empress_Of_Little_Rock-Little_Rock_Arkansas.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "the-hotel-britomart": {
    "locationId": 21121760,
@@ -38990,6 +39074,18 @@
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
   },
+  "version-maquis-citadelle": {
+   "locationId": 11718414,
+   "name": "Hotel Et Spa Version Maquis Citadelle",
+   "rating": 4.8,
+   "reviewCount": 511,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g612416-d11718414-Reviews-Hotel_Et_Spa_Version_Maquis_Citadelle-Bonifacio_Corse_du_Sud_Corsica.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "vetera-matera": {
    "locationId": 32867935,
    "name": "Vetera Matera",
@@ -41185,7 +41281,6 @@
   "be-jardin-escondido-by-coppola": "2026-12-01",
   "beaverbrook-town-house": "2026-12-01",
   "belvedere-hotel-kingston": "2026-12-01",
-  "biohotel-schwanen": "2026-12-03",
   "blackberry-mountain-tennessee": "2026-11-25",
   "blackbird-byron-bay": "2026-12-01",
   "boca-de-agua-bacalar": "2026-12-01",
@@ -41242,7 +41337,6 @@
   "gibbston-valley-lodge-and-spa": "2026-12-01",
   "golden-rock-inn-nevis": "2026-12-01",
   "golden-rock-resort": "2026-12-01",
-  "golden-well-hotel-prague": "2026-12-03",
   "goto-retreat-by-onko-chishin": "2026-12-01",
   "grand-luxxe-residence-club-beach": "2026-12-03",
   "grand-park-hotel-rovinj-by-maistra-collection": "2026-12-01",
@@ -41266,7 +41360,6 @@
   "hotel-furstenhof-leipzig": "2026-12-03",
   "hotel-henrietta": "2026-12-01",
   "hotel-le-coucou": "2026-12-02",
-  "hotel-le-toiny": "2026-12-02",
   "hotel-lou-pinet-saint-tropez": "2026-12-02",
   "hotel-petit-bois": "2026-12-01",
   "hotel-restaurant-origines-par-adrien-descouls": "2026-12-01",
@@ -41337,12 +41430,10 @@
   "osteria-sincerita": "2026-12-01",
   "paiza-lofts": "2026-12-02",
   "palacio-can-marques": "2026-12-03",
-  "palacio-de-los-angeles": "2026-12-01",
   "palazzo-roma": "2026-12-03",
   "palazzo-talia": "2026-11-25",
   "pickering-house-inn": "2026-12-02",
   "posada-del-angel": "2026-12-03",
-  "predi-son-jaumell": "2026-12-03",
   "prospect-berkshires": "2026-12-01",
   "quercus": "2026-12-01",
   "quinta-sao-jose-do-barrilario-douro-wine-hotel-e-spa": "2026-12-03",
@@ -41394,7 +41485,6 @@
   "stonehurst-place-atlanta": "2026-12-03",
   "susana-balbo-winemakers-house-and-spa-suites-relais-and-chat": "2026-11-25",
   "sussurro": "2026-12-03",
-  "susurros-del-corazon-auberge": "2026-11-25",
   "tenir-eco-hotel-shymbulak-mountain-resort": "2026-12-03",
   "teranka-formentera": "2026-12-01",
   "thatch-caye-a-muyono-resort": "2026-12-03",
@@ -41411,7 +41501,6 @@
   "the-douglas": "2026-12-01",
   "the-heywood-hotel": "2026-12-03",
   "the-hiramatsu-hotels-resorts-kashikojima": "2026-12-03",
-  "the-hornibrook-mansion": "2026-11-25",
   "the-islington-hotel": "2026-12-03",
   "the-largo": "2026-12-03",
   "the-lindis-ahuriri": "2026-11-25",
@@ -41444,7 +41533,6 @@
   "tsuruko": "2026-12-01",
   "ullrhaus-st-anton": "2026-12-03",
   "vakko-hotel-sumahan-bosphorus": "2026-12-03",
-  "version-maquis-citadelle": "2026-12-01",
   "vestige-son-ermita": "2026-12-01",
   "villa-eden-the-private-retreat": "2026-11-25",
   "villa-fontelunga": "2026-12-03",

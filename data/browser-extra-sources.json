@@ -582,6 +582,17 @@
    "checked": "2026-12-04"
   }
  ],
+ "awasi-mendoza": [
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/lujan-de-cuyo/awasi-mendoza",
+   "checked": "2026-12-04",
+   "type": "critic"
+  }
+ ],
  "azuma-farm-koiwai": [
   {
    "source": "Travel + Leisure",
@@ -1059,6 +1070,33 @@
    "checked": "2026-12-04"
   }
  ],
+ "brick-hotel": [
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/mexico-city/brick-hotel",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.2,
+   "scale": 10,
+   "reviews": 232,
+   "url": "https://www.expedia.co.uk/Mexico-City-Hotels-Brick-Hotel.h3374393.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 8.5,
+   "scale": 10,
+   "reviews": 87,
+   "url": "https://www.booking.com/hotel/mx/brick.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
  "britannia-hotel-trondheim": [
   {
    "source": "Expedia",
@@ -1214,6 +1252,24 @@
    "scale": 10,
    "reviews": 1732,
    "url": "https://www.booking.com/hotel/gb/cameron.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
+ "carmel-taiba-exclusive-resort": [
+  {
+   "source": "Expedia",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 279,
+   "url": "https://www.expedia.co.uk/Fortaleza-Hotels-Carmel-Taiba-Exclusive-Resort.h38763582.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.2,
+   "scale": 10,
+   "reviews": 286,
+   "url": "https://www.booking.com/hotel/br/carmel-taiba-exclusive-resort.html",
    "checked": "2026-12-04"
   }
  ],
@@ -2714,6 +2770,25 @@
    "scale": 10,
    "reviews": 222,
    "url": "https://www.expedia.co.uk/Grau-Roig-Hotels-Grau-Roig-Andorra-Boutique-Hotel-Spa.h2172816.Hotel-Information",
+   "checked": "2026-12-04"
+  }
+ ],
+ "grootbos-private-nature-reserve": [
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/south-africa/swellendam/grootbos-private-nature-reserve",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.7,
+   "scale": 10,
+   "reviews": 20,
+   "url": "https://www.booking.com/hotel/za/grootbos-private-nature-reserve.lt.html",
    "checked": "2026-12-04"
   }
  ],
@@ -7077,6 +7152,33 @@
    "type": "critic"
   }
  ],
+ "the-tennessean-hotel": [
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/knoxville/the-tennessean",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 1000,
+   "url": "https://www.expedia.com/Knoxville-Hotels-The-Tennessean-Personal-Luxury-Hotel.h16736258.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.2,
+   "scale": 10,
+   "reviews": 297,
+   "url": "https://www.booking.com/hotel/us/the-tennessean.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
  "the-upper-house-hk": [
   {
    "source": "Condé Nast Traveller",
@@ -7211,6 +7313,24 @@
    "scale": 10,
    "reviews": 442,
    "url": "https://www.booking.com/hotel/us/thompson-washington-dc.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
+ "tintswalo-atlantic": [
+  {
+   "source": "Expedia",
+   "score": 9.8,
+   "scale": 10,
+   "reviews": 65,
+   "url": "https://www.expedia.com/Cape-Town-Hotels-Tintswalo-Atlantic.h2499372.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 189,
+   "url": "https://www.booking.com/hotel/za/tintswalo-atlantic.en-gb.html",
    "checked": "2026-12-04"
   }
  ],
