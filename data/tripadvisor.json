@@ -606,6 +606,18 @@
    "status": "OPEN",
    "fetched": "2026-12-01"
   },
+  "alexander-house-and-utopia-spa-an-slh-hotel": {
+   "locationId": 266742,
+   "name": "Alexander House & Utopia Spa",
+   "rating": 4.2,
+   "reviewCount": 3511,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g499616-d266742-Reviews-Alexander_House_Utopia_Spa-East_Grinstead_West_Sussex_England.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "aliee-istanbul": {
    "locationId": 33087555,
    "name": "Aliée Istanbul - A Paris Society Collection Hotel",
@@ -1918,6 +1930,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g31350-d10596080-Reviews-Andaz_Scottsdale_Resort_&_Bungalows-Scottsdale_Central_Arizona.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-29"
+  },
+  "andaz-seoul-gangnam-by-hyatt": {
+   "locationId": 17784746,
+   "name": "ANDAZ SEOUL GANGNAM",
+   "rating": 4.4,
+   "reviewCount": 879,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g294197-d17784746-Reviews-Andaz_Seoul_Gangnam-Seoul.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "andaz-shenzhen-bay": {
    "locationId": 23125632,
@@ -4275,6 +4299,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g40550-d270575-Reviews-Camden_Harbour_Inn-Camden_Mid_Coast_Maine.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-01"
+  },
+  "cameron-house": {
+   "locationId": 266256,
+   "name": "Cameron House On Loch Lomond",
+   "rating": 4,
+   "reviewCount": 7493,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g1052529-d266256-Reviews-Cameron_House_On_Loch_Lomond-Alexandria_Loch_Lomond_and_The_Trossachs_National_Park_Sc.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "campos-polanco": {
    "locationId": 23523453,
@@ -7936,6 +7972,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g15288777-d26350944-Reviews-Elva_Hotel_&_Restaurant-Skulestadmo_Voss_Municipality.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-01"
+  },
+  "emiliano-rio-an-slh-hotel": {
+   "locationId": 11665319,
+   "name": "EMILIANO RIO",
+   "rating": 4.5,
+   "reviewCount": 372,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g303506-d11665319-Reviews-Emiliano_Rio-Rio_de_Janeiro_State_of_Rio_de_Janeiro.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "emiliano-sao-paulo": {
    "locationId": 302001,
@@ -12801,6 +12849,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "hotel-de-russie-rome": {
+   "locationId": 232851,
+   "name": "HOTEL DE RUSSIE",
+   "rating": 4.6,
+   "reviewCount": 2542,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g187791-d232851-Reviews-Hotel_de_Russie-Rome_Lazio.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "hotel-de-tourrel": {
    "locationId": 7778012,
    "name": "Hôtel De Tourrel",
@@ -13109,6 +13169,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g194857-d233151-Reviews-Hotel_Il_Pellicano-Porto_Ercole_Monte_Argentario.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "hotel-imperial": {
+   "locationId": 195098,
+   "name": "Hotel Imperial, a Luxury Collection Hotel, Vienna",
+   "rating": 4.7,
+   "reviewCount": 2061,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g190454-d195098-Reviews-Hotel_Imperial_a_Luxury_Collection_Hotel_Vienna-Vienna.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "hotel-indigo-bintan-lagoi-beach-by": {
    "locationId": 27513271,
@@ -14305,6 +14377,18 @@
    "ranking": null,
    "awards": [],
    "url": "https://www.tripadvisor.co.uk/Hotel_Review-g150793-d481596-Reviews-Hyatt_Ziva_Puerto_Vallarta-Puerto_Vallarta.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "hyatt-ziva-rose-hall-all-inclusive": {
+   "locationId": 6535647,
+   "name": "HYATT ZIVA ROSE HALL",
+   "rating": 4.4,
+   "reviewCount": 6748,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g660724-d6535647-Reviews-Hyatt_Ziva_Rose_Hall-Rose_Hall_Montego_Bay_Saint_James_Parish_Jamaica.html",
    "status": "OPEN",
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
@@ -16450,6 +16534,18 @@
    "status": "OPEN",
    "fetched": "2026-12-01"
   },
+  "la-reserve-geneve": {
+   "locationId": 228195,
+   "name": "La Reserve",
+   "rating": 4.6,
+   "reviewCount": 1132,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g1190139-d228195-Reviews-La_Reserve_Hotel_Spa_And_Villa-Bellevue_Geneva.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "la-reserve-paris": {
    "locationId": 497267,
    "name": "La Réserve Paris - Hotel and Spa",
@@ -17641,6 +17737,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g194883-d314203-Reviews-Lido_Palace-Riva_Del_Garda_Province_of_Trento.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-03"
+  },
+  "lieser-castle-autograph-collection": {
+   "locationId": 17765027,
+   "name": "Schloss Lieser, Autograph Collection",
+   "rating": 4.1,
+   "reviewCount": 271,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g2002462-d17765027-Reviews-Schloss_Lieser_Autograph_Collection-Lieser_Rhineland_Palatinate.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "lifestyle-resort-zum-kurfursten": {
    "locationId": 233207,
@@ -25809,15 +25917,16 @@
    "fetched": "2026-12-01"
   },
   "siro-one-zaabeel-dubai": {
-   "locationId": 34241702,
-   "name": "SIRO One Za'abeel",
-   "rating": 5.0,
-   "reviewCount": 1,
+   "locationId": 26803973,
+   "name": "SIRO ONE ZA'ABEEL DUBAI",
+   "rating": 4.8,
+   "reviewCount": 269,
    "ranking": null,
    "awards": [],
-   "url": "https://www.tripadvisor.com/Hotel_Review-g295424-d34241702-Reviews-SIRO_One_Za_abeel-Dubai_Emirate_of_Dubai.html?m=70260",
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g295424-d26803973-Reviews-SIRO_One_Za_abeel_Dubai-Dubai_Emirate_of_Dubai.html",
    "status": "OPEN",
-   "fetched": "2026-11-25"
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "sirru-fen-fushi-private-lagoon-resort": {
    "locationId": 13351840,
@@ -29942,6 +30051,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g1605648-d229113-Reviews-The_Phoenicia_Malta-Floriana_Island_of_Malta.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-03"
+  },
+  "the-pierre-a-taj-hotel-new-york": {
+   "locationId": 93603,
+   "name": "THE PIERRE, A TAJ HOTEL",
+   "rating": 4.5,
+   "reviewCount": 2855,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g60763-d93603-Reviews-The_Pierre_A_Taj_Hotel-New_York_City_New_York.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "the-pinch-charleston": {
    "locationId": 23978362,
@@ -34765,7 +34886,6 @@
   "airelles-venezia-a-virtuoso-preview-property": "2026-11-25",
   "al-maha-dubai": "2026-11-25",
   "alexander": "2026-12-01",
-  "alexander-house-and-utopia-spa-an-slh-hotel": "2026-12-03",
   "alila-yangshuo": "2026-11-27",
   "alpen-wellness-resort-hochfirst": "2026-11-25",
   "alpine-falls-ranch": "2026-11-25",
@@ -34788,7 +34908,6 @@
   "andaz-macau": "2026-11-29",
   "andaz-pattaya-jomtien-beach-by-hyatt": "2026-11-25",
   "andaz-peninsula-papagayo": "2026-11-25",
-  "andaz-seoul-gangnam-by-hyatt": "2026-11-25",
   "andaz-vienna-am-belvedere": "2026-12-02",
   "andaz-xiamen": "2026-11-29",
   "andaz-xintiandi-shanghai": "2026-11-29",
@@ -34862,7 +34981,6 @@
   "bulgari-hotel-roma": "2026-11-25",
   "bulgari-hotel-tokyo": "2026-11-25",
   "calcot-manor": "2026-11-27",
-  "cameron-house": "2026-12-03",
   "camissa-house": "2026-12-03",
   "canaves-oia-epitome": "2026-11-25",
   "cannua-lodge": "2026-11-25",
@@ -34960,7 +35078,6 @@
   "elcielo-hotel-restaurant": "2026-12-01",
   "elewana-the-manor-at-ngorongoro": "2026-11-29",
   "elix-by-mar-bella-collection": "2026-12-01",
-  "emiliano-rio-an-slh-hotel": "2026-11-25",
   "en-hotel": "2026-12-01",
   "enowa-yufu": "2026-11-25",
   "epic-tower": "2026-12-03",
@@ -35061,7 +35178,6 @@
   "hotel-continental": "2026-12-01",
   "hotel-d-angleterre-geneva": "2026-12-01",
   "hotel-de-la-plage": "2026-12-01",
-  "hotel-de-russie-rome": "2026-11-25",
   "hotel-del-parque": "2026-12-03",
   "hotel-des-berges": "2026-12-01",
   "hotel-dollenberg": "2026-12-01",
@@ -35078,7 +35194,6 @@
   "hotel-hacienda-de-abajo-la-palma": "2026-11-25",
   "hotel-henrietta": "2026-12-01",
   "hotel-hirschen-fine-hotel-restaurant-spa-schwarzenberg": "2026-12-03",
-  "hotel-imperial": "2026-11-25",
   "hotel-irada-pune-wine-country": "2026-12-01",
   "hotel-jackson": "2026-12-01",
   "hotel-josefine": "2026-12-01",
@@ -35125,7 +35240,6 @@
   "hotel-zaza-austin": "2026-12-03",
   "hotel-zaza-dallas": "2026-12-03",
   "hyatt-zilara-riviera-maya-adults-only-all-inclusive": "2026-11-29",
-  "hyatt-ziva-rose-hall-all-inclusive": "2026-11-29",
   "iberostar-grand-el-mirador-tenerife": "2026-11-25",
   "il-sereno": "2026-11-25",
   "impression-moxche-by-secrets": "2026-11-25",
@@ -35152,7 +35266,6 @@
   "jumeirah-mallorca": "2026-12-03",
   "juno-hotel-sofia": "2026-12-03",
   "juvet-landscape-hotel": "2026-12-01",
-  "jw-marriott-mauritius": "2026-11-25",
   "kahanda-kanda-galle": "2026-12-03",
   "kamalame-cay-bahamas": "2026-11-25",
   "kamalaya-wellness-sanctuary": "2026-12-03",
@@ -35183,7 +35296,6 @@
   "la-nauve": "2026-12-03",
   "la-palma-capri-an-oetker-collection-hotel": "2026-12-03",
   "la-posta-vecchia-hotel-ladispoli": "2026-12-03",
-  "la-reserve-geneve": "2026-12-03",
   "la-reserve-knokke-heist": "2026-12-01",
   "la-reserve-ramatuelle-hotel-spa-and-villas": "2026-11-25",
   "la-residence": "2026-12-03",
@@ -35213,7 +35325,6 @@
   "les-roches": "2026-12-01",
   "les-suites-at-the-cliff-bay-portobay": "2026-12-03",
   "lieperts-cafe-dinner-rooms": "2026-12-01",
-  "lieser-castle-autograph-collection": "2026-12-03",
   "lilly-lindenberg": "2026-12-01",
   "limestone-santorini": "2026-12-01",
   "lion-sands-game-reserve": "2026-11-29",
@@ -35485,7 +35596,6 @@
   "the-old-rectory": "2026-12-03",
   "the-opposite-house-beijing": "2026-11-27",
   "the-parker-palm-springs": "2026-12-03",
-  "the-pierre-a-taj-hotel-new-york": "2026-12-03",
   "the-point": "2026-12-03",
   "the-potlatch-club-boutique-hotel": "2026-12-01",
   "the-queensberry-hotel": "2026-12-03",

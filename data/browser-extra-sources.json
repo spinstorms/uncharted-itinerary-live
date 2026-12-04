@@ -399,6 +399,51 @@
    "type": "critic"
   }
  ],
+ "hotel-principe-di-savoia-dorchester-collection": [
+  {
+   "source": "Expedia",
+   "score": 9.6,
+   "scale": 10,
+   "reviews": 1004,
+   "url": "https://www.expedia.co.uk/Milan-Hotels-Hotel-Principe-Di-Savoia.h4145.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "The Telegraph",
+   "score": 8,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/europe/italy/lombardy/milan/hotels/principe-di-savoia-hotel/",
+   "checked": "2026-12-04",
+   "byline": "Kiki Deere",
+   "type": "critic"
+  },
+  {
+   "source": "Hotels.com",
+   "score": 9.6,
+   "scale": 10,
+   "reviews": 1003,
+   "url": "https://uk.hotels.com/ho141199/hotel-principe-di-savoia-dorchester-collection-milan-italy/",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9,
+   "scale": 10,
+   "reviews": 1112,
+   "url": "https://www.booking.com/hotel/it/principe-di-savoia.en-gb.html",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/italy/milan/hotel-principe-di-savoia-milan",
+   "checked": "2026-12-04",
+   "type": "critic"
+  }
+ ],
  "hotel-vier-jahreszeiten-kempinski": [
   {
    "source": "The Telegraph",
@@ -424,6 +469,34 @@
    "scale": 10,
    "reviews": 1003,
    "url": "https://uk.hotels.com/ho115943/hotel-vier-jahreszeiten-kempinski-munchen-munich-germany/",
+   "checked": "2026-12-04"
+  }
+ ],
+ "hyatt-hotel-canberra-a-park-hyatt-hotel": [
+  {
+   "source": "Expedia",
+   "score": 9.2,
+   "scale": 10,
+   "reviews": 1002,
+   "url": "https://www.expedia.com.au/Canberra-Hotels-Hyatt-Hotel-Canberra-A-Park-Hyatt.h13363.Hotel-Information",
+   "checked": "2026-12-04"
+  }
+ ],
+ "hyatt-zilara-rose-hall-adults-only-all-inclusive": [
+  {
+   "source": "Expedia",
+   "score": 8.8,
+   "scale": 10,
+   "reviews": 1082,
+   "url": "https://www.expedia.co.uk/Montego-Bay-Hotels-Hyatt-Zilara-Rose-Hall-Adults-Only-All-Inclusive.h8199556.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 8.2,
+   "scale": 10,
+   "reviews": 204,
+   "url": "https://www.booking.com/hotel/jm/hyatt-zilara-rose-hall-adult-resort.en-gb.html",
    "checked": "2026-12-04"
   }
  ],
@@ -557,6 +630,43 @@
    "checked": "2026-12-04"
   }
  ],
+ "raas-devigarh": [
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/raas-devigarh",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.6,
+   "scale": 10,
+   "reviews": 73,
+   "url": "https://www.expedia.co.uk/Udaipur-Hotels-RAAS-Devigarh.h523401.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "The Telegraph",
+   "score": 9,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/asia/india/udaipur/hotels/raas-devigarh-hotel/",
+   "checked": "2026-12-04",
+   "byline": "Gill Charlton",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.9,
+   "scale": 10,
+   "reviews": 136,
+   "url": "https://www.booking.com/hotel/in/raas-devigarh.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
  "raas-jodhpur": [
   {
    "source": "Condé Nast Traveler",
@@ -583,6 +693,45 @@
    "scale": 10,
    "reviews": 180,
    "url": "https://www.expedia.com/Jodhpur-Hotels-RAAS-Jodhpur.h9806945.Hotel-Information",
+   "checked": "2026-12-04"
+  }
+ ],
+ "rooms-hotel-tbilisi": [
+  {
+   "source": "Booking.com",
+   "score": 8.5,
+   "scale": 10,
+   "reviews": 1336,
+   "url": "https://www.booking.com/hotel/ge/rooms-tbilisi.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
+ "savoy-palace": [
+  {
+   "source": "The Telegraph",
+   "score": 8,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/europe/portugal/madeira/funchal/hotels/savoy-palace-hotel/",
+   "checked": "2026-12-04",
+   "byline": "Joana Taborda",
+   "type": "critic"
+  },
+  {
+   "source": "Condé Nast Traveller",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveller.com/hotels/savoy-palace-madeira",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.3,
+   "scale": 10,
+   "reviews": 1141,
+   "url": "https://www.booking.com/hotel/pt/savoy-palace.en-gb.html",
    "checked": "2026-12-04"
   }
  ],
@@ -915,6 +1064,33 @@
    "scale": 10,
    "reviews": 29,
    "url": "https://id.hotels.com/en/ho671230400/welcomhotel-by-itc-hotels-pine-n-peak-pahalgam-pahalgam-india/",
+   "checked": "2026-12-04"
+  }
+ ],
+ "wynn-macau": [
+  {
+   "source": "Expedia",
+   "score": 9.2,
+   "scale": 10,
+   "reviews": 384,
+   "url": "https://www.expedia.co.uk/Macau-Hotels-Wynn-Macau.h1503945.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/macao-s-a-r/macau-airport/wynn-macau",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 28,
+   "url": "https://www.booking.com/hotel/mo/wynn-macau-macau1.html",
    "checked": "2026-12-04"
   }
  ],
