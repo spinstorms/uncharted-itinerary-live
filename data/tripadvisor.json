@@ -2692,6 +2692,18 @@
    "status": "OPEN",
    "fetched": "2026-12-01"
   },
+  "asaba-ryokan-izu": {
+   "locationId": 304281,
+   "name": "ASABA",
+   "rating": 4.5,
+   "reviewCount": 246,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g790340-d304281-Reviews-Asaba-Izu_Shizuoka_Prefecture_Tokai_Chubu.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "asbury-ocean-club-hotel": {
    "locationId": 17692337,
    "name": "Asbury Ocean Club Hotel",
@@ -4361,6 +4373,18 @@
    "ranking": null,
    "awards": [],
    "url": "https://www.tripadvisor.co.uk/Hotel_Review-g187463-d6479649-Reviews-Posada_Terra_Santa-Palma_de_Mallorca_Majorca_Balearic_Islands.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "boutique-hotel-restaurant-krone-regensberg": {
+   "locationId": 9794880,
+   "name": "Hotel Restaurant Krone Regensberg",
+   "rating": 4.7,
+   "reviewCount": 65,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g1068961-d9794880-Reviews-Hotel_Restaurant_Krone_Regensberg-Regensberg.html",
    "status": "OPEN",
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
@@ -18359,6 +18383,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "kimpton-era-midtown-new-york": {
+   "locationId": 1456560,
+   "name": "KIMPTON HOTEL EVENTI BY IHG",
+   "rating": 4.6,
+   "reviewCount": 4874,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g60763-d1456560-Reviews-Kimpton_Hotel_Eventi_by_IHG-New_York_City_New_York.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "kimpton-grand-roatan-resort-spa": {
    "locationId": 6433866,
    "name": "Kimpton Grand Roatan Resort And Spa",
@@ -28332,6 +28368,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "sana-tulum": {
+   "locationId": 28704190,
+   "name": "Sana Tulum Beachfront Boutique Hotel",
+   "rating": 4.9,
+   "reviewCount": 339,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g23240074-d28704190-Reviews-Sana_Tulum_Beachfront_Boutique_Hotel-Tulum_Beach_Tulum_Yucatan_Peninsula.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "sanctuary-cap-cana": {
    "locationId": 1022212,
    "name": "Sanctuary Cap Cana, a Luxury Collection Resort, Dominican Republic, Adult All-Inclusive",
@@ -29457,15 +29505,16 @@
    "fetched": "2026-11-25"
   },
   "silky-oaks-lodge-daintree": {
-   "locationId": 34558196,
-   "name": "Silky Oaks Lodge",
-   "rating": 5.0,
-   "reviewCount": 1,
+   "locationId": 1209495,
+   "name": "SILKY OAKS LODGE, BECKONS",
+   "rating": 4.6,
+   "reviewCount": 1326,
    "ranking": null,
    "awards": [],
-   "url": "https://www.tripadvisor.com/Hotel_Review-g255070-d34558196-Reviews-Silky_Oaks_Lodge-Port_Douglas_Queensland.html?m=70260",
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g499676-d1209495-Reviews-Silky_Oaks_Lodge_Beckons-Mossman_Daintree_Region_Queensland.html",
    "status": "OPEN",
-   "fetched": "2026-11-25"
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "silvan-safari-lodge": {
    "locationId": 13347544,
@@ -37116,6 +37165,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "torel-1884": {
+   "locationId": 15619658,
+   "name": "Torel 1884 Suites & Apartments",
+   "rating": 4.9,
+   "reviewCount": 721,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g189180-d15619658-Reviews-Torel_1884_Suites_Apartments-Porto_Porto_District_Northern_Portugal.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "torel-avantgarde": {
    "locationId": 12530981,
    "name": "Torel Avantgarde",
@@ -37304,6 +37365,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "troutbeck": {
+   "locationId": 79850,
+   "name": "TROUTBECK",
+   "rating": 4.3,
+   "reviewCount": 142,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g29808-d79850-Reviews-Troutbeck-Amenia_New_York.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "trump-international-hotel-tower-chicago": {
    "locationId": 674283,
    "name": "Trump International Hotel & Tower Chicago",
@@ -37383,6 +37456,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g51887-d113491-Reviews-Tu_Tu_Tun_Lodge-Gold_Beach_Oregon_Coast.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-01"
+  },
+  "turtle-inn-belize": {
+   "locationId": 302863,
+   "name": "TURTLE INN",
+   "rating": 4.6,
+   "reviewCount": 1184,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g291977-d302863-Reviews-Turtle_Inn-Placencia_Placencia_Peninsula_Stann_Creek.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "twa-hotel": {
    "locationId": 17741149,
@@ -37955,6 +38040,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g189852-d27932666-Reviews-Villa_Dahlia-Stockholm_Stockholm_County.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-03"
+  },
+  "villa-della-pergola": {
+   "locationId": 305261,
+   "name": "Villa Della Pergola Relais & Châteaux",
+   "rating": 4.6,
+   "reviewCount": 167,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g194663-d305261-Reviews-Villa_Della_Pergola_Relais_Chateaux-Alassio_Italian_Riviera_Liguria.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "villa-des-orangers-relais-chateaux": {
    "locationId": 304183,
@@ -38542,6 +38639,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g14127623-d23115695-Reviews-W_Osaka-Chuo_Osaka.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "w-punta-cana-all-inclusive": {
+   "locationId": 29011390,
+   "name": "W Punta Cana, Adult All-Inclusive",
+   "rating": 4.4,
+   "reviewCount": 369,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g147293-d29011390-Reviews-W_Punta_Cana_Adult_All_Inclusive-Punta_Cana_La_Altagracia_Province_Dominican_Republic.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "w-santiago": {
    "locationId": 1427162,
@@ -39700,7 +39809,6 @@
   "argini-syros": "2026-12-01",
   "art-legacy-hotel-baixa-chiado": "2026-12-01",
   "art-paradiso-paradise-city": "2026-12-01",
-  "asaba-ryokan-izu": "2026-11-25",
   "atami-izusan-karaku": "2026-12-01",
   "au-cur-du-village": "2026-12-01",
   "auberge-la-feniere": "2026-12-01",
@@ -39725,7 +39833,6 @@
   "borgo-pignano": "2026-12-03",
   "boutique-hotel-alhambra-an-slh-hotel": "2026-12-03",
   "boutique-hotel-puglia-paragon-700-boutique-hotel-spa": "2026-12-02",
-  "boutique-hotel-restaurant-krone-regensberg": "2026-12-01",
   "boutiquehotel-amadeus": "2026-12-03",
   "bulgari-hotel-beijing": "2026-11-25",
   "camissa-house": "2026-12-03",
@@ -39873,7 +39980,6 @@
   "kamalaya-wellness-sanctuary": "2026-12-03",
   "katikies-santorini-gea-house": "2026-12-03",
   "katikies-santorini-pelagos-house": "2026-12-03",
-  "kimpton-era-midtown-new-york": "2026-11-25",
   "kin-house-wiltshire": "2026-11-25",
   "kinugawa-keisui": "2026-12-03",
   "kofuyuden-beniya": "2026-12-01",
@@ -39968,7 +40074,6 @@
   "ryotei-hanzuiryo": "2026-12-01",
   "sa-creu-nova-petit-palais": "2026-12-03",
   "sal-salis-ningaloo-reef-safari-camp": "2026-12-02",
-  "sana-tulum": "2026-12-03",
   "sani-resort": "2026-11-27",
   "sasaab": "2026-12-02",
   "seaham-hall-hotel": "2026-12-03",
@@ -40066,12 +40171,9 @@
   "tillingham-winery": "2026-12-01",
   "timbers-kauai-ocean-club-residences": "2026-12-03",
   "titilaka-by-andean": "2026-12-01",
-  "torel-1884": "2026-12-03",
   "tourists": "2026-11-25",
   "tower-at-the-boca-raton": "2026-12-03",
-  "troutbeck": "2026-12-03",
   "tsuruko": "2026-12-01",
-  "turtle-inn-belize": "2026-11-25",
   "ullrhaus-st-anton": "2026-12-03",
   "vakko-hotel-sumahan-bosphorus": "2026-12-03",
   "velaa-private-island": "2026-11-25",
@@ -40086,7 +40188,6 @@
   "villa-le-prata-residenza-del-vescovo": "2026-12-03",
   "villa-sielen-diva": "2026-12-03",
   "volga": "2026-12-03",
-  "w-punta-cana-all-inclusive": "2026-11-25",
   "walaker-hotel": "2026-12-03",
   "waldorf-astoria-rabat-sale": "2026-12-01",
   "waldorf-astoria-seychelles-platte": "2026-11-25",

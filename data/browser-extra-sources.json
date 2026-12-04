@@ -1435,6 +1435,34 @@
    "checked": "2026-12-04"
   }
  ],
+ "domaine-de-fontenille-fontenille-collection": [
+  {
+   "source": "The Telegraph",
+   "score": 9,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/europe/france/provence/hotels/domaine-de-fontenille-hotel/",
+   "checked": "2026-12-04",
+   "byline": "Catherine Cooper",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9,
+   "scale": 10,
+   "reviews": 101,
+   "url": "https://www.booking.com/hotel/fr/domaine-de-fontenille.en-gb.html",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.6,
+   "scale": 10,
+   "reviews": 64,
+   "url": "https://www.expedia.co.uk/Lauris-Hotels-Domaine-De-Fontenille.h12704464.Hotel-Information",
+   "checked": "2026-12-04"
+  }
+ ],
  "dukes-palace-brugge": [
   {
    "source": "The Telegraph",
@@ -2368,6 +2396,34 @@
    "checked": "2026-12-04"
   }
  ],
+ "hotel-bennett-charleston": [
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/charleston/hotel-bennett",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Forbes Travel Guide",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.forbestravelguide.com/hotels/charleston-south-carolina/hotel-bennett",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.3,
+   "scale": 10,
+   "reviews": 114,
+   "url": "https://www.booking.com/hotel/us/bennett-charleston.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
  "hotel-casa-del-mar-santa-monica": [
   {
    "source": "Booking.com",
@@ -2514,6 +2570,25 @@
    "scale": 10,
    "reviews": 266,
    "url": "https://www.booking.com/hotel/de/dollenberg.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
+ "hotel-eden-dorchester-collection": [
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/italy/quartiere-monte-sacro/hotel-eden-rome",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.1,
+   "scale": 10,
+   "reviews": 83,
+   "url": "https://www.booking.com/hotel/it/eden-roma.en-gb.html",
    "checked": "2026-12-04"
   }
  ],
@@ -3024,6 +3099,43 @@
    "checked": "2026-12-04"
   }
  ],
+ "la-bastide-de-gordes": [
+  {
+   "source": "Condé Nast Traveller",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveller.com/hotels/gordes/airelles-la-bastide-des-gordes-provence-france",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "The Telegraph",
+   "score": 9,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/europe/france/provence/hotels/Bastide-de-Gordes-hotel/",
+   "checked": "2026-12-04",
+   "byline": "Sherelle Jacobs",
+   "type": "critic"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.6,
+   "scale": 10,
+   "reviews": 164,
+   "url": "https://www.expedia.co.uk/Gordes-Hotels-Airelles.h1054613.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.7,
+   "scale": 10,
+   "reviews": 65,
+   "url": "https://www.booking.com/hotel/fr/la-bastide-de-gordes-spa.vi.html",
+   "checked": "2026-12-04"
+  }
+ ],
  "la-gree-des-landes": [
   {
    "source": "Expedia",
@@ -3479,6 +3591,16 @@
    "scale": 10,
    "reviews": 520,
    "url": "https://www.booking.com/hotel/pt/martinhal-resort.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
+ "mason-pattaya": [
+  {
+   "source": "Booking.com",
+   "score": 9,
+   "scale": 10,
+   "reviews": 152,
+   "url": "https://www.booking.com/hotel/th/mason-pattaya.en-gb.html",
    "checked": "2026-12-04"
   }
  ],
@@ -5704,6 +5826,24 @@
    "checked": "2026-12-04",
    "byline": "Laura Ivill",
    "type": "critic"
+  }
+ ],
+ "vitalhotel-alter-meierhof": [
+  {
+   "source": "Booking.com",
+   "score": 9.3,
+   "scale": 10,
+   "reviews": 169,
+   "url": "https://www.booking.com/hotel/de/alter-meierhof-vitalhotel.en-gb.html",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Hotels.com",
+   "score": 9.6,
+   "scale": 10,
+   "reviews": 713,
+   "url": "https://au.hotels.com/ho427189/vitalhotel-alter-meierhof-gluecksburg-germany/",
+   "checked": "2026-12-04"
   }
  ],
  "vivood-landscape-hotel-spa": [
