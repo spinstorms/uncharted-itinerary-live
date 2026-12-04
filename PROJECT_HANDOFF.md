@@ -612,3 +612,14 @@ Resume Tripadvisor/extra sources: queue.json index 250 (make_batch2.py 250 252, 
 - Oliver to do: redeploy the flight-status edge function in Supabase (aircraft auto-fill).
 - Another Claude session is also pushing to the app repo (N24 commit eb5aef0); pull before editing.
 - NOTE: the /home/claude/uil working tree is stale (worktrees moved main underneath it); use a fresh clone. Backup of its diff: /tmp/uil-backup.diff.
+
+## 4 Dec 2026, 05:55 — next app build list (not built; Oliver will say when)
+Written and checked by scripts/verify-next-build.py (all ✓), in the tracker doc and CLAUDE_HANDOVER.md:
+- N25 several pinned hotel widgets (iOS + Android)
+- N26 C+ Live Activity + Dynamic Island (full photo, amber split-flap times, logo plates, photo ring)
+- N27 C+ widgets (amber times, glass panels, photo Next Flight small + medium, photos kept in CarPlay)
+- N28 C+ extras (Shortlist photo tiles, Watch flight card photo, Android amber times)
+- N29 75 destination photos bundled in widgets, Live Activity, Watch app + complications, Android
+- N30 expo-maps patched (plugins/withExpoMapsIconSize.js) so iPhone map logo plates draw full size; until then 50 pt square badges
+Design canvas: https://claude.ai/artifact/WcgYew8mjnHSurVK36jeRj (C+ chosen; scores stay in bold type, flaps only for times).
+Scores now include Booking.com/Expedia/Hotels.com (20+ reviews) and critic scores from data/browser-extra-sources.json (build_stayodds_site.py); run apply-pending-reviews.yml then publish-stayodds.yml to rebuild after new data.
