@@ -468,6 +468,18 @@
    "status": "OPEN",
    "fetched": "2026-12-01"
   },
+  "ahama": {
+   "locationId": 28048485,
+   "name": "AHAMA",
+   "rating": 4.9,
+   "reviewCount": 124,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g298031-d28048485-Reviews-Ahama_Relais_Chateaux-Fethiye_Mugla_Province_Turkish_Aegean_Coast.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "aida-hotel-spa": {
    "locationId": 23851567,
    "name": "Aïda Hôtel & Spa",
@@ -2287,6 +2299,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g294209-d302901-Reviews-Andbeyond_Bateleur_Camp-Maasai_Mara_National_Reserve_Rift_Valley_Province.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-29"
+  },
+  "andbeyond-mnemba-island": {
+   "locationId": 555009,
+   "name": "ANDBEYOND MNEMBA ISLAND",
+   "rating": 4.8,
+   "reviewCount": 257,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g488128-d555009-Reviews-Andbeyond_Mnemba_Island-Mnemba_Zanzibar_Archipelago.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "andbeyond-ngorongoro-crater-lodge": {
    "locationId": 469362,
@@ -4355,6 +4379,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "boca-de-agua-bacalar": {
+   "locationId": 27120171,
+   "name": "BOCA DE AGUA",
+   "rating": 4.7,
+   "reviewCount": 120,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g1202648-d27120171-Reviews-Boca_De_Agua-Bacalar_Yucatan_Peninsula.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "bodyholiday-saint-lucia": {
    "locationId": 270565,
    "name": "BodyHoliday Saint Lucia",
@@ -5438,6 +5474,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "cap-menorca": {
+   "locationId": 28102037,
+   "name": "CAP MENORCA RELAIS ET CHATEAUX",
+   "rating": 3.4,
+   "reviewCount": 35,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g652119-d28102037-Reviews-Cap_Menorca_Relais_Et_Chateaux-Alaior_Menorca_Balearic_Islands.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "cap-rocat": {
    "locationId": 1787177,
    "name": "Cap Rocat",
@@ -6161,6 +6209,18 @@
    "ranking": null,
    "awards": [],
    "url": "https://www.tripadvisor.co.uk/Hotel_Review-g147289-d5828567-Reviews-Casas_del_XVI-Santo_Domingo_Santo_Domingo_Province_Dominican_Republic.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "cascioni-eco-retreat": {
+   "locationId": 20373919,
+   "name": "CASCIONI ECO RETREAT",
+   "rating": 4.3,
+   "reviewCount": 46,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g194675-d20373919-Reviews-Cascioni_Eco_Retreat-Arzachena_Province_of_Olbia_Tempio_Sardinia.html",
    "status": "OPEN",
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
@@ -7074,6 +7134,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g187147-d21512039-Reviews-Cheval_Blanc_Paris-Paris_Ile_de_France.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "cheval-blanc-randheli": {
+   "locationId": 4361946,
+   "name": "CHEVAL BLANC RANDHELI",
+   "rating": 4.9,
+   "reviewCount": 357,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g6697246-d4361946-Reviews-Cheval_Blanc_Randheli-Randheli_Island.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "cheval-blanc-seychelles": {
    "locationId": 28667552,
@@ -12912,6 +12984,18 @@
    "status": "OPEN",
    "fetched": "2026-11-29"
   },
+  "gibbston-valley-lodge-and-spa": {
+   "locationId": 19186596,
+   "name": "GIBBSTON VALLEY LODGE & SPA",
+   "rating": 4.8,
+   "reviewCount": 283,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g3733781-d19186596-Reviews-Gibbston_Valley_Lodge_Spa-Gibbston_Otago_Region_South_Island.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "gidleigh-park": {
    "locationId": 610443,
    "name": "Gidleigh Park",
@@ -17176,6 +17260,18 @@
    "status": "OPEN",
    "fetched": "2026-12-01"
   },
+  "hotel-weisses-roessl": {
+   "locationId": 243524,
+   "name": "WEISSES ROESSL",
+   "rating": 4.2,
+   "reviewCount": 117,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g190446-d243524-Reviews-Weisses_Roessl-Kitzbuhel_Tirol_Austrian_Alps.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "hotel-welschen": {
    "locationId": 260534,
    "name": "Hotel Welschen",
@@ -18296,6 +18392,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g4004377-d13954939-Reviews-Islas_Secas_Resort-Islas_Secas_Chiriqui_Province.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "istoria-hotel": {
+   "locationId": 14168929,
+   "name": "ISTORIA BEACH",
+   "rating": 4.9,
+   "reviewCount": 182,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g635608-d14168929-Reviews-Istoria_Beach-Perissa_Santorini_Cyclades_South_Aegean.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "itc-grand-chola-a-luxury-collection": {
    "locationId": 2534781,
@@ -24493,6 +24601,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "nekajui-ritz-carlton-reserve-costa-rica": {
+   "locationId": 28655674,
+   "name": "Nekajui Peninsula Papagayo, a Ritz-Carlton Reserve",
+   "rating": 4.8,
+   "reviewCount": 93,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g33883089-d28655674-Reviews-Nekajui_Peninsula_Papagayo_a_Ritz_Carlton_Reserve-Nacascolo_Gulf_of_Papagayo_Provin.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "nemacolin": {
    "locationId": 115428,
    "name": "Nemacolin",
@@ -24905,6 +25025,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g33300-d1568776-Reviews-North_Block_Hotel-Yountville_Napa_Valley.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "not-hotel": {
+   "locationId": 26533184,
+   "name": "NOT HOTEL ATHENS",
+   "rating": 4.5,
+   "reviewCount": 33,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g189400-d26533184-Reviews-Not_Hotel_Athens-Athens_Attica.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "nueve-25-hotel-boutique": {
    "locationId": 25385832,
@@ -28299,6 +28431,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g1235482-d14412038-Reviews-Relais_Roncolo_1888_an_SLH_Hotel-Quattro_Castella_Province_of_Reggio_Emilia.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-03"
+  },
+  "resort-fontes-episcopi": {
+   "locationId": 10234356,
+   "name": "FONTES EPISCOPI",
+   "rating": 4.8,
+   "reviewCount": 132,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g1725297-d10234356-Reviews-Fontes_Episcopi-Aragona_Province_of_Agrigento_Sicily.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "revivo-wellness-resort-nusa-dua-bali": {
    "locationId": 14074576,
@@ -31900,6 +32044,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "sonora-resort-relais-chateaux": {
+   "locationId": 267600,
+   "name": "SONORA RESORT CANADA",
+   "rating": 4.9,
+   "reviewCount": 504,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g635703-d267600-Reviews-Sonora_Resort_Canada-Sonora_Island_British_Columbia.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "soori-bali": {
    "locationId": 1605219,
    "name": "Soori Bali",
@@ -34525,6 +34681,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g1025650-d14991412-Reviews-The_Hiramatsu_Hotels_&_Resorts_Ginoza-Ginoza_son_Kunigami_gun.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-01"
+  },
+  "the-hiramatsu-hotels-resorts-kashikojima": {
+   "locationId": 10729378,
+   "name": "THE HIRAMATSU HOTELS & RESORTS KASHIKOJIMA",
+   "rating": 4.7,
+   "reviewCount": 48,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g1019679-d10729378-Reviews-THE_HIRAMATSU_HOTELS_RESORTS_KASHIKOJIMA-Shima_Mie_Prefecture_Tokai_Chubu.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "the-hiramatsu-hotels-resorts-sengokuhara": {
    "locationId": 12033958,
@@ -39627,6 +39795,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "verina-astra-hotel": {
+   "locationId": 2661258,
+   "name": "VERINA ASTRA",
+   "rating": 4.8,
+   "reviewCount": 366,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g2620400-d2661258-Reviews-Verina_Astra-Kastro_Sifnos_Cyclades_South_Aegean.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "vermelho-melides": {
    "locationId": 25459586,
    "name": "Vermelho Melides",
@@ -41626,6 +41806,18 @@
    "status": "OPEN",
    "fetched": "2026-11-29"
   },
+  "yala-yallingup-retreat-and-spa": {
+   "locationId": 970165,
+   "name": "YALA YALLINGUP RETREAT & SPA",
+   "rating": 4.7,
+   "reviewCount": 484,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g488371-d970165-Reviews-Yala_Yallingup_Retreat_Spa-Yallingup_Margaret_River_Region_Western_Australia.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "yamagata-the-takinami": {
    "locationId": 1112994,
    "name": "Yamagata the Takinami",
@@ -41886,7 +42078,6 @@
  "unmatched": {
   "21-nettleton-boutique-hotel": "2026-12-01",
   "45-park-lane-dorchester-collection": "2026-11-25",
-  "ahama": "2026-12-01",
   "airelles-palladio-venezia": "2026-12-01",
   "airelles-venezia-a-virtuoso-preview-property": "2026-11-25",
   "alexander": "2026-12-01",
@@ -41898,7 +42089,6 @@
   "anantara-uluwatu-bali-resort": "2026-11-25",
   "andaz-vienna-am-belvedere": "2026-12-02",
   "andaz-xiamen": "2026-11-29",
-  "andbeyond-mnemba-island": "2026-11-25",
   "andbeyond-sossusvlei-namibia": "2026-11-25",
   "annandale-coastal-farm": "2026-11-25",
   "argini-syros": "2026-12-01",
@@ -41915,17 +42105,13 @@
   "be-jardin-escondido-by-coppola": "2026-12-01",
   "belvedere-hotel-kingston": "2026-12-01",
   "blackberry-mountain-tennessee": "2026-11-25",
-  "boca-de-agua-bacalar": "2026-12-01",
   "boen-gard": "2026-12-01",
   "bulgari-hotel-beijing": "2026-11-25",
   "camissa-house": "2026-12-03",
-  "cap-menorca": "2026-12-01",
   "casa-caban-hayama": "2026-12-01",
-  "cascioni-eco-retreat": "2026-12-01",
   "castle-elvira": "2026-12-03",
   "cavas-wine-lodge": "2026-12-03",
   "chalet-sofija": "2026-12-01",
-  "cheval-blanc-randheli": "2026-11-25",
   "chiva-som-hua-hin": "2026-12-01",
   "citizen-house-hotel": "2026-12-01",
   "clayoquot-wilderness-lodge": "2026-11-25",
@@ -41958,7 +42144,6 @@
   "fuchun-resort-hotel-fuyang": "2026-12-03",
   "fufu-tokyo-ginza": "2026-12-01",
   "genieerhotel-bergergut": "2026-12-01",
-  "gibbston-valley-lodge-and-spa": "2026-12-01",
   "golden-rock-resort": "2026-12-01",
   "goto-retreat-by-onko-chishin": "2026-12-01",
   "grand-luxxe-residence-club-beach": "2026-12-03",
@@ -41987,10 +42172,8 @@
   "hotel-petit-bois": "2026-12-01",
   "hotel-restaurant-origines-par-adrien-descouls": "2026-12-01",
   "hotel-sevilla": "2026-12-01",
-  "hotel-weisses-roessl": "2026-12-03",
   "interno-marche": "2026-12-03",
   "ishara-masai-mara": "2026-11-25",
-  "istoria-hotel": "2026-12-03",
   "ja-the-resort-ja-palm-tree-court": "2026-12-03",
   "jackalope-hotel-mornington-peninsula": "2026-11-25",
   "jaskolka-dom-i-spa": "2026-12-03",
@@ -42030,9 +42213,7 @@
   "monument": "2026-12-03",
   "myconian-panoptis-escape": "2026-12-03",
   "naboa-hotel-tulum": "2026-12-01",
-  "nekajui-ritz-carlton-reserve-costa-rica": "2026-11-25",
   "north-island-seychelles": "2026-11-25",
-  "not-hotel": "2026-12-03",
   "nustar-hotel-cebu": "2026-12-03",
   "one-and-only-nyungwe-house": "2026-11-25",
   "osteria-sincerita": "2026-12-01",
@@ -42045,7 +42226,6 @@
   "rakkojae-seoul-main-hanok": "2026-12-02",
   "regency-house-belfast": "2026-12-03",
   "relais-de-la-poste": "2026-12-01",
-  "resort-fontes-episcopi": "2026-12-01",
   "riad-dar-al-dall-this-time-tomorrow-in-marrakech": "2026-12-03",
   "rissai-valley-a-ritz-carlton-reserve": "2026-11-25",
   "ritz-carlton-masai-mara": "2026-11-25",
@@ -42077,7 +42257,6 @@
   "son-blanc-farmhouse-menorca": "2026-12-03",
   "soneva-kiri": "2026-11-25",
   "soneva-secret-maldives": "2026-11-25",
-  "sonora-resort-relais-chateaux": "2026-12-02",
   "st-regis-aspen": "2026-11-25",
   "st-regis-bahia-beach-puerto-rico": "2026-11-25",
   "st-regis-costa-mujeres": "2026-11-25",
@@ -42095,7 +42274,6 @@
   "the-cottages-at-little-saint": "2026-12-03",
   "the-dorchester-dorchester-collection": "2026-11-25",
   "the-douglas": "2026-12-01",
-  "the-hiramatsu-hotels-resorts-kashikojima": "2026-12-03",
   "the-largo": "2026-12-03",
   "the-lindis-ahuriri": "2026-11-25",
   "the-lodge-on-little-st-simons-island": "2026-12-02",
@@ -42128,7 +42306,6 @@
   "villa-korta-katarina-winery": "2026-12-01",
   "xigera-safari-lodge-botswana": "2026-11-25",
   "xitan-hotel-beijing": "2026-11-25",
-  "yala-yallingup-retreat-and-spa": "2026-12-03",
   "yanbai-villa-beijing": "2026-12-01",
   "youonejae": "2026-12-01",
   "zannier-omaanda": "2026-12-03"
