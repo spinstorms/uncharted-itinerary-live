@@ -93,6 +93,14 @@
    "checked": "2026-12-04",
    "byline": "Tracy Kaler",
    "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 8.8,
+   "scale": 10,
+   "reviews": 4659,
+   "url": "https://www.booking.com/hotel/us/arlo-midtown.en-gb.html",
+   "checked": "2026-12-04"
   }
  ],
  "atrio-caceres": [
@@ -441,6 +449,33 @@
    "checked": "2026-12-04"
   }
  ],
+ "fairmont-washington-dc-gold-experience": [
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/washington/fairmont-washington-dc-georgetown",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.6,
+   "scale": 10,
+   "reviews": 1012,
+   "url": "https://www.expedia.co.uk/Washington-Hotels-Fairmont-Washington.h34080.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 8.6,
+   "scale": 10,
+   "reviews": 356,
+   "url": "https://www.booking.com/hotel/us/fairmont-washington-dc.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
  "four-seasons-whistler": [
   {
    "source": "Expedia",
@@ -768,6 +803,33 @@
    "checked": "2026-12-04"
   }
  ],
+ "hotel-de-rome-a-rocco-forte-hotel": [
+  {
+   "source": "Condé Nast Traveller",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveller.com/hotels/berlin/hotel-de-rome-a-rocco-forte-hotel",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 505,
+   "url": "https://www.expedia.co.uk/Berlin-Hotels-Hotel-De-Rome-Berlin.h1410008.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 8.9,
+   "scale": 10,
+   "reviews": 363,
+   "url": "https://www.booking.com/hotel/de/hotel-de-rome-berlin.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
  "hotel-principe-di-savoia-dorchester-collection": [
   {
    "source": "Expedia",
@@ -958,6 +1020,24 @@
    "url": "https://www.cntraveller.com/hotels/lilloy-lindenberg-norway",
    "checked": "2026-12-04",
    "type": "critic"
+  }
+ ],
+ "mango-bay-resort": [
+  {
+   "source": "Expedia",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 288,
+   "url": "https://www.expedia.co.uk/Phu-Quoc-Hotels-Mango-Bay-Resort.h7768583.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 587,
+   "url": "https://www.booking.com/hotel/vn/mango-bay-resort.en-gb.html",
+   "checked": "2026-12-04"
   }
  ],
  "melia-vinpearl-quang-binh": [
@@ -1370,6 +1450,44 @@
    "url": "https://www.forbestravelguide.com/hotels/macau-china/star-tower-at-studio-city-macau",
    "checked": "2026-12-04",
    "type": "critic"
+  }
+ ],
+ "taj-nadesar-palace-varanasi": [
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/india/varanasi/nadesar-palace--varanasi",
+   "checked": "2026-12-04",
+   "type": "critic"
+  }
+ ],
+ "the-berkeley-london": [
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/united-kingdom/london/the-berkeley-london",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.2,
+   "scale": 10,
+   "reviews": 314,
+   "url": "https://www.expedia.co.uk/London-Hotels-The-Berkeley.h5685.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.1,
+   "scale": 10,
+   "reviews": 266,
+   "url": "https://www.booking.com/hotel/gb/the-berkeley.en-gb.html",
+   "checked": "2026-12-04"
   }
  ],
  "the-chedi-katara-hotel-resort": [

@@ -1947,6 +1947,18 @@
    "status": "OPEN",
    "fetched": "2026-11-29"
   },
+  "andaz-peninsula-papagayo": {
+   "locationId": 5324459,
+   "name": "Andaz Peninsula Papagayo Resort, Costa Rica",
+   "rating": 4.7,
+   "reviewCount": 4000,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g635535-d5324459-Reviews-Andaz_Peninsula_Papagayo_Resort_Costa_Rica-Gulf_of_Papagayo_Province_of_Guanacaste.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "andaz-prague": {
    "locationId": 23651163,
    "name": "Andaz Prague, By Hyatt",
@@ -3436,6 +3448,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "bellevue-syrene-1820": {
+   "locationId": 235955,
+   "name": "BELLEVUE SYRENE",
+   "rating": 4.8,
+   "reviewCount": 1713,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g187782-d235955-Reviews-Bellevue_Syrene-Sorrento_Province_of_Naples_Campania.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "bellonias-villas": {
    "locationId": 296794,
    "name": "Bellonias Villas",
@@ -4176,6 +4200,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g677525-d1789159-Reviews-Budersand_Hotel__Golf_&_Spa__Sylt-Hornum_Sylt.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "bulgari-hotel-london": {
+   "locationId": 2554787,
+   "name": "BVLGARI HOTEL LONDON",
+   "rating": 4.6,
+   "reviewCount": 605,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g186338-d2554787-Reviews-Bvlgari_Hotel_London-London_England.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "bulgari-hotel-milano": {
    "locationId": 313196,
@@ -5613,6 +5649,18 @@
    "status": "OPEN",
    "fetched": "2026-12-01"
   },
+  "charlotte-street-hotel-firmdale-hotels": {
+   "locationId": 548133,
+   "name": "CHARLOTTE STREET HOTEL",
+   "rating": 4.7,
+   "reviewCount": 953,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g186338-d548133-Reviews-Charlotte_Street_Hotel-London_England.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "chateau-capitoul": {
    "locationId": 23684595,
    "name": "Château Capitoul",
@@ -6736,15 +6784,16 @@
    "source": "browser (Tripadvisor listing via Google result)"
   },
   "constance-lemuria": {
-   "locationId": 34608813,
-   "name": "Constance Lemuria",
-   "rating": 5.0,
-   "reviewCount": 1,
+   "locationId": 304188,
+   "name": "CONSTANCE LÉMURIA",
+   "rating": 4.8,
+   "reviewCount": 4787,
    "ranking": null,
    "awards": [],
-   "url": "https://www.tripadvisor.com/Hotel_Review-g6375868-d34608813-Reviews-Constance_Lemuria-Grand_Anse_Praslin_Island.html?m=70260",
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g1193192-d304188-Reviews-Constance_Lemuria-Anse_Kerlan_Praslin_Island.html",
    "status": "OPEN",
-   "fetched": "2026-12-01"
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "constance-prince-maurice": {
    "locationId": 304181,
@@ -13966,6 +14015,18 @@
    "status": "OPEN",
    "fetched": "2026-12-01"
   },
+  "hotel-rebstock-durbach": {
+   "locationId": 1867075,
+   "name": "HOTEL REBSTOCK",
+   "rating": 4.6,
+   "reviewCount": 502,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g1075593-d1867075-Reviews-Hotel_Rebstock-Durbach_Baden_Wurttemberg.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "hotel-rector": {
    "locationId": 236219,
    "name": "Hotel Rector",
@@ -18560,6 +18621,18 @@
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
   },
+  "maia-resort-quy-nhon": {
+   "locationId": 21054067,
+   "name": "MIA QUY NHON",
+   "rating": 4.9,
+   "reviewCount": 584,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g17307143-d21054067-Reviews-Maia_Resort_Quy_Nhon-Cat_Tien_Phu_Cat_Binh_Dinh_Province.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "maison-albar-le-victoria": {
    "locationId": 27419726,
    "name": "Maison Albar - Le Victoria",
@@ -20195,6 +20268,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "monument-hotel": {
+   "locationId": 9587943,
+   "name": "MONUMENT HOTEL",
+   "rating": 4.7,
+   "reviewCount": 1049,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g187497-d9587943-Reviews-Monument_Hotel-Barcelona_Catalonia.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "mooirivier": {
    "locationId": 1185580,
    "name": "Mooirivier",
@@ -20749,6 +20834,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "nobis-hotel-stockholm": {
+   "locationId": 1845619,
+   "name": "NOBIS HOTEL",
+   "rating": 4.3,
+   "reviewCount": 2081,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g189852-d1845619-Reviews-Nobis_Hotel-Stockholm.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "nobnocket-boutique-inn": {
    "locationId": 10288772,
    "name": "Nobnocket Boutique Inn",
@@ -20958,6 +21055,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g1574654-d1047715-Reviews-NUMO_Mykonos_Boutique_Resort-Kalafatis_Mykonos.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-03"
+  },
+  "nusfjord-village-resort": {
+   "locationId": 17018126,
+   "name": "NUSFJORD",
+   "rating": 4.4,
+   "reviewCount": 430,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g1913901-d17018126-Reviews-Nusfjord-Ramberg_Flakstadoy_Flakstad_Municipality_Lofoten_Islands_Nordland_Northern_.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "nyungwe-tea-forest-resort": {
    "locationId": 12813910,
@@ -25504,6 +25613,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "schloss-elmau-luxury-spa-retreat-and-cultural-hideaway": {
+   "locationId": 968821,
+   "name": "SCHLOSS ELMAU",
+   "rating": 4.7,
+   "reviewCount": 1281,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g1184802-d968821-Reviews-Schloss_Elmau-Elmau_Upper_Bavaria_Bavaria.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "schloss-schauenstein": {
    "locationId": 3498938,
    "name": "Schauenstein Schloss Hotel Restaurant",
@@ -27299,15 +27420,16 @@
    "fetched": "2026-11-25"
   },
   "st-regis-deer-valley": {
-   "locationId": 24954275,
-   "name": "The Residences at The St. Regis Deer Valley, Snow Park",
-   "rating": 5.0,
-   "reviewCount": 1,
+   "locationId": 1555959,
+   "name": "THE ST. REGIS DEER VALLEY",
+   "rating": 4.4,
+   "reviewCount": 1237,
    "ranking": null,
    "awards": [],
-   "url": "https://www.tripadvisor.com/Hotel_Review-g57097-d24954275-Reviews-The_Residences_at_The_St_Regis_Deer_Valley_Snow_Park-Park_City_Wasatch_Range.html?m=70260",
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g57097-d1555959-Reviews-The_St_Regis_Deer_Valley-Park_City_Utah.html",
    "status": "OPEN",
-   "fetched": "2026-11-29"
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "st-regis-kanai-riviera-maya": {
    "locationId": 24004497,
@@ -35566,7 +35688,6 @@
   "andaz-condesa-mexico-city": "2026-11-29",
   "andaz-macau": "2026-11-29",
   "andaz-pattaya-jomtien-beach-by-hyatt": "2026-11-25",
-  "andaz-peninsula-papagayo": "2026-11-25",
   "andaz-vienna-am-belvedere": "2026-12-02",
   "andaz-xiamen": "2026-11-29",
   "andaz-xintiandi-shanghai": "2026-11-29",
@@ -35604,7 +35725,6 @@
   "beadnell-towers-hotel": "2026-12-01",
   "beaverbrook-surrey": "2026-11-25",
   "beaverbrook-town-house": "2026-12-01",
-  "bellevue-syrene-1820": "2026-11-25",
   "belvedere-hotel-kingston": "2026-12-01",
   "bergblick": "2026-12-01",
   "beverly-hills-hotel": "2026-11-25",
@@ -35631,7 +35751,6 @@
   "bratus-hotel": "2026-12-01",
   "brick-hotel": "2026-12-01",
   "bulgari-hotel-beijing": "2026-11-25",
-  "bulgari-hotel-london": "2026-11-25",
   "bulgari-hotel-paris": "2026-11-25",
   "bulgari-hotel-roma": "2026-11-25",
   "bulgari-hotel-tokyo": "2026-11-25",
@@ -35660,7 +35779,6 @@
   "central-hotel-boutique": "2026-12-01",
   "central-park-voorburg": "2026-12-01",
   "chalet-sofija": "2026-12-01",
-  "charlotte-street-hotel-firmdale-hotels": "2026-12-01",
   "chateau-de-la-gaude": "2026-11-25",
   "chateau-de-montcaud": "2026-11-25",
   "chateau-de-valmer": "2026-12-01",
@@ -35859,7 +35977,6 @@
   "hotel-petit-bois": "2026-12-01",
   "hotel-piz-buin-klosters": "2026-12-01",
   "hotel-place-darmes": "2026-12-03",
-  "hotel-rebstock-durbach": "2026-12-01",
   "hotel-restaurant-origines-par-adrien-descouls": "2026-12-01",
   "hotel-restaurant-spa-torkel": "2026-12-01",
   "hotel-saint-augustine": "2026-12-01",
@@ -35978,7 +36095,6 @@
   "lympstone-manor-hotel-restaurant-and-vineyard": "2026-12-03",
   "maalot-roma": "2026-12-03",
   "magee-homestead": "2026-12-03",
-  "maia-resort-quy-nhon": "2026-11-25",
   "maison-albar-limperator": "2026-12-03",
   "maison-douce-epoque-deauville": "2026-12-01",
   "maison-metier": "2026-12-03",
@@ -35998,7 +36114,6 @@
   "montage-kapalua-bay": "2026-11-25",
   "montage-palmetto-bluff": "2026-11-25",
   "monument": "2026-12-03",
-  "monument-hotel": "2026-12-03",
   "morgans-rock-reserve-ecolodge": "2026-12-01",
   "mount-lofty-house-estate": "2026-12-03",
   "myconian-panoptis-escape": "2026-12-03",
@@ -36010,13 +36125,11 @@
   "nekajui-ritz-carlton-reserve-costa-rica": "2026-11-25",
   "neri": "2026-12-03",
   "neuwirt-hotel-wirtshaus": "2026-12-01",
-  "nobis-hotel-stockholm": "2026-12-03",
   "norman": "2026-12-03",
   "north-island-seychelles": "2026-11-25",
   "not-hotel": "2026-12-03",
   "number-38-clifton": "2026-12-03",
   "number-sixteen-firmdale-hotels": "2026-12-03",
-  "nusfjord-village-resort": "2026-12-01",
   "nustar-hotel-cebu": "2026-12-03",
   "on-residence": "2026-12-03",
   "one-and-only-kea-island": "2026-11-25",
@@ -36094,7 +36207,6 @@
   "santa-caterina": "2026-11-25",
   "santa-teresa-rio-mgallery": "2026-12-03",
   "sasaab": "2026-12-02",
-  "schloss-elmau-luxury-spa-retreat-and-cultural-hideaway": "2026-11-25",
   "schloss-monchstein": "2026-11-25",
   "seaham-hall-hotel": "2026-12-03",
   "seesteg-norderney": "2026-11-25",
