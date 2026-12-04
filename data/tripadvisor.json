@@ -3147,15 +3147,16 @@
    "fetched": "2026-11-25"
   },
   "barcelo-playa-blanca-lanzarote": {
-   "locationId": 27172005,
-   "name": "Barceló Playa Blanca",
-   "rating": 4.4,
-   "reviewCount": 13,
+   "locationId": 25364890,
+   "name": "BARCELO PLAYA BLANCA",
+   "rating": 4.2,
+   "reviewCount": 2901,
    "ranking": null,
    "awards": [],
-   "url": "https://www.tripadvisor.com/Hotel_Review-g652121-d27172005-Reviews-Barcelo_Playa_Blanca-Playa_Blanca_Lanzarote.html?m=70260",
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g21187627-d25364890-Reviews-Barcelo_Playa_Blanca-Playa_Blanca_Lanzarote_Canary_Islands.html",
    "status": "OPEN",
-   "fetched": "2026-11-25"
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "barcelo-santiago-tenerife": {
    "locationId": 282610,
@@ -12897,6 +12898,18 @@
    "status": "OPEN",
    "fetched": "2026-12-01"
   },
+  "hotel-continental": {
+   "locationId": 232475,
+   "name": "HOTEL CONTINENTAL",
+   "rating": 4.6,
+   "reviewCount": 2262,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g190479-d232475-Reviews-Hotel_Continental-Oslo_Eastern_Norway.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "hotel-copernicus": {
    "locationId": 276783,
    "name": "Hotel Copernicus",
@@ -19381,6 +19394,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "marrol-s-boutique-hotel": {
+   "locationId": 276296,
+   "name": "HOTEL MARROL'S",
+   "rating": 4.7,
+   "reviewCount": 2067,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g274924-d276296-Reviews-Hotel_Marrol_s-Bratislava_Bratislava_Region.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "marsa-malaz-kempinski-the-pearl-doha": {
    "locationId": 7323204,
    "name": "Marsa Malaz Kempinski, The Pearl - Doha",
@@ -19391,6 +19416,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g294009-d7323204-Reviews-Marsa_Malaz_Kempinski_The_Pearl__Doha-Doha.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-03"
+  },
+  "martinhal-sagres": {
+   "locationId": 1675303,
+   "name": "Martinhal Sagres Beach Resort & Hotel",
+   "rating": 4.5,
+   "reviewCount": 2787,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g189121-d1675303-Reviews-Martinhal_Sagres_Beach_Resort_Hotel-Sagres_Faro_District_Algarve.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "mas-de-torrent": {
    "locationId": 253818,
@@ -20651,6 +20688,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "nobu-hotel": {
+   "locationId": 284135,
+   "name": "NOBU HOTEL WARSAW",
+   "rating": 4.4,
+   "reviewCount": 310,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g274856-d284135-Reviews-Nobu_Hotel_Warsaw-Warsaw_Mazovia_Province_Central_Poland.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "nobu-hotel-atlanta": {
    "locationId": 24944257,
    "name": "Nobu Hotel Atlanta",
@@ -20868,6 +20917,18 @@
    "ranking": null,
    "awards": [],
    "url": "https://www.tripadvisor.co.uk/Hotel_Review-g297683-d302143-Reviews-The_Oberoi_Amarvilas-Agra_Agra_District_Uttar_Pradesh.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "oberoi-beach-resort-sahl-hasheesh": {
+   "locationId": 302029,
+   "name": "THE OBEROI, SAHL HASHEESH",
+   "rating": 4.9,
+   "reviewCount": 2782,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g15516847-d302029-Reviews-The_Oberoi_Sahl_Hasheesh-Sahl_Hasheesh_Hurghada_Red_Sea_and_Sinai.html",
    "status": "OPEN",
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
@@ -24117,6 +24178,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g147313-d148157-Reviews-Rockhouse_Hotel-Negril_Westmoreland_Parish.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-01"
+  },
+  "rockliffe-hall": {
+   "locationId": 1554280,
+   "name": "ROCKLIFFE",
+   "rating": 4.6,
+   "reviewCount": 3876,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g1933492-d1554280-Reviews-Rockliffe-Hurworth_on_Tees_Darlington_County_Durham_England.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "roewers-privathotel": {
    "locationId": 251657,
@@ -29047,6 +29120,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "the-gwen-a-luxury-collection-hotel-michigan-avenue-chicago": {
+   "locationId": 217498,
+   "name": "THE GWEN, A LUXURY COLLECTION HOTEL",
+   "rating": 4.8,
+   "reviewCount": 2681,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g35805-d217498-Reviews-The_Gwen_a_Luxury_Collection_Hotel-Chicago_Illinois.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "the-hay-adams-hotel": {
    "locationId": 84117,
    "name": "The Hay-Adams",
@@ -32768,6 +32853,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "the-woodstock-inn-resort": {
+   "locationId": 115891,
+   "name": "WOODSTOCK INN & RESORT",
+   "rating": 4.5,
+   "reviewCount": 2112,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g60897-d115891-Reviews-Woodstock_Inn_Resort-Woodstock_Vermont.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "the-woodward": {
    "locationId": 23521947,
    "name": "The Woodward, Auberge Collection",
@@ -34763,6 +34860,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "wellness-and-sport-hotel-jagdhof": {
+   "locationId": 664233,
+   "name": "Wellness- & Sporthotel Jagdhof",
+   "rating": 4.9,
+   "reviewCount": 1878,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g641948-d664233-Reviews-Wellness_Sporthotel_Jagdhof-Rohrnbach_Lower_Bavaria_Bavaria.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "wellness-naturresort-reischlhof": {
    "locationId": 664228,
    "name": "Wellness & Naturresort Reischlhof",
@@ -35248,6 +35357,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "zoetry-agua-punta-cana": {
+   "locationId": 649099,
+   "name": "ZOETRY AGUA PUNTA CANA",
+   "rating": 4.7,
+   "reviewCount": 7387,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g3200043-d649099-Reviews-Zoetry_Agua_Punta_Cana-Uvero_Alto_Punta_Cana_La_Altagracia_Province_Dominican_Republic.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "zoetry-casa-del-mar-los-cabos": {
    "locationId": 1534912,
    "name": "Zoëtry Casa del Mar Los Cabos",
@@ -35558,7 +35679,6 @@
   "hotel-casa-real-vina-santa-rita": "2026-12-01",
   "hotel-cheval-blanc-st-tropez": "2026-11-25",
   "hotel-clermont": "2026-12-01",
-  "hotel-continental": "2026-12-01",
   "hotel-d-angleterre-geneva": "2026-12-01",
   "hotel-de-la-plage": "2026-12-01",
   "hotel-del-parque": "2026-12-03",
@@ -35727,8 +35847,6 @@
   "makanyi-private-game-lodge-luxury-safari-south-africa": "2026-12-02",
   "mandarin-oriental-lake-como": "2026-11-25",
   "mandarin-oriental-savoy-zurich": "2026-12-03",
-  "marrol-s-boutique-hotel": "2026-12-03",
-  "martinhal-sagres": "2026-11-27",
   "mason-pattaya": "2026-12-01",
   "masseria-torre-maizza-a-rocco-forte-hotel": "2026-11-25",
   "matterhorn-focus": "2026-12-01",
@@ -35755,7 +35873,6 @@
   "neri": "2026-12-03",
   "neuwirt-hotel-wirtshaus": "2026-12-01",
   "nobis-hotel-stockholm": "2026-12-03",
-  "nobu-hotel": "2026-12-03",
   "norman": "2026-12-03",
   "north-island-seychelles": "2026-11-25",
   "not-hotel": "2026-12-03",
@@ -35763,7 +35880,6 @@
   "number-sixteen-firmdale-hotels": "2026-12-03",
   "nusfjord-village-resort": "2026-12-01",
   "nustar-hotel-cebu": "2026-12-03",
-  "oberoi-beach-resort-sahl-hasheesh": "2026-11-25",
   "ocean-house": "2026-12-03",
   "on-residence": "2026-12-03",
   "one-and-only-kea-island": "2026-11-25",
@@ -35822,7 +35938,6 @@
   "rissai-valley-a-ritz-carlton-reserve": "2026-11-25",
   "ritz-carlton-masai-mara": "2026-11-25",
   "rock-house-turks-caicos": "2026-11-25",
-  "rockliffe-hall": "2026-12-03",
   "roset-hotel-residence": "2026-12-02",
   "rosewood-guangzhou": "2026-11-25",
   "rosewood-le-guanahani-st-barth": "2026-11-25",
@@ -35926,7 +36041,6 @@
   "the-feathers-hotel-at-woodstock": "2026-12-01",
   "the-fife-arms": "2026-11-25",
   "the-georgian": "2026-12-03",
-  "the-gwen-a-luxury-collection-hotel-michigan-avenue-chicago": "2026-12-03",
   "the-harper-langham": "2026-12-01",
   "the-hermitage-hotel": "2026-11-25",
   "the-heywood-hotel": "2026-12-03",
@@ -35988,7 +36102,6 @@
   "the-vineyard-hotel": "2026-12-03",
   "the-whitby-hotel": "2026-11-25",
   "the-white-elephant-palm-beach": "2026-12-03",
-  "the-woodstock-inn-resort": "2026-12-03",
   "therasia-resort-sea-and-spa": "2026-11-25",
   "thompson-washington-dc": "2026-11-29",
   "thyme": "2026-11-25",
@@ -36034,7 +36147,6 @@
   "waldorf-astoria-seychelles-platte": "2026-11-25",
   "wanosato": "2026-12-03",
   "warehouse-by-the-stay": "2026-12-03",
-  "wellness-and-sport-hotel-jagdhof": "2026-11-25",
   "whatley-manor-hotel-and-spa": "2026-11-25",
   "widmann-s-lowen": "2026-12-03",
   "wilmina-hotel": "2026-12-03",
@@ -36047,8 +36159,7 @@
   "yanbai-villa-beijing": "2026-12-01",
   "youonejae": "2026-12-01",
   "zadun-ritz-carlton-reserve": "2026-11-25",
-  "zannier-omaanda": "2026-12-03",
-  "zoetry-agua-punta-cana": "2026-11-25"
+  "zannier-omaanda": "2026-12-03"
  },
  "updated": "2026-12-03"
 }

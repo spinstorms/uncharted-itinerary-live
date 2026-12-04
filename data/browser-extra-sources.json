@@ -178,6 +178,25 @@
    "checked": "2026-12-04"
   }
  ],
+ "de-leurope-amsterdam": [
+  {
+   "source": "Condé Nast Traveller",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveller.com/hotels/amsterdam/de-leurope-amsterdam",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9,
+   "scale": 10,
+   "reviews": 297,
+   "url": "https://www.booking.com/hotel/nl/leurope.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
  "dukes-palace-brugge": [
   {
    "source": "The Telegraph",
@@ -337,6 +356,51 @@
    "checked": "2026-12-04"
   }
  ],
+ "fairfield-bali-kuta-sunset-road": [
+  {
+   "source": "Expedia",
+   "score": 9,
+   "scale": 10,
+   "reviews": 149,
+   "url": "https://www.expedia.co.uk/Mengwi-Hotels-Fairfield-By-Marriott-Bali-Kuta-Sunset-Road.h38875481.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 8.6,
+   "scale": 10,
+   "reviews": 470,
+   "url": "https://www.booking.com/hotel/id/fairfield-by-marriott-bali-kuta-sunset-road.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
+ "four-seasons-whistler": [
+  {
+   "source": "Expedia",
+   "score": 9.8,
+   "scale": 10,
+   "reviews": 1005,
+   "url": "https://www.expedia.co.uk/Whistler-Hotels-Four-Seasons-Resort-Whistler.h1029834.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/canada/whistler/four-seasons-resort-whistler",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.5,
+   "scale": 10,
+   "reviews": 384,
+   "url": "https://www.booking.com/hotel/ca/four-seasons-whistler.html",
+   "checked": "2026-12-04"
+  }
+ ],
  "genieerhotel-bergergut": [
   {
    "source": "Booking.com",
@@ -355,6 +419,34 @@
    "scale": 10,
    "reviews": 168,
    "url": "https://www.booking.com/hotel/fr/georges-blanc-parc-spa.html",
+   "checked": "2026-12-04"
+  }
+ ],
+ "gf-victoria-tenerife": [
+  {
+   "source": "Expedia",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 353,
+   "url": "https://www.expedia.co.uk/Adeje-Hotels-GF-VICTORIA.h20454982.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "The Telegraph",
+   "score": 7,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/europe/spain/canary-islands/tenerife/costa-adeje/hotels/gf-victoria-hotel/",
+   "checked": "2026-12-04",
+   "byline": "Joe Cawley",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 8.9,
+   "scale": 10,
+   "reviews": 786,
+   "url": "https://www.booking.com/hotel/es/gf-victoria.en-gb.html",
    "checked": "2026-12-04"
   }
  ],
@@ -596,6 +688,16 @@
    "scale": 10,
    "reviews": 54,
    "url": "https://www.booking.com/hotel/us/los-angeles-701-stone-canyon-road.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
+ "hotel-de-paris-monte-carlo": [
+  {
+   "source": "Booking.com",
+   "score": 9.6,
+   "scale": 10,
+   "reviews": 446,
+   "url": "https://www.booking.com/hotel/mc/ha-tel-de-paris.en-gb.html",
    "checked": "2026-12-04"
   }
  ],
@@ -853,6 +955,24 @@
    "scale": 10,
    "reviews": 346,
    "url": "https://www.booking.com/hotel/es/paradisus-salinas-lanzarote.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
+ "pillows-grand-boutique-hotel-reylof-ghent": [
+  {
+   "source": "Booking.com",
+   "score": 9.3,
+   "scale": 10,
+   "reviews": 3974,
+   "url": "https://www.booking.com/hotel/be/pillows-grand-hotel-reylof.en-gb.html",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.6,
+   "scale": 10,
+   "reviews": 1009,
+   "url": "https://www.expedia.co.uk/Ghent-Hotels-Pillows-Grand-Boutique-Hotel-Reylof-Ghent.h4364829.Hotel-Information",
    "checked": "2026-12-04"
   }
  ],
