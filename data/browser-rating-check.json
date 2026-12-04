@@ -1,8 +1,8 @@
 {
  "tally": {
   "updated": "2026-12-04",
-  "hotels_with_new_second_source": 130,
-  "tripadvisor_added": 130,
+  "hotels_with_new_second_source": 137,
+  "tripadvisor_added": 137,
   "google_wrong_place_fixed": 5,
   "photos_added_hotels": 109,
   "extra_sources_hotels": 15
@@ -157,6 +157,7 @@
   "craggy-range-luxury-vineyard-retreat",
   "desa-hay-canggu",
   "dreams-lanzarote-playa-dorada",
+  "dukes-palace-brugge",
   "eau-palm-beach-resort-spa",
   "el-cielo-resort-valle-de-guadalupe",
   "element-by-westin-ubud",
@@ -171,7 +172,9 @@
   "four-seasons-hotel-jakarta",
   "four-seasons-hotel-riyadh",
   "galaxy-hotel",
+  "georges-blanc",
   "gf-fanabe-tenerife",
+  "grad-otocec",
   "gran-melia-palacio-de-isora-tenerife",
   "grand-elysee-hotel",
   "grand-fiesta-americana-coral-beach-cancun",
@@ -182,12 +185,15 @@
   "hilton-garden-inn-bali-ngurah-rai",
   "hotel-b",
   "hotel-barriere-le-majestic-cannes",
+  "hotel-bel-air-la",
   "hotel-icon-hong-kong",
   "hotel-principe-di-savoia-dorchester-collection",
   "hotel-unique",
   "hotel-vier-jahreszeiten-kempinski",
   "hulbert-house-luxury-boutique-lodge",
+  "hyatt-hotel-canberra-a-park-hyatt-hotel",
   "hyatt-zilara-cancun-google-hoteles",
+  "hyatt-zilara-rose-hall-adults-only-all-inclusive",
   "hyatt-ziva-jardin-tropical-tenerife",
   "hyatt-ziva-puerto-vallarta-all-inclusive",
   "iberostar-selection-sabila-tenerife",
@@ -263,6 +269,7 @@
   "w-hong-kong",
   "w-muscat",
   "w-santiago",
-  "waldorf-astoria-monarch-beach"
+  "waldorf-astoria-monarch-beach",
+  "wynn-macau"
  ]
 }

@@ -7459,6 +7459,18 @@
    "status": "OPEN",
    "fetched": "2026-12-01"
   },
+  "dukes-palace-brugge": {
+   "locationId": 815288,
+   "name": "HOTEL DUKES' PALACE",
+   "rating": 4.5,
+   "reviewCount": 4511,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g188671-d815288-Reviews-Hotel_Dukes_Palace-Bruges_West_Flanders_Province.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "dumfries-house-lodge": {
    "locationId": 33311736,
    "name": "Dumfries House Lodge",
@@ -10498,6 +10510,18 @@
    "status": "OPEN",
    "fetched": "2026-12-01"
   },
+  "georges-blanc": {
+   "locationId": 251418,
+   "name": "GEORGES BLANC PARC & SPA",
+   "rating": 4.4,
+   "reviewCount": 1473,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g1026920-d251418-Reviews-Georges_Blanc_Parc_Spa-Vonnas_Ain_Auvergne_Rhone_Alpes.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "gesundheitszentrum-park-igls": {
    "locationId": 1549151,
    "name": "Gesundheitszentrum Park Igls",
@@ -10795,6 +10819,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g188091-d228225-Reviews-Grace_La_Margna_St_Moritz-St_Moritz_Engadin_St_Moritz.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-01"
+  },
+  "grad-otocec": {
+   "locationId": 611562,
+   "name": "Hotel Grad Otocec Relais & Châteaux",
+   "rating": 4.6,
+   "reviewCount": 264,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g635653-d611562-Reviews-Hotel_Grad_Otocec_Relais_Chateaux-Otocec_Novo_Mesto_Lower_Carniola_Region.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "gran-hotel-ingles": {
    "locationId": 10190864,
@@ -12191,6 +12227,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g1184307-d1188639-Reviews-Hotel_BEI_SCHUMANN-Kirschau_Schirgiswalde_Kirschau.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-01"
+  },
+  "hotel-bel-air-la": {
+   "locationId": 111751,
+   "name": "HOTEL BEL-AIR",
+   "rating": 4.7,
+   "reviewCount": 895,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g32655-d111751-Reviews-Hotel_Bel_Air-Los_Angeles_California.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "hotel-belleclaire-new-york": {
    "locationId": 93390,
@@ -13825,6 +13873,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "hyatt-hotel-canberra-a-park-hyatt-hotel": {
+   "locationId": 256303,
+   "name": "HYATT HOTEL CANBERRA",
+   "rating": 4.4,
+   "reviewCount": 4832,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g255057-d256303-Reviews-Hyatt_Hotel_Canberra-Canberra_Australian_Capital_Territory.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "hyatt-place-kuala-lumpur-bukit-jalil": {
    "locationId": 25756749,
    "name": "Hyatt Place Kuala Lumpur Bukit Jalil",
@@ -13924,6 +13984,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g16884615-d16663786-Reviews-Hyatt_Zilara_Cap_Cana-Cap_Cana_Punta_Cana.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "hyatt-zilara-rose-hall-adults-only-all-inclusive": {
+   "locationId": 6535703,
+   "name": "HYATT ZILARA ROSE HALL",
+   "rating": 4.4,
+   "reviewCount": 8224,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g660724-d6535703-Reviews-Hyatt_Zilara_Rose_Hall-Rose_Hall_Montego_Bay_Saint_James_Parish_Jamaica.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "hyatt-ziva-cap-cana": {
    "locationId": 16663802,
@@ -33933,6 +34005,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "wynn-macau": {
+   "locationId": 604846,
+   "name": "WYNN MACAU",
+   "rating": 4.8,
+   "reviewCount": 2008,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g664891-d604846-Reviews-Wynn_Macau-Macao.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "wynn-palace-macau": {
    "locationId": 8662602,
    "name": "Wynn Palace",
@@ -34426,7 +34510,6 @@
   "domaine-des-etangs": "2026-11-25",
   "downtown-l-a-proper-hotel": "2026-12-01",
   "dreamers-bnb": "2026-12-01",
-  "dukes-palace-brugge": "2026-12-01",
   "dvorets-trezini": "2026-12-02",
   "dwarikas-sanctuary": "2026-12-01",
   "eagles-nest": "2026-12-01",
@@ -34483,7 +34566,6 @@
   "garrya-mu-cang-chai": "2026-12-01",
   "genieer-romantikhotel-das-schiff": "2026-12-01",
   "genieerhotel-bergergut": "2026-12-01",
-  "georges-blanc": "2026-12-01",
   "gibbston-valley-lodge-and-spa": "2026-12-01",
   "glee-nairobi-a-preferred-lvx-hotel": "2026-12-01",
   "glenlo-abbey-hotel": "2026-12-01",
@@ -34493,7 +34575,6 @@
   "gorgeous-george-hotel": "2026-11-25",
   "goto-retreat-by-onko-chishin": "2026-12-01",
   "grace-hotel-santorini": "2026-11-25",
-  "grad-otocec": "2026-12-01",
   "grand-hotel-du-lac-vevey": "2026-12-01",
   "grand-hotel-majestic": "2026-12-01",
   "grand-hotel-victoria": "2026-11-25",
@@ -34535,7 +34616,6 @@
   "hotel-barriere-fouquets-new-york": "2026-11-25",
   "hotel-barriere-le-fouquet-s": "2026-12-02",
   "hotel-barriere-les-neiges": "2026-12-02",
-  "hotel-bel-air-la": "2026-11-25",
   "hotel-bellevue-palace-bern": "2026-12-01",
   "hotel-belmar": "2026-11-29",
   "hotel-biaclyn-hakodate": "2026-12-01",
@@ -34617,10 +34697,8 @@
   "hotel-william-gray": "2026-12-03",
   "hotel-zaza-austin": "2026-12-03",
   "hotel-zaza-dallas": "2026-12-03",
-  "hyatt-hotel-canberra-a-park-hyatt-hotel": "2026-11-29",
   "hyatt-place-bangkok-sukhumvit": "2026-12-02",
   "hyatt-zilara-riviera-maya-adults-only-all-inclusive": "2026-11-29",
-  "hyatt-zilara-rose-hall-adults-only-all-inclusive": "2026-11-29",
   "hyatt-ziva-rose-hall-all-inclusive": "2026-11-29",
   "iberostar-grand-el-mirador-tenerife": "2026-11-25",
   "il-sereno": "2026-11-25",

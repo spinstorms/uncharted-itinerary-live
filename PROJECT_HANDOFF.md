@@ -547,3 +547,10 @@ data/stayodds-index.json).
 - Oliver's 4 Dec screenshots (iPad landscape + iPhone Duo portrait) cleaned: status-bar time set to 9:41, location/Focus icon removed (inpainted). Saved as assets/app-page/{home,hotel-score,map-awards,trip-planner,head-to-head,insights}.webp (1400×985) and phone-{home,search,map,trip,h2h}.webp (700×1029).
 - build_press.py: new Insights shot + a phone screenshot row; image refs cache-busted ?v=2. stayodds-src/app/index.html alts updated + ?v=2.
 - App Store screenshots still need uploading in App Store Connect (cleaned PNGs kept in the session out/screenshots folder).
+
+## 4 Dec 2026, 05:00 — browser run part 3 (short)
+- Tripadvisor +7 (Wynn Macau, Hyatt Zilara Rose Hall, Hyatt Hotel Canberra, Hotel Bel-Air, Georges Blanc, Dukes' Palace,
+  Grad Otocec); tally 137. Skipped Hilton Frankfurt Gravenbruch: Google's Tripadvisor hit is "Grand Hotel Gravenbruch
+  Frankfurt" — possibly renamed, needs a human check.
+- Resume Tripadvisor at ja-the-resort-ja-palm-tree-court in scripts/browser/ta/queue.json (mode ta), then x/xb items,
+  then photos (retry Hyatt/Marriott press pages). Method: pagestep.js + make_batch2.py (see README); no fetch runner.
