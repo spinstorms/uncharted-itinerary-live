@@ -1321,6 +1321,24 @@
    "checked": "2026-12-04"
   }
  ],
+ "cromlix-hotel": [
+  {
+   "source": "Expedia",
+   "score": 9.8,
+   "scale": 10,
+   "reviews": 346,
+   "url": "https://www.expedia.co.uk/Dunblane-Hotels-Cromlix.h1580309.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.2,
+   "scale": 10,
+   "reviews": 169,
+   "url": "https://www.booking.com/hotel/gb/cromlix-house.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
  "crown-towers-sydney": [
   {
    "source": "Booking.com",
@@ -2988,6 +3006,42 @@
    "checked": "2026-12-04"
   }
  ],
+ "kimpton-theta-new-york": [
+  {
+   "source": "Expedia",
+   "score": 9,
+   "scale": 10,
+   "reviews": 1724,
+   "url": "https://www.expedia.co.uk/New-York-Hotels-Kimpton-Hotel-Theta.h15987.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 8,
+   "scale": 10,
+   "reviews": 3041,
+   "url": "https://www.booking.com/hotel/us/kimpton-hotel-theta-times-square.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
+ "la-gree-des-landes": [
+  {
+   "source": "Expedia",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 38,
+   "url": "https://www.expedia.co.uk/Cournon-Hotels-La-Gree-Des-Landes.h3700483.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 8.9,
+   "scale": 10,
+   "reviews": 328,
+   "url": "https://www.booking.com/hotel/fr/la-gree-des-landes-eco-spa-yves-rocher.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
  "la-reserve-geneve": [
   {
    "source": "Condé Nast Traveler",
@@ -3502,6 +3556,25 @@
    "checked": "2026-12-04"
   }
  ],
+ "montage-kapalua-bay": [
+  {
+   "source": "Expedia",
+   "score": 9.6,
+   "scale": 10,
+   "reviews": 218,
+   "url": "https://www.expedia.co.uk/Kapalua-Hotels-The-Resort-At-Kapalua-Bay.h5914192.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/lahaina-maui/montage-kapalua-bay",
+   "checked": "2026-12-04",
+   "type": "critic"
+  }
+ ],
  "montage-palmetto-bluff": [
   {
    "source": "Condé Nast Traveler",
@@ -3816,6 +3889,24 @@
    "checked": "2026-12-04"
   }
  ],
+ "palais-ronsard-relais-chateaux": [
+  {
+   "source": "Expedia",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 61,
+   "url": "https://www.expedia.co.uk/Marrakech-Hotels-Palais-Ronsard.h33993416.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.1,
+   "scale": 10,
+   "reviews": 616,
+   "url": "https://www.booking.com/hotel/ma/palais-ronsard-marrakech.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
  "paradisus-gran-canaria": [
   {
    "source": "The Telegraph",
@@ -4087,6 +4178,24 @@
    "checked": "2026-12-04",
    "byline": "Jane Foster",
    "type": "critic"
+  }
+ ],
+ "rio-sagrado-a-belmond-hotel": [
+  {
+   "source": "Expedia",
+   "score": 9.6,
+   "scale": 10,
+   "reviews": 108,
+   "url": "https://www.expedia.co.uk/Urubamba-Hotels-Rio-Sagrado.h3213847.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.9,
+   "scale": 10,
+   "reviews": 50,
+   "url": "https://www.booking.com/hotel/pe/rio-sagrado.en-gb.html",
+   "checked": "2026-12-04"
   }
  ],
  "roca-nivaria-gh-tenerife": [

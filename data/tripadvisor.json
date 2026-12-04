@@ -5073,6 +5073,18 @@
    "status": "OPEN",
    "fetched": "2026-12-01"
   },
+  "cannua-lodge": {
+   "locationId": 15618049,
+   "name": "CANNUA LODGE",
+   "rating": 4.8,
+   "reviewCount": 92,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g3389559-d15618049-Reviews-Cannua_Lodge-Marinilla_Antioquia_Department.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "canoe-place-inn-cottages": {
    "locationId": 24076985,
    "name": "Canoe Place Inn And Cottages",
@@ -5194,6 +5206,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g312659-d551049-Reviews-Cape_Cadogan_Boutique_Hotel-Cape_Town_Central_Cape_Town.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-29"
+  },
+  "cape-fahn-hotel-koh-samui": {
+   "locationId": 14758784,
+   "name": "CAPE FAHN HOTEL",
+   "rating": 4.9,
+   "reviewCount": 810,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g1179396-d14758784-Reviews-Cape_Fahn_Hotel-Bophut_Ko_Samui_Surat_Thani_Province.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "cape-grace-a-fairmont-managed-hotel": {
    "locationId": 302595,
@@ -8227,6 +8251,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g187323-d3505235-Reviews-Das_Stue-Berlin.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-01"
+  },
+  "dasposthotel": {
+   "locationId": 607774,
+   "name": "DAS POSTHOTEL",
+   "rating": 4.8,
+   "reviewCount": 219,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g616041-d607774-Reviews-Das_Posthotel-Zell_im_Zillertal_Tirol_Austrian_Alps.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "de-durgerdam": {
    "locationId": 25357118,
@@ -15979,6 +16015,18 @@
    "status": "OPEN",
    "fetched": "2026-12-01"
   },
+  "hotel-signum": {
+   "locationId": 304887,
+   "name": "HOTEL SIGNUM",
+   "rating": 4.5,
+   "reviewCount": 637,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g670568-d304887-Reviews-Hotel_Signum-Malfa_Isola_di_Salina_Aeolian_Islands_Islands_of_Sicily_Sicily.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "hotel-suite-villa-maria-tenerife": {
    "locationId": 2562917,
    "name": "Hotel Suite Villa Maria",
@@ -18904,6 +18952,18 @@
    "status": "OPEN",
    "fetched": "2026-12-01"
   },
+  "la-maison-d-uzes": {
+   "locationId": 3447314,
+   "name": "LA MAISON D'UZES",
+   "rating": 4.5,
+   "reviewCount": 381,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g187157-d3447314-Reviews-La_Maison_d_Uzes-Uzes_Gard_Occitanie.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "la-maison-des-tetes": {
    "locationId": 239294,
    "name": "La Maison Des Tetes",
@@ -19016,6 +19076,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g187242-d219948-Reviews-Hotel_La_Ponche-Saint_Tropez_French_Riviera__Cote_d_Azur.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-03"
+  },
+  "la-posta-vecchia-hotel-ladispoli": {
+   "locationId": 233412,
+   "name": "LA POSTA VECCHIA HOTEL",
+   "rating": 4.6,
+   "reviewCount": 456,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g3651489-d233412-Reviews-La_Posta_Vecchia_Hotel-Palo_Laziale_Ladispoli_Province_of_Rome_Lazio.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "la-reserve-1785-canggu-adults-only": {
    "locationId": 24109044,
@@ -22271,6 +22343,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g194907-d622826-Reviews-Hotel_Mediterraneo_Sorrento-Sant_Agnello_Province_of_Naples.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-03"
+  },
+  "melia-fuerteventura": {
+   "locationId": 237051,
+   "name": "Paradisus By Meliá Fuerteventura",
+   "rating": 4.1,
+   "reviewCount": 266,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g783945-d237051-Reviews-Paradisus_By_Melia_Fuerteventura-Pajara_Jandia_Peninsula_Fuerteventura_Canary_Islands.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "melia-jardines-del-teide-tenerife": {
    "locationId": 248456,
@@ -30262,6 +30346,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "southall-farm-and-inn": {
+   "locationId": 25180463,
+   "name": "SOUTHALL FARM & INN",
+   "rating": 4.4,
+   "reviewCount": 182,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g55055-d25180463-Reviews-Southall_Farm_Inn-Franklin_Tennessee.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "southern-ocean-lodge": {
    "locationId": 1064636,
    "name": "Southern Ocean Lodge, Beckons",
@@ -33431,6 +33527,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g54171-d23453760-Reviews-The_Loutrel-Charleston_Coastal_South_Carolina.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "the-lowell": {
+   "locationId": 93585,
+   "name": "LOWELL HOTEL",
+   "rating": 4.7,
+   "reviewCount": 702,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g60763-d93585-Reviews-Lowell_Hotel-New_York_City_New_York.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "the-ludlow-hotel": {
    "locationId": 6727310,
@@ -37063,6 +37171,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "torralbenc": {
+   "locationId": 4172548,
+   "name": "TORRALBENC MENORCA",
+   "rating": 4.5,
+   "reviewCount": 350,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g652119-d4172548-Reviews-Torralbenc_Menorca-Alaior_Menorca_Balearic_Islands.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "torre-de-palma-wine-hotel": {
    "locationId": 6782054,
    "name": "Torre de Palma Wine Hotel, Monforte, a Member of Design Hotels",
@@ -39609,9 +39729,7 @@
   "boutiquehotel-amadeus": "2026-12-03",
   "bulgari-hotel-beijing": "2026-11-25",
   "camissa-house": "2026-12-03",
-  "cannua-lodge": "2026-11-25",
   "cap-menorca": "2026-12-01",
-  "cape-fahn-hotel-koh-samui": "2026-12-01",
   "casa-angelina": "2026-12-01",
   "casa-caban-hayama": "2026-12-01",
   "casa-clat": "2026-12-01",
@@ -39642,7 +39760,6 @@
   "courtyard-by-marriott-chiang-mai": "2026-12-02",
   "coverley-villa-est-round-hill-hotel-and-villas": "2026-12-02",
   "dar-tantora-the-house-hotel": "2026-12-01",
-  "dasposthotel": "2026-12-01",
   "de-plesman-hotel-the-hague": "2026-12-01",
   "denis-private-island-seychelles": "2026-12-01",
   "deplar-farm-iceland": "2026-11-25",
@@ -39731,7 +39848,6 @@
   "hotel-san-luis-obispo": "2026-12-01",
   "hotel-santa-maria-briones": "2026-12-01",
   "hotel-sevilla": "2026-12-01",
-  "hotel-signum": "2026-12-01",
   "hotel-sureno": "2026-12-03",
   "hotel-villa-favorita-adults-only": "2026-12-03",
   "hotel-weisses-roessl": "2026-12-03",
@@ -39767,9 +39883,7 @@
   "kudadoo-maldives": "2026-11-25",
   "l-otel-casa-arca": "2026-12-03",
   "la-dimora-hotel-spa": "2026-12-01",
-  "la-maison-d-uzes": "2026-12-03",
   "la-nauve": "2026-12-03",
-  "la-posta-vecchia-hotel-ladispoli": "2026-12-03",
   "la-reserve-knokke-heist": "2026-12-01",
   "lagacio-hotel-mountain-residence": "2026-12-03",
   "landana": "2026-12-01",
@@ -39797,7 +39911,6 @@
   "makanyi-private-game-lodge-luxury-safari-south-africa": "2026-12-02",
   "mandarin-oriental-lake-como": "2026-11-25",
   "maximilian": "2026-12-03",
-  "melia-fuerteventura": "2026-11-25",
   "mgm-grand": "2026-12-03",
   "milaidhoo-maldives": "2026-11-25",
   "montage-kapalua-bay": "2026-11-25",
@@ -39886,7 +39999,6 @@
   "soneva-secret-maldives": "2026-11-25",
   "song-saa-private-island": "2026-11-25",
   "sonora-resort-relais-chateaux": "2026-12-02",
-  "southall-farm-and-inn": "2026-12-01",
   "st-regis-aspen": "2026-11-25",
   "st-regis-bahia-beach-puerto-rico": "2026-11-25",
   "st-regis-costa-mujeres": "2026-11-25",
@@ -39925,7 +40037,6 @@
   "the-lodge-on-little-st-simons-island": "2026-12-02",
   "the-lodge-spa-at-brush-creek-ranch": "2026-12-02",
   "the-londoner-hotel-macau": "2026-12-03",
-  "the-lowell": "2026-11-25",
   "the-manchester-hotel": "2026-12-03",
   "the-manor-house-at-fancourt": "2026-12-03",
   "the-manse": "2026-12-01",
@@ -39956,7 +40067,6 @@
   "timbers-kauai-ocean-club-residences": "2026-12-03",
   "titilaka-by-andean": "2026-12-01",
   "torel-1884": "2026-12-03",
-  "torralbenc": "2026-12-03",
   "tourists": "2026-11-25",
   "tower-at-the-boca-raton": "2026-12-03",
   "troutbeck": "2026-12-03",
