@@ -2921,6 +2921,18 @@
    "status": "OPEN",
    "fetched": "2026-12-01"
   },
+  "au-cur-du-village": {
+   "locationId": 1913418,
+   "name": "HOTEL AU COEUR DU VILLAGE",
+   "rating": 4.6,
+   "reviewCount": 993,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g196706-d1913418-Reviews-Hotel_Au_Coeur_du_Village-La_Clusaz_Haute_Savoie_Auvergne_Rhone_Alpes.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "auberge-du-jeu-de-paume": {
    "locationId": 3418724,
    "name": "Auberge du Jeu de Paume",
@@ -7952,6 +7964,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "coral-sands-inn-cottages-harbour-island": {
+   "locationId": 151677,
+   "name": "CORAL SANDS INN & COTTAGES",
+   "rating": 4.2,
+   "reviewCount": 645,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g148423-d151677-Reviews-Coral_Sands_Inn_Cottages-Harbour_Island_Out_Islands_Bahamas.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "cordee-des-alpes": {
    "locationId": 3397696,
    "name": "Hôtel Cordée Des Alpes",
@@ -9756,6 +9780,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g187463-d12618449-Reviews-Es_Princep-Palma_de_Mallorca_Majorca.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-01"
+  },
+  "es-raco-d-arta": {
+   "locationId": 19770728,
+   "name": "ES RACO D'ARTA, MALLORCA, A MEMBER OF DESIGN ...",
+   "rating": 4.2,
+   "reviewCount": 55,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g616236-d19770728-Reviews-Es_Raco_d_Arta_Mallorca_a_Member_of_Design_Hotels-Arta_Majorca_Balearic_Islands.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "es-saadi-marrakech-resort-palace": {
    "locationId": 1053100,
@@ -12941,6 +12977,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g10006284-d148446-Reviews-Grace_Bay_Club-Grace_Bay_Providenciales.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "grace-hotel-santorini": {
+   "locationId": 1088707,
+   "name": "Grace Hotel, Auberge Collection",
+   "rating": 4.8,
+   "reviewCount": 817,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g635864-d1088707-Reviews-Grace_Hotel_Auberge_Collection-Imerovigli_Santorini_Cyclades_South_Aegean.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "grace-la-margna-st-moritz": {
    "locationId": 228225,
@@ -16407,6 +16455,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g187493-d236219-Reviews-Hotel_Rector-Salamanca_Province_of_Salamanca.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-01"
+  },
+  "hotel-restaurant-spa-torkel": {
+   "locationId": 1095522,
+   "name": "HOTEL RESTAURANT ZUM TORKEL",
+   "rating": 4,
+   "reviewCount": 124,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g198512-d1095522-Reviews-Hotel_Restaurant_Zum_Torkel-Nonnenhorn_Swabia_Bavaria.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "hotel-romantischer-winkel-roligio-wellness-resort": {
    "locationId": 1168295,
@@ -26361,6 +26421,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "penmaenuchaf": {
+   "locationId": 265223,
+   "name": "Penmaenuchaf Hotel & Gardens",
+   "rating": 4.8,
+   "reviewCount": 187,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g552011-d265223-Reviews-Penmaenuchaf_Hotel_Gardens-Penmaenpool_Dolgellau_Snowdonia_Eryri_National_Park_North_Wa.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "pensione-america": {
    "locationId": 33264895,
    "name": "Pensione America",
@@ -28730,6 +28802,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g187514-d190161-Reviews-Rosewood_Villa_Magna-Madrid_Community_of_Madrid.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "rosewood-washington-dc": {
+   "locationId": 3533199,
+   "name": "ROSEWOOD WASHINGTON DC",
+   "rating": 4.6,
+   "reviewCount": 535,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g28970-d3533199-Reviews-Rosewood_Washington_DC-Washington_DC_District_of_Columbia.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "rosselli-ax-privilege": {
    "locationId": 17519905,
@@ -39633,6 +39717,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "volga": {
+   "locationId": 25204183,
+   "name": "VOLGA",
+   "rating": 4.7,
+   "reviewCount": 309,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g150800-d25204183-Reviews-Volga-Mexico_City_Central_Mexico_and_Gulf_Coast.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "w-algarve": {
    "locationId": 23610772,
    "name": "W ALGARVE",
@@ -40228,6 +40324,18 @@
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
   },
+  "warehouse-by-the-stay": {
+   "locationId": 13483209,
+   "name": "THE STAY ALACATI WAREHOUSE",
+   "rating": 4.9,
+   "reviewCount": 253,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g1024116-d13483209-Reviews-The_Stay_Alacati_Warehouse-Alacati_Cesme_Izmir_Province_Turkish_Aegean_Coast.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "warren-street-hotel": {
    "locationId": 27416337,
    "name": "Warren Street Hotel",
@@ -40667,6 +40775,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "xinalani": {
+   "locationId": 2098104,
+   "name": "Xinalani Yoga Retreat Mexico",
+   "rating": 4.7,
+   "reviewCount": 343,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g13157762-d2098104-Reviews-Xinalani_Yoga_Retreat_Mexico-Quimixto_Cabo_Corrientes.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "xv-beacon": {
    "locationId": 94337,
    "name": "XV Beacon Hotel",
@@ -40958,7 +41078,6 @@
   "argini-syros": "2026-12-01",
   "art-paradiso-paradise-city": "2026-12-01",
   "atami-izusan-karaku": "2026-12-01",
-  "au-cur-du-village": "2026-12-01",
   "auberge-tokito": "2026-12-01",
   "avalon-coastal-retreat": "2026-12-02",
   "awasi-iguazu": "2026-11-25",
@@ -40991,7 +41110,6 @@
   "como-laucala-island-fiji": "2026-11-25",
   "como-maalifushi": "2026-11-25",
   "conti-di-san-bonifacio": "2026-12-01",
-  "coral-sands-inn-cottages-harbour-island": "2026-12-03",
   "corinthia-grand-hotel-du-boulevard-bucharest": "2026-12-01",
   "cottar-s-1920s-camp": "2026-11-29",
   "courtyard-by-marriott-chiang-mai": "2026-12-02",
@@ -41013,7 +41131,6 @@
   "epic-tower": "2026-12-03",
   "eriro": "2026-12-01",
   "erosantorini": "2026-12-01",
-  "es-raco-d-arta": "2026-12-01",
   "espacio-the-hakone-geihinkan-rin-poh-ki-ryu": "2026-12-01",
   "esplanade-saarbrucken": "2026-12-01",
   "estancia-vik-jose-ignacio": "2026-11-29",
@@ -41032,7 +41149,6 @@
   "golden-rock-resort": "2026-12-01",
   "golden-well-hotel-prague": "2026-12-03",
   "goto-retreat-by-onko-chishin": "2026-12-01",
-  "grace-hotel-santorini": "2026-11-25",
   "grand-luxxe-residence-club-beach": "2026-12-03",
   "grand-park-hotel-rovinj-by-maistra-collection": "2026-12-01",
   "grand-velas-boutique-los-cabos": "2026-11-25",
@@ -41061,7 +41177,6 @@
   "hotel-lou-pinet-saint-tropez": "2026-12-02",
   "hotel-petit-bois": "2026-12-01",
   "hotel-restaurant-origines-par-adrien-descouls": "2026-12-01",
-  "hotel-restaurant-spa-torkel": "2026-12-01",
   "hotel-sevilla": "2026-12-01",
   "hotel-weisses-roessl": "2026-12-03",
   "iniala-harbour-house": "2026-12-03",
@@ -41133,7 +41248,6 @@
   "palazzo-portinari-salviati-residenza-depoca": "2026-11-25",
   "palazzo-roma": "2026-12-03",
   "palazzo-talia": "2026-11-25",
-  "penmaenuchaf": "2026-12-03",
   "pickering-house-inn": "2026-12-02",
   "posada-del-angel": "2026-12-03",
   "predi-son-jaumell": "2026-12-03",
@@ -41152,7 +41266,6 @@
   "ritz-carlton-masai-mara": "2026-11-25",
   "rosewood-guangzhou": "2026-11-25",
   "rosewood-mandarina": "2026-11-25",
-  "rosewood-washington-dc": "2026-11-25",
   "royal-malewane-south-africa": "2026-11-25",
   "ryotei-hanzuiryo": "2026-12-01",
   "sal-salis-ningaloo-reef-safari-camp": "2026-12-02",
@@ -41249,14 +41362,11 @@
   "villa-korta-katarina-winery": "2026-12-01",
   "villa-le-prata-residenza-del-vescovo": "2026-12-03",
   "villa-sielen-diva": "2026-12-03",
-  "volga": "2026-12-03",
   "waldorf-astoria-rabat-sale": "2026-12-01",
   "waldorf-astoria-seychelles-platte": "2026-11-25",
   "wanosato": "2026-12-03",
-  "warehouse-by-the-stay": "2026-12-03",
   "winvian": "2026-12-02",
   "xigera-safari-lodge-botswana": "2026-11-25",
-  "xinalani": "2026-11-25",
   "xitan-hotel-beijing": "2026-11-25",
   "yala-yallingup-retreat-and-spa": "2026-12-03",
   "yanbai-villa-beijing": "2026-12-01",

@@ -680,6 +680,34 @@
    "checked": "2026-12-04"
   }
  ],
+ "bank-hotel": [
+  {
+   "source": "Expedia",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 1016,
+   "url": "https://www.expedia.co.uk/Stockholm-Hotels-Bank-Hotel.h18838250.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "The Telegraph",
+   "score": 8,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/europe/sweden/stockholm/hotels/bank-hotel/",
+   "checked": "2026-12-04",
+   "byline": "Jonna Dagliden Hunt",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9,
+   "scale": 10,
+   "reviews": 1322,
+   "url": "https://www.booking.com/hotel/se/bank.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
  "banyan-tree-alula": [
   {
    "source": "Condé Nast Traveler",
@@ -934,6 +962,16 @@
    "checked": "2026-12-04"
   }
  ],
+ "bottleworks-hotel-indianapolis": [
+  {
+   "source": "Booking.com",
+   "score": 9.5,
+   "scale": 10,
+   "reviews": 229,
+   "url": "https://www.booking.com/hotel/us/bottleworks-indianapolis.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
  "boutiquehotel-blaue-burg-falkenstein": [
   {
    "source": "Booking.com",
@@ -1136,6 +1174,24 @@
    "scale": 10,
    "reviews": 1732,
    "url": "https://www.booking.com/hotel/gb/cameron.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
+ "casa-da-calcada": [
+  {
+   "source": "Booking.com",
+   "score": 9.7,
+   "scale": 10,
+   "reviews": 264,
+   "url": "https://www.booking.com/hotel/pt/casa-da-calcada-relais-chateaux.en-gb.html",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Expedia",
+   "score": 10,
+   "scale": 10,
+   "reviews": 32,
+   "url": "https://www.expedia.co.uk/Amarante-Hotels-Casa-Da-Calcada-Relais-Chateaux.h114935079.Hotel-Information",
    "checked": "2026-12-04"
   }
  ],
@@ -1560,6 +1616,43 @@
    "scale": 10,
    "reviews": 468,
    "url": "https://www.expedia.co.uk/Phuket-Hotels-Patong-Merlin-Hotel.h1594106.Hotel-Information",
+   "checked": "2026-12-04"
+  }
+ ],
+ "covent-garden-hotel-firmdale-hotels": [
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/united-kingdom/london/covent-garden-hotel",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.8,
+   "scale": 10,
+   "reviews": 298,
+   "url": "https://www.expedia.co.uk/London-Hotels-Covent-Garden-Hotel.h525494.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "The Telegraph",
+   "score": 8,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/europe/united-kingdom/england/london/central/west-end/covent-garden/hotels/Covent-Garden-Hotel/",
+   "checked": "2026-12-04",
+   "byline": "Emma Beaumont",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.5,
+   "scale": 10,
+   "reviews": 251,
+   "url": "https://www.booking.com/hotel/gb/covent-garden.en-gb.html",
    "checked": "2026-12-04"
   }
  ],
@@ -6109,6 +6202,25 @@
    "type": "critic"
   }
  ],
+ "the-beaumont-hotel": [
+  {
+   "source": "Condé Nast Traveller",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveller.com/hotels/london/the-beaumont-mayfair",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.3,
+   "scale": 10,
+   "reviews": 933,
+   "url": "https://www.booking.com/hotel/gb/the-beaumont-london.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
  "the-berkeley-london": [
   {
    "source": "Condé Nast Traveler",
@@ -6515,6 +6627,33 @@
    "scale": 10,
    "reviews": 458,
    "url": "https://www.booking.com/hotel/th/the-library.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
+ "the-ludlow-hotel": [
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/new-york/the-ludlow-hotel",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.6,
+   "scale": 10,
+   "reviews": 1012,
+   "url": "https://www.expedia.co.uk/New-York-Hotels-The-Ludlow-Hotel.h7864716.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 8.9,
+   "scale": 10,
+   "reviews": 917,
+   "url": "https://www.booking.com/hotel/us/the-ludlow.en-gb.html",
    "checked": "2026-12-04"
   }
  ],
