@@ -3050,6 +3050,33 @@
    "checked": "2026-12-04"
   }
  ],
+ "hotel-lily-of-the-valley": [
+  {
+   "source": "Booking.com",
+   "score": 9.6,
+   "scale": 10,
+   "reviews": 213,
+   "url": "https://www.booking.com/hotel/fr/lily-of-the-valley.en-gb.html",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Condé Nast Traveller",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveller.com/hotels/boulevard-abel-faivre/lily-of-the-valley",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Hotels.com",
+   "score": 9.8,
+   "scale": 10,
+   "reviews": 87,
+   "url": "https://uk.hotels.com/ho1166405440/lily-of-the-valley-la-croix-valmer-france/",
+   "checked": "2026-12-04"
+  }
+ ],
  "hotel-magnolia": [
   {
    "source": "The Telegraph",
@@ -3676,6 +3703,24 @@
    "checked": "2026-12-04"
   }
  ],
+ "la-maison": [
+  {
+   "source": "Expedia",
+   "score": 9.8,
+   "scale": 10,
+   "reviews": 68,
+   "url": "https://www.expedia.co.uk/Saarlouis-Hotels-LA-Maison-Hotel.h8396312.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 619,
+   "url": "https://www.booking.com/hotel/de/la-maison-saarlouis.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
  "la-reserve-geneve": [
   {
    "source": "Condé Nast Traveler",
@@ -4077,6 +4122,24 @@
    "scale": 10,
    "reviews": 1463,
    "url": "https://www.booking.com/hotel/fr/imperator-nimes.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
+ "maison-soclo": [
+  {
+   "source": "Expedia",
+   "score": 10,
+   "scale": 10,
+   "reviews": 170,
+   "url": "https://www.expedia.co.uk/Toulouse-Hotels-SOCLO.h71085831.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 425,
+   "url": "https://www.booking.com/hotel/fr/soclo.en-gb.html",
    "checked": "2026-12-04"
   }
  ],
@@ -4530,6 +4593,34 @@
    "url": "https://www.cntraveler.com/hotels/united-states/westerly/ocean-house-watch-hill-r-i",
    "checked": "2026-12-04",
    "type": "critic"
+  }
+ ],
+ "on-residence": [
+  {
+   "source": "The Telegraph",
+   "score": 9,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/europe/greece/thessaloniki/hotels/on-residence-hotel/",
+   "checked": "2026-12-04",
+   "byline": "James Litston",
+   "type": "critic"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.8,
+   "scale": 10,
+   "reviews": 226,
+   "url": "https://www.expedia.co.uk/Thessaloniki-Hotels-On-Residence.h73771606.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 1742,
+   "url": "https://www.booking.com/hotel/gr/on-residence.en-gb.html",
+   "checked": "2026-12-04"
   }
  ],
  "one-and-only-le-saint-geran": [
@@ -6110,6 +6201,33 @@
    "checked": "2026-12-04"
   }
  ],
+ "the-oberoi-beach-resort-mauritius": [
+  {
+   "source": "Condé Nast Traveller",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveller.com/hotels/pointe-aux-piments/the-oberoi-mauritius-hotel-review",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.8,
+   "scale": 10,
+   "reviews": 199,
+   "url": "https://www.expedia.co.uk/Balaclava-Hotels-The-Oberoi-Beach-Resort.h533668.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 343,
+   "url": "https://www.booking.com/hotel/mu/the-oberoi-mauritius.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
  "the-oberoi-vanyavilas-wildlife-resort-ranthambore": [
   {
    "source": "Expedia",
@@ -6466,6 +6584,33 @@
    "scale": 10,
    "reviews": 165,
    "url": "https://www.booking.com/hotel/us/the-woodstock-inn.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
+ "thompson-washington-dc": [
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/washington-dc/thompson-washington-dc",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.2,
+   "scale": 10,
+   "reviews": 1006,
+   "url": "https://www.expedia.co.uk/Washington-Hotels-Thompson-Washington-DC.h41504609.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 8.8,
+   "scale": 10,
+   "reviews": 442,
+   "url": "https://www.booking.com/hotel/us/thompson-washington-dc.en-gb.html",
    "checked": "2026-12-04"
   }
  ],

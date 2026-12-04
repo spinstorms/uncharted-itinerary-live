@@ -4508,6 +4508,18 @@
    "status": "TEMPORARILY_CLOSED",
    "fetched": "2026-12-01"
   },
+  "boutiquehotel-amadeus": {
+   "locationId": 237764,
+   "name": "HOTEL AMADEUS",
+   "rating": 3.9,
+   "reviewCount": 393,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g190441-d237764-Reviews-Hotel_Amadeus-Salzburg_Austrian_Alps.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "boutiquehotel-blaue-burg-falkenstein": {
    "locationId": 262161,
    "name": "BOUTIQUE-HOTEL BLAUE BURG",
@@ -13788,6 +13800,18 @@
    "status": "OPEN",
    "fetched": "2026-12-01"
   },
+  "harbor-house-inn": {
+   "locationId": 73484,
+   "name": "THE HARBOR HOUSE INN",
+   "rating": 4.3,
+   "reviewCount": 88,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g32347-d73484-Reviews-The_Harbor_House_Inn-Elk_Mendocino_County_California.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "harbour-village-beach-club-bonaire": {
    "locationId": 253845,
    "name": "Harbour Village Beach Club",
@@ -14760,6 +14784,18 @@
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
   },
+  "hotel-casa-legado": {
+   "locationId": 12879877,
+   "name": "CASA LEGADO",
+   "rating": 4.9,
+   "reviewCount": 259,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g294074-d12879877-Reviews-Casa_Legado-Bogota.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "hotel-casa-real-vina-santa-rita": {
    "locationId": 630235,
    "name": "Casa Real Hotel at Santa Rita Vineyards",
@@ -15529,6 +15565,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g1096248-d27513271-Reviews-Hotel_Indigo_Bintan_Lagoi_Beach_By_IHG-Lagoi_Bintan_Island.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "hotel-irada-pune-wine-country": {
+   "locationId": 33716316,
+   "name": "HOTEL IRADA PUNE",
+   "rating": 4.7,
+   "reviewCount": 214,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g25183020-d33716316-Reviews-Hotel_Irada_Pune-Kurkumbh_Pune_District_Maharashtra.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "hotel-jackson": {
    "locationId": 7168307,
@@ -16389,6 +16437,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g190454-d3346123-Reviews-Hotel_Sans_Souci_Wien-Vienna_Vienna_Region.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "hotel-santa-maria-briones": {
+   "locationId": 23859645,
+   "name": "SANTA MARÍA BRIONES",
+   "rating": 5,
+   "reviewCount": 60,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g1809063-d23859645-Reviews-Santa_Maria_Briones_Hotel-Briones_La_Rioja.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "hotel-savoy": {
    "locationId": 195855,
@@ -18196,6 +18256,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g14210285-d3868847-Reviews-Jusandi-Ishigaki_jima_Ishigaki.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "juvet-landscape-hotel": {
+   "locationId": 2188543,
+   "name": "JUVET LANDSKAPSHOTELL",
+   "rating": 4.6,
+   "reviewCount": 172,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g1096325-d2188543-Reviews-Juvet_Landskapshotell-Valldal_Norddal_Municipality_More_og_Romsdal_Western_Norway.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "jw-marriott-absheron-baku": {
    "locationId": 2406915,
@@ -28703,6 +28775,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "sa-creu-nova-petit-palais": {
+   "locationId": 12274633,
+   "name": "Sa Creu Nova Petit Palais Art & Spa",
+   "rating": 4.8,
+   "reviewCount": 262,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g1064346-d12274633-Reviews-Sa_Creu_Nova_Petit_Palais_Art_Spa-Campos_Majorca_Balearic_Islands.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "sabi-sabi-earth-lodge": {
    "locationId": 471933,
    "name": "Sabi Sabi Earth Lodge",
@@ -29550,6 +29634,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g815198-d815138-Reviews-Seerose_Resort_&_Spa-Meisterschwanden_Canton_of_Aargau.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-03"
+  },
+  "seesteg-norderney": {
+   "locationId": 1795995,
+   "name": "HOTEL SEESTEG",
+   "rating": 4.5,
+   "reviewCount": 85,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g198599-d1795995-Reviews-Hotel_Seesteg-Norderney_Lower_Saxony.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "seezeitlodge-hotel-spa": {
    "locationId": 12165158,
@@ -32321,6 +32417,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g293974-d6028532-Reviews-The_Bank_Hotel_Istanbul-Istanbul.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-03"
+  },
+  "the-barai": {
+   "locationId": 23382184,
+   "name": "The BARAI HUA HIN",
+   "rating": 5,
+   "reviewCount": 146,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g21374629-d23382184-Reviews-The_BARAI_HUA_HIN_The_Unbound_Collection_by_Hyatt-Nong_Kae_Hua_Hin_Prachuap_Khiri_K.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "the-barcelona-edition": {
    "locationId": 13451262,
@@ -40654,7 +40762,6 @@
   "boen-gard": "2026-12-01",
   "boheme-mykonos-town": "2026-12-01",
   "boutique-hotel-puglia-paragon-700-boutique-hotel-spa": "2026-12-02",
-  "boutiquehotel-amadeus": "2026-12-03",
   "bulgari-hotel-beijing": "2026-11-25",
   "camissa-house": "2026-12-03",
   "cap-menorca": "2026-12-01",
@@ -40724,7 +40831,6 @@
   "gyp-sea-saint-barth": "2026-12-01",
   "hacienda-vison-hotel": "2026-12-01",
   "hakone-gora-karaku": "2026-12-01",
-  "harbor-house-inn": "2026-12-01",
   "heights-melasti-bali": "2026-11-25",
   "hemingways-ol-seki-mara-camp": "2026-12-01",
   "hilton-frankfurt-gravenbruch": "2026-12-03",
@@ -40736,13 +40842,11 @@
   "hotel-biaclyn-hakodate": "2026-12-01",
   "hotel-burg": "2026-12-01",
   "hotel-can-ferrereta": "2026-12-01",
-  "hotel-casa-legado": "2026-12-01",
   "hotel-des-berges": "2026-12-01",
   "hotel-fitzroy-curated-by-fable": "2026-12-01",
   "hotel-flora": "2026-12-01",
   "hotel-furstenhof-leipzig": "2026-12-03",
   "hotel-henrietta": "2026-12-01",
-  "hotel-irada-pune-wine-country": "2026-12-01",
   "hotel-le-coucou": "2026-12-02",
   "hotel-le-toiny": "2026-12-02",
   "hotel-lou-pinet-saint-tropez": "2026-12-02",
@@ -40750,7 +40854,6 @@
   "hotel-restaurant-origines-par-adrien-descouls": "2026-12-01",
   "hotel-restaurant-spa-torkel": "2026-12-01",
   "hotel-sainte-victoire-vauvenargues": "2026-12-01",
-  "hotel-santa-maria-briones": "2026-12-01",
   "hotel-sevilla": "2026-12-01",
   "hotel-weisses-roessl": "2026-12-03",
   "iniala-harbour-house": "2026-12-03",
@@ -40767,7 +40870,6 @@
   "joali-being-maldives": "2026-11-25",
   "jock-safari-lodge-kruger-national-park": "2026-12-03",
   "jumeirah-himalayas-hotel-shanghai": "2026-12-03",
-  "juvet-landscape-hotel": "2026-12-01",
   "kamalame-cay-bahamas": "2026-11-25",
   "kamalaya-wellness-sanctuary": "2026-12-03",
   "katikies-santorini-pelagos-house": "2026-12-03",
@@ -40851,12 +40953,10 @@
   "rosewood-washington-dc": "2026-11-25",
   "royal-malewane-south-africa": "2026-11-25",
   "ryotei-hanzuiryo": "2026-12-01",
-  "sa-creu-nova-petit-palais": "2026-12-03",
   "sal-salis-ningaloo-reef-safari-camp": "2026-12-02",
   "sani-resort": "2026-11-27",
   "sasaab": "2026-12-02",
   "seaham-hall-hotel": "2026-12-03",
-  "seesteg-norderney": "2026-11-25",
   "seminary-hill-orchard-cidery": "2026-12-01",
   "setouchi-retreat-by-onko-chishin": "2026-12-03",
   "severins-the-alpine-retreat": "2026-11-25",
@@ -40894,7 +40994,6 @@
   "thatch-caye-a-muyono-resort": "2026-12-03",
   "the-andros-boutique-hotel": "2026-12-03",
   "the-ashbee-hotel": "2026-12-03",
-  "the-barai": "2026-12-03",
   "the-blonde-hedgehog": "2026-12-03",
   "the-brando": "2026-11-25",
   "the-brant": "2026-12-03",
