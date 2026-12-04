@@ -1519,6 +1519,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "anantara-hua-hin-resort-spa": {
+   "locationId": 302962,
+   "name": "ANANTARA HUA HIN RESORT",
+   "rating": 4.6,
+   "reviewCount": 4966,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g297922-d302962-Reviews-Anantara_Hua_Hin_Resort-Hua_Hin_Prachuap_Khiri_Khan_Province.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "anantara-jewel-bagh-jaipur": {
    "locationId": 28988566,
    "name": "Anantara Jewel Bagh Jaipur Hotel",
@@ -2234,6 +2246,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g562747-d17415385-Reviews-Armancette_Hotel_Chalets_&_Spa-Saint_Gervais_les_Bains_Haute_Savoie.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-01"
+  },
+  "armani-hotel-dubai": {
+   "locationId": 1777624,
+   "name": "ARMANI HOTEL",
+   "rating": 4.7,
+   "reviewCount": 3783,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g295424-d1777624-Reviews-Armani_Hotel-Dubai_Emirate_of_Dubai.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "arrecife-gran-hotel-lanzarote": {
    "locationId": 507813,
@@ -3943,6 +3967,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g1380108-d601550-Reviews-Bvlgari_Resort_Bali-Pecatu_Bukit_Peninsula.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "bulgari-resort-dubai": {
+   "locationId": 13141282,
+   "name": "BVLGARI RESORT DUBAI",
+   "rating": 4.7,
+   "reviewCount": 595,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g295424-d13141282-Reviews-Bvlgari_Resort_Dubai-Dubai_Emirate_of_Dubai.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "bull-burford": {
    "locationId": 570948,
@@ -6492,6 +6528,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g198848-d3397696-Reviews-Hotel_Cordee_Des_Alpes-Verbier_Canton_of_Valais.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-01"
+  },
+  "cordial-mogan-playa-gran-canaria": {
+   "locationId": 559667,
+   "name": "HOTEL CORDIAL MOGAN PLAYA",
+   "rating": 4.6,
+   "reviewCount": 6083,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g664857-d559667-Reviews-Hotel_Cordial_Mogan_Playa-Puerto_de_Mogan_Mogan_Gran_Canaria_Canary_Islands.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "cordis-auckland": {
    "locationId": 256955,
@@ -12036,6 +12084,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "hotel-barriere-le-majestic-cannes": {
+   "locationId": 219368,
+   "name": "Le Majestic Barrière",
+   "rating": 4.4,
+   "reviewCount": 1140,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g187221-d219368-Reviews-Le_Majestic_Barriere-Cannes_French_Riviera_Cote_d_Azur_Provence_Alpes_Cote_d_Azur.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "hotel-bei-schumann": {
    "locationId": 1188639,
    "name": "Hotel BEI SCHUMANN",
@@ -13733,6 +13793,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "hyatt-zilara-cancun-google-hoteles": {
+   "locationId": 642781,
+   "name": "HYATT ZILARA CANCUN",
+   "rating": 4.7,
+   "reviewCount": 15197,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g150807-d642781-Reviews-Hyatt_Zilara_Cancun-Cancun_Yucatan_Peninsula.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "hyatt-zilara-cap-cana": {
    "locationId": 16663786,
    "name": "Hyatt Zilara Cap Cana",
@@ -13765,6 +13837,30 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g660483-d276099-Reviews-Hyatt_Ziva_Corfu-Gouvia_Corfu.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-29"
+  },
+  "hyatt-ziva-jardin-tropical-tenerife": {
+   "locationId": 248458,
+   "name": "Hyatt Ziva Jardin Tropical Tenerife",
+   "rating": 4.5,
+   "reviewCount": 3426,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g662606-d248458-Reviews-Hyatt_Ziva_Jardin_Tropical_Tenerife-Costa_Adeje_Adeje_Tenerife_Canary_Islands.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "hyatt-ziva-puerto-vallarta-all-inclusive": {
+   "locationId": 481596,
+   "name": "HYATT ZIVA PUERTO VALLARTA",
+   "rating": 4.5,
+   "reviewCount": 15807,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g150793-d481596-Reviews-Hyatt_Ziva_Puerto_Vallarta-Puerto_Vallarta.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "i-borghi-delleremo": {
    "locationId": 23807606,
@@ -19152,6 +19248,18 @@
    "status": "OPEN",
    "fetched": "2026-12-02"
   },
+  "mosaic-house": {
+   "locationId": 1656616,
+   "name": "MOSAIC HOUSE DESIGN HOTEL",
+   "rating": 4.9,
+   "reviewCount": 2679,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g274707-d1656616-Reviews-Mosaic_House_Design_Hotel-Prague_Bohemia.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "mosselberg-on-grotto-beach": {
    "locationId": 817274,
    "name": "Mosselberg On Grotto Beach",
@@ -19967,6 +20075,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g1016886-d12446998-Reviews-Oku_Kos-Marmari_Kós.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-03"
+  },
+  "okura-hotel": {
+   "locationId": 230117,
+   "name": "HOTEL OKURA AMSTERDAM",
+   "rating": 4.6,
+   "reviewCount": 3797,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g188590-d230117-Reviews-Hotel_Okura_Amsterdam-Amsterdam_North_Holland_Province.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "old-course-hotel": {
    "locationId": 253750,
@@ -20905,15 +21025,16 @@
    "fetched": "2026-11-29"
   },
   "park-hyatt-dubai": {
-   "locationId": 23675712,
-   "name": "Park Hyatt Villas Dubai",
-   "rating": 5.0,
-   "reviewCount": 3,
+   "locationId": 573855,
+   "name": "PARK HYATT DUBAI",
+   "rating": 4.8,
+   "reviewCount": 4918,
    "ranking": null,
    "awards": [],
-   "url": "https://www.tripadvisor.com/Hotel_Review-g295424-d23675712-Reviews-Park_Hyatt_Villas_Dubai-Dubai_Emirate_of_Dubai.html?m=70260",
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g295424-d573855-Reviews-Park_Hyatt_Dubai-Dubai_Emirate_of_Dubai.html",
    "status": "OPEN",
-   "fetched": "2026-11-25"
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "park-hyatt-guangzhou": {
    "locationId": 8851176,
@@ -21013,6 +21134,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g255100-d256844-Reviews-Park_Hyatt_Melbourne-Melbourne_Victoria.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "park-hyatt-mendoza-hotel-casino-spa": {
+   "locationId": 306559,
+   "name": "PARK HYATT MENDOZA",
+   "rating": 4.4,
+   "reviewCount": 4513,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g312781-d306559-Reviews-Park_Hyatt_Mendoza-Mendoza_Province_of_Mendoza_Cuyo.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "park-hyatt-milano": {
    "locationId": 289987,
@@ -22071,6 +22204,18 @@
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
   },
+  "radisson-blu-mogan-gran-canaria": {
+   "locationId": 10763397,
+   "name": "Radisson Blu Resort & Spa, Gran Canaria Mogan",
+   "rating": 4.4,
+   "reviewCount": 4811,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g1177808-d10763397-Reviews-Radisson_Blu_Resort_Spa_Gran_Canaria_Mogan-Mogan_Gran_Canaria_Canary_Islands.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "radisson-blu-resort-gran-canaria": {
    "locationId": 237088,
    "name": "Radisson Blu Resort, Gran Canaria",
@@ -22810,6 +22955,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "riu-arecas-tenerife": {
+   "locationId": 500086,
+   "name": "HOTEL RIU ARECAS",
+   "rating": 4.4,
+   "reviewCount": 3894,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g662606-d500086-Reviews-Hotel_Riu_Arecas-Costa_Adeje_Adeje_Tenerife_Canary_Islands.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "riu-gran-canaria": {
    "locationId": 530762,
    "name": "HOTEL RIU GRAN CANARIA",
@@ -22832,6 +22989,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g562817-d499976-Reviews-Hotel_Riu_Palace_Jandia-Morro_del_Jable_Pajara.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "riu-palace-maspalomas-gran-canaria": {
+   "locationId": 238913,
+   "name": "Hotel Riu Palace Maspalomas",
+   "rating": 4.6,
+   "reviewCount": 4273,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g562819-d238913-Reviews-Hotel_Riu_Palace_Maspalomas-Playa_del_Ingles_Maspalomas_San_Bartolome_de_Tirajana_Gran_.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "riu-palace-meloneras-gran-canaria": {
    "locationId": 237098,
@@ -23879,6 +24048,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g10822792-d149341-Reviews-Sandals_Grenada-Pink_Gin_Beach_Saint_George_Parish.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "sandals-royal-curacao": {
+   "locationId": 23707981,
+   "name": "SANDALS CURAÇAO",
+   "rating": 4.4,
+   "reviewCount": 2321,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g3607797-d23707981-Reviews-Sandals_Curacao-Nieuwpoort_Curacao.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "sandals-saint-vincent": {
    "locationId": 32981027,
@@ -25741,6 +25922,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "spring-hotel-bitacora-tenerife": {
+   "locationId": 296923,
+   "name": "SPRING HOTEL BITACORA",
+   "rating": 4.3,
+   "reviewCount": 6241,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g562820-d296923-Reviews-Spring_Hotel_Bitacora-Playa_de_las_Americas_Arona_Tenerife_Canary_Islands.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "square-nine-hotel": {
    "locationId": 2062799,
    "name": "Square Nine Hotel Belgrade",
@@ -26226,6 +26419,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g13808671-d7840139-Reviews-Taipei_Marriott_Hotel-Zhongshan_District_Taipei.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-03"
+  },
+  "taj-cape-town-south-africa": {
+   "locationId": 1546451,
+   "name": "TAJ CAPE TOWN",
+   "rating": 4.6,
+   "reviewCount": 3216,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g312659-d1546451-Reviews-Taj_Cape_Town-Cape_Town_Central_Western_Cape.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "taj-devi-ratn-resort-spa-jaipur": {
    "locationId": 15236290,
@@ -31841,6 +32046,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "tsinandali-estate-a-radisson-collection-hotel": {
+   "locationId": 15791750,
+   "name": "TSINANDALI ESTATE",
+   "rating": 4.6,
+   "reviewCount": 367,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g7023506-d15791750-Reviews-or10-Tsinandali_Estate-Tsinandali_Kakheti_Region.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "tu-tu-tun-lodge": {
    "locationId": 113491,
    "name": "Tu Tu Tun Lodge",
@@ -32248,6 +32465,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g11884761-d28147900-Reviews-Villa_Boutique_1880-A_Lama_Province_of_Pontevedra.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-03"
+  },
+  "villa-cimbrone": {
+   "locationId": 195504,
+   "name": "VILLA CIMBRONE HOTEL",
+   "rating": 4.3,
+   "reviewCount": 506,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g194873-d195504-Reviews-Villa_Cimbrone_Hotel-Ravello_Amalfi_Coast_Province_of_Salerno_Campania.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "villa-cora": {
    "locationId": 195005,
@@ -32668,6 +32897,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g13356179-d1456498-Reviews-W_Bali__Seminyak-Kerobokan_Kelod_North_Kuta.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "w-bogota": {
+   "locationId": 7181152,
+   "name": "W BOGOTA",
+   "rating": 4.6,
+   "reviewCount": 1337,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g294074-d7181152-Reviews-W_Bogota-Bogota.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "w-budapest": {
    "locationId": 26094710,
@@ -33714,7 +33955,6 @@
   "amanzoe-greece": "2026-11-25",
   "amara-sea-your-only-view": "2026-12-01",
   "ambiente-a-landscape-hotel": "2026-11-25",
-  "anantara-hua-hin-resort-spa": "2026-12-01",
   "anantara-quy-nhon-villas": "2026-12-03",
   "anantara-uluwatu-bali-resort": "2026-11-25",
   "andaz-amsterdam-prinsengracht": "2026-11-29",
@@ -33736,7 +33976,6 @@
   "anticavilla-hotel": "2026-12-01",
   "argini-syros": "2026-12-01",
   "arlo-midtown-building-skydb": "2026-11-25",
-  "armani-hotel-dubai": "2026-11-25",
   "art-legacy-hotel-baixa-chiado": "2026-12-01",
   "art-paradiso-paradise-city": "2026-12-01",
   "artist-residence-cornwall": "2026-12-01",
@@ -33805,7 +34044,6 @@
   "bulgari-hotel-paris": "2026-11-25",
   "bulgari-hotel-roma": "2026-11-25",
   "bulgari-hotel-tokyo": "2026-11-25",
-  "bulgari-resort-dubai": "2026-11-25",
   "calcot-manor": "2026-11-27",
   "cameron-house": "2026-12-03",
   "camissa-house": "2026-12-03",
@@ -33863,7 +34101,6 @@
   "conservatorium-hotel": "2026-12-02",
   "conti-di-san-bonifacio": "2026-12-01",
   "coral-sands-inn-cottages-harbour-island": "2026-12-03",
-  "cordial-mogan-playa-gran-canaria": "2026-11-25",
   "corinthia-grand-hotel-astoria-brussels": "2026-11-25",
   "corinthia-grand-hotel-du-boulevard-bucharest": "2026-12-01",
   "cottar-s-1920s-camp": "2026-11-29",
@@ -34009,7 +34246,6 @@
   "hotel-b": "2026-12-01",
   "hotel-barriere-fouquets-new-york": "2026-11-25",
   "hotel-barriere-le-fouquet-s": "2026-12-02",
-  "hotel-barriere-le-majestic-cannes": "2026-12-03",
   "hotel-barriere-les-neiges": "2026-12-02",
   "hotel-bel-air-la": "2026-11-25",
   "hotel-bellevue-palace-bern": "2026-12-01",
@@ -34097,11 +34333,8 @@
   "hotel-zaza-dallas": "2026-12-03",
   "hyatt-hotel-canberra-a-park-hyatt-hotel": "2026-11-29",
   "hyatt-place-bangkok-sukhumvit": "2026-12-02",
-  "hyatt-zilara-cancun-google-hoteles": "2026-11-25",
   "hyatt-zilara-riviera-maya-adults-only-all-inclusive": "2026-11-29",
   "hyatt-zilara-rose-hall-adults-only-all-inclusive": "2026-11-29",
-  "hyatt-ziva-jardin-tropical-tenerife": "2026-11-29",
-  "hyatt-ziva-puerto-vallarta-all-inclusive": "2026-11-29",
   "hyatt-ziva-rose-hall-all-inclusive": "2026-11-29",
   "iberostar-grand-el-mirador-tenerife": "2026-11-25",
   "il-sereno": "2026-11-25",
@@ -34237,7 +34470,6 @@
   "monument": "2026-12-03",
   "monument-hotel": "2026-12-03",
   "morgans-rock-reserve-ecolodge": "2026-12-01",
-  "mosaic-house": "2026-12-03",
   "mount-lofty-house-estate": "2026-12-03",
   "museum-hotel-cappadocia": "2026-11-25",
   "myconian-panoptis-escape": "2026-12-03",
@@ -34261,7 +34493,6 @@
   "nustar-hotel-cebu": "2026-12-03",
   "oberoi-beach-resort-sahl-hasheesh": "2026-11-25",
   "ocean-house": "2026-12-03",
-  "okura-hotel": "2026-12-03",
   "on-residence": "2026-12-03",
   "one-and-only-kea-island": "2026-11-25",
   "one-and-only-nyungwe-house": "2026-11-25",
@@ -34285,7 +34516,6 @@
   "park-hyatt-beaver-creek-resort-and-spa-vail-valley": "2026-11-29",
   "park-hyatt-doha-msheireb-downtown": "2026-11-29",
   "park-hyatt-kuala-lumpur": "2026-11-25",
-  "park-hyatt-mendoza-hotel-casino-spa": "2026-11-29",
   "park-hyatt-washington": "2026-11-29",
   "parkhotel-egerner-hofe": "2026-11-25",
   "patina-maldives": "2026-11-25",
@@ -34311,7 +34541,6 @@
   "quercus": "2026-12-01",
   "quinta-sao-jose-do-barrilario-douro-wine-hotel-e-spa": "2026-12-03",
   "raas-devigarh": "2026-11-25",
-  "radisson-blu-mogan-gran-canaria": "2026-11-25",
   "raffles-at-galaxy-macau": "2026-12-03",
   "raffles-maldives-meradhoo": "2026-11-25",
   "rakkojae-seoul-main-hanok": "2026-12-02",
@@ -34327,8 +34556,6 @@
   "rio-sagrado-a-belmond-hotel": "2026-12-03",
   "rissai-valley-a-ritz-carlton-reserve": "2026-11-25",
   "ritz-carlton-masai-mara": "2026-11-25",
-  "riu-arecas-tenerife": "2026-11-25",
-  "riu-palace-maspalomas-gran-canaria": "2026-11-25",
   "roca-nivaria-gh-tenerife": "2026-11-25",
   "rocco-forte-charles-hotel": "2026-11-25",
   "rock-house-turks-caicos": "2026-11-25",
@@ -34351,7 +34578,6 @@
   "sal-salis-ningaloo-reef-safari-camp": "2026-12-02",
   "san-domenico-palace-taormina": "2026-11-25",
   "sana-tulum": "2026-12-03",
-  "sandals-royal-curacao": "2026-11-25",
   "sani-resort": "2026-11-27",
   "santa-caterina": "2026-11-25",
   "santa-teresa-rio-mgallery": "2026-12-03",
@@ -34405,7 +34631,6 @@
   "spa-and-golf-hotel-weimarer-land": "2026-11-25",
   "spa-resort-bachmair-weiach": "2026-12-02",
   "splendide-royal-lugano": "2026-12-03",
-  "spring-hotel-bitacora-tenerife": "2026-11-25",
   "st-regis-aspen": "2026-11-25",
   "st-regis-bahia-beach-puerto-rico": "2026-11-25",
   "st-regis-costa-mujeres": "2026-11-25",
@@ -34425,7 +34650,6 @@
   "susurros-del-corazon-auberge": "2026-11-25",
   "swissotel-krasnye-holmy": "2026-12-03",
   "taj-51-buckingham-gate-suites-and-residences": "2026-12-03",
-  "taj-cape-town-south-africa": "2026-11-25",
   "taj-nadesar-palace-varanasi": "2026-12-03",
   "tenir-eco-hotel-shymbulak-mountain-resort": "2026-12-03",
   "teranka-formentera": "2026-12-01",
@@ -34535,7 +34759,6 @@
   "tower-at-the-boca-raton": "2026-12-03",
   "troutbeck": "2026-12-03",
   "trump-international-hotel-tower-chicago": "2026-12-02",
-  "tsinandali-estate-a-radisson-collection-hotel": "2026-12-01",
   "tsuruko": "2026-12-01",
   "turtle-inn-belize": "2026-11-25",
   "ullrhaus-st-anton": "2026-12-03",
