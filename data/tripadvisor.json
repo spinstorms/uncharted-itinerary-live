@@ -7540,6 +7540,18 @@
    "status": "OPEN",
    "fetched": "2026-12-02"
   },
+  "courtyard-danang-han-river": {
+   "locationId": 33104303,
+   "name": "COURTYARD BY MARRIOTT DANANG HAN RIVER",
+   "rating": 4.7,
+   "reviewCount": 191,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g298085-d33104303-Reviews-Courtyard_by_Marriott_Danang_Han_River-Da_Nang.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "courtyard-phuket-patong-beach": {
    "locationId": 26797773,
    "name": "Courtyard by Marriott Phuket, Patong Beach Resort",
@@ -10198,6 +10210,18 @@
    "status": "OPEN",
    "fetched": "2026-11-29"
   },
+  "four-seasons-costa-palmas": {
+   "locationId": 17784085,
+   "name": "Four Seasons Resort Los Cabos",
+   "rating": 4.5,
+   "reviewCount": 223,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g3671641-d17784085-Reviews-Four_Seasons_Resort_Los_Cabos-La_Ribera_Los_Cabos_Baja_California.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "four-seasons-desroches-island": {
    "locationId": 12934507,
    "name": "Four Seasons Resort Seychelles at Desroches Island",
@@ -12376,6 +12400,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "grand-hotel-victoria": {
+   "locationId": 239208,
+   "name": "GRAND HOTEL VICTORIA CONCEPT & SPA",
+   "rating": 4.7,
+   "reviewCount": 219,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g194821-d239208-Reviews-Grand_Hotel_Victoria_Concept_Spa-Menaggio_Lake_Como_Lombardy.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "grand-hotel-villa-serbelloni": {
    "locationId": 197755,
    "name": "Grand Hotel Villa Serbelloni",
@@ -13078,6 +13114,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g8728830-d8728348-Reviews-Heron_Live_Hotel-Sienna_Lesser_Poland_Province.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-01"
+  },
+  "heure-bleue-palais": {
+   "locationId": 543543,
+   "name": "L'HEURE BLEUE PALAIS",
+   "rating": 4.5,
+   "reviewCount": 1113,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g298349-d543543-Reviews-L_Heure_Bleue_Palais-Essaouira_Marrakech_Safi.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "hideaway-hotel-montestyria-chalets-suiten": {
    "locationId": 25198095,
@@ -14875,6 +14923,18 @@
    "status": "OPEN",
    "fetched": "2026-12-01"
   },
+  "hotel-orania-berlin": {
+   "locationId": 12793309,
+   "name": "ORANIA.BERLIN",
+   "rating": 4.7,
+   "reviewCount": 155,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g187323-d12793309-Reviews-Orania_Berlin-Berlin.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "hotel-oswald-gourmet-spa": {
    "locationId": 666124,
    "name": "LANDROMANTIK HOTEL OSWALD",
@@ -16263,6 +16323,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "intercontinental-hayman-island": {
+   "locationId": 15527228,
+   "name": "Intercontinental Hayman Great Barrier Reef",
+   "rating": 4,
+   "reviewCount": 924,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g255086-d15527228-Reviews-InterContinental_Hayman_Great_Barrier_Reef_By_IHG-Hayman_Island_Whitsunday_Islands_Qu.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "intercontinental-kaohsiung": {
    "locationId": 23694404,
    "name": "InterContinental Kaohsiung by IHG",
@@ -17223,6 +17295,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g641781-d21127084-Reviews-Kasteel_Van_Ordingen-Sint_Truiden_Limburg_Province.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-03"
+  },
+  "katikies": {
+   "locationId": 231226,
+   "name": "KATIKIES SANTORINI",
+   "rating": 4.8,
+   "reviewCount": 1527,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g482941-d231226-Reviews-Katikies_Santorini-Oia_Santorini_Cyclades_South_Aegean.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "katikies-garden-santorini": {
    "locationId": 17484020,
@@ -36256,6 +36340,18 @@
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
   },
+  "villa-contessa": {
+   "locationId": 1166145,
+   "name": "HOTEL VILLA CONTESSA",
+   "rating": 4.9,
+   "reviewCount": 417,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g656527-d1166145-Reviews-Hotel_Villa_Contessa-Bad_Saarow_Brandenburg.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "villa-cora": {
    "locationId": 195005,
    "name": "Villa Cora",
@@ -37248,6 +37344,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "walliserhof-grand-hotel-spa-saas-fee": {
+   "locationId": 236307,
+   "name": "Walliserhof Grand-Hotel & Spa",
+   "rating": 4.5,
+   "reviewCount": 1149,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g198839-d236307-Reviews-Walliserhof_Grand_Hotel_Spa-Saas_Fee_Canton_of_Valais_Swiss_Alps.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "warren-street-hotel": {
    "locationId": 27416337,
    "name": "Warren Street Hotel",
@@ -38038,7 +38146,6 @@
   "fouquets-saint-barth": "2026-11-29",
   "four-seasons-cabo-del-sol": "2026-11-25",
   "four-seasons-cartagena": "2026-12-01",
-  "four-seasons-costa-palmas": "2026-11-25",
   "four-seasons-yacht-i": "2026-11-25",
   "french-coco-martinique": "2026-11-25",
   "fuchun-resort-hotel-fuyang": "2026-12-03",
@@ -38056,7 +38163,6 @@
   "gorgeous-george-hotel": "2026-11-25",
   "goto-retreat-by-onko-chishin": "2026-12-01",
   "grace-hotel-santorini": "2026-11-25",
-  "grand-hotel-victoria": "2026-11-25",
   "grand-luxxe-residence-club-beach": "2026-12-03",
   "grand-park-hotel-rovinj-by-maistra-collection": "2026-12-01",
   "grand-velas-boutique-los-cabos": "2026-11-25",
@@ -38073,7 +38179,6 @@
   "heidelberg-suites": "2026-12-01",
   "heights-melasti-bali": "2026-11-25",
   "hemingways-ol-seki-mara-camp": "2026-12-01",
-  "heure-bleue-palais": "2026-12-01",
   "hilton-frankfurt-gravenbruch": "2026-12-03",
   "hitotsu-notojima": "2026-12-01",
   "hotel-albatross": "2026-11-29",
@@ -38112,7 +38217,6 @@
   "hotel-montevideo": "2026-12-01",
   "hotel-munchen-palace": "2026-12-01",
   "hotel-okura-manila-at-newport-world-resorts": "2026-12-01",
-  "hotel-orania-berlin": "2026-12-01",
   "hotel-otavalo": "2026-12-01",
   "hotel-petit-bois": "2026-12-01",
   "hotel-piz-buin-klosters": "2026-12-01",
@@ -38134,7 +38238,6 @@
   "il-sereno": "2026-11-25",
   "impression-moxche-by-secrets": "2026-11-25",
   "iniala-harbour-house": "2026-12-03",
-  "intercontinental-hayman-island": "2026-11-27",
   "interno-marche": "2026-12-03",
   "inverlochy-castle-an-slh-hotel": "2026-12-03",
   "irene-pool-villa-resort-koh-lipe": "2026-12-01",
@@ -38156,7 +38259,6 @@
   "kahanda-kanda-galle": "2026-12-03",
   "kamalame-cay-bahamas": "2026-11-25",
   "kamalaya-wellness-sanctuary": "2026-12-03",
-  "katikies": "2026-12-03",
   "katikies-santorini-gea-house": "2026-12-03",
   "katikies-santorini-pelagos-house": "2026-12-03",
   "kifune-ugenta": "2026-12-01",
@@ -38420,7 +38522,6 @@
   "version-maquis-citadelle": "2026-12-01",
   "vestige-son-ermita": "2026-12-01",
   "villa-bokeh": "2026-11-25",
-  "villa-contessa": "2026-11-25",
   "villa-cortine": "2026-12-03",
   "villa-des-orangers-relais-chateaux": "2026-12-03",
   "villa-eden-the-private-retreat": "2026-11-25",

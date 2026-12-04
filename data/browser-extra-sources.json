@@ -271,6 +271,33 @@
    "type": "critic"
   }
  ],
+ "anticavilla-hotel": [
+  {
+   "source": "Booking.com",
+   "score": 9.3,
+   "scale": 10,
+   "reviews": 100,
+   "url": "https://www.booking.com/hotel/mx/anticavilla.en-gb.html",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.2,
+   "scale": 10,
+   "reviews": 433,
+   "url": "https://www.expedia.com/Cuernavaca-Hotels-Anticavilla-Hotel-Adults-Only.h4141300.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/mexico/cuernavaca/anticavilla",
+   "checked": "2026-12-04",
+   "type": "critic"
+  }
+ ],
  "arlo-midtown-building-skydb": [
   {
    "source": "Expedia",
@@ -399,6 +426,25 @@
    "scale": 10,
    "reviews": 771,
    "url": "https://www.booking.com/hotel/es/gran-bahia-del-duque-resort.es.html",
+   "checked": "2026-12-04"
+  }
+ ],
+ "balzac": [
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/france/paris/hotel-balzac",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 8.7,
+   "scale": 10,
+   "reviews": 345,
+   "url": "https://www.booking.com/hotel/fr/balzac.en-gb.html",
    "checked": "2026-12-04"
   }
  ],
@@ -2822,6 +2868,34 @@
    "checked": "2026-12-04"
   }
  ],
+ "park-hyatt-washington": [
+  {
+   "source": "Expedia",
+   "score": 9.2,
+   "scale": 10,
+   "reviews": 963,
+   "url": "https://www.expedia.co.uk/Washington-Hotels-Park-Hyatt-Washington.h10317.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "The Telegraph",
+   "score": 7,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/north-america/united-states/washington-dc/hotels/park-hyatt-washington-hotel/",
+   "checked": "2026-12-04",
+   "byline": "Damon M. Banks",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 8.8,
+   "scale": 10,
+   "reviews": 50,
+   "url": "https://www.booking.com/hotel/us/park-hyatt-washington.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
  "pic": [
   {
    "source": "Hotels.com",
@@ -2855,6 +2929,34 @@
    "scale": 10,
    "reviews": 1009,
    "url": "https://www.expedia.co.uk/Ghent-Hotels-Pillows-Grand-Boutique-Hotel-Reylof-Ghent.h4364829.Hotel-Information",
+   "checked": "2026-12-04"
+  }
+ ],
+ "platinum-palace-boutique-hotel-spa": [
+  {
+   "source": "Expedia",
+   "score": 8.8,
+   "scale": 10,
+   "reviews": 305,
+   "url": "https://www.expedia.co.uk/Wroclaw-Hotels-Platinum-Palace.h3913746.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "The Telegraph",
+   "score": 8,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/europe/poland/wroclaw/hotels/platinum-palace-hotel/",
+   "checked": "2026-12-04",
+   "byline": "Mary Lussiana",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 8.7,
+   "scale": 10,
+   "reviews": 1614,
+   "url": "https://www.booking.com/hotel/pl/platinum-palace-wroclaw.en-gb.html",
    "checked": "2026-12-04"
   }
  ],
@@ -3526,6 +3628,43 @@
    "type": "critic"
   }
  ],
+ "the-chedi-lustica-bay": [
+  {
+   "source": "The Telegraph",
+   "score": 8,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/europe/montenegro/hotels/the-chedi-lustica-bay-hotel/",
+   "checked": "2026-12-04",
+   "byline": "Jane Foster",
+   "type": "critic"
+  },
+  {
+   "source": "Condé Nast Traveller",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveller.com/hotels/radovici/the-chedi-lustica-bay",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.2,
+   "scale": 10,
+   "reviews": 128,
+   "url": "https://www.expedia.co.uk/Radovici-Hotels-The-Chedi-Lustica-Bay.h24904484.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.2,
+   "scale": 10,
+   "reviews": 483,
+   "url": "https://www.booking.com/hotel/me/the-chedi-lustica-bay.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
  "the-cloister-sea-island": [
   {
    "source": "Condé Nast Traveler",
@@ -3747,6 +3886,17 @@
    "reviews": 845,
    "url": "https://www.booking.com/hotel/us/the-pierre-a-taj.en-gb.html",
    "checked": "2026-12-04"
+  }
+ ],
+ "the-royal-hotel": [
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/picton/the-royal-hotel",
+   "checked": "2026-12-04",
+   "type": "critic"
   }
  ],
  "the-sanctuary-at-alba-thermal-springs-spa": [
