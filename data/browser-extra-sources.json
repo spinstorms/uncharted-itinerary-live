@@ -625,6 +625,34 @@
    "checked": "2026-12-04"
   }
  ],
+ "be-destination-tulum": [
+  {
+   "source": "Expedia",
+   "score": 9,
+   "scale": 10,
+   "reviews": 599,
+   "url": "https://www.expedia.co.uk/Tulum-Hotels-Be-Tulum-Beach-Spa-Resort.h3389380.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 7.9,
+   "scale": 10,
+   "reviews": 71,
+   "url": "https://www.booking.com/hotel/mx/be-tulum.en-gb.html",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "The Telegraph",
+   "score": 8,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/central-america/mexico/tulum/hotels/be-tulum-hotel/",
+   "checked": "2026-12-04",
+   "byline": "Graeme Green",
+   "type": "critic"
+  }
+ ],
  "beckerwyc-house": [
   {
    "source": "Booking.com",
@@ -1708,6 +1736,25 @@
    "type": "critic"
   }
  ],
+ "el-encanto": [
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/santa-barbara/el-encanto-a-belmond-hotel-santa-barbara",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 8.7,
+   "scale": 10,
+   "reviews": 98,
+   "url": "https://www.booking.com/hotel/us/el-encanto.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
  "elba-palace-golf-fuerteventura": [
   {
    "source": "Booking.com",
@@ -2184,6 +2231,16 @@
    "scale": 10,
    "reviews": 786,
    "url": "https://www.booking.com/hotel/es/gf-victoria.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
+ "giza-palace-hotel-spa": [
+  {
+   "source": "Booking.com",
+   "score": 9.1,
+   "scale": 10,
+   "reviews": 398,
+   "url": "https://www.booking.com/hotel/eg/giza-palace.en-gb.html",
    "checked": "2026-12-04"
   }
  ],
@@ -3995,6 +4052,33 @@
    "checked": "2026-12-04"
   }
  ],
+ "memmo-principe-real": [
+  {
+   "source": "Condé Nast Traveller",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveller.com/hotels/lisbon/memmo-principe-real-lisbon",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.6,
+   "scale": 10,
+   "reviews": 365,
+   "url": "https://www.expedia.co.uk/Lisbon-District-Hotels-Memmo-Principe-Real.h15338314.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9,
+   "scale": 10,
+   "reviews": 328,
+   "url": "https://www.booking.com/hotel/pt/memmo-principe-real.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
  "meneghetti-wine-hotel-and-winery": [
   {
    "source": "Condé Nast Traveler",
@@ -5786,6 +5870,24 @@
    "type": "critic"
   }
  ],
+ "the-oberoi-beach-resort-bali": [
+  {
+   "source": "Expedia",
+   "score": 9.8,
+   "scale": 10,
+   "reviews": 572,
+   "url": "https://www.expedia.co.uk/Seminyak-Hotels-The-Oberoi-Beach-Resort.h7261.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.6,
+   "scale": 10,
+   "reviews": 612,
+   "url": "https://www.booking.com/hotel/id/the-oberoi-bali.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
  "the-oberoi-vanyavilas-wildlife-resort-ranthambore": [
   {
    "source": "Expedia",
@@ -6033,6 +6135,33 @@
    "checked": "2026-12-04",
    "byline": "Sophie Butler",
    "type": "critic"
+  }
+ ],
+ "the-upper-house-hk": [
+  {
+   "source": "Condé Nast Traveller",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveller.com/hotels/hong-kong/the-upper-house",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.2,
+   "scale": 10,
+   "reviews": 237,
+   "url": "https://www.booking.com/hotel/hk/the-upper-house.en-gb.html",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Hotels.com",
+   "score": 9.8,
+   "scale": 10,
+   "reviews": 485,
+   "url": "https://uk.hotels.com/ho327104/the-upper-house-hong-kong-hong-kong-sar/",
+   "checked": "2026-12-04"
   }
  ],
  "the-woodstock-inn-resort": [
