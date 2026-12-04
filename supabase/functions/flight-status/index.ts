@@ -34,6 +34,8 @@ function normalise(f: any) {
   const d = f?.departure ?? {}, a = f?.arrival ?? {};
   return {
     flightStatus: f?.flight_status ?? null,
+    // aircraft type when Aviationstack knows it (e.g. "B789", "A359"); the app shows it with the maker's logo
+    aircraft: f?.aircraft?.iata ?? f?.aircraft?.icao ?? null,
     depart: {
       iata: d.iata ?? null, terminal: d.terminal ?? null, gate: d.gate ?? null,
       delay: typeof d.delay === "number" ? d.delay : null,
@@ -84,7 +86,7 @@ async function schedule(flight: string): Promise<Response> {
   const rows: any[] = Array.isArray(body?.data) ? body.data : [];
   const r = rows.find((x) => hm(x?.departure?.scheduled) && hm(x?.arrival?.scheduled)) ?? null;
   const payload = r
-    ? { fromCode: r.departure?.iata ?? null, toCode: r.arrival?.iata ?? null, departTime: hm(r.departure.scheduled), arriveTime: hm(r.arrival.scheduled), airline: r.airline?.name ?? null }
+    ? { fromCode: r.departure?.iata ?? null, toCode: r.arrival?.iata ?? null, departTime: hm(r.departure.scheduled), arriveTime: hm(r.arrival.scheduled), airline: r.airline?.name ?? null, aircraft: r.aircraft?.iata ?? r.aircraft?.icao ?? null }
     : null;
   await rest(sbUrl, sbKey, "flight_status_cache", {
     method: "POST", headers: { Prefer: "resolution=merge-duplicates" },
