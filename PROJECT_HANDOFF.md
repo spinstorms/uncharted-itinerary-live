@@ -591,6 +591,17 @@ no scores changed). Queue items 216–249 of scripts/browser/ta/queue.json done.
    Hotel B Lima Telegraph 9/10 by Steph Dyson, Expedia 9.6 (230), Booking 9.0 (160); Eau Palm Beach Booking + Hotels.com.
    Rooms Hotel Tbilisi "reviews" search returned no review-site hits.
 Resume Tripadvisor/extra sources: queue.json index 250 (make_batch2.py 250 252, ...).
+4. Photos (data/gallery-boost.json, links only): Peppers Noosa (6, two 8000px + four 1140px official gallery images) and
+   Ka La'i Waikiki Beach LXR (5, hilton.com 1920–2560px). 35 hotels still under 4 photos (recompute: hotel-gallery.json +
+   gallery-boost.json vs stayodds-index.json). Tried and failed: hyatt.com still HTTP 429 (Andaz Vienna, Alila Yangshuo);
+   marriott.com JW Marriott Mauritius page 404 (may have left Marriott — check); Dorado Beach ritzcarlton.com URL guess 404;
+   oneandonlyresorts.com/wolgan-valley and kempinski.com Gran Hotel Manzana both redirect to brand home pages (photos there
+   are other properties — NOT used; check whether both hotels are still with those brands); hotelsbarriere.com Fouquet's
+   page gave no large images. Next: try Hyatt/Marriott press sites (newsroom.hyatt.com, news.marriott.com) or third-party
+   official-PR pages; then Villa Palladio, Son Blanc, The Boatshed, Carlton Moscow, Grand Hotel Europe official sites.
+   Note: window.name does not survive cross-site navigation — read run.js results on the same page before navigating.
+5. NOT done (needs main session / Oliver): `gh workflow run apply-pending-reviews.yml` was refused by this session's
+   permission check, so the new extra sources are committed but not yet rebuilt into stayodds-directory.json.
 
 ## 4 Dec 2026, 04:50 — 1.3.0 builds + logos everywhere (main session)
 - App 1.3.0 built (iOS build 30, Android versionCode 6) from commit 0818eba and auto-submitted (TestFlight + Google Play internal). App Store 1.3.0 listing text + What's New pushed in 13 languages (store.config.json version 1.3.0). Play release notes are in store/google-play/*/release_notes.txt (still to paste into Play Console).

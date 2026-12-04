@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T03:45:28+00:00",
+ "updatedAt": "2026-12-04T05:08:29+00:00",
  "note": "Extra photos (links only) for hotels with a thin gallery: official websites (>=1200px) then MICHELIN Guide pages.",
  "hotels": {
   "1884-norderney": {
@@ -28064,6 +28064,82 @@
      "u": "https://tamanoyu.co.jp/wp/wp-content/uploads/2025/04/en_slider_3_2.jpg",
      "w": 1200,
      "h": 800,
+     "c": ""
+    }
+   ]
+  },
+  "peppers-noosa-resort-villas": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://www.peppers.com.au/Portals/3/Noosa/Tanika-Blair-Photography-Accor-Peppers-Noosa-Hotel%20-%2047.jpg",
+     "w": 8188,
+     "h": 5461,
+     "c": ""
+    },
+    {
+     "u": "https://www.peppers.com.au/Portals/3/Noosa/Tanika-Blair-Photography-Accor-Hotels-Peppers-Noosa-30.jpg",
+     "w": 8184,
+     "h": 5462,
+     "c": ""
+    },
+    {
+     "u": "https://www.peppers.com.au/Portals/0/GalleryImages/System/Peppers/noosa/noosa%2026/Tanika-Blair-Photography-Accor-hotel-pepper-Noosa-120.t95023.jpg",
+     "w": 1140,
+     "h": 640,
+     "c": ""
+    },
+    {
+     "u": "https://www.peppers.com.au/Portals/0/GalleryImages/System/Peppers/noosa/Approved/Peppers-Noosa-Resort-Villas-Exterior.t86680.jpg",
+     "w": 1140,
+     "h": 640,
+     "c": ""
+    },
+    {
+     "u": "https://www.peppers.com.au/Portals/0/GalleryImages/System/Peppers/noosa/Approved/Peppers-Noosa-Resort-Villas-Lagoon-Pool.t86586.jpg",
+     "w": 1140,
+     "h": 640,
+     "c": ""
+    },
+    {
+     "u": "https://www.peppers.com.au/Portals/0/GalleryImages/System/Peppers/noosa/noosa%2026/Tanika-Blair-Photography-Accor-Hotels-Peppers-Noosa-8.t86601.jpg",
+     "w": 1140,
+     "h": 640,
+     "c": ""
+    }
+   ]
+  },
+  "ka-la-i-waikiki-beach-lxr-hotels-resorts": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://assets.hiltonstatic.com/hilton-asset-cache/image/upload/c_fill,w_2560,h_1146,q_80,f_auto,g_auto/Imagery/Property%20Photography/LXR/H/HNLWIOL/IMG_3590_1.jpg",
+     "w": 2560,
+     "h": 1146,
+     "c": ""
+    },
+    {
+     "u": "https://assets.hiltonstatic.com/hilton-asset-cache/image/upload/c_fill,w_2560,q_80,f_auto,g_auto/Imagery/Property%20Photography/LXR/H/HNLWIOL/KHaydenHiltonKaLaIPool.jpg",
+     "w": 2560,
+     "h": 1707,
+     "c": ""
+    },
+    {
+     "u": "https://assets.hiltonstatic.com/hilton-asset-cache/image/upload/c_fill,w_2560,q_80,f_auto,g_auto/Imagery/Property%20Photography/LXR/H/HNLWIOL/F_B_IMG_0524_v2.jpg",
+     "w": 2560,
+     "h": 1708,
+     "c": ""
+    },
+    {
+     "u": "https://assets.hiltonstatic.com/hilton-asset-cache/image/upload/c_fill,w_2560,q_80,f_auto,g_auto/Imagery/Property%20Photography/LXR/H/HNLWIOL/Ka_Lai_Waikiki_Beach_Resort_023.jpg",
+     "w": 2560,
+     "h": 1707,
+     "c": ""
+    },
+    {
+     "u": "https://assets.hiltonstatic.com/hilton-asset-cache/image/upload/c_fill,w_1920,h_1080,q_70,f_auto,g_auto/g_auto/Imagery/Property%20Photography/LXR/H/HNLWIOL/living_4E2A0575_1.jpg",
+     "w": 1920,
+     "h": 1080,
      "c": ""
     }
    ]
