@@ -554,3 +554,19 @@ data/stayodds-index.json).
   Frankfurt" — possibly renamed, needs a human check.
 - Resume Tripadvisor at ja-the-resort-ja-palm-tree-court in scripts/browser/ta/queue.json (mode ta), then x/xb items,
   then photos (retry Hyatt/Marriott press pages). Method: pagestep.js + make_batch2.py (see README); no fetch runner.
+
+## 4 Dec 2026, 06:00 — browser data run, part 3 (Oliver's built-in browser)
+Same method as part 2 (Google result pages in tab-3, `soStep`, 2 searches per browser_batch, ~20 s apart; no CAPTCHA,
+no Tripadvisor API, no scores changed). Queue items 160–203 of scripts/browser/ta/queue.json done.
+1. Tripadvisor (data/tripadvisor.json, `source: browser ...`): +18 hotels, e.g. Half Moon Jamaica 4.7/3,740, Hôtel de Paris
+   Monte-Carlo 4.6/1,387, Andaz Tokyo 4.6/2,308, Regent Porto Montenegro 4.8/797, Four Seasons Whistler 4.6/3,762.
+   Accepted by eye: Six Senses Uluwatu = TA "Six Senses Bali" (Pecatu, same listing id since 2018); Castillo del Buen Amor =
+   "Posada Real Castillo de Buen Amor"; Atrio Cáceres = "Atrio Restaurante Hotel Relais & Chateaux".
+   Skipped (doubtful): JA The Resort / Palm Tree Court (Google gave the group listing "JA Resorts & Hotels"), Hilton Frankfurt
+   Gravenbruch (Google gave "Grand Hotel Gravenbruch Frankfurt" — may be the old Kempinski listing; check), Eclipse at Half
+   Moon (only 5 reviews).
+2. Extra sources (data/browser-extra-sources.json): +34 rows, 11 more hotels (26 total), e.g. Telegraph 9/10 by Hazel Plush
+   for The Chedi Katara, Booking 9.5 (2,397) for Grand Park Rovinj, Telegraph 8/10 by Pippa de Bruyn for RAAS Jodhpur.
+3. Photos for the ~45 thin galleries: not started in this part.
+Resume: queue.json index 204 (`python3 /tmp`-style generator = make_batch2.py 204 206 ...). The google.com tab must keep
+`soStep` in localStorage; clear soTA/soX/soXB after each ingest (done).

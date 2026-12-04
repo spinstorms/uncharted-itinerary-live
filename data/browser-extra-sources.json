@@ -19,6 +19,43 @@
    "type": "critic"
   }
  ],
+ "andaz-singapore": [
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/singapore/andaz-singapore",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "The Telegraph",
+   "score": 8,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/asia/singapore/hotels/andaz-singapore-hotel/",
+   "checked": "2026-12-04",
+   "byline": "Audrey Phoon",
+   "type": "critic"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.2,
+   "scale": 10,
+   "reviews": 1000,
+   "url": "https://www.expedia.co.uk/Singapore-Hotels-Andaz-Singapore-A-Concept-By-Hyatt.h18618175.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9,
+   "scale": 10,
+   "reviews": 668,
+   "url": "https://www.booking.com/hotel/sg/andaz-singapore.html",
+   "checked": "2026-12-04"
+  }
+ ],
  "azuma-farm-koiwai": [
   {
    "source": "Travel + Leisure",
@@ -105,6 +142,145 @@
    "note": "listed as Bergergut's Romantik Resort & Spa (same property, Afiesl)"
   }
  ],
+ "grand-park-hotel-rovinj-by-maistra-collection": [
+  {
+   "source": "The Telegraph",
+   "score": 9,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/europe/croatia/rovinj/hotels/grand-park-hotel-rovinj/",
+   "checked": "2026-12-04",
+   "byline": "Rudolf Abraham",
+   "type": "critic"
+  },
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/rovinj/grand-park-rovinj",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.8,
+   "scale": 10,
+   "reviews": 264,
+   "url": "https://www.expedia.co.uk/Rovinj-Hotels-Grand-Park-Hotel-Rovinj.h34782112.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.5,
+   "scale": 10,
+   "reviews": 2397,
+   "url": "https://www.booking.com/hotel/hr/grand-park-rovinj.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
+ "ham-yard-hotel-firmdale-hotels": [
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/london/ham-yard-hotel",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.8,
+   "scale": 10,
+   "reviews": 346,
+   "url": "https://www.expedia.co.uk/London-Hotels-Ham-Yard-Hotel.h8171297.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.5,
+   "scale": 10,
+   "reviews": 191,
+   "url": "https://www.booking.com/hotel/gb/ham-yard.en-gb.html",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "The Telegraph",
+   "score": 9,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/europe/united-kingdom/england/london/central/west-end/soho/hotels/ham-yard-hotel/",
+   "checked": "2026-12-04",
+   "byline": "Alison Harvey Barretto",
+   "type": "critic"
+  }
+ ],
+ "hemingways-nairobi-slh": [
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/nairobi/hemingways-nairobi",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.1,
+   "scale": 10,
+   "reviews": 69,
+   "url": "https://www.booking.com/hotel/ke/hemingways-nairobi.html",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "The Telegraph",
+   "score": 8,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/africa/kenya/nairobi/hotels/hemingways-nairobi-hotel/",
+   "checked": "2026-12-04",
+   "byline": "Anna Dubuis",
+   "type": "critic"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.6,
+   "scale": 10,
+   "reviews": 114,
+   "url": "https://www.expedia.com/Nairobi-Hotels-Hemingways-Nairobi.h5281715.Hotel-Information",
+   "checked": "2026-12-04"
+  }
+ ],
+ "hotel-vier-jahreszeiten-kempinski": [
+  {
+   "source": "The Telegraph",
+   "score": 9,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/europe/germany/munich/hotels/hotel-vier-jahreszeiten-kempinksi/",
+   "checked": "2026-12-04",
+   "byline": "Paul Wheatley",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 8.8,
+   "scale": 10,
+   "reviews": 1684,
+   "url": "https://www.booking.com/hotel/de/hotelvierjahreszeitenkempinskimunchen.en-gb.html",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Hotels.com",
+   "score": 9,
+   "scale": 10,
+   "reviews": 1003,
+   "url": "https://uk.hotels.com/ho115943/hotel-vier-jahreszeiten-kempinski-munchen-munich-germany/",
+   "checked": "2026-12-04"
+  }
+ ],
  "lilly-lindenberg": [
   {
    "source": "Condé Nast Traveller",
@@ -114,6 +290,24 @@
    "url": "https://www.cntraveller.com/hotels/lilloy-lindenberg-norway",
    "checked": "2026-12-04",
    "type": "critic"
+  }
+ ],
+ "melia-vinpearl-quang-binh": [
+  {
+   "source": "Booking.com",
+   "score": 9.1,
+   "scale": 10,
+   "reviews": 803,
+   "url": "https://www.booking.com/hotel/vn/melia-vinpearl-quang-binh.en-gb.html",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.6,
+   "scale": 10,
+   "reviews": 216,
+   "url": "https://www.expedia.com/Dong-Hoi-Hotels-Melia-Vinpearl-Quang-Binh.h29087980.Hotel-Information",
+   "checked": "2026-12-04"
   }
  ],
  "paiza-lofts": [
@@ -140,6 +334,55 @@
    "scale": 10,
    "reviews": 1007,
    "url": "https://www.expedia.com.sg/Cotai-Hotels-Paiza-Lofts-At-Parisian.h124946825.Hotel-Information",
+   "checked": "2026-12-04"
+  }
+ ],
+ "paradisus-salinas-lanzarote": [
+  {
+   "source": "The Telegraph",
+   "score": 8,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/europe/spain/canary-islands/lanzarote/hotels/paradisus-by-melia-salinas-lanzarote-hotel/",
+   "checked": "2026-12-04",
+   "byline": "Isabella Noble",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 8.9,
+   "scale": 10,
+   "reviews": 346,
+   "url": "https://www.booking.com/hotel/es/paradisus-salinas-lanzarote.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
+ "raas-jodhpur": [
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/india/jodhpur/raas",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "The Telegraph",
+   "score": 8,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/asia/india/jodhpur/hotels/RAAS-hotel/",
+   "checked": "2026-12-04",
+   "byline": "Pippa de Bruyn",
+   "type": "critic"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.6,
+   "scale": 10,
+   "reviews": 180,
+   "url": "https://www.expedia.com/Jodhpur-Hotels-RAAS-Jodhpur.h9806945.Hotel-Information",
    "checked": "2026-12-04"
   }
  ],
@@ -210,6 +453,43 @@
    "type": "critic"
   }
  ],
+ "the-chedi-katara-hotel-resort": [
+  {
+   "source": "The Telegraph",
+   "score": 9,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/middle-east/qatar/Doha/hotels/the-chedi-katara-hotel/",
+   "checked": "2026-12-04",
+   "byline": "Hazel Plush",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.2,
+   "scale": 10,
+   "reviews": 886,
+   "url": "https://www.booking.com/hotel/qa/the-chedi-katara-amp-resort.en-gb.html",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Expedia",
+   "score": 10,
+   "scale": 10,
+   "reviews": 43,
+   "url": "https://www.expedia.co.uk/Doha-Hotels-The-Chedi-Katara-Hotel-Resort.h90701223.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Forbes Travel Guide",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.forbestravelguide.com/hotels/doha-qatar/the-chedi-katara-hotel-resort",
+   "checked": "2026-12-04",
+   "type": "critic"
+  }
+ ],
  "the-cloister-sea-island": [
   {
    "source": "Condé Nast Traveler",
@@ -219,6 +499,33 @@
    "url": "https://www.cntraveler.com/hotels/united-states/peachtree-city/the-cloister-sea-island",
    "checked": "2026-12-04",
    "type": "critic"
+  }
+ ],
+ "the-leela-palace-udaipur-udaipurs-only": [
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/india/udaipur/leela-palace-kempinski-udaipur",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.6,
+   "scale": 10,
+   "reviews": 218,
+   "url": "https://www.expedia.co.uk/Udaipur-Hotels-The-Leela-Palace-Udaipur.h3021032.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.3,
+   "scale": 10,
+   "reviews": 301,
+   "url": "https://www.booking.com/hotel/in/the-leela-palace.en-gb.html",
+   "checked": "2026-12-04"
   }
  ],
  "the-sanctuary-at-alba-thermal-springs-spa": [
@@ -254,6 +561,16 @@
    "scale": 10,
    "reviews": 1,
    "url": "https://www.hotels.com/ho4110619584/",
+   "checked": "2026-12-04"
+  }
+ ],
+ "waldorf-astoria-monarch-beach": [
+  {
+   "source": "Booking.com",
+   "score": 9.3,
+   "scale": 10,
+   "reviews": 38,
+   "url": "https://www.booking.com/hotel/us/waldorf-astoria-monarch-beach.en-gb.html",
    "checked": "2026-12-04"
   }
  ],
