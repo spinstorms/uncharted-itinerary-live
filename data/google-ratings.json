@@ -4632,6 +4632,12 @@
    "name": "Country House Villadorata",
    "fetched": "2026-12-01"
   },
+  "courtyard-bangkok-sukhumvit-20": {
+   "rating": 4.5,
+   "reviewCount": 739,
+   "name": "Courtyard by Marriott Bangkok Sukhumvit 20",
+   "fetched": "2026-12-04"
+  },
   "courtyard-by-marriott-bali-seminyak-resort": {
    "rating": 4.6,
    "reviewCount": 4020,
@@ -4661,6 +4667,24 @@
    "reviewCount": 1147,
    "name": "Courtyard by Marriott Phuket, Patong Beach Resort",
    "fetched": "2026-12-03"
+  },
+  "courtyard-chiang-mai": {
+   "rating": 4.6,
+   "reviewCount": 3936,
+   "name": "Chiang Mai Marriott Hotel",
+   "fetched": "2026-12-04"
+  },
+  "courtyard-danang-han-river": {
+   "rating": 4.3,
+   "reviewCount": 687,
+   "name": "Courtyard by Marriott Danang Han River",
+   "fetched": "2026-12-04"
+  },
+  "courtyard-phuket-patong-beach": {
+   "rating": 4.5,
+   "reviewCount": 1147,
+   "name": "Courtyard by Marriott Phuket, Patong Beach Resort",
+   "fetched": "2026-12-04"
   },
   "courtyard-seminyak": {
    "rating": 4.6,
@@ -5777,6 +5801,12 @@
    "reviewCount": 392,
    "name": "Faena New York",
    "fetched": "2026-12-03"
+  },
+  "fairfield-bali-kuta-sunset-road": {
+   "rating": 4.6,
+   "reviewCount": 2226,
+   "name": "Fairfield by Marriott Bali Kuta Sunset Road",
+   "fetched": "2026-12-04"
   },
   "fairfield-by-marriott-bali-kuta-sunset-road": {
    "rating": 4.6,
@@ -8111,6 +8141,12 @@
    "reviewCount": 2476,
    "name": "Hilton Frankfurt Gravenbruch",
    "fetched": "2026-12-01"
+  },
+  "hilton-garden-inn-bali-ngurah-rai": {
+   "rating": 4.3,
+   "reviewCount": 5032,
+   "name": "Hilton Garden Inn Bali Ngurah Rai Airport",
+   "fetched": "2026-12-04"
   },
   "hilton-garden-inn-bali-ngurah-rai-airport": {
    "rating": 4.3,
@@ -22272,6 +22308,12 @@
    "name": "Ullr House",
    "fetched": "2026-12-03"
   },
+  "ultima-gstaad": {
+   "rating": 4.8,
+   "reviewCount": 120,
+   "name": "Hôtel Fouquet's Gstaad",
+   "fetched": "2026-12-04"
+  },
   "ulum-moab": {
    "rating": 4.5,
    "reviewCount": 202,
@@ -23707,5 +23749,5 @@
    "fetched": "2026-12-03"
   }
  },
- "updated": "2026-12-03"
+ "updated": "2026-12-04"
 }
