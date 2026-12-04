@@ -3078,6 +3078,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "bank-hotel": {
+   "locationId": 14043276,
+   "name": "BANK HOTEL",
+   "rating": 4.8,
+   "reviewCount": 1626,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g189852-d14043276-Reviews-Bank_Hotel-Stockholm.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "banyan-tree-alula": {
    "locationId": 25015884,
    "name": "BANYAN TREE ALULA",
@@ -12560,6 +12572,18 @@
    "status": "OPEN",
    "fetched": "2026-12-01"
   },
+  "hacienda-altagracia-auberge": {
+   "locationId": 7621209,
+   "name": "Hacienda AltaGracia Auberge Collection",
+   "rating": 4.9,
+   "reviewCount": 623,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g25335314-d7621209-Reviews-Hacienda_AltaGracia_Auberge_Collection-Santa_Teresa_Perez_Zeledon_Province_of_San_Jo.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "hacienda-bambusa": {
    "locationId": 1640398,
    "name": "Hacienda Bambusa",
@@ -14003,6 +14027,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g303506-d623634-Reviews-Hotel_Fasano_Rio_de_Janeiro-Rio_de_Janeiro_State_of_Rio_de_Janeiro.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-03"
+  },
+  "hotel-fauchon": {
+   "locationId": 14024290,
+   "name": "FAUCHON L'HOTEL PARIS",
+   "rating": 4.9,
+   "reviewCount": 1078,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g187147-d14024290-Reviews-Fauchon_L_Hotel_Paris-Paris_Ile_de_France.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "hotel-fermata": {
    "locationId": 34035361,
@@ -21348,6 +21384,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "mount-lofty-house-estate": {
+   "locationId": 256970,
+   "name": "Mount Lofty House Adults Retreat",
+   "rating": 4.9,
+   "reviewCount": 1400,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g1049626-d256970-Reviews-Mount_Lofty_House_Adults_Retreat-Crafers_Adelaide_Hills_Greater_Adelaide_South_Austral.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "mount-nelson-belmond-cape-town": {
    "locationId": 302610,
    "name": "Mount Nelson, A Belmond Hotel, Cape Town",
@@ -25179,6 +25227,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "rio-perdido": {
+   "locationId": 4961608,
+   "name": "Rio Perdido Hotel & Thermal River",
+   "rating": 4.9,
+   "reviewCount": 1550,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g27158331-d4961608-Reviews-Rio_Perdido_Hotel_Thermal_River-Casa_Vieja_Province_of_Guanacaste.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "rio-sagrado-a-belmond-hotel": {
    "locationId": 1598993,
    "name": "RIO SAGRADO",
@@ -27194,6 +27254,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "sextantio": {
+   "locationId": 1047747,
+   "name": "SEXTANTIO ALBERGO DIFFUSO",
+   "rating": 4.5,
+   "reviewCount": 1081,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g1061123-d1047747-Reviews-Sextantio_Albergo_Diffuso-Santo_Stefano_di_Sessanio_Province_of_L_Aquila_Abruzzo.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "sextantio-le-grotte-della-civita": {
    "locationId": 1234089,
    "name": "Sextantio Le Grotte della Civita",
@@ -27991,6 +28063,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "six-senses-zighy-bay": {
+   "locationId": 802048,
+   "name": "SIX SENSES ZIGHY BAY",
+   "rating": 4.7,
+   "reviewCount": 2085,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g811409-d802048-Reviews-Six_Senses_Zighy_Bay-Zighy_Bay_Musandam_Governorate.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "six-senses-zil-pasyon": {
    "locationId": 10260210,
    "name": "Six Senses Zil Pasyon",
@@ -28480,6 +28564,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g644054-d292033-Reviews-Spa_Hotel_Jagdhof-Neustift_im_Stubaital_Tirol.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-03"
+  },
+  "spa-resort-bachmair-weiach": {
+   "locationId": 280485,
+   "name": "BACHMAIR WEISSACH SPA & RESORT",
+   "rating": 4.7,
+   "reviewCount": 2133,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g198563-d280485-Reviews-Bachmair_Weissach_Spa_Resort-Rottach_Egern_Upper_Bavaria_Bavaria.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "sparrows-lodge": {
    "locationId": 119427,
@@ -28980,6 +29076,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g23294061-d5860404-Reviews-Sujan_Jawai-Bisalpur_Pali_District.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "sujan-the-serai": {
+   "locationId": 1596869,
+   "name": "SUJAN THE SERAI",
+   "rating": 4.8,
+   "reviewCount": 213,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g27466281-d1596869-Reviews-SUJAN_The_Serai-Jhabra_Jaisalmer_District_Rajasthan.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "sumaq-machu-picchu-hotel": {
    "locationId": 659363,
@@ -29638,6 +29746,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g60713-d8459100-Reviews-The_Battery-San_Francisco_California.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "the-beaumont-hotel": {
+   "locationId": 6003130,
+   "name": "THE BEAUMONT MAYFAIR",
+   "rating": 4.8,
+   "reviewCount": 925,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g186338-d6003130-Reviews-The_Beaumont_Mayfair-London_England.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "the-beaumont-mayfair": {
    "locationId": 6003130,
@@ -31473,6 +31593,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g54171-d23453760-Reviews-The_Loutrel-Charleston_Coastal_South_Carolina.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "the-ludlow-hotel": {
+   "locationId": 6727310,
+   "name": "THE LUDLOW NEW YORK CITY",
+   "rating": 4.6,
+   "reviewCount": 1281,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g60763-d6727310-Reviews-The_Ludlow_New_York_City-New_York_City_New_York.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "the-madrid-edition": {
    "locationId": 23863004,
@@ -37295,7 +37427,6 @@
   "azur-lodge": "2026-12-01",
   "bahia-vik-jose-ignacio": "2026-11-29",
   "ballyvolane-house": "2026-12-02",
-  "bank-hotel": "2026-12-01",
   "banyan-tree-ringha": "2026-12-01",
   "baoase-luxury-resort-curacao": "2026-11-25",
   "bayerischer-hof-munich": "2026-12-01",
@@ -37444,7 +37575,6 @@
   "guarda-golf-hotel-residences": "2026-12-01",
   "guild-house-philadelphia": "2026-12-01",
   "gyp-sea-saint-barth": "2026-12-01",
-  "hacienda-altagracia-auberge": "2026-11-25",
   "hacienda-vison-hotel": "2026-12-01",
   "hakone-gora-karaku": "2026-12-01",
   "halcyon-house-cabarita": "2026-11-25",
@@ -37481,7 +37611,6 @@
   "hotel-eiger-murren": "2026-12-01",
   "hotel-el-vicenc-de-la-mar-adults-only-12": "2026-12-02",
   "hotel-engel-obertal-wellness-genuss-resort": "2026-12-01",
-  "hotel-fauchon": "2026-12-03",
   "hotel-fitzroy-curated-by-fable": "2026-12-01",
   "hotel-flora": "2026-12-01",
   "hotel-furstenhof-leipzig": "2026-12-03",
@@ -37620,7 +37749,6 @@
   "montage-kapalua-bay": "2026-11-25",
   "monument": "2026-12-03",
   "morgans-rock-reserve-ecolodge": "2026-12-01",
-  "mount-lofty-house-estate": "2026-12-03",
   "myconian-panoptis-escape": "2026-12-03",
   "myoken-ishiharaso": "2026-12-01",
   "naboa-hotel-tulum": "2026-12-01",
@@ -37679,7 +37807,6 @@
   "revivo-wellness-resort-nusa-dua-bali": "2026-12-03",
   "riad-dar-al-dall-this-time-tomorrow-in-marrakech": "2026-12-03",
   "riad-kniza-marrakech": "2026-12-03",
-  "rio-perdido": "2026-11-25",
   "rissai-valley-a-ritz-carlton-reserve": "2026-11-25",
   "ritz-carlton-masai-mara": "2026-11-25",
   "rock-house-turks-caicos": "2026-11-25",
@@ -37703,7 +37830,6 @@
   "ser-casasandra-holbox": "2026-12-03",
   "setouchi-retreat-by-onko-chishin": "2026-12-03",
   "severins-the-alpine-retreat": "2026-11-25",
-  "sextantio": "2026-12-03",
   "shamwari-private-game-reserve": "2026-11-25",
   "shanghai-jianyeli-capella-hotel": "2026-12-03",
   "shangri-la-hotel-beijing": "2026-12-03",
@@ -37715,7 +37841,6 @@
   "singita-sabora": "2026-11-25",
   "sitara-himalaya": "2026-12-03",
   "six-senses-kanuhura": "2026-11-25",
-  "six-senses-zighy-bay": "2026-11-25",
   "sky-tower-at-solaire-resort": "2026-12-02",
   "skyra-retreat": "2026-12-01",
   "so": "2026-12-03",
@@ -37731,7 +37856,6 @@
   "song-saa-private-island": "2026-11-25",
   "sonora-resort-relais-chateaux": "2026-12-02",
   "southall-farm-and-inn": "2026-12-01",
-  "spa-resort-bachmair-weiach": "2026-12-02",
   "st-regis-aspen": "2026-11-25",
   "st-regis-bahia-beach-puerto-rico": "2026-11-25",
   "st-regis-costa-mujeres": "2026-11-25",
@@ -37742,7 +37866,6 @@
   "stonehurst-place-atlanta": "2026-12-03",
   "strandhotel-dunenmeer-adults-only": "2026-12-03",
   "sujan-sher-bagh": "2026-12-01",
-  "sujan-the-serai": "2026-12-01",
   "susana-balbo-winemakers-house-and-spa-suites-relais-and-chat": "2026-11-25",
   "sussurro": "2026-12-03",
   "susurros-del-corazon-auberge": "2026-11-25",
@@ -37753,7 +37876,6 @@
   "the-andros-boutique-hotel": "2026-12-03",
   "the-ashbee-hotel": "2026-12-03",
   "the-barai": "2026-12-03",
-  "the-beaumont-hotel": "2026-11-25",
   "the-blonde-hedgehog": "2026-12-03",
   "the-brando": "2026-11-25",
   "the-brant": "2026-12-03",
@@ -37781,7 +37903,6 @@
   "the-lodge-spa-at-brush-creek-ranch": "2026-12-02",
   "the-londoner-hotel-macau": "2026-12-03",
   "the-lowell": "2026-11-25",
-  "the-ludlow-hotel": "2026-12-03",
   "the-manchester-hotel": "2026-12-03",
   "the-manor-house-at-fancourt": "2026-12-03",
   "the-manse": "2026-12-01",

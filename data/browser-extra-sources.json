@@ -26,6 +26,16 @@
    "checked": "2026-12-04"
   }
  ],
+ "al-maha-dubai": [
+  {
+   "source": "Expedia",
+   "score": 9.8,
+   "scale": 10,
+   "reviews": 166,
+   "url": "https://www.expedia.co.uk/Murqquab-Hotels-Al-Maha.h1769509.Hotel-Information",
+   "checked": "2026-12-04"
+  }
+ ],
  "alexander-house-and-utopia-spa-an-slh-hotel": [
   {
    "source": "Booking.com",
@@ -1871,6 +1881,35 @@
    "checked": "2026-12-04"
   }
  ],
+ "las-ventanas-al-paraiso": [
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/mexico/el-tule/las-ventanas-al-paraiso-rosewood-san-jose-del-cabo",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "The Telegraph",
+   "score": 9,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/hotels/las-ventanas-al-paraiso-a-rosewood-resort-hotel/",
+   "checked": "2026-12-04",
+   "byline": "Darcie Imbert",
+   "type": "critic"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.8,
+   "scale": 10,
+   "reviews": 413,
+   "url": "https://www.expedia.co.uk/Los-Cabos-Hotels-Las-Ventanas-Al-Paraiso.h41895.Hotel-Information",
+   "checked": "2026-12-04"
+  }
+ ],
  "le-blanc-spa-resort-cancun-all-inclusive-adults-only": [
   {
    "source": "Expedia",
@@ -2133,6 +2172,24 @@
    "scale": 10,
    "reviews": 216,
    "url": "https://www.expedia.com/Dong-Hoi-Hotels-Melia-Vinpearl-Quang-Binh.h29087980.Hotel-Information",
+   "checked": "2026-12-04"
+  }
+ ],
+ "museum-hotel-cappadocia": [
+  {
+   "source": "Expedia",
+   "score": 9.6,
+   "scale": 10,
+   "reviews": 423,
+   "url": "https://www.expedia.co.uk/Nevsehir-Hotels-Museum-Hotel-Special-Class.h3155186.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.5,
+   "scale": 10,
+   "reviews": 122,
+   "url": "https://www.booking.com/hotel/tr/museum.en-gb.html",
    "checked": "2026-12-04"
   }
  ],
@@ -2525,6 +2582,34 @@
    "scale": 10,
    "reviews": 566,
    "url": "https://www.booking.com/hotel/de/rocco-forte-the-charles.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
+ "rockliffe-hall": [
+  {
+   "source": "Expedia",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 154,
+   "url": "https://www.expedia.co.uk/Darlington-Hotels-Rockliffe-Hall.h57445086.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "The Telegraph",
+   "score": 8,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/europe/united-kingdom/england/county-durham/hotels/rockliffe-hall-hotel/",
+   "checked": "2026-12-04",
+   "byline": "Helen Pickles",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.3,
+   "scale": 10,
+   "reviews": 122,
+   "url": "https://www.booking.com/hotel/gb/rockliffe-hall.en-gb.html",
    "checked": "2026-12-04"
   }
  ],
@@ -3025,6 +3110,42 @@
    "checked": "2026-12-04"
   }
  ],
+ "the-hermitage-hotel": [
+  {
+   "source": "Expedia",
+   "score": 9.6,
+   "scale": 10,
+   "reviews": 956,
+   "url": "https://www.expedia.co.uk/Nashville-Hotels-The-Hermitage-Hotel.h423824.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/nashville/the-hermitage-hotel",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Travel + Leisure",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.travelandleisure.com/the-hermitage-hotel-nashville-review-11995480",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.6,
+   "scale": 10,
+   "reviews": 162,
+   "url": "https://www.booking.com/hotel/us/the-hermitage.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
  "the-jeddah-edition": [
   {
    "source": "Booking.com",
@@ -3451,6 +3572,16 @@
    "scale": 10,
    "reviews": 29,
    "url": "https://id.hotels.com/en/ho671230400/welcomhotel-by-itc-hotels-pine-n-peak-pahalgam-pahalgam-india/",
+   "checked": "2026-12-04"
+  }
+ ],
+ "wellness-and-sport-hotel-jagdhof": [
+  {
+   "source": "Booking.com",
+   "score": 9.6,
+   "scale": 10,
+   "reviews": 123,
+   "url": "https://www.booking.com/hotel/de/wellnesshotel-jagdhof.en-gb.html",
    "checked": "2026-12-04"
   }
  ],
