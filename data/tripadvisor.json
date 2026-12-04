@@ -1488,6 +1488,18 @@
    "status": "OPEN",
    "fetched": "2026-12-01"
   },
+  "ambiente-a-landscape-hotel": {
+   "locationId": 25315445,
+   "name": "Ambiente Sedona A Landscape Hotel",
+   "rating": 4.9,
+   "reviewCount": 369,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g31352-d25315445-Reviews-Ambiente_Sedona_A_Landscape_Hotel-Sedona_Arizona.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "amerikalinjen": {
    "locationId": 15619140,
    "name": "Amerikalinjen",
@@ -5890,6 +5902,18 @@
    "status": "OPEN",
    "fetched": "2026-12-01"
   },
+  "casamolle": {
+   "locationId": 15289729,
+   "name": "CASAMOLLE",
+   "rating": 4.9,
+   "reviewCount": 338,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g970257-d15289729-Reviews-Casamolle-Vicuna_Coquimbo_Region.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "casas-da-lapa-nature-spa-hotel": {
    "locationId": 676520,
    "name": "Casas da Lapa, Nature & Spa Hotel",
@@ -8355,6 +8379,18 @@
    "ranking": null,
    "awards": [],
    "url": "https://www.tripadvisor.co.uk/Hotel_Review-g188590-d232492-Reviews-De_L_Europe_Amsterdam-Amsterdam_North_Holland_Province.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "de-plesman-hotel-the-hague": {
+   "locationId": 26832143,
+   "name": "DE PLESMAN",
+   "rating": 4.1,
+   "reviewCount": 30,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g188633-d26832143-Reviews-De_Plesman-The_Hague_South_Holland_Province.html",
    "status": "OPEN",
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
@@ -13483,6 +13519,18 @@
    "status": "OPEN",
    "fetched": "2026-12-01"
   },
+  "halcyon-house-cabarita": {
+   "locationId": 8071622,
+   "name": "HALCYON HOUSE",
+   "rating": 4.4,
+   "reviewCount": 264,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g1238578-d8071622-Reviews-Halcyon_House-Cabarita_Beach_New_South_Wales.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "halekulani": {
    "locationId": 90015,
    "name": "Halekulani Hotel",
@@ -16364,6 +16412,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g295371-d308208-Reviews-Villa_Dubrovnik-Dubrovnik_Dubrovnik_Neretva_County.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "hotel-villa-favorita-adults-only": {
+   "locationId": 19900054,
+   "name": "HOTEL VILLA FAVORITA",
+   "rating": 4.6,
+   "reviewCount": 148,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g187457-d19900054-Reviews-Hotel_Villa_Favorita-Donostia_San_Sebastian_Province_of_Guipuzcoa_Basque_Country.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "hotel-villa-honegg": {
    "locationId": 2060431,
@@ -23919,6 +23979,18 @@
    "status": "OPEN",
    "fetched": "2026-12-01"
   },
+  "number-sixteen-firmdale-hotels": {
+   "locationId": 188478,
+   "name": "NUMBER SIXTEEN",
+   "rating": 4.5,
+   "reviewCount": 598,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g186338-d188478-Reviews-Number_Sixteen-London_England.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "numo-mykonos": {
    "locationId": 1047715,
    "name": "NUMO Mykonos Boutique Resort",
@@ -27535,6 +27607,18 @@
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
   },
+  "rock-house-turks-caicos": {
+   "locationId": 23875305,
+   "name": "ROCK HOUSE",
+   "rating": 4.8,
+   "reviewCount": 523,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g25397151-d23875305-Reviews-Rock_House-Kew_Town_Settlement_Providenciales_Turks_and_Caicos.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "rockhouse-hotel": {
    "locationId": 148157,
    "name": "Rockhouse Hotel",
@@ -29218,6 +29302,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g1049626-d23428437-Reviews-Sequoia_Lodge__Exclusive_Adults_Luxury_Retreat-Crafers_Adelaide_Hills.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "ser-casasandra-holbox": {
+   "locationId": 525253,
+   "name": "SER CASASANDRA",
+   "rating": 4.4,
+   "reviewCount": 806,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g616319-d525253-Reviews-Ser_Casasandra-Holbox_Island_Yucatan_Peninsula.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "serras-barcelona": {
    "locationId": 7142609,
@@ -32307,6 +32403,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g198795-d4608234-Reviews-The_Chedi_Andermatt-Andermatt_Canton_of_Uri.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "the-chedi-hegra-alula": {
+   "locationId": 32684095,
+   "name": "THE CHEDI HEGRA",
+   "rating": 4.9,
+   "reviewCount": 142,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g26683155-d32684095-Reviews-The_Chedi_Hegra-Hegra_AlUla_Al_Madinah_Province.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "the-chedi-katara-hotel-resort": {
    "locationId": 25280396,
@@ -38971,6 +39079,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "walaker-hotel": {
+   "locationId": 621206,
+   "name": "WALAKER HOTELL",
+   "rating": 4.8,
+   "reviewCount": 576,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g635650-d621206-Reviews-Walaker_Hotell-Solvorn_Luster_Municipality_Sogn_og_Fjordane_Western_Norway.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "wald-schlosshotel-friedrichsruhe": {
    "locationId": 238340,
    "name": "Wald & Schlosshotel Friedrichsruhe",
@@ -40037,7 +40157,6 @@
   "amankora-bhutan": "2026-11-25",
   "amanruya-bodrum": "2026-11-25",
   "amanyara-turks-caicos": "2026-11-25",
-  "ambiente-a-landscape-hotel": "2026-11-25",
   "anantara-quy-nhon-villas": "2026-12-03",
   "anantara-uluwatu-bali-resort": "2026-11-25",
   "andaz-vienna-am-belvedere": "2026-12-02",
@@ -40078,7 +40197,6 @@
   "casa-caban-hayama": "2026-12-01",
   "casa-clat": "2026-12-01",
   "casa-maria-luigia-modena": "2026-11-25",
-  "casamolle": "2026-11-25",
   "casas-del-xvi-vignette-collection-by-ihg": "2026-12-01",
   "cascioni-eco-retreat": "2026-12-01",
   "castle-elvira": "2026-12-03",
@@ -40103,7 +40221,6 @@
   "courtyard-by-marriott-chiang-mai": "2026-12-02",
   "coverley-villa-est-round-hill-hotel-and-villas": "2026-12-02",
   "dar-tantora-the-house-hotel": "2026-12-01",
-  "de-plesman-hotel-the-hague": "2026-12-01",
   "denis-private-island-seychelles": "2026-12-01",
   "deplar-farm-iceland": "2026-11-25",
   "deqin-meri-poodom": "2026-12-01",
@@ -40150,7 +40267,6 @@
   "gyp-sea-saint-barth": "2026-12-01",
   "hacienda-vison-hotel": "2026-12-01",
   "hakone-gora-karaku": "2026-12-01",
-  "halcyon-house-cabarita": "2026-11-25",
   "harbor-house-inn": "2026-12-01",
   "haus-hirt-alpine-spa-designhotel": "2026-12-03",
   "heidelberg-suites": "2026-12-01",
@@ -40184,7 +40300,6 @@
   "hotel-sainte-victoire-vauvenargues": "2026-12-01",
   "hotel-santa-maria-briones": "2026-12-01",
   "hotel-sevilla": "2026-12-01",
-  "hotel-villa-favorita-adults-only": "2026-12-03",
   "hotel-weisses-roessl": "2026-12-03",
   "iniala-harbour-house": "2026-12-03",
   "interno-marche": "2026-12-03",
@@ -40256,7 +40371,6 @@
   "north-island-seychelles": "2026-11-25",
   "not-hotel": "2026-12-03",
   "number-38-clifton": "2026-12-03",
-  "number-sixteen-firmdale-hotels": "2026-12-03",
   "nustar-hotel-cebu": "2026-12-03",
   "one-and-only-kea-island": "2026-11-25",
   "one-and-only-nyungwe-house": "2026-11-25",
@@ -40289,7 +40403,6 @@
   "riad-dar-al-dall-this-time-tomorrow-in-marrakech": "2026-12-03",
   "rissai-valley-a-ritz-carlton-reserve": "2026-11-25",
   "ritz-carlton-masai-mara": "2026-11-25",
-  "rock-house-turks-caicos": "2026-11-25",
   "rosewood-guangzhou": "2026-11-25",
   "rosewood-mandarina": "2026-11-25",
   "rosewood-washington-dc": "2026-11-25",
@@ -40302,7 +40415,6 @@
   "seaham-hall-hotel": "2026-12-03",
   "seesteg-norderney": "2026-11-25",
   "seminary-hill-orchard-cidery": "2026-12-01",
-  "ser-casasandra-holbox": "2026-12-03",
   "setouchi-retreat-by-onko-chishin": "2026-12-03",
   "severins-the-alpine-retreat": "2026-11-25",
   "shanghai-jianyeli-capella-hotel": "2026-12-03",
@@ -40348,7 +40460,6 @@
   "the-breakers": "2026-11-25",
   "the-carlton-milan-a-rocco-forte-hotel": "2026-11-25",
   "the-celestine-new-orleans": "2026-12-01",
-  "the-chedi-hegra-alula": "2026-12-03",
   "the-collective-at-woolsery": "2026-12-03",
   "the-cottages-at-little-saint": "2026-12-03",
   "the-dorchester-dorchester-collection": "2026-11-25",
@@ -40408,7 +40519,6 @@
   "villa-le-prata-residenza-del-vescovo": "2026-12-03",
   "villa-sielen-diva": "2026-12-03",
   "volga": "2026-12-03",
-  "walaker-hotel": "2026-12-03",
   "waldorf-astoria-rabat-sale": "2026-12-01",
   "waldorf-astoria-seychelles-platte": "2026-11-25",
   "wanosato": "2026-12-03",

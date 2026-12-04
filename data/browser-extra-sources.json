@@ -1163,6 +1163,16 @@
    "checked": "2026-12-04"
   }
  ],
+ "cheval-blanc-lembach": [
+  {
+   "source": "Booking.com",
+   "score": 9.1,
+   "scale": 10,
+   "reviews": 62,
+   "url": "https://www.booking.com/hotel/fr/auberge-du-cheval-blanc-lembach.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
  "chileno-bay-auberge-cabo": [
   {
    "source": "Condé Nast Traveler",
@@ -1291,6 +1301,24 @@
    "scale": 10,
    "reviews": 168,
    "url": "https://www.booking.com/hotel/id/uma-ubud.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
+ "conrad-macao": [
+  {
+   "source": "Hotels.com",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 1014,
+   "url": "https://uk.hotels.com/ho404014/conrad-macao-cotai-macau-sar/",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 1229,
+   "url": "https://www.booking.com/hotel/mo/conrad-macao.html",
    "checked": "2026-12-04"
   }
  ],
@@ -1659,6 +1687,24 @@
    "url": "https://www.forbestravelguide.com/hotels/jamaica-jamaica/eclipse-at-half-moon",
    "checked": "2026-12-04",
    "type": "critic"
+  }
+ ],
+ "elba-palace-golf-fuerteventura": [
+  {
+   "source": "Booking.com",
+   "score": 8.8,
+   "scale": 10,
+   "reviews": 143,
+   "url": "https://www.booking.com/hotel/es/elbapalacegolf.en-gb.html",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.2,
+   "scale": 10,
+   "reviews": 162,
+   "url": "https://www.expedia.co.uk/Antigua-Hotels-Elba-Palace-Golf-Vital-Hotel.h892011.Hotel-Information",
+   "checked": "2026-12-04"
   }
  ],
  "emiliano-rio-an-slh-hotel": [
@@ -2294,6 +2340,24 @@
    "scale": 10,
    "reviews": 222,
    "url": "https://www.expedia.co.uk/Grau-Roig-Hotels-Grau-Roig-Andorra-Boutique-Hotel-Spa.h2172816.Hotel-Information",
+   "checked": "2026-12-04"
+  }
+ ],
+ "gut-steinbach-hotel-chalets-spa": [
+  {
+   "source": "Booking.com",
+   "score": 9.2,
+   "scale": 10,
+   "reviews": 690,
+   "url": "https://www.booking.com/hotel/de/gut-steinbach.en-gb.html",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 65,
+   "url": "https://www.expedia.co.uk/Reit-Im-Winkl-Hotels-Relais-Chateaux-Gut-Steinbach-Hotel-Und-Chalets.h5668344.Hotel-Information",
    "checked": "2026-12-04"
   }
  ],
@@ -5616,6 +5680,24 @@
    "scale": 10,
    "reviews": 301,
    "url": "https://www.booking.com/hotel/in/the-leela-palace.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
+ "the-library-samui": [
+  {
+   "source": "Expedia",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 309,
+   "url": "https://www.expedia.co.uk/Koh-Samui-Hotels-The-Library.h1570011.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.3,
+   "scale": 10,
+   "reviews": 458,
+   "url": "https://www.booking.com/hotel/th/the-library.en-gb.html",
    "checked": "2026-12-04"
   }
  ],
