@@ -1,4 +1,4 @@
-(async(ID)=>{let r;try{r=JSON.parse(await (async()=>{
+(async(ID,CODE)=>{let r;try{r=JSON.parse(await (async()=>{
 await new Promise(r=>setTimeout(r,2500));
 for(let y=0;y<document.body.scrollHeight&&y<20000;y+=900){window.scrollTo(0,y);await new Promise(r=>setTimeout(r,120));}
 await new Promise(r=>setTimeout(r,1200));
@@ -18,5 +18,5 @@ for(const l of links){try{const h=await (await fetch(l)).text(); grab(new DOMPar
 return JSON.stringify({id:ID,loc:location.href,p:pick().slice(0,12).map(x=>[x.u,x.w,x.h])})
 
 })())}catch(e){r={id:ID,err:String(e).slice(0,80)}}
-let a=[];try{if(window.name.startsWith('SO:'))a=JSON.parse(window.name.slice(3))}catch(e){}
-a.push(r);window.name='SO:'+JSON.stringify(a);return r.id+' '+(r.p?r.p.length:r.err)+' (total '+a.length+')'})
+let W={a:[]};try{if(window.name.startsWith('SO:'))W=JSON.parse(window.name.slice(3))}catch(e){}
+if(Array.isArray(W))W={a:W};W.a=W.a||[];W.a.push(r);if(CODE)W.c=CODE;window.name='SO:'+JSON.stringify(W);return r.id+' '+(r.p?r.p.length:r.err)+' (total '+W.a.length+')'})
