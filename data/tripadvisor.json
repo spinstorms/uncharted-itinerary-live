@@ -1009,6 +1009,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "althoff-st-james-s-hotel-club-mayfair-london": {
+   "locationId": 224761,
+   "name": "St. James's Hotel and Club Mayfair",
+   "rating": 4.5,
+   "reviewCount": 1473,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g186338-d224761-Reviews-St_James_s_Hotel_and_Club_Mayfair-London_England.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "altira-macau": {
    "locationId": 652912,
    "name": "Altira Macau",
@@ -1405,6 +1417,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g308272-d13194980-Reviews-Amanyangyun-Shanghai_Shanghai_Region.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "amanzoe-greece": {
+   "locationId": 3219444,
+   "name": "AMANZOE",
+   "rating": 4.7,
+   "reviewCount": 282,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g2698776-d3219444-Reviews-Amanzoe-Kranidi_Argolis_Region_Peloponnese.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "amara-sea-your-only-view": {
    "locationId": 15640927,
@@ -8463,6 +8487,18 @@
    "status": "OPEN",
    "fetched": "2026-12-01"
   },
+  "downtown-l-a-proper-hotel": {
+   "locationId": 19900021,
+   "name": "DOWNTOWN LA PROPER HOTEL",
+   "rating": 4.8,
+   "reviewCount": 517,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g32655-d19900021-Reviews-Downtown_LA_Proper_Hotel-Los_Angeles_California.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "dreams-lanzarote-playa-dorada": {
    "locationId": 262432,
    "name": "Grand Hyatt Lanzarote Playa Dorada Resort",
@@ -12102,6 +12138,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "gorgeous-george-hotel": {
+   "locationId": 15856970,
+   "name": "GORGEOUS GEORGE",
+   "rating": 4.5,
+   "reviewCount": 135,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g312659-d15856970-Reviews-Gorgeous_George-Cape_Town_Central_Western_Cape.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "grace-bay-club-turks-caicos": {
    "locationId": 148446,
    "name": "Grace Bay Club",
@@ -14041,6 +14089,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "hotel-d-angleterre-geneva": {
+   "locationId": 195979,
+   "name": "HOTEL D'ANGLETERRE",
+   "rating": 4.8,
+   "reviewCount": 1034,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g188057-d195979-Reviews-Hotel_D_angleterre-Geneva.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "hotel-dangleterre-copenhagen": {
    "locationId": 232092,
    "name": "Hotel D'Angleterre",
@@ -15019,6 +15079,18 @@
    "status": "OPEN",
    "fetched": "2026-12-01"
   },
+  "hotel-okura-manila-at-newport-world-resorts": {
+   "locationId": 23549224,
+   "name": "HOTEL OKURA MANILA",
+   "rating": 4.7,
+   "reviewCount": 351,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g298452-d23549224-Reviews-Hotel_Okura_Manila-Pasay_Metro_Manila_Luzon.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "hotel-orania-berlin": {
    "locationId": 12793309,
    "name": "ORANIA.BERLIN",
@@ -15356,6 +15428,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g190454-d3346123-Reviews-Hotel_Sans_Souci_Wien-Vienna_Vienna_Region.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "hotel-savoy": {
+   "locationId": 195855,
+   "name": "HOTEL SAVOY",
+   "rating": 4.7,
+   "reviewCount": 1531,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g187895-d195855-Reviews-Hotel_Savoy-Florence_Tuscany.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "hotel-schloss-seefels": {
    "locationId": 286609,
@@ -16841,6 +16925,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g297696-d301739-Reviews-Jimbaran_Puri_A_Belmond_Hotel_Bali-Jimbaran_South_Kuta.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "jing-an-shangri-la-west-shanghai": {
+   "locationId": 4089880,
+   "name": "JING AN SHANGRI-LA, SHANGHAI",
+   "rating": 4.9,
+   "reviewCount": 3836,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g308272-d4089880-Reviews-Jing_An_Shangri_La_Shanghai-Shanghai.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "jiva-hoa-lu-retreat": {
    "locationId": 27531079,
@@ -20884,6 +20980,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g297427-d729428-Reviews-Mandarin_Oriental_Sanya-Sanya_Hainan.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-27"
+  },
+  "mandarin-oriental-savoy-zurich": {
+   "locationId": 26776821,
+   "name": "MANDARIN ORIENTAL SAVOY",
+   "rating": 4.2,
+   "reviewCount": 66,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g188113-d26776821-Reviews-Mandarin_Oriental_Savoy-Zurich.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "mandarin-oriental-shenzhen": {
    "locationId": 23794305,
@@ -35458,6 +35566,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "the-whitby-hotel": {
+   "locationId": 10846801,
+   "name": "THE WHITBY HOTEL",
+   "rating": 4.8,
+   "reviewCount": 210,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g60763-d10846801-Reviews-The_Whitby_Hotel-New_York_City_New_York.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "the-whiteface-lodge": {
    "locationId": 577290,
    "name": "Whiteface Lodge",
@@ -35580,6 +35700,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g294220-d5545213-Reviews-Relais_&_Chateaux_The_Yihe_Mansions-Nanjing_Jiangsu.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-01"
+  },
+  "therasia-resort-sea-and-spa": {
+   "locationId": 628059,
+   "name": "THERASIA RESORT SEA & SPA",
+   "rating": 4.7,
+   "reviewCount": 1612,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g642173-d628059-Reviews-Therasia_Resort_Sea_Spa-Isola_Vulcano_Aeolian_Islands_Islands_of_Sicily_Sicily.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "thompson-chicago": {
    "locationId": 4749314,
@@ -36246,6 +36378,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g187791-d24173168-Reviews-Umilta_36-Rome_Lazio.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-03"
+  },
+  "unico": {
+   "locationId": 1218869,
+   "name": "HOTEL UNICO MADRID",
+   "rating": 4.8,
+   "reviewCount": 1589,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g187514-d1218869-Reviews-Hotel_Unico_Madrid-Madrid.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "urso": {
    "locationId": 6895631,
@@ -38267,14 +38411,12 @@
   "alila-yangshuo": "2026-11-27",
   "alpen-wellness-resort-hochfirst": "2026-11-25",
   "alpine-falls-ranch": "2026-11-25",
-  "althoff-st-james-s-hotel-club-mayfair-london": "2026-12-02",
   "aluka-bingin": "2026-12-03",
   "aman-summer-palace-beijing": "2026-11-27",
   "amanemu-ise-shima": "2026-11-25",
   "amankora-bhutan": "2026-11-25",
   "amanruya-bodrum": "2026-11-25",
   "amanyara-turks-caicos": "2026-11-25",
-  "amanzoe-greece": "2026-11-25",
   "ambiente-a-landscape-hotel": "2026-11-25",
   "anantara-quy-nhon-villas": "2026-12-03",
   "anantara-uluwatu-bali-resort": "2026-11-25",
@@ -38376,7 +38518,6 @@
   "dolkhar-ladakh": "2026-12-01",
   "domaine-de-murtoli-l-hotel-de-la-ferme": "2026-12-01",
   "domaine-des-etangs": "2026-11-25",
-  "downtown-l-a-proper-hotel": "2026-12-01",
   "dreamers-bnb": "2026-12-01",
   "dvorets-trezini": "2026-12-02",
   "eagles-nest": "2026-12-01",
@@ -38419,7 +38560,6 @@
   "golden-rock-inn-nevis": "2026-12-01",
   "golden-rock-resort": "2026-12-01",
   "golden-well-hotel-prague": "2026-12-03",
-  "gorgeous-george-hotel": "2026-11-25",
   "goto-retreat-by-onko-chishin": "2026-12-01",
   "grace-hotel-santorini": "2026-11-25",
   "grand-luxxe-residence-club-beach": "2026-12-03",
@@ -38454,7 +38594,6 @@
   "hotel-casa-legado": "2026-12-01",
   "hotel-casa-real-vina-santa-rita": "2026-12-01",
   "hotel-cheval-blanc-st-tropez": "2026-11-25",
-  "hotel-d-angleterre-geneva": "2026-12-01",
   "hotel-de-la-plage": "2026-12-01",
   "hotel-del-parque": "2026-12-03",
   "hotel-des-berges": "2026-12-01",
@@ -38472,7 +38611,6 @@
   "hotel-le-toiny": "2026-12-02",
   "hotel-lou-pinet-saint-tropez": "2026-12-02",
   "hotel-munchen-palace": "2026-12-01",
-  "hotel-okura-manila-at-newport-world-resorts": "2026-12-01",
   "hotel-otavalo": "2026-12-01",
   "hotel-petit-bois": "2026-12-01",
   "hotel-restaurant-origines-par-adrien-descouls": "2026-12-01",
@@ -38481,7 +38619,6 @@
   "hotel-sainte-victoire-vauvenargues": "2026-12-01",
   "hotel-san-luis-obispo": "2026-12-01",
   "hotel-santa-maria-briones": "2026-12-01",
-  "hotel-savoy": "2026-12-03",
   "hotel-sevilla": "2026-12-01",
   "hotel-signum": "2026-12-01",
   "hotel-sureno": "2026-12-03",
@@ -38502,7 +38639,6 @@
   "jackalope-hotel-mornington-peninsula": "2026-11-25",
   "jaskolka-dom-i-spa": "2026-12-03",
   "jean-michel-cousteau-fiji-islands-resort": "2026-12-01",
-  "jing-an-shangri-la-west-shanghai": "2026-12-03",
   "jivana-miyakojima": "2026-12-01",
   "jk-place-capri": "2026-11-25",
   "joali-being-maldives": "2026-11-25",
@@ -38567,7 +38703,6 @@
   "maison-metier": "2026-12-03",
   "makanyi-private-game-lodge-luxury-safari-south-africa": "2026-12-02",
   "mandarin-oriental-lake-como": "2026-11-25",
-  "mandarin-oriental-savoy-zurich": "2026-12-03",
   "masseria-torre-maizza-a-rocco-forte-hotel": "2026-11-25",
   "maximilian": "2026-12-03",
   "melia-fuerteventura": "2026-11-25",
@@ -38744,9 +38879,7 @@
   "the-stavrand-russian-river-valley": "2026-12-03",
   "the-temple-house-chengdu": "2026-11-27",
   "the-venice-venice-hotel": "2026-12-03",
-  "the-whitby-hotel": "2026-11-25",
   "the-white-elephant-palm-beach": "2026-12-03",
-  "therasia-resort-sea-and-spa": "2026-11-25",
   "thyme": "2026-11-25",
   "tillingham-winery": "2026-12-01",
   "timbers-kauai-ocean-club-residences": "2026-12-03",
@@ -38759,7 +38892,6 @@
   "tsuruko": "2026-12-01",
   "turtle-inn-belize": "2026-11-25",
   "ullrhaus-st-anton": "2026-12-03",
-  "unico": "2026-12-03",
   "vakko-hotel-sumahan-bosphorus": "2026-12-03",
   "velaa-private-island": "2026-11-25",
   "verno-house": "2026-12-03",

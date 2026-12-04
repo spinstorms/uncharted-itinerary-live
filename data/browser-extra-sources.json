@@ -647,6 +647,43 @@
    "checked": "2026-12-04"
   }
  ],
+ "brach-paris-evok-collection": [
+  {
+   "source": "Expedia",
+   "score": 9.2,
+   "scale": 10,
+   "reviews": 245,
+   "url": "https://www.expedia.co.uk/Paris-Hotels-Brach-Paris.h21333453.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Condé Nast Traveller",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveller.com/article/brach-paris-hotel-review",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "The Telegraph",
+   "score": 7,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/europe/france/paris/hotels/brach-paris-hotel/",
+   "checked": "2026-12-04",
+   "byline": "Hannah Meltzer",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 8.6,
+   "scale": 10,
+   "reviews": 332,
+   "url": "https://www.booking.com/hotel/fr/brach-paris.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
  "britannia-hotel-trondheim": [
   {
    "source": "Expedia",
@@ -1249,6 +1286,24 @@
    "checked": "2026-12-04"
   }
  ],
+ "epoque": [
+  {
+   "source": "Expedia",
+   "score": 9.6,
+   "scale": 10,
+   "reviews": 1004,
+   "url": "https://www.expedia.co.uk/Bucharest-Hotels-Epoque-Hotel-Relais-Chateaux.h4071591.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.2,
+   "scale": 10,
+   "reviews": 619,
+   "url": "https://www.booking.com/hotel/ro/epoque.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
  "es-saadi-marrakech-resort-palace": [
   {
    "source": "Expedia",
@@ -1548,6 +1603,24 @@
    "scale": 10,
    "reviews": 42,
    "url": "https://www.expedia.com/Otocec-Hotels-Hotel-Grad-Otocec-Relais-Chateaux.h3145268.Hotel-Information",
+   "checked": "2026-12-04"
+  }
+ ],
+ "grand-hotel-du-lac-vevey": [
+  {
+   "source": "Expedia",
+   "score": 9.6,
+   "scale": 10,
+   "reviews": 405,
+   "url": "https://www.expedia.co.uk/Vevey-Hotels-Grand-Hotel-Du-Lac-Vevey.h9591.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.2,
+   "scale": 10,
+   "reviews": 606,
+   "url": "https://www.booking.com/hotel/ch/du-lac2.en-gb.html",
    "checked": "2026-12-04"
   }
  ],
@@ -1992,6 +2065,16 @@
    "scale": 10,
    "reviews": 266,
    "url": "https://www.booking.com/hotel/de/dollenberg.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
+ "hotel-freigold": [
+  {
+   "source": "Booking.com",
+   "score": 9.2,
+   "scale": 10,
+   "reviews": 630,
+   "url": "https://www.booking.com/hotel/at/impulshotel-freigold.en-gb.html",
    "checked": "2026-12-04"
   }
  ],
@@ -2992,6 +3075,33 @@
    "scale": 10,
    "reviews": 1007,
    "url": "https://www.expedia.com.sg/Cotai-Hotels-Paiza-Lofts-At-Parisian.h124946825.Hotel-Information",
+   "checked": "2026-12-04"
+  }
+ ],
+ "palais-coburg": [
+  {
+   "source": "Expedia",
+   "score": 9.6,
+   "scale": 10,
+   "reviews": 69,
+   "url": "https://www.expedia.com/Vienna-Hotels-Palais-Coburg-Residenz.h6487795.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/austria/vienna/palais-coburg",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.8,
+   "scale": 10,
+   "reviews": 124,
+   "url": "https://www.booking.com/hotel/at/palais-coburg-residenz-gmbh.en-gb.html",
    "checked": "2026-12-04"
   }
  ],
