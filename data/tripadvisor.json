@@ -3307,6 +3307,18 @@
    "status": "OPEN",
    "fetched": "2026-11-29"
   },
+  "ayurveda-resort-sonnhof-gmbh-co-kg": {
+   "locationId": 1194645,
+   "name": "AYURVEDA RESORT SONNHOF",
+   "rating": 5,
+   "reviewCount": 9,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g1194639-d1194645-Reviews-Ayurveda_Resort_Sonnhof-Hinterthiersee_Thiersee_Tirol_Austrian_Alps.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "azerai-ke-ga-bay": {
    "locationId": 615722,
    "name": "Azerai Ke Ga Bay",
@@ -4594,6 +4606,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g1931394-d270565-Reviews-BodyHoliday_Saint_Lucia-Cap_Estate_Gros_Islet_Quarter.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "boen-gard": {
+   "locationId": 20982528,
+   "name": "BOEN GAARD MANOR",
+   "rating": 4.9,
+   "reviewCount": 11,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g190492-d20982528-Reviews-Boen_Gaard_Manor-Kristiansand_Vest_Agder_Southern_Norway.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "boheme-mykonos-town": {
    "locationId": 518419,
@@ -8455,6 +8479,18 @@
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
   },
+  "corinthia-grand-hotel-du-boulevard-bucharest": {
+   "locationId": 33030625,
+   "name": "CORINTHIA BUCHAREST",
+   "rating": 4.8,
+   "reviewCount": 19,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g294458-d33030625-Reviews-Corinthia_Bucharest-Bucharest.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "corinthia-hotel-london": {
    "locationId": 1845678,
    "name": "Corinthia London",
@@ -8895,6 +8931,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g298349-d3746466-Reviews-Dar_Maya-Essaouira_Marrakech_Safi.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-01"
+  },
+  "dar-tantora-the-house-hotel": {
+   "locationId": 28156534,
+   "name": "Dar Tantora The House Hotel",
+   "rating": 4.8,
+   "reviewCount": 23,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g1802184-d28156534-Reviews-Dar_Tantora_The_House_Hotel-AlUla_Al_Madinah_Province.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "darwin-waterfront-luxury-suites": {
    "locationId": 5877709,
@@ -10213,6 +10261,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "en-hotel": {
+   "locationId": 26390727,
+   "name": "EN HOTEL",
+   "rating": 5,
+   "reviewCount": 1,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g274793-d26390727-Reviews-En_Hotel-Zakopane_Lesser_Poland_Province_Southern_Poland.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "encore-wynn-vegas": {
    "locationId": 1123368,
    "name": "Encore At Wynn Las Vegas",
@@ -10438,6 +10498,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g1078746-d33245861-Reviews-Hotel_Esperit_Roca-Sant_Julia_De_Ramis_Province_of_Girona.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-01"
+  },
+  "esplanade-saarbrucken": {
+   "locationId": 21295519,
+   "name": "BOUTIQUE HOTEL ESPLANADE SAARBRUECKEN",
+   "rating": 4.7,
+   "reviewCount": 16,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g187396-d21295519-Reviews-Boutique_Hotel_Esplanade_Saarbruecken-Saarbrucken_Saarland.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "esplanade-zagreb-hotel": {
    "locationId": 301428,
@@ -15242,6 +15314,18 @@
    "status": "OPEN",
    "fetched": "2026-12-01"
   },
+  "hotel-albatross": {
+   "locationId": 33232046,
+   "name": "HOTEL ALBATROSS",
+   "rating": 4.9,
+   "reviewCount": 16,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g46698-d33232046-Reviews-Hotel_Albatross-Ocean_Grove_New_Jersey.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "hotel-alfonso-xiii": {
    "locationId": 191205,
    "name": "Hotel Alfonso XIII, a Luxury Collection Hotel, Seville",
@@ -15411,6 +15495,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g187279-d238410-Reviews-Hotel_Bareiss-Baiersbronn_Baden_Württemberg.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "hotel-barriere-fouquets-new-york": {
+   "locationId": 25148057,
+   "name": "FOUQUET'S NEW YORK",
+   "rating": 3.8,
+   "reviewCount": 29,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g60763-d25148057-Reviews-Fouquet_s_New_York-New_York_City_New_York.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "hotel-barriere-le-fouquet-s": {
    "locationId": 188742,
@@ -19274,6 +19370,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g295424-d506195-Reviews-Jumeirah_Dar_Al_Masyaf-Dubai_Emirate_of_Dubai.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "jumeirah-himalayas-hotel-shanghai": {
+   "locationId": 32718227,
+   "name": "JUMEIRAH HIMALAYAS HOTEL SHANGHAI",
+   "rating": 4.5,
+   "reviewCount": 6,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g308272-d32718227-Reviews-Jumeriah_Himalayas_Hotel_Shanghai-Shanghai.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "jumeirah-mallorca": {
    "locationId": 2423110,
@@ -31614,6 +31722,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "setouchi-retreat-by-onko-chishin": {
+   "locationId": 8839693,
+   "name": "SETOUCHI AONAGI",
+   "rating": 4.7,
+   "reviewCount": 61,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g298230-d8839693-Reviews-Setouchi_Aonagi-Matsuyama_Ehime_Prefecture_Shikoku.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "setsu-niseko": {
    "locationId": 24179932,
    "name": "Setsu Niseko",
@@ -32889,6 +33009,18 @@
    "status": "OPEN",
    "fetched": "2026-12-01"
   },
+  "sola-boutique-hotel": {
+   "locationId": 33304577,
+   "name": "SOLA",
+   "rating": 4.7,
+   "reviewCount": 17,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g674590-d33304577-Reviews-SOLA-Ahangama_Galle_District_Southern_Province.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "solage-auberge-collection": {
    "locationId": 647781,
    "name": "Solage, Auberge Collection",
@@ -33498,6 +33630,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g32766-d23612639-Reviews-Stanly_Ranch_Auberge_Collection-Napa_Napa_Valley.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-03"
+  },
+  "stary-niedzwiedz": {
+   "locationId": 27148136,
+   "name": "STARY NIEDŹWIEDŹ WILLA & RESTO",
+   "rating": 5,
+   "reviewCount": 2,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g274793-d27148136-Reviews-Stary_Niedzwiedz_Willa_Resto-Zakopane_Lesser_Poland_Province_Southern_Poland.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "steenberg-hotel": {
    "locationId": 309297,
@@ -40986,6 +41130,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "vakko-hotel-sumahan-bosphorus": {
+   "locationId": 28601993,
+   "name": "VAKKO HOTEL & RESIDENCE SUMAHAN BOSPHORUS",
+   "rating": 4.3,
+   "reviewCount": 20,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g293974-d28601993-Reviews-Vakko_Hotel_Residence_Sumahan_Bosphorus-Istanbul.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "valsana-hotel-arosa": {
    "locationId": 266532,
    "name": "Valsana Hotel Arosa",
@@ -41697,6 +41853,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g15736160-d23707574-Reviews-Villa_Nai_33-Zman_Dugi_Island.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "villa-palladio-jaipur": {
+   "locationId": 32874776,
+   "name": "VILLA PALLADIO JAIPUR",
+   "rating": 1.8,
+   "reviewCount": 5,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g13528676-d32874776-Reviews-Villa_Palladio_Jaipur-Sumel_Jaipur_District_Rajasthan.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "villa-petriolo": {
    "locationId": 23716831,
@@ -43463,29 +43631,23 @@
   "atami-izusan-karaku": "2026-12-01",
   "auberge-tokito": "2026-12-01",
   "avalon-coastal-retreat": "2026-12-02",
-  "ayurveda-resort-sonnhof-gmbh-co-kg": "2026-12-03",
   "bayerischer-hof-munich": "2026-12-01",
   "belvedere-hotel-kingston": "2026-12-01",
-  "boen-gard": "2026-12-01",
   "casa-caban-hayama": "2026-12-01",
   "castle-elvira": "2026-12-03",
   "cavas-wine-lodge": "2026-12-03",
   "chalet-sofija": "2026-12-01",
   "citizen-house-hotel": "2026-12-01",
-  "corinthia-grand-hotel-du-boulevard-bucharest": "2026-12-01",
   "cottar-s-1920s-camp": "2026-11-29",
   "courtyard-by-marriott-chiang-mai": "2026-12-02",
   "coverley-villa-est-round-hill-hotel-and-villas": "2026-12-02",
-  "dar-tantora-the-house-hotel": "2026-12-01",
   "deqin-meri-poodom": "2026-12-01",
   "eclipse-at-half-moon-jamaica": "2026-11-25",
   "el-questro-the-homestead": "2026-12-01",
-  "en-hotel": "2026-12-01",
   "enowa-yufu": "2026-11-25",
   "eriro": "2026-12-01",
   "erosantorini": "2026-12-01",
   "espacio-the-hakone-geihinkan-rin-poh-ki-ryu": "2026-12-01",
-  "esplanade-saarbrucken": "2026-12-01",
   "etereo-auberge-riviera-maya": "2026-11-25",
   "four-seasons-cartagena": "2026-12-01",
   "four-seasons-yacht-i": "2026-11-25",
@@ -43498,9 +43660,7 @@
   "heights-melasti-bali": "2026-11-25",
   "hilton-frankfurt-gravenbruch": "2026-12-03",
   "hitotsu-notojima": "2026-12-01",
-  "hotel-albatross": "2026-11-29",
   "hotel-amade-chateau": "2026-12-02",
-  "hotel-barriere-fouquets-new-york": "2026-11-25",
   "hotel-barriere-les-neiges": "2026-12-02",
   "hotel-biaclyn-hakodate": "2026-12-01",
   "hotel-burg": "2026-12-01",
@@ -43514,7 +43674,6 @@
   "jackalope-hotel-mornington-peninsula": "2026-11-25",
   "jaskolka-dom-i-spa": "2026-12-03",
   "jivana-miyakojima": "2026-12-01",
-  "jumeirah-himalayas-hotel-shanghai": "2026-12-03",
   "katikies-santorini-pelagos-house": "2026-12-03",
   "kin-house-wiltshire": "2026-11-25",
   "kinugawa-keisui": "2026-12-03",
@@ -43539,7 +43698,6 @@
   "sani-resort": "2026-11-27",
   "seaham-hall-hotel": "2026-12-03",
   "seminary-hill-orchard-cidery": "2026-12-01",
-  "setouchi-retreat-by-onko-chishin": "2026-12-03",
   "severins-the-alpine-retreat": "2026-11-25",
   "shiguchi": "2026-12-01",
   "shishi-iwa-house-karuizawa": "2026-12-03",
@@ -43549,13 +43707,11 @@
   "skyra-retreat": "2026-12-01",
   "soho-house-holloway": "2026-12-01",
   "soho-house-nashville": "2026-12-01",
-  "sola-boutique-hotel": "2026-12-01",
   "son-blanc-farmhouse-menorca": "2026-12-03",
   "soneva-kiri": "2026-11-25",
   "st-regis-aspen": "2026-11-25",
   "st-regis-bahia-beach-puerto-rico": "2026-11-25",
   "star-tower-studio-city-macao": "2026-12-02",
-  "stary-niedzwiedz": "2026-12-01",
   "sussurro": "2026-12-03",
   "tenir-eco-hotel-shymbulak-mountain-resort": "2026-12-03",
   "the-andros-boutique-hotel": "2026-12-03",
@@ -43571,7 +43727,6 @@
   "the-potlatch-club-boutique-hotel": "2026-12-01",
   "tillingham-winery": "2026-12-01",
   "tsuruko": "2026-12-01",
-  "vakko-hotel-sumahan-bosphorus": "2026-12-03",
   "vestige-son-ermita": "2026-12-01",
   "villa-julius-a-emma-luxury-boutique-retreat": "2026-12-03",
   "villa-korta-katarina-winery": "2026-12-01",
