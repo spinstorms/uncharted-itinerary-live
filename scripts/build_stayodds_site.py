@@ -245,7 +245,45 @@ def load_env_local() -> None:
         os.environ.setdefault(k.strip(), v.strip())
 
 
+def _sb_fingerprint(sb_url: str, key: str, table: str) -> str | None:
+    """When the table last changed (public.table_versions, bumped by a trigger: migration 006). None = unknown,
+    so the caller downloads the table as before."""
+    hdr = {"apikey": key, "Authorization": f"Bearer {key}", "Accept": "application/json"}
+    try:
+        url = f"{sb_url}/rest/v1/table_versions?select=changed_at&table_name=eq.{urllib.parse.quote(table)}"
+        with urllib.request.urlopen(urllib.request.Request(url, headers=hdr), timeout=20) as resp:
+            rows = json.loads(resp.read().decode("utf-8"))
+        return rows[0]["changed_at"] if rows else None
+    except Exception:
+        return None
+
+
 def sb_get_all(sb_url: str, key: str, table: str, select: str = "*") -> list[dict[str, Any]]:
+    """Whole table. With SB_CACHE_DIR set (CI), a table is only downloaded again when it changed, so repeated
+    site builds don't use Supabase's free 5 GB egress (Dec 2026: 34 builds a day pulled everything each time)."""
+    cache_dir = os.environ.get("SB_CACHE_DIR") or (".sb-cache" if os.environ.get("GITHUB_ACTIONS") else None)
+    if cache_dir:
+        import hashlib
+        cdir = Path(cache_dir)
+        cdir.mkdir(parents=True, exist_ok=True)
+        cfile = cdir / (hashlib.sha1(f"{table}|{select}".encode()).hexdigest() + ".json")
+        fp = _sb_fingerprint(sb_url, key, table)
+        if fp and cfile.exists():
+            try:
+                cached = json.loads(cfile.read_text(encoding="utf-8"))
+                if cached.get("fp") == fp:
+                    print(f"supabase cache: {table} unchanged, reused")
+                    return cached["rows"]
+            except Exception:
+                pass
+        rows = _sb_get_all_live(sb_url, key, table, select)
+        if fp:
+            cfile.write_text(json.dumps({"fp": fp, "rows": rows}), encoding="utf-8")
+        return rows
+    return _sb_get_all_live(sb_url, key, table, select)
+
+
+def _sb_get_all_live(sb_url: str, key: str, table: str, select: str = "*") -> list[dict[str, Any]]:
     page_size = 1000
     all_rows: list[dict[str, Any]] = []
     for offset in range(0, 10000, page_size):
