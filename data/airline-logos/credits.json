@@ -1918,5 +1918,29 @@
   "file": "EasyJet logo.svg",
   "page": "https://commons.wikimedia.org/wiki/File:EasyJet_logo.svg",
   "licence": "Public domain"
+ },
+ "TG": {
+  "airline": "Thai Airways",
+  "file": "Thai Airways logo.svg",
+  "page": "https://commons.wikimedia.org/wiki/File:Thai_Airways_logo.svg",
+  "licence": "Public domain"
+ },
+ "GA": {
+  "airline": "Garuda Indonesia",
+  "file": "Garuda Indonesia wordmark logo.svg",
+  "page": "https://commons.wikimedia.org/wiki/File:Garuda_Indonesia_wordmark_logo.svg",
+  "licence": "Public domain"
+ },
+ "SV": {
+  "airline": "Saudia",
+  "file": "Saudia wordmark logo.svg",
+  "page": "https://commons.wikimedia.org/wiki/File:Saudia_wordmark_logo.svg",
+  "licence": "Public domain"
+ },
+ "CZ": {
+  "airline": "China Southern Airlines",
+  "file": "China Southern Airlines wordmark logo.svg",
+  "page": "https://commons.wikimedia.org/wiki/File:China_Southern_Airlines_wordmark_logo.svg",
+  "licence": "Public domain"
  }
 }
