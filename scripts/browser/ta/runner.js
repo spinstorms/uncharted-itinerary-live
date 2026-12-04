@@ -8,7 +8,7 @@
 const STOPW=['hotel','resort','resorts','luxury','collection','boutique','villas','suites','lodge','the'];
 const toks=NM=>NM.toLowerCase().normalize('NFKD').replace(/[^a-z0-9 ]/g,' ').split(/\s+/).filter(t=>t.length>3&&!STOPW.includes(t));
 const box=(a,re)=>{let b=a;for(let i=0;i<7&&b.parentElement;i++){b=b.parentElement;if(re.test(b.textContent||''))break;}return b;};
-const X_SITES=[['booking',/booking\.com\/hotel\//],['expedia',/expedia\.[a-z.]+\/.*Hotel/i],['hotels.com',/hotels\.com\/(ho|.*hotel)/i],
+const X_SITES=[['booking',/booking\.com\/hotel\//],['expedia',/expedia\.[a-z.]+\/.*Hotel/i],['hotels.com',/\/\/([a-z]+\.)?hotels\.com\//i],
  ['holidaycheck',/holidaycheck\.[a-z]+\/hi\//],['cntraveller',/(cntraveller|cntraveler)[a-z]*\.com\//],['telegraph',/telegraph\.co\.uk\/travel\//],
  ['forbes',/forbestravelguide\.com\/hotels\//],['travelandleisure',/travelandleisure\.com\//]];
 function parseTA(d,ID,NM){const tk=toks(NM);let hit=null;
