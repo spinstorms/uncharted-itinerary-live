@@ -1787,6 +1787,18 @@
    "status": "OPEN",
    "fetched": "2026-11-29"
   },
+  "andaz-amsterdam-prinsengracht": {
+   "locationId": 3526884,
+   "name": "ANDAZ AMSTERDAM PRINSENGRACHT",
+   "rating": 4.7,
+   "reviewCount": 3423,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g188590-d3526884-Reviews-Andaz_Amsterdam_Prinsengracht-Amsterdam_North_Holland_Province.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "andaz-bali-by-hyatt": {
    "locationId": 20374021,
    "name": "ANDAZ BALI",
@@ -3652,6 +3664,18 @@
    "status": "TEMPORARILY_CLOSED",
    "fetched": "2026-12-02"
   },
+  "bless-hotel-madrid": {
+   "locationId": 12877674,
+   "name": "BLESS MADRID",
+   "rating": 4.7,
+   "reviewCount": 956,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g187514-d12877674-Reviews-BLESS_Madrid-Madrid.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "blind-tiger-asheville": {
    "locationId": 80361,
    "name": "Blind Tiger Asheville",
@@ -4059,6 +4083,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g189158-d23997612-Reviews-Brown_s_Avenue_Hotel-Lisbon_Lisbon_District.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-01"
+  },
+  "browns-hotel-a-rocco-forte-hotel": {
+   "locationId": 188019,
+   "name": "BROWN'S HOTEL",
+   "rating": 4.8,
+   "reviewCount": 2695,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g186338-d188019-Reviews-Brown_s_Hotel-London_England.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "brunelleschi-hotel": {
    "locationId": 202988,
@@ -6084,6 +6120,18 @@
    "status": "OPEN",
    "fetched": "2026-12-01"
   },
+  "cliff-house-hotel-an-slh-hotel": {
+   "locationId": 264663,
+   "name": "CLIFF HOUSE HOTEL",
+   "rating": 4.5,
+   "reviewCount": 3721,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g315893-d264663-Reviews-Cliff_House_Hotel-Ardmore_County_Waterford.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "cliff-house-maine": {
    "locationId": 115516,
    "name": "Cliff House Maine",
@@ -7093,15 +7141,16 @@
    "fetched": "2026-12-01"
   },
   "daios-cove-crete": {
-   "locationId": 34064259,
-   "name": "Daios Cove",
-   "rating": 5.0,
-   "reviewCount": 3,
+   "locationId": 2176287,
+   "name": "DAIOS COVE",
+   "rating": 4.6,
+   "reviewCount": 3296,
    "ranking": null,
    "awards": [],
-   "url": "https://www.tripadvisor.com/Hotel_Review-g189414-d34064259-Reviews-Daios_Cove-Agios_Nikolaos_Lasithi_Prefecture.html?m=70260",
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g12862484-d2176287-Reviews-Daios_Cove-Vathi_Agios_Nikolaos_Lasithi_Prefecture_Crete.html",
    "status": "OPEN",
-   "fetched": "2026-11-27"
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "danieli-venezia-a-four-seasons-hotel": {
    "locationId": 194256,
@@ -8799,6 +8848,18 @@
    "ranking": null,
    "awards": [],
    "url": "https://www.tripadvisor.co.uk/Hotel_Review-g293995-d15215188-Reviews-Fairmont_Riyadh-Riyadh_Riyadh_Province.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "fairmont-royal-palm-marrakesh": {
+   "locationId": 5598827,
+   "name": "Fairmont Royal Palm Marrakech",
+   "rating": 4.7,
+   "reviewCount": 2610,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g293734-d5598827-Reviews-Fairmont_Royal_Palm_Marrakech-Marrakech_Marrakech_Safi.html",
    "status": "OPEN",
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
@@ -17532,15 +17593,16 @@
    "fetched": "2026-12-01"
   },
   "le-relais-bernard-loiseau": {
-   "locationId": 23270069,
-   "name": "Le Relais Bernard Loiseau",
-   "rating": 5.0,
-   "reviewCount": 6,
+   "locationId": 219785,
+   "name": "LE RELAIS BERNARD LOISEAU",
+   "rating": 4.6,
+   "reviewCount": 1512,
    "ranking": null,
    "awards": [],
-   "url": "https://www.tripadvisor.com/Hotel_Review-g187113-d23270069-Reviews-Le_Relais_Bernard_Loiseau-Saulieu_Cote_d_Or.html?m=70260",
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g187113-d219785-Reviews-Le_Relais_Bernard_Loiseau-Saulieu_Cote_d_Or_Bourgogne_Franche_Comte.html",
    "status": "OPEN",
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "le-royal-meridien-beach-resort-spa": {
    "locationId": 301584,
@@ -20999,15 +21061,16 @@
    "fetched": "2026-11-25"
   },
   "one-and-only-le-saint-geran": {
-   "locationId": 32788133,
-   "name": "One&Only Le Saint Geran",
-   "rating": 5.0,
-   "reviewCount": 6,
+   "locationId": 302524,
+   "name": "ONE&ONLY LE SAINT GÉRAN",
+   "rating": 4.8,
+   "reviewCount": 1956,
    "ranking": null,
    "awards": [],
-   "url": "https://www.tripadvisor.com/Hotel_Review-g298345-d32788133-Reviews-One&Only_Le_Saint_Geran-Pointe_de_Flacq_Flacq_District.html?m=70260",
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g298342-d302524-Reviews-One_Only_Le_Saint_Geran-Belle_Mare.html",
    "status": "OPEN",
-   "fetched": "2026-11-25"
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "one-and-only-mandarina": {
    "locationId": 19984651,
@@ -24143,6 +24206,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "roomers": {
+   "locationId": 1140656,
+   "name": "Roomers Frankfurt Central, Autograph Collection",
+   "rating": 4.2,
+   "reviewCount": 1345,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g187337-d1140656-Reviews-Roomers_Frankfurt_Central_Autograph_Collection-Frankfurt_Hesse.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "roomers-berlin-steinplatz-autograph-collection": {
    "locationId": 5252757,
    "name": "Roomers Berlin Steinplatz, Autograph Collection",
@@ -26930,6 +27005,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g1549809-d1549320-Reviews-Spicers_Sangoma_Retreat-Bowen_Mountain_Blue_Mountains.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "splendide-royal-lugano": {
+   "locationId": 240854,
+   "name": "HOTEL SPLENDIDE ROYAL",
+   "rating": 4.6,
+   "reviewCount": 1197,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g188095-d240854-Reviews-Hotel_Splendide_Royal-Lugano_Canton_of_Ticino_Swiss_Alps.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "splendido-belmond-portofino": {
    "locationId": 202957,
@@ -30207,6 +30294,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "the-parker-palm-springs": {
+   "locationId": 223072,
+   "name": "PARKER PALM SPRINGS",
+   "rating": 4.1,
+   "reviewCount": 2022,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g32847-d223072-Reviews-Parker_Palm_Springs-Palm_Springs_Greater_Palm_Springs_California.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "the-pavilions-phuket": {
    "locationId": 578956,
    "name": "The Pavilions Phuket",
@@ -31686,6 +31785,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g154992-d24054657-Reviews-The_Smith_Hotel-Kingston_Ontario.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-03"
+  },
+  "the-soho-hotel-firmdale-hotels": {
+   "locationId": 497689,
+   "name": "THE SOHO HOTEL",
+   "rating": 4.8,
+   "reviewCount": 1905,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g186338-d497689-Reviews-The_Soho_Hotel-London_England.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "the-spectator-hotel": {
    "locationId": 7183413,
@@ -35189,7 +35300,6 @@
   "ambiente-a-landscape-hotel": "2026-11-25",
   "anantara-quy-nhon-villas": "2026-12-03",
   "anantara-uluwatu-bali-resort": "2026-11-25",
-  "andaz-amsterdam-prinsengracht": "2026-11-29",
   "andaz-condesa-mexico-city": "2026-11-29",
   "andaz-macau": "2026-11-29",
   "andaz-pattaya-jomtien-beach-by-hyatt": "2026-11-25",
@@ -35241,7 +35351,6 @@
   "blackberry-mountain-tennessee": "2026-11-25",
   "blackbird-byron-bay": "2026-12-01",
   "bless-hotel-ibiza": "2026-12-03",
-  "bless-hotel-madrid": "2026-12-03",
   "boca-de-agua-bacalar": "2026-12-01",
   "boen-gard": "2026-12-01",
   "boheme-mykonos-town": "2026-12-01",
@@ -35259,7 +35368,6 @@
   "brach-paris-evok-collection": "2026-12-01",
   "bratus-hotel": "2026-12-01",
   "brick-hotel": "2026-12-01",
-  "browns-hotel-a-rocco-forte-hotel": "2026-11-25",
   "bulgari-hotel-beijing": "2026-11-25",
   "bulgari-hotel-london": "2026-11-25",
   "bulgari-hotel-paris": "2026-11-25",
@@ -35306,7 +35414,6 @@
   "citizen-house-hotel": "2026-12-01",
   "clayoquot-wilderness-lodge": "2026-11-25",
   "clayton-hotel-members-club-cherry-creek-denver": "2026-12-01",
-  "cliff-house-hotel-an-slh-hotel": "2026-12-02",
   "colon-guanahani-tenerife": "2026-11-25",
   "columns": "2026-12-01",
   "como-laucala-island-fiji": "2026-11-25",
@@ -35372,7 +35479,6 @@
   "esplanade-saarbrucken": "2026-12-01",
   "estancia-vik-jose-ignacio": "2026-11-29",
   "etereo-auberge-riviera-maya": "2026-11-25",
-  "fairmont-royal-palm-marrakesh": "2026-12-03",
   "family-nature-resort-moar-gut": "2026-11-25",
   "fasano-las-piedras-punta-del-este": "2026-12-01",
   "finca-la-donaira": "2026-12-01",
@@ -35717,7 +35823,6 @@
   "ritz-carlton-masai-mara": "2026-11-25",
   "rock-house-turks-caicos": "2026-11-25",
   "rockliffe-hall": "2026-12-03",
-  "roomers": "2026-12-03",
   "roset-hotel-residence": "2026-12-02",
   "rosewood-guangzhou": "2026-11-25",
   "rosewood-le-guanahani-st-barth": "2026-11-25",
@@ -35778,7 +35883,6 @@
   "southall-farm-and-inn": "2026-12-01",
   "spa-and-golf-hotel-weimarer-land": "2026-11-25",
   "spa-resort-bachmair-weiach": "2026-12-02",
-  "splendide-royal-lugano": "2026-12-03",
   "st-regis-aspen": "2026-11-25",
   "st-regis-bahia-beach-puerto-rico": "2026-11-25",
   "st-regis-costa-mujeres": "2026-11-25",
@@ -35860,7 +35964,6 @@
   "the-oberoi-vindhyavilas-wildlife-resort-bandhavgarh": "2026-12-01",
   "the-old-rectory": "2026-12-03",
   "the-opposite-house-beijing": "2026-11-27",
-  "the-parker-palm-springs": "2026-12-03",
   "the-point": "2026-12-03",
   "the-potlatch-club-boutique-hotel": "2026-12-01",
   "the-queensberry-hotel": "2026-12-03",
@@ -35872,7 +35975,6 @@
   "the-sandpiper": "2026-12-03",
   "the-siam-bangkok": "2026-11-25",
   "the-singular-santiago": "2026-12-03",
-  "the-soho-hotel-firmdale-hotels": "2026-12-03",
   "the-st-regis-al-mouj-muscat-resort": "2026-12-02",
   "the-standard-huruvalhi-maldives": "2026-12-03",
   "the-stavrand-russian-river-valley": "2026-12-03",

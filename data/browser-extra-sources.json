@@ -56,6 +56,25 @@
    "checked": "2026-12-04"
   }
  ],
+ "andaz-tokyo": [
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/japan/tokyo/andaz-tokyo-toranomon-hills",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.3,
+   "scale": 10,
+   "reviews": 190,
+   "url": "https://www.booking.com/hotel/jp/andaz-tokyo.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
  "azuma-farm-koiwai": [
   {
    "source": "Travel + Leisure",
@@ -82,6 +101,16 @@
    "url": "https://www.cntraveler.com/hotels/shizukuishi/azuma-farm-koiwai",
    "checked": "2026-12-04",
    "type": "critic"
+  }
+ ],
+ "barcelo-corralejo-bay-fuerteventura": [
+  {
+   "source": "Expedia",
+   "score": 9,
+   "scale": 10,
+   "reviews": 546,
+   "url": "https://www.expedia.co.uk/La-Oliva-Hotels-Barcelo-Corralejo-Bay-Adults-Only.h1773428.Hotel-Information",
+   "checked": "2026-12-04"
   }
  ],
  "beckerwyc-house": [
@@ -221,6 +250,35 @@
    "url": "https://www.forbestravelguide.com/hotels/jamaica-jamaica/eclipse-at-half-moon",
    "checked": "2026-12-04",
    "type": "critic"
+  }
+ ],
+ "emiliano-sao-paulo": [
+  {
+   "source": "The Telegraph",
+   "score": 9,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/south-america/brazil/sao-paulo/hotels/hotel-emiliano/",
+   "checked": "2026-12-04",
+   "byline": "Georgia Grimond",
+   "type": "critic"
+  },
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/sao-paulo/emiliano-sao-paulo",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 8.8,
+   "scale": 10,
+   "reviews": 160,
+   "url": "https://www.booking.com/hotel/br/emiliano.en-gb.html",
+   "checked": "2026-12-04"
   }
  ],
  "es-saadi-marrakech-resort-palace": [
@@ -864,6 +922,26 @@
    "checked": "2026-12-04"
   }
  ],
+ "regent-porto-montenegro": [
+  {
+   "source": "Expedia",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 227,
+   "url": "https://www.expedia.co.uk/Tivat-Hotels-Regent-Porto-Montenegro.h8206933.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "The Telegraph",
+   "score": 9,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/europe/montenegro/hotels/regent-porto-montenegro-hotel/",
+   "checked": "2026-12-04",
+   "byline": "Jane Foster",
+   "type": "critic"
+  }
+ ],
  "roca-nivaria-gh-tenerife": [
   {
    "source": "The Telegraph",
@@ -923,6 +1001,43 @@
    "checked": "2026-12-04"
   }
  ],
+ "six-senses-uluwatu": [
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/badung/six-senses-uluwatu",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "The Telegraph",
+   "score": 7,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/asia/indonesia/bali/hotels/six-senses-uluwatu-hotel/",
+   "checked": "2026-12-04",
+   "byline": "Narina Exelby",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 8.3,
+   "scale": 10,
+   "reviews": 108,
+   "url": "https://www.booking.com/hotel/id/six-senses-uluwatu.en-gb.html",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Expedia",
+   "score": 8.6,
+   "scale": 10,
+   "reviews": 102,
+   "url": "https://www.expedia.co.uk/Pecatu-Hotels-Six-Senses-Uluwatu.h23617666.Hotel-Information",
+   "checked": "2026-12-04"
+  }
+ ],
  "skyra-retreat": [
   {
    "source": "Condé Nast Traveller",
@@ -939,6 +1054,33 @@
    "scale": 10,
    "reviews": 60,
    "url": "https://www.expedia.com.sg/Rovaniemi-Hotels-Skyra-Retreat.h134397693.Hotel-Information",
+   "checked": "2026-12-04"
+  }
+ ],
+ "sofitel-baru-cartagena-beach-resort": [
+  {
+   "source": "Expedia",
+   "score": 9.6,
+   "scale": 10,
+   "reviews": 855,
+   "url": "https://www.expedia.co.uk/Cartagena-Hotels-Sofitel-Baru-Cartagena.h69863299.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/isla-baru/sofitel-baru-calablanca",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.1,
+   "scale": 10,
+   "reviews": 825,
+   "url": "https://www.booking.com/hotel/co/sofitel-baru-calablanca.en-gb.html",
    "checked": "2026-12-04"
   }
  ],
