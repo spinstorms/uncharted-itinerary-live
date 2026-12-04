@@ -13248,6 +13248,18 @@
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
   },
+  "golden-rock-resort": {
+   "locationId": 23647056,
+   "name": "Golden Rock Dive And Nature Resort",
+   "rating": 4.8,
+   "reviewCount": 140,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g12673493-d23647056-Reviews-Golden_Rock_Dive_And_Nature_Resort-Oranjestad_St_Eustatius.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "golden-well-hotel-prague": {
    "locationId": 277304,
    "name": "GOLDEN WELL HOTEL",
@@ -14000,6 +14012,18 @@
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
   },
+  "guild-house-philadelphia": {
+   "locationId": 24843825,
+   "name": "GUILD HOUSE HOTEL",
+   "rating": 4.5,
+   "reviewCount": 34,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g60795-d24843825-Reviews-Guild_House_Hotel-Philadelphia_Pennsylvania.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "gut-steinbach-hotel-chalets-spa": {
    "locationId": 654844,
    "name": "Relais & Chateaux Gut Steinbach Hotel Und Chalets",
@@ -14426,6 +14450,18 @@
    "ranking": null,
    "awards": [],
    "url": "https://www.tripadvisor.co.uk/Hotel_Review-g12559418-d3511538-Reviews-Hemingways_Nairobi-Karen_Nairobi.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "hemingways-ol-seki-mara-camp": {
+   "locationId": 630606,
+   "name": "HEMINGWAYS OL SEKI MARA",
+   "rating": 4.9,
+   "reviewCount": 504,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g294209-d630606-Reviews-Hemingways_Ol_Seki_Mara-Maasai_Mara_National_Reserve_Rift_Valley_Province.html",
    "status": "OPEN",
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
@@ -16251,6 +16287,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g662290-d14960082-Reviews-Hotel_Lava_Beach-Puerto_Del_Carmen_Tias.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "hotel-le-coucou": {
+   "locationId": 19067601,
+   "name": "HOTEL LE COUCOU MÉRIBEL",
+   "rating": 4.3,
+   "reviewCount": 59,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g580182-d19067601-Reviews-Hotel_Le_Coucou_Meribel-Meribel_Les_Allues_Savoie_Auvergne_Rhone_Alpes.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "hotel-le-temple-borobudur": {
    "locationId": 21506249,
@@ -19751,6 +19799,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "kokomo-private-island-fiji": {
+   "locationId": 12791926,
+   "name": "KOKOMO PRIVATE ISLAND FIJI",
+   "rating": 4.9,
+   "reviewCount": 76,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g12973636-d12791926-Reviews-Kokomo_Private_Island_Fiji-Yaukuvelevu_Island_Kadavu_Archipelago.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "kona-village-rosewood": {
    "locationId": 25279867,
    "name": "Kona Village, A Rosewood Resort",
@@ -19804,6 +19864,18 @@
    "ranking": null,
    "awards": [],
    "url": "https://www.tripadvisor.co.uk/Hotel_Review-g23643187-d23403316-Reviews-Kuda_Villingili_Resort_Maldives-Viligilimathidhahuraa.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "kudadoo-maldives": {
+   "locationId": 15213304,
+   "name": "Kudadoo Maldives Private Island by Hurawalhi",
+   "rating": 5,
+   "reviewCount": 320,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g23885297-d15213304-Reviews-Kudadoo_Maldives_Private_Island_by_Hurawalhi-Kudadhoo.html",
    "status": "OPEN",
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
@@ -21224,6 +21296,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g187262-d4221613-Reviews-Le_K2_Palace-Courchevel_Savoie.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "le-kaila": {
+   "locationId": 3823905,
+   "name": "LE KAÏLA",
+   "rating": 4.4,
+   "reviewCount": 136,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g580182-d3823905-Reviews-Le_Kaila-Meribel_Les_Allues_Savoie_Auvergne_Rhone_Alpes.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "le-mas-de-peint": {
    "locationId": 235898,
@@ -28286,6 +28370,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "rakkojae-seoul-main-hanok": {
+   "locationId": 1500586,
+   "name": "Rakkojae Seoul Bukchon Hanok Village",
+   "rating": 4.7,
+   "reviewCount": 198,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g294197-d1500586-Reviews-Rakkojae_Seoul_Bukchon_Hanok_Village-Seoul.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "rambagh-palace-jaipur": {
    "locationId": 302157,
    "name": "RAMBAGH PALACE",
@@ -29441,6 +29537,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "rosewood-mandarina": {
+   "locationId": 28150550,
+   "name": "ROSEWOOD MANDARINA",
+   "rating": 4.4,
+   "reviewCount": 40,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g20172182-d28150550-Reviews-Rosewood_Mandarina-Monteon_Pacific_Coast.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "rosewood-mansion-on-turtle-creek": {
    "locationId": 98726,
    "name": "THE MANSION ON TURTLE CREEK",
@@ -29696,6 +29804,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g187479-d12619261-Reviews-Royal_Hideaway_Corales_Suites-Tenerife_Canary_Islands.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "royal-malewane-south-africa": {
+   "locationId": 472197,
+   "name": "ROYAL MALEWANE",
+   "rating": 4.9,
+   "reviewCount": 334,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g312618-d472197-Reviews-Royal_Malewane-Kruger_National_Park.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "royal-mansour-casablanca": {
    "locationId": 302633,
@@ -33336,6 +33456,18 @@
    "status": "OPEN",
    "fetched": "2026-12-01"
   },
+  "teranka-formentera": {
+   "locationId": 24086837,
+   "name": "TERANKA",
+   "rating": 4.8,
+   "reviewCount": 116,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g1188762-d24086837-Reviews-Teranka-Es_Calo_Formentera_Balearic_Islands.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "terra-dominicata": {
    "locationId": 14142729,
    "name": "Terra Dominicata",
@@ -36114,6 +36246,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "the-oberoi-rajgarh-palace-khajuraho": {
+   "locationId": 33871728,
+   "name": "THE OBEROI RAJGARH PALACE",
+   "rating": 4.9,
+   "reviewCount": 87,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g297647-d33871728-Reviews-The_Oberoi_Rajgarh_Palace-Khajuraho_Chhatarpur_District_Madhya_Pradesh.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "the-oberoi-rajvilas": {
    "locationId": 302892,
    "name": "The Oberoi Rajvilas",
@@ -37657,15 +37801,16 @@
    "source": "browser (Tripadvisor listing via Google result)"
   },
   "the-sanya-edition": {
-   "locationId": 16661130,
-   "name": "The SPA At The Sanya Edition",
-   "rating": 5.0,
-   "reviewCount": 17,
+   "locationId": 11804569,
+   "name": "THE SANYA EDITION",
+   "rating": 5,
+   "reviewCount": 18272,
    "ranking": null,
    "awards": [],
-   "url": "https://www.tripadvisor.com/Hotel_Review-g297427-d16661130-Reviews-The_SPA_At_The_Sanya_Edition-Sanya_Hainan.html?m=70260",
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g297427-d11804569-Reviews-The_Sanya_EDITION-Sanya_Hainan.html",
    "status": "OPEN",
-   "fetched": "2026-11-29"
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "the-sarojin": {
    "locationId": 616527,
@@ -38521,6 +38666,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g294195-d32722468-Reviews-The_Telegraph_Hotel-Tbilisi.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "the-temple-house-chengdu": {
+   "locationId": 7206943,
+   "name": "UPPER HOUSE CHENGDU",
+   "rating": 5,
+   "reviewCount": 3996,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g297463-d7206943-Reviews-Upper_House_Chengdu-Chengdu_Sichuan.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "the-tennessean-hotel": {
    "locationId": 12072386,
@@ -42306,17 +42463,14 @@
   "fuchun-resort-hotel-fuyang": "2026-12-03",
   "fufu-tokyo-ginza": "2026-12-01",
   "genieerhotel-bergergut": "2026-12-01",
-  "golden-rock-resort": "2026-12-01",
   "goto-retreat-by-onko-chishin": "2026-12-01",
   "grand-luxxe-residence-club-beach": "2026-12-03",
   "grand-park-hotel-rovinj-by-maistra-collection": "2026-12-01",
   "grand-velas-boutique-los-cabos": "2026-11-25",
   "grau-roig-andorra": "2026-12-01",
-  "guild-house-philadelphia": "2026-12-01",
   "hacienda-vison-hotel": "2026-12-01",
   "hakone-gora-karaku": "2026-12-01",
   "heights-melasti-bali": "2026-11-25",
-  "hemingways-ol-seki-mara-camp": "2026-12-01",
   "hilton-frankfurt-gravenbruch": "2026-12-03",
   "hitotsu-notojima": "2026-12-01",
   "hotel-albatross": "2026-11-29",
@@ -42329,7 +42483,6 @@
   "hotel-flora": "2026-12-01",
   "hotel-furstenhof-leipzig": "2026-12-03",
   "hotel-henrietta": "2026-12-01",
-  "hotel-le-coucou": "2026-12-02",
   "hotel-petit-bois": "2026-12-01",
   "hotel-restaurant-origines-par-adrien-descouls": "2026-12-01",
   "hotel-sevilla": "2026-12-01",
@@ -42346,11 +42499,8 @@
   "kin-house-wiltshire": "2026-11-25",
   "kinugawa-keisui": "2026-12-03",
   "kofuyuden-beniya": "2026-12-01",
-  "kokomo-private-island-fiji": "2026-11-25",
-  "kudadoo-maldives": "2026-11-25",
   "la-reserve-knokke-heist": "2026-12-01",
   "le-k2-chogori": "2026-11-25",
-  "le-kaila": "2026-12-01",
   "le-martin-boutique-hotel": "2026-12-03",
   "le-mas-barossa": "2026-12-03",
   "le-petit-nice": "2026-12-03",
@@ -42381,14 +42531,11 @@
   "quercus": "2026-12-01",
   "raffles-at-galaxy-macau": "2026-12-03",
   "raffles-maldives-meradhoo": "2026-11-25",
-  "rakkojae-seoul-main-hanok": "2026-12-02",
   "regency-house-belfast": "2026-12-03",
   "relais-de-la-poste": "2026-12-01",
   "riad-dar-al-dall-this-time-tomorrow-in-marrakech": "2026-12-03",
   "rissai-valley-a-ritz-carlton-reserve": "2026-11-25",
   "ritz-carlton-masai-mara": "2026-11-25",
-  "rosewood-mandarina": "2026-11-25",
-  "royal-malewane-south-africa": "2026-11-25",
   "sal-salis-ningaloo-reef-safari-camp": "2026-12-02",
   "sani-resort": "2026-11-27",
   "sasaab": "2026-12-02",
@@ -42421,7 +42568,6 @@
   "stary-niedzwiedz": "2026-12-01",
   "sussurro": "2026-12-03",
   "tenir-eco-hotel-shymbulak-mountain-resort": "2026-12-03",
-  "teranka-formentera": "2026-12-01",
   "the-andros-boutique-hotel": "2026-12-03",
   "the-blonde-hedgehog": "2026-12-03",
   "the-breakers": "2026-11-25",
@@ -42439,7 +42585,6 @@
   "the-marlborough-boutique-hotel-vineyard": "2026-12-02",
   "the-middle-house-shanghai": "2026-11-27",
   "the-munro-boutique-hotel": "2026-12-03",
-  "the-oberoi-rajgarh-palace-khajuraho": "2026-12-03",
   "the-oberoi-vindhyavilas-wildlife-resort-bandhavgarh": "2026-12-01",
   "the-opposite-house-beijing": "2026-11-27",
   "the-point": "2026-12-03",
@@ -42449,7 +42594,6 @@
   "the-royal-madikwe-luxury-safari-villas": "2026-12-02",
   "the-singular-santiago": "2026-12-03",
   "the-stavrand-russian-river-valley": "2026-12-03",
-  "the-temple-house-chengdu": "2026-11-27",
   "tillingham-winery": "2026-12-01",
   "tower-at-the-boca-raton": "2026-12-03",
   "tsuruko": "2026-12-01",
