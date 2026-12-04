@@ -1738,6 +1738,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "andaz-delhi-by-hyatt": {
+   "locationId": 11926258,
+   "name": "ANDAZ DELHI",
+   "rating": 4.7,
+   "reviewCount": 6947,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g304551-d11926258-Reviews-Andaz_Delhi-New_Delhi_National_Capital_Territory_of_Delhi.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "andaz-doha": {
    "locationId": 24994790,
    "name": "Andaz Doha, By Hyatt",
@@ -4647,15 +4659,16 @@
    "fetched": "2026-12-01"
   },
   "casa-de-campo-resort-villas": {
-   "locationId": 34216673,
-   "name": "Casa de Campo Resort and Villas",
-   "rating": 5.0,
-   "reviewCount": 1,
+   "locationId": 149217,
+   "name": "Casa de Campo Resort & Villas",
+   "rating": 4.8,
+   "reviewCount": 9770,
    "ranking": null,
    "awards": [],
-   "url": "https://www.tripadvisor.com/Hotel_Review-g147292-d34216673-Reviews-Casa_de_Campo_Resort_and_Villas-La_Romana_La_Romana_Province.html?m=70260",
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g147292-d149217-Reviews-Casa_de_Campo_Resort_Villas-La_Romana_La_Romana_Province_Dominican_Republic.html",
    "status": "OPEN",
-   "fetched": "2026-11-25"
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "casa-de-sao-lourenco": {
    "locationId": 15230968,
@@ -5691,6 +5704,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g297476-d27132782-Reviews-Cinco_Quintas_Hotel_Boutique_By_Soho-Cartagena_Cartagena_District.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-01"
+  },
+  "ciragan-palace-kempinski": {
+   "locationId": 294616,
+   "name": "Ciragan Palace Kempinski Istanbul",
+   "rating": 4.6,
+   "reviewCount": 2899,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g293974-d294616-Reviews-Ciragan_Palace_Kempinski_Istanbul-Istanbul.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "cirqa-by-andean": {
    "locationId": 17782922,
@@ -7887,6 +7912,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "excellence-el-carmen": {
+   "locationId": 8709413,
+   "name": "Excellence Carmen Punta Cana",
+   "rating": 4.5,
+   "reviewCount": 13505,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g3200043-d8709413-Reviews-Excellence_Carmen_Punta_Cana-Uvero_Alto_Punta_Cana_La_Altagracia_Province_Dominican_R.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "excellence-oyster-bay": {
    "locationId": 12605999,
    "name": "Excellence Oyster Bay",
@@ -8271,6 +8308,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g308272-d303020-Reviews-Fairmont_Peace_Hotel-Shanghai_Shanghai_Region.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-03"
+  },
+  "fairmont-riyadh": {
+   "locationId": 15215188,
+   "name": "FAIRMONT RIYADH",
+   "rating": 4.7,
+   "reviewCount": 248,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g293995-d15215188-Reviews-Fairmont_Riyadh-Riyadh_Riyadh_Province.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "fairmont-royal-york": {
    "locationId": 155495,
@@ -9132,6 +9181,18 @@
    "status": "OPEN",
    "fetched": "2026-11-29"
   },
+  "four-seasons-hotel-jakarta": {
+   "locationId": 10447589,
+   "name": "FOUR SEASONS HOTEL JAKARTA",
+   "rating": 4.7,
+   "reviewCount": 1014,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g294229-d10447589-Reviews-Four_Seasons_Hotel_Jakarta-Jakarta_Java.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "four-seasons-hotel-kuala-lumpur": {
    "locationId": 13424907,
    "name": "Four Seasons Hotel Kuala Lumpur",
@@ -9362,6 +9423,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g189158-d229311-Reviews-Four_Seasons_Hotel_Ritz_Lisbon-Lisbon_Lisbon_District.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "four-seasons-hotel-riyadh": {
+   "locationId": 301878,
+   "name": "Four Seasons Hotel Riyadh At Kingdom Center",
+   "rating": 4.5,
+   "reviewCount": 688,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g293995-d301878-Reviews-Four_Seasons_Hotel_Riyadh_At_Kingdom_Center-Riyadh_Riyadh_Province.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "four-seasons-hotel-san-francisco-at-embarcadero": {
    "locationId": 81126,
@@ -10122,6 +10195,18 @@
    "status": "OPEN",
    "fetched": "2026-12-01"
   },
+  "galaxy-hotel": {
+   "locationId": 2066995,
+   "name": "GALAXY HOTEL",
+   "rating": 4.7,
+   "reviewCount": 4931,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g664891-d2066995-Reviews-Galaxy_Hotel-Macao.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "galley-bay-resort-antigua": {
    "locationId": 150079,
    "name": "Galley Bay Resort & Spa",
@@ -10805,15 +10890,16 @@
    "fetched": "2026-12-01"
   },
   "grand-hyatt-seoul": {
-   "locationId": 23629666,
-   "name": "Grand Hyatt Seoul",
-   "rating": 5.0,
-   "reviewCount": 3,
+   "locationId": 306115,
+   "name": "GRAND HYATT SEOUL HOTEL",
+   "rating": 4.6,
+   "reviewCount": 3999,
    "ranking": null,
    "awards": [],
-   "url": "https://www.tripadvisor.com/Hotel_Review-g294197-d23629666-Reviews-Grand_Hyatt_Seoul-Seoul.html?m=70260",
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g294197-d306115-Reviews-Grand_Hyatt_Seoul_Hotel-Seoul.html",
    "status": "OPEN",
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "grand-lisboa-palace-macau": {
    "locationId": 23595022,
@@ -13136,6 +13222,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g3177245-d1167397-Reviews-Hotel_Tugu_Lombok-Tanjung_Lombok.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-01"
+  },
+  "hotel-unique": {
+   "locationId": 301633,
+   "name": "HOTEL UNIQUE",
+   "rating": 4.7,
+   "reviewCount": 1656,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g303631-d301633-Reviews-Hotel_Unique-Sao_Paulo_State_of_Sao_Paulo.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "hotel-van-cleef": {
    "locationId": 8546034,
@@ -20416,6 +20514,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "paradise-city": {
+   "locationId": 12300162,
+   "name": "PARADISE CITY",
+   "rating": 4.5,
+   "reviewCount": 347,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g297889-d12300162-Reviews-Paradise_City-Incheon.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "paradise-cove-boutique-hotel": {
    "locationId": 316741,
    "name": "Paradise Cove Boutique Hotel",
@@ -22023,6 +22133,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "rambagh-palace-jaipur": {
+   "locationId": 302157,
+   "name": "RAMBAGH PALACE",
+   "rating": 4.9,
+   "reviewCount": 8217,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g304555-d302157-Reviews-Rambagh_Palace-Jaipur_Jaipur_District_Rajasthan.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "ran-baas-the-palace": {
    "locationId": 33028376,
    "name": "Ran Baas The Palace",
@@ -22507,6 +22629,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "riu-gran-canaria": {
+   "locationId": 530762,
+   "name": "HOTEL RIU GRAN CANARIA",
+   "rating": 4.4,
+   "reviewCount": 6476,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g230095-d530762-Reviews-Hotel_Riu_Gran_Canaria-Maspalomas_San_Bartolome_de_Tirajana_Gran_Canaria_Canary_Islands.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "riu-palace-jandia-fuerteventura": {
    "locationId": 499976,
    "name": "Hotel Riu Palace Jandia",
@@ -22891,6 +23025,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g60958-d115674-Reviews-Rosewood_Inn_of_the_Anasazi-Santa_Fe_New_Mexico.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-29"
+  },
+  "rosewood-jeddah-hotel": {
+   "locationId": 574455,
+   "name": "ROSEWOOD JEDDAH",
+   "rating": 4.5,
+   "reviewCount": 521,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g295419-d574455-Reviews-Rosewood_Jeddah-Jeddah_Makkah_Province.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "rosewood-kauri-cliffs": {
    "locationId": 304269,
@@ -25027,6 +25173,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "sofitel-legend-old-cataract-aswan": {
+   "locationId": 299631,
+   "name": "OLD CATARACT ASWAN",
+   "rating": 4.7,
+   "reviewCount": 4198,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g294204-d299631-Reviews-Old_Cataract_Aswan-Aswan_Aswan_Governorate_Nile_River_Valley.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "sofitel-legend-santa-clara-cartagena": {
    "locationId": 275130,
    "name": "Sofitel Legend Santa Clara Cartagena",
@@ -25919,6 +26077,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "taj-holiday-village-resort-and-spa-goa": {
+   "locationId": 304835,
+   "name": "Taj Holiday Village Resort & Spa, Goa",
+   "rating": 4.5,
+   "reviewCount": 4883,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g1165042-d304835-Reviews-Taj_Holiday_Village_Resort_Spa_Goa-Sinquerim_North_Goa_District_Goa.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "taj-lake-palace-udaipur": {
    "locationId": 302377,
    "name": "Taj Lake Palace, Udaipur",
@@ -25973,6 +26143,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g304554-d13005940-Reviews-Taj_Mahal_Tower_Mumbai-Mumbai_Maharashtra.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-03"
+  },
+  "taj-palace-new-delhi": {
+   "locationId": 302181,
+   "name": "TAJ PALACE",
+   "rating": 4.7,
+   "reviewCount": 9769,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g304551-d302181-Reviews-Taj_Palace-New_Delhi_National_Capital_Territory_of_Delhi.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "taj-rishikesh-resort-spa-uttarakhand": {
    "locationId": 16907568,
@@ -27748,6 +27930,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "the-leela-palace-bengaluru-garden-city-s-only-modern-palace-hotel": {
+   "locationId": 302480,
+   "name": "THE LEELA PALACE BENGALURU",
+   "rating": 4.8,
+   "reviewCount": 6873,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g297628-d302480-Reviews-The_Leela_Palace_Bengaluru-Bengaluru_Bangalore_District_Karnataka.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "the-leela-palace-bengaluru-garden-citys": {
    "locationId": 302480,
    "name": "The Leela Palace Bengaluru",
@@ -28297,6 +28491,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g297628-d304212-Reviews-The_Oberoi_Bengaluru-Bengaluru_Bangalore_District.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "the-oberoi-grand-kolkata": {
+   "locationId": 302191,
+   "name": "THE OBEROI GRAND",
+   "rating": 4.8,
+   "reviewCount": 4670,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g304558-d302191-Reviews-The_Oberoi_Grand-Kolkata_Calcutta_Kolkata_District_West_Bengal.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "the-oberoi-gurgaon": {
    "locationId": 1957763,
@@ -29762,6 +29968,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "the-savoy-london": {
+   "locationId": 187686,
+   "name": "THE SAVOY",
+   "rating": 4.7,
+   "reviewCount": 8001,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g186338-d187686-Reviews-The_Savoy-London_England.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "the-sea-ranch-lodge": {
    "locationId": 115974,
    "name": "The Sea Ranch Lodge",
@@ -30400,6 +30618,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "the-stanley-hotel-estes-park": {
+   "locationId": 83189,
+   "name": "STANLEY HOTEL",
+   "rating": 3.6,
+   "reviewCount": 4035,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g60945-d83189-Reviews-Stanley_Hotel-Estes_Park_Colorado.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "the-state-hermitage-museum-official-hotel": {
    "locationId": 4450452,
    "name": "The State Hermitage Museum Official Hotel",
@@ -30478,15 +30708,16 @@
    "fetched": "2026-11-25"
   },
   "the-taj-mahal-palace-mumbai": {
-   "locationId": 33003367,
-   "name": "The Taj Mahal Palace, Mumbai",
-   "rating": 5.0,
-   "reviewCount": 1,
+   "locationId": 302179,
+   "name": "THE TAJ MAHAL PALACE, MUMBAI",
+   "rating": 4.7,
+   "reviewCount": 11731,
    "ranking": null,
    "awards": [],
-   "url": "https://www.tripadvisor.com/Hotel_Review-g304554-d33003367-Reviews-The_Taj_Mahal_Palace_Mumbai-Mumbai_Maharashtra.html?m=70260",
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g304554-d302179-Reviews-The_Taj_Mahal_Palace_Mumbai-Mumbai_Maharashtra.html",
    "status": "OPEN",
-   "fetched": "2026-11-25"
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "the-tampa-edition": {
    "locationId": 24042856,
@@ -31455,6 +31686,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g150800-d24075835-Reviews-Uma_Casa-Mexico_City_Central_Mexico_and_Gulf_Coast.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-01"
+  },
+  "umaid-bhawan-palace-jodhpur": {
+   "locationId": 317623,
+   "name": "UMAID BHAWAN PALACE",
+   "rating": 4.9,
+   "reviewCount": 3331,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g297668-d317623-Reviews-Umaid_Bhawan_Palace-Jodhpur_Jodhpur_District_Rajasthan.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "umi-hotel": {
    "locationId": 12619883,
@@ -33223,7 +33466,6 @@
   "andaz-amsterdam-prinsengracht": "2026-11-29",
   "andaz-bali-by-hyatt": "2026-11-25",
   "andaz-condesa-mexico-city": "2026-11-29",
-  "andaz-delhi-by-hyatt": "2026-11-25",
   "andaz-macau": "2026-11-29",
   "andaz-munich-schwabinger-tor": "2026-11-29",
   "andaz-pattaya-jomtien-beach-by-hyatt": "2026-11-25",
@@ -33355,7 +33597,6 @@
   "cheval-old-town-chambers": "2026-12-02",
   "chileno-bay-auberge-cabo": "2026-11-25",
   "chiva-som-hua-hin": "2026-12-01",
-  "ciragan-palace-kempinski": "2026-11-25",
   "citizen-house-hotel": "2026-12-01",
   "clayoquot-wilderness-lodge": "2026-11-25",
   "clayton-hotel-members-club-cherry-creek-denver": "2026-12-01",
@@ -33436,11 +33677,9 @@
   "esplanade-saarbrucken": "2026-12-01",
   "estancia-vik-jose-ignacio": "2026-11-29",
   "etereo-auberge-riviera-maya": "2026-11-25",
-  "excellence-el-carmen": "2026-11-25",
   "faena-hotel-miami-beach": "2026-11-25",
   "fairmont-austin-gold-experience": "2026-12-01",
   "fairmont-chateau-laurier-gold-experience": "2026-12-01",
-  "fairmont-riyadh": "2026-12-02",
   "fairmont-royal-palm-marrakesh": "2026-12-03",
   "fairmont-washington-dc-gold-experience": "2026-12-01",
   "family-nature-resort-moar-gut": "2026-11-25",
@@ -33452,10 +33691,8 @@
   "four-seasons-cartagena": "2026-12-01",
   "four-seasons-costa-palmas": "2026-11-25",
   "four-seasons-hotel-bogota": "2026-12-01",
-  "four-seasons-hotel-jakarta": "2026-11-25",
   "four-seasons-hotel-macao": "2026-11-29",
   "four-seasons-hotel-new-york": "2026-11-25",
-  "four-seasons-hotel-riyadh": "2026-11-29",
   "four-seasons-peninsula-papagayo": "2026-11-25",
   "four-seasons-resort-koh-samui": "2026-12-01",
   "four-seasons-whistler": "2026-11-25",
@@ -33466,7 +33703,6 @@
   "fugaku-gunjo": "2026-12-01",
   "gaia-riverlodge": "2026-11-25",
   "gajoen": "2026-11-25",
-  "galaxy-hotel": "2026-12-03",
   "gardena-grodnerhof-hotel-spa": "2026-12-01",
   "garrya-mu-cang-chai": "2026-12-01",
   "genieer-romantikhotel-das-schiff": "2026-12-01",
@@ -33608,7 +33844,6 @@
   "hotel-swexan": "2026-12-03",
   "hotel-twentyseven-amsterdam": "2026-12-01",
   "hotel-union-ye": "2026-12-01",
-  "hotel-unique": "2026-11-25",
   "hotel-vier-jahreszeiten-kempinski": "2026-12-03",
   "hotel-villa-favorita-adults-only": "2026-12-03",
   "hotel-villa-sorgenfrei-restaurant-atelier-sanssouci": "2026-12-03",
@@ -33804,7 +34039,6 @@
   "palladium-hotel-mykonos": "2026-12-01",
   "palm-house": "2026-12-03",
   "paradero-todos-santos-exclusive-experiences": "2026-12-03",
-  "paradise-city": "2026-12-03",
   "paradisus-gran-canaria": "2026-11-25",
   "paradisus-salinas-lanzarote": "2026-11-25",
   "park-hyatt-beaver-creek-resort-and-spa-vail-valley": "2026-11-29",
@@ -33840,7 +34074,6 @@
   "raffles-at-galaxy-macau": "2026-12-03",
   "raffles-maldives-meradhoo": "2026-11-25",
   "rakkojae-seoul-main-hanok": "2026-12-02",
-  "rambagh-palace-jaipur": "2026-11-25",
   "regency-house-belfast": "2026-12-03",
   "regent-porto-montenegro": "2026-12-03",
   "relais-de-la-poste": "2026-12-01",
@@ -33854,7 +34087,6 @@
   "rissai-valley-a-ritz-carlton-reserve": "2026-11-25",
   "ritz-carlton-masai-mara": "2026-11-25",
   "riu-arecas-tenerife": "2026-11-25",
-  "riu-gran-canaria": "2026-11-25",
   "riu-palace-maspalomas-gran-canaria": "2026-11-25",
   "roca-nivaria-gh-tenerife": "2026-11-25",
   "rocco-forte-charles-hotel": "2026-11-25",
@@ -33863,7 +34095,6 @@
   "roomers": "2026-12-03",
   "roset-hotel-residence": "2026-12-02",
   "rosewood-guangzhou": "2026-11-25",
-  "rosewood-jeddah-hotel": "2026-12-03",
   "rosewood-le-guanahani-st-barth": "2026-11-25",
   "rosewood-mandarina": "2026-11-25",
   "rosewood-mansion-on-turtle-creek": "2026-11-29",
@@ -33916,7 +34147,6 @@
   "so": "2026-12-03",
   "so-berlin-das-stue": "2026-12-03",
   "sofitel-baru-cartagena-beach-resort": "2026-11-29",
-  "sofitel-legend-old-cataract-aswan": "2026-11-25",
   "sofitel-legend-peoples-grand-hotel-xi-an": "2026-12-01",
   "soho-house-amsterdam": "2026-12-01",
   "soho-house-holloway": "2026-12-01",
@@ -33956,9 +34186,7 @@
   "swissotel-krasnye-holmy": "2026-12-03",
   "taj-51-buckingham-gate-suites-and-residences": "2026-12-03",
   "taj-cape-town-south-africa": "2026-11-25",
-  "taj-holiday-village-resort-and-spa-goa": "2026-12-03",
   "taj-nadesar-palace-varanasi": "2026-12-03",
-  "taj-palace-new-delhi": "2026-12-03",
   "tenir-eco-hotel-shymbulak-mountain-resort": "2026-12-03",
   "teranka-formentera": "2026-12-01",
   "thanda-safari-lodge": "2026-12-03",
@@ -33999,7 +34227,6 @@
   "the-kumaon": "2026-11-25",
   "the-lana-dorchester-dubai": "2026-11-25",
   "the-largo": "2026-12-03",
-  "the-leela-palace-bengaluru-garden-city-s-only-modern-palace-hotel": "2026-12-03",
   "the-library-samui": "2026-11-25",
   "the-lincoln-hotel": "2026-12-03",
   "the-lindis-ahuriri": "2026-11-25",
@@ -34022,7 +34249,6 @@
   "the-oberoi-beach-resort-bali": "2026-11-25",
   "the-oberoi-beach-resort-lombok": "2026-11-25",
   "the-oberoi-beach-resort-mauritius": "2026-12-03",
-  "the-oberoi-grand-kolkata": "2026-12-02",
   "the-oberoi-rajgarh-palace-khajuraho": "2026-12-03",
   "the-oberoi-vanyavilas-wildlife-resort-ranthambore": "2026-12-03",
   "the-oberoi-vindhyavilas-wildlife-resort-bandhavgarh": "2026-12-01",
@@ -34042,13 +34268,11 @@
   "the-royal-madikwe-luxury-safari-villas": "2026-12-02",
   "the-samling-hotel": "2026-11-25",
   "the-sandpiper": "2026-12-03",
-  "the-savoy-london": "2026-11-25",
   "the-siam-bangkok": "2026-11-25",
   "the-singular-santiago": "2026-12-03",
   "the-soho-hotel-firmdale-hotels": "2026-12-03",
   "the-st-regis-al-mouj-muscat-resort": "2026-12-02",
   "the-standard-huruvalhi-maldives": "2026-12-03",
-  "the-stanley-hotel-estes-park": "2026-11-25",
   "the-stavrand-russian-river-valley": "2026-12-03",
   "the-swan-southwold": "2026-12-01",
   "the-temple-house-chengdu": "2026-11-27",
@@ -34078,7 +34302,6 @@
   "tsuruko": "2026-12-01",
   "turtle-inn-belize": "2026-11-25",
   "ullrhaus-st-anton": "2026-12-03",
-  "umaid-bhawan-palace-jodhpur": "2026-11-25",
   "unico": "2026-12-03",
   "urso": "2026-12-03",
   "vakko-hotel-sumahan-bosphorus": "2026-12-03",
