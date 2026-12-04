@@ -41,28 +41,28 @@ PAGES: dict[str, dict[str, str]] = {
     <div class="so-trust-wrap">
       <section class="so-trust-hero">
         <span class="so-trust-kicker">About StayOdds.</span>
-        <h1>Critics vs. Real Guests &mdash; Plus Our Own Self-Funded Stays</h1>
-        <p>StayOdds is an independent luxury hotel comparison platform built by Oliver and the team behind <a href="https://uncharteditinerary.com/">The Uncharted Itinerary</a>. We created StayOdds to solve a simple frustration: glossy awards rarely tell you whether a $1,500-a-night resort actually delivers for real paying guests.</p>
+        <h1>Critics, real guests and the stays we pay for ourselves</h1>
+        <p>StayOdds is an independent luxury hotel guide made by Oliver and the team behind <a href="https://uncharteditinerary.com/">The Uncharted Itinerary</a>. We built it because awards rarely tell you whether a $1,500-a-night resort is worth it for the people who actually pay to stay there.</p>
       </section>
 
       <section class="so-trust-card">
         <h2>Why We Built StayOdds</h2>
-        <p>Luxury hotel research usually forces you to bounce between ten tabs &mdash; official awards like MICHELIN Keys and Forbes Five-Star, editorial reviews, Google and Tripadvisor guest scores, loyalty perk programs, and YouTube room tours. StayOdds brings verified public ratings, official awards, and our own filmed first-hand stays into one transparent comparison engine covering <strong>{{TOTAL_HOTELS}} luxury hotels</strong> worldwide.</p>
-        <p>Every property page separates <strong>what critics and awards say</strong> from <strong>what verified guests experience</strong>, highlighting the Hype vs. Reality Opinion Gap so you can see where reputation matches reality &mdash; and where it does not.</p>
+        <p>Choosing a luxury hotel usually means ten open tabs: MICHELIN Keys and Forbes Five-Star lists, magazine reviews, Google and Tripadvisor scores, loyalty perks and YouTube room tours. StayOdds puts the public ratings, the awards and our own filmed stays on one page for each of <strong>{{TOTAL_HOTELS}} luxury hotels</strong> worldwide.</p>
+        <p>Each hotel page shows what critics and awards say next to what guests say, and the gap between the two, so you can see where a hotel's reputation holds up and where it doesn't.</p>
       </section>
 
       <section class="so-trust-card">
-        <h2>Editorial Independence &amp; Self-Funded Stays</h2>
+        <h2>Independence and self-funded stays</h2>
         <ul>
-          <li><strong>No pay-to-play rankings:</strong> Hotels cannot pay to be listed higher, remove negative guest sentiment, or alter their StayOdds percentage.</li>
-          <li><strong>Self-funded first-hand reviews:</strong> Properties marked <em>First-Hand Verified</em> reflect real stays filmed and published on <a href="https://www.youtube.com/@TheUnchartedItinerary" target="_blank" rel="noopener noreferrer">@TheUnchartedItinerary</a>. If a property ever provides a media rate or complimentary element, we disclose it clearly in the review.</li>
-          <li><strong>No invented scores:</strong> We never fabricate numeric scores for hotels we have not scored. Where data is missing from a public source, we leave it blank rather than guessing.</li>
+          <li>Hotels can't pay to rank higher, to remove bad guest reviews or to change their StayOdds percentage.</li>
+          <li>Hotels marked <em>Uncharted Verified</em> are stays we paid for, filmed and published on <a href="https://www.youtube.com/@TheUnchartedItinerary" target="_blank" rel="noopener noreferrer">@TheUnchartedItinerary</a>. If a hotel ever gives us a media rate or anything free, we say so in the review.</li>
+          <li>We only show scores that exist. If a source has no rating for a hotel, the space stays blank.</li>
         </ul>
       </section>
 
       <section class="so-trust-card">
-        <h2>StayOdds Apps &amp; The Uncharted Itinerary</h2>
-        <p>StayOdds is available on the web at <a href="https://stayodds.com/">stayodds.com</a> and via our native mobile app on <a href="https://apps.apple.com/app/id6839838086" target="_blank" rel="noopener noreferrer">iOS App Store</a> (Android coming soon). For full room tours, honest stay walkthroughs, and long-form written reviews, visit our companion channel hub at <a href="https://uncharteditinerary.com/">uncharteditinerary.com</a>.</p>
+        <h2>The StayOdds app and The Uncharted Itinerary</h2>
+        <p>StayOdds is available on the web at <a href="https://stayodds.com/">stayodds.com</a> and in the <a href="https://apps.apple.com/app/id6839838086" target="_blank" rel="noopener noreferrer">iPhone app</a> (Android coming soon). For full room tours and written reviews, visit <a href="https://uncharteditinerary.com/">uncharteditinerary.com</a>.</p>
         <div class="so-trust-links">
           <a href="/methodology/">Read Our Scoring Methodology &rarr;</a>
           <a href="/hotels/">Explore the World Map &rarr;</a>
@@ -82,7 +82,7 @@ PAGES: dict[str, dict[str, str]] = {
       <section class="so-trust-hero">
         <span class="so-trust-kicker">Scoring Methodology</span>
         <h1>How StayOdds Calculates Every Hotel Score</h1>
-        <p>StayOdds is built on transparent, verifiable inputs &mdash; never opaque black-box rankings or sponsored placements. Here is exactly how the StayOdds percentage, Opinion Gap, and our 6-category first-hand scorecard work.</p>
+        <p>Every StayOdds score is built from ratings you can check yourself, and no hotel pays for its place. This page explains how we work out the StayOdds percentage, the Opinion Gap and the six-category scorecard we use on our own stays.</p>
       </section>
 
       <section class="so-trust-card">

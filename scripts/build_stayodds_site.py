@@ -2299,7 +2299,7 @@ def render_seo_page(
       <div class="footer-grid">
         <div>
           <div class="footer-brand"><span class="stayodds-wordmark">StayOdds<span class="stayodds-dot">.</span></span> &bull; by The Uncharted Itinerary</div>
-          <p class="footer-muted">Critics vs Real Guest Reviews — personally curated luxury hotel comparisons with verified sources.</p>
+          <p class="footer-muted">Critics vs real guest reviews: luxury hotel comparisons with every source named.</p>
         </div>
         <div class="footer-links">
           <a href="../../compare/">StayOdds Directory</a>
@@ -3196,7 +3196,7 @@ def render_destination_page(
       <div class="footer-grid">
         <div>
           <div class="footer-brand"><span class="stayodds-wordmark">StayOdds<span class="stayodds-dot">.</span></span> &bull; by The Uncharted Itinerary</div>
-          <p class="footer-muted">Critics vs Real Guest Reviews — personally curated luxury hotel comparisons with verified sources.</p>
+          <p class="footer-muted">Critics vs real guest reviews: luxury hotel comparisons with every source named.</p>
         </div>
         <div class="footer-links">
           <a href="../../compare/">StayOdds Directory</a>
