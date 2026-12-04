@@ -3416,6 +3416,29 @@
     }
    ]
   },
+  "andaz-vienna-am-belvedere": {
+   "src": "press",
+   "photos": [
+    {
+     "u": "https://newsroom.hyatt.com/file.php/179871/Rendering+VIEAZ_R004_Exterior_Plaza.jpg",
+     "w": 3071,
+     "h": 2193,
+     "c": "exterior (rendering)"
+    },
+    {
+     "u": "https://newsroom.hyatt.com/file.php/179870/Rendering+VIEAZ_R011_Skybar_Terrace.jpg",
+     "w": 3543,
+     "h": 2362,
+     "c": "rooftop bar terrace (rendering)"
+    },
+    {
+     "u": "https://newsroom.hyatt.com/file.php/179869/Rendering+VIEAZ_R032_Suite_Bedroom.jpg",
+     "w": 3666,
+     "h": 2100,
+     "c": "suite bedroom (rendering)"
+    }
+   ]
+  },
   "andbeyond-bateleur-camp": {
    "src": "official",
    "photos": [
@@ -8270,6 +8293,23 @@
     }
    ]
   },
+  "dorado-beach-ritz-carlton-reserve": {
+   "src": "press",
+   "photos": [
+    {
+     "u": "https://news.marriott.com/static-assets/component-resources/newscenter/news/2018/10/01/dorado-beach-signature-shot1-1.jpg",
+     "w": 1920,
+     "h": 960,
+     "c": "beach"
+    },
+    {
+     "u": "https://news.marriott.com/static-assets/component-resources/newscenter/news/2018/11/12/rcdorad-00315-conversion-1.jpeg",
+     "w": 1920,
+     "h": 960,
+     "c": ""
+    }
+   ]
+  },
   "dumfries-house-lodge": {
    "src": "michelin",
    "photos": [
@@ -10585,6 +10625,59 @@
      "u": "https://www.villafeltrinelli.com/images/thumbs/0000152_span2spanguest-rooms.jpeg",
      "w": 1600,
      "h": 900,
+     "c": ""
+    }
+   ]
+  },
+  "grand-hotel-europe": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://grandhoteleurope.com/upload/resize_cache/iblock/4eb/1600_1066_2619711fa078991f0a23d032687646b21/m0rmhnfls90fyqnpmgva19x2x9dwwk21.webp",
+     "w": 1600,
+     "h": 1066,
+     "c": ""
+    },
+    {
+     "u": "https://grandhoteleurope.com/upload/resize_cache/iblock/0d8/1600_1066_2619711fa078991f0a23d032687646b21/5ccvnzsk0tkciza30i6z24fnmk8iaqub.webp",
+     "w": 1600,
+     "h": 1066,
+     "c": ""
+    },
+    {
+     "u": "https://grandhoteleurope.com/upload/resize_cache/iblock/a10/1600_1068_2619711fa078991f0a23d032687646b21/33gdy0isgiua8u125alub92fmu74xqdw.webp",
+     "w": 1600,
+     "h": 1068,
+     "c": ""
+    },
+    {
+     "u": "https://grandhoteleurope.com/upload/resize_cache/iblock/a4d/1600_1066_2619711fa078991f0a23d032687646b21/vhgx0xz6ecxuuio2fvpc5ax9phexk31h.webp",
+     "w": 1600,
+     "h": 1066,
+     "c": ""
+    },
+    {
+     "u": "https://grandhoteleurope.com/upload/resize_cache/iblock/d29/1600_1066_2619711fa078991f0a23d032687646b21/xp6fy9riimqqxxm86sswj1xnraafh4ov.webp",
+     "w": 1600,
+     "h": 1066,
+     "c": ""
+    },
+    {
+     "u": "https://grandhoteleurope.com/upload/resize_cache/iblock/538/1600_1066_2619711fa078991f0a23d032687646b21/rv889x0yyx75s7rj7dl4gctnlfb79azb.webp",
+     "w": 1600,
+     "h": 1066,
+     "c": ""
+    },
+    {
+     "u": "https://grandhoteleurope.com/upload/resize_cache/iblock/367/1600_1066_2619711fa078991f0a23d032687646b21/rpcsw013rvh0wzlnf2yprlr1rzmho5vn.webp",
+     "w": 1600,
+     "h": 1066,
+     "c": ""
+    },
+    {
+     "u": "https://grandhoteleurope.com/upload/resize_cache/iblock/2ea/1600_1066_2619711fa078991f0a23d032687646b21/5xrch0ly58nt1rcy3v72g30950asq2xm.webp",
+     "w": 1600,
+     "h": 1066,
      "c": ""
     }
    ]
@@ -13773,6 +13866,41 @@
      "u": "https://cdn.prod.website-files.com/6937dfc318f8fa07cce89909/699c55fed83ea573770cd32b_R5A1301.JPG",
      "w": 1463,
      "h": 2048,
+     "c": ""
+    }
+   ]
+  },
+  "ka-la-i-waikiki-beach-lxr-hotels-resorts": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://assets.hiltonstatic.com/hilton-asset-cache/image/upload/c_fill,w_2560,h_1146,q_80,f_auto,g_auto/Imagery/Property%20Photography/LXR/H/HNLWIOL/IMG_3590_1.jpg",
+     "w": 2560,
+     "h": 1146,
+     "c": ""
+    },
+    {
+     "u": "https://assets.hiltonstatic.com/hilton-asset-cache/image/upload/c_fill,w_2560,q_80,f_auto,g_auto/Imagery/Property%20Photography/LXR/H/HNLWIOL/KHaydenHiltonKaLaIPool.jpg",
+     "w": 2560,
+     "h": 1707,
+     "c": ""
+    },
+    {
+     "u": "https://assets.hiltonstatic.com/hilton-asset-cache/image/upload/c_fill,w_2560,q_80,f_auto,g_auto/Imagery/Property%20Photography/LXR/H/HNLWIOL/F_B_IMG_0524_v2.jpg",
+     "w": 2560,
+     "h": 1708,
+     "c": ""
+    },
+    {
+     "u": "https://assets.hiltonstatic.com/hilton-asset-cache/image/upload/c_fill,w_2560,q_80,f_auto,g_auto/Imagery/Property%20Photography/LXR/H/HNLWIOL/Ka_Lai_Waikiki_Beach_Resort_023.jpg",
+     "w": 2560,
+     "h": 1707,
+     "c": ""
+    },
+    {
+     "u": "https://assets.hiltonstatic.com/hilton-asset-cache/image/upload/c_fill,w_1920,h_1080,q_70,f_auto,g_auto/g_auto/Imagery/Property%20Photography/LXR/H/HNLWIOL/living_4E2A0575_1.jpg",
+     "w": 1920,
+     "h": 1080,
      "c": ""
     }
    ]
@@ -18795,6 +18923,47 @@
     }
    ]
   },
+  "peppers-noosa-resort-villas": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://www.peppers.com.au/Portals/3/Noosa/Tanika-Blair-Photography-Accor-Peppers-Noosa-Hotel%20-%2047.jpg",
+     "w": 8188,
+     "h": 5461,
+     "c": ""
+    },
+    {
+     "u": "https://www.peppers.com.au/Portals/3/Noosa/Tanika-Blair-Photography-Accor-Hotels-Peppers-Noosa-30.jpg",
+     "w": 8184,
+     "h": 5462,
+     "c": ""
+    },
+    {
+     "u": "https://www.peppers.com.au/Portals/0/GalleryImages/System/Peppers/noosa/noosa%2026/Tanika-Blair-Photography-Accor-hotel-pepper-Noosa-120.t95023.jpg",
+     "w": 1140,
+     "h": 640,
+     "c": ""
+    },
+    {
+     "u": "https://www.peppers.com.au/Portals/0/GalleryImages/System/Peppers/noosa/Approved/Peppers-Noosa-Resort-Villas-Exterior.t86680.jpg",
+     "w": 1140,
+     "h": 640,
+     "c": ""
+    },
+    {
+     "u": "https://www.peppers.com.au/Portals/0/GalleryImages/System/Peppers/noosa/Approved/Peppers-Noosa-Resort-Villas-Lagoon-Pool.t86586.jpg",
+     "w": 1140,
+     "h": 640,
+     "c": ""
+    },
+    {
+     "u": "https://www.peppers.com.au/Portals/0/GalleryImages/System/Peppers/noosa/noosa%2026/Tanika-Blair-Photography-Accor-Hotels-Peppers-Noosa-8.t86601.jpg",
+     "w": 1140,
+     "h": 640,
+     "c": ""
+    }
+   ]
+  },
   "perivolas-lifestyle-houses": {
    "src": "official",
    "photos": [
@@ -22802,6 +22971,65 @@
     }
    ]
   },
+  "son-blanc-farmhouse-menorca": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://sonblancmenorca.com/wp-content/uploads/2023/01/Son-Blanc-Farmhouse-Menorca-The-Menorcan-utopian-retreat-set-over-an-expansive-natural-reserve-in-the-island-of-Menorca-PC.jpg",
+     "w": 1920,
+     "h": 1280,
+     "c": "farmhouse"
+    },
+    {
+     "u": "https://sonblancmenorca.com/wp-content/uploads/2025/12/Son-Blanc-Farmhouse-Menorca-Discover-Pool.webp",
+     "w": 1920,
+     "h": 1281,
+     "c": "pool"
+    },
+    {
+     "u": "https://sonblancmenorca.com/wp-content/uploads/2025/02/Son-Blanc-Farmhouse-Menorca-All-Rooms-2025.webp",
+     "w": 1920,
+     "h": 1280,
+     "c": "room"
+    },
+    {
+     "u": "https://sonblancmenorca.com/wp-content/uploads/2025/03/Son-Blanc-Farmhouse-Menorca-Suite-rural-01.webp",
+     "w": 1620,
+     "h": 1080,
+     "c": "rural suite"
+    },
+    {
+     "u": "https://sonblancmenorca.com/wp-content/uploads/2025/03/Son-Blanc-Farmhouse-Menorca-Suite-rural-03.webp",
+     "w": 1620,
+     "h": 1080,
+     "c": "rural suite"
+    },
+    {
+     "u": "https://sonblancmenorca.com/wp-content/uploads/2024/01/Son-Blanc-Menorca-Farmhouse-Pool-2024-01.jpg",
+     "w": 1920,
+     "h": 1280,
+     "c": "pool"
+    },
+    {
+     "u": "https://sonblancmenorca.com/wp-content/uploads/2023/01/Son-Blanc-Menorca-Hotel_farm_slider2_1_desktop.jpg",
+     "w": 1920,
+     "h": 1280,
+     "c": "garden"
+    },
+    {
+     "u": "https://sonblancmenorca.com/wp-content/uploads/2026/01/Son-Blanc-Farmhouse-Menorca-Lunch-Pool-Bar-1.jpg",
+     "w": 1920,
+     "h": 1280,
+     "c": "pool bar"
+    },
+    {
+     "u": "https://sonblancmenorca.com/wp-content/uploads/2026/01/Son-Blanc-Farmhouse-Seasonal-Kitchen-2026.jpg",
+     "w": 1920,
+     "h": 1280,
+     "c": "seasonal kitchen"
+    }
+   ]
+  },
   "southern-ocean-lodge": {
    "src": "michelin",
    "photos": [
@@ -23946,6 +24174,59 @@
      "u": "https://www.roccofortehotels.com/media/noan0pew/rfh-the-carlton-lobby-033r-ma-dec-25-1-1.jpg",
      "w": 1344,
      "h": 896,
+     "c": ""
+    }
+   ]
+  },
+  "the-carlton-moscow": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://carltonmoscow.com/upload/resize_cache/iblock/4a3/1920_1280_2619711fa078991f0a23d032687646b21/0gf9xj5o2g5gnbyq8zb0eicdc2qc9w1z.webp",
+     "w": 3874,
+     "h": 3099,
+     "c": ""
+    },
+    {
+     "u": "https://carltonmoscow.com/upload/resize_cache/iblock/6df/1920_1280_2619711fa078991f0a23d032687646b21/m0txiuh6ihdr91b4klxchpu1umyyr7ux.webp",
+     "w": 1920,
+     "h": 1280,
+     "c": ""
+    },
+    {
+     "u": "https://carltonmoscow.com/upload/resize_cache/iblock/877/1920_1280_2619711fa078991f0a23d032687646b21/av79s5bkqlwjnxufo8cf2vbev67j0l91.webp",
+     "w": 1920,
+     "h": 1280,
+     "c": ""
+    },
+    {
+     "u": "https://carltonmoscow.com/upload/resize_cache/iblock/71a/1920_1280_1619711fa078991f0a23d032687646b21/9lh255nzfj14ze8a6sfwbfrplqobj0y0.webp",
+     "w": 1920,
+     "h": 1280,
+     "c": ""
+    },
+    {
+     "u": "https://carltonmoscow.com/upload/resize_cache/iblock/62a/1256_800_1619711fa078991f0a23d032687646b21/2f0q6wqbf255mlwqa1hiocf63iebx2nr.webp",
+     "w": 1920,
+     "h": 1281,
+     "c": ""
+    },
+    {
+     "u": "https://carltonmoscow.com/upload/resize_cache/iblock/d20/1920_1281_1619711fa078991f0a23d032687646b21/3uyrob1i27nmlkpezfnw361da2e1ktx0.webp",
+     "w": 1920,
+     "h": 1281,
+     "c": ""
+    },
+    {
+     "u": "https://carltonmoscow.com/upload/resize_cache/iblock/1aa/1728_1080_1619711fa078991f0a23d032687646b21/81c0vv4xrvdqx90eqqi524dr0imfxv46.webp",
+     "w": 1728,
+     "h": 1080,
+     "c": ""
+    },
+    {
+     "u": "https://carltonmoscow.com/upload/resize_cache/iblock/672/2732_1120_2619711fa078991f0a23d032687646b21/ew6ocn6gnus8qefbrj0o0bih3uwgj2os.webp",
+     "w": 2732,
+     "h": 1120,
      "c": ""
     }
    ]
@@ -28064,82 +28345,6 @@
      "u": "https://tamanoyu.co.jp/wp/wp-content/uploads/2025/04/en_slider_3_2.jpg",
      "w": 1200,
      "h": 800,
-     "c": ""
-    }
-   ]
-  },
-  "peppers-noosa-resort-villas": {
-   "src": "official",
-   "photos": [
-    {
-     "u": "https://www.peppers.com.au/Portals/3/Noosa/Tanika-Blair-Photography-Accor-Peppers-Noosa-Hotel%20-%2047.jpg",
-     "w": 8188,
-     "h": 5461,
-     "c": ""
-    },
-    {
-     "u": "https://www.peppers.com.au/Portals/3/Noosa/Tanika-Blair-Photography-Accor-Hotels-Peppers-Noosa-30.jpg",
-     "w": 8184,
-     "h": 5462,
-     "c": ""
-    },
-    {
-     "u": "https://www.peppers.com.au/Portals/0/GalleryImages/System/Peppers/noosa/noosa%2026/Tanika-Blair-Photography-Accor-hotel-pepper-Noosa-120.t95023.jpg",
-     "w": 1140,
-     "h": 640,
-     "c": ""
-    },
-    {
-     "u": "https://www.peppers.com.au/Portals/0/GalleryImages/System/Peppers/noosa/Approved/Peppers-Noosa-Resort-Villas-Exterior.t86680.jpg",
-     "w": 1140,
-     "h": 640,
-     "c": ""
-    },
-    {
-     "u": "https://www.peppers.com.au/Portals/0/GalleryImages/System/Peppers/noosa/Approved/Peppers-Noosa-Resort-Villas-Lagoon-Pool.t86586.jpg",
-     "w": 1140,
-     "h": 640,
-     "c": ""
-    },
-    {
-     "u": "https://www.peppers.com.au/Portals/0/GalleryImages/System/Peppers/noosa/noosa%2026/Tanika-Blair-Photography-Accor-Hotels-Peppers-Noosa-8.t86601.jpg",
-     "w": 1140,
-     "h": 640,
-     "c": ""
-    }
-   ]
-  },
-  "ka-la-i-waikiki-beach-lxr-hotels-resorts": {
-   "src": "official",
-   "photos": [
-    {
-     "u": "https://assets.hiltonstatic.com/hilton-asset-cache/image/upload/c_fill,w_2560,h_1146,q_80,f_auto,g_auto/Imagery/Property%20Photography/LXR/H/HNLWIOL/IMG_3590_1.jpg",
-     "w": 2560,
-     "h": 1146,
-     "c": ""
-    },
-    {
-     "u": "https://assets.hiltonstatic.com/hilton-asset-cache/image/upload/c_fill,w_2560,q_80,f_auto,g_auto/Imagery/Property%20Photography/LXR/H/HNLWIOL/KHaydenHiltonKaLaIPool.jpg",
-     "w": 2560,
-     "h": 1707,
-     "c": ""
-    },
-    {
-     "u": "https://assets.hiltonstatic.com/hilton-asset-cache/image/upload/c_fill,w_2560,q_80,f_auto,g_auto/Imagery/Property%20Photography/LXR/H/HNLWIOL/F_B_IMG_0524_v2.jpg",
-     "w": 2560,
-     "h": 1708,
-     "c": ""
-    },
-    {
-     "u": "https://assets.hiltonstatic.com/hilton-asset-cache/image/upload/c_fill,w_2560,q_80,f_auto,g_auto/Imagery/Property%20Photography/LXR/H/HNLWIOL/Ka_Lai_Waikiki_Beach_Resort_023.jpg",
-     "w": 2560,
-     "h": 1707,
-     "c": ""
-    },
-    {
-     "u": "https://assets.hiltonstatic.com/hilton-asset-cache/image/upload/c_fill,w_1920,h_1080,q_70,f_auto,g_auto/g_auto/Imagery/Property%20Photography/LXR/H/HNLWIOL/living_4E2A0575_1.jpg",
-     "w": 1920,
-     "h": 1080,
      "c": ""
     }
    ]
