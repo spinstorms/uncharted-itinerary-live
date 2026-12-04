@@ -1,0 +1,165 @@
+// Supabase Edge Function: live-activity-push (N35, Flighty-style Dynamic Island countdown)
+//
+// The app registers a flight's Live Activity push token (POST {action:"register", token, state, departAt,
+// arriveAt, targetAt}). Every 5 minutes pg_cron calls POST {action:"tick"} with the x-cron-secret header and
+// this sends each live flight's island the time left ("1h" over "29m") through Apple's push service, until
+// 20 minutes after landing, then ends it. Free: text-only pushes, Supabase's free Edge Function allowance.
+//
+// Secrets (Oliver adds them in Supabase → Edge Functions → Secrets):
+//   APNS_KEY_P8   the whole .p8 file from Apple (Keys → + → Apple Push Notifications service)
+//   APNS_KEY_ID   the key's 10-character Key ID
+//   APNS_TEAM_ID  the 10-character Team ID (top right of developer.apple.com/account)
+//   CRON_SECRET   any long random text; the same text goes in the cron job (migration 005)
+// Optional: APNS_SANDBOX=1 for development builds (TestFlight and the App Store use production).
+
+import { createClient } from "https://esm.sh/@supabase/supabase-js@2";
+
+const CORS = {
+  "Access-Control-Allow-Origin": "*",
+  "Access-Control-Allow-Headers": "authorization, x-client-info, apikey, content-type, x-cron-secret",
+  "Access-Control-Allow-Methods": "POST, OPTIONS",
+};
+const TOPIC = "com.stayodds.app.push-type.liveactivity";
+const MIN = 60_000;
+// ActivityKit decodes pushed dates as seconds since 1 Jan 2001 (Swift's reference date)
+const REF = Date.UTC(2001, 0, 1);
+const swiftDate = (ms: number) => (ms - REF) / 1000;
+
+function json(payload: Record<string, unknown>, status = 200): Response {
+  return new Response(JSON.stringify(payload), { status, headers: { ...CORS, "Content-Type": "application/json" } });
+}
+
+const db = () => createClient(Deno.env.get("SUPABASE_URL")!, Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!);
+
+// ---- Apple push auth: an ES256 token, reused for 50 minutes (Apple allows up to 60) ----
+let cachedJwt: { token: string; at: number } | null = null;
+const b64url = (buf: ArrayBuffer | Uint8Array) =>
+  btoa(String.fromCharCode(...new Uint8Array(buf))).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
+
+async function apnsJwt(): Promise<string | null> {
+  if (cachedJwt && Date.now() - cachedJwt.at < 50 * MIN) return cachedJwt.token;
+  const p8 = Deno.env.get("APNS_KEY_P8"), kid = Deno.env.get("APNS_KEY_ID"), iss = Deno.env.get("APNS_TEAM_ID");
+  if (!p8 || !kid || !iss) return null;
+  const pem = p8.replace(/-----[^-]+-----/g, "").replace(/\s+/g, "");
+  const der = Uint8Array.from(atob(pem), (c) => c.charCodeAt(0));
+  const key = await crypto.subtle.importKey("pkcs8", der, { name: "ECDSA", namedCurve: "P-256" }, false, ["sign"]);
+  const enc = new TextEncoder();
+  const head = b64url(enc.encode(JSON.stringify({ alg: "ES256", kid })));
+  const body = b64url(enc.encode(JSON.stringify({ iss, iat: Math.floor(Date.now() / 1000) })));
+  const sig = await crypto.subtle.sign({ name: "ECDSA", hash: "SHA-256" }, key, enc.encode(`${head}.${body}`));
+  cachedJwt = { token: `${head}.${body}.${b64url(sig)}`, at: Date.now() };
+  return cachedJwt.token;
+}
+
+type Row = {
+  token: string;
+  state: Record<string, unknown>;
+  depart_at: string | null;
+  arrive_at: string | null;
+  target_at: string;
+};
+
+async function push(row: Row, jwt: string): Promise<number> {
+  const now = Date.now();
+  const depart = row.depart_at ? Date.parse(row.depart_at) : null;
+  const arrive = row.arrive_at ? Date.parse(row.arrive_at) : null;
+  const target = Date.parse(row.target_at);
+  // counting down to departure first, then to landing
+  const goal = depart && depart > now ? depart : arrive ?? target;
+  const left = Math.max(0, goal - now);
+  const landedFor = arrive ? now - arrive : now - target;
+  const ending = landedFor > 20 * MIN;
+  const st = row.state ?? {};
+  const contentState: Record<string, unknown> = {
+    subtitle: st.subtitle ?? "",
+    targetDate: swiftDate(target),
+    hasStarlink: Boolean(st.hasStarlink),
+    statusLabel: st.statusLabel ?? "FLIGHT",
+    pushedAt: swiftDate(now),
+    hoursLeft: Math.floor(left / (60 * MIN)),
+    minutesLeft: Math.floor((left % (60 * MIN)) / MIN),
+  };
+  if (typeof st.stayOdds === "number") contentState.stayOdds = st.stayOdds;
+  if (depart) contentState.departAt = swiftDate(depart);
+  if (arrive) contentState.arriveAt = swiftDate(arrive);
+  if (st.homeArrive) contentState.homeArrive = st.homeArrive;
+  if (st.gate) contentState.gate = st.gate;
+  const aps: Record<string, unknown> = {
+    timestamp: Math.floor(now / 1000),
+    event: ending ? "end" : "update",
+    "content-state": contentState,
+    // if pushes stop (no signal), the island drops back to its own clock + live countdown after 12 minutes
+    "stale-date": Math.floor((arrive ?? target) / 1000),
+  };
+  if (ending) aps["dismissal-date"] = Math.floor(now / 1000) + 15 * 60;
+  const host = Deno.env.get("APNS_SANDBOX") === "1" ? "api.sandbox.push.apple.com" : "api.push.apple.com";
+  const res = await fetch(`https://${host}/3/device/${row.token}`, {
+    method: "POST",
+    headers: {
+      authorization: `bearer ${jwt}`,
+      "apns-topic": TOPIC,
+      "apns-push-type": "liveactivity",
+      // 5 = quiet, doesn't use the Live Activity's high-priority budget
+      "apns-priority": "5",
+    },
+    body: JSON.stringify({ aps }),
+  });
+  if (ending || res.status === 410 || res.status === 400) {
+    await db().from("live_activity_pushes").delete().eq("token", row.token);
+  }
+  return res.status;
+}
+
+Deno.serve(async (req) => {
+  if (req.method === "OPTIONS") return new Response(null, { headers: CORS });
+  if (req.method !== "POST") return json({ error: "POST only" }, 405);
+  let body: any;
+  try {
+    body = await req.json();
+  } catch {
+    return json({ error: "bad json" }, 400);
+  }
+
+  if (body?.action === "register") {
+    const token = String(body.token ?? "");
+    if (!/^[0-9a-f]{32,400}$/i.test(token)) return json({ error: "bad token" }, 400);
+    const target = Number(body.targetAt);
+    if (!Number.isFinite(target)) return json({ error: "bad time" }, 400);
+    const iso = (v: unknown) => (typeof v === "number" && Number.isFinite(v) ? new Date(v).toISOString() : null);
+    // flights only up to 2 days away and no longer than a day in the air: keeps the table (and pushes) small
+    if (target > Date.now() + 48 * 60 * MIN) return json({ ok: false, reason: "too far ahead" });
+    const state = typeof body.state === "object" && body.state ? body.state : {};
+    const { error } = await db().from("live_activity_pushes").upsert({
+      token,
+      state,
+      depart_at: iso(body.departAt),
+      arrive_at: iso(body.arriveAt),
+      target_at: new Date(target).toISOString(),
+    });
+    if (error) return json({ error: error.message }, 500);
+    // the first update straight away, so the island shows "1h / 29m" within seconds
+    const jwt = await apnsJwt();
+    if (jwt) {
+      const { data } = await db().from("live_activity_pushes").select("*").eq("token", token).single();
+      if (data) await push(data as Row, jwt);
+    }
+    return json({ ok: true });
+  }
+
+  if (body?.action === "tick") {
+    const secret = Deno.env.get("CRON_SECRET");
+    if (!secret || req.headers.get("x-cron-secret") !== secret) return json({ error: "forbidden" }, 403);
+    const jwt = await apnsJwt();
+    if (!jwt) return json({ ok: false, reason: "APNs key not set" });
+    const { data, error } = await db().from("live_activity_pushes").select("*").limit(500);
+    if (error) return json({ error: error.message }, 500);
+    let sent = 0;
+    for (const row of (data ?? []) as Row[]) {
+      const s = await push(row, jwt).catch(() => 0);
+      if (s === 200) sent++;
+    }
+    return json({ ok: true, flights: data?.length ?? 0, sent });
+  }
+
+  return json({ error: "unknown action" }, 400);
+});
