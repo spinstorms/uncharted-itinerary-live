@@ -5500,6 +5500,18 @@
    "status": "OPEN",
    "fetched": "2026-12-01"
   },
+  "casa-mae-hotel": {
+   "locationId": 11629637,
+   "name": "CASA MAE",
+   "rating": 4.5,
+   "reviewCount": 350,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g189117-d11629637-Reviews-Casa_Mae-Lagos_Faro_District_Algarve.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "casa-newton": {
    "locationId": 26861071,
    "name": "Casa Newton",
@@ -14100,6 +14112,18 @@
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
   },
+  "hotel-drisco": {
+   "locationId": 80983,
+   "name": "HOTEL DRISCO PACIFIC HEIGHTS",
+   "rating": 4.8,
+   "reviewCount": 1916,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g60713-d80983-Reviews-Hotel_Drisco_Pacific_Heights-San_Francisco_California.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "hotel-drover-autograph-collection": {
    "locationId": 21309610,
    "name": "Hotel Drover, Autograph Collection",
@@ -14379,6 +14403,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g198648-d23790388-Reviews-Hotel_Gut_Immenhof-Bad_Malente_Schleswig_Holstein.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-01"
+  },
+  "hotel-hacienda-de-abajo-la-palma": {
+   "locationId": 3577949,
+   "name": "HOTEL HACIENDA DE ABAJO",
+   "rating": 4.8,
+   "reviewCount": 931,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g1177806-d3577949-Reviews-Hotel_Hacienda_De_Abajo-Tazacorte_La_Palma_Canary_Islands.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "hotel-heinzler-am-see": {
    "locationId": 1050025,
@@ -15119,6 +15155,18 @@
    "status": "OPEN",
    "fetched": "2026-12-01"
   },
+  "hotel-san-cristobal": {
+   "locationId": 12140040,
+   "name": "HOTEL SAN CRISTOBAL",
+   "rating": 4.7,
+   "reviewCount": 229,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g150777-d12140040-Reviews-Hotel_San_Cristobal-Todos_Santos_Baja_California.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "hotel-sanders": {
    "locationId": 12704075,
    "name": "Hotel Sanders",
@@ -15261,6 +15309,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g3177245-d1167397-Reviews-Hotel_Tugu_Lombok-Tanjung_Lombok.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-01"
+  },
+  "hotel-union-ye": {
+   "locationId": 315544,
+   "name": "HOTEL UNION OYE",
+   "rating": 4.6,
+   "reviewCount": 361,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g1034758-d315544-Reviews-Hotel_Union_Oye-Orsta_More_og_Romsdal_Western_Norway.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "hotel-unique": {
    "locationId": 301633,
@@ -15419,6 +15479,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g150812-d13189438-Reviews-Hotel_Xcaret_Mexico-Playa_del_Carmen_Riviera_Maya.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-03"
+  },
+  "hotel-zaza-austin": {
+   "locationId": 17802264,
+   "name": "HOTEL ZAZA AUSTIN DOWNTOWN",
+   "rating": 4.9,
+   "reviewCount": 914,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g30196-d17802264-Reviews-Hotel_ZaZa_Austin_Downtown-Austin_Texas.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "hotel-zaza-dallas": {
    "locationId": 259593,
@@ -16344,6 +16416,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g261609-d255383-Reviews-InterContinental_Sydney_Coogee_Beach_By_IHG-Coogee_Randwick.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-03"
+  },
+  "intercontinental-tashkent-an-ihg-hotel": {
+   "locationId": 25178202,
+   "name": "INTERCONTINENTAL TASHKENT BY IHG",
+   "rating": 4.9,
+   "reviewCount": 379,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g293968-d25178202-Reviews-Intercontinental_Tashkent_By_IHG-Tashkent_Tashkent_Province.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "intercontinental-yokohama-pier-8": {
    "locationId": 18453994,
@@ -22019,6 +22103,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "neri": {
+   "locationId": 285998,
+   "name": "Hotel Neri",
+   "rating": 4.7,
+   "reviewCount": 1609,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g187497-d285998-Reviews-Hotel_Neri_Relais_Chateaux-Barcelona_Catalonia.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "newhall-mains": {
    "locationId": 21260822,
    "name": "Newhall Mains",
@@ -24530,6 +24626,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g154912-d182322-Reviews-Post_Hotel_&_Spa-Lake_Louise_Banff_National_Park.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-03"
+  },
+  "post-house": {
+   "locationId": 21148697,
+   "name": "POST HOUSE",
+   "rating": 4.4,
+   "reviewCount": 43,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g54354-d21148697-Reviews-Post_House-Mount_Pleasant_South_Carolina.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "post-ranch-inn": {
    "locationId": 261216,
@@ -37174,6 +37282,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "water-garden-sigiriya": {
+   "locationId": 10416524,
+   "name": "WATER GARDEN SIGIRIYA",
+   "rating": 4.9,
+   "reviewCount": 1356,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g304141-d10416524-Reviews-Water_Garden_Sigiriya-Sigiriya_Central_Province.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "wedgewood": {
    "locationId": 156564,
    "name": "Wedgewood Hotel & Spa",
@@ -37844,7 +37964,6 @@
   "casa-angelina": "2026-12-01",
   "casa-caban-hayama": "2026-12-01",
   "casa-clat": "2026-12-01",
-  "casa-mae-hotel": "2026-12-02",
   "casa-maria-luigia-modena": "2026-11-25",
   "casamolle": "2026-11-25",
   "casas-del-xvi-vignette-collection-by-ihg": "2026-12-01",
@@ -37976,12 +38095,10 @@
   "hotel-de-la-plage": "2026-12-01",
   "hotel-del-parque": "2026-12-03",
   "hotel-des-berges": "2026-12-01",
-  "hotel-drisco": "2026-12-01",
   "hotel-el-vicenc-de-la-mar-adults-only-12": "2026-12-02",
   "hotel-fitzroy-curated-by-fable": "2026-12-01",
   "hotel-flora": "2026-12-01",
   "hotel-furstenhof-leipzig": "2026-12-03",
-  "hotel-hacienda-de-abajo-la-palma": "2026-11-25",
   "hotel-henrietta": "2026-12-01",
   "hotel-hirschen-fine-hotel-restaurant-spa-schwarzenberg": "2026-12-03",
   "hotel-irada-pune-wine-country": "2026-12-01",
@@ -38003,7 +38120,6 @@
   "hotel-restaurant-spa-torkel": "2026-12-01",
   "hotel-saint-augustine": "2026-12-01",
   "hotel-sainte-victoire-vauvenargues": "2026-12-01",
-  "hotel-san-cristobal": "2026-12-01",
   "hotel-san-luis-obispo": "2026-12-01",
   "hotel-santa-maria-briones": "2026-12-01",
   "hotel-savoy": "2026-12-03",
@@ -38012,16 +38128,13 @@
   "hotel-sureno": "2026-12-03",
   "hotel-swexan": "2026-12-03",
   "hotel-twentyseven-amsterdam": "2026-12-01",
-  "hotel-union-ye": "2026-12-01",
   "hotel-villa-favorita-adults-only": "2026-12-03",
   "hotel-villa-sorgenfrei-restaurant-atelier-sanssouci": "2026-12-03",
   "hotel-weisses-roessl": "2026-12-03",
-  "hotel-zaza-austin": "2026-12-03",
   "il-sereno": "2026-11-25",
   "impression-moxche-by-secrets": "2026-11-25",
   "iniala-harbour-house": "2026-12-03",
   "intercontinental-hayman-island": "2026-11-27",
-  "intercontinental-tashkent-an-ihg-hotel": "2026-12-03",
   "interno-marche": "2026-12-03",
   "inverlochy-castle-an-slh-hotel": "2026-12-03",
   "irene-pool-villa-resort-koh-lipe": "2026-12-01",
@@ -38116,7 +38229,6 @@
   "nay-palad-hideaway-siargao": "2026-12-03",
   "nayara-bocas-del-toro": "2026-11-25",
   "nekajui-ritz-carlton-reserve-costa-rica": "2026-11-25",
-  "neri": "2026-12-03",
   "neuwirt-hotel-wirtshaus": "2026-12-01",
   "norman": "2026-12-03",
   "north-island-seychelles": "2026-11-25",
@@ -38148,7 +38260,6 @@
   "platan-manor": "2026-12-03",
   "pnoe-breathing-life": "2026-12-03",
   "posada-del-angel": "2026-12-03",
-  "post-house": "2026-12-03",
   "post-lech-arlberg": "2026-12-01",
   "predi-son-jaumell": "2026-12-03",
   "primland-auberge-resorts-collection": "2026-12-02",

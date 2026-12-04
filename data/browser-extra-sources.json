@@ -167,6 +167,25 @@
    "checked": "2026-12-04"
   }
  ],
+ "andaz-peninsula-papagayo": [
+  {
+   "source": "Booking.com",
+   "score": 9.3,
+   "scale": 10,
+   "reviews": 113,
+   "url": "https://www.booking.com/hotel/cr/andaz-papagayo.en-gb.html",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/guanacaste/andaz-peninsula-papagayo",
+   "checked": "2026-12-04",
+   "type": "critic"
+  }
+ ],
  "andaz-seoul-gangnam-by-hyatt": [
   {
    "source": "Expedia",
@@ -338,6 +357,33 @@
    "type": "critic"
   }
  ],
+ "baccarat-hotel-residences": [
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/new-york/baccarat-hotel-new-york",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 601,
+   "url": "https://www.expedia.co.uk/New-York-Hotels-Baccarat-Hotel-And-Residences-New-York.h9759603.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.3,
+   "scale": 10,
+   "reviews": 234,
+   "url": "https://www.booking.com/hotel/us/baccarat-and-residences-new-york.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
  "bahia-del-duque-tenerife": [
   {
    "source": "Expedia",
@@ -456,6 +502,26 @@
    "scale": 10,
    "reviews": 81,
    "url": "https://www.booking.com/hotel/it/bellevue-syrene.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
+ "bless-hotel-ibiza": [
+  {
+   "source": "The Telegraph",
+   "score": 9,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/europe/spain/ibiza/hotels/bless-hotel-ibiza/",
+   "checked": "2026-12-04",
+   "byline": "Rebecca Tay",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 8.7,
+   "scale": 10,
+   "reviews": 950,
+   "url": "https://www.booking.com/hotel/es/bless-hotel-ibiza-spain.en-gb.html",
    "checked": "2026-12-04"
   }
  ],
@@ -672,6 +738,33 @@
    "checked": "2026-12-04"
   }
  ],
+ "charlotte-street-hotel-firmdale-hotels": [
+  {
+   "source": "Expedia",
+   "score": 9.6,
+   "scale": 10,
+   "reviews": 223,
+   "url": "https://www.expedia.co.uk/London-Hotels-Charlotte-Street-Hotel.h525536.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/london/charlotte-street-hotel",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 194,
+   "url": "https://www.booking.com/hotel/gb/charlotte-street-london.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
  "chateau-de-la-chevre-dor": [
   {
    "source": "The Telegraph",
@@ -838,6 +931,34 @@
    "url": "https://www.cntraveler.com/hotels/amsterdam/mandarin-oriental-conservatorium-amsterdam",
    "checked": "2026-12-04",
    "type": "critic"
+  }
+ ],
+ "constance-lemuria": [
+  {
+   "source": "Expedia",
+   "score": 9.6,
+   "scale": 10,
+   "reviews": 253,
+   "url": "https://www.expedia.co.uk/Praslin-Island-Hotels-Constance-Lemuria.h859709.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "The Telegraph",
+   "score": 7,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/africa/seychelles/hotels/constance-lemuria-hotel/",
+   "checked": "2026-12-04",
+   "byline": "Lizzie Porter",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.5,
+   "scale": 10,
+   "reviews": 892,
+   "url": "https://www.booking.com/hotel/sc/constance-lemuria.en-gb.html",
+   "checked": "2026-12-04"
   }
  ],
  "daios-cove-crete": [
@@ -1724,6 +1845,33 @@
    "scale": 10,
    "reviews": 843,
    "url": "https://www.booking.com/hotel/at/hotelimperialwien.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
+ "hotel-place-darmes": [
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/canada/montreal/hotel-place-d-armes",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 3152,
+   "url": "https://www.expedia.co.uk/Montreal-Hotels-Hotel-Place-DArmes.h904663.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 8.6,
+   "scale": 10,
+   "reviews": 751,
+   "url": "https://www.booking.com/hotel/ca/le-place-d-armes-suites.en-gb.html",
    "checked": "2026-12-04"
   }
  ],
