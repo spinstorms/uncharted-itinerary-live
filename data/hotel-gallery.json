@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T02:04:19+00:00",
+ "updatedAt": "2026-12-04T02:07:38+00:00",
  "note": "LiteAPI (Nuitee) hotel photos, licensed for display with bookings. Max 8 per hotel.",
  "matchedByName": [],
  "hotels": {
@@ -61188,6 +61188,59 @@
     }
    ]
   },
+  "hotel-maximilian-s": {
+   "src": "michelin",
+   "photos": [
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1696119.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1696120.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1696113.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1696114.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1696116.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1696126.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1403664.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1403660.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1696127.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1696112.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1403666.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1696115.jpg",
+     "c": ""
+    }
+   ]
+  },
   "hotel-metropol-moscow": {
    "src": "liteapi",
    "liteapiId": "lp1f063",
@@ -71249,6 +71302,59 @@
     }
    ]
   },
+  "kamenoi-besso": {
+   "src": "michelin",
+   "photos": [
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1403015.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1403016.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1403017.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1403018.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1403019.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1403020.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1403021.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1403022.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1403023.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1403024.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1403025.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1403026.jpg",
+     "c": ""
+    }
+   ]
+  },
   "kanamean-nishitomiya": {
    "src": "michelin",
    "photos": [
@@ -78460,6 +78566,59 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/ex_ab2b8ef9_z.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "le-k2-palace": {
+   "src": "michelin",
+   "photos": [
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1529177.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1529178.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1529179.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1529180.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1529181.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1529182.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1529183.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1529184.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1529185.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1529186.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1529187.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1529188.jpg",
      "c": ""
     }
    ]
@@ -155957,6 +156116,59 @@
     },
     {
      "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1639947.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "youonejae": {
+   "src": "michelin",
+   "photos": [
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1577367.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1577368.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1577369.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1577370.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1577371.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1577372.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1577373.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1577374.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1577375.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1577376.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1577377.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1577378.jpg",
      "c": ""
     }
    ]
