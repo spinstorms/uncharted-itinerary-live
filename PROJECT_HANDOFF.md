@@ -542,3 +542,8 @@ Resume: Tripadvisor next = queue items after "savoy-palace" in scripts/browser/t
 at wynn-macau, hyatt-zilara-rose-hall...; then x/xb items (extra sources) for 2-source hotels; photos: ~45 hotels still
 under 4 (list in this section's predecessor + /tmp lists are gone — recompute from data/hotel-gallery.json vs
 data/stayodds-index.json).
+
+## 4 Dec 2026, 04:30 — new app screenshots (press kit + /app/)
+- Oliver's 4 Dec screenshots (iPad landscape + iPhone Duo portrait) cleaned: status-bar time set to 9:41, location/Focus icon removed (inpainted). Saved as assets/app-page/{home,hotel-score,map-awards,trip-planner,head-to-head,insights}.webp (1400×985) and phone-{home,search,map,trip,h2h}.webp (700×1029).
+- build_press.py: new Insights shot + a phone screenshot row; image refs cache-busted ?v=2. stayodds-src/app/index.html alts updated + ?v=2.
+- App Store screenshots still need uploading in App Store Connect (cleaned PNGs kept in the session out/screenshots folder).

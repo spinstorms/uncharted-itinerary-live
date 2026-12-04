@@ -63,7 +63,16 @@ SHOTS = [
     ("hotel-score.webp", "Every score explained: guests, critics, awards and our stay"),
     ("map-awards.webp", "Nearly 4,000 luxury stays on a 3D globe, filtered by award"),
     ("trip-planner.webp", "Trip planner: hotels, flights and transfers with live prices"),
-    ("head-to-head.webp", "Head to head on iPhone Duo"),
+    ("head-to-head.webp", "Head to head: which hotel wins, and why"),
+    ("insights.webp", "Insights: how 13.9 million guest reviews rate luxury hotels"),
+]
+
+PHONE_SHOTS = [
+    ("phone-home.webp", "Home on iPhone"),
+    ("phone-search.webp", "Explore and search"),
+    ("phone-map.webp", "The globe"),
+    ("phone-trip.webp", "Your trip, live"),
+    ("phone-h2h.webp", "Head to head"),
 ]
 
 
@@ -112,7 +121,8 @@ def write_press(dist: Path, hotels: list[dict[str, Any]], template: str) -> list
         "<h2>What it does</h2>"
         f'<div class="pk-feat">{"".join(f"<div><strong>{esc(t)}</strong><p>{esc(d)}</p></div>" for t, d in FEATURES)}</div>'
         "<h2>Screenshots</h2>"
-        f'<div class="pk-shots">{"".join(f"<figure><img src=/assets/app-page/{f} width=1400 height=985 loading=lazy alt=\"{esc(c)}\"><figcaption>{esc(c)}</figcaption></figure>" for f, c in SHOTS)}</div>'
+        f'<div class="pk-shots">{"".join(f"<figure><img src=/assets/app-page/{f}?v=2 width=1400 height=985 loading=lazy alt=\"{esc(c)}\"><figcaption>{esc(c)}</figcaption></figure>" for f, c in SHOTS)}</div>'
+        f'<div class="pk-shots pk-phones" style="grid-template-columns:repeat(auto-fill,minmax(150px,1fr))">{"".join(f"<figure><img src=/assets/app-page/{f}?v=2 width=700 height=1029 loading=lazy alt=\"{esc(c)}\"><figcaption>{esc(c)}</figcaption></figure>" for f, c in PHONE_SHOTS)}</div>'
         "<h2>Downloads</h2>"
         '<div class="pk-dl">'
         f'<a href="{RAW}/final-v5/stayodds-apple-header-3840x1646.png" target="_blank" rel="noopener">Header artwork (3840×1646)</a>'
