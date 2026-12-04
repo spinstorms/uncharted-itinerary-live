@@ -2272,6 +2272,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "arlo-midtown-building-skydb": {
+   "locationId": 23036108,
+   "name": "ARLO MIDTOWN",
+   "rating": 4.7,
+   "reviewCount": 1902,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g60763-d23036108-Reviews-Arlo_Midtown-New_York_City_New_York.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "armancette": {
    "locationId": 17415385,
    "name": "Armancette Hôtel, Chalets & Spa",
@@ -3928,6 +3940,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g196504-d23756210-Reviews-Brindos_Lac_&_Chateau-Anglet_Basque_Country.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-01"
+  },
+  "britannia-hotel-trondheim": {
+   "locationId": 17317170,
+   "name": "BRITANNIA HOTEL",
+   "rating": 4.6,
+   "reviewCount": 380,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g190499-d17317170-Reviews-Britannia_Hotel-Trondheim_Trondheim_Municipality_Trondelag_Central_Norway.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "broadwick-soho": {
    "locationId": 23517434,
@@ -12669,6 +12693,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "hotel-de-rome-a-rocco-forte-hotel": {
+   "locationId": 601486,
+   "name": "HOTEL DE ROME",
+   "rating": 4.6,
+   "reviewCount": 1955,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g187323-d601486-Reviews-Hotel_de_Rome-Berlin.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "hotel-de-rougemont-spa": {
    "locationId": 565468,
    "name": "Hotel De Rougemont & Spa",
@@ -18686,15 +18722,16 @@
    "fetched": "2026-12-03"
   },
   "mango-bay-resort": {
-   "locationId": 34251561,
-   "name": "Mango Bay Resort",
-   "rating": 5.0,
-   "reviewCount": 1,
+   "locationId": 596897,
+   "name": "MANGO BAY RESORT",
+   "rating": 4.6,
+   "reviewCount": 2282,
    "ranking": null,
    "awards": [],
-   "url": "https://www.tripadvisor.com/Hotel_Review-g469418-d34251561-Reviews-Mango_Bay_Resort-Phu_Quoc_Island_Kien_Giang_Province.html?m=70260",
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g11236002-d596897-Reviews-Mango_Bay_Resort-Ong_Lang_Phu_Quoc_Island_Kien_Giang_Province.html",
    "status": "OPEN",
-   "fetched": "2026-11-25"
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "mango-house-seychelles": {
    "locationId": 23118132,
@@ -21399,6 +21436,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g35805-d87632-Reviews-Park_Hyatt_Chicago-Chicago_Illinois.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-29"
+  },
+  "park-hyatt-doha-msheireb-downtown": {
+   "locationId": 17769420,
+   "name": "PARK HYATT DOHA",
+   "rating": 4.8,
+   "reviewCount": 1018,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g294009-d17769420-Reviews-Park_Hyatt_Doha-Doha.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "park-hyatt-dubai": {
    "locationId": 573855,
@@ -24221,6 +24270,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g504300-d1800815-Reviews-Saffire_Freycinet-Coles_Bay_Freycinet.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "sagamore-pendry-baltimore": {
+   "locationId": 11982631,
+   "name": "PENDRY BALTIMORE",
+   "rating": 4.6,
+   "reviewCount": 1924,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g60811-d11982631-Reviews-Pendry_Baltimore-Baltimore_Maryland.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "sage-lodge": {
    "locationId": 14008092,
@@ -34556,7 +34617,6 @@
   "annandale-coastal-farm": "2026-11-25",
   "anticavilla-hotel": "2026-12-01",
   "argini-syros": "2026-12-01",
-  "arlo-midtown-building-skydb": "2026-11-25",
   "art-legacy-hotel-baixa-chiado": "2026-12-01",
   "art-paradiso-paradise-city": "2026-12-01",
   "artist-residence-cornwall": "2026-12-01",
@@ -34616,7 +34676,6 @@
   "brach-paris-evok-collection": "2026-12-01",
   "bratus-hotel": "2026-12-01",
   "brick-hotel": "2026-12-01",
-  "britannia-hotel-trondheim": "2026-11-25",
   "browns-hotel-a-rocco-forte-hotel": "2026-11-25",
   "bulgari-hotel-beijing": "2026-11-25",
   "bulgari-hotel-london": "2026-11-25",
@@ -34828,7 +34887,6 @@
   "hotel-continental": "2026-12-01",
   "hotel-d-angleterre-geneva": "2026-12-01",
   "hotel-de-la-plage": "2026-12-01",
-  "hotel-de-rome-a-rocco-forte-hotel": "2026-12-03",
   "hotel-de-russie-rome": "2026-11-25",
   "hotel-del-parque": "2026-12-03",
   "hotel-des-berges": "2026-12-01",
@@ -35068,7 +35126,6 @@
   "paradero-todos-santos-exclusive-experiences": "2026-12-03",
   "paradisus-gran-canaria": "2026-11-25",
   "park-hyatt-beaver-creek-resort-and-spa-vail-valley": "2026-11-29",
-  "park-hyatt-doha-msheireb-downtown": "2026-11-29",
   "park-hyatt-kuala-lumpur": "2026-11-25",
   "park-hyatt-washington": "2026-11-29",
   "parkhotel-egerner-hofe": "2026-11-25",
@@ -35123,7 +35180,6 @@
   "ruth": "2026-12-03",
   "ryotei-hanzuiryo": "2026-12-01",
   "sa-creu-nova-petit-palais": "2026-12-03",
-  "sagamore-pendry-baltimore": "2026-11-29",
   "saii-koh-samui-villas-adult-only": "2026-11-25",
   "sal-salis-ningaloo-reef-safari-camp": "2026-12-02",
   "san-domenico-palace-taormina": "2026-11-25",

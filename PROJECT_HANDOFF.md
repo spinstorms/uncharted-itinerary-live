@@ -557,7 +557,10 @@ data/stayodds-index.json).
 
 ## 4 Dec 2026, 06:00 — browser data run, part 3 (Oliver's built-in browser)
 Same method as part 2 (Google result pages in tab-3, `soStep`, 2 searches per browser_batch, ~20 s apart; no CAPTCHA,
-no Tripadvisor API, no scores changed). Queue items 160–203 of scripts/browser/ta/queue.json done.
+no Tripadvisor API, no scores changed). Queue items 160–215 of scripts/browser/ta/queue.json done.
+Second batch (items 204–215): Tripadvisor +6 (Britannia Trondheim 4.6/380, Pendry Baltimore = Sagamore Pendry 4.6/1,924,
+Park Hyatt Doha 4.8/1,018, Arlo Midtown 4.7/1,902, Mango Bay Phu Quoc 4.6/2,282, Hotel de Rome 4.6/1,955); extra sources
++8 rows for VIVOOD, Faena Miami Beach, Es Saadi (Telegraph 8/10 by Paula Hardy).
 1. Tripadvisor (data/tripadvisor.json, `source: browser ...`): +18 hotels, e.g. Half Moon Jamaica 4.7/3,740, Hôtel de Paris
    Monte-Carlo 4.6/1,387, Andaz Tokyo 4.6/2,308, Regent Porto Montenegro 4.8/797, Four Seasons Whistler 4.6/3,762.
    Accepted by eye: Six Senses Uluwatu = TA "Six Senses Bali" (Pecatu, same listing id since 2018); Castillo del Buen Amor =
@@ -568,7 +571,7 @@ no Tripadvisor API, no scores changed). Queue items 160–203 of scripts/browser
 2. Extra sources (data/browser-extra-sources.json): +34 rows, 11 more hotels (26 total), e.g. Telegraph 9/10 by Hazel Plush
    for The Chedi Katara, Booking 9.5 (2,397) for Grand Park Rovinj, Telegraph 8/10 by Pippa de Bruyn for RAAS Jodhpur.
 3. Photos for the ~45 thin galleries: not started in this part.
-Resume: queue.json index 204 (`python3 /tmp`-style generator = make_batch2.py 204 206 ...). The google.com tab must keep
+Resume: queue.json index 216 (make_batch2.py 216 218, then 218 220 ...; each browser_batch call has a 50 s limit, so 2 searches per call). The google.com tab must keep
 `soStep` in localStorage; clear soTA/soX/soXB after each ingest (done).
 
 ## 4 Dec 2026, 04:50 — 1.3.0 builds + logos everywhere (main session)

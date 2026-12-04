@@ -131,6 +131,62 @@
    "checked": "2026-12-04"
   }
  ],
+ "es-saadi-marrakech-resort-palace": [
+  {
+   "source": "Expedia",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 385,
+   "url": "https://www.expedia.co.uk/Marrakech-Hotels-Es-Saadi-Marrakech-Resort-Palace.h1846741.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/morocco/marrakech/es-saadi-palace-villas",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9,
+   "scale": 10,
+   "reviews": 509,
+   "url": "https://www.booking.com/hotel/ma/essaadi-palace-villas.en-gb.html",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "The Telegraph",
+   "score": 8,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/africa/morocco/marrakech/hotels/es-saadi-resort-marrakech-hotel/",
+   "checked": "2026-12-04",
+   "byline": "Paula Hardy",
+   "type": "critic"
+  }
+ ],
+ "faena-hotel-miami-beach": [
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/miami-beach/faena-hotel-miami-beach",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 8.2,
+   "scale": 10,
+   "reviews": 226,
+   "url": "https://www.booking.com/hotel/us/faena-miami-beach.html",
+   "checked": "2026-12-04"
+  }
+ ],
  "genieerhotel-bergergut": [
   {
    "source": "Booking.com",
@@ -561,6 +617,24 @@
    "scale": 10,
    "reviews": 1,
    "url": "https://www.hotels.com/ho4110619584/",
+   "checked": "2026-12-04"
+  }
+ ],
+ "vivood-landscape-hotel-spa": [
+  {
+   "source": "Booking.com",
+   "score": 9.2,
+   "scale": 10,
+   "reviews": 784,
+   "url": "https://www.booking.com/hotel/es/vivood-hotel-paisaje-only-adults.en-gb.html",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 138,
+   "url": "https://www.expedia.co.uk/Benimantell-Hotels-VIVOOD-Landscape-Hotel-5E-Spa-Adults-Only.h11469528.Hotel-Information",
    "checked": "2026-12-04"
   }
  ],
