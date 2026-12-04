@@ -1171,6 +1171,34 @@
    "checked": "2026-12-04"
   }
  ],
+ "colon-guanahani-tenerife": [
+  {
+   "source": "Booking.com",
+   "score": 9,
+   "scale": 10,
+   "reviews": 382,
+   "url": "https://www.booking.com/hotel/es/colon-guanahani.en-gb.html",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "The Telegraph",
+   "score": 7,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/europe/spain/canary-islands/tenerife/hotels/Hotel-Colon-Guanahani/",
+   "checked": "2026-12-04",
+   "byline": "Joe Cawley",
+   "type": "critic"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.2,
+   "scale": 10,
+   "reviews": 289,
+   "url": "https://www.expedia.co.uk/Adeje-Hotels-Hotel-Colon-Guanahani-Adults-Only.h1110145.Hotel-Information",
+   "checked": "2026-12-04"
+  }
+ ],
  "como-uma-ubud": [
   {
    "source": "Expedia",
@@ -1788,6 +1816,34 @@
    "checked": "2026-12-04"
   }
  ],
+ "four-seasons-hotel-macao": [
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/hong-kong-s-a-r-/to-kwa-wan/four-seasons-hotel-macao--cotai-strip",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Forbes Travel Guide",
+   "score": 5,
+   "scale": 5,
+   "reviews": null,
+   "url": "https://www.forbestravelguide.com/hotels/macau-china/four-seasons-hotel-macao",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.5,
+   "scale": 10,
+   "reviews": 472,
+   "url": "https://www.booking.com/hotel/mo/four-seasons-macao-cotai-strip.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
  "four-seasons-hotel-new-york": [
   {
    "source": "The Telegraph",
@@ -2291,6 +2347,24 @@
    "scale": 10,
    "reviews": 394,
    "url": "https://www.expedia.co.uk/Yaiza-Hotels-Hipotels-Natura-Palace-Adults-Only.h1468176.Hotel-Information",
+   "checked": "2026-12-04"
+  }
+ ],
+ "hostellerie-cedre": [
+  {
+   "source": "Booking.com",
+   "score": 8.8,
+   "scale": 10,
+   "reviews": 815,
+   "url": "https://www.booking.com/hotel/fr/hostellerie-cedre-et-spa-beaune.en-gb.html",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 435,
+   "url": "https://www.expedia.co.uk/Beaune-Hotels-Hostellerie-Cedre-Spa-Beaune.h1105247.Hotel-Information",
    "checked": "2026-12-04"
   }
  ],
@@ -2828,6 +2902,52 @@
    "scale": 10,
    "reviews": 1003,
    "url": "https://uk.hotels.com/ho115943/hotel-vier-jahreszeiten-kempinski-munchen-munich-germany/",
+   "checked": "2026-12-04"
+  }
+ ],
+ "hotel-wailea-maui": [
+  {
+   "source": "Expedia",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 1006,
+   "url": "https://www.expedia.co.uk/Kihei-Hotels-Hotel-Wailea.h85412.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "The Telegraph",
+   "score": 9,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/north-america/united-states/hawaii/maui/hotels/hotel-wailea/",
+   "checked": "2026-12-04",
+   "byline": "Amber Gibson",
+   "type": "critic"
+  },
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/maui/hotel-wailea",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Travel + Leisure",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.travelandleisure.com/hotel-wailea-maui-hotel-review-11994817",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9,
+   "scale": 10,
+   "reviews": 123,
+   "url": "https://www.booking.com/hotel/us/hotel-wailea-relais-chateaux.html",
    "checked": "2026-12-04"
   }
  ],
@@ -3957,6 +4077,16 @@
    "checked": "2026-12-04"
   }
  ],
+ "paac-ciekocinko-hotel-resort-wellness": [
+  {
+   "source": "Booking.com",
+   "score": 8.8,
+   "scale": 10,
+   "reviews": 137,
+   "url": "https://www.booking.com/hotel/pl/palac-ciekocinko.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
  "paiza-lofts": [
   {
    "source": "Booking.com",
@@ -4299,6 +4429,26 @@
    "url": "https://www.telegraph.co.uk/travel/destinations/europe/montenegro/hotels/regent-porto-montenegro-hotel/",
    "checked": "2026-12-04",
    "byline": "Jane Foster",
+   "type": "critic"
+  }
+ ],
+ "riad-fes": [
+  {
+   "source": "Booking.com",
+   "score": 9.3,
+   "scale": 10,
+   "reviews": 224,
+   "url": "https://www.booking.com/hotel/ma/riad-fes.en-gb.html",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "The Telegraph",
+   "score": 8,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/africa/morocco/Fes/hotels/riad-fes-hotel/",
+   "checked": "2026-12-04",
+   "byline": "Tara Stevens",
    "type": "critic"
   }
  ],

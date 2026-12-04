@@ -4242,6 +4242,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "borgo-pignano": {
+   "locationId": 2311923,
+   "name": "BORGO PIGNANO TUSCANY",
+   "rating": 4.8,
+   "reviewCount": 484,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g194951-d2311923-Reviews-Borgo_Pignano_Tuscany-Volterra_Province_of_Pisa_Tuscany.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "borgo-san-felice-resort": {
    "locationId": 275917,
    "name": "Hotel Borgo San Felice",
@@ -4327,6 +4339,18 @@
    "ranking": null,
    "awards": [],
    "url": "https://www.tripadvisor.co.uk/Hotel_Review-g37209-d21513026-Reviews-Bottleworks_Hotel-Indianapolis_Indiana.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "boutique-hotel-alhambra-an-slh-hotel": {
+   "locationId": 1400820,
+   "name": "BOUTIQUE HOTEL ALHAMBRA",
+   "rating": 4.8,
+   "reviewCount": 116,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g297514-d1400820-Reviews-Boutique_Hotel_Alhambra-Mali_Losinj_Losinj_Island_Kvarner_Bay_Islands_Primorje_Gorski_.html",
    "status": "OPEN",
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
@@ -9152,6 +9176,18 @@
    "status": "OPEN",
    "fetched": "2026-12-01"
   },
+  "el-portal": {
+   "locationId": 324197,
+   "name": "EL PORTAL SEDONA HOTEL",
+   "rating": 4.7,
+   "reviewCount": 808,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g31352-d324197-Reviews-El_Portal_Sedona_Hotel-Sedona_Arizona.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "el-silencio-lodge-and-spa": {
    "locationId": 1026700,
    "name": "El Silencio Lodge & Spa",
@@ -12110,6 +12146,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g1556977-d554908-Reviews-Gaia_Retreat_&_Spa-Brooklet_Ballina_Shire.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-01"
+  },
+  "gaia-riverlodge": {
+   "locationId": 308799,
+   "name": "GAIA RIVERLODGE",
+   "rating": 4.9,
+   "reviewCount": 654,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g25299824-d308799-Reviews-Gaia_Riverlodge-Blancaneaux_Cayo.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "galaxy-hotel": {
    "locationId": 2066995,
@@ -15972,6 +16020,18 @@
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
   },
+  "hotel-san-luis-obispo": {
+   "locationId": 17762001,
+   "name": "HOTEL SAN LUIS OBISPO",
+   "rating": 4.4,
+   "reviewCount": 106,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g33026-d17762001-Reviews-Hotel_San_Luis_Obispo-San_Luis_Obispo_San_Luis_Obispo_County_California.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "hotel-sanders": {
    "locationId": 12704075,
    "name": "Hotel Sanders",
@@ -16061,6 +16121,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g796999-d2562917-Reviews-Hotel_Suite_Villa_Maria-La_Caleta_Costa_Adeje.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "hotel-sureno": {
+   "locationId": 25219128,
+   "name": "HOTEL SUREÑO YUCATÁN",
+   "rating": 4.7,
+   "reviewCount": 49,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g150811-d25219128-Reviews-Hotel_Sureno_Yucatan-Merida_Yucatan_Peninsula.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "hotel-swexan": {
    "locationId": 25549372,
@@ -22302,6 +22374,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g187382-d249271-Reviews-Mauritzhof_Hotel_Munster-Muenster_North_Rhine_Westphalia.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-01"
+  },
+  "maximilian": {
+   "locationId": 947612,
+   "name": "HOTEL MAXIMILIAN",
+   "rating": 4.6,
+   "reviewCount": 386,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g187301-d947612-Reviews-Hotel_Maximilian-Oberammergau_Upper_Bavaria_Bavaria.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "maybourne-beverly-hills": {
    "locationId": 1088060,
@@ -33667,6 +33751,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "the-marquesa-hotel": {
+   "locationId": 124849,
+   "name": "MARQUESA HOTEL",
+   "rating": 4.8,
+   "reviewCount": 1693,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g34345-d124849-Reviews-Marquesa_Hotel-Key_West_Florida_Keys_Florida.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "the-maybourne-riviera": {
    "locationId": 23730332,
    "name": "The Maybourne Riviera",
@@ -36977,6 +37073,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "thyme": {
+   "locationId": 6024435,
+   "name": "THYME",
+   "rating": 4.3,
+   "reviewCount": 296,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g1940100-d6024435-Reviews-Thyme-Southrop_Cotswolds_England.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "tiad-autograph-collection": {
    "locationId": 25599388,
    "name": "TIAD, Autograph Collection",
@@ -37040,6 +37148,18 @@
    "ranking": null,
    "awards": [],
    "url": "https://www.tripadvisor.co.uk/Hotel_Review-g469392-d1218468-Reviews-Tintswalo_Atlantic-Hout_Bay_Western_Cape.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "titilaka-by-andean": {
+   "locationId": 878447,
+   "name": "TITILAKA HOTEL",
+   "rating": 4.8,
+   "reviewCount": 593,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g25163387-d878447-Reviews-Titilaka_Hotel-Plateria_Puno_Region.html",
    "status": "OPEN",
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
@@ -39830,8 +39950,6 @@
   "boca-de-agua-bacalar": "2026-12-01",
   "boen-gard": "2026-12-01",
   "boheme-mykonos-town": "2026-12-01",
-  "borgo-pignano": "2026-12-03",
-  "boutique-hotel-alhambra-an-slh-hotel": "2026-12-03",
   "boutique-hotel-puglia-paragon-700-boutique-hotel-spa": "2026-12-02",
   "boutiquehotel-amadeus": "2026-12-03",
   "bulgari-hotel-beijing": "2026-11-25",
@@ -39877,7 +39995,6 @@
   "dvorets-trezini": "2026-12-02",
   "eagles-nest": "2026-12-01",
   "eclipse-at-half-moon-jamaica": "2026-11-25",
-  "el-portal": "2026-12-01",
   "el-questro-the-homestead": "2026-12-01",
   "elewana-the-manor-at-ngorongoro": "2026-11-29",
   "en-hotel": "2026-12-01",
@@ -39898,7 +40015,6 @@
   "french-coco-martinique": "2026-11-25",
   "fuchun-resort-hotel-fuyang": "2026-12-03",
   "fufu-tokyo-ginza": "2026-12-01",
-  "gaia-riverlodge": "2026-11-25",
   "gajoen": "2026-11-25",
   "gardena-grodnerhof-hotel-spa": "2026-12-01",
   "genieer-romantikhotel-das-schiff": "2026-12-01",
@@ -39952,10 +40068,8 @@
   "hotel-restaurant-spa-torkel": "2026-12-01",
   "hotel-saint-augustine": "2026-12-01",
   "hotel-sainte-victoire-vauvenargues": "2026-12-01",
-  "hotel-san-luis-obispo": "2026-12-01",
   "hotel-santa-maria-briones": "2026-12-01",
   "hotel-sevilla": "2026-12-01",
-  "hotel-sureno": "2026-12-03",
   "hotel-villa-favorita-adults-only": "2026-12-03",
   "hotel-weisses-roessl": "2026-12-03",
   "iniala-harbour-house": "2026-12-03",
@@ -40016,7 +40130,6 @@
   "maison-metier": "2026-12-03",
   "makanyi-private-game-lodge-luxury-safari-south-africa": "2026-12-02",
   "mandarin-oriental-lake-como": "2026-11-25",
-  "maximilian": "2026-12-03",
   "mgm-grand": "2026-12-03",
   "milaidhoo-maldives": "2026-11-25",
   "montage-kapalua-bay": "2026-11-25",
@@ -40146,7 +40259,6 @@
   "the-manor-house-at-fancourt": "2026-12-03",
   "the-manse": "2026-12-01",
   "the-marlborough-boutique-hotel-vineyard": "2026-12-02",
-  "the-marquesa-hotel": "2026-11-25",
   "the-middle-house-shanghai": "2026-11-27",
   "the-munro-boutique-hotel": "2026-12-03",
   "the-norumbega": "2026-11-29",
@@ -40167,10 +40279,8 @@
   "the-temple-house-chengdu": "2026-11-27",
   "the-venice-venice-hotel": "2026-12-03",
   "the-white-elephant-palm-beach": "2026-12-03",
-  "thyme": "2026-11-25",
   "tillingham-winery": "2026-12-01",
   "timbers-kauai-ocean-club-residences": "2026-12-03",
-  "titilaka-by-andean": "2026-12-01",
   "tourists": "2026-11-25",
   "tower-at-the-boca-raton": "2026-12-03",
   "tsuruko": "2026-12-01",
