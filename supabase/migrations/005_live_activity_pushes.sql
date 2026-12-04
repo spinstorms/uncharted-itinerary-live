@@ -11,8 +11,14 @@ create table if not exists public.live_activity_pushes (
 alter table public.live_activity_pushes enable row level security;
 -- (no policies: only the Edge Function, with the service role, can touch it)
 
--- Every 5 minutes: send each live flight its time left. Replace <CRON_SECRET> with the same text as the
--- CRON_SECRET Edge Function secret before running. Needs the pg_cron and pg_net extensions (Database → Extensions).
+-- When the last tick ran: the function skips a tick that comes within 4 minutes of the last, so no secret is needed.
+create table if not exists public.live_activity_ticks (
+  id      int primary key,
+  last_at timestamptz
+);
+alter table public.live_activity_ticks enable row level security;
+
+-- Every 5 minutes: send each live flight its time left. Needs the pg_cron and pg_net extensions.
 create extension if not exists pg_cron;
 create extension if not exists pg_net;
 select cron.schedule(
@@ -21,7 +27,7 @@ select cron.schedule(
   $$
   select net.http_post(
     url := 'https://yfupehkygkkccybefuam.supabase.co/functions/v1/live-activity-push',
-    headers := jsonb_build_object('Content-Type', 'application/json', 'x-cron-secret', '<CRON_SECRET>'),
+    headers := jsonb_build_object('Content-Type', 'application/json'),
     body := '{"action":"tick"}'::jsonb
   );
   $$

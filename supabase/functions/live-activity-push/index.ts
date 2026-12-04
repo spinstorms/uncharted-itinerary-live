@@ -1,7 +1,7 @@
 // Supabase Edge Function: live-activity-push (N35, Flighty-style Dynamic Island countdown)
 //
 // The app registers a flight's Live Activity push token (POST {action:"register", token, state, departAt,
-// arriveAt, targetAt}). Every 5 minutes pg_cron calls POST {action:"tick"} with the x-cron-secret header and
+// arriveAt, targetAt}). Every 5 minutes pg_cron calls POST {action:"tick"} (at most one tick per 4 minutes runs) and
 // this sends each live flight's island the time left ("1h" over "29m") through Apple's push service, until
 // 20 minutes after landing, then ends it. Free: text-only pushes, Supabase's free Edge Function allowance.
 //
@@ -9,7 +9,7 @@
 //   APNS_KEY_P8   the whole .p8 file from Apple (Keys → + → Apple Push Notifications service)
 //   APNS_KEY_ID   the key's 10-character Key ID
 //   APNS_TEAM_ID  the 10-character Team ID (top right of developer.apple.com/account)
-//   CRON_SECRET   any long random text; the same text goes in the cron job (migration 005)
+// Deploy with "Verify JWT" OFF (the cron call carries no key; the app sends the publishable key).
 // Optional: APNS_SANDBOX=1 for development builds (TestFlight and the App Store use production).
 
 import { createClient } from "https://esm.sh/@supabase/supabase-js@2";
@@ -147,8 +147,11 @@ Deno.serve(async (req) => {
   }
 
   if (body?.action === "tick") {
-    const secret = Deno.env.get("CRON_SECRET");
-    if (!secret || req.headers.get("x-cron-secret") !== secret) return json({ error: "forbidden" }, 403);
+    // No shared secret to manage: a tick runs at most once every 4 minutes, whoever calls it (pg_cron every 5).
+    const now = Date.now();
+    const { data: last } = await db().from("live_activity_ticks").select("last_at").eq("id", 1).maybeSingle();
+    if (last?.last_at && now - new Date(last.last_at).getTime() < 240_000) return json({ ok: true, skipped: "too soon" });
+    await db().from("live_activity_ticks").upsert({ id: 1, last_at: new Date(now).toISOString() });
     const jwt = await apnsJwt();
     if (!jwt) return json({ ok: false, reason: "APNs key not set" });
     const { data, error } = await db().from("live_activity_pushes").select("*").limit(500);
