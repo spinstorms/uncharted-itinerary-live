@@ -30,6 +30,55 @@
   "xigera-safari-lodge-botswana": [
    4.8,
    18
+  ],
+  "deqin-meri-poodom": [
+   4.0,
+   3
+  ],
+  "hotel-biaclyn-hakodate": [
+   4.9,
+   17
+  ],
+  "lilly-lindenberg": [
+   5.0,
+   17
+  ],
+  "skyra-retreat": [
+   4.8,
+   14
+  ],
+  "soori-penang": [
+   4.8,
+   19
+  ],
+  "the-sanctuary-at-alba-thermal-springs-spa": [
+   4.3,
+   9
+  ],
+  "xitan-hotel-beijing": [
+   4.8,
+   4
+  ],
+  "makanyi-private-game-lodge-luxury-safari-south-africa": [
+   4.9,
+   89
+  ],
+  "the-andros-boutique-hotel": "renamed The Claremont Boutique Hotel - same property",
+  "kinugawa-keisui": [
+   4.6,
+   193
+  ],
+  "lumiere-with-inspirato": [
+   4.8,
+   80
+  ],
+  "one-and-only-nyungwe-house": [
+   4.7,
+   159
+  ],
+  "maison-barriere-vendome": [
+   4.7,
+   120
   ]
  },
  "note_matches": "Stored rating and review count equal what Google shows; these hotels simply have too few Google reviews (<20) to count toward a guest score yet.",
@@ -43,23 +92,37 @@
    "stored": "Beijing Tongbai Mountain Villa 5.0 (1) - a different place",
    "google_hotel_listing": "none found in search",
    "action": "google_place_id set to null"
+  },
+  "cascioni-eco-retreat": {
+   "stored": "Gallicantu Stazzo Retreat 4.9 (161) - a different retreat",
+   "google_hotel_listing": "Cascioni Eco Retreat 4.8 (98)",
+   "action": "google_place_id null; needs re-match"
+  },
+  "como-maalifushi": {
+   "stored": "Maalefushi 4.7 (58) - the island, not the resort",
+   "google_hotel_listing": "COMO Maalifushi, The Maldives 4.8 (232)",
+   "action": "google_place_id null; needs re-match"
+  },
+  "lovella-negra-mountain": {
+   "stored": "L'Ovella Negra Xiringuito 4.2 (567) - a bar/restaurant",
+   "google_hotel_listing": "no rated panel for the lodge in search",
+   "action": "google_place_id null"
   }
  },
  "no_listing_found": [
   "heights-melasti-bali (already marked no place)",
-  "star-tower-studio-city-macao (Google shows the tower, no rating)"
- ],
- "not_checked": [
-  "deqin-meri-poodom",
+  "star-tower-studio-city-macao (Google shows the tower, no rating)",
   "four-seasons-yacht-i",
   "hotel-amade-chateau",
-  "hotel-biaclyn-hakodate",
-  "lilly-lindenberg",
-  "skyra-retreat",
-  "soori-penang",
-  "the-sanctuary-at-alba-thermal-springs-spa",
-  "tsuruko",
-  "xitan-hotel-beijing"
+  "tsuruko (no panel)",
+  "st-regis-bahia-beach-puerto-rico: now Four Seasons Resort Puerto Rico, no panel; stored 'Bahia Beach Resort & Golf Club' 4.7 (157) left as is"
  ],
- "not_done": "Bulk cross-check of the ~450 Google-only hotels: Google's search page now needs a full page load per hotel and showed a CAPTCHA after ~60 fast queries earlier, so this was paused to avoid CAPTCHAs."
+ "not_checked": [],
+ "not_done": "Bulk cross-check of the ~450 Google-only hotels: Google's search page now needs a full page load per hotel and showed a CAPTCHA after ~60 fast queries earlier, so this was paused to avoid CAPTCHAs.",
+ "google_only_name_check": "1120 hotels have Google but no Tripadvisor rating; 30 whose stored Google name differs most from ours were reviewed by name, 10 opened in Google: 3 wrong-place, rest same property (renames/transliterations).",
+ "place_id_rematch_pending": [
+  "genieerhotel-bergergut (Boutique Hotel BERGERGUT 4.8/931, Maps CID 0x47737bf89697d6eb:0x5a1c1fa489946d38)",
+  "cascioni-eco-retreat",
+  "como-maalifushi"
+ ]
 }
