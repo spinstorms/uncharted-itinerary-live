@@ -3932,6 +3932,25 @@
    "checked": "2026-12-04"
   }
  ],
+ "hotel-san-cristobal": [
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/todos-santos/hotel-san-cristobal",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.5,
+   "scale": 10,
+   "reviews": 118,
+   "url": "https://www.booking.com/hotel/mx/san-cristobal.sv.html",
+   "checked": "2026-12-04"
+  }
+ ],
  "hotel-union-ye": [
   {
    "source": "Condé Nast Traveller",
@@ -4050,6 +4069,43 @@
    "url": "https://www.cntraveler.com/hotels/montreal/hotel-william-gray",
    "checked": "2026-12-04",
    "type": "critic"
+  }
+ ],
+ "hotel-zaza-austin": [
+  {
+   "source": "The Telegraph",
+   "score": 9,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/north-america/united-states/texas/austin/hotels/hotel-zaza-austin/",
+   "checked": "2026-12-04",
+   "byline": "Shelley Seale",
+   "type": "critic"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.6,
+   "scale": 10,
+   "reviews": 1016,
+   "url": "https://www.expedia.com/Austin-Hotels-Hotel-ZaZa-Austin.h38505624.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/austin/hotel-zaza-austin",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 8.9,
+   "scale": 10,
+   "reviews": 191,
+   "url": "https://www.booking.com/hotel/us/zaza-austin.html",
+   "checked": "2026-12-04"
   }
  ],
  "hotel-zaza-dallas": [

@@ -934,6 +934,18 @@
    "status": "OPEN",
    "fetched": "2026-12-02"
   },
+  "alpen-wellness-resort-hochfirst": {
+   "locationId": 500483,
+   "name": "Hochfirst The Luxury Mountain Resort",
+   "rating": 4.5,
+   "reviewCount": 238,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g608674-d500483-Reviews-Hochfirst_The_Luxury_Mountain_Resort-Obergurgl_Tirol_Austrian_Alps.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "alpenhof-murnau": {
    "locationId": 199687,
    "name": "Alpenhof Murnau",
@@ -3307,6 +3319,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "ballyvolane-house": {
+   "locationId": 218084,
+   "name": "BALLYVOLANE HOUSE",
+   "rating": 4.8,
+   "reviewCount": 187,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g32980381-d218084-Reviews-Ballyvolane_House-Ballyvolane_County_Cork.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "balzac": {
    "locationId": 194305,
    "name": "HÔTEL BALZAC PARIS & SPA IKOÏ",
@@ -3814,6 +3838,18 @@
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
   },
+  "beaverbrook-town-house": {
+   "locationId": 8605005,
+   "name": "BEAVERBROOK TOWNHOUSE",
+   "rating": 4.6,
+   "reviewCount": 57,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g186338-d8605005-Reviews-Beaverbrook_Townhouse-London_England.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "beckerwyc-house": {
    "locationId": 26567459,
    "name": "Beckerwyc House",
@@ -4158,6 +4194,18 @@
    "ranking": null,
    "awards": [],
    "url": "https://www.tripadvisor.co.uk/Hotel_Review-g55398-d98008-Reviews-Blackberry_Farm-Walland_Tennessee.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "blackbird-byron-bay": {
+   "locationId": 13854557,
+   "name": "Blackbird Luxury Accommodation",
+   "rating": 5,
+   "reviewCount": 51,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g529001-d13854557-Reviews-Blackbird_Luxury_Accommodation-Mullumbimby_Byron_Shire_New_South_Wales.html",
    "status": "OPEN",
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
@@ -11137,6 +11185,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g60745-d89585-Reviews-Four_Seasons_Hotel_Boston-Boston_Massachusetts.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-29"
+  },
+  "four-seasons-cabo-del-sol": {
+   "locationId": 27476616,
+   "name": "Four Seasons Resort Cabo Del Sol",
+   "rating": 4.6,
+   "reviewCount": 75,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g152515-d27476616-Reviews-Four_Seasons_Resort_Cabo_Del_Sol-Cabo_San_Lucas_Los_Cabos_Baja_California.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "four-seasons-cairo-nile-plaza": {
    "locationId": 308077,
@@ -18450,6 +18510,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "jk-place-capri": {
+   "locationId": 628096,
+   "name": "J.K. PLACE CAPRI",
+   "rating": 4.8,
+   "reviewCount": 381,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g187783-d628096-Reviews-J_K_Place_Capri-Capri_Island_of_Capri_Province_of_Naples_Campania.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "jk-place-paris": {
    "locationId": 17761979,
    "name": "J.K. Place Paris",
@@ -24016,6 +24088,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "morgans-rock-reserve-ecolodge": {
+   "locationId": 504689,
+   "name": "Morgan's Rock Reserve and Ecolodge, an SLH Hotel",
+   "rating": 4.7,
+   "reviewCount": 638,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g1627816-d504689-Reviews-Morgan_s_Rock_Reserve_and_Ecolodge_an_SLH_Hotel-Rivas_Rivas_Department.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "morukuru-family-de-hoop": {
    "locationId": 7205405,
    "name": "Morukuru Family De Hoop",
@@ -24241,6 +24325,18 @@
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
   },
+  "namale-the-fiji-islands-resort-and-spa": {
+   "locationId": 312185,
+   "name": "NAMALE RESORT & SPA",
+   "rating": 4.8,
+   "reviewCount": 572,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g297565-d312185-Reviews-Namale_Resort_Spa-Savusavu_Vanua_Levu.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "namia-river-retreat-wellness-inclusive-resort": {
    "locationId": 30212079,
    "name": "Namia River Retreat - Wellness Inclusive Resort",
@@ -24351,6 +24447,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g303681-d1159798-Reviews-Nayara_Alto_Atacama-San_Pedro_de_Atacama_Antofagasta_Region.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "nayara-bocas-del-toro": {
+   "locationId": 21287095,
+   "name": "NAYARA BOCAS DEL TORO",
+   "rating": 4.9,
+   "reviewCount": 244,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g15333086-d21287095-Reviews-Nayara_Bocas_Del_Toro-Bocas_del_Toro_Bocas_del_Toro_Province.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "nayara-gardens": {
    "locationId": 866587,
@@ -24830,6 +24938,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g1019668-d5998844-Reviews-Numazu_Club-Numazu_Shizuoka_Prefecture.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-01"
+  },
+  "number-38-clifton": {
+   "locationId": 211028,
+   "name": "NUMBER THIRTY EIGHT",
+   "rating": 4.7,
+   "reviewCount": 467,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g186220-d211028-Reviews-Number_Thirty_Eight-Bristol_England.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "number-sixteen-firmdale-hotels": {
    "locationId": 188478,
@@ -25325,6 +25445,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "origins-floral-lodge": {
+   "locationId": 13426655,
+   "name": "ORIGINS LODGE",
+   "rating": 4.8,
+   "reviewCount": 132,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g666791-d13426655-Reviews-Origins_Lodge-Bijagua_de_Upala_Province_of_Alajuela.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "orli-la-jolla": {
    "locationId": 25081713,
    "name": "Orli La Jolla",
@@ -25768,6 +25900,18 @@
    "ranking": null,
    "awards": [],
    "url": "https://www.tripadvisor.co.uk/Hotel_Review-g187791-d26689151-Reviews-Palazzo_Roma-Rome_Lazio.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "palazzo-talia": {
+   "locationId": 27413711,
+   "name": "PALAZZO TALÌA",
+   "rating": 4.4,
+   "reviewCount": 58,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g187791-d27413711-Reviews-Palazzo_Talia-Rome_Lazio.html",
    "status": "OPEN",
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
@@ -28919,6 +29063,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g294009-d26496603-Reviews-Rosewood_Doha-Doha.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-01"
+  },
+  "rosewood-guangzhou": {
+   "locationId": 17762067,
+   "name": "ROSEWOOD GUANGZHOU",
+   "rating": 4.1,
+   "reviewCount": 206,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g298555-d17762067-Reviews-Rosewood_Guangzhou-Guangzhou_Guangdong.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "rosewood-hong-kong": {
    "locationId": 15618306,
@@ -34514,6 +34670,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g60742-d255249-Reviews-The_Inn_on_Biltmore_Estate-Asheville_North_Carolina_Mountains.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-03"
+  },
+  "the-islington-hotel": {
+   "locationId": 271669,
+   "name": "ISLINGTON HOTEL",
+   "rating": 4.8,
+   "reviewCount": 740,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g255097-d271669-Reviews-Islington_Hotel-Hobart_Greater_Hobart_Tasmania.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "the-ivey-s-hotel": {
    "locationId": 12086383,
@@ -40892,6 +41060,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "waldorf-astoria-seychelles-platte": {
+   "locationId": 27149613,
+   "name": "Waldorf Astoria Seychelles Platte Island",
+   "rating": 5,
+   "reviewCount": 291,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g27149610-d27149613-Reviews-Waldorf_Astoria_Seychelles_Platte_Island-Platte_Island.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "waldorf-astoria-shanghai-on-the-bund": {
    "locationId": 1800802,
    "name": "Waldorf Astoria Shanghai on the Bund",
@@ -41711,7 +41891,6 @@
   "airelles-venezia-a-virtuoso-preview-property": "2026-11-25",
   "alexander": "2026-12-01",
   "alila-yangshuo": "2026-11-27",
-  "alpen-wellness-resort-hochfirst": "2026-11-25",
   "alpine-falls-ranch": "2026-11-25",
   "aluka-bingin": "2026-12-03",
   "aman-summer-palace-beijing": "2026-11-27",
@@ -41731,14 +41910,11 @@
   "awasi-patagonia-chile": "2026-11-25",
   "ayurveda-resort-sonnhof-gmbh-co-kg": "2026-12-03",
   "azur-lodge": "2026-12-01",
-  "ballyvolane-house": "2026-12-02",
   "banyan-tree-ringha": "2026-12-01",
   "bayerischer-hof-munich": "2026-12-01",
   "be-jardin-escondido-by-coppola": "2026-12-01",
-  "beaverbrook-town-house": "2026-12-01",
   "belvedere-hotel-kingston": "2026-12-01",
   "blackberry-mountain-tennessee": "2026-11-25",
-  "blackbird-byron-bay": "2026-12-01",
   "boca-de-agua-bacalar": "2026-12-01",
   "boen-gard": "2026-12-01",
   "bulgari-hotel-beijing": "2026-11-25",
@@ -41777,7 +41953,6 @@
   "etereo-auberge-riviera-maya": "2026-11-25",
   "finca-la-donaira": "2026-12-01",
   "fouquets-saint-barth": "2026-11-29",
-  "four-seasons-cabo-del-sol": "2026-11-25",
   "four-seasons-cartagena": "2026-12-01",
   "four-seasons-yacht-i": "2026-11-25",
   "fuchun-resort-hotel-fuyang": "2026-12-03",
@@ -41820,7 +41995,6 @@
   "jackalope-hotel-mornington-peninsula": "2026-11-25",
   "jaskolka-dom-i-spa": "2026-12-03",
   "jivana-miyakojima": "2026-12-01",
-  "jk-place-capri": "2026-11-25",
   "joali-being-maldives": "2026-11-25",
   "jumeirah-himalayas-hotel-shanghai": "2026-12-03",
   "kamalame-cay-bahamas": "2026-11-25",
@@ -41854,21 +42028,15 @@
   "mgm-grand": "2026-12-03",
   "montage-kapalua-bay": "2026-11-25",
   "monument": "2026-12-03",
-  "morgans-rock-reserve-ecolodge": "2026-12-01",
   "myconian-panoptis-escape": "2026-12-03",
   "naboa-hotel-tulum": "2026-12-01",
-  "namale-the-fiji-islands-resort-and-spa": "2026-12-03",
-  "nayara-bocas-del-toro": "2026-11-25",
   "nekajui-ritz-carlton-reserve-costa-rica": "2026-11-25",
   "north-island-seychelles": "2026-11-25",
   "not-hotel": "2026-12-03",
-  "number-38-clifton": "2026-12-03",
   "nustar-hotel-cebu": "2026-12-03",
   "one-and-only-nyungwe-house": "2026-11-25",
-  "origins-floral-lodge": "2026-12-03",
   "osteria-sincerita": "2026-12-01",
   "paiza-lofts": "2026-12-02",
-  "palazzo-talia": "2026-11-25",
   "pickering-house-inn": "2026-12-02",
   "prospect-berkshires": "2026-12-01",
   "quercus": "2026-12-01",
@@ -41881,7 +42049,6 @@
   "riad-dar-al-dall-this-time-tomorrow-in-marrakech": "2026-12-03",
   "rissai-valley-a-ritz-carlton-reserve": "2026-11-25",
   "ritz-carlton-masai-mara": "2026-11-25",
-  "rosewood-guangzhou": "2026-11-25",
   "rosewood-mandarina": "2026-11-25",
   "royal-malewane-south-africa": "2026-11-25",
   "ryotei-hanzuiryo": "2026-12-01",
@@ -41929,7 +42096,6 @@
   "the-dorchester-dorchester-collection": "2026-11-25",
   "the-douglas": "2026-12-01",
   "the-hiramatsu-hotels-resorts-kashikojima": "2026-12-03",
-  "the-islington-hotel": "2026-12-03",
   "the-largo": "2026-12-03",
   "the-lindis-ahuriri": "2026-11-25",
   "the-lodge-on-little-st-simons-island": "2026-12-02",
@@ -41960,7 +42126,6 @@
   "villa-fontelunga": "2026-12-03",
   "villa-julius-a-emma-luxury-boutique-retreat": "2026-12-03",
   "villa-korta-katarina-winery": "2026-12-01",
-  "waldorf-astoria-seychelles-platte": "2026-11-25",
   "xigera-safari-lodge-botswana": "2026-11-25",
   "xitan-hotel-beijing": "2026-11-25",
   "yala-yallingup-retreat-and-spa": "2026-12-03",
