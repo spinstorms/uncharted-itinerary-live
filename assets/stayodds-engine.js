@@ -366,21 +366,21 @@ export function computeStayOdds(hotel) {
   if (critic100 != null && guest100 != null) {
     marketOdds = Math.round(critic100 * 0.35 + guest100 * 0.65);
     marketSourceCount = 2;
-    marketFormulaSummary = "Based on 2 sources: Published Critics (35%) + Guest Reviews (65%)";
+    marketFormulaSummary = "Critics & awards (35%) + guest scores combined (65%)";
     sourceBasisShort = "2 sources • Critics + Guests";
   } else if (guest100 != null) {
     marketOdds = guest100;
     marketSourceCount = 1;
     const gName = verifiedGuest?.sourceName || "Guest Reviews";
     marketFormulaSummary = verifiedGuest?.wasDampened
-      ? `Based on 1 source (${gName}, small-sample adjusted)`
-      : `Based on 1 source (${gName})`;
-    sourceBasisShort = `1 source • ${gName}`;
+      ? `Guest scores combined (${gName}, small-sample adjusted)`
+      : `Guest scores combined (${gName})`;
+    sourceBasisShort = "Guest scores combined";
   } else if (critic100 != null) {
     marketOdds = critic100;
     marketSourceCount = 1;
-    marketFormulaSummary = "Based on 1 source (Published Critics)";
-    sourceBasisShort = "1 source • Critics";
+    marketFormulaSummary = "Critics & awards only";
+    sourceBasisShort = "Critics & awards only";
   }
 
   // LAYER 2: Two-Track Headline Score ("Uncharted Verified" vs "StayOdds")
@@ -440,7 +440,7 @@ export function computeStayOdds(hotel) {
       statusBadge = "Uncharted Video Stay";
       statusTone = "accent";
       formulaSummary = `100% Uncharted Itinerary Stay (${personalScoreLabel || `${ours100}%`})`;
-      sourceBasisShort = "1 source • Uncharted Video Stay";
+      sourceBasisShort = "Our own stay";
     }
   } else {
     overallIndex = marketOdds;
@@ -449,12 +449,12 @@ export function computeStayOdds(hotel) {
       formulaSummary = marketFormulaSummary;
     } else if (guest100 != null) {
       weights = { firstHand: 0, market: 100, critics: 0, guests: 100 };
-      statusBadge = "1 Data Source";
+      statusBadge = "Guest scores combined";
       statusTone = "teal";
       formulaSummary = marketFormulaSummary;
     } else if (critic100 != null) {
       weights = { firstHand: 0, market: 100, critics: 100, guests: 0 };
-      statusBadge = "1 Data Source";
+      statusBadge = "Critics & awards only";
       statusTone = "slate";
       formulaSummary = marketFormulaSummary;
     }

@@ -406,11 +406,11 @@ def compute_stayodds_py(h: dict[str, Any]) -> dict[str, Any]:
     elif guest100 is not None:
         market_odds = guest100
         market_src_cnt = 1
-        source_basis_short = "1 source • Guest Reviews"
+        source_basis_short = "Guest scores combined"
     elif critic100 is not None:
         market_odds = critic100
         market_src_cnt = 1
-        source_basis_short = "1 source • Critics"
+        source_basis_short = "Critics & awards only"
 
     # LAYER 2: Two-Track Score ("Uncharted Verified" vs "StayOdds")
     score_track = "verified" if (first_hand and ours100 is not None) else "market"
@@ -458,22 +458,22 @@ def compute_stayodds_py(h: dict[str, Any]) -> dict[str, Any]:
             status_badge = "Uncharted Verified"
             status_tone = "accent"
             formula = f"100% Uncharted Video Stay ({personal_score_label or f'{ours100}%'})"
-            source_basis_short = "1 source • Uncharted Stay"
+            source_basis_short = "Our own stay"
     else:
         overall_idx = market_odds
         if critic100 is not None and guest100 is not None:
             weights = {"firstHand": 0, "market": 100, "critics": 35, "guests": 65}
-            formula = "Based on 2 sources: Published Critics (35%) + Guest Reviews (65%)"
+            formula = "Critics & awards (35%) + guest scores combined (65%)"
         elif guest100 is not None:
             weights = {"firstHand": 0, "market": 100, "critics": 0, "guests": 100}
-            status_badge = "1 Data Source"
+            status_badge = "Guest scores combined"
             status_tone = "teal"
-            formula = "Based on 1 source (Guest Reviews" + (", small-sample adjusted)" if guest_dampened else ")")
+            formula = "Guest scores combined" + (" (small-sample adjusted)" if guest_dampened else "")
         elif critic100 is not None:
             weights = {"firstHand": 0, "market": 100, "critics": 100, "guests": 0}
-            status_badge = "1 Data Source"
+            status_badge = "Critics & awards only"
             status_tone = "slate"
-            formula = "Based on 1 source (Published Critics)"
+            formula = "Critics & awards only"
 
     odds = overall_idx
     if src_cnt >= 2 and overall_idx is not None:
@@ -1882,7 +1882,7 @@ def render_seo_page(
         so_gap_title, so_left_lbl, so_right_lbl = "Critics vs guests", "Critics", "Guests"
     elif so_odds is not None:
         so_verdict = f"{so_band}, rated {o['guest100']}/100 by guests." if o.get("guest100") is not None else so_band + "."
-        so_sub = (f"Built from {so_n_reviews:,} guest reviews." if so_n_reviews else "Built from 1 source.") + " No published critic score yet."
+        so_sub = (f"Built from {so_n_reviews:,} guest reviews." if so_n_reviews else "Built from guest scores combined.") + " No published critic score yet."
         so_gap_title = ""
         so_left_lbl = so_right_lbl = ""
     else:
@@ -2633,15 +2633,15 @@ def render_seo_page(
             }} else if (critic100 != null) {{
               wFH = 0; wCr = 35; wGu = 65;
               odds = mkt;
-              formula = "Based on 2 sources: Published Critics (35%) + Google Reviews (65%)";
+              formula = "Critics & awards (35%) + guest scores combined (65%)";
             }} else {{
               wFH = 0; wCr = 0; wGu = 100;
               odds = mkt;
-              formula = "Based on 1 source (Google Reviews)";
+              formula = "Guest scores combined (Google Reviews)";
             }}
 
             const active = [firstHand ? ours100 : null, critic100, g100].filter((v) => v != null);
-            let badgeText = active.length === 1 ? "1 Data Source" : "Mostly Aligned";
+            let badgeText = active.length === 1 ? "Guest scores combined" : "Mostly Aligned";
             let badgeClass = "tag-teal";
             if (active.length >= 2) {{
               const spread = firstHand && ours100 != null ? Math.abs(ours100 - mkt) : Math.max(...active) - Math.min(...active);
