@@ -375,6 +375,18 @@
    "status": "OPEN",
    "fetched": "2026-12-01"
   },
+  "adler": {
+   "locationId": 269037,
+   "name": "ADLER DOLOMITI",
+   "rating": 4.7,
+   "reviewCount": 2611,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g194841-d269037-Reviews-ADLER_Dolomiti-Ortisei_Val_Gardena_Province_of_South_Tyrol_Trentino_Alto_Adige.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "adler-ritten": {
    "locationId": 17647663,
    "name": "ADLER Ritten",
@@ -6578,6 +6590,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "conservatorium-hotel": {
+   "locationId": 2418096,
+   "name": "Mandarin Oriental Conservatorium",
+   "rating": 4.7,
+   "reviewCount": 2354,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g188590-d2418096-Reviews-Mandarin_Oriental_Conservatorium-Amsterdam_North_Holland_Province.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "constance-lemuria": {
    "locationId": 34608813,
    "name": "Constance Lemuria",
@@ -10121,6 +10145,18 @@
    "status": "OPEN",
    "fetched": "2026-11-29"
   },
+  "four-seasons-peninsula-papagayo": {
+   "locationId": 301231,
+   "name": "Four Seasons Resort Costa Rica",
+   "rating": 4.7,
+   "reviewCount": 2837,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g33883089-d301231-Reviews-Four_Seasons_Resort_Costa_Rica-Nacascolo_Gulf_of_Papagayo_Province_of_Guanacaste.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "four-seasons-punta-mita": {
    "locationId": 153285,
    "name": "Four Seasons Resort Punta Mita",
@@ -12139,6 +12175,18 @@
    "status": "OPEN",
    "fetched": "2026-12-02"
   },
+  "hipotels-natura-palace-lanzarote": {
+   "locationId": 1226528,
+   "name": "HIPOTELS NATURA PALACE",
+   "rating": 4.6,
+   "reviewCount": 7007,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g652121-d1226528-Reviews-Hipotels_Natura_Palace-Playa_Blanca_Lanzarote_Canary_Islands.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "hob-knob": {
    "locationId": 33971242,
    "name": "Hob Knob",
@@ -12915,6 +12963,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g1850528-d1050287-Reviews-Hotel_Die_Sonne_Frankenberg-Frankenberg_Hesse.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-01"
+  },
+  "hotel-dollenberg": {
+   "locationId": 231089,
+   "name": "SCHWARZWALD RESORT DOLLENBERG",
+   "rating": 4.3,
+   "reviewCount": 857,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g488291-d231089-Reviews-Schwarzwald_Resort_Dollenberg-Bad_Peterstal_Griesbach_Baden_Wurttemberg.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "hotel-drover-autograph-collection": {
    "locationId": 21309610,
@@ -14043,6 +14103,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g150812-d13189438-Reviews-Hotel_Xcaret_Mexico-Playa_del_Carmen_Riviera_Maya.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-03"
+  },
+  "hotel-zaza-dallas": {
+   "locationId": 259593,
+   "name": "HOTEL ZAZA DALLAS UPTOWN",
+   "rating": 4.7,
+   "reviewCount": 2014,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g55711-d259593-Reviews-Hotel_ZaZa_Dallas_Uptown-Dallas_Texas.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "hotel-zaza-memorial-city": {
    "locationId": 12814937,
@@ -18543,6 +18615,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "mandarin-oriental-conservatorium-amsterdam": {
+   "locationId": 2418096,
+   "name": "Mandarin Oriental Conservatorium",
+   "rating": 4.7,
+   "reviewCount": 2354,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g188590-d2418096-Reviews-Mandarin_Oriental_Conservatorium-Amsterdam_North_Holland_Province.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "mandarin-oriental-costa-navarino": {
    "locationId": 25353038,
    "name": "Mandarin Oriental, Costa Navarino",
@@ -19281,6 +19365,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g2312116-d87284-Reviews-Mauna_Kea_Beach_Hotel_Autograph_Collection-Puako_Kohala_Coast.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "mauna-lani-auberge-hawaii": {
+   "locationId": 111599,
+   "name": "Mauna Lani, Auberge Collection",
+   "rating": 4.7,
+   "reviewCount": 1636,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g2312116-d111599-Reviews-Mauna_Lani_Auberge_Collection-Puako_Kohala_Coast_Island_of_Hawaii_Hawaii.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "mauritzhof-hotel-munster": {
    "locationId": 249271,
@@ -22309,6 +22405,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "pic": {
+   "locationId": 232567,
+   "name": "MAISON PIC",
+   "rating": 4.7,
+   "reviewCount": 693,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g187272-d232567-Reviews-Maison_Pic-Valence_Drome_Auvergne_Rhone_Alpes.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "pikaia-lodge-galapagos": {
    "locationId": 4440796,
    "name": "Pikaia Lodge",
@@ -24359,6 +24467,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "royal-evian-resort": {
+   "locationId": 234829,
+   "name": "HOTEL ROYAL",
+   "rating": 4.8,
+   "reviewCount": 1145,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g2056894-d234829-Reviews-Hotel_Royal-Neuvecelle_Evian_les_Bains_Haute_Savoie_Auvergne_Rhone_Alpes.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "royal-hainaut": {
    "locationId": 17471111,
    "name": "Royal Hainaut Spa & Resort Hotel",
@@ -25672,6 +25792,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g479222-d14202143-Reviews-Shipwreck_Lodge-Skeleton_Coast_National_Park_Khomas_Region.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-01"
+  },
+  "shirvan-jeddah-autograph-collection": {
+   "locationId": 23675655,
+   "name": "SHIRVAN Hotel City Yard Jeddah",
+   "rating": 4.7,
+   "reviewCount": 73,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g295419-d23675655-Reviews-SHIRVAN_Hotel_City_Yard_Jeddah-Jeddah_Makkah_Province.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "shisui-a-luxury-collection-hotel-nara": {
    "locationId": 25940711,
@@ -33508,6 +33640,18 @@
    "status": "OPEN",
    "fetched": "2026-12-01"
   },
+  "villa-igiea-a-rocco-forte-hotel": {
+   "locationId": 229058,
+   "name": "VILLA IGIEA",
+   "rating": 4.7,
+   "reviewCount": 412,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g187890-d229058-Reviews-Villa_Igiea-Palermo_Province_of_Palermo_Sicily.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "villa-la-coste": {
    "locationId": 10715297,
    "name": "Villa La Coste",
@@ -34879,7 +35023,6 @@
   "7pines-resort-ibiza-destination": "2026-12-03",
   "7pines-resort-sardinia-part-of-destination": "2026-12-03",
   "acro-suites": "2026-12-01",
-  "adler": "2026-12-03",
   "ahama": "2026-12-01",
   "airelles-palladio-venezia": "2026-12-01",
   "airelles-saint-tropez-chateau-de-la-messardiere": "2026-11-25",
@@ -35030,7 +35173,6 @@
   "como-maalifushi": "2026-11-25",
   "como-uma-ubud": "2026-11-25",
   "conrad-punta-de-mita": "2026-11-25",
-  "conservatorium-hotel": "2026-12-02",
   "conti-di-san-bonifacio": "2026-12-01",
   "coral-sands-inn-cottages-harbour-island": "2026-12-03",
   "corinthia-grand-hotel-astoria-brussels": "2026-11-25",
@@ -35103,7 +35245,6 @@
   "four-seasons-hotel-bogota": "2026-12-01",
   "four-seasons-hotel-macao": "2026-11-29",
   "four-seasons-hotel-new-york": "2026-11-25",
-  "four-seasons-peninsula-papagayo": "2026-11-25",
   "four-seasons-resort-koh-samui": "2026-12-01",
   "four-seasons-yacht-i": "2026-11-25",
   "french-coco-martinique": "2026-11-25",
@@ -35150,7 +35291,6 @@
   "hemingways-ol-seki-mara-camp": "2026-12-01",
   "heure-bleue-palais": "2026-12-01",
   "hilton-frankfurt-gravenbruch": "2026-12-03",
-  "hipotels-natura-palace-lanzarote": "2026-11-25",
   "hitotsu-notojima": "2026-12-01",
   "holzleiten-bio-wellness-hotel": "2026-12-01",
   "homewood": "2026-12-01",
@@ -35180,7 +35320,6 @@
   "hotel-de-la-plage": "2026-12-01",
   "hotel-del-parque": "2026-12-03",
   "hotel-des-berges": "2026-12-01",
-  "hotel-dollenberg": "2026-12-01",
   "hotel-drisco": "2026-12-01",
   "hotel-eden-dorchester-collection": "2026-12-01",
   "hotel-eiger-murren": "2026-12-01",
@@ -35238,7 +35377,6 @@
   "hotel-wailea-maui": "2026-11-25",
   "hotel-weisses-roessl": "2026-12-03",
   "hotel-zaza-austin": "2026-12-03",
-  "hotel-zaza-dallas": "2026-12-03",
   "hyatt-zilara-riviera-maya-adults-only-all-inclusive": "2026-11-29",
   "iberostar-grand-el-mirador-tenerife": "2026-11-25",
   "il-sereno": "2026-11-25",
@@ -35345,7 +35483,6 @@
   "maison-metier": "2026-12-03",
   "maison-soclo": "2026-12-01",
   "makanyi-private-game-lodge-luxury-safari-south-africa": "2026-12-02",
-  "mandarin-oriental-conservatorium-amsterdam": "2026-11-29",
   "mandarin-oriental-lake-como": "2026-11-25",
   "mandarin-oriental-savoy-zurich": "2026-12-03",
   "marrol-s-boutique-hotel": "2026-12-03",
@@ -35353,7 +35490,6 @@
   "mason-pattaya": "2026-12-01",
   "masseria-torre-maizza-a-rocco-forte-hotel": "2026-11-25",
   "matterhorn-focus": "2026-12-01",
-  "mauna-lani-auberge-hawaii": "2026-11-25",
   "maximilian": "2026-12-03",
   "melia-fuerteventura": "2026-11-25",
   "memmo-principe-real": "2026-12-03",
@@ -35413,7 +35549,6 @@
   "patrick-hellmann-schlosshotel": "2026-11-25",
   "pendry-west-hollywood": "2026-11-25",
   "penmaenuchaf": "2026-12-03",
-  "pic": "2026-12-03",
   "pickering-house-inn": "2026-12-02",
   "pillows-grand-boutique-hotel-ter-borch-zwolle": "2026-12-03",
   "platan-manor": "2026-12-03",
@@ -35454,7 +35589,6 @@
   "rosewood-mandarina": "2026-11-25",
   "rosewood-mansion-on-turtle-creek": "2026-11-29",
   "rosewood-washington-dc": "2026-11-25",
-  "royal-evian-resort": "2026-12-01",
   "royal-malewane-south-africa": "2026-11-25",
   "royal-riviera": "2026-12-03",
   "ruth": "2026-12-03",
@@ -35482,7 +35616,6 @@
   "shanghai-jianyeli-capella-hotel": "2026-12-03",
   "shangri-la-hotel-beijing": "2026-12-03",
   "shiguchi": "2026-12-01",
-  "shirvan-jeddah-autograph-collection": "2026-12-03",
   "shishi-iwa-house-karuizawa": "2026-12-03",
   "silversands-grenada": "2026-11-25",
   "singita-grumeti": "2026-11-25",
@@ -35650,7 +35783,6 @@
   "villa-des-orangers-relais-chateaux": "2026-12-03",
   "villa-eden-the-private-retreat": "2026-11-25",
   "villa-fontelunga": "2026-12-03",
-  "villa-igiea-a-rocco-forte-hotel": "2026-11-25",
   "villa-julius-a-emma-luxury-boutique-retreat": "2026-12-03",
   "villa-korta-katarina-winery": "2026-12-01",
   "villa-lario": "2026-12-03",

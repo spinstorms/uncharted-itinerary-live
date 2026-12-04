@@ -131,6 +131,34 @@
    "checked": "2026-12-04"
   }
  ],
+ "dukes-palace-brugge": [
+  {
+   "source": "The Telegraph",
+   "score": 8,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/europe/belgium/bruges/hotels/Hotel-Dukes-Palace/",
+   "checked": "2026-12-04",
+   "byline": "Antony Mason",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.2,
+   "scale": 10,
+   "reviews": 3956,
+   "url": "https://www.booking.com/hotel/be/dukes-palace.en-gb.html",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.6,
+   "scale": 10,
+   "reviews": 1002,
+   "url": "https://www.expedia.co.uk/Bruges-Hotels-Dukes-Palace-By-Dukes-Hotel-Collection.h1853344.Hotel-Information",
+   "checked": "2026-12-04"
+  }
+ ],
  "eau-palm-beach-resort-spa": [
   {
    "source": "Condé Nast Traveler",
@@ -231,6 +259,44 @@
    "url": "https://www.booking.com/hotel/at/bergergut-s-romantik-resort-spa.en-gb.html",
    "checked": "2026-12-04",
    "note": "listed as Bergergut's Romantik Resort & Spa (same property, Afiesl)"
+  }
+ ],
+ "georges-blanc": [
+  {
+   "source": "Booking.com",
+   "score": 8.8,
+   "scale": 10,
+   "reviews": 168,
+   "url": "https://www.booking.com/hotel/fr/georges-blanc-parc-spa.html",
+   "checked": "2026-12-04"
+  }
+ ],
+ "grad-otocec": [
+  {
+   "source": "The Telegraph",
+   "score": 9,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/europe/slovenia/hotels/grad-otocec-hotel/",
+   "checked": "2026-12-04",
+   "byline": "John Malathronas",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.5,
+   "scale": 10,
+   "reviews": 170,
+   "url": "https://www.booking.com/hotel/si/otocec-castle.en-gb.html",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.8,
+   "scale": 10,
+   "reviews": 42,
+   "url": "https://www.expedia.com/Otocec-Hotels-Hotel-Grad-Otocec-Relais-Chateaux.h3145268.Hotel-Information",
+   "checked": "2026-12-04"
   }
  ],
  "grand-park-hotel-rovinj-by-maistra-collection": [
@@ -399,6 +465,25 @@
    "type": "critic"
   }
  ],
+ "hotel-bel-air-la": [
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/los-angeles/hotel-bel-air-dorchester-collection",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.7,
+   "scale": 10,
+   "reviews": 54,
+   "url": "https://www.booking.com/hotel/us/los-angeles-701-stone-canyon-road.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
  "hotel-principe-di-savoia-dorchester-collection": [
   {
    "source": "Expedia",
@@ -479,6 +564,14 @@
    "scale": 10,
    "reviews": 1002,
    "url": "https://www.expedia.com.au/Canberra-Hotels-Hyatt-Hotel-Canberra-A-Park-Hyatt.h13363.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 8.8,
+   "scale": 10,
+   "reviews": 2629,
+   "url": "https://www.booking.com/hotel/au/hyatt-canberra.html",
    "checked": "2026-12-04"
   }
  ],
