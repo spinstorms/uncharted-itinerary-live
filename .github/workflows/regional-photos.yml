@@ -25,7 +25,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/regional-candidates data/regional-photos data/regional-photos.json 2>/dev/null || true
+          for p in data/regional-candidates data/regional-photos data/regional-photos.json; do [ -e "$p" ] && git add "$p"; done
           if git diff --cached --quiet; then exit 0; fi
           git commit -m "Regional fallback photos"
           for i in 1 2 3 4 5; do git pull --rebase origin main && git push origin main && break; sleep $((i*10)); done
