@@ -4489,6 +4489,18 @@
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
   },
+  "bratus-hotel": {
+   "locationId": 25319540,
+   "name": "BRATUS HOTELS",
+   "rating": 4.7,
+   "reviewCount": 31,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g298101-d25319540-Reviews-Bratus_Hotels-Aqaba_Al_Aqabah_Governorate.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "breidenbacher-hof-dusseldorf": {
    "locationId": 1026208,
    "name": "Breidenbacher Hof Düsseldorf",
@@ -6106,6 +6118,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "central-hotel-boutique": {
+   "locationId": 15247896,
+   "name": "CENTRAL HOTEL BOUTIQUE",
+   "rating": 4.8,
+   "reviewCount": 73,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g1028202-d15247896-Reviews-Central_Hotel_Boutique-Chihuahua_Northern_Mexico.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "central-park-voorburg": {
    "locationId": 260063,
    "name": "CENTRAL PARK",
@@ -6397,6 +6421,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g196679-d27430118-Reviews-Chateau_De_Theoule_Hotel_&_Spa-Théoule_sur_Mer_French_Riviera__Cote_d_Azur.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-01"
+  },
+  "chateau-de-vignee": {
+   "locationId": 1047855,
+   "name": "CHATEAU DE VIGNEE",
+   "rating": 4.5,
+   "reviewCount": 453,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g1045444-d1047855-Reviews-Chateau_de_Vignee-Rochefort_The_Ardennes_Wallonia.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "chateau-des-fleurs": {
    "locationId": 229534,
@@ -10452,6 +10488,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g1064346-d2057008-Reviews-Fontsanta_Hotel_Thermal_Spa_&_Wellness-Campos_Majorca.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-01"
+  },
+  "forest-side-hotel": {
+   "locationId": 9977518,
+   "name": "FOREST SIDE",
+   "rating": 4.8,
+   "reviewCount": 608,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g186324-d9977518-Reviews-Forest_Side-Grasmere_Lake_District_Cumbria_England.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "forestis-dolomites": {
    "locationId": 1723403,
@@ -16112,6 +16160,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "hotel-villa-sorgenfrei-restaurant-atelier-sanssouci": {
+   "locationId": 621358,
+   "name": "HOTEL VILLA SORGENFREI",
+   "rating": 4.5,
+   "reviewCount": 183,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g679037-d621358-Reviews-Hotel_Villa_Sorgenfrei-Radebeul_Saxony.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "hotel-villino": {
    "locationId": 233212,
    "name": "Hotel Restaurant VILLINO",
@@ -16831,6 +16891,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g150810-d25347353-Reviews-Impression_Isla_Mujeres_By_Secrets-Isla_Mujeres_Quintana_Roo.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "impression-moxche-by-secrets": {
+   "locationId": 25179780,
+   "name": "IMPRESSION MOXCHÉ",
+   "rating": 4.7,
+   "reviewCount": 2421,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g150812-d25179780-Reviews-Impression_Moxche-Playa_del_Carmen_Yucatan_Peninsula.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "in-lain-hotel-cadonau": {
    "locationId": 2532647,
@@ -20597,6 +20669,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g551617-d192897-Reviews-Longueville_Manor-St_Saviour_Jersey.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-01"
+  },
+  "longueville-manor-hotel-and-restaurant": {
+   "locationId": 192897,
+   "name": "LONGUEVILLE MANOR",
+   "rating": 4.8,
+   "reviewCount": 1312,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g551617-d192897-Reviews-Longueville_Manor-St_Saviour_Jersey_Channel_Islands.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "lopesan-baobab-resort-gran-canaria": {
    "locationId": 1488268,
@@ -25599,6 +25683,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "pnoe-breathing-life": {
+   "locationId": 25083720,
+   "name": "ANANEA PNOÉ",
+   "rating": 4.9,
+   "reviewCount": 296,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g3218366-d25083720-Reviews-Ananea_Pnoe-Karteros_Crete.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "ponte-vedra-inn-club": {
    "locationId": 115373,
    "name": "Ponte Vedra Inn & Club",
@@ -27850,6 +27946,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g187465-d271760-Reviews-Hotel_Rural_Sant_Ignasi-Ciutadella_Menorca.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-03"
+  },
+  "ruth": {
+   "locationId": 23408478,
+   "name": "HOTEL RUTH",
+   "rating": 4.9,
+   "reviewCount": 472,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g189852-d23408478-Reviews-Hotel_Ruth-Stockholm.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "ryokan-onomichi-nishiyama": {
    "locationId": 26344086,
@@ -33223,6 +33331,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g57952-d1194079-Reviews-The_Lodge_at_Primland_Auberge_Collection-Meadows_of_Dan_Virginia.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "the-lodge-at-sea-island-golf-club": {
+   "locationId": 254752,
+   "name": "THE LODGE AT SEA ISLAND",
+   "rating": 4.7,
+   "reviewCount": 359,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g35241-d254752-Reviews-The_Lodge_at_Sea_Island-Saint_Simons_Island_Golden_Isles_of_Georgia_Georgia.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "the-lodge-at-st-edward-park": {
    "locationId": 23297619,
@@ -39487,7 +39607,6 @@
   "boutique-hotel-puglia-paragon-700-boutique-hotel-spa": "2026-12-02",
   "boutique-hotel-restaurant-krone-regensberg": "2026-12-01",
   "boutiquehotel-amadeus": "2026-12-03",
-  "bratus-hotel": "2026-12-01",
   "bulgari-hotel-beijing": "2026-11-25",
   "camissa-house": "2026-12-03",
   "cannua-lodge": "2026-11-25",
@@ -39502,11 +39621,9 @@
   "cascioni-eco-retreat": "2026-12-01",
   "castle-elvira": "2026-12-03",
   "cavas-wine-lodge": "2026-12-03",
-  "central-hotel-boutique": "2026-12-01",
   "chalet-sofija": "2026-12-01",
   "chateau-de-valmer": "2026-12-01",
   "chateau-de-vault-de-lugny": "2026-12-01",
-  "chateau-de-vignee": "2026-12-01",
   "chateau-du-palanquey": "2026-12-01",
   "chateau-richeux-les-maisons-de-bricourt": "2026-11-25",
   "chateau-village-castigno": "2026-12-01",
@@ -39550,7 +39667,6 @@
   "estancia-vik-jose-ignacio": "2026-11-29",
   "etereo-auberge-riviera-maya": "2026-11-25",
   "finca-la-donaira": "2026-12-01",
-  "forest-side-hotel": "2026-12-01",
   "fouquets-saint-barth": "2026-11-29",
   "four-seasons-cabo-del-sol": "2026-11-25",
   "four-seasons-cartagena": "2026-12-01",
@@ -39618,9 +39734,7 @@
   "hotel-signum": "2026-12-01",
   "hotel-sureno": "2026-12-03",
   "hotel-villa-favorita-adults-only": "2026-12-03",
-  "hotel-villa-sorgenfrei-restaurant-atelier-sanssouci": "2026-12-03",
   "hotel-weisses-roessl": "2026-12-03",
-  "impression-moxche-by-secrets": "2026-11-25",
   "iniala-harbour-house": "2026-12-03",
   "interno-marche": "2026-12-03",
   "irene-pool-villa-resort-koh-lipe": "2026-12-01",
@@ -39673,7 +39787,6 @@
   "lilly-lindenberg": "2026-12-01",
   "limestone-santorini": "2026-12-01",
   "lion-sands-game-reserve": "2026-11-29",
-  "longueville-manor-hotel-and-restaurant": "2026-12-03",
   "lovella-negra-mountain": "2026-12-03",
   "lumiere-with-inspirato": "2026-12-02",
   "lyla-restaurant-rooms": "2026-12-03",
@@ -39717,7 +39830,6 @@
   "penmaenuchaf": "2026-12-03",
   "pickering-house-inn": "2026-12-02",
   "platan-manor": "2026-12-03",
-  "pnoe-breathing-life": "2026-12-03",
   "posada-del-angel": "2026-12-03",
   "post-lech-arlberg": "2026-12-01",
   "predi-son-jaumell": "2026-12-03",
@@ -39740,7 +39852,6 @@
   "rosewood-mandarina": "2026-11-25",
   "rosewood-washington-dc": "2026-11-25",
   "royal-malewane-south-africa": "2026-11-25",
-  "ruth": "2026-12-03",
   "ryotei-hanzuiryo": "2026-12-01",
   "sa-creu-nova-petit-palais": "2026-12-03",
   "sal-salis-ningaloo-reef-safari-camp": "2026-12-02",
@@ -39811,7 +39922,6 @@
   "the-lincoln-hotel": "2026-12-03",
   "the-lindis-ahuriri": "2026-11-25",
   "the-lodge-at-blue-sky-auberge-resorts-collection": "2026-11-25",
-  "the-lodge-at-sea-island-golf-club": "2026-12-03",
   "the-lodge-on-little-st-simons-island": "2026-12-02",
   "the-lodge-spa-at-brush-creek-ranch": "2026-12-02",
   "the-londoner-hotel-macau": "2026-12-03",

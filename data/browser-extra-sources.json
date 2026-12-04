@@ -1059,6 +1059,24 @@
    "type": "critic"
   }
  ],
+ "chateau-de-la-gaude": [
+  {
+   "source": "Booking.com",
+   "score": 9.2,
+   "scale": 10,
+   "reviews": 715,
+   "url": "https://www.booking.com/hotel/fr/chateau-de-la-gaude.en-gb.html",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.6,
+   "scale": 10,
+   "reviews": 224,
+   "url": "https://www.expedia.co.uk/Aix-En-Provence-Hotels-Chateau-De-La-Gaude.h37138773.Hotel-Information",
+   "checked": "2026-12-04"
+  }
+ ],
  "chateau-eza": [
   {
    "source": "Booking.com",
@@ -1150,6 +1168,33 @@
    "scale": 10,
    "reviews": 252,
    "url": "https://www.booking.com/hotel/ag/cocos-all-inclusive.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
+ "como-uma-ubud": [
+  {
+   "source": "Expedia",
+   "score": 9.8,
+   "scale": 10,
+   "reviews": 398,
+   "url": "https://www.expedia.co.uk/Ubud-Hotels-COMO-Uma-Ubud.h1322160.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Condé Nast Traveller",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveller.com/hotels/bali/como-uma-ubud-bali",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.3,
+   "scale": 10,
+   "reviews": 168,
+   "url": "https://www.booking.com/hotel/id/uma-ubud.en-gb.html",
    "checked": "2026-12-04"
   }
  ],
@@ -1733,6 +1778,25 @@
    "scale": null,
    "reviews": null,
    "url": "https://www.cntraveler.com/hotels/costa-rica/guanacaste/four-seasons-resort-costa-rica-at-peninsula-papagayo",
+   "checked": "2026-12-04",
+   "type": "critic"
+  }
+ ],
+ "four-seasons-resort-koh-samui": [
+  {
+   "source": "Booking.com",
+   "score": 9.8,
+   "scale": 10,
+   "reviews": 154,
+   "url": "https://www.booking.com/hotel/th/four-seasons-resort-koh-samui.en-gb.html",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Condé Nast Traveller",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveller.com/hotels/5-surat-thani/four-seasons-koh-samui-thailand-hotel-review",
    "checked": "2026-12-04",
    "type": "critic"
   }
@@ -4512,6 +4576,17 @@
    "checked": "2026-12-04"
   }
  ],
+ "soho-house-amsterdam": [
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/soho-house-amsterdam",
+   "checked": "2026-12-04",
+   "type": "critic"
+  }
+ ],
  "solage-auberge-resorts-collection": [
   {
    "source": "Condé Nast Traveler",
@@ -4654,6 +4729,33 @@
    "scale": 10,
    "reviews": 371,
    "url": "https://www.booking.com/hotel/de/strandhaus-zimmer-suiten-im-spreewald.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
+ "taj-51-buckingham-gate-suites-and-residences": [
+  {
+   "source": "Forbes Travel Guide",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.forbestravelguide.com/hotels/london-united-kingdom/taj-51-buckingham-gate-suites-and-residences",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 8.9,
+   "scale": 10,
+   "reviews": 210,
+   "url": "https://www.booking.com/hotel/gb/51-buckingham-gate-taj-suites-and-residences.en-gb.html",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.8,
+   "scale": 10,
+   "reviews": 770,
+   "url": "https://www.expedia.co.uk/London-Hotels-Taj-51-Buckingham-Gate.h8563.Hotel-Information",
    "checked": "2026-12-04"
   }
  ],
