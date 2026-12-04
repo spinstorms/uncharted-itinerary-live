@@ -14,4 +14,5 @@ const pick=()=>{const seen=new Set();return res.filter(x=>{const a=x.w/x.h; cons
 await run();
 if(pick().length<8){const links=[...new Set([...document.querySelectorAll('a[href]')].map(a=>a.href.split('#')[0]).filter(h=>h.startsWith(location.origin)&&h!==location.href&&/gallery|photo|rooms|suites|villas|accommodation|stay|tented|lodge/i.test(h)))].sort((a,b)=>(/galler|photo/i.test(b)?1:0)-(/galler|photo/i.test(a)?1:0)).slice(0,2);
 for(const l of links){try{const h=await (await fetch(l)).text(); grab(new DOMParser().parseFromString(h,'text/html'),l,false);}catch(e){}} await run();}
-return JSON.stringify({id:ID,loc:location.href,p:pick().slice(0,12).map(x=>[x.u,x.w,x.h])})
+let P=pick(); if(P.length<4){const seen=new Set(P.map(x=>x.u)); const t2=res.filter(x=>!seen.has(x.u)&&x.w>=1000&&x.w<1200&&x.w/x.h>=1.25&&x.w/x.h<=2.4).sort((a,b)=>b.w-a.w); const k2=new Set(); P=P.concat(t2.filter(x=>{const k=x.u.split('?')[0].replace(/^.*\//,''); if(k2.has(k))return false; k2.add(k); return true}));}
+return JSON.stringify({id:ID,loc:location.href,p:P.slice(0,12).map(x=>[x.u,x.w,x.h])})
