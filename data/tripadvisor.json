@@ -4235,6 +4235,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "cap-karoso-sumba": {
+   "locationId": 25412408,
+   "name": "CAP KAROSO",
+   "rating": 4.8,
+   "reviewCount": 233,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g25414723-d25412408-Reviews-Cap_Karoso-Ate_Dalo_Sumba_East_Nusa_Tenggara.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "cap-maison-st-lucia": {
    "locationId": 1091083,
    "name": "Cap Maison Resort & Spa",
@@ -5258,6 +5270,18 @@
    "status": "OPEN",
    "fetched": "2026-12-01"
   },
+  "chateau-de-la-barre": {
+   "locationId": 207111,
+   "name": "CHÂTEAU DE LA BARRE",
+   "rating": 4.8,
+   "reviewCount": 174,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g656508-d207111-Reviews-Chateau_de_La_Barre-Conflans_sur_Anille_Sarthe_Pays_de_la_Loire.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "chateau-de-la-resle": {
    "locationId": 1897445,
    "name": "Chateau De La Resle",
@@ -5786,6 +5810,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "cocana-gili-t": {
+   "locationId": 26839401,
+   "name": "Cocana Resort Gili Trawangan",
+   "rating": 4.7,
+   "reviewCount": 249,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g664666-d26839401-Reviews-Cocana_Resort_Gili_Trawangan-Gili_Trawangan_Gili_Islands_Pemenang_Lombok_West_Nusa_Te.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "colegio-charm-house": {
    "locationId": 23560635,
    "name": "Colégio Charm House",
@@ -5939,6 +5975,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g255103-d8490168-Reviews-COMO_The_Treasury-Perth_Greater_Perth.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "como-uma-canggu": {
+   "locationId": 12934526,
+   "name": "COMO CANGGU",
+   "rating": 4.5,
+   "reviewCount": 565,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g311298-d12934526-Reviews-COMO_Canggu-Canggu_North_Kuta_Badung_Regency_Bali.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "compass-house-boutique-hotel": {
    "locationId": 1384351,
@@ -6511,6 +6559,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g20957382-d21498717-Reviews-Cove_Paros-Naousa_Paros.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-01"
+  },
+  "craggy-range-luxury-vineyard-retreat": {
+   "locationId": 2515901,
+   "name": "CRAGGY RANGE",
+   "rating": 4.9,
+   "reviewCount": 398,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g1556973-d2515901-Reviews-Craggy_Range-Havelock_North_Hawke_s_Bay_Region_North_Island.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "crillon-le-brave": {
    "locationId": 246981,
@@ -7413,6 +7473,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g652121-d11876205-Reviews-Elba_Lanzarote_Royal_Village_Resort-Playa_Blanca_Lanzarote.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "element-by-westin-ubud": {
+   "locationId": 13399688,
+   "name": "Element by Marriott Bali Ubud",
+   "rating": 4.6,
+   "reviewCount": 793,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g297701-d13399688-Reviews-Element_by_Marriott_Bali_Ubud-Ubud_Gianyar_Regency_Bali.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "elements-of-byron": {
    "locationId": 8554777,
@@ -8449,15 +8521,16 @@
    "fetched": "2026-12-03"
   },
   "finolhu-baa-atoll": {
-   "locationId": 32763490,
-   "name": "Seaside Finolhu Baa Atoll Maldives, a Member of Design Hotels",
-   "rating": 5.0,
-   "reviewCount": 2,
+   "locationId": 10256431,
+   "name": "Finolhu, a Seaside Collection Resort",
+   "rating": 4.9,
+   "reviewCount": 4164,
    "ranking": null,
    "awards": [],
-   "url": "https://www.tripadvisor.com/Hotel_Review-g298326-d32763490-Reviews-Seaside_Finolhu_Baa_Atoll_Maldives_a_Member_of_Design_Hotels-Baa_Atoll_Maldives.html?m=70260",
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g12219072-d10256431-Reviews-Finolhu_a_Seaside_Collection_Resort-Kanufushi.html",
    "status": "OPEN",
-   "fetched": "2026-11-25"
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "fisher-island-club": {
    "locationId": 111883,
@@ -15037,6 +15110,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "kwandwe-private-game-reserve": {
+   "locationId": 754697,
+   "name": "Kwandwe Private Game Reserve",
+   "rating": 5,
+   "reviewCount": 97,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g471862-d754697-Reviews-Kwandwe_Private_Game_Reserve_Great_Fish_River_Lodge-Kwandwe_Private_Game_Reserve_Easter.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "l-auberge-basque": {
    "locationId": 2308993,
    "name": "L'Auberge Basque",
@@ -15333,6 +15418,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g187782-d579275-Reviews-Maison_La_Minervetta-Sorrento_Province_of_Naples.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "la-mirande": {
+   "locationId": 242364,
+   "name": "HÔTEL LA MIRANDE",
+   "rating": 4.5,
+   "reviewCount": 679,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g187212-d242364-Reviews-Hotel_La_Mirande-Avignon_Vaucluse_Provence_Alpes_Cote_d_Azur.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "la-monastica-resort-spa": {
    "locationId": 28047590,
@@ -16059,6 +16156,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g580180-d2001896-Reviews-Le_Mas_les_Eydins-Bonnieux_Luberon.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-01"
+  },
+  "le-meridien-maldives": {
+   "locationId": 23565173,
+   "name": "Le Méridien Maldives Resort & Spa",
+   "rating": 4.9,
+   "reviewCount": 1022,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g25341446-d23565173-Reviews-Le_Meridien_Maldives_Resort_Spa-Thilamaafushi.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "le-meurice": {
    "locationId": 188732,
@@ -17797,6 +17906,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g182182-d183286-Reviews-Manoir_Hovey-North_Hatley_Quebec.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "manor-house-castle-combe": {
+   "locationId": 191624,
+   "name": "THE MANOR HOUSE",
+   "rating": 4.6,
+   "reviewCount": 1854,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g528765-d191624-Reviews-The_Manor_House-Castle_Combe_Cotswolds_England.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "manor-house-lindley": {
    "locationId": 13968372,
@@ -21515,6 +21636,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g293917-d506899-Reviews-Rachamankha-Chiang_Mai_Chiang_Mai_Province.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "radisson-blu-maldives": {
+   "locationId": 20265483,
+   "name": "Radisson Blu Resort Maldives",
+   "rating": 4.8,
+   "reviewCount": 2826,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g20266015-d20265483-Reviews-Radisson_Blu_Resort_Maldives-Huruelhi_Island.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "radisson-blu-resort-gran-canaria": {
    "locationId": 237088,
@@ -25564,6 +25697,18 @@
    "status": "OPEN",
    "fetched": "2026-11-27"
   },
+  "taaktana-labuan-bajo": {
+   "locationId": 27434184,
+   "name": "TA'AKTANA, a Luxury Collection Resort & Spa, Labuan Bajo",
+   "rating": 4.9,
+   "reviewCount": 241,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g1777483-d27434184-Reviews-TA_AKTANA_a_Luxury_Collection_Resort_Spa_Labuan_Bajo-Labuan_Bajo_Flores_East_Nusa_Te.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "tainaron-blue-retreat": {
    "locationId": 7646708,
    "name": "Tainaron Blue Retreat",
@@ -26675,6 +26820,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "the-edge-bali": {
+   "locationId": 1846942,
+   "name": "THE EDGE",
+   "rating": 4.9,
+   "reviewCount": 491,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g1380108-d1846942-Reviews-The_Edge-Pecatu_Bukit_Peninsula_Bali.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "the-egerton-house-hotel": {
    "locationId": 192122,
    "name": "The Egerton House Hotel",
@@ -26916,6 +27073,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g187870-d230427-Reviews-The_Gritti_Palace_a_Luxury_Collection_Hotel_Venice-Venice_City_of_Venice.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "the-grove-hertfordshire": {
+   "locationId": 280722,
+   "name": "THE GROVE HOTEL",
+   "rating": 4.2,
+   "reviewCount": 3822,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g503861-d280722-Reviews-The_Grove_Hotel-Chandler_s_Cross_Hertfordshire_England.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "the-guesthouse-vienna": {
    "locationId": 4406564,
@@ -28302,6 +28471,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g60768-d20246095-Reviews-The_Plaza_Hotel_Pioneer_Park_El_Paso-El_Paso_Texas.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-03"
+  },
+  "the-pod-singapore": {
+   "locationId": 4727829,
+   "name": "THE POD BOUTIQUE CAPSULE HOTEL",
+   "rating": 4.4,
+   "reviewCount": 1451,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g294265-d4727829-Reviews-The_POD_Boutique_Capsule_Hotel-Singapore.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "the-porter-house-hotel-sydney-mgallery": {
    "locationId": 24095584,
@@ -31713,6 +31894,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "villa-treville-positano": {
+   "locationId": 3853410,
+   "name": "VILLA TRE VILLE",
+   "rating": 4.8,
+   "reviewCount": 269,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g194863-d3853410-Reviews-Villa_Tre_Ville-Positano_Amalfi_Coast_Province_of_Salerno_Campania.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "villars-palace": {
    "locationId": 15685295,
    "name": "Villars Palace",
@@ -31824,15 +32017,16 @@
    "fetched": "2026-12-03"
   },
   "w-algarve": {
-   "locationId": 28002382,
-   "name": "W Residences Algarve",
-   "rating": 5.0,
-   "reviewCount": 12,
+   "locationId": 23610772,
+   "name": "W ALGARVE",
+   "rating": 4.3,
+   "reviewCount": 358,
    "ranking": null,
    "awards": [],
-   "url": "https://www.tripadvisor.com/Hotel_Review-g189112-d28002382-Reviews-W_Residences_Algarve-Albufeira_Faro_District.html?m=70260",
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g189112-d23610772-Reviews-W_Algarve-Albufeira_Faro_District_Algarve.html",
    "status": "OPEN",
-   "fetched": "2026-11-25"
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "w-bali-seminyak": {
    "locationId": 1456498,
@@ -32969,7 +33163,6 @@
   "camissa-house": "2026-12-03",
   "canaves-oia-epitome": "2026-11-25",
   "cannua-lodge": "2026-11-25",
-  "cap-karoso-sumba": "2026-11-25",
   "cap-menorca": "2026-12-01",
   "cape-fahn-hotel-koh-samui": "2026-12-01",
   "carlton-cannes-regent": "2026-11-25",
@@ -32994,7 +33187,6 @@
   "central-park-voorburg": "2026-12-01",
   "chalet-sofija": "2026-12-01",
   "charlotte-street-hotel-firmdale-hotels": "2026-12-01",
-  "chateau-de-la-barre": "2026-12-03",
   "chateau-de-la-chevre-dor": "2026-11-25",
   "chateau-de-la-gaude": "2026-11-25",
   "chateau-de-montcaud": "2026-11-25",
@@ -33015,14 +33207,12 @@
   "clayoquot-wilderness-lodge": "2026-11-25",
   "clayton-hotel-members-club-cherry-creek-denver": "2026-12-01",
   "cliff-house-hotel-an-slh-hotel": "2026-12-02",
-  "cocana-gili-t": "2026-11-25",
   "cocos-hotel-antigua": "2026-11-25",
   "colima-71-casa-de-arte-hotel": "2026-12-01",
   "colon-guanahani-tenerife": "2026-11-25",
   "columns": "2026-12-01",
   "como-laucala-island-fiji": "2026-11-25",
   "como-maalifushi": "2026-11-25",
-  "como-uma-canggu": "2026-11-25",
   "como-uma-ubud": "2026-11-25",
   "conrad-punta-de-mita": "2026-11-25",
   "conservatorium-hotel": "2026-12-02",
@@ -33037,7 +33227,6 @@
   "coverley-villa-est-round-hill-hotel-and-villas": "2026-12-02",
   "cowley-manor-experimental": "2026-12-01",
   "coworth-park-dorchester-collection": "2026-11-25",
-  "craggy-range-luxury-vineyard-retreat": "2026-12-01",
   "cristine-bedfor-mahon": "2026-12-01",
   "crockfords-hotel-resorts-world-genting-malaysia": "2026-12-03",
   "cromlix-hotel": "2026-11-25",
@@ -33079,7 +33268,6 @@
   "el-questro-the-homestead": "2026-12-01",
   "elba-palace-golf-fuerteventura": "2026-11-25",
   "elcielo-hotel-restaurant": "2026-12-01",
-  "element-by-westin-ubud": "2026-11-25",
   "elewana-the-manor-at-ngorongoro": "2026-11-29",
   "elix-by-mar-bella-collection": "2026-12-01",
   "emiliano-rio-an-slh-hotel": "2026-11-25",
@@ -33337,7 +33525,6 @@
   "kuda-villingili-maldives": "2026-11-25",
   "kudadoo-maldives": "2026-11-25",
   "kulm-hotel-st-moritz": "2026-11-25",
-  "kwandwe-private-game-reserve": "2026-12-03",
   "l-otel-casa-arca": "2026-12-03",
   "la-bastide-de-gordes": "2026-11-25",
   "la-bonne-etape": "2026-12-03",
@@ -33348,7 +33535,6 @@
   "la-maison": "2026-11-25",
   "la-maison-d-uzes": "2026-12-03",
   "la-maison-des-tetes": "2026-12-03",
-  "la-mirande": "2026-11-25",
   "la-nauve": "2026-12-03",
   "la-palma-capri-an-oetker-collection-hotel": "2026-12-03",
   "la-posta-vecchia-hotel-ladispoli": "2026-12-03",
@@ -33372,7 +33558,6 @@
   "le-kaila": "2026-12-01",
   "le-martin-boutique-hotel": "2026-12-03",
   "le-mas-barossa": "2026-12-03",
-  "le-meridien-maldives": "2026-11-25",
   "le-petit-nice": "2026-12-03",
   "le-place-darmes": "2026-12-01",
   "le-prieure": "2026-12-03",
@@ -33411,7 +33596,6 @@
   "mandarin-oriental-conservatorium-amsterdam": "2026-11-29",
   "mandarin-oriental-lake-como": "2026-11-25",
   "mandarin-oriental-savoy-zurich": "2026-12-03",
-  "manor-house-castle-combe": "2026-11-25",
   "marrol-s-boutique-hotel": "2026-12-03",
   "martinhal-sagres": "2026-11-27",
   "mason-pattaya": "2026-12-01",
@@ -33507,7 +33691,6 @@
   "quercus": "2026-12-01",
   "quinta-sao-jose-do-barrilario-douro-wine-hotel-e-spa": "2026-12-03",
   "raas-devigarh": "2026-11-25",
-  "radisson-blu-maldives": "2026-11-25",
   "radisson-blu-mogan-gran-canaria": "2026-11-25",
   "raffles-at-galaxy-macau": "2026-12-03",
   "raffles-maldives-meradhoo": "2026-11-25",
@@ -33627,7 +33810,6 @@
   "sussurro": "2026-12-03",
   "susurros-del-corazon-auberge": "2026-11-25",
   "swissotel-krasnye-holmy": "2026-12-03",
-  "taaktana-labuan-bajo": "2026-11-25",
   "taj-51-buckingham-gate-suites-and-residences": "2026-12-03",
   "taj-cape-town-south-africa": "2026-11-25",
   "taj-holiday-village-resort-and-spa-goa": "2026-12-03",
@@ -33660,11 +33842,9 @@
   "the-darling": "2026-12-03",
   "the-dorchester-dorchester-collection": "2026-11-25",
   "the-douglas": "2026-12-01",
-  "the-edge-bali": "2026-11-25",
   "the-feathers-hotel-at-woodstock": "2026-12-01",
   "the-fife-arms": "2026-11-25",
   "the-georgian": "2026-12-03",
-  "the-grove-hertfordshire": "2026-11-27",
   "the-gwen-a-luxury-collection-hotel-michigan-avenue-chicago": "2026-12-03",
   "the-harper-langham": "2026-12-01",
   "the-hermitage-hotel": "2026-11-25",
@@ -33709,7 +33889,6 @@
   "the-parker-palm-springs": "2026-12-03",
   "the-pierre-a-taj-hotel-new-york": "2026-12-03",
   "the-plaza-new-york": "2026-11-25",
-  "the-pod-singapore": "2026-11-25",
   "the-point": "2026-12-03",
   "the-potlatch-club-boutique-hotel": "2026-12-01",
   "the-queensberry-hotel": "2026-12-03",
@@ -33779,7 +33958,6 @@
   "villa-rene-lalique": "2026-12-01",
   "villa-san-michele-a-belmond-hotel-florence": "2026-11-25",
   "villa-sielen-diva": "2026-12-03",
-  "villa-treville-positano": "2026-11-25",
   "violino-d-oro": "2026-12-03",
   "vitalhotel-alter-meierhof": "2026-11-25",
   "vivood-landscape-hotel-spa": "2026-12-03",
