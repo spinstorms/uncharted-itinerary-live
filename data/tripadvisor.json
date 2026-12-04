@@ -254,6 +254,18 @@
    "status": "OPEN",
    "fetched": "2026-12-01"
   },
+  "7pines-resort-ibiza-destination": {
+   "locationId": 13008162,
+   "name": "7PINES RESORT IBIZA",
+   "rating": 4.4,
+   "reviewCount": 819,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g673348-d13008162-Reviews-7Pines_Resort_Ibiza-Sant_Josep_de_Sa_Talaia_Ibiza_Balearic_Islands.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "86-cannon-charleston": {
    "locationId": 12076018,
    "name": "86 Cannon Charleston",
@@ -4345,6 +4357,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "bulgari-hotel-roma": {
+   "locationId": 25989148,
+   "name": "BVLGARI HOTEL ROMA",
+   "rating": 4.5,
+   "reviewCount": 184,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g187791-d25989148-Reviews-Bvlgari_Hotel_Roma-Rome_Lazio.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "bulgari-hotel-shanghai": {
    "locationId": 14111510,
    "name": "Bvlgari Hotel Shanghai",
@@ -4532,6 +4556,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g2102288-d148801-Reviews-Calabash_Hotel-Lance_aux_Epines_Saint_George_Parish.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "calcot-manor": {
+   "locationId": 254728,
+   "name": "CALCOT MANOR & SPA",
+   "rating": 4.4,
+   "reviewCount": 1234,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g1533478-d254728-Reviews-Calcot_Manor_Spa-Calcot_Tetbury_Cotswolds_England.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "caldera-house": {
    "locationId": 15130128,
@@ -6138,6 +6174,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g187262-d2194537-Reviews-Cheval_Blanc_Courchevel-Courchevel_Savoie.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "cheval-blanc-lembach": {
+   "locationId": 481523,
+   "name": "AUBERGE DU CHEVAL BLANC",
+   "rating": 4.7,
+   "reviewCount": 974,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g424982-d481523-Reviews-Auberge_du_Cheval_Blanc-Lembach_Bas_Rhin_Grand_Est.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "cheval-blanc-paris": {
    "locationId": 21512039,
@@ -10015,6 +10063,18 @@
    "status": "OPEN",
    "fetched": "2026-11-29"
   },
+  "four-seasons-hotel-bogota": {
+   "locationId": 301960,
+   "name": "FOUR SEASONS HOTEL BOGOTA",
+   "rating": 4.6,
+   "reviewCount": 474,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g294074-d301960-Reviews-Four_Seasons_Hotel_Bogota-Bogota.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "four-seasons-hotel-buenos-aires": {
    "locationId": 302496,
    "name": "Four Seasons Hotel Buenos Aires",
@@ -12292,6 +12352,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "gut-steinbach-hotel-chalets-spa": {
+   "locationId": 654844,
+   "name": "Relais & Chateaux Gut Steinbach Hotel Und Chalets",
+   "rating": 4.6,
+   "reviewCount": 476,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g651826-d654844-Reviews-Relais_Chateaux_Gut_Steinbach_Hotel_Und_Chalets-Reit_im_Winkl_Upper_Bavaria_Bavaria.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "gwegwe-beach-lodge": {
    "locationId": 543607,
    "name": "GweGwe Beach Lodge",
@@ -12959,6 +13031,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g187430-d618958-Reviews-Hospes_Palacio_del_Bailio-Cordoba_Province_of_Cordoba.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-01"
+  },
+  "hostellerie-cedre": {
+   "locationId": 488424,
+   "name": "CÈDRE BEAUNE, A BEAUVALLON HOTEL",
+   "rating": 4.5,
+   "reviewCount": 354,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g187109-d488424-Reviews-Cedre_Beaune_A_Beauvallon_Hotel-Beaune_Cote_d_Or_Bourgogne_Franche_Comte.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "hostellerie-de-levernois": {
    "locationId": 232357,
@@ -22313,6 +22397,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "paac-ciekocinko-hotel-resort-wellness": {
+   "locationId": 6599600,
+   "name": "PALAC CIEKOCINKO HOTEL RESORT & WELLNESS",
+   "rating": 4.6,
+   "reviewCount": 123,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g1188881-d6599600-Reviews-Palac_Ciekocinko_Hotel_Resort_Wellness-Choczewo_Pomerania_Province_Northern_Poland.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "pacuare-lodge": {
    "locationId": 669920,
    "name": "Pacuare Lodge",
@@ -24753,6 +24849,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g293734-d634674-Reviews-Riad_Due-Marrakech_Marrakech_Safi.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-03"
+  },
+  "riad-fes": {
+   "locationId": 525818,
+   "name": "RIAD FES",
+   "rating": 4.6,
+   "reviewCount": 1213,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g293733-d525818-Reviews-Riad_Fes_Relais_Chateaux-Fez_Fez_Meknes.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "riad-laaroussa": {
    "locationId": 633231,
@@ -30933,6 +31041,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "the-library-samui": {
+   "locationId": 628970,
+   "name": "THE LIBRARY",
+   "rating": 4.4,
+   "reviewCount": 940,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g676072-d628970-Reviews-The_Library-Chaweng_Bophut_Ko_Samui_Surat_Thani_Province.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "the-lince-braga": {
    "locationId": 2554262,
    "name": "The Lince Braga",
@@ -36529,6 +36649,18 @@
    "status": "OPEN",
    "fetched": "2026-12-01"
   },
+  "yurbban-passage-hotel-spa": {
+   "locationId": 12694365,
+   "name": "YURBBAN PASSAGE HOTEL & SPA",
+   "rating": 4.9,
+   "reviewCount": 1192,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g187497-d12694365-Reviews-Yurbban_Passage_Hotel_Spa-Barcelona_Catalonia.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "zaborin-niseko": {
    "locationId": 7745400,
    "name": "Zaborin",
@@ -36743,7 +36875,6 @@
  "unmatched": {
   "21-nettleton-boutique-hotel": "2026-12-01",
   "45-park-lane-dorchester-collection": "2026-11-25",
-  "7pines-resort-ibiza-destination": "2026-12-03",
   "7pines-resort-sardinia-part-of-destination": "2026-12-03",
   "acro-suites": "2026-12-01",
   "ahama": "2026-12-01",
@@ -36824,9 +36955,7 @@
   "brick-hotel": "2026-12-01",
   "bulgari-hotel-beijing": "2026-11-25",
   "bulgari-hotel-paris": "2026-11-25",
-  "bulgari-hotel-roma": "2026-11-25",
   "bulgari-hotel-tokyo": "2026-11-25",
-  "calcot-manor": "2026-11-27",
   "camissa-house": "2026-12-03",
   "canaves-oia-epitome": "2026-11-25",
   "cannua-lodge": "2026-11-25",
@@ -36857,7 +36986,6 @@
   "chateau-du-palanquey": "2026-12-01",
   "chateau-richeux-les-maisons-de-bricourt": "2026-11-25",
   "chateau-village-castigno": "2026-12-01",
-  "cheval-blanc-lembach": "2026-12-01",
   "cheval-blanc-randheli": "2026-11-25",
   "cheval-old-town-chambers": "2026-12-02",
   "chiva-som-hua-hin": "2026-12-01",
@@ -36923,7 +37051,6 @@
   "four-seasons-cabo-del-sol": "2026-11-25",
   "four-seasons-cartagena": "2026-12-01",
   "four-seasons-costa-palmas": "2026-11-25",
-  "four-seasons-hotel-bogota": "2026-12-01",
   "four-seasons-yacht-i": "2026-11-25",
   "french-coco-martinique": "2026-11-25",
   "fuchun-resort-hotel-fuyang": "2026-12-03",
@@ -36949,7 +37076,6 @@
   "grays-court-hotel-and-the-bow-room-restaurant": "2026-12-02",
   "guarda-golf-hotel-residences": "2026-12-01",
   "guild-house-philadelphia": "2026-12-01",
-  "gut-steinbach-hotel-chalets-spa": "2026-11-25",
   "gyp-sea-saint-barth": "2026-12-01",
   "hacienda-altagracia-auberge": "2026-11-25",
   "hacienda-vison-hotel": "2026-12-01",
@@ -36965,7 +37091,6 @@
   "hilton-frankfurt-gravenbruch": "2026-12-03",
   "hitotsu-notojima": "2026-12-01",
   "homewood": "2026-12-01",
-  "hostellerie-cedre": "2026-12-01",
   "hotel-albatross": "2026-11-29",
   "hotel-alpenkonig": "2026-12-01",
   "hotel-amade-chateau": "2026-12-02",
@@ -37159,7 +37284,6 @@
   "one-and-only-nyungwe-house": "2026-11-25",
   "origins-floral-lodge": "2026-12-03",
   "osteria-sincerita": "2026-12-01",
-  "paac-ciekocinko-hotel-resort-wellness": "2026-12-01",
   "paiza-lofts": "2026-12-02",
   "palacio-can-marques": "2026-12-03",
   "palacio-de-los-angeles": "2026-12-01",
@@ -37198,7 +37322,6 @@
   "resort-fontes-episcopi": "2026-12-01",
   "revivo-wellness-resort-nusa-dua-bali": "2026-12-03",
   "riad-dar-al-dall-this-time-tomorrow-in-marrakech": "2026-12-03",
-  "riad-fes": "2026-12-03",
   "riad-kniza-marrakech": "2026-12-03",
   "rio-perdido": "2026-11-25",
   "rissai-valley-a-ritz-carlton-reserve": "2026-11-25",
@@ -37299,7 +37422,6 @@
   "the-hornibrook-mansion": "2026-11-25",
   "the-islington-hotel": "2026-12-03",
   "the-largo": "2026-12-03",
-  "the-library-samui": "2026-11-25",
   "the-lincoln-hotel": "2026-12-03",
   "the-lindis-ahuriri": "2026-11-25",
   "the-lodge-at-blue-sky-auberge-resorts-collection": "2026-11-25",

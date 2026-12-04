@@ -367,6 +367,35 @@
    "checked": "2026-12-04"
   }
  ],
+ "browns-hotel-a-rocco-forte-hotel": [
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/united-kingdom/london/brown-s-hotel-london",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "The Telegraph",
+   "score": 9,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/europe/united-kingdom/england/london/central/west-end/mayfair/hotels/browns-hotel/",
+   "checked": "2026-12-04",
+   "byline": "Hazel Plush",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.5,
+   "scale": 10,
+   "reviews": 124,
+   "url": "https://www.booking.com/hotel/gb/rocco-forte-brown-s-london.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
  "cameron-house": [
   {
    "source": "Expedia",
@@ -482,6 +511,24 @@
    "url": "https://www.cntraveler.com/hotels/france/eze/chateau-de-la-chevre-d-or-cote-d-azur",
    "checked": "2026-12-04",
    "type": "critic"
+  }
+ ],
+ "chateau-eza": [
+  {
+   "source": "Booking.com",
+   "score": 9.3,
+   "scale": 10,
+   "reviews": 178,
+   "url": "https://www.booking.com/hotel/fr/chateau-eza.en-gb.html",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.6,
+   "scale": 10,
+   "reviews": 382,
+   "url": "https://www.expedia.co.uk/Monaco-Hotels-Chateau-Eza.h11166.Hotel-Information",
+   "checked": "2026-12-04"
   }
  ],
  "chileno-bay-auberge-cabo": [
@@ -799,6 +846,33 @@
    "scale": 10,
    "reviews": 470,
    "url": "https://www.booking.com/hotel/id/fairfield-by-marriott-bali-kuta-sunset-road.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
+ "fairmont-royal-palm-marrakesh": [
+  {
+   "source": "Condé Nast Traveller",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveller.com/hotels/fairmont-royal-palm-marrakec-hotel-review",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 224,
+   "url": "https://www.expedia.co.uk/Marrakech-Hotels-Fairmont-Royal-Palm-Marrakech.h7553718.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.1,
+   "scale": 10,
+   "reviews": 253,
+   "url": "https://www.booking.com/hotel/ma/fairmont-royal-palm-marrakech.en-gb.html",
    "checked": "2026-12-04"
   }
  ],
@@ -2108,6 +2182,63 @@
    "checked": "2026-12-04"
   }
  ],
+ "rocco-forte-charles-hotel": [
+  {
+   "source": "Expedia",
+   "score": 9.6,
+   "scale": 10,
+   "reviews": 931,
+   "url": "https://www.expedia.co.uk/Munich-Hotels-Rocco-Forte-The-Charles-Hotel.h1683718.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "The Telegraph",
+   "score": 7,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/europe/germany/munich/hotels/the-charles-hotel/",
+   "checked": "2026-12-04",
+   "byline": "John O'Ceallaigh",
+   "type": "critic"
+  },
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/germany/munich/charles-hotel",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.1,
+   "scale": 10,
+   "reviews": 566,
+   "url": "https://www.booking.com/hotel/de/rocco-forte-the-charles.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
+ "roomers": [
+  {
+   "source": "The Telegraph",
+   "score": 9,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/europe/germany/frankfurt/hotels/roomers-frankfurt/",
+   "checked": "2026-12-04",
+   "byline": "Paul Sullivan",
+   "type": "critic"
+  },
+  {
+   "source": "Expedia",
+   "score": 8.8,
+   "scale": 10,
+   "reviews": 897,
+   "url": "https://www.expedia.co.uk/Frankfurt-Hotels-Roomers.h2039619.Hotel-Information",
+   "checked": "2026-12-04"
+  }
+ ],
  "rooms-hotel-tbilisi": [
   {
    "source": "Booking.com",
@@ -2472,6 +2603,14 @@
    "reviews": 931,
    "url": "https://www.expedia.co.uk/Munich-Hotels-Rocco-Forte-The-Charles-Hotel.h1683718.Hotel-Information",
    "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.1,
+   "scale": 10,
+   "reviews": 566,
+   "url": "https://www.booking.com/hotel/de/rocco-forte-the-charles.en-gb.html",
+   "checked": "2026-12-04"
   }
  ],
  "the-chedi-katara-hotel-resort": [
@@ -2645,6 +2784,33 @@
    "scale": 10,
    "reviews": 601,
    "url": "https://www.booking.com/hotel/cl/the-singular-santiago.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
+ "the-soho-hotel-firmdale-hotels": [
+  {
+   "source": "Condé Nast Traveller",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveller.com/hotels/london/the-soho-hotel-london-hotel-review",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.8,
+   "scale": 10,
+   "reviews": 847,
+   "url": "https://www.expedia.co.uk/London-Hotels-The-Soho-Hotel.h1112611.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.6,
+   "scale": 10,
+   "reviews": 539,
+   "url": "https://www.booking.com/hotel/gb/the-soho.en-gb.html",
    "checked": "2026-12-04"
   }
  ],
