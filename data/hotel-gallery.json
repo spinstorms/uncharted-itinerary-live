@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T07:05:26+00:00",
+ "updatedAt": "2026-12-04T07:11:36+00:00",
  "note": "LiteAPI (Nuitee) hotel photos, licensed for display with bookings. Max 8 per hotel.",
  "matchedByName": [],
  "hotels": {
@@ -8979,6 +8979,22 @@
     {
      "u": "https://www.andbeyond.com/wp-content/uploads/sites/5/view-of-the-ngorongoro-crater-and-trees-in-tanzania.jpg",
      "c": ""
+    },
+    {
+     "u": "https://www.andbeyond.com/wp-content/uploads/sites/5/Africa-East-Africa-Tanzania-Ngorongoro-Crater-Lodge-Jamie-Lucas-Wildlife-Zebras-and-sunshine-Web.jpg",
+     "c": "zebras in the crater"
+    },
+    {
+     "u": "https://www.andbeyond.com/wp-content/uploads/sites/5/Walks-and-hikes-andBeyond-Ngorongoro-Crater-Lodge-Website.jpg",
+     "c": "crater rim walk"
+    },
+    {
+     "u": "https://www.andbeyond.com/wp-content/uploads/sites/5/Africa-Tanzania-Ngorongoro-Crater-Lodge-Experience-Dinner-_1-Film-border_Social.jpg",
+     "c": "dinner"
+    },
+    {
+     "u": "https://www.andbeyond.com/wp-content/uploads/sites/5/Tanzania-Ngorongoro-Crater-Lodge-food-and-drinks-16-.jpg",
+     "c": "food and drinks"
     }
    ]
   },
@@ -11073,6 +11089,43 @@
     }
    ]
   },
+  "astoriya": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://www.roccofortehotels.ru/upload/resize_cache/iblock/67e/1920_1440_1619711fa078991f0a23d032687646b21/t4iyvnsxzbtsz15e1xfagfrrsa200e0y.webp",
+     "c": ""
+    },
+    {
+     "u": "https://www.roccofortehotels.ru/upload/resize_cache/iblock/7f7/1920_1280_1619711fa078991f0a23d032687646b21/96211wivxon0bcz20vjkzct8xp757x18.webp",
+     "c": ""
+    },
+    {
+     "u": "https://www.roccofortehotels.ru/upload/resize_cache/iblock/13e/1920_1080_1619711fa078991f0a23d032687646b21/8o0ybt9nsgjuumgdj4c941r8pzv15u4s.webp",
+     "c": "room"
+    },
+    {
+     "u": "https://www.roccofortehotels.ru/upload/resize_cache/iblock/2d6/1920_1440_1619711fa078991f0a23d032687646b21/whk99uhi5qgbz0ikaq1fjavequsetp9l.webp",
+     "c": "suite"
+    },
+    {
+     "u": "https://www.roccofortehotels.ru/upload/resize_cache/iblock/789/1920_1280_1619711fa078991f0a23d032687646b21/slp2qd1o4asgu2tt0frnrt8bek4qz831.webp",
+     "c": "suite"
+    },
+    {
+     "u": "https://www.roccofortehotels.ru/upload/resize_cache/iblock/952/1920_1280_1619711fa078991f0a23d032687646b21/ra0om7kewiztot0vexct2emmnr15fp4l.webp",
+     "c": "suite"
+    },
+    {
+     "u": "https://www.roccofortehotels.ru/upload/resize_cache/iblock/10d/1920_1149_1619711fa078991f0a23d032687646b21/1u7ciuiv7fauzz06lr323jzv17fkt366.webp",
+     "c": "breakfast with a view of St Isaac's Cathedral"
+    },
+    {
+     "u": "https://www.roccofortehotels.ru/upload/resize_cache/iblock/00d/1920_1280_1619711fa078991f0a23d032687646b21/mjmnayont6jaj63cvjjxzohywmk0uo6x.webp",
+     "c": "Rotonda Lounge"
+    }
+   ]
+  },
   "at-sloane": {
    "src": "liteapi",
    "liteapiId": "lp656d246d",
@@ -12105,6 +12158,43 @@
     {
      "u": "https://static.cupid.travel/hotels/ex_77f2d9f0_z.jpg",
      "c": ""
+    }
+   ]
+  },
+  "aya-estate-relais-chateaux": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://d1m7xnn75ypr6t.cloudfront.net/transform/e3c09031-3d27-4d7c-9a4d-f076e597fab7/?io=transform:fill",
+     "c": ""
+    },
+    {
+     "u": "https://d1m7xnn75ypr6t.cloudfront.net/transform/3b314457-572c-429d-a42c-b098e0a23c4a/?io=transform:fill",
+     "c": ""
+    },
+    {
+     "u": "https://d1m7xnn75ypr6t.cloudfront.net/transform/37affed3-dc09-450b-8469-0ad8674daa92/?io=transform:fill",
+     "c": ""
+    },
+    {
+     "u": "https://storage.googleapis.com/webimages-p1nishrd/hotel/2109/images/room/superiorjuniorsuite1.jpg",
+     "c": "superior junior suite"
+    },
+    {
+     "u": "https://storage.googleapis.com/webimages-p1nishrd/hotel/2109/images/room/superiorjuniorsuite2.jpg",
+     "c": "superior junior suite"
+    },
+    {
+     "u": "https://storage.googleapis.com/webimages-p1nishrd/hotel/2109/images/room/prvha.jpg",
+     "c": "villa"
+    },
+    {
+     "u": "https://storage.googleapis.com/webimages-p1nishrd/hotel/2109/images/room/prvha_bedroom.jpg",
+     "c": "villa bedroom"
+    },
+    {
+     "u": "https://storage.googleapis.com/webimages-p1nishrd/hotel/2109/images/room/prvha_living_room.jpg",
+     "c": "villa living room"
     }
    ]
   },
@@ -46736,6 +46826,31 @@
     {
      "u": "https://static.cupid.travel/hotels/219730143.jpg",
      "c": ""
+    }
+   ]
+  },
+  "four-seasons-yacht-i": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://img.uniform.global/p/6-wB6uNMRveYrqrku3Ab2A/N1UZYmpkSYmaz9mexIJWTQ-FSI_YachtExteriorPhoto-copy.webp",
+     "c": "Four Seasons I"
+    },
+    {
+     "u": "https://img.uniform.global/p/6-wB6uNMRveYrqrku3Ab2A/Bk6zJ0zXSXuYhLyfj3dZ1Q-FS-I-270418-014-Grand-Mediterranean-featuring-Egypt.webp",
+     "c": ""
+    },
+    {
+     "u": "https://img.uniform.global/p/6-wB6uNMRveYrqrku3Ab2A/jhM4QaZcSXyR9-RAaJXXNA-FSI_Suite_LOFT_204.webp",
+     "c": "loft suite"
+    },
+    {
+     "u": "https://img.uniform.global/p/6-wB6uNMRveYrqrku3Ab2A/qJBNL-ymSgSjG3GIbwxUOg-FSI_Suite_LOFT_277.webp",
+     "c": "loft suite"
+    },
+    {
+     "u": "https://img.uniform.global/p/6-wB6uNMRveYrqrku3Ab2A/CSEXteV8S72BPi8G5kYC4g-Hammam.webp",
+     "c": "hammam"
     }
    ]
   },
@@ -93002,6 +93117,35 @@
     }
    ]
   },
+  "nobu-ryokan-malibu": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://www.nobuhotels.com/malibu/content/uploads/2024/05/Malibu1-scaled.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.nobuhotels.com/malibu/content/uploads/2024/06/Courtyard-Day.jpg",
+     "c": "courtyard"
+    },
+    {
+     "u": "https://www.nobuhotels.com/malibu/content/uploads/2024/06/Courtyard-Night.jpg",
+     "c": "courtyard at night"
+    },
+    {
+     "u": "https://www.nobuhotels.com/malibu/content/uploads/2024/06/Courtyard-Interior.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.nobuhotels.com/malibu/content/uploads/2024/07/InRoom.jpg",
+     "c": "room"
+    },
+    {
+     "u": "https://www.nobuhotels.com/malibu/content/uploads/2024/10/Stay-Longer-with-Nobu.jpeg",
+     "c": ""
+    }
+   ]
+  },
   "nolinski": {
    "src": "liteapi",
    "liteapiId": "lp9d2d7",
@@ -116422,6 +116566,31 @@
     {
      "u": "https://singita.com/_next/image/?url=https%3A%2F%2Fimages.ctfassets.net%2Fwds1hqrprqxb%2F1J0IJdq9hY3VBPevgmww79%2F3c1f31c1a8e4747a53b321ba799a78d1%2Febony_activities_swimming.jpg&w=3840&q=75",
      "c": ""
+    }
+   ]
+  },
+  "singita-grumeti": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://images.ctfassets.net/wds1hqrprqxb/2HxbArF6twFw07dFcCDsgW/578eed9eee3f1bde8298e104c4b4a68e/Singita_Explore_Room_Ross_Couper_A2L00406__2_.jpg?w=2400",
+     "c": "Singita Explore tented room"
+    },
+    {
+     "u": "https://images.ctfassets.net/wds1hqrprqxb/7wPUjz4ozS1ZZMAJGovLQx/0ec83ae156915dbd67e09784c8410b1f/Singita_Milele_Main_Pool_4_Emma_Jackson.jpg?w=2400",
+     "c": "Singita Milele pool"
+    },
+    {
+     "u": "https://images.ctfassets.net/wds1hqrprqxb/72LPBKYpAq1xlHDLyWJl3c/a8b4b9870d8e64d86c1cb871f88a74cf/Singita_Kilima_Aerial_View.jpg?w=2400",
+     "c": "Singita Kilima from the air"
+    },
+    {
+     "u": "https://images.ctfassets.net/wds1hqrprqxb/38J2SD0Y15zGboTOrump9J/9e339850df0e1c90b67015b4c8165cfe/homepage_grid_sasakwa.jpg?w=2200",
+     "c": "Singita Sasakwa Lodge"
+    },
+    {
+     "u": "https://images.ctfassets.net/wds1hqrprqxb/2RY0vXTvVwo9SzbOkIuqPb/9d4051d778ba5583e8e6b7705ae88ede/Singita-Faru-Faru-Lodge10.jpg?w=2000",
+     "c": "Singita Faru Faru Lodge"
     }
    ]
   },
