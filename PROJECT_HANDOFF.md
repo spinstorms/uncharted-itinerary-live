@@ -672,3 +672,10 @@ Scores now include Booking.com/Expedia/Hotels.com (20+ reviews) and critic score
   `python3 scripts/sync-ratings-from-site.py /home/claude/uncharted-itinerary-live`, add an ota.txt line, commit, push
   (branch app-duo-foldables-and-website-parity) so the apps recalculate too.
 - Data run: queue at 1160 of 1851 (commit f2daa41). Blog outreach: 15 emails + 3 contact forms sent (see ota/outreach notes in chat).
+
+## 4 Dec 2026, 15:25 — outreach emails now use the humanizer, cold-email and influencer-marketing skills (Oliver)
+- Subject "a hotel app I built"; no em/en dashes (the send script refuses to send if one is in the body); a true, specific
+  opening line about something on the recipient's own site; one ask ("Would you be up for taking a look?"); opt-out line.
+- Keeps Oliver's must-haves: widgets with real photos (iPhone, iPad, CarPlay), Watch app, one blended score, head-to-head,
+  guide link, newest video, App Store QR + link. stayodds.com links carry utm_source=<blog>&utm_medium=email&utm_campaign=blogger-feedback.
+- First one sent with the new template: Suitcase Magazine (submissions@). Earlier sends (20 emails + 4 forms incl. The Hotel Guru) used the old template.
