@@ -16,6 +16,14 @@
    "reviews": 199,
    "url": "https://www.expedia.co.uk/Ortisei-Hotels-ADLER-Spa-Resort-Dolomiti.h2723314.Hotel-Information",
    "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.6,
+   "scale": 10,
+   "reviews": 343,
+   "url": "https://www.booking.com/hotel/it/adler-dolomiti-spa.en-gb.html",
+   "checked": "2026-12-04"
   }
  ],
  "alexander-house-and-utopia-spa-an-slh-hotel": [
@@ -431,6 +439,27 @@
    "type": "critic"
   }
  ],
+ "chileno-bay-auberge-cabo": [
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/cabo-san-lucas/chileno-bay-resort-and-residences-an-auberge-resort",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "The Telegraph",
+   "score": 8,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/central-america/mexico/baja-california/los-cabos/hotels/chileno-bay-resort-and-residences-hotel/",
+   "checked": "2026-12-04",
+   "byline": "Darcie Imbert",
+   "type": "critic"
+  }
+ ],
  "cocos-hotel-antigua": [
   {
    "source": "Expedia",
@@ -484,6 +513,16 @@
    "url": "https://www.cntraveler.com/hotels/amsterdam/mandarin-oriental-conservatorium-amsterdam",
    "checked": "2026-12-04",
    "type": "critic"
+  }
+ ],
+ "das-edelweiss": [
+  {
+   "source": "Booking.com",
+   "score": 9.2,
+   "scale": 10,
+   "reviews": 203,
+   "url": "https://www.booking.com/hotel/at/wellnesshotel-edelweiss.en-gb.html",
+   "checked": "2026-12-04"
   }
  ],
  "de-leurope-amsterdam": [
@@ -736,6 +775,17 @@
    "checked": "2026-12-04"
   }
  ],
+ "four-seasons-peninsula-papagayo": [
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/costa-rica/guanacaste/four-seasons-resort-costa-rica-at-peninsula-papagayo",
+   "checked": "2026-12-04",
+   "type": "critic"
+  }
+ ],
  "four-seasons-whistler": [
   {
    "source": "Expedia",
@@ -894,6 +944,24 @@
    "scale": 10,
    "reviews": 2397,
    "url": "https://www.booking.com/hotel/hr/grand-park-rovinj.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
+ "grand-poet-hotel-and-spa-by-semarah": [
+  {
+   "source": "Booking.com",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 4110,
+   "url": "https://www.booking.com/hotel/lv/grand-poet-by-semarah.en-gb.html",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.6,
+   "scale": 10,
+   "reviews": 1009,
+   "url": "https://www.expedia.co.uk/Riga-Hotels-Grand-Poet-Hotel-By-Semarah.h21004378.Hotel-Information",
    "checked": "2026-12-04"
   }
  ],
@@ -2039,6 +2107,44 @@
    "scale": 10,
    "reviews": 1141,
    "url": "https://www.booking.com/hotel/pt/savoy-palace.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
+ "schlosshotel-kronberg-an-slh-hotel": [
+  {
+   "source": "The Telegraph",
+   "score": 9,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/europe/germany/hotels/schlosshotel-kronberg-hotel/",
+   "checked": "2026-12-04",
+   "byline": "Adrian Bridge",
+   "type": "critic"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 747,
+   "url": "https://www.expedia.co.uk/Frankfurt-Hotels-Schlosshotel-Kronberg-Hotel-Frankfurt.h438314.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.3,
+   "scale": 10,
+   "reviews": 1283,
+   "url": "https://www.booking.com/hotel/de/schlosshotel-kronberg.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
+ "shirvan-jeddah-autograph-collection": [
+  {
+   "source": "Expedia",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 61,
+   "url": "https://www.expedia.co.uk/Jeddah-Hotels-SHIRVAN-Hotel-City-Yard-Jeddah.h70313053.Hotel-Information",
    "checked": "2026-12-04"
   }
  ],

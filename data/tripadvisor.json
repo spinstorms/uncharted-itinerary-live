@@ -1959,6 +1959,18 @@
    "status": "OPEN",
    "fetched": "2026-11-29"
   },
+  "andaz-pattaya-jomtien-beach-by-hyatt": {
+   "locationId": 24148652,
+   "name": "ANDAZ PATTAYA JOMTIEM BEACH",
+   "rating": 4.6,
+   "reviewCount": 476,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g2005201-d24148652-Reviews-Andaz_Pattaya_Jomtiem_Beach-Na_Chom_Thian_Sattahip_Chonburi_Province.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "andaz-peninsula-papagayo": {
    "locationId": 5324459,
    "name": "Andaz Peninsula Papagayo Resort, Costa Rica",
@@ -5850,6 +5862,18 @@
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
   },
+  "chateau-de-la-gaude": {
+   "locationId": 17740873,
+   "name": "HOTEL CHATEAU DE LA GAUDE",
+   "rating": 4.5,
+   "reviewCount": 76,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g187209-d17740873-Reviews-Hotel_Chateau_De_La_Gaude-Aix_en_Provence_Bouches_du_Rhone_Provence_Alpes_Cote_d_Azur.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "chateau-de-la-resle": {
    "locationId": 1897445,
    "name": "Chateau De La Resle",
@@ -6640,6 +6664,18 @@
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
   },
+  "como-uma-ubud": {
+   "locationId": 506292,
+   "name": "COMO UMA UBUD BALI",
+   "rating": 4.8,
+   "reviewCount": 2106,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g1933359-d506292-Reviews-COMO_Uma_Ubud_Bali-Kedewatan_Ubud_Gianyar_Regency_Bali.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "compass-house-boutique-hotel": {
    "locationId": 1384351,
    "name": "Compass House Boutique Hotel",
@@ -7315,6 +7351,18 @@
    "ranking": null,
    "awards": [],
    "url": "https://www.tripadvisor.co.uk/Hotel_Review-g660784-d13274364-Reviews-Crockfords_Resorts_World_Genting-Genting_Highlands_Pahang.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "cromlix-hotel": {
+   "locationId": 6206016,
+   "name": "CROMLIX",
+   "rating": 4.6,
+   "reviewCount": 2012,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g186578-d6206016-Reviews-Cromlix-Stirlingshire_Scotland.html",
    "status": "OPEN",
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
@@ -10662,6 +10710,18 @@
    "status": "OPEN",
    "fetched": "2026-11-29"
   },
+  "four-seasons-resort-koh-samui": {
+   "locationId": 633407,
+   "name": "Four Seasons Resort Koh Samui",
+   "rating": 4.8,
+   "reviewCount": 2051,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g1905502-d633407-Reviews-Four_Seasons_Resort_Koh_Samui-Ang_Thong_Ko_Samui_Surat_Thani_Province.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "four-seasons-resort-mallorca-at-formentor": {
    "locationId": 28015444,
    "name": "Four Seasons Resort Mallorca at Formentor",
@@ -12763,6 +12823,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g32847-d12246188-Reviews-Holiday_House_Palm_Springs-Palm_Springs_Greater_Palm_Springs.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-01"
+  },
+  "holzleiten-bio-wellness-hotel": {
+   "locationId": 1437862,
+   "name": "HOTEL HOLZLEITEN",
+   "rating": 4.8,
+   "reviewCount": 1698,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g1195037-d1437862-Reviews-Hotel_Holzleiten-Obsteig_Tirol_Austrian_Alps.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "hoshinoya-fuji": {
    "locationId": 8137694,
@@ -16776,6 +16848,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "kimpton-theta-new-york": {
+   "locationId": 26224889,
+   "name": "Kimpton Theta New York",
+   "rating": 4.3,
+   "reviewCount": 760,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g60763-d26224889-Reviews-Kimpton_Theta_New_York_Times_Square_By_IHG-New_York_City_New_York.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "kinloch-lodge": {
    "locationId": 194186,
    "name": "Kinloch Lodge",
@@ -17162,6 +17246,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g187439-d25390507-Reviews-La_Fonda_Heritage_Hotel_Relais_&_Chateaux-Marbella_Costa_del_Sol.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-03"
+  },
+  "la-gree-des-landes": {
+   "locationId": 1462704,
+   "name": "La Gree Des Landes",
+   "rating": 4.5,
+   "reviewCount": 1560,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g14053085-d1462704-Reviews-La_Gree_Des_Landes_Eco_Hotel_Spa_Yves_Rocher-Cournon_Morbihan_Brittany.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "la-grenouillere": {
    "locationId": 2427625,
@@ -18472,6 +18568,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g196548-d219870-Reviews-Les_Hauts_De_Loire-Onzain_Loir_et_Cher.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-01"
+  },
+  "les-hortensias-du-lac-fontenille-collection": {
+   "locationId": 324780,
+   "name": "LES HORTENSIAS DU LAC",
+   "rating": 4.6,
+   "reviewCount": 519,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g425002-d324780-Reviews-Les_Hortensias_du_Lac-Soorts_Hossegor_Landes_Nouvelle_Aquitaine.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "les-lodges-sainte-victoire": {
    "locationId": 4544599,
@@ -27634,6 +27742,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "soho-house-amsterdam": {
+   "locationId": 17451003,
+   "name": "SOHO HOUSE",
+   "rating": 3.5,
+   "reviewCount": 48,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g188590-d17451003-Reviews-Soho_House-Amsterdam_North_Holland_Province.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "soho-house-austin": {
    "locationId": 33062111,
    "name": "Soho House Austin",
@@ -28535,6 +28655,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g13808671-d7840139-Reviews-Taipei_Marriott_Hotel-Zhongshan_District_Taipei.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-03"
+  },
+  "taj-51-buckingham-gate-suites-and-residences": {
+   "locationId": 559155,
+   "name": "Taj 51 Buckingham Gates Suites And Residences",
+   "rating": 4.8,
+   "reviewCount": 2581,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g186338-d559155-Reviews-Taj_51_Buckingham_Gates_Suites_And_Residences-London_England.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "taj-cape-town-south-africa": {
    "locationId": 1546451,
@@ -34418,6 +34550,18 @@
    "status": "OPEN",
    "fetched": "2026-12-02"
   },
+  "trump-turnberry": {
+   "locationId": 269444,
+   "name": "TRUMP TURNBERRY",
+   "rating": 4.4,
+   "reviewCount": 2415,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g551839-d269444-Reviews-Trump_Turnberry-Turnberry_South_Ayrshire_Ayrshire_Scotland.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "trunk-hotel-yoyogi-park": {
    "locationId": 26725865,
    "name": "Trunk(Hotel) Yoyogi Park",
@@ -36503,7 +36647,6 @@
   "anantara-uluwatu-bali-resort": "2026-11-25",
   "andaz-condesa-mexico-city": "2026-11-29",
   "andaz-macau": "2026-11-29",
-  "andaz-pattaya-jomtien-beach-by-hyatt": "2026-11-25",
   "andaz-vienna-am-belvedere": "2026-12-02",
   "andaz-xiamen": "2026-11-29",
   "andaz-xintiandi-shanghai": "2026-11-29",
@@ -36586,7 +36729,6 @@
   "central-hotel-boutique": "2026-12-01",
   "central-park-voorburg": "2026-12-01",
   "chalet-sofija": "2026-12-01",
-  "chateau-de-la-gaude": "2026-11-25",
   "chateau-de-montcaud": "2026-11-25",
   "chateau-de-valmer": "2026-12-01",
   "chateau-de-vault-de-lugny": "2026-12-01",
@@ -36604,7 +36746,6 @@
   "colon-guanahani-tenerife": "2026-11-25",
   "como-laucala-island-fiji": "2026-11-25",
   "como-maalifushi": "2026-11-25",
-  "como-uma-ubud": "2026-11-25",
   "conti-di-san-bonifacio": "2026-12-01",
   "coral-sands-inn-cottages-harbour-island": "2026-12-03",
   "corinthia-grand-hotel-astoria-brussels": "2026-11-25",
@@ -36615,7 +36756,6 @@
   "coverley-villa-est-round-hill-hotel-and-villas": "2026-12-02",
   "cowley-manor-experimental": "2026-12-01",
   "cristine-bedfor-mahon": "2026-12-01",
-  "cromlix-hotel": "2026-11-25",
   "dar-tantora-the-house-hotel": "2026-12-01",
   "das-achental-resort": "2026-11-25",
   "das-graseck-mountain-hideaway-healthcare": "2026-12-01",
@@ -36666,7 +36806,6 @@
   "four-seasons-costa-palmas": "2026-11-25",
   "four-seasons-hotel-bogota": "2026-12-01",
   "four-seasons-hotel-macao": "2026-11-29",
-  "four-seasons-resort-koh-samui": "2026-12-01",
   "four-seasons-yacht-i": "2026-11-25",
   "french-coco-martinique": "2026-11-25",
   "fuchun-resort-hotel-fuyang": "2026-12-03",
@@ -36707,7 +36846,6 @@
   "heure-bleue-palais": "2026-12-01",
   "hilton-frankfurt-gravenbruch": "2026-12-03",
   "hitotsu-notojima": "2026-12-01",
-  "holzleiten-bio-wellness-hotel": "2026-12-01",
   "homewood": "2026-12-01",
   "hostellerie-cedre": "2026-12-01",
   "hotel-albatross": "2026-11-29",
@@ -36812,7 +36950,6 @@
   "katikies-santorini-pelagos-house": "2026-12-03",
   "kifune-ugenta": "2026-12-01",
   "kimpton-era-midtown-new-york": "2026-11-25",
-  "kimpton-theta-new-york": "2026-11-25",
   "kin-house-wiltshire": "2026-11-25",
   "kinugawa-keisui": "2026-12-03",
   "kofuyuden-beniya": "2026-12-01",
@@ -36827,7 +36964,6 @@
   "la-dimora-hotel-spa": "2026-12-01",
   "la-ferme-saint-simeon": "2026-11-25",
   "la-foresteria-planeta-estate": "2026-12-03",
-  "la-gree-des-landes": "2026-12-03",
   "la-maison": "2026-11-25",
   "la-maison-d-uzes": "2026-12-03",
   "la-maison-des-tetes": "2026-12-03",
@@ -36854,7 +36990,6 @@
   "le-tahaa-pearl-resorts": "2026-11-25",
   "le-vieux-logis": "2026-12-03",
   "leonardslee-house-at-leonardslee-lakes-gardens": "2026-12-01",
-  "les-hortensias-du-lac-fontenille-collection": "2026-12-03",
   "les-lumieres-versailles": "2026-12-01",
   "les-roches": "2026-12-01",
   "les-suites-at-the-cliff-bay-portobay": "2026-12-03",
@@ -36998,7 +37133,6 @@
   "skyra-retreat": "2026-12-01",
   "so": "2026-12-03",
   "sofitel-legend-peoples-grand-hotel-xi-an": "2026-12-01",
-  "soho-house-amsterdam": "2026-12-01",
   "soho-house-holloway": "2026-12-01",
   "soho-house-nashville": "2026-12-01",
   "sola-boutique-hotel": "2026-12-01",
@@ -37025,7 +37159,6 @@
   "susana-balbo-winemakers-house-and-spa-suites-relais-and-chat": "2026-11-25",
   "sussurro": "2026-12-03",
   "susurros-del-corazon-auberge": "2026-11-25",
-  "taj-51-buckingham-gate-suites-and-residences": "2026-12-03",
   "tenir-eco-hotel-shymbulak-mountain-resort": "2026-12-03",
   "teranka-formentera": "2026-12-01",
   "thanda-safari-lodge": "2026-12-03",
