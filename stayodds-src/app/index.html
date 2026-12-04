@@ -44,6 +44,10 @@
     .store.ios { background: var(--ink); color: var(--sand); }
     .store.android { border: 1.5px dashed var(--line); color: var(--sub); cursor: default; }
     .store svg { width: 22px; height: 22px; flex: none; }
+    .webnote { margin: 14px 0 0; padding: 12px 14px; border-radius: 14px; background: #FFF4EC; border: 1px solid #F7C9AE; font-size: 15px; color: var(--ink); }
+    .webnote a { font-weight: 800; color: var(--orange); white-space: nowrap; }
+    .webnote.android { font-size: 16.5px; background: var(--orange); border-color: var(--orange); color: #fff; }
+    .webnote.android a { color: #fff; text-decoration: underline; }
     .made { margin-top: 16px; font-size: 14px; color: var(--sub); }
     .made a { font-weight: 700; }
     .shot { border-radius: 22px; overflow: hidden; border: 1px solid var(--line); box-shadow: 0 18px 50px rgba(0,0,0,.12); background: var(--card); }
@@ -112,6 +116,7 @@
             <span><small>Coming soon to</small>Google Play</span>
           </span>
         </div>
+        <p class="webnote" id="webNote">On Android, or the app isn't available where you are? <a href="/">Use StayOdds on the website &rarr;</a> Every score, the map, compare and trips work in your browser, free.</p>
         <p class="made">Free. Made by us at <a href="https://www.youtube.com/@TheUnchartedItinerary" target="_blank" rel="noopener">The Uncharted Itinerary</a>, the luxury hotel channel.</p>
       </div>
       <div class="shot"><img src="/assets/app-page/head-to-head.webp" width="1400" height="985" alt="StayOdds on iPhone Duo: Mandarin Oriental Bangkok against W Maldives, head to head" /></div>
@@ -174,5 +179,13 @@
 
     <footer>StayOdds · <a href="/guide/">User guide</a> · <a href="/">stayodds.com</a></footer>
   </main>
+  <script>
+  (function(){ /* QR codes point here: Android visitors get the website straight away */
+    if (/android/i.test(navigator.userAgent)) {
+      var n = document.getElementById('webNote');
+      if (n) { n.classList.add('android'); n.innerHTML = 'StayOdds for Android is coming soon to Google Play. <a href="/">Open StayOdds on the website now &rarr;</a>'; }
+    }
+  })();
+  </script>
 </body>
 </html>

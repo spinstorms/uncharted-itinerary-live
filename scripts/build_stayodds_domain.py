@@ -167,6 +167,7 @@ def rewrite_html_for_stayodds(html: str, page_kind: str) -> str:
     html = re.sub(r'href=["\'](?:\.\./)+stayodds/', 'href="/stayodds/', html)
     html = re.sub(r'href=["\'](?:\.\./)+destinations/', 'href="/destinations/', html)
     html = re.sub(r'href=["\'](?:\.\./)+lists/', 'href="/lists/', html)
+    html = re.sub(r'href=["\'](?:\.\./)+collections/', 'href="/collections/', html)
     html = re.sub(r'href=["\'](?:\.\./)+trips/', 'href="/trips/', html)
 
     # On root_compare (/index.html), replace "./" self-links with "/"
@@ -511,6 +512,9 @@ def main() -> None:
     from build_stayodds_site import compute_stayodds_py
 
     list_paths += write_insights(DIST, hotels, load_template("hotels/index.html"), compute_stayodds_py)
+    from build_collections import write_collections
+
+    list_paths += write_collections(DIST, hotels, load_template("hotels/index.html"), compute_stayodds_py)
     # share cards (website and apps): every hotel's sources, ranks, price and photo in one small file
     from build_insights import share_facts
     from build_stayodds_site import get_best_months_py

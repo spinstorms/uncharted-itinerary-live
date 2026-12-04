@@ -1,0 +1,241 @@
+#!/usr/bin/env python3
+"""/collections/ — hotels grouped by the kind of stay (overwater villas, safari lodges, ski, adults-only...).
+
+  /collections/                    index (one photo card per collection)
+  /collections/<slug>/             every hotel in that collection, best StayOdds score first
+  /data/stayodds-collections.json  the same lists for the iOS and Android apps
+
+A hotel is in a collection only when its own name, place or our written verdict says so (or, for overwater
+villas, it is a Maldives / French Polynesia resort); nothing is guessed from photos. Ordering uses the same
+StayOdds score as everywhere else; scores are never changed here.
+"""
+from __future__ import annotations
+
+import html
+import json
+import re
+from pathlib import Path
+from typing import Any, Callable
+
+from build_award_lists import PAGE_CSS, _shell
+
+ROOT = Path(__file__).resolve().parent.parent
+SITE = "https://stayodds.com"
+
+SAFARI_COUNTRIES = {"Kenya", "Tanzania", "Botswana", "Rwanda", "Uganda", "Namibia", "Zambia", "Zimbabwe",
+                    "South Africa", "Malawi", "Mozambique"}
+SKI_PLACES = re.compile(
+    r"courchevel|méribel|meribel|val d'is[eè]re|val-d'is[eè]re|megève|megeve|chamonix|verbier|zermatt|st\.? moritz|"
+    r"gstaad|crans-montana|lech|zürs|zurs|st\.? anton|kitzbühel|kitzbuhel|ischgl|cortina|alta badia|madonna di campiglio|"
+    r"aspen|vail|beaver creek|telluride|jackson hole|park city|deer valley|whistler|niseko|hakuba|tignes|les arcs|"
+    r"andermatt|arosa|davos|klosters|saas-fee|obergurgl|sölden|solden|big sky|sun valley", re.I)
+
+NOT_A_PALACE = re.compile(
+    r"riu palace|b[aá]varo palace|iberostar|\bh10\b|hipotels|gloria palace|palazzo versace|wynn palace|grand lisboa|"
+    r"elba palace|minos palace|platinum palace|chateau marmont|chateau whistler|fort lauderdale|palace hotel tokyo|"
+    r"loft hotel|\bga palace|lido palace|altus palace|coolrooms|patria palace|princes' palace|castle hill inn|"
+    r"castello del sole|gran meli[aá] palacio de isora|il palazzo experimental|palazzo president", re.I)
+
+# slug, title, short label, one-line description, test(h, text) -> bool
+COLLECTIONS: list[dict[str, Any]] = [
+    {"slug": "overwater-villas", "title": "Best overwater villas", "short": "Overwater villas",
+     "sub": "Villas over the lagoon in the Maldives, French Polynesia and beyond, best StayOdds score first.",
+     "test": lambda h, t: bool(re.search(r"over-?water|water villa|water bungalow|lagoon villa|water pavilion", t))
+     or h.get("country") in ("Maldives", "French Polynesia")},
+    {"slug": "safari-lodges", "title": "Best safari lodges & camps", "short": "Safari lodges",
+     "sub": "Lodges and tented camps in Africa's great game reserves, best StayOdds score first.",
+     "test": lambda h, t: h.get("country") in SAFARI_COUNTRIES
+     and bool(re.search(r"safari|game (reserve|drive|lodge)|tented|\bcamp\b|maasai|masai|mara\b|serengeti|ngorongoro|"
+                        r"kruger|sabi sand|okavango|delta|chobe|kalahari|volcanoes|gorilla|bwindi|grumeti|wilderness|"
+                        r"andbeyond|&beyond|singita|londolozi|lion sands|reserve", t))},
+    {"slug": "ski-hotels", "title": "Best ski hotels & chalets", "short": "Ski hotels",
+     "sub": "Hotels in the world's great ski resorts, from the Alps to the Rockies and Japan.",
+     "test": lambda h, t: bool(SKI_PLACES.search(f"{h.get('location') or ''} {h.get('name') or ''}"))
+     or bool(re.search(r"ski-in|ski in|ski-out|on the slopes|\bpistes?\b|ski resort", t))},
+    {"slug": "adults-only", "title": "Best adults-only hotels", "short": "Adults only",
+     "sub": "Hotels that only take adults: quieter pools, calmer dinners.",
+     "test": lambda h, t: bool(re.search(r"adults?[ -]only|adult-only|no children|over-?16s only|over-?18s only", t))},
+    {"slug": "private-islands", "title": "Best private island resorts", "short": "Private islands",
+     "sub": "A whole island to share with only a few other guests.",
+     "test": lambda h, t: bool(re.search(r"private island|private-island|own island", t))},
+    {"slug": "ryokans", "title": "Best ryokans & onsen stays", "short": "Ryokans",
+     "sub": "Traditional Japanese inns with hot-spring baths and kaiseki dinners.",
+     "test": lambda h, t: h.get("country") == "Japan" and bool(re.search(r"ryokan|onsen|hot spring|kaiseki|hoshinoya", t))},
+    {"slug": "castles-and-palaces", "title": "Best castle & palace hotels", "short": "Castles & palaces",
+     "sub": "Stay in a real castle, palace, château or palazzo.",
+     "test": lambda h, t: bool(re.search(r"\b(castle|palace|ch[aâ]teau|schloss|palazzo|castello|palacio|fort)\b",
+                                         (h.get("name") or "").lower()))
+     and not NOT_A_PALACE.search(h.get("name") or "")},
+    {"slug": "desert-escapes", "title": "Best desert escapes", "short": "Desert escapes",
+     "sub": "Dunes, canyons and starry skies, from the Sahara to Utah.",
+     "test": lambda h, t: bool(re.search(r"\bdesert\b|\bdunes?\b|sahara|wadi|canyon point|kalahari|sossusvlei|atacama", t))},
+]
+
+MIN_IN_COLLECTION = 4
+
+
+def esc(s: Any) -> str:
+    return html.escape(str(s if s is not None else ""), quote=True)
+
+
+def _text(h: dict[str, Any]) -> str:
+    kf = " ".join(str(v) for v in (h.get("keyFacts") or {}).values())
+    return " ".join(str(h.get(k) or "") for k in ("name", "location", "country", "verdict", "standout", "whereWeDiffer")).lower() + " " + kf.lower()
+
+
+def _photos() -> dict[str, list[str]]:
+    try:
+        g = json.loads((ROOT / "data" / "hotel-gallery.json").read_text(encoding="utf-8"))
+        g = g.get("hotels", g)
+        return {k: [p["u"] if isinstance(p, dict) else p for p in (v.get("photos", v) if isinstance(v, dict) else v)] for k, v in g.items()}
+    except Exception:
+        return {}
+
+
+def _logos() -> dict[str, str]:
+    try:
+        b = json.loads((ROOT / "data" / "brand-logos.json").read_text(encoding="utf-8"))["brands"]
+        return {k: "/" + v["file"] for k, v in b.items() if v.get("file") and (ROOT / v["file"]).exists()}
+    except Exception:
+        return {}
+
+
+def select(hotels: list[dict[str, Any]], score: Callable[[dict[str, Any]], int | None]) -> dict[str, list[dict[str, Any]]]:
+    live = [h for h in hotels if "closed" not in str((h.get("propertyStatus") or {}).get("operatingStatus", "open")).lower()]
+    out: dict[str, list[dict[str, Any]]] = {}
+    for c in COLLECTIONS:
+        rows = [h for h in live if c["test"](h, _text(h)) and score(h) is not None]
+        rows.sort(key=lambda h: (-(score(h) or 0), h["name"].lower()))
+        if len(rows) >= MIN_IN_COLLECTION:
+            out[c["slug"]] = rows
+    return out
+
+
+CSS = """
+<style>
+.co-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px}
+.co-card{position:relative;border-radius:18px;overflow:hidden;background:#1f2937;aspect-ratio:4/3;box-shadow:0 6px 22px rgba(15,23,42,.14)}
+.co-card a{position:absolute;inset:0;color:#fff;text-decoration:none}
+.co-card img.co-ph{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
+.co-card:hover img.co-ph{transform:scale(1.04)}
+.co-card .co-shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 35%,rgba(0,0,0,.78))}
+.co-card .co-txt{position:absolute;left:14px;right:14px;bottom:12px}
+.co-card .co-name{font-weight:800;font-size:18px;line-height:1.2;text-shadow:0 1px 6px rgba(0,0,0,.4)}
+.co-card .co-loc{font-size:13px;opacity:.9;margin-top:2px}
+.co-pct{position:absolute;top:12px;right:12px;background:#ff5d22;color:#fff;font-weight:800;font-size:15px;padding:5px 10px;border-radius:999px;box-shadow:0 2px 8px rgba(0,0,0,.25)}
+.co-rank{position:absolute;top:12px;left:12px;background:rgba(255,255,255,.92);color:#0f172a;font-weight:800;font-size:13px;min-width:28px;height:28px;border-radius:999px;display:flex;align-items:center;justify-content:center;padding:0 8px}
+.co-logo{position:absolute;left:12px;bottom:66px;background:#fff;border-radius:8px;padding:4px 8px;height:30px;display:flex;align-items:center;box-shadow:0 2px 8px rgba(0,0,0,.2)}
+.co-logo img{max-height:22px;max-width:96px;display:block}
+.co-film{display:inline-block;margin-top:6px;background:#FFE4D6;color:#9A3412;font-size:11.5px;font-weight:700;padding:2px 8px;border-radius:999px}
+.co-tabs{display:flex;gap:8px;overflow-x:auto;padding:2px 0 8px;margin:0 0 18px}
+.co-tabs a{flex:none;padding:8px 14px;border-radius:999px;border:1px solid #FDBA74;background:#FFF7ED;color:#9A3412;font-size:13.5px;font-weight:700;text-decoration:none}
+.co-tabs a.on{background:#FF5D22;border-color:#FF5D22;color:#fff}
+.co-big{aspect-ratio:16/10}
+.co-big .co-name{font-size:24px}
+.co-count{font-size:13px;font-weight:700;opacity:.95;margin-top:4px}
+</style>
+"""
+
+
+def _img(h: dict[str, Any], photos: dict[str, list[str]]) -> str:
+    if h.get("cardPhoto") or (h.get("thumbnail") or "").startswith("assets/"):
+        return "/" + (h.get("cardPhoto") or h["thumbnail"])
+    ph = photos.get(h["id"]) or []
+    return ph[0] if ph else (h.get("thumbnail") or "")
+
+
+def _card(i: int, h: dict[str, Any], pct: int, photos: dict[str, list[str]], logos: dict[str, str]) -> str:
+    src = _img(h, photos)
+    logo = logos.get(h.get("brand") or "")
+    return (
+        f'<li class="co-card"><a href="/stayodds/{esc(h["id"])}/">'
+        + (f'<img class="co-ph" src="{esc(src)}" alt="{esc(h["name"])}" loading="lazy" referrerpolicy="no-referrer">' if src else "")
+        + '<span class="co-shade"></span>'
+        f'<span class="co-rank">{i}</span><span class="co-pct">{pct}%</span>'
+        + (f'<span class="co-logo"><img src="{esc(logo)}" alt="{esc(h.get("brand"))}" loading="lazy"></span>' if logo else "")
+        + f'<span class="co-txt"><div class="co-name">{esc(h["name"])}</div>'
+        f'<div class="co-loc">{esc(h.get("location"))}{", " + esc(h.get("country")) if h.get("country") else ""}</div>'
+        + ('<span class="co-film">&#9654; We filmed it</span>' if h.get("visitedByUs") else "")
+        + "</span></a></li>"
+    )
+
+
+def _meta(head: str, title: str, desc: str, url: str) -> str:
+    head = re.sub(r"<title>.*?</title>", f"<title>{esc(title)} | StayOdds</title>", head, flags=re.S)
+    head = re.sub(r'(<meta name="description" content=")[^"]*(")', lambda m: m.group(1) + esc(desc) + m.group(2), head)
+    head = re.sub(r'(<link rel="canonical" href=")[^"]*(")', lambda m: m.group(1) + url + m.group(2), head)
+    head = re.sub(r'(<meta property="og:title" content=")[^"]*(")', lambda m: m.group(1) + esc(title) + m.group(2), head)
+    head = re.sub(r'(<meta property="og:description" content=")[^"]*(")', lambda m: m.group(1) + esc(desc) + m.group(2), head)
+    head = re.sub(r'(<meta property="og:url" content=")[^"]*(")', lambda m: m.group(1) + url + m.group(2), head)
+    return re.sub(r'<script type="application/ld\+json">.*?</script>', "", head, count=1, flags=re.S)
+
+
+def write_collections(dist: Path, hotels: list[dict[str, Any]], template: str, compute: Callable) -> list[str]:
+    head, foot = _shell(template)
+    head, foot = head.replace('"../../', '"/').replace("'../../", "'/"), foot.replace('"../../', '"/').replace("'../../", "'/")
+    cache: dict[str, int | None] = {}
+
+    def score(h: dict[str, Any]) -> int | None:
+        if h["id"] not in cache:
+            try:
+                cache[h["id"]] = compute(h).get("greatStayOdds")
+            except Exception:
+                cache[h["id"]] = None
+        return cache[h["id"]]
+
+    photos, logos = _photos(), _logos()
+    sel = select(hotels, score)
+    live = [c for c in COLLECTIONS if c["slug"] in sel]
+    paths = ["/collections/"]
+    tabs = lambda cur: "".join(  # noqa: E731
+        f'<a href="/collections/{c["slug"]}/"{" class=on" if c["slug"] == cur else ""}>{esc(c["short"])}</a>' for c in live)
+    for c in live:
+        rows = sel[c["slug"]]
+        url = f"{SITE}/collections/{c['slug']}/"
+        desc = f"{c['sub']} {len(rows)} hotels ranked by StayOdds score, with guest and critic scores and video reviews."
+        ld = ('<script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":%s,"url":%s,'
+              '"numberOfItems":%d,"itemListElement":[%s]}</script>' % (
+                  json.dumps(c["title"]), json.dumps(url), len(rows),
+                  ",".join('{"@type":"ListItem","position":%d,"name":%s,"url":%s}' % (i, json.dumps(h["name"], ensure_ascii=False),
+                           json.dumps(f"{SITE}/stayodds/{h['id']}/")) for i, h in enumerate(rows, 1))))
+        body = (
+            f'<main><div class="al-wrap"><div class="al-eyebrow">Collections</div><h1>{esc(c["title"])}</h1>'
+            f'<p class="al-sub">{esc(c["sub"])} {len(rows)} hotels.</p>'
+            f'<nav class="co-tabs" aria-label="Collections">{tabs(c["slug"])}</nav>'
+            f'<ol class="co-grid">{"".join(_card(i, h, score(h), photos, logos) for i, h in enumerate(rows, 1))}</ol>'
+            '<p class="al-note" style="margin-top:22px">Ranked by StayOdds score (verified guests, published critics and our own filmed stays). '
+            'A hotel is listed when its own description or location places it in this collection. '
+            '<a href="/methodology/">How StayOdds scores hotels &rarr;</a></p></div></main>'
+        )
+        out = dist / "collections" / c["slug"]
+        out.mkdir(parents=True, exist_ok=True)
+        (out / "index.html").write_text(
+            _meta(head, f"{c['title']} {2026}", desc, url).replace("</head>", PAGE_CSS + CSS + ld + "</head>", 1) + body + foot + "</body>\n</html>\n",
+            encoding="utf-8")
+        paths.append(f"/collections/{c['slug']}/")
+    # index
+    cards = "".join(
+        f'<li class="co-card co-big"><a href="/collections/{c["slug"]}/">'
+        f'<img class="co-ph" src="{esc(_img(sel[c["slug"]][0], photos))}" alt="" loading="lazy" referrerpolicy="no-referrer">'
+        '<span class="co-shade"></span>'
+        f'<span class="co-txt"><div class="co-name">{esc(c["title"])}</div><div class="co-loc">{esc(c["sub"])}</div>'
+        f'<div class="co-count">{len(sel[c["slug"]])} hotels &rarr;</div></span></a></li>'
+        for c in live)
+    page = (
+        _meta(head, "Hotel collections: overwater villas, safari lodges, ski hotels & more",
+              "The best overwater villas, safari lodges, ski hotels, adults-only hotels, private islands, ryokans and castles, ranked by StayOdds score.",
+              f"{SITE}/collections/").replace("</head>", PAGE_CSS + CSS + "</head>", 1)
+        + '<main><div class="al-wrap"><div class="al-eyebrow">Collections</div><h1>Find your kind of stay</h1>'
+        '<p class="al-sub">Overwater villas, safari camps, ski chalets and more, each ranked by StayOdds score.</p>'
+        f'<ol class="co-grid">{cards}</ol>'
+        '<p class="al-actions" style="margin-top:22px"><a class="al-btn ghost" href="/lists/">Award lists &rarr;</a></p>'
+        "</div></main>" + foot + "</body>\n</html>\n"
+    )
+    (dist / "collections").mkdir(parents=True, exist_ok=True)
+    (dist / "collections" / "index.html").write_text(page, encoding="utf-8")
+    # data for the apps: ids only (the apps already have every hotel)
+    (dist / "data" / "stayodds-collections.json").write_text(json.dumps({
+        "collections": [{"slug": c["slug"], "title": c["title"], "short": c["short"], "sub": c["sub"],
+                         "ids": [h["id"] for h in sel[c["slug"]]]} for c in live]},
+        separators=(",", ":"), ensure_ascii=False), encoding="utf-8")
+    return paths
