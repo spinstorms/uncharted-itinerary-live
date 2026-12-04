@@ -133,6 +133,17 @@
    "checked": "2026-12-04"
   }
  ],
+ "astoriya": [
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/st-petersburg/hotel-astoria",
+   "checked": "2026-12-04",
+   "type": "critic"
+  }
+ ],
  "atrio-caceres": [
   {
    "source": "Condé Nast Traveler",
@@ -318,6 +329,41 @@
    "scale": 10,
    "reviews": 512,
    "url": "https://www.expedia.co.uk/Monaco-Hotels-Chateau-De-La-Chevre-D-Or.h174801.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 8.8,
+   "scale": 10,
+   "reviews": 305,
+   "url": "https://www.booking.com/hotel/fr/la-chevre-d-or.en-gb.html",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/france/eze/chateau-de-la-chevre-d-or-cote-d-azur",
+   "checked": "2026-12-04",
+   "type": "critic"
+  }
+ ],
+ "cocos-hotel-antigua": [
+  {
+   "source": "Expedia",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 868,
+   "url": "https://www.expedia.co.uk/Valley-Church-Hotels-COCOS-Hotel-Antigua-All-Inclusive-COUPLES-ONLY.h469974.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 8.9,
+   "scale": 10,
+   "reviews": 252,
+   "url": "https://www.booking.com/hotel/ag/cocos-all-inclusive.en-gb.html",
    "checked": "2026-12-04"
   }
  ],
@@ -1091,6 +1137,41 @@
    "checked": "2026-12-04"
   }
  ],
+ "le-germain-charlevoix-hotel-spa": [
+  {
+   "source": "Expedia",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 997,
+   "url": "https://www.expedia.co.uk/Baie-St-Paul-Hotels-Hotel-Spa-Le-Germain-Charlevoix.h8419653.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 8.7,
+   "scale": 10,
+   "reviews": 551,
+   "url": "https://www.booking.com/hotel/ca/la-ferme.en-gb.html",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/baie-saint-paul/le-germain-charlevoix-hotel-and-spa",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Hotels.com",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 996,
+   "url": "https://uk.hotels.com/ho463064/hotel-spa-le-germain-charlevoix-baie-st-paul-canada/",
+   "checked": "2026-12-04"
+  }
+ ],
  "legacy-yen-tu-mgallery": [
   {
    "source": "Expedia",
@@ -1174,6 +1255,41 @@
    "checked": "2026-12-04"
   }
  ],
+ "nita-lake-lodge-resort-spa": [
+  {
+   "source": "Expedia",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 1005,
+   "url": "https://www.expedia.co.uk/Whistler-Hotels-Nita-Lake-Lodge.h1789358.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/whistler/nita-lake-lodge",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Hotels.com",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 1007,
+   "url": "https://uk.hotels.com/ho262652/nita-lake-lodge-whistler-canada/",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.2,
+   "scale": 10,
+   "reviews": 706,
+   "url": "https://www.booking.com/hotel/ca/nita-lake-lodge.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
  "paiza-lofts": [
   {
    "source": "Booking.com",
@@ -1198,6 +1314,26 @@
    "scale": 10,
    "reviews": 1007,
    "url": "https://www.expedia.com.sg/Cotai-Hotels-Paiza-Lofts-At-Parisian.h124946825.Hotel-Information",
+   "checked": "2026-12-04"
+  }
+ ],
+ "paradisus-gran-canaria": [
+  {
+   "source": "The Telegraph",
+   "score": 8,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/europe/spain/canary-islands/gran-canaria/hotels/paradisus-by-melia-gran-canaria-hotel/",
+   "checked": "2026-12-04",
+   "byline": "Joe Cawley",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 8.9,
+   "scale": 10,
+   "reviews": 356,
+   "url": "https://www.booking.com/hotel/es/hotel-es-paradisusgrancanaria.en-gb.html",
    "checked": "2026-12-04"
   }
  ],

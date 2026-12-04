@@ -3661,6 +3661,18 @@
    "status": "OPEN",
    "fetched": "2026-12-01"
   },
+  "beverly-hills-hotel": {
+   "locationId": 76093,
+   "name": "THE BEVERLY HILLS HOTEL",
+   "rating": 4.7,
+   "reviewCount": 1567,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g32070-d76093-Reviews-The_Beverly_Hills_Hotel-Beverly_Hills_California.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "beverly-wilshire-four-seasons": {
    "locationId": 125138,
    "name": "Beverly Wilshire, Beverly Hills, A Four Seasons Hotel",
@@ -8431,6 +8443,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "esperanza-auberge-cabo": {
+   "locationId": 249481,
+   "name": "ESPERANZA, AUBERGE COLLECTION",
+   "rating": 4.9,
+   "reviewCount": 3168,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g152515-d249481-Reviews-Esperanza_Auberge_Collection-Cabo_San_Lucas_Los_Cabos_Baja_California.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "esperanza-auberge-collection": {
    "locationId": 249481,
    "name": "Esperanza, Auberge Collection",
@@ -11211,6 +11235,18 @@
    "status": "OPEN",
    "fetched": "2026-12-01"
   },
+  "glee-nairobi-a-preferred-lvx-hotel": {
+   "locationId": 27433461,
+   "name": "GLEE NAIROBI",
+   "rating": 4.9,
+   "reviewCount": 856,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g294207-d27433461-Reviews-Glee_Nairobi-Nairobi.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "glenapp-castle": {
    "locationId": 249218,
    "name": "Glenapp Castle",
@@ -11511,6 +11547,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g187237-d195666-Reviews-Grand_Hotel_du_Cap_Ferrat_A_Four_Seasons_Hotel-St_Jean_Cap_Ferrat_French_Riviera__Cote_.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "grand-hotel-du-lac-vevey": {
+   "locationId": 206145,
+   "name": "GRAND HÔTEL DU LAC",
+   "rating": 4.6,
+   "reviewCount": 879,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g198827-d206145-Reviews-Grand_Hotel_du_Lac-Vevey_Canton_of_Vaud.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "grand-hotel-du-palais-royal": {
    "locationId": 617625,
@@ -13054,6 +13102,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g274887-d13392862-Reviews-Hotel_Clark_Budapest-Budapest_Central_Hungary.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-01"
+  },
+  "hotel-clermont": {
+   "locationId": 13144637,
+   "name": "HOTEL CLERMONT",
+   "rating": 4.7,
+   "reviewCount": 957,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g60898-d13144637-Reviews-Hotel_Clermont-Atlanta_Georgia.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "hotel-continental": {
    "locationId": 232475,
@@ -15543,6 +15603,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "jardines-de-nivaria-tenerife": {
+   "locationId": 283869,
+   "name": "JARDINES DE NIVARIA",
+   "rating": 4.7,
+   "reviewCount": 5948,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g662606-d283869-Reviews-Jardines_de_Nivaria_ADRIAN_Hoteles-Costa_Adeje_Adeje_Tenerife_Canary_Islands.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "jaya-house-river-park-hotel": {
    "locationId": 11966106,
    "name": "Jaya House River Park Hotel",
@@ -17373,6 +17445,18 @@
    "ranking": null,
    "awards": [],
    "url": "https://www.tripadvisor.co.uk/Hotel_Review-g152516-d270473-Reviews-Las_Ventanas_Al_Paraiso_A_Rosewood_Resort-San_Jose_del_Cabo_Los_Cabos_Baja_California.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "lasala-plaza-hotel-adults-only": {
+   "locationId": 14030412,
+   "name": "LASALA PLAZA HOTEL",
+   "rating": 4.7,
+   "reviewCount": 845,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g187457-d14030412-Reviews-Lasala_Plaza_Hotel-Donostia_San_Sebastian_Province_of_Guipuzcoa_Basque_Country.html",
    "status": "OPEN",
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
@@ -21817,6 +21901,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "palais-coburg": {
+   "locationId": 488395,
+   "name": "PALAIS COBURG RESIDENZ",
+   "rating": 4.5,
+   "reviewCount": 193,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g190454-d488395-Reviews-Palais_Coburg_Residenz-Vienna.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "palazzo-albricci-peregrini": {
    "locationId": 13360833,
    "name": "Palazzo Albricci Peregrini",
@@ -25587,6 +25683,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "santa-teresa-rio-mgallery": {
+   "locationId": 1200117,
+   "name": "Santa Teresa Hotel RJ",
+   "rating": 4.8,
+   "reviewCount": 2131,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g303506-d1200117-Reviews-Santa_Teresa_Hotel_RJ_MGallery-Rio_de_Janeiro_State_of_Rio_de_Janeiro.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "santani-wellness-kandy": {
    "locationId": 10521858,
    "name": "Santani Wellness Kandy",
@@ -27848,6 +27956,18 @@
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
   },
+  "sunny-valley-mountain-lodge": {
+   "locationId": 2210971,
+   "name": "SUNNY VALLEY KELO MOUNTAIN LODGE",
+   "rating": 4.5,
+   "reviewCount": 71,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g651992-d2210971-Reviews-Sunny_Valley_Kelo_Mountain_Lodge-Santa_Caterina_Valfurva_Province_of_Sondrio_Lombardy.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "sunscape-cancun-resort-and-spa": {
    "locationId": 503456,
    "name": "Sunscape Cancun Resort & Spa",
@@ -29767,6 +29887,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g186612-d197699-Reviews-The_Killarney_Park-Killarney_County_Kerry.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-03"
+  },
+  "the-kumaon": {
+   "locationId": 12455752,
+   "name": "THE KUMAON",
+   "rating": 4.7,
+   "reviewCount": 336,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g1162502-d12455752-Reviews-The_Kumaon-Binsar_Almora_District_Uttarakhand.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "the-lafayette-hotel-and-club": {
    "locationId": 80618,
@@ -35856,7 +35988,6 @@
   "beaverbrook-town-house": "2026-12-01",
   "belvedere-hotel-kingston": "2026-12-01",
   "bergblick": "2026-12-01",
-  "beverly-hills-hotel": "2026-11-25",
   "biohotel-schwanen": "2026-12-03",
   "bisma-eight-ubud": "2026-12-01",
   "blackberry-farm-tennessee": "2026-11-25",
@@ -35982,7 +36113,6 @@
   "es-raco-d-arta": "2026-12-01",
   "esencia-riviera-maya": "2026-11-25",
   "espacio-the-hakone-geihinkan-rin-poh-ki-ryu": "2026-12-01",
-  "esperanza-auberge-cabo": "2026-11-25",
   "esplanade-saarbrucken": "2026-12-01",
   "estancia-vik-jose-ignacio": "2026-11-29",
   "etereo-auberge-riviera-maya": "2026-11-25",
@@ -36009,7 +36139,6 @@
   "genieer-romantikhotel-das-schiff": "2026-12-01",
   "genieerhotel-bergergut": "2026-12-01",
   "gibbston-valley-lodge-and-spa": "2026-12-01",
-  "glee-nairobi-a-preferred-lvx-hotel": "2026-12-01",
   "glenlo-abbey-hotel": "2026-12-01",
   "golden-rock-inn-nevis": "2026-12-01",
   "golden-rock-resort": "2026-12-01",
@@ -36017,7 +36146,6 @@
   "gorgeous-george-hotel": "2026-11-25",
   "goto-retreat-by-onko-chishin": "2026-12-01",
   "grace-hotel-santorini": "2026-11-25",
-  "grand-hotel-du-lac-vevey": "2026-12-01",
   "grand-hotel-majestic": "2026-12-01",
   "grand-hotel-victoria": "2026-11-25",
   "grand-luxxe-residence-club-beach": "2026-12-03",
@@ -36063,7 +36191,6 @@
   "hotel-casa-legado": "2026-12-01",
   "hotel-casa-real-vina-santa-rita": "2026-12-01",
   "hotel-cheval-blanc-st-tropez": "2026-11-25",
-  "hotel-clermont": "2026-12-01",
   "hotel-d-angleterre-geneva": "2026-12-01",
   "hotel-de-la-plage": "2026-12-01",
   "hotel-del-parque": "2026-12-03",
@@ -36137,7 +36264,6 @@
   "izza-marrakech": "2026-12-03",
   "ja-the-resort-ja-palm-tree-court": "2026-12-03",
   "jackalope-hotel-mornington-peninsula": "2026-11-25",
-  "jardines-de-nivaria-tenerife": "2026-11-25",
   "jaskolka-dom-i-spa": "2026-12-03",
   "jean-michel-cousteau-fiji-islands-resort": "2026-12-01",
   "jing-an-shangri-la-west-shanghai": "2026-12-03",
@@ -36186,7 +36312,6 @@
   "landana": "2026-12-01",
   "landgoed-hotel-het-roode-koper": "2026-12-03",
   "landhaus-severin-s-morsum-kliff": "2026-12-01",
-  "lasala-plaza-hotel-adults-only": "2026-12-03",
   "le-chalet-dadrien": "2026-12-03",
   "le-couvent-des-minimes-un-hotel-and-spa-loccitane-en-provenc": "2026-11-25",
   "le-domaine-de-beaulieu": "2026-12-03",
@@ -36266,7 +36391,6 @@
   "paiza-lofts": "2026-12-02",
   "palacio-can-marques": "2026-12-03",
   "palacio-de-los-angeles": "2026-12-01",
-  "palais-coburg": "2026-12-03",
   "palais-ronsard-relais-chateaux": "2026-12-03",
   "palazzo-portinari-salviati-residenza-depoca": "2026-11-25",
   "palazzo-roma": "2026-12-03",
@@ -36329,7 +36453,6 @@
   "sana-tulum": "2026-12-03",
   "sani-resort": "2026-11-27",
   "santa-caterina": "2026-11-25",
-  "santa-teresa-rio-mgallery": "2026-12-03",
   "sasaab": "2026-12-02",
   "schloss-monchstein": "2026-11-25",
   "seaham-hall-hotel": "2026-12-03",
@@ -36382,7 +36505,6 @@
   "strandhotel-dunenmeer-adults-only": "2026-12-03",
   "sujan-sher-bagh": "2026-12-01",
   "sujan-the-serai": "2026-12-01",
-  "sunny-valley-mountain-lodge": "2026-12-03",
   "susana-balbo-winemakers-house-and-spa-suites-relais-and-chat": "2026-11-25",
   "sussurro": "2026-12-03",
   "susurros-del-corazon-auberge": "2026-11-25",
@@ -36417,7 +36539,6 @@
   "the-hornibrook-mansion": "2026-11-25",
   "the-hotel-chalet": "2026-12-03",
   "the-islington-hotel": "2026-12-03",
-  "the-kumaon": "2026-11-25",
   "the-largo": "2026-12-03",
   "the-library-samui": "2026-11-25",
   "the-lincoln-hotel": "2026-12-03",
