@@ -22108,6 +22108,18 @@
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
   },
+  "le-martin-boutique-hotel": {
+   "locationId": 25071647,
+   "name": "LE MARTIN BOUTIQUE HÔTEL",
+   "rating": 5,
+   "reviewCount": 19,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g1648436-d25071647-Reviews-Le_Martin_Boutique_Hotel-Cul_de_Sac_Saint_Martin_St_Martin_St_Maarten.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "le-mas-barossa": {
    "locationId": 17769385,
    "name": "LE MAS BAROSSA VALLEY",
@@ -35861,6 +35873,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "the-douglas": {
+   "locationId": 33319998,
+   "name": "THE DOUGLAS",
+   "rating": 4.2,
+   "reviewCount": 5,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g60814-d33319998-Reviews-The_Douglas-Savannah_Georgia.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "the-dunlin-auberge-collection": {
    "locationId": 27516384,
    "name": "The Dunlin, Auberge Collection",
@@ -43772,6 +43796,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "xigera-safari-lodge-botswana": {
+   "locationId": 478226,
+   "name": "XIGERA SAFARI LODGE",
+   "rating": 4.8,
+   "reviewCount": 170,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g472673-d478226-Reviews-Xigera_Safari_Lodge-Okavango_Delta_North_West_District.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "xinalani": {
    "locationId": 2098104,
    "name": "Xinalani Yoga Retreat Mexico",
@@ -43780,6 +43816,18 @@
    "ranking": null,
    "awards": [],
    "url": "https://www.tripadvisor.co.uk/Hotel_Review-g13157762-d2098104-Reviews-Xinalani_Yoga_Retreat_Mexico-Quimixto_Cabo_Corrientes.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "xitan-hotel-beijing": {
+   "locationId": 25776569,
+   "name": "XITAN HOTEL BEIJING",
+   "rating": 5,
+   "reviewCount": 425,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g294212-d25776569-Reviews-Xitan_Hotel_Beijing-Beijing.html",
    "status": "OPEN",
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
@@ -44124,7 +44172,6 @@
   "katikies-santorini-pelagos-house": "2026-12-03",
   "kin-house-wiltshire": "2026-11-25",
   "kinugawa-keisui": "2026-12-03",
-  "le-martin-boutique-hotel": "2026-12-03",
   "lieperts-cafe-dinner-rooms": "2026-12-01",
   "lilly-lindenberg": "2026-12-01",
   "lion-sands-game-reserve": "2026-11-29",
@@ -44152,7 +44199,6 @@
   "the-breakers": "2026-11-25",
   "the-collective-at-woolsery": "2026-12-03",
   "the-dorchester-dorchester-collection": "2026-11-25",
-  "the-douglas": "2026-12-01",
   "the-largo": "2026-12-03",
   "the-munro-boutique-hotel": "2026-12-03",
   "the-opposite-house-beijing": "2026-11-27",
@@ -44160,8 +44206,6 @@
   "tsuruko": "2026-12-01",
   "villa-julius-a-emma-luxury-boutique-retreat": "2026-12-03",
   "villa-korta-katarina-winery": "2026-12-01",
-  "xigera-safari-lodge-botswana": "2026-11-25",
-  "xitan-hotel-beijing": "2026-11-25",
   "yanbai-villa-beijing": "2026-12-01",
   "youonejae": "2026-12-01"
  },
