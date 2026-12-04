@@ -339,6 +339,34 @@
    "checked": "2026-12-04"
   }
  ],
+ "barcelo-playa-blanca-lanzarote": [
+  {
+   "source": "The Telegraph",
+   "score": 8,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/europe/spain/canary-islands/lanzarote/hotels/barcelo-playa-blanca-hotel/",
+   "checked": "2026-12-04",
+   "byline": "Isabella Noble",
+   "type": "critic"
+  },
+  {
+   "source": "Expedia",
+   "score": 8.8,
+   "scale": 10,
+   "reviews": 135,
+   "url": "https://www.expedia.co.uk/Yaiza-Hotels-Barcelo-Playa-Blanca.h91666377.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 8.9,
+   "scale": 10,
+   "reviews": 1572,
+   "url": "https://www.booking.com/hotel/es/barcelo-playa-blanca.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
  "beckerwyc-house": [
   {
    "source": "Booking.com",
@@ -1430,6 +1458,33 @@
    "type": "critic"
   }
  ],
+ "hotel-continental": [
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/oslo/hotel-continental",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.6,
+   "scale": 10,
+   "reviews": 1005,
+   "url": "https://www.expedia.co.uk/Oslo-Hotels-Hotel-Continental.h1041.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.1,
+   "scale": 10,
+   "reviews": 676,
+   "url": "https://www.booking.com/hotel/no/continental.html",
+   "checked": "2026-12-04"
+  }
+ ],
  "hotel-de-paris-monte-carlo": [
   {
    "source": "Booking.com",
@@ -2023,6 +2078,14 @@
    "scale": 10,
    "reviews": 307,
    "url": "https://www.expedia.co.uk/Sagres-Hotels-Martinhal-Sagres-Beach-Family-Resort.h3091253.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9,
+   "scale": 10,
+   "reviews": 520,
+   "url": "https://www.booking.com/hotel/pt/martinhal-resort.en-gb.html",
    "checked": "2026-12-04"
   }
  ],
@@ -2933,6 +2996,54 @@
    "type": "critic"
   }
  ],
+ "the-gwen-a-luxury-collection-hotel-michigan-avenue-chicago": [
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/chicago/the-gwen-a-luxury-collection-hotel-michigan-avenue-chicago",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "The Telegraph",
+   "score": 8,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/north-america/united-states/chicago/hotels/the-gwen-hotel/",
+   "checked": "2026-12-04",
+   "byline": "Kate Silver",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 8.8,
+   "scale": 10,
+   "reviews": 71,
+   "url": "https://www.booking.com/hotel/us/the-gwen.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
+ "the-jeddah-edition": [
+  {
+   "source": "Booking.com",
+   "score": 9,
+   "scale": 10,
+   "reviews": 555,
+   "url": "https://www.booking.com/hotel/sa/the-jeddah-edition-sm.en-gb.html",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Condé Nast Traveller",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntravellerme.com/hotels/the-jeddah-edition",
+   "checked": "2026-12-04",
+   "type": "critic"
+  }
+ ],
  "the-leela-palace-udaipur-udaipurs-only": [
   {
    "source": "Condé Nast Traveler",
@@ -3094,6 +3205,43 @@
    "scale": 10,
    "reviews": 539,
    "url": "https://www.booking.com/hotel/gb/the-soho.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
+ "the-woodstock-inn-resort": [
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/united-states/woodstock/woodstock-inn-resort-vt",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 635,
+   "url": "https://www.expedia.com/Woodstock-Hotels-Woodstock-Inn-Resort.h25690.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "The Telegraph",
+   "score": 8,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/north-america/united-states/vermont/hotels/woodstock-inn-and-resort-hotel/",
+   "checked": "2026-12-04",
+   "byline": "Linda Laban",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 8.8,
+   "scale": 10,
+   "reviews": 165,
+   "url": "https://www.booking.com/hotel/us/the-woodstock-inn.en-gb.html",
    "checked": "2026-12-04"
   }
  ],
@@ -3352,6 +3500,24 @@
    "checked": "2026-12-04",
    "byline": "Pippa de Bruyn",
    "type": "critic"
+  }
+ ],
+ "zoetry-agua-punta-cana": [
+  {
+   "source": "Expedia",
+   "score": 9,
+   "scale": 10,
+   "reviews": 545,
+   "url": "https://www.expedia.co.uk/Punta-Cana-Hotels-Zoetry-Agua-Punta-Cana.h1619286.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 8.9,
+   "scale": 10,
+   "reviews": 65,
+   "url": "https://www.booking.com/hotel/do/zoetry-agua-punta-cana.en-gb.html",
+   "checked": "2026-12-04"
   }
  ]
 }

@@ -13341,6 +13341,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "hotel-barriere-le-fouquet-s": {
+   "locationId": 188742,
+   "name": "HÔTEL FOUQUET'S PARIS",
+   "rating": 4.7,
+   "reviewCount": 1041,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g187147-d188742-Reviews-Hotel_Fouquet_s_Paris-Paris_Ile_de_France.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "hotel-barriere-le-majestic-cannes": {
    "locationId": 219368,
    "name": "Le Majestic Barrière",
@@ -13407,6 +13419,18 @@
    "ranking": null,
    "awards": [],
    "url": "https://www.tripadvisor.co.uk/Hotel_Review-g54171-d14060821-Reviews-Hotel_Bennett-Charleston_South_Carolina.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "hotel-bo": {
+   "locationId": 2352583,
+   "name": "HOTEL BO",
+   "rating": 4.7,
+   "reviewCount": 477,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g150802-d2352583-Reviews-Hotel_Bo-San_Cristobal_de_las_Casas_Southern_Mexico.html",
    "status": "OPEN",
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
@@ -14292,6 +14316,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "hotel-lily-of-the-valley": {
+   "locationId": 17497669,
+   "name": "LILY OF THE VALLEY",
+   "rating": 4.5,
+   "reviewCount": 330,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g196676-d17497669-Reviews-Lily_of_the_Valley-La_Croix_Valmer_French_Riviera_Cote_d_Azur_Provence_Alpes_Cote_d_A.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "hotel-locarno": {
    "locationId": 198734,
    "name": "Hotel Locarno",
@@ -14446,6 +14482,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g190409-d196744-Reviews-Hotel_Metropole_Monte_Carlo-Monte_Carlo.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "hotel-metropole-venice": {
+   "locationId": 228963,
+   "name": "HOTEL METROPOLE",
+   "rating": 4.4,
+   "reviewCount": 1728,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g187870-d228963-Reviews-Hotel_Metropole-Venice_Veneto.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "hotel-miramalfi": {
    "locationId": 235968,
@@ -17536,6 +17584,18 @@
    "status": "OPEN",
    "fetched": "2026-12-01"
   },
+  "la-maison": {
+   "locationId": 6755781,
+   "name": "LA MAISON HOTEL",
+   "rating": 4.8,
+   "reviewCount": 765,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g198638-d6755781-Reviews-La_Maison_Hotel-SaarLouis_Saarland.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "la-maison-bleue-el-gouna": {
    "locationId": 7050694,
    "name": "La Maison Bleue El Gouna",
@@ -18267,6 +18327,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g1080922-d636795-Reviews-Hotel_Clos_des_Sens-Annecy_le_Vieux_Haute_Savoie.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-03"
+  },
+  "le-couvent-des-minimes-un-hotel-and-spa-loccitane-en-provenc": {
+   "locationId": 1006736,
+   "name": "Le Couvent Des Minimes Hotel & Spa L'Occitane",
+   "rating": 4.5,
+   "reviewCount": 167,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g445022-d1006736-Reviews-Le_Couvent_Des_Minimes_Hotel_Spa_L_Occitane-Mane_Alpes_de_Haute_Provence_Provence_Alpe.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "le-domaine-de-la-klauss": {
    "locationId": 9790821,
@@ -19622,6 +19694,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g187147-d25244303-Reviews-Maison_Proust_Hotel_&_Spa_La_Mer-Paris_Ile_de_France.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-01"
+  },
+  "maison-soclo": {
+   "locationId": 23652552,
+   "name": "SOCLO",
+   "rating": 4.7,
+   "reviewCount": 107,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g187175-d23652552-Reviews-Soclo-Toulouse_Haute_Garonne_Occitanie.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "maison-souquet": {
    "locationId": 7182695,
@@ -22197,6 +22281,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g775851-d13566068-Reviews-Olea_All_Suite_Hotel-Tsilivi_(Planos)_Zakynthos.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-03"
+  },
+  "on-residence": {
+   "locationId": 23678471,
+   "name": "On Residence, Small Luxury Hotels Of The World",
+   "rating": 4.8,
+   "reviewCount": 232,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g189473-d23678471-Reviews-On_Residence_Small_Luxury_Hotels_Of_The_World-Thessaloniki_Thessaloniki_Region_Centra.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "one-aldwych": {
    "locationId": 188036,
@@ -25554,6 +25650,18 @@
    "status": "OPEN",
    "fetched": "2026-12-02"
   },
+  "roset-hotel-residence": {
+   "locationId": 1200629,
+   "name": "ROSET BOUTIQUE HOTEL",
+   "rating": 4.7,
+   "reviewCount": 775,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g274924-d1200629-Reviews-Roset_Boutique_Hotel-Bratislava_Bratislava_Region.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "rosewood-abu-dhabi": {
    "locationId": 3528575,
    "name": "ROSEWOOD ABU DHABI",
@@ -26529,6 +26637,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g187472-d228489-Reviews-Santa_Catalina_a_Royal_Hideaway_Hotel-Las_Palmas_de_Gran_Canaria_Gran_Canaria.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "santa-caterina": {
+   "locationId": 195505,
+   "name": "SANTA CATERINA HOTEL",
+   "rating": 4.8,
+   "reviewCount": 1385,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g187780-d195505-Reviews-Santa_Caterina_Hotel-Amalfi_Amalfi_Coast_Province_of_Salerno_Campania.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "santa-clara-1728": {
    "locationId": 12851224,
@@ -31697,6 +31817,18 @@
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
   },
+  "the-oberoi-beach-resort-mauritius": {
+   "locationId": 302546,
+   "name": "THE OBEROI, MAURITIUS",
+   "rating": 4.9,
+   "reviewCount": 2550,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g488101-d302546-Reviews-The_Oberoi_Mauritius-Balaclava.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "the-oberoi-bengaluru": {
    "locationId": 304212,
    "name": "The Oberoi, Bengaluru",
@@ -34589,6 +34721,18 @@
    "status": "OPEN",
    "fetched": "2026-11-29"
   },
+  "thompson-washington-dc": {
+   "locationId": 19260549,
+   "name": "THOMPSON WASHINGTON D.C., BY HYATT",
+   "rating": 4.4,
+   "reviewCount": 1002,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g28970-d19260549-Reviews-Thompson_Washington_D_C_by_Hyatt-Washington_DC_District_of_Columbia.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "thompson-zihuatanejo-a-beach-resort": {
    "locationId": 152933,
    "name": "Thompson Zihuatanejo, A Beach Resort, by Hyatt",
@@ -37320,11 +37464,9 @@
   "hotel-and-spa-du-castellet": "2026-11-25",
   "hotel-awa": "2026-12-01",
   "hotel-barriere-fouquets-new-york": "2026-11-25",
-  "hotel-barriere-le-fouquet-s": "2026-12-02",
   "hotel-barriere-les-neiges": "2026-12-02",
   "hotel-belmar": "2026-11-29",
   "hotel-biaclyn-hakodate": "2026-12-01",
-  "hotel-bo": "2026-12-01",
   "hotel-burg": "2026-12-01",
   "hotel-byblos": "2026-12-02",
   "hotel-can-ferrereta": "2026-12-01",
@@ -37353,10 +37495,8 @@
   "hotel-le-coucou": "2026-12-02",
   "hotel-le-temple-borobudur": "2026-12-01",
   "hotel-le-toiny": "2026-12-02",
-  "hotel-lily-of-the-valley": "2026-11-25",
   "hotel-lou-pinet-saint-tropez": "2026-12-02",
   "hotel-marthof-basel": "2026-12-01",
-  "hotel-metropole-venice": "2026-12-01",
   "hotel-montevideo": "2026-12-01",
   "hotel-munchen-palace": "2026-12-01",
   "hotel-okura-manila-at-newport-world-resorts": "2026-12-01",
@@ -37426,7 +37566,6 @@
   "la-dimora-hotel-spa": "2026-12-01",
   "la-ferme-saint-simeon": "2026-11-25",
   "la-foresteria-planeta-estate": "2026-12-03",
-  "la-maison": "2026-11-25",
   "la-maison-d-uzes": "2026-12-03",
   "la-maison-des-tetes": "2026-12-03",
   "la-nauve": "2026-12-03",
@@ -37440,7 +37579,6 @@
   "landgoed-hotel-het-roode-koper": "2026-12-03",
   "landhaus-severin-s-morsum-kliff": "2026-12-01",
   "le-chalet-dadrien": "2026-12-03",
-  "le-couvent-des-minimes-un-hotel-and-spa-loccitane-en-provenc": "2026-11-25",
   "le-domaine-de-beaulieu": "2026-12-03",
   "le-k2-chogori": "2026-11-25",
   "le-kaila": "2026-12-01",
@@ -37470,7 +37608,6 @@
   "magee-homestead": "2026-12-03",
   "maison-douce-epoque-deauville": "2026-12-01",
   "maison-metier": "2026-12-03",
-  "maison-soclo": "2026-12-01",
   "makanyi-private-game-lodge-luxury-safari-south-africa": "2026-12-02",
   "mandarin-oriental-lake-como": "2026-11-25",
   "mandarin-oriental-savoy-zurich": "2026-12-03",
@@ -37499,7 +37636,6 @@
   "number-38-clifton": "2026-12-03",
   "number-sixteen-firmdale-hotels": "2026-12-03",
   "nustar-hotel-cebu": "2026-12-03",
-  "on-residence": "2026-12-03",
   "one-and-only-kea-island": "2026-11-25",
   "one-and-only-nyungwe-house": "2026-11-25",
   "origins-floral-lodge": "2026-12-03",
@@ -37547,7 +37683,6 @@
   "rissai-valley-a-ritz-carlton-reserve": "2026-11-25",
   "ritz-carlton-masai-mara": "2026-11-25",
   "rock-house-turks-caicos": "2026-11-25",
-  "roset-hotel-residence": "2026-12-02",
   "rosewood-guangzhou": "2026-11-25",
   "rosewood-le-guanahani-st-barth": "2026-11-25",
   "rosewood-mandarina": "2026-11-25",
@@ -37560,7 +37695,6 @@
   "sal-salis-ningaloo-reef-safari-camp": "2026-12-02",
   "sana-tulum": "2026-12-03",
   "sani-resort": "2026-11-27",
-  "santa-caterina": "2026-11-25",
   "sasaab": "2026-12-02",
   "schloss-monchstein": "2026-11-25",
   "seaham-hall-hotel": "2026-12-03",
@@ -37657,7 +37791,6 @@
   "the-munro-boutique-hotel": "2026-12-03",
   "the-norumbega": "2026-11-29",
   "the-oberoi-beach-resort-lombok": "2026-11-25",
-  "the-oberoi-beach-resort-mauritius": "2026-12-03",
   "the-oberoi-rajgarh-palace-khajuraho": "2026-12-03",
   "the-oberoi-vindhyavilas-wildlife-resort-bandhavgarh": "2026-12-01",
   "the-old-rectory": "2026-12-03",
@@ -37681,7 +37814,6 @@
   "the-whitby-hotel": "2026-11-25",
   "the-white-elephant-palm-beach": "2026-12-03",
   "therasia-resort-sea-and-spa": "2026-11-25",
-  "thompson-washington-dc": "2026-11-29",
   "thyme": "2026-11-25",
   "tillingham-winery": "2026-12-01",
   "timbers-kauai-ocean-club-residences": "2026-12-03",
