@@ -199,6 +199,18 @@
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
   },
+  "21-nettleton-boutique-hotel": {
+   "locationId": 9805870,
+   "name": "21 NETTLETON",
+   "rating": 4.8,
+   "reviewCount": 61,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g1197800-d9805870-Reviews-21_Nettleton-Clifton_Camps_Bay_Western_Cape.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "22-summits-boutique-hotel": {
    "locationId": 15289109,
    "name": "22 Summits Boutique Hotel",
@@ -4995,6 +5007,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "bulgari-hotel-beijing": {
+   "locationId": 12901778,
+   "name": "BULGARI HOTEL BEIJING",
+   "rating": 5,
+   "reviewCount": 1213,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g294212-d12901778-Reviews-Bulgari_Hotel_Beijing-Beijing.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "bulgari-hotel-london": {
    "locationId": 2554787,
    "name": "BVLGARI HOTEL LONDON",
@@ -9459,15 +9483,16 @@
    "source": "browser (Tripadvisor listing via Google result)"
   },
   "dumfries-house-lodge": {
-   "locationId": 33311736,
-   "name": "Dumfries House Lodge",
-   "rating": 5.0,
-   "reviewCount": 1,
+   "locationId": 3211951,
+   "name": "DUMFRIES HOUSE LODGE",
+   "rating": 4.9,
+   "reviewCount": 421,
    "ranking": null,
    "awards": [],
-   "url": "https://www.tripadvisor.com/Hotel_Review-g3648968-d33311736-Reviews-Dumfries_House_Lodge-Cumnock_East_Ayrshire.html?m=70260",
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g3648968-d3211951-Reviews-Dumfries_House_Lodge-Cumnock_East_Ayrshire_Ayrshire_Scotland.html",
    "status": "OPEN",
-   "fetched": "2026-12-01"
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "dunas-de-formentera": {
    "locationId": 1860771,
@@ -11252,6 +11277,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g60898-d27950313-Reviews-Forth_Hotel_Atlanta-Atlanta_Georgia.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-01"
+  },
+  "fouquets-saint-barth": {
+   "locationId": 19141329,
+   "name": "FOUQUET'S SAINT-BARTH",
+   "rating": 4.8,
+   "reviewCount": 49,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g2716236-d19141329-Reviews-Fouquet_s_Saint_Barth-Lurin_St_Barthelemy.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "four-seasons-anguilla": {
    "locationId": 1456492,
@@ -13810,6 +13847,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g190446-d1413001-Reviews-Grand_Tirolia_Kitzbuhel__Member_of_Hommage_Luxury_Hotels_Collection-Kitzbuhel_Tirol.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "grand-velas-boutique-los-cabos": {
+   "locationId": 26688019,
+   "name": "GRAND VELAS BOUTIQUE HOTEL",
+   "rating": 5,
+   "reviewCount": 433,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g150773-d26688019-Reviews-Grand_Velas_Boutique_Hotel-Los_Cabos_Baja_California.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "grand-velas-los-cabos": {
    "locationId": 10328794,
@@ -18457,6 +18506,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "interno-marche": {
+   "locationId": 27714127,
+   "name": "INTERNO MARCHE DESIGN EXPERIENCE HOTEL",
+   "rating": 5,
+   "reviewCount": 48,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g1059932-d27714127-Reviews-Interno_Marche_Design_Experience_Hotel-Tolentino_Province_of_Macerata_Marche.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "inverlochy-castle-an-slh-hotel": {
    "locationId": 189678,
    "name": "INVERLOCHY CASTLE HOTEL",
@@ -21914,6 +21975,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "les-suites-at-the-cliff-bay-portobay": {
+   "locationId": 15617507,
+   "name": "LES SUITES AT THE CLIFF BAY",
+   "rating": 4.9,
+   "reviewCount": 446,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g189167-d15617507-Reviews-Les_Suites_at_The_Cliff_Bay-Funchal_Madeira_Madeira_Islands.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "lesante-cape": {
    "locationId": 23391520,
    "name": "Lesante Cape - The Leading Hotels of the World",
@@ -21980,6 +22053,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g503849-d1593058-Reviews-Lime_Wood_Hotel-Lyndhurst_New_Forest_National_Park_Hampshire.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "limestone-santorini": {
+   "locationId": 13983270,
+   "name": "LIMESTONE",
+   "rating": 4.8,
+   "reviewCount": 102,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g482942-d13983270-Reviews-Limestone-Fira_Santorini_Cyclades_South_Aegean.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "links-house-at-royal-dornoch": {
    "locationId": 4291647,
@@ -28493,6 +28578,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "regency-house-belfast": {
+   "locationId": 23864915,
+   "name": "REGENCY HOUSE",
+   "rating": 5,
+   "reviewCount": 57,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g186470-d23864915-Reviews-Regency_House-Belfast_Northern_Ireland.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "regent-bali-canggu": {
    "locationId": 27136186,
    "name": "Regent Bali Canggu",
@@ -30065,6 +30162,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "sal-salis-ningaloo-reef-safari-camp": {
+   "locationId": 598887,
+   "name": "SAL SALIS NINGALOO REEF",
+   "rating": 4.7,
+   "reviewCount": 399,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g488342-d598887-Reviews-Sal_Salis_Ningaloo_Reef-Exmouth_Western_Australia.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "sala-lodges": {
    "locationId": 3909549,
    "name": "Sala Lodges",
@@ -30520,6 +30629,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g445038-d9584359-Reviews-Sao_Lourenco_do_Barrocal-Monsaraz_Evora_District.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-03"
+  },
+  "sasaab": {
+   "locationId": 1486627,
+   "name": "SASAAB",
+   "rating": 4.9,
+   "reviewCount": 415,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g298254-d1486627-Reviews-Sasaab-Samburu_National_Reserve_Samburu_District_Rift_Valley_Province.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "satoyama-jujo": {
    "locationId": 1094640,
@@ -35954,6 +36075,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "the-middle-house-shanghai": {
+   "locationId": 14108499,
+   "name": "UPPER HOUSE SHANGHAI",
+   "rating": 4.9,
+   "reviewCount": 1573,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g308272-d14108499-Reviews-Upper_House_Shanghai-Shanghai.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "the-milestone-hotel-and-residences": {
    "locationId": 193121,
    "name": "The Milestone Hotel and Residences",
@@ -40548,6 +40681,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "villa-fontelunga": {
+   "locationId": 233537,
+   "name": "FONTELUNGA HOTEL & VILLAS",
+   "rating": 4.8,
+   "reviewCount": 476,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g737118-d233537-Reviews-Fontelunga_Hotel_Villas-Foiano_della_Chiana_Province_of_Arezzo_Tuscany.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "villa-gallici": {
    "locationId": 198278,
    "name": "Villa Gallici",
@@ -41329,6 +41474,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g294201-d754516-Reviews-Waldorf_Astoria_Cairo_Heliopolis-Cairo_Cairo_Governorate.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-29"
+  },
+  "waldorf-astoria-chengdu": {
+   "locationId": 12181885,
+   "name": "WALDORF ASTORIA CHENGDU",
+   "rating": 5,
+   "reviewCount": 3294,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g297463-d12181885-Reviews-Waldorf_Astoria_Chengdu-Chengdu_Sichuan.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "waldorf-astoria-chicago": {
    "locationId": 1516481,
@@ -42401,7 +42558,6 @@
   }
  },
  "unmatched": {
-  "21-nettleton-boutique-hotel": "2026-12-01",
   "45-park-lane-dorchester-collection": "2026-11-25",
   "airelles-palladio-venezia": "2026-12-01",
   "airelles-venezia-a-virtuoso-preview-property": "2026-11-25",
@@ -42427,7 +42583,6 @@
   "belvedere-hotel-kingston": "2026-12-01",
   "blackberry-mountain-tennessee": "2026-11-25",
   "boen-gard": "2026-12-01",
-  "bulgari-hotel-beijing": "2026-11-25",
   "casa-caban-hayama": "2026-12-01",
   "castle-elvira": "2026-12-03",
   "cavas-wine-lodge": "2026-12-03",
@@ -42457,7 +42612,6 @@
   "espacio-the-hakone-geihinkan-rin-poh-ki-ryu": "2026-12-01",
   "esplanade-saarbrucken": "2026-12-01",
   "etereo-auberge-riviera-maya": "2026-11-25",
-  "fouquets-saint-barth": "2026-11-29",
   "four-seasons-cartagena": "2026-12-01",
   "four-seasons-yacht-i": "2026-11-25",
   "fuchun-resort-hotel-fuyang": "2026-12-03",
@@ -42466,7 +42620,6 @@
   "goto-retreat-by-onko-chishin": "2026-12-01",
   "grand-luxxe-residence-club-beach": "2026-12-03",
   "grand-park-hotel-rovinj-by-maistra-collection": "2026-12-01",
-  "grand-velas-boutique-los-cabos": "2026-11-25",
   "grau-roig-andorra": "2026-12-01",
   "hacienda-vison-hotel": "2026-12-01",
   "hakone-gora-karaku": "2026-12-01",
@@ -42486,7 +42639,6 @@
   "hotel-petit-bois": "2026-12-01",
   "hotel-restaurant-origines-par-adrien-descouls": "2026-12-01",
   "hotel-sevilla": "2026-12-01",
-  "interno-marche": "2026-12-03",
   "ishara-masai-mara": "2026-11-25",
   "ja-the-resort-ja-palm-tree-court": "2026-12-03",
   "jackalope-hotel-mornington-peninsula": "2026-11-25",
@@ -42506,10 +42658,8 @@
   "le-petit-nice": "2026-12-03",
   "leonardslee-house-at-leonardslee-lakes-gardens": "2026-12-01",
   "les-roches": "2026-12-01",
-  "les-suites-at-the-cliff-bay-portobay": "2026-12-03",
   "lieperts-cafe-dinner-rooms": "2026-12-01",
   "lilly-lindenberg": "2026-12-01",
-  "limestone-santorini": "2026-12-01",
   "lion-sands-game-reserve": "2026-11-29",
   "lovella-negra-mountain": "2026-12-03",
   "lumiere-with-inspirato": "2026-12-02",
@@ -42531,14 +42681,11 @@
   "quercus": "2026-12-01",
   "raffles-at-galaxy-macau": "2026-12-03",
   "raffles-maldives-meradhoo": "2026-11-25",
-  "regency-house-belfast": "2026-12-03",
   "relais-de-la-poste": "2026-12-01",
   "riad-dar-al-dall-this-time-tomorrow-in-marrakech": "2026-12-03",
   "rissai-valley-a-ritz-carlton-reserve": "2026-11-25",
   "ritz-carlton-masai-mara": "2026-11-25",
-  "sal-salis-ningaloo-reef-safari-camp": "2026-12-02",
   "sani-resort": "2026-11-27",
-  "sasaab": "2026-12-02",
   "seaham-hall-hotel": "2026-12-03",
   "seminary-hill-orchard-cidery": "2026-12-01",
   "setouchi-retreat-by-onko-chishin": "2026-12-03",
@@ -42583,7 +42730,6 @@
   "the-manor-house-at-fancourt": "2026-12-03",
   "the-manse": "2026-12-01",
   "the-marlborough-boutique-hotel-vineyard": "2026-12-02",
-  "the-middle-house-shanghai": "2026-11-27",
   "the-munro-boutique-hotel": "2026-12-03",
   "the-oberoi-vindhyavilas-wildlife-resort-bandhavgarh": "2026-12-01",
   "the-opposite-house-beijing": "2026-11-27",
@@ -42600,7 +42746,6 @@
   "vakko-hotel-sumahan-bosphorus": "2026-12-03",
   "vestige-son-ermita": "2026-12-01",
   "villa-eden-the-private-retreat": "2026-11-25",
-  "villa-fontelunga": "2026-12-03",
   "villa-julius-a-emma-luxury-boutique-retreat": "2026-12-03",
   "villa-korta-katarina-winery": "2026-12-01",
   "xigera-safari-lodge-botswana": "2026-11-25",
