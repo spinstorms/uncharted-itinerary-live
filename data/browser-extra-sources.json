@@ -768,6 +768,16 @@
    "checked": "2026-12-04"
   }
  ],
+ "baoase-luxury-resort-curacao": [
+  {
+   "source": "Expedia",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 146,
+   "url": "https://www.expedia.co.uk/Willemstad-Hotels-Baoase-Luxury-Resort.h3033040.Hotel-Information",
+   "checked": "2026-12-04"
+  }
+ ],
  "barcelo-corralejo-bay-fuerteventura": [
   {
    "source": "Expedia",
@@ -1371,6 +1381,24 @@
    "url": "https://www.cntraveler.com/hotels/sausalito/cavallo-point",
    "checked": "2026-12-04",
    "type": "critic"
+  }
+ ],
+ "central-park-voorburg": [
+  {
+   "source": "Expedia",
+   "score": 9.2,
+   "scale": 10,
+   "reviews": 191,
+   "url": "https://www.expedia.co.uk/The-Hague-Hotels-Central-Park-Voorburg.h28143.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.2,
+   "scale": 10,
+   "reviews": 360,
+   "url": "https://www.booking.com/hotel/nl/resthotelsavelberg.en-gb.html",
+   "checked": "2026-12-04"
   }
  ],
  "charlotte-street-hotel-firmdale-hotels": [
@@ -2970,6 +2998,34 @@
    "checked": "2026-12-04"
   }
  ],
+ "haymarket-hotel-firmdale-hotels": [
+  {
+   "source": "Expedia",
+   "score": 9.8,
+   "scale": 10,
+   "reviews": 607,
+   "url": "https://www.expedia.co.uk/London-Hotels-Haymarket-Hotel.h1653152.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "The Telegraph",
+   "score": 9,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/europe/united-kingdom/england/london/central/west-end/trafalgar-square/hotels/haymarket-hotel/",
+   "checked": "2026-12-04",
+   "byline": "Alice Tate",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.6,
+   "scale": 10,
+   "reviews": 489,
+   "url": "https://www.booking.com/hotel/gb/haymarket.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
  "hemingways-nairobi-slh": [
   {
    "source": "Condé Nast Traveler",
@@ -3449,6 +3505,24 @@
    "scale": 10,
    "reviews": 272,
    "url": "https://www.expedia.com/Lauterbrunnen-Hotels-Eiger-Murren-Swiss-Quality-Hotel.h10108.Hotel-Information",
+   "checked": "2026-12-04"
+  }
+ ],
+ "hotel-engel-obertal-wellness-genuss-resort": [
+  {
+   "source": "Expedia",
+   "score": 9.6,
+   "scale": 10,
+   "reviews": 81,
+   "url": "https://www.expedia.co.uk/Baiersbronn-Hotels-Hotel-Engel-Obertal.h35831684.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.2,
+   "scale": 10,
+   "reviews": 617,
+   "url": "https://www.booking.com/hotel/de/engel-obertal.en-gb.html",
    "checked": "2026-12-04"
   }
  ],
@@ -6453,6 +6527,24 @@
    "checked": "2026-12-04"
   }
  ],
+ "stoes-boutique-hotel": [
+  {
+   "source": "Booking.com",
+   "score": 9.8,
+   "scale": 10,
+   "reviews": 889,
+   "url": "https://www.booking.com/hotel/gr/stoes.en-gb.html",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Hotels.com",
+   "score": 10,
+   "scale": 10,
+   "reviews": 32,
+   "url": "https://au.hotels.com/ho3456601536/",
+   "checked": "2026-12-04"
+  }
+ ],
  "strandhaus-spreewald": [
   {
    "source": "Booking.com",
@@ -7259,6 +7351,35 @@
    "scale": 10,
    "reviews": 722,
    "url": "https://www.booking.com/hotel/om/the-st-regis-al-mouj-muscat-resort.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
+ "the-standard-huruvalhi-maldives": [
+  {
+   "source": "The Telegraph",
+   "score": 8,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/asia/maldives/hotels/the-standard-huruvalhi-maldives-hotel/",
+   "checked": "2026-12-04",
+   "byline": "John O'Ceallaigh",
+   "type": "critic"
+  },
+  {
+   "source": "Condé Nast Traveller",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveller.com/hotels/huruvalhi-island/the-standard-huruvalhi-maldives-hotel-review",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 181,
+   "url": "https://www.expedia.co.uk/Huruvalhi-Hotels-The-Standard.h32133813.Hotel-Information",
    "checked": "2026-12-04"
   }
  ],

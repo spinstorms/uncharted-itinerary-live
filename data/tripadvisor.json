@@ -9319,6 +9319,18 @@
    "status": "OPEN",
    "fetched": "2026-12-01"
   },
+  "dvorets-trezini": {
+   "locationId": 4702124,
+   "name": "TREZZINI PALACE HOTEL",
+   "rating": 4.8,
+   "reviewCount": 338,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g298507-d4702124-Reviews-Trezzini_Palace_Hotel-St_Petersburg_Northwestern_District.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "dwarikas-sanctuary": {
    "locationId": 338408,
    "name": "DWARIKA'S SANCTUARY",
@@ -9975,6 +9987,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g2008828-d1143798-Reviews-Estancia_La_Bandada-San_Miguel_del_Monte_Province_of_Buenos_Aires.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-01"
+  },
+  "estancia-vik-jose-ignacio": {
+   "locationId": 1379644,
+   "name": "ESTANCIA VIK JOSE IGNACIO",
+   "rating": 4.6,
+   "reviewCount": 148,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g982602-d1379644-Reviews-Estancia_VIK_Jose_Ignacio-Jose_Ignacio_Maldonado_Department.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "estelle-manor-oxfordshire": {
    "locationId": 27132208,
@@ -17765,6 +17789,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "iniala-harbour-house": {
+   "locationId": 21347208,
+   "name": "INIALA VALLETTA",
+   "rating": 4.9,
+   "reviewCount": 162,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g190328-d21347208-Reviews-Iniala_Valletta-Valletta_Island_of_Malta.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "iniala-valletta": {
    "locationId": 21347208,
    "name": "Iniala Valletta",
@@ -18332,6 +18368,18 @@
    "status": "OPEN",
    "fetched": "2026-12-02"
   },
+  "jean-michel-cousteau-fiji-islands-resort": {
+   "locationId": 307101,
+   "name": "Jean-Michel Cousteau Resort Fiji",
+   "rating": 4.8,
+   "reviewCount": 610,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g297565-d307101-Reviews-Jean_Michel_Cousteau_Resort_Fiji-Savusavu_Vanua_Levu.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "jimbaran-puri-a-belmond-hotel-bali": {
    "locationId": 301739,
    "name": "Jimbaran Puri, A Belmond Hotel, Bali",
@@ -18854,6 +18902,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g189430-d20011532-Reviews-Kalesma_Mykonos-Mykonos_Cyclades.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "kamalaya-wellness-sanctuary": {
+   "locationId": 601433,
+   "name": "KAMALAYA KOH SAMUI",
+   "rating": 4.8,
+   "reviewCount": 681,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g1898629-d601433-Reviews-Kamalaya_Koh_Samui-Laem_Set_Ko_Samui_Surat_Thani_Province.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "kamares-boutique-hotel": {
    "locationId": 15751670,
@@ -19931,6 +19991,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g2699030-d28047590-Reviews-La_Monastica_Resort_&_Spa-Buggiano_Castello_Buggiano.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-03"
+  },
+  "la-nauve": {
+   "locationId": 26221692,
+   "name": "LA NAUVE HÔTEL ET JARDIN",
+   "rating": 4.9,
+   "reviewCount": 118,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g187205-d26221692-Reviews-La_Nauve_Hotel_Et_Jardin-Cognac_Charente_Nouvelle_Aquitaine.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "la-palma-capri-an-oetker-collection-hotel": {
    "locationId": 235944,
@@ -32055,6 +32127,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "stonehurst-place-atlanta": {
+   "locationId": 226793,
+   "name": "STONEHURST PLACE BED & BREAKFAST",
+   "rating": 5,
+   "reviewCount": 791,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g60898-d226793-Reviews-Stonehurst_Place-Atlanta_Georgia.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "stoneridge-estate": {
    "locationId": 606186,
    "name": "Stoneridge Estate",
@@ -34068,6 +34152,18 @@
    "ranking": null,
    "awards": [],
    "url": "https://www.tripadvisor.co.uk/Hotel_Review-g55229-d111960-Reviews-The_Hermitage_Hotel-Nashville_Davidson_County_Tennessee.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "the-heywood-hotel": {
+   "locationId": 2280102,
+   "name": "HEYWOOD HOTEL",
+   "rating": 4.9,
+   "reviewCount": 252,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g30196-d2280102-Reviews-Heywood_Hotel-Austin_Texas.html",
    "status": "OPEN",
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
@@ -41406,7 +41502,6 @@
   "deqin-meri-poodom": "2026-12-01",
   "domaine-de-murtoli-l-hotel-de-la-ferme": "2026-12-01",
   "dreamers-bnb": "2026-12-01",
-  "dvorets-trezini": "2026-12-02",
   "eagles-nest": "2026-12-01",
   "eclipse-at-half-moon-jamaica": "2026-11-25",
   "el-questro-the-homestead": "2026-12-01",
@@ -41418,7 +41513,6 @@
   "erosantorini": "2026-12-01",
   "espacio-the-hakone-geihinkan-rin-poh-ki-ryu": "2026-12-01",
   "esplanade-saarbrucken": "2026-12-01",
-  "estancia-vik-jose-ignacio": "2026-11-29",
   "etereo-auberge-riviera-maya": "2026-11-25",
   "finca-la-donaira": "2026-12-01",
   "fouquets-saint-barth": "2026-11-29",
@@ -41458,21 +41552,18 @@
   "hotel-restaurant-origines-par-adrien-descouls": "2026-12-01",
   "hotel-sevilla": "2026-12-01",
   "hotel-weisses-roessl": "2026-12-03",
-  "iniala-harbour-house": "2026-12-03",
   "interno-marche": "2026-12-03",
   "ishara-masai-mara": "2026-11-25",
   "istoria-hotel": "2026-12-03",
   "ja-the-resort-ja-palm-tree-court": "2026-12-03",
   "jackalope-hotel-mornington-peninsula": "2026-11-25",
   "jaskolka-dom-i-spa": "2026-12-03",
-  "jean-michel-cousteau-fiji-islands-resort": "2026-12-01",
   "jivana-miyakojima": "2026-12-01",
   "jk-place-capri": "2026-11-25",
   "joali-being-maldives": "2026-11-25",
   "jock-safari-lodge-kruger-national-park": "2026-12-03",
   "jumeirah-himalayas-hotel-shanghai": "2026-12-03",
   "kamalame-cay-bahamas": "2026-11-25",
-  "kamalaya-wellness-sanctuary": "2026-12-03",
   "katikies-santorini-pelagos-house": "2026-12-03",
   "kin-house-wiltshire": "2026-11-25",
   "kinugawa-keisui": "2026-12-03",
@@ -41480,7 +41571,6 @@
   "kokomo-private-island-fiji": "2026-11-25",
   "ksar-char-bagh": "2026-12-03",
   "kudadoo-maldives": "2026-11-25",
-  "la-nauve": "2026-12-03",
   "la-reserve-knokke-heist": "2026-12-01",
   "lagacio-hotel-mountain-residence": "2026-12-03",
   "le-k2-chogori": "2026-11-25",
@@ -41574,7 +41664,6 @@
   "st-regis-costa-mujeres": "2026-11-25",
   "star-tower-studio-city-macao": "2026-12-02",
   "stary-niedzwiedz": "2026-12-01",
-  "stonehurst-place-atlanta": "2026-12-03",
   "susana-balbo-winemakers-house-and-spa-suites-relais-and-chat": "2026-11-25",
   "sussurro": "2026-12-03",
   "tenir-eco-hotel-shymbulak-mountain-resort": "2026-12-03",
@@ -41590,7 +41679,6 @@
   "the-cottages-at-little-saint": "2026-12-03",
   "the-dorchester-dorchester-collection": "2026-11-25",
   "the-douglas": "2026-12-01",
-  "the-heywood-hotel": "2026-12-03",
   "the-hiramatsu-hotels-resorts-kashikojima": "2026-12-03",
   "the-islington-hotel": "2026-12-03",
   "the-largo": "2026-12-03",
