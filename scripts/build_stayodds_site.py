@@ -15,6 +15,7 @@ from __future__ import annotations
 from brand_logo_map import logo_for_hotel
 import html
 import json
+from urllib.parse import urlparse
 import os
 import re
 import sys
@@ -179,6 +180,46 @@ TRIPADVISOR = ({k: v for k, v in _load_json("tripadvisor.json").get("hotels", {}
 TRIPADVISOR_FEW = ({k: v for k, v in _load_json("tripadvisor.json").get("hotels", {}).items()
                     if v.get("rating") is not None and 0 < (v.get("reviewCount") or 0) < MIN_GUEST_REVIEWS}
                    if _load_json("tripadvisor-settings.json").get("enabled", True) else {})
+
+
+# Extra review sites collected in the browser (Booking.com, Expedia, Hotels.com guest scores; critic reviews with bylines)
+EXTRA_SOURCES = {k: v for k, v in _load_json("browser-extra-sources.json").items() if isinstance(v, list)}
+
+
+def _extra_guest_parts(pid: str) -> list[dict[str, Any]]:
+    """Guest scores from other booking sites, counted like the others (by review count, 20+ reviews only)."""
+    out = []
+    for r in EXTRA_SOURCES.get(pid) or []:
+        if r.get("type") == "critic" or r.get("score") is None or not r.get("scale"):
+            continue
+        n = int(r.get("reviews") or 0)
+        if n < MIN_GUEST_REVIEWS:
+            continue
+        sc = float(r["scale"])
+        out.append({
+            "name": str(r.get("source") or "Guest reviews"), "rating": float(r["score"]), "scale": sc,
+            "normalized100": int(round(float(r["score"]) / sc * 100)), "reviewCount": n,
+            "checked": r.get("checked"), "url": r.get("url"),
+        })
+    return out
+
+
+def _extra_critics(pid: str) -> list[dict[str, Any]]:
+    """Critic reviews found in the browser: a published score (e.g. Telegraph 8/10) counts; others are listed only."""
+    out = []
+    for r in EXTRA_SOURCES.get(pid) or []:
+        if r.get("type") != "critic" or not str(r.get("url") or "").startswith("http"):
+            continue
+        has = r.get("score") is not None and r.get("scale")
+        by = f" by {r['byline']}" if r.get("byline") else ""
+        out.append({
+            "sourceName": str(r.get("source") or "Critic"),
+            "sourceUrl": r["url"],
+            "rawScore": f"{float(r['score']):g}/{float(r['scale']):g}" if has else "Editorial Review",
+            "normalized100": int(round(float(r["score"]) / float(r["scale"]) * 100)) if has else None,
+            "takeaway": f"{r.get('source')} review{by}.",
+        })
+    return out
 
 
 def with_listed(vg: dict[str, Any] | None, pid: str) -> dict[str, Any] | None:
@@ -910,7 +951,7 @@ LANG_NAMES = {"fr": "French", "de": "German", "es": "Spanish", "it": "Italian", 
 
 
 def combined_guest_score(gs: dict[str, Any] | None, ta: dict[str, Any] | None,
-                         gg: dict[str, Any] | None = None) -> dict[str, Any] | None:
+                         gg: dict[str, Any] | None = None, extra: list[dict[str, Any]] | None = None) -> dict[str, Any] | None:
     """One guest score from every real guest rating we hold, weighted by how many reviews each is based on.
 
     Booking-platform guest ratings are out of 10, Tripadvisor and Google ratings out of 5; both become a % of the maximum
@@ -936,6 +977,9 @@ def combined_guest_score(gs: dict[str, Any] | None, ta: dict[str, Any] | None,
             "normalized100": int(round(float(gg["rating"]) * 20)), "reviewCount": int(gg["reviewCount"]),
             "checked": gg.get("fetched"),
         })
+    for x in extra or []:
+        if not any(p["name"].lower() == x["name"].lower() for p in parts):
+            parts.append(x)
     if not parts:
         return None
     counts = [int(p["reviewCount"] or 0) for p in parts]
@@ -3376,8 +3420,12 @@ def main() -> None:
             "redFlags": f.get("red_flag_tags") or [],
             "bookingUrl": web_booking,
             "bookingLinks": bks,
-            "verifiedGuest": with_listed(combined_guest_score(gs, TRIPADVISOR.get(pid), GOOGLE_RATINGS.get(pid)), pid),
-            "editorialRatings": ed_map.get(pid) or [],
+            "verifiedGuest": with_listed(combined_guest_score(gs, TRIPADVISOR.get(pid), GOOGLE_RATINGS.get(pid), _extra_guest_parts(pid)), pid),
+            "editorialRatings": (ed_map.get(pid) or []) + [
+                c for c in _extra_critics(pid)
+                if not any(urlparse(c["sourceUrl"]).netloc.replace("www.", "") == urlparse(str(e.get("sourceUrl") or "")).netloc.replace("www.", "")
+                           for e in (ed_map.get(pid) or []))
+            ],
             "youtubeReviews": yt_map.get(pid) or [],
             "officialAwards": awards_map.get(pid) or [],
             "guestQuotes": None if pid in wrong_lite else GUEST_QUOTES.get(pid),
