@@ -1,11 +1,11 @@
 {
  "tally": {
   "updated": "2026-12-04",
-  "hotels_with_new_second_source": 173,
-  "tripadvisor_added": 173,
+  "hotels_with_new_second_source": 177,
+  "tripadvisor_added": 177,
   "google_wrong_place_fixed": 5,
   "photos_added_hotels": 109,
-  "extra_sources_hotels": 36
+  "extra_sources_hotels": 37
  },
  "checked": "2026-12-04",
  "method": "Oliver's browser, Google Search knowledge panel (free); no Places API or Tripadvisor calls",
@@ -143,6 +143,7 @@
   "andaz-tokyo",
   "arlo-midtown-building-skydb",
   "armani-hotel-dubai",
+  "astoriya",
   "atrio-caceres",
   "bab-al-shams-a-rare-finds-desert-resort-dubai",
   "bahia-del-duque-tenerife",
@@ -160,6 +161,7 @@
   "chateau-de-la-chevre-dor",
   "ciragan-palace-kempinski",
   "cocana-gili-t",
+  "cocos-hotel-antigua",
   "colima-71-casa-de-arte-hotel",
   "como-uma-canggu",
   "cordial-mogan-playa-gran-canaria",
@@ -210,6 +212,7 @@
   "hotel-principe-di-savoia-dorchester-collection",
   "hotel-unique",
   "hotel-vier-jahreszeiten-kempinski",
+  "hotel-william-gray",
   "hulbert-house-luxury-boutique-lodge",
   "hyatt-hotel-canberra-a-park-hyatt-hotel",
   "hyatt-place-bangkok-sukhumvit",
@@ -225,6 +228,7 @@
   "la-mirande",
   "la-reserve-1785-canggu-adults-only",
   "le-blanc-spa-resort-cancun-all-inclusive-adults-only",
+  "le-germain-charlevoix-hotel-spa",
   "le-meridien-maldives",
   "legacy-yen-tu-mgallery",
   "mai-house-saigon-hotel",

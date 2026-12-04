@@ -576,7 +576,7 @@ Resume: queue.json index 216 (make_batch2.py 216 218, then 218 220 ...; each bro
 
 ## 4 Dec 2026, 07:00 — browser data run, part 4 (Oliver's built-in browser)
 Same method as parts 2–3 (tab-3 google.com, `soStep`, 2 searches per browser_batch, ~20 s apart; no CAPTCHA, no paid API,
-no scores changed). Queue items 216–241 of scripts/browser/ta/queue.json done.
+no scores changed). Queue items 216–249 of scripts/browser/ta/queue.json done.
 1. Tripadvisor +12 (tally 173): Fairmont Washington DC (= TA "Fairmont Washington D.C. Georgetown") 4.5/4,086, Taj Nadesar
    Palace 4.9/1,047, The Berkeley 4.6/1,679, Bellevue Palace Bern 4.7/1,605, Andaz Munich 4.5/1,043, Bahía del Duque
    4.5/4,074, Garrya Mu Cang Chai 5.0/666, Hyatt Place Bangkok Sukhumvit 4.4/1,259, Chèvre d'Or 4.6/1,142, Paradisus Gran
@@ -586,7 +586,11 @@ no scores changed). Queue items 216–241 of scripts/browser/ta/queue.json done.
    + Expedia 9.6 (2,102); Legacy Yen Tu Telegraph 7/10 by Joshua Zukas; Grau Roig Booking 9.6 (259); W Hong Kong Booking
    9.0 (583). Welcomhotel Pine N Peak: the queue query ("Welcomhotel By ITC Hotels India") was too vague, re-searched as
    "Welcomhotel Pine N Peak Pahalgam".
-Resume: queue.json index 242 (make_batch2.py 242 244, ...). Note: item 243 (Eau Palm Beach xb) not yet run.
+3. Second batch (242–249): Tripadvisor +4 (tally 177): COCOS Hotel Antigua 4.6/2,309, Hotel Astoria St Petersburg (our
+   "Astoriya", accepted by eye) 4.7/1,973, Le Germain Charlevoix 4.4/943, Hôtel William Gray 4.8/2,211. Extra sources +6 rows:
+   Hotel B Lima Telegraph 9/10 by Steph Dyson, Expedia 9.6 (230), Booking 9.0 (160); Eau Palm Beach Booking + Hotels.com.
+   Rooms Hotel Tbilisi "reviews" search returned no review-site hits.
+Resume Tripadvisor/extra sources: queue.json index 250 (make_batch2.py 250 252, ...).
 
 ## 4 Dec 2026, 04:50 — 1.3.0 builds + logos everywhere (main session)
 - App 1.3.0 built (iOS build 30, Android versionCode 6) from commit 0818eba and auto-submitted (TestFlight + Google Play internal). App Store 1.3.0 listing text + What's New pushed in 13 languages (store.config.json version 1.3.0). Play release notes are in store/google-play/*/release_notes.txt (still to paste into Play Console).

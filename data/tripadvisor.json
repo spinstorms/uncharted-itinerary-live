@@ -2474,15 +2474,16 @@
    "fetched": "2026-12-01"
   },
   "astoriya": {
-   "locationId": 8573035,
-   "name": "Astoriya",
-   "rating": 3.4,
-   "reviewCount": 14,
+   "locationId": 300108,
+   "name": "Hotel Astoria",
+   "rating": 4.7,
+   "reviewCount": 1973,
    "ranking": null,
    "awards": [],
-   "url": "https://www.tripadvisor.com/Hotel_Review-g2396670-d8573035-Reviews-Astoriya-Luchegorsk_Primorsky_Krai.html?m=70260",
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g298507-d300108-Reviews-Hotel_Astoria-St_Petersburg_Northwestern_District.html",
    "status": "OPEN",
-   "fetched": "2026-12-02"
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "at-sloane": {
    "locationId": 26304565,
@@ -6083,6 +6084,18 @@
    "ranking": null,
    "awards": [],
    "url": "https://www.tripadvisor.co.uk/Hotel_Review-g664666-d26839401-Reviews-Cocana_Resort_Gili_Trawangan-Gili_Trawangan_Gili_Islands_Pemenang_Lombok_West_Nusa_Te.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "cocos-hotel-antigua": {
+   "locationId": 538172,
+   "name": "COCOS Hotel",
+   "rating": 4.6,
+   "reviewCount": 2309,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g1892998-d538172-Reviews-COCOS_Hotel-Jolly_Harbour_Saint_Mary_Parish_Antigua_Antigua_and_Barbuda.html",
    "status": "OPEN",
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
@@ -13925,6 +13938,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "hotel-william-gray": {
+   "locationId": 10439823,
+   "name": "Hotel William Gray",
+   "rating": 4.8,
+   "reviewCount": 2211,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g155032-d10439823-Reviews-Hotel_William_Gray-Montreal_Quebec.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "hotel-xcaret-arte": {
    "locationId": 23353929,
    "name": "Hotel Xcaret Arte",
@@ -16997,6 +17022,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g187240-d530627-Reviews-Le_Domaine_du_Mas_de_Pierre-St_Paul_de_Vence_French_Riviera__Cote_d_Azur.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "le-germain-charlevoix-hotel-spa": {
+   "locationId": 3326862,
+   "name": "Hôtel & Spa Le Germain Charlevoix",
+   "rating": 4.4,
+   "reviewCount": 943,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g316031-d3326862-Reviews-Hotel_Spa_Le_Germain_Charlevoix-Baie_St_Paul_Charlevoix_Quebec.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "le-grand-bellevue": {
    "locationId": 244787,
@@ -34869,7 +34906,6 @@
   "clayoquot-wilderness-lodge": "2026-11-25",
   "clayton-hotel-members-club-cherry-creek-denver": "2026-12-01",
   "cliff-house-hotel-an-slh-hotel": "2026-12-02",
-  "cocos-hotel-antigua": "2026-11-25",
   "colon-guanahani-tenerife": "2026-11-25",
   "columns": "2026-12-01",
   "como-laucala-island-fiji": "2026-11-25",
@@ -35086,7 +35122,6 @@
   "hotel-villa-sorgenfrei-restaurant-atelier-sanssouci": "2026-12-03",
   "hotel-wailea-maui": "2026-11-25",
   "hotel-weisses-roessl": "2026-12-03",
-  "hotel-william-gray": "2026-12-03",
   "hotel-zaza-austin": "2026-12-03",
   "hotel-zaza-dallas": "2026-12-03",
   "hyatt-zilara-riviera-maya-adults-only-all-inclusive": "2026-11-29",
@@ -35161,7 +35196,6 @@
   "le-chalet-dadrien": "2026-12-03",
   "le-couvent-des-minimes-un-hotel-and-spa-loccitane-en-provenc": "2026-11-25",
   "le-domaine-de-beaulieu": "2026-12-03",
-  "le-germain-charlevoix-hotel-spa": "2026-12-03",
   "le-k2-chogori": "2026-11-25",
   "le-kaila": "2026-12-01",
   "le-martin-boutique-hotel": "2026-12-03",

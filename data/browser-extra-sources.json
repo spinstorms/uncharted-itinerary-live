@@ -148,6 +148,22 @@
    "reviews": 1000,
    "url": "https://www.expedia.co.uk/Manalapan-Hotels-Eau-Palm-Beach-Resort-Spa.h8487.Hotel-Information",
    "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.3,
+   "scale": 10,
+   "reviews": 50,
+   "url": "https://www.booking.com/hotel/us/eau-palm-beach-resort-amp-spa.en-gb.html",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Hotels.com",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 1001,
+   "url": "https://uk.hotels.com/ho126053/eau-palm-beach-resort-spa-manalapan-united-states-of-america/",
+   "checked": "2026-12-04"
   }
  ],
  "es-saadi-marrakech-resort-palace": [
@@ -344,6 +360,43 @@
    "reviews": 114,
    "url": "https://www.expedia.com/Nairobi-Hotels-Hemingways-Nairobi.h5281715.Hotel-Information",
    "checked": "2026-12-04"
+  }
+ ],
+ "hotel-b": [
+  {
+   "source": "Expedia",
+   "score": 9.6,
+   "scale": 10,
+   "reviews": 230,
+   "url": "https://www.expedia.co.uk/Lima-Hotels-Hotel-B.h6036549.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/lima/hotel-b",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9,
+   "scale": 10,
+   "reviews": 160,
+   "url": "https://www.booking.com/hotel/pe/arts-boutique-b.en-gb.html",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "The Telegraph",
+   "score": 9,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/south-america/peru/lima/hotels/hotel-b/",
+   "checked": "2026-12-04",
+   "byline": "Steph Dyson",
+   "type": "critic"
   }
  ],
  "hotel-vier-jahreszeiten-kempinski": [
