@@ -721,3 +721,11 @@ Singita Grumeti (Faru Faru), Lion Sands Game Reserve (River Lodge), El Questro H
 **Next**
 - Oliver to decide on the renames above.
 - Outreach continues: Tablet Hotels journal, Condé Nast Traveller hotel desk, Travel + Leisure hotels desk, Extraordinary Journeys.
+
+### 4 Dec 2026 (21:15): blogger outreach batch (from hello@uncharteditinerary.com)
+Sent with the standard template: humble request for feedback, widgets/Watch/head-to-head, guide link with UTM, App Store QR code, video Zn7Ge20SNsI. Each send was confirmed with "Message sent".
+- Extraordinary Journeys: info@extraordinaryjourneys.com. Hook: listed among Condé Nast Traveler's 2026 Top Travel Specialists.
+- Condé Nast Traveller UK: olivia.squire@condenast.co.uk (Features Editor; she publishes this address for pitches). Hook: the Gold List.
+- Tablet Hotels / Fireplace magazine: cs@tablethotels.com, asking for it to reach Mark Fedeli (editor). Hook: Fireplace's "Michelin was the world's first hotel curator" piece.
+- Hotel Scoop: chris2x@gmail.com (editor). Hook: their contact page asks for real hotel news only.
+- Travel + Leisure: no public hotel-desk address found (the Maya Kachroo-Levine address is behind a paywall). Skipped for now. Follow-ups follow Oliver's 3-try rule.
