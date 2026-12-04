@@ -124,12 +124,18 @@ def strip(html: str) -> str:
     return re.sub(r"<[^>]+>", "", html or "").strip()
 
 
+PLACES = {'united-states': 'Manhattan skyline|Golden Gate Bridge|Grand Canyon', 'italy': 'Positano|Amalfi Coast|Lake Como', 'france': 'Eiffel Tower|Mont-Saint-Michel|Gordes Provence', 'spain': 'Formentor|Cala Mallorca|Alhambra Granada', 'united-kingdom': 'Palace of Westminster|Tower Bridge|Cotswolds village', 'japan': 'Mount Fuji|Kiyomizu-dera|Fushimi Inari', 'germany': 'Neuschwanstein|Königssee|Rothenburg ob der Tauber', 'mexico': 'Tulum|Isla Mujeres beach|Cabo San Lucas arch', 'thailand': 'Phi Phi Islands|Railay|Wat Arun', 'china': 'Shanghai Lujiazui skyline|Guilin Li River|Great Wall Mutianyu', 'switzerland': 'Matterhorn|Lauterbrunnen|Lake Lucerne', 'indonesia': 'Tegallalang|Pura Ulun Danu Bratan|Bali beach', 'greece': 'Oia Santorini|Navagio|Mykonos windmills', 'austria': 'Hallstatt|Salzburg old town|Zell am See', 'portugal': 'Lisbon Alfama|Ponta da Piedade|Porto Ribeira', 'india': 'Taj Mahal|Udaipur Lake Pichola|Hawa Mahal', 'australia': 'Sydney Opera House|Whitehaven Beach|Uluru', 'south-africa': 'Table Mountain Cape Town|Camps Bay|Cape of Good Hope', 'united-arab-emirates': 'Burj Khalifa skyline|Burj Al Arab|Dubai Marina', 'canada': 'Moraine Lake|Lake Louise|Peyto Lake', 'maldives': 'Maldives resort water villas|Maldives island aerial|Maldives beach', 'morocco': 'Jemaa el-Fnaa|Chefchaouen|Erg Chebbi', 'vietnam': 'Ha Long Bay|Hoi An old town|Trang An', 'new-zealand': 'Milford Sound|Lake Tekapo|Queenstown Lake Wakatipu', 'turkey': 'Sultan Ahmed Mosque|Cappadocia balloons|Bosphorus', 'costa-rica': 'Arenal Volcano|Manuel Antonio beach|Costa Rica rainforest', 'netherlands': 'Amsterdam canal|Kinderdijk|Keukenhof', 'brazil': 'Sugarloaf Mountain|Copacabana beach|Iguazu Falls', 'macau': "Macau skyline|Ruins of St. Paul's|Macau Tower", 'ireland': 'Cliffs of Moher|Ring of Kerry|Connemara', 'saudi-arabia': "Hegra Mada'in Salih|AlUla|Riyadh skyline", 'malaysia': 'Petronas Towers|Langkawi|Perhentian Islands', 'chile': 'Torres del Paine|Atacama Desert|Valle de la Luna', 'egypt': 'Giza pyramids|Nile Aswan felucca|Abu Simbel', 'south-korea': 'Gyeongbokgung|Bukchon Hanok Village|Seoul skyline', 'peru': 'Machu Picchu|Rainbow Mountain Vinicunca|Cusco Plaza de Armas', 'dominican-republic': 'Punta Cana beach|Saona Island|Samaná beach', 'singapore': 'Marina Bay Sands|Gardens by the Bay|Singapore skyline', 'belgium': 'Bruges canal|Grand-Place Brussels|Ghent Graslei', 'croatia': 'Dubrovnik old town|Plitvice Lakes|Hvar', 'argentina': 'Fitz Roy|Perito Moreno Glacier|Iguazu Falls Argentina', 'qatar': 'Doha skyline|Museum of Islamic Art Doha|Doha Corniche', 'czech-republic': 'Charles Bridge Prague|Prague Castle|Český Krumlov', 'sri-lanka': 'Sigiriya|Nine Arch Bridge Ella|Galle Fort', 'poland': 'Kraków Main Square|Gdańsk Long Market|Wawel Castle', 'tanzania': 'Serengeti|Mount Kilimanjaro|Zanzibar beach', 'norway': 'Geirangerfjord|Lofoten Reine|Preikestolen', 'hong-kong': 'Victoria Harbour Hong Kong|Hong Kong skyline night|Victoria Peak view', 'kenya': 'Maasai Mara|Amboseli Kilimanjaro|Lamu dhow', 'mauritius': 'Le Morne Brabant|Mauritius lagoon|Chamarel', 'cambodia': 'Angkor Wat|Ta Prohm|Bayon', 'hungary': "Hungarian Parliament Building|Fisherman's Bastion|Budapest Danube", 'philippines': 'El Nido Palawan|Chocolate Hills|Boracay', 'jamaica': "Seven Mile Beach Negril|Dunn's River Falls|Jamaica beach", 'colombia': 'Cartagena walled city|Cocora Valley|Guatapé', 'seychelles': "Anse Source d'Argent|Seychelles beach granite|Praslin", 'russia': "Saint Basil's Cathedral|Saint Petersburg Neva|Church of the Savior on Blood", 'fiji': 'Fiji island|Fiji beach|Mamanuca', 'sweden': 'Gamla stan|Stockholm City Hall|Stockholm skyline', 'oman': 'Sultan Qaboos Grand Mosque|Wadi Shab|Muscat Mutrah', 'taiwan': 'Taipei 101|Jiufen|Sun Moon Lake', 'caribbean': 'Grace Bay|Pitons Saint Lucia|Bahamas beach', 'denmark': 'Nyhavn|Copenhagen|Kronborg', 'french-polynesia': 'Bora Bora|Moorea|Mount Otemanu', 'iceland': 'Skógafoss|Kirkjufell|Jökulsárlón', 'bhutan': 'Paro Taktsang|Punakha Dzong|Bhutan valley', 'rwanda': 'Volcanoes National Park Rwanda|Lake Kivu|mountain gorilla', 'botswana': 'Okavango Delta|Sossusvlei|Victoria Falls', 'montenegro': 'Kotor|Lake Bled|Sveti Stefan', 'uruguay': 'Belize barrier reef|Ambergris Caye|Panama City skyline', 'region-europe': 'Alps lake village|Alpine panorama|Mediterranean coast village', 'region-asia': 'Himalaya|Asian rice terraces|pagoda sunset', 'region-americas': 'Monument Valley|Grand Canyon|Rocky Mountains', 'region-africa': 'African savanna|Serengeti sunset|Namib desert', 'region-middle-east': 'Arabian desert dunes|Wadi Rum|Petra Treasury', 'region-pacific': 'Pacific atoll|Tahiti lagoon|Fiji islands', 'region-indian-ocean': 'tropical island beach|Indian Ocean beach palm|Zanzibar beach'}
+
+
 def candidates(key: str, words: str, cats: list[str]) -> list[dict]:
     seen, out = set(), []
-    queries = [f'incategory:"{c}" {w}' for c in cats for w in (words.split()[0], "")] + [f"{words} filetype:bitmap"]
+    places = (PLACES.get(key) or words).split("|")
+    queries = []
+    for pl in places:
+        queries += [f'"{pl}" hastemplate:Assessments', f'"{pl}" hastemplate:QualityImage', f"{pl} hastemplate:QualityImage"]
     for q in queries:
         try:
-            pages = search(q)
+            pages = search(q, 20)
         except Exception:
             continue
         for p in pages:
@@ -137,7 +143,7 @@ def candidates(key: str, words: str, cats: list[str]) -> list[dict]:
             w, h = ii.get("width") or 0, ii.get("height") or 0
             if p["title"] in seen or not w or ii.get("mime") not in ("image/jpeg", "image/png"):
                 continue
-            if w < 2000 or not (1.25 <= w / h <= 2.1):
+            if w < 2000 or not (1.3 <= w / h <= 2.1):
                 continue
             em = ii.get("extmetadata") or {}
             lic = strip((em.get("LicenseShortName") or {}).get("value", ""))
@@ -146,9 +152,10 @@ def candidates(key: str, words: str, cats: list[str]) -> list[dict]:
             seen.add(p["title"])
             out.append({"title": p["title"], "thumb": ii.get("thumburl"), "w": w, "h": h, "page": ii.get("descriptionurl"),
                         "author": strip((em.get("Artist") or {}).get("value", ""))[:120], "licence": lic})
-            if len(out) >= 4:
+            if len(out) >= 6:
                 return out
-        time.sleep(0.5)
+            break  # at most one per query, so every place gets a turn
+        time.sleep(0.4)
     return out
 
 
