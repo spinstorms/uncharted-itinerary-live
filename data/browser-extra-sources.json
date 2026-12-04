@@ -82,6 +82,25 @@
    "checked": "2026-12-04"
   }
  ],
+ "airelles-saint-tropez-chateau-de-la-messardiere": [
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/saint-tropez/airelles-chateau-de-la-messardiere",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.6,
+   "scale": 10,
+   "reviews": 98,
+   "url": "https://www.expedia.co.uk/Saint-Tropez-Hotels-Chateau-De-La-Messardiere.h10036.Hotel-Information",
+   "checked": "2026-12-04"
+  }
+ ],
  "al-maha-dubai": [
   {
    "source": "Expedia",
@@ -449,6 +468,43 @@
    "checked": "2026-12-04"
   }
  ],
+ "augustine": [
+  {
+   "source": "The Telegraph",
+   "score": 9,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/europe/czech-republic/prague/hotels/Augustine-hotel/",
+   "checked": "2026-12-04",
+   "byline": "Paul Sullivan",
+   "type": "critic"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.8,
+   "scale": 10,
+   "reviews": 222,
+   "url": "https://www.expedia.co.uk/Prague-Hotels-Augustine.h2211737.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 149,
+   "url": "https://www.booking.com/hotel/cz/the-augustine.en-gb.html",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/czech-republic/prague/the-augustine",
+   "checked": "2026-12-04",
+   "type": "critic"
+  }
+ ],
  "austin-proper-hotel": [
   {
    "source": "Condé Nast Traveler",
@@ -520,6 +576,24 @@
    "scale": 10,
    "reviews": 234,
    "url": "https://www.booking.com/hotel/us/baccarat-and-residences-new-york.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
+ "baglio-oneto": [
+  {
+   "source": "Expedia",
+   "score": 9.2,
+   "scale": 10,
+   "reviews": 404,
+   "url": "https://www.expedia.co.uk/Marsala-Hotels-Baglio-Oneto-Dei-Principi-Di-San-Lorenzo-Luxury-Wine-Resort.h1131161.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 8.9,
+   "scale": 10,
+   "reviews": 407,
+   "url": "https://www.booking.com/hotel/it/resortbagliooneto.en-gb.html",
    "checked": "2026-12-04"
   }
  ],
@@ -3122,6 +3196,16 @@
    "checked": "2026-12-04"
   }
  ],
+ "hotel-restaurant-origines-par-adrien-descouls": [
+  {
+   "source": "Booking.com",
+   "score": 8.9,
+   "scale": 10,
+   "reviews": 148,
+   "url": "https://www.booking.com/hotel/fr/relais-du-silence-origines-by-adrien-descouls.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
  "hotel-romantischer-winkel-roligio-wellness-resort": [
   {
    "source": "Booking.com",
@@ -5609,6 +5693,25 @@
    "type": "critic"
   }
  ],
+ "the-colony-hotel": [
+  {
+   "source": "Expedia",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 1004,
+   "url": "https://www.expedia.co.uk/Palm-Beach-Hotels-Colony-Hotel-Palm-Beach.h8074.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/palm-beach/the-colony-hotel",
+   "checked": "2026-12-04",
+   "type": "critic"
+  }
+ ],
  "the-darling": [
   {
    "source": "The Telegraph",
@@ -6161,6 +6264,24 @@
    "scale": 10,
    "reviews": 485,
    "url": "https://uk.hotels.com/ho327104/the-upper-house-hong-kong-hong-kong-sar/",
+   "checked": "2026-12-04"
+  }
+ ],
+ "the-vines-resort-mendoza": [
+  {
+   "source": "Booking.com",
+   "score": 9.1,
+   "scale": 10,
+   "reviews": 92,
+   "url": "https://www.booking.com/hotel/ar/the-vines-resort-amp-spa.en-gb.html",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.2,
+   "scale": 10,
+   "reviews": 44,
+   "url": "https://www.expedia.co.uk/Tunuyan-Hotels-The-Vines-Resort-Spa.h7256587.Hotel-Information",
    "checked": "2026-12-04"
   }
  ],

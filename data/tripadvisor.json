@@ -266,6 +266,18 @@
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
   },
+  "7pines-resort-sardinia-part-of-destination": {
+   "locationId": 23902253,
+   "name": "7pines Resort Sardinia Destination By Hyatt",
+   "rating": 4.5,
+   "reviewCount": 326,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g194675-d23902253-Reviews-7pines_Resort_Sardinia_Destination_By_Hyatt-Arzachena_Province_of_Olbia_Tempio_Sardin.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "86-cannon-charleston": {
    "locationId": 12076018,
    "name": "86 Cannon Charleston",
@@ -1821,6 +1833,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g187791-d275876-Reviews-Anantara_Palazzo_Naiadi_Rome_Hotel-Rome_Lazio.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-01"
+  },
+  "anantara-quy-nhon-villas": {
+   "locationId": 15297001,
+   "name": "ANANTARA QUY NHON VILLAS",
+   "rating": 4.8,
+   "reviewCount": 306,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g608528-d15297001-Reviews-Anantara_Quy_Nhon_Villas-Quy_Nhon_Binh_Dinh_Province.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "anantara-rasananda-koh-phangan-villas": {
    "locationId": 1199671,
@@ -6701,6 +6725,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g188575-d27174674-Reviews-Chateau_Neercanne-Maastricht_Limburg_Province.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-01"
+  },
+  "chateau-richeux-les-maisons-de-bricourt": {
+   "locationId": 531421,
+   "name": "CHATEAU RICHEUX",
+   "rating": 4.6,
+   "reviewCount": 489,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g196526-d531421-Reviews-Chateau_Richeux-Cancale_Ille_et_Vilaine_Brittany.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "chateau-royal-berlin": {
    "locationId": 26342487,
@@ -17755,6 +17791,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "izza-marrakech": {
+   "locationId": 26847016,
+   "name": "IZZA",
+   "rating": 4.9,
+   "reviewCount": 222,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g293734-d26847016-Reviews-IZZA-Marrakech_Marrakech_Safi.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "j-hotel-shanghai-tower": {
    "locationId": 23474387,
    "name": "J Hotel Shanghai Tower",
@@ -25833,6 +25881,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g664191-d24113265-Reviews-Passalacqua-Moltrasio_Lake_Como.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "patina-maldives": {
+   "locationId": 21346833,
+   "name": "PATINA MALDIVES, FARI ISLANDS",
+   "rating": 4.9,
+   "reviewCount": 2222,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g26224257-d21346833-Reviews-Patina_Maldives_Fari_Islands-Fari_Islands.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "patina-osaka": {
    "locationId": 32767054,
@@ -34163,6 +34223,18 @@
    "status": "OPEN",
    "fetched": "2026-12-01"
   },
+  "the-manchester-hotel": {
+   "locationId": 25942678,
+   "name": "THE MANCHESTER LEXINGTON",
+   "rating": 4.6,
+   "reviewCount": 270,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g39588-d25942678-Reviews-The_Manchester_Lexington-Lexington_Kentucky.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "the-mandala-hotel": {
    "locationId": 233879,
    "name": "The Mandala Suites",
@@ -36026,6 +36098,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "the-samling-hotel": {
+   "locationId": 244268,
+   "name": "THE SAMLING HOTEL",
+   "rating": 4.7,
+   "reviewCount": 1031,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g186330-d244268-Reviews-The_Samling_Hotel-Windermere_Lake_District_Cumbria_England.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "the-sanchaya": {
    "locationId": 3697009,
    "name": "The Sanchaya",
@@ -37874,6 +37958,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g147293-d611193-Reviews-Tortuga_Bay_Puntacana-Punta_Cana_La_Altagracia_Province.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "tourists": {
+   "locationId": 651320,
+   "name": "TOURISTS",
+   "rating": 4.4,
+   "reviewCount": 117,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g41715-d651320-Reviews-TOURISTS-North_Adams_Massachusetts.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "treehouse-boutique-hotel": {
    "locationId": 23425005,
@@ -40397,7 +40493,6 @@
  "unmatched": {
   "21-nettleton-boutique-hotel": "2026-12-01",
   "45-park-lane-dorchester-collection": "2026-11-25",
-  "7pines-resort-sardinia-part-of-destination": "2026-12-03",
   "ahama": "2026-12-01",
   "airelles-palladio-venezia": "2026-12-01",
   "airelles-venezia-a-virtuoso-preview-property": "2026-11-25",
@@ -40408,7 +40503,6 @@
   "aluka-bingin": "2026-12-03",
   "aman-summer-palace-beijing": "2026-11-27",
   "amankora-bhutan": "2026-11-25",
-  "anantara-quy-nhon-villas": "2026-12-03",
   "anantara-uluwatu-bali-resort": "2026-11-25",
   "andaz-vienna-am-belvedere": "2026-12-02",
   "andaz-xiamen": "2026-11-29",
@@ -40453,7 +40547,6 @@
   "chalet-sofija": "2026-12-01",
   "chateau-de-valmer": "2026-12-01",
   "chateau-du-palanquey": "2026-12-01",
-  "chateau-richeux-les-maisons-de-bricourt": "2026-11-25",
   "cheval-blanc-randheli": "2026-11-25",
   "chiva-som-hua-hin": "2026-12-01",
   "citizen-house-hotel": "2026-12-01",
@@ -40548,7 +40641,6 @@
   "irene-pool-villa-resort-koh-lipe": "2026-12-01",
   "ishara-masai-mara": "2026-11-25",
   "istoria-hotel": "2026-12-03",
-  "izza-marrakech": "2026-12-03",
   "ja-the-resort-ja-palm-tree-court": "2026-12-03",
   "jackalope-hotel-mornington-peninsula": "2026-11-25",
   "jaskolka-dom-i-spa": "2026-12-03",
@@ -40621,7 +40713,6 @@
   "palazzo-roma": "2026-12-03",
   "palazzo-talia": "2026-11-25",
   "palm-house": "2026-12-03",
-  "patina-maldives": "2026-11-25",
   "penmaenuchaf": "2026-12-03",
   "pickering-house-inn": "2026-12-02",
   "platan-manor": "2026-12-03",
@@ -40711,7 +40802,6 @@
   "the-lodge-on-little-st-simons-island": "2026-12-02",
   "the-lodge-spa-at-brush-creek-ranch": "2026-12-02",
   "the-londoner-hotel-macau": "2026-12-03",
-  "the-manchester-hotel": "2026-12-03",
   "the-manor-house-at-fancourt": "2026-12-03",
   "the-manse": "2026-12-01",
   "the-marlborough-boutique-hotel-vineyard": "2026-12-02",
@@ -40728,7 +40818,6 @@
   "the-resort-at-paws-up": "2026-11-25",
   "the-royal-hotel": "2026-12-01",
   "the-royal-madikwe-luxury-safari-villas": "2026-12-02",
-  "the-samling-hotel": "2026-11-25",
   "the-sandpiper": "2026-12-03",
   "the-singular-santiago": "2026-12-03",
   "the-stavrand-russian-river-valley": "2026-12-03",
@@ -40737,7 +40826,6 @@
   "the-white-elephant-palm-beach": "2026-12-03",
   "tillingham-winery": "2026-12-01",
   "timbers-kauai-ocean-club-residences": "2026-12-03",
-  "tourists": "2026-11-25",
   "tower-at-the-boca-raton": "2026-12-03",
   "tsuruko": "2026-12-01",
   "ullrhaus-st-anton": "2026-12-03",
