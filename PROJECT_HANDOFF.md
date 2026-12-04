@@ -691,3 +691,33 @@ Scores now include Booking.com/Expedia/Hotels.com (20+ reviews) and critic score
 - The cost was the manual `gh workflow run apply-pending-reviews.yml` after every 24-item batch (about 15 today). From now on the data run commits each batch but runs that rebuild at most about 4 times a day (every ~100 items), and the app sync rides on the same checkpoints.
 - Fixed whole-table downloads outside the cache: normalize_regions_and_prices.py (runs in 10 workflows), enrich_missing_hotels.py, add_award_hotels.py (sb_all) and sync_250_hotels.py (also was capped at 1000 rows) now call build_stayodds_site.sb_get_all. Added the "Reuse today's unchanged Supabase tables" cache step to sync-price-snapshots.yml (weekly cron) and verify-live-rate-ids.yml, the two --data-only workflows that lacked it.
 - Still loop on their own but are not in any workflow (local one-offs only): enrich_sparse_details.py, expand_global_gaps.py, ingest_canary_islands.py. Use sb_get_all if they are ever revived.
+
+### 4 Dec 2026 (21:05): browser data run finished (queue 1851) + small-listing catch-up
+**What was done**
+1. Ran the browser Tripadvisor/extra-sources queue (`scripts/browser/ta/queue.json`, 1851 items) to the end. Commits run from "Data run: queue …" up to `1c735be`.
+2. **New rule (Oliver, 4 Dec): keep Tripadvisor ratings with under 20 reviews.** They are shown for information only and are never counted in the score.
+   - `scripts/browser/ta/ingest.py` now accepts any listing with n >= 1. The dump filter is `v.n>=1&&v.r`, not `>=30`.
+   - `build_stayodds_site.py` already listed these as "not counted: under 20 reviews" (`TRIPADVISOR_FEW` / `with_listed`) when a hotel had a counted guest score. It now also shows them when the hotel has no counted guest score; that row sits under "Not enough reviews".
+   - App: `components/HotelDetailContent.tsx` labels the Tripadvisor strip "shown for information, not counted in the score (under 20 reviews)" when n < 20. Shipped as an over-the-air update; the ota.txt line is in app commit `3757619`.
+3. Catch-up pass `scripts/browser/ta/backfill-few.json` covered 138 hotels with no Tripadvisor entry: low-count listings dropped earlier, plus older name mismatches. It added about 70 ratings (commits `0328bbf` to `2b0e07e`). Every match was checked by hand.
+4. Final checkpoint: website recalculation `apply-pending-reviews` run 47424357854, plus the app ratings sync `3757619`. Tripadvisor now covers 3,923 hotels; 145 of them have under 20 reviews (shown, not counted).
+
+**Renames to review (rating kept; the hotel's name on our site may need updating)**
+- JW Marriott Mauritius: Tripadvisor still says St. Regis Le Morne.
+- Montage Kapalua Bay: now The Resort at Kapalua Bay.
+- Anantara Uluwatu: now Svanata Uluwatu.
+- Setouchi Retreat by Onko Chishin: Tripadvisor still says Setouchi Aonagi.
+- Raffles Maldives Meradhoo: now The Halcyon Private Isles.
+- St Regis Bahia Beach: now Four Seasons Resort and Residences Puerto Rico (new listing).
+- The Middle House: now Upper House Shanghai.
+- The Temple House: now Upper House Chengdu.
+- Alila Yangshuo: now Yangshuo Sugar House.
+- COMO Laucala: Tripadvisor still lists it as Laucala Island.
+- Lumière with Inspirato: Tripadvisor URL says Lumière by Dunton.
+
+**Left without a Tripadvisor rating (search found the wrong property)**
+Singita Grumeti (Faru Faru), Lion Sands Game Reserve (River Lodge), El Questro Homestead (The Station), Courtyard Chiang Mai (Chiang Mai Marriott), Andaz Vienna (Hyatt Regency), Sani Resort (Sani Beach), Seaham Hall (Coastal Lodge), St Regis Aspen (Residence Club), Grand Park Rovinj (old Park Hotel), Welcomhotel Pahalgam, JA The Resort, Hilton Gravenbruch, Eclipse at Half Moon, Coverley Villa, Katikies Pelagos House, Etéreo (EDITION Kanai), Andros Boutique, Soho House Nashville and Holloway, Grand Luxxe Residence Club, NUSTAR Hotel, One&Only Nyungwe, Barrière Les Neiges, Ishara, Jaskolka, Hacienda Vison, Heights Melasti, Casa Caban Hayama, Four Seasons Yacht I, Lilløy Lindenberg, Star Tower, Osteria Sincerita, MGM Grand (only a partial count), Bayerischer Hof (partial count).
+
+**Next**
+- Oliver to decide on the renames above.
+- Outreach continues: Tablet Hotels journal, Condé Nast Traveller hotel desk, Travel + Leisure hotels desk, Extraordinary Journeys.
