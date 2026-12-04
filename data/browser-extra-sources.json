@@ -495,6 +495,33 @@
    "type": "critic"
   }
  ],
+ "emiliano-rio-an-slh-hotel": [
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/rio-de-janeiro/emiliano-rio-de-janeiro",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 874,
+   "url": "https://www.expedia.co.uk/Rio-De-Janeiro-Hotels-Emiliano-Rio.h16324316.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 8.5,
+   "scale": 10,
+   "reviews": 456,
+   "url": "https://www.booking.com/hotel/br/emiliano-rio.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
  "emiliano-sao-paulo": [
   {
    "source": "The Telegraph",
@@ -1017,6 +1044,54 @@
    "checked": "2026-12-04"
   }
  ],
+ "hotel-de-russie-rome": [
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/rome/hotel-de-russie-a-rocco-forte-hotel",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "The Telegraph",
+   "score": 9,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/europe/italy/rome/hotels/hotel-de-russie-rome/",
+   "checked": "2026-12-04",
+   "byline": "Rebecca Winke",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.1,
+   "scale": 10,
+   "reviews": 100,
+   "url": "https://www.booking.com/hotel/it/de-russie.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
+ "hotel-imperial": [
+  {
+   "source": "Condé Nast Traveller",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveller.com/hotels/hotel-imperial-vienna",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.3,
+   "scale": 10,
+   "reviews": 843,
+   "url": "https://www.booking.com/hotel/at/hotelimperialwien.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
  "hotel-principe-di-savoia-dorchester-collection": [
   {
    "source": "Expedia",
@@ -1160,6 +1235,43 @@
    "scale": 10,
    "reviews": 204,
    "url": "https://www.booking.com/hotel/jm/hyatt-zilara-rose-hall-adult-resort.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
+ "hyatt-ziva-rose-hall-all-inclusive": [
+  {
+   "source": "Expedia",
+   "score": 8.8,
+   "scale": 10,
+   "reviews": 1000,
+   "url": "https://www.expedia.co.uk/Montego-Bay-Hotels-Hyatt-Ziva-Rose-Hall-All-Inclusive.h8198649.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/jamaica/montego-bay/hyatt-ziva-rose-hall-formerly-ritz-carlton",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 8.6,
+   "scale": 10,
+   "reviews": 219,
+   "url": "https://www.booking.com/hotel/jm/hyatt-ziva-rose-hall.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
+ "jw-marriott-mauritius": [
+  {
+   "source": "Expedia",
+   "score": 9.2,
+   "scale": 10,
+   "reviews": 311,
+   "url": "https://www.expedia.co.uk/Le-Morne-Hotels-JW-Marriott-Mauritius-Resort.h5074264.Hotel-Information",
    "checked": "2026-12-04"
   }
  ],
@@ -1687,6 +1799,25 @@
    "scale": 10,
    "reviews": 1141,
    "url": "https://www.booking.com/hotel/pt/savoy-palace.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
+ "siro-one-zaabeel-dubai": [
+  {
+   "source": "Condé Nast Traveller",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntravellerme.com/hotels/dubai/siro-one-zaabeel-review",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.2,
+   "scale": 10,
+   "reviews": 89,
+   "url": "https://www.expedia.com/Dubai-Hotels-SIRO-One-ZaAbeel.h100150630.Hotel-Information",
    "checked": "2026-12-04"
   }
  ],

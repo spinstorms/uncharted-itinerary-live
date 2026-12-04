@@ -2749,15 +2749,16 @@
    "fetched": "2026-11-25"
   },
   "austin-proper-hotel": {
-   "locationId": 23939897,
-   "name": "Austin Proper Hotel",
-   "rating": 5.0,
-   "reviewCount": 3,
+   "locationId": 18941405,
+   "name": "AUSTIN PROPER HOTEL",
+   "rating": 4.6,
+   "reviewCount": 1030,
    "ranking": null,
    "awards": [],
-   "url": "https://www.tripadvisor.com/Hotel_Review-g30196-d23939897-Reviews-Austin_Proper_Hotel-Austin_Texas.html?m=70260",
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g30196-d18941405-Reviews-Austin_Proper_Hotel-Austin_Texas.html",
    "status": "OPEN",
-   "fetched": "2026-12-01"
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "awasi-atacama-chile": {
    "locationId": 639316,
@@ -4049,6 +4050,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g187847-d26518616-Reviews-Boutique_Hotel_Stresa-Stresa_Lake_Maggiore.html?m=70260",
    "status": "TEMPORARILY_CLOSED",
    "fetched": "2026-12-01"
+  },
+  "boutiquehotel-blaue-burg-falkenstein": {
+   "locationId": 262161,
+   "name": "BOUTIQUE-HOTEL BLAUE BURG",
+   "rating": 4.7,
+   "reviewCount": 401,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g198553-d262161-Reviews-Boutique_Hotel_Blaue_Burg-Pfronten_Swabia_Bavaria.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "boutiquehotel-t-fraeyhuis": {
    "locationId": 17765728,
@@ -11340,6 +11353,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "glenlo-abbey-hotel": {
+   "locationId": 212831,
+   "name": "GLENLO ABBEY HOTEL & ESTATE",
+   "rating": 4.5,
+   "reviewCount": 2884,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g1096597-d212831-Reviews-Glenlo_Abbey_Hotel_Estate-Bushypark_Galway_County_Galway_Western_Ireland.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "glenmorangie-house": {
    "locationId": 207216,
    "name": "The Glenmorangie House",
@@ -12317,6 +12342,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g147268-d253845-Reviews-Harbour_Village_Beach_Club-Kralendijk_Bonaire.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "hassler-roma": {
+   "locationId": 191332,
+   "name": "HOTEL HASSLER",
+   "rating": 4.6,
+   "reviewCount": 1523,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g187791-d191332-Reviews-Hotel_Hassler-Rome_Lazio.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "hayfield-manor-hotel": {
    "locationId": 213383,
@@ -14994,6 +15031,18 @@
    "status": "OPEN",
    "fetched": "2026-12-01"
   },
+  "iberostar-grand-el-mirador-tenerife": {
+   "locationId": 1141708,
+   "name": "JOIA EL MIRADOR BY IBEROSTAR",
+   "rating": 4.8,
+   "reviewCount": 4002,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g662606-d1141708-Reviews-JOIA_El_Mirador_by_Iberostar-Costa_Adeje_Adeje_Tenerife_Canary_Islands.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "iberostar-playa-gaviotas-park-fuerteventura": {
    "locationId": 1786723,
    "name": "Iberostar Waves Gaviotas Park",
@@ -15865,6 +15914,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g295424-d506195-Reviews-Jumeirah_Dar_Al_Masyaf-Dubai_Emirate_of_Dubai.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "jumeirah-mallorca": {
+   "locationId": 2423110,
+   "name": "JUMEIRAH MALLORCA",
+   "rating": 4.6,
+   "reviewCount": 1739,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g3607602-d2423110-Reviews-Jumeirah_Mallorca-Port_de_Soller_Soller_Majorca_Balearic_Islands.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "jumeirah-marsa-al-arab-dubai": {
    "locationId": 26325849,
@@ -18110,6 +18171,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g469391-d8886706-Reviews-Leeu_House-Franschhoek_Western_Cape.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-03"
+  },
+  "lefay-resort-and-spa-dolomiti": {
+   "locationId": 17651436,
+   "name": "LEFAY DOLOMITI",
+   "rating": 4.8,
+   "reviewCount": 1261,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g608933-d17651436-Reviews-Lefay_Dolomiti-Pinzolo_Province_of_Trento_Trentino_Alto_Adige.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "lefay-resort-spa-lago-di-garda": {
    "locationId": 1200097,
@@ -27166,6 +27239,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "so-berlin-das-stue": {
+   "locationId": 3505235,
+   "name": "DAS STUE",
+   "rating": 4.7,
+   "reviewCount": 2087,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g187323-d3505235-Reviews-Das_Stue-Berlin.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "sofitel-bali-nusa-dua": {
    "locationId": 5039960,
    "name": "Sofitel Bali Nusa Dua Beach Resort",
@@ -27387,6 +27472,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g32143-d647781-Reviews-Solage_Auberge_Collection-Calistoga_Napa_Valley.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "solage-auberge-resorts-collection": {
+   "locationId": 647781,
+   "name": "SOLAGE, AUBERGE COLLECTION",
+   "rating": 4.6,
+   "reviewCount": 1711,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g32143-d647781-Reviews-Solage_Auberge_Collection-Calistoga_Napa_Valley_California.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "solitaire-lodge": {
    "locationId": 256772,
@@ -29609,6 +29706,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "the-georgian": {
+   "locationId": 82036,
+   "name": "THE GEORGIAN HOTEL",
+   "rating": 4.7,
+   "reviewCount": 235,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g33052-d82036-Reviews-The_Georgian_The_Unbound_Collection_by_Hyatt-Santa_Monica_California.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "the-global-ambassador": {
    "locationId": 26844552,
    "name": "The Global Ambassador",
@@ -29809,6 +29918,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g255106-d21121760-Reviews-The_Hotel_Britomart-Auckland_Central_Auckland.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-03"
+  },
+  "the-hotel-chalet": {
+   "locationId": 97797,
+   "name": "THE HOTEL CHALET",
+   "rating": 4.8,
+   "reviewCount": 819,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g54946-d97797-Reviews-The_Hotel_Chalet-Chattanooga_Tennessee.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "the-hotel-chelsea": {
    "locationId": 23887495,
@@ -36148,7 +36269,6 @@
   "boutique-hotel-puglia-paragon-700-boutique-hotel-spa": "2026-12-02",
   "boutique-hotel-restaurant-krone-regensberg": "2026-12-01",
   "boutiquehotel-amadeus": "2026-12-03",
-  "boutiquehotel-blaue-burg-falkenstein": "2026-12-01",
   "bowie-house-auberge-resorts-collection": "2026-12-03",
   "bratus-hotel": "2026-12-01",
   "brick-hotel": "2026-12-01",
@@ -36278,7 +36398,6 @@
   "genieer-romantikhotel-das-schiff": "2026-12-01",
   "genieerhotel-bergergut": "2026-12-01",
   "gibbston-valley-lodge-and-spa": "2026-12-01",
-  "glenlo-abbey-hotel": "2026-12-01",
   "golden-rock-inn-nevis": "2026-12-01",
   "golden-rock-resort": "2026-12-01",
   "golden-well-hotel-prague": "2026-12-03",
@@ -36300,7 +36419,6 @@
   "hakone-gora-karaku": "2026-12-01",
   "halcyon-house-cabarita": "2026-11-25",
   "harbor-house-inn": "2026-12-01",
-  "hassler-roma": "2026-12-01",
   "haus-hirt-alpine-spa-designhotel": "2026-12-03",
   "haymarket-hotel-firmdale-hotels": "2026-11-25",
   "heidelberg-suites": "2026-12-01",
@@ -36386,7 +36504,6 @@
   "hotel-weisses-roessl": "2026-12-03",
   "hotel-zaza-austin": "2026-12-03",
   "hyatt-zilara-riviera-maya-adults-only-all-inclusive": "2026-11-29",
-  "iberostar-grand-el-mirador-tenerife": "2026-11-25",
   "il-sereno": "2026-11-25",
   "impression-moxche-by-secrets": "2026-11-25",
   "iniala-harbour-house": "2026-12-03",
@@ -36408,7 +36525,6 @@
   "joali-being-maldives": "2026-11-25",
   "jock-safari-lodge-kruger-national-park": "2026-12-03",
   "jumeirah-himalayas-hotel-shanghai": "2026-12-03",
-  "jumeirah-mallorca": "2026-12-03",
   "juno-hotel-sofia": "2026-12-03",
   "juvet-landscape-hotel": "2026-12-01",
   "kahanda-kanda-galle": "2026-12-03",
@@ -36460,7 +36576,6 @@
   "le-prieure": "2026-12-03",
   "le-tahaa-pearl-resorts": "2026-11-25",
   "le-vieux-logis": "2026-12-03",
-  "lefay-resort-and-spa-dolomiti": "2026-11-25",
   "leonardslee-house-at-leonardslee-lakes-gardens": "2026-12-01",
   "les-hortensias-du-lac-fontenille-collection": "2026-12-03",
   "les-lumieres-versailles": "2026-12-01",
@@ -36611,13 +36726,11 @@
   "sky-tower-at-solaire-resort": "2026-12-02",
   "skyra-retreat": "2026-12-01",
   "so": "2026-12-03",
-  "so-berlin-das-stue": "2026-12-03",
   "sofitel-legend-peoples-grand-hotel-xi-an": "2026-12-01",
   "soho-house-amsterdam": "2026-12-01",
   "soho-house-holloway": "2026-12-01",
   "soho-house-nashville": "2026-12-01",
   "sola-boutique-hotel": "2026-12-01",
-  "solage-auberge-resorts-collection": "2026-12-03",
   "solring-hof": "2026-11-25",
   "somalisa-camp": "2026-12-03",
   "son-blanc-farmhouse-menorca": "2026-12-03",
@@ -36666,12 +36779,10 @@
   "the-dorchester-dorchester-collection": "2026-11-25",
   "the-douglas": "2026-12-01",
   "the-feathers-hotel-at-woodstock": "2026-12-01",
-  "the-georgian": "2026-12-03",
   "the-harper-langham": "2026-12-01",
   "the-heywood-hotel": "2026-12-03",
   "the-hiramatsu-hotels-resorts-kashikojima": "2026-12-03",
   "the-hornibrook-mansion": "2026-11-25",
-  "the-hotel-chalet": "2026-12-03",
   "the-islington-hotel": "2026-12-03",
   "the-largo": "2026-12-03",
   "the-library-samui": "2026-11-25",
