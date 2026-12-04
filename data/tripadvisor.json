@@ -7753,6 +7753,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "como-laucala-island-fiji": {
+   "locationId": 4076440,
+   "name": "LAUCALA ISLAND",
+   "rating": 4.9,
+   "reviewCount": 66,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g308245-d4076440-Reviews-Laucala_Island-Laucala_Island.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "como-le-montrachet": {
    "locationId": 206499,
    "name": "COMO Le Montrachet",
@@ -8982,15 +8994,16 @@
    "fetched": "2026-11-25"
   },
   "delaire-graff-lodges-and-spa": {
-   "locationId": 27182177,
-   "name": "Delaire Graff Lodges And Spa",
-   "rating": 4.2,
-   "reviewCount": 6,
+   "locationId": 1823342,
+   "name": "DELAIRE GRAFF ESTATE",
+   "rating": 4.7,
+   "reviewCount": 408,
    "ranking": null,
    "awards": [],
-   "url": "https://www.tripadvisor.com/Hotel_Review-g312673-d27182177-Reviews-Delaire_Graff_Lodges_And_Spa-Stellenbosch_Western_Cape.html?m=70260",
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g312673-d1823342-Reviews-Delaire_Graff_Estate-Stellenbosch_Western_Cape.html",
    "status": "OPEN",
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "delamore-lodge": {
    "locationId": 295678,
@@ -9025,6 +9038,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g662620-d27739376-Reviews-Deos_Mykonos__A_Myconian_Collection_Hotel-Mykonos_Town_Mykonos.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-01"
+  },
+  "deplar-farm-iceland": {
+   "locationId": 13990680,
+   "name": "ELEVEN DEPLAR FARM",
+   "rating": 4.7,
+   "reviewCount": 30,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g1917492-d13990680-Reviews-Eleven_Deplar_Farm-Olafsfjordur_Northeast_Region.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "der-birkenhof-spa-and-genuss-resort": {
    "locationId": 1234387,
@@ -25461,6 +25486,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "north-island-seychelles": {
+   "locationId": 422726,
+   "name": "NORTH ISLAND SEYCHELLES",
+   "rating": 4.6,
+   "reviewCount": 127,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g477969-d422726-Reviews-North_Island_Seychelles-North_Island.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "not-hotel": {
    "locationId": 26533184,
    "name": "NOT HOTEL ATHENS",
@@ -28704,15 +28741,16 @@
    "fetched": "2026-11-25"
   },
   "rebali-riads": {
-   "locationId": 19775795,
-   "name": "Rebali Riads",
-   "rating": 5.0,
-   "reviewCount": 1,
+   "locationId": 1575396,
+   "name": "REBALI RIADS",
+   "rating": 4.9,
+   "reviewCount": 363,
    "ranking": null,
    "awards": [],
-   "url": "https://www.tripadvisor.com/Hotel_Review-g7008805-d19775795-Reviews-Rebali_Riads-Sidi_Kaouki_Marrakech_Safi.html?m=70260",
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g298349-d1575396-Reviews-Rebali_Riads-Essaouira_Marrakech_Safi.html",
    "status": "OPEN",
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "redchurch-townhouse": {
    "locationId": 15200081,
@@ -29097,6 +29135,18 @@
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
   },
+  "rissai-valley-a-ritz-carlton-reserve": {
+   "locationId": 26326320,
+   "name": "Rissai Valley, a Ritz-Carlton Reserve",
+   "rating": 5,
+   "reviewCount": 380,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g303770-d26326320-Reviews-Rissai_Valley_a_Ritz_Carlton_Reserve-Jiuzhaigou_County_Ngawa_Tibetan_and_Qiang_Autono.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "ritz-carlton-abama-tenerife": {
    "locationId": 585324,
    "name": "The Ritz-Carlton Tenerife, Abama",
@@ -29184,6 +29234,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g26224257-d23300306-Reviews-The_Ritz_Carlton_Maldives_Fari_Islands-Fari_Islands_North_Male_Atoll.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "ritz-carlton-masai-mara": {
+   "locationId": 33066904,
+   "name": "The Ritz Carlton, Masai Mara Safari Camp",
+   "rating": 5,
+   "reviewCount": 89,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g1026010-d33066904-Reviews-The_Ritz_Carlton_Masai_Mara_Safari_Camp-Narok_Rift_Valley_Province.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "ritz-carlton-mexico-city": {
    "locationId": 20098631,
@@ -31338,6 +31400,18 @@
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
   },
+  "shanghai-jianyeli-capella-hotel": {
+   "locationId": 12534027,
+   "name": "CAPELLA SHANGHAI, JIAN YE LI",
+   "rating": 4.9,
+   "reviewCount": 175,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g308272-d12534027-Reviews-Capella_Shanghai_Jian_Ye_Li-Shanghai.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "shangri-la-bangkok": {
    "locationId": 307155,
    "name": "Shangri-La Bangkok",
@@ -32506,6 +32580,18 @@
    "ranking": null,
    "awards": [],
    "url": "https://www.tripadvisor.co.uk/Hotel_Review-g670636-d487654-Reviews-Sol_Ring_Hof-Rantum_Sylt_North_Friesian_Islands_Schleswig_Holstein.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "somalisa-camp": {
+   "locationId": 735918,
+   "name": "Somalisa Camp and Somalisa Acacia",
+   "rating": 4.9,
+   "reviewCount": 491,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g477977-d735918-Reviews-Somalisa_Camp_and_Somalisa_Acacia_African_Bush_Camps-Hwange_National_Park_Matabeleland_.html",
    "status": "OPEN",
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
@@ -34129,6 +34215,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g26327298-d27140508-Reviews-The_Blackpine_Hotel_Small_Luxury_Hotels-Les_Escaldes_Escaldes_Engordany_Parish.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-01"
+  },
+  "the-blonde-hedgehog": {
+   "locationId": 20091987,
+   "name": "BLONDE HEDGEHOG",
+   "rating": 4.6,
+   "reviewCount": 32,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g20092289-d20091987-Reviews-Blonde_Hedgehog-St_Anne_Alderney_Channel_Islands.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "the-blue-fox-hotel": {
    "locationId": 21294609,
@@ -40937,6 +41035,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "villa-eden-the-private-retreat": {
+   "locationId": 2048499,
+   "name": "VILLA EDEN",
+   "rating": 4.7,
+   "reviewCount": 264,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g187860-d2048499-Reviews-Villa_Eden-Merano_Province_of_South_Tyrol_Trentino_Alto_Adige.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "villa-fiorella-art-hotel": {
    "locationId": 277301,
    "name": "Villa Fiorella Art Hotel",
@@ -42033,6 +42143,18 @@
    "status": "OPEN",
    "fetched": "2026-11-29"
   },
+  "waldorf-astoria-xiamen": {
+   "locationId": 21503772,
+   "name": "WALDORF ASTORIA XIAMEN",
+   "rating": 4.9,
+   "reviewCount": 480,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g297407-d21503772-Reviews-Waldorf_Astoria_Xiamen-Xiamen_Fujian.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "wallingford-homestead": {
    "locationId": 6126213,
    "name": "Wallingford Homestead",
@@ -42317,6 +42439,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g3748686-d12973489-Reviews-Wild_Coast_Tented_Lodge__Relais_&_Chateaux-Palatupana_Yala_National_Park.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "wilderness-bisate": {
+   "locationId": 12617523,
+   "name": "WILDERNESS BISATE",
+   "rating": 4.9,
+   "reviewCount": 121,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g317075-d12617523-Reviews-Wilderness_Bisate-Ruhengeri_Musanze_District_Northern_Province.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "wilderness-mombo-botswana": {
    "locationId": 477555,
@@ -42862,14 +42996,12 @@
   "cavas-wine-lodge": "2026-12-03",
   "chalet-sofija": "2026-12-01",
   "citizen-house-hotel": "2026-12-01",
-  "como-laucala-island-fiji": "2026-11-25",
   "como-maalifushi": "2026-11-25",
   "corinthia-grand-hotel-du-boulevard-bucharest": "2026-12-01",
   "cottar-s-1920s-camp": "2026-11-29",
   "courtyard-by-marriott-chiang-mai": "2026-12-02",
   "coverley-villa-est-round-hill-hotel-and-villas": "2026-12-02",
   "dar-tantora-the-house-hotel": "2026-12-01",
-  "deplar-farm-iceland": "2026-11-25",
   "deqin-meri-poodom": "2026-12-01",
   "eagles-nest": "2026-12-01",
   "eclipse-at-half-moon-jamaica": "2026-11-25",
@@ -42937,7 +43069,6 @@
   "montage-kapalua-bay": "2026-11-25",
   "monument": "2026-12-03",
   "naboa-hotel-tulum": "2026-12-01",
-  "north-island-seychelles": "2026-11-25",
   "nustar-hotel-cebu": "2026-12-03",
   "one-and-only-nyungwe-house": "2026-11-25",
   "osteria-sincerita": "2026-12-01",
@@ -42947,14 +43078,11 @@
   "raffles-at-galaxy-macau": "2026-12-03",
   "raffles-maldives-meradhoo": "2026-11-25",
   "relais-de-la-poste": "2026-12-01",
-  "rissai-valley-a-ritz-carlton-reserve": "2026-11-25",
-  "ritz-carlton-masai-mara": "2026-11-25",
   "sani-resort": "2026-11-27",
   "seaham-hall-hotel": "2026-12-03",
   "seminary-hill-orchard-cidery": "2026-12-01",
   "setouchi-retreat-by-onko-chishin": "2026-12-03",
   "severins-the-alpine-retreat": "2026-11-25",
-  "shanghai-jianyeli-capella-hotel": "2026-12-03",
   "shiguchi": "2026-12-01",
   "shishi-iwa-house-karuizawa": "2026-12-03",
   "singita-grumeti": "2026-11-25",
@@ -42967,7 +43095,6 @@
   "soho-house-holloway": "2026-12-01",
   "soho-house-nashville": "2026-12-01",
   "sola-boutique-hotel": "2026-12-01",
-  "somalisa-camp": "2026-12-03",
   "son-blanc-farmhouse-menorca": "2026-12-03",
   "soneva-kiri": "2026-11-25",
   "soneva-secret-maldives": "2026-11-25",
@@ -42978,7 +43105,6 @@
   "sussurro": "2026-12-03",
   "tenir-eco-hotel-shymbulak-mountain-resort": "2026-12-03",
   "the-andros-boutique-hotel": "2026-12-03",
-  "the-blonde-hedgehog": "2026-12-03",
   "the-breakers": "2026-11-25",
   "the-celestine-new-orleans": "2026-12-01",
   "the-collective-at-woolsery": "2026-12-03",
@@ -43000,7 +43126,6 @@
   "tsuruko": "2026-12-01",
   "vakko-hotel-sumahan-bosphorus": "2026-12-03",
   "vestige-son-ermita": "2026-12-01",
-  "villa-eden-the-private-retreat": "2026-11-25",
   "villa-julius-a-emma-luxury-boutique-retreat": "2026-12-03",
   "villa-korta-katarina-winery": "2026-12-01",
   "xigera-safari-lodge-botswana": "2026-11-25",
