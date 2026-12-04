@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T00:37:52+00:00",
+ "updatedAt": "2026-12-04T00:39:24+00:00",
  "note": "LiteAPI (Nuitee) hotel photos, licensed for display with bookings. Max 8 per hotel.",
  "matchedByName": [],
  "hotels": {
@@ -29173,6 +29173,59 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/620558964.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "corinthia-grand-hotel-du-boulevard-bucharest": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://www.corinthia.com/globalassets/a_new-folders-organisation-project/properties/bucharest/images/owned-photography/exterior/corinthiabucharest_march2025_exterior_corner_web-max.jpg?width=1440&height=1440&rxy=0.5%2c0.5&rmode=crop&quality=90",
+     "c": ""
+    },
+    {
+     "u": "https://www.corinthia.com/globalassets/a_new-folders-organisation-project/properties/bucharest/images/owned-photography/interior/suites/grand-deluxe-suite/corinthiabucharest_jan2025_granddeluxesuite_bathroom_web-max.jpg?width=1440&height=1440&rxy=0.5%2c0.5&rmode=crop&quality=90",
+     "c": ""
+    },
+    {
+     "u": "https://www.corinthia.com/globalassets/a_new-folders-organisation-project/properties/bucharest/images/owned-photography/interior/restaurants--bars/heritage-bar/corinthiabucharest_jan2025_boulevard73_heritage-entrance_web_small.jpg?width=1440&height=1440&rxy=0.5%2c0.5&rmode=crop&quality=90",
+     "c": ""
+    },
+    {
+     "u": "https://www.corinthia.com/globalassets/hotel-corinthia-bucharest/images/pre-opening-cgis/corinthia_bucharest_spa_cgi.jpg?width=1440&height=1440&rxy=0.5%2c0.5&rmode=crop&quality=90",
+     "c": ""
+    },
+    {
+     "u": "https://www.corinthia.com/globalassets/a_new-folders-organisation-project/properties/bucharest/images/owned-photography/interior/meetings--events/boulevard-73/corinthiabucharest_jan2025_boulevard73_empty_web-max.jpg?width=1440&height=1440&rxy=0.5%2c0.5&rmode=crop&quality=90",
+     "c": ""
+    },
+    {
+     "u": "https://www.corinthia.com/globalassets/a_new-folders-organisation-project/properties/bucharest/images/stock-photography/destination/hari-nandakumar-lwqdo7clucg-unsplash.jpg?width=1440&height=1440&rxy=0.5%2c0.5&rmode=crop&quality=90",
+     "c": ""
+    },
+    {
+     "u": "https://www.corinthia.com/globalassets/a_new-folders-organisation-project/properties/bucharest/images/owned-photography/festive/corinthia_bucharest_facade_corner.jpg?width=1440&height=1440&rxy=0.5%2c0.5&rmode=crop&quality=90",
+     "c": ""
+    },
+    {
+     "u": "https://www.corinthia.com/globalassets/old-corinthia-global/images/details--people-please-dont-use-without-asking/21_morning_light_034.jpg?width=1440&height=1440&rxy=0.5%2c0.5&rmode=crop&quality=90",
+     "c": ""
+    },
+    {
+     "u": "https://www.corinthia.com/globalassets/a_new-folders-organisation-project/properties/london/owned-photography/interior/rooms--suites/penthouses/musicians-penthouse/corinthia-musicians-2.jpg?width=1440&height=1440&rxy=0.5%2c0.5&rmode=crop&quality=90",
+     "c": ""
+    },
+    {
+     "u": "https://www.corinthia.com/globalassets/hotel-san-anton-malta/images/restaurants--bars/bahia/corinthia-palace-bahialifestyle.jpg?width=1440&height=1440&rxy=0.51%2c0.77&rmode=crop&quality=90",
+     "c": ""
+    },
+    {
+     "u": "https://www.corinthia.com/globalassets/a_new-folders-organisation-project/properties/bucharest/images/owned-photography/interior/lobby/corinthiabucharest_jan2025_reception_web-max.jpg?width=1440&height=1440&rxy=0.5%2c0.5&rmode=crop&quality=90",
+     "c": ""
+    },
+    {
+     "u": "https://www.corinthia.com/globalassets/old-corinthia-global/images/details--people-please-dont-use-without-asking/gs_17_room_service_045v2.jpg?width=1440&height=1440&rxy=0.5%2c0.5&rmode=crop&quality=90",
      "c": ""
     }
    ]
