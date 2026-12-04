@@ -570,3 +570,13 @@ no Tripadvisor API, no scores changed). Queue items 160–203 of scripts/browser
 3. Photos for the ~45 thin galleries: not started in this part.
 Resume: queue.json index 204 (`python3 /tmp`-style generator = make_batch2.py 204 206 ...). The google.com tab must keep
 `soStep` in localStorage; clear soTA/soX/soXB after each ingest (done).
+
+## 4 Dec 2026, 04:50 — 1.3.0 builds + logos everywhere (main session)
+- App 1.3.0 built (iOS build 30, Android versionCode 6) from commit 0818eba and auto-submitted (TestFlight + Google Play internal). App Store 1.3.0 listing text + What's New pushed in 13 languages (store.config.json version 1.3.0). Play release notes are in store/google-play/*/release_notes.txt (still to paste into Play Console).
+- N22/N23: 323 airline logos + Boeing/Airbus/Embraer logos bundled into every target (iOS widgets/CarPlay/StandBy/Live Activity, Watch app + complications, Android widget + live notification). No free logo found: Maldivian (Q2), Virgin Australia, China Eastern, China Airlines, SriLankan.
+- OTAs now publish to 1.3.0 AND 1.2.0 phones (ota-update.yml loop).
+- OTA: map logo plates are native pins via components/LogoPinIcons.tsx (no drift), Explore map plates when zoomed in, "Pin to widget" (hold the hotel photo), demo Live Activity uses the Thailand photo.
+- Website: airline logos on trip legs (linked from Commons via data/airline-logo-files.json); demo trip has flights.
+- Oliver to do: redeploy the flight-status edge function in Supabase (aircraft auto-fill).
+- Another Claude session is also pushing to the app repo (N24 commit eb5aef0); pull before editing.
+- NOTE: the /home/claude/uil working tree is stale (worktrees moved main underneath it); use a fresh clone. Backup of its diff: /tmp/uil-backup.diff.
