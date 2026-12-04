@@ -1098,6 +1098,26 @@
    "checked": "2026-12-04"
   }
  ],
+ "coworth-park-dorchester-collection": [
+  {
+   "source": "The Telegraph",
+   "score": 8,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/europe/united-kingdom/england/berkshire/ascot/hotels/coworth-park-hotel/",
+   "checked": "2026-12-04",
+   "byline": "Oliver Smith",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.5,
+   "scale": 10,
+   "reviews": 347,
+   "url": "https://www.booking.com/hotel/gb/coworth-park.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
  "daios-cove-crete": [
   {
    "source": "Condé Nast Traveller",
@@ -1153,6 +1173,34 @@
    "scale": 10,
    "reviews": 297,
    "url": "https://www.booking.com/hotel/nl/leurope.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
+ "design-hotel-i-restoran-navis": [
+  {
+   "source": "Expedia",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 213,
+   "url": "https://www.expedia.co.uk/Opatija-Hotels-Design-Hotel-Navis.h10993636.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "The Telegraph",
+   "score": 9,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/europe/croatia/hotels/hotel-navis/",
+   "checked": "2026-12-04",
+   "byline": "Rudolf Abraham",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.3,
+   "scale": 10,
+   "reviews": 1002,
+   "url": "https://www.booking.com/hotel/hr/design-navis.en-gb.html",
    "checked": "2026-12-04"
   }
  ],
@@ -1621,6 +1669,43 @@
    "scale": 10,
    "reviews": 606,
    "url": "https://www.booking.com/hotel/ch/du-lac2.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
+ "grand-hotel-majestic": [
+  {
+   "source": "Expedia",
+   "score": 9.6,
+   "scale": 10,
+   "reviews": 679,
+   "url": "https://www.expedia.co.uk/Bologna-Hotels-Grand-Hotel-Majestic-Gia-Baglioni.h17762.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "The Telegraph",
+   "score": 9,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/europe/italy/emilia-romagna/bologna/hotels/grand-hotel-majestic-gia-baglioni/",
+   "checked": "2026-12-04",
+   "byline": "Sarah Lane",
+   "type": "critic"
+  },
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/italy/bologna/grand-hotel-majestic-gia-baglioni",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 630,
+   "url": "https://www.booking.com/hotel/it/grandhotelbaglioni.en-gb.html",
    "checked": "2026-12-04"
   }
  ],
@@ -2095,6 +2180,25 @@
    "reviews": 843,
    "url": "https://www.booking.com/hotel/at/hotelimperialwien.en-gb.html",
    "checked": "2026-12-04"
+  }
+ ],
+ "hotel-motto-vienna": [
+  {
+   "source": "Booking.com",
+   "score": 9.3,
+   "scale": 10,
+   "reviews": 3594,
+   "url": "https://www.booking.com/hotel/at/hotelmotto.html",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Condé Nast Traveller",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveller.com/hotels/vienna/hotel-motto-vienna-review",
+   "checked": "2026-12-04",
+   "type": "critic"
   }
  ],
  "hotel-place-darmes": [
@@ -2632,6 +2736,43 @@
    "scale": 10,
    "reviews": 358,
    "url": "https://www.booking.com/hotel/vn/legacy-yen-tu-mgallery-by-sofitel.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
+ "les-bains": [
+  {
+   "source": "Expedia",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 589,
+   "url": "https://www.expedia.co.uk/Paris-Hotels-Les-Bains-Paris.h11299839.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "The Telegraph",
+   "score": 8,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/europe/france/paris/hotels/Les-Bains-hotel/",
+   "checked": "2026-12-04",
+   "byline": "Nicola Williams",
+   "type": "critic"
+  },
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/paris/les-bains-paris",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9,
+   "scale": 10,
+   "reviews": 439,
+   "url": "https://www.booking.com/hotel/fr/les-bains-paris.en-gb.html",
    "checked": "2026-12-04"
   }
  ],
@@ -4550,6 +4691,34 @@
    "scale": 10,
    "reviews": 583,
    "url": "https://www.booking.com/hotel/hk/w-hong-kong.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
+ "w-verbier": [
+  {
+   "source": "The Telegraph",
+   "score": 9,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/europe/switzerland/verbier/hotels/w-verbier-hotel/",
+   "checked": "2026-12-04",
+   "byline": "Mike MacEacheran",
+   "type": "critic"
+  },
+  {
+   "source": "Hotels.com",
+   "score": 9.2,
+   "scale": 10,
+   "reviews": 179,
+   "url": "https://uk.hotels.com/ho433170/w-verbier-bagnes-switzerland/",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 8.7,
+   "scale": 10,
+   "reviews": 198,
+   "url": "https://www.booking.com/hotel/ch/w-verbier.en-gb.html",
    "checked": "2026-12-04"
   }
  ],
