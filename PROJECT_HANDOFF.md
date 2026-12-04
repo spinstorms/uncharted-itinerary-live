@@ -659,3 +659,16 @@ Written and checked by scripts/verify-next-build.py (all ✓), in the tracker do
 - N30 expo-maps patched (plugins/withExpoMapsIconSize.js) so iPhone map logo plates draw full size; until then 50 pt square badges
 Design canvas: https://claude.ai/artifact/WcgYew8mjnHSurVK36jeRj (C+ chosen; scores stay in bold type, flaps only for times).
 Scores now include Booking.com/Expedia/Hotels.com (20+ reviews) and critic scores from data/browser-extra-sources.json (build_stayodds_site.py); run apply-pending-reviews.yml then publish-stayodds.yml to rebuild after new data.
+
+## 4 Dec 2026, 14:10 — scores recalculated everywhere after the data run (Oliver)
+- Website: every batch's `apply-pending-reviews.yml` run rebuilds the directory from data/tripadvisor.json and
+  data/browser-extra-sources.json and republishes stayodds.com, so site scores are recalculated each batch
+  (checked: the-darling = booking guests + Tripadvisor + Google + Expedia + Booking.com).
+- Apps: they did NOT see the browser data (bundled tripadvisor.json was from 3 Dec; extra sources were ignored).
+  Fixed in stayscore-app commit 15cc60c (OTA): `scripts/sync-ratings-from-site.py` now also writes
+  `assets/data/extra-sources.json`, and `lib/payload.ts` combines those guest scores (20+ reviews) and critic reviews
+  exactly like `combined_guest_score()` / `_extra_critics()` on the website.
+- TO DO after each few batches of the data run: in stayscore-app run
+  `python3 scripts/sync-ratings-from-site.py /home/claude/uncharted-itinerary-live`, add an ota.txt line, commit, push
+  (branch app-duo-foldables-and-website-parity) so the apps recalculate too.
+- Data run: queue at 1160 of 1851 (commit f2daa41). Blog outreach: 15 emails + 3 contact forms sent (see ota/outreach notes in chat).
