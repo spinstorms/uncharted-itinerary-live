@@ -187,6 +187,18 @@
    "status": "OPEN",
    "fetched": "2026-12-01"
   },
+  "1898-the-post-porters-house": {
+   "locationId": 12477162,
+   "name": "1898 THE POST",
+   "rating": 4.8,
+   "reviewCount": 2018,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g188666-d12477162-Reviews-1898_The_Post-Ghent_East_Flanders_Province.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "22-summits-boutique-hotel": {
    "locationId": 15289109,
    "name": "22 Summits Boutique Hotel",
@@ -551,6 +563,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g1940497-d808466-Reviews-Al_Bustan_Palace_a_Ritz_Carlton_Hotel-Muscat_Muscat_Governorate.html?m=70260",
    "status": "TEMPORARILY_CLOSED",
    "fetched": "2026-11-25"
+  },
+  "al-maha-dubai": {
+   "locationId": 302789,
+   "name": "Al Maha, a Luxury Collection Desert Resort & Spa, Dubai",
+   "rating": 4.8,
+   "reviewCount": 2263,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g6351830-d302789-Reviews-Al_Maha_a_Luxury_Collection_Desert_Resort_Spa_Dubai-Murqquab_Dubai_Emirate_of_Dubai.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "al-moudira-hotel": {
    "locationId": 469485,
@@ -3775,6 +3799,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g1931394-d270565-Reviews-BodyHoliday_Saint_Lucia-Cap_Estate_Gros_Islet_Quarter.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "bohemia-suites-and-spa-gran-canaria": {
+   "locationId": 296922,
+   "name": "BOHEMIA SUITES & SPA",
+   "rating": 4.7,
+   "reviewCount": 3301,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g562819-d296922-Reviews-Bohemia_Suites_Spa-Playa_del_Ingles_Maspalomas_San_Bartolome_de_Tirajana_Gran_Canaria_C.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "boho-prague-hotel": {
    "locationId": 8501421,
@@ -12574,6 +12610,18 @@
    "status": "OPEN",
    "fetched": "2026-12-01"
   },
+  "hotel-amigo": {
+   "locationId": 196130,
+   "name": "HOTEL AMIGO",
+   "rating": 4.6,
+   "reviewCount": 3358,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g188644-d196130-Reviews-Hotel_Amigo-Brussels.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "hotel-arts-barcelona": {
    "locationId": 190635,
    "name": "Hotel Arts Barcelona",
@@ -17184,6 +17232,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "las-ventanas-al-paraiso": {
+   "locationId": 270473,
+   "name": "Las Ventanas Al Paraiso A Rosewood Resort",
+   "rating": 4.8,
+   "reviewCount": 1659,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g152516-d270473-Reviews-Las_Ventanas_Al_Paraiso_A_Rosewood_Resort-San_Jose_del_Cabo_Los_Cabos_Baja_California.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "last-word-franschhoek": {
    "locationId": 621545,
    "name": "Last Word Franschhoek",
@@ -20280,6 +20340,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "museum-hotel-cappadocia": {
+   "locationId": 586622,
+   "name": "MUSEUM HOTEL",
+   "rating": 4.7,
+   "reviewCount": 1078,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g297988-d586622-Reviews-Museum_Hotel-Uchisar_Nevsehir_Province_Cappadocia.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "muwa-niseko": {
    "locationId": 27423037,
    "name": "Muwa Niseko",
@@ -20943,6 +21015,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g297672-d302891-Reviews-The_Oberoi_Udaivilas_Udaipur-Udaipur_Udaipur_District.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "ocean-house": {
+   "locationId": 1723668,
+   "name": "OCEAN HOUSE",
+   "rating": 4.4,
+   "reviewCount": 1155,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g54122-d1723668-Reviews-Ocean_House-Watch_Hill_Westerly_Washington_County_Rhode_Island.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "ochiairo": {
    "locationId": 1077509,
@@ -27013,6 +27097,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "spa-and-golf-hotel-weimarer-land": {
+   "locationId": 4196260,
+   "name": "SPA & GOLFRESORT WEIMARER LAND",
+   "rating": 4.6,
+   "reviewCount": 452,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g2615063-d4196260-Reviews-Spa_GolfResort_Weimarer_Land-Blankenhain_Thuringia.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "spa-hotel-jagdhof": {
    "locationId": 292033,
    "name": "Spa Hotel Jagdhof",
@@ -29165,6 +29261,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "the-hermitage-hotel": {
+   "locationId": 111960,
+   "name": "THE HERMITAGE HOTEL",
+   "rating": 4.6,
+   "reviewCount": 298,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g55229-d111960-Reviews-The_Hermitage_Hotel-Nashville_Davidson_County_Tennessee.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "the-hiramatsu-hotels-resorts-atami": {
    "locationId": 10783145,
    "name": "THE HIRAMATSU HOTELS & RESORTS ATAMI",
@@ -30256,6 +30364,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g297671-d302890-Reviews-The_Oberoi_Vanyavilas_Ranthambhore-Sawai_Madhopur_Sawai_Madhopur_District.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-03"
+  },
+  "the-oberoi-vanyavilas-wildlife-resort-ranthambore": {
+   "locationId": 302890,
+   "name": "The Oberoi Vanyavilas, Ranthambhore",
+   "rating": 5,
+   "reviewCount": 1527,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g297671-d302890-Reviews-The_Oberoi_Vanyavilas_Ranthambhore-Sawai_Madhopur_Sawai_Madhopur_District_Rajasthan.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "the-ocean-club-bahamas": {
    "locationId": 148298,
@@ -33540,6 +33660,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "urso": {
+   "locationId": 6895631,
+   "name": "URSO Hotel & Spa A Small Luxury Hotel Of The World",
+   "rating": 4.6,
+   "reviewCount": 860,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g187514-d6895631-Reviews-URSO_Hotel_Spa_A_Small_Luxury_Hotel_Of_The_World-Madrid.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "v-villas-hua-hin-mgallery": {
    "locationId": 1158615,
    "name": "V Villas Hua Hin - MGallery Collection",
@@ -34816,6 +34948,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "warwick-le-crystal": {
+   "locationId": 24113902,
+   "name": "Warwick Le Crystal",
+   "rating": 4.8,
+   "reviewCount": 208,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g155032-d24113902-Reviews-Warwick_Le_Crystal_Montreal-Montreal_Quebec.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "washington-school-house-hotel": {
    "locationId": 99842,
    "name": "Washington School House Hotel",
@@ -35393,7 +35537,6 @@
   }
  },
  "unmatched": {
-  "1898-the-post-porters-house": "2026-12-01",
   "21-nettleton-boutique-hotel": "2026-12-01",
   "45-park-lane-dorchester-collection": "2026-11-25",
   "7pines-resort-ibiza-destination": "2026-12-03",
@@ -35403,7 +35546,6 @@
   "airelles-palladio-venezia": "2026-12-01",
   "airelles-saint-tropez-chateau-de-la-messardiere": "2026-11-25",
   "airelles-venezia-a-virtuoso-preview-property": "2026-11-25",
-  "al-maha-dubai": "2026-11-25",
   "alexander": "2026-12-01",
   "alila-yangshuo": "2026-11-27",
   "alpen-wellness-resort-hochfirst": "2026-11-25",
@@ -35475,7 +35617,6 @@
   "boca-de-agua-bacalar": "2026-12-01",
   "boen-gard": "2026-12-01",
   "boheme-mykonos-town": "2026-12-01",
-  "bohemia-suites-and-spa-gran-canaria": "2026-11-25",
   "borgo-pignano": "2026-12-03",
   "bottleworks-hotel-indianapolis": "2026-12-01",
   "boutique-hotel-alhambra-an-slh-hotel": "2026-12-03",
@@ -35663,7 +35804,6 @@
   "hotel-albatross": "2026-11-29",
   "hotel-alpenkonig": "2026-12-01",
   "hotel-amade-chateau": "2026-12-02",
-  "hotel-amigo": "2026-12-03",
   "hotel-and-spa-du-castellet": "2026-11-25",
   "hotel-awa": "2026-12-01",
   "hotel-barriere-fouquets-new-york": "2026-11-25",
@@ -35803,7 +35943,6 @@
   "landana": "2026-12-01",
   "landgoed-hotel-het-roode-koper": "2026-12-03",
   "landhaus-severin-s-morsum-kliff": "2026-12-01",
-  "las-ventanas-al-paraiso": "2026-11-25",
   "lasala-plaza-hotel-adults-only": "2026-12-03",
   "le-chalet-dadrien": "2026-12-03",
   "le-couvent-des-minimes-un-hotel-and-spa-loccitane-en-provenc": "2026-11-25",
@@ -35862,7 +36001,6 @@
   "monument-hotel": "2026-12-03",
   "morgans-rock-reserve-ecolodge": "2026-12-01",
   "mount-lofty-house-estate": "2026-12-03",
-  "museum-hotel-cappadocia": "2026-11-25",
   "myconian-panoptis-escape": "2026-12-03",
   "myoken-ishiharaso": "2026-12-01",
   "naboa-hotel-tulum": "2026-12-01",
@@ -35880,7 +36018,6 @@
   "number-sixteen-firmdale-hotels": "2026-12-03",
   "nusfjord-village-resort": "2026-12-01",
   "nustar-hotel-cebu": "2026-12-03",
-  "ocean-house": "2026-12-03",
   "on-residence": "2026-12-03",
   "one-and-only-kea-island": "2026-11-25",
   "one-and-only-nyungwe-house": "2026-11-25",
@@ -35996,7 +36133,6 @@
   "song-saa-private-island": "2026-11-25",
   "sonora-resort-relais-chateaux": "2026-12-02",
   "southall-farm-and-inn": "2026-12-01",
-  "spa-and-golf-hotel-weimarer-land": "2026-11-25",
   "spa-resort-bachmair-weiach": "2026-12-02",
   "st-regis-aspen": "2026-11-25",
   "st-regis-bahia-beach-puerto-rico": "2026-11-25",
@@ -36042,7 +36178,6 @@
   "the-fife-arms": "2026-11-25",
   "the-georgian": "2026-12-03",
   "the-harper-langham": "2026-12-01",
-  "the-hermitage-hotel": "2026-11-25",
   "the-heywood-hotel": "2026-12-03",
   "the-hiramatsu-hotels-resorts-kashikojima": "2026-12-03",
   "the-hornibrook-mansion": "2026-11-25",
@@ -36074,7 +36209,6 @@
   "the-oberoi-beach-resort-lombok": "2026-11-25",
   "the-oberoi-beach-resort-mauritius": "2026-12-03",
   "the-oberoi-rajgarh-palace-khajuraho": "2026-12-03",
-  "the-oberoi-vanyavilas-wildlife-resort-ranthambore": "2026-12-03",
   "the-oberoi-vindhyavilas-wildlife-resort-bandhavgarh": "2026-12-01",
   "the-old-rectory": "2026-12-03",
   "the-opposite-house-beijing": "2026-11-27",
@@ -36117,7 +36251,6 @@
   "turtle-inn-belize": "2026-11-25",
   "ullrhaus-st-anton": "2026-12-03",
   "unico": "2026-12-03",
-  "urso": "2026-12-03",
   "vakko-hotel-sumahan-bosphorus": "2026-12-03",
   "velaa-private-island": "2026-11-25",
   "verno-house": "2026-12-03",

@@ -75,6 +75,45 @@
    "checked": "2026-12-04"
   }
  ],
+ "arlo-midtown-building-skydb": [
+  {
+   "source": "Expedia",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 6308,
+   "url": "https://www.expedia.co.uk/New-York-Hotels-Arlo-Midtown.h48669360.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "The Telegraph",
+   "score": 7,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/north-america/united-states/new-york/hotels/arlo-midtown-hotel/",
+   "checked": "2026-12-04",
+   "byline": "Tracy Kaler",
+   "type": "critic"
+  }
+ ],
+ "atrio-caceres": [
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/spain/caceres/hotel-atrio",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.7,
+   "scale": 10,
+   "reviews": 54,
+   "url": "https://www.booking.com/hotel/es/atrio-restaurante.html",
+   "checked": "2026-12-04"
+  }
+ ],
  "azuma-farm-koiwai": [
   {
    "source": "Travel + Leisure",
@@ -131,6 +170,34 @@
    "url": "https://uk.hotels.com/ho577101/bekkjarvik-gjestgiveri-austevoll-norway/",
    "checked": "2026-12-04",
    "note": "listed under former name Bekkjarvik Gjestgiveri (same property, renamed)"
+  }
+ ],
+ "britannia-hotel-trondheim": [
+  {
+   "source": "Expedia",
+   "score": 9.6,
+   "scale": 10,
+   "reviews": 1383,
+   "url": "https://www.expedia.co.uk/Trondheim-Hotels-Britannia-Hotel.h35279900.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "The Telegraph",
+   "score": 9,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/europe/norway/hotels/britannia-hotel/",
+   "checked": "2026-12-04",
+   "byline": "Abigail Blasi",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.3,
+   "scale": 10,
+   "reviews": 1071,
+   "url": "https://www.booking.com/hotel/no/britannia.en-gb.html",
+   "checked": "2026-12-04"
   }
  ],
  "casa-duro": [
@@ -958,6 +1025,24 @@
    "checked": "2026-12-04"
   }
  ],
+ "park-hyatt-doha-msheireb-downtown": [
+  {
+   "source": "Expedia",
+   "score": 9.6,
+   "scale": 10,
+   "reviews": 156,
+   "url": "https://www.expedia.co.uk/Doha-Hotels-Park-Hyatt-Doha.h36156902.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.2,
+   "scale": 10,
+   "reviews": 1561,
+   "url": "https://www.booking.com/hotel/qa/park-hyatt-doha.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
  "pillows-grand-boutique-hotel-reylof-ghent": [
   {
    "source": "Booking.com",
@@ -1089,6 +1174,41 @@
    "scale": 10,
    "reviews": 1336,
    "url": "https://www.booking.com/hotel/ge/rooms-tbilisi.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
+ "sagamore-pendry-baltimore": [
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/baltimore/sagamore-pendry-baltimore",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 1002,
+   "url": "https://www.expedia.com/Baltimore-Hotels-Pendry-Baltimore.h17395897.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 8.8,
+   "scale": 10,
+   "reviews": 107,
+   "url": "https://www.booking.com/hotel/us/pendry-baltimore.html",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Hotels.com",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 1000,
+   "url": "https://uk.hotels.com/ho557668704/sagamore-pendry-baltimore-baltimore-united-states-of-america/",
    "checked": "2026-12-04"
   }
  ],
@@ -1368,6 +1488,24 @@
    "scale": 10,
    "reviews": null,
    "url": "https://uk.hotels.com/ho3640741696/",
+   "checked": "2026-12-04"
+  }
+ ],
+ "the-singular-santiago": [
+  {
+   "source": "Expedia",
+   "score": 9.6,
+   "scale": 10,
+   "reviews": 799,
+   "url": "https://www.expedia.co.uk/Santiago-Hotels-The-Singular-Santiago.h6184225.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 601,
+   "url": "https://www.booking.com/hotel/cl/the-singular-santiago.en-gb.html",
    "checked": "2026-12-04"
   }
  ],
