@@ -255,6 +255,18 @@
    "status": "OPEN",
    "fetched": "2026-12-01"
   },
+  "45-park-lane-dorchester-collection": {
+   "locationId": 1859025,
+   "name": "45 PARK LANE",
+   "rating": 4.8,
+   "reviewCount": 248,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g186338-d1859025-Reviews-45_Park_Lane_Dorchester_Collection-London_England.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "7132-hotel": {
    "locationId": 582835,
    "name": "7132 Hotel",
@@ -14180,6 +14192,18 @@
    "status": "OPEN",
    "fetched": "2026-12-01"
   },
+  "grau-roig-andorra": {
+   "locationId": 1219390,
+   "name": "Grau Roig Boutique Hotel & Spa",
+   "rating": 4.7,
+   "reviewCount": 514,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g1170716-d1219390-Reviews-Grau_Roig_Boutique_Hotel_Spa-Grau_Roig_Encamp_Parish.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "gravetye-manor": {
    "locationId": 192557,
    "name": "Gravetye Manor Hotel and Restaurant",
@@ -14494,6 +14518,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g150793-d302422-Reviews-Hacienda_San_Angel-Puerto_Vallarta_Jalisco.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-01"
+  },
+  "hakone-gora-karaku": {
+   "locationId": 23660671,
+   "name": "HAKONE GORA KURAKU",
+   "rating": 4,
+   "reviewCount": 63,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g298171-d23660671-Reviews-Hakone_Gora_Kuraku-Hakone_machi_Ashigarashimo_gun_Kanagawa_Prefecture_Kanto.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "halcyon-house-cabarita": {
    "locationId": 8071622,
@@ -16264,6 +16300,18 @@
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
   },
+  "hotel-furstenhof-leipzig": {
+   "locationId": 199723,
+   "name": "HOTEL FUERSTENHOF LEIPZIG",
+   "rating": 4.1,
+   "reviewCount": 56,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g187400-d199723-Reviews-Hotel_Fuerstenhof_Leipzig-Leipzig_Saxony.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "hotel-goldener-hirsch": {
    "locationId": 195103,
    "name": "Hotel Goldener Hirsch, a Luxury Collection Hotel, Salzburg",
@@ -17205,6 +17253,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g187493-d236219-Reviews-Hotel_Rector-Salamanca_Province_of_Salamanca.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-01"
+  },
+  "hotel-restaurant-origines-par-adrien-descouls": {
+   "locationId": 15553081,
+   "name": "ORIGINS BY ADRIEN DESCOULS",
+   "rating": 4.2,
+   "reviewCount": 26,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g4260734-d15553081-Reviews-Origins_by_Adrien_Descouls-Le_Broc_Issoire_Puy_de_Dome_Auvergne_Rhone_Alpes.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "hotel-restaurant-spa-torkel": {
    "locationId": 1095522,
@@ -19482,6 +19542,18 @@
    "status": "OPEN",
    "fetched": "2026-12-01"
   },
+  "jw-marriott-mauritius": {
+   "locationId": 2655689,
+   "name": "The St. Regis Le Morne Resort, Mauritius",
+   "rating": 4.7,
+   "reviewCount": 3961,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g488105-d2655689-Reviews-The_St_Regis_Le_Morne_Resort_Mauritius-Le_Morne.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "jw-marriott-mumbai-juhu": {
    "locationId": 299754,
    "name": "JW Marriott Mumbai Juhu",
@@ -20830,6 +20902,18 @@
    "ranking": null,
    "awards": [],
    "url": "https://www.tripadvisor.co.uk/Hotel_Review-g1190139-d228195-Reviews-La_Reserve_Hotel_Spa_And_Villa-Bellevue_Geneva.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "la-reserve-knokke-heist": {
+   "locationId": 612581,
+   "name": "LA RÉSERVE RESORT",
+   "rating": 3.5,
+   "reviewCount": 62,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g230021-d612581-Reviews-La_Reserve_Resort-Knokke_Heist_West_Flanders_Province.html",
    "status": "OPEN",
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
@@ -22685,6 +22769,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "lovella-negra-mountain": {
+   "locationId": 17538166,
+   "name": "L'OVELLA NEGRA MOUNTAIN LODGE",
+   "rating": 4.5,
+   "reviewCount": 21,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g2385312-d17538166-Reviews-L_Ovella_Negra_Mountain_Lodge-Canillo_Canillo_Parish.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "lucknam-park-hotel-and-spa": {
    "locationId": 245503,
    "name": "Lucknam Park, Emblems Collection",
@@ -22840,6 +22936,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g189852-d1163847-Reviews-Lydmar_Hotel-Stockholm_Stockholm_County.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-03"
+  },
+  "lyla-restaurant-rooms": {
+   "locationId": 34348965,
+   "name": "LYLA ROOMS",
+   "rating": 5,
+   "reviewCount": 1,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g186525-d34348965-Reviews-Lyla_Rooms-Edinburgh_Scotland.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "lympstone-manor": {
    "locationId": 12278007,
@@ -24725,6 +24833,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g32482-d21177264-Reviews-Montage_Healdsburg-Healdsburg_Sonoma_County.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "montage-kapalua-bay": {
+   "locationId": 4015094,
+   "name": "The Resort at Kapalua Bay by KBM Resorts",
+   "rating": 4.7,
+   "reviewCount": 846,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g209273-d4015094-Reviews-The_Resort_at_Kapalua_Bay_by_KBM_Resorts-Kapalua_Maui_Hawaii.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "montage-laguna-beach": {
    "locationId": 267104,
@@ -32488,6 +32608,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "so": {
+   "locationId": 1569160,
+   "name": "HOTEL SO / SAINT PETERSBURG",
+   "rating": 4.5,
+   "reviewCount": 1600,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g298507-d1569160-Reviews-Hotel_SO_Saint_Petersburg-St_Petersburg_Northwestern_District.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "so-auckland": {
    "locationId": 15048156,
    "name": "So/ Auckland",
@@ -38496,6 +38628,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "the-royal-hotel": {
+   "locationId": 27170697,
+   "name": "THE ROYAL HOTEL",
+   "rating": 4.4,
+   "reviewCount": 17,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g183797-d27170697-Reviews-The_Royal_Hotel-Picton_Prince_Edward_County_Ontario.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "the-royal-madikwe-luxury-safari-villas": {
    "locationId": 1197791,
    "name": "Royal Madikwe Luxury Safari Lodge",
@@ -38721,6 +38865,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g297400-d2038719-Reviews-The_Singular_Patagonia-Puerto_Natales_Magallanes_Region.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "the-singular-santiago": {
+   "locationId": 5232901,
+   "name": "The Singular Santiago Lastarria Hotel",
+   "rating": 4.7,
+   "reviewCount": 1341,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g294305-d5232901-Reviews-The_Singular_Santiago_Lastarria_Hotel-Santiago_Santiago_Metropolitan_Region.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "the-sira-lombok": {
    "locationId": 28123232,
@@ -43297,7 +43453,6 @@
   }
  },
  "unmatched": {
-  "45-park-lane-dorchester-collection": "2026-11-25",
   "airelles-palladio-venezia": "2026-12-01",
   "airelles-venezia-a-virtuoso-preview-property": "2026-11-25",
   "alpine-falls-ranch": "2026-11-25",
@@ -43339,9 +43494,7 @@
   "goto-retreat-by-onko-chishin": "2026-12-01",
   "grand-luxxe-residence-club-beach": "2026-12-03",
   "grand-park-hotel-rovinj-by-maistra-collection": "2026-12-01",
-  "grau-roig-andorra": "2026-12-01",
   "hacienda-vison-hotel": "2026-12-01",
-  "hakone-gora-karaku": "2026-12-01",
   "heights-melasti-bali": "2026-11-25",
   "hilton-frankfurt-gravenbruch": "2026-12-03",
   "hitotsu-notojima": "2026-12-01",
@@ -43353,10 +43506,8 @@
   "hotel-burg": "2026-12-01",
   "hotel-fitzroy-curated-by-fable": "2026-12-01",
   "hotel-flora": "2026-12-01",
-  "hotel-furstenhof-leipzig": "2026-12-03",
   "hotel-henrietta": "2026-12-01",
   "hotel-petit-bois": "2026-12-01",
-  "hotel-restaurant-origines-par-adrien-descouls": "2026-12-01",
   "hotel-sevilla": "2026-12-01",
   "ishara-masai-mara": "2026-11-25",
   "ja-the-resort-ja-palm-tree-court": "2026-12-03",
@@ -43368,17 +43519,13 @@
   "kin-house-wiltshire": "2026-11-25",
   "kinugawa-keisui": "2026-12-03",
   "kofuyuden-beniya": "2026-12-01",
-  "la-reserve-knokke-heist": "2026-12-01",
   "le-martin-boutique-hotel": "2026-12-03",
   "les-roches": "2026-12-01",
   "lieperts-cafe-dinner-rooms": "2026-12-01",
   "lilly-lindenberg": "2026-12-01",
   "lion-sands-game-reserve": "2026-11-29",
-  "lovella-negra-mountain": "2026-12-03",
-  "lyla-restaurant-rooms": "2026-12-03",
   "mandarin-oriental-lake-como": "2026-11-25",
   "mgm-grand": "2026-12-03",
-  "montage-kapalua-bay": "2026-11-25",
   "monument": "2026-12-03",
   "naboa-hotel-tulum": "2026-12-01",
   "nustar-hotel-cebu": "2026-12-03",
@@ -43400,7 +43547,6 @@
   "sitara-himalaya": "2026-12-03",
   "sky-tower-at-solaire-resort": "2026-12-02",
   "skyra-retreat": "2026-12-01",
-  "so": "2026-12-03",
   "soho-house-holloway": "2026-12-01",
   "soho-house-nashville": "2026-12-01",
   "sola-boutique-hotel": "2026-12-01",
@@ -43423,8 +43569,6 @@
   "the-munro-boutique-hotel": "2026-12-03",
   "the-opposite-house-beijing": "2026-11-27",
   "the-potlatch-club-boutique-hotel": "2026-12-01",
-  "the-royal-hotel": "2026-12-01",
-  "the-singular-santiago": "2026-12-03",
   "tillingham-winery": "2026-12-01",
   "tsuruko": "2026-12-01",
   "vakko-hotel-sumahan-bosphorus": "2026-12-03",
