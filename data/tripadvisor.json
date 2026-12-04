@@ -12318,6 +12318,18 @@
    "status": "OPEN",
    "fetched": "2026-12-01"
   },
+  "genieer-romantikhotel-das-schiff": {
+   "locationId": 1437255,
+   "name": "GENIESSER- UND ROMANTIK HOTEL DAS SCHIFF",
+   "rating": 4.9,
+   "reviewCount": 127,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g1195553-d1437255-Reviews-Geniesser_und_Romantik_Hotel_Das_Schiff-Hittisau_Bregenzerwald_Vorarlberg_Austrian_Al.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "genji-kyoto": {
    "locationId": 24044763,
    "name": "Genji Kyoto",
@@ -40122,7 +40134,6 @@
   "fuchun-resort-hotel-fuyang": "2026-12-03",
   "fufu-tokyo-ginza": "2026-12-01",
   "gajoen": "2026-11-25",
-  "genieer-romantikhotel-das-schiff": "2026-12-01",
   "genieerhotel-bergergut": "2026-12-01",
   "gibbston-valley-lodge-and-spa": "2026-12-01",
   "golden-rock-inn-nevis": "2026-12-01",
