@@ -5364,6 +5364,18 @@
    "status": "OPEN",
    "fetched": "2026-12-01"
   },
+  "casa-1810-hotel-boutique": {
+   "locationId": 8542896,
+   "name": "CASA 1810 CENTRO HOTEL BOUTIQUE",
+   "rating": 4.8,
+   "reviewCount": 552,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g151932-d8542896-Reviews-Casa_1810_Centro_Hotel_Boutique-San_Miguel_de_Allende_Central_Mexico_and_Gulf_Coast.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "casa-beatnik-country-house": {
    "locationId": 25185862,
    "name": "Casa Beatnik Country House",
@@ -13767,6 +13779,18 @@
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
   },
+  "hotel-and-spa-du-castellet": {
+   "locationId": 279305,
+   "name": "HOTEL ET SPA DU CASTELLET",
+   "rating": 4.6,
+   "reviewCount": 958,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g1596637-d279305-Reviews-Hotel_et_Spa_du_Castellet-Le_Castellet_Var_Provence_Alpes_Cote_d_Azur.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "hotel-arts-barcelona": {
    "locationId": 190635,
    "name": "Hotel Arts Barcelona",
@@ -15641,6 +15665,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "hotel-swexan": {
+   "locationId": 25549372,
+   "name": "HÔTEL SWEXAN",
+   "rating": 4.7,
+   "reviewCount": 251,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g55711-d25549372-Reviews-Hotel_Swexan-Dallas_Texas.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "hotel-tannenhof": {
    "locationId": 500789,
    "name": "Hotel & Restaurant Tannenhof",
@@ -15717,6 +15753,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g3177245-d1167397-Reviews-Hotel_Tugu_Lombok-Tanjung_Lombok.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-01"
+  },
+  "hotel-twentyseven-amsterdam": {
+   "locationId": 13125240,
+   "name": "HOTEL TWENTY SEVEN",
+   "rating": 5,
+   "reviewCount": 283,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g188590-d13125240-Reviews-Hotel_Twenty_Seven-Amsterdam_North_Holland_Province.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "hotel-union-ye": {
    "locationId": 315544,
@@ -24038,6 +24086,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "palladium-hotel-mykonos": {
+   "locationId": 243098,
+   "name": "PALLADIUM BOUTIQUE HOTEL",
+   "rating": 4.9,
+   "reviewCount": 1924,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g659660-d243098-Reviews-Palladium_Boutique_Hotel-Platys_Gialos_Mykonos_Cyclades_South_Aegean.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "palm-heights-grand-cayman": {
    "locationId": 15517223,
    "name": "Palm Heights",
@@ -24081,6 +24141,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g186338-d23274923-Reviews-Pan_Pacific_London-London_England.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-03"
+  },
+  "paradero-todos-santos-exclusive-experiences": {
+   "locationId": 23126069,
+   "name": "PARADERO TODOS SANTOS",
+   "rating": 4.5,
+   "reviewCount": 357,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g150777-d23126069-Reviews-Paradero_Todos_Santos-Todos_Santos_Baja_California.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "paradise-city": {
    "locationId": 12300162,
@@ -36760,6 +36832,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "valverde-lisboa-hotel-garden-relais-chateaux": {
+   "locationId": 6755430,
+   "name": "Valverde Lisboa Hotel & Garden",
+   "rating": 4.8,
+   "reviewCount": 1557,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g189158-d6755430-Reviews-Valverde_Lisboa_Hotel_Garden_Relais_Chateaux-Lisbon_Lisbon_District_Central_Portugal.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "van-oys-maastricht-retreat": {
    "locationId": 32828977,
    "name": "Van Oys Maastricht Retreat",
@@ -37093,6 +37177,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g4942416-d19120482-Reviews-Villa_Corallo-Garrufo_Sant_Omero.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-03"
+  },
+  "villa-cordevigo": {
+   "locationId": 2035660,
+   "name": "VILLA CORDEVIGO",
+   "rating": 4.7,
+   "reviewCount": 552,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g1053395-d2035660-Reviews-Villa_Cordevigo-Cavaion_Veronese_Province_of_Verona_Veneto.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "villa-cortine": {
    "locationId": 238040,
@@ -38238,6 +38334,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "wentworth-mansion-an-slh-hotel": {
+   "locationId": 111475,
+   "name": "WENTWORTH MANSION",
+   "rating": 4.9,
+   "reviewCount": 1353,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g54171-d111475-Reviews-Wentworth_Mansion-Charleston_South_Carolina.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "werdenfelserei": {
    "locationId": 14057578,
    "name": "Werdenfelserei",
@@ -38875,7 +38983,6 @@
   "cannua-lodge": "2026-11-25",
   "cap-menorca": "2026-12-01",
   "cape-fahn-hotel-koh-samui": "2026-12-01",
-  "casa-1810-hotel-boutique": "2026-12-01",
   "casa-angelina": "2026-12-01",
   "casa-caban-hayama": "2026-12-01",
   "casa-clat": "2026-12-01",
@@ -38983,7 +39090,6 @@
   "hotel-albatross": "2026-11-29",
   "hotel-alpenkonig": "2026-12-01",
   "hotel-amade-chateau": "2026-12-02",
-  "hotel-and-spa-du-castellet": "2026-11-25",
   "hotel-awa": "2026-12-01",
   "hotel-barriere-fouquets-new-york": "2026-11-25",
   "hotel-barriere-les-neiges": "2026-12-02",
@@ -39017,8 +39123,6 @@
   "hotel-sevilla": "2026-12-01",
   "hotel-signum": "2026-12-01",
   "hotel-sureno": "2026-12-03",
-  "hotel-swexan": "2026-12-03",
-  "hotel-twentyseven-amsterdam": "2026-12-01",
   "hotel-villa-favorita-adults-only": "2026-12-03",
   "hotel-villa-sorgenfrei-restaurant-atelier-sanssouci": "2026-12-03",
   "hotel-weisses-roessl": "2026-12-03",
@@ -39122,9 +39226,7 @@
   "palazzo-roma": "2026-12-03",
   "palazzo-talia": "2026-11-25",
   "pale-hall-hotel": "2026-12-03",
-  "palladium-hotel-mykonos": "2026-12-01",
   "palm-house": "2026-12-03",
-  "paradero-todos-santos-exclusive-experiences": "2026-12-03",
   "park-hyatt-kuala-lumpur": "2026-11-25",
   "patina-maldives": "2026-11-25",
   "penmaenuchaf": "2026-12-03",

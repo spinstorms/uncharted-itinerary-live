@@ -1684,6 +1684,34 @@
    "checked": "2026-12-04"
   }
  ],
+ "glenlo-abbey-hotel": [
+  {
+   "source": "Expedia",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 704,
+   "url": "https://www.expedia.co.uk/Galway-Hotels-Glenlo-Abbey-Hotel.h4076.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "The Telegraph",
+   "score": 8,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/europe/ireland/west-coast/galway/hotels/glenlo-abbey-hotel/",
+   "checked": "2026-12-04",
+   "byline": "Neil Hegarty",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 8.9,
+   "scale": 10,
+   "reviews": 449,
+   "url": "https://www.booking.com/hotel/ie/glenlo-abbey.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
  "grad-otocec": [
   {
    "source": "The Telegraph",
@@ -2556,6 +2584,26 @@
    "scale": 10,
    "reviews": 219,
    "url": "https://www.booking.com/hotel/jm/hyatt-ziva-rose-hall.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
+ "iberostar-grand-el-mirador-tenerife": [
+  {
+   "source": "The Telegraph",
+   "score": 9,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/europe/spain/canary-islands/tenerife/costa-adeje/hotels/iberostar-grand-hotel-el-mirador/",
+   "checked": "2026-12-04",
+   "byline": "Joe Cawley",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.5,
+   "scale": 10,
+   "reviews": 356,
+   "url": "https://www.booking.com/hotel/es/grand-el-mirador.en-gb.html",
    "checked": "2026-12-04"
   }
  ],
@@ -3456,6 +3504,43 @@
    "checked": "2026-12-04"
   }
  ],
+ "patrick-hellmann-schlosshotel": [
+  {
+   "source": "The Telegraph",
+   "score": 8,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/europe/germany/berlin/hotels/schlosshotel-berlin-hotel/",
+   "checked": "2026-12-04",
+   "byline": "Paul Sullivan",
+   "type": "critic"
+  },
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/berlin/schlosshotel-berlin",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Expedia",
+   "score": 8.8,
+   "scale": 10,
+   "reviews": 300,
+   "url": "https://www.expedia.co.uk/Berlin-Hotels-Schlosshotel-Berlin-By-Patrick-Hellmann.h24365.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 8.3,
+   "scale": 10,
+   "reviews": 1569,
+   "url": "https://www.booking.com/hotel/de/schlosshotel-berlin-by-patrick-hellmann.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
  "pic": [
   {
    "source": "Hotels.com",
@@ -4352,6 +4437,43 @@
    "type": "critic"
   }
  ],
+ "the-darling": [
+  {
+   "source": "The Telegraph",
+   "score": 9,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/oceania/australia/new-south-wales/sydney/hotels/the-darling-hotel/",
+   "checked": "2026-12-04",
+   "byline": "Mark Chipperfield",
+   "type": "critic"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.6,
+   "scale": 10,
+   "reviews": 1009,
+   "url": "https://www.expedia.co.uk/Sydney-Hotels-The-Darling-At-The-Star.h5297604.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/australia/sydney/the-darling",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9,
+   "scale": 10,
+   "reviews": 2012,
+   "url": "https://www.booking.com/hotel/au/the-darling.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
  "the-fife-arms": [
   {
    "source": "Condé Nast Traveler",
@@ -4461,6 +4583,16 @@
    "scale": 10,
    "reviews": 162,
    "url": "https://www.booking.com/hotel/us/the-hermitage.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
+ "the-hotel-chalet": [
+  {
+   "source": "Booking.com",
+   "score": 9.1,
+   "scale": 10,
+   "reviews": 2220,
+   "url": "https://www.booking.com/hotel/us/chattanooga-choo-choo.en-gb.html",
    "checked": "2026-12-04"
   }
  ],
