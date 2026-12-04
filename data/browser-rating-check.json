@@ -1,0 +1,65 @@
+{
+ "checked": "2026-12-04",
+ "method": "Oliver's browser, Google Search knowledge panel (free); no Places API or Tripadvisor calls",
+ "scope": "hotels with no guest score (21); Google listing compared with our stored Google rating",
+ "matches": {
+  "azuma-farm-koiwai": [
+   4.8,
+   16
+  ],
+  "amanvari": [
+   5.0,
+   5
+  ],
+  "beckerwyc-house": [
+   4.8,
+   16
+  ],
+  "casa-caban-hayama": [
+   4.3,
+   15
+  ],
+  "paiza-lofts": [
+   5.0,
+   1
+  ],
+  "waldorf-astoria-shanghai-qiantan": [
+   4.3,
+   12
+  ],
+  "xigera-safari-lodge-botswana": [
+   4.8,
+   18
+  ]
+ },
+ "note_matches": "Stored rating and review count equal what Google shows; these hotels simply have too few Google reviews (<20) to count toward a guest score yet.",
+ "wrong_place": {
+  "genieerhotel-bergergut": {
+   "stored": "Wirtshaus & Gourmetrestaurant im BERGERGUT 4.9 (16) - the restaurant",
+   "google_hotel_listing": "Boutique Hotel BERGERGUT 4.8 (931 reviews)",
+   "action": "google_place_id set to null in property-corrections.json; the hotel listing needs re-matching (one Places lookup, needs Oliver's OK)"
+  },
+  "yanbai-villa-beijing": {
+   "stored": "Beijing Tongbai Mountain Villa 5.0 (1) - a different place",
+   "google_hotel_listing": "none found in search",
+   "action": "google_place_id set to null"
+  }
+ },
+ "no_listing_found": [
+  "heights-melasti-bali (already marked no place)",
+  "star-tower-studio-city-macao (Google shows the tower, no rating)"
+ ],
+ "not_checked": [
+  "deqin-meri-poodom",
+  "four-seasons-yacht-i",
+  "hotel-amade-chateau",
+  "hotel-biaclyn-hakodate",
+  "lilly-lindenberg",
+  "skyra-retreat",
+  "soori-penang",
+  "the-sanctuary-at-alba-thermal-springs-spa",
+  "tsuruko",
+  "xitan-hotel-beijing"
+ ],
+ "not_done": "Bulk cross-check of the ~450 Google-only hotels: Google's search page now needs a full page load per hotel and showed a CAPTCHA after ~60 fast queries earlier, so this was paused to avoid CAPTCHAs."
+}
