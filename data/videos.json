@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T03:58:32Z",
+  "updatedAt": "2026-12-04T04:03:45Z",
   "channel": {
     "channelId": "UCtSEMj7vSYDUYbDeIumnEOw",
     "handle": "@TheUnchartedItinerary",
@@ -98,25 +98,34 @@
       },
       "affiliateLinks": [
         {
-          "title": "🏨 Compare 300 personally curated luxury hotels — my first-hand /25 stay ",
+          "title": "⭐ See how The Ungasan Clifftop Resort scores on StayOdds",
           "section": "Promotions & Codes",
           "category": "Hotels & Booking",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "",
+          "url": "https://stayodds.com/stayodds/the-ungasan-bali/"
+        },
+        {
+          "title": "🍎 iPhone app (with Apple Watch & widgets)",
+          "section": "Promotions & Codes",
+          "category": "Travel & Perks",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "",
+          "url": "https://apps.apple.com/app/id6839838086"
+        },
+        {
+          "title": "🌍 Web:  · Android coming soon",
+          "section": "Promotions & Codes",
+          "category": "Travel & Perks",
           "badge": "From Video",
           "buttonLabel": "Open Link",
           "promoCode": "",
           "url": "https://stayodds.com"
         },
         {
-          "title": "🗺️ Explore all 300 luxury resorts on our interactive World Hotel Map & S",
-          "section": "Promotions & Codes",
-          "category": "Hotels & Booking",
-          "badge": "From Video",
-          "buttonLabel": "Open Link",
-          "promoCode": "",
-          "url": "https://live.uncharteditinerary.com/hotels/"
-        },
-        {
-          "title": "🎁 All Travel Deals, eSIM Discount Codes & Our Full Packing Gear",
+          "title": "🎁 All travel deals, eSIM discount codes & our full packing gear",
           "section": "Promotions & Codes",
           "category": "Travel & Perks",
           "badge": "From Video",
@@ -139,7 +148,7 @@
           "category": "Travel & Perks",
           "badge": "From Video",
           "buttonLabel": "Open Link",
-          "promoCode": "",
+          "promoCode": "TRIPREADY",
           "url": "https://saily.tpx.lu/bIVFTBvq"
         },
         {
@@ -179,7 +188,7 @@
           "url": "https://marriottbonvoy.currensea.co.uk/refer-a-friend?utm_source=refer-a-friend&friend-referral-code=OKM2ZH"
         },
         {
-          "title": "Wise Multi-Currency Travel Card (spend abroad with zero hidden FX fees)",
+          "title": "Wise Multi-Currency Travel Card (spend abroad with no hidden FX fees)",
           "section": "Promotions & Codes",
           "category": "Travel & Perks",
           "badge": "From Video",
@@ -188,94 +197,13 @@
           "url": "https://wise.com/invite/dic/oliverarrashk"
         },
         {
-          "title": "Full Pocket 4P vs Luna Ultra review",
+          "title": "Insta360 Luna Ultra, DJI Osmo Pocket 4P, DJI Mic Mini 2 & our full Pocke",
           "section": "Promotions & Codes",
           "category": "Travel & Perks",
           "badge": "From Video",
           "buttonLabel": "Open Link",
           "promoCode": "",
           "url": "https://live.uncharteditinerary.com/cameras/"
-        },
-        {
-          "title": "Insta360 Luna Ultra Standard Kit",
-          "section": "Shopping & Gear",
-          "category": "Camera & Travel Gear",
-          "badge": "Filming Gear",
-          "buttonLabel": "Shop on Amazon",
-          "promoCode": "",
-          "url": "https://link.amazon/B0fpiIMTi"
-        },
-        {
-          "title": "Insta360 Luna Ultra Creator Kit (Black)",
-          "section": "Shopping & Gear",
-          "category": "Camera & Travel Gear",
-          "badge": "Filming Gear",
-          "buttonLabel": "Shop on Amazon",
-          "promoCode": "",
-          "url": "https://link.amazon/B03YstgcC"
-        },
-        {
-          "title": "Insta360 Luna Ultra Creator Kit (White)",
-          "section": "Shopping & Gear",
-          "category": "Camera & Travel Gear",
-          "badge": "Filming Gear",
-          "buttonLabel": "Shop on Amazon",
-          "promoCode": "",
-          "url": "https://link.amazon/B09TARLyD"
-        },
-        {
-          "title": "Insta360 Luna Ultra Wide Angle Lens",
-          "section": "Shopping & Gear",
-          "category": "Camera & Travel Gear",
-          "badge": "Filming Gear",
-          "buttonLabel": "Shop on Amazon",
-          "promoCode": "",
-          "url": "https://link.amazon/B00hjVInJ"
-        },
-        {
-          "title": "Insta360 Luna Ultra Battery Handle",
-          "section": "Shopping & Gear",
-          "category": "Camera & Travel Gear",
-          "badge": "Filming Gear",
-          "buttonLabel": "Shop on Amazon",
-          "promoCode": "",
-          "url": "https://link.amazon/B0cxr0rKz"
-        },
-        {
-          "title": "DJI Osmo Pocket 4P Vlog Combo (Black)",
-          "section": "Shopping & Gear",
-          "category": "Camera & Travel Gear",
-          "badge": "Filming Gear",
-          "buttonLabel": "Shop on Amazon",
-          "promoCode": "",
-          "url": "https://link.amazon/B0i23UUah"
-        },
-        {
-          "title": "DJI Osmo Pocket 4P Vlog Combo (Pearl White)",
-          "section": "Shopping & Gear",
-          "category": "Camera & Travel Gear",
-          "badge": "Filming Gear",
-          "buttonLabel": "Shop on Amazon",
-          "promoCode": "",
-          "url": "https://link.amazon/B0cFNVPHy"
-        },
-        {
-          "title": "DJI Osmo Pocket Creator Combo",
-          "section": "Shopping & Gear",
-          "category": "Camera & Travel Gear",
-          "badge": "Filming Gear",
-          "buttonLabel": "Shop on Amazon",
-          "promoCode": "",
-          "url": "https://link.amazon/B09YrzbtD"
-        },
-        {
-          "title": "DJI Mic Mini 2 Wireless Microphone",
-          "section": "Shopping & Gear",
-          "category": "Camera & Travel Gear",
-          "badge": "Filming Gear",
-          "buttonLabel": "Shop on Amazon",
-          "promoCode": "",
-          "url": "https://link.amazon/B0fl4hwFa"
         },
         {
           "title": "Fuse Energy UK",
@@ -5809,7 +5737,7 @@
       "isShort": true,
       "thumbnail": "https://i.ytimg.com/vi/Qf9aHQObaWA/hqdefault.jpg",
       "fallbackThumbnail": "https://i2.ytimg.com/vi/Qf9aHQObaWA/hqdefault.jpg",
-      "views": 883,
+      "views": 885,
       "category": "Travel Gear",
       "location": "Maldives",
       "chapters": [],
