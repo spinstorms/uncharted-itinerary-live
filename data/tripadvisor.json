@@ -6508,6 +6508,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "colon-guanahani-tenerife": {
+   "locationId": 500406,
+   "name": "Colon Guanahani",
+   "rating": 4.7,
+   "reviewCount": 4331,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g662606-d500406-Reviews-Colon_Guanahani_Adrian_Hoteles-Costa_Adeje_Adeje_Tenerife_Canary_Islands.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "columns": {
    "locationId": 115268,
    "name": "COLUMNS",
@@ -7857,6 +7869,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g1842241-d8029270-Reviews-Domaine_De_Biar-Laverune_Montpellier.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-01"
+  },
+  "domaine-de-fontenille-fontenille-collection": {
+   "locationId": 8644790,
+   "name": "DOMAINE DE FONTENILLE",
+   "rating": 4.6,
+   "reviewCount": 659,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g734436-d8644790-Reviews-Domaine_De_Fontenille-Lauris_Luberon_Vaucluse_Provence_Alpes_Cote_d_Azur.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "domaine-de-locguenole": {
    "locationId": 198252,
@@ -10200,6 +10224,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g186338-d10748978-Reviews-Four_Seasons_Hotel_London_At_Tower_Bridge-London_England.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "four-seasons-hotel-macao": {
+   "locationId": 1152279,
+   "name": "Four Seasons Hotel Macao at Cotai Strip",
+   "rating": 4.7,
+   "reviewCount": 1363,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g664891-d1152279-Reviews-Four_Seasons_Hotel_Macao_at_Cotai_Strip-Macao.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "four-seasons-hotel-madrid": {
    "locationId": 20255744,
@@ -13194,15 +13230,16 @@
    "source": "browser (Tripadvisor listing via Google result)"
   },
   "hotel-bennett-charleston": {
-   "locationId": 27766526,
-   "name": "Hotel Bennett Charleston",
-   "rating": 4.0,
-   "reviewCount": 1,
+   "locationId": 14060821,
+   "name": "HOTEL BENNETT",
+   "rating": 4.5,
+   "reviewCount": 753,
    "ranking": null,
    "awards": [],
-   "url": "https://www.tripadvisor.com/Hotel_Review-g54171-d27766526-Reviews-Hotel_Bennett_Charleston-Charleston_Coastal_South_Carolina.html?m=70260",
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g54171-d14060821-Reviews-Hotel_Bennett-Charleston_South_Carolina.html",
    "status": "OPEN",
-   "fetched": "2026-12-01"
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "hotel-breitenburg": {
    "locationId": 23673039,
@@ -13694,6 +13731,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g294212-d3256870-Reviews-Hotel_Eclat_Beijing-Beijing.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-03"
+  },
+  "hotel-eden-dorchester-collection": {
+   "locationId": 191331,
+   "name": "HOTEL EDEN",
+   "rating": 4.8,
+   "reviewCount": 387,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g187791-d191331-Reviews-Hotel_Eden-Rome_Lazio.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "hotel-eden-roc": {
    "locationId": 234215,
@@ -14784,6 +14833,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g187791-d12673753-Reviews-Hotel_Vilon-Rome_Lazio.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-03"
+  },
+  "hotel-wailea-maui": {
+   "locationId": 247776,
+   "name": "HOTEL WAILEA MAUI",
+   "rating": 4.8,
+   "reviewCount": 2108,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g609129-d247776-Reviews-Hotel_Wailea_Maui-Wailea_Maui_Hawaii.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "hotel-walserberg": {
    "locationId": 642855,
@@ -17092,6 +17153,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g1144296-d12294846-Reviews-La_Barchessa_DI_Villa_Pisani-Lonigo_Province_of_Vicenza.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-03"
+  },
+  "la-bastide-de-gordes": {
+   "locationId": 239230,
+   "name": "AIRELLES LA BASTIDE, GORDES",
+   "rating": 4.6,
+   "reviewCount": 624,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g187248-d239230-Reviews-Airelles_La_Bastide_Gordes-Gordes_Luberon_Vaucluse_Provence_Alpes_Cote_d_Azur.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "la-bastide-de-marie": {
    "locationId": 245653,
@@ -20219,6 +20292,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "mason-pattaya": {
+   "locationId": 17532883,
+   "name": "MASON",
+   "rating": 4.8,
+   "reviewCount": 237,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g2005201-d17532883-Reviews-Mason-Na_Chom_Thian_Sattahip_Chonburi_Province.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "masseria-calderisi": {
    "locationId": 21197847,
    "name": "Masseria Calderisi",
@@ -22390,6 +22475,18 @@
    "ranking": null,
    "awards": [],
    "url": "https://www.tripadvisor.co.uk/Hotel_Review-g190454-d488395-Reviews-Palais_Coburg_Residenz-Vienna.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "palais-ronsard-relais-chateaux": {
+   "locationId": 16815904,
+   "name": "PALAIS RONSARD",
+   "rating": 4.4,
+   "reviewCount": 337,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g293734-d16815904-Reviews-Palais_Ronsard-Marrakech_Marrakech_Safi.html",
    "status": "OPEN",
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
@@ -24755,6 +24852,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g3333781-d1780610-Reviews-Hideaway_Rio_Celeste_Hotel-Tenorio_Volcano_National_Park_Province_of_Guanacaste.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-03"
+  },
+  "rio-sagrado-a-belmond-hotel": {
+   "locationId": 1598993,
+   "name": "RIO SAGRADO",
+   "rating": 4.8,
+   "reviewCount": 1319,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g294321-d1598993-Reviews-Rio_Sagrado-Urubamba_Sacred_Valley_Cusco_Region.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "ritz-carlton-abama-tenerife": {
    "locationId": 585324,
@@ -35427,6 +35536,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "vitalhotel-alter-meierhof": {
+   "locationId": 236641,
+   "name": "ALTER MEIERHOF",
+   "rating": 4.3,
+   "reviewCount": 499,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g198450-d236641-Reviews-Alter_Meierhof-Glucksburg_Schleswig_Holstein.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "vivere-suites-and-rooms": {
    "locationId": 1212452,
    "name": "Vivere Suites and Rooms",
@@ -36743,7 +36864,6 @@
   "citizen-house-hotel": "2026-12-01",
   "clayoquot-wilderness-lodge": "2026-11-25",
   "clayton-hotel-members-club-cherry-creek-denver": "2026-12-01",
-  "colon-guanahani-tenerife": "2026-11-25",
   "como-laucala-island-fiji": "2026-11-25",
   "como-maalifushi": "2026-11-25",
   "conti-di-san-bonifacio": "2026-12-01",
@@ -36767,7 +36887,6 @@
   "do-co-hotel-munich": "2026-12-01",
   "dolce-vita-hotel-preidlhof": "2026-12-02",
   "dolkhar-ladakh": "2026-12-01",
-  "domaine-de-fontenille-fontenille-collection": "2026-12-01",
   "domaine-de-murtoli-l-hotel-de-la-ferme": "2026-12-01",
   "domaine-des-etangs": "2026-11-25",
   "downtown-l-a-proper-hotel": "2026-12-01",
@@ -36805,7 +36924,6 @@
   "four-seasons-cartagena": "2026-12-01",
   "four-seasons-costa-palmas": "2026-11-25",
   "four-seasons-hotel-bogota": "2026-12-01",
-  "four-seasons-hotel-macao": "2026-11-29",
   "four-seasons-yacht-i": "2026-11-25",
   "french-coco-martinique": "2026-11-25",
   "fuchun-resort-hotel-fuyang": "2026-12-03",
@@ -36870,7 +36988,6 @@
   "hotel-del-parque": "2026-12-03",
   "hotel-des-berges": "2026-12-01",
   "hotel-drisco": "2026-12-01",
-  "hotel-eden-dorchester-collection": "2026-12-01",
   "hotel-eiger-murren": "2026-12-01",
   "hotel-el-vicenc-de-la-mar-adults-only-12": "2026-12-02",
   "hotel-engel-obertal-wellness-genuss-resort": "2026-12-01",
@@ -36916,7 +37033,6 @@
   "hotel-union-ye": "2026-12-01",
   "hotel-villa-favorita-adults-only": "2026-12-03",
   "hotel-villa-sorgenfrei-restaurant-atelier-sanssouci": "2026-12-03",
-  "hotel-wailea-maui": "2026-11-25",
   "hotel-weisses-roessl": "2026-12-03",
   "hotel-zaza-austin": "2026-12-03",
   "il-sereno": "2026-11-25",
@@ -36959,7 +37075,6 @@
   "kudadoo-maldives": "2026-11-25",
   "kulm-hotel-st-moritz": "2026-11-25",
   "l-otel-casa-arca": "2026-12-03",
-  "la-bastide-de-gordes": "2026-11-25",
   "la-bonne-etape": "2026-12-03",
   "la-dimora-hotel-spa": "2026-12-01",
   "la-ferme-saint-simeon": "2026-11-25",
@@ -37013,7 +37128,6 @@
   "makanyi-private-game-lodge-luxury-safari-south-africa": "2026-12-02",
   "mandarin-oriental-lake-como": "2026-11-25",
   "mandarin-oriental-savoy-zurich": "2026-12-03",
-  "mason-pattaya": "2026-12-01",
   "masseria-torre-maizza-a-rocco-forte-hotel": "2026-11-25",
   "matterhorn-focus": "2026-12-01",
   "maximilian": "2026-12-03",
@@ -37049,7 +37163,6 @@
   "paiza-lofts": "2026-12-02",
   "palacio-can-marques": "2026-12-03",
   "palacio-de-los-angeles": "2026-12-01",
-  "palais-ronsard-relais-chateaux": "2026-12-03",
   "palazzo-portinari-salviati-residenza-depoca": "2026-11-25",
   "palazzo-roma": "2026-12-03",
   "palazzo-talia": "2026-11-25",
@@ -37088,7 +37201,6 @@
   "riad-fes": "2026-12-03",
   "riad-kniza-marrakech": "2026-12-03",
   "rio-perdido": "2026-11-25",
-  "rio-sagrado-a-belmond-hotel": "2026-12-03",
   "rissai-valley-a-ritz-carlton-reserve": "2026-11-25",
   "ritz-carlton-masai-mara": "2026-11-25",
   "rock-house-turks-caicos": "2026-11-25",
@@ -37268,7 +37380,6 @@
   "villa-san-michele-a-belmond-hotel-florence": "2026-11-25",
   "villa-sielen-diva": "2026-12-03",
   "violino-d-oro": "2026-12-03",
-  "vitalhotel-alter-meierhof": "2026-11-25",
   "volga": "2026-12-03",
   "w-punta-cana-all-inclusive": "2026-11-25",
   "walaker-hotel": "2026-12-03",

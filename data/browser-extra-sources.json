@@ -56,6 +56,24 @@
    "type": "critic"
   }
  ],
+ "andaz-bali-by-hyatt": [
+  {
+   "source": "Booking.com",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 690,
+   "url": "https://www.booking.com/hotel/id/andaz-bali.en-gb.html",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.6,
+   "scale": 10,
+   "reviews": 330,
+   "url": "https://www.expedia.co.uk/Denpasar-Hotels-Andaz-Bali.h49257475.Hotel-Information",
+   "checked": "2026-12-04"
+  }
+ ],
  "andaz-munich-schwabinger-tor": [
   {
    "source": "Condé Nast Traveler",
@@ -264,6 +282,33 @@
    "checked": "2026-12-04"
   }
  ],
+ "banyan-tree-alula": [
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/alula/banyan-tree-alula",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 52,
+   "url": "https://www.expedia.com/Al-Ula-Hotels-Banyan-Tree-Alula.h87750706.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.6,
+   "scale": 10,
+   "reviews": 378,
+   "url": "https://www.booking.com/hotel/sa/banyan-tree-alula.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
  "barcelo-corralejo-bay-fuerteventura": [
   {
    "source": "Expedia",
@@ -457,6 +502,15 @@
    "url": "https://www.telegraph.co.uk/travel/destinations/central-america/mexico/baja-california/los-cabos/hotels/chileno-bay-resort-and-residences-hotel/",
    "checked": "2026-12-04",
    "byline": "Darcie Imbert",
+   "type": "critic"
+  },
+  {
+   "source": "Condé Nast Traveller",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveller.com/hotels/chileno-bay-resort-and-residences-auberge-collection",
+   "checked": "2026-12-04",
    "type": "critic"
   }
  ],
@@ -1177,6 +1231,25 @@
    "checked": "2026-12-04"
   }
  ],
+ "hotel-casa-del-mar-santa-monica": [
+  {
+   "source": "Booking.com",
+   "score": 9,
+   "scale": 10,
+   "reviews": 443,
+   "url": "https://www.booking.com/hotel/us/casa-del-mar-santa-monica.en-gb.html",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/santa-monica/hotel-casa-del-mar",
+   "checked": "2026-12-04",
+   "type": "critic"
+  }
+ ],
  "hotel-de-paris-monte-carlo": [
   {
    "source": "Booking.com",
@@ -1315,6 +1388,24 @@
    "url": "https://www.cntraveler.com/hotels/italy/milan/hotel-principe-di-savoia-milan",
    "checked": "2026-12-04",
    "type": "critic"
+  }
+ ],
+ "hotel-romantischer-winkel-roligio-wellness-resort": [
+  {
+   "source": "Booking.com",
+   "score": 8.9,
+   "scale": 10,
+   "reviews": 75,
+   "url": "https://www.booking.com/hotel/de/romantischer-winkel-spa-wellness-resort.en-gb.html",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.6,
+   "scale": 10,
+   "reviews": 41,
+   "url": "https://www.expedia.com/Bad-Sachsa-Hotels-Romantischer-Winkel-RoLigio-Wellness-Resort.h13236278.Hotel-Information",
+   "checked": "2026-12-04"
   }
  ],
  "hotel-vier-jahreszeiten-kempinski": [
@@ -2306,6 +2397,25 @@
    "type": "critic"
   }
  ],
+ "stein-eriksen-lodge": [
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/united-states/ogden/stein-eriksen-lodge-park-city",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.3,
+   "scale": 10,
+   "reviews": 43,
+   "url": "https://www.booking.com/hotel/us/steineriksenlodgedeervalley.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
  "taj-nadesar-palace-varanasi": [
   {
    "source": "Condé Nast Traveler",
@@ -2341,6 +2451,26 @@
    "scale": 10,
    "reviews": 266,
    "url": "https://www.booking.com/hotel/gb/the-berkeley.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
+ "the-charles-hotel-a-rocco-forte-hotel": [
+  {
+   "source": "The Telegraph",
+   "score": 7,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/europe/germany/munich/hotels/the-charles-hotel/",
+   "checked": "2026-12-04",
+   "byline": "John O'Ceallaigh",
+   "type": "critic"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.6,
+   "scale": 10,
+   "reviews": 931,
+   "url": "https://www.expedia.co.uk/Munich-Hotels-Rocco-Forte-The-Charles-Hotel.h1683718.Hotel-Information",
    "checked": "2026-12-04"
   }
  ],
