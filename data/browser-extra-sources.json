@@ -300,6 +300,16 @@
    "checked": "2026-12-04"
   }
  ],
+ "andaz-condesa-mexico-city": [
+  {
+   "source": "Booking.com",
+   "score": 8.5,
+   "scale": 10,
+   "reviews": 247,
+   "url": "https://www.booking.com/hotel/mx/andaz-mexico-city-condesa.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
  "andaz-munich-schwabinger-tor": [
   {
    "source": "Condé Nast Traveler",
@@ -2082,6 +2092,33 @@
    "checked": "2026-12-04"
   }
  ],
+ "elix-by-mar-bella-collection": [
+  {
+   "source": "Condé Nast Traveller",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveller.com/hotels/karabostasi/elix-by-mar-bella-collection-greece-hotel-review",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 110,
+   "url": "https://www.expedia.co.uk/Igoumenitsa-Hotels-MarBella-Elix.h40907165.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 459,
+   "url": "https://www.booking.com/hotel/gr/marbella-elix.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
  "emiliano-rio-an-slh-hotel": [
   {
    "source": "Condé Nast Traveler",
@@ -2985,6 +3022,34 @@
    "scale": 10,
    "reviews": 394,
    "url": "https://www.expedia.co.uk/Yaiza-Hotels-Hipotels-Natura-Palace-Adults-Only.h1468176.Hotel-Information",
+   "checked": "2026-12-04"
+  }
+ ],
+ "homewood": [
+  {
+   "source": "The Telegraph",
+   "score": 8,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/europe/united-kingdom/england/somerset/hotels/homewood-hotel/",
+   "checked": "2026-12-04",
+   "byline": "Fred Mawer",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 8.8,
+   "scale": 10,
+   "reviews": 265,
+   "url": "https://www.booking.com/hotel/gb/homewood-park.en-gb.html",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Expedia",
+   "score": 9,
+   "scale": 10,
+   "reviews": 300,
+   "url": "https://www.expedia.co.uk/Bath-Hotels-Homewood-Hotel-And-Spa.h3588.Hotel-Information",
    "checked": "2026-12-04"
   }
  ],
@@ -4539,6 +4604,34 @@
    "checked": "2026-12-04"
   }
  ],
+ "lympstone-manor-hotel-restaurant-and-vineyard": [
+  {
+   "source": "Expedia",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 71,
+   "url": "https://www.expedia.co.uk/Exmouth-Hotels-Lympstone-Manor-Hotel.h17055957.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "The Telegraph",
+   "score": 9,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/europe/united-kingdom/england/devon/hotels/lympstone-manor-hotel/",
+   "checked": "2026-12-04",
+   "byline": "Rachel Cranshaw",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.1,
+   "scale": 10,
+   "reviews": 182,
+   "url": "https://www.booking.com/hotel/gb/lympstone-manor.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
  "maia-resort-quy-nhon": [
   {
    "source": "Booking.com",
@@ -5387,6 +5480,43 @@
    "reviews": 1614,
    "url": "https://www.booking.com/hotel/pl/platinum-palace-wroclaw.en-gb.html",
    "checked": "2026-12-04"
+  }
+ ],
+ "pousada-de-lisboa-praca-do-comercio": [
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/lisbon/pousada-de-lisboa",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.6,
+   "scale": 10,
+   "reviews": 694,
+   "url": "https://www.expedia.co.uk/Lisbon-District-Hotels-Pousada-De-Lisboa.h10217228.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.2,
+   "scale": 10,
+   "reviews": 913,
+   "url": "https://www.booking.com/hotel/pt/pousada-de-lisboa.en-gb.html",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "The Telegraph",
+   "score": 9,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/europe/portugal/lisbon/hotels/pousada-de-lisboa-hotel/",
+   "checked": "2026-12-04",
+   "byline": "Mary Lussiana",
+   "type": "critic"
   }
  ],
  "raas-devigarh": [
