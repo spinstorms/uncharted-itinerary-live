@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T04:20:25Z",
+  "updatedAt": "2026-12-04T04:40:38Z",
   "channel": {
     "channelId": "UCtSEMj7vSYDUYbDeIumnEOw",
     "handle": "@TheUnchartedItinerary",
@@ -2687,7 +2687,7 @@
     },
     {
       "id": "20--ERbE5Ag",
-      "title": "The Reality of Airline Staff Travel: 30,000-Miles Home",
+      "title": "The Reality of Airline Staff Travel: 30,000 Miles Home",
       "url": "https://www.youtube.com/watch?v=20--ERbE5Ag",
       "publishedAt": "2026-05-16T00:47:54+00:00",
       "publishedDate": "2026-05-16",
@@ -2793,6 +2793,69 @@
       },
       "affiliateLinks": [
         {
+          "title": "📱 StayOdds, free on iPhone:  ·",
+          "section": "Promotions & Codes",
+          "category": "Hotels & Booking",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "",
+          "url": "https://apps.apple.com/app/id6839838086"
+        },
+        {
+          "title": "📱 StayOdds, free on iPhone:  ·",
+          "section": "Promotions & Codes",
+          "category": "Hotels & Booking",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "",
+          "url": "https://stayodds.com"
+        },
+        {
+          "title": "🎁 All travel deals, eSIM discount codes & our full packing gear",
+          "section": "Promotions & Codes",
+          "category": "Travel & Perks",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "",
+          "url": "https://live.uncharteditinerary.com/links/"
+        },
+        {
+          "title": "Holafly Unlimited Travel eSIM",
+          "section": "Promotions & Codes",
+          "category": "eSIM & Travel",
+          "badge": "Discount Code",
+          "buttonLabel": "Get Holafly Discount",
+          "promoCode": "TRIPREADY",
+          "url": "https://holafly.sjv.io/Tripready"
+        },
+        {
+          "title": "Saily eSIM",
+          "section": "Promotions & Codes",
+          "category": "Travel & Perks",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "TRIPREADY",
+          "url": "https://saily.tpx.lu/bIVFTBvq"
+        },
+        {
+          "title": "Airalo Global & Regional eSIMs",
+          "section": "Promotions & Codes",
+          "category": "Travel & Perks",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "",
+          "url": "https://airalo.tpx.lu/WSdkjcJz"
+        },
+        {
+          "title": "Klook Travel Activities & Airport Transfers",
+          "section": "Promotions & Codes",
+          "category": "Travel & Perks",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "",
+          "url": "https://klook.tpx.lu/TsCmTC1L"
+        },
+        {
           "title": "American Express Preferred Rewards Gold (UK)",
           "section": "Promotions & Codes",
           "category": "Points & Cards",
@@ -2811,12 +2874,39 @@
           "url": "https://marriottbonvoy.currensea.co.uk/refer-a-friend?utm_source=refer-a-friend&friend-referral-code=OKM2ZH"
         },
         {
+          "title": "Wise Multi-Currency Travel Card",
+          "section": "Promotions & Codes",
+          "category": "Travel & Perks",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "",
+          "url": "https://wise.com/invite/dic/oliverarrashk"
+        },
+        {
+          "title": "Insta360 Luna Ultra, DJI Osmo Pocket 4P, DJI Mic Mini 2 & our full Pocke",
+          "section": "Promotions & Codes",
+          "category": "Travel & Perks",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "",
+          "url": "https://live.uncharteditinerary.com/cameras/"
+        },
+        {
+          "title": "Fuse Energy UK",
+          "section": "Promotions & Codes",
+          "category": "Everyday Perks",
+          "badge": "£100 Credit",
+          "buttonLabel": "Join Fuse Energy",
+          "promoCode": "OLIVER97690",
+          "url": "https://www.fuseenergy.com/"
+        },
+        {
           "title": "Freetrade Commission-Free Investing",
           "section": "Promotions & Codes",
           "category": "Everyday Perks",
           "badge": "Free Share £3–£200",
           "buttonLabel": "Get Free Share",
-          "promoCode": "",
+          "promoCode": "OLIVER97690",
           "url": "https://magic.freetrade.io/join/oliver/238af2d9"
         },
         {
@@ -6099,7 +6189,7 @@
       "isShort": true,
       "thumbnail": "https://i.ytimg.com/vi/mPlKb9_AdsU/hqdefault.jpg",
       "fallbackThumbnail": "https://i2.ytimg.com/vi/mPlKb9_AdsU/hqdefault.jpg",
-      "views": 3,
+      "views": 4,
       "category": "Hotel Reviews",
       "location": "Global Travel",
       "chapters": [],
@@ -6375,7 +6465,16 @@
       },
       "affiliateLinks": [
         {
-          "title": "🏨 Compare 300 personally curated luxury hotels — my first-hand /25 stay ",
+          "title": "⭐ See how Park Hyatt Maldives Hadahaa scores on StayOdds",
+          "section": "Promotions & Codes",
+          "category": "Hotels & Booking",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "",
+          "url": "https://stayodds.com/stayodds/park-hyatt-maldives/"
+        },
+        {
+          "title": "📱 StayOdds — compare nearly 4,000 luxury hotels (free)",
           "section": "Promotions & Codes",
           "category": "Hotels & Booking",
           "badge": "From Video",
@@ -6384,16 +6483,16 @@
           "url": "https://stayodds.com"
         },
         {
-          "title": "🗺️ Explore all 300 luxury resorts on our interactive World Hotel Map & S",
+          "title": "🍎 Get the free iPhone app",
           "section": "Promotions & Codes",
-          "category": "Hotels & Booking",
+          "category": "Travel & Perks",
           "badge": "From Video",
           "buttonLabel": "Open Link",
           "promoCode": "",
-          "url": "https://live.uncharteditinerary.com/hotels/"
+          "url": "https://apps.apple.com/app/id6839838086"
         },
         {
-          "title": "🎁 All Travel Deals, eSIM Discount Codes & Our Full Packing Gear",
+          "title": "🎁 All travel deals, eSIM discount codes & our full packing gear",
           "section": "Promotions & Codes",
           "category": "Travel & Perks",
           "badge": "From Video",
@@ -6409,6 +6508,33 @@
           "buttonLabel": "Get Holafly Discount",
           "promoCode": "TRIPREADY",
           "url": "https://holafly.sjv.io/Tripready"
+        },
+        {
+          "title": "Saily eSIM (by Nord Security)",
+          "section": "Promotions & Codes",
+          "category": "Travel & Perks",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "TRIPREADY",
+          "url": "https://saily.tpx.lu/bIVFTBvq"
+        },
+        {
+          "title": "Airalo Global & Regional eSIMs",
+          "section": "Promotions & Codes",
+          "category": "Travel & Perks",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "",
+          "url": "https://airalo.tpx.lu/WSdkjcJz"
+        },
+        {
+          "title": "Klook Travel Activities & Airport Transfers",
+          "section": "Promotions & Codes",
+          "category": "Travel & Perks",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "",
+          "url": "https://klook.tpx.lu/TsCmTC1L"
         },
         {
           "title": "American Express Preferred Rewards Gold (UK)",
@@ -6429,7 +6555,25 @@
           "url": "https://marriottbonvoy.currensea.co.uk/refer-a-friend?utm_source=refer-a-friend&friend-referral-code=OKM2ZH"
         },
         {
-          "title": "Insta 360 Luna Ultra Standard Kit",
+          "title": "Wise Multi-Currency Travel Card (spend abroad with no hidden FX fees)",
+          "section": "Promotions & Codes",
+          "category": "Travel & Perks",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "",
+          "url": "https://wise.com/invite/dic/oliverarrashk"
+        },
+        {
+          "title": "Full Pocket 4P vs Luna Ultra review",
+          "section": "Promotions & Codes",
+          "category": "Travel & Perks",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "",
+          "url": "https://live.uncharteditinerary.com/cameras/"
+        },
+        {
+          "title": "Insta360 Luna Ultra Standard Kit",
           "section": "Shopping & Gear",
           "category": "Camera & Travel Gear",
           "badge": "Filming Gear",
@@ -6456,7 +6600,7 @@
           "url": "https://link.amazon/B09TARLyD"
         },
         {
-          "title": "Luna Ultra Wide Angle Lens",
+          "title": "Insta360 Luna Ultra Wide Angle Lens",
           "section": "Shopping & Gear",
           "category": "Camera & Travel Gear",
           "badge": "Filming Gear",
@@ -6465,7 +6609,7 @@
           "url": "https://link.amazon/B00hjVInJ"
         },
         {
-          "title": "Luna Ultra Battery Handle",
+          "title": "Insta360 Luna Ultra Battery Handle",
           "section": "Shopping & Gear",
           "category": "Camera & Travel Gear",
           "badge": "Filming Gear",
@@ -6474,12 +6618,57 @@
           "url": "https://link.amazon/B0cxr0rKz"
         },
         {
+          "title": "DJI Osmo Pocket 4P Vlog Combo (Black)",
+          "section": "Shopping & Gear",
+          "category": "Camera & Travel Gear",
+          "badge": "Filming Gear",
+          "buttonLabel": "Shop on Amazon",
+          "promoCode": "",
+          "url": "https://link.amazon/B0i23UUah"
+        },
+        {
+          "title": "DJI Osmo Pocket 4P Vlog Combo (Pearl White)",
+          "section": "Shopping & Gear",
+          "category": "Camera & Travel Gear",
+          "badge": "Filming Gear",
+          "buttonLabel": "Shop on Amazon",
+          "promoCode": "",
+          "url": "https://link.amazon/B0cFNVPHy"
+        },
+        {
+          "title": "DJI Osmo Pocket Creator Combo",
+          "section": "Shopping & Gear",
+          "category": "Camera & Travel Gear",
+          "badge": "Filming Gear",
+          "buttonLabel": "Shop on Amazon",
+          "promoCode": "",
+          "url": "https://link.amazon/B09YrzbtD"
+        },
+        {
+          "title": "DJI Mic Mini 2 Wireless Microphone",
+          "section": "Shopping & Gear",
+          "category": "Camera & Travel Gear",
+          "badge": "Filming Gear",
+          "buttonLabel": "Shop on Amazon",
+          "promoCode": "",
+          "url": "https://link.amazon/B0fl4hwFa"
+        },
+        {
+          "title": "Fuse Energy UK",
+          "section": "Promotions & Codes",
+          "category": "Everyday Perks",
+          "badge": "£100 Credit",
+          "buttonLabel": "Join Fuse Energy",
+          "promoCode": "OLIVER97690",
+          "url": "https://www.fuseenergy.com/"
+        },
+        {
           "title": "Freetrade Commission-Free Investing",
           "section": "Promotions & Codes",
           "category": "Everyday Perks",
           "badge": "Free Share £3–£200",
           "buttonLabel": "Get Free Share",
-          "promoCode": "",
+          "promoCode": "OLIVER97690",
           "url": "https://magic.freetrade.io/join/oliver/238af2d9"
         },
         {
@@ -6504,14 +6693,14 @@
     },
     {
       "id": "Qf9aHQObaWA",
-      "title": "Deluxe Beach Villa at Park Hyatt Maldives.. your woken up and greeted by the sound of the ocean 🇲🇻",
+      "title": "Deluxe Beach Villa at Park Hyatt Maldives… you’re woken up and greeted by the sound of the ocean 🇲🇻",
       "url": "https://www.youtube.com/shorts/Qf9aHQObaWA",
       "publishedAt": "2026-12-02T10:00:00+00:00",
       "publishedDate": "2026-12-02",
       "isShort": true,
       "thumbnail": "https://i.ytimg.com/vi/Qf9aHQObaWA/hqdefault.jpg",
       "fallbackThumbnail": "https://i2.ytimg.com/vi/Qf9aHQObaWA/hqdefault.jpg",
-      "views": 889,
+      "views": 896,
       "category": "Travel Gear",
       "location": "Maldives",
       "chapters": [],
@@ -6527,7 +6716,16 @@
       },
       "affiliateLinks": [
         {
-          "title": "🏨 Compare 300 personally curated luxury hotels — my first-hand /25 stay ",
+          "title": "⭐ See how Park Hyatt Maldives Hadahaa scores on StayOdds",
+          "section": "Promotions & Codes",
+          "category": "Hotels & Booking",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "",
+          "url": "https://stayodds.com/stayodds/park-hyatt-maldives/"
+        },
+        {
+          "title": "📱 StayOdds — compare nearly 4,000 luxury hotels (free)",
           "section": "Promotions & Codes",
           "category": "Hotels & Booking",
           "badge": "From Video",
@@ -6536,16 +6734,16 @@
           "url": "https://stayodds.com"
         },
         {
-          "title": "🗺️ Explore all 300 luxury resorts on our interactive World Hotel Map & S",
+          "title": "🍎 Get the free iPhone app",
           "section": "Promotions & Codes",
-          "category": "Hotels & Booking",
+          "category": "Travel & Perks",
           "badge": "From Video",
           "buttonLabel": "Open Link",
           "promoCode": "",
-          "url": "https://live.uncharteditinerary.com/hotels/"
+          "url": "https://apps.apple.com/app/id6839838086"
         },
         {
-          "title": "🎁 All Travel Deals, eSIM Discount Codes & Our Full Packing Gear",
+          "title": "🎁 All travel deals, eSIM discount codes & our full packing gear",
           "section": "Promotions & Codes",
           "category": "Travel & Perks",
           "badge": "From Video",
@@ -6561,6 +6759,33 @@
           "buttonLabel": "Get Holafly Discount",
           "promoCode": "TRIPREADY",
           "url": "https://holafly.sjv.io/Tripready"
+        },
+        {
+          "title": "Saily eSIM (by Nord Security)",
+          "section": "Promotions & Codes",
+          "category": "Travel & Perks",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "TRIPREADY",
+          "url": "https://saily.tpx.lu/bIVFTBvq"
+        },
+        {
+          "title": "Airalo Global & Regional eSIMs",
+          "section": "Promotions & Codes",
+          "category": "Travel & Perks",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "",
+          "url": "https://airalo.tpx.lu/WSdkjcJz"
+        },
+        {
+          "title": "Klook Travel Activities & Airport Transfers",
+          "section": "Promotions & Codes",
+          "category": "Travel & Perks",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "",
+          "url": "https://klook.tpx.lu/TsCmTC1L"
         },
         {
           "title": "American Express Preferred Rewards Gold (UK)",
@@ -6581,7 +6806,25 @@
           "url": "https://marriottbonvoy.currensea.co.uk/refer-a-friend?utm_source=refer-a-friend&friend-referral-code=OKM2ZH"
         },
         {
-          "title": "Insta 360 Luna Ultra Standard Kit",
+          "title": "Wise Multi-Currency Travel Card (spend abroad with no hidden FX fees)",
+          "section": "Promotions & Codes",
+          "category": "Travel & Perks",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "",
+          "url": "https://wise.com/invite/dic/oliverarrashk"
+        },
+        {
+          "title": "Full Pocket 4P vs Luna Ultra review",
+          "section": "Promotions & Codes",
+          "category": "Travel & Perks",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "",
+          "url": "https://live.uncharteditinerary.com/cameras/"
+        },
+        {
+          "title": "Insta360 Luna Ultra Standard Kit",
           "section": "Shopping & Gear",
           "category": "Camera & Travel Gear",
           "badge": "Filming Gear",
@@ -6608,7 +6851,7 @@
           "url": "https://link.amazon/B09TARLyD"
         },
         {
-          "title": "Luna Ultra Wide Angle Lens",
+          "title": "Insta360 Luna Ultra Wide Angle Lens",
           "section": "Shopping & Gear",
           "category": "Camera & Travel Gear",
           "badge": "Filming Gear",
@@ -6617,7 +6860,7 @@
           "url": "https://link.amazon/B00hjVInJ"
         },
         {
-          "title": "Luna Ultra Battery Handle",
+          "title": "Insta360 Luna Ultra Battery Handle",
           "section": "Shopping & Gear",
           "category": "Camera & Travel Gear",
           "badge": "Filming Gear",
@@ -6626,12 +6869,57 @@
           "url": "https://link.amazon/B0cxr0rKz"
         },
         {
+          "title": "DJI Osmo Pocket 4P Vlog Combo (Black)",
+          "section": "Shopping & Gear",
+          "category": "Camera & Travel Gear",
+          "badge": "Filming Gear",
+          "buttonLabel": "Shop on Amazon",
+          "promoCode": "",
+          "url": "https://link.amazon/B0i23UUah"
+        },
+        {
+          "title": "DJI Osmo Pocket 4P Vlog Combo (Pearl White)",
+          "section": "Shopping & Gear",
+          "category": "Camera & Travel Gear",
+          "badge": "Filming Gear",
+          "buttonLabel": "Shop on Amazon",
+          "promoCode": "",
+          "url": "https://link.amazon/B0cFNVPHy"
+        },
+        {
+          "title": "DJI Osmo Pocket Creator Combo",
+          "section": "Shopping & Gear",
+          "category": "Camera & Travel Gear",
+          "badge": "Filming Gear",
+          "buttonLabel": "Shop on Amazon",
+          "promoCode": "",
+          "url": "https://link.amazon/B09YrzbtD"
+        },
+        {
+          "title": "DJI Mic Mini 2 Wireless Microphone",
+          "section": "Shopping & Gear",
+          "category": "Camera & Travel Gear",
+          "badge": "Filming Gear",
+          "buttonLabel": "Shop on Amazon",
+          "promoCode": "",
+          "url": "https://link.amazon/B0fl4hwFa"
+        },
+        {
+          "title": "Fuse Energy UK",
+          "section": "Promotions & Codes",
+          "category": "Everyday Perks",
+          "badge": "£100 Credit",
+          "buttonLabel": "Join Fuse Energy",
+          "promoCode": "OLIVER97690",
+          "url": "https://www.fuseenergy.com/"
+        },
+        {
           "title": "Freetrade Commission-Free Investing",
           "section": "Promotions & Codes",
           "category": "Everyday Perks",
           "badge": "Free Share £3–£200",
           "buttonLabel": "Get Free Share",
-          "promoCode": "",
+          "promoCode": "OLIVER97690",
           "url": "https://magic.freetrade.io/join/oliver/238af2d9"
         },
         {
@@ -6656,7 +6944,7 @@
     },
     {
       "id": "6TDVdxpFcYM",
-      "title": "To experience this firsthand.. we join dolphins cruise at Park Hyatt Maldives 🇲🇻",
+      "title": "To experience this first-hand… we joined a dolphin cruise at Park Hyatt Maldives 🇲🇻",
       "url": "https://www.youtube.com/shorts/6TDVdxpFcYM",
       "publishedAt": "2026-12-01T00:00:24+00:00",
       "publishedDate": "2026-12-01",
@@ -6679,7 +6967,16 @@
       },
       "affiliateLinks": [
         {
-          "title": "🏨 Compare 300 personally curated luxury hotels — my first-hand /25 stay ",
+          "title": "⭐ See how Park Hyatt Maldives Hadahaa scores on StayOdds",
+          "section": "Promotions & Codes",
+          "category": "Hotels & Booking",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "",
+          "url": "https://stayodds.com/stayodds/park-hyatt-maldives/"
+        },
+        {
+          "title": "📱 StayOdds — compare nearly 4,000 luxury hotels (free)",
           "section": "Promotions & Codes",
           "category": "Hotels & Booking",
           "badge": "From Video",
@@ -6688,16 +6985,16 @@
           "url": "https://stayodds.com"
         },
         {
-          "title": "🗺️ Explore all 300 luxury resorts on our interactive World Hotel Map & S",
+          "title": "🍎 Get the free iPhone app",
           "section": "Promotions & Codes",
-          "category": "Hotels & Booking",
+          "category": "Travel & Perks",
           "badge": "From Video",
           "buttonLabel": "Open Link",
           "promoCode": "",
-          "url": "https://live.uncharteditinerary.com/hotels/"
+          "url": "https://apps.apple.com/app/id6839838086"
         },
         {
-          "title": "🎁 All Travel Deals, eSIM Discount Codes & Our Full Packing Gear",
+          "title": "🎁 All travel deals, eSIM discount codes & our full packing gear",
           "section": "Promotions & Codes",
           "category": "Travel & Perks",
           "badge": "From Video",
@@ -6713,6 +7010,33 @@
           "buttonLabel": "Get Holafly Discount",
           "promoCode": "TRIPREADY",
           "url": "https://holafly.sjv.io/Tripready"
+        },
+        {
+          "title": "Saily eSIM (by Nord Security)",
+          "section": "Promotions & Codes",
+          "category": "Travel & Perks",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "TRIPREADY",
+          "url": "https://saily.tpx.lu/bIVFTBvq"
+        },
+        {
+          "title": "Airalo Global & Regional eSIMs",
+          "section": "Promotions & Codes",
+          "category": "Travel & Perks",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "",
+          "url": "https://airalo.tpx.lu/WSdkjcJz"
+        },
+        {
+          "title": "Klook Travel Activities & Airport Transfers",
+          "section": "Promotions & Codes",
+          "category": "Travel & Perks",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "",
+          "url": "https://klook.tpx.lu/TsCmTC1L"
         },
         {
           "title": "American Express Preferred Rewards Gold (UK)",
@@ -6733,7 +7057,25 @@
           "url": "https://marriottbonvoy.currensea.co.uk/refer-a-friend?utm_source=refer-a-friend&friend-referral-code=OKM2ZH"
         },
         {
-          "title": "Insta 360 Luna Ultra Standard Kit",
+          "title": "Wise Multi-Currency Travel Card (spend abroad with no hidden FX fees)",
+          "section": "Promotions & Codes",
+          "category": "Travel & Perks",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "",
+          "url": "https://wise.com/invite/dic/oliverarrashk"
+        },
+        {
+          "title": "Full Pocket 4P vs Luna Ultra review",
+          "section": "Promotions & Codes",
+          "category": "Travel & Perks",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "",
+          "url": "https://live.uncharteditinerary.com/cameras/"
+        },
+        {
+          "title": "Insta360 Luna Ultra Standard Kit",
           "section": "Shopping & Gear",
           "category": "Camera & Travel Gear",
           "badge": "Filming Gear",
@@ -6760,7 +7102,7 @@
           "url": "https://link.amazon/B09TARLyD"
         },
         {
-          "title": "Luna Ultra Wide Angle Lens",
+          "title": "Insta360 Luna Ultra Wide Angle Lens",
           "section": "Shopping & Gear",
           "category": "Camera & Travel Gear",
           "badge": "Filming Gear",
@@ -6769,7 +7111,7 @@
           "url": "https://link.amazon/B00hjVInJ"
         },
         {
-          "title": "Luna Ultra Battery Handle",
+          "title": "Insta360 Luna Ultra Battery Handle",
           "section": "Shopping & Gear",
           "category": "Camera & Travel Gear",
           "badge": "Filming Gear",
@@ -6778,12 +7120,57 @@
           "url": "https://link.amazon/B0cxr0rKz"
         },
         {
+          "title": "DJI Osmo Pocket 4P Vlog Combo (Black)",
+          "section": "Shopping & Gear",
+          "category": "Camera & Travel Gear",
+          "badge": "Filming Gear",
+          "buttonLabel": "Shop on Amazon",
+          "promoCode": "",
+          "url": "https://link.amazon/B0i23UUah"
+        },
+        {
+          "title": "DJI Osmo Pocket 4P Vlog Combo (Pearl White)",
+          "section": "Shopping & Gear",
+          "category": "Camera & Travel Gear",
+          "badge": "Filming Gear",
+          "buttonLabel": "Shop on Amazon",
+          "promoCode": "",
+          "url": "https://link.amazon/B0cFNVPHy"
+        },
+        {
+          "title": "DJI Osmo Pocket Creator Combo",
+          "section": "Shopping & Gear",
+          "category": "Camera & Travel Gear",
+          "badge": "Filming Gear",
+          "buttonLabel": "Shop on Amazon",
+          "promoCode": "",
+          "url": "https://link.amazon/B09YrzbtD"
+        },
+        {
+          "title": "DJI Mic Mini 2 Wireless Microphone",
+          "section": "Shopping & Gear",
+          "category": "Camera & Travel Gear",
+          "badge": "Filming Gear",
+          "buttonLabel": "Shop on Amazon",
+          "promoCode": "",
+          "url": "https://link.amazon/B0fl4hwFa"
+        },
+        {
+          "title": "Fuse Energy UK",
+          "section": "Promotions & Codes",
+          "category": "Everyday Perks",
+          "badge": "£100 Credit",
+          "buttonLabel": "Join Fuse Energy",
+          "promoCode": "OLIVER97690",
+          "url": "https://www.fuseenergy.com/"
+        },
+        {
           "title": "Freetrade Commission-Free Investing",
           "section": "Promotions & Codes",
           "category": "Everyday Perks",
           "badge": "Free Share £3–£200",
           "buttonLabel": "Get Free Share",
-          "promoCode": "",
+          "promoCode": "OLIVER97690",
           "url": "https://magic.freetrade.io/join/oliver/238af2d9"
         },
         {
@@ -6808,7 +7195,7 @@
     },
     {
       "id": "eq9Kqa8Lt3M",
-      "title": "The interior of Park Hyatt’s over the water villa.. luxury meets the blue🇲🇻",
+      "title": "The interior of Park Hyatt’s overwater villa… luxury meets the blue 🇲🇻",
       "url": "https://www.youtube.com/shorts/eq9Kqa8Lt3M",
       "publishedAt": "2026-11-30T10:00:14+00:00",
       "publishedDate": "2026-11-30",
@@ -6831,7 +7218,16 @@
       },
       "affiliateLinks": [
         {
-          "title": "🏨 Compare 300 personally curated luxury hotels — my first-hand /25 stay ",
+          "title": "⭐ See how Park Hyatt Maldives Hadahaa scores on StayOdds",
+          "section": "Promotions & Codes",
+          "category": "Hotels & Booking",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "",
+          "url": "https://stayodds.com/stayodds/park-hyatt-maldives/"
+        },
+        {
+          "title": "📱 StayOdds — compare nearly 4,000 luxury hotels (free)",
           "section": "Promotions & Codes",
           "category": "Hotels & Booking",
           "badge": "From Video",
@@ -6840,16 +7236,16 @@
           "url": "https://stayodds.com"
         },
         {
-          "title": "🗺️ Explore all 300 luxury resorts on our interactive World Hotel Map & S",
+          "title": "🍎 Get the free iPhone app",
           "section": "Promotions & Codes",
-          "category": "Hotels & Booking",
+          "category": "Travel & Perks",
           "badge": "From Video",
           "buttonLabel": "Open Link",
           "promoCode": "",
-          "url": "https://live.uncharteditinerary.com/hotels/"
+          "url": "https://apps.apple.com/app/id6839838086"
         },
         {
-          "title": "🎁 All Travel Deals, eSIM Discount Codes & Our Full Packing Gear",
+          "title": "🎁 All travel deals, eSIM discount codes & our full packing gear",
           "section": "Promotions & Codes",
           "category": "Travel & Perks",
           "badge": "From Video",
@@ -6865,6 +7261,33 @@
           "buttonLabel": "Get Holafly Discount",
           "promoCode": "TRIPREADY",
           "url": "https://holafly.sjv.io/Tripready"
+        },
+        {
+          "title": "Saily eSIM (by Nord Security)",
+          "section": "Promotions & Codes",
+          "category": "Travel & Perks",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "TRIPREADY",
+          "url": "https://saily.tpx.lu/bIVFTBvq"
+        },
+        {
+          "title": "Airalo Global & Regional eSIMs",
+          "section": "Promotions & Codes",
+          "category": "Travel & Perks",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "",
+          "url": "https://airalo.tpx.lu/WSdkjcJz"
+        },
+        {
+          "title": "Klook Travel Activities & Airport Transfers",
+          "section": "Promotions & Codes",
+          "category": "Travel & Perks",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "",
+          "url": "https://klook.tpx.lu/TsCmTC1L"
         },
         {
           "title": "American Express Preferred Rewards Gold (UK)",
@@ -6885,7 +7308,25 @@
           "url": "https://marriottbonvoy.currensea.co.uk/refer-a-friend?utm_source=refer-a-friend&friend-referral-code=OKM2ZH"
         },
         {
-          "title": "Insta 360 Luna Ultra Standard Kit",
+          "title": "Wise Multi-Currency Travel Card (spend abroad with no hidden FX fees)",
+          "section": "Promotions & Codes",
+          "category": "Travel & Perks",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "",
+          "url": "https://wise.com/invite/dic/oliverarrashk"
+        },
+        {
+          "title": "Full Pocket 4P vs Luna Ultra review",
+          "section": "Promotions & Codes",
+          "category": "Travel & Perks",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "",
+          "url": "https://live.uncharteditinerary.com/cameras/"
+        },
+        {
+          "title": "Insta360 Luna Ultra Standard Kit",
           "section": "Shopping & Gear",
           "category": "Camera & Travel Gear",
           "badge": "Filming Gear",
@@ -6912,7 +7353,7 @@
           "url": "https://link.amazon/B09TARLyD"
         },
         {
-          "title": "Luna Ultra Wide Angle Lens",
+          "title": "Insta360 Luna Ultra Wide Angle Lens",
           "section": "Shopping & Gear",
           "category": "Camera & Travel Gear",
           "badge": "Filming Gear",
@@ -6921,7 +7362,7 @@
           "url": "https://link.amazon/B00hjVInJ"
         },
         {
-          "title": "Luna Ultra Battery Handle",
+          "title": "Insta360 Luna Ultra Battery Handle",
           "section": "Shopping & Gear",
           "category": "Camera & Travel Gear",
           "badge": "Filming Gear",
@@ -6930,12 +7371,57 @@
           "url": "https://link.amazon/B0cxr0rKz"
         },
         {
+          "title": "DJI Osmo Pocket 4P Vlog Combo (Black)",
+          "section": "Shopping & Gear",
+          "category": "Camera & Travel Gear",
+          "badge": "Filming Gear",
+          "buttonLabel": "Shop on Amazon",
+          "promoCode": "",
+          "url": "https://link.amazon/B0i23UUah"
+        },
+        {
+          "title": "DJI Osmo Pocket 4P Vlog Combo (Pearl White)",
+          "section": "Shopping & Gear",
+          "category": "Camera & Travel Gear",
+          "badge": "Filming Gear",
+          "buttonLabel": "Shop on Amazon",
+          "promoCode": "",
+          "url": "https://link.amazon/B0cFNVPHy"
+        },
+        {
+          "title": "DJI Osmo Pocket Creator Combo",
+          "section": "Shopping & Gear",
+          "category": "Camera & Travel Gear",
+          "badge": "Filming Gear",
+          "buttonLabel": "Shop on Amazon",
+          "promoCode": "",
+          "url": "https://link.amazon/B09YrzbtD"
+        },
+        {
+          "title": "DJI Mic Mini 2 Wireless Microphone",
+          "section": "Shopping & Gear",
+          "category": "Camera & Travel Gear",
+          "badge": "Filming Gear",
+          "buttonLabel": "Shop on Amazon",
+          "promoCode": "",
+          "url": "https://link.amazon/B0fl4hwFa"
+        },
+        {
+          "title": "Fuse Energy UK",
+          "section": "Promotions & Codes",
+          "category": "Everyday Perks",
+          "badge": "£100 Credit",
+          "buttonLabel": "Join Fuse Energy",
+          "promoCode": "OLIVER97690",
+          "url": "https://www.fuseenergy.com/"
+        },
+        {
           "title": "Freetrade Commission-Free Investing",
           "section": "Promotions & Codes",
           "category": "Everyday Perks",
           "badge": "Free Share £3–£200",
           "buttonLabel": "Get Free Share",
-          "promoCode": "",
+          "promoCode": "OLIVER97690",
           "url": "https://magic.freetrade.io/join/oliver/238af2d9"
         },
         {
@@ -6983,7 +7469,16 @@
       },
       "affiliateLinks": [
         {
-          "title": "🏨 Compare 300 personally curated luxury hotels — my first-hand /25 stay ",
+          "title": "⭐ See how Park Hyatt Maldives Hadahaa scores on StayOdds",
+          "section": "Promotions & Codes",
+          "category": "Hotels & Booking",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "",
+          "url": "https://stayodds.com/stayodds/park-hyatt-maldives/"
+        },
+        {
+          "title": "📱 StayOdds — compare nearly 4,000 luxury hotels (free)",
           "section": "Promotions & Codes",
           "category": "Hotels & Booking",
           "badge": "From Video",
@@ -6992,16 +7487,16 @@
           "url": "https://stayodds.com"
         },
         {
-          "title": "🗺️ Explore all 300 luxury resorts on our interactive World Hotel Map & S",
+          "title": "🍎 Get the free iPhone app",
           "section": "Promotions & Codes",
-          "category": "Hotels & Booking",
+          "category": "Travel & Perks",
           "badge": "From Video",
           "buttonLabel": "Open Link",
           "promoCode": "",
-          "url": "https://live.uncharteditinerary.com/hotels/"
+          "url": "https://apps.apple.com/app/id6839838086"
         },
         {
-          "title": "🎁 All Travel Deals, eSIM Discount Codes & Our Full Packing Gear",
+          "title": "🎁 All travel deals, eSIM discount codes & our full packing gear",
           "section": "Promotions & Codes",
           "category": "Travel & Perks",
           "badge": "From Video",
@@ -7017,6 +7512,33 @@
           "buttonLabel": "Get Holafly Discount",
           "promoCode": "TRIPREADY",
           "url": "https://holafly.sjv.io/Tripready"
+        },
+        {
+          "title": "Saily eSIM (by Nord Security)",
+          "section": "Promotions & Codes",
+          "category": "Travel & Perks",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "TRIPREADY",
+          "url": "https://saily.tpx.lu/bIVFTBvq"
+        },
+        {
+          "title": "Airalo Global & Regional eSIMs",
+          "section": "Promotions & Codes",
+          "category": "Travel & Perks",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "",
+          "url": "https://airalo.tpx.lu/WSdkjcJz"
+        },
+        {
+          "title": "Klook Travel Activities & Airport Transfers",
+          "section": "Promotions & Codes",
+          "category": "Travel & Perks",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "",
+          "url": "https://klook.tpx.lu/TsCmTC1L"
         },
         {
           "title": "American Express Preferred Rewards Gold (UK)",
@@ -7037,7 +7559,25 @@
           "url": "https://marriottbonvoy.currensea.co.uk/refer-a-friend?utm_source=refer-a-friend&friend-referral-code=OKM2ZH"
         },
         {
-          "title": "Insta 360 Luna Ultra Standard Kit",
+          "title": "Wise Multi-Currency Travel Card (spend abroad with no hidden FX fees)",
+          "section": "Promotions & Codes",
+          "category": "Travel & Perks",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "",
+          "url": "https://wise.com/invite/dic/oliverarrashk"
+        },
+        {
+          "title": "Full Pocket 4P vs Luna Ultra review",
+          "section": "Promotions & Codes",
+          "category": "Travel & Perks",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "",
+          "url": "https://live.uncharteditinerary.com/cameras/"
+        },
+        {
+          "title": "Insta360 Luna Ultra Standard Kit",
           "section": "Shopping & Gear",
           "category": "Camera & Travel Gear",
           "badge": "Filming Gear",
@@ -7064,7 +7604,7 @@
           "url": "https://link.amazon/B09TARLyD"
         },
         {
-          "title": "Luna Ultra Wide Angle Lens",
+          "title": "Insta360 Luna Ultra Wide Angle Lens",
           "section": "Shopping & Gear",
           "category": "Camera & Travel Gear",
           "badge": "Filming Gear",
@@ -7073,7 +7613,7 @@
           "url": "https://link.amazon/B00hjVInJ"
         },
         {
-          "title": "Luna Ultra Battery Handle",
+          "title": "Insta360 Luna Ultra Battery Handle",
           "section": "Shopping & Gear",
           "category": "Camera & Travel Gear",
           "badge": "Filming Gear",
@@ -7082,12 +7622,57 @@
           "url": "https://link.amazon/B0cxr0rKz"
         },
         {
+          "title": "DJI Osmo Pocket 4P Vlog Combo (Black)",
+          "section": "Shopping & Gear",
+          "category": "Camera & Travel Gear",
+          "badge": "Filming Gear",
+          "buttonLabel": "Shop on Amazon",
+          "promoCode": "",
+          "url": "https://link.amazon/B0i23UUah"
+        },
+        {
+          "title": "DJI Osmo Pocket 4P Vlog Combo (Pearl White)",
+          "section": "Shopping & Gear",
+          "category": "Camera & Travel Gear",
+          "badge": "Filming Gear",
+          "buttonLabel": "Shop on Amazon",
+          "promoCode": "",
+          "url": "https://link.amazon/B0cFNVPHy"
+        },
+        {
+          "title": "DJI Osmo Pocket Creator Combo",
+          "section": "Shopping & Gear",
+          "category": "Camera & Travel Gear",
+          "badge": "Filming Gear",
+          "buttonLabel": "Shop on Amazon",
+          "promoCode": "",
+          "url": "https://link.amazon/B09YrzbtD"
+        },
+        {
+          "title": "DJI Mic Mini 2 Wireless Microphone",
+          "section": "Shopping & Gear",
+          "category": "Camera & Travel Gear",
+          "badge": "Filming Gear",
+          "buttonLabel": "Shop on Amazon",
+          "promoCode": "",
+          "url": "https://link.amazon/B0fl4hwFa"
+        },
+        {
+          "title": "Fuse Energy UK",
+          "section": "Promotions & Codes",
+          "category": "Everyday Perks",
+          "badge": "£100 Credit",
+          "buttonLabel": "Join Fuse Energy",
+          "promoCode": "OLIVER97690",
+          "url": "https://www.fuseenergy.com/"
+        },
+        {
           "title": "Freetrade Commission-Free Investing",
           "section": "Promotions & Codes",
           "category": "Everyday Perks",
           "badge": "Free Share £3–£200",
           "buttonLabel": "Get Free Share",
-          "promoCode": "",
+          "promoCode": "OLIVER97690",
           "url": "https://magic.freetrade.io/join/oliver/238af2d9"
         },
         {
@@ -7135,7 +7720,16 @@
       },
       "affiliateLinks": [
         {
-          "title": "🏨 Compare 300 personally curated luxury hotels — my first-hand /25 stay ",
+          "title": "⭐ The best luxury hotels in the Maldives, scored on StayOdds",
+          "section": "Promotions & Codes",
+          "category": "Hotels & Booking",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "",
+          "url": "https://stayodds.com/destinations/maldives/"
+        },
+        {
+          "title": "📱 StayOdds — compare nearly 4,000 luxury hotels (free)",
           "section": "Promotions & Codes",
           "category": "Hotels & Booking",
           "badge": "From Video",
@@ -7144,16 +7738,16 @@
           "url": "https://stayodds.com"
         },
         {
-          "title": "🗺️ Explore all 300 luxury resorts on our interactive World Hotel Map & S",
+          "title": "🍎 Get the free iPhone app",
           "section": "Promotions & Codes",
-          "category": "Hotels & Booking",
+          "category": "Travel & Perks",
           "badge": "From Video",
           "buttonLabel": "Open Link",
           "promoCode": "",
-          "url": "https://live.uncharteditinerary.com/hotels/"
+          "url": "https://apps.apple.com/app/id6839838086"
         },
         {
-          "title": "🎁 All Travel Deals, eSIM Discount Codes & Our Full Packing Gear",
+          "title": "🎁 All travel deals, eSIM discount codes & our full packing gear",
           "section": "Promotions & Codes",
           "category": "Travel & Perks",
           "badge": "From Video",
@@ -7169,6 +7763,33 @@
           "buttonLabel": "Get Holafly Discount",
           "promoCode": "TRIPREADY",
           "url": "https://holafly.sjv.io/Tripready"
+        },
+        {
+          "title": "Saily eSIM (by Nord Security)",
+          "section": "Promotions & Codes",
+          "category": "Travel & Perks",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "TRIPREADY",
+          "url": "https://saily.tpx.lu/bIVFTBvq"
+        },
+        {
+          "title": "Airalo Global & Regional eSIMs",
+          "section": "Promotions & Codes",
+          "category": "Travel & Perks",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "",
+          "url": "https://airalo.tpx.lu/WSdkjcJz"
+        },
+        {
+          "title": "Klook Travel Activities & Airport Transfers",
+          "section": "Promotions & Codes",
+          "category": "Travel & Perks",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "",
+          "url": "https://klook.tpx.lu/TsCmTC1L"
         },
         {
           "title": "American Express Preferred Rewards Gold (UK)",
@@ -7189,7 +7810,25 @@
           "url": "https://marriottbonvoy.currensea.co.uk/refer-a-friend?utm_source=refer-a-friend&friend-referral-code=OKM2ZH"
         },
         {
-          "title": "Insta 360 Luna Ultra Standard Kit",
+          "title": "Wise Multi-Currency Travel Card (spend abroad with no hidden FX fees)",
+          "section": "Promotions & Codes",
+          "category": "Travel & Perks",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "",
+          "url": "https://wise.com/invite/dic/oliverarrashk"
+        },
+        {
+          "title": "Full Pocket 4P vs Luna Ultra review",
+          "section": "Promotions & Codes",
+          "category": "Travel & Perks",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "",
+          "url": "https://live.uncharteditinerary.com/cameras/"
+        },
+        {
+          "title": "Insta360 Luna Ultra Standard Kit",
           "section": "Shopping & Gear",
           "category": "Camera & Travel Gear",
           "badge": "Filming Gear",
@@ -7216,7 +7855,7 @@
           "url": "https://link.amazon/B09TARLyD"
         },
         {
-          "title": "Luna Ultra Wide Angle Lens",
+          "title": "Insta360 Luna Ultra Wide Angle Lens",
           "section": "Shopping & Gear",
           "category": "Camera & Travel Gear",
           "badge": "Filming Gear",
@@ -7225,7 +7864,7 @@
           "url": "https://link.amazon/B00hjVInJ"
         },
         {
-          "title": "Luna Ultra Battery Handle",
+          "title": "Insta360 Luna Ultra Battery Handle",
           "section": "Shopping & Gear",
           "category": "Camera & Travel Gear",
           "badge": "Filming Gear",
@@ -7234,12 +7873,57 @@
           "url": "https://link.amazon/B0cxr0rKz"
         },
         {
+          "title": "DJI Osmo Pocket 4P Vlog Combo (Black)",
+          "section": "Shopping & Gear",
+          "category": "Camera & Travel Gear",
+          "badge": "Filming Gear",
+          "buttonLabel": "Shop on Amazon",
+          "promoCode": "",
+          "url": "https://link.amazon/B0i23UUah"
+        },
+        {
+          "title": "DJI Osmo Pocket 4P Vlog Combo (Pearl White)",
+          "section": "Shopping & Gear",
+          "category": "Camera & Travel Gear",
+          "badge": "Filming Gear",
+          "buttonLabel": "Shop on Amazon",
+          "promoCode": "",
+          "url": "https://link.amazon/B0cFNVPHy"
+        },
+        {
+          "title": "DJI Osmo Pocket Creator Combo",
+          "section": "Shopping & Gear",
+          "category": "Camera & Travel Gear",
+          "badge": "Filming Gear",
+          "buttonLabel": "Shop on Amazon",
+          "promoCode": "",
+          "url": "https://link.amazon/B09YrzbtD"
+        },
+        {
+          "title": "DJI Mic Mini 2 Wireless Microphone",
+          "section": "Shopping & Gear",
+          "category": "Camera & Travel Gear",
+          "badge": "Filming Gear",
+          "buttonLabel": "Shop on Amazon",
+          "promoCode": "",
+          "url": "https://link.amazon/B0fl4hwFa"
+        },
+        {
+          "title": "Fuse Energy UK",
+          "section": "Promotions & Codes",
+          "category": "Everyday Perks",
+          "badge": "£100 Credit",
+          "buttonLabel": "Join Fuse Energy",
+          "promoCode": "OLIVER97690",
+          "url": "https://www.fuseenergy.com/"
+        },
+        {
           "title": "Freetrade Commission-Free Investing",
           "section": "Promotions & Codes",
           "category": "Everyday Perks",
           "badge": "Free Share £3–£200",
           "buttonLabel": "Get Free Share",
-          "promoCode": "",
+          "promoCode": "OLIVER97690",
           "url": "https://magic.freetrade.io/join/oliver/238af2d9"
         },
         {
@@ -7264,7 +7948,7 @@
     },
     {
       "id": "7r_Mpj4IetQ",
-      "title": "Who says local islands of Maldives are boring.. Stones hotel in Dhiffushi ❤️",
+      "title": "Who says local islands in the Maldives are boring? The Stones Hotel in Dhiffushi ❤️",
       "url": "https://www.youtube.com/shorts/7r_Mpj4IetQ",
       "publishedAt": "2026-11-27T10:00:00+00:00",
       "publishedDate": "2026-11-27",
@@ -7287,7 +7971,16 @@
       },
       "affiliateLinks": [
         {
-          "title": "🏨 Compare 300 personally curated luxury hotels — my first-hand /25 stay ",
+          "title": "⭐ The best luxury hotels in the Maldives, scored on StayOdds",
+          "section": "Promotions & Codes",
+          "category": "Hotels & Booking",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "",
+          "url": "https://stayodds.com/destinations/maldives/"
+        },
+        {
+          "title": "📱 StayOdds — compare nearly 4,000 luxury hotels (free)",
           "section": "Promotions & Codes",
           "category": "Hotels & Booking",
           "badge": "From Video",
@@ -7296,16 +7989,16 @@
           "url": "https://stayodds.com"
         },
         {
-          "title": "🗺️ Explore all 300 luxury resorts on our interactive World Hotel Map & S",
+          "title": "🍎 Get the free iPhone app",
           "section": "Promotions & Codes",
-          "category": "Hotels & Booking",
+          "category": "Travel & Perks",
           "badge": "From Video",
           "buttonLabel": "Open Link",
           "promoCode": "",
-          "url": "https://live.uncharteditinerary.com/hotels/"
+          "url": "https://apps.apple.com/app/id6839838086"
         },
         {
-          "title": "🎁 All Travel Deals, eSIM Discount Codes & Our Full Packing Gear",
+          "title": "🎁 All travel deals, eSIM discount codes & our full packing gear",
           "section": "Promotions & Codes",
           "category": "Travel & Perks",
           "badge": "From Video",
@@ -7321,6 +8014,33 @@
           "buttonLabel": "Get Holafly Discount",
           "promoCode": "TRIPREADY",
           "url": "https://holafly.sjv.io/Tripready"
+        },
+        {
+          "title": "Saily eSIM (by Nord Security)",
+          "section": "Promotions & Codes",
+          "category": "Travel & Perks",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "TRIPREADY",
+          "url": "https://saily.tpx.lu/bIVFTBvq"
+        },
+        {
+          "title": "Airalo Global & Regional eSIMs",
+          "section": "Promotions & Codes",
+          "category": "Travel & Perks",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "",
+          "url": "https://airalo.tpx.lu/WSdkjcJz"
+        },
+        {
+          "title": "Klook Travel Activities & Airport Transfers",
+          "section": "Promotions & Codes",
+          "category": "Travel & Perks",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "",
+          "url": "https://klook.tpx.lu/TsCmTC1L"
         },
         {
           "title": "American Express Preferred Rewards Gold (UK)",
@@ -7341,7 +8061,25 @@
           "url": "https://marriottbonvoy.currensea.co.uk/refer-a-friend?utm_source=refer-a-friend&friend-referral-code=OKM2ZH"
         },
         {
-          "title": "Insta 360 Luna Ultra Standard Kit",
+          "title": "Wise Multi-Currency Travel Card (spend abroad with no hidden FX fees)",
+          "section": "Promotions & Codes",
+          "category": "Travel & Perks",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "",
+          "url": "https://wise.com/invite/dic/oliverarrashk"
+        },
+        {
+          "title": "Full Pocket 4P vs Luna Ultra review",
+          "section": "Promotions & Codes",
+          "category": "Travel & Perks",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "",
+          "url": "https://live.uncharteditinerary.com/cameras/"
+        },
+        {
+          "title": "Insta360 Luna Ultra Standard Kit",
           "section": "Shopping & Gear",
           "category": "Camera & Travel Gear",
           "badge": "Filming Gear",
@@ -7368,7 +8106,7 @@
           "url": "https://link.amazon/B09TARLyD"
         },
         {
-          "title": "Luna Ultra Wide Angle Lens",
+          "title": "Insta360 Luna Ultra Wide Angle Lens",
           "section": "Shopping & Gear",
           "category": "Camera & Travel Gear",
           "badge": "Filming Gear",
@@ -7377,7 +8115,7 @@
           "url": "https://link.amazon/B00hjVInJ"
         },
         {
-          "title": "Luna Ultra Battery Handle",
+          "title": "Insta360 Luna Ultra Battery Handle",
           "section": "Shopping & Gear",
           "category": "Camera & Travel Gear",
           "badge": "Filming Gear",
@@ -7386,12 +8124,57 @@
           "url": "https://link.amazon/B0cxr0rKz"
         },
         {
+          "title": "DJI Osmo Pocket 4P Vlog Combo (Black)",
+          "section": "Shopping & Gear",
+          "category": "Camera & Travel Gear",
+          "badge": "Filming Gear",
+          "buttonLabel": "Shop on Amazon",
+          "promoCode": "",
+          "url": "https://link.amazon/B0i23UUah"
+        },
+        {
+          "title": "DJI Osmo Pocket 4P Vlog Combo (Pearl White)",
+          "section": "Shopping & Gear",
+          "category": "Camera & Travel Gear",
+          "badge": "Filming Gear",
+          "buttonLabel": "Shop on Amazon",
+          "promoCode": "",
+          "url": "https://link.amazon/B0cFNVPHy"
+        },
+        {
+          "title": "DJI Osmo Pocket Creator Combo",
+          "section": "Shopping & Gear",
+          "category": "Camera & Travel Gear",
+          "badge": "Filming Gear",
+          "buttonLabel": "Shop on Amazon",
+          "promoCode": "",
+          "url": "https://link.amazon/B09YrzbtD"
+        },
+        {
+          "title": "DJI Mic Mini 2 Wireless Microphone",
+          "section": "Shopping & Gear",
+          "category": "Camera & Travel Gear",
+          "badge": "Filming Gear",
+          "buttonLabel": "Shop on Amazon",
+          "promoCode": "",
+          "url": "https://link.amazon/B0fl4hwFa"
+        },
+        {
+          "title": "Fuse Energy UK",
+          "section": "Promotions & Codes",
+          "category": "Everyday Perks",
+          "badge": "£100 Credit",
+          "buttonLabel": "Join Fuse Energy",
+          "promoCode": "OLIVER97690",
+          "url": "https://www.fuseenergy.com/"
+        },
+        {
           "title": "Freetrade Commission-Free Investing",
           "section": "Promotions & Codes",
           "category": "Everyday Perks",
           "badge": "Free Share £3–£200",
           "buttonLabel": "Get Free Share",
-          "promoCode": "",
+          "promoCode": "OLIVER97690",
           "url": "https://magic.freetrade.io/join/oliver/238af2d9"
         },
         {
@@ -7439,7 +8222,16 @@
       },
       "affiliateLinks": [
         {
-          "title": "🏨 Compare 300 personally curated luxury hotels — my first-hand /25 stay ",
+          "title": "⭐ The best luxury hotels in the Maldives, scored on StayOdds",
+          "section": "Promotions & Codes",
+          "category": "Hotels & Booking",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "",
+          "url": "https://stayodds.com/destinations/maldives/"
+        },
+        {
+          "title": "📱 StayOdds — compare nearly 4,000 luxury hotels (free)",
           "section": "Promotions & Codes",
           "category": "Hotels & Booking",
           "badge": "From Video",
@@ -7448,16 +8240,16 @@
           "url": "https://stayodds.com"
         },
         {
-          "title": "🗺️ Explore all 300 luxury resorts on our interactive World Hotel Map & S",
+          "title": "🍎 Get the free iPhone app",
           "section": "Promotions & Codes",
-          "category": "Hotels & Booking",
+          "category": "Travel & Perks",
           "badge": "From Video",
           "buttonLabel": "Open Link",
           "promoCode": "",
-          "url": "https://live.uncharteditinerary.com/hotels/"
+          "url": "https://apps.apple.com/app/id6839838086"
         },
         {
-          "title": "🎁 All Travel Deals, eSIM Discount Codes & Our Full Packing Gear",
+          "title": "🎁 All travel deals, eSIM discount codes & our full packing gear",
           "section": "Promotions & Codes",
           "category": "Travel & Perks",
           "badge": "From Video",
@@ -7473,6 +8265,33 @@
           "buttonLabel": "Get Holafly Discount",
           "promoCode": "TRIPREADY",
           "url": "https://holafly.sjv.io/Tripready"
+        },
+        {
+          "title": "Saily eSIM (by Nord Security)",
+          "section": "Promotions & Codes",
+          "category": "Travel & Perks",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "TRIPREADY",
+          "url": "https://saily.tpx.lu/bIVFTBvq"
+        },
+        {
+          "title": "Airalo Global & Regional eSIMs",
+          "section": "Promotions & Codes",
+          "category": "Travel & Perks",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "",
+          "url": "https://airalo.tpx.lu/WSdkjcJz"
+        },
+        {
+          "title": "Klook Travel Activities & Airport Transfers",
+          "section": "Promotions & Codes",
+          "category": "Travel & Perks",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "",
+          "url": "https://klook.tpx.lu/TsCmTC1L"
         },
         {
           "title": "American Express Preferred Rewards Gold (UK)",
@@ -7493,7 +8312,25 @@
           "url": "https://marriottbonvoy.currensea.co.uk/refer-a-friend?utm_source=refer-a-friend&friend-referral-code=OKM2ZH"
         },
         {
-          "title": "Insta 360 Luna Ultra Standard Kit",
+          "title": "Wise Multi-Currency Travel Card (spend abroad with no hidden FX fees)",
+          "section": "Promotions & Codes",
+          "category": "Travel & Perks",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "",
+          "url": "https://wise.com/invite/dic/oliverarrashk"
+        },
+        {
+          "title": "Full Pocket 4P vs Luna Ultra review",
+          "section": "Promotions & Codes",
+          "category": "Travel & Perks",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "",
+          "url": "https://live.uncharteditinerary.com/cameras/"
+        },
+        {
+          "title": "Insta360 Luna Ultra Standard Kit",
           "section": "Shopping & Gear",
           "category": "Camera & Travel Gear",
           "badge": "Filming Gear",
@@ -7520,7 +8357,7 @@
           "url": "https://link.amazon/B09TARLyD"
         },
         {
-          "title": "Luna Ultra Wide Angle Lens",
+          "title": "Insta360 Luna Ultra Wide Angle Lens",
           "section": "Shopping & Gear",
           "category": "Camera & Travel Gear",
           "badge": "Filming Gear",
@@ -7529,7 +8366,7 @@
           "url": "https://link.amazon/B00hjVInJ"
         },
         {
-          "title": "Luna Ultra Battery Handle",
+          "title": "Insta360 Luna Ultra Battery Handle",
           "section": "Shopping & Gear",
           "category": "Camera & Travel Gear",
           "badge": "Filming Gear",
@@ -7538,12 +8375,57 @@
           "url": "https://link.amazon/B0cxr0rKz"
         },
         {
+          "title": "DJI Osmo Pocket 4P Vlog Combo (Black)",
+          "section": "Shopping & Gear",
+          "category": "Camera & Travel Gear",
+          "badge": "Filming Gear",
+          "buttonLabel": "Shop on Amazon",
+          "promoCode": "",
+          "url": "https://link.amazon/B0i23UUah"
+        },
+        {
+          "title": "DJI Osmo Pocket 4P Vlog Combo (Pearl White)",
+          "section": "Shopping & Gear",
+          "category": "Camera & Travel Gear",
+          "badge": "Filming Gear",
+          "buttonLabel": "Shop on Amazon",
+          "promoCode": "",
+          "url": "https://link.amazon/B0cFNVPHy"
+        },
+        {
+          "title": "DJI Osmo Pocket Creator Combo",
+          "section": "Shopping & Gear",
+          "category": "Camera & Travel Gear",
+          "badge": "Filming Gear",
+          "buttonLabel": "Shop on Amazon",
+          "promoCode": "",
+          "url": "https://link.amazon/B09YrzbtD"
+        },
+        {
+          "title": "DJI Mic Mini 2 Wireless Microphone",
+          "section": "Shopping & Gear",
+          "category": "Camera & Travel Gear",
+          "badge": "Filming Gear",
+          "buttonLabel": "Shop on Amazon",
+          "promoCode": "",
+          "url": "https://link.amazon/B0fl4hwFa"
+        },
+        {
+          "title": "Fuse Energy UK",
+          "section": "Promotions & Codes",
+          "category": "Everyday Perks",
+          "badge": "£100 Credit",
+          "buttonLabel": "Join Fuse Energy",
+          "promoCode": "OLIVER97690",
+          "url": "https://www.fuseenergy.com/"
+        },
+        {
           "title": "Freetrade Commission-Free Investing",
           "section": "Promotions & Codes",
           "category": "Everyday Perks",
           "badge": "Free Share £3–£200",
           "buttonLabel": "Get Free Share",
-          "promoCode": "",
+          "promoCode": "OLIVER97690",
           "url": "https://magic.freetrade.io/join/oliver/238af2d9"
         },
         {
@@ -7568,7 +8450,7 @@
     },
     {
       "id": "ox6Qx7py-_E",
-      "title": "Dhiffushi.. A local island in Maldives 🇲🇻",
+      "title": "Dhiffushi… a local island in the Maldives 🇲🇻",
       "url": "https://www.youtube.com/shorts/ox6Qx7py-_E",
       "publishedAt": "2026-11-25T10:00:38+00:00",
       "publishedDate": "2026-11-25",
@@ -7591,7 +8473,16 @@
       },
       "affiliateLinks": [
         {
-          "title": "🏨 Compare 300 personally curated luxury hotels — my first-hand /25 stay ",
+          "title": "⭐ The best luxury hotels in the Maldives, scored on StayOdds",
+          "section": "Promotions & Codes",
+          "category": "Hotels & Booking",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "",
+          "url": "https://stayodds.com/destinations/maldives/"
+        },
+        {
+          "title": "📱 StayOdds — compare nearly 4,000 luxury hotels (free)",
           "section": "Promotions & Codes",
           "category": "Hotels & Booking",
           "badge": "From Video",
@@ -7600,16 +8491,16 @@
           "url": "https://stayodds.com"
         },
         {
-          "title": "🗺️ Explore all 300 luxury resorts on our interactive World Hotel Map & S",
+          "title": "🍎 Get the free iPhone app",
           "section": "Promotions & Codes",
-          "category": "Hotels & Booking",
+          "category": "Travel & Perks",
           "badge": "From Video",
           "buttonLabel": "Open Link",
           "promoCode": "",
-          "url": "https://live.uncharteditinerary.com/hotels/"
+          "url": "https://apps.apple.com/app/id6839838086"
         },
         {
-          "title": "🎁 All Travel Deals, eSIM Discount Codes & Our Full Packing Gear",
+          "title": "🎁 All travel deals, eSIM discount codes & our full packing gear",
           "section": "Promotions & Codes",
           "category": "Travel & Perks",
           "badge": "From Video",
@@ -7625,6 +8516,33 @@
           "buttonLabel": "Get Holafly Discount",
           "promoCode": "TRIPREADY",
           "url": "https://holafly.sjv.io/Tripready"
+        },
+        {
+          "title": "Saily eSIM (by Nord Security)",
+          "section": "Promotions & Codes",
+          "category": "Travel & Perks",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "TRIPREADY",
+          "url": "https://saily.tpx.lu/bIVFTBvq"
+        },
+        {
+          "title": "Airalo Global & Regional eSIMs",
+          "section": "Promotions & Codes",
+          "category": "Travel & Perks",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "",
+          "url": "https://airalo.tpx.lu/WSdkjcJz"
+        },
+        {
+          "title": "Klook Travel Activities & Airport Transfers",
+          "section": "Promotions & Codes",
+          "category": "Travel & Perks",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "",
+          "url": "https://klook.tpx.lu/TsCmTC1L"
         },
         {
           "title": "American Express Preferred Rewards Gold (UK)",
@@ -7645,7 +8563,25 @@
           "url": "https://marriottbonvoy.currensea.co.uk/refer-a-friend?utm_source=refer-a-friend&friend-referral-code=OKM2ZH"
         },
         {
-          "title": "Insta 360 Luna Ultra Standard Kit",
+          "title": "Wise Multi-Currency Travel Card (spend abroad with no hidden FX fees)",
+          "section": "Promotions & Codes",
+          "category": "Travel & Perks",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "",
+          "url": "https://wise.com/invite/dic/oliverarrashk"
+        },
+        {
+          "title": "Full Pocket 4P vs Luna Ultra review",
+          "section": "Promotions & Codes",
+          "category": "Travel & Perks",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "",
+          "url": "https://live.uncharteditinerary.com/cameras/"
+        },
+        {
+          "title": "Insta360 Luna Ultra Standard Kit",
           "section": "Shopping & Gear",
           "category": "Camera & Travel Gear",
           "badge": "Filming Gear",
@@ -7672,7 +8608,7 @@
           "url": "https://link.amazon/B09TARLyD"
         },
         {
-          "title": "Luna Ultra Wide Angle Lens",
+          "title": "Insta360 Luna Ultra Wide Angle Lens",
           "section": "Shopping & Gear",
           "category": "Camera & Travel Gear",
           "badge": "Filming Gear",
@@ -7681,7 +8617,7 @@
           "url": "https://link.amazon/B00hjVInJ"
         },
         {
-          "title": "Luna Ultra Battery Handle",
+          "title": "Insta360 Luna Ultra Battery Handle",
           "section": "Shopping & Gear",
           "category": "Camera & Travel Gear",
           "badge": "Filming Gear",
@@ -7690,12 +8626,57 @@
           "url": "https://link.amazon/B0cxr0rKz"
         },
         {
+          "title": "DJI Osmo Pocket 4P Vlog Combo (Black)",
+          "section": "Shopping & Gear",
+          "category": "Camera & Travel Gear",
+          "badge": "Filming Gear",
+          "buttonLabel": "Shop on Amazon",
+          "promoCode": "",
+          "url": "https://link.amazon/B0i23UUah"
+        },
+        {
+          "title": "DJI Osmo Pocket 4P Vlog Combo (Pearl White)",
+          "section": "Shopping & Gear",
+          "category": "Camera & Travel Gear",
+          "badge": "Filming Gear",
+          "buttonLabel": "Shop on Amazon",
+          "promoCode": "",
+          "url": "https://link.amazon/B0cFNVPHy"
+        },
+        {
+          "title": "DJI Osmo Pocket Creator Combo",
+          "section": "Shopping & Gear",
+          "category": "Camera & Travel Gear",
+          "badge": "Filming Gear",
+          "buttonLabel": "Shop on Amazon",
+          "promoCode": "",
+          "url": "https://link.amazon/B09YrzbtD"
+        },
+        {
+          "title": "DJI Mic Mini 2 Wireless Microphone",
+          "section": "Shopping & Gear",
+          "category": "Camera & Travel Gear",
+          "badge": "Filming Gear",
+          "buttonLabel": "Shop on Amazon",
+          "promoCode": "",
+          "url": "https://link.amazon/B0fl4hwFa"
+        },
+        {
+          "title": "Fuse Energy UK",
+          "section": "Promotions & Codes",
+          "category": "Everyday Perks",
+          "badge": "£100 Credit",
+          "buttonLabel": "Join Fuse Energy",
+          "promoCode": "OLIVER97690",
+          "url": "https://www.fuseenergy.com/"
+        },
+        {
           "title": "Freetrade Commission-Free Investing",
           "section": "Promotions & Codes",
           "category": "Everyday Perks",
           "badge": "Free Share £3–£200",
           "buttonLabel": "Get Free Share",
-          "promoCode": "",
+          "promoCode": "OLIVER97690",
           "url": "https://magic.freetrade.io/join/oliver/238af2d9"
         },
         {
