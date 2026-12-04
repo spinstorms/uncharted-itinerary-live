@@ -497,3 +497,17 @@ Nothing paid (Tripadvisor, Google ratings) runs on a schedule. Those run only wh
 2. Trip Planner "Avg StayOdds" was averaging guest ratings only (Maldives starter showed 100%). `build_stayodds_site.py` now writes each hotel's real `stayOdds` (= `compute_stayodds_py().greatStayOdds`, same as the hotel page) into `data/stayodds-index.json`; `assets/stayodds-trips.js` `oddsFor()` uses it first (falls back to the old value until the next sync writes the field). Script tag bumped to `stayodds-trips.js?v=6`. The app (`TripHome.tsx`, `computeStayOdds`) already used the real score — no app change.
 3. World Map region bubbles (Europe, Americas…) looked empty on first paint (lazy-loaded). `assets/hotels.js` region thumbs now `loading="eager"`; `hotels.js?v=51`. App map has no equivalent issue.
 - Left: the `stayOdds` field appears after the next `sync-and-deploy.yml` run (needs Supabase secrets).
+
+## 4 Dec 2026, 05:00 — overnight browser ratings run (Oliver's built-in browser)
+- Rules: browser pages only, slow (20–30 s per Google search), no CAPTCHA (none hit since the early fast run), no Tripadvisor API.
+- Tripadvisor added for 99 hotels that had none (filmed hotels first, then Google-only hotels by popularity) via Google's
+  Tripadvisor result line (URL + rating + review count), written into data/tripadvisor.json (`source: browser ...`), so the
+  pipeline blends them into the guest score. Tiny wrong sub-listings replaced (e.g. "W Residences Algarve" 12 reviews).
+  Skipped on purpose: MGM Grand and Bayerischer Hof (count looked partial), Courtyard Chiang Mai (Google gave Chiang Mai Marriott).
+- Google wrong-place matches removed (google_place_id null): Bergergut (restaurant), Yanbai Villa, Cascioni (Gallicantu),
+  COMO Maalifushi (the island), L'Ovella Negra (a bar). Correct listings still need a Places re-match: Bergergut "Boutique Hotel
+  BERGERGUT" 4.8/931 (Maps CID 0x47737bf89697d6eb:0x5a1c1fa489946d38), Cascioni 4.8/98, COMO Maalifushi 4.8/232.
+  A new lookup workflow + running Places from the browser were blocked by the session's safety check — needs Oliver/main session.
+- Running tally at the top of data/browser-rating-check.json.
+- Resume: scripts/browser/ta/README.md; next index in ta-todo.json is 139 (of 1151). Extra review sites
+  (data/browser-extra-sources.json) and the remaining ~48 photo hotels not started in this run.
