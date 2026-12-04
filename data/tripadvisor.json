@@ -3480,15 +3480,16 @@
    "fetched": "2026-11-25"
   },
   "baros-maldives": {
-   "locationId": 27649227,
-   "name": "Baros Maldives",
-   "rating": 5.0,
-   "reviewCount": 5,
+   "locationId": 316882,
+   "name": "BAROS MALDIVES",
+   "rating": 4.9,
+   "reviewCount": 5710,
    "ranking": null,
    "awards": [],
-   "url": "https://www.tripadvisor.com/Hotel_Review-g2104233-d27649227-Reviews-Baros_Maldives-Baros_Island_North_Male_Atoll.html?m=70260",
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g2104233-d316882-Reviews-Baros_Maldives-Baros_Island.html",
    "status": "OPEN",
-   "fetched": "2026-11-29"
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "barracuda-hotel-villas": {
    "locationId": 20034963,
@@ -4315,6 +4316,30 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g188080-d1232785-Reviews-Boutique_Hotel_Glacier-Grindelwald_Jungfrau_Region.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-01"
+  },
+  "boutique-hotel-matthiol": {
+   "locationId": 1675656,
+   "name": "HOTEL MATTHIOL",
+   "rating": 4.6,
+   "reviewCount": 255,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g188098-d1675656-Reviews-Hotel_Matthiol-Zermatt_Canton_of_Valais_Swiss_Alps.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "boutique-hotel-posada-terra-santa": {
+   "locationId": 6479649,
+   "name": "POSADA TERRA SANTA",
+   "rating": 4.9,
+   "reviewCount": 1978,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g187463-d6479649-Reviews-Posada_Terra_Santa-Palma_de_Mallorca_Majorca_Balearic_Islands.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "boutique-hotel-stresa": {
    "locationId": 26518616,
@@ -6301,6 +6326,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g1572266-d254887-Reviews-Chateau_de_Mercues-Mercues_Cahors.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-01"
+  },
+  "chateau-de-montcaud": {
+   "locationId": 14193435,
+   "name": "CHATEAU DE MONTCAUD",
+   "rating": 4.7,
+   "reviewCount": 105,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g1080072-d14193435-Reviews-Chateau_de_Montcaud-Sabran_Gard_Occitanie.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "chateau-de-theoule": {
    "locationId": 27430118,
@@ -8924,6 +8961,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "el-nido-resorts-lagen-island": {
+   "locationId": 478032,
+   "name": "LAGEN, EL NIDO",
+   "rating": 4.7,
+   "reviewCount": 1306,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g294256-d478032-Reviews-Lagen_El_Nido-El_Nido_Palawan_Island_Palawan_Province_Mimaropa.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "el-nido-resorts-pangulasian-island": {
    "locationId": 3607812,
    "name": "El Nido Resorts Pangulasian Island",
@@ -9236,6 +9285,18 @@
    "ranking": null,
    "awards": [],
    "url": "https://www.tripadvisor.co.uk/Hotel_Review-g293734-d1053100-Reviews-Es_Saadi_Marrakech_Resort_Palace-Marrakech_Marrakech_Safi.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "esencia-riviera-maya": {
+   "locationId": 528240,
+   "name": "HOTEL ESENCIA",
+   "rating": 4.9,
+   "reviewCount": 334,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g150812-d528240-Reviews-Hotel_Esencia-Playa_del_Carmen_Yucatan_Peninsula.html",
    "status": "OPEN",
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
@@ -19724,6 +19785,18 @@
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
   },
+  "le-prieure": {
+   "locationId": 233421,
+   "name": "LE PRIEURE",
+   "rating": 4.4,
+   "reviewCount": 764,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g196611-d233421-Reviews-Le_Prieure-Villeneuve_les_Avignon_Gard_Occitanie.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "le-quartier-francais": {
    "locationId": 304211,
    "name": "Le Quartier Français",
@@ -21826,6 +21899,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g1575039-d278339-Reviews-Masseria_Torre_Coccaro-Savelletri_Fasano.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-03"
+  },
+  "masseria-torre-maizza-a-rocco-forte-hotel": {
+   "locationId": 649408,
+   "name": "MASSERIA TORRE MAIZZA",
+   "rating": 4.8,
+   "reviewCount": 841,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g1575039-d649408-Reviews-Masseria_Torre_Maizza-Savelletri_Fasano_Province_of_Brindisi_Puglia.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "matachica-resort-spa": {
    "locationId": 302870,
@@ -24220,6 +24305,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "pale-hall-hotel": {
+   "locationId": 316281,
+   "name": "PALE HALL HOTEL",
+   "rating": 4.7,
+   "reviewCount": 725,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g552004-d316281-Reviews-Pale_Hall_Hotel-Llandderfel_Gwynedd_North_Wales_Wales.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "palihouse-hyde-park-village": {
    "locationId": 26627995,
    "name": "Palihouse Hyde Park Village",
@@ -26469,6 +26566,18 @@
    "ranking": null,
    "awards": [],
    "url": "https://www.tripadvisor.co.uk/Hotel_Review-g293733-d525818-Reviews-Riad_Fes_Relais_Chateaux-Fez_Fez_Meknes.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "riad-kniza-marrakech": {
+   "locationId": 482810,
+   "name": "RIAD KNIZA",
+   "rating": 4.9,
+   "reviewCount": 2139,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g293734-d482810-Reviews-Riad_Kniza-Marrakech_Marrakech_Safi.html",
    "status": "OPEN",
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
@@ -32048,6 +32157,18 @@
    "status": "OPEN",
    "fetched": "2026-12-01"
   },
+  "the-feathers-hotel-at-woodstock": {
+   "locationId": 191484,
+   "name": "THE FEATHERS HOTEL",
+   "rating": 4.8,
+   "reviewCount": 75,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g186362-d191484-Reviews-The_Feathers_Hotel-Woodstock_Oxfordshire_England.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "the-fife-arms": {
    "locationId": 15663704,
    "name": "FIFE ARMS",
@@ -33995,6 +34116,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g294212-d15615000-Reviews-The_PuXuan_Hotel_and_Spa-Beijing.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-03"
+  },
+  "the-queensberry-hotel": {
+   "locationId": 187613,
+   "name": "QUEENSBERRY HOTEL",
+   "rating": 4.5,
+   "reviewCount": 1993,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g186370-d187613-Reviews-Queensberry_Hotel-Bath_Somerset_England.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "the-quoin": {
    "locationId": 24815201,
@@ -39221,8 +39354,6 @@
   "boheme-mykonos-town": "2026-12-01",
   "borgo-pignano": "2026-12-03",
   "boutique-hotel-alhambra-an-slh-hotel": "2026-12-03",
-  "boutique-hotel-matthiol": "2026-12-01",
-  "boutique-hotel-posada-terra-santa": "2026-12-01",
   "boutique-hotel-puglia-paragon-700-boutique-hotel-spa": "2026-12-02",
   "boutique-hotel-restaurant-krone-regensberg": "2026-12-01",
   "boutiquehotel-amadeus": "2026-12-03",
@@ -39245,7 +39376,6 @@
   "cavas-wine-lodge": "2026-12-03",
   "central-hotel-boutique": "2026-12-01",
   "chalet-sofija": "2026-12-01",
-  "chateau-de-montcaud": "2026-11-25",
   "chateau-de-valmer": "2026-12-01",
   "chateau-de-vault-de-lugny": "2026-12-01",
   "chateau-de-vignee": "2026-12-01",
@@ -39280,7 +39410,6 @@
   "eagles-nest": "2026-12-01",
   "eclipse-at-half-moon-jamaica": "2026-11-25",
   "el-llorenc-parc-de-la-mar": "2026-12-01",
-  "el-nido-resorts-lagen-island": "2026-12-01",
   "el-portal": "2026-12-01",
   "el-questro-the-homestead": "2026-12-01",
   "elewana-the-manor-at-ngorongoro": "2026-11-29",
@@ -39290,7 +39419,6 @@
   "eriro": "2026-12-01",
   "erosantorini": "2026-12-01",
   "es-raco-d-arta": "2026-12-01",
-  "esencia-riviera-maya": "2026-11-25",
   "espacio-the-hakone-geihinkan-rin-poh-ki-ryu": "2026-12-01",
   "esplanade-saarbrucken": "2026-12-01",
   "estancia-vik-jose-ignacio": "2026-11-29",
@@ -39415,7 +39543,6 @@
   "le-martin-boutique-hotel": "2026-12-03",
   "le-mas-barossa": "2026-12-03",
   "le-petit-nice": "2026-12-03",
-  "le-prieure": "2026-12-03",
   "leonardslee-house-at-leonardslee-lakes-gardens": "2026-12-01",
   "les-lumieres-versailles": "2026-12-01",
   "les-roches": "2026-12-01",
@@ -39434,7 +39561,6 @@
   "maison-metier": "2026-12-03",
   "makanyi-private-game-lodge-luxury-safari-south-africa": "2026-12-02",
   "mandarin-oriental-lake-como": "2026-11-25",
-  "masseria-torre-maizza-a-rocco-forte-hotel": "2026-11-25",
   "maximilian": "2026-12-03",
   "melia-fuerteventura": "2026-11-25",
   "mgm-grand": "2026-12-03",
@@ -39464,7 +39590,6 @@
   "palazzo-portinari-salviati-residenza-depoca": "2026-11-25",
   "palazzo-roma": "2026-12-03",
   "palazzo-talia": "2026-11-25",
-  "pale-hall-hotel": "2026-12-03",
   "palm-house": "2026-12-03",
   "patina-maldives": "2026-11-25",
   "penmaenuchaf": "2026-12-03",
@@ -39485,7 +39610,6 @@
   "resort-fontes-episcopi": "2026-12-01",
   "revivo-wellness-resort-nusa-dua-bali": "2026-12-03",
   "riad-dar-al-dall-this-time-tomorrow-in-marrakech": "2026-12-03",
-  "riad-kniza-marrakech": "2026-12-03",
   "rissai-valley-a-ritz-carlton-reserve": "2026-11-25",
   "ritz-carlton-masai-mara": "2026-11-25",
   "rock-house-turks-caicos": "2026-11-25",
@@ -39556,7 +39680,6 @@
   "the-cottages-at-little-saint": "2026-12-03",
   "the-dorchester-dorchester-collection": "2026-11-25",
   "the-douglas": "2026-12-01",
-  "the-feathers-hotel-at-woodstock": "2026-12-01",
   "the-harper-langham": "2026-12-01",
   "the-heywood-hotel": "2026-12-03",
   "the-hiramatsu-hotels-resorts-kashikojima": "2026-12-03",
@@ -39585,7 +39708,6 @@
   "the-opposite-house-beijing": "2026-11-27",
   "the-point": "2026-12-03",
   "the-potlatch-club-boutique-hotel": "2026-12-01",
-  "the-queensberry-hotel": "2026-12-03",
   "the-reserve-hotel": "2026-12-01",
   "the-resort-at-paws-up": "2026-11-25",
   "the-royal-hotel": "2026-12-01",

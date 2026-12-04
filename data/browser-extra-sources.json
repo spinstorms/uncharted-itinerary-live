@@ -110,6 +110,52 @@
    "type": "critic"
   }
  ],
+ "amara-sea-your-only-view": [
+  {
+   "source": "Expedia",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 317,
+   "url": "https://www.expedia.co.uk/Limassol-Hotels-Amara-Sea-Your-Only-View.h32742864.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "The Telegraph",
+   "score": 9,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/europe/cyprus/limassol/hotels/amara-hotel/",
+   "checked": "2026-12-04",
+   "byline": "Carole French",
+   "type": "critic"
+  },
+  {
+   "source": "Condé Nast Traveller",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveller.com/article/amara-hotel-review-cyprus",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.5,
+   "scale": 10,
+   "reviews": 1786,
+   "url": "https://www.booking.com/hotel/cy/amara.en-gb.html",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Forbes Travel Guide",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.forbestravelguide.com/hotels/cyprus-cyprus/amara",
+   "checked": "2026-12-04",
+   "type": "critic"
+  }
+ ],
  "andaz-amsterdam-prinsengracht": [
   {
    "source": "The Telegraph",
@@ -594,6 +640,33 @@
    "scale": 10,
    "reviews": 170,
    "url": "https://www.booking.com/hotel/us/the-beverly-hills.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
+ "bisma-eight-ubud": [
+  {
+   "source": "Expedia",
+   "score": 9.8,
+   "scale": 10,
+   "reviews": 563,
+   "url": "https://www.expedia.co.uk/Ubud-Hotels-Bisma-Eight-Ubud.h9439677.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/ubud/ubud/bisma-eight",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.3,
+   "scale": 10,
+   "reviews": 1474,
+   "url": "https://www.booking.com/hotel/id/bisma-eight.en-gb.html",
    "checked": "2026-12-04"
   }
  ],
@@ -1164,6 +1237,16 @@
    "scale": 10,
    "reviews": 177,
    "url": "https://www.booking.com/hotel/my/resorts-world-genting-crockfords.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
+ "crown-towers-sydney": [
+  {
+   "source": "Booking.com",
+   "score": 8.7,
+   "scale": 10,
+   "reviews": 1111,
+   "url": "https://www.booking.com/hotel/au/crown-towers-sydney.html",
    "checked": "2026-12-04"
   }
  ],
@@ -3254,6 +3337,25 @@
    "checked": "2026-12-04"
   }
  ],
+ "montage-palmetto-bluff": [
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/united-states/bluffton/inn-at-palmetto-bluff-bluffton",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Hotels.com",
+   "score": 9.6,
+   "scale": 10,
+   "reviews": 301,
+   "url": "https://www.hotels.com/ho475724/montage-palmetto-bluff-bluffton-united-states-of-america/",
+   "checked": "2026-12-04"
+  }
+ ],
  "monument-hotel": [
   {
    "source": "The Telegraph",
@@ -3942,6 +4044,33 @@
    "scale": 10,
    "reviews": 1336,
    "url": "https://www.booking.com/hotel/ge/rooms-tbilisi.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
+ "rosewood-mansion-on-turtle-creek": [
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/united-states/united-states/dallas/rosewood-mansion-on-turtle-creek-dallas",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 848,
+   "url": "https://www.expedia.co.uk/Dallas-Hotels-Rosewood-Mansion-On-Turtle-Creek.h9414.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 8.8,
+   "scale": 10,
+   "reviews": 62,
+   "url": "https://www.booking.com/hotel/us/rosewood-mansion-on-turtle-creek-78619.en-gb.html",
    "checked": "2026-12-04"
   }
  ],
