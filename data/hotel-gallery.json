@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T01:31:42+00:00",
+ "updatedAt": "2026-12-04T02:04:19+00:00",
  "note": "LiteAPI (Nuitee) hotel photos, licensed for display with bookings. Max 8 per hotel.",
  "matchedByName": [],
  "hotels": {
@@ -1880,6 +1880,55 @@
     }
    ]
   },
+  "airelles-courchevel": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://assets.airelles.com/images/airelles2023/aHjSFkMqNJQqIBul_LesAirelles-DLX205.jpeg?auto=format%2Ccompress&w=3840",
+     "c": ""
+    },
+    {
+     "u": "https://assets.airelles.com/images/airelles2023/aHjSqkMqNJQqIBvH_LesAirelles-DLX211-Salon.jpeg?auto=format%2Ccompress&w=3840",
+     "c": ""
+    },
+    {
+     "u": "https://assets.airelles.com/images/airelles2023/aHjS60MqNJQqIBvW_ChambreDeluxe-Salledebain.jpg?auto=format%2Ccompress&w=3840",
+     "c": ""
+    },
+    {
+     "u": "https://assets.airelles.com/images/airelles2023/aHjTIEMqNJQqIBwA_LesAirelles-DLX211-Chambre.jpeg?auto=format%2Ccompress&w=3840",
+     "c": ""
+    },
+    {
+     "u": "https://assets.airelles.com/images/airelles2023/aOTEyp5xUNkB1qtz_ARL-JuniorSuiteSalon%C2%A9JonathanDucrest.jpg?auto=format%2Ccompress&w=3840",
+     "c": ""
+    },
+    {
+     "u": "https://assets.airelles.com/images/airelles2023/aOTEy55xUNkB1qt0_ARL-SuiteChambre%C2%A9JonathanDucrest.jpg?auto=format%2Ccompress&w=3840",
+     "c": ""
+    },
+    {
+     "u": "https://assets.airelles.com/images/airelles2023/aOTEyZ5xUNkB1qty_ARL-JuniorSuite%C2%A9JonathanDucrest.jpg?auto=format%2Ccompress&w=3840",
+     "c": ""
+    },
+    {
+     "u": "https://assets.airelles.com/images/airelles2023/aHjU_EMqNJQqIBxZ_JuniorSuite-SalledeBain.jpg?auto=format%2Ccompress&w=3840",
+     "c": ""
+    },
+    {
+     "u": "https://assets.airelles.com/images/airelles2023/aOTJlJ5xUNkB1qxR_ARL-JuniorSuitePrestigeVall%C3%A9e%C2%A9JonathanDucrest.jpg?auto=format%2Ccompress&w=3840",
+     "c": ""
+    },
+    {
+     "u": "https://assets.airelles.com/images/airelles2023/aOTJlZ5xUNkB1qxS_ARL-Salle%C3%A0mangerJuniorSuiteprestigevall%C3%A9e%C2%A9JonathanDucrest.jpg?auto=format%2Ccompress&w=3840",
+     "c": ""
+    },
+    {
+     "u": "https://assets.airelles.com/images/airelles2023/aOTJlJ5xUNkB1qxQ_1ARL-JuniorSuitePrestigevall%C3%A9e%C2%A9JonathanDucrest.jpg?auto=format%2Ccompress&w=3840",
+     "c": ""
+    }
+   ]
+  },
   "airelles-gordes-la-bastide": {
    "src": "liteapi",
    "liteapiId": "lp4c4ac",
@@ -2086,6 +2135,51 @@
     {
      "u": "https://static.cupid.travel/hotels/ex_35ef248b_z.jpg",
      "c": "dining"
+    }
+   ]
+  },
+  "airelles-venezia-a-virtuoso-preview-property": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://assets.airelles.com/images/airelles2023/DrxtiIKhl-98SGyc_Moyen-VNZ-Palladio-2-BedroomSuite127-%C2%A9VincentLeroux.jpg?auto=format%2Ccompress&w=3840",
+     "c": ""
+    },
+    {
+     "u": "https://images.prismic.io/airelles2023/tTQOpfZensanfZVY_VNZ-Fac%CC%A7adeAirellesPalladioVenice.png?auto=format%2Ccompress&rect=0%2C296%2C2248%2C1180&w=2400&h=1260",
+     "c": ""
+    },
+    {
+     "u": "https://assets.airelles.com/images/airelles2023/akItx1bRV8_Qf9Ne_VNZ-Palladio-2-BedroomSuite-127-Salon-%C2%A9VincentLeroux.jpg?auto=format%2Ccompress&rect=0%2C0%2C8192%2C5466&w=2248&h=1500",
+     "c": ""
+    },
+    {
+     "u": "https://assets.airelles.com/images/airelles2023/akIt5VbRV8_Qf9Nh_VNZ-Palladio-2-BedroomSuite-107-%C2%A9VincentLeroux.jpg?auto=format%2Ccompress&rect=0%2C0%2C8192%2C5466&w=2248&h=1500",
+     "c": ""
+    },
+    {
+     "u": "https://assets.airelles.com/images/airelles2023/agcJuqYofJOwHRZJ_Moyen-VNZ%E2%80%93palladio-120-chambre-vue%C2%A9VincentLeroux.jpg?auto=format%2Ccompress&w=2248&h=1500",
+     "c": ""
+    },
+    {
+     "u": "https://assets.airelles.com/images/airelles2023/eObTeh7ee6uLHypG_CoverHeaderVNZ.png?auto=format%2Ccompress&rect=300%2C0%2C3240%2C2160&w=1920&h=1280",
+     "c": ""
+    },
+    {
+     "u": "https://assets.airelles.com/images/airelles2023/6Bdk4uWmeEF03BJm_Moyen-VNZ-FilmdeMarque-Gondole-%40Diagonal11.jpg?auto=format%2Ccompress&rect=157%2C0%2C1686%2C1124&w=1920&h=1280",
+     "c": ""
+    },
+    {
+     "u": "https://assets.airelles.com/images/airelles2023/oG69m283Tg9Elcxb_Vnz-Experience-Painting.jpg?auto=format%2Ccompress&rect=591%2C194%2C4220%2C2813&w=1920&h=1280",
+     "c": ""
+    },
+    {
+     "u": "https://assets.airelles.com/images/airelles2023/akIna1bRV8_Qf9JE_VNZ-PiccoliCamp-%40MarcoArguello.jpg?auto=format%2Ccompress&rect=0%2C964%2C3753%2C3753&w=1920&h=1920",
+     "c": ""
+    },
+    {
+     "u": "https://assets.airelles.com/images/airelles2023/L7jAh83x4wZ4AB1B_PatinoireVNZ.png?auto=format%2Ccompress&rect=15%2C0%2C1642%2C941&w=1920&h=1100",
+     "c": ""
     }
    ]
   },
@@ -4603,6 +4697,39 @@
     }
    ]
   },
+  "aman-sveti-stefan": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://www.aman.com/sites/default/files/2023-06/aman_sveti_stefan_montenegro_-_villa_milocer_kings_beach.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.aman.com/sites/default/files/styles/central_carousel_medium_2x/public/2021-03/Aman-Sveti_Experiences-Hero-3.webp?itok=ICGZB-Rs",
+     "c": ""
+    },
+    {
+     "u": "https://www.aman.com/sites/default/files/styles/central_carousel_medium_2x/public/2021-02/Sveti%20Stefan%20Suite%2C%20Aman%20Sveti%20Stefan%2C%20Montenegro_1.webp?itok=3Q-gXsbY",
+     "c": ""
+    },
+    {
+     "u": "https://www.aman.com/sites/default/files/styles/central_carousel_medium_2x/public/2021-03/Aman-Sveti_Beaches-Hero-2.webp?itok=WfVsngN6",
+     "c": ""
+    },
+    {
+     "u": "https://www.aman.com/sites/default/files/styles/central_carousel_medium_2x/public/2023-06/aman_sveti_stefan_by_d_herendi_queen_marija_milocer_anh9921.webp?itok=m4dY2vR8",
+     "c": ""
+    },
+    {
+     "u": "https://www.aman.com/sites/default/files/styles/central_carousel_medium_2x/public/2021-03/Aman-Sveti-Stefan_Gallery_30.webp?itok=ML7UVNCN",
+     "c": ""
+    },
+    {
+     "u": "https://www.aman.com/sites/default/files/styles/central_carousel_medium_2x/public/2021-03/Aman-Sveti_Wellness-Hero-2.webp?itok=Qhvf0cGF",
+     "c": ""
+    }
+   ]
+  },
   "aman-tokyo": {
    "src": "liteapi",
    "liteapiId": "lpefb0e",
@@ -4932,6 +5059,59 @@
     },
     {
      "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1181653.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "amanfayun": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://www.aman.com/sites/default/files/styles/carousel_cards_medium_2x/public/2021-02/Aman_Amanfayun_Chinese_village_lost_in%20time_7.webp?itok=LPcGhn-J",
+     "c": ""
+    },
+    {
+     "u": "https://www.aman.com/sites/default/files/styles/central_carousel_medium_2x/public/2021-02/Aman_Amanfayun_Gallery_5.webp?itok=0jbmQ1Ma",
+     "c": ""
+    },
+    {
+     "u": "https://www.aman.com/sites/default/files/styles/central_carousel_medium_2x/public/gallery-images/Amanfayun--China---Yongfu-Temple-5.webp?itok=dC2S6sUB",
+     "c": ""
+    },
+    {
+     "u": "https://www.aman.com/sites/default/files/styles/central_carousel_medium_2x/public/gallery-images/Amanfayun--China---Yongfu-Temple-6.webp?itok=lSXddsVR",
+     "c": ""
+    },
+    {
+     "u": "https://www.aman.com/sites/default/files/styles/central_carousel_medium_2x/public/gallery-images/Amanfayun--China---Temple--Autumn.webp?itok=A6Cn2LPK",
+     "c": ""
+    },
+    {
+     "u": "https://www.aman.com/sites/default/files/styles/central_carousel_medium_2x/public/2021-02/Aman_Amanfayun_Gallery_1.webp?itok=ZuCcjM0q",
+     "c": ""
+    },
+    {
+     "u": "https://www.aman.com/sites/default/files/styles/central_carousel_medium_2x/public/2026-08/Amanfayun_YUAN_1.webp?itok=tcUBsJD5",
+     "c": ""
+    },
+    {
+     "u": "https://www.aman.com/sites/default/files/styles/central_carousel_medium_2x/public/2021-02/Aman_Amanfayun_Gallery_15.webp?itok=L_o_K6hc",
+     "c": ""
+    },
+    {
+     "u": "https://www.aman.com/sites/default/files/styles/central_carousel_medium_2x/public/2021-02/Aman_Amanfayun_Gallery_19.webp?itok=od40znYJ",
+     "c": ""
+    },
+    {
+     "u": "https://www.aman.com/sites/default/files/styles/central_carousel_medium_2x/public/2021-02/Aman_Amanfayun_Gallery_25.webp?itok=ElqSgFse",
+     "c": ""
+    },
+    {
+     "u": "https://www.aman.com/sites/default/files/styles/central_carousel_medium_2x/public/2021-02/Aman_Amanfayun_Gallery_30.webp?itok=nUOabY2k",
+     "c": ""
+    },
+    {
+     "u": "https://www.aman.com/sites/default/files/styles/central_carousel_medium_2x/public/2021-02/Aman_Amanfayun_Gallery_35.webp?itok=ElmtJYii",
      "c": ""
     }
    ]
@@ -5563,6 +5743,157 @@
     }
    ]
   },
+  "amanvari": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://www.aman.com/sites/default/files/styles/full_size_medium_2x/public/2026-07/Amanvari--Mexico---Accommodation_1.webp?itok=cbrktO1F",
+     "c": ""
+    },
+    {
+     "u": "https://www.aman.com/sites/default/files/styles/central_carousel_medium_2x/public/2026-09/Amanvari--Mexico---Casa-Grande_0.webp?itok=ABlNgl53",
+     "c": ""
+    },
+    {
+     "u": "https://www.aman.com/sites/default/files/styles/central_carousel_medium_2x/public/2026-09/Amanvari--Mexico---Casa-Grande-copy.webp?itok=NDGwholP",
+     "c": ""
+    },
+    {
+     "u": "https://www.aman.com/sites/default/files/styles/central_carousel_medium_2x/public/2026-07/Amanvari--Mexcio---The-Pool_0.webp?itok=KpcNFqPw",
+     "c": ""
+    },
+    {
+     "u": "https://www.aman.com/sites/default/files/styles/central_carousel_medium_2x/public/2026-09/Amanvari--Mexico---F-B--Luma.webp?itok=lbbxkk3u",
+     "c": ""
+    },
+    {
+     "u": "https://www.aman.com/sites/default/files/styles/central_carousel_medium_2x/public/2026-09/Amanvari--Mexico---Accommodation--Estuary-Casita_0.webp?itok=QoRPPacr",
+     "c": ""
+    },
+    {
+     "u": "https://www.aman.com/sites/default/files/styles/central_carousel_medium_2x/public/2026-09/Amanvari--Mexico---Accommodation--Estuary-Casita-copy.webp?itok=-2-o5eEA",
+     "c": ""
+    },
+    {
+     "u": "https://www.aman.com/sites/default/files/styles/central_carousel_medium_2x/public/2026-09/Amanvari--Mexico---Spa---Wellness--Hammam.webp?itok=lfhXuDhR",
+     "c": ""
+    },
+    {
+     "u": "https://www.aman.com/sites/default/files/styles/central_carousel_medium_2x/public/2026-09/Amanvari--Mexico---Spa---Wellness--Spa-Entrance-copy-2.webp?itok=MQFN_3Py",
+     "c": ""
+    },
+    {
+     "u": "https://www.aman.com/sites/default/files/styles/central_carousel_medium_2x/public/2026-09/Amanvari--Mexico---Experiences--Costa-Palmas-Golf-Club-copy.webp?itok=J2ToTV7n",
+     "c": ""
+    },
+    {
+     "u": "https://www.aman.com/sites/default/files/styles/central_carousel_medium_2x/public/2026-09/Amanvari--Mexico---F-B--Arva.webp?itok=bsU3ODB1",
+     "c": ""
+    },
+    {
+     "u": "https://www.aman.com/sites/default/files/styles/central_carousel_medium_2x/public/2026-09/Amanvari--Mexico---Experiences--Guided-Desert-Hiking-copy.webp?itok=OyhpPbNQ",
+     "c": ""
+    }
+   ]
+  },
+  "amanwana": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://www.aman.com/sites/default/files/2022-07/Amanwana_Moyo%20Island_Landscape.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.aman.com/sites/default/files/styles/central_carousel_medium_2x/public/2026-05/Amanwana--Indonesia---Property---Dive-Centre-Interior-1.webp?itok=BwbypUgu",
+     "c": ""
+    },
+    {
+     "u": "https://www.aman.com/sites/default/files/styles/central_carousel_medium_2x/public/2026-05/Amanwana--Indonesia---Tent-Exterior--Ocean.webp?itok=RBhLDbVD",
+     "c": ""
+    },
+    {
+     "u": "https://www.aman.com/sites/default/files/styles/central_carousel_medium_2x/public/2026-05/Amanwana--Indonesia---Property---Jetty---Drone-1.webp?itok=uRMClf7K",
+     "c": ""
+    },
+    {
+     "u": "https://www.aman.com/sites/default/files/styles/central_carousel_medium_2x/public/2026-05/Amanwana--Indonesia---Property---Dive-Centre-Interior-2.webp?itok=7DvdxIpJ",
+     "c": ""
+    },
+    {
+     "u": "https://www.aman.com/sites/default/files/styles/central_carousel_medium_2x/public/2026-05/Amanwana--Indonesia---Nature---Amanwana-Deer-2.webp?itok=XutYR-Dp",
+     "c": ""
+    },
+    {
+     "u": "https://www.aman.com/sites/default/files/styles/central_carousel_medium_2x/public/2023-11/amanwana_-_moyo_-_sumbawa_-_indonesia_-_jeep_tour.webp?itok=NgVAbHI7",
+     "c": ""
+    },
+    {
+     "u": "https://www.aman.com/sites/default/files/styles/central_carousel_medium_2x/public/2023-11/amanwana_-_moyo_-_sumbawa_-_indonesia_-_cashew_farm_picnic.webp?itok=qAgPmjvj",
+     "c": ""
+    },
+    {
+     "u": "https://www.aman.com/sites/default/files/styles/central_carousel_medium_2x/public/2023-11/amanwana_-_moyo_-_sumbawa_-_indonesia_-_swimming.webp?itok=YEphW5ec",
+     "c": ""
+    },
+    {
+     "u": "https://www.aman.com/sites/default/files/styles/central_carousel_medium_2x/public/2026-05/Amanwana--Indonesia---Experience---Cycling-around-Amanwana-1.webp?itok=Sl4SMmmA",
+     "c": ""
+    }
+   ]
+  },
+  "amanwella": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://www.aman.com/sites/default/files/styles/full_size_medium_2x/public/2021-03/Amanwella_Homepage_1.webp?itok=YzF2sTlZ",
+     "c": ""
+    },
+    {
+     "u": "https://www.aman.com/sites/default/files/styles/carousel_cards_medium_2x/public/2026-02/Amanwella%2C%20Sri%20Lanka%20-%20Experience%20-%20Wildlife%20Safari%20%283%29%20%281%29.webp?itok=YxiFpCxU",
+     "c": ""
+    },
+    {
+     "u": "https://www.aman.com/sites/default/files/styles/central_carousel_medium_2x/public/2023-05/amanwella_sri_lanka_3.webp?itok=sI1yc9ZP",
+     "c": ""
+    },
+    {
+     "u": "https://www.aman.com/sites/default/files/styles/central_carousel_medium_2x/public/2021-03/Amanwella_Gallery_1.webp?itok=BanIRROK",
+     "c": ""
+    },
+    {
+     "u": "https://www.aman.com/sites/default/files/styles/central_carousel_medium_2x/public/2022-11/Amanwella%2C%20Sri%20Lanka%20-%20exterior%2C%20entrance%201.webp?itok=P3RkOHBZ",
+     "c": ""
+    },
+    {
+     "u": "https://www.aman.com/sites/default/files/styles/central_carousel_medium_2x/public/2022-04/Amanwella%2C%20Sri%20Lanka%20-%20suite%2C%20courtyard%203_0.webp?itok=UE2qOqgv",
+     "c": ""
+    },
+    {
+     "u": "https://www.aman.com/sites/default/files/styles/central_carousel_medium_2x/public/2022-04/Amanwella%2C%20Sri%20Lanka%20-%20suite%2C%20ocean%20view%202_1.webp?itok=qIIc_rWw",
+     "c": ""
+    },
+    {
+     "u": "https://www.aman.com/sites/default/files/styles/central_carousel_medium_2x/public/2021-03/Amanwella_Gallery_15.webp?itok=4Cu-sZJl",
+     "c": ""
+    },
+    {
+     "u": "https://www.aman.com/sites/default/files/styles/central_carousel_medium_2x/public/2024-08/amanwella_lounge.webp?itok=xDRcupfw",
+     "c": ""
+    },
+    {
+     "u": "https://www.aman.com/sites/default/files/styles/central_carousel_medium_2x/public/2024-08/amanwella_pool.webp?itok=BkQGKnFM",
+     "c": ""
+    },
+    {
+     "u": "https://www.aman.com/sites/default/files/styles/central_carousel_medium_2x/public/2024-08/amanwella_sri_lanka_exterior.webp?itok=QBN81CHi",
+     "c": ""
+    },
+    {
+     "u": "https://www.aman.com/sites/default/files/styles/central_carousel_medium_2x/public/2023-07/amanwella_sri_lanka_-_restaurant_1.webp?itok=YUCplMjv",
+     "c": ""
+    }
+   ]
+  },
   "amanyangyun": {
    "src": "michelin",
    "photos": [
@@ -5757,6 +6088,47 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/240791852.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "ambergris-cay-turks-caicos": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://cdn.prod.website-files.com/62a4d7d9b64980f6cd0bfe1d/62e050ac40e57cd58d2174ba_Pool-side-suites.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://cdn.prod.website-files.com/62a4d7d9b64980f6cd0bfe1d/62e04f344a885b2de34926f2_Boardwalk%20to%20Calico.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://cdn.prod.website-files.com/62a4d7d9b64980f6cd0bfe1d/62a79d539b7aba8495e1e9ab_Ambergris%20Cay%20Calico%20bar%20all%20inclusive.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://cdn.prod.website-files.com/62a4d7d9b64980f6cd0bfe1d/6720fd11d0de636763ae69fa_ambergris-cay-all-inclusive-columbus-beach-villas.webp",
+     "c": ""
+    },
+    {
+     "u": "https://cdn.prod.website-files.com/62a4d7d9b64980f6cd0bfe1d/62a79d53c2abd47670071c28_Ambergris-Cay-LM-DJI_0853.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://cdn.prod.website-files.com/62a4d7d9b64980f6cd0bfe1d/64a328fa2e52ae3997442875_Ambergris%20Cay%20All%20Inclusive%20Resort%20Monck%20Beach%20Water.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://cdn.prod.website-files.com/62a4d7d9b64980f6cd0bfe1d/62ad290d42bdf84cb1d770be_gallery-landscapes.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://cdn.prod.website-files.com/62a4d7d9b64980f6cd0bfe1d/62d7212044facc02087b4c7b_white-texture.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://cdn.prod.website-files.com/62a4d7d9b64980f6cd0bfe1d/6a1866f2eee56f95d956a3b4_01-ambergris-cay-waterside-two-bedroom-bungalow-living.jpg",
      "c": ""
     }
    ]
@@ -8490,6 +8862,96 @@
     }
    ]
   },
+  "andbeyond-bateleur-camp": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://www.andbeyond.com/wp-content/uploads/sites/5/Kenya-Masai-Mara-Bateleur-Camp-wildebeest-panoramic_c_cropw_3543h_3546x_1127y_624ar_1_1-scaled.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.andbeyond.com/wp-content/uploads/sites/5/Kenya-Bateleur-Camp-aerial-of-swimming-pool_c_cropw_3070h_3070x_759y_0ar_1_1-scaled.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.andbeyond.com/wp-content/uploads/sites/5/Kenya-Bateleur-Camp-Guest-delight-room-sundowners-with-butler.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.andbeyond.com/wp-content/uploads/sites/5/Kenya-Bateleur-Camp-Guest-delight-sundowners-with-Maasai-dancers.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.andbeyond.com/wp-content/uploads/sites/5/Kenya-Bateleur-Camp-North-Camp-deck-romantic-dinner.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.andbeyond.com/wp-content/uploads/sites/5/Kenya-Bateleur-Camp-South-Camp-Guest-Area-bar-and-couch-Website-1920x1080-fill-gravityauto-Q_AutoBest.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.andbeyond.com/wp-content/uploads/sites/5/Chefs-preparing-food-at-Bateleur-Camp.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.andbeyond.com/wp-content/uploads/sites/5/Kenya-Bateleur-Camp-Room-bedroom.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.andbeyond.com/wp-content/uploads/sites/5/Kenya-Bateleur-Camp-Room-bathroom-romantic.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.andbeyond.com/wp-content/uploads/sites/5/romantic-lantern-lit-dining-overlooking-the-masai-mara-at-andbeyond-bateleur-camp.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.andbeyond.com/wp-content/uploads/sites/5/Kenya-Masai-Mara-Bateleur-Camp-wildebeest-panoramic-Website-1920x1080-fill-gravityauto-Q_AutoBest.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "andbeyond-mnemba-island": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://www.andbeyond.com/wp-content/uploads/sites/5/Zanzibar-Mnemba-Island-guest-area-bar-3.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.andbeyond.com/wp-content/uploads/sites/5/Zanzibar-Mnemba-Island-Yogadeck-Website-1920x1080-fill-gravityauto-Q_AutoBest.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.andbeyond.com/wp-content/uploads/sites/5/Zanzibar-Mnemba-Island-Dining-Area-3-Website.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.andbeyond.com/wp-content/uploads/sites/5/Zanzibar-Mnemba-Island-banda-lounge-1.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.andbeyond.com/wp-content/uploads/sites/5/Zanzibar-Mnemba-Island-banda-bedroom-2.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.andbeyond.com/wp-content/uploads/sites/5/Zanzibar-Mnemba-Island-Lodge-Family-Banda-2.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.andbeyond.com/wp-content/uploads/sites/5/Zanzibar-Mnemba-Island-Aerial-9_Website.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.andbeyond.com/wp-content/uploads/sites/5/Mnemba-Turtle-Reef-1196450008-Website-.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.andbeyond.com/wp-content/uploads/sites/5/Zanzibar-Mnemba-Island-aerial-dhow.jpg",
+     "c": ""
+    }
+   ]
+  },
   "andbeyond-ngorongoro-crater-lodge": {
    "src": "official",
    "photos": [
@@ -8517,6 +8979,51 @@
     {
      "u": "https://www.andbeyond.com/wp-content/uploads/sites/5/South-Africa-Phinda-Vlei-Lodge-firepit-editorial-2.jpg",
      "c": "Firepit"
+    }
+   ]
+  },
+  "andbeyond-sossusvlei-namibia": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://www.andbeyond.com/wp-content/uploads/sites/5/Sossusvlei-Desert-Lodge-general-guest-area-indoor-dining-area.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.andbeyond.com/wp-content/uploads/sites/5/Healing-Earth-Wellness-treatment-andBeyond-Sossusvlei__1_.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.andbeyond.com/wp-content/uploads/sites/5/Sossusvlei-Desert-Lodge-general-guest-area-wine-cellar-with-butler.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.andbeyond.com/wp-content/uploads/sites/5/Sossusvlei-Desert-Lodge-general-guest-area-dinner-on-the-patio-1.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.andbeyond.com/wp-content/uploads/sites/5/Exterior-Suite-andBeyond-Sossusvlei.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.andbeyond.com/wp-content/uploads/sites/5/Guest-suite-andBeyond-Sossusvlei.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.andbeyond.com/wp-content/uploads/sites/5/Sossusvlei-Desert-Lodge-Room-the-star-dune-suite-lounge-area.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.andbeyond.com/wp-content/uploads/sites/5/Private-plunge-pool-guest-suite-andBeyond-Sossusvlei.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.andbeyond.com/wp-content/uploads/sites/5/Sossusvlei-Desert-Lodge-Experience-Big-Dune-Walk-dunes.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.andbeyond.com/wp-content/uploads/sites/5/andBeyond-Sossusvlei-Desert-Lodge-Arrival-and-Departure-via-Scenic-Air.jpg",
+     "c": ""
     }
    ]
   },
@@ -8672,6 +9179,59 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/ex_1357940c_z.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "angama-mara-kenya": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://angama.com/wp-content/uploads/2026/09/RS_GuestArea_0030.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://angama.com/wp-content/uploads/2026/09/448_Suites_TCunniffe.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://angama.com/wp-content/uploads/2026/06/RS_BarazaFire-9.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://angama.com/wp-content/uploads/2026/06/RS_SafaroShop-1952.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://angama.com/wp-content/uploads/2023/11/272_MainAreas_TCunniffe.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://angama.com/wp-content/uploads/2026/06/RS_Picnic-9684-2.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://angama.com/wp-content/uploads/2026/06/5_Angama_013_June23_v3.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://angama.com/wp-content/uploads/2023/11/417_GameWalks_TCunniffe.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://angama.com/wp-content/uploads/2026/06/RS_SafariVehicle-0156.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://angama.com/wp-content/uploads/2024/08/SN-1V1A3742.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://angama.com/cdn-cgi/imagedelivery/lIKTQI-uyM8tp8v9NMPR8w/f7d32b65-6610-42c9-f241-c02eddbad800/w=1920",
+     "c": ""
+    },
+    {
+     "u": "https://angama.com/wp-content/uploads/2024/07/1_Tents_018_ASCJune23_v2-4-1.jpg",
      "c": ""
     }
    ]
@@ -14185,6 +14745,59 @@
     }
    ]
   },
+  "beaverbrook-surrey": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://hotelcms-production.imgix.net/beaverbrook.co.uk/wp-content/uploads/2026/11/Ice-rink-2026-Web-Size-19.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://hotelcms-production.imgix.net/beaverbrook.co.uk/wp-content/uploads/2026/10/GH-Autumn-Menu-2026-Web-Size-12.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://hotelcms-production.imgix.net/beaverbrook.co.uk/wp-content/uploads/2025/08/Kids-Autumn-Web-size-47.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://hotelcms-production.imgix.net/beaverbrook.co.uk/wp-content/uploads/2026/11/Christmas-Decs-2026-Web-Size-17.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://hotelcms-production.imgix.net/beaverbrook.co.uk/wp-content/uploads/2024/11/Kids-Autumn-Web-size-38.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://hotelcms-production.imgix.net/beaverbrook.co.uk/wp-content/uploads/2026/11/Ice-rink-2026-Web-Size-22.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://hotelcms-production.imgix.net/beaverbrook.co.uk/wp-content/uploads/2023/01/Baby-chicken-crispy-squid-1-of-1-3.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://hotelcms-production.imgix.net/beaverbrook.co.uk/wp-content/uploads/2024/08/Cinema-1-min.jpeg",
+     "c": ""
+    },
+    {
+     "u": "https://hotelcms-production.imgix.net/beaverbrook.co.uk/wp-content/uploads/2020/06/1-15.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://hotelcms-production.imgix.net/beaverbrook.co.uk/wp-content/uploads/2021/12/DJI_0099.jpg?auto=format%2Ccompress&ch=DPR%2CWidth&crop=faces%2Cedges&dpr=2&fit=crop&h=830&ixjsv=2.2.4&strip=all&w=0",
+     "c": ""
+    },
+    {
+     "u": "https://hotelcms-production.imgix.net/beaverbrook.co.uk/wp-content/uploads/2019/10/Wide-Angle-with-sun-on-indoor-pool-1-1.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://hotelcms-production.imgix.net/beaverbrook.co.uk/wp-content/uploads/2019/10/Room4_shot2_-1.jpg",
+     "c": ""
+    }
+   ]
+  },
   "beaverbrook-town-house": {
    "src": "liteapi",
    "liteapiId": "lp656d2467",
@@ -15514,6 +16127,59 @@
     },
     {
      "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1334170.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "blackberry-mountain-tennessee": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://blackberrymtn.s3.amazonaws.com/assets/images/nav/_AUTOx980_crop_center-center_70_none/10109/Web-JPG-IP_Scenics_BBMNT_052A2051-1.webp",
+     "c": ""
+    },
+    {
+     "u": "https://blackberrymtn.s3.amazonaws.com/assets/_1500x1500_fit_center-center_45_none/9797/Blackberry_2022_050144.webp",
+     "c": ""
+    },
+    {
+     "u": "https://blackberrymtn.s3.amazonaws.com/assets/images/_1500x1500_fit_center-center_45_none/53716/Web-JPG-BMTN_25_02_25_RAU_WINTER_HIKING-0828_HARKE-copy.webp",
+     "c": ""
+    },
+    {
+     "u": "https://blackberrymtn.s3.amazonaws.com/assets/_1500x1500_fit_center-center_45_none/53709/Web-JPG-3S-7490.webp",
+     "c": ""
+    },
+    {
+     "u": "https://blackberrymtn.s3.amazonaws.com/assets/images/stay/_1500x1500_fit_center-center_45_none/10024/Web-JPG-BMTN_2021_07_INGALLS_accommodation_treehouse_2021Blackberry7979.webp",
+     "c": ""
+    },
+    {
+     "u": "https://blackberrymtn.s3.amazonaws.com/assets/images/stay/_1500x1500_fit_center-center_45_none/5818/Screen-Shot-2020-12-29-at-11.01.16-AM.webp",
+     "c": ""
+    },
+    {
+     "u": "https://blackberrymtn.s3.amazonaws.com/assets/images/stay/_1500x1500_fit_center-center_45_none/5819/Screen-Shot-2020-12-29-at-11.08.26-AM.webp",
+     "c": ""
+    },
+    {
+     "u": "https://blackberrymtn.s3.amazonaws.com/assets/images/stay/_1500x1500_fit_center-center_45_none/5820/Screen-Shot-2020-12-29-at-11.18.02-AM.webp",
+     "c": ""
+    },
+    {
+     "u": "https://www.blackberrymountain.com/assets/images/local/bmtn_sky-1.webp",
+     "c": ""
+    },
+    {
+     "u": "https://blackberrymtn.s3.amazonaws.com/assets/images/stay/_1500x1500_fit_center-center_45_none/4200/0158_img_0014-2_47891054871_o.webp",
+     "c": ""
+    },
+    {
+     "u": "https://blackberrymtn.s3.amazonaws.com/assets/images/stay/_1500x1500_fit_center-center_45_none/4201/0165_img_0036-2_47891054231_o.webp",
+     "c": ""
+    },
+    {
+     "u": "https://blackberrymtn.s3.amazonaws.com/assets/images/stay/_1500x1500_fit_center-center_45_none/4202/0166_img_0042-2_46974991315_o.webp",
      "c": ""
     }
    ]
@@ -18181,6 +18847,112 @@
     }
    ]
   },
+  "bulgari-hotel-paris": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://www.bulgarihotels.com/mgnl/.imaging/mte/theme/square/dam/Paris/Landing/BH-Paris_Penthouse-Garden--5--square.jpg/jcr:content/BH%20Paris_Penthouse%20Garden%20(5)-square.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.bulgarihotels.com/mgnl/.imaging/mte/theme/square/dam/Paris/Landing/musee-rodin-square.jpg/jcr:content/musee-rodin-square.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.bulgarihotels.com/mgnl/.imaging/mte/theme/default/dam/Paris/abstract/BH-Paris_Penthouse_Dining-Room--4-_square.jpg/jcr:content/BH-Paris_Penthouse_Dining-Room-(4)_square.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.bulgarihotels.com/mgnl/.imaging/mte/theme/square/dam/Paris/Image-Gallery/BH-Paris_Penthouse_Master-Bedroom-Night-square.jpg/jcr:content/BH%20Paris_Penthouse_Master%20Bedroom-Night-square.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.bulgarihotels.com/mgnl/.imaging/mte/theme/square/dam/Paris/Image-Gallery/BH-Paris_Deluxe-Suite-Terrace_Bedroom-square.jpg/jcr:content/BH%20Paris_Deluxe%20Suite%20Terrace_Bedroom-square.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.bulgarihotels.com/mgnl/.imaging/mte/theme/square/dam/Paris/Image-Gallery/BH-Paris_Penthouse-Garden4-square.jpg/jcr:content/BH%20Paris_Penthouse%20Garden4-square.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.bulgarihotels.com/mgnl/.imaging/mte/theme/square/dam/Paris/Accomodation/Suites/Deluxe-Suite-Terrace/bvlgari-hotel-paris-accomodation-suites-deluxesuitesterrace-heroslider2-square.jpg/jcr:content/bvlgari-hotel-paris-accomodation-suites-deluxesuitesterrace-heroslider2-square.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.bulgarihotels.com/mgnl/.imaging/mte/theme/square/dam/Paris/Accomodation/Suites/Executive-Suite-Terrace/bvlgari-hotel-paris-accomodation-suites-executivesuitesterrace-heroslider1-square.jpg/jcr:content/bvlgari-hotel-paris-accomodation-suites-executivesuitesterrace-heroslider1-square.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.bulgarihotels.com/mgnl/.imaging/mte/theme/square/dam/Paris/Image-Gallery/BH-Paris_Executive-Suite_Living-Room-square.jpg/jcr:content/BH%20Paris_Executive%20Suite_Living%20Room-square.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.bulgarihotels.com/mgnl/.imaging/mte/theme/square/dam/Paris/Accomodation/Suites/Junior-Suite-Terrace/bvlgari-hotel-paris-accomodation-suites-juniorsuitesterrace-heroslider1-square.jpg/jcr:content/bvlgari-hotel-paris-accomodation-suites-juniorsuitesterrace-heroslider1-square.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.bulgarihotels.com/mgnl/.imaging/mte/theme/square/dam/Paris/Accomodation/Bvlgari-Suites/Bvlgari-Penthouse/BH-Paris_Penthouse-Garden-2square.jpg/jcr:content/BH%20Paris_Penthouse%20Garden-2square.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.bulgarihotels.com/mgnl/.imaging/mte/theme/square/dam/Paris/Image-Gallery/BH-Paris_Penthouse-bathroom-square.jpg/jcr:content/BH%20Paris_Penthouse%20bathroom-square.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "bulgari-hotel-roma": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://www.bulgarihotels.com/mgnl/.imaging/mte/theme/square/dam/Rome/Home/4-square.jpg/jcr:content/4-square.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.bulgarihotels.com/mgnl/.imaging/mte/theme/square/dam/Rome/Experiences/overview/bvlgari-hotels-resorts-rome-experience-overview-hero3-square.jpg/jcr:content/bvlgari-hotels-resorts-rome-experience-overview-hero3-square.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.bulgarihotels.com/mgnl/.imaging/mte/theme/default/dam/Rome/abstract/LA-TERRAZZA--2--square.jpg/jcr:content/LA%20TERRAZZA%20(2)-square.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.bulgarihotels.com/mgnl/.imaging/mte/theme/square/dam/Rome/Home/HOTEL-FACADE-hompeageRoma-square.jpg/jcr:content/HOTEL%20FACADE-hompeageRoma-square.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.bulgarihotels.com/mgnl/.imaging/mte/theme/square/dam/Rome/Image-gallery/bvlgari-hotels-imagegallery-thehotel-elevator-square.jpg/jcr:content/bvlgari-hotels-imagegallery-herobanner-thehotel-elevator-square.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.bulgarihotels.com/mgnl/.imaging/mte/theme/square/dam/Rome/Image-gallery/bvlgari-hotels-imagegallery-thehotel-entrance-square.jpg/jcr:content/bvlgari-hotels-imagegallery-herobanner-thehotel-entrance-square.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.bulgarihotels.com/mgnl/.imaging/mte/theme/square/dam/Rome/Events/Meetings/BH-ROMA_LIBRARY_square.jpg/jcr:content/BH%20ROMA_LIBRARY_square.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.bulgarihotels.com/mgnl/.imaging/mte/theme/square/dam/Rome/Events/Terrazza/bvlgari-events-terrazza-split.jpg/jcr:content/bvlgari-events-terrazza-split.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.bulgarihotels.com/mgnl/.imaging/mte/theme/square/dam/Rome/Accomodation/Suites/bvlgari-accomodation-suites-slider--square.jpg/jcr:content/bvlgari-accomodation-suites-slider-%20square.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.bulgarihotels.com/mgnl/.imaging/mte/theme/square/dam/Rome/Accomodation/Suites/Bvlgari_Suite/bvlgari-accomodation-bvlgarisuite-split--2-.jpg/jcr:content/bvlgari-accomodation-bvlgarisuite-split%20(2).jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.bulgarihotels.com/mgnl/.imaging/mte/theme/square/dam/Rome/Accomodation/Overview/bvlgari-accomodation-overview-herobanner2--square.jpg/jcr:content/bvlgari-accomodation-overview-herobanner2-%20square.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.bulgarihotels.com/mgnl/.imaging/mte/theme/square/dam/Rome/Image-gallery/bvglari-hotel-imagegallery-roomssuites-suitebathroom-square.jpg/jcr:content/bvglari-hotels.imagegallery-roomssuites-suitebathroom-square.jpg",
+     "c": ""
+    }
+   ]
+  },
   "bulgari-hotel-shanghai": {
    "src": "liteapi",
    "liteapiId": "lpe22b2",
@@ -18897,6 +19669,59 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/429637762.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "calcot-manor": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://hotelcms-production.imgix.net/calcot.co/wp-content/uploads/2026/04/imgi_83_The-Barn-3.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://hotelcms-production.imgix.net/calcot.co/wp-content/uploads/2026/04/756ec0c4f5c217abd81999a5ed474cc83ffe7736.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://hotelcms-production.imgix.net/calcot.co/wp-content/uploads/2026/04/5c4552ccad9e3253163b13c1661e5c7af58aa565.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://hotelcms-production.imgix.net/calcot.co/wp-content/uploads/2026/06/26_June_Calcot_Treehouses_i_WR_-146.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://hotelcms-production.imgix.net/calcot.co/wp-content/uploads/2026/04/80a2af9f7ef39239e8e6dfd46a2651c9f50dfef2.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://hotelcms-production.imgix.net/calcot.co/wp-content/uploads/2026/04/imgi_51_24_Jan_Calcot_WR_-29-1.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://hotelcms-production.imgix.net/calcot.co/wp-content/uploads/2026/04/imgi_53_24_Jan_Calcot_WR_-33.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://hotelcms-production.imgix.net/calcot.co/wp-content/uploads/2026/04/imgi_88_24_Jan_Calcot_WR_-124.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://hotelcms-production.imgix.net/calcot.co/wp-content/uploads/2026/09/2020_March_Calcot003-Medium.jpg?fit=crop&crop=faces&w=2000&h=2052&auto=compress,format&strip=all",
+     "c": ""
+    },
+    {
+     "u": "https://hotelcms-production.imgix.net/calcot.co/wp-content/uploads/2026/01/cc66558f1115ef7388296bc48681f454bca3a620-1.jpg?fit=fillmax&crop=faces&w=2000&h=3588&auto=compress,format&strip=all",
+     "c": ""
+    },
+    {
+     "u": "https://hotelcms-production.imgix.net/calcot.co/wp-content/uploads/2026/04/Hot-Tub-1.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://hotelcms-production.imgix.net/calcot.co/wp-content/uploads/2026/04/imgi_42_22_May_Calcot_WR_-55.jpg?fit=crop&crop=faces&w=800&h=800&dpr=2",
      "c": ""
     }
    ]
@@ -23650,6 +24475,59 @@
     }
    ]
   },
+  "cayo-espanto-belize": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://aprivateisland.com/wp-content/uploads/2017/07/Casa-Estrella-ladyHotTub-1500x952.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://aprivateisland.com/wp-content/uploads/2017/07/Casa-Manana-ESP14-11-13_025.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://aprivateisland.com/wp-content/uploads/2017/07/Overhead-IDB_CE12_feb10_018.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://aprivateisland.com/wp-content/uploads/2017/07/BlueHole_jun2010_222.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://aprivateisland.com/wp-content/uploads/2017/07/Casa-Solana-Overhead-ESP14-11-13_105.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://aprivateisland.com/wp-content/uploads/2017/07/Overhead-2013-10-02-Belize_485-1.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://aprivateisland.com/wp-content/uploads/2017/07/Overhead-ESP14-11-13_230.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://aprivateisland.com/wp-content/uploads/2017/07/Sailing-2012-11-09-CayoEspanto_Solana-074.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://aprivateisland.com/wp-content/uploads/2017/07/star-bed-1.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://aprivateisland.com/wp-content/uploads/2017/07/02-Casa-Solana-2012-11-09-CayoEspanto_Solana-0922.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://aprivateisland.com/wp-content/uploads/2017/07/Casa-Aurora-CayoEspanto_01661-1.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://aprivateisland.com/wp-content/uploads/2017/07/Casa-Estrella-CayoEsp_2010_sept_079.jpg",
+     "c": ""
+    }
+   ]
+  },
   "cempedak-island": {
    "src": "official",
    "photos": [
@@ -25719,6 +26597,47 @@
     }
    ]
   },
+  "cheval-blanc-courchevel": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://images.prismic.io/lvmh-chevalblanc/Z-EjQXdAxsiBvy4n_WebRGB-ChevalBlancCourchevel-Entrance-F.Nannini-2016.jpg?auto=format%2Ccompress&fit=max&w=3840",
+     "c": ""
+    },
+    {
+     "u": "https://images.prismic.io/lvmh-chevalblanc/Z-EkEXdAxsiBvy6w_WebRGB-ChevalBlancCourchevel-Ski-OliverFly-4.jpg?auto=format%2Ccompress&fit=max&w=3840",
+     "c": ""
+    },
+    {
+     "u": "https://images.prismic.io/lvmh-chevalblanc/aAo-jfIqRLdaBk_F_WebRGB-ChevalBlancCourchevel-Ext%C3%A9rieur-EliseQuiniou.jpg?auto=format%2Ccompress&fit=max&w=3840",
+     "c": ""
+    },
+    {
+     "u": "https://images.prismic.io/lvmh-chevalblanc/Z-EibndAxsiBvy3f_WebRGB-ChevalBlancCourchevel-Amenitieschambres-chambre110-OliverFly.jpg?auto=format%2Ccompress&fit=max&w=3840",
+     "c": ""
+    },
+    {
+     "u": "https://images.prismic.io/lvmh-chevalblanc/Z-UidndAxsiBv9s-_WebRGB-ChevalBlancCourchevel-SuperiorRoom202-Mr.Tripper-2022-4.jpg?auto=format%2Ccompress&fit=max&w=3840",
+     "c": ""
+    },
+    {
+     "u": "https://images.prismic.io/lvmh-chevalblanc/Z-Uic3dAxsiBv9s5_WebRGB-ChevalBlancCourchevel-SuperiorRoom202-Mr.Tripper-2022-2.jpg?auto=format%2Ccompress&fit=max&w=3840",
+     "c": ""
+    },
+    {
+     "u": "https://images.prismic.io/lvmh-chevalblanc/Z-UieXdAxsiBv9tE_WebRGB-ChevalBlancCourchevel-SuperiorRoom102-Mr.Tripper-2022-1.jpg?auto=format%2Ccompress&fit=max&w=3840",
+     "c": ""
+    },
+    {
+     "u": "https://images.prismic.io/lvmh-chevalblanc/Z-UicHdAxsiBv9s2_WebRGB-ChevalBlancCourchevel-SuperiorRoom202-Mr.Tripper-2022-1.jpg?auto=format%2Ccompress&fit=max&w=3840",
+     "c": ""
+    },
+    {
+     "u": "https://images.prismic.io/lvmh-chevalblanc/aCcrXidWJ-7kSN-0_ChevalBlancCourchevel-Chambre200-EliseQuiniou-4-.jpg?auto=format%2Ccompress&fit=max&w=3840&q=0.9",
+     "c": ""
+    }
+   ]
+  },
   "cheval-blanc-lembach": {
    "src": "liteapi",
    "liteapiId": "lp989a1",
@@ -25797,6 +26716,43 @@
     }
    ]
   },
+  "cheval-blanc-randheli": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://images.prismic.io/lvmh-chevalblanc/Z88IvBsAHJWomSlF_WebRGB-ChevalBlancRandheli-Sport-OliverFly-2024-4-.jpg?auto=format%2Ccompress&fit=max&w=3840",
+     "c": ""
+    },
+    {
+     "u": "https://images.prismic.io/lvmh-chevalblanc/Z88InRsAHJWomSkz_WebRGB-ChevalBlancRandheli-LagoonVilla-OliverFly-2024.jpg?auto=format%2Ccompress&fit=max&w=3840",
+     "c": ""
+    },
+    {
+     "u": "https://images.prismic.io/lvmh-chevalblanc/Z88I3xsAHJWomSlX_WebRGB-ChevalBlancRandheli-Spa-OliverFly-2024-9-.jpg?auto=format%2Ccompress&fit=max&w=3840",
+     "c": ""
+    },
+    {
+     "u": "https://images.prismic.io/lvmh-chevalblanc/Z4k5tJbqstJ99if-_ChevalBlancRandheliWaterVillaOneBedroom-sunrise-S.Candito.jpg?auto=format%2Ccompress&fit=max&w=3840",
+     "c": ""
+    },
+    {
+     "u": "https://images.prismic.io/lvmh-chevalblanc/Z0SZeq8jQArT1SMJ_Image3360x2240.jpeg?auto=format%2Ccompress&fit=max&w=3840",
+     "c": ""
+    },
+    {
+     "u": "https://images.prismic.io/lvmh-chevalblanc/Z0SZea8jQArT1SMI_FigmaImage2808x1872.jpeg?auto=format%2Ccompress&fit=max&w=3840",
+     "c": ""
+    },
+    {
+     "u": "https://images.prismic.io/lvmh-chevalblanc/Z87t_RsAHJWomSE4_cbr%2B-%2Bvilla%2B-%2B%2Bwater%2Bvilla_f.nannini-dji_0111-3.jpg?auto=format%2Ccompress&fit=max&w=3840",
+     "c": ""
+    },
+    {
+     "u": "https://images.prismic.io/lvmh-chevalblanc/Z0SZeK8jQArT1SMG_Image1996x1496.jpeg?auto=format%2Ccompress&fit=max&w=3840",
+     "c": ""
+    }
+   ]
+  },
   "cheval-blanc-seychelles": {
    "src": "liteapi",
    "liteapiId": "lp6580f881",
@@ -25832,6 +26788,59 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/620221366.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "cheval-blanc-st-barth": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://images.prismic.io/lvmh-chevalblanc/Z9vqHDiBA97Gisvh_WebRGB-ChevalBlancSt-Barth-VueChambres-OliverFly.jpg?auto=format%2Ccompress&fit=max&w=3840",
+     "c": ""
+    },
+    {
+     "u": "https://images.prismic.io/lvmh-chevalblanc/aADwTOvxEdbNPMIS_WebRGB-ChevalBlancSt-Barth-VueChambres-OliverFly.jpg?auto=format%2Ccompress&fit=max&w=3840",
+     "c": ""
+    },
+    {
+     "u": "https://images.prismic.io/lvmh-chevalblanc/aErs-7NJEFaPX6bO_Light-ChevalBlancSt-Barth-PlagedesFlamands-OliverFly2024.jpg?auto=format%2Ccompress&fit=max&w=3840",
+     "c": ""
+    },
+    {
+     "u": "https://images.prismic.io/lvmh-chevalblanc/Z02KRpbqstJ978Je_rooms_bungalow_3.jpeg?auto=format%2Ccompress&fit=max&w=3840&q=1",
+     "c": ""
+    },
+    {
+     "u": "https://images.prismic.io/lvmh-chevalblanc/Z03bRZbqstJ979Ty_pushrooms_two_bedroom_bungalow.jpeg?auto=format%2Ccompress&fit=max&w=3840&q=1",
+     "c": ""
+    },
+    {
+     "u": "https://images.prismic.io/lvmh-chevalblanc/aADwTevxEdbNPMIT_WebRGB-ChevalBlancSt-Barth-PaysageSt-Barth-OliverFly-5-.jpg?auto=format%2Ccompress&fit=max&w=3840",
+     "c": ""
+    },
+    {
+     "u": "https://images.prismic.io/lvmh-chevalblanc/Z0-LupbqstJ98AZr_pushrooms_ocean_suite_terrace.jpeg?auto=format%2Ccompress&fit=max&w=3840&q=1",
+     "c": ""
+    },
+    {
+     "u": "https://images.prismic.io/lvmh-chevalblanc/Z0-L5ZbqstJ98AZv_pushrooms_ocean_suite_living.jpeg?auto=format%2Ccompress&fit=max&w=3840&q=1",
+     "c": ""
+    },
+    {
+     "u": "https://images.prismic.io/lvmh-chevalblanc/Z92TSzxkOkZ2kJA4_WebRGB-JeanneLEMENN-VilladeFrance-MasterBedroom_413.jpg?auto=format%2Ccompress&fit=max&w=3840",
+     "c": ""
+    },
+    {
+     "u": "https://images.prismic.io/lvmh-chevalblanc/Z92TSTxkOkZ2kJA2_WebRGB-JeanneLEMENN-VilladeFrance-Bedroom_422.jpg?auto=format%2Ccompress&fit=max&w=3840",
+     "c": ""
+    },
+    {
+     "u": "https://images.prismic.io/lvmh-chevalblanc/aF0PhXfc4bHWivc6_GLOBAL_CBI-VilladeFrance-Bathroom-J.LeMenn-03.jpg?auto=format%2Ccompress&fit=max&w=3840",
+     "c": ""
+    },
+    {
+     "u": "https://images.prismic.io/lvmh-chevalblanc/aF0Pl3fc4bHWivc-_GLOBAL_JeanneLEMENN-VilladeFrance-Treatmentroom_425.jpg?auto=format%2Ccompress&fit=max&w=3840",
      "c": ""
     }
    ]
@@ -26863,6 +27872,69 @@
     }
    ]
   },
+  "club-med-kani": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://assets.dream.clubmed/pm_7531_489_489441-m310fbj6ax-swhr.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://assets.dream.clubmed/pm_7531_660_660870-s245gka0el-swhr.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://production.media.dcx.clubmed/?url=https%3A%2F%2Fassets.dream.clubmed%2Fpm_7531_489_489585-cat52s6vvj-swhr.jpg&format=webp&width=1960&height=1238&quality=50",
+     "c": ""
+    },
+    {
+     "u": "https://assets.dream.clubmed/pm_7531_658_658209-9tunv9tt5o-swhr.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "club-med-miches-playa-esmeralda": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://assets.dream.clubmed/pm_7531_358_358936-lvnun1obk6-swhr.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://assets.dream.clubmed/pm_7531_660_660870-s245gka0el-swhr.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://production.media.dcx.clubmed/?url=https%3A%2F%2Fassets.dream.clubmed%2Fpm_7531_257_257767-708blvj01u-swhr.jpg&format=webp&width=1960&height=1238&quality=50",
+     "c": ""
+    },
+    {
+     "u": "https://assets.dream.clubmed/pm_7531_658_658209-9tunv9tt5o-swhr.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "club-med-seychelles": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://assets.dream.clubmed/pm_7531_335_335518-10pl6c860l-swhr.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://assets.dream.clubmed/pm_7531_660_660870-s245gka0el-swhr.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://production.media.dcx.clubmed/?url=https%3A%2F%2Fassets.dream.clubmed%2Fpm_7531_898_898365-essh0l8mxi-swhr.jpg&format=webp&width=1960&height=1238&quality=50",
+     "c": ""
+    },
+    {
+     "u": "https://assets.dream.clubmed/pm_7531_658_658209-9tunv9tt5o-swhr.jpg",
+     "c": ""
+    }
+   ]
+  },
   "cobblers-cove-barbados": {
    "src": "liteapi",
    "liteapiId": "lp2c481",
@@ -26937,6 +28009,59 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/499071178.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "cocana-gili-t": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://cocanaresorts.com/wp-content/uploads/2026/11/festive-season-2026-hero-countdown-party.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://cocanaresorts.com/wp-content/uploads/2026/11/three-bed-cover.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://cocanaresorts.com/wp-content/uploads/2026/11/HOS01348.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://cocanaresorts.com/wp-content/uploads/2026/01/villas-room-3-bedroom-cover.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://cocanaresorts.com/wp-content/uploads/2026/01/2-bedroom-pool-villa.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://cocanaresorts.com/wp-content/uploads/2026/01/1-bedroom-pool-villa.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://cocanaresorts.com/wp-content/uploads/2026/07/DSC00778-HDR-2.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://cocanaresorts.com/wp-content/uploads/2026/02/CCRS591755489636.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://cocanaresorts.com/wp-content/uploads/2026/01/cover_w1440_h820_tw2138_th1217_x10_y11_cr_gal_gili-t-2.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://cocanaresorts.com/wp-content/uploads/2026/11/homepage_gili-new-1.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://cocanaresorts.com/wp-content/uploads/2026/11/homepage_gili-new-2.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://cocanaresorts.com/wp-content/uploads/2026/11/homepage_gili-new-3.jpg",
      "c": ""
     }
    ]
@@ -29852,6 +30977,59 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/83978471.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "cottar-s-1920s-camp": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://cdn.prod.website-files.com/68c101c4d478f8b11488e56e/68ece5172d653cf18729b703_Cottar%E2%80%99s-1920s-Camp-Explorers-Tent--203.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://cdn.prod.website-files.com/68b4043a87e457b5e3e6889b/68f8485e1c6c560b93710d83_CottarsSafaris-1920sCamp-Web.webp",
+     "c": ""
+    },
+    {
+     "u": "https://cdn.prod.website-files.com/68b4043a87e457b5e3e6889b/691e878ad73c41cbae184598_DAVE.KRUGMAN-02727.avif",
+     "c": ""
+    },
+    {
+     "u": "https://cdn.prod.website-files.com/68b4043a87e457b5e3e6889b/691fff7cd19e1e9384bf75d4_1920s-frame.webp",
+     "c": ""
+    },
+    {
+     "u": "https://cdn.prod.website-files.com/68c101c4d478f8b11488e56e/6919f285ed655b25559786b1_Cottar%27s-Camp-Pool-Dinner-066%20(1).jpg",
+     "c": ""
+    },
+    {
+     "u": "https://cdn.prod.website-files.com/68c101c4d478f8b11488e56e/6919f29c6f784fce29cb5c7b_Cottar%27s-Camp-Main-Mess-Tent-057.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://cdn.prod.website-files.com/68c101c4d478f8b11488e56e/6919f2b56116945eec6bfb8a_Cottar%27s-Camp-Main-Mess-Tent-051%20(1).jpg",
+     "c": ""
+    },
+    {
+     "u": "https://cdn.prod.website-files.com/68c101c4d478f8b11488e56e/6919f3982acb7a66e3f1a9cc_Cottar%27s-Camp-Main-Mess-Tent-082.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://cdn.prod.website-files.com/68c101c4d478f8b11488e56e/68f79503aeba22eacb4fff2b_Cottar%27s%20Safaris--interior_Swala_4.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://cdn.prod.website-files.com/68c101c4d478f8b11488e56e/69284e99b3d81503ba79f6b3_1920-family_compressed.webp",
+     "c": ""
+    },
+    {
+     "u": "https://cdn.prod.website-files.com/68c101c4d478f8b11488e56e/68fce1d73ee4990498d07b56_Cottar%27s-Safaris-bar-mess.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://cdn.prod.website-files.com/68c101c4d478f8b11488e56e/6900e2ce5faa1ddb592a3242_Pool.jpg",
      "c": ""
     }
    ]
@@ -34706,6 +35884,59 @@
     }
    ]
   },
+  "eden-rock-st-barths": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://images.eu.ctfassets.net/og3b0tarlg4b/2FC1DSF2zAhOIfF5lkndfj/8229242f1f14f6004f2104a6ccdd0b3e/ERO-hero-banner-cover-image_web.jpg?w=3072",
+     "c": ""
+    },
+    {
+     "u": "https://images.eu.ctfassets.net/og3b0tarlg4b/2V8VRBdkHdr1Fy5VBqR1Ns/c09d5019c48cb6827071899a628b2794/Eden_Rock.jpg?w=1900&h=1450&fm=jpg&fit=fill",
+     "c": ""
+    },
+    {
+     "u": "https://images.eu.ctfassets.net/og3b0tarlg4b/3ID2wT5kAOtTChtdc0KFDB/58d8822ca6ee3c7b02f984bb47190eb8/Eden_Rock_-__JulietteRemy.jpeg?w=1900&h=1450&fm=jpg&fit=fill",
+     "c": ""
+    },
+    {
+     "u": "https://images.eu.ctfassets.net/og3b0tarlg4b/3aaUAi7yeXMpAl5pCLdKT4/e286fb762f581e933198d7371babcf52/26012023-DJI_0146.jpg?w=1900&h=1450&fm=jpg&fit=fill",
+     "c": ""
+    },
+    {
+     "u": "https://images.eu.ctfassets.net/og3b0tarlg4b/VHv1CbD8BBUKosGpLraj4/ae04a0568df8624cf64d0e3887ffd865/Eden_Rock_-_St_Barths_-_01.jpg?w=1900&h=1450&fm=jpg&fit=fill",
+     "c": ""
+    },
+    {
+     "u": "https://images.eu.ctfassets.net/og3b0tarlg4b/6VFi7veNdtuxDx4oDkHV1r/07f74c1667fc2439d25f642db68030f0/ER_-_Exterieurs_2023_-_Jeanne_LE_MENN-1.jpg?w=1900&h=1450&fm=jpg&fit=fill",
+     "c": ""
+    },
+    {
+     "u": "https://images.eu.ctfassets.net/og3b0tarlg4b/65bzthfrZo3tlgTOamJHnQ/f36c89d3abbcf4e7e14a472d049d20c7/edenrock2024-_aga.sypnievska-6.jpg?w=1900&h=1450&fm=jpg&fit=fill",
+     "c": ""
+    },
+    {
+     "u": "https://images.eu.ctfassets.net/og3b0tarlg4b/2tumR1wEcIow5NcAyFv42z/e00af79efa2480e1ded1b5cc3c625d23/ER_-_Exterieurs_2023_-_Jeanne_LE_MENN-12.jpg?w=1900&h=1450&fm=jpg&fit=fill",
+     "c": ""
+    },
+    {
+     "u": "https://images.eu.ctfassets.net/og3b0tarlg4b/15MKEnFb5XsRC5DMupfxlV/3688040dcccad90d6c9f96a37e17376c/ER_-_Exterieurs_2023_-_Jeanne_LE_MENN-4.jpg?w=1900&h=1450&fm=jpg&fit=fill",
+     "c": ""
+    },
+    {
+     "u": "https://images.eu.ctfassets.net/og3b0tarlg4b/70XfxkzoKh7zneWdcoBIqK/08abf91ad46b125016d504d135f2f456/Sand_Bar.jpeg?w=1900&h=1450&fm=jpg&fit=fill",
+     "c": ""
+    },
+    {
+     "u": "https://images.eu.ctfassets.net/og3b0tarlg4b/4SrjRjQwDyDcEFTwBl6rvN/c49115fd928ecba0b29f6a433798c854/Beach_Bar.jpg?w=1900&h=1450&fm=jpg&fit=fill",
+     "c": ""
+    },
+    {
+     "u": "https://images.eu.ctfassets.net/og3b0tarlg4b/1iQUIk45avxMtOrp02Dj9U/65309bc0f128ccb46dae6e50c3cd37d1/Lunch_-_Sand_Bar.jpeg?w=1900&h=1450&fm=jpg&fit=fill",
+     "c": ""
+    }
+   ]
+  },
   "edgewood-tahoe": {
    "src": "liteapi",
    "liteapiId": "lp9d584",
@@ -35318,6 +36549,43 @@
     {
      "u": "https://static.cupid.travel/hotels/ex_bcbdfd43_z.jpg",
      "c": "lounge"
+    }
+   ]
+  },
+  "element-by-westin-ubud": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://www.marriott.com/content/dam/marriott-digital/digital-merchandising/us-canada/en_us/cobrand-cards/assets/pdt-0513-DCA-125892172130576.png",
+     "c": ""
+    },
+    {
+     "u": "https://www.marriott.com/content/dam/marriott-hws/global/brand/Element-Banner-In-Room-Kitchen.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.marriott.com/content/dam/marriott-hws/global/brand/Element-Banner-Rise-Breakfast.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://marriott.scene7.com/is/image/marriotts7prod/dpsel-platform-8959:Wide-Hor?wid=1336&fit=constrain",
+     "c": ""
+    },
+    {
+     "u": "https://marriott.scene7.com/is/image/marriotts7prod/dpsel-pancamaya-wellness-3207:Wide-Hor?wid=1318&fit=constrain",
+     "c": ""
+    },
+    {
+     "u": "https://marriott.scene7.com/is/image/marriotts7prod/dpsel-fitness-center-4876:Wide-Hor?wid=1318&fit=constrain",
+     "c": ""
+    },
+    {
+     "u": "https://marriott.scene7.com/is/image/marriotts7prod/dpsel-playhouse-8943:Wide-Hor?wid=1318&fit=constrain",
+     "c": ""
+    },
+    {
+     "u": "https://cache.marriott.com/content/dam/marriott-renditions/DPSEL/dpsel-swimming-pool-6723-hor-wide.jpg?output-quality=70&interpolation=progressive-bilinear&downsize=1318px:*",
+     "c": ""
     }
    ]
   },
@@ -40161,6 +41429,51 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/ex_e287cd96_z.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "finolhu-baa-atoll": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://www.finolhu.com/wp-content/uploads/2026/01/seaside-finolhu-island-atoll-scaled.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.finolhu.com/wp-content/uploads/2026/11/seaside-finolhu-surfing-new-scaled.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.finolhu.com/wp-content/uploads/2026/01/seaside-finolhu-rockstar-villa-dining-scaled.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.finolhu.com/wp-content/uploads/2026/01/seaside-finolhu-beach-family-fun-scaled.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.finolhu.com/wp-content/uploads/2026/01/seaside-finolhu-luxury-yacht-from-above-scaled.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.finolhu.com/wp-content/uploads/2026/01/seaside-finolhu-spa-treatment-room-scaled.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.finolhu.com/wp-content/uploads/2026/01/seaside-finolhu-dining-scaled.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.finolhu.com/wp-content/uploads/2026/01/seaside-finolhu-rockstar-villa-bedroom-scaled.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.finolhu.com/wp-content/uploads/2026/01/seaside-finolhu-beach-pool-villa-ocean-view-scaled.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.finolhu.com/wp-content/uploads/2026/01/seaside-finolhu-lonely-beach-scaled.jpg",
      "c": ""
     }
    ]
@@ -47144,6 +48457,59 @@
     }
    ]
   },
+  "gibb-s-farm": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://www.gibbsfarm.com/wp-content/uploads/Gibbs-Farm-A-sense-of-togetherness.jpg",
+     "c": ""
+    },
+    {
+     "u": "http://www.gibbsfarm.com/wp-content/uploads/Gibbs-Farm-Cottage-set-in-a-tropic-garden.jpg",
+     "c": ""
+    },
+    {
+     "u": "http://www.gibbsfarm.com/wp-content/uploads/Gibbs-Farm-Swiming-pool-overlooks-great-rift-valley.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.gibbsfarm.com/wp-content/uploads/Gibbs-Farm-restaurant-path-1.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.gibbsfarm.com/wp-content/uploads/2019/10/Gibbs-Farm-elephants-herd.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.gibbsfarm.com/wp-content/uploads/Gibbs-Farm-a-sense-of-safari.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.gibbsfarm.com/wp-content/uploads/2019/10/Gibbs-Farm-a-sense-of-purpose.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.gibbsfarm.com/wp-content/uploads/Gibbs-Farm-a-sense-of-wellbeing.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.gibbsfarm.com/wp-content/uploads/Gibbs-Farm-Top-travel-and-tourism-trends-in-2023-01.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.gibbsfarm.com/wp-content/uploads/Gibbs-Farm-Childed-Avocado-Soup.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.gibbsfarm.com/wp-content/uploads/Gibbs-Farm-Waiting-for-the-Rain-02.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.gibbsfarm.com/wp-content/uploads/Gibbs-Farm-World-Tourism-Day-12.jpg",
+     "c": ""
+    }
+   ]
+  },
   "gibbston-valley-lodge-and-spa": {
    "src": "liteapi",
    "liteapiId": "lp23377a",
@@ -50454,6 +51820,43 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/ex_97138e7a_z.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "guana-island-bvi": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://www.guana.com/wp-content/uploads/2021/08/2020.006-009_Interiors-and-Exteriors_F439-1.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.guana.com/wp-content/uploads/2024/02/016-121_Final-1-1.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.guana.com/wp-content/uploads/2024/02/Aer-Guana-ret-1-1.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.guana.com/wp-content/uploads/2021/09/Aerial-of-White-Bay.jpeg",
+     "c": ""
+    },
+    {
+     "u": "https://www.guana.com/wp-content/uploads/2024/02/002-566_Final-1-1.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.guana.com/wp-content/uploads/2024/02/007-036_Final-1-1.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.guana.com/wp-content/uploads/2024/02/image-58-1-1.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.guana.com/wp-content/uploads/2021/07/paper-texture-1.png",
      "c": ""
     }
    ]
@@ -53938,6 +55341,59 @@
     {
      "u": "https://static.cupid.travel/hotels/598530935.jpg",
      "c": "amenities"
+    }
+   ]
+  },
+  "hotel-almhof-schneider": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://www.almhof.at/wp-content/uploads/2025/11/09_01-1680x1260.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.almhof.at/wp-content/uploads/2020/03/12_03-1680x1260.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.almhof.at/wp-content/uploads/2017/08/y2_6624-1680x1246.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.almhof.at/wp-content/uploads/2016/09/almhof_aussenansicht-12-2018-lo-res-1680x1224.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.almhof.at/wp-content/uploads/2016/09/hotel6.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.almhof.at/wp-content/uploads/2016/09/room3-compressor.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.almhof.at/wp-content/uploads/2016/09/spa-new01.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.almhof.at/wp-content/uploads/2016/09/pool-compressor.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.almhof.at/wp-content/uploads/2017/08/almhof___n3a6399-klausvyhnalek.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.almhof.at/wp-content/uploads/2017/08/almhof___y2_6225-klausvyhnalek.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.almhof.at/wp-content/uploads/2017/08/almhof_april-2017_076_98a2820-klausvyhnalek.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.almhof.at/wp-content/uploads/2018/04/almhof___98a1172-klausvyhnalek-compressor.jpg",
+     "c": ""
     }
    ]
   },
@@ -66730,6 +68186,59 @@
     }
    ]
   },
+  "ishara-masai-mara": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://ishara.ke/wp-content/uploads/2026/10/Header_2026-10-12-1.webp",
+     "c": ""
+    },
+    {
+     "u": "https://ishara.ke/wp-content/uploads/2025/09/Stars.webp",
+     "c": ""
+    },
+    {
+     "u": "https://ishara.ke/wp-content/uploads/2023/07/Carousel-10.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://ishara.ke/wp-content/uploads/2023/07/1.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://ishara.ke/wp-content/uploads/2023/07/11.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://ishara.ke/wp-content/uploads/2023/07/3.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://ishara.ke/wp-content/uploads/2023/07/13.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://ishara.ke/wp-content/uploads/2022/07/Carousel-1.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://ishara.ke/wp-content/uploads/2023/07/5.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://ishara.ke/wp-content/uploads/2023/07/7.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://ishara.ke/wp-content/uploads/2022/07/Carousel-3.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://ishara.ke/wp-content/uploads/2023/07/9.jpg",
+     "c": ""
+    }
+   ]
+  },
   "isla-palenque": {
    "src": "liteapi",
    "liteapiId": "lpb0791",
@@ -66804,6 +68313,43 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/180544-953369c5.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "islas-secas-panama": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://islassecas.com/wp-content/uploads/2021/08/casita-grande-aerial-1.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://islassecas.com/wp-content/uploads/2025/01/Jacada-Positive-Impact-White.png",
+     "c": ""
+    },
+    {
+     "u": "https://islassecas.com/wp-content/uploads/2026/10/Islas-Secas-Edits-300-DPI-81-1.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://islassecas.com/wp-content/uploads/2026/06/Casa-Cavada-Pool-Hero.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://islassecas.com/wp-content/uploads/2026/09/festive-islas-secas.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://islassecas.com/wp-content/uploads/2026/09/islas-secas2.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://islassecas.com/wp-content/uploads/2026/09/islas-secas-scuba-diving-2.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://i.vimeocdn.com/video/2152544230-57e1877a397f1ca79d3073c5b305d3c453dc9bce0dca61b842f255bc79064815-d_1280?region=us",
      "c": ""
     }
    ]
@@ -69574,6 +71120,55 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/ex_912a81da_z.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "kamalame-cay-bahamas": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://symphony.cdn.tambourine.com/kamalame-cay/media/magnoliavilla2025_0552-6952b585cdbd9.jpeg",
+     "c": ""
+    },
+    {
+     "u": "https://symphony.cdn.tambourine.com/kamalame-cay/media/sipsipvilla_kamlamecay_-2-sharpenai-standard-resized-69581800b151d.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://symphony.cdn.tambourine.com/kamalame-cay/media/bluefields-1-649cb58665d6f.jpeg",
+     "c": ""
+    },
+    {
+     "u": "https://symphony.cdn.tambourine.com/kamalame-cay/media/bluefields-2-649cb589e8779.jpeg",
+     "c": ""
+    },
+    {
+     "u": "https://symphony.cdn.tambourine.com/kamalame-cay/media/bluefields-3-649cb58c3a4ce.jpeg",
+     "c": ""
+    },
+    {
+     "u": "https://symphony.cdn.tambourine.com/kamalame-cay/media/bluefields-4-649cb58e98397.jpeg",
+     "c": ""
+    },
+    {
+     "u": "https://symphony.cdn.tambourine.com/kamalame-cay/media/bluefields-5-649cb59117e38.jpeg",
+     "c": ""
+    },
+    {
+     "u": "https://symphony.cdn.tambourine.com/kamalame-cay/media/bluefields-6-649cb5936bd6b.jpeg",
+     "c": ""
+    },
+    {
+     "u": "https://symphony.cdn.tambourine.com/kamalame-cay/media/bluefields-7-649cb59611edc.jpeg",
+     "c": ""
+    },
+    {
+     "u": "https://symphony.cdn.tambourine.com/kamalame-cay/media/bluefields-8-649cb598870b8.jpeg",
+     "c": ""
+    },
+    {
+     "u": "https://symphony.cdn.tambourine.com/kamalame-cay/media/bluefields-9-649cb59b2afc2.jpeg",
      "c": ""
     }
    ]
@@ -79733,6 +81328,27 @@
     }
    ]
   },
+  "lion-sands-game-reserve": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://pub-0edf677c4a7d41119f1de0184f26b8b0.r2.dev/media/lion-sands-river-lodge_main-deck_01.jpg?v=2026-07-06T10%3A00%3A41.845Z",
+     "c": ""
+    },
+    {
+     "u": "https://pub-0edf677c4a7d41119f1de0184f26b8b0.r2.dev/diux9owc6li7vcmcjta9.webp?v=2026-09-18T07%3A32%3A48.862Z",
+     "c": ""
+    },
+    {
+     "u": "https://pub-0edf677c4a7d41119f1de0184f26b8b0.r2.dev/cus1pddzucdveahk9vru.webp?v=2026-02-26T12%3A21%3A27.169Z",
+     "c": ""
+    },
+    {
+     "u": "https://pub-0edf677c4a7d41119f1de0184f26b8b0.r2.dev/vjfl1by9clagxr2c2g5v.webp?v=2026-02-26T12%3A24%3A51.404Z",
+     "c": ""
+    }
+   ]
+  },
   "little-nell-aspen": {
    "src": "liteapi",
    "liteapiId": "lp1f153",
@@ -80139,6 +81755,51 @@
     },
     {
      "u": "https://lonretreat.com.au/asset/library/page/lg/_variant/gallery-1600/lonaerialhomepage.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "londolozi-game-reserve": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://media.londolozi.com/wp-content/uploads/2026/11/29145303/SZ-Elephants-at-Old-Elephant-Crossing-SZ-464A0275.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://media.londolozi.com/wp-content/uploads/2026/03/15124615/KJ-Msuthlu-Pride-x10.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://media.londolozi.com/wp-content/uploads/2026/10/29175822/2026-Trainees-airstrip-star-photography.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://cdn.londolozi.com/wp-content/uploads/2020/09/londolozi-leopard-top-bw-2580x1762.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://cdn.londolozi.com/wp-content/uploads/2020/09/What-is-your-safari-worth-2580x1680.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://cdn.londolozi.com/wp-content/uploads/2025/10/3-MICHELIN-Keys_2025_Vertical_White.png",
+     "c": ""
+    },
+    {
+     "u": "https://cdn.londolozi.com/wp-content/uploads/2021/09/Nature-Reunion-Twk_Elsa-Young_Londolozi-100.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://media.londolozi.com/wp-content/uploads/2026/11/18141422/CT-2026-banner.png",
+     "c": ""
+    },
+    {
+     "u": "https://media.londolozi.com/wp-content/uploads/2026/11/27101328/NOTTENS-FEMALE-Banner_Leopards-of-Londolozi-Blog-Series.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://cdn.londolozi.com/wp-content/uploads/2020/09/londolozi-home-screen.jpg",
      "c": ""
     }
    ]
@@ -81392,6 +83053,59 @@
     {
      "u": "https://static.cupid.travel/hotels/478894582.jpg",
      "c": "living area"
+    }
+   ]
+  },
+  "macakizi-bodrum": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://www.macakizi.com/static/uploads/2026/08/home_4-1-1.webp",
+     "c": ""
+    },
+    {
+     "u": "https://www.macakizi.com/static/uploads/2026/05/home_hero-1.webp",
+     "c": ""
+    },
+    {
+     "u": "https://www.macakizi.com/static/uploads/2026/10/banner-4.webp",
+     "c": ""
+    },
+    {
+     "u": "https://www.macakizi.com/static/uploads/2026/10/banner-9.webp",
+     "c": ""
+    },
+    {
+     "u": "https://www.macakizi.com/static/uploads/2026/10/banner-5.webp",
+     "c": ""
+    },
+    {
+     "u": "https://www.macakizi.com/static/uploads/2026/10/banner-2.webp",
+     "c": ""
+    },
+    {
+     "u": "https://www.macakizi.com/static/uploads/2026/10/banner-3.webp",
+     "c": ""
+    },
+    {
+     "u": "https://www.macakizi.com/static/uploads/2026/10/banner-6.webp",
+     "c": ""
+    },
+    {
+     "u": "https://www.macakizi.com/static/uploads/2026/10/banner-7.webp",
+     "c": ""
+    },
+    {
+     "u": "https://www.macakizi.com/static/uploads/2026/10/banner.webp",
+     "c": ""
+    },
+    {
+     "u": "https://www.macakizi.com/static/uploads/2026/10/banner-1.webp",
+     "c": ""
+    },
+    {
+     "u": "https://www.macakizi.com/static/uploads/2026/10/macakizi-deck.webp",
+     "c": ""
     }
    ]
   },
@@ -84619,6 +86333,43 @@
     }
    ]
   },
+  "manor-house-castle-combe": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://www.exclusive.co.uk/media/1aylezec/mhh-brand-film-golf-110.jpg?width=1280&height=640&quality=70&v=1da3f1dc5fc51e0",
+     "c": ""
+    },
+    {
+     "u": "https://www.exclusive.co.uk/media/050canns/ludlow-cottage-8.jpg?width=1280&height=640&quality=70&v=1da334b73e87970",
+     "c": ""
+    },
+    {
+     "u": "https://www.exclusive.co.uk/media/2x5kxdha/mhh-brand-film-golf-437.jpg?width=1280&height=640&quality=70&v=1da3f209ce66860",
+     "c": ""
+    },
+    {
+     "u": "https://www.exclusive.co.uk/media/1rdk02re/a-7.jpg?width=1280&height=640&quality=70&v=1da334d4d326e60",
+     "c": ""
+    },
+    {
+     "u": "https://www.exclusive.co.uk/media/alrjvwpd/mhh-golf-images-26th-sept_-261.jpg?width=1280&height=640&quality=70&v=1da71561fcd5f10",
+     "c": ""
+    },
+    {
+     "u": "https://www.exclusive.co.uk/media/cdfhdwj4/tmh-may-22-215.jpg?width=1280&height=640&quality=70&v=1daa870a9143bd0",
+     "c": ""
+    },
+    {
+     "u": "https://www.exclusive.co.uk/media/bnennupd/tmh-may-22-406.jpg?rxy=0.710456854162958,0.5419121855977638&width=1280&height=640&quality=70&v=1da962625802650",
+     "c": ""
+    },
+    {
+     "u": "https://www.exclusive.co.uk/media/3mbbyglu/tmh-may-22-123.jpg?width=1280&height=640&quality=70&v=1da333555de5b90",
+     "c": ""
+    }
+   ]
+  },
   "manor-house-lindley": {
    "src": "liteapi",
    "liteapiId": "lpd0bc1",
@@ -86135,6 +87886,59 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/469337170.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "melia-fuerteventura": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://dam.melia.com/melia/file/hFsjwBDVi2hPWJvYRA1Q.JPG?im=RegionOfInterestCrop=(1080,719),regionOfInterest=(4096,2732",
+     "c": ""
+    },
+    {
+     "u": "https://dam.melia.com/melia/file/e8tXuqFzrCfp78AMCQfu.JPG?im=RegionOfInterestCrop=(8,4),regionOfInterest=(4058.5,2707",
+     "c": ""
+    },
+    {
+     "u": "https://dam.melia.com/melia/file/AZCB85KdCzDT7ddcPxqh.jpg?im=RegionOfInterestCrop=(1080,719),regionOfInterest=(2150,1535.5",
+     "c": ""
+    },
+    {
+     "u": "https://dam.melia.com/melia/file/iDF8bKLGfEjveAytU3Kw.jpg?im=RegionOfInterestCrop=(1080,719),regionOfInterest=(2150,1535.5",
+     "c": ""
+    },
+    {
+     "u": "https://dam.melia.com/melia/file/rjXnKTVjJLFe9ixX32mR.jpg?im=RegionOfInterestCrop=(1080,719),regionOfInterest=(2150,1434",
+     "c": ""
+    },
+    {
+     "u": "https://dam.melia.com/melia/file/3gba8b6yfxfe8Qc7QtHW.jpg?im=RegionOfInterestCrop=(8,5),regionOfInterest=(2150,1434",
+     "c": ""
+    },
+    {
+     "u": "https://dam.melia.com/melia/file/AhjsFhgmiJP4Z7R9Mg5B.jpg?im=RegionOfInterestCrop=(8,5),regionOfInterest=(2150,1434",
+     "c": ""
+    },
+    {
+     "u": "https://dam.melia.com/melia/file/jNiHvQoHNda1t3cYKp5a.jpg?im=RegionOfInterestCrop=(8,5),regionOfInterest=(2150,1433.5",
+     "c": ""
+    },
+    {
+     "u": "https://dam.melia.com/melia/file/uRWJwjkvdKmxs7ZDvZ7K.jpg?im=RegionOfInterestCrop=(8,5),regionOfInterest=(2150,1612.5",
+     "c": ""
+    },
+    {
+     "u": "https://dam.melia.com/melia/file/DgpnwGZRgCQaE5DJwxT1.jpg?im=RegionOfInterestCrop=(8,5),regionOfInterest=(2150,1612.5",
+     "c": ""
+    },
+    {
+     "u": "https://dam.melia.com/melia/file/sbAKHr4JGNEzM6grjtCS.jpg?im=RegionOfInterestCrop=(8,5),regionOfInterest=(2150,1612.5",
+     "c": ""
+    },
+    {
+     "u": "https://dam.melia.com/melia/file/jZ23G9JMgr5q8on2bd81.jpg?im=RegionOfInterestCrop=(1080,719),regionOfInterest=(2150,1434",
      "c": ""
     }
    ]
@@ -88173,6 +89977,43 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/15170213.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "moor-hall": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://cdn.sanity.io/images/jwvdtspk/production/37ea2e23cbb5b35e0e2f034f7c922acff1ad8462-1920x1080.jpg?rect=0,162,1920,840&w=2560&fm=webp&q=70&fit=crop",
+     "c": ""
+    },
+    {
+     "u": "https://cdn.sanity.io/images/jwvdtspk/production/7eff157cd231eab2e97331abed78d8f071bb827a-8192x5464.jpg?w=2560&fm=webp&q=70&fit=crop",
+     "c": ""
+    },
+    {
+     "u": "https://cdn.sanity.io/images/jwvdtspk/production/169444d4c48f2b2e02f39aa5169071d8c2941b3d-4616x3809.jpg?w=2560&fm=webp&q=70&fit=crop",
+     "c": ""
+    },
+    {
+     "u": "https://cdn.sanity.io/images/jwvdtspk/production/0df9b58d335f84c92c8fb302efcb5a5a658abfa2-5000x3335.jpg?w=2560&fm=webp&q=70&fit=crop",
+     "c": ""
+    },
+    {
+     "u": "https://cdn.sanity.io/images/jwvdtspk/production/f5b8f11f4e3bc0f2f1f16c8c1f3b17b98ec1d819-5000x3335.jpg?w=2560&fm=webp&q=70&fit=crop",
+     "c": ""
+    },
+    {
+     "u": "https://cdn.sanity.io/images/jwvdtspk/production/2c3d2862ad12ecaf1d3a0e39ac1286c77fbf68a9-850x850.jpg?w=2560&fm=webp&q=70&fit=crop",
+     "c": ""
+    },
+    {
+     "u": "https://cdn.sanity.io/images/jwvdtspk/production/132a3b44ead4ba9ac63b573f1b8a1b126f8dc4da-2048x1365.jpg?w=2560&fm=webp&q=70&fit=crop",
+     "c": ""
+    },
+    {
+     "u": "https://moorhall.com/assets/footer-bg.jpg",
      "c": ""
     }
    ]
@@ -93723,6 +95564,14 @@
     {
      "u": "https://assets.sandsresortsmacao.cn/content/parisianmacao/paiza-lofts/2025/paris-suite_800x480.jpg",
      "c": ""
+    },
+    {
+     "u": "https://assets.sandsresortsmacao.cn/content/parisianmacao/top-banner/PM-Paiza-lofts-lobby-1_1920x800.jpg?x-oss-process=image/format,webp/quality,q_100",
+     "c": ""
+    },
+    {
+     "u": "https://assets.sandsresortsmacao.cn/NavigationApp/amenities/parisian_hotel_pool_1000x680.jpg?x-oss-process=image/format,webp/quality,q_100",
+     "c": ""
     }
    ]
   },
@@ -94726,6 +96575,19 @@
     {
      "u": "https://static.cupid.travel/hotels/505964112.jpg",
      "c": "bathroom"
+    }
+   ]
+  },
+  "palazzo-portinari-salviati-residenza-depoca": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://www.ldchotelsitaly.com/wp-content/uploads/2023/02/1-palazzo-portinari-salviati-appartamenti.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.ldchotelsitaly.com/wp-content/uploads/2022/01/palazzo-portinari-dining.jpg",
+     "c": ""
     }
    ]
   },
@@ -101300,6 +103162,59 @@
     {
      "u": "https://static.cupid.travel/hotels/592488804.jpg",
      "c": "recepcion & lobby"
+    }
+   ]
+  },
+  "quisisana-resort": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://cdn.prod.website-files.com/600e329b9baa16ecfff5cc71/6760a885b891d46247222148_QR-Kinky%20Boots-08.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://cdn.prod.website-files.com/600e329b9baa16ecfff5cc71/606c95d4339307bc246a6baa_QuisisanaAug20_259.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://cdn.prod.website-files.com/600e329b9baa16ecfff5cc71/6760b148f487206ea126d6f1_DSC_5695-300.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://cdn.prod.website-files.com/600e329b9baa16ecfff5cc71/60676b8973bd5e447bb9f4f3_homepage_accommodations.jpeg",
+     "c": ""
+    },
+    {
+     "u": "https://cdn.prod.website-files.com/600e329b9baa16ecfff5cc71/60676a8a1cff2c9b5fe4c256_homepage_header.JPG",
+     "c": ""
+    },
+    {
+     "u": "https://cdn.prod.website-files.com/600e329b9baa16ecfff5cc71/60676a8a1cff2c9b5fe4c256_homepage_header-p-2000.jpeg",
+     "c": ""
+    },
+    {
+     "u": "https://cdn.prod.website-files.com/600e329b9baa16ecfff5cc71/67608d67afe9256b90544c28_Quisisana%20Resort%20Summer%20Camp%20Maine%20%20%C2%A9%20Heidi%20Kirn%20Photography%201X4A3004_b.JPG",
+     "c": ""
+    },
+    {
+     "u": "https://cdn.prod.website-files.com/600e329b9baa16ecfff5cc71/60676b8973bd5e447bb9f4f3_homepage_accommodations-p-2000.jpeg",
+     "c": ""
+    },
+    {
+     "u": "https://cdn.prod.website-files.com/600e329b9baa16ecfff5cc71/6760a885b891d46247222148_QR-Kinky%20Boots-08-p-2000.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://cdn.prod.website-files.com/600e329b9baa16ecfff5cc71/6760a8d94fd52e0b8d32ce9f_Quisisana%20Resort%20Summer%20Camp%20Maine%20%20%C2%A9%20Heidi%20Kirn%20Photography%201X4A1694-.JPG",
+     "c": ""
+    },
+    {
+     "u": "https://cdn.prod.website-files.com/600e329b9baa16ecfff5cc71/606c95d4339307bc246a6baa_QuisisanaAug20_259-p-2000.jpeg",
+     "c": ""
+    },
+    {
+     "u": "https://cdn.prod.website-files.com/600e329b9baa16ecfff5cc71/6760b148f487206ea126d6f1_DSC_5695-300-p-2000.jpg",
+     "c": ""
     }
    ]
   },
@@ -109525,6 +111440,59 @@
     }
    ]
   },
+  "sandy-lane-barbados": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://symphony.cdn.tambourine.com/sandy-lane/media/sandylane-homepage-header-01-644007497818c.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://symphony.cdn.tambourine.com/sandy-lane/media/sandylane-homepage-header-02-63fd29a4cadf3.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://symphony.cdn.tambourine.com/sandy-lane/media/sandylane-homepage-header-01-6480fc90a9c26.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://symphony.cdn.tambourine.com/sandy-lane/media/sandylane-homepage-header-04-63fd0368a3849.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://symphony.cdn.tambourine.com/sandy-lane/media/sandylane-homepage-header-6452b05106093.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://symphony.cdn.tambourine.com/sandy-lane/media/sandylane-homepage-header-05-63fd05a26871e.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://symphony.cdn.tambourine.com/sandy-lane/media/sandylane-homepage-header-64873ae2a83b7.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://symphony.cdn.tambourine.com/sandy-lane/media/sandylane-homepage-header-02-644007555475e.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://symphony.cdn.tambourine.com/sandy-lane/media/sandylane-homepage-header-02-6480fc939d16b.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://symphony.cdn.tambourine.com/sandy-lane/media/sandylane-01-herouvp-05-hero-image-02-6399e2b4b1eb0.jpg?q=12",
+     "c": ""
+    },
+    {
+     "u": "https://symphony.cdn.tambourine.com/sandy-lane/media/sandylane-homepage-header-02-64873a7a5edde.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://symphony.cdn.tambourine.com/sandy-lane/media/sandylane-homepage-header-644bf2fd44a11.jpg",
+     "c": ""
+    }
+   ]
+  },
   "sani-asterias": {
    "src": "liteapi",
    "liteapiId": "lp3734d",
@@ -111274,6 +113242,59 @@
     }
    ]
   },
+  "seesteg-norderney": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://seesteg-norderney.de/wp-content/uploads/SeestegSuiten_1015-1-scaled.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://seesteg-norderney.de/wp-content/uploads/240201_seesteg%E2%94%AC%C2%AECharlotteSchreiber_DSF7630-scaled.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://seesteg-norderney.de/wp-content/uploads/Seesteg-Penthouse-Gardine-im-Wind-quer-%C2%AECharlotteSchreiber-scaled.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://seesteg-norderney.de/wp-content/uploads/Pool_1001-scaled.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://seesteg-norderney.de/wp-content/uploads/Header_Home_Poolsonnenuntergang.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://seesteg-norderney.de/wp-content/uploads/Home_Header_Aussenansicht.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://seesteg-norderney.de/wp-content/uploads/Header_Home_Restaurant.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://seesteg-norderney.de/wp-content/uploads/Home_Header_Aussenansicht_Abend.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://seesteg-norderney.de/wp-content/uploads/RoteDuene_Slider_Home.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://seesteg-norderney.de/wp-content/themes/clsr-bones-less/library/images/seesteg-footer.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://seesteg-norderney.de/wp-content/uploads/240723_seesteg%E2%94%AC%C2%AECharlotteSchreiber_DSF2133_2.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://seesteg-norderney.de/wp-content/uploads/Seesteg_Norderney_Duene_Meer.jpg",
+     "c": ""
+    }
+   ]
+  },
   "seezeitlodge-hotel-spa": {
    "src": "liteapi",
    "liteapiId": "lp655a60ec",
@@ -112105,6 +114126,59 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/ex_4503cd64_z.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "shamwari-private-game-reserve": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://www.shamwari.com/wp-content/uploads/2025/05/Kids-on-Safari_kiddiesbackpack.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.shamwari.com/wp-content/uploads/2025/05/Sindile-Room.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.shamwari.com/wp-content/uploads/2025/05/Ciam-and-Cersei-52.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.shamwari.com/wp-content/uploads/2025/05/Walking-safari-with-view-of-reserve-1.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.shamwari.com/wp-content/uploads/2025/05/Walking-with-2-white-rhino-1.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.shamwari.com/wp-content/uploads/2025/05/Walking-safari-with-view-aerial-shot-1.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.shamwari.com/wp-content/uploads/2025/05/SPGR_SHAMWARI_FOUNDATION-90.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.shamwari.com/wp-content/uploads/2025/05/Game-Drive-Elephants_watering-hole.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.shamwari.com/wp-content/uploads/2025/05/Gamedrive_elephants.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.shamwari.com/wp-content/uploads/2025/05/MEEKAT_7.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.shamwari.com/wp-content/uploads/2025/06/A35cWm7scNQXp0WziMxMbNtODQA16RdjcIpd9QBzLSEDPdNm.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.shamwari.com/wp-content/uploads/2025/05/TowerGiraffe_Dieter.jpg",
      "c": ""
     }
    ]
@@ -113810,6 +115884,55 @@
     }
    ]
   },
+  "singita-boulders-lodge": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://s3-eu-west-1.amazonaws.com/singitacdn/library/wp-content/uploads/_DSC0397.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://s3-eu-west-1.amazonaws.com/singitacdn/library/wp-content/uploads/_DSC0409.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://s3-eu-west-1.amazonaws.com/singitacdn/library/wp-content/uploads/Singita%20Boulders%20Lodge%20%2819%29.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://s3-eu-west-1.amazonaws.com/singitacdn/library/wp-content/uploads/Singita%20Boulders%20Lodge%20%2812%29.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://s3-eu-west-1.amazonaws.com/singitacdn/library/wp-content/uploads/Singita%20Boulders%20Lodge%20%2818%29.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://s3-eu-west-1.amazonaws.com/singitacdn/library/wp-content/uploads/Singita%20Boulders%20Lodge%20%2811%29.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://s3-eu-west-1.amazonaws.com/singitacdn/library/wp-content/uploads/Singita%20Boulders%20Lodge%20%289%29.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://singitacdn.s3.eu-west-1.amazonaws.com/library/wp-content/uploads/singita_0923_boulders_50_high-min-scaled.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://singitacdn.s3.eu-west-1.amazonaws.com/library/wp-content/uploads/singita_0923_boulders_54_high-min-1-scaled.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://singitacdn.s3.eu-west-1.amazonaws.com/library/wp-content/uploads/SSS_LODGE_Boulders_Lodge_Bar_Ross_Couper_AR51873.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://singitacdn.s3.eu-west-1.amazonaws.com/library/wp-content/uploads/SSS_LODGE_Boulders_Lodge_Main_Deck_Ross_Couper_A1_01649.jpg",
+     "c": ""
+    }
+   ]
+  },
   "singita-ebony": {
    "src": "official",
    "photos": [
@@ -113965,6 +116088,59 @@
     },
     {
      "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1533810.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "singita-sabora": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://s3-eu-west-1.amazonaws.com/singitacdn/library/wp-content/uploads/DSC4483-8.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://s3-eu-west-1.amazonaws.com/singitacdn/library/wp-content/uploads/DSC4652-5.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://singitacdn.s3.eu-west-1.amazonaws.com/library/wp-content/uploads/Sabora-Food_Breakfast-Tray_CAN-USE-6.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://s3-eu-west-1.amazonaws.com/singitacdn/library/wp-content/uploads/Singita%20Sabora%20-%20food%20and%20wine17.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://s3-eu-west-1.amazonaws.com/singitacdn/library/wp-content/uploads/OGS4386-HDR.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://s3-eu-west-1.amazonaws.com/singitacdn/library/wp-content/uploads/OGS5786.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://s3-eu-west-1.amazonaws.com/singitacdn/library/wp-content/uploads/Singita-Sabora-Tented-Suite-Bedroom.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://s3-eu-west-1.amazonaws.com/singitacdn/library/wp-content/uploads/Singita-Sabora-Tented-Suite-Bathroom.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://singitacdn.s3.eu-west-1.amazonaws.com/library/wp-content/uploads/Sabora-Food_Breakfast-Tray-set-up-outside_Juice-granola-fruit_Grumeti.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://s3-eu-west-1.amazonaws.com/singitacdn/library/wp-content/uploads/OGS4497.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://singitacdn.s3.eu-west-1.amazonaws.com/library/wp-content/uploads/Sabora-Food_Chicken-Satay-and-Peanut-Sauce.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://s3-eu-west-1.amazonaws.com/singitacdn/library/wp-content/uploads/Singita-Sabora-Dining-Lunch-Menu-1.jpg",
      "c": ""
     }
    ]
@@ -120636,6 +122812,39 @@
     }
    ]
   },
+  "taj-cape-town-south-africa": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://cdn.sanity.io/images/ocl5w36p/ihcl_prod/f7e56d4eb1d75dd9164788488b8e113c70a2ba45-3840x1860.jpg?w=1024&auto=format&dpr=2",
+     "c": ""
+    },
+    {
+     "u": "https://cdn.sanity.io/images/ocl5w36p/ihcl_prod/7fb74caa6c969aa8aac781ddc80a8fb260d06b82-3840x1860.jpg?w=1024&auto=format&dpr=2",
+     "c": ""
+    },
+    {
+     "u": "https://cdn.sanity.io/images/ocl5w36p/ihcl_prod/23fd0d3c643625d8343f9cb5101779967668af02-3840x1860.jpg?w=1024&auto=format&dpr=2",
+     "c": ""
+    },
+    {
+     "u": "https://cdn.sanity.io/images/ocl5w36p/ihcl_prod/d7ee7da14769cd84a04fc76bc46d13e7d4e5f280-3840x1860.jpg?w=1024&auto=format&dpr=2",
+     "c": ""
+    },
+    {
+     "u": "https://cdn.sanity.io/images/ocl5w36p/ihcl_prod/fd76e9471bf4ea1ff9d15c1bc7960a915ba815db-3840x1860.jpg?w=1024&auto=format&dpr=2",
+     "c": ""
+    },
+    {
+     "u": "https://cdn.sanity.io/images/ocl5w36p/ihcl_prod/6dad7461a5f6e3b70f46dec67f7af8dfa13d439f-3840x1860.jpg?w=1024&auto=format&dpr=2",
+     "c": ""
+    },
+    {
+     "u": "https://cdn.sanity.io/images/ocl5w36p/ihcl_prod/d0ec6b55a1a5444cb2d2923b5c8a3c43eab9d28e-1720x1112.jpg?w=1024&auto=format&dpr=2",
+     "c": ""
+    }
+   ]
+  },
   "taj-devi-ratn-resort-spa-jaipur": {
    "src": "liteapi",
    "liteapiId": "lp5d92f",
@@ -123730,6 +125939,55 @@
     }
    ]
   },
+  "the-carlton-milan-a-rocco-forte-hotel": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://www.roccofortehotels.com/media/5aundags/crop-banner-rfh-the-carlton-junior-family-suite-1.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.roccofortehotels.com/media/amxpflqx/banner-chirstmas-in-milan.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.roccofortehotels.com/media/dxdd0ozf/rfh-the-carlton-the-carlton-presidential-suite-312-065-ma-ott-25-1-1.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.roccofortehotels.com/media/az1hvslt/rfh-the-carlton-spa-077-ma-dec-25-1.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.roccofortehotels.com/media/qxcputrs/rfh-the-carlton-spiga-002-ma-dec-25-1.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.roccofortehotels.com/media/hpppotyd/rfh-the-carlton-grand-junior-suite-310-059-ma-ott-25-1-1.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.roccofortehotels.com/media/41npplor/rfh-the-carlton-the-carlton-bar-12ma-oct-26-1-1-1.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.roccofortehotels.com/media/txtctp0r/milan.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.roccofortehotels.com/media/q0vjn5ve/crop-banner-rfh-the-carlton-galleria-suite-1.png",
+     "c": ""
+    },
+    {
+     "u": "https://www.roccofortehotels.com/media/2mdnwj3z/the-carlton-bar-in-milan.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.roccofortehotels.com/media/noan0pew/rfh-the-carlton-lobby-033r-ma-dec-25-1-1.jpg",
+     "c": ""
+    }
+   ]
+  },
   "the-carlyle-new-york": {
    "src": "liteapi",
    "liteapiId": "lp1f7ff",
@@ -126409,6 +128667,27 @@
     }
    ]
   },
+  "the-goring-hotel": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://www.thegoring.com/media/hnxjet2b/5-h2-food-drink-4.jpg?width=2000&height=1125&quality=80&v=1dcb17601d5fa50",
+     "c": ""
+    },
+    {
+     "u": "https://www.thegoring.com/media/5l4gcedd/6-h2-about.jpg?width=2000&height=1125&quality=80&v=1db8f76e33c89f0",
+     "c": ""
+    },
+    {
+     "u": "https://www.thegoring.com/media/5efhn42p/footman-2.jpg?width=2000&height=1125&quality=80&v=1db9d8946934aa0",
+     "c": ""
+    },
+    {
+     "u": "https://www.thegoring.com/media/kexbabrb/1-header-the-cocktail-bar.jpg?width=2000&height=1125&quality=80&v=1db836bb3db61c0",
+     "c": ""
+    }
+   ]
+  },
   "the-grandtully-hotel-by-ballintaggart": {
    "src": "official",
    "photos": [
@@ -127153,6 +129432,19 @@
     }
    ]
   },
+  "the-hornibrook-mansion": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://static.wixstatic.com/media/6dd8e0_ef43e18d07e0467d9fc9c2fa0b557420~mv2.jpg/v1/fill/w_1960,h_2054,al_c,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/6dd8e0_ef43e18d07e0467d9fc9c2fa0b557420~mv2.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.wixstatic.com/media/3cc082_cc4011e04c744e4ea4956636e7e9e7f2~mv2.jpg/v1/fill/w_1938,h_868,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/3cc082_cc4011e04c744e4ea4956636e7e9e7f2~mv2.jpg",
+     "c": ""
+    }
+   ]
+  },
   "the-hotel-britomart": {
    "src": "liteapi",
    "liteapiId": "lp6554cbde",
@@ -127423,6 +129715,51 @@
     {
      "u": "https://static.cupid.travel/hotels/ex_7e8977d1_z.jpg",
      "c": "balcony \u0006& terrace"
+    }
+   ]
+  },
+  "the-inn-at-little-washington": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://cdn.prod.website-files.com/667483af802841cad9ff7fd7/673510fb68125648de157135_green-welcome-wallpaper.avif",
+     "c": ""
+    },
+    {
+     "u": "https://cdn.prod.website-files.com/667483af802841cad9ff7fd7/679aa655a46fa50b8714432d_chef-patrick-oconnell-portrait.avif",
+     "c": ""
+    },
+    {
+     "u": "https://cdn.prod.website-files.com/667483af802841cad9ff7fd7/67886c8951e3535c6d9afc9b_inn-little-washington-conservatory.avif",
+     "c": ""
+    },
+    {
+     "u": "https://cdn.prod.website-files.com/667483af802841cad9ff7fd7/674e1ed65dab6d5fade98d3e_ballroom-table-meetings-inn-little-washington.avif",
+     "c": ""
+    },
+    {
+     "u": "https://cdn.prod.website-files.com/667483af802841cad9ff7fd7/674e1d7daa2d3fe825627e14_celebrations-at-the-inn-little-washington.avif",
+     "c": ""
+    },
+    {
+     "u": "https://cdn.prod.website-files.com/667621531549e628ba255b5c/6adb9f6e9db898318021f8de_CarriageRides_Web2.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://cdn.prod.website-files.com/667483af802841cad9ff7fd7/66e9c8bdaa5f561f3863f8b8_chef-patrick-oconnell-dining.avif",
+     "c": ""
+    },
+    {
+     "u": "https://cdn.prod.website-files.com/667483af802841cad9ff7fd7/66e9d0bcd79cf927d267f69f_cardinals-nest-living-room-from-couch.avif",
+     "c": ""
+    },
+    {
+     "u": "https://cdn.prod.website-files.com/667621531549e628ba255b5c/66e9c33372224e901e028765_extra-night-deal-inn-at-little-washington.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://cdn.prod.website-files.com/667483af802841cad9ff7fd7/6797c68012d670593891882d_inn-at-little-washington.jpg",
+     "c": ""
     }
    ]
   },
@@ -129563,6 +131900,47 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/527377335.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "the-lodge-on-little-st-simons-island": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://www.littlestsimonsisland.com/assets/images/bg-body.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://symphony.cdn.tambourine.com/the-lodge-on-little-st-simons/media/lssi-homepage-gallery-03-618ee4ad02842.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://symphony.cdn.tambourine.com/the-lodge-on-little-st-simons/media/llss-home-gallery-02-60e3b78338488.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://symphony.cdn.tambourine.com/the-lodge-on-little-st-simons/media/llss-home-gallery-01-60e3b78dc68da.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://symphony.cdn.tambourine.com/the-lodge-on-little-st-simons/media/llss-home-gallery-03-60e3b78c0228c.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://symphony.cdn.tambourine.com/the-lodge-on-little-st-simons/media/lssi-gallery-43-60a81f0141b4f.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.littlestsimonsisland.com/assets/images/bg-booking.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.littlestsimonsisland.com/assets/images/bg-single-quad.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.littlestsimonsisland.com/assets/images/bg-gallery.jpg",
      "c": ""
     }
    ]
@@ -131786,6 +134164,42 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/ex_9cfbe222_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.oberoihotels.com/-/media/oberoi-hotel/the-oberoi-rajgarh-khajuraho/new/overview-banner/1920x980/dji_0872.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.oberoihotels.com/-/media/oberoi-hotel/the-oberoi-rajgarh-khajuraho/new/overview-banner/1920x980/2_Banner_1920x980.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.oberoihotels.com/-/media/oberoi-hotel/the-oberoi-rajgarh-khajuraho/new/overview-banner/1920x980/ami2653.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.oberoihotels.com/-/media/oberoi-hotel/the-oberoi-rajgarh-khajuraho/new/wellness/1260x600/sound_healing_and_mindfulness.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.oberoihotels.com/-/media/oberoi-hotel/the-oberoi-rajgarh-khajuraho/accomodation/royal-villa-with-private-pool/New/1260x700/royal_villa_.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.oberoihotels.com/-/media/oberoi-hotel/the-oberoi-rajgarh-khajuraho/accomodation/Kohinoor-suite-with-private-pool/1260x700/1_kohinoor_suite_with_private_terrace.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.oberoihotels.com/-/media/oberoi-hotel/the-oberoi-rajgarh-khajuraho/accomodation/palace-suite-with-private-terrace/New/1260x700/palace_suite_with_terrace_view.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.oberoihotels.com/-/media/oberoi-hotel/the-oberoi-rajgarh-khajuraho/accomodation/luxury_palace_suite/1260x700/1_palace-suit_1260x700.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.oberoihotels.com/-/media/oberoi-hotel/the-oberoi-rajgarh-khajuraho/new/accomodation/premier_room_private_pool/premier_room_private_pool1260x700.jpg",
      "c": ""
     }
    ]
@@ -137411,6 +139825,27 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/ex_80450b75_z.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "the-sanctuary-at-kiawah-island-golf-resort": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://kiawahresort.com/wp-content/uploads/2023/03/KIGR-RetailSpaces-145-1.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://kiawahresort.com/wp-content/uploads/2025/06/KIGR_Lobby_027.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://kiawahresort.com/wp-content/uploads/2020/04/7N9A0815-scaled-e1588094211205.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://kiawahresort.com/wp-content/themes/kiawahresort/assets/img/paper.jpg",
      "c": ""
     }
    ]
@@ -144477,6 +146912,60 @@
     }
    ]
   },
+  "trump-international-hotel-tower-chicago": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://res.cloudinary.com/trump-hotels/image/upload/v1784232653/TCHI_REBAR_imisad.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://res.cloudinary.com/trump-hotels/image/upload/v1796136889/Chicago_New_Year_Celebration_myyls5.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://res.cloudinary.com/trump-hotels/image/upload/v1790863590/KHaydenTrumpChicagoSpaDoublesMassageAndBath_vdl3cb_sxqcpf.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.trumphotels.com/media/wysiwyg/Chicago_Exterior_Late_Afternoon_RReglade_2024.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://res.cloudinary.com/trump-hotels/image/upload/v1796077661/Chicago_New_Year_event_rq8ofl.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://res.cloudinary.com/trump-hotels/image/upload/v1795446881/TCHI_Suite_Dreams_of_Santa_tqmfh5.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://res.cloudinary.com/trump-hotels/image/upload/v1770749144/KHaydenTrumpChicagoTerrace16CafeSunrise2_1_b2k2q0.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://res.cloudinary.com/trump-hotels/image/upload/f_auto/q_auto/v1793827516/TCHI_fall_exterior_iqmmnb.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "trump-international-hotel-tower-new-york": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://res.cloudinary.com/trump-hotels/image/upload/v1761942899/03_04_Deluxe_Park_View_Room2_SFrancis_1_ozys8i.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://res.cloudinary.com/trump-hotels/image/upload/v1761592963/20120521_jgr_408_1_mm_jyel5h.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://res.cloudinary.com/trump-hotels/image/upload/v1782763007/TRUMP-CPW-Summer-2022_Misc_643_lgnhzn.jpg",
+     "c": ""
+    }
+   ]
+  },
   "trump-turnberry": {
    "src": "liteapi",
    "liteapiId": "lp381b8",
@@ -145624,6 +148113,59 @@
     },
     {
      "u": "https://vazisubaniestate.ge/wp-content/uploads/2020/05/DSC06757.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "velaa-private-island": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://framerusercontent.com/images/epRH9dNx2YtNRPblUANxBDcLfQ.jpg?width=8037&height=6026",
+     "c": ""
+    },
+    {
+     "u": "https://framerusercontent.com/images/jMRA2QjXKrL23tUdgQ3X9cgSk.webp?width=4498&height=3000",
+     "c": ""
+    },
+    {
+     "u": "https://framerusercontent.com/images/jmgsy77RksVnTPdMm8Bb43fs32k.webp?width=4200&height=2800",
+     "c": ""
+    },
+    {
+     "u": "https://framerusercontent.com/images/zyQ3Iw66s78cQMJVXK1gdqRTnU.webp?width=3750&height=2500",
+     "c": ""
+    },
+    {
+     "u": "https://framerusercontent.com/images/a3GiU0m0ENzFyIUziHxWuM5oWLQ.webp?width=3748&height=2500",
+     "c": ""
+    },
+    {
+     "u": "https://framerusercontent.com/images/9L6GLtzsJqtEuPxfZZgVDemn0.webp?width=3748&height=2500",
+     "c": ""
+    },
+    {
+     "u": "https://framerusercontent.com/images/zMl71OBLa7kBpDSwMViosN5T9k.jpeg?width=3000&height=2000",
+     "c": ""
+    },
+    {
+     "u": "https://framerusercontent.com/images/xwwWDcHvVA4YWieN5R6pgwg0eYw.jpeg?width=3000&height=2000",
+     "c": ""
+    },
+    {
+     "u": "https://framerusercontent.com/images/PxKubnovGmJ1hZwkjH0yqn9Ws.jpg?width=2048&height=1366",
+     "c": ""
+    },
+    {
+     "u": "https://framerusercontent.com/images/jdP9FcnQXal7G2vVKDJ0c6SX1Y.jpg?width=2048&height=1366",
+     "c": ""
+    },
+    {
+     "u": "https://framerusercontent.com/images/k4F6rZPYmgrziA3qI68Msb1gpE.png?width=1942&height=1292",
+     "c": ""
+    },
+    {
+     "u": "https://framerusercontent.com/images/AB1FF5vHKrXcs1wlJGjSnlwtuA.jpg?width=1920&height=1080",
      "c": ""
     }
    ]
@@ -147966,6 +150508,59 @@
     }
    ]
   },
+  "villa-orsula-dubrovnik": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://www.adriaticluxuryhotels.com/wp-content/uploads/2025/12/alh-villa-orsula-marea-restaurant-4.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.adriaticluxuryhotels.com/wp-content/uploads/2015/03/alh-villa-argentina-reception-1.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.adriaticluxuryhotels.com/wp-content/uploads/2016/03/alh-villa-orsula-marealounge-1.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.adriaticluxuryhotels.com/wp-content/uploads/2022/08/alh-shehereade-detail-garden-05.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.adriaticluxuryhotels.com/wp-content/uploads/2015/03/villa-orsula-signature-suite-svb-2.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.adriaticluxuryhotels.com/wp-content/uploads/2023/12/grand-villa-argentina-reception-visualisation-web-scaled-aspect-ratio-1000-665-1.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.adriaticluxuryhotels.com/wp-content/uploads/2015/03/alh-hotel-supetar-cavtat-pool.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.adriaticluxuryhotels.com/wp-content/uploads/2019/10/E6522F5C-13F4-77A5-B11C-6BBE9774DC86-scaled.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.adriaticluxuryhotels.com/wp-content/uploads/2015/03/villa-orsula-deluxe-suite-svb-2.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.adriaticluxuryhotels.com/wp-content/uploads/2016/03/villa-sheherezade-exterior-night.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.adriaticluxuryhotels.com/wp-content/uploads/2026/05/alhtimes2026-mockup2.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.adriaticluxuryhotels.com/wp-content/uploads/2021/10/alh-villa-agave-dubrovnik-1.jpg",
+     "c": ""
+    }
+   ]
+  },
   "villa-petriolo": {
    "src": "liteapi",
    "liteapiId": "lp6556b586",
@@ -148632,6 +151227,51 @@
     }
    ]
   },
+  "virunga-lodge": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://virungalodge.com/storage/media-library/844/47--Kyambura-Gorge-Lodge---ChimpanzeeAH1I4373.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://virungalodge.com/storage/media-library/1318/Virunga-Tailoring.jpeg",
+     "c": ""
+    },
+    {
+     "u": "https://virungalodge.com/storage/media-library/233/Virunga-Lodge-Rwanda-Overview-Sinamatella---Rwanda---Virunga---20180914---619.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://virungalodge.com/storage/media-library/254/Virunga-Lodge-Sinamatella---Rwanda---Virunga---20180914---630.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://virungalodge.com/storage/media-library/22/7-Virunga-Lodge-Bathroom-AH1I4548-HDR.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://virungalodge.com/storage/media-library/21/9-Virunga-Lodge--Bathroom-AH1I5801-HDR.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://virungalodge.com/storage/media-library/2083/6-Virunga-Lodge-Deluxe-roomAH1I5014-HDR-(2).jpg",
+     "c": ""
+    },
+    {
+     "u": "https://virungalodge.com/storage/media-library/2082/5-Virunga-Lodge-Deluxe-roomAH1I4466-(9).jpg",
+     "c": ""
+    },
+    {
+     "u": "https://virungalodge.com/storage/media-library/2077/20-Virunga-Lodge-BarAH1I4559-(1).jpg",
+     "c": ""
+    },
+    {
+     "u": "https://virungalodge.com/storage/media-library/13/19-Virunga-Lodge-SPAAH1I5084.jpg",
+     "c": ""
+    }
+   ]
+  },
   "vista-ostuni": {
    "src": "liteapi",
    "liteapiId": "lp6586543a",
@@ -148940,6 +151580,59 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/ex_2a91190e_z.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "w-algarve": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://marriott.scene7.com/is/image/marriotts7prod/wh-faowh-seaside-sophistication-14527:Wide-Hor?wid=2880&fit=constrain",
+     "c": ""
+    },
+    {
+     "u": "https://www.marriott.com/content/dam/marriott-digital/digital-merchandising/us-canada/en_us/cobrand-cards/assets/pdt-0513-DCA-125892172130576.png",
+     "c": ""
+    },
+    {
+     "u": "https://marriott.scene7.com/is/image/marriotts7prod/wh-faowh-w-algarve-lifestyle-22205:Wide-Hor?wid=1920&fit=constrain",
+     "c": ""
+    },
+    {
+     "u": "https://marriott.scene7.com/is/image/marriotts7prod/wh-faowh-wet-area-32225:Classic-Hor?wid=1920&fit=constrain",
+     "c": ""
+    },
+    {
+     "u": "https://marriott.scene7.com/is/image/marriotts7prod/wh-faowh-spa-dsc-9933-33945-10118:Classic-Hor?wid=1920&fit=constrain",
+     "c": ""
+    },
+    {
+     "u": "https://marriott.scene7.com/is/image/marriotts7prod/wh-faowh-fitness-dsc-0476-34251-29450:Classic-Hor?wid=1920&fit=constrain",
+     "c": ""
+    },
+    {
+     "u": "https://marriott.scene7.com/is/image/marriotts7prod/wh-faowh-dsc-0465-42423:Classic-Hor?wid=1920&fit=constrain",
+     "c": ""
+    },
+    {
+     "u": "https://marriott.scene7.com/is/image/marriotts7prod/wh-faowh-w-algarve-lifestyle-42758:Classic-Hor?wid=1920&fit=constrain",
+     "c": ""
+    },
+    {
+     "u": "https://marriott.scene7.com/is/image/marriotts7prod/wh-faowh-refined-relaxation-18517:Classic-Hor?wid=1920&fit=constrain",
+     "c": ""
+    },
+    {
+     "u": "https://marriott.scene7.com/is/image/marriotts7prod/wh-faowh-away-spa-at-w-algarve-30658:Classic-Hor?wid=1920&fit=constrain",
+     "c": ""
+    },
+    {
+     "u": "https://marriott.scene7.com/is/image/marriotts7prod/wh-faowh-w-algarve-lifestyle-17537:Classic-Hor?wid=1920&fit=constrain",
+     "c": ""
+    },
+    {
+     "u": "https://marriott.scene7.com/is/image/marriotts7prod/wh-faowh-w-algarve-lifestyle-95431:Classic-Hor?wid=1920&fit=constrain",
      "c": ""
     }
    ]
@@ -151401,6 +154094,59 @@
     }
    ]
   },
+  "weekapaug-inn": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://weekapauginn.com/wp-content/uploads/2025/07/common-areas-2.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://weekapauginn.com/wp-content/uploads/2025/07/common-areas.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://weekapauginn.com/wp-content/uploads/2026/10/DSC00602.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://weekapauginn.com/wp-content/uploads/2026/03/Weekapaug-01-scaled.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://weekapauginn.com/wp-content/uploads/2025/05/Fenway-3-1.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://weekapauginn.com/wp-content/uploads/2025/07/common-areas-1.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://weekapauginn.com/wp-content/uploads/2018/05/WelcomeToTheInn.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://weekapauginn.com/wp-content/uploads/2018/06/accommodations2.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://weekapauginn.com/wp-content/uploads/2018/06/accommodations10.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://weekapauginn.com/wp-content/uploads/2018/06/accommodations1.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://weekapauginn.com/wp-content/uploads/2018/06/accommodations5.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://weekapauginn.com/wp-content/uploads/2018/06/accommodations6.jpg",
+     "c": ""
+    }
+   ]
+  },
   "weissenhaus-private-nature-luxury-resort": {
    "src": "liteapi",
    "liteapiId": "lp6d5e2",
@@ -151436,6 +154182,59 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/373016349.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "welcomhotel-by-itc-hotels-pine-n-peak-pahalgam-premium-resort-overlook": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://www.itchotels.com/content/dam/itchotels/in/umbrella/welcomHotel/hotels/welcomhotelpinenpeak-pahalgam/images/overview-landing-page/meetings-and-weddings/desktop/banquet-2.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.itchotels.com/content/dam/itchotels/in/umbrella/welcomHotel/hotels/welcomhotelpinenpeak-pahalgam/images/overview-landing-page/meetings-and-weddings/desktop/banquet-1.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.itchotels.com/content/dam/itchotels/in/umbrella/welcomHotel/hotels/welcomhotelpinenpeak-pahalgam/images/overview-landing-page/brand-unifiers/desktop/glistan.png",
+     "c": ""
+    },
+    {
+     "u": "https://www.itchotels.com/content/dam/itchotels/in/umbrella/welcomHotel/hotels/welcomhotelpinenpeak-pahalgam/images/overview-landing-page/brand-unifiers/desktop/shop.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.itchotels.com/content/dam/itchotels/in/umbrella/welcomHotel/hotels/welcomhotelpinenpeak-pahalgam/gallery/overview/gulistan.png",
+     "c": ""
+    },
+    {
+     "u": "https://www.itchotels.com/content/dam/itchotels/in/umbrella/welcomHotel/hotels/welcomhotelpinenpeak-pahalgam/gallery/overview/gulistan-view.png",
+     "c": ""
+    },
+    {
+     "u": "https://www.itchotels.com/content/dam/itchotels/in/umbrella/welcomHotel/hotels/welcomhotelpinenpeak-pahalgam/gallery/overview/lobby-area.png",
+     "c": ""
+    },
+    {
+     "u": "https://www.itchotels.com/content/dam/itchotels/in/umbrella/welcomHotel/hotels/welcomhotelpinenpeak-pahalgam/gallery/overview/lobby-area-detail.png",
+     "c": ""
+    },
+    {
+     "u": "https://www.itchotels.com/content/dam/itchotels/in/umbrella/welcomHotel/hotels/welcomhotelpinenpeak-pahalgam/gallery/overview/welcomhotel-pine-n-peak.png",
+     "c": ""
+    },
+    {
+     "u": "https://www.itchotels.com/content/dam/itchotels/in/umbrella/welcomHotel/hotels/welcomhotelpinenpeak-pahalgam/gallery/overview/hotel-%20exterior-winter-view.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.itchotels.com/content/dam/itchotels/in/umbrella/welcomHotel/hotels/welcomhotelpinenpeak-pahalgam/gallery/overview/hotel-%20facade-winter-view.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.itchotels.com/content/dam/itchotels/in/umbrella/welcomHotel/hotels/welcomhotelpinenpeak-pahalgam/gallery/overview/lobby.jpg",
      "c": ""
     }
    ]
@@ -152077,6 +154876,47 @@
     },
     {
      "u": "https://www.wildernessdestinations.com/media/lcwacgej/golden-monkey-3-patrick-bizumurimyi.jpg?rmode=crop&width=1280&height=853&format=webp",
+     "c": ""
+    }
+   ]
+  },
+  "wilderness-mombo-botswana": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://www.wildernessdestinations.com/media/fyylufgu/walk-into-the-ultimate-luxury-camp-wilderness-mombo.webp?rmode=crop",
+     "c": ""
+    },
+    {
+     "u": "https://www.wildernessdestinations.com/media/hdskfwxl/wilderness-mombo-camp-okavango-delta-botswana.jpg?rmode=crop&width=1440&height=809&format=webp",
+     "c": ""
+    },
+    {
+     "u": "https://www.wildernessdestinations.com/media/dajp2al3/lion-at-mombo.jpg?rmode=crop&width=1440&height=809&format=webp",
+     "c": ""
+    },
+    {
+     "u": "https://www.wildernessdestinations.com/media/ahxhtzok/lion-pride-at-mombo.jpg?rmode=crop&width=1280&height=720&format=webp",
+     "c": ""
+    },
+    {
+     "u": "https://www.wildernessdestinations.com/media/hd2etgfe/wild-dogs-mombo.jpg?rmode=crop&rxy=0.35447736614671166%2C0.46871059402101906&width=1280&height=720&format=webp",
+     "c": ""
+    },
+    {
+     "u": "https://www.wildernessdestinations.com/media/212o4urk/vultures-at-mombo.jpg?rmode=crop&width=1280&height=720&format=webp",
+     "c": ""
+    },
+    {
+     "u": "https://www.wildernessdestinations.com/media/xrhnyqmr/hyena-pups-at-mombo.jpg?rmode=crop&width=1280&height=720&format=webp",
+     "c": ""
+    },
+    {
+     "u": "https://www.wildernessdestinations.com/media/cckbwmxm/red-lechwe-at-mombo.jpg?rmode=crop&width=1280&height=720&format=webp",
+     "c": ""
+    },
+    {
+     "u": "https://www.wildernessdestinations.com/media/dsmnbyai/wattled-crane-at-mombo.jpg?rmode=crop&width=1280&height=720&format=webp",
      "c": ""
     }
    ]
