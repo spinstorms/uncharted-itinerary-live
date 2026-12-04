@@ -19643,6 +19643,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "landana": {
+   "locationId": 311438,
+   "name": "L'ANDANA TENUTA LA BADIOLA",
+   "rating": 4.5,
+   "reviewCount": 591,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g194733-d311438-Reviews-L_Andana_Tenuta_La_Badiola-Castiglione_della_Pescaia_Province_of_Grosseto_Tuscany.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "landgoed-hotel-het-roode-koper": {
    "locationId": 290540,
    "name": "HET ROODE KOPER",
@@ -40333,7 +40345,6 @@
   "la-nauve": "2026-12-03",
   "la-reserve-knokke-heist": "2026-12-01",
   "lagacio-hotel-mountain-residence": "2026-12-03",
-  "landana": "2026-12-01",
   "le-chalet-dadrien": "2026-12-03",
   "le-k2-chogori": "2026-11-25",
   "le-kaila": "2026-12-01",
