@@ -4608,6 +4608,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "bulgari-hotel-tokyo": {
+   "locationId": 26496949,
+   "name": "BVLGARI HOTEL TOKYO",
+   "rating": 4.9,
+   "reviewCount": 51,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g14129520-d26496949-Reviews-Bvlgari_Hotel_Tokyo-Yaesu_Chuo_Tokyo_Tokyo_Prefecture_Kanto.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "bulgari-resort-bali": {
    "locationId": 601550,
    "name": "Bvlgari Resort Bali",
@@ -13844,6 +13856,18 @@
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
   },
+  "hotel-belmar": {
+   "locationId": 302957,
+   "name": "HOTEL BELMAR",
+   "rating": 4.7,
+   "reviewCount": 2406,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g951347-d302957-Reviews-Hotel_Belmar-Monteverde_Province_of_Puntarenas.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "hotel-bennett-charleston": {
    "locationId": 14060821,
    "name": "HOTEL BENNETT",
@@ -14822,6 +14846,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g662290-d14960082-Reviews-Hotel_Lava_Beach-Puerto_Del_Carmen_Tias.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "hotel-le-temple-borobudur": {
+   "locationId": 21506249,
+   "name": "HOTEL LE TEMPLE",
+   "rating": 4.9,
+   "reviewCount": 96,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g790291-d21506249-Reviews-Hotel_Le_Temple-Borobudur_Magelang_Central_Java_Java.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "hotel-les-armures": {
    "locationId": 195980,
@@ -16764,6 +16800,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "inverlochy-castle-an-slh-hotel": {
+   "locationId": 189678,
+   "name": "INVERLOCHY CASTLE HOTEL",
+   "rating": 4.5,
+   "reviewCount": 1091,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g186545-d189678-Reviews-Inverlochy_Castle_Hotel-Fort_William_Lochaber_Scottish_Highlands_Scotland.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "ironworks-hotel-indy": {
    "locationId": 12832077,
    "name": "Ironworks Hotel Indy",
@@ -17715,6 +17763,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "kifune-ugenta": {
+   "locationId": 1116637,
+   "name": "RYOKAN UGENTA",
+   "rating": 4.4,
+   "reviewCount": 31,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g298564-d1116637-Reviews-Ryokan_Ugenta-Kyoto_Kyoto_Prefecture_Kinki.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "kilindi-zanzibar": {
    "locationId": 1499972,
    "name": "Kilindi Zanzibar",
@@ -18138,6 +18198,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g445024-d283655-Reviews-La_Bastide_de_Moustiers-Moustiers_Sainte_Marie_Digne_les_Bains.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-03"
+  },
+  "la-bonne-etape": {
+   "locationId": 256169,
+   "name": "LA BONNE ETAPE",
+   "rating": 4.5,
+   "reviewCount": 550,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g1080046-d256169-Reviews-La_Bonne_Etape-Chateau_Arnoux_French_Riviera_Cote_d_Azur_Provence_Alpes_Cote_d_Azur.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "la-bouitte": {
    "locationId": 487677,
@@ -19943,6 +20015,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g274924-d2333104-Reviews-Loft_Hotel_&_Wilson_Palace-Bratislava_Bratislava_Region.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-03"
+  },
+  "logis-de-la-cadene": {
+   "locationId": 1160263,
+   "name": "LE LOGIS DE LA CADENE",
+   "rating": 4.6,
+   "reviewCount": 140,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g488277-d1160263-Reviews-Le_Logis_De_La_Cadene-Saint_Emilion_Gironde_Nouvelle_Aquitaine.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "loire-valley-lodges": {
    "locationId": 20379754,
@@ -24659,6 +24743,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g28970-d24798480-Reviews-Pendry_Washington_DC__The_Wharf-Washington_DC_District_of_Columbia.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-29"
+  },
+  "pendry-west-hollywood": {
+   "locationId": 21297244,
+   "name": "The Sun Rose West Hollywood",
+   "rating": 4.7,
+   "reviewCount": 587,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g33252-d21297244-Reviews-The_Sun_Rose_West_Hollywood-West_Hollywood_California.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "penha-longa-resort": {
    "locationId": 231483,
@@ -29979,6 +30075,18 @@
    "ranking": null,
    "awards": [],
    "url": "https://www.tripadvisor.co.uk/Hotel_Review-g671956-d2494370-Reviews-Strandhaus_Boutique_Resort_Spa-Lubben_Brandenburg.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "strandhotel-dunenmeer-adults-only": {
+   "locationId": 667080,
+   "name": "STRANDHOTEL DUNENMEER",
+   "rating": 4.4,
+   "reviewCount": 506,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g946076-d667080-Reviews-Strandhotel_Dunenmeer-Dierhagen_Mecklenburg_West_Pomerania.html",
    "status": "OPEN",
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
@@ -36866,6 +36974,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "villa-cortine": {
+   "locationId": 238040,
+   "name": "VILLA CORTINE PALACE HOTEL",
+   "rating": 4.4,
+   "reviewCount": 519,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g187842-d238040-Reviews-Villa_Cortine_Palace_Hotel-Sirmione_Province_of_Brescia_Lombardy.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "villa-crespi": {
    "locationId": 231279,
    "name": "Villa Crespi",
@@ -38197,6 +38317,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "wymara-resort-villas-turks-and-caicos": {
+   "locationId": 1395227,
+   "name": "WYMARA RESORT & VILLAS",
+   "rating": 4.8,
+   "reviewCount": 3073,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g10006284-d1395227-Reviews-Wymara_Resort_Villas-Grace_Bay_Providenciales_Turks_and_Caicos.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "wynn-las-vegas": {
    "locationId": 503598,
    "name": "Wynn Las Vegas",
@@ -38330,6 +38462,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g1025639-d7745400-Reviews-Zaborin-Kutchan_cho_Abuta_gun.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "zadun-ritz-carlton-reserve": {
+   "locationId": 17783210,
+   "name": "Zadun Los Cabos, a Ritz-Carlton Reserve",
+   "rating": 4.6,
+   "reviewCount": 403,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g152516-d17783210-Reviews-Zadun_Los_Cabos_a_Ritz_Carlton_Reserve-San_Jose_del_Cabo_Los_Cabos_Baja_California.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "zambezi-sands-by-batoka": {
    "locationId": 25382535,
@@ -38595,7 +38739,6 @@
   "bowie-house-auberge-resorts-collection": "2026-12-03",
   "bratus-hotel": "2026-12-01",
   "bulgari-hotel-beijing": "2026-11-25",
-  "bulgari-hotel-tokyo": "2026-11-25",
   "camissa-house": "2026-12-03",
   "canaves-oia-epitome": "2026-11-25",
   "cannua-lodge": "2026-11-25",
@@ -38716,7 +38859,6 @@
   "hotel-awa": "2026-12-01",
   "hotel-barriere-fouquets-new-york": "2026-11-25",
   "hotel-barriere-les-neiges": "2026-12-02",
-  "hotel-belmar": "2026-11-29",
   "hotel-biaclyn-hakodate": "2026-12-01",
   "hotel-burg": "2026-12-01",
   "hotel-can-ferrereta": "2026-12-01",
@@ -38736,7 +38878,6 @@
   "hotel-jackson": "2026-12-01",
   "hotel-la-perla": "2026-12-03",
   "hotel-le-coucou": "2026-12-02",
-  "hotel-le-temple-borobudur": "2026-12-01",
   "hotel-le-toiny": "2026-12-02",
   "hotel-lou-pinet-saint-tropez": "2026-12-02",
   "hotel-otavalo": "2026-12-01",
@@ -38758,7 +38899,6 @@
   "impression-moxche-by-secrets": "2026-11-25",
   "iniala-harbour-house": "2026-12-03",
   "interno-marche": "2026-12-03",
-  "inverlochy-castle-an-slh-hotel": "2026-12-03",
   "irene-pool-villa-resort-koh-lipe": "2026-12-01",
   "ishara-masai-mara": "2026-11-25",
   "istoria-hotel": "2026-12-03",
@@ -38779,7 +38919,6 @@
   "kamalaya-wellness-sanctuary": "2026-12-03",
   "katikies-santorini-gea-house": "2026-12-03",
   "katikies-santorini-pelagos-house": "2026-12-03",
-  "kifune-ugenta": "2026-12-01",
   "kimpton-era-midtown-new-york": "2026-11-25",
   "kin-house-wiltshire": "2026-11-25",
   "kinugawa-keisui": "2026-12-03",
@@ -38789,7 +38928,6 @@
   "kuda-villingili-maldives": "2026-11-25",
   "kudadoo-maldives": "2026-11-25",
   "l-otel-casa-arca": "2026-12-03",
-  "la-bonne-etape": "2026-12-03",
   "la-dimora-hotel-spa": "2026-12-01",
   "la-ferme-saint-simeon": "2026-11-25",
   "la-foresteria-planeta-estate": "2026-12-03",
@@ -38819,7 +38957,6 @@
   "limestone-santorini": "2026-12-01",
   "lion-sands-game-reserve": "2026-11-29",
   "little-palm-island-florida-keys": "2026-11-25",
-  "logis-de-la-cadene": "2026-12-01",
   "longueville-manor-hotel-and-restaurant": "2026-12-03",
   "lovella-negra-mountain": "2026-12-03",
   "lumiere-with-inspirato": "2026-12-02",
@@ -38866,7 +39003,6 @@
   "paradero-todos-santos-exclusive-experiences": "2026-12-03",
   "park-hyatt-kuala-lumpur": "2026-11-25",
   "patina-maldives": "2026-11-25",
-  "pendry-west-hollywood": "2026-11-25",
   "penmaenuchaf": "2026-12-03",
   "pickering-house-inn": "2026-12-02",
   "platan-manor": "2026-12-03",
@@ -38939,7 +39075,6 @@
   "star-tower-studio-city-macao": "2026-12-02",
   "stary-niedzwiedz": "2026-12-01",
   "stonehurst-place-atlanta": "2026-12-03",
-  "strandhotel-dunenmeer-adults-only": "2026-12-03",
   "sujan-sher-bagh": "2026-12-01",
   "susana-balbo-winemakers-house-and-spa-suites-relais-and-chat": "2026-11-25",
   "sussurro": "2026-12-03",
@@ -39021,7 +39156,6 @@
   "version-maquis-citadelle": "2026-12-01",
   "vestige-son-ermita": "2026-12-01",
   "villa-bokeh": "2026-11-25",
-  "villa-cortine": "2026-12-03",
   "villa-des-orangers-relais-chateaux": "2026-12-03",
   "villa-eden-the-private-retreat": "2026-11-25",
   "villa-fontelunga": "2026-12-03",
@@ -39040,14 +39174,12 @@
   "warehouse-by-the-stay": "2026-12-03",
   "wilmina-hotel": "2026-12-03",
   "winvian": "2026-12-02",
-  "wymara-resort-villas-turks-and-caicos": "2026-12-01",
   "xigera-safari-lodge-botswana": "2026-11-25",
   "xinalani": "2026-11-25",
   "xitan-hotel-beijing": "2026-11-25",
   "yala-yallingup-retreat-and-spa": "2026-12-03",
   "yanbai-villa-beijing": "2026-12-01",
   "youonejae": "2026-12-01",
-  "zadun-ritz-carlton-reserve": "2026-11-25",
   "zannier-omaanda": "2026-12-03"
  },
  "updated": "2026-12-03"
