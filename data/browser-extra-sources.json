@@ -784,6 +784,33 @@
    "checked": "2026-12-04"
   }
  ],
+ "cavallo-point-lodge": [
+  {
+   "source": "Expedia",
+   "score": 9.2,
+   "scale": 10,
+   "reviews": 1003,
+   "url": "https://www.expedia.co.uk/Sausalito-Hotels-Cavallo-Point.h1886656.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.2,
+   "scale": 10,
+   "reviews": 207,
+   "url": "https://www.booking.com/hotel/us/cavallo-point.en-gb.html",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/sausalito/cavallo-point",
+   "checked": "2026-12-04",
+   "type": "critic"
+  }
+ ],
  "charlotte-street-hotel-firmdale-hotels": [
   {
    "source": "Expedia",
@@ -1229,6 +1256,27 @@
    "url": "https://www.telegraph.co.uk/travel/destinations/africa/morocco/marrakech/hotels/es-saadi-resort-marrakech-hotel/",
    "checked": "2026-12-04",
    "byline": "Paula Hardy",
+   "type": "critic"
+  }
+ ],
+ "esperanza-auberge-cabo": [
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/mexico/san-lucas/esperanza-cabo-san-lucas",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "The Telegraph",
+   "score": 8,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/central-america/mexico/baja-california/los-cabos/hotels/esperanza-cabo-san-lucas-hotel/",
+   "checked": "2026-12-04",
+   "byline": "Darcie Imbert",
    "type": "critic"
   }
  ],
@@ -2162,6 +2210,34 @@
    "scale": 10,
    "reviews": 219,
    "url": "https://www.booking.com/hotel/jm/hyatt-ziva-rose-hall.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
+ "jardines-de-nivaria-tenerife": [
+  {
+   "source": "The Telegraph",
+   "score": 8,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/europe/spain/canary-islands/tenerife/costa-adeje/hotels/hotel-jardines-de-nivaria/",
+   "checked": "2026-12-04",
+   "byline": "Joe Cawley",
+   "type": "critic"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 596,
+   "url": "https://www.expedia.co.uk/Adeje-Hotels-Hotel-Jardines-De-Nivaria.h1110146.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.3,
+   "scale": 10,
+   "reviews": 528,
+   "url": "https://www.booking.com/hotel/es/jardines-de-nivaria.en-gb.html",
    "checked": "2026-12-04"
   }
  ],
@@ -3223,6 +3299,17 @@
    "checked": "2026-12-04"
   }
  ],
+ "sani-resort": [
+  {
+   "source": "Condé Nast Traveller",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveller.com/article/sani-resort-halkidiki-greece-hotel-review",
+   "checked": "2026-12-04",
+   "type": "critic"
+  }
+ ],
  "savoy-palace": [
   {
    "source": "The Telegraph",
@@ -3676,6 +3763,26 @@
    "type": "critic"
   }
  ],
+ "the-fife-arms": [
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/braemar/the-fife-arms",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "The Telegraph",
+   "score": 9,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/europe/united-kingdom/scotland/highlands/hotels/the-fife-arms-hotel/",
+   "checked": "2026-12-04",
+   "type": "critic"
+  }
+ ],
  "the-gwen-a-luxury-collection-hotel-michigan-avenue-chicago": [
   {
    "source": "Condé Nast Traveler",
@@ -3758,6 +3865,33 @@
    "url": "https://www.cntravellerme.com/hotels/the-jeddah-edition",
    "checked": "2026-12-04",
    "type": "critic"
+  }
+ ],
+ "the-lana-dorchester-dubai": [
+  {
+   "source": "Condé Nast Traveller",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveller.com/hotels/dubai/the-lana-dorchester-collection",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.6,
+   "scale": 10,
+   "reviews": 155,
+   "url": "https://www.expedia.co.uk/Dubai-Hotels-The-Lana.h94894908.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 8.9,
+   "scale": 10,
+   "reviews": 2196,
+   "url": "https://www.booking.com/hotel/ae/the-lana-dorchester-collection-dubai.en-gb.html",
+   "checked": "2026-12-04"
   }
  ],
  "the-leela-palace-udaipur-udaipurs-only": [

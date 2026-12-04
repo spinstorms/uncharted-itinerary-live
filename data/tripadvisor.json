@@ -1940,6 +1940,18 @@
    "status": "OPEN",
    "fetched": "2026-11-29"
   },
+  "andaz-macau": {
+   "locationId": 26694151,
+   "name": "ANDAZ MACAU",
+   "rating": 5,
+   "reviewCount": 3270,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g664891-d26694151-Reviews-Andaz_Macau-Macao.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "andaz-maui-wailea": {
    "locationId": 4459053,
    "name": "Andaz Maui at Wailea Resort, by Hyatt",
@@ -2575,6 +2587,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g186220-d23721078-Reviews-Artist_Residence_Bristol-Bristol_England.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-01"
+  },
+  "artist-residence-cornwall": {
+   "locationId": 2014229,
+   "name": "ARTIST RESIDENCE PENZANCE",
+   "rating": 4.4,
+   "reviewCount": 1186,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g186240-d2014229-Reviews-Artist_Residence_Penzance-Penzance_Cornwall_England.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "artist-residence-london": {
    "locationId": 7085922,
@@ -3584,6 +3608,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g188107-d231860-Reviews-Beau_Rivage_Palace-Lausanne_Canton_of_Vaud.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "beaverbrook-surrey": {
+   "locationId": 12063671,
+   "name": "Beaverbrook",
+   "rating": 4.2,
+   "reviewCount": 473,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g504176-d12063671-Reviews-Beaverbrook_Country_House_Hotel-Leatherhead_Surrey_England.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "beckerwyc-house": {
    "locationId": 26567459,
@@ -7594,6 +7630,18 @@
    "ranking": null,
    "awards": [],
    "url": "https://www.tripadvisor.co.uk/Hotel_Review-g186338-d188937-Reviews-Covent_Garden_Hotel-London_England.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "cowley-manor-experimental": {
+   "locationId": 265835,
+   "name": "COWLEY MANOR",
+   "rating": 3.6,
+   "reviewCount": 159,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g503802-d265835-Reviews-Cowley_Manor-Cowley_Cotswolds_England.html",
    "status": "OPEN",
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
@@ -14532,6 +14580,18 @@
    "status": "OPEN",
    "fetched": "2026-12-01"
   },
+  "hotel-josefine": {
+   "locationId": 21582331,
+   "name": "EUROSTARS JOSEFINE",
+   "rating": 4.7,
+   "reviewCount": 97,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g190454-d21582331-Reviews-Eurostars_Josefine-Vienna.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "hotel-katarina": {
    "locationId": 34291985,
    "name": "Hotel Katarina, Orebić Croatia",
@@ -14889,6 +14949,18 @@
    "status": "OPEN",
    "fetched": "2026-12-02"
   },
+  "hotel-montevideo": {
+   "locationId": 25104562,
+   "name": "HOTEL MONTEVIDEO",
+   "rating": 4.8,
+   "reviewCount": 401,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g294323-d25104562-Reviews-Hotel_Montevideo-Montevideo_Montevideo_Department.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "hotel-motto-vienna": {
    "locationId": 23585844,
    "name": "HOTEL MOTTO",
@@ -15034,6 +15106,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g194856-d202796-Reviews-Hotel_Pitrizza_Costa_Smeralda-Porto_Cervo_Arzachena.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-03"
+  },
+  "hotel-piz-buin-klosters": {
+   "locationId": 253452,
+   "name": "HOTEL PIZ BUIN",
+   "rating": 4.5,
+   "reviewCount": 267,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g198825-d253452-Reviews-Hotel_Piz_Buin-Klosters_Canton_of_Graubunden_Swiss_Alps.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "hotel-place-darmes": {
    "locationId": 254461,
@@ -24790,6 +24874,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "primland-auberge-resorts-collection": {
+   "locationId": 1194079,
+   "name": "The Lodge at Primland, Auberge Collection",
+   "rating": 4.7,
+   "reviewCount": 1525,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g57952-d1194079-Reviews-The_Lodge_at_Primland_Auberge_Collection-Meadows_of_Dan_Virginia.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "princes-palace-resort": {
    "locationId": 32897781,
    "name": "Princes' Palace Resort",
@@ -29329,6 +29425,18 @@
    "status": "OPEN",
    "fetched": "2026-11-29"
   },
+  "st-regis-maldives": {
+   "locationId": 10366347,
+   "name": "The St. Regis Maldives Vommuli Resort",
+   "rating": 4.9,
+   "reviewCount": 1808,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g27987203-d10366347-Reviews-The_St_Regis_Maldives_Vommuli_Resort-Vommuli_Island.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "st-regis-mexico-city": {
    "locationId": 1235434,
    "name": "The St. Regis Mexico City",
@@ -29350,6 +29458,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g499443-d1177214-Reviews-The_St_Regis_Punta_Mita_Resort-Punta_de_Mita_Riviera_Nayarit.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "st-regis-red-sea": {
+   "locationId": 26263585,
+   "name": "THE ST. REGIS RED SEA RESORT",
+   "rating": 4.9,
+   "reviewCount": 167,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g17792905-d26263585-Reviews-The_St_Regis_Red_Sea_Resort-Umluj_Tabuk_Province.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "st-regis-saadiyat-island": {
    "locationId": 2285410,
@@ -37491,6 +37611,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "whatley-manor-hotel-and-spa": {
+   "locationId": 292110,
+   "name": "WHATLEY MANOR",
+   "rating": 4.7,
+   "reviewCount": 1393,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g528768-d292110-Reviews-Whatley_Manor-Easton_Grey_Malmesbury_Cotswolds_England.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "white-barn-inn-auberge-collection": {
    "locationId": 77321,
    "name": "White Barn Inn, Auberge Collection",
@@ -38014,7 +38146,6 @@
   "ambiente-a-landscape-hotel": "2026-11-25",
   "anantara-quy-nhon-villas": "2026-12-03",
   "anantara-uluwatu-bali-resort": "2026-11-25",
-  "andaz-macau": "2026-11-29",
   "andaz-vienna-am-belvedere": "2026-12-02",
   "andaz-xiamen": "2026-11-29",
   "andaz-xintiandi-shanghai": "2026-11-29",
@@ -38024,7 +38155,6 @@
   "argini-syros": "2026-12-01",
   "art-legacy-hotel-baixa-chiado": "2026-12-01",
   "art-paradiso-paradise-city": "2026-12-01",
-  "artist-residence-cornwall": "2026-12-01",
   "asaba-ryokan-izu": "2026-11-25",
   "atami-izusan-karaku": "2026-12-01",
   "au-cur-du-village": "2026-12-01",
@@ -38040,7 +38170,6 @@
   "banyan-tree-ringha": "2026-12-01",
   "bayerischer-hof-munich": "2026-12-01",
   "be-jardin-escondido-by-coppola": "2026-12-01",
-  "beaverbrook-surrey": "2026-11-25",
   "beaverbrook-town-house": "2026-12-01",
   "belvedere-hotel-kingston": "2026-12-01",
   "bergblick": "2026-12-01",
@@ -38103,7 +38232,6 @@
   "cottar-s-1920s-camp": "2026-11-29",
   "courtyard-by-marriott-chiang-mai": "2026-12-02",
   "coverley-villa-est-round-hill-hotel-and-villas": "2026-12-02",
-  "cowley-manor-experimental": "2026-12-01",
   "cristine-bedfor-mahon": "2026-12-01",
   "dar-tantora-the-house-hotel": "2026-12-01",
   "das-achental-resort": "2026-11-25",
@@ -38208,18 +38336,15 @@
   "hotel-hirschen-fine-hotel-restaurant-spa-schwarzenberg": "2026-12-03",
   "hotel-irada-pune-wine-country": "2026-12-01",
   "hotel-jackson": "2026-12-01",
-  "hotel-josefine": "2026-12-01",
   "hotel-la-perla": "2026-12-03",
   "hotel-le-coucou": "2026-12-02",
   "hotel-le-temple-borobudur": "2026-12-01",
   "hotel-le-toiny": "2026-12-02",
   "hotel-lou-pinet-saint-tropez": "2026-12-02",
-  "hotel-montevideo": "2026-12-01",
   "hotel-munchen-palace": "2026-12-01",
   "hotel-okura-manila-at-newport-world-resorts": "2026-12-01",
   "hotel-otavalo": "2026-12-01",
   "hotel-petit-bois": "2026-12-01",
-  "hotel-piz-buin-klosters": "2026-12-01",
   "hotel-restaurant-origines-par-adrien-descouls": "2026-12-01",
   "hotel-restaurant-spa-torkel": "2026-12-01",
   "hotel-saint-augustine": "2026-12-01",
@@ -38364,7 +38489,6 @@
   "posada-del-angel": "2026-12-03",
   "post-lech-arlberg": "2026-12-01",
   "predi-son-jaumell": "2026-12-03",
-  "primland-auberge-resorts-collection": "2026-12-02",
   "prospect-berkshires": "2026-12-01",
   "providence": "2026-12-03",
   "qualia-hamilton-island": "2026-11-25",
@@ -38430,8 +38554,6 @@
   "st-regis-aspen": "2026-11-25",
   "st-regis-bahia-beach-puerto-rico": "2026-11-25",
   "st-regis-costa-mujeres": "2026-11-25",
-  "st-regis-maldives": "2026-11-25",
-  "st-regis-red-sea": "2026-11-25",
   "star-tower-studio-city-macao": "2026-12-02",
   "stary-niedzwiedz": "2026-12-01",
   "stonehurst-place-atlanta": "2026-12-03",
@@ -38541,7 +38663,6 @@
   "waldorf-astoria-seychelles-platte": "2026-11-25",
   "wanosato": "2026-12-03",
   "warehouse-by-the-stay": "2026-12-03",
-  "whatley-manor-hotel-and-spa": "2026-11-25",
   "wilmina-hotel": "2026-12-03",
   "winvian": "2026-12-02",
   "wymara-resort-villas-turks-and-caicos": "2026-12-01",
