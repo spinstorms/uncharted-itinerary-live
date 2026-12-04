@@ -1511,6 +1511,26 @@
    "checked": "2026-12-04"
   }
  ],
+ "cheval-old-town-chambers": [
+  {
+   "source": "Expedia",
+   "score": 9.6,
+   "scale": 10,
+   "reviews": 1007,
+   "url": "https://www.expedia.co.uk/Edinburgh-Hotels-Cheval-Old-Town-Chambers.h6175181.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "The Telegraph",
+   "score": 9,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/europe/united-kingdom/scotland/edinburgh/hotels/old-town-chambers-luxury-serviced-apartments-hotel/",
+   "checked": "2026-12-04",
+   "byline": "Linda Macdonald",
+   "type": "critic"
+  }
+ ],
  "chileno-bay-auberge-cabo": [
   {
    "source": "Condé Nast Traveler",
@@ -3674,6 +3694,24 @@
    "checked": "2026-12-04"
   }
  ],
+ "hotel-marthof-basel": [
+  {
+   "source": "Expedia",
+   "score": 9.6,
+   "scale": 10,
+   "reviews": 905,
+   "url": "https://www.expedia.co.uk/Basel-Hotels-Hotel-Marthof-Basel.h65344653.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.2,
+   "scale": 10,
+   "reviews": 1919,
+   "url": "https://www.booking.com/hotel/ch/marthof-basel.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
  "hotel-metropole-venice": [
   {
    "source": "The Telegraph",
@@ -4291,6 +4329,24 @@
    "checked": "2026-12-04"
   }
  ],
+ "la-maison-des-tetes": [
+  {
+   "source": "Expedia",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 291,
+   "url": "https://www.expedia.co.uk/Colmar-Hotels-La-Maison-Des-Tetes-Relais-Chateaux.h1329950.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9,
+   "scale": 10,
+   "reviews": 521,
+   "url": "https://www.booking.com/hotel/fr/la-maison-des-tetes.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
  "la-reserve-geneve": [
   {
    "source": "Condé Nast Traveler",
@@ -4499,6 +4555,52 @@
    "url": "https://www.cntraveler.com/hotels/saulieu/le-relais-bernard-loiseau",
    "checked": "2026-12-04",
    "type": "critic"
+  }
+ ],
+ "le-tahaa-pearl-resorts": [
+  {
+   "source": "Booking.com",
+   "score": 9.7,
+   "scale": 10,
+   "reviews": 172,
+   "url": "https://www.booking.com/hotel/pf/le-taha-a-island-resort-amp-spa.en-gb.html",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.6,
+   "scale": 10,
+   "reviews": 425,
+   "url": "https://www.expedia.com/Tahaa-Hotels-Le-Tahaa-By-Pearl-Resorts.h867189.Hotel-Information",
+   "checked": "2026-12-04"
+  }
+ ],
+ "le-vieux-logis": [
+  {
+   "source": "The Telegraph",
+   "score": 8,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/europe/france/dordogne/hotels/le-vieux-logis-hotel/",
+   "checked": "2026-12-04",
+   "byline": "Catherine Cooper",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.5,
+   "scale": 10,
+   "reviews": 92,
+   "url": "https://www.booking.com/hotel/fr/le-vieux-logis.en-gb.html",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 68,
+   "url": "https://www.expedia.co.uk/Tremolat-Hotels-Hotel-Le-Vieux-Logis.h536070.Hotel-Information",
+   "checked": "2026-12-04"
   }
  ],
  "lefay-resort-and-spa-dolomiti": [
@@ -7454,6 +7556,24 @@
    "scale": 10,
    "reviews": 485,
    "url": "https://uk.hotels.com/ho327104/the-upper-house-hong-kong-hong-kong-sar/",
+   "checked": "2026-12-04"
+  }
+ ],
+ "the-victoria": [
+  {
+   "source": "Expedia",
+   "score": 9.6,
+   "scale": 10,
+   "reviews": 986,
+   "url": "https://www.expedia.co.uk/Killarney-Hotels-The-Victoria.h2139554.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.3,
+   "scale": 10,
+   "reviews": 1052,
+   "url": "https://www.booking.com/hotel/ie/victoriahousekillarney.en-gb.html",
    "checked": "2026-12-04"
   }
  ],
