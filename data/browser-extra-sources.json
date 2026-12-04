@@ -1,4 +1,14 @@
 {
+ "alexander-house-and-utopia-spa-an-slh-hotel": [
+  {
+   "source": "Booking.com",
+   "score": 7.8,
+   "scale": 10,
+   "reviews": 466,
+   "url": "https://www.booking.com/hotel/gb/alexander-house-and-utopia-spa.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
  "amanvari": [
   {
    "source": "Travel + Leisure",
@@ -35,6 +45,24 @@
    "scale": 10,
    "reviews": 1266,
    "url": "https://www.booking.com/hotel/de/andaz-munich-schwabinger-tor.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
+ "andaz-seoul-gangnam-by-hyatt": [
+  {
+   "source": "Expedia",
+   "score": 9.2,
+   "scale": 10,
+   "reviews": 804,
+   "url": "https://www.expedia.co.uk/Seoul-Hotels-Andaz-Seoul-Gangnam.h38656543.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 8.8,
+   "scale": 10,
+   "reviews": 276,
+   "url": "https://www.booking.com/hotel/kr/andaz-seoul-gangnam.en-gb.html",
    "checked": "2026-12-04"
   }
  ],
@@ -400,6 +428,43 @@
    "reviews": 252,
    "url": "https://www.booking.com/hotel/ag/cocos-all-inclusive.en-gb.html",
    "checked": "2026-12-04"
+  }
+ ],
+ "conservatorium-hotel": [
+  {
+   "source": "Booking.com",
+   "score": 8.3,
+   "scale": 10,
+   "reviews": 290,
+   "url": "https://www.booking.com/hotel/nl/conservatorium-amsterdam.en-gb.html",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "The Telegraph",
+   "score": 9,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/europe/netherlands/amsterdam/hotels/conservatorium-hotel/",
+   "checked": "2026-12-04",
+   "byline": "Rodney Bolt",
+   "type": "critic"
+  },
+  {
+   "source": "Hotels.com",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 628,
+   "url": "https://uk.hotels.com/ho392880/conservatorium-hotel-amsterdam-netherlands/",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/amsterdam/mandarin-oriental-conservatorium-amsterdam",
+   "checked": "2026-12-04",
+   "type": "critic"
   }
  ],
  "de-leurope-amsterdam": [
@@ -933,6 +998,24 @@
    "checked": "2026-12-04"
   }
  ],
+ "hipotels-natura-palace-lanzarote": [
+  {
+   "source": "Booking.com",
+   "score": 9,
+   "scale": 10,
+   "reviews": 1549,
+   "url": "https://www.booking.com/hotel/es/hipotels-natura-palace.en-gb.html",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.2,
+   "scale": 10,
+   "reviews": 394,
+   "url": "https://www.expedia.co.uk/Yaiza-Hotels-Hipotels-Natura-Palace-Adults-Only.h1468176.Hotel-Information",
+   "checked": "2026-12-04"
+  }
+ ],
  "hotel-b": [
   {
    "source": "Expedia",
@@ -1192,6 +1275,41 @@
    "type": "critic"
   }
  ],
+ "hotel-zaza-dallas": [
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/united-states/united-states/dallas/hotel-zaza-dallas",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 1981,
+   "url": "https://www.expedia.com/Dallas-Hotels-Hotel-ZaZa-Dallas.h899348.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9,
+   "scale": 10,
+   "reviews": 198,
+   "url": "https://www.booking.com/hotel/us/zaza-dallas.html",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Hotels.com",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 1981,
+   "url": "https://www.hotels.com/ho206221/hotel-zaza-dallas-dallas-united-states-of-america/",
+   "checked": "2026-12-04"
+  }
+ ],
  "hyatt-hotel-canberra-a-park-hyatt-hotel": [
   {
    "source": "Expedia",
@@ -1444,6 +1562,33 @@
    "scale": null,
    "reviews": null,
    "url": "https://www.cntraveller.com/hotels/lilloy-lindenberg-norway",
+   "checked": "2026-12-04",
+   "type": "critic"
+  }
+ ],
+ "mandarin-oriental-conservatorium-amsterdam": [
+  {
+   "source": "Expedia",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 628,
+   "url": "https://www.expedia.com/Amsterdam-Hotels-Mandarin-Oriental-Conservatorium.h4633720.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 8.3,
+   "scale": 10,
+   "reviews": 290,
+   "url": "https://www.booking.com/hotel/nl/conservatorium-amsterdam.en-gb.html",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/amsterdam/mandarin-oriental-conservatorium-amsterdam",
    "checked": "2026-12-04",
    "type": "critic"
   }
@@ -1818,6 +1963,14 @@
    "scale": 10,
    "reviews": 89,
    "url": "https://www.expedia.com/Dubai-Hotels-SIRO-One-ZaAbeel.h100150630.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 8.9,
+   "scale": 10,
+   "reviews": 1428,
+   "url": "https://www.booking.com/hotel/ae/siro-one-zabeel.en-gb.html",
    "checked": "2026-12-04"
   }
  ],

@@ -6460,6 +6460,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "columns": {
+   "locationId": 115268,
+   "name": "COLUMNS",
+   "rating": 3.6,
+   "reviewCount": 25,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g60864-d115268-Reviews-Columns-New_Orleans_Louisiana.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "commodore-perry-estate-auberge-collection": {
    "locationId": 19899154,
    "name": "Commodore Perry Estate, Auberge Collection",
@@ -7178,6 +7190,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g297930-d26797773-Reviews-Courtyard_by_Marriott_Phuket_Patong_Beach_Resort-Patong_Kathu.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-02"
+  },
+  "courtyard-phuket-patong-beach": {
+   "locationId": 26797773,
+   "name": "Courtyard by Marriott Phuket, Patong Beach Resort",
+   "rating": 4.9,
+   "reviewCount": 2226,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g297930-d26797773-Reviews-Courtyard_by_Marriott_Phuket_Patong_Beach_Resort-Patong_Kathu_Phuket.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "courtyard-seminyak": {
    "locationId": 6635852,
@@ -8056,6 +8080,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g13074027-d1146358-Reviews-Dusit_Thani_Lakeview_Cairo-New_Cairo_City_Cairo_Governorate.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-01"
+  },
+  "dwarikas-sanctuary": {
+   "locationId": 338408,
+   "name": "DWARIKA'S SANCTUARY",
+   "rating": 4.8,
+   "reviewCount": 345,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g317113-d338408-Reviews-Dwarika_s_Sanctuary-Dhulikhel_Bagmati_Zone_Central_Region.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "dylan-hotel": {
    "locationId": 601516,
@@ -13837,6 +13873,18 @@
    "status": "OPEN",
    "fetched": "2026-12-01"
   },
+  "hotel-la-compania-casco-antiguo": {
+   "locationId": 23738023,
+   "name": "HOTEL LA COMPAÑÍA, CASCO ANTIGUO",
+   "rating": 4.8,
+   "reviewCount": 875,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g294480-d23738023-Reviews-Hotel_La_Compania_Casco_Antiguo-Panama_City_Panama_Province.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "hotel-landhaus-wachtelhof": {
    "locationId": 622307,
    "name": "Hotel Landhaus Wachtelhof",
@@ -18981,6 +19029,18 @@
    "status": "OPEN",
    "fetched": "2026-12-01"
   },
+  "maison-albar-limperator": {
+   "locationId": 17610126,
+   "name": "MAISON ALBAR",
+   "rating": 4.6,
+   "reviewCount": 743,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g187154-d17610126-Reviews-Maison_Albar_L_Imperator-Nimes_Gard_Occitanie.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "maison-barriere-vendome": {
    "locationId": 31471589,
    "name": "Maison Barriere Vendome",
@@ -20150,6 +20210,18 @@
    "ranking": null,
    "awards": [],
    "url": "https://www.tripadvisor.co.uk/Hotel_Review-g659924-d15179918-Reviews-Melia_Vinpearl_Quang_Binh-Dong_Hoi_Quang_Binh_Province.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "meneghetti-wine-hotel-and-winery": {
+   "locationId": 4455098,
+   "name": "Meneghetti Wine Hotel & Winery",
+   "rating": 4.4,
+   "reviewCount": 298,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g303799-d4455098-Reviews-Meneghetti_Wine_Hotel_Winery-Bale_Istria.html",
    "status": "OPEN",
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
@@ -22970,6 +23042,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g194791-d202936-Reviews-Patria_Palace_Hotel-Lecce_Province_of_Lecce.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-03"
+  },
+  "patrick-hellmann-schlosshotel": {
+   "locationId": 199421,
+   "name": "SCHLOSSHOTEL BERLIN",
+   "rating": 4.5,
+   "reviewCount": 1123,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g187323-d199421-Reviews-Schlosshotel_Berlin-Berlin.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "pendry-chicago": {
    "locationId": 23228472,
@@ -29385,6 +29469,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "the-darling": {
+   "locationId": 2332600,
+   "name": "THE DARLING",
+   "rating": 4.7,
+   "reviewCount": 2189,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g255060-d2332600-Reviews-The_Darling-Sydney_New_South_Wales.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "the-datai-langkawi": {
    "locationId": 302014,
    "name": "The Datai Langkawi",
@@ -30759,6 +30855,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g33364-d2557595-Reviews-The_Mining_Exchange_Hotel-Colorado_Springs_El_Paso_County.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-03"
+  },
+  "the-mirror-lake-inn-resort-and-spa": {
+   "locationId": 93275,
+   "name": "MIRROR LAKE INN RESORT & SPA",
+   "rating": 4.7,
+   "reviewCount": 1936,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g48023-d93275-Reviews-Mirror_Lake_Inn_Resort_Spa-Lake_Placid_New_York.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "the-mitsui-kyoto": {
    "locationId": 21150651,
@@ -32551,6 +32659,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g3208438-d11864394-Reviews-The_Shore_Club_Turks_&_Caicos-Long_Bay_Beach_Providenciales.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-27"
+  },
+  "the-siam-bangkok": {
+   "locationId": 2553477,
+   "name": "THE SIAM",
+   "rating": 4.8,
+   "reviewCount": 1055,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g293916-d2553477-Reviews-The_Siam-Bangkok.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "the-silo-hotel-cape-town": {
    "locationId": 12223139,
@@ -35755,6 +35875,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "widmann-s-lowen": {
+   "locationId": 1832263,
+   "name": "WIDMANN'S LOEWEN",
+   "rating": 4.6,
+   "reviewCount": 91,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g1849237-d1832263-Reviews-Widmann_s_Loewen-Koenigsbronn_Baden_Wurttemberg.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "wild-coast-tented-lodge": {
    "locationId": 12973489,
    "name": "Wild Coast Tented Lodge - Relais & Châteaux",
@@ -36316,7 +36448,6 @@
   "clayoquot-wilderness-lodge": "2026-11-25",
   "clayton-hotel-members-club-cherry-creek-denver": "2026-12-01",
   "colon-guanahani-tenerife": "2026-11-25",
-  "columns": "2026-12-01",
   "como-laucala-island-fiji": "2026-11-25",
   "como-maalifushi": "2026-11-25",
   "como-uma-ubud": "2026-11-25",
@@ -36352,7 +36483,6 @@
   "downtown-l-a-proper-hotel": "2026-12-01",
   "dreamers-bnb": "2026-12-01",
   "dvorets-trezini": "2026-12-02",
-  "dwarikas-sanctuary": "2026-12-01",
   "eagles-nest": "2026-12-01",
   "eclipse-at-half-moon-jamaica": "2026-11-25",
   "ecrin-blanc-resort-courchevel": "2026-12-03",
@@ -36466,7 +36596,6 @@
   "hotel-irada-pune-wine-country": "2026-12-01",
   "hotel-jackson": "2026-12-01",
   "hotel-josefine": "2026-12-01",
-  "hotel-la-compania-casco-antiguo": "2026-12-03",
   "hotel-la-perla": "2026-12-03",
   "hotel-le-coucou": "2026-12-02",
   "hotel-le-temple-borobudur": "2026-12-01",
@@ -36596,7 +36725,6 @@
   "lympstone-manor-hotel-restaurant-and-vineyard": "2026-12-03",
   "maalot-roma": "2026-12-03",
   "magee-homestead": "2026-12-03",
-  "maison-albar-limperator": "2026-12-03",
   "maison-douce-epoque-deauville": "2026-12-01",
   "maison-metier": "2026-12-03",
   "maison-soclo": "2026-12-01",
@@ -36609,7 +36737,6 @@
   "maximilian": "2026-12-03",
   "melia-fuerteventura": "2026-11-25",
   "memmo-principe-real": "2026-12-03",
-  "meneghetti-wine-hotel-and-winery": "2026-12-03",
   "mgm-grand": "2026-12-03",
   "milaidhoo-maldives": "2026-11-25",
   "montage-kapalua-bay": "2026-11-25",
@@ -36652,7 +36779,6 @@
   "park-hyatt-kuala-lumpur": "2026-11-25",
   "parkhotel-egerner-hofe": "2026-11-25",
   "patina-maldives": "2026-11-25",
-  "patrick-hellmann-schlosshotel": "2026-11-25",
   "pendry-west-hollywood": "2026-11-25",
   "penmaenuchaf": "2026-12-03",
   "pickering-house-inn": "2026-12-02",
@@ -36775,7 +36901,6 @@
   "the-colony-hotel": "2026-12-03",
   "the-comodo-bad-gastein": "2026-12-03",
   "the-cottages-at-little-saint": "2026-12-03",
-  "the-darling": "2026-12-03",
   "the-dorchester-dorchester-collection": "2026-11-25",
   "the-douglas": "2026-12-01",
   "the-feathers-hotel-at-woodstock": "2026-12-01",
@@ -36801,7 +36926,6 @@
   "the-marlborough-boutique-hotel-vineyard": "2026-12-02",
   "the-marquesa-hotel": "2026-11-25",
   "the-middle-house-shanghai": "2026-11-27",
-  "the-mirror-lake-inn-resort-and-spa": "2026-12-03",
   "the-munro-boutique-hotel": "2026-12-03",
   "the-norumbega": "2026-11-29",
   "the-oberoi-beach-resort-bali": "2026-11-25",
@@ -36820,7 +36944,6 @@
   "the-royal-madikwe-luxury-safari-villas": "2026-12-02",
   "the-samling-hotel": "2026-11-25",
   "the-sandpiper": "2026-12-03",
-  "the-siam-bangkok": "2026-11-25",
   "the-singular-santiago": "2026-12-03",
   "the-standard-huruvalhi-maldives": "2026-12-03",
   "the-stavrand-russian-river-valley": "2026-12-03",
@@ -36879,7 +37002,6 @@
   "wanosato": "2026-12-03",
   "warehouse-by-the-stay": "2026-12-03",
   "whatley-manor-hotel-and-spa": "2026-11-25",
-  "widmann-s-lowen": "2026-12-03",
   "wilmina-hotel": "2026-12-03",
   "winvian": "2026-12-02",
   "wymara-resort-villas-turks-and-caicos": "2026-12-01",
