@@ -882,6 +882,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "alila-yangshuo": {
+   "locationId": 12543072,
+   "name": "YANGSHUO SUGAR HOUSE",
+   "rating": 4.8,
+   "reviewCount": 684,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g303712-d12543072-Reviews-Yangshuo_Sugar_House-Yangshuo_County_Guangxi.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "allinge-badehotel": {
    "locationId": 1188288,
    "name": "Allinge Badehotel",
@@ -3641,6 +3653,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g152773-d12496253-Reviews-Banyan_Tree_Puebla-Puebla.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-01"
+  },
+  "banyan-tree-ringha": {
+   "locationId": 578973,
+   "name": "BANYAN TREE RINGHA",
+   "rating": 4.9,
+   "reviewCount": 1783,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g670561-d578973-Reviews-Banyan_Tree_Ringha-Shangri_La_County_Diqing_Tibetan_Autonomous_Prefecture_Yunnan.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "banyan-tree-samui": {
    "locationId": 1796660,
@@ -9728,6 +9752,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g186605-d601516-Reviews-Dylan_Hotel-Dublin_County_Dublin.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-01"
+  },
+  "eagles-nest": {
+   "locationId": 265334,
+   "name": "EAGLES NEST",
+   "rating": 4.8,
+   "reviewCount": 184,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g255679-d265334-Reviews-Eagles_Nest-Russell_Bay_of_Islands_Northland_Region_North_Island.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "eala-my-lakeside-dream": {
    "locationId": 18846688,
@@ -19483,6 +19519,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "kamalame-cay-bahamas": {
+   "locationId": 149412,
+   "name": "KAMALAME CAY",
+   "rating": 4.5,
+   "reviewCount": 531,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g147425-d149412-Reviews-Kamalame_Cay-Andros_Out_Islands_Bahamas.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "kamalaya-wellness-sanctuary": {
    "locationId": 601433,
    "name": "KAMALAYA KOH SAMUI",
@@ -28978,6 +29026,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "relais-de-la-poste": {
+   "locationId": 288226,
+   "name": "RELAIS DE LA POSTE",
+   "rating": 4.2,
+   "reviewCount": 234,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g780764-d288226-Reviews-Relais_De_La_Poste-Magescq_Landes_Nouvelle_Aquitaine.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "relais-roncolo-1888": {
    "locationId": 14412038,
    "name": "Relais Roncolo 1888, an SLH Hotel",
@@ -37208,6 +37268,18 @@
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
   },
+  "the-point": {
+   "locationId": 115817,
+   "name": "THE POINT",
+   "rating": 4.9,
+   "reviewCount": 151,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g48561-d115817-Reviews-The_Point-Saranac_Lake_New_York.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "the-porter-house-hotel-sydney-mgallery": {
    "locationId": 24095584,
    "name": "The Porter House Hotel Sydney - MGallery",
@@ -37384,6 +37456,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g297565-d1886109-Reviews-The_Remote_Resort_Fiji_Islands-Savusavu_Vanua_Levu.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "the-reserve-hotel": {
+   "locationId": 26856891,
+   "name": "The Reserve",
+   "rating": 4.9,
+   "reviewCount": 262,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g189167-d26856891-Reviews-The_Reserve_within_Savoy_Palace_The_Leading_Hotels_of_the_World-Funchal_Madeira_Madei.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "the-resort-at-paws-up": {
    "locationId": 528223,
@@ -43093,7 +43177,6 @@
   "45-park-lane-dorchester-collection": "2026-11-25",
   "airelles-palladio-venezia": "2026-12-01",
   "airelles-venezia-a-virtuoso-preview-property": "2026-11-25",
-  "alila-yangshuo": "2026-11-27",
   "alpine-falls-ranch": "2026-11-25",
   "aluka-bingin": "2026-12-03",
   "aman-summer-palace-beijing": "2026-11-27",
@@ -43106,7 +43189,6 @@
   "auberge-tokito": "2026-12-01",
   "avalon-coastal-retreat": "2026-12-02",
   "ayurveda-resort-sonnhof-gmbh-co-kg": "2026-12-03",
-  "banyan-tree-ringha": "2026-12-01",
   "bayerischer-hof-munich": "2026-12-01",
   "belvedere-hotel-kingston": "2026-12-01",
   "boen-gard": "2026-12-01",
@@ -43121,7 +43203,6 @@
   "coverley-villa-est-round-hill-hotel-and-villas": "2026-12-02",
   "dar-tantora-the-house-hotel": "2026-12-01",
   "deqin-meri-poodom": "2026-12-01",
-  "eagles-nest": "2026-12-01",
   "eclipse-at-half-moon-jamaica": "2026-11-25",
   "el-questro-the-homestead": "2026-12-01",
   "en-hotel": "2026-12-01",
@@ -43165,7 +43246,6 @@
   "jaskolka-dom-i-spa": "2026-12-03",
   "jivana-miyakojima": "2026-12-01",
   "jumeirah-himalayas-hotel-shanghai": "2026-12-03",
-  "kamalame-cay-bahamas": "2026-11-25",
   "katikies-santorini-pelagos-house": "2026-12-03",
   "kin-house-wiltshire": "2026-11-25",
   "kinugawa-keisui": "2026-12-03",
@@ -43193,7 +43273,6 @@
   "quercus": "2026-12-01",
   "raffles-at-galaxy-macau": "2026-12-03",
   "raffles-maldives-meradhoo": "2026-11-25",
-  "relais-de-la-poste": "2026-12-01",
   "sani-resort": "2026-11-27",
   "seaham-hall-hotel": "2026-12-03",
   "seminary-hill-orchard-cidery": "2026-12-01",
@@ -43229,9 +43308,7 @@
   "the-manse": "2026-12-01",
   "the-munro-boutique-hotel": "2026-12-03",
   "the-opposite-house-beijing": "2026-11-27",
-  "the-point": "2026-12-03",
   "the-potlatch-club-boutique-hotel": "2026-12-01",
-  "the-reserve-hotel": "2026-12-01",
   "the-royal-hotel": "2026-12-01",
   "the-singular-santiago": "2026-12-03",
   "tillingham-winery": "2026-12-01",
