@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T20:05:26+00:00",
+ "updatedAt": "2026-12-04T00:21:09+00:00",
  "note": "LiteAPI (Nuitee) hotel photos, licensed for display with bookings. Max 8 per hotel.",
  "matchedByName": [],
  "hotels": {
@@ -25817,6 +25817,45 @@
     }
    ]
   },
+  "courtyard-bangkok-sukhumvit-20": {
+   "src": "liteapi",
+   "liteapiId": "lp8b0b1",
+   "liteapiName": "Courtyard by Marriott Bangkok Sukhumvit 20",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/550504976.jpg",
+     "c": "building"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/477035055.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/550505021.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/477035100.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/550505018.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/477035064.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/477035043.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/550505002.jpg",
+     "c": ""
+    }
+   ]
+  },
   "courtyard-by-marriott-bali-seminyak-resort": {
    "src": "liteapi",
    "liteapiId": "lp7056b",
@@ -25935,6 +25974,84 @@
    ]
   },
   "courtyard-by-marriott-phuket-patong-beach-resort": {
+   "src": "liteapi",
+   "liteapiId": "lp3fe48",
+   "liteapiName": "Courtyard by Marriott Phuket, Patong Beach Resort",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/545840458.jpg",
+     "c": "building"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/526577744.jpg",
+     "c": "recepcion & lobby"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/525276938.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/551908455.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/581031276.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/545843529.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/592495982.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/589195116.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "courtyard-danang-han-river": {
+   "src": "liteapi",
+   "liteapiId": "lp65876e29",
+   "liteapiName": "Courtyard by Marriott Danang Han River",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/ex_f8fa4d09_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_7846bd07_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_e386df8a_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_bdf3f518_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_4e0c9ec4_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_80425e45_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_84f60048_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_7c63f9c7_z.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "courtyard-phuket-patong-beach": {
    "src": "liteapi",
    "liteapiId": "lp3fe48",
    "liteapiName": "Courtyard by Marriott Phuket, Patong Beach Resort",
@@ -27178,6 +27295,45 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/390136569.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "das-stue": {
+   "src": "liteapi",
+   "liteapiId": "lp65300",
+   "liteapiName": "Hotel Das Stue Berlin",
+   "photos": [
+    {
+     "u": "https://www.das-stue.com/wp-content/uploads/sites/133/2021/07/So_-Berlin-Das-Stue-Hotel-_-Eingang-Lobby-1024x647.jpg",
+     "c": "lobby_entrance"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/62345255.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/24622630.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/345193009.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/345192952.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/345193027.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/345192989.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/345193030.jpg",
      "c": ""
     }
    ]
@@ -32380,6 +32536,45 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/ex_15446485-45ffb66d.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "fairfield-bali-kuta-sunset-road": {
+   "src": "liteapi",
+   "liteapiId": "lp279836",
+   "liteapiName": "Fairfield by Marriott Bali Kuta Sunset Road",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/463629124.jpg",
+     "c": "building"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/508868461.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/508868422.jpg",
+     "c": "recepcion & lobby"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/484623712.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/484623711.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/472697978.jpg",
+     "c": "balance & terrace"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/508868459.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/508868425.jpg",
      "c": ""
     }
    ]
@@ -46207,6 +46402,45 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/601546558.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "hilton-garden-inn-bali-ngurah-rai": {
+   "src": "liteapi",
+   "liteapiId": "lp70b17",
+   "liteapiName": "Hilton Garden Inn Bali Ngurah Rai Airport",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/483826989.jpg",
+     "c": "building"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/483826999.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/483827043.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/483827112.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/483827136.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/483827012.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/483827115.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/483827125.jpg",
      "c": ""
     }
    ]
@@ -114168,6 +114402,45 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/590384065.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "the-leela-palace-bengaluru-garden-city-s-only-modern-palace-hotel": {
+   "src": "liteapi",
+   "liteapiId": "lp3084c",
+   "liteapiName": "The Leela Palace Bengaluru",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/48254908.jpg",
+     "c": "building"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/293980692.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/34137958.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/286888225.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/34137938.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/291844530.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/34138037.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/34138038.jpg",
      "c": ""
     }
    ]
