@@ -679,3 +679,9 @@ Scores now include Booking.com/Expedia/Hotels.com (20+ reviews) and critic score
 - Keeps Oliver's must-haves: widgets with real photos (iPhone, iPad, CarPlay), Watch app, one blended score, head-to-head,
   guide link, newest video, App Store QR + link. stayodds.com links carry utm_source=<blog>&utm_medium=email&utm_campaign=blogger-feedback.
 - First one sent with the new template: Suitcase Magazine (submissions@). Earlier sends (20 emails + 4 forms incl. The Hotel Guru) used the old template.
+
+## 4 Dec 2026 (16:30): Supabase free egress exceeded (5.22 of 5 GB, cycle 21 Nov to 21 Dec)
+- Cause: whole-table downloads from CI. App OTA runs (about 130 in 3 days) each pulled every table for the bundled snapshot, and data jobs (apply-pending-reviews ran 26 times in a day, fill-missing-ratings, etc.) each ran build_stayodds_site.py --data-only, which downloads every table. The website itself doesn't read the database.
+- Fixes: (1) app repo: OTA/EAS/mockup workflows pull hotel data at most twice a day (actions/cache slot). (2) here: migration 006 adds public.table_versions, bumped by triggers on the 8 data tables; sb_get_all reuses a cached table (.sb-cache, actions/cache per day) unless table_versions says it changed. Every workflow that runs --data-only has the cache step.
+- RULE for new data jobs: don't add new whole-table downloads; run build_stayodds_site.py with the cache step, batch changes into fewer runs.
+- N35 is live: live-activity-push deployed (Verify JWT off), APNs key 5RT74R7CJL, secrets set by Oliver, pg_cron every 5 min (ticks rate-limited in live_activity_ticks; no CRON_SECRET).
