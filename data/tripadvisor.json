@@ -7449,6 +7449,18 @@
    "status": "OPEN",
    "fetched": "2026-12-01"
   },
+  "das-kranzbach-hotel-and-wellness-retreat": {
+   "locationId": 1199323,
+   "name": "DAS KRANZBACH",
+   "rating": 4.5,
+   "reviewCount": 869,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g1053583-d1199323-Reviews-Das_Kranzbach-Krun_Upper_Bavaria_Bavaria.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "das-kronthaler": {
    "locationId": 1816389,
    "name": "Das Kronthaler",
@@ -36468,7 +36480,6 @@
   "dar-tantora-the-house-hotel": "2026-12-01",
   "das-achental-resort": "2026-11-25",
   "das-graseck-mountain-hideaway-healthcare": "2026-12-01",
-  "das-kranzbach-hotel-and-wellness-retreat": "2026-11-25",
   "dasposthotel": "2026-12-01",
   "de-plesman-hotel-the-hague": "2026-12-01",
   "denis-private-island-seychelles": "2026-12-01",
