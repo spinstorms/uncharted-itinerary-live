@@ -410,3 +410,4 @@ html .h2h-swap-col .btn-outline,html .h2h-swap-btn{background:#FFFFFF!important;
   html .site-header .nav-trips-pill{display:none!important}
   html #so-lang{margin-left:6px!important}
 }
+.app-store-btn.app-link-ghost{background:transparent!important;color:#FFFFFF!important;border:1.5px solid rgba(255,255,255,.55)}

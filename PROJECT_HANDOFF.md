@@ -511,3 +511,7 @@ Nothing paid (Tripadvisor, Google ratings) runs on a schedule. Those run only wh
 - Running tally at the top of data/browser-rating-check.json.
 - Resume: scripts/browser/ta/README.md; next index in ta-todo.json is 139 (of 1151). Extra review sites
   (data/browser-extra-sources.json) and the remaining ~48 photo hotels not started in this run.
+
+## 4 Dec 2026, 04:10 — homepage app banner contrast
+- "About the app" / "User guide" ghost buttons in the dark app banner rendered dark-on-dark: `.app-store-btn{color:#141210!important}` in assets/stayodds-light.css (loaded later) beat the inline `.app-link-ghost` rule. Fixed with higher-specificity `.app-store-btn.app-link-ghost` (inline style in stayodds-src/compare/index.html + appended to stayodds-light.css), css cache-bust v=26.
+- /press/ checked live: returns 200 on stayodds.com (/press redirects to /press/). A 404 was most likely a cached response from before it was deployed.
