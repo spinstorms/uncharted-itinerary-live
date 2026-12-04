@@ -3117,6 +3117,18 @@
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
   },
+  "bahia-vik-jose-ignacio": {
+   "locationId": 7645608,
+   "name": "BAHIA VIK JOSE IGNACIO",
+   "rating": 4.5,
+   "reviewCount": 135,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g982602-d7645608-Reviews-Bahia_Vik_Jose_Ignacio-Jose_Ignacio_Maldonado_Department.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "bairro-alto-hotel": {
    "locationId": 548451,
    "name": "Bairro Alto Hotel",
@@ -5861,6 +5873,18 @@
    "status": "OPEN",
    "fetched": "2026-12-01"
   },
+  "castello-di-reschio-umbria": {
+   "locationId": 553474,
+   "name": "RESCHIO",
+   "rating": 4.2,
+   "reviewCount": 93,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g1509136-d553474-Reviews-Reschio-Lisciano_Niccone_Province_of_Perugia_Umbria.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "castello-di-vicarello": {
    "locationId": 565395,
    "name": "Castello di Vicarello",
@@ -8390,6 +8414,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g635835-d489937-Reviews-Domaine_Des_Andeols-Saint_Saturnin_les_Apt_Apt.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-01"
+  },
+  "domaine-des-etangs": {
+   "locationId": 320815,
+   "name": "Domaine des Etangs, Auberge Collection",
+   "rating": 4.8,
+   "reviewCount": 319,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g562723-d320815-Reviews-Domaine_des_Etangs_Auberge_Collection-Massignac_Charente_Nouvelle_Aquitaine.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "domaine-la-ferme-hi-bride": {
    "locationId": 24865631,
@@ -12746,6 +12782,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "grays-court-hotel-and-the-bow-room-restaurant": {
+   "locationId": 2248493,
+   "name": "GRAYS COURT HOTEL",
+   "rating": 4.6,
+   "reviewCount": 823,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g186346-d2248493-Reviews-Grays_Court_Hotel-York_North_Yorkshire_England.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "great-fosters": {
    "locationId": 193476,
    "name": "Great Fosters",
@@ -14216,6 +14264,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "hotel-de-la-plage": {
+   "locationId": 260558,
+   "name": "HOTEL DE LA PLAGE",
+   "rating": 4.3,
+   "reviewCount": 295,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g1200887-d260558-Reviews-Hotel_De_La_Plage-Plonevez_Porzay_Finistere_Brittany.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "hotel-de-la-ville-a-rocco-forte-hotel": {
    "locationId": 17399393,
    "name": "Hotel de la Ville, a Rocco Forte hotel",
@@ -14666,6 +14726,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g1025035-d1050025-Reviews-Heinzler_Am_See-Immenstaad_Baden_Württemberg.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-01"
+  },
+  "hotel-hirschen-fine-hotel-restaurant-spa-schwarzenberg": {
+   "locationId": 614192,
+   "name": "HOTEL HIRSCHEN FINE HOTEL, RESTAURANT & SPA",
+   "rating": 4.5,
+   "reviewCount": 409,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g666186-d614192-Reviews-Hotel_Hirschen_Fine_Hotel_Restaurant_Spa-Schwarzenberg_Bregenzerwald_Vorarlberg_Austria.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "hotel-icon-hong-kong": {
    "locationId": 2031570,
@@ -18299,6 +18371,18 @@
    "status": "OPEN",
    "fetched": "2026-12-01"
   },
+  "la-ferme-saint-simeon": {
+   "locationId": 196109,
+   "name": "LA FERME SAINT SIMEON",
+   "rating": 4.6,
+   "reviewCount": 2802,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g187189-d196109-Reviews-La_Ferme_Saint_Simeon-Honfleur_Calvados_Basse_Normandie_Normandy.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "la-fiermontina-luxury-home": {
    "locationId": 8703896,
    "name": "La Fiermontina Luxury Home",
@@ -18342,6 +18426,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g187439-d25390507-Reviews-La_Fonda_Heritage_Hotel_Relais_&_Chateaux-Marbella_Costa_del_Sol.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-03"
+  },
+  "la-foresteria-planeta-estate": {
+   "locationId": 2075030,
+   "name": "La Foresteria",
+   "rating": 4.6,
+   "reviewCount": 508,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g666980-d2075030-Reviews-La_Foresteria_Wine_Resort_Insula_Beach_Club-Menfi_Province_of_Agrigento_Sicily.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "la-gree-des-landes": {
    "locationId": 1462704,
@@ -30146,6 +30242,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "sujan-sher-bagh": {
+   "locationId": 447529,
+   "name": "SUJAN SHER BAGH",
+   "rating": 4.7,
+   "reviewCount": 443,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g297671-d447529-Reviews-Sujan_Sher_Bagh-Sawai_Madhopur_Sawai_Madhopur_District_Rajasthan.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "sujan-the-serai": {
    "locationId": 1596869,
    "name": "SUJAN THE SERAI",
@@ -36906,6 +37014,18 @@
    "status": "OPEN",
    "fetched": "2026-12-01"
   },
+  "villa-bokeh": {
+   "locationId": 23563464,
+   "name": "VILLA BOKÉH",
+   "rating": 4.5,
+   "reviewCount": 79,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g295366-d23563464-Reviews-Villa_Bokeh-Antigua_Sacatepequez_Department.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "villa-bordeaux": {
    "locationId": 12347196,
    "name": "Villa Bordeaux",
@@ -37353,6 +37473,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g580268-d23469653-Reviews-Vinha_Boutique_Hotel-Vila_Nova_de_Gaia_Porto_District.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-03"
+  },
+  "violino-d-oro": {
+   "locationId": 238969,
+   "name": "VIOLINO D'ORO VENEZIA",
+   "rating": 5,
+   "reviewCount": 41,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g187870-d238969-Reviews-Violino_d_Oro_Venezia-Venice_Veneto.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "virunga-lodge": {
    "locationId": 661903,
@@ -38715,7 +38847,6 @@
   "awasi-patagonia-chile": "2026-11-25",
   "ayurveda-resort-sonnhof-gmbh-co-kg": "2026-12-03",
   "azur-lodge": "2026-12-01",
-  "bahia-vik-jose-ignacio": "2026-11-29",
   "ballyvolane-house": "2026-12-02",
   "banyan-tree-ringha": "2026-12-01",
   "bayerischer-hof-munich": "2026-12-01",
@@ -38753,7 +38884,6 @@
   "casas-del-xvi-vignette-collection-by-ihg": "2026-12-01",
   "cascioni-eco-retreat": "2026-12-01",
   "castel-monastero": "2026-12-01",
-  "castello-di-reschio-umbria": "2026-11-25",
   "castle-elvira": "2026-12-03",
   "cavas-wine-lodge": "2026-12-03",
   "central-hotel-boutique": "2026-12-01",
@@ -38790,7 +38920,6 @@
   "do-co-hotel-munich": "2026-12-01",
   "dolkhar-ladakh": "2026-12-01",
   "domaine-de-murtoli-l-hotel-de-la-ferme": "2026-12-01",
-  "domaine-des-etangs": "2026-11-25",
   "dreamers-bnb": "2026-12-01",
   "dvorets-trezini": "2026-12-02",
   "eagles-nest": "2026-12-01",
@@ -38838,7 +38967,6 @@
   "grand-park-hotel-rovinj-by-maistra-collection": "2026-12-01",
   "grand-velas-boutique-los-cabos": "2026-11-25",
   "grau-roig-andorra": "2026-12-01",
-  "grays-court-hotel-and-the-bow-room-restaurant": "2026-12-02",
   "guarda-golf-hotel-residences": "2026-12-01",
   "guild-house-philadelphia": "2026-12-01",
   "gyp-sea-saint-barth": "2026-12-01",
@@ -38865,7 +38993,6 @@
   "hotel-casa-legado": "2026-12-01",
   "hotel-casa-real-vina-santa-rita": "2026-12-01",
   "hotel-cheval-blanc-st-tropez": "2026-11-25",
-  "hotel-de-la-plage": "2026-12-01",
   "hotel-del-parque": "2026-12-03",
   "hotel-des-berges": "2026-12-01",
   "hotel-el-vicenc-de-la-mar-adults-only-12": "2026-12-02",
@@ -38873,7 +39000,6 @@
   "hotel-flora": "2026-12-01",
   "hotel-furstenhof-leipzig": "2026-12-03",
   "hotel-henrietta": "2026-12-01",
-  "hotel-hirschen-fine-hotel-restaurant-spa-schwarzenberg": "2026-12-03",
   "hotel-irada-pune-wine-country": "2026-12-01",
   "hotel-jackson": "2026-12-01",
   "hotel-la-perla": "2026-12-03",
@@ -38929,8 +39055,6 @@
   "kudadoo-maldives": "2026-11-25",
   "l-otel-casa-arca": "2026-12-03",
   "la-dimora-hotel-spa": "2026-12-01",
-  "la-ferme-saint-simeon": "2026-11-25",
-  "la-foresteria-planeta-estate": "2026-12-03",
   "la-maison-d-uzes": "2026-12-03",
   "la-nauve": "2026-12-03",
   "la-palma-capri-an-oetker-collection-hotel": "2026-12-03",
@@ -39075,7 +39199,6 @@
   "star-tower-studio-city-macao": "2026-12-02",
   "stary-niedzwiedz": "2026-12-01",
   "stonehurst-place-atlanta": "2026-12-03",
-  "sujan-sher-bagh": "2026-12-01",
   "susana-balbo-winemakers-house-and-spa-suites-relais-and-chat": "2026-11-25",
   "sussurro": "2026-12-03",
   "susurros-del-corazon-auberge": "2026-11-25",
@@ -39155,7 +39278,6 @@
   "verno-house": "2026-12-03",
   "version-maquis-citadelle": "2026-12-01",
   "vestige-son-ermita": "2026-12-01",
-  "villa-bokeh": "2026-11-25",
   "villa-des-orangers-relais-chateaux": "2026-12-03",
   "villa-eden-the-private-retreat": "2026-11-25",
   "villa-fontelunga": "2026-12-03",
@@ -39164,7 +39286,6 @@
   "villa-lario": "2026-12-03",
   "villa-le-prata-residenza-del-vescovo": "2026-12-03",
   "villa-sielen-diva": "2026-12-03",
-  "violino-d-oro": "2026-12-03",
   "volga": "2026-12-03",
   "w-punta-cana-all-inclusive": "2026-11-25",
   "walaker-hotel": "2026-12-03",

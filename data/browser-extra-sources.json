@@ -356,6 +356,25 @@
    "checked": "2026-12-04"
   }
  ],
+ "austin-proper-hotel": [
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/austin/austin-proper-hotel",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.2,
+   "scale": 10,
+   "reviews": 98,
+   "url": "https://www.booking.com/hotel/us/austin-proper.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
  "azuma-farm-koiwai": [
   {
    "source": "Travel + Leisure",
@@ -644,6 +663,16 @@
    "scale": 10,
    "reviews": 182,
    "url": "https://www.booking.com/hotel/es/bohemia-suites-amp-spa.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
+ "boutiquehotel-blaue-burg-falkenstein": [
+  {
+   "source": "Booking.com",
+   "score": 9.5,
+   "scale": 10,
+   "reviews": 110,
+   "url": "https://www.booking.com/hotel/de/burghotel-falkenstein-pfronten.en-gb.html",
    "checked": "2026-12-04"
   }
  ],
@@ -1876,6 +1905,35 @@
    "type": "critic"
   }
  ],
+ "hassler-roma": [
+  {
+   "source": "The Telegraph",
+   "score": 9,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/europe/italy/rome/hotels/Hotel-Hassler-Rome/",
+   "checked": "2026-12-04",
+   "byline": "Rebecca Winke",
+   "type": "critic"
+  },
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/rome/hassler-roma",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.7,
+   "scale": 10,
+   "reviews": 141,
+   "url": "https://www.booking.com/hotel/it/hassler-roma.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
  "hemingways-nairobi-slh": [
   {
    "source": "Condé Nast Traveler",
@@ -2529,6 +2587,25 @@
    "checked": "2026-12-04"
   }
  ],
+ "jumeirah-mallorca": [
+  {
+   "source": "Condé Nast Traveller",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveller.com/hotels/mallorca/jumeirah-mallorca",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.1,
+   "scale": 10,
+   "reviews": 260,
+   "url": "https://www.booking.com/hotel/es/jumeirah-port-soller.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
  "jw-marriott-mauritius": [
   {
    "source": "Expedia",
@@ -2730,6 +2807,24 @@
    "url": "https://www.cntraveler.com/hotels/saulieu/le-relais-bernard-loiseau",
    "checked": "2026-12-04",
    "type": "critic"
+  }
+ ],
+ "lefay-resort-and-spa-dolomiti": [
+  {
+   "source": "Expedia",
+   "score": 9.6,
+   "scale": 10,
+   "reviews": 152,
+   "url": "https://www.expedia.co.uk/Pinzolo-Hotels-Lefay-Resort-SPA-Dolomiti.h36062966.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.5,
+   "scale": 10,
+   "reviews": 678,
+   "url": "https://www.booking.com/hotel/it/lefay-dolomiti.en-gb.html",
+   "checked": "2026-12-04"
   }
  ],
  "legacy-yen-tu-mgallery": [
@@ -3968,6 +4063,35 @@
    "scale": 10,
    "reviews": 825,
    "url": "https://www.booking.com/hotel/co/sofitel-baru-calablanca.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
+ "solage-auberge-resorts-collection": [
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/united-states/calistoga/solage-calistoga-napa-valley",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "The Telegraph",
+   "score": 9,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/north-america/united-states/california/napa-county/napa-valley/hotels/solage-hotel/",
+   "checked": "2026-12-04",
+   "byline": "Lizzie Frainier",
+   "type": "critic"
+  },
+  {
+   "source": "Hotels.com",
+   "score": 9.6,
+   "scale": 10,
+   "reviews": 776,
+   "url": "https://uk.hotels.com/ho253444/solage-auberge-resorts-collection-calistoga-united-states-of-america/",
    "checked": "2026-12-04"
   }
  ],
