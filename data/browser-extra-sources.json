@@ -1763,6 +1763,24 @@
    "checked": "2026-12-04"
   }
  ],
+ "courtyard-bangkok-sukhumvit-20": [
+  {
+   "source": "Booking.com",
+   "score": 8.5,
+   "scale": 10,
+   "reviews": 424,
+   "url": "https://www.booking.com/hotel/th/courtyard-by-marriott-bangkok-sukhumvit-20.en-gb.html",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.2,
+   "scale": 10,
+   "reviews": 306,
+   "url": "https://www.expedia.co.uk/Bangkok-Hotels-Courtyard-By-Marriott-Bangkok-Sukhumvit-20.h13375806.Hotel-Information",
+   "checked": "2026-12-04"
+  }
+ ],
  "courtyard-phuket-patong-beach": [
   {
    "source": "Expedia",
@@ -3593,6 +3611,24 @@
    "checked": "2026-12-04"
   }
  ],
+ "hotel-hacienda-de-abajo-la-palma": [
+  {
+   "source": "Expedia",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 85,
+   "url": "https://www.expedia.co.uk/Tazacorte-Hotels-Hotel-Hacienda-De-Abajo-Adults-Only.h6446548.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.2,
+   "scale": 10,
+   "reviews": 309,
+   "url": "https://www.booking.com/hotel/es/hacienda-de-abajo.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
  "hotel-imperial": [
   {
    "source": "Condé Nast Traveller",
@@ -3896,6 +3932,25 @@
    "checked": "2026-12-04"
   }
  ],
+ "hotel-union-ye": [
+  {
+   "source": "Condé Nast Traveller",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveller.com/hotels/norangsfjorden/union-oye-hotel-review",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.3,
+   "scale": 10,
+   "reviews": 43,
+   "url": "https://www.booking.com/hotel/no/union-aye.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
  "hotel-vier-jahreszeiten-kempinski": [
   {
    "source": "The Telegraph",
@@ -4132,6 +4187,16 @@
    "scale": 10,
    "reviews": 356,
    "url": "https://www.booking.com/hotel/es/grand-el-mirador.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
+ "intercontinental-tashkent-an-ihg-hotel": [
+  {
+   "source": "Booking.com",
+   "score": 9.5,
+   "scale": 10,
+   "reviews": 902,
+   "url": "https://www.booking.com/hotel/uz/intercontinental-hotels-tashkent-an-ihg.en-gb.html",
    "checked": "2026-12-04"
   }
  ],
