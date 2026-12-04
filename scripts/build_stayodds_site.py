@@ -2659,7 +2659,7 @@ def render_seo_page(
                 ? "Uncharted Verified"
                 : active.length >= 2
                 ? `StayOdds • ${{active.length}} Sources`
-                : "StayOdds • 1 Source (Google)";
+                : "StayOdds • Guest scores combined (Google)";
             }}
             if (kpiOddsCard) kpiOddsCard.classList.toggle("is-caution", badgeClass === "tag-caution");
 

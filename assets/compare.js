@@ -1445,7 +1445,10 @@ function renderLeaderboard() {
       const locBlob = `${h.name || ""} ${h.location || ""} ${h.country || ""}`.toLowerCase();
       if (!state.smartIncludeLocations.some((term) => locBlob.includes(term))) return false;
     }
-    if (state.verdict !== "All" && o.statusBadge !== state.verdict) return false;
+    // old links and saved filters still say "1 Data Source": it now means either single-kind badge
+    if (state.verdict === "1 Data Source") {
+      if (o.statusBadge !== "Guest scores combined" && o.statusBadge !== "Critics & awards only") return false;
+    } else if (state.verdict !== "All" && o.statusBadge !== state.verdict) return false;
     if (state.priceTier !== "all") {
       const pd = getPriceDisplay(h);
       if (!pd.tierBucket || pd.tierBucket !== state.priceTier) return false;
@@ -1685,7 +1688,7 @@ function renderLeaderboard() {
                 o.scoreTrack === "verified"
                   ? `Verified${o.founderVsMarketDelta != null ? ` (${o.founderVsMarketDelta > 0 ? "+" : ""}${o.founderVsMarketDelta})` : ""}`
                   : o.marketSourceCount === 1
-                  ? "1 Source"
+                  ? "Guest scores combined"
                   : o.marketSourceCount >= 2
                   ? `${o.marketSourceCount} Sources`
                   : "StayOdds";

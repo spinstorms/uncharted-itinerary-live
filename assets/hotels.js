@@ -897,7 +897,7 @@ function renderScorecards(hotels) {
                 o.scoreTrack === "verified"
                   ? `Verified${o.founderVsMarketDelta != null ? ` (${o.founderVsMarketDelta > 0 ? "+" : ""}${o.founderVsMarketDelta})` : ""}`
                   : o.marketSourceCount === 1
-                  ? "1 Source"
+                  ? "Guest scores combined"
                   : o.marketSourceCount >= 2
                   ? `${o.marketSourceCount} Sources`
                   : "StayOdds";
