@@ -17930,6 +17930,47 @@
     }
    ]
   },
+  "nobu-ryokan-malibu": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://www.nobuhotels.com/malibu/content/uploads/2024/05/Malibu1-scaled.jpg",
+     "w": 2560,
+     "h": 1627,
+     "c": ""
+    },
+    {
+     "u": "https://www.nobuhotels.com/malibu/content/uploads/2024/06/Courtyard-Day.jpg",
+     "w": 2560,
+     "h": 2289,
+     "c": "courtyard"
+    },
+    {
+     "u": "https://www.nobuhotels.com/malibu/content/uploads/2024/06/Courtyard-Night.jpg",
+     "w": 1920,
+     "h": 1518,
+     "c": "courtyard at night"
+    },
+    {
+     "u": "https://www.nobuhotels.com/malibu/content/uploads/2024/06/Courtyard-Interior.jpg",
+     "w": 1920,
+     "h": 1404,
+     "c": ""
+    },
+    {
+     "u": "https://www.nobuhotels.com/malibu/content/uploads/2024/07/InRoom.jpg",
+     "w": 1646,
+     "h": 1240,
+     "c": "room"
+    },
+    {
+     "u": "https://www.nobuhotels.com/malibu/content/uploads/2024/10/Stay-Longer-with-Nobu.jpeg",
+     "w": 1590,
+     "h": 1040,
+     "c": ""
+    }
+   ]
+  },
   "nyungwe-tea-forest-resort": {
    "src": "michelin",
    "photos": [
@@ -21584,6 +21625,41 @@
      "w": 2200,
      "h": 1467,
      "c": ""
+    }
+   ]
+  },
+  "singita-grumeti": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://images.ctfassets.net/wds1hqrprqxb/2HxbArF6twFw07dFcCDsgW/578eed9eee3f1bde8298e104c4b4a68e/Singita_Explore_Room_Ross_Couper_A2L00406__2_.jpg?w=2400",
+     "w": 2400,
+     "h": 1600,
+     "c": "Singita Explore tented room"
+    },
+    {
+     "u": "https://images.ctfassets.net/wds1hqrprqxb/7wPUjz4ozS1ZZMAJGovLQx/0ec83ae156915dbd67e09784c8410b1f/Singita_Milele_Main_Pool_4_Emma_Jackson.jpg?w=2400",
+     "w": 2400,
+     "h": 1600,
+     "c": "Singita Milele pool"
+    },
+    {
+     "u": "https://images.ctfassets.net/wds1hqrprqxb/72LPBKYpAq1xlHDLyWJl3c/a8b4b9870d8e64d86c1cb871f88a74cf/Singita_Kilima_Aerial_View.jpg?w=2400",
+     "w": 2400,
+     "h": 1350,
+     "c": "Singita Kilima from the air"
+    },
+    {
+     "u": "https://images.ctfassets.net/wds1hqrprqxb/38J2SD0Y15zGboTOrump9J/9e339850df0e1c90b67015b4c8165cfe/homepage_grid_sasakwa.jpg?w=2200",
+     "w": 2200,
+     "h": 1467,
+     "c": "Singita Sasakwa Lodge"
+    },
+    {
+     "u": "https://images.ctfassets.net/wds1hqrprqxb/2RY0vXTvVwo9SzbOkIuqPb/9d4051d778ba5583e8e6b7705ae88ede/Singita-Faru-Faru-Lodge10.jpg?w=2000",
+     "w": 2000,
+     "h": 1335,
+     "c": "Singita Faru Faru Lodge"
     }
    ]
   },
