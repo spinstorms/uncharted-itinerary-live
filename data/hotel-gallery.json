@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T03:46:14+00:00",
+ "updatedAt": "2026-12-04T05:09:11+00:00",
  "note": "LiteAPI (Nuitee) hotel photos, licensed for display with bookings. Max 8 per hotel.",
  "matchedByName": [],
  "hotels": {
@@ -71129,6 +71129,31 @@
     }
    ]
   },
+  "ka-la-i-waikiki-beach-lxr-hotels-resorts": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://assets.hiltonstatic.com/hilton-asset-cache/image/upload/c_fill,w_2560,h_1146,q_80,f_auto,g_auto/Imagery/Property%20Photography/LXR/H/HNLWIOL/IMG_3590_1.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://assets.hiltonstatic.com/hilton-asset-cache/image/upload/c_fill,w_2560,q_80,f_auto,g_auto/Imagery/Property%20Photography/LXR/H/HNLWIOL/KHaydenHiltonKaLaIPool.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://assets.hiltonstatic.com/hilton-asset-cache/image/upload/c_fill,w_2560,q_80,f_auto,g_auto/Imagery/Property%20Photography/LXR/H/HNLWIOL/F_B_IMG_0524_v2.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://assets.hiltonstatic.com/hilton-asset-cache/image/upload/c_fill,w_2560,q_80,f_auto,g_auto/Imagery/Property%20Photography/LXR/H/HNLWIOL/Ka_Lai_Waikiki_Beach_Resort_023.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://assets.hiltonstatic.com/hilton-asset-cache/image/upload/c_fill,w_1920,h_1080,q_70,f_auto,g_auto/g_auto/Imagery/Property%20Photography/LXR/H/HNLWIOL/living_4E2A0575_1.jpg",
+     "c": ""
+    }
+   ]
+  },
   "kahanda-kanda-galle": {
    "src": "liteapi",
    "liteapiId": "lp80e36",
@@ -100648,6 +100673,35 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/550696805.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "peppers-noosa-resort-villas": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://www.peppers.com.au/Portals/3/Noosa/Tanika-Blair-Photography-Accor-Peppers-Noosa-Hotel%20-%2047.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.peppers.com.au/Portals/3/Noosa/Tanika-Blair-Photography-Accor-Hotels-Peppers-Noosa-30.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.peppers.com.au/Portals/0/GalleryImages/System/Peppers/noosa/noosa%2026/Tanika-Blair-Photography-Accor-hotel-pepper-Noosa-120.t95023.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.peppers.com.au/Portals/0/GalleryImages/System/Peppers/noosa/Approved/Peppers-Noosa-Resort-Villas-Exterior.t86680.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.peppers.com.au/Portals/0/GalleryImages/System/Peppers/noosa/Approved/Peppers-Noosa-Resort-Villas-Lagoon-Pool.t86586.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.peppers.com.au/Portals/0/GalleryImages/System/Peppers/noosa/noosa%2026/Tanika-Blair-Photography-Accor-Hotels-Peppers-Noosa-8.t86601.jpg",
      "c": ""
     }
    ]
