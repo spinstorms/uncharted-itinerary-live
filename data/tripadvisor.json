@@ -3304,6 +3304,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "baoase-luxury-resort-curacao": {
+   "locationId": 1519028,
+   "name": "BAOASE CURAÇAO",
+   "rating": 4.8,
+   "reviewCount": 1156,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g147278-d1519028-Reviews-Baoase_Curacao-Willemstad_Curacao.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "barcelo-bavaro-palace": {
    "locationId": 1673192,
    "name": "BARCELO BAVARO PALACE",
@@ -5853,6 +5865,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "central-park-voorburg": {
+   "locationId": 260063,
+   "name": "CENTRAL PARK",
+   "rating": 4.4,
+   "reviewCount": 188,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g1087398-d260063-Reviews-Central_Park-Voorburg_South_Holland_Province.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "certosa-di-maggiano": {
    "locationId": 195711,
    "name": "Hotel Certosa di Maggiano",
@@ -6375,6 +6399,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g2099857-d150102-Reviews-Cheval_Blanc_St_barth-St_Barthelemy_Canton_of_Vaud.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "cheval-old-town-chambers": {
+   "locationId": 4331658,
+   "name": "Old Town Chambers, Autograph Collection",
+   "rating": 4.7,
+   "reviewCount": 2267,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g186525-d4331658-Reviews-Old_Town_Chambers_Autograph_Collection-Edinburgh_Scotland.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "chewton-glen-hotel": {
    "locationId": 188548,
@@ -7435,6 +7471,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g652022-d8604552-Reviews-Country_House_Villadorata-Noto_Province_of_Syracuse.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-01"
+  },
+  "courtyard-bangkok-sukhumvit-20": {
+   "locationId": 25564958,
+   "name": "Courtyard by Marriott Bangkok Sukhumvit 20",
+   "rating": 4.9,
+   "reviewCount": 717,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g293916-d25564958-Reviews-Courtyard_by_Marriott_Bangkok_Sukhumvit_20-Bangkok.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "courtyard-by-marriott-bali-seminyak-resort": {
    "locationId": 6635852,
@@ -14153,6 +14201,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "hotel-engel-obertal-wellness-genuss-resort": {
+   "locationId": 676242,
+   "name": "HOTEL ENGEL OBERTAL",
+   "rating": 4.4,
+   "reviewCount": 247,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g187279-d676242-Reviews-Hotel_Engel_Obertal-Baiersbronn_Baden_Wurttemberg.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "hotel-europaischer-hof-heidelberg": {
    "locationId": 201302,
    "name": "Hotel Europäischer Hof Heidelberg",
@@ -14621,6 +14681,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g1058638-d605781-Reviews-Hotel_Marques_de_Riscal_a_Luxury_Collection_Hotel_Elciego-Elciego_Province_of_Alava.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-01"
+  },
+  "hotel-marthof-basel": {
+   "locationId": 23341045,
+   "name": "HOTEL MARTHOF",
+   "rating": 4.4,
+   "reviewCount": 137,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g188049-d23341045-Reviews-Hotel_Marthof-Basel.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "hotel-martinez-the-unbound-collection": {
    "locationId": 219369,
@@ -17835,6 +17907,18 @@
    "status": "OPEN",
    "fetched": "2026-12-01"
   },
+  "la-maison-des-tetes": {
+   "locationId": 239294,
+   "name": "La Maison Des Tetes",
+   "rating": 4.7,
+   "reviewCount": 1012,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g187073-d239294-Reviews-La_Maison_Des_Tetes_Relais_Chateaux-Colmar_Haut_Rhin_Grand_Est.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "la-mamounia-marrakech": {
    "locationId": 301256,
    "name": "La Mamounia Marrakech",
@@ -18902,6 +18986,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "le-tahaa-pearl-resorts": {
+   "locationId": 309929,
+   "name": "LE TAHA'A BY PEARL RESORTS",
+   "rating": 4.7,
+   "reviewCount": 2504,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g309693-d309929-Reviews-Le_Taha_a_By_Pearl_Resorts-Tahaa_Society_Islands.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "le-vieux-castillon": {
    "locationId": 264217,
    "name": "Le Vieux Castillon",
@@ -18912,6 +19008,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g954033-d264217-Reviews-Le_Vieux_Castillon-Castillon_du_Gard_Gard.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-03"
+  },
+  "le-vieux-logis": {
+   "locationId": 219117,
+   "name": "LE VIEUX LOGIS",
+   "rating": 4.6,
+   "reviewCount": 636,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g635559-d219117-Reviews-Le_Vieux_Logis-Tremolat_Dordogne_Nouvelle_Aquitaine.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "lebua-at-state-tower": {
    "locationId": 301007,
@@ -27505,6 +27613,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "shamwari-private-game-reserve": {
+   "locationId": 502079,
+   "name": "Shamwari Private Game Reserve Lodges",
+   "rating": 4.9,
+   "reviewCount": 1477,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g471864-d502079-Reviews-Shamwari_Private_Game_Reserve_Lodges-Shamwari_Game_Reserve_Eastern_Cape.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "shangri-la-bangkok": {
    "locationId": 307155,
    "name": "Shangri-La Bangkok",
@@ -34424,6 +34544,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "the-standard-huruvalhi-maldives": {
+   "locationId": 15808576,
+   "name": "THE STANDARD, MALDIVES",
+   "rating": 4.9,
+   "reviewCount": 3458,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g25341458-d15808576-Reviews-The_Standard_Maldives-Huruvalhi.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "the-stanley-hotel-estes-park": {
    "locationId": 83189,
    "name": "STANLEY HOTEL",
@@ -34758,6 +34890,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g293944-d21507023-Reviews-The_Veil_Hotel-Astana_Akmola_Province.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-01"
+  },
+  "the-victoria": {
+   "locationId": 313180,
+   "name": "THE VICTORIA",
+   "rating": 4.7,
+   "reviewCount": 1229,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g186612-d313180-Reviews-The_Victoria-Killarney_County_Kerry.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "the-view-lugano": {
    "locationId": 8355611,
@@ -37666,7 +37810,6 @@
   "bahia-vik-jose-ignacio": "2026-11-29",
   "ballyvolane-house": "2026-12-02",
   "banyan-tree-ringha": "2026-12-01",
-  "baoase-luxury-resort-curacao": "2026-11-25",
   "bayerischer-hof-munich": "2026-12-01",
   "be-jardin-escondido-by-coppola": "2026-12-01",
   "beaverbrook-surrey": "2026-11-25",
@@ -37711,7 +37854,6 @@
   "castle-elvira": "2026-12-03",
   "cavas-wine-lodge": "2026-12-03",
   "central-hotel-boutique": "2026-12-01",
-  "central-park-voorburg": "2026-12-01",
   "chalet-sofija": "2026-12-01",
   "chateau-de-montcaud": "2026-11-25",
   "chateau-de-valmer": "2026-12-01",
@@ -37721,7 +37863,6 @@
   "chateau-richeux-les-maisons-de-bricourt": "2026-11-25",
   "chateau-village-castigno": "2026-12-01",
   "cheval-blanc-randheli": "2026-11-25",
-  "cheval-old-town-chambers": "2026-12-02",
   "chiva-som-hua-hin": "2026-12-01",
   "citizen-house-hotel": "2026-12-01",
   "clayoquot-wilderness-lodge": "2026-11-25",
@@ -37837,7 +37978,6 @@
   "hotel-des-berges": "2026-12-01",
   "hotel-drisco": "2026-12-01",
   "hotel-el-vicenc-de-la-mar-adults-only-12": "2026-12-02",
-  "hotel-engel-obertal-wellness-genuss-resort": "2026-12-01",
   "hotel-fitzroy-curated-by-fable": "2026-12-01",
   "hotel-flora": "2026-12-01",
   "hotel-furstenhof-leipzig": "2026-12-03",
@@ -37852,7 +37992,6 @@
   "hotel-le-temple-borobudur": "2026-12-01",
   "hotel-le-toiny": "2026-12-02",
   "hotel-lou-pinet-saint-tropez": "2026-12-02",
-  "hotel-marthof-basel": "2026-12-01",
   "hotel-montevideo": "2026-12-01",
   "hotel-munchen-palace": "2026-12-01",
   "hotel-okura-manila-at-newport-world-resorts": "2026-12-01",
@@ -37922,7 +38061,6 @@
   "la-ferme-saint-simeon": "2026-11-25",
   "la-foresteria-planeta-estate": "2026-12-03",
   "la-maison-d-uzes": "2026-12-03",
-  "la-maison-des-tetes": "2026-12-03",
   "la-nauve": "2026-12-03",
   "la-palma-capri-an-oetker-collection-hotel": "2026-12-03",
   "la-posta-vecchia-hotel-ladispoli": "2026-12-03",
@@ -37941,8 +38079,6 @@
   "le-mas-barossa": "2026-12-03",
   "le-petit-nice": "2026-12-03",
   "le-prieure": "2026-12-03",
-  "le-tahaa-pearl-resorts": "2026-11-25",
-  "le-vieux-logis": "2026-12-03",
   "leonardslee-house-at-leonardslee-lakes-gardens": "2026-12-01",
   "les-lumieres-versailles": "2026-12-01",
   "les-roches": "2026-12-01",
@@ -38053,7 +38189,6 @@
   "ser-casasandra-holbox": "2026-12-03",
   "setouchi-retreat-by-onko-chishin": "2026-12-03",
   "severins-the-alpine-retreat": "2026-11-25",
-  "shamwari-private-game-reserve": "2026-11-25",
   "shanghai-jianyeli-capella-hotel": "2026-12-03",
   "shangri-la-hotel-beijing": "2026-12-03",
   "shiguchi": "2026-12-01",
@@ -38149,11 +38284,9 @@
   "the-samling-hotel": "2026-11-25",
   "the-sandpiper": "2026-12-03",
   "the-singular-santiago": "2026-12-03",
-  "the-standard-huruvalhi-maldives": "2026-12-03",
   "the-stavrand-russian-river-valley": "2026-12-03",
   "the-temple-house-chengdu": "2026-11-27",
   "the-venice-venice-hotel": "2026-12-03",
-  "the-victoria": "2026-12-03",
   "the-whitby-hotel": "2026-11-25",
   "the-white-elephant-palm-beach": "2026-12-03",
   "therasia-resort-sea-and-spa": "2026-11-25",

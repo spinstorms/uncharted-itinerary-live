@@ -441,6 +441,24 @@
    "note": "listed under former name Bekkjarvik Gjestgiveri (same property, renamed)"
   }
  ],
+ "bellevue-syrene-1820": [
+  {
+   "source": "Expedia",
+   "score": 9.8,
+   "scale": 10,
+   "reviews": 290,
+   "url": "https://www.expedia.co.uk/Sorrento-Hotels-Bellevue-Syrene.h4816112.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.7,
+   "scale": 10,
+   "reviews": 81,
+   "url": "https://www.booking.com/hotel/it/bellevue-syrene.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
  "bless-hotel-madrid": [
   {
    "source": "Condé Nast Traveler",
@@ -1754,6 +1772,24 @@
    "type": "critic"
   }
  ],
+ "hotel-rebstock-durbach": [
+  {
+   "source": "Expedia",
+   "score": 9.6,
+   "scale": 10,
+   "reviews": 106,
+   "url": "https://www.expedia.co.uk/Durbach-Hotels-Hotel-Restaurant-Rebstock.h5006376.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 8.8,
+   "scale": 10,
+   "reviews": 200,
+   "url": "https://www.booking.com/hotel/de/restaurant-rebstock.html",
+   "checked": "2026-12-04"
+  }
+ ],
  "hotel-romantischer-winkel-roligio-wellness-resort": [
   {
    "source": "Booking.com",
@@ -2166,6 +2202,24 @@
    "type": "critic"
   }
  ],
+ "maia-resort-quy-nhon": [
+  {
+   "source": "Booking.com",
+   "score": 8.8,
+   "scale": 10,
+   "reviews": 132,
+   "url": "https://www.booking.com/hotel/vn/maia-resort-quy-nhon.en-gb.html",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.8,
+   "scale": 10,
+   "reviews": 35,
+   "url": "https://www.expedia.co.uk/Phu-Cat-Hotels-MAIA-RESORT-QUY-NHON.h54012506.Hotel-Information",
+   "checked": "2026-12-04"
+  }
+ ],
  "mandarin-oriental-conservatorium-amsterdam": [
   {
    "source": "Expedia",
@@ -2291,6 +2345,43 @@
    "scale": 10,
    "reviews": 216,
    "url": "https://www.expedia.com/Dong-Hoi-Hotels-Melia-Vinpearl-Quang-Binh.h29087980.Hotel-Information",
+   "checked": "2026-12-04"
+  }
+ ],
+ "monument-hotel": [
+  {
+   "source": "The Telegraph",
+   "score": 8,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/europe/spain/catalonia/barcelona/hotels/monument-hotel/",
+   "checked": "2026-12-04",
+   "byline": "Sally Davies",
+   "type": "critic"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 628,
+   "url": "https://www.expedia.co.uk/Barcelona-Hotels-Monument-Hotel.h13065360.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/barcelona/monument-hotel",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 8.9,
+   "scale": 10,
+   "reviews": 656,
+   "url": "https://www.booking.com/hotel/es/monument.en-gb.html",
    "checked": "2026-12-04"
   }
  ],
@@ -2911,6 +3002,25 @@
    "checked": "2026-12-04"
   }
  ],
+ "schloss-elmau-luxury-spa-retreat-and-cultural-hideaway": [
+  {
+   "source": "Condé Nast Traveller",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveller.com/hotels/krun/schloss-elmau-germany-spa-review",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.6,
+   "scale": 10,
+   "reviews": 63,
+   "url": "https://www.booking.com/hotel/de/schloss-elmau-luxury-spa-retreat.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
  "schlosshotel-kronberg-an-slh-hotel": [
   {
    "source": "The Telegraph",
@@ -3122,6 +3232,17 @@
    "reviews": 1119,
    "url": "https://www.booking.com/hotel/ch/splendideroyal.en-gb.html",
    "checked": "2026-12-04"
+  }
+ ],
+ "st-regis-deer-valley": [
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/united-states/park-city/st-regis-deer-valley",
+   "checked": "2026-12-04",
+   "type": "critic"
   }
  ],
  "star-tower-studio-city-macao": [
