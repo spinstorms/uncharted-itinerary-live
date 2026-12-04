@@ -11501,6 +11501,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "ham-yard-hotel-firmdale-hotels": {
+   "locationId": 6619160,
+   "name": "HAM YARD HOTEL",
+   "rating": 4.7,
+   "reviewCount": 1416,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g186338-d6619160-Reviews-Ham_Yard_Hotel-London_England.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "hambleton-hall": {
    "locationId": 193758,
    "name": "Hambleton Hall",
@@ -34307,7 +34319,6 @@
   "hakone-gora-karaku": "2026-12-01",
   "halcyon-house-cabarita": "2026-11-25",
   "half-moon-jamaica": "2026-11-27",
-  "ham-yard-hotel-firmdale-hotels": "2026-11-25",
   "harbor-house-inn": "2026-12-01",
   "hassler-roma": "2026-12-01",
   "haus-hirt-alpine-spa-designhotel": "2026-12-03",
