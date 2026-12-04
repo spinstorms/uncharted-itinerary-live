@@ -488,6 +488,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "airelles-saint-tropez-chateau-de-la-messardiere": {
+   "locationId": 197819,
+   "name": "Airelles Chateau de la Messardiere",
+   "rating": 4.6,
+   "reviewCount": 657,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g187242-d197819-Reviews-Airelles_Chateau_de_la_Messardiere-Saint_Tropez_French_Riviera_Cote_d_Azur_Provence_Alp.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "airelles-saint-tropez-pan-dei-palais": {
    "locationId": 1175741,
    "name": "Pan Deï Palais, Airelles Saint-tropez",
@@ -2773,6 +2785,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "augustine": {
+   "locationId": 1159286,
+   "name": "AUGUSTINE HOTEL, PRAGUE",
+   "rating": 4.7,
+   "reviewCount": 1272,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g274707-d1159286-Reviews-Augustine_Hotel_Prague-Prague_Bohemia.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "aulani-disney-resort-hawaii": {
    "locationId": 2140201,
    "name": "Aulani, A Disney Resort & Spa",
@@ -2973,6 +2997,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g188091-d206213-Reviews-Badrutt_s_Palace_Hotel_StMoritz-St_Moritz_Engadin_St_Moritz.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "baglio-oneto": {
+   "locationId": 1200375,
+   "name": "Baglio Oneto dei Principi di San Lorenzo",
+   "rating": 4.5,
+   "reviewCount": 1343,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g194817-d1200375-Reviews-Baglio_Oneto_dei_Principi_di_San_Lorenzo_LUXURY_WINE_RESORT-Marsala_Province_of_Trapan.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "baglioni-masseria-muzza": {
    "locationId": 10051497,
@@ -3409,6 +3445,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g23387686-d577765-Reviews-Bay_of_Many_Coves-Bay_Of_Many_Coves_Marlborough_Region.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-01"
+  },
+  "be-destination-tulum": {
+   "locationId": 1676322,
+   "name": "BE TULUM HOTEL",
+   "rating": 4.5,
+   "reviewCount": 1785,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g23240074-d1676322-Reviews-Be_Tulum_Hotel-Tulum_Beach_Tulum_Yucatan_Peninsula.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "beach-club-at-the-boca-raton": {
    "locationId": 1230197,
@@ -18475,6 +18523,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "le-place-darmes": {
+   "locationId": 1935916,
+   "name": "HOTEL LE PLACE D'ARMES",
+   "rating": 4.6,
+   "reviewCount": 741,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g190356-d1935916-Reviews-Hotel_Le_Place_d_Armes-Luxembourg_City.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "le-quartier-francais": {
    "locationId": 304211,
    "name": "Le Quartier Français",
@@ -20645,6 +20705,18 @@
    "ranking": null,
    "awards": [],
    "url": "https://www.tripadvisor.co.uk/Hotel_Review-g659924-d15179918-Reviews-Melia_Vinpearl_Quang_Binh-Dong_Hoi_Quang_Binh_Province.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "memmo-principe-real": {
+   "locationId": 10263901,
+   "name": "MEMMO PRINCIPE REAL, A MEMBER OF DESIGN ...",
+   "rating": 4.8,
+   "reviewCount": 1345,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g189158-d10263901-Reviews-Memmo_Principe_Real-Lisbon_Lisbon_District_Central_Portugal.html",
    "status": "OPEN",
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
@@ -26269,6 +26341,18 @@
    "status": "OPEN",
    "fetched": "2026-12-01"
   },
+  "san-domenico-palace-taormina": {
+   "locationId": 23331580,
+   "name": "SAN DOMENICO PALACE",
+   "rating": 4.5,
+   "reviewCount": 255,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g187892-d23331580-Reviews-San_Domenico_Palace-Taormina_Province_of_Messina_Sicily.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "san-luis-creek-lodge": {
    "locationId": 549978,
    "name": "San Luis Creek Lodge",
@@ -29946,6 +30030,18 @@
    "status": "OPEN",
    "fetched": "2026-12-01"
   },
+  "the-colony-hotel": {
+   "locationId": 113368,
+   "name": "THE COLONY HOTEL",
+   "rating": 4.4,
+   "reviewCount": 1404,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g34530-d113368-Reviews-The_Colony_Hotel-Palm_Beach_Florida.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "the-connaught-london": {
    "locationId": 187991,
    "name": "The Connaught",
@@ -31588,6 +31684,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g188671-d25366518-Reviews-The_Notary-Bruges_West_Flanders_Province.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-03"
+  },
+  "the-oberoi-beach-resort-bali": {
+   "locationId": 302392,
+   "name": "THE OBEROI BALI",
+   "rating": 4.8,
+   "reviewCount": 2917,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g469404-d302392-Reviews-The_Oberoi_Bali-Seminyak_Kuta_District_Badung_Regency_Bali.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "the-oberoi-bengaluru": {
    "locationId": 304212,
@@ -34169,6 +34277,18 @@
    "status": "OPEN",
    "fetched": "2026-12-01"
   },
+  "the-vines-resort-mendoza": {
+   "locationId": 5556223,
+   "name": "THE VINES RESORT & SPA",
+   "rating": 4.7,
+   "reviewCount": 377,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g2081372-d5556223-Reviews-The_Vines_Resort_Spa-Los_Sauces_Tunuyan_Department_Province_of_Mendoza_Cuyo.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "the-vineta": {
    "locationId": 33132246,
    "name": "The Vineta Hotel, Oetker Hotels",
@@ -34179,6 +34299,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g34530-d33132246-Reviews-The_Vineta_Hotel_Oetker_Hotels-Palm_Beach_Florida.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "the-vineyard-hotel": {
+   "locationId": 249366,
+   "name": "THE VINEYARD HOTEL & SPA",
+   "rating": 4.5,
+   "reviewCount": 2794,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g2422746-d249366-Reviews-The_Vineyard_Hotel_Spa-Stockcross_Newbury_Berkshire_England.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "the-wall-street-hotel": {
    "locationId": 21517245,
@@ -36977,7 +37109,6 @@
   "acro-suites": "2026-12-01",
   "ahama": "2026-12-01",
   "airelles-palladio-venezia": "2026-12-01",
-  "airelles-saint-tropez-chateau-de-la-messardiere": "2026-11-25",
   "airelles-venezia-a-virtuoso-preview-property": "2026-11-25",
   "alexander": "2026-12-01",
   "alila-yangshuo": "2026-11-27",
@@ -37012,21 +37143,18 @@
   "au-cur-du-village": "2026-12-01",
   "auberge-la-feniere": "2026-12-01",
   "auberge-tokito": "2026-12-01",
-  "augustine": "2026-12-01",
   "avalon-coastal-retreat": "2026-12-02",
   "awasi-iguazu": "2026-11-25",
   "awasi-mendoza": "2026-11-25",
   "awasi-patagonia-chile": "2026-11-25",
   "ayurveda-resort-sonnhof-gmbh-co-kg": "2026-12-03",
   "azur-lodge": "2026-12-01",
-  "baglio-oneto": "2026-12-01",
   "bahia-vik-jose-ignacio": "2026-11-29",
   "ballyvolane-house": "2026-12-02",
   "bank-hotel": "2026-12-01",
   "banyan-tree-ringha": "2026-12-01",
   "baoase-luxury-resort-curacao": "2026-11-25",
   "bayerischer-hof-munich": "2026-12-01",
-  "be-destination-tulum": "2026-12-01",
   "be-jardin-escondido-by-coppola": "2026-12-01",
   "beadnell-towers-hotel": "2026-12-01",
   "beaverbrook-surrey": "2026-11-25",
@@ -37319,7 +37447,6 @@
   "le-martin-boutique-hotel": "2026-12-03",
   "le-mas-barossa": "2026-12-03",
   "le-petit-nice": "2026-12-03",
-  "le-place-darmes": "2026-12-01",
   "le-prieure": "2026-12-03",
   "le-tahaa-pearl-resorts": "2026-11-25",
   "le-vieux-logis": "2026-12-03",
@@ -37351,7 +37478,6 @@
   "matterhorn-focus": "2026-12-01",
   "maximilian": "2026-12-03",
   "melia-fuerteventura": "2026-11-25",
-  "memmo-principe-real": "2026-12-03",
   "mgm-grand": "2026-12-03",
   "milaidhoo-maldives": "2026-11-25",
   "montage-kapalua-bay": "2026-11-25",
@@ -37432,7 +37558,6 @@
   "ryotei-hanzuiryo": "2026-12-01",
   "sa-creu-nova-petit-palais": "2026-12-03",
   "sal-salis-ningaloo-reef-safari-camp": "2026-12-02",
-  "san-domenico-palace-taormina": "2026-11-25",
   "sana-tulum": "2026-12-03",
   "sani-resort": "2026-11-27",
   "santa-caterina": "2026-11-25",
@@ -37503,7 +37628,6 @@
   "the-celestine-new-orleans": "2026-12-01",
   "the-chedi-hegra-alula": "2026-12-03",
   "the-collective-at-woolsery": "2026-12-03",
-  "the-colony-hotel": "2026-12-03",
   "the-comodo-bad-gastein": "2026-12-03",
   "the-cottages-at-little-saint": "2026-12-03",
   "the-dorchester-dorchester-collection": "2026-11-25",
@@ -37532,7 +37656,6 @@
   "the-middle-house-shanghai": "2026-11-27",
   "the-munro-boutique-hotel": "2026-12-03",
   "the-norumbega": "2026-11-29",
-  "the-oberoi-beach-resort-bali": "2026-11-25",
   "the-oberoi-beach-resort-lombok": "2026-11-25",
   "the-oberoi-beach-resort-mauritius": "2026-12-03",
   "the-oberoi-rajgarh-palace-khajuraho": "2026-12-03",
@@ -37555,8 +37678,6 @@
   "the-tennessean-hotel": "2026-12-03",
   "the-venice-venice-hotel": "2026-12-03",
   "the-victoria": "2026-12-03",
-  "the-vines-resort-mendoza": "2026-11-25",
-  "the-vineyard-hotel": "2026-12-03",
   "the-whitby-hotel": "2026-11-25",
   "the-white-elephant-palm-beach": "2026-12-03",
   "therasia-resort-sea-and-spa": "2026-11-25",

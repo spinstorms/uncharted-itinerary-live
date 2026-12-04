@@ -1998,6 +1998,34 @@
    "checked": "2026-12-04"
   }
  ],
+ "marrol-s-boutique-hotel": [
+  {
+   "source": "Booking.com",
+   "score": 9.2,
+   "scale": 10,
+   "reviews": 4644,
+   "url": "https://www.booking.com/hotel/sk/marrol-s.en-gb.html",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.6,
+   "scale": 10,
+   "reviews": 1000,
+   "url": "https://www.expedia.co.uk/Bratislava-Hotels-Marrols-Boutique-Hotel.h1078922.Hotel-Information",
+   "checked": "2026-12-04"
+  }
+ ],
+ "martinhal-sagres": [
+  {
+   "source": "Expedia",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 307,
+   "url": "https://www.expedia.co.uk/Sagres-Hotels-Martinhal-Sagres-Beach-Family-Resort.h3091253.Hotel-Information",
+   "checked": "2026-12-04"
+  }
+ ],
  "mauna-lani-auberge-hawaii": [
   {
    "source": "Condé Nast Traveler",
@@ -2077,6 +2105,80 @@
    "scale": 10,
    "reviews": 706,
    "url": "https://www.booking.com/hotel/ca/nita-lake-lodge.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
+ "nobu-hotel": [
+  {
+   "source": "The Telegraph",
+   "score": 9,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/europe/poland/warsaw/hotels/nobu-hotel-warsaw/",
+   "checked": "2026-12-04",
+   "byline": "Mary Lussiana",
+   "type": "critic"
+  },
+  {
+   "source": "Expedia",
+   "score": 9,
+   "scale": 10,
+   "reviews": 257,
+   "url": "https://www.expedia.co.uk/Warsaw-Hotels-Nobu-Hotel-Warsaw.h48459461.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/warsaw/nobu-hotel-warsaw",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 8.6,
+   "scale": 10,
+   "reviews": 1386,
+   "url": "https://www.booking.com/hotel/pl/nobu-warsaw.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
+ "oberoi-beach-resort-sahl-hasheesh": [
+  {
+   "source": "The Telegraph",
+   "score": 8,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/africa/egypt/hotels/the-oberoi-beach-resort-hotel/",
+   "checked": "2026-12-04",
+   "byline": "Mark C. O’Flaherty",
+   "type": "critic"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.8,
+   "scale": 10,
+   "reviews": 167,
+   "url": "https://www.expedia.co.uk/Hurghada-Hotels-The-Oberoi-Beach-Resort.h9677342.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Condé Nast Traveller",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveller.com/hotels/hurghada/the-oberoi-sahl-hasheesh-egypt",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.2,
+   "scale": 10,
+   "reviews": 579,
+   "url": "https://www.booking.com/hotel/eg/the-oberoi-sahl-hasheesh-hurghada.en-gb.html",
    "checked": "2026-12-04"
   }
  ],
@@ -2669,6 +2771,24 @@
    "checked": "2026-12-04"
   }
  ],
+ "splendide-royal-lugano": [
+  {
+   "source": "Expedia",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 522,
+   "url": "https://www.expedia.co.uk/Lugano-Hotels-Hotel-Splendide-Royal.h24059.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.1,
+   "scale": 10,
+   "reviews": 1119,
+   "url": "https://www.booking.com/hotel/ch/splendideroyal.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
  "star-tower-studio-city-macao": [
   {
    "source": "Forbes Travel Guide",
@@ -2864,6 +2984,17 @@
    "reviews": 74,
    "url": "https://www.booking.com/hotel/tw/the-onenan-yuan-ren-wen-ke-zhan-xin-zhu-xian-xin-bu-zhen.en-gb.html",
    "checked": "2026-12-04"
+  }
+ ],
+ "the-parker-palm-springs": [
+  {
+   "source": "Condé Nast Traveller",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveller.com/hotels/palm-springs/parker-palm-springs-california",
+   "checked": "2026-12-04",
+   "type": "critic"
   }
  ],
  "the-pierre-a-taj-hotel-new-york": [
