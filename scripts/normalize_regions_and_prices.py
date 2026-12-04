@@ -209,20 +209,10 @@ def sb_request(sb_url: str, sb_key: str, method: str, path: str, body: Any = Non
 
 
 def sb_get_all(sb_url: str, sb_key: str, table: str, select: str = "*") -> list[dict[str, Any]]:
-    rows: list[dict[str, Any]] = []
-    offset = 0
-    while True:
-        chunk = sb_request(
-            sb_url,
-            sb_key,
-            "GET",
-            f"{table}?select={urllib.parse.quote(select)}&limit=1000&offset={offset}",
-        ) or []
-        rows.extend(chunk)
-        if len(chunk) < 1000:
-            break
-        offset += 1000
-    return rows
+    import sys
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    from build_stayodds_site import sb_get_all as _cached  # reuses .sb-cache when the table hasn't changed (free egress)
+    return _cached(sb_url, sb_key, table, select)
 
 
 def resolve_macro_region(country: str, existing_region: str) -> str:

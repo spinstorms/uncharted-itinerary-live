@@ -184,20 +184,10 @@ def norm_tokens(text: str) -> set[str]:
 
 
 def sb_get_all(sb_url: str, key: str, table: str, select: str = "*") -> list[dict[str, Any]]:
-    out: list[dict[str, Any]] = []
-    offset = 0
-    while True:
-        req = urllib.request.Request(
-            f"{sb_url}/rest/v1/{table}?select={urllib.parse.quote(select)}&limit=1000&offset={offset}",
-            headers={"apikey": key, "Authorization": f"Bearer {key}"},
-        )
-        with urllib.request.urlopen(req, timeout=25) as resp:
-            chunk = json.loads(resp.read().decode("utf-8"))
-        out.extend(chunk)
-        if len(chunk) < 1000:
-            break
-        offset += 1000
-    return out
+    import sys
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    from build_stayodds_site import sb_get_all as _cached  # reuses .sb-cache when the table hasn't changed (free egress)
+    return _cached(sb_url, key, table, select)
 
 
 def sb_upsert(sb_url: str, key: str, table: str, rows: list[dict[str, Any]], on_conflict: str) -> None:

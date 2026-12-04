@@ -73,14 +73,10 @@ def sb(method: str, path: str, body: Any = None, extra: dict[str, str] | None = 
 
 
 def sb_all(table: str, select: str) -> list[dict[str, Any]]:
-    out: list[dict[str, Any]] = []
-    off = 0
-    while True:
-        chunk = sb("GET", f"/rest/v1/{table}?select={select}&limit=1000&offset={off}") or []
-        out += chunk
-        if len(chunk) < 1000:
-            return out
-        off += 1000
+    import sys
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    from build_stayodds_site import sb_get_all as _cached  # reuses .sb-cache when the table hasn't changed (free egress)
+    return _cached(os.environ["SUPABASE_URL"].rstrip("/"), os.environ["SUPABASE_SECRET_KEY"], table, urllib.parse.unquote(select))
 
 
 def upsert(table: str, rows: list[dict[str, Any]], conflict: str) -> int:

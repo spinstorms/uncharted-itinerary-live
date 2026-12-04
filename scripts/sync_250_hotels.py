@@ -410,12 +410,10 @@ def main() -> None:
     existing_pids: dict[str, str] = {}
     existing_ids: set[str] = set()
     try:
-        req = urllib.request.Request(
-            f"{sb_url}/rest/v1/properties?select=id,google_place_id&limit=1000",
-            headers={"apikey": sb_secret, "Authorization": f"Bearer {sb_secret}"},
-        )
-        with urllib.request.urlopen(req, timeout=20) as resp:
-            for row in json.loads(resp.read().decode("utf-8")):
+        sys.path.insert(0, str(Path(__file__).resolve().parent))
+        from build_stayodds_site import sb_get_all as _cached  # cached, all rows (was capped at 1000)
+        if True:
+            for row in _cached(sb_url, sb_secret, "properties", "id,google_place_id"):
                 existing_ids.add(row["id"])
                 if row.get("google_place_id"):
                     existing_pids[row["id"]] = row["google_place_id"]

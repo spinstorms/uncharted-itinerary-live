@@ -23,6 +23,16 @@ jobs:
         with:
           ref: main
 
+      - name: Supabase cache day
+        id: sbday
+        run: echo "day=$(date -u +%Y%m%d)" >> "$GITHUB_OUTPUT"
+      - name: Reuse today's unchanged Supabase tables (free 5 GB egress)
+        uses: actions/cache@v4
+        with:
+          path: .sb-cache
+          key: sbcache-${{ steps.sbday.outputs.day }}-${{ github.run_id }}-${{ github.job }}
+          restore-keys: sbcache-${{ steps.sbday.outputs.day }}-
+
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
