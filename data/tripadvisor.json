@@ -4318,6 +4318,18 @@
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
   },
+  "blackberry-mountain-tennessee": {
+   "locationId": 16787677,
+   "name": "BLACKBERRY MOUNTAIN",
+   "rating": 4.7,
+   "reviewCount": 76,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g55398-d16787677-Reviews-Blackberry_Mountain-Walland_Tennessee.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "blackbird-byron-bay": {
    "locationId": 13854557,
    "name": "Blackbird Luxury Accommodation",
@@ -7480,6 +7492,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "clayoquot-wilderness-lodge": {
+   "locationId": 263479,
+   "name": "Clayoquot Wilderness Lodge, Beckons",
+   "rating": 4.8,
+   "reviewCount": 182,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g154942-d263479-Reviews-Clayoquot_Wilderness_Lodge_Beckons-Tofino_Clayoquot_Sound_Alberni_Clayoquot_Regional_Di.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "clayton-hotel-members-club-cherry-creek-denver": {
    "locationId": 23135874,
    "name": "CLAYTON MEMBERS CLUB & HOTEL",
@@ -8978,6 +9002,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g2630531-d295678-Reviews-Delamore_Lodge-Oneroa_Waiheke_Island.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "denis-private-island-seychelles": {
+   "locationId": 557198,
+   "name": "DENIS PRIVATE ISLAND",
+   "rating": 4.8,
+   "reviewCount": 799,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g317077-d557198-Reviews-Denis_Private_Island-Denis_Island.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "deos-mykonos-a-myconian-collection-hotel": {
    "locationId": 27739376,
@@ -14790,15 +14826,16 @@
    "source": "browser (Tripadvisor listing via Google result)"
   },
   "hob-knob": {
-   "locationId": 33971242,
-   "name": "Hob Knob",
-   "rating": 5.0,
-   "reviewCount": 1,
+   "locationId": 115117,
+   "name": "THE HOB KNOB",
+   "rating": 4.8,
+   "reviewCount": 747,
    "ranking": null,
    "awards": [],
-   "url": "https://www.tripadvisor.com/Hotel_Review-g41558-d33971242-Reviews-Hob_Knob-Edgartown_Martha_s_Vineyard.html?m=70260",
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g41558-d115117-Reviews-The_Hob_Knob-Edgartown_Martha_s_Vineyard_Massachusetts.html",
    "status": "OPEN",
-   "fetched": "2026-12-01"
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "hof-galerie": {
    "locationId": 5418185,
@@ -21554,6 +21591,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "le-petit-nice": {
+   "locationId": 198259,
+   "name": "PETIT NICE PASSEDAT HÔTEL",
+   "rating": 4,
+   "reviewCount": 565,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g187253-d198259-Reviews-Petit_Nice_Passedat_Hotel-Marseille_Bouches_du_Rhone_Provence_Alpes_Cote_d_Azur.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "le-petit-pali-brentwood": {
    "locationId": 249693,
    "name": "Le Petit Pali Brentwood",
@@ -22484,6 +22533,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g2004180-d1026196-Reviews-Lumiere_by_Dunton-Mountain_Village_Colorado.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-03"
+  },
+  "lumiere-with-inspirato": {
+   "locationId": 1026196,
+   "name": "LUMIÈRE WITH INSPIRATO",
+   "rating": 4.9,
+   "reviewCount": 513,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g2004180-d1026196-Reviews-Lumiere_by_Dunton-Mountain_Village_Colorado.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "lupaia": {
    "locationId": 1015571,
@@ -24749,6 +24810,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g667488-d23941309-Reviews-Myconian_O_Hotel-Ornos_Mykonos.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-03"
+  },
+  "myconian-panoptis-escape": {
+   "locationId": 19910288,
+   "name": "PANOPTIS ESCAPE",
+   "rating": 4.9,
+   "reviewCount": 132,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g4327604-d19910288-Reviews-Panoptis_Escape-Elia_Mykonos_Cyclades_South_Aegean.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "mykonos-blanc-hotel": {
    "locationId": 250651,
@@ -28854,6 +28927,18 @@
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
   },
+  "riad-dar-al-dall-this-time-tomorrow-in-marrakech": {
+   "locationId": 624440,
+   "name": "RIAD DAR DALLAH",
+   "rating": 4.9,
+   "reviewCount": 64,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g293734-d624440-Reviews-Riad_Dar_Dallah-Marrakech_Marrakech_Safi.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "riad-due": {
    "locationId": 634674,
    "name": "Riad Due",
@@ -31732,6 +31817,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "singita-kwitonda-lodge": {
+   "locationId": 17990514,
+   "name": "SINGITA KWITONDA",
+   "rating": 4.9,
+   "reviewCount": 69,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g12120944-d17990514-Reviews-Singita_Kwitonda-Kinigi_Musanze_District_Northern_Province.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "singita-sasakwa": {
    "locationId": 646998,
    "name": "Singita Sasakwa",
@@ -32802,6 +32899,18 @@
    "ranking": null,
    "awards": [],
    "url": "https://www.tripadvisor.co.uk/Hotel_Review-g147293-d28445923-Reviews-The_St_Regis_Cap_Cana_Resort-Punta_Cana_La_Altagracia_Province_Dominican_Republic.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "st-regis-costa-mujeres": {
+   "locationId": 34021158,
+   "name": "The St. Regis Costa Mujeres Resort, Cancun",
+   "rating": 4.9,
+   "reviewCount": 42,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g150810-d34021158-Reviews-The_St_Regis_Costa_Mujeres_Resort_Cancun-Isla_Mujeres_Yucatan_Peninsula.html",
    "status": "OPEN",
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
@@ -35903,6 +36012,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "the-lodge-on-little-st-simons-island": {
+   "locationId": 575308,
+   "name": "The Lodge on Little St. Simons Island",
+   "rating": 4.8,
+   "reviewCount": 424,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g35241-d575308-Reviews-The_Lodge_on_Little_St_Simons_Island-Saint_Simons_Island_Golden_Isles_of_Georgia_Georgia.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "the-lodge-spa-at-brush-creek-ranch": {
    "locationId": 2137005,
    "name": "Lodge & Spa at Brush Creek Ranch",
@@ -36542,6 +36663,18 @@
    "ranking": null,
    "awards": [],
    "url": "https://www.tripadvisor.co.uk/Hotel_Review-g297671-d302890-Reviews-The_Oberoi_Vanyavilas_Ranthambhore-Sawai_Madhopur_Sawai_Madhopur_District_Rajasthan.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "the-oberoi-vindhyavilas-wildlife-resort-bandhavgarh": {
+   "locationId": 32871623,
+   "name": "The Oberoi Vindhyavilas, Bandhavgarh",
+   "rating": 5,
+   "reviewCount": 62,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g679039-d32871623-Reviews-The_Oberoi_Vindhyavilas_Bandhavgarh-Bandhavgarh_National_Park_Umaria_District_Madhya_.html",
    "status": "OPEN",
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
@@ -38809,6 +38942,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "the-stavrand-russian-river-valley": {
+   "locationId": 113719,
+   "name": "THE STAVRAND",
+   "rating": 4.8,
+   "reviewCount": 78,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g32465-d113719-Reviews-The_Stavrand-Guerneville_Sonoma_County_California.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "the-sukhothai-bangkok": {
    "locationId": 302770,
    "name": "The Sukhothai Bangkok",
@@ -39927,6 +40072,18 @@
    "ranking": null,
    "awards": [],
    "url": "https://www.tripadvisor.co.uk/Hotel_Review-g41715-d651320-Reviews-TOURISTS-North_Adams_Massachusetts.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "tower-at-the-boca-raton": {
+   "locationId": 24156005,
+   "name": "TOWER AT THE BOCA RATON",
+   "rating": 4.7,
+   "reviewCount": 179,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g34088-d24156005-Reviews-Tower_at_The_Boca_Raton-Boca_Raton_Florida.html",
    "status": "OPEN",
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
@@ -42699,14 +42856,12 @@
   "banyan-tree-ringha": "2026-12-01",
   "bayerischer-hof-munich": "2026-12-01",
   "belvedere-hotel-kingston": "2026-12-01",
-  "blackberry-mountain-tennessee": "2026-11-25",
   "boen-gard": "2026-12-01",
   "casa-caban-hayama": "2026-12-01",
   "castle-elvira": "2026-12-03",
   "cavas-wine-lodge": "2026-12-03",
   "chalet-sofija": "2026-12-01",
   "citizen-house-hotel": "2026-12-01",
-  "clayoquot-wilderness-lodge": "2026-11-25",
   "como-laucala-island-fiji": "2026-11-25",
   "como-maalifushi": "2026-11-25",
   "corinthia-grand-hotel-du-boulevard-bucharest": "2026-12-01",
@@ -42714,7 +42869,6 @@
   "courtyard-by-marriott-chiang-mai": "2026-12-02",
   "coverley-villa-est-round-hill-hotel-and-villas": "2026-12-02",
   "dar-tantora-the-house-hotel": "2026-12-01",
-  "denis-private-island-seychelles": "2026-12-01",
   "deplar-farm-iceland": "2026-11-25",
   "deqin-meri-poodom": "2026-12-01",
   "eagles-nest": "2026-12-01",
@@ -42770,21 +42924,18 @@
   "le-k2-chogori": "2026-11-25",
   "le-martin-boutique-hotel": "2026-12-03",
   "le-mas-barossa": "2026-12-03",
-  "le-petit-nice": "2026-12-03",
   "leonardslee-house-at-leonardslee-lakes-gardens": "2026-12-01",
   "les-roches": "2026-12-01",
   "lieperts-cafe-dinner-rooms": "2026-12-01",
   "lilly-lindenberg": "2026-12-01",
   "lion-sands-game-reserve": "2026-11-29",
   "lovella-negra-mountain": "2026-12-03",
-  "lumiere-with-inspirato": "2026-12-02",
   "lyla-restaurant-rooms": "2026-12-03",
   "magee-homestead": "2026-12-03",
   "mandarin-oriental-lake-como": "2026-11-25",
   "mgm-grand": "2026-12-03",
   "montage-kapalua-bay": "2026-11-25",
   "monument": "2026-12-03",
-  "myconian-panoptis-escape": "2026-12-03",
   "naboa-hotel-tulum": "2026-12-01",
   "north-island-seychelles": "2026-11-25",
   "nustar-hotel-cebu": "2026-12-03",
@@ -42796,7 +42947,6 @@
   "raffles-at-galaxy-macau": "2026-12-03",
   "raffles-maldives-meradhoo": "2026-11-25",
   "relais-de-la-poste": "2026-12-01",
-  "riad-dar-al-dall-this-time-tomorrow-in-marrakech": "2026-12-03",
   "rissai-valley-a-ritz-carlton-reserve": "2026-11-25",
   "ritz-carlton-masai-mara": "2026-11-25",
   "sani-resort": "2026-11-27",
@@ -42808,7 +42958,6 @@
   "shiguchi": "2026-12-01",
   "shishi-iwa-house-karuizawa": "2026-12-03",
   "singita-grumeti": "2026-11-25",
-  "singita-kwitonda-lodge": "2026-11-25",
   "singita-sabora": "2026-11-25",
   "sitara-himalaya": "2026-12-03",
   "sky-tower-at-solaire-resort": "2026-12-02",
@@ -42824,7 +42973,6 @@
   "soneva-secret-maldives": "2026-11-25",
   "st-regis-aspen": "2026-11-25",
   "st-regis-bahia-beach-puerto-rico": "2026-11-25",
-  "st-regis-costa-mujeres": "2026-11-25",
   "star-tower-studio-city-macao": "2026-12-02",
   "stary-niedzwiedz": "2026-12-01",
   "sussurro": "2026-12-03",
@@ -42838,11 +42986,9 @@
   "the-dorchester-dorchester-collection": "2026-11-25",
   "the-douglas": "2026-12-01",
   "the-largo": "2026-12-03",
-  "the-lodge-on-little-st-simons-island": "2026-12-02",
   "the-manor-house-at-fancourt": "2026-12-03",
   "the-manse": "2026-12-01",
   "the-munro-boutique-hotel": "2026-12-03",
-  "the-oberoi-vindhyavilas-wildlife-resort-bandhavgarh": "2026-12-01",
   "the-opposite-house-beijing": "2026-11-27",
   "the-point": "2026-12-03",
   "the-potlatch-club-boutique-hotel": "2026-12-01",
@@ -42850,9 +42996,7 @@
   "the-royal-hotel": "2026-12-01",
   "the-royal-madikwe-luxury-safari-villas": "2026-12-02",
   "the-singular-santiago": "2026-12-03",
-  "the-stavrand-russian-river-valley": "2026-12-03",
   "tillingham-winery": "2026-12-01",
-  "tower-at-the-boca-raton": "2026-12-03",
   "tsuruko": "2026-12-01",
   "vakko-hotel-sumahan-bosphorus": "2026-12-03",
   "vestige-son-ermita": "2026-12-01",
