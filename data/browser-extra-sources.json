@@ -26,6 +26,52 @@
    "checked": "2026-12-04"
   }
  ],
+ "45-park-lane-dorchester-collection": [
+  {
+   "source": "The Telegraph",
+   "score": 8,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/europe/united-kingdom/england/london/central/hyde-park/hotels/45-park-lane-hotel/",
+   "checked": "2026-12-04",
+   "byline": "Francesca Syz",
+   "type": "critic"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.6,
+   "scale": 10,
+   "reviews": 63,
+   "url": "https://www.expedia.co.uk/London-Hotels-45-Park-Lane-Dorchester-Collection.h3860221.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.1,
+   "scale": 10,
+   "reviews": 121,
+   "url": "https://www.booking.com/hotel/gb/parklane.en-gb.html",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Forbes Travel Guide",
+   "score": 4,
+   "scale": 5,
+   "reviews": null,
+   "url": "https://www.forbestravelguide.com/hotels/london-united-kingdom/45-park-lane",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/united-kingdom/london/45-park-lane-london",
+   "checked": "2026-12-04",
+   "type": "critic"
+  }
+ ],
  "7pines-resort-ibiza-destination": [
   {
    "source": "The Telegraph",
@@ -2538,6 +2584,35 @@
    "checked": "2026-12-04"
   }
  ],
+ "hacienda-altagracia-auberge": [
+  {
+   "source": "The Telegraph",
+   "score": 9,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/central-america/costa-rica/hotels/hacienda-altagracia-hotel/",
+   "checked": "2026-12-04",
+   "byline": "Alison Harvey Barretto",
+   "type": "critic"
+  },
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/perez-zeledon/hacienda-altagracia",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.8,
+   "scale": 10,
+   "reviews": 36,
+   "url": "https://www.expedia.co.uk/Dominical-Hotels-Hacienda-AltaGracia.h9716828.Hotel-Information",
+   "checked": "2026-12-04"
+  }
+ ],
  "half-moon-jamaica": [
   {
    "source": "The Telegraph",
@@ -3065,6 +3140,43 @@
    "scale": 10,
    "reviews": 83,
    "url": "https://www.booking.com/hotel/it/eden-roma.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
+ "hotel-fauchon": [
+  {
+   "source": "The Telegraph",
+   "score": 9,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/europe/france/paris/hotels/fauchon-l-hotel/",
+   "checked": "2026-12-04",
+   "byline": "Nicola Williams",
+   "type": "critic"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.6,
+   "scale": 10,
+   "reviews": 369,
+   "url": "https://www.expedia.co.uk/Paris-Hotels-Fauchon-LHotel-Paris.h23089229.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/paris/fauchon-lhotel-paris",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.3,
+   "scale": 10,
+   "reviews": 646,
+   "url": "https://www.booking.com/hotel/fr/fauchon-l-39.en-gb.html",
    "checked": "2026-12-04"
   }
  ],
@@ -4475,6 +4587,24 @@
    "checked": "2026-12-04"
   }
  ],
+ "mount-lofty-house-estate": [
+  {
+   "source": "Expedia",
+   "score": 9.6,
+   "scale": 10,
+   "reviews": 155,
+   "url": "https://www.expedia.co.uk/Adelaide-Hotels-Mount-Lofty-House-MGallery.h43422.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.6,
+   "scale": 10,
+   "reviews": 324,
+   "url": "https://www.booking.com/hotel/au/grand-mt-lofty-house.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
  "museum-hotel-cappadocia": [
   {
    "source": "Expedia",
@@ -5080,6 +5210,33 @@
    "checked": "2026-12-04",
    "byline": "Tara Stevens",
    "type": "critic"
+  }
+ ],
+ "rio-perdido": [
+  {
+   "source": "Expedia",
+   "score": 9.8,
+   "scale": 10,
+   "reviews": 444,
+   "url": "https://www.expedia.co.uk/Fortuna-Hotels-Rio-Perdido-Hotel-Thermal-River.h6371123.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/provincia-de-guanacaste/rio-perdido",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.1,
+   "scale": 10,
+   "reviews": 93,
+   "url": "https://www.booking.com/hotel/cr/rio-perdido.en-gb.html",
+   "checked": "2026-12-04"
   }
  ],
  "rio-sagrado-a-belmond-hotel": [
@@ -5891,6 +6048,27 @@
    "reviews": 371,
    "url": "https://www.booking.com/hotel/de/strandhaus-zimmer-suiten-im-spreewald.en-gb.html",
    "checked": "2026-12-04"
+  }
+ ],
+ "sujan-the-serai": [
+  {
+   "source": "The Telegraph",
+   "score": 8,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/asia/india/rajasthan/hotels/sujan-the-serai-hotel/",
+   "checked": "2026-12-04",
+   "byline": "Richard MacKichan",
+   "type": "critic"
+  },
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/india/jaisalmer/the-serai",
+   "checked": "2026-12-04",
+   "type": "critic"
   }
  ],
  "taj-51-buckingham-gate-suites-and-residences": [

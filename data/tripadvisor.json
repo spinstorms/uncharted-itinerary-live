@@ -4270,6 +4270,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "boheme-mykonos-town": {
+   "locationId": 518419,
+   "name": "BOHEME HOTEL, AN SLH HOTEL",
+   "rating": 4.8,
+   "reviewCount": 652,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g662620-d518419-Reviews-Boheme_Hotel_an_SLH_Hotel-Mykonos_Town_Mykonos_Cyclades_South_Aegean.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "bohemia-suites-and-spa-gran-canaria": {
    "locationId": 296922,
    "name": "BOHEMIA SUITES & SPA",
@@ -6720,6 +6732,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "chateau-du-palanquey": {
+   "locationId": 13814020,
+   "name": "Chateau Du Palanquey and spa",
+   "rating": 5,
+   "reviewCount": 188,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g1939275-d13814020-Reviews-Chateau_Du_Palanquey_and_spa-Sainte_Colombe_Gironde_Nouvelle_Aquitaine.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "chateau-du-sureau": {
    "locationId": 73879,
    "name": "Château du Sureau",
@@ -7155,6 +7179,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g186338-d187685-Reviews-Claridge_s-London_England.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "clayton-hotel-members-club-cherry-creek-denver": {
+   "locationId": 23135874,
+   "name": "CLAYTON MEMBERS CLUB & HOTEL",
+   "rating": 4.5,
+   "reviewCount": 400,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g33388-d23135874-Reviews-Clayton_Hotel_Members_Club-Denver_Colorado.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "cleveland-s-fidelity-hotel": {
    "locationId": 32789856,
@@ -19184,6 +19220,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "kuda-villingili-maldives": {
+   "locationId": 23403316,
+   "name": "Kuda Villingili Resort Maldives",
+   "rating": 4.9,
+   "reviewCount": 1378,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g23643187-d23403316-Reviews-Kuda_Villingili_Resort_Maldives-Viligilimathidhahuraa.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "kulm-hotel-st-moritz": {
    "locationId": 233005,
    "name": "KULM HOTEL",
@@ -21705,6 +21753,18 @@
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
   },
+  "maalot-roma": {
+   "locationId": 23681270,
+   "name": "HOTEL MAALOT",
+   "rating": 4.9,
+   "reviewCount": 155,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g187791-d23681270-Reviews-Hotel_Maalot-Rome_Lazio.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "macakizi-bodrum": {
    "locationId": 307427,
    "name": "Macakizi Hotel Bodrum",
@@ -23265,6 +23325,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "milaidhoo-maldives": {
+   "locationId": 10171621,
+   "name": "MILAIDHOO MALDIVES",
+   "rating": 5,
+   "reviewCount": 2231,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g12219017-d10171621-Reviews-Milaidhoo_Maldives-Milaidhoo_Island.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "milam": {
    "locationId": 27164680,
    "name": "Hotel Milam",
@@ -24703,6 +24775,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g12120944-d17756685-Reviews-One&Only_Gorilla_s_Nest-Kinigi_Musanze_District.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "one-and-only-kea-island": {
+   "locationId": 26671407,
+   "name": "ONE&ONLY KEA ISLAND",
+   "rating": 4.5,
+   "reviewCount": 40,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g10350768-d26671407-Reviews-One_Only_Kea_Island-Pisses_Kea_Cyclades_South_Aegean.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "one-and-only-le-saint-geran": {
    "locationId": 302524,
@@ -34322,6 +34406,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "the-lincoln-hotel": {
+   "locationId": 23968009,
+   "name": "THE LINCOLN HOTEL",
+   "rating": 4.4,
+   "reviewCount": 53,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g40516-d23968009-Reviews-The_Lincoln_Hotel-Biddeford_Maine.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "the-lodge-at-blue-sky-auberge-collection": {
    "locationId": 15612428,
    "name": "The Lodge at Blue Sky, Auberge Collection",
@@ -39197,6 +39293,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "villa-lario": {
+   "locationId": 7346403,
+   "name": "VILLA LÀRIO LAKE COMO",
+   "rating": 4.6,
+   "reviewCount": 196,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g2624003-d7346403-Reviews-Villa_Lario_Lake_Como-Pognana_Lario_Lake_Como_Lombardy.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "villa-le-blanc-a-gran-melia-hotel-the-leading-hotels-of-the-world": {
    "locationId": 231681,
    "name": "Villa le Blanc, A Gran Melia Hotel",
@@ -40868,7 +40976,6 @@
   "blackbird-byron-bay": "2026-12-01",
   "boca-de-agua-bacalar": "2026-12-01",
   "boen-gard": "2026-12-01",
-  "boheme-mykonos-town": "2026-12-01",
   "bulgari-hotel-beijing": "2026-11-25",
   "camissa-house": "2026-12-03",
   "cap-menorca": "2026-12-01",
@@ -40877,12 +40984,10 @@
   "castle-elvira": "2026-12-03",
   "cavas-wine-lodge": "2026-12-03",
   "chalet-sofija": "2026-12-01",
-  "chateau-du-palanquey": "2026-12-01",
   "cheval-blanc-randheli": "2026-11-25",
   "chiva-som-hua-hin": "2026-12-01",
   "citizen-house-hotel": "2026-12-01",
   "clayoquot-wilderness-lodge": "2026-11-25",
-  "clayton-hotel-members-club-cherry-creek-denver": "2026-12-01",
   "como-laucala-island-fiji": "2026-11-25",
   "como-maalifushi": "2026-11-25",
   "conti-di-san-bonifacio": "2026-12-01",
@@ -40981,7 +41086,6 @@
   "kofuyuden-beniya": "2026-12-01",
   "kokomo-private-island-fiji": "2026-11-25",
   "ksar-char-bagh": "2026-12-03",
-  "kuda-villingili-maldives": "2026-11-25",
   "kudadoo-maldives": "2026-11-25",
   "la-nauve": "2026-12-03",
   "la-reserve-knokke-heist": "2026-12-01",
@@ -41002,13 +41106,11 @@
   "lovella-negra-mountain": "2026-12-03",
   "lumiere-with-inspirato": "2026-12-02",
   "lyla-restaurant-rooms": "2026-12-03",
-  "maalot-roma": "2026-12-03",
   "magee-homestead": "2026-12-03",
   "maison-douce-epoque-deauville": "2026-12-01",
   "makanyi-private-game-lodge-luxury-safari-south-africa": "2026-12-02",
   "mandarin-oriental-lake-como": "2026-11-25",
   "mgm-grand": "2026-12-03",
-  "milaidhoo-maldives": "2026-11-25",
   "montage-kapalua-bay": "2026-11-25",
   "monument": "2026-12-03",
   "morgans-rock-reserve-ecolodge": "2026-12-01",
@@ -41022,7 +41124,6 @@
   "not-hotel": "2026-12-03",
   "number-38-clifton": "2026-12-03",
   "nustar-hotel-cebu": "2026-12-03",
-  "one-and-only-kea-island": "2026-11-25",
   "one-and-only-nyungwe-house": "2026-11-25",
   "origins-floral-lodge": "2026-12-03",
   "osteria-sincerita": "2026-12-01",
@@ -41109,7 +41210,6 @@
   "the-hornibrook-mansion": "2026-11-25",
   "the-islington-hotel": "2026-12-03",
   "the-largo": "2026-12-03",
-  "the-lincoln-hotel": "2026-12-03",
   "the-lindis-ahuriri": "2026-11-25",
   "the-lodge-on-little-st-simons-island": "2026-12-02",
   "the-lodge-spa-at-brush-creek-ranch": "2026-12-02",
@@ -41147,7 +41247,6 @@
   "villa-fontelunga": "2026-12-03",
   "villa-julius-a-emma-luxury-boutique-retreat": "2026-12-03",
   "villa-korta-katarina-winery": "2026-12-01",
-  "villa-lario": "2026-12-03",
   "villa-le-prata-residenza-del-vescovo": "2026-12-03",
   "villa-sielen-diva": "2026-12-03",
   "volga": "2026-12-03",
