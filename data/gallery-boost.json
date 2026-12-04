@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-04T00:30:29+00:00",
- "note": "Extra photos (links only) for hotels with a thin gallery: official websites (>=1200px), then MICHELIN Guide hotel pages (collected with Oliver's browser, ~680px).",
+ "updatedAt": "2026-12-04T00:38:32+00:00",
+ "note": "Extra photos (links only) for hotels with a thin gallery: official websites (>=1200px) then MICHELIN Guide pages.",
  "hotels": {
   "1884-norderney": {
    "src": "official",
@@ -5316,6 +5316,83 @@
      "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1353135.jpg",
      "w": 680,
      "h": 680,
+     "c": ""
+    }
+   ]
+  },
+  "corinthia-grand-hotel-du-boulevard-bucharest": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://www.corinthia.com/globalassets/a_new-folders-organisation-project/properties/bucharest/images/owned-photography/exterior/corinthiabucharest_march2025_exterior_corner_web-max.jpg?width=1440&height=1440&rxy=0.5%2c0.5&rmode=crop&quality=90",
+     "w": 1440,
+     "h": 1440,
+     "c": ""
+    },
+    {
+     "u": "https://www.corinthia.com/globalassets/a_new-folders-organisation-project/properties/bucharest/images/owned-photography/interior/suites/grand-deluxe-suite/corinthiabucharest_jan2025_granddeluxesuite_bathroom_web-max.jpg?width=1440&height=1440&rxy=0.5%2c0.5&rmode=crop&quality=90",
+     "w": 1440,
+     "h": 1440,
+     "c": ""
+    },
+    {
+     "u": "https://www.corinthia.com/globalassets/a_new-folders-organisation-project/properties/bucharest/images/owned-photography/interior/restaurants--bars/heritage-bar/corinthiabucharest_jan2025_boulevard73_heritage-entrance_web_small.jpg?width=1440&height=1440&rxy=0.5%2c0.5&rmode=crop&quality=90",
+     "w": 1440,
+     "h": 1440,
+     "c": ""
+    },
+    {
+     "u": "https://www.corinthia.com/globalassets/hotel-corinthia-bucharest/images/pre-opening-cgis/corinthia_bucharest_spa_cgi.jpg?width=1440&height=1440&rxy=0.5%2c0.5&rmode=crop&quality=90",
+     "w": 1440,
+     "h": 1440,
+     "c": ""
+    },
+    {
+     "u": "https://www.corinthia.com/globalassets/a_new-folders-organisation-project/properties/bucharest/images/owned-photography/interior/meetings--events/boulevard-73/corinthiabucharest_jan2025_boulevard73_empty_web-max.jpg?width=1440&height=1440&rxy=0.5%2c0.5&rmode=crop&quality=90",
+     "w": 1440,
+     "h": 1440,
+     "c": ""
+    },
+    {
+     "u": "https://www.corinthia.com/globalassets/a_new-folders-organisation-project/properties/bucharest/images/stock-photography/destination/hari-nandakumar-lwqdo7clucg-unsplash.jpg?width=1440&height=1440&rxy=0.5%2c0.5&rmode=crop&quality=90",
+     "w": 1440,
+     "h": 1440,
+     "c": ""
+    },
+    {
+     "u": "https://www.corinthia.com/globalassets/a_new-folders-organisation-project/properties/bucharest/images/owned-photography/festive/corinthia_bucharest_facade_corner.jpg?width=1440&height=1440&rxy=0.5%2c0.5&rmode=crop&quality=90",
+     "w": 1440,
+     "h": 1440,
+     "c": ""
+    },
+    {
+     "u": "https://www.corinthia.com/globalassets/old-corinthia-global/images/details--people-please-dont-use-without-asking/21_morning_light_034.jpg?width=1440&height=1440&rxy=0.5%2c0.5&rmode=crop&quality=90",
+     "w": 1440,
+     "h": 1440,
+     "c": ""
+    },
+    {
+     "u": "https://www.corinthia.com/globalassets/a_new-folders-organisation-project/properties/london/owned-photography/interior/rooms--suites/penthouses/musicians-penthouse/corinthia-musicians-2.jpg?width=1440&height=1440&rxy=0.5%2c0.5&rmode=crop&quality=90",
+     "w": 1440,
+     "h": 1440,
+     "c": ""
+    },
+    {
+     "u": "https://www.corinthia.com/globalassets/hotel-san-anton-malta/images/restaurants--bars/bahia/corinthia-palace-bahialifestyle.jpg?width=1440&height=1440&rxy=0.51%2c0.77&rmode=crop&quality=90",
+     "w": 1440,
+     "h": 1440,
+     "c": ""
+    },
+    {
+     "u": "https://www.corinthia.com/globalassets/a_new-folders-organisation-project/properties/bucharest/images/owned-photography/interior/lobby/corinthiabucharest_jan2025_reception_web-max.jpg?width=1440&height=1440&rxy=0.5%2c0.5&rmode=crop&quality=90",
+     "w": 1440,
+     "h": 1440,
+     "c": ""
+    },
+    {
+     "u": "https://www.corinthia.com/globalassets/old-corinthia-global/images/details--people-please-dont-use-without-asking/gs_17_room_service_045v2.jpg?width=1440&height=1440&rxy=0.5%2c0.5&rmode=crop&quality=90",
+     "w": 1440,
+     "h": 1440,
      "c": ""
     }
    ]
