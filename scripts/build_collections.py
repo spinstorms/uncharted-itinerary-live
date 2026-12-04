@@ -154,7 +154,7 @@ def _card(i: int, h: dict[str, Any], pct: int, photos: dict[str, list[str]], log
         f'<span class="co-rank">{i}</span><span class="co-pct">{pct}%</span>'
         + (f'<span class="co-logo"><img src="{esc(logo)}" alt="{esc(h.get("brand"))}" loading="lazy"></span>' if logo else "")
         + f'<span class="co-txt"><div class="co-name">{esc(h["name"])}</div>'
-        f'<div class="co-loc">{esc(h.get("location"))}{", " + esc(h.get("country")) if h.get("country") else ""}</div>'
+        f'<div class="co-loc">{esc(", ".join(x for x in (h.get("location"), h.get("country")) if x and str(x).strip()))}</div>'
         + ('<span class="co-film">&#9654; We filmed it</span>' if h.get("visitedByUs") else "")
         + "</span></a></li>"
     )

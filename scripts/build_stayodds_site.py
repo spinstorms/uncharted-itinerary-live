@@ -2278,6 +2278,7 @@ def render_seo_page(
 
   <script src="../../assets/stayodds-feedback.js?v=4" defer></script>
   <script src="../../assets/stayodds-video.js?v=2" defer></script>
+  <script src="../../assets/stayodds-price-watch.js?v=1" defer></script>
   <script>
     document.querySelectorAll("[data-open-tab]").forEach(function (a) {{
       a.addEventListener("click", function (e) {{
@@ -2462,6 +2463,7 @@ def render_seo_page(
         if (r && r.perNight) {{
           if (rateStatus) {{
             rateStatus.innerHTML = `<strong style="color:#0f766e;">Live Rate (${{ci}} → ${{co}}): £${{Number(r.perNight).toLocaleString("en-GB")}}/nt</strong> (£${{Number(r.total).toLocaleString("en-GB")}} total for ${{r.nights}} nt${{r.refundable ? " • Refundable" : ""}})`;
+            if (window.soPriceWatch) window.soPriceWatch.button(rateStatus, {{ id: {json.dumps(h.get("id"))}, name: {json.dumps(h.get("name"))}, nid, ci, co, ad, start: Math.round(Number(r.total)), photo: {json.dumps(("/assets/card-photos/" + h["id"] + ".webp") if (ROOT / "assets" / "card-photos" / f"{h['id']}.webp").exists() else (h.get("thumbnail") if str(h.get("thumbnail") or "").startswith("http") else ""))} }});
           }}
         }} else if (data?.status === "cap_reached") {{
           if (rateStatus) rateStatus.textContent = "Daily live-rate quota reached — click Check Live Rates on Booking.com above (your dates are already pre-filled).";
@@ -3173,6 +3175,7 @@ def render_destination_page(
 
   <script src="../../assets/stayodds-feedback.js?v=4" defer></script>
   <script src="../../assets/stayodds-video.js?v=2" defer></script>
+  <script src="../../assets/stayodds-price-watch.js?v=1" defer></script>
 </body>
 </html>
 """
