@@ -476,3 +476,12 @@ Nothing paid (Tripadvisor, Google ratings) runs on a schedule. Those run only wh
 - Ratings: fill-missing-ratings run 47235270898 (Tripadvisor OFF, Google cap 60): 36 hotels checked, 7 new Google ratings. No paid Tripadvisor calls.
 - App Store: approved header "Your Travel Sidekick" published live on 1.2.0. iPhone/iPad-safe version (header-travel-sidekick-safe.png) uploaded, waiting for Oliver's OK to submit for review. Website hero swapped to the approved header.
 - Left: ~148 hotels with no official-site or MICHELIN photos (browser research), remaining Google-only hotels could be cross-checked in the browser.
+
+## 4 Dec 2026, 01:30 — collections, price-drop alerts, /app/ Android note, YouTube banner QR, App Store review
+- Collections: `scripts/build_collections.py` → /collections/ (+ 8 pages: overwater villas, safari lodges, ski hotels, adults-only, private islands, ryokans, castles & palaces, desert escapes) and /data/stayodds-collections.json. Membership from each hotel's own name/location/verdict text only; ranked by StayOdds score. Nav/footer link "Collections" next to Award Lists.
+- App: `app/collections.tsx` (photo cards, brand logos, %), `lib/collections.ts` (bundled assets/data/collections.json, refreshed from the site), Explore story bubbles per collection. OTA shipped.
+- Price-drop alerts: app `lib/priceWatch.ts` + switch in `WhenBox` + Home `PriceDropCard`; website `assets/stayodds-price-watch.js` (button under the live rate on hotel pages, banner on hotel/destination/map/discover pages). Only hotels the user switched on, re-checked max every 12h on open/visit, drop = 5% and ≥10. Phone notifications need the next build (N18: `notifyNow` iOS/Android in the widget bridge).
+- /app/ page: note for Android / unavailable regions → use the website (Android visitors get it highlighted).
+- YouTube: Uncharted Itinerary banner replaced with the same 2560x1440 art + QR to stayodds.com/app/ (promo-artwork/youtube/ in stayscore-app).
+- App Store: search-results artwork `search-travel-sidekick.png` (3:2) and `header-travel-sidekick-safe.png` submitted, "Waiting for Review". When approved: set the search artwork + safe header live (version page → Browse Assets) and swap on the website if needed.
+- Background browser audit (photos for the last 148 hotels + Google rating check) running; see its own section when done.
