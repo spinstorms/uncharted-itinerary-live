@@ -1,0 +1,99 @@
+{
+ "azuma-farm-koiwai": [
+  {
+   "source": "Travel + Leisure",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.travelandleisure.com/azuma-farm-koiwai-hotel-review-in-iwate-japan-11968210",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 10,
+   "scale": 10,
+   "reviews": 2,
+   "url": "https://www.booking.com/hotel/jp/azuma-farm-koiwai.en-gb.html",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/shizukuishi/azuma-farm-koiwai",
+   "checked": "2026-12-04",
+   "type": "critic"
+  }
+ ],
+ "lilly-lindenberg": [
+  {
+   "source": "Condé Nast Traveller",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveller.com/hotels/lilloy-lindenberg-norway",
+   "checked": "2026-12-04",
+   "type": "critic"
+  }
+ ],
+ "soori-penang": [
+  {
+   "source": "Condé Nast Traveller",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveller.com/hotels/george-town/soori-penang",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.8,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.expedia.co.uk/George-Town-Hotels-Soori-Penang.h123184616.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "The Telegraph",
+   "score": 9,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/asia/malaysia/penang/hotels/soori-penang-hotel/",
+   "checked": "2026-12-04",
+   "byline": "Audrey Phoon",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.7,
+   "scale": 10,
+   "reviews": 7,
+   "url": "https://www.booking.com/hotel/my/soori-penang.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
+ "xigera-safari-lodge-botswana": [
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/botswana/okavango-delta/xigera-camp",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "The Telegraph",
+   "score": 9,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/africa/botswana/hotels/xigera-safari-lodge-hotel/",
+   "checked": "2026-12-04",
+   "byline": "Pippa de Bruyn",
+   "type": "critic"
+  }
+ ]
+}

@@ -275,6 +275,18 @@
    "status": "OPEN",
    "fetched": "2026-12-01"
   },
+  "abac-restaurant-hotel": {
+   "locationId": 1077341,
+   "name": "ABAC HOTEL",
+   "rating": 4.7,
+   "reviewCount": 693,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g187497-d1077341-Reviews-ABaC_Hotel-Barcelona_Catalonia.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "abadia-retuerta-ledomaine": {
    "locationId": 2354351,
    "name": "Abadia Retuerta LeDomaine",
@@ -1905,6 +1917,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g297415-d23125632-Reviews-Andaz_Shenzhen_Bay-Shenzhen_Guangdong.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-01"
+  },
+  "andaz-singapore": {
+   "locationId": 12700216,
+   "name": "ANDAZ SINGAPORE",
+   "rating": 4.5,
+   "reviewCount": 4171,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g294265-d12700216-Reviews-Andaz_Singapore-Singapore.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "andaz-west-hollywood": {
    "locationId": 82583,
@@ -14710,6 +14734,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "jumeirah-at-saadiyat-island-resort": {
+   "locationId": 15201093,
+   "name": "JUMEIRAH SAADIYAT ISLAND",
+   "rating": 4.7,
+   "reviewCount": 2648,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g294013-d15201093-Reviews-Jumeirah_Saadiyat_Island-Abu_Dhabi_Emirate_of_Abu_Dhabi.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "jumeirah-beach-hotel-dubai": {
    "locationId": 302462,
    "name": "Jumeirah Beach Hotel",
@@ -17631,15 +17667,16 @@
    "fetched": "2026-12-03"
   },
   "mai-house-saigon-hotel": {
-   "locationId": 34225610,
-   "name": "Mai House Saigon Hotel",
-   "rating": 5.0,
-   "reviewCount": 1,
+   "locationId": 16811734,
+   "name": "MAI HOUSE SAIGON HOTEL",
+   "rating": 4.9,
+   "reviewCount": 1258,
    "ranking": null,
    "awards": [],
-   "url": "https://www.tripadvisor.com/Hotel_Review-g293925-d34225610-Reviews-Mai_House_Saigon_Hotel-Ho_Chi_Minh_City.html?m=70260",
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g293925-d16811734-Reviews-Mai_House_Saigon_Hotel-Ho_Chi_Minh_City.html",
    "status": "OPEN",
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "maison-albar-le-victoria": {
    "locationId": 27419726,
@@ -20199,15 +20236,16 @@
    "fetched": "2026-11-25"
   },
   "one-and-only-one-zaabeel": {
-   "locationId": 33402491,
-   "name": "One & Only One Za'abeel",
-   "rating": 5.0,
-   "reviewCount": 2,
+   "locationId": 26432664,
+   "name": "ONE&ONLY ONE ZA'ABEEL",
+   "rating": 4.6,
+   "reviewCount": 562,
    "ranking": null,
    "awards": [],
-   "url": "https://www.tripadvisor.com/Hotel_Review-g295424-d33402491-Reviews-One_&_Only_One_Za_abeel-Dubai_Emirate_of_Dubai.html?m=70260",
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g295424-d26432664-Reviews-One_Only_One_Za_abeel-Dubai_Emirate_of_Dubai.html",
    "status": "OPEN",
-   "fetched": "2026-11-25"
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "one-and-only-palmilla": {
    "locationId": 185357,
@@ -20858,6 +20896,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g3176298-d583034-Reviews-Paradisus_Palma_Real_Golf_&_Spa_Resort-Bavaro_Punta_Cana.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-27"
+  },
+  "paradisus-salinas-lanzarote": {
+   "locationId": 246401,
+   "name": "Paradisus Salinas Lanzarote",
+   "rating": 4.6,
+   "reviewCount": 1852,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g659633-d246401-Reviews-Paradisus_Salinas_Lanzarote_Adults_Only-Costa_Teguise_Lanzarote_Canary_Islands.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "parador-de-la-gomera": {
    "locationId": 190895,
@@ -24446,6 +24496,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "secrets-lanzarote-resort-and-spa": {
+   "locationId": 282759,
+   "name": "Secrets Lanzarote Resort & Spa",
+   "rating": 4.3,
+   "reviewCount": 10529,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g673239-d282759-Reviews-Secrets_Lanzarote_Resort_Spa-Puerto_Calero_Lanzarote_Canary_Islands.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "secrets-playa-blanca-costa-mujeres": {
    "locationId": 27148941,
    "name": "Secrets Playa Blanca Costa Mujeres",
@@ -24687,6 +24749,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g293974-d4176982-Reviews-Shangri_La_Bosphorus_Istanbul-Istanbul.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-03"
+  },
+  "shangri-la-hotel-toronto": {
+   "locationId": 3578916,
+   "name": "SHANGRI-LA TORONTO",
+   "rating": 4.7,
+   "reviewCount": 2225,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g155019-d3578916-Reviews-Shangri_La_Toronto-Toronto_Ontario.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "shangri-la-jeddah": {
    "locationId": 23931790,
@@ -27271,15 +27345,16 @@
    "fetched": "2026-11-25"
   },
   "the-chedi-muscat": {
-   "locationId": 33594052,
-   "name": "The Chedi Muscat Luxury Hotel",
-   "rating": 5.0,
-   "reviewCount": 4,
+   "locationId": 301659,
+   "name": "THE CHEDI MUSCAT",
+   "rating": 4.6,
+   "reviewCount": 4706,
    "ranking": null,
    "awards": [],
-   "url": "https://www.tripadvisor.com/Hotel_Review-g1940497-d33594052-Reviews-The_Chedi_Muscat_Luxury_Hotel-Muscat_Muscat_Governorate.html?m=70260",
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g1940497-d301659-Reviews-The_Chedi_Muscat-Muscat_Muscat_Governorate.html",
    "status": "OPEN",
-   "fetched": "2026-11-25"
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "the-chester-grosvenor": {
    "locationId": 192819,
@@ -28386,15 +28461,16 @@
    "fetched": "2026-11-25"
   },
   "the-leela-palace-udaipur-udaipurs-only": {
-   "locationId": 33393033,
-   "name": "The Leela Palace Udaipur",
-   "rating": 5.0,
-   "reviewCount": 1,
+   "locationId": 1440338,
+   "name": "THE LEELA PALACE UDAIPUR",
+   "rating": 4.9,
+   "reviewCount": 5825,
    "ranking": null,
    "awards": [],
-   "url": "https://www.tripadvisor.com/Hotel_Review-g297672-d33393033-Reviews-The_Leela_Palace_Udaipur-Udaipur_Udaipur_District.html?m=70260",
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g297672-d1440338-Reviews-The_Leela_Palace_Udaipur-Udaipur_Udaipur_District_Rajasthan.html",
    "status": "OPEN",
-   "fetched": "2026-11-25"
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "the-legian-seminyak": {
    "locationId": 301649,
@@ -32955,6 +33031,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "w-muscat": {
+   "locationId": 16712486,
+   "name": "W MUSCAT",
+   "rating": 4.7,
+   "reviewCount": 1187,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g1940497-d16712486-Reviews-W_Muscat-Muscat_Muscat_Governorate.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "w-new-york-times-square": {
    "locationId": 235238,
    "name": "W New York - Times Square",
@@ -33931,7 +34019,6 @@
   "45-park-lane-dorchester-collection": "2026-11-25",
   "7pines-resort-ibiza-destination": "2026-12-03",
   "7pines-resort-sardinia-part-of-destination": "2026-12-03",
-  "abac-restaurant-hotel": "2026-12-01",
   "acro-suites": "2026-12-01",
   "adler": "2026-12-03",
   "ahama": "2026-12-01",
@@ -33965,7 +34052,6 @@
   "andaz-pattaya-jomtien-beach-by-hyatt": "2026-11-25",
   "andaz-peninsula-papagayo": "2026-11-25",
   "andaz-seoul-gangnam-by-hyatt": "2026-11-25",
-  "andaz-singapore": "2026-11-29",
   "andaz-tokyo": "2026-12-01",
   "andaz-vienna-am-belvedere": "2026-12-02",
   "andaz-xiamen": "2026-11-29",
@@ -34358,7 +34444,6 @@
   "jk-place-capri": "2026-11-25",
   "joali-being-maldives": "2026-11-25",
   "jock-safari-lodge-kruger-national-park": "2026-12-03",
-  "jumeirah-at-saadiyat-island-resort": "2026-12-03",
   "jumeirah-himalayas-hotel-shanghai": "2026-12-03",
   "jumeirah-mallorca": "2026-12-03",
   "juno-hotel-sofia": "2026-12-03",
@@ -34512,7 +34597,6 @@
   "palm-house": "2026-12-03",
   "paradero-todos-santos-exclusive-experiences": "2026-12-03",
   "paradisus-gran-canaria": "2026-11-25",
-  "paradisus-salinas-lanzarote": "2026-11-25",
   "park-hyatt-beaver-creek-resort-and-spa-vail-valley": "2026-11-29",
   "park-hyatt-doha-msheireb-downtown": "2026-11-29",
   "park-hyatt-kuala-lumpur": "2026-11-25",
@@ -34587,7 +34671,6 @@
   "schloss-monchstein": "2026-11-25",
   "schlosshotel-kronberg-an-slh-hotel": "2026-12-03",
   "seaham-hall-hotel": "2026-12-03",
-  "secrets-lanzarote-resort-and-spa": "2026-11-25",
   "seesteg-norderney": "2026-11-25",
   "seminary-hill-orchard-cidery": "2026-12-01",
   "ser-casasandra-holbox": "2026-12-03",
@@ -34597,7 +34680,6 @@
   "shamwari-private-game-reserve": "2026-11-25",
   "shanghai-jianyeli-capella-hotel": "2026-12-03",
   "shangri-la-hotel-beijing": "2026-12-03",
-  "shangri-la-hotel-toronto": "2026-12-03",
   "shiguchi": "2026-12-01",
   "shirvan-jeddah-autograph-collection": "2026-12-03",
   "shishi-iwa-house-karuizawa": "2026-12-03",

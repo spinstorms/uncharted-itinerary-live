@@ -1,11 +1,11 @@
 {
  "tally": {
   "updated": "2026-12-04",
-  "hotels_with_new_second_source": 99,
-  "tripadvisor_added": 99,
+  "hotels_with_new_second_source": 110,
+  "tripadvisor_added": 110,
   "google_wrong_place_fixed": 5,
   "photos_added_hotels": 103,
-  "extra_sources_hotels": 0
+  "extra_sources_hotels": 4
  },
  "checked": "2026-12-04",
  "method": "Oliver's browser, Google Search knowledge panel (free); no Places API or Tripadvisor calls",
@@ -134,9 +134,11 @@
   "como-maalifushi"
  ],
  "tripadvisor_added": [
+  "abac-restaurant-hotel",
   "alila-diwa-goa",
   "anantara-hua-hin-resort-spa",
   "andaz-delhi-by-hyatt",
+  "andaz-singapore",
   "armani-hotel-dubai",
   "bab-al-shams-a-rare-finds-desert-resort-dubai",
   "banyan-tree-lang-co",
@@ -181,17 +183,21 @@
   "hyatt-ziva-jardin-tropical-tenerife",
   "hyatt-ziva-puerto-vallarta-all-inclusive",
   "iberostar-selection-sabila-tenerife",
+  "jumeirah-at-saadiyat-island-resort",
   "klaserie-drift-safari-camps",
   "kwandwe-private-game-reserve",
   "la-mirande",
   "la-reserve-1785-canggu-adults-only",
   "le-meridien-maldives",
+  "mai-house-saigon-hotel",
   "manor-house-castle-combe",
   "mosaic-house",
   "mt-mulligan-lodge",
   "oberoi-amarvilas-agra",
   "okura-hotel",
+  "one-and-only-one-zaabeel",
   "paradise-city",
+  "paradisus-salinas-lanzarote",
   "park-hyatt-dubai",
   "park-hyatt-mendoza-hotel-casino-spa",
   "radisson-blu-maldives",
@@ -204,6 +210,8 @@
   "rosewood-abu-dhabi",
   "rosewood-jeddah-hotel",
   "sandals-royal-curacao",
+  "secrets-lanzarote-resort-and-spa",
+  "shangri-la-hotel-toronto",
   "silvan-safari-lodge",
   "sofitel-legend-old-cataract-aswan",
   "spring-hotel-bitacora-tenerife",
@@ -212,10 +220,12 @@
   "taj-cape-town-south-africa",
   "taj-holiday-village-resort-and-spa-goa",
   "taj-palace-new-delhi",
+  "the-chedi-muscat",
   "the-cosmopolitan-las-vegas",
   "the-edge-bali",
   "the-grove-hertfordshire",
   "the-leela-palace-bengaluru-garden-city-s-only-modern-palace-hotel",
+  "the-leela-palace-udaipur-udaipurs-only",
   "the-oberoi-grand-kolkata",
   "the-plaza-new-york",
   "the-pod-singapore",
@@ -232,6 +242,7 @@
   "w-algarve",
   "w-bogota",
   "w-dubai-the-palm",
+  "w-muscat",
   "w-santiago"
  ]
 }

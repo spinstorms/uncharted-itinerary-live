@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T00:38:32+00:00",
+ "updatedAt": "2026-12-04T03:45:28+00:00",
  "note": "Extra photos (links only) for hotels with a thin gallery: official websites (>=1200px) then MICHELIN Guide pages.",
  "hotels": {
   "1884-norderney": {
@@ -210,6 +210,12 @@
      "u": "https://www.abbotsgrange.com/wp-content/uploads/2025/01/house.jpg",
      "w": 2109,
      "h": 928,
+     "c": ""
+    },
+    {
+     "u": "https://www.abbotsgrange.com/wp-content/uploads/2025/01/AG-CROQUET-LAWN-2B_PL-scaled.jpg",
+     "w": 2560,
+     "h": 1830,
      "c": ""
     }
    ]
@@ -6257,6 +6263,42 @@
      "w": 1996,
      "h": 1330,
      "c": ""
+    },
+    {
+     "u": "https://static.wixstatic.com/media/cf1213_48aa3234e8ac4e28b99734ce802425d3~mv2.jpg/v1/fill/w_1920,h_1280,al_c,q_85/cf1213_48aa3234e8ac4e28b99734ce802425d3~mv2.jpg",
+     "w": 1920,
+     "h": 1280,
+     "c": ""
+    },
+    {
+     "u": "https://static.wixstatic.com/media/cf1213_0d62e1b4f82b4c2fb9b94953bdb68181~mv2.jpg/v1/fill/w_1920,h_1280,al_c,q_85/cf1213_0d62e1b4f82b4c2fb9b94953bdb68181~mv2.jpg",
+     "w": 1920,
+     "h": 1280,
+     "c": ""
+    },
+    {
+     "u": "https://static.wixstatic.com/media/cf1213_9cc76fa910774976b24183d3721c7370~mv2.jpg/v1/fill/w_1920,h_1280,al_c,q_85/cf1213_9cc76fa910774976b24183d3721c7370~mv2.jpg",
+     "w": 1920,
+     "h": 1280,
+     "c": ""
+    },
+    {
+     "u": "https://static.wixstatic.com/media/cf1213_013d6c940a5c4b9b9aa0c838a7af5470~mv2.jpg/v1/fill/w_1920,h_1280,al_c,q_85/cf1213_013d6c940a5c4b9b9aa0c838a7af5470~mv2.jpg",
+     "w": 1920,
+     "h": 1280,
+     "c": ""
+    },
+    {
+     "u": "https://static.wixstatic.com/media/cf1213_ee57a8dbff8b44eea008f3bc19c7e380~mv2.jpg/v1/fill/w_1920,h_1280,al_c,q_85/cf1213_ee57a8dbff8b44eea008f3bc19c7e380~mv2.jpg",
+     "w": 1920,
+     "h": 1280,
+     "c": ""
+    },
+    {
+     "u": "https://static.wixstatic.com/media/cf1213_e9f2d01ff7044ce4b9bdf6a79dcb210d~mv2.jpg/v1/fill/w_1920,h_1280,al_c,q_85/cf1213_e9f2d01ff7044ce4b9bdf6a79dcb210d~mv2.jpg",
+     "w": 1920,
+     "h": 1280,
+     "c": ""
     }
    ]
   },
@@ -10488,6 +10530,65 @@
     }
    ]
   },
+  "grand-hotel-a-villa-feltrinelli": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://www.villafeltrinelli.com/images/thumbs/0000194.jpeg",
+     "w": 1920,
+     "h": 1099,
+     "c": ""
+    },
+    {
+     "u": "https://www.villafeltrinelli.com/images/thumbs/0000189.jpeg",
+     "w": 1920,
+     "h": 1280,
+     "c": ""
+    },
+    {
+     "u": "https://www.villafeltrinelli.com/images/thumbs/0000219_villa-feltrinelli---lake-garda-luxury-hotel.jpeg",
+     "w": 1920,
+     "h": 1288,
+     "c": ""
+    },
+    {
+     "u": "https://www.villafeltrinelli.com/images/thumbs/0000220_gand-hotel-a-villa-feltrinelli---the-pool-and-the-garden.jpeg",
+     "w": 1600,
+     "h": 900,
+     "c": ""
+    },
+    {
+     "u": "https://www.villafeltrinelli.com/images/thumbs/0000221_grand-hotel-a-villa-feltrinelli---the-stupendous-craftsmanship.jpeg",
+     "w": 1600,
+     "h": 900,
+     "c": ""
+    },
+    {
+     "u": "https://www.villafeltrinelli.com/images/thumbs/0000224_grand-hotel-a-villa-feltrinelli---the-lounge-area.jpeg",
+     "w": 1600,
+     "h": 900,
+     "c": ""
+    },
+    {
+     "u": "https://www.villafeltrinelli.com/images/thumbs/0000225_grand-hotel-a-villa-feltrinelli---the-magnificent-hall.jpeg",
+     "w": 1600,
+     "h": 900,
+     "c": ""
+    },
+    {
+     "u": "https://www.villafeltrinelli.com/images/thumbs/0000229_grand-hotel-a-villa-feltrinelli---the-stillness-of-the-lake-of-garda.jpeg",
+     "w": 1600,
+     "h": 900,
+     "c": ""
+    },
+    {
+     "u": "https://www.villafeltrinelli.com/images/thumbs/0000152_span2spanguest-rooms.jpeg",
+     "w": 1600,
+     "h": 900,
+     "c": ""
+    }
+   ]
+  },
   "grand-hotel-parker-s": {
    "src": "official",
    "photos": [
@@ -14108,6 +14209,41 @@
     }
    ]
   },
+  "kin-house-wiltshire": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://kinhouse.co.uk/wp-content/uploads/2022/09/LIPR-Barlow-Barlow-Kin-House-Photography-Owen-Gale-2.jpg",
+     "w": 1770,
+     "h": 1200,
+     "c": ""
+    },
+    {
+     "u": "https://kinhouse.co.uk/wp-content/uploads/2022/05/D2_Croquet_014.jpg",
+     "w": 1500,
+     "h": 1000,
+     "c": ""
+    },
+    {
+     "u": "https://kinhouse.co.uk/wp-content/uploads/2022/05/D3_Fitz-Bar_035.jpg",
+     "w": 1500,
+     "h": 1050,
+     "c": ""
+    },
+    {
+     "u": "https://kinhouse.co.uk/wp-content/uploads/2022/05/D1_Outdoor-Cook_185.jpg",
+     "w": 1500,
+     "h": 1000,
+     "c": ""
+    },
+    {
+     "u": "https://kinhouse.co.uk/wp-content/uploads/2022/05/D2_Breakfast-Bar_007-e1653577330426.jpg",
+     "w": 1500,
+     "h": 914,
+     "c": ""
+    }
+   ]
+  },
   "kisawa-sanctuary": {
    "src": "official",
    "photos": [
@@ -16148,6 +16284,47 @@
     }
    ]
   },
+  "lotte-hotel-st-petersburg": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://img.lottehotel.com/cms/asset/2025/02/21/17945/mai-chain-gallery-stpetersburg-hotel-pc.webp",
+     "w": 2000,
+     "h": 1125,
+     "c": ""
+    },
+    {
+     "u": "https://img.lottehotel.com/cms/asset/2025/01/31/1757/3151-2000-acc-LTSP.webp",
+     "w": 2000,
+     "h": 1125,
+     "c": ""
+    },
+    {
+     "u": "https://img.lottehotel.com/cms/asset/2025/01/31/1770/200825-2-2000-roo-LTSP.webp",
+     "w": 2000,
+     "h": 1125,
+     "c": ""
+    },
+    {
+     "u": "https://img.lottehotel.com/cms/asset/2025/01/31/1829/7208-1-2000-din-LTSP.webp",
+     "w": 2000,
+     "h": 1125,
+     "c": ""
+    },
+    {
+     "u": "https://img.lottehotel.com/cms/asset/2025/01/31/1789/180712-9-2000-din-stpetersburg-hotel.webp",
+     "w": 2000,
+     "h": 1125,
+     "c": ""
+    },
+    {
+     "u": "https://img.lottehotel.com/cms/asset/2025/02/19/17632/180811-6-2000-din-stpetersburg-hotel.jpg.thumb.1440.1440.webp",
+     "w": 1440,
+     "h": 810,
+     "c": ""
+    }
+   ]
+  },
   "lux-south-ari-atoll": {
    "src": "official",
    "photos": [
@@ -16165,6 +16342,60 @@
     },
     {
      "u": "https://www.luxresorts.com/media/wk0dmwe4/lsaa_villas_banner3.jpg?width=1920&height=1080&v=1dbcb44e6cb7630",
+     "w": 1920,
+     "h": 1080,
+     "c": ""
+    },
+    {
+     "u": "https://www.luxresorts.com/media/0bahgbuk/lsaa_aerial.jpg?width=1920&height=1080",
+     "w": 1920,
+     "h": 1080,
+     "c": ""
+    },
+    {
+     "u": "https://www.luxresorts.com/media/otnfago5/lsaa_water-villa_1.jpg?width=1920&height=1080",
+     "w": 1920,
+     "h": 1080,
+     "c": ""
+    },
+    {
+     "u": "https://www.luxresorts.com/media/dc0nguyl/lsaa_water-villa_4.jpg?width=1920&height=1080",
+     "w": 1920,
+     "h": 1080,
+     "c": ""
+    },
+    {
+     "u": "https://www.luxresorts.com/media/sxyfoyo1/lsaa_water-villa_2.jpg?width=1920&height=1080",
+     "w": 1920,
+     "h": 1080,
+     "c": ""
+    },
+    {
+     "u": "https://www.luxresorts.com/media/30sf12va/lsaa_beach-villa_1.jpg?width=1920&height=1080",
+     "w": 1920,
+     "h": 1080,
+     "c": ""
+    },
+    {
+     "u": "https://www.luxresorts.com/media/yq2jn1fs/lsaa_beach-pavilion_1.jpg?width=1920&height=1080",
+     "w": 1920,
+     "h": 1080,
+     "c": ""
+    },
+    {
+     "u": "https://www.luxresorts.com/media/r1kbzyf5/lsaa_temptation-beach-pool-villa_1.jpg?width=1920&height=1080",
+     "w": 1920,
+     "h": 1080,
+     "c": ""
+    },
+    {
+     "u": "https://www.luxresorts.com/media/43am0grm/lsaa_romantic-pool-water-villa_2.jpg?width=1920&height=1080",
+     "w": 1920,
+     "h": 1080,
+     "c": ""
+    },
+    {
+     "u": "https://www.luxresorts.com/media/ab1hkpbc/lsaa_beach-pool-villa_1.jpg?width=1920&height=1080",
      "w": 1920,
      "h": 1080,
      "c": ""
