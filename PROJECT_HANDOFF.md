@@ -603,6 +603,42 @@ Resume Tripadvisor/extra sources: queue.json index 250 (make_batch2.py 250 252, 
 5. NOT done (needs main session / Oliver): `gh workflow run apply-pending-reviews.yml` was refused by this session's
    permission check, so the new extra sources are committed but not yet rebuilt into stayodds-directory.json.
 
+## 4 Dec 2026, 07:15 — browser data run, part 5 (photos; Oliver's built-in browser, new tab only)
+Tripadvisor/extra sources: NOT run by this session. Another session (Claude-Session ...GLHNMATYa37iPvjwvec) was already
+working through queue.json from 250 ("Data run: queue 250-394" commits, ~24 items every 12 min) while this one started, so
+running a second Google search loop from the same browser would have doubled the rate and risked a CAPTCHA. Check git log
+for the newest "Data run: queue A-B" commit and resume at B+1 (make_batch2.py B+1 B+3 ...). That session does not update
+the tally (tripadvisor_added still says 200) or this file — recount from data/tripadvisor.json when you next update it.
+Photos (data/gallery-boost.json, links only, official or brand press sites; fetch-gallery.yml run after the first batch):
+- Grand Hotel Europe 8 (grandhoteleurope.com, 1600px), The Carlton Moscow 8 (carltonmoscow.com, 1728-3874px),
+  Son Blanc Farmhouse 9 (sonblancmenorca.com WP media, 1620-1920px), Hotel Astoria St Petersburg ("astoriya") 8
+  (roccofortehotels.ru, rooms/suites/Rotonda), Nobu Ryokan Malibu 6 (nobuhotels.com/malibu), Singita Grumeti 5
+  (singita.com, Contentful ?w=2400), Four Seasons I yacht 5 (fourseasonsyachts.com, FSI photos), AYA Estate 8
+  (relaischateaux.com page), andBeyond Ngorongoro Crater Lodge +4 real photos (andbeyond.com WP media),
+  Dorado Beach 2 (news.marriott.com 1920x960), Andaz Vienna Am Belvedere 3 (newsroom.hyatt.com — architect's RENDERINGS
+  from the 2019 opening release, captioned "(rendering)"; swap for real photos when hyatt.com stops returning 429).
+- How: news.marriott.com search API = /api/1/services/newscenter/news/search.json?keyword=...; newsroom.hyatt.com =
+  /news-releases?l=25&keywords="..." then file.php/<id>/<name>.jpg (drop ?thumbnail=asset for full size).
+  DuckDuckGo (html.duckduckgo.com/html/?q=) works for finding official sites without touching Google.
+- Not added / for Oliver to check (brand changes found — do not edit data without checking):
+  * Emirates Wolgan Valley is now "Emirates Wolgan Valley, a Ritz-Carlton Lodge" (Marriott press release 2 Dec 2026),
+    no longer One&Only. Only 920px press images so far.
+  * Raffles Maldives Meradhoo: raffles.com no longer lists it; a third-party site says it became "The Halcyon Private
+    Isles, Autograph Collection" on 1 Nov 2025 (unconfirmed).
+  * Aman Villas at Nusa Dua: aman.com page redirects to the Aman home page (likely left Aman).
+  * Grand Hotel Europe left Belmond (belmond.com redirects); own site used.
+  * Blantyre: blantyre.com is a parked domain; it reopened as "Blantyre Country Resort & Estate" (new site not found).
+  * The Boatshed Waiheke: boatshed.co.nz images are only 775px (not added); slh.com page 404 (may have left SLH).
+    theboatshed.co.nz is a DIFFERENT property (Mangawhai) — do not use.
+  * Villa Palladio Jaipur (villa-palladio-jaipur.com): only 760x950 portrait images; Heights Melasti: only developer
+    renders (conceptive-construction-bali.com); Maia Quy Nhon site 503; Hotel Amade Chateau site not found.
+- Still under 4 photos (about 22): the-pod-singapore, heights-melasti-bali, marino-ridge, grand-luxxe-residence-club-beach,
+  the-boatshed-waiheke, riverview-ranch, courtyard-by-marriott-chiang-mai + courtyard-chiang-mai (DUPLICATE ids, same
+  hotel — Oliver/main session to merge), maia-resort-quy-nhon, emirates-one-only-wolgan-valley, four-seasons-hotel-moscow,
+  aman-villas-at-nusa-dua, fuchun-resort-hotel-fuyang, jw-marriott-mauritius, raffles-maldives-meradhoo, blantyre,
+  hotel-barriere-le-fouquet-s, alila-yangshuo, gran-hotel-manzana-kempinski-havana, impression-moxche-by-secrets,
+  playa-luxury-cayo-guillermo, kimpton-era-midtown-new-york, villa-palladio-jaipur, hotel-amade-chateau, dorado-beach (2).
+
 ## 4 Dec 2026, 04:50 — 1.3.0 builds + logos everywhere (main session)
 - App 1.3.0 built (iOS build 30, Android versionCode 6) from commit 0818eba and auto-submitted (TestFlight + Google Play internal). App Store 1.3.0 listing text + What's New pushed in 13 languages (store.config.json version 1.3.0). Play release notes are in store/google-play/*/release_notes.txt (still to paste into Play Console).
 - N22/N23: 323 airline logos + Boeing/Airbus/Embraer logos bundled into every target (iOS widgets/CarPlay/StandBy/Live Activity, Watch app + complications, Android widget + live notification). No free logo found: Maldivian (Q2), Virgin Australia, China Eastern, China Airlines, SriLankan.
