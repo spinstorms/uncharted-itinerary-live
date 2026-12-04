@@ -7569,6 +7569,18 @@
    "status": "OPEN",
    "fetched": "2026-12-01"
   },
+  "eau-palm-beach-resort-spa": {
+   "locationId": 240236,
+   "name": "EAU RESORT & SPA",
+   "rating": 4.5,
+   "reviewCount": 1838,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g34415-d240236-Reviews-Eau_Resort_Spa-Manalapan_Florida.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "ecole-st-pierre-hotel": {
    "locationId": 23531683,
    "name": "Ecole St Pierre Hotel",
@@ -7891,15 +7903,16 @@
    "fetched": "2026-12-01"
   },
   "es-saadi-marrakech-resort-palace": {
-   "locationId": 27926711,
-   "name": "Es Saadi Marrakech Resort - Palace",
-   "rating": 4.7,
-   "reviewCount": 3,
+   "locationId": 1053100,
+   "name": "Es Saadi Marrakech Resort Palace",
+   "rating": 4.6,
+   "reviewCount": 2161,
    "ranking": null,
    "awards": [],
-   "url": "https://www.tripadvisor.com/Hotel_Review-g293734-d27926711-Reviews-Es_Saadi_Marrakech_Resort__Palace-Marrakech_Marrakech_Safi.html?m=70260",
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g293734-d1053100-Reviews-Es_Saadi_Marrakech_Resort_Palace-Marrakech_Marrakech_Safi.html",
    "status": "OPEN",
-   "fetched": "2026-12-02"
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "esh-hotel-spa": {
    "locationId": 28655511,
@@ -8132,6 +8145,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g294321-d10803230-Reviews-Explora_Valle_Sagrado-Urubamba_Sacred_Valley.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-03"
+  },
+  "faena-hotel-miami-beach": {
+   "locationId": 7787044,
+   "name": "FAENA MIAMI BEACH",
+   "rating": 4.8,
+   "reviewCount": 3535,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g34439-d7787044-Reviews-Faena_Miami_Beach-Miami_Beach_Florida.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "faena-new-york": {
    "locationId": 33032364,
@@ -11623,6 +11648,18 @@
    "status": "OPEN",
    "fetched": "2026-12-01"
   },
+  "hemingways-nairobi-slh": {
+   "locationId": 3511538,
+   "name": "HEMINGWAYS NAIROBI",
+   "rating": 4.7,
+   "reviewCount": 1618,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g12559418-d3511538-Reviews-Hemingways_Nairobi-Karen_Nairobi.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "herdade-da-malhadinha-nova": {
    "locationId": 1899151,
    "name": "Herdade da Malhadinha Nova",
@@ -12086,6 +12123,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g187331-d199575-Reviews-Hotel_Atlantic_Hamburg_Autograph_Collection-Hamburg.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-03"
+  },
+  "hotel-b": {
+   "locationId": 4258724,
+   "name": "HOTEL B",
+   "rating": 4.7,
+   "reviewCount": 755,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g294316-d4258724-Reviews-Hotel_B-Lima_Lima_Region.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "hotel-baltschug-kempinski-moscow": {
    "locationId": 302579,
@@ -13222,6 +13271,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "hotel-principe-di-savoia-dorchester-collection": {
+   "locationId": 194975,
+   "name": "PRINCIPE DI SAVOIA",
+   "rating": 4.6,
+   "reviewCount": 2509,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g187849-d194975-Reviews-Principe_di_Savoia-Milan_Lombardy.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "hotel-proverbs-taipei": {
    "locationId": 8398891,
    "name": "Hotel Proverbs Taipei",
@@ -13497,6 +13558,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g188671-d8546034-Reviews-Hotel_Van_Cleef-Bruges_West_Flanders_Province.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-03"
+  },
+  "hotel-vier-jahreszeiten-kempinski": {
+   "locationId": 216838,
+   "name": "Hotel Vier Jahreszeiten Kempinski München",
+   "rating": 4.3,
+   "reviewCount": 2599,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g187309-d216838-Reviews-Hotel_Vier_Jahreszeiten_Kempinski_Munchen-Munich_Upper_Bavaria_Bavaria.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "hotel-villa-dubrovnik": {
    "locationId": 308208,
@@ -16467,6 +16540,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "le-blanc-spa-resort-cancun-all-inclusive-adults-only": {
+   "locationId": 154868,
+   "name": "LE BLANC SPA RESORT CANCUN",
+   "rating": 4.8,
+   "reviewCount": 11006,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g150807-d154868-Reviews-Le_Blanc_Spa_Resort_Cancun-Cancun_Yucatan_Peninsula.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "le-blanc-spa-resort-los-cabos-all-inclusive-adults-only": {
    "locationId": 13342469,
    "name": "Le Blanc Spa Resort Los Cabos - Adults Only - All Inclusive",
@@ -16973,6 +17058,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g26444121-d13558464-Reviews-Legacy_Mekong_Can_Tho_Autograph_Collection-Cai_Rang_Mekong_Delta.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-03"
+  },
+  "legacy-yen-tu-mgallery": {
+   "locationId": 15016168,
+   "name": "Legacy Yen Tu Resort & Retreat & MGallery Collecti",
+   "rating": 4.8,
+   "reviewCount": 656,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g12616698-d15016168-Reviews-Legacy_Yen_Tu_Resort_Retreat_MGallery_Collection-Uong_Bi_Quang_Ninh_Province.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "leonardo-trulli-resort": {
    "locationId": 5283496,
@@ -18812,6 +18909,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g662606-d248456-Reviews-Melia_Jardines_del_Teide__Adults_only-Costa_Adeje_Adeje.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "melia-vinpearl-quang-binh": {
+   "locationId": 15179918,
+   "name": "MELIA VINPEARL QUANG BINH",
+   "rating": 4.9,
+   "reviewCount": 698,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g659924-d15179918-Reviews-Melia_Vinpearl_Quang_Binh-Dong_Hoi_Quang_Binh_Province.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "mercer-barcelona": {
    "locationId": 3400654,
@@ -22232,16 +22341,29 @@
    "status": "OPEN",
    "fetched": "2026-11-29"
   },
-  "raas-jodhpur": {
-   "locationId": 34222723,
-   "name": "Raas Hotel, Jodhpur, India",
-   "rating": 5.0,
-   "reviewCount": 1,
+  "raas-devigarh": {
+   "locationId": 302827,
+   "name": "RAAS DEVIGARH",
+   "rating": 4.7,
+   "reviewCount": 950,
    "ranking": null,
    "awards": [],
-   "url": "https://www.tripadvisor.com/Hotel_Review-g297668-d34222723-Reviews-Raas_Hotel_Jodhpur_India-Jodhpur_Jodhpur_District.html?m=70260",
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g297670-d302827-Reviews-RAAS_Devigarh-Rajsamand_Rajsamand_District_Rajasthan.html",
    "status": "OPEN",
-   "fetched": "2026-11-25"
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "raas-jodhpur": {
+   "locationId": 1640132,
+   "name": "RAAS JODHPUR",
+   "rating": 4.7,
+   "reviewCount": 1645,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g297668-d1640132-Reviews-RAAS_Jodhpur-Jodhpur_Jodhpur_District_Rajasthan.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "rachamankha": {
    "locationId": 506899,
@@ -23274,15 +23396,16 @@
    "fetched": "2026-12-03"
   },
   "rooms-hotel-tbilisi": {
-   "locationId": 17790943,
-   "name": "Tbilisi Rooms Hotel",
-   "rating": 4.5,
-   "reviewCount": 2,
+   "locationId": 7171589,
+   "name": "ROOMS HOTEL",
+   "rating": 4.6,
+   "reviewCount": 1301,
    "ranking": null,
    "awards": [],
-   "url": "https://www.tripadvisor.com/Hotel_Review-g294195-d17790943-Reviews-Tbilisi_Rooms_Hotel-Tbilisi.html?m=70260",
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g294195-d7171589-Reviews-Rooms_Hotel-Tbilisi.html",
    "status": "OPEN",
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "rosemead-house": {
    "locationId": 33263258,
@@ -24309,6 +24432,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g1021358-d1094640-Reviews-Satoyama_Jujo-Minamiuonuma_Niigata_Prefecture.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-01"
+  },
+  "savoy-palace": {
+   "locationId": 15117104,
+   "name": "SAVOY PALACE",
+   "rating": 4.5,
+   "reviewCount": 1622,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g189167-d15117104-Reviews-Savoy_Palace-Funchal_Madeira_Madeira_Islands.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "savute-elephant-lodge-a-belmond-safari-botswana": {
    "locationId": 478247,
@@ -27355,6 +27490,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g198795-d4608234-Reviews-The_Chedi_Andermatt-Andermatt_Canton_of_Uri.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "the-chedi-katara-hotel-resort": {
+   "locationId": 25280396,
+   "name": "CHEDI KATARA",
+   "rating": 4.9,
+   "reviewCount": 1953,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g294009-d25280396-Reviews-Chedi_Katara-Doha.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "the-chedi-muscat": {
    "locationId": 301659,
@@ -32101,6 +32248,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "trump-international-hotel-tower-chicago": {
+   "locationId": 674283,
+   "name": "Trump International Hotel & Tower Chicago",
+   "rating": 4.8,
+   "reviewCount": 5465,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g35805-d674283-Reviews-Trump_International_Hotel_Tower_Chicago-Chicago_Illinois.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "trump-international-hotel-tower-new-york": {
    "locationId": 93623,
    "name": "Trump International Hotel and Tower New York",
@@ -32952,6 +33111,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "vivood-landscape-hotel-spa": {
+   "locationId": 8047218,
+   "name": "VIVOOD LANDSCAPE HOTEL",
+   "rating": 4.7,
+   "reviewCount": 2148,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g1994781-d8047218-Reviews-VIVOOD_Landscape_Hotel-Benimantell_Costa_Blanca_Province_of_Alicante_Valencian_Commun.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "vocabolo-moscatelli": {
    "locationId": 26207598,
    "name": "Vocabolo Moscatelli",
@@ -33017,6 +33188,18 @@
    "ranking": null,
    "awards": [],
    "url": "https://www.tripadvisor.co.uk/Hotel_Review-g295424-d15016790-Reviews-W_Dubai_The_Palm-Dubai_Emirate_of_Dubai.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "w-hong-kong": {
+   "locationId": 1068719,
+   "name": "W HONG KONG",
+   "rating": 4.8,
+   "reviewCount": 9015,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g294217-d1068719-Reviews-W_Hong_Kong-Hong_Kong.html",
    "status": "OPEN",
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
@@ -33363,6 +33546,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g152515-d1200756-Reviews-Waldorf_Astoria_Los_Cabos_Pedregal-Cabo_San_Lucas_Los_Cabos.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "waldorf-astoria-monarch-beach": {
+   "locationId": 224779,
+   "name": "Waldorf Astoria Monarch Beach Resort & Club",
+   "rating": 4.4,
+   "reviewCount": 4270,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g32279-d224779-Reviews-Waldorf_Astoria_Monarch_Beach_Resort_Club-Dana_Point_California.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "waldorf-astoria-new-york": {
    "locationId": 93618,
@@ -34235,7 +34430,6 @@
   "dvorets-trezini": "2026-12-02",
   "dwarikas-sanctuary": "2026-12-01",
   "eagles-nest": "2026-12-01",
-  "eau-palm-beach-resort-spa": "2026-12-03",
   "eclipse-at-half-moon-jamaica": "2026-11-25",
   "ecrin-blanc-resort-courchevel": "2026-12-03",
   "el-encanto": "2026-12-01",
@@ -34262,7 +34456,6 @@
   "esplanade-saarbrucken": "2026-12-01",
   "estancia-vik-jose-ignacio": "2026-11-29",
   "etereo-auberge-riviera-maya": "2026-11-25",
-  "faena-hotel-miami-beach": "2026-11-25",
   "fairmont-royal-palm-marrakesh": "2026-12-03",
   "fairmont-washington-dc-gold-experience": "2026-12-01",
   "family-nature-resort-moar-gut": "2026-11-25",
@@ -34325,7 +34518,6 @@
   "haymarket-hotel-firmdale-hotels": "2026-11-25",
   "heidelberg-suites": "2026-12-01",
   "heights-melasti-bali": "2026-11-25",
-  "hemingways-nairobi-slh": "2026-12-01",
   "hemingways-ol-seki-mara-camp": "2026-12-01",
   "heure-bleue-palais": "2026-12-01",
   "hilton-frankfurt-gravenbruch": "2026-12-03",
@@ -34340,7 +34532,6 @@
   "hotel-amigo": "2026-12-03",
   "hotel-and-spa-du-castellet": "2026-11-25",
   "hotel-awa": "2026-12-01",
-  "hotel-b": "2026-12-01",
   "hotel-barriere-fouquets-new-york": "2026-11-25",
   "hotel-barriere-le-fouquet-s": "2026-12-02",
   "hotel-barriere-les-neiges": "2026-12-02",
@@ -34403,7 +34594,6 @@
   "hotel-petit-bois": "2026-12-01",
   "hotel-piz-buin-klosters": "2026-12-01",
   "hotel-place-darmes": "2026-12-03",
-  "hotel-principe-di-savoia-dorchester-collection": "2026-12-01",
   "hotel-rebstock-durbach": "2026-12-01",
   "hotel-restaurant-origines-par-adrien-descouls": "2026-12-01",
   "hotel-restaurant-spa-torkel": "2026-12-01",
@@ -34420,7 +34610,6 @@
   "hotel-swexan": "2026-12-03",
   "hotel-twentyseven-amsterdam": "2026-12-01",
   "hotel-union-ye": "2026-12-01",
-  "hotel-vier-jahreszeiten-kempinski": "2026-12-03",
   "hotel-villa-favorita-adults-only": "2026-12-03",
   "hotel-villa-sorgenfrei-restaurant-atelier-sanssouci": "2026-12-03",
   "hotel-wailea-maui": "2026-11-25",
@@ -34501,7 +34690,6 @@
   "landhaus-severin-s-morsum-kliff": "2026-12-01",
   "las-ventanas-al-paraiso": "2026-11-25",
   "lasala-plaza-hotel-adults-only": "2026-12-03",
-  "le-blanc-spa-resort-cancun-all-inclusive-adults-only": "2026-12-02",
   "le-chalet-dadrien": "2026-12-03",
   "le-couvent-des-minimes-un-hotel-and-spa-loccitane-en-provenc": "2026-11-25",
   "le-domaine-de-beaulieu": "2026-12-03",
@@ -34516,7 +34704,6 @@
   "le-tahaa-pearl-resorts": "2026-11-25",
   "le-vieux-logis": "2026-12-03",
   "lefay-resort-and-spa-dolomiti": "2026-11-25",
-  "legacy-yen-tu-mgallery": "2026-12-03",
   "leonardslee-house-at-leonardslee-lakes-gardens": "2026-12-01",
   "les-bains": "2026-12-03",
   "les-hortensias-du-lac-fontenille-collection": "2026-12-03",
@@ -34556,7 +34743,6 @@
   "mauna-lani-auberge-hawaii": "2026-11-25",
   "maximilian": "2026-12-03",
   "melia-fuerteventura": "2026-11-25",
-  "melia-vinpearl-quang-binh": "2026-12-03",
   "memmo-principe-real": "2026-12-03",
   "meneghetti-wine-hotel-and-winery": "2026-12-03",
   "mgm-grand": "2026-12-03",
@@ -34635,7 +34821,6 @@
   "qualia-hamilton-island": "2026-11-25",
   "quercus": "2026-12-01",
   "quinta-sao-jose-do-barrilario-douro-wine-hotel-e-spa": "2026-12-03",
-  "raas-devigarh": "2026-11-25",
   "raffles-at-galaxy-macau": "2026-12-03",
   "raffles-maldives-meradhoo": "2026-11-25",
   "rakkojae-seoul-main-hanok": "2026-12-02",
@@ -34677,7 +34862,6 @@
   "santa-caterina": "2026-11-25",
   "santa-teresa-rio-mgallery": "2026-12-03",
   "sasaab": "2026-12-02",
-  "savoy-palace": "2026-12-03",
   "schloss-elmau-luxury-spa-retreat-and-cultural-hideaway": "2026-11-25",
   "schloss-monchstein": "2026-11-25",
   "schlosshotel-kronberg-an-slh-hotel": "2026-12-03",
@@ -34761,7 +34945,6 @@
   "the-celestine-new-orleans": "2026-12-01",
   "the-charles-hotel-a-rocco-forte-hotel": "2026-12-03",
   "the-chedi-hegra-alula": "2026-12-03",
-  "the-chedi-katara-hotel-resort": "2026-12-03",
   "the-chedi-lustica-bay": "2026-12-01",
   "the-collective-at-woolsery": "2026-12-03",
   "the-colony-hotel": "2026-12-03",
@@ -34851,7 +35034,6 @@
   "tourists": "2026-11-25",
   "tower-at-the-boca-raton": "2026-12-03",
   "troutbeck": "2026-12-03",
-  "trump-international-hotel-tower-chicago": "2026-12-02",
   "tsuruko": "2026-12-01",
   "turtle-inn-belize": "2026-11-25",
   "ullrhaus-st-anton": "2026-12-03",
@@ -34879,7 +35061,6 @@
   "villa-sielen-diva": "2026-12-03",
   "violino-d-oro": "2026-12-03",
   "vitalhotel-alter-meierhof": "2026-11-25",
-  "vivood-landscape-hotel-spa": "2026-12-03",
   "volga": "2026-12-03",
   "w-punta-cana-all-inclusive": "2026-11-25",
   "walaker-hotel": "2026-12-03",

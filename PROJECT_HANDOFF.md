@@ -515,3 +515,30 @@ Nothing paid (Tripadvisor, Google ratings) runs on a schedule. Those run only wh
 ## 4 Dec 2026, 04:10 — homepage app banner contrast
 - "About the app" / "User guide" ghost buttons in the dark app banner rendered dark-on-dark: `.app-store-btn{color:#141210!important}` in assets/stayodds-light.css (loaded later) beat the inline `.app-link-ghost` rule. Fixed with higher-specificity `.app-store-btn.app-link-ghost` (inline style in stayodds-src/compare/index.html + appended to stayodds-light.css), css cache-bust v=26.
 - /press/ checked live: returns 200 on stayodds.com (/press redirects to /press/). A 404 was most likely a cached response from before it was deployed.
+
+## 4 Dec 2026, 04:30 — browser data run, part 2 (Oliver's built-in browser)
+Done (all via Google result pages in the browser; no Tripadvisor API, no CAPTCHA hit):
+1. Tripadvisor second sources: +31 hotels this run (running total 130 in data/browser-rating-check.json tally).
+   Wrong-property hits dropped: Grand Park Hotel Rovinj (Google gave the older "Park Hotel" Rovinj), Heights Melasti
+   villa sub-listings. Same-property renames accepted by eye: Eau Resort & Spa (Manalapan) = Eau Palm Beach, Hotel B Lima,
+   Rooms Hotel Tbilisi, Ham Yard Hotel, Le Blanc Spa Resort Cancun.
+2. Extra review sources started: data/browser-extra-sources.json, 15 hotels (zero/one-source hotels first): Booking.com,
+   Expedia, Hotels.com guest scores, plus critic entries (Telegraph score + byline, Condé Nast Traveller/Traveler, T+L,
+   Forbes Travel Guide). Not wired into scores. Notes: Beckerwyc House = former Bekkjarvik Gjestgiveri; Bergergut on
+   Booking = "Bergergut's Romantik Resort & Spa". Booking counts are what Google's snippet shows (can be low).
+3. Photos: official images (links only, >=1200px) for 6 thin galleries: Villa Feltrinelli, Kin House, Cempedak (Wix
+   originals via fill transform at 1920px), Abbots Grange (+1), LUX South Ari Atoll, Lotte St Petersburg. fetch-gallery run.
+Method change: a background fetch() runner worked for ~30 searches, then Google served a JS interstitial to fetch (no
+CAPTCHA) — do not use it again. Use normal page loads: scripts/browser/ta/pagestep.js (stored in google.com localStorage
+`soStep`) + make_batch2.py, 2 searches per browser_batch call, ~20 s apart. See scripts/browser/ta/README.md.
+Flags for Oliver / main session (not changed):
+- Marino Ridge (Waiheke): Facebook page says "Now retired WEF 1 Feb 2026" — likely closed.
+- Four Seasons Hotel Moscow and Raffles Maldives Meradhoo: brand sites now redirect to brand home pages (no hotel page).
+- andBeyond Ngorongoro Crater Lodge page has no lodge photos (lodge being rebuilt); Aman Villas at Nusa Dua URL
+  redirects to aman.com home.
+- Courtyard by Marriott Chiang Mai (two ids: courtyard-chiang-mai, courtyard-by-marriott-chiang-mai): searches only
+  return Chiang Mai Marriott Hotel — check the property exists before adding photos/ratings.
+Resume: Tripadvisor next = queue items after "savoy-palace" in scripts/browser/ta/queue.json (mode ta), i.e. continue
+at wynn-macau, hyatt-zilara-rose-hall...; then x/xb items (extra sources) for 2-source hotels; photos: ~45 hotels still
+under 4 (list in this section's predecessor + /tmp lists are gone — recompute from data/hotel-gallery.json vs
+data/stayodds-index.json).
