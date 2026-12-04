@@ -34,6 +34,23 @@
    "reviews": 166,
    "url": "https://www.expedia.co.uk/Murqquab-Hotels-Al-Maha.h1769509.Hotel-Information",
    "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.3,
+   "scale": 10,
+   "reviews": 225,
+   "url": "https://www.booking.com/hotel/ae/al-maha-a-luxury-collection-desert-resort-and-spa.en-gb.html",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/dubai/al-maha-resort",
+   "checked": "2026-12-04",
+   "type": "critic"
   }
  ],
  "alexander-house-and-utopia-spa-an-slh-hotel": [
@@ -424,6 +441,26 @@
    "checked": "2026-12-04",
    "byline": "Annie Bennett",
    "type": "critic"
+  }
+ ],
+ "bohemia-suites-and-spa-gran-canaria": [
+  {
+   "source": "The Telegraph",
+   "score": 9,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/europe/spain/canary-islands/gran-canaria/playa-del-ingles/hotels/bohemia-suites-and-spa-hotel/",
+   "checked": "2026-12-04",
+   "byline": "Joe Cawley",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 8.9,
+   "scale": 10,
+   "reviews": 182,
+   "url": "https://www.booking.com/hotel/es/bohemia-suites-amp-spa.en-gb.html",
+   "checked": "2026-12-04"
   }
  ],
  "britannia-hotel-trondheim": [
@@ -1375,6 +1412,34 @@
    "checked": "2026-12-04"
   }
  ],
+ "hotel-amigo": [
+  {
+   "source": "Expedia",
+   "score": 9.6,
+   "scale": 10,
+   "reviews": 1001,
+   "url": "https://www.expedia.co.uk/Brussels-Hotels-Rocco-Forte-Hotel-Amigo.h808295.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "The Telegraph",
+   "score": 8,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/europe/belgium/brussels/hotels/hotel-amigo/",
+   "checked": "2026-12-04",
+   "byline": "Gemma Knight-Gilani",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 623,
+   "url": "https://www.booking.com/hotel/be/amigo.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
  "hotel-b": [
   {
    "source": "Expedia",
@@ -2300,6 +2365,17 @@
    "reviews": 579,
    "url": "https://www.booking.com/hotel/eg/the-oberoi-sahl-hasheesh-hurghada.en-gb.html",
    "checked": "2026-12-04"
+  }
+ ],
+ "ocean-house": [
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/united-states/westerly/ocean-house-watch-hill-r-i",
+   "checked": "2026-12-04",
+   "type": "critic"
   }
  ],
  "one-and-only-le-saint-geran": [
@@ -3421,6 +3497,43 @@
    "checked": "2026-12-04"
   }
  ],
+ "urso": [
+  {
+   "source": "Expedia",
+   "score": 9.6,
+   "scale": 10,
+   "reviews": 541,
+   "url": "https://www.expedia.co.uk/Madrid-Hotels-URSO-Hotel-Spa.h5151519.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "The Telegraph",
+   "score": 8,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/europe/spain/madrid/hotels/urso-hotel-and-spa/",
+   "checked": "2026-12-04",
+   "byline": "Charlotte Lytton",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9,
+   "scale": 10,
+   "reviews": 412,
+   "url": "https://www.booking.com/hotel/es/urso.en-gb.html",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/hotel-urso",
+   "checked": "2026-12-04",
+   "type": "critic"
+  }
+ ],
  "villa-igiea-a-rocco-forte-hotel": [
   {
    "source": "Condé Nast Traveler",
@@ -3537,6 +3650,33 @@
    "scale": 10,
    "reviews": 16,
    "url": "https://www.booking.com/hotel/cn/waldorf-astoria-shanghai-qiantan.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
+ "warwick-le-crystal": [
+  {
+   "source": "Expedia",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 2205,
+   "url": "https://www.expedia.co.uk/Montreal-Hotels-Warwick-Le-Crystal-Montreal.h1843252.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/montreal/warwick-le-crystal",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 8.9,
+   "scale": 10,
+   "reviews": 1670,
+   "url": "https://www.booking.com/hotel/ca/warwick-le-crystal-montreal.en-gb.html",
    "checked": "2026-12-04"
   }
  ],

@@ -1295,6 +1295,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "amankila-bali": {
+   "locationId": 307592,
+   "name": "AMANKILA",
+   "rating": 4.7,
+   "reviewCount": 598,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g608489-d307592-Reviews-Amankila-Manggis_Bali.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "amanoi-vietnam": {
    "locationId": 5784629,
    "name": "Amanoi",
@@ -2831,6 +2843,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "awasi-mendoza": {
+   "locationId": 600077,
+   "name": "AWASI MENDOZA",
+   "rating": 4.8,
+   "reviewCount": 1117,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g1102365-d600077-Reviews-Awasi_Mendoza-Lujan_de_Cuyo_Mendoza_Province_of_Mendoza_Cuyo.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "awasi-santa-catarina": {
    "locationId": 520024,
    "name": "Awasi Santa Catarina",
@@ -3503,6 +3527,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "beadnell-towers-hotel": {
+   "locationId": 289984,
+   "name": "BEADNELL TOWERS & KITCHEN",
+   "rating": 4.5,
+   "reviewCount": 1550,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g504036-d289984-Reviews-Beadnell_Towers_Kitchen-Beadnell_Northumberland_England.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "beau-rivage-geneve": {
    "locationId": 234808,
    "name": "Hôtel Beau-Rivage Genève",
@@ -4125,6 +4161,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g303607-d3590178-Reviews-Botanique_Hotel_Experience-Campos_Do_Jordao_State_of_Sao_Paulo.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-01"
+  },
+  "bottleworks-hotel-indianapolis": {
+   "locationId": 21513026,
+   "name": "BOTTLEWORKS HOTEL",
+   "rating": 4.9,
+   "reviewCount": 525,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g37209-d21513026-Reviews-Bottleworks_Hotel-Indianapolis_Indiana.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "boutique-hotel-friesinger": {
    "locationId": 2476627,
@@ -5225,6 +5273,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g297548-d18976671-Reviews-Casa_Cook_El_Gouna-El_Gouna_Hurghada.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-01"
+  },
+  "casa-da-calcada": {
+   "locationId": 291587,
+   "name": "Casa da Calcada Relais & Chateaux",
+   "rating": 4.9,
+   "reviewCount": 55,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g315900-d291587-Reviews-Casa_da_Calcada_Relais_Chateaux-Amarante_Porto_District_Northern_Portugal.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "casa-das-penhas-douradas": {
    "locationId": 1059736,
@@ -7418,6 +7478,18 @@
    "status": "OPEN",
    "fetched": "2026-12-01"
   },
+  "covent-garden-hotel-firmdale-hotels": {
+   "locationId": 188937,
+   "name": "COVENT GARDEN HOTEL",
+   "rating": 4.8,
+   "reviewCount": 1322,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g186338-d188937-Reviews-Covent_Garden_Hotel-London_England.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "coworth-park-dorchester-collection": {
    "locationId": 1724589,
    "name": "COWORTH PARK",
@@ -9574,6 +9646,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g2345096-d2448841-Reviews-Hotel_Fasano_Boa_Vista-Porto_Feliz_State_of_Sao_Paulo.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-01"
+  },
+  "fasano-las-piedras-punta-del-este": {
+   "locationId": 1985911,
+   "name": "HOTEL FASANO PUNTA DEL ESTE",
+   "rating": 4.6,
+   "reviewCount": 315,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g294066-d1985911-Reviews-Hotel_Fasano_Punta_del_Este-Punta_del_Este_Maldonado_Department.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "fasano-salvador": {
    "locationId": 15336700,
@@ -12385,15 +12469,16 @@
    "fetched": "2026-12-01"
   },
   "grootbos-private-nature-reserve": {
-   "locationId": 24829642,
-   "name": "Grootbos Private Nature Reserve",
-   "rating": 5.0,
-   "reviewCount": 4,
+   "locationId": 477283,
+   "name": "Grootbos Private Nature Reserve Lodges",
+   "rating": 4.8,
+   "reviewCount": 1092,
    "ranking": null,
    "awards": [],
-   "url": "https://www.tripadvisor.com/Hotel_Review-g472522-d24829642-Reviews-Grootbos_Private_Nature_Reserve-Gansbaai_Overstrand.html?m=70260",
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g472522-d477283-Reviews-Grootbos_Private_Nature_Reserve_Lodges-Gansbaai_Overstrand_Overberg_District_Western_Ca.html",
    "status": "OPEN",
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "groote-eylandt-lodge": {
    "locationId": 811996,
@@ -13973,6 +14058,18 @@
    "status": "OPEN",
    "fetched": "2026-12-01"
   },
+  "hotel-eiger-murren": {
+   "locationId": 252429,
+   "name": "Eiger Murren Swiss Quality Hotel",
+   "rating": 4.9,
+   "reviewCount": 1325,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g188084-d252429-Reviews-Eiger_Murren_Swiss_Quality_Hotel-Murren_Jungfrau_Region_Bernese_Oberland_Canton_of_Bern.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "hotel-emma": {
    "locationId": 6884400,
    "name": "Hotel Emma",
@@ -14597,6 +14694,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g1066443-d8844729-Reviews-Hotel_New_Otani_Tokyo_EXECUTIVE_HOUSE_ZEN-Chiyoda_Tokyo.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-01"
+  },
+  "hotel-oswald-gourmet-spa": {
+   "locationId": 666124,
+   "name": "LANDROMANTIK HOTEL OSWALD",
+   "rating": 4.7,
+   "reviewCount": 786,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g1051771-d666124-Reviews-Landromantik_Hotel_Oswald-Kaikenried_Lower_Bavaria_Bavaria.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "hotel-pacai": {
    "locationId": 13928074,
@@ -19375,6 +19484,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g147409-d23650973-Reviews-Lovango_Resort_and_Beach_Club-St_John_US_Virgin_Islands.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "lucknam-park-hotel-and-spa": {
+   "locationId": 245503,
+   "name": "Lucknam Park, Emblems Collection",
+   "rating": 4.5,
+   "reviewCount": 1224,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g1096373-d245503-Reviews-Lucknam_Park_Emblems_Collection-Colerne_Wiltshire_England.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "luisenhohe": {
    "locationId": 26632109,
@@ -37394,7 +37515,6 @@
   "aluka-bingin": "2026-12-03",
   "aman-summer-palace-beijing": "2026-11-27",
   "amanemu-ise-shima": "2026-11-25",
-  "amankila-bali": "2026-11-25",
   "amankora-bhutan": "2026-11-25",
   "amanruya-bodrum": "2026-11-25",
   "amanyara-turks-caicos": "2026-11-25",
@@ -37421,7 +37541,6 @@
   "auberge-tokito": "2026-12-01",
   "avalon-coastal-retreat": "2026-12-02",
   "awasi-iguazu": "2026-11-25",
-  "awasi-mendoza": "2026-11-25",
   "awasi-patagonia-chile": "2026-11-25",
   "ayurveda-resort-sonnhof-gmbh-co-kg": "2026-12-03",
   "azur-lodge": "2026-12-01",
@@ -37431,7 +37550,6 @@
   "baoase-luxury-resort-curacao": "2026-11-25",
   "bayerischer-hof-munich": "2026-12-01",
   "be-jardin-escondido-by-coppola": "2026-12-01",
-  "beadnell-towers-hotel": "2026-12-01",
   "beaverbrook-surrey": "2026-11-25",
   "beaverbrook-town-house": "2026-12-01",
   "belvedere-hotel-kingston": "2026-12-01",
@@ -37444,7 +37562,6 @@
   "boen-gard": "2026-12-01",
   "boheme-mykonos-town": "2026-12-01",
   "borgo-pignano": "2026-12-03",
-  "bottleworks-hotel-indianapolis": "2026-12-01",
   "boutique-hotel-alhambra-an-slh-hotel": "2026-12-03",
   "boutique-hotel-matthiol": "2026-12-01",
   "boutique-hotel-posada-terra-santa": "2026-12-01",
@@ -37467,7 +37584,6 @@
   "casa-angelina": "2026-12-01",
   "casa-caban-hayama": "2026-12-01",
   "casa-clat": "2026-12-01",
-  "casa-da-calcada": "2026-12-01",
   "casa-mae-hotel": "2026-12-02",
   "casa-maria-luigia-modena": "2026-11-25",
   "casamolle": "2026-11-25",
@@ -37501,7 +37617,6 @@
   "corinthia-grand-hotel-du-boulevard-bucharest": "2026-12-01",
   "cottar-s-1920s-camp": "2026-11-29",
   "courtyard-by-marriott-chiang-mai": "2026-12-02",
-  "covent-garden-hotel-firmdale-hotels": "2026-12-01",
   "coverley-villa-est-round-hill-hotel-and-villas": "2026-12-02",
   "cowley-manor-experimental": "2026-12-01",
   "cristine-bedfor-mahon": "2026-12-01",
@@ -37542,7 +37657,6 @@
   "estancia-vik-jose-ignacio": "2026-11-29",
   "etereo-auberge-riviera-maya": "2026-11-25",
   "family-nature-resort-moar-gut": "2026-11-25",
-  "fasano-las-piedras-punta-del-este": "2026-12-01",
   "finca-la-donaira": "2026-12-01",
   "forest-side-hotel": "2026-12-01",
   "fouquets-saint-barth": "2026-11-29",
@@ -37608,7 +37722,6 @@
   "hotel-del-parque": "2026-12-03",
   "hotel-des-berges": "2026-12-01",
   "hotel-drisco": "2026-12-01",
-  "hotel-eiger-murren": "2026-12-01",
   "hotel-el-vicenc-de-la-mar-adults-only-12": "2026-12-02",
   "hotel-engel-obertal-wellness-genuss-resort": "2026-12-01",
   "hotel-fitzroy-curated-by-fable": "2026-12-01",
@@ -37630,7 +37743,6 @@
   "hotel-munchen-palace": "2026-12-01",
   "hotel-okura-manila-at-newport-world-resorts": "2026-12-01",
   "hotel-orania-berlin": "2026-12-01",
-  "hotel-oswald-gourmet-spa": "2026-12-01",
   "hotel-otavalo": "2026-12-01",
   "hotel-petit-bois": "2026-12-01",
   "hotel-piz-buin-klosters": "2026-12-01",
@@ -37729,7 +37841,6 @@
   "logis-de-la-cadene": "2026-12-01",
   "longueville-manor-hotel-and-restaurant": "2026-12-03",
   "lovella-negra-mountain": "2026-12-03",
-  "lucknam-park-hotel-and-spa": "2026-11-25",
   "lumiere-with-inspirato": "2026-12-02",
   "lyla-restaurant-rooms": "2026-12-03",
   "lympstone-manor-hotel-restaurant-and-vineyard": "2026-12-03",
