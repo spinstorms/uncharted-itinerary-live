@@ -1787,6 +1787,18 @@
    "status": "OPEN",
    "fetched": "2026-11-29"
   },
+  "andaz-bali-by-hyatt": {
+   "locationId": 20374021,
+   "name": "ANDAZ BALI",
+   "rating": 4.8,
+   "reviewCount": 1569,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g297700-d20374021-Reviews-Andaz_Bali-Sanur_Denpasar_Bali.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "andaz-capital-gate-abu-dhabi-by": {
    "locationId": 2442966,
    "name": "Andaz Capital Gate, Abu Dhabi, by Hyatt",
@@ -2908,6 +2920,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g293916-d13341534-Reviews-Bangkok_Marriott_Hotel_The_Surawongse-Bangkok.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-03"
+  },
+  "banyan-tree-alula": {
+   "locationId": 25015884,
+   "name": "BANYAN TREE ALULA",
+   "rating": 4.9,
+   "reviewCount": 509,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g1802184-d25015884-Reviews-Banyan_Tree_AlUla-AlUla_Al_Madinah_Province.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "banyan-tree-anji": {
    "locationId": 14382029,
@@ -5672,6 +5696,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "chateau-eza": {
+   "locationId": 233655,
+   "name": "CHATEAU EZA",
+   "rating": 4.6,
+   "reviewCount": 979,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g187222-d233655-Reviews-Chateau_Eza-Eze_French_Riviera_Cote_d_Azur_Provence_Alpes_Cote_d_Azur.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "chateau-lafaurie-peyraguey-hotel-and-restaurant-lalique": {
    "locationId": 14913204,
    "name": "Château Lafaurie Peyraguey Hôtel & Restaurant Lalique",
@@ -5924,6 +5960,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g1053614-d1087784-Reviews-Chiemgauhof__Lakeside_Retreat-Ubersee_Upper_Bavaria.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "chileno-bay-auberge-cabo": {
+   "locationId": 11695439,
+   "name": "Chileno Bay Resort & Residences, Auberge Collection",
+   "rating": 4.9,
+   "reviewCount": 1261,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g152515-d11695439-Reviews-Chileno_Bay_Resort_Residences_Auberge_Collection-Cabo_San_Lucas_Los_Cabos_Baja_Califo.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "chozos-resort": {
    "locationId": 25001845,
@@ -7098,6 +7146,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g608679-d1143015-Reviews-Hotel_Das_Central-Solden_Tirol.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-01"
+  },
+  "das-edelweiss": {
+   "locationId": 953293,
+   "name": "DAS EDELWEISS SALZBURG MOUNTAIN RESORT",
+   "rating": 4.8,
+   "reviewCount": 402,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g808078-d953293-Reviews-Das_Edelweiss_Salzburg_Mountain_Resort-Grossarl_Austrian_Alps.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "das-james": {
    "locationId": 21230355,
@@ -11455,6 +11515,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "grand-poet-hotel-and-spa-by-semarah": {
+   "locationId": 13286067,
+   "name": "Grand Poet Hotel by Semarah",
+   "rating": 4.7,
+   "reviewCount": 898,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g274967-d13286067-Reviews-Grand_Poet_Hotel_by_Semarah-Riga_Riga_Region.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "grand-powers": {
    "locationId": 228837,
    "name": "Hôtel Grand Powers",
@@ -12675,6 +12747,18 @@
    "status": "OPEN",
    "fetched": "2026-12-01"
   },
+  "hotel-casa-del-mar-santa-monica": {
+   "locationId": 84331,
+   "name": "HOTEL CASA DEL MAR",
+   "rating": 4.4,
+   "reviewCount": 1615,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g33052-d84331-Reviews-Hotel_Casa_Del_Mar-Santa_Monica_California.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "hotel-casa-santo-origen": {
    "locationId": 21495390,
    "name": "Hotel Casa Santo Origen",
@@ -13770,6 +13854,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g187493-d236219-Reviews-Hotel_Rector-Salamanca_Province_of_Salamanca.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-01"
+  },
+  "hotel-romantischer-winkel-roligio-wellness-resort": {
+   "locationId": 1168295,
+   "name": "RoLigio & Wellness Resort Romantischer Winkel",
+   "rating": 4.6,
+   "reviewCount": 445,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g1047612-d1168295-Reviews-RoLigio_Wellness_Resort_Romantischer_Winkel-Bad_Sachsa_Lower_Saxony.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "hotel-sacher-salzburg": {
    "locationId": 253252,
@@ -23936,6 +24032,18 @@
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
   },
+  "rocco-forte-charles-hotel": {
+   "locationId": 656270,
+   "name": "THE CHARLES HOTEL",
+   "rating": 4.7,
+   "reviewCount": 2390,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g187309-d656270-Reviews-The_Charles_Hotel-Munich_Upper_Bavaria_Bavaria.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "rockhouse-hotel": {
    "locationId": 148157,
    "name": "Rockhouse Hotel",
@@ -25207,6 +25315,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g608670-d1657426-Reviews-Schlosshotel_Ischgl-Ischgl_Tirol.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-03"
+  },
+  "schlosshotel-kronberg-an-slh-hotel": {
+   "locationId": 202631,
+   "name": "SCHLOSSHOTEL KRONBERG",
+   "rating": 4.6,
+   "reviewCount": 1089,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g1063626-d202631-Reviews-Schlosshotel_Kronberg-Kronberg_im_Taunus_Hesse.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "schlosshotel-munchhausen": {
    "locationId": 568953,
@@ -27065,6 +27185,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "stein-eriksen-lodge": {
+   "locationId": 99841,
+   "name": "Stein Eriksen Lodge Deer Valley",
+   "rating": 4.7,
+   "reviewCount": 1263,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g57097-d99841-Reviews-Stein_Eriksen_Lodge_Deer_Valley-Park_City_Utah.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "stella-d-italia": {
    "locationId": 27166242,
    "name": "Stella d'Italia",
@@ -28205,6 +28337,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g60978-d282749-Reviews-The_Chanler_At_Cliff_Walk-Newport_Rhode_Island.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "the-charles-hotel-a-rocco-forte-hotel": {
+   "locationId": 656270,
+   "name": "THE CHARLES HOTEL",
+   "rating": 4.7,
+   "reviewCount": 2390,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g187309-d656270-Reviews-The_Charles_Hotel-Munich_Upper_Bavaria_Bavaria.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "the-charlie": {
    "locationId": 1626533,
@@ -35046,7 +35190,6 @@
   "anantara-quy-nhon-villas": "2026-12-03",
   "anantara-uluwatu-bali-resort": "2026-11-25",
   "andaz-amsterdam-prinsengracht": "2026-11-29",
-  "andaz-bali-by-hyatt": "2026-11-25",
   "andaz-condesa-mexico-city": "2026-11-29",
   "andaz-macau": "2026-11-29",
   "andaz-pattaya-jomtien-beach-by-hyatt": "2026-11-25",
@@ -35080,7 +35223,6 @@
   "ballyvolane-house": "2026-12-02",
   "balzac": "2026-12-01",
   "bank-hotel": "2026-12-01",
-  "banyan-tree-alula": "2026-11-25",
   "banyan-tree-ringha": "2026-12-01",
   "baoase-luxury-resort-curacao": "2026-11-25",
   "bayerischer-hof-munich": "2026-12-01",
@@ -35155,13 +35297,11 @@
   "chateau-de-vault-de-lugny": "2026-12-01",
   "chateau-de-vignee": "2026-12-01",
   "chateau-du-palanquey": "2026-12-01",
-  "chateau-eza": "2026-11-25",
   "chateau-richeux-les-maisons-de-bricourt": "2026-11-25",
   "chateau-village-castigno": "2026-12-01",
   "cheval-blanc-lembach": "2026-12-01",
   "cheval-blanc-randheli": "2026-11-25",
   "cheval-old-town-chambers": "2026-12-02",
-  "chileno-bay-auberge-cabo": "2026-11-25",
   "chiva-som-hua-hin": "2026-12-01",
   "citizen-house-hotel": "2026-12-01",
   "clayoquot-wilderness-lodge": "2026-11-25",
@@ -35189,7 +35329,6 @@
   "crown-towers-sydney": "2026-11-25",
   "dar-tantora-the-house-hotel": "2026-12-01",
   "das-achental-resort": "2026-11-25",
-  "das-edelweiss": "2026-11-25",
   "das-graseck-mountain-hideaway-healthcare": "2026-12-01",
   "das-kranzbach-hotel-and-wellness-retreat": "2026-11-25",
   "dasposthotel": "2026-12-01",
@@ -35270,7 +35409,6 @@
   "grand-hotel-victoria": "2026-11-25",
   "grand-luxxe-residence-club-beach": "2026-12-03",
   "grand-park-hotel-rovinj-by-maistra-collection": "2026-12-01",
-  "grand-poet-hotel-and-spa-by-semarah": "2026-12-01",
   "grand-velas-boutique-los-cabos": "2026-11-25",
   "grau-roig-andorra": "2026-12-01",
   "grays-court-hotel-and-the-bow-room-restaurant": "2026-12-02",
@@ -35310,7 +35448,6 @@
   "hotel-burg": "2026-12-01",
   "hotel-byblos": "2026-12-02",
   "hotel-can-ferrereta": "2026-12-01",
-  "hotel-casa-del-mar-santa-monica": "2026-11-25",
   "hotel-casa-legado": "2026-12-01",
   "hotel-casa-real-vina-santa-rita": "2026-12-01",
   "hotel-cheval-blanc-st-tropez": "2026-11-25",
@@ -35359,7 +35496,6 @@
   "hotel-rebstock-durbach": "2026-12-01",
   "hotel-restaurant-origines-par-adrien-descouls": "2026-12-01",
   "hotel-restaurant-spa-torkel": "2026-12-01",
-  "hotel-romantischer-winkel-roligio-wellness-resort": "2026-12-01",
   "hotel-saint-augustine": "2026-12-01",
   "hotel-sainte-victoire-vauvenargues": "2026-12-01",
   "hotel-san-cristobal": "2026-12-01",
@@ -35579,7 +35715,6 @@
   "rio-sagrado-a-belmond-hotel": "2026-12-03",
   "rissai-valley-a-ritz-carlton-reserve": "2026-11-25",
   "ritz-carlton-masai-mara": "2026-11-25",
-  "rocco-forte-charles-hotel": "2026-11-25",
   "rock-house-turks-caicos": "2026-11-25",
   "rockliffe-hall": "2026-12-03",
   "roomers": "2026-12-03",
@@ -35604,7 +35739,6 @@
   "sasaab": "2026-12-02",
   "schloss-elmau-luxury-spa-retreat-and-cultural-hideaway": "2026-11-25",
   "schloss-monchstein": "2026-11-25",
-  "schlosshotel-kronberg-an-slh-hotel": "2026-12-03",
   "seaham-hall-hotel": "2026-12-03",
   "seesteg-norderney": "2026-11-25",
   "seminary-hill-orchard-cidery": "2026-12-01",
@@ -35652,7 +35786,6 @@
   "st-regis-red-sea": "2026-11-25",
   "star-tower-studio-city-macao": "2026-12-02",
   "stary-niedzwiedz": "2026-12-01",
-  "stein-eriksen-lodge": "2026-12-01",
   "stonehurst-place-atlanta": "2026-12-03",
   "strandhaus-spreewald": "2026-12-01",
   "strandhotel-dunenmeer-adults-only": "2026-12-03",
@@ -35677,7 +35810,6 @@
   "the-breakers": "2026-11-25",
   "the-carlton-milan-a-rocco-forte-hotel": "2026-11-25",
   "the-celestine-new-orleans": "2026-12-01",
-  "the-charles-hotel-a-rocco-forte-hotel": "2026-12-03",
   "the-chedi-hegra-alula": "2026-12-03",
   "the-chedi-lustica-bay": "2026-12-01",
   "the-collective-at-woolsery": "2026-12-03",

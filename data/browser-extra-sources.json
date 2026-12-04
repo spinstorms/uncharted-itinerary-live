@@ -131,6 +131,24 @@
    "checked": "2026-12-04"
   }
  ],
+ "castillo-del-buen-amor": [
+  {
+   "source": "Booking.com",
+   "score": 9.1,
+   "scale": 10,
+   "reviews": 2378,
+   "url": "https://www.booking.com/hotel/es/castillo-de-buen-amor.en-gb.html",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Hotels.com",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 386,
+   "url": "https://uk.hotels.com/ho483359/posada-real-castillo-del-buen-amor-topas-spain/",
+   "checked": "2026-12-04"
+  }
+ ],
  "dukes-palace-brugge": [
   {
    "source": "The Telegraph",
@@ -192,6 +210,17 @@
    "reviews": 1001,
    "url": "https://uk.hotels.com/ho126053/eau-palm-beach-resort-spa-manalapan-united-states-of-america/",
    "checked": "2026-12-04"
+  }
+ ],
+ "eclipse-at-half-moon-jamaica": [
+  {
+   "source": "Forbes Travel Guide",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.forbestravelguide.com/hotels/jamaica-jamaica/eclipse-at-half-moon",
+   "checked": "2026-12-04",
+   "type": "critic"
   }
  ],
  "es-saadi-marrakech-resort-palace": [
@@ -351,6 +380,34 @@
    "scale": 10,
    "reviews": 222,
    "url": "https://www.expedia.co.uk/Grau-Roig-Hotels-Grau-Roig-Andorra-Boutique-Hotel-Spa.h2172816.Hotel-Information",
+   "checked": "2026-12-04"
+  }
+ ],
+ "half-moon-jamaica": [
+  {
+   "source": "The Telegraph",
+   "score": 8,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/caribbean/jamaica/montego-bay/hotels/half-moon-hotel/",
+   "checked": "2026-12-04",
+   "byline": "Jade Conroy",
+   "type": "critic"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 704,
+   "url": "https://www.expedia.co.uk/Montego-Bay-Hotels-Half-Moon.h445250.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.3,
+   "scale": 10,
+   "reviews": 113,
+   "url": "https://www.booking.com/hotel/jm/half-moon-a-rockresort.en-gb.html",
    "checked": "2026-12-04"
   }
  ],
@@ -593,6 +650,24 @@
    "checked": "2026-12-04"
   }
  ],
+ "kimpton-da-an-taipei": [
+  {
+   "source": "Expedia",
+   "score": 9.6,
+   "scale": 10,
+   "reviews": 661,
+   "url": "https://www.expedia.co.uk/Taipei-Hotels-Kimpton-Da-An-Taipei.h23394208.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.3,
+   "scale": 10,
+   "reviews": 539,
+   "url": "https://www.booking.com/hotel/tw/kimpton-da-an.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
  "le-blanc-spa-resort-cancun-all-inclusive-adults-only": [
   {
    "source": "Expedia",
@@ -789,6 +864,26 @@
    "checked": "2026-12-04"
   }
  ],
+ "roca-nivaria-gh-tenerife": [
+  {
+   "source": "The Telegraph",
+   "score": 7,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/europe/spain/canary-islands/tenerife/costa-adeje/hotels/roca-nivaria-gran-hotel/",
+   "checked": "2026-12-04",
+   "byline": "Joe Cawley",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.1,
+   "scale": 10,
+   "reviews": 1692,
+   "url": "https://www.booking.com/hotel/es/roca-nivaria-gran.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
  "rooms-hotel-tbilisi": [
   {
    "source": "Booking.com",
@@ -967,6 +1062,32 @@
    "scale": 10,
    "reviews": 301,
    "url": "https://www.booking.com/hotel/in/the-leela-palace.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
+ "the-one-nanyuan": [
+  {
+   "source": "Expedia",
+   "score": 8.4,
+   "scale": 10,
+   "reviews": 13,
+   "url": "https://www.expedia.com/Hsinchu-Hotels-The-One-Nanyuan.h15802660.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Hotels.com",
+   "score": 8.4,
+   "scale": 10,
+   "reviews": 13,
+   "url": "https://au.hotels.com/ho619758/the-one-nanyuan-xinpu-taiwan/",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.7,
+   "scale": 10,
+   "reviews": 74,
+   "url": "https://www.booking.com/hotel/tw/the-onenan-yuan-ren-wen-ke-zhan-xin-zhu-xian-xin-bu-zhen.en-gb.html",
    "checked": "2026-12-04"
   }
  ],
