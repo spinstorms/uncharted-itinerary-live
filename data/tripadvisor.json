@@ -714,6 +714,18 @@
    "status": "OPEN",
    "fetched": "2026-12-01"
   },
+  "alexander": {
+   "locationId": 26865536,
+   "name": "ALEXANDER HOTEL",
+   "rating": 4.8,
+   "reviewCount": 125,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g150800-d26865536-Reviews-Alexander_Hotel-Mexico_City_Central_Mexico_and_Gulf_Coast.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "alexander-house-and-utopia-spa-an-slh-hotel": {
    "locationId": 266742,
    "name": "Alexander House & Utopia Spa",
@@ -1387,6 +1399,18 @@
    "ranking": null,
    "awards": [],
    "url": "https://www.tripadvisor.co.uk/Hotel_Review-g608489-d307592-Reviews-Amankila-Manggis_Bali.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "amankora-bhutan": {
+   "locationId": 522151,
+   "name": "AMANKORA PARO",
+   "rating": 4.7,
+   "reviewCount": 195,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g321541-d522151-Reviews-Amankora_Paro-Paro_Paro_District.html",
    "status": "OPEN",
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
@@ -3139,6 +3163,18 @@
    "ranking": null,
    "awards": [],
    "url": "https://www.tripadvisor.co.uk/Hotel_Review-g1102365-d600077-Reviews-Awasi_Mendoza-Lujan_de_Cuyo_Mendoza_Province_of_Mendoza_Cuyo.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "awasi-patagonia-chile": {
+   "locationId": 5614949,
+   "name": "AWASI PATAGONIA",
+   "rating": 5,
+   "reviewCount": 488,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g670171-d5614949-Reviews-Awasi_Patagonia-Torres_del_Paine_National_Park_Magallanes_Region.html",
    "status": "OPEN",
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
@@ -7332,6 +7368,18 @@
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
   },
+  "chiva-som-hua-hin": {
+   "locationId": 302955,
+   "name": "CHIVA-SOM",
+   "rating": 4.5,
+   "reviewCount": 199,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g21374629-d302955-Reviews-Chiva_Som-Nong_Kae_Hua_Hin_Prachuap_Khiri_Khan_Province.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "chozos-resort": {
    "locationId": 25001845,
    "name": "Chozos Resort",
@@ -8988,15 +9036,16 @@
    "fetched": "2026-11-25"
   },
   "desert-rock-resort": {
-   "locationId": 34003461,
-   "name": "Desert Rock Resort",
-   "rating": 5.0,
-   "reviewCount": 1,
+   "locationId": 33058830,
+   "name": "DESERT ROCK",
+   "rating": 5,
+   "reviewCount": 56,
    "ranking": null,
    "awards": [],
-   "url": "https://www.tripadvisor.com/Hotel_Review-g17792905-d34003461-Reviews-Desert_Rock_Resort-Umluj_Tabuk_Province.html?m=70260",
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g7269714-d33058830-Reviews-Desert_Rock-Umm_Lajj_Tabuk_Province.html",
    "status": "OPEN",
-   "fetched": "2026-11-25"
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "desierto-azul": {
    "locationId": 23809978,
@@ -9868,6 +9917,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g293751-d587067-Reviews-Elewana_Serengeti_Migration_Camp-Serengeti_National_Park.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-29"
+  },
+  "elewana-the-manor-at-ngorongoro": {
+   "locationId": 1234519,
+   "name": "THE MANOR AT NGORONGORO",
+   "rating": 4.9,
+   "reviewCount": 617,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g317085-d1234519-Reviews-The_Manor_at_Ngorongoro-Ngorongoro_Conservation_Area_Arusha_Region.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "eliamos-villas-hotel-and-spa": {
    "locationId": 24007488,
@@ -18834,6 +18895,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "joali-being-maldives": {
+   "locationId": 23629976,
+   "name": "JOALI BEING",
+   "rating": 5,
+   "reviewCount": 822,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g23629975-d23629976-Reviews-JOALI_BEING-Bodufushi.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "joali-maldives": {
    "locationId": 14010269,
    "name": "JOALI Maldives",
@@ -22815,6 +22888,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g187497-d190616-Reviews-Majestic_Hotel_&_Spa_Barcelona-Barcelona_Province_of_Barcelona.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "makanyi-private-game-lodge-luxury-safari-south-africa": {
+   "locationId": 8352536,
+   "name": "MAKANYI PRIVATE GAME LODGE",
+   "rating": 5,
+   "reviewCount": 237,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g312618-d8352536-Reviews-Makanyi_Private_Game_Lodge-Kruger_National_Park.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "malabar-hill": {
    "locationId": 20281920,
@@ -34169,6 +34254,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "the-carlton-milan-a-rocco-forte-hotel": {
+   "locationId": 34027601,
+   "name": "The Carlton, a Rocco Forte hotel",
+   "rating": 5,
+   "reviewCount": 48,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g187849-d34027601-Reviews-The_Carlton_a_Rocco_Forte_hotel-Milan_Lombardy.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "the-carlton-moscow": {
    "locationId": 32862217,
    "name": "The Carlton, Moscow",
@@ -35715,6 +35812,18 @@
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
   },
+  "the-lindis-ahuriri": {
+   "locationId": 15244285,
+   "name": "THE LINDIS",
+   "rating": 4.7,
+   "reviewCount": 54,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g3692815-d15244285-Reviews-The_Lindis-Otago_Region_South_Island.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "the-lodge-at-blue-sky-auberge-collection": {
    "locationId": 15612428,
    "name": "The Lodge at Blue Sky, Auberge Collection",
@@ -35974,6 +36083,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g60763-d112052-Reviews-The_Mark_Hotel-New_York_City_New_York.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "the-marlborough-boutique-hotel-vineyard": {
+   "locationId": 272274,
+   "name": "THE MARLBOROUGH",
+   "rating": 4.8,
+   "reviewCount": 186,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g255117-d272274-Reviews-The_Marlborough-Blenheim_Marlborough_Region_South_Island.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "the-marmorosch-bucharest-autograph-collection": {
    "locationId": 23521327,
@@ -42561,12 +42682,10 @@
   "45-park-lane-dorchester-collection": "2026-11-25",
   "airelles-palladio-venezia": "2026-12-01",
   "airelles-venezia-a-virtuoso-preview-property": "2026-11-25",
-  "alexander": "2026-12-01",
   "alila-yangshuo": "2026-11-27",
   "alpine-falls-ranch": "2026-11-25",
   "aluka-bingin": "2026-12-03",
   "aman-summer-palace-beijing": "2026-11-27",
-  "amankora-bhutan": "2026-11-25",
   "anantara-uluwatu-bali-resort": "2026-11-25",
   "andaz-vienna-am-belvedere": "2026-12-02",
   "andaz-xiamen": "2026-11-29",
@@ -42576,7 +42695,6 @@
   "atami-izusan-karaku": "2026-12-01",
   "auberge-tokito": "2026-12-01",
   "avalon-coastal-retreat": "2026-12-02",
-  "awasi-patagonia-chile": "2026-11-25",
   "ayurveda-resort-sonnhof-gmbh-co-kg": "2026-12-03",
   "banyan-tree-ringha": "2026-12-01",
   "bayerischer-hof-munich": "2026-12-01",
@@ -42587,7 +42705,6 @@
   "castle-elvira": "2026-12-03",
   "cavas-wine-lodge": "2026-12-03",
   "chalet-sofija": "2026-12-01",
-  "chiva-som-hua-hin": "2026-12-01",
   "citizen-house-hotel": "2026-12-01",
   "clayoquot-wilderness-lodge": "2026-11-25",
   "como-laucala-island-fiji": "2026-11-25",
@@ -42603,7 +42720,6 @@
   "eagles-nest": "2026-12-01",
   "eclipse-at-half-moon-jamaica": "2026-11-25",
   "el-questro-the-homestead": "2026-12-01",
-  "elewana-the-manor-at-ngorongoro": "2026-11-29",
   "en-hotel": "2026-12-01",
   "enowa-yufu": "2026-11-25",
   "epic-tower": "2026-12-03",
@@ -42644,7 +42760,6 @@
   "jackalope-hotel-mornington-peninsula": "2026-11-25",
   "jaskolka-dom-i-spa": "2026-12-03",
   "jivana-miyakojima": "2026-12-01",
-  "joali-being-maldives": "2026-11-25",
   "jumeirah-himalayas-hotel-shanghai": "2026-12-03",
   "kamalame-cay-bahamas": "2026-11-25",
   "katikies-santorini-pelagos-house": "2026-12-03",
@@ -42665,7 +42780,6 @@
   "lumiere-with-inspirato": "2026-12-02",
   "lyla-restaurant-rooms": "2026-12-03",
   "magee-homestead": "2026-12-03",
-  "makanyi-private-game-lodge-luxury-safari-south-africa": "2026-12-02",
   "mandarin-oriental-lake-como": "2026-11-25",
   "mgm-grand": "2026-12-03",
   "montage-kapalua-bay": "2026-11-25",
@@ -42718,18 +42832,15 @@
   "the-andros-boutique-hotel": "2026-12-03",
   "the-blonde-hedgehog": "2026-12-03",
   "the-breakers": "2026-11-25",
-  "the-carlton-milan-a-rocco-forte-hotel": "2026-11-25",
   "the-celestine-new-orleans": "2026-12-01",
   "the-collective-at-woolsery": "2026-12-03",
   "the-cottages-at-little-saint": "2026-12-03",
   "the-dorchester-dorchester-collection": "2026-11-25",
   "the-douglas": "2026-12-01",
   "the-largo": "2026-12-03",
-  "the-lindis-ahuriri": "2026-11-25",
   "the-lodge-on-little-st-simons-island": "2026-12-02",
   "the-manor-house-at-fancourt": "2026-12-03",
   "the-manse": "2026-12-01",
-  "the-marlborough-boutique-hotel-vineyard": "2026-12-02",
   "the-munro-boutique-hotel": "2026-12-03",
   "the-oberoi-vindhyavilas-wildlife-resort-bandhavgarh": "2026-12-01",
   "the-opposite-house-beijing": "2026-11-27",
