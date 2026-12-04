@@ -267,6 +267,41 @@
    "checked": "2026-12-04"
   }
  ],
+ "cameron-house": [
+  {
+   "source": "Expedia",
+   "score": 9,
+   "scale": 10,
+   "reviews": 379,
+   "url": "https://www.expedia.co.uk/Alexandria-Hotels-Cameron-House-On-Loch-Lomond.h980306.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Condé Nast Traveller",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveller.com/hotels/cameron-house-hotel-review",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Hotels.com",
+   "score": 9,
+   "scale": 10,
+   "reviews": 379,
+   "url": "https://uk.hotels.com/ho180552/cameron-house-on-loch-lomond-alexandria-united-kingdom/",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 8.7,
+   "scale": 10,
+   "reviews": 1732,
+   "url": "https://www.booking.com/hotel/gb/cameron.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
  "casa-duro": [
   {
    "source": "Condé Nast Traveler",
@@ -1055,6 +1090,33 @@
    "checked": "2026-12-04"
   }
  ],
+ "hotel-william-gray": [
+  {
+   "source": "Expedia",
+   "score": 9.6,
+   "scale": 10,
+   "reviews": 1005,
+   "url": "https://www.expedia.co.uk/Montreal-Hotels-Hotel-William-Gray.h15378304.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9,
+   "scale": 10,
+   "reviews": 303,
+   "url": "https://www.booking.com/hotel/ca/william-gray.en-gb.html",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/montreal/hotel-william-gray",
+   "checked": "2026-12-04",
+   "type": "critic"
+  }
+ ],
  "hyatt-hotel-canberra-a-park-hyatt-hotel": [
   {
    "source": "Expedia",
@@ -1101,6 +1163,16 @@
    "checked": "2026-12-04"
   }
  ],
+ "kashmir-wellness-spa-hotel": [
+  {
+   "source": "Expedia",
+   "score": 9.6,
+   "scale": 10,
+   "reviews": 69,
+   "url": "https://www.expedia.co.uk/Velingrad-Hotels-Kashmir-Wellness-SPA-Hotel-Adults-Only.h92050612.Hotel-Information",
+   "checked": "2026-12-04"
+  }
+ ],
  "kimpton-da-an-taipei": [
   {
    "source": "Expedia",
@@ -1116,6 +1188,33 @@
    "scale": 10,
    "reviews": 539,
    "url": "https://www.booking.com/hotel/tw/kimpton-da-an.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
+ "la-reserve-geneve": [
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/geneva/la-reserve-geneve-hotel-and-spa",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 8.6,
+   "scale": 10,
+   "reviews": 284,
+   "url": "https://www.booking.com/hotel/ch/la-reserve-geneve-spa.en-gb.html",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.2,
+   "scale": 10,
+   "reviews": 162,
+   "url": "https://www.expedia.co.uk/Geneva-Hotels-La-Reserve-Geneve-Hotel-And-Spa.h410.Hotel-Information",
    "checked": "2026-12-04"
   }
  ],
@@ -1205,6 +1304,24 @@
    "scale": 10,
    "reviews": 358,
    "url": "https://www.booking.com/hotel/vn/legacy-yen-tu-mgallery-by-sofitel.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
+ "lieser-castle-autograph-collection": [
+  {
+   "source": "Expedia",
+   "score": 9,
+   "scale": 10,
+   "reviews": 240,
+   "url": "https://www.expedia.co.uk/Lieser-Hotels-Schloss-Lieser.h37207596.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 8.7,
+   "scale": 10,
+   "reviews": 984,
+   "url": "https://www.booking.com/hotel/de/schloss-lieser-autophraph-collection.html",
    "checked": "2026-12-04"
   }
  ],
@@ -1840,6 +1957,43 @@
    "scale": 10,
    "reviews": 74,
    "url": "https://www.booking.com/hotel/tw/the-onenan-yuan-ren-wen-ke-zhan-xin-zhu-xian-xin-bu-zhen.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
+ "the-pierre-a-taj-hotel-new-york": [
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/new-york/the-pierre-a-taj-hotel",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 1084,
+   "url": "https://www.expedia.com.ph/New-York-Hotels-The-Pierre.h20213.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "The Telegraph",
+   "score": 9,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/north-america/united-states/new-york/hotels/The-Pierre-A-Taj-Hotel/",
+   "checked": "2026-12-04",
+   "byline": "Tracy Kaler",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 8.5,
+   "scale": 10,
+   "reviews": 845,
+   "url": "https://www.booking.com/hotel/us/the-pierre-a-taj.en-gb.html",
    "checked": "2026-12-04"
   }
  ],

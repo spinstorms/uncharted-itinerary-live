@@ -4127,6 +4127,18 @@
    "status": "OPEN",
    "fetched": "2026-12-01"
   },
+  "brach-paris-evok-collection": {
+   "locationId": 14919417,
+   "name": "BRACH PARIS",
+   "rating": 4,
+   "reviewCount": 169,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g187147-d14919417-Reviews-Brach_Paris-Paris_Ile_de_France.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "breidenbacher-hof-dusseldorf": {
    "locationId": 1026208,
    "name": "Breidenbacher Hof Düsseldorf",
@@ -7176,6 +7188,18 @@
    "status": "OPEN",
    "fetched": "2026-12-01"
   },
+  "coworth-park-dorchester-collection": {
+   "locationId": 1724589,
+   "name": "COWORTH PARK",
+   "rating": 4.7,
+   "reviewCount": 1330,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g186416-d1724589-Reviews-Coworth_Park-Ascot_Windsor_and_Maidenhead_Berkshire_England.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "craggy-range-luxury-vineyard-retreat": {
    "locationId": 2515901,
    "name": "CRAGGY RANGE",
@@ -7565,6 +7589,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g150777-d23809978-Reviews-Desierto_Azul-Todos_Santos_Baja_California_Sur.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-01"
+  },
+  "design-hotel-i-restoran-navis": {
+   "locationId": 8113342,
+   "name": "HOTEL NAVIS",
+   "rating": 4.4,
+   "reviewCount": 370,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g297515-d8113342-Reviews-Hotel_Navis-Opatija_Primorje_Gorski_Kotar_County.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "devasom-hua-hin": {
    "locationId": 1775291,
@@ -8331,6 +8367,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g312851-d519983-Reviews-EOLO__Patagonia_s_Spirit-El_Calafate_Province_of_Santa_Cruz.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "epoque": {
+   "locationId": 1952911,
+   "name": "Epoque Hotel Relais & Chateaux",
+   "rating": 4.8,
+   "reviewCount": 1191,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g294458-d1952911-Reviews-Epoque_Hotel_Relais_Chateaux-Bucharest.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "eq": {
    "locationId": 12621892,
@@ -10072,6 +10120,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "four-seasons-hotel-new-york": {
+   "locationId": 113298,
+   "name": "Four Seasons Hotel New York",
+   "rating": 4.6,
+   "reviewCount": 451,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g60763-d113298-Reviews-Four_Seasons_Hotel_New_York-New_York_City_New_York.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "four-seasons-hotel-new-york-downtown": {
    "locationId": 10330604,
    "name": "Four Seasons Hotel New York Downtown",
@@ -11636,6 +11696,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g198832-d236315-Reviews-Grand_Hotel_Kronenhof-Pontresina_Engadin_St_Moritz.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-01"
+  },
+  "grand-hotel-majestic": {
+   "locationId": 202776,
+   "name": "GRAND HOTEL MAJESTIC GIA BAGLIONI",
+   "rating": 4.7,
+   "reviewCount": 1980,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g187801-d202776-Reviews-Grand_Hotel_Majestic_Gia_Baglioni-Bologna_Province_of_Bologna_Emilia_Romagna.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "grand-hotel-minerva": {
    "locationId": 230720,
@@ -13505,6 +13577,18 @@
    "status": "OPEN",
    "fetched": "2026-12-01"
   },
+  "hotel-freigold": {
+   "locationId": 26657180,
+   "name": "HOTEL FREIGOLD ****SUPERIOR",
+   "rating": 4.9,
+   "reviewCount": 257,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g1071604-d26657180-Reviews-Hotel_Freigold_Superior-Freistadt_Upper_Austria.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "hotel-goldener-hirsch": {
    "locationId": 195103,
    "name": "Hotel Goldener Hirsch, a Luxury Collection Hotel, Salzburg",
@@ -13935,6 +14019,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g580116-d1209913-Reviews-Hotel_Miramonte-Bad_Gastein_Salzburg_Region.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-02"
+  },
+  "hotel-motto-vienna": {
+   "locationId": 23585844,
+   "name": "HOTEL MOTTO",
+   "rating": 4.6,
+   "reviewCount": 159,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g190454-d23585844-Reviews-Hotel_Motto-Vienna.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "hotel-nesslerhof": {
    "locationId": 2430685,
@@ -18070,6 +18166,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g32070-d76065-Reviews-L_Ermitage_Beverly_Hills-Beverly_Hills_California.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "les-bains": {
+   "locationId": 7740508,
+   "name": "LES BAINS",
+   "rating": 4.6,
+   "reviewCount": 758,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g187147-d7740508-Reviews-Les_Bains-Paris_Ile_de_France.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "les-barmes-de-l-ours": {
    "locationId": 736762,
@@ -22311,6 +22419,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g293916-d12178556-Reviews-Park_Hyatt_Bangkok-Bangkok.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "park-hyatt-beaver-creek-resort-and-spa-vail-valley": {
+   "locationId": 272991,
+   "name": "Park Hyatt Beaver Creek Resort and Spa",
+   "rating": 4.4,
+   "reviewCount": 2129,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g33311-d272991-Reviews-Park_Hyatt_Beaver_Creek_Resort_and_Spa-Beaver_Creek_Colorado.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "park-hyatt-beijing": {
    "locationId": 1021811,
@@ -32411,6 +32531,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "the-st-regis-al-mouj-muscat-resort": {
+   "locationId": 27497186,
+   "name": "The St. Regis Al Mouj Muscat Resort",
+   "rating": 4.9,
+   "reviewCount": 967,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g1940497-d27497186-Reviews-The_St_Regis_Al_Mouj_Muscat_Resort-Muscat_Muscat_Governorate.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "the-st-regis-amman": {
    "locationId": 15121935,
    "name": "The St. Regis Amman",
@@ -34959,6 +35091,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "w-verbier": {
+   "locationId": 4552432,
+   "name": "W VERBIER",
+   "rating": 4.4,
+   "reviewCount": 890,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g198848-d4552432-Reviews-W_Verbier-Verbier_Canton_of_Valais_Swiss_Alps.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "w15-hanthana-estate-kandy": {
    "locationId": 19381109,
    "name": "W15 Hanthana Estate Kandy",
@@ -36006,7 +36150,6 @@
   "boutiquehotel-amadeus": "2026-12-03",
   "boutiquehotel-blaue-burg-falkenstein": "2026-12-01",
   "bowie-house-auberge-resorts-collection": "2026-12-03",
-  "brach-paris-evok-collection": "2026-12-01",
   "bratus-hotel": "2026-12-01",
   "brick-hotel": "2026-12-01",
   "bulgari-hotel-beijing": "2026-11-25",
@@ -36067,7 +36210,6 @@
   "covent-garden-hotel-firmdale-hotels": "2026-12-01",
   "coverley-villa-est-round-hill-hotel-and-villas": "2026-12-02",
   "cowley-manor-experimental": "2026-12-01",
-  "coworth-park-dorchester-collection": "2026-11-25",
   "cristine-bedfor-mahon": "2026-12-01",
   "crockfords-hotel-resorts-world-genting-malaysia": "2026-12-03",
   "cromlix-hotel": "2026-11-25",
@@ -36081,7 +36223,6 @@
   "denis-private-island-seychelles": "2026-12-01",
   "deplar-farm-iceland": "2026-11-25",
   "deqin-meri-poodom": "2026-12-01",
-  "design-hotel-i-restoran-navis": "2026-12-02",
   "do-co-hotel-munich": "2026-12-01",
   "dolce-vita-hotel-preidlhof": "2026-12-02",
   "dolkhar-ladakh": "2026-12-01",
@@ -36107,7 +36248,6 @@
   "en-hotel": "2026-12-01",
   "enowa-yufu": "2026-11-25",
   "epic-tower": "2026-12-03",
-  "epoque": "2026-12-01",
   "eriro": "2026-12-01",
   "erosantorini": "2026-12-01",
   "es-raco-d-arta": "2026-12-01",
@@ -36126,7 +36266,6 @@
   "four-seasons-costa-palmas": "2026-11-25",
   "four-seasons-hotel-bogota": "2026-12-01",
   "four-seasons-hotel-macao": "2026-11-29",
-  "four-seasons-hotel-new-york": "2026-11-25",
   "four-seasons-resort-koh-samui": "2026-12-01",
   "four-seasons-yacht-i": "2026-11-25",
   "french-coco-martinique": "2026-11-25",
@@ -36146,7 +36285,6 @@
   "gorgeous-george-hotel": "2026-11-25",
   "goto-retreat-by-onko-chishin": "2026-12-01",
   "grace-hotel-santorini": "2026-11-25",
-  "grand-hotel-majestic": "2026-12-01",
   "grand-hotel-victoria": "2026-11-25",
   "grand-luxxe-residence-club-beach": "2026-12-03",
   "grand-park-hotel-rovinj-by-maistra-collection": "2026-12-01",
@@ -36203,7 +36341,6 @@
   "hotel-fauchon": "2026-12-03",
   "hotel-fitzroy-curated-by-fable": "2026-12-01",
   "hotel-flora": "2026-12-01",
-  "hotel-freigold": "2026-12-01",
   "hotel-furstenhof-leipzig": "2026-12-03",
   "hotel-hacienda-de-abajo-la-palma": "2026-11-25",
   "hotel-henrietta": "2026-12-01",
@@ -36222,7 +36359,6 @@
   "hotel-marthof-basel": "2026-12-01",
   "hotel-metropole-venice": "2026-12-01",
   "hotel-montevideo": "2026-12-01",
-  "hotel-motto-vienna": "2026-12-01",
   "hotel-munchen-palace": "2026-12-01",
   "hotel-okura-manila-at-newport-world-resorts": "2026-12-01",
   "hotel-orania-berlin": "2026-12-01",
@@ -36326,7 +36462,6 @@
   "le-vieux-logis": "2026-12-03",
   "lefay-resort-and-spa-dolomiti": "2026-11-25",
   "leonardslee-house-at-leonardslee-lakes-gardens": "2026-12-01",
-  "les-bains": "2026-12-03",
   "les-hortensias-du-lac-fontenille-collection": "2026-12-03",
   "les-lumieres-versailles": "2026-12-01",
   "les-roches": "2026-12-01",
@@ -36399,7 +36534,6 @@
   "palladium-hotel-mykonos": "2026-12-01",
   "palm-house": "2026-12-03",
   "paradero-todos-santos-exclusive-experiences": "2026-12-03",
-  "park-hyatt-beaver-creek-resort-and-spa-vail-valley": "2026-11-29",
   "park-hyatt-kuala-lumpur": "2026-11-25",
   "parkhotel-egerner-hofe": "2026-11-25",
   "patina-maldives": "2026-11-25",
@@ -36577,7 +36711,6 @@
   "the-sandpiper": "2026-12-03",
   "the-siam-bangkok": "2026-11-25",
   "the-singular-santiago": "2026-12-03",
-  "the-st-regis-al-mouj-muscat-resort": "2026-12-02",
   "the-standard-huruvalhi-maldives": "2026-12-03",
   "the-stavrand-russian-river-valley": "2026-12-03",
   "the-swan-southwold": "2026-12-01",
