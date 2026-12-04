@@ -227,6 +227,29 @@
     return isFinite(n) && n >= 50 && n <= 25000 ? n : null;
   }
 
+  // Airline logos linked straight from Wikimedia Commons (no bandwidth of ours), looked up by IATA code or name
+  var AIRLINES = null;
+  try {
+    fetch('/data/airline-logo-files.json').then(function (r) { return r.ok ? r.json() : null; }).then(function (j) {
+      if (j && j.files) { AIRLINES = j; if (typeof render === 'function') { try { render(true); } catch (e) {} } }
+    }).catch(function () {});
+  } catch (e) {}
+  function airlineLogoHtml(carrier) {
+    if (!AIRLINES || !carrier) return '';
+    var s = String(carrier).toUpperCase();
+    var m = s.match(/\b([A-Z][A-Z0-9]|[0-9][A-Z])\s?-?\d{1,4}[A-Z]?\b/);
+    var code = m ? m[1] : (/^([A-Z][A-Z0-9]|[0-9][A-Z])$/.test(s.trim()) ? s.trim() : '');
+    if (!code) {
+      var low = String(carrier).trim().toLowerCase();
+      code = AIRLINES.names[low] || '';
+      if (!code) for (var n in AIRLINES.names) { if (low.indexOf(n + ' ') === 0) { code = AIRLINES.names[n]; break; } }
+    }
+    var file = code && AIRLINES.files[code];
+    if (!file) return '';
+    var src = 'https://commons.wikimedia.org/wiki/Special:FilePath/' + encodeURIComponent(file.replace(/ /g, '_')) + '?width=200';
+    return '<span class="tb-airline"><img src="' + src + '" alt="' + esc(code) + ' logo" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.remove()"></span>';
+  }
+
   function thumbUrl(h) {
     var u = (h && (h.cardPhoto || h.thumbnail)) || '';
     if (!u) return '';
@@ -871,7 +894,7 @@
               '<button type="button" class="tb-leg' + (leg ? ' has-leg' : '') + '" data-edit-leg="' + esc(h.id) + '|' + esc(nx.hotel.id) + '">' +
                 '<span class="tb-leg-body">' +
                   (leg && mo
-                    ? '<strong>' + esc(mo.label) + ' · ' + esc(h.location) + ' → ' + esc(nx.hotel.location) + '</strong>' +
+                    ? (leg.mode === 'flight' ? airlineLogoHtml(leg.carrier) : '') + '<strong>' + esc(mo.label) + ' · ' + esc(h.location) + ' → ' + esc(nx.hotel.location) + '</strong>' +
                       '<small>' + esc([dist != null ? dist.toLocaleString() + ' km' : '', leg.duration, leg.carrier, leg.cost ? fmtMoney(leg.cost) : ''].filter(Boolean).join(' · ') || 'Click to edit details') + '</small>'
                     : '<strong class="tb-leg-add">+ Add transport · ' + esc(h.location) + ' → ' + esc(nx.hotel.location) + '</strong>' +
                       '<small>' + (dist != null ? '~' + dist.toLocaleString() + ' km · ' : '') + 'Flight, seaplane, boat, train or private car</small>') +
@@ -1308,12 +1331,23 @@
   /* Demo trip (same as the apps): added once on a first visit; hide it with Delete, bring it back with "+ Demo trip". */
   var DEMO_ID = 'trip_showcase_asia_maldives';
   var DEMO_SEEDED = 'so_demo_trip_seeded_v1';
+  function demoLegs(ids) {
+    var L = {
+      'capella-bangkok>st-regis-bali': { mode: 'flight', carrier: 'TG431', duration: '4h 20m' },
+      'st-regis-bali>the-sira-lombok': { mode: 'boat', carrier: 'Fast boat', duration: '2h 30m' },
+      'the-sira-lombok>taaktana-labuan-bajo': { mode: 'flight', carrier: 'IW 1830', duration: '1h 25m' },
+      'taaktana-labuan-bajo>w-maldives': { mode: 'flight', carrier: 'SQ 949', duration: '11h 30m' }
+    };
+    var out = {};
+    for (var i = 0; i + 1 < ids.length; i++) { var l = L[ids[i] + '>' + ids[i + 1]]; if (l) out[pairKey(ids[i], ids[i + 1])] = l; }
+    return out;
+  }
   function addDemoTrip() {
     if (store.trips.some(function (t) { return t.id === DEMO_ID; })) return;
     var ids = ['capella-bangkok', 'st-regis-bali', 'the-sira-lombok', 'taaktana-labuan-bajo', 'w-maldives'].filter(function (id) { return byId.has(id); });
     if (!ids.length) return;
     var nights = {}; ids.forEach(function (id, i) { nights[id] = i === ids.length - 1 ? 4 : 3; });
-    store.trips.push({ id: DEMO_ID, name: 'Grand Asia & Maldives (Demo)', month: 7, startDate: defaultStartDate(7), hotelIds: ids, nightsByHotel: nights, rateByHotel: {}, legsByPair: {}, demo: true });
+    store.trips.push({ id: DEMO_ID, name: 'Grand Asia & Maldives (Demo)', month: 7, startDate: defaultStartDate(7), hotelIds: ids, nightsByHotel: nights, rateByHotel: {}, legsByPair: demoLegs(ids), demo: true });
     if (!store.activeId) store.activeId = DEMO_ID;
     saveStore();
   }
@@ -1334,6 +1368,11 @@
         }
       } catch (_) {}
       try { if (!localStorage.getItem(DEMO_SEEDED)) { addDemoTrip(); localStorage.setItem(DEMO_SEEDED, '1'); } } catch (_) {}
+      // the demo trip seeded before it had flights gets them once (only when it still has no transport)
+      try {
+        var dt = store.trips.find(function (t) { return t.id === DEMO_ID; });
+        if (dt && (!dt.legsByPair || !Object.keys(dt.legsByPair).length)) { dt.legsByPair = demoLegs(dt.hotelIds || []); saveStore(); }
+      } catch (_) {}
       wireStaticModals();
       render();
     })

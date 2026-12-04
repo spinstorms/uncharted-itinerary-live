@@ -84,6 +84,8 @@ TRIPS_CSS = """
 .tb-leg-body strong.tb-leg-add{color:#C2410C}
 .tb-leg-body small{display:block;font-size:12px;color:#6B6257;margin-top:2px}
 .tb-leg-arr{font-size:18px;color:#6B6257}
+.tb-airline{display:inline-flex;align-items:center;background:#FFFFFF;border:1px solid #E8DDD0;border-radius:999px;padding:3px 9px;margin-bottom:4px}
+.tb-airline img{height:16px;max-width:110px;object-fit:contain;display:block}
 .tb-empty,.tb-empty-stops{background:#FFEFE4;border:1px solid #F2D7C3;border-radius:24px;padding:30px 22px;text-align:center}
 .tb-empty-ico{font-size:32px;margin-bottom:6px}
 .tb-empty h2{margin:0 0 8px;font-size:22px;font-weight:900;color:#1B1A17}

@@ -441,7 +441,7 @@ def main() -> None:
     write_browser_map()
     shutil.copytree(ROOT / "assets", DIST / "assets")
     (DIST / "data").mkdir(parents=True, exist_ok=True)
-    for jf in ("stayodds-index.json", "stayodds-directory.json", "stayodds-visited.json", "price-snapshots.json"):
+    for jf in ("stayodds-index.json", "stayodds-directory.json", "stayodds-visited.json", "price-snapshots.json", "airline-logo-files.json"):
         src = ROOT / "data" / jf
         if src.exists():
             shutil.copy2(src, DIST / "data" / jf)
