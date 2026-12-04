@@ -2253,6 +2253,18 @@
    "status": "OPEN",
    "fetched": "2026-11-29"
   },
+  "andaz-xintiandi-shanghai": {
+   "locationId": 2411000,
+   "name": "ANDAZ XINTIANDI SHANGHAI",
+   "rating": 4.5,
+   "reviewCount": 1643,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g308272-d2411000-Reviews-Andaz_Xintiandi_Shanghai-Shanghai.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "andbeyond-bateleur-camp": {
    "locationId": 302901,
    "name": "Andbeyond Bateleur Camp",
@@ -2263,6 +2275,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g294209-d302901-Reviews-Andbeyond_Bateleur_Camp-Maasai_Mara_National_Reserve_Rift_Valley_Province.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-29"
+  },
+  "andbeyond-ngorongoro-crater-lodge": {
+   "locationId": 469362,
+   "name": "Andbeyond Ngorongoro Crater Lodge",
+   "rating": 4.8,
+   "reviewCount": 940,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g317085-d469362-Reviews-Andbeyond_Ngorongoro_Crater_Lodge-Ngorongoro_Conservation_Area_Arusha_Region.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "andbeyond-phinda-vlei-lodge": {
    "locationId": 472679,
@@ -14871,6 +14895,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "hotel-can-ferrereta": {
+   "locationId": 21278979,
+   "name": "CAN FERRERETA",
+   "rating": 4.9,
+   "reviewCount": 326,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g663368-d21278979-Reviews-Can_Ferrereta-Santanyi_Majorca_Balearic_Islands.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "hotel-capo-d-orso-thalasso-spa": {
    "locationId": 486825,
    "name": "Hotel Capo D'Orso Thalasso & Spa",
@@ -15286,6 +15322,18 @@
    "ranking": null,
    "awards": [],
    "url": "https://www.tripadvisor.co.uk/Hotel_Review-g2300088-d11839762-Reviews-Hotel_del_Parque-Samborondon_Guayas_Province.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "hotel-des-berges": {
+   "locationId": 290484,
+   "name": "HÔTEL DES BERGES",
+   "rating": 4.8,
+   "reviewCount": 302,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g424978-d290484-Reviews-Hotel_Des_Berges-Illhaeusern_Haut_Rhin_Grand_Est.html",
    "status": "OPEN",
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
@@ -25414,6 +25462,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "palazzo-portinari-salviati-residenza-depoca": {
+   "locationId": 23985291,
+   "name": "PALAZZO PORTINARI SALVIATI",
+   "rating": 4.9,
+   "reviewCount": 73,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g187895-d23985291-Reviews-Palazzo_Portinari_Salviati-Florence_Tuscany.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "palazzo-president": {
    "locationId": 32884078,
    "name": "Palazzo President",
@@ -31325,6 +31385,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g12219089-d10517660-Reviews-Soneva_Jani-Medhufaru_Noonu_Atoll.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "song-saa-private-island": {
+   "locationId": 2335506,
+   "name": "SONG SAA PRIVATE ISLAND",
+   "rating": 4.7,
+   "reviewCount": 595,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g1808558-d2335506-Reviews-Song_Saa_Private_Island-Koh_Rong_Koh_Kong_Province.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "sonnenalp-hotel": {
    "locationId": 83524,
@@ -38861,6 +38933,18 @@
    "status": "OPEN",
    "fetched": "2026-12-01"
   },
+  "velaa-private-island": {
+   "locationId": 3948884,
+   "name": "VELAA PRIVATE ISLAND",
+   "rating": 4.9,
+   "reviewCount": 337,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g6695192-d3948884-Reviews-Velaa_Private_Island-Velaa_Island.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "veligandu-maldives-resort-island": {
    "locationId": 316959,
    "name": "Veligandu Maldives Resort Island",
@@ -39535,6 +39619,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g1183006-d239201-Reviews-Villa_Sant_Andrea_A_Belmond_Hotel_Taormina_Mare-Mazzaro_Taormina.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "villa-sielen-diva": {
+   "locationId": 15050754,
+   "name": "SIELEN DIVA",
+   "rating": 4.9,
+   "reviewCount": 219,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g3198032-d15050754-Reviews-Sielen_Diva-Talpe_Galle_District_Southern_Province.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "villa-sonnenhof-boutique-hotel": {
    "locationId": 1771527,
@@ -41071,7 +41167,6 @@
   "anantara-uluwatu-bali-resort": "2026-11-25",
   "andaz-vienna-am-belvedere": "2026-12-02",
   "andaz-xiamen": "2026-11-29",
-  "andaz-xintiandi-shanghai": "2026-11-29",
   "andbeyond-mnemba-island": "2026-11-25",
   "andbeyond-sossusvlei-namibia": "2026-11-25",
   "annandale-coastal-farm": "2026-11-25",
@@ -41166,8 +41261,6 @@
   "hotel-barriere-les-neiges": "2026-12-02",
   "hotel-biaclyn-hakodate": "2026-12-01",
   "hotel-burg": "2026-12-01",
-  "hotel-can-ferrereta": "2026-12-01",
-  "hotel-des-berges": "2026-12-01",
   "hotel-fitzroy-curated-by-fable": "2026-12-01",
   "hotel-flora": "2026-12-01",
   "hotel-furstenhof-leipzig": "2026-12-03",
@@ -41245,7 +41338,6 @@
   "paiza-lofts": "2026-12-02",
   "palacio-can-marques": "2026-12-03",
   "palacio-de-los-angeles": "2026-12-01",
-  "palazzo-portinari-salviati-residenza-depoca": "2026-11-25",
   "palazzo-roma": "2026-12-03",
   "palazzo-talia": "2026-11-25",
   "pickering-house-inn": "2026-12-02",
@@ -41293,7 +41385,6 @@
   "son-blanc-farmhouse-menorca": "2026-12-03",
   "soneva-kiri": "2026-11-25",
   "soneva-secret-maldives": "2026-11-25",
-  "song-saa-private-island": "2026-11-25",
   "sonora-resort-relais-chateaux": "2026-12-02",
   "st-regis-aspen": "2026-11-25",
   "st-regis-bahia-beach-puerto-rico": "2026-11-25",
@@ -41353,7 +41444,6 @@
   "tsuruko": "2026-12-01",
   "ullrhaus-st-anton": "2026-12-03",
   "vakko-hotel-sumahan-bosphorus": "2026-12-03",
-  "velaa-private-island": "2026-11-25",
   "version-maquis-citadelle": "2026-12-01",
   "vestige-son-ermita": "2026-12-01",
   "villa-eden-the-private-retreat": "2026-11-25",
@@ -41361,7 +41451,6 @@
   "villa-julius-a-emma-luxury-boutique-retreat": "2026-12-03",
   "villa-korta-katarina-winery": "2026-12-01",
   "villa-le-prata-residenza-del-vescovo": "2026-12-03",
-  "villa-sielen-diva": "2026-12-03",
   "waldorf-astoria-rabat-sale": "2026-12-01",
   "waldorf-astoria-seychelles-platte": "2026-11-25",
   "wanosato": "2026-12-03",

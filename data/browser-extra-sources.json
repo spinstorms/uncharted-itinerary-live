@@ -184,6 +184,18 @@
    "checked": "2026-12-04"
   }
  ],
+ "amankila-bali": [
+  {
+   "source": "The Telegraph",
+   "score": 8,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/asia/indonesia/bali/hotels/amankila-hotel/",
+   "checked": "2026-12-04",
+   "byline": "Narina Exelby",
+   "type": "critic"
+  }
+ ],
  "amanvari": [
   {
    "source": "Travel + Leisure",
@@ -799,6 +811,34 @@
    "checked": "2026-12-04",
    "byline": "Graeme Green",
    "type": "critic"
+  }
+ ],
+ "beadnell-towers-hotel": [
+  {
+   "source": "The Telegraph",
+   "score": 8,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/europe/united-kingdom/england/northumberland/hotels/beadnell-towers-hotel/",
+   "checked": "2026-12-04",
+   "byline": "Helen Pickles",
+   "type": "critic"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 341,
+   "url": "https://www.expedia.co.uk/Chathill-Hotels-Beadnell-Towers-Hotel.h37976931.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 8.9,
+   "scale": 10,
+   "reviews": 610,
+   "url": "https://www.booking.com/hotel/gb/beadnell-towers-beadnell.en-gb.html",
+   "checked": "2026-12-04"
   }
  ],
  "beckerwyc-house": [
@@ -2209,6 +2249,24 @@
    "checked": "2026-12-04"
   }
  ],
+ "fasano-las-piedras-punta-del-este": [
+  {
+   "source": "Expedia",
+   "score": 9.6,
+   "scale": 10,
+   "reviews": 239,
+   "url": "https://www.expedia.com/Punta-Del-Este-Hotels-Hotel-Fasano-Punta-Del-Este.h4100132.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.2,
+   "scale": 10,
+   "reviews": 250,
+   "url": "https://www.booking.com/hotel/uy/fasano-punta-del-este.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
  "four-seasons-hotel-bogota": [
   {
    "source": "Expedia",
@@ -3236,6 +3294,24 @@
    "checked": "2026-12-04"
   }
  ],
+ "hotel-eiger-murren": [
+  {
+   "source": "Booking.com",
+   "score": 9.5,
+   "scale": 10,
+   "reviews": 220,
+   "url": "https://www.booking.com/hotel/ch/swissqeiger.en-gb.html",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.8,
+   "scale": 10,
+   "reviews": 272,
+   "url": "https://www.expedia.com/Lauterbrunnen-Hotels-Eiger-Murren-Swiss-Quality-Hotel.h10108.Hotel-Information",
+   "checked": "2026-12-04"
+  }
+ ],
  "hotel-fauchon": [
   {
    "source": "The Telegraph",
@@ -3438,6 +3514,16 @@
    "url": "https://www.cntraveller.com/hotels/vienna/hotel-motto-vienna-review",
    "checked": "2026-12-04",
    "type": "critic"
+  }
+ ],
+ "hotel-oswald-gourmet-spa": [
+  {
+   "source": "Booking.com",
+   "score": 9.2,
+   "scale": 10,
+   "reviews": 48,
+   "url": "https://www.booking.com/hotel/de/oswald.en-gb.html",
+   "checked": "2026-12-04"
   }
  ],
  "hotel-place-darmes": [
@@ -4347,6 +4433,35 @@
    "url": "https://www.cntraveller.com/hotels/lilloy-lindenberg-norway",
    "checked": "2026-12-04",
    "type": "critic"
+  }
+ ],
+ "lucknam-park-hotel-and-spa": [
+  {
+   "source": "The Telegraph",
+   "score": 8,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/europe/united-kingdom/england/wiltshire/hotels/lucknam-park-hotel/",
+   "checked": "2026-12-04",
+   "byline": "Rachel Cranshaw",
+   "type": "critic"
+  },
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/united-kingdom/chippenham/lucknam-park-hotel-spa",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9,
+   "scale": 10,
+   "reviews": 215,
+   "url": "https://www.booking.com/hotel/gb/lucknampark.en-gb.html",
+   "checked": "2026-12-04"
   }
  ],
  "maia-resort-quy-nhon": [
