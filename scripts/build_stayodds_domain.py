@@ -512,6 +512,9 @@ def main() -> None:
     from build_stayodds_site import compute_stayodds_py
 
     list_paths += write_insights(DIST, hotels, load_template("hotels/index.html"), compute_stayodds_py)
+    from build_press import write_press
+
+    list_paths += write_press(DIST, hotels, load_template("hotels/index.html"))
     from build_credits import write_credits
 
     list_paths += write_credits(DIST, load_template("hotels/index.html"))
