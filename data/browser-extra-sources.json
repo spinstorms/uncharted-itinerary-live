@@ -1,4 +1,31 @@
 {
+ "1898-the-post-porters-house": [
+  {
+   "source": "Condé Nast Traveller",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveller.com/hotels/ghent/1898-porters-house-ghent",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 1207,
+   "url": "https://www.booking.com/hotel/be/1898-the-post.en-gb.html",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.8,
+   "scale": 10,
+   "reviews": 903,
+   "url": "https://www.expedia.co.uk/Ghent-Hotels-1898-The-Post.h18752976.Hotel-Information",
+   "checked": "2026-12-04"
+  }
+ ],
  "adler": [
   {
    "source": "Condé Nast Traveler",
@@ -517,6 +544,33 @@
    "scale": 10,
    "reviews": 124,
    "url": "https://www.booking.com/hotel/gb/rocco-forte-brown-s-london.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
+ "bulgari-hotel-london": [
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/london/bulgari-hotel-london",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 200,
+   "url": "https://www.expedia.co.uk/London-Hotels-Bulgari-Hotel-London.h4922121.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.2,
+   "scale": 10,
+   "reviews": 315,
+   "url": "https://www.booking.com/hotel/gb/bulgari-hotels.en-gb.html",
    "checked": "2026-12-04"
   }
  ],
@@ -2293,6 +2347,35 @@
    "checked": "2026-12-04"
   }
  ],
+ "nobis-hotel-stockholm": [
+  {
+   "source": "The Telegraph",
+   "score": 8,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/europe/sweden/stockholm/hotels/nobis-hotel/",
+   "checked": "2026-12-04",
+   "byline": "Jonna Dagliden Hunt",
+   "type": "critic"
+  },
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/sweden/stockholm/nobis-hotel",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 8.7,
+   "scale": 10,
+   "reviews": 1118,
+   "url": "https://www.booking.com/hotel/se/nobis.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
  "nobu-hotel": [
   {
    "source": "The Telegraph",
@@ -2327,6 +2410,24 @@
    "scale": 10,
    "reviews": 1386,
    "url": "https://www.booking.com/hotel/pl/nobu-warsaw.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
+ "nusfjord-village-resort": [
+  {
+   "source": "Booking.com",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 604,
+   "url": "https://www.booking.com/hotel/no/nusfjord-as.en-gb.html",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.8,
+   "scale": 10,
+   "reviews": 160,
+   "url": "https://www.expedia.co.uk/Flakstad-Hotels-Nusfjord-Arctic-Resort.h32600496.Hotel-Information",
    "checked": "2026-12-04"
   }
  ],
@@ -2995,6 +3096,16 @@
    "checked": "2026-12-04"
   }
  ],
+ "spa-and-golf-hotel-weimarer-land": [
+  {
+   "source": "Booking.com",
+   "score": 9.2,
+   "scale": 10,
+   "reviews": 126,
+   "url": "https://www.booking.com/hotel/de/spa-and-gold-hotel-weimarer-land.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
  "splendide-royal-lugano": [
   {
    "source": "Expedia",
@@ -3266,6 +3377,33 @@
    "reviews": 301,
    "url": "https://www.booking.com/hotel/in/the-leela-palace.en-gb.html",
    "checked": "2026-12-04"
+  }
+ ],
+ "the-oberoi-vanyavilas-wildlife-resort-ranthambore": [
+  {
+   "source": "Expedia",
+   "score": 10,
+   "scale": 10,
+   "reviews": 48,
+   "url": "https://www.expedia.co.uk/Sawai-Madhopur-Hotels-The-Oberoi-Vanyavilas-Wildlife-Resort.h807537.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.7,
+   "scale": 10,
+   "reviews": 45,
+   "url": "https://www.booking.com/hotel/in/the-oberoi-vanyavilas-ranthambhore.en-gb.html",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/india/sawai-madhopur/oberoi-vanyavilas-ranthambore",
+   "checked": "2026-12-04",
+   "type": "critic"
   }
  ],
  "the-one-nanyuan": [
