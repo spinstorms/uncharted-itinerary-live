@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T05:09:11+00:00",
+ "updatedAt": "2026-12-04T07:05:26+00:00",
  "note": "LiteAPI (Nuitee) hotel photos, licensed for display with bookings. Max 8 per hotel.",
  "matchedByName": [],
  "hotels": {
@@ -8746,6 +8746,23 @@
     {
      "u": "https://static.cupid.travel/hotels/ex_7acd0977_z.jpg",
      "c": "hotel room"
+    }
+   ]
+  },
+  "andaz-vienna-am-belvedere": {
+   "src": "press",
+   "photos": [
+    {
+     "u": "https://newsroom.hyatt.com/file.php/179871/Rendering+VIEAZ_R004_Exterior_Plaza.jpg",
+     "c": "exterior (rendering)"
+    },
+    {
+     "u": "https://newsroom.hyatt.com/file.php/179870/Rendering+VIEAZ_R011_Skybar_Terrace.jpg",
+     "c": "rooftop bar terrace (rendering)"
+    },
+    {
+     "u": "https://newsroom.hyatt.com/file.php/179869/Rendering+VIEAZ_R032_Suite_Bedroom.jpg",
+     "c": "suite bedroom (rendering)"
     }
    ]
   },
@@ -34883,6 +34900,19 @@
     }
    ]
   },
+  "dorado-beach-ritz-carlton-reserve": {
+   "src": "press",
+   "photos": [
+    {
+     "u": "https://news.marriott.com/static-assets/component-resources/newscenter/news/2018/10/01/dorado-beach-signature-shot1-1.jpg",
+     "c": "beach"
+    },
+    {
+     "u": "https://news.marriott.com/static-assets/component-resources/newscenter/news/2018/11/12/rcdorad-00315-conversion-1.jpeg",
+     "c": ""
+    }
+   ]
+  },
   "dorothea-hotel-budapest-autograph-collection": {
    "src": "liteapi",
    "liteapiId": "lp656d9f99",
@@ -50267,6 +50297,43 @@
     {
      "u": "https://static.cupid.travel/hotels/590395420.jpg",
      "c": "gym"
+    }
+   ]
+  },
+  "grand-hotel-europe": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://grandhoteleurope.com/upload/resize_cache/iblock/4eb/1600_1066_2619711fa078991f0a23d032687646b21/m0rmhnfls90fyqnpmgva19x2x9dwwk21.webp",
+     "c": ""
+    },
+    {
+     "u": "https://grandhoteleurope.com/upload/resize_cache/iblock/0d8/1600_1066_2619711fa078991f0a23d032687646b21/5ccvnzsk0tkciza30i6z24fnmk8iaqub.webp",
+     "c": ""
+    },
+    {
+     "u": "https://grandhoteleurope.com/upload/resize_cache/iblock/a10/1600_1068_2619711fa078991f0a23d032687646b21/33gdy0isgiua8u125alub92fmu74xqdw.webp",
+     "c": ""
+    },
+    {
+     "u": "https://grandhoteleurope.com/upload/resize_cache/iblock/a4d/1600_1066_2619711fa078991f0a23d032687646b21/vhgx0xz6ecxuuio2fvpc5ax9phexk31h.webp",
+     "c": ""
+    },
+    {
+     "u": "https://grandhoteleurope.com/upload/resize_cache/iblock/d29/1600_1066_2619711fa078991f0a23d032687646b21/xp6fy9riimqqxxm86sswj1xnraafh4ov.webp",
+     "c": ""
+    },
+    {
+     "u": "https://grandhoteleurope.com/upload/resize_cache/iblock/538/1600_1066_2619711fa078991f0a23d032687646b21/rv889x0yyx75s7rj7dl4gctnlfb79azb.webp",
+     "c": ""
+    },
+    {
+     "u": "https://grandhoteleurope.com/upload/resize_cache/iblock/367/1600_1066_2619711fa078991f0a23d032687646b21/rpcsw013rvh0wzlnf2yprlr1rzmho5vn.webp",
+     "c": ""
+    },
+    {
+     "u": "https://grandhoteleurope.com/upload/resize_cache/iblock/2ea/1600_1066_2619711fa078991f0a23d032687646b21/5xrch0ly58nt1rcy3v72g30950asq2xm.webp",
+     "c": ""
     }
    ]
   },
@@ -119414,6 +119481,47 @@
     }
    ]
   },
+  "son-blanc-farmhouse-menorca": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://sonblancmenorca.com/wp-content/uploads/2023/01/Son-Blanc-Farmhouse-Menorca-The-Menorcan-utopian-retreat-set-over-an-expansive-natural-reserve-in-the-island-of-Menorca-PC.jpg",
+     "c": "farmhouse"
+    },
+    {
+     "u": "https://sonblancmenorca.com/wp-content/uploads/2025/12/Son-Blanc-Farmhouse-Menorca-Discover-Pool.webp",
+     "c": "pool"
+    },
+    {
+     "u": "https://sonblancmenorca.com/wp-content/uploads/2025/02/Son-Blanc-Farmhouse-Menorca-All-Rooms-2025.webp",
+     "c": "room"
+    },
+    {
+     "u": "https://sonblancmenorca.com/wp-content/uploads/2025/03/Son-Blanc-Farmhouse-Menorca-Suite-rural-01.webp",
+     "c": "rural suite"
+    },
+    {
+     "u": "https://sonblancmenorca.com/wp-content/uploads/2025/03/Son-Blanc-Farmhouse-Menorca-Suite-rural-03.webp",
+     "c": "rural suite"
+    },
+    {
+     "u": "https://sonblancmenorca.com/wp-content/uploads/2024/01/Son-Blanc-Menorca-Farmhouse-Pool-2024-01.jpg",
+     "c": "pool"
+    },
+    {
+     "u": "https://sonblancmenorca.com/wp-content/uploads/2023/01/Son-Blanc-Menorca-Hotel_farm_slider2_1_desktop.jpg",
+     "c": "garden"
+    },
+    {
+     "u": "https://sonblancmenorca.com/wp-content/uploads/2026/01/Son-Blanc-Farmhouse-Menorca-Lunch-Pool-Bar-1.jpg",
+     "c": "pool bar"
+    },
+    {
+     "u": "https://sonblancmenorca.com/wp-content/uploads/2026/01/Son-Blanc-Farmhouse-Seasonal-Kitchen-2026.jpg",
+     "c": "seasonal kitchen"
+    }
+   ]
+  },
   "son-brull": {
    "src": "liteapi",
    "liteapiId": "lp37278",
@@ -126356,6 +126464,43 @@
     },
     {
      "u": "https://www.roccofortehotels.com/media/noan0pew/rfh-the-carlton-lobby-033r-ma-dec-25-1-1.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "the-carlton-moscow": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://carltonmoscow.com/upload/resize_cache/iblock/4a3/1920_1280_2619711fa078991f0a23d032687646b21/0gf9xj5o2g5gnbyq8zb0eicdc2qc9w1z.webp",
+     "c": ""
+    },
+    {
+     "u": "https://carltonmoscow.com/upload/resize_cache/iblock/6df/1920_1280_2619711fa078991f0a23d032687646b21/m0txiuh6ihdr91b4klxchpu1umyyr7ux.webp",
+     "c": ""
+    },
+    {
+     "u": "https://carltonmoscow.com/upload/resize_cache/iblock/877/1920_1280_2619711fa078991f0a23d032687646b21/av79s5bkqlwjnxufo8cf2vbev67j0l91.webp",
+     "c": ""
+    },
+    {
+     "u": "https://carltonmoscow.com/upload/resize_cache/iblock/71a/1920_1280_1619711fa078991f0a23d032687646b21/9lh255nzfj14ze8a6sfwbfrplqobj0y0.webp",
+     "c": ""
+    },
+    {
+     "u": "https://carltonmoscow.com/upload/resize_cache/iblock/62a/1256_800_1619711fa078991f0a23d032687646b21/2f0q6wqbf255mlwqa1hiocf63iebx2nr.webp",
+     "c": ""
+    },
+    {
+     "u": "https://carltonmoscow.com/upload/resize_cache/iblock/d20/1920_1281_1619711fa078991f0a23d032687646b21/3uyrob1i27nmlkpezfnw361da2e1ktx0.webp",
+     "c": ""
+    },
+    {
+     "u": "https://carltonmoscow.com/upload/resize_cache/iblock/1aa/1728_1080_1619711fa078991f0a23d032687646b21/81c0vv4xrvdqx90eqqi524dr0imfxv46.webp",
+     "c": ""
+    },
+    {
+     "u": "https://carltonmoscow.com/upload/resize_cache/iblock/672/2732_1120_2619711fa078991f0a23d032687646b21/ew6ocn6gnus8qefbrj0o0bih3uwgj2os.webp",
      "c": ""
     }
    ]
