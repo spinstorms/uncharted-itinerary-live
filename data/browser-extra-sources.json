@@ -1,4 +1,23 @@
 {
+ "adler": [
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/italy/val-gardena/adler-dolomiti-spa-sport-resort",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.8,
+   "scale": 10,
+   "reviews": 199,
+   "url": "https://www.expedia.co.uk/Ortisei-Hotels-ADLER-Spa-Resort-Dolomiti.h2723314.Hotel-Information",
+   "checked": "2026-12-04"
+  }
+ ],
  "alexander-house-and-utopia-spa-an-slh-hotel": [
   {
    "source": "Booking.com",
@@ -1156,6 +1175,16 @@
    "checked": "2026-12-04"
   }
  ],
+ "hotel-dollenberg": [
+  {
+   "source": "Booking.com",
+   "score": 8.8,
+   "scale": 10,
+   "reviews": 266,
+   "url": "https://www.booking.com/hotel/de/dollenberg.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
  "hotel-imperial": [
   {
    "source": "Condé Nast Traveller",
@@ -1611,6 +1640,35 @@
    "checked": "2026-12-04"
   }
  ],
+ "mauna-lani-auberge-hawaii": [
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/united-states/kamuela/mauna-lani-auberge-resorts-collection",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "The Telegraph",
+   "score": 9,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/north-america/united-states/hawaii/hawaii-island/hotels/mauna-lani-bay-hotel-and-bungalows/",
+   "checked": "2026-12-04",
+   "byline": "Caitlin White",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.8,
+   "scale": 10,
+   "reviews": 81,
+   "url": "https://www.booking.com/hotel/us/mauna-lani-auberge-resorts-collection.html",
+   "checked": "2026-12-04"
+  }
+ ],
  "melia-vinpearl-quang-binh": [
   {
    "source": "Booking.com",
@@ -1749,6 +1807,24 @@
    "checked": "2026-12-04"
   }
  ],
+ "pic": [
+  {
+   "source": "Hotels.com",
+   "score": 9.8,
+   "scale": 10,
+   "reviews": 78,
+   "url": "https://uk.hotels.com/ho6833216/maison-pic-valence-france/",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.5,
+   "scale": 10,
+   "reviews": 164,
+   "url": "https://www.booking.com/hotel/fr/maison-pic.html",
+   "checked": "2026-12-04"
+  }
+ ],
  "pillows-grand-boutique-hotel-reylof-ghent": [
   {
    "source": "Booking.com",
@@ -1881,6 +1957,25 @@
    "reviews": 1336,
    "url": "https://www.booking.com/hotel/ge/rooms-tbilisi.en-gb.html",
    "checked": "2026-12-04"
+  }
+ ],
+ "royal-evian-resort": [
+  {
+   "source": "Booking.com",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 399,
+   "url": "https://www.booking.com/hotel/fr/evian-royal-palace.en-gb.html",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Condé Nast Traveller",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveller.com/hotels/evian-les-bains/hotel-royal-evian-spa-review",
+   "checked": "2026-12-04",
+   "type": "critic"
   }
  ],
  "sagamore-pendry-baltimore": [
@@ -2369,6 +2464,43 @@
    "scale": 10,
    "reviews": 1,
    "url": "https://www.hotels.com/ho4110619584/",
+   "checked": "2026-12-04"
+  }
+ ],
+ "villa-igiea-a-rocco-forte-hotel": [
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/palermo/villa-igiea-a-rocco-forte-hotel",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "The Telegraph",
+   "score": 8,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/europe/italy/sicily/palermo/hotels/villa-igiea-hotel/",
+   "checked": "2026-12-04",
+   "byline": "Ros Belford",
+   "type": "critic"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.6,
+   "scale": 10,
+   "reviews": 140,
+   "url": "https://www.expedia.co.uk/Palermo-Hotels-Rocco-Forte-Villa-Igiea.h1671.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.3,
+   "scale": 10,
+   "reviews": 235,
+   "url": "https://www.booking.com/hotel/it/grandhotelvillaigieapalermo.en-gb.html",
    "checked": "2026-12-04"
   }
  ],
