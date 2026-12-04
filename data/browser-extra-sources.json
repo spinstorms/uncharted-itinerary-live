@@ -26,6 +26,35 @@
    "checked": "2026-12-04"
   }
  ],
+ "7pines-resort-ibiza-destination": [
+  {
+   "source": "The Telegraph",
+   "score": 8,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/europe/spain/ibiza/hotels/seven-pines-ibiza-resort-hotel/",
+   "checked": "2026-12-04",
+   "byline": "Abigail Lowe",
+   "type": "critic"
+  },
+  {
+   "source": "Condé Nast Traveller",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveller.com/hotels/illes-balears/7pines-resort-ibiza-hotel-review",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 8.8,
+   "scale": 10,
+   "reviews": 411,
+   "url": "https://www.booking.com/hotel/es/seven-pines-resort-ibiza.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
  "adler": [
   {
    "source": "Condé Nast Traveler",
@@ -886,6 +915,45 @@
    "reviews": 315,
    "url": "https://www.booking.com/hotel/gb/bulgari-hotels.en-gb.html",
    "checked": "2026-12-04"
+  }
+ ],
+ "bulgari-hotel-roma": [
+  {
+   "source": "Condé Nast Traveller",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveller.com/hotels/rome/bulgari-roma",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 35,
+   "url": "https://www.expedia.co.uk/Rome-Hotels-Bulgari-Hotel-Roma.h92925069.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.7,
+   "scale": 10,
+   "reviews": 93,
+   "url": "https://www.booking.com/hotel/it/bulgari-roma.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
+ "calcot-manor": [
+  {
+   "source": "The Telegraph",
+   "score": 9,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/europe/united-kingdom/england/gloucestershire/hotels/cotswolds-calcot-manor-hotel/",
+   "checked": "2026-12-04",
+   "byline": "Harriet Jones",
+   "type": "critic"
   }
  ],
  "cameron-house": [
@@ -1813,6 +1881,34 @@
    "scale": 10,
    "reviews": 356,
    "url": "https://www.booking.com/hotel/us/fairmont-washington-dc.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
+ "four-seasons-hotel-bogota": [
+  {
+   "source": "Expedia",
+   "score": 9.6,
+   "scale": 10,
+   "reviews": 288,
+   "url": "https://www.expedia.co.uk/Bogota-Hotels-Four-Seasons-Hotel-Bogota.h44342.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "The Telegraph",
+   "score": 8,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/south-america/colombia/bogota/hotels/four-seasons-hotel-bogota/",
+   "checked": "2026-12-04",
+   "byline": "Emma Boyle",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.1,
+   "scale": 10,
+   "reviews": 76,
+   "url": "https://www.booking.com/hotel/co/four-seasons-bogota.en-gb.html",
    "checked": "2026-12-04"
   }
  ],
@@ -6234,6 +6330,43 @@
    "checked": "2026-12-04",
    "byline": "Pippa de Bruyn",
    "type": "critic"
+  }
+ ],
+ "yurbban-passage-hotel-spa": [
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/barcelona/yurbban-passage-hotel-and-spa",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.6,
+   "scale": 10,
+   "reviews": 1001,
+   "url": "https://www.expedia.co.uk/Barcelona-Hotels-Yurbban-Passage-Hotel-Spa.h19389333.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "The Telegraph",
+   "score": 9,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/europe/spain/catalonia/barcelona/hotels/yurbban-passage-hotel/",
+   "checked": "2026-12-04",
+   "byline": "Isabella Noble",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9,
+   "scale": 10,
+   "reviews": 1052,
+   "url": "https://www.booking.com/hotel/es/yurbban-passage.en-gb.html",
+   "checked": "2026-12-04"
   }
  ],
  "zoetry-agua-punta-cana": [
