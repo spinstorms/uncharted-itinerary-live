@@ -580,7 +580,7 @@ def main() -> None:
 
     # 8. 404.html + GitHub Pages deploy workflow for spinstorms/stayodds-live
     write_404_page(DIST)
-    for fixed in (DIST / "404.html", DIST / "assets" / "stayodds-share-card.js"):
+    for fixed in (DIST / "404.html", DIST / "assets" / "stayodds-share-card.js", DIST / "trips" / "index.html"):
         if fixed.exists():
             fixed.write_text(sync_counts(fixed.read_text(encoding="utf-8"), total_hotels, visited_hotels), encoding="utf-8")
     print(f"Counts: {total_hotels} hotels, {visited_hotels} first-hand stays written into page text")

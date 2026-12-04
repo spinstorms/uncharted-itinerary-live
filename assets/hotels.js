@@ -619,7 +619,7 @@ function renderRegionPills() {
         r
       )}" role="tab"><span class="region-story-ring"><img class="region-story-thumb" src="${escapeHtml(
         rawThumb
-      )}" alt="" loading="lazy" /></span><span class="region-story-lbl">${escapeHtml(
+      )}" alt="" loading="eager" decoding="async" /></span><span class="region-story-lbl">${escapeHtml(
         shortLbl
       )}</span><span class="region-story-cnt">${cnt}</span></button>`;
     })

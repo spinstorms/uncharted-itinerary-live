@@ -209,6 +209,8 @@
   }
 
   function oddsFor(h) {
+    // Prefer the real StayOdds % (critics + guests + our stays), exactly as shown on the hotel page
+    if (h && typeof h.stayOdds === 'number' && isFinite(h.stayOdds)) return Math.round(h.stayOdds);
     var g = h && h.verifiedGuest && h.verifiedGuest.licensed && h.verifiedGuest.licensed.normalized100;
     if (typeof g === 'number' && isFinite(g)) return Math.round(g);
     if (typeof h.overall === 'number' && isFinite(h.overall)) return Math.round(h.overall * 20);

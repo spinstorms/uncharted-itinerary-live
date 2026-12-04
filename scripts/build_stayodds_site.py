@@ -3533,6 +3533,13 @@ def main() -> None:
         if r["scores"]:
             item["scores"] = r["scores"]
             item["overall"] = r["overall"]
+        # The same StayOdds % the hotel page shows, so the Trip Planner and other tools never re-derive it
+        try:
+            _so = compute_stayodds_py(r).get("greatStayOdds")
+        except Exception:
+            _so = None
+        if isinstance(_so, (int, float)):
+            item["stayOdds"] = int(round(_so))
         if r["verdict"]:
             item["verdict"] = r["verdict"]
         if r["whereWeDiffer"]:
