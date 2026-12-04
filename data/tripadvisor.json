@@ -377,6 +377,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "acro-suites": {
+   "locationId": 19484814,
+   "name": "Acro Suites A Wellbeing Resort",
+   "rating": 4.2,
+   "reviewCount": 152,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g8242451-d19484814-Reviews-Acro_Suites_A_Wellbeing_Resort-Mononaftis_Crete.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "adare-manor-ireland": {
    "locationId": 208488,
    "name": "Adare Manor",
@@ -3826,6 +3838,18 @@
    "status": "OPEN",
    "fetched": "2026-12-01"
   },
+  "bergblick": {
+   "locationId": 1730891,
+   "name": "HOTEL BERGBLICK",
+   "rating": 4.6,
+   "reviewCount": 121,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g665890-d1730891-Reviews-Hotel_Bergblick-Gran_Tirol_Austrian_Alps.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "berghoferin-fine-hotel-hideaway": {
    "locationId": 1195919,
    "name": "Berghoferin Fine Hotel & Hideaway",
@@ -4408,6 +4432,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "bowie-house-auberge-resorts-collection": {
+   "locationId": 26864980,
+   "name": "BOWIE HOUSE, AUBERGE COLLECTION",
+   "rating": 4.9,
+   "reviewCount": 379,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g55857-d26864980-Reviews-Bowie_House_Auberge_Collection-Fort_Worth_Texas.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "boys-hall": {
    "locationId": 1107360,
    "name": "Boys Hall",
@@ -4979,6 +5015,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g482941-d228905-Reviews-Canaves_Ena-Oia_Santorini.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-03"
+  },
+  "canaves-oia-epitome": {
+   "locationId": 13228154,
+   "name": "CANAVES EPITOME",
+   "rating": 4.9,
+   "reviewCount": 407,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g482941-d13228154-Reviews-Canaves_Epitome-Oia_Santorini_Cyclades_South_Aegean.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "canaves-sunday": {
    "locationId": 10477387,
@@ -8030,6 +8078,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "das-achental-resort": {
+   "locationId": 260107,
+   "name": "DAS ACHENTAL",
+   "rating": 4.7,
+   "reviewCount": 244,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g1056778-d260107-Reviews-Das_Achental-Grassau_Upper_Bavaria_Bavaria.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "das-central": {
    "locationId": 1143015,
    "name": "Hotel Das Central",
@@ -8946,6 +9006,18 @@
    "ranking": null,
    "awards": [],
    "url": "https://www.tripadvisor.co.uk/Hotel_Review-g33045-d809655-Reviews-El_Encanto-Santa_Barbara_California.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "el-llorenc-parc-de-la-mar": {
+   "locationId": 15645101,
+   "name": "EL LLORENC PARC DE LA MAR",
+   "rating": 4.9,
+   "reviewCount": 430,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g187463-d15645101-Reviews-El_Llorenc_Parc_de_la_Mar-Palma_de_Mallorca_Majorca_Balearic_Islands.html",
    "status": "OPEN",
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
@@ -15488,6 +15560,18 @@
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
   },
+  "hotel-otavalo": {
+   "locationId": 15656251,
+   "name": "HOTEL OTÁVALO",
+   "rating": 4.9,
+   "reviewCount": 93,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g303848-d15656251-Reviews-Hotel_Otavalo-Otavalo_Imbabura_Province.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "hotel-pacai": {
    "locationId": 13928074,
    "name": "Hotel Pacai",
@@ -18816,6 +18900,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "la-palma-capri-an-oetker-collection-hotel": {
+   "locationId": 235944,
+   "name": "Hotel La Palma, Oetker Hotels",
+   "rating": 4.6,
+   "reviewCount": 69,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g187783-d235944-Reviews-Hotel_La_Palma_Oetker_Hotels-Capri_Island_of_Capri_Province_of_Naples_Campania.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "la-palma-princess": {
    "locationId": 638034,
    "name": "La Palma Princess",
@@ -18905,6 +19001,30 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g187147-d497267-Reviews-La_Reserve_Paris__Hotel_and_Spa-Paris_Ile_de_France.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "la-reserve-ramatuelle-hotel-spa-and-villas": {
+   "locationId": 1485742,
+   "name": "LA RESERVE RAMATUELLE",
+   "rating": 4.7,
+   "reviewCount": 197,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g196678-d1485742-Reviews-La_Reserve_Ramatuelle-Ramatuelle_Var_Provence_Alpes_Cote_d_Azur.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "la-residence": {
+   "locationId": 469466,
+   "name": "LA RESIDENCE",
+   "rating": 4.9,
+   "reviewCount": 460,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g469391-d469466-Reviews-La_Residence-Franschhoek_Western_Cape.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "la-residence-phou-vao-luang-prabang": {
    "locationId": 505986,
@@ -37124,6 +37244,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "under-canvas-mount-rushmore": {
+   "locationId": 13400415,
+   "name": "Under Canvas Mount Rushmore",
+   "rating": 4.5,
+   "reviewCount": 551,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g60908-d13400415-Reviews-Under_Canvas_Mount_Rushmore-Keystone_South_Dakota.html",
+   "status": "OPEN",
+   "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "unico": {
    "locationId": 1218869,
    "name": "HOTEL UNICO MADRID",
@@ -39304,7 +39436,6 @@
   "21-nettleton-boutique-hotel": "2026-12-01",
   "45-park-lane-dorchester-collection": "2026-11-25",
   "7pines-resort-sardinia-part-of-destination": "2026-12-03",
-  "acro-suites": "2026-12-01",
   "ahama": "2026-12-01",
   "airelles-palladio-venezia": "2026-12-01",
   "airelles-venezia-a-virtuoso-preview-property": "2026-11-25",
@@ -39345,7 +39476,6 @@
   "be-jardin-escondido-by-coppola": "2026-12-01",
   "beaverbrook-town-house": "2026-12-01",
   "belvedere-hotel-kingston": "2026-12-01",
-  "bergblick": "2026-12-01",
   "biohotel-schwanen": "2026-12-03",
   "blackberry-mountain-tennessee": "2026-11-25",
   "blackbird-byron-bay": "2026-12-01",
@@ -39357,11 +39487,9 @@
   "boutique-hotel-puglia-paragon-700-boutique-hotel-spa": "2026-12-02",
   "boutique-hotel-restaurant-krone-regensberg": "2026-12-01",
   "boutiquehotel-amadeus": "2026-12-03",
-  "bowie-house-auberge-resorts-collection": "2026-12-03",
   "bratus-hotel": "2026-12-01",
   "bulgari-hotel-beijing": "2026-11-25",
   "camissa-house": "2026-12-03",
-  "canaves-oia-epitome": "2026-11-25",
   "cannua-lodge": "2026-11-25",
   "cap-menorca": "2026-12-01",
   "cape-fahn-hotel-koh-samui": "2026-12-01",
@@ -39397,7 +39525,6 @@
   "courtyard-by-marriott-chiang-mai": "2026-12-02",
   "coverley-villa-est-round-hill-hotel-and-villas": "2026-12-02",
   "dar-tantora-the-house-hotel": "2026-12-01",
-  "das-achental-resort": "2026-11-25",
   "dasposthotel": "2026-12-01",
   "de-plesman-hotel-the-hague": "2026-12-01",
   "denis-private-island-seychelles": "2026-12-01",
@@ -39409,7 +39536,6 @@
   "dvorets-trezini": "2026-12-02",
   "eagles-nest": "2026-12-01",
   "eclipse-at-half-moon-jamaica": "2026-11-25",
-  "el-llorenc-parc-de-la-mar": "2026-12-01",
   "el-portal": "2026-12-01",
   "el-questro-the-homestead": "2026-12-01",
   "elewana-the-manor-at-ngorongoro": "2026-11-29",
@@ -39481,7 +39607,6 @@
   "hotel-le-coucou": "2026-12-02",
   "hotel-le-toiny": "2026-12-02",
   "hotel-lou-pinet-saint-tropez": "2026-12-02",
-  "hotel-otavalo": "2026-12-01",
   "hotel-petit-bois": "2026-12-01",
   "hotel-restaurant-origines-par-adrien-descouls": "2026-12-01",
   "hotel-restaurant-spa-torkel": "2026-12-01",
@@ -39530,11 +39655,8 @@
   "la-dimora-hotel-spa": "2026-12-01",
   "la-maison-d-uzes": "2026-12-03",
   "la-nauve": "2026-12-03",
-  "la-palma-capri-an-oetker-collection-hotel": "2026-12-03",
   "la-posta-vecchia-hotel-ladispoli": "2026-12-03",
   "la-reserve-knokke-heist": "2026-12-01",
-  "la-reserve-ramatuelle-hotel-spa-and-villas": "2026-11-25",
-  "la-residence": "2026-12-03",
   "lagacio-hotel-mountain-residence": "2026-12-03",
   "landana": "2026-12-01",
   "le-chalet-dadrien": "2026-12-03",

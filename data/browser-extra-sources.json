@@ -213,6 +213,24 @@
    "checked": "2026-12-04"
   }
  ],
+ "andaz-pattaya-jomtien-beach-by-hyatt": [
+  {
+   "source": "Expedia",
+   "score": 9.6,
+   "scale": 10,
+   "reviews": 141,
+   "url": "https://www.expedia.co.uk/Pattaya-Hotels-Andaz-Pattaya-Jomtien-Beach.h84097348.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 348,
+   "url": "https://www.booking.com/hotel/th/andaz-pattaya-jomtien-beach.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
  "andaz-peninsula-papagayo": [
   {
    "source": "Booking.com",
@@ -1132,6 +1150,24 @@
    "scale": 10,
    "reviews": 252,
    "url": "https://www.booking.com/hotel/ag/cocos-all-inclusive.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
+ "conrad-punta-de-mita": [
+  {
+   "source": "Expedia",
+   "score": 9,
+   "scale": 10,
+   "reviews": 663,
+   "url": "https://www.expedia.co.uk/Punta-De-Mita-Hotels-Conrad-Punta-De-Mita.h40733092.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 8.9,
+   "scale": 10,
+   "reviews": 123,
+   "url": "https://www.booking.com/hotel/mx/conrad-playa-mita.en-gb.html",
    "checked": "2026-12-04"
   }
  ],
@@ -2446,6 +2482,43 @@
    "checked": "2026-12-04"
   }
  ],
+ "hotel-magnolia": [
+  {
+   "source": "The Telegraph",
+   "score": 9,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/south-america/chile/santiago/hotels/hotel-magnolia/",
+   "checked": "2026-12-04",
+   "byline": "Sarah Gordon",
+   "type": "critic"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.6,
+   "scale": 10,
+   "reviews": 373,
+   "url": "https://www.expedia.co.uk/Santiago-Hotels-Hotel-Magnolia.h15544814.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/hotel-magnolia",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.1,
+   "scale": 10,
+   "reviews": 985,
+   "url": "https://www.booking.com/hotel/cl/magnolia.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
  "hotel-motto-vienna": [
   {
    "source": "Booking.com",
@@ -3104,6 +3177,34 @@
    "scale": 10,
    "reviews": 439,
    "url": "https://www.booking.com/hotel/fr/les-bains-paris.en-gb.html",
+   "checked": "2026-12-04"
+  }
+ ],
+ "les-hortensias-du-lac-fontenille-collection": [
+  {
+   "source": "Expedia",
+   "score": 9.2,
+   "scale": 10,
+   "reviews": 32,
+   "url": "https://www.expedia.co.uk/Soorts-Hossegor-Hotels-Les-Hortensias-Du-Lac.h1165984.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "The Telegraph",
+   "score": 10,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/europe/france/aquitaine/hotels/les-hortensias-du-lac-hotel/",
+   "checked": "2026-12-04",
+   "byline": "Marti Buckley",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.2,
+   "scale": 10,
+   "reviews": 120,
+   "url": "https://www.booking.com/hotel/fr/les-hortensias-du-lac.en-gb.html",
    "checked": "2026-12-04"
   }
  ],
@@ -5253,6 +5354,34 @@
    "checked": "2026-12-04"
   }
  ],
+ "trump-turnberry": [
+  {
+   "source": "Expedia",
+   "score": 9.2,
+   "scale": 10,
+   "reviews": 359,
+   "url": "https://www.expedia.co.uk/Girvan-Hotels-Trump-Turnberry.h570975.Hotel-Information",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.1,
+   "scale": 10,
+   "reviews": 468,
+   "url": "https://www.booking.com/hotel/gb/trump-turnberry-resort.en-gb.html",
+   "checked": "2026-12-04"
+  },
+  {
+   "source": "The Telegraph",
+   "score": 8,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/europe/united-kingdom/scotland/ayrshire/hotels/trump-turnberry-hotel/",
+   "checked": "2026-12-04",
+   "byline": "Mike MacEacheran",
+   "type": "critic"
+  }
+ ],
  "tsuruko": [
   {
    "source": "Expedia",
@@ -5343,6 +5472,27 @@
    "reviews": 235,
    "url": "https://www.booking.com/hotel/it/grandhotelvillaigieapalermo.en-gb.html",
    "checked": "2026-12-04"
+  }
+ ],
+ "villa-rene-lalique": [
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/wingen-sur-moder/villa-rene-lalique",
+   "checked": "2026-12-04",
+   "type": "critic"
+  },
+  {
+   "source": "The Telegraph",
+   "score": 8,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/europe/france/alsace/hotels/villa-rene-lalique-hotel/",
+   "checked": "2026-12-04",
+   "byline": "Laura Ivill",
+   "type": "critic"
   }
  ],
  "vivood-landscape-hotel-spa": [
