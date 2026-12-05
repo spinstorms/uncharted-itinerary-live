@@ -1707,6 +1707,19 @@
 "pt-BR": "jun",
 "zh-Hans": "6月"
 },
+"Key takeaways": {
+"ar": "أهم النقاط",
+"de": "Das Wichtigste",
+"es": "Lo más importante",
+"fa": "نکات کلیدی",
+"fr": "À retenir",
+"id": "Poin penting",
+"it": "Punti chiave",
+"ja": "ポイント",
+"ko": "핵심 요약",
+"pt-BR": "Principais pontos",
+"zh-Hans": "要点"
+},
 "LIVE + ESTIMATED TRIP BUDGET (GBP)": {
 "ar": "ميزانية الرحلة المباشرة + التقديرية (GBP)",
 "de": "LIVE- + GESCHÄTZTES REISEBUDGET (GBP)",
@@ -1819,6 +1832,19 @@
 "ko": "5월",
 "pt-BR": "mai",
 "zh-Hans": "5月"
+},
+"Missing Hotel": {
+"ar": "فندق مفقود؟",
+"de": "Hotel fehlt?",
+"es": "¿Falta un hotel?",
+"fa": "هتلی جا افتاده؟",
+"fr": "Un hôtel manque ?",
+"id": "Hotel tidak ada?",
+"it": "Manca un hotel?",
+"ja": "ホテルが見つからない?",
+"ko": "빠진 호텔이 있나요?",
+"pt-BR": "Falta um hotel?",
+"zh-Hans": "缺少酒店?"
 },
 "More details & sources": {
 "ar": "مزيد من التفاصيل والمصادر",
@@ -3843,6 +3869,19 @@
 "ko": "{0}/{1} (리뷰 {2}개)",
 "pt-BR": "{0}/{1} de {2} avaliações",
 "zh-Hans": "{0}/{1},来自 {2} 条评价"
+},
+"{0}/{1} from {2} reviews, combined by number of reviews": {
+"ar": "{0}/{1} من {2} مراجعة، مرجّحة حسب عدد المراجعات",
+"de": "{0}/{1} aus {2} Bewertungen, nach Anzahl gewichtet",
+"es": "{0}/{1} de {2} reseñas, ponderadas según el número de reseñas",
+"fa": "{0}/{1} از {2} نظر، وزن‌دهی بر اساس تعداد نظرات",
+"fr": "{0}/{1} sur {2} avis, pondérés par nombre d'avis",
+"id": "{0}/{1} dari {2} ulasan, dibobot menurut jumlah ulasan",
+"it": "{0}/{1} da {2} recensioni, ponderate per numero di recensioni",
+"ja": "{0}/{1}(レビュー{2}件、件数で加重)",
+"ko": "{0}/{1} (리뷰 {2}개, 리뷰 수로 가중)",
+"pt-BR": "{0}/{1} de {2} avaliações, ponderadas pelo número de avaliações",
+"zh-Hans": "{0}/{1},来自 {2} 条评价,按评价数量加权"
 },
 "{0}nd of {1}": {
 "ar": "المرتبة {0} من {1}",
