@@ -20278,18 +20278,6 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
-  "katikies-santorini-gea-house": {
-   "locationId": 231226,
-   "name": "KATIKIES SANTORINI",
-   "rating": 4.8,
-   "reviewCount": 1527,
-   "ranking": null,
-   "awards": [],
-   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g482941-d231226-Reviews-Katikies_Santorini-Oia_Santorini_Cyclades_South_Aegean.html",
-   "status": "OPEN",
-   "fetched": "2026-12-04",
-   "source": "browser (Tripadvisor listing via Google result)"
-  },
   "keemala-phuket": {
    "locationId": 7856400,
    "name": "Keemala",
@@ -44351,7 +44339,8 @@
   "villa-korta-katarina-winery": "2026-12-01",
   "yanbai-villa-beijing": "2026-12-01",
   "youonejae": "2026-12-01",
-  "kimpton-era-midtown-new-york": "2026-12-05"
+  "kimpton-era-midtown-new-york": "2026-12-05",
+  "katikies-santorini-gea-house": "2026-12-05"
  },
  "updated": "2026-12-03"
 }
