@@ -4,12 +4,6 @@
 
 A summary for the next agent. Read this first; only open the files it points to.
 
-> ## ⏸ TRANSLATION SESSION: PLEASE PAUSE AFTER YOUR NEXT BATCH (Oliver, 5 Dec 16:03)
-> Oliver asked: finish the batch you are on, commit it, then stop committing until this note is removed. The app session
-> is putting the new hotel page layout into `scripts/build_stayodds_site.py` (guest scores first, StayOdds Gap on the photo,
-> Key takeaways, one More menu). English strings are kept where possible; when this note is gone, re-run your coverage
-> check and patterns over the new pages.
-
 
 
 > ## ⚠️ VERY IMPORTANT: MUST DO IN THE NEXT APP BUILD (Oliver asked more than once; missed in 1.2.0)
