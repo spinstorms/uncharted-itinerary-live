@@ -2008,7 +2008,7 @@ function renderLeaderboard() {
             </div>
             <div class="short-info">
               <h3 class="short-title">${escapeHtml(sh.title)}</h3>
-              <div class="short-date">${escapeHtml(sh.hotelName.split(",")[0])} &bull; ${escapeHtml(sh.viewsText || "Short")}</div>
+              <div class="short-date">${escapeHtml(sh.hotelName.split(",")[0])} &bull; Short</div>
             </div>
           </a>
         `
