@@ -10,6 +10,7 @@ on:
       - "data/stayodds-*.json"
       - "data/price-snapshots.json"
       - "data/i18n-cache/**"
+      - "data/i18n-manual/**"
       - "data/hotel-gallery.json"
       - "data/family-hotels.json"
       - "data/bad-photos.json"

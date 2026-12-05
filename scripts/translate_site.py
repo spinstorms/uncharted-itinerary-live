@@ -272,9 +272,14 @@ def translate(dist: Path, langs: list[str], budget_s: int) -> None:
         print(f"Site wording only: {len(wanted)} strings", flush=True)
     deadline = time.time() + budget_s
     print(f"{len(pages)} pages, {len(wanted)} unique strings, {sum(map(len, wanted)):,} characters", flush=True)
+    import i18n_manual as manual
+    quotes = manual.guest_quotes()
+    qpre = {q[:50] for q in quotes}
+    # guest review quotes stay in the guest's own words (Oliver, 5 Dec 2026)
+    wanted = [s for s in wanted if not manual.is_guest_quote(s, quotes, qpre)]
     for lang in langs:
         cache = load_cache(lang)
-        todo = [s for s in wanted if s not in cache]
+        todo = [s for s in wanted if s not in cache and manual.translate(lang, s, cache) is None]
         print(f"[{lang}] {len(cache):,} cached, {len(todo):,} to translate", flush=True)
         batches, cur, size = [], [], 0
         for s in todo:
@@ -317,8 +322,22 @@ def shards(dist: Path) -> None:
     pages = collect(dist)
     counts = Counter(s for strs in pages.values() for s in strs)
     common_keys = {s for s, n in counts.items() if n >= COMMON_MIN_PAGES} | ui_strings()
+    import i18n_manual as manual
+    quotes = manual.guest_quotes()
+    qpre = {q[:50] for q in quotes}
+    every = set(counts) | ui_strings()
     for lang in LANGS:
-        cache = load_cache(lang)
+        gem = load_cache(lang)
+        cache = dict(gem)
+        added = 0
+        for s in every:
+            if manual.is_guest_quote(s, quotes, qpre):
+                continue
+            t = manual.translate(lang, s, gem)
+            if t is not None and t != s and cache.get(s) != t:
+                cache[s] = t
+                added += 1
+        print(f"[{lang}] hand-written translations: {added:,}")
         if not cache:
             continue
         out = dist / "assets" / "i18n" / lang
@@ -337,11 +356,34 @@ def shards(dist: Path) -> None:
         except Exception:
             hotels = []
         app = {}
+
+        def put(v: str) -> None:
+            v = norm(v)
+            if not v or v in app or manual.is_guest_quote(v, quotes, qpre):
+                return
+            t = cache.get(v) or manual.translate(lang, v, gem)
+            if t and t != v:
+                app[v] = t
+            for sep in (" • ", " · "):
+                if sep in v:
+                    for part in v.split(sep):
+                        put(part)
+
+        def walk(o, key=""):
+            if isinstance(o, dict):
+                for k2, v2 in o.items():
+                    if k2 in ("guestQuotes", "id", "thumbnail", "bookingUrl", "url", "sourceUrl", "googlePlaceId",
+                              "nuiteeHotelId", "videoId", "photoCredit", "name", "brand"):
+                        continue
+                    walk(v2, k2)
+            elif isinstance(o, list):
+                for v2 in o:
+                    walk(v2, key)
+            elif isinstance(o, str) and re.search(r"[A-Za-z]{2}", o) and not o.startswith("http") and len(o) <= MAX_LEN:
+                put(o)
+
         for h in hotels:
-            for k in ("verdict", "standout", "watchOut", "whereWeDiffer", "location", "priceRange"):
-                v = norm(str(h.get(k) or ""))
-                if v and v in cache:
-                    app[v] = cache[v]
+            walk(h)
         (out / "hotels.json").write_text(json.dumps(app, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
         print(f"[{lang}] common {len(common):,} strings, {n} page files, app {len(app):,}")
 

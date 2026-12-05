@@ -763,3 +763,25 @@ Oliver's rule: check renames on official sites and apply them. Only ask him if n
 4. New /destinations/ index (`write_destinations_index` in `scripts/build_collections.py`; matching logic shared via `destination_matches()` in `build_stayodds_site.py`). Each card uses the destination's top-scoring hotel photo. Added to the sitemap.
 5. /insights/ brand rail: labels wrap to two lines instead of being cut off ("Four Seasons", "Ritz-Carlton", "Mandarin Oriental").
 6. Footer "The App" link → /app/ was checked and is present on stayodds.com.
+
+## Translations (manual, Dec 2026) — running log
+Oliver (5 Dec 11:40): translate every box, button and our own write-ups/summaries into all 11 languages, by Claude
+directly (no Gemini spend, no Supabase). **Guest review quotes stay in the guest's own words** (also YouTube titles,
+creator/channel names, hotel and brand names). Work continues on reminders until done. Check it in the browser and
+make sure the app gets it too.
+
+How it works
+- `scripts/i18n_manual.py` + `data/i18n-manual/`: `templates.json` (number patterns like "{0} reviews · {1} km away",
+  plus `@` sentence rules), `vocab.json` (months, traveller types, countries/cities, languages), `<lang>.json`
+  (exact phrases: summaries, write-ups). `translate_site.py --shards` merges these over the Gemini cache; the
+  Gemini job now skips guest quotes and anything already covered. Publishing triggers on `data/i18n-manual/**`.
+- App hotel text: `assets/i18n/<lang>/hotels.json` now holds every hotel text field (not quotes), split on " • ".
+
+Status
+- [x] 5 Dec 12:30 — pattern layer: ~84,000 hotel-page strings per language now translated for it, ar, ja, id, fa,
+  zh-Hans, ko (counts, distances, prices, ranks, score breakdowns, medians, "better-rated options", water, dates,
+  traveller types, video labels, SEO titles).
+- [ ] App: every Text now goes through `tr()` (stayscore-app `lib/TText.tsx`, imported instead of RN Text in 61
+  files); ~1,780 app phrases still to add to `lib/i18n-dict.json` for all 11 languages, then OTA.
+- [ ] Summaries/write-ups: ~9,800 phrases per language into `data/i18n-manual/<lang>.json` (it, ar, ja, id, fa,
+  zh-Hans, ko). Coverage check: build the site, then `python3 /tmp/cov.py <lang>` (script in this log's commit msg).

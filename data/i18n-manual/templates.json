@@ -1,0 +1,1172 @@
+{
+"{0} reviews": {
+"it": "{0} recensioni",
+"ar": "{0} مراجعة",
+"ja": "レビュー{0}件",
+"id": "{0} ulasan",
+"fa": "{0} نظر",
+"zh-Hans": "{0} 条评价",
+"ko": "리뷰 {0}개"
+},
+"{0} review": {
+"it": "{0} recensione",
+"ar": "{0} مراجعة",
+"ja": "レビュー{0}件",
+"id": "{0} ulasan",
+"fa": "{0} نظر",
+"zh-Hans": "{0} 条评价",
+"ko": "리뷰 {0}개"
+},
+"{0} km away": {
+"it": "a {0} km",
+"ar": "على بعد {0} كم",
+"ja": "{0} km先",
+"id": "{0} km jauhnya",
+"fa": "{0} کیلومتر فاصله",
+"zh-Hans": "距离 {0} 公里",
+"ko": "{0}km 거리"
+},
+"from £{0}": {
+"it": "da £{0}",
+"ar": "من £{0}",
+"ja": "£{0}〜",
+"id": "mulai £{0}",
+"fa": "از £{0}",
+"zh-Hans": "£{0} 起",
+"ko": "£{0}부터"
+},
+"From £{0}": {
+"it": "Da £{0}",
+"ar": "من £{0}",
+"ja": "£{0}〜",
+"id": "Mulai £{0}",
+"fa": "از £{0}",
+"zh-Hans": "£{0} 起",
+"ko": "£{0}부터"
+},
+"From £{0}/nt": {
+"it": "Da £{0}/notte",
+"ar": "من £{0}/ليلة",
+"ja": "£{0}〜/泊",
+"id": "Mulai £{0}/malam",
+"fa": "از £{0}/شب",
+"zh-Hans": "£{0} 起/晚",
+"ko": "1박 £{0}부터"
+},
+"under £{0}": {
+"it": "meno di £{0}",
+"ar": "أقل من £{0}",
+"ja": "£{0}未満",
+"id": "di bawah £{0}",
+"fa": "کمتر از £{0}",
+"zh-Hans": "低于 £{0}",
+"ko": "£{0} 미만"
+},
+"£{0}+/night": {
+"it": "£{0}+/notte",
+"ar": "£{0}+/ليلة",
+"ja": "£{0}+/泊",
+"id": "£{0}+/malam",
+"fa": "£{0}+/شب",
+"zh-Hans": "£{0}+/晚",
+"ko": "1박 £{0}+"
+},
+"£{0}–£{1}/night": {
+"it": "£{0}–£{1}/notte",
+"ar": "£{0}–£{1}/ليلة",
+"ja": "£{0}–£{1}/泊",
+"id": "£{0}–£{1}/malam",
+"fa": "£{0}–£{1}/شب",
+"zh-Hans": "£{0}–£{1}/晚",
+"ko": "1박 £{0}–£{1}"
+},
+"£{0}+/night (All-Inclusive)": {
+"it": "£{0}+/notte (all inclusive)",
+"ar": "£{0}+/ليلة (شامل كليًا)",
+"ja": "£{0}+/泊（オールインクルーシブ）",
+"id": "£{0}+/malam (all-inclusive)",
+"fa": "£{0}+/شب (همه‌چیز شامل)",
+"zh-Hans": "£{0}+/晚（全包）",
+"ko": "1박 £{0}+ (올인클루시브)"
+},
+"£{0}–£{1}/night (All-Inclusive)": {
+"it": "£{0}–£{1}/notte (all inclusive)",
+"ar": "£{0}–£{1}/ليلة (شامل كليًا)",
+"ja": "£{0}–£{1}/泊（オールインクルーシブ）",
+"id": "£{0}–£{1}/malam (all-inclusive)",
+"fa": "£{0}–£{1}/شب (همه‌چیز شامل)",
+"zh-Hans": "£{0}–£{1}/晚（全包）",
+"ko": "1박 £{0}–£{1} (올인클루시브)"
+},
+"{0}th of {1}": {
+"it": "{0}º su {1}",
+"ar": "المرتبة {0} من {1}",
+"ja": "{1}軒中{0}位",
+"id": "peringkat {0} dari {1}",
+"fa": "رتبه {0} از {1}",
+"zh-Hans": "{1} 家中第 {0}",
+"ko": "{1}곳 중 {0}위"
+},
+"{0}st of {1}": {
+"it": "{0}º su {1}",
+"ar": "المرتبة {0} من {1}",
+"ja": "{1}軒中{0}位",
+"id": "peringkat {0} dari {1}",
+"fa": "رتبه {0} از {1}",
+"zh-Hans": "{1} 家中第 {0}",
+"ko": "{1}곳 중 {0}위"
+},
+"{0}nd of {1}": {
+"it": "{0}º su {1}",
+"ar": "المرتبة {0} من {1}",
+"ja": "{1}軒中{0}位",
+"id": "peringkat {0} dari {1}",
+"fa": "رتبه {0} از {1}",
+"zh-Hans": "{1} 家中第 {0}",
+"ko": "{1}곳 중 {0}위"
+},
+"{0}rd of {1}": {
+"it": "{0}º su {1}",
+"ar": "المرتبة {0} من {1}",
+"ja": "{1}軒中{0}位",
+"id": "peringkat {0} dari {1}",
+"fa": "رتبه {0} از {1}",
+"zh-Hans": "{1} 家中第 {0}",
+"ko": "{1}곳 중 {0}위"
+},
+"#{0} of {1}": {
+"it": "n. {0} su {1}",
+"ar": "رقم {0} من {1}",
+"ja": "{1}軒中{0}位",
+"id": "#{0} dari {1}",
+"fa": "رتبه {0} از {1}",
+"zh-Hans": "{1} 家中第 {0}",
+"ko": "{1}곳 중 {0}위"
+},
+"{0} guests": {
+"it": "{0} ospiti",
+"ar": "{0} ضيف",
+"ja": "ゲスト{0}人",
+"id": "{0} tamu",
+"fa": "{0} مهمان",
+"zh-Hans": "{0} 位住客",
+"ko": "투숙객 {0}명"
+},
+"from {0} reviews, combined by number of reviews": {
+"it": "da {0} recensioni, combinate in base al numero di recensioni",
+"ar": "من {0} مراجعة، مجمّعة حسب عدد المراجعات",
+"ja": "レビュー{0}件から、件数で重み付けして統合",
+"id": "dari {0} ulasan, digabung sesuai jumlah ulasan",
+"fa": "از {0} نظر، ترکیب‌شده بر اساس تعداد نظرها",
+"zh-Hans": "基于 {0} 条评价，按评价数量加权合并",
+"ko": "리뷰 {0}개 기준, 리뷰 수에 따라 합산"
+},
+"from {0} reviews": {
+"it": "da {0} recensioni",
+"ar": "من {0} مراجعة",
+"ja": "レビュー{0}件より",
+"id": "dari {0} ulasan",
+"fa": "از {0} نظر",
+"zh-Hans": "基于 {0} 条评价",
+"ko": "리뷰 {0}개 기준"
+},
+"Built from {0} guest reviews.": {
+"it": "Basato su {0} recensioni degli ospiti.",
+"ar": "مبني على {0} مراجعة من الضيوف.",
+"ja": "ゲストのレビュー{0}件に基づきます。",
+"id": "Berdasarkan {0} ulasan tamu.",
+"fa": "بر پایه {0} نظر مهمانان.",
+"zh-Hans": "基于 {0} 条住客评价。",
+"ko": "투숙객 리뷰 {0}개를 바탕으로 합니다."
+},
+"No published critic score yet.": {
+"it": "Ancora nessun punteggio pubblicato dalla critica.",
+"ar": "لا توجد درجة منشورة من النقاد بعد.",
+"ja": "批評家による公表スコアはまだありません。",
+"id": "Belum ada skor kritikus yang diterbitkan.",
+"fa": "هنوز امتیازی از منتقدان منتشر نشده است.",
+"zh-Hans": "暂无已发布的评论家评分。",
+"ko": "아직 공개된 평론가 점수가 없습니다."
+},
+"We haven't stayed yet.": {
+"it": "Non ci abbiamo ancora soggiornato.",
+"ar": "لم نقم بالإقامة فيه بعد.",
+"ja": "私たちはまだ宿泊していません。",
+"id": "Kami belum menginap di sini.",
+"fa": "ما هنوز آنجا اقامت نکرده‌ایم.",
+"zh-Hans": "我们尚未入住。",
+"ko": "저희는 아직 묵어보지 않았습니다."
+},
+"Built from {0} guest reviews ({1}%) and {2} published critic ({3}%).": {
+"it": "Basato su {0} recensioni degli ospiti ({1}%) e {2} critica pubblicata ({3}%).",
+"ar": "مبني على {0} مراجعة من الضيوف ({1}%) و{2} تقييم منشور من النقاد ({3}%).",
+"ja": "ゲストのレビュー{0}件（{1}%）と公表された批評{2}件（{3}%）に基づきます。",
+"id": "Berdasarkan {0} ulasan tamu ({1}%) dan {2} kritikus yang diterbitkan ({3}%).",
+"fa": "بر پایه {0} نظر مهمانان ({1}%) و {2} نقد منتشرشده ({3}%).",
+"zh-Hans": "基于 {0} 条住客评价（{1}%）和 {2} 份已发布的评论（{3}%）。",
+"ko": "투숙객 리뷰 {0}개({1}%)와 공개된 평론 {2}개({3}%)를 바탕으로 합니다."
+},
+"Built from {0} guest reviews ({1}%) and {2} published critics ({3}%).": {
+"it": "Basato su {0} recensioni degli ospiti ({1}%) e {2} critiche pubblicate ({3}%).",
+"ar": "مبني على {0} مراجعة من الضيوف ({1}%) و{2} تقييمات منشورة من النقاد ({3}%).",
+"ja": "ゲストのレビュー{0}件（{1}%）と公表された批評{2}件（{3}%）に基づきます。",
+"id": "Berdasarkan {0} ulasan tamu ({1}%) dan {2} kritikus yang diterbitkan ({3}%).",
+"fa": "بر پایه {0} نظر مهمانان ({1}%) و {2} نقد منتشرشده ({3}%).",
+"zh-Hans": "基于 {0} 条住客评价（{1}%）和 {2} 份已发布的评论（{3}%）。",
+"ko": "투숙객 리뷰 {0}개({1}%)와 공개된 평론 {2}개({3}%)를 바탕으로 합니다."
+},
+"Built from our filmed stay ({0}%) and {1} guest reviews ({2}%).": {
+"it": "Basato sul nostro soggiorno filmato ({0}%) e su {1} recensioni degli ospiti ({2}%).",
+"ar": "مبني على إقامتنا المصوّرة ({0}%) و{1} مراجعة من الضيوف ({2}%).",
+"ja": "撮影した私たちの宿泊（{0}%）とゲストのレビュー{1}件（{2}%）に基づきます。",
+"id": "Berdasarkan menginap kami yang difilmkan ({0}%) dan {1} ulasan tamu ({2}%).",
+"fa": "بر پایه اقامت فیلم‌برداری‌شده ما ({0}%) و {1} نظر مهمانان ({2}%).",
+"zh-Hans": "基于我们拍摄的入住体验（{0}%）和 {1} 条住客评价（{2}%）。",
+"ko": "저희가 촬영한 숙박({0}%)과 투숙객 리뷰 {1}개({2}%)를 바탕으로 합니다."
+},
+"Built from our filmed stay ({0}%) and {1} guest reviews plus {2} critic ({3}%).": {
+"it": "Basato sul nostro soggiorno filmato ({0}%), su {1} recensioni degli ospiti e {2} critica ({3}%).",
+"ar": "مبني على إقامتنا المصوّرة ({0}%) و{1} مراجعة من الضيوف إضافة إلى {2} تقييم من النقاد ({3}%).",
+"ja": "撮影した私たちの宿泊（{0}%）、ゲストのレビュー{1}件と批評{2}件（{3}%）に基づきます。",
+"id": "Berdasarkan menginap kami yang difilmkan ({0}%) dan {1} ulasan tamu plus {2} kritikus ({3}%).",
+"fa": "بر پایه اقامت فیلم‌برداری‌شده ما ({0}%) و {1} نظر مهمانان به‌علاوه {2} نقد ({3}%).",
+"zh-Hans": "基于我们拍摄的入住体验（{0}%）、{1} 条住客评价及 {2} 份评论（{3}%）。",
+"ko": "저희가 촬영한 숙박({0}%), 투숙객 리뷰 {1}개와 평론 {2}개({3}%)를 바탕으로 합니다."
+},
+"Built from our filmed stay ({0}%) and {1} guest reviews plus {2} critics ({3}%).": {
+"it": "Basato sul nostro soggiorno filmato ({0}%), su {1} recensioni degli ospiti e {2} critiche ({3}%).",
+"ar": "مبني على إقامتنا المصوّرة ({0}%) و{1} مراجعة من الضيوف إضافة إلى {2} تقييمات من النقاد ({3}%).",
+"ja": "撮影した私たちの宿泊（{0}%）、ゲストのレビュー{1}件と批評{2}件（{3}%）に基づきます。",
+"id": "Berdasarkan menginap kami yang difilmkan ({0}%) dan {1} ulasan tamu plus {2} kritikus ({3}%).",
+"fa": "بر پایه اقامت فیلم‌برداری‌شده ما ({0}%) و {1} نظر مهمانان به‌علاوه {2} نقد ({3}%).",
+"zh-Hans": "基于我们拍摄的入住体验（{0}%）、{1} 条住客评价及 {2} 份评论（{3}%）。",
+"ko": "저희가 촬영한 숙박({0}%), 투숙객 리뷰 {1}개와 평론 {2}개({3}%)를 바탕으로 합니다."
+},
+"Built from guest scores combined.": {
+"it": "Basato sui punteggi degli ospiti combinati.",
+"ar": "مبني على درجات الضيوف مجتمعة.",
+"ja": "ゲストのスコアを統合して算出しています。",
+"id": "Berdasarkan gabungan skor tamu.",
+"fa": "بر پایه امتیازهای ترکیبی مهمانان.",
+"zh-Hans": "基于综合住客评分。",
+"ko": "투숙객 점수를 합산해 산출합니다."
+},
+"Guests rate it {0} from {1} reviews.": {
+"it": "Gli ospiti gli danno {0} su {1} recensioni.",
+"ar": "يقيّمه الضيوف {0} من {1} مراجعة.",
+"ja": "ゲストの評価は{0}（レビュー{1}件）。",
+"id": "Tamu menilainya {0} dari {1} ulasan.",
+"fa": "مهمانان به آن {0} داده‌اند (از {1} نظر).",
+"zh-Hans": "住客评分 {0}（基于 {1} 条评价）。",
+"ko": "투숙객 평점 {0} (리뷰 {1}개)."
+},
+"{0} critic": {
+"it": "{0} critica",
+"ar": "{0} ناقد",
+"ja": "批評{0}件",
+"id": "{0} kritikus",
+"fa": "{0} منتقد",
+"zh-Hans": "{0} 份评论",
+"ko": "평론 {0}개"
+},
+"{0} critics": {
+"it": "{0} critiche",
+"ar": "{0} نقاد",
+"ja": "批評{0}件",
+"id": "{0} kritikus",
+"fa": "{0} منتقد",
+"zh-Hans": "{0} 份评论",
+"ko": "평론 {0}개"
+},
+"Verified booking guest review": {
+"it": "Recensione di un ospite con prenotazione verificata",
+"ar": "مراجعة من ضيف بحجز موثّق",
+"ja": "予約確認済みゲストのレビュー",
+"id": "Ulasan tamu dengan pemesanan terverifikasi",
+"fa": "نظر مهمان با رزرو تأییدشده",
+"zh-Hans": "已验证预订的住客评价",
+"ko": "예약 인증 투숙객 리뷰"
+},
+"Tripadvisor review": {
+"it": "Recensione Tripadvisor",
+"ar": "مراجعة على Tripadvisor",
+"ja": "Tripadvisorのレビュー",
+"id": "Ulasan Tripadvisor",
+"fa": "نظر در Tripadvisor",
+"zh-Hans": "Tripadvisor 评价",
+"ko": "Tripadvisor 리뷰"
+},
+"Check live prices": {
+"it": "Vedi i prezzi in tempo reale",
+"ar": "تحقق من الأسعار المباشرة",
+"ja": "最新料金を確認",
+"id": "Cek harga terkini",
+"fa": "بررسی قیمت‌های لحظه‌ای",
+"zh-Hans": "查看实时价格",
+"ko": "실시간 가격 확인"
+},
+"Check prices": {
+"it": "Vedi i prezzi",
+"ar": "تحقق من الأسعار",
+"ja": "料金を確認",
+"id": "Cek harga",
+"fa": "بررسی قیمت‌ها",
+"zh-Hans": "查看价格",
+"ko": "가격 확인"
+},
+"{0} guest report": {
+"it": "{0} segnalazione di ospiti",
+"ar": "{0} بلاغ من الضيوف",
+"ja": "ゲスト報告{0}件",
+"id": "{0} laporan tamu",
+"fa": "{0} گزارش مهمان",
+"zh-Hans": "{0} 条住客反馈",
+"ko": "투숙객 제보 {0}건"
+},
+"{0} guest reports": {
+"it": "{0} segnalazioni di ospiti",
+"ar": "{0} بلاغات من الضيوف",
+"ja": "ゲスト報告{0}件",
+"id": "{0} laporan tamu",
+"fa": "{0} گزارش مهمان",
+"zh-Hans": "{0} 条住客反馈",
+"ko": "투숙객 제보 {0}건"
+},
+"{0}% Guest Reviews ({1}/{2} → {3}%)": {
+"it": "{0}% recensioni degli ospiti ({1}/{2} → {3}%)",
+"ar": "{0}% مراجعات الضيوف ({1}/{2} ← {3}%)",
+"ja": "{0}% ゲストのレビュー（{1}/{2} → {3}%）",
+"id": "{0}% ulasan tamu ({1}/{2} → {3}%)",
+"fa": "{0}% نظر مهمانان ({1}/{2} ← {3}%)",
+"zh-Hans": "{0}% 住客评价（{1}/{2} → {3}%）",
+"ko": "{0}% 투숙객 리뷰 ({1}/{2} → {3}%)"
+},
+"{0}% StayOdds": {
+"it": "{0}% StayOdds",
+"ar": "{0}% StayOdds",
+"ja": "{0}% StayOdds",
+"id": "{0}% StayOdds",
+"fa": "{0}% StayOdds",
+"zh-Hans": "{0}% StayOdds",
+"ko": "{0}% StayOdds"
+},
+"{0}% Published Critics ({1}%)": {
+"it": "{0}% critica pubblicata ({1}%)",
+"ar": "{0}% النقاد المنشورة ({1}%)",
+"ja": "{0}% 公表された批評（{1}%）",
+"id": "{0}% kritikus terbitan ({1}%)",
+"fa": "{0}% نقدهای منتشرشده ({1}%)",
+"zh-Hans": "{0}% 已发布的评论（{1}%）",
+"ko": "{0}% 공개된 평론 ({1}%)"
+},
+"{0}% My Stay ({1}/{2} → {3}%)": {
+"it": "{0}% il mio soggiorno ({1}/{2} → {3}%)",
+"ar": "{0}% إقامتي ({1}/{2} ← {3}%)",
+"ja": "{0}% 私の宿泊（{1}/{2} → {3}%）",
+"id": "{0}% menginap saya ({1}/{2} → {3}%)",
+"fa": "{0}% اقامت من ({1}/{2} ← {3}%)",
+"zh-Hans": "{0}% 我的入住（{1}/{2} → {3}%）",
+"ko": "{0}% 나의 숙박 ({1}/{2} → {3}%)"
+},
+"{0}% Uncharted Stay ({1} / {2})": {
+"it": "{0}% soggiorno Uncharted ({1} / {2})",
+"ar": "{0}% إقامة Uncharted ({1} / {2})",
+"ja": "{0}% Uncharted の宿泊（{1} / {2}）",
+"id": "{0}% menginap Uncharted ({1} / {2})",
+"fa": "{0}% اقامت Uncharted ({1} / {2})",
+"zh-Hans": "{0}% Uncharted 入住（{1} / {2}）",
+"ko": "{0}% Uncharted 숙박 ({1} / {2})"
+},
+"{0}% Consensus ({1}%)": {
+"it": "{0}% consenso ({1}%)",
+"ar": "{0}% الإجماع ({1}%)",
+"ja": "{0}% 総合評価（{1}%）",
+"id": "{0}% konsensus ({1}%)",
+"fa": "{0}% اجماع ({1}%)",
+"zh-Hans": "{0}% 综合评价（{1}%）",
+"ko": "{0}% 종합 평가 ({1}%)"
+},
+"No. {0} in the World ({1})": {
+"it": "N. {0} al mondo ({1})",
+"ar": "رقم {0} في العالم ({1})",
+"ja": "世界第{0}位（{1}）",
+"id": "No. {0} di dunia ({1})",
+"fa": "رتبه {0} در جهان ({1})",
+"zh-Hans": "全球第 {0}（{1}）",
+"ko": "세계 {0}위 ({1})"
+},
+"No. {0} in the World ({1}) +{2}": {
+"it": "N. {0} al mondo ({1}) +{2}",
+"ar": "رقم {0} في العالم ({1}) +{2}",
+"ja": "世界第{0}位（{1}）+{2}",
+"id": "No. {0} di dunia ({1}) +{2}",
+"fa": "رتبه {0} در جهان ({1}) +{2}",
+"zh-Hans": "全球第 {0}（{1}）+{2}",
+"ko": "세계 {0}위 ({1}) +{2}"
+},
+"No. {0} Hotel in the World ({1})": {
+"it": "N. {0} hotel al mondo ({1})",
+"ar": "الفندق رقم {0} في العالم ({1})",
+"ja": "世界第{0}位のホテル（{1}）",
+"id": "Hotel No. {0} di dunia ({1})",
+"fa": "هتل رتبه {0} در جهان ({1})",
+"zh-Hans": "全球第 {0} 酒店（{1}）",
+"ko": "세계 {0}위 호텔 ({1})"
+},
+"No. {0} Hotel in the World ({1}) +{2}": {
+"it": "N. {0} hotel al mondo ({1}) +{2}",
+"ar": "الفندق رقم {0} في العالم ({1}) +{2}",
+"ja": "世界第{0}位のホテル（{1}）+{2}",
+"id": "Hotel No. {0} di dunia ({1}) +{2}",
+"fa": "هتل رتبه {0} در جهان ({1}) +{2}",
+"zh-Hans": "全球第 {0} 酒店（{1}）+{2}",
+"ko": "세계 {0}위 호텔 ({1}) +{2}"
+},
+"No. {0} World's {1} Best": {
+"it": "N. {0} World's {1} Best",
+"ar": "رقم {0} في World's {1} Best",
+"ja": "World's {1} Best 第{0}位",
+"id": "No. {0} World's {1} Best",
+"fa": "رتبه {0} در World's {1} Best",
+"zh-Hans": "World's {1} Best 第 {0}",
+"ko": "World's {1} Best {0}위"
+},
+"{0}/{1} (Breakfast {2}/{3})": {
+"it": "{0}/{1} (colazione {2}/{3})",
+"ar": "{0}/{1} (الإفطار {2}/{3})",
+"ja": "{0}/{1}（朝食 {2}/{3}）",
+"id": "{0}/{1} (sarapan {2}/{3})",
+"fa": "{0}/{1} (صبحانه {2}/{3})",
+"zh-Hans": "{0}/{1}（早餐 {2}/{3}）",
+"ko": "{0}/{1} (조식 {2}/{3})"
+},
+"Verified Flip-Flop Traveller Score: {0}/{1}": {
+"it": "Punteggio verificato The Flip-Flop Traveller: {0}/{1}",
+"ar": "درجة The Flip-Flop Traveller الموثّقة: {0}/{1}",
+"ja": "The Flip-Flop Traveller 確認済みスコア：{0}/{1}",
+"id": "Skor terverifikasi The Flip-Flop Traveller: {0}/{1}",
+"fa": "امتیاز تأییدشده The Flip-Flop Traveller: {0}/{1}",
+"zh-Hans": "The Flip-Flop Traveller 已验证评分：{0}/{1}",
+"ko": "The Flip-Flop Traveller 인증 점수: {0}/{1}"
+},
+"Breakfast Score: {0}/{1}": {
+"it": "Punteggio colazione: {0}/{1}",
+"ar": "درجة الإفطار: {0}/{1}",
+"ja": "朝食スコア：{0}/{1}",
+"id": "Skor sarapan: {0}/{1}",
+"fa": "امتیاز صبحانه: {0}/{1}",
+"zh-Hans": "早餐评分：{0}/{1}",
+"ko": "조식 점수: {0}/{1}"
+},
+"Verdict: One of my absolute favorites": {
+"it": "Verdetto: uno dei miei preferiti in assoluto",
+"ar": "الحكم: من أكثر الفنادق المفضلة لدي على الإطلاق",
+"ja": "評価：私の大のお気に入りのひとつ",
+"id": "Penilaian: salah satu favorit saya",
+"fa": "نظر نهایی: یکی از محبوب‌ترین‌های من",
+"zh-Hans": "结论：我的最爱之一",
+"ko": "평가: 제가 가장 좋아하는 곳 중 하나"
+},
+"Verified Walker Hotel Index (Ryan Walker): {0}/{1} ({2}/{3}) — Ambiance {4}/{5} • Room {6}/{7} • Dining {8}/{9} • Service {10}/{11} • It-Factor {12}/{13}": {
+"it": "Walker Hotel Index verificato (Ryan Walker): {0}/{1} ({2}/{3}) — atmosfera {4}/{5} • camera {6}/{7} • ristorazione {8}/{9} • servizio {10}/{11} • fattore X {12}/{13}",
+"ar": "Walker Hotel Index الموثّق (Ryan Walker): {0}/{1} ({2}/{3}) — الأجواء {4}/{5} • الغرفة {6}/{7} • المطاعم {8}/{9} • الخدمة {10}/{11} • التميّز {12}/{13}",
+"ja": "Walker Hotel Index 確認済み（Ryan Walker）：{0}/{1}（{2}/{3}）— 雰囲気 {4}/{5} • 客室 {6}/{7} • 食事 {8}/{9} • サービス {10}/{11} • 特別感 {12}/{13}",
+"id": "Walker Hotel Index terverifikasi (Ryan Walker): {0}/{1} ({2}/{3}) — suasana {4}/{5} • kamar {6}/{7} • kuliner {8}/{9} • layanan {10}/{11} • daya tarik {12}/{13}",
+"fa": "Walker Hotel Index تأییدشده (Ryan Walker): {0}/{1} ({2}/{3}) — حال‌وهوا {4}/{5} • اتاق {6}/{7} • غذا {8}/{9} • خدمات {10}/{11} • جذابیت ویژه {12}/{13}",
+"zh-Hans": "Walker Hotel Index 已验证（Ryan Walker）：{0}/{1}（{2}/{3}）— 氛围 {4}/{5} • 客房 {6}/{7} • 餐饮 {8}/{9} • 服务 {10}/{11} • 独特魅力 {12}/{13}",
+"ko": "Walker Hotel Index 인증 (Ryan Walker): {0}/{1} ({2}/{3}) — 분위기 {4}/{5} • 객실 {6}/{7} • 다이닝 {8}/{9} • 서비스 {10}/{11} • 특별함 {12}/{13}"
+},
+"Verified Walker Hotel Index Score: {0}/{1} ({2}/{3}) — Ambiance {4}/{5} • Room {6}/{7} • Dining {8}/{9} • Service {10}/{11} • It-Factor {12}/{13}": {
+"it": "Punteggio verificato Walker Hotel Index: {0}/{1} ({2}/{3}) — atmosfera {4}/{5} • camera {6}/{7} • ristorazione {8}/{9} • servizio {10}/{11} • fattore X {12}/{13}",
+"ar": "درجة Walker Hotel Index الموثّقة: {0}/{1} ({2}/{3}) — الأجواء {4}/{5} • الغرفة {6}/{7} • المطاعم {8}/{9} • الخدمة {10}/{11} • التميّز {12}/{13}",
+"ja": "Walker Hotel Index 確認済みスコア：{0}/{1}（{2}/{3}）— 雰囲気 {4}/{5} • 客室 {6}/{7} • 食事 {8}/{9} • サービス {10}/{11} • 特別感 {12}/{13}",
+"id": "Skor terverifikasi Walker Hotel Index: {0}/{1} ({2}/{3}) — suasana {4}/{5} • kamar {6}/{7} • kuliner {8}/{9} • layanan {10}/{11} • daya tarik {12}/{13}",
+"fa": "امتیاز تأییدشده Walker Hotel Index: {0}/{1} ({2}/{3}) — حال‌وهوا {4}/{5} • اتاق {6}/{7} • غذا {8}/{9} • خدمات {10}/{11} • جذابیت ویژه {12}/{13}",
+"zh-Hans": "Walker Hotel Index 已验证评分：{0}/{1}（{2}/{3}）— 氛围 {4}/{5} • 客房 {6}/{7} • 餐饮 {8}/{9} • 服务 {10}/{11} • 独特魅力 {12}/{13}",
+"ko": "Walker Hotel Index 인증 점수: {0}/{1} ({2}/{3}) — 분위기 {4}/{5} • 객실 {6}/{7} • 다이닝 {8}/{9} • 서비스 {10}/{11} • 특별함 {12}/{13}"
+},
+"Walker Hotel Index: {0}/{1} (Ambiance {2}/{3} Room {4}/{5} Dining {6}/{7} Service {8}/{9} It-Factor {10}/{11}).": {
+"it": "Walker Hotel Index: {0}/{1} (atmosfera {2}/{3}, camera {4}/{5}, ristorazione {6}/{7}, servizio {8}/{9}, fattore X {10}/{11}).",
+"ar": "Walker Hotel Index: {0}/{1} (الأجواء {2}/{3}، الغرفة {4}/{5}، المطاعم {6}/{7}، الخدمة {8}/{9}، التميّز {10}/{11}).",
+"ja": "Walker Hotel Index：{0}/{1}（雰囲気 {2}/{3}、客室 {4}/{5}、食事 {6}/{7}、サービス {8}/{9}、特別感 {10}/{11}）。",
+"id": "Walker Hotel Index: {0}/{1} (suasana {2}/{3}, kamar {4}/{5}, kuliner {6}/{7}, layanan {8}/{9}, daya tarik {10}/{11}).",
+"fa": "Walker Hotel Index: {0}/{1} (حال‌وهوا {2}/{3}، اتاق {4}/{5}، غذا {6}/{7}، خدمات {8}/{9}، جذابیت ویژه {10}/{11}).",
+"zh-Hans": "Walker Hotel Index：{0}/{1}（氛围 {2}/{3}、客房 {4}/{5}、餐饮 {6}/{7}、服务 {8}/{9}、独特魅力 {10}/{11}）。",
+"ko": "Walker Hotel Index: {0}/{1} (분위기 {2}/{3}, 객실 {4}/{5}, 다이닝 {6}/{7}, 서비스 {8}/{9}, 특별함 {10}/{11})."
+},
+"Verified Nonstop Dan Score: {0}/{1} (Essentials /{2} + Experience /{3} + X-Factor /{4}).": {
+"it": "Punteggio verificato Nonstop Dan: {0}/{1} (essenziali /{2} + esperienza /{3} + fattore X /{4}).",
+"ar": "درجة Nonstop Dan الموثّقة: {0}/{1} (الأساسيات /{2} + التجربة /{3} + التميّز /{4}).",
+"ja": "Nonstop Dan 確認済みスコア：{0}/{1}（基本 /{2} + 体験 /{3} + 特別感 /{4}）。",
+"id": "Skor terverifikasi Nonstop Dan: {0}/{1} (dasar /{2} + pengalaman /{3} + daya tarik /{4}).",
+"fa": "امتیاز تأییدشده Nonstop Dan: {0}/{1} (موارد اصلی /{2} + تجربه /{3} + جذابیت ویژه /{4}).",
+"zh-Hans": "Nonstop Dan 已验证评分：{0}/{1}（基础 /{2} + 体验 /{3} + 独特魅力 /{4}）。",
+"ko": "Nonstop Dan 인증 점수: {0}/{1} (기본 /{2} + 경험 /{3} + 특별함 /{4})."
+},
+"Verified Nonstop Dan score: {0}/{1} (Essentials /{2} + Experience /{3} + X-Factor /{4}).": {
+"it": "Punteggio verificato Nonstop Dan: {0}/{1} (essenziali /{2} + esperienza /{3} + fattore X /{4}).",
+"ar": "درجة Nonstop Dan الموثّقة: {0}/{1} (الأساسيات /{2} + التجربة /{3} + التميّز /{4}).",
+"ja": "Nonstop Dan 確認済みスコア：{0}/{1}（基本 /{2} + 体験 /{3} + 特別感 /{4}）。",
+"id": "Skor terverifikasi Nonstop Dan: {0}/{1} (dasar /{2} + pengalaman /{3} + daya tarik /{4}).",
+"fa": "امتیاز تأییدشده Nonstop Dan: {0}/{1} (موارد اصلی /{2} + تجربه /{3} + جذابیت ویژه /{4}).",
+"zh-Hans": "Nonstop Dan 已验证评分：{0}/{1}（基础 /{2} + 体验 /{3} + 独特魅力 /{4}）。",
+"ko": "Nonstop Dan 인증 점수: {0}/{1} (기본 /{2} + 경험 /{3} + 특별함 /{4})."
+},
+"Verified Nonstop Dan Vlogs Score: {0}/{1} (Essentials /{2} + Experience /{3} + X-Factor /{4})": {
+"it": "Punteggio verificato Nonstop Dan Vlogs: {0}/{1} (essenziali /{2} + esperienza /{3} + fattore X /{4})",
+"ar": "درجة Nonstop Dan Vlogs الموثّقة: {0}/{1} (الأساسيات /{2} + التجربة /{3} + التميّز /{4})",
+"ja": "Nonstop Dan Vlogs 確認済みスコア：{0}/{1}（基本 /{2} + 体験 /{3} + 特別感 /{4}）",
+"id": "Skor terverifikasi Nonstop Dan Vlogs: {0}/{1} (dasar /{2} + pengalaman /{3} + daya tarik /{4})",
+"fa": "امتیاز تأییدشده Nonstop Dan Vlogs: {0}/{1} (موارد اصلی /{2} + تجربه /{3} + جذابیت ویژه /{4})",
+"zh-Hans": "Nonstop Dan Vlogs 已验证评分：{0}/{1}（基础 /{2} + 体验 /{3} + 独特魅力 /{4}）",
+"ko": "Nonstop Dan Vlogs 인증 점수: {0}/{1} (기본 /{2} + 경험 /{3} + 특별함 /{4})"
+},
+"Critics {0}": {
+"it": "Critica {0}",
+"ar": "النقاد {0}",
+"ja": "批評家 {0}",
+"id": "Kritikus {0}",
+"fa": "منتقدان {0}",
+"zh-Hans": "评论家 {0}",
+"ko": "평론가 {0}"
+},
+"Guests {0}": {
+"it": "Ospiti {0}",
+"ar": "الضيوف {0}",
+"ja": "ゲスト {0}",
+"id": "Tamu {0}",
+"fa": "مهمانان {0}",
+"zh-Hans": "住客 {0}",
+"ko": "투숙객 {0}"
+},
+"Us {0}": {
+"it": "Noi {0}",
+"ar": "نحن {0}",
+"ja": "私たち {0}",
+"id": "Kami {0}",
+"fa": "ما {0}",
+"zh-Hans": "我们 {0}",
+"ko": "저희 {0}"
+},
+"Guests & critics {0}": {
+"it": "Ospiti e critica {0}",
+"ar": "الضيوف والنقاد {0}",
+"ja": "ゲストと批評家 {0}",
+"id": "Tamu & kritikus {0}",
+"fa": "مهمانان و منتقدان {0}",
+"zh-Hans": "住客与评论家 {0}",
+"ko": "투숙객·평론가 {0}"
+},
+"Guests +{0} pts": {
+"it": "Ospiti +{0} punti",
+"ar": "الضيوف +{0} نقطة",
+"ja": "ゲスト +{0}点",
+"id": "Tamu +{0} poin",
+"fa": "مهمانان +{0} امتیاز",
+"zh-Hans": "住客 +{0} 分",
+"ko": "투숙객 +{0}점"
+},
+"Critics +{0} pts": {
+"it": "Critica +{0} punti",
+"ar": "النقاد +{0} نقطة",
+"ja": "批評家 +{0}点",
+"id": "Kritikus +{0} poin",
+"fa": "منتقدان +{0} امتیاز",
+"zh-Hans": "评论家 +{0} 分",
+"ko": "평론가 +{0}점"
+},
+"-{0} pts": {
+"it": "-{0} punti",
+"ar": "-{0} نقطة",
+"ja": "-{0}点",
+"id": "-{0} poin",
+"fa": "-{0} امتیاز",
+"zh-Hans": "-{0} 分",
+"ko": "-{0}점"
+},
+"+{0} pts": {
+"it": "+{0} punti",
+"ar": "+{0} نقطة",
+"ja": "+{0}点",
+"id": "+{0} poin",
+"fa": "+{0} امتیاز",
+"zh-Hans": "+{0} 分",
+"ko": "+{0}점"
+},
+"{0} pts": {
+"it": "{0} punti",
+"ar": "{0} نقطة",
+"ja": "{0}点",
+"id": "{0} poin",
+"fa": "{0} امتیاز",
+"zh-Hans": "{0} 分",
+"ko": "{0}점"
+},
+"{0}% vs {1}%": {
+"it": "{0}% contro {1}%",
+"ar": "{0}% مقابل {1}%",
+"ja": "{0}% 対 {1}%",
+"id": "{0}% vs {1}%",
+"fa": "{0}% در برابر {1}%",
+"zh-Hans": "{0}% 对比 {1}%",
+"ko": "{0}% 대 {1}%"
+},
+"{0} MICHELIN Star": {
+"it": "{0} stella MICHELIN",
+"ar": "{0} نجمة MICHELIN",
+"ja": "MICHELIN {0}つ星",
+"id": "{0} Bintang MICHELIN",
+"fa": "{0} ستاره MICHELIN",
+"zh-Hans": "MICHELIN {0} 星",
+"ko": "MICHELIN {0}스타"
+},
+"{0} MICHELIN Stars": {
+"it": "{0} stelle MICHELIN",
+"ar": "{0} نجوم MICHELIN",
+"ja": "MICHELIN {0}つ星",
+"id": "{0} Bintang MICHELIN",
+"fa": "{0} ستاره MICHELIN",
+"zh-Hans": "MICHELIN {0} 星",
+"ko": "MICHELIN {0}스타"
+},
+"{0} MICHELIN Key": {
+"it": "{0} chiave MICHELIN",
+"ar": "{0} مفتاح MICHELIN",
+"ja": "MICHELIN {0}キー",
+"id": "{0} Kunci MICHELIN",
+"fa": "{0} کلید MICHELIN",
+"zh-Hans": "MICHELIN {0} 钥匙",
+"ko": "MICHELIN {0}키"
+},
+"{0} MICHELIN Keys": {
+"it": "{0} chiavi MICHELIN",
+"ar": "{0} مفاتيح MICHELIN",
+"ja": "MICHELIN {0}キー",
+"id": "{0} Kunci MICHELIN",
+"fa": "{0} کلید MICHELIN",
+"zh-Hans": "MICHELIN {0} 钥匙",
+"ko": "MICHELIN {0}키"
+},
+"LaListe Top {0} {1}: {2}/{3} +{4}": {
+"it": "LaListe Top {0} {1}: {2}/{3} +{4}",
+"ar": "LaListe أفضل {0} لعام {1}: {2}/{3} +{4}",
+"ja": "LaListe トップ{0}（{1}）：{2}/{3} +{4}",
+"id": "LaListe Top {0} {1}: {2}/{3} +{4}",
+"fa": "LaListe برترین {0} سال {1}: {2}/{3} +{4}",
+"zh-Hans": "LaListe {1} 年前 {0} 名：{2}/{3} +{4}",
+"ko": "LaListe {1} 톱 {0}: {2}/{3} +{4}"
+},
+"La Liste {0}: {1}/{2}": {
+"it": "La Liste {0}: {1}/{2}",
+"ar": "La Liste {0}: {1}/{2}",
+"ja": "La Liste {0}：{1}/{2}",
+"id": "La Liste {0}: {1}/{2}",
+"fa": "La Liste {0}: {1}/{2}",
+"zh-Hans": "La Liste {0}：{1}/{2}",
+"ko": "La Liste {0}: {1}/{2}"
+},
+"{0} First-Hand Verified": {
+"it": "{0} verificati di persona",
+"ar": "{0} موثّقة شخصيًا",
+"ja": "実体験で確認済み {0}",
+"id": "{0} diverifikasi langsung",
+"fa": "{0} تأییدشده به‌صورت حضوری",
+"zh-Hans": "{0} 家亲身验证",
+"ko": "직접 확인 {0}곳"
+},
+"{0} Awarded": {
+"it": "{0} premiati",
+"ar": "{0} حائزة على جوائز",
+"ja": "受賞 {0}",
+"id": "{0} meraih penghargaan",
+"fa": "{0} برنده جایزه",
+"zh-Hans": "{0} 家获奖",
+"ko": "수상 {0}곳"
+},
+"{0} Curated Properties": {
+"it": "{0} strutture selezionate",
+"ar": "{0} منشأة مختارة",
+"ja": "厳選された施設 {0}軒",
+"id": "{0} properti pilihan",
+"fa": "{0} اقامتگاه منتخب",
+"zh-Hans": "{0} 家精选酒店",
+"ko": "엄선된 숙소 {0}곳"
+},
+"{0} / {1} Total": {
+"it": "{0} / {1} totale",
+"ar": "{0} / {1} المجموع",
+"ja": "合計 {0} / {1}",
+"id": "Total {0} / {1}",
+"fa": "مجموع {0} / {1}",
+"zh-Hans": "总分 {0} / {1}",
+"ko": "총점 {0} / {1}"
+},
+"Room {0}/{1}": {
+"it": "Camera {0}/{1}",
+"ar": "الغرفة {0}/{1}",
+"ja": "客室 {0}/{1}",
+"id": "Kamar {0}/{1}",
+"fa": "اتاق {0}/{1}",
+"zh-Hans": "客房 {0}/{1}",
+"ko": "객실 {0}/{1}"
+},
+"Dining {0}/{1}": {
+"it": "Ristorazione {0}/{1}",
+"ar": "المطاعم {0}/{1}",
+"ja": "食事 {0}/{1}",
+"id": "Kuliner {0}/{1}",
+"fa": "غذا {0}/{1}",
+"zh-Hans": "餐饮 {0}/{1}",
+"ko": "다이닝 {0}/{1}"
+},
+"Service {0}/{1}": {
+"it": "Servizio {0}/{1}",
+"ar": "الخدمة {0}/{1}",
+"ja": "サービス {0}/{1}",
+"id": "Layanan {0}/{1}",
+"fa": "خدمات {0}/{1}",
+"zh-Hans": "服务 {0}/{1}",
+"ko": "서비스 {0}/{1}"
+},
+"Ambiance {0}/{1}": {
+"it": "Atmosfera {0}/{1}",
+"ar": "الأجواء {0}/{1}",
+"ja": "雰囲気 {0}/{1}",
+"id": "Suasana {0}/{1}",
+"fa": "حال‌وهوا {0}/{1}",
+"zh-Hans": "氛围 {0}/{1}",
+"ko": "분위기 {0}/{1}"
+},
+"It-Factor {0}/{1}": {
+"it": "Fattore X {0}/{1}",
+"ar": "التميّز {0}/{1}",
+"ja": "特別感 {0}/{1}",
+"id": "Daya tarik {0}/{1}",
+"fa": "جذابیت ویژه {0}/{1}",
+"zh-Hans": "独特魅力 {0}/{1}",
+"ko": "특별함 {0}/{1}"
+},
+"Guest scores {0}+ points higher than this hotel's {1} in the same area.": {
+"it": "Punteggi degli ospiti di oltre {0} punti più alti del {1} di questo hotel, nella stessa zona.",
+"ar": "درجات ضيوف أعلى بأكثر من {0} نقطة من {1} لهذا الفندق في المنطقة نفسها.",
+"ja": "同じエリアで、このホテルの{1}より{0}点以上高いゲストスコア。",
+"id": "Skor tamu {0}+ poin lebih tinggi dari {1} hotel ini di area yang sama.",
+"fa": "امتیاز مهمانان بیش از {0} امتیاز بالاتر از {1} این هتل در همان منطقه.",
+"zh-Hans": "同一地区内住客评分比本酒店的 {1} 高出 {0} 分以上。",
+"ko": "같은 지역에서 이 호텔의 {1}보다 투숙객 점수가 {0}점 이상 높습니다."
+},
+"Hotel {0} open photo {1}": {
+"it": "Hotel {0}, apri la foto {1}",
+"ar": "فندق {0}، افتح الصورة {1}",
+"ja": "ホテル{0}、写真{1}を開く",
+"id": "Hotel {0}, buka foto {1}",
+"fa": "هتل {0}، باز کردن عکس {1}",
+"zh-Hans": "酒店 {0}，打开照片 {1}",
+"ko": "호텔 {0}, 사진 {1} 열기"
+},
+"@open_photo": {
+"it": "{name}, apri la foto {n}",
+"ar": "{name}، افتح الصورة {n}",
+"ja": "{name}、写真{n}を開く",
+"id": "{name}, buka foto {n}",
+"fa": "{name}، باز کردن عکس {n}",
+"zh-Hans": "{name}，打开照片 {n}",
+"ko": "{name}, 사진 {n} 열기"
+},
+"@save_shortlist": {
+"it": "Salva {name} nella lista",
+"ar": "احفظ {name} في القائمة المختصرة",
+"ja": "{name}を候補リストに保存",
+"id": "Simpan {name} ke daftar pilihan",
+"fa": "ذخیره {name} در فهرست منتخب",
+"zh-Hans": "将 {name} 加入候选清单",
+"ko": "{name}을(를) 후보 목록에 저장"
+},
+"@compare_with": {
+"it": "Confronta con {name} →",
+"ar": "قارن مع {name} ←",
+"ja": "{name}と比較 →",
+"id": "Bandingkan dengan {name} →",
+"fa": "مقایسه با {name} ←",
+"zh-Hans": "与 {name} 比较 →",
+"ko": "{name}와(과) 비교 →"
+},
+"@play_review": {
+"it": "Guarda la video recensione di {name} di {who}",
+"ar": "شغّل مراجعة الفيديو لـ{name} من {who}",
+"ja": "{who}による{name}の動画レビューを再生",
+"id": "Putar video ulasan {name} dari {who}",
+"fa": "پخش ویدیوی نقد {name} از {who}",
+"zh-Hans": "播放 {who} 的 {name} 视频评测",
+"ko": "{who}의 {name} 영상 리뷰 재생"
+},
+"@seo_title": {
+"it": "{name} — punteggio StayOdds ({score}) e recensione onesta: ne vale la pena?",
+"ar": "{name} — درجة StayOdds ({score}) ومراجعة صادقة: هل يستحق؟",
+"ja": "{name} — StayOddsスコア（{score}）と正直レビュー：泊まる価値は？",
+"id": "{name} — Skor StayOdds ({score}) & ulasan jujur: layak?",
+"fa": "{name} — امتیاز StayOdds ({score}) و نقد صادقانه: ارزشش را دارد؟",
+"zh-Hans": "{name} — StayOdds 评分（{score}）与真实评测：值得入住吗？",
+"ko": "{name} — StayOdds 점수({score})와 솔직 리뷰: 가볼 만할까?"
+},
+"@live": {
+"it": "in tempo reale",
+"ar": "مباشر",
+"ja": "最新",
+"id": "langsung",
+"fa": "لحظه‌ای",
+"zh-Hans": "实时",
+"ko": "실시간"
+},
+"@video": {
+"it": "Video: {title}",
+"ar": "فيديو: {title}",
+"ja": "動画：{title}",
+"id": "Video: {title}",
+"fa": "ویدیو: {title}",
+"zh-Hans": "视频：{title}",
+"ko": "영상: {title}"
+},
+"@hotel_review": {
+"it": "Recensione dell'hotel {name}",
+"ar": "مراجعة فندق {name}",
+"ja": "{name} ホテルレビュー",
+"id": "Ulasan hotel {name}",
+"fa": "نقد هتل {name}",
+"zh-Hans": "{name} 酒店评测",
+"ko": "{name} 호텔 리뷰"
+},
+"@review_of": {
+"it": "Recensione di {name}",
+"ar": "مراجعة {name}",
+"ja": "{name}のレビュー",
+"id": "Ulasan {name}",
+"fa": "نقد {name}",
+"zh-Hans": "{name} 评测",
+"ko": "{name} 리뷰"
+},
+"@review_colon": {
+"it": "Recensione: {name}",
+"ar": "مراجعة: {name}",
+"ja": "レビュー：{name}",
+"id": "Ulasan: {name}",
+"fa": "نقد: {name}",
+"zh-Hans": "评测：{name}",
+"ko": "리뷰: {name}"
+},
+"@top": {
+"it": "Primo: {name} ({n})",
+"ar": "الأعلى: {name} ({n})",
+"ja": "トップ：{name}（{n}）",
+"id": "Teratas: {name} ({n})",
+"fa": "برترین: {name} ({n})",
+"zh-Hans": "最高：{name}（{n}）",
+"ko": "1위: {name} ({n})"
+},
+"@firsthand": {
+"it": "Giudizio di prima mano ({score}): recensione di {name}",
+"ar": "حكم من تجربة شخصية ({score}): مراجعة {name}",
+"ja": "実体験による評価（{score}）：{name}のレビュー",
+"id": "Penilaian langsung ({score}): ulasan {name}",
+"fa": "نظر از تجربه مستقیم ({score}): نقد {name}",
+"zh-Hans": "亲身体验评价（{score}）：{name} 评测",
+"ko": "직접 경험한 평가 ({score}): {name} 리뷰"
+},
+"@written_in": {
+"it": "scritta in {language}",
+"ar": "مكتوبة بـ{language}",
+"ja": "{language}で書かれたレビュー",
+"id": "ditulis dalam {language}",
+"fa": "نوشته‌شده به {language}",
+"zh-Hans": "以{language}撰写",
+"ko": "{language}로 작성됨"
+},
+"@median_above": {
+"it": "{p}% sopra la mediana di lusso per {place} (£{price}/notte su {n} soggiorni con prezzo).",
+"ar": "أعلى بنسبة {p}% من متوسط الفخامة في {place} (£{price}/ليلة عبر {n} إقامات مسعّرة).",
+"ja": "{place}の高級ホテル中央値より{p}%高い（料金のある{n}件で£{price}/泊）。",
+"id": "{p}% di atas median mewah {place} (£{price}/malam dari {n} penginapan berharga).",
+"fa": "{p}% بالاتر از میانه لوکس {place} (£{price}/شب در {n} اقامت قیمت‌دار).",
+"zh-Hans": "比{place}豪华酒店中位数高 {p}%（{n} 家有价酒店，£{price}/晚）。",
+"ko": "{place} 럭셔리 중앙값보다 {p}% 높음 (가격이 있는 {n}곳 기준 1박 £{price})."
+},
+"@median_below": {
+"it": "{p}% sotto la mediana di lusso per {place} (£{price}/notte su {n} soggiorni con prezzo).",
+"ar": "أقل بنسبة {p}% من متوسط الفخامة في {place} (£{price}/ليلة عبر {n} إقامات مسعّرة).",
+"ja": "{place}の高級ホテル中央値より{p}%低い（料金のある{n}件で£{price}/泊）。",
+"id": "{p}% di bawah median mewah {place} (£{price}/malam dari {n} penginapan berharga).",
+"fa": "{p}% پایین‌تر از میانه لوکس {place} (£{price}/شب در {n} اقامت قیمت‌دار).",
+"zh-Hans": "比{place}豪华酒店中位数低 {p}%（{n} 家有价酒店，£{price}/晚）。",
+"ko": "{place} 럭셔리 중앙값보다 {p}% 낮음 (가격이 있는 {n}곳 기준 1박 £{price})."
+},
+"@airport_code": {
+"it": "Codice dell'aeroporto più vicino: {code}",
+"ar": "رمز أقرب مطار: {code}",
+"ja": "最寄り空港コード：{code}",
+"id": "Kode bandara terdekat: {code}",
+"fa": "کد نزدیک‌ترین فرودگاه: {code}",
+"zh-Hans": "最近机场代码：{code}",
+"ko": "가장 가까운 공항 코드: {code}"
+},
+"@michelin_stars": {
+"it": "{name}: {n} stelle MICHELIN",
+"ar": "{name}: {n} نجوم MICHELIN",
+"ja": "{name}：MICHELIN {n}つ星",
+"id": "{name}: {n} Bintang MICHELIN",
+"fa": "{name}: {n} ستاره MICHELIN",
+"zh-Hans": "{name}：MICHELIN {n} 星",
+"ko": "{name}: MICHELIN {n}스타"
+},
+"@michelin_src": {
+"it": "{name} ({n} stelle MICHELIN). Fonte: Guida MICHELIN.",
+"ar": "{name} ({n} نجوم MICHELIN). المصدر: دليل MICHELIN.",
+"ja": "{name}（MICHELIN {n}つ星）。出典：ミシュランガイド。",
+"id": "{name} ({n} Bintang MICHELIN). Sumber: Panduan MICHELIN.",
+"fa": "{name} ({n} ستاره MICHELIN). منبع: راهنمای MICHELIN.",
+"zh-Hans": "{name}（MICHELIN {n} 星）。来源：米其林指南。",
+"ko": "{name} (MICHELIN {n}스타). 출처: 미쉐린 가이드."
+},
+"@per_night": {
+"it": "{price}/notte",
+"ar": "{price}/ليلة",
+"ja": "{price}/泊",
+"id": "{price}/malam",
+"fa": "{price}/شب",
+"zh-Hans": "{price}/晚",
+"ko": "1박 {price}"
+},
+"@stay_q": {
+"it": "Un soggiorno {q}",
+"ar": "إقامة {q}",
+"ja": "{q}滞在",
+"id": "Menginap yang {q}",
+"fa": "اقامتی {q}",
+"zh-Hans": "{q}入住体验",
+"ko": "{q} 숙박"
+},
+"@mixed": {
+"it": "Pareri contrastanti",
+"ar": "آراء متباينة",
+"ja": "評価は賛否両論",
+"id": "Ulasan beragam",
+"fa": "نظرها متفاوت است",
+"zh-Hans": "评价不一",
+"ko": "평가가 엇갈림"
+},
+"@with_caveats": {
+"it": "{head}, con qualche riserva",
+"ar": "{head}، مع بعض التحفظات",
+"ja": "{head}（注意点あり）",
+"id": "{head}, dengan catatan",
+"fa": "{head}، با چند ملاحظه",
+"zh-Hans": "{head}，但有保留",
+"ko": "{head}, 다만 유의점 있음"
+},
+"@rated_by_guests": {
+"it": ", votato {score} dagli ospiti",
+"ar": "، قيّمه الضيوف {score}",
+"ja": "、ゲスト評価{score}",
+"id": ", dinilai {score} oleh tamu",
+"fa": "، با امتیاز {score} از مهمانان",
+"zh-Hans": "，住客评分 {score}",
+"ko": ", 투숙객 평점 {score}"
+},
+"@mid: guests rate it higher than the critics": {
+"it": ": gli ospiti lo votano più della critica",
+"ar": ": يقيّمه الضيوف أعلى من النقاد",
+"ja": "：ゲストの評価は批評家より高め",
+"id": ": tamu menilainya lebih tinggi dari kritikus",
+"fa": ": مهمانان امتیاز بالاتری از منتقدان می‌دهند",
+"zh-Hans": "：住客评分高于评论家",
+"ko": ": 투숙객이 평론가보다 높게 평가"
+},
+"@mid: critics and guests agree": {
+"it": ": critica e ospiti sono d'accordo",
+"ar": ": يتفق النقاد والضيوف",
+"ja": "：批評家とゲストの評価は一致",
+"id": ": kritikus dan tamu sepakat",
+"fa": ": منتقدان و مهمانان هم‌نظرند",
+"zh-Hans": "：评论家与住客看法一致",
+"ko": ": 평론가와 투숙객의 의견이 일치"
+},
+"@mid: critics rate it higher than guests do": {
+"it": ": la critica lo vota più degli ospiti",
+"ar": ": يقيّمه النقاد أعلى من الضيوف",
+"ja": "：批評家の評価はゲストより高め",
+"id": ": kritikus menilainya lebih tinggi dari tamu",
+"fa": ": منتقدان امتیاز بالاتری از مهمانان می‌دهند",
+"zh-Hans": "：评论家评分高于住客",
+"ko": ": 평론가가 투숙객보다 높게 평가"
+},
+"@mid, and guests like it even more than we did": {
+"it": ", e agli ospiti è piaciuto ancora più che a noi",
+"ar": "، وأعجب الضيوف أكثر منا",
+"ja": "、ゲストは私たち以上に高評価",
+"id": ", dan tamu menyukainya lebih dari kami",
+"fa": "، و مهمانان حتی بیشتر از ما پسندیده‌اند",
+"zh-Hans": "，住客甚至比我们更喜欢",
+"ko": ", 투숙객은 저희보다 더 좋아합니다"
+},
+"@mid, and guests agree with us": {
+"it": ", e gli ospiti sono d'accordo con noi",
+"ar": "، ويتفق الضيوف معنا",
+"ja": "、ゲストも私たちと同意見",
+"id": ", dan tamu sependapat dengan kami",
+"fa": "، و مهمانان با ما هم‌نظرند",
+"zh-Hans": "，住客与我们看法一致",
+"ko": ", 투숙객도 저희와 같은 의견입니다"
+},
+"@mid: we rated it higher than guests do": {
+"it": ": noi lo abbiamo votato più degli ospiti",
+"ar": ": قيّمناه أعلى من الضيوف",
+"ja": "：私たちの評価はゲストより高め",
+"id": ": kami menilainya lebih tinggi dari tamu",
+"fa": ": ما امتیاز بالاتری از مهمانان دادیم",
+"zh-Hans": "：我们的评分高于住客",
+"ko": ": 저희가 투숙객보다 높게 평가"
+},
+"@better_options": {
+"it": "{head}{mid}, ma a questo prezzo {place} offre opzioni valutate meglio.",
+"ar": "{head}{mid}، لكن في {place} خيارات أعلى تقييمًا بهذا السعر.",
+"ja": "{head}{mid}。ただし、この価格帯なら{place}にはより高評価の選択肢があります。",
+"id": "{head}{mid}, tetapi {place} punya pilihan dengan nilai lebih tinggi di harga ini.",
+"fa": "{head}{mid}، اما در {place} با این قیمت گزینه‌های بهتری هست.",
+"zh-Hans": "{head}{mid}，但在{place}，同价位有评分更高的选择。",
+"ko": "{head}{mid}. 다만 이 가격대라면 {place}에 더 높은 평가를 받은 곳이 있습니다."
+},
+"@scored_it": {
+"it": "{who} gli ha dato {score}.",
+"ar": "منحه {who} {score}.",
+"ja": "{who}の評価は{score}。",
+"id": "{who} memberinya {score}.",
+"fa": "{who} به آن {score} داده است.",
+"zh-Hans": "{who} 评分 {score}。",
+"ko": "{who} 평점 {score}."
+},
+"@scored_it_bf": {
+"it": "{who} gli ha dato {score} (colazione {bf}).",
+"ar": "منحه {who} {score} (الإفطار {bf}).",
+"ja": "{who}の評価は{score}（朝食 {bf}）。",
+"id": "{who} memberinya {score} (sarapan {bf}).",
+"fa": "{who} به آن {score} داده است (صبحانه {bf}).",
+"zh-Hans": "{who} 评分 {score}（早餐 {bf}）。",
+"ko": "{who} 평점 {score} (조식 {bf})."
+},
+"@telegraph_year": {
+"it": "La recensione di The Telegraph del {y} gli ha dato {score}",
+"ar": "منحته مراجعة The Telegraph لعام {y} {score}",
+"ja": "The Telegraph（{y}年）の評価は{score}",
+"id": "Ulasan The Telegraph {y} memberinya {score}",
+"fa": "نقد The Telegraph در {y} به آن {score} داده است",
+"zh-Hans": "The Telegraph {y} 年评测评分 {score}",
+"ko": "The Telegraph {y}년 리뷰 평점 {score}"
+},
+"@n_sources": {
+"it": "{n} fonti indipendenti",
+"ar": "{n} مصادر مستقلة",
+"ja": "独立した情報源{n}件",
+"id": "{n} sumber independen",
+"fa": "{n} منبع مستقل",
+"zh-Hans": "{n} 个独立来源",
+"ko": "독립 출처 {n}곳"
+},
+"@one_source": {
+"it": "finora una sola fonte",
+"ar": "مصدر واحد حتى الآن",
+"ja": "現時点で情報源1件",
+"id": "baru satu sumber",
+"fa": "فعلاً یک منبع",
+"zh-Hans": "目前仅一个来源",
+"ko": "현재 출처 1곳"
+},
+"@water_yes": {
+"it": "Sì. {name} offre acqua in bottiglia gratuita in camera ({src}, ultimo controllo {when}).",
+"ar": "نعم. يقدّم {name} مياهًا معبأة مجانية في الغرف ({src}، آخر تحقق {when}).",
+"ja": "はい。{name}では客室のボトルウォーターが無料です（{src}、最終確認 {when}）。",
+"id": "Ya. {name} menyediakan air minum kemasan gratis di kamar ({src}, terakhir dicek {when}).",
+"fa": "بله. {name} در اتاق‌ها آب بطری رایگان می‌دهد ({src}، آخرین بررسی {when}).",
+"zh-Hans": "是的。{name} 客房提供免费瓶装水（{src}，最近核实于 {when}）。",
+"ko": "네. {name}은(는) 객실에 무료 생수를 제공합니다 ({src}, 최종 확인 {when})."
+},
+"@water_likely": {
+"it": "Probabilmente sì. {name} offre acqua in bottiglia gratuita in camera ({src}, ultimo controllo {when}).",
+"ar": "على الأرجح نعم. يقدّم {name} مياهًا معبأة مجانية في الغرف ({src}، آخر تحقق {when}).",
+"ja": "おそらく無料です。{name}では客室のボトルウォーターが無料です（{src}、最終確認 {when}）。",
+"id": "Kemungkinan ya. {name} menyediakan air minum kemasan gratis di kamar ({src}, terakhir dicek {when}).",
+"fa": "احتمالاً بله. {name} در اتاق‌ها آب بطری رایگان می‌دهد ({src}، آخرین بررسی {when}).",
+"zh-Hans": "很可能是。{name} 客房提供免费瓶装水（{src}，最近核实于 {when}）。",
+"ko": "아마도 네. {name}은(는) 객실에 무료 생수를 제공합니다 ({src}, 최종 확인 {when})."
+},
+"@free_pool": {
+"it": "Piscina: gratuita ({n} segnalazioni, {when})",
+"ar": "المسبح: مجاني ({n} بلاغ، {when})",
+"ja": "プール：無料（報告{n}件、{when}）",
+"id": "Kolam renang: gratis ({n} laporan, {when})",
+"fa": "استخر: رایگان ({n} گزارش، {when})",
+"zh-Hans": "泳池：免费（{n} 条反馈，{when}）",
+"ko": "수영장: 무료 (제보 {n}건, {when})"
+},
+"@free_gym": {
+"it": "Palestra: gratuita ({n} segnalazioni, {when})",
+"ar": "الصالة الرياضية: مجانية ({n} بلاغ، {when})",
+"ja": "ジム：無料（報告{n}件、{when}）",
+"id": "Gym: gratis ({n} laporan, {when})",
+"fa": "باشگاه: رایگان ({n} گزارش، {when})",
+"zh-Hans": "健身房：免费（{n} 条反馈，{when}）",
+"ko": "헬스장: 무료 (제보 {n}건, {when})"
+},
+"@source": {
+"it": "Fonte:",
+"ar": "المصدر:",
+"ja": "出典：",
+"id": "Sumber:",
+"fa": "منبع:",
+"zh-Hans": "来源：",
+"ko": "출처:"
+},
+"@cn_rc": {
+"it": "Condé Nast Readers' Choice {y}: n. {n} tra i migliori hotel di {place}",
+"ar": "Condé Nast Readers' Choice {y}: رقم {n} بين أفضل فنادق {place}",
+"ja": "Condé Nast Readers' Choice {y}：{place}のトップホテル第{n}位",
+"id": "Condé Nast Readers' Choice {y}: #{n} hotel terbaik di {place}",
+"fa": "Condé Nast Readers' Choice {y}: رتبه {n} بهترین هتل‌های {place}",
+"zh-Hans": "Condé Nast Readers' Choice {y}：{place}顶级酒店第 {n}",
+"ko": "Condé Nast Readers' Choice {y}: {place} 최고 호텔 {n}위"
+},
+"Verified Walker Hotel Index (Ryan Walker): {0}/{1} ({2}/{3}) — Ambiance {4}/{5} • Room {6}/{7} • Dining {8}/{9} • Service {10}/{11} • It-Factor {12}/{13}.": {
+"it": "Walker Hotel Index verificato (Ryan Walker): {0}/{1} ({2}/{3}) — atmosfera {4}/{5} • camera {6}/{7} • ristorazione {8}/{9} • servizio {10}/{11} • fattore X {12}/{13}.",
+"ar": "Walker Hotel Index الموثّق (Ryan Walker): {0}/{1} ({2}/{3}) — الأجواء {4}/{5} • الغرفة {6}/{7} • المطاعم {8}/{9} • الخدمة {10}/{11} • التميّز {12}/{13}.",
+"ja": "Walker Hotel Index 確認済み（Ryan Walker）：{0}/{1}（{2}/{3}）— 雰囲気 {4}/{5} • 客室 {6}/{7} • 食事 {8}/{9} • サービス {10}/{11} • 特別感 {12}/{13}。",
+"id": "Walker Hotel Index terverifikasi (Ryan Walker): {0}/{1} ({2}/{3}) — suasana {4}/{5} • kamar {6}/{7} • kuliner {8}/{9} • layanan {10}/{11} • daya tarik {12}/{13}.",
+"fa": "Walker Hotel Index تأییدشده (Ryan Walker): {0}/{1} ({2}/{3}) — حال‌وهوا {4}/{5} • اتاق {6}/{7} • غذا {8}/{9} • خدمات {10}/{11} • جذابیت ویژه {12}/{13}.",
+"zh-Hans": "Walker Hotel Index 已验证（Ryan Walker）：{0}/{1}（{2}/{3}）— 氛围 {4}/{5} • 客房 {6}/{7} • 餐饮 {8}/{9} • 服务 {10}/{11} • 独特魅力 {12}/{13}。",
+"ko": "Walker Hotel Index 인증 (Ryan Walker): {0}/{1} ({2}/{3}) — 분위기 {4}/{5} • 객실 {6}/{7} • 다이닝 {8}/{9} • 서비스 {10}/{11} • 특별함 {12}/{13}."
+},
+"Verified Walker Hotel Index Score: {0}/{1} ({2}/{3}) — Ambiance {4}/{5} • Room {6}/{7} • Dining {8}/{9} • Service {10}/{11} • It-Factor {12}/{13}.": {
+"it": "Punteggio verificato Walker Hotel Index: {0}/{1} ({2}/{3}) — atmosfera {4}/{5} • camera {6}/{7} • ristorazione {8}/{9} • servizio {10}/{11} • fattore X {12}/{13}.",
+"ar": "درجة Walker Hotel Index الموثّقة: {0}/{1} ({2}/{3}) — الأجواء {4}/{5} • الغرفة {6}/{7} • المطاعم {8}/{9} • الخدمة {10}/{11} • التميّز {12}/{13}.",
+"ja": "Walker Hotel Index 確認済みスコア：{0}/{1}（{2}/{3}）— 雰囲気 {4}/{5} • 客室 {6}/{7} • 食事 {8}/{9} • サービス {10}/{11} • 特別感 {12}/{13}。",
+"id": "Skor terverifikasi Walker Hotel Index: {0}/{1} ({2}/{3}) — suasana {4}/{5} • kamar {6}/{7} • kuliner {8}/{9} • layanan {10}/{11} • daya tarik {12}/{13}.",
+"fa": "امتیاز تأییدشده Walker Hotel Index: {0}/{1} ({2}/{3}) — حال‌وهوا {4}/{5} • اتاق {6}/{7} • غذا {8}/{9} • خدمات {10}/{11} • جذابیت ویژه {12}/{13}.",
+"zh-Hans": "Walker Hotel Index 已验证评分：{0}/{1}（{2}/{3}）— 氛围 {4}/{5} • 客房 {6}/{7} • 餐饮 {8}/{9} • 服务 {10}/{11} • 独特魅力 {12}/{13}。",
+"ko": "Walker Hotel Index 인증 점수: {0}/{1} ({2}/{3}) — 분위기 {4}/{5} • 객실 {6}/{7} • 다이닝 {8}/{9} • 서비스 {10}/{11} • 특별함 {12}/{13}."
+},
+"Guests rate it {0}/{1} from {2} reviews.": {
+"it": "Gli ospiti gli danno {0}/{1} su {2} recensioni.",
+"ar": "يقيّمه الضيوف {0}/{1} من {2} مراجعة.",
+"ja": "ゲストの評価は{0}/{1}（レビュー{2}件）。",
+"id": "Tamu menilainya {0}/{1} dari {2} ulasan.",
+"fa": "مهمانان به آن {0}/{1} داده‌اند (از {2} نظر).",
+"zh-Hans": "住客评分 {0}/{1}（基于 {2} 条评价）。",
+"ko": "투숙객 평점 {0}/{1} (리뷰 {2}개)."
+},
+"Editorial Review": {
+"it": "Recensione editoriale",
+"ar": "مراجعة تحريرية",
+"ja": "編集部レビュー",
+"id": "Ulasan redaksi",
+"fa": "نقد تحریریه",
+"zh-Hans": "编辑评测",
+"ko": "에디터 리뷰"
+}
+}
