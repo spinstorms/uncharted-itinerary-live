@@ -765,7 +765,7 @@ function renderH2HCard(h, allCompared) {
         <a href="${getSeoHref(h)}">
           <img src="${escapeHtml(resolveThumb(h.thumbnail))}" alt="${escapeHtml(h.name)}" decoding="async" />
         </a>
-        ${ytOverlay(h, "mini")}
+        ${h.videoId && h.coverageType !== "Short Tour" ? ytWatchBtn(h, "Watch our film", "so-film-btn") : ytOverlay(h, "mini")}
       </div>
 
       <div class="so-opt-a-pills">
