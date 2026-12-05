@@ -729,3 +729,13 @@ Sent with the standard template: humble request for feedback, widgets/Watch/head
 - Tablet Hotels / Fireplace magazine: cs@tablethotels.com, asking for it to reach Mark Fedeli (editor). Hook: Fireplace's "Michelin was the world's first hotel curator" piece.
 - Hotel Scoop: chris2x@gmail.com (editor). Hook: their contact page asks for real hotel news only.
 - Travel + Leisure: no public hotel-desk address found (the Maya Kachroo-Levine address is behind a paywall). Skipped for now. Follow-ups follow Oliver's 3-try rule.
+
+### 5 Dec 2026 (00:15): hotel renames checked against official sources
+Oliver's rule: check renames on official sites and apply them. Only ask him if no official proof exists.
+- Raffles Maldives Meradhoo became **The Halcyon Private Isles Maldives, Autograph Collection** on 1 Nov 2025. Brand set to Autograph Collection.
+- Alila Yangshuo is now **Yangshuo Sugar House** (MICHELIN Guide and Aurua). Brand set to Independent.
+- Lumière with Inspirato is now **Lumière by Dunton** (Relais & Châteaux member since 2026; MICHELIN Guide).
+- Etéreo is now **Etéreo, Auberge Collection**, Auberge's current name. It is NOT the Riviera Maya EDITION: that is a separate hotel in Kanai. The Tripadvisor match to EDITION stays dropped.
+- The Middle House and The Temple House are now **Upper House Shanghai** and **Upper House Chengdu** (Swire unified the names in Oct 2025). The "(formerly …)" suffix was removed.
+- Already current, no change: JW Marriott Mauritius, The Resort at Kapalua Bay, Svanata Uluwatu, Four Seasons Resort Puerto Rico, COMO Laucala, SETOUCHI RETREAT, SAii Koh Samui Villas (renamed Dec 2024), La Casa de la Playa.
+- Applied with the new manual workflow `apply-corrections.yml`, which only writes (no Supabase reads). Run 47452287678 applied 69 corrections, so the apps show the new names from their next data refresh. The website rebuild is apply-pending-reviews.
