@@ -3896,6 +3896,19 @@
 "pt-BR": "{0}º de {1}",
 "zh-Hans": "{1} 家中第 {0}"
 },
+"{s} Luxury Hotel Directory ({0})": {
+"ar": "دليل الفنادق الفاخرة في {s} ({0})",
+"de": "Luxushotel-Verzeichnis {s} ({0})",
+"es": "Directorio de hoteles de lujo de {s} ({0})",
+"fa": "فهرست هتل‌های لوکس {s} ({0})",
+"fr": "Annuaire des hôtels de luxe : {s} ({0})",
+"id": "Direktori Hotel Mewah {s} ({0})",
+"it": "Elenco degli hotel di lusso: {s} ({0})",
+"ja": "{s}の高級ホテル一覧({0})",
+"ko": "{s} 럭셔리 호텔 목록 ({0})",
+"pt-BR": "Diretório de hotéis de luxo de {s} ({0})",
+"zh-Hans": "{s}奢华酒店名录({0})"
+},
 "{s} hotels on StayOdds": {
 "ar": "فنادق {s} على StayOdds",
 "de": "{s}: Hotels auf StayOdds",

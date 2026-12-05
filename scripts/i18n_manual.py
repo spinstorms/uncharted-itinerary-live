@@ -386,7 +386,7 @@ def translate(lang: str, s: str, known: dict[str, str] | None = None, depth: int
     if depth > 4:
         return None
     for sp in SPLITS:
-        if sp == " + " and "Travel + Leisure" in core:
+        if sp == " + " and ("Travel + Leisure" in core or re.search(r"[a-z)] \+ [a-z]", core)):
             continue
         if sp in core:
             parts = core.split(sp)
