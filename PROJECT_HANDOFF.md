@@ -4,6 +4,13 @@
 
 A summary for the next agent. Read this first; only open the files it points to.
 
+> ## ⏸ TRANSLATION SESSION: PLEASE PAUSE AFTER YOUR NEXT BATCH (Oliver, 5 Dec 16:03)
+> Oliver asked: finish the batch you are on, commit it, then stop committing until this note is removed. The app session
+> is putting the new hotel page layout into `scripts/build_stayodds_site.py` (guest scores first, StayOdds Gap on the photo,
+> Key takeaways, one More menu). English strings are kept where possible; when this note is gone, re-run your coverage
+> check and patterns over the new pages.
+
+
 
 > ## ⚠️ VERY IMPORTANT: MUST DO IN THE NEXT APP BUILD (Oliver asked more than once; missed in 1.2.0)
 > 1. **Apple Watch shows real hotel photos** for every trip and hotel: the actual hotel's photo (the same source as the widgets, `widgetPhotoUrl`), sent from the phone to the Watch (WCSession transferFile, small JPEG). **Never** use the generic widget_maldives, bali, bora_bora or seychelles artwork as a fallback. With no photo, show a plain dark card.
@@ -792,6 +799,7 @@ Status
   zh-Hans, ko, fa, id (it ~300, ar done, es/pt/fr/de done by Gemini). Batches: `/home/claude/work/wb/NNN.txt`
   (English line, then `ja|zh-Hans|ko|fa|id`), merged with `python3 scripts/merge_manual.py <files>` into
   `data/i18n-manual/<lang>.json`. Work list in order: `/home/claude/work/leaves.json` (from the coverage check).
+  ⏸ PAUSE after the next batch: see the note at the top of this file (Oliver, 5 Dec 16:03).
   Done so far: batches 001–010 (954 phrases; Fat Voyage lines, T+L list line as patterns) + name-slot patterns and "…" shortened-card matching. Video titles are
   skipped on purpose. Remaining list re-filtered each session (see leaves.json).
 
