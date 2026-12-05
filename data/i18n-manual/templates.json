@@ -849,6 +849,32 @@
 "pt-BR": "Ver preços",
 "zh-Hans": "查看价格"
 },
+"Christmas": {
+"ar": "عيد الميلاد",
+"de": "Weihnachten",
+"es": "Navidad",
+"fa": "کریسمس",
+"fr": "Noël",
+"id": "Natal",
+"it": "Natale",
+"ja": "クリスマス",
+"ko": "크리스마스",
+"pt-BR": "Natal",
+"zh-Hans": "圣诞节"
+},
+"Compare all {0} verified luxury hotels, explore the interactive world map, or head back to The Uncharted Itinerary.": {
+"ar": "قارن بين جميع الفنادق الفاخرة الموثّقة الـ{0}، أو استكشف خريطة العالم التفاعلية، أو عُد إلى The Uncharted Itinerary.",
+"de": "Vergleiche alle {0} verifizierten Luxushotels, erkunde die interaktive Weltkarte oder kehre zu The Uncharted Itinerary zurück.",
+"es": "Compara los {0} hoteles de lujo verificados, explora el mapa mundial interactivo o vuelve a The Uncharted Itinerary.",
+"fa": "همه {0} هتل لوکس تأییدشده را مقایسه کنید، نقشه تعاملی جهان را ببینید یا به The Uncharted Itinerary برگردید.",
+"fr": "Comparez les {0} hôtels de luxe vérifiés, explorez la carte du monde interactive ou revenez sur The Uncharted Itinerary.",
+"id": "Bandingkan semua {0} hotel mewah terverifikasi, jelajahi peta dunia interaktif, atau kembali ke The Uncharted Itinerary.",
+"it": "Confronta tutti i {0} hotel di lusso verificati, esplora la mappa interattiva del mondo o torna a The Uncharted Itinerary.",
+"ja": "検証済みの高級ホテル{0}軒を比較したり、インタラクティブな世界地図を見たり、The Uncharted Itineraryに戻ったりできます。",
+"ko": "인증된 럭셔리 호텔 {0}곳을 비교하거나, 인터랙티브 세계 지도를 둘러보거나, The Uncharted Itinerary로 돌아가세요.",
+"pt-BR": "Compare os {0} hotéis de luxo verificados, explore o mapa-múndi interativo ou volte para The Uncharted Itinerary.",
+"zh-Hans": "比较全部 {0} 家已验证奢华酒店,探索互动世界地图,或返回 The Uncharted Itinerary。"
+},
 "Critic score against guest score": {
 "ar": "تقييم النقاد مقابل تقييم النزلاء",
 "de": "Kritikerwertung im Vergleich zur Gästebewertung",
@@ -940,6 +966,19 @@
 "pt-BR": "Gastronomia {0}/{1}",
 "zh-Hans": "餐饮 {0}/{1}"
 },
+"Easter": {
+"ar": "عيد الفصح",
+"de": "Ostern",
+"es": "Semana Santa",
+"fa": "عید پاک",
+"fr": "Pâques",
+"id": "Paskah",
+"it": "Pasqua",
+"ja": "イースター",
+"ko": "부활절",
+"pt-BR": "Páscoa",
+"zh-Hans": "复活节"
+},
 "Editorial Review": {
 "ar": "مراجعة تحريرية",
 "de": "Redaktionelle Bewertung",
@@ -978,6 +1017,19 @@
 "ko": "2월",
 "pt-BR": "fev",
 "zh-Hans": "2月"
+},
+"Feedback": {
+"ar": "الملاحظات",
+"de": "Feedback",
+"es": "Comentarios",
+"fa": "بازخورد",
+"fr": "Avis",
+"id": "Masukan",
+"it": "Feedback",
+"ja": "フィードバック",
+"ko": "의견",
+"pt-BR": "Feedback",
+"zh-Hans": "反馈"
 },
 "First-Hand Room / Takeaway": {
 "ar": "الغرفة بتجربة مباشرة / الخلاصة",
@@ -1560,6 +1612,19 @@
 "pt-BR": "Minha estadia {0} / {1}",
 "zh-Hans": "我的入住 {0} / {1}"
 },
+"Next weekend": {
+"ar": "عطلة نهاية الأسبوع القادمة",
+"de": "Nächstes Wochenende",
+"es": "El próximo fin de semana",
+"fa": "آخر هفته آینده",
+"fr": "Le week-end prochain",
+"id": "Akhir pekan depan",
+"it": "Il prossimo weekend",
+"ja": "来週末",
+"ko": "다음 주말",
+"pt-BR": "Próximo fim de semana",
+"zh-Hans": "下周末"
+},
 "No published critic score yet.": {
 "ar": "لا توجد درجة منشورة من النقاد بعد.",
 "de": "Noch keine veröffentlichte Kritikerwertung.",
@@ -1670,6 +1735,19 @@
 "pt-BR": "out",
 "zh-Hans": "10月"
 },
+"Open StayOdds Compare": {
+"ar": "افتح StayOdds Compare",
+"de": "StayOdds Compare öffnen",
+"es": "Abrir StayOdds Compare",
+"fa": "باز کردن StayOdds Compare",
+"fr": "Ouvrir StayOdds Compare",
+"id": "Buka StayOdds Compare",
+"it": "Apri StayOdds Compare",
+"ja": "StayOdds Compareを開く",
+"ko": "StayOdds Compare 열기",
+"pt-BR": "Abrir o StayOdds Compare",
+"zh-Hans": "打开 StayOdds Compare"
+},
 "Part of {s}": {
 "ar": "جزء من {s}",
 "de": "Teil von {s}",
@@ -1721,6 +1799,19 @@
 "ko": "공개된 평론가 점수 ({0}점 만점)",
 "pt-BR": "Nota publicada da crítica (de {0})",
 "zh-Hans": "公开评论家评分(满分 {0})"
+},
+"Quick Feedback": {
+"ar": "ملاحظات سريعة",
+"de": "Kurzes Feedback",
+"es": "Comentario rápido",
+"fa": "بازخورد سریع",
+"fr": "Avis rapide",
+"id": "Masukan Cepat",
+"it": "Feedback veloce",
+"ja": "ひとことフィードバック",
+"ko": "빠른 의견",
+"pt-BR": "Feedback rápido",
+"zh-Hans": "快速反馈"
 },
 "Refresh Live Prices": {
 "ar": "تحديث الأسعار المباشرة",
@@ -1969,6 +2060,32 @@
 "pt-BR": "Ficar aqui de novo mais tarde na viagem",
 "zh-Hans": "行程后段再次入住这里"
 },
+"Submit Feedback": {
+"ar": "إرسال الملاحظات",
+"de": "Feedback senden",
+"es": "Enviar comentarios",
+"fa": "ارسال بازخورد",
+"fr": "Envoyer mon avis",
+"id": "Kirim Masukan",
+"it": "Invia feedback",
+"ja": "フィードバックを送信",
+"ko": "의견 보내기",
+"pt-BR": "Enviar feedback",
+"zh-Hans": "提交反馈"
+},
+"Summer week": {
+"ar": "أسبوع صيفي",
+"de": "Sommerwoche",
+"es": "Una semana de verano",
+"fa": "یک هفته تابستانی",
+"fr": "Semaine d'été",
+"id": "Seminggu di musim panas",
+"it": "Settimana estiva",
+"ja": "夏の1週間",
+"ko": "여름 일주일",
+"pt-BR": "Semana de verão",
+"zh-Hans": "夏季一周"
+},
 "Telegraph rates it higher": {
 "ar": "تقييم Telegraph أعلى",
 "de": "Telegraph bewertet höher",
@@ -1994,6 +2111,19 @@
 "ko": "Stay Odds 개선에 도움을 주셔서 감사합니다!",
 "pt-BR": "Obrigado por ajudar a melhorar o Stay Odds!",
 "zh-Hans": "感谢你帮助改进 Stay Odds!"
+},
+"That hotel page wasn’t found": {
+"ar": "لم يتم العثور على صفحة هذا الفندق",
+"de": "Diese Hotelseite wurde nicht gefunden",
+"es": "No se ha encontrado la página de ese hotel",
+"fa": "صفحه این هتل پیدا نشد",
+"fr": "Cette page d'hôtel est introuvable",
+"id": "Halaman hotel itu tidak ditemukan",
+"it": "La pagina di questo hotel non è stata trovata",
+"ja": "そのホテルのページは見つかりませんでした",
+"ko": "해당 호텔 페이지를 찾을 수 없습니다",
+"pt-BR": "A página desse hotel não foi encontrada",
+"zh-Hans": "未找到该酒店页面"
 },
 "The Uncharted Itinerary matched the wider consensus.": {
 "ar": "جاء تقييم The Uncharted Itinerary متوافقًا مع الإجماع العام.",
@@ -2112,6 +2242,19 @@
 "pt-BR": "Top {0}–{1} ({2})",
 "zh-Hans": "前 {0}–{1} 名({2})"
 },
+"Trip Builder": {
+"ar": "مُخطِّط الرحلات",
+"de": "Reiseplaner",
+"es": "Planificador de viajes",
+"fa": "برنامه‌ساز سفر",
+"fr": "Planificateur de voyage",
+"id": "Perencana Perjalanan",
+"it": "Pianificatore di viaggio",
+"ja": "旅行プランナー",
+"ko": "여행 플래너",
+"pt-BR": "Planejador de viagens",
+"zh-Hans": "行程规划"
+},
 "Tripadvisor review": {
 "ar": "مراجعة على Tripadvisor",
 "de": "Tripadvisor-Bewertung",
@@ -2202,6 +2345,19 @@
 "ko": "인증됨",
 "pt-BR": "VERIFICADO",
 "zh-Hans": "已验证"
+},
+"Valentine's": {
+"ar": "عيد الحب",
+"de": "Valentinstag",
+"es": "San Valentín",
+"fa": "ولنتاین",
+"fr": "Saint-Valentin",
+"id": "Hari Valentine",
+"it": "San Valentino",
+"ja": "バレンタイン",
+"ko": "밸런타인데이",
+"pt-BR": "Dia dos Namorados",
+"zh-Hans": "情人节"
 },
 "Verdict: One of my absolute favorites": {
 "ar": "الحكم: من أكثر الفنادق المفضلة لدي على الإطلاق",
@@ -2405,6 +2561,19 @@
 "pt-BR": "World's {0} Best: top {1}",
 "zh-Hans": "World's {0} Best 前 {1}"
 },
+"Would you use this as an app?": {
+"ar": "هل ستستخدم هذا كتطبيق؟",
+"de": "Würdest du das als App nutzen?",
+"es": "¿Lo usarías como app?",
+"fa": "آیا از این به‌صورت اپ استفاده می‌کنید؟",
+"fr": "L'utiliseriez-vous comme appli ?",
+"id": "Apakah Anda akan memakai ini sebagai aplikasi?",
+"it": "Lo useresti come app?",
+"ja": "アプリとして使いたいですか?",
+"ko": "앱으로 사용하시겠어요?",
+"pt-BR": "Você usaria isto como app?",
+"zh-Hans": "你会把它当作 App 使用吗?"
+},
 "Your feedback goes straight to our roadmap.": {
 "ar": "تذهب ملاحظاتك مباشرة إلى خطة عملنا.",
 "de": "Dein Feedback fließt direkt in unsere Roadmap ein.",
@@ -2430,6 +2599,19 @@
 "ko": "개 브랜드 비교",
 "pt-BR": "marcas comparadas",
 "zh-Hans": "个品牌对比"
+},
+"by {s}": {
+"ar": "بواسطة {s}",
+"de": "von {s}",
+"es": "por {s}",
+"fa": "توسط {s}",
+"fr": "par {s}",
+"id": "oleh {s}",
+"it": "di {s}",
+"ja": "{s}による",
+"ko": "{s} 제공",
+"pt-BR": "por {s}",
+"zh-Hans": "由 {s} 出品"
 },
 "critics = guests": {
 "ar": "النقاد = النزلاء",
