@@ -799,3 +799,12 @@ Status
 1. App hotel pages redesigned (OTA): one scroll of grouped lists, guest scores first, one "More" menu instead of six buttons, Map in the iOS rail. New loading screen "Your Travel Sidekick." with "From The Uncharted Itinerary on YouTube". Details: stayscore-app CLAUDE_HANDOVER.md.
 2. Website hotel pages: to be matched to the app layout AFTER the translation session's hotel-page pattern layer (data/i18n-manual) settles, so the two don't clash. Keep existing English strings where possible so the templates still match.
 3. Rating gaps: browser sweep in progress (Google Maps, Tripadvisor pages via JSON-LD, Booking.com/Expedia). Results staged locally (gapfill ta.json / google.json / extra.json), NOT yet applied or sent to Supabase. Castel Maurn found: Booking.com 9.9 (97), Expedia 10 (3).
+
+## 5 Dec 2026 (afternoon): rating gap-fill merged (browser, no Supabase writes)
+- Commit e3568c5 adds browser-checked figures to the data files that build_stayodds_site.py merges at build time:
+  - data/tripadvisor.json: 14 hotels (JSON-LD aggregateRating from each Tripadvisor listing page; removed from "unmatched").
+  - data/google-ratings.json: 27 hotels (rating and count shown on the Google Maps place page).
+  - data/browser-extra-sources.json: 1,440 Booking.com/Expedia rows across 800 hotels (Booking JSON-LD, Expedia microdata; scale 10).
+- Left out on purpose: 35 needsRecheck and 278 notFound entries (staging copies in the session only).
+- NOT LIVE YET: hotel pages only change after `build_stayodds_site.py --data-only` regenerates data/stayodds-directory.json (apply-pending-reviews.yml, then publish-stayodds.yml). Run that when Oliver OKs it.
+- Still to decide (Oliver): Hilton Frankfurt Gravenbruch, The Opposite House (both possibly closed), Seaham Hall (use), St Regis Aspen (skip), Lyla (show, don't count). Duplicate entries to merge: j-k-place-capri/jk-place-capri, art-paradiso ×2, nyungwe ×2, primland ×2, courtyard danang ×2, murtoli ×2.
