@@ -792,7 +792,7 @@ Status
   zh-Hans, ko, fa, id (it ~300, ar done, es/pt/fr/de done by Gemini). Batches: `/home/claude/work/wb/NNN.txt`
   (English line, then `ja|zh-Hans|ko|fa|id`), merged with `python3 scripts/merge_manual.py <files>` into
   `data/i18n-manual/<lang>.json`. Work list in order: `/home/claude/work/leaves.json` (from the coverage check).
-  Done so far: batches 001–010 (941 phrases; Fat Voyage lines, T+L list line as patterns) + name-slot patterns and "…" shortened-card matching. Video titles are
+  Done so far: batches 001–010 (954 phrases; Fat Voyage lines, T+L list line as patterns) + name-slot patterns and "…" shortened-card matching. Video titles are
   skipped on purpose. Remaining list re-filtered each session (see leaves.json).
 
 ### 5 Dec 2026 (app session): hotel page redesign + rating gap sweep
