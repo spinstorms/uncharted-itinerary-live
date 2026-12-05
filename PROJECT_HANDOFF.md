@@ -785,3 +785,8 @@ Status
   files); ~1,780 app phrases still to add to `lib/i18n-dict.json` for all 11 languages, then OTA.
 - [ ] Summaries/write-ups: ~9,800 phrases per language into `data/i18n-manual/<lang>.json` (it, ar, ja, id, fa,
   zh-Hans, ko). Coverage check: build the site, then `python3 /tmp/cov.py <lang>` (script in this log's commit msg).
+
+### 5 Dec 2026 (app session): hotel page redesign + rating gap sweep
+1. App hotel pages redesigned (OTA): one scroll of grouped lists, guest scores first, one "More" menu instead of six buttons, Map in the iOS rail. New loading screen "Your Travel Sidekick." with "From The Uncharted Itinerary on YouTube". Details: stayscore-app CLAUDE_HANDOVER.md.
+2. Website hotel pages: to be matched to the app layout AFTER the translation session's hotel-page pattern layer (data/i18n-manual) settles, so the two don't clash. Keep existing English strings where possible so the templates still match.
+3. Rating gaps: browser sweep in progress (Google Maps, Tripadvisor pages via JSON-LD, Booking.com/Expedia). Results staged locally (gapfill ta.json / google.json / extra.json), NOT yet applied or sent to Supabase. Castel Maurn found: Booking.com 9.9 (97), Expedia 10 (3).
