@@ -12,6 +12,8 @@ A summary for the next agent. Read this first; only open the files it points to.
 > Test both on a real Watch and iPhone before calling them done. Don't mark either done from the code alone.
 
 
+- 5 Dec 2026: Trip Planner "Open in the app" button: the whole trip goes inside a link (stayodds.com/join/?t=… or stayodds://import-trip?t=…), shown as a QR code on computers; the app adds/refreshes it (stayscore-app lib/webTripImport.ts). No server, no Supabase.
+
 ## What StayOdds is
 Luxury-hotel data site (stayodds.com) plus an Expo app (iOS + Android), run by Oliver (The Uncharted Itinerary, a UK luxury travel YouTuber). Each hotel gets a StayOdds % built from real sources only: guest ratings, critics, and Oliver's own stays.
 
@@ -794,7 +796,7 @@ Status
   (English line, then `ja|zh-Hans|ko|fa|id`), merged with `python3 scripts/merge_manual.py <files>` into
   `data/i18n-manual/<lang>.json`. Work list in order: `/home/claude/work/leaves.json` (from the coverage check).
 
-  Done so far: batches 001–011 (1,061 phrases; Fat Voyage lines, T+L list line as patterns) + name-slot patterns and "…" shortened-card matching. Video titles are
+  Done so far: batches 001–012 (1,159 phrases; Fat Voyage lines, T+L list line as patterns) + name-slot patterns and "…" shortened-card matching. Video titles are
   skipped on purpose. Remaining list re-filtered each session (see leaves.json).
 
 ### 5 Dec 2026 (app session): hotel page redesign + rating gap sweep

@@ -285,6 +285,72 @@
 
   function pairKey(a, b) { return a + '__' + b; }
 
+  /* "Open in the app": the whole trip goes inside a link (no server, no bandwidth). On a phone it opens the app
+     straight away; on a computer it shows a QR code to scan with the phone. The app adds or refreshes the trip. */
+  function tripLinkToken(trip) {
+    var p = { v: 1, id: trip.id, n: trip.name || 'My trip', h: trip.hotelIds || [] };
+    if (trip.month) p.m = trip.month;
+    if (trip.startDate) p.s = trip.startDate;
+    if (trip.nightsByHotel && Object.keys(trip.nightsByHotel).length) p.nt = trip.nightsByHotel;
+    if (trip.rateByHotel && Object.keys(trip.rateByHotel).length) p.r = trip.rateByHotel;
+    if (trip.legsByPair && Object.keys(trip.legsByPair).length) {
+      p.l = {};
+      Object.keys(trip.legsByPair).forEach(function (k) {
+        var l = trip.legsByPair[k] || {}, o = {};
+        ['mode', 'carrier', 'duration', 'cost', 'notes', 'date', 'departTime', 'arriveTime', 'fromCode', 'toCode'].forEach(function (f) { if (l[f] != null && l[f] !== '' && l[f] !== 0) o[f] = l[f]; });
+        if (o.mode) p.l[k] = o;
+      });
+    }
+    var bytes = new TextEncoder().encode(JSON.stringify(p)), bin = '';
+    for (var i = 0; i < bytes.length; i++) bin += String.fromCharCode(bytes[i]);
+    return btoa(bin).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+  }
+  function openInApp(trip) {
+    if (!trip || !(trip.hotelIds || []).length) return;
+    var tk = tripLinkToken(trip);
+    var appUrl = 'stayodds://import-trip?t=' + tk;
+    var webUrl = 'https://stayodds.com/join/?t=' + tk;
+    var phone = /iPhone|iPad|Android/i.test(navigator.userAgent) || (navigator.maxTouchPoints > 1 && /Mac/.test(navigator.platform));
+    var old = document.getElementById('tbAppModal'); if (old) old.remove();
+    var m = document.createElement('div');
+    m.id = 'tbAppModal';
+    m.style.cssText = 'position:fixed;inset:0;z-index:9999;background:rgba(20,18,16,.6);display:flex;align-items:center;justify-content:center;padding:20px';
+    m.innerHTML =
+      '<div style="background:#FFFDF9;color:#1B1A17;border-radius:22px;max-width:380px;width:100%;padding:24px;text-align:center;box-shadow:0 20px 60px rgba(0,0,0,.3);font-family:inherit">' +
+        '<div style="font-size:12px;font-weight:800;letter-spacing:.08em;color:#E8501A">OPEN IN THE APP</div>' +
+        '<h3 style="margin:6px 0 4px;font-size:22px">' + esc(trip.name || 'My trip') + '</h3>' +
+        '<p style="margin:0 0 14px;color:#4A443C;font-size:14px;line-height:1.45">' + (phone ? 'Adds this trip to the StayOdds app on this phone, with its hotels, nights, dates and flights.' : 'Scan with your phone\'s camera, then tap the link. The trip arrives with its hotels, nights, dates and flights.') + '</p>' +
+        (phone ? '' : '<div id="tbAppQr" style="display:flex;justify-content:center;margin:4px 0 14px;min-height:200px;align-items:center;color:#6B6257;font-size:13px">Making the code…</div>') +
+        '<a href="' + esc(phone ? appUrl : webUrl) + '" style="display:block;background:#E8501A;color:#fff;font-weight:800;border-radius:999px;padding:13px 16px;text-decoration:none">' + (phone ? 'Open in StayOdds' : 'Open the link') + '</a>' +
+        '<button type="button" id="tbAppCopy" style="margin-top:10px;background:none;border:1px solid #E7DCC8;border-radius:999px;padding:10px 16px;font-weight:700;cursor:pointer;width:100%">Copy link</button>' +
+        '<p style="margin:12px 0 0;font-size:12px;color:#6B6257">No app yet? <a href="https://apps.apple.com/app/id6839838086" target="_blank" rel="noopener">App Store</a> · <a href="https://play.google.com/store/apps/details?id=com.stayodds.app" target="_blank" rel="noopener">Google Play</a>. Opening the link again later updates the same trip.</p>' +
+        '<button type="button" id="tbAppClose" aria-label="Close" style="margin-top:12px;background:none;border:0;color:#6B6257;font-weight:700;cursor:pointer">Close</button>' +
+      '</div>';
+    document.body.appendChild(m);
+    m.addEventListener('click', function (e) { if (e.target === m) m.remove(); });
+    document.getElementById('tbAppClose').addEventListener('click', function () { m.remove(); });
+    document.getElementById('tbAppCopy').addEventListener('click', function () {
+      try { navigator.clipboard.writeText(webUrl); this.textContent = 'Copied'; } catch (e) {}
+    });
+    if (!phone) {
+      var draw = function () {
+        var box = document.getElementById('tbAppQr'); if (!box) return;
+        try {
+          var qr = window.qrcode(0, 'L'); qr.addData(webUrl); qr.make();
+          box.innerHTML = qr.createSvgTag({ cellSize: 3, margin: 2, scalable: true });
+          var svg = box.querySelector('svg'); if (svg) { svg.style.width = '220px'; svg.style.height = '220px'; }
+        } catch (e) { box.textContent = 'Use "Copy link" and open it on your phone.'; }
+      };
+      if (window.qrcode) draw();
+      else {
+        var sc = document.createElement('script');
+        sc.src = 'https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.js';
+        sc.onload = draw; sc.onerror = function () { var b = document.getElementById('tbAppQr'); if (b) b.textContent = 'Use "Copy link" and open it on your phone.'; };
+        document.head.appendChild(sc);
+      }
+    }
+  }
+
   // A hotel can be a stop more than once (e.g. Bangkok → Samui → back to Bangkok).
   // Repeat stays are stored as '<hotelId>~r<n>' (same as the apps); links and lookups use the base id.
   var REPEAT_SEP = '~r';
@@ -971,6 +1037,7 @@
         '<div class="tb-actions">' +
           '<button type="button" class="tb-btn-primary" id="tbAddHotelsBtn">+ Add Hotels</button>' +
           (hasLiveCapable ? '<button type="button" class="tb-btn-live" id="tbLiveRatesBtn"' + (fetchingLive ? ' disabled' : '') + '>' + (fetchingLive ? 'Checking live prices…' : (liveCount > 0 ? 'Refresh Live Prices' : 'Get Live Prices')) + '</button>' : '') +
+          '<button type="button" class="tb-btn-primary" id="tbAppBtn"' + (!schedule.length ? ' disabled' : '') + '>Open in the app</button>' +
           '<button type="button" class="tb-btn-deep" style="background:#1B1A17" id="tbShareImgBtn"' + (!schedule.length ? ' disabled' : '') + '>Share Card + Map</button>' +
           '<button type="button" class="tb-btn-outline" id="tbCalBtn"' + (!schedule.length ? ' disabled' : '') + '>Calendar (.ics)</button>' +
           '<button type="button" class="tb-btn-outline" id="tbExportBtn"' + (!schedule.length ? ' disabled' : '') + '>Text Export</button>' +
@@ -1171,6 +1238,8 @@
       lastFetchedSig = '';
       fetchLiveRatesForSchedule(schedule, true);
     });
+    var appBtn = document.getElementById('tbAppBtn');
+    if (appBtn) appBtn.addEventListener('click', function () { openInApp(trip); });
     var shareImgBtn = document.getElementById('tbShareImgBtn');
     if (shareImgBtn) shareImgBtn.addEventListener('click', function () { exportShareCardPng(trip, schedule); });
     var calBtn = document.getElementById('tbCalBtn');

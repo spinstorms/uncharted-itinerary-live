@@ -50,6 +50,21 @@
       var q = new URLSearchParams(location.search);
       var c = q.get('c'), k = q.get('k'), n = q.get('n');
       var open = document.getElementById('open');
+      // A trip planned on the website ("Open in the app"): the trip is inside the link, nothing to fetch
+      var tk = q.get('t');
+      if (tk) {
+        open.href = 'stayodds://import-trip?t=' + encodeURIComponent(tk);
+        try {
+          var b = tk.replace(/-/g, '+').replace(/_/g, '/'); b += '==='.slice((b.length + 3) % 4);
+          var bin = atob(b), pct = '';
+          for (var i = 0; i < bin.length; i++) pct += '%' + ('0' + bin.charCodeAt(i).toString(16)).slice(-2);
+          var p = JSON.parse(decodeURIComponent(pct)), hs = (p && p.h) || [];
+          document.getElementById('title').textContent = p.n || 'Your trip';
+          document.getElementById('intro').textContent = hs.length + ' hotel' + (hs.length === 1 ? '' : 's') + (p.s ? ' · from ' + p.s : '') + '. Tap below to add it to the StayOdds app on this phone.';
+        } catch (e) { document.getElementById('intro').textContent = 'Tap below to add this trip to the StayOdds app on this phone.'; }
+        var mut = document.querySelector('p.muted'); if (mut) mut.textContent = 'The trip keeps its hotels, nights, dates and flights. Opening the link again later updates the same trip.';
+        return;
+      }
       if (c && k) open.href = 'stayodds://join?c=' + encodeURIComponent(c) + '&k=' + encodeURIComponent(k) + (n ? '&n=' + encodeURIComponent(n) : '');
       if (n) document.getElementById('title').textContent = n;
       function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (ch) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch]; }); }
