@@ -18,6 +18,9 @@ concurrency:
   group: "pages-and-sync"
   cancel-in-progress: false
 
+env:
+  PYTHONPATH: ${{ github.workspace }}/scripts/hold  # holds Supabase writes while data/supabase-hold.json says so
+
 jobs:
   sync-and-build:
     runs-on: ubuntu-latest

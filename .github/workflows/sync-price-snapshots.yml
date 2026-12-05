@@ -9,6 +9,9 @@ on:
 permissions:
   contents: write
 
+env:
+  PYTHONPATH: ${{ github.workspace }}/scripts/hold  # holds Supabase writes while data/supabase-hold.json says so
+
 jobs:
   refresh-prices:
     runs-on: ubuntu-latest

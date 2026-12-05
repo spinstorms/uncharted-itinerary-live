@@ -1,0 +1,56 @@
+#!/usr/bin/env python3
+"""Send the held Supabase writes (data/supabase-queue/*.jsonl) in the order they were made, then empty the queue.
+
+Run only when Oliver says everything is finished. --dry-run lists what would be sent.
+Env: SUPABASE_URL, SUPABASE_SECRET_KEY
+"""
+from __future__ import annotations
+
+import json
+import os
+import sys
+import urllib.error
+import urllib.request
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+QDIR = ROOT / "data" / "supabase-queue"
+
+
+def main() -> int:
+    dry = "--dry-run" in sys.argv
+    files = sorted(QDIR.glob("*.jsonl"))
+    rows = [json.loads(l) for f in files for l in f.read_text(encoding="utf-8").splitlines() if l.strip()]
+    rows.sort(key=lambda r: r.get("at", ""))
+    print(f"{len(rows)} held write(s) in {len(files)} file(s)")
+    if dry:
+        for r in rows:
+            print(f"  {r['at']} {r['method']} {r['path'][:120]}  ({r.get('workflow')})")
+        return 0
+    os.environ["SUPABASE_FLUSHING"] = "1"
+    base = os.environ["SUPABASE_URL"].rstrip("/")
+    key = os.environ["SUPABASE_SECRET_KEY"]
+    failed = []
+    for i, r in enumerate(rows, 1):
+        headers = dict(r.get("headers") or {})
+        headers.update({"apikey": key, "Authorization": f"Bearer {key}"})
+        body = r.get("body")
+        req = urllib.request.Request(base + r["path"], data=body.encode("utf-8") if body is not None else None,
+                                     headers=headers, method=r["method"])
+        try:
+            with urllib.request.urlopen(req, timeout=60) as resp:
+                resp.read()
+        except urllib.error.HTTPError as e:
+            failed.append({**r, "error": f"{e.code} {e.read().decode('utf-8', 'replace')[:300]}"})
+        except Exception as e:  # noqa: BLE001
+            failed.append({**r, "error": str(e)})
+    for f in files:
+        f.unlink()
+    if failed:
+        (QDIR / "failed.jsonl").write_text("".join(json.dumps(x, ensure_ascii=False) + "\n" for x in failed), encoding="utf-8")
+    print(f"sent {len(rows) - len(failed)}, failed {len(failed)}" + (" (kept in data/supabase-queue/failed.jsonl)" if failed else ""))
+    return 1 if failed else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

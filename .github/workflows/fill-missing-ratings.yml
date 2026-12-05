@@ -28,6 +28,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
+  PYTHONPATH: ${{ github.workspace }}/scripts/hold  # holds Supabase writes while data/supabase-hold.json says so
   SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
   SUPABASE_PUBLISHABLE_KEY: ${{ secrets.SUPABASE_PUBLISHABLE_KEY }}
   SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}

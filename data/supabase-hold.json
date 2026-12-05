@@ -1,0 +1,1 @@
+{"hold": true, "note": "Oliver 5 Dec 2026: hold every Supabase write in data/supabase-queue/ until he says everything is finished; then run flush-supabase-queue.yml and set hold to false."}

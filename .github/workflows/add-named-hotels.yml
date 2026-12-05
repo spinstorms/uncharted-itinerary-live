@@ -15,6 +15,9 @@ on:
 permissions:
   contents: read
 
+env:
+  PYTHONPATH: ${{ github.workspace }}/scripts/hold  # holds Supabase writes while data/supabase-hold.json says so
+
 jobs:
   add:
     runs-on: ubuntu-24.04

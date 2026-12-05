@@ -11,6 +11,9 @@ concurrency:
   group: complete-hotels
   cancel-in-progress: false
 
+env:
+  PYTHONPATH: ${{ github.workspace }}/scripts/hold  # holds Supabase writes while data/supabase-hold.json says so
+
 jobs:
   regions:
     runs-on: ubuntu-latest
