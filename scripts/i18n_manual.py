@@ -296,6 +296,8 @@ def translate(lang: str, s: str, known: dict[str, str] | None = None, depth: int
     te = templates().get(tpl)
     if te and te.get(lang):
         return a + fill(te[lang], nums) + b
+    if nums and tpl in ex:
+        return a + fill(ex[tpl], nums) + b
     r = rules(core, lang, known)
     if r:
         return a + r + b

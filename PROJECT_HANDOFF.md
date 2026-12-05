@@ -781,10 +781,18 @@ Status
 - [x] 5 Dec 12:30 — pattern layer: ~84,000 hotel-page strings per language now translated for it, ar, ja, id, fa,
   zh-Hans, ko (counts, distances, prices, ranks, score breakdowns, medians, "better-rated options", water, dates,
   traveller types, video labels, SEO titles).
-- [ ] App: every Text now goes through `tr()` (stayscore-app `lib/TText.tsx`, imported instead of RN Text in 61
-  files); ~1,780 app phrases still to add to `lib/i18n-dict.json` for all 11 languages, then OTA.
-- [ ] Summaries/write-ups: ~9,800 phrases per language into `data/i18n-manual/<lang>.json` (it, ar, ja, id, fa,
-  zh-Hans, ko). Coverage check: build the site, then `python3 /tmp/cov.py <lang>` (script in this log's commit msg).
+- [x] App: every Text goes through `tr()` (stayscore-app `lib/TText.tsx`); 2,027 app phrases in `lib/i18n-dict.json`
+  for all 11 languages; OTA sent 5 Dec 13:00.
+- [x] 5 Dec 13:10 — website text drawn by the page's own scripts (buttons, filters, "Part of …", "Check prices · from
+  £N", score lines, trip builder, feedback box, dates): `assets/stayodds-i18n.js` now matches numbers ({0}…), name
+  slots ({s}), edge symbols, " · " parts, "(Place, Country)" and months, like the app's `tr()`. Template keys go into
+  every language's common.json. Checked live: home page and Finolhu page in es/ja are now Spanish/Japanese apart from
+  names, video titles and the write-ups below.
+- [ ] Write-ups/summaries (AI chips like "Friendly staff", verdicts, standouts): ~8,800 phrases still missing in ja,
+  zh-Hans, ko, fa, id (it ~300, ar done, es/pt/fr/de done by Gemini). Batches: `/home/claude/work/wb/NNN.txt`
+  (English line, then `ja|zh-Hans|ko|fa|id`), merged with `python3 scripts/merge_manual.py <files>` into
+  `data/i18n-manual/<lang>.json`. Work list in order: `/home/claude/work/leaves.json` (from the coverage check).
+  Done so far: batch 001 (150 phrases).
 
 ### 5 Dec 2026 (app session): hotel page redesign + rating gap sweep
 1. App hotel pages redesigned (OTA): one scroll of grouped lists, guest scores first, one "More" menu instead of six buttons, Map in the iOS rail. New loading screen "Your Travel Sidekick." with "From The Uncharted Itinerary on YouTube". Details: stayscore-app CLAUDE_HANDOVER.md.
