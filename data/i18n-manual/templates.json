@@ -446,6 +446,45 @@
 "ko": "{language}로 작성됨",
 "zh-Hans": "以{language}撰写"
 },
+"A great stay, and guests agree with us.": {
+"ar": "إقامة رائعة، ويتفق معنا النزلاء.",
+"de": "Ein großartiger Aufenthalt, und die Gäste sehen es wie wir.",
+"es": "Una gran estancia, y los huéspedes coinciden con nosotros.",
+"fa": "اقامتی عالی، و مهمانان هم با ما موافق‌اند.",
+"fr": "Un excellent séjour, et les clients sont d'accord avec nous.",
+"id": "Menginap yang luar biasa, dan tamu sependapat dengan kami.",
+"it": "Un ottimo soggiorno, e gli ospiti sono d'accordo con noi.",
+"ja": "素晴らしい滞在で、ゲストの評価も私たちと同じです。",
+"ko": "훌륭한 숙박이었고, 투숙객도 같은 평가입니다.",
+"pt-BR": "Uma ótima estadia, e os hóspedes concordam conosco.",
+"zh-Hans": "一次很棒的入住体验,住客也与我们看法一致。"
+},
+"A great stay, rated {0}/{1} by guests.": {
+"ar": "إقامة رائعة، قيّمها النزلاء بـ{0}/{1}.",
+"de": "Ein großartiger Aufenthalt, von Gästen mit {0}/{1} bewertet.",
+"es": "Una gran estancia, valorada con {0}/{1} por los huéspedes.",
+"fa": "اقامتی عالی، با امتیاز {0}/{1} از سوی مهمانان.",
+"fr": "Un excellent séjour, noté {0}/{1} par les clients.",
+"id": "Menginap yang luar biasa, dinilai {0}/{1} oleh tamu.",
+"it": "Un ottimo soggiorno, valutato {0}/{1} dagli ospiti.",
+"ja": "素晴らしい滞在。ゲスト評価は{0}/{1}です。",
+"ko": "훌륭한 숙박, 투숙객 평점 {0}/{1}.",
+"pt-BR": "Uma ótima estadia, avaliada em {0}/{1} pelos hóspedes.",
+"zh-Hans": "一次很棒的入住体验,住客评分 {0}/{1}。"
+},
+"A great stay: critics and guests agree.": {
+"ar": "إقامة رائعة: يتفق النقاد والنزلاء.",
+"de": "Ein großartiger Aufenthalt: Kritiker und Gäste sind sich einig.",
+"es": "Una gran estancia: crítica y huéspedes coinciden.",
+"fa": "اقامتی عالی: منتقدان و مهمانان هم‌نظرند.",
+"fr": "Un excellent séjour : critiques et clients sont d'accord.",
+"id": "Menginap yang luar biasa: kritikus dan tamu sepakat.",
+"it": "Un ottimo soggiorno: critica e ospiti sono d'accordo.",
+"ja": "素晴らしい滞在:評論家とゲストの評価が一致。",
+"ko": "훌륭한 숙박: 평론가와 투숙객의 평가가 일치합니다.",
+"pt-BR": "Uma ótima estadia: crítica e hóspedes concordam.",
+"zh-Hans": "一次很棒的入住体验:评论家与住客意见一致。"
+},
 "A starred restaurant doesn't lift the overall guest score: guests judge the whole stay, not just dinner.": {
 "ar": "لا يرفع المطعم الحاصل على نجمة تقييم النزلاء العام: فالنزلاء يقيّمون الإقامة كلها، لا العشاء فقط.",
 "de": "Ein Sternerestaurant hebt die Gesamtbewertung der Gäste nicht: Sie beurteilen den ganzen Aufenthalt, nicht nur das Abendessen.",
@@ -497,6 +536,32 @@
 "ko": "교통편 추가",
 "pt-BR": "Adicionar transporte",
 "zh-Hans": "添加交通"
+},
+"Airport transfers available (nearest code: {s})": {
+"ar": "خدمة التوصيل من المطار متاحة (أقرب رمز: {s})",
+"de": "Flughafentransfers verfügbar (nächster Code: {s})",
+"es": "Traslados al aeropuerto disponibles (código más cercano: {s})",
+"fa": "ترانسفر فرودگاهی موجود است (نزدیک‌ترین کد: {s})",
+"fr": "Transferts aéroport disponibles (code le plus proche : {s})",
+"id": "Antar-jemput bandara tersedia (kode terdekat: {s})",
+"it": "Transfer aeroportuali disponibili (codice più vicino: {s})",
+"ja": "空港送迎あり(最寄りコード:{s})",
+"ko": "공항 픽업 가능 (가장 가까운 코드: {s})",
+"pt-BR": "Traslados do aeroporto disponíveis (código mais próximo: {s})",
+"zh-Hans": "提供机场接送(最近机场代码:{s})"
+},
+"Airport transfers listed ({s})": {
+"ar": "خدمة التوصيل من المطار مدرجة ({s})",
+"de": "Flughafentransfers angeboten ({s})",
+"es": "Traslados al aeropuerto indicados ({s})",
+"fa": "ترانسفر فرودگاهی ذکر شده ({s})",
+"fr": "Transferts aéroport proposés ({s})",
+"id": "Antar-jemput bandara tercantum ({s})",
+"it": "Transfer aeroportuali indicati ({s})",
+"ja": "空港送迎の記載あり({s})",
+"ko": "공항 픽업 안내됨 ({s})",
+"pt-BR": "Traslados do aeroporto informados ({s})",
+"zh-Hans": "列有机场接送({s})"
 },
 "All ({0})": {
 "ar": "الكل ({0})",
@@ -640,6 +705,123 @@
 "ko": "분위기 {0}/{1}",
 "pt-BR": "Ambiente {0}/{1}",
 "zh-Hans": "氛围 {0}/{1}"
+},
+"Approx. {0} minutes east of {s}": {
+"ar": "نحو {0} دقيقة شرق {s}",
+"de": "Ca. {0} Minuten östlich von {s}",
+"es": "Aprox. {0} minutos al este de {s}",
+"fa": "حدود {0} دقیقه در شرق {s}",
+"fr": "Env. {0} minutes à l'est de {s}",
+"id": "Sekitar {0} menit di timur {s}",
+"it": "Circa {0} minuti a est di {s}",
+"ja": "{s}の東へ約{0}分",
+"ko": "{s}에서 동쪽으로 약 {0}분",
+"pt-BR": "Aprox. {0} minutos a leste de {s}",
+"zh-Hans": "位于{s}以东约 {0} 分钟车程"
+},
+"Approx. {0} minutes from {s}": {
+"ar": "نحو {0} دقيقة من {s}",
+"de": "Ca. {0} Minuten von {s}",
+"es": "Aprox. {0} minutos de {s}",
+"fa": "حدود {0} دقیقه تا {s}",
+"fr": "Env. {0} minutes de {s}",
+"id": "Sekitar {0} menit dari {s}",
+"it": "Circa {0} minuti da {s}",
+"ja": "{s}から約{0}分",
+"ko": "{s}에서 약 {0}분",
+"pt-BR": "Aprox. {0} minutos de {s}",
+"zh-Hans": "距{s}约 {0} 分钟"
+},
+"Approx. {0} minutes north of {s}": {
+"ar": "نحو {0} دقيقة شمال {s}",
+"de": "Ca. {0} Minuten nördlich von {s}",
+"es": "Aprox. {0} minutos al norte de {s}",
+"fa": "حدود {0} دقیقه در شمال {s}",
+"fr": "Env. {0} minutes au nord de {s}",
+"id": "Sekitar {0} menit di utara {s}",
+"it": "Circa {0} minuti a nord di {s}",
+"ja": "{s}の北へ約{0}分",
+"ko": "{s}에서 북쪽으로 약 {0}분",
+"pt-BR": "Aprox. {0} minutos ao norte de {s}",
+"zh-Hans": "位于{s}以北约 {0} 分钟车程"
+},
+"Approx. {0} minutes south of {s}": {
+"ar": "نحو {0} دقيقة جنوب {s}",
+"de": "Ca. {0} Minuten südlich von {s}",
+"es": "Aprox. {0} minutos al sur de {s}",
+"fa": "حدود {0} دقیقه در جنوب {s}",
+"fr": "Env. {0} minutes au sud de {s}",
+"id": "Sekitar {0} menit di selatan {s}",
+"it": "Circa {0} minuti a sud di {s}",
+"ja": "{s}の南へ約{0}分",
+"ko": "{s}에서 남쪽으로 약 {0}분",
+"pt-BR": "Aprox. {0} minutos ao sul de {s}",
+"zh-Hans": "位于{s}以南约 {0} 分钟车程"
+},
+"Approx. {0} minutes west of {s}": {
+"ar": "نحو {0} دقيقة غرب {s}",
+"de": "Ca. {0} Minuten westlich von {s}",
+"es": "Aprox. {0} minutos al oeste de {s}",
+"fa": "حدود {0} دقیقه در غرب {s}",
+"fr": "Env. {0} minutes à l'ouest de {s}",
+"id": "Sekitar {0} menit di barat {s}",
+"it": "Circa {0} minuti a ovest di {s}",
+"ja": "{s}の西へ約{0}分",
+"ko": "{s}에서 서쪽으로 약 {0}분",
+"pt-BR": "Aprox. {0} minutos a oeste de {s}",
+"zh-Hans": "位于{s}以西约 {0} 分钟车程"
+},
+"Approx. {0}–{1} minutes from {s}": {
+"ar": "نحو {0}–{1} دقيقة من {s}",
+"de": "Ca. {0}–{1} Minuten von {s}",
+"es": "Aprox. {0}–{1} minutos de {s}",
+"fa": "حدود {0} تا {1} دقیقه تا {s}",
+"fr": "Env. {0} à {1} minutes de {s}",
+"id": "Sekitar {0}–{1} menit dari {s}",
+"it": "Circa {0}–{1} minuti da {s}",
+"ja": "{s}から約{0}~{1}分",
+"ko": "{s}에서 약 {0}–{1}분",
+"pt-BR": "Aprox. {0}–{1} minutos de {s}",
+"zh-Hans": "距{s}约 {0}–{1} 分钟"
+},
+"Approx. {0}–{1} minutes from {s} depending on traffic": {
+"ar": "نحو {0}–{1} دقيقة من {s} حسب حركة المرور",
+"de": "Ca. {0}–{1} Minuten von {s}, je nach Verkehr",
+"es": "Aprox. {0}–{1} minutos de {s}, según el tráfico",
+"fa": "حدود {0} تا {1} دقیقه تا {s}، بسته به ترافیک",
+"fr": "Env. {0} à {1} minutes de {s} selon la circulation",
+"id": "Sekitar {0}–{1} menit dari {s}, tergantung lalu lintas",
+"it": "Circa {0}–{1} minuti da {s}, a seconda del traffico",
+"ja": "交通状況により{s}から約{0}~{1}分",
+"ko": "교통 상황에 따라 {s}에서 약 {0}–{1}분",
+"pt-BR": "Aprox. {0}–{1} minutos de {s}, dependendo do trânsito",
+"zh-Hans": "距{s}约 {0}–{1} 分钟(视交通情况)"
+},
+"Approx. {0}–{1} minutes north of {s}": {
+"ar": "نحو {0}–{1} دقيقة شمال {s}",
+"de": "Ca. {0}–{1} Minuten nördlich von {s}",
+"es": "Aprox. {0}–{1} minutos al norte de {s}",
+"fa": "حدود {0} تا {1} دقیقه در شمال {s}",
+"fr": "Env. {0} à {1} minutes au nord de {s}",
+"id": "Sekitar {0}–{1} menit di utara {s}",
+"it": "Circa {0}–{1} minuti a nord di {s}",
+"ja": "{s}の北へ約{0}~{1}分",
+"ko": "{s}에서 북쪽으로 약 {0}–{1}분",
+"pt-BR": "Aprox. {0}–{1} minutos ao norte de {s}",
+"zh-Hans": "位于{s}以北约 {0}–{1} 分钟车程"
+},
+"Approx. {0}–{1} minutes south of {s}": {
+"ar": "نحو {0}–{1} دقيقة جنوب {s}",
+"de": "Ca. {0}–{1} Minuten südlich von {s}",
+"es": "Aprox. {0}–{1} minutos al sur de {s}",
+"fa": "حدود {0} تا {1} دقیقه در جنوب {s}",
+"fr": "Env. {0} à {1} minutes au sud de {s}",
+"id": "Sekitar {0}–{1} menit di selatan {s}",
+"it": "Circa {0}–{1} minuti a sud di {s}",
+"ja": "{s}の南へ約{0}~{1}分",
+"ko": "{s}에서 남쪽으로 약 {0}–{1}분",
+"pt-BR": "Aprox. {0}–{1} minutos ao sul de {s}",
+"zh-Hans": "位于{s}以南约 {0}–{1} 分钟车程"
 },
 "Apr": {
 "ar": "أبريل",
@@ -1057,6 +1239,19 @@
 "pt-BR": "Verificados pessoalmente e Shorts ({0})",
 "zh-Hans": "亲身验证与短视频({0})"
 },
+"First-hand hotel verdict ({0}/{1}): Hotel review: {s}": {
+"ar": "حكم مباشر على الفندق ({0}/{1}): مراجعة الفندق: {s}",
+"de": "Urteil aus erster Hand ({0}/{1}): Hotelbewertung: {s}",
+"es": "Veredicto en primera persona ({0}/{1}): reseña del hotel: {s}",
+"fa": "داوری دست‌اول هتل ({0}/{1}): نقد هتل: {s}",
+"fr": "Verdict après séjour ({0}/{1}) : critique de l'hôtel : {s}",
+"id": "Penilaian langsung hotel ({0}/{1}): Ulasan hotel: {s}",
+"it": "Verdetto di persona ({0}/{1}): recensione dell'hotel: {s}",
+"ja": "実体験によるホテル評価({0}/{1}):ホテルレビュー:{s}",
+"ko": "직접 숙박한 호텔 평가 ({0}/{1}): 호텔 리뷰: {s}",
+"pt-BR": "Veredito em primeira mão ({0}/{1}): avaliação do hotel: {s}",
+"zh-Hans": "亲身入住评价({0}/{1}):酒店评测:{s}"
+},
 "Forbes Star-Rated ({0})": {
 "ar": "حاصلة على نجوم Forbes ({0})",
 "de": "Mit Forbes-Sternen ({0})",
@@ -1303,6 +1498,45 @@
 "ko": "투숙객 최고 평점",
 "pt-BR": "Mais bem avaliados pelos hóspedes",
 "zh-Hans": "住客最高评分"
+},
+"Guests' top-rated hotel in {s} on StayOdds.": {
+"ar": "الفندق الأعلى تقييمًا لدى النزلاء في {s} على StayOdds.",
+"de": "Das von Gästen am besten bewertete Hotel in {s} auf StayOdds.",
+"es": "El hotel mejor valorado por los huéspedes en {s} en StayOdds.",
+"fa": "بالاترین امتیاز مهمانان در میان هتل‌های {s} در StayOdds.",
+"fr": "L'hôtel le mieux noté par les clients à {s} sur StayOdds.",
+"id": "Hotel dengan nilai tamu tertinggi di {s} di StayOdds.",
+"it": "L'hotel più votato dagli ospiti a {s} su StayOdds.",
+"ja": "StayOddsで{s}のゲスト評価が最も高いホテル。",
+"ko": "StayOdds에서 {s} 투숙객 평점이 가장 높은 호텔.",
+"pt-BR": "O hotel mais bem avaliado pelos hóspedes em {s} no StayOdds.",
+"zh-Hans": "StayOdds 上{s}住客评分最高的酒店。"
+},
+"Guests' top-rated hotel in {s}.": {
+"ar": "الفندق الأعلى تقييمًا لدى النزلاء في {s}.",
+"de": "Das von Gästen am besten bewertete Hotel in {s}.",
+"es": "El hotel mejor valorado por los huéspedes en {s}.",
+"fa": "بالاترین امتیاز مهمانان در میان هتل‌های {s}.",
+"fr": "L'hôtel le mieux noté par les clients à {s}.",
+"id": "Hotel dengan nilai tamu tertinggi di {s}.",
+"it": "L'hotel più votato dagli ospiti a {s}.",
+"ja": "{s}でゲスト評価が最も高いホテル。",
+"ko": "{s}에서 투숙객 평점이 가장 높은 호텔.",
+"pt-BR": "O hotel mais bem avaliado pelos hóspedes em {s}.",
+"zh-Hans": "{s}住客评分最高的酒店。"
+},
+"Gym: Free ({0} guest report, {s} {1}). Source": {
+"ar": "الصالة الرياضية: مجانية ({0} تقرير نزيل، {s} {1}). المصدر",
+"de": "Fitnessraum: kostenlos ({0} Gästebericht, {s} {1}). Quelle",
+"es": "Gimnasio: gratis ({0} informe de huésped, {s} {1}). Fuente",
+"fa": "باشگاه: رایگان ({0} گزارش مهمان، {s} {1}). منبع",
+"fr": "Salle de sport : gratuite ({0} retour client, {s} {1}). Source",
+"id": "Gym: Gratis ({0} laporan tamu, {s} {1}). Sumber",
+"it": "Palestra: gratuita ({0} segnalazione, {s} {1}). Fonte",
+"ja": "ジム:無料(ゲスト報告{0}件、{1}年{s})。出典",
+"ko": "헬스장: 무료 (투숙객 보고 {0}건, {1}년 {s}). 출처",
+"pt-BR": "Academia: grátis ({0} relato de hóspede, {s} {1}). Fonte",
+"zh-Hans": "健身房:免费({0} 条住客反馈,{1} 年{s})。来源"
 },
 "Highest StayOdds score": {
 "ar": "أعلى تقييم StayOdds",
@@ -1735,6 +1969,19 @@
 "pt-BR": "out",
 "zh-Hans": "10月"
 },
+"Only {0} minutes from {s}": {
+"ar": "{0} دقيقة فقط من {s}",
+"de": "Nur {0} Minuten von {s}",
+"es": "Solo {0} minutos de {s}",
+"fa": "فقط {0} دقیقه تا {s}",
+"fr": "Seulement {0} minutes de {s}",
+"id": "Hanya {0} menit dari {s}",
+"it": "Solo {0} minuti da {s}",
+"ja": "{s}からわずか{0}分",
+"ko": "{s}에서 단 {0}분",
+"pt-BR": "Apenas {0} minutos de {s}",
+"zh-Hans": "距{s}仅 {0} 分钟"
+},
 "Open StayOdds Compare": {
 "ar": "افتح StayOdds Compare",
 "de": "StayOdds Compare öffnen",
@@ -1787,6 +2034,19 @@
 "pt-BR": "Marcas de pontos ({0})",
 "zh-Hans": "积分品牌({0})"
 },
+"Popular Head-to-Head Rival Matchups in {s}": {
+"ar": "مواجهات شائعة بين المنافسين في {s}",
+"de": "Beliebte Rivalen-Duelle in {s}",
+"es": "Duelos populares entre rivales en {s}",
+"fa": "رقابت‌های محبوب رودررو در {s}",
+"fr": "Duels populaires entre rivaux : {s}",
+"id": "Adu Saingan Populer di {s}",
+"it": "Sfide popolari tra rivali in {s}",
+"ja": "{s}の人気ライバル対決",
+"ko": "{s} 인기 라이벌 맞대결",
+"pt-BR": "Duelos populares entre rivais em {s}",
+"zh-Hans": "{s}热门对手正面比较"
+},
 "Published critic score (out of {0})": {
 "ar": "تقييم النقاد المنشور (من {0})",
 "de": "Veröffentlichte Kritikerwertung (von {0})",
@@ -1838,6 +2098,19 @@
 "ko": "이 여행 이름 변경",
 "pt-BR": "Renomear esta viagem",
 "zh-Hans": "重命名此行程"
+},
+"Right around the {s} luxury median (£{0}/nt across {1} priced stays).": {
+"ar": "قريب جدًا من متوسط الفخامة في {s} (£{0}/ليلة عبر {1} إقامة بأسعار).",
+"de": "Genau im Luxus-Median für {s} (£{0}/Nacht bei {1} Aufenthalten mit Preis).",
+"es": "Justo en la mediana de lujo de {s} (£{0}/noche en {1} estancias con precio).",
+"fa": "تقریباً برابر با میانه قیمت لوکس {s} (£{0}/شب در {1} اقامت دارای قیمت).",
+"fr": "Pile dans la médiane du luxe pour {s} (£{0}/nuit sur {1} séjours avec prix).",
+"id": "Sekitar median hotel mewah {s} (£{0}/malam dari {1} masa inap berharga).",
+"it": "In linea con la mediana del lusso per {s} (£{0}/notte su {1} soggiorni con prezzo).",
+"ja": "{s}のラグジュアリー中央値とほぼ同じ(価格のある{1}件の滞在で£{0}/泊)。",
+"ko": "{s} 럭셔리 중간값과 비슷함 (가격이 있는 숙박 {1}건 기준 1박 £{0}).",
+"pt-BR": "Bem na mediana de luxo de {s} (£{0}/noite em {1} estadias com preço).",
+"zh-Hans": "与{s}奢华酒店中位价基本持平({1} 个有价格的住宿,每晚 £{0})。"
 },
 "Room Quality (Hard Product)": {
 "ar": "جودة الغرفة (المنتج المادي)",
@@ -2124,6 +2397,19 @@
 "ko": "해당 호텔 페이지를 찾을 수 없습니다",
 "pt-BR": "A página desse hotel não foi encontrada",
 "zh-Hans": "未找到该酒店页面"
+},
+"The Telegraph review by {s}.": {
+"ar": "مراجعة The Telegraph بقلم {s}.",
+"de": "Telegraph-Rezension von {s}.",
+"es": "Reseña de The Telegraph por {s}.",
+"fa": "نقد The Telegraph به قلم {s}.",
+"fr": "Critique du Telegraph par {s}.",
+"id": "Ulasan The Telegraph oleh {s}.",
+"it": "Recensione del Telegraph di {s}.",
+"ja": "The Telegraphのレビュー(執筆:{s})。",
+"ko": "The Telegraph 리뷰, 글: {s}.",
+"pt-BR": "Avaliação do The Telegraph por {s}.",
+"zh-Hans": "The Telegraph 评测,作者 {s}。"
 },
 "The Uncharted Itinerary matched the wider consensus.": {
 "ar": "جاء تقييم The Uncharted Itinerary متوافقًا مع الإجماع العام.",

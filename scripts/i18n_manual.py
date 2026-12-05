@@ -44,6 +44,42 @@ def templates() -> dict[str, dict[str, str]]:
 
 
 @lru_cache(maxsize=None)
+def slot_templates() -> list[tuple["re.Pattern[str]", list[str], str]]:
+    """Templates with a "{s}" name slot ("Part of {s}", "Approx. {0} minutes from {s}"), longest first."""
+    out = []
+    for k in templates():
+        if "{s}" not in k or k.startswith("@"):
+            continue
+        slots: list[str] = []
+
+        def rep(m):
+            slots.append(m.group(1))
+            return r"(.+?)" if m.group(1) == "s" else r"(\d[\d,]*(?:\.\d+)?)"
+
+        rx = re.sub(r"\\\{(s|\d+)\\\}", rep, re.escape(k))
+        out.append((re.compile("^" + rx + "$"), slots, k))
+    out.sort(key=lambda x: -len(x[2]))
+    return out
+
+
+def fill_slots(lang: str, s: str, known: dict[str, str], depth: int) -> str | None:
+    for rx, slots, k in slot_templates():
+        m = rx.match(s)
+        if not m:
+            continue
+        t = templates()[k].get(lang)
+        if not t:
+            return None
+        for name, val in zip(slots, m.groups()):
+            if name == "s":
+                tv = translate(lang, val, known, depth + 1) if depth < 4 else None
+                val = tv if tv is not None else val
+            t = t.replace("{" + name + "}", val, 1)
+        return t
+    return None
+
+
+@lru_cache(maxsize=None)
 def vocab() -> dict[str, dict[str, dict[str, str]]]:
     return _load("vocab.json")
 
@@ -298,6 +334,9 @@ def translate(lang: str, s: str, known: dict[str, str] | None = None, depth: int
         return a + fill(te[lang], nums) + b
     if nums and tpl in ex:
         return a + fill(ex[tpl], nums) + b
+    r = fill_slots(lang, core, known, depth)
+    if r is not None:
+        return a + r + b
     r = rules(core, lang, known)
     if r:
         return a + r + b
