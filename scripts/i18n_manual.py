@@ -93,6 +93,10 @@ def fill_slots(lang: str, s: str, known: dict[str, str], depth: int) -> str | No
         for name, val in zip(slots, m.groups()):
             if name == "s":
                 tv = translate(lang, val, known, depth + 1) if depth < 4 else None
+                if tv is None and ", " in val and depth < 4:
+                    parts = [translate(lang, p, known, depth + 1) or p for p in val.split(", ")]
+                    sep = "、" if lang in ("ja", "zh-Hans") else ("، " if lang in ("ar", "fa") else ", ")
+                    tv = sep.join(parts)
                 val = tv if tv is not None else val
             t = t.replace("{" + name + "}", val, 1)
         return t
@@ -382,6 +386,8 @@ def translate(lang: str, s: str, known: dict[str, str] | None = None, depth: int
     if depth > 4:
         return None
     for sp in SPLITS:
+        if sp == " + " and "Travel + Leisure" in core:
+            continue
         if sp in core:
             parts = core.split(sp)
             out = [translate(lang, p.strip(), known, depth + 1) for p in parts]

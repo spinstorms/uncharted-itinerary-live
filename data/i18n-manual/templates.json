@@ -1187,6 +1187,32 @@
 "pt-BR": "Cada link abaixo abre com estas datas e verifica o preço ao vivo.",
 "zh-Hans": "下方每个链接都会以这些日期打开并查询实时价格。"
 },
+"Fat Favorite, scored {0}/{1} by Fat Voyage in {s}.": {
+"ar": "Fat Favorite بتقييم {0}/{1} من Fat Voyage في {s}.",
+"de": "Fat Favorite, von Fat Voyage mit {0}/{1} bewertet ({s}).",
+"es": "Fat Favorite, con {0}/{1} de Fat Voyage en {s}.",
+"fa": "Fat Favorite با امتیاز {0}/{1} از Fat Voyage در {s}.",
+"fr": "Fat Favorite, noté {0}/{1} par Fat Voyage à {s}.",
+"id": "Fat Favorite, skor {0}/{1} dari Fat Voyage di {s}.",
+"it": "Fat Favorite, con {0}/{1} da Fat Voyage a {s}.",
+"ja": "Fat Favorite:{s}でFat Voyageが{0}/{1}と評価。",
+"ko": "Fat Favorite: {s}에서 Fat Voyage가 {0}/{1}점으로 평가.",
+"pt-BR": "Fat Favorite, com nota {0}/{1} da Fat Voyage em {s}.",
+"zh-Hans": "Fat Favorite:Fat Voyage 在{s}给出 {0}/{1} 分。"
+},
+"Fat Legend, scored {0}/{1} by Fat Voyage in {s}.": {
+"ar": "Fat Legend بتقييم {0}/{1} من Fat Voyage في {s}.",
+"de": "Fat Legend, von Fat Voyage mit {0}/{1} bewertet ({s}).",
+"es": "Fat Legend, con {0}/{1} de Fat Voyage en {s}.",
+"fa": "Fat Legend با امتیاز {0}/{1} از Fat Voyage در {s}.",
+"fr": "Fat Legend, noté {0}/{1} par Fat Voyage à {s}.",
+"id": "Fat Legend, skor {0}/{1} dari Fat Voyage di {s}.",
+"it": "Fat Legend, con {0}/{1} da Fat Voyage a {s}.",
+"ja": "Fat Legend:{s}でFat Voyageが{0}/{1}と評価。",
+"ko": "Fat Legend: {s}에서 Fat Voyage가 {0}/{1}점으로 평가.",
+"pt-BR": "Fat Legend, com nota {0}/{1} da Fat Voyage em {s}.",
+"zh-Hans": "Fat Legend:Fat Voyage 在{s}给出 {0}/{1} 分。"
+},
 "Feb": {
 "ar": "فبراير",
 "de": "Feb.",
@@ -3535,6 +3561,19 @@
 "ko": "{0}박",
 "pt-BR": "{0} noites",
 "zh-Hans": "{0} 晚"
+},
+"{0} of {1} hotels on the Travel + Leisure list are in StayOdds, in published order. Source": {
+"ar": "{0} من أصل {1} فندقًا في قائمة Travel + Leisure موجودة على StayOdds، بالترتيب المنشور. المصدر",
+"de": "{0} der {1} Hotels der Travel-+-Leisure-Liste sind auf StayOdds, in veröffentlichter Reihenfolge. Quelle",
+"es": "{0} de los {1} hoteles de la lista de Travel + Leisure están en StayOdds, en el orden publicado. Fuente",
+"fa": "{0} هتل از {1} هتل فهرست Travel + Leisure در StayOdds هستند، به ترتیب انتشار. منبع",
+"fr": "{0} des {1} hôtels de la liste Travel + Leisure figurent sur StayOdds, dans l'ordre publié. Source",
+"id": "{0} dari {1} hotel dalam daftar Travel + Leisure ada di StayOdds, sesuai urutan terbit. Sumber",
+"it": "{0} dei {1} hotel della lista di Travel + Leisure sono su StayOdds, nell'ordine pubblicato. Fonte",
+"ja": "Travel + Leisureのリストに載る{1}軒のうち{0}軒をStayOddsに、公表順で掲載。出典",
+"ko": "Travel + Leisure 목록의 호텔 {1}곳 중 {0}곳이 StayOdds에 발표 순서대로 있습니다. 출처",
+"pt-BR": "{0} dos {1} hotéis da lista da Travel + Leisure estão no StayOdds, na ordem publicada. Fonte",
+"zh-Hans": "Travel + Leisure 榜单上的 {1} 家酒店中有 {0} 家收录于 StayOdds,按公布顺序排列。来源"
 },
 "{0} priced hotels": {
 "ar": "{0} فندقًا بأسعار",
