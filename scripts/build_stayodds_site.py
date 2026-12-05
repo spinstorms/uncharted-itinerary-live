@@ -98,7 +98,7 @@ def so_gallery(hid: str) -> list[dict]:
 
 def so_big(u: str) -> str:
     """Larger copy of a gallery photo for the full-screen viewer (same host, no extra cost to us)."""
-    return re.sub(r"/max\d+(x\d+)?/", "/max1280x900/", u) if "bstatic.com" in u else u
+    return re.sub(r"/max\d+(x\d+)?/", "/max1920x1080/", u) if "bstatic.com" in u else u
 
 
 def so_photo_strip(h: dict, raw_thumb: str, hero_src: str = "") -> str:
