@@ -1,0 +1,27 @@
+name: Apply hand corrections (write-only)
+
+# Writes data/property-corrections.json to the database so the apps (which read Supabase) show renames
+# straight away. PATCH/DELETE only: it reads nothing from Supabase, so it uses no egress. Manual only.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+  SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
+
+jobs:
+  corrections:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Hand corrections (data/property-corrections.json)
+        run: python3 scripts/apply_corrections.py

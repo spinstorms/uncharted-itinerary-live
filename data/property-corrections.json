@@ -130,10 +130,10 @@
       "brand": "Independent"
     },
     "the-middle-house-shanghai": {
-      "name": "Upper House Shanghai (formerly The Middle House)"
+      "name": "Upper House Shanghai"
     },
     "the-temple-house-chengdu": {
-      "name": "Upper House Chengdu (formerly The Temple House)"
+      "name": "Upper House Chengdu"
     },
     "intercontinental-hayman-island": {
       "name": "InterContinental Hayman Great Barrier Reef"
@@ -200,6 +200,21 @@
     },
     "como-maalifushi": {
       "google_place_id": "ChIJhRtuljcGSDsR83tPR1nk8hk"
+    },
+    "raffles-maldives-meradhoo": {
+      "name": "The Halcyon Private Isles Maldives, Autograph Collection",
+      "brand": "Autograph Collection"
+    },
+    "alila-yangshuo": {
+      "name": "Yangshuo Sugar House",
+      "brand": "Independent"
+    },
+    "lumiere-with-inspirato": {
+      "name": "Lumière by Dunton",
+      "brand": "Independent"
+    },
+    "etereo-auberge-riviera-maya": {
+      "name": "Etéreo, Auberge Collection"
     }
   },
   "property_facts": {
