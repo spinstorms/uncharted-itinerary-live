@@ -739,3 +739,9 @@ Oliver's rule: check renames on official sites and apply them. Only ask him if n
 - The Middle House and The Temple House are now **Upper House Shanghai** and **Upper House Chengdu** (Swire unified the names in Oct 2025). The "(formerly …)" suffix was removed.
 - Already current, no change: JW Marriott Mauritius, The Resort at Kapalua Bay, Svanata Uluwatu, Four Seasons Resort Puerto Rico, COMO Laucala, SETOUCHI RETREAT, SAii Koh Samui Villas (renamed Dec 2024), La Casa de la Playa.
 - Applied with the new manual workflow `apply-corrections.yml`, which only writes (no Supabase reads). Run 47452287678 applied 69 corrections, so the apps show the new names from their next data refresh. The website rebuild is apply-pending-reviews.
+
+## 5 Dec 2026 (02:00): App Store 1.3.0 prepared, NOT submitted
+- App Store Connect, version 1.3.0: build 37 attached; new What's New, description, promotional text and review notes saved; 6 new iPhone (1206x2622, framed with headlines) and 2 new iPad 13" screenshots uploaded (old iPhone set is in the Asset Library). Automatic release after approval is set.
+- Oliver held the submission: the Watch complications show only the grey placeholder on build 37. Fix N52 (photos decoded small and shared) is in the app repo, unconfirmed on a device. Next: check the Watch target in the simulator, Oliver says "build", swap the build in ASC to the new one and submit.
+- Also in the next build: N51 (Trip Countdown words never cut). Open: brand logo PNGs are 46-72 px tall, so they look soft when drawn big; get higher-res logos.
+- stayodds.com/app and /guide updated for 1.3.0 features.
