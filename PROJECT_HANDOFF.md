@@ -750,3 +750,8 @@ Oliver's rule: check renames on official sites and apply them. Only ask him if n
 - Fora's reply on 5 Dec 02:13 was a generic invite from Alejandra Taboada (joinus@foratravel.com): "join Fora" link (expires in 6 days) plus a Zoom demo link. It didn't answer our question.
 - Replied in the same thread to joinus@foratravel.com, asking the same question as on 4 Dec: would Fora waive or defer the first-year membership fee until the first commissions, or offer a creator or launch deal instead. Also offered to book the Zoom call.
 - Don't use the invite link (it starts the paid membership) until Oliver decides. Follow-ups follow the 3-try rule.
+
+## 5 Dec 2026 (04:20): iOS 1.3.0 build 39 submitted to App Review
+- Build 39 (commit 8a732ae): everything up to N64 plus the Watch complication fix (images kept under the watchOS size limit) and 68 sharper brand logos. Attached to version 1.3.0 in App Store Connect with the new What's New, description, promo text, review notes and screenshots; status Waiting for Review; releases automatically when approved.
+- Oliver (5 Dec): app development stops here; focus on promotion. Only fixes to working iPhone widgets, Watch complications and small OTA polish from now on.
+- Logos still on old small files and why: see CLAUDE_HANDOVER.md N53.
