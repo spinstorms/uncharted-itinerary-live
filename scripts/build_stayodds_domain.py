@@ -558,6 +558,21 @@ def main() -> None:
             f'<link rel="canonical" href="{url}"><meta http-equiv="refresh" content="0; url={url}">'
             f'<meta name="robots" content="noindex"></head><body><a href="{url}">This hotel has moved here</a></body></html>\n',
             encoding="utf-8")
+    # closed hotels: their old page points people to the hotel list
+    try:
+        removed = json.loads((ROOT / "data" / "property-corrections.json").read_text(encoding="utf-8")).get("remove") or {}
+    except Exception:
+        removed = {}
+    for rid, why in removed.items():
+        d = DIST / "stayodds" / rid
+        d.mkdir(parents=True, exist_ok=True)
+        url = f"{STAYODDS_URL}/hotels/"
+        (d / "index.html").write_text(
+            f'<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Closed</title>'
+            f'<link rel="canonical" href="{url}"><meta http-equiv="refresh" content="3; url={url}">'
+            f'<meta name="robots" content="noindex"></head><body><p>This hotel has closed ({why}).</p>'
+            f'<a href="{url}">See all StayOdds hotels</a></body></html>\n',
+            encoding="utf-8")
     for lp in list_paths:
         lfile = DIST / lp.strip("/") / "index.html"
         lfile.write_text(rewrite_html_for_stayodds(lfile.read_text(encoding="utf-8"), "destination"), encoding="utf-8")

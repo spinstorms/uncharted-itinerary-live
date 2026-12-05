@@ -3549,6 +3549,10 @@ def main() -> None:
                 have = {str(x.get(key)) for x in b.get(field) or []}
                 b[field] = (b.get(field) or []) + [x for x in a.get(field) or [] if str(x.get(key)) not in have]
         directory = [h for h in directory if h["id"] not in merges]
+    # hotels that have closed for good (property-corrections.json "remove"): left out everywhere
+    removed = set((corr.get("remove") or {}).keys())
+    if removed:
+        directory = [h for h in directory if h["id"] not in removed]
 
     brand_errors, brand_warnings = audit_hotels(directory)
     print(format_audit_summary(directory, brand_errors, brand_warnings))

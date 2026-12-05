@@ -31921,6 +31921,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "seaham-hall-hotel": {
+   "locationId": 245601,
+   "name": "Seaham Hall",
+   "rating": 4.7,
+   "reviewCount": 2674,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g315931-d245601-Reviews-Coastal_Lodge_at_Seaham_Hall-Seaham_County_Durham_England.html",
+   "status": "OPEN",
+   "fetched": "2026-12-05",
+   "source": "browser (Tripadvisor listing page; listed as \"Coastal Lodge at Seaham Hall\" at the hotel address, reviews are of Seaham Hall)"
+  },
   "seaside-grand-hotel-residencia-gran-canaria": {
    "locationId": 241730,
    "name": "Seaside Grand Hotel Residencia",
@@ -33941,6 +33953,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g1182846-d624359-Reviews-Sri_Panwa_Phuket_Luxury_Pool_Villa_Hotel-Cape_Panwa_Phuket.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-03"
+  },
+  "st-regis-aspen": {
+   "locationId": 120018,
+   "name": "The St. Regis Aspen Resort",
+   "rating": 4.4,
+   "reviewCount": 1350,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g29141-d120018-Reviews-St_Regis_Residence_Club_Aspen-Aspen_Colorado.html",
+   "status": "OPEN",
+   "fetched": "2026-12-05",
+   "source": "browser (Tripadvisor listing page; listed as \"St. Regis Residence Club, Aspen\" at the hotel address, reviews are of the hotel)"
   },
   "st-regis-bahia-beach-puerto-rico": {
    "locationId": 34064847,
@@ -44317,7 +44341,6 @@
   "quercus": "2026-12-01",
   "raffles-at-galaxy-macau": "2026-12-03",
   "sani-resort": "2026-11-27",
-  "seaham-hall-hotel": "2026-12-03",
   "seminary-hill-orchard-cidery": "2026-12-01",
   "shiguchi": "2026-12-01",
   "singita-grumeti": "2026-11-25",
@@ -44326,7 +44349,6 @@
   "soho-house-holloway": "2026-12-01",
   "soho-house-nashville": "2026-12-01",
   "soneva-kiri": "2026-11-25",
-  "st-regis-aspen": "2026-11-25",
   "star-tower-studio-city-macao": "2026-12-02",
   "sussurro": "2026-12-03",
   "the-breakers": "2026-11-25",
