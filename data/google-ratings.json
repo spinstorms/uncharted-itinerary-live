@@ -332,6 +332,13 @@
    "name": "AJWA Sultanahmet",
    "fetched": "2026-12-03"
   },
+  "akademie-street": {
+   "rating": 4.8,
+   "reviewCount": 124,
+   "name": "Akademie Street Boutique Hotel and Guest House",
+   "fetched": "2026-12-05",
+   "source": "browser (Google Maps place page)"
+  },
   "akelarre": {
    "rating": 4.5,
    "reviewCount": 2009,
@@ -3811,6 +3818,13 @@
    "reviewCount": 833,
    "name": "Château de Germigney, R&C 5 étoiles - Hôtel, Restaurant & Spa - Jura",
    "fetched": "2026-12-03"
+  },
+  "chateau-de-la-barre": {
+   "rating": 4.6,
+   "reviewCount": 26,
+   "name": "Château de La Barre",
+   "fetched": "2026-12-05",
+   "source": "browser (Google Maps place page)"
   },
   "chateau-de-la-chevre-dor": {
    "rating": 4.7,
@@ -11229,6 +11243,13 @@
    "name": "Kurulu Bay",
    "fetched": "2026-12-03"
   },
+  "kwandwe-private-game-reserve": {
+   "rating": 4.8,
+   "reviewCount": 260,
+   "name": "Kwandwe Private Game Reserve",
+   "fetched": "2026-12-05",
+   "source": "browser (Google Maps place page)"
+  },
   "l-auberge-basque": {
    "rating": 4.6,
    "reviewCount": 708,
@@ -18248,6 +18269,13 @@
    "name": "Southall Farm & Inn",
    "fetched": "2026-12-02"
   },
+  "southern-ocean-lodge": {
+   "rating": 4.5,
+   "reviewCount": 126,
+   "name": "Southern Ocean Lodge, Beckons",
+   "fetched": "2026-12-05",
+   "source": "browser (Google Maps place page)"
+  },
   "sowaka-kyoto": {
    "rating": 4.7,
    "reviewCount": 323,
@@ -21259,6 +21287,13 @@
    "name": "The Ritz-Carlton, Wolfsburg",
    "fetched": "2026-12-01"
   },
+  "the-ritz-carlton-xi-an": {
+   "rating": 4.2,
+   "reviewCount": 37,
+   "name": "西安丽思卡尔顿酒店 (The Ritz-Carlton Xi'an)",
+   "fetched": "2026-12-05",
+   "source": "browser (Google Maps place page)"
+  },
   "the-ritz-london": {
    "rating": 4.6,
    "reviewCount": 7981,
@@ -21582,6 +21617,13 @@
    "reviewCount": 1925,
    "name": "The St. Regis Le Morne Resort, Mauritius",
    "fetched": "2026-12-01"
+  },
+  "the-st-regis-lhasa-resort": {
+   "rating": 4.5,
+   "reviewCount": 67,
+   "name": "Lhasa Ruiji Holiday Hotel / 拉萨瑞吉度假酒店 (The St. Regis Lhasa Resort)",
+   "fetched": "2026-12-05",
+   "source": "browser (Google Maps place page)"
   },
   "the-st-regis-longboat-key-resort": {
    "rating": 4.4,

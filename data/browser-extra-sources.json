@@ -8583,6 +8583,14 @@
    "reviews": 61,
    "url": "https://www.booking.com/hotel/at/hirschen-schwarzenberg.en-gb.html",
    "checked": "2026-12-05"
+  },
+  {
+   "source": "Expedia",
+   "score": 8.6,
+   "scale": 10,
+   "reviews": 39,
+   "url": "https://www.expedia.co.uk/Schwarzenberg-Hotels-Gasthof-Hirschen-Schwarzenberg-Kunsthotel-Im-Bregenzerwald.h184359.Hotel-Information",
+   "checked": "2026-12-05"
   }
  ],
  "hotel-icon-hong-kong": [
@@ -10146,6 +10154,16 @@
    "checked": "2026-12-05"
   }
  ],
+ "jumeirah-himalayas-hotel-shanghai": [
+  {
+   "source": "Booking.com",
+   "score": 7.9,
+   "scale": 10,
+   "reviews": 430,
+   "url": "https://www.booking.com/hotel/cn/jumeirah-himalayas-shanghai.en-gb.html",
+   "checked": "2026-12-05"
+  }
+ ],
  "jumeirah-mallorca": [
   {
    "source": "Condé Nast Traveller",
@@ -11360,6 +11378,14 @@
    "scale": 10,
    "reviews": 428,
    "url": "https://www.booking.com/hotel/fr/le-chateau-de-beaulieu.en-gb.html",
+   "checked": "2026-12-05"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.0,
+   "scale": 10,
+   "reviews": 56,
+   "url": "https://www.expedia.co.uk/Busnes-Hotels-Le-Chateau-De-Beaulieu.h1981540.Hotel-Information",
    "checked": "2026-12-05"
   }
  ],
@@ -12932,6 +12958,14 @@
    "scale": 10,
    "reviews": 174,
    "url": "https://www.booking.com/hotel/es/paradisus-fuerteventura.en-gb.html",
+   "checked": "2026-12-05"
+  },
+  {
+   "source": "Expedia",
+   "score": 8.4,
+   "scale": 10,
+   "reviews": 7,
+   "url": "https://www.expedia.co.uk/Pajara-Hotels-Paradisus-By-Melia-Fuerteventura.h525756.Hotel-Information",
    "checked": "2026-12-05"
   }
  ],
@@ -14806,6 +14840,14 @@
    "scale": 10,
    "reviews": 23,
    "url": "https://www.booking.com/hotel/at/gasthof-post.en-gb.html",
+   "checked": "2026-12-05"
+  },
+  {
+   "source": "Expedia",
+   "score": 10.0,
+   "scale": 10,
+   "reviews": 8,
+   "url": "https://www.expedia.co.uk/Lech-Am-Arlberg-Hotels-Gasthof-Post.h428641.Hotel-Information",
    "checked": "2026-12-05"
   }
  ],
@@ -20789,6 +20831,14 @@
    "scale": 10,
    "reviews": 17,
    "url": "https://www.booking.com/hotel/it/fontelunga-amp-villas.en-gb.html",
+   "checked": "2026-12-05"
+  },
+  {
+   "source": "Expedia",
+   "score": 10.0,
+   "scale": 10,
+   "reviews": 10,
+   "url": "https://www.expedia.co.uk/Arezzo-Hotels-Fontelunga-Hotel-Villas.h573299.Hotel-Information",
    "checked": "2026-12-05"
   }
  ],
