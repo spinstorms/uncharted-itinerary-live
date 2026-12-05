@@ -745,3 +745,8 @@ Oliver's rule: check renames on official sites and apply them. Only ask him if n
 - Oliver held the submission: the Watch complications show only the grey placeholder on build 37. Fix N52 (photos decoded small and shared) is in the app repo, unconfirmed on a device. Next: check the Watch target in the simulator, Oliver says "build", swap the build in ASC to the new one and submit.
 - Also in the next build: N51 (Trip Countdown words never cut). Open: brand logo PNGs are 46-72 px tall, so they look soft when drawn big; get higher-res logos.
 - stayodds.com/app and /guide updated for 1.3.0 features.
+
+### 5 Dec 2026 (02:40): Fora follow-up
+- Fora's reply on 5 Dec 02:13 was a generic invite from Alejandra Taboada (joinus@foratravel.com): "join Fora" link (expires in 6 days) plus a Zoom demo link. It didn't answer our question.
+- Replied in the same thread to joinus@foratravel.com, asking the same question as on 4 Dec: would Fora waive or defer the first-year membership fee until the first commissions, or offer a creator or launch deal instead. Also offered to book the Zoom call.
+- Don't use the invite link (it starts the paid membership) until Oliver decides. Follow-ups follow the 3-try rule.
