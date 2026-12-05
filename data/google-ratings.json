@@ -78,6 +78,13 @@
    "name": "1 Hotel West Hollywood",
    "fetched": "2026-11-25"
   },
+  "100-princes-street": {
+   "rating": 4.9,
+   "reviewCount": 117,
+   "name": "100 Princes Street",
+   "fetched": "2026-12-05",
+   "source": "browser (Google Maps place page)"
+  },
   "137-pillars-house": {
    "rating": 4.7,
    "reviewCount": 519,
@@ -107,6 +114,13 @@
    "reviewCount": 115,
    "name": "21 Nettleton",
    "fetched": "2026-12-03"
+  },
+  "22-summits-boutique-hotel": {
+   "rating": 4.8,
+   "reviewCount": 303,
+   "name": "THE SIXTEEN 20",
+   "fetched": "2026-12-05",
+   "source": "browser (Google Maps place page)"
   },
   "25hours-hotel-paper-island": {
    "rating": 4.7,
@@ -2148,6 +2162,13 @@
    "name": "Bawah Reserve",
    "fetched": "2026-11-25"
   },
+  "bay-of-many-coves": {
+   "rating": 4.5,
+   "reviewCount": 77,
+   "name": "Bay of Many Coves Resort",
+   "fetched": "2026-12-05",
+   "source": "browser (Google Maps place page)"
+  },
   "bayerischer-hof-munich": {
    "rating": 4.4,
    "reviewCount": 4637,
@@ -2760,6 +2781,13 @@
    "name": "Britannia Hotel",
    "fetched": "2026-11-25"
   },
+  "broadwick-soho": {
+   "rating": 4.7,
+   "reviewCount": 294,
+   "name": "Broadwick Soho",
+   "fetched": "2026-12-05",
+   "source": "browser (Google Maps place page)"
+  },
   "brown-s-avenue-hotel": {
    "rating": 4.6,
    "reviewCount": 290,
@@ -2909,6 +2937,13 @@
    "reviewCount": 262,
    "name": "Caerula Mar Club",
    "fetched": "2026-12-01"
+  },
+  "caesar-augustus": {
+   "rating": 4.8,
+   "reviewCount": 645,
+   "name": "Hotel Caesar Augustus",
+   "fetched": "2026-12-05",
+   "source": "browser (Google Maps place page)"
   },
   "cala-de-mar-resort-spa-ixtapa": {
    "rating": 4.7,
@@ -3216,6 +3251,13 @@
    "name": "Regent Carlton Cannes",
    "fetched": "2026-11-25"
   },
+  "carlton-hotel-st-moritz": {
+   "rating": 4.7,
+   "reviewCount": 207,
+   "name": "Carlton Hotel St. Moritz",
+   "fetched": "2026-12-05",
+   "source": "browser (Google Maps place page)"
+  },
   "carmel-taiba-exclusive-resort": {
    "rating": 4.6,
    "reviewCount": 791,
@@ -3474,6 +3516,13 @@
    "name": "Casas del XVI, Vignette Collection",
    "fetched": "2026-12-03"
   },
+  "cascioni-eco-retreat": {
+   "rating": 4.8,
+   "reviewCount": 98,
+   "name": "Cascioni Eco Retreat",
+   "fetched": "2026-12-05",
+   "source": "browser (Google Maps place page)"
+  },
   "cashel-palace": {
    "rating": 4.7,
    "reviewCount": 745,
@@ -3533,6 +3582,13 @@
    "reviewCount": 803,
    "name": "Castelbrac Hôtel & Spa",
    "fetched": "2026-11-25"
+  },
+  "castelfalfi": {
+   "rating": 4.7,
+   "reviewCount": 671,
+   "name": "Castelfalfi Hotel",
+   "fetched": "2026-12-05",
+   "source": "browser (Google Maps place page)"
   },
   "castell-son-claret": {
    "rating": 4.7,
@@ -4716,6 +4772,13 @@
    "name": "Coworth Park",
    "fetched": "2026-11-25"
   },
+  "crillon-le-brave": {
+   "rating": 4.6,
+   "reviewCount": 560,
+   "name": "Hôtel Crillon le Brave - Provence",
+   "fetched": "2026-12-05",
+   "source": "browser (Google Maps place page)"
+  },
   "cristine-bedfor-mahon": {
    "rating": 4.8,
    "reviewCount": 477,
@@ -5255,6 +5318,13 @@
    "reviewCount": 468,
    "name": "Dunas de Formentera, a Small Luxury Hotel of the World",
    "fetched": "2026-12-01"
+  },
+  "dunton-hot-springs": {
+   "rating": 4.7,
+   "reviewCount": 155,
+   "name": "Dunton Hot Springs",
+   "fetched": "2026-12-05",
+   "source": "browser (Google Maps place page)"
   },
   "dusit-thani-bangkok": {
    "rating": 4.8,
@@ -6090,6 +6160,13 @@
    "name": "Hotel Fasano Salvador",
    "fetched": "2026-12-03"
   },
+  "fasano-sao-paulo": {
+   "rating": 4.8,
+   "reviewCount": 2475,
+   "name": "Fasano Hotel (Hotel Fasano São Paulo)",
+   "fetched": "2026-12-05",
+   "source": "browser (Google Maps place page)"
+  },
   "fasano-trancoso": {
    "rating": 4.6,
    "reviewCount": 553,
@@ -6101,6 +6178,13 @@
    "reviewCount": 69,
    "name": "Faubourg 21",
    "fetched": "2026-12-03"
+  },
+  "faustino-gran": {
+   "rating": 4.2,
+   "reviewCount": 574,
+   "name": "Faustino Gran Relais & Chateaux",
+   "fetched": "2026-12-05",
+   "source": "browser (Google Maps place page)"
   },
   "fausto-by-andean": {
    "rating": 5.0,
@@ -8028,6 +8112,13 @@
    "name": "Heights House Hotel",
    "fetched": "2026-12-03"
   },
+  "heights-melasti-bali": {
+   "rating": 5.0,
+   "reviewCount": 9,
+   "name": "The Heights - Melasti by Conceptive",
+   "fetched": "2026-12-05",
+   "source": "browser (Google Maps place page)"
+  },
   "helena-bay-lodge": {
    "rating": 4.4,
    "reviewCount": 23,
@@ -8339,6 +8430,13 @@
    "reviewCount": 1233,
    "name": "Hotel Altus Palace - Destigo Hotels",
    "fetched": "2026-12-03"
+  },
+  "hotel-amade-chateau": {
+   "rating": 4.7,
+   "reviewCount": 221,
+   "name": "Hotel Amade Chateau",
+   "fetched": "2026-12-05",
+   "source": "browser (Google Maps place page)"
   },
   "hotel-amatte": {
    "rating": 4.6,
@@ -10620,6 +10718,13 @@
    "name": "JW Marriott Hotel Cairo",
    "fetched": "2026-12-01"
   },
+  "jw-marriott-hotel-chandigarh": {
+   "rating": 4.4,
+   "reviewCount": 2066,
+   "name": "JW Marriott Hotel Chandigarh",
+   "fetched": "2026-12-05",
+   "source": "browser (Google Maps place page)"
+  },
   "jw-marriott-hotel-frankfurt": {
    "rating": 4.5,
    "reviewCount": 2064,
@@ -11346,6 +11451,13 @@
    "name": "Maison la Minervetta",
    "fetched": "2026-11-25"
   },
+  "la-mirande": {
+   "rating": 4.5,
+   "reviewCount": 606,
+   "name": "Hôtel La Mirande",
+   "fetched": "2026-12-05",
+   "source": "browser (Google Maps place page)"
+  },
   "la-monastica-resort-spa": {
    "rating": 4.9,
    "reviewCount": 229,
@@ -11730,6 +11842,13 @@
    "name": "Le Bristol Paris, Oetker Hotels",
    "fetched": "2026-11-25"
   },
+  "le-brittany": {
+   "rating": 4.6,
+   "reviewCount": 534,
+   "name": "Hôtel Brittany & Spa",
+   "fetched": "2026-12-05",
+   "source": "browser (Google Maps place page)"
+  },
   "le-burgundy": {
    "rating": 4.6,
    "reviewCount": 885,
@@ -11747,6 +11866,13 @@
    "reviewCount": 917,
    "name": "Le Chambard · Hôtel Restaurants Spa Alsace",
    "fetched": "2026-12-03"
+  },
+  "le-chateau-de-beaulieu": {
+   "rating": 4.6,
+   "reviewCount": 648,
+   "name": "Domaine de Beaulieu",
+   "fetched": "2026-12-05",
+   "source": "browser (Google Maps place page)"
   },
   "le-clair-de-la-plume": {
    "rating": 4.6,
@@ -12263,6 +12389,13 @@
    "reviewCount": 128,
    "name": "Links House at Royal Dornoch",
    "fetched": "2026-12-03"
+  },
+  "linthwaite-house-hotel": {
+   "rating": 4.6,
+   "reviewCount": 364,
+   "name": "Linthwaite House",
+   "fetched": "2026-12-05",
+   "source": "browser (Google Maps place page)"
   },
   "lion-sands-game-reserve": {
    "rating": 4.9,
@@ -13937,6 +14070,13 @@
    "reviewCount": 2745,
    "name": "NIZUC Resort & Spa",
    "fetched": "2026-11-25"
+  },
+  "no-1-pery-square": {
+   "rating": 4.7,
+   "reviewCount": 805,
+   "name": "No. 1 Pery Square Hotel & Spa",
+   "fetched": "2026-12-05",
+   "source": "browser (Google Maps place page)"
   },
   "nobis-hotel-copenhagen": {
    "rating": 4.5,
@@ -18168,6 +18308,13 @@
    "name": "Hotel Splendide Royal Lugano",
    "fetched": "2026-12-03"
   },
+  "splendido-belmond-portofino": {
+   "rating": 4.7,
+   "reviewCount": 687,
+   "name": "Splendido, A Belmond Hotel, Portofino",
+   "fetched": "2026-12-05",
+   "source": "browser (Google Maps place page)"
+  },
   "splendido-mare-a-belmond-hotel-portofino": {
    "rating": 4.6,
    "reviewCount": 577,
@@ -19176,6 +19323,13 @@
    "name": "The Cliffside Inn",
    "fetched": "2026-12-03"
   },
+  "the-cloister-sea-island": {
+   "rating": 4.7,
+   "reviewCount": 829,
+   "name": "The Cloister at Sea Island",
+   "fetched": "2026-12-05",
+   "source": "browser (Google Maps place page)"
+  },
   "the-cloudveil-autograph-collection": {
    "rating": 4.4,
    "reviewCount": 328,
@@ -19493,6 +19647,13 @@
    "reviewCount": 1397,
    "name": "The Gritti Palace, a Luxury Collection Hotel, Venice",
    "fetched": "2026-11-25"
+  },
+  "the-grove-hertfordshire": {
+   "rating": 4.6,
+   "reviewCount": 5061,
+   "name": "The Grove Hotel – Spa and Golf",
+   "fetched": "2026-12-05",
+   "source": "browser (Google Maps place page)"
   },
   "the-guesthouse-vienna": {
    "rating": 4.6,
@@ -20141,6 +20302,13 @@
    "reviewCount": 1163,
    "name": "The Milestone Hotel and Residences",
    "fetched": "2026-12-03"
+  },
+  "the-mining-exchange-hotel": {
+   "rating": 4.4,
+   "reviewCount": 2086,
+   "name": "The Mining Exchange",
+   "fetched": "2026-12-05",
+   "source": "browser (Google Maps place page)"
   },
   "the-mirror-lake-inn-resort-and-spa": {
    "rating": 4.7,
@@ -21012,6 +21180,13 @@
    "name": "The Ritz-Carlton Ras Al Khaimah, Al Wadi Desert",
    "fetched": "2026-12-01"
   },
+  "the-ritz-carlton-residences-waikiki-beach": {
+   "rating": 4.6,
+   "reviewCount": 1743,
+   "name": "The Ritz-Carlton Residences, Waikiki Beach",
+   "fetched": "2026-12-05",
+   "source": "browser (Google Maps place page)"
+  },
   "the-ritz-carlton-reynolds-lake-oconee": {
    "rating": 4.7,
    "reviewCount": 1778,
@@ -21473,6 +21648,13 @@
    "reviewCount": 2104,
    "name": "The St. Regis Rome",
    "fetched": "2026-11-25"
+  },
+  "the-st-regis-san-francisco": {
+   "rating": 4.6,
+   "reviewCount": 1441,
+   "name": "The St. Regis San Francisco",
+   "fetched": "2026-12-05",
+   "source": "browser (Google Maps place page)"
   },
   "the-st-regis-sanya-yalong-bay-resort": {
    "rating": 4.1,
@@ -22847,6 +23029,13 @@
    "reviewCount": 321,
    "name": "Villa Spalletti Trivelli Dimora d'Epoca",
    "fetched": "2026-12-01"
+  },
+  "villa-treville-positano": {
+   "rating": 4.5,
+   "reviewCount": 299,
+   "name": "Villa TreVille",
+   "fetched": "2026-12-05",
+   "source": "browser (Google Maps place page)"
   },
   "villars-palace": {
    "rating": 4.5,
