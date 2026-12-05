@@ -554,6 +554,14 @@
    "reviews": 1,
    "url": "https://www.expedia.co.uk/Soelden-Hotels-Alpen-Wellness-Resort-Hochfirst.h3107951.Hotel-Information",
    "checked": "2026-12-05"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.3,
+   "scale": 10,
+   "reviews": 46,
+   "url": "https://www.booking.com/hotel/at/alpen-wellness-resort-hochfirst.en-gb.html",
+   "checked": "2026-12-05"
   }
  ],
  "alpenloge-hotel": [
@@ -1734,6 +1742,16 @@
    "reviews": 234,
    "url": "https://www.booking.com/hotel/us/baccarat-and-residences-new-york.en-gb.html",
    "checked": "2026-12-04"
+  }
+ ],
+ "backstage-hotel-vernissage": [
+  {
+   "source": "Booking.com",
+   "score": 9.3,
+   "scale": 10,
+   "reviews": 703,
+   "url": "https://www.booking.com/hotel/ch/backstage-boutique.en-gb.html",
+   "checked": "2026-12-05"
   }
  ],
  "baglio-oneto": [
@@ -3037,6 +3055,24 @@
    "checked": "2026-12-05"
   }
  ],
+ "capella-shanghai-jian-ye-li": [
+  {
+   "source": "Booking.com",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 127,
+   "url": "https://www.booking.com/hotel/cn/shang-hai-jian-ye-li-jia-pei-le-jiu-dian-shanghai.en-gb.html",
+   "checked": "2026-12-05"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.6,
+   "scale": 10,
+   "reviews": 67,
+   "url": "https://www.expedia.co.uk/Shanghai-Hotels-Capella-Shanghai.h19922546.Hotel-Information",
+   "checked": "2026-12-05"
+  }
+ ],
  "capella-taipei": [
   {
    "source": "Booking.com",
@@ -3814,6 +3850,34 @@
    "scale": 10,
    "reviews": 125,
    "url": "https://www.expedia.co.uk/Berlin-Hotels-Chateau-Royal-Berlin.h89750964.Hotel-Information",
+   "checked": "2026-12-05"
+  }
+ ],
+ "chateau-village-castigno": [
+  {
+   "source": "Booking.com",
+   "score": 8.8,
+   "scale": 10,
+   "reviews": 82,
+   "url": "https://www.booking.com/hotel/fr/village-castigno-assignan.en-gb.html",
+   "checked": "2026-12-05"
+  }
+ ],
+ "cheong-fatt-tze-the-qing-suites": [
+  {
+   "source": "Booking.com",
+   "score": 9.3,
+   "scale": 10,
+   "reviews": 35,
+   "url": "https://www.booking.com/hotel/my/cheong-fatt-tze-the-qing-suites.en-gb.html",
+   "checked": "2026-12-05"
+  },
+  {
+   "source": "Expedia",
+   "score": 10.0,
+   "scale": 10,
+   "reviews": 22,
+   "url": "https://www.expedia.co.uk/George-Town-Hotels-Cheong-Fatt-Tze-The-Qing-Suites.h123367865.Hotel-Information",
    "checked": "2026-12-05"
   }
  ],
@@ -4616,6 +4680,24 @@
    "checked": "2026-12-04"
   }
  ],
+ "deos-mykonos-a-myconian-collection-hotel": [
+  {
+   "source": "Booking.com",
+   "score": 9.5,
+   "scale": 10,
+   "reviews": 56,
+   "url": "https://www.booking.com/hotel/gr/deos-mykonos-a-myconian-collection.en-gb.html",
+   "checked": "2026-12-05"
+  },
+  {
+   "source": "Expedia",
+   "score": 10.0,
+   "scale": 10,
+   "reviews": 71,
+   "url": "https://www.expedia.co.uk/Mykonos-Hotels-Deos-Mykonos-A-Myconian-Collection-Hotel.h101204923.Hotel-Information",
+   "checked": "2026-12-05"
+  }
+ ],
  "desert-rock-resort": [
   {
    "source": "Booking.com",
@@ -5162,6 +5244,24 @@
    "reviews": 162,
    "url": "https://www.expedia.co.uk/Antigua-Hotels-Elba-Palace-Golf-Vital-Hotel.h892011.Hotel-Information",
    "checked": "2026-12-04"
+  }
+ ],
+ "element-by-westin-ubud": [
+  {
+   "source": "Booking.com",
+   "score": 8.9,
+   "scale": 10,
+   "reviews": 788,
+   "url": "https://www.booking.com/hotel/id/element-by-westin-bali-ubud.en-gb.html",
+   "checked": "2026-12-05"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.2,
+   "scale": 10,
+   "reviews": 436,
+   "url": "https://www.expedia.co.uk/Ubud-Hotels-Element-By-Westin-Bali-Ubud.h23072752.Hotel-Information",
+   "checked": "2026-12-05"
   }
  ],
  "elewana-serengeti-migration-camp": [
@@ -9453,6 +9553,24 @@
    "checked": "2026-12-05"
   }
  ],
+ "hyatt-regency-vienna": [
+  {
+   "source": "Booking.com",
+   "score": 8.8,
+   "scale": 10,
+   "reviews": 2322,
+   "url": "https://www.booking.com/hotel/at/hyatt-regency-vienna-au.en-gb.html",
+   "checked": "2026-12-05"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 891,
+   "url": "https://www.expedia.co.uk/Vienna-Hotels-Andaz-Vienna-Am-Belvedere-A-Concept-By-Hyatt.h34572779.Hotel-Information",
+   "checked": "2026-12-05"
+  }
+ ],
  "hyatt-zilara-cap-cana": [
   {
    "source": "Booking.com",
@@ -9655,6 +9773,24 @@
   }
  ],
  "iniala-harbour-house": [
+  {
+   "source": "Booking.com",
+   "score": 9.5,
+   "scale": 10,
+   "reviews": 178,
+   "url": "https://www.booking.com/hotel/mt/the-hideaway.en-gb.html",
+   "checked": "2026-12-05"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.8,
+   "scale": 10,
+   "reviews": 130,
+   "url": "https://www.expedia.co.uk/Valletta-Hotels-Iniala-Harbour-House.h46973445.Hotel-Information",
+   "checked": "2026-12-05"
+  }
+ ],
+ "iniala-valletta": [
   {
    "source": "Booking.com",
    "score": 9.5,
@@ -11217,6 +11353,16 @@
    "checked": "2026-12-05"
   }
  ],
+ "le-chateau-de-beaulieu": [
+  {
+   "source": "Booking.com",
+   "score": 8.9,
+   "scale": 10,
+   "reviews": 428,
+   "url": "https://www.booking.com/hotel/fr/le-chateau-de-beaulieu.en-gb.html",
+   "checked": "2026-12-05"
+  }
+ ],
  "le-couvent-des-minimes-un-hotel-and-spa-loccitane-en-provenc": [
   {
    "source": "Expedia",
@@ -11974,6 +12120,24 @@
    "checked": "2026-12-05"
   }
  ],
+ "longueville-manor-hotel-and-restaurant": [
+  {
+   "source": "Booking.com",
+   "score": 9.6,
+   "scale": 10,
+   "reviews": 146,
+   "url": "https://www.booking.com/hotel/gb/longueville-manor.en-gb.html",
+   "checked": "2026-12-05"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.8,
+   "scale": 10,
+   "reviews": 333,
+   "url": "https://www.expedia.co.uk/St-Saviour-Hotels-Longueville-Manor.h903980.Hotel-Information",
+   "checked": "2026-12-05"
+  }
+ ],
  "lost-lindenberg": [
   {
    "source": "Booking.com",
@@ -12064,6 +12228,24 @@
    "scale": 10,
    "reviews": 21,
    "url": "https://www.booking.com/hotel/it/lume-siracusa1.en-gb.html",
+   "checked": "2026-12-05"
+  }
+ ],
+ "lumiere-by-dunton": [
+  {
+   "source": "Booking.com",
+   "score": 9.9,
+   "scale": 10,
+   "reviews": 9,
+   "url": "https://www.booking.com/hotel/us/telluride-118-lost-creek-lane.en-gb.html",
+   "checked": "2026-12-05"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.6,
+   "scale": 10,
+   "reviews": 153,
+   "url": "https://www.expedia.co.uk/Telluride-Hotels-Lumiere-With-Inspirato.h1941210.Hotel-Information",
    "checked": "2026-12-05"
   }
  ],
@@ -12740,6 +12922,16 @@
    "scale": 10,
    "reviews": 1860,
    "url": "https://www.booking.com/hotel/ae/me-dubai.en-gb.html",
+   "checked": "2026-12-05"
+  }
+ ],
+ "melia-fuerteventura": [
+  {
+   "source": "Booking.com",
+   "score": 8.6,
+   "scale": 10,
+   "reviews": 174,
+   "url": "https://www.booking.com/hotel/es/paradisus-fuerteventura.en-gb.html",
    "checked": "2026-12-05"
   }
  ],
@@ -14084,6 +14276,42 @@
    "reviews": 346,
    "url": "https://www.booking.com/hotel/es/paradisus-salinas-lanzarote.en-gb.html",
    "checked": "2026-12-04"
+  }
+ ],
+ "paragon-700-boutique-hotel-spa": [
+  {
+   "source": "Booking.com",
+   "score": 8.5,
+   "scale": 10,
+   "reviews": 89,
+   "url": "https://www.booking.com/hotel/it/paragon-700-boutique-amp-spa.en-gb.html",
+   "checked": "2026-12-05"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.6,
+   "scale": 10,
+   "reviews": 47,
+   "url": "https://www.expedia.co.uk/Ostuni-Hotels-Paragon-700-Boutique-Hotel-SPA.h44563840.Hotel-Information",
+   "checked": "2026-12-05"
+  }
+ ],
+ "park-hyatt-aviara": [
+  {
+   "source": "Booking.com",
+   "score": 8.5,
+   "scale": 10,
+   "reviews": 50,
+   "url": "https://www.booking.com/hotel/us/park-hyatt-aviara.en-gb.html",
+   "checked": "2026-12-05"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 1001,
+   "url": "https://www.expedia.co.uk/Carlsbad-Hotels-Park-Hyatt-Aviara-Resort.h60576.Hotel-Information",
+   "checked": "2026-12-05"
   }
  ],
  "park-hyatt-aviara-resort-golf-club-spa": [
@@ -16283,6 +16511,16 @@
    "checked": "2026-12-05"
   }
  ],
+ "shinta-mani-wild": [
+  {
+   "source": "Expedia",
+   "score": 10.0,
+   "scale": 10,
+   "reviews": 1,
+   "url": "https://www.expedia.co.uk/Sihanoukville-Hotels-Bensley-Collection-Shinta-Mani-Wild.h31908958.Hotel-Information",
+   "checked": "2026-12-05"
+  }
+ ],
  "shipwreck-lodge": [
   {
    "source": "Booking.com",
@@ -16364,6 +16602,16 @@
    "scale": 10,
    "reviews": 1002,
    "url": "https://www.expedia.co.uk/Seoul-Hotels-Signiel-Seoul.h18060379.Hotel-Information",
+   "checked": "2026-12-05"
+  }
+ ],
+ "simose-art-garden-villa": [
+  {
+   "source": "Booking.com",
+   "score": 9.9,
+   "scale": 10,
+   "reviews": 18,
+   "url": "https://www.booking.com/hotel/jp/simose-art-garden-villa-guang-dao-xian-da-zhu-shi3.en-gb.html",
    "checked": "2026-12-05"
   }
  ],
@@ -17622,6 +17870,14 @@
    "scale": 10,
    "reviews": 196,
    "url": "https://www.expedia.co.uk/Bakewell-Hotels-Cavendish-Hotel.h1708911.Hotel-Information",
+   "checked": "2026-12-05"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.0,
+   "scale": 10,
+   "reviews": 361,
+   "url": "https://www.booking.com/hotel/gb/the-cavendish.en-gb.html",
    "checked": "2026-12-05"
   }
  ],
@@ -19012,6 +19268,16 @@
    "type": "critic"
   }
  ],
+ "the-royal-madikwe-luxury-safari-villas": [
+  {
+   "source": "Booking.com",
+   "score": 10.0,
+   "scale": 10,
+   "reviews": 1,
+   "url": "https://www.booking.com/hotel/za/the-royal-madikwe-luxury-safari-lodge.en-gb.html",
+   "checked": "2026-12-05"
+  }
+ ],
  "the-sanctuary-at-alba-thermal-springs-spa": [
   {
    "source": "Booking.com",
@@ -19363,6 +19629,24 @@
    "scale": 10,
    "reviews": 317,
    "url": "https://www.expedia.co.uk/Estes-Park-Hotels-The-Stanley-Hotel.h120248731.Hotel-Information",
+   "checked": "2026-12-05"
+  }
+ ],
+ "the-stavrand": [
+  {
+   "source": "Booking.com",
+   "score": 9.2,
+   "scale": 10,
+   "reviews": 28,
+   "url": "https://www.booking.com/hotel/us/the-stavrand.en-gb.html",
+   "checked": "2026-12-05"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.6,
+   "scale": 10,
+   "reviews": 95,
+   "url": "https://www.expedia.co.uk/Guerneville-Hotels-The-Stavrand-Russian-River-Valley.h66131912.Hotel-Information",
    "checked": "2026-12-05"
   }
  ],
@@ -20498,6 +20782,16 @@
    "checked": "2026-12-05"
   }
  ],
+ "villa-fontelunga": [
+  {
+   "source": "Booking.com",
+   "score": 9.3,
+   "scale": 10,
+   "reviews": 17,
+   "url": "https://www.booking.com/hotel/it/fontelunga-amp-villas.en-gb.html",
+   "checked": "2026-12-05"
+  }
+ ],
  "villa-grand-voile-christopher-coutanceau": [
   {
    "source": "Booking.com",
@@ -20645,6 +20939,24 @@
    "scale": 10,
    "reviews": 124,
    "url": "https://www.expedia.co.uk/Rome-Hotels-Villa-Spalletti-Trivelli.h7839176.Hotel-Information",
+   "checked": "2026-12-05"
+  }
+ ],
+ "villa-treville-positano": [
+  {
+   "source": "Booking.com",
+   "score": 9.6,
+   "scale": 10,
+   "reviews": 40,
+   "url": "https://www.booking.com/hotel/it/villa-treville.en-gb.html",
+   "checked": "2026-12-05"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.6,
+   "scale": 10,
+   "reviews": 9,
+   "url": "https://www.expedia.co.uk/Positano-Hotels-Villa-Treville.h92702720.Hotel-Information",
    "checked": "2026-12-05"
   }
  ],

@@ -120,7 +120,8 @@
       "nuitee_hotel_id": null
     },
     "melia-fuerteventura": {
-      "nuitee_hotel_id": null
+      "nuitee_hotel_id": null,
+      "name": "Paradisus by Meliá Fuerteventura"
     },
     "the-siam-bangkok": {
       "nuitee_hotel_id": null
@@ -190,7 +191,8 @@
       "google_place_id": null
     },
     "genieerhotel-bergergut": {
-      "google_place_id": "ChIJ69aXlvh7c0cROG2UiaQfHFo"
+      "google_place_id": "ChIJ69aXlvh7c0cROG2UiaQfHFo",
+      "name": "Boutiquehotel Bergergut"
     },
     "cascioni-eco-retreat": {
       "google_place_id": null
@@ -230,6 +232,18 @@
     },
     "fouquets-saint-barth": {
       "nuitee_hotel_id": null
+    },
+    "element-by-westin-ubud": {
+      "name": "Element by Marriott Bali Ubud"
+    },
+    "the-royal-madikwe-luxury-safari-villas": {
+      "name": "The Royal Madikwe Luxury Safari Lodge"
+    },
+    "alpen-wellness-resort-hochfirst": {
+      "name": "Hochfirst Luxury Mountain Resort"
+    },
+    "le-chateau-de-beaulieu": {
+      "name": "Le Domaine de Beaulieu"
     }
   },
   "property_facts": {
