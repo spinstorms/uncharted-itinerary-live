@@ -128,3 +128,43 @@
 .so2-near-meta{font-size:11.5px;color:#574E45}
 .so2-brand-logo{display:block;max-height:30px;max-width:140px;width:auto;margin:6px 0 2px;object-fit:contain}
 html{scroll-behavior:smooth}
+/* 5 Dec 2026 redesign (matches the app): grouped lists, scores first, StayOdds Gap on the photo, one More menu */
+.so3-stack{display:grid;gap:16px;margin:20px 0}
+/* two columns that fill top to bottom, so a short card never leaves a gap beside a tall one */
+@media(min-width:980px){.so3-stack{grid-template-columns:1fr 1fr;align-items:stretch}.so3-stack>.so3-group:nth-child(3){grid-column:1 / -1}.so3-stack>.so3-group:only-child{grid-column:1 / -1}}
+.so3-group{background:#FFFFFF;border:1px solid #E7DCCD;border-radius:20px;overflow:hidden;box-shadow:0 6px 18px rgba(27,26,23,.05)}
+.so3-head{padding:16px 20px 6px}
+.so3-head h2{margin:0;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#E8743B;font-weight:800}
+.so3-head p{margin:4px 0 0;font-size:15px;color:#1B2A42;font-weight:600}
+.so3-list{padding:4px 0 8px}
+.so3-row{display:grid;grid-template-columns:minmax(110px,32%) 1fr auto;align-items:center;gap:14px;padding:11px 20px;border-top:1px solid #F1EAE0}
+.so3-row:first-child{border-top:0}
+.so3-row.is-faded{opacity:.62}
+.so3-lab{font-size:15px;font-weight:600;color:#1B2A42;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.so3-lab a{color:inherit;text-decoration:none}.so3-lab a:hover{color:#E8743B}
+.so3-track{height:8px;border-radius:99px;background:#F1EAE0;overflow:hidden}
+.so3-track i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,#F29A5E,#E8743B)}
+.so3-val{text-align:right;line-height:1.2}.so3-val b{font-size:16px;color:#1B2A42}
+.so3-val small{display:block;font-size:12px;color:#6B7480;font-weight:500}
+.so3-text{margin:4px 20px 12px;color:#4A5260;font-size:14.5px;line-height:1.5}
+.so3-pad{padding:4px 20px 12px}
+.so3-take{padding:12px 20px;border-top:1px solid #F1EAE0}.so3-take:first-child{border-top:0}
+.so3-take h3{margin:0 0 4px;font-size:15px;color:#1B2A42}.so3-take p{margin:0;font-size:14.5px;line-height:1.55;color:#4A5260}
+.so3-take.is-love h3::before{content:"\2665  ";color:#E8743B}.so3-take.is-know h3::before{content:"\24D8  ";color:#8A4B0A}
+.yt-stage{position:relative}
+.so3-gap{position:absolute;left:14px;top:14px;z-index:3;display:flex;flex-direction:column;gap:1px;padding:10px 14px;border-radius:16px;
+  background:rgba(255,255,255,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 6px 20px rgba(0,0,0,.18);max-width:70%}
+.so3-gap-k{font-size:10.5px;font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:#6B7480}
+.so3-gap b{font-size:22px;line-height:1.15;color:#1B2A42}
+.so3-gap-l{font-size:12.5px;color:#4A5260;font-weight:600}
+.so3-gap.is-up{background:rgba(231,246,238,.95)}.so3-gap.is-up b{color:#0F6E4E}
+.so3-gap.is-down{background:rgba(255,241,219,.95)}.so3-gap.is-down b{color:#8A4B0A}
+@media(max-width:520px){.so3-gap{left:10px;top:10px;padding:8px 11px}.so3-gap b{font-size:18px}
+  .so3-row{grid-template-columns:118px 1fr auto;gap:10px;padding:10px 16px}.so3-lab{white-space:normal;font-size:14.5px}}
+.so3-more{position:relative;display:inline-block}
+.so3-more>summary{list-style:none;cursor:pointer}.so3-more>summary::-webkit-details-marker{display:none}
+.so3-menu{position:absolute;z-index:20;top:calc(100% + 8px);right:0;min-width:200px;background:#fff;border:1px solid #E7DCCD;border-radius:14px;
+  box-shadow:0 14px 34px rgba(27,26,23,.16);padding:6px;display:flex;flex-direction:column}
+.so3-mi{display:block;width:100%;text-align:left;padding:11px 12px;border:0;background:none;border-radius:10px;font:inherit;font-size:15px;
+  font-weight:600;color:#1B2A42;text-decoration:none;cursor:pointer}
+.so3-mi:hover{background:#FBF6EF}

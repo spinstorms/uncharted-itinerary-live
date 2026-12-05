@@ -1899,23 +1899,13 @@ def render_seo_page(
         so_band = "Mixed reviews"
     so_n_reviews = int((vg or {}).get("reviewCount") or 0)
     if o["firstHand"] and so_left is not None and so_right is not None:
-        if abs(so_d) <= 5:
-            so_verdict = f"{so_band}, and guests agree with us."
-        elif so_d < 0:
-            so_verdict = f"{so_band}, and guests like it even more than we did."
-        else:
-            so_verdict = f"{so_band}: we rated it higher than guests do."
+        so_verdict = f"{so_band}."
         so_sub = f"Built from our filmed stay ({o['weights']['firstHand']}%)" + (
             (f" and {so_n_reviews:,} guest reviews" + (f" plus {len(scored_ed)} critic{'s' if len(scored_ed) != 1 else ''}" if o["critic100"] is not None else "")
              + f" ({100 - o['weights']['firstHand']}%).") if so_n_reviews else ".")
         so_gap_title, so_left_lbl, so_right_lbl = "Our score vs guests", "Us", ("Guests" if o["critic100"] is None else "Guests & critics")
     elif so_left is not None and so_right is not None:
-        if abs(so_d) <= 5:
-            so_verdict = f"{so_band}: critics and guests agree."
-        elif so_d < 0:
-            so_verdict = f"{so_band}: guests rate it higher than the critics."
-        else:
-            so_verdict = f"{so_band}: critics rate it higher than guests do."
+        so_verdict = f"{so_band}."
         so_sub = f"Built from {so_n_reviews:,} guest reviews ({o['weights']['guests']}%) and {len(scored_ed)} published critic{'s' if len(scored_ed) != 1 else ''} ({o['weights']['critics']}%)."
         so_gap_title, so_left_lbl, so_right_lbl = "Critics vs guests", "Critics", "Guests"
     elif so_odds is not None:
@@ -1932,8 +1922,6 @@ def render_seo_page(
         so_verdict = so_verdict.rstrip(".") + f", but {so_area['group']} has better-rated options at this price."
     elif so_area.get("rank") == 1 and so_area.get("group"):
         so_verdict = so_verdict.rstrip(".") + f". Guests' top-rated hotel in {so_area['group']}."
-    if not o["firstHand"] and not o["visited"]:
-        so_sub += " We haven't stayed yet."
 
     def _so_pos(v):  # place a 0-100 score on a 60-100 scale
         return max(0, min(100, round((float(v) - 60) / 40 * 100)))
@@ -1962,6 +1950,16 @@ def render_seo_page(
         )
     else:
         so_gap_html = ""
+
+    so_gap_photo = ""
+    if so_gap_title and so_left is not None and so_right is not None:
+        _gm = round(float(so_right) - float(so_left))  # guests minus us/critics
+        _vs = "our stay" if o["firstHand"] else "critics"
+        _big = "Guests agree" if abs(_gm) <= 3 else f"Guests {'+' if _gm > 0 else '−'}{abs(_gm)}"
+        _tone = "is-eq" if abs(_gm) <= 3 else ("is-up" if _gm > 0 else "is-down")
+        so_gap_photo = (f'<div class="so3-gap {_tone}" title="StayOdds Gap: how far guests are from {_vs}">'
+                        f'<span class="so3-gap-k">Guests vs {_vs}</span><b>{esc(_big)}</b>'
+                        f'<span class="so3-gap-l">{"Our stay" if o["firstHand"] else "Critics"} {round(float(so_left))} · Guests {round(float(so_right))}</span></div>')
 
     so_ring = (
         f'<div class="so2-ring">'
@@ -2032,16 +2030,18 @@ def render_seo_page(
 
     so_hero_html = f"""
           <div class="so2-score">{so_ring}<div class="so2-verdict"><strong>{esc(so_verdict)}</strong><span>{esc(so_sub)}</span></div></div>
-          {so_share_pills_html}
-          {so_gap_html}
           <div class="so2-actions">
             <a class="so2-btn-price" id="detailPrimaryBookingBtn" data-base-url="{esc(h['bookingUrl'])}" href="{esc(h['bookingUrl'])}" target="_blank" rel="{primary_book_rel}">Check live prices{price_bits} &nearr;</a>
             <div class="so2-actions-secondary">
               {yt_watch_btn(h, "Watch " + ("Short" if h.get("coverageType") == "Short Tour" else "review"), "btn btn-outline btn-yt-hero") if review_href else ""}
-              <a class="btn btn-outline" href="../../compare/?a={esc(slug)}">Compare</a>
-              <button type="button" class="btn btn-outline shortlist-btn" data-shortlist-id="{esc(slug)}" data-resort-name="{esc(h['name'])}" aria-pressed="false">&#9825; Save</button>
-              <button type="button" class="btn btn-outline" id="shareHotelCardBtn">{ICO_CAM} Share Card</button>
-              <a class="btn btn-outline" href="/insights/">&#128202; Insights</a>
+              <details class="so3-more"><summary class="btn btn-outline" aria-label="More actions">More <span aria-hidden="true">&#8943;</span></summary>
+                <div class="so3-menu" role="menu">
+                  <button type="button" class="so3-mi shortlist-btn" role="menuitem" data-shortlist-id="{esc(slug)}" data-resort-name="{esc(h['name'])}" aria-pressed="false">&#9825; Save</button>
+                  <a class="so3-mi" role="menuitem" href="../../compare/?a={esc(slug)}">Compare</a>
+                  <button type="button" class="so3-mi" role="menuitem" id="shareHotelCardBtn">{ICO_CAM} Share Card</button>
+                  <a class="so3-mi" role="menuitem" href="/insights/">&#128202; Insights</a>
+                </div>
+              </details>
             </div>
           </div>"""
 
@@ -2086,55 +2086,60 @@ def render_seo_page(
     ) if _chips else ""
     _rev_count = (1 if review_href else 0) + len(o["ytReviews"]) + len(o["awards"]) + len(o["editorial"])
 
-    # three voices
+    # Apple-style grouped lists (5 Dec 2026, same order as the app): scores first, each source with a bar and its count
+    def _bar_row(label, pct, value, note="", faded=False, href=""):
+        pct = max(0, min(100, round(pct)))
+        lab = (f'<a href="{esc(href)}" target="_blank" rel="noopener">{esc(label)} &nearr;</a>' if href else esc(label))
+        return (f'<div class="so3-row{" is-faded" if faded else ""}"><span class="so3-lab">{lab}</span>'
+                f'<span class="so3-track"><i style="width:{pct}%"></i></span>'
+                f'<span class="so3-val"><b>{value}</b>{f"<small>{note}</small>" if note else ""}</span></div>')
+
+    def _group(title, sub, body, gid=""):
+        return (f'<section class="so3-group"{f" id={chr(34)}{gid}{chr(34)}" if gid else ""}><div class="so3-head"><h2>{title}</h2>'
+                f'{f"<p>{sub}</p>" if sub else ""}</div><div class="so3-list">{body}</div></section>')
+
+    ours_group = ""
     if o["firstHand"] and o.get("personalScore25") is not None:
-        ours_body = (f'<div class="so2-big">{fmt_score_num(o["personalScore25"])}<small>/{o["personalScoreMax"]}</small></div>'
-                     f'<div class="detail-bars">{scores_html}</div>')
+        ours_group = _group("Our stay", f'{fmt_score_num(o["personalScore25"])}/{o["personalScoreMax"]} from our filmed stay',
+                            f'<div class="detail-bars so3-pad">{scores_html}</div>', "our-stay")
     elif o["visited"]:
-        ours_body = ('<div class="so2-mid">We filmed it</div><p class="so2-muted">We reviewed this stay on video without a numeric '
-                     'scorecard. We never add numbers afterwards.</p>')
-    else:
-        ours_body = ('<div class="so2-mid">Not stayed yet</div><p class="so2-muted">When we stay and publish a scored review, '
-                     'our score appears here and counts for 70% of StayOdds.</p>')
+        ours_group = _group("Our stay", "We filmed it", '<p class="so3-text">We reviewed this stay on video without a numeric '
+                            'scorecard. We never add numbers afterwards.</p>', "our-stay")
     if vg and vg.get("rating"):
-        src_rows = "".join(
-            f'<div class="so2-row"><span>{esc(sp["name"])}</span><b>{sp["rating"]:g}/{int(sp["scale"])} '
-            f'<small>({int(sp["reviewCount"]):,})</small></b></div>' if sp.get("reviewCount") else
-            f'<div class="so2-row"><span>{esc(sp["name"])}</span><b>{sp["rating"]:g}/{int(sp["scale"])}</b></div>'
-            for sp in (vg.get("sources") or [])
-        ) + "".join(
-            f'<div class="so2-row so2-listed"><span>{esc(sp["name"])} <small>(not counted: under 20 reviews)</small></span>'
-            f'<b>{sp["rating"]:g}/{int(sp["scale"])} <small>({int(sp["reviewCount"]):,})</small></b></div>'
-            for sp in (vg.get("listed") or [])
-        )
-        guests_body = (f'<div class="so2-big">{vg["rating"]}<small>/{int(vg.get("scale", 10))}</small></div>'
-                       f'<p class="so2-muted">from {so_n_reviews:,} reviews{", combined by number of reviews" if len(vg.get("sources") or []) > 1 else ""}</p>{src_rows}')
+        rows = []
+        for sp in (vg.get("sources") or []):
+            sc = float(sp.get("scale") or 10)
+            rows.append(_bar_row(sp["name"], float(sp["rating"]) / sc * 100, f'{sp["rating"]:g}/{int(sc)}',
+                                 f'{int(sp["reviewCount"]):,} reviews' if sp.get("reviewCount") else "", href=sp.get("url") or ""))
+        for sp in (vg.get("listed") or []):
+            sc = float(sp.get("scale") or 10)
+            rows.append(_bar_row(sp["name"], float(sp["rating"]) / sc * 100, f'{sp["rating"]:g}/{int(sc)}',
+                                 f'{int(sp["reviewCount"]):,} reviews · not counted: under 20 reviews', faded=True, href=sp.get("url") or ""))
+        guest_group = _group("Guests", f'{vg["rating"]}/{int(vg.get("scale", 10))} from {so_n_reviews:,} reviews'
+                             f'{", combined by number of reviews" if len(vg.get("sources") or []) > 1 else ""}', "".join(rows), "guest-scores")
     else:
         _few = TRIPADVISOR_FEW.get(slug)
-        _few_row = (f'<div class="so2-row so2-listed"><a href="{esc(_few.get("url") or "#")}" target="_blank" rel="noopener">Tripadvisor &nearr;</a>'
-                    f'<b>{float(_few["rating"]):g}/5 <small>({int(_few["reviewCount"]):,} reviews)</small></b></div>'
-                    '<p class="so2-muted">Shown for information only: under 20 reviews is too few to count in the score.</p>') if _few else ""
-        guests_body = '<div class="so2-mid">Not enough reviews</div><p class="so2-muted">We show a guest score only from 20+ reviews.</p>' + _few_row
+        _rows = (_bar_row("Tripadvisor", float(_few["rating"]) / 5 * 100, f'{float(_few["rating"]):g}/5',
+                          f'{int(_few["reviewCount"]):,} reviews · not counted: under 20 reviews', faded=True, href=_few.get("url") or "")
+                 if _few else "")
+        guest_group = _group("Guests", "Not enough reviews. We show a guest score only from 20+ reviews.", _rows, "guest-scores")
+    so_voices_html = (ours_group + guest_group) if o["firstHand"] else (guest_group + ours_group)
+
     critic_rows = "".join(
-        f'<div class="so2-row"><a href="{esc(e.get("sourceUrl") or "#")}" target="_blank" rel="noopener">{esc(e["sourceName"])} &nearr;</a>'
-        f'<b>{esc(e.get("rawScore") or str(e["normalized100"]) + "/100")}</b></div>'
+        _bar_row(e["sourceName"], float(e.get("normalized100") or 0), esc(e.get("rawScore") or str(e["normalized100"]) + "/100"),
+                 href=e.get("sourceUrl") or "")
         for e in scored_ed
     )
-    critics_body = (critic_rows or '<div class="so2-mid">No published critic score yet</div>') + (
-        f'<div class="so2-chips">{hero_awards_html}</div>' if hero_awards_html else
-        '<p class="so2-muted">Awards (MICHELIN Keys, Forbes, 50 Best) are listed by name and never turned into points.</p>')
-    so_voices_html = f"""
-      <section class="so2-three">
-        <div class="so2-card"><div class="so2-kicker is-accent">Our stay</div>{ours_body}</div>
-        <div class="so2-card"><div class="so2-kicker">Guests</div>{guests_body}</div>
-        <div class="so2-card"><div class="so2-kicker">Critics &amp; awards</div>{critics_body}</div>
-      </section>"""
+    so_critics_html = _group("Critics &amp; awards", "" if critic_rows else "No published critic score yet",
+                             critic_rows + (f'<div class="so2-chips so3-pad">{hero_awards_html}</div>' if hero_awards_html else
+                                            '<p class="so3-text">Awards (MICHELIN Keys, Forbes, 50 Best) are listed by name and never turned into points.</p>'),
+                             "critics")
 
     so_love_html = ""
     if h.get("standout") or h.get("watchOut"):
-        so_love_html = '<section class="so2-two">' + (
-            f'<div class="so2-card is-love"><h3>Why guests love it</h3><p>{esc(h.get("standout"))}</p></div>' if h.get("standout") else "") + (
-            f'<div class="so2-card is-know"><h3>Know before you book</h3><p>{esc(h.get("watchOut"))}</p></div>' if h.get("watchOut") else "") + "</section>"
+        so_love_html = _group("Key takeaways", "", (
+            f'<div class="so3-take is-love"><h3>Why guests love it</h3><p>{esc(h.get("standout"))}</p></div>' if h.get("standout") else "") + (
+            f'<div class="so3-take is-know"><h3>Know before you book</h3><p>{esc(h.get("watchOut"))}</p></div>' if h.get("watchOut") else ""), "takeaways")
     so_more_facts = ""
     if facts_html or red_flags_html or ps_has:
         so_more_facts = (f'<details class="so2-more"><summary>Hotel facts &amp; property status</summary>'
@@ -2171,7 +2176,7 @@ def render_seo_page(
   <script>if(window.self!==window.top||location.search.includes("embed=1"))document.documentElement.classList.add("is-embedded");</script>
   <style>.site-header{{background:#071323!important;}}html.is-embedded .site-header,html.is-embedded .site-footer,html.is-embedded .hub-back-link{{display:none!important;}}</style>
   <link rel="stylesheet" href="../../assets/styles.min.css?v=48" />
-  <link rel="stylesheet" href="../../assets/stayodds-hotel.css?v=10" />
+  <link rel="stylesheet" href="../../assets/stayodds-hotel.css?v=11" />
   <script data-goatcounter="https://stayodds.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
   <script type="text/javascript">
       (function(c,l,a,r,i,t,y){{
@@ -2209,20 +2214,16 @@ def render_seo_page(
         <div class="detail-hero-media">
           <div class="yt-stage"{' data-yt-host' if h.get('videoId') else ''}>
             <img src="{esc(img_src)}" alt="{esc(h['name'])}" fetchpriority="high" decoding="async" />
+            {so_gap_photo}
             {yt_overlay(h, inline=True)}
           </div>
           {so_photo_strip(h, raw_thumb, img_src if img_src.startswith('http') else '/' + img_src.lstrip('./').lstrip('/'))}
           {(f'<p class="photo-credit" style="font-size:11.5px;color:var(--ink-muted,#76736c);margin:6px 2px 0;"><a href="{esc(h["photoCredit"]["url"])}" target="_blank" rel="noopener" style="color:inherit;">{esc(h["photoCredit"]["text"])}</a></p>') if h.get("photoCredit") else ""}
-          <div class="detail-hero-badges">
-            <span class="tag {'tag-accent' if o['firstHand'] else 'tag-slate'}">{esc(o['tierLabel'])}</span>
-            <span class="tag {tag_class}" id="heroStatusBadge">{esc(o['statusBadge'])}</span>
-            {f'<span class="tag {ps_tag_cls}">{esc(ps_badge_lbl)}</span>' if ps_box_cls in ('is-danger', 'is-warn') else ''}
-          </div>
+          {f'<div class="detail-hero-badges"><span class="tag {ps_tag_cls}">{esc(ps_badge_lbl)}</span></div>' if ps_box_cls in ('is-danger', 'is-warn') else ''}
         </div>
         <div class="detail-hero-body">
           <div class="so2-hero-eyebrow">
             <span class="so2-hero-eyebrow-lbl">StayOdds Score</span>
-            <span class="so2-hero-status">{esc(o['statusBadge'])}</span>
           </div>
           {(lambda lg: f'<img class="so2-brand-logo" src="../..{esc(lg[0])}" alt="{esc(lg[1])}" title="{esc(lg[1])}" />' if lg else '')(logo_for_hotel(h.get("brand")))}
           <h1 class="detail-title">{esc(h['name'])}</h1>
@@ -2237,6 +2238,7 @@ def render_seo_page(
           {so_highlights_html}
         </div>
       </section>
+      <div class="so3-stack">{so_voices_html}{so_love_html}</div>
       {so_dates_html}
       <div id="full-details" style="scroll-margin-top:84px"></div>
 
@@ -2248,10 +2250,8 @@ def render_seo_page(
         </div>
       </section>''' if rank_html else ''}
 
-      {so_voices_html}
-
       <section class="so2-section" id="before-book"><h2 class="so2-h2">Before you book</h2>{trip_context_html}{so_more_facts}</section>
-      {so_love_html}
+      {so_critics_html}
 
       <section class="so2-tabs" data-so2-tabs id="more-reviews">
         <div class="so2-tablist" role="tablist">
