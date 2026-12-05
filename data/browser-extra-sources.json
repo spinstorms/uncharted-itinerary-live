@@ -1752,6 +1752,14 @@
    "reviews": 703,
    "url": "https://www.booking.com/hotel/ch/backstage-boutique.en-gb.html",
    "checked": "2026-12-05"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 445,
+   "url": "https://www.expedia.co.uk/Zermatt-Hotels-Backstage-Boutique-Hotel.h4521379.Hotel-Information",
+   "checked": "2026-12-05"
   }
  ],
  "baglio-oneto": [
@@ -10162,6 +10170,14 @@
    "reviews": 430,
    "url": "https://www.booking.com/hotel/cn/jumeirah-himalayas-shanghai.en-gb.html",
    "checked": "2026-12-05"
+  },
+  {
+   "source": "Expedia",
+   "score": 8.6,
+   "scale": 10,
+   "reviews": 371,
+   "url": "https://www.expedia.co.uk/Shanghai-Hotels-Jumeirah-Himalayas-Hotel-Shanghai.h3594589.Hotel-Information",
+   "checked": "2026-12-05"
   }
  ],
  "jumeirah-mallorca": [
@@ -10499,6 +10515,24 @@
    "reviews": 539,
    "url": "https://www.booking.com/hotel/tw/kimpton-da-an.en-gb.html",
    "checked": "2026-12-04"
+  }
+ ],
+ "kimpton-era-midtown-new-york": [
+  {
+   "source": "Expedia",
+   "score": 8.8,
+   "scale": 10,
+   "reviews": 76,
+   "url": "https://www.expedia.co.uk/New-York-Hotels-Kimpton-Era-Midtown-New-York-By-Ihg.h125340537.Hotel-Information",
+   "checked": "2026-12-05"
+  },
+  {
+   "source": "Booking.com",
+   "score": 8.4,
+   "scale": 10,
+   "reviews": 552,
+   "url": "https://www.booking.com/hotel/us/kimpton-era-midtown-new-york-by-ihg.en-gb.html",
+   "checked": "2026-12-05"
   }
  ],
  "kimpton-grand-roatan-resort-spa": [
@@ -19317,6 +19351,14 @@
    "scale": 10,
    "reviews": 1,
    "url": "https://www.booking.com/hotel/za/the-royal-madikwe-luxury-safari-lodge.en-gb.html",
+   "checked": "2026-12-05"
+  },
+  {
+   "source": "Expedia",
+   "score": 10.0,
+   "scale": 10,
+   "reviews": 8,
+   "url": "https://www.expedia.co.uk/Ramotshere-Moiloa-Hotels-Royal-Madikwe-Game-Lodge.h10577957.Hotel-Information",
    "checked": "2026-12-05"
   }
  ],
