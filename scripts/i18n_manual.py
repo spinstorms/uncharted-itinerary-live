@@ -62,6 +62,26 @@ def slot_templates() -> list[tuple["re.Pattern[str]", list[str], str]]:
     return out
 
 
+@lru_cache(maxsize=None)
+def _sorted_exact(lang: str) -> list[str]:
+    return sorted(exact(lang))
+
+
+def truncated(lang: str, s: str) -> str | None:
+    """A card shows the start of a long write-up with "…": cut the full translation to the same share."""
+    import bisect
+    head = s[:-1].rstrip()
+    if len(head) < 40:
+        return None
+    keys = _sorted_exact(lang)
+    i = bisect.bisect_left(keys, head)
+    if i < len(keys) and keys[i].startswith(head) and len(keys[i]) > len(head):
+        full, tr = keys[i], exact(lang)[keys[i]]
+        n = max(1, round(len(tr) * len(head) / len(full)))
+        return re.sub(r"\{\d*$", "", tr[:n]).rstrip(" ,،、;") + "…"
+    return None
+
+
 def fill_slots(lang: str, s: str, known: dict[str, str], depth: int) -> str | None:
     for rx, slots, k in slot_templates():
         m = rx.match(s)
@@ -334,6 +354,11 @@ def translate(lang: str, s: str, known: dict[str, str] | None = None, depth: int
         return a + fill(te[lang], nums) + b
     if nums and tpl in ex:
         return a + fill(ex[tpl], nums) + b
+    if core.endswith("…"):
+        tpl_core = numify(core)[0]
+        r = truncated(lang, tpl_core)
+        if r is not None:
+            return a + fill(r, numify(core)[1]) + b
     r = fill_slots(lang, core, known, depth)
     if r is not None:
         return a + r + b
