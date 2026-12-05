@@ -1,3 +1,35 @@
+/* Forgiving search (5 Dec 2026): used only when the exact search finds nothing. "ritz carlton" finds
+   "Ritz-Carlton", "ritc cartlon maldives" still finds The Ritz-Carlton Maldives. Same rules as the app (lib/fuzzy.ts). */
+function soNorm(s) {
+  return String(s || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/&/g, " and ").replace(/[^a-z0-9]+/g, " ").trim();
+}
+function soClose(a, b, max) {
+  if (Math.abs(a.length - b.length) > max) return false;
+  let prev2 = [], prev = Array.from({ length: b.length + 1 }, (_, j) => j);
+  for (let i = 1; i <= a.length; i++) {
+    const cur = [i]; let best = i;
+    for (let j = 1; j <= b.length; j++) {
+      let v = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+      if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) v = Math.min(v, prev2[j - 2] + 1);
+      cur.push(v); if (v < best) best = v;
+    }
+    if (best > max) return false;
+    prev2 = prev; prev = cur;
+  }
+  return prev[b.length] <= max;
+}
+function soFuzzyMatch(text, query) {
+  const q = soNorm(query); if (!q) return true;
+  const t = soNorm(text);
+  if (t.includes(q) || t.replace(/ /g, "").includes(q.replace(/ /g, ""))) return true;
+  const words = t.split(" ");
+  return q.split(" ").every((tok) => {
+    if (tok.length <= 2) return words.some((w) => w.startsWith(tok));
+    const max = tok.length >= 7 ? 2 : tok.length >= 4 ? 1 : 0;
+    return words.some((w) => w.startsWith(tok) || (max > 0 && (soClose(tok, w, max) || (w.length > tok.length && soClose(tok, w.slice(0, tok.length), max)))));
+  });
+}
+
 import {
   BRAND,
   MACRO_REGIONS,
@@ -1431,7 +1463,8 @@ function renderLeaderboard() {
 
   const q = state.search.trim().toLowerCase();
   const activeFeature = VERIFIED_FEATURES.find((f) => f.id === state.feature) || VERIFIED_FEATURES[0];
-  const list = getScopedHotels().filter((h) => {
+  let __fz = false;
+  const __keep = (h) => {
     const o = getOdds(h);
     if (state.region !== "All" && h.region !== state.region) return false;
     if (
@@ -1482,8 +1515,13 @@ function renderLeaderboard() {
       .filter(Boolean)
       .join(" ")
       .toLowerCase();
-    return hay.includes(q);
-  });
+    return __fz ? soFuzzyMatch(hay, q) : hay.includes(q);
+  };
+  let list = getScopedHotels().filter(__keep);
+  if (!list.length && q) {
+    __fz = true;
+    list = getScopedHotels().filter(__keep);
+  }
 
   const getDisagreementPtsNullable = (o) => {
     const absDelta = o.opinionGap && o.opinionGap.delta100 != null ? Math.abs(Number(o.opinionGap.delta100)) : null;

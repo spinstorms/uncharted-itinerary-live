@@ -300,6 +300,12 @@ def _sb_get_all_live(sb_url: str, key: str, table: str, select: str = "*") -> li
     return all_rows
 
 
+def _takeaway(v: Any) -> str:
+    """A guest takeaway line, or "" for junk left by a bad write (Ritz-Carlton Fari had just "E" and "A")."""
+    t = str(v or "").strip()
+    return "" if len(t) < 4 or t.lower() in ("none", "n/a", "null", "all") else t
+
+
 def esc(val: Any) -> str:
     return html.escape(str(val or ""), quote=True)
 
@@ -3456,8 +3462,8 @@ def main() -> None:
             "verdict": fh.get("verdict", "") if fh else "",
             "whereWeDiffer": fh.get("where_we_differ", "") if fh else "",
             "shorts": fh.get("shorts", []) if fh else [],
-            "standout": f.get("standout", ""),
-            "watchOut": f.get("watch_out", ""),
+            "standout": _takeaway(f.get("standout")),
+            "watchOut": _takeaway(f.get("watch_out")),
             "keyFacts": {
                 "poolHeating": f.get("pool_heating", ""),
                 "beachOrReef": f.get("beach_or_reef", ""),
