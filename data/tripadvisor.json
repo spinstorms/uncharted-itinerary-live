@@ -20490,18 +20490,6 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
-  "kimpton-era-midtown-new-york": {
-   "locationId": 1456560,
-   "name": "KIMPTON HOTEL EVENTI BY IHG",
-   "rating": 4.6,
-   "reviewCount": 4874,
-   "ranking": null,
-   "awards": [],
-   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g60763-d1456560-Reviews-Kimpton_Hotel_Eventi_by_IHG-New_York_City_New_York.html",
-   "status": "OPEN",
-   "fetched": "2026-12-04",
-   "source": "browser (Tripadvisor listing via Google result)"
-  },
   "kimpton-grand-roatan-resort-spa": {
    "locationId": 6433866,
    "name": "Kimpton Grand Roatan Resort And Spa",
@@ -44362,7 +44350,8 @@
   "tsuruko": "2026-12-01",
   "villa-korta-katarina-winery": "2026-12-01",
   "yanbai-villa-beijing": "2026-12-01",
-  "youonejae": "2026-12-01"
+  "youonejae": "2026-12-01",
+  "kimpton-era-midtown-new-york": "2026-12-05"
  },
  "updated": "2026-12-03"
 }

@@ -215,6 +215,12 @@
     },
     "etereo-auberge-riviera-maya": {
       "name": "Etéreo, Auberge Collection"
+    },
+    "one-and-only-nyungwe-house": {
+      "name": "Nyungwe Tea Forest Resort"
+    },
+    "kimpton-era-midtown-new-york": {
+      "name": "Kimpton Era Midtown New York"
     }
   },
   "property_facts": {
@@ -237,7 +243,13 @@
     "mandarin-oriental-lake-como": "mandarin-oriental-lago-di-como",
     "the-breakers": "the-breakers-palm-beach",
     "jackalope-hotel-mornington-peninsula": "jackalope-hotel-mornington",
-    "cavas-wine-lodge": "awasi-mendoza"
+    "cavas-wine-lodge": "awasi-mendoza",
+    "jk-place-capri": "j-k-place-capri",
+    "art-paradiso-paradise-city": "art-paradiso",
+    "nyungwe-tea-forest-resort": "one-and-only-nyungwe-house",
+    "primland-auberge-resorts-collection": "the-lodge-at-primland-auberge-collection",
+    "courtyard-danang-han-river": "courtyard-by-marriott-danang-han-river",
+    "domaine-de-murtoli-l-hotel-de-la-ferme": "domaine-de-murtoli"
   },
   "delete": [
     {
