@@ -337,12 +337,26 @@ def shards(dist: Path) -> None:
             if t is not None and t != s and cache.get(s) != t:
                 cache[s] = t
                 added += 1
+        # Gemini sometimes kept a country as it was ("Italy" -> "Italy"); the hand-written place names fix those.
+        for k, tr in manual.vocab().get("place", {}).items():
+            v = tr.get(lang)
+            if v and v != k and cache.get(k, k) == k:
+                cache[k] = v
+                added += 1
         print(f"[{lang}] hand-written translations: {added:,}")
         if not cache:
             continue
         out = dist / "assets" / "i18n" / lang
         (out / "p").mkdir(parents=True, exist_ok=True)
         common = {s: cache[s] for s in common_keys if s in cache}
+        # Text the site's scripts draw at run time ("{0} reviews", "Part of {s}", months, places): the page script
+        # fills the numbers / names in itself, so these keys go to every page.
+        for k, tr in manual.templates().items():
+            if not k.startswith("@") and tr.get(lang):
+                common.setdefault(k, tr[lang])
+        for k, tr in manual.vocab().get("place", {}).items():
+            if tr.get(lang):
+                common.setdefault(k, cache.get(k) or tr[lang])
         (out / "common.json").write_text(json.dumps(common, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
         n = 0
         for pk, strs in pages.items():

@@ -13,23 +13,80 @@
     for (var i = 0; i < LANGS.length; i++) if (n.indexOf(LANGS[i][0].toLowerCase().slice(0, 2)) === 0) return LANGS[i][0];
     return "en";
   }
-  var SO_I18N_V = "20261128";
+  var SO_I18N_V = "20261205";
   var lang = pick(), dict = null, lc = {}, originals = new WeakMap();
   function norm(s) { return s.replace(/\s+/g, " ").trim(); }
+  // Text drawn by the page's scripts arrives with real numbers and names in it ("Check prices · from £260 ↗"),
+  // so besides exact matches: numbers -> {0},{1}…, "{s}" name slots, edge symbols, " · " parts, months.
+  var NUM = /\d[\d,]*(?:\.\d+)?/g, EDGE = /^([\s↗→←✕›‹»«·•|:♡★✨▾▶+\-–—]*)([\s\S]*?)([\s↗→←✕›‹»«·•|:♡★✨▾▶\-–—]*)$/;
+  var MON = "Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec", tpls = [];
+  function look(k) { return dict && (dict[k] || lc[k.toLowerCase()]) || null; }
+  function buildTpls() {
+    tpls = [];
+    for (var k in dict) {
+      if (k.indexOf("{s}") < 0) continue;
+      var names = [], re = k.replace(/[.*+?^${}()|[\]\\]/g, "\\$&").replace(/\\\{(s|\d+)\\\}/g, function (_, nm) { names.push(nm); return nm === "s" ? "(.+?)" : "(\\d[\\d,]*(?:\\.\\d+)?)"; });
+      tpls.push([new RegExp("^" + re + "$"), names, dict[k], k.length]);
+    }
+    tpls.sort(function (x, y) { return y[3] - x[3]; });
+  }
+  function tr(key, depth) {
+    depth = depth || 0;
+    var t = look(key), m, i;
+    if (t) return t;
+    if (/\d/.test(key)) {
+      var nums = [], pat = key.replace(NUM, function (x) { nums.push(x); return "{" + (nums.length - 1) + "}"; });
+      t = look(pat);
+      if (t) return t.replace(/\{(\d+)\}/g, function (x, j) { return nums[+j] != null ? nums[+j] : x; });
+      if (nums.length <= 2) {
+        var k2 = 0, p2 = key.replace(NUM, function () { return ["{n}", "{m}"][k2++]; }), t2 = look(p2);
+        if (t2) return t2.replace("{n}", nums[0]).replace("{m}", nums[1] || "");
+      }
+    }
+    if (depth > 3) return null;
+    for (i = 0; i < tpls.length; i++) {
+      m = key.match(tpls[i][0]); if (!m) continue;
+      var nm = tpls[i][1], out = tpls[i][2];
+      for (var j = 0; j < nm.length; j++) {
+        var v = m[j + 1], rep = nm[j] === "s" ? (tr(v, depth + 1) || v) : v;
+        out = out.replace("{" + nm[j] + "}", rep);
+      }
+      return out;
+    }
+    m = key.match(EDGE);
+    if (m && (m[1] || m[3]) && m[2] && m[2] !== key) { t = tr(m[2], depth + 1); if (t) return m[1] + t + m[3]; }
+    var seps = [" · ", " • ", " — ", " | ", " → "];
+    for (i = 0; i < seps.length; i++) {
+      if (key.indexOf(seps[i]) < 0) continue;
+      var parts = key.split(seps[i]), any = false;
+      parts = parts.map(function (p) { var x = tr(p, depth + 1); if (x) { any = true; return x; } return p; });
+      if (any) return parts.join(seps[i]);
+    }
+    m = key.match(/^(.+?) \(([^()]+)\)$/);
+    if (m) {
+      var a = tr(m[1], depth + 1), inner = m[2].split(", "), anyIn = false;
+      inner = inner.map(function (p) { var x = tr(p, depth + 1); if (x) { anyIn = true; return x; } return p; });
+      if (a || anyIn) return (a || m[1]) + " (" + inner.join(", ") + ")";
+    }
+    var sent = key.replace(/([.!?])\s+(?=[A-Z])/g, "$1\u0000").split("\u0000");
+    if (sent.length > 1) {
+      var anyS = false;
+      sent = sent.map(function (p) { var x = tr(p, depth + 1); if (x) { anyS = true; return x; } return p; });
+      if (anyS) return sent.join(/^(ja|zh-Hans)$/.test(lang) ? "" : " ");
+    }
+    if (new RegExp("^(?:(?:\\d{1,2} )?(?:" + MON + ")[\\s–\\-]*)+$").test(key)) {
+      return key.replace(new RegExp("(\\d{1,2} )?(" + MON + ")", "g"), function (x, d, mo) {
+        return d ? (look("{0} " + mo) || x).replace("{0}", d.trim()) : (look(mo) || mo);
+      });
+    }
+    return null;
+  }
   function swapNode(n) {
     var orig = originals.has(n) ? originals.get(n) : n.nodeValue;
     var key = norm(orig);
     if (!key || key.length > 2000) return;
-    var tr = dict && (dict[key] || lc[key.toLowerCase()]);
-    if (!tr && dict && /\d/.test(key)) {
-      var nums = key.match(/\d[\d,]*/g), names = ["{n}", "{m}"];
-      if (nums && nums.length <= 2) {
-        var i = 0, pat = key.replace(/\d[\d,]*/g, function () { return names[i++]; });
-        var t2 = dict[pat] || lc[pat.toLowerCase()];
-        if (t2) tr = t2.replace("{n}", nums[0]).replace("{m}", nums[1] || "");
-      }
-    }
-    if (tr) { if (!originals.has(n)) originals.set(n, orig); n.nodeValue = orig.match(/^\s*/)[0] + tr + orig.match(/\s*$/)[0]; if (n.parentNode && n.parentNode.setAttribute) n.parentNode.setAttribute('dir', 'auto'); }
+    var t = dict && /[A-Za-z]/.test(key) ? tr(key) : null;
+    if (t) { if (!originals.has(n)) originals.set(n, orig); n.nodeValue = orig.match(/^\s*/)[0] + t + orig.match(/\s*$/)[0]; if (n.parentNode && n.parentNode.setAttribute) n.parentNode.setAttribute('dir', 'auto'); }
     else if (originals.has(n) && lang === "en") n.nodeValue = orig;
   }
   function walk(root) {
@@ -44,8 +101,8 @@
       ["placeholder", "aria-label", "title", "alt"].forEach(function (a) {
         var v = el.getAttribute(a); if (!v) return;
         var o = el.getAttribute("data-en-" + a) || v;
-        var tr = dict && dict[norm(o)];
-        if (tr) { el.setAttribute("data-en-" + a, o); el.setAttribute(a, tr); }
+        var t = dict && tr(norm(o));
+        if (t) { el.setAttribute("data-en-" + a, o); el.setAttribute(a, t); }
         else if (lang === "en" && el.hasAttribute("data-en-" + a)) el.setAttribute(a, o);
       });
     });
@@ -70,7 +127,7 @@
     function get(u) { return fetch(u).then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; }); }
     Promise.all([get("/assets/i18n/" + l + ".json?v=2"), get("/assets/i18n/" + l + "/common.json?v=" + SO_I18N_V), get("/assets/i18n/" + l + "/p/" + pk + ".json?v=" + SO_I18N_V)]).then(function (ds) {
       var d = {}; ds.forEach(function (x) { for (var k in x) d[k] = x[k]; });
-      dict = d; lc = {}; for (var k in d) lc[k.toLowerCase()] = d[k]; cb();
+      dict = d; lc = {}; for (var k in d) lc[k.toLowerCase()] = d[k]; buildTpls(); cb();
     });
   }
   function setLang(l) {
