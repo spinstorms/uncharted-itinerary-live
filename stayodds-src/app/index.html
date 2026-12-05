@@ -13,7 +13,7 @@
   <meta property="og:url" content="https://stayodds.com/app/" />
   <meta property="og:title" content="StayOdds: Your Travel Sidekick" />
   <meta property="og:description" content="One score for every luxury hotel. Out now on iPhone, Android coming soon." />
-  <meta property="og:image" content="https://stayodds.com/assets/app-page/head-to-head.webp?v=2" />
+  <meta property="og:image" content="https://stayodds.com/assets/app-page/store/header.webp?v=1" />
   <style>
     :root { --orange: #E8501A; --coral: #EC7A59; --navy: #1B2A42; --ink: #1F1A16; --sub: #6B6158; --sand: #FBF7F2; --card: #FFFFFF; --line: #E6D6C5; --soft: #FFF4EC; }
     @media (prefers-color-scheme: dark) {
@@ -51,11 +51,8 @@
     @media (prefers-color-scheme: dark) { .webnote:not(.android) { background: #2A211B; border-color: #4A382C; color: #F4EDE3; } .webnote:not(.android) a { color: #FF9B6B; } }
     .made { margin-top: 16px; font-size: 14px; color: var(--sub); }
     .made a { font-weight: 700; }
-    /* iPhone Duo (open) device frame around each screenshot */
-    .shot { position: relative; padding: 11px; border-radius: 34px; background: linear-gradient(145deg, #3b3b40, #151518 45%, #2c2c31); box-shadow: inset 0 0 0 1.5px rgba(255,255,255,.10), 0 0 0 1px rgba(0,0,0,.35), 0 24px 60px rgba(0,0,0,.22); }
-    .shot .screen { position: relative; border-radius: 24px; overflow: hidden; background: #000; }
-    .shot img { display: block; width: 100%; height: auto; }
-    .shot .screen::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 22%; background: linear-gradient(180deg, rgba(0,0,0,0), rgba(0,0,0,.92)); pointer-events: none; }
+    .hero-art { margin: 0; border-radius: 28px; overflow: hidden; background: #FBDCC4; box-shadow: 0 24px 60px rgba(0,0,0,.12); }
+    .hero-art img { display: block; width: 100%; height: auto; }
 
     h2 { font-size: 30px; letter-spacing: -0.02em; margin: 46px 0 6px; }
     .sub { color: var(--sub); margin: 0 0 18px; }
@@ -68,11 +65,18 @@
     .tag { font-size: 11.5px; font-weight: 700; border-radius: 999px; padding: 3px 9px; background: var(--soft); color: var(--ink); }
     .tag.soon { background: transparent; border: 1px dashed var(--line); color: var(--sub); }
 
-    .strip { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-top: 18px; }
-    .strip figure { margin: 0; }
-    .strip figcaption { font-size: 13px; color: var(--sub); margin-top: 6px; font-weight: 600; }
-    .strip .shot { padding: 6px; border-radius: 18px; box-shadow: inset 0 0 0 1px rgba(255,255,255,.10), 0 10px 26px rgba(0,0,0,.18); }
-    .strip .shot .screen { border-radius: 13px; }
+    .gallery { margin-top: 6px; }
+    .dev-tabs { display: inline-flex; gap: 4px; padding: 4px; border-radius: 999px; background: var(--soft); border: 1px solid var(--line); margin-bottom: 14px; }
+    .dev-tabs button { font: inherit; font-size: 14.5px; font-weight: 700; border: 0; border-radius: 999px; padding: 8px 16px; background: transparent; color: var(--sub); cursor: pointer; }
+    .dev-tabs button[aria-selected="true"] { background: var(--ink); color: var(--sand); }
+    .reel { display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 4px 2px 14px; -webkit-overflow-scrolling: touch; scrollbar-width: thin; }
+    .reel[hidden] { display: none; }
+    .reel-wrap { position: relative; }
+    .reel-nav { position: absolute; top: 50%; transform: translateY(-60%); width: 44px; height: 44px; border-radius: 50%; border: 1px solid var(--line); background: var(--card); color: var(--ink); font-size: 22px; line-height: 1; cursor: pointer; box-shadow: 0 6px 18px rgba(0,0,0,.14); z-index: 2; }
+    .reel-nav.prev { left: -18px; } .reel-nav.next { right: -18px; }
+    @media (hover: none), (max-width: 860px) { .reel-nav { display: none; } }
+    .reel img { flex: none; height: 500px; width: auto; border-radius: 22px; scroll-snap-align: start; box-shadow: 0 10px 30px rgba(0,0,0,.10); background: #FBDCC4; }
+    .reel.ipad img { height: 480px; border-radius: 18px; }
 
     .soon-box { background: var(--soft); border: 1px solid var(--line); border-radius: 22px; padding: 22px; }
     .soon-box ul { margin: 6px 0 0; padding-left: 20px; columns: 2; column-gap: 32px; }
@@ -87,13 +91,16 @@
     @media (max-width: 860px) {
       .hero { grid-template-columns: 1fr; }
       .grid { grid-template-columns: 1fr 1fr; }
-      .strip { grid-template-columns: 1fr 1fr; }
+      .reel img { height: 440px; }
+      .reel.ipad img { height: 400px; }
       .soon-box ul { columns: 1; }
     }
     @media (max-width: 560px) {
       .hero h1 { font-size: 36px; }
       .grid { grid-template-columns: 1fr; }
       header.top nav { display: none; }
+      .reel img { height: 400px; border-radius: 18px; }
+      .reel.ipad img { height: 340px; }
     }
   </style>
 </head>
@@ -124,15 +131,46 @@
         <p class="webnote" id="webNote">On Android, or the app isn't available where you are? <a href="/">Use StayOdds on the website &rarr;</a> Every score, the map, compare and trips work in your browser, free.</p>
         <p class="made">Free. Made by us at <a href="https://www.youtube.com/@TheUnchartedItinerary" target="_blank" rel="noopener">The Uncharted Itinerary</a>, the luxury hotel channel.</p>
       </div>
-      <div class="shot"><div class="screen"><img src="/assets/app-page/head-to-head.webp?v=2" width="1400" height="985" alt="StayOdds head to head: TA'AKTANA against The St. Regis Bali Resort" /></div></div>
+      <figure class="hero-art"><img src="/assets/app-page/store/devices.webp?v=1" width="1200" height="1042" alt="StayOdds on iPad, iPhone and Apple Watch: the trip map, top picks and hotel scores" fetchpriority="high" /></figure>
     </section>
 
-    <div class="strip">
-      <figure><div class="shot"><div class="screen"><img loading="lazy" src="/assets/app-page/home.webp?v=2" width="1400" height="985" alt="Home: top StayOdds near you" /></div></div><figcaption>Top hotels near you</figcaption></figure>
-      <figure><div class="shot"><div class="screen"><img loading="lazy" src="/assets/app-page/map-awards.webp?v=2" width="1400" height="985" alt="Nearly 4,000 luxury stays on the 3D globe" /></div></div><figcaption>The map, filtered by awards</figcaption></figure>
-      <figure><div class="shot"><div class="screen"><img loading="lazy" src="/assets/app-page/trip-planner.webp?v=2" width="1400" height="985" alt="TA'AKTANA hotel page with its StayOdds score" /></div></div><figcaption>Every score, explained</figcaption></figure>
-      <figure><div class="shot"><div class="screen"><img loading="lazy" src="/assets/app-page/hotel-score.webp?v=2" width="1400" height="985" alt="Trip planner with a flight from London to Bangkok" /></div></div><figcaption>Trips, flights included</figcaption></figure>
-    </div>
+    <section class="gallery" aria-label="Screenshots">
+      <div class="dev-tabs" role="tablist">
+        <button role="tab" aria-selected="true" data-reel="reel-iphone">iPhone</button>
+        <button role="tab" aria-selected="false" data-reel="reel-duo">iPhone Duo</button>
+        <button role="tab" aria-selected="false" data-reel="reel-ipad">iPad</button>
+      </div>
+      <div class="reel-wrap">
+      <button class="reel-nav prev" aria-label="Previous screenshots">&#8249;</button>
+      <button class="reel-nav next" aria-label="More screenshots">&#8250;</button>
+      <div class="reel iphone" id="reel-iphone" role="tabpanel" aria-label="iPhone">
+        <img loading="lazy" src="/assets/app-page/store/iphone-01.webp?v=1" width="600" height="1304" alt="Luxury hotels, scored honestly: StayOdds on iPhone, iPhone Duo, iPad, Mac, Apple Watch, CarPlay, StandBy, widgets and Live Activities" />
+        <img loading="lazy" src="/assets/app-page/store/iphone-02.webp?v=1" width="600" height="1304" alt="One honest score for every hotel" />
+        <img loading="lazy" src="/assets/app-page/store/iphone-03.webp?v=1" width="600" height="1304" alt="Plan the whole trip, flights included" />
+        <img loading="lazy" src="/assets/app-page/store/iphone-04.webp?v=1" width="600" height="1304" alt="From take-off to check-in, live: Live Activities on the Lock Screen" />
+        <img loading="lazy" src="/assets/app-page/store/iphone-05.webp?v=1" width="600" height="1304" alt="On your Home Screen and on your wrist: widgets and Apple Watch" />
+        <img loading="lazy" src="/assets/app-page/store/iphone-06.webp?v=1" width="600" height="1304" alt="Every great hotel on one map, filtered by awards" />
+        <img loading="lazy" src="/assets/app-page/store/iphone-07.webp?v=1" width="600" height="1304" alt="Two hotels? See which wins: head to head" />
+      </div>
+      <div class="reel duo" id="reel-duo" role="tabpanel" aria-label="iPhone Duo" hidden>
+        <img loading="lazy" src="/assets/app-page/store/duo-01.webp?v=1" width="700" height="1018" alt="Luxury hotels, scored honestly, on iPhone Duo" />
+        <img loading="lazy" src="/assets/app-page/store/duo-02.webp?v=1" width="700" height="1018" alt="Every score, explained: the hotel page with its verdict" />
+        <img loading="lazy" src="/assets/app-page/store/duo-03.webp?v=1" width="700" height="1018" alt="Every great hotel on one map, with brand logos and scores" />
+        <img loading="lazy" src="/assets/app-page/store/duo-04.webp?v=1" width="700" height="1018" alt="Every review site, side by side: guest ratings for one hotel" />
+        <img loading="lazy" src="/assets/app-page/store/duo-05.webp?v=1" width="700" height="1018" alt="Plan the whole trip, flights included: every stop on one map" />
+        <img loading="lazy" src="/assets/app-page/store/duo-06.webp?v=1" width="700" height="1018" alt="On your Home Screen and on your wrist: widgets and Apple Watch" />
+        <img loading="lazy" src="/assets/app-page/store/duo-07.webp?v=1" width="700" height="1018" alt="Two hotels? See which wins: head to head with the gap in points" />
+      </div>
+      <div class="reel ipad" id="reel-ipad" role="tabpanel" aria-label="iPad" hidden>
+        <img loading="lazy" src="/assets/app-page/store/ipad-01.webp?v=1" width="900" height="1200" alt="Luxury hotels, scored honestly, on iPad" />
+        <img loading="lazy" src="/assets/app-page/store/ipad-02.webp?v=1" width="900" height="1200" alt="Every score, explained: hotel scores and our stay" />
+        <img loading="lazy" src="/assets/app-page/store/ipad-03.webp?v=1" width="900" height="1200" alt="Plan the whole trip, flights included: the trip globe" />
+        <img loading="lazy" src="/assets/app-page/store/ipad-04.webp?v=1" width="900" height="1200" alt="Every great hotel on one map, filtered by awards" />
+        <img loading="lazy" src="/assets/app-page/store/ipad-05.webp?v=1" width="900" height="1200" alt="Two hotels? See which wins: head to head on iPad" />
+      </div>
+      </div>
+    </section>
+    <script>document.querySelectorAll(".dev-tabs button").forEach(function(b){b.addEventListener("click",function(){document.querySelectorAll(".dev-tabs button").forEach(function(x){var on=x===b;x.setAttribute("aria-selected",on);document.getElementById(x.dataset.reel).hidden=!on;});});});document.querySelectorAll(".reel-nav").forEach(function(b){b.addEventListener("click",function(){var r=[].slice.call(document.querySelectorAll(".reel")).filter(function(x){return !x.hidden})[0];r.scrollBy({left:(b.classList.contains("next")?1:-1)*r.clientWidth*0.8,behavior:"smooth"});});});</script>
 
     <h2 id="features">What it does</h2>
     <p class="sub">Everything in the app today.</p>
