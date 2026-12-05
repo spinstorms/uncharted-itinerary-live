@@ -2988,6 +2988,26 @@ DESTINATION_GUIDES: list[dict[str, str]] = [
 ]
 
 
+def destination_matches(guide: dict[str, str], directory: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    """Hotels that belong on a destination guide (shared by the guide pages and /destinations/)."""
+    ft = guide["filterType"]
+    if ft == "region":
+        return [r for r in directory if r["region"] == guide["filterValue"]]
+    if ft == "regions":
+        allowed_r = {x.strip() for x in guide["filterValue"].split("|") if x.strip()}
+        return [r for r in directory if r["region"] in allowed_r]
+    if ft == "region_except_country":
+        reg_val, excl_c = [x.strip() for x in guide["filterValue"].split("|", 1)]
+        return [r for r in directory if r["region"] == reg_val and r["country"] != excl_c]
+    if ft == "countries":
+        allowed = {c.strip() for c in guide["filterValue"].split("|") if c.strip()}
+        return [r for r in directory if r["country"] in allowed]
+    if ft == "location_regex":
+        loc_re = re.compile(guide["filterValue"], re.I)
+        return [r for r in directory if loc_re.search(f"{r.get('location', '')} {r.get('name', '')}")]
+    return [r for r in directory if r["country"] == guide["filterValue"]]
+
+
 def render_destination_page(
     guide: dict[str, str],
     dest_hotels: list[dict[str, Any]],
@@ -2996,7 +3016,8 @@ def render_destination_page(
     slug = guide["slug"]
     title = guide["title"]
     canonical = f"{SITE_URL}/destinations/{slug}/"
-    page_title = f"{guide['headline']} | StayOdds by The Uncharted Itinerary"
+    h1_text = guide["headline"].replace(" — StayOdds Guide", "")
+    page_title = f"{h1_text} | StayOdds"
     meta_desc = f"Compare {len(dest_hotels)} curated luxury hotels in {title} on StayOdds — first-hand verified stays, official awards, linked newspaper & magazine reviews, and transparent ratings."
     banner_file = guide["banner"]
     banner_abs = f"{SITE_URL}/assets/banners/{banner_file}"
@@ -3183,7 +3204,7 @@ def render_destination_page(
             <div class="hero-title-group">
               <img class="hero-emblem" src="../../assets/stayodds-logo.png?v=3" alt="StayOdds." width="60" height="60" style="border-radius:14px;" />
               <div>
-                <h1 class="page-title">{esc(guide['headline'])}</h1>
+                <h1 class="page-title">{esc(h1_text)}</h1>
                 <p class="page-lead">{esc(guide['lead'])}</p>
               </div>
             </div>
@@ -3801,23 +3822,7 @@ def render_static_pages_from_directory(
     dest_root.mkdir(parents=True, exist_ok=True)
     generated_dests: list[str] = []
     for guide in DESTINATION_GUIDES:
-        ft = guide["filterType"]
-        if ft == "region":
-            matched = [r for r in directory if r["region"] == guide["filterValue"]]
-        elif ft == "regions":
-            allowed_r = {x.strip() for x in guide["filterValue"].split("|") if x.strip()}
-            matched = [r for r in directory if r["region"] in allowed_r]
-        elif ft == "region_except_country":
-            reg_val, excl_c = [x.strip() for x in guide["filterValue"].split("|", 1)]
-            matched = [r for r in directory if r["region"] == reg_val and r["country"] != excl_c]
-        elif ft == "countries":
-            allowed = {c.strip() for c in guide["filterValue"].split("|") if c.strip()}
-            matched = [r for r in directory if r["country"] in allowed]
-        elif ft == "location_regex":
-            loc_re = re.compile(guide["filterValue"], re.I)
-            matched = [r for r in directory if loc_re.search(f"{r.get('location', '')} {r.get('name', '')}")]
-        else:
-            matched = [r for r in directory if r["country"] == guide["filterValue"]]
+        matched = destination_matches(guide, directory)
         if not matched:
             continue
         ddir = dest_root / guide["slug"]

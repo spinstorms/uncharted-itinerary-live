@@ -51,8 +51,11 @@
     @media (prefers-color-scheme: dark) { .webnote:not(.android) { background: #2A211B; border-color: #4A382C; color: #F4EDE3; } .webnote:not(.android) a { color: #FF9B6B; } }
     .made { margin-top: 16px; font-size: 14px; color: var(--sub); }
     .made a { font-weight: 700; }
-    .shot { border-radius: 22px; overflow: hidden; border: 1px solid var(--line); box-shadow: 0 18px 50px rgba(0,0,0,.12); background: var(--card); }
+    /* iPhone Duo (open) device frame around each screenshot */
+    .shot { position: relative; padding: 11px; border-radius: 34px; background: linear-gradient(145deg, #3b3b40, #151518 45%, #2c2c31); box-shadow: inset 0 0 0 1.5px rgba(255,255,255,.10), 0 0 0 1px rgba(0,0,0,.35), 0 24px 60px rgba(0,0,0,.22); }
+    .shot .screen { position: relative; border-radius: 24px; overflow: hidden; background: #000; }
     .shot img { display: block; width: 100%; height: auto; }
+    .shot .screen::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 22%; background: linear-gradient(180deg, rgba(0,0,0,0), rgba(0,0,0,.92)); pointer-events: none; }
 
     h2 { font-size: 30px; letter-spacing: -0.02em; margin: 46px 0 6px; }
     .sub { color: var(--sub); margin: 0 0 18px; }
@@ -68,7 +71,8 @@
     .strip { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-top: 18px; }
     .strip figure { margin: 0; }
     .strip figcaption { font-size: 13px; color: var(--sub); margin-top: 6px; font-weight: 600; }
-    .strip .shot { border-radius: 14px; box-shadow: none; }
+    .strip .shot { padding: 6px; border-radius: 18px; box-shadow: inset 0 0 0 1px rgba(255,255,255,.10), 0 10px 26px rgba(0,0,0,.18); }
+    .strip .shot .screen { border-radius: 13px; }
 
     .soon-box { background: var(--soft); border: 1px solid var(--line); border-radius: 22px; padding: 22px; }
     .soon-box ul { margin: 6px 0 0; padding-left: 20px; columns: 2; column-gap: 32px; }
@@ -120,14 +124,14 @@
         <p class="webnote" id="webNote">On Android, or the app isn't available where you are? <a href="/">Use StayOdds on the website &rarr;</a> Every score, the map, compare and trips work in your browser, free.</p>
         <p class="made">Free. Made by us at <a href="https://www.youtube.com/@TheUnchartedItinerary" target="_blank" rel="noopener">The Uncharted Itinerary</a>, the luxury hotel channel.</p>
       </div>
-      <div class="shot"><img src="/assets/app-page/head-to-head.webp?v=2" width="1400" height="985" alt="StayOdds head to head: TA'AKTANA against The St. Regis Bali Resort" /></div>
+      <div class="shot"><div class="screen"><img src="/assets/app-page/head-to-head.webp?v=2" width="1400" height="985" alt="StayOdds head to head: TA'AKTANA against The St. Regis Bali Resort" /></div></div>
     </section>
 
     <div class="strip">
-      <figure><div class="shot"><img loading="lazy" src="/assets/app-page/home.webp?v=2" width="1400" height="985" alt="Home: top StayOdds near you" /></div><figcaption>Top hotels near you</figcaption></figure>
-      <figure><div class="shot"><img loading="lazy" src="/assets/app-page/map-awards.webp?v=2" width="1400" height="985" alt="Nearly 4,000 luxury stays on the 3D globe" /></div><figcaption>The map, filtered by awards</figcaption></figure>
-      <figure><div class="shot"><img loading="lazy" src="/assets/app-page/hotel-score.webp?v=2" width="1400" height="985" alt="TA'AKTANA hotel page with its StayOdds score" /></div><figcaption>Every score, explained</figcaption></figure>
-      <figure><div class="shot"><img loading="lazy" src="/assets/app-page/trip-planner.webp?v=2" width="1400" height="985" alt="Trip planner with a flight from London to Bangkok" /></div><figcaption>Trips, flights included</figcaption></figure>
+      <figure><div class="shot"><div class="screen"><img loading="lazy" src="/assets/app-page/home.webp?v=2" width="1400" height="985" alt="Home: top StayOdds near you" /></div></div><figcaption>Top hotels near you</figcaption></figure>
+      <figure><div class="shot"><div class="screen"><img loading="lazy" src="/assets/app-page/map-awards.webp?v=2" width="1400" height="985" alt="Nearly 4,000 luxury stays on the 3D globe" /></div></div><figcaption>The map, filtered by awards</figcaption></figure>
+      <figure><div class="shot"><div class="screen"><img loading="lazy" src="/assets/app-page/trip-planner.webp?v=2" width="1400" height="985" alt="TA'AKTANA hotel page with its StayOdds score" /></div></div><figcaption>Every score, explained</figcaption></figure>
+      <figure><div class="shot"><div class="screen"><img loading="lazy" src="/assets/app-page/hotel-score.webp?v=2" width="1400" height="985" alt="Trip planner with a flight from London to Bangkok" /></div></div><figcaption>Trips, flights included</figcaption></figure>
     </div>
 
     <h2 id="features">What it does</h2>

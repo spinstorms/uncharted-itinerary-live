@@ -755,3 +755,11 @@ Oliver's rule: check renames on official sites and apply them. Only ask him if n
 - Build 39 (commit 8a732ae): everything up to N64 plus the Watch complication fix (images kept under the watchOS size limit) and 68 sharper brand logos. Attached to version 1.3.0 in App Store Connect with the new What's New, description, promo text, review notes and screenshots; status Waiting for Review; releases automatically when approved.
 - Oliver (5 Dec): app development stops here; focus on promotion. Only fixes to working iPhone widgets, Watch complications and small OTA polish from now on.
 - Logos still on old small files and why: see CLAUDE_HANDOVER.md N53.
+
+### 5 Dec 2026: website polish (app page frames, titles, /destinations/)
+1. /app/: every screenshot now sits in a CSS iPhone Duo (open) frame (`.shot > .screen`), with a soft fade at the bottom so cropped screens don't end in a hard cut. Fixed swapped captions: `hotel-score.webp` is actually the trip planner and `trip-planner.webp` is the hotel page (also fixed in `scripts/build_press.py`).
+2. Guide section 4 renamed "The StayOdds Scorecard" (was "A hotel page").
+3. Titles standardised to "<Page> | StayOdds" (trust pages, brands, 404, compare stub). Destination guides: title "<Headline> | StayOdds" (was "... — StayOdds Guide | StayOdds by The Uncharted Itinerary"), and the H1 drops "— StayOdds Guide".
+4. New /destinations/ index (`write_destinations_index` in `scripts/build_collections.py`; matching logic shared via `destination_matches()` in `build_stayodds_site.py`). Each card uses the destination's top-scoring hotel photo. Added to the sitemap.
+5. /insights/ brand rail: labels wrap to two lines instead of being cut off ("Four Seasons", "Ritz-Carlton", "Mandarin Oriental").
+6. Footer "The App" link → /app/ was checked and is present on stayodds.com.

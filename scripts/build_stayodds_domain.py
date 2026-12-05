@@ -297,7 +297,7 @@ def write_compare_alias_redirect(out_dir: Path) -> None:
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <title>StayOdds. — Luxury Hotel Comparison</title>
+  <title>Compare Luxury Hotels Side by Side | StayOdds</title>
   <meta name="robots" content="noindex, follow" />
   <link rel="canonical" href="https://stayodds.com/" />
   <script>
@@ -324,7 +324,7 @@ def write_404_page(out_dir: Path) -> None:
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Page Not Found — StayOdds.</title>
+  <title>Page Not Found | StayOdds</title>
   <link rel="icon" type="image/svg+xml" href="/assets/stayodds-favicon.svg?v=4" />
   <link rel="stylesheet" href="/assets/styles.min.css?v=48" />
 {STAYODDS_GA4_SNIPPET}
@@ -521,6 +521,9 @@ def main() -> None:
     from build_collections import write_collections
 
     list_paths += write_collections(DIST, hotels, load_template("hotels/index.html"), compute_stayodds_py)
+    from build_collections import write_destinations_index
+
+    list_paths += write_destinations_index(DIST, hotels, load_template("hotels/index.html"), compute_stayodds_py)
     # share cards (website and apps): every hotel's sources, ranks, price and photo in one small file
     from build_insights import share_facts
     from build_stayodds_site import get_best_months_py

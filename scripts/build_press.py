@@ -60,9 +60,9 @@ FEATURES = [
 
 SHOTS = [
     ("home.webp", "Home: Score of the Day, your trip and the best odds near you"),
-    ("hotel-score.webp", "Every score explained: guests, critics, awards and our stay"),
+    ("trip-planner.webp", "Every score explained: guests, critics, awards and our stay"),
     ("map-awards.webp", "Nearly 4,000 luxury stays on a 3D globe, filtered by award"),
-    ("trip-planner.webp", "Trip planner: hotels, flights and transfers with live prices"),
+    ("hotel-score.webp", "Trip planner: hotels, flights and transfers with live prices"),
     ("head-to-head.webp", "Head to head: which hotel wins, and why"),
     ("insights.webp", "Insights: how 13.9 million guest reviews rate luxury hotels"),
 ]

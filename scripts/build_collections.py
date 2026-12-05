@@ -274,3 +274,49 @@ def write_collections(dist: Path, hotels: list[dict[str, Any]], template: str, c
                          "ids": [h["id"] for h in sel[c["slug"]]]} for c in live]},
         separators=(",", ":"), ensure_ascii=False), encoding="utf-8")
     return paths
+
+
+def write_destinations_index(dist: Path, hotels: list[dict[str, Any]], template: str, compute: Callable) -> list[str]:
+    """/destinations/: every destination guide as a photo card (cover = its top-scoring hotel)."""
+    from build_stayodds_site import DESTINATION_GUIDES, destination_matches
+
+    head, foot = _shell(template)
+    head, foot = head.replace('"../../', '"/').replace("'../../", "'/"), foot.replace('"../../', '"/').replace("'../../", "'/")
+    photos = _photos()
+
+    def score(h: dict[str, Any]) -> int:
+        try:
+            return int(compute(h).get("greatStayOdds") or 0)
+        except Exception:
+            return 0
+
+    cards = []
+    for g in DESTINATION_GUIDES:
+        if not (dist / "destinations" / g["slug"] / "index.html").is_file():
+            continue
+        rows = destination_matches(g, hotels)
+        pics = [h for h in rows if _imgs(h, photos)]
+        if not pics:
+            continue
+        cover = max(pics, key=score)
+        name = g["headline"].replace(" — StayOdds Guide", "")
+        cards.append(
+            f'<li class="co-card co-big"><a href="/destinations/{g["slug"]}/">'
+            f'{_img_tag(cover, photos, "")}'
+            '<span class="co-shade"></span>'
+            f'<span class="co-txt"><div class="co-name">{esc(g["title"])}</div><div class="co-loc">{esc(name)}</div>'
+            f'<div class="co-count">{len(rows)} hotels &rarr;</div></span></a></li>')
+    if not cards:
+        return []
+    page = (
+        _meta(head, "Luxury hotel guides by destination",
+              "StayOdds destination guides: the best luxury hotels and resorts in the Maldives, Bali, Japan, Italy, the Caribbean and more, ranked by StayOdds score.",
+              f"{SITE}/destinations/").replace("</head>", PAGE_CSS + CSS + "</head>", 1)
+        + '<main><div class="al-wrap"><div class="al-eyebrow">Destinations</div><h1>Where do you want to go?</h1>'
+        '<p class="al-sub">Every destination guide, with its hotels ranked by StayOdds score.</p>'
+        f'<ol class="co-grid">{"".join(cards)}</ol>'
+        '<p class="al-actions" style="margin-top:22px"><a class="al-btn ghost" href="/collections/">Collections &rarr;</a></p>'
+        "</div></main>" + foot + "</body>\n</html>\n"
+    )
+    (dist / "destinations" / "index.html").write_text(page, encoding="utf-8")
+    return ["/destinations/"]

@@ -34,7 +34,7 @@ TRUST_CSS = """
 
 PAGES: dict[str, dict[str, str]] = {
     "about": {
-        "title": "About StayOdds. — Independent Luxury Hotel Comparisons",
+        "title": "About StayOdds: Independent Luxury Hotel Comparisons",
         "description": "Who runs StayOdds, how our self-funded stays with The Uncharted Itinerary work, and why we compare luxury hotels across critics, guests, and first-hand visits.",
         "schema_type": "AboutPage",
         "body": """
@@ -145,7 +145,7 @@ PAGES: dict[str, dict[str, str]] = {
 """,
     },
     "contact": {
-        "title": "Contact StayOdds. — Corrections, Methodology & Press",
+        "title": "Contact Us: Corrections, Methodology & Press | StayOdds",
         "description": "Contact the StayOdds and The Uncharted Itinerary team for hotel data corrections, resort requests, methodology questions, or press inquiries.",
         "schema_type": "ContactPage",
         "body": """
@@ -182,7 +182,7 @@ PAGES: dict[str, dict[str, str]] = {
 """,
     },
     "privacy": {
-        "title": "Privacy Policy — StayOdds.",
+        "title": "Privacy Policy | StayOdds",
         "description": "Privacy Policy for stayodds.com explaining analytics, Google AdSense advertising cookies, affiliate links, local browser storage, and your privacy choices.",
         "schema_type": "WebPage",
         "body": """
@@ -222,7 +222,7 @@ PAGES: dict[str, dict[str, str]] = {
 """,
     },
     "terms": {
-        "title": "Terms of Use & Affiliate Disclosure — StayOdds.",
+        "title": "Terms of Use & Affiliate Disclosure | StayOdds",
         "description": "Terms of Use, editorial independence statement, pricing disclaimer, and affiliate disclosure for stayodds.com.",
         "schema_type": "WebPage",
         "body": """
