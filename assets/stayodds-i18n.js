@@ -13,7 +13,7 @@
     for (var i = 0; i < LANGS.length; i++) if (n.indexOf(LANGS[i][0].toLowerCase().slice(0, 2)) === 0) return LANGS[i][0];
     return "en";
   }
-  var SO_I18N_V = "20261205b";
+  var SO_I18N_V = "20261205c";
   var lang = pick(), dict = null, lc = {}, originals = new WeakMap();
   function norm(s) { return s.replace(/\s+/g, " ").trim(); }
   // Text drawn by the page's scripts arrives with real numbers and names in it ("Check prices · from £260 ↗"),
