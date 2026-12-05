@@ -348,7 +348,8 @@ def shards(dist: Path) -> None:
             continue
         out = dist / "assets" / "i18n" / lang
         (out / "p").mkdir(parents=True, exist_ok=True)
-        common = {s: cache[s] for s in common_keys if s in cache}
+        # an entry left as English ("by The Uncharted Itinerary ↗") would stop the page script's own patterns, so it is left out
+        common = {s: cache[s] for s in common_keys if s in cache and cache[s] != s}
         # Text the site's scripts draw at run time ("{0} reviews", "Part of {s}", months, places): the page script
         # fills the numbers / names in itself, so these keys go to every page.
         for k, tr in manual.templates().items():
@@ -360,7 +361,7 @@ def shards(dist: Path) -> None:
         (out / "common.json").write_text(json.dumps(common, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
         n = 0
         for pk, strs in pages.items():
-            d = {s: cache[s] for s in strs if s in cache and s not in common_keys}
+            d = {s: cache[s] for s in strs if s in cache and s not in common_keys and cache[s] != s}
             if d:
                 (out / "p" / f"{pk}.json").write_text(json.dumps(d, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
                 n += 1

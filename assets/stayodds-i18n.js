@@ -13,7 +13,7 @@
     for (var i = 0; i < LANGS.length; i++) if (n.indexOf(LANGS[i][0].toLowerCase().slice(0, 2)) === 0) return LANGS[i][0];
     return "en";
   }
-  var SO_I18N_V = "20261205";
+  var SO_I18N_V = "20261205b";
   var lang = pick(), dict = null, lc = {}, originals = new WeakMap();
   function norm(s) { return s.replace(/\s+/g, " ").trim(); }
   // Text drawn by the page's scripts arrives with real numbers and names in it ("Check prices · from £260 ↗"),
@@ -44,6 +44,8 @@
       }
     }
     if (depth > 3) return null;
+    m = key.match(EDGE);
+    if (m && (m[1] || m[3]) && m[2] && m[2] !== key) { t = tr(m[2], depth + 1); if (t) return m[1] + t + m[3]; }
     for (i = 0; i < tpls.length; i++) {
       m = key.match(tpls[i][0]); if (!m) continue;
       var nm = tpls[i][1], out = tpls[i][2];
@@ -53,8 +55,6 @@
       }
       return out;
     }
-    m = key.match(EDGE);
-    if (m && (m[1] || m[3]) && m[2] && m[2] !== key) { t = tr(m[2], depth + 1); if (t) return m[1] + t + m[3]; }
     var seps = [" · ", " • ", " — ", " | ", " → "];
     for (i = 0; i < seps.length; i++) {
       if (key.indexOf(seps[i]) < 0) continue;
