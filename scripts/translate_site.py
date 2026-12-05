@@ -403,6 +403,29 @@ def shards(dist: Path) -> None:
         print(f"[{lang}] common {len(common):,} strings, {n} page files, app {len(app):,}")
 
 
+def stamp_version(dist: Path) -> None:
+    """Give the translation files a version made from their contents, so browsers fetch new translations as soon as
+    they are published (the files are cached for 10 minutes under the same address otherwise)."""
+    import hashlib
+
+    h = hashlib.sha1()
+    for f in sorted((dist / "assets" / "i18n").rglob("*.json")):
+        h.update(f.name.encode())
+        h.update(f.read_bytes())
+    ver = h.hexdigest()[:10]
+    js = dist / "assets" / "stayodds-i18n.js"
+    if js.exists():
+        text = js.read_text(encoding="utf-8")
+        js.write_text(re.sub(r'var SO_I18N_V = "[^"]*";', f'var SO_I18N_V = "{ver}";', text), encoding="utf-8")
+    for page in dist.rglob("*.html"):
+        text = page.read_text(encoding="utf-8")
+        if "stayodds-i18n.js?v=" in text:
+            new_text = re.sub(r"stayodds-i18n\.js\?v=[\w]+", f"stayodds-i18n.js?v={ver}", text)
+            if new_text != text:
+                page.write_text(new_text, encoding="utf-8")
+    print(f"translation files version {ver}")
+
+
 def main() -> None:
     args = sys.argv[1:]
     if len(args) >= 2 and args[0] == "--translate":
@@ -410,6 +433,7 @@ def main() -> None:
         translate(Path(args[1]), langs, int(os.environ.get("TRANSLATE_BUDGET_SECONDS", "19800")))
     elif len(args) == 2 and args[0] == "--shards":
         shards(Path(args[1]))
+        stamp_version(Path(args[1]))
     else:
         sys.exit(__doc__)
 
