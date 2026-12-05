@@ -128,6 +128,16 @@ def rewrite_html_for_stayodds(html: str, page_kind: str) -> str:
     html = re.sub(r'/assets/favicon\.svg(\?v=\d+)?', '/assets/stayodds-favicon.svg?v=4', html)
     html = re.sub(r'/assets/favicon-32\.png(\?v=\d+)?', '/assets/stayodds-favicon-32.png?v=4', html)
     html = re.sub(r'/assets/apple-touch-icon\.png(\?v=\d+)?', '/assets/stayodds-apple-touch-icon.png?v=3', html)
+    # Google shows the site icon in search results and keeps its own copy for weeks; give it the key at sizes it
+    # prefers (multiples of 48 px) under new names, so it fetches the current logo rather than the old "SO." badge
+    if "stayodds-key-icon-48.png" not in html and "</head>" in html:
+        html = html.replace(
+            "</head>",
+            '  <link rel="icon" type="image/png" sizes="48x48" href="/assets/stayodds-key-icon-48.png" />\n'
+            '  <link rel="icon" type="image/png" sizes="96x96" href="/assets/stayodds-key-icon-96.png" />\n'
+            '  <link rel="icon" type="image/png" sizes="192x192" href="/assets/stayodds-key-icon-192.png" />\n</head>',
+            1,
+        )
     html = re.sub(r"url\(['\"]?(?:\.\./)+assets/", "url('/assets/", html)
     html = re.sub(r'data-hero-base=["\'](?:\.\./)+assets/', 'data-hero-base="/assets/', html)
     html = html.replace('import("../../assets/stayodds-share-card.js', 'import("/assets/stayodds-share-card.js')
@@ -440,6 +450,16 @@ def main() -> None:
 
     write_browser_map()
     shutil.copytree(ROOT / "assets", DIST / "assets")
+    # the old "SO." badge files still sit at their old addresses (the Uncharted Itinerary site uses them); on
+    # stayodds.com those addresses now give the key too, so anything that cached the old address sees the new logo
+    for old_name, new_name in (
+        ("favicon.svg", "stayodds-favicon.svg"),
+        ("favicon-32.png", "stayodds-favicon-32.png"),
+        ("favicon-192.png", "stayodds-key-icon-192.png"),
+        ("apple-touch-icon.png", "stayodds-apple-touch-icon.png"),
+    ):
+        if (DIST / "assets" / new_name).exists():
+            shutil.copy2(DIST / "assets" / new_name, DIST / "assets" / old_name)
     (DIST / "data").mkdir(parents=True, exist_ok=True)
     for jf in ("stayodds-index.json", "stayodds-directory.json", "stayodds-visited.json", "price-snapshots.json", "airline-logo-files.json"):
         src = ROOT / "data" / jf
@@ -609,6 +629,17 @@ def main() -> None:
             fixed.write_text(sync_counts(fixed.read_text(encoding="utf-8"), total_hotels, visited_hotels), encoding="utf-8")
     print(f"Counts: {total_hotels} hotels, {visited_hotels} first-hand stays written into page text")
     write_pages_workflow(DIST)
+    # pages copied as they are (app, guide, compare, join, 404) get the same search-result icons
+    icon_links = (
+        '  <link rel="icon" type="image/png" sizes="48x48" href="/assets/stayodds-key-icon-48.png" />\n'
+        '  <link rel="icon" type="image/png" sizes="96x96" href="/assets/stayodds-key-icon-96.png" />\n'
+        '  <link rel="icon" type="image/png" sizes="192x192" href="/assets/stayodds-key-icon-192.png" />\n'
+    )
+    for page in DIST.rglob("*.html"):
+        text = page.read_text(encoding="utf-8")
+        if "stayodds-key-icon-48" in text or "</head>" not in text or 'http-equiv="refresh"' in text:
+            continue
+        page.write_text(text.replace("</head>", icon_links + "</head>", 1), encoding="utf-8")
 
     print(
         f"BUILT STAYODDS.COM BUNDLE -> {DIST}\n"
