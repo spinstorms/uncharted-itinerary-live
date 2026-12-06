@@ -126,6 +126,15 @@ def main() -> int:
     todo_path = ROOT / "data" / "hotel-logos-todo.json"
     todo = json.loads(todo_path.read_text(encoding="utf-8")) if todo_path.exists() else {"note": "Hotels with no logo found yet, with the reason (scripts/find_hotel_logos.py).", "hotels": {}}
     known = json.loads((ROOT / "data" / "official-sites.json").read_text(encoding="utf-8"))
+    found_p = ROOT / "data" / "hotel-sites-found.json"  # sites found by the browser search run (name word in the domain)
+    if found_p.exists():
+        for k, v in (json.loads(found_p.read_text(encoding="utf-8")).get("sites") or {}).items():
+            if v and k not in known:
+                known[k] = v
+    # a hotel that had no site before gets another go once one is known
+    for k in list(todo["hotels"]):
+        if known.get(k) and str(todo["hotels"][k].get("why", "")).startswith("no official site"):
+            todo["hotels"].pop(k)
     listed = set(json.loads((ROOT / "data" / "logo-downloads.json").read_text(encoding="utf-8")).get("hotels") or {})
     want = set(a.ids.split(",")) if a.ids else None
     queue = [h for h in hotels if (want is None or h["id"] in want) and h["id"] not in hl["hotels"]
@@ -136,7 +145,7 @@ def main() -> int:
             break
         n += 1
         hid = h["id"]
-        site, how = (known[hid], "data/official-sites.json") if known.get(hid) else pick_site(h)
+        site, how = (known[hid], "the official-site lists") if known.get(hid) else pick_site(h)
         if not site:
             todo["hotels"][hid] = {"name": h["name"], "why": how}
             continue
