@@ -15,6 +15,8 @@ on:
       - "data/family-hotels.json"
       - "data/bad-photos.json"
       - "scripts/build_stayodds_domain.py"
+      - "scripts/translate_site.py"
+      - "scripts/i18n_manual.py"
       - "scripts/build_stayodds_site.py"
       - "scripts/audit_brands_and_loyalty.py"
       - "ads.txt"
