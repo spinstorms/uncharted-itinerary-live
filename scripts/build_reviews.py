@@ -325,6 +325,10 @@ def build_post(md_path: Path) -> dict[str, Any]:
             )
     avg_score = round(sum(numeric_vals) / len(numeric_vals), 1) if numeric_vals else None
 
+    # map of the places the review mentions (frontmatter `places:` "Name | lat | lng"), same as the travel guides
+    from build_guides import places_map  # local import: build_guides imports this module
+    places_html = places_map(fm.get("places") or [], slug)
+
     logistics = fm.get("logistics") or {}
     log_items = []
     for lbl, key in [
@@ -403,6 +407,8 @@ def build_post(md_path: Path) -> dict[str, Any]:
       </div>
 
       {f'<section class="rev-card"><h2 style="margin:0 0 8px;font-size:20px;">Practical Stay Logistics</h2><div class="rev-logistics">{"".join(log_items)}</div></section>' if log_items else ''}
+
+      {places_html}
 
       {gallery_block}
 
