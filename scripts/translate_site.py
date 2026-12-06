@@ -158,6 +158,12 @@ def ui_strings() -> set[str]:
         keys = set(json.loads((ROOT / "assets" / "i18n" / "es.json").read_text(encoding="utf-8")).keys())
     except Exception:
         keys = set()
+    try:
+        # wording the site's scripts draw (filters, compare verdicts, trips, brands, share cards), found by scanning
+        # the scripts and the live pages in another language on 6 Dec 2026
+        keys |= set(json.loads((ROOT / "data" / "i18n-ui-extra.json").read_text(encoding="utf-8")))
+    except Exception:
+        pass
     return keys | SCRIPT_STRINGS | video_titles()
 
 
@@ -165,10 +171,50 @@ def video_titles() -> set[str]:
     """Our YouTube video titles. The videos page draws them in the browser, so the page scan never saw them; they are
     added here so every language gets them (Oliver, 6 Dec 2026: titles should read in the visitor's language)."""
     try:
-        vids = json.loads((ROOT / "data" / "videos.json").read_text(encoding="utf-8"))["videos"]
+        d = json.loads((ROOT / "data" / "videos.json").read_text(encoding="utf-8"))
+        vids = (d.get("videos") or []) + (d.get("shorts") or [])
     except Exception:
         return set()
     return {norm(str(v["title"])) for v in vids if v.get("title")}
+
+
+# Fields of the directory that are our own wording (not names, sources, dates or guests' own words)
+DIRECTORY_TEXT = {"verdict", "whereWeDiffer", "standout", "watchOut", "takeaway", "label", "redFlags", "text", "summary",
+                  "title", "pool", "gym", "why", "renovationsExtensions", "operatingStatus", "viewsText", "rawScore",
+                  "priceRange", "location", "country", "region", "poolHeating", "beachOrReef", "transferLogistics",
+                  "nearbyConstruction", "travellerType", "sentiment", "roomTip", "bestMonths", "goodToKnow"}
+
+
+def directory_strings() -> set[str]:
+    """Our own hotel wording in the directory (pros, cons, verdicts, room tips, places, short-video titles...).
+    Guest reviews (headline / liked / disliked, guestQuotes) stay in the guest's own words."""
+    try:
+        hotels = json.loads((ROOT / "data" / "stayodds-directory.json").read_text(encoding="utf-8"))["hotels"]
+    except Exception:
+        return set()
+    out: set[str] = set()
+
+    def add(v: str) -> None:
+        v = norm(v)
+        if v and re.search(r"[A-Za-z]{2}", v) and not v.startswith("http") and len(v) <= MAX_LEN:
+            out.add(v)
+            for sep in (" • ", " · "):
+                if sep in v:
+                    out.update(p.strip() for p in v.split(sep) if p.strip())
+
+    def walk(o, key=""):
+        if isinstance(o, dict):
+            for k2, v2 in o.items():
+                if k2 not in ("guestQuotes", "guestReviews", "headline", "liked", "disliked"):
+                    walk(v2, k2)
+        elif isinstance(o, list):
+            for v2 in o:
+                walk(v2, key)
+        elif isinstance(o, str) and key in DIRECTORY_TEXT:
+            add(o)
+    for h in hotels:
+        walk(h)
+    return out
 
 
 def video_app_strings() -> set[str]:
@@ -285,6 +331,9 @@ def translate(dist: Path, langs: list[str], budget_s: int) -> None:
     # most-used text first, so a partial run already covers the menus, buttons and shared blocks
     wanted = [s for s, _ in counts.most_common()] + sorted(ui_strings() - set(counts))
     wanted += sorted(video_app_strings() - set(wanted))
+    # hotel text the page scripts draw from data (home cards, lists, collections, trips) never appears in the built
+    # HTML, so it is added here too; it goes to the app's hotels.json, which the website now also loads
+    wanted += sorted(directory_strings() - set(wanted))
     if os.environ.get("TRANSLATE_SCOPE", "").strip().lower() == "common":
         # site wording only (menus, buttons, headings, labels shared across pages, app strings):
         # run for every language before any hotel write-ups, so each language reads properly first
@@ -427,6 +476,14 @@ def shards(dist: Path) -> None:
         # the app's Watch tab shows the same video titles
         for t in video_titles() | video_app_strings():
             put(t)
+        # the app's Collections row and screen (overwater villas, safari lodges...) read the site's collections file
+        try:
+            for c in json.loads((dist / "data" / "stayodds-collections.json").read_text(encoding="utf-8"))["collections"]:
+                for f in ("title", "short", "sub"):
+                    if c.get(f):
+                        put(c[f])
+        except Exception:
+            pass
         (out / "hotels.json").write_text(json.dumps(app, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
         print(f"[{lang}] common {len(common):,} strings, {n} page files, app {len(app):,}")
 

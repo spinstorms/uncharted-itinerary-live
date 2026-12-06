@@ -890,3 +890,19 @@ Status
 - 6 Dec 13:20: search chips fixed (OTA 7a4f8d2: part-typed duplicates removed, first tap works with the keyboard up; e7195b6: rows labelled Recent searches / Popular). OPEN: Oliver reports the 13:05 fixes (map button, scroll to first result, logo pins) work on the open iPhone Duo but not folded; code paths look the same (logoPins true, same FlatList), so asked him whether folded was a fresh launch and for a screenshot.
 - 6 Dec 13:45 (OTA 61d1a59): Home (Ask) search now sorts by StayOdds, scrolls to the measured top of the results and has a 'Map of <search>' button (b456dc5). The 'old version' Oliver saw on the folded Duo was the Home search, not an update rollback. Logo pins: expo-image onDisplay restored plus an 800 ms capture safety net (RN Image onLoadEnd never fired on the first trip, leaving the '1 · 89%' fallback); the map waits up to 4 s for the logo before falling back.
 - 6 Dec 14:55: predictive search (app OTA df59ea4: lib/searchSuggest.ts + components/SearchSuggestions.tsx under the Explore and Home search boxes; website: datalist on #consensusSearch, compare.js v42); guide explains suggestions, best-first results and Map of …
+- 6 Dec 15:30 (Oliver: collections, video titles and other text still English in other languages). Found and fixed:
+  1. /guide/, /app/ and /join/ were copied into the site without the language script, so they stayed English even
+     though their translations existed. build_stayodds_domain.py with_i18n() now adds it.
+  2. Hotel text drawn by the page scripts (home cards, lists, room tips, pros/cons, short-video titles) is only in
+     the app's hotels.json, which the website never loaded. stayodds-i18n.js now loads hotels.json after the page's own
+     words and translates what is still English. Places drawn as "Town, Country" translate when every part is known.
+  3. That text was also never sent for translation (it isn't in the built HTML). translate_site.py
+     directory_strings() adds our own directory wording (verdicts, standout, watchOut, room tips, places, status,
+     short titles...; guest reviews stay in the guest's words) to the translation list; it lands in hotels.json.
+  4. Script wording (filters, compare verdicts, trips, brands table, share cards, "Uncharted -{0} pts vs Consensus",
+     collection names...) listed in data/i18n-ui-extra.json (643 strings, found by scanning the scripts and the live
+     pages in Japanese); it is part of ui_strings() so every language gets it in common.json.
+  5. App: the Collections row/screen titles come from /data/stayodds-collections.json; their title/short/sub are now
+     in hotels.json, which the app's Text already looks up. YouTube Shorts titles added to video_titles().
+  The translate-site.yml run (free Gemini tier, builds from GitHub only, no Supabase) fills all 11 languages.
+

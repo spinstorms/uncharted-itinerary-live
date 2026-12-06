@@ -90,6 +90,14 @@ EMRLD_SCRIPT_RE = re.compile(
 )
 
 
+def with_i18n(html: str) -> str:
+    """Pages copied as they are (guide, app, join) still need the language script, or they stay English in every
+    language even though their translations exist (Oliver, 6 Dec 2026)."""
+    if "stayodds-i18n.js" not in html and "</head>" in html:
+        html = html.replace("</head>", '  <script src="/assets/stayodds-i18n.js?v=6" defer></script>\n</head>', 1)
+    return html
+
+
 def rewrite_html_for_stayodds(html: str, page_kind: str) -> str:
     """
     Transform a StayOdds HTML page into its standalone stayodds.com counterpart.
@@ -491,19 +499,19 @@ def main() -> None:
     join_src = SRC_TEMPLATES / "join" / "index.html"
     if join_src.is_file():
         (DIST / "join").mkdir(parents=True, exist_ok=True)
-        shutil.copyfile(join_src, DIST / "join" / "index.html")
+        (DIST / "join" / "index.html").write_text(with_i18n(join_src.read_text(encoding="utf-8")), encoding="utf-8")
 
     # User guide (stayodds.com/guide/): opened from Home › Guide in both apps
     guide_src = SRC_TEMPLATES / "guide" / "index.html"
     if guide_src.is_file():
         (DIST / "guide").mkdir(parents=True, exist_ok=True)
-        shutil.copyfile(guide_src, DIST / "guide" / "index.html")
+        (DIST / "guide" / "index.html").write_text(with_i18n(guide_src.read_text(encoding="utf-8")), encoding="utf-8")
 
     # App page (stayodds.com/app/): QR code target from the YouTube advert; features + coming soon
     app_src = SRC_TEMPLATES / "app" / "index.html"
     if app_src.is_file():
         (DIST / "app").mkdir(parents=True, exist_ok=True)
-        shutil.copyfile(app_src, DIST / "app" / "index.html")
+        (DIST / "app" / "index.html").write_text(with_i18n(app_src.read_text(encoding="utf-8")), encoding="utf-8")
 
     for section in ("hotels", "brands"):
         sec_dir = DIST / section

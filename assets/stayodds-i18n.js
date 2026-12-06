@@ -62,6 +62,12 @@
       parts = parts.map(function (p) { var x = tr(p, depth + 1); if (x) { any = true; return x; } return p; });
       if (any) return parts.join(seps[i]);
     }
+    // places drawn as "Town, Country": translate when every part is known
+    if (key.indexOf(", ") > 0 && !/[.!?;:]/.test(key) && key.split(", ").length <= 4) {
+      var cs = key.split(", "), all = true;
+      cs = cs.map(function (p) { var x = tr(p, depth + 1); if (!x) all = false; return x || p; });
+      if (all) return cs.join(/^(ja|zh-Hans)$/.test(lang) ? "、" : lang === "ar" || lang === "fa" ? "، " : ", ");
+    }
     m = key.match(/^(.+?) \(([^()]+)\)$/);
     if (m) {
       var a = tr(m[1], depth + 1), inner = m[2].split(", "), anyIn = false;
@@ -128,6 +134,14 @@
     Promise.all([get("/assets/i18n/" + l + ".json?v=2"), get("/assets/i18n/" + l + "/common.json?v=" + SO_I18N_V), get("/assets/i18n/" + l + "/p/" + pk + ".json?v=" + SO_I18N_V)]).then(function (ds) {
       var d = {}; ds.forEach(function (x) { for (var k in x) d[k] = x[k]; });
       dict = d; lc = {}; for (var k in d) lc[k.toLowerCase()] = d[k]; buildTpls(); cb();
+      // Hotel text the page scripts draw from data (pros, cons, verdicts, room tips, places, video summaries) is in
+      // the app's hotels.json; load it after the page has its own words, then translate what is still English.
+      get("/assets/i18n/" + l + "/hotels.json?v=" + SO_I18N_V).then(function (h) {
+        if (lang !== l || !dict) return;
+        var added = 0;
+        for (var k in h) if (!(k in dict)) { dict[k] = h[k]; lc[k.toLowerCase()] = h[k]; added++; }
+        if (added) { buildTpls(); walk(document.body); }
+      });
     });
   }
   function setLang(l) {
