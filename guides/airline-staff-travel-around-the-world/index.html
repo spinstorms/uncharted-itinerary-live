@@ -159,7 +159,7 @@
           return out;
         }
         var m = L.map("gmap-airline-staff-travel-around-the-world", { scrollWheelZoom: false, worldCopyJump: true });
-        L.tileLayer("https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png", { maxZoom: 10, subdomains: "abcd" }).addTo(m);
+        L.tileLayer("https://basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png?key=cb1_5db3_1_c3957b21042bb79553569521", { maxZoom: 10 }).addTo(m);
         for (var j = 1; j < p.length; j++) { var seg = arc(p[j - 1], p[j]); all = all.concat(seg); L.polyline(seg, { color: "#E8501A", weight: 3, dashArray: "6 6" }).addTo(m); }
         p.forEach(function (q) { L.circleMarker([q[0], q[1]], { radius: 6, color: "#fff", weight: 2, fillColor: "#141210", fillOpacity: 1 }).addTo(m).bindTooltip(q[3] + " · " + q[2], { permanent: true, direction: "top", offset: [0, -6] }); });
         m.fitBounds(L.latLngBounds(all), { padding: [30, 30] });
