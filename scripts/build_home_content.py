@@ -30,11 +30,11 @@ N_REVIEWS = 6
 GUIDES_LAST = {"westfield-london-christmas-shopping", "winter-wonderland-london-evening"}
 
 INTRO = (
-    "The Uncharted Itinerary is Oliver and Novi, two travellers based in the UK who review luxury hotels "
-    "independently. We pay for our own stays, film them, and write up what each one was really like. "
+    "The Uncharted Itinerary is Oliver and Novi, two travellers based in the UK who review luxury hotels. "
+    "We pay for our own stays, film them, and write up what each one was really like. "
     "Every hotel is scored in six categories: Value, Room, Facilities, Resort Feel, Food, and Service &amp; "
-    "Communication. Those scores also feed StayOdds, our hotel comparison site, and the "
-    '<a href="https://stayodds.com/methodology/">StayOdds methodology page</a> explains how they are worked out.'
+    "Communication. The same scores feed StayOdds, our hotel comparison site, and its "
+    '<a href="https://stayodds.com/methodology/">methodology page</a> explains how they\'re worked out.'
 )
 
 CSS = """<style id="home-content-css">
@@ -221,7 +221,7 @@ def intro_html() -> str:
         f'<a class="hc-app-btn" href="{APP_URL}">Download the StayOdds app &rarr;</a>'
     )
     return (
-        '<h1 class="page-title">Independent luxury hotel reviews</h1>\n'
+        '<h1 class="page-title">Hotel reviews from our own stays</h1>\n'
         f'          <p class="page-lead">{INTRO}</p>\n          {qr}'
     )
 
@@ -245,7 +245,7 @@ def reviews_html(rows: list[dict], total: int) -> str:
     return (
         '<section class="hc-sec" id="written-reviews" aria-labelledby="hc-rev-h"><div class="container">'
         '<div class="hc-head"><div><h2 id="hc-rev-h">Our latest hotel reviews</h2>'
-        "<p>Written up from our own stays, with the score we gave each hotel out of five.</p></div>"
+        "<p>Newest first, each with the score we gave the hotel out of five.</p></div>"
         f'<a class="hc-all" href="/reviews/">See all {total} written reviews &rarr;</a></div>'
         f'<div class="hc-reviews">{"".join(cards)}</div></div></section>'
     )
@@ -265,7 +265,7 @@ def guides_html(rows: list[dict]) -> str:
     return (
         '<section class="hc-sec" id="travel-guides" aria-labelledby="hc-guide-h"><div class="container">'
         '<div class="hc-head"><div><h2 id="hc-guide-h">Travel guides</h2>'
-        "<p>Practical guides from our trips: islands, day tours, layovers and flights.</p></div>"
+        "<p>Islands, day trips, long layovers and the flights in between.</p></div>"
         '<a class="hc-all" href="/guides/">All travel guides &rarr;</a></div>'
         f'<div class="hc-guides">{"".join(items)}</div></div></section>'
     )

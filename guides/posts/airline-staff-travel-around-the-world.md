@@ -44,7 +44,7 @@ I was in Bali visiting my partner. After about a week of going to the airport an
 
 - **Bali (Ngurah Rai):** busy and slow at check-in when flights are full. As a standby passenger you wait at the desk until the flight closes, so bring patience and snacks.
 - **Sydney:** the international terminal is about 10 km from the city, and the airport train gets you to the centre in about 15 minutes, which is how I spent a rainy day at the Opera House.
-- **Honolulu:** much of the terminal is open-air, with walkways between gates, so you feel the warm Hawaiian air the moment you step off the plane.
+- **Honolulu:** much of the terminal is open-air, with covered walkways between the gates, so it's warm the moment you step off the plane.
 - **San Francisco:** the international terminal is big and well organised, with good food before security and a train link into the city.
 
 ## Tips If You're Stranded

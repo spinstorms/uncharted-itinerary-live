@@ -29,7 +29,7 @@ Business class gets you into the **SATS Premier Lounge** in Terminal 3: quiet an
 
 ## Changi Airport
 
-Changi regularly tops the world's best-airport rankings, and it's easy to see why. Terminal 3 is bright and spotless, with a butterfly garden, plenty of places to eat and free Wi-Fi throughout. If you arrive early, Jewel, the glass dome with the huge indoor waterfall, is linked to the terminals and worth a wander before you go through to the gate.
+Changi regularly tops the world's best-airport rankings. Terminal 3 is bright and spotless, with a butterfly garden, plenty of places to eat and free Wi-Fi throughout. If you arrive early, Jewel, the glass dome with the huge indoor waterfall, is linked to the terminals and worth a wander before you go through to the gate.
 
 ## The Aircraft & Seat
 
