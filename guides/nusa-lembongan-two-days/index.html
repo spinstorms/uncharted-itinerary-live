@@ -138,7 +138,7 @@
       <section class="rev-card">
         <h2 style="margin:0 0 10px;font-size:20px;">Map of the places in this guide</h2>
         <div id="pmap-nusa-lembongan-two-days" style="height:380px;border-radius:16px;overflow:hidden;background:#dfe9f0" role="img" aria-label="Map of the places in this guide"></div>
-        <ol style="margin:12px 0 0;padding-left:22px;color:#334155;font-size:14.5px;line-height:1.7;columns:2 240px;column-gap:28px"><li>Sanur Harbour (boat from Bali)</li><li>Jungutbatu (boats arrive)</li><li>Song Lambung</li><li>The Deck</li><li>Mahagiri Beach</li><li>Seaweed farms</li><li>The Yellow Bridge</li><li>Dream Beach</li><li>Devil&#x27;s Tears</li><li>Secret Point Beach (Ceningan)</li><li>Blue Lagoon &amp; Cliff Café (Ceningan)</li><li>Indigo Blue (where Novi stayed)</li></ol>
+        <ol style="margin:12px 0 0;padding-left:22px;color:#334155;font-size:14.5px;line-height:1.7;columns:2 240px;column-gap:28px"><li>Jungutbatu (boats arrive)</li><li>Song Lambung</li><li>The Deck</li><li>Mahagiri Beach</li><li>Seaweed farms</li><li>The Yellow Bridge</li><li>Dream Beach</li><li>Devil&#x27;s Tears</li><li>Secret Point Beach (Ceningan)</li><li>Blue Lagoon &amp; Cliff Café (Ceningan)</li><li>Indigo Blue (where Novi stayed)</li></ol>
         <p class="rev-credit">Pins show roughly where each place is. Map: &copy; OpenStreetMap contributors, &copy; CARTO.</p>
       </section>
       <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
@@ -146,7 +146,7 @@
       <script>
       addEventListener("load", function () {
         if (!window.L) return;
-        var p = [[-8.6767, 115.263, "Sanur Harbour (boat from Bali)"], [-8.666, 115.449, "Jungutbatu (boats arrive)"], [-8.67, 115.446, "Song Lambung"], [-8.6735, 115.4495, "The Deck"], [-8.656, 115.456, "Mahagiri Beach"], [-8.6935, 115.44, "Seaweed farms"], [-8.6979, 115.4407, "The Yellow Bridge"], [-8.6972, 115.4295, "Dream Beach"], [-8.6952, 115.4279, "Devil's Tears"], [-8.7095, 115.4365, "Secret Point Beach (Ceningan)"], [-8.7025, 115.447, "Blue Lagoon & Cliff Café (Ceningan)"], [-8.704, 115.4425, "Indigo Blue (where Novi stayed)"]];
+        var p = [[-8.666, 115.449, "Jungutbatu (boats arrive)"], [-8.67, 115.446, "Song Lambung"], [-8.6735, 115.4495, "The Deck"], [-8.656, 115.456, "Mahagiri Beach"], [-8.6935, 115.44, "Seaweed farms"], [-8.6979, 115.4407, "The Yellow Bridge"], [-8.6972, 115.4295, "Dream Beach"], [-8.6952, 115.4279, "Devil's Tears"], [-8.7095, 115.4365, "Secret Point Beach (Ceningan)"], [-8.7025, 115.447, "Blue Lagoon & Cliff Café (Ceningan)"], [-8.704, 115.4425, "Indigo Blue (where Novi stayed)"]];
         var m = L.map("pmap-nusa-lembongan-two-days", { scrollWheelZoom: false });
         L.tileLayer("https://basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png?key=cb1_5db3_1_c3957b21042bb79553569521".replace("{z}", "{z}"), { maxZoom: 16 }).addTo(m);
         p.forEach(function (q, i) {

@@ -7,7 +7,6 @@ youtube_video_id: "aWGdX_oA4no"
 published_date: "2026-12-02"
 updated_date: "2026-12-02"
 places:
-  - "Sanur Harbour (boat from Bali) | -8.6767 | 115.263"
   - "Jungutbatu (boats arrive) | -8.666 | 115.449"
   - "Song Lambung | -8.67 | 115.446"
   - "The Deck | -8.6735 | 115.4495"
