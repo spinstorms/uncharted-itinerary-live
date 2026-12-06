@@ -923,3 +923,28 @@ Status
 - Every page: build_stayodds_domain.py adds a dark "Get the app" pill (Apple mark; "App" on narrower screens) to the header and "Get the StayOdds app" to the phone menu, and makes sure every footer links Get the app, User guide and Press kit (adds a footer where a page had none).
 - LiteAPI links: `scripts/match_liteapi_missing.py` + `match-liteapi-missing.yml` (manual, free /data/hotels only) look again for hotels with no LiteAPI id and write safe matches to property-corrections.json (`nuitee_hotel_id`); the build and the weekly price check (normalize_regions_and_prices.py now applies those corrections) use them. Unsure ones go to data/liteapi-match-review.json. The Supabase `properties.nuitee_hotel_id` write-back waits for Oliver's one-go approval.
 - LiteAPI links done 6 Dec: first loose pass undone (it linked e.g. Corinthia Rome to W Rome). Strict pass linked 23 (5 more it proposed were wrong and denied: Raffles Meradhoo, Middle House Shanghai, Maia Quy Nhon, Palazzo Portinari Salviati, Hôtel & Spa du Castellet), then 25 checked by hand from the review list (incl. Bulgari Roma and London; Roma's pin was 12 km out and London had none, both fixed). 432 remain in data/liteapi-match-review.json, mostly hotels LiteAPI doesn't list. Prices for the new links arrive with the price-snapshot run below.
+
+### 6 Dec 2026 (16:40): Flip-Flop Traveller master map (349 pins) checked and the missing ones queued
+Oliver's Google My Maps "The Master Hotel Map" (https://maps.app.goo.gl/fv4gf6C68JDg3Ray8) now has 349 pins
+(was 159): 243 scored (/100), 85 "Unscored: Recommend", 21 "Unscored: Do Not Recommend".
+Done:
+1. Exported the map as KML in the built-in browser (/maps/d/kml?mid=1xikNd7WytA54Na2tdcavkc3g5ATDDxc&forcekml=1) and saved
+   every pin, score, breakfast score, best/worst, note and pin as data/flipflop-master-map-2026-12.json.
+2. Matched against StayOdds: by the Google Maps cid in our existing Flip-Flop rows (150), then name + distance,
+   checked by hand. Result: 160 already listed with the same score (no score differs), 14 listed hotels missing his
+   rating (10 scored, 4 unscored), 175 hotels not on StayOdds (74 scored, 101 unscored).
+   Hand checks: SALA, Le Méridien and Meliá Phuket Mai Khao are three different hotels; "Hyatt Place Bangkok Sukhumvit 24" =
+   our hyatt-place-bangkok-sukhumvit, "Sukhumvit 1" is new (its map pin is a copy of the Soi 24 pin, so it goes in with
+   no pin); Jumeirah Bali = jumana-bali-ungasan; W Bogota and Phulay Bay pins differ from ours by 4 km / 19 km (check).
+3. scripts/import_flipflop_map.py + .github/workflows/import-flipflop-map.yml (runs on push of the data file): adds the
+   175 properties (name, brand, city, country, region, the map's pin) and 189 editorial_ratings rows (source
+   "The Flip-Flop Traveller", source_url = his Google Maps link). Unscored pins have normalized_100 null, so they show
+   but never count. Supabase hold is on, so the writes only go into data/supabase-queue/ (not sent).
+   normalize_regions_and_prices.py: Ivory Coast and Senegal -> Africa.
+Left (in this order, after Oliver approves the one Supabase send):
+- flush-supabase-queue.yml (dry run, then real).
+- complete-hotels.yml for the 175 new ids (LiteAPI match, photos, pins, guest score, facts) – check LiteAPI cost first.
+- Google ratings (Places, free trial credit) + Tripadvisor/Booking/Expedia by browser (free) for the new ids; remove any
+  that Google says are closed or have no listing (Oliver's rule); stay-only listings only.
+- apply-pending-reviews.yml (rebuild directory + app-tables.json, publish); app picks it up from the site.
+- Translations: new takeaways ("Unscored: Do Not Recommend" sentence, notes, best/worst lines) go through translate-site.

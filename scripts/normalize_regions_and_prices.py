@@ -125,6 +125,8 @@ COUNTRY_TO_MACRO_REGION: dict[str, str] = {
     "South Africa": "Africa",
     "Morocco": "Africa",
     "Kenya": "Africa",
+    "Ivory Coast": "Africa",
+    "Senegal": "Africa",
     "Tanzania": "Africa",
     "Rwanda": "Africa",
     "Botswana": "Africa",

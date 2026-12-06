@@ -1,0 +1,45 @@
+name: Import Flip-Flop Traveller master map (free, writes held)
+
+on:
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Only show what would be written"
+        type: boolean
+        default: false
+  push:
+    branches: [main]
+    paths: [data/flipflop-master-map-2026-12.json]
+
+permissions:
+  contents: write  # the held-write queue (data/supabase-queue/) is committed back
+
+concurrency:
+  group: complete-hotels
+  cancel-in-progress: false
+
+env:
+  PYTHONPATH: ${{ github.workspace }}/scripts/hold  # holds Supabase writes while data/supabase-hold.json says so
+
+jobs:
+  import:
+    runs-on: ubuntu-24.04
+    env:
+      SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+      SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Supabase cache day
+        id: sbday
+        run: echo "day=$(date -u +%Y%m%d)" >> "$GITHUB_OUTPUT"
+      - name: Reuse today's unchanged Supabase tables (free 5 GB egress)
+        uses: actions/cache@v4
+        with:
+          path: .sb-cache
+          key: sbcache-${{ steps.sbday.outputs.day }}-${{ github.run_id }}-${{ github.job }}
+          restore-keys: sbcache-${{ steps.sbday.outputs.day }}-
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Queue new hotels + Flip-Flop Traveller ratings
+        run: python3 scripts/import_flipflop_map.py ${{ inputs.dry_run && '--dry-run' || '' }}
