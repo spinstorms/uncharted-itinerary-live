@@ -547,7 +547,8 @@
    ],
    "page": "https://137pillarshotels.com",
    "via": "the hotel's official site",
-   "official": true
+   "official": true,
+   "redo": true
   },
   "86-cannon-charleston": {
    "name": "86 Cannon Charleston",
@@ -579,11 +580,13 @@
   "aluka-bingin": {
    "name": "Aluka Bingin",
    "urls": [
-    "auto:https://www.alukabingin.com"
+    "https://images.squarespace-cdn.com/content/v1/687e6c66a42edc2a08066908/43ddf202-3ef4-4f4a-9f7d-0c165cf5e7b2/favicon.ico?format=500w",
+    "https://images.squarespace-cdn.com/content/v1/687e6c66a42edc2a08066908/971cfe33-4dba-4526-8898-b7224a2c71fb/favicon.ico?format=500w"
    ],
    "page": "https://www.alukabingin.com",
    "via": "the hotel's official site",
-   "official": true
+   "official": true,
+   "redo": true
   },
   "ambergris-cay-turks-caicos": {
    "name": "Ambergris Cay",
@@ -601,7 +604,8 @@
    ],
    "page": "https://aria.mgmresorts.com/en/hotel/sky-suites.html",
    "via": "the hotel's official site",
-   "official": true
+   "official": true,
+   "redo": true
   },
   "art-legacy-hotel-baixa-chiado": {
    "name": "Art Legacy Hotel Baixa-Chiado",
@@ -619,7 +623,8 @@
    ],
    "page": "https://www.baros.com",
    "via": "the hotel's official site",
-   "official": true
+   "official": true,
+   "redo": true
   },
   "barracuda-hotel-villas": {
    "name": "Barracuda Hotel & Villas",
@@ -637,7 +642,8 @@
    ],
    "page": "https://www.beau-rivage.com",
    "via": "the hotel's official site",
-   "official": true
+   "official": true,
+   "redo": true
   },
   "bellustar-tokyo-a-pan-pacific-hotel": {
    "name": "Bellustar Tokyo, A Pan Pacific Hotel",
@@ -655,7 +661,8 @@
    ],
    "page": "https://www.geisel-privathotels.de",
    "via": "the hotel's official site",
-   "official": true
+   "official": true,
+   "redo": true
   },
   "boho-prague-hotel": {
    "name": "BoHo Prague Hotel",
@@ -682,7 +689,8 @@
    ],
    "page": "https://buelow-palais.de",
    "via": "the hotel's official site",
-   "official": true
+   "official": true,
+   "redo": true
   },
   "caerula-mar-club": {
    "name": "Caerula Mar Club",
@@ -709,7 +717,8 @@
    ],
    "page": "https://cannua.com",
    "via": "the hotel's official site",
-   "official": true
+   "official": true,
+   "redo": true
   },
   "casa-1810-hotel-boutique": {
    "name": "Casa 1810 Hotel Boutique",
@@ -727,7 +736,8 @@
    ],
    "page": "https://www.casachameleonhotels.com",
    "via": "the hotel's official site",
-   "official": true
+   "official": true,
+   "redo": true
   },
   "casa-san-agustin": {
    "name": "Casa San Agustin",
@@ -772,7 +782,8 @@
    ],
    "page": "https://www.civilianhotel.com",
    "via": "the hotel's official site",
-   "official": true
+   "official": true,
+   "redo": true
   },
   "colima-71-casa-de-arte-hotel": {
    "name": "Colima 71 - Casa de Arte Hotel",
@@ -817,7 +828,8 @@
    ],
    "page": "https://desertrock.sa",
    "via": "the hotel's official site",
-   "official": true
+   "official": true,
+   "redo": true
   },
   "ecole-st-pierre-hotel": {
    "name": "Ecole St. Pierre Hotel",
@@ -853,7 +865,8 @@
    ],
    "page": "https://www.eqhotelkl.com",
    "via": "the hotel's official site",
-   "official": true
+   "official": true,
+   "redo": true
   },
   "ethereum-mykonos": {
    "name": "Ethereum Mykonos",
@@ -876,11 +889,13 @@
   "fausto-by-andean": {
    "name": "Fausto by Andean",
    "urls": [
-    "auto:https://www.fausto.pe"
+    "page-svg:https://andean.travel/fausto#M526.54,259.05",
+    "auto:https://andean.travel/fausto"
    ],
-   "page": "https://www.fausto.pe",
+   "page": "https://andean.travel/fausto",
    "via": "the hotel's official site",
-   "official": true
+   "official": true,
+   "redo": true
   },
   "few-far-luvhondo": {
    "name": "Few & Far Luvhondo",
@@ -957,11 +972,12 @@
   "hotel-alpin-spa-tuxerhof": {
    "name": "Hotel Alpin Spa Tuxerhof",
    "urls": [
-    "auto:https://www.tuxerhof.at"
+    "page-svg:https://www.tuxerhof.at/en#M75.8031 21.9173"
    ],
-   "page": "https://www.tuxerhof.at",
+   "page": "https://www.tuxerhof.at/en",
    "via": "the hotel's official site",
-   "official": true
+   "official": true,
+   "redo": true
   },
   "hotel-bareiss": {
    "name": "Hotel Bareiss",
@@ -979,7 +995,8 @@
    ],
    "page": "https://www.eclathotels.com",
    "via": "the hotel's official site",
-   "official": true
+   "official": true,
+   "redo": true
   },
   "hotel-fariones-lanzarote": {
    "name": "Hotel Fariones",
@@ -997,7 +1014,8 @@
    ],
    "page": "https://hotelflora.be",
    "via": "the hotel's official site",
-   "official": true
+   "official": true,
+   "redo": true
   },
   "hotel-sans-souci-wien": {
    "name": "Hotel Sans Souci Wien",
@@ -1029,11 +1047,13 @@
   "jabulani-safari": {
    "name": "Jabulani Safari",
    "urls": [
-    "auto:https://jabulanisafari.com"
+    "https://jabulanisafari.com/app/uploads/2026/08/JabulaniSafari_Logos_JabulaniSafari_PrimaryLogo_04.png",
+    "https://jabulanisafari.com/app/uploads/2026/05/jabulani-nav-logo-1.png"
    ],
    "page": "https://jabulanisafari.com",
    "via": "the hotel's official site",
-   "official": true
+   "official": true,
+   "redo": true
   },
   "jaya-house-river-park-hotel": {
    "name": "Jaya House River Park Hotel",
@@ -1213,7 +1233,8 @@
    ],
    "page": "https://serrasbarcelona.com",
    "via": "the hotel's official site",
-   "official": true
+   "official": true,
+   "redo": true
   },
   "shinta-mani-wild": {
    "name": "Shinta Mani Wild",
@@ -1231,7 +1252,8 @@
    ],
    "page": "https://www.silvansafari.com",
    "via": "the hotel's official site",
-   "official": true
+   "official": true,
+   "redo": true
   },
   "singer-palace-hotel-roma": {
    "name": "Singer Palace Hotel Roma",
@@ -1240,7 +1262,8 @@
    ],
    "page": "https://singerpalacehotel.com",
    "via": "the hotel's official site",
-   "official": true
+   "official": true,
+   "redo": true
   },
   "siri-sala-private-thai-villa": {
    "name": "Siri Sala Private Thai Villa",
@@ -1254,11 +1277,12 @@
   "soho-house-paris": {
    "name": "Soho House Paris",
    "urls": [
-    "auto:https://www.sohohouse.com"
+    "page-svg:https://www.sohohouse.com/houses/soho-house-paris#M108.937 1.18417"
    ],
-   "page": "https://www.sohohouse.com",
+   "page": "https://www.sohohouse.com/houses/soho-house-paris",
    "via": "the hotel's official site",
-   "official": true
+   "official": true,
+   "redo": true
   },
   "supetar": {
    "name": "Supetar",
@@ -1267,7 +1291,8 @@
    ],
    "page": "https://www.adriaticluxuryhotels.com",
    "via": "the hotel's official site",
-   "official": true
+   "official": true,
+   "redo": true
   },
   "the-biltmore-villas": {
    "name": "The Biltmore Villas",
@@ -1294,16 +1319,18 @@
    ],
    "page": "https://www.thehazeltonhotel.com",
    "via": "the hotel's official site",
-   "official": true
+   "official": true,
+   "redo": true
   },
   "the-killarney-park": {
    "name": "The Killarney Park",
    "urls": [
-    "auto:https://www.killarneyparkhotel.ie"
+    "page-svg:https://www.killarneyparkhotel.ie/#M242.335 8.253"
    ],
    "page": "https://www.killarneyparkhotel.ie",
    "via": "the hotel's official site",
-   "official": true
+   "official": true,
+   "redo": true
   },
   "the-ned-doha": {
    "name": "The Ned Doha",
@@ -1312,7 +1339,8 @@
    ],
    "page": "https://www.thened.com",
    "via": "the hotel's official site",
-   "official": true
+   "official": true,
+   "redo": true
   },
   "the-omnia": {
    "name": "The Omnia",
@@ -1339,7 +1367,8 @@
    ],
    "page": "https://theprospecthollywood.com",
    "via": "the hotel's official site",
-   "official": true
+   "official": true,
+   "redo": true
   },
   "the-remote-resort": {
    "name": "The Remote Resort",
@@ -1366,7 +1395,8 @@
    ],
    "page": "https://www.whitneyhotelboston.com",
    "via": "the hotel's official site",
-   "official": true
+   "official": true,
+   "redo": true
   },
   "the-windsor-court": {
    "name": "The Windsor Court",

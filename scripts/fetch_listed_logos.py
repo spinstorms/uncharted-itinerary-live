@@ -96,7 +96,13 @@ def auto_candidates(site: str) -> list[str]:
     header first), then inline <svg> logos."""
     import html as _h
 
-    raw = get(site).decode("utf-8", "ignore")
+    wrap = lambda u: u  # noqa: E731
+    try:
+        raw = get(site).decode("utf-8", "ignore")
+    except Exception:  # site blocks the runner: use the Internet Archive's copy of the same page and images
+        arch = "https://web.archive.org/web/2026id_/"
+        raw = get(arch + site).decode("utf-8", "ignore")
+        wrap = lambda u: u if u.startswith(("svg", "data:")) or "web.archive.org" in u else arch + u  # noqa: E731
     page = _h.unescape(raw)
     out: list[str] = []
     for m in re.finditer(r'"logo"\s*:\s*(?:\{[^}]*?"url"\s*:\s*)?"([^"]+)"', page):
@@ -130,12 +136,23 @@ def auto_candidates(site: str) -> list[str]:
             e = page.find("</svg>", k)
             if 0 < e - k < 60000:
                 out.append("svgtext:" + page[k:e + 6])
+    # last resort: the site's own touch icon / large favicon (the hotel's mark), biggest first
+    icons = []
+    for m in re.finditer(r"<link\b[^>]*rel=[\"'][^\"']*(?:apple-touch-icon|icon)[^\"']*[\"'][^>]*>", page, re.I):
+        tag = m.group(0)
+        href = re.search(r'href=["\']([^"\']+)', tag)
+        size = re.search(r'sizes=["\'](\d+)', tag)
+        if href and not href.group(1).endswith(".ico"):
+            icons.append((-(int(size.group(1)) if size else (180 if "apple" in tag.lower() else 32)), href.group(1)))
+    for sz, href in sorted(icons):
+        if -sz >= 96:
+            out.append(urllib.parse.urljoin(site, href))
     seen, res = set(), []
     for u in out:
         if u not in seen and not any(b in u.lower()[:300] for b in ("tripadvisor", "booking.com", "facebook")):
             seen.add(u)
             res.append(u)
-    return res[:8]
+    return [wrap(u) for u in res[:10]]
 
 
 def load(u: str, referer: str) -> Image.Image:
