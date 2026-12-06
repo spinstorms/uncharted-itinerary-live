@@ -1099,7 +1099,9 @@ Logos (Oliver: "I don't want any missing logos"):
   marked "checked". find-hotel-logos.yml run #3 started (data/hotel-logo-run.json run=3); it commits each 150-hotel chunk.
   LEFT: when it ends, check the new "auto" logos the same way (contact sheet: script in this entry's session = render
   assets/hotel-logos/<id>.png on white, 5 x 8 grid) and work through hotel-logos-todo.json by hand.
-- App logo OTA: still blocked – adding spinstorms/stayscore-app to this session was refused (not authorised). Needs a session that
-  can push that repo: `git am docs/app-patches/2026-12-06-app-logos-full.patch` on app-duo-foldables-and-website-parity, run
-  scripts/sync-logos-from-site.py, typecheck, append to ota.txt.
+- App logo OTA: DONE 22:45 (stayscore-app 93d6e06 patch, d2c0343 sync, 4e0503f fix). 258 checked hotel logos + 51 more brand logos,
+  OTA published to preview and production (also 1.2.0 phones). First try was refused by EAS: an update may hold at most 1000 asset
+  files and it had 1221. Hotel logos are now inline in the app's lib/hotelLogos.ts (base64, made by scripts/sync-logos-from-site.py
+  from assets/hotel-logos/*.png); the OTA is at 965 of 1000 files, so keep an eye on that line in the OTA log. Only CHECKED hotel
+  logos go into the app (filter hotel-logos.json by "checked" before running the sync script into the app).
 - 22:45 (Oliver "continue"): batch 107 — the new Flip-Flop hotels' wording (Worst/Note lines, review labels, 35 new places, Walker line) hand-translated into ja/zh-Hans/ko/fa/id; other languages come from tomorrow's 09:23 free run. Japanese gaps now only guests' own words and composite lines whose parts are translated. Morning check still booked for 7 Dec 09:00.
