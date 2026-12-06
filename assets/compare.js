@@ -2999,6 +2999,34 @@ async function boot() {
 
     const hotels = payload.hotels || [];
     state.hotels = hotels;
+    // predictive search: the browser's own suggestion list offers places and brands as you type ("sing" -> Singapore)
+    try {
+      const inp = qs("#consensusSearch");
+      if (inp && !document.getElementById("soSearchSuggest")) {
+        const counts = new Map();
+        const add = (v) => {
+          const t = String(v || "").trim();
+          if (t.length < 2) return;
+          const k = t.toLowerCase();
+          const c = counts.get(k);
+          if (c) c.n += 1; else counts.set(k, { t, n: 1 });
+        };
+        for (const h of hotels) {
+          String(h.location || "").split(/,\s*/).forEach(add);
+          add(h.country); add(h.region); add(h.brand);
+        }
+        const dl = document.createElement("datalist");
+        dl.id = "soSearchSuggest";
+        [...counts.values()].sort((a, b) => b.n - a.n).slice(0, 600).forEach(({ t, n }) => {
+          const o = document.createElement("option");
+          o.value = t;
+          o.label = `${n} hotel${n === 1 ? "" : "s"}`;
+          dl.appendChild(o);
+        });
+        document.body.appendChild(dl);
+        inp.setAttribute("list", "soSearchSuggest");
+      }
+    } catch (_) {}
     state.visitedCount = hotels.filter(isVisitedProperty).length;
     state.worldCount = hotels.length - state.visitedCount;
 
