@@ -302,6 +302,154 @@
    "name": "L’Ovella Negra Mountain",
    "why": "auto logo rejected on review (6 Dec): photo, not a logo",
    "site": "https://www.lovellanegra.com/"
+  },
+  "villa-haute-guais": {
+   "name": "Villa Haute Guais",
+   "site": "https://www.villahauteguais.com/",
+   "why": "no logo on the site"
+  },
+  "azur-lodge": {
+   "name": "Azur Lodge",
+   "site": "https://azur.co.nz/",
+   "why": "site https://azur.co.nz/: <urlopen error timed out>"
+  },
+  "boutique-hotel-stresa": {
+   "name": "Boutique Hotel Stresa",
+   "site": "https://www.boutiquehotelstresa.com/",
+   "why": "site https://www.boutiquehotelstresa.com/: HTTP Error 429: Too Many Requests"
+  },
+  "drift-house": {
+   "name": "Drift House",
+   "site": "https://drifthouse.com.au/",
+   "why": "no logo on the site"
+  },
+  "guana-island-bvi": {
+   "name": "Guana Island",
+   "site": "https://www.guana.com/",
+   "why": "site https://www.guana.com/: <urlopen error timed out>"
+  },
+  "hotel-de-pavie": {
+   "name": "Hotel de Pavie",
+   "site": "https://hoteldepavie.com/",
+   "why": "no logo on the site"
+  },
+  "islas-secas-panama": {
+   "name": "Islas Secas",
+   "site": "https://islassecas.com/",
+   "why": "site https://islassecas.com/: HTTP Error 403: Forbidden"
+  },
+  "kamares-boutique-hotel": {
+   "name": "Kamares Boutique Hotel",
+   "site": "https://www.hotelkamares.gr/",
+   "why": "no logo on the site"
+  },
+  "kura-boutique-hotel": {
+   "name": "Kura Boutique Hotel",
+   "site": "https://kuracostarica.com/",
+   "why": "site https://kuracostarica.com/: <urlopen error timed out>"
+  },
+  "lupaia": {
+   "name": "Lupaia",
+   "site": "https://www.lupaia.com/",
+   "why": "site https://www.lupaia.com/: <urlopen error timed out>"
+  },
+  "maison-brummell-majorelle": {
+   "name": "Maison Brummell Majorelle",
+   "site": "https://maisonbrummellmajorelle.brummellprojects.com/",
+   "why": "site https://maisonbrummellmajorelle.brummellprojects.com/: HTTP Error 429: Too Many Requests"
+  },
+  "masseria-della-volpe": {
+   "name": "Masseria della Volpe",
+   "site": "https://www.masseriadellavolpe.it/",
+   "why": "site https://www.masseriadellavolpe.it/: <urlopen error timed out>"
+  },
+  "melia-vinpearl-quang-binh": {
+   "name": "Meliá Vinpearl Quang Binh",
+   "site": "https://www.melia.com/",
+   "why": "site https://www.melia.com/: <urlopen error timed out>"
+  },
+  "morukuru-family-de-hoop": {
+   "name": "Morukuru Family De Hoop",
+   "site": "https://morukuru.com/",
+   "why": "no logo on the site"
+  },
+  "naboa-hotel-tulum": {
+   "name": "NABOA Hotel Tulum",
+   "why": "no official site found in search"
+  },
+  "perivolas-lifestyle-houses": {
+   "name": "Perivolas Lifestyle Houses",
+   "site": "http://perivolas.gr/",
+   "why": "site http://perivolas.gr/: <urlopen error timed out>"
+  },
+  "relais-castello-di-morcote": {
+   "name": "Relais Castello di Morcote",
+   "site": "https://relaiscastellodimorcote.ch/",
+   "why": "site https://relaiscastellodimorcote.ch/: <urlopen error timed out>"
+  },
+  "rio-perdido": {
+   "name": "Rio Perdido",
+   "site": "https://www.rioperdido.com/",
+   "why": "https://www.rioperdido.com/thumb/sizeW500/uploads/3s/cms_image/001/534/173/15341: <urlopen error timed out>"
+  },
+  "salinda-resort-phu-quoc-island": {
+   "name": "Salinda Resort Phu Quoc Island",
+   "why": "no official site found in search"
+  },
+  "spicers-sangoma-retreat": {
+   "name": "Spicers Sangoma Retreat",
+   "why": "no official site found in search"
+  },
+  "tambo-del-inka": {
+   "name": "Tambo del Inka",
+   "why": "no official site found in search"
+  },
+  "the-chedi-hegra-alula": {
+   "name": "The Chedi Hegra, AlUla",
+   "why": "no official site found in search"
+  },
+  "the-hornibrook-mansion": {
+   "name": "The Hornibrook Mansion",
+   "why": "no official site found in search"
+  },
+  "the-pinnacle-kigali": {
+   "name": "The Pinnacle Kigali",
+   "site": "https://www.thepinnaclekigali.com/",
+   "why": "no logo on the site"
+  },
+  "the-ranch-at-rock-creek": {
+   "name": "The Ranch at Rock Creek",
+   "site": "https://theranchatrockcreek.com/",
+   "why": "site https://theranchatrockcreek.com/: <urlopen error timed out>"
+  },
+  "the-retreat-costa-rica-wellness-resort-spa": {
+   "name": "The Retreat Costa Rica - Wellness Resort & Spa",
+   "site": "https://www.theretreatcostarica.com/",
+   "why": "no logo on the site"
+  },
+  "tides-reach-resort": {
+   "name": "Tides Reach Resort",
+   "site": "https://www.tidesreachresort.com/",
+   "why": "no logo on the site"
+  },
+  "velaa-private-island": {
+   "name": "Velaa Private Island",
+   "site": "https://www.velaaprivateisland.com/",
+   "why": "no logo on the site"
+  },
+  "villa-bordeaux": {
+   "name": "Villa Bordeaux",
+   "why": "no official site found in search"
+  },
+  "villa-fiorella-art-hotel": {
+   "name": "Villa Fiorella Art Hotel",
+   "site": "https://arthotelvillafiorella.com/",
+   "why": "no logo on the site"
+  },
+  "villa-spalletti-trivelli-dimora-d-epoca": {
+   "name": "Villa Spalletti Trivelli Dimora d'Epoca",
+   "site": "https://www.villaspalletti.it/",
+   "why": "no logo on the site"
   }
  }
 }
