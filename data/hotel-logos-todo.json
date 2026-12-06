@@ -237,6 +237,71 @@
    "name": "The Spectator Hotel",
    "site": "https://www.thespectatorhotel.com/",
    "why": "site https://www.thespectatorhotel.com/: <urlopen error [Errno 111] Connection refused>"
+  },
+  "somalisa-camp": {
+   "name": "Somalisa Camp",
+   "why": "auto logo rejected on review (6 Dec): logo is white on transparent (invisible)",
+   "site": "https://africanbushcamps.com/experiences/somalisa-camp/"
+  },
+  "castel-maurn": {
+   "name": "Castel Maurn",
+   "why": "auto logo rejected on review (6 Dec): image is not a logo",
+   "site": "https://www.maurn.it/"
+  },
+  "stonehurst-place-atlanta": {
+   "name": "Stonehurst Place Atlanta",
+   "why": "auto logo rejected on review (6 Dec): blurry photo, not a logo",
+   "site": "https://www.stonehurstplace.com/"
+  },
+  "the-loutrel": {
+   "name": "The Loutrel",
+   "why": "auto logo rejected on review (6 Dec): logo of another business (State 61 Street)",
+   "site": "https://www.theloutrel.com/"
+  },
+  "antigua-casona-san-blas": {
+   "name": "Antigua Casona San Blas",
+   "why": "auto logo rejected on review (6 Dec): plain circle, not a logo",
+   "site": "https://www.antiguacusco.com/"
+  },
+  "chateau-du-palanquey": {
+   "name": "Château du Palanquey",
+   "why": "auto logo rejected on review (6 Dec): broken/partial image",
+   "site": "https://chateaudupalanquey.com/"
+  },
+  "eriro": {
+   "name": "Eriro",
+   "why": "auto logo rejected on review (6 Dec): logo of another business (Bilanz)",
+   "site": "https://www.eriro.at/"
+  },
+  "fowlescombe-farm": {
+   "name": "Fowlescombe Farm",
+   "why": "auto logo rejected on review (6 Dec): site icon (X), not a logo",
+   "site": "https://fowlescombe.com/"
+  },
+  "garrya-bianti-yogyakarta": {
+   "name": "Garrya Bianti Yogyakarta",
+   "why": "auto logo rejected on review (6 Dec): group logo (withbanyan), not the hotel",
+   "site": "https://www.garrya.com/"
+  },
+  "garrya-mu-cang-chai": {
+   "name": "Garrya Mu Cang Chai",
+   "why": "auto logo rejected on review (6 Dec): group logo (withbanyan), not the hotel",
+   "site": "https://www.garrya.com/"
+  },
+  "grove-of-narberth": {
+   "name": "Grove of Narberth",
+   "why": "auto logo rejected on review (6 Dec): SLH collection logo, not the hotel",
+   "site": "https://grovenarberth.co.uk/"
+  },
+  "lumiere-by-dunton": {
+   "name": "Lumière by Dunton",
+   "why": "auto logo rejected on review (6 Dec): black square, not a logo",
+   "site": "https://www.bydunton.com/"
+  },
+  "lovella-negra-mountain": {
+   "name": "L’Ovella Negra Mountain",
+   "why": "auto logo rejected on review (6 Dec): photo, not a logo",
+   "site": "https://www.lovellanegra.com/"
   }
  }
 }
