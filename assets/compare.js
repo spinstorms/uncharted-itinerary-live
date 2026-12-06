@@ -2952,8 +2952,23 @@ async function boot() {
     renderLeaderboard();
   });
   let searchTimer = null;
+  // "Map of Singapore": open the map on what you searched (Oliver, 6 Dec 2026)
+  const mapBtn = document.createElement("a");
+  mapBtn.className = "so-search-map-btn";
+  mapBtn.hidden = true;
+  mapBtn.innerHTML = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2z"/><path d="M9 4v14M15 6v14"/></svg><span></span>';
+  document.body.appendChild(mapBtn);
+  const syncMapBtn = () => {
+    const q = (state.search || "").trim();
+    mapBtn.hidden = q.length < 2;
+    if (mapBtn.hidden) return;
+    mapBtn.href = `/hotels/?q=${encodeURIComponent(q)}`;
+    mapBtn.querySelector("span").textContent = `Map of ${q}`;
+    mapBtn.setAttribute("aria-label", `Show ${q} on the map`);
+  };
   qs("#consensusSearch")?.addEventListener("input", (e) => {
     state.search = e.target.value || "";
+    syncMapBtn();
     state.visibleLimit = PAGE_SIZE;
     clearTimeout(searchTimer);
     searchTimer = setTimeout(() => renderLeaderboard(), 120);

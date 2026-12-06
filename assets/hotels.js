@@ -1385,7 +1385,7 @@ async function boot() {
 
   const params = new URLSearchParams(window.location.search);
   const hasExplicitUrlFilter = Boolean(
-    params.get("region") || params.get("scope") || params.get("awards") || params.get("style") || params.get("month")
+    params.get("region") || params.get("scope") || params.get("awards") || params.get("style") || params.get("month") || params.get("q")
   );
   if (["all", "visited", "global", "michelin", "w50", "dining", "michelin3", "michelin2", "michelin1", "tl100", "laliste"].includes(params.get("scope"))) {
     state.scope = params.get("scope");
@@ -1659,7 +1659,15 @@ async function boot() {
     if (state.smartPrompt) {
       renderMapUnderstood(parseNaturalTripQuery(state.smartPrompt), getFilteredHotels().length);
     }
-    if (restoredViewport && state.map) {
+    // Opened from a hotel-list search ("Map of Singapore", ?q=Singapore): show just those hotels, zoomed to them
+    const qParam = (params.get("q") || "").trim().slice(0, 80);
+    if (qParam) {
+      state.search = qParam;
+      const sf = qs("#hotelSearch");
+      if (sf) sf.value = qParam;
+      state.visibleLimit = PAGE_SIZE;
+      renderAll(true);
+    } else if (restoredViewport && state.map) {
       renderAll(false);
       state.map.setView([restoredViewport.lat, restoredViewport.lng], restoredViewport.zoom, { animate: false });
     } else {
