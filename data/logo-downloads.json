@@ -724,10 +724,11 @@
    "name": "Casa Chameleon Las Catalinas",
    "urls": [
     "https://www.casachameleonhotels.com/wp-content/uploads/2018/08/casa-chameleon-logo.png",
-    "https://www.casachameleonhotels.com/wp-content/uploads/2023/11/Logo-blanc-et-dore.svg"
+    "https://cdn.kiwicollection.com/media/logos/2d3faf9ba7439748dedd812b02eeeaaa1e7a4cba.svg",
+    "https://crsuntours.com/wp-content/uploads/2022/04/logo-Casa-Chameleon.jpeg"
    ],
    "page": "https://www.casachameleonhotels.com",
-   "via": "the hotel's official site",
+   "via": "the hotel's official site (Kiwi Collection copy if it blocks the download)",
    "redo": true
   },
   "casa-san-agustin": {
@@ -993,9 +994,9 @@
   "hotel-flora": {
    "name": "Hotel Flora",
    "urls": [
-    "auto:https://hotelflora.be"
+    "https://hotelflora.be/assets/img/logo.svg"
    ],
-   "page": "https://hotelflora.be",
+   "page": "https://hotelflora.be/en/",
    "via": "the hotel's official site",
    "official": true,
    "redo": true
@@ -1263,10 +1264,10 @@
   "supetar": {
    "name": "Supetar",
    "urls": [
-    "auto:https://www.adriaticluxuryhotels.com"
+    "https://www.adriaticluxuryhotels.com/wp-content/themes/adriatic-luxury-hotels-web-2019/static/images/logo-positive.png"
    ],
    "page": "https://www.adriaticluxuryhotels.com",
-   "via": "the hotel's official site",
+   "via": "Adriatic Luxury Hotels (the hotel's group) official site",
    "official": true,
    "redo": true
   },
@@ -1334,10 +1335,10 @@
   "the-prospect-hollywood": {
    "name": "The Prospect Hollywood",
    "urls": [
-    "auto:https://theprospecthollywood.com"
+    "https://theprospecthollywood.com/wp-content/themes/theprospecthollywood-wp-theme/images/palm-icon-lighter.png"
    ],
    "page": "https://theprospecthollywood.com",
-   "via": "the hotel's official site",
+   "via": "the hotel's official site (its palm mark)",
    "official": true,
    "redo": true
   },

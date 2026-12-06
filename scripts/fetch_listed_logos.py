@@ -66,6 +66,9 @@ def svg_to_png(svg: bytes) -> bytes:
     # CSS variables and currentColor (set by the page's stylesheet) mean nothing outside the page: draw them dark
     t = re.sub(r"var\(--[^,)]+(?:,\s*([^)]+))?\)", lambda m: (m.group(1) or "#1d1d1b").strip(), t)
     t = t.replace("currentColor", "#1d1d1b").replace("currentcolor", "#1d1d1b")
+    if "xlink:" in t and "xmlns:xlink" not in t:
+        t = t.replace("<svg", '<svg xmlns:xlink="http://www.w3.org/1999/xlink"', 1)
+    t = re.sub(r"&(?!#?\w+;)", "&amp;", t)
     return cairosvg.svg2png(bytestring=t.encode("utf-8"), output_width=900)
 
 
