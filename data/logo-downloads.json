@@ -538,6 +538,930 @@
    ],
    "page": "https://ryanwalkert5.com/",
    "via": "Ryan Walker's Walker Hotel Index (ryanwalkert5.com)"
+  },
+  "137-pillars-house": {
+   "name": "137 Pillars House",
+   "urls": [
+    "auto:https://137pillarshotels.com"
+   ],
+   "page": "https://137pillarshotels.com",
+   "via": "the hotel's official site",
+   "official": true
+  },
+  "86-cannon-charleston": {
+   "name": "86 Cannon Charleston",
+   "urls": [
+    "auto:https://www.86cannon.com"
+   ],
+   "page": "https://www.86cannon.com",
+   "via": "the hotel's official site",
+   "official": true
+  },
+  "akademie-street": {
+   "name": "Akademie Street",
+   "urls": [
+    "auto:https://aka.co.za"
+   ],
+   "page": "https://aka.co.za",
+   "via": "the hotel's official site",
+   "official": true
+  },
+  "alpine-falls-ranch": {
+   "name": "Alpine Falls Ranch",
+   "urls": [
+    "auto:https://alpinefalls.com"
+   ],
+   "page": "https://alpinefalls.com",
+   "via": "the hotel's official site",
+   "official": true
+  },
+  "aluka-bingin": {
+   "name": "Aluka Bingin",
+   "urls": [
+    "auto:https://www.alukabingin.com"
+   ],
+   "page": "https://www.alukabingin.com",
+   "via": "the hotel's official site",
+   "official": true
+  },
+  "ambergris-cay-turks-caicos": {
+   "name": "Ambergris Cay",
+   "urls": [
+    "auto:https://www.ambergriscay.com"
+   ],
+   "page": "https://www.ambergriscay.com",
+   "via": "the hotel's official site",
+   "official": true
+  },
+  "aria-sky-suites": {
+   "name": "ARIA Sky Suites",
+   "urls": [
+    "auto:https://aria.mgmresorts.com/en/hotel/sky-suites.html"
+   ],
+   "page": "https://aria.mgmresorts.com/en/hotel/sky-suites.html",
+   "via": "the hotel's official site",
+   "official": true
+  },
+  "art-legacy-hotel-baixa-chiado": {
+   "name": "Art Legacy Hotel Baixa-Chiado",
+   "urls": [
+    "auto:https://www.artlegacyhotels.com"
+   ],
+   "page": "https://www.artlegacyhotels.com",
+   "via": "the hotel's official site",
+   "official": true
+  },
+  "baros-maldives": {
+   "name": "Baros Maldives",
+   "urls": [
+    "auto:https://www.baros.com"
+   ],
+   "page": "https://www.baros.com",
+   "via": "the hotel's official site",
+   "official": true
+  },
+  "barracuda-hotel-villas": {
+   "name": "Barracuda Hotel & Villas",
+   "urls": [
+    "auto:https://www.thebarracuda.com.br"
+   ],
+   "page": "https://www.thebarracuda.com.br",
+   "via": "the hotel's official site",
+   "official": true
+  },
+  "beau-rivage-geneve": {
+   "name": "Beau-Rivage Genève",
+   "urls": [
+    "auto:https://www.beau-rivage.com"
+   ],
+   "page": "https://www.beau-rivage.com",
+   "via": "the hotel's official site",
+   "official": true
+  },
+  "bellustar-tokyo-a-pan-pacific-hotel": {
+   "name": "Bellustar Tokyo, A Pan Pacific Hotel",
+   "urls": [
+    "auto:https://www.bellustartokyo.jp"
+   ],
+   "page": "https://www.bellustartokyo.jp",
+   "via": "the hotel's official site",
+   "official": true
+  },
+  "beyond-by-geisel": {
+   "name": "BEYOND by Geisel",
+   "urls": [
+    "auto:https://www.geisel-privathotels.de"
+   ],
+   "page": "https://www.geisel-privathotels.de",
+   "via": "the hotel's official site",
+   "official": true
+  },
+  "boho-prague-hotel": {
+   "name": "BoHo Prague Hotel",
+   "urls": [
+    "auto:https://www.hotelbohoprague.com"
+   ],
+   "page": "https://www.hotelbohoprague.com",
+   "via": "the hotel's official site",
+   "official": true
+  },
+  "breitner-house": {
+   "name": "Breitner House",
+   "urls": [
+    "auto:https://breitnerhouse.com"
+   ],
+   "page": "https://breitnerhouse.com",
+   "via": "the hotel's official site",
+   "official": true
+  },
+  "bulow-palais": {
+   "name": "Bülow Palais",
+   "urls": [
+    "auto:https://buelow-palais.de"
+   ],
+   "page": "https://buelow-palais.de",
+   "via": "the hotel's official site",
+   "official": true
+  },
+  "caerula-mar-club": {
+   "name": "Caerula Mar Club",
+   "urls": [
+    "auto:https://www.caerulamar.com"
+   ],
+   "page": "https://www.caerulamar.com",
+   "via": "the hotel's official site",
+   "official": true
+  },
+  "canaves-sunday": {
+   "name": "Canaves Sunday",
+   "urls": [
+    "auto:https://canaves.com"
+   ],
+   "page": "https://canaves.com",
+   "via": "the hotel's official site",
+   "official": true
+  },
+  "cannua-lodge": {
+   "name": "Cannúa Lodge",
+   "urls": [
+    "auto:https://cannua.com"
+   ],
+   "page": "https://cannua.com",
+   "via": "the hotel's official site",
+   "official": true
+  },
+  "casa-1810-hotel-boutique": {
+   "name": "Casa 1810 Hotel Boutique",
+   "urls": [
+    "auto:https://casa1810.com"
+   ],
+   "page": "https://casa1810.com",
+   "via": "the hotel's official site",
+   "official": true
+  },
+  "casa-chameleon-las-catalinas": {
+   "name": "Casa Chameleon Las Catalinas",
+   "urls": [
+    "auto:https://www.casachameleonhotels.com"
+   ],
+   "page": "https://www.casachameleonhotels.com",
+   "via": "the hotel's official site",
+   "official": true
+  },
+  "casa-san-agustin": {
+   "name": "Casa San Agustin",
+   "urls": [
+    "auto:https://hotelcasasanagustin.com"
+   ],
+   "page": "https://hotelcasasanagustin.com",
+   "via": "the hotel's official site",
+   "official": true
+  },
+  "casona-roma-norte": {
+   "name": "Casona Roma Norte",
+   "urls": [
+    "auto:https://casonaroma.com"
+   ],
+   "page": "https://casonaroma.com",
+   "via": "the hotel's official site",
+   "official": true
+  },
+  "ceylon-tea-trails": {
+   "name": "Ceylon Tea Trails",
+   "urls": [
+    "auto:https://www.resplendentceylon.com"
+   ],
+   "page": "https://www.resplendentceylon.com",
+   "via": "the hotel's official site",
+   "official": true
+  },
+  "city-of-dreams-morpheus": {
+   "name": "City of Dreams - Morpheus",
+   "urls": [
+    "auto:https://www.cityofdreamsmacau.com"
+   ],
+   "page": "https://www.cityofdreamsmacau.com",
+   "via": "the hotel's official site",
+   "official": true
+  },
+  "civilian-hotel-new-york": {
+   "name": "CIVILIAN Hotel",
+   "urls": [
+    "auto:https://www.civilianhotel.com"
+   ],
+   "page": "https://www.civilianhotel.com",
+   "via": "the hotel's official site",
+   "official": true
+  },
+  "colima-71-casa-de-arte-hotel": {
+   "name": "Colima 71 - Casa de Arte Hotel",
+   "urls": [
+    "auto:https://www.colima71.com"
+   ],
+   "page": "https://www.colima71.com",
+   "via": "the hotel's official site",
+   "official": true
+  },
+  "constance-lemuria": {
+   "name": "Constance Lemuria",
+   "urls": [
+    "auto:https://www.constancehotels.com"
+   ],
+   "page": "https://www.constancehotels.com",
+   "via": "the hotel's official site",
+   "official": true
+  },
+  "coolrooms-palacio-de-atocha": {
+   "name": "CoolRooms Palacio de Atocha",
+   "urls": [
+    "auto:https://coolrooms.com"
+   ],
+   "page": "https://coolrooms.com",
+   "via": "the hotel's official site",
+   "official": true
+  },
+  "corte-di-gabriela": {
+   "name": "Corte di Gabriela",
+   "urls": [
+    "auto:https://www.cortedigabriela.com"
+   ],
+   "page": "https://www.cortedigabriela.com",
+   "via": "the hotel's official site",
+   "official": true
+  },
+  "desert-rock-resort": {
+   "name": "Desert Rock Resort",
+   "urls": [
+    "auto:https://desertrock.sa"
+   ],
+   "page": "https://desertrock.sa",
+   "via": "the hotel's official site",
+   "official": true
+  },
+  "ecole-st-pierre-hotel": {
+   "name": "Ecole St. Pierre Hotel",
+   "urls": [
+    "auto:https://estphotel.com"
+   ],
+   "page": "https://estphotel.com",
+   "via": "the hotel's official site",
+   "official": true
+  },
+  "eilert-smith-hotel": {
+   "name": "Eilert Smith Hotel",
+   "urls": [
+    "auto:https://www.eilertsmith.no"
+   ],
+   "page": "https://www.eilertsmith.no",
+   "via": "the hotel's official site",
+   "official": true
+  },
+  "epic-tower": {
+   "name": "EPIC TOWER 映星滙",
+   "urls": [
+    "auto:https://www.studiocity-macau.com"
+   ],
+   "page": "https://www.studiocity-macau.com",
+   "via": "the hotel's official site",
+   "official": true
+  },
+  "eq": {
+   "name": "EQ",
+   "urls": [
+    "auto:https://www.eqhotelkl.com"
+   ],
+   "page": "https://www.eqhotelkl.com",
+   "via": "the hotel's official site",
+   "official": true
+  },
+  "ethereum-mykonos": {
+   "name": "Ethereum Mykonos",
+   "urls": [
+    "auto:https://www.ethereummykonos.com"
+   ],
+   "page": "https://www.ethereummykonos.com",
+   "via": "the hotel's official site",
+   "official": true
+  },
+  "ett-hem-stockholm": {
+   "name": "Ett Hem",
+   "urls": [
+    "auto:https://www.etthem.se"
+   ],
+   "page": "https://www.etthem.se",
+   "via": "the hotel's official site",
+   "official": true
+  },
+  "fausto-by-andean": {
+   "name": "Fausto by Andean",
+   "urls": [
+    "auto:https://www.fausto.pe"
+   ],
+   "page": "https://www.fausto.pe",
+   "via": "the hotel's official site",
+   "official": true
+  },
+  "few-far-luvhondo": {
+   "name": "Few & Far Luvhondo",
+   "urls": [
+    "auto:https://fewandfarluvhondo.com"
+   ],
+   "page": "https://fewandfarluvhondo.com",
+   "via": "the hotel's official site",
+   "official": true
+  },
+  "fingal-hotel": {
+   "name": "Fingal Hotel",
+   "urls": [
+    "auto:https://www.fingal.co.uk"
+   ],
+   "page": "https://www.fingal.co.uk",
+   "via": "the hotel's official site",
+   "official": true
+  },
+  "genji-kyoto": {
+   "name": "Genji Kyoto",
+   "urls": [
+    "auto:https://genjikyoto.com"
+   ],
+   "page": "https://genjikyoto.com",
+   "via": "the hotel's official site",
+   "official": true
+  },
+  "gili-lankanfushi-maldives": {
+   "name": "Gili Lankanfushi Maldives",
+   "urls": [
+    "auto:https://gili-lankanfushi.com"
+   ],
+   "page": "https://gili-lankanfushi.com",
+   "via": "the hotel's official site",
+   "official": true
+  },
+  "grand-powers": {
+   "name": "Grand Powers",
+   "urls": [
+    "auto:https://www.hotelgrandpowersparis.com"
+   ],
+   "page": "https://www.hotelgrandpowersparis.com",
+   "via": "the hotel's official site",
+   "official": true
+  },
+  "gwegwe-beach-lodge": {
+   "name": "GweGwe Beach Lodge",
+   "urls": [
+    "auto:https://www.gwegwelodge.com"
+   ],
+   "page": "https://www.gwegwelodge.com",
+   "via": "the hotel's official site",
+   "official": true
+  },
+  "hemingways-ol-seki-mara-camp": {
+   "name": "Hemingways Ol Seki Mara Camp",
+   "urls": [
+    "auto:https://www.hemingways-collection.com"
+   ],
+   "page": "https://www.hemingways-collection.com",
+   "via": "the hotel's official site",
+   "official": true
+  },
+  "hotel-41": {
+   "name": "Hotel 41",
+   "urls": [
+    "auto:https://41hotel.com"
+   ],
+   "page": "https://41hotel.com",
+   "via": "the hotel's official site",
+   "official": true
+  },
+  "hotel-alpin-spa-tuxerhof": {
+   "name": "Hotel Alpin Spa Tuxerhof",
+   "urls": [
+    "auto:https://www.tuxerhof.at"
+   ],
+   "page": "https://www.tuxerhof.at",
+   "via": "the hotel's official site",
+   "official": true
+  },
+  "hotel-bareiss": {
+   "name": "Hotel Bareiss",
+   "urls": [
+    "auto:https://www.bareiss.com"
+   ],
+   "page": "https://www.bareiss.com",
+   "via": "the hotel's official site",
+   "official": true
+  },
+  "hotel-eclat-beijing": {
+   "name": "Hotel Éclat Beijing",
+   "urls": [
+    "auto:https://www.eclathotels.com"
+   ],
+   "page": "https://www.eclathotels.com",
+   "via": "the hotel's official site",
+   "official": true
+  },
+  "hotel-fariones-lanzarote": {
+   "name": "Hotel Fariones",
+   "urls": [
+    "auto:https://hotelfariones.es"
+   ],
+   "page": "https://hotelfariones.es",
+   "via": "the hotel's official site",
+   "official": true
+  },
+  "hotel-flora": {
+   "name": "Hotel Flora",
+   "urls": [
+    "auto:https://hotelflora.be"
+   ],
+   "page": "https://hotelflora.be",
+   "via": "the hotel's official site",
+   "official": true
+  },
+  "hotel-sans-souci-wien": {
+   "name": "Hotel Sans Souci Wien",
+   "urls": [
+    "auto:https://www.sanssouci-wien.com"
+   ],
+   "page": "https://www.sanssouci-wien.com",
+   "via": "the hotel's official site",
+   "official": true
+  },
+  "hulbert-house-luxury-boutique-lodge": {
+   "name": "Hulbert House Luxury Boutique Lodge",
+   "urls": [
+    "auto:https://www.hulberthouse.co.nz"
+   ],
+   "page": "https://www.hulberthouse.co.nz",
+   "via": "the hotel's official site",
+   "official": true
+  },
+  "jabali-ridge": {
+   "name": "JABALI RIDGE",
+   "urls": [
+    "auto:https://www.asiliaafrica.com"
+   ],
+   "page": "https://www.asiliaafrica.com",
+   "via": "the hotel's official site",
+   "official": true
+  },
+  "jabulani-safari": {
+   "name": "Jabulani Safari",
+   "urls": [
+    "auto:https://jabulanisafari.com"
+   ],
+   "page": "https://jabulanisafari.com",
+   "via": "the hotel's official site",
+   "official": true
+  },
+  "jaya-house-river-park-hotel": {
+   "name": "Jaya House River Park Hotel",
+   "urls": [
+    "auto:https://www.jayahousehotels.com"
+   ],
+   "page": "https://www.jayahousehotels.com",
+   "via": "the hotel's official site",
+   "official": true
+  },
+  "kokkini-porta-rossa": {
+   "name": "Kókkini Porta Rossa",
+   "urls": [
+    "auto:https://kokkiniporta.com"
+   ],
+   "page": "https://kokkiniporta.com",
+   "via": "the hotel's official site",
+   "official": true
+  },
+  "kozmo-hotel-suites-spa": {
+   "name": "Kozmo Hotel Suites & Spa",
+   "urls": [
+    "auto:https://www.kozmohotelbudapest.com"
+   ],
+   "page": "https://www.kozmohotelbudapest.com",
+   "via": "the hotel's official site",
+   "official": true
+  },
+  "la-reserve-1785-canggu-adults-only": {
+   "name": "La Reserve 1785 Canggu - Adults Only",
+   "urls": [
+    "auto:https://lareservebali.com"
+   ],
+   "page": "https://lareservebali.com",
+   "via": "the hotel's official site",
+   "official": true
+  },
+  "labotessa-luxury-boutique-hotel": {
+   "name": "Labotessa Luxury Boutique Hotel",
+   "urls": [
+    "auto:https://labotessa.com"
+   ],
+   "page": "https://labotessa.com",
+   "via": "the hotel's official site",
+   "official": true
+  },
+  "les-hortensias-du-lac-fontenille-collection": {
+   "name": "Les Hortensias du Lac - Fontenille Collection",
+   "urls": [
+    "auto:https://www.leshortensiasdulac.fontenille-collection.com"
+   ],
+   "page": "https://www.leshortensiasdulac.fontenille-collection.com",
+   "via": "the hotel's official site",
+   "official": true
+  },
+  "lime-wood-hotel": {
+   "name": "Lime Wood Hotel",
+   "urls": [
+    "auto:https://www.limewoodhotel.co.uk"
+   ],
+   "page": "https://www.limewoodhotel.co.uk",
+   "via": "the hotel's official site",
+   "official": true
+  },
+  "londolozi-game-reserve": {
+   "name": "Londolozi Game Reserve",
+   "urls": [
+    "auto:https://www.londolozi.com"
+   ],
+   "page": "https://www.londolozi.com",
+   "via": "the hotel's official site",
+   "official": true
+  },
+  "lux-belle-mare": {
+   "name": "LUX Belle Mare",
+   "urls": [
+    "auto:https://www.luxresorts.com"
+   ],
+   "page": "https://www.luxresorts.com",
+   "via": "the hotel's official site",
+   "official": true
+  },
+  "maison-souquet": {
+   "name": "Maison Souquet",
+   "urls": [
+    "auto:https://www.maisonsouquet.com"
+   ],
+   "page": "https://www.maisonsouquet.com",
+   "via": "the hotel's official site",
+   "official": true
+  },
+  "mango-bay-resort": {
+   "name": "Mango Bay Resort",
+   "urls": [
+    "auto:https://www.mangobayphuquoc.com"
+   ],
+   "page": "https://www.mangobayphuquoc.com",
+   "via": "the hotel's official site",
+   "official": true
+  },
+  "masai-mara-sopa-lodge": {
+   "name": "Masai Mara Sopa Lodge",
+   "urls": [
+    "auto:https://www.sopalodges.com"
+   ],
+   "page": "https://www.sopalodges.com",
+   "via": "the hotel's official site",
+   "official": true
+  },
+  "mia-resort-nha-trang": {
+   "name": "Mia Resort Nha Trang",
+   "urls": [
+    "auto:https://mianhatrang.com"
+   ],
+   "page": "https://mianhatrang.com",
+   "via": "the hotel's official site",
+   "official": true
+  },
+  "monastero-santa-rosa-amalfi": {
+   "name": "Monastero Santa Rosa Hotel & Spa",
+   "urls": [
+    "auto:https://monasterosantarosa.com"
+   ],
+   "page": "https://monasterosantarosa.com",
+   "via": "the hotel's official site",
+   "official": true
+  },
+  "napasai-samui-residence": {
+   "name": "Napasai Samui Residence",
+   "urls": [
+    "auto:https://www.napasaisamui.com"
+   ],
+   "page": "https://www.napasaisamui.com",
+   "via": "the hotel's official site",
+   "official": true
+  },
+  "nay-palad-hideaway-siargao": {
+   "name": "Nay Palad Hideaway Siargao",
+   "urls": [
+    "auto:https://naypaladhideaway.com"
+   ],
+   "page": "https://naypaladhideaway.com",
+   "via": "the hotel's official site",
+   "official": true
+  },
+  "palacio-principe-real": {
+   "name": "Palácio Príncipe Real",
+   "urls": [
+    "auto:https://www.palacioprincipereal.com"
+   ],
+   "page": "https://www.palacioprincipereal.com",
+   "via": "the hotel's official site",
+   "official": true
+  },
+  "pnoe-breathing-life": {
+   "name": "Pnoé Breathing Life",
+   "urls": [
+    "auto:https://pnoe-breathinglife.com"
+   ],
+   "page": "https://pnoe-breathinglife.com",
+   "via": "the hotel's official site",
+   "official": true
+  },
+  "quisisana-resort": {
+   "name": "Quisisana Resort",
+   "urls": [
+    "auto:https://www.quisisanaresort.com"
+   ],
+   "page": "https://www.quisisanaresort.com",
+   "via": "the hotel's official site",
+   "official": true
+  },
+  "serras-barcelona": {
+   "name": "Serras Barcelona",
+   "urls": [
+    "auto:https://serrasbarcelona.com"
+   ],
+   "page": "https://serrasbarcelona.com",
+   "via": "the hotel's official site",
+   "official": true
+  },
+  "shinta-mani-wild": {
+   "name": "Shinta Mani Wild",
+   "urls": [
+    "auto:https://www.shintamaniwild.com"
+   ],
+   "page": "https://www.shintamaniwild.com",
+   "via": "the hotel's official site",
+   "official": true
+  },
+  "silvan-safari-lodge": {
+   "name": "Silvan Safari Lodge",
+   "urls": [
+    "auto:https://www.silvansafari.com"
+   ],
+   "page": "https://www.silvansafari.com",
+   "via": "the hotel's official site",
+   "official": true
+  },
+  "singer-palace-hotel-roma": {
+   "name": "Singer Palace Hotel Roma",
+   "urls": [
+    "auto:https://singerpalacehotel.com"
+   ],
+   "page": "https://singerpalacehotel.com",
+   "via": "the hotel's official site",
+   "official": true
+  },
+  "siri-sala-private-thai-villa": {
+   "name": "Siri Sala Private Thai Villa",
+   "urls": [
+    "auto:https://www.sirisala.com"
+   ],
+   "page": "https://www.sirisala.com",
+   "via": "the hotel's official site",
+   "official": true
+  },
+  "soho-house-paris": {
+   "name": "Soho House Paris",
+   "urls": [
+    "auto:https://www.sohohouse.com"
+   ],
+   "page": "https://www.sohohouse.com",
+   "via": "the hotel's official site",
+   "official": true
+  },
+  "supetar": {
+   "name": "Supetar",
+   "urls": [
+    "auto:https://www.adriaticluxuryhotels.com"
+   ],
+   "page": "https://www.adriaticluxuryhotels.com",
+   "via": "the hotel's official site",
+   "official": true
+  },
+  "the-biltmore-villas": {
+   "name": "The Biltmore Villas",
+   "urls": [
+    "auto:https://www.thebiltmorehotels.com"
+   ],
+   "page": "https://www.thebiltmorehotels.com",
+   "via": "the hotel's official site",
+   "official": true
+  },
+  "the-frances-modern-inn": {
+   "name": "The Frances Modern Inn",
+   "urls": [
+    "auto:https://www.thefrancesmoderninn.com"
+   ],
+   "page": "https://www.thefrancesmoderninn.com",
+   "via": "the hotel's official site",
+   "official": true
+  },
+  "the-hazelton-hotel": {
+   "name": "The Hazelton Hotel",
+   "urls": [
+    "auto:https://www.thehazeltonhotel.com"
+   ],
+   "page": "https://www.thehazeltonhotel.com",
+   "via": "the hotel's official site",
+   "official": true
+  },
+  "the-killarney-park": {
+   "name": "The Killarney Park",
+   "urls": [
+    "auto:https://www.killarneyparkhotel.ie"
+   ],
+   "page": "https://www.killarneyparkhotel.ie",
+   "via": "the hotel's official site",
+   "official": true
+  },
+  "the-ned-doha": {
+   "name": "The Ned Doha",
+   "urls": [
+    "auto:https://www.thened.com"
+   ],
+   "page": "https://www.thened.com",
+   "via": "the hotel's official site",
+   "official": true
+  },
+  "the-omnia": {
+   "name": "The Omnia",
+   "urls": [
+    "auto:https://the-omnia.com"
+   ],
+   "page": "https://the-omnia.com",
+   "via": "the hotel's official site",
+   "official": true
+  },
+  "the-pod-singapore": {
+   "name": "The Pod @ Beach Road",
+   "urls": [
+    "auto:https://www.thepodcapsulehotel.com"
+   ],
+   "page": "https://www.thepodcapsulehotel.com",
+   "via": "the hotel's official site",
+   "official": true
+  },
+  "the-prospect-hollywood": {
+   "name": "The Prospect Hollywood",
+   "urls": [
+    "auto:https://theprospecthollywood.com"
+   ],
+   "page": "https://theprospecthollywood.com",
+   "via": "the hotel's official site",
+   "official": true
+  },
+  "the-remote-resort": {
+   "name": "The Remote Resort",
+   "urls": [
+    "auto:https://www.theremoteresort.com"
+   ],
+   "page": "https://www.theremoteresort.com",
+   "via": "the hotel's official site",
+   "official": true
+  },
+  "the-ridge-bali": {
+   "name": "The Ridge Bali",
+   "urls": [
+    "auto:https://theridgebali.com"
+   ],
+   "page": "https://theridgebali.com",
+   "via": "the hotel's official site",
+   "official": true
+  },
+  "the-whitney-hotel-boston": {
+   "name": "The Whitney Hotel Boston",
+   "urls": [
+    "auto:https://www.whitneyhotelboston.com"
+   ],
+   "page": "https://www.whitneyhotelboston.com",
+   "via": "the hotel's official site",
+   "official": true
+  },
+  "the-windsor-court": {
+   "name": "The Windsor Court",
+   "urls": [
+    "auto:https://thewindsorcourt.com"
+   ],
+   "page": "https://thewindsorcourt.com",
+   "via": "the hotel's official site",
+   "official": true
+  },
+  "torel-palace-porto": {
+   "name": "Torel Palace Porto",
+   "urls": [
+    "auto:https://www.torelpalaceporto.com"
+   ],
+   "page": "https://www.torelpalaceporto.com",
+   "via": "the hotel's official site",
+   "official": true
+  },
+  "twa-hotel": {
+   "name": "TWA Hotel",
+   "urls": [
+    "auto:https://www.twahotel.com"
+   ],
+   "page": "https://www.twahotel.com",
+   "via": "the hotel's official site",
+   "official": true
+  },
+  "vakkaru-maldives": {
+   "name": "Vakkaru Maldives",
+   "urls": [
+    "auto:https://www.vakkarumaldives.com"
+   ],
+   "page": "https://www.vakkarumaldives.com",
+   "via": "the hotel's official site",
+   "official": true
+  },
+  "velona-s-jungle-luxury-suites": {
+   "name": "Velona's Jungle Luxury Suites",
+   "urls": [
+    "auto:https://www.velonasjungle.com"
+   ],
+   "page": "https://www.velonasjungle.com",
+   "via": "the hotel's official site",
+   "official": true
+  },
+  "wallingford-homestead": {
+   "name": "Wallingford Homestead",
+   "urls": [
+    "auto:https://www.wallingford.co.nz"
+   ],
+   "page": "https://www.wallingford.co.nz",
+   "via": "the hotel's official site",
+   "official": true
+  },
+  "xenodocheio-milos": {
+   "name": "Xenodocheio Milos",
+   "urls": [
+    "auto:https://www.xenodocheiomilos.com"
+   ],
+   "page": "https://www.xenodocheiomilos.com",
+   "via": "the hotel's official site",
+   "official": true
+  },
+  "boutique-hotel-posada-terra-santa": {
+   "name": "Boutique Hotel Posada Terra Santa",
+   "urls": [
+    "auto:https://www.posadaterrasanta.com"
+   ],
+   "page": "https://www.posadaterrasanta.com",
+   "via": "the hotel's official site",
+   "official": true
+  },
+  "fouquets-saint-barth": {
+   "name": "Fouquet’s Saint-Barth",
+   "urls": [
+    "file:assets/brand-logos/barri-re.png"
+   ],
+   "page": "https://www.hotelsbarriere.com",
+   "via": "Hôtels Barrière (the hotel's group) logo already on StayOdds"
+  },
+  "lotte-hotel-st-petersburg": {
+   "name": "Lotte Hotel St.Petersburg",
+   "urls": [
+    "file:assets/brand-logos/lotte.png"
+   ],
+   "page": "https://www.lottehotel.com",
+   "via": "Lotte Hotels logo already on StayOdds"
+  },
+  "legacy-yen-tu-mgallery": {
+   "name": "Legacy Yen Tu - MGallery",
+   "urls": [
+    "file:assets/brand-logos/mgallery.png"
+   ],
+   "page": "https://all.accor.com",
+   "via": "MGallery logo (the hotel is MGallery)"
   }
  }
 }

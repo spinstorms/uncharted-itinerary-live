@@ -84,9 +84,72 @@ def page_svg(spec: str) -> bytes:
     raise ValueError(f"no svg with {marker!r} in {url}")
 
 
+BAD = ("tripadvisor", "booking", "expedia", "relais", "slh", "lhw", "leading", "michelin", "forbes", "visa", "mastercard",
+       "facebook", "instagram", "twitter", "youtube", "linkedin", "pinterest", "tiktok", "whatsapp", "award", "cookie",
+       "onetrust", "cookiebot", "gha", "preferred", "condé", "conde", "travelers", "google", "apple", "payment", "partner",
+       "sponsor", "flag", "icon-", "spinner", "loader", "virtuoso", "amex", "fine-hotels", "50best", "50-best", "tw50",
+       "telegraph", "greenkey", "green-key", "sustainab", "certif", "badge", "member", "design-hotels", "small-luxury")
+
+
+def auto_candidates(site: str) -> list[str]:
+    """Logo candidates on a hotel's official site, best first: schema.org logo, then <img> tags that say logo (in the
+    header first), then inline <svg> logos."""
+    import html as _h
+
+    raw = get(site).decode("utf-8", "ignore")
+    page = _h.unescape(raw)
+    out: list[str] = []
+    for m in re.finditer(r'"logo"\s*:\s*(?:\{[^}]*?"url"\s*:\s*)?"([^"]+)"', page):
+        out.append(urllib.parse.urljoin(site, m.group(1).replace("\\/", "/")))
+    imgs = []
+    for m in re.finditer(r"<img\b[^>]*>", page, re.I):
+        tag = m.group(0)
+        attrs = dict((k.lower(), v) for k, v in re.findall(r'([\w:-]+)\s*=\s*"([^"]*)"', tag))
+        attrs.update((k.lower(), v) for k, v in re.findall(r"([\w:-]+)\s*=\s*'([^']*)'", tag))
+        src = attrs.get("data-lazy-src") or attrs.get("data-src") or attrs.get("src") or ""
+        if not src or src.startswith("data:image/gif") or src.startswith("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAAB"):
+            src = (attrs.get("data-srcset") or attrs.get("srcset") or "").split(",")[0].split(" ")[0]
+        if not src or (src.startswith("data:") and "svg" not in src[:20]):
+            continue
+        hay = " ".join([src, attrs.get("alt", ""), attrs.get("class", ""), attrs.get("id", "")]).lower()
+        before = page[max(0, m.start() - 300):m.start()].lower()
+        if "logo" not in hay and "logo" not in before[-160:]:
+            continue
+        if any(b in hay for b in BAD):
+            continue
+        score = m.start() / max(1, len(page)) + (0 if "logo" in hay else 0.3) + (0 if "<header" in page[:m.start()].lower()[-6000:] else 0.2)
+        imgs.append((score, src))
+    for _, src in sorted(imgs):
+        if src.startswith("data:image/svg"):
+            out.append("svgdata:" + src)
+        else:
+            out.append(urllib.parse.urljoin(site, src))
+    for m in re.finditer(r"logo", page[: len(page) // 2], re.I):
+        k = page.find("<svg", m.end(), m.end() + 600)
+        if k > 0:
+            e = page.find("</svg>", k)
+            if 0 < e - k < 60000:
+                out.append("svgtext:" + page[k:e + 6])
+    seen, res = set(), []
+    for u in out:
+        if u not in seen and not any(b in u.lower()[:300] for b in ("tripadvisor", "booking.com", "facebook")):
+            seen.add(u)
+            res.append(u)
+    return res[:8]
+
+
 def load(u: str, referer: str) -> Image.Image:
     if u.startswith("file:"):
         raw = (ROOT / u[5:]).read_bytes()
+    elif u.startswith("svgtext:"):
+        t = u[8:]
+        if "xmlns=" not in t[:300]:
+            t = t.replace("<svg", '<svg xmlns="http://www.w3.org/2000/svg"', 1)
+        raw = svg_to_png(t.encode("utf-8"))
+    elif u.startswith("svgdata:"):
+        d = u[8:]
+        body = d.split(",", 1)[1]
+        raw = svg_to_png(__import__("base64").b64decode(body) if ";base64" in d[:40] else urllib.parse.unquote(body).encode("utf-8"))
     elif u.startswith("page-svg:"):
         raw = svg_to_png(page_svg(u[9:]))
     else:
@@ -145,13 +208,23 @@ def main() -> int:
             continue
         out.parent.mkdir(parents=True, exist_ok=True)
         err = ""
+        urls: list[str] = []
         for u in o.get("urls") or []:
+            if u.startswith("auto:"):
+                try:
+                    urls += auto_candidates(u[5:])
+                except Exception as e:  # noqa: BLE001
+                    err = f"{u}: {e}"[:300]
+            else:
+                urls.append(u)
+        for u in urls:
             try:
                 im = tidy(load(u, o.get("page", "")), (240, 72) if kind == "brand" else (240, 96))
                 if im.width < 24 or im.height < 10:
                     raise ValueError(f"too small after crop {im.size}")
                 im.save(out, "PNG", optimize=True)
-                rec = {"file": str(out.relative_to(ROOT)), "source": o.get("page") or u, "image": u if not u.startswith("file:") else u[5:],
+                img = u[5:] if u.startswith("file:") else ("inline SVG on " + (o.get("page") or "")) if u.startswith(("svgtext:", "svgdata:")) else u
+                rec = {"file": str(out.relative_to(ROOT)), "source": o.get("page") or u, "image": img,
                        "manual": True, "note": f"Logo via {o.get('via') or 'the official site'}"}
                 if o.get("licence"):
                     rec["licence"] = o["licence"]
@@ -161,13 +234,13 @@ def main() -> int:
                     bl["brands"][key] = rec
                 else:
                     hl["hotels"][key] = {"name": o.get("name", ""), **rec}
-                report["ok"][key] = f"{im.size[0]}x{im.size[1]} {out.stat().st_size} B from {u[:120]}"
+                report["ok"][key] = f"{im.size[0]}x{im.size[1]} {out.stat().st_size} B from {img[:120]}"
                 print(f"ok   {key}: {im.size} {out.stat().st_size} B")
                 err = ""
                 break
             except Exception as e:  # noqa: BLE001
                 err = f"{u[:120]}: {e}"[:300]
-        if err or not (o.get("urls") or []):
+        if err or not urls:
             report["failed"][key] = err or "no urls"
             print(f"FAIL {key}: {err}")
     bl_path.write_text(json.dumps(bl, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
