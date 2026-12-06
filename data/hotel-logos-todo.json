@@ -1403,6 +1403,125 @@
    "name": "Villa Sielen Diva",
    "site": "https://www.sielendiva.com/",
    "why": "site https://www.sielendiva.com/: HTTP Error 429: Too Many Requests"
+  },
+  "vinha-boutique-hotel": {
+   "name": "Vinha Boutique Hotel",
+   "site": "https://www.vinhaboutiquehotel.com/",
+   "why": "no logo on the site"
+  },
+  "alila-yangshuo": {
+   "name": "Yangshuo Sugar House",
+   "site": "https://yangshuosugarhouse.cn/",
+   "why": "no logo on the site"
+  },
+  "yurbban-passage-hotel-spa": {
+   "name": "Yurbban Passage Hotel & Spa",
+   "site": "https://hotels.yurbban.com/",
+   "why": "no logo on the site"
+  },
+  "zillergrundrock-luxury-mountain-resort": {
+   "name": "ZillergrundRock Luxury Mountain Resort",
+   "site": "https://mayrhofen-at.com/",
+   "why": "site https://mayrhofen-at.com/: HTTP Error 404: NOT FOUND"
+  },
+  "amiana-resort-nha-trang": {
+   "name": "Amiana Resort Nha Trang",
+   "why": "no official site found in search"
+  },
+  "bergblick": {
+   "name": "Bergblick",
+   "site": "https://www.hotelbergblick.at/",
+   "why": "site https://www.hotelbergblick.at/: <urlopen error timed out>"
+  },
+  "bisha-hotel-toronto": {
+   "name": "Bisha Hotel Toronto",
+   "site": "https://www.bishahoteltoronto.com/",
+   "why": "no logo on the site"
+  },
+  "boutiquehotel-t-fraeyhuis": {
+   "name": "Boutiquehotel 't Fraeyhuis",
+   "site": "https://www.fraeyhuis.be/en",
+   "why": "no logo on the site"
+  },
+  "genieerhotel-bergergut": {
+   "name": "Boutiquehotel Bergergut",
+   "why": "no official site found in search"
+  },
+  "chen-sea-resort-spa-phu-quoc": {
+   "name": "Chen Sea Resort & Spa Phu Quoc",
+   "why": "no official site found in search"
+  },
+  "chozos-resort": {
+   "name": "Chozos Resort",
+   "site": "https://chozosresort.com/",
+   "why": "site https://chozosresort.com/: <urlopen error timed out>"
+  },
+  "crystalbrook-albion": {
+   "name": "Crystalbrook Albion",
+   "site": "https://www.crystalbrookcollection.com/",
+   "why": "site https://www.crystalbrookcollection.com/: <urlopen error timed out>"
+  },
+  "dar-maya": {
+   "name": "Dar Maya",
+   "site": "https://www.riaddarmaya.com/",
+   "why": "no logo on the site"
+  },
+  "falsled-kro": {
+   "name": "Falsled Kro",
+   "site": "https://www.falsledkro.dk/",
+   "why": "site https://www.falsledkro.dk/: <urlopen error timed out>"
+  },
+  "gem-forest-hotel-nairobi-mgallery": {
+   "name": "Gem Forest Hotel Nairobi - MGallery",
+   "site": "https://gemforestcollection.hotelsmixnairobi.com/",
+   "why": "svgtext:<svg class=\"svg-icon svg-icon-header-dropdown\"> <use xmlns:xlink=\"http:/: The SVG size is undefined"
+  },
+  "grand-hotel-principe-di-piemonte": {
+   "name": "Grand Hotel Principe di Piemonte",
+   "site": "https://www.principedipiemonte.com/",
+   "why": "site https://www.principedipiemonte.com/: <urlopen error timed out>"
+  },
+  "grand-hotel-et-de-milan": {
+   "name": "Grand Hotel et de Milan",
+   "site": "https://www.grandhoteletdemilan.it/",
+   "why": "site https://www.grandhoteletdemilan.it/: <urlopen error timed out>"
+  },
+  "ham-yard-hotel": {
+   "name": "Ham Yard Hotel",
+   "why": "no official site found in search"
+  },
+  "hotel-b": {
+   "name": "Hotel B",
+   "site": "https://b.limahotel24.com/",
+   "why": "site https://b.limahotel24.com/: <urlopen error timed out>"
+  },
+  "hotel-chapter-roma": {
+   "name": "Hotel Chapter Roma",
+   "why": "no official site found in search"
+  },
+  "hotel-josefine": {
+   "name": "Hotel Josefine",
+   "why": "no official site found in search"
+  },
+  "hotel-peter-and-paul": {
+   "name": "Hotel Peter and Paul",
+   "why": "no official site found in search"
+  },
+  "hotel-san-cristobal": {
+   "name": "Hotel San Cristóbal",
+   "why": "no official site found in search"
+  },
+  "hotel-amigo": {
+   "name": "Hôtel Amigo",
+   "why": "no official site found in search"
+  },
+  "il-sereno": {
+   "name": "Il Sereno",
+   "why": "no official site found in search"
+  },
+  "la-bastide-de-gordes": {
+   "name": "La Bastide de Gordes",
+   "why": "no official site found in search"
   }
  }
 }
