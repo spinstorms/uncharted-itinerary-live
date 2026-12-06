@@ -841,6 +841,9 @@
       "lat": 36.79942,
       "lng": 10.1753245,
       "city": "Tunis"
+    },
+    "lindner-hotel-vienna-am-belvedere": {
+      "brand": "Independent"
     }
   },
   "property_facts": {
@@ -854,6 +857,13 @@
     "espacio-the-hakone-geihinkan-rin-poh-ki-ryu": {
       "standout": "",
       "watch_out": ""
+    },
+    "lindner-hotel-vienna-am-belvedere": {
+      "operating_status": "Rebranded / Transitioning",
+      "renovations_extensions": "Left the Lindner group on 15 November 2026. Verkehrsbüro took over the hotel on 16 November 2026 and will renovate it; it is due to reopen in mid-2028 as Pullman Vienna Am Belvedere, the first Pullman in Austria (219 rooms, including 8 suites). Renovation dates have not been announced.",
+      "status_source_url": "https://larevuedeshotels.com/en/lindner-hotel-vienna-belvedere-become-austria-first-pullman-2028",
+      "status_source_note": "La Revue des Hôtels (Sept 2026); lindnerhotels.com farewell notice",
+      "status_verified_at": "2026-12-06T19:20:00+00:00"
     }
   },
   "first_hand_reviews": {
