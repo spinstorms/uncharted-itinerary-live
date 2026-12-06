@@ -860,3 +860,4 @@ Status
    so the apps pick up the new hotel data.
 5. Note: the gh CLI token in the cloud session was invalid; workflows were started from the GitHub page in the browser.
 
+- 2026-12-06 (06:30): Second, free collection photo run (scripts/collection_photos_deep.py, branch collection-photo-candidates-2): 37 more, so 412/480 collection hotels have 1500px+ photos. The other 68 have no usable 1500px landscape photo on their official site (or only food/people/logos); they keep ~1000px photos. Duplicates: build_stayodds_site.py so_gallery() now drops the same photo from another host/size/crop (141 duplicate photos across 91 hotels) and the hero is not repeated in the photo strip; feeds the site and the apps (app-photos.json galleries). Removed the stale duplicate Leela Palace Bengaluru id from the collections.
