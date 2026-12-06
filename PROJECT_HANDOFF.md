@@ -1102,3 +1102,4 @@ Logos (Oliver: "I don't want any missing logos"):
 - App logo OTA: still blocked – adding spinstorms/stayscore-app to this session was refused (not authorised). Needs a session that
   can push that repo: `git am docs/app-patches/2026-12-06-app-logos-full.patch` on app-duo-foldables-and-website-parity, run
   scripts/sync-logos-from-site.py, typecheck, append to ota.txt.
+- 22:45 (Oliver "continue"): batch 107 — the new Flip-Flop hotels' wording (Worst/Note lines, review labels, 35 new places, Walker line) hand-translated into ja/zh-Hans/ko/fa/id; other languages come from tomorrow's 09:23 free run. Japanese gaps now only guests' own words and composite lines whose parts are translated. Morning check still booked for 7 Dec 09:00.
