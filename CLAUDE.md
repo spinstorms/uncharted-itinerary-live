@@ -1,3 +1,6 @@
+Before anything else: `git pull --rebase`, read AGENTS_WORKING.md, claim the files you will change there (commit + push the line), and
+release it when you finish. Other Claude sessions work on this repo at the same time.
+
 # Rules for every Claude session working in this repo
 
 ## Supabase: stay inside the free plan (5 GB egress a month)
