@@ -450,6 +450,187 @@
    "name": "Villa Spalletti Trivelli Dimora d'Epoca",
    "site": "https://www.villaspalletti.it/",
    "why": "no logo on the site"
+  },
+  "wine-books-porto": {
+   "name": "Wine & Books Porto",
+   "why": "no official site found in search"
+  },
+  "adler-sicilia": {
+   "name": "ADLER Sicilia",
+   "site": "https://www.adler-resorts.com/",
+   "why": "site https://www.adler-resorts.com/: HTTP Error 429: Too Many Requests"
+  },
+  "aliana-boutique-sapa-hotel-spa": {
+   "name": "ALIANA Boutique Sapa Hotel & Spa",
+   "why": "no official site found in search"
+  },
+  "awol-kennebunkport": {
+   "name": "AWOL Kennebunkport",
+   "why": "no official site found in search"
+  },
+  "adler-ritten": {
+   "name": "Adler Ritten",
+   "site": "https://www.adler-resorts.com/",
+   "why": "site https://www.adler-resorts.com/: <urlopen error timed out>"
+  },
+  "andara-resort-villas": {
+   "name": "Andara Resort & Villas",
+   "site": "https://andara-phuket.com/",
+   "why": "no logo on the site"
+  },
+  "byaku-narai": {
+   "name": "BYAKU Narai",
+   "why": "no official site found in search"
+  },
+  "bellevue-syrene-1820": {
+   "name": "Bellevue Syrene 1820",
+   "site": "https://www.bellevue.it/",
+   "why": "site https://www.bellevue.it/: <urlopen error timed out>"
+  },
+  "bellonias-villas": {
+   "name": "Bellonias Villas",
+   "site": "https://www.belloniasvillas.com/",
+   "why": "site https://www.belloniasvillas.com/: <urlopen error _ssl.c:994: The handshake operation timed out>"
+  },
+  "blancaneaux-lodge": {
+   "name": "Blancaneaux Lodge",
+   "why": "no official site found in search"
+  },
+  "blanket-bay-glenorchy": {
+   "name": "Blanket Bay",
+   "site": "https://blanketbay.com/",
+   "why": "site https://blanketbay.com/: HTTP Error 429: Too Many Requests"
+  },
+  "blind-tiger-burlington": {
+   "name": "Blind Tiger Burlington",
+   "why": "no official site found in search"
+  },
+  "bungalows-casitas-de-las-flores-in-careyes": {
+   "name": "Bungalows & Casitas de las Flores in Careyes",
+   "site": "https://careyes.net/casitas/",
+   "why": "no logo on the site"
+  },
+  "can-cera": {
+   "name": "Can Cera",
+   "site": "https://www.cancerahotel.com/",
+   "why": "site https://www.cancerahotel.com/: <urlopen error timed out>"
+  },
+  "canne-bianche-lifestyle-hotel": {
+   "name": "Canne Bianche Lifestyle Hotel",
+   "site": "https://www.cannebianche.com/",
+   "why": "site https://www.cannebianche.com/: <urlopen error timed out>"
+  },
+  "casa-angelina": {
+   "name": "Casa Angelina",
+   "site": "https://www.casangelina.com/",
+   "why": "site https://www.casangelina.com/: <urlopen error timed out>"
+  },
+  "covent-garden-hotel-firmdale-hotels": {
+   "name": "Covent Garden Hotel, Firmdale Hotels",
+   "why": "no official site found in search"
+  },
+  "domaine-des-etangs": {
+   "name": "Domaine des Étangs",
+   "why": "no official site found in search"
+  },
+  "dreamers-bnb": {
+   "name": "Dreamers BnB",
+   "site": "https://www.dreamersbnb.com/",
+   "why": "no logo on the site"
+  },
+  "eco-palms-house-sapa-retreat": {
+   "name": "Eco Palms House - Sapa Retreat",
+   "why": "no official site found in search"
+  },
+  "el-nido-resorts-pangulasian-island": {
+   "name": "El Nido Resorts Pangulasian Island",
+   "why": "no official site found in search"
+  },
+  "el-silencio-lodge-and-spa": {
+   "name": "El Silencio Lodge & Spa",
+   "site": "https://www.elsilenciolodge.com/",
+   "why": "no logo on the site"
+  },
+  "estancia-cristina": {
+   "name": "Estancia Cristina",
+   "site": "https://estanciacristina.com/",
+   "why": "no logo on the site"
+  },
+  "grand-park-hotel-rovinj-by-maistra-collection": {
+   "name": "Grand Park Hotel Rovinj by Maistra Collection",
+   "site": "https://www.maistra.com/",
+   "why": "no logo on the site"
+  },
+  "green-bay-phu-quoc-resort-spa": {
+   "name": "Green Bay Phu Quoc Resort & Spa",
+   "why": "no official site found in search"
+  },
+  "hostellerie-de-levernois": {
+   "name": "Hostellerie de Levernois",
+   "site": "https://www.levernois.com/",
+   "why": "no logo on the site"
+  },
+  "hotel-aguas-claras": {
+   "name": "Hotel Aguas Claras",
+   "site": "https://hotelaguasclaras.com/",
+   "why": "site https://hotelaguasclaras.com/: <urlopen error timed out>"
+  },
+  "hotel-alpenkonig": {
+   "name": "Hotel Alpenkönig",
+   "why": "no official site found in search"
+  },
+  "hotel-casa-real-vina-santa-rita": {
+   "name": "Hotel Casa Real - Viña Santa Rita",
+   "site": "https://www.santarita.com/",
+   "why": "site https://www.santarita.com/: <urlopen error timed out>"
+  },
+  "hotel-l-avenida": {
+   "name": "Hotel L'Avenida",
+   "site": "https://www.avenida-hotel.com/",
+   "why": "svgdata:data:image/svg+xml,<svg display=: unclosed token: line 1, column 0"
+  },
+  "hotel-lungarno": {
+   "name": "Hotel Lungarno ",
+   "site": "https://www.lungarnocollection.com/",
+   "why": "site https://www.lungarnocollection.com/: <urlopen error _ssl.c:994: The handshake operation timed out>"
+  },
+  "hotel-miramalfi": {
+   "name": "Hotel Miramalfi",
+   "site": "https://www.miramalfi.com/",
+   "why": "no logo on the site"
+  },
+  "ibagari-boutique-hotel": {
+   "name": "Ibagari Boutique Hotel",
+   "site": "https://www.ibagarihotel.com/",
+   "why": "site https://www.ibagarihotel.com/: <urlopen error timed out>"
+  },
+  "jamala-wildlife-lodge": {
+   "name": "Jamala Wildlife Lodge",
+   "site": "https://jamalawildlifelodge.com.au/",
+   "why": "no logo on the site"
+  },
+  "kahanda-kanda-galle": {
+   "name": "Kahanda Kanda Galle",
+   "why": "no official site found in search"
+  },
+  "katikies-garden-santorini": {
+   "name": "Katikies Garden Santorini",
+   "site": "https://www.katikies.com/",
+   "why": "no logo on the site"
+  },
+  "katikies-santorini-gea-house": {
+   "name": "Katikies Santorini - Gea House",
+   "site": "https://www.katikies.com/",
+   "why": "no logo on the site"
+  },
+  "kennebunkport-captains-collection": {
+   "name": "Kennebunkport Captains Collection",
+   "why": "no official site found in search"
+  },
+  "kilindi-zanzibar": {
+   "name": "Kilindi Zanzibar",
+   "site": "https://www.kilindizanzibar.com/",
+   "why": "image did not look like a logo (https://www.kilindizanzibar.com/media/imgs/kilindi-zanzibar-footerfooter-group-l)"
   }
  }
 }
