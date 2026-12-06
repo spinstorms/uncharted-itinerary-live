@@ -2003,10 +2003,17 @@
 "zh-Hans": "暂无已发布的评论家评分。"
 },
 "No. {0} Hotel World's {1} Best": {
-"de": "Hotel Nr. {0} der World's {1} Best",
-"es": "Hotel n.º {0} de World's {1} Best",
-"fr": "Hôtel n° {0} du World's {1} Best",
-"pt-BR": "Hotel nº {0} do World's {1} Best"
+"ar": "رقم {0} في World's {1} Best Hotels",
+"de": "Nr. {0} der World's {1} Best Hotels",
+"es": "N.º {0} en World's {1} Best Hotels",
+"fa": "رتبهٔ {0} در World's {1} Best Hotels",
+"fr": "N° {0} au classement World's {1} Best Hotels",
+"id": "No. {0} di World's {1} Best Hotels",
+"it": "N. {0} nella World's {1} Best Hotels",
+"ja": "World's {1} Best Hotels {0}位",
+"ko": "World's {1} Best Hotels {0}위",
+"pt-BR": "N.º {0} no World's {1} Best Hotels",
+"zh-Hans": "World's {1} Best Hotels 第 {0} 名"
 },
 "No. {0} Hotel in the World ({1})": {
 "ar": "الفندق رقم {0} في العالم ({1})",

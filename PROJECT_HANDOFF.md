@@ -906,3 +906,10 @@ Status
      in hotels.json, which the app's Text already looks up. YouTube Shorts titles added to video_titles().
   The translate-site.yml run (free Gemini tier, builds from GitHub only, no Supabase) fills all 11 languages.
 
+
+### 6 Dec 2026 15:40 — translation gaps closed (website + apps)
+- Batch 097: all 126 YouTube Shorts titles hand-translated (ja/zh-Hans/ko/fa/id); other languages come from the free translate run.
+- templates.json: trip planner "{0}n", "~{0} km", transport line, MICHELIN Guide / World's 50 Best list titles, "No. {0} Hotel World's {1} Best" (all 11 languages).
+- stayodds-i18n.js (v=8): month-first dates ("Feb 10 – Feb 14"); "Town, Country" translates known parts even if the island/town has no translation.
+- translate_site.py: script_manual_strings() sends hand-translated text found word for word in assets/*.js (room tips, insight cards) to common.json.
+- Left: translate run 47664738306 still filling de/fr/es/it/pt-BR/ar and ~3,500 directory lines per language (mostly place names, review labels). YouTube player titles need per-video title translations in YouTube Studio (asked Oliver).
