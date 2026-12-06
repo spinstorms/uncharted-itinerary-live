@@ -94,7 +94,7 @@ def with_i18n(html: str) -> str:
     """Pages copied as they are (guide, app, join) still need the language script, or they stay English in every
     language even though their translations exist (Oliver, 6 Dec 2026)."""
     if "stayodds-i18n.js" not in html and "</head>" in html:
-        html = html.replace("</head>", '  <script src="/assets/stayodds-i18n.js?v=8" defer></script>\n</head>', 1)
+        html = html.replace("</head>", '  <script src="/assets/stayodds-i18n.js?v=9" defer></script>\n</head>', 1)
     return html
 
 
@@ -125,9 +125,9 @@ def rewrite_html_for_stayodds(html: str, page_kind: str) -> str:
     if "stayodds-trip-nav.js" not in html and "</body>" in html:
         html = html.replace("</body>", '  <script src="/assets/stayodds-trip-nav.js?v=4" defer></script>\n</body>', 1)
     if "stayodds-light.css" not in html and "</head>" in html:
-        html = html.replace("</head>", '  <link rel="stylesheet" href="/assets/stayodds-light.css?v=28" />\n</head>', 1)
+        html = html.replace("</head>", '  <link rel="stylesheet" href="/assets/stayodds-light.css?v=29" />\n</head>', 1)
     if "stayodds-i18n.js" not in html and "</head>" in html:
-        html = html.replace("</head>", '  <script src="/assets/stayodds-i18n.js?v=8" defer></script>\n</head>', 1)
+        html = html.replace("</head>", '  <script src="/assets/stayodds-i18n.js?v=9" defer></script>\n</head>', 1)
     # 2. Root-absolute assets, favicons, data preloads & banner CSS vars
     html = re.sub(r'((?:href|src)=["\'])(?:\.\./)+assets/', r'\1/assets/', html)
     html = re.sub(r'((?:href|src)=["\'])(?:\.\./)+data/', r'\1/data/', html)
@@ -346,8 +346,8 @@ def write_404_page(out_dir: Path) -> None:
   <link rel="icon" type="image/svg+xml" href="/assets/stayodds-favicon.svg?v=4" />
   <link rel="stylesheet" href="/assets/styles.min.css?v=48" />
 {STAYODDS_GA4_SNIPPET}
-  <link rel="stylesheet" href="/assets/stayodds-light.css?v=28" />
-  <script src="/assets/stayodds-i18n.js?v=8" defer></script>
+  <link rel="stylesheet" href="/assets/stayodds-light.css?v=29" />
+  <script src="/assets/stayodds-i18n.js?v=9" defer></script>
 </head>
 <body style="background:#f8f6f1;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px;">
   <div style="max-width:520px;background:#fff;border:1px solid #e2e8f0;border-radius:20px;padding:32px;text-align:center;box-shadow:0 14px 36px rgba(15,23,42,0.08);">
@@ -648,6 +648,46 @@ def main() -> None:
         if "stayodds-key-icon-48" in text or "</head>" not in text or 'http-equiv="refresh"' in text:
             continue
         page.write_text(text.replace("</head>", icon_links + "</head>", 1), encoding="utf-8")
+
+    # every page: a prominent "Get the app" pill in the header, and Get the app / User guide / Press kit in the
+    # footer (Oliver, 6 Dec 2026: some footers had neither the press kit nor the guide)
+    apple = ('<svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.37 12.6c-.02-2.2 '
+             '1.8-3.26 1.88-3.31-1.02-1.5-2.62-1.7-3.19-1.72-1.36-.14-2.65.8-3.34.8-.69 0-1.75-.78-2.88-.76-1.48.02-2.85.86-3.61 '
+             '2.19-1.54 2.67-.39 6.62 1.11 8.79.73 1.06 1.6 2.25 2.75 2.21 1.1-.04 1.52-.71 2.85-.71 1.33 0 1.71.71 2.88.69 1.19-.02 '
+             '1.94-1.08 2.66-2.15.84-1.23 1.19-2.42 1.21-2.48-.03-.01-2.32-.89-2.34-3.55zM14.17 6.13c.61-.74 1.02-1.76.91-2.78-.88.04-1.94.59-2.57 '
+             '1.32-.56.65-1.06 1.69-.93 2.69.98.08 1.98-.5 2.59-1.23z"/></svg>')
+    app_css = ('<style id="so-app-pill-css">.nav-app-pill{display:inline-flex;align-items:center;gap:6px;background:#141210;color:#fff!important;'
+               'border-radius:999px;padding:9px 15px;font-weight:800;font-size:14px;text-decoration:none!important;white-space:nowrap;'
+               'margin-right:8px;box-shadow:0 4px 12px rgba(20,18,16,.18)}.nav-app-pill:hover{background:#E8501A}'
+               '@media (max-width:640px){.nav-app-pill{padding:8px 11px;font-size:13px;margin-right:6px}.nav-app-pill .t-long{display:none}}'
+               '@media (min-width:641px) and (max-width:1399px){.nav-app-pill .t-long{display:none}}@media (min-width:1400px),(max-width:640px){.nav-app-pill .t-short{display:none}}'
+               '.so-foot-app{display:flex;flex-wrap:wrap;gap:10px 18px;justify-content:center;margin:14px auto 0;font-weight:700}'
+               '.so-foot-app a{color:inherit}</style>')
+    pill = (f'<a class="nav-app-pill" href="/app/">{apple}<span class="t-long">Get the app</span><span class="t-short">App</span></a>')
+    foot_links = [("/app/", "Get the app"), ("/guide/", "User guide"), ("/press/", "Press kit")]
+    for page in DIST.rglob("*.html"):
+        text = page.read_text(encoding="utf-8")
+        if "</body>" not in text or 'http-equiv="refresh"' in text or "window.location.replace" in text[:3000]:
+            continue
+        orig = text
+        if 'class="header-actions">' in text and "nav-app-pill" not in text:
+            text = text.replace('class="header-actions">', 'class="header-actions">' + pill, 1)
+            if 'id="mobileNav"' in text:
+                text = re.sub(r'(<nav class="mobile-nav" id="mobileNav"[^>]*>)', r'\1<a href="/app/">Get the StayOdds app</a>', text, count=1)
+        missing = [(h, t) for h, t in foot_links if f'href="{h}"' not in text.split("<footer", 1)[-1]] if "<footer" in text else foot_links
+        if missing:
+            links = "".join(f'<a href="{h}">{t}</a>' for h, t in missing)
+            if '<div class="footer-links">' in text:
+                text = text.replace('<div class="footer-links">', '<div class="footer-links">' + links, 1)
+            elif "</footer>" in text:
+                text = text.replace("</footer>", f'<nav class="so-foot-app" aria-label="StayOdds">{links}</nav></footer>', 1)
+            else:
+                text = text.replace("</body>", f'<footer class="so-foot-min" style="padding:22px 16px 30px;border-top:1px solid #E6D6C5;font-size:14px">'
+                                    f'<nav class="so-foot-app" aria-label="StayOdds">{links}</nav></footer></body>', 1)
+        if text != orig:
+            if "so-app-pill-css" not in text and "</head>" in text:
+                text = text.replace("</head>", app_css + "</head>", 1)
+            page.write_text(text, encoding="utf-8")
 
     print(
         f"BUILT STAYODDS.COM BUNDLE -> {DIST}\n"

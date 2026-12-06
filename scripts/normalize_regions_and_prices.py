@@ -416,6 +416,14 @@ def main() -> None:
     if not args.prices_only:
         normalize_regions(sb_url, sb_key, props)
     if not args.regions_only and nuitee_key:
+        # hand corrections win (data/property-corrections.json): links found by match_liteapi_missing.py, and
+        # links set to null because they were another hotel
+        try:
+            corr = json.loads((Path(__file__).resolve().parent.parent / "data" / "property-corrections.json").read_text(encoding="utf-8"))
+        except Exception:
+            corr = {}
+        fix = {k: v["nuitee_hotel_id"] for k, v in (corr.get("properties") or {}).items() if "nuitee_hotel_id" in v}
+        props = [{**p, "nuitee_hotel_id": fix[p["id"]]} if p.get("id") in fix else p for p in props]
         sync_price_snapshots(props, nuitee_key)
 
 

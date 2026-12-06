@@ -1,0 +1,126 @@
+#!/usr/bin/env python3
+"""Link hotels that have no LiteAPI id yet (Dec 2026), using only LiteAPI's free /data/hotels search.
+
+Why: hotels without a LiteAPI id get no weekly price, so they drop out of the value-for-money charts and get no live
+rates. complete_hotels.py matches new hotels once with strict rules and gives up; this pass looks again, wider, and
+writes what it finds to data/property-corrections.json (properties.<id>.nuitee_hotel_id), which the site build, the
+app data and the weekly price check all read. Nothing is written to Supabase (standing hold).
+
+A link is accepted only when the LiteAPI record is clearly the same hotel:
+  * the words that set it apart from its brand-mates match (e.g. "roma" in "Bulgari Hotel Roma"), and
+  * its pin is within 1.5 km with a good name match, or within 5 km with a near-exact name (LiteAPI pins are rough).
+Everything else goes to data/liteapi-match-review.json with the best candidate, for a person to check.
+Hotels whose LiteAPI link was found to be wrong (set to null in the corrections, or in blockLiveRates) are skipped.
+"""
+from __future__ import annotations
+
+import json
+import os
+import re
+import sys
+import urllib.parse
+from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from complete_hotels import BRANDW, EXTRA_ISO, km, similarity, words  # noqa: E402
+from enrich_missing_hotels import COUNTRY_TO_ISO2, strip_accents  # noqa: E402
+from sync_250_hotels import nuitee_get  # noqa: E402
+
+ROOT = Path(__file__).resolve().parent.parent
+CORR = ROOT / "data" / "property-corrections.json"
+REVIEW = ROOT / "data" / "liteapi-match-review.json"
+
+
+def _num(x):
+    try:
+        return float(x)
+    except (TypeError, ValueError):
+        return None
+
+
+def candidates(h: dict, iso2: str, key: str) -> list[dict]:
+    out: list[dict] = []
+    lat, lng = _num(h.get("lat")), _num(h.get("lng"))
+    if lat is not None and lng is not None and (lat or lng):
+        qs = urllib.parse.urlencode({"latitude": lat, "longitude": lng, "radius": 6000, "limit": 300})
+        out += (nuitee_get(f"/v3.0/data/hotels?{qs}", key) or {}).get("data") or []
+    base = re.split(r"[,—–(]| - ", h["name"])[0].strip()
+    for q in dict.fromkeys(n for n in (h["name"], base, base.replace("Bulgari", "Bvlgari")) if len(n) >= 4):
+        params = {"hotelName": q, "limit": 30}
+        if iso2:
+            params["countryCode"] = iso2
+        out += (nuitee_get(f"/v3.0/data/hotels?{urllib.parse.urlencode(params)}", key) or {}).get("data") or []
+    seen, uniq = set(), []
+    for c in out:
+        cid = str(c.get("id") or "")
+        if cid and cid not in seen:
+            seen.add(cid)
+            uniq.append(c)
+    return uniq
+
+
+def judge(h: dict, iso2: str, key: str, used: set[str]) -> dict:
+    ours = words(h["name"])
+    city = words(h.get("city") or "")
+    core = ours - BRANDW - city
+    lat, lng = _num(h.get("lat")), _num(h.get("lng"))
+    best = None
+    for c in candidates(h, iso2, key):
+        cid = str(c.get("id"))
+        if cid in used:
+            continue
+        theirs = words(str(c.get("name") or ""))
+        s = similarity(ours, theirs)
+        d = None
+        clat, clng = _num(c.get("latitude")), _num(c.get("longitude"))
+        if lat is not None and lng is not None and clat is not None and clng is not None:
+            d = km(lat, lng, clat, clng)
+        core_ok = bool(core & theirs) if core else bool((ours & BRANDW) & theirs) and not ((theirs - BRANDW - city - words(str(c.get("city") or ""))) - ours)
+        ok = core_ok and d is not None and ((d <= 1.5 and s >= 0.5) or (d <= 5 and s >= 0.85))
+        if d is None and core_ok and s >= 0.85:
+            ccity = words(str(c.get("city") or "") + " " + str(c.get("address") or ""))
+            ok = bool(city and ccity and (city & ccity))
+        row = {"nuiteeId": cid, "name": c.get("name"), "km": round(d, 2) if d is not None else None, "score": round(s, 2),
+               "ok": ok}
+        rank = (ok, s, -(d if d is not None else 99))
+        if best is None or rank > best[0]:
+            best = (rank, row)
+    return best[1] if best else {}
+
+
+def main() -> int:
+    key = os.environ["NUITEE_API_KEY"]
+    hotels = json.loads((ROOT / "data" / "stayodds-directory.json").read_text(encoding="utf-8"))["hotels"]
+    corr = json.loads(CORR.read_text(encoding="utf-8"))
+    props = corr.setdefault("properties", {})
+    blocked = set((json.loads((ROOT / "data" / "live-rate-coverage.json").read_text(encoding="utf-8")).get("blockLiveRates") or {}))
+    wrong = {k for k, v in props.items() if "nuitee_hotel_id" in v and not v["nuitee_hotel_id"]}
+    used = {str(h["nuiteeHotelId"]) for h in hotels if h.get("nuiteeHotelId")}
+    todo = [h for h in hotels if not h.get("nuiteeHotelId") and h["id"] not in blocked and h["id"] not in wrong]
+    print(f"{len(todo)} hotels without a LiteAPI id")
+
+    def job(h):
+        cn = strip_accents(str(h.get("country") or "")).lower().strip()
+        return h, judge(h, COUNTRY_TO_ISO2.get(cn) or EXTRA_ISO.get(cn, ""), key, used)
+
+    with ThreadPoolExecutor(max_workers=6) as ex:
+        results = list(ex.map(job, todo))
+    linked, review = 0, {}
+    for h, m in results:
+        if m.get("ok") and m["nuiteeId"] not in used:
+            used.add(m["nuiteeId"])
+            props.setdefault(h["id"], {})["nuitee_hotel_id"] = m["nuiteeId"]
+            linked += 1
+            print(f"  linked {h['id']} -> {m['name']} ({m['km']} km, {m['score']})")
+        else:
+            review[h["id"]] = {"name": h["name"], "city": h.get("city"), "country": h.get("country"), "best": m or None}
+    CORR.write_text(json.dumps(corr, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    REVIEW.write_text(json.dumps({"note": "Hotels with no safe LiteAPI match: best candidate for a person to check",
+                                  "hotels": review}, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    print(f"Linked {linked}; {len(review)} left for review")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

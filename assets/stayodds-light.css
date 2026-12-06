@@ -46,6 +46,8 @@ html .so-band,html .brands-banner,html .brands-banner.so-band{
   border-bottom:1px solid var(--so-line)!important;border-top:0!important;border-radius:0!important
 }
 html .so-band::before{display:none!important}
+html .al-wrap > .so-band{padding:26px 28px 22px!important;border:1px solid var(--so-line)!important;border-radius:22px!important;margin-bottom:18px!important}
+@media (max-width:640px){html .al-wrap > .so-band{padding:20px 18px 16px!important;border-radius:18px!important}}
 html .so-band:not(.compare-mode-banner):not(.map-search-hero) *:not(a):not(button):not(input):not(select){color:var(--so-ink)!important}
 html .so-band:not(.compare-mode-banner):not(.map-search-hero) .al-eyebrow,html .so-band:not(.compare-mode-banner):not(.map-search-hero) .eyebrow{color:var(--so-deep)!important;letter-spacing:.12em!important;text-transform:uppercase!important;font-weight:800!important}
 html .so-band:not(.compare-mode-banner):not(.map-search-hero) p{color:var(--so-ink-2)!important}
