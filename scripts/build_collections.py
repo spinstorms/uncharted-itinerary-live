@@ -144,9 +144,27 @@ CSS = """
 THUMBS = {p.stem for p in (ROOT / "assets" / "thumbs").glob("*.webp")}
 
 
+_SHARP: dict[str, str] | None = None
+
+
+def _sharp(hid: str) -> str:
+    """A 1500px+ landscape photo from the hotel's own gallery, measured 6 Dec 2026 (data/collection-photos.json):
+    the big collection cards looked soft with the 800px card copies (Oliver)."""
+    global _SHARP
+    if _SHARP is None:
+        try:
+            _SHARP = json.loads((Path(__file__).resolve().parent.parent / "data" / "collection-photos.json").read_text(encoding="utf-8")).get("photos", {})
+        except (OSError, ValueError):
+            _SHARP = {}
+    return _SHARP.get(hid, "")
+
+
 def _imgs(h: dict[str, Any], photos: dict[str, list[str]]) -> list[str]:
-    """Best first: our own saved copy, then the hotel's gallery (remote), then its listed thumbnail."""
+    """Best first: a sharp gallery photo when we measured one, our own saved copy, then the hotel's gallery (remote),
+    then its listed thumbnail. Each later one is the fallback if a photo fails to load."""
     out: list[str] = []
+    if _sharp(h["id"]):
+        out.append(_sharp(h["id"]))
     if h.get("cardPhoto"):
         out.append("/" + h["cardPhoto"])
     if h["id"] in THUMBS:
