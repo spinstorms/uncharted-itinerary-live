@@ -28,6 +28,7 @@ import argparse
 import concurrent.futures
 import json
 import os
+import urllib.error
 import urllib.parse
 import urllib.request
 from datetime import date, datetime, timedelta, timezone
@@ -295,10 +296,28 @@ def fetch_liteapi_batch(hotel_ids: list[str], checkin: str, checkout: str, api_k
         method="POST",
     )
     out: dict[str, int] = {}
+    import time as _time
+    data = None
+    # LiteAPI answers 429 when called too fast: wait and try again (Dec 2026: 46 of 100 batches were lost this way)
+    for attempt in range(6):
+        try:
+            with urllib.request.urlopen(req, timeout=40) as resp:
+                data = json.loads(resp.read().decode("utf-8"))
+            break
+        except urllib.error.HTTPError as e:
+            if e.code in (429, 500, 502, 503, 504) and attempt < 5:
+                _time.sleep(3 * (attempt + 1))
+                continue
+            print(f"  Batch warning ({len(hotel_ids)} ids): {e}")
+            return out
+        except Exception as e:
+            if attempt < 5:
+                _time.sleep(3 * (attempt + 1))
+                continue
+            print(f"  Batch warning ({len(hotel_ids)} ids): {e}")
+            return out
     try:
-        with urllib.request.urlopen(req, timeout=25) as resp:
-            data = json.loads(resp.read().decode("utf-8"))
-        for row in data.get("data") or []:
+        for row in (data or {}).get("data") or []:
             hid = str(row.get("hotelId") or "")
             if not hid:
                 continue
@@ -350,12 +369,13 @@ def sync_price_snapshots(props: list[dict[str, Any]], nuitee_key: str) -> None:
     for days in (30, 60, 120):
         w_ci = (date.today() + timedelta(days=days)).isoformat()
         w_co = (date.today() + timedelta(days=days + 2)).isoformat()
-        with concurrent.futures.ThreadPoolExecutor(max_workers=4) as ex:
+        with concurrent.futures.ThreadPoolExecutor(max_workers=2) as ex:
             futs = [ex.submit(fetch_liteapi_batch, b, w_ci, w_co, nuitee_key) for b in batches]
             for f in concurrent.futures.as_completed(futs):
                 for k, v in f.result().items():
                     samples.setdefault(k, []).append(v)
-    nid_rates: dict[str, int] = {k: int(round(_st.median(v) / 5.0) * 5) for k, v in samples.items() if len(v) >= 2}
+    # middle of the dates that had a room; a hotel with a room on only one date still gets that date's price
+    nid_rates: dict[str, int] = {k: int(round(_st.median(v) / 5.0) * 5) for k, v in samples.items() if v}
 
     # Retry misses once with a 75-day window (catches seasonal closures / sold-out weekends)
     misses = [nid for nid in unique_nids if nid not in nid_rates]
@@ -364,7 +384,7 @@ def sync_price_snapshots(props: list[dict[str, Any]], nuitee_key: str) -> None:
         co2 = (date.today() + timedelta(days=77)).isoformat()
         retry_batches = [misses[i : i + 35] for i in range(0, len(misses), 35)]
         print(f"Retrying {len(misses)} seasonal/unavailable hotels on secondary window ({ci2} -> {co2})...")
-        with concurrent.futures.ThreadPoolExecutor(max_workers=4) as ex:
+        with concurrent.futures.ThreadPoolExecutor(max_workers=2) as ex:
             futs = [ex.submit(fetch_liteapi_batch, b, ci2, co2, nuitee_key) for b in retry_batches]
             for f in concurrent.futures.as_completed(futs):
                 for k, v in f.result().items():
@@ -378,7 +398,7 @@ def sync_price_snapshots(props: list[dict[str, Any]], nuitee_key: str) -> None:
                 "nightlyGbp": rate_gbp,
                 "label": f"From £{rate_gbp:,}/nt",
                 "currency": "GBP",
-                "source": "LiteAPI indicative price (middle of 3 sample dates)",
+                "source": "LiteAPI indicative price (middle of the sample dates with a room)",
                 "sampleCheckin": ci,
                 "checkedAt": now_iso[:10],
             }
