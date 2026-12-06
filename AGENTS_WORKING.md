@@ -18,13 +18,12 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
   same files as the walker/logos line had (`data/brand-logos.json`, `assets/brand-logos/`, `data/hotel-logos*.json`, `assets/hotel-logos/`,
   `data/hotel-sites-found.json`, `data/logo-downloads.json`, `data/hotel-logo-run.json`, logo scripts/workflows; stayscore-app logo files),
   plus `scripts/apply_corrections.py` and `delete`/`property_facts` entries in `data/property-corrections.json`; Supabase queue flush.
-- 2026-12-06 17:40 · cloud chat "insights/prices" · prices: `scripts/normalize_regions_and_prices.py`, `data/price-snapshots.json`,
-  LiteAPI links in `data/property-corrections.json` (`nuitee_hotel_id` only), `scripts/match_liteapi_missing.py`, Booking.com price
-  checks for hotels LiteAPI doesn't list (`data/booking-prices.json`, new).
 
 ## Requests
+- from "insights/prices" (23:10): whoever flushes Supabase next, run sync-free-data-to-supabase.yml first so the LiteAPI links added at 17:35 (`nuitee_hotel_id` in property-corrections.json, ~146 hotels) are queued too; the re-queued Flip-Flop editorial rows (one row per write) are already in data/supabase-queue/.
 
 ## Done today (6 Dec)
+- cloud chat "insights/prices": prices (rate-limit retries, summer dates, 194 new LiteAPI links), uncharteditinerary.com home page, guide photos/maps, flight guides, Aluka Bingin review. Booking.com prices for unlisted hotels not started (waiting on Oliver).
 - cloud chat "flip-flop data run": 175 new Flip-Flop hotels got Tripadvisor/Google/booking-site ratings (browser run); W Bogota + Royal Victoria pins fixed; queue flushed 18:20.
 - cloud chat "translations": site + apps translated in all 11 languages (only names and guests' own words stay English); 15-min check-ins stopped; morning check booked 7 Dec 09:00.
 - cloud chat "insights/prices": uncharteditinerary.com home page now leads with intro, written reviews and guides (AdSense thin-content fix).
