@@ -976,3 +976,68 @@ Left (in this order, after Oliver approves the one Supabase send):
 - 6 Dec 19:00: written review for **Aluka Bingin** (newest video, Zn7Ge20SNsI, 4 Dec) published at /reviews/aluka-bingin/, written from the video's English transcript (taken from YouTube's transcript panel in the browser) and Oliver's scores already in data/pending-reviews.json; it's a hotel review (villa stay + Klive Beach Club day trip), so it sits under reviews, not guides. It now leads the home page's latest reviews and the video card links to it.
 - 6 Dec 19:10: written reviews can now carry a places map too (frontmatter `places:` in reviews/posts/*.md, rendered by build_guides.places_map). Aluka Bingin has one: the villas, Artisan, Bambu, Dang!, Arabica, Bingin Beach, Single Fin, Klive, Sundays and Karma (pins approximate).
 - 18:37: 15-minute translation check-ins stopped (Oliver). One check booked for 7 Dec 09:00 (this chat) to translate whatever the 175 new Flip-Flop hotels and other sessions add overnight; the free translate run follows at 09:23. Translation claim released in AGENTS_WORKING.md.
+
+### 6 Dec 2026 (18:00–19:00): Walker Hotel Index update + "no missing logos" (cloud agent "walker/logos")
+Walker Hotel Index (https://ryanwalkert5.com/, read 6 Dec 17:40, 42 hotels):
+1. New: One&Only Moonlight Basin 42.5/50 (Ambiance 9, Room 8.5, Dining 7.5, Service 9, It-Factor 8.5), video hL1LLZ2Z-as.
+   editorial_ratings row added to data/editorial-manual.json, youtube_reviews row (Recommended) to data/creator-videos.json;
+   both writes are in data/supabase-queue/20261206T174009-walker-moonlight-905.jsonl (sent with the coordinator's flush).
+2. The other 41 rows were re-checked against his site (total, all five sub-scores, video id): all match, nothing changed.
+   Rosewood Villa Magna has no video on his index (none added).
+3. His channel (@ryanwalkerT5): new video not on the index = Four Seasons Bangkok (W1DwuDkGBMo, "What Bangkok's Highest
+   Rated Hotel is Really Like") -> youtube_reviews row for four-seasons-bangkok, sentiment Review (queued, same file).
+   "What The Five Most Iconic GTA 6 Hotels Are Actually Like" (f8ghByth4Zc, Miami) names no hotels in its title or
+   description, so it was not attached to any hotel.
+4. FOUND WRONG VIDEO ROWS (need Oliver's OK to delete, so left alone): Ryan's Four Seasons Lana'i video K6uhrj-kSJI is also
+   attached as "Review" to 7 other Four Seasons hotels (baku, macao, amman, austin, megeve, casablanca, tunis), and
+   rock-house-turks-caicos has "Rock House Negril Jamaica Review" (TVkRJBZ_qj4, Roaming Walkers) - a different hotel.
+   To remove: add them to property-corrections.json "delete" (table youtube_reviews, property_id, source_url) once he says yes.
+
+Logos (Oliver: "I don't want any missing logos"):
+1. Brand aliases (logo lookup only, charts unchanged): build_insights.LOGO_ALIAS + RAW_BRAND ("Belmond / LVMH" -> Belmond,
+   so Caruso is Belmond; "Aman / Janu" -> Janu; "Design Hotels / Marriott" -> Design Hotels). brand_logo() is used by
+   /insights/, and brand_logo_map.logo_for_hotel() (hotel pages) now falls back to it and takes the hotel id.
+2. Per-hotel logos: data/hotel-logos.json + assets/hotel-logos/<id>.png. build_insights.logo_for(h) = hotel's own logo,
+   else brand logo. Hotel pages use it too (build_stayodds_site.py).
+3. Downloads run on GitHub (the cloud shell can't reach most sites): data/logo-downloads.json lists each logo's source
+   (page + image URLs; "auto:<site>" = find it on the site; "page-svg:<url>#<marker>" = inline SVG; "file:" = repo file);
+   scripts/fetch_listed_logos.py + .github/workflows/fetch-listed-logos.yml (runs on push of that file) save them,
+   fill data/brand-logos.json / data/hotel-logos.json and write data/logo-downloads-report.json. White logos are drawn
+   dark; SVGs go through cairosvg; blocked hosts fall back to the Internet Archive copy. A few hosts block GitHub's
+   runners entirely; those 4 (Serras, Supetar, The Prospect, Desert Rock) were downloaded in the cloud session instead.
+4. 53 brand logos added (Grand Hyatt, Hyatt Place, Novotel, Hyatt Ziva/Zilara, Hilton Garden Inn, Pullman, ibis Styles,
+   Curio, Holiday Inn (+Express), Hyatt House, Elewana, Ikos, MGallery, Centara, Four Points, JdV, Mercure, The Standard,
+   voco, Moxy, Wilderness, Karisma, Martinhal, Janu, AC Hotels, AYANA, Angsana, Avani, Caption, DoubleTree, Fiesta
+   Americana, Lindner, Mövenpick, NH Collection, Ramada, Renaissance, Residence Inn, Staybridge, Sudamala, TRS, The
+   Hoxton, Thon, TownePlace, YOTEL, Unbound, Kayumanis, Fusion, Sani, Fairfield, Aloft, Club Med). Every brand string in
+   the directory now resolves to a logo.
+5. Ryan Walker's index logos used as hotel logos where StayOdds only had a group/collection logo: SIGNIEL (Seoul + Busan),
+   The Upper House, Hotel Wailea, Giraffe Manor, The Cosmopolitan, The Stanley, Mandarin Oriental Ritz Madrid.
+6. /insights/: every hotel the page names (209) now has a logo (was 105 missing); all brand charts have logos.
+   The brand tab rings guessed the file from the key, so The Oberoi, Taj, Sandals, LXR and Barceló showed initials (the
+   "Oberoi missing" Oliver saw); stayodds-insights-brands.js (v=12) now uses the logo the build names in index.json.
+   All 113 hotel logos were checked by eye on contact sheets. Weaker ones to replace when a better file turns up:
+   akademie-street (JPG with photo backdrop), beyond-by-geisel (Geisel group "G" icon), aluka-bingin (site favicon "a"),
+   legacy-yen-tu-mgallery (MGallery tile, small), supetar (Adriatic Luxury Hotels group logo), the-prospect-hollywood
+   (palm mark only), aria-sky-suites / serras / desert-rock / eq / silvan / hazelton / eclat (copies found via Bing Images,
+   not the hotel's own server), Caption by Hyatt (seeklogo copy; Business Wire blocks downloads), Fairfield (older
+   "Inn & Suites" logo on Commons).
+7. Rest of the independents (~2,300): scripts/find_hotel_logos.py + find-hotel-logos.yml (started 18:35 by a push of
+   data/hotel-logo-run.json; chunks of 150, commits after each). It finds the official site from a search page (Bing,
+   then DuckDuckGo), requires a distinctive word of the hotel's name in the site's own domain, takes the site's logo, and
+   rejects photo-like images. Found logos are marked "auto": true in data/hotel-logos.json; misses go to
+   data/hotel-logos-todo.json with the reason. LEFT: look through the auto logos (contact sheet: render assets/hotel-logos
+   on white), fix wrong ones by listing a better source in data/logo-downloads.json with "redo": true, and work through
+   hotel-logos-todo.json by hand (Bing Images "<hotel> logo" usually finds the hotel's own file).
+8. App (spinstorms/stayscore-app): code is written but NOT pushed (this session isn't authorised for that repo).
+   Commit e03d780 on local branch logos-tmp in /tmp/stayscore-app; code-only patch /home/claude/app-logos-code.patch.
+   It adds scripts/sync-logos-from-site.py (copies new brand logos + all hotel logos from this repo into the app's
+   assets and rewrites BRAND_LOGO_ASSETS / new HOTEL_LOGO_ASSETS in lib/bundledMedia.ts), brandLogoSource(brand, hotelId)
+   (hotel's own logo first) used by BrandPlate (new hotelId prop; NearbyTopCard, CollectionsRow, PriceDropCard, WideHome,
+   TripHome pass it), LogoPinIcons and TripRouteMap.native; BRAND_ALIASES now point Grand Hyatt / Hyatt Place / Ziva /
+   Zilara / Unbound / Moxy / Aloft / Hilton Garden Inn / Curio / Fairfield at their own logos instead of the group's;
+   Insights brand rings use index.json's logo. All JS-only, so it ships as an OTA (append to ota.txt on
+   app-duo-foldables-and-website-parity; the OTA workflow runs tsc first). Re-run sync-logos-from-site.py after the
+   bulk run so the app bundles the new hotel logos (~10 KB each; 113 now = 1.4 MB). Widgets pick up new brand logos at
+   the next native build automatically (plugins/withStayOddsExtensions.js copies assets/brand-logos); hotel logos in
+   widgets would need widgetLogoKey to take the hotel id (next-build item, not written).
