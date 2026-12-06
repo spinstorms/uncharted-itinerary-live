@@ -117,8 +117,8 @@ def places_map(places: list, slug: str) -> str:
     data = json.dumps(pts, ensure_ascii=False)
     return f"""
       <section class="rev-card">
-        <h2 style="margin:0 0 10px;font-size:20px;">Map of the places in this guide</h2>
-        <div id="{mid}" style="height:380px;border-radius:16px;overflow:hidden;background:#dfe9f0" role="img" aria-label="Map of the places in this guide"></div>
+        <h2 style="margin:0 0 10px;font-size:20px;">Map of the places we went</h2>
+        <div id="{mid}" style="height:380px;border-radius:16px;overflow:hidden;background:#dfe9f0" role="img" aria-label="Map of the places we went"></div>
         <ol style="margin:12px 0 0;padding-left:22px;color:#334155;font-size:14.5px;line-height:1.7;columns:2 240px;column-gap:28px">{items}</ol>
         <p class="rev-credit">Pins show roughly where each place is. Map: &copy; OpenStreetMap contributors, &copy; CARTO.</p>
       </section>
