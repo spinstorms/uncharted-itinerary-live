@@ -293,7 +293,17 @@ def _sb_fingerprint(sb_url: str, key: str, table: str) -> str | None:
         return None
 
 
+_APP_TABLES: dict[str, list[dict[str, Any]]] = {}  # whole tables read this run, published for the apps (data/app-tables.json)
+
+
 def sb_get_all(sb_url: str, key: str, table: str, select: str = "*") -> list[dict[str, Any]]:
+    rows = _sb_get_all_cached(sb_url, key, table, select)
+    if select == "*":
+        _APP_TABLES[table] = rows
+    return rows
+
+
+def _sb_get_all_cached(sb_url: str, key: str, table: str, select: str = "*") -> list[dict[str, Any]]:
     """Whole table. With SB_CACHE_DIR set (CI), a table is only downloaded again when it changed, so repeated
     site builds don't use Supabase's free 5 GB egress (Dec 2026: 34 builds a day pulled everything each time)."""
     cache_dir = os.environ.get("SB_CACHE_DIR") or (".sb-cache" if os.environ.get("GITHUB_ACTIONS") else None)
@@ -3612,6 +3622,15 @@ def main() -> None:
     _sig = _hl.sha1(json.dumps([[h.get("id"), h.get("lat"), h.get("lng"), h.get("thumbnail"), h.get("overall"), h.get("scores"),
                                  h.get("name"), h.get("visitedByUs")] for h in directory], sort_keys=True, default=str).encode()).hexdigest()[:16]
     (ROOT / "data" / "data-version.json").write_text(json.dumps({"v": _sig, "at": now_iso}), encoding="utf-8")
+    # Oliver 6 Dec 2026: the apps read these tables from the website (GitHub Pages, free) instead of Supabase,
+    # so app use costs no Supabase egress. Same rows the app used to fetch itself; only rewritten when they change.
+    _need = ("properties", "property_facts", "first_hand_reviews", "licensed_guest_scores", "official_awards",
+             "editorial_ratings", "youtube_reviews", "booking_links")
+    if all(t in _APP_TABLES for t in _need):
+        _blob = json.dumps({t: _APP_TABLES[t] for t in _need}, separators=(",", ":"), ensure_ascii=False, sort_keys=True)
+        _ap = ROOT / "data" / "app-tables.json"
+        if not _ap.exists() or _ap.read_text(encoding="utf-8") != _blob:
+            _ap.write_text(_blob, encoding="utf-8")
     out_json = ROOT / "data" / "stayodds-directory.json"
     out_json.write_text(
         json.dumps(
