@@ -50,12 +50,17 @@ jobs:
           SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
         run: python3 scripts/apply_pending_reviews.py || true
 
+      - name: Home page written content (reviews, guides, intro) and newest video cards (free)
+        run: |
+          python3 scripts/prerender_hub_home.py || true
+          python3 scripts/build_home_content.py || true
+
       - name: Commit updated feed data if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          if ! git diff --quiet data/ sitemap.xml; then
-            git add data/videos.json data/affiliates.json data/hotels.json data/pending-reviews.json sitemap.xml
+          if ! git diff --quiet data/ sitemap.xml index.html; then
+            git add data/videos.json data/affiliates.json data/hotels.json data/pending-reviews.json sitemap.xml index.html
             git commit -m "chore: auto-sync YouTube videos, hotel map & affiliates"
             git pull --rebase -X ours origin main
             git push origin main

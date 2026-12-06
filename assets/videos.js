@@ -141,6 +141,7 @@ function renderFeatured(video) {
           <button class="btn btn-dark" id="featuredDetailsBtn">
             Full Notes &amp; Chapters (${(video.chapters || []).length})
           </button>
+          ${reviewSlug(video.id) ? `<a class="btn btn-primary" href="/reviews/${escapeHtml(reviewSlug(video.id))}/">Read the written review &rarr;</a>` : ""}
           ${
             hotel
               ? `<a class="btn btn-primary" href="./stayodds/${encodeURIComponent(hotel.id)}/">Full Scorecard &rarr;</a>
@@ -214,6 +215,11 @@ function getFilteredVideos() {
   });
 }
 
+// YouTube id -> written review slug, written into index.html by scripts/build_home_content.py
+function reviewSlug(id) {
+  return (window.__VIDEO_REVIEWS || {})[id] || "";
+}
+
 function renderVideoGrid() {
   const grid = qs("#videoGrid");
   if (!grid) return;
@@ -266,6 +272,7 @@ function renderVideoGrid() {
               </button>
               <span class="card-submeta">${chapterCount ? `${chapterCount} chapters` : "Full tour"}</span>
             </div>
+            ${reviewSlug(v.id) ? `<a class="card-review-link" href="/reviews/${escapeHtml(reviewSlug(v.id))}/">Read the written review &rarr;</a>` : ""}
           </div>
         </article>
       `;

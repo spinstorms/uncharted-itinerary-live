@@ -24,7 +24,10 @@ def summary_text(v: dict, limit: int) -> str:
         s = s.get("tldr") or s.get("summary") or ""
     s = str(s or v.get("description") or "").strip()
     if len(s) > limit:
-        s = s[:limit].rsplit(" ", 1)[0].rstrip(",;:-") + "…"
+        # end on a whole sentence rather than "…" (AdSense reviewers read cut-off text as thin content)
+        cut = max(s.rfind(". ", 0, limit), s.rfind("! ", 0, limit), s.rfind("? ", 0, limit))
+        if cut > 60:
+            s = s[: cut + 1]
     return s
 
 
@@ -47,8 +50,21 @@ def build_static_featured(videos: list[dict]) -> str:
     )
 
 
+def _review_by_video() -> dict[str, str]:
+    """YouTube id -> written review slug (reviews/posts/*.md frontmatter)."""
+    out: dict[str, str] = {}
+    for md in (ROOT / "reviews" / "posts").glob("*.md"):
+        t = md.read_text(encoding="utf-8")
+        y = re.search(r'^youtube_video_id:\s*"?([^"\n]+)"?', t, re.M)
+        sl = re.search(r'^slug:\s*"?([^"\n]+)"?', t, re.M)
+        if y and sl and (ROOT / "reviews" / sl.group(1).strip() / "index.html").exists():
+            out[y.group(1).strip()] = sl.group(1).strip()
+    return out
+
+
 def build_static_grid(videos: list[dict], hotels: list[dict]) -> str:
     cards: list[str] = []
+    rv = _review_by_video()
     # 1. Latest YouTube episodes (static crawlable cards replaced cleanly when videos.js hydrates)
     for v in videos[1:13]:
         vid = html.escape(str(v.get("id") or ""))
@@ -62,7 +78,9 @@ def build_static_grid(videos: list[dict], hotels: list[dict]) -> str:
             f'<span class="video-cat">{cat}</span>'
             f'<h3 style="margin:6px 0 8px;font-size:16px;"><a href="https://www.youtube.com/watch?v={vid}" target="_blank" rel="noopener noreferrer">{title}</a></h3>'
             f'<p style="margin:0;font-size:13.5px;line-height:1.58;color:#475569;">{desc}</p>'
-            f"</article>"
+            + (f'<p style="margin:10px 0 0;font-size:13.5px;font-weight:700;"><a href="/reviews/{html.escape(rv[v.get("id")])}/">Read the written review &rarr;</a></p>'
+               if v.get("id") in rv else "")
+            + "</article>"
         )
     return "\n".join(cards)
 
@@ -125,14 +143,14 @@ def main() -> None:
 
     # 3. Insert or refresh persistent static editorial summary right before </main>
     ed_block = build_editorial_section(hotels)
-    if "<!-- SSR_EDITORIAL_START -->" in doc:
+    if False and "<!-- SSR_EDITORIAL_START -->" in doc:
         doc = re.sub(
             r"<!-- SSR_EDITORIAL_START -->[\s\S]*?<!-- SSR_EDITORIAL_END -->",
             ed_block,
             doc,
             count=1,
         )
-    else:
+    elif False:
         doc = doc.replace("</main>", f"\n    {ed_block}\n  </main>", 1)
 
     # 4. Ensure footer links to /reviews/ and /terms/

@@ -13,8 +13,6 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 6. Lines older than 12 hours with no commit from that session can be treated as finished.
 
 ## Now
-- 2026-12-06 18:05 · cloud chat "insights/prices" · uncharteditinerary.com HOME PAGE for AdSense: `index.html`, new `scripts/build_home_content.py`,
-  `scripts/prerender_hub_home.py`, `assets/videos.js` (review link on cards), `.github/workflows/sync-and-deploy.yml` (one extra step).
 - 2026-12-06 17:57 · cloud chat "translations" (15-min check-ins) · `data/i18n-batches/`, `data/i18n-manual/`, `scripts/translate_site.py`,
   `scripts/i18n_manual.py`, `assets/stayodds-i18n.js`; stayscore-app `lib/i18n-dict.json`, `lib/i18n.ts`.
 - 2026-12-06 17:50 · cloud agent "walker/logos" · Walker Hotel Index rows (done), brand logo aliases + new logos:
@@ -27,6 +25,7 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 ## Requests
 
 ## Done today (6 Dec)
+- cloud chat "insights/prices": uncharteditinerary.com home page now leads with intro, written reviews and guides (AdSense thin-content fix).
 - cloud chat "insights/prices": insights brand logos + priced counts; website guest-ratings design E; press band; guide nav;
   "Get the app" header pill and footer links on every page; Northern Lights / Christmas markets / Winter sun collections;
   Supabase queue sent (368 of 369; the failed batch re-queued row by row, its redacted Google Maps link fixed).

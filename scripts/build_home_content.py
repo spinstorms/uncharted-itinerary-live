@@ -1,0 +1,256 @@
+#!/usr/bin/env python3
+"""uncharteditinerary.com home page: our own written content first (Dec 2026, AdSense "thin content" fix).
+
+Writes three blocks into index.html between markers, as plain HTML that is there before any script runs:
+
+  <!-- HOME_INTRO_START -->   who we are and how we score (fixed text, below)
+  <!-- HOME_REVIEWS_START --> the newest written hotel reviews: photo, score, 3-4 full sentences of the review's
+                              own Quick Verdict, "Read the full review", then "See all written reviews"
+  <!-- HOME_GUIDES_START -->  every travel guide: title and its opening paragraph in full, with a link
+
+Nothing here is new writing except the intro: verdicts and guide openings are copied from reviews/posts/*.md and
+guides/posts/*.md. Scores are the same average shown on /reviews/ (from data/stayodds-visited.json).
+It also writes window.__VIDEO_REVIEWS (YouTube id -> review slug) so assets/videos.js can link video cards to
+their written review. Run after build_reviews.py / build_guides.py; sync-and-deploy.yml runs it on every sync.
+"""
+from __future__ import annotations
+
+import html
+import json
+import re
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "scripts"))
+from build_reviews import parse_frontmatter  # noqa: E402
+
+INDEX = ROOT / "index.html"
+N_REVIEWS = 6
+
+INTRO = (
+    "The Uncharted Itinerary is Oliver and Novi, two travellers based in the UK who review luxury hotels "
+    "independently. We pay for our own stays, film them, and write up what each one was really like. "
+    "Every hotel is scored in six categories: Value, Room, Facilities, Resort Feel, Food, and Service &amp; "
+    "Communication. Those scores also feed StayOdds, our hotel comparison site, and the "
+    '<a href="https://stayodds.com/methodology/">StayOdds methodology page</a> explains how they are worked out.'
+)
+
+CSS = """<style id="home-content-css">
+.hc-sec{padding:30px 0 8px}
+.hc-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap;margin:0 0 18px}
+.hc-head h2{margin:0;font-size:clamp(22px,3vw,30px);letter-spacing:-.015em;line-height:1.15}
+.hc-head p{margin:6px 0 0;color:var(--ink-secondary,#4a4844);font-size:15px;line-height:1.6;max-width:680px}
+.hc-all{font-weight:700;color:#c2410c;text-decoration:none;white-space:nowrap}
+.hc-all:hover{text-decoration:underline}
+.hc-reviews{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:20px}
+.hc-rev{display:flex;flex-direction:column;background:#fff;border:1px solid #ece0d3;border-radius:20px;overflow:hidden;box-shadow:0 8px 22px rgba(31,26,22,.06)}
+.hc-rev .ph{position:relative;aspect-ratio:16/9;background:#eadfd3}
+.hc-rev .ph img{width:100%;height:100%;object-fit:cover;display:block}
+.hc-rev .sc{position:absolute;right:12px;top:12px;background:#fff;color:#c2410c;font-weight:800;font-size:15px;border-radius:999px;padding:5px 12px;box-shadow:0 4px 12px rgba(0,0,0,.15)}
+.hc-rev .tx{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.hc-rev .where{font-size:12.5px;font-weight:700;color:#e8501a;text-transform:uppercase;letter-spacing:.05em}
+.hc-rev h3{margin:0;font-size:19px;line-height:1.25}
+.hc-rev h3 a{color:inherit;text-decoration:none}
+.hc-rev p{margin:0;font-size:15px;line-height:1.65;color:#3d3833}
+.hc-rev .go{margin-top:auto;padding-top:6px;font-weight:700;color:#c2410c;text-decoration:none}
+.hc-rev .go:hover{text-decoration:underline}
+.hc-guides{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:18px}
+.hc-guide{background:#FAF6F0;border:1px solid #E7DDD0;border-radius:18px;padding:18px 20px;display:flex;flex-direction:column;gap:8px}
+.hc-guide .k{font-size:12px;font-weight:700;color:#c2410c;text-transform:uppercase;letter-spacing:.05em}
+.hc-guide h3{margin:0;font-size:17.5px;line-height:1.3}
+.hc-guide h3 a{color:inherit;text-decoration:none}
+.hc-guide p{margin:0;font-size:15px;line-height:1.65;color:#3d3833}
+.hc-guide .go{margin-top:auto;font-weight:700;color:#c2410c;text-decoration:none}
+.hc-watch{padding:34px 0 0}
+.card-review-link{display:inline-block;margin-top:10px;font-weight:700;font-size:13.5px;color:#c2410c;text-decoration:none}
+.card-review-link:hover{text-decoration:underline}
+.hc-rev .vid{font-size:13.5px;font-weight:600;color:#5b524a;text-decoration:none}
+.page-intro .page-lead a{color:inherit;text-decoration:underline;text-underline-offset:3px;font-weight:600}
+@media (max-width:640px){.hc-reviews,.hc-guides{grid-template-columns:1fr}.hc-sec{padding:22px 0 4px}.page-intro .hero-emblem{display:none}.page-intro .page-title{font-size:30px;line-height:1.1}.page-intro .page-lead{font-size:14.5px;line-height:1.55}.hc-head p{font-size:14px}}
+</style>"""
+
+
+def _plain(md: str) -> str:
+    s = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", md)
+    s = re.sub(r"\*\*|__|\*|`", "", s)
+    return re.sub(r"\s+", " ", s).strip()
+
+
+def _paragraphs(body: str, heading: str = "Quick Verdict") -> list[str]:
+    m = re.search(rf"^##\s+{re.escape(heading)}\s*$([\s\S]*?)(?=^##\s|\Z)", body, re.M)
+    block = m.group(1) if m else body
+    paras = [p.strip() for p in re.split(r"\n\s*\n", block) if p.strip()]
+    return [_plain(p) for p in paras if not p.lstrip().startswith(("#", "-", "*", "|", ">", "!"))]
+
+
+_SENT = re.compile(r"(?<=[.!?])[\"”’)]?\s+(?=[A-Z0-9\"“‘(£€$])")
+
+
+def _sentences(text: str) -> list[str]:
+    return [s.strip() for s in _SENT.split(text) if s.strip()]
+
+
+def verdict(body: str, lo: int = 3, hi: int = 4) -> str:
+    """Three or four whole sentences from the review's Quick Verdict, never cut mid-sentence."""
+    out: list[str] = []
+    for p in _paragraphs(body):
+        for s in _sentences(p):
+            out.append(s)
+            if len(out) >= hi:
+                break
+        if len(out) >= lo:
+            break
+    return " ".join(out[:hi])
+
+
+def _score(stayodds_slug: str) -> float | None:
+    try:
+        for h in json.loads((ROOT / "data" / "stayodds-visited.json").read_text(encoding="utf-8"))["hotels"]:
+            if h.get("id") == stayodds_slug:
+                vals = [float(h["scores"][k]) for k in ("value", "rooms", "grounds", "food", "service")
+                        if (h.get("scores") or {}).get(k) is not None]
+                return round(sum(vals) / len(vals), 1) if vals else None
+    except Exception:  # noqa: BLE001
+        return None
+    return None
+
+
+def _photo(slug: str) -> str:
+    try:
+        for h in json.loads((ROOT / "data" / "stayodds-index.json").read_text(encoding="utf-8"))["hotels"]:
+            if h.get("id") == slug:
+                t = h.get("cardPhoto") or h.get("thumbnail") or ""
+                if t and "placeholder" not in t:
+                    return t if t.startswith("http") else "/" + t.lstrip("/")
+    except Exception:  # noqa: BLE001
+        pass
+    return ""
+
+
+def _video_dates() -> dict[str, str]:
+    try:
+        d = json.loads((ROOT / "data" / "videos.json").read_text(encoding="utf-8"))
+        vids = d.get("videos", d) if isinstance(d, dict) else d
+        return {str(v.get("id")): str(v.get("publishedDate") or v.get("publishedAt") or "")[:10] for v in vids}
+    except Exception:  # noqa: BLE001
+        return {}
+
+
+def reviews() -> tuple[list[dict], dict[str, str]]:
+    rows, by_video = [], {}
+    vdates = _video_dates()
+    for md in sorted((ROOT / "reviews" / "posts").glob("*.md")):
+        raw = md.read_text(encoding="utf-8")
+        if "[CONFIRM" in raw:
+            continue
+        fm, body = parse_frontmatter(raw)
+        slug = str(fm.get("slug") or md.stem).strip()
+        if not (ROOT / "reviews" / slug / "index.html").exists():
+            continue
+        so = str(fm.get("stayodds_slug") or slug).strip()
+        yt = str(fm.get("youtube_video_id") or "").strip()
+        if yt:
+            by_video[yt] = slug
+        rows.append({"slug": slug, "name": str(fm.get("hotel_name") or slug), "where": str(fm.get("destination") or ""),
+                     "date": str(fm.get("published_date") or ""), "updated": str(fm.get("updated_date") or ""),
+                     "stay": vdates.get(yt, ""),
+                     "score": _score(so), "photo": _photo(so), "verdict": verdict(body), "yt": yt})
+    # newest first: when the review was published, then when the stay's video came out (most reviews were
+    # published together on 2 Dec 2026, so the video date is what tells them apart)
+    rows.sort(key=lambda r: (r["date"], r["stay"], r["name"]), reverse=True)
+    return rows, by_video
+
+
+def guides() -> list[dict]:
+    rows = []
+    for md in sorted((ROOT / "guides" / "posts").glob("*.md")):
+        fm, body = parse_frontmatter(md.read_text(encoding="utf-8"))
+        slug = str(fm.get("slug") or md.stem).strip()
+        if not (ROOT / "guides" / slug / "index.html").exists():
+            continue
+        paras = _paragraphs(body)
+        rows.append({"slug": slug, "title": str(fm.get("title") or slug), "kicker": str(fm.get("kicker") or "Travel guide"),
+                     "date": str(fm.get("published_date") or ""), "opening": paras[0] if paras else str(fm.get("summary") or "")})
+    rows.sort(key=lambda r: (r["date"], r["title"]), reverse=True)
+    return rows
+
+
+def esc(s: str) -> str:
+    return html.escape(s, quote=True)
+
+
+def intro_html() -> str:
+    return (
+        '<h1 class="page-title">Independent luxury hotel reviews</h1>\n'
+        f'          <p class="page-lead">{INTRO}</p>'
+    )
+
+
+def reviews_html(rows: list[dict], total: int) -> str:
+    cards = []
+    for r in rows[:N_REVIEWS]:
+        url = f"/reviews/{esc(r['slug'])}/"
+        img = (f'<img src="{esc(r["photo"])}" alt="{esc(r["name"])}" width="640" height="360" loading="lazy" decoding="async">'
+               if r["photo"] else "")
+        sc = f'<span class="sc">{r["score"]:g} / 5</span>' if r["score"] is not None else ""
+        vid = (f' <a class="vid" href="https://www.youtube.com/watch?v={esc(r["yt"])}" target="_blank" rel="noopener noreferrer">'
+               "Watch the stay on YouTube &nearr;</a>") if r["yt"] else ""
+        cards.append(
+            f'<article class="hc-rev"><a class="ph" href="{url}" tabindex="-1" aria-hidden="true">{img}{sc}</a>'
+            f'<div class="tx"><span class="where">{esc(r["where"])}</span>'
+            f'<h3><a href="{url}">{esc(r["name"])}</a></h3>'
+            f'<p>{esc(r["verdict"])}</p>'
+            f'<a class="go" href="{url}">Read the full review &rarr;</a>{vid}</div></article>'
+        )
+    return (
+        '<section class="hc-sec" id="written-reviews" aria-labelledby="hc-rev-h"><div class="container">'
+        '<div class="hc-head"><div><h2 id="hc-rev-h">Our latest hotel reviews</h2>'
+        "<p>Written up from our own stays, with the score we gave each hotel out of five.</p></div>"
+        f'<a class="hc-all" href="/reviews/">See all {total} written reviews &rarr;</a></div>'
+        f'<div class="hc-reviews">{"".join(cards)}</div></div></section>'
+    )
+
+
+def guides_html(rows: list[dict]) -> str:
+    items = [
+        f'<article class="hc-guide"><span class="k">{esc(g["kicker"])}</span>'
+        f'<h3><a href="/guides/{esc(g["slug"])}/">{esc(g["title"])}</a></h3>'
+        f'<p>{esc(g["opening"])}</p>'
+        f'<a class="go" href="/guides/{esc(g["slug"])}/">Read the guide &rarr;</a></article>'
+        for g in rows
+    ]
+    return (
+        '<section class="hc-sec" id="travel-guides" aria-labelledby="hc-guide-h"><div class="container">'
+        '<div class="hc-head"><div><h2 id="hc-guide-h">Travel guides</h2>'
+        "<p>Practical guides from our trips: islands, day tours, layovers and flights.</p></div>"
+        '<a class="hc-all" href="/guides/">All travel guides &rarr;</a></div>'
+        f'<div class="hc-guides">{"".join(items)}</div></div></section>'
+    )
+
+
+def put(doc: str, name: str, block: str) -> str:
+    a, b = f"<!-- {name}_START -->", f"<!-- {name}_END -->"
+    if a not in doc:
+        raise SystemExit(f"index.html has no {a} marker")
+    return re.sub(re.escape(a) + r"[\s\S]*?" + re.escape(b), lambda _: f"{a}\n{block}\n{b}", doc, count=1)
+
+
+def main() -> None:
+    doc = INDEX.read_text(encoding="utf-8")
+    rv, by_video = reviews()
+    doc = put(doc, "HOME_INTRO", intro_html())
+    doc = put(doc, "HOME_REVIEWS", reviews_html(rv, len(rv)))
+    doc = put(doc, "HOME_GUIDES", guides_html(guides()))
+    doc = put(doc, "HOME_VIDEO_REVIEWS",
+              f"<script>window.__VIDEO_REVIEWS={json.dumps(by_video, separators=(',', ':'))};</script>")
+    if 'id="home-content-css"' not in doc:
+        doc = doc.replace("</head>", CSS + "\n</head>", 1)
+    else:
+        doc = re.sub(r'<style id="home-content-css">[\s\S]*?</style>', lambda _: CSS, doc, count=1)
+    INDEX.write_text(doc, encoding="utf-8")
+    print(f"home page: {min(N_REVIEWS, len(rv))} of {len(rv)} reviews, {len(guides())} guides, {len(by_video)} video links")
+
+
+if __name__ == "__main__":
+    main()
