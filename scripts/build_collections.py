@@ -268,6 +268,30 @@ def write_collections(dist: Path, hotels: list[dict[str, Any]], template: str, c
     )
     (dist / "collections").mkdir(parents=True, exist_ok=True)
     (dist / "collections" / "index.html").write_text(page, encoding="utf-8")
+    # Home page: the collections as one slim row of photo cards (Oliver 6 Dec: they were hard to find), same as the apps
+    strip_cards = "".join(
+        f'<li><a class="soc-card" href="/collections/{c["slug"]}/">'
+        f'{_img_tag(sel[c["slug"]][0], photos, "")}'
+        f'<span class="soc-txt"><b>{esc(c["short"])}</b><small>{len(sel[c["slug"]])} hotels</small></span></a></li>'
+        for c in live)
+    strip = (
+        '<style>.soc{margin:22px 0 6px}.soc-head{display:flex;align-items:center;justify-content:space-between;margin:0 2px 10px}'
+        '.soc-head h2{margin:0;font-size:20px;font-weight:800}.soc-head a{color:#E8501A;font-weight:800;text-decoration:none;font-size:14px}'
+        '.soc-row{list-style:none;margin:0;padding:0 0 4px;display:grid;grid-auto-flow:column;grid-auto-columns:minmax(150px,1fr);gap:10px;overflow-x:auto;scrollbar-width:none}'
+        '.soc-row::-webkit-scrollbar{display:none}.soc-card{position:relative;display:block;height:170px;border-radius:18px;overflow:hidden;background:#1D1916;color:#fff;text-decoration:none}'
+        '.soc-card .co-ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .4s}.soc-card:hover .co-ph{transform:scale(1.04)}'
+        '.soc-card:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 45%,rgba(0,0,0,.82))}'
+        '.soc-txt{position:absolute;left:12px;right:12px;bottom:11px;z-index:1;display:flex;flex-direction:column}'
+        '.soc-txt b{font-size:16px;line-height:1.2}.soc-txt small{font-size:12px;color:#E7DFD6;font-weight:700;margin-top:2px}</style>'
+        '<div class="soc" aria-label="Collections"><div class="soc-head"><h2>Collections</h2>'
+        '<a href="/collections/">See all &rarr;</a></div>'
+        f'<ol class="soc-row">{strip_cards}</ol></div>'
+    )
+    home = dist / "index.html"
+    if home.is_file():
+        text = home.read_text(encoding="utf-8")
+        if "<!--SO_COLLECTIONS_STRIP-->" in text:
+            home.write_text(text.replace("<!--SO_COLLECTIONS_STRIP-->", strip, 1), encoding="utf-8")
     # data for the apps: ids only (the apps already have every hotel)
     (dist / "data" / "stayodds-collections.json").write_text(json.dumps({
         "collections": [{"slug": c["slug"], "title": c["title"], "short": c["short"], "sub": c["sub"],
