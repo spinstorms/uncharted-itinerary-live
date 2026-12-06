@@ -130,9 +130,33 @@
         <span class="faq-kicker is-orange">Bali islands travel guide</span>
         <h1 style="margin:6px 0 10px;font-size:clamp(26px,4vw,38px);line-height:1.18;">Nusa Penida: The Honest Truth (48 Hours, Kelingking, Diamond Beach &amp; Where to Stay)</h1>
         <p style="font-size:15.5px;color:#475569;line-height:1.68;margin:0 0 14px;">Manta rays from the clifftops, Kelingking and Diamond Beach, and a manta-shaped pool at The Sebali. But also hour-long rides on broken roads and thousands of steps. Here&#x27;s what 48 hours on Nusa Penida is really like, and why we&#x27;d pick Nusa Lembongan instead.</p>
+        <img class="rev-hero" src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Kelingking_Beach_aerial_2026_03.jpg/1280px-Kelingking_Beach_aerial_2026_03.jpg" alt="Kelingking Beach" width="1280" height="640" loading="eager" decoding="async"><p class="rev-credit" style="margin:-8px 0 14px"><a href="https://commons.wikimedia.org/wiki/File:Kelingking_Beach_aerial_2026_03.jpg" target="_blank" rel="noopener">Kelingking Beach. Photo: FBilula, CC BY 4.0, via Wikimedia Commons</a></p>
         <div class="rev-video-wrap"><iframe src="https://www.youtube-nocookie.com/embed/-YVVwwlUTTs" title="Nusa Penida: The Honest Truth (48 Hours, Kelingking, Diamond Beach &amp; Where to Stay)" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
       </div>
       
+      
+      <section class="rev-card">
+        <h2 style="margin:0 0 10px;font-size:20px;">Map of the places in this guide</h2>
+        <div id="pmap-nusa-penida-guide" style="height:380px;border-radius:16px;overflow:hidden;background:#dfe9f0" role="img" aria-label="Map of the places in this guide"></div>
+        <ol style="margin:12px 0 0;padding-left:22px;color:#334155;font-size:14.5px;line-height:1.7;columns:2 240px;column-gap:28px"><li>Kelingking Beach &amp; cliff</li><li>Diamond Beach</li><li>The treehouse (Rumah Pohon)</li><li>The Sebali Resort (where we stayed)</li></ol>
+        <p class="rev-credit">Pins show roughly where each place is. Map: &copy; OpenStreetMap contributors, &copy; CARTO.</p>
+      </section>
+      <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+      <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" defer></script>
+      <script>
+      addEventListener("load", function () {
+        if (!window.L) return;
+        var p = [[-8.7505, 115.4717, "Kelingking Beach & cliff"], [-8.7803, 115.6199, "Diamond Beach"], [-8.7752, 115.6224, "The treehouse (Rumah Pohon)"], [-8.67745, 115.53035, "The Sebali Resort (where we stayed)"]];
+        var m = L.map("pmap-nusa-penida-guide", { scrollWheelZoom: false });
+        L.tileLayer("https://basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png?key=cb1_5db3_1_c3957b21042bb79553569521".replace("{z}", "{z}"), { maxZoom: 16 }).addTo(m);
+        p.forEach(function (q, i) {
+          L.marker([q[0], q[1]], { icon: L.divIcon({ className: "", iconSize: [26, 26], iconAnchor: [13, 13],
+            html: '<div style="width:26px;height:26px;border-radius:50%;background:#E8501A;color:#fff;font:800 12px/26px Poppins,sans-serif;text-align:center;border:2px solid #fff;box-shadow:0 2px 6px rgba(0,0,0,.3)">' + (i + 1) + '</div>' }) })
+            .addTo(m).bindTooltip((i + 1) + ". " + q[2], { direction: "top", offset: [0, -12] });
+        });
+        m.fitBounds(L.latLngBounds(p.map(function (q) { return [q[0], q[1]]; })), { padding: [34, 34] });
+      });
+      </script>
       <article class="rev-card rev-prose">
         <h2>Quick Verdict</h2>
 <p>Nusa Penida is about 45 minutes by boat from Bali, and it&#x27;s beautiful: dramatic cliffs, famous beaches, very clear water and manta rays you can spot from hundreds of feet up. But it&#x27;s a big island, and getting anywhere takes a long time on bad roads, and reaching the beaches means thousands of steps. We spent 48 hours here in April. Our honest answer to &quot;would we come back?&quot; is no. We&#x27;d rather go to Nusa Lembongan, which is calmer, smaller and much easier to enjoy.</p>

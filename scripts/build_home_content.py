@@ -58,7 +58,8 @@ CSS = """<style id="home-content-css">
 .hc-rev .go:hover{text-decoration:underline}
 .hc-guides{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:18px}
 .hc-guide{background:#FAF6F0;border:1px solid #E7DDD0;border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
-.hc-guide .ph{display:block;aspect-ratio:16/9;background:#eadfd3}.hc-guide .ph img{width:100%;height:100%;object-fit:cover;display:block}
+.hc-guide .ph{display:block;position:relative;aspect-ratio:16/9;background:#eadfd3}
+.hc-guide .ph small{position:absolute;right:8px;bottom:6px;font-size:10.5px;color:#fff;background:rgba(0,0,0,.45);padding:2px 6px;border-radius:6px}.hc-guide .ph img{width:100%;height:100%;object-fit:cover;display:block}
 .hc-guide .gx{padding:16px 20px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
 .hc-guide .k{font-size:12px;font-weight:700;color:#c2410c;text-transform:uppercase;letter-spacing:.05em}
 .hc-guide h3{margin:0;font-size:17.5px;line-height:1.3}
@@ -186,16 +187,19 @@ def reviews() -> tuple[list[dict], dict[str, str]]:
 
 def guides() -> list[dict]:
     rows = []
+    # a photo of the place, not the video thumbnail (Oliver, 6 Dec): data/guide-photos.json, Wikimedia Commons, credited
+    try:
+        gphotos = json.loads((ROOT / "data" / "guide-photos.json").read_text(encoding="utf-8")).get("guides") or {}
+    except Exception:  # noqa: BLE001
+        gphotos = {}
     for md in sorted((ROOT / "guides" / "posts").glob("*.md")):
         fm, body = parse_frontmatter(md.read_text(encoding="utf-8"))
         slug = str(fm.get("slug") or md.stem).strip()
         if not (ROOT / "guides" / slug / "index.html").exists():
             continue
         paras = _paragraphs(body)
-        yt = str(fm.get("youtube_video_id") or "").strip()
-        photo = next((f"/assets/video-thumbs/{yt}{ext}" for ext in (".jpg", ".webp")
-                      if yt and (ROOT / "assets" / "video-thumbs" / f"{yt}{ext}").exists()), "")
-        rows.append({"slug": slug, "photo": photo, "title": str(fm.get("title") or slug), "kicker": str(fm.get("kicker") or "Travel guide"),
+        ph = gphotos.get(slug) or {}
+        rows.append({"slug": slug, "photo": ph.get("url", ""), "credit": ph.get("credit", ""), "title": str(fm.get("title") or slug), "kicker": str(fm.get("kicker") or "Travel guide"),
                      "date": str(fm.get("published_date") or ""), "opening": paras[0] if paras else str(fm.get("summary") or "")})
     rows.sort(key=lambda r: (r["date"], r["title"]), reverse=True)
     # Oliver (6 Dec): the two London Christmas guides are the oldest and least interesting, so they go last
@@ -255,7 +259,8 @@ def guides_html(rows: list[dict]) -> str:
     items = [
         f'<article class="hc-guide">'
         + (f'<a class="ph" href="/guides/{esc(g["slug"])}/" tabindex="-1" aria-hidden="true"><img src="{esc(g["photo"])}" alt="" '
-           'width="640" height="360" loading="lazy" decoding="async"></a>' if g["photo"] else "")
+           f'width="640" height="360" loading="lazy" decoding="async" referrerpolicy="no-referrer"><small>{esc(g["credit"].split("Photo: ")[-1].replace(", via Wikimedia Commons", ""))}</small></a>'
+           if g["photo"] else "")
         + f'<div class="gx"><span class="k">{esc(g["kicker"])}</span>'
         f'<h3><a href="/guides/{esc(g["slug"])}/">{esc(g["title"])}</a></h3>'
         f'<p>{esc(g["opening"])}</p>'

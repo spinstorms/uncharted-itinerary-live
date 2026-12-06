@@ -6,6 +6,21 @@ summary: "Novi is from Bali. Here are her honest local tips: which rice terraces
 youtube_video_id: "ifcQOTuO05k"
 published_date: "2026-12-02"
 updated_date: "2026-12-02"
+places:
+  - "Tegalalang rice terraces | -8.4335 | 115.2793"
+  - "Jatiluwih rice terraces | -8.37 | 115.132"
+  - "Sidemen Valley | -8.475 | 115.44"
+  - "Lempuyang Temple | -8.391 | 115.631"
+  - "Besakih (the Mother Temple) | -8.374 | 115.451"
+  - "Ulun Danu Beratan | -8.2752 | 115.1668"
+  - "Uluwatu Temple (Kecak dance) | -8.8291 | 115.0849"
+  - "Tanah Lot | -8.6212 | 115.0868"
+  - "Mount Agung | -8.343 | 115.508"
+  - "Sekumpul & Fiji waterfalls | -8.1735 | 115.182"
+  - "Aling-Aling waterfall | -8.131 | 115.138"
+  - "Padang Bai | -8.531 | 115.509"
+  - "Menjangan Island | -8.095 | 114.52"
+  - "Angel's Billabong (Nusa Penida) | -8.754 | 115.464"
 ---
 
 ## About This Guide

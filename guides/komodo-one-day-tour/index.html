@@ -130,9 +130,33 @@
         <span class="faq-kicker is-orange">Labuan Bajo travel guide</span>
         <h1 style="margin:6px 0 10px;font-size:clamp(26px,4vw,38px);line-height:1.18;">Komodo in One Day: Padar, Pink Beach, Komodo Dragons, Taka Makassar &amp; Manta Point</h1>
         <p style="font-size:15.5px;color:#475569;line-height:1.68;margin:0 0 14px;">Can you see Komodo dragons, climb Padar, walk a pink beach, stand on a vanishing sandbar and swim near manta rays in under 12 hours? We did it by speedboat from Labuan Bajo. Here&#x27;s how the day really goes, with tips on crowds, water temperature and the best sunset spot.</p>
+        <img class="rev-hero" src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Padar_Island%2C_Komodo_National_Park%2C_Indonesia%2C_20250822_0929_2659.jpg/1280px-Padar_Island%2C_Komodo_National_Park%2C_Indonesia%2C_20250822_0929_2659.jpg" alt="Padar Island" width="1280" height="640" loading="eager" decoding="async"><p class="rev-credit" style="margin:-8px 0 14px"><a href="https://commons.wikimedia.org/wiki/File:Padar_Island,_Komodo_National_Park,_Indonesia,_20250822_0929_2659.jpg" target="_blank" rel="noopener">Padar Island. Photo: Jakub Hałun, CC BY 4.0, via Wikimedia Commons</a></p>
         <div class="rev-video-wrap"><iframe src="https://www.youtube-nocookie.com/embed/n9RsiNReoFI" title="Komodo in One Day: Padar, Pink Beach, Komodo Dragons, Taka Makassar &amp; Manta Point" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
       </div>
       
+      
+      <section class="rev-card">
+        <h2 style="margin:0 0 10px;font-size:20px;">Map of the places in this guide</h2>
+        <div id="pmap-komodo-one-day-tour" style="height:380px;border-radius:16px;overflow:hidden;background:#dfe9f0" role="img" aria-label="Map of the places in this guide"></div>
+        <ol style="margin:12px 0 0;padding-left:22px;color:#334155;font-size:14.5px;line-height:1.7;columns:2 240px;column-gap:28px"><li>Labuan Bajo harbour (start)</li><li>Padar Island viewpoint</li><li>Pink Beach</li><li>Komodo Island (the dragons)</li><li>Taka Makassar sandbar</li><li>Manta Point</li><li>Bukit Sylvia sunset</li><li>TA&#x27;AKTANA (where we stayed)</li></ol>
+        <p class="rev-credit">Pins show roughly where each place is. Map: &copy; OpenStreetMap contributors, &copy; CARTO.</p>
+      </section>
+      <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+      <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" defer></script>
+      <script>
+      addEventListener("load", function () {
+        if (!window.L) return;
+        var p = [[-8.492, 119.8803, "Labuan Bajo harbour (start)"], [-8.6537, 119.5776, "Padar Island viewpoint"], [-8.6035, 119.513, "Pink Beach"], [-8.563, 119.5, "Komodo Island (the dragons)"], [-8.552, 119.663, "Taka Makassar sandbar"], [-8.534, 119.679, "Manta Point"], [-8.48, 119.878, "Bukit Sylvia sunset"], [-8.474453, 119.881971, "TA'AKTANA (where we stayed)"]];
+        var m = L.map("pmap-komodo-one-day-tour", { scrollWheelZoom: false });
+        L.tileLayer("https://basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png?key=cb1_5db3_1_c3957b21042bb79553569521".replace("{z}", "{z}"), { maxZoom: 16 }).addTo(m);
+        p.forEach(function (q, i) {
+          L.marker([q[0], q[1]], { icon: L.divIcon({ className: "", iconSize: [26, 26], iconAnchor: [13, 13],
+            html: '<div style="width:26px;height:26px;border-radius:50%;background:#E8501A;color:#fff;font:800 12px/26px Poppins,sans-serif;text-align:center;border:2px solid #fff;box-shadow:0 2px 6px rgba(0,0,0,.3)">' + (i + 1) + '</div>' }) })
+            .addTo(m).bindTooltip((i + 1) + ". " + q[2], { direction: "top", offset: [0, -12] });
+        });
+        m.fitBounds(L.latLngBounds(p.map(function (q) { return [q[0], q[1]]; })), { padding: [34, 34] });
+      });
+      </script>
       <article class="rev-card rev-prose">
         <h2>Quick Verdict</h2>
 <p>A one-day speedboat tour from Labuan Bajo packs six stops into less than 12 hours: the famous viewpoint on <strong>Padar Island</strong>, a <strong>pink beach</strong>, a ranger-led trek to see <strong>Komodo dragons</strong>, the disappearing sandbar at <strong>Taka Makassar</strong>, the reef at <strong>Manta Point</strong>, and finally the sunset at <strong>Bukit Sylvia</strong>. It&#x27;s a long, busy day, but it felt like a dream. We did it at the end of April, during our stay at TA&#x27;AKTANA.</p>

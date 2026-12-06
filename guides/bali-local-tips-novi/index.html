@@ -130,9 +130,33 @@
         <span class="faq-kicker is-orange">Bali travel guide</span>
         <h1 style="margin:6px 0 10px;font-size:clamp(26px,4vw,38px);line-height:1.18;">Bali Through a Local&#x27;s Eyes: Novi&#x27;s Tips on Temples, Rice Terraces, Waterfalls &amp; Islands</h1>
         <p style="font-size:15.5px;color:#475569;line-height:1.68;margin:0 0 14px;">Novi is from Bali. Here are her honest local tips: which rice terraces and temples beat the crowds, when to skip a famous spot, Nyepi (the day of silence), Mount Agung, the best waterfalls, Menjangan Island, Kecak at Uluwatu, and how to deal with the monkeys.</p>
+        <img class="rev-hero" src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Tegallalang_Rice_Terraces_Bali.jpg/1280px-Tegallalang_Rice_Terraces_Bali.jpg" alt="Tegallalang rice terraces" width="1280" height="640" loading="eager" decoding="async"><p class="rev-credit" style="margin:-8px 0 14px"><a href="https://commons.wikimedia.org/wiki/File:Tegallalang_Rice_Terraces_Bali.jpg" target="_blank" rel="noopener">Tegallalang rice terraces. Photo: Philip Nalangan, CC BY 4.0, via Wikimedia Commons</a></p>
         <div class="rev-video-wrap"><iframe src="https://www.youtube-nocookie.com/embed/ifcQOTuO05k" title="Bali Through a Local&#x27;s Eyes: Novi&#x27;s Tips on Temples, Rice Terraces, Waterfalls &amp; Islands" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
       </div>
       
+      
+      <section class="rev-card">
+        <h2 style="margin:0 0 10px;font-size:20px;">Map of the places in this guide</h2>
+        <div id="pmap-bali-local-tips-novi" style="height:380px;border-radius:16px;overflow:hidden;background:#dfe9f0" role="img" aria-label="Map of the places in this guide"></div>
+        <ol style="margin:12px 0 0;padding-left:22px;color:#334155;font-size:14.5px;line-height:1.7;columns:2 240px;column-gap:28px"><li>Tegalalang rice terraces</li><li>Jatiluwih rice terraces</li><li>Sidemen Valley</li><li>Lempuyang Temple</li><li>Besakih (the Mother Temple)</li><li>Ulun Danu Beratan</li><li>Uluwatu Temple (Kecak dance)</li><li>Tanah Lot</li><li>Mount Agung</li><li>Sekumpul &amp; Fiji waterfalls</li><li>Aling-Aling waterfall</li><li>Padang Bai</li><li>Menjangan Island</li><li>Angel&#x27;s Billabong (Nusa Penida)</li></ol>
+        <p class="rev-credit">Pins show roughly where each place is. Map: &copy; OpenStreetMap contributors, &copy; CARTO.</p>
+      </section>
+      <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+      <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" defer></script>
+      <script>
+      addEventListener("load", function () {
+        if (!window.L) return;
+        var p = [[-8.4335, 115.2793, "Tegalalang rice terraces"], [-8.37, 115.132, "Jatiluwih rice terraces"], [-8.475, 115.44, "Sidemen Valley"], [-8.391, 115.631, "Lempuyang Temple"], [-8.374, 115.451, "Besakih (the Mother Temple)"], [-8.2752, 115.1668, "Ulun Danu Beratan"], [-8.8291, 115.0849, "Uluwatu Temple (Kecak dance)"], [-8.6212, 115.0868, "Tanah Lot"], [-8.343, 115.508, "Mount Agung"], [-8.1735, 115.182, "Sekumpul & Fiji waterfalls"], [-8.131, 115.138, "Aling-Aling waterfall"], [-8.531, 115.509, "Padang Bai"], [-8.095, 114.52, "Menjangan Island"], [-8.754, 115.464, "Angel's Billabong (Nusa Penida)"]];
+        var m = L.map("pmap-bali-local-tips-novi", { scrollWheelZoom: false });
+        L.tileLayer("https://basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png?key=cb1_5db3_1_c3957b21042bb79553569521".replace("{z}", "{z}"), { maxZoom: 16 }).addTo(m);
+        p.forEach(function (q, i) {
+          L.marker([q[0], q[1]], { icon: L.divIcon({ className: "", iconSize: [26, 26], iconAnchor: [13, 13],
+            html: '<div style="width:26px;height:26px;border-radius:50%;background:#E8501A;color:#fff;font:800 12px/26px Poppins,sans-serif;text-align:center;border:2px solid #fff;box-shadow:0 2px 6px rgba(0,0,0,.3)">' + (i + 1) + '</div>' }) })
+            .addTo(m).bindTooltip((i + 1) + ". " + q[2], { direction: "top", offset: [0, -12] });
+        });
+        m.fitBounds(L.latLngBounds(p.map(function (q) { return [q[0], q[1]]; })), { padding: [34, 34] });
+      });
+      </script>
       <article class="rev-card rev-prose">
         <h2>About This Guide</h2>
 <p>Novi is from Bali. In this video she reacted to a popular &quot;real Bali&quot; travel video, and mostly agreed with it. Here are her own local tips, organised so you can plan.</p>

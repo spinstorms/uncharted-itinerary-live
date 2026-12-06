@@ -6,6 +6,15 @@ summary: "Can you see Komodo dragons, climb Padar, walk a pink beach, stand on a
 youtube_video_id: "n9RsiNReoFI"
 published_date: "2026-12-02"
 updated_date: "2026-12-02"
+places:
+  - "Labuan Bajo harbour (start) | -8.492 | 119.8803"
+  - "Padar Island viewpoint | -8.6537 | 119.5776"
+  - "Pink Beach | -8.6035 | 119.513"
+  - "Komodo Island (the dragons) | -8.563 | 119.5"
+  - "Taka Makassar sandbar | -8.552 | 119.663"
+  - "Manta Point | -8.534 | 119.679"
+  - "Bukit Sylvia sunset | -8.48 | 119.878"
+  - "TA'AKTANA (where we stayed) | -8.474453 | 119.881971"
 ---
 
 ## Quick Verdict

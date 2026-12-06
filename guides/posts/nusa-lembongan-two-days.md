@@ -6,6 +6,19 @@ summary: "Novi's two-day escape to Bali's sleepy side: the 30-minute fast boat f
 youtube_video_id: "aWGdX_oA4no"
 published_date: "2026-12-02"
 updated_date: "2026-12-02"
+places:
+  - "Sanur Harbour (boat from Bali) | -8.6767 | 115.263"
+  - "Jungutbatu (boats arrive) | -8.666 | 115.449"
+  - "Song Lambung | -8.67 | 115.446"
+  - "The Deck | -8.6735 | 115.4495"
+  - "Mahagiri Beach | -8.656 | 115.456"
+  - "Seaweed farms | -8.6935 | 115.44"
+  - "The Yellow Bridge | -8.6979 | 115.4407"
+  - "Dream Beach | -8.6972 | 115.4295"
+  - "Devil's Tears | -8.6952 | 115.4279"
+  - "Secret Point Beach (Ceningan) | -8.7095 | 115.4365"
+  - "Blue Lagoon & Cliff Café (Ceningan) | -8.7025 | 115.447"
+  - "Indigo Blue (where Novi stayed) | -8.704 | 115.4425"
 ---
 
 ## Quick Verdict
