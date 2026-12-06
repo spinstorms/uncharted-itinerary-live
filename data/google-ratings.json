@@ -10392,9 +10392,10 @@
   },
   "ishara-masai-mara": {
    "rating": 4.9,
-   "reviewCount": 135,
+   "reviewCount": 138,
    "name": "Ishara Mara",
-   "fetched": "2026-11-25"
+   "fetched": "2026-12-06",
+   "source": "google panel (browser)"
   },
   "isla-palenque": {
    "rating": 4.8,
@@ -11115,7 +11116,8 @@
    "rating": 4.8,
    "reviewCount": 108,
    "name": "Kin House",
-   "fetched": "2026-11-25"
+   "fetched": "2026-12-06",
+   "source": "google panel (browser)"
   },
   "kinloch-lodge": {
    "rating": 4.5,
@@ -12390,8 +12392,9 @@
   "lilly-lindenberg": {
    "rating": 5.0,
    "reviewCount": 17,
-   "name": "LILLØY LINDENBERG",
-   "fetched": "2026-12-02"
+   "name": "LILLOY LINDENBERG",
+   "fetched": "2026-12-06",
+   "source": "google panel (browser)"
   },
   "lime-wood-hotel": {
    "rating": 4.7,
@@ -15837,7 +15840,8 @@
    "rating": 4.7,
    "reviewCount": 30,
    "name": "Raffles at Galaxy Macau",
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-06",
+   "source": "google panel (browser)"
   },
   "raffles-bali": {
    "rating": 4.9,
@@ -17793,7 +17797,8 @@
    "rating": 4.7,
    "reviewCount": 46,
    "name": "Sitara Himalaya",
-   "fetched": "2026-12-01"
+   "fetched": "2026-12-06",
+   "source": "google panel (browser)"
   },
   "six-bells-countryside-inn": {
    "rating": 4.5,
@@ -18111,7 +18116,8 @@
    "rating": 4.3,
    "reviewCount": 146,
    "name": "Soho House Holloway",
-   "fetched": "2026-12-02"
+   "fetched": "2026-12-06",
+   "source": "google panel (browser)"
   },
   "soho-house-mumbai": {
    "rating": 4.5,
@@ -18689,7 +18695,8 @@
    "rating": 5.0,
    "reviewCount": 69,
    "name": "Sussurro",
-   "fetched": "2026-12-01"
+   "fetched": "2026-12-06",
+   "source": "google panel (browser)"
   },
   "susurros-del-corazon-auberge": {
    "rating": 4.8,
@@ -19368,7 +19375,8 @@
    "rating": 5.0,
    "reviewCount": 42,
    "name": "The Collective at Woolsery",
-   "fetched": "2026-12-01"
+   "fetched": "2026-12-06",
+   "source": "google panel (browser)"
   },
   "the-collector-luxury-inn-gardens": {
    "rating": 4.6,
@@ -20017,7 +20025,8 @@
    "rating": 4.6,
    "reviewCount": 55,
    "name": "The Largo",
-   "fetched": "2026-12-01"
+   "fetched": "2026-12-06",
+   "source": "google panel (browser)"
   },
   "the-leela-hyderabad": {
    "rating": 4.4,
@@ -23821,7 +23830,8 @@
    "rating": 4.5,
    "reviewCount": 62,
    "name": "You One Jae",
-   "fetched": "2026-12-02"
+   "fetched": "2026-12-06",
+   "source": "google panel (browser)"
   },
   "yufuin-tamanoyu": {
    "rating": 4.4,

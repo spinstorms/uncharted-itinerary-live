@@ -618,6 +618,14 @@
    "reviews": 8,
    "url": "https://www.expedia.co.uk/Pecatu-Hotels-Aluka-Bingin.h128564073.Hotel-Information",
    "checked": "2026-12-05"
+  },
+  {
+   "source": "Trip.com",
+   "score": 9.8,
+   "scale": 10.0,
+   "reviews": 42,
+   "url": "https://www.trip.com/hotels/bali-hotel-detail-134596479/aluka-bingin/",
+   "checked": "2026-12-06"
   }
  ],
  "alvear-palace-hotel": [
@@ -1459,6 +1467,14 @@
    "reviews": 38,
    "url": "https://www.expedia.co.uk/Atami-Hotels-Atami-Izusan-KARAKU.h95711770.Hotel-Information",
    "checked": "2026-12-05"
+  },
+  {
+   "source": "Trip.com",
+   "score": 9.3,
+   "scale": 10.0,
+   "reviews": 40,
+   "url": "https://www.trip.com/hotels/atami-hotel-detail-113527932/atami-izusan-karaku/",
+   "checked": "2026-12-06"
   }
  ],
  "atlantis-sanya": [
@@ -1888,6 +1904,14 @@
    "reviews": 3,
    "url": "https://www.expedia.co.uk/Huzhou-Hotels-Banyan-Tree-Anji.h26527132.Hotel-Information",
    "checked": "2026-12-05"
+  },
+  {
+   "source": "Trip.com",
+   "score": 9.6,
+   "scale": 10.0,
+   "reviews": 5990,
+   "url": "https://www.trip.com/hotels/anji-hotel-detail-19833816/banyan-tree-anji/",
+   "checked": "2026-12-06"
   }
  ],
  "banyan-tree-samui": [
@@ -2814,6 +2838,23 @@
    "reviews": 105,
    "url": "https://www.expedia.co.uk/Shanghai-Hotels-Bulgari-Hotel-Shanghai.h21464945.Hotel-Information",
    "checked": "2026-12-05"
+  },
+  {
+   "source": "Trip.com",
+   "score": 9.6,
+   "scale": 10.0,
+   "reviews": 1473,
+   "url": "https://www.trip.com/hotels/shanghai-hotel-detail-18026393/bulgari-hotel-shanghai/",
+   "checked": "2026-12-05"
+  },
+  {
+   "source": "Tongcheng",
+   "score": 4.8,
+   "scale": 5.0,
+   "reviews": 1376,
+   "url": "https://www.ly.com/hotel/hotellist?city=321&filterList=3_39455",
+   "checked": "2026-12-06",
+   "note": "search card filtered to this hotel"
   }
  ],
  "bulgari-hotel-tokyo": [
@@ -3115,6 +3156,14 @@
    "reviews": 12,
    "url": "https://www.expedia.co.uk/Linghsui-Hotels-Capella-Sanya.h29835016.Hotel-Information",
    "checked": "2026-12-05"
+  },
+  {
+   "source": "Trip.com",
+   "score": 9.4,
+   "scale": 10.0,
+   "reviews": 5456,
+   "url": "https://www.trip.com/hotels/lingshui-hotel-detail-25665180/capella-sanya/",
+   "checked": "2026-12-06"
   }
  ],
  "capelongue-beaumier-hotel": [
@@ -6593,6 +6642,14 @@
    "reviews": 51,
    "url": "https://www.booking.com/hotel/jp/huhu-dong-jing-yin-zuo.en-gb.html",
    "checked": "2026-12-05"
+  },
+  {
+   "source": "Trip.com",
+   "score": 9.6,
+   "scale": 10.0,
+   "reviews": 81,
+   "url": "https://www.trip.com/hotels/tokyo-hotel-detail-132405202/fufu-tokyo-ginza/",
+   "checked": "2026-12-06"
   }
  ],
  "fugaku-gunjo": [
@@ -7298,6 +7355,14 @@
    "reviews": 4,
    "url": "https://www.booking.com/hotel/jp/hacienda-vison.en-gb.html",
    "checked": "2026-12-05"
+  },
+  {
+   "source": "Trip.com",
+   "score": 10.0,
+   "scale": 10.0,
+   "reviews": 2,
+   "url": "https://www.trip.com/hotels/taki-hotel-detail-125152824/haciendavison/",
+   "checked": "2026-12-06"
   }
  ],
  "halekulani": [
@@ -7621,6 +7686,14 @@
    "reviews": 3,
    "url": "https://www.expedia.co.uk/Nanao-Hotels-HITOTSU-NOTOJIMA.h100321624.Hotel-Information",
    "checked": "2026-12-05"
+  },
+  {
+   "source": "Trip.com",
+   "score": 10.0,
+   "scale": 10.0,
+   "reviews": 1,
+   "url": "https://www.trip.com/hotels/nanao-1-hotel-detail-114654707/hitotsu-notojima/",
+   "checked": "2026-12-06"
   }
  ],
  "holzleiten-bio-wellness-hotel": [
@@ -8543,6 +8616,14 @@
    "reviews": 92,
    "url": "https://www.expedia.co.uk/Auckland-Hotels-Hotel-Fitzroy.h54812080.Hotel-Information",
    "checked": "2026-12-05"
+  },
+  {
+   "source": "Trip.com",
+   "score": 9.0,
+   "scale": 10.0,
+   "reviews": 51,
+   "url": "https://www.trip.com/hotels/auckland-hotel-detail-77236914/hotel-fitzroy-curated-by-fable/",
+   "checked": "2026-12-06"
   }
  ],
  "hotel-flora": [
@@ -9976,6 +10057,14 @@
    "reviews": 134,
    "url": "https://www.expedia.co.uk/Shanghai-Hotels-J-Hotel.h51668879.Hotel-Information",
    "checked": "2026-12-05"
+  },
+  {
+   "source": "Trip.com",
+   "score": 9.4,
+   "scale": 10.0,
+   "reviews": 4294,
+   "url": "https://www.trip.com/hotels/shanghai-hotel-detail-77709177/j-hotel-shanghai-tower/",
+   "checked": "2026-12-06"
   }
  ],
  "j-k-place-capri": [
@@ -10605,6 +10694,14 @@
    "reviews": 5,
    "url": "https://www.expedia.co.uk/Nikko-Hotels-Kinugawa-Keisui.h117780719.Hotel-Information",
    "checked": "2026-12-05"
+  },
+  {
+   "source": "Trip.com",
+   "score": 9.6,
+   "scale": 10.0,
+   "reviews": 8,
+   "url": "https://www.trip.com/hotels/nikko-hotel-detail-96338572/kinugawa-keisui/",
+   "checked": "2026-12-06"
   }
  ],
  "kivotos-santorini": [
@@ -12798,6 +12895,14 @@
    "reviews": 11,
    "url": "https://www.expedia.co.uk/Beijing-Hotels-Mandarin-Oriental-Qianmen.h106184839.Hotel-Information",
    "checked": "2026-12-05"
+  },
+  {
+   "source": "Trip.com",
+   "score": 9.8,
+   "scale": 10.0,
+   "reviews": 303,
+   "url": "https://www.trip.com/hotels/beijing-hotel-detail-122098513/mandarin-oriental-qianmenbeijing/",
+   "checked": "2026-12-06"
   }
  ],
  "mandarin-oriental-vienna": [
@@ -14097,6 +14202,14 @@
    "reviews": 1007,
    "url": "https://www.expedia.com.sg/Cotai-Hotels-Paiza-Lofts-At-Parisian.h124946825.Hotel-Information",
    "checked": "2026-12-04"
+  },
+  {
+   "source": "Trip.com",
+   "score": 9.8,
+   "scale": 10.0,
+   "reviews": 216,
+   "url": "https://www.trip.com/hotels/macau-hotel-detail-131305203/paiza-lofts-at-parisian/",
+   "checked": "2026-12-06"
   }
  ],
  "palacete-severo": [
@@ -17543,6 +17656,14 @@
    "reviews": 2,
    "url": "https://www.expedia.co.uk/Sanya-Hotels-1-Hotel-Haitang-Bay-Sanya.h45160233.Hotel-Information",
    "checked": "2026-12-05"
+  },
+  {
+   "source": "Trip.com",
+   "score": 9.3,
+   "scale": 10.0,
+   "reviews": 9995,
+   "url": "https://www.trip.com/hotels/sanya-hotel-detail-56394342/sunshine-yi-hotel-haitang-bay-sanya/",
+   "checked": "2026-12-05"
   }
  ],
  "susana-balbo-winemakers-house-and-spa-suites-relais-and-chat": [
@@ -19331,6 +19452,14 @@
    "reviews": 136,
    "url": "https://www.expedia.co.uk/Xian-Hotels-The-Ritz-Carlton.h38127965.Hotel-Information",
    "checked": "2026-12-05"
+  },
+  {
+   "source": "Trip.com",
+   "score": 9.5,
+   "scale": 10.0,
+   "reviews": 6110,
+   "url": "https://www.trip.com/hotels/xi-an-hotel-detail-41410905/the-ritz-carlton-xi-an/",
+   "checked": "2026-12-06"
   }
  ],
  "the-royal-hotel": [
@@ -21332,6 +21461,14 @@
    "reviews": 16,
    "url": "https://www.booking.com/hotel/cn/waldorf-astoria-shanghai-qiantan.en-gb.html",
    "checked": "2026-12-04"
+  },
+  {
+   "source": "Trip.com",
+   "score": 9.3,
+   "scale": 10.0,
+   "reviews": 1034,
+   "url": "https://www.trip.com/hotels/shanghai-hotel-detail-131826986/waldorf-astoria-shanghai-qiantan/",
+   "checked": "2026-12-06"
   }
  ],
  "wallingford-homestead": [
@@ -21620,6 +21757,14 @@
    "reviews": 4,
    "url": "https://www.booking.com/hotel/cn/bei-jing-xi-tan-jiu-dian.en-gb.html",
    "checked": "2026-12-05"
+  },
+  {
+   "source": "Trip.com",
+   "score": 9.6,
+   "scale": 10.0,
+   "reviews": 297,
+   "url": "https://www.trip.com/hotels/beijing-hotel-detail-92063920/bei-jing-xi-tan-jiu-dian/",
+   "checked": "2026-12-06"
   }
  ],
  "yamagata-the-takinami": [
@@ -21837,6 +21982,196 @@
    "reviews": 272,
    "url": "https://www.expedia.co.uk/Los-Cabos-Hotels-Casa-Del-Mar-Boutique-Resort-Spa.h11803507.Hotel-Information",
    "checked": "2026-12-05"
+  }
+ ],
+ "the-yihe-mansions": [
+  {
+   "source": "Trip.com",
+   "score": 9.5,
+   "scale": 10.0,
+   "reviews": 861,
+   "url": "https://www.trip.com/hotels/nanjing-hotel-detail-662545/relais-and-chateaux-the-yihe-mansions/",
+   "checked": "2026-12-05"
+  }
+ ],
+ "yanbai-villa-beijing": [
+  {
+   "source": "Trip.com",
+   "score": 9.3,
+   "scale": 10.0,
+   "reviews": 151,
+   "url": "https://www.trip.com/hotels/beijing-hotel-detail-94885190/beijing-yanbai-villa/",
+   "checked": "2026-12-05"
+  }
+ ],
+ "deqin-meri-poodom": [
+  {
+   "source": "Trip.com",
+   "score": 9.5,
+   "scale": 10.0,
+   "reviews": 1042,
+   "url": "https://www.trip.com/hotels/deqin-hotel-detail-123266722/deqin-meri-poodom/",
+   "checked": "2026-12-05"
+  }
+ ],
+ "nustar-hotel-cebu": [
+  {
+   "source": "Trip.com",
+   "score": 9.3,
+   "scale": 10.0,
+   "reviews": 145,
+   "url": "https://www.trip.com/hotels/cebu-city-hotel-detail-122253694/nustar-hotel-cebu/",
+   "checked": "2026-12-06"
+  }
+ ],
+ "katikies-santorini-gea-house": [
+  {
+   "source": "Booking.com",
+   "score": 8.8,
+   "scale": 10.0,
+   "reviews": 67,
+   "url": "https://www.booking.com/hotel/gr/kirini-suites-spa.en-gb.html",
+   "checked": "2026-12-06"
+  }
+ ],
+ "katikies-santorini-pelagos-house": [
+  {
+   "source": "Booking.com",
+   "score": 9.6,
+   "scale": 10.0,
+   "reviews": 121,
+   "url": "https://www.booking.com/hotel/gr/katikies.en-gb.html",
+   "checked": "2026-12-06"
+  }
+ ],
+ "banyan-tree-chongqing-beibei": [
+  {
+   "source": "Trip.com",
+   "score": 9.2,
+   "scale": 10.0,
+   "reviews": 1505,
+   "url": "https://www.trip.com/hotels/chongqing-hotel-detail-484178/banyan-tree-chongqing-beibei/",
+   "checked": "2026-12-06"
+  }
+ ],
+ "city-of-dreams-morpheus": [
+  {
+   "source": "Trip.com",
+   "score": 9.6,
+   "scale": 10.0,
+   "reviews": 973,
+   "url": "https://www.trip.com/hotels/macau-hotel-detail-19606012/city-of-dreams-morpheus-macau/",
+   "checked": "2026-12-06"
+  }
+ ],
+ "intercontinental-quanzhou": [
+  {
+   "source": "Trip.com",
+   "score": 9.6,
+   "scale": 10.0,
+   "reviews": 6114,
+   "url": "https://www.trip.com/hotels/quanzhou-hotel-detail-22987483/intercontinental-hotels-quanzhou-by-ihg/",
+   "checked": "2026-12-06"
+  }
+ ],
+ "kimpton-bamboo-grove-suzhou": [
+  {
+   "source": "Trip.com",
+   "score": 9.7,
+   "scale": 10.0,
+   "reviews": 15563,
+   "url": "https://www.trip.com/hotels/suzhou-hotel-detail-95737845/kimpton-bamboo-grove-suzhou-by-ihg/",
+   "checked": "2026-12-06"
+  }
+ ],
+ "mandarin-oriental-pudong-shanghai": [
+  {
+   "source": "Trip.com",
+   "score": 9.5,
+   "scale": 10.0,
+   "reviews": 3779,
+   "url": "https://www.trip.com/hotels/shanghai-hotel-detail-605794/mandarin-oriental-pudong-shanghai/",
+   "checked": "2026-12-06"
+  }
+ ],
+ "mandarin-oriental-wangfujing": [
+  {
+   "source": "Trip.com",
+   "score": 9.4,
+   "scale": 10.0,
+   "reviews": 600,
+   "url": "https://www.trip.com/hotels/beijing-hotel-detail-28234467/mandarin-oriental-wangfujing-beijing/",
+   "checked": "2026-12-06"
+  }
+ ],
+ "mandarin-oriental-guangzhou": [
+  {
+   "source": "Trip.com",
+   "score": 9.2,
+   "scale": 10.0,
+   "reviews": 4171,
+   "url": "https://www.trip.com/hotels/guangzhou-hotel-detail-428547/mandarin-oriental-guangzhou/",
+   "checked": "2026-12-06"
+  }
+ ],
+ "mandarin-oriental-shenzhen": [
+  {
+   "source": "Trip.com",
+   "score": 9.4,
+   "scale": 10.0,
+   "reviews": 1234,
+   "url": "https://www.trip.com/hotels/shenzhen-hotel-detail-6871203/mandarin-oriental-shenzhen/",
+   "checked": "2026-12-06"
+  }
+ ],
+ "niccolo-chengdu": [
+  {
+   "source": "Trip.com",
+   "score": 9.5,
+   "scale": 10.0,
+   "reviews": 6326,
+   "url": "https://www.trip.com/hotels/chengdu-hotel-detail-1666127/niccolo-chengdu/",
+   "checked": "2026-12-06"
+  }
+ ],
+ "palazzo-versace-macau": [
+  {
+   "source": "Trip.com",
+   "score": 9.4,
+   "scale": 10.0,
+   "reviews": 552,
+   "url": "https://www.trip.com/hotels/macau-hotel-detail-108498406/palazzo-versace-macau/",
+   "checked": "2026-12-06"
+  }
+ ],
+ "raffles-shenzhen": [
+  {
+   "source": "Trip.com",
+   "score": 9.5,
+   "scale": 10.0,
+   "reviews": 2514,
+   "url": "https://www.trip.com/hotels/shenzhen-hotel-detail-6718728/raffles-shenzhen/",
+   "checked": "2026-12-06"
+  }
+ ],
+ "rosewood-sanya": [
+  {
+   "source": "Trip.com",
+   "score": 9.6,
+   "scale": 10.0,
+   "reviews": 13449,
+   "url": "https://www.trip.com/hotels/sanya-hotel-detail-8627044/rosewood-sanya/",
+   "checked": "2026-12-06"
+  }
+ ],
+ "the-st-regis-qingdao": [
+  {
+   "source": "Trip.com",
+   "score": 9.5,
+   "scale": 10.0,
+   "reviews": 8486,
+   "url": "https://www.trip.com/hotels/qingdao-hotel-detail-78286701/the-st-regis-qingdao/",
+   "checked": "2026-12-06"
   }
  ]
 }

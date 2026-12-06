@@ -1549,9 +1549,10 @@
    "reviewCount": 1,
    "ranking": null,
    "awards": [],
-   "url": "https://www.tripadvisor.com/Hotel_Review-g150773-d34355353-Reviews-Amanvari-Los_Cabos_Baja_California_Sur.html?m=70260",
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g150773-d34355353-Reviews-Amanvari-Los_Cabos_Baja_California.html",
    "status": "OPEN",
-   "fetched": "2026-11-29"
+   "fetched": "2026-12-06",
+   "source": "browser"
   },
   "amanwana": {
    "locationId": 307998,
@@ -3397,9 +3398,10 @@
    "reviewCount": 1,
    "ranking": null,
    "awards": [],
-   "url": "https://www.tripadvisor.com/Hotel_Review-g298247-d34718365-Reviews-AZUMA_FARM_Koiwai-Morioka_Iwate_Prefecture.html?m=70260",
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g298247-d34718365-Reviews-AZUMA_FARM_Koiwai-Morioka_Iwate_Prefecture_Tohoku.html",
    "status": "OPEN",
-   "fetched": "2026-12-01"
+   "fetched": "2026-12-06",
+   "source": "browser"
   },
   "azumi-setoda": {
    "locationId": 23593318,
@@ -27004,15 +27006,15 @@
   },
   "paiza-lofts": {
    "locationId": 33973929,
-   "name": "PAIZA LOFTS AT PARISIAN",
-   "rating": 5,
+   "name": "Paiza Lofts at Parisian",
+   "rating": 5.0,
    "reviewCount": 22,
    "ranking": null,
    "awards": [],
-   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g664891-d33973929-Reviews-Paiza_Lofts_at_Parisian-Macau.html",
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g664891-d33973929-Reviews-Paiza_Lofts_at_Parisian-Macao.html",
    "status": "OPEN",
-   "fetched": "2026-12-04",
-   "source": "browser (Tripadvisor listing via Google result)"
+   "fetched": "2026-12-06",
+   "source": "browser"
   },
   "palace-elisabeth-hvar": {
    "locationId": 316824,
@@ -33714,9 +33716,10 @@
    "reviewCount": 12,
    "ranking": null,
    "awards": [],
-   "url": "https://www.tripadvisor.com/Hotel_Review-g298303-d34033111-Reviews-Soori_Penang-George_Town_Penang_Island.html?m=70260",
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g298303-d34033111-Reviews-Soori_Penang-George_Town_Penang_Island_Penang.html",
    "status": "OPEN",
-   "fetched": "2026-12-01"
+   "fetched": "2026-12-06",
+   "source": "browser"
   },
   "sophie-s-gasthaus": {
    "locationId": 23256126,
@@ -39437,9 +39440,10 @@
    "reviewCount": 4,
    "ranking": null,
    "awards": [],
-   "url": "https://www.tripadvisor.com/Hotel_Review-g1800212-d33077140-Reviews-The_Sanctuary_At_Alba_Thermal_Springs_&_Spa-Fingal_Mornington_Peninsula.html?m=70260",
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g1800212-d33077140-Reviews-The_Sanctuary_At_Alba_Thermal_Springs_Spa-Fingal_Mornington_Peninsula_Victoria.html",
    "status": "OPEN",
-   "fetched": "2026-12-01"
+   "fetched": "2026-12-06",
+   "source": "browser"
   },
   "the-sanctuary-at-kiawah-island-golf-resort": {
    "locationId": 283266,
@@ -43415,9 +43419,10 @@
    "reviewCount": 3,
    "ranking": null,
    "awards": [],
-   "url": "https://www.tripadvisor.com/Hotel_Review-g308272-d33850986-Reviews-Waldorf_Astoria_Shanghai_Qiantan-Shanghai_Shanghai_Region.html?m=70260",
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g308272-d33850986-Reviews-Waldorf_Astoria_Shanghai_Qiantan-Shanghai.html",
    "status": "OPEN",
-   "fetched": "2026-12-01"
+   "fetched": "2026-12-06",
+   "source": "browser"
   },
   "waldorf-astoria-versailles-trianon-palace": {
    "locationId": 229673,
@@ -43966,15 +43971,15 @@
   },
   "xigera-safari-lodge-botswana": {
    "locationId": 478226,
-   "name": "XIGERA SAFARI LODGE",
+   "name": "Xigera Safari Lodge",
    "rating": 4.8,
    "reviewCount": 170,
    "ranking": null,
    "awards": [],
    "url": "https://www.tripadvisor.co.uk/Hotel_Review-g472673-d478226-Reviews-Xigera_Safari_Lodge-Okavango_Delta_North_West_District.html",
    "status": "OPEN",
-   "fetched": "2026-12-04",
-   "source": "browser (Tripadvisor listing via Google result)"
+   "fetched": "2026-12-06",
+   "source": "browser"
   },
   "xinalani": {
    "locationId": 2098104,
@@ -43990,15 +43995,15 @@
   },
   "xitan-hotel-beijing": {
    "locationId": 25776569,
-   "name": "XITAN HOTEL BEIJING",
-   "rating": 5,
-   "reviewCount": 425,
+   "name": "Xitan Hotel Beijing",
+   "rating": 5.0,
+   "reviewCount": 430,
    "ranking": null,
    "awards": [],
    "url": "https://www.tripadvisor.co.uk/Hotel_Review-g294212-d25776569-Reviews-Xitan_Hotel_Beijing-Beijing.html",
    "status": "OPEN",
-   "fetched": "2026-12-04",
-   "source": "browser (Tripadvisor listing via Google result)"
+   "fetched": "2026-12-06",
+   "source": "browser"
   },
   "xv-beacon": {
    "locationId": 94337,
@@ -44302,6 +44307,66 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g25280597-d23731221-Reviews-Zulal_Wellness_Resort_By_Chiva_Som-Madinat_ash_Shamal_Madinat_Ash_Shamal.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-03"
+  },
+  "kinugawa-keisui": {
+   "locationId": 32768005,
+   "name": "鬼怒川渓翠",
+   "rating": 4.0,
+   "reviewCount": 1,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g298182-d32768005-Reviews-Nikko_Tochigi_Prefecture_Kanto.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser"
+  },
+  "grand-park-hotel-rovinj-by-maistra-collection": {
+   "locationId": 313335,
+   "name": "Park Hotel",
+   "rating": 4.7,
+   "reviewCount": 601,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g303833-d313335-Reviews-Park_Hotel-Rovinj_Istria.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser"
+  },
+  "kimpton-era-midtown-new-york": {
+   "locationId": 34205766,
+   "name": "Kimpton Era Midtown New York By Ihg",
+   "rating": 4.1,
+   "reviewCount": 159,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g28953-d34205766-Reviews-Kimpton_Era_Midtown_New_York_By_Ihg-New_York.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser"
+  },
+  "katikies-santorini-pelagos-house": {
+   "locationId": 231226,
+   "name": "Katikies Santorini",
+   "rating": 4.8,
+   "reviewCount": 1527,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g482941-d231226-Reviews-Katikies_Santorini-Oia_Santorini_Cyclades_South_Aegean.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser"
+  },
+  "katikies-santorini-gea-house": {
+   "locationId": 576849,
+   "name": "Katikies Kirini Santorini",
+   "rating": 4.8,
+   "reviewCount": 951,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g482941-d576849-Reviews-Katikies_Kirini_Santorini-Oia_Santorini_Cyclades_South_Aegean.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser"
   }
  },
  "unmatched": {
