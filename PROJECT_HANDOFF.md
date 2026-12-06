@@ -1105,3 +1105,39 @@ Logos (Oliver: "I don't want any missing logos"):
   from assets/hotel-logos/*.png); the OTA is at 965 of 1000 files, so keep an eye on that line in the OTA log. Only CHECKED hotel
   logos go into the app (filter hotel-logos.json by "checked" before running the sync script into the app).
 - 22:45 (Oliver "continue"): batch 107 — the new Flip-Flop hotels' wording (Worst/Note lines, review labels, 35 new places, Walker line) hand-translated into ja/zh-Hans/ko/fa/id; other languages come from tomorrow's 09:23 free run. Japanese gaps now only guests' own words and composite lines whose parts are translated. Morning check still booked for 7 Dec 09:00.
+
+### 6 Dec 2026 (23:00–00:00): fixes from Oliver's phone checks
+- App OTA published 23:51 (stayscore-app 01854a7; 965 of 1000 OTA files):
+  - Search matches from the start of a word: "bali" no longer finds Jabali Ridge (explore.tsx startsAWord, lib/fuzzy.ts,
+    trip picker, suggestions). No stray ", Tanzania" when a hotel has no town (23 places).
+  - Maps fit places into the open part of the screen (components/map/types.ts cameraForView/shiftForCover; Map tab passes
+    coverInsets: iPad side panel, phone sheet, top bar, rail). "Map of Bali" no longer lands under the panel.
+  - Dark Mode: Collections, Awards, rank lists, support forms, When box and the Map hotel card follow the phone's mode.
+  - Score of the Day uses the full-size photo over the 800 px bundled one (lib/bundledMedia.ts sharpHotelPhoto).
+  - Winter collections (Northern Lights, Christmas markets, Winter sun): saved copy key v2, refresh every 6 h, and
+    ota-update.yml now bundles the live stayodds-collections.json.
+- The Halcyon Private Isles Maldives (id raffles-maldives-meradhoo, kept so saved hearts/trips don't break):
+  - The Raffles Singapore "default social" picture (collection-photos.json) and the Raffles-era thumbnail replaced by
+    Marriott's aerial; 28 official Marriott photos (linked, not stored) in hotel-gallery.json (beach and overwater villas,
+    arrival jetty, aerials, pools, Yuzu, Bell Bar, overwater bar, spa, yoga, snorkelling).
+  - Brand Autograph Collection; standout/watch-out rewritten; Raffles/Jumeirah-era Tripadvisor + Google ratings dropped
+    (no_guest_rating + data files), its 3 Raffles YouTube videos, T+L Raffles review and awards rows deleted; Booking link
+    searches The Halcyon (apply_corrections.py now supports "upsert").
+  - New page address /stayodds/the-halcyon-private-isles-maldives/ (property-corrections "page_slug"; build_stayodds_domain.py).
+    /stayodds/raffles-maldives-meradhoo/, /hotels/raffles-maldives-meradhoo/ and /hotels/the-halcyon-private-isles-maldives/
+    forward to it (instant meta refresh + canonical; GitHub Pages can't send a real 301).
+  - Other rebrands checked (photo hosts vs new names): none still on old-brand photos. Nyungwe Tea Forest Resort (ex
+    One&Only Nyungwe House, now Rare Finds Collection) no longer shows the One&Only logo (brand Independent).
+  - LEFT: when Tripadvisor/Google show a post-Nov-2025 Halcyon rating with its own reviews, add it back (remove the
+    no_guest_rating line).
+- Regent: the current wordmark (IHG's official SVG, 900x175) replaces the old script logo (fetch_listed_logos.py entries can
+  set "box"). Copied into the app (assets/brand-logos/regent.png) for the next logo OTA and the widgets at the next build.
+- Sharper hotel logos: scripts/hires_hotel_logos.py + hires-hotel-logos.yml (720x240, same-logo check against the checked
+  file, output assets/hotel-logos-hd/ + data/hotel-logos-hd.json). App: lib/hotelLogos.ts gets hd sizes from that file and
+  shows stayodds.com/assets/hotel-logos-hd/<id>.png over the bundled logo (cards, plates, hotel pages; pins keep the bundled
+  one); N66 (next build) puts the HD files in the widgets/Watch/CarPlay. LEFT: when the run ends, check the HD sheet by eye,
+  run the app's scripts/sync-logos-from-site.py with a folder of CHECKED logos only, push an OTA.
+- Trip.com for Greater China hotels: 129 hotels matched to Trip.com ids (list in this session; Raffles at Galaxy, Aman Summer
+  Palace/Yihe and Star Tower skipped, no exact match); 112 scores read but not saved before the run was stopped. LEFT: re-run
+  the read (browser, trip.com page, /hotels/detail/?hotelId=<id> aggregateRating) and ingest with ingest_x.py rows
+  [id,'trip.com',score,10,reviews,'',url,1] (add 'trip.com':'Trip.com' to NAMES).
