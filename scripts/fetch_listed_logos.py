@@ -20,6 +20,7 @@ import io
 import json
 import re
 import sys
+import time
 import urllib.parse
 import urllib.request
 from pathlib import Path
@@ -61,14 +62,22 @@ def get(url: str, referer: str = "") -> bytes:
 def svg_to_png(svg: bytes) -> bytes:
     import cairosvg  # installed by the workflow
 
-    return cairosvg.svg2png(bytestring=svg, output_width=900)
+    t = svg.decode("utf-8", "ignore")
+    # CSS variables and currentColor (set by the page's stylesheet) mean nothing outside the page: draw them dark
+    t = re.sub(r"var\(--[^,)]+(?:,\s*([^)]+))?\)", lambda m: (m.group(1) or "#1d1d1b").strip(), t)
+    t = t.replace("currentColor", "#1d1d1b").replace("currentcolor", "#1d1d1b")
+    return cairosvg.svg2png(bytestring=t.encode("utf-8"), output_width=900)
 
 
 def page_svg(spec: str) -> bytes:
     url, _, marker = spec.partition("#")
     import html as _h
 
-    html = _h.unescape(get(url).decode("utf-8", "ignore"))
+    try:
+        html = _h.unescape(get(url).decode("utf-8", "ignore"))
+    except Exception:  # host blocks the runner: the Internet Archive's copy of the page
+        time.sleep(2)
+        html = _h.unescape(get("https://web.archive.org/web/2026id_/" + url).decode("utf-8", "ignore"))
     for m in re.finditer(r"<svg\b.*?</svg>", html, re.S | re.I):
         if marker in m.group(0):
             s = m.group(0)
@@ -101,6 +110,7 @@ def auto_candidates(site: str) -> list[str]:
         raw = get(site).decode("utf-8", "ignore")
     except Exception:  # site blocks the runner: use the Internet Archive's copy of the same page and images
         arch = "https://web.archive.org/web/2026id_/"
+        time.sleep(3)
         raw = get(arch + site).decode("utf-8", "ignore")
         wrap = lambda u: u if u.startswith(("svg", "data:")) or "web.archive.org" in u else arch + u  # noqa: E731
     page = _h.unescape(raw)
@@ -170,7 +180,13 @@ def load(u: str, referer: str) -> Image.Image:
     elif u.startswith("page-svg:"):
         raw = svg_to_png(page_svg(u[9:]))
     else:
-        raw = get(u, referer)
+        try:
+            raw = get(u, referer)
+        except Exception:  # host blocks the runner: the Internet Archive's copy of the same file
+            if "web.archive.org" in u:
+                raise
+            time.sleep(2)
+            raw = get("https://web.archive.org/web/2026id_/" + u)
         if raw.lstrip()[:5] in (b"<?xml", b"<svg ") or b"<svg" in raw[:400]:
             raw = svg_to_png(raw)
     return Image.open(io.BytesIO(raw)).convert("RGBA")

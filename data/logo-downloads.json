@@ -543,12 +543,12 @@
   "137-pillars-house": {
    "name": "137 Pillars House",
    "urls": [
-    "auto:https://137pillarshotels.com"
+    "page-svg:https://137pillarshotels.com/en/#M40.9 10.2h2.3"
    ],
    "page": "https://137pillarshotels.com",
-   "via": "the hotel's official site",
-   "official": true,
-   "redo": true
+   "via": "137 Pillars Hotels & Resorts (the hotel's group) official site",
+   "redo": true,
+   "official": true
   },
   "86-cannon-charleston": {
    "name": "86 Cannon Charleston",
@@ -599,11 +599,10 @@
   "aria-sky-suites": {
    "name": "ARIA Sky Suites",
    "urls": [
-    "auto:https://aria.mgmresorts.com/en/hotel/sky-suites.html"
+    "https://iconape.com/wp-content/files/ay/267100/svg/aria-resort-and-casino-logo-logo-icon-png-svg.png"
    ],
    "page": "https://aria.mgmresorts.com/en/hotel/sky-suites.html",
-   "via": "the hotel's official site",
-   "official": true,
+   "via": "ARIA Resort & Casino logo (copy on iconape.com, found via Bing Images)",
    "redo": true
   },
   "art-legacy-hotel-baixa-chiado": {
@@ -618,11 +617,10 @@
   "baros-maldives": {
    "name": "Baros Maldives",
    "urls": [
-    "auto:https://www.baros.com"
+    "https://anniversary.baros.com/wp-content/uploads/2023/12/baros-logo.png"
    ],
    "page": "https://www.baros.com",
-   "via": "the hotel's official site",
-   "official": true,
+   "via": "Baros' own anniversary site (anniversary.baros.com)",
    "redo": true
   },
   "barracuda-hotel-villas": {
@@ -637,11 +635,11 @@
   "beau-rivage-geneve": {
    "name": "Beau-Rivage Genève",
    "urls": [
-    "auto:https://www.beau-rivage.com"
+    "https://static-new.lhw.com/-/media/Images/CRM/Hotels/6806-Beau-Rivage-Geneve.png",
+    "https://www.corporatehealthservices.ch/wp-content/uploads/2023/11/logo-beau-rivage-geneve.png"
    ],
    "page": "https://www.beau-rivage.com",
-   "via": "the hotel's official site",
-   "official": true,
+   "via": "Leading Hotels of the World hotel page (static-new.lhw.com)",
    "redo": true
   },
   "bellustar-tokyo-a-pan-pacific-hotel": {
@@ -683,11 +681,12 @@
   "bulow-palais": {
    "name": "Bülow Palais",
    "urls": [
-    "auto:https://buelow-palais.de"
+    "https://buelow-palais.de/wp-content/uploads/2025/04/Bulow_Palais_Logo_Full_01-194x300.png",
+    "https://gutscheine.buelow-palais.de/wp-content/uploads/2025/10/Bulow_Palais_Logo_Full_01.png",
+    "https://buelow-palais.de/wp-content/uploads/2025/04/Bulow_Palais_Logo_01.svg"
    ],
    "page": "https://buelow-palais.de",
    "via": "the hotel's official site",
-   "official": true,
    "redo": true
   },
   "caerula-mar-club": {
@@ -711,11 +710,10 @@
   "cannua-lodge": {
    "name": "Cannúa Lodge",
    "urls": [
-    "auto:https://cannua.com"
+    "https://media.licdn.com/dms/image/v2/D4E0BAQFCT8KscnnxJQ/company-logo_200_200/B4EZ1mZeH0IsAM-/0/1775539446969?e=2147483647&v=beta&t=XN-GpTuE2eN2dlPED8LZA_S7MVj-XzwCPdJzr4oFryo"
    ],
    "page": "https://cannua.com",
-   "via": "the hotel's official site",
-   "official": true,
+   "via": "the hotel's LinkedIn page",
    "redo": true
   },
   "casa-1810-hotel-boutique": {
@@ -730,11 +728,11 @@
   "casa-chameleon-las-catalinas": {
    "name": "Casa Chameleon Las Catalinas",
    "urls": [
-    "auto:https://www.casachameleonhotels.com"
+    "https://www.casachameleonhotels.com/wp-content/uploads/2018/08/casa-chameleon-logo.png",
+    "https://www.casachameleonhotels.com/wp-content/uploads/2023/11/Logo-blanc-et-dore.svg"
    ],
    "page": "https://www.casachameleonhotels.com",
    "via": "the hotel's official site",
-   "official": true,
    "redo": true
   },
   "casa-san-agustin": {
@@ -776,11 +774,10 @@
   "civilian-hotel-new-york": {
    "name": "CIVILIAN Hotel",
    "urls": [
-    "auto:https://www.civilianhotel.com"
+    "https://media.licdn.com/dms/image/v2/C4D0BAQEwXvYBwG24mA/company-logo_200_200/company-logo_200_200/0/1630528002184?e=2147483647&v=beta&t=739su1y7ZVZ7k4-af3ikVCAXn3RLbzm1QJGub6WgUjA"
    ],
    "page": "https://www.civilianhotel.com",
-   "via": "the hotel's official site",
-   "official": true,
+   "via": "the hotel's LinkedIn page",
    "redo": true
   },
   "colima-71-casa-de-arte-hotel": {
@@ -822,11 +819,10 @@
   "desert-rock-resort": {
    "name": "Desert Rock Resort",
    "urls": [
-    "auto:https://desertrock.sa"
+    "https://knowksa.com/wp-content/uploads/2026/03/Desert-Rock-Resort-Logo.jpg"
    ],
    "page": "https://desertrock.sa",
-   "via": "the hotel's official site",
-   "official": true,
+   "via": "Desert Rock logo (knowksa.com, found via Bing Images)",
    "redo": true
   },
   "ecole-st-pierre-hotel": {
@@ -859,11 +855,11 @@
   "eq": {
    "name": "EQ",
    "urls": [
-    "auto:https://www.eqhotelkl.com"
+    "https://s41222.pcdn.co/wp-content/uploads/2024/07/EQ-Logo-V2-1.png",
+    "https://static.tacdn.com/img2/branding/hotels/EQ-Logo.png"
    ],
    "page": "https://www.eqhotelkl.com",
-   "via": "the hotel's official site",
-   "official": true,
+   "via": "EQ logo (Beauty Expo hotel list, found via Bing Images)",
    "redo": true
   },
   "ethereum-mykonos": {
@@ -988,11 +984,10 @@
   "hotel-eclat-beijing": {
    "name": "Hotel Éclat Beijing",
    "urls": [
-    "auto:https://www.eclathotels.com"
+    "https://luxurylifestyleawards.com/wp-content/uploads/2026/05/eclat-logo-01.png.webp"
    ],
    "page": "https://www.eclathotels.com",
-   "via": "the hotel's official site",
-   "official": true,
+   "via": "Luxury Lifestyle Awards winner page",
    "redo": true
   },
   "hotel-fariones-lanzarote": {
@@ -1225,11 +1220,10 @@
   "serras-barcelona": {
    "name": "Serras Barcelona",
    "urls": [
-    "auto:https://serrasbarcelona.com"
+    "https://vtlogo.com/wp-content/uploads/2020/09/the-serras-hotel-barcelona-vector-logo.png"
    ],
    "page": "https://serrasbarcelona.com",
-   "via": "the hotel's official site",
-   "official": true,
+   "via": "The Serras logo (vtlogo.com, found via Bing Images)",
    "redo": true
   },
   "shinta-mani-wild": {
@@ -1244,21 +1238,19 @@
   "silvan-safari-lodge": {
    "name": "Silvan Safari Lodge",
    "urls": [
-    "auto:https://www.silvansafari.com"
+    "https://www.africandreams.travel/uploads/2/4/1/8/24188171/editor/silvan-safari-logo.jpg?1642767506"
    ],
    "page": "https://www.silvansafari.com",
-   "via": "the hotel's official site",
-   "official": true,
+   "via": "Silvan Safari logo (African Dreams page, found via Bing Images)",
    "redo": true
   },
   "singer-palace-hotel-roma": {
    "name": "Singer Palace Hotel Roma",
    "urls": [
-    "auto:https://singerpalacehotel.com"
+    "https://singerpalacehotel.com/wp-content/uploads/2023/12/logo-w-768x256.png"
    ],
    "page": "https://singerpalacehotel.com",
    "via": "the hotel's official site",
-   "official": true,
    "redo": true
   },
   "siri-sala-private-thai-villa": {
@@ -1310,11 +1302,10 @@
   "the-hazelton-hotel": {
    "name": "The Hazelton Hotel",
    "urls": [
-    "auto:https://www.thehazeltonhotel.com"
+    "https://roltek.com/wp-content/uploads/2018/01/ClientLogo_Hazelton.jpg"
    ],
    "page": "https://www.thehazeltonhotel.com",
-   "via": "the hotel's official site",
-   "official": true,
+   "via": "Hazelton logo (client page, found via Bing Images)",
    "redo": true
   },
   "the-killarney-park": {
@@ -1329,11 +1320,10 @@
   "the-ned-doha": {
    "name": "The Ned Doha",
    "urls": [
-    "auto:https://www.thened.com"
+    "https://storage.googleapis.com/talentfunnel-cms-career-site-storage/the-ned/The_Ned_No_Location_Black_0ed29ac6f3/The_Ned_No_Location_Black_0ed29ac6f3.png"
    ],
    "page": "https://www.thened.com",
-   "via": "the hotel's official site",
-   "official": true,
+   "via": "The Ned careers site (careers.thened.com)",
    "redo": true
   },
   "the-omnia": {
@@ -1385,11 +1375,10 @@
   "the-whitney-hotel-boston": {
    "name": "The Whitney Hotel Boston",
    "urls": [
-    "auto:https://www.whitneyhotelboston.com"
+    "https://media.licdn.com/dms/image/v2/C4D0BAQHwaNO4aOGGBw/company-logo_200_200/company-logo_200_200/0/1631341563005?e=2147483647&v=beta&t=bG7yMb-r3MRtNT9im-6c_BarZUBWnLrpK"
    ],
    "page": "https://www.whitneyhotelboston.com",
-   "via": "the hotel's official site",
-   "official": true,
+   "via": "the hotel's LinkedIn page",
    "redo": true
   },
   "the-windsor-court": {
