@@ -1959,6 +1959,136 @@
   "hyatt-vancouver-downtown-alberni": {
    "name": "Hyatt Vancouver Downtown Alberni",
    "why": "no official site found in search"
+  },
+  "hotel-du-palais": {
+   "name": "Hôtel du Palais",
+   "site": "https://www.hotel-du-palais.com/",
+   "why": "no logo on the site"
+  },
+  "kulturhof-stanggass": {
+   "name": "Kulturhof Stanggass",
+   "site": "https://www.kulturhof.bayern/",
+   "why": "no logo on the site"
+  },
+  "le-burgundy": {
+   "name": "Le Burgundy",
+   "site": "https://www.leburgundy.com/",
+   "why": "no logo on the site"
+  },
+  "le-chalet-dadrien": {
+   "name": "Le Chalet d’Adrien",
+   "site": "https://chalet-adrien.com/",
+   "why": "site https://chalet-adrien.com/: <urlopen error _ssl.c:994: The handshake operation timed out>"
+  },
+  "le-negresco": {
+   "name": "Le Negresco",
+   "site": "https://www.lenegresco.com/",
+   "why": "site https://www.lenegresco.com/: HTTP Error 429: Too Many Requests"
+  },
+  "luisenhohe": {
+   "name": "Luisenhöhe",
+   "why": "no official site found in search"
+  },
+  "me-dubai": {
+   "name": "ME Dubai",
+   "site": "https://www.dubai.ae/",
+   "why": "site https://www.dubai.ae/: <urlopen error timed out>"
+  },
+  "maison-albar-limperator": {
+   "name": "Maison Albar - L’Imperator",
+   "why": "no official site found in search"
+  },
+  "mas-de-torrent": {
+   "name": "Mas de Torrent",
+   "why": "no official site found in search"
+  },
+  "myoken-ishiharaso": {
+   "name": "Myoken Ishiharaso",
+   "site": "https://www.m-ishiharaso.com/",
+   "why": "image did not look like a logo (https://www.m-ishiharaso.com/apple-touch-icon.png)"
+  },
+  "nustar-hotel-cebu": {
+   "name": "NUSTAR Hotel Cebu",
+   "site": "https://nustar.ph/",
+   "why": "site https://nustar.ph/: <urlopen error timed out>"
+  },
+  "number-sixteen-firmdale-hotels": {
+   "name": "Number Sixteen, Firmdale Hotels",
+   "why": "no official site found in search"
+  },
+  "ran-baas-the-palace": {
+   "name": "Ran Baas The Palace",
+   "why": "no official site found in search"
+  },
+  "refinery-hotel": {
+   "name": "Refinery Hotel",
+   "why": "no official site found in search"
+  },
+  "riad-fes": {
+   "name": "Riad Fes",
+   "site": "https://riadfes.com/",
+   "why": "no logo on the site"
+  },
+  "rooms-hotel-tbilisi": {
+   "name": "Rooms Hotel Tbilisi",
+   "why": "no official site found in search"
+  },
+  "saccharum": {
+   "name": "Saccharum",
+   "why": "no official site found in search"
+  },
+  "sela-chiangmai": {
+   "name": "Sela Chiangmai",
+   "site": "https://www.selachiangmai.com/",
+   "why": "no logo on the site"
+  },
+  "takanawa-hanakohro": {
+   "name": "Takanawa Hanakohro",
+   "site": "https://www.hilton.com/en/hotels/nrtthlx-takanawa-hanakohro/",
+   "why": "site https://www.hilton.com/en/hotels/nrtthlx-takanawa-hanakohro/: <urlopen error timed out>"
+  },
+  "tenuta-di-murlo": {
+   "name": "Tenuta di Murlo",
+   "site": "https://www.murlo.com/it/",
+   "why": "site https://www.murlo.com/it/: <urlopen error _ssl.c:994: The handshake operation timed out>"
+  },
+  "the-colony-hotel": {
+   "name": "The Colony Hotel",
+   "site": "https://thecolonypalmbeach.com/",
+   "why": "no logo on the site"
+  },
+  "torre-di-moravola": {
+   "name": "Torre di Moravola",
+   "site": "https://moravola.com/",
+   "why": "no logo on the site"
+  },
+  "villa-principe-leopoldo": {
+   "name": "Villa Principe Leopoldo",
+   "site": "https://www.leopoldohotel.com/",
+   "why": "no logo on the site"
+  },
+  "weekapaug-inn": {
+   "name": "Weekapaug Inn",
+   "site": "https://weekapauginn.com/",
+   "why": "site https://weekapauginn.com/: <urlopen error timed out>"
+  },
+  "arrecife-gran-hotel-lanzarote": {
+   "name": "Arrecife Gran Hotel & Spa",
+   "why": "no official site found in search"
+  },
+  "atami-izusan-karaku": {
+   "name": "Atami Izusan Karaku",
+   "why": "no official site found in search"
+  },
+  "auberge-du-jeu-de-paume": {
+   "name": "Auberge du Jeu de Paume",
+   "site": "https://aubergedujeudepaumechantilly.fr/",
+   "why": "no logo on the site"
+  },
+  "balzac": {
+   "name": "Balzac",
+   "site": "https://balzac-paris.com/",
+   "why": "site https://balzac-paris.com/: <urlopen error _ssl.c:994: The handshake operation timed out>"
   }
  }
 }
