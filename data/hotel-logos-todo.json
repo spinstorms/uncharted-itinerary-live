@@ -1522,6 +1522,191 @@
   "la-bastide-de-gordes": {
    "name": "La Bastide de Gordes",
    "why": "no official site found in search"
+  },
+  "la-posta-vecchia-hotel-ladispoli": {
+   "name": "La Posta Vecchia Hotel Ladispoli",
+   "why": "no official site found in search"
+  },
+  "la-sultana-oualidia": {
+   "name": "La Sultana Oualidia",
+   "why": "no official site found in search"
+  },
+  "le-couvent-des-minimes-un-hotel-and-spa-loccitane-en-provenc": {
+   "name": "Le Couvent des Minimes, Un Hôtel & Spa L'Occitane en Provence",
+   "why": "no official site found in search"
+  },
+  "linthwaite-house-hotel": {
+   "name": "Linthwaite House Hotel",
+   "why": "no official site found in search"
+  },
+  "lotte-hotel-seattle": {
+   "name": "Lotte Hotel Seattle",
+   "site": "https://www.lottehotelseattle.com/",
+   "why": "site https://www.lottehotelseattle.com/: HTTP Error 429: Too Many Requests"
+  },
+  "mezzatorre-hotel-thermal-spa": {
+   "name": "Mezzatorre Hotel & Thermal Spa",
+   "site": "https://www.mezzatorre.com/",
+   "why": "site https://www.mezzatorre.com/: <urlopen error timed out>"
+  },
+  "mia-saigon-luxury-boutique-hotel": {
+   "name": "Mia Saigon – Luxury Boutique Hotel",
+   "site": "https://www.miasaigon.com/",
+   "why": "no logo on the site"
+  },
+  "mondrian-cannes": {
+   "name": "Mondrian Cannes",
+   "site": "https://mondrian.hotelcannes.org/",
+   "why": "no logo on the site"
+  },
+  "mondrian-doha": {
+   "name": "Mondrian Doha",
+   "site": "https://mondrian.dohahotelsqatar.com/",
+   "why": "svgtext:<svg class=\"svg-icon svg-icon-header-dropdown\"> <use xmlns:xlink=\"http:/: The SVG size is undefined"
+  },
+  "montanema-handmade-village": {
+   "name": "Montanema Handmade Village",
+   "site": "https://www.montanema.gr/",
+   "why": "site https://www.montanema.gr/: <urlopen error timed out>"
+  },
+  "oku-kos": {
+   "name": "OKU Kos",
+   "site": "https://oku-kos.kos-villas.com/",
+   "why": "no logo on the site"
+  },
+  "octant-praia-verde": {
+   "name": "Octant Praia Verde",
+   "why": "no official site found in search"
+  },
+  "palacio-de-luces": {
+   "name": "Palacio de Luces",
+   "why": "no official site found in search"
+  },
+  "palazzo-talia": {
+   "name": "Palazzo Tàlia",
+   "site": "https://www.palazzotalia.com/",
+   "why": "site https://www.palazzotalia.com/: <urlopen error timed out>"
+  },
+  "palacio-ludovice-wine-experience-hotel": {
+   "name": "Palácio Ludovice Wine Experience Hotel",
+   "site": "https://www.palacioludovice.com/",
+   "why": "no logo on the site"
+  },
+  "park-terrace-hotel": {
+   "name": "Park Terrace Hotel",
+   "why": "no official site found in search"
+  },
+  "penha-longa-resort": {
+   "name": "Penha Longa Resort",
+   "site": "https://www.penhalongahotel.com/",
+   "why": "site https://www.penhalongahotel.com/: HTTP Error 429: Too Many Requests"
+  },
+  "redchurch-townhouse": {
+   "name": "Redchurch Townhouse",
+   "why": "no official site found in search"
+  },
+  "royal-champagne-hotel-and-spa": {
+   "name": "Royal Champagne Hotel & Spa",
+   "site": "https://royalchampagne.com/",
+   "why": "no logo on the site"
+  },
+  "shishi-iwa-house-karuizawa": {
+   "name": "SHISHI-IWA-HOUSE Karuizawa",
+   "site": "https://www.shishiiwahouse.jp/",
+   "why": "image did not look like a logo (svgtext:<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 450.32 28.11\">\n<g i)"
+  },
+  "singlethread-farm-inn": {
+   "name": "SingleThread Farm Inn",
+   "site": "https://singlethreadfarms.com/",
+   "why": "site https://singlethreadfarms.com/: <urlopen error timed out>"
+  },
+  "sumaq-machu-picchu-hotel": {
+   "name": "Sumaq Machu Picchu Hotel",
+   "why": "no official site found in search"
+  },
+  "the-hiramatsu-hotels-resorts-kashikojima": {
+   "name": "THE HIRAMATSU HOTELS & RESORTS Kashikojima",
+   "why": "no official site found in search"
+  },
+  "the-hiramatsu-hotels-resorts-sengokuhara": {
+   "name": "THE HIRAMATSU HOTELS & RESORTS SENGOKUHARA",
+   "why": "no official site found in search"
+  },
+  "terrass-hotel": {
+   "name": "Terrass Hotel",
+   "why": "no official site found in search"
+  },
+  "the-blue-fox-hotel": {
+   "name": "The Blue Fox Hotel",
+   "why": "no official site found in search"
+  },
+  "the-lincoln-hotel": {
+   "name": "The Lincoln Hotel",
+   "site": "https://www.lincolnhotelmaine.com/",
+   "why": "site https://www.lincolnhotelmaine.com/: <urlopen error _ssl.c:994: The handshake operation timed out>"
+  },
+  "the-loren-pink-beach-bermuda": {
+   "name": "The Loren at Pink Beach",
+   "why": "no official site found in search"
+  },
+  "the-myst-dong-khoi": {
+   "name": "The Myst Dong Khoi",
+   "why": "no official site found in search"
+  },
+  "the-pavilions-phuket": {
+   "name": "The Pavilions Phuket",
+   "why": "no official site found in search"
+  },
+  "the-retreat-blue-lagoon-iceland": {
+   "name": "The Retreat at Blue Lagoon Iceland",
+   "site": "https://www.bluelagoon.com/",
+   "why": "site https://www.bluelagoon.com/: <urlopen error timed out>"
+  },
+  "the-rittenhouse-hotel": {
+   "name": "The Rittenhouse Hotel",
+   "site": "https://www.rittenhousehotel.com/",
+   "why": "site https://www.rittenhousehotel.com/: <urlopen error timed out>"
+  },
+  "the-telegraph-hotel": {
+   "name": "The Telegraph Hotel",
+   "why": "no official site found in search"
+  },
+  "the-whiteface-lodge": {
+   "name": "The Whiteface Lodge",
+   "site": "https://www.thewhitefacelodge.com/",
+   "why": "site https://www.thewhitefacelodge.com/: <urlopen error timed out>"
+  },
+  "villa-treville-positano": {
+   "name": "Villa Treville",
+   "site": "https://villatreville.com/",
+   "why": "site https://villatreville.com/: <urlopen error timed out>"
+  },
+  "warwick-le-crystal": {
+   "name": "Warwick Le Crystal",
+   "site": "https://warwicklecrystal.hotelmontreal.org/",
+   "why": "no logo on the site"
+  },
+  "wine-books-lisboa": {
+   "name": "Wine & Books Lisboa",
+   "why": "no official site found in search"
+  },
+  "yanbai-villa-beijing": {
+   "name": "Yanbai Villa, Beijing",
+   "site": "https://www.hilton.com/en/hotels/pekyvlx-yanbai-villa/",
+   "why": "site https://www.hilton.com/en/hotels/pekyvlx-yanbai-villa/: <urlopen error timed out>"
+  },
+  "ette-hotel": {
+   "name": "ette hotel",
+   "why": "no official site found in search"
+  },
+  "beach-plum-farm-cottages": {
+   "name": " Beach Plum Farm Cottages",
+   "site": "https://www.caperesorts.com/beach-plum-farm",
+   "why": "site https://www.caperesorts.com/beach-plum-farm: <urlopen error _ssl.c:994: The handshake operation timed out>"
+  },
+  "arrive-wilmington": {
+   "name": "ARRIVE Wilmington",
+   "why": "no official site found in search"
   }
  }
 }
