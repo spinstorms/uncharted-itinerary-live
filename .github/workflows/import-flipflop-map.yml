@@ -7,9 +7,6 @@ on:
         description: "Only show what would be written"
         type: boolean
         default: false
-  push:
-    branches: [main]
-    paths: [data/flipflop-master-map-2026-12.json]
 
 permissions:
   contents: write  # the held-write queue (data/supabase-queue/) is committed back
