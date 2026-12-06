@@ -384,6 +384,20 @@ def sync_price_snapshots(props: list[dict[str, Any]], nuitee_key: str) -> None:
             }
 
     out_path = ROOT / "data" / "price-snapshots.json"
+    # a hotel with no room on this run's sample dates keeps its last price for up to 5 weeks (same LiteAPI link),
+    # so it doesn't drop out of the price charts for a week because one date was full
+    try:
+        prev = json.loads(out_path.read_text(encoding="utf-8")).get("prices") or {}
+    except Exception:
+        prev = {}
+    linked = {slug for slugs in id_by_nuitee.values() for slug in slugs}
+    cutoff = (date.today() - timedelta(days=35)).isoformat()
+    kept = 0
+    for slug, snap in prev.items():
+        if slug not in snapshots and slug in linked and str(snap.get("checkedAt") or "") >= cutoff:
+            snapshots[slug] = snap
+            kept += 1
+    print(f"Kept {kept} recent prices for hotels with no room on this run's dates")
     out_path.write_text(
         json.dumps(
             {
