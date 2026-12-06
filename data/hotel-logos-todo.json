@@ -1257,6 +1257,152 @@
    "name": "La Zebra",
    "site": "https://www.lazebratulum.com/",
    "why": "no logo on the site"
+  },
+  "lake-nona-wave-hotel": {
+   "name": "Lake Nona Wave Hotel",
+   "site": "https://www.lakenonawavehotel.com/",
+   "why": "no logo on the site"
+  },
+  "les-haras": {
+   "name": "Les Haras",
+   "site": "https://les-haras-hotel.com/",
+   "why": "no logo on the site"
+  },
+  "les-lumieres-versailles": {
+   "name": "Les Lumières Versailles",
+   "site": "https://2lcollection.com/fr/les-lumieres.html",
+   "why": "no logo on the site"
+  },
+  "manoir-de-lan-kerellec": {
+   "name": "Manoir de Lan-Kerellec",
+   "site": "https://lankerellec.com/",
+   "why": "no logo on the site"
+  },
+  "matachica-resort-spa": {
+   "name": "Matachica Resort & Spa",
+   "why": "no official site found in search"
+  },
+  "memmo-principe-real": {
+   "name": "Memmo Príncipe Real",
+   "why": "no official site found in search"
+  },
+  "morgans-rock-reserve-ecolodge": {
+   "name": "Morgan’s Rock Reserve & Ecolodge",
+   "site": "https://www.morgansrock.com/",
+   "why": "no logo on the site"
+  },
+  "octant-douro": {
+   "name": "Octant Douro",
+   "site": "https://book.douro41.com/",
+   "why": "site https://book.douro41.com/: HTTP Error 429: Too Many Requests"
+  },
+  "palacio-can-marques": {
+   "name": "Palacio Can Marqués",
+   "why": "no official site found in search"
+  },
+  "palacio-de-los-duques-gran-melia": {
+   "name": "Palacio de los Duques, Gran Meliá",
+   "site": "https://www.melia.com/",
+   "why": "site https://www.melia.com/: HTTP Error 429: Too Many Requests"
+  },
+  "pillows-grand-boutique-hotel-reylof-ghent": {
+   "name": "Pillows Grand Boutique Hotel Reylof Ghent",
+   "why": "no official site found in search"
+  },
+  "roki-collection-queenstown": {
+   "name": "ROKI Collection Queenstown",
+   "site": "https://roki-collection.com/",
+   "why": "site https://roki-collection.com/: <urlopen error timed out>"
+  },
+  "rajmahal-palace-raas-jaipur": {
+   "name": "Rajmahal Palace RAAS Jaipur",
+   "why": "no official site found in search"
+  },
+  "santa-teresa-rio-mgallery": {
+   "name": "Santa Teresa Rio - MGallery",
+   "site": "https://santateresariodejaneiromgallerycollection.hotelriodejaneiro.org/",
+   "why": "site https://santateresariodejaneiromgallerycollection.hotelriodejaneiro.org/: HTTP Error 404: NOT FOUND"
+  },
+  "sapa-clay-house": {
+   "name": "Sapa Clay House",
+   "why": "no official site found in search"
+  },
+  "seven-visions-resort-places-the-dvin": {
+   "name": "Seven Visions Resort & Places, The Dvin",
+   "why": "no official site found in search"
+  },
+  "sparrows-lodge": {
+   "name": "Sparrows Lodge",
+   "site": "https://sparrowslodge.com/",
+   "why": "site https://sparrowslodge.com/: <urlopen error timed out>"
+  },
+  "stein-eriksen-lodge": {
+   "name": "Stein Eriksen Lodge",
+   "site": "https://www.steinlodge.com/",
+   "why": "no logo on the site"
+  },
+  "the-broadmoor": {
+   "name": "The Broadmoor",
+   "site": "https://www.broadmoor.com/",
+   "why": "site https://www.broadmoor.com/: <urlopen error _ssl.c:994: The handshake operation timed out>"
+  },
+  "the-carlton-moscow": {
+   "name": "The Carlton, Moscow",
+   "site": "https://carltonmoscow.com/",
+   "why": "no logo on the site"
+  },
+  "the-chanler-at-cliff-walk": {
+   "name": "The Chanler at Cliff Walk",
+   "site": "https://www.thechanler.com/",
+   "why": "site https://www.thechanler.com/: HTTP Error 403: Forbidden"
+  },
+  "the-clements-hotel": {
+   "name": "The Clements Hotel",
+   "site": "https://clements.co.nz/",
+   "why": "site https://clements.co.nz/: <urlopen error timed out>"
+  },
+  "the-collector-luxury-inn-gardens": {
+   "name": "The Collector - Luxury Inn & Gardens",
+   "site": "https://www.thecollectorinn.com/",
+   "why": "site https://www.thecollectorinn.com/: <urlopen error timed out>"
+  },
+  "the-james-suite-hotel-firenze-1564": {
+   "name": "The James Suite Hotel Firenze 1564",
+   "why": "no official site found in search"
+  },
+  "the-plaza-hotel-pioneer-park": {
+   "name": "The Plaza Hotel Pioneer Park",
+   "site": "https://www.plazahotelelpaso.com/",
+   "why": "site https://www.plazahotelelpaso.com/: <urlopen error timed out>"
+  },
+  "the-post-oak-hotel-at-uptown-houston": {
+   "name": "The Post Oak Hotel at Uptown Houston",
+   "site": "https://www.thepostoakhotel.com/",
+   "why": "no logo on the site"
+  },
+  "the-standard-hua-hin": {
+   "name": "The Standard, Hua Hin",
+   "why": "no official site found in search"
+  },
+  "the-stavrand": {
+   "name": "The Stavrand",
+   "site": "https://www.thestavrand.com/",
+   "why": "site https://www.thestavrand.com/: <urlopen error timed out>"
+  },
+  "the-sukhothai-bangkok": {
+   "name": "The Sukhothai Bangkok",
+   "site": "https://bangkok.sukhothai.com/",
+   "why": "no logo on the site"
+  },
+  "the-woodward": {
+   "name": "The Woodward",
+   "site": "https://the-woodward-an-oetker-collection.genevahotelsweb.com/",
+   "why": "svgtext:<svg class=\"svg-icon svg-icon-header-dropdown\"> <use xmlns:xlink=\"http:/: The SVG size is undefined"
+  },
+  "villa-sielen-diva": {
+   "name": "Villa Sielen Diva",
+   "site": "https://www.sielendiva.com/",
+   "why": "site https://www.sielendiva.com/: HTTP Error 429: Too Many Requests"
   }
  }
 }
