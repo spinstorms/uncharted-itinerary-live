@@ -380,6 +380,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "ac-hotel-bratislava-old-town": {
+   "locationId": 22980246,
+   "name": "AC Hotel Bratislava Old Town",
+   "rating": 4.2,
+   "reviewCount": 136,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g274924-d22980246-Reviews-AC_Hotel_Bratislava_Old_Town-Bratislava_Bratislava_Region.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "ace-hotel-kyoto": {
    "locationId": 20264752,
    "name": "Ace Hotel Kyoto",
@@ -774,6 +786,18 @@
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
   },
+  "aliana-boutique-sapa-hotel-spa": {
+   "locationId": 12158095,
+   "name": "ALIANA BOUTIQUE SAPA HOTEL & SPA",
+   "rating": 5,
+   "reviewCount": 1207,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g311304-d12158095-Reviews-ALIANA_Boutique_Sapa_Hotel_Spa-Sapa_Lao_Cai_Province.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "aliee-istanbul": {
    "locationId": 33087555,
    "name": "Aliée Istanbul - A Paris Society Collection Hotel",
@@ -1006,6 +1030,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g293916-d1849240-Reviews-Aloft_by_Marriott_Bangkok_Sukhumvit_11-Bangkok.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-02"
+  },
+  "aloft-by-marriott-langkawi-pantai-tengah": {
+   "locationId": 15213191,
+   "name": "Aloft by Marriott Langkawi Pantai Tengah",
+   "rating": 4.7,
+   "reviewCount": 1343,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g298283-d15213191-Reviews-Aloft_by_Marriott_Langkawi_Pantai_Tengah-Langkawi_Langkawi_District_Kedah.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "aloft-kuala-lumpur-sentral": {
    "locationId": 3730389,
@@ -2170,6 +2206,18 @@
    "status": "OPEN",
    "fetched": "2026-11-29"
   },
+  "andaz-dubai-the-palm": {
+   "locationId": 18717680,
+   "name": "Andaz Dubai The Palm, By Hyatt",
+   "rating": 4.7,
+   "reviewCount": 2286,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g295424-d18717680-Reviews-Andaz_Dubai_The_Palm_By_Hyatt-Dubai_Emirate_of_Dubai.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "andaz-london-liverpool-street": {
    "locationId": 798951,
    "name": "Andaz London Liverpool Street By Hyatt",
@@ -2534,6 +2582,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g294209-d8426025-Reviews-Angama_Mara-Maasai_Mara_National_Reserve_Rift_Valley_Province.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "angsana-riads-collection-morocco": {
+   "locationId": 628885,
+   "name": "Marrakech Riads, Angsana Heritage Collection",
+   "rating": 4.7,
+   "reviewCount": 1510,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g293734-d628885-Reviews-Marrakech_Riads_Angsana_Heritage_Collection-Marrakech_Marrakech_Safi.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "anna-bel": {
    "locationId": 28039414,
@@ -3096,6 +3156,18 @@
    "status": "OPEN",
    "fetched": "2026-12-01"
   },
+  "athens-capital-hotel-mgallery-collection": {
+   "locationId": 19892005,
+   "name": "Athens Capital Center Hotel-MGallery Collection",
+   "rating": 4.7,
+   "reviewCount": 506,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g189400-d19892005-Reviews-Athens_Capital_Center_Hotel_MGallery_Collection-Athens_Attica.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "atlantis-sanya": {
    "locationId": 13391001,
    "name": "Atlantis Sanya",
@@ -3266,6 +3338,18 @@
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
   },
+  "avani-quy-nhon-resort": {
+   "locationId": 578208,
+   "name": "AVANI QUY NHON RESORT",
+   "rating": 4.6,
+   "reviewCount": 1059,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g608528-d578208-Reviews-Avani_Quy_Nhon_Resort-Quy_Nhon_Binh_Dinh_Province.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "awasi-atacama-chile": {
    "locationId": 639316,
    "name": "Awasi Atacama - Relais & Chateaux",
@@ -3356,6 +3440,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g293956-d25929362-Reviews-Ayan_Zalaat-Ulaanbaatar.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-01"
+  },
+  "ayana-komodo-waecicu-beach": {
+   "locationId": 14167975,
+   "name": "AYANA KOMODO WAECICU BEACH",
+   "rating": 4.8,
+   "reviewCount": 1652,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g1777483-d14167975-Reviews-AYANA_Komodo_Waecicu_Beach-Labuan_Bajo_Flores_East_Nusa_Tenggara.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "ayana-resort-bali": {
    "locationId": 302249,
@@ -3858,6 +3954,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "barcelo-maya-riviera": {
+   "locationId": 17424258,
+   "name": "BARCELÓ MAYA RIVIERA",
+   "rating": 4.5,
+   "reviewCount": 8170,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g27717290-d17424258-Reviews-Barcelo_Maya_Riviera-Barcelo_Maya_Solidaridad_Yucatan_Peninsula.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "barcelo-playa-blanca-lanzarote": {
    "locationId": 25364890,
    "name": "BARCELO PLAYA BLANCA",
@@ -3868,6 +3976,18 @@
    "url": "https://www.tripadvisor.co.uk/Hotel_Review-g21187627-d25364890-Reviews-Barcelo_Playa_Blanca-Playa_Blanca_Lanzarote_Canary_Islands.html",
    "status": "OPEN",
    "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "barcelo-portinatx-adults-only": {
+   "locationId": 1168214,
+   "name": "BARCELÓ PORTINATX",
+   "rating": 4.6,
+   "reviewCount": 1766,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g667128-d1168214-Reviews-Barcelo_Portinatx-Portinatx_Sant_Joan_de_Labritja_Ibiza_Balearic_Islands.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
    "source": "browser (Tripadvisor listing via Google result)"
   },
   "barcelo-santiago-tenerife": {
@@ -6034,6 +6154,30 @@
    "status": "OPEN",
    "fetched": "2026-12-01"
   },
+  "caption-namba-osaka": {
+   "locationId": 27951573,
+   "name": "Caption by Hyatt Namba Osaka",
+   "rating": 4.3,
+   "reviewCount": 151,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g14127623-d27951573-Reviews-Caption_by_Hyatt_Namba_Osaka-Chuo_Osaka_Osaka_Prefecture_Kinki.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "caravelle-hotel": {
+   "locationId": 306255,
+   "name": "CARAVELLE SAIGON",
+   "rating": 4.7,
+   "reviewCount": 1945,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g293925-d306255-Reviews-Caravelle_Saigon-Ho_Chi_Minh_City.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "carlisle-bay-antigua": {
    "locationId": 287666,
    "name": "Carlisle Bay Antigua",
@@ -6865,6 +7009,30 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "centara-muscat-hotel-oman": {
+   "locationId": 12283444,
+   "name": "CENTARA MUSCAT HOTEL OMAN",
+   "rating": 4.3,
+   "reviewCount": 786,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g1940497-d12283444-Reviews-Centara_Muscat_Hotel_Oman-Muscat_Muscat_Governorate.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "centara-reserve-samui": {
+   "locationId": 506952,
+   "name": "CENTARA RESERVE SAMUI",
+   "rating": 4.9,
+   "reviewCount": 1331,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g676072-d506952-Reviews-Centara_Reserve_Samui-Chaweng_Bophut_Ko_Samui_Surat_Thani_Province.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "central-hotel-boutique": {
    "locationId": 15247896,
    "name": "CENTRAL HOTEL BOUTIQUE",
@@ -7418,6 +7586,18 @@
    "status": "OPEN",
    "fetched": "2026-11-29"
   },
+  "chen-sea-resort-spa-phu-quoc": {
+   "locationId": 1308229,
+   "name": "Chen Sea Resort & Spa Phu Quoc",
+   "rating": 4.7,
+   "reviewCount": 1669,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g23779430-d1308229-Reviews-Chen_Sea_Resort_Spa_Phu_Quoc-Cua_Duong_Phu_Quoc_Island_Kien_Giang_Province.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "chenot-palace-weggis": {
    "locationId": 20943567,
    "name": "Chenot Palace Weggis",
@@ -7609,6 +7789,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g1605214-d25001845-Reviews-Chozos_Resort-Agrelo_Mendoza.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-01"
+  },
+  "chuini-zanzibar-beach-lodge": {
+   "locationId": 648094,
+   "name": "CHUINI ZANZIBAR LODGE",
+   "rating": 4.3,
+   "reviewCount": 147,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g1170757-d648094-Reviews-Chuini_Zanzibar_Lodge-Bububu_Zanzibar_Island_Zanzibar_Archipelago.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "ciel-dubai-marina": {
    "locationId": 33280177,
@@ -8520,6 +8712,18 @@
    "status": "TEMPORARILY_CLOSED",
    "fetched": "2026-11-25"
   },
+  "coral-bay-resort-phu-quoc": {
+   "locationId": 5821035,
+   "name": "CORAL BAY RESORT",
+   "rating": 4.1,
+   "reviewCount": 190,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g1184679-d5821035-Reviews-Coral_Bay_Resort-Duong_Dong_Phu_Quoc_Island_Kien_Giang_Province.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "coral-reef-club-barbados": {
    "locationId": 150698,
    "name": "Coral Reef Club",
@@ -8722,6 +8926,18 @@
    "url": "https://www.tripadvisor.co.uk/Hotel_Review-g293916-d25564958-Reviews-Courtyard_by_Marriott_Bangkok_Sukhumvit_20-Bangkok.html",
    "status": "OPEN",
    "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "courtyard-by-marriott-baku": {
+   "locationId": 23406466,
+   "name": "COURTYARD BY MARRIOTT BAKU",
+   "rating": 4.5,
+   "reviewCount": 271,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g293934-d23406466-Reviews-Courtyard_by_Marriott_Baku-Baku_Absheron_Region.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
    "source": "browser (Tripadvisor listing via Google result)"
   },
   "courtyard-by-marriott-bali-seminyak-resort": {
@@ -8942,6 +9158,18 @@
    "status": "OPEN",
    "fetched": "2026-12-01"
   },
+  "crown-retreat-resort-quy-nhon": {
+   "locationId": 13326610,
+   "name": "CROWN RETREAT QUY NHON",
+   "rating": 4.3,
+   "reviewCount": 132,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g608528-d13326610-Reviews-Crown_Retreat_Quy_Nhon-Quy_Nhon_Binh_Dinh_Province.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "crown-sydney": {
    "locationId": 22851015,
    "name": "Crown Sydney",
@@ -8976,6 +9204,18 @@
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
   },
+  "crowne-plaza-budapest": {
+   "locationId": 23394053,
+   "name": "Crowne Plaza Budapest By Ihg",
+   "rating": 4.9,
+   "reviewCount": 421,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g274887-d23394053-Reviews-Crowne_Plaza_Budapest_By_IHG-Budapest_Central_Hungary.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "crowne-plaza-changi-airport": {
    "locationId": 1086295,
    "name": "Crowne Plaza Changi Airport By IHG",
@@ -8986,6 +9226,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g294265-d1086295-Reviews-Crowne_Plaza_Changi_Airport_By_IHG-Singapore.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "crowne-plaza-phu-quoc-starbay": {
+   "locationId": 21366688,
+   "name": "Crowne Plaza Phu Quoc Starbay by IHG",
+   "rating": 4.8,
+   "reviewCount": 904,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g12666019-d21366688-Reviews-Crowne_Plaza_Phu_Quoc_Starbay_by_IHG-Ganh_Dau_Phu_Quoc_Island_Kien_Giang_Province.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "crystalbrook-albion": {
    "locationId": 14086996,
@@ -9789,6 +10041,18 @@
    "status": "OPEN",
    "fetched": "2026-12-01"
   },
+  "doubletree-by-hilton-bodrum-isil-club-all-inclusive-resort": {
+   "locationId": 296937,
+   "name": "Doubletree by Hilton Bodrum Isil Club Resort",
+   "rating": 4.4,
+   "reviewCount": 2080,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g298663-d296937-Reviews-Doubletree_by_Hilton_Bodrum_Isil_Club_Resort-Torba_Bodrum_District_Mugla_Province_Turki.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "downtown-l-a-proper-hotel": {
    "locationId": 19900021,
    "name": "DOWNTOWN LA PROPER HOTEL",
@@ -9811,6 +10075,18 @@
    "url": "https://www.tripadvisor.co.uk/Hotel_Review-g49673-d17752361-Reviews-Dreamers-Wilmington_North_Carolina.html",
    "status": "OPEN",
    "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "dreams-bahia-mita-surf-spa-resort": {
+   "locationId": 23546474,
+   "name": "Dreams Bahia Mita Surf & Spa Resort",
+   "rating": 4.5,
+   "reviewCount": 3802,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g499443-d23546474-Reviews-Dreams_Bahia_Mita_Surf_Spa_Resort-Punta_de_Mita_Pacific_Coast.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
    "source": "browser (Tripadvisor listing via Google result)"
   },
   "dreams-lanzarote-playa-dorada": {
@@ -10016,6 +10292,18 @@
    "url": "https://www.tripadvisor.co.uk/Hotel_Review-g34415-d240236-Reviews-Eau_Resort_Spa-Manalapan_Florida.html",
    "status": "OPEN",
    "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "eco-palms-house-sapa-retreat": {
+   "locationId": 8299368,
+   "name": "ECO PALMS HOUSE",
+   "rating": 4.9,
+   "reviewCount": 1157,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g311304-d8299368-Reviews-Eco_Palms_House-Sapa_Lao_Cai_Province.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
    "source": "browser (Tripadvisor listing via Google result)"
   },
   "ecole-st-pierre-hotel": {
@@ -10280,6 +10568,18 @@
    "url": "https://www.tripadvisor.co.uk/Hotel_Review-g317085-d1234519-Reviews-The_Manor_at_Ngorongoro-Ngorongoro_Conservation_Area_Arusha_Region.html",
    "status": "OPEN",
    "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "elia-palatino": {
+   "locationId": 12274476,
+   "name": "ELIA PALATINO",
+   "rating": 4.2,
+   "reviewCount": 38,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g189415-d12274476-Reviews-Elia_Palatino-Chania_Town_Chania_Prefecture_Crete.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
    "source": "browser (Tripadvisor listing via Google result)"
   },
   "eliamos-villas-hotel-and-spa": {
@@ -10929,6 +11229,18 @@
    "status": "OPEN",
    "fetched": "2026-12-02"
   },
+  "fairfield-by-marriott-chow-kit-kuala-lumpur": {
+   "locationId": 23610681,
+   "name": "FAIRFIELD BY MARRIOTT CHOW KIT KUALA LUMPUR",
+   "rating": 4.3,
+   "reviewCount": 174,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g298570-d23610681-Reviews-Fairfield_by_Marriott_Chow_Kit_Kuala_Lumpur-Kuala_Lumpur_Wilayah_Persekutuan.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "fairmont-ambassador-seoul": {
    "locationId": 22957164,
    "name": "Fairmont Ambassador Seoul",
@@ -11541,6 +11853,18 @@
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
   },
+  "fiesta-americana-condesa-cancun-all-inclusive": {
+   "locationId": 152680,
+   "name": "Fiesta Americana Condesa Cancun All Inclusive",
+   "rating": 4.6,
+   "reviewCount": 17968,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g150807-d152680-Reviews-Fiesta_Americana_Condesa_Cancun_All_Inclusive-Cancun_Yucatan_Peninsula.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "fiji-marriott-resort-momi-bay": {
    "locationId": 12080937,
    "name": "Fiji Marriott Resort Momi Bay",
@@ -11785,6 +12109,30 @@
    "url": "https://www.tripadvisor.co.uk/Hotel_Review-g2716236-d19141329-Reviews-Fouquet_s_Saint_Barth-Lurin_St_Barthelemy.html",
    "status": "OPEN",
    "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "four-points-by-sheraton-dar-es-salaam-new-africa": {
+   "locationId": 305500,
+   "name": "FOUR POINTS BY SHERATON DAR ES SALAAM NEW ...",
+   "rating": 4.2,
+   "reviewCount": 757,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g293748-d305500-Reviews-Four_Points_by_Sheraton_Dar_es_Salaam_New_Africa-Dar_es_Salaam_Dar_Es_Salaam_Region.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "four-points-by-sheraton-josun-seoul-station": {
+   "locationId": 7834720,
+   "name": "Four Points by Sheraton Josun, Seoul Station",
+   "rating": 4.2,
+   "reviewCount": 1064,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g294197-d7834720-Reviews-Four_Points_by_Sheraton_Josun_Seoul_Station-Seoul.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
    "source": "browser (Tripadvisor listing via Google result)"
   },
   "four-seasons-anguilla": {
@@ -13308,6 +13656,18 @@
    "status": "OPEN",
    "fetched": "2026-12-01"
   },
+  "fusion-resort-cam-ranh": {
+   "locationId": 7905210,
+   "name": "FUSION RESORT CAM RANH",
+   "rating": 4.7,
+   "reviewCount": 971,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g18928520-d7905210-Reviews-Fusion_Resort_Cam_Ranh-Cam_Hai_Dong_Cam_Lam_District_Khanh_Hoa_Province.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "futangue-hotel-spa": {
    "locationId": 13323590,
    "name": "Futangue Hotel & Spa",
@@ -14325,6 +14685,126 @@
    "status": "TEMPORARILY_CLOSED",
    "fetched": "2026-12-01"
   },
+  "grand-hyatt-amman": {
+   "locationId": 308142,
+   "name": "GRAND HYATT AMMAN",
+   "rating": 4.5,
+   "reviewCount": 2542,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g293986-d308142-Reviews-Grand_Hyatt_Amman-Amman_Amman_Governorate.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "grand-hyatt-athens": {
+   "locationId": 15009871,
+   "name": "GRAND HYATT ATHENS",
+   "rating": 3.9,
+   "reviewCount": 1497,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g189400-d15009871-Reviews-Grand_Hyatt_Athens-Athens_Attica.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "grand-hyatt-bali": {
+   "locationId": 307570,
+   "name": "GRAND HYATT BALI",
+   "rating": 4.3,
+   "reviewCount": 7995,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g297698-d307570-Reviews-Grand_Hyatt_Bali-Nusa_Dua_Benoa_South_Kuta_Badung_Regency_Bali.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "grand-hyatt-berlin": {
+   "locationId": 230572,
+   "name": "GRAND HYATT BERLIN",
+   "rating": 4.6,
+   "reviewCount": 4909,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g187323-d230572-Reviews-Grand_Hyatt_Berlin-Berlin.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "grand-hyatt-incheon": {
+   "locationId": 306063,
+   "name": "GRAND HYATT INCHEON",
+   "rating": 4.3,
+   "reviewCount": 5179,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g297889-d306063-Reviews-Grand_Hyatt_Incheon-Incheon.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "grand-hyatt-istanbul": {
+   "locationId": 294608,
+   "name": "GRAND HYATT ISTANBUL",
+   "rating": 4.6,
+   "reviewCount": 4117,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g293974-d294608-Reviews-Grand_Hyatt_Istanbul-Istanbul.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "grand-hyatt-izmir-istinyepark": {
+   "locationId": 24983709,
+   "name": "Grand Hyatt İzmir İstinyePark",
+   "rating": 4.8,
+   "reviewCount": 440,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g298006-d24983709-Reviews-Grand_Hyatt_Izmir_IstinyePark-Izmir_Izmir_Province_Turkish_Aegean_Coast.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "grand-hyatt-kuala-lumpur": {
+   "locationId": 3436966,
+   "name": "GRAND HYATT KUALA LUMPUR",
+   "rating": 4.6,
+   "reviewCount": 6727,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g298570-d3436966-Reviews-Grand_Hyatt_Kuala_Lumpur-Kuala_Lumpur_Wilayah_Persekutuan.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "grand-hyatt-mumbai-hotel-residences": {
+   "locationId": 307116,
+   "name": "Grand Hyatt Mumbai Hotel & Residences",
+   "rating": 4.5,
+   "reviewCount": 10105,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g304554-d307116-Reviews-Grand_Hyatt_Mumbai_Hotel_Residences-Mumbai_Maharashtra.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "grand-hyatt-sao-paulo": {
+   "locationId": 306518,
+   "name": "GRAND HYATT SÃO PAULO",
+   "rating": 4.6,
+   "reviewCount": 6272,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g303631-d306518-Reviews-Grand_Hyatt_Sao_Paulo-Sao_Paulo_State_of_Sao_Paulo.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "grand-hyatt-seoul": {
    "locationId": 306115,
    "name": "GRAND HYATT SEOUL HOTEL",
@@ -14337,6 +14817,18 @@
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
   },
+  "grand-hyatt-taipei": {
+   "locationId": 306447,
+   "name": "GRAND HYATT TAIPEI",
+   "rating": 4.4,
+   "reviewCount": 5664,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g13808515-d306447-Reviews-Grand_Hyatt_Taipei-Xinyi_District_Taipei.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "grand-lisboa-palace-macau": {
    "locationId": 23595022,
    "name": "Grand Lisboa Palace Macau",
@@ -14347,6 +14839,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g664891-d23595022-Reviews-Grand_Lisboa_Palace_Macau-Macao.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "grand-park-hotel-rovinj-by-maistra-collection": {
+   "locationId": 313335,
+   "name": "Park Hotel",
+   "rating": 4.7,
+   "reviewCount": 601,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g303833-d313335-Reviews-Park_Hotel-Rovinj_Istria.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser"
   },
   "grand-poet-hotel-and-spa-by-semarah": {
    "locationId": 13286067,
@@ -14528,6 +15032,18 @@
    "status": "OPEN",
    "fetched": "2026-12-01"
   },
+  "green-bay-phu-quoc-resort-spa": {
+   "locationId": 12422287,
+   "name": "Green Bay Phu Quoc Resort & Spa",
+   "rating": 4.8,
+   "reviewCount": 994,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g6483321-d12422287-Reviews-Green_Bay_Phu_Quoc_Resort_Spa-Cua_Can_Phu_Quoc_Island_Kien_Giang_Province.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "gregans-castle-hotel": {
    "locationId": 212706,
    "name": "Gregans Castle Hotel",
@@ -14663,6 +15179,18 @@
    "url": "https://www.tripadvisor.co.uk/Hotel_Review-g1797236-d10683271-Reviews-Gyp_Sea_Hotel_Beach_Houses-Colombier_St_Barthelemy.html",
    "status": "OPEN",
    "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "h-hotel-los-angeles-curio-collection-by-hilton": {
+   "locationId": 12862190,
+   "name": "H Hotel Los Angeles, Curio Collection by Hilton",
+   "rating": 4.2,
+   "reviewCount": 1258,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g32655-d12862190-Reviews-H_Hotel_Los_Angeles_Curio_Collection_by_Hilton-Los_Angeles_California.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
    "source": "browser (Tripadvisor listing via Google result)"
   },
   "h10-atlantic-sunset-tenerife": {
@@ -14922,6 +15450,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g2140571-d1540136-Reviews-Hampton_Manor-Hampton_in_Arden_Solihull.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "hansar-bangkok": {
+   "locationId": 1958185,
+   "name": "HANSAR BANGKOK HOTEL",
+   "rating": 4.6,
+   "reviewCount": 3347,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g293916-d1958185-Reviews-Hansar_Bangkok_Hotel-Bangkok.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "hapuku-lodge-tree-houses": {
    "locationId": 565770,
@@ -15218,6 +15758,30 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "hilton-beijing-capital-airport": {
+   "locationId": 1469049,
+   "name": "Hilton Beijing Capital Airport",
+   "rating": 4.6,
+   "reviewCount": 2380,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g294212-d1469049-Reviews-Hilton_Beijing_Capital_Airport-Beijing.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "hilton-cancun-an-all-inclusive-resort": {
+   "locationId": 23146248,
+   "name": "Hilton Cancun, an All-Inclusive Resort",
+   "rating": 4.6,
+   "reviewCount": 5812,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g150807-d23146248-Reviews-Hilton_Cancun_an_All_Inclusive_Resort-Cancun_Yucatan_Peninsula.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "hilton-dubai-palm-jumeirah": {
    "locationId": 24851391,
    "name": "Hilton Dubai Palm Jumeirah",
@@ -15285,6 +15849,18 @@
    "status": "OPEN",
    "fetched": "2026-12-02"
   },
+  "hilton-rio-de-janeiro-copacabana": {
+   "locationId": 301412,
+   "name": "Hilton Rio de Janeiro Copacabana",
+   "rating": 3.9,
+   "reviewCount": 811,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g303506-d301412-Reviews-Hilton_Rio_de_Janeiro_Copacabana-Rio_de_Janeiro_State_of_Rio_de_Janeiro.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "hipotels-natura-palace-lanzarote": {
    "locationId": 1226528,
    "name": "HIPOTELS NATURA PALACE",
@@ -15331,6 +15907,78 @@
    "status": "OPEN",
    "fetched": "2026-12-01"
   },
+  "holiday-inn-almaty": {
+   "locationId": 1162769,
+   "name": "HOLIDAY INN ALMATY BY IHG",
+   "rating": 3.8,
+   "reviewCount": 634,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g298251-d1162769-Reviews-Holiday_Inn_Almaty_by_IHG-Almaty.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "holiday-inn-express-jamaica-jfk-airtrain-nyc": {
+   "locationId": 21315687,
+   "name": "Holiday Inn Express Jamaica",
+   "rating": 2.3,
+   "reviewCount": 63,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g47962-d21315687-Reviews-Holiday_Inn_Express_Jamaica_Jfk_Airtrain_Nyc_By_IHG-Jamaica_Queens_New_York.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "holiday-inn-express-madrid-airport": {
+   "locationId": 24880931,
+   "name": "Holiday Inn Express Madrid",
+   "rating": 3.6,
+   "reviewCount": 72,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g187514-d24880931-Reviews-Holiday_Inn_Express_Madrid_Airport_By_IHG-Madrid.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "holiday-inn-express-suites-dallas-ft-worth-airport-south": {
+   "locationId": 109257,
+   "name": "Holiday Inn Express & Suites Dallas Ft. Worth Airport South ...",
+   "rating": 4,
+   "reviewCount": 201,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g56032-d109257-Reviews-Holiday_Inn_Express_Suites_Dallas_Ft_Worth_Airport_South_By_IHG-Irving_Texas.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "holiday-inn-lusaka": {
+   "locationId": 21262307,
+   "name": "HOLIDAY INN LUSAKA BY IHG",
+   "rating": 4.5,
+   "reviewCount": 126,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g293843-d21262307-Reviews-Holiday_Inn_Lusaka_By_IHG-Lusaka_Lusaka_Province.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "holiday-inn-suites-shin-osaka": {
+   "locationId": 14005210,
+   "name": "Holiday Inn & Suites Shin Osaka by IHG",
+   "rating": 4.5,
+   "reviewCount": 165,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g298566-d14005210-Reviews-Holiday_Inn_Suites_Shin_Osaka_by_IHG-Osaka_Osaka_Prefecture_Kinki.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "holzleiten-bio-wellness-hotel": {
    "locationId": 1437862,
    "name": "HOTEL HOLZLEITEN",
@@ -15353,6 +16001,18 @@
    "url": "https://www.tripadvisor.co.uk/Hotel_Review-g2138953-d193298-Reviews-Homewood-Hinton_Charterhouse_Bath_Somerset_England.html",
    "status": "OPEN",
    "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "hong-kong-skycity-marriott-hotel": {
+   "locationId": 1223686,
+   "name": "Hong Kong SkyCity Marriott Hotel",
+   "rating": 4.3,
+   "reviewCount": 3803,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g294217-d1223686-Reviews-Hong_Kong_SkyCity_Marriott_Hotel-Hong_Kong.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
    "source": "browser (Tripadvisor listing via Google result)"
   },
   "hoshinoya-fuji": {
@@ -15856,6 +16516,18 @@
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
   },
+  "hotel-boss": {
+   "locationId": 9587422,
+   "name": "HOTEL BOSS",
+   "rating": 4,
+   "reviewCount": 5780,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g294265-d9587422-Reviews-Hotel_Boss-Singapore.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "hotel-breitenburg": {
    "locationId": 23673039,
    "name": "Hotel Breitenburg",
@@ -16059,6 +16731,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g262035-d628736-Reviews-Hotel_&_Chalet_Aurelio-Lech_Vorarlberg.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-01"
+  },
+  "hotel-chapter-roma": {
+   "locationId": 17425771,
+   "name": "CHAPTER ROMA HOTEL",
+   "rating": 4.4,
+   "reviewCount": 191,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g187791-d17425771-Reviews-Chapter_Roma_Hotel-Rome_Lazio.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "hotel-cheval-blanc-st-tropez": {
    "locationId": 197817,
@@ -16822,6 +17506,30 @@
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
   },
+  "hotel-indigo-adelaide-markets": {
+   "locationId": 21106593,
+   "name": "Hotel Indigo Adelaide Markets By IHG",
+   "rating": 4.1,
+   "reviewCount": 219,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g255093-d21106593-Reviews-Hotel_Indigo_Adelaide_Markets_By_IHG-Adelaide_Greater_Adelaide_South_Australia.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "hotel-indigo-bali-seminyak-beach": {
+   "locationId": 9595791,
+   "name": "Hotel Indigo Bali Seminyak Beach By IHG",
+   "rating": 4.8,
+   "reviewCount": 2630,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g469404-d9595791-Reviews-Hotel_Indigo_Bali_Seminyak_Beach_By_IHG-Seminyak_Kuta_District_Badung_Regency_Bali.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "hotel-indigo-bintan-lagoi-beach-by": {
    "locationId": 27513271,
    "name": "Hotel Indigo Bintan Lagoi Beach By IHG",
@@ -16832,6 +17540,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g1096248-d27513271-Reviews-Hotel_Indigo_Bintan_Lagoi_Beach_By_IHG-Lagoi_Bintan_Island.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "hotel-indigo-london-kensington": {
+   "locationId": 192143,
+   "name": "Hotel Indigo London",
+   "rating": 4.5,
+   "reviewCount": 3147,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g186338-d192143-Reviews-Hotel_Indigo_London_Kensington_by_IHG-London_England.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "hotel-irada-pune-wine-country": {
    "locationId": 33716316,
@@ -17573,6 +18293,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "hotel-pulitzer-buenos-aires": {
+   "locationId": 1852838,
+   "name": "HOTEL PULITZER BUENOS AIRES",
+   "rating": 3.9,
+   "reviewCount": 940,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g312741-d1852838-Reviews-Hotel_Pulitzer_Buenos_Aires-Buenos_Aires_Capital_Federal_District.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "hotel-puntagrande": {
    "locationId": 627753,
    "name": "Puntagrande Hotel",
@@ -17662,6 +18394,18 @@
    "url": "https://www.tripadvisor.co.uk/Hotel_Review-g198512-d1095522-Reviews-Hotel_Restaurant_Zum_Torkel-Nonnenhorn_Swabia_Bavaria.html",
    "status": "OPEN",
    "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "hotel-riu-plaza-espana": {
+   "locationId": 15235805,
+   "name": "HOTEL RIU PLAZA ESPAÑA",
+   "rating": 4.4,
+   "reviewCount": 4738,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g187514-d15235805-Reviews-Hotel_Riu_Plaza_Espana-Madrid.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
    "source": "browser (Tripadvisor listing via Google result)"
   },
   "hotel-romantischer-winkel-roligio-wellness-resort": {
@@ -18358,6 +19102,42 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "hyatt-centric-kanazawa": {
+   "locationId": 19880997,
+   "name": "HYATT CENTRIC KANAZAWA",
+   "rating": 4.4,
+   "reviewCount": 1087,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g298115-d19880997-Reviews-Hyatt_Centric_Kanazawa-Kanazawa_Ishikawa_Prefecture_Hokuriku_Chubu.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "hyatt-centric-malta": {
+   "locationId": 29037263,
+   "name": "HYATT CENTRIC MALTA",
+   "rating": 4.7,
+   "reviewCount": 318,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g227101-d29037263-Reviews-Hyatt_Centric_Malta-Saint_Julian_s_Island_of_Malta.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "hyatt-centric-melbourne": {
+   "locationId": 23651164,
+   "name": "HYATT CENTRIC MELBOURNE",
+   "rating": 4.4,
+   "reviewCount": 721,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g255100-d23651164-Reviews-Hyatt_Centric_Melbourne-Melbourne_Victoria.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "hyatt-centric-milan-centrale": {
    "locationId": 6820820,
    "name": "Hyatt Centric Milan Centrale",
@@ -18368,6 +19148,30 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g187849-d6820820-Reviews-Hyatt_Centric_Milan_Centrale-Milan_Lombardy.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "hyatt-centric-san-isidro-lima": {
+   "locationId": 13149698,
+   "name": "HYATT CENTRIC SAN ISIDRO LIMA",
+   "rating": 4.9,
+   "reviewCount": 4248,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g294316-d13149698-Reviews-Hyatt_Centric_San_Isidro_Lima-Lima_Lima_Region.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "hyatt-centric-the-liberties-dublin": {
+   "locationId": 17813462,
+   "name": "Hyatt Centric The Liberties Dublin",
+   "rating": 4.8,
+   "reviewCount": 2452,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g186605-d17813462-Reviews-Hyatt_Centric_The_Liberties_Dublin-Dublin_County_Dublin.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "hyatt-centric-times-square-new-york": {
    "locationId": 4799063,
@@ -18380,6 +19184,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "hyatt-centric-victoria-harbour-hong-kong": {
+   "locationId": 14100595,
+   "name": "Hyatt Centric Victoria Harbour Hong Kong",
+   "rating": 4.7,
+   "reviewCount": 9116,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g294217-d14100595-Reviews-Hyatt_Centric_Victoria_Harbour_Hong_Kong-Hong_Kong.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "hyatt-hotel-canberra-a-park-hyatt-hotel": {
    "locationId": 256303,
    "name": "HYATT HOTEL CANBERRA",
@@ -18390,6 +19206,42 @@
    "url": "https://www.tripadvisor.co.uk/Hotel_Review-g255057-d256303-Reviews-Hyatt_Hotel_Canberra-Canberra_Australian_Capital_Territory.html",
    "status": "OPEN",
    "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "hyatt-house-jeddah-sari-street": {
+   "locationId": 15523132,
+   "name": "Hyatt House Jeddah Sari Street",
+   "rating": 4.4,
+   "reviewCount": 260,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g295419-d15523132-Reviews-Hyatt_House_Jeddah_Sari_Street-Jeddah_Makkah_Province.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "hyatt-house-johannesburg-rosebank": {
+   "locationId": 23898049,
+   "name": "Hyatt House Johannesburg Rosebank",
+   "rating": 4.5,
+   "reviewCount": 388,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g312578-d23898049-Reviews-Hyatt_House_Johannesburg_Rosebank-Johannesburg_Greater_Johannesburg_Gauteng.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "hyatt-house-johannesburg-sandton": {
+   "locationId": 23712686,
+   "name": "Hyatt House Johannesburg Sandton",
+   "rating": 4.3,
+   "reviewCount": 203,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g312578-d23712686-Reviews-Hyatt_House_Johannesburg_Sandton-Johannesburg_Greater_Johannesburg_Gauteng.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
    "source": "browser (Tripadvisor listing via Google result)"
   },
   "hyatt-place-bangkok-sukhumvit": {
@@ -18404,6 +19256,54 @@
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
   },
+  "hyatt-place-bangkok-sukhumvit-1": {
+   "locationId": 31918885,
+   "name": "HYATT PLACE BANGKOK SUKHUMVIT 1",
+   "rating": 4.9,
+   "reviewCount": 356,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g293916-d31918885-Reviews-Hyatt_Place_Bangkok_Sukhumvit_1-Bangkok.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "hyatt-place-denver-airport": {
+   "locationId": 85377,
+   "name": "HYATT PLACE DENVER AIRPORT",
+   "rating": 4,
+   "reviewCount": 1520,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g29144-d85377-Reviews-Hyatt_Place_Denver_Airport-Aurora_Colorado.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "hyatt-place-dubai-al-rigga": {
+   "locationId": 6581341,
+   "name": "HYATT PLACE DUBAI AL RIGGA",
+   "rating": 4.5,
+   "reviewCount": 4899,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g295424-d6581341-Reviews-Hyatt_Place_Dubai_Al_Rigga-Dubai_Emirate_of_Dubai.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "hyatt-place-frankfurt-airport": {
+   "locationId": 12924999,
+   "name": "Hyatt Place Frankfurt Airport",
+   "rating": 4.2,
+   "reviewCount": 1168,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g187337-d12924999-Reviews-Hyatt_Place_Frankfurt_Airport-Frankfurt_Hesse.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "hyatt-place-kuala-lumpur-bukit-jalil": {
    "locationId": 25756749,
    "name": "Hyatt Place Kuala Lumpur Bukit Jalil",
@@ -18414,6 +19314,66 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g298570-d25756749-Reviews-Hyatt_Place_Kuala_Lumpur_Bukit_Jalil-Kuala_Lumpur_Wilayah_Persekutuan.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-02"
+  },
+  "hyatt-place-kyoto": {
+   "locationId": 23900191,
+   "name": "HYATT PLACE KYOTO",
+   "rating": 4.5,
+   "reviewCount": 587,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g298564-d23900191-Reviews-Hyatt_Place_Kyoto-Kyoto_Kyoto_Prefecture_Kinki.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "hyatt-place-london-heathrow-airport": {
+   "locationId": 677551,
+   "name": "Hyatt Place London Heathrow Airport",
+   "rating": 4.2,
+   "reviewCount": 5375,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g191261-d677551-Reviews-Hyatt_Place_London_Heathrow_Airport-West_Drayton_Greater_London_England.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "hyatt-place-new-taipei-xinzhuang": {
+   "locationId": 25267593,
+   "name": "Hyatt Place New Taipei City Xinzhuang",
+   "rating": 4.3,
+   "reviewCount": 213,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g1432365-d25267593-Reviews-Hyatt_Place_New_Taipei_City_Xinzhuang-New_Taipei.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "hyatt-place-riyadh-al-sulaimania": {
+   "locationId": 14182161,
+   "name": "Hyatt Place Riyadh Al Sulaimania",
+   "rating": 4.6,
+   "reviewCount": 284,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g293995-d14182161-Reviews-Hyatt_Place_Riyadh_Al_Sulaimania-Riyadh_Riyadh_Province.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "hyatt-place-santiago-vitacura": {
+   "locationId": 6028647,
+   "name": "HYATT PLACE SANTIAGO/VITACURA",
+   "rating": 4.3,
+   "reviewCount": 2103,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g294305-d6028647-Reviews-Hyatt_Place_Santiago_Vitacura-Santiago_Santiago_Metropolitan_Region.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "hyatt-regency-bali": {
    "locationId": 14889591,
@@ -18437,6 +19397,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "hyatt-regency-cairo-west": {
+   "locationId": 23115573,
+   "name": "HYATT REGENCY CAIRO WEST",
+   "rating": 4.9,
+   "reviewCount": 2973,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g294202-d23115573-Reviews-Hyatt_Regency_Cairo_West-Giza_Giza_Governorate.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "hyatt-regency-danang-resort-and-spa": {
    "locationId": 2340470,
    "name": "Hyatt Regency Danang Resort and Spa",
@@ -18447,6 +19419,42 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g298085-d2340470-Reviews-Hyatt_Regency_Danang_Resort_and_Spa-Da_Nang.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-02"
+  },
+  "hyatt-regency-delhi": {
+   "locationId": 306931,
+   "name": "HYATT REGENCY DELHI",
+   "rating": 4.5,
+   "reviewCount": 7013,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g304551-d306931-Reviews-Hyatt_Regency_Delhi-New_Delhi_National_Capital_Territory_of_Delhi.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "hyatt-regency-dubai-creek-heights": {
+   "locationId": 7760386,
+   "name": "Hyatt Regency Dubai Creek Heights",
+   "rating": 4.7,
+   "reviewCount": 9763,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g295424-d7760386-Reviews-Hyatt_Regency_Dubai_Creek_Heights-Dubai_Emirate_of_Dubai.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "hyatt-regency-harare-the-meikles": {
+   "locationId": 302801,
+   "name": "HYATT REGENCY HARARE THE MEIKLES",
+   "rating": 4.3,
+   "reviewCount": 921,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g293760-d302801-Reviews-Hyatt_Regency_Harare_The_Meikles-Harare_Harare_Province.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "hyatt-regency-kathmandu": {
    "locationId": 305970,
@@ -18459,6 +19467,90 @@
    "status": "TEMPORARILY_CLOSED",
    "fetched": "2026-11-25"
   },
+  "hyatt-regency-koh-samui": {
+   "locationId": 23115584,
+   "name": "HYATT REGENCY KOH SAMUI",
+   "rating": 4.7,
+   "reviewCount": 1416,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g676072-d23115584-Reviews-Hyatt_Regency_Koh_Samui-Chaweng_Bophut_Ko_Samui_Surat_Thani_Province.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "hyatt-regency-london-stratford": {
+   "locationId": 3136780,
+   "name": "Hyatt Regency London Stratford",
+   "rating": 4.4,
+   "reviewCount": 616,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g11963623-d3136780-Reviews-Hyatt_Regency_London_Stratford-Stratford_City_Greater_London_England.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "hyatt-regency-los-angeles-international-airport": {
+   "locationId": 223049,
+   "name": "Hyatt Regency Los Angeles International Airport",
+   "rating": 4.1,
+   "reviewCount": 3262,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g32655-d223049-Reviews-Hyatt_Regency_Los_Angeles_International_Airport-Los_Angeles_California.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "hyatt-regency-manila-city-of-dreams": {
+   "locationId": 7180162,
+   "name": "Hyatt Regency Manila, City of Dreams",
+   "rating": 4.4,
+   "reviewCount": 3149,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g312693-d7180162-Reviews-Hyatt_Regency_Manila_City_of_Dreams-Paranaque_Metro_Manila_Luzon.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "hyatt-regency-oryx-doha": {
+   "locationId": 1862516,
+   "name": "HYATT REGENCY ORYX DOHA",
+   "rating": 4.6,
+   "reviewCount": 5110,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g294009-d1862516-Reviews-Hyatt_Regency_Oryx_Doha-Doha.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "hyatt-regency-phuket-resort": {
+   "locationId": 5861493,
+   "name": "Hyatt Regency Phuket Resort",
+   "rating": 4.6,
+   "reviewCount": 1697,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g1379324-d5861493-Reviews-Hyatt_Regency_Phuket_Resort-Kamala_Kathu_Phuket.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "hyatt-regency-taoyuan-international-airport": {
+   "locationId": 1459914,
+   "name": "HYATT REGENCY TAOYUAN INTERNATIONAL AIRPORT",
+   "rating": 4.1,
+   "reviewCount": 229,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g13806459-d1459914-Reviews-Hyatt_Regency_Taoyuan_International_Airport-Dayuan_District_Taoyuan.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "hyatt-regency-vienna": {
    "locationId": 16811712,
    "name": "Hyatt Regency Vienna",
@@ -18469,6 +19561,30 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g190454-d16811712-Reviews-Hyatt_Regency_Vienna-Vienna_Vienna_Region.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-03"
+  },
+  "hyatt-regency-yokohama": {
+   "locationId": 20316744,
+   "name": "HYATT REGENCY YOKOHAMA",
+   "rating": 4.5,
+   "reviewCount": 1572,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g298173-d20316744-Reviews-Hyatt_Regency_Yokohama-Yokohama_Kanagawa_Prefecture_Kanto.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "hyatt-union-square-new-york": {
+   "locationId": 3533197,
+   "name": "Hyatt Union Square New York",
+   "rating": 4.3,
+   "reviewCount": 2965,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g60763-d3533197-Reviews-Hyatt_Union_Square_New_York-New_York_City_New_York.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "hyatt-vancouver-downtown-alberni": {
    "locationId": 33312163,
@@ -18560,6 +19676,18 @@
    "url": "https://www.tripadvisor.co.uk/Hotel_Review-g662606-d248458-Reviews-Hyatt_Ziva_Jardin_Tropical_Tenerife-Costa_Adeje_Adeje_Tenerife_Canary_Islands.html",
    "status": "OPEN",
    "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "hyatt-ziva-los-cabos": {
+   "locationId": 469312,
+   "name": "HYATT ZIVA LOS CABOS",
+   "rating": 4.4,
+   "reviewCount": 14365,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g152516-d469312-Reviews-Hyatt_Ziva_Los_Cabos-San_Jose_del_Cabo_Los_Cabos_Baja_California.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
    "source": "browser (Tripadvisor listing via Google result)"
   },
   "hyatt-ziva-puerto-vallarta-all-inclusive": {
@@ -18674,6 +19802,66 @@
    "url": "https://www.tripadvisor.co.uk/Hotel_Review-g662606-d291408-Reviews-Iberostar_Selection_Sabila-Costa_Adeje_Adeje_Tenerife_Canary_Islands.html",
    "status": "OPEN",
    "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "iberostar-selection-santa-eulalia-ibiza": {
+   "locationId": 1431674,
+   "name": "Iberostar Selection Santa Eulalia Ibiza",
+   "rating": 4.5,
+   "reviewCount": 1649,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g642208-d1431674-Reviews-Iberostar_Selection_Santa_Eulalia_Ibiza-Santa_Eularia_des_Riu_Ibiza_Balearic_Islands.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "ibis-styles-abidjan-marcory": {
+   "locationId": 299616,
+   "name": "IBIS STYLES ABIDJAN MARCORY",
+   "rating": 3.2,
+   "reviewCount": 301,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g297513-d299616-Reviews-Ibis_Styles_Abidjan_Marcory-Abidjan_Lagunes_Region.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "ibis-styles-madrid-prado": {
+   "locationId": 234301,
+   "name": "IBIS STYLES MADRID PRADO",
+   "rating": 4.2,
+   "reviewCount": 1605,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g187514-d234301-Reviews-Ibis_Styles_Madrid_Prado-Madrid.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "ibis-styles-paris-cdg-airport-roissy": {
+   "locationId": 197404,
+   "name": "IBIS STYLES PARIS ROISSY-CDG",
+   "rating": 3.4,
+   "reviewCount": 1972,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g196587-d197404-Reviews-Ibis_Styles_Paris_Roissy_CDG-Roissy_en_France_Val_d_Oise_Ile_de_France.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "ibis-styles-siem-reap": {
+   "locationId": 13569015,
+   "name": "IBIS STYLES SIEM REAP",
+   "rating": 4.7,
+   "reviewCount": 205,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g297390-d13569015-Reviews-Ibis_Styles_Siem_Reap-Siem_Reap_Siem_Reap_Province.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
    "source": "browser (Tripadvisor listing via Google result)"
   },
   "ignacia-guest-house": {
@@ -18977,6 +20165,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "intercontinental-bali-sanur-resort": {
+   "locationId": 23854979,
+   "name": "Intercontinental Bali Sanur Resort By IHG",
+   "rating": 4.2,
+   "reviewCount": 458,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g297700-d23854979-Reviews-Intercontinental_Bali_Sanur_Resort_By_IHG-Sanur_Denpasar_Bali.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "intercontinental-bora-bora-resort-thalasso-spa": {
    "locationId": 596139,
    "name": "InterContinental Bora Bora Resort Thalasso Spa by IHG",
@@ -18987,6 +20187,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g311415-d596139-Reviews-InterContinental_Bora_Bora_Resort_Thalasso_Spa_by_IHG-Bora_Bora_Society_Islands.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-03"
+  },
+  "intercontinental-cairo-semiramis": {
+   "locationId": 299113,
+   "name": "Intercontinental Cairo Semiramis By IHG",
+   "rating": 4.4,
+   "reviewCount": 4702,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g294201-d299113-Reviews-Intercontinental_Cairo_Semiramis_By_IHG-Cairo_Cairo_Governorate.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "intercontinental-chongqing-raffles-city": {
    "locationId": 21002745,
@@ -19009,6 +20221,30 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g17786366-d2368744-Reviews-Intercontinental_Danang_Sun_Peninsula_Resort_by_IHG-Son_Tra_Peninsula_Da_Nang.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-03"
+  },
+  "intercontinental-dhaka": {
+   "locationId": 9724717,
+   "name": "INTERCONTINENTAL DHAKA BY IHG",
+   "rating": 4.7,
+   "reviewCount": 383,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g293936-d9724717-Reviews-Intercontinental_Dhaka_By_IHG-Dhaka_City_Dhaka_Division.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "intercontinental-fiji-golf-resort-spa": {
+   "locationId": 1412903,
+   "name": "InterContinental Fiji Golf Resort & Spa by IHG",
+   "rating": 4.5,
+   "reviewCount": 4320,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g294336-d1412903-Reviews-InterContinental_Fiji_Golf_Resort_Spa_by_IHG-Sigatoka_Coral_Coast_Viti_Levu.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "intercontinental-geneve-by-ihg": {
    "locationId": 234223,
@@ -19153,6 +20389,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g303770-d505734-Reviews-InterContinental_Resort_Jiuzhai_Paradise_by_IHG-Jiuzhaigou_County_Ngawa_Tibetan_and_Qia.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-03"
+  },
+  "intercontinental-resort-mauritius": {
+   "locationId": 1197162,
+   "name": "InterContinental Mauritius Resort by IHG",
+   "rating": 4.5,
+   "reviewCount": 7960,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g488101-d1197162-Reviews-InterContinental_Mauritius_Resort_by_IHG-Balaclava.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "intercontinental-sofia": {
    "locationId": 305129,
@@ -19789,6 +21037,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "jw-marriott-crete-resort-spa": {
+   "locationId": 33010726,
+   "name": "JW Marriott Crete Resort & Spa",
+   "rating": 4.6,
+   "reviewCount": 114,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g4579809-d33010726-Reviews-JW_Marriott_Crete_Resort_Spa-Marathi_Chania_Prefecture_Crete.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "jw-marriott-essex-house-new-york": {
    "locationId": 455186,
    "name": "JW Marriott Essex House New York",
@@ -20020,6 +21280,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g12520037-d12123781-Reviews-JW_Marriott_Phu_Quoc_Emerald_Bay_Resort_&_Spa-An_Thoi_Phu_Quoc_Island.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "jw-marriott-phuket-resort-spa": {
+   "locationId": 519702,
+   "name": "JW Marriott Phuket Resort & Spa",
+   "rating": 4.7,
+   "reviewCount": 8175,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g1223683-d519702-Reviews-JW_Marriott_Phuket_Resort_Spa-Mai_Khao_Thalang_District_Phuket.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "k11-artus": {
    "locationId": 15755033,
@@ -20256,6 +21528,54 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "katikies-santorini-gea-house": {
+   "locationId": 576849,
+   "name": "Katikies Kirini Santorini",
+   "rating": 4.8,
+   "reviewCount": 951,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g482941-d576849-Reviews-Katikies_Kirini_Santorini-Oia_Santorini_Cyclades_South_Aegean.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser"
+  },
+  "katikies-santorini-pelagos-house": {
+   "locationId": 231226,
+   "name": "Katikies Santorini",
+   "rating": 4.8,
+   "reviewCount": 1527,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g482941-d231226-Reviews-Katikies_Santorini-Oia_Santorini_Cyclades_South_Aegean.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser"
+  },
+  "kayumanis-jimbaran-private-estate": {
+   "locationId": 651426,
+   "name": "Kayumanis Jimbaran Private Estate & Spa",
+   "rating": 4.9,
+   "reviewCount": 1262,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g297696-d651426-Reviews-Kayumanis_Jimbaran_Private_Estate_Spa-Jimbaran_South_Kuta_Badung_Regency_Bali.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "kayumanis-ubud-private-villa-spa": {
+   "locationId": 500126,
+   "name": "Kayumanis Ubud Private Villa & Spa",
+   "rating": 4.8,
+   "reviewCount": 1080,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g297701-d500126-Reviews-Kayumanis_Ubud_Private_Villa_Spa-Ubud_Gianyar_Regency_Bali.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "keemala-phuket": {
    "locationId": 7856400,
    "name": "Keemala",
@@ -20456,6 +21776,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "kimpton-era-midtown-new-york": {
+   "locationId": 34205766,
+   "name": "Kimpton Era Midtown New York By Ihg",
+   "rating": 4.1,
+   "reviewCount": 159,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g28953-d34205766-Reviews-Kimpton_Era_Midtown_New_York_By_Ihg-New_York.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser"
+  },
   "kimpton-grand-roatan-resort-spa": {
    "locationId": 6433866,
    "name": "Kimpton Grand Roatan Resort And Spa",
@@ -20556,6 +21888,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "kinugawa-keisui": {
+   "locationId": 32768005,
+   "name": "鬼怒川渓翠",
+   "rating": 4.0,
+   "reviewCount": 1,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g298182-d32768005-Reviews-Nikko_Tochigi_Prefecture_Kanto.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser"
+  },
   "kisawa-sanctuary": {
    "locationId": 26634034,
    "name": "Kisawa Sanctuary",
@@ -20577,6 +21921,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g635864-d17789056-Reviews-Kivotos_Santorini-Imerovigli_Santorini.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-01"
+  },
+  "kk-sapa-hotel": {
+   "locationId": 19055925,
+   "name": "KK SAPA HOTEL",
+   "rating": 4.9,
+   "reviewCount": 1176,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g311304-d19055925-Reviews-KK_Sapa_Hotel-Sapa_Lao_Cai_Province.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "koenigshof-a-luxury-collection-hotel-munich": {
    "locationId": 27426776,
@@ -22180,6 +23536,18 @@
    "status": "OPEN",
    "fetched": "2026-12-01"
   },
+  "le-meridien-cairo-airport": {
+   "locationId": 5040629,
+   "name": "LE MÉRIDIEN CAIRO AIRPORT",
+   "rating": 4.4,
+   "reviewCount": 2014,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g294201-d5040629-Reviews-Le_Meridien_Cairo_Airport-Cairo_Cairo_Governorate.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "le-meridien-maldives": {
    "locationId": 23565173,
    "name": "Le Méridien Maldives Resort & Spa",
@@ -22190,6 +23558,18 @@
    "url": "https://www.tripadvisor.co.uk/Hotel_Review-g25341446-d23565173-Reviews-Le_Meridien_Maldives_Resort_Spa-Thilamaafushi.html",
    "status": "OPEN",
    "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "le-meridien-phuket-mai-khao-beach-resort": {
+   "locationId": 26687225,
+   "name": "Le Méridien Phuket Mai Khao Beach Resort",
+   "rating": 4.8,
+   "reviewCount": 947,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g1223683-d26687225-Reviews-Le_Meridien_Phuket_Mai_Khao_Beach_Resort-Mai_Khao_Thalang_District_Phuket.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
    "source": "browser (Tripadvisor listing via Google result)"
   },
   "le-meurice": {
@@ -22888,6 +24268,30 @@
    "url": "https://www.tripadvisor.co.uk/Hotel_Review-g482942-d13983270-Reviews-Limestone-Fira_Santorini_Cyclades_South_Aegean.html",
    "status": "OPEN",
    "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "lindner-hotel-prague-castle": {
+   "locationId": 1212533,
+   "name": "Lindner Hotel Prague Castle, part of JdV by Hyatt",
+   "rating": 4.4,
+   "reviewCount": 1506,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g274707-d1212533-Reviews-Lindner_Hotel_Prague_Castle_part_of_JdV_by_Hyatt-Prague_Bohemia.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "lindner-hotel-vienna-am-belvedere": {
+   "locationId": 668721,
+   "name": "Lindner Vienna Am Belvedere, Part Of Jdv By Hyatt",
+   "rating": 4.1,
+   "reviewCount": 2087,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g190454-d668721-Reviews-Lindner_Vienna_Am_Belvedere_Part_Of_Jdv_By_Hyatt-Vienna.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
    "source": "browser (Tripadvisor listing via Google result)"
   },
   "links-house-at-royal-dornoch": {
@@ -24408,6 +25812,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "margaritaville-island-reserve-riviera-maya": {
+   "locationId": 21405427,
+   "name": "Margaritaville Island Reserve Riviera Maya by Karisma",
+   "rating": 4.7,
+   "reviewCount": 2880,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g240327-d21405427-Reviews-Margaritaville_Island_Reserve_Riviera_Maya_by_Karisma_Adults_Only-Puerto_Morelos_Yuca.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "marina-bay-sands": {
    "locationId": 1770798,
    "name": "Marina Bay Sands",
@@ -24473,6 +25889,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g294202-d302723-Reviews-Marriott_Mena_House_Cairo-Giza_Giza_Governorate.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "marriott-puerto-vallarta-resort-spa": {
+   "locationId": 152980,
+   "name": "Marriott Puerto Vallarta Resort & Spa",
+   "rating": 4.5,
+   "reviewCount": 4976,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g150793-d152980-Reviews-Marriott_Puerto_Vallarta_Resort_Spa-Puerto_Vallarta.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "marrol-s-boutique-hotel": {
    "locationId": 276296,
@@ -24812,6 +26240,42 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "melia-madrid-princesa": {
+   "locationId": 229687,
+   "name": "MELIA MADRID PRINCESA",
+   "rating": 4.3,
+   "reviewCount": 3567,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g187514-d229687-Reviews-Melia_Madrid_Princesa-Madrid.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "melia-phuket-mai-khao": {
+   "locationId": 23650176,
+   "name": "MELIA PHUKET MAI KHAO",
+   "rating": 4.6,
+   "reviewCount": 433,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g1223683-d23650176-Reviews-Melia_Phuket_Mai_Khao-Mai_Khao_Thalang_District_Phuket.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "melia-punta-cana-beach-wellness-inclusive-adults-only": {
+   "locationId": 14838260,
+   "name": "MELIA PUNTA CANA BEACH",
+   "rating": 4.4,
+   "reviewCount": 12425,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g3176298-d14838260-Reviews-Melia_Punta_Cana_Beach-Bavaro_Punta_Cana_La_Altagracia_Province_Dominican_Republic.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "melia-vinpearl-quang-binh": {
    "locationId": 15179918,
    "name": "MELIA VINPEARL QUANG BINH",
@@ -24869,6 +26333,30 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g187443-d29642607-Reviews-Mercer_Residences_Sevilla-Seville_Province_of_Seville.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-03"
+  },
+  "mercure-paris-montmartre-sacre-coeur": {
+   "locationId": 197567,
+   "name": "Mercure Paris Montmartre Sacre Coeur",
+   "rating": 4,
+   "reviewCount": 3513,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g187147-d197567-Reviews-Mercure_Paris_Montmartre_Sacre_Coeur-Paris_Ile_de_France.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "mercure-tokyo-haneda-airport": {
+   "locationId": 26590826,
+   "name": "MERCURE TOKYO HANEDA AIRPORT",
+   "rating": 4.7,
+   "reviewCount": 160,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g1066454-d26590826-Reviews-Mercure_Tokyo_Haneda_Airport-Ota_Tokyo_Tokyo_Prefecture_Kanto.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "merrill-house": {
    "locationId": 183827,
@@ -25473,6 +26961,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "movenpick-karachi": {
+   "locationId": 5953967,
+   "name": "MÖVENPICK HOTEL KARACHI",
+   "rating": 4.5,
+   "reviewCount": 3698,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g295414-d5953967-Reviews-Movenpick_Hotel_Karachi-Karachi_Sindh_Province.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "moxy-bangkok-ratchaprasong": {
    "locationId": 26559639,
    "name": "Moxy Bangkok Ratchaprasong",
@@ -25880,6 +27380,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "nh-collection-buenos-aires-centro-historico": {
+   "locationId": 10210250,
+   "name": "NH Collection Buenos Aires Centro Histórico",
+   "rating": 4.3,
+   "reviewCount": 451,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g312741-d10210250-Reviews-NH_Collection_Buenos_Aires_Centro_Historico-Buenos_Aires_Capital_Federal_District.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "niccolo-chengdu": {
    "locationId": 7945939,
    "name": "Niccolo Chengdu",
@@ -25956,6 +27468,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g15781227-d15748530-Reviews-Nine_Skies_by_Teardrop_Hotels-Demodara_Uva_Province.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-02"
+  },
+  "niranta-airport-transit-hotel": {
+   "locationId": 8430779,
+   "name": "Niranta Airport Transit Hotel & Lounge",
+   "rating": 4.6,
+   "reviewCount": 3628,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g304554-d8430779-Reviews-Niranta_Airport_Transit_Hotel_Lounge-Mumbai_Maharashtra.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "nirjhara": {
    "locationId": 16932857,
@@ -26271,6 +27795,78 @@
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
   },
+  "novotel-amsterdam-city": {
+   "locationId": 1071829,
+   "name": "NOVOTEL AMSTERDAM CITY",
+   "rating": 4,
+   "reviewCount": 3665,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g188590-d1071829-Reviews-Novotel_Amsterdam_City-Amsterdam_North_Holland_Province.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "novotel-cairo-airport": {
+   "locationId": 299611,
+   "name": "NOVOTEL CAIRO AIRPORT",
+   "rating": 3.8,
+   "reviewCount": 2523,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g294201-d299611-Reviews-Novotel_Cairo_Airport-Cairo_Cairo_Governorate.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "novotel-dakar": {
+   "locationId": 299613,
+   "name": "NOVOTEL DAKAR",
+   "rating": 3.9,
+   "reviewCount": 975,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g293831-d299613-Reviews-Novotel_Dakar-Dakar_Dakar_Region.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "novotel-darwin-airport": {
+   "locationId": 1201499,
+   "name": "NOVOTEL DARWIN AIRPORT",
+   "rating": 3.4,
+   "reviewCount": 577,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g255066-d1201499-Reviews-Novotel_Darwin_Airport-Darwin_Top_End_Northern_Territory.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "novotel-living-bangkok-sukhumvit-legacy": {
+   "locationId": 735816,
+   "name": "Novotel Living Bangkok Sukhumvit Legacy",
+   "rating": 4.5,
+   "reviewCount": 2290,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g293916-d735816-Reviews-Novotel_Living_Bangkok_Sukhumvit_Legacy-Bangkok.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "novotel-salvador-rio-vermelho": {
+   "locationId": 300919,
+   "name": "NOVOTEL SALVADOR RIO VERMELHO",
+   "rating": 3.6,
+   "reviewCount": 1745,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g303272-d300919-Reviews-Novotel_Salvador_Rio_Vermelho-Salvador_State_of_Bahia.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "nueve-25-hotel-boutique": {
    "locationId": 25385832,
    "name": "Nueve 25 Hotel Boutique",
@@ -26496,6 +28092,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g312693-d12412743-Reviews-Okada_Manila-Paranaque_Metro_Manila.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-03"
+  },
+  "okapuka-safari-lodge": {
+   "locationId": 1073521,
+   "name": "OKAPUKA SAFARI LODGE",
+   "rating": 4,
+   "reviewCount": 176,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g293821-d1073521-Reviews-Okapuka_Safari_Lodge-Windhoek_Khomas_Region.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "oku-kos": {
    "locationId": 12446998,
@@ -27361,6 +28969,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "palladio-hotel-buenos-aires-mgallery": {
+   "locationId": 15214973,
+   "name": "Palladio Hotel Buenos Aires",
+   "rating": 4.8,
+   "reviewCount": 635,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g312741-d15214973-Reviews-Palladio_Hotel_Buenos_Aires_MGallery-Buenos_Aires_Capital_Federal_District.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "palladium-hotel-mykonos": {
    "locationId": 243098,
    "name": "PALLADIUM BOUTIQUE HOTEL",
@@ -27733,6 +29353,18 @@
    "status": "OPEN",
    "fetched": "2026-11-29"
   },
+  "park-hyatt-hyderabad": {
+   "locationId": 3167921,
+   "name": "PARK HYATT HYDERABAD",
+   "rating": 4.6,
+   "reviewCount": 2784,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g297586-d3167921-Reviews-Park_Hyatt_Hyderabad-Hyderabad_Hyderabad_District_Telangana.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "park-hyatt-jakarta": {
    "locationId": 24029105,
    "name": "Park Hyatt Jakarta",
@@ -28054,6 +29686,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g1571712-d243545-Reviews-Park_Lane_Copenhagen-Hellerup_Gentofte_Municipality.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-03"
+  },
+  "park-terrace-hotel": {
+   "locationId": 15135187,
+   "name": "PARK TERRACE HOTEL",
+   "rating": 4.8,
+   "reviewCount": 3139,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g60763-d15135187-Reviews-Park_Terrace_Hotel-New_York_City_New_York.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "parkhotel-adler": {
    "locationId": 233704,
@@ -28378,6 +30022,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g1188775-d576674-Reviews-Petunia_Ibiza_A_Beaumier_Hotel-Cala_Carbo_Ibiza.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-01"
+  },
+  "phuket-marriott-resort-and-spa-nai-yang-beach": {
+   "locationId": 566487,
+   "name": "Phuket Marriott Resort and Spa, Nai Yang Beach",
+   "rating": 4.7,
+   "reviewCount": 1973,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g1215773-d566487-Reviews-Phuket_Marriott_Resort_and_Spa_Nai_Yang_Beach-Nai_Yang_Sakhu_Thalang_District_Phuket.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "phulay-bay-krabi": {
    "locationId": 447492,
@@ -28967,6 +30623,42 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "pullman-lombok-merujani-mandalika-beach-resort": {
+   "locationId": 23663712,
+   "name": "Pullman Lombok Merujani Mandalika Beach Resort",
+   "rating": 4.7,
+   "reviewCount": 718,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g2155769-d23663712-Reviews-Pullman_Lombok_Merujani_Mandalika_Beach_Resort-Kuta_Lombok_West_Nusa_Tenggara.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "pullman-phu-quoc-beach-resort": {
+   "locationId": 19942799,
+   "name": "Pullman Phu Quoc Beach Resort",
+   "rating": 4.8,
+   "reviewCount": 1326,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g1184676-d19942799-Reviews-Pullman_Phu_Quoc_Beach_Resort-Duong_To_Phu_Quoc_Island_Kien_Giang_Province.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "pullman-phuket-arcadia-naithon-beach": {
+   "locationId": 3217202,
+   "name": "Pullman Phuket Arcadia Naithon Beach",
+   "rating": 4.6,
+   "reviewCount": 4676,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g2315813-d3217202-Reviews-Pullman_Phuket_Arcadia_Naithon_Beach-Sakhu_Thalang_District_Phuket.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "pullman-quay-grand-sydney-harbour": {
    "locationId": 256622,
    "name": "Pullman Quay Grand Sydney Harbour",
@@ -28977,6 +30669,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g255060-d256622-Reviews-Pullman_Quay_Grand_Sydney_Harbour-Sydney_New_South_Wales.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-03"
+  },
+  "pullman-tokyo-tamachi": {
+   "locationId": 15194317,
+   "name": "PULLMAN TOKYO TAMACHI",
+   "rating": 4.7,
+   "reviewCount": 448,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g1066451-d15194317-Reviews-Pullman_Tokyo_Tamachi-Minato_Tokyo_Tokyo_Prefecture_Kanto.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "pulso-hotel-faria-lima": {
    "locationId": 27955500,
@@ -29191,6 +30895,18 @@
    "url": "https://www.tripadvisor.co.uk/Hotel_Review-g1177808-d10763397-Reviews-Radisson_Blu_Resort_Spa_Gran_Canaria_Mogan-Mogan_Gran_Canaria_Canary_Islands.html",
    "status": "OPEN",
    "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "radisson-blu-resort-cam-ranh": {
+   "locationId": 17571365,
+   "name": "Radisson Blu Resort, Cam Ranh",
+   "rating": 4.7,
+   "reviewCount": 1155,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g18928520-d17571365-Reviews-Radisson_Blu_Resort_Cam_Ranh-Cam_Hai_Dong_Cam_Lam_District_Khanh_Hoa_Province.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
    "source": "browser (Tripadvisor listing via Google result)"
   },
   "radisson-blu-resort-gran-canaria": {
@@ -29460,6 +31176,18 @@
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
   },
+  "ramada-by-wyndham-lahore-gulberg-ii": {
+   "locationId": 20328828,
+   "name": "Ramada by Wyndham Lahore Gulberg II",
+   "rating": 4.7,
+   "reviewCount": 186,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g295413-d20328828-Reviews-Ramada_by_Wyndham_Lahore_Gulberg_II-Lahore_Punjab_Province.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "rambagh-palace-jaipur": {
    "locationId": 302157,
    "name": "RAMBAGH PALACE",
@@ -29560,6 +31288,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g186338-d15200081-Reviews-Redchurch_Townhouse-London_England.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-03"
+  },
+  "refinery-hotel": {
+   "locationId": 3344640,
+   "name": "REFINERY HOTEL",
+   "rating": 4.6,
+   "reviewCount": 6822,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g60763-d3344640-Reviews-Refinery_Hotel-New_York_City_New_York.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "refugia-chiloe": {
    "locationId": 3750333,
@@ -29751,6 +31491,30 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "renaissance-sao-paulo-hotel": {
+   "locationId": 299821,
+   "name": "Renaissance Sao Paulo Hotel",
+   "rating": 4.5,
+   "reviewCount": 2819,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g303631-d299821-Reviews-Renaissance_Sao_Paulo_Hotel-Sao_Paulo_State_of_Sao_Paulo.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "residence-inn-by-marriott-munich-central": {
+   "locationId": 199679,
+   "name": "Residence Inn by Marriott Munich Central",
+   "rating": 4,
+   "reviewCount": 811,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g187309-d199679-Reviews-Residence_Inn_by_Marriott_Munich_Central-Munich_Upper_Bavaria_Bavaria.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "resort-fontes-episcopi": {
    "locationId": 10234356,
    "name": "FONTES EPISCOPI",
@@ -29920,6 +31684,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g3333781-d1780610-Reviews-Hideaway_Rio_Celeste_Hotel-Tenorio_Volcano_National_Park_Province_of_Guanacaste.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-03"
+  },
+  "rio-hotel-casino": {
+   "locationId": 91673,
+   "name": "RIO HOTEL & CASINO",
+   "rating": 3.5,
+   "reviewCount": 27442,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g45963-d91673-Reviews-Rio_Hotel_Casino-Las_Vegas_Nevada.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "rio-perdido": {
    "locationId": 4961608,
@@ -31034,6 +32810,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "royal-victoria-hotel": {
+   "locationId": 10728697,
+   "name": "ROYAL VICTORIA HOTEL",
+   "rating": 4.2,
+   "reviewCount": 247,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g293758-d10728697-Reviews-Royal_Victoria_Hotel-Tunis_Tunis_Governorate.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "royal-zambezi-lodge": {
    "locationId": 1523297,
    "name": "Royal Zambezi Lodge",
@@ -31271,6 +33059,18 @@
    "status": "OPEN",
    "fetched": "2026-12-01"
   },
+  "salinda-resort-phu-quoc-island": {
+   "locationId": 6406839,
+   "name": "Salinda Resort Phu Quoc Island",
+   "rating": 4.9,
+   "reviewCount": 2477,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g469418-d6406839-Reviews-Salinda_Resort_Phu_Quoc_Island-Phu_Quoc_Island_Kien_Giang_Province.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "salobre-hotel-resort-gran-canaria": {
    "locationId": 600105,
    "name": "Salobre Hotel Resort & Serenity",
@@ -31314,6 +33114,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g3174457-d21238226-Reviews-Salvaterra_Country_House_&_Spa-Salvaterra_de_Magos_Santarem_District.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-03"
+  },
+  "salvio-parque-93-bogota-curio-collection-by-hilton": {
+   "locationId": 17695309,
+   "name": "Salvio Parque 93 Bogota, Curio Collection By Hilton",
+   "rating": 4.8,
+   "reviewCount": 461,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g294074-d17695309-Reviews-Salvio_Parque_93_Bogota_Curio_Collection_By_Hilton-Bogota.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "samode-palace": {
    "locationId": 302866,
@@ -31671,6 +33483,30 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g445038-d9584359-Reviews-Sao_Lourenco_do_Barrocal-Monsaraz_Evora_District.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-03"
+  },
+  "sapa-clay-house": {
+   "locationId": 11908224,
+   "name": "Sapa Clay House",
+   "rating": 4.9,
+   "reviewCount": 1142,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g311304-d11908224-Reviews-Sapa_Clay_House_Mountain_Retreat-Sapa_Lao_Cai_Province.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "sapa-jade-hill": {
+   "locationId": 11705963,
+   "name": "SAPA JADE HILL RESORT & SPA",
+   "rating": 4.4,
+   "reviewCount": 150,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g311304-d11705963-Reviews-Sapa_Jade_Hill_Resort_Spa-Sapa_Lao_Cai_Province.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "sasaab": {
    "locationId": 1486627,
@@ -32414,6 +34250,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "shangri-la-yanuca-island-fiji": {
+   "locationId": 302128,
+   "name": "SHANGRI-LA YANUCA ISLAND, FIJI",
+   "rating": 3.9,
+   "reviewCount": 5118,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g612493-d302128-Reviews-Shangri_La_Yanuca_Island_Fiji-Yanuca_Island_Coral_Coast_Viti_Levu.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "sharq-village-spa-a-ritz-carlton-hotel": {
    "locationId": 622248,
    "name": "Sharq Village & Spa, a Ritz-Carlton Hotel",
@@ -32457,6 +34305,30 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g658907-d601739-Reviews-Sheraton_Fuerteventura_Beach_Golf_&_Spa_Resort-Caleta_de_Fuste_Antigua.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "sheraton-jakarta-soekarno-hatta-airport": {
+   "locationId": 27418435,
+   "name": "SHERATON JAKARTA SOEKARNO HATTA AIRPORT",
+   "rating": 4.8,
+   "reviewCount": 386,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g1493703-d27418435-Reviews-Sheraton_Jakarta_Soekarno_Hatta_Airport-Tangerang_Banten_Province_Java.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "sheraton-senggigi-beach-resort": {
+   "locationId": 304529,
+   "name": "Sheraton Senggigi Beach Resort",
+   "rating": 4.2,
+   "reviewCount": 2546,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g1592993-d304529-Reviews-Sheraton_Senggigi_Beach_Resort-Senggigi_Lombok_West_Nusa_Tenggara.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "shila": {
    "locationId": 20046989,
@@ -32636,6 +34508,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "silk-path-grand-sapa-resort-spa": {
+   "locationId": 12843531,
+   "name": "Silk Path Grand Sapa Resort & Spa",
+   "rating": 4.8,
+   "reviewCount": 864,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g311304-d12843531-Reviews-Silk_Path_Grand_Sapa_Resort_Spa-Sapa_Lao_Cai_Province.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "silky-oaks-lodge-daintree": {
    "locationId": 1209495,
    "name": "SILKY OAKS LODGE, BECKONS",
@@ -32704,6 +34588,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g293916-d20302573-Reviews-Sindhorn_Kempinski_Hotel_Bangkok-Bangkok.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "sindhorn-midtown-hotel-bangkok": {
+   "locationId": 19602015,
+   "name": "Sindhorn Midtown Hotel Bangkok, Vignette Collection ...",
+   "rating": 4.8,
+   "reviewCount": 1093,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g293916-d19602015-Reviews-Sindhorn_Midtown_Hotel_Bangkok_Vignette_Collection_by_IHG-Bangkok.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "singer-palace-hotel-roma": {
    "locationId": 13393444,
@@ -33275,6 +35171,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g295424-d1015046-Reviews-Sofitel_Dubai_The_Palm-Dubai_Emirate_of_Dubai.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-03"
+  },
+  "sofitel-fiji-resort-and-spa": {
+   "locationId": 589657,
+   "name": "SOFITEL FIJI RESORT AND SPA",
+   "rating": 4.3,
+   "reviewCount": 6827,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g612490-d589657-Reviews-Sofitel_Fiji_Resort_and_Spa-Denarau_Island_Viti_Levu.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "sofitel-frankfurt-opera": {
    "locationId": 8618706,
@@ -34115,6 +36023,18 @@
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
   },
+  "staybridge-suites-sao-paulo": {
+   "locationId": 299097,
+   "name": "Staybridge Suites Sao Paulo By IHG",
+   "rating": 4.1,
+   "reviewCount": 785,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g303631-d299097-Reviews-Staybridge_Suites_Sao_Paulo_By_IHG-Sao_Paulo_State_of_Sao_Paulo.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "steenberg-hotel": {
    "locationId": 309297,
    "name": "Steenberg Hotel & Spa",
@@ -34260,6 +36180,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "story-hotel-malmo": {
+   "locationId": 10592530,
+   "name": "STORY HOTEL MALMÖ",
+   "rating": 4.2,
+   "reviewCount": 645,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g189839-d10592530-Reviews-Story_Hotel_Malmo-Malmo_Skane_County.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "stradom-house-autograph-collection": {
    "locationId": 25384933,
    "name": "Stradom House Hotel & Spa, Autograph Collection",
@@ -34316,6 +36248,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g189158-d24141287-Reviews-Sublime_Lisboa-Lisbon_Lisbon_District.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-03"
+  },
+  "sudamala-resort-komodo": {
+   "locationId": 20302185,
+   "name": "Sudamala Resort, Komodo, Labuan Bajo",
+   "rating": 4.8,
+   "reviewCount": 982,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g1777483-d20302185-Reviews-Sudamala_Resort_Komodo_Labuan_Bajo-Labuan_Bajo_Flores_East_Nusa_Tenggara.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "sugar-beach-st-lucia": {
    "locationId": 149078,
@@ -34882,6 +36826,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "terrass-hotel": {
+   "locationId": 198085,
+   "name": "TERRASS'' HOTEL",
+   "rating": 4.7,
+   "reviewCount": 1713,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g187147-d198085-Reviews-Terrass_Hotel-Paris_Ile_de_France.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "terre-blanche": {
    "locationId": 282316,
    "name": "Terre Blanche Hotel Spa Golf Resort",
@@ -34993,6 +36949,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g60013-d100871-Reviews-The_American_Club-Kohler_Wisconsin.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-03"
+  },
+  "the-anam-cam-ranh": {
+   "locationId": 10587972,
+   "name": "THE ANAM CAM RANH",
+   "rating": 4.8,
+   "reviewCount": 1707,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g18928520-d10587972-Reviews-The_Anam_Cam_Ranh-Cam_Hai_Dong_Cam_Lam_District_Khanh_Hoa_Province.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "the-andros-boutique-hotel": {
    "locationId": 562318,
@@ -36501,6 +38469,30 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "the-hoxton-brussels": {
+   "locationId": 25181783,
+   "name": "THE HOXTON BRUSSELS",
+   "rating": 4.5,
+   "reviewCount": 534,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g188644-d25181783-Reviews-The_Hoxton_Brussels-Brussels.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "the-ibiza-twiins": {
+   "locationId": 19658447,
+   "name": "THE IBIZA TWIINS",
+   "rating": 4.3,
+   "reviewCount": 766,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g664638-d19658447-Reviews-The_Ibiza_Twiins-Eivissa_Ibiza_Ibiza_Balearic_Islands.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "the-idle-rocks": {
    "locationId": 215207,
    "name": "The Idle Rocks",
@@ -36688,6 +38680,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g186612-d197699-Reviews-The_Killarney_Park-Killarney_County_Kerry.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-03"
+  },
+  "the-kuala-lumpur-journal-hotel": {
+   "locationId": 8820645,
+   "name": "THE KUALA LUMPUR JOURNAL",
+   "rating": 4.3,
+   "reviewCount": 1534,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g298570-d8820645-Reviews-The_Kuala_Lumpur_Journal-Kuala_Lumpur_Wilayah_Persekutuan.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "the-kumaon": {
    "locationId": 12455752,
@@ -37578,6 +39582,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g294217-d13009537-Reviews-The_Murray_Hong_Kong_a_Niccolo_Hotel-Hong_Kong.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-03"
+  },
+  "the-myst-dong-khoi": {
+   "locationId": 11928570,
+   "name": "THE MYST DONG KHOI",
+   "rating": 4.7,
+   "reviewCount": 2705,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g293925-d11928570-Reviews-The_Myst_Dong_Khoi-Ho_Chi_Minh_City.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "the-nai-harn": {
    "locationId": 302529,
@@ -40119,6 +42135,18 @@
    "status": "OPEN",
    "fetched": "2026-11-29"
   },
+  "the-standard-bangkok-mahanakhon": {
+   "locationId": 23913056,
+   "name": "THE STANDARD BANGKOK",
+   "rating": 4.8,
+   "reviewCount": 1106,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g293916-d23913056-Reviews-The_Standard_Bangkok-Bangkok.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "the-standard-hua-hin": {
    "locationId": 23651885,
    "name": "The Standard, Hua Hin",
@@ -40140,6 +42168,18 @@
    "url": "https://www.tripadvisor.co.uk/Hotel_Review-g25341458-d15808576-Reviews-The_Standard_Maldives-Huruvalhi.html",
    "status": "OPEN",
    "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "the-standard-singapore": {
+   "locationId": 28487170,
+   "name": "THE STANDARD, SINGAPORE",
+   "rating": 4.6,
+   "reviewCount": 278,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g294265-d28487170-Reviews-The_Standard_Singapore-Singapore.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
    "source": "browser (Tripadvisor listing via Google result)"
   },
   "the-stanley-hotel-estes-park": {
@@ -40637,6 +42677,18 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "the-westin-kuala-lumpur": {
+   "locationId": 304498,
+   "name": "THE WESTIN KUALA LUMPUR",
+   "rating": 4.3,
+   "reviewCount": 4351,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g298570-d304498-Reviews-The_Westin_Kuala_Lumpur-Kuala_Lumpur_Wilayah_Persekutuan.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "the-westin-langkawi-resort-and-spa": {
    "locationId": 301798,
    "name": "The Westin Langkawi Resort & Spa",
@@ -40647,6 +42699,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g298283-d301798-Reviews-The_Westin_Langkawi_Resort_&_Spa-Langkawi_Langkawi_District.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "the-westin-palace-milan": {
+   "locationId": 230413,
+   "name": "THE WESTIN PALACE, MILAN",
+   "rating": 4.1,
+   "reviewCount": 1458,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g187849-d230413-Reviews-The_Westin_Palace_Milan-Milan_Lombardy.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "the-whitby-hotel": {
    "locationId": 10846801,
@@ -40807,6 +42871,18 @@
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
   },
+  "thompson-central-park-new-york": {
+   "locationId": 93464,
+   "name": "Thompson Central Park New York, by Hyatt",
+   "rating": 4.3,
+   "reviewCount": 1342,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g60763-d93464-Reviews-Thompson_Central_Park_New_York_by_Hyatt-New_York_City_New_York.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "thompson-chicago": {
    "locationId": 4749314,
    "name": "Thompson Chicago, by Hyatt",
@@ -40906,6 +42982,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g150795-d152933-Reviews-Thompson_Zihuatanejo_A_Beach_Resort_by_Hyatt-Zihuatanejo_Zihuatanejo_de_Azueta.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-29"
+  },
+  "thon-hotel-terminus": {
+   "locationId": 229249,
+   "name": "THON HOTEL TERMINUS",
+   "rating": 4.2,
+   "reviewCount": 1711,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g190479-d229249-Reviews-Thon_Hotel_Terminus-Oslo_Eastern_Norway.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "thornbury-castle": {
    "locationId": 224713,
@@ -41334,6 +43422,18 @@
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
   },
+  "towneplace-suites-by-marriott-boston-logan-airport-chelsea": {
+   "locationId": 7306788,
+   "name": "TOWNEPLACE SUITES BY MARRIOTT BOSTON LOGAN ...",
+   "rating": 4.1,
+   "reviewCount": 450,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g41501-d7306788-Reviews-TownePlace_Suites_by_Marriott_Boston_Logan_Airport_Chelsea-Chelsea_Massachusetts.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "treehouse-boutique-hotel": {
    "locationId": 23425005,
    "name": "Treehouse Boutique Hotel",
@@ -41411,6 +43511,18 @@
    "url": "https://www.tripadvisor.co.uk/Hotel_Review-g29808-d79850-Reviews-Troutbeck-Amenia_New_York.html",
    "status": "OPEN",
    "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "trs-yucatan-hotel": {
+   "locationId": 983682,
+   "name": "TRS YUCATAN HOTEL",
+   "rating": 4.6,
+   "reviewCount": 16818,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g27717341-d983682-Reviews-TRS_Yucatan_Hotel-Grand_Palladium_Solidaridad_Yucatan_Peninsula.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
    "source": "browser (Tripadvisor listing via Google result)"
   },
   "trump-international-hotel-tower-chicago": {
@@ -42743,6 +44855,30 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "voco-dubai-the-palm": {
+   "locationId": 24093271,
+   "name": "VOCO DUBAI THE PALM BY IHG",
+   "rating": 4.9,
+   "reviewCount": 1784,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g295424-d24093271-Reviews-Voco_Dubai_The_Palm_by_IHG-Dubai_Emirate_of_Dubai.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "voco-orchard-singapore": {
+   "locationId": 306197,
+   "name": "voco Orchard Singapore by IHG",
+   "rating": 4.3,
+   "reviewCount": 4937,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g294265-d306197-Reviews-Voco_Orchard_Singapore_by_IHG-Singapore.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "volga": {
    "locationId": 25204183,
    "name": "VOLGA",
@@ -43992,6 +46128,18 @@
    "status": "OPEN",
    "fetched": "2026-12-01"
   },
+  "yotelair-singapore-changi": {
+   "locationId": 16645618,
+   "name": "YOTELAIR SINGAPORE CHANGI",
+   "rating": 3.8,
+   "reviewCount": 1266,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g294265-d16645618-Reviews-Yotelair_Singapore_Changi-Singapore.html",
+   "status": "OPEN",
+   "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "yufuin-tamanoyu": {
    "locationId": 325884,
    "name": "Yufuin Tamanoyu",
@@ -44248,66 +46396,6 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g25280597-d23731221-Reviews-Zulal_Wellness_Resort_By_Chiva_Som-Madinat_ash_Shamal_Madinat_Ash_Shamal.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-03"
-  },
-  "kinugawa-keisui": {
-   "locationId": 32768005,
-   "name": "鬼怒川渓翠",
-   "rating": 4.0,
-   "reviewCount": 1,
-   "ranking": null,
-   "awards": [],
-   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g298182-d32768005-Reviews-Nikko_Tochigi_Prefecture_Kanto.html",
-   "status": "OPEN",
-   "fetched": "2026-12-06",
-   "source": "browser"
-  },
-  "grand-park-hotel-rovinj-by-maistra-collection": {
-   "locationId": 313335,
-   "name": "Park Hotel",
-   "rating": 4.7,
-   "reviewCount": 601,
-   "ranking": null,
-   "awards": [],
-   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g303833-d313335-Reviews-Park_Hotel-Rovinj_Istria.html",
-   "status": "OPEN",
-   "fetched": "2026-12-06",
-   "source": "browser"
-  },
-  "kimpton-era-midtown-new-york": {
-   "locationId": 34205766,
-   "name": "Kimpton Era Midtown New York By Ihg",
-   "rating": 4.1,
-   "reviewCount": 159,
-   "ranking": null,
-   "awards": [],
-   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g28953-d34205766-Reviews-Kimpton_Era_Midtown_New_York_By_Ihg-New_York.html",
-   "status": "OPEN",
-   "fetched": "2026-12-06",
-   "source": "browser"
-  },
-  "katikies-santorini-pelagos-house": {
-   "locationId": 231226,
-   "name": "Katikies Santorini",
-   "rating": 4.8,
-   "reviewCount": 1527,
-   "ranking": null,
-   "awards": [],
-   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g482941-d231226-Reviews-Katikies_Santorini-Oia_Santorini_Cyclades_South_Aegean.html",
-   "status": "OPEN",
-   "fetched": "2026-12-06",
-   "source": "browser"
-  },
-  "katikies-santorini-gea-house": {
-   "locationId": 576849,
-   "name": "Katikies Kirini Santorini",
-   "rating": 4.8,
-   "reviewCount": 951,
-   "ranking": null,
-   "awards": [],
-   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g482941-d576849-Reviews-Katikies_Kirini_Santorini-Oia_Santorini_Cyclades_South_Aegean.html",
-   "status": "OPEN",
-   "fetched": "2026-12-06",
-   "source": "browser"
   }
  },
  "unmatched": {
