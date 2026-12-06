@@ -930,6 +930,32 @@
    "image": "https://assets.talentronic.com/brands/employers/logos/000/274/929/logo.jpg?1545155068",
    "manual": true,
    "note": "Logo via the hotel's LinkedIn page"
+  },
+  "137-pillars-house": {
+   "name": "137 Pillars House",
+   "file": "assets/hotel-logos/137-pillars-house.png",
+   "source": "https://137pillarshotels.com",
+   "image": "page-svg:https://137pillarshotels.com/en/#M40.9 10.2h2.3",
+   "manual": true,
+   "note": "Logo via 137 Pillars Hotels & Resorts (the hotel's group) official site",
+   "official": true
+  },
+  "casa-chameleon-las-catalinas": {
+   "name": "Casa Chameleon Las Catalinas",
+   "file": "assets/hotel-logos/casa-chameleon-las-catalinas.png",
+   "source": "https://www.casachameleonhotels.com",
+   "image": "https://cdn.kiwicollection.com/media/logos/2d3faf9ba7439748dedd812b02eeeaaa1e7a4cba.svg",
+   "manual": true,
+   "note": "Logo via the hotel's official site (Kiwi Collection copy if it blocks the download)"
+  },
+  "hotel-flora": {
+   "name": "Hotel Flora",
+   "file": "assets/hotel-logos/hotel-flora.png",
+   "source": "https://hotelflora.be/en/",
+   "image": "https://hotelflora.be/assets/img/logo.svg",
+   "manual": true,
+   "note": "Logo via the hotel's official site",
+   "official": true
   }
  }
 }

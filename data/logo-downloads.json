@@ -547,7 +547,6 @@
    ],
    "page": "https://137pillarshotels.com",
    "via": "137 Pillars Hotels & Resorts (the hotel's group) official site",
-   "redo": true,
    "official": true
   },
   "86-cannon-charleston": {
@@ -728,8 +727,7 @@
     "https://crsuntours.com/wp-content/uploads/2022/04/logo-Casa-Chameleon.jpeg"
    ],
    "page": "https://www.casachameleonhotels.com",
-   "via": "the hotel's official site (Kiwi Collection copy if it blocks the download)",
-   "redo": true
+   "via": "the hotel's official site (Kiwi Collection copy if it blocks the download)"
   },
   "casa-san-agustin": {
    "name": "Casa San Agustin",
@@ -998,8 +996,7 @@
    ],
    "page": "https://hotelflora.be/en/",
    "via": "the hotel's official site",
-   "official": true,
-   "redo": true
+   "official": true
   },
   "hotel-sans-souci-wien": {
    "name": "Hotel Sans Souci Wien",

@@ -1,14 +1,13 @@
 {
  "ok": {
-  "the-whitney-hotel-boston": "240x95 17502 B from https://assets.talentronic.com/brands/employers/logos/000/274/929/logo.jpg?1545155068"
+  "137-pillars-house": "240x76 13985 B from page-svg:https://137pillarshotels.com/en/#M40.9 10.2h2.3",
+  "casa-chameleon-las-catalinas": "187x96 11256 B from https://cdn.kiwicollection.com/media/logos/2d3faf9ba7439748dedd812b02eeeaaa1e7a4cba.svg",
+  "hotel-flora": "240x35 3534 B from https://hotelflora.be/assets/img/logo.svg"
  },
  "failed": {
-  "137-pillars-house": "page-svg:https://137pillarshotels.com/en/#M40.9 10.2h2.3: not well-formed (invalid token): line 2, column 33",
-  "casa-chameleon-las-catalinas": "https://www.casachameleonhotels.com/wp-content/uploads/2023/11/Logo-blanc-et-dore.svg: <urlopen error [Errno 111] Connection refused>",
-  "desert-rock-resort": "https://knowksa.com/wp-content/uploads/2026/03/Desert-Rock-Resort-Logo.jpg: <urlopen error [Errno 111] Connection refused>",
-  "hotel-flora": "no urls",
-  "serras-barcelona": "https://vtlogo.com/wp-content/uploads/2020/09/the-serras-hotel-barcelona-vector-logo.png: <urlopen error [Errno 111] Connection refused>",
-  "supetar": "auto:https://www.adriaticluxuryhotels.com: <urlopen error [Errno 111] Connection refused>",
-  "the-prospect-hollywood": "auto:https://theprospecthollywood.com: <urlopen error _ssl.c:994: The handshake operation timed out>"
+  "desert-rock-resort": "https://knowksa.com/wp-content/uploads/2026/03/Desert-Rock-Resort-Logo.jpg: <urlopen error timed out>",
+  "serras-barcelona": "https://vtlogo.com/wp-content/uploads/2020/09/the-serras-hotel-barcelona-vector-logo.png: <urlopen error timed out>",
+  "supetar": "https://www.adriaticluxuryhotels.com/wp-content/themes/adriatic-luxury-hotels-web-2019/static/images/logo-positive.png: <urlopen error timed out>",
+  "the-prospect-hollywood": "https://theprospecthollywood.com/wp-content/themes/theprospecthollywood-wp-theme/images/palm-icon-lighter.png: HTTP Error 404: NOT FOUND"
  }
 }
