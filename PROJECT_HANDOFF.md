@@ -948,3 +948,4 @@ Left (in this order, after Oliver approves the one Supabase send):
   that Google says are closed or have no listing (Oliver's rule); stay-only listings only.
 - apply-pending-reviews.yml (rebuild directory + app-tables.json, publish); app picks it up from the site.
 - Translations: new takeaways ("Unscored: Do Not Recommend" sentence, notes, best/worst lines) go through translate-site.
+- 16:45 check-in: templates for "Get the app", "All {0} sites agree", compare verdict reasons, breakfast scores (11 langs). App: 40 labels added to lib/i18n-dict.json + app now merges common.json (OTA 440f2c8 shipped). Uncharted home: summary dict bug fixed, deals block moved below verdicts/guides, ad script removed from contact/links/terms/privacy/compare-hotel (AdSense). Translate run: it/de/es/fr/pt-BR done, ar running, ja/ko/zh-Hans/fa/id queued.
