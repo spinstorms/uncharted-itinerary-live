@@ -1076,6 +1076,14 @@
    "reviews": 254,
    "url": "https://www.expedia.co.uk/Dubai-Hotels-Andaz-Dubai-The-Palm.h38990076.Hotel-Information",
    "checked": "2026-12-06"
+  },
+  {
+   "source": "Booking.com",
+   "score": 8.8,
+   "scale": 10,
+   "reviews": 3352,
+   "url": "https://www.booking.com/hotel/ae/andaz-dubai-the-palm.en-gb.html",
+   "checked": "2026-12-06"
   }
  ],
  "andaz-munich-schwabinger-tor": [
@@ -8051,6 +8059,14 @@
    "reviews": 351,
    "url": "https://www.expedia.co.uk/Phu-Quoc-Hotels-Green-Bay-Phu-Quoc-Resort-Spa.h18586340.Hotel-Information",
    "checked": "2026-12-06"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.5,
+   "scale": 10,
+   "reviews": 370,
+   "url": "https://www.booking.com/hotel/vn/green-bay-phu-quoc-resort-amp-spa.en-gb.html",
+   "checked": "2026-12-06"
   }
  ],
  "gregans-castle-hotel": [
@@ -9900,6 +9916,14 @@
    "reviews": 1003,
    "url": "https://www.expedia.co.uk/Seminyak-Hotels-Hotel-Indigo-Bali-Seminyak-Beach.h13235611.Hotel-Information",
    "checked": "2026-12-06"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.3,
+   "scale": 10,
+   "reviews": 2734,
+   "url": "https://www.booking.com/hotel/id/indigo-bali-seminyak-beach.en-gb.html",
+   "checked": "2026-12-06"
   }
  ],
  "hotel-indigo-london-kensington": [
@@ -11051,6 +11075,14 @@
    "scale": 10,
    "reviews": 1067,
    "url": "https://uk.hotels.com/ho135756/hyatt-place-denver-airport-aurora-united-states-of-america/",
+   "checked": "2026-12-06"
+  },
+  {
+   "source": "Booking.com",
+   "score": 7.8,
+   "scale": 10,
+   "reviews": 384,
+   "url": "https://www.booking.com/hotel/us/denver-16250-east-40th-avenue.en-gb.html",
    "checked": "2026-12-06"
   }
  ],
@@ -23311,6 +23343,14 @@
    "url": "https://www.cntraveller.com/hotels/the-standard-singapore",
    "checked": "2026-12-06",
    "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 8.9,
+   "scale": 10,
+   "reviews": 599,
+   "url": "https://www.booking.com/hotel/sg/the-standard-singapore.en-gb.html",
+   "checked": "2026-12-06"
   }
  ],
  "the-stanley-hotel-estes-park": [
@@ -23692,6 +23732,14 @@
    "scale": 10,
    "reviews": 1004,
    "url": "https://www.expedia.co.uk/Kuala-Lumpur-Hotels-The-Westin-Kuala-Lumpur.h970684.Hotel-Information",
+   "checked": "2026-12-06"
+  },
+  {
+   "source": "Booking.com",
+   "score": 8.5,
+   "scale": 10,
+   "reviews": 1169,
+   "url": "https://www.booking.com/hotel/my/the-westin-kuala-lumpur.en-gb.html",
    "checked": "2026-12-06"
   }
  ],
