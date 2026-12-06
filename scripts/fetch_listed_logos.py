@@ -38,8 +38,20 @@ def slug(name: str) -> str:
     return s.strip("-")
 
 
+_LAST: dict[str, float] = {}
+
+
 def get(url: str, referer: str = "") -> bytes:
-    h = {"User-Agent": UA, "Accept": "image/avif,image/webp,image/png,image/svg+xml,image/*,*/*;q=0.8"}
+    import time
+
+    host = urllib.parse.urlparse(url).netloc
+    wiki = host.endswith(("wikimedia.org", "wikipedia.org"))
+    wait = (2.5 if wiki else 0.5) - (time.time() - _LAST.get(host, 0))
+    if wait > 0:
+        time.sleep(wait)
+    _LAST[host] = time.time()
+    # Wikimedia asks bots for a descriptive user agent (and rate-limits browser-like ones)
+    h = {"User-Agent": "StayOddsLogoFetch/1.0 (https://stayodds.com; logo credits kept in data/brand-logos.json)" if wiki else UA, "Accept": "image/avif,image/webp,image/png,image/svg+xml,image/*,*/*;q=0.8"}
     if referer:
         h["Referer"] = referer
     with urllib.request.urlopen(urllib.request.Request(url, headers=h), timeout=40) as r:
@@ -54,7 +66,9 @@ def svg_to_png(svg: bytes) -> bytes:
 
 def page_svg(spec: str) -> bytes:
     url, _, marker = spec.partition("#")
-    html = get(url).decode("utf-8", "ignore")
+    import html as _h
+
+    html = _h.unescape(get(url).decode("utf-8", "ignore"))
     for m in re.finditer(r"<svg\b.*?</svg>", html, re.S | re.I):
         if marker in m.group(0):
             s = m.group(0)

@@ -80,6 +80,7 @@ BRAND_GROUP = {
 GROUP_LOGO = {"Marriott": "Marriott Bonvoy", "Hilton": "Hilton Honors", "Hyatt": "World of Hyatt", "IHG": "IHG One Rewards",
               "Accor": "Accor"}
 _LOGOS: dict[str, str] | None = None
+LAST_NAMED: list[str] = []
 
 
 def brand_logo(brand: str | None) -> str | None:
@@ -561,6 +562,8 @@ def write_insights(dist: Path, hotels: list[dict[str, Any]], template: str, comp
               "tiers", "areas", "dining"):
         _ids(data.get(k))
     want.update(x["id"] for x in sorted(d["scatter"], key=lambda x: x["g"] - x["c"])[:12])
+    global LAST_NAMED
+    LAST_NAMED = sorted(want)  # every hotel the page names (logo coverage checks)
     photos, hlogos = {}, {}
     for i in want:
         h = by_id.get(i)
