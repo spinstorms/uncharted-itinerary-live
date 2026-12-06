@@ -1,8 +1,8 @@
 name: Collection sharp photos (official sites, no Supabase)
 
-# One-off, approved by Oliver 2026-12-06: for the collection hotels still without a 1500px+ photo, finds each
-# hotel's official site (Google Places websiteUri, free-trial credit, ~150 calls) and saves its large images
-# to the probe-photos branch as index.json + review sheets. Reads nothing from Supabase.
+# Approved by Oliver 2026-12-06. Run 1 found official sites (Places websiteUri). Run 2 (now): free, no Google key —
+# digs each known official site (home + gallery/rooms pages) for 1500px+ landscape photos and saves candidates
+# to the collection-photo-candidates-2 branch as index.json + review sheets. Reads nothing from Supabase.
 on:
   workflow_dispatch:
   push:
@@ -24,11 +24,9 @@ jobs:
       - name: Collect candidates
         env:
           GH_TOKEN: ${{ github.token }}
-          GOOGLE_PLACES_API_KEY: ${{ secrets.GOOGLE_PLACES_API_KEY }}
         run: |
-          ARGS=$(python3 -c "import json;print(' '.join(json.load(open('data/collection-photo-todo.json'))['ids']))")
-          python3 scripts/official_photos.py /tmp/out $ARGS
-          cd /tmp/out && git init -q && git checkout -q -b collection-photo-candidates
+          python3 scripts/collection_photos_deep.py /tmp/out
+          cd /tmp/out && git init -q && git checkout -q -b collection-photo-candidates-2
           git config user.name "github-actions" && git config user.email "actions@github.com"
           git add . && git commit -qm "collection sharp photo candidates"
-          git push -q "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" collection-photo-candidates
+          git push -qf "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" collection-photo-candidates-2

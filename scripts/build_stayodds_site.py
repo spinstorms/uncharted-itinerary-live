@@ -93,7 +93,37 @@ def so_gallery(hid: str) -> list[dict]:
             _GALLERY = json.loads((ROOT / "data" / "hotel-gallery.json").read_text(encoding="utf-8")).get("hotels") or {}
         except Exception:
             _GALLERY = {}
+        for g in _GALLERY.values():  # same photo twice (other host, size or crop) shows once, on the site and in the apps
+            if isinstance(g, dict) and isinstance(g.get("photos"), list):
+                seen, keep = set(), []
+                for ph in g["photos"]:
+                    k = so_photo_key(ph.get("u", "") if isinstance(ph, dict) else str(ph))
+                    if k and k not in seen:
+                        seen.add(k)
+                        keep.append(ph)
+                g["photos"] = keep
     return (_GALLERY.get(hid) or {}).get("photos") or []
+
+
+def so_photo_key(u: str) -> str:
+    """One key per picture: Booking.com and Cupid copies share an id; size/crop variants share a file name."""
+    import urllib.parse as _up
+    if not u:
+        return ""
+    m = re.search(r"(?:bstatic\.com/.*/|cupid\.travel/hotels/)(\d{5,})\.jpe?g", u)
+    if m:
+        return "bk" + m.group(1)
+    pr = _up.urlparse(u)
+    q = _up.parse_qs(pr.query)
+    if "url" in q:  # Next.js / proxy image URLs
+        return q["url"][0].lower()
+    path = re.sub(r"/(?:[a-z]{1,2}_[^/,]+,?)+/", "/", pr.path)  # Cloudinary transforms
+    path = re.sub(r"^/\d{3,4}/", "/", path) if "showit.co" in pr.netloc else path  # Showit size folder
+    base = path.rsplit("/", 1)[-1]
+    if "." in base:
+        base = re.sub(r"(_z|_b|_y|-\d{2,4}x\d{2,4}|@2x)(?=\.\w+$)", "", base)
+        return (pr.netloc + "|" + base).lower()
+    return (pr.netloc + path).lower()
 
 
 def so_big(u: str) -> str:
@@ -103,7 +133,8 @@ def so_big(u: str) -> str:
 
 def so_photo_strip(h: dict, raw_thumb: str, hero_src: str = "") -> str:
     """Photo-first hotel pages: a row of the hotel's own photos under the hero. Every photo opens full size."""
-    pics = [p["u"] for p in so_gallery(h["id"]) if p.get("u") and p["u"] != raw_thumb]
+    lead = {so_photo_key(raw_thumb), so_photo_key(hero_src)} - {""}
+    pics = [p["u"] for p in so_gallery(h["id"]) if p.get("u") and p["u"] != raw_thumb and so_photo_key(p["u"]) not in lead]
     if len(pics) < 2:
         return ""
     allp = ([hero_src] if hero_src else []) + pics
