@@ -1828,6 +1828,137 @@
    "name": "Ojai Valley Inn",
    "site": "https://www.ojaivalleyinn.com/",
    "why": "site https://www.ojaivalleyinn.com/: <urlopen error timed out>"
+  },
+  "pumphouse-point": {
+   "name": "Pumphouse Point",
+   "site": "https://www.pumphousepoint.com.au/",
+   "why": "site https://www.pumphousepoint.com.au/: <urlopen error _ssl.c:994: The handshake operation timed out>"
+  },
+  "riva-das-hotel-am-bodensee": {
+   "name": "RIVA - Das Hotel am Bodensee",
+   "site": "https://www.hotel-riva.de/",
+   "why": "no logo on the site"
+  },
+  "radisson-collection-hotel-magdalena-plaza-sevilla": {
+   "name": "Radisson Collection Hotel, Magdalena Plaza Sevilla",
+   "why": "no official site found in search"
+  },
+  "rosselli-ax-privilege": {
+   "name": "Rosselli – AX Privilege",
+   "why": "no official site found in search"
+  },
+  "saii-koh-samui-villas-adult-only": {
+   "name": "SAii Koh Samui Villas - Adult only 12 plus",
+   "why": "no official site found in search"
+  },
+  "so-bangkok": {
+   "name": "SO/ Bangkok",
+   "site": "https://www.sobangkokhotel.com/",
+   "why": "no logo on the site"
+  },
+  "san-luis-creek-lodge": {
+   "name": "San Luis Creek Lodge",
+   "site": "https://sanluiscreeklodge.com/",
+   "why": "site https://sanluiscreeklodge.com/: HTTP Error 429: Too Many Requests"
+  },
+  "san-ysidro-ranch-montecito": {
+   "name": "San Ysidro Ranch",
+   "site": "https://www.sanysidroranch.com/",
+   "why": "no logo on the site"
+  },
+  "secrets-bahia-real-resort-spa": {
+   "name": "Secrets Bahía Real Resort & Spa",
+   "why": "no official site found in search"
+  },
+  "seminary-hill-orchard-cidery": {
+   "name": "Seminary Hill Orchard & Cidery",
+   "site": "https://www.seminaryhill.co/",
+   "why": "no logo on the site"
+  },
+  "the-hiramatsu-hotels-resorts-ginoza": {
+   "name": "THE HIRAMATSU HOTELS & RESORTS Ginoza",
+   "why": "no official site found in search"
+  },
+  "tourists": {
+   "name": "TOURISTS",
+   "site": "https://www.touristswelcome.com/",
+   "why": "no logo on the site"
+  },
+  "the-dylan-amsterdam": {
+   "name": "The Dylan Amsterdam",
+   "site": "https://www.dylanamsterdam.com/",
+   "why": "site https://www.dylanamsterdam.com/: <urlopen error timed out>"
+  },
+  "the-emblem-prague-hotel": {
+   "name": "The Emblem Prague Hotel",
+   "site": "https://www.emblemprague.com/",
+   "why": "site https://www.emblemprague.com/: <urlopen error timed out>"
+  },
+  "the-manchester-hotel": {
+   "name": "The Manchester Hotel",
+   "site": "https://themanchesterky.com/",
+   "why": "site https://themanchesterky.com/: <urlopen error timed out>"
+  },
+  "the-munro-boutique-hotel": {
+   "name": "The Munro Boutique Hotel",
+   "why": "no official site found in search"
+  },
+  "the-slate-phuket": {
+   "name": "The Slate Phuket",
+   "site": "https://www.theslatephuket.com/",
+   "why": "site https://www.theslatephuket.com/: <urlopen error _ssl.c:994: The handshake operation timed out>"
+  },
+  "the-townsend-hotel": {
+   "name": "The Townsend Hotel",
+   "site": "https://www.townsendhotel.com/",
+   "why": "no logo on the site"
+  },
+  "villa-le-blanc-a-gran-melia-hotel-the-leading-hotels-of-the-world": {
+   "name": "Villa Le Blanc, a Gran Meliá Hotel - The Leading Hotels of the World",
+   "site": "https://www.melia.com/",
+   "why": "site https://www.melia.com/: HTTP Error 429: Too Many Requests"
+  },
+  "bahia-del-duque-tenerife": {
+   "name": "Bahía del Duque",
+   "site": "https://www.bahiadelduque.info/",
+   "why": "no logo on the site"
+  },
+  "blantyre": {
+   "name": "Blantyre",
+   "site": "https://www.blantyre.com/",
+   "why": "site https://www.blantyre.com/: <urlopen error timed out>"
+  },
+  "cap-vermell-grand-hotel": {
+   "name": "Cap Vermell Grand Hotel",
+   "site": "https://capvermellgrandhotel.com/",
+   "why": "no logo on the site"
+  },
+  "charlotte-street-hotel-firmdale-hotels": {
+   "name": "Charlotte Street Hotel, Firmdale Hotels",
+   "why": "no official site found in search"
+  },
+  "cinco-quintas-hotel-boutique": {
+   "name": "Cinco Quintas Hotel Boutique",
+   "site": "https://cincoquintas.com/",
+   "why": "site https://cincoquintas.com/: <urlopen error timed out>"
+  },
+  "forte-village-resort": {
+   "name": "Forte Village Resort",
+   "site": "https://www.fortevillageresort.com/",
+   "why": "site https://www.fortevillageresort.com/: HTTP Error 429: Too Many Requests"
+  },
+  "hotel-pitrizza-costa-smeralda": {
+   "name": "Hotel Pitrizza, Costa Smeralda",
+   "site": "https://www.hotelpitrizza.com/",
+   "why": "site https://www.hotelpitrizza.com/: <urlopen error timed out>"
+  },
+  "hotel-san-luis-obispo": {
+   "name": "Hotel San Luis Obispo",
+   "why": "no official site found in search"
+  },
+  "hyatt-vancouver-downtown-alberni": {
+   "name": "Hyatt Vancouver Downtown Alberni",
+   "why": "no official site found in search"
   }
  }
 }
