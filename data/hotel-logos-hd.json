@@ -1,0 +1,667 @@
+{
+  "note": "Sharper copies of assets/hotel-logos/ (fit 720x240) made by scripts/hires_hotel_logos.py. 'hd' = the file in assets/hotel-logos-hd/; 'none' = nothing bigger and identical found (reason given).",
+  "hotels": {
+    "100-princes-street": {
+      "hd": "assets/hotel-logos-hd/100-princes-street.png",
+      "size": [
+        660,
+        240
+      ],
+      "old_size": [
+        240,
+        87
+      ],
+      "from": "https://prod-media.redcarnationhotels.com/media/rcofcjeq/100ps-svg-logo-476-x-204-white.svg",
+      "match": 1.7,
+      "checked": true
+    },
+    "137-pillars-house": {
+      "hd": "assets/hotel-logos-hd/137-pillars-house.png",
+      "size": [
+        720,
+        228
+      ],
+      "old_size": [
+        240,
+        76
+      ],
+      "from": "page-svg:https://137pillarshotels.com/en/#M40.9 10.2h2.3",
+      "match": 1.4,
+      "checked": true
+    },
+    "1884-norderney": {
+      "hd": "assets/hotel-logos-hd/1884-norderney.png",
+      "size": [
+        484,
+        240
+      ],
+      "old_size": [
+        193,
+        96
+      ],
+      "from": "https://1884-norderney.de/wp-content/uploads/2023/03/1884-NORDERNEY_neg_digital.png",
+      "match": 8.4,
+      "checked": true
+    },
+    "1898-the-post-porters-house": {
+      "hd": "assets/hotel-logos-hd/1898-the-post-porters-house.png",
+      "size": [
+        240,
+        240
+      ],
+      "old_size": [
+        96,
+        96
+      ],
+      "from": "https://www.1898thepost.com/wp-content/themes/the-post/dist/images/logo_the-post.png",
+      "match": 1.6,
+      "checked": true
+    },
+    "21-nettleton-boutique-hotel": {
+      "hd": "assets/hotel-logos-hd/21-nettleton-boutique-hotel.png",
+      "size": [
+        240,
+        240
+      ],
+      "old_size": [
+        96,
+        96
+      ],
+      "from": "https://21nettleton.com/app/uploads/2020/09/cropped-21_favicon.png",
+      "match": 1.1,
+      "checked": true
+    },
+    "22-summits-boutique-hotel": {
+      "none": "largest copy of the same logo is (147, 70), not clearly bigger than (147, 70)",
+      "old_size": [
+        147,
+        70
+      ],
+      "checked": true
+    },
+    "25hours-hotel-paper-island": {
+      "hd": "assets/hotel-logos-hd/25hours-hotel-paper-island.png",
+      "size": [
+        240,
+        240
+      ],
+      "old_size": [
+        96,
+        96
+      ],
+      "from": "inline SVG on https://25hourspaperisland.hotel-copenhagen.com/en/",
+      "match": 0.0,
+      "checked": true
+    },
+    "28-degrees-byron-bay": {
+      "hd": "assets/hotel-logos-hd/28-degrees-byron-bay.png",
+      "size": [
+        585,
+        84
+      ],
+      "old_size": [
+        240,
+        34
+      ],
+      "from": "https://www.28byronbay.com.au/wp-content/uploads/2024/07/logo.png",
+      "match": 0.0,
+      "checked": true
+    },
+    "3hb-faro": {
+      "none": "largest copy of the same logo is (143, 52), not clearly bigger than (143, 52)",
+      "old_size": [
+        143,
+        52
+      ],
+      "checked": true
+    },
+    "7132-hotel": {
+      "hd": "assets/hotel-logos-hd/7132-hotel.png",
+      "size": [
+        587,
+        240
+      ],
+      "old_size": [
+        235,
+        96
+      ],
+      "from": "https://7132.com/images/icons/7132-logo.svg",
+      "match": 0.3,
+      "checked": true
+    },
+    "86-cannon-charleston": {
+      "hd": "assets/hotel-logos-hd/86-cannon-charleston.png",
+      "size": [
+        240,
+        240
+      ],
+      "old_size": [
+        96,
+        96
+      ],
+      "from": "https://cdn.prod.website-files.com/5ebebb32c7ce79797e08db38/6ae117ee8f896318b3afd535_86cannon-Rosie-Emblem-LtBackground-EveningMarsh-400.avif",
+      "match": 1.4,
+      "checked": true
+    },
+    "a22-hotel": {
+      "hd": "assets/hotel-logos-hd/a22-hotel.png",
+      "size": [
+        450,
+        228
+      ],
+      "old_size": [
+        189,
+        96
+      ],
+      "from": "https://a22hotel.com/wp-content/uploads/2026/06/logo-square.png",
+      "match": 0.0,
+      "checked": true
+    },
+    "abadia-retuerta-ledomaine": {
+      "hd": "assets/hotel-logos-hd/abadia-retuerta-ledomaine.png",
+      "size": [
+        530,
+        95
+      ],
+      "old_size": [
+        240,
+        43
+      ],
+      "from": "https://abadia-retuerta.com/wp-content/uploads/2025/07/1234426672381213874_logo_menu_header.png",
+      "match": 0.0,
+      "checked": true
+    },
+    "abbots-grange-manor-house": {
+      "hd": "assets/hotel-logos-hd/abbots-grange-manor-house.png",
+      "size": [
+        572,
+        167
+      ],
+      "old_size": [
+        240,
+        70
+      ],
+      "from": "https://www.abbotsgrange.com/wp-content/uploads/2024/12/logo-gold-tmp-2.png",
+      "match": 0.0,
+      "checked": true
+    },
+    "abelana-river-lodge": {
+      "hd": "assets/hotel-logos-hd/abelana-river-lodge.png",
+      "size": [
+        328,
+        98
+      ],
+      "old_size": [
+        240,
+        72
+      ],
+      "from": "https://www.abelanagamereserve.com/wp-content/library/logo.png",
+      "match": 0.0,
+      "checked": true
+    },
+    "acqualina-resort-residences-on-the-beach": {
+      "hd": "assets/hotel-logos-hd/acqualina-resort-residences-on-the-beach.png",
+      "size": [
+        241,
+        240
+      ],
+      "old_size": [
+        96,
+        96
+      ],
+      "from": "https://acqualinaresort.com/wp-content/uploads/2026/02/logo-decor.svg",
+      "match": 0.1,
+      "checked": true
+    },
+    "acro-suites": {
+      "hd": "assets/hotel-logos-hd/acro-suites.png",
+      "size": [
+        266,
+        240
+      ],
+      "old_size": [
+        106,
+        96
+      ],
+      "from": "https://acrosuites.com/wp-content/themes/webdesign-Abouthotelier-theme-2/assets/img/header-logo-white.png",
+      "match": 8.1,
+      "checked": true
+    },
+    "aethos-ericeira": {
+      "hd": "assets/hotel-logos-hd/aethos-ericeira.png",
+      "size": [
+        720,
+        196
+      ],
+      "old_size": [
+        240,
+        65
+      ],
+      "from": "https://cdn.prod.website-files.com/668fecec73afd3045d3dc567/6aab990323a7b38046c00cad_Aethos_MasterLogotype_Artwork_BLACK_Large.png",
+      "match": 0.3,
+      "checked": true
+    },
+    "ajwa-sultanahmet": {
+      "hd": "assets/hotel-logos-hd/ajwa-sultanahmet.png",
+      "size": [
+        119,
+        180
+      ],
+      "old_size": [
+        63,
+        96
+      ],
+      "from": "https://www.ajwa.com.tr/src/img/mobilicon/apple-touch-180.png",
+      "match": 0.0,
+      "checked": true
+    },
+    "akademie-street": {
+      "hd": "assets/hotel-logos-hd/akademie-street.png",
+      "size": [
+        337,
+        75
+      ],
+      "old_size": [
+        240,
+        53
+      ],
+      "from": "https://aka.co.za/wp-content/uploads/2022/11/logo-nav-house.jpg",
+      "match": 0.0,
+      "checked": true
+    },
+    "aktiv-and-wellnesshotel-bergfried": {
+      "hd": "assets/hotel-logos-hd/aktiv-and-wellnesshotel-bergfried.png",
+      "size": [
+        430,
+        172
+      ],
+      "old_size": [
+        240,
+        96
+      ],
+      "from": "https://www.bergfried.at/Websline-ABM/File/MediaOpen/114-374ebe649366da38e14da957fcd272656edc6b41/Abm",
+      "match": 0.0,
+      "checked": true
+    },
+    "al-moudira-hotel": {
+      "none": "largest copy of the same logo is (201, 24), not clearly bigger than (201, 24)",
+      "old_size": [
+        201,
+        24
+      ],
+      "checked": true
+    },
+    "alavya": {
+      "hd": "assets/hotel-logos-hd/alavya.png",
+      "size": [
+        181,
+        180
+      ],
+      "old_size": [
+        97,
+        96
+      ],
+      "from": "https://framerusercontent.com/images/VHHRiTcPVIvxfZtbsJLiuCYlGM.png",
+      "match": 0.0,
+      "checked": true
+    },
+    "albergo-gelsomino": {
+      "hd": "assets/hotel-logos-hd/albergo-gelsomino.png",
+      "size": [
+        472,
+        240
+      ],
+      "old_size": [
+        189,
+        96
+      ],
+      "from": "https://www.gelsominohotel.com/media/yr0nkoty/gelsomino-final-logo.svg",
+      "match": 0.9,
+      "checked": true
+    },
+    "aleenta-resort-spa-hua-hin": {
+      "hd": "assets/hotel-logos-hd/aleenta-resort-spa-hua-hin.png",
+      "size": [
+        720,
+        144
+      ],
+      "old_size": [
+        240,
+        48
+      ],
+      "from": "https://www.aleenta.com/media/5s2czrlz/aleenta-black-horizontal.svg",
+      "match": 0.3,
+      "checked": true
+    },
+    "aleenta-retreat-chiang-mai": {
+      "hd": "assets/hotel-logos-hd/aleenta-retreat-chiang-mai.png",
+      "size": [
+        720,
+        144
+      ],
+      "old_size": [
+        240,
+        48
+      ],
+      "from": "https://www.aleenta.com/media/5s2czrlz/aleenta-black-horizontal.svg",
+      "match": 0.3,
+      "checked": true
+    },
+    "alexander": {
+      "hd": "assets/hotel-logos-hd/alexander.png",
+      "size": [
+        720,
+        84
+      ],
+      "old_size": [
+        240,
+        28
+      ],
+      "from": "https://www.alexanderhotel.mx/cdn/01M0T68C6G8YMQK6VZ1HH5Z61J/01M0T7A45EEZJ5J9BJM4FTCBGX.png",
+      "match": 0.6,
+      "checked": true
+    },
+    "aliee-istanbul": {
+      "hd": "assets/hotel-logos-hd/aliee-istanbul.png",
+      "size": [
+        179,
+        240
+      ],
+      "old_size": [
+        72,
+        96
+      ],
+      "from": "https://alieeistanbul.com/images/aliee-logo.svg",
+      "match": 0.3,
+      "checked": true
+    },
+    "allinge-badehotel": {
+      "hd": "assets/hotel-logos-hd/allinge-badehotel.png",
+      "size": [
+        256,
+        240
+      ],
+      "old_size": [
+        103,
+        96
+      ],
+      "from": "https://www.allingebadehotel.dk/images/allinge-badehotel-logo-BskVKYbI.webp",
+      "match": 1.0,
+      "checked": true
+    },
+    "allium-bodrum-resort-spa": {
+      "hd": "assets/hotel-logos-hd/allium-bodrum-resort-spa.png",
+      "size": [
+        189,
+        240
+      ],
+      "old_size": [
+        76,
+        96
+      ],
+      "from": "https://irp.cdn-website.com/7bfff4d9/dms3rep/multi/alliumdikey.svg",
+      "match": 0.9,
+      "checked": true
+    },
+    "alma-barcelona": {
+      "hd": "assets/hotel-logos-hd/alma-barcelona.png",
+      "size": [
+        240,
+        240
+      ],
+      "old_size": [
+        96,
+        96
+      ],
+      "from": "inline SVG on https://alma-barcelona.hotelbcn-barcelona.com/",
+      "match": 0.0,
+      "checked": true
+    },
+    "almanac-barcelona": {
+      "hd": "assets/hotel-logos-hd/almanac-barcelona.png",
+      "size": [
+        240,
+        240
+      ],
+      "old_size": [
+        96,
+        96
+      ],
+      "from": "inline SVG on https://almanac.barcelonahotel.org/",
+      "match": 0.0,
+      "checked": true
+    },
+    "alpen-wellness-resort-hochfirst": {
+      "hd": "assets/hotel-logos-hd/alpen-wellness-resort-hochfirst.png",
+      "size": [
+        720,
+        234
+      ],
+      "old_size": [
+        240,
+        78
+      ],
+      "from": "https://www.hochfirst.com/assets/svgs/logo-hochfirst.svg",
+      "match": 0.5,
+      "checked": true
+    },
+    "alpenloge-hotel": {
+      "hd": "assets/hotel-logos-hd/alpenloge-hotel.png",
+      "size": [
+        720,
+        53
+      ],
+      "old_size": [
+        240,
+        18
+      ],
+      "from": "https://alpenloge.com/img/alpenloge/logo/alpenloge-logo.png",
+      "match": 0.7,
+      "checked": true
+    },
+    "alpenparks-the-secret-solden": {
+      "hd": "assets/hotel-logos-hd/alpenparks-the-secret-solden.png",
+      "size": [
+        280,
+        240
+      ],
+      "old_size": [
+        112,
+        96
+      ],
+      "from": "https://www.alpenparks.at/alpenparks-logos/neue-logos/ACH_quad_RGB.png",
+      "match": 0.8,
+      "checked": true
+    },
+    "alpenresort-schwarz": {
+      "hd": "assets/hotel-logos-hd/alpenresort-schwarz.png",
+      "size": [
+        263,
+        240
+      ],
+      "old_size": [
+        105,
+        96
+      ],
+      "from": "https://www.schwarz.at/images/logos/schwarz-logo-dunkelgruen.svg",
+      "match": 0.5,
+      "checked": true
+    },
+    "alpin-resort-sacher": {
+      "hd": "assets/hotel-logos-hd/alpin-resort-sacher.png",
+      "size": [
+        229,
+        240
+      ],
+      "old_size": [
+        92,
+        96
+      ],
+      "from": "https://seefeld.sacher.com/media/93891/sacher-seefeld-logo-3314551.svg",
+      "match": 1.6,
+      "checked": true
+    },
+    "alpine-falls-ranch": {
+      "hd": "assets/hotel-logos-hd/alpine-falls-ranch.png",
+      "size": [
+        366,
+        240
+      ],
+      "old_size": [
+        146,
+        96
+      ],
+      "from": "https://alpinefalls.com/ap-logo--black.png",
+      "match": 0.3,
+      "checked": true
+    },
+    "althoff-grandhotel-schloss-bensberg": {
+      "hd": "assets/hotel-logos-hd/althoff-grandhotel-schloss-bensberg.png",
+      "size": [
+        547,
+        240
+      ],
+      "old_size": [
+        219,
+        96
+      ],
+      "from": "https://www.althoffcollection.com/fileadmin/user_upload/logo-alt-test.svg",
+      "match": 0.7,
+      "checked": true
+    },
+    "althoff-seehotel-uberfahrt": {
+      "hd": "assets/hotel-logos-hd/althoff-seehotel-uberfahrt.png",
+      "size": [
+        547,
+        240
+      ],
+      "old_size": [
+        219,
+        96
+      ],
+      "from": "https://www.althoffcollection.com/fileadmin/user_upload/logo-alt-test.svg",
+      "match": 0.7,
+      "checked": true
+    },
+    "altira-macau": {
+      "none": "largest copy of the same logo is (303, 60), not clearly bigger than (240, 48)",
+      "old_size": [
+        240,
+        48
+      ],
+      "checked": true
+    },
+    "altstadt-vienna": {
+      "hd": "assets/hotel-logos-hd/altstadt-vienna.png",
+      "size": [
+        368,
+        240
+      ],
+      "old_size": [
+        147,
+        96
+      ],
+      "from": "inline SVG on https://www.altstadt.at/",
+      "match": 0.7,
+      "checked": true
+    },
+    "aluka-bingin": {
+      "hd": "assets/hotel-logos-hd/aluka-bingin.png",
+      "size": [
+        223,
+        240
+      ],
+      "old_size": [
+        89,
+        96
+      ],
+      "from": "https://images.squarespace-cdn.com/content/v1/687e6c66a42edc2a08066908/43ddf202-3ef4-4f4a-9f7d-0c165cf5e7b2/favicon.ico?format=500w",
+      "match": 0.3,
+      "checked": true
+    },
+    "alvear-icon-hotel": {
+      "hd": "assets/hotel-logos-hd/alvear-icon-hotel.png",
+      "size": [
+        720,
+        231
+      ],
+      "old_size": [
+        240,
+        77
+      ],
+      "from": "https://alvearicon.com/resources/img/logo.svg",
+      "match": 0.4,
+      "checked": true
+    },
+    "alvear-palace-hotel": {
+      "hd": "assets/hotel-logos-hd/alvear-palace-hotel.png",
+      "size": [
+        212,
+        240
+      ],
+      "old_size": [
+        85,
+        96
+      ],
+      "from": "https://alvearpalace.com/resources/img/logo.svg",
+      "match": 0.8,
+      "checked": true
+    },
+    "amara-sea-your-only-view": {
+      "hd": "assets/hotel-logos-hd/amara-sea-your-only-view.png",
+      "size": [
+        613,
+        240
+      ],
+      "old_size": [
+        240,
+        94
+      ],
+      "from": "https://www.amarahotel.com/img/footer/amara_logo_white.svg",
+      "match": 0.8,
+      "checked": true
+    },
+    "ambergris-cay-turks-caicos": {
+      "hd": "assets/hotel-logos-hd/ambergris-cay-turks-caicos.png",
+      "size": [
+        391,
+        145
+      ],
+      "old_size": [
+        240,
+        89
+      ],
+      "from": "https://cdn.prod.website-files.com/62a4d7d9b64980f6cd0bfe1d/636469b929c59c4b9ec6f7e8_Ambergris_Cay_New_Logo.png",
+      "match": 0.0,
+      "checked": true
+    },
+    "amberley-castle": {
+      "hd": "assets/hotel-logos-hd/amberley-castle.png",
+      "size": [
+        343,
+        240
+      ],
+      "old_size": [
+        137,
+        96
+      ],
+      "from": "https://amberleycastle.co.uk/wp-content/uploads/sites/6/2025/12/amberley-castle.png",
+      "match": 0.7,
+      "checked": true
+    },
+    "ambiente-a-landscape-hotel": {
+      "hd": "assets/hotel-logos-hd/ambiente-a-landscape-hotel.png",
+      "size": [
+        720,
+        177
+      ],
+      "old_size": [
+        240,
+        59
+      ],
+      "from": "https://upload.ambientesedona.com/wp-content/uploads/2024/01/10231151/cropped-Ambiente2024LogoWebsite.png",
+      "match": 0.3,
+      "checked": true
+    }
+  }
+}
