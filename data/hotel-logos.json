@@ -14,10 +14,74 @@
    "name": "Hôtel du Couvent",
    "file": "assets/hotel-logos/hotel-du-couvent-nice.png",
    "source": "https://www.hotelducouvent.com/",
-   "image": "https://www.hotelducouvent.com/wp-content/themes/studiometa/static/svg/monogramme.svg",
+   "image": "page-svg:https://www.hotelducouvent.com/#width%3D%22251%22",
    "manual": true,
    "note": "Logo via the official site",
    "official": true
+  },
+  "signiel-seoul": {
+   "name": "Signiel Seoul",
+   "file": "assets/hotel-logos/signiel-seoul.png",
+   "source": "https://ryanwalkert5.com/",
+   "image": "https://media.base44.com/images/public/6a0102ba5d309cbb9ad53e4a/760a4a900_signiel.png",
+   "manual": true,
+   "note": "Logo via Ryan Walker's Walker Hotel Index (ryanwalkert5.com)"
+  },
+  "signiel-busan": {
+   "name": "SIGNIEL BUSAN",
+   "file": "assets/hotel-logos/signiel-busan.png",
+   "source": "https://ryanwalkert5.com/",
+   "image": "https://media.base44.com/images/public/6a0102ba5d309cbb9ad53e4a/760a4a900_signiel.png",
+   "manual": true,
+   "note": "Logo via Ryan Walker's Walker Hotel Index (ryanwalkert5.com)"
+  },
+  "the-upper-house-hk": {
+   "name": "The Upper House",
+   "file": "assets/hotel-logos/the-upper-house-hk.png",
+   "source": "https://ryanwalkert5.com/",
+   "image": "https://media.base44.com/images/public/6a0102ba5d309cbb9ad53e4a/b3a85298b_upperhouse.png",
+   "manual": true,
+   "note": "Logo via Ryan Walker's Walker Hotel Index (ryanwalkert5.com)"
+  },
+  "hotel-wailea-maui": {
+   "name": "Hotel Wailea",
+   "file": "assets/hotel-logos/hotel-wailea-maui.png",
+   "source": "https://ryanwalkert5.com/",
+   "image": "https://media.base44.com/images/public/6a0102ba5d309cbb9ad53e4a/f4b720710_hotelwailea.png",
+   "manual": true,
+   "note": "Logo via Ryan Walker's Walker Hotel Index (ryanwalkert5.com)"
+  },
+  "giraffe-manor-kenya": {
+   "name": "Giraffe Manor",
+   "file": "assets/hotel-logos/giraffe-manor-kenya.png",
+   "source": "https://ryanwalkert5.com/",
+   "image": "https://base44.app/api/apps/6a0102ba5d309cbb9ad53e4a/files/mp/public/6a0102ba5d309cbb9ad53e4a/140727c0d_giraffe.png",
+   "manual": true,
+   "note": "Logo via Ryan Walker's Walker Hotel Index (ryanwalkert5.com)"
+  },
+  "the-cosmopolitan-las-vegas": {
+   "name": "The Cosmopolitan of Las Vegas",
+   "file": "assets/hotel-logos/the-cosmopolitan-las-vegas.png",
+   "source": "https://ryanwalkert5.com/",
+   "image": "https://media.base44.com/images/public/6a0102ba5d309cbb9ad53e4a/d2e7e016d_cosmo.png",
+   "manual": true,
+   "note": "Logo via Ryan Walker's Walker Hotel Index (ryanwalkert5.com)"
+  },
+  "the-stanley-hotel-estes-park": {
+   "name": "The Stanley Hotel",
+   "file": "assets/hotel-logos/the-stanley-hotel-estes-park.png",
+   "source": "https://ryanwalkert5.com/",
+   "image": "https://media.base44.com/images/public/6a0102ba5d309cbb9ad53e4a/78b02c112_stanley.png",
+   "manual": true,
+   "note": "Logo via Ryan Walker's Walker Hotel Index (ryanwalkert5.com)"
+  },
+  "mandarin-oriental-ritz-madrid": {
+   "name": "Mandarin Oriental Ritz, Madrid",
+   "file": "assets/hotel-logos/mandarin-oriental-ritz-madrid.png",
+   "source": "https://ryanwalkert5.com/",
+   "image": "https://media.base44.com/images/public/6a0102ba5d309cbb9ad53e4a/62c51c366_Madrid.png",
+   "manual": true,
+   "note": "Logo via Ryan Walker's Walker Hotel Index (ryanwalkert5.com)"
   }
  }
 }
