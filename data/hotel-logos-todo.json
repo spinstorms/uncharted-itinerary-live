@@ -631,6 +631,160 @@
    "name": "Kilindi Zanzibar",
    "site": "https://www.kilindizanzibar.com/",
    "why": "image did not look like a logo (https://www.kilindizanzibar.com/media/imgs/kilindi-zanzibar-footerfooter-group-l)"
+  },
+  "lefay-resort-spa-lago-di-garda": {
+   "name": "Lefay Resort & Spa Lago di Garda",
+   "site": "https://lagodigarda.lefayresorts.com/",
+   "why": "site https://lagodigarda.lefayresorts.com/: <urlopen error timed out>"
+  },
+  "londra-palace-venezia": {
+   "name": "Londra Palace Venezia",
+   "site": "https://www.londrapalace.com/",
+   "why": "no logo on the site"
+  },
+  "mercer-barcelona": {
+   "name": "Mercer Barcelona",
+   "site": "https://www.mercerbarcelona.com/en",
+   "why": "image did not look like a logo (https://web.archive.org/web/2026id_/https://www.mercerbarcelona.com/imagenes/log)"
+  },
+  "minaret-station-alpine-lodge": {
+   "name": "Minaret Station Alpine Lodge",
+   "site": "https://www.wanaka.co.nz/",
+   "why": "site https://www.wanaka.co.nz/: <urlopen error timed out>"
+  },
+  "mykonos-grand-hotel-resort": {
+   "name": "Mykonos Grand Hotel & Resort",
+   "site": "https://www.mykonosgrand.gr/",
+   "why": "site https://www.mykonosgrand.gr/: <urlopen error timed out>"
+  },
+  "nine-skies": {
+   "name": "Nine Skies",
+   "why": "no official site found in search"
+  },
+  "on-residence": {
+   "name": "ON Residence",
+   "why": "no official site found in search"
+  },
+  "one-suite-the-grand": {
+   "name": "One Suite THE GRAND",
+   "why": "no official site found in search"
+  },
+  "only-you-hotel-valencia": {
+   "name": "Only YOU Hotel Valencia",
+   "why": "no official site found in search"
+  },
+  "palazzo-portinari-salviati-residenza-depoca": {
+   "name": "Palazzo Portinari Salviati Residenza d'Epoca",
+   "why": "no official site found in search"
+  },
+  "palazzo-ripetta": {
+   "name": "Palazzo Ripetta",
+   "site": "https://www.palazzoripetta.com/",
+   "why": "site https://www.palazzoripetta.com/: <urlopen error timed out>"
+  },
+  "pillows-grand-boutique-hotel-ter-borch-zwolle": {
+   "name": "Pillows Grand Boutique Hotel Ter Borch Zwolle",
+   "why": "no official site found in search"
+  },
+  "pretty-beach-house": {
+   "name": "Pretty Beach House",
+   "site": "https://prettybeachhouse.com/",
+   "why": "no logo on the site"
+  },
+  "relais-christine": {
+   "name": "Relais Christine",
+   "site": "https://www.relais-christine.com/",
+   "why": "no logo on the site"
+  },
+  "room-mate-helen-berger": {
+   "name": "Room Mate Helen Berger",
+   "site": "https://helen-berger.valenciahotel.org/",
+   "why": "no logo on the site"
+  },
+  "royal-evian-resort": {
+   "name": "Royal - Evian Resort",
+   "site": "https://www.evianresort.com/en",
+   "why": "site https://www.evianresort.com/en: <urlopen error timed out>"
+  },
+  "saint-ten-hotel": {
+   "name": "SAINT TEN Hotel",
+   "site": "https://www.saintten.com/",
+   "why": "no logo on the site"
+  },
+  "scheiblhofer-the-resort": {
+   "name": "Scheiblhofer THE RESORT",
+   "site": "https://www.scheiblhofer.at/",
+   "why": "no logo on the site"
+  },
+  "schloss-schauenstein": {
+   "name": "Schloss Schauenstein",
+   "site": "https://www.schauenstein.ch/",
+   "why": "no logo on the site"
+  },
+  "shinta-mani-mustang": {
+   "name": "Shinta Mani Mustang",
+   "site": "https://shintamani.com/",
+   "why": "site https://shintamani.com/: <urlopen error timed out>"
+  },
+  "solitaire-lodge": {
+   "name": "Solitaire Lodge",
+   "site": "https://solitairelodge.co.nz/",
+   "why": "site https://solitairelodge.co.nz/: <urlopen error _ssl.c:994: The handshake operation timed out>"
+  },
+  "sonnenalp-hotel": {
+   "name": "Sonnenalp Hotel",
+   "site": "https://sonnenalp.com/",
+   "why": "no logo on the site"
+  },
+  "spice-island-beach-resort-grenada": {
+   "name": "Spice Island Beach Resort",
+   "site": "https://www.spiceislandbeachresort.com/",
+   "why": "no logo on the site"
+  },
+  "the-barai": {
+   "name": "THE BARAI",
+   "why": "no official site found in search"
+  },
+  "the-andros-boutique-hotel": {
+   "name": "The Andros Boutique Hotel",
+   "why": "no official site found in search"
+  },
+  "the-lodge-on-little-st-simons-island": {
+   "name": "The Lodge on Little St. Simons Island",
+   "site": "https://www.littlestsimonsisland.com/",
+   "why": "site https://www.littlestsimonsisland.com/: <urlopen error timed out>"
+  },
+  "the-murray-hong-kong-a-niccolo-hotel": {
+   "name": "The Murray, Hong Kong, a Niccolo Hotel",
+   "why": "no official site found in search"
+  },
+  "the-orient-jakarta-a-royal-hideaway-hotel": {
+   "name": "The Orient Jakarta, a Royal Hideaway Hotel",
+   "why": "no official site found in search"
+  },
+  "the-purist-villas-spa": {
+   "name": "The Purist Villas & Spa",
+   "why": "no official site found in search"
+  },
+  "toca-da-coruja": {
+   "name": "Toca da Coruja",
+   "site": "https://tocadacoruja.com.br/",
+   "why": "https://tocadacoruja.com.br/assets/favicons/apple-icon-180x180.png: HTTP Error 404: Not Found"
+  },
+  "treehouse-boutique-hotel": {
+   "name": "TreeHouse Boutique Hotel",
+   "site": "https://treehouseboutiquehotel.com/",
+   "why": "https://web.archive.org/web/2026id_/https://treehouseboutiquehotel.com/wp-conten: <urlopen error timed out>"
+  },
+  "unico": {
+   "name": "Unico",
+   "site": "https://unico.madridhotel.org/",
+   "why": "no logo on the site"
+  },
+  "vetera-matera": {
+   "name": "Vetera Matera",
+   "site": "https://www.veteramatera.com/",
+   "why": "site https://www.veteramatera.com/: <urlopen error timed out>"
   }
  }
 }

@@ -4509,6 +4509,888 @@
    "manual": true,
    "auto": true,
    "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "kinsterna-hotel": {
+   "name": "Kinsterna Hotel",
+   "file": "assets/hotel-logos/kinsterna-hotel.png",
+   "source": "https://www.kinsternahotel.gr/",
+   "image": "https://www.kinsternahotel.gr/app/themes/kinsternahotel/images/k.svg",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "l-oscar-london": {
+   "name": "L'oscar London",
+   "file": "assets/hotel-logos/l-oscar-london.png",
+   "source": "https://www.loscarlondon.com/",
+   "image": "https://www.loscarlondon.com/wp-content/themes/osc12238/assets/svg/logo.svg",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "la-maison": {
+   "name": "LA MAISON",
+   "file": "assets/hotel-logos/la-maison.png",
+   "source": "https://lamaison-hotel.de/",
+   "image": "https://lamaison-hotel.de/wp-content/uploads/la-maison-hotel-saarlouis-logo.jpg",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "lux-marijani-zanzibar": {
+   "name": "LUX Marijani, Zanzibar",
+   "file": "assets/hotel-logos/lux-marijani-zanzibar.png",
+   "source": "https://www.luxresorts.com/",
+   "image": "https://www.luxresorts.com/media/nafhlsaf/lux_logo.png",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "la-barchessa-di-villa-pisani": {
+   "name": "La Barchessa di Villa Pisani",
+   "file": "assets/hotel-logos/la-barchessa-di-villa-pisani.png",
+   "source": "https://labarchessadivillapisani.it/",
+   "image": "https://labarchessadivillapisani.it/wp-content/uploads/2021/03/La_Barchessa_logo.png",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "la-sultana-marrakech": {
+   "name": "La Sultana Marrakech",
+   "file": "assets/hotel-logos/la-sultana-marrakech.png",
+   "source": "https://la-sultana-marrakech.hotelinmarrakech.net/",
+   "image": "https://la-sultana-marrakech.hotelinmarrakech.net/templates/hotel5/images/reviews-tab-bcom-f765cc98f7.svg",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "lapa-rios": {
+   "name": "Lapa Rios",
+   "file": "assets/hotel-logos/lapa-rios.png",
+   "source": "https://www.laparios.com/",
+   "image": "https://www.laparios.com/wp-content/uploads/2024/10/LogoLR-Header.png",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "last-word-franschhoek": {
+   "name": "Last Word Franschhoek",
+   "file": "assets/hotel-logos/last-word-franschhoek.png",
+   "source": "https://thelastword.co.za/",
+   "image": "https://cdn.prod.website-files.com/5f9fc2d8b2282e702c750ed9/5faa65c0b67566ea26a02b3b_lw-logo-bigger.svg",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "le-grand-bellevue": {
+   "name": "Le Grand Bellevue",
+   "file": "assets/hotel-logos/le-grand-bellevue.png",
+   "source": "https://bellevue-gstaad.ch/",
+   "image": "https://bellevue-gstaad.ch/wp-content/uploads/2023/08/Le-Grand-Bellevue-Logo-without-Gstaad1.png",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "le-petit-pali-brentwood": {
+   "name": "Le Petit Pali Brentwood",
+   "file": "assets/hotel-logos/le-petit-pali-brentwood.png",
+   "source": "https://www.lepetitpali.com/",
+   "image": "https://s3.amazonaws.com/lepetitpali/lpp_generic_logo_appletouchicon1674227483014-1682694415413.png",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "lecrans-hotel-spa": {
+   "name": "LeCrans Hotel & Spa",
+   "file": "assets/hotel-logos/lecrans-hotel-spa.png",
+   "source": "https://lecrans.com/",
+   "image": "https://lecrans.com/favicon/apple-touch-icon.png",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "les-sources-de-vougeot": {
+   "name": "Les Sources de Vougeot",
+   "file": "assets/hotel-logos/les-sources-de-vougeot.png",
+   "source": "https://fr-bourgogne-franche-comte.fr/",
+   "image": "https://fr-bourgogne-franche-comte.fr/frontend/img/logo_dark.svg",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "lesante-cape": {
+   "name": "Lesante Cape",
+   "file": "assets/hotel-logos/lesante-cape.png",
+   "source": "https://www.lesantecollection.gr/",
+   "image": "https://www.lesantecollection.gr/app/uploads/sites/150/2025/01/ogimage.png",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "lieperts-cafe-dinner-rooms": {
+   "name": "Lieperts Café Dinner Rooms",
+   "file": "assets/hotel-logos/lieperts-cafe-dinner-rooms.png",
+   "source": "https://www.lieperts.at/en/",
+   "image": "https://www.lieperts.at/wp-content/uploads/2025/01/Lieperts_Logo12.png",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "likuliku-lagoon-resort": {
+   "name": "Likuliku Lagoon Resort",
+   "file": "assets/hotel-logos/likuliku-lagoon-resort.png",
+   "source": "https://likulikulagoon.com/",
+   "image": "https://likulikulagoon.com/wp-content/themes/likuliku/images/logo-small.png",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "loden-hotel": {
+   "name": "Loden Hotel",
+   "file": "assets/hotel-logos/loden-hotel.png",
+   "source": "https://www.theloden.com/",
+   "image": "https://static.wixstatic.com/media/fc95b3_b78faffd65f64a7294bb19aa2c2dc0c3~mv2.png/v1/fill/w_49,h_49,al_c,q_85,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/Loden%20Logo%20white%20.png",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "longueville-manor-hotel-and-restaurant": {
+   "name": "Longueville Manor Hotel and Restaurant",
+   "file": "assets/hotel-logos/longueville-manor-hotel-and-restaurant.png",
+   "source": "https://www.longuevillemanor.com/",
+   "image": "https://www.longuevillemanor.com/wp-content/themes/longuevillemanor/dist/img/favicon/apple-touch-icon.png",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "macq-01-hotel": {
+   "name": "MACq 01 Hotel",
+   "file": "assets/hotel-logos/macq-01-hotel.png",
+   "source": "https://www.macq01.com.au/",
+   "image": "https://www.macq01.com.au/wp-content/uploads/logo.png",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "malat-weingut-und-hotel": {
+   "name": "MALAT Weingut und Hotel",
+   "file": "assets/hotel-logos/malat-weingut-und-hotel.png",
+   "source": "https://www.malat.at/",
+   "image": "https://www.malat.at/wp/wp-content/uploads/2021/04/malat-weingut-hotel-logo1.jpg",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "magnolia-hotel-spa": {
+   "name": "Magnolia Hotel & Spa",
+   "file": "assets/hotel-logos/magnolia-hotel-spa.png",
+   "source": "https://www.magnoliahotel.com/",
+   "image": "https://dam.magnoliahotel.com/Magnolia-Hotel-and-Spa__icon.svg",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "mai-house-saigon-hotel": {
+   "name": "Mai House Saigon Hotel",
+   "file": "assets/hotel-logos/mai-house-saigon-hotel.png",
+   "source": "https://maihouse.com.vn/",
+   "image": "https://cdn.hstatic.net/themes/1000405477/1001456023/14/logo.png?v=348",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "maia-resort-quy-nhon": {
+   "name": "Maia Resort Quy Nhon",
+   "file": "assets/hotel-logos/maia-resort-quy-nhon.png",
+   "source": "https://www.miaquynhon.com/",
+   "image": "https://www.miaquynhon.com/wp-content/uploads/2026/07/mqn-logo-brown.png",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "maison-bouvier-les-suites": {
+   "name": "Maison Bouvier - Les Suites ",
+   "file": "assets/hotel-logos/maison-bouvier-les-suites.png",
+   "source": "https://maison-bouvier.com/",
+   "image": "https://maison-bouvier.com/assets/logos/maison-bouvier.svg",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "maison-douce-epoque-deauville": {
+   "name": "Maison Douce Époque - Deauville",
+   "file": "assets/hotel-logos/maison-douce-epoque-deauville.png",
+   "source": "https://www.maisondouceepoque.com/",
+   "image": "https://api.pulse-cdn.com/api/v1/images/img_1_KBj2v_TTYK/resize?w=200&mode=resize&q=90&f=webp",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "maison-proust": {
+   "name": "Maison Proust",
+   "file": "assets/hotel-logos/maison-proust.png",
+   "source": "https://www.maison-proust.com/",
+   "image": "https://www.maison-proust.com/wp-content/uploads/2022/08/MP-logo-vectorise-24-09-2021-t-1.svg",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "maison-soclo": {
+   "name": "Maison Soclo",
+   "file": "assets/hotel-logos/maison-soclo.png",
+   "source": "https://www.soclo.fr/en/",
+   "image": "https://www.soclo.fr/wp-content/uploads/2024/10/512x512-favicon-Soclo.png",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "malabar-hill": {
+   "name": "Malabar Hill",
+   "file": "assets/hotel-logos/malabar-hill.png",
+   "source": "https://malabarhillsrilanka.com/",
+   "image": "https://malabarhillsrilanka.com/wp-content/uploads/2020/11/Malabar-hill-logo-horizontal.png",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "maleny-lodge": {
+   "name": "Maleny Lodge",
+   "file": "assets/hotel-logos/maleny-lodge.png",
+   "source": "https://www.malenylodge.com.au/",
+   "image": "https://images.squarespace-cdn.com/content/v1/62045720cd5e466b92f920b6/99eba191-59a2-47ff-957e-253ecde1c64d/MAL001_logo_green_digital.png?format=1500w",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "manshausen": {
+   "name": "Manshausen",
+   "file": "assets/hotel-logos/manshausen.png",
+   "source": "https://www.manshausen.no/",
+   "image": "https://static.wixstatic.com/media/6d60b2_0dd4d00698ed43fd89d17f19ec810636~mv2.png/v1/crop/x_26,y_0,w_974,h_257/fill/w_190,h_50,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Manshausen-logo-gr_edited.png",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "mashpi-lodge": {
+   "name": "Mashpi Lodge",
+   "file": "assets/hotel-logos/mashpi-lodge.png",
+   "source": "https://www.mashpilodge.com/",
+   "image": "https://www.mashpilodge.com/wp-content/uploads/2023/10/mashpi-blanco.svg",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "masseria-calderisi": {
+   "name": "Masseria Calderisi",
+   "file": "assets/hotel-logos/masseria-calderisi.png",
+   "source": "https://www.masseriacalderisi.com/",
+   "image": "https://images.squarespace-cdn.com/content/v1/5ddeff703fbbc6593ad16bce/bae1924d-2952-49fd-bf1e-456b0e781956/MasseriaCalderisiLogoW.png",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "masseria-le-torri": {
+   "name": "Masseria Le Torri",
+   "file": "assets/hotel-logos/masseria-le-torri.png",
+   "source": "https://masserialetorri.com/",
+   "image": "https://masserialetorri.com/wp-content/themes/masserialetorri_v3_reload/images/media/logo.svg",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "miramonti-boutique-hotel": {
+   "name": "Miramonti Boutique Hotel",
+   "file": "assets/hotel-logos/miramonti-boutique-hotel.png",
+   "source": "https://www.hotel-miramonti.com/",
+   "image": "https://www.hotel-miramonti.com/site/templates/img/logo-miramonti.png",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "monument": {
+   "name": "Monument",
+   "file": "assets/hotel-logos/monument.png",
+   "source": "https://www.monumenthotelathens.com/",
+   "image": "https://www.monumenthotelathens.com/wp-content/themes/mnh11984/assets/img/logo-horse.png",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "mykonos-blanc-hotel": {
+   "name": "Mykonos Blanc Hotel",
+   "file": "assets/hotel-logos/mykonos-blanc-hotel.png",
+   "source": "https://www.mykonosblanchotel.com/",
+   "image": "https://www.mykonosblanchotel.com/app/uploads/sites/100/2022/05/logo-BLANC-white-2-2.png",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "namale-the-fiji-islands-resort-and-spa": {
+   "name": "Namale the Fiji Islands Resort and Spa",
+   "file": "assets/hotel-logos/namale-the-fiji-islands-resort-and-spa.png",
+   "source": "https://www.namalefiji.com/",
+   "image": "https://www.namalefiji.com/wp-content/themes/roots/assets/img/logo.png",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "newhall-mains": {
+   "name": "Newhall Mains",
+   "file": "assets/hotel-logos/newhall-mains.png",
+   "source": "https://www.newhall-mains.com/",
+   "image": "https://www.newhall-mains.com/wp-content/uploads/2026/11/NM_Logomark_Black.png",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "north-block": {
+   "name": "North Block",
+   "file": "assets/hotel-logos/north-block.png",
+   "source": "https://northblockyountville.com/",
+   "image": "https://northblockyountville.com/wp-content/uploads/2026/11/NBH-Primary-Logo-250px.svg",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "nueve-25-hotel-boutique": {
+   "name": "Nueve 25 Hotel Boutique",
+   "file": "assets/hotel-logos/nueve-25-hotel-boutique.png",
+   "source": "https://www.nueve25hotel.com/",
+   "image": "https://static.wixstatic.com/media/589d69_6f9fec43b0b84afaa32e05f3b094791f%7Emv2.jpg/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/589d69_6f9fec43b0b84afaa32e05f3b094791f%7Emv2.jpg",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "pacuare-lodge": {
+   "name": "Pacuare Lodge",
+   "file": "assets/hotel-logos/pacuare-lodge.png",
+   "source": "https://www.pacuarelodge.com/",
+   "image": "https://www.pacuarelodge.com/wp-content/uploads/2022/06/Logo-Boena-PL-footer-185x185-1.png",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "palacete-severo": {
+   "name": "Palacete Severo",
+   "file": "assets/hotel-logos/palacete-severo.png",
+   "source": "https://www.palacetesevero.com/",
+   "image": "https://cdn.prod.website-files.com/698d580ec6e0cd48d92bc812/69936cb15d6cfac57c9a4454_22008a875c7ce619d72bf8e00a8381f1_Logo%20Eon%20Restaurante.webp",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "palazzo-roma": {
+   "name": "Palazzo Roma",
+   "file": "assets/hotel-logos/palazzo-roma.png",
+   "source": "https://www.palazzoroma.com/",
+   "image": "https://www.palazzoroma.com/wp-content/themes/startup_pro/images/logo.svg",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "palazzo-venart-luxury-hotel": {
+   "name": "Palazzo Venart Luxury Hotel",
+   "file": "assets/hotel-logos/palazzo-venart-luxury-hotel.png",
+   "source": "https://palazzo-venart.venicehotelitaly.com/",
+   "image": "https://palazzo-venart.venicehotelitaly.com/templates/hotel5/images/reviews-tab-bcom-f765cc98f7.svg",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "palacio-tangara": {
+   "name": "Palácio Tangará",
+   "file": "assets/hotel-logos/palacio-tangara.png",
+   "source": "https://experienciaspalaciotangara.com.br/",
+   "image": "https://experienciaspalaciotangara.com.br/cdn/shop/files/LOGO_REFEITA.svg?v=1778845649&width=160",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "pimalai-resort-and-spa": {
+   "name": "Pimalai Resort & Spa",
+   "file": "assets/hotel-logos/pimalai-resort-and-spa.png",
+   "source": "https://pimalai.com/",
+   "image": "https://pimalai.com/wp-content/uploads/2024/10/Copy-of-Pimalai-Logo-footer-2.png",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "pleta-de-mar-luxury-hotel-by-nature": {
+   "name": "Pleta de Mar, Luxury Hotel by Nature",
+   "file": "assets/hotel-logos/pleta-de-mar-luxury-hotel-by-nature.png",
+   "source": "https://pletademar.com/",
+   "image": "https://pletademar.com/images/logo.jpg",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "porto-zante-villas-spa": {
+   "name": "Porto Zante Villas & Spa",
+   "file": "assets/hotel-logos/porto-zante-villas-spa.png",
+   "source": "https://portozante.com/",
+   "image": "inline SVG on https://portozante.com/",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "posada-del-angel": {
+   "name": "Posada del Angel",
+   "file": "assets/hotel-logos/posada-del-angel.png",
+   "source": "https://posadadelangel.com/",
+   "image": "https://posadadelangel.com/wp-content/uploads/2017/11/logo.png",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "pug-seal-anatole-france": {
+   "name": "Pug Seal Anatole France",
+   "file": "assets/hotel-logos/pug-seal-anatole-france.png",
+   "source": "https://pugseal.com/",
+   "image": "https://pugseal.com/img/logo-pug-seal-web.png",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "quinta-da-casa-branca": {
+   "name": "Quinta da Casa Branca",
+   "file": "assets/hotel-logos/quinta-da-casa-branca.png",
+   "source": "https://www.quintacasabranca.com/",
+   "image": "https://quinta-da-casa-branca.ms.decms.eu/wp-content/uploads/sites/565/2024/07/QCB_400X400.svg",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "quinta-de-silvalde": {
+   "name": "Quinta de Silvalde",
+   "file": "assets/hotel-logos/quinta-de-silvalde.png",
+   "source": "https://quintadesilvalde.pt/",
+   "image": "https://quintadesilvalde.pt/wp-content/uploads/2023/07/logo_silvalde.svg",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "revivo-wellness-resort-nusa-dua-bali": {
+   "name": "REVĪVŌ Wellness Resort Nusa Dua Bali",
+   "file": "assets/hotel-logos/revivo-wellness-resort-nusa-dua-bali.png",
+   "source": "https://www.revivoresorts.com/",
+   "image": "https://www.revivoresorts.com/wp-content/uploads/2025/08/Revivo-Resorts-logo.webp",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "rio-celeste-hideaway-hotel": {
+   "name": "Rio Celeste Hideaway Hotel",
+   "file": "assets/hotel-logos/rio-celeste-hideaway-hotel.png",
+   "source": "https://www.riocelestehideaway.com/",
+   "image": "https://image-tc.galaxy.tf/wisvg-r96uc0gaxumblgym4ym9ubgj/file.svg?width=800",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "rixos-montaza-alexandria": {
+   "name": "Rixos Montaza Alexandria",
+   "file": "assets/hotel-logos/rixos-montaza-alexandria.png",
+   "source": "https://www.rixos.com/",
+   "image": "https://www.rixos.com/themes/custom/rixos/svg/logo.svg",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "rosemead-house": {
+   "name": "Rosemead House",
+   "file": "assets/hotel-logos/rosemead-house.png",
+   "source": "https://rosemeadhouse.ca/",
+   "image": "https://rosemeadhouse.ca/wp-content/uploads/2025/05/rosemead-png.png",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "royal-mansour-tamuda-bay": {
+   "name": "Royal Mansour Tamuda Bay",
+   "file": "assets/hotel-logos/royal-mansour-tamuda-bay.png",
+   "source": "https://www.royalmansour.com/",
+   "image": "https://www.royalmansour.com/wp-content/uploads/2023/02/logo.png",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "sala-samui-choengmon-beach-resort": {
+   "name": "SALA Samui Choengmon Beach Resort",
+   "file": "assets/hotel-logos/sala-samui-choengmon-beach-resort.png",
+   "source": "https://www.salahospitality.com/",
+   "image": "https://www.salahospitality.com/wp-content/themes/SALA/assets/img/design/site-logo-w.svg",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "spa-hotel-jagdhof": {
+   "name": "SPA Hotel Jagdhof",
+   "file": "assets/hotel-logos/spa-hotel-jagdhof.png",
+   "source": "https://www.hotel-jagdhof.at/",
+   "image": "https://www.hotel-jagdhof.at/_assets/dd2ce5bfd9e5111f7a787dd76b0f8b88/Images/logo/jagdhof_pfurtscheller_logo_RGB-cropped.svg",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "salvaterra-country-house-spa": {
+   "name": "Salvaterra Country House & SPA",
+   "file": "assets/hotel-logos/salvaterra-country-house-spa.png",
+   "source": "https://salvaterracountryhouse.com/",
+   "image": "https://salvaterracountryhouse.com/wp-content/uploads/2021/02/Salvaterra-1.svg",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "sana-tulum": {
+   "name": "Sana Tulum",
+   "file": "assets/hotel-logos/sana-tulum.png",
+   "source": "https://www.sanatulum.com/",
+   "image": "https://irp.cdn-website.com/f177c801/dms3rep/multi/opt/image+%2862%29-1920w.png",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "singureni-manor-equestrian-retreat": {
+   "name": "Singureni Manor Equestrian Retreat ",
+   "file": "assets/hotel-logos/singureni-manor-equestrian-retreat.png",
+   "source": "https://singurenimanor.com/ro/",
+   "image": "https://singurenimanor.com/wp-content/uploads/2026/10/singureni-manor-logo-michelin-key-2026.webp",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "sophie-s-gasthaus": {
+   "name": "Sophie's Gasthaus",
+   "file": "assets/hotel-logos/sophie-s-gasthaus.png",
+   "source": "https://www.sophiesgasthaus.com/",
+   "image": "https://images.squarespace-cdn.com/content/v1/682381a4d529fa3068b890c5/d8b33f6f-a4d4-4038-8414-0c7e60450158/Untitled+design+%2836%29.png?format=1500w",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "square-nine-hotel": {
+   "name": "Square Nine Hotel",
+   "file": "assets/hotel-logos/square-nine-hotel.png",
+   "source": "https://squarenine.rs/",
+   "image": "https://squarenine.rs/wp-content/themes/squarenine/assets/images/favicons/apple-touch-icon.png",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "sticky-rice-villas": {
+   "name": "Sticky Rice Villas",
+   "file": "assets/hotel-logos/sticky-rice-villas.png",
+   "source": "https://stickyricevillas.com.au/",
+   "image": "http://stickyricevillas.com.au/wp-content/uploads/new-logo-2.png",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "sublime-lisboa": {
+   "name": "Sublime Lisboa",
+   "file": "assets/hotel-logos/sublime-lisboa.png",
+   "source": "https://www.sublimehotels.pt/",
+   "image": "https://www.sublimehotels.pt/assets/icons/apple-touch-icon.png?v2",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "sunshine-yi-hotel-haitang-bay-sanya": {
+   "name": "Sunshine Yi Hotel Haitang Bay, Sanya",
+   "file": "assets/hotel-logos/sunshine-yi-hotel-haitang-bay-sanya.png",
+   "source": "https://1-hotel-haitang-bay-sanya.sanyahotel24.com/",
+   "image": "https://1-hotel-haitang-bay-sanya.sanyahotel24.com/templates/hotel5/images/reviews-tab-bcom-f765cc98f7.svg",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "sao-lourenco-do-barrocal": {
+   "name": "São Lourenço do Barrocal",
+   "file": "assets/hotel-logos/sao-lourenco-do-barrocal.png",
+   "source": "https://barrocal.pt/",
+   "image": "https://barrocal.pt/images/Logo-M.svg",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "solring-hof": {
+   "name": "Söl'ring Hof",
+   "file": "assets/hotel-logos/solring-hof.png",
+   "source": "https://www.soelring-hof.de/",
+   "image": "https://soelring-hof.de/wp-content/uploads/2021/09/SH_Logo_Negativ.svg",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "terra-dominicata": {
+   "name": "Terra Dominicata",
+   "file": "assets/hotel-logos/terra-dominicata.png",
+   "source": "https://terradominicata.com/",
+   "image": "https://terradominicata.com/wp-content/uploads/2024/05/Recurso-1.svg",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "the-alpina-gstaad": {
+   "name": "The Alpina Gstaad",
+   "file": "assets/hotel-logos/the-alpina-gstaad.png",
+   "source": "https://www.thealpinagstaad.ch/",
+   "image": "https://www.thealpinagstaad.ch/media/4251/select_logo.png",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "the-amauris-vienna": {
+   "name": "The Amauris Vienna",
+   "file": "assets/hotel-logos/the-amauris-vienna.png",
+   "source": "https://www.theamauris.com/",
+   "image": "https://www.theamauris.com/assets/local/media_transforms//var/www/share/www.theamauris.com/current/web/assets/local/media_transforms/DEVELOPMENT/LOGOS/_600x600_fit_center-center_82_none/8716/Kein-Titel-353-x-100-px-700-x-200-px-1400-x-400-px.jpg?mtime=1768503411",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "the-bold-type-hotel": {
+   "name": "The Bold Type Hotel",
+   "file": "assets/hotel-logos/the-bold-type-hotel.png",
+   "source": "https://theboldtypehotel.com/",
+   "image": "https://theboldtypehotel.com/wp-content/uploads/2026/09/tbt_logo_transparent.png",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "the-chedi-katara-hotel-resort": {
+   "name": "The Chedi Katara Hotel & Resort",
+   "file": "assets/hotel-logos/the-chedi-katara-hotel-resort.png",
+   "source": "https://resortthechedikatara.hoteldoha.net/",
+   "image": "inline SVG on https://resortthechedikatara.hoteldoha.net/",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "the-cliff-bay-hotel": {
+   "name": "The Cliff Bay hotel",
+   "file": "assets/hotel-logos/the-cliff-bay-hotel.png",
+   "source": "https://www.portobay.com/",
+   "image": "https://cms.portobay.com/images/logo.svg",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "the-craftsmen": {
+   "name": "The Craftsmen",
+   "file": "assets/hotel-logos/the-craftsmen.png",
+   "source": "https://hotelthecraftsmen.com/",
+   "image": "inline SVG on https://hotelthecraftsmen.com/",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "the-islington-hotel": {
+   "name": "The Islington Hotel",
+   "file": "assets/hotel-logos/the-islington-hotel.png",
+   "source": "https://www.islingtonhotel.com/",
+   "image": "https://images.squarespace-cdn.com/content/v1/5853554e8419c2efa90587f4/1494723469301-J2HZAN132M0KUTB3QXV1/logo-mark.png?format=1500w",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "the-jefferson": {
+   "name": "The Jefferson",
+   "file": "assets/hotel-logos/the-jefferson.png",
+   "source": "https://www.jeffersondc.com/",
+   "image": "inline SVG on https://www.jeffersondc.com/",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "the-lince-santa-clara": {
+   "name": "The Lince Santa Clara",
+   "file": "assets/hotel-logos/the-lince-santa-clara.png",
+   "source": "https://www.cm-viladoconde.pt/",
+   "image": "https://www.cm-viladoconde.pt/cmviladoconde/uploads/site_zone/favicon/1/favicon_logo.png",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "the-lodge-spa-at-brush-creek-ranch": {
+   "name": "The Lodge & Spa at Brush Creek Ranch",
+   "file": "assets/hotel-logos/the-lodge-spa-at-brush-creek-ranch.png",
+   "source": "https://www.brushcreekranch.com/lodge-and-spa",
+   "image": "https://website.brushcreekranch.com/lodge-and-spa/wp-content/uploads/sites/2/2022/05/BCR_logo1.svg",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "the-marlborough-boutique-hotel-vineyard": {
+   "name": "The Marlborough Boutique Hotel & Vineyard",
+   "file": "assets/hotel-logos/the-marlborough-boutique-hotel-vineyard.png",
+   "source": "https://www.themarlborough.co.nz/",
+   "image": "https://static.wixstatic.com/media/d1d306_65b6e0dc15244748b75b78c50fadfdb1%7Emv2.png/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/d1d306_65b6e0dc15244748b75b78c50fadfdb1%7Emv2.png",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "the-marquesa-hotel": {
+   "name": "The Marquesa Hotel",
+   "file": "assets/hotel-logos/the-marquesa-hotel.png",
+   "source": "https://marquesa.com/",
+   "image": "https://marquesa.com/_next/image/?url=https%3A%2F%2Fadmin.marquesa.com%2Fcontent%2Fuploads%2F2026%2F03%2FMAR_Logo_TheMarquesaHotel_White.png&w=3840&q=75",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "the-merchant-baku": {
+   "name": "The Merchant Baku",
+   "file": "assets/hotel-logos/the-merchant-baku.png",
+   "source": "https://www.themerchantbaku.com/",
+   "image": "https://www.themerchantbaku.com/themes/themerchantbaku/assets/img/topheaderlogo.png",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "the-merchant-house": {
+   "name": "The Merchant House",
+   "file": "assets/hotel-logos/the-merchant-house.png",
+   "source": "https://www.themerchanthouse.bh/",
+   "image": "https://www.themerchanthouse.bh/wp-content/uploads/2021/08/TMH-Logo-White-logo-png_RGB.png",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "the-merrion": {
+   "name": "The Merrion",
+   "file": "assets/hotel-logos/the-merrion.png",
+   "source": "https://www.merrionhotel.com/",
+   "image": "https://www.merrionhotel.com/wp-content/themes/merrion-theme/library/images/logo.svg",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "the-mulia": {
+   "name": "The Mulia",
+   "file": "assets/hotel-logos/the-mulia.png",
+   "source": "https://www.themulia.com/",
+   "image": "https://cdn.prod.website-files.com/6624ff6a5db57a668993dd4c/6628d4f850f73170fb72a55b_Logo.svg",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "the-newman": {
+   "name": "The Newman",
+   "file": "assets/hotel-logos/the-newman.png",
+   "source": "https://thenewman.com/",
+   "image": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://thenewman.com&size=64",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "the-old-rectory": {
+   "name": "The Old Rectory",
+   "file": "assets/hotel-logos/the-old-rectory.png",
+   "source": "https://theoldrectoryhastings.co.uk/",
+   "image": "https://theoldrectoryhastings.co.uk/assets/img/logo.svg",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "the-sanchaya": {
+   "name": "The Sanchaya",
+   "file": "assets/hotel-logos/the-sanchaya.png",
+   "source": "https://www.thesanchaya.com/",
+   "image": "https://www.thesanchaya.com/media/WEBImages/Sanchaya_web_BUTTONS-11.png",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "the-sarojin": {
+   "name": "The Sarojin",
+   "file": "assets/hotel-logos/the-sarojin.png",
+   "source": "https://www.sarojin.com/",
+   "image": "https://sarojin.b-cdn.net/wp-content/uploads/2025/08/the-sarojin-logo-b.png.webp",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "the-tower-hotel-nagoya": {
+   "name": "The Tower Hotel Nagoya",
+   "file": "assets/hotel-logos/the-tower-hotel-nagoya.png",
+   "source": "https://thetowerhotel.jp/",
+   "image": "https://thetowerhotel.jp/cms/wp-content/uploads/2020/06/ogp.jpg",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "the-wall-street-hotel": {
+   "name": "The Wall Street Hotel",
+   "file": "assets/hotel-logos/the-wall-street-hotel.png",
+   "source": "https://www.thewallsthotel.com/",
+   "image": "https://s3.amazonaws.com/thewallsthotelsite/appletouchicon180x180-1611760790928.png",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "tintswalo-atlantic": {
+   "name": "Tintswalo Atlantic",
+   "file": "assets/hotel-logos/tintswalo-atlantic.png",
+   "source": "https://www.tintswalo.com/",
+   "image": "https://cdn.prod.website-files.com/659ceb51f622664b7751a52a/663b407ab92b5d7cbd425d40_tintswalo%20collection%20logo.avif",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "todos-santos-boutique-hotel": {
+   "name": "Todos Santos Boutique Hotel",
+   "file": "assets/hotel-logos/todos-santos-boutique-hotel.png",
+   "source": "https://www.hoteltodossantos.com/",
+   "image": "https://www.hoteltodossantos.com/img/logo-todos-santos.svg",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "tokoriki-island-resort": {
+   "name": "Tokoriki Island Resort",
+   "file": "assets/hotel-logos/tokoriki-island-resort.png",
+   "source": "https://tokoriki.com/",
+   "image": "https://tokoriki.com/wp-content/uploads/2020/09/Tokoriki-Logo-Brown-Transparent.png",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "torre-de-palma-wine-hotel": {
+   "name": "Torre de Palma Wine Hotel ",
+   "file": "assets/hotel-logos/torre-de-palma-wine-hotel.png",
+   "source": "https://www.torredepalma.com/",
+   "image": "https://www.torredepalma.com/images/logo.png",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "tropical-hotel-st-barth": {
+   "name": "Tropical Hotel St Barth",
+   "file": "assets/hotel-logos/tropical-hotel-st-barth.png",
+   "source": "https://en.tropical-saintbarth.com/",
+   "image": "https://cdn.prod.website-files.com/62c329cbaa0a6abb563bcb43/637f40e36d501dacbd698dbe_TROPICAL-St-Barth_Logotype-Full_Black-02.png",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "ullrhaus-st-anton": {
+   "name": "Ullrhaus - St. Anton",
+   "file": "assets/hotel-logos/ullrhaus-st-anton.png",
+   "source": "https://ullrhaus.at/",
+   "image": "https://www.ullrhaus.at/public/img/logo.svg",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "verina-astra-hotel": {
+   "name": "Verina Astra Hotel",
+   "file": "assets/hotel-logos/verina-astra-hotel.png",
+   "source": "https://verinahotelsifnos.com/accommodation/verina-astra/",
+   "image": "https://verinahotelsifnos.com/wp-content/uploads/2025/08/logo.svg",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
   }
  }
 }
