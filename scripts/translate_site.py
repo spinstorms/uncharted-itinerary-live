@@ -168,14 +168,19 @@ def ui_strings() -> set[str]:
 
 
 def script_manual_strings() -> set[str]:
-    """Hand-translated text written straight into the site's scripts (room tips, insight cards...): any hand-written
-    key that appears word for word in assets/*.js goes to every page, so the page script can find it."""
+    """Hand-translated text written straight into the site's scripts (room tips, insight cards...): every string in
+    assets/*.js that has a hand-written translation (exact or with its numbers as {0}) goes to every page."""
     try:
+        import i18n_manual as manual
         js = "\n".join(f.read_text(encoding="utf-8") for f in (ROOT / "assets").glob("*.js"))
-        keys = json.loads((ROOT / "data" / "i18n-manual" / "ja.json").read_text(encoding="utf-8")).keys()
     except Exception:
         return set()
-    return {k for k in keys if len(k) >= 12 and re.search(r"[A-Za-z]{3}", k) and k in js}
+    out = set()
+    for m in re.finditer(r'"((?:[^"\\\n]|\\.){12,400})"|\'((?:[^\'\\\n]|\\.){12,400})\'|`([^`$]{12,400})`', js):
+        v = norm((m.group(1) or m.group(2) or m.group(3) or "").replace("\\'", "'").replace('\\"', '"'))
+        if re.search(r"[A-Za-z]{3} [A-Za-z]{2}", v) and "<" not in v and manual.translate("ja", v, {}):
+            out.add(v)
+    return out
 
 
 def video_titles() -> set[str]:
