@@ -30,7 +30,7 @@ jobs:
       - name: List held writes
         if: ${{ inputs.dry_run }}
         run: python3 scripts/flush_supabase_queue.py --dry-run
-      - name: Send held writes and empty the queue (holding stays ON: Oliver's standing rule)
+      - name: "Send held writes and empty the queue (holding stays ON: Oliver's standing rule)"
         if: ${{ !inputs.dry_run }}
         run: |
           python3 scripts/flush_supabase_queue.py
