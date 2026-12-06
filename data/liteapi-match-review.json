@@ -336,10 +336,10 @@
       "city": null,
       "country": "Croatia",
       "best": {
-        "nuiteeId": "lp4c30a",
-        "name": "Hotel Indijan",
-        "km": 0.06,
-        "score": 0.0,
+        "nuiteeId": "lp51689",
+        "name": "Hotel Katarina",
+        "km": 83.27,
+        "score": 1.0,
         "ok": false
       }
     },
@@ -421,17 +421,17 @@
       "country": "Philippines",
       "best": null
     },
-    "palladium-hotel-mykonos": {
-      "name": "Palladium Hotel Mykonos",
-      "city": null,
-      "country": "Greece",
-      "best": null
-    },
     "playa-viva": {
       "name": "Playa Viva",
       "city": null,
       "country": "Mexico",
-      "best": null
+      "best": {
+        "nuiteeId": "lp6579795f",
+        "name": "Hotelito and Hideaways by MUSA",
+        "km": 6.38,
+        "score": 0.0,
+        "ok": false
+      }
     },
     "quercus": {
       "name": "Quercus",
@@ -443,7 +443,13 @@
       "name": "Rebali Riads",
       "city": null,
       "country": "Morocco",
-      "best": null
+      "best": {
+        "nuiteeId": "lp65855093",
+        "name": "Ash",
+        "km": 0.07,
+        "score": 0.0,
+        "ok": false
+      }
     },
     "sabi-sabi-earth-lodge": {
       "name": "Sabi Sabi Earth Lodge",
@@ -767,13 +773,7 @@
       "name": "Perivolas Lifestyle Houses",
       "city": null,
       "country": "Greece",
-      "best": {
-        "nuiteeId": "lp69707",
-        "name": "Perivolas",
-        "km": 0.12,
-        "score": 0.33,
-        "ok": false
-      }
+      "best": null
     },
     "riad-tarabel": {
       "name": "Riad Tarabel",
@@ -1091,7 +1091,13 @@
       "name": "Corinthia Rome",
       "city": null,
       "country": "Italy",
-      "best": null
+      "best": {
+        "nuiteeId": "lp655744f2",
+        "name": "W Rome",
+        "km": 0.92,
+        "score": 0.5,
+        "ok": false
+      }
     },
     "cottar-s-1920s-camp": {
       "name": "Cottar's 1920s Camp",
@@ -1109,13 +1115,7 @@
       "name": "Eden Rock - St Barths",
       "city": null,
       "country": "Saint Barthélemy",
-      "best": {
-        "nuiteeId": "lp657a6670",
-        "name": "St Barths Lorient Villa Peaceful Escape",
-        "km": 0.72,
-        "score": 0.45,
-        "ok": false
-      }
+      "best": null
     },
     "gesundheitszentrum-park-igls": {
       "name": "Gesundheitszentrum Park Igls",
@@ -2099,7 +2099,13 @@
       "name": "Four Seasons Hotel Moscow",
       "city": null,
       "country": "Russia",
-      "best": null
+      "best": {
+        "nuiteeId": "lpe8b25",
+        "name": "Seasons Boutique Hotel",
+        "km": 1.47,
+        "score": 0.33,
+        "ok": false
+      }
     },
     "fregate-island-private": {
       "name": "Fregate Island Private",
@@ -2729,13 +2735,7 @@
       "name": "Impression Moxché by Secrets",
       "city": null,
       "country": "Mexico",
-      "best": {
-        "nuiteeId": "lp614dc",
-        "name": "Select Club at Sandos Caracol All Inclusive - Adults Only Area",
-        "km": 0.26,
-        "score": 0.0,
-        "ok": false
-      }
+      "best": null
     },
     "jw-marriott-mauritius": {
       "name": "JW Marriott Mauritius Resort",
@@ -2753,13 +2753,7 @@
       "name": "K5",
       "city": null,
       "country": "Japan",
-      "best": {
-        "nuiteeId": "lp67398",
-        "name": "Sotetsu Fresa Inn Nihombashi Kayabacho",
-        "km": 0.29,
-        "score": 0.0,
-        "ok": false
-      }
+      "best": null
     },
     "ka-la-i-waikiki-beach-lxr-hotels-resorts": {
       "name": "Ka La'i Waikiki Beach, LXR Hotels & Resorts",
@@ -2879,7 +2873,13 @@
       "name": "SingleThread Farm Inn",
       "city": null,
       "country": "United States",
-      "best": null
+      "best": {
+        "nuiteeId": "lpb5164",
+        "name": "Camellia Inn",
+        "km": 0.15,
+        "score": 0.25,
+        "ok": false
+      }
     },
     "spa-resort-bachmair-weiach": {
       "name": "Spa & Resort Bachmair Weißach",
@@ -3025,6 +3025,18 @@
         "ok": false
       }
     },
+    "conservatorium-hotel": {
+      "name": "Conservatorium Hotel",
+      "city": null,
+      "country": "Netherlands",
+      "best": {
+        "nuiteeId": "lp5feb0",
+        "name": "Mandarin Oriental Conservatorium, Amsterdam",
+        "km": 0.01,
+        "score": 0.9,
+        "ok": false
+      }
+    },
     "courtyard-chiang-mai": {
       "name": "Courtyard by Marriott Chiang Mai",
       "city": null,
@@ -3059,7 +3071,13 @@
       "name": "Hochfirst Luxury Mountain Resort",
       "city": null,
       "country": "Austria",
-      "best": null
+      "best": {
+        "nuiteeId": "lp56526",
+        "name": "Josl Mountain Lounging Hotel - Adults only!",
+        "km": 0.71,
+        "score": 0.17,
+        "ok": false
+      }
     },
     "hotel-hirschen-fine-hotel-restaurant-spa-schwarzenberg": {
       "name": "Hotel Hirschen · Fine Hotel, Restaurant & Spa · Schwarzenberg",
@@ -3143,13 +3161,7 @@
       "name": "Museum Hotel Cappadocia",
       "city": null,
       "country": "Turkey",
-      "best": {
-        "nuiteeId": "lpe48d3",
-        "name": "Wings Cappadocia",
-        "km": 0.15,
-        "score": 0.33,
-        "ok": false
-      }
+      "best": null
     },
     "naturhotel-forsthofgut": {
       "name": "Naturhotel Forsthofgut",
@@ -3167,7 +3179,13 @@
       "name": "Nobu Ryokan Malibu",
       "city": null,
       "country": "United States",
-      "best": null
+      "best": {
+        "nuiteeId": "lp77226",
+        "name": "The M Malibu",
+        "km": 0.48,
+        "score": 0.33,
+        "ok": false
+      }
     },
     "paac-ciekocinko-hotel-resort-wellness": {
       "name": "Pałac Ciekocinko Hotel Resort & Wellness",
@@ -3215,7 +3233,13 @@
       "name": "Seminary Hill Orchard & Cidery",
       "city": null,
       "country": "United States",
-      "best": null
+      "best": {
+        "nuiteeId": "lp6574b293",
+        "name": "Mountain House & Cottage at Seminary Hill by Avantstay",
+        "km": 0.74,
+        "score": 0.45,
+        "ok": false
+      }
     },
     "son-blanc-farmhouse-menorca": {
       "name": "Son Blanc Farmhouse Menorca",
@@ -3863,7 +3887,13 @@
       "name": "Four Seasons Resort Mallorca at Formentor",
       "city": null,
       "country": "Spain",
-      "best": null
+      "best": {
+        "nuiteeId": "lp65572d8b",
+        "name": "Hotel Miramar Mallorca",
+        "km": 5.59,
+        "score": 0.2,
+        "ok": false
+      }
     },
     "fufu-karuizawa-wind-in-the-sunshine": {
       "name": "Fufu Karuizawa Wind in the Sunshine",
@@ -3971,7 +4001,13 @@
       "name": "Jivana Miyakojima ジバナ",
       "city": null,
       "country": "Japan",
-      "best": null
+      "best": {
+        "nuiteeId": "lp6566ff2b",
+        "name": "Hotel Miyakojima",
+        "km": 5.52,
+        "score": 0.5,
+        "ok": false
+      }
     },
     "juliana-hotel-brussels": {
       "name": "Juliana Hotel Brussels",
@@ -4079,13 +4115,7 @@
       "name": "Soho House Amsterdam",
       "city": null,
       "country": "Netherlands",
-      "best": {
-        "nuiteeId": "lp81e05",
-        "name": "W Amsterdam",
-        "km": 0.39,
-        "score": 0.33,
-        "ok": false
-      }
+      "best": null
     },
     "st-regis-red-sea": {
       "name": "The St. Regis Red Sea Resort",
@@ -4321,6 +4351,18 @@
         "ok": false
       }
     },
+    "ac-hotel-bratislava-old-town": {
+      "name": "AC Hotel Bratislava Old Town",
+      "city": null,
+      "country": "Slovakia",
+      "best": {
+        "nuiteeId": "lp656fc95a",
+        "name": "I & I Apart, Garage - historical old town Bratislava",
+        "km": 0.39,
+        "score": 0.68,
+        "ok": true
+      }
+    },
     "azuma-farm-koiwai": {
       "name": "AZUMA FARM Koiwai",
       "city": null,
@@ -4345,6 +4387,42 @@
         "ok": false
       }
     },
+    "andaz-dubai-the-palm": {
+      "name": "Andaz Dubai The Palm",
+      "city": null,
+      "country": "United Arab Emirates",
+      "best": {
+        "nuiteeId": "lp226ef1",
+        "name": "Andaz Dubai the Palm, by Hyatt",
+        "km": 0.03,
+        "score": 0.9,
+        "ok": false
+      }
+    },
+    "angsana-riads-collection-morocco": {
+      "name": "Angsana Riads Collection Morocco",
+      "city": null,
+      "country": "Morocco",
+      "best": {
+        "nuiteeId": "lp3fb3f",
+        "name": "Marrakech Riads, Angsana Heritage Collection",
+        "km": 1.58,
+        "score": 0.6,
+        "ok": false
+      }
+    },
+    "barcelo-maya-riviera": {
+      "name": "Barceló Maya Riviera",
+      "city": null,
+      "country": "Mexico",
+      "best": {
+        "nuiteeId": "lp36441",
+        "name": "Barceló Maya Colonial - All Inclusive",
+        "km": 0.35,
+        "score": 0.6,
+        "ok": true
+      }
+    },
     "beckerwyc-house": {
       "name": "Beckerwyc House",
       "city": null,
@@ -4354,6 +4432,18 @@
         "name": "Bekkjarvik Gjestgiveri",
         "km": 0.17,
         "score": 0.0,
+        "ok": false
+      }
+    },
+    "caravelle-hotel": {
+      "name": "Caravelle Hotel",
+      "city": null,
+      "country": "Vietnam",
+      "best": {
+        "nuiteeId": "lp2b827",
+        "name": "Caravelle Saigon",
+        "km": 4.98,
+        "score": 0.9,
         "ok": false
       }
     },
@@ -4374,6 +4464,18 @@
       "city": null,
       "country": "Jamaica",
       "best": null
+    },
+    "eco-palms-house-sapa-retreat": {
+      "name": "Eco Palms House - Sapa Retreat",
+      "city": null,
+      "country": "Vietnam",
+      "best": {
+        "nuiteeId": "lp8300e",
+        "name": "Eco Palms House - Sapa Retreat",
+        "km": 4.89,
+        "score": 1.0,
+        "ok": false
+      }
     },
     "fairmont-austin-gold-experience": {
       "name": "Fairmont Austin Gold Experience",
@@ -4399,6 +4501,42 @@
         "ok": false
       }
     },
+    "fusion-resort-cam-ranh": {
+      "name": "Fusion Resort Cam Ranh",
+      "city": null,
+      "country": "Vietnam",
+      "best": {
+        "nuiteeId": "lp7cdeb",
+        "name": "Fusion Resort Cam Ranh - All Spa Inclusive",
+        "km": 5.04,
+        "score": 0.9,
+        "ok": false
+      }
+    },
+    "grand-hyatt-amman": {
+      "name": "Grand Hyatt Amman",
+      "city": null,
+      "country": "Jordan",
+      "best": {
+        "nuiteeId": "lp6566e44d",
+        "name": "Grand Hyatt Amman Residences",
+        "km": 2.27,
+        "score": 1.0,
+        "ok": true
+      }
+    },
+    "grand-hyatt-incheon": {
+      "name": "Grand Hyatt Incheon",
+      "city": null,
+      "country": "South Korea",
+      "best": {
+        "nuiteeId": "lp1b3f7",
+        "name": "Grand Hyatt Incheon",
+        "km": 19.84,
+        "score": 1.0,
+        "ok": false
+      }
+    },
     "grand-luxxe-residence-club-beach": {
       "name": "Grand Luxxe Residence Club Beach",
       "city": null,
@@ -4411,6 +4549,18 @@
         "ok": false
       }
     },
+    "holiday-inn-express-suites-dallas-ft-worth-airport-south": {
+      "name": "Holiday Inn Express & Suites Dallas Ft. Worth Airport South",
+      "city": null,
+      "country": "United States",
+      "best": {
+        "nuiteeId": "lp76f63",
+        "name": "Hampton Inn & Suites Dallas/Ft. Worth Airport South",
+        "km": 4.8,
+        "score": 0.7,
+        "ok": false
+      }
+    },
     "hotel-biaclyn-hakodate": {
       "name": "Hotel Biaclyn Hakodate",
       "city": null,
@@ -4420,6 +4570,84 @@
         "name": "Hakodate Classic Hotels",
         "km": 0.55,
         "score": 0.33,
+        "ok": false
+      }
+    },
+    "hotel-pulitzer-buenos-aires": {
+      "name": "Hotel Pulitzer Buenos Aires",
+      "city": null,
+      "country": "Argentina",
+      "best": {
+        "nuiteeId": "lp2c5b1",
+        "name": "Dorá Hotel Buenos Aires",
+        "km": 0.07,
+        "score": 0.6,
+        "ok": false
+      }
+    },
+    "hyatt-place-bangkok-sukhumvit-1": {
+      "name": "Hyatt Place Bangkok Sukhumvit 1",
+      "city": null,
+      "country": "Thailand",
+      "best": null
+    },
+    "hyatt-place-dubai-al-rigga": {
+      "name": "Hyatt Place Dubai Al Rigga",
+      "city": null,
+      "country": "United Arab Emirates",
+      "best": {
+        "nuiteeId": "lp9981f",
+        "name": "Hyatt Place Dubai Al Rigga Residences",
+        "km": 0.04,
+        "score": 1.0,
+        "ok": true
+      }
+    },
+    "hyatt-regency-delhi": {
+      "name": "Hyatt Regency Delhi",
+      "city": null,
+      "country": "India",
+      "best": {
+        "nuiteeId": "lp22155",
+        "name": "Hyatt Regency Delhi",
+        "km": 13.54,
+        "score": 1.0,
+        "ok": false
+      }
+    },
+    "iberostar-selection-santa-eulalia-ibiza": {
+      "name": "Iberostar Selection Santa Eulalia Ibiza",
+      "city": null,
+      "country": "Spain",
+      "best": {
+        "nuiteeId": "lp601d0",
+        "name": "Iberostar Selection Santa Eulalia Adults-Only Ibiza",
+        "km": 0.04,
+        "score": 0.9,
+        "ok": false
+      }
+    },
+    "intercontinental-resort-mauritius": {
+      "name": "InterContinental Resort Mauritius",
+      "city": null,
+      "country": "Mauritius",
+      "best": {
+        "nuiteeId": "lp4c9ea",
+        "name": "InterContinental Mauritius Resort Balaclava Fort by IHG",
+        "km": 0.23,
+        "score": 0.9,
+        "ok": false
+      }
+    },
+    "kayumanis-jimbaran-private-estate": {
+      "name": "Kayumanis Jimbaran Private Estate",
+      "city": null,
+      "country": "Indonesia",
+      "best": {
+        "nuiteeId": "lp4edaa",
+        "name": "Kayumanis Jimbaran Private Villas & Spa",
+        "km": 0.12,
+        "score": 0.68,
         "ok": false
       }
     },
@@ -4441,6 +4669,30 @@
         "ok": false
       }
     },
+    "lindner-hotel-prague-castle": {
+      "name": "Lindner Hotel Prague Castle",
+      "city": null,
+      "country": "Czech Republic",
+      "best": {
+        "nuiteeId": "lp4034e",
+        "name": "Lindner Hotel Prague Castle, part of JdV by Hyatt",
+        "km": 0.05,
+        "score": 0.9,
+        "ok": false
+      }
+    },
+    "lindner-hotel-vienna-am-belvedere": {
+      "name": "Lindner Hotel Vienna Am Belvedere",
+      "city": null,
+      "country": "Austria",
+      "best": {
+        "nuiteeId": "lp3ca67",
+        "name": "Lindner Hotel Vienna Am Belvedere, part of JdV by Hyatt",
+        "km": 0.01,
+        "score": 0.9,
+        "ok": false
+      }
+    },
     "lion-sands-game-reserve": {
       "name": "Lion Sands Game Reserve",
       "city": null,
@@ -4450,6 +4702,90 @@
         "name": "Lion Sands Ivory Lodge",
         "km": 0.33,
         "score": 0.45,
+        "ok": false
+      }
+    },
+    "margaritaville-island-reserve-riviera-maya": {
+      "name": "Margaritaville Island Reserve Riviera Maya",
+      "city": null,
+      "country": "Mexico",
+      "best": {
+        "nuiteeId": "lp655812c3",
+        "name": "Margaritaville Island Reserve Riviera Maya - An Adults Only Karisma All-Inclusive Experience",
+        "km": 7.4,
+        "score": 0.9,
+        "ok": false
+      }
+    },
+    "pullman-tokyo-tamachi": {
+      "name": "Pullman Tokyo Tamachi",
+      "city": null,
+      "country": "Japan",
+      "best": {
+        "nuiteeId": "lp67396",
+        "name": "Sotetsu Fresa Inn Tokyo Tamachi",
+        "km": 0.33,
+        "score": 0.6,
+        "ok": false
+      }
+    },
+    "ramada-by-wyndham-lahore-gulberg-ii": {
+      "name": "Ramada by Wyndham Lahore Gulberg II",
+      "city": null,
+      "country": "Pakistan",
+      "best": {
+        "nuiteeId": "lp6555507b",
+        "name": "Ramada by Wyndham Lahore Gulberg II",
+        "km": 3.25,
+        "score": 1.0,
+        "ok": false
+      }
+    },
+    "residence-inn-by-marriott-munich-central": {
+      "name": "Residence Inn by Marriott Munich Central",
+      "city": null,
+      "country": "Germany",
+      "best": {
+        "nuiteeId": "lp21e8a",
+        "name": "Residence Inn by Marriott Munich Central",
+        "km": 4.51,
+        "score": 1.0,
+        "ok": false
+      }
+    },
+    "rio-hotel-casino": {
+      "name": "Rio Hotel & Casino",
+      "city": null,
+      "country": "United States",
+      "best": {
+        "nuiteeId": "lp6586788c",
+        "name": "Masquerade Tower at Rio Hotel & Casino",
+        "km": 0.09,
+        "score": 0.9,
+        "ok": true
+      }
+    },
+    "royal-victoria-hotel": {
+      "name": "Royal Victoria Hotel",
+      "city": null,
+      "country": "Tunisia",
+      "best": {
+        "nuiteeId": "lp20928d",
+        "name": "Hotel Royal Jinene",
+        "km": 0.51,
+        "score": 0.33,
+        "ok": false
+      }
+    },
+    "sapa-clay-house": {
+      "name": "Sapa Clay House",
+      "city": null,
+      "country": "Vietnam",
+      "best": {
+        "nuiteeId": "lpaf595",
+        "name": "Sapa Clay House - Mountain Retreat",
+        "km": 0.04,
+        "score": 0.9,
         "ok": false
       }
     },
@@ -4471,6 +4807,54 @@
       "country": "Macau",
       "best": null
     },
+    "story-hotel-malmo": {
+      "name": "Story Hotel Malmö",
+      "city": null,
+      "country": "Sweden",
+      "best": {
+        "nuiteeId": "lp941e3",
+        "name": "STORY HOTEL MALMO, in JdV by Hyatt",
+        "km": 0.05,
+        "score": 0.9,
+        "ok": false
+      }
+    },
+    "trs-yucatan-hotel": {
+      "name": "TRS Yucatan Hotel",
+      "city": null,
+      "country": "Mexico",
+      "best": {
+        "nuiteeId": "lp5dc3f",
+        "name": "TRS Yucatan Hotel - Adults Only",
+        "km": 0.17,
+        "score": 0.9,
+        "ok": false
+      }
+    },
+    "the-standard-singapore": {
+      "name": "The Standard, Singapore",
+      "city": null,
+      "country": "Singapore",
+      "best": {
+        "nuiteeId": "lp1c514",
+        "name": "Orchard Hotel Singapore",
+        "km": 0.33,
+        "score": 0.33,
+        "ok": false
+      }
+    },
+    "thompson-central-park-new-york": {
+      "name": "Thompson Central Park New York",
+      "city": null,
+      "country": "United States",
+      "best": {
+        "nuiteeId": "lp30d81",
+        "name": "Thompson Central Park New York, by Hyatt",
+        "km": 0.01,
+        "score": 0.9,
+        "ok": false
+      }
+    },
     "tsuruko": {
       "name": "Tsuruko",
       "city": null,
@@ -4480,6 +4864,42 @@
         "name": "Shaq Bighouse",
         "km": 0.09,
         "score": 0.0,
+        "ok": false
+      }
+    },
+    "yotelair-singapore-changi": {
+      "name": "YOTELAIR Singapore Changi",
+      "city": null,
+      "country": "Singapore",
+      "best": {
+        "nuiteeId": "lp2245c0",
+        "name": "YOTELAIR Singapore Changi Airport Landside",
+        "km": 1.53,
+        "score": 0.9,
+        "ok": true
+      }
+    },
+    "ibis-styles-paris-cdg-airport-roissy": {
+      "name": "ibis Styles Paris CDG Airport Roissy",
+      "city": null,
+      "country": "France",
+      "best": {
+        "nuiteeId": "lp56c75",
+        "name": "ibis Paris CDG Airport",
+        "km": 0.09,
+        "score": 0.67,
+        "ok": true
+      }
+    },
+    "voco-dubai-the-palm": {
+      "name": "voco Dubai The Palm",
+      "city": null,
+      "country": "United Arab Emirates",
+      "best": {
+        "nuiteeId": "lp6557cd0e",
+        "name": "voco Dubai the Palm by IHG",
+        "km": 3.65,
+        "score": 0.9,
         "ok": false
       }
     }
