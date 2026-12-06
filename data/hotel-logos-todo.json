@@ -1110,6 +1110,153 @@
    "name": "Astoriya",
    "site": "https://astoriyahotel.ru/",
    "why": "no logo on the site"
+  },
+  "atrio-caceres": {
+   "name": "Atrio Cáceres",
+   "site": "https://atriocaceres.com/",
+   "why": "site https://atriocaceres.com/: <urlopen error timed out>"
+  },
+  "aida-hotel-spa": {
+   "name": "Aïda Hôtel & Spa",
+   "site": "https://www.aidahotelspa.ch/",
+   "why": "no logo on the site"
+  },
+  "bab-al-shams-a-rare-finds-desert-resort-dubai": {
+   "name": "Bab Al Shams, A Rare Finds Desert Resort, Dubai",
+   "site": "https://www.babalshams.com/",
+   "why": "site https://www.babalshams.com/: <urlopen error timed out>"
+  },
+  "baglioni-masseria-muzza": {
+   "name": "Baglioni Masseria Muzza",
+   "why": "no official site found in search"
+  },
+  "belden-house-mews": {
+   "name": "Belden House & Mews",
+   "site": "https://beldenhouse.com/",
+   "why": "svgtext:<svg role=img><use xmlns:xlink=\"http://www.w3.org/1999/xlink\" xlink:href: not well-formed (invalid token): line 1, column 45"
+  },
+  "bernardus-lodge-and-spa": {
+   "name": "Bernardus Lodge & Spa",
+   "site": "https://www.bernarduslodge.com/",
+   "why": "site https://www.bernarduslodge.com/: HTTP Error 429: Too Many Requests"
+  },
+  "bettei-otozure": {
+   "name": "Bettei Otozure",
+   "site": "https://otozure.jp/en/index.html",
+   "why": "no logo on the site"
+  },
+  "cape-cadogan-boutique-hotel": {
+   "name": "Cape Cadogan Boutique Hotel",
+   "why": "no official site found in search"
+  },
+  "casa-das-penhas-douradas": {
+   "name": "Casa das Penhas Douradas",
+   "site": "https://www.casadaspenhasdouradas.pt/",
+   "why": "no logo on the site"
+  },
+  "casa-di-langa": {
+   "name": "Casa di Langa",
+   "site": "https://www.casadilanga.com/",
+   "why": "site https://www.casadilanga.com/: <urlopen error timed out>"
+  },
+  "castelbrac": {
+   "name": "Castelbrac",
+   "site": "https://www.castelbrac.com/",
+   "why": "no logo on the site"
+  },
+  "cavalta-boutique-hotel": {
+   "name": "Cavalta Boutique Hotel",
+   "why": "no official site found in search"
+  },
+  "chateau-neercanne": {
+   "name": "Château Neercanne",
+   "why": "no official site found in search"
+  },
+  "colegio-charm-house": {
+   "name": "Colégio Charm House",
+   "site": "https://colegio-charm-house.tavira-villas.com/",
+   "why": "no logo on the site"
+  },
+  "deplar-farm-iceland": {
+   "name": "Deplar Farm",
+   "why": "no official site found in search"
+  },
+  "domaine-les-crayeres": {
+   "name": "Domaine Les Crayères",
+   "site": "https://lescrayeres.com/",
+   "why": "no logo on the site"
+  },
+  "dunton-hot-springs": {
+   "name": "Dunton Hot Springs",
+   "why": "no official site found in search"
+  },
+  "dvorets-trezini": {
+   "name": "Dvorets Trezini",
+   "site": "https://trezzinipalace.com/en/",
+   "why": "no logo on the site"
+  },
+  "espacio-the-hakone-geihinkan-rin-poh-ki-ryu": {
+   "name": "ESPACIO The Hakone Geihinkan Rin-Poh-Ki-Ryu",
+   "why": "no official site found in search"
+  },
+  "el-nido-resorts-lagen-island": {
+   "name": "El Nido Resorts Lagen Island",
+   "why": "no official site found in search"
+  },
+  "grand-hotel-europe": {
+   "name": "Grand Hotel Europe",
+   "site": "https://grandhoteleurope.com/",
+   "why": "no logo on the site"
+  },
+  "grand-hotel-majestic": {
+   "name": "Grand Hotel Majestic ",
+   "site": "https://grand-majestic-gia-baglioni.bolognahotel.org/",
+   "why": "no logo on the site"
+  },
+  "grand-resort-bad-ragaz": {
+   "name": "Grand Resort Bad Ragaz",
+   "why": "no official site found in search"
+  },
+  "hacienda-pena-pobre": {
+   "name": "Hacienda Peña Pobre",
+   "site": "https://puertas-del-bosque.hotelmexicocity.net/",
+   "why": "no logo on the site"
+  },
+  "hotel-amade-chateau": {
+   "name": "Hotel Amade Chateau",
+   "site": "https://www.hotelamade.sk/",
+   "why": "no logo on the site"
+  },
+  "hotel-imperial": {
+   "name": "Hotel Imperial",
+   "why": "no official site found in search"
+  },
+  "hotel-savoy": {
+   "name": "Hotel Savoy",
+   "site": "https://rocco-forte-hotel-savoy.hotelinfirenze.com/",
+   "why": "site https://rocco-forte-hotel-savoy.hotelinfirenze.com/: <urlopen error timed out>"
+  },
+  "hotel-william-gray": {
+   "name": "Hôtel William Gray",
+   "site": "https://hotelwilliamgray.com/",
+   "why": "site https://hotelwilliamgray.com/: <urlopen error _ssl.c:994: The handshake operation timed out>"
+  },
+  "huttenhof-wellnesshotel-and-luxus-bergchalets": {
+   "name": "Hüttenhof - Wellnesshotel & Luxus-Bergchalets",
+   "why": "no official site found in search"
+  },
+  "ja-the-resort-ja-palm-tree-court": {
+   "name": "JA The Resort - JA Palm Tree Court",
+   "why": "no official site found in search"
+  },
+  "kinugawa-keisui": {
+   "name": "Kinugawa Keisui",
+   "why": "no official site found in search"
+  },
+  "la-zebra": {
+   "name": "La Zebra",
+   "site": "https://www.lazebratulum.com/",
+   "why": "no logo on the site"
   }
  }
 }
