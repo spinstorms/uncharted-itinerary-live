@@ -1078,3 +1078,10 @@ Logos (Oliver: "I don't want any missing logos"):
   hotel logos. Needs a session authorised to push spinstorms/stayscore-app.
 - Wrong YouTube rows (K6uhrj-kSJI on 7 other Four Seasons, Rock House Negril video on rock-house-turks-caicos) still
   waiting for Oliver's OK to delete.
+- 6 Dec 19:50 (Oliver paused everything for the night): apply-pending-reviews rebuilt the directory and published stayodds.com.
+  The app logo code (written by the logos agent, never pushed to spinstorms/stayscore-app because this session had no access) is
+  saved here so it isn't lost: docs/app-patches/2026-12-06-app-logos.patch (code only) and 2026-12-06-app-logos-full.patch
+  (git format-patch of commit e03d780, includes the bundled logo files). Apply on app-duo-foldables-and-website-parity with
+  `git am`, run scripts/sync-logos-from-site.py, typecheck, then ship as OTA only when Oliver says.
+  Waiting for Oliver's OK to delete: Ryan Walker's Four Seasons Lana'i video (K6uhrj-kSJI) wrongly attached to 7 other Four Seasons
+  hotels (Baku, Macao, Amman, Austin, Megève, Casablanca, Tunis); rock-house-turks-caicos carries a Rock House Negril (Jamaica) video.

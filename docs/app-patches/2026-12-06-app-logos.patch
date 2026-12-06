@@ -1,0 +1,616 @@
+From e03d780e5632c880c2eacf90c7bce22b3b39c733 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Sun, 6 Dec 2026 18:36:52 +0000
+Subject: [PATCH] Logos: hotel's own logo (HOTEL_LOGO_ASSETS, same files as
+ stayodds.com) on pins, plates and cards; 51 new brand logos bundled; brand
+ aliases point at the specific logo; Insights brand rings use the site's logo
+ file
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01LHrGLGXb1PscB8tLQAt5jt
+---
+ app/(tabs)/(insights)/insights.tsx |   4 +
+ components/BrandPlate.tsx          |   7 +-
+ components/CollectionsRow.tsx      |   2 +-
+ components/LogoPinIcons.tsx        |   2 +-
+ components/NearbyTopCard.tsx       |   2 +-
+ components/PriceDropCard.tsx       |   2 +-
+ components/TripHome.tsx            |   2 +-
+ components/TripRouteMap.native.tsx |   4 +-
+ components/WideHome.tsx            |   2 +-
+ lib/bundledMedia.ts                | 175 ++++++++++++++++++++++++++++-
+ lib/widgetSync.ts                  |  28 +++--
+ scripts/sync-logos-from-site.py    |  48 ++++++++
+ 12 files changed, 255 insertions(+), 23 deletions(-)
+ create mode 100644 scripts/sync-logos-from-site.py
+
+diff --git a/app/(tabs)/(insights)/insights.tsx b/app/(tabs)/(insights)/insights.tsx
+index 1a69cc6..52e9d5c 100644
+--- a/app/(tabs)/(insights)/insights.tsx
++++ b/app/(tabs)/(insights)/insights.tsx
+@@ -972,6 +972,10 @@ function BrandTabs({ index, value, onChange }: { index: BrandIndex; value: strin
+   const shown = q.trim() ? all.filter((k) => index.tabs[k].name.toLowerCase().includes(q.trim().toLowerCase())) : all;
+   const storyKeys = ['all', ...index.groups, ...top, ...(pickedOutside ? [value] : [])];
+   const logoForKey = (k: string): string | null => {
++    // the website build names each brand's logo file (brands/index.json tabs[k].logo): use it first, so brands whose
++    // file differs from the key (The Oberoi, Taj, Sandals, LXR, Barceló…) show their logo instead of initials
++    const own = (index.tabs[k] as { logo?: string } | undefined)?.logo;
++    if (own) return own.startsWith('http') ? own : `${SITE_URL}${own}`;
+     const clean = k.replace(/^group-/, '');
+     const slugMap: Record<string, string> = {
+       accor: 'accor',
+diff --git a/components/BrandPlate.tsx b/components/BrandPlate.tsx
+index dcd4045..673f15d 100644
+--- a/components/BrandPlate.tsx
++++ b/components/BrandPlate.tsx
+@@ -5,10 +5,11 @@ import { Image } from './SafeImage';
+ 
+ /**
+  * The hotel brand's own logo on a small white plate (Four Seasons, Aman, EDITION…), for photo cards, map cards and
+- * lists. Draws nothing for independents or brands we have no logo for. Logos are bundled, so no data is used.
++ * lists. Independents show their own logo when we have it (pass hotelId). Draws nothing when there is no logo.
++ * Logos are bundled, so no data is used.
+  */
+-export function BrandPlate({ brand, height = 14, maxWidth = 80, style, bare = false }: { brand?: string | null; height?: number; maxWidth?: number; style?: StyleProp<ViewStyle>; bare?: boolean }) {
+-  const src = brandLogoSource(brand);
++export function BrandPlate({ brand, hotelId, height = 14, maxWidth = 80, style, bare = false }: { brand?: string | null; hotelId?: string | null; height?: number; maxWidth?: number; style?: StyleProp<ViewStyle>; bare?: boolean }) {
++  const src = brandLogoSource(brand, hotelId);
+   if (!src) return null;
+   // size the plate to the logo itself, so a wide plate never dwarfs a small logo
+   let w = maxWidth;
+diff --git a/components/CollectionsRow.tsx b/components/CollectionsRow.tsx
+index ae8c8ba..da74a5e 100644
+--- a/components/CollectionsRow.tsx
++++ b/components/CollectionsRow.tsx
+@@ -72,7 +72,7 @@ export function CollectionsRow({ hotels, onDark = false, fit = false }: { hotels
+             >
+               {src ? <Image source={src} style={StyleSheet.absoluteFill} contentFit="cover" cachePolicy="memory-disk" /> : null}
+               <SmoothShade stops={[[0, 0.1], [0.35, 0], [0.55, 0.15], [1, 0.85]]} />
+-              {top.brand ? <BrandPlate brand={top.brand} height={20} maxWidth={78} style={styles.logo} /> : null}
++              <BrandPlate brand={top.brand} hotelId={top.id} height={20} maxWidth={78} style={styles.logo} />
+               <View style={styles.bottom}>
+                 <Text style={styles.name} numberOfLines={2}>
+                   {c.short}
+diff --git a/components/LogoPinIcons.tsx b/components/LogoPinIcons.tsx
+index e297fab..3c407d0 100644
+--- a/components/LogoPinIcons.tsx
++++ b/components/LogoPinIcons.tsx
+@@ -76,7 +76,7 @@ function shortName(name: string): string {
+ 
+ function Plate({ item, onReady }: { item: LogoPinItem; onReady: (view: ViewRef, w: number, h: number) => void }) {
+   const ref = useRef<ViewRef>(null);
+-  const logo = brandLogoSource(item.brand);
++  const logo = brandLogoSource(item.brand, item.id);
+   const dims = logo ? Image.resolveAssetSource(logo) : null;
+   const ratio = dims && dims.height && dims.width ? dims.width / dims.height : 3;
+   const logoH = FULL_SIZE ? 26 : Math.min(17, 42 / ratio);
+diff --git a/components/NearbyTopCard.tsx b/components/NearbyTopCard.tsx
+index aa7da5a..385cc74 100644
+--- a/components/NearbyTopCard.tsx
++++ b/components/NearbyTopCard.tsx
+@@ -255,7 +255,7 @@ export function NearbyTopCard({
+                           <SmoothShade stops={[[0.00, 0.05], [0.33, 0.2], [0.67, 0.38], [1.00, 0.55]]} />
+                         </View>
+                         <Text style={{ position: 'absolute', left: 8, bottom: 5, color: '#FFFFFF', fontSize: size > 130 ? 19 : 16, fontWeight: '900' }}>{n.score}%</Text>
+-                        <BrandPlate brand={n.hotel.brand} height={size > 130 ? 12 : 10} maxWidth={size * 0.55} style={{ position: 'absolute', left: 7, top: 7 }} />
++                        <BrandPlate brand={n.hotel.brand} hotelId={n.hotel.id} height={size > 130 ? 12 : 10} maxWidth={size * 0.55} style={{ position: 'absolute', left: 7, top: 7 }} />
+                       </View>
+                       <Text style={{ color: colors.inkPrimary, fontSize: 12.5, fontWeight: '800', marginTop: 5, lineHeight: 16 }} numberOfLines={3} adjustsFontSizeToFit minimumFontScale={0.85}>
+                         {n.hotel.name}
+diff --git a/components/PriceDropCard.tsx b/components/PriceDropCard.tsx
+index dcf4142..3cf2a98 100644
+--- a/components/PriceDropCard.tsx
++++ b/components/PriceDropCard.tsx
+@@ -40,7 +40,7 @@ export function PriceDropCards({ hotels, onOpenHotel }: { hotels: Hotel[]; onOpe
+                 <Ionicons name="trending-down" size={15} color="#15803D" />
+                 <Text style={styles.kicker}>PRICE DROP · SAVE {sym}{saved.toLocaleString('en-GB')}</Text>
+               </View>
+-              {h?.brand ? <BrandPlate brand={h.brand} height={22} maxWidth={96} style={{ marginBottom: 4 }} /> : null}
++              <BrandPlate brand={h?.brand} hotelId={h?.id} height={22} maxWidth={96} style={{ marginBottom: 4 }} />
+               <Text style={styles.name} numberOfLines={2}>
+                 {w.hotelName}
+               </Text>
+diff --git a/components/TripHome.tsx b/components/TripHome.tsx
+index dbc6c69..24b0d3c 100644
+--- a/components/TripHome.tsx
++++ b/components/TripHome.tsx
+@@ -958,7 +958,7 @@ export function TripHome() {
+                                 <Text style={{ color: '#FF8C5A', fontSize: 11, fontWeight: '800' }}>▶ FILMED</Text>
+                               </View>
+                             ) : null}
+-                            <BrandPlate brand={h.brand} height={14} maxWidth={90} />
++                            <BrandPlate brand={h.brand} hotelId={h.id} height={14} maxWidth={90} />
+                           </View>
+                         </View>
+                         <View style={{ zIndex: 2, backgroundColor: 'rgba(20,18,16,0.76)', borderRadius: 13, paddingHorizontal: 10, paddingVertical: 7 }}>
+diff --git a/components/TripRouteMap.native.tsx b/components/TripRouteMap.native.tsx
+index 108ef5f..cc94d1e 100644
+--- a/components/TripRouteMap.native.tsx
++++ b/components/TripRouteMap.native.tsx
+@@ -654,7 +654,7 @@ export function TripRouteMap({
+       const h = pin.h;
+       const known = pin.odds.filter((x): x is number => x != null);
+       const o = known.length ? Math.max(...known) : null;
+-      const logo = brandLogoSource(h.brand);
++      const logo = brandLogoSource(h.brand, h.id);
+       const photo = resolveHotelPhotoSource(h.id, h.thumbnail);
+       const big = cardH > 60;
+       if (!hotelCards) {
+@@ -742,7 +742,7 @@ export function TripRouteMap({
+     return () => clearTimeout(t);
+   }, [logoWaitKey]);
+   const waitingForLogo = (h: { id: string; brand?: string | null }) =>
+-    logoPins && !hotelCards && !logoWaitOver && !logoIcons[h.id] && !!brandLogoSource(h.brand);
++    logoPins && !hotelCards && !logoWaitOver && !logoIcons[h.id] && !!brandLogoSource(h.brand, h.id);
+   logoIconsRef.current = logoIcons;
+   // Oliver 4 Dec (Trips globe, Bali): the flight labels and airport pins piled onto each other and onto the hotel
+   // pins. With the live camera, each label is placed only where it doesn't cover a hotel pin or a label already
+diff --git a/components/WideHome.tsx b/components/WideHome.tsx
+index fcc7ca8..2ce8bb2 100644
+--- a/components/WideHome.tsx
++++ b/components/WideHome.tsx
+@@ -269,7 +269,7 @@ export function CheckInCard({ hotels, trips, tripId, onOpen, fill = false, margi
+     <ExpoImage source={resolveHotelPhotoSource(hotel.id, hotel.thumbnail)} style={StyleSheet.absoluteFill} contentFit="cover" cachePolicy="memory-disk" />
+     <SmoothShade stops={[[0.0, 0.72], [0.22, 0.45], [0.45, 0.42], [0.7, 0.78], [1.0, 0.92]]} />
+     <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
+-      <BrandPlate brand={hotel.brand} height={14} maxWidth={84} />
++      <BrandPlate brand={hotel.brand} hotelId={hotel.id} height={14} maxWidth={84} />
+       <Text style={{ color: '#FFB38F', fontSize: 12, fontWeight: '900', letterSpacing: 0.8, flexShrink: 1 }} numberOfLines={1}>
+         {t('CHECK-IN')}
+       </Text>
+diff --git a/lib/bundledMedia.ts b/lib/bundledMedia.ts
+index bac8690..7ab2a40 100644
+--- a/lib/bundledMedia.ts
++++ b/lib/bundledMedia.ts
+@@ -9,21 +9,25 @@ import type { ImageSource } from 'expo-image';
+ 
+ export const BRAND_LOGO_ASSETS: Record<string, number> = {
+   '1-hotels': require('../assets/brand-logos/1-hotels.png'),
++  'ac-hotels': require('../assets/brand-logos/ac-hotels.png'),
+   'accor': require('../assets/brand-logos/accor.png'),
+-  'club-med': require('../assets/brand-logos/club-med.png'),
+   'adri-n-hoteles': require('../assets/brand-logos/adri-n-hoteles.png'),
+   'airelles': require('../assets/brand-logos/airelles.png'),
+   'alila': require('../assets/brand-logos/alila.png'),
++  'aloft': require('../assets/brand-logos/aloft.png'),
+   'alua-hotels': require('../assets/brand-logos/alua-hotels.png'),
+   'aman': require('../assets/brand-logos/aman.png'),
+   'anantara': require('../assets/brand-logos/anantara.png'),
+   'andaz': require('../assets/brand-logos/andaz.png'),
+   'andbeyond': require('../assets/brand-logos/andbeyond.png'),
++  'angsana': require('../assets/brand-logos/angsana.png'),
+   'armani': require('../assets/brand-logos/armani.png'),
+   'atelier-de-hoteles': require('../assets/brand-logos/atelier-de-hoteles.png'),
+   'auberge-resorts-collection': require('../assets/brand-logos/auberge-resorts-collection.png'),
+   'autograph-collection': require('../assets/brand-logos/autograph-collection.png'),
++  'avani': require('../assets/brand-logos/avani.png'),
+   'awasi': require('../assets/brand-logos/awasi.png'),
++  'ayana': require('../assets/brand-logos/ayana.png'),
+   'baillie-lodges': require('../assets/brand-logos/baillie-lodges.png'),
+   'banyan-tree': require('../assets/brand-logos/banyan-tree.png'),
+   'barcel': require('../assets/brand-logos/barcel.png'),
+@@ -35,23 +39,29 @@ export const BRAND_LOGO_ASSETS: Record<string, number> = {
+   'canopy-by-hilton': require('../assets/brand-logos/canopy-by-hilton.png'),
+   'canyon-ranch': require('../assets/brand-logos/canyon-ranch.png'),
+   'capella': require('../assets/brand-logos/capella.png'),
++  'caption-by-hyatt': require('../assets/brand-logos/caption-by-hyatt.png'),
++  'centara-hotels-and-resorts': require('../assets/brand-logos/centara-hotels-and-resorts.png'),
+   'chable-hotels': require('../assets/brand-logos/chable-hotels.png'),
+   'cheval-blanc': require('../assets/brand-logos/cheval-blanc.png'),
+   'cipriani': require('../assets/brand-logos/cipriani.png'),
++  'club-med': require('../assets/brand-logos/club-med.png'),
+   'como': require('../assets/brand-logos/como.png'),
+   'conrad': require('../assets/brand-logos/conrad.png'),
+   'corinthia': require('../assets/brand-logos/corinthia.png'),
+   'courtyard-by-marriott': require('../assets/brand-logos/courtyard-by-marriott.png'),
+   'crowne-plaza': require('../assets/brand-logos/crowne-plaza.png'),
++  'curio-collection': require('../assets/brand-logos/curio-collection.png'),
+   'delaware-north': require('../assets/brand-logos/delaware-north.png'),
+   'design-hotels': require('../assets/brand-logos/design-hotels.png'),
+   'disney-resorts': require('../assets/brand-logos/disney-resorts.png'),
+   'dorchester-collection': require('../assets/brand-logos/dorchester-collection.png'),
++  'doubletree': require('../assets/brand-logos/doubletree.png'),
+   'dreams-resorts': require('../assets/brand-logos/dreams-resorts.png'),
+   'dusit-thani': require('../assets/brand-logos/dusit-thani.png'),
+   'edition': require('../assets/brand-logos/edition.png'),
+   'elba-hotels': require('../assets/brand-logos/elba-hotels.png'),
+   'element-by-westin': require('../assets/brand-logos/element-by-westin.png'),
++  'elewana-collection': require('../assets/brand-logos/elewana-collection.png'),
+   'elite-island-resorts': require('../assets/brand-logos/elite-island-resorts.png'),
+   'ennismore-private-club': require('../assets/brand-logos/ennismore-private-club.png'),
+   'equinox-hotels': require('../assets/brand-logos/equinox-hotels.png'),
+@@ -59,37 +69,55 @@ export const BRAND_LOGO_ASSETS: Record<string, number> = {
+   'excellence-collection': require('../assets/brand-logos/excellence-collection.png'),
+   'exclusive-collection': require('../assets/brand-logos/exclusive-collection.png'),
+   'explora': require('../assets/brand-logos/explora.png'),
++  'fairfield-by-marriott': require('../assets/brand-logos/fairfield-by-marriott.png'),
+   'fairmont': require('../assets/brand-logos/fairmont.png'),
+   'family-coppola-hideaways': require('../assets/brand-logos/family-coppola-hideaways.png'),
++  'fiesta-americana': require('../assets/brand-logos/fiesta-americana.png'),
+   'firmdale': require('../assets/brand-logos/firmdale.png'),
+   'fontainebleau': require('../assets/brand-logos/fontainebleau.png'),
++  'four-points-by-sheraton': require('../assets/brand-logos/four-points-by-sheraton.png'),
+   'four-seasons': require('../assets/brand-logos/four-seasons.png'),
+   'fufu': require('../assets/brand-logos/fufu.png'),
+   'fullerton': require('../assets/brand-logos/fullerton.png'),
++  'fusion-resorts': require('../assets/brand-logos/fusion-resorts.png'),
+   'gf-hoteles': require('../assets/brand-logos/gf-hoteles.png'),
+   'gloria-thalasso': require('../assets/brand-logos/gloria-thalasso.png'),
+   'grace-bay-resorts': require('../assets/brand-logos/grace-bay-resorts.png'),
+   'gran-meli': require('../assets/brand-logos/gran-meli.png'),
++  'grand-hyatt': require('../assets/brand-logos/grand-hyatt.png'),
+   'grupo-xcaret': require('../assets/brand-logos/grupo-xcaret.png'),
+   'h10-hotels': require('../assets/brand-logos/h10-hotels.png'),
+   'halekulani': require('../assets/brand-logos/halekulani.png'),
++  'hilton-garden-inn': require('../assets/brand-logos/hilton-garden-inn.png'),
+   'hilton-honors': require('../assets/brand-logos/hilton-honors.png'),
+   'hipotels': require('../assets/brand-logos/hipotels.png'),
+   'historic-hotels': require('../assets/brand-logos/historic-hotels.png'),
++  'holiday-inn': require('../assets/brand-logos/holiday-inn.png'),
++  'holiday-inn-express': require('../assets/brand-logos/holiday-inn-express.png'),
+   'hoshinoya': require('../assets/brand-logos/hoshinoya.png'),
+   'hotel-indigo': require('../assets/brand-logos/hotel-indigo.png'),
+   'hyatt-all-inclusive': require('../assets/brand-logos/hyatt-all-inclusive.png'),
+   'hyatt-centric': require('../assets/brand-logos/hyatt-centric.png'),
++  'hyatt-house': require('../assets/brand-logos/hyatt-house.png'),
++  'hyatt-place': require('../assets/brand-logos/hyatt-place.png'),
+   'hyatt-regency': require('../assets/brand-logos/hyatt-regency.png'),
++  'hyatt-zilara': require('../assets/brand-logos/hyatt-zilara.png'),
++  'hyatt-ziva': require('../assets/brand-logos/hyatt-ziva.png'),
+   'iberostar': require('../assets/brand-logos/iberostar.png'),
++  'ibis-styles': require('../assets/brand-logos/ibis-styles.png'),
+   'ihg-one-rewards': require('../assets/brand-logos/ihg-one-rewards.png'),
++  'ikos-resorts': require('../assets/brand-logos/ikos-resorts.png'),
+   'intercontinental': require('../assets/brand-logos/intercontinental.png'),
+   'ishara': require('../assets/brand-logos/ishara.png'),
+   'island-outpost': require('../assets/brand-logos/island-outpost.png'),
++  'janu': require('../assets/brand-logos/janu.png'),
++  'jdv-by-hyatt': require('../assets/brand-logos/jdv-by-hyatt.png'),
+   'jk-place': require('../assets/brand-logos/jk-place.png'),
+   'joali': require('../assets/brand-logos/joali.png'),
+   'jumeirah': require('../assets/brand-logos/jumeirah.png'),
+   'jw-marriott': require('../assets/brand-logos/jw-marriott.png'),
++  'karisma-hotels-and-resorts': require('../assets/brand-logos/karisma-hotels-and-resorts.png'),
++  'kayumanis': require('../assets/brand-logos/kayumanis.png'),
+   'kempinski': require('../assets/brand-logos/kempinski.png'),
+   'kerzner-atlantis': require('../assets/brand-logos/kerzner-atlantis.png'),
+   'kimpton': require('../assets/brand-logos/kimpton.png'),
+@@ -98,6 +126,7 @@ export const BRAND_LOGO_ASSETS: Record<string, number> = {
+   'langham': require('../assets/brand-logos/langham.png'),
+   'le-meridien': require('../assets/brand-logos/le-meridien.png'),
+   'leading-hotels-of-the-world': require('../assets/brand-logos/leading-hotels-of-the-world.png'),
++  'lindner': require('../assets/brand-logos/lindner.png'),
+   'lopesan': require('../assets/brand-logos/lopesan.png'),
+   'lotte': require('../assets/brand-logos/lotte.png'),
+   'lungarno-collection': require('../assets/brand-logos/lungarno-collection.png'),
+@@ -106,13 +135,20 @@ export const BRAND_LOGO_ASSETS: Record<string, number> = {
+   'lxr-hotels-and-resorts': require('../assets/brand-logos/lxr-hotels-and-resorts.png'),
+   'mandarin-oriental': require('../assets/brand-logos/mandarin-oriental.png'),
+   'marriott-bonvoy': require('../assets/brand-logos/marriott-bonvoy.png'),
++  'martinhal': require('../assets/brand-logos/martinhal.png'),
+   'maybourne': require('../assets/brand-logos/maybourne.png'),
+   'meli': require('../assets/brand-logos/meli.png'),
++  'mercure': require('../assets/brand-logos/mercure.png'),
++  'mgallery': require('../assets/brand-logos/mgallery.png'),
+   'montage': require('../assets/brand-logos/montage.png'),
+   'monte-carlo-sbm': require('../assets/brand-logos/monte-carlo-sbm.png'),
++  'movenpick': require('../assets/brand-logos/movenpick.png'),
++  'moxy': require('../assets/brand-logos/moxy.png'),
+   'nayara': require('../assets/brand-logos/nayara.png'),
++  'nh-collection': require('../assets/brand-logos/nh-collection.png'),
+   'noble-house-hotels': require('../assets/brand-logos/noble-house-hotels.png'),
+   'nobu-hotels': require('../assets/brand-logos/nobu-hotels.png'),
++  'novotel': require('../assets/brand-logos/novotel.png'),
+   'oberoi': require('../assets/brand-logos/oberoi.png'),
+   'ocean-hotels-barbados': require('../assets/brand-logos/ocean-hotels-barbados.png'),
+   'oetker-collection': require('../assets/brand-logos/oetker-collection.png'),
+@@ -129,15 +165,19 @@ export const BRAND_LOGO_ASSETS: Record<string, number> = {
+   'preferred-hotels': require('../assets/brand-logos/preferred-hotels.png'),
+   'princess-hotels': require('../assets/brand-logos/princess-hotels.png'),
+   'proper-hotels': require('../assets/brand-logos/proper-hotels.png'),
++  'pullman': require('../assets/brand-logos/pullman.png'),
+   'raas': require('../assets/brand-logos/raas.png'),
+-  'radisson-blu': require('../assets/brand-logos/radisson-blu.png'),
+   'radisson': require('../assets/brand-logos/radisson.png'),
++  'radisson-blu': require('../assets/brand-logos/radisson-blu.png'),
+   'raffles': require('../assets/brand-logos/raffles.png'),
++  'ramada': require('../assets/brand-logos/ramada.png'),
+   'red-carnation-hotels': require('../assets/brand-logos/red-carnation-hotels.png'),
+   'regent': require('../assets/brand-logos/regent.png'),
+   'relais-and-chateaux': require('../assets/brand-logos/relais-and-chateaux.png'),
+-  'ritz-carlton-reserve': require('../assets/brand-logos/ritz-carlton-reserve.png'),
++  'renaissance': require('../assets/brand-logos/renaissance.png'),
++  'residence-inn': require('../assets/brand-logos/residence-inn.png'),
+   'ritz-carlton': require('../assets/brand-logos/ritz-carlton.png'),
++  'ritz-carlton-reserve': require('../assets/brand-logos/ritz-carlton-reserve.png'),
+   'riu-hotels': require('../assets/brand-logos/riu-hotels.png'),
+   'rocco-forte': require('../assets/brand-logos/rocco-forte.png'),
+   'rosewood': require('../assets/brand-logos/rosewood.png'),
+@@ -145,6 +185,7 @@ export const BRAND_LOGO_ASSETS: Record<string, number> = {
+   'sandals-beaches': require('../assets/brand-logos/sandals-beaches.png'),
+   'sandos': require('../assets/brand-logos/sandos.png'),
+   'sands-luxury': require('../assets/brand-logos/sands-luxury.png'),
++  'sani-resort': require('../assets/brand-logos/sani-resort.png'),
+   'sea-island': require('../assets/brand-logos/sea-island.png'),
+   'seaside-collection': require('../assets/brand-logos/seaside-collection.png'),
+   'secrets-resorts': require('../assets/brand-logos/secrets-resorts.png'),
+@@ -160,35 +201,163 @@ export const BRAND_LOGO_ASSETS: Record<string, number> = {
+   'soneva': require('../assets/brand-logos/soneva.png'),
+   'spring-hotels': require('../assets/brand-logos/spring-hotels.png'),
+   'st-regis': require('../assets/brand-logos/st-regis.png'),
++  'staybridge-suites': require('../assets/brand-logos/staybridge-suites.png'),
+   'steigenberger': require('../assets/brand-logos/steigenberger.png'),
++  'sudamala': require('../assets/brand-logos/sudamala.png'),
+   'swire-house-collective': require('../assets/brand-logos/swire-house-collective.png'),
+   'taj-hotels': require('../assets/brand-logos/taj-hotels.png'),
+   'tapestry-collection-by-hilton': require('../assets/brand-logos/tapestry-collection-by-hilton.png'),
++  'the-hoxton': require('../assets/brand-logos/the-hoxton.png'),
+   'the-leela': require('../assets/brand-logos/the-leela.png'),
+   'the-luxury-collection': require('../assets/brand-logos/the-luxury-collection.png'),
+   'the-peninsula': require('../assets/brand-logos/the-peninsula.png'),
+   'the-royal-portfolio': require('../assets/brand-logos/the-royal-portfolio.png'),
+   'the-safari-collection': require('../assets/brand-logos/the-safari-collection.png'),
+   'the-shilla': require('../assets/brand-logos/the-shilla.png'),
++  'the-standard': require('../assets/brand-logos/the-standard.png'),
+   'thompson-hotels': require('../assets/brand-logos/thompson-hotels.png'),
++  'thon': require('../assets/brand-logos/thon.png'),
+   'tierra': require('../assets/brand-logos/tierra.png'),
+   'tivoli': require('../assets/brand-logos/tivoli.png'),
++  'towneplace-suites': require('../assets/brand-logos/towneplace-suites.png'),
+   'tribute-portfolio': require('../assets/brand-logos/tribute-portfolio.png'),
++  'trs-hotels': require('../assets/brand-logos/trs-hotels.png'),
++  'unbound-collection': require('../assets/brand-logos/unbound-collection.png'),
+   'velas-resorts': require('../assets/brand-logos/velas-resorts.png'),
+   'viceroy': require('../assets/brand-logos/viceroy.png'),
+   'vignette-collection': require('../assets/brand-logos/vignette-collection.png'),
+   'vik': require('../assets/brand-logos/vik.png'),
+   'vincci-hoteles': require('../assets/brand-logos/vincci-hoteles.png'),
+   'virgin-limited-edition': require('../assets/brand-logos/virgin-limited-edition.png'),
++  'voco': require('../assets/brand-logos/voco.png'),
+   'w-hotels': require('../assets/brand-logos/w-hotels.png'),
+   'waldorf-astoria': require('../assets/brand-logos/waldorf-astoria.png'),
+   'westin': require('../assets/brand-logos/westin.png'),
++  'wilderness-safaris': require('../assets/brand-logos/wilderness-safaris.png'),
+   'world-of-hyatt': require('../assets/brand-logos/world-of-hyatt.png'),
+   'wynn-resorts': require('../assets/brand-logos/wynn-resorts.png'),
++  'yotel': require('../assets/brand-logos/yotel.png'),
+   'zannier': require('../assets/brand-logos/zannier.png'),
+   'zoetry': require('../assets/brand-logos/zoetry.png'),
+ };
+ 
++/** The hotel's own logo (independents and one-off hotels), keyed by property id; same files as stayodds.com. */
++export const HOTEL_LOGO_ASSETS: Record<string, number> = {
++  '137-pillars-house': require('../assets/hotel-logos/137-pillars-house.png'),
++  '86-cannon-charleston': require('../assets/hotel-logos/86-cannon-charleston.png'),
++  'akademie-street': require('../assets/hotel-logos/akademie-street.png'),
++  'alpine-falls-ranch': require('../assets/hotel-logos/alpine-falls-ranch.png'),
++  'aluka-bingin': require('../assets/hotel-logos/aluka-bingin.png'),
++  'ambergris-cay-turks-caicos': require('../assets/hotel-logos/ambergris-cay-turks-caicos.png'),
++  'aria-sky-suites': require('../assets/hotel-logos/aria-sky-suites.png'),
++  'art-legacy-hotel-baixa-chiado': require('../assets/hotel-logos/art-legacy-hotel-baixa-chiado.png'),
++  'baros-maldives': require('../assets/hotel-logos/baros-maldives.png'),
++  'barracuda-hotel-villas': require('../assets/hotel-logos/barracuda-hotel-villas.png'),
++  'beau-rivage-geneve': require('../assets/hotel-logos/beau-rivage-geneve.png'),
++  'bellustar-tokyo-a-pan-pacific-hotel': require('../assets/hotel-logos/bellustar-tokyo-a-pan-pacific-hotel.png'),
++  'beyond-by-geisel': require('../assets/hotel-logos/beyond-by-geisel.png'),
++  'bodyholiday-saint-lucia': require('../assets/hotel-logos/bodyholiday-saint-lucia.png'),
++  'boho-prague-hotel': require('../assets/hotel-logos/boho-prague-hotel.png'),
++  'boutique-hotel-posada-terra-santa': require('../assets/hotel-logos/boutique-hotel-posada-terra-santa.png'),
++  'breitner-house': require('../assets/hotel-logos/breitner-house.png'),
++  'bulow-palais': require('../assets/hotel-logos/bulow-palais.png'),
++  'caerula-mar-club': require('../assets/hotel-logos/caerula-mar-club.png'),
++  'canaves-sunday': require('../assets/hotel-logos/canaves-sunday.png'),
++  'cannua-lodge': require('../assets/hotel-logos/cannua-lodge.png'),
++  'casa-1810-hotel-boutique': require('../assets/hotel-logos/casa-1810-hotel-boutique.png'),
++  'casa-chameleon-las-catalinas': require('../assets/hotel-logos/casa-chameleon-las-catalinas.png'),
++  'casa-san-agustin': require('../assets/hotel-logos/casa-san-agustin.png'),
++  'casona-roma-norte': require('../assets/hotel-logos/casona-roma-norte.png'),
++  'ceylon-tea-trails': require('../assets/hotel-logos/ceylon-tea-trails.png'),
++  'city-of-dreams-morpheus': require('../assets/hotel-logos/city-of-dreams-morpheus.png'),
++  'civilian-hotel-new-york': require('../assets/hotel-logos/civilian-hotel-new-york.png'),
++  'colima-71-casa-de-arte-hotel': require('../assets/hotel-logos/colima-71-casa-de-arte-hotel.png'),
++  'constance-lemuria': require('../assets/hotel-logos/constance-lemuria.png'),
++  'coolrooms-palacio-de-atocha': require('../assets/hotel-logos/coolrooms-palacio-de-atocha.png'),
++  'corte-di-gabriela': require('../assets/hotel-logos/corte-di-gabriela.png'),
++  'desert-rock-resort': require('../assets/hotel-logos/desert-rock-resort.png'),
++  'ecole-st-pierre-hotel': require('../assets/hotel-logos/ecole-st-pierre-hotel.png'),
++  'eilert-smith-hotel': require('../assets/hotel-logos/eilert-smith-hotel.png'),
++  'epic-tower': require('../assets/hotel-logos/epic-tower.png'),
++  'eq': require('../assets/hotel-logos/eq.png'),
++  'ethereum-mykonos': require('../assets/hotel-logos/ethereum-mykonos.png'),
++  'ett-hem-stockholm': require('../assets/hotel-logos/ett-hem-stockholm.png'),
++  'fausto-by-andean': require('../assets/hotel-logos/fausto-by-andean.png'),
++  'few-far-luvhondo': require('../assets/hotel-logos/few-far-luvhondo.png'),
++  'fingal-hotel': require('../assets/hotel-logos/fingal-hotel.png'),
++  'fouquets-saint-barth': require('../assets/hotel-logos/fouquets-saint-barth.png'),
++  'genji-kyoto': require('../assets/hotel-logos/genji-kyoto.png'),
++  'gili-lankanfushi-maldives': require('../assets/hotel-logos/gili-lankanfushi-maldives.png'),
++  'giraffe-manor-kenya': require('../assets/hotel-logos/giraffe-manor-kenya.png'),
++  'grand-powers': require('../assets/hotel-logos/grand-powers.png'),
++  'gwegwe-beach-lodge': require('../assets/hotel-logos/gwegwe-beach-lodge.png'),
++  'hemingways-ol-seki-mara-camp': require('../assets/hotel-logos/hemingways-ol-seki-mara-camp.png'),
++  'hotel-41': require('../assets/hotel-logos/hotel-41.png'),
++  'hotel-alpin-spa-tuxerhof': require('../assets/hotel-logos/hotel-alpin-spa-tuxerhof.png'),
++  'hotel-bareiss': require('../assets/hotel-logos/hotel-bareiss.png'),
++  'hotel-du-couvent-nice': require('../assets/hotel-logos/hotel-du-couvent-nice.png'),
++  'hotel-eclat-beijing': require('../assets/hotel-logos/hotel-eclat-beijing.png'),
++  'hotel-fariones-lanzarote': require('../assets/hotel-logos/hotel-fariones-lanzarote.png'),
++  'hotel-flora': require('../assets/hotel-logos/hotel-flora.png'),
++  'hotel-sans-souci-wien': require('../assets/hotel-logos/hotel-sans-souci-wien.png'),
++  'hotel-wailea-maui': require('../assets/hotel-logos/hotel-wailea-maui.png'),
++  'hulbert-house-luxury-boutique-lodge': require('../assets/hotel-logos/hulbert-house-luxury-boutique-lodge.png'),
++  'jabali-ridge': require('../assets/hotel-logos/jabali-ridge.png'),
++  'jabulani-safari': require('../assets/hotel-logos/jabulani-safari.png'),
++  'jaya-house-river-park-hotel': require('../assets/hotel-logos/jaya-house-river-park-hotel.png'),
++  'kokkini-porta-rossa': require('../assets/hotel-logos/kokkini-porta-rossa.png'),
++  'kozmo-hotel-suites-spa': require('../assets/hotel-logos/kozmo-hotel-suites-spa.png'),
++  'la-reserve-1785-canggu-adults-only': require('../assets/hotel-logos/la-reserve-1785-canggu-adults-only.png'),
++  'labotessa-luxury-boutique-hotel': require('../assets/hotel-logos/labotessa-luxury-boutique-hotel.png'),
++  'legacy-yen-tu-mgallery': require('../assets/hotel-logos/legacy-yen-tu-mgallery.png'),
++  'les-hortensias-du-lac-fontenille-collection': require('../assets/hotel-logos/les-hortensias-du-lac-fontenille-collection.png'),
++  'lime-wood-hotel': require('../assets/hotel-logos/lime-wood-hotel.png'),
++  'londolozi-game-reserve': require('../assets/hotel-logos/londolozi-game-reserve.png'),
++  'lotte-hotel-st-petersburg': require('../assets/hotel-logos/lotte-hotel-st-petersburg.png'),
++  'lux-belle-mare': require('../assets/hotel-logos/lux-belle-mare.png'),
++  'maison-souquet': require('../assets/hotel-logos/maison-souquet.png'),
++  'mandarin-oriental-ritz-madrid': require('../assets/hotel-logos/mandarin-oriental-ritz-madrid.png'),
++  'mango-bay-resort': require('../assets/hotel-logos/mango-bay-resort.png'),
++  'masai-mara-sopa-lodge': require('../assets/hotel-logos/masai-mara-sopa-lodge.png'),
++  'mia-resort-nha-trang': require('../assets/hotel-logos/mia-resort-nha-trang.png'),
++  'monastero-santa-rosa-amalfi': require('../assets/hotel-logos/monastero-santa-rosa-amalfi.png'),
++  'napasai-samui-residence': require('../assets/hotel-logos/napasai-samui-residence.png'),
++  'nay-palad-hideaway-siargao': require('../assets/hotel-logos/nay-palad-hideaway-siargao.png'),
++  'palacio-principe-real': require('../assets/hotel-logos/palacio-principe-real.png'),
++  'pnoe-breathing-life': require('../assets/hotel-logos/pnoe-breathing-life.png'),
++  'quisisana-resort': require('../assets/hotel-logos/quisisana-resort.png'),
++  'serras-barcelona': require('../assets/hotel-logos/serras-barcelona.png'),
++  'shinta-mani-wild': require('../assets/hotel-logos/shinta-mani-wild.png'),
++  'signiel-busan': require('../assets/hotel-logos/signiel-busan.png'),
++  'signiel-seoul': require('../assets/hotel-logos/signiel-seoul.png'),
++  'silvan-safari-lodge': require('../assets/hotel-logos/silvan-safari-lodge.png'),
++  'singer-palace-hotel-roma': require('../assets/hotel-logos/singer-palace-hotel-roma.png'),
++  'siri-sala-private-thai-villa': require('../assets/hotel-logos/siri-sala-private-thai-villa.png'),
++  'soho-house-paris': require('../assets/hotel-logos/soho-house-paris.png'),
++  'supetar': require('../assets/hotel-logos/supetar.png'),
++  'the-biltmore-villas': require('../assets/hotel-logos/the-biltmore-villas.png'),
++  'the-cosmopolitan-las-vegas': require('../assets/hotel-logos/the-cosmopolitan-las-vegas.png'),
++  'the-frances-modern-inn': require('../assets/hotel-logos/the-frances-modern-inn.png'),
++  'the-hazelton-hotel': require('../assets/hotel-logos/the-hazelton-hotel.png'),
++  'the-killarney-park': require('../assets/hotel-logos/the-killarney-park.png'),
++  'the-ned-doha': require('../assets/hotel-logos/the-ned-doha.png'),
++  'the-omnia': require('../assets/hotel-logos/the-omnia.png'),
++  'the-pod-singapore': require('../assets/hotel-logos/the-pod-singapore.png'),
++  'the-prospect-hollywood': require('../assets/hotel-logos/the-prospect-hollywood.png'),
++  'the-remote-resort': require('../assets/hotel-logos/the-remote-resort.png'),
++  'the-ridge-bali': require('../assets/hotel-logos/the-ridge-bali.png'),
++  'the-stanley-hotel-estes-park': require('../assets/hotel-logos/the-stanley-hotel-estes-park.png'),
++  'the-upper-house-hk': require('../assets/hotel-logos/the-upper-house-hk.png'),
++  'the-whitney-hotel-boston': require('../assets/hotel-logos/the-whitney-hotel-boston.png'),
++  'the-windsor-court': require('../assets/hotel-logos/the-windsor-court.png'),
++  'torel-palace-porto': require('../assets/hotel-logos/torel-palace-porto.png'),
++  'twa-hotel': require('../assets/hotel-logos/twa-hotel.png'),
++  'vakkaru-maldives': require('../assets/hotel-logos/vakkaru-maldives.png'),
++  'velona-s-jungle-luxury-suites': require('../assets/hotel-logos/velona-s-jungle-luxury-suites.png'),
++  'wallingford-homestead': require('../assets/hotel-logos/wallingford-homestead.png'),
++  'xenodocheio-milos': require('../assets/hotel-logos/xenodocheio-milos.png'),
++};
++
+ export const CARD_PHOTO_ASSETS: Record<string, number> = {
+   'adler-sicilia': require('../assets/card-photos/adler-sicilia.webp'),
+   'airelles-venezia-a-virtuoso-preview-property': require('../assets/card-photos/airelles-venezia-a-virtuoso-preview-property.webp'),
+diff --git a/lib/widgetSync.ts b/lib/widgetSync.ts
+index fe55e2d..8fabfe3 100644
+--- a/lib/widgetSync.ts
++++ b/lib/widgetSync.ts
+@@ -4,7 +4,7 @@ import { autoLiveEnabled } from './liveSettings';
+ import { baseHotelId, orderedStopIds } from './tripExport';
+ import AsyncStorage from '@react-native-async-storage/async-storage';
+ import { Platform } from 'react-native';
+-import { BRAND_LOGO_ASSETS, CARD_PHOTO_ASSETS } from './bundledMedia';
++import { BRAND_LOGO_ASSETS, CARD_PHOTO_ASSETS, HOTEL_LOGO_ASSETS } from './bundledMedia';
+ import { flightLogoKeys } from './aircraft';
+ import { AIRLINE_LOGO_ASSETS } from './airlineLogoAssets';
+ import { regionalKeyForPlace } from './regionalPhotos';
+@@ -359,18 +359,24 @@ const BRAND_ALIASES: Record<string, string> = {
+   'lxr hotels and resorts': 'lxr-hotels-and-resorts', lxr: 'lxr-hotels-and-resorts', 'andbeyond': 'andbeyond', atlantis: 'kerzner-atlantis',
+   'the excellence collection': 'excellence-collection', 'excellence group': 'excellence-collection', 'maybourne group': 'maybourne',
+   'auberge resorts': 'auberge-resorts-collection', auberge: 'auberge-resorts-collection', 'cheval blanc': 'cheval-blanc', 'conrad hotels': 'conrad',
+-  'preferred hotels and resorts': 'preferred-hotels', 'hoshino resorts': 'hoshinoya', 'grand hyatt': 'world-of-hyatt', 'hyatt place': 'world-of-hyatt',
+-  hyatt: 'world-of-hyatt', 'hyatt zilara': 'hyatt-all-inclusive', 'hyatt ziva': 'hyatt-all-inclusive', 'unbound collection': 'world-of-hyatt',
++  'preferred hotels and resorts': 'preferred-hotels', 'hoshino resorts': 'hoshinoya', 'grand hyatt': 'grand-hyatt', 'hyatt place': 'hyatt-place',
++  hyatt: 'world-of-hyatt', 'hyatt zilara': 'hyatt-zilara', 'hyatt ziva': 'hyatt-ziva', 'unbound collection': 'unbound-collection',
+   'marriott hotels': 'marriott-bonvoy', marriott: 'marriott-bonvoy', 'luxury collection': 'the-luxury-collection', 'marriott luxury collection': 'the-luxury-collection',
+-  moxy: 'marriott-bonvoy', 'aloft hotels': 'marriott-bonvoy', 'hilton garden inn': 'hilton-honors', 'le méridien': 'le-meridien', 'nayara resorts': 'nayara',
++  moxy: 'moxy', 'aloft hotels': 'aloft', 'hilton garden inn': 'hilton-garden-inn', 'le méridien': 'le-meridien', 'nayara resorts': 'nayara',
+   'the langham': 'langham', 'sofitel legend': 'sofitel', peninsula: 'the-peninsula', 'vignette collection (ihg)': 'vignette-collection',
+   'rosewood hotels and resorts': 'rosewood', 'rosewood hotels': 'rosewood', 'six senses': 'six-senses', edition: 'edition', 'st. regis': 'st-regis',
+   'park hyatt': 'park-hyatt', alila: 'alila', 'waldorf astoria': 'waldorf-astoria', regent: 'regent', intercontinental: 'intercontinental',
+   kimpton: 'kimpton', patina: 'patina', raffles: 'raffles', 'design hotels': 'design-hotels', belmond: 'belmond',
+   wynn: 'wynn-resorts', 'bürgenstock': 'burgenstock', 'hoteles xcaret': 'grupo-xcaret', 'chablé hotels': 'chable-hotels', 'chable hotels': 'chable-hotels',
+-  fairfield: 'marriott-bonvoy', 'fairfield by marriott': 'marriott-bonvoy', secrets: 'secrets-resorts', 'impression by secrets': 'secrets-resorts',
+-  'curio collection': 'hilton-honors', aloft: 'marriott-bonvoy', 'beaches resorts': 'sandals-beaches', 'four seasons yachts': 'four-seasons',
+-  'club med': 'club-med', ikos: 'ikos', elewana: 'elewana', wilderness: 'wilderness', sani: 'sani', martinhal: 'martinhal',
++  fairfield: 'fairfield-by-marriott', 'fairfield by marriott': 'fairfield-by-marriott', secrets: 'secrets-resorts', 'impression by secrets': 'secrets-resorts',
++  'curio collection': 'curio-collection', aloft: 'aloft', 'beaches resorts': 'sandals-beaches', 'four seasons yachts': 'four-seasons',
++  'club med': 'club-med', ikos: 'ikos-resorts', elewana: 'elewana-collection', wilderness: 'wilderness-safaris', sani: 'sani-resort', martinhal: 'martinhal',
++  // 6 Dec 2026 (no missing logos): brand strings in the data -> the logo file of that brand
++  'viceroy hotels': 'viceroy', 'zoëtry wellness and spa resorts': 'zoetry', 'zoetry wellness and spa resorts': 'zoetry', dreams: 'dreams-resorts',
++  karisma: 'karisma-hotels-and-resorts', centara: 'centara-hotels-and-resorts', 'ac hotels by marriott': 'ac-hotels', 'doubletree by hilton': 'doubletree',
++  'ramada by wyndham': 'ramada', 'residence inn by marriott': 'residence-inn', 'towneplace suites by marriott': 'towneplace-suites', trs: 'trs-hotels',
++  fusion: 'fusion-resorts', 'mövenpick': 'movenpick', movenpick: 'movenpick', 'design hotels / marriott': 'design-hotels', 'belmond / lvmh': 'belmond',
++  'aman / janu': 'janu', 'thon hotels': 'thon', 'lindner hotels': 'lindner', 'pullman hotels': 'pullman', 'the unbound collection by hyatt': 'unbound-collection',
+ };
+ 
+ function plainSlug(s: string): string {
+@@ -400,8 +406,12 @@ function slugBrand(name: string): string {
+   return direct || plainSlug(lower);
+ }
+ 
+-/** The hotel brand's bundled logo image (app-side), or null when we don't have one. */
+-export function brandLogoSource(brand?: string | null): number | null {
++/**
++ * The hotel's bundled logo (app-side), or null when we don't have one: its own logo first when we have it
++ * (independents and one-off hotels, HOTEL_LOGO_ASSETS, same files as stayodds.com), else its brand's logo.
++ */
++export function brandLogoSource(brand?: string | null, hotelId?: string | null): number | null {
++  if (hotelId && HOTEL_LOGO_ASSETS[hotelId]) return HOTEL_LOGO_ASSETS[hotelId];
+   if (!brand) return null;
+   return BRAND_LOGO_ASSETS[slugBrand(brand)] ?? null;
+ }
+diff --git a/scripts/sync-logos-from-site.py b/scripts/sync-logos-from-site.py
+new file mode 100644
+index 0000000..d282956
+--- /dev/null
++++ b/scripts/sync-logos-from-site.py
+@@ -0,0 +1,48 @@
++#!/usr/bin/env python3
++"""Bundle the website's brand and hotel logos in the app (no download on the phone, no bandwidth).
++
++Copies assets/brand-logos/*.png the app doesn't have yet and every assets/hotel-logos/*.png from the website repo
++(spinstorms/uncharted-itinerary-live), then rewrites BRAND_LOGO_ASSETS and HOTEL_LOGO_ASSETS in lib/bundledMedia.ts.
++Usage: python3 scripts/sync-logos-from-site.py /path/to/uncharted-itinerary-live
++"""
++import re
++import shutil
++import sys
++from pathlib import Path
++
++APP = Path(__file__).resolve().parent.parent
++SITE = Path(sys.argv[1]) if len(sys.argv) > 1 else APP.parent / "uncharted-itinerary-live"
++
++
++def block(name: str, folder: str, keys: list[str], ext: str = "png") -> str:
++    rows = "\n".join(f"  '{k}': require('../assets/{folder}/{k}.{ext}')," for k in keys)
++    return f"export const {name}: Record<string, number> = {{\n{rows}\n}};"
++
++
++def main() -> int:
++    added = []
++    for sub in ("brand-logos", "hotel-logos"):
++        (APP / "assets" / sub).mkdir(parents=True, exist_ok=True)
++        for f in sorted((SITE / "assets" / sub).glob("*.png")):
++            dst = APP / "assets" / sub / f.name
++            if sub == "hotel-logos" or not dst.exists():
++                if not dst.exists() or dst.read_bytes() != f.read_bytes():
++                    shutil.copyfile(f, dst)
++                    added.append(f"{sub}/{f.name}")
++    p = APP / "lib" / "bundledMedia.ts"
++    s = p.read_text(encoding="utf-8")
++    brands = sorted(x.stem for x in (APP / "assets" / "brand-logos").glob("*.png"))
++    hotels = sorted(x.stem for x in (APP / "assets" / "hotel-logos").glob("*.png"))
++    s = re.sub(r"export const BRAND_LOGO_ASSETS: Record<string, number> = \{.*?\n\};", lambda m: block("BRAND_LOGO_ASSETS", "brand-logos", brands), s, flags=re.S)
++    hb = "/** The hotel's own logo (independents and one-off hotels), keyed by property id; same files as stayodds.com. */\n" + block("HOTEL_LOGO_ASSETS", "hotel-logos", hotels)
++    if "HOTEL_LOGO_ASSETS" in s:
++        s = re.sub(r"/\*\* The hotel's own logo.*?\*/\nexport const HOTEL_LOGO_ASSETS: Record<string, number> = \{.*?\n\};", lambda m: hb, s, flags=re.S)
++    else:
++        s = s.replace("export const CARD_PHOTO_ASSETS", hb + "\n\nexport const CARD_PHOTO_ASSETS", 1)
++    p.write_text(s, encoding="utf-8")
++    print(f"{len(added)} files copied; {len(brands)} brand logos, {len(hotels)} hotel logos bundled")
++    return 0
++
++
++if __name__ == "__main__":
++    sys.exit(main())
+-- 
+2.43.0
+
