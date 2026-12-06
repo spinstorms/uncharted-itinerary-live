@@ -171,6 +171,20 @@ def video_titles() -> set[str]:
     return {norm(str(v["title"])) for v in vids if v.get("title")}
 
 
+def video_app_strings() -> set[str]:
+    """What the app's Watch tab shows for each video besides the title: the short summary, the place and the category."""
+    try:
+        vids = json.loads((ROOT / "data" / "videos.json").read_text(encoding="utf-8"))["videos"]
+    except Exception:
+        return set()
+    out = set()
+    for v in vids:
+        for t in (v.get("location"), v.get("category"), (v.get("summary") or {}).get("tldr")):
+            if t:
+                out.add(norm(str(t)))
+    return out
+
+
 def load_cache(lang: str) -> dict[str, str]:
     f = CACHE_DIR / f"{lang}.json"
     return json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}
@@ -270,6 +284,7 @@ def translate(dist: Path, langs: list[str], budget_s: int) -> None:
     counts = Counter(s for strs in pages.values() for s in strs)
     # most-used text first, so a partial run already covers the menus, buttons and shared blocks
     wanted = [s for s, _ in counts.most_common()] + sorted(ui_strings() - set(counts))
+    wanted += sorted(video_app_strings() - set(wanted))
     if os.environ.get("TRANSLATE_SCOPE", "").strip().lower() == "common":
         # site wording only (menus, buttons, headings, labels shared across pages, app strings):
         # run for every language before any hotel write-ups, so each language reads properly first
@@ -410,7 +425,7 @@ def shards(dist: Path) -> None:
         for h in hotels:
             walk(h)
         # the app's Watch tab shows the same video titles
-        for t in video_titles():
+        for t in video_titles() | video_app_strings():
             put(t)
         (out / "hotels.json").write_text(json.dumps(app, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
         print(f"[{lang}] common {len(common):,} strings, {n} page files, app {len(app):,}")

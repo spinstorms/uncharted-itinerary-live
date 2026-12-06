@@ -796,7 +796,7 @@ Status
   (English line, then `ja|zh-Hans|ko|fa|id`), merged with `python3 scripts/merge_manual.py <files>` into
   `data/i18n-manual/<lang>.json`. Work list in order: `/home/claude/work/leaves.json` (from the coverage check).
 
-  Done so far: batches 001–093 (7073 phrases; Fat Voyage lines, T+L list line as patterns) + name-slot patterns and "…" shortened-card matching. Video titles are
+  Done so far: batches 001–095 (7209 phrases; Fat Voyage lines, T+L list line as patterns) + name-slot patterns and "…" shortened-card matching. Video titles are
   skipped on purpose. Remaining list re-filtered each session (see leaves.json).
 
 ### 5 Dec 2026 (app session): hotel page redesign + rating gap sweep
@@ -872,3 +872,10 @@ Status
    translate-site.yml run fills es/fr/de/it/pt-BR/ar, and new videos' titles are picked up by that same run.
    Chapter labels (506) are still English; Fat Voyage write-up lines (62, "Fat Approved/Favorite/Legend, scored
    x/20 by Fat Voyage…") are still English, both waiting on Oliver.
+- 6 Dec 10:50 (Oliver: just do it): Fat Voyage write-ups (62 "Fat Approved/Favorite/Legend, scored x/20 by Fat Voyage…"
+  lines, the takeaway of Fat Voyage's YouTube reviews) now translated in ja/zh-Hans/ko/fa/id (batch 094; the 4 with
+  &amp; also stored under the raw key). App Watch tab text translated too (batch 095): every video summary (tldr),
+  place and category. translate_site.py: video_app_strings() goes into the app's hotels.json and into the Gemini
+  list (es/fr/de/it/pt-BR/ar fill on the free daily run); i18n_manual "Video: \"title\"" rule now translates the title.
+  Chapter labels and highlights are only shown on uncharteditinerary.com (English-only hub), so left as they are.
+

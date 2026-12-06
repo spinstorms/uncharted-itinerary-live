@@ -226,7 +226,9 @@ def rules(s: str, lang: str, known: dict[str, str]) -> str | None:
         return T("@seo_title", lang, name=m.group(1), score=sc)
     m = re.match(r'^Video: (".*")$', s)
     if m:
-        return T("@video", lang, title=m.group(1))
+        title = m.group(1)
+        inner = exact(lang).get(title[1:-1])
+        return T("@video", lang, title=f'"{inner}"' if inner else title)
     m = re.match(r"^(.+?) (hotel )?review$", s)
     if m and m.group(1) in names():
         return T("@hotel_review" if m.group(2) else "@review_of", lang, name=m.group(1))
