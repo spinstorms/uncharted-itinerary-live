@@ -1707,6 +1707,127 @@
   "arrive-wilmington": {
    "name": "ARRIVE Wilmington",
    "why": "no official site found in search"
+  },
+  "altis-belem-hotel-spa": {
+   "name": "Altis Belém Hotel & Spa",
+   "why": "no official site found in search"
+  },
+  "artyzen-singapore": {
+   "name": "Artyzen Singapore",
+   "site": "https://www.artyzen.com/",
+   "why": "no logo on the site"
+  },
+  "bellagio-hotel-casino": {
+   "name": "Bellagio Hotel & Casino",
+   "site": "https://bellagio.mgmresorts.com/en/hotel.html",
+   "why": "no logo on the site"
+  },
+  "caravelle-hotel": {
+   "name": "Caravelle Hotel",
+   "why": "no official site found in search"
+  },
+  "castello-di-vicarello": {
+   "name": "Castello di Vicarello",
+   "site": "https://www.castellodivicarello.com/",
+   "why": "site https://www.castellodivicarello.com/: <urlopen error timed out>"
+  },
+  "coquillade-provence": {
+   "name": "Coquillade Provence",
+   "site": "https://coquillade.fr/",
+   "why": "no logo on the site"
+  },
+  "domaine-de-rochevilaine": {
+   "name": "Domaine de Rochevilaine",
+   "site": "https://www.domainerochevilaine.com/",
+   "why": "no logo on the site"
+  },
+  "el-encanto": {
+   "name": "El Encanto",
+   "site": "https://www.elencanto.com/",
+   "why": "no logo on the site"
+  },
+  "elia-palatino": {
+   "name": "Elia Palatino",
+   "why": "no official site found in search"
+  },
+  "finca-serena-mallorca": {
+   "name": "Finca Serena Mallorca",
+   "why": "no official site found in search"
+  },
+  "grand-hotel-du-lac-vevey": {
+   "name": "Grand Hotel du Lac Vevey",
+   "why": "no official site found in search"
+  },
+  "hotel-albatross": {
+   "name": "Hotel Albatross",
+   "site": "https://hotelalbatross1881.com/",
+   "why": "no logo on the site"
+  },
+  "hotel-hirschen-fine-hotel-restaurant-spa-schwarzenberg": {
+   "name": "Hotel Hirschen · Fine Hotel, Restaurant & Spa · Schwarzenberg",
+   "site": "https://www.hotel-hirschen-bregenzerwald.at/en/",
+   "why": "svgtext:<svg style=\"width:100%;height:100%;\"><use href=\"#svg10414941024\"/></svg>: The SVG size is undefined"
+  },
+  "hotel-okura-manila-at-newport-world-resorts": {
+   "name": "Hotel Okura Manila at Newport World Resorts",
+   "site": "https://www.hotelokuramanila.com/",
+   "why": "no logo on the site"
+  },
+  "hotel-xcaret-mexico": {
+   "name": "Hotel Xcaret México",
+   "site": "https://www.hotelxcaretmexico.com/",
+   "why": "site https://www.hotelxcaretmexico.com/: <urlopen error timed out>"
+  },
+  "hotel-and-spa-du-castellet": {
+   "name": "Hôtel & Spa du Castellet",
+   "site": "https://www.hotelducastellet.net/",
+   "why": "no logo on the site"
+  },
+  "hotel-place-darmes": {
+   "name": "Hôtel Place d’Armes",
+   "site": "https://hotelplacedarmes.com/",
+   "why": "site https://hotelplacedarmes.com/: <urlopen error timed out>"
+  },
+  "lanson-place-parliament-gardens": {
+   "name": "Lanson Place Parliament Gardens",
+   "site": "https://lansonplace.com/",
+   "why": "site https://lansonplace.com/: HTTP Error 429: Too Many Requests"
+  },
+  "le-meurice": {
+   "name": "Le Meurice",
+   "site": "https://www.meuricehotel.com/",
+   "why": "no logo on the site"
+  },
+  "le-quartier-francais": {
+   "name": "Le Quartier Francais",
+   "why": "no official site found in search"
+  },
+  "le-relais-bernard-loiseau": {
+   "name": "Le Relais Bernard Loiseau",
+   "site": "https://www.bernard-loiseau.com/",
+   "why": "no logo on the site"
+  },
+  "le-sereno": {
+   "name": "Le Sereno",
+   "why": "no official site found in search"
+  },
+  "maison-albar-le-victoria": {
+   "name": "Maison Albar - Le Victoria",
+   "why": "no official site found in search"
+  },
+  "narendra-bhawan": {
+   "name": "Narendra Bhawan",
+   "why": "no official site found in search"
+  },
+  "ochiairo": {
+   "name": "Ochiairo",
+   "site": "https://www.ochiairo.co.jp/",
+   "why": "site https://www.ochiairo.co.jp/: <urlopen error timed out>"
+  },
+  "ojai-valley-inn": {
+   "name": "Ojai Valley Inn",
+   "site": "https://www.ojaivalleyinn.com/",
+   "why": "site https://www.ojaivalleyinn.com/: <urlopen error timed out>"
   }
  }
 }
