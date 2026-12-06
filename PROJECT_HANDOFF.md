@@ -791,7 +791,7 @@ Status
   slots ({s}), edge symbols, " · " parts, "(Place, Country)" and months, like the app's `tr()`. Template keys go into
   every language's common.json. Checked live: home page and Finolhu page in es/ja are now Spanish/Japanese apart from
   names, video titles and the write-ups below.
-- [ ] Write-ups/summaries (AI chips like "Friendly staff", verdicts, standouts): ~8,800 phrases still missing in ja,
+- [x] Write-ups/summaries (AI chips like "Friendly staff", verdicts, standouts): ~8,800 phrases still missing in ja,
   zh-Hans, ko, fa, id (it ~300, ar done, es/pt/fr/de done by Gemini). Batches: `/home/claude/work/wb/NNN.txt`
   (English line, then `ja|zh-Hans|ko|fa|id`), merged with `python3 scripts/merge_manual.py <files>` into
   `data/i18n-manual/<lang>.json`. Work list in order: `/home/claude/work/leaves.json` (from the coverage check).
@@ -844,3 +844,19 @@ Status
 
 - 2026-12-06: App hotel page always has a Back button. Hotel pages opened from widgets, Live Activities, Spotlight or links were the only screen in the stack, so iOS showed no Back. Fixed with `unstable_settings = { anchor: "(tabs)" }` in app/_layout.tsx, plus a fallback Back in the rail (goes Home). Shipped by OTA (f96b669).
 - 2026-12-06: collection-sharp-photos.yml (one-off, Places websiteUri on free-trial credit, approved) found official-site photos; 47 more collection hotels now have 1500px+ photos (376/481). Candidates on branch collection-photo-candidates. 105 still use ~1000px photos (no bigger image found on their official site).
+
+### 6 Dec 2026 (overnight session): translations finished, held Supabase writes sent, OTA published
+1. Translations: batches 031–092 written by hand (ja, zh-Hans, ko, fa, id), merged with scripts/merge_manual.py and pushed
+   (data/i18n-batches/031.txt–092.txt; total now batches 001–092, 7,035 phrases). Every translatable phrase in
+   data/i18n-todo.json is done. 346 entries are left in English on purpose (hotel/brand/restaurant/publication/place
+   names, guest quotes in other languages, YouTube titles, Fat Approved/Favorite/Legend lines, Photo: credits); that
+   list is saved as data/i18n-skip.json. Next batch number if new phrases appear: 093 (drop anything already in
+   data/i18n-manual/ja.json or data/i18n-skip.json first).
+2. Supabase: flush-supabase-queue.yml run with dry_run=true (390 writes in 130 files, all the same Aluka Bingin
+   first-hand review/property/facts upsert repeated by each hourly sync, only updated_at differed), then
+   dry_run=false: success, queue emptied, data/supabase-hold.json now hold=false. Writes go straight to Supabase again.
+3. set-card-photos.yml run (Ritz-Carlton Naples, Jumeirah Saadiyat, Fouquet's Saint-Barth replacement photos): success.
+4. App: line appended to ota.txt on spinstorms/stayscore-app branch app-duo-foldables-and-website-parity (commit a9ade0b)
+   so the apps pick up the new hotel data.
+5. Note: the gh CLI token in the cloud session was invalid; workflows were started from the GitHub page in the browser.
+
