@@ -956,6 +956,39 @@
    "manual": true,
    "note": "Logo via the hotel's official site",
    "official": true
+  },
+  "serras-barcelona": {
+   "name": "Serras Barcelona",
+   "file": "assets/hotel-logos/serras-barcelona.png",
+   "source": "https://serrasbarcelona.com",
+   "image": "https://vtlogo.com/wp-content/uploads/2020/09/the-serras-hotel-barcelona-vector-logo.png",
+   "manual": true,
+   "note": "Logo via The Serras logo (vtlogo.com, found via Bing Images) (downloaded in the cloud session; the host blocks GitHub's runners)"
+  },
+  "supetar": {
+   "name": "Supetar",
+   "file": "assets/hotel-logos/supetar.png",
+   "source": "https://www.adriaticluxuryhotels.com",
+   "image": "https://www.adriaticluxuryhotels.com/wp-content/themes/adriatic-luxury-hotels-web-2019/static/images/logo-positive.png",
+   "manual": true,
+   "note": "Logo via Adriatic Luxury Hotels (the hotel's group) official site (downloaded in the cloud session; the host blocks GitHub's runners)"
+  },
+  "the-prospect-hollywood": {
+   "name": "The Prospect Hollywood",
+   "file": "assets/hotel-logos/the-prospect-hollywood.png",
+   "source": "https://theprospecthollywood.com",
+   "image": "https://theprospecthollywood.com/wp-content/themes/theprospecthollywood-wp-theme/images/palm-icon-lighter.png",
+   "manual": true,
+   "note": "Logo via the hotel's official site (its palm mark) (downloaded in the cloud session; the host blocks GitHub's runners)"
+  },
+  "desert-rock-resort": {
+   "name": "Desert Rock Resort",
+   "file": "assets/hotel-logos/desert-rock-resort.png",
+   "source": "https://www.desertrock.sa/en/",
+   "image": "https://objectstorage.me-jeddah-1.oraclecloud.com/n/axqkeco0itrs/b/desert-rock-assets/o/logo_1_44767321bc.avif",
+   "manual": true,
+   "official": true,
+   "note": "Logo via the hotel's official site (downloaded in the cloud session; the site blocks GitHub's runners)"
   }
  }
 }

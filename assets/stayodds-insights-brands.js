@@ -231,6 +231,9 @@
       function () { view.innerHTML = '<section class="panel"><p class="sub">Couldn’t load this brand. Please try again.</p></section>'; });
   }
   function logoForKey(k) {
+    // the build already names each brand's logo file (index.json tabs[k].logo): use it, so brands whose file name
+    // differs from the key (The Oberoi, Taj, Sandals, LXR, Barceló…) still show their logo
+    if (idx && idx.tabs && idx.tabs[k] && idx.tabs[k].logo) return idx.tabs[k].logo;
     var clean = String(k || "").replace(/^group-/, "");
     var map = {
       accor: "accor",
