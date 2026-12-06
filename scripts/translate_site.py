@@ -450,7 +450,8 @@ def shards(dist: Path) -> None:
             v = norm(v)
             if not v or v in app or manual.is_guest_quote(v, quotes, qpre):
                 return
-            t = cache.get(v) or manual.translate(lang, v, gem)
+            # hand-written translations come first (they are checked by a person), then the free machine ones
+            t = manual.translate(lang, v, gem) or cache.get(v)
             if t and t != v:
                 app[v] = t
             for sep in (" • ", " · "):
