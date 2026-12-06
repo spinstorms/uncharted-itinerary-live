@@ -527,9 +527,10 @@
   },
   "Regent": {
    "file": "assets/brand-logos/regent.png",
-   "source": "https://logos.fandom.com/wiki/Regent%20Hotels%20%26%20Resorts",
+   "source": "https://www.ihg.com/regent/hotels/us/en/reservation",
+   "image": "https://digital.ihg.com/is/content/ihg/regent-logo-dark-universal-logo-001",
    "manual": true,
-   "note": "Logo via Logopedia"
+   "note": "Logo via Regent official site (IHG), current wordmark"
   },
   "Tapestry Collection by Hilton": {
    "file": "assets/brand-logos/tapestry-collection-by-hilton.png",
