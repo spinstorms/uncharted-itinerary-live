@@ -1,0 +1,167 @@
+#!/usr/bin/env python3
+"""Download the brand and hotel logos listed in data/logo-downloads.json and save them as small PNGs.
+
+Runs on GitHub Actions (fetch-listed-logos.yml); the cloud sessions can't reach most sites. Free: plain downloads only.
+
+data/logo-downloads.json:
+  "brands": {"Grand Hyatt": {"urls": [...], "page": "<where the logo was found>", "licence": "...", "via": "..."}}
+  "hotels": {"<property id>": {"name": "...", "urls": [...], "page": "...", "via": "..."}}
+Each url can be a normal image URL (PNG/JPG/WebP/SVG), "file:<repo path>" for a file already in the repo, or
+"page-svg:<page url>#<marker>" to cut the inline <svg> (or data:image/svg URI) holding <marker> out of that page's HTML.
+
+Output: assets/brand-logos/<slug>.png (added to data/brand-logos.json) and assets/hotel-logos/<id>.png (added to
+data/hotel-logos.json). Each logo is cropped to its content, made transparent if it sat on a flat backdrop, darkened if
+it is a white logo (they sit on white cards), and fitted inside 240x72 (brands) / 240x96 (hotels). Existing files are
+kept unless the entry says "redo": true. Results go to data/logo-downloads-report.json.
+"""
+from __future__ import annotations
+
+import io
+import json
+import re
+import sys
+import urllib.parse
+import urllib.request
+from pathlib import Path
+
+from PIL import Image, ImageChops
+
+ROOT = Path(__file__).resolve().parent.parent
+UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
+DARK = (29, 29, 27)
+
+
+def slug(name: str) -> str:
+    s = name.lower().replace("&", "and")
+    s = re.sub(r"[^a-z0-9]+", "-", s.encode("ascii", "ignore").decode() if s.isascii() else
+               __import__("unicodedata").normalize("NFKD", s).encode("ascii", "ignore").decode())
+    return s.strip("-")
+
+
+def get(url: str, referer: str = "") -> bytes:
+    h = {"User-Agent": UA, "Accept": "image/avif,image/webp,image/png,image/svg+xml,image/*,*/*;q=0.8"}
+    if referer:
+        h["Referer"] = referer
+    with urllib.request.urlopen(urllib.request.Request(url, headers=h), timeout=40) as r:
+        return r.read()
+
+
+def svg_to_png(svg: bytes) -> bytes:
+    import cairosvg  # installed by the workflow
+
+    return cairosvg.svg2png(bytestring=svg, output_width=900)
+
+
+def page_svg(spec: str) -> bytes:
+    url, _, marker = spec.partition("#")
+    html = get(url).decode("utf-8", "ignore")
+    for m in re.finditer(r"<svg\b.*?</svg>", html, re.S | re.I):
+        if marker in m.group(0):
+            s = m.group(0)
+            if "xmlns=" not in s[:200]:
+                s = s.replace("<svg", '<svg xmlns="http://www.w3.org/2000/svg"', 1)
+            return s.encode("utf-8")
+    for m in re.finditer(r"data:image/svg\+xml(;base64)?,([^\"')\s]+)", html):
+        raw = m.group(2)
+        txt = __import__("base64").b64decode(raw).decode("utf-8", "ignore") if m.group(1) else urllib.parse.unquote(raw)
+        txt = txt.replace("&quot;", '"').replace("&amp;", "&")
+        if marker in txt or marker in raw:
+            return txt.encode("utf-8")
+    raise ValueError(f"no svg with {marker!r} in {url}")
+
+
+def load(u: str, referer: str) -> Image.Image:
+    if u.startswith("file:"):
+        raw = (ROOT / u[5:]).read_bytes()
+    elif u.startswith("page-svg:"):
+        raw = svg_to_png(page_svg(u[9:]))
+    else:
+        raw = get(u, referer)
+        if raw.lstrip()[:5] in (b"<?xml", b"<svg ") or b"<svg" in raw[:400]:
+            raw = svg_to_png(raw)
+    return Image.open(io.BytesIO(raw)).convert("RGBA")
+
+
+def tidy(im: Image.Image, box_wh: tuple[int, int]) -> Image.Image:
+    corner = im.getpixel((0, 0))
+    if corner[3] == 255:  # flat backdrop (JPG or filled PNG): make that colour transparent
+        px = im.load()
+        for y in range(im.height):
+            for x in range(im.width):
+                c = px[x, y]
+                if sum(abs(c[k] - corner[k]) for k in range(3)) < 48:
+                    px[x, y] = (255, 255, 255, 0)
+    box = im.getchannel("A").point(lambda a: 255 if a > 12 else 0).getbbox()
+    if box:
+        im = im.crop(box)
+    # white (or very light) logo: it would vanish on the white cards, so draw it dark
+    alpha = im.getchannel("A")
+    rgb = im.convert("RGB")
+    vis = [p for p, a in zip(rgb.getdata(), alpha.getdata()) if a > 80]
+    if vis:
+        lum = sum(0.2126 * r + 0.7152 * g + 0.0722 * b for r, g, b in vis) / len(vis)
+        if lum > 225:
+            solid = Image.new("RGBA", im.size, DARK + (255,))
+            solid.putalpha(alpha)
+            im = solid
+    im.thumbnail(box_wh, Image.Resampling.LANCZOS)
+    return im
+
+
+def main() -> int:
+    cfg = json.loads((ROOT / "data" / "logo-downloads.json").read_text(encoding="utf-8"))
+    bl_path = ROOT / "data" / "brand-logos.json"
+    hl_path = ROOT / "data" / "hotel-logos.json"
+    bl = json.loads(bl_path.read_text(encoding="utf-8"))
+    hl = json.loads(hl_path.read_text(encoding="utf-8")) if hl_path.exists() else {
+        "note": "Hotel's own logo (independents and one-off hotels), keyed by property id. Files in assets/hotel-logos/, "
+                "downloaded by scripts/fetch_listed_logos.py from the source named here. Used by /insights/, hotel pages "
+                "and the apps wherever a brand logo would show.", "hotels": {}}
+    report: dict[str, dict[str, str]] = {"ok": {}, "failed": {}}
+    jobs = [("brand", k, v) for k, v in (cfg.get("brands") or {}).items()] + \
+           [("hotel", k, v) for k, v in (cfg.get("hotels") or {}).items()]
+    for kind, key, o in jobs:
+        if kind == "brand":
+            out = ROOT / "assets" / "brand-logos" / f"{o.get('slug') or slug(key)}.png"
+            have = key in bl["brands"] and (ROOT / bl["brands"][key]["file"]).exists()
+        else:
+            out = ROOT / "assets" / "hotel-logos" / f"{key}.png"
+            have = key in hl["hotels"] and (ROOT / hl["hotels"][key]["file"]).exists()
+        if have and not o.get("redo"):
+            continue
+        out.parent.mkdir(parents=True, exist_ok=True)
+        err = ""
+        for u in o.get("urls") or []:
+            try:
+                im = tidy(load(u, o.get("page", "")), (240, 72) if kind == "brand" else (240, 96))
+                if im.width < 24 or im.height < 10:
+                    raise ValueError(f"too small after crop {im.size}")
+                im.save(out, "PNG", optimize=True)
+                rec = {"file": str(out.relative_to(ROOT)), "source": o.get("page") or u, "image": u if not u.startswith("file:") else u[5:],
+                       "manual": True, "note": f"Logo via {o.get('via') or 'the official site'}"}
+                if o.get("licence"):
+                    rec["licence"] = o["licence"]
+                if o.get("official"):
+                    rec["official"] = True
+                if kind == "brand":
+                    bl["brands"][key] = rec
+                else:
+                    hl["hotels"][key] = {"name": o.get("name", ""), **rec}
+                report["ok"][key] = f"{im.size[0]}x{im.size[1]} {out.stat().st_size} B from {u[:120]}"
+                print(f"ok   {key}: {im.size} {out.stat().st_size} B")
+                err = ""
+                break
+            except Exception as e:  # noqa: BLE001
+                err = f"{u[:120]}: {e}"[:300]
+        if err or not (o.get("urls") or []):
+            report["failed"][key] = err or "no urls"
+            print(f"FAIL {key}: {err}")
+    bl_path.write_text(json.dumps(bl, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    hl_path.write_text(json.dumps(hl, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    (ROOT / "data" / "logo-downloads-report.json").write_text(json.dumps(report, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    print(f"logos: {len(report['ok'])} saved, {len(report['failed'])} failed")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

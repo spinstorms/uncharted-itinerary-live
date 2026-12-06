@@ -31,15 +31,22 @@ def logo_for_brand(name: str | None) -> tuple[str, str] | None:
     return None
 
 
-def logo_for_hotel(raw_brand: str | None) -> tuple[str, str] | None:
-    """Most specific logo for a hotel's brand string: its own brand first, then its collection or parent group."""
+def logo_for_hotel(raw_brand: str | None, hotel_id: str | None = None, hotel_name: str = "") -> tuple[str, str] | None:
+    """Most specific logo for a hotel: its own logo (data/hotel-logos.json) first, then its brand, then its collection
+    or parent group, then the brand aliases the insights page uses (build_insights.brand_logo)."""
+    from build_insights import brand_logo, hotel_logo  # noqa: PLC0415 (same lookups as /insights/)
+
+    own = hotel_logo(hotel_id) if hotel_id else None
+    if own:
+        return own, hotel_name or "Hotel logo"
     if not raw_brand:
         return None
     for cand in [raw_brand] + list(RAW.get(raw_brand) or []):
         got = logo_for_brand(cand)
         if got:
             return got
-    return None
+    lg = brand_logo(raw_brand)
+    return (lg, raw_brand) if lg else None
 
 
 def write_browser_map() -> Path:

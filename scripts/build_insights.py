@@ -39,6 +39,26 @@ BRAND_ALIAS = {
     "LXR Hotels & Resorts": "LXR", "Taj Hotels": "Taj", "Montage Hotels": "Montage",
     "Maybourne Group": "Maybourne", "&Beyond": "andBeyond", "Hoshinoya": "HOSHINOYA",
 }
+# logo lookup only (does not change how brands are grouped in the charts): brand strings in the directory that are
+# the same brand as a logo file we have (Oliver, 6 Dec 2026: no missing logos)
+LOGO_ALIAS = {
+    "Oberoi Hotels & Resorts": "The Oberoi", "Peninsula": "The Peninsula", "Sandals Resorts": "Sandals / Beaches",
+    "Beaches Resorts": "Sandals / Beaches", "Hoshino Resorts": "HOSHINOYA", "Viceroy Hotels": "Viceroy",
+    "Zoëtry Wellness & Spa Resorts": "Zoëtry", "Courtyard": "Courtyard by Marriott", "Marriott Hotels": "Marriott Bonvoy",
+    "Marriott": "Marriott Bonvoy", "Aloft Hotels": "Aloft", "Preferred Hotels & Resorts": "Preferred Hotels",
+    "The Excellence Collection": "Excellence Collection", "Excellence Group": "Excellence Collection",
+    "Vignette Collection (IHG)": "Vignette Collection", "Dreams": "Dreams Resorts", "Secrets": "Secrets Resorts",
+    "Impression by Secrets": "Secrets Resorts", "The House Collective": "Swire / House Collective", "Nobu": "Nobu Hotels",
+    "Four Seasons Yachts": "Four Seasons", "Elewana": "Elewana Collection", "Ikos": "Ikos Resorts",
+    "Wilderness": "Wilderness Safaris", "Karisma": "Karisma Hotels & Resorts", "Sani": "Sani Resort",
+    "Centara": "Centara Hotels & Resorts", "Pullman Hotels": "Pullman", "AC Hotels by Marriott": "AC Hotels",
+    "DoubleTree by Hilton": "DoubleTree", "Ramada by Wyndham": "Ramada", "Residence Inn by Marriott": "Residence Inn",
+    "TownePlace Suites by Marriott": "TownePlace Suites", "Thon Hotels": "Thon", "TRS": "TRS Hotels",
+    "Mövenpick Hotels & Resorts": "Mövenpick", "Renaissance Hotels": "Renaissance", "Fusion": "Fusion Resorts",
+    "The Unbound Collection by Hyatt": "Unbound Collection", "Lindner Hotels": "Lindner", "Avani Hotels": "Avani",
+}
+# whole brand strings to read before splitting "Group / Brand" (the split would keep the wrong half)
+RAW_BRAND = {"Belmond / LVMH": "Belmond", "Design Hotels / Marriott": "Design Hotels", "Aman / Janu": "Janu"}
 # hotel groups: brand -> parent company, for the group tabs on /insights/
 BRAND_GROUP = {
     "Ritz-Carlton": "Marriott", "St. Regis": "Marriott", "W Hotels": "Marriott", "The Luxury Collection": "Marriott",
@@ -80,11 +100,38 @@ def brand_logo(brand: str | None) -> str | None:
             if f and (ROOT / f).exists():
                 _LOGOS.setdefault(canonical_brand(k), "/" + f)
     b = str(brand or "").replace(" (all brands)", "").strip()
-    return _LOGOS.get(b) or _LOGOS.get(canonical_brand(b)) or _LOGOS.get(GROUP_LOGO.get(b, ""))
+    c = canonical_brand(b)
+    return (_LOGOS.get(b) or _LOGOS.get(c) or _LOGOS.get(LOGO_ALIAS.get(b, "")) or _LOGOS.get(LOGO_ALIAS.get(c, "")) or _LOGOS.get(GROUP_LOGO.get(b, ""))
+            or _LOGOS.get({"The Oberoi": "Oberoi", "Taj": "Taj Hotels"}.get(c, "")))
+
+
+_HOTEL_LOGOS: dict[str, str] | None = None
+
+
+def hotel_logo(hid: str | None) -> str | None:
+    """Site path of a hotel's own logo (data/hotel-logos.json, for independents and one-off hotels), or None."""
+    global _HOTEL_LOGOS
+    if _HOTEL_LOGOS is None:
+        _HOTEL_LOGOS = {}
+        try:
+            raw = json.loads((ROOT / "data" / "hotel-logos.json").read_text(encoding="utf-8")).get("hotels") or {}
+        except Exception:
+            raw = {}
+        for k, v in raw.items():
+            f = (v or {}).get("file")
+            if f and (ROOT / f).exists():
+                _HOTEL_LOGOS[k] = "/" + f
+    return _HOTEL_LOGOS.get(str(hid or ""))
+
+
+def logo_for(h: dict[str, Any]) -> str | None:
+    """Best logo for one hotel: its own logo if we saved one, else its brand's (or group's)."""
+    return hotel_logo(h.get("id")) or brand_logo(h.get("brand"))
 
 
 def canonical_brand(raw: str | None) -> str:
     b = str(raw or "").strip()
+    b = RAW_BRAND.get(b, b)
     if " / " in b:  # "Marriott / St. Regis" -> "St. Regis", "IHG / Six Senses" -> "Six Senses"
         b = b.split(" / ", 1)[1].strip()
     b = BRAND_NORMALISE.get(b, b)
@@ -522,7 +569,7 @@ def write_insights(dist: Path, hotels: list[dict[str, Any]], template: str, comp
         t = str(h.get("thumbnail") or "")
         if t:
             photos[i] = t if t.startswith(("http://", "https://", "/")) else "/" + t
-        lg = brand_logo(h.get("brand"))
+        lg = logo_for(h)
         if lg:
             hlogos[i] = lg
     data["photos"], data["hlogos"] = photos, hlogos

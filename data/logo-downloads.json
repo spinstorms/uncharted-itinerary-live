@@ -1,0 +1,447 @@
+{
+ "note": "Logos to download with scripts/fetch_listed_logos.py (fetch-listed-logos.yml, runs on push of this file). Brands -> assets/brand-logos/, hotels (by property id) -> assets/hotel-logos/. Each entry lists where the logo was found (page) and the image URL(s), tried in order.",
+ "brands": {
+  "Grand Hyatt": {
+   "urls": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Grand_Hyatt_logo.svg/600px-Grand_Hyatt_logo.svg.png"
+   ],
+   "page": "https://commons.wikimedia.org/wiki/File:Grand_Hyatt_logo.svg",
+   "licence": "Public domain",
+   "via": "Wikimedia Commons"
+  },
+  "Hyatt Place": {
+   "urls": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Hyatt_Place_logo.svg/600px-Hyatt_Place_logo.svg.png"
+   ],
+   "page": "https://commons.wikimedia.org/wiki/File:Hyatt_Place_logo.svg",
+   "licence": "Public domain",
+   "via": "Wikimedia Commons"
+  },
+  "Novotel": {
+   "urls": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Novotel_logo_(2016).svg/600px-Novotel_logo_(2016).svg.png"
+   ],
+   "page": "https://commons.wikimedia.org/wiki/File:Novotel_logo_(2016).svg",
+   "licence": "Public domain",
+   "via": "Wikimedia Commons"
+  },
+  "Pullman": {
+   "urls": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Pullman_logo_2013.svg/600px-Pullman_logo_2013.svg.png"
+   ],
+   "page": "https://commons.wikimedia.org/wiki/File:Pullman_logo_2013.svg",
+   "licence": "Public domain",
+   "via": "Wikimedia Commons"
+  },
+  "ibis Styles": {
+   "urls": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Ibis-styles-2019.svg/600px-Ibis-styles-2019.svg.png"
+   ],
+   "page": "https://commons.wikimedia.org/wiki/File:Ibis-styles-2019.svg",
+   "licence": "Public domain",
+   "via": "Wikimedia Commons"
+  },
+  "Curio Collection": {
+   "urls": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Curio_by_Hilton_logo.svg/600px-Curio_by_Hilton_logo.svg.png"
+   ],
+   "page": "https://commons.wikimedia.org/wiki/File:Curio_by_Hilton_logo.svg",
+   "licence": "Public domain",
+   "via": "Wikimedia Commons"
+  },
+  "Holiday Inn": {
+   "urls": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Holiday_Inn_by_IHG_logo.svg/600px-Holiday_Inn_by_IHG_logo.svg.png"
+   ],
+   "page": "https://commons.wikimedia.org/wiki/File:Holiday_Inn_by_IHG_logo.svg",
+   "licence": "Public domain",
+   "via": "Wikimedia Commons"
+  },
+  "Holiday Inn Express": {
+   "urls": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Holiday_Inn_Express_by_IHG_logo.svg/600px-Holiday_Inn_Express_by_IHG_logo.svg.png"
+   ],
+   "page": "https://commons.wikimedia.org/wiki/File:Holiday_Inn_Express_by_IHG_logo.svg",
+   "licence": "Public domain",
+   "via": "Wikimedia Commons"
+  },
+  "Four Points by Sheraton": {
+   "urls": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Four_Points_Logo_neu.svg/600px-Four_Points_Logo_neu.svg.png"
+   ],
+   "page": "https://commons.wikimedia.org/wiki/File:Four_Points_Logo_neu.svg",
+   "licence": "Public domain",
+   "via": "Wikimedia Commons"
+  },
+  "Mercure": {
+   "urls": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Mercure_Hotels_Logo_neu.svg/600px-Mercure_Hotels_Logo_neu.svg.png"
+   ],
+   "page": "https://commons.wikimedia.org/wiki/File:Mercure_Hotels_Logo_neu.svg",
+   "licence": "Public domain",
+   "via": "Wikimedia Commons"
+  },
+  "The Standard": {
+   "urls": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Standard_Hotels_wordmark.svg/600px-Standard_Hotels_wordmark.svg.png"
+   ],
+   "page": "https://commons.wikimedia.org/wiki/File:Standard_Hotels_wordmark.svg",
+   "licence": "Public domain",
+   "via": "Wikimedia Commons"
+  },
+  "voco": {
+   "urls": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/VocoLogo.svg/600px-VocoLogo.svg.png"
+   ],
+   "page": "https://commons.wikimedia.org/wiki/File:VocoLogo.svg",
+   "licence": "Public domain",
+   "via": "Wikimedia Commons"
+  },
+  "Moxy": {
+   "urls": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Moxy_Hotels_logo.svg/600px-Moxy_Hotels_logo.svg.png"
+   ],
+   "page": "https://commons.wikimedia.org/wiki/File:Moxy_Hotels_logo.svg",
+   "licence": "Public domain",
+   "via": "Wikimedia Commons"
+  },
+  "AC Hotels": {
+   "urls": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/AC_Hotels_logo.svg/600px-AC_Hotels_logo.svg.png"
+   ],
+   "page": "https://commons.wikimedia.org/wiki/File:AC_Hotels_logo.svg",
+   "licence": "Public domain",
+   "via": "Wikimedia Commons"
+  },
+  "Angsana": {
+   "urls": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Logo_Angsana.svg/600px-Logo_Angsana.svg.png"
+   ],
+   "page": "https://commons.wikimedia.org/wiki/File:Logo_Angsana.svg",
+   "licence": "Public domain",
+   "via": "Wikimedia Commons"
+  },
+  "Lindner": {
+   "urls": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Lindner_Hotels_logo.svg/600px-Lindner_Hotels_logo.svg.png"
+   ],
+   "page": "https://commons.wikimedia.org/wiki/File:Lindner_Hotels_logo.svg",
+   "licence": "Public domain",
+   "via": "Wikimedia Commons"
+  },
+  "Ramada": {
+   "urls": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Ramada_Worldwide_logo.svg/600px-Ramada_Worldwide_logo.svg.png"
+   ],
+   "page": "https://commons.wikimedia.org/wiki/File:Ramada_Worldwide_logo.svg",
+   "licence": "Public domain",
+   "via": "Wikimedia Commons"
+  },
+  "Renaissance": {
+   "urls": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/RenaissanceHotelsNew.svg/600px-RenaissanceHotelsNew.svg.png"
+   ],
+   "page": "https://commons.wikimedia.org/wiki/File:RenaissanceHotelsNew.svg",
+   "licence": "Public domain",
+   "via": "Wikimedia Commons"
+  },
+  "Residence Inn": {
+   "urls": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Residence_Inn_logo.svg/600px-Residence_Inn_logo.svg.png"
+   ],
+   "page": "https://commons.wikimedia.org/wiki/File:Residence_Inn_logo.svg",
+   "licence": "Public domain",
+   "via": "Wikimedia Commons"
+  },
+  "Staybridge Suites": {
+   "urls": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Staybridge_Suites_logo.svg/600px-Staybridge_Suites_logo.svg.png"
+   ],
+   "page": "https://commons.wikimedia.org/wiki/File:Staybridge_Suites_logo.svg",
+   "licence": "Public domain",
+   "via": "Wikimedia Commons"
+  },
+  "The Hoxton": {
+   "urls": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/The_Hoxton_logo.svg/600px-The_Hoxton_logo.svg.png"
+   ],
+   "page": "https://commons.wikimedia.org/wiki/File:The_Hoxton_logo.svg",
+   "licence": "Public domain",
+   "via": "Wikimedia Commons"
+  },
+  "TownePlace Suites": {
+   "urls": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/TownePlace_Suites_logo.svg/600px-TownePlace_Suites_logo.svg.png"
+   ],
+   "page": "https://commons.wikimedia.org/wiki/File:TownePlace_Suites_logo.svg",
+   "licence": "Public domain",
+   "via": "Wikimedia Commons"
+  },
+  "YOTEL": {
+   "urls": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Yotel-logo.svg/600px-Yotel-logo.svg.png"
+   ],
+   "page": "https://commons.wikimedia.org/wiki/File:Yotel-logo.svg",
+   "licence": "Public domain",
+   "via": "Wikimedia Commons"
+  },
+  "Fairfield by Marriott": {
+   "urls": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/FairfieldMarriott.svg/600px-FairfieldMarriott.svg.png"
+   ],
+   "page": "https://commons.wikimedia.org/wiki/File:FairfieldMarriott.svg",
+   "licence": "Public domain",
+   "via": "Wikimedia Commons"
+  },
+  "Aloft": {
+   "urls": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Aloft_Hotels_logo.svg/600px-Aloft_Hotels_logo.svg.png"
+   ],
+   "page": "https://commons.wikimedia.org/wiki/File:Aloft_Hotels_logo.svg",
+   "licence": "Public domain",
+   "via": "Wikimedia Commons"
+  },
+  "Hilton Garden Inn": {
+   "urls": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/HGI-Logo-Color_HR.png/600px-HGI-Logo-Color_HR.png",
+    "https://upload.wikimedia.org/wikipedia/commons/4/44/HGI-Logo-Color_HR.png"
+   ],
+   "page": "https://commons.wikimedia.org/wiki/File:HGI-Logo-Color_HR.png",
+   "licence": "Public domain",
+   "via": "Wikimedia Commons"
+  },
+  "MGallery": {
+   "urls": [
+    "https://upload.wikimedia.org/wikipedia/commons/b/b1/MGallery_Logo_2015.png"
+   ],
+   "page": "https://commons.wikimedia.org/wiki/File:MGallery_Logo_2015.png",
+   "licence": "Public domain",
+   "via": "Wikimedia Commons"
+  },
+  "Avani": {
+   "urls": [
+    "https://upload.wikimedia.org/wikipedia/commons/8/8f/AVANI_Hotels_%26_Resorts_Corporate_Logo.png"
+   ],
+   "page": "https://commons.wikimedia.org/wiki/File:AVANI_Hotels_%26_Resorts_Corporate_Logo.png",
+   "licence": "Public domain",
+   "via": "Wikimedia Commons"
+  },
+  "NH Collection": {
+   "urls": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Copyright_nh_hotel_group_Logo_NH-Collection.png/600px-Copyright_nh_hotel_group_Logo_NH-Collection.png"
+   ],
+   "page": "https://commons.wikimedia.org/wiki/File:Copyright_nh_hotel_group_Logo_NH-Collection.png",
+   "licence": "CC BY-SA 4.0",
+   "via": "Wikimedia Commons"
+  },
+  "Thon": {
+   "urls": [
+    "https://upload.wikimedia.org/wikipedia/en/thumb/5/5a/Thon_Hotels_logo.svg/500px-Thon_Hotels_logo.svg.png"
+   ],
+   "page": "https://en.wikipedia.org/wiki/File:Thon_Hotels_logo.svg",
+   "via": "Wikipedia"
+  },
+  "DoubleTree": {
+   "urls": [
+    "https://upload.wikimedia.org/wikipedia/en/thumb/0/0a/DoubletreeLogo.svg/500px-DoubletreeLogo.svg.png"
+   ],
+   "page": "https://en.wikipedia.org/wiki/File:DoubletreeLogo.svg",
+   "via": "Wikipedia"
+  },
+  "Mövenpick": {
+   "urls": [
+    "https://upload.wikimedia.org/wikipedia/en/thumb/6/6b/M%C3%B6venpick_Hotels_%26_Resorts_logo.svg/500px-M%C3%B6venpick_Hotels_%26_Resorts_logo.svg.png"
+   ],
+   "page": "https://en.wikipedia.org/wiki/File:M%C3%B6venpick_Hotels_%26_Resorts_logo.svg",
+   "via": "Wikipedia",
+   "slug": "movenpick"
+  },
+  "Wilderness Safaris": {
+   "urls": [
+    "https://upload.wikimedia.org/wikipedia/en/thumb/a/ae/Wilderness_%28company%29_logo.svg/600px-Wilderness_%28company%29_logo.svg.png"
+   ],
+   "page": "https://en.wikipedia.org/wiki/File:Wilderness_(company)_logo.svg",
+   "via": "Wikipedia"
+  },
+  "Hyatt House": {
+   "urls": [
+    "https://static.wikia.nocookie.net/logopedia/images/f/f2/Hyatt_house.png/revision/latest?cb=20161025193858"
+   ],
+   "page": "https://logos.fandom.com/wiki/Hyatt_House",
+   "via": "Logopedia"
+  },
+  "Unbound Collection": {
+   "urls": [
+    "https://static.wikia.nocookie.net/logopedia/images/d/de/The_Unbound_Collection_by_Hyatt.svg/revision/latest?cb=20200511134504",
+    "https://static.wikia.nocookie.net/logopedia/images/d/de/The_Unbound_Collection_by_Hyatt.svg/revision/latest/scale-to-width-down/600?cb=20200511134504"
+   ],
+   "page": "https://logos.fandom.com/wiki/The_Unbound_Collection_by_Hyatt",
+   "via": "Logopedia"
+  },
+  "Karisma Hotels & Resorts": {
+   "urls": [
+    "https://static.wikia.nocookie.net/logopedia/images/4/4b/KHR.jpeg/revision/latest?cb=20200428202003"
+   ],
+   "page": "https://logos.fandom.com/wiki/Karisma_Hotels_%26_Resorts",
+   "via": "Logopedia"
+  },
+  "Fiesta Americana": {
+   "urls": [
+    "https://static.wikia.nocookie.net/logopedia/images/0/0c/FiestaAmericana2014.png/revision/latest?cb=20260505183625"
+   ],
+   "page": "https://logos.fandom.com/wiki/Fiesta_Americana",
+   "via": "Logopedia"
+  },
+  "Elewana Collection": {
+   "urls": [
+    "https://www.elewanacollection.com/templates/it_beauty/custom/images/logos/ElewanaCollection-GS.png"
+   ],
+   "page": "https://www.elewanacollection.com/",
+   "via": "the official site",
+   "official": true
+  },
+  "Ikos Resorts": {
+   "urls": [
+    "https://ikosresorts.com/wp-content/uploads/2023/01/3_Logo_Ikos_RGB.svg"
+   ],
+   "page": "https://ikosresorts.com/",
+   "via": "the official site",
+   "official": true
+  },
+  "Centara Hotels & Resorts": {
+   "urls": [
+    "https://www.centarahotelsresorts.com/themes/custom/centara_main/logo.svg"
+   ],
+   "page": "https://www.centarahotelsresorts.com/",
+   "via": "the official site",
+   "official": true
+  },
+  "Martinhal": {
+   "urls": [
+    "https://www.martinhal.com/wp-content/uploads/elementor/thumbs/Martinhal-Resorts-Logo-qnsyxhs85z98qcdhlcm2biywv1zqbvxq3qbcjl5se8.webp"
+   ],
+   "page": "https://www.martinhal.com/",
+   "via": "the official site",
+   "official": true
+  },
+  "Janu": {
+   "urls": [
+    "https://cdn-ukwest.onetrust.com/logos/109b53df-fdad-41f3-844c-e1b1b9a2a086/2409ee63-ea62-4cae-ad24-c8e75145e51c/b213095b-c829-4faf-8540-4fcf68b86ebf/Screenshot_2023-02-14_at_10.23.21.png"
+   ],
+   "page": "https://www.janu.com/",
+   "via": "the official site (its cookie banner logo)",
+   "official": true
+  },
+  "AYANA": {
+   "urls": [
+    "page-svg:https://www.ayana.com/#M53.61,63.9"
+   ],
+   "page": "https://www.ayana.com/",
+   "via": "the official site",
+   "official": true
+  },
+  "Sudamala": {
+   "urls": [
+    "https://www.sudamalaresorts.com/app/themes/sudamalaresorts/img/logo.svg"
+   ],
+   "page": "https://www.sudamalaresorts.com/",
+   "via": "the official site",
+   "official": true
+  },
+  "Kayumanis": {
+   "urls": [
+    "https://cms.kayumanis.com//uploads/logo_kayumanis_corporate_putih_e499b58cb5.png",
+    "https://cms.kayumanis.com//uploads/thumbnail_logo_kayumanis_corporate_putih_e499b58cb5.png"
+   ],
+   "page": "https://www.kayumanis.com/",
+   "via": "the official site",
+   "official": true
+  },
+  "Fusion Resorts": {
+   "urls": [
+    "https://fusionresorts.com/wp-content/uploads/2025/09/Logo-2025_Resort-Color-scaled-1-2048x1046.png"
+   ],
+   "page": "https://fusionresorts.com/",
+   "via": "the official site",
+   "official": true
+  },
+  "Sani Resort": {
+   "urls": [
+    "https://sani-resort.com/_nuxt/img/logo.039285d.svg",
+    "https://sani-prod-f7eqebcdehgvccb4.a01.azurefd.net/media/wslnkkrw/logo.svg"
+   ],
+   "page": "https://sani-resort.com/",
+   "via": "the official site",
+   "official": true
+  },
+  "TRS Hotels": {
+   "urls": [
+    "https://bookingtravel.palladiumhotelgroup.com/headers/ssm/skin_custom/assets/magallanes_33834/img/brands/01-trs.svg"
+   ],
+   "page": "https://bookingtravel.palladiumhotelgroup.com/",
+   "via": "Palladium Hotel Group (owner) booking site",
+   "official": true
+  },
+  "Hyatt Ziva": {
+   "urls": [
+    "https://playa-media.s3.us-east-2.amazonaws.com/files/2025/06/hyatt-ziva.png"
+   ],
+   "page": "https://www.resortsbyhyatt.com/es/ziva",
+   "via": "Playa / Resorts by Hyatt (operator) site",
+   "official": true
+  },
+  "Hyatt Zilara": {
+   "urls": [
+    "https://playa-media.s3.us-east-2.amazonaws.com/files/2025/06/hyatt-zilara.png",
+    "https://www.dreamvacations.com/images/home-based/webresources/images/editorials/product-offers/hyatt-zilara/logo.png"
+   ],
+   "page": "https://www.resortsbyhyatt.com/es/zilara",
+   "via": "Playa / Resorts by Hyatt (operator) site"
+  },
+  "Caption by Hyatt": {
+   "urls": [
+    "https://mms.businesswire.com/media/20220629005775/en/1501065/5/CAP_L002b-hrz-NM-black.jpg"
+   ],
+   "page": "https://www.businesswire.com/news/home/20220629005775/en/",
+   "via": "Hyatt press release (Business Wire)",
+   "official": true
+  },
+  "JdV by Hyatt": {
+   "urls": [
+    "https://hotelonline-assets1.nyc3.digitaloceanspaces.com/wordpress/2021/03/JDVHyattLogo.png"
+   ],
+   "page": "https://www.hotel-online.com/news/el-capitan-a-jdv-by-hyatt-hotel-opens-in-downtown-merced-california/",
+   "via": "Hyatt press release (Hotel Online)"
+  },
+  "Club Med": {
+   "urls": [
+    "file:data/extra-brand-logos/club-med.png"
+   ],
+   "page": "https://commons.wikimedia.org/wiki/File:Club_Med_logo.svg",
+   "licence": "Public domain",
+   "via": "Wikimedia Commons"
+  }
+ },
+ "hotels": {
+  "bodyholiday-saint-lucia": {
+   "name": "BodyHoliday Saint Lucia",
+   "urls": [
+    "https://www.thebodyholiday.com/wp-content/themes/bodyholiday/custom-assets/images/logonx.png"
+   ],
+   "page": "https://www.thebodyholiday.com/",
+   "via": "the official site",
+   "official": true
+  },
+  "hotel-du-couvent-nice": {
+   "name": "Hôtel du Couvent",
+   "urls": [
+    "page-svg:https://www.hotelducouvent.com/#width%3D%22251%22",
+    "page-svg:https://www.hotelducouvent.com/#width=\"251\"",
+    "https://www.hotelducouvent.com/wp-content/themes/studiometa/static/svg/monogramme.svg"
+   ],
+   "page": "https://www.hotelducouvent.com/",
+   "via": "the official site",
+   "official": true
+  }
+ }
+}

@@ -2342,7 +2342,7 @@ def render_seo_page(
           <div class="so2-hero-eyebrow">
             <span class="so2-hero-eyebrow-lbl">StayOdds Score</span>
           </div>
-          {(lambda lg: f'<img class="so2-brand-logo" src="../..{esc(lg[0])}" alt="{esc(lg[1])}" title="{esc(lg[1])}" />' if lg else '')(logo_for_hotel(h.get("brand")))}
+          {(lambda lg: f'<img class="so2-brand-logo" src="../..{esc(lg[0])}" alt="{esc(lg[1])}" title="{esc(lg[1])}" />' if lg else '')(logo_for_hotel(h.get("brand"), h.get("id"), h.get("name") or ""))}
           <h1 class="detail-title">{esc(h['name'])}</h1>
           <div class="meta-line">
             <span>{esc(h['location'])}, {esc(h['country'])}</span>
