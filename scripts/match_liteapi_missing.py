@@ -60,29 +60,52 @@ def candidates(h: dict, iso2: str, key: str) -> list[dict]:
     return uniq
 
 
+NOT_HOTEL = re.compile(r"\b(tour|snorkel\w*|adventure|transfer|excursion|cruise|day trip|ticket)\b", re.I)
+LOC_ALIAS = {"rome": {"roma"}, "roma": {"rome"}, "milan": {"milano"}, "milano": {"milan"}, "florence": {"firenze"},
+             "venice": {"venezia"}, "naples": {"napoli"}, "lisbon": {"lisboa"}, "munich": {"munchen", "muenchen"},
+             "vienna": {"wien"}, "prague": {"praha"}, "seville": {"sevilla"}, "bali": {"ubud", "seminyak"}}
+# words a chain adds to a listing ("by IHG", "Autograph Collection") that don't change which hotel it is
+CHAIN_EXTRA = {"by", "ihg", "marriott", "autograph", "collection", "preferred", "hotels", "resorts", "leading", "world",
+               "small", "luxury", "lhw", "slh", "member", "design", "tribute", "portfolio", "curio", "mgallery", "relais",
+               "chateaux", "boutique", "spa", "beach", "club", "resort", "hotel"}
+
+
+def _loc(*parts: str) -> set[str]:
+    out: set[str] = set()
+    for p in parts:
+        for w in words(p or ""):
+            out.add(w)
+            out |= LOC_ALIAS.get(w, set())
+    return out
+
+
 def judge(h: dict, iso2: str, key: str, used: set[str]) -> dict:
     ours = words(h["name"])
-    city = words(h.get("city") or "")
-    core = ours - BRANDW - city
     lat, lng = _num(h.get("lat")), _num(h.get("lng"))
     best = None
     for c in candidates(h, iso2, key):
         cid = str(c.get("id"))
-        if cid in used:
+        cname = str(c.get("name") or "")
+        if cid in used or NOT_HOTEL.search(cname):
             continue
-        theirs = words(str(c.get("name") or ""))
+        theirs = words(cname)
+        loc = _loc(h.get("city") or "", h.get("country") or "", str(c.get("city") or ""), str(c.get("country") or ""))
+        o_core, t_core = ours - BRANDW - loc - CHAIN_EXTRA, theirs - BRANDW - loc - CHAIN_EXTRA
+        o_brand, t_brand = ours & BRANDW, theirs & BRANDW
         s = similarity(ours, theirs)
         d = None
         clat, clng = _num(c.get("latitude")), _num(c.get("longitude"))
         if lat is not None and lng is not None and clat is not None and clng is not None:
             d = km(lat, lng, clat, clng)
-        core_ok = bool(core & theirs) if core else bool((ours & BRANDW) & theirs) and not ((theirs - BRANDW - city - words(str(c.get("city") or ""))) - ours)
-        ok = core_ok and d is not None and ((d <= 1.5 and s >= 0.5) or (d <= 5 and s >= 0.85))
-        if d is None and core_ok and s >= 0.85:
-            ccity = words(str(c.get("city") or "") + " " + str(c.get("address") or ""))
-            ok = bool(city and ccity and (city & ccity))
-        row = {"nuiteeId": cid, "name": c.get("name"), "km": round(d, 2) if d is not None else None, "score": round(s, 2),
-               "ok": ok}
+        # brand words must agree both ways (Four Seasons is not Four Points; Corinthia is not W)
+        brand_ok = o_brand <= theirs and t_brand <= ours
+        if o_core:
+            need = max(1, -(-len(o_core) * 6 // 10))  # 60% of our distinctive words, rounded up
+            core_ok = len(o_core & theirs) >= need and len(t_core - ours) <= max(1, len(o_core))
+        else:  # e.g. "Bulgari Hotel Paris": only brand + place, so the listing may add nothing distinctive
+            core_ok = bool(o_brand) and not (t_core - ours)
+        ok = brand_ok and core_ok and d is not None and ((d <= 1.0 and s >= 0.5) or (d <= 3 and s >= 0.9))
+        row = {"nuiteeId": cid, "name": cname, "km": round(d, 2) if d is not None else None, "score": round(s, 2), "ok": ok}
         rank = (ok, s, -(d if d is not None else 99))
         if best is None or rank > best[0]:
             best = (rank, row)
@@ -106,9 +129,10 @@ def main() -> int:
 
     with ThreadPoolExecutor(max_workers=6) as ex:
         results = list(ex.map(job, todo))
+    deny = set(os.environ.get("DENY", "").split(",")) - {""}
     linked, review = 0, {}
     for h, m in results:
-        if m.get("ok") and m["nuiteeId"] not in used:
+        if m.get("ok") and m["nuiteeId"] not in used and h["id"] not in deny:
             used.add(m["nuiteeId"])
             props.setdefault(h["id"], {})["nuitee_hotel_id"] = m["nuiteeId"]
             linked += 1

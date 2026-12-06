@@ -46,12 +46,10 @@
       "hero_image_url": ""
     },
     "aman-new-york": {
-      "hero_image_url": "",
-      "nuitee_hotel_id": "lp1be2a"
+      "hero_image_url": ""
     },
     "bulgari-hotel-tokyo": {
-      "hero_image_url": "",
-      "nuitee_hotel_id": "lp656c3da0"
+      "hero_image_url": ""
     },
     "cheval-blanc-courchevel": {
       "hero_image_url": ""
@@ -133,15 +131,13 @@
       "brand": "Independent"
     },
     "the-middle-house-shanghai": {
-      "name": "Upper House Shanghai",
-      "nuitee_hotel_id": "lp655b9868"
+      "name": "Upper House Shanghai"
     },
     "the-temple-house-chengdu": {
       "name": "Upper House Chengdu"
     },
     "intercontinental-hayman-island": {
-      "name": "InterContinental Hayman Great Barrier Reef",
-      "nuitee_hotel_id": "lp6c80b"
+      "name": "InterContinental Hayman Great Barrier Reef"
     },
     "calcot-manor": {
       "name": "Calcot Manor & Spa"
@@ -209,8 +205,7 @@
     },
     "raffles-maldives-meradhoo": {
       "name": "The Halcyon Private Isles Maldives, Autograph Collection",
-      "brand": "Autograph Collection",
-      "nuitee_hotel_id": "lp59aa5"
+      "brand": "Autograph Collection"
     },
     "alila-yangshuo": {
       "name": "Yangshuo Sugar House",
@@ -227,8 +222,7 @@
       "name": "Nyungwe Tea Forest Resort"
     },
     "kimpton-era-midtown-new-york": {
-      "name": "Kimpton Era Midtown New York",
-      "nuitee_hotel_id": "lp65892602"
+      "name": "Kimpton Era Midtown New York"
     },
     "the-ritz-carlton-naples": {
       "nuitee_hotel_id": null
@@ -240,8 +234,7 @@
       "nuitee_hotel_id": null
     },
     "element-by-westin-ubud": {
-      "name": "Element by Marriott Bali Ubud",
-      "nuitee_hotel_id": "lpd71b6"
+      "name": "Element by Marriott Bali Ubud"
     },
     "the-royal-madikwe-luxury-safari-villas": {
       "name": "The Royal Madikwe Luxury Safari Lodge"
@@ -267,222 +260,6 @@
     },
     "airelles-palladio-venezia": {
       "name": "Airelles Palladio, Venice"
-    },
-    "rayavadee-krabi": {
-      "nuitee_hotel_id": "lp23236"
-    },
-    "the-pod-singapore": {
-      "nuitee_hotel_id": "lp6f937"
-    },
-    "finca-la-donaira": {
-      "nuitee_hotel_id": "lp656ae325"
-    },
-    "palladium-hotel-mykonos": {
-      "nuitee_hotel_id": "lp23361"
-    },
-    "abbots-grange-manor-house": {
-      "nuitee_hotel_id": "lp835b0"
-    },
-    "riad-tarabel": {
-      "nuitee_hotel_id": "lp6554db5f"
-    },
-    "sofitel-legend-peoples-grand-hotel-xi-an": {
-      "nuitee_hotel_id": "lp65747fab"
-    },
-    "the-burman-hotel": {
-      "nuitee_hotel_id": "lp65864121"
-    },
-    "tsinandali-estate-a-radisson-collection-hotel": {
-      "nuitee_hotel_id": "lp1b4378"
-    },
-    "como-laucala-island-fiji": {
-      "nuitee_hotel_id": "lp65892388"
-    },
-    "corinthia-rome": {
-      "nuitee_hotel_id": "lp655744f2"
-    },
-    "hotel-twentyseven-amsterdam": {
-      "nuitee_hotel_id": "lp81e05"
-    },
-    "maia-resort-quy-nhon": {
-      "nuitee_hotel_id": "lp6556570e"
-    },
-    "maison-soclo": {
-      "nuitee_hotel_id": "lp65883d79"
-    },
-    "mykonos-blanc-hotel": {
-      "nuitee_hotel_id": "lp6fb43"
-    },
-    "palazzo-portinari-salviati-residenza-depoca": {
-      "nuitee_hotel_id": "lp4060f"
-    },
-    "cleveland-s-fidelity-hotel": {
-      "nuitee_hotel_id": "lp65830482"
-    },
-    "corinthia-grand-hotel-du-boulevard-bucharest": {
-      "nuitee_hotel_id": "lp19ed8"
-    },
-    "esperanza-lake-resort": {
-      "nuitee_hotel_id": "lp5c909"
-    },
-    "hotel-icon-hong-kong": {
-      "nuitee_hotel_id": "lp1fa6b"
-    },
-    "hotel-d-angleterre-geneva": {
-      "nuitee_hotel_id": "lp70df5"
-    },
-    "origins-floral-lodge": {
-      "nuitee_hotel_id": "lpcbaf7"
-    },
-    "teranka-formentera": {
-      "nuitee_hotel_id": "lp6558385d"
-    },
-    "tivoli-kopke-porto-gaia": {
-      "nuitee_hotel_id": "lp65717eda"
-    },
-    "villa-la-coste": {
-      "nuitee_hotel_id": "lp657b0f18"
-    },
-    "andbeyond-mnemba-island": {
-      "nuitee_hotel_id": "lp6575047e"
-    },
-    "atrio-caceres": {
-      "nuitee_hotel_id": "lp5dfbe"
-    },
-    "bulgari-hotel-paris": {
-      "nuitee_hotel_id": "lp65577b6f"
-    },
-    "grand-resort-bad-ragaz": {
-      "nuitee_hotel_id": "lp326b92"
-    },
-    "les-lumieres-versailles": {
-      "nuitee_hotel_id": "lp31d8b"
-    },
-    "londoner-court": {
-      "nuitee_hotel_id": "lp655b5867"
-    },
-    "purs-luxury-boutique-hotel-and-restaurant": {
-      "nuitee_hotel_id": "lp1f2f9b"
-    },
-    "rocco-forte-charles-hotel": {
-      "nuitee_hotel_id": "lp3e5ed"
-    },
-    "sport-hotel-hermitage-spa": {
-      "nuitee_hotel_id": "lpb7c59"
-    },
-    "the-wilder-townhouse": {
-      "nuitee_hotel_id": "lpd45f1"
-    },
-    "aman-villas-at-nusa-dua": {
-      "nuitee_hotel_id": "lp5613e"
-    },
-    "arev-st-tropez": {
-      "nuitee_hotel_id": "lp656aa712"
-    },
-    "boutiquehotel-t-fraeyhuis": {
-      "nuitee_hotel_id": "lp23661e"
-    },
-    "four-seasons-hotel-osaka": {
-      "nuitee_hotel_id": "lpb96ff"
-    },
-    "hotel-lou-pinet-saint-tropez": {
-      "nuitee_hotel_id": "lp2307d"
-    },
-    "imperial-hotel-kyoto": {
-      "nuitee_hotel_id": "lpa734e"
-    },
-    "intercontinental-sofia": {
-      "nuitee_hotel_id": "lp2f111"
-    },
-    "kimpton-grand-roatan-resort-spa": {
-      "nuitee_hotel_id": "lp656db0fb"
-    },
-    "kurland-estate": {
-      "nuitee_hotel_id": "lp3d3cc"
-    },
-    "mollie-aspen": {
-      "nuitee_hotel_id": "lp225527"
-    },
-    "strandhaus-spreewald": {
-      "nuitee_hotel_id": "lpa6a59"
-    },
-    "anantara-sir-bani-yas-island-al-sahel-villa-resort": {
-      "nuitee_hotel_id": "lp69106"
-    },
-    "backstage-hotel-vernissage": {
-      "nuitee_hotel_id": "lp5e636"
-    },
-    "conservatorium-hotel": {
-      "nuitee_hotel_id": "lp5feb0"
-    },
-    "courtyard-chiang-mai": {
-      "nuitee_hotel_id": "lp5bd55"
-    },
-    "hotel-chalet-aurelio": {
-      "nuitee_hotel_id": "lp5f72b"
-    },
-    "hotel-le-toiny": {
-      "nuitee_hotel_id": "lp71b54"
-    },
-    "hotel-and-spa-du-castellet": {
-      "nuitee_hotel_id": "lp320f4"
-    },
-    "intercontinental-osaka": {
-      "nuitee_hotel_id": "lp68d3f"
-    },
-    "kofuyuden-beniya": {
-      "nuitee_hotel_id": "lp658500f9"
-    },
-    "park-hyatt-kuala-lumpur": {
-      "nuitee_hotel_id": "lp65865946"
-    },
-    "the-grandtully-hotel-by-ballintaggart": {
-      "nuitee_hotel_id": "lp657f5848"
-    },
-    "sela-chiangmai": {
-      "nuitee_hotel_id": "lp655b4a7d"
-    },
-    "the-feathers-hotel-at-woodstock": {
-      "nuitee_hotel_id": "lpa74ee"
-    },
-    "the-swan-southwold": {
-      "nuitee_hotel_id": "lp972ac"
-    },
-    "aman-sveti-stefan": {
-      "nuitee_hotel_id": "lp20e6dc"
-    },
-    "asaba-ryokan-izu": {
-      "nuitee_hotel_id": "lpb72c9"
-    },
-    "landhaus-severin-s-morsum-kliff": {
-      "nuitee_hotel_id": "lpa9fa4"
-    },
-    "soho-house-barcelona": {
-      "nuitee_hotel_id": "lp5403c"
-    },
-    "the-fitzwilliam-hotel-dublin": {
-      "nuitee_hotel_id": "lp23824"
-    },
-    "the-celestine-new-orleans": {
-      "nuitee_hotel_id": "lp1c186"
-    },
-    "soho-house-nashville": {
-      "nuitee_hotel_id": "lp6558380b"
-    },
-    "the-harper-langham": {
-      "nuitee_hotel_id": "lp657eca29"
-    },
-    "la-reserve-knokke-heist": {
-      "nuitee_hotel_id": "lp655e3e68"
-    },
-    "the-cavendish-hotel-at-baslow": {
-      "nuitee_hotel_id": "lp3ed3e"
-    },
-    "fairmont-austin-gold-experience": {
-      "nuitee_hotel_id": "lpa8006"
-    },
-    "grand-luxxe-residence-club-beach": {
-      "nuitee_hotel_id": "lp657337d6"
     }
   },
   "property_facts": {

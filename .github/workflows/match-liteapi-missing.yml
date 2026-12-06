@@ -2,6 +2,14 @@ name: Link hotels missing a LiteAPI id (free)
 
 on:
   workflow_dispatch:
+    inputs:
+      apply:
+        description: "Write the links (otherwise only list them)"
+        type: boolean
+        default: false
+      deny:
+        description: "Hotel ids never to link (comma-separated)"
+        default: ""
 
 permissions:
   contents: write
@@ -23,8 +31,10 @@ jobs:
       - name: Match with LiteAPI's free /data/hotels search
         env:
           NUITEE_API_KEY: ${{ secrets.NUITEE_API_KEY }}
+          DENY: ${{ inputs.deny }}
         run: python3 scripts/match_liteapi_missing.py
       - name: Commit links
+        if: ${{ inputs.apply }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
