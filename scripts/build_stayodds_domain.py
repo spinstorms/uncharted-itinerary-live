@@ -601,6 +601,38 @@ def main() -> None:
             f'<meta name="robots" content="noindex"></head><body><p>This hotel has closed ({why}).</p>'
             f'<a href="{url}">See all StayOdds hotels</a></body></html>\n',
             encoding="utf-8")
+    # renamed hotels get a page address that matches the new name (property-corrections.json "page_slug": {id: slug}):
+    # the page moves to /stayodds/<slug>/ and the old address, plus /hotels/<id>/ and /hotels/<slug>/, forward to it.
+    # GitHub Pages can't send a real 301, so these are instant meta-refresh pages with a canonical link (Google treats
+    # them as permanent redirects). Oliver, 6 Dec 2026: The Halcyon (ex Raffles Maldives Meradhoo).
+    try:
+        page_slugs = json.loads((ROOT / "data" / "property-corrections.json").read_text(encoding="utf-8")).get("page_slug") or {}
+    except Exception:
+        page_slugs = {}
+
+    def _forward(d: Path, url: str) -> None:
+        d.mkdir(parents=True, exist_ok=True)
+        (d / "index.html").write_text(
+            f'<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Moved</title>'
+            f'<link rel="canonical" href="{url}"><meta http-equiv="refresh" content="0; url={url}">'
+            f'<meta name="robots" content="noindex"></head><body><a href="{url}">This page has moved here</a></body></html>\n',
+            encoding="utf-8")
+
+    for pid, pslug in page_slugs.items():
+        src = DIST / "stayodds" / pid
+        if not (src / "index.html").exists() or not pslug or pslug == pid:
+            continue
+        dst = DIST / "stayodds" / pslug
+        if dst.exists():
+            shutil.rmtree(dst)
+        shutil.copytree(src, dst)
+        for f in dst.rglob("*.html"):
+            f.write_text(f.read_text(encoding="utf-8").replace(f"/stayodds/{pid}/", f"/stayodds/{pslug}/"), encoding="utf-8")
+        new_url = f"{STAYODDS_URL}/stayodds/{pslug}/"
+        shutil.rmtree(src)
+        _forward(src, new_url)
+        _forward(DIST / "hotels" / pid, new_url)
+        _forward(DIST / "hotels" / pslug, new_url)
     for lp in list_paths:
         lfile = DIST / lp.strip("/") / "index.html"
         lfile.write_text(rewrite_html_for_stayodds(lfile.read_text(encoding="utf-8"), "destination"), encoding="utf-8")
@@ -620,7 +652,7 @@ def main() -> None:
         urls.append((f"{STAYODDS_URL}/destinations/{dslug}/", "0.9", "weekly"))
     for h in hotels:
         prio = "0.9" if h.get("tier") == "first_hand_verified" else "0.8"
-        urls.append((f"{STAYODDS_URL}/stayodds/{h['id']}/", prio, "weekly"))
+        urls.append((f"{STAYODDS_URL}/stayodds/{page_slugs.get(h['id'], h['id'])}/", prio, "weekly"))
 
     sm_lines = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     for loc, prio, freq in urls:

@@ -35,6 +35,14 @@ def main() -> int:
                 print(f"  {table} {pid}: {', '.join(body)}")
             except Exception as e:  # noqa: BLE001
                 print(f"  {table} {pid}: failed ({e})")
+    # rows to add or replace in any table: {"table", "on_conflict": "col,col", "row": {...}}
+    for u in cfg.get("upsert") or []:
+        try:
+            sb("POST", f"/rest/v1/{u['table']}?on_conflict={u['on_conflict']}", [u["row"]],
+               {"Prefer": "resolution=merge-duplicates,return=minimal"})
+            print(f"  upserted {u['table']}: {u['row'].get('property_id', '')}")
+        except Exception as e:  # noqa: BLE001
+            print(f"  upsert {u['table']}: failed ({e})")
     for row in cfg.get("delete") or []:
         q = "&".join(f"{k}=eq.{urllib.parse.quote(str(v))}" for k, v in row.items() if k != "table")
         try:

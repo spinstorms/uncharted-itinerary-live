@@ -207,7 +207,9 @@
     },
     "raffles-maldives-meradhoo": {
       "name": "The Halcyon Private Isles Maldives, Autograph Collection",
-      "brand": "Autograph Collection"
+      "brand": "Autograph Collection",
+      "hero_image_url": "https://cache.marriott.com/is/image/marriotts7prod/ak-mlehp-aerial-35718:Wide-Hor?wid=1920&fit=constrain",
+      "image_license_source": "hotel_official_site"
     },
     "alila-yangshuo": {
       "name": "Yangshuo Sugar House",
@@ -221,7 +223,8 @@
       "name": "Etéreo, Auberge Collection"
     },
     "one-and-only-nyungwe-house": {
-      "name": "Nyungwe Tea Forest Resort"
+      "name": "Nyungwe Tea Forest Resort",
+      "brand": "Independent"
     },
     "kimpton-era-midtown-new-york": {
       "name": "Kimpton Era Midtown New York",
@@ -864,6 +867,11 @@
       "status_source_url": "https://larevuedeshotels.com/en/lindner-hotel-vienna-belvedere-become-austria-first-pullman-2028",
       "status_source_note": "La Revue des Hôtels (Sept 2026); lindnerhotels.com farewell notice",
       "status_verified_at": "2026-12-06T19:20:00+00:00"
+    },
+    "raffles-maldives-meradhoo": {
+      "standout": "Two private islands in the far south of the Maldives with 38 beach and overwater villas, each with its own pool, plus house reefs, an equator swim and a spa over the lagoon.",
+      "watch_out": "Very remote: about 90 minutes by seaplane from Malé. It became The Halcyon (Marriott's Autograph Collection) on 1 November 2025, so older reviews and videos describe the Raffles years and are not used here.",
+      "source_note": "Marriott hotel page MLEHP and Autograph Collection opening release (Nov 2025)"
     }
   },
   "first_hand_reviews": {
@@ -971,6 +979,18 @@
       "table": "youtube_reviews",
       "property_id": "rock-house-turks-caicos",
       "source_url": "https://www.youtube.com/watch?v=TVkRJBZ_qj4"
+    },
+    {
+      "table": "youtube_reviews",
+      "property_id": "raffles-maldives-meradhoo"
+    },
+    {
+      "table": "editorial_ratings",
+      "property_id": "raffles-maldives-meradhoo"
+    },
+    {
+      "table": "official_awards",
+      "property_id": "raffles-maldives-meradhoo"
     }
   ],
   "renamed_sources": {
@@ -998,11 +1018,30 @@
     "klaserie-drift-safari-camps": "Umbrella entry for several camps (Oliver, 6 Dec 2026)",
     "grand-luxxe-residence-club-beach": "No listing for this exact Grand Luxxe location (Oliver, 6 Dec 2026)",
     "kwandwe-private-game-reserve": "Umbrella entry for the reserve; listings are for single lodges (Oliver, 6 Dec 2026)",
-    "four-seasons-yacht-i": "Too few reviews for an average yet (Oliver, 6 Dec 2026)"
+    "four-seasons-yacht-i": "Too few reviews for an average yet (Oliver, 6 Dec 2026)",
+    "raffles-maldives-meradhoo": "Rebranded from Raffles to The Halcyon (Autograph Collection) on 1 Nov 2025; the Tripadvisor and Google listings still carry the Raffles and Jumeirah years' reviews (Oliver, 6 Dec 2026 rule: no carry-over after a rebrand)"
   },
   "skip_sources": {
     "palazzo-fiuggi": {
       "tripadvisor": "Listing d233363 is the old Grand Hotel Palazzo della Fonte page; old and new reviews mixed (Oliver, 6 Dec 2026)"
     }
+  },
+  "upsert": [
+    {
+      "table": "booking_links",
+      "on_conflict": "property_id,channel_type,partner_name",
+      "row": {
+        "property_id": "raffles-maldives-meradhoo",
+        "channel_type": "ota_affiliate",
+        "partner_name": "Booking.com",
+        "url": "https://www.booking.com/searchresults.html?ss=The+Halcyon+Private+Isles+Maldives",
+        "mobile_allowed": false,
+        "perks_summary": "",
+        "priority": 1
+      }
+    }
+  ],
+  "page_slug": {
+    "raffles-maldives-meradhoo": "the-halcyon-private-isles-maldives"
   }
 }
