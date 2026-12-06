@@ -390,6 +390,27 @@ def sync_price_snapshots(props: list[dict[str, Any]], nuitee_key: str) -> None:
                 for k, v in f.result().items():
                     nid_rates.setdefault(k, v)
 
+    # Summer-only hotels (Greek islands, the Med, Alpine summer lodges) have no rooms in winter: try next
+    # summer's dates for anything still unpriced, so they get a price before they reopen
+    misses = [nid for nid in unique_nids if nid not in nid_rates]
+    summer_from: dict[str, str] = {}
+    if misses:
+        yr = date.today().year + (1 if date.today().month >= 8 else 0)
+        for ci_s in (f"{yr}-06-20", f"{yr}-07-25", f"{yr}-09-10"):
+            todo = [n for n in misses if n not in nid_rates]
+            if not todo:
+                break
+            co_s = (date.fromisoformat(ci_s) + timedelta(days=2)).isoformat()
+            print(f"Trying {len(todo)} unpriced hotels on summer dates ({ci_s} -> {co_s})...")
+            sb = [todo[i : i + 35] for i in range(0, len(todo), 35)]
+            with concurrent.futures.ThreadPoolExecutor(max_workers=2) as ex:
+                futs = [ex.submit(fetch_liteapi_batch, b, ci_s, co_s, nuitee_key) for b in sb]
+                for f in concurrent.futures.as_completed(futs):
+                    for k, v in f.result().items():
+                        if k not in nid_rates:
+                            nid_rates[k] = v
+                            summer_from[k] = ci_s
+
     now_iso = datetime.now(timezone.utc).isoformat()
     snapshots: dict[str, dict[str, Any]] = {}
     for nid, rate_gbp in nid_rates.items():
@@ -398,8 +419,9 @@ def sync_price_snapshots(props: list[dict[str, Any]], nuitee_key: str) -> None:
                 "nightlyGbp": rate_gbp,
                 "label": f"From £{rate_gbp:,}/nt",
                 "currency": "GBP",
-                "source": "LiteAPI indicative price (middle of the sample dates with a room)",
-                "sampleCheckin": ci,
+                "source": ("LiteAPI indicative price, summer dates (closed or full on the winter dates)" if nid in summer_from
+                           else "LiteAPI indicative price (middle of the sample dates with a room)"),
+                "sampleCheckin": summer_from.get(nid, ci),
                 "checkedAt": now_iso[:10],
             }
 

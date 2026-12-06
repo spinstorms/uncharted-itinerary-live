@@ -1,0 +1,25 @@
+# Who is working on what (read this first, every session)
+
+Several Claude sessions work on StayOdds at the same time (cloud chats, Claude Code). To stop them overwriting each other:
+
+1. **Before you start:** `git pull --rebase`, read this file, then add a line under "Now" (your session, the time, what you are doing,
+   and the files or data you will change). Commit and push that line straight away, before any other work.
+2. **Don't touch what another line claims.** If you need it, write under "Requests" and work on something else meanwhile.
+3. **Small commits, pull before every push** (`git pull --rebase origin main`). Never force-push. If a rebase conflicts in a file
+   someone else claimed, keep their version and redo your change on top.
+4. **Supabase:** nobody sends anything while `data/supabase-hold.json` says hold. Writes queue in `data/supabase-queue/`.
+   Only Oliver's explicit go-ahead sends them, in one run of flush-supabase-queue.yml, by one session (claim it here first).
+5. **When you finish:** move your line to "Done today" with one sentence on the result, and add the details to PROJECT_HANDOFF.md.
+6. Lines older than 12 hours with no commit from that session can be treated as finished.
+
+## Now
+- 2026-12-06 17:40 · cloud chat "insights/prices" · prices: `scripts/normalize_regions_and_prices.py`, `data/price-snapshots.json`,
+  LiteAPI links in `data/property-corrections.json` (`nuitee_hotel_id` only), `scripts/match_liteapi_missing.py`, Booking.com price
+  checks for hotels LiteAPI doesn't list (`data/booking-prices.json`, new).
+
+## Requests
+
+## Done today (6 Dec)
+- cloud chat "insights/prices": insights brand logos + priced counts; website guest-ratings design E; press band; guide nav;
+  "Get the app" header pill and footer links on every page; Northern Lights / Christmas markets / Winter sun collections;
+  Supabase queue sent (368 of 369; the failed batch re-queued row by row, its redacted Google Maps link fixed).
