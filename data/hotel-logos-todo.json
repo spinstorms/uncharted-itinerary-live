@@ -946,6 +946,170 @@
    "name": "La Dimora Hôtel & SPA",
    "site": "https://www.ladimora.fr/",
    "why": "site https://www.ladimora.fr/: <urlopen error timed out>"
+  },
+  "la-residence-phou-vao-luang-prabang": {
+   "name": "La Résidence Phou Vao, Luang Prabang",
+   "why": "no official site found in search"
+  },
+  "le-blanc-spa-resort-cancun-all-inclusive-adults-only": {
+   "name": "Le Blanc Spa Resort Cancun All Inclusive Adults Only",
+   "site": "https://cancun.leblancsparesorts.com/",
+   "why": "site https://cancun.leblancsparesorts.com/: <urlopen error _ssl.c:994: The handshake operation timed out>"
+  },
+  "le-bora-bora": {
+   "name": "Le Bora Bora",
+   "site": "https://www.leborabora.com/",
+   "why": "no logo on the site"
+  },
+  "le-jardin-des-douars": {
+   "name": "Le Jardin des Douars",
+   "site": "https://jardindesdouars.com/",
+   "why": "no logo on the site"
+  },
+  "le-royal-meridien-beach-resort-spa": {
+   "name": "Le Royal Meridien Beach Resort & Spa",
+   "why": "no official site found in search"
+  },
+  "le-tahaa-pearl-resorts": {
+   "name": "Le Taha’a Pearl Resorts",
+   "site": "https://www.letahaa.com/",
+   "why": "no logo on the site"
+  },
+  "lefay-resort-and-spa-dolomiti": {
+   "name": "Lefay Resort & Spa Dolomiti",
+   "site": "https://dolomiti.lefayresorts.com/",
+   "why": "site https://dolomiti.lefayresorts.com/: <urlopen error timed out>"
+  },
+  "les-regalia": {
+   "name": "Les Regalia",
+   "site": "https://www.lesregalia.com/",
+   "why": "no logo on the site"
+  },
+  "mahali-mzuri": {
+   "name": "Mahali Mzuri",
+   "site": "https://olaremotorogiconservancy.com/",
+   "why": "site https://olaremotorogiconservancy.com/: <urlopen error timed out>"
+  },
+  "mercer-sevilla": {
+   "name": "Mercer Sevilla",
+   "site": "https://www.mercersevilla.com/",
+   "why": "image did not look like a logo (https://www.mercersevilla.com/imagenes/logo.svg)"
+  },
+  "mirlo-barcelona": {
+   "name": "Mirlo Barcelona",
+   "site": "https://mirlobarcelona.com/",
+   "why": "no logo on the site"
+  },
+  "monte-mulini-adults-exclusive-hotel-by-maistra-collection": {
+   "name": "Monte Mulini Adults Exclusive Hotel by Maistra Collection",
+   "site": "https://www.maistra.com/",
+   "why": "no logo on the site"
+  },
+  "only-you-boutique-hotel-madrid": {
+   "name": "Only YOU Boutique Hotel Madrid",
+   "why": "no official site found in search"
+  },
+  "platan-manor": {
+   "name": "Platán Manor",
+   "site": "https://platantata.hu/en/platan-tata/",
+   "why": "site https://platantata.hu/en/platan-tata/: <urlopen error _ssl.c:994: The handshake operation timed out>"
+  },
+  "punta-tragara": {
+   "name": "Punta Tragara",
+   "site": "https://hotel-punta-tragara.caprihotelsitaly.net/",
+   "why": "site https://hotel-punta-tragara.caprihotelsitaly.net/: HTTP Error 429: Too Many Requests"
+  },
+  "round-hill-jamaica": {
+   "name": "Round Hill Hotel and Villas",
+   "site": "https://www.roundhill.com/",
+   "why": "no logo on the site"
+  },
+  "saint-james-paris": {
+   "name": "Saint James Paris",
+   "site": "https://www.saint-james-paris.com/",
+   "why": "no logo on the site"
+  },
+  "santa-caterina": {
+   "name": "Santa Caterina",
+   "site": "https://www.hotelsantacaterina.it/",
+   "why": "site https://www.hotelsantacaterina.it/: <urlopen error timed out>"
+  },
+  "seda-club-hotel": {
+   "name": "Seda Club Hotel",
+   "site": "https://seda-club.hotelgranada.org/",
+   "why": "no logo on the site"
+  },
+  "silk-path-grand-sapa-resort-spa": {
+   "name": "Silk Path Grand Sapa Resort & Spa",
+   "why": "no official site found in search"
+  },
+  "taj-51-buckingham-gate-suites-and-residences": {
+   "name": "Taj 51 Buckingham Gate Suites and Residences",
+   "site": "https://www.taj51buckinghamgate.co.uk/",
+   "why": "site https://www.taj51buckinghamgate.co.uk/: <urlopen error _ssl.c:994: The handshake operation timed out>"
+  },
+  "the-anam-cam-ranh": {
+   "name": "The Anam Cam Ranh",
+   "why": "no official site found in search"
+  },
+  "the-aoyama-grand-hotel": {
+   "name": "The Aoyama Grand Hotel",
+   "site": "https://aoyamagrand.com/",
+   "why": "site https://aoyamagrand.com/: HTTP Error 429: Too Many Requests"
+  },
+  "the-lanesborough": {
+   "name": "The Lanesborough",
+   "why": "no official site found in search"
+  },
+  "the-soho-hotel-firmdale-hotels": {
+   "name": "The Soho Hotel, Firmdale Hotels",
+   "why": "no official site found in search"
+  },
+  "the-yeatman": {
+   "name": "The Yeatman",
+   "site": "https://www.the-yeatman-hotel.com/",
+   "why": "site https://www.the-yeatman-hotel.com/: <urlopen error timed out>"
+  },
+  "the-yihe-mansions": {
+   "name": "The Yihe Mansions",
+   "why": "no official site found in search"
+  },
+  "villa-gallici": {
+   "name": "Villa Gallici",
+   "site": "https://www.villagallici.com/",
+   "why": "image did not look like a logo (https://www.villagallici.com/_ipx/f_webp&q_50&fit_outside&blur_3&s_10x10/cdn/d16)"
+  },
+  "warren-street-hotel": {
+   "name": "Warren Street Hotel",
+   "why": "no official site found in search"
+  },
+  "welcomhotel-by-itc-hotels-pine-n-peak-pahalgam-premium-resort-overlook": {
+   "name": "Welcomhotel By ITC Hotels, Pine N Peak, Pahalgam - Premium Resort Overlooking Lidder River And Snow Topped Mountains",
+   "why": "no official site found in search"
+  },
+  "137-pillars-suites-bangkok": {
+   "name": "137 Pillars Suites Bangkok",
+   "site": "https://137pillarssuites.bangkokshotel.com/",
+   "why": "no logo on the site"
+  },
+  "a-quinta-da-auga": {
+   "name": "A Quinta da Auga",
+   "site": "https://www.aquintadaauga.com/",
+   "why": "site https://www.aquintadaauga.com/: <urlopen error timed out>"
+  },
+  "almanac-x-alcron-prague": {
+   "name": "Almanac X Alcron Prague",
+   "why": "no official site found in search"
+  },
+  "areias-do-seixo": {
+   "name": "Areias do Seixo",
+   "site": "https://www.areiasdoseixo.com/",
+   "why": "no logo on the site"
+  },
+  "astoriya": {
+   "name": "Astoriya",
+   "site": "https://astoriyahotel.ru/",
+   "why": "no logo on the site"
   }
  }
 }
