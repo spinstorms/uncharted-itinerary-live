@@ -4586,7 +4586,8 @@
    "lat": 4.669365,
    "lng": -74.050161,
    "property_id": "w-bogota",
-   "action": "add_rating"
+   "action": "add_rating",
+   "pin_note": "Map pin is wrong; W Bogota is at Av. Carrera 9 #115-30, Usaquén (marriott.com), 4.6932,-74.0345"
   },
   {
    "name": "Waldorf Astoria Bangkok",
@@ -5411,7 +5412,8 @@
    "lat": 8.0588,
    "lng": 98.9155,
    "property_id": "phulay-bay-krabi",
-   "action": "already_listed"
+   "action": "already_listed",
+   "pin_note": "Map pin is wrong (inland); hotel is on the coast at Nong Thalay, 8.0849,98.7457 (Google Maps / ritzcarlton.com)"
   },
   {
    "name": "Pullman Phu Quoc Beach Resort",

@@ -402,6 +402,11 @@
     },
     "the-cavendish-hotel-at-baslow": {
       "nuitee_hotel_id": "lp3ed3e"
+    },
+    "w-bogota": {
+      "lat": 4.6932355,
+      "lng": -74.0345406,
+      "city": "Bogota"
     }
   },
   "property_facts": {
