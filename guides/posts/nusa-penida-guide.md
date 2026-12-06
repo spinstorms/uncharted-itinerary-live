@@ -7,9 +7,9 @@ youtube_video_id: "-YVVwwlUTTs"
 published_date: "2026-12-02"
 updated_date: "2026-12-02"
 places:
-  - "Kelingking Beach & cliff | -8.7505 | 115.4717"
-  - "Diamond Beach | -8.7803 | 115.6199"
-  - "The treehouse (Rumah Pohon) | -8.7752 | 115.6224"
+  - "Kelingking Beach & cliff | -8.7513 | 115.4731"
+  - "Diamond Beach | -8.7761 | 115.6186"
+  - "The treehouse (Rumah Pohon) | -8.7735 | 115.6225"
   - "The Sebali Resort (where we stayed) | -8.67745 | 115.53035"
 ---
 

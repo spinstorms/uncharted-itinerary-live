@@ -33,14 +33,14 @@ cons:
 places:
   - "Aluka Bingin (where we stayed) | -8.8129619 | 115.1131471"
   - "Artisan (across the road) | -8.8126 | 115.1136"
-  - "Bambu | -8.8104 | 115.1137"
+  - "Bambu | -8.8116 | 115.1141"
   - "Dang! cookies | -8.8111 | 115.1126"
-  - "Arabica | -8.8099 | 115.1142"
+  - "Arabica | -8.8145 | 115.1133"
   - "Bingin Beach | -8.8057 | 115.1131"
-  - "Single Fin (Uluwatu) | -8.815 | 115.0871"
-  - "Klive Beach Club | -8.8467 | 115.1938"
-  - "Sundays Beach Club | -8.8479 | 115.1922"
-  - "Karma Beach | -8.8508 | 115.1996"
+  - "Single Fin (Uluwatu) | -8.8150 | 115.0889"
+  - "Klive Beach Club | -8.8466 | 115.1518"
+  - "Sundays Beach Club | -8.8475 | 115.1515"
+  - "Karma Beach | -8.8478 | 115.1530"
 ---
 
 ## Quick Verdict

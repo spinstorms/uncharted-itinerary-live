@@ -146,7 +146,7 @@
       <script>
       addEventListener("load", function () {
         if (!window.L) return;
-        var p = [[-8.7505, 115.4717, "Kelingking Beach & cliff"], [-8.7803, 115.6199, "Diamond Beach"], [-8.7752, 115.6224, "The treehouse (Rumah Pohon)"], [-8.67745, 115.53035, "The Sebali Resort (where we stayed)"]];
+        var p = [[-8.7513, 115.4731, "Kelingking Beach & cliff"], [-8.7761, 115.6186, "Diamond Beach"], [-8.7735, 115.6225, "The treehouse (Rumah Pohon)"], [-8.67745, 115.53035, "The Sebali Resort (where we stayed)"]];
         var m = L.map("pmap-nusa-penida-guide", { scrollWheelZoom: false });
         L.tileLayer("https://basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png?key=cb1_5db3_1_c3957b21042bb79553569521".replace("{z}", "{z}"), { maxZoom: 16 }).addTo(m);
         p.forEach(function (q, i) {
