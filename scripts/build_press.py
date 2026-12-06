@@ -11,7 +11,8 @@ from typing import Any
 from build_award_lists import PAGE_CSS, _shell
 
 SITE = "https://stayodds.com"
-RAW = "https://raw.githubusercontent.com/spinstorms/stayscore-app/510e6ad7d23e12259ccbea871bc9d49f5829f0db/promo-artwork"
+RAW = "https://raw.githubusercontent.com/spinstorms/stayscore-app/fc4079e18ccbd0fd290c451edb8ad26e71778c1b/promo-artwork"
+TREE = "https://github.com/spinstorms/stayscore-app/tree/fc4079e18ccbd0fd290c451edb8ad26e71778c1b/promo-artwork"
 APP_STORE = "https://apps.apple.com/app/id6839838086"
 YOUTUBE = "https://www.youtube.com/@TheUnchartedItinerary"
 EMAIL = "hello@uncharteditinerary.com"
@@ -34,10 +35,13 @@ CSS = """
 .pk-feat div{background:#fff;border:1px solid #EADBCD;border-radius:16px;padding:14px 16px}
 .pk-feat strong{display:block;font-size:16px;margin-bottom:4px}
 .pk-feat p{margin:0;font-size:14.5px;color:#4a443c;line-height:1.5}
-.pk-shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
-.pk-shots figure{margin:0;border-radius:16px;overflow:hidden;background:#1f1a16}
-.pk-shots img{display:block;width:100%;height:auto}
-.pk-shots figcaption{padding:9px 12px;font-size:13.5px;color:#f4ede3;font-weight:600}
+.pk-shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+.pk-shots figure{margin:0;border-radius:18px;background:linear-gradient(180deg,#FFF4EC,#FBDCC4);display:flex;flex-direction:column;justify-content:space-between;padding:18px 16px 12px}
+.pk-shots img{display:block;width:auto;max-width:100%;max-height:340px;height:auto;margin:0 auto}
+.pk-shots figcaption{padding:12px 2px 0;font-size:13.5px;color:#3a2e25;font-weight:700;text-align:center}
+.pk-store{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 0 12px}
+.pk-store img{flex:none;height:440px;width:auto;border-radius:18px;scroll-snap-align:start;box-shadow:0 8px 24px rgba(0,0,0,.10)}
+@media(max-width:600px){.pk-store img{height:380px}}
 .pk-dl{display:flex;flex-wrap:wrap;gap:10px}
 .pk-dl a{display:inline-flex;align-items:center;gap:6px;padding:10px 16px;border-radius:999px;border:1px solid #E8501A;color:#E8501A;font-weight:800;text-decoration:none;font-size:14px}
 .pk-dl a.solid{background:#E8501A;color:#fff}
@@ -58,22 +62,19 @@ FEATURES = [
     ("Made by travellers", "From The Uncharted Itinerary, the luxury hotel YouTube channel: our own hotel films are linked to each score, and we say where we disagree with guests."),
 ]
 
-SHOTS = [
-    ("home.webp", "Home: Score of the Day, your trip and the best odds near you"),
-    ("trip-planner.webp", "Every score explained: guests, critics, awards and our stay"),
-    ("map-awards.webp", "Nearly 4,000 luxury stays on a 3D globe, filtered by award"),
-    ("hotel-score.webp", "Trip planner: hotels, flights and transfers with live prices"),
-    ("head-to-head.webp", "Head to head: which hotel wins, and why"),
-    ("insights.webp", "Insights: how 13.9 million guest reviews rate luxury hotels"),
+SHOTS = [  # Oliver's light-mode captures (5 Dec 2026) in Apple's official device frames
+    ("ipad-home.webp", 800, "iPad: Home with the trip map, Score of the Day and top picks"),
+    ("duo-hotel-verdict.webp", 1100, "iPhone Duo: every score explained, with the verdict"),
+    ("duo-map-kyoto.webp", 1100, "iPhone Duo: the map with brand logos and scores"),
+    ("ipad-trip-globe.webp", 800, "iPad: plan the whole trip, flights included"),
+    ("duo-guest-ratings.webp", 760, "iPhone Duo: every review site, side by side"),
+    ("duo-head-to-head.webp", 1100, "iPhone Duo: head to head, with the gap in points"),
+    ("iphone-live-activity.webp", 520, "iPhone: your flight live, with the landing time and the time at home"),
+    ("iphone-widgets.webp", 520, "iPhone: Home Screen widgets with real hotel photos"),
+    ("watch-best-near-you.webp", 360, "Apple Watch: the best hotel near you on your watch face"),
 ]
 
-PHONE_SHOTS = [
-    ("phone-home.webp", "Home on iPhone"),
-    ("phone-search.webp", "Explore and search"),
-    ("phone-map.webp", "The globe"),
-    ("phone-trip.webp", "Your trip, live"),
-    ("phone-h2h.webp", "Head to head"),
-]
+PHONE_SHOTS = [f"iphone-{i:02d}.webp" for i in range(1, 8)]  # the App Store screenshots (iPhone 6.9")
 
 
 def write_press(dist: Path, hotels: list[dict[str, Any]], template: str) -> list[str]:
@@ -108,7 +109,7 @@ def write_press(dist: Path, hotels: list[dict[str, Any]], template: str) -> list
         '<main><div class="al-wrap pk-wrap"><div class="al-eyebrow">Press kit</div>'
         "<h1>StayOdds: Your Travel Sidekick</h1>"
         f'<p class="al-sub">Picking a luxury hotel shouldn\'t be a gamble. StayOdds gives every hotel one honest score, then helps you plan the whole trip around it. Free on iPhone, iPad, Mac and Apple Watch; Android coming soon, and everything also works at stayodds.com.</p>'
-        f'<div class="pk-hero"><img src="/assets/press/stayodds-press-hero.webp" width="1920" height="823" alt="StayOdds on iPhone, iPhone Duo, iPad and Apple Watch"></div>'
+        f'<div class="pk-hero"><img src="/assets/app-page/store/header.webp?v=1" width="1920" height="823" alt="StayOdds: Your Travel Sidekick. Luxury hotels, scored honestly, on iPad, iPhone and Apple Watch"></div>'
         '<div class="pk-dl" style="margin:0 0 22px">'
         f'<a class="solid" href="{APP_STORE}" target="_blank" rel="noopener">Download on the App Store</a>'
         f'<a href="mailto:{EMAIL}?subject=StayOdds%20press">Email us</a>'
@@ -120,14 +121,17 @@ def write_press(dist: Path, hotels: list[dict[str, Any]], template: str) -> list
         'to play the <b>demo flight</b> on your Lock Screen and Dynamic Island. Hide the demo there any time, or bring it back.</div>'
         "<h2>What it does</h2>"
         f'<div class="pk-feat">{"".join(f"<div><strong>{esc(t)}</strong><p>{esc(d)}</p></div>" for t, d in FEATURES)}</div>'
-        "<h2>Screenshots</h2>"
-        f'<div class="pk-shots">{"".join(f"<figure><img src=/assets/app-page/{f}?v=2 width=1400 height=985 loading=lazy alt=\"{esc(c)}\"><figcaption>{esc(c)}</figcaption></figure>" for f, c in SHOTS)}</div>'
-        f'<div class="pk-shots pk-phones" style="grid-template-columns:repeat(auto-fill,minmax(150px,1fr))">{"".join(f"<figure><img src=/assets/app-page/{f}?v=2 width=700 height=1029 loading=lazy alt=\"{esc(c)}\"><figcaption>{esc(c)}</figcaption></figure>" for f, c in PHONE_SHOTS)}</div>'
+        "<h2>App Store screenshots</h2>"
+        f'<div class="pk-store">{"".join(f"<img src=/assets/app-page/store/{f}?v=1 width=600 height=1304 loading=lazy alt=\"StayOdds App Store screenshot {i}\">" for i, f in enumerate(PHONE_SHOTS, 1))}</div>'
+        "<h2>In the app</h2>"
+        f'<div class="pk-shots">{"".join(f"<figure><img src=/assets/app-page/framed/{f}?v=1 loading=lazy alt=\"{esc(c)}\"><figcaption>{esc(c)}</figcaption></figure>" for f, w, c in SHOTS)}</div>'
         "<h2>Downloads</h2>"
         '<div class="pk-dl">'
-        f'<a href="{RAW}/final-v5/stayodds-apple-header-3840x1646.png" target="_blank" rel="noopener">Header artwork (3840×1646)</a>'
-        f'<a href="{RAW}/final-v5/stayodds-apple-universal-5244x2950.png" target="_blank" rel="noopener">Wide artwork (5244×2950)</a>'
-        f'<a href="{RAW}/final-v5/stayodds-apple-search-3840x2560.png" target="_blank" rel="noopener">3:2 artwork (3840×2560)</a>'
+        f'<a href="{RAW}/final-v8/header-3840x1646.png" target="_blank" rel="noopener">Header artwork (3840×1646)</a>'
+        f'<a href="{RAW}/final-v8/search-3840x2560.png" target="_blank" rel="noopener">3:2 artwork (3840×2560)</a>'
+        f'<a href="{TREE}/final-v8/iphone-6.9" target="_blank" rel="noopener">iPhone screenshots (full size)</a>'
+        f'<a href="{TREE}/final-v8/ipad-13" target="_blank" rel="noopener">iPad screenshots (full size)</a>'
+        f'<a href="{TREE}/final-v7/duo" target="_blank" rel="noopener">iPhone Duo screenshots (full size)</a>'
         f'<a href="{RAW}/youtube/stayodds-app-qr.png" target="_blank" rel="noopener">App QR code</a>'
         '<a href="/assets/stayodds-logo.png" target="_blank" rel="noopener">Logo (PNG)</a></div>'
         "<h2>About us</h2>"

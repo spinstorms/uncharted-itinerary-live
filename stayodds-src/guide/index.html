@@ -42,6 +42,12 @@
     .say { display: block; background: var(--soft); border-left: 4px solid var(--orange); border-radius: 10px; padding: 8px 12px; margin: 10px 0 4px; font-weight: 700; }
     .tip { background: var(--soft); border-radius: 12px; padding: 10px 12px; margin: 10px 0; font-size: 14.5px; }
     .tip b { color: var(--orange); }
+    .gshot { float: right; margin: 4px 0 12px 20px; text-align: center; }
+    .gshot img { display: block; height: auto; margin: 0 auto; }
+    .gshot.phone img { width: 190px; } .gshot.wide img { width: 360px; } .gshot.tall img { width: 250px; }
+    .gshot figcaption { font-size: 12.5px; color: var(--sub); font-weight: 700; margin-top: 6px; max-width: 360px; }
+    section::after { content: ""; display: table; clear: both; }
+    @media (max-width: 680px) { .gshot { float: none; margin: 6px auto 14px; } .gshot.wide img { width: 100%; max-width: 420px; } .gshot.phone img { width: 200px; } }
     .tag { display: inline-block; font-size: 11.5px; font-weight: 800; border-radius: 999px; padding: 2px 8px; margin-left: 4px; vertical-align: middle; }
     .ios { background: #E9EEF9; color: #23408E; }
     .and { background: #E3F4E7; color: #1E6B35; }
@@ -93,6 +99,7 @@
 
     <section id="new13">
       <h2>New in 1.3.0</h2>
+      <figure class="gshot phone ios-only"><img loading="lazy" src="/assets/app-page/framed/iphone-live-activity.webp?v=1" width="520" height="1078" alt="Your flight live: landing time, the time at home and a countdown" /><figcaption>Your flight live: landing time, the time at home and a countdown</figcaption></figure>
       <ul>
         <li class="ios-only"><b>Your trip in the Dynamic Island and on the Lock Screen.</b> A Live Activity follows your flight (landing time, the time at home and a live countdown), then counts down to check-in and shows your stay night by night. <a href="#live">How it works</a></li>
         <li class="ios-only"><b>New widgets with real photos and brand logos:</b> Trip Countdown, Hotel Score (tap ‹ › to step through your hotels), Next Flight, Near Me, Head-to-Head and Drive There. They work in StandBy and CarPlay too. <a href="#widgets">More</a></li>
@@ -122,6 +129,7 @@
 
     <section id="score">
       <h2><span class="n">1</span>The StayOdds score</h2>
+      <figure class="gshot tall"><img loading="lazy" src="/assets/app-page/framed/duo-guest-ratings.webp?v=1" width="760" height="1061" alt="Tap a score to see every review site behind it" /><figcaption>Tap a score to see every review site behind it</figcaption></figure>
       <p>Every hotel gets one percentage: the odds that you'll have a great stay. It is built from three kinds of evidence:</p>
       <ul>
         <li><b>Guests:</b> real guest ratings and how many reviews they're based on.</li>
@@ -133,6 +141,7 @@
 
     <section id="home">
       <h2><span class="n">2</span>Home and hotels near you</h2>
+      <figure class="gshot phone"><img loading="lazy" src="/assets/app-page/framed/iphone-home.webp?v=1" width="520" height="1078" alt="Home: Score of the Day, your trip and top picks" /><figcaption>Home: Score of the Day, your trip and top picks</figcaption></figure>
       <p>Home opens on <b>Top StayOdds near you</b>: the best-scoring hotels around where you are, with the score big on each card.</p>
       <ol>
         <li>The first time, allow location when asked (or tap <b>Show hotels near me</b> at the end of the welcome tour). Location is only used to find hotels near you.</li>
@@ -146,6 +155,7 @@
 
     <section id="alerts">
       <h2><span class="n">3</span>Nearby alerts</h2>
+      <figure class="gshot phone"><img loading="lazy" src="/assets/app-page/framed/iphone-near-you.webp?v=1" width="520" height="1078" alt="The best odds near you" /><figcaption>The best odds near you</figcaption></figure>
       <p>Get a notification when you're near a high-scoring hotel, for example while driving. You'll hear about each hotel at most once a week.</p>
       <ol>
         <li>On Home, tap the <b>Alerts</b> bell next to Map (or <b>Turn on</b> on the alerts card the first time).</li>
@@ -157,6 +167,7 @@
 
     <section id="hotel">
       <h2><span class="n">4</span>The StayOdds Scorecard</h2>
+      <figure class="gshot wide"><img loading="lazy" src="/assets/app-page/framed/duo-hotel-verdict.webp?v=1" width="1100" height="788" alt="The Scorecard: the score, the verdict and live prices" /><figcaption>The Scorecard: the score, the verdict and live prices</figcaption></figure>
       <p>Tap any hotel to open its StayOdds Scorecard, the hotel's own page in the app.</p>
       <ul>
         <li>The score and its breakdown (guests, critics and awards, our stay), photos, and our film if we've stayed.</li>
@@ -170,6 +181,7 @@
 
     <section id="explore">
       <h2><span class="n">5</span>Explore, shortlist and compare</h2>
+      <figure class="gshot phone"><img loading="lazy" src="/assets/app-page/framed/iphone-head-to-head.webp?v=1" width="520" height="1078" alt="Head to head: which hotel wins" /><figcaption>Head to head: which hotel wins</figcaption></figure>
       <ul>
         <li><b>Explore</b> lists every hotel ranked by score, with filters for place, brand, price and month.</li>
         <li>Saved hotels make your <b>shortlist</b>.</li>
@@ -179,6 +191,7 @@
 
     <section id="map">
       <h2><span class="n">6</span>The map</h2>
+      <figure class="gshot wide"><img loading="lazy" src="/assets/app-page/framed/duo-map-kyoto.webp?v=1" width="1100" height="788" alt="Every hotel on the map with its logo and score" /><figcaption>Every hotel on the map with its logo and score</figcaption></figure>
       <ul>
         <li>Every pin shows its score. The drawer at the bottom lists the hotels in view.</li>
         <li>Tap the <b>arrow</b> button to show your blue dot and the best hotel near you. With location on, the map opens near you.</li>
@@ -189,6 +202,7 @@
 
     <section id="trips">
       <h2><span class="n">7</span>Planning a trip</h2>
+      <figure class="gshot phone"><img loading="lazy" src="/assets/app-page/framed/iphone-trip-globe.webp?v=1" width="520" height="1078" alt="A trip with its flights on the globe" /><figcaption>A trip with its flights on the globe</figcaption></figure>
       <ol>
         <li>Open <b>Trips</b> and tap <b>+ New Trip</b> (or start from a 1-tap starter route). To switch between trips, rename one or start another, tap the trip's name at the top of the trip card (on the map view), long-press a trip's tab, or use <b>•••</b> › <b>Rename trip · All my trips · New trip</b>.</li>
         <li>Add hotels with the search bar at the top of the trip. Each one becomes a stop.</li>
@@ -277,6 +291,7 @@
 
     <section id="widgets">
       <h2><span class="n">10</span>Widgets</h2>
+      <figure class="gshot phone ios-only"><img loading="lazy" src="/assets/app-page/framed/iphone-widgets.webp?v=1" width="520" height="1078" alt="Widgets with real hotel photos and brand logos" /><figcaption>Widgets with real hotel photos and brand logos</figcaption></figure>
       <div class="ios-only">
         <h3>Add a widget <span class="tag ios">iPhone &amp; iPad</span></h3>
         <ol>
@@ -301,6 +316,7 @@
         </table>
         <p>Shortlist Watchlist and Head-to-Head also come in small and Lock Screen sizes, and every widget works in StandBy and CarPlay. On a <b>Tinted</b> or <b>Clear</b> Home Screen, hotel photos and logos keep their colours and the scores turn into outlined pills so they stay readable.</p>
         <h3 id="live">Live Activities: your trip on the Lock Screen and Dynamic Island <span class="tag ios">iPhone</span></h3>
+      <figure class="gshot phone ios-only"><img loading="lazy" src="/assets/app-page/framed/iphone-island-checkin.webp?v=1" width="520" height="1078" alt="Check-in countdown in the Dynamic Island" /><figcaption>Check-in countdown in the Dynamic Island</figcaption></figure>
         <ol>
           <li><b>Flights:</b> when a flight in your trip is coming up, StayOdds shows it in the Dynamic Island and on the Lock Screen: the airline, the route, when you land (local time and home time) and a live countdown. You can also start it from Siri, Spotlight or the Action button with <b>"Start my trip"</b>.</li>
           <li><b>Check-in:</b> after you land, it counts down to check-in at your hotel, with the hotel's logo and StayOdds %.</li>
@@ -396,6 +412,7 @@
 
     <section id="more">
       <h2><span class="n">14</span>Videos, insights, deals and holidays</h2>
+      <figure class="gshot tall"><img loading="lazy" src="/assets/app-page/framed/ipad-hotel.webp?v=1" width="760" height="1061" alt="Our films and stays linked to each hotel, on iPad" /><figcaption>Our films and stays linked to each hotel, on iPad</figcaption></figure>
       <ul>
         <li><b>YouTube</b>: our hotel films, linked to each hotel's score.</li>
         <li><b>Insights:</b> rankings by brand and destination.</li>
