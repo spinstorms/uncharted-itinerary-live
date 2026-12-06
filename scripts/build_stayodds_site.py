@@ -221,6 +221,77 @@ EXTRA_SOURCES = {k: v for k, v in _load_json("browser-extra-sources.json").items
 NO_GUEST_RATING = set((_load_json("property-corrections.json").get("no_guest_rating") or {}).keys())
 
 
+
+# Guest-rating site logos (each site's own icon via Google's favicon service, so none of our bandwidth), with a coloured
+# letter underneath that shows until the icon loads or if it can't. Same list as the app (components/HotelSections.tsx).
+_SITE_MARKS = [
+    (r"verified|nuit|licen", "\u2713", "#1F7A4D", "#FFFFFF", None),
+    (r"tripadvisor", "T", "#34E0A1", "#0B3B2A", "tripadvisor.com"),
+    (r"google", "G", "#FFFFFF", "#4285F4", "google.com"),
+    (r"booking\.com|^booking$", "B.", "#003580", "#FFFFFF", "booking.com"),
+    (r"hotels\.com", "H", "#D32F2F", "#FFFFFF", "hotels.com"),
+    (r"expedia", "E", "#FFC94D", "#1B1B3A", "expedia.com"),
+    (r"agoda", "A", "#5C2D91", "#FFFFFF", "agoda.com"),
+    (r"trip\.com", "T", "#287DFA", "#FFFFFF", "trip.com"),
+    (r"tongcheng|ly\.com", "\u540c", "#00A862", "#FFFFFF", "ly.com"),
+    (r"priceline", "P", "#0068EF", "#FFFFFF", "priceline.com"),
+    (r"kayak", "K", "#FF690F", "#FFFFFF", "kayak.com"),
+    (r"yelp", "Y", "#D32323", "#FFFFFF", "yelp.com"),
+]
+
+
+def _site_mark_html(name: str, size: int, cls: str = "") -> str:
+    m = next((x for x in _SITE_MARKS if re.search(x[0], name, re.I)), None)
+    if not m:
+        m = ("", (re.sub(r"[^A-Za-z]", "", name)[:1].upper() or "\u2022"), "#6B6157", "#FFFFFF", None)
+    _, mark, bg, fg, dom = m
+    img = (f'<img src="https://www.google.com/s2/favicons?domain={dom}&amp;sz=128" alt="" loading="lazy" decoding="async" '
+           'onload="this.previousSibling&&this.previousSibling.remove()" onerror="this.remove()">') if dom else ""
+    fs = round(size * (0.34 if len(mark) > 1 else 0.42))
+    return (f'<span class="so-mk{(" " + cls) if cls else ""}" style="width:{size}px;height:{size}px;border-radius:{round(size * .28)}px;'
+            f'background:{bg if not dom else "#FFFFFF"};color:{fg};font-size:{fs}px" title="{esc(name)}" aria-hidden="true">'
+            f'<span class="so-mk-l" style="background:{bg}">{esc(mark)}</span>{img}</span>')
+
+
+def _guest_ratings_e(sites: list, guest100) -> str:
+    def pct(sp):
+        return float(sp["rating"]) / (5.0 if float(sp.get("scale") or 10) == 5 else 10.0) * 100
+    counted = [sp for sp in sites if not sp["faded"]]
+    ps = sorted(pct(sp) for sp in counted)
+    med = ps[(len(ps) - 1) // 2] if ps else 0
+    agree = sum(1 for sp in counted if abs(pct(sp) - med) <= 8)
+    lo, hi = (min(ps), max(ps)) if ps else (0, 0)
+    frm = max(0, min(80, int((lo - 6) // 10 * 10)))
+    x = lambda p: (max(frm, min(100, p)) - frm) / (100 - frm) * 100
+    head = ""
+    if guest100 is not None:
+        ag = ""
+        if len(counted) >= 2:
+            ok = agree == len(counted)
+            ag = (f'<span class="so-ge-agree{"" if ok else " is-mixed"}">'
+                  f'{f"All {len(counted)} sites agree" if ok else f"{agree} of {len(counted)} sites agree"}</span>')
+        head = f'<div class="so-ge-head"><span><b>{int(guest100)}%</b> guests</span>{ag}</div>'
+    strip = ""
+    if len(counted) >= 2:
+        dots = "".join(
+            f'<span class="so-ge-pin{" is-low" if i % 2 else ""}" style="left:{x(p):.1f}%">{_site_mark_html(sp["name"], 30)}</span>'
+            for i, (p, sp) in enumerate(sorted(((pct(sp), sp) for sp in counted), key=lambda t: t[0])))
+        strip = (f'<div class="so-ge-strip"><div class="so-ge-line"><i style="left:{x(lo):.1f}%;width:{max(1.5, x(hi) - x(lo)):.1f}%"></i></div>{dots}</div>'
+                 f'<div class="so-ge-axis"><span>{frm}%</span><span>{round(lo)}\u2013{round(hi)}%</span><span>100%</span></div>')
+    tiles = []
+    for sp in sites:
+        out = 5 if float(sp.get("scale") or 10) == 5 else 10
+        note = (f'{int(sp["reviewCount"]):,} reviews' if sp.get("reviewCount") else "") + (
+            (", " if sp.get("reviewCount") else "") + "not counted: under 20 reviews" if sp["faded"] else "")
+        inner = (f'{_site_mark_html(sp["name"], 44)}<span class="so-ge-tx"><b>{float(sp["rating"]):.1f}<small>/{out}</small></b>'
+                 f'<span class="so-ge-nm">{esc(sp["name"])}</span>{f"<small>{note}</small>" if note else ""}</span>')
+        cls = "so-ge-tile" + (" is-faded" if sp["faded"] else "")
+        tiles.append(f'<a class="{cls}" href="{esc(sp["url"])}" target="_blank" rel="noopener">{inner}</a>' if sp.get("url")
+                     else f'<div class="{cls}">{inner}</div>')
+    n_t = len(tiles)
+    return (f'<div class="so-ge">{head}{strip}<div class="so-ge-tiles{" is-three" if n_t == 3 else ""}">{"".join(tiles)}</div></div>')
+
+
 def _extra_guest_parts(pid: str) -> list[dict[str, Any]]:
     """Guest scores from other booking sites, counted like the others (by review count, 20+ reviews only)."""
     out = []
@@ -2157,17 +2228,12 @@ def render_seo_page(
         ours_group = _group("Our stay", "We filmed it", '<p class="so3-text">We reviewed this stay on video without a numeric '
                             'scorecard. We never add numbers afterwards.</p>', "our-stay")
     if vg and vg.get("rating"):
-        rows = []
-        for sp in (vg.get("sources") or []):
-            sc = float(sp.get("scale") or 10)
-            rows.append(_bar_row(sp["name"], float(sp["rating"]) / sc * 100, f'{sp["rating"]:g}/{int(sc)}',
-                                 f'{int(sp["reviewCount"]):,} reviews' if sp.get("reviewCount") else "", href=sp.get("url") or ""))
-        for sp in (vg.get("listed") or []):
-            sc = float(sp.get("scale") or 10)
-            rows.append(_bar_row(sp["name"], float(sp["rating"]) / sc * 100, f'{sp["rating"]:g}/{int(sc)}',
-                                 f'{int(sp["reviewCount"]):,} reviews · not counted: under 20 reviews', faded=True, href=sp.get("url") or ""))
-        guest_group = _group("Guests", f'{vg["rating"]}/{int(vg.get("scale", 10))} from {so_n_reviews:,} reviews'
-                             f'{", combined by number of reviews" if len(vg.get("sources") or []) > 1 else ""}', "".join(rows), "guest-scores")
+        # Oliver's design "E" (5 Dec 2026, same as the app): the guest % with an agreement strip of site logos,
+        # then one tile per site with its logo, score and review count. No bars, no rings.
+        _sites = [dict(sp, faded=False) for sp in (vg.get("sources") or [])] + [dict(sp, faded=True) for sp in (vg.get("listed") or [])]
+        guest_group = _group("Guests", f'From {so_n_reviews:,} reviews'
+                             f'{", combined by number of reviews" if len(vg.get("sources") or []) > 1 else ""}',
+                             _guest_ratings_e(_sites, vg.get("normalized100")), "guest-scores")
     else:
         _few = TRIPADVISOR_FEW.get(slug)
         _rows = (_bar_row("Tripadvisor", float(_few["rating"]) / 5 * 100, f'{float(_few["rating"]):g}/5',
@@ -2227,7 +2293,7 @@ def render_seo_page(
   <script>if(window.self!==window.top||location.search.includes("embed=1"))document.documentElement.classList.add("is-embedded");</script>
   <style>.site-header{{background:#071323!important;}}html.is-embedded .site-header,html.is-embedded .site-footer,html.is-embedded .hub-back-link{{display:none!important;}}</style>
   <link rel="stylesheet" href="../../assets/styles.min.css?v=48" />
-  <link rel="stylesheet" href="../../assets/stayodds-hotel.css?v=11" />
+  <link rel="stylesheet" href="../../assets/stayodds-hotel.css?v=12" />
   <script data-goatcounter="https://stayodds.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
   <script type="text/javascript">
       (function(c,l,a,r,i,t,y){{

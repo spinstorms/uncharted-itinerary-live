@@ -168,3 +168,33 @@ html{scroll-behavior:smooth}
 .so3-mi{display:block;width:100%;text-align:left;padding:11px 12px;border:0;background:none;border-radius:10px;font:inherit;font-size:15px;
   font-weight:600;color:#1B2A42;text-decoration:none;cursor:pointer}
 .so3-mi:hover{background:#FBF6EF}
+/* Guest ratings, design E (Dec 2026, same as the app): guest %, an agreement strip of site logos, then a tile per site */
+.so-ge{padding:14px 20px 18px;display:grid;gap:14px}
+.so-ge-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:15px;color:#5C544C}
+.so-ge-head b{font-size:40px;font-weight:800;color:#0F7A4D;font-variant-numeric:tabular-nums;margin-right:6px;letter-spacing:-.02em}
+.so-ge-agree{font-weight:700;color:#0F7A4D;font-size:15px}.so-ge-agree.is-mixed{color:#B45309}
+.so-ge-strip{position:relative;height:84px;margin:0 17px}
+.so-ge-line{position:absolute;left:0;right:0;top:39px;height:7px;border-radius:4px;background:#ECE5DB}
+.so-ge-line i{position:absolute;top:0;bottom:0;border-radius:4px;background:#BFE3D2}
+.so-ge-pin{position:absolute;top:0;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center}
+.so-ge-pin::after{content:"";width:2px;height:6px;border-radius:1px;background:#B9AFA3;margin-top:2px}
+.so-ge-pin.is-low{top:auto;bottom:0;flex-direction:column-reverse}.so-ge-pin.is-low::after{margin:0 0 2px}
+.so-ge-pin .so-mk{border:2px solid #fff;box-shadow:0 2px 6px rgba(27,26,23,.12)}
+.so-ge-axis{display:flex;justify-content:space-between;font-size:13px;color:#8A8077;margin-top:-6px}
+.so-ge-tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+@media(min-width:900px){.so-ge-tiles.is-three{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.so-ge-tile{display:flex;align-items:center;gap:12px;padding:12px;border-radius:16px;background:#F7F3EE;color:#141210!important;text-decoration:none!important;transition:background .15s}
+a.so-ge-tile:hover{background:#F0E8DD}
+.so-ge-tile.is-faded{opacity:.75}
+.so-ge-tx{display:flex;flex-direction:column;min-width:0}
+.so-ge-tx b{font-size:23px;font-weight:800;font-variant-numeric:tabular-nums;line-height:1.1}.so-ge-tx b small{font-size:14px;font-weight:600;color:#8A8077}
+.so-ge-nm{font-size:14px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.so-ge-tx>small{font-size:12.5px;color:#8A8077;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.so-mk{position:relative;flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;overflow:hidden;font-weight:800;line-height:1}
+.so-mk-l{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}
+.so-mk img{position:relative;width:78%;height:78%;object-fit:contain;display:block}
+@media(max-width:420px){.so-ge{padding:12px 14px 16px}.so-ge-tile{gap:9px;padding:10px}.so-ge-tile .so-mk{width:36px!important;height:36px!important}.so-ge-tx b{font-size:20px}}
+.so-ge{padding-top:4px}
+.so-ge-nm{white-space:normal;line-height:1.2}
+.so-ge-tiles:not(.is-three)>.so-ge-tile:last-child:nth-child(odd){grid-column:1 / -1}
+@media(max-width:899px){.so-ge-tiles.is-three>.so-ge-tile:last-child{grid-column:1 / -1}}
