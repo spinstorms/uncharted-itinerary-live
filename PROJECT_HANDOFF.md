@@ -1137,7 +1137,7 @@ Logos (Oliver: "I don't want any missing logos"):
   shows stayodds.com/assets/hotel-logos-hd/<id>.png over the bundled logo (cards, plates, hotel pages; pins keep the bundled
   one); N66 (next build) puts the HD files in the widgets/Watch/CarPlay. LEFT: when the run ends, check the HD sheet by eye,
   run the app's scripts/sync-logos-from-site.py with a folder of CHECKED logos only, push an OTA.
-- Trip.com for Greater China hotels: 129 hotels matched to Trip.com ids (list in this session; Raffles at Galaxy, Aman Summer
+- Trip.com for Greater China hotels: 129 hotels matched to Trip.com ids (scripts/browser/ta/tripcom-china-ids.json; Raffles at Galaxy, Aman Summer
   Palace/Yihe and Star Tower skipped, no exact match); 112 scores read but not saved before the run was stopped. LEFT: re-run
   the read (browser, trip.com page, /hotels/detail/?hotelId=<id> aggregateRating) and ingest with ingest_x.py rows
   [id,'trip.com',score,10,reviews,'',url,1] (add 'trip.com':'Trip.com' to NAMES).
