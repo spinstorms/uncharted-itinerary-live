@@ -51,6 +51,19 @@
 "pt-BR": "+£{0}/noite vs. o mais barato",
 "zh-Hans": "比最低价 +£{0}/晚"
 },
+", against {0}% for {s}.": {
+"ar": "، مقابل {0}% لـ{s}.",
+"de": ", gegenüber {0} % für {s}.",
+"es": ", frente al {0}% de {s}.",
+"fa": "، در برابر {0}% برای {s}.",
+"fr": ", contre {0} % pour {s}.",
+"id": ", dibanding {0}% untuk {s}.",
+"it": ", contro il {0}% di {s}.",
+"ja": "（{s}は{0}%）。",
+"ko": ", {s}은(는) {0}%.",
+"pt-BR": ", contra {0}% de {s}.",
+"zh-Hans": "，对比 {s} 的 {0}%。"
+},
 "-{0} pts": {
 "ar": "-{0} نقطة",
 "de": "-{0} Pkt.",
@@ -679,6 +692,19 @@
 "ko": "모든 브랜드",
 "pt-BR": "Todas as marcas",
 "zh-Hans": "所有品牌"
+},
+"All {0} sites agree": {
+"ar": "تتفق المواقع الـ{0} كلها",
+"de": "Alle {0} Portale sind sich einig",
+"es": "Los {0} sitios coinciden",
+"fa": "هر {0} سایت هم‌نظرند",
+"fr": "Les {0} sites sont d'accord",
+"id": "Ke-{0} situs sepakat",
+"it": "Tutti i {0} siti concordano",
+"ja": "{0}サイトすべてで評価が一致",
+"ko": "{0}개 사이트 모두 일치",
+"pt-BR": "Os {0} sites concordam",
+"zh-Hans": "{0} 个网站评价一致"
 },
 "All-Inclusive ({0})": {
 "ar": "شامل كليًا ({0})",
@@ -1421,6 +1447,32 @@
 "pt-BR": "Gerar análises para estes {0} hotéis",
 "zh-Hans": "为这 {0} 家酒店生成洞察"
 },
+"Get the StayOdds app": {
+"ar": "احصل على تطبيق StayOdds",
+"de": "StayOdds-App holen",
+"es": "Descarga la app de StayOdds",
+"fa": "اپ StayOdds را دریافت کنید",
+"fr": "Télécharger l'app StayOdds",
+"id": "Unduh aplikasi StayOdds",
+"it": "Scarica l'app StayOdds",
+"ja": "StayOddsアプリを入手",
+"ko": "StayOdds 앱 받기",
+"pt-BR": "Baixe o app StayOdds",
+"zh-Hans": "获取 StayOdds 应用"
+},
+"Get the app": {
+"ar": "احصل على التطبيق",
+"de": "App holen",
+"es": "Descarga la app",
+"fa": "دریافت اپ",
+"fr": "Télécharger l'app",
+"id": "Unduh aplikasinya",
+"it": "Scarica l'app",
+"ja": "アプリを入手",
+"ko": "앱 받기",
+"pt-BR": "Baixe o app",
+"zh-Hans": "获取应用"
+},
 "Guest & Critic Consensus": {
 "ar": "إجماع النزلاء والنقاد",
 "de": "Gäste- und Kritikerkonsens",
@@ -1551,6 +1603,19 @@
 "pt-BR": "Os hóspedes dão nota maior",
 "zh-Hans": "住客评分更高"
 },
+"Guests rate it highest: {0}/{1} from {2} reviews, against {3}/{4} for {s}.": {
+"ar": "النزلاء يمنحونه أعلى تقييم: {0}/{1} من {2} مراجعة، مقابل {3}/{4} لـ{s}.",
+"de": "Gäste bewerten es am besten: {0}/{1} aus {2} Bewertungen, gegenüber {3}/{4} für {s}.",
+"es": "Los huéspedes le dan la mejor nota: {0}/{1} en {2} reseñas, frente a {3}/{4} de {s}.",
+"fa": "بالاترین امتیاز مهمانان: {0}/{1} از {2} نقد، در برابر {3}/{4} برای {s}.",
+"fr": "Les clients le notent le mieux : {0}/{1} sur {2} avis, contre {3}/{4} pour {s}.",
+"id": "Tamu memberi nilai tertinggi: {0}/{1} dari {2} ulasan, dibanding {3}/{4} untuk {s}.",
+"it": "Gli ospiti gli danno il voto più alto: {0}/{1} su {2} recensioni, contro {3}/{4} di {s}.",
+"ja": "ゲスト評価が最も高い：{2}件のレビューで{0}/{1}（{s}は{3}/{4}）。",
+"ko": "투숙객 평가 최고: 리뷰 {2}개 기준 {0}/{1} ({s}은(는) {3}/{4}).",
+"pt-BR": "Os hóspedes dão a maior nota: {0}/{1} em {2} avaliações, contra {3}/{4} de {s}.",
+"zh-Hans": "住客评分最高：{2} 条点评 {0}/{1}，对比 {s} 的 {3}/{4}。"
+},
 "Guests rate it {0} from {1} reviews.": {
 "ar": "يقيّمه الضيوف {0} من {1} مراجعة.",
 "de": "Gäste bewerten es mit {0} aus {1} Bewertungen.",
@@ -1565,17 +1630,17 @@
 "zh-Hans": "住客评分 {0}（基于 {1} 条评价）。"
 },
 "Guests rate it {0}/{1} from {2} reviews.": {
-"ar": "يقيّمه الضيوف {0}/{1} من {2} مراجعة.",
+"ar": "يقيّمه النزلاء {0}/{1} من {2} مراجعة.",
 "de": "Gäste bewerten es mit {0}/{1} aus {2} Bewertungen.",
 "es": "Los huéspedes le dan {0}/{1} en {2} reseñas.",
-"fa": "مهمانان به آن {0}/{1} داده‌اند (از {2} نظر).",
+"fa": "مهمانان به آن {0}/{1} از {2} نقد می‌دهند.",
 "fr": "Les clients lui donnent {0}/{1} sur {2} avis.",
-"id": "Tamu menilainya {0}/{1} dari {2} ulasan.",
+"id": "Tamu memberi nilai {0}/{1} dari {2} ulasan.",
 "it": "Gli ospiti gli danno {0}/{1} su {2} recensioni.",
-"ja": "ゲストの評価は{0}/{1}（レビュー{2}件）。",
-"ko": "투숙객 평점 {0}/{1} (리뷰 {2}개).",
+"ja": "ゲスト評価：{2}件のレビューで{0}/{1}。",
+"ko": "투숙객 평가: 리뷰 {2}개 기준 {0}/{1}.",
 "pt-BR": "Os hóspedes dão {0}/{1} em {2} avaliações.",
-"zh-Hans": "住客评分 {0}/{1}（基于 {2} 条评价）。"
+"zh-Hans": "住客评分：{2} 条点评 {0}/{1}。"
 },
 "Guests {0}": {
 "ar": "الضيوف {0}",
@@ -1651,8 +1716,8 @@
 "id": "Skor StayOdds tertinggi",
 "it": "Punteggio StayOdds più alto",
 "ja": "StayOddsスコア最高",
-"ko": "StayOdds 점수 최고",
-"pt-BR": "Maior pontuação StayOdds",
+"ko": "가장 높은 StayOdds 점수",
+"pt-BR": "Maior nota StayOdds",
 "zh-Hans": "StayOdds 评分最高"
 },
 "Hotel": {
@@ -3790,6 +3855,19 @@
 "pt-BR": "{0} dos {1} hotéis da lista da Travel + Leisure estão no StayOdds, na ordem publicada. Fonte",
 "zh-Hans": "Travel + Leisure 榜单上的 {1} 家酒店中有 {0} 家收录于 StayOdds,按公布顺序排列。来源"
 },
+"{0} of {1} sites agree": {
+"ar": "{0} من {1} مواقع متفقة",
+"de": "{0} von {1} Portalen sind sich einig",
+"es": "{0} de {1} sitios coinciden",
+"fa": "{0} از {1} سایت هم‌نظرند",
+"fr": "{0} sites sur {1} sont d'accord",
+"id": "{0} dari {1} situs sepakat",
+"it": "{0} siti su {1} concordano",
+"ja": "{1}サイト中{0}サイトで評価が一致",
+"ko": "{1}개 중 {0}개 사이트 일치",
+"pt-BR": "{0} de {1} sites concordam",
+"zh-Hans": "{1} 个网站中有 {0} 个评价一致"
+},
 "{0} priced hotels": {
 "ar": "{0} فندقًا بأسعار",
 "de": "{0} Hotels mit Preis",
@@ -4136,6 +4214,32 @@
 "ko": "{1}곳 중 {0}위",
 "pt-BR": "{0}º de {1}",
 "zh-Hans": "{1} 家中第 {0}"
+},
+"{s} ({0}/{1} (Breakfast {2}/{3}))": {
+"ar": "{s} ({0}/{1}، الإفطار {2}/{3})",
+"de": "{s} ({0}/{1}, Frühstück {2}/{3})",
+"es": "{s} ({0}/{1}, desayuno {2}/{3})",
+"fa": "{s} ({0}/{1}، صبحانه {2}/{3})",
+"fr": "{s} ({0}/{1}, petit-déjeuner {2}/{3})",
+"id": "{s} ({0}/{1}, sarapan {2}/{3})",
+"it": "{s} ({0}/{1}, colazione {2}/{3})",
+"ja": "{s}（{0}/{1}、朝食 {2}/{3}）",
+"ko": "{s} ({0}/{1}, 조식 {2}/{3})",
+"pt-BR": "{s} ({0}/{1}, café da manhã {2}/{3})",
+"zh-Hans": "{s}（{0}/{1}，早餐 {2}/{3}）"
+},
+"{s} Leads": {
+"ar": "{s} في الصدارة",
+"de": "{s} liegt vorn",
+"es": "{s} gana",
+"fa": "{s} پیشتاز است",
+"fr": "{s} en tête",
+"id": "{s} unggul",
+"it": "{s} in testa",
+"ja": "{s}がリード",
+"ko": "{s} 우세",
+"pt-BR": "{s} lidera",
+"zh-Hans": "{s} 领先"
 },
 "{s} Luxury Hotel Directory ({0})": {
 "ar": "دليل الفنادق الفاخرة في {s} ({0})",
