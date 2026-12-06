@@ -989,6 +989,150 @@
    "manual": true,
    "official": true,
    "note": "Logo via the hotel's official site (downloaded in the cloud session; the site blocks GitHub's runners)"
+  },
+  "locanda-al-colle": {
+   "name": "Locanda al Colle",
+   "file": "assets/hotel-logos/locanda-al-colle.png",
+   "source": "https://www.locandaalcolle.com/",
+   "image": "https://www.locandaalcolle.com/wp-content/uploads/2021/11/Logo_black.png",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via data/official-sites.json)"
+  },
+  "nobnocket-boutique-inn": {
+   "name": "Nobnocket Boutique Inn",
+   "file": "assets/hotel-logos/nobnocket-boutique-inn.png",
+   "source": "https://www.nobnocket.com/",
+   "image": "https://www.nobnocket.com/wp-content/themes/nobnocket/images/logo.png",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via data/official-sites.json)"
+  },
+  "sussurro": {
+   "name": "Sussurro",
+   "file": "assets/hotel-logos/sussurro.png",
+   "source": "https://sussurro.co/",
+   "image": "https://images.squarespace-cdn.com/content/v1/5b000c8e96e76fb4bb850c32/1597587169264-WDAYS8951CNRIWKE2OT2/sussurro-logotype-black+copy.png",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via data/official-sites.json)"
+  },
+  "the-collective-at-woolsery": {
+   "name": "The Collective at Woolsery",
+   "file": "assets/hotel-logos/the-collective-at-woolsery.png",
+   "source": "https://woolsery.com/",
+   "image": "https://woolsery.com/wp-content/uploads/2022/11/the-collective-at-woolsery.svg",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via data/official-sites.json)"
+  },
+  "the-douglas": {
+   "name": "The Douglas",
+   "file": "assets/hotel-logos/the-douglas.png",
+   "source": "https://thedouglas.com/",
+   "image": "https://thedouglas.com/hs-fs/hubfs/raw_assets/public/douglas-may-2025/images/Logo.png?width=140&height=54&name=Logo.png",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via data/official-sites.json)"
+  },
+  "finca-la-donaira": {
+   "name": "Finca La Donaira",
+   "file": "assets/hotel-logos/finca-la-donaira.png",
+   "source": "https://www.ladonaira.com/",
+   "image": "https://images.squarespace-cdn.com/content/v1/66d5c9eb5fc65b35400fb5dc/13276b5d-7a4f-46aa-8fc4-3ea3de80d538/LD+Tanner+Brown+medium+size.png?format=1500w",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via data/official-sites.json)"
+  },
+  "makanyi-private-game-lodge-luxury-safari-south-africa": {
+   "name": "Makanyi Private Game Lodge | Luxury Safari South Africa",
+   "file": "assets/hotel-logos/makanyi-private-game-lodge-luxury-safari-south-africa.png",
+   "source": "https://makanyilodge.com/",
+   "image": "https://makanyilodge.com/wp-content/uploads/2026/02/Makanyi-Lodge-logo.png",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via data/official-sites.json)"
+  },
+  "mwiba-lodge": {
+   "name": "Mwiba Lodge",
+   "file": "assets/hotel-logos/mwiba-lodge.png",
+   "source": "https://www.legendaryexpeditions.co.tz/mwiba-lodge",
+   "image": "https://cdn.prod.website-files.com/68f6504dbf30f71512836ac2/69f8557dd40737ee13f74b2c_auberge-logo-for-pop-up.svg",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via data/official-sites.json)"
+  },
+  "riad-no-37": {
+   "name": "Riad No. 37",
+   "file": "assets/hotel-logos/riad-no-37.png",
+   "source": "https://www.riadno37.com/",
+   "image": "https://riadno37.com/wp-content/uploads/2022/08/Groupe-59684.svg",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via data/official-sites.json)"
+  },
+  "blackbird-byron-bay": {
+   "name": "Blackbird Byron Bay",
+   "file": "assets/hotel-logos/blackbird-byron-bay.png",
+   "source": "https://www.blackbirdbyron.com.au/",
+   "image": "https://www.blackbirdbyron.com.au/wp-content/uploads/2019/08/734-EA-Blackbird-logo-300-trans_EA-BB-Logo-Positive.png",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via data/official-sites.json)"
+  },
+  "cempedak-island": {
+   "name": "Cempedak Island",
+   "file": "assets/hotel-logos/cempedak-island.png",
+   "source": "https://www.cempedak.com/",
+   "image": "https://static.wixstatic.com/media/cf1213_3462b8b3f96647209ecfcb05385c8b2c%7Emv2.png/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/cf1213_3462b8b3f96647209ecfcb05385c8b2c%7Emv2.png",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via data/official-sites.json)"
+  },
+  "lux-south-ari-atoll": {
+   "name": "LUX South Ari Atoll",
+   "file": "assets/hotel-logos/lux-south-ari-atoll.png",
+   "source": "https://www.luxresorts.com/en/maldives/resort/luxsouthariatoll",
+   "image": "https://www.luxresorts.com/media/nafhlsaf/lux_logo.png",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via data/official-sites.json)"
+  },
+  "lon-retreat-spa": {
+   "name": "Lon Retreat & Spa",
+   "file": "assets/hotel-logos/lon-retreat-spa.png",
+   "source": "https://lonretreat.com.au/",
+   "image": "https://lonretreat.com.au/asset/img/logo.png",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via data/official-sites.json)"
+  },
+  "maison-mystique-khao-yai": {
+   "name": "Maison Mystique Khao Yai",
+   "file": "assets/hotel-logos/maison-mystique-khao-yai.png",
+   "source": "https://www.maisonmystiquehotel.com/",
+   "image": "https://static.wixstatic.com/media/a5403c_e30d8d731e5049319887b08504cfdab7~mv2.png/v1/fill/w_48,h_46,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Untitled-2.png",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via data/official-sites.json)"
+  },
+  "palladium-hotel-mykonos": {
+   "name": "Palladium Hotel Mykonos",
+   "file": "assets/hotel-logos/palladium-hotel-mykonos.png",
+   "source": "https://www.hotelpalladium.gr/",
+   "image": "https://www.hotelpalladium.gr/wp-content/themes/palladium/assets/images/main-logo.png",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via data/official-sites.json)"
+  },
+  "quercus": {
+   "name": "Quercus",
+   "file": "assets/hotel-logos/quercus.png",
+   "source": "https://www.worldofquercus.com/",
+   "image": "https://cdn.prod.website-files.com/64878e31cdb7744bea971838/69b04f5793c1638c8680c9a0_QF_Logo__White-56.png",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via data/official-sites.json)"
   }
  }
 }

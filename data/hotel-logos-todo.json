@@ -1,0 +1,542 @@
+{
+ "note": "Hotels with no logo found yet, with the reason (scripts/find_hotel_logos.py).",
+ "hotels": {
+  "finolhu-baa-atoll": {
+   "name": "Seaside Finolhu Baa Atoll Maldives",
+   "why": "no official site found in search"
+  },
+  "bask-gili-meno": {
+   "name": "BASK Gili Meno",
+   "why": "no official site found in search"
+  },
+  "cocana-gili-t": {
+   "name": "Cocana Resort & Beach Club",
+   "why": "no official site found in search"
+  },
+  "the-ungasan-bali": {
+   "name": "The Ungasan Clifftop Resort",
+   "why": "no official site found in search"
+  },
+  "heights-melasti-bali": {
+   "name": "The Heights Melasti",
+   "why": "no official site found in search"
+  },
+  "kin-house-wiltshire": {
+   "name": "Kin House, Wiltshire",
+   "why": "no official site found in search"
+  },
+  "the-edge-bali": {
+   "name": "The Edge Bali",
+   "why": "no official site found in search"
+  },
+  "sebali-nusa-penida": {
+   "name": "The Sebali Penida Beach Resort",
+   "why": "no official site found in search"
+  },
+  "casa-flor-hotel-boutique": {
+   "name": "Casa Flor Hotel Boutique",
+   "why": "no official site found in search"
+  },
+  "desa-hay-canggu": {
+   "name": "Desa Hay Canggu",
+   "why": "no official site found in search"
+  },
+  "hideaway-hotel-montestyria-chalets-suiten": {
+   "name": "Hideaway Hotel Montestyria Chalets & Suiten",
+   "why": "no official site found in search"
+  },
+  "mt-mulligan-lodge": {
+   "name": "Mt Mulligan Lodge",
+   "why": "no official site found in search"
+  },
+  "siena-house": {
+   "name": "Siena House",
+   "why": "no official site found in search"
+  },
+  "the-boulevard-inn": {
+   "name": "The Boulevard Inn",
+   "why": "no official site found in search"
+  },
+  "the-tsitouras-collection": {
+   "name": "The Tsitouras Collection",
+   "why": "no official site found in search"
+  },
+  "castel-maurn": {
+   "name": "Castel Maurn",
+   "why": "no official site found in search"
+  },
+  "galopina": {
+   "name": "Galopina",
+   "why": "no official site found in search"
+  },
+  "gangtey-lodge": {
+   "name": "Gangtey Lodge",
+   "why": "no official site found in search"
+  },
+  "granville-house": {
+   "name": "Granville House",
+   "why": "no official site found in search"
+  },
+  "hotel-fermata": {
+   "name": "Hotel Fermata",
+   "why": "no official site found in search"
+  },
+  "hotel-santa-maria-briones": {
+   "name": "Hotel Santa María Briones",
+   "why": "no official site found in search"
+  },
+  "kudadoo-maldives": {
+   "name": "Kudadoo Maldives Private Island",
+   "why": "no official site found in search"
+  },
+  "lakestone-lodge": {
+   "name": "Lakestone Lodge",
+   "why": "no official site found in search"
+  },
+  "le-martin-boutique-hotel": {
+   "name": "Le Martin Boutique Hôtel",
+   "why": "no official site found in search"
+  },
+  "le-mas-barossa": {
+   "name": "Le Mas Barossa",
+   "why": "no official site found in search"
+  },
+  "marino-ridge": {
+   "name": "Marino Ridge",
+   "why": "no official site found in search"
+  },
+  "namia-river-retreat-wellness-inclusive-resort": {
+   "name": "Namia River Retreat - Wellness Inclusive Resort",
+   "why": "no official site found in search"
+  },
+  "ozen-reserve-bolifushi": {
+   "name": "OZEN RESERVE BOLIFUSHI",
+   "why": "no official site found in search"
+  },
+  "palazzo-petrvs": {
+   "name": "Palazzo Petrvs",
+   "why": "no official site found in search"
+  },
+  "palm-heights-grand-cayman": {
+   "name": "Palm Heights",
+   "why": "no official site found in search"
+  },
+  "palma-riad": {
+   "name": "Palma Riad",
+   "why": "no official site found in search"
+  },
+  "poronui-lodge": {
+   "name": "Poronui Lodge",
+   "why": "no official site found in search"
+  },
+  "stonehurst-place-atlanta": {
+   "name": "Stonehurst Place Atlanta",
+   "why": "no official site found in search"
+  },
+  "the-blackpine": {
+   "name": "The Blackpine",
+   "why": "no official site found in search"
+  },
+  "the-francis-house": {
+   "name": "The Francis House",
+   "why": "no official site found in search"
+  },
+  "the-loutrel": {
+   "name": "The Loutrel",
+   "why": "no official site found in search"
+  },
+  "the-puxuan-hotel-and-spa": {
+   "name": "The PuXuan Hotel and Spa",
+   "why": "no official site found in search"
+  },
+  "the-retreat-koh-chang": {
+   "name": "The Retreat Koh Chang",
+   "why": "no official site found in search"
+  },
+  "thorngrove-manor": {
+   "name": "Thorngrove Manor",
+   "why": "no official site found in search"
+  },
+  "torel-quinta-da-vacaria-douro-valley": {
+   "name": "Torel Quinta da Vacaria - Douro Valley",
+   "why": "no official site found in search"
+  },
+  "vila-muhr": {
+   "name": "Vila Muhr",
+   "why": "no official site found in search"
+  },
+  "villa-boutique-1880": {
+   "name": "Villa Boutique 1880",
+   "why": "no official site found in search"
+  },
+  "villa-le-prata-residenza-del-vescovo": {
+   "name": "Villa le Prata - Residenza del Vescovo",
+   "why": "no official site found in search"
+  },
+  "wa-ale-resort": {
+   "name": "Wa Ale Resort",
+   "why": "no official site found in search"
+  },
+  "wakax-hacienda": {
+   "name": "Wakax Hacienda",
+   "why": "no official site found in search"
+  },
+  "a22-hotel": {
+   "name": "A22 Hotel",
+   "why": "no official site found in search"
+  },
+  "as-boutique-hotel": {
+   "name": "AS Boutique Hotel",
+   "why": "no official site found in search"
+  },
+  "abelana-river-lodge": {
+   "name": "Abelana River Lodge",
+   "why": "no official site found in search"
+  },
+  "alpenloge-hotel": {
+   "name": "Alpenloge Hotel",
+   "why": "no official site found in search"
+  },
+  "andronis-concept": {
+   "name": "Andronis Concept",
+   "why": "no official site found in search"
+  },
+  "annandale-coastal-farm": {
+   "name": "Annandale Coastal Farm Escape",
+   "why": "no official site found in search"
+  },
+  "antigua-casona-san-blas": {
+   "name": "Antigua Casona San Blas",
+   "why": "no official site found in search"
+  },
+  "aria-hotel-budapest-by-library-hotel-collection": {
+   "name": "Aria Hotel Budapest by Library Hotel Collection",
+   "why": "no official site found in search"
+  },
+  "aria-hotel-prague": {
+   "name": "Aria Hotel Prague",
+   "why": "no official site found in search"
+  },
+  "atticus-hotel": {
+   "name": "Atticus Hotel",
+   "why": "no official site found in search"
+  },
+  "birdcage-33-hotel": {
+   "name": "Birdcage 33 Hotel",
+   "why": "no official site found in search"
+  },
+  "birkenhead-house": {
+   "name": "Birkenhead House",
+   "why": "no official site found in search"
+  },
+  "blue-karma-village": {
+   "name": "Blue Karma Village",
+   "why": "no official site found in search"
+  },
+  "boardwalk-boutique-hotel-aruba": {
+   "name": "Boardwalk Boutique Hotel Aruba",
+   "why": "no official site found in search"
+  },
+  "bucuti-tara-beach-resort-aruba": {
+   "name": "Bucuti & Tara Beach Resort",
+   "why": "no official site found in search"
+  },
+  "calabash-hotel": {
+   "name": "Calabash Hotel",
+   "why": "no official site found in search"
+  },
+  "casas-da-lapa-nature-spa-hotel": {
+   "name": "Casas da Lapa, Nature & Spa Hotel",
+   "why": "no official site found in search"
+  },
+  "castle-elvira": {
+   "name": "Castle Elvira",
+   "why": "no official site found in search"
+  },
+  "cayo-espanto-belize": {
+   "name": "Cayo Espanto",
+   "why": "no official site found in search"
+  },
+  "certosa-di-maggiano": {
+   "name": "Certosa di Maggiano",
+   "why": "no official site found in search"
+  },
+  "chalets-at-blackheath": {
+   "name": "Chalets at Blackheath",
+   "why": "no official site found in search"
+  },
+  "cheong-fatt-tze-the-qing-suites": {
+   "name": "Cheong Fatt Tze - The Qing Suites",
+   "why": "no official site found in search"
+  },
+  "chateau-du-palanquey": {
+   "name": "Château du Palanquey",
+   "why": "no official site found in search"
+  },
+  "cobergher-hotel": {
+   "name": "Cobergher Hotel",
+   "why": "no official site found in search"
+  },
+  "corte-della-maesta": {
+   "name": "Corte della Maestà",
+   "why": "no official site found in search"
+  },
+  "craggy-range-luxury-vineyard-retreat": {
+   "name": "Craggy Range Luxury Vineyard Retreat",
+   "why": "no official site found in search"
+  },
+  "critabianca": {
+   "name": "Critabianca",
+   "why": "no official site found in search"
+  },
+  "decu-downtown": {
+   "name": "Decu Downtown",
+   "why": "no official site found in search"
+  },
+  "desierto-azul": {
+   "name": "Desierto Azul",
+   "why": "no official site found in search"
+  },
+  "domus-zamittello": {
+   "name": "Domus Zamittello",
+   "why": "no official site found in search"
+  },
+  "eliamos-villas-hotel-and-spa": {
+   "name": "Eliamos Villas Hotel & Spa",
+   "why": "no official site found in search"
+  },
+  "eriro": {
+   "name": "Eriro",
+   "why": "no official site found in search"
+  },
+  "erosantorini": {
+   "name": "Erosantorini",
+   "why": "no official site found in search"
+  },
+  "esiweni-luxury-safari-lodge": {
+   "name": "Esiweni Luxury Safari Lodge",
+   "why": "no official site found in search"
+  },
+  "fowlescombe-farm": {
+   "name": "Fowlescombe Farm",
+   "why": "no official site found in search"
+  },
+  "fuchun-resort-hotel-fuyang": {
+   "name": "Fuchun Resort Hotel Fuyang",
+   "why": "no official site found in search"
+  },
+  "gaia-riverlodge": {
+   "name": "GAÏA Riverlodge",
+   "why": "no official site found in search"
+  },
+  "gardena-grodnerhof-hotel-spa": {
+   "name": "Gardena Grödnerhof Hotel & Spa",
+   "why": "no official site found in search"
+  },
+  "garrya-bianti-yogyakarta": {
+   "name": "Garrya Bianti Yogyakarta",
+   "why": "no official site found in search"
+  },
+  "garrya-mu-cang-chai": {
+   "name": "Garrya Mu Cang Chai",
+   "why": "no official site found in search"
+  },
+  "golden-well-hotel-prague": {
+   "name": "Golden Well Hotel Prague",
+   "why": "no official site found in search"
+  },
+  "grand-hotel-kronenhof": {
+   "name": "Grand Hotel Kronenhof",
+   "why": "no official site found in search"
+  },
+  "grove-of-narberth": {
+   "name": "Grove of Narberth",
+   "why": "no official site found in search"
+  },
+  "guarda-golf-hotel-residences": {
+   "name": "Guarda Golf Hôtel & Résidences",
+   "why": "no official site found in search"
+  },
+  "heights-house-hotel": {
+   "name": "Heights House Hotel",
+   "why": "no official site found in search"
+  },
+  "hitotsu-notojima": {
+   "name": "Hitotsu Notojima",
+   "why": "no official site found in search"
+  },
+  "hotel-katarina": {
+   "name": "Hotel Katarina",
+   "why": "no official site found in search"
+  },
+  "hotel-nesslerhof": {
+   "name": "Hotel Nesslerhof",
+   "why": "no official site found in search"
+  },
+  "hotel-petit-bois": {
+   "name": "Hotel Petit Bois",
+   "site": "http://www.petitbois.hu/en/",
+   "why": "no logo on the site"
+  },
+  "hotel-rector": {
+   "name": "Hotel Rector",
+   "why": "no official site found in search"
+  },
+  "hotel-van-cleef": {
+   "name": "Hotel Van Cleef",
+   "why": "no official site found in search"
+  },
+  "hurawalhi-island-resort": {
+   "name": "Hurawalhi Island Resort",
+   "why": "no official site found in search"
+  },
+  "i-borghi-delleremo": {
+   "name": "I Borghi dell'Eremo",
+   "why": "no official site found in search"
+  },
+  "ikador-luxury-boutique-hotel-spa": {
+   "name": "Ikador Luxury Boutique Hotel & Spa",
+   "why": "no official site found in search"
+  },
+  "il-delfino-seaside-inn": {
+   "name": "Il Delfino Seaside Inn",
+   "why": "no official site found in search"
+  },
+  "isla-palenque": {
+   "name": "Isla Palenque",
+   "why": "no official site found in search"
+  },
+  "j-k-place-roma": {
+   "name": "J.K. Place Roma",
+   "why": "no official site found in search"
+  },
+  "kerem-luxury-beachfront-villas": {
+   "name": "Kerem Luxury Beachfront Villas",
+   "why": "no official site found in search"
+  },
+  "kurulu-bay": {
+   "name": "Kurulu Bay",
+   "why": "no official site found in search"
+  },
+  "la-almunia-del-valle": {
+   "name": "La Almunia del Valle",
+   "why": "no official site found in search"
+  },
+  "la-fiermontina-palazzo-bozzi-corso": {
+   "name": "La Fiermontina Palazzo Bozzi Corso",
+   "why": "no official site found in search"
+  },
+  "la-minerva": {
+   "name": "La Minerva",
+   "why": "no official site found in search"
+  },
+  "la-minervetta": {
+   "name": "La Minervetta",
+   "why": "no official site found in search"
+  },
+  "la-monastica-resort-spa": {
+   "name": "La Monastica Resort & Spa",
+   "why": "no official site found in search"
+  },
+  "leeu-house": {
+   "name": "Leeu House",
+   "why": "no official site found in search"
+  },
+  "les-suites-at-the-cliff-bay-portobay": {
+   "name": "Les Suites at The Cliff Bay - PortoBay",
+   "why": "no official site found in search"
+  },
+  "lost-lindenberg": {
+   "name": "Lost Lindenberg",
+   "why": "no official site found in search"
+  },
+  "lumiere-by-dunton": {
+   "name": "Lumière by Dunton",
+   "why": "no official site found in search"
+  },
+  "lure-hotel-spa": {
+   "name": "Lure Hotel & Spa",
+   "why": "no official site found in search"
+  },
+  "lovella-negra-mountain": {
+   "name": "L’Ovella Negra Mountain",
+   "why": "no official site found in search"
+  },
+  "missing-hotel": {
+   "name": "Missing Hotel",
+   "why": "no official site found in search"
+  },
+  "monastero-di-cortona": {
+   "name": "Monastero di Cortona",
+   "why": "no official site found in search"
+  },
+  "banyan-tree-chongqing-beibei": {
+   "name": "Mont Spring Hotel Chongqing",
+   "why": "no official site found in search"
+  },
+  "deos-mykonos-a-myconian-collection-hotel": {
+   "name": "Myconian Deos - The Set",
+   "why": "no official site found in search"
+  },
+  "myconian-panoptis-escape": {
+   "name": "Myconian Panoptis Escape",
+   "why": "no official site found in search"
+  },
+  "naturhotel-waldklause": {
+   "name": "Naturhotel Waldklause",
+   "why": "no official site found in search"
+  },
+  "niccolo-chengdu": {
+   "name": "Niccolo Chengdu",
+   "why": "no official site found in search"
+  },
+  "nima-local-house-hotel-spa": {
+   "name": "Nima Local House Hotel & Spa",
+   "why": "no official site found in search"
+  },
+  "nirjhara": {
+   "name": "Nirjhara",
+   "why": "no official site found in search"
+  },
+  "niyama-private-islands-maldives": {
+   "name": "Niyama Private Islands Maldives",
+   "why": "no official site found in search"
+  },
+  "noma-milos": {
+   "name": "Noma Milos",
+   "why": "no official site found in search"
+  },
+  "padstow-townhouse": {
+   "name": "Padstow Townhouse",
+   "why": "no official site found in search"
+  },
+  "palazzo-albricci-peregrini": {
+   "name": "Palazzo Albricci Peregrini",
+   "why": "no official site found in search"
+  },
+  "pensione-america": {
+   "name": "Pensione America",
+   "why": "no official site found in search"
+  },
+  "pillows-grand-boutique-hotel-maurits-at-the-park": {
+   "name": "Pillows Grand Boutique Hotel Maurits at the Park",
+   "why": "no official site found in search"
+  },
+  "playa-viva": {
+   "name": "Playa Viva",
+   "why": "no official site found in search"
+  },
+  "portrait-firenze": {
+   "name": "Portrait Firenze",
+   "why": "no official site found in search"
+  },
+  "portrait-roma": {
+   "name": "Portrait Roma",
+   "why": "no official site found in search"
+  },
+  "posada-ayana": {
+   "name": "Posada Ayana",
+   "why": "no official site found in search"
+  }
+ }
+}
