@@ -158,7 +158,17 @@ def ui_strings() -> set[str]:
         keys = set(json.loads((ROOT / "assets" / "i18n" / "es.json").read_text(encoding="utf-8")).keys())
     except Exception:
         keys = set()
-    return keys | SCRIPT_STRINGS
+    return keys | SCRIPT_STRINGS | video_titles()
+
+
+def video_titles() -> set[str]:
+    """Our YouTube video titles. The videos page draws them in the browser, so the page scan never saw them; they are
+    added here so every language gets them (Oliver, 6 Dec 2026: titles should read in the visitor's language)."""
+    try:
+        vids = json.loads((ROOT / "data" / "videos.json").read_text(encoding="utf-8"))["videos"]
+    except Exception:
+        return set()
+    return {norm(str(v["title"])) for v in vids if v.get("title")}
 
 
 def load_cache(lang: str) -> dict[str, str]:
@@ -399,6 +409,9 @@ def shards(dist: Path) -> None:
 
         for h in hotels:
             walk(h)
+        # the app's Watch tab shows the same video titles
+        for t in video_titles():
+            put(t)
         (out / "hotels.json").write_text(json.dumps(app, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
         print(f"[{lang}] common {len(common):,} strings, {n} page files, app {len(app):,}")
 

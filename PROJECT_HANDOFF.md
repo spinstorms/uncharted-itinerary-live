@@ -796,7 +796,7 @@ Status
   (English line, then `ja|zh-Hans|ko|fa|id`), merged with `python3 scripts/merge_manual.py <files>` into
   `data/i18n-manual/<lang>.json`. Work list in order: `/home/claude/work/leaves.json` (from the coverage check).
 
-  Done so far: batches 001–092 (7035 phrases; Fat Voyage lines, T+L list line as patterns) + name-slot patterns and "…" shortened-card matching. Video titles are
+  Done so far: batches 001–093 (7073 phrases; Fat Voyage lines, T+L list line as patterns) + name-slot patterns and "…" shortened-card matching. Video titles are
   skipped on purpose. Remaining list re-filtered each session (see leaves.json).
 
 ### 5 Dec 2026 (app session): hotel page redesign + rating gap sweep
@@ -865,3 +865,10 @@ Status
 - Next: split Careyes into two entries (needs a new properties row).
 - 6 Dec 10:20 STANDING RULE (Oliver): no Supabase writes unless he approves. data/supabase-hold.json is hold=true permanently; flush-supabase-queue.yml no longer switches it off. Everything queues in data/supabase-queue/ and goes in ONE send after his approval. Careyes: not split (Michelin, Booking.com and Hotels.com treat it as one 8-room property); Expedia 9.4/25 added. Yacht pin stays in Monaco (Oliver).
 - Supabase usage note: the app reads 8 Supabase tables directly (lib/api.ts fetchRawDirectory) on every refresh (12 h cache per device); the site builds read through .sb-cache (only changed tables re-download). Moving the app to read the site's stayodds-directory.json (GitHub Pages) would take app traffic off Supabase entirely — offered to Oliver, not done.
+- 6 Dec 10:30 (Oliver): YouTube video titles now translated. They were never picked up because the videos page draws
+   them in the browser (assets/videos.js), so the page scan missed them in every language. scripts/translate_site.py
+   now adds data/videos.json titles to the site wording (common.json) and to the app's hotels.json (Watch tab). The 38
+   current titles are hand-written in ja/zh-Hans/ko/fa/id (data/i18n-batches/093.txt); the daily free-tier
+   translate-site.yml run fills es/fr/de/it/pt-BR/ar, and new videos' titles are picked up by that same run.
+   Chapter labels (506) are still English; Fat Voyage write-up lines (62, "Fat Approved/Favorite/Legend, scored
+   x/20 by Fat Voyage…") are still English, both waiting on Oliver.
