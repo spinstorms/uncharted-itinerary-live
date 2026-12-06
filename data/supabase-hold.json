@@ -1,4 +1,4 @@
 {
- "hold": false,
- "note": "Oliver 5 Dec 2026: hold every Supabase write in data/supabase-queue/ until he says everything is finished; then run flush-supabase-queue.yml and set hold to false."
+ "hold": true,
+ "note": "STANDING RULE (Oliver, 6 Dec 2026 10:10): no Supabase writes at all unless Oliver specifically approves. Every write is queued in data/supabase-queue/; send them all at once with flush-supabase-queue.yml only after his approval. Do not set this to false."
 }
