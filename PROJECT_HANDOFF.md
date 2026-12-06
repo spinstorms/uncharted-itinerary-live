@@ -960,3 +960,4 @@ Left (in this order, after Oliver approves the one Supabase send):
   ingest with ingest.py (Tripadvisor, >=20 reviews to count), xparse.js + ingest_x.py (Booking/Expedia/Hotels.com) and
   write soG into data/google-ratings.json; remove hotels Google marks permanently closed; then a second pass of plain
   "<name> <town>" searches for the ones with no Google panel.
+- 16:55 check-in: translate run finished ja/fa/id/ar/de/es/fr/it/pt-BR; ko + zh-Hans still running. Hotel text left untranslated in ja is only guests' own words (water-evidence quotes, review headlines), which stay as written. Templates from 16:45 confirmed live (ja/de/ar). Oliver's Mac went offline mid-scan; the built-in browser's stayodds-lang was set to "de" for testing — remove it (localStorage.removeItem('stayodds-lang')) when the Mac is back.
