@@ -44,6 +44,12 @@ SKIP_DOMAINS = (
 )
 
 
+# registrable domains that are guides/aggregators that put the hotel's name in a subdomain or path, not the hotel itself
+AGGREGATOR_WORDS = ("hotelsin", "hotels-", "-hotels", "dubrovnikhotels", "hotelmotel", "tourism", "visit", "destination", "experience", "construction", "memphishotels",
+                    "meridanhotel", "amsterdamuhotel", "opatijacroatia", "ljubljana-hotel", "hangzhouhotel", "aucklandnz",
+                    "littlerock", "franschhoek.org", "ambergriscaye", "hermanus", ".site", "hotelsof", "booking", "guide")
+
+
 def registrable(host: str) -> str:
     """example.co.uk / example.com: the part a hotel buys (aggregators put the hotel's name in a subdomain instead)."""
     parts = host.split(".")
@@ -129,7 +135,8 @@ def main() -> int:
     found_p = ROOT / "data" / "hotel-sites-found.json"  # sites found by the browser search run (name word in the domain)
     if found_p.exists():
         for k, v in (json.loads(found_p.read_text(encoding="utf-8")).get("sites") or {}).items():
-            if v and k not in known:
+            reg = registrable(urllib.parse.urlparse(v).netloc.lower()) if v else ""
+            if v and k not in known and not any(b in reg for b in AGGREGATOR_WORDS):
                 known[k] = v
     # a hotel that had no site before gets another go once one is known
     for k in list(todo["hotels"]):
