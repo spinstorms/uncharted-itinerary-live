@@ -14,7 +14,7 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 6. Lines older than 12 hours with no commit from that session can be treated as finished.
 
 ## Now
-- 2026-12-06 17:50 · cloud agent "walker/logos" · Walker Hotel Index rows (done), brand logo aliases + new logos:
+- 2026-12-06 17:50 · cloud agent "walker/logos" · PAUSED 19:45 (Oliver) – see PROJECT_HANDOFF "Logos paused" · Walker Hotel Index rows (done), brand logo aliases + new logos:
   `scripts/build_insights.py` (BRAND_NORMALISE/BRAND_ALIAS only), `data/brand-logos.json`, `assets/brand-logos/`, `data/brand-raw-map.json`,
   new `data/hotel-logos.json` + `assets/hotel-logos/` (per-hotel logos for independents), logo workflow/script.
   App (stayscore-app): lib/widgetSync.ts (BRAND_ALIASES, brandLogoSource), lib/bundledMedia.ts (logo maps), components/BrandPlate.tsx,

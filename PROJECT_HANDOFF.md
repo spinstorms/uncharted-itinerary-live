@@ -1059,3 +1059,22 @@ Logos (Oliver: "I don't want any missing logos"):
 - Next: sync-free-data-to-supabase.yml (started 18:52) → flush-supabase-queue.yml → hourly sync / apply-pending-reviews rebuilds the
   directory + app-tables.json so the site and apps show them. complete-hotels.yml (LiteAPI photos/pins/facts) for the 175 ids is still to
   do – check LiteAPI cost first.
+
+#### Logos paused (Oliver, 19:41) – exactly where it stopped and how to resume
+- Done and pushed: Walker index rows (queued), 53 brand logos + aliases, all 209 hotels named on /insights/ have logos,
+  brand tab rings fixed (Oberoi etc.), hotel pages use hotel logos.
+- Bulk independents: find-hotel-logos.yml run 47691136767 was CANCELLED after chunk 1 (commit 5474084). Totals now:
+  data/hotel-logos.json 271 hotels (158 of them "auto": true – NOT yet checked by eye), data/hotel-logos-todo.json 53.
+- Browser search for official sites stopped at 1,864 of 2,082 hotels in data/hotel-logo-search-queue.json; 1,767 sites
+  found, saved in data/hotel-sites-found.json ("searched" lists the ids already done). The search ran in the built-in
+  browser's bing.com tab (localStorage soHQ/soHR); the loop is stopped.
+- To resume: (1) review the 158 auto logos (render assets/hotel-logos/*.png for the "auto" ids on white; replace bad ones
+  by listing a better source in data/logo-downloads.json with "redo": true – that file triggers fetch-listed-logos.yml);
+  (2) search the remaining 218 queue ids (not in "searched") and add their sites to hotel-sites-found.json;
+  (3) start find-hotel-logos.yml by bumping "run" in data/hotel-logo-run.json (chunks of 150, commits each chunk; hotels in
+  the todo file with "no official site" are retried automatically once a site is known); (4) work through the todo file.
+- App: NOT shipped (no OTA). Code in /tmp/stayscore-app branch logos-tmp (commit e03d780) and
+  /home/claude/app-logos-code.patch; run scripts/sync-logos-from-site.py again before shipping so it bundles the latest
+  hotel logos. Needs a session authorised to push spinstorms/stayscore-app.
+- Wrong YouTube rows (K6uhrj-kSJI on 7 other Four Seasons, Rock House Negril video on rock-house-turks-caicos) still
+  waiting for Oliver's OK to delete.
