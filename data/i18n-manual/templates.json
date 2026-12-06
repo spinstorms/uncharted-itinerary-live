@@ -3361,6 +3361,19 @@
 "pt-BR": "abaixo de £{0}",
 "zh-Hans": "低于 £{0}"
 },
+"with exact source counts across {0} global hotels.": {
+"ar": "مع عدد المصادر الدقيق لكل فندق من {0} فندقًا حول العالم.",
+"de": "mit genauer Quellenzahl für {0} Hotels weltweit.",
+"es": "con el número exacto de fuentes en {0} hoteles de todo el mundo.",
+"fa": "با تعداد دقیق منابع برای {0} هتل در سراسر جهان.",
+"fr": "avec le nombre exact de sources pour {0} hôtels dans le monde.",
+"id": "dengan jumlah sumber yang tepat untuk {0} hotel di seluruh dunia.",
+"it": "con il numero esatto di fonti per {0} hotel nel mondo.",
+"ja": "（世界{0}軒のホテルについて正確な情報源数を表示）。",
+"ko": "전 세계 {0}개 호텔의 정확한 출처 수와 함께 표시됩니다.",
+"pt-BR": "com o número exato de fontes em {0} hotéis no mundo.",
+"zh-Hans": "并显示全球 {0} 家酒店的确切来源数量。"
+},
 "{0} / {1} Total": {
 "ar": "{0} / {1} المجموع",
 "de": "{0} / {1} gesamt",

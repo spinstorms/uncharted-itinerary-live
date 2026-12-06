@@ -448,6 +448,33 @@ def shards(dist: Path) -> None:
         for k, tr in manual.vocab().get("place", {}).items():
             if tr.get(lang):
                 common.setdefault(k, cache.get(k) or tr[lang])
+        # Page text with a count in it ("any of our 3,967 properties") changes every build, so the exact key stops
+        # matching. Add such sentences with their numbers as {0}, {1}... (the page script tries that form too),
+        # taking the translation from any earlier count of the same sentence.
+        numre = re.compile(r"\d[\d,]*(?:\.\d+)?")
+
+        def numify(x: str) -> str:
+            k = iter(range(99))
+            return numre.sub(lambda m_: "{%d}" % next(k), x)
+
+        page_pats = {numify(s0) for s0 in counts if any(len(n.replace(",", "")) >= 3 for n in numre.findall(s0))}
+        for s0, t0 in cache.items():
+            if not t0 or t0 == s0 or not re.search(r"\d{3}|\d,\d{3}", s0):
+                continue
+            pat = numify(s0)
+            if pat not in page_pats or pat in common:
+                continue
+            t1, ok = t0, True
+            for i, n in enumerate(numre.findall(s0)):
+                for v in (n, n.replace(",", ""), n.replace(",", "."), n.replace(",", "\u00a0"), n.replace(",", " "), n.replace(",", "\u202f")):
+                    if v in t1:
+                        t1 = t1.replace(v, "{%d}" % i, 1)
+                        break
+                else:
+                    ok = False
+                    break
+            if ok:
+                common[pat] = t1
         (out / "common.json").write_text(json.dumps(common, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
         n = 0
         for pk, strs in pages.items():
