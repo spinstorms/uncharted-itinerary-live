@@ -1133,6 +1133,132 @@
    "manual": true,
    "auto": true,
    "note": "Logo from the hotel's site (found via data/official-sites.json)"
+  },
+  "sabi-sabi-earth-lodge": {
+   "name": "Sabi Sabi Earth Lodge",
+   "file": "assets/hotel-logos/sabi-sabi-earth-lodge.png",
+   "source": "https://www.sabisabi.com/",
+   "image": "https://www.sabisabi.com/application/files/thumbnails/image_836x752/7217/7254/5718/sabi-sabi-collection-final-logo-web_p3.png?fID=39679&ftid=28&d=0",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via data/official-sites.json)"
+  },
+  "somalisa-camp": {
+   "name": "Somalisa Camp",
+   "file": "assets/hotel-logos/somalisa-camp.png",
+   "source": "https://africanbushcamps.com/experiences/somalisa-camp/",
+   "image": "inline SVG on https://africanbushcamps.com/experiences/somalisa-camp/",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via data/official-sites.json)"
+  },
+  "tayuta": {
+   "name": "TAYUTA",
+   "file": "assets/hotel-logos/tayuta.png",
+   "source": "https://amakusa-tayuta.com/",
+   "image": "https://amakusa-tayuta.com/assets/img/svg/logo-w.svg",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via data/official-sites.json)"
+  },
+  "the-reserve-hotel": {
+   "name": "The Reserve Hotel",
+   "file": "assets/hotel-logos/the-reserve-hotel.png",
+   "source": "https://www.savoysignature.com/thereservehotel/en/",
+   "image": "https://www.savoysignature.com/media/11152/logo_70.png",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via data/official-sites.json)"
+  },
+  "the-royal-madikwe-luxury-safari-villas": {
+   "name": "The Royal Madikwe Luxury Safari Lodge",
+   "file": "assets/hotel-logos/the-royal-madikwe-luxury-safari-villas.png",
+   "source": "https://royalmadikwe.com/",
+   "image": "inline SVG on https://royalmadikwe.com/",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via data/official-sites.json)"
+  },
+  "villa-rene-lalique": {
+   "name": "Villa René Lalique",
+   "file": "assets/hotel-logos/villa-rene-lalique.png",
+   "source": "https://villarenelalique.com/en/",
+   "image": "https://villarenelalique.com/bundles/apiciuswebsite/images/logo-full.svg",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via data/official-sites.json)"
+  },
+  "1884-norderney": {
+   "name": "1884 Norderney",
+   "file": "assets/hotel-logos/1884-norderney.png",
+   "source": "https://1884-norderney.de/",
+   "image": "https://1884-norderney.de/wp-content/uploads/2023/03/NORDERNEY-logo.svg",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via data/official-sites.json)"
+  },
+  "abbots-grange-manor-house": {
+   "name": "Abbots Grange Manor House",
+   "file": "assets/hotel-logos/abbots-grange-manor-house.png",
+   "source": "https://www.abbotsgrange.com/",
+   "image": "https://www.abbotsgrange.com/wp-content/uploads/2024/12/logo-gold-tmp-2.png",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via data/official-sites.json)"
+  },
+  "alpenresort-schwarz": {
+   "name": "Alpenresort Schwarz",
+   "file": "assets/hotel-logos/alpenresort-schwarz.png",
+   "source": "https://www.schwarz.at/en",
+   "image": "https://www.schwarz.at/images/logos/schwarz-logo-dunkelgruen.svg",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via data/official-sites.json)"
+  },
+  "foxhill-manor": {
+   "name": "Foxhill Manor",
+   "file": "assets/hotel-logos/foxhill-manor.png",
+   "source": "https://foxhillmanor.com/",
+   "image": "https://foxhillmanor.com/wp-content/uploads/2018/12/foxhill-manor-logo-1.svg",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via data/official-sites.json)"
+  },
+  "genieer-romantikhotel-das-schiff": {
+   "name": "Genießer - & Romantikhotel DAS SCHIFF",
+   "file": "assets/hotel-logos/genieer-romantikhotel-das-schiff.png",
+   "source": "https://www.schiff-hittisau.com/en/das-schiff",
+   "image": "https://www.schiff-hittisau.com/_next/image?url=https%3A%2F%2Fcms.schiff-hittisau.com%2Fmedia%2Fpages%2Fglobal-images%2Fd46e7dbf56-1697633720%2Flogo_romantik_hotel-x160.png&w=768&q=75",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via data/official-sites.json)"
+  },
+  "le-mas-les-eydins": {
+   "name": "Le Mas les Eydins",
+   "file": "assets/hotel-logos/le-mas-les-eydins.png",
+   "source": "https://www.leseydins.com/en",
+   "image": "https://www.leseydins.com/imagecache/logo/brand_logo.png",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via data/official-sites.json)"
+  },
+  "limestone-santorini": {
+   "name": "Limestone Santorini",
+   "file": "assets/hotel-logos/limestone-santorini.png",
+   "source": "https://limestonesantorini.com/",
+   "image": "https://limestonesantorini.com/wp-content/uploads/limestone-logo-final.svg",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via data/official-sites.json)"
+  },
+  "magee-homestead": {
+   "name": "Magee Homestead",
+   "file": "assets/hotel-logos/magee-homestead.png",
+   "source": "https://www.brushcreekranch.com/magee-homestead",
+   "image": "https://website.brushcreekranch.com/magee-homestead/wp-content/uploads/sites/4/2022/08/bcr-logo-footer.svg",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via data/official-sites.json)"
   }
  }
 }
