@@ -1772,6 +1772,19 @@
 "pt-BR": "Hotéis ({0} noites · {1}/{2} ao vivo)",
 "zh-Hans": "酒店({0} 晚 · {1}/{2} 实时)"
 },
+"Hotels guests rate {0} or higher ({1}+ reviews), cheapest first. Each price was checked for {2} nights, {3} adults on three dates about {4}, {5} and {6} months ahead; we show the middle price per night, and only for hotels whose booking listing we confirmed is the same hotel. Prices change, so check your own dates.": {
+"ar": "فنادق يقيّمها النزلاء بـ{0} أو أكثر (أكثر من {1} مراجعة)، من الأرخص. فحصنا كل سعر لـ{2} ليلتين و{3} بالغين في ثلاثة تواريخ بعد نحو {4} و{5} و{6} أشهر، ونعرض السعر الأوسط لليلة، وفقط للفنادق التي تأكدنا أن صفحة حجزها للفندق نفسه. الأسعار تتغير، فتحقق من تواريخك.",
+"de": "Hotels, die Gäste mit {0} oder mehr bewerten ({1}+ Bewertungen), günstigste zuerst. Jeder Preis wurde für {2} Nächte und {3} Erwachsene an drei Terminen etwa {4}, {5} und {6} Monate im Voraus geprüft; wir zeigen den mittleren Preis pro Nacht, und nur für Hotels, deren Buchungseintrag nachweislich dasselbe Hotel ist. Preise ändern sich, also prüfe deine eigenen Daten.",
+"es": "Hoteles que los huéspedes puntúan con {0} o más ({1}+ reseñas), del más barato al más caro. Cada precio se comprobó para {2} noches y {3} adultos en tres fechas, a unos {4}, {5} y {6} meses vista; mostramos el precio medio por noche, y solo de hoteles cuyo anuncio de reserva confirmamos que es el mismo hotel. Los precios cambian, así que consulta tus fechas.",
+"fa": "هتل‌هایی که مهمانان به آن‌ها {0} یا بیشتر داده‌اند (بیش از {1} نقد)، از ارزان‌ترین. هر قیمت برای {2} شب و {3} بزرگسال در سه تاریخ، حدود {4}، {5} و {6} ماه بعد بررسی شده؛ قیمت میانهٔ هر شب را نشان می‌دهیم، آن هم فقط برای هتل‌هایی که مطمئن شدیم صفحهٔ رزروشان مربوط به همان هتل است. قیمت‌ها تغییر می‌کنند، پس تاریخ‌های خودتان را بررسی کنید.",
+"fr": "Hôtels notés {0} ou plus par les clients ({1}+ avis), du moins cher au plus cher. Chaque prix a été vérifié pour {2} nuits et {3} adultes à trois dates, environ {4}, {5} et {6} mois à l'avance ; nous affichons le prix médian par nuit, et seulement pour les hôtels dont nous avons vérifié que l'annonce de réservation correspond bien au même hôtel. Les prix changent : vérifiez vos propres dates.",
+"id": "Hotel yang dinilai tamu {0} atau lebih ({1}+ ulasan), dari yang termurah. Setiap harga dicek untuk {2} malam, {3} dewasa pada tiga tanggal sekitar {4}, {5}, dan {6} bulan ke depan; kami menampilkan harga tengah per malam, dan hanya untuk hotel yang listing pemesanannya sudah kami pastikan hotel yang sama. Harga bisa berubah, jadi cek tanggal Anda sendiri.",
+"it": "Hotel valutati {0} o più dagli ospiti ({1}+ recensioni), dal più economico. Ogni prezzo è stato verificato per {2} notti e {3} adulti in tre date, circa {4}, {5} e {6} mesi prima; mostriamo il prezzo medio a notte, e solo per gli hotel di cui abbiamo confermato che l'annuncio di prenotazione è lo stesso hotel. I prezzi cambiano, quindi controlla le tue date.",
+"ja": "ゲスト評価{0}以上（レビュー{1}件以上）のホテルを安い順に表示。各料金は約{4}か月後・{5}か月後・{6}か月後の3つの日程で、{2}泊・大人{3}名で確認し、1泊あたりの中央値を表示しています。予約サイトの掲載が同じホテルだと確認できたものだけです。料金は変わるため、ご自身の日程でご確認ください。",
+"ko": "투숙객 평점 {0}점 이상(리뷰 {1}개 이상) 호텔을 저렴한 순으로 보여 줍니다. 요금은 약 {4}·{5}·{6}개월 뒤 세 날짜에 {2}박, 성인 {3}명 기준으로 확인했으며, 1박 중간값을 표시합니다. 예약 사이트 등록 정보가 같은 호텔임을 확인한 곳만 포함했습니다. 요금은 바뀌니 원하는 날짜로 확인하세요.",
+"pt-BR": "Hotéis com nota {0} ou mais dos hóspedes ({1}+ avaliações), do mais barato ao mais caro. Cada preço foi verificado para {2} noites e {3} adultos em três datas, cerca de {4}, {5} e {6} meses à frente; mostramos o preço mediano por noite, e só para hotéis cujo anúncio de reserva confirmamos ser o mesmo hotel. Os preços mudam, então confira suas datas.",
+"zh-Hans": "住客评分 {0} 分及以上（{1}+ 条点评）的酒店，按价格从低到高排列。每个价格都按 {2} 晚、{3} 位成人，在约 {4}、{5} 和 {6} 个月后的三个日期查询；我们显示每晚的中间价，且只列出已确认预订页面为同一家酒店的价格。价格会变动，请以您自己的日期为准。"
+},
 "Insights by brand": {
 "ar": "رؤى حسب العلامة",
 "de": "Einblicke nach Marke",
@@ -2144,6 +2157,19 @@
 "ko": "세계 {0}위 ({1}) +{2}",
 "pt-BR": "Nº {0} do mundo ({1}) +{2}",
 "zh-Hans": "全球第 {0}（{1}）+{2}"
+},
+"Northern Lights, Christmas markets, winter sun, overwater villas, safari camps, ski chalets and more, each ranked by StayOdds score.": {
+"ar": "الشفق القطبي وأسواق عيد الميلاد وشمس الشتاء والفلل فوق الماء ومخيمات السفاري وشاليهات التزلج وغيرها، وكلها مرتبة حسب تقييم StayOdds.",
+"de": "Polarlichter, Weihnachtsmärkte, Wintersonne, Overwater-Villen, Safari-Camps, Ski-Chalets und mehr, jeweils nach StayOdds-Score sortiert.",
+"es": "Auroras boreales, mercados navideños, sol de invierno, villas sobre el agua, campamentos de safari, chalets de esquí y más, cada uno ordenado por puntuación StayOdds.",
+"fa": "شفق قطبی، بازارهای کریسمس، آفتاب زمستانی، ویلاهای روی آب، کمپ‌های سافاری، شاله‌های اسکی و بیشتر، هر کدام به ترتیب امتیاز StayOdds.",
+"fr": "Aurores boréales, marchés de Noël, soleil d'hiver, villas sur pilotis, camps de safari, chalets de ski et plus encore, chacun classé selon le score StayOdds.",
+"id": "Aurora, pasar Natal, matahari musim dingin, vila di atas air, kamp safari, chalet ski, dan lainnya, masing-masing diurutkan menurut skor StayOdds.",
+"it": "Aurora boreale, mercatini di Natale, sole d'inverno, ville sull'acqua, campi safari, chalet da sci e altro, ciascuno ordinato per punteggio StayOdds.",
+"ja": "オーロラ、クリスマスマーケット、冬の太陽、水上ヴィラ、サファリキャンプ、スキーシャレーなど、それぞれStayOddsスコア順に紹介。",
+"ko": "오로라, 크리스마스 마켓, 겨울 햇살, 수상 빌라, 사파리 캠프, 스키 샬레 등 각각 StayOdds 점수순으로 정리했습니다.",
+"pt-BR": "Aurora boreal, mercados de Natal, sol de inverno, villas sobre a água, acampamentos de safári, chalés de esqui e mais, cada um ordenado pela nota StayOdds.",
+"zh-Hans": "北极光、圣诞市集、冬季阳光、水上别墅、野生动物营地、滑雪木屋等，均按 StayOdds 评分排序。"
 },
 "Nov": {
 "ar": "نوفمبر",
@@ -3867,6 +3893,19 @@
 "ko": "Travel + Leisure 목록의 호텔 {1}곳 중 {0}곳이 StayOdds에 발표 순서대로 있습니다. 출처",
 "pt-BR": "{0} dos {1} hotéis da lista da Travel + Leisure estão no StayOdds, na ordem publicada. Fonte",
 "zh-Hans": "Travel + Leisure 榜单上的 {1} 家酒店中有 {0} 家收录于 StayOdds,按公布顺序排列。来源"
+},
+"{0} of {1} hotels priced": {
+"ar": "أسعار {0} من {1} فندقًا",
+"de": "{0} von {1} Hotels mit Preis",
+"es": "{0} de {1} hoteles con precio",
+"fa": "قیمت {0} هتل از {1} هتل",
+"fr": "{0} hôtels sur {1} avec un prix",
+"id": "{0} dari {1} hotel ada harganya",
+"it": "{0} hotel su {1} con prezzo",
+"ja": "{1}軒中{0}軒の料金を掲載",
+"ko": "{1}개 중 {0}개 호텔 요금 확인",
+"pt-BR": "{0} de {1} hotéis com preço",
+"zh-Hans": "{1} 家中 {0} 家有价格"
 },
 "{0} of {1} sites agree": {
 "ar": "{0} من {1} مواقع متفقة",
