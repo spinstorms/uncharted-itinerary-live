@@ -15732,6 +15732,87 @@
    "manual": true,
    "auto": true,
    "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "azuma-farm-koiwai": {
+   "name": "AZUMA FARM Koiwai",
+   "file": "assets/hotel-logos/azuma-farm-koiwai.png",
+   "source": "https://azumafarms.com/",
+   "image": "https://azumafarms.com/wp-content/uploads/2026/02/logo_b.svg",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "beckerwyc-house": {
+   "name": "Beckerwyc House",
+   "file": "assets/hotel-logos/beckerwyc-house.png",
+   "source": "https://www.beckerwychouse.no/",
+   "image": "https://images.squarespace-cdn.com/content/v1/65b388ae1fb18442c5c91c5a/ee9f6e78-bd4f-4859-848a-fdb1c462e886/beckerwyc+house+logo+hvit+25.png?format=1500w",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "casa-caban-hayama": {
+   "name": "Casa CABaN HAYAMA",
+   "file": "assets/hotel-logos/casa-caban-hayama.png",
+   "source": "https://casacaban-hayama.com/en/",
+   "image": "https://casacaban-hayama.com/cpnt/images/logo_page.svg",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "grand-luxxe-residence-club-beach": {
+   "name": "Grand Luxxe Residence Club Beach",
+   "file": "assets/hotel-logos/grand-luxxe-residence-club-beach.png",
+   "source": "https://www.vidanta.com/web/riviera-maya/grand-luxxe",
+   "image": "https://www.vidanta.com/documents/d/global/logo-vidanta?download=true",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "hotel-biaclyn-hakodate": {
+   "name": "Hotel Biaclyn Hakodate",
+   "file": "assets/hotel-logos/hotel-biaclyn-hakodate.png",
+   "source": "https://www.biaclyn.com/en/",
+   "image": "https://www.biaclyn.com/wp/wp-content/themes/biaclyn/assets/img/common/logo_mainColor.webp",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "klaserie-drift-safari-camps": {
+   "name": "Klaserie Drift Safari Camps",
+   "file": "assets/hotel-logos/klaserie-drift-safari-camps.png",
+   "source": "https://www.klaseriedrift.co.za/",
+   "image": "https://b-cdn.springnest.com/media/img/zp/klaseriedriftd01bdab.png",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "lilly-lindenberg": {
+   "name": "Lilløy Lindenberg",
+   "file": "assets/hotel-logos/lilly-lindenberg.png",
+   "source": "https://www.thelindenberg.com/en/hotels/lilloey/",
+   "image": "https://www.thelindenberg.com/wp-content/uploads/2022/12/regular-black.svg",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "star-tower-studio-city-macao": {
+   "name": "Star Tower - Studio City Macao",
+   "file": "assets/hotel-logos/star-tower-studio-city-macao.png",
+   "source": "https://www.studiocity-macau.com/en/hotels/star-tower",
+   "image": "https://dt6bhtsl5ivrb.cloudfront.net/assets/public/2025-05/Logo.png.webp?VersionId=lhQc0oV3E..ax6gFipRF7iCFTcTCaZsd",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "tsuruko": {
+   "name": "Tsuruko",
+   "file": "assets/hotel-logos/tsuruko.png",
+   "source": "https://www.tsuruko.net/",
+   "image": "https://www.tsuruko.net/common/img/common_logo.svg",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
   }
  }
 }
