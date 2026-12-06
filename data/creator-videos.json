@@ -1,0 +1,26 @@
+{
+ "note": "Creator videos added by hand; upserted into youtube_reviews by scripts/add_creator_videos.py (property_id,source_url).",
+ "rows": [
+  {
+   "property_id": "four-seasons-yacht-i",
+   "creator_name": "Ryan Walker (@ryanwalkerT5)",
+   "source_url": "https://www.youtube.com/watch?v=7yRwznmw3Qc",
+   "sentiment": "Not recommended",
+   "takeaway": "Verified Walker Hotel Index Score: 29/50 (58/100) — Ambiance 7.5/10 • Room 6/10 • Dining 5/10 • Service 4.5/10 • It-Factor 6/10. Says he can't recommend it in its current state."
+  },
+  {
+   "property_id": "four-seasons-yacht-i",
+   "creator_name": "Trek Trendy",
+   "source_url": "https://www.youtube.com/watch?v=goSwUSCApBc",
+   "sentiment": "Review",
+   "takeaway": "Seven nights on board. No score; finds signing for every meal and drink at odds with the price."
+  },
+  {
+   "property_id": "four-seasons-yacht-i",
+   "creator_name": "Justin Tse",
+   "source_url": "https://www.youtube.com/watch?v=crpmm4YKITM",
+   "sentiment": "Tour",
+   "takeaway": "A tour of the yacht."
+  }
+ ]
+}
