@@ -1041,3 +1041,20 @@ Logos (Oliver: "I don't want any missing logos"):
    bulk run so the app bundles the new hotel logos (~10 KB each; 113 now = 1.4 MB). Widgets pick up new brand logos at
    the next native build automatically (plugins/withStayOddsExtensions.js copies assets/brand-logos); hotel logos in
    widgets would need widgetLogoKey to take the hotel id (next-build item, not written).
+
+### 6 Dec 2026 (18:55): Flip-Flop new hotels filled by the browser data run (done)
+- 175 new hotels (added from Oliver's Flip-Flop map, written to Supabase in the 17:xx and 18:20 flushes) now have: Tripadvisor 174
+  (Hilton Vallarta Riviera left blank: only the older Hilton Puerto Vallarta Resort listing found), Google 168 (Google business panel),
+  Booking.com / Expedia / Hotels.com / Telegraph 387 rows. Files: data/tripadvisor.json, google-ratings.json, browser-extra-sources.json.
+- Left out on purpose: Barceló Maya Riviera Google (may be the whole Barceló Maya complex), Marriott Puerto Vallarta Google (47-review
+  sub-listing vs 4,976 on Tripadvisor), Lindner Vienna Am Belvedere Google (panel shows another name).
+- Pins: Royal Victoria Hotel is in Tunis (5 place de la Victoire), not Sousse – fixed in property-corrections.json. W Bogota pin fixed
+  (Av. Carrera 9 #115-30). Other new hotels' Google addresses match their city/country.
+- Open for Oliver: Lindner Hotel Vienna Am Belvedere left Lindner on 15 Nov 2026 (lindnerhotels.com 'Goodbye' page); Verkehrsbüro runs it
+  and plans a Pullman reopening in mid-2028; Booking.com now lists it as "Hotel am Belvedere Wien". No official new name yet – keep, rename,
+  or remove? Mövenpick Karachi shows 'Temporarily closed' on Google (kept).
+- Browser method used this time: whole queue in google.com localStorage soFQ, one generic step `eval(localStorage.getItem('soRun'))`
+  (processes the current page, then location.assign to the next search), 3 per browser_batch, ~14 s apart; no CAPTCHA in 374 searches.
+- Next: sync-free-data-to-supabase.yml (started 18:52) → flush-supabase-queue.yml → hourly sync / apply-pending-reviews rebuilds the
+  directory + app-tables.json so the site and apps show them. complete-hotels.yml (LiteAPI photos/pins/facts) for the 175 ids is still to
+  do – check LiteAPI cost first.

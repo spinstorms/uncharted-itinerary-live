@@ -14,10 +14,6 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 6. Lines older than 12 hours with no commit from that session can be treated as finished.
 
 ## Now
-- 2026-12-06 18:20 · cloud chat "flip-flop data run" (session_01LHrGLGXb1PscB8tLQAt5jt) · browser data run for the 175 new Flip-Flop hotels
-  (Tripadvisor/Google/Booking/Expedia → `data/tripadvisor.json`, `data/google-ratings.json`, `data/browser-extra-sources.json`, renames/closures in
-  `data/property-corrections.json` for those ids only); `scripts/browser/ta/queue-flipflop.json`. Also running flush-supabase-queue.yml now
-  (Oliver 18:11: Supabase uploads are fine any time; only downloads need his check).
 - 2026-12-06 17:50 · cloud agent "walker/logos" · Walker Hotel Index rows (done), brand logo aliases + new logos:
   `scripts/build_insights.py` (BRAND_NORMALISE/BRAND_ALIAS only), `data/brand-logos.json`, `assets/brand-logos/`, `data/brand-raw-map.json`,
   new `data/hotel-logos.json` + `assets/hotel-logos/` (per-hotel logos for independents), logo workflow/script.
@@ -30,6 +26,7 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 ## Requests
 
 ## Done today (6 Dec)
+- cloud chat "flip-flop data run": 175 new Flip-Flop hotels got Tripadvisor/Google/booking-site ratings (browser run); W Bogota + Royal Victoria pins fixed; queue flushed 18:20.
 - cloud chat "translations": site + apps translated in all 11 languages (only names and guests' own words stay English); 15-min check-ins stopped; morning check booked 7 Dec 09:00.
 - cloud chat "insights/prices": uncharteditinerary.com home page now leads with intro, written reviews and guides (AdSense thin-content fix).
 - cloud chat "insights/prices": insights brand logos + priced counts; website guest-ratings design E; press band; guide nav;
