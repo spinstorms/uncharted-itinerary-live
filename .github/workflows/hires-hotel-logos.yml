@@ -1,0 +1,49 @@
+name: Sharper hotel logos (free, official sites)
+
+# Re-downloads each hotel logo at the best size its official site offers (SVG drawn large, full-size files) and keeps
+# it only when it is the same logo as the checked one (scripts/hires_hotel_logos.py). Output: assets/hotel-logos-hd/
+# and data/hotel-logos-hd.json. Used by the apps (widgets, Live Activity, Watch, CarPlay, pins, hotel pages).
+# No Supabase, no paid APIs. Commits after every chunk.
+on:
+  workflow_dispatch:
+    inputs:
+      checked_only:
+        description: "Only logos already checked by eye"
+        type: boolean
+        default: true
+      chunks:
+        description: "Chunks of 120 hotels"
+        default: "4"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: hires-hotel-logos
+  cancel-in-progress: false
+
+jobs:
+  hires:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install --quiet pillow cairosvg
+      - name: Sharper logos in chunks, committing each
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          CH="${{ inputs.chunks }}"; CH="${CH:-4}"
+          FLAG=""; [ "${{ inputs.checked_only }}" = "true" ] && FLAG="--checked-only"
+          for c in $(seq 1 "$CH"); do
+            python3 scripts/hires_hotel_logos.py $FLAG --limit 120 --minutes 40 || true
+            git add assets/hotel-logos-hd data/hotel-logos-hd.json || true
+            git diff --cached --quiet && break
+            git commit -q -m "Sharper hotel logos (chunk $c)"
+            for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q origin main && break; sleep 15; done
+          done
