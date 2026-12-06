@@ -23,6 +23,8 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 - 2026-12-06 17:50 · cloud agent "walker/logos" · Walker Hotel Index rows (done), brand logo aliases + new logos:
   `scripts/build_insights.py` (BRAND_NORMALISE/BRAND_ALIAS only), `data/brand-logos.json`, `assets/brand-logos/`, `data/brand-raw-map.json`,
   new `data/hotel-logos.json` + `assets/hotel-logos/` (per-hotel logos for independents), logo workflow/script.
+  App (stayscore-app): lib/widgetSync.ts (BRAND_ALIASES, brandLogoSource), lib/bundledMedia.ts (logo maps), components/BrandPlate.tsx,
+  LogoPinIcons.tsx, TripRouteMap.native.tsx (logo lookup only), assets/brand-logos + assets/hotel-logos, insights.tsx logoForKey.
 - 2026-12-06 17:40 · cloud chat "insights/prices" · prices: `scripts/normalize_regions_and_prices.py`, `data/price-snapshots.json`,
   LiteAPI links in `data/property-corrections.json` (`nuitee_hotel_id` only), `scripts/match_liteapi_missing.py`, Booking.com price
   checks for hotels LiteAPI doesn't list (`data/booking-prices.json`, new).
