@@ -2089,6 +2089,377 @@
    "name": "Balzac",
    "site": "https://balzac-paris.com/",
    "why": "site https://balzac-paris.com/: <urlopen error _ssl.c:994: The handshake operation timed out>"
+  },
+  "hansar-bangkok": {
+   "name": "Hansar Bangkok",
+   "why": "no official site found in search"
+  },
+  "hotel-greystone": {
+   "name": "Hotel Greystone",
+   "site": "https://www.greystonehotel.com/",
+   "why": "site https://www.greystonehotel.com/: <urlopen error timed out>"
+  },
+  "hotel-puntagrande": {
+   "name": "Hotel Puntagrande ",
+   "site": "https://hotelpuntagrande.com/",
+   "why": "site https://hotelpuntagrande.com/: <urlopen error _ssl.c:994: The handshake operation timed out>"
+  },
+  "hotel-saint-cecilia": {
+   "name": "Hotel Saint Cecilia",
+   "why": "no official site found in search"
+  },
+  "hotel-topazz-lamee": {
+   "name": "Hotel Topazz Lamee",
+   "site": "https://www.hoteltopazzlamee.com/",
+   "why": "no logo on the site"
+  },
+  "izumo-hotel-the-cliff": {
+   "name": "Izumo Hotel The Cliff",
+   "site": "https://hotel-the-cliff.jp/",
+   "why": "no logo on the site"
+  },
+  "kamalame-cay-bahamas": {
+   "name": "Kamalame Cay",
+   "site": "https://www.kamalame.com/",
+   "why": "no logo on the site"
+  },
+  "lotte-hotel-jeju": {
+   "name": "LOTTE HOTEL JEJU",
+   "site": "https://www.lottehotel.com/",
+   "why": "no logo on the site"
+  },
+  "la-cheneaudiere": {
+   "name": "La Cheneaudière",
+   "site": "https://www.cheneaudiere.com/",
+   "why": "no logo on the site"
+  },
+  "la-mirande": {
+   "name": "La Mirande",
+   "site": "https://lamirande.hotelavignon.org/",
+   "why": "no logo on the site"
+  },
+  "la-villa-calvi": {
+   "name": "La Villa Calvi",
+   "site": "https://ha-tel-la-villa.location-calvi.com/",
+   "why": "no logo on the site"
+  },
+  "landhaus-severin-s-morsum-kliff": {
+   "name": "Landhaus Severin*s Morsum Kliff",
+   "site": "https://www.landhaus-severins.de/",
+   "why": "no logo on the site"
+  },
+  "le-germain-charlevoix-hotel-spa": {
+   "name": "Le Germain Charlevoix Hotel & Spa",
+   "why": "no official site found in search"
+  },
+  "le-mirador-resort-spa": {
+   "name": "Le Mirador Resort & Spa",
+   "site": "https://www.mirador.ch/",
+   "why": "no logo on the site"
+  },
+  "les-sources-de-cheverny": {
+   "name": "Les Sources de Cheverny",
+   "why": "no official site found in search"
+  },
+  "mett-barcelona": {
+   "name": "METT Barcelona",
+   "site": "https://www.metthotelsandresorts.com/",
+   "why": "site https://www.metthotelsandresorts.com/: <urlopen error timed out>"
+  },
+  "margaritaville-island-reserve-riviera-maya": {
+   "name": "Margaritaville Island Reserve Riviera Maya",
+   "why": "no official site found in search"
+  },
+  "norman": {
+   "name": "Norman",
+   "site": "https://www.hotelnorman.com/",
+   "why": "no logo on the site"
+  },
+  "zaya-nurai-island": {
+   "name": "Nurai Island Resort",
+   "site": "https://nuraiislandresort.ae-abudhabi.com/",
+   "why": "no logo on the site"
+  },
+  "nomade-temple-holbox": {
+   "name": "Nômade Temple Holbox",
+   "site": "https://nomadeholbox.com/",
+   "why": "no logo on the site"
+  },
+  "palm-house": {
+   "name": "Palm House",
+   "site": "https://www.palmhouse.com/",
+   "why": "no logo on the site"
+  },
+  "principe-forte-dei-marmi": {
+   "name": "Principe Forte dei Marmi",
+   "site": "https://www.principefortedeimarmi.com/",
+   "why": "site https://www.principefortedeimarmi.com/: <urlopen error timed out>"
+  },
+  "ryokan-onomichi-nishiyama": {
+   "name": "Ryokan Onomichi Nishiyama",
+   "site": "https://o-nishiyama.co.jp/",
+   "why": "https://o-nishiyama.co.jp/wpsite03/wp-content/uploads/2025/09/cropped-アセット-1-180: 'ascii' codec can't encode characters in position 87-90: ordinal not in range(128)"
+  },
+  "sapa-jade-hill": {
+   "name": "Sapa Jade Hill",
+   "why": "no official site found in search"
+  },
+  "taj-usha-kiran-palace-gwalior": {
+   "name": "Taj Usha Kiran Palace, Gwalior",
+   "why": "no official site found in search"
+  },
+  "tenir-eco-hotel-shymbulak-mountain-resort": {
+   "name": "Tenir Eco Hotel, Shymbulak Mountain Resort",
+   "why": "no official site found in search"
+  },
+  "the-hiramatsu-karuizawa-miyota": {
+   "name": "The Hiramatsu Karuizawa Miyota",
+   "why": "no official site found in search"
+  },
+  "the-kuala-lumpur-journal-hotel": {
+   "name": "The Kuala Lumpur Journal Hotel",
+   "why": "no official site found in search"
+  },
+  "the-lodge-at-st-edward-park": {
+   "name": "The Lodge at St. Edward Park",
+   "site": "https://www.thelodgeatstedward.com/",
+   "why": "site https://www.thelodgeatstedward.com/: HTTP Error 429: Too Many Requests"
+  },
+  "the-mining-exchange-hotel": {
+   "name": "The Mining Exchange Hotel",
+   "site": "https://www.miningexchangehotel.com/",
+   "why": "site https://www.miningexchangehotel.com/: HTTP Error 429: Too Many Requests"
+  },
+  "the-pottinger-hong-kong": {
+   "name": "The Pottinger Hong Kong",
+   "why": "no official site found in search"
+  },
+  "trump-turnberry": {
+   "name": "Trump Turnberry",
+   "site": "https://www.turnberry.co.uk/",
+   "why": "site https://www.turnberry.co.uk/: <urlopen error timed out>"
+  },
+  "arrive-austin": {
+   "name": "ARRIVE Austin",
+   "site": "https://arrive.austinhotelsweb.com/",
+   "why": "svgtext:<svg class=\"svg-icon svg-icon-header-dropdown\"> <use xmlns:xlink=\"http:/: The SVG size is undefined"
+  },
+  "ace-hotel-toronto": {
+   "name": "Ace Hotel Toronto",
+   "site": "https://acehotel.com/",
+   "why": "site https://acehotel.com/: <urlopen error timed out>"
+  },
+  "be-destination-tulum": {
+   "name": "BE Destination Tulum",
+   "why": "no official site found in search"
+  },
+  "bless-hotel-madrid": {
+   "name": "BLESS Hotel Madrid",
+   "why": "no official site found in search"
+  },
+  "bull-burford": {
+   "name": "BULL Burford",
+   "why": "no official site found in search"
+  },
+  "aman-summer-palace-beijing": {
+   "name": "Beijing Yihe Hotel (formerly Aman Summer Palace)",
+   "why": "no official site found in search"
+  },
+  "bergwelt-grindelwald-alpine-design-resort": {
+   "name": "Bergwelt Grindelwald - Alpine Design Resort",
+   "why": "no official site found in search"
+  },
+  "bless-hotel-ibiza": {
+   "name": "Bless Hotel Ibiza",
+   "why": "no official site found in search"
+  },
+  "capelongue-beaumier-hotel": {
+   "name": "Capelongue, Beaumier Hotel",
+   "why": "no official site found in search"
+  },
+  "carlisle-bay-antigua": {
+   "name": "Carlisle Bay Antigua",
+   "why": "no official site found in search"
+  },
+  "carversville-inn": {
+   "name": "Carversville Inn",
+   "why": "no official site found in search"
+  },
+  "casa-cipriani-milano": {
+   "name": "Casa Cipriani Milano",
+   "why": "no official site found in search"
+  },
+  "casadelmar": {
+   "name": "Casadelmar",
+   "why": "no official site found in search"
+  },
+  "castlemartyr-resort": {
+   "name": "Castlemartyr Resort",
+   "why": "no official site found in search"
+  },
+  "central-hotel-boutique": {
+   "name": "Central Hotel Boutique",
+   "why": "no official site found in search"
+  },
+  "chateau-st-gerlach": {
+   "name": "Château St. Gerlach",
+   "why": "no official site found in search"
+  },
+  "chateau-de-mercues": {
+   "name": "Château de Mercuès",
+   "why": "no official site found in search"
+  },
+  "chateau-de-theoule": {
+   "name": "Château de Théoule",
+   "why": "no official site found in search"
+  },
+  "clayton-hotel-members-club-cherry-creek-denver": {
+   "name": "Clayton Hotel & Members Club - Cherry Creek, Denver",
+   "why": "no official site found in search"
+  },
+  "crockfords-hotel-resorts-world-genting-malaysia": {
+   "name": "Crockfords Hotel, Resorts World Genting, Malaysia",
+   "why": "no official site found in search"
+  },
+  "crown-towers-melbourne": {
+   "name": "Crown Towers Melbourne",
+   "why": "no official site found in search"
+  },
+  "do-co-hotel-vienna": {
+   "name": "Do&Co Hotel Vienna",
+   "why": "no official site found in search"
+  },
+  "domaine-de-biar": {
+   "name": "Domaine de Biar",
+   "why": "no official site found in search"
+  },
+  "fufu-hakone": {
+   "name": "FUFU Hakone",
+   "why": "no official site found in search"
+  },
+  "flemings-mayfair": {
+   "name": "Flemings Mayfair",
+   "why": "no official site found in search"
+  },
+  "georges-blanc": {
+   "name": "Georges Blanc",
+   "why": "no official site found in search"
+  },
+  "grand-hotel-de-cala-rossa": {
+   "name": "Grand Hotel de Cala Rossa",
+   "why": "no official site found in search"
+  },
+  "hakone-gora-karaku": {
+   "name": "Hakone Gora Karaku",
+   "why": "no official site found in search"
+  },
+  "halcyon-house-cabarita": {
+   "name": "Halcyon House",
+   "why": "no official site found in search"
+  },
+  "hotel-amatte": {
+   "name": "Hotel Amatte",
+   "why": "no official site found in search"
+  },
+  "hotel-arts-barcelona": {
+   "name": "Hotel Arts Barcelona",
+   "why": "no official site found in search"
+  },
+  "hotel-furstenhof-leipzig": {
+   "name": "Hotel Fürstenhof Leipzig",
+   "why": "no official site found in search"
+  },
+  "hotel-matilda": {
+   "name": "Hotel Matilda",
+   "why": "no official site found in search"
+  },
+  "hotel-miramonte": {
+   "name": "Hotel Miramonte",
+   "why": "no official site found in search"
+  },
+  "hotel-restaurant-spa-torkel": {
+   "name": "Hotel Restaurant Spa Torkel",
+   "why": "no official site found in search"
+  },
+  "hotel-sanders": {
+   "name": "Hotel Sanders",
+   "why": "no official site found in search"
+  },
+  "il-palazzo-experimental": {
+   "name": "Il Palazzo Experimental",
+   "why": "no official site found in search"
+  },
+  "jackalope-hotel-mornington": {
+   "name": "Jackalope Hotel",
+   "why": "no official site found in search"
+  },
+  "kinloch-lodge": {
+   "name": "Kinloch Lodge",
+   "why": "no official site found in search"
+  },
+  "las-casas-b-b-hotel": {
+   "name": "Las Casas B+B Hotel",
+   "why": "no official site found in search"
+  },
+  "le-chambard": {
+   "name": "Le Chambard",
+   "why": "no official site found in search"
+  },
+  "le-moulin-de-l-abbaye": {
+   "name": "Le Moulin de l'Abbaye",
+   "why": "no official site found in search"
+  },
+  "le-phebus": {
+   "name": "Le Phébus",
+   "why": "no official site found in search"
+  },
+  "les-fermes-de-marie": {
+   "name": "Les Fermes de Marie",
+   "why": "no official site found in search"
+  },
+  "mett-singapore": {
+   "name": "METT Singapore",
+   "why": "no official site found in search"
+  },
+  "ocean-house": {
+   "name": "Ocean House",
+   "why": "no official site found in search"
+  },
+  "orient-express-venezia": {
+   "name": "Orient Express Venezia",
+   "why": "no official site found in search"
+  },
+  "palazzo-margherita": {
+   "name": "Palazzo Margherita",
+   "why": "no official site found in search"
+  },
+  "petunia-ibiza-beaumier-hotel": {
+   "name": "Petunia Ibiza, Beaumier Hotel",
+   "why": "no official site found in search"
+  },
+  "pullman-quay-grand-sydney-harbour": {
+   "name": "Pullman Quay Grand Sydney Harbour",
+   "why": "no official site found in search"
+  },
+  "relais-de-la-poste": {
+   "name": "Relais de la Poste",
+   "why": "no official site found in search"
+  },
+  "romantik-spa-hotel-elixhauser-wirt": {
+   "name": "Romantik Spa Hotel Elixhauser Wirt",
+   "why": "no official site found in search"
+  },
+  "rote-wand-gourmet-hotel": {
+   "name": "Rote Wand Gourmet Hotel",
+   "why": "no official site found in search"
+  },
+  "side-design-hotel-hamburg": {
+   "name": "SIDE Design Hotel Hamburg",
+   "why": "no official site found in search"
+  },
+  "sekitei": {
+   "name": "Sekitei",
+   "why": "no official site found in search"
   }
  }
 }
