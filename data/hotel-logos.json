@@ -1,0 +1,23 @@
+{
+ "note": "Hotel's own logo (independents and one-off hotels), keyed by property id. Files in assets/hotel-logos/, downloaded by scripts/fetch_listed_logos.py from the source named here. Used by /insights/, hotel pages and the apps wherever a brand logo would show.",
+ "hotels": {
+  "bodyholiday-saint-lucia": {
+   "name": "BodyHoliday Saint Lucia",
+   "file": "assets/hotel-logos/bodyholiday-saint-lucia.png",
+   "source": "https://www.thebodyholiday.com/",
+   "image": "https://www.thebodyholiday.com/wp-content/themes/bodyholiday/custom-assets/images/logonx.png",
+   "manual": true,
+   "note": "Logo via the official site",
+   "official": true
+  },
+  "hotel-du-couvent-nice": {
+   "name": "Hôtel du Couvent",
+   "file": "assets/hotel-logos/hotel-du-couvent-nice.png",
+   "source": "https://www.hotelducouvent.com/",
+   "image": "https://www.hotelducouvent.com/wp-content/themes/studiometa/static/svg/monogramme.svg",
+   "manual": true,
+   "note": "Logo via the official site",
+   "official": true
+  }
+ }
+}
