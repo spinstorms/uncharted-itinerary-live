@@ -843,3 +843,4 @@ Status
 - Still to do after the Supabase send: split Careyes into Casitas de las Flores and Playa Rosa Bungalows (Expedia h16006000, 9.4/25) as two entries; optional: rescope Kwandwe to Great Fish River Lodge and Klaserie Drift to Misava if Oliver wants ratings on them.
 
 - 2026-12-06: App hotel page always has a Back button. Hotel pages opened from widgets, Live Activities, Spotlight or links were the only screen in the stack, so iOS showed no Back. Fixed with `unstable_settings = { anchor: "(tabs)" }` in app/_layout.tsx, plus a fallback Back in the rail (goes Home). Shipped by OTA (f96b669).
+- 2026-12-06: collection-sharp-photos.yml (one-off, Places websiteUri on free-trial credit, approved) found official-site photos; 47 more collection hotels now have 1500px+ photos (376/481). Candidates on branch collection-photo-candidates. 105 still use ~1000px photos (no bigger image found on their official site).
