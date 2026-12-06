@@ -950,3 +950,13 @@ Left (in this order, after Oliver approves the one Supabase send):
 - Translations: new takeaways ("Unscored: Do Not Recommend" sentence, notes, best/worst lines) go through translate-site.
 - 16:45 check-in: templates for "Get the app", "All {0} sites agree", compare verdict reasons, breakfast scores (11 langs). App: 40 labels added to lib/i18n-dict.json + app now merges common.json (OTA 440f2c8 shipped). Uncharted home: summary dict bug fixed, deals block moved below verdicts/guides, ad script removed from contact/links/terms/privacy/compare-hotel (AdSense). Translate run: it/de/es/fr/pt-BR done, ar running, ja/ko/zh-Hans/fa/id queued.
 - Collections (6 Dec, Oliver): Northern Lights (10: Iceland, plus anything at 63.5°N or above, plus Lofoten/Lapland/Tromsø etc. by name; Trondheim left out), Christmas markets (140, hotels in Europe's market cities), Winter sun (top 100 by score in warm-in-December countries; cover photo Ambergris Cay so it doesn't repeat the overwater card). From November to February the three winter collections come first. The app picks them up from /data/stayodds-collections.json with no update needed.
+- 6 Dec 17:05 browser data run for the 175 new hotels (built-in browser on Oliver's laptop, Oliver approved):
+  queue = scripts/browser/ta/queue-flipflop.json (525 items: ta + x for every hotel first, then xb). Loaded into google.com
+  localStorage soFQ, position in soFQi. One step = `eval(localStorage.getItem('soRun'))` in the Google tab: it saves the
+  current page's result (soStep -> soTA / soX / soXB; on "x" pages also soGfn -> soG = Google panel rating, review count,
+  "Permanently/Temporarily closed") and opens the next search. Run it every ~14 s (3 steps per browser_batch, 50 s limit).
+  Stopped at item ~83 of 525 when the laptop went offline (results so far are in that localStorage, not yet ingested).
+  Resume: open https://www.google.com in the built-in browser tab and keep calling soRun. When done: dump soTA/soX/soXB/soG,
+  ingest with ingest.py (Tripadvisor, >=20 reviews to count), xparse.js + ingest_x.py (Booking/Expedia/Hotels.com) and
+  write soG into data/google-ratings.json; remove hotels Google marks permanently closed; then a second pass of plain
+  "<name> <town>" searches for the ones with no Google panel.
