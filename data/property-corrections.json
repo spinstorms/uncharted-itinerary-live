@@ -49,7 +49,8 @@
       "hero_image_url": ""
     },
     "bulgari-hotel-tokyo": {
-      "hero_image_url": ""
+      "hero_image_url": "",
+      "nuitee_hotel_id": "lp656c3da0"
     },
     "cheval-blanc-courchevel": {
       "hero_image_url": ""
@@ -137,7 +138,8 @@
       "name": "Upper House Chengdu"
     },
     "intercontinental-hayman-island": {
-      "name": "InterContinental Hayman Great Barrier Reef"
+      "name": "InterContinental Hayman Great Barrier Reef",
+      "nuitee_hotel_id": "lp6c80b"
     },
     "calcot-manor": {
       "name": "Calcot Manor & Spa"
@@ -222,7 +224,8 @@
       "name": "Nyungwe Tea Forest Resort"
     },
     "kimpton-era-midtown-new-york": {
-      "name": "Kimpton Era Midtown New York"
+      "name": "Kimpton Era Midtown New York",
+      "nuitee_hotel_id": "lp65892602"
     },
     "the-ritz-carlton-naples": {
       "nuitee_hotel_id": null
@@ -234,7 +237,8 @@
       "nuitee_hotel_id": null
     },
     "element-by-westin-ubud": {
-      "name": "Element by Marriott Bali Ubud"
+      "name": "Element by Marriott Bali Ubud",
+      "nuitee_hotel_id": "lpd71b6"
     },
     "the-royal-madikwe-luxury-safari-villas": {
       "name": "The Royal Madikwe Luxury Safari Lodge"
@@ -260,6 +264,63 @@
     },
     "airelles-palladio-venezia": {
       "name": "Airelles Palladio, Venice"
+    },
+    "rayavadee-krabi": {
+      "nuitee_hotel_id": "lp23236"
+    },
+    "the-pod-singapore": {
+      "nuitee_hotel_id": "lp6f937"
+    },
+    "the-burman-hotel": {
+      "nuitee_hotel_id": "lp65864121"
+    },
+    "mykonos-blanc-hotel": {
+      "nuitee_hotel_id": "lp6fb43"
+    },
+    "royal-evian-resort": {
+      "nuitee_hotel_id": "lp42602"
+    },
+    "cleveland-s-fidelity-hotel": {
+      "nuitee_hotel_id": "lp65830482"
+    },
+    "hotel-d-angleterre-geneva": {
+      "nuitee_hotel_id": "lp70df5"
+    },
+    "atrio-caceres": {
+      "nuitee_hotel_id": "lp5dfbe"
+    },
+    "bulgari-hotel-paris": {
+      "nuitee_hotel_id": "lp65577b6f"
+    },
+    "rocco-forte-charles-hotel": {
+      "nuitee_hotel_id": "lp3e5ed"
+    },
+    "hotel-lou-pinet-saint-tropez": {
+      "nuitee_hotel_id": "lp2307d"
+    },
+    "intercontinental-sofia": {
+      "nuitee_hotel_id": "lp2f111"
+    },
+    "kimpton-grand-roatan-resort-spa": {
+      "nuitee_hotel_id": "lp656db0fb"
+    },
+    "intercontinental-osaka": {
+      "nuitee_hotel_id": "lp68d3f"
+    },
+    "hotel-bennett-charleston": {
+      "nuitee_hotel_id": "lp1ae1c2"
+    },
+    "the-feathers-hotel-at-woodstock": {
+      "nuitee_hotel_id": "lpa74ee"
+    },
+    "the-swan-southwold": {
+      "nuitee_hotel_id": "lp972ac"
+    },
+    "the-fitzwilliam-hotel-dublin": {
+      "nuitee_hotel_id": "lp23824"
+    },
+    "salamander-middleburg": {
+      "nuitee_hotel_id": "lp694f7"
     }
   },
   "property_facts": {
