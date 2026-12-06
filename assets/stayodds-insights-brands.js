@@ -88,14 +88,24 @@
     return '<div class="so-vrow"><span class="r" style="color:var(--muted);font-weight:700;text-align:right">' + (i || "") + "</span><span>" + label + (sub ? '<span class="w" style="display:block;font-size:12px;color:var(--ink2)">' + sub + "</span>" : "") +
       '</span><span class="p">' + gbp(price) + "</span>" + dv(vs) + '<span class="s">' + sgn(vs) + "</span></div>";
   }
+  var STRIP = "";
+  function stripOf(logos) {
+    var seen = {}, out = [];
+    (logos || []).forEach(function (u) { if (u && !seen[u] && out.length < 5) { seen[u] = 1; out.push(u); } });
+    return out.length ? '<div class="gi-brandstrip">' + out.map(function (u) {
+      return '<span><img src="' + esc(u) + '" alt="" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></span>';
+    }).join("") + "</div>" : "";
+  }
+  function mini(u) { return u ? '<img src="' + esc(u) + '" alt="" loading="lazy" style="display:inline-block;height:24px;width:auto;max-width:84px;object-fit:contain;vertical-align:middle;background:#fff;border:1px solid #EFE4D8;border-radius:6px;padding:2px 5px;margin-right:8px">' : ""; }
   function panel(eyebrow, title, sub, body, id) {
-    return '<section class="panel" data-brand-panel="1"><div class="eyebrow" id="' + id + '">' + esc(eyebrow) + "</div><h2>" + esc(title) +
+    return '<section class="panel" data-brand-panel="1">' + STRIP + '<div class="eyebrow" id="' + id + '">' + esc(eyebrow) + "</div><h2>" + esc(title) +
       "</h2>" + (sub ? '<p class="sub">' + sub + "</p>" : "") + body + "</section>";
   }
 
   function render(key, d) {
     var nm = d.name.replace(" (all brands)", ""), out = [];
     var group = d.kind === "group";
+    STRIP = stripOf([d.logo].concat(group && d.members ? d.members.map(function (m) { return m.logo; }) : []));
     // 1. at a glance
     var stats = '<div class="so-stats">' +
       '<div class="so-stat"><b>' + fmt(d.median) + '</b><span>typical guest score (median of ' + d.n + " hotels)</span></div>" +
@@ -113,7 +123,7 @@
     if (v) {
       var vsTxt = v.vs > 0 ? "score " + fmt(v.vs) + " points higher than" : v.vs < 0 ? "score " + fmt(-v.vs) + " points lower than" : "score the same as";
       out.push(panel("Price and quality", "Is " + esc(nm) + " worth what it costs?",
-        "A typical " + esc(nm) + " night costs " + gbp(v.price) + ". On average its hotels " + vsTxt + " other StayOdds hotels at the same price level, and " + v.beats + " of " + v.n + " beat their price level. Prices are indicative, from our latest nightly price check.",
+        "A typical " + esc(nm) + " night costs " + gbp(v.price) + ". On average its hotels " + vsTxt + " other StayOdds hotels at the same price level, and " + v.beats + " of " + v.n + " beat their price level." + (v.of > v.n ? " " + v.n + " of its " + v.of + " rated hotels had a price on our latest nightly price check; the others are left out here." : " Prices are indicative, from our latest nightly price check."),
         '<div class="ideas"><div class="idea"><h3>Best value</h3><p><a href="/stayodds/' + esc(v.best.id) + '/">' + esc(v.best.name) + "</a><br>Guests " + v.best.g + " · from " + gbp(v.best.gbp) + " · " + sgn(v.best.vs) + " vs its price level</p></div>" +
         '<div class="idea"><h3>Least for the money</h3><p><a href="/stayodds/' + esc(v.worst.id) + '/">' + esc(v.worst.name) + "</a><br>Guests " + v.worst.g + " · from " + gbp(v.worst.gbp) + " · " + sgn(v.worst.vs) + " vs its price level</p></div></div>",
         "b-" + key + "-value"));
@@ -122,13 +132,13 @@
     if (group && d.members) {
       out.push(panel("Brands in " + nm, "Which " + esc(nm) + " brand do guests rate highest?", "Typical guest score of each brand in the group.",
         '<div class="so-rows">' + d.members.map(function (m, i) {
-          return '<div class="so-row"><span class="r">' + (i + 1) + "</span><span>" + esc(m.brand) + '<span class="w">' + hotels(m.n) + " · " + m.min + "–" + m.max + "</span></span>" + bar(m.median) + '<span class="s">' + fmt(m.median) + "</span></div>";
+          return '<div class="so-row"><span class="r">' + (i + 1) + "</span><span>" + mini(m.logo) + esc(m.brand) + '<span class="w">' + hotels(m.n) + " · " + m.min + "–" + m.max + "</span></span>" + bar(m.median) + '<span class="s">' + fmt(m.median) + "</span></div>";
         }).join("") + "</div>", "b-" + key + "-members"));
       var mv = d.members.filter(function (m) { return m.value; }).sort(function (a, b) { return b.value.vs - a.value.vs; });
       if (mv.length >= 2) out.push(panel("Price and quality", "Which " + esc(nm) + " brand gives the most for the money?",
-        "Each brand's typical nightly price, and how far its hotels score above or below other StayOdds hotels at the same price level. A pricier brand isn't always the better-rated one.",
+        "Each brand's typical nightly price, and how far its hotels score above or below other StayOdds hotels at the same price level. Only hotels with a price on our latest nightly price check count here, so a brand can show fewer hotels than in the guest-score chart. A pricier brand isn't always the better-rated one.",
         VHEAD + '<div class="so-rows">' + mv.map(function (m, i) {
-          return vrow(i + 1, esc(m.brand), m.value.n + " priced hotels · guests " + fmt(m.median), m.value.price, m.value.vs);
+          return vrow(i + 1, mini(m.logo) + esc(m.brand), (m.value.of > m.value.n ? m.value.n + " of " + m.value.of + " hotels priced" : hotels(m.value.n) + ", all priced") + " · guests " + fmt(m.median), m.value.price, m.value.vs);
         }).join("") + "</div>", "b-" + key + "-value-brands"));
     }
     // 3. league table
@@ -193,12 +203,14 @@
     var host = document.getElementById("brands-chart"); host = host && host.closest("section");
     var sec = document.createElement("div");
     var rows = d.value.map(function (v, i) {
-      return '<div' + (i >= 12 ? ' data-vmore hidden' : "") + '>' + vrow(i + 1, '<a href="#brand=' + esc(v.key) + '" data-go="' + esc(v.key) + '" style="color:var(--ink);font-weight:600;text-decoration:none">' + esc(v.brand) + "</a>",
-        v.n + " priced hotels" + (v.group ? " · " + esc(v.group) : ""), v.price, v.vs) + "</div>";
+      return '<div' + (i >= 12 ? ' data-vmore hidden' : "") + '>' + vrow(i + 1, mini(v.logo) + '<a href="#brand=' + esc(v.key) + '" data-go="' + esc(v.key) + '" style="color:var(--ink);font-weight:600;text-decoration:none">' + esc(v.brand) + "</a>",
+        (v.of > v.n ? v.n + " of " + v.of + " hotels priced" : hotels(v.n) + ", all priced") + (v.group ? " · " + esc(v.group) : ""), v.price, v.vs) + "</div>";
     }).join("");
+    var keep = STRIP; STRIP = stripOf(d.value.map(function (v) { return v.logo; }));
     sec.innerHTML = panel("Price and quality", "Which luxury brands give the most for the money?",
       "Each brand's typical nightly price, and how far its hotels score above or below other StayOdds hotels at the same price level (brands with 3 or more priced hotels). Prices are indicative, from our latest nightly price check.",
       VHEAD + '<div class="so-rows">' + rows + "</div>" + (d.value.length > 12 ? '<button type="button" class="so-more" data-vmore-btn>Show all ' + d.value.length + " brands</button>" : ""), "brand-value");
+    STRIP = keep;
     var el = sec.firstChild; el.removeAttribute("data-brand-panel");
     if (host) host.parentNode.insertBefore(el, host.nextSibling); else wrap.appendChild(el);
     general.push(el);

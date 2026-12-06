@@ -913,3 +913,8 @@ Status
 - stayodds-i18n.js (v=8): month-first dates ("Feb 10 – Feb 14"); "Town, Country" translates known parts even if the island/town has no translation.
 - translate_site.py: script_manual_strings() sends hand-translated text found word for word in assets/*.js (room tips, insight cards) to common.json.
 - Left: translate run 47664738306 still filling de/fr/es/it/pt-BR/ar and ~3,500 directory lines per language (mostly place names, review labels). YouTube player titles need per-video title translations in YouTube Studio (asked Oliver).
+
+### 2026-12-06: insights value chart + brand logos on every section
+- Value-for-money rows now say "N of M hotels priced" (value_of returns `of`). Bulgari showed 5 vs 9 because Roma, Paris, London and Tokyo have no LiteAPI id, so no price snapshot. 518 hotels have no LiteAPI id and 817 more had no rate on the sample dates; the weekly price check (free) already covers every linked hotel. Next step for more prices: match the 518 unlinked hotels to LiteAPI (free /data/hotels) by hand or in complete-hotels.
+- `brand_logo()` in build_insights.py resolves canonical names ("Bulgari" → bulgari-hotels.png, "Marriott" → Marriott Bonvoy). Fixes missing Bulgari logos on hotel rows too.
+- Every insights section now has a row of brand logos at the top (`D.seclogos` in insights_template.html; `.gi-brandstrip`). Brand/group tabs show the brand (and member) logos at the top of each panel, plus small logos on member and value rows (stayodds-insights-brands.js v=11).

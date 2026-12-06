@@ -57,6 +57,32 @@ BRAND_GROUP = {
 }
 
 
+GROUP_LOGO = {"Marriott": "Marriott Bonvoy", "Hilton": "Hilton Honors", "Hyatt": "World of Hyatt", "IHG": "IHG One Rewards",
+              "Accor": "Accor"}
+_LOGOS: dict[str, str] | None = None
+
+
+def brand_logo(brand: str | None) -> str | None:
+    """Site path of a brand's (or hotel group's) logo, matching canonical names ("Bulgari" -> "Bulgari Hotels" file)."""
+    global _LOGOS
+    if _LOGOS is None:
+        _LOGOS = {}
+        try:
+            raw = json.loads((ROOT / "data" / "brand-logos.json").read_text(encoding="utf-8"))["brands"]
+        except Exception:
+            raw = {}
+        for k, v in raw.items():
+            f = (v or {}).get("file")
+            if f and (ROOT / f).exists():
+                _LOGOS.setdefault(k, "/" + f)
+        for k, v in raw.items():
+            f = (v or {}).get("file")
+            if f and (ROOT / f).exists():
+                _LOGOS.setdefault(canonical_brand(k), "/" + f)
+    b = str(brand or "").replace(" (all brands)", "").strip()
+    return _LOGOS.get(b) or _LOGOS.get(canonical_brand(b)) or _LOGOS.get(GROUP_LOGO.get(b, ""))
+
+
 def canonical_brand(raw: str | None) -> str:
     b = str(raw or "").strip()
     if " / " in b:  # "Marriott / St. Regis" -> "St. Regis", "IHG / Six Senses" -> "Six Senses"
@@ -257,14 +283,9 @@ def _data(hotels: list[dict[str, Any]], compute) -> dict[str, Any]:
         brands.append({"brand": b, "n": len(rs), "median": st.median(gs), "q1": round(q[0], 1), "q3": round(q[2], 1),
                        "min": gs[0], "max": gs[-1], "best": best["h"]["name"], "worst": worst["h"]["name"]})
     brands.sort(key=lambda x: (-x["median"], -x["n"]))
-    try:  # official logos (Wikimedia Commons), only where the file has been downloaded
-        logos = json.loads((ROOT / "data" / "brand-logos.json").read_text(encoding="utf-8"))["brands"]
-    except Exception:
-        logos = {}
-    for b in brands:
-        lg = logos.get(b["brand"]) or {}
-        if lg.get("file") and (ROOT / lg["file"]).exists():
-            b["logo"] = "/" + lg["file"]
+    for b in brands:  # official logos (Wikimedia Commons etc.), only where the file has been downloaded
+        if brand_logo(b["brand"]):
+            b["logo"] = brand_logo(b["brand"])
 
     # award tiers
     tiers: dict[str, list] = defaultdict(list)
@@ -277,8 +298,18 @@ def _data(hotels: list[dict[str, Any]], compute) -> dict[str, Any]:
                 tiers[k].append(r["g"])
         if not a:
             tiers["No major award"].append(r["g"])
+    tier_rows: dict[str, list] = defaultdict(list)
+    for r in guests:
+        a = r["awards"]
+        for k in ("3 MICHELIN Keys", "2 MICHELIN Keys", "1 MICHELIN Key", "Forbes Five-Star"):
+            if k in a:
+                tier_rows[k].append(r)
+        if any(re.search(r"in the World", x) for x in a):
+            tier_rows["World's 50 Best Top 100"].append(r)
     tier_stats = {k: {"n": len(v), "median": st.median(v), "q1": st.quantiles(v, n=4)[0], "q3": st.quantiles(v, n=4)[2]}
                   for k, v in tiers.items() if len(v) >= 8}
+    for k, v in tier_stats.items():  # the best-rated hotels in each award, so the section can show their brands
+        v["ids"] = [r["h"]["id"] for r in sorted(tier_rows.get(k) or [], key=lambda r: (-r["g"], -r["rc"]))[:8]]
 
     scatter = [{"id": r["h"]["id"], "n": r["h"]["name"], "c": r["c"], "g": r["g"]} for r in guests if r["c"] is not None]
 
@@ -313,7 +344,7 @@ def _data(hotels: list[dict[str, Any]], compute) -> dict[str, Any]:
             continue
         best = max(rs, key=lambda r: (r["g"], r["rc"]))
         label = area if area == country or area in ("Hong Kong", "Singapore", "Macau") else f"{area}, {country}"
-        areas.append({"area": label, **_spread([r["g"] for r in rs]), "best": best["h"]["name"]})
+        areas.append({"area": label, **_spread([r["g"] for r in rs]), "best": best["h"]["name"], "bestId": best["h"]["id"]})
     have_city = {a["area"].split(", ")[-1] for a in areas}
     by_cty: dict[str, list] = defaultdict(list)
     for r in guests:
@@ -321,7 +352,7 @@ def _data(hotels: list[dict[str, Any]], compute) -> dict[str, Any]:
     for country, rs in by_cty.items():  # whole countries (e.g. the Maldives) where no single town or island has 8+
         if country and len(rs) >= 8 and country not in have_city:
             best = max(rs, key=lambda r: (r["g"], r["rc"]))
-            areas.append({"area": country, **_spread([r["g"] for r in rs]), "best": best["h"]["name"]})
+            areas.append({"area": country, **_spread([r["g"] for r in rs]), "best": best["h"]["name"], "bestId": best["h"]["id"]})
     areas.sort(key=lambda x: (-x["median"], -x["n"]))
 
     # guests' favourites: highest guest score, from 500+ reviews so a small sample can't top the list
@@ -370,7 +401,10 @@ def _data(hotels: list[dict[str, Any]], compute) -> dict[str, Any]:
                      and not any("MICHELIN Star" in (d.get("distinction") or "") for d in (r["h"].get("dining") or []))]
     dining = None
     if len(starred) >= 8 and len(keyed_no_star) >= 8:
-        dining = {"starred": _spread(starred), "keyedNoStar": _spread(keyed_no_star), "all": _spread([r["g"] for r in guests])}
+        top_star = sorted((r for r in guests if any("MICHELIN Star" in (d.get("distinction") or "") for d in (r["h"].get("dining") or []))),
+                          key=lambda r: (-r["g"], -r["rc"]))[:10]
+        dining = {"starred": _spread(starred), "keyedNoStar": _spread(keyed_no_star), "all": _spread([r["g"] for r in guests]),
+                  "ids": [r["h"]["id"] for r in top_star]}
 
     # 4. free water by brand (isthewaterfree.com policy), brands with 8+ checked hotels
     wb: dict[str, list] = defaultdict(list)
@@ -462,23 +496,24 @@ def write_insights(dist: Path, hotels: list[dict[str, Any]], template: str, comp
         "countries": len({_country(h) for h, _, _ in rated if _country(h)}),
         "top": sum(1 for _, g, _ in rated if g >= 95),
     }
-    try:
-        logo_map = json.loads((ROOT / "data" / "brand-logos.json").read_text(encoding="utf-8"))["brands"]
-    except Exception:
-        logo_map = {}
     by_id = {h.get("id"): h for h in hotels}
     want: set[str] = set()
     def _ids(x):
         if isinstance(x, dict):
-            if isinstance(x.get("id"), str):
-                want.add(x["id"])
+            for kk in ("id", "bestId"):
+                if isinstance(x.get(kk), str):
+                    want.add(x[kk])
+            for v in x.get("ids") or []:
+                want.add(v)
             for v in x.values():
                 _ids(v)
         elif isinstance(x, list):
             for v in x:
                 _ids(v)
-    for k in ("disappoint", "price", "favourites", "ours", "rivals", "telOver", "telUnder", "value", "waterCharged"):
+    for k in ("disappoint", "price", "favourites", "ours", "rivals", "telOver", "telUnder", "value", "waterCharged",
+              "tiers", "areas", "dining"):
         _ids(data.get(k))
+    want.update(x["id"] for x in sorted(d["scatter"], key=lambda x: x["g"] - x["c"])[:12])
     photos, hlogos = {}, {}
     for i in want:
         h = by_id.get(i)
@@ -487,10 +522,37 @@ def write_insights(dist: Path, hotels: list[dict[str, Any]], template: str, comp
         t = str(h.get("thumbnail") or "")
         if t:
             photos[i] = t if t.startswith(("http://", "https://", "/")) else "/" + t
-        lg = logo_map.get(canonical_brand(h.get("brand"))) or {}
-        if lg.get("file") and (ROOT / lg["file"]).exists():
-            hlogos[i] = "/" + lg["file"]
+        lg = brand_logo(h.get("brand"))
+        if lg:
+            hlogos[i] = lg
     data["photos"], data["hlogos"] = photos, hlogos
+
+    # brand logos for the top of every section: the brands of the hotels (or the brands) that section names, in order
+    def _sec(ids=(), brands=(), cap=6):
+        out, seen = [], set()
+        for lg in [hlogos.get(i) for i in ids] + [brand_logo(b) for b in brands]:
+            if lg and lg not in seen:
+                seen.add(lg)
+                out.append(lg)
+            if len(out) >= cap:
+                break
+        return out
+    gap6 = sorted(d["scatter"], key=lambda x: x["g"] - x["c"])[:12]
+    data["seclogos"] = {
+        "disappoint": _sec([x["id"] for x in d["disappoint"]]),
+        "brands": _sec(brands=[b["brand"] for b in d["brands"]]),
+        "scatter": _sec([x["id"] for x in gap6]),
+        "tiers": _sec([i for v in d["tiers"].values() for i in v.get("ids", [])[:2]]),
+        "price": _sec([t["id"] for p in d["price"] for t in p["top"]]),
+        "areas": _sec([a["bestId"] for a in d["areas"]]),
+        "fav": _sec([x["id"] for x in d["favourites"]]),
+        "rivals": _sec([i for pr in d["rivals"] for i in (pr["hi"]["id"], pr["lo"]["id"])]),
+        "ours": _sec([x["id"] for x in d["ours"]]),
+        "tel": _sec([x["id"] for x in d["telOver"] + d["telUnder"]]),
+        "diningCards": _sec((d["dining"] or {}).get("ids", [])),
+        "waterBars": _sec(brands=[w["brand"] for w in d["water"]]),
+        "valueList": _sec([x["id"] for x in d["value"]]),
+    }
     # four big photos for the hero: guests' favourites with a photo
     data["heroPhotos"] = [photos[f["id"]] for f in d["favourites"] if f["id"] in photos][:4]
     page = (page.replace("__DATA__", json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/"))
@@ -517,7 +579,7 @@ def write_insights(dist: Path, hotels: list[dict[str, Any]], template: str, comp
     bi = brand_insights(hotels, compute)
     (out / "brands").mkdir(parents=True, exist_ok=True)
     index = {"order": bi["order"], "groups": bi["groups"], "all": bi["all"], "value": bi["value"], "bandMedians": bi["bandMedians"],
-             "tabs": {k: {"name": v["name"], "kind": v["kind"], "n": v["n"], "median": v["median"]} for k, v in bi["tabs"].items()}}
+             "tabs": {k: {"name": v["name"], "kind": v["kind"], "n": v["n"], "median": v["median"], "logo": v.get("logo")} for k, v in bi["tabs"].items()}}
     (out / "brands" / "index.json").write_text(json.dumps(index, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     for k, v in bi["tabs"].items():
         (out / "brands" / f"{k}.json").write_text(json.dumps(v, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
@@ -636,7 +698,7 @@ def brand_insights(hotels: list[dict[str, Any]], compute, min_hotels: int = 5) -
             return None
         best = max(priced, key=lambda x: (x["vs"], x["g"]))
         worst = min(priced, key=lambda x: (x["vs"], x["g"]))
-        return {"n": len(priced), "price": round(st.median(x["gbp"] for x in priced)), "vs": round(st.mean(x["vs"] for x in priced), 1),
+        return {"n": len(priced), "of": len(hs), "price": round(st.median(x["gbp"] for x in priced)), "vs": round(st.mean(x["vs"] for x in priced), 1),
                 "beats": sum(1 for x in priced if x["vs"] > 0),
                 "best": {k: best[k] for k in ("id", "name", "g", "gbp", "vs", "where")},
                 "worst": {k: worst[k] for k in ("id", "name", "g", "gbp", "vs", "where")}}
@@ -703,6 +765,15 @@ def brand_insights(hotels: list[dict[str, Any]], compute, min_hotels: int = 5) -
     # hotels score above or below other hotels at the same price level
     value = sorted(({"key": k, "brand": tabs[k]["name"], "group": BRAND_GROUP.get(tabs[k]["name"], ""), **tabs[k]["value"]}
                     for k in brand_keys if tabs[k].get("value")), key=lambda x: (-x["vs"], x["price"]))
+    for v in value:
+        if brand_logo(v["brand"]):
+            v["logo"] = brand_logo(v["brand"])
+    for k, t in tabs.items():
+        if brand_logo(t["name"]):
+            t["logo"] = brand_logo(t["name"])
+        for m in t.get("members") or []:
+            if brand_logo(m["brand"]):
+                m["logo"] = brand_logo(m["brand"])
     return {"tabs": tabs, "order": order or [], "groups": groups, "all": stats([r["out"]["g"] for r in rows]),
             "value": value, "bandMedians": band_med}
 
