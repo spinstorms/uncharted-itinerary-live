@@ -255,7 +255,7 @@ def main() -> int:
                 urls.append(u)
         for u in urls:
             try:
-                im = tidy(load(u, o.get("page", "")), (240, 72) if kind == "brand" else (240, 96))
+                im = tidy(load(u, o.get("page", "")), tuple(o["box"]) if o.get("box") else ((240, 72) if kind == "brand" else (240, 96)))
                 if im.width < 24 or im.height < 10:
                     raise ValueError(f"too small after crop {im.size}")
                 im.save(out, "PNG", optimize=True)

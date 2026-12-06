@@ -1,1463 +1,1476 @@
 {
- "note": "Logos to download with scripts/fetch_listed_logos.py (fetch-listed-logos.yml, runs on push of this file). Brands -> assets/brand-logos/, hotels (by property id) -> assets/hotel-logos/. Each entry lists where the logo was found (page) and the image URL(s), tried in order.",
- "brands": {
-  "Grand Hyatt": {
-   "urls": [
-    "https://upload.wikimedia.org/wikipedia/commons/7/7a/Grand_Hyatt_logo.svg",
-    "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Grand_Hyatt_logo.svg/500px-Grand_Hyatt_logo.svg.png"
-   ],
-   "page": "https://commons.wikimedia.org/wiki/File:Grand_Hyatt_logo.svg",
-   "licence": "Public domain",
-   "via": "Wikimedia Commons"
+  "note": "Logos to download with scripts/fetch_listed_logos.py (fetch-listed-logos.yml, runs on push of this file). Brands -> assets/brand-logos/, hotels (by property id) -> assets/hotel-logos/. Each entry lists where the logo was found (page) and the image URL(s), tried in order.",
+  "brands": {
+    "Grand Hyatt": {
+      "urls": [
+        "https://upload.wikimedia.org/wikipedia/commons/7/7a/Grand_Hyatt_logo.svg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Grand_Hyatt_logo.svg/500px-Grand_Hyatt_logo.svg.png"
+      ],
+      "page": "https://commons.wikimedia.org/wiki/File:Grand_Hyatt_logo.svg",
+      "licence": "Public domain",
+      "via": "Wikimedia Commons"
+    },
+    "Hyatt Place": {
+      "urls": [
+        "https://upload.wikimedia.org/wikipedia/commons/c/ce/Hyatt_Place_logo.svg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Hyatt_Place_logo.svg/500px-Hyatt_Place_logo.svg.png"
+      ],
+      "page": "https://commons.wikimedia.org/wiki/File:Hyatt_Place_logo.svg",
+      "licence": "Public domain",
+      "via": "Wikimedia Commons"
+    },
+    "Novotel": {
+      "urls": [
+        "https://upload.wikimedia.org/wikipedia/commons/1/1d/Novotel_logo_(2016).svg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Novotel_logo_(2016).svg/500px-Novotel_logo_(2016).svg.png"
+      ],
+      "page": "https://commons.wikimedia.org/wiki/File:Novotel_logo_(2016).svg",
+      "licence": "Public domain",
+      "via": "Wikimedia Commons"
+    },
+    "Pullman": {
+      "urls": [
+        "https://upload.wikimedia.org/wikipedia/commons/9/9b/Pullman_logo_2013.svg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Pullman_logo_2013.svg/500px-Pullman_logo_2013.svg.png"
+      ],
+      "page": "https://commons.wikimedia.org/wiki/File:Pullman_logo_2013.svg",
+      "licence": "Public domain",
+      "via": "Wikimedia Commons"
+    },
+    "ibis Styles": {
+      "urls": [
+        "https://upload.wikimedia.org/wikipedia/commons/6/6f/Ibis-styles-2019.svg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Ibis-styles-2019.svg/500px-Ibis-styles-2019.svg.png"
+      ],
+      "page": "https://commons.wikimedia.org/wiki/File:Ibis-styles-2019.svg",
+      "licence": "Public domain",
+      "via": "Wikimedia Commons"
+    },
+    "Curio Collection": {
+      "urls": [
+        "https://upload.wikimedia.org/wikipedia/commons/5/57/Curio_by_Hilton_logo.svg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Curio_by_Hilton_logo.svg/500px-Curio_by_Hilton_logo.svg.png"
+      ],
+      "page": "https://commons.wikimedia.org/wiki/File:Curio_by_Hilton_logo.svg",
+      "licence": "Public domain",
+      "via": "Wikimedia Commons"
+    },
+    "Holiday Inn": {
+      "urls": [
+        "https://upload.wikimedia.org/wikipedia/commons/0/0a/Holiday_Inn_by_IHG_logo.svg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Holiday_Inn_by_IHG_logo.svg/500px-Holiday_Inn_by_IHG_logo.svg.png"
+      ],
+      "page": "https://commons.wikimedia.org/wiki/File:Holiday_Inn_by_IHG_logo.svg",
+      "licence": "Public domain",
+      "via": "Wikimedia Commons"
+    },
+    "Holiday Inn Express": {
+      "urls": [
+        "https://upload.wikimedia.org/wikipedia/commons/7/75/Holiday_Inn_Express_by_IHG_logo.svg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Holiday_Inn_Express_by_IHG_logo.svg/500px-Holiday_Inn_Express_by_IHG_logo.svg.png"
+      ],
+      "page": "https://commons.wikimedia.org/wiki/File:Holiday_Inn_Express_by_IHG_logo.svg",
+      "licence": "Public domain",
+      "via": "Wikimedia Commons"
+    },
+    "Four Points by Sheraton": {
+      "urls": [
+        "https://upload.wikimedia.org/wikipedia/commons/6/6c/Four_Points_Logo_neu.svg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Four_Points_Logo_neu.svg/500px-Four_Points_Logo_neu.svg.png"
+      ],
+      "page": "https://commons.wikimedia.org/wiki/File:Four_Points_Logo_neu.svg",
+      "licence": "Public domain",
+      "via": "Wikimedia Commons"
+    },
+    "Mercure": {
+      "urls": [
+        "https://upload.wikimedia.org/wikipedia/commons/6/65/Mercure_Hotels_Logo_neu.svg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Mercure_Hotels_Logo_neu.svg/500px-Mercure_Hotels_Logo_neu.svg.png"
+      ],
+      "page": "https://commons.wikimedia.org/wiki/File:Mercure_Hotels_Logo_neu.svg",
+      "licence": "Public domain",
+      "via": "Wikimedia Commons"
+    },
+    "The Standard": {
+      "urls": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Standard_Hotels_wordmark.svg/500px-Standard_Hotels_wordmark.svg.png",
+        "https://upload.wikimedia.org/wikipedia/commons/5/5c/Standard_Hotels_wordmark.svg"
+      ],
+      "page": "https://commons.wikimedia.org/wiki/File:Standard_Hotels_wordmark.svg",
+      "licence": "Public domain",
+      "via": "Wikimedia Commons"
+    },
+    "voco": {
+      "urls": [
+        "https://upload.wikimedia.org/wikipedia/commons/d/d3/VocoLogo.svg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/VocoLogo.svg/500px-VocoLogo.svg.png"
+      ],
+      "page": "https://commons.wikimedia.org/wiki/File:VocoLogo.svg",
+      "licence": "Public domain",
+      "via": "Wikimedia Commons"
+    },
+    "Moxy": {
+      "urls": [
+        "https://upload.wikimedia.org/wikipedia/commons/0/0e/Moxy_Hotels_logo.svg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Moxy_Hotels_logo.svg/500px-Moxy_Hotels_logo.svg.png"
+      ],
+      "page": "https://commons.wikimedia.org/wiki/File:Moxy_Hotels_logo.svg",
+      "licence": "Public domain",
+      "via": "Wikimedia Commons"
+    },
+    "AC Hotels": {
+      "urls": [
+        "https://upload.wikimedia.org/wikipedia/commons/0/0c/AC_Hotels_logo.svg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/AC_Hotels_logo.svg/500px-AC_Hotels_logo.svg.png"
+      ],
+      "page": "https://commons.wikimedia.org/wiki/File:AC_Hotels_logo.svg",
+      "licence": "Public domain",
+      "via": "Wikimedia Commons"
+    },
+    "Angsana": {
+      "urls": [
+        "https://upload.wikimedia.org/wikipedia/commons/c/cc/Logo_Angsana.svg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Logo_Angsana.svg/500px-Logo_Angsana.svg.png"
+      ],
+      "page": "https://commons.wikimedia.org/wiki/File:Logo_Angsana.svg",
+      "licence": "Public domain",
+      "via": "Wikimedia Commons"
+    },
+    "Lindner": {
+      "urls": [
+        "https://upload.wikimedia.org/wikipedia/commons/e/ec/Lindner_Hotels_logo.svg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Lindner_Hotels_logo.svg/500px-Lindner_Hotels_logo.svg.png"
+      ],
+      "page": "https://commons.wikimedia.org/wiki/File:Lindner_Hotels_logo.svg",
+      "licence": "Public domain",
+      "via": "Wikimedia Commons"
+    },
+    "Ramada": {
+      "urls": [
+        "https://upload.wikimedia.org/wikipedia/commons/e/e0/Ramada_Worldwide_logo.svg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Ramada_Worldwide_logo.svg/500px-Ramada_Worldwide_logo.svg.png"
+      ],
+      "page": "https://commons.wikimedia.org/wiki/File:Ramada_Worldwide_logo.svg",
+      "licence": "Public domain",
+      "via": "Wikimedia Commons"
+    },
+    "Renaissance": {
+      "urls": [
+        "https://upload.wikimedia.org/wikipedia/commons/4/4e/RenaissanceHotelsNew.svg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/RenaissanceHotelsNew.svg/500px-RenaissanceHotelsNew.svg.png"
+      ],
+      "page": "https://commons.wikimedia.org/wiki/File:RenaissanceHotelsNew.svg",
+      "licence": "Public domain",
+      "via": "Wikimedia Commons"
+    },
+    "Residence Inn": {
+      "urls": [
+        "https://upload.wikimedia.org/wikipedia/commons/d/db/Residence_Inn_logo.svg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Residence_Inn_logo.svg/500px-Residence_Inn_logo.svg.png"
+      ],
+      "page": "https://commons.wikimedia.org/wiki/File:Residence_Inn_logo.svg",
+      "licence": "Public domain",
+      "via": "Wikimedia Commons"
+    },
+    "Staybridge Suites": {
+      "urls": [
+        "https://upload.wikimedia.org/wikipedia/commons/c/c8/Staybridge_Suites_logo.svg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Staybridge_Suites_logo.svg/500px-Staybridge_Suites_logo.svg.png"
+      ],
+      "page": "https://commons.wikimedia.org/wiki/File:Staybridge_Suites_logo.svg",
+      "licence": "Public domain",
+      "via": "Wikimedia Commons"
+    },
+    "The Hoxton": {
+      "urls": [
+        "https://upload.wikimedia.org/wikipedia/commons/b/b1/The_Hoxton_logo.svg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/The_Hoxton_logo.svg/500px-The_Hoxton_logo.svg.png"
+      ],
+      "page": "https://commons.wikimedia.org/wiki/File:The_Hoxton_logo.svg",
+      "licence": "Public domain",
+      "via": "Wikimedia Commons"
+    },
+    "TownePlace Suites": {
+      "urls": [
+        "https://upload.wikimedia.org/wikipedia/commons/e/e6/TownePlace_Suites_logo.svg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/TownePlace_Suites_logo.svg/500px-TownePlace_Suites_logo.svg.png"
+      ],
+      "page": "https://commons.wikimedia.org/wiki/File:TownePlace_Suites_logo.svg",
+      "licence": "Public domain",
+      "via": "Wikimedia Commons"
+    },
+    "YOTEL": {
+      "urls": [
+        "https://upload.wikimedia.org/wikipedia/commons/8/87/Yotel-logo.svg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Yotel-logo.svg/500px-Yotel-logo.svg.png"
+      ],
+      "page": "https://commons.wikimedia.org/wiki/File:Yotel-logo.svg",
+      "licence": "Public domain",
+      "via": "Wikimedia Commons"
+    },
+    "Fairfield by Marriott": {
+      "urls": [
+        "https://upload.wikimedia.org/wikipedia/commons/8/84/FairfieldMarriott.svg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/FairfieldMarriott.svg/500px-FairfieldMarriott.svg.png"
+      ],
+      "page": "https://commons.wikimedia.org/wiki/File:FairfieldMarriott.svg",
+      "licence": "Public domain",
+      "via": "Wikimedia Commons"
+    },
+    "Aloft": {
+      "urls": [
+        "https://upload.wikimedia.org/wikipedia/commons/1/14/Aloft_Hotels_logo.svg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Aloft_Hotels_logo.svg/500px-Aloft_Hotels_logo.svg.png"
+      ],
+      "page": "https://commons.wikimedia.org/wiki/File:Aloft_Hotels_logo.svg",
+      "licence": "Public domain",
+      "via": "Wikimedia Commons"
+    },
+    "Hilton Garden Inn": {
+      "urls": [
+        "https://upload.wikimedia.org/wikipedia/commons/4/44/HGI-Logo-Color_HR.png",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/HGI-Logo-Color_HR.png/500px-HGI-Logo-Color_HR.png"
+      ],
+      "page": "https://commons.wikimedia.org/wiki/File:HGI-Logo-Color_HR.png",
+      "licence": "Public domain",
+      "via": "Wikimedia Commons"
+    },
+    "MGallery": {
+      "urls": [
+        "https://upload.wikimedia.org/wikipedia/commons/b/b1/MGallery_Logo_2015.png"
+      ],
+      "page": "https://commons.wikimedia.org/wiki/File:MGallery_Logo_2015.png",
+      "licence": "Public domain",
+      "via": "Wikimedia Commons"
+    },
+    "Avani": {
+      "urls": [
+        "https://upload.wikimedia.org/wikipedia/commons/8/8f/AVANI_Hotels_%26_Resorts_Corporate_Logo.png"
+      ],
+      "page": "https://commons.wikimedia.org/wiki/File:AVANI_Hotels_%26_Resorts_Corporate_Logo.png",
+      "licence": "Public domain",
+      "via": "Wikimedia Commons"
+    },
+    "NH Collection": {
+      "urls": [
+        "https://upload.wikimedia.org/wikipedia/commons/4/44/Copyright_nh_hotel_group_Logo_NH-Collection.png",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Copyright_nh_hotel_group_Logo_NH-Collection.png/500px-Copyright_nh_hotel_group_Logo_NH-Collection.png"
+      ],
+      "page": "https://commons.wikimedia.org/wiki/File:Copyright_nh_hotel_group_Logo_NH-Collection.png",
+      "licence": "CC BY-SA 4.0",
+      "via": "Wikimedia Commons"
+    },
+    "Thon": {
+      "urls": [
+        "https://upload.wikimedia.org/wikipedia/en/5/5a/Thon_Hotels_logo.svg",
+        "https://upload.wikimedia.org/wikipedia/en/thumb/5/5a/Thon_Hotels_logo.svg/500px-Thon_Hotels_logo.svg.png"
+      ],
+      "page": "https://en.wikipedia.org/wiki/File:Thon_Hotels_logo.svg",
+      "via": "Wikipedia"
+    },
+    "DoubleTree": {
+      "urls": [
+        "https://upload.wikimedia.org/wikipedia/en/0/0a/DoubletreeLogo.svg",
+        "https://upload.wikimedia.org/wikipedia/en/thumb/0/0a/DoubletreeLogo.svg/500px-DoubletreeLogo.svg.png"
+      ],
+      "page": "https://en.wikipedia.org/wiki/File:DoubletreeLogo.svg",
+      "via": "Wikipedia"
+    },
+    "Mövenpick": {
+      "urls": [
+        "https://upload.wikimedia.org/wikipedia/en/6/6b/M%C3%B6venpick_Hotels_%26_Resorts_logo.svg",
+        "https://upload.wikimedia.org/wikipedia/en/thumb/6/6b/M%C3%B6venpick_Hotels_%26_Resorts_logo.svg/500px-M%C3%B6venpick_Hotels_%26_Resorts_logo.svg.png"
+      ],
+      "page": "https://en.wikipedia.org/wiki/File:M%C3%B6venpick_Hotels_%26_Resorts_logo.svg",
+      "via": "Wikipedia",
+      "slug": "movenpick"
+    },
+    "Wilderness Safaris": {
+      "urls": [
+        "https://upload.wikimedia.org/wikipedia/en/a/ae/Wilderness_%28company%29_logo.svg",
+        "https://upload.wikimedia.org/wikipedia/en/thumb/a/ae/Wilderness_%28company%29_logo.svg/500px-Wilderness_%28company%29_logo.svg.png"
+      ],
+      "page": "https://en.wikipedia.org/wiki/File:Wilderness_(company)_logo.svg",
+      "via": "Wikipedia"
+    },
+    "Hyatt House": {
+      "urls": [
+        "https://static.wikia.nocookie.net/logopedia/images/f/f2/Hyatt_house.png/revision/latest?cb=20161025193858"
+      ],
+      "page": "https://logos.fandom.com/wiki/Hyatt_House",
+      "via": "Logopedia"
+    },
+    "Unbound Collection": {
+      "urls": [
+        "https://static.wikia.nocookie.net/logopedia/images/d/de/The_Unbound_Collection_by_Hyatt.svg/revision/latest?cb=20200511134504",
+        "https://static.wikia.nocookie.net/logopedia/images/d/de/The_Unbound_Collection_by_Hyatt.svg/revision/latest/scale-to-width-down/600?cb=20200511134504"
+      ],
+      "page": "https://logos.fandom.com/wiki/The_Unbound_Collection_by_Hyatt",
+      "via": "Logopedia"
+    },
+    "Karisma Hotels & Resorts": {
+      "urls": [
+        "https://static.wikia.nocookie.net/logopedia/images/4/4b/KHR.jpeg/revision/latest?cb=20200428202003"
+      ],
+      "page": "https://logos.fandom.com/wiki/Karisma_Hotels_%26_Resorts",
+      "via": "Logopedia"
+    },
+    "Fiesta Americana": {
+      "urls": [
+        "https://static.wikia.nocookie.net/logopedia/images/0/0c/FiestaAmericana2014.png/revision/latest?cb=20260505183625"
+      ],
+      "page": "https://logos.fandom.com/wiki/Fiesta_Americana",
+      "via": "Logopedia"
+    },
+    "Elewana Collection": {
+      "urls": [
+        "https://www.elewanacollection.com/templates/it_beauty/custom/images/logos/ElewanaCollection-GS.png"
+      ],
+      "page": "https://www.elewanacollection.com/",
+      "via": "the official site",
+      "official": true
+    },
+    "Ikos Resorts": {
+      "urls": [
+        "https://ikosresorts.com/wp-content/uploads/2023/01/3_Logo_Ikos_RGB.svg"
+      ],
+      "page": "https://ikosresorts.com/",
+      "via": "the official site",
+      "official": true
+    },
+    "Centara Hotels & Resorts": {
+      "urls": [
+        "https://www.centarahotelsresorts.com/themes/custom/centara_main/logo.svg"
+      ],
+      "page": "https://www.centarahotelsresorts.com/",
+      "via": "the official site",
+      "official": true
+    },
+    "Martinhal": {
+      "urls": [
+        "https://www.martinhal.com/wp-content/uploads/elementor/thumbs/Martinhal-Resorts-Logo-qnsyxhs85z98qcdhlcm2biywv1zqbvxq3qbcjl5se8.webp"
+      ],
+      "page": "https://www.martinhal.com/",
+      "via": "the official site",
+      "official": true
+    },
+    "Janu": {
+      "urls": [
+        "https://cdn-ukwest.onetrust.com/logos/109b53df-fdad-41f3-844c-e1b1b9a2a086/2409ee63-ea62-4cae-ad24-c8e75145e51c/b213095b-c829-4faf-8540-4fcf68b86ebf/Screenshot_2023-02-14_at_10.23.21.png"
+      ],
+      "page": "https://www.janu.com/",
+      "via": "the official site (its cookie banner logo)",
+      "official": true
+    },
+    "AYANA": {
+      "urls": [
+        "page-svg:https://www.ayana.com/#M53.61,63.9"
+      ],
+      "page": "https://www.ayana.com/",
+      "via": "the official site",
+      "official": true
+    },
+    "Sudamala": {
+      "urls": [
+        "https://www.sudamalaresorts.com/app/themes/sudamalaresorts/img/logo.svg"
+      ],
+      "page": "https://www.sudamalaresorts.com/",
+      "via": "the official site",
+      "official": true
+    },
+    "Kayumanis": {
+      "urls": [
+        "https://cms.kayumanis.com//uploads/logo_kayumanis_corporate_putih_e499b58cb5.png",
+        "https://cms.kayumanis.com//uploads/thumbnail_logo_kayumanis_corporate_putih_e499b58cb5.png"
+      ],
+      "page": "https://www.kayumanis.com/",
+      "via": "the official site",
+      "official": true
+    },
+    "Fusion Resorts": {
+      "urls": [
+        "https://fusionresorts.com/wp-content/uploads/2025/09/Logo-2025_Resort-Color-scaled-1-2048x1046.png"
+      ],
+      "page": "https://fusionresorts.com/",
+      "via": "the official site",
+      "official": true
+    },
+    "Sani Resort": {
+      "urls": [
+        "https://sani-resort.com/_nuxt/img/logo.039285d.svg",
+        "https://sani-prod-f7eqebcdehgvccb4.a01.azurefd.net/media/wslnkkrw/logo.svg"
+      ],
+      "page": "https://sani-resort.com/",
+      "via": "the official site",
+      "official": true
+    },
+    "TRS Hotels": {
+      "urls": [
+        "https://bookingtravel.palladiumhotelgroup.com/headers/ssm/skin_custom/assets/magallanes_33834/img/brands/01-trs.svg"
+      ],
+      "page": "https://bookingtravel.palladiumhotelgroup.com/",
+      "via": "Palladium Hotel Group (owner) booking site",
+      "official": true
+    },
+    "Hyatt Ziva": {
+      "urls": [
+        "https://playa-media.s3.us-east-2.amazonaws.com/files/2025/06/hyatt-ziva.png"
+      ],
+      "page": "https://www.resortsbyhyatt.com/es/ziva",
+      "via": "Playa / Resorts by Hyatt (operator) site",
+      "official": true
+    },
+    "Hyatt Zilara": {
+      "urls": [
+        "https://playa-media.s3.us-east-2.amazonaws.com/files/2025/06/hyatt-zilara.png",
+        "https://www.dreamvacations.com/images/home-based/webresources/images/editorials/product-offers/hyatt-zilara/logo.png"
+      ],
+      "page": "https://www.resortsbyhyatt.com/es/zilara",
+      "via": "Playa / Resorts by Hyatt (operator) site"
+    },
+    "Caption by Hyatt": {
+      "urls": [
+        "https://mms.businesswire.com/media/20220629005775/en/1501065/22/CAP_L002b-hrz-NM-black.jpg",
+        "https://mms.businesswire.com/media/20220629005775/en/1501065/4/CAP_L002b-hrz-NM-black.jpg",
+        "https://mms.businesswire.com/media/20220629005775/en/1501065/5/CAP_L002b-hrz-NM-black.jpg",
+        "https://images.seeklogo.com/logo-png/45/1/caption-by-hyatt-logo-png_seeklogo-451107.png"
+      ],
+      "page": "https://www.businesswire.com/news/home/20220629005775/en/",
+      "via": "Hyatt press release (Business Wire); seeklogo copy if Business Wire blocks the download",
+      "official": true
+    },
+    "JdV by Hyatt": {
+      "urls": [
+        "https://hotelonline-assets1.nyc3.digitaloceanspaces.com/wordpress/2021/03/JDVHyattLogo.png"
+      ],
+      "page": "https://www.hotel-online.com/news/el-capitan-a-jdv-by-hyatt-hotel-opens-in-downtown-merced-california/",
+      "via": "Hyatt press release (Hotel Online)"
+    },
+    "Club Med": {
+      "urls": [
+        "file:data/extra-brand-logos/club-med.png"
+      ],
+      "page": "https://commons.wikimedia.org/wiki/File:Club_Med_logo.svg",
+      "licence": "Public domain",
+      "via": "Wikimedia Commons"
+    },
+    "Regent": {
+      "urls": [
+        "https://digital.ihg.com/is/content/ihg/regent-logo-dark-universal-logo-001"
+      ],
+      "page": "https://www.ihg.com/regent/hotels/us/en/reservation",
+      "via": "Regent official site (IHG), current wordmark",
+      "slug": "regent",
+      "redo": true,
+      "box": [
+        900,
+        180
+      ]
+    }
   },
-  "Hyatt Place": {
-   "urls": [
-    "https://upload.wikimedia.org/wikipedia/commons/c/ce/Hyatt_Place_logo.svg",
-    "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Hyatt_Place_logo.svg/500px-Hyatt_Place_logo.svg.png"
-   ],
-   "page": "https://commons.wikimedia.org/wiki/File:Hyatt_Place_logo.svg",
-   "licence": "Public domain",
-   "via": "Wikimedia Commons"
-  },
-  "Novotel": {
-   "urls": [
-    "https://upload.wikimedia.org/wikipedia/commons/1/1d/Novotel_logo_(2016).svg",
-    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Novotel_logo_(2016).svg/500px-Novotel_logo_(2016).svg.png"
-   ],
-   "page": "https://commons.wikimedia.org/wiki/File:Novotel_logo_(2016).svg",
-   "licence": "Public domain",
-   "via": "Wikimedia Commons"
-  },
-  "Pullman": {
-   "urls": [
-    "https://upload.wikimedia.org/wikipedia/commons/9/9b/Pullman_logo_2013.svg",
-    "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Pullman_logo_2013.svg/500px-Pullman_logo_2013.svg.png"
-   ],
-   "page": "https://commons.wikimedia.org/wiki/File:Pullman_logo_2013.svg",
-   "licence": "Public domain",
-   "via": "Wikimedia Commons"
-  },
-  "ibis Styles": {
-   "urls": [
-    "https://upload.wikimedia.org/wikipedia/commons/6/6f/Ibis-styles-2019.svg",
-    "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Ibis-styles-2019.svg/500px-Ibis-styles-2019.svg.png"
-   ],
-   "page": "https://commons.wikimedia.org/wiki/File:Ibis-styles-2019.svg",
-   "licence": "Public domain",
-   "via": "Wikimedia Commons"
-  },
-  "Curio Collection": {
-   "urls": [
-    "https://upload.wikimedia.org/wikipedia/commons/5/57/Curio_by_Hilton_logo.svg",
-    "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Curio_by_Hilton_logo.svg/500px-Curio_by_Hilton_logo.svg.png"
-   ],
-   "page": "https://commons.wikimedia.org/wiki/File:Curio_by_Hilton_logo.svg",
-   "licence": "Public domain",
-   "via": "Wikimedia Commons"
-  },
-  "Holiday Inn": {
-   "urls": [
-    "https://upload.wikimedia.org/wikipedia/commons/0/0a/Holiday_Inn_by_IHG_logo.svg",
-    "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Holiday_Inn_by_IHG_logo.svg/500px-Holiday_Inn_by_IHG_logo.svg.png"
-   ],
-   "page": "https://commons.wikimedia.org/wiki/File:Holiday_Inn_by_IHG_logo.svg",
-   "licence": "Public domain",
-   "via": "Wikimedia Commons"
-  },
-  "Holiday Inn Express": {
-   "urls": [
-    "https://upload.wikimedia.org/wikipedia/commons/7/75/Holiday_Inn_Express_by_IHG_logo.svg",
-    "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Holiday_Inn_Express_by_IHG_logo.svg/500px-Holiday_Inn_Express_by_IHG_logo.svg.png"
-   ],
-   "page": "https://commons.wikimedia.org/wiki/File:Holiday_Inn_Express_by_IHG_logo.svg",
-   "licence": "Public domain",
-   "via": "Wikimedia Commons"
-  },
-  "Four Points by Sheraton": {
-   "urls": [
-    "https://upload.wikimedia.org/wikipedia/commons/6/6c/Four_Points_Logo_neu.svg",
-    "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Four_Points_Logo_neu.svg/500px-Four_Points_Logo_neu.svg.png"
-   ],
-   "page": "https://commons.wikimedia.org/wiki/File:Four_Points_Logo_neu.svg",
-   "licence": "Public domain",
-   "via": "Wikimedia Commons"
-  },
-  "Mercure": {
-   "urls": [
-    "https://upload.wikimedia.org/wikipedia/commons/6/65/Mercure_Hotels_Logo_neu.svg",
-    "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Mercure_Hotels_Logo_neu.svg/500px-Mercure_Hotels_Logo_neu.svg.png"
-   ],
-   "page": "https://commons.wikimedia.org/wiki/File:Mercure_Hotels_Logo_neu.svg",
-   "licence": "Public domain",
-   "via": "Wikimedia Commons"
-  },
-  "The Standard": {
-   "urls": [
-    "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Standard_Hotels_wordmark.svg/500px-Standard_Hotels_wordmark.svg.png",
-    "https://upload.wikimedia.org/wikipedia/commons/5/5c/Standard_Hotels_wordmark.svg"
-   ],
-   "page": "https://commons.wikimedia.org/wiki/File:Standard_Hotels_wordmark.svg",
-   "licence": "Public domain",
-   "via": "Wikimedia Commons"
-  },
-  "voco": {
-   "urls": [
-    "https://upload.wikimedia.org/wikipedia/commons/d/d3/VocoLogo.svg",
-    "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/VocoLogo.svg/500px-VocoLogo.svg.png"
-   ],
-   "page": "https://commons.wikimedia.org/wiki/File:VocoLogo.svg",
-   "licence": "Public domain",
-   "via": "Wikimedia Commons"
-  },
-  "Moxy": {
-   "urls": [
-    "https://upload.wikimedia.org/wikipedia/commons/0/0e/Moxy_Hotels_logo.svg",
-    "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Moxy_Hotels_logo.svg/500px-Moxy_Hotels_logo.svg.png"
-   ],
-   "page": "https://commons.wikimedia.org/wiki/File:Moxy_Hotels_logo.svg",
-   "licence": "Public domain",
-   "via": "Wikimedia Commons"
-  },
-  "AC Hotels": {
-   "urls": [
-    "https://upload.wikimedia.org/wikipedia/commons/0/0c/AC_Hotels_logo.svg",
-    "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/AC_Hotels_logo.svg/500px-AC_Hotels_logo.svg.png"
-   ],
-   "page": "https://commons.wikimedia.org/wiki/File:AC_Hotels_logo.svg",
-   "licence": "Public domain",
-   "via": "Wikimedia Commons"
-  },
-  "Angsana": {
-   "urls": [
-    "https://upload.wikimedia.org/wikipedia/commons/c/cc/Logo_Angsana.svg",
-    "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Logo_Angsana.svg/500px-Logo_Angsana.svg.png"
-   ],
-   "page": "https://commons.wikimedia.org/wiki/File:Logo_Angsana.svg",
-   "licence": "Public domain",
-   "via": "Wikimedia Commons"
-  },
-  "Lindner": {
-   "urls": [
-    "https://upload.wikimedia.org/wikipedia/commons/e/ec/Lindner_Hotels_logo.svg",
-    "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Lindner_Hotels_logo.svg/500px-Lindner_Hotels_logo.svg.png"
-   ],
-   "page": "https://commons.wikimedia.org/wiki/File:Lindner_Hotels_logo.svg",
-   "licence": "Public domain",
-   "via": "Wikimedia Commons"
-  },
-  "Ramada": {
-   "urls": [
-    "https://upload.wikimedia.org/wikipedia/commons/e/e0/Ramada_Worldwide_logo.svg",
-    "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Ramada_Worldwide_logo.svg/500px-Ramada_Worldwide_logo.svg.png"
-   ],
-   "page": "https://commons.wikimedia.org/wiki/File:Ramada_Worldwide_logo.svg",
-   "licence": "Public domain",
-   "via": "Wikimedia Commons"
-  },
-  "Renaissance": {
-   "urls": [
-    "https://upload.wikimedia.org/wikipedia/commons/4/4e/RenaissanceHotelsNew.svg",
-    "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/RenaissanceHotelsNew.svg/500px-RenaissanceHotelsNew.svg.png"
-   ],
-   "page": "https://commons.wikimedia.org/wiki/File:RenaissanceHotelsNew.svg",
-   "licence": "Public domain",
-   "via": "Wikimedia Commons"
-  },
-  "Residence Inn": {
-   "urls": [
-    "https://upload.wikimedia.org/wikipedia/commons/d/db/Residence_Inn_logo.svg",
-    "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Residence_Inn_logo.svg/500px-Residence_Inn_logo.svg.png"
-   ],
-   "page": "https://commons.wikimedia.org/wiki/File:Residence_Inn_logo.svg",
-   "licence": "Public domain",
-   "via": "Wikimedia Commons"
-  },
-  "Staybridge Suites": {
-   "urls": [
-    "https://upload.wikimedia.org/wikipedia/commons/c/c8/Staybridge_Suites_logo.svg",
-    "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Staybridge_Suites_logo.svg/500px-Staybridge_Suites_logo.svg.png"
-   ],
-   "page": "https://commons.wikimedia.org/wiki/File:Staybridge_Suites_logo.svg",
-   "licence": "Public domain",
-   "via": "Wikimedia Commons"
-  },
-  "The Hoxton": {
-   "urls": [
-    "https://upload.wikimedia.org/wikipedia/commons/b/b1/The_Hoxton_logo.svg",
-    "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/The_Hoxton_logo.svg/500px-The_Hoxton_logo.svg.png"
-   ],
-   "page": "https://commons.wikimedia.org/wiki/File:The_Hoxton_logo.svg",
-   "licence": "Public domain",
-   "via": "Wikimedia Commons"
-  },
-  "TownePlace Suites": {
-   "urls": [
-    "https://upload.wikimedia.org/wikipedia/commons/e/e6/TownePlace_Suites_logo.svg",
-    "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/TownePlace_Suites_logo.svg/500px-TownePlace_Suites_logo.svg.png"
-   ],
-   "page": "https://commons.wikimedia.org/wiki/File:TownePlace_Suites_logo.svg",
-   "licence": "Public domain",
-   "via": "Wikimedia Commons"
-  },
-  "YOTEL": {
-   "urls": [
-    "https://upload.wikimedia.org/wikipedia/commons/8/87/Yotel-logo.svg",
-    "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Yotel-logo.svg/500px-Yotel-logo.svg.png"
-   ],
-   "page": "https://commons.wikimedia.org/wiki/File:Yotel-logo.svg",
-   "licence": "Public domain",
-   "via": "Wikimedia Commons"
-  },
-  "Fairfield by Marriott": {
-   "urls": [
-    "https://upload.wikimedia.org/wikipedia/commons/8/84/FairfieldMarriott.svg",
-    "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/FairfieldMarriott.svg/500px-FairfieldMarriott.svg.png"
-   ],
-   "page": "https://commons.wikimedia.org/wiki/File:FairfieldMarriott.svg",
-   "licence": "Public domain",
-   "via": "Wikimedia Commons"
-  },
-  "Aloft": {
-   "urls": [
-    "https://upload.wikimedia.org/wikipedia/commons/1/14/Aloft_Hotels_logo.svg",
-    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Aloft_Hotels_logo.svg/500px-Aloft_Hotels_logo.svg.png"
-   ],
-   "page": "https://commons.wikimedia.org/wiki/File:Aloft_Hotels_logo.svg",
-   "licence": "Public domain",
-   "via": "Wikimedia Commons"
-  },
-  "Hilton Garden Inn": {
-   "urls": [
-    "https://upload.wikimedia.org/wikipedia/commons/4/44/HGI-Logo-Color_HR.png",
-    "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/HGI-Logo-Color_HR.png/500px-HGI-Logo-Color_HR.png"
-   ],
-   "page": "https://commons.wikimedia.org/wiki/File:HGI-Logo-Color_HR.png",
-   "licence": "Public domain",
-   "via": "Wikimedia Commons"
-  },
-  "MGallery": {
-   "urls": [
-    "https://upload.wikimedia.org/wikipedia/commons/b/b1/MGallery_Logo_2015.png"
-   ],
-   "page": "https://commons.wikimedia.org/wiki/File:MGallery_Logo_2015.png",
-   "licence": "Public domain",
-   "via": "Wikimedia Commons"
-  },
-  "Avani": {
-   "urls": [
-    "https://upload.wikimedia.org/wikipedia/commons/8/8f/AVANI_Hotels_%26_Resorts_Corporate_Logo.png"
-   ],
-   "page": "https://commons.wikimedia.org/wiki/File:AVANI_Hotels_%26_Resorts_Corporate_Logo.png",
-   "licence": "Public domain",
-   "via": "Wikimedia Commons"
-  },
-  "NH Collection": {
-   "urls": [
-    "https://upload.wikimedia.org/wikipedia/commons/4/44/Copyright_nh_hotel_group_Logo_NH-Collection.png",
-    "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Copyright_nh_hotel_group_Logo_NH-Collection.png/500px-Copyright_nh_hotel_group_Logo_NH-Collection.png"
-   ],
-   "page": "https://commons.wikimedia.org/wiki/File:Copyright_nh_hotel_group_Logo_NH-Collection.png",
-   "licence": "CC BY-SA 4.0",
-   "via": "Wikimedia Commons"
-  },
-  "Thon": {
-   "urls": [
-    "https://upload.wikimedia.org/wikipedia/en/5/5a/Thon_Hotels_logo.svg",
-    "https://upload.wikimedia.org/wikipedia/en/thumb/5/5a/Thon_Hotels_logo.svg/500px-Thon_Hotels_logo.svg.png"
-   ],
-   "page": "https://en.wikipedia.org/wiki/File:Thon_Hotels_logo.svg",
-   "via": "Wikipedia"
-  },
-  "DoubleTree": {
-   "urls": [
-    "https://upload.wikimedia.org/wikipedia/en/0/0a/DoubletreeLogo.svg",
-    "https://upload.wikimedia.org/wikipedia/en/thumb/0/0a/DoubletreeLogo.svg/500px-DoubletreeLogo.svg.png"
-   ],
-   "page": "https://en.wikipedia.org/wiki/File:DoubletreeLogo.svg",
-   "via": "Wikipedia"
-  },
-  "Mövenpick": {
-   "urls": [
-    "https://upload.wikimedia.org/wikipedia/en/6/6b/M%C3%B6venpick_Hotels_%26_Resorts_logo.svg",
-    "https://upload.wikimedia.org/wikipedia/en/thumb/6/6b/M%C3%B6venpick_Hotels_%26_Resorts_logo.svg/500px-M%C3%B6venpick_Hotels_%26_Resorts_logo.svg.png"
-   ],
-   "page": "https://en.wikipedia.org/wiki/File:M%C3%B6venpick_Hotels_%26_Resorts_logo.svg",
-   "via": "Wikipedia",
-   "slug": "movenpick"
-  },
-  "Wilderness Safaris": {
-   "urls": [
-    "https://upload.wikimedia.org/wikipedia/en/a/ae/Wilderness_%28company%29_logo.svg",
-    "https://upload.wikimedia.org/wikipedia/en/thumb/a/ae/Wilderness_%28company%29_logo.svg/500px-Wilderness_%28company%29_logo.svg.png"
-   ],
-   "page": "https://en.wikipedia.org/wiki/File:Wilderness_(company)_logo.svg",
-   "via": "Wikipedia"
-  },
-  "Hyatt House": {
-   "urls": [
-    "https://static.wikia.nocookie.net/logopedia/images/f/f2/Hyatt_house.png/revision/latest?cb=20161025193858"
-   ],
-   "page": "https://logos.fandom.com/wiki/Hyatt_House",
-   "via": "Logopedia"
-  },
-  "Unbound Collection": {
-   "urls": [
-    "https://static.wikia.nocookie.net/logopedia/images/d/de/The_Unbound_Collection_by_Hyatt.svg/revision/latest?cb=20200511134504",
-    "https://static.wikia.nocookie.net/logopedia/images/d/de/The_Unbound_Collection_by_Hyatt.svg/revision/latest/scale-to-width-down/600?cb=20200511134504"
-   ],
-   "page": "https://logos.fandom.com/wiki/The_Unbound_Collection_by_Hyatt",
-   "via": "Logopedia"
-  },
-  "Karisma Hotels & Resorts": {
-   "urls": [
-    "https://static.wikia.nocookie.net/logopedia/images/4/4b/KHR.jpeg/revision/latest?cb=20200428202003"
-   ],
-   "page": "https://logos.fandom.com/wiki/Karisma_Hotels_%26_Resorts",
-   "via": "Logopedia"
-  },
-  "Fiesta Americana": {
-   "urls": [
-    "https://static.wikia.nocookie.net/logopedia/images/0/0c/FiestaAmericana2014.png/revision/latest?cb=20260505183625"
-   ],
-   "page": "https://logos.fandom.com/wiki/Fiesta_Americana",
-   "via": "Logopedia"
-  },
-  "Elewana Collection": {
-   "urls": [
-    "https://www.elewanacollection.com/templates/it_beauty/custom/images/logos/ElewanaCollection-GS.png"
-   ],
-   "page": "https://www.elewanacollection.com/",
-   "via": "the official site",
-   "official": true
-  },
-  "Ikos Resorts": {
-   "urls": [
-    "https://ikosresorts.com/wp-content/uploads/2023/01/3_Logo_Ikos_RGB.svg"
-   ],
-   "page": "https://ikosresorts.com/",
-   "via": "the official site",
-   "official": true
-  },
-  "Centara Hotels & Resorts": {
-   "urls": [
-    "https://www.centarahotelsresorts.com/themes/custom/centara_main/logo.svg"
-   ],
-   "page": "https://www.centarahotelsresorts.com/",
-   "via": "the official site",
-   "official": true
-  },
-  "Martinhal": {
-   "urls": [
-    "https://www.martinhal.com/wp-content/uploads/elementor/thumbs/Martinhal-Resorts-Logo-qnsyxhs85z98qcdhlcm2biywv1zqbvxq3qbcjl5se8.webp"
-   ],
-   "page": "https://www.martinhal.com/",
-   "via": "the official site",
-   "official": true
-  },
-  "Janu": {
-   "urls": [
-    "https://cdn-ukwest.onetrust.com/logos/109b53df-fdad-41f3-844c-e1b1b9a2a086/2409ee63-ea62-4cae-ad24-c8e75145e51c/b213095b-c829-4faf-8540-4fcf68b86ebf/Screenshot_2023-02-14_at_10.23.21.png"
-   ],
-   "page": "https://www.janu.com/",
-   "via": "the official site (its cookie banner logo)",
-   "official": true
-  },
-  "AYANA": {
-   "urls": [
-    "page-svg:https://www.ayana.com/#M53.61,63.9"
-   ],
-   "page": "https://www.ayana.com/",
-   "via": "the official site",
-   "official": true
-  },
-  "Sudamala": {
-   "urls": [
-    "https://www.sudamalaresorts.com/app/themes/sudamalaresorts/img/logo.svg"
-   ],
-   "page": "https://www.sudamalaresorts.com/",
-   "via": "the official site",
-   "official": true
-  },
-  "Kayumanis": {
-   "urls": [
-    "https://cms.kayumanis.com//uploads/logo_kayumanis_corporate_putih_e499b58cb5.png",
-    "https://cms.kayumanis.com//uploads/thumbnail_logo_kayumanis_corporate_putih_e499b58cb5.png"
-   ],
-   "page": "https://www.kayumanis.com/",
-   "via": "the official site",
-   "official": true
-  },
-  "Fusion Resorts": {
-   "urls": [
-    "https://fusionresorts.com/wp-content/uploads/2025/09/Logo-2025_Resort-Color-scaled-1-2048x1046.png"
-   ],
-   "page": "https://fusionresorts.com/",
-   "via": "the official site",
-   "official": true
-  },
-  "Sani Resort": {
-   "urls": [
-    "https://sani-resort.com/_nuxt/img/logo.039285d.svg",
-    "https://sani-prod-f7eqebcdehgvccb4.a01.azurefd.net/media/wslnkkrw/logo.svg"
-   ],
-   "page": "https://sani-resort.com/",
-   "via": "the official site",
-   "official": true
-  },
-  "TRS Hotels": {
-   "urls": [
-    "https://bookingtravel.palladiumhotelgroup.com/headers/ssm/skin_custom/assets/magallanes_33834/img/brands/01-trs.svg"
-   ],
-   "page": "https://bookingtravel.palladiumhotelgroup.com/",
-   "via": "Palladium Hotel Group (owner) booking site",
-   "official": true
-  },
-  "Hyatt Ziva": {
-   "urls": [
-    "https://playa-media.s3.us-east-2.amazonaws.com/files/2025/06/hyatt-ziva.png"
-   ],
-   "page": "https://www.resortsbyhyatt.com/es/ziva",
-   "via": "Playa / Resorts by Hyatt (operator) site",
-   "official": true
-  },
-  "Hyatt Zilara": {
-   "urls": [
-    "https://playa-media.s3.us-east-2.amazonaws.com/files/2025/06/hyatt-zilara.png",
-    "https://www.dreamvacations.com/images/home-based/webresources/images/editorials/product-offers/hyatt-zilara/logo.png"
-   ],
-   "page": "https://www.resortsbyhyatt.com/es/zilara",
-   "via": "Playa / Resorts by Hyatt (operator) site"
-  },
-  "Caption by Hyatt": {
-   "urls": [
-    "https://mms.businesswire.com/media/20220629005775/en/1501065/22/CAP_L002b-hrz-NM-black.jpg",
-    "https://mms.businesswire.com/media/20220629005775/en/1501065/4/CAP_L002b-hrz-NM-black.jpg",
-    "https://mms.businesswire.com/media/20220629005775/en/1501065/5/CAP_L002b-hrz-NM-black.jpg",
-    "https://images.seeklogo.com/logo-png/45/1/caption-by-hyatt-logo-png_seeklogo-451107.png"
-   ],
-   "page": "https://www.businesswire.com/news/home/20220629005775/en/",
-   "via": "Hyatt press release (Business Wire); seeklogo copy if Business Wire blocks the download",
-   "official": true
-  },
-  "JdV by Hyatt": {
-   "urls": [
-    "https://hotelonline-assets1.nyc3.digitaloceanspaces.com/wordpress/2021/03/JDVHyattLogo.png"
-   ],
-   "page": "https://www.hotel-online.com/news/el-capitan-a-jdv-by-hyatt-hotel-opens-in-downtown-merced-california/",
-   "via": "Hyatt press release (Hotel Online)"
-  },
-  "Club Med": {
-   "urls": [
-    "file:data/extra-brand-logos/club-med.png"
-   ],
-   "page": "https://commons.wikimedia.org/wiki/File:Club_Med_logo.svg",
-   "licence": "Public domain",
-   "via": "Wikimedia Commons"
+  "hotels": {
+    "bodyholiday-saint-lucia": {
+      "name": "BodyHoliday Saint Lucia",
+      "urls": [
+        "https://www.thebodyholiday.com/wp-content/themes/bodyholiday/custom-assets/images/logonx.png"
+      ],
+      "page": "https://www.thebodyholiday.com/",
+      "via": "the official site",
+      "official": true
+    },
+    "hotel-du-couvent-nice": {
+      "name": "Hôtel du Couvent",
+      "urls": [
+        "page-svg:https://www.hotelducouvent.com/#width%3D%22251%22",
+        "page-svg:https://www.hotelducouvent.com/#width=\"251\"",
+        "https://www.hotelducouvent.com/wp-content/themes/studiometa/static/svg/monogramme.svg"
+      ],
+      "page": "https://www.hotelducouvent.com/",
+      "via": "the official site",
+      "official": true
+    },
+    "signiel-seoul": {
+      "name": "Signiel Seoul",
+      "urls": [
+        "https://media.base44.com/images/public/6a0102ba5d309cbb9ad53e4a/760a4a900_signiel.png"
+      ],
+      "page": "https://ryanwalkert5.com/",
+      "via": "Ryan Walker's Walker Hotel Index (ryanwalkert5.com)"
+    },
+    "signiel-busan": {
+      "name": "SIGNIEL BUSAN",
+      "urls": [
+        "https://media.base44.com/images/public/6a0102ba5d309cbb9ad53e4a/760a4a900_signiel.png"
+      ],
+      "page": "https://ryanwalkert5.com/",
+      "via": "Ryan Walker's Walker Hotel Index (ryanwalkert5.com)"
+    },
+    "the-upper-house-hk": {
+      "name": "The Upper House",
+      "urls": [
+        "https://media.base44.com/images/public/6a0102ba5d309cbb9ad53e4a/b3a85298b_upperhouse.png"
+      ],
+      "page": "https://ryanwalkert5.com/",
+      "via": "Ryan Walker's Walker Hotel Index (ryanwalkert5.com)"
+    },
+    "hotel-wailea-maui": {
+      "name": "Hotel Wailea",
+      "urls": [
+        "https://media.base44.com/images/public/6a0102ba5d309cbb9ad53e4a/f4b720710_hotelwailea.png"
+      ],
+      "page": "https://ryanwalkert5.com/",
+      "via": "Ryan Walker's Walker Hotel Index (ryanwalkert5.com)"
+    },
+    "giraffe-manor-kenya": {
+      "name": "Giraffe Manor",
+      "urls": [
+        "https://base44.app/api/apps/6a0102ba5d309cbb9ad53e4a/files/mp/public/6a0102ba5d309cbb9ad53e4a/140727c0d_giraffe.png"
+      ],
+      "page": "https://ryanwalkert5.com/",
+      "via": "Ryan Walker's Walker Hotel Index (ryanwalkert5.com)"
+    },
+    "the-cosmopolitan-las-vegas": {
+      "name": "The Cosmopolitan of Las Vegas",
+      "urls": [
+        "https://media.base44.com/images/public/6a0102ba5d309cbb9ad53e4a/d2e7e016d_cosmo.png"
+      ],
+      "page": "https://ryanwalkert5.com/",
+      "via": "Ryan Walker's Walker Hotel Index (ryanwalkert5.com)"
+    },
+    "the-stanley-hotel-estes-park": {
+      "name": "The Stanley Hotel",
+      "urls": [
+        "https://media.base44.com/images/public/6a0102ba5d309cbb9ad53e4a/78b02c112_stanley.png"
+      ],
+      "page": "https://ryanwalkert5.com/",
+      "via": "Ryan Walker's Walker Hotel Index (ryanwalkert5.com)"
+    },
+    "mandarin-oriental-ritz-madrid": {
+      "name": "Mandarin Oriental Ritz, Madrid",
+      "urls": [
+        "https://media.base44.com/images/public/6a0102ba5d309cbb9ad53e4a/62c51c366_Madrid.png"
+      ],
+      "page": "https://ryanwalkert5.com/",
+      "via": "Ryan Walker's Walker Hotel Index (ryanwalkert5.com)"
+    },
+    "137-pillars-house": {
+      "name": "137 Pillars House",
+      "urls": [
+        "page-svg:https://137pillarshotels.com/en/#M40.9 10.2h2.3"
+      ],
+      "page": "https://137pillarshotels.com",
+      "via": "137 Pillars Hotels & Resorts (the hotel's group) official site",
+      "official": true
+    },
+    "86-cannon-charleston": {
+      "name": "86 Cannon Charleston",
+      "urls": [
+        "auto:https://www.86cannon.com"
+      ],
+      "page": "https://www.86cannon.com",
+      "via": "the hotel's official site",
+      "official": true
+    },
+    "akademie-street": {
+      "name": "Akademie Street",
+      "urls": [
+        "auto:https://aka.co.za"
+      ],
+      "page": "https://aka.co.za",
+      "via": "the hotel's official site",
+      "official": true
+    },
+    "alpine-falls-ranch": {
+      "name": "Alpine Falls Ranch",
+      "urls": [
+        "auto:https://alpinefalls.com"
+      ],
+      "page": "https://alpinefalls.com",
+      "via": "the hotel's official site",
+      "official": true
+    },
+    "aluka-bingin": {
+      "name": "Aluka Bingin",
+      "urls": [
+        "https://images.squarespace-cdn.com/content/v1/687e6c66a42edc2a08066908/43ddf202-3ef4-4f4a-9f7d-0c165cf5e7b2/favicon.ico?format=500w",
+        "https://images.squarespace-cdn.com/content/v1/687e6c66a42edc2a08066908/971cfe33-4dba-4526-8898-b7224a2c71fb/favicon.ico?format=500w"
+      ],
+      "page": "https://www.alukabingin.com",
+      "via": "the hotel's official site",
+      "official": true
+    },
+    "ambergris-cay-turks-caicos": {
+      "name": "Ambergris Cay",
+      "urls": [
+        "auto:https://www.ambergriscay.com"
+      ],
+      "page": "https://www.ambergriscay.com",
+      "via": "the hotel's official site",
+      "official": true
+    },
+    "aria-sky-suites": {
+      "name": "ARIA Sky Suites",
+      "urls": [
+        "https://iconape.com/wp-content/files/ay/267100/svg/aria-resort-and-casino-logo-logo-icon-png-svg.png"
+      ],
+      "page": "https://aria.mgmresorts.com/en/hotel/sky-suites.html",
+      "via": "ARIA Resort & Casino logo (copy on iconape.com, found via Bing Images)"
+    },
+    "art-legacy-hotel-baixa-chiado": {
+      "name": "Art Legacy Hotel Baixa-Chiado",
+      "urls": [
+        "auto:https://www.artlegacyhotels.com"
+      ],
+      "page": "https://www.artlegacyhotels.com",
+      "via": "the hotel's official site",
+      "official": true
+    },
+    "baros-maldives": {
+      "name": "Baros Maldives",
+      "urls": [
+        "https://anniversary.baros.com/wp-content/uploads/2023/12/baros-logo.png"
+      ],
+      "page": "https://www.baros.com",
+      "via": "Baros' own anniversary site (anniversary.baros.com)"
+    },
+    "barracuda-hotel-villas": {
+      "name": "Barracuda Hotel & Villas",
+      "urls": [
+        "auto:https://www.thebarracuda.com.br"
+      ],
+      "page": "https://www.thebarracuda.com.br",
+      "via": "the hotel's official site",
+      "official": true
+    },
+    "beau-rivage-geneve": {
+      "name": "Beau-Rivage Genève",
+      "urls": [
+        "https://static-new.lhw.com/-/media/Images/CRM/Hotels/6806-Beau-Rivage-Geneve.png",
+        "https://www.corporatehealthservices.ch/wp-content/uploads/2023/11/logo-beau-rivage-geneve.png"
+      ],
+      "page": "https://www.beau-rivage.com",
+      "via": "Leading Hotels of the World hotel page (static-new.lhw.com)"
+    },
+    "bellustar-tokyo-a-pan-pacific-hotel": {
+      "name": "Bellustar Tokyo, A Pan Pacific Hotel",
+      "urls": [
+        "auto:https://www.bellustartokyo.jp"
+      ],
+      "page": "https://www.bellustartokyo.jp",
+      "via": "the hotel's official site",
+      "official": true
+    },
+    "beyond-by-geisel": {
+      "name": "BEYOND by Geisel",
+      "urls": [
+        "auto:https://www.geisel-privathotels.de"
+      ],
+      "page": "https://www.geisel-privathotels.de",
+      "via": "the hotel's official site",
+      "official": true
+    },
+    "boho-prague-hotel": {
+      "name": "BoHo Prague Hotel",
+      "urls": [
+        "auto:https://www.hotelbohoprague.com"
+      ],
+      "page": "https://www.hotelbohoprague.com",
+      "via": "the hotel's official site",
+      "official": true
+    },
+    "breitner-house": {
+      "name": "Breitner House",
+      "urls": [
+        "auto:https://breitnerhouse.com"
+      ],
+      "page": "https://breitnerhouse.com",
+      "via": "the hotel's official site",
+      "official": true
+    },
+    "bulow-palais": {
+      "name": "Bülow Palais",
+      "urls": [
+        "https://buelow-palais.de/wp-content/uploads/2025/04/Bulow_Palais_Logo_Full_01-194x300.png",
+        "https://gutscheine.buelow-palais.de/wp-content/uploads/2025/10/Bulow_Palais_Logo_Full_01.png",
+        "https://buelow-palais.de/wp-content/uploads/2025/04/Bulow_Palais_Logo_01.svg"
+      ],
+      "page": "https://buelow-palais.de",
+      "via": "the hotel's official site"
+    },
+    "caerula-mar-club": {
+      "name": "Caerula Mar Club",
+      "urls": [
+        "auto:https://www.caerulamar.com"
+      ],
+      "page": "https://www.caerulamar.com",
+      "via": "the hotel's official site",
+      "official": true
+    },
+    "canaves-sunday": {
+      "name": "Canaves Sunday",
+      "urls": [
+        "auto:https://canaves.com"
+      ],
+      "page": "https://canaves.com",
+      "via": "the hotel's official site",
+      "official": true
+    },
+    "cannua-lodge": {
+      "name": "Cannúa Lodge",
+      "urls": [
+        "https://media.licdn.com/dms/image/v2/D4E0BAQFCT8KscnnxJQ/company-logo_200_200/B4EZ1mZeH0IsAM-/0/1775539446969?e=2147483647&v=beta&t=XN-GpTuE2eN2dlPED8LZA_S7MVj-XzwCPdJzr4oFryo"
+      ],
+      "page": "https://cannua.com",
+      "via": "the hotel's LinkedIn page"
+    },
+    "casa-1810-hotel-boutique": {
+      "name": "Casa 1810 Hotel Boutique",
+      "urls": [
+        "auto:https://casa1810.com"
+      ],
+      "page": "https://casa1810.com",
+      "via": "the hotel's official site",
+      "official": true
+    },
+    "casa-chameleon-las-catalinas": {
+      "name": "Casa Chameleon Las Catalinas",
+      "urls": [
+        "https://www.casachameleonhotels.com/wp-content/uploads/2018/08/casa-chameleon-logo.png",
+        "https://cdn.kiwicollection.com/media/logos/2d3faf9ba7439748dedd812b02eeeaaa1e7a4cba.svg",
+        "https://crsuntours.com/wp-content/uploads/2022/04/logo-Casa-Chameleon.jpeg"
+      ],
+      "page": "https://www.casachameleonhotels.com",
+      "via": "the hotel's official site (Kiwi Collection copy if it blocks the download)"
+    },
+    "casa-san-agustin": {
+      "name": "Casa San Agustin",
+      "urls": [
+        "auto:https://hotelcasasanagustin.com"
+      ],
+      "page": "https://hotelcasasanagustin.com",
+      "via": "the hotel's official site",
+      "official": true
+    },
+    "casona-roma-norte": {
+      "name": "Casona Roma Norte",
+      "urls": [
+        "auto:https://casonaroma.com"
+      ],
+      "page": "https://casonaroma.com",
+      "via": "the hotel's official site",
+      "official": true
+    },
+    "ceylon-tea-trails": {
+      "name": "Ceylon Tea Trails",
+      "urls": [
+        "auto:https://www.resplendentceylon.com"
+      ],
+      "page": "https://www.resplendentceylon.com",
+      "via": "the hotel's official site",
+      "official": true
+    },
+    "city-of-dreams-morpheus": {
+      "name": "City of Dreams - Morpheus",
+      "urls": [
+        "auto:https://www.cityofdreamsmacau.com"
+      ],
+      "page": "https://www.cityofdreamsmacau.com",
+      "via": "the hotel's official site",
+      "official": true
+    },
+    "civilian-hotel-new-york": {
+      "name": "CIVILIAN Hotel",
+      "urls": [
+        "https://media.licdn.com/dms/image/v2/C4D0BAQEwXvYBwG24mA/company-logo_200_200/company-logo_200_200/0/1630528002184?e=2147483647&v=beta&t=739su1y7ZVZ7k4-af3ikVCAXn3RLbzm1QJGub6WgUjA"
+      ],
+      "page": "https://www.civilianhotel.com",
+      "via": "the hotel's LinkedIn page"
+    },
+    "colima-71-casa-de-arte-hotel": {
+      "name": "Colima 71 - Casa de Arte Hotel",
+      "urls": [
+        "auto:https://www.colima71.com"
+      ],
+      "page": "https://www.colima71.com",
+      "via": "the hotel's official site",
+      "official": true
+    },
+    "constance-lemuria": {
+      "name": "Constance Lemuria",
+      "urls": [
+        "auto:https://www.constancehotels.com"
+      ],
+      "page": "https://www.constancehotels.com",
+      "via": "the hotel's official site",
+      "official": true
+    },
+    "coolrooms-palacio-de-atocha": {
+      "name": "CoolRooms Palacio de Atocha",
+      "urls": [
+        "auto:https://coolrooms.com"
+      ],
+      "page": "https://coolrooms.com",
+      "via": "the hotel's official site",
+      "official": true
+    },
+    "corte-di-gabriela": {
+      "name": "Corte di Gabriela",
+      "urls": [
+        "auto:https://www.cortedigabriela.com"
+      ],
+      "page": "https://www.cortedigabriela.com",
+      "via": "the hotel's official site",
+      "official": true
+    },
+    "desert-rock-resort": {
+      "name": "Desert Rock Resort",
+      "urls": [
+        "https://objectstorage.me-jeddah-1.oraclecloud.com/n/axqkeco0itrs/b/desert-rock-assets/o/logo_1_44767321bc.avif"
+      ],
+      "page": "https://www.desertrock.sa/en/",
+      "via": "the hotel's official site",
+      "official": true
+    },
+    "ecole-st-pierre-hotel": {
+      "name": "Ecole St. Pierre Hotel",
+      "urls": [
+        "auto:https://estphotel.com"
+      ],
+      "page": "https://estphotel.com",
+      "via": "the hotel's official site",
+      "official": true
+    },
+    "eilert-smith-hotel": {
+      "name": "Eilert Smith Hotel",
+      "urls": [
+        "auto:https://www.eilertsmith.no"
+      ],
+      "page": "https://www.eilertsmith.no",
+      "via": "the hotel's official site",
+      "official": true
+    },
+    "epic-tower": {
+      "name": "EPIC TOWER 映星滙",
+      "urls": [
+        "auto:https://www.studiocity-macau.com"
+      ],
+      "page": "https://www.studiocity-macau.com",
+      "via": "the hotel's official site",
+      "official": true
+    },
+    "eq": {
+      "name": "EQ",
+      "urls": [
+        "https://s41222.pcdn.co/wp-content/uploads/2024/07/EQ-Logo-V2-1.png",
+        "https://static.tacdn.com/img2/branding/hotels/EQ-Logo.png"
+      ],
+      "page": "https://www.eqhotelkl.com",
+      "via": "EQ logo (Beauty Expo hotel list, found via Bing Images)"
+    },
+    "ethereum-mykonos": {
+      "name": "Ethereum Mykonos",
+      "urls": [
+        "auto:https://www.ethereummykonos.com"
+      ],
+      "page": "https://www.ethereummykonos.com",
+      "via": "the hotel's official site",
+      "official": true
+    },
+    "ett-hem-stockholm": {
+      "name": "Ett Hem",
+      "urls": [
+        "auto:https://www.etthem.se"
+      ],
+      "page": "https://www.etthem.se",
+      "via": "the hotel's official site",
+      "official": true
+    },
+    "fausto-by-andean": {
+      "name": "Fausto by Andean",
+      "urls": [
+        "page-svg:https://andean.travel/fausto#M526.54,259.05",
+        "auto:https://andean.travel/fausto"
+      ],
+      "page": "https://andean.travel/fausto",
+      "via": "the hotel's official site",
+      "official": true
+    },
+    "few-far-luvhondo": {
+      "name": "Few & Far Luvhondo",
+      "urls": [
+        "auto:https://fewandfarluvhondo.com"
+      ],
+      "page": "https://fewandfarluvhondo.com",
+      "via": "the hotel's official site",
+      "official": true
+    },
+    "fingal-hotel": {
+      "name": "Fingal Hotel",
+      "urls": [
+        "auto:https://www.fingal.co.uk"
+      ],
+      "page": "https://www.fingal.co.uk",
+      "via": "the hotel's official site",
+      "official": true
+    },
+    "genji-kyoto": {
+      "name": "Genji Kyoto",
+      "urls": [
+        "auto:https://genjikyoto.com"
+      ],
+      "page": "https://genjikyoto.com",
+      "via": "the hotel's official site",
+      "official": true
+    },
+    "gili-lankanfushi-maldives": {
+      "name": "Gili Lankanfushi Maldives",
+      "urls": [
+        "auto:https://gili-lankanfushi.com"
+      ],
+      "page": "https://gili-lankanfushi.com",
+      "via": "the hotel's official site",
+      "official": true
+    },
+    "grand-powers": {
+      "name": "Grand Powers",
+      "urls": [
+        "auto:https://www.hotelgrandpowersparis.com"
+      ],
+      "page": "https://www.hotelgrandpowersparis.com",
+      "via": "the hotel's official site",
+      "official": true
+    },
+    "gwegwe-beach-lodge": {
+      "name": "GweGwe Beach Lodge",
+      "urls": [
+        "auto:https://www.gwegwelodge.com"
+      ],
+      "page": "https://www.gwegwelodge.com",
+      "via": "the hotel's official site",
+      "official": true
+    },
+    "hemingways-ol-seki-mara-camp": {
+      "name": "Hemingways Ol Seki Mara Camp",
+      "urls": [
+        "auto:https://www.hemingways-collection.com"
+      ],
+      "page": "https://www.hemingways-collection.com",
+      "via": "the hotel's official site",
+      "official": true
+    },
+    "hotel-41": {
+      "name": "Hotel 41",
+      "urls": [
+        "auto:https://41hotel.com"
+      ],
+      "page": "https://41hotel.com",
+      "via": "the hotel's official site",
+      "official": true
+    },
+    "hotel-alpin-spa-tuxerhof": {
+      "name": "Hotel Alpin Spa Tuxerhof",
+      "urls": [
+        "page-svg:https://www.tuxerhof.at/en#M75.8031 21.9173"
+      ],
+      "page": "https://www.tuxerhof.at/en",
+      "via": "the hotel's official site",
+      "official": true
+    },
+    "hotel-bareiss": {
+      "name": "Hotel Bareiss",
+      "urls": [
+        "auto:https://www.bareiss.com"
+      ],
+      "page": "https://www.bareiss.com",
+      "via": "the hotel's official site",
+      "official": true
+    },
+    "hotel-eclat-beijing": {
+      "name": "Hotel Éclat Beijing",
+      "urls": [
+        "https://luxurylifestyleawards.com/wp-content/uploads/2026/05/eclat-logo-01.png.webp"
+      ],
+      "page": "https://www.eclathotels.com",
+      "via": "Luxury Lifestyle Awards winner page"
+    },
+    "hotel-fariones-lanzarote": {
+      "name": "Hotel Fariones",
+      "urls": [
+        "auto:https://hotelfariones.es"
+      ],
+      "page": "https://hotelfariones.es",
+      "via": "the hotel's official site",
+      "official": true
+    },
+    "hotel-flora": {
+      "name": "Hotel Flora",
+      "urls": [
+        "https://hotelflora.be/assets/img/logo.svg"
+      ],
+      "page": "https://hotelflora.be/en/",
+      "via": "the hotel's official site",
+      "official": true
+    },
+    "hotel-sans-souci-wien": {
+      "name": "Hotel Sans Souci Wien",
+      "urls": [
+        "auto:https://www.sanssouci-wien.com"
+      ],
+      "page": "https://www.sanssouci-wien.com",
+      "via": "the hotel's official site",
+      "official": true
+    },
+    "hulbert-house-luxury-boutique-lodge": {
+      "name": "Hulbert House Luxury Boutique Lodge",
+      "urls": [
+        "auto:https://www.hulberthouse.co.nz"
+      ],
+      "page": "https://www.hulberthouse.co.nz",
+      "via": "the hotel's official site",
+      "official": true
+    },
+    "jabali-ridge": {
+      "name": "JABALI RIDGE",
+      "urls": [
+        "auto:https://www.asiliaafrica.com"
+      ],
+      "page": "https://www.asiliaafrica.com",
+      "via": "the hotel's official site",
+      "official": true
+    },
+    "jabulani-safari": {
+      "name": "Jabulani Safari",
+      "urls": [
+        "https://jabulanisafari.com/app/uploads/2026/08/JabulaniSafari_Logos_JabulaniSafari_PrimaryLogo_04.png",
+        "https://jabulanisafari.com/app/uploads/2026/05/jabulani-nav-logo-1.png"
+      ],
+      "page": "https://jabulanisafari.com",
+      "via": "the hotel's official site",
+      "official": true
+    },
+    "jaya-house-river-park-hotel": {
+      "name": "Jaya House River Park Hotel",
+      "urls": [
+        "auto:https://www.jayahousehotels.com"
+      ],
+      "page": "https://www.jayahousehotels.com",
+      "via": "the hotel's official site",
+      "official": true
+    },
+    "kokkini-porta-rossa": {
+      "name": "Kókkini Porta Rossa",
+      "urls": [
+        "auto:https://kokkiniporta.com"
+      ],
+      "page": "https://kokkiniporta.com",
+      "via": "the hotel's official site",
+      "official": true
+    },
+    "kozmo-hotel-suites-spa": {
+      "name": "Kozmo Hotel Suites & Spa",
+      "urls": [
+        "auto:https://www.kozmohotelbudapest.com"
+      ],
+      "page": "https://www.kozmohotelbudapest.com",
+      "via": "the hotel's official site",
+      "official": true
+    },
+    "la-reserve-1785-canggu-adults-only": {
+      "name": "La Reserve 1785 Canggu - Adults Only",
+      "urls": [
+        "auto:https://lareservebali.com"
+      ],
+      "page": "https://lareservebali.com",
+      "via": "the hotel's official site",
+      "official": true
+    },
+    "labotessa-luxury-boutique-hotel": {
+      "name": "Labotessa Luxury Boutique Hotel",
+      "urls": [
+        "auto:https://labotessa.com"
+      ],
+      "page": "https://labotessa.com",
+      "via": "the hotel's official site",
+      "official": true
+    },
+    "les-hortensias-du-lac-fontenille-collection": {
+      "name": "Les Hortensias du Lac - Fontenille Collection",
+      "urls": [
+        "auto:https://www.leshortensiasdulac.fontenille-collection.com"
+      ],
+      "page": "https://www.leshortensiasdulac.fontenille-collection.com",
+      "via": "the hotel's official site",
+      "official": true
+    },
+    "lime-wood-hotel": {
+      "name": "Lime Wood Hotel",
+      "urls": [
+        "auto:https://www.limewoodhotel.co.uk"
+      ],
+      "page": "https://www.limewoodhotel.co.uk",
+      "via": "the hotel's official site",
+      "official": true
+    },
+    "londolozi-game-reserve": {
+      "name": "Londolozi Game Reserve",
+      "urls": [
+        "auto:https://www.londolozi.com"
+      ],
+      "page": "https://www.londolozi.com",
+      "via": "the hotel's official site",
+      "official": true
+    },
+    "lux-belle-mare": {
+      "name": "LUX Belle Mare",
+      "urls": [
+        "auto:https://www.luxresorts.com"
+      ],
+      "page": "https://www.luxresorts.com",
+      "via": "the hotel's official site",
+      "official": true
+    },
+    "maison-souquet": {
+      "name": "Maison Souquet",
+      "urls": [
+        "auto:https://www.maisonsouquet.com"
+      ],
+      "page": "https://www.maisonsouquet.com",
+      "via": "the hotel's official site",
+      "official": true
+    },
+    "mango-bay-resort": {
+      "name": "Mango Bay Resort",
+      "urls": [
+        "auto:https://www.mangobayphuquoc.com"
+      ],
+      "page": "https://www.mangobayphuquoc.com",
+      "via": "the hotel's official site",
+      "official": true
+    },
+    "masai-mara-sopa-lodge": {
+      "name": "Masai Mara Sopa Lodge",
+      "urls": [
+        "auto:https://www.sopalodges.com"
+      ],
+      "page": "https://www.sopalodges.com",
+      "via": "the hotel's official site",
+      "official": true
+    },
+    "mia-resort-nha-trang": {
+      "name": "Mia Resort Nha Trang",
+      "urls": [
+        "auto:https://mianhatrang.com"
+      ],
+      "page": "https://mianhatrang.com",
+      "via": "the hotel's official site",
+      "official": true
+    },
+    "monastero-santa-rosa-amalfi": {
+      "name": "Monastero Santa Rosa Hotel & Spa",
+      "urls": [
+        "auto:https://monasterosantarosa.com"
+      ],
+      "page": "https://monasterosantarosa.com",
+      "via": "the hotel's official site",
+      "official": true
+    },
+    "napasai-samui-residence": {
+      "name": "Napasai Samui Residence",
+      "urls": [
+        "auto:https://www.napasaisamui.com"
+      ],
+      "page": "https://www.napasaisamui.com",
+      "via": "the hotel's official site",
+      "official": true
+    },
+    "nay-palad-hideaway-siargao": {
+      "name": "Nay Palad Hideaway Siargao",
+      "urls": [
+        "auto:https://naypaladhideaway.com"
+      ],
+      "page": "https://naypaladhideaway.com",
+      "via": "the hotel's official site",
+      "official": true
+    },
+    "palacio-principe-real": {
+      "name": "Palácio Príncipe Real",
+      "urls": [
+        "auto:https://www.palacioprincipereal.com"
+      ],
+      "page": "https://www.palacioprincipereal.com",
+      "via": "the hotel's official site",
+      "official": true
+    },
+    "pnoe-breathing-life": {
+      "name": "Pnoé Breathing Life",
+      "urls": [
+        "auto:https://pnoe-breathinglife.com"
+      ],
+      "page": "https://pnoe-breathinglife.com",
+      "via": "the hotel's official site",
+      "official": true
+    },
+    "quisisana-resort": {
+      "name": "Quisisana Resort",
+      "urls": [
+        "auto:https://www.quisisanaresort.com"
+      ],
+      "page": "https://www.quisisanaresort.com",
+      "via": "the hotel's official site",
+      "official": true
+    },
+    "serras-barcelona": {
+      "name": "Serras Barcelona",
+      "urls": [
+        "https://vtlogo.com/wp-content/uploads/2020/09/the-serras-hotel-barcelona-vector-logo.png"
+      ],
+      "page": "https://serrasbarcelona.com",
+      "via": "The Serras logo (vtlogo.com, found via Bing Images)"
+    },
+    "shinta-mani-wild": {
+      "name": "Shinta Mani Wild",
+      "urls": [
+        "auto:https://www.shintamaniwild.com"
+      ],
+      "page": "https://www.shintamaniwild.com",
+      "via": "the hotel's official site",
+      "official": true
+    },
+    "silvan-safari-lodge": {
+      "name": "Silvan Safari Lodge",
+      "urls": [
+        "https://www.africandreams.travel/uploads/2/4/1/8/24188171/editor/silvan-safari-logo.jpg?1642767506"
+      ],
+      "page": "https://www.silvansafari.com",
+      "via": "Silvan Safari logo (African Dreams page, found via Bing Images)"
+    },
+    "singer-palace-hotel-roma": {
+      "name": "Singer Palace Hotel Roma",
+      "urls": [
+        "https://singerpalacehotel.com/wp-content/uploads/2023/12/logo-w-768x256.png"
+      ],
+      "page": "https://singerpalacehotel.com",
+      "via": "the hotel's official site"
+    },
+    "siri-sala-private-thai-villa": {
+      "name": "Siri Sala Private Thai Villa",
+      "urls": [
+        "auto:https://www.sirisala.com"
+      ],
+      "page": "https://www.sirisala.com",
+      "via": "the hotel's official site",
+      "official": true
+    },
+    "soho-house-paris": {
+      "name": "Soho House Paris",
+      "urls": [
+        "page-svg:https://www.sohohouse.com/houses/soho-house-paris#M108.937 1.18417"
+      ],
+      "page": "https://www.sohohouse.com/houses/soho-house-paris",
+      "via": "the hotel's official site",
+      "official": true
+    },
+    "supetar": {
+      "name": "Supetar",
+      "urls": [
+        "https://www.adriaticluxuryhotels.com/wp-content/themes/adriatic-luxury-hotels-web-2019/static/images/logo-positive.png"
+      ],
+      "page": "https://www.adriaticluxuryhotels.com",
+      "via": "Adriatic Luxury Hotels (the hotel's group) official site",
+      "official": true
+    },
+    "the-biltmore-villas": {
+      "name": "The Biltmore Villas",
+      "urls": [
+        "auto:https://www.thebiltmorehotels.com"
+      ],
+      "page": "https://www.thebiltmorehotels.com",
+      "via": "the hotel's official site",
+      "official": true
+    },
+    "the-frances-modern-inn": {
+      "name": "The Frances Modern Inn",
+      "urls": [
+        "auto:https://www.thefrancesmoderninn.com"
+      ],
+      "page": "https://www.thefrancesmoderninn.com",
+      "via": "the hotel's official site",
+      "official": true
+    },
+    "the-hazelton-hotel": {
+      "name": "The Hazelton Hotel",
+      "urls": [
+        "https://roltek.com/wp-content/uploads/2018/01/ClientLogo_Hazelton.jpg"
+      ],
+      "page": "https://www.thehazeltonhotel.com",
+      "via": "Hazelton logo (client page, found via Bing Images)"
+    },
+    "the-killarney-park": {
+      "name": "The Killarney Park",
+      "urls": [
+        "page-svg:https://www.killarneyparkhotel.ie/#M242.335 8.253"
+      ],
+      "page": "https://www.killarneyparkhotel.ie",
+      "via": "the hotel's official site",
+      "official": true
+    },
+    "the-ned-doha": {
+      "name": "The Ned Doha",
+      "urls": [
+        "https://storage.googleapis.com/talentfunnel-cms-career-site-storage/the-ned/The_Ned_No_Location_Black_0ed29ac6f3/The_Ned_No_Location_Black_0ed29ac6f3.png"
+      ],
+      "page": "https://www.thened.com",
+      "via": "The Ned careers site (careers.thened.com)"
+    },
+    "the-omnia": {
+      "name": "The Omnia",
+      "urls": [
+        "auto:https://the-omnia.com"
+      ],
+      "page": "https://the-omnia.com",
+      "via": "the hotel's official site",
+      "official": true
+    },
+    "the-pod-singapore": {
+      "name": "The Pod @ Beach Road",
+      "urls": [
+        "auto:https://www.thepodcapsulehotel.com"
+      ],
+      "page": "https://www.thepodcapsulehotel.com",
+      "via": "the hotel's official site",
+      "official": true
+    },
+    "the-prospect-hollywood": {
+      "name": "The Prospect Hollywood",
+      "urls": [
+        "https://theprospecthollywood.com/wp-content/themes/theprospecthollywood-wp-theme/images/palm-icon-lighter.png"
+      ],
+      "page": "https://theprospecthollywood.com",
+      "via": "the hotel's official site (its palm mark)",
+      "official": true
+    },
+    "the-remote-resort": {
+      "name": "The Remote Resort",
+      "urls": [
+        "auto:https://www.theremoteresort.com"
+      ],
+      "page": "https://www.theremoteresort.com",
+      "via": "the hotel's official site",
+      "official": true
+    },
+    "the-ridge-bali": {
+      "name": "The Ridge Bali",
+      "urls": [
+        "auto:https://theridgebali.com"
+      ],
+      "page": "https://theridgebali.com",
+      "via": "the hotel's official site",
+      "official": true
+    },
+    "the-whitney-hotel-boston": {
+      "name": "The Whitney Hotel Boston",
+      "urls": [
+        "https://media.licdn.com/dms/image/v2/C4D0BAQHwaNO4aOGGBw/company-logo_200_200/company-logo_200_200/0/1631341563005?e=2147483647&v=beta&t=bG7yMb-r3MRtNT9im-6c_BarZUBWnLrpK",
+        "https://assets.talentronic.com/brands/employers/logos/000/274/929/logo.jpg?1545155068"
+      ],
+      "page": "https://www.whitneyhotelboston.com",
+      "via": "the hotel's LinkedIn page"
+    },
+    "the-windsor-court": {
+      "name": "The Windsor Court",
+      "urls": [
+        "auto:https://thewindsorcourt.com"
+      ],
+      "page": "https://thewindsorcourt.com",
+      "via": "the hotel's official site",
+      "official": true
+    },
+    "torel-palace-porto": {
+      "name": "Torel Palace Porto",
+      "urls": [
+        "auto:https://www.torelpalaceporto.com"
+      ],
+      "page": "https://www.torelpalaceporto.com",
+      "via": "the hotel's official site",
+      "official": true
+    },
+    "twa-hotel": {
+      "name": "TWA Hotel",
+      "urls": [
+        "auto:https://www.twahotel.com"
+      ],
+      "page": "https://www.twahotel.com",
+      "via": "the hotel's official site",
+      "official": true
+    },
+    "vakkaru-maldives": {
+      "name": "Vakkaru Maldives",
+      "urls": [
+        "auto:https://www.vakkarumaldives.com"
+      ],
+      "page": "https://www.vakkarumaldives.com",
+      "via": "the hotel's official site",
+      "official": true
+    },
+    "velona-s-jungle-luxury-suites": {
+      "name": "Velona's Jungle Luxury Suites",
+      "urls": [
+        "auto:https://www.velonasjungle.com"
+      ],
+      "page": "https://www.velonasjungle.com",
+      "via": "the hotel's official site",
+      "official": true
+    },
+    "wallingford-homestead": {
+      "name": "Wallingford Homestead",
+      "urls": [
+        "auto:https://www.wallingford.co.nz"
+      ],
+      "page": "https://www.wallingford.co.nz",
+      "via": "the hotel's official site",
+      "official": true
+    },
+    "xenodocheio-milos": {
+      "name": "Xenodocheio Milos",
+      "urls": [
+        "auto:https://www.xenodocheiomilos.com"
+      ],
+      "page": "https://www.xenodocheiomilos.com",
+      "via": "the hotel's official site",
+      "official": true
+    },
+    "boutique-hotel-posada-terra-santa": {
+      "name": "Boutique Hotel Posada Terra Santa",
+      "urls": [
+        "auto:https://www.posadaterrasanta.com"
+      ],
+      "page": "https://www.posadaterrasanta.com",
+      "via": "the hotel's official site",
+      "official": true
+    },
+    "fouquets-saint-barth": {
+      "name": "Fouquet’s Saint-Barth",
+      "urls": [
+        "file:assets/brand-logos/barri-re.png"
+      ],
+      "page": "https://www.hotelsbarriere.com",
+      "via": "Hôtels Barrière (the hotel's group) logo already on StayOdds"
+    },
+    "lotte-hotel-st-petersburg": {
+      "name": "Lotte Hotel St.Petersburg",
+      "urls": [
+        "file:assets/brand-logos/lotte.png"
+      ],
+      "page": "https://www.lottehotel.com",
+      "via": "Lotte Hotels logo already on StayOdds"
+    },
+    "legacy-yen-tu-mgallery": {
+      "name": "Legacy Yen Tu - MGallery",
+      "urls": [
+        "file:assets/brand-logos/mgallery.png"
+      ],
+      "page": "https://all.accor.com",
+      "via": "MGallery logo (the hotel is MGallery)"
+    }
   }
- },
- "hotels": {
-  "bodyholiday-saint-lucia": {
-   "name": "BodyHoliday Saint Lucia",
-   "urls": [
-    "https://www.thebodyholiday.com/wp-content/themes/bodyholiday/custom-assets/images/logonx.png"
-   ],
-   "page": "https://www.thebodyholiday.com/",
-   "via": "the official site",
-   "official": true
-  },
-  "hotel-du-couvent-nice": {
-   "name": "Hôtel du Couvent",
-   "urls": [
-    "page-svg:https://www.hotelducouvent.com/#width%3D%22251%22",
-    "page-svg:https://www.hotelducouvent.com/#width=\"251\"",
-    "https://www.hotelducouvent.com/wp-content/themes/studiometa/static/svg/monogramme.svg"
-   ],
-   "page": "https://www.hotelducouvent.com/",
-   "via": "the official site",
-   "official": true
-  },
-  "signiel-seoul": {
-   "name": "Signiel Seoul",
-   "urls": [
-    "https://media.base44.com/images/public/6a0102ba5d309cbb9ad53e4a/760a4a900_signiel.png"
-   ],
-   "page": "https://ryanwalkert5.com/",
-   "via": "Ryan Walker's Walker Hotel Index (ryanwalkert5.com)"
-  },
-  "signiel-busan": {
-   "name": "SIGNIEL BUSAN",
-   "urls": [
-    "https://media.base44.com/images/public/6a0102ba5d309cbb9ad53e4a/760a4a900_signiel.png"
-   ],
-   "page": "https://ryanwalkert5.com/",
-   "via": "Ryan Walker's Walker Hotel Index (ryanwalkert5.com)"
-  },
-  "the-upper-house-hk": {
-   "name": "The Upper House",
-   "urls": [
-    "https://media.base44.com/images/public/6a0102ba5d309cbb9ad53e4a/b3a85298b_upperhouse.png"
-   ],
-   "page": "https://ryanwalkert5.com/",
-   "via": "Ryan Walker's Walker Hotel Index (ryanwalkert5.com)"
-  },
-  "hotel-wailea-maui": {
-   "name": "Hotel Wailea",
-   "urls": [
-    "https://media.base44.com/images/public/6a0102ba5d309cbb9ad53e4a/f4b720710_hotelwailea.png"
-   ],
-   "page": "https://ryanwalkert5.com/",
-   "via": "Ryan Walker's Walker Hotel Index (ryanwalkert5.com)"
-  },
-  "giraffe-manor-kenya": {
-   "name": "Giraffe Manor",
-   "urls": [
-    "https://base44.app/api/apps/6a0102ba5d309cbb9ad53e4a/files/mp/public/6a0102ba5d309cbb9ad53e4a/140727c0d_giraffe.png"
-   ],
-   "page": "https://ryanwalkert5.com/",
-   "via": "Ryan Walker's Walker Hotel Index (ryanwalkert5.com)"
-  },
-  "the-cosmopolitan-las-vegas": {
-   "name": "The Cosmopolitan of Las Vegas",
-   "urls": [
-    "https://media.base44.com/images/public/6a0102ba5d309cbb9ad53e4a/d2e7e016d_cosmo.png"
-   ],
-   "page": "https://ryanwalkert5.com/",
-   "via": "Ryan Walker's Walker Hotel Index (ryanwalkert5.com)"
-  },
-  "the-stanley-hotel-estes-park": {
-   "name": "The Stanley Hotel",
-   "urls": [
-    "https://media.base44.com/images/public/6a0102ba5d309cbb9ad53e4a/78b02c112_stanley.png"
-   ],
-   "page": "https://ryanwalkert5.com/",
-   "via": "Ryan Walker's Walker Hotel Index (ryanwalkert5.com)"
-  },
-  "mandarin-oriental-ritz-madrid": {
-   "name": "Mandarin Oriental Ritz, Madrid",
-   "urls": [
-    "https://media.base44.com/images/public/6a0102ba5d309cbb9ad53e4a/62c51c366_Madrid.png"
-   ],
-   "page": "https://ryanwalkert5.com/",
-   "via": "Ryan Walker's Walker Hotel Index (ryanwalkert5.com)"
-  },
-  "137-pillars-house": {
-   "name": "137 Pillars House",
-   "urls": [
-    "page-svg:https://137pillarshotels.com/en/#M40.9 10.2h2.3"
-   ],
-   "page": "https://137pillarshotels.com",
-   "via": "137 Pillars Hotels & Resorts (the hotel's group) official site",
-   "official": true
-  },
-  "86-cannon-charleston": {
-   "name": "86 Cannon Charleston",
-   "urls": [
-    "auto:https://www.86cannon.com"
-   ],
-   "page": "https://www.86cannon.com",
-   "via": "the hotel's official site",
-   "official": true
-  },
-  "akademie-street": {
-   "name": "Akademie Street",
-   "urls": [
-    "auto:https://aka.co.za"
-   ],
-   "page": "https://aka.co.za",
-   "via": "the hotel's official site",
-   "official": true
-  },
-  "alpine-falls-ranch": {
-   "name": "Alpine Falls Ranch",
-   "urls": [
-    "auto:https://alpinefalls.com"
-   ],
-   "page": "https://alpinefalls.com",
-   "via": "the hotel's official site",
-   "official": true
-  },
-  "aluka-bingin": {
-   "name": "Aluka Bingin",
-   "urls": [
-    "https://images.squarespace-cdn.com/content/v1/687e6c66a42edc2a08066908/43ddf202-3ef4-4f4a-9f7d-0c165cf5e7b2/favicon.ico?format=500w",
-    "https://images.squarespace-cdn.com/content/v1/687e6c66a42edc2a08066908/971cfe33-4dba-4526-8898-b7224a2c71fb/favicon.ico?format=500w"
-   ],
-   "page": "https://www.alukabingin.com",
-   "via": "the hotel's official site",
-   "official": true
-  },
-  "ambergris-cay-turks-caicos": {
-   "name": "Ambergris Cay",
-   "urls": [
-    "auto:https://www.ambergriscay.com"
-   ],
-   "page": "https://www.ambergriscay.com",
-   "via": "the hotel's official site",
-   "official": true
-  },
-  "aria-sky-suites": {
-   "name": "ARIA Sky Suites",
-   "urls": [
-    "https://iconape.com/wp-content/files/ay/267100/svg/aria-resort-and-casino-logo-logo-icon-png-svg.png"
-   ],
-   "page": "https://aria.mgmresorts.com/en/hotel/sky-suites.html",
-   "via": "ARIA Resort & Casino logo (copy on iconape.com, found via Bing Images)"
-  },
-  "art-legacy-hotel-baixa-chiado": {
-   "name": "Art Legacy Hotel Baixa-Chiado",
-   "urls": [
-    "auto:https://www.artlegacyhotels.com"
-   ],
-   "page": "https://www.artlegacyhotels.com",
-   "via": "the hotel's official site",
-   "official": true
-  },
-  "baros-maldives": {
-   "name": "Baros Maldives",
-   "urls": [
-    "https://anniversary.baros.com/wp-content/uploads/2023/12/baros-logo.png"
-   ],
-   "page": "https://www.baros.com",
-   "via": "Baros' own anniversary site (anniversary.baros.com)"
-  },
-  "barracuda-hotel-villas": {
-   "name": "Barracuda Hotel & Villas",
-   "urls": [
-    "auto:https://www.thebarracuda.com.br"
-   ],
-   "page": "https://www.thebarracuda.com.br",
-   "via": "the hotel's official site",
-   "official": true
-  },
-  "beau-rivage-geneve": {
-   "name": "Beau-Rivage Genève",
-   "urls": [
-    "https://static-new.lhw.com/-/media/Images/CRM/Hotels/6806-Beau-Rivage-Geneve.png",
-    "https://www.corporatehealthservices.ch/wp-content/uploads/2023/11/logo-beau-rivage-geneve.png"
-   ],
-   "page": "https://www.beau-rivage.com",
-   "via": "Leading Hotels of the World hotel page (static-new.lhw.com)"
-  },
-  "bellustar-tokyo-a-pan-pacific-hotel": {
-   "name": "Bellustar Tokyo, A Pan Pacific Hotel",
-   "urls": [
-    "auto:https://www.bellustartokyo.jp"
-   ],
-   "page": "https://www.bellustartokyo.jp",
-   "via": "the hotel's official site",
-   "official": true
-  },
-  "beyond-by-geisel": {
-   "name": "BEYOND by Geisel",
-   "urls": [
-    "auto:https://www.geisel-privathotels.de"
-   ],
-   "page": "https://www.geisel-privathotels.de",
-   "via": "the hotel's official site",
-   "official": true
-  },
-  "boho-prague-hotel": {
-   "name": "BoHo Prague Hotel",
-   "urls": [
-    "auto:https://www.hotelbohoprague.com"
-   ],
-   "page": "https://www.hotelbohoprague.com",
-   "via": "the hotel's official site",
-   "official": true
-  },
-  "breitner-house": {
-   "name": "Breitner House",
-   "urls": [
-    "auto:https://breitnerhouse.com"
-   ],
-   "page": "https://breitnerhouse.com",
-   "via": "the hotel's official site",
-   "official": true
-  },
-  "bulow-palais": {
-   "name": "Bülow Palais",
-   "urls": [
-    "https://buelow-palais.de/wp-content/uploads/2025/04/Bulow_Palais_Logo_Full_01-194x300.png",
-    "https://gutscheine.buelow-palais.de/wp-content/uploads/2025/10/Bulow_Palais_Logo_Full_01.png",
-    "https://buelow-palais.de/wp-content/uploads/2025/04/Bulow_Palais_Logo_01.svg"
-   ],
-   "page": "https://buelow-palais.de",
-   "via": "the hotel's official site"
-  },
-  "caerula-mar-club": {
-   "name": "Caerula Mar Club",
-   "urls": [
-    "auto:https://www.caerulamar.com"
-   ],
-   "page": "https://www.caerulamar.com",
-   "via": "the hotel's official site",
-   "official": true
-  },
-  "canaves-sunday": {
-   "name": "Canaves Sunday",
-   "urls": [
-    "auto:https://canaves.com"
-   ],
-   "page": "https://canaves.com",
-   "via": "the hotel's official site",
-   "official": true
-  },
-  "cannua-lodge": {
-   "name": "Cannúa Lodge",
-   "urls": [
-    "https://media.licdn.com/dms/image/v2/D4E0BAQFCT8KscnnxJQ/company-logo_200_200/B4EZ1mZeH0IsAM-/0/1775539446969?e=2147483647&v=beta&t=XN-GpTuE2eN2dlPED8LZA_S7MVj-XzwCPdJzr4oFryo"
-   ],
-   "page": "https://cannua.com",
-   "via": "the hotel's LinkedIn page"
-  },
-  "casa-1810-hotel-boutique": {
-   "name": "Casa 1810 Hotel Boutique",
-   "urls": [
-    "auto:https://casa1810.com"
-   ],
-   "page": "https://casa1810.com",
-   "via": "the hotel's official site",
-   "official": true
-  },
-  "casa-chameleon-las-catalinas": {
-   "name": "Casa Chameleon Las Catalinas",
-   "urls": [
-    "https://www.casachameleonhotels.com/wp-content/uploads/2018/08/casa-chameleon-logo.png",
-    "https://cdn.kiwicollection.com/media/logos/2d3faf9ba7439748dedd812b02eeeaaa1e7a4cba.svg",
-    "https://crsuntours.com/wp-content/uploads/2022/04/logo-Casa-Chameleon.jpeg"
-   ],
-   "page": "https://www.casachameleonhotels.com",
-   "via": "the hotel's official site (Kiwi Collection copy if it blocks the download)"
-  },
-  "casa-san-agustin": {
-   "name": "Casa San Agustin",
-   "urls": [
-    "auto:https://hotelcasasanagustin.com"
-   ],
-   "page": "https://hotelcasasanagustin.com",
-   "via": "the hotel's official site",
-   "official": true
-  },
-  "casona-roma-norte": {
-   "name": "Casona Roma Norte",
-   "urls": [
-    "auto:https://casonaroma.com"
-   ],
-   "page": "https://casonaroma.com",
-   "via": "the hotel's official site",
-   "official": true
-  },
-  "ceylon-tea-trails": {
-   "name": "Ceylon Tea Trails",
-   "urls": [
-    "auto:https://www.resplendentceylon.com"
-   ],
-   "page": "https://www.resplendentceylon.com",
-   "via": "the hotel's official site",
-   "official": true
-  },
-  "city-of-dreams-morpheus": {
-   "name": "City of Dreams - Morpheus",
-   "urls": [
-    "auto:https://www.cityofdreamsmacau.com"
-   ],
-   "page": "https://www.cityofdreamsmacau.com",
-   "via": "the hotel's official site",
-   "official": true
-  },
-  "civilian-hotel-new-york": {
-   "name": "CIVILIAN Hotel",
-   "urls": [
-    "https://media.licdn.com/dms/image/v2/C4D0BAQEwXvYBwG24mA/company-logo_200_200/company-logo_200_200/0/1630528002184?e=2147483647&v=beta&t=739su1y7ZVZ7k4-af3ikVCAXn3RLbzm1QJGub6WgUjA"
-   ],
-   "page": "https://www.civilianhotel.com",
-   "via": "the hotel's LinkedIn page"
-  },
-  "colima-71-casa-de-arte-hotel": {
-   "name": "Colima 71 - Casa de Arte Hotel",
-   "urls": [
-    "auto:https://www.colima71.com"
-   ],
-   "page": "https://www.colima71.com",
-   "via": "the hotel's official site",
-   "official": true
-  },
-  "constance-lemuria": {
-   "name": "Constance Lemuria",
-   "urls": [
-    "auto:https://www.constancehotels.com"
-   ],
-   "page": "https://www.constancehotels.com",
-   "via": "the hotel's official site",
-   "official": true
-  },
-  "coolrooms-palacio-de-atocha": {
-   "name": "CoolRooms Palacio de Atocha",
-   "urls": [
-    "auto:https://coolrooms.com"
-   ],
-   "page": "https://coolrooms.com",
-   "via": "the hotel's official site",
-   "official": true
-  },
-  "corte-di-gabriela": {
-   "name": "Corte di Gabriela",
-   "urls": [
-    "auto:https://www.cortedigabriela.com"
-   ],
-   "page": "https://www.cortedigabriela.com",
-   "via": "the hotel's official site",
-   "official": true
-  },
-  "desert-rock-resort": {
-   "name": "Desert Rock Resort",
-   "urls": [
-    "https://objectstorage.me-jeddah-1.oraclecloud.com/n/axqkeco0itrs/b/desert-rock-assets/o/logo_1_44767321bc.avif"
-   ],
-   "page": "https://www.desertrock.sa/en/",
-   "via": "the hotel's official site",
-   "official": true
-  },
-  "ecole-st-pierre-hotel": {
-   "name": "Ecole St. Pierre Hotel",
-   "urls": [
-    "auto:https://estphotel.com"
-   ],
-   "page": "https://estphotel.com",
-   "via": "the hotel's official site",
-   "official": true
-  },
-  "eilert-smith-hotel": {
-   "name": "Eilert Smith Hotel",
-   "urls": [
-    "auto:https://www.eilertsmith.no"
-   ],
-   "page": "https://www.eilertsmith.no",
-   "via": "the hotel's official site",
-   "official": true
-  },
-  "epic-tower": {
-   "name": "EPIC TOWER 映星滙",
-   "urls": [
-    "auto:https://www.studiocity-macau.com"
-   ],
-   "page": "https://www.studiocity-macau.com",
-   "via": "the hotel's official site",
-   "official": true
-  },
-  "eq": {
-   "name": "EQ",
-   "urls": [
-    "https://s41222.pcdn.co/wp-content/uploads/2024/07/EQ-Logo-V2-1.png",
-    "https://static.tacdn.com/img2/branding/hotels/EQ-Logo.png"
-   ],
-   "page": "https://www.eqhotelkl.com",
-   "via": "EQ logo (Beauty Expo hotel list, found via Bing Images)"
-  },
-  "ethereum-mykonos": {
-   "name": "Ethereum Mykonos",
-   "urls": [
-    "auto:https://www.ethereummykonos.com"
-   ],
-   "page": "https://www.ethereummykonos.com",
-   "via": "the hotel's official site",
-   "official": true
-  },
-  "ett-hem-stockholm": {
-   "name": "Ett Hem",
-   "urls": [
-    "auto:https://www.etthem.se"
-   ],
-   "page": "https://www.etthem.se",
-   "via": "the hotel's official site",
-   "official": true
-  },
-  "fausto-by-andean": {
-   "name": "Fausto by Andean",
-   "urls": [
-    "page-svg:https://andean.travel/fausto#M526.54,259.05",
-    "auto:https://andean.travel/fausto"
-   ],
-   "page": "https://andean.travel/fausto",
-   "via": "the hotel's official site",
-   "official": true
-  },
-  "few-far-luvhondo": {
-   "name": "Few & Far Luvhondo",
-   "urls": [
-    "auto:https://fewandfarluvhondo.com"
-   ],
-   "page": "https://fewandfarluvhondo.com",
-   "via": "the hotel's official site",
-   "official": true
-  },
-  "fingal-hotel": {
-   "name": "Fingal Hotel",
-   "urls": [
-    "auto:https://www.fingal.co.uk"
-   ],
-   "page": "https://www.fingal.co.uk",
-   "via": "the hotel's official site",
-   "official": true
-  },
-  "genji-kyoto": {
-   "name": "Genji Kyoto",
-   "urls": [
-    "auto:https://genjikyoto.com"
-   ],
-   "page": "https://genjikyoto.com",
-   "via": "the hotel's official site",
-   "official": true
-  },
-  "gili-lankanfushi-maldives": {
-   "name": "Gili Lankanfushi Maldives",
-   "urls": [
-    "auto:https://gili-lankanfushi.com"
-   ],
-   "page": "https://gili-lankanfushi.com",
-   "via": "the hotel's official site",
-   "official": true
-  },
-  "grand-powers": {
-   "name": "Grand Powers",
-   "urls": [
-    "auto:https://www.hotelgrandpowersparis.com"
-   ],
-   "page": "https://www.hotelgrandpowersparis.com",
-   "via": "the hotel's official site",
-   "official": true
-  },
-  "gwegwe-beach-lodge": {
-   "name": "GweGwe Beach Lodge",
-   "urls": [
-    "auto:https://www.gwegwelodge.com"
-   ],
-   "page": "https://www.gwegwelodge.com",
-   "via": "the hotel's official site",
-   "official": true
-  },
-  "hemingways-ol-seki-mara-camp": {
-   "name": "Hemingways Ol Seki Mara Camp",
-   "urls": [
-    "auto:https://www.hemingways-collection.com"
-   ],
-   "page": "https://www.hemingways-collection.com",
-   "via": "the hotel's official site",
-   "official": true
-  },
-  "hotel-41": {
-   "name": "Hotel 41",
-   "urls": [
-    "auto:https://41hotel.com"
-   ],
-   "page": "https://41hotel.com",
-   "via": "the hotel's official site",
-   "official": true
-  },
-  "hotel-alpin-spa-tuxerhof": {
-   "name": "Hotel Alpin Spa Tuxerhof",
-   "urls": [
-    "page-svg:https://www.tuxerhof.at/en#M75.8031 21.9173"
-   ],
-   "page": "https://www.tuxerhof.at/en",
-   "via": "the hotel's official site",
-   "official": true
-  },
-  "hotel-bareiss": {
-   "name": "Hotel Bareiss",
-   "urls": [
-    "auto:https://www.bareiss.com"
-   ],
-   "page": "https://www.bareiss.com",
-   "via": "the hotel's official site",
-   "official": true
-  },
-  "hotel-eclat-beijing": {
-   "name": "Hotel Éclat Beijing",
-   "urls": [
-    "https://luxurylifestyleawards.com/wp-content/uploads/2026/05/eclat-logo-01.png.webp"
-   ],
-   "page": "https://www.eclathotels.com",
-   "via": "Luxury Lifestyle Awards winner page"
-  },
-  "hotel-fariones-lanzarote": {
-   "name": "Hotel Fariones",
-   "urls": [
-    "auto:https://hotelfariones.es"
-   ],
-   "page": "https://hotelfariones.es",
-   "via": "the hotel's official site",
-   "official": true
-  },
-  "hotel-flora": {
-   "name": "Hotel Flora",
-   "urls": [
-    "https://hotelflora.be/assets/img/logo.svg"
-   ],
-   "page": "https://hotelflora.be/en/",
-   "via": "the hotel's official site",
-   "official": true
-  },
-  "hotel-sans-souci-wien": {
-   "name": "Hotel Sans Souci Wien",
-   "urls": [
-    "auto:https://www.sanssouci-wien.com"
-   ],
-   "page": "https://www.sanssouci-wien.com",
-   "via": "the hotel's official site",
-   "official": true
-  },
-  "hulbert-house-luxury-boutique-lodge": {
-   "name": "Hulbert House Luxury Boutique Lodge",
-   "urls": [
-    "auto:https://www.hulberthouse.co.nz"
-   ],
-   "page": "https://www.hulberthouse.co.nz",
-   "via": "the hotel's official site",
-   "official": true
-  },
-  "jabali-ridge": {
-   "name": "JABALI RIDGE",
-   "urls": [
-    "auto:https://www.asiliaafrica.com"
-   ],
-   "page": "https://www.asiliaafrica.com",
-   "via": "the hotel's official site",
-   "official": true
-  },
-  "jabulani-safari": {
-   "name": "Jabulani Safari",
-   "urls": [
-    "https://jabulanisafari.com/app/uploads/2026/08/JabulaniSafari_Logos_JabulaniSafari_PrimaryLogo_04.png",
-    "https://jabulanisafari.com/app/uploads/2026/05/jabulani-nav-logo-1.png"
-   ],
-   "page": "https://jabulanisafari.com",
-   "via": "the hotel's official site",
-   "official": true
-  },
-  "jaya-house-river-park-hotel": {
-   "name": "Jaya House River Park Hotel",
-   "urls": [
-    "auto:https://www.jayahousehotels.com"
-   ],
-   "page": "https://www.jayahousehotels.com",
-   "via": "the hotel's official site",
-   "official": true
-  },
-  "kokkini-porta-rossa": {
-   "name": "Kókkini Porta Rossa",
-   "urls": [
-    "auto:https://kokkiniporta.com"
-   ],
-   "page": "https://kokkiniporta.com",
-   "via": "the hotel's official site",
-   "official": true
-  },
-  "kozmo-hotel-suites-spa": {
-   "name": "Kozmo Hotel Suites & Spa",
-   "urls": [
-    "auto:https://www.kozmohotelbudapest.com"
-   ],
-   "page": "https://www.kozmohotelbudapest.com",
-   "via": "the hotel's official site",
-   "official": true
-  },
-  "la-reserve-1785-canggu-adults-only": {
-   "name": "La Reserve 1785 Canggu - Adults Only",
-   "urls": [
-    "auto:https://lareservebali.com"
-   ],
-   "page": "https://lareservebali.com",
-   "via": "the hotel's official site",
-   "official": true
-  },
-  "labotessa-luxury-boutique-hotel": {
-   "name": "Labotessa Luxury Boutique Hotel",
-   "urls": [
-    "auto:https://labotessa.com"
-   ],
-   "page": "https://labotessa.com",
-   "via": "the hotel's official site",
-   "official": true
-  },
-  "les-hortensias-du-lac-fontenille-collection": {
-   "name": "Les Hortensias du Lac - Fontenille Collection",
-   "urls": [
-    "auto:https://www.leshortensiasdulac.fontenille-collection.com"
-   ],
-   "page": "https://www.leshortensiasdulac.fontenille-collection.com",
-   "via": "the hotel's official site",
-   "official": true
-  },
-  "lime-wood-hotel": {
-   "name": "Lime Wood Hotel",
-   "urls": [
-    "auto:https://www.limewoodhotel.co.uk"
-   ],
-   "page": "https://www.limewoodhotel.co.uk",
-   "via": "the hotel's official site",
-   "official": true
-  },
-  "londolozi-game-reserve": {
-   "name": "Londolozi Game Reserve",
-   "urls": [
-    "auto:https://www.londolozi.com"
-   ],
-   "page": "https://www.londolozi.com",
-   "via": "the hotel's official site",
-   "official": true
-  },
-  "lux-belle-mare": {
-   "name": "LUX Belle Mare",
-   "urls": [
-    "auto:https://www.luxresorts.com"
-   ],
-   "page": "https://www.luxresorts.com",
-   "via": "the hotel's official site",
-   "official": true
-  },
-  "maison-souquet": {
-   "name": "Maison Souquet",
-   "urls": [
-    "auto:https://www.maisonsouquet.com"
-   ],
-   "page": "https://www.maisonsouquet.com",
-   "via": "the hotel's official site",
-   "official": true
-  },
-  "mango-bay-resort": {
-   "name": "Mango Bay Resort",
-   "urls": [
-    "auto:https://www.mangobayphuquoc.com"
-   ],
-   "page": "https://www.mangobayphuquoc.com",
-   "via": "the hotel's official site",
-   "official": true
-  },
-  "masai-mara-sopa-lodge": {
-   "name": "Masai Mara Sopa Lodge",
-   "urls": [
-    "auto:https://www.sopalodges.com"
-   ],
-   "page": "https://www.sopalodges.com",
-   "via": "the hotel's official site",
-   "official": true
-  },
-  "mia-resort-nha-trang": {
-   "name": "Mia Resort Nha Trang",
-   "urls": [
-    "auto:https://mianhatrang.com"
-   ],
-   "page": "https://mianhatrang.com",
-   "via": "the hotel's official site",
-   "official": true
-  },
-  "monastero-santa-rosa-amalfi": {
-   "name": "Monastero Santa Rosa Hotel & Spa",
-   "urls": [
-    "auto:https://monasterosantarosa.com"
-   ],
-   "page": "https://monasterosantarosa.com",
-   "via": "the hotel's official site",
-   "official": true
-  },
-  "napasai-samui-residence": {
-   "name": "Napasai Samui Residence",
-   "urls": [
-    "auto:https://www.napasaisamui.com"
-   ],
-   "page": "https://www.napasaisamui.com",
-   "via": "the hotel's official site",
-   "official": true
-  },
-  "nay-palad-hideaway-siargao": {
-   "name": "Nay Palad Hideaway Siargao",
-   "urls": [
-    "auto:https://naypaladhideaway.com"
-   ],
-   "page": "https://naypaladhideaway.com",
-   "via": "the hotel's official site",
-   "official": true
-  },
-  "palacio-principe-real": {
-   "name": "Palácio Príncipe Real",
-   "urls": [
-    "auto:https://www.palacioprincipereal.com"
-   ],
-   "page": "https://www.palacioprincipereal.com",
-   "via": "the hotel's official site",
-   "official": true
-  },
-  "pnoe-breathing-life": {
-   "name": "Pnoé Breathing Life",
-   "urls": [
-    "auto:https://pnoe-breathinglife.com"
-   ],
-   "page": "https://pnoe-breathinglife.com",
-   "via": "the hotel's official site",
-   "official": true
-  },
-  "quisisana-resort": {
-   "name": "Quisisana Resort",
-   "urls": [
-    "auto:https://www.quisisanaresort.com"
-   ],
-   "page": "https://www.quisisanaresort.com",
-   "via": "the hotel's official site",
-   "official": true
-  },
-  "serras-barcelona": {
-   "name": "Serras Barcelona",
-   "urls": [
-    "https://vtlogo.com/wp-content/uploads/2020/09/the-serras-hotel-barcelona-vector-logo.png"
-   ],
-   "page": "https://serrasbarcelona.com",
-   "via": "The Serras logo (vtlogo.com, found via Bing Images)"
-  },
-  "shinta-mani-wild": {
-   "name": "Shinta Mani Wild",
-   "urls": [
-    "auto:https://www.shintamaniwild.com"
-   ],
-   "page": "https://www.shintamaniwild.com",
-   "via": "the hotel's official site",
-   "official": true
-  },
-  "silvan-safari-lodge": {
-   "name": "Silvan Safari Lodge",
-   "urls": [
-    "https://www.africandreams.travel/uploads/2/4/1/8/24188171/editor/silvan-safari-logo.jpg?1642767506"
-   ],
-   "page": "https://www.silvansafari.com",
-   "via": "Silvan Safari logo (African Dreams page, found via Bing Images)"
-  },
-  "singer-palace-hotel-roma": {
-   "name": "Singer Palace Hotel Roma",
-   "urls": [
-    "https://singerpalacehotel.com/wp-content/uploads/2023/12/logo-w-768x256.png"
-   ],
-   "page": "https://singerpalacehotel.com",
-   "via": "the hotel's official site"
-  },
-  "siri-sala-private-thai-villa": {
-   "name": "Siri Sala Private Thai Villa",
-   "urls": [
-    "auto:https://www.sirisala.com"
-   ],
-   "page": "https://www.sirisala.com",
-   "via": "the hotel's official site",
-   "official": true
-  },
-  "soho-house-paris": {
-   "name": "Soho House Paris",
-   "urls": [
-    "page-svg:https://www.sohohouse.com/houses/soho-house-paris#M108.937 1.18417"
-   ],
-   "page": "https://www.sohohouse.com/houses/soho-house-paris",
-   "via": "the hotel's official site",
-   "official": true
-  },
-  "supetar": {
-   "name": "Supetar",
-   "urls": [
-    "https://www.adriaticluxuryhotels.com/wp-content/themes/adriatic-luxury-hotels-web-2019/static/images/logo-positive.png"
-   ],
-   "page": "https://www.adriaticluxuryhotels.com",
-   "via": "Adriatic Luxury Hotels (the hotel's group) official site",
-   "official": true
-  },
-  "the-biltmore-villas": {
-   "name": "The Biltmore Villas",
-   "urls": [
-    "auto:https://www.thebiltmorehotels.com"
-   ],
-   "page": "https://www.thebiltmorehotels.com",
-   "via": "the hotel's official site",
-   "official": true
-  },
-  "the-frances-modern-inn": {
-   "name": "The Frances Modern Inn",
-   "urls": [
-    "auto:https://www.thefrancesmoderninn.com"
-   ],
-   "page": "https://www.thefrancesmoderninn.com",
-   "via": "the hotel's official site",
-   "official": true
-  },
-  "the-hazelton-hotel": {
-   "name": "The Hazelton Hotel",
-   "urls": [
-    "https://roltek.com/wp-content/uploads/2018/01/ClientLogo_Hazelton.jpg"
-   ],
-   "page": "https://www.thehazeltonhotel.com",
-   "via": "Hazelton logo (client page, found via Bing Images)"
-  },
-  "the-killarney-park": {
-   "name": "The Killarney Park",
-   "urls": [
-    "page-svg:https://www.killarneyparkhotel.ie/#M242.335 8.253"
-   ],
-   "page": "https://www.killarneyparkhotel.ie",
-   "via": "the hotel's official site",
-   "official": true
-  },
-  "the-ned-doha": {
-   "name": "The Ned Doha",
-   "urls": [
-    "https://storage.googleapis.com/talentfunnel-cms-career-site-storage/the-ned/The_Ned_No_Location_Black_0ed29ac6f3/The_Ned_No_Location_Black_0ed29ac6f3.png"
-   ],
-   "page": "https://www.thened.com",
-   "via": "The Ned careers site (careers.thened.com)"
-  },
-  "the-omnia": {
-   "name": "The Omnia",
-   "urls": [
-    "auto:https://the-omnia.com"
-   ],
-   "page": "https://the-omnia.com",
-   "via": "the hotel's official site",
-   "official": true
-  },
-  "the-pod-singapore": {
-   "name": "The Pod @ Beach Road",
-   "urls": [
-    "auto:https://www.thepodcapsulehotel.com"
-   ],
-   "page": "https://www.thepodcapsulehotel.com",
-   "via": "the hotel's official site",
-   "official": true
-  },
-  "the-prospect-hollywood": {
-   "name": "The Prospect Hollywood",
-   "urls": [
-    "https://theprospecthollywood.com/wp-content/themes/theprospecthollywood-wp-theme/images/palm-icon-lighter.png"
-   ],
-   "page": "https://theprospecthollywood.com",
-   "via": "the hotel's official site (its palm mark)",
-   "official": true
-  },
-  "the-remote-resort": {
-   "name": "The Remote Resort",
-   "urls": [
-    "auto:https://www.theremoteresort.com"
-   ],
-   "page": "https://www.theremoteresort.com",
-   "via": "the hotel's official site",
-   "official": true
-  },
-  "the-ridge-bali": {
-   "name": "The Ridge Bali",
-   "urls": [
-    "auto:https://theridgebali.com"
-   ],
-   "page": "https://theridgebali.com",
-   "via": "the hotel's official site",
-   "official": true
-  },
-  "the-whitney-hotel-boston": {
-   "name": "The Whitney Hotel Boston",
-   "urls": [
-    "https://media.licdn.com/dms/image/v2/C4D0BAQHwaNO4aOGGBw/company-logo_200_200/company-logo_200_200/0/1631341563005?e=2147483647&v=beta&t=bG7yMb-r3MRtNT9im-6c_BarZUBWnLrpK",
-    "https://assets.talentronic.com/brands/employers/logos/000/274/929/logo.jpg?1545155068"
-   ],
-   "page": "https://www.whitneyhotelboston.com",
-   "via": "the hotel's LinkedIn page"
-  },
-  "the-windsor-court": {
-   "name": "The Windsor Court",
-   "urls": [
-    "auto:https://thewindsorcourt.com"
-   ],
-   "page": "https://thewindsorcourt.com",
-   "via": "the hotel's official site",
-   "official": true
-  },
-  "torel-palace-porto": {
-   "name": "Torel Palace Porto",
-   "urls": [
-    "auto:https://www.torelpalaceporto.com"
-   ],
-   "page": "https://www.torelpalaceporto.com",
-   "via": "the hotel's official site",
-   "official": true
-  },
-  "twa-hotel": {
-   "name": "TWA Hotel",
-   "urls": [
-    "auto:https://www.twahotel.com"
-   ],
-   "page": "https://www.twahotel.com",
-   "via": "the hotel's official site",
-   "official": true
-  },
-  "vakkaru-maldives": {
-   "name": "Vakkaru Maldives",
-   "urls": [
-    "auto:https://www.vakkarumaldives.com"
-   ],
-   "page": "https://www.vakkarumaldives.com",
-   "via": "the hotel's official site",
-   "official": true
-  },
-  "velona-s-jungle-luxury-suites": {
-   "name": "Velona's Jungle Luxury Suites",
-   "urls": [
-    "auto:https://www.velonasjungle.com"
-   ],
-   "page": "https://www.velonasjungle.com",
-   "via": "the hotel's official site",
-   "official": true
-  },
-  "wallingford-homestead": {
-   "name": "Wallingford Homestead",
-   "urls": [
-    "auto:https://www.wallingford.co.nz"
-   ],
-   "page": "https://www.wallingford.co.nz",
-   "via": "the hotel's official site",
-   "official": true
-  },
-  "xenodocheio-milos": {
-   "name": "Xenodocheio Milos",
-   "urls": [
-    "auto:https://www.xenodocheiomilos.com"
-   ],
-   "page": "https://www.xenodocheiomilos.com",
-   "via": "the hotel's official site",
-   "official": true
-  },
-  "boutique-hotel-posada-terra-santa": {
-   "name": "Boutique Hotel Posada Terra Santa",
-   "urls": [
-    "auto:https://www.posadaterrasanta.com"
-   ],
-   "page": "https://www.posadaterrasanta.com",
-   "via": "the hotel's official site",
-   "official": true
-  },
-  "fouquets-saint-barth": {
-   "name": "Fouquet’s Saint-Barth",
-   "urls": [
-    "file:assets/brand-logos/barri-re.png"
-   ],
-   "page": "https://www.hotelsbarriere.com",
-   "via": "Hôtels Barrière (the hotel's group) logo already on StayOdds"
-  },
-  "lotte-hotel-st-petersburg": {
-   "name": "Lotte Hotel St.Petersburg",
-   "urls": [
-    "file:assets/brand-logos/lotte.png"
-   ],
-   "page": "https://www.lottehotel.com",
-   "via": "Lotte Hotels logo already on StayOdds"
-  },
-  "legacy-yen-tu-mgallery": {
-   "name": "Legacy Yen Tu - MGallery",
-   "urls": [
-    "file:assets/brand-logos/mgallery.png"
-   ],
-   "page": "https://all.accor.com",
-   "via": "MGallery logo (the hotel is MGallery)"
-  }
- }
 }
