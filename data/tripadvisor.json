@@ -10951,18 +10951,6 @@
    "status": "OPEN",
    "fetched": "2026-12-01"
   },
-  "fairmont-austin-gold-experience": {
-   "locationId": 12300617,
-   "name": "FAIRMONT AUSTIN",
-   "rating": 4.7,
-   "reviewCount": 6958,
-   "ranking": null,
-   "awards": [],
-   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g30196-d12300617-Reviews-Fairmont_Austin-Austin_Texas.html",
-   "status": "OPEN",
-   "fetched": "2026-12-04",
-   "source": "browser (Tripadvisor listing via Google result)"
-  },
   "fairmont-banff-springs": {
    "locationId": 184171,
    "name": "Fairmont Banff Springs",
@@ -14359,18 +14347,6 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g664891-d23595022-Reviews-Grand_Lisboa_Palace_Macau-Macao.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
-  },
-  "grand-luxxe-residence-club-beach": {
-   "locationId": 2435687,
-   "name": "grand-luxxe-residence-club-beach",
-   "rating": 4.5,
-   "reviewCount": 2010,
-   "ranking": null,
-   "awards": [],
-   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g663501-d2435687-Reviews-Grand_Luxxe_Vidanta_Rivera_Maya_Resort-Playa_Paraiso_Playa_del_Carmen_Yucatan_Peninsul.html",
-   "status": "OPEN",
-   "fetched": "2026-12-05",
-   "source": "browser (Tripadvisor listing page)"
   },
   "grand-poet-hotel-and-spa-by-semarah": {
    "locationId": 13286067,
@@ -20602,18 +20578,6 @@
    "status": "OPEN",
    "fetched": "2026-12-01"
   },
-  "klaserie-drift-safari-camps": {
-   "locationId": 12396589,
-   "name": "KLASERIE DRIFT MISAVA",
-   "rating": 4.9,
-   "reviewCount": 406,
-   "ranking": null,
-   "awards": [],
-   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g471857-d12396589-Reviews-Klaserie_Drift_Misava-Klaserie_Private_Game_Reserve_Kruger_National_Park.html",
-   "status": "OPEN",
-   "fetched": "2026-12-04",
-   "source": "browser (Tripadvisor listing via Google result)"
-  },
   "koenigshof-a-luxury-collection-hotel-munich": {
    "locationId": 27426776,
    "name": "Koenigshof, a Luxury Collection Hotel, Munich",
@@ -20784,18 +20748,6 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g674590-d24084053-Reviews-Kurulu_Bay-Ahangama_Galle_District.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-03"
-  },
-  "kwandwe-private-game-reserve": {
-   "locationId": 754697,
-   "name": "Kwandwe Private Game Reserve",
-   "rating": 5,
-   "reviewCount": 97,
-   "ranking": null,
-   "awards": [],
-   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g471862-d754697-Reviews-Kwandwe_Private_Game_Reserve_Great_Fish_River_Lodge-Kwandwe_Private_Game_Reserve_Easter.html",
-   "status": "OPEN",
-   "fetched": "2026-12-04",
-   "source": "browser (Tripadvisor listing via Google result)"
   },
   "l-auberge-basque": {
    "locationId": 2308993,
@@ -27239,17 +27191,6 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g652001-d16764865-Reviews-Palazzo_Daniele-Gagliano_del_Capo_Province_of_Lecce.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-03"
-  },
-  "palazzo-fiuggi": {
-   "locationId": 233363,
-   "name": "Palazzo Fiuggi",
-   "rating": 4.9,
-   "reviewCount": 92,
-   "ranking": null,
-   "awards": [],
-   "url": "https://www.tripadvisor.com/Hotel_Review-g194762-d233363-Reviews-Palazzo_Fiuggi-Fiuggi_Province_of_Frosinone.html?m=70260",
-   "status": "OPEN",
-   "fetched": "2026-12-02"
   },
   "palazzo-margherita": {
    "locationId": 3252625,

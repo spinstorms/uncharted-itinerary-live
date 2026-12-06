@@ -174,7 +174,8 @@ def _ta_ok(pid: str, t: dict[str, Any]) -> bool:
     return (t.get("reviewCount") or 0) >= MIN_GUEST_REVIEWS
 
 
-TRIPADVISOR = ({k: v for k, v in _load_json("tripadvisor.json").get("hotels", {}).items() if _ta_ok(k, v)}
+_SKIP_TA = {k for k, v in (_load_json("property-corrections.json").get("skip_sources") or {}).items() if "tripadvisor" in v}
+TRIPADVISOR = ({k: v for k, v in _load_json("tripadvisor.json").get("hotels", {}).items() if _ta_ok(k, v) and k not in _SKIP_TA}
                if _load_json("tripadvisor-settings.json").get("enabled", True) else {})
 # Tripadvisor ratings with fewer than 20 reviews: listed on the hotel page for information, never counted in any score
 TRIPADVISOR_FEW = ({k: v for k, v in _load_json("tripadvisor.json").get("hotels", {}).items()
@@ -184,6 +185,9 @@ TRIPADVISOR_FEW = ({k: v for k, v in _load_json("tripadvisor.json").get("hotels"
 
 # Extra review sites collected in the browser (Booking.com, Expedia, Hotels.com guest scores; critic reviews with bylines)
 EXTRA_SOURCES = {k: v for k, v in _load_json("browser-extra-sources.json").items() if isinstance(v, list)}
+# Oliver 6 Dec 2026: no guest rating unless a listing matches the exact bookable property (umbrella resorts, towers,
+# club levels, villas inside a resort). property-corrections.json "no_guest_rating": {id: reason}
+NO_GUEST_RATING = set((_load_json("property-corrections.json").get("no_guest_rating") or {}).keys())
 
 
 def _extra_guest_parts(pid: str) -> list[dict[str, Any]]:
@@ -3489,7 +3493,7 @@ def main() -> None:
             "redFlags": f.get("red_flag_tags") or [],
             "bookingUrl": web_booking,
             "bookingLinks": bks,
-            "verifiedGuest": with_listed(combined_guest_score(gs, TRIPADVISOR.get(pid), GOOGLE_RATINGS.get(pid), _extra_guest_parts(pid)), pid),
+            "verifiedGuest": None if pid in NO_GUEST_RATING else with_listed(combined_guest_score(gs, TRIPADVISOR.get(pid), GOOGLE_RATINGS.get(pid), _extra_guest_parts(pid)), pid),
             "editorialRatings": (ed_map.get(pid) or []) + [
                 c for c in _extra_critics(pid)
                 if not any(urlparse(c["sourceUrl"]).netloc.replace("www.", "") == urlparse(str(e.get("sourceUrl") or "")).netloc.replace("www.", "")

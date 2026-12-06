@@ -251,8 +251,15 @@
     "22-summits-boutique-hotel": {
       "name": "THE SIXTEEN 20"
     },
-    "soneva-kiri": {
-      "name": "Kiri Private Reserve"
+    "banyan-tree-chongqing-beibei": {
+      "name": "Mont Spring Hotel Chongqing",
+      "brand": "Independent"
+    },
+    "deos-mykonos-a-myconian-collection-hotel": {
+      "name": "Myconian Deos - The Set"
+    },
+    "airelles-palladio-venezia": {
+      "name": "Airelles Palladio, Venice"
     }
   },
   "property_facts": {
@@ -345,6 +352,26 @@
   },
   "remove": {
     "hilton-frankfurt-gravenbruch": "Permanently closed (Google Maps, checked 5 Dec 2026)",
-    "the-opposite-house-beijing": "Closed 30 June 2024 (announced by the hotel; Swire is turning the building into retail)"
+    "the-opposite-house-beijing": "Closed 30 June 2024 (announced by the hotel; Swire is turning the building into retail)",
+    "soneva-kiri": "Closed July 2025 (funding pulled, staff let go, no reopening date; old domain now a gambling site). Oliver, 6 Dec 2026"
+  },
+  "no_guest_rating": {
+    "sani-resort": "Umbrella entry for several hotels; no listing for the whole resort (Oliver, 6 Dec 2026)",
+    "singita-grumeti": "Umbrella entry for several lodges (Oliver, 6 Dec 2026)",
+    "lion-sands-game-reserve": "Umbrella entry for several lodges (Oliver, 6 Dec 2026)",
+    "star-tower-studio-city-macao": "Only Studio City as a whole is listed (mixes in other towers) (Oliver, 6 Dec 2026)",
+    "sky-tower-at-solaire-resort": "Only the whole Solaire resort is listed (Oliver, 6 Dec 2026)",
+    "eclipse-at-half-moon-jamaica": "Only the whole Half Moon resort is listed (Oliver, 6 Dec 2026)",
+    "coverley-villa-est-round-hill-hotel-and-villas": "Only the whole Round Hill resort is listed (Oliver, 6 Dec 2026)",
+    "fairmont-austin-gold-experience": "Only the whole Fairmont Austin is listed (Oliver, 6 Dec 2026)",
+    "klaserie-drift-safari-camps": "Umbrella entry for several camps (Oliver, 6 Dec 2026)",
+    "grand-luxxe-residence-club-beach": "No listing for this exact Grand Luxxe location (Oliver, 6 Dec 2026)",
+    "kwandwe-private-game-reserve": "Umbrella entry for the reserve; listings are for single lodges (Oliver, 6 Dec 2026)",
+    "four-seasons-yacht-i": "Too few reviews for an average yet (Oliver, 6 Dec 2026)"
+  },
+  "skip_sources": {
+    "palazzo-fiuggi": {
+      "tripadvisor": "Listing d233363 is the old Grand Hotel Palazzo della Fonte page; old and new reviews mixed (Oliver, 6 Dec 2026)"
+    }
   }
 }

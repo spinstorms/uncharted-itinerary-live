@@ -4768,12 +4768,6 @@
    "name": "Covent Garden Hotel",
    "fetched": "2026-12-03"
   },
-  "coverley-villa-est-round-hill-hotel-and-villas": {
-   "rating": 4.6,
-   "reviewCount": 723,
-   "name": "Round Hill Hotel and Villas",
-   "fetched": "2026-12-02"
-  },
   "cowley-manor-experimental": {
    "rating": 4.3,
    "reviewCount": 666,
@@ -5406,12 +5400,6 @@
    "name": "Eau Resort & Spa",
    "fetched": "2026-12-01"
   },
-  "eclipse-at-half-moon-jamaica": {
-   "rating": 4.5,
-   "reviewCount": 2438,
-   "name": "Half Moon",
-   "fetched": "2026-11-25"
-  },
   "ecole-st-pierre-hotel": {
    "rating": 4.9,
    "reviewCount": 233,
@@ -5903,12 +5891,6 @@
    "reviewCount": 10746,
    "name": "Fairmont Amman",
    "fetched": "2026-12-01"
-  },
-  "fairmont-austin-gold-experience": {
-   "rating": 4.6,
-   "reviewCount": 7499,
-   "name": "Fairmont Austin",
-   "fetched": "2026-12-02"
   },
   "fairmont-banff-springs": {
    "rating": 4.7,
@@ -7741,12 +7723,6 @@
    "reviewCount": 3072,
    "name": "Grand Lisboa Palace Resort Macau",
    "fetched": "2026-11-25"
-  },
-  "grand-luxxe-residence-club-beach": {
-   "rating": 4.9,
-   "reviewCount": 218,
-   "name": "Grand Luxxe Residence Club Beach",
-   "fetched": "2026-12-01"
   },
   "grand-park-hotel-rovinj-by-maistra-collection": {
    "rating": 4.9,
@@ -11149,12 +11125,6 @@
    "name": "Kivotos Santorini",
    "fetched": "2026-12-03"
   },
-  "klaserie-drift-safari-camps": {
-   "rating": 5.0,
-   "reviewCount": 210,
-   "name": "Klaserie Drift Safari Camps",
-   "fetched": "2026-12-01"
-  },
   "koenigshof-a-luxury-collection-hotel-munich": {
    "rating": 4.4,
    "reviewCount": 448,
@@ -11244,13 +11214,6 @@
    "reviewCount": 203,
    "name": "Kurulu Bay",
    "fetched": "2026-12-03"
-  },
-  "kwandwe-private-game-reserve": {
-   "rating": 4.8,
-   "reviewCount": 260,
-   "name": "Kwandwe Private Game Reserve",
-   "fetched": "2026-12-05",
-   "source": "browser (Google Maps place page)"
   },
   "l-auberge-basque": {
    "rating": 4.6,
@@ -12420,12 +12383,6 @@
    "name": "Linthwaite House",
    "fetched": "2026-12-05",
    "source": "browser (Google Maps place page)"
-  },
-  "lion-sands-game-reserve": {
-   "rating": 4.9,
-   "reviewCount": 276,
-   "name": "Lion Sands Game Reserve",
-   "fetched": "2026-12-01"
   },
   "little-nell-aspen": {
    "rating": 4.7,
@@ -17061,12 +17018,6 @@
    "name": "Sani Asterias",
    "fetched": "2026-12-02"
   },
-  "sani-resort": {
-   "rating": 4.7,
-   "reviewCount": 1310,
-   "name": "Sani Club",
-   "fetched": "2026-12-02"
-  },
   "sankara-hotel-yakushima": {
    "rating": 4.8,
    "reviewCount": 414,
@@ -17727,12 +17678,6 @@
    "name": "Singita Ebony",
    "fetched": "2026-12-01"
   },
-  "singita-grumeti": {
-   "rating": 4.8,
-   "reviewCount": 22,
-   "name": "Singita Serengeti House",
-   "fetched": "2026-11-25"
-  },
   "singita-kruger": {
    "rating": 4.8,
    "reviewCount": 83,
@@ -17949,12 +17894,6 @@
    "reviewCount": 341,
    "name": "Six Senses Zil Pasyon",
    "fetched": "2026-11-25"
-  },
-  "sky-tower-at-solaire-resort": {
-   "rating": 4.6,
-   "reviewCount": 15582,
-   "name": "Solaire Resort",
-   "fetched": "2026-12-02"
   },
   "skyra-retreat": {
    "rating": 4.8,
@@ -18492,12 +18431,6 @@
    "reviewCount": 457,
    "name": "Stanly Ranch, Auberge Collection",
    "fetched": "2026-12-03"
-  },
-  "star-tower-studio-city-macao": {
-   "rating": 4.0,
-   "reviewCount": 1,
-   "name": "Star Tower",
-   "fetched": "2026-12-02"
   },
   "stary-niedzwiedz": {
    "rating": 4.6,
@@ -23970,6 +23903,14 @@
    "reviewCount": 775,
    "name": "Zulal Wellness Resort by Chiva-Som",
    "fetched": "2026-12-03"
+  },
+  "bulgari-hotel-shanghai": {
+   "rating": 4.6,
+   "reviewCount": 220,
+   "name": "Bulgari Hotel, Shanghai",
+   "fetched": "2026-12-06",
+   "source": "google panel (browser)",
+   "note": "Google's pin is wrong (Qinhuangdao); reviews checked and are about this hotel; coordinates not used (Oliver, 6 Dec)"
   }
  },
  "updated": "2026-12-04"

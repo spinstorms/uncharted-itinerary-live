@@ -2120,34 +2120,6 @@
    "checked": "2026-12-05"
   }
  ],
- "beckerwyc-house": [
-  {
-   "source": "Booking.com",
-   "score": 8.5,
-   "scale": 10,
-   "reviews": 116,
-   "url": "https://www.booking.com/hotel/no/bekkjarvik-gjestgiveri.en-gb.html",
-   "checked": "2026-12-04",
-   "note": "listed under former name Bekkjarvik Gjestgiveri (same property, renamed)"
-  },
-  {
-   "source": "Hotels.com",
-   "score": 9.4,
-   "scale": 10,
-   "reviews": 244,
-   "url": "https://uk.hotels.com/ho577101/bekkjarvik-gjestgiveri-austevoll-norway/",
-   "checked": "2026-12-04",
-   "note": "listed under former name Bekkjarvik Gjestgiveri (same property, renamed)"
-  },
-  {
-   "source": "Expedia",
-   "score": 9.4,
-   "scale": 10,
-   "reviews": 246,
-   "url": "https://www.expedia.co.uk/Austevoll-Hotels-Bekkjarvik-Gjestgiveri.h14720347.Hotel-Information",
-   "checked": "2026-12-05"
-  }
- ],
  "belden-house-mews": [
   {
    "source": "Booking.com",
@@ -22172,6 +22144,42 @@
    "reviews": 8486,
    "url": "https://www.trip.com/hotels/qingdao-hotel-detail-78286701/the-st-regis-qingdao/",
    "checked": "2026-12-06"
+  }
+ ],
+ "kofuyuden-beniya": [
+  {
+   "source": "Booking.com",
+   "score": 9.7,
+   "scale": 10.0,
+   "reviews": 4,
+   "url": "https://www.booking.com/hotel/jp/beniya.en-gb.html",
+   "checked": "2026-12-06",
+   "note": "read by Oliver"
+  }
+ ],
+ "four-seasons-yacht-i": [
+  {
+   "type": "critic",
+   "source": "Ryan Walker (YouTube)",
+   "score": 29,
+   "scale": 50,
+   "url": "https://www.youtube.com/watch?v=7yRwznmw3Qc",
+   "checked": "2026-12-06",
+   "note": "Seven nights on board. Room 6/10, dining 5/10, service 4.5/10, it-factor 6/10; total 29/50. \"I definitely can't recommend this stay in its current state\" (from the video transcript)."
+  },
+  {
+   "type": "critic",
+   "source": "Trek Trendy (YouTube)",
+   "url": "https://www.youtube.com/watch?v=goSwUSCApBc",
+   "checked": "2026-12-06",
+   "note": "Seven nights in a Grand Ocean Suite. No score; says signing for every meal and drink feels at odds with the price (from the video transcript)."
+  },
+  {
+   "type": "critic",
+   "source": "Justin Tse (YouTube)",
+   "url": "https://www.youtube.com/watch?v=crpmm4YKITM",
+   "checked": "2026-12-06",
+   "note": "Tour of the yacht, no verdict."
   }
  ]
 }
