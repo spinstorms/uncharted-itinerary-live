@@ -132,16 +132,61 @@
         <p style="font-size:15.5px;color:#475569;line-height:1.68;margin:0 0 14px;">Saudia flies its Jeddah 787 Dreamliner on from Singapore to Bali, and selling these fifth-freedom seats is how Novi got a lie-flat business-class seat for about £430. Here&#x27;s the Changi lounge, the 1-2-1 seat, the (alcohol-free) food and whether it&#x27;s worth it on a 2.5-hour hop.</p>
         <div class="rev-video-wrap"><iframe src="https://www.youtube-nocookie.com/embed/CqQ9jTxWSyA" title="The Secret Business-Class Route to Bali: Saudia&#x27;s Fifth-Freedom Flight From Singapore" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
       </div>
+      
+      <section class="rev-card">
+        <h2 style="margin:0 0 10px;font-size:20px;">The route</h2>
+        <div id="gmap-saudia-business-class-singapore-bali" style="height:340px;border-radius:16px;overflow:hidden;background:#dfe9f0" role="img" aria-label="Route map"></div>
+        <ul style="margin:12px 0 0;padding-left:20px;color:#334155;font-size:14.5px;line-height:1.65"><li><b>Singapore Changi (SIN) &rarr; Bali (Denpasar) (DPS)</b>: about 1,673 km (1,040 miles)</li></ul>
+        <p class="rev-credit">Distances are straight-line (great-circle) between the airports. Map: &copy; OpenStreetMap contributors, &copy; CARTO.</p>
+      </section>
+      <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+      <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" defer></script>
+      <script>
+      addEventListener("load", function () {
+        if (!window.L) return;
+        var p = [[1.3644, 103.9915, "Singapore Changi", "SIN"], [-8.7482, 115.167, "Bali (Denpasar)", "DPS"]], R = Math.PI / 180, all = [];
+        // unwrap longitudes so a route across the Pacific draws as one line
+        for (var i = 1; i < p.length; i++) { while (p[i][1] - p[i - 1][1] > 180) p[i][1] -= 360; while (p[i][1] - p[i - 1][1] < -180) p[i][1] += 360; }
+        function arc(a, b) {
+          var la1 = a[0] * R, lo1 = a[1] * R, la2 = b[0] * R, lo2 = b[1] * R, out = [];
+          var d = 2 * Math.asin(Math.sqrt(Math.pow(Math.sin((la2 - la1) / 2), 2) + Math.cos(la1) * Math.cos(la2) * Math.pow(Math.sin((lo2 - lo1) / 2), 2)));
+          for (var t = 0; t <= 1.0001; t += 1 / 48) {
+            var A = Math.sin((1 - t) * d) / Math.sin(d), B = Math.sin(t * d) / Math.sin(d);
+            var x = A * Math.cos(la1) * Math.cos(lo1) + B * Math.cos(la2) * Math.cos(lo2), y = A * Math.cos(la1) * Math.sin(lo1) + B * Math.cos(la2) * Math.sin(lo2), z = A * Math.sin(la1) + B * Math.sin(la2);
+            var lo = Math.atan2(y, x) / R; while (lo - a[1] > 180) lo -= 360; while (lo - a[1] < -180) lo += 360;
+            out.push([Math.atan2(z, Math.sqrt(x * x + y * y)) / R, lo]);
+          }
+          return out;
+        }
+        var m = L.map("gmap-saudia-business-class-singapore-bali", { scrollWheelZoom: false, worldCopyJump: true });
+        L.tileLayer("https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png", { maxZoom: 10, subdomains: "abcd" }).addTo(m);
+        for (var j = 1; j < p.length; j++) { var seg = arc(p[j - 1], p[j]); all = all.concat(seg); L.polyline(seg, { color: "#E8501A", weight: 3, dashArray: "6 6" }).addTo(m); }
+        p.forEach(function (q) { L.circleMarker([q[0], q[1]], { radius: 6, color: "#fff", weight: 2, fillColor: "#141210", fillOpacity: 1 }).addTo(m).bindTooltip(q[3] + " · " + q[2], { permanent: true, direction: "top", offset: [0, -6] }); });
+        m.fitBounds(L.latLngBounds(all), { padding: [30, 30] });
+      });
+      </script>
       <article class="rev-card rev-prose">
         <h2>Quick Verdict</h2>
 <p>Here&#x27;s a quirky trick for getting to Bali in style: <strong>Saudia</strong>, Saudi Arabia&#x27;s national airline, flies from Jeddah to Singapore and then on to Bali. That onward leg is a &quot;fifth-freedom&quot; flight, and the business-class seats on it can be bargains. Novi booked a lie-flat business seat from Singapore Changi to Bali for about <strong>£430</strong>, roughly what other airlines charge for economy on some dates.</p>
 <p>The catch: Saudia is a dry airline, so there&#x27;s no Champagne, just juices, Arabic coffee and dates. Novi had the whole business cabin to herself, the crew were wonderful and the food was excellent. Her verdict: a top-class experience.</p>
+<h2>The Flight at a Glance</h2>
+<ul>
+<li><strong>Route:</strong> Singapore Changi (SIN) to Bali Denpasar (DPS), the second half of Saudia&#x27;s flight from Jeddah</li>
+<li><strong>Cabin:</strong> business class, about <strong>£430</strong> one way</li>
+<li><strong>Aircraft:</strong> Boeing 787 Dreamliner, with business seats laid out 1-2-1</li>
+<li><strong>Flight time:</strong> about 2.5 hours, roughly 1,670 km</li>
+<li><strong>On the ground in Singapore:</strong> about an hour, while the plane is cleaned and refuelled for the second leg</li>
+</ul>
 <h2>The Lounge (Changi Terminal 3)</h2>
 <p>Business class gets you into the <strong>SATS Premier Lounge</strong> in Terminal 3: quiet and comfortable, with elegant seating, a good selection of food and drink, and a calm atmosphere away from the crowds. Our gate, B8, was a fair walk, so leave time.</p>
+<h2>Changi Airport</h2>
+<p>Changi regularly tops the world&#x27;s best-airport rankings, and it&#x27;s easy to see why. Terminal 3 is bright and spotless, with a butterfly garden, plenty of places to eat and free Wi-Fi throughout. If you arrive early, Jewel, the glass dome with the huge indoor waterfall, is linked to the terminals and worth a wander before you go through to the gate.</p>
 <h2>The Aircraft &amp; Seat</h2>
-<p>The plane is a <strong>Boeing 787 Dreamliner</strong> that has flown from Jeddah and continues to Bali after about an hour on the ground. Business class has <strong>1-2-1 herringbone seats</strong>, so everyone gets aisle access. There&#x27;s lots of space (plenty if you&#x27;re tall), a headset, a charger, water, a blanket and a pillow. The safety card is in Arabic and English, and a prayer is said before departure. Novi was the only passenger in business.</p>
+<p>The plane is a <strong>Boeing 787 Dreamliner</strong> that has flown from Jeddah and continues to Bali after about an hour on the ground. The 787 is one of the more pleasant planes to fly in: the cabin is pressurised to a lower altitude and kept more humid than on older jets, so you tend to arrive less dried out, and the large windows dim with a button instead of a blind. Business class has <strong>1-2-1 herringbone seats</strong>, so everyone gets aisle access. There&#x27;s lots of space (plenty if you&#x27;re tall), a headset, a charger, water, a blanket and a pillow. The safety card is in Arabic and English, and a prayer is said before departure. Novi was the only passenger in business.</p>
 <h2>Food &amp; Drink</h2>
 <p>Instead of alcohol you&#x27;re offered <strong>Saudi coffee and dates</strong>; Novi wasn&#x27;t a fan of the coffee. Dinner was a big spread: spiced grilled chicken breast, tandoori chicken, aubergine, garlic-coriander yoghurt (to spoon over the rice, Persian-style), excellent rice, green salad, bread, and a passion fruit and lime tart, with raspberry and custard and marshmallow on the side. Saudia&#x27;s food has a great reputation, and it lived up to it.</p>
+<h2>Arriving in Bali</h2>
+<p>You land at <strong>Ngurah Rai International Airport</strong> in Denpasar. Most visitors need a visa on arrival, and it&#x27;s quicker to buy the e-VOA online before you fly, then use the automatic gates. Bali also charges a tourist levy that you can pay online in advance. From the airport, Seminyak is about 30 to 60 minutes by car and Uluwatu a little longer, depending on traffic, which in the evening can be heavy.</p>
 <h2>The Lavatory</h2>
 <p>It&#x27;s spotless, with Saudia-branded hand lotion and sanitiser and a hands-free flush, but small. At 164 cm, Novi had little knee room, so tall passengers may find it cramped.</p>
 <h2>What We Missed</h2>

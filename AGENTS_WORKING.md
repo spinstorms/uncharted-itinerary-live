@@ -13,7 +13,6 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 6. Lines older than 12 hours with no commit from that session can be treated as finished.
 
 ## Now
-- 2026-12-06 18:25 · cloud chat "insights/prices" · flight guides: `guides/posts/{saudia-business-class-singapore-bali,british-airways-economy-london-singapore,kuala-lumpur-16-hour-layover,airline-staff-travel-around-the-world}.md`, `scripts/build_guides.py` (route maps), `guides/*/index.html`.
 - 2026-12-06 17:57 · cloud chat "translations" (15-min check-ins) · `data/i18n-batches/`, `data/i18n-manual/`, `scripts/translate_site.py`,
   `scripts/i18n_manual.py`, `assets/stayodds-i18n.js`; stayscore-app `lib/i18n-dict.json`, `lib/i18n.ts`.
 - 2026-12-06 17:50 · cloud agent "walker/logos" · Walker Hotel Index rows (done), brand logo aliases + new logos:

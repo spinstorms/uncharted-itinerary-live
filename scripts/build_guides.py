@@ -20,6 +20,76 @@ GUIDES = ROOT / "guides"
 POSTS = GUIDES / "posts"
 
 
+# airports used in flight guides (lat, lng, name) for the route map
+AIRPORTS = {
+    "LHR": (51.4700, -0.4543, "London Heathrow"),
+    "SIN": (1.3644, 103.9915, "Singapore Changi"),
+    "DPS": (-8.7482, 115.1670, "Bali (Denpasar)"),
+    "KUL": (2.7456, 101.7072, "Kuala Lumpur (KLIA)"),
+    "SYD": (-33.9399, 151.1753, "Sydney"),
+    "HNL": (21.3187, -157.9225, "Honolulu"),
+    "SFO": (37.6213, -122.3790, "San Francisco"),
+    "JED": (21.6796, 39.1565, "Jeddah"),
+}
+
+
+def _km(a: str, b: str) -> int:
+    import math
+    la, lo, _ = AIRPORTS[a]
+    lb, lob, _ = AIRPORTS[b]
+    la, lo, lb, lob = map(math.radians, (la, lo, lb, lob))
+    h = math.sin((lb - la) / 2) ** 2 + math.cos(la) * math.cos(lb) * math.sin((lob - lo) / 2) ** 2
+    return round(6371 * 2 * math.asin(math.sqrt(h)))
+
+
+def route_map(route: str, slug: str) -> str:
+    """A route map (Leaflet + CARTO tiles, nothing hosted by us) with great-circle lines, plus the legs as text so
+    the route reads without scripts. route = "SIN-DPS" or "DPS-SYD-HNL-SFO-LHR"."""
+    codes = [c.strip().upper() for c in route.split("-") if c.strip().upper() in AIRPORTS]
+    if len(codes) < 2:
+        return ""
+    legs = "".join(
+        f"<li><b>{html.escape(AIRPORTS[a][2])} ({a}) &rarr; {html.escape(AIRPORTS[b][2])} ({b})</b>: about {_km(a, b):,} km "
+        f"({round(_km(a, b) * 0.621371):,} miles)</li>"
+        for a, b in zip(codes, codes[1:])
+    )
+    pts = json.dumps([[AIRPORTS[c][0], AIRPORTS[c][1], AIRPORTS[c][2], c] for c in codes])
+    mid = f"gmap-{html.escape(slug)}"
+    return f"""
+      <section class="rev-card">
+        <h2 style="margin:0 0 10px;font-size:20px;">The route</h2>
+        <div id="{mid}" style="height:340px;border-radius:16px;overflow:hidden;background:#dfe9f0" role="img" aria-label="Route map"></div>
+        <ul style="margin:12px 0 0;padding-left:20px;color:#334155;font-size:14.5px;line-height:1.65">{legs}</ul>
+        <p class="rev-credit">Distances are straight-line (great-circle) between the airports. Map: &copy; OpenStreetMap contributors, &copy; CARTO.</p>
+      </section>
+      <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+      <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" defer></script>
+      <script>
+      addEventListener("load", function () {{
+        if (!window.L) return;
+        var p = {pts}, R = Math.PI / 180, all = [];
+        // unwrap longitudes so a route across the Pacific draws as one line
+        for (var i = 1; i < p.length; i++) {{ while (p[i][1] - p[i - 1][1] > 180) p[i][1] -= 360; while (p[i][1] - p[i - 1][1] < -180) p[i][1] += 360; }}
+        function arc(a, b) {{
+          var la1 = a[0] * R, lo1 = a[1] * R, la2 = b[0] * R, lo2 = b[1] * R, out = [];
+          var d = 2 * Math.asin(Math.sqrt(Math.pow(Math.sin((la2 - la1) / 2), 2) + Math.cos(la1) * Math.cos(la2) * Math.pow(Math.sin((lo2 - lo1) / 2), 2)));
+          for (var t = 0; t <= 1.0001; t += 1 / 48) {{
+            var A = Math.sin((1 - t) * d) / Math.sin(d), B = Math.sin(t * d) / Math.sin(d);
+            var x = A * Math.cos(la1) * Math.cos(lo1) + B * Math.cos(la2) * Math.cos(lo2), y = A * Math.cos(la1) * Math.sin(lo1) + B * Math.cos(la2) * Math.sin(lo2), z = A * Math.sin(la1) + B * Math.sin(la2);
+            var lo = Math.atan2(y, x) / R; while (lo - a[1] > 180) lo -= 360; while (lo - a[1] < -180) lo += 360;
+            out.push([Math.atan2(z, Math.sqrt(x * x + y * y)) / R, lo]);
+          }}
+          return out;
+        }}
+        var m = L.map("{mid}", {{ scrollWheelZoom: false, worldCopyJump: true }});
+        L.tileLayer("https://{{s}}.basemaps.cartocdn.com/rastertiles/voyager/{{z}}/{{x}}/{{y}}{{r}}.png", {{ maxZoom: 10, subdomains: "abcd" }}).addTo(m);
+        for (var j = 1; j < p.length; j++) {{ var seg = arc(p[j - 1], p[j]); all = all.concat(seg); L.polyline(seg, {{ color: "#E8501A", weight: 3, dashArray: "6 6" }}).addTo(m); }}
+        p.forEach(function (q) {{ L.circleMarker([q[0], q[1]], {{ radius: 6, color: "#fff", weight: 2, fillColor: "#141210", fillOpacity: 1 }}).addTo(m).bindTooltip(q[3] + " · " + q[2], {{ permanent: true, direction: "top", offset: [0, -6] }}); }});
+        m.fitBounds(L.latLngBounds(all), {{ padding: [30, 30] }});
+      }});
+      </script>"""
+
+
 def build_post(md: Path) -> dict:
     fm, body = parse_frontmatter(md.read_text(encoding="utf-8"))
     slug = str(fm.get("slug") or md.stem)
@@ -55,6 +125,7 @@ def build_post(md: Path) -> dict:
         <p style="font-size:15.5px;color:#475569;line-height:1.68;margin:0 0 14px;">{html.escape(summary)}</p>
         {video}
       </div>
+      {route_map(str(fm.get("route") or ""), slug)}
       <article class="rev-card rev-prose">
         {md_to_html(body)}
         <p style="margin-top:24px;padding-top:16px;border-top:1px solid #e2e8f0;font-size:14px;">

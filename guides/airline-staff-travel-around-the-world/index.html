@@ -132,10 +132,51 @@
         <p style="font-size:15.5px;color:#475569;line-height:1.68;margin:0 0 14px;">When Middle East airspace closed, flying standby on airline staff travel meant no way home from Bali. Here&#x27;s how standby lists actually work, why staff aren&#x27;t rebooked, and how Oliver got back to London via Sydney, Honolulu and San Francisco, with tips for anyone stranded.</p>
         <div class="rev-video-wrap"><iframe src="https://www.youtube-nocookie.com/embed/20--ERbE5Ag" title="Airline Staff Travel in a Crisis: Bali to London the Long Way (Sydney, Honolulu, San Francisco)" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
       </div>
+      
+      <section class="rev-card">
+        <h2 style="margin:0 0 10px;font-size:20px;">The route</h2>
+        <div id="gmap-airline-staff-travel-around-the-world" style="height:340px;border-radius:16px;overflow:hidden;background:#dfe9f0" role="img" aria-label="Route map"></div>
+        <ul style="margin:12px 0 0;padding-left:20px;color:#334155;font-size:14.5px;line-height:1.65"><li><b>Bali (Denpasar) (DPS) &rarr; Sydney (SYD)</b>: about 4,622 km (2,872 miles)</li><li><b>Sydney (SYD) &rarr; Honolulu (HNL)</b>: about 8,170 km (5,077 miles)</li><li><b>Honolulu (HNL) &rarr; San Francisco (SFO)</b>: about 3,857 km (2,397 miles)</li><li><b>San Francisco (SFO) &rarr; London Heathrow (LHR)</b>: about 8,616 km (5,354 miles)</li></ul>
+        <p class="rev-credit">Distances are straight-line (great-circle) between the airports. Map: &copy; OpenStreetMap contributors, &copy; CARTO.</p>
+      </section>
+      <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+      <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" defer></script>
+      <script>
+      addEventListener("load", function () {
+        if (!window.L) return;
+        var p = [[-8.7482, 115.167, "Bali (Denpasar)", "DPS"], [-33.9399, 151.1753, "Sydney", "SYD"], [21.3187, -157.9225, "Honolulu", "HNL"], [37.6213, -122.379, "San Francisco", "SFO"], [51.47, -0.4543, "London Heathrow", "LHR"]], R = Math.PI / 180, all = [];
+        // unwrap longitudes so a route across the Pacific draws as one line
+        for (var i = 1; i < p.length; i++) { while (p[i][1] - p[i - 1][1] > 180) p[i][1] -= 360; while (p[i][1] - p[i - 1][1] < -180) p[i][1] += 360; }
+        function arc(a, b) {
+          var la1 = a[0] * R, lo1 = a[1] * R, la2 = b[0] * R, lo2 = b[1] * R, out = [];
+          var d = 2 * Math.asin(Math.sqrt(Math.pow(Math.sin((la2 - la1) / 2), 2) + Math.cos(la1) * Math.cos(la2) * Math.pow(Math.sin((lo2 - lo1) / 2), 2)));
+          for (var t = 0; t <= 1.0001; t += 1 / 48) {
+            var A = Math.sin((1 - t) * d) / Math.sin(d), B = Math.sin(t * d) / Math.sin(d);
+            var x = A * Math.cos(la1) * Math.cos(lo1) + B * Math.cos(la2) * Math.cos(lo2), y = A * Math.cos(la1) * Math.sin(lo1) + B * Math.cos(la2) * Math.sin(lo2), z = A * Math.sin(la1) + B * Math.sin(la2);
+            var lo = Math.atan2(y, x) / R; while (lo - a[1] > 180) lo -= 360; while (lo - a[1] < -180) lo += 360;
+            out.push([Math.atan2(z, Math.sqrt(x * x + y * y)) / R, lo]);
+          }
+          return out;
+        }
+        var m = L.map("gmap-airline-staff-travel-around-the-world", { scrollWheelZoom: false, worldCopyJump: true });
+        L.tileLayer("https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png", { maxZoom: 10, subdomains: "abcd" }).addTo(m);
+        for (var j = 1; j < p.length; j++) { var seg = arc(p[j - 1], p[j]); all = all.concat(seg); L.polyline(seg, { color: "#E8501A", weight: 3, dashArray: "6 6" }).addTo(m); }
+        p.forEach(function (q) { L.circleMarker([q[0], q[1]], { radius: 6, color: "#fff", weight: 2, fillColor: "#141210", fillOpacity: 1 }).addTo(m).bindTooltip(q[3] + " · " + q[2], { permanent: true, direction: "top", offset: [0, -6] }); });
+        m.fitBounds(L.latLngBounds(all), { padding: [30, 30] });
+      });
+      </script>
       <article class="rev-card rev-prose">
         <h2>What Happened</h2>
 <p>I work for an airline, so I fly on <strong>staff travel</strong>: discounted tickets (ID90 means up to 90% off, sometimes in business class) but no confirmed seat. In normal times it&#x27;s an amazing perk. But when the war in the Middle East disrupted flights at the end of February, the Gulf carriers&#x27; routes between Asia and Europe stopped. Every remaining flight filled with stranded passengers who, rightly, had priority, and some airlines blocked staff from flying at all.</p>
 <p>I was in Bali visiting my partner. After about a week of going to the airport and being turned away (Kuala Lumpur, Hong Kong, Tokyo and Taipei were all full), the only commercial option back to Europe I could find went via China and cost over £4,000 one way in economy. So I flew home the other way round the world.</p>
+<h2>The Flights at a Glance</h2>
+<ul>
+<li><strong>Bali (DPS) to Sydney (SYD):</strong> Qantas economy, about 5.5 hours, roughly 4,600 km, on a Boeing 737</li>
+<li><strong>Sydney (SYD) to Honolulu (HNL):</strong> Qantas economy, about 9 hours 50 minutes, roughly 8,200 km, on an Airbus A330</li>
+<li><strong>Honolulu (HNL) to San Francisco (SFO):</strong> American Airlines, about 5 hours, roughly 3,900 km</li>
+<li><strong>San Francisco (SFO) to London (LHR):</strong> British Airways business class (Club World), about 10.5 hours, roughly 8,600 km</li>
+<li><strong>Time from first try to London:</strong> about 8 days, with a night in Sydney and a stop in Honolulu</li>
+</ul>
 <h2>How Staff Standby Actually Works</h2>
 <ul>
 <li>You&#x27;re <strong>listed</strong> on a flight, and your priority depends on things like length of service, whether it&#x27;s your own airline, when you listed, and which cabin.</li>
@@ -151,6 +192,13 @@
 <p>4. <strong>Honolulu.</strong> I stayed at the newly renovated Marriott Waikiki Beach Resort: two double beds (a bit stingy), a view of Waikiki, an old bath-with-shower I didn&#x27;t like, and an off-brand Japanese toilet. Waikiki&#x27;s water is cooler than Bali&#x27;s (cold currents around the volcanic islands), and right in front of the hotels it smelled of sunscreen and chemicals, so you&#x27;ll want a shower. Highlight: an amazing poke bowl at a famous spot (Tanioka&#x27;s), which opens 9am–2pm, five days a week, with a queue outside.</p>
 <p>5. <strong>Honolulu → San Francisco (American Airlines).</strong> I was 24th on a standby list that also includes paying passengers waiting for upgrades, with about 27 seats free, and got on. The crew were relaxed, and there was a free cocktail and Hawaiian boxed water.</p>
 <p>6. <strong>San Francisco → London (British Airways, business class).</strong> Finally home, about 8 days after I first tried and nearly two weeks after the disruption began.</p>
+<h2>The Airports Along the Way</h2>
+<ul>
+<li><strong>Bali (Ngurah Rai):</strong> busy and slow at check-in when flights are full. As a standby passenger you wait at the desk until the flight closes, so bring patience and snacks.</li>
+<li><strong>Sydney:</strong> the international terminal is about 10 km from the city, and the airport train gets you to the centre in about 15 minutes, which is how I spent a rainy day at the Opera House.</li>
+<li><strong>Honolulu:</strong> much of the terminal is open-air, with walkways between gates, so you feel the warm Hawaiian air the moment you step off the plane.</li>
+<li><strong>San Francisco:</strong> the international terminal is big and well organised, with good food before security and a train link into the city.</li>
+</ul>
 <h2>Tips If You&#x27;re Stranded</h2>
 <ul>
 <li><strong>Think around the world.</strong> If the usual hubs are full, routes via Australia, the Pacific and the US may still have seats.</li>

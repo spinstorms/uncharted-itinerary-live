@@ -132,9 +132,50 @@
         <p style="font-size:15.5px;color:#475569;line-height:1.68;margin:0 0 14px;">Novi&#x27;s Bali–Kuala Lumpur–London trip on Malaysia Airlines: 30 kg bags, free Wi-Fi messaging on board, hot meals, and how to rest during a 16-hour layover at KLIA&#x27;s Capsule Transit, plus tips on terminals, gates and security.</p>
         <div class="rev-video-wrap"><iframe src="https://www.youtube-nocookie.com/embed/mCtQH-ZIjyk" title="Bali to London via Kuala Lumpur: Surviving a 16-Hour Layover (Malaysia Airlines)" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
       </div>
+      
+      <section class="rev-card">
+        <h2 style="margin:0 0 10px;font-size:20px;">The route</h2>
+        <div id="gmap-kuala-lumpur-16-hour-layover" style="height:340px;border-radius:16px;overflow:hidden;background:#dfe9f0" role="img" aria-label="Route map"></div>
+        <ul style="margin:12px 0 0;padding-left:20px;color:#334155;font-size:14.5px;line-height:1.65"><li><b>Bali (Denpasar) (DPS) &rarr; Kuala Lumpur (KLIA) (KUL)</b>: about 1,965 km (1,221 miles)</li><li><b>Kuala Lumpur (KLIA) (KUL) &rarr; London Heathrow (LHR)</b>: about 10,605 km (6,590 miles)</li></ul>
+        <p class="rev-credit">Distances are straight-line (great-circle) between the airports. Map: &copy; OpenStreetMap contributors, &copy; CARTO.</p>
+      </section>
+      <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+      <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" defer></script>
+      <script>
+      addEventListener("load", function () {
+        if (!window.L) return;
+        var p = [[-8.7482, 115.167, "Bali (Denpasar)", "DPS"], [2.7456, 101.7072, "Kuala Lumpur (KLIA)", "KUL"], [51.47, -0.4543, "London Heathrow", "LHR"]], R = Math.PI / 180, all = [];
+        // unwrap longitudes so a route across the Pacific draws as one line
+        for (var i = 1; i < p.length; i++) { while (p[i][1] - p[i - 1][1] > 180) p[i][1] -= 360; while (p[i][1] - p[i - 1][1] < -180) p[i][1] += 360; }
+        function arc(a, b) {
+          var la1 = a[0] * R, lo1 = a[1] * R, la2 = b[0] * R, lo2 = b[1] * R, out = [];
+          var d = 2 * Math.asin(Math.sqrt(Math.pow(Math.sin((la2 - la1) / 2), 2) + Math.cos(la1) * Math.cos(la2) * Math.pow(Math.sin((lo2 - lo1) / 2), 2)));
+          for (var t = 0; t <= 1.0001; t += 1 / 48) {
+            var A = Math.sin((1 - t) * d) / Math.sin(d), B = Math.sin(t * d) / Math.sin(d);
+            var x = A * Math.cos(la1) * Math.cos(lo1) + B * Math.cos(la2) * Math.cos(lo2), y = A * Math.cos(la1) * Math.sin(lo1) + B * Math.cos(la2) * Math.sin(lo2), z = A * Math.sin(la1) + B * Math.sin(la2);
+            var lo = Math.atan2(y, x) / R; while (lo - a[1] > 180) lo -= 360; while (lo - a[1] < -180) lo += 360;
+            out.push([Math.atan2(z, Math.sqrt(x * x + y * y)) / R, lo]);
+          }
+          return out;
+        }
+        var m = L.map("gmap-kuala-lumpur-16-hour-layover", { scrollWheelZoom: false, worldCopyJump: true });
+        L.tileLayer("https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png", { maxZoom: 10, subdomains: "abcd" }).addTo(m);
+        for (var j = 1; j < p.length; j++) { var seg = arc(p[j - 1], p[j]); all = all.concat(seg); L.polyline(seg, { color: "#E8501A", weight: 3, dashArray: "6 6" }).addTo(m); }
+        p.forEach(function (q) { L.circleMarker([q[0], q[1]], { radius: 6, color: "#fff", weight: 2, fillColor: "#141210", fillOpacity: 1 }).addTo(m).bindTooltip(q[3] + " · " + q[2], { permanent: true, direction: "top", offset: [0, -6] }); });
+        m.fitBounds(L.latLngBounds(all), { padding: [30, 30] });
+      });
+      </script>
       <article class="rev-card rev-prose">
         <h2>Quick Verdict</h2>
 <p>A 16-hour layover sounds awful, but with a bit of planning it becomes a chance to rest and reset. Novi flew Bali → Kuala Lumpur → London on Malaysia Airlines in December, and she rates the route as one of the most comfortable and affordable ways between Bali and the UK, helped by warm service and a generous baggage allowance.</p>
+<h2>The Flights at a Glance</h2>
+<ul>
+<li><strong>Leg 1:</strong> Bali Denpasar (DPS) to Kuala Lumpur (KUL), Malaysia Airlines economy, about 3 hours, roughly 1,970 km, usually a Boeing 737</li>
+<li><strong>Layover:</strong> about 16 hours at KLIA Terminal 1</li>
+<li><strong>Leg 2:</strong> Kuala Lumpur to London Heathrow (LHR), Malaysia Airlines economy, about 13.5 hours, roughly 10,600 km, on an Airbus A350</li>
+<li><strong>Baggage:</strong> 30 kg checked on most long-haul economy tickets</li>
+<li><strong>Wi-Fi:</strong> free messaging on both flights</li>
+</ul>
 <h2>Leg 1: Bali (Denpasar) to Kuala Lumpur</h2>
 <ul>
 <li><strong>Arrive three hours early</strong> for international flights. Malaysia Airlines check-in at Ngurah Rai was smooth.</li>
@@ -153,10 +194,12 @@
 <li>an amenity bag with water, an eye mask, a toothbrush and earplugs</li>
 </ul>
 <p>It was very quiet. <strong>Terminal 2 (KLIA2)</strong> has its own Capsule Transit with showers and separate men&#x27;s and women&#x27;s areas, and there are capsule hotels <strong>airside</strong> in the transit area too, if you don&#x27;t want to go landside.</p>
+<h2>Going Into Kuala Lumpur</h2>
+<p>With 16 hours, you could go into the city. KLIA is about 50 km south of Kuala Lumpur, and the KLIA Ekspres train reaches KL Sentral in under 30 minutes. That&#x27;s enough time to see the Petronas Towers and eat in Bukit Bintang, but allow for immigration both ways and be back at least three hours before your flight. Novi chose to rest instead, which is the better choice if you land tired.</p>
 <h2>Getting to Your Gate</h2>
 <p>KLIA is huge. Gates such as C1–C34 are reached by a <strong>free airport train</strong> from the main terminal, which also links terminals. There are endless shops and food courts, from high-end to affordable. Note there&#x27;s a <strong>second security check at the gate</strong>, so finish any drinks before you reach it.</p>
 <h2>Leg 2: Kuala Lumpur to London (13.5 hours)</h2>
-<p>The aircraft looked new and clean, with Wi-Fi again, which helps hugely on a long flight. Novi got a whole row of three seats to herself, which felt almost like business class. There are two meals, one about an hour after take-off (a great omelette) and one about two hours before landing (an excellent beef ragù). Coming into London, you fly over the London Eye, Big Ben and Tower Bridge.</p>
+<p>The aircraft looked new and clean, with Wi-Fi again, which helps hugely on a long flight. Malaysia Airlines flies the <strong>Airbus A350</strong> to London: it&#x27;s quieter than older jets, has bigger windows and mood lighting, and economy is nine seats across (3-3-3). Novi got a whole row of three seats to herself, which felt almost like business class. There are two meals, one about an hour after take-off (a great omelette) and one about two hours before landing (an excellent beef ragù). Coming into London, you fly over the London Eye, Big Ben and Tower Bridge.</p>
 <h2>Our Tips</h2>
 <ul>
 <li>Book a <strong>capsule</strong> for a long layover rather than wandering the terminal.</li>

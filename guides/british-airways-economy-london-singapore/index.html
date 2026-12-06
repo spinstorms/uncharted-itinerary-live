@@ -132,11 +132,54 @@
         <p style="font-size:15.5px;color:#475569;line-height:1.68;margin:0 0 14px;">Novi booked BA economy from Heathrow T5 to Singapore just three days ahead and paid £1,150 instead of the usual £600. Here&#x27;s the 13-hour flight honestly: legroom, sweet apple juice, two meals, a tired cabin and a less-than-clean loo, and what we&#x27;d do differently.</p>
         <div class="rev-video-wrap"><iframe src="https://www.youtube-nocookie.com/embed/AzHqcQ8bKqs" title="British Airways Economy, London to Singapore: Is It Worth Paying Double?" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
       </div>
+      
+      <section class="rev-card">
+        <h2 style="margin:0 0 10px;font-size:20px;">The route</h2>
+        <div id="gmap-british-airways-economy-london-singapore" style="height:340px;border-radius:16px;overflow:hidden;background:#dfe9f0" role="img" aria-label="Route map"></div>
+        <ul style="margin:12px 0 0;padding-left:20px;color:#334155;font-size:14.5px;line-height:1.65"><li><b>London Heathrow (LHR) &rarr; Singapore Changi (SIN)</b>: about 10,881 km (6,761 miles)</li></ul>
+        <p class="rev-credit">Distances are straight-line (great-circle) between the airports. Map: &copy; OpenStreetMap contributors, &copy; CARTO.</p>
+      </section>
+      <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+      <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" defer></script>
+      <script>
+      addEventListener("load", function () {
+        if (!window.L) return;
+        var p = [[51.47, -0.4543, "London Heathrow", "LHR"], [1.3644, 103.9915, "Singapore Changi", "SIN"]], R = Math.PI / 180, all = [];
+        // unwrap longitudes so a route across the Pacific draws as one line
+        for (var i = 1; i < p.length; i++) { while (p[i][1] - p[i - 1][1] > 180) p[i][1] -= 360; while (p[i][1] - p[i - 1][1] < -180) p[i][1] += 360; }
+        function arc(a, b) {
+          var la1 = a[0] * R, lo1 = a[1] * R, la2 = b[0] * R, lo2 = b[1] * R, out = [];
+          var d = 2 * Math.asin(Math.sqrt(Math.pow(Math.sin((la2 - la1) / 2), 2) + Math.cos(la1) * Math.cos(la2) * Math.pow(Math.sin((lo2 - lo1) / 2), 2)));
+          for (var t = 0; t <= 1.0001; t += 1 / 48) {
+            var A = Math.sin((1 - t) * d) / Math.sin(d), B = Math.sin(t * d) / Math.sin(d);
+            var x = A * Math.cos(la1) * Math.cos(lo1) + B * Math.cos(la2) * Math.cos(lo2), y = A * Math.cos(la1) * Math.sin(lo1) + B * Math.cos(la2) * Math.sin(lo2), z = A * Math.sin(la1) + B * Math.sin(la2);
+            var lo = Math.atan2(y, x) / R; while (lo - a[1] > 180) lo -= 360; while (lo - a[1] < -180) lo += 360;
+            out.push([Math.atan2(z, Math.sqrt(x * x + y * y)) / R, lo]);
+          }
+          return out;
+        }
+        var m = L.map("gmap-british-airways-economy-london-singapore", { scrollWheelZoom: false, worldCopyJump: true });
+        L.tileLayer("https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png", { maxZoom: 10, subdomains: "abcd" }).addTo(m);
+        for (var j = 1; j < p.length; j++) { var seg = arc(p[j - 1], p[j]); all = all.concat(seg); L.polyline(seg, { color: "#E8501A", weight: 3, dashArray: "6 6" }).addTo(m); }
+        p.forEach(function (q) { L.circleMarker([q[0], q[1]], { radius: 6, color: "#fff", weight: 2, fillColor: "#141210", fillOpacity: 1 }).addTo(m).bindTooltip(q[3] + " · " + q[2], { permanent: true, direction: "top", offset: [0, -6] }); });
+        m.fitBounds(L.latLngBounds(all), { padding: [30, 30] });
+      });
+      </script>
       <article class="rev-card rev-prose">
         <h2>Quick Verdict</h2>
 <p>Book early! Novi booked a one-way <strong>British Airways economy</strong> ticket from London to Singapore only three days before departure, in early January, and paid <strong>£1,150</strong>, about double the usual <strong>£600</strong>. For that money she could have flown China Airlines business class if she&#x27;d been willing to take three days to get there. The flight itself was good: helpful crew, good food and snacks, decent legroom. But the plane felt old and the toilet wasn&#x27;t clean.</p>
+<h2>The Flight at a Glance</h2>
+<ul>
+<li><strong>Route:</strong> London Heathrow Terminal 5 (LHR) to Singapore Changi (SIN), non-stop</li>
+<li><strong>Cabin:</strong> British Airways economy (World Traveller), <strong>£1,150</strong> one way, booked three days before</li>
+<li><strong>Aircraft:</strong> Boeing 777</li>
+<li><strong>Flight time:</strong> about 13 hours, roughly 10,900 km. We left around 9pm and landed around 6:30pm local time the next day</li>
+<li><strong>Meals:</strong> dinner after take-off, breakfast before landing, snacks in between</li>
+</ul>
 <h2>Heathrow Terminal 5</h2>
-<p>T5 is British Airways&#x27; own terminal: clean, calm and less crowded, with M&amp;S Food, Starbucks and plenty more before you reach the B gates. Novi usually flies Malaysia Airlines from Terminal 4 and noticed T5 felt very different.</p>
+<p>T5 is British Airways&#x27; own terminal: clean, calm and less crowded, with M&amp;S Food, Starbucks and plenty more before you reach the B gates. Our flight left from <strong>gate B48</strong>. The B gates are in a separate satellite building, reached by a short underground train from the main terminal, so allow 10 to 15 minutes to get there. Novi usually flies Malaysia Airlines from Terminal 4 and noticed T5 felt very different.</p>
+<h2>The Plane</h2>
+<p>BA flies a <strong>Boeing 777</strong> on this route. In economy the seats are usually ten across (3-4-3), which is fine for most people but feels tight on a 13-hour flight if you&#x27;re broad-shouldered. The cabin was tidy, but you could tell the plane wasn&#x27;t new: worn fittings, older screens and the tired toilet mentioned below. If the aircraft matters to you, check which plane is scheduled when you book.</p>
 <h2>Seat &amp; Comfort</h2>
 <p>The blue economy seats looked clean and comfortable. At 164 cm, Novi had a full palm&#x27;s width between her knees and the seat in front. There are both USB-C and USB-A ports. Entertainment kept her busy; she watched Top Gun. There was some turbulence and a crying baby, as on any long flight, but she still slept.</p>
 <h2>Food &amp; Drink</h2>
@@ -150,7 +193,7 @@
 <h2>The Lavatory</h2>
 <p>It&#x27;s roomy (plenty of space at 164 cm), with a mirror, hand wash and moisturiser, but the floor wasn&#x27;t clean.</p>
 <h2>Arriving in Singapore</h2>
-<p>The flight left London around 9pm and landed in Singapore around 6:30pm local time, about 13 hours later. Complete the <strong>SG Arrival Card</strong> before immigration (you can&#x27;t film in the arrivals hall).</p>
+<p>The flight left London around 9pm and landed in Singapore around 6:30pm local time, about 13 hours later. Complete the <strong>SG Arrival Card</strong> online before you land (you can&#x27;t film in the arrivals hall). Many passports can use the automatic immigration lanes, which are quick. From Changi, the MRT train takes you into the city in under an hour, and a taxi or Grab to the centre takes about 25 minutes.</p>
 <h2>Our Tips</h2>
 <ul>
 <li><strong>Book well ahead.</strong> Last-minute fares on this route can be double.</li>
