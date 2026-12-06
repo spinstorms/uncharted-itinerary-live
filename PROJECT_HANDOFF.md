@@ -796,7 +796,7 @@ Status
   (English line, then `ja|zh-Hans|ko|fa|id`), merged with `python3 scripts/merge_manual.py <files>` into
   `data/i18n-manual/<lang>.json`. Work list in order: `/home/claude/work/leaves.json` (from the coverage check).
 
-  Done so far: batches 001–097 (7455 phrases; Fat Voyage lines, T+L list line as patterns) + name-slot patterns and "…" shortened-card matching. Video titles are
+  Done so far: batches 001–103 (7482 phrases ja-set, plus de/fr/ar/es/it/pt-BR fills; Fat Voyage lines, T+L list line as patterns) + name-slot patterns and "…" shortened-card matching. Video titles are
   skipped on purpose. Remaining list re-filtered each session (see leaves.json).
 
 ### 5 Dec 2026 (app session): hotel page redesign + rating gap sweep
@@ -964,3 +964,4 @@ Left (in this order, after Oliver approves the one Supabase send):
 - 17:05 check-in: translate run 47664738306 finished all 11 languages. Remaining gaps outside guests' own words: ar ~315 review labels, de/fr ~150 each (a "La…" alphabetical chunk). These are where today's free Gemini quota ran out, so a re-run today would stop at the same point; the daily 09:23 run fills them for free. Mac still offline at 17:05.
 - Prices (6 Dec): the weekly check was losing 46 of 100 batches to LiteAPI's rate limit (HTTP 429, no retry) and dropped any hotel with a room on only one sample date. Now: retries with back-off, 2 at a time, and one date with a room is enough. Unpriced before the fix: 1,236 = 437 with no LiteAPI id, 36 blocked on purpose (wrong links / official-site-only), 763 linked but unpriced.
 - 17:25 Mac back: hotel page re-checked in Japanese — only names, guest quotes and other creators' video titles left in English. Built-in browser language reset (stayodds-lang removed). 15-min check-ins end after the 17:36 one (not rescheduled). Left: tomorrow's 09:23 free run fills the ar (~315 review labels) and de/fr (~150) gaps automatically.
+- 17:45: batches 098–103 hand-fill what the free quota missed: de/fr review labels + places (098), ar labels/places (099), free-water answers generated per hotel for de/fr/ar (100–102), short review labels + Flip-Flop "Unscored" notes in all 11 languages (103). New data/i18n-manual/{de,fr,ar,es,it,pt-BR}.json. What's left untranslated everywhere: guests' own words and some small-town place names (kept as written).
