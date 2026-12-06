@@ -85,6 +85,12 @@
         return d ? (look("{0} " + mo) || x).replace("{0}", d.trim()) : (look(mo) || mo);
       });
     }
+    // dates drawn month first ("Feb 10 – Feb 14")
+    if (new RegExp("^(?:(?:" + MON + ") \\d{1,2}[\\s–\\-]*)+$").test(key)) {
+      return key.replace(new RegExp("(" + MON + ") (\\d{1,2})", "g"), function (x, mo, d) {
+        return (look("{0} " + mo) || x).replace("{0}", d);
+      });
+    }
     return null;
   }
   function swapNode(n) {

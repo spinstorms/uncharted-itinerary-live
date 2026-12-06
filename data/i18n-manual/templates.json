@@ -1343,6 +1343,19 @@
 "pt-BR": "Veredito em primeira mão ({0}/{1}): avaliação do hotel: {s}",
 "zh-Hans": "亲身入住评价({0}/{1}):酒店评测:{s}"
 },
+"Flight, seaplane, boat, train or private car": {
+"ar": "رحلة جوية أو طائرة مائية أو قارب أو قطار أو سيارة خاصة",
+"de": "Flug, Wasserflugzeug, Boot, Zug oder Privatwagen",
+"es": "Vuelo, hidroavión, barco, tren o coche privado",
+"fa": "پرواز، هواپیمای دریایی، قایق، قطار یا خودروی شخصی",
+"fr": "Vol, hydravion, bateau, train ou voiture privée",
+"id": "Pesawat, pesawat amfibi, kapal, kereta, atau mobil pribadi",
+"it": "Volo, idrovolante, barca, treno o auto privata",
+"ja": "飛行機、水上飛行機、ボート、列車または専用車",
+"ko": "항공편, 수상비행기, 보트, 기차 또는 전용 차량",
+"pt-BR": "Voo, hidroavião, barco, trem ou carro particular",
+"zh-Hans": "航班、水上飞机、船、火车或专车"
+},
 "Forbes Star-Rated ({0})": {
 "ar": "حاصلة على نجوم Forbes ({0})",
 "de": "Mit Forbes-Sternen ({0})",
@@ -2619,6 +2632,19 @@
 "pt-BR": "The Uncharted Itinerary vs. consenso",
 "zh-Hans": "The Uncharted Itinerary 对比整体共识"
 },
+"The World's {0} Best Hotels {1}": {
+"ar": "أفضل {0} فندقًا في العالم {1}",
+"de": "Die {0} besten Hotels der Welt {1}",
+"es": "Los {0} mejores hoteles del mundo {1}",
+"fa": "{0} هتل برتر جهان {1}",
+"fr": "Les {0} meilleurs hôtels du monde {1}",
+"id": "{0} Hotel Terbaik Dunia {1}",
+"it": "I {0} migliori hotel del mondo {1}",
+"ja": "世界のベストホテル{0}（{1}年）",
+"ko": "세계 최고의 호텔 {0} ({1})",
+"pt-BR": "Os {0} melhores hotéis do mundo {1}",
+"zh-Hans": "{1} 全球 {0} 佳酒店"
+},
 "Tight agreement (+{0} pts)": {
 "ar": "توافق كبير (+{0} نقطة)",
 "de": "Enge Übereinstimmung (+{0} Pkt.)",
@@ -3432,6 +3458,32 @@
 "pt-BR": "{0} marcas de luxo",
 "zh-Hans": "{0} 个奢华品牌"
 },
+"{0} MICHELIN Guide: {1} Key": {
+"ar": "دليل ميشلان {0}: مفتاح {1}",
+"de": "Guide MICHELIN {0}: {1} Schlüssel",
+"es": "Guía MICHELIN {0}: {1} Llave",
+"fa": "راهنمای میشلن {0}: {1} کلید",
+"fr": "Guide MICHELIN {0} : {1} Clé",
+"id": "Panduan MICHELIN {0}: {1} Kunci",
+"it": "Guida MICHELIN {0}: {1} Chiave",
+"ja": "ミシュランガイド{0}：{1}キー",
+"ko": "미쉐린 가이드 {0}: {1}키",
+"pt-BR": "Guia MICHELIN {0}: {1} Chave",
+"zh-Hans": "{0} 米其林指南：{1} 钥匙"
+},
+"{0} MICHELIN Guide: {1} Keys": {
+"ar": "دليل ميشلان {0}: {1} مفاتيح",
+"de": "Guide MICHELIN {0}: {1} Schlüssel",
+"es": "Guía MICHELIN {0}: {1} Llaves",
+"fa": "راهنمای میشلن {0}: {1} کلید",
+"fr": "Guide MICHELIN {0} : {1} Clés",
+"id": "Panduan MICHELIN {0}: {1} Kunci",
+"it": "Guida MICHELIN {0}: {1} Chiavi",
+"ja": "ミシュランガイド{0}：{1}キー",
+"ko": "미쉐린 가이드 {0}: {1}키",
+"pt-BR": "Guia MICHELIN {0}: {1} Chaves",
+"zh-Hans": "{0} 米其林指南：{1} 钥匙"
+},
 "{0} MICHELIN Key": {
 "ar": "{0} مفتاح MICHELIN",
 "de": "{0} MICHELIN-Schlüssel",
@@ -4013,6 +4065,19 @@
 "pt-BR": "{0}/{1} de {2} avaliações, ponderadas pelo número de avaliações",
 "zh-Hans": "{0}/{1},来自 {2} 条评价,按评价数量加权"
 },
+"{0}n": {
+"ar": "{0} ليالٍ",
+"de": "{0} N.",
+"es": "{0} n",
+"fa": "{0} شب",
+"fr": "{0} n",
+"id": "{0} mlm",
+"it": "{0} n",
+"ja": "{0}泊",
+"ko": "{0}박",
+"pt-BR": "{0} n",
+"zh-Hans": "{0} 晚"
+},
 "{0}nd of {1}": {
 "ar": "المرتبة {0} من {1}",
 "de": "Platz {0} von {1}",
@@ -4090,6 +4155,19 @@
 "ko": "StayOdds의 {s} 호텔",
 "pt-BR": "{s}: hotéis no StayOdds",
 "zh-Hans": "StayOdds 上的{s}酒店"
+},
+"~{0} km": {
+"ar": "~{0} كم",
+"de": "~{0} km",
+"es": "~{0} km",
+"fa": "~{0} کیلومتر",
+"fr": "~{0} km",
+"id": "~{0} km",
+"it": "~{0} km",
+"ja": "約{0} km",
+"ko": "약 {0}km",
+"pt-BR": "~{0} km",
+"zh-Hans": "约 {0} 公里"
 },
 "£{0}+/night": {
 "ar": "من £{0}/ليلة",
