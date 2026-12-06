@@ -64,8 +64,9 @@
     }
     // places drawn as "Town, Country": translate when every part is known
     if (key.indexOf(", ") > 0 && !/[.!?;:]/.test(key) && key.split(", ").length <= 4) {
-      var cs = key.split(", "), all = true;
-      cs = cs.map(function (p) { var x = tr(p, depth + 1); if (!x) all = false; return x || p; });
+      // translate the parts we know (usually the country) and keep island / town names as they are
+      var cs = key.split(", "), all = false;
+      cs = cs.map(function (p) { var x = tr(p, depth + 1); if (x) all = true; return x || p; });
       if (all) return cs.join(/^(ja|zh-Hans)$/.test(lang) ? "、" : lang === "ar" || lang === "fa" ? "، " : ", ");
     }
     m = key.match(/^(.+?) \(([^()]+)\)$/);
