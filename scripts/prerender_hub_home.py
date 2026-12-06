@@ -17,13 +17,24 @@ VIDEOS_PATH = ROOT / "data" / "videos.json"
 HOTELS_PATH = ROOT / "data" / "hotels.json"
 
 
+def summary_text(v: dict, limit: int) -> str:
+    """The video's short summary as plain text (the summary is a {tldr, ...} object since Dec 2026), cut at a word."""
+    s = v.get("summary")
+    if isinstance(s, dict):
+        s = s.get("tldr") or s.get("summary") or ""
+    s = str(s or v.get("description") or "").strip()
+    if len(s) > limit:
+        s = s[:limit].rsplit(" ", 1)[0].rstrip(",;:-") + "…"
+    return s
+
+
 def build_static_featured(videos: list[dict]) -> str:
     if not videos:
         return ""
     v = videos[0]
     vid = html.escape(str(v.get("id") or ""))
     title = html.escape(str(v.get("title") or "Latest Episode"))
-    desc = html.escape(str(v.get("summary") or v.get("description") or "")[:280])
+    desc = html.escape(summary_text(v, 280))
     cat = html.escape(str(v.get("category") or "Hotel Review"))
     pub = html.escape(str(v.get("publishedAt") or "")[:10])
     return (
@@ -42,7 +53,7 @@ def build_static_grid(videos: list[dict], hotels: list[dict]) -> str:
     for v in videos[1:13]:
         vid = html.escape(str(v.get("id") or ""))
         title = html.escape(str(v.get("title") or ""))
-        desc = html.escape(str(v.get("summary") or v.get("description") or "")[:190])
+        desc = html.escape(summary_text(v, 190))
         cat = html.escape(str(v.get("category") or "Travel"))
         if not title:
             continue
