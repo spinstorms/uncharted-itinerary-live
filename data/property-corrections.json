@@ -321,6 +321,87 @@
     },
     "salamander-middleburg": {
       "nuitee_hotel_id": "lp694f7"
+    },
+    "bulgari-hotel-roma": {
+      "nuitee_hotel_id": "lp656cb317",
+      "lat": 41.9062,
+      "lng": 12.4762,
+      "city": "Rome"
+    },
+    "bulgari-hotel-london": {
+      "nuitee_hotel_id": "lp62628",
+      "lat": 51.501,
+      "lng": -0.1638,
+      "city": "London"
+    },
+    "finca-la-donaira": {
+      "nuitee_hotel_id": "lp656ae325"
+    },
+    "abbots-grange-manor-house": {
+      "nuitee_hotel_id": "lp835b0"
+    },
+    "sofitel-legend-peoples-grand-hotel-xi-an": {
+      "nuitee_hotel_id": "lp65747fab"
+    },
+    "tsinandali-estate-a-radisson-collection-hotel": {
+      "nuitee_hotel_id": "lp1b4378"
+    },
+    "can-alomar-urban-luxury-retreat": {
+      "nuitee_hotel_id": "lp6e48b"
+    },
+    "maison-soclo": {
+      "nuitee_hotel_id": "lp65883d79"
+    },
+    "purs-luxury-boutique-hotel-and-restaurant": {
+      "nuitee_hotel_id": "lp1f2f9b"
+    },
+    "the-wilder-townhouse": {
+      "nuitee_hotel_id": "lpd45f1"
+    },
+    "boutiquehotel-t-fraeyhuis": {
+      "nuitee_hotel_id": "lp23661e"
+    },
+    "kurland-estate": {
+      "nuitee_hotel_id": "lp3d3cc"
+    },
+    "strandhaus-spreewald": {
+      "nuitee_hotel_id": "lpa6a59"
+    },
+    "anantara-sir-bani-yas-island-al-sahel-villa-resort": {
+      "nuitee_hotel_id": "lp69106"
+    },
+    "conservatorium-hotel": {
+      "nuitee_hotel_id": "lp5feb0"
+    },
+    "hotel-chalet-aurelio": {
+      "nuitee_hotel_id": "lp5f72b"
+    },
+    "hotel-le-toiny": {
+      "nuitee_hotel_id": "lp71b54"
+    },
+    "kofuyuden-beniya": {
+      "nuitee_hotel_id": "lp658500f9"
+    },
+    "park-hyatt-kuala-lumpur": {
+      "nuitee_hotel_id": "lp65865946"
+    },
+    "the-grandtully-hotel-by-ballintaggart": {
+      "nuitee_hotel_id": "lp657f5848"
+    },
+    "sela-chiangmai": {
+      "nuitee_hotel_id": "lp655b4a7d"
+    },
+    "asaba-ryokan-izu": {
+      "nuitee_hotel_id": "lpb72c9"
+    },
+    "landhaus-severin-s-morsum-kliff": {
+      "nuitee_hotel_id": "lpa9fa4"
+    },
+    "the-harper-langham": {
+      "nuitee_hotel_id": "lp657eca29"
+    },
+    "the-cavendish-hotel-at-baslow": {
+      "nuitee_hotel_id": "lp3ed3e"
     }
   },
   "property_facts": {
