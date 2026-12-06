@@ -75,6 +75,44 @@ COLLECTIONS: list[dict[str, Any]] = [
      "test": lambda h, t: bool(re.search(r"\bdesert\b|\bdunes?\b|sahara|wadi|canyon point|kalahari|sossusvlei|atacama", t))},
 ]
 
+def _lat(h: dict[str, Any]) -> float | None:
+    try:
+        return float(h.get("lat"))
+    except (TypeError, ValueError):
+        return None
+
+
+AURORA_PLACES = re.compile(r"lofoten|nusfjord|troms[oø]|abisko|kiruna|lapland|rovaniemi|saariselk|levi\b|svalbard|"
+                           r"fairbanks|yukon|yellowknife|greenland|ilulissat", re.I)
+XMAS_MARKETS = re.compile(r"vienna|wien|prague|praha|strasbourg|colmar|munich|münchen|nuremberg|nürnberg|salzburg|"
+                          r"copenhagen|zurich|zürich|budapest|tallinn|cologne|köln|dresden|brussels|bruges|innsbruck|basel|"
+                          r"krak[oó]w|edinburgh|riga|stockholm|berlin|hamburg|frankfurt", re.I)
+# warm in December and January
+WINTER_SUN = {"Maldives", "Seychelles", "Mauritius", "Thailand", "United Arab Emirates", "Oman", "Barbados", "Saint Lucia",
+              "St Lucia", "Antigua and Barbuda", "Bahamas", "Turks and Caicos Islands", "Anguilla", "Saint Barthélemy",
+              "St Barts", "British Virgin Islands", "Mexico", "Sri Lanka", "Indonesia", "French Polynesia", "Fiji",
+              "Mozambique", "Costa Rica", "Jamaica", "Dominican Republic", "Puerto Rico", "Cayman Islands", "Grenada",
+              "Saint Vincent and the Grenadines", "Vietnam", "Cambodia", "Philippines", "Malaysia", "Singapore", "Egypt",
+              "Qatar", "Cape Verde", "Brazil", "Colombia", "Belize", "Australia", "South Africa"}
+
+# winter collections (Dec 2026, Oliver): shown first from November to February
+COLLECTIONS += [
+    {"slug": "northern-lights", "title": "Best hotels for the Northern Lights", "short": "Northern Lights", "winter": True,
+     "sub": "Far enough north to see the aurora on clear, dark nights, September to March.",
+     "test": lambda h, t: ((_lat(h) or 0) >= 63.5 or h.get("country") == "Iceland"
+                           or bool(AURORA_PLACES.search(f"{h.get('location') or ''} {h.get('name') or ''}")))},
+    {"slug": "christmas-markets", "title": "Best hotels for Christmas markets", "short": "Christmas markets", "winter": True,
+     "sub": "Europe's Christmas-market cities, from Vienna and Prague to Copenhagen.",
+     "test": lambda h, t: bool(XMAS_MARKETS.search(f"{h.get('city') or ''} {h.get('location') or ''}"))},
+    {"slug": "winter-sun", "title": "Best hotels for winter sun", "short": "Winter sun", "winter": True, "cap": 100,
+     "sub": "The 100 best-scored hotels where December and January are warm and sunny.", "cover": "ambergris-cay-turks-caicos",
+     "test": lambda h, t: h.get("country") in WINTER_SUN},
+]
+from datetime import date as _date  # noqa: E402
+
+if _date.today().month in (11, 12, 1, 2):
+    COLLECTIONS.sort(key=lambda c: not c.get("winter"))
+
 MIN_IN_COLLECTION = 4
 
 
@@ -104,12 +142,19 @@ def _logos() -> dict[str, str]:
         return {}
 
 
+def _cover(c: dict[str, Any], sel: dict[str, list[dict[str, Any]]]) -> dict[str, Any]:
+    rows = sel[c["slug"]]
+    return next((h for h in rows if h["id"] == c.get("cover")), rows[0])
+
+
 def select(hotels: list[dict[str, Any]], score: Callable[[dict[str, Any]], int | None]) -> dict[str, list[dict[str, Any]]]:
     live = [h for h in hotels if "closed" not in str((h.get("propertyStatus") or {}).get("operatingStatus", "open")).lower()]
     out: dict[str, list[dict[str, Any]]] = {}
     for c in COLLECTIONS:
         rows = [h for h in live if c["test"](h, _text(h)) and score(h) is not None]
         rows.sort(key=lambda h: (-(score(h) or 0), h["name"].lower()))
+        if c.get("cap"):
+            rows = rows[: c["cap"]]
         if len(rows) >= MIN_IN_COLLECTION:
             out[c["slug"]] = rows
     return out
@@ -269,7 +314,7 @@ def write_collections(dist: Path, hotels: list[dict[str, Any]], template: str, c
     # index
     cards = "".join(
         f'<li class="co-card co-big"><a href="/collections/{c["slug"]}/">'
-        f'{_img_tag(sel[c["slug"]][0], photos, "")}'
+        f'{_img_tag(_cover(c, sel), photos, "")}'
         '<span class="co-shade"></span>'
         f'<span class="co-txt"><div class="co-name">{esc(c["title"])}</div><div class="co-loc">{esc(c["sub"])}</div>'
         f'<div class="co-count">{len(sel[c["slug"]])} hotels &rarr;</div></span></a></li>'
@@ -279,7 +324,7 @@ def write_collections(dist: Path, hotels: list[dict[str, Any]], template: str, c
               "The best overwater villas, safari lodges, ski hotels, adults-only hotels, private islands, ryokans and castles, ranked by StayOdds score.",
               f"{SITE}/collections/").replace("</head>", PAGE_CSS + CSS + "</head>", 1)
         + '<main><div class="al-wrap"><div class="al-eyebrow">Collections</div><h1>Find your kind of stay</h1>'
-        '<p class="al-sub">Overwater villas, safari camps, ski chalets and more, each ranked by StayOdds score.</p>'
+        '<p class="al-sub">Northern Lights, Christmas markets, winter sun, overwater villas, safari camps, ski chalets and more, each ranked by StayOdds score.</p>'
         f'<ol class="co-grid">{cards}</ol>'
         '<p class="al-actions" style="margin-top:22px"><a class="al-btn ghost" href="/lists/">Award lists &rarr;</a></p>'
         "</div></main>" + foot + "</body>\n</html>\n"
@@ -289,7 +334,7 @@ def write_collections(dist: Path, hotels: list[dict[str, Any]], template: str, c
     # Home page: the collections as one slim row of photo cards (Oliver 6 Dec: they were hard to find), same as the apps
     strip_cards = "".join(
         f'<li><a class="soc-card" href="/collections/{c["slug"]}/">'
-        f'{_img_tag(sel[c["slug"]][0], photos, "")}'
+        f'{_img_tag(_cover(c, sel), photos, "")}'
         f'<span class="soc-txt"><b>{esc(c["short"])}</b><small>{len(sel[c["slug"]])} hotels</small></span></a></li>'
         for c in live)
     strip = (
