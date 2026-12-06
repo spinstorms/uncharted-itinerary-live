@@ -1,0 +1,41 @@
+name: Send saved ratings and corrections to Supabase (free, no paid APIs)
+
+# Copies what is already saved in the repo (data/tripadvisor.json, data/google-ratings.json,
+# data/property-corrections.json) into Supabase. No Tripadvisor or Google API calls. Manual only;
+# while data/supabase-hold.json says hold, the writes are queued instead of sent.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: flush-supabase-queue
+  cancel-in-progress: false
+
+env:
+  PYTHONPATH: ${{ github.workspace }}/scripts/hold
+  SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+  SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
+
+jobs:
+  sync:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Hand corrections (renames, wrong ids)
+        run: python3 scripts/apply_corrections.py
+      - name: Tripadvisor + Google ratings from the saved files
+        run: python3 scripts/sync_tripadvisor_scores.py
+      - name: Commit any queued writes (only while holding)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/supabase-queue || true
+          git diff --cached --quiet || (git commit -m "Queue Supabase writes (hold on)" && git pull --rebase && git push)
