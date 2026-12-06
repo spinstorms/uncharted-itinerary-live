@@ -1628,7 +1628,8 @@ function renderLeaderboard() {
       if (rb !== ra) return rb - ra;
       return (ob.greatStayOdds ?? -1) - (oa.greatStayOdds ?? -1) || a.name.localeCompare(b.name);
     }
-    if (rank(ob) !== rank(oa)) return rank(ob) - rank(oa);
+    // searching a place ("Singapore"): highest StayOdds first (Oliver, 6 Dec 2026)
+    if (!q && rank(ob) !== rank(oa)) return rank(ob) - rank(oa);
     return (ob.greatStayOdds ?? -1) - (oa.greatStayOdds ?? -1) || a.name.localeCompare(b.name);
   });
 
