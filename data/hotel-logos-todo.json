@@ -785,6 +785,167 @@
    "name": "Vetera Matera",
    "site": "https://www.veteramatera.com/",
    "why": "site https://www.veteramatera.com/: <urlopen error timed out>"
+  },
+  "vico-milano": {
+   "name": "Vico Milano ",
+   "site": "https://www.vicomilano.com/",
+   "why": "site https://www.vicomilano.com/: <urlopen error _ssl.c:994: The handshake operation timed out>"
+  },
+  "vocabolo-moscatelli": {
+   "name": "Vocabolo Moscatelli",
+   "site": "https://www.vocabolomoscatelli.com/",
+   "why": "site https://www.vocabolomoscatelli.com/: HTTP Error 429: Too Many Requests"
+  },
+  "die-hochkonigin-mountain-resort": {
+   "name": "die HOCHKÖNIGIN Mountain Resort",
+   "why": "no official site found in search"
+  },
+  "adler": {
+   "name": "ADLER",
+   "site": "https://www.adler-resorts.com/",
+   "why": "site https://www.adler-resorts.com/: <urlopen error timed out>"
+  },
+  "ace-hotel-kyoto": {
+   "name": "Ace Hotel Kyoto",
+   "site": "https://acehotel.com/",
+   "why": "site https://acehotel.com/: <urlopen error timed out>"
+  },
+  "address-beach-resort": {
+   "name": "Address Beach Resort",
+   "why": "no official site found in search"
+  },
+  "art-paradiso": {
+   "name": "Art Paradiso",
+   "why": "no official site found in search"
+  },
+  "bangkok-marriott-hotel-the-surawongse": {
+   "name": "Bangkok Marriott Hotel The Surawongse",
+   "why": "no official site found in search"
+  },
+  "bardessono-hotel-and-spa": {
+   "name": "Bardessono Hotel and Spa",
+   "site": "https://www.bardessono.com/",
+   "why": "no logo on the site"
+  },
+  "bay-of-many-coves": {
+   "name": "Bay of Many Coves",
+   "site": "https://www.bayofmanycoves.co.nz/",
+   "why": "site https://www.bayofmanycoves.co.nz/: <urlopen error timed out>"
+  },
+  "bolontiku-hotel-boutique-spa": {
+   "name": "Bolontiku Hotel Boutique & Spa",
+   "site": "https://bolontikuhotel.com/",
+   "why": "site https://bolontikuhotel.com/: <urlopen error timed out>"
+  },
+  "burg-vital-resort": {
+   "name": "Burg Vital Resort",
+   "site": "https://www.burgvitalresort.com/",
+   "why": "no logo on the site"
+  },
+  "cala-de-mar-resort-spa-ixtapa": {
+   "name": "Cala de Mar Resort & Spa Ixtapa",
+   "site": "https://www.calademar.com/",
+   "why": "no logo on the site"
+  },
+  "cheval-old-town-chambers": {
+   "name": "Cheval Old Town Chambers",
+   "site": "https://www.marriott.com/en-us/hotels/edioc-old-town-chambers-autograph-collection/overview/",
+   "why": "site https://www.marriott.com/en-us/hotels/edioc-old-town-chambers-autograph-collection/overview/: <urlopen error timed out>"
+  },
+  "conversas-de-alpendre": {
+   "name": "Conversas de Alpendre",
+   "site": "https://conversasdealpendre.com/",
+   "why": "site https://conversasdealpendre.com/: <urlopen error timed out>"
+  },
+  "das-rubezahl": {
+   "name": "Das Rübezahl",
+   "why": "no official site found in search"
+  },
+  "deqin-meri-poodom": {
+   "name": "Deqin Meri Poodom",
+   "site": "https://www.poodom.com/",
+   "why": "no logo on the site"
+  },
+  "epoque": {
+   "name": "Epoque",
+   "site": "https://www.hotelepoque.ro/",
+   "why": "no logo on the site"
+  },
+  "esperanza-lake-resort": {
+   "name": "Esperanza Lake Resort",
+   "site": "https://esperanzaresort.lt/",
+   "why": "no logo on the site"
+  },
+  "ga-palace": {
+   "name": "GA Palace",
+   "why": "no official site found in search"
+  },
+  "gibbston-valley-lodge-and-spa": {
+   "name": "Gibbston Valley Lodge and Spa",
+   "site": "https://www.gibbstonvalleylodgeandspa.com/",
+   "why": "no logo on the site"
+  },
+  "grana-b-b": {
+   "name": "Grana B&B",
+   "site": "https://www.granabnb.com/",
+   "why": "site https://www.granabnb.com/: <urlopen error timed out>"
+  },
+  "grand-poet-hotel-and-spa-by-semarah": {
+   "name": "Grand Poet Hotel and SPA by Semarah",
+   "why": "no official site found in search"
+  },
+  "holiday-house-palm-springs": {
+   "name": "Holiday House Palm Springs",
+   "site": "https://holidayhouseps.com/",
+   "why": "site https://holidayhouseps.com/: <urlopen error timed out>"
+  },
+  "hostellerie-du-pas-de-l-ours": {
+   "name": "Hostellerie du Pas de l'Ours",
+   "site": "https://www.pasdelours.ch/",
+   "why": "no logo on the site"
+  },
+  "hotel-bo": {
+   "name": "Hotel Bo",
+   "why": "no official site found in search"
+  },
+  "hotel-la-perla": {
+   "name": "Hotel La Perla",
+   "site": "https://www.laperlacorvara.it/",
+   "why": "site https://www.laperlacorvara.it/: <urlopen error timed out>"
+  },
+  "hotel-manapany": {
+   "name": "Hotel Manapany",
+   "site": "https://www.hotelmanapany-stbarth.com/",
+   "why": "https://www.hotelmanapany-stbarth.com/: cannot identify image file <_io.BytesIO object at 0x7f68c7935080>"
+  },
+  "immerso": {
+   "name": "Immerso",
+   "site": "https://immerso.pt/",
+   "why": "site https://immerso.pt/: <urlopen error timed out>"
+  },
+  "kk-sapa-hotel": {
+   "name": "KK Sapa Hotel",
+   "why": "no official site found in search"
+  },
+  "katikies": {
+   "name": "Katikies",
+   "site": "https://www.katikies.com/",
+   "why": "no logo on the site"
+  },
+  "katikies-mykonos": {
+   "name": "Katikies Mykonos",
+   "site": "https://www.katikies.com/",
+   "why": "no logo on the site"
+  },
+  "katikies-santorini-pelagos-house": {
+   "name": "Katikies Santorini - Pelagos House",
+   "site": "https://www.katikies.com/",
+   "why": "no logo on the site"
+  },
+  "la-dimora-hotel-spa": {
+   "name": "La Dimora Hôtel & SPA",
+   "site": "https://www.ladimora.fr/",
+   "why": "site https://www.ladimora.fr/: <urlopen error timed out>"
   }
  }
 }
