@@ -879,3 +879,5 @@ Status
   list (es/fr/de/it/pt-BR/ar fill on the free daily run); i18n_manual "Video: \"title\"" rule now translates the title.
   Chapter labels and highlights are only shown on uncharteditinerary.com (English-only hub), so left as they are.
 
+- 6 Dec 10:45: APP NO LONGER READS SUPABASE for hotel data. build_stayodds_site.py writes data/app-tables.json (the 8 tables, whole rows, written only when they change; ~13.8 MB raw / 2.4 MB gzipped), served by GitHub Pages at uncharteditinerary.com/data/app-tables.json. App lib/api.ts fetchTables() reads it; Supabase is only a fallback if the site can't be reached. OTA fe6848f. Supabase usage page (6 Dec): 5.94/5 GB egress this cycle (21 Nov–21 Dec), grace period ends 4 Jan 2027, then 402 restrictions. Remaining Supabase readers: our builds (through .sb-cache) and small edge-function calls (live rates, flight status, Live Activity push, trip sync). scripts/snapshot-data.mjs still reads Supabase once per EAS build (fine).
+- GitHub Pages has no bandwidth meter; Google Analytics shows ~1.1k page views / ~100 users a week (late Nov–early Dec).
