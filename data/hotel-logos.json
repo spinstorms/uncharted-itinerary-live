@@ -311,8 +311,8 @@
   "fausto-by-andean": {
    "name": "Fausto by Andean",
    "file": "assets/hotel-logos/fausto-by-andean.png",
-   "source": "https://www.fausto.pe",
-   "image": "inline SVG on https://www.fausto.pe",
+   "source": "https://andean.travel/fausto",
+   "image": "page-svg:https://andean.travel/fausto#M526.54,259.05",
    "manual": true,
    "note": "Logo via the hotel's official site",
    "official": true
@@ -447,7 +447,7 @@
    "name": "Jabulani Safari",
    "file": "assets/hotel-logos/jabulani-safari.png",
    "source": "https://jabulanisafari.com",
-   "image": "https://jabulanisafari.com/app/uploads/2026/08/Herd_LogoExport_HERD_PrimaryLogo_WithSlogan_04-scaled-1.png",
+   "image": "https://jabulanisafari.com/app/uploads/2026/08/JabulaniSafari_Logos_JabulaniSafari_PrimaryLogo_04.png",
    "manual": true,
    "note": "Logo via the hotel's official site",
    "official": true
@@ -644,8 +644,8 @@
   "soho-house-paris": {
    "name": "Soho House Paris",
    "file": "assets/hotel-logos/soho-house-paris.png",
-   "source": "https://www.sohohouse.com",
-   "image": "https://www.sohohouse.com/logo.png",
+   "source": "https://www.sohohouse.com/houses/soho-house-paris",
+   "image": "page-svg:https://www.sohohouse.com/houses/soho-house-paris#M108.937 1.18417",
    "manual": true,
    "note": "Logo via the hotel's official site",
    "official": true
@@ -672,7 +672,7 @@
    "name": "The Killarney Park",
    "file": "assets/hotel-logos/the-killarney-park.png",
    "source": "https://www.killarneyparkhotel.ie",
-   "image": "https://www.killarneyparkhotel.ie/uploads/banners/_600x60_fit_center-center_82_none/TKP-Exterior.png?mtime=1779725090",
+   "image": "page-svg:https://www.killarneyparkhotel.ie/#M242.335 8.253",
    "manual": true,
    "note": "Logo via the hotel's official site",
    "official": true
@@ -808,6 +808,24 @@
    "image": "assets/brand-logos/mgallery.png",
    "manual": true,
    "note": "Logo via MGallery logo (the hotel is MGallery)"
+  },
+  "aluka-bingin": {
+   "name": "Aluka Bingin",
+   "file": "assets/hotel-logos/aluka-bingin.png",
+   "source": "https://www.alukabingin.com",
+   "image": "https://images.squarespace-cdn.com/content/v1/687e6c66a42edc2a08066908/43ddf202-3ef4-4f4a-9f7d-0c165cf5e7b2/favicon.ico?format=500w",
+   "manual": true,
+   "note": "Logo via the hotel's official site",
+   "official": true
+  },
+  "beyond-by-geisel": {
+   "name": "BEYOND by Geisel",
+   "file": "assets/hotel-logos/beyond-by-geisel.png",
+   "source": "https://www.geisel-privathotels.de",
+   "image": "https://www.geisel-privathotels.de/brands/geisel-privathotels/android-icon-192x192.png?1",
+   "manual": true,
+   "note": "Logo via the hotel's official site",
+   "official": true
   }
  }
 }
