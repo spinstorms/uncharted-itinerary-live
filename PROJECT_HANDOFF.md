@@ -1085,3 +1085,20 @@ Logos (Oliver: "I don't want any missing logos"):
   `git am`, run scripts/sync-logos-from-site.py, typecheck, then ship as OTA only when Oliver says.
   Waiting for Oliver's OK to delete: Ryan Walker's Four Seasons Lana'i video (K6uhrj-kSJI) wrongly attached to 7 other Four Seasons
   hotels (Baku, Macao, Amman, Austin, Megève, Casablanca, Tunis); rock-house-turks-caicos carries a Rock House Negril (Jamaica) video.
+
+### 6 Dec 2026 (20:30–21:00): resumed after Oliver's "go"
+- Wrong YouTube rows deleted (Oliver OK): K6uhrj-kSJI on Four Seasons Baku/Macao/Amman/Austin/Megève/Casablanca/Tunis, Rock House Negril
+  video on rock-house-turks-caicos (property-corrections.json "delete", apply-corrections run #3).
+- Lindner status never showed because apply_corrections.py PATCHed property_facts and the hotel had no facts row. It now upserts
+  property_facts (POST on_conflict=property_id). Re-run done (#3).
+- Supabase queue flushed again (empty). apply-pending-reviews queued to rebuild the directory and publish (it waits for the logo run;
+  same concurrency group) – after it runs, check Lindner shows "Rebranded / Transitioning" and the 8 videos are gone.
+- Logos: checked all 158 "auto" hotel logos by eye (contact sheets); 13 rejected and moved to hotel-logos-todo.json with the reason
+  (Somalisa blank, Castel Maurn, Stonehurst, The Loutrel = another business, Antigua Casona, Château du Palanquey, Eriro = Bilanz,
+  Fowlescombe, Garrya x2 = withbanyan group logo, Grove of Narberth = SLH, Lumière by Dunton, L'Ovella Negra). The other 145 are
+  marked "checked". find-hotel-logos.yml run #3 started (data/hotel-logo-run.json run=3); it commits each 150-hotel chunk.
+  LEFT: when it ends, check the new "auto" logos the same way (contact sheet: script in this entry's session = render
+  assets/hotel-logos/<id>.png on white, 5 x 8 grid) and work through hotel-logos-todo.json by hand.
+- App logo OTA: still blocked – adding spinstorms/stayscore-app to this session was refused (not authorised). Needs a session that
+  can push that repo: `git am docs/app-patches/2026-12-06-app-logos-full.patch` on app-duo-foldables-and-website-parity, run
+  scripts/sync-logos-from-site.py, typecheck, append to ota.txt.
