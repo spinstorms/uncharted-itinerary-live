@@ -46,6 +46,8 @@ def main() -> int:
             failed.append({**r, "error": str(e)})
     for f in files:
         f.unlink()
+    for x in failed:
+        print(f"  FAILED {x['method']} {x['path'][:120]} -> {x['error'][:300]}")
     if failed:
         (QDIR / "failed.jsonl").write_text("".join(json.dumps(x, ensure_ascii=False) + "\n" for x in failed), encoding="utf-8")
     print(f"sent {len(rows) - len(failed)}, failed {len(failed)}" + (" (kept in data/supabase-queue/failed.jsonl)" if failed else ""))

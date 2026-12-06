@@ -33,9 +33,10 @@ jobs:
       - name: "Send held writes and empty the queue (holding stays ON: Oliver's standing rule)"
         if: ${{ !inputs.dry_run }}
         run: |
-          python3 scripts/flush_supabase_queue.py
+          rc=0; python3 scripts/flush_supabase_queue.py || rc=$?
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A data/supabase-queue data/supabase-hold.json
-          git commit -m "Sent held Supabase writes" || exit 0
-          git pull --rebase origin main && git push origin main
+          git commit -m "Sent held Supabase writes" || exit $rc
+          for i in 1 2 3 4 5; do git pull --rebase origin main && git push origin main && break; sleep $((i * 7)); done
+          exit $rc
