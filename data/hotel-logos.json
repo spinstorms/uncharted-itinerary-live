@@ -392,8 +392,8 @@
   "hotel-alpin-spa-tuxerhof": {
    "name": "Hotel Alpin Spa Tuxerhof",
    "file": "assets/hotel-logos/hotel-alpin-spa-tuxerhof.png",
-   "source": "https://www.tuxerhof.at",
-   "image": "https://www.tuxerhof.at/build/images/trust/recommendation.1385bf33.svg",
+   "source": "https://www.tuxerhof.at/en",
+   "image": "page-svg:https://www.tuxerhof.at/en#M75.8031 21.9173",
    "manual": true,
    "note": "Logo via the hotel's official site",
    "official": true
@@ -826,6 +826,102 @@
    "manual": true,
    "note": "Logo via the hotel's official site",
    "official": true
+  },
+  "aria-sky-suites": {
+   "name": "ARIA Sky Suites",
+   "file": "assets/hotel-logos/aria-sky-suites.png",
+   "source": "https://aria.mgmresorts.com/en/hotel/sky-suites.html",
+   "image": "https://iconape.com/wp-content/files/ay/267100/svg/aria-resort-and-casino-logo-logo-icon-png-svg.png",
+   "manual": true,
+   "note": "Logo via ARIA Resort & Casino logo (copy on iconape.com, found via Bing Images)"
+  },
+  "baros-maldives": {
+   "name": "Baros Maldives",
+   "file": "assets/hotel-logos/baros-maldives.png",
+   "source": "https://www.baros.com",
+   "image": "https://anniversary.baros.com/wp-content/uploads/2023/12/baros-logo.png",
+   "manual": true,
+   "note": "Logo via Baros' own anniversary site (anniversary.baros.com)"
+  },
+  "beau-rivage-geneve": {
+   "name": "Beau-Rivage Genève",
+   "file": "assets/hotel-logos/beau-rivage-geneve.png",
+   "source": "https://www.beau-rivage.com",
+   "image": "https://static-new.lhw.com/-/media/Images/CRM/Hotels/6806-Beau-Rivage-Geneve.png",
+   "manual": true,
+   "note": "Logo via Leading Hotels of the World hotel page (static-new.lhw.com)"
+  },
+  "bulow-palais": {
+   "name": "Bülow Palais",
+   "file": "assets/hotel-logos/bulow-palais.png",
+   "source": "https://buelow-palais.de",
+   "image": "https://buelow-palais.de/wp-content/uploads/2025/04/Bulow_Palais_Logo_Full_01-194x300.png",
+   "manual": true,
+   "note": "Logo via the hotel's official site"
+  },
+  "cannua-lodge": {
+   "name": "Cannúa Lodge",
+   "file": "assets/hotel-logos/cannua-lodge.png",
+   "source": "https://cannua.com",
+   "image": "https://media.licdn.com/dms/image/v2/D4E0BAQFCT8KscnnxJQ/company-logo_200_200/B4EZ1mZeH0IsAM-/0/1775539446969?e=2147483647&v=beta&t=XN-GpTuE2eN2dlPED8LZA_S7MVj-XzwCPdJzr4oFryo",
+   "manual": true,
+   "note": "Logo via the hotel's LinkedIn page"
+  },
+  "civilian-hotel-new-york": {
+   "name": "CIVILIAN Hotel",
+   "file": "assets/hotel-logos/civilian-hotel-new-york.png",
+   "source": "https://www.civilianhotel.com",
+   "image": "https://media.licdn.com/dms/image/v2/C4D0BAQEwXvYBwG24mA/company-logo_200_200/company-logo_200_200/0/1630528002184?e=2147483647&v=beta&t=739su1y7ZVZ7k4-af3ikVCAXn3RLbzm1QJGub6WgUjA",
+   "manual": true,
+   "note": "Logo via the hotel's LinkedIn page"
+  },
+  "eq": {
+   "name": "EQ",
+   "file": "assets/hotel-logos/eq.png",
+   "source": "https://www.eqhotelkl.com",
+   "image": "https://s41222.pcdn.co/wp-content/uploads/2024/07/EQ-Logo-V2-1.png",
+   "manual": true,
+   "note": "Logo via EQ logo (Beauty Expo hotel list, found via Bing Images)"
+  },
+  "hotel-eclat-beijing": {
+   "name": "Hotel Éclat Beijing",
+   "file": "assets/hotel-logos/hotel-eclat-beijing.png",
+   "source": "https://www.eclathotels.com",
+   "image": "https://luxurylifestyleawards.com/wp-content/uploads/2026/05/eclat-logo-01.png.webp",
+   "manual": true,
+   "note": "Logo via Luxury Lifestyle Awards winner page"
+  },
+  "silvan-safari-lodge": {
+   "name": "Silvan Safari Lodge",
+   "file": "assets/hotel-logos/silvan-safari-lodge.png",
+   "source": "https://www.silvansafari.com",
+   "image": "https://www.africandreams.travel/uploads/2/4/1/8/24188171/editor/silvan-safari-logo.jpg?1642767506",
+   "manual": true,
+   "note": "Logo via Silvan Safari logo (African Dreams page, found via Bing Images)"
+  },
+  "singer-palace-hotel-roma": {
+   "name": "Singer Palace Hotel Roma",
+   "file": "assets/hotel-logos/singer-palace-hotel-roma.png",
+   "source": "https://singerpalacehotel.com",
+   "image": "https://singerpalacehotel.com/wp-content/uploads/2023/12/logo-w-768x256.png",
+   "manual": true,
+   "note": "Logo via the hotel's official site"
+  },
+  "the-hazelton-hotel": {
+   "name": "The Hazelton Hotel",
+   "file": "assets/hotel-logos/the-hazelton-hotel.png",
+   "source": "https://www.thehazeltonhotel.com",
+   "image": "https://roltek.com/wp-content/uploads/2018/01/ClientLogo_Hazelton.jpg",
+   "manual": true,
+   "note": "Logo via Hazelton logo (client page, found via Bing Images)"
+  },
+  "the-ned-doha": {
+   "name": "The Ned Doha",
+   "file": "assets/hotel-logos/the-ned-doha.png",
+   "source": "https://www.thened.com",
+   "image": "https://storage.googleapis.com/talentfunnel-cms-career-site-storage/the-ned/The_Ned_No_Location_Black_0ed29ac6f3/The_Ned_No_Location_Black_0ed29ac6f3.png",
+   "manual": true,
+   "note": "Logo via The Ned careers site (careers.thened.com)"
   }
  }
 }

@@ -1,33 +1,27 @@
 {
  "ok": {
-  "aluka-bingin": "89x96 5344 B from https://images.squarespace-cdn.com/content/v1/687e6c66a42edc2a08066908/43ddf202-3ef4-4f4a-9f7d-0c165cf5e7b2/favicon.ico?",
-  "beyond-by-geisel": "78x96 5052 B from https://www.geisel-privathotels.de/brands/geisel-privathotels/android-icon-192x192.png?1",
-  "fausto-by-andean": "240x60 5759 B from page-svg:https://andean.travel/fausto#M526.54,259.05",
-  "jabulani-safari": "99x96 11736 B from https://jabulanisafari.com/app/uploads/2026/08/JabulaniSafari_Logos_JabulaniSafari_PrimaryLogo_04.png",
-  "soho-house-paris": "240x26 3988 B from page-svg:https://www.sohohouse.com/houses/soho-house-paris#M108.937 1.18417",
-  "the-killarney-park": "240x22 5977 B from page-svg:https://www.killarneyparkhotel.ie/#M242.335 8.253"
+  "aria-sky-suites": "106x96 13558 B from https://iconape.com/wp-content/files/ay/267100/svg/aria-resort-and-casino-logo-logo-icon-png-svg.png",
+  "baros-maldives": "212x96 16686 B from https://anniversary.baros.com/wp-content/uploads/2023/12/baros-logo.png",
+  "beau-rivage-geneve": "240x60 15210 B from https://static-new.lhw.com/-/media/Images/CRM/Hotels/6806-Beau-Rivage-Geneve.png",
+  "bulow-palais": "62x96 9856 B from https://buelow-palais.de/wp-content/uploads/2025/04/Bulow_Palais_Logo_Full_01-194x300.png",
+  "cannua-lodge": "101x96 12917 B from https://media.licdn.com/dms/image/v2/D4E0BAQFCT8KscnnxJQ/company-logo_200_200/B4EZ1mZeH0IsAM-/0/1775539446969?e=21474836",
+  "civilian-hotel-new-york": "97x96 14093 B from https://media.licdn.com/dms/image/v2/C4D0BAQEwXvYBwG24mA/company-logo_200_200/company-logo_200_200/0/1630528002184?e=214",
+  "eq": "130x96 7711 B from https://s41222.pcdn.co/wp-content/uploads/2024/07/EQ-Logo-V2-1.png",
+  "hotel-alpin-spa-tuxerhof": "158x96 11193 B from page-svg:https://www.tuxerhof.at/en#M75.8031 21.9173",
+  "hotel-eclat-beijing": "182x96 15417 B from https://luxurylifestyleawards.com/wp-content/uploads/2026/05/eclat-logo-01.png.webp",
+  "silvan-safari-lodge": "105x96 15292 B from https://www.africandreams.travel/uploads/2/4/1/8/24188171/editor/silvan-safari-logo.jpg?1642767506",
+  "singer-palace-hotel-roma": "240x67 17022 B from https://singerpalacehotel.com/wp-content/uploads/2023/12/logo-w-768x256.png",
+  "the-hazelton-hotel": "177x96 20054 B from https://roltek.com/wp-content/uploads/2018/01/ClientLogo_Hazelton.jpg",
+  "the-ned-doha": "240x84 6923 B from https://storage.googleapis.com/talentfunnel-cms-career-site-storage/the-ned/The_Ned_No_Location_Black_0ed29ac6f3/The_Ned"
  },
  "failed": {
-  "137-pillars-house": "auto:https://137pillarshotels.com: HTTP Error 429: Too Many Requests",
-  "aria-sky-suites": "auto:https://aria.mgmresorts.com/en/hotel/sky-suites.html: <urlopen error [Errno 111] Connection refused>",
-  "baros-maldives": "no urls",
-  "beau-rivage-geneve": "no urls",
-  "bulow-palais": "auto:https://buelow-palais.de: <urlopen error [Errno 111] Connection refused>",
-  "cannua-lodge": "auto:https://cannua.com: <urlopen error [Errno 111] Connection refused>",
-  "casa-chameleon-las-catalinas": "auto:https://www.casachameleonhotels.com: <urlopen error _ssl.c:994: The handshake operation timed out>",
-  "civilian-hotel-new-york": "no urls",
-  "desert-rock-resort": "no urls",
-  "eq": "no urls",
-  "hotel-alpin-spa-tuxerhof": "page-svg:https://www.tuxerhof.at/en#M75.8031 21.9173: invalid literal for int() with base 16: 'ar'",
-  "hotel-eclat-beijing": "no urls",
+  "137-pillars-house": "page-svg:https://137pillarshotels.com/en/#M40.9 10.2h2.3: HTTP Error 429: Too Many Requests",
+  "casa-chameleon-las-catalinas": "https://www.casachameleonhotels.com/wp-content/uploads/2023/11/Logo-blanc-et-dore.svg: <urlopen error [Errno 111] Connection refused>",
+  "desert-rock-resort": "https://knowksa.com/wp-content/uploads/2026/03/Desert-Rock-Resort-Logo.jpg: <urlopen error [Errno 111] Connection refused>",
   "hotel-flora": "no urls",
-  "serras-barcelona": "no urls",
-  "silvan-safari-lodge": "https://www.silvansafari.com/img/global/logo.svg: HTTP Error 404: Not Found",
-  "singer-palace-hotel-roma": "auto:https://singerpalacehotel.com: <urlopen error [Errno 111] Connection refused>",
-  "supetar": "auto:https://www.adriaticluxuryhotels.com: <urlopen error _ssl.c:994: The handshake operation timed out>",
-  "the-hazelton-hotel": "no urls",
-  "the-ned-doha": "no urls",
-  "the-prospect-hollywood": "no urls",
-  "the-whitney-hotel-boston": "auto:https://www.whitneyhotelboston.com: HTTP Error 429: Too Many Requests"
+  "serras-barcelona": "https://vtlogo.com/wp-content/uploads/2020/09/the-serras-hotel-barcelona-vector-logo.png: HTTP Error 404: NOT FOUND",
+  "supetar": "no urls",
+  "the-prospect-hollywood": "auto:https://theprospecthollywood.com: <urlopen error [Errno 111] Connection refused>",
+  "the-whitney-hotel-boston": "https://media.licdn.com/dms/image/v2/C4D0BAQHwaNO4aOGGBw/company-logo_200_200/company-logo_200_200/0/1631341563005?e=214: <urlopen error [Errno 111] Connection refused>"
  }
 }
