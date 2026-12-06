@@ -931,6 +931,46 @@
       "table": "licensed_guest_scores",
       "property_id": "four-seasons-hotel-new-york",
       "partner_source": "nuitee_connect"
+    },
+    {
+      "table": "youtube_reviews",
+      "property_id": "four-seasons-hotel-baku",
+      "source_url": "https://www.youtube.com/watch?v=K6uhrj-kSJI"
+    },
+    {
+      "table": "youtube_reviews",
+      "property_id": "four-seasons-hotel-macao",
+      "source_url": "https://www.youtube.com/watch?v=K6uhrj-kSJI"
+    },
+    {
+      "table": "youtube_reviews",
+      "property_id": "four-seasons-hotel-amman",
+      "source_url": "https://www.youtube.com/watch?v=K6uhrj-kSJI"
+    },
+    {
+      "table": "youtube_reviews",
+      "property_id": "four-seasons-hotel-austin",
+      "source_url": "https://www.youtube.com/watch?v=K6uhrj-kSJI"
+    },
+    {
+      "table": "youtube_reviews",
+      "property_id": "four-seasons-megeve",
+      "source_url": "https://www.youtube.com/watch?v=K6uhrj-kSJI"
+    },
+    {
+      "table": "youtube_reviews",
+      "property_id": "four-seasons-hotel-casablanca",
+      "source_url": "https://www.youtube.com/watch?v=K6uhrj-kSJI"
+    },
+    {
+      "table": "youtube_reviews",
+      "property_id": "four-seasons-hotel-tunis",
+      "source_url": "https://www.youtube.com/watch?v=K6uhrj-kSJI"
+    },
+    {
+      "table": "youtube_reviews",
+      "property_id": "rock-house-turks-caicos",
+      "source_url": "https://www.youtube.com/watch?v=TVkRJBZ_qj4"
     }
   ],
   "renamed_sources": {

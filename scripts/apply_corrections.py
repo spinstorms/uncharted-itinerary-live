@@ -26,7 +26,11 @@ def main() -> int:
         for pid, fields in (cfg.get(table) or {}).items():
             body = {k: (visited.get(pid, {}).get(k) if v == "from data/hotels.json" else v) for k, v in fields.items()}
             try:
-                sb("PATCH", f"/rest/v1/{table}?{col}=eq.{urllib.parse.quote(pid)}", body, {"Prefer": "return=minimal"})
+                if table == "property_facts":  # upsert: a hotel may not have a facts row yet (PATCH would change nothing)
+                    sb("POST", f"/rest/v1/{table}?on_conflict={col}", [{col: pid, **body}],
+                       {"Prefer": "resolution=merge-duplicates,return=minimal"})
+                else:
+                    sb("PATCH", f"/rest/v1/{table}?{col}=eq.{urllib.parse.quote(pid)}", body, {"Prefer": "return=minimal"})
                 n += 1
                 print(f"  {table} {pid}: {', '.join(body)}")
             except Exception as e:  # noqa: BLE001
