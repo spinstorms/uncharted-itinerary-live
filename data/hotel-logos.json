@@ -15579,6 +15579,159 @@
    "manual": true,
    "auto": true,
    "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "the-celestine-new-orleans": {
+   "name": "The Celestine New Orleans",
+   "file": "assets/hotel-logos/the-celestine-new-orleans.png",
+   "source": "https://www.thecelestinenola.com/",
+   "image": "https://images.squarespace-cdn.com/content/v1/658b3d340800cc74fe07dc70/da6eb90f-5ae8-4c39-9ee8-ed17de34ded4/peychaudslogo-blue%402x.png",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "domaine-de-murtoli": {
+   "name": "Domaine de Murtoli",
+   "file": "assets/hotel-logos/domaine-de-murtoli.png",
+   "source": "https://www.murtoli.com/",
+   "image": "https://www.murtoli.com/apple-touch-icon.png",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "jivana-miyakojima": {
+   "name": "Jivana Miyakojima ジバナ",
+   "file": "assets/hotel-logos/jivana-miyakojima.png",
+   "source": "https://www.jivana-miyako.com/",
+   "image": "https://www.jivana-miyako.com/wp-content/uploads/sites/6/2026/07/ogp.png",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "salamander-middleburg": {
+   "name": "Salamander Middleburg",
+   "file": "assets/hotel-logos/salamander-middleburg.png",
+   "source": "https://www.salamanderresort.com/",
+   "image": "https://salamanderresort.com/images/layout/site-logo.png",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "soho-house-nashville": {
+   "name": "Soho House Nashville",
+   "file": "assets/hotel-logos/soho-house-nashville.png",
+   "source": "https://www.sohohouse.com/houses/soho-house-nashville",
+   "image": "https://www.sohohouse.com/logo.png",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "the-green-o": {
+   "name": "The Green O",
+   "file": "assets/hotel-logos/the-green-o.png",
+   "source": "https://www.pawsup.com/green-o/",
+   "image": "https://www.pawsup.com/wp-content/uploads/2025/03/android-icon-192x192-1.png",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "yufuin-tamanoyu": {
+   "name": "Yufuin Tamanoyu",
+   "file": "assets/hotel-logos/yufuin-tamanoyu.png",
+   "source": "https://tamanoyu.co.jp/english/",
+   "image": "https://tamanoyu.co.jp/wp/wp-content/themes/tamanoyu/img/logo_mark.svg",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "mauritzhof-hotel-munster": {
+   "name": "Mauritzhof Hotel Münster",
+   "file": "assets/hotel-logos/mauritzhof-hotel-munster.png",
+   "source": "https://www.mauritzhof.de/",
+   "image": "https://www.mauritzhof.de/layout/images/logo.svg",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "soho-house-amsterdam": {
+   "name": "Soho House Amsterdam",
+   "file": "assets/hotel-logos/soho-house-amsterdam.png",
+   "source": "https://www.sohohouse.com/houses/soho-house-amsterdam",
+   "image": "https://www.sohohouse.com/logo.png",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "the-harper-langham": {
+   "name": "The Harper Langham",
+   "file": "assets/hotel-logos/the-harper-langham.png",
+   "source": "https://www.theharper.co.uk/",
+   "image": "https://cdn.prod.website-files.com/6a9febc59b3ae00be7ea0cb2/6a9ff5f6c098df709c002c96_harper-wordmark-white.png",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "la-reserve-knokke-heist": {
+   "name": "La Réserve Knokke-Heist",
+   "file": "assets/hotel-logos/la-reserve-knokke-heist.png",
+   "source": "https://la-reserve.be/en",
+   "image": "inline SVG on https://la-reserve.be/en",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "soho-house-holloway": {
+   "name": "Soho House Holloway",
+   "file": "assets/hotel-logos/soho-house-holloway.png",
+   "source": "https://www.sohohouse.com/houses/soho-house-holloway",
+   "image": "https://www.sohohouse.com/logo.png",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "soho-house-austin": {
+   "name": "Soho House Austin",
+   "file": "assets/hotel-logos/soho-house-austin.png",
+   "source": "https://www.sohohouse.com/houses/soho-house-austin",
+   "image": "https://www.sohohouse.com/logo.png",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "the-cavendish-hotel-at-baslow": {
+   "name": "The Cavendish Hotel at Baslow",
+   "file": "assets/hotel-logos/the-cavendish-hotel-at-baslow.png",
+   "source": "https://cavendishhotelbaslow.co.uk/",
+   "image": "https://cavendishhotelbaslow.co.uk/wp-content/uploads/2024/05/Logo-dark.svg",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "hotel-miramar-barcelona": {
+   "name": "Hotel Miramar Barcelona",
+   "file": "assets/hotel-logos/hotel-miramar-barcelona.png",
+   "source": "https://hotelmiramarbarcelona.com/en",
+   "image": "https://hotelmiramarbarcelona.com/assets/themes/hotelmiramarbarcelona.com/uploads/img/header/hotel-miramar-logo_(1)1.svg",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "the-maker-hotel": {
+   "name": "The Maker Hotel",
+   "file": "assets/hotel-logos/the-maker-hotel.png",
+   "source": "https://www.themaker.com/",
+   "image": "https://images.squarespace-cdn.com/content/v1/5e70ca1f20068c4fd7e83d1e/1584711865111-8EF7U3APMPMPMANN83ZJ/Nav_logo.png?format=1500w",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "tillingham-winery": {
+   "name": "Tillingham Winery",
+   "file": "assets/hotel-logos/tillingham-winery.png",
+   "source": "https://tillingham.com/",
+   "image": "https://tillingham.com/wp-content/uploads/2021/02/180523-KW-Tillingham-Email-Signiture.png",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
   }
  }
 }
