@@ -27,6 +27,7 @@ from build_reviews import parse_frontmatter  # noqa: E402
 
 INDEX = ROOT / "index.html"
 N_REVIEWS = 6
+GUIDES_LAST = {"westfield-london-christmas-shopping", "winter-wonderland-london-evening"}
 
 INTRO = (
     "The Uncharted Itinerary is Oliver and Novi, two travellers based in the UK who review luxury hotels "
@@ -56,13 +57,34 @@ CSS = """<style id="home-content-css">
 .hc-rev .go{margin-top:auto;padding-top:6px;font-weight:700;color:#c2410c;text-decoration:none}
 .hc-rev .go:hover{text-decoration:underline}
 .hc-guides{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:18px}
-.hc-guide{background:#FAF6F0;border:1px solid #E7DDD0;border-radius:18px;padding:18px 20px;display:flex;flex-direction:column;gap:8px}
+.hc-guide{background:#FAF6F0;border:1px solid #E7DDD0;border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.hc-guide .ph{display:block;aspect-ratio:16/9;background:#eadfd3}.hc-guide .ph img{width:100%;height:100%;object-fit:cover;display:block}
+.hc-guide .gx{padding:16px 20px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
 .hc-guide .k{font-size:12px;font-weight:700;color:#c2410c;text-transform:uppercase;letter-spacing:.05em}
 .hc-guide h3{margin:0;font-size:17.5px;line-height:1.3}
 .hc-guide h3 a{color:inherit;text-decoration:none}
 .hc-guide p{margin:0;font-size:15px;line-height:1.65;color:#3d3833}
 .hc-guide .go{margin-top:auto;font-weight:700;color:#c2410c;text-decoration:none}
 .hc-watch{padding:34px 0 0}
+.page-intro .hero-banner-card{position:relative}
+.hc-qr{display:none}
+.hc-app-btn{display:inline-flex;margin-top:14px;background:#fff;color:#141210!important;font-weight:800;font-size:14.5px;padding:10px 16px;border-radius:999px;text-decoration:none!important}
+@media (min-width:1000px){.hc-app-btn{display:none}}
+@media (min-width:1000px){
+.page-intro .page-lead{max-width:600px}
+.hc-qr{display:flex;flex-direction:column;align-items:center;gap:10px;position:absolute;right:32px;top:50%;transform:translateY(-50%);width:200px;padding:16px 16px 14px;background:#fff;border-radius:20px;box-shadow:0 14px 36px rgba(0,0,0,.28);text-decoration:none;color:#141210;text-align:center}
+.hc-qr img{width:132px;height:132px;display:block;image-rendering:pixelated}
+.hc-qr .t b{display:block;font-size:14.5px;line-height:1.25;color:#141210}
+.hc-qr .t small{display:block;font-size:12px;line-height:1.4;color:#5b524a;margin-top:4px}
+.hc-qr:hover{transform:translateY(-50%) scale(1.02)}}
+.hc-app-pill{display:inline-flex;align-items:center;gap:7px;background:#141210;color:#fff!important;border-radius:999px;padding:9px 15px;font-weight:700;font-size:14px;text-decoration:none!important;white-space:nowrap;position:relative}
+.hc-app-pill:hover{background:#2a2420}
+.hc-app-pill .pop{display:none}
+@media (hover:hover) and (min-width:900px){.hc-app-pill:hover .pop,.hc-app-pill:focus-visible .pop{display:flex}
+.hc-app-pill .pop{position:absolute;right:0;top:calc(100% + 10px);z-index:50;flex-direction:column;align-items:center;gap:8px;width:190px;padding:14px;background:#fff;border-radius:18px;box-shadow:0 16px 40px rgba(0,0,0,.25);color:#141210;font-size:12.5px;font-weight:600;white-space:normal;text-align:center}
+.hc-app-pill .pop img{width:150px;height:150px;image-rendering:pixelated}}
+@media (max-width:640px){.hc-app-pill{padding:7px 11px;font-size:13px}.hc-app-pill .long{display:none}}
+@media (min-width:641px){.hc-app-pill .short{display:none}}
 .card-review-link{display:inline-block;margin-top:10px;font-weight:700;font-size:13.5px;color:#c2410c;text-decoration:none}
 .card-review-link:hover{text-decoration:underline}
 .hc-rev .vid{font-size:13.5px;font-weight:600;color:#5b524a;text-decoration:none}
@@ -170,9 +192,14 @@ def guides() -> list[dict]:
         if not (ROOT / "guides" / slug / "index.html").exists():
             continue
         paras = _paragraphs(body)
-        rows.append({"slug": slug, "title": str(fm.get("title") or slug), "kicker": str(fm.get("kicker") or "Travel guide"),
+        yt = str(fm.get("youtube_video_id") or "").strip()
+        photo = next((f"/assets/video-thumbs/{yt}{ext}" for ext in (".jpg", ".webp")
+                      if yt and (ROOT / "assets" / "video-thumbs" / f"{yt}{ext}").exists()), "")
+        rows.append({"slug": slug, "photo": photo, "title": str(fm.get("title") or slug), "kicker": str(fm.get("kicker") or "Travel guide"),
                      "date": str(fm.get("published_date") or ""), "opening": paras[0] if paras else str(fm.get("summary") or "")})
     rows.sort(key=lambda r: (r["date"], r["title"]), reverse=True)
+    # Oliver (6 Dec): the two London Christmas guides are the oldest and least interesting, so they go last
+    rows.sort(key=lambda r: r["slug"] in GUIDES_LAST)
     return rows
 
 
@@ -180,10 +207,22 @@ def esc(s: str) -> str:
     return html.escape(s, quote=True)
 
 
+APP_URL = "https://stayodds.com/app/"
+APP_STORE = "https://apps.apple.com/app/id6839838086"
+
+
 def intro_html() -> str:
+    # the StayOdds app: a QR card at the right of the intro on wide screens (scan with a phone camera);
+    # phones get the "Get the app" button in the header instead (you can't scan your own screen)
+    qr = (
+        f'<a class="hc-qr" href="{APP_URL}" aria-label="Download the StayOdds app">'
+        '<img src="/assets/stayodds-app-qr.png" alt="QR code: download the StayOdds app" width="132" height="132" loading="lazy">'
+        '<span class="t"><b>Download the StayOdds app</b><small>Scan with your phone camera. Free on iPhone, iPad, Mac and Apple Watch.</small></span></a>'
+        f'<a class="hc-app-btn" href="{APP_URL}">Download the StayOdds app &rarr;</a>'
+    )
     return (
         '<h1 class="page-title">Independent luxury hotel reviews</h1>\n'
-        f'          <p class="page-lead">{INTRO}</p>'
+        f'          <p class="page-lead">{INTRO}</p>\n          {qr}'
     )
 
 
@@ -214,10 +253,13 @@ def reviews_html(rows: list[dict], total: int) -> str:
 
 def guides_html(rows: list[dict]) -> str:
     items = [
-        f'<article class="hc-guide"><span class="k">{esc(g["kicker"])}</span>'
+        f'<article class="hc-guide">'
+        + (f'<a class="ph" href="/guides/{esc(g["slug"])}/" tabindex="-1" aria-hidden="true"><img src="{esc(g["photo"])}" alt="" '
+           'width="640" height="360" loading="lazy" decoding="async"></a>' if g["photo"] else "")
+        + f'<div class="gx"><span class="k">{esc(g["kicker"])}</span>'
         f'<h3><a href="/guides/{esc(g["slug"])}/">{esc(g["title"])}</a></h3>'
         f'<p>{esc(g["opening"])}</p>'
-        f'<a class="go" href="/guides/{esc(g["slug"])}/">Read the guide &rarr;</a></article>'
+        f'<a class="go" href="/guides/{esc(g["slug"])}/">Read the guide &rarr;</a></div></article>'
         for g in rows
     ]
     return (
