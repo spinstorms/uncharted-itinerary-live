@@ -1,0 +1,45 @@
+name: Find hotel logos for independents (free, official sites)
+
+# Looks up each independent hotel's official site (web search page) and saves its logo to assets/hotel-logos/
+# (scripts/find_hotel_logos.py). No Supabase, no paid APIs. Commits after every chunk so nothing is lost.
+on:
+  workflow_dispatch:
+    inputs:
+      chunks:
+        description: "Chunks of 150 hotels"
+        default: "16"
+  push:
+    branches: [main]
+    paths: [data/hotel-logo-run.json]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: find-hotel-logos
+  cancel-in-progress: false
+
+jobs:
+  find:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install --quiet pillow cairosvg
+      - name: Find logos in chunks, committing each
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          CH="${{ inputs.chunks }}"; CH="${CH:-16}"
+          for c in $(seq 1 "$CH"); do
+            python3 scripts/find_hotel_logos.py --limit 150 --minutes 18 || true
+            git add assets/hotel-logos data/hotel-logos.json data/hotel-logos-todo.json || true
+            git diff --cached --quiet && break
+            git commit -q -m "Hotel logos from official sites (chunk $c)"
+            for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q origin main && break; sleep 15; done
+          done

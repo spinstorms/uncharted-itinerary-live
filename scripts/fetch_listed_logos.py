@@ -234,6 +234,7 @@ def main() -> int:
                     bl["brands"][key] = rec
                 else:
                     hl["hotels"][key] = {"name": o.get("name", ""), **rec}
+                o.pop("redo", None)
                 report["ok"][key] = f"{im.size[0]}x{im.size[1]} {out.stat().st_size} B from {img[:120]}"
                 print(f"ok   {key}: {im.size} {out.stat().st_size} B")
                 err = ""
@@ -245,6 +246,7 @@ def main() -> int:
             print(f"FAIL {key}: {err}")
     bl_path.write_text(json.dumps(bl, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     hl_path.write_text(json.dumps(hl, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    (ROOT / "data" / "logo-downloads.json").write_text(json.dumps(cfg, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     (ROOT / "data" / "logo-downloads-report.json").write_text(json.dumps(report, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print(f"logos: {len(report['ok'])} saved, {len(report['failed'])} failed")
     return 0

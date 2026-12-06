@@ -93,12 +93,13 @@
   },
   "The Standard": {
    "urls": [
-    "https://upload.wikimedia.org/wikipedia/commons/5/5c/Standard_Hotels_wordmark.svg",
-    "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Standard_Hotels_wordmark.svg/500px-Standard_Hotels_wordmark.svg.png"
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Standard_Hotels_wordmark.svg/500px-Standard_Hotels_wordmark.svg.png",
+    "https://upload.wikimedia.org/wikipedia/commons/5/5c/Standard_Hotels_wordmark.svg"
    ],
    "page": "https://commons.wikimedia.org/wiki/File:Standard_Hotels_wordmark.svg",
    "licence": "Public domain",
-   "via": "Wikimedia Commons"
+   "via": "Wikimedia Commons",
+   "redo": true
   },
   "voco": {
    "urls": [
@@ -430,12 +431,15 @@
   },
   "Caption by Hyatt": {
    "urls": [
+    "https://mms.businesswire.com/media/20220629005775/en/1501065/22/CAP_L002b-hrz-NM-black.jpg",
+    "https://mms.businesswire.com/media/20220629005775/en/1501065/4/CAP_L002b-hrz-NM-black.jpg",
     "https://mms.businesswire.com/media/20220629005775/en/1501065/5/CAP_L002b-hrz-NM-black.jpg",
     "https://images.seeklogo.com/logo-png/45/1/caption-by-hyatt-logo-png_seeklogo-451107.png"
    ],
    "page": "https://www.businesswire.com/news/home/20220629005775/en/",
    "via": "Hyatt press release (Business Wire); seeklogo copy if Business Wire blocks the download",
-   "official": true
+   "official": true,
+   "redo": true
   },
   "JdV by Hyatt": {
    "urls": [
@@ -472,8 +476,7 @@
    ],
    "page": "https://www.hotelducouvent.com/",
    "via": "the official site",
-   "official": true,
-   "redo": true
+   "official": true
   },
   "signiel-seoul": {
    "name": "Signiel Seoul",
