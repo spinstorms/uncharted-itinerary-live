@@ -1177,6 +1177,6 @@ Logos (Oliver: "I don't want any missing logos"):
   37 from the probe sheets, 46 read from each hotel's official page in the built-in browser (Marriott, IHG, Hilton,
   Meliá, NH, Barceló, Thon, Accor, independents), 39 Hyatt-group hotels via Claude in Chrome (hyatt.com returns 429
   to the built-in browser). Each push runs fetch-gallery.yml, then the rebuild. Checked 07:55 in
-  data/app-photos.json: 127 of the 128 now have a real photo. Only royal-victoria-hotel is still on the placeholder
-  (its site, hotel-royalvictoria.com, has no photos). LEFT: find one for it or check it belongs on the list;
-  next app OTA picks them up (app reads the live photo map).
+  data/app-photos.json: 127 of the 128 had a real photo; royal-victoria-hotel (Tunis) got its official entrance photo at 08:05
+  (hotel-royalvictoria.com/gallery, found via Claude in Chrome). Trip.com China run scheduled for Fri 11 Dec 08:00
+  (send_later trig_01EX54goiRy7rp83Sy1Znwdv). next app OTA picks them up (app reads the live photo map).
