@@ -1176,7 +1176,7 @@ Logos (Oliver: "I don't want any missing logos"):
 - 7 Dec 07:55: photos for the new Flip-Flop hotels, done in three pushes to data/gallery-manual.json "photos":
   37 from the probe sheets, 46 read from each hotel's official page in the built-in browser (Marriott, IHG, Hilton,
   Meliá, NH, Barceló, Thon, Accor, independents), 39 Hyatt-group hotels via Claude in Chrome (hyatt.com returns 429
-  to the built-in browser). Each push runs fetch-gallery.yml, then the rebuild. Still without a photo (no usable
-  image on their sites): elia-palatino (site shows only the group logo), holiday-inn-suites-shin-osaka (site down
-  for maintenance), royal-victoria-hotel (site has no photos). LEFT: confirm data/app-photos.json after the last run;
+  to the built-in browser). Each push runs fetch-gallery.yml, then the rebuild. Checked 07:55 in
+  data/app-photos.json: 127 of the 128 now have a real photo. Only royal-victoria-hotel is still on the placeholder
+  (its site, hotel-royalvictoria.com, has no photos). LEFT: find one for it or check it belongs on the list;
   next app OTA picks them up (app reads the live photo map).
