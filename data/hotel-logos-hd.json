@@ -256,17 +256,11 @@
       "checked": true
     },
     "akademie-street": {
-      "hd": "assets/hotel-logos-hd/akademie-street.png",
-      "size": [
-        337,
-        75
-      ],
+      "none": "rejected on review 7 Dec (photo strip in the image)",
       "old_size": [
         240,
         53
       ],
-      "from": "https://aka.co.za/wp-content/uploads/2022/11/logo-nav-house.jpg",
-      "match": 0.0,
       "checked": true
     },
     "aktiv-and-wellnesshotel-bergfried": {
