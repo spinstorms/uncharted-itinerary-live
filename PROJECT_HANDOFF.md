@@ -1166,3 +1166,6 @@ Logos (Oliver: "I don't want any missing logos"):
   - Photos for the 175 new Flip-Flop hotels (all on the placeholder): complete-hotels.yml (quick, free LiteAPI + Wikimedia)
     started 03:58. LEFT: when it ends, check data/app-photos.json no longer has placeholders for them; any still missing ->
     official-sites.json route (official_photos.py) or the browser.
+- 7 Dec 04:30: sharper logos DONE. 218 of the 258 checked logos got a sharp copy; 2 rejected by eye (Thorngrove Manor:
+  award badges in the image; Akademie Street: photo strip); 40 had nothing bigger that matched. App OTA published
+  (216 hd in lib/hotelLogos.ts, files in assets/hotel-logos-hd/ for the N66 widgets; still 965 OTA files).
