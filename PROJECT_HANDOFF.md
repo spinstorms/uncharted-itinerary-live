@@ -1185,3 +1185,6 @@ Logos (Oliver: "I don't want any missing logos"):
   "goodbye" page); now "Hotel Am Belvedere", independent, www.hotel-am-belvedere.com. Renamed via
   property-corrections (name, brand Independent, page_slug hotel-am-belvedere-vienna) + official photo. Same building
   and rooms, so ratings kept (Oliver told).
+### 7 Dec 2026 09:10 — morning translation check
+- Overnight: the 175 Flip-Flop hotels got photos/logos; their review lines now use "Flip-Flop Traveller score: {0}/100 • … • from his YouTube channel". Translated: that template (11 langs), "from his YouTube channel", (Not) recommended lines, Halcyon and Hotel Am Belvedere texts (batch 108, 11 langs). App: Appearance options (Automatic/Light/Dark, Midnight, Sunset) in all 11 languages, OTA fa92110.
+- Left: de/fr/es/it/pt-BR/ar machine fill for yesterday's new hotel lines comes from today's 09:23 free run.

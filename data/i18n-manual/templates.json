@@ -1382,6 +1382,19 @@
 "pt-BR": "Voo, hidroavião, barco, trem ou carro particular",
 "zh-Hans": "航班、水上飞机、船、火车或专车"
 },
+"Flip-Flop Traveller score: {0}/{1}": {
+"ar": "تقييم The Flip-Flop Traveller: {0}/{1}",
+"de": "Wertung von The Flip-Flop Traveller: {0}/{1}",
+"es": "Puntuación de The Flip-Flop Traveller: {0}/{1}",
+"fa": "امتیاز The Flip-Flop Traveller: {0}/{1}",
+"fr": "Note de The Flip-Flop Traveller : {0}/{1}",
+"id": "Skor The Flip-Flop Traveller: {0}/{1}",
+"it": "Punteggio di The Flip-Flop Traveller: {0}/{1}",
+"ja": "The Flip-Flop Traveller のスコア:{0}/{1}",
+"ko": "The Flip-Flop Traveller 점수: {0}/{1}",
+"pt-BR": "Nota do The Flip-Flop Traveller: {0}/{1}",
+"zh-Hans": "The Flip-Flop Traveller 评分:{0}/{1}"
+},
 "Forbes Star-Rated ({0})": {
 "ar": "حاصلة على نجوم Forbes ({0})",
 "de": "Mit Forbes-Sternen ({0})",
