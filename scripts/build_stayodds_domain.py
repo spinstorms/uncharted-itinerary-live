@@ -17,6 +17,7 @@ IMPORTANT:
 """
 from __future__ import annotations
 
+import html
 import json
 import re
 import shutil
@@ -552,6 +553,11 @@ def main() -> None:
     from build_collections import write_destinations_index
 
     list_paths += write_destinations_index(DIST, hotels, load_template("hotels/index.html"), compute_stayodds_py)
+    # SEO plan (Dec 2026): head-to-head matchups (/compare/a-vs-b/, /matchups/) and best-of pages (/best/...)
+    from build_matchups import write_matchups
+    list_paths += write_matchups(DIST, hotels, load_template("hotels/index.html"), compute_stayodds_py)
+    from build_best_pages import write_best_pages
+    list_paths += write_best_pages(DIST, hotels, load_template("hotels/index.html"), compute_stayodds_py)
     # share cards (website and apps): every hotel's sources, ranks, price and photo in one small file
     from build_insights import share_facts
     from build_stayodds_site import get_best_months_py
@@ -668,6 +674,57 @@ def main() -> None:
         if fixed.exists():
             fixed.write_text(sync_counts(fixed.read_text(encoding="utf-8"), total_hotels, visited_hotels), encoding="utf-8")
     print(f"Counts: {total_hotels} hotels, {visited_hotels} first-hand stays written into page text")
+    # Hotel scorecards link to their head-to-head pages (built by build_matchups.py)
+    try:
+        mu_pairs = json.loads((DIST / "data" / "stayodds-matchups.json").read_text(encoding="utf-8"))["pairs"]
+    except (OSError, ValueError, KeyError):
+        mu_pairs = []
+    names = {h["id"]: h["name"] for h in hotels}
+    vs_of: dict[str, list[dict]] = {}
+    for pr in mu_pairs:
+        vs_of.setdefault(pr["a"], []).append(pr)
+        vs_of.setdefault(pr["b"], []).append(pr)
+    for hid, prs in vs_of.items():
+        hp = DIST / "stayodds" / page_slugs.get(hid, hid) / "index.html"
+        if not hp.is_file():
+            continue
+        txt = hp.read_text(encoding="utf-8")
+        if "so-vs-links" in txt:
+            continue
+        links = "".join(
+            f'<li><a href="/compare/{pr["slug"]}/" style="display:block;padding:11px 14px;border:1px solid #EDE7DF;border-radius:14px;'
+            f'text-decoration:none;font-weight:700;color:inherit">{html.escape(names.get(hid, hid))} vs '
+            f'{html.escape(names.get(pr["b"] if pr["a"] == hid else pr["a"], ""))} &rarr;</a></li>' for pr in prs[:6])
+        block = ('<section class="so-vs-links" style="margin:24px 0"><h2 class="section-title">Head-to-head</h2>'
+                 '<ul style="list-style:none;padding:0;margin:10px 0 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px">'
+                 + links + "</ul></section>")
+        marker = '<h2 class="section-title">Compare Nearby Luxury Stays</h2>'
+        if marker in txt:
+            i = txt.index(marker)
+            j = txt.rfind("<section", 0, i)
+            j = j if j != -1 and i - j < 600 else i
+            txt = txt[:j] + block + txt[j:]
+        elif "</main>" in txt:
+            txt = txt.replace("</main>", block + "</main>", 1)
+        else:
+            continue
+        hp.write_text(txt, encoding="utf-8")
+    # Every page: Apple Smart App Banner (iOS shows its own dismissible bar) and campaign tracking.
+    banner = '<meta name="apple-itunes-app" content="app-id=6839838086" />'
+    utm = '<script src="/assets/stayodds-utm.js?v=1" defer></script>'
+    n_tagged = 0
+    for page in DIST.rglob("*.html"):
+        try:
+            txt = page.read_text(encoding="utf-8")
+        except (OSError, UnicodeDecodeError):
+            continue
+        if "</head>" not in txt or 'http-equiv="refresh"' in txt:
+            continue
+        add = ("" if "apple-itunes-app" in txt else banner + "\n") + ("" if "stayodds-utm.js" in txt else utm + "\n")
+        if add:
+            page.write_text(txt.replace("</head>", add + "</head>", 1), encoding="utf-8")
+            n_tagged += 1
+    print(f"App banner + campaign tracking added to {n_tagged} pages")
     write_pages_workflow(DIST)
     # pages copied as they are (app, guide, compare, join, 404) get the same search-result icons
     icon_links = (

@@ -53,7 +53,7 @@ CSS = """
 
 FEATURES = [
     ("One honest score", "Every hotel gets a StayOdds %: the odds you'll have a great stay, built from verified guest reviews, published critics, major awards and our own filmed stays. Tap any score to see exactly how it was made."),
-    ("Nearly 4,000 luxury hotels", "MICHELIN Keys, World's 50 Best, LA LISTE and Travel + Leisure winners on a 3D globe, filterable by brand, price, month and type of stay (overwater villas, safari lodges, ski, ryokans…)."),
+    ("{n:,} luxury hotels", "MICHELIN Keys, World's 50 Best, LA LISTE and Travel + Leisure winners on a 3D globe, filterable by brand, price, month and type of stay (overwater villas, safari lodges, ski, ryokans…)."),
     ("Trip planner with live prices", "Build a multi-stop trip with hotels, flights, seaplanes and transfers on one map and timeline, with live room prices for your dates and a score for the whole trip. Fly My Trip replays it as a 3D flyover."),
     ("Live flights", "Flights draw along a realistic route with boarding-pass cards, local and home times, and a Live Activity on the Lock Screen, Dynamic Island and Apple Watch (live notification on Android)."),
     ("Head to head", "Put two or three hotels side by side and StayOdds says which wins and why, then share it as a picture card."),
@@ -120,7 +120,7 @@ def write_press(dist: Path, hotels: list[dict[str, Any]], template: str) -> list
         'Tap <b>Fly My Trip</b> on the map for the 3D flyover, open any hotel to see <b>how its score was made</b>, and use the <b>Demo</b> card on Home '
         'to play the <b>demo flight</b> on your Lock Screen and Dynamic Island. Hide the demo there any time, or bring it back.</div>'
         "<h2>What it does</h2>"
-        f'<div class="pk-feat">{"".join(f"<div><strong>{esc(t)}</strong><p>{esc(d)}</p></div>" for t, d in FEATURES)}</div>'
+        f'<div class="pk-feat">{"".join(f"<div><strong>{esc(t)}</strong><p>{esc(d)}</p></div>" for t, d in ((t.replace("{n:,}", f"{n:,}"), d) for t, d in FEATURES))}</div>'
         "<h2>App Store screenshots</h2>"
         f'<div class="pk-store">{"".join(f"<img src=/assets/app-page/store/{f}?v=1 width=600 height=1304 loading=lazy alt=\"StayOdds App Store screenshot {i}\">" for i, f in enumerate(PHONE_SHOTS, 1))}</div>'
         "<h2>In the app</h2>"

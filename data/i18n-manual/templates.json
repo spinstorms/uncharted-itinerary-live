@@ -498,6 +498,19 @@
 "pt-BR": "Uma ótima estadia: crítica e hóspedes concordam.",
 "zh-Hans": "一次很棒的入住体验:评论家与住客意见一致。"
 },
+"A hotel is listed when its own description, facts or location place it here.": {
+"ar": "يُدرج الفندق عندما يضعه وصفه أو بياناته أو موقعه هنا.",
+"de": "Ein Hotel steht hier, wenn seine eigene Beschreibung, Fakten oder Lage es hierher stellen.",
+"es": "Un hotel aparece aquí cuando su propia descripción, sus datos o su ubicación lo sitúan aquí.",
+"fa": "هتلی اینجا می‌آید که توضیحات، اطلاعات یا موقعیت خودش آن را در این دسته قرار دهد.",
+"fr": "Un hôtel figure ici quand sa description, ses caractéristiques ou son emplacement l'y placent.",
+"id": "Hotel dicantumkan jika deskripsi, data, atau lokasinya sendiri menempatkannya di sini.",
+"it": "Un hotel è elencato quando la sua descrizione, i suoi dati o la sua posizione lo collocano qui.",
+"ja": "ホテル自身の説明、情報、所在地が該当する場合に掲載しています。",
+"ko": "호텔 자체 설명, 정보, 위치가 해당될 때 목록에 올립니다.",
+"pt-BR": "Um hotel aparece aqui quando sua própria descrição, dados ou localização o colocam aqui.",
+"zh-Hans": "根据酒店自身的介绍、信息或位置判断是否列入。"
+},
 "A starred restaurant doesn't lift the overall guest score: guests judge the whole stay, not just dinner.": {
 "ar": "لا يرفع المطعم الحاصل على نجمة تقييم النزلاء العام: فالنزلاء يقيّمون الإقامة كلها، لا العشاء فقط.",
 "de": "Ein Sternerestaurant hebt die Gesamtbewertung der Gäste nicht: Sie beurteilen den ganzen Aufenthalt, nicht nur das Abendessen.",
@@ -901,6 +914,357 @@
 "pt-BR": "Média minha estadia",
 "zh-Hans": "我的入住均分"
 },
+"Awards": {
+"ar": "الجوائز",
+"de": "Auszeichnungen",
+"es": "Premios",
+"fa": "جوایز",
+"fr": "Distinctions",
+"id": "Penghargaan",
+"it": "Premi",
+"ja": "受賞",
+"ko": "수상",
+"pt-BR": "Prêmios",
+"zh-Hans": "奖项"
+},
+"Best MICHELIN Key hotels in {s}": {
+"ar": "أفضل فنادق مفتاح ميشلان في {s}",
+"de": "Die besten MICHELIN-Key-Hotels in {s}",
+"es": "Los mejores hoteles con Llave MICHELIN en {s}",
+"fa": "بهترین هتل‌های دارای کلید میشلن در {s}",
+"fr": "Les meilleurs hôtels Clé MICHELIN : {s}",
+"id": "Hotel MICHELIN Key terbaik di {s}",
+"it": "I migliori hotel con Chiave MICHELIN in {s}",
+"ja": "{s}のベストミシュランキーのホテル",
+"ko": "{s} 최고의 미쉐린 키 호텔",
+"pt-BR": "Os melhores hotéis com Chave MICHELIN em {s}",
+"zh-Hans": "{s}最佳米其林钥匙酒店"
+},
+"Best MICHELIN Key hotels in {s} (2026)": {
+"ar": "أفضل فنادق مفتاح ميشلان في {s} (2026)",
+"de": "Die besten MICHELIN-Key-Hotels in {s} (2026)",
+"es": "Los mejores hoteles con Llave MICHELIN en {s} (2026)",
+"fa": "بهترین هتل‌های دارای کلید میشلن در {s} (2026)",
+"fr": "Les meilleurs hôtels Clé MICHELIN : {s} (2026)",
+"id": "Hotel MICHELIN Key terbaik di {s} (2026)",
+"it": "I migliori hotel con Chiave MICHELIN in {s} (2026)",
+"ja": "{s}のベストミシュランキーのホテル (2026)",
+"ko": "{s} 최고의 미쉐린 키 호텔 (2026)",
+"pt-BR": "Os melhores hotéis com Chave MICHELIN em {s} (2026)",
+"zh-Hans": "{s}最佳米其林钥匙酒店 (2026)"
+},
+"Best adults-only hotels in {s}": {
+"ar": "أفضل فنادق للبالغين فقط في {s}",
+"de": "Die besten Hotels nur für Erwachsene in {s}",
+"es": "Los mejores hoteles solo para adultos en {s}",
+"fa": "بهترین هتل‌های مخصوص بزرگسالان در {s}",
+"fr": "Les meilleurs hôtels réservés aux adultes : {s}",
+"id": "Hotel khusus dewasa terbaik di {s}",
+"it": "I migliori hotel solo adulti in {s}",
+"ja": "{s}のベスト大人専用ホテル",
+"ko": "{s} 최고의 성인 전용 호텔",
+"pt-BR": "Os melhores hotéis só para adultos em {s}",
+"zh-Hans": "{s}最佳成人专属酒店"
+},
+"Best adults-only hotels in {s} (2026)": {
+"ar": "أفضل فنادق للبالغين فقط في {s} (2026)",
+"de": "Die besten Hotels nur für Erwachsene in {s} (2026)",
+"es": "Los mejores hoteles solo para adultos en {s} (2026)",
+"fa": "بهترین هتل‌های مخصوص بزرگسالان در {s} (2026)",
+"fr": "Les meilleurs hôtels réservés aux adultes : {s} (2026)",
+"id": "Hotel khusus dewasa terbaik di {s} (2026)",
+"it": "I migliori hotel solo adulti in {s} (2026)",
+"ja": "{s}のベスト大人専用ホテル (2026)",
+"ko": "{s} 최고의 성인 전용 호텔 (2026)",
+"pt-BR": "Os melhores hotéis só para adultos em {s} (2026)",
+"zh-Hans": "{s}最佳成人专属酒店 (2026)"
+},
+"Best beachfront hotels in {s}": {
+"ar": "أفضل فنادق على الشاطئ في {s}",
+"de": "Die besten Strandhotels in {s}",
+"es": "Los mejores hoteles frente al mar en {s}",
+"fa": "بهترین هتل‌های ساحلی در {s}",
+"fr": "Les meilleurs hôtels en bord de plage : {s}",
+"id": "Hotel tepi pantai terbaik di {s}",
+"it": "I migliori hotel sulla spiaggia in {s}",
+"ja": "{s}のベストビーチフロントホテル",
+"ko": "{s} 최고의 해변 호텔",
+"pt-BR": "Os melhores hotéis pé na areia em {s}",
+"zh-Hans": "{s}最佳海滨酒店"
+},
+"Best beachfront hotels in {s} (2026)": {
+"ar": "أفضل فنادق على الشاطئ في {s} (2026)",
+"de": "Die besten Strandhotels in {s} (2026)",
+"es": "Los mejores hoteles frente al mar en {s} (2026)",
+"fa": "بهترین هتل‌های ساحلی در {s} (2026)",
+"fr": "Les meilleurs hôtels en bord de plage : {s} (2026)",
+"id": "Hotel tepi pantai terbaik di {s} (2026)",
+"it": "I migliori hotel sulla spiaggia in {s} (2026)",
+"ja": "{s}のベストビーチフロントホテル (2026)",
+"ko": "{s} 최고의 해변 호텔 (2026)",
+"pt-BR": "Os melhores hotéis pé na areia em {s} (2026)",
+"zh-Hans": "{s}最佳海滨酒店 (2026)"
+},
+"Best by destination": {
+"ar": "الأفضل حسب الوجهة",
+"de": "Die Besten nach Reiseziel",
+"es": "Lo mejor por destino",
+"fa": "بهترین‌ها بر اساس مقصد",
+"fr": "Le meilleur par destination",
+"id": "Terbaik per destinasi",
+"it": "Il meglio per destinazione",
+"ja": "旅先別ベスト",
+"ko": "여행지별 베스트",
+"pt-BR": "O melhor por destino",
+"zh-Hans": "按目的地精选"
+},
+"Best castle & palace hotels in {s}": {
+"ar": "أفضل فنادق القلاع والقصور في {s}",
+"de": "Die besten Schloss- & Palasthotels in {s}",
+"es": "Los mejores hoteles en castillos y palacios en {s}",
+"fa": "بهترین هتل‌های قلعه و کاخ در {s}",
+"fr": "Les meilleurs hôtels châteaux et palais : {s}",
+"id": "Hotel kastil & istana terbaik di {s}",
+"it": "I migliori hotel in castelli e palazzi in {s}",
+"ja": "{s}のベスト城・宮殿ホテル",
+"ko": "{s} 최고의 성·궁전 호텔",
+"pt-BR": "Os melhores hotéis em castelos e palácios em {s}",
+"zh-Hans": "{s}最佳城堡与宫殿酒店"
+},
+"Best castle & palace hotels in {s} (2026)": {
+"ar": "أفضل فنادق القلاع والقصور في {s} (2026)",
+"de": "Die besten Schloss- & Palasthotels in {s} (2026)",
+"es": "Los mejores hoteles en castillos y palacios en {s} (2026)",
+"fa": "بهترین هتل‌های قلعه و کاخ در {s} (2026)",
+"fr": "Les meilleurs hôtels châteaux et palais : {s} (2026)",
+"id": "Hotel kastil & istana terbaik di {s} (2026)",
+"it": "I migliori hotel in castelli e palazzi in {s} (2026)",
+"ja": "{s}のベスト城・宮殿ホテル (2026)",
+"ko": "{s} 최고의 성·궁전 호텔 (2026)",
+"pt-BR": "Os melhores hotéis em castelos e palácios em {s} (2026)",
+"zh-Hans": "{s}最佳城堡与宫殿酒店 (2026)"
+},
+"Best hotels guests love in {s}": {
+"ar": "أفضل فنادق يحبها النزلاء في {s}",
+"de": "Die besten Hotels, die Gäste lieben in {s}",
+"es": "Los mejores hoteles que encantan a los huéspedes en {s}",
+"fa": "بهترین هتل‌های محبوب مهمانان در {s}",
+"fr": "Les meilleurs hôtels que les clients adorent : {s}",
+"id": "Hotel favorit tamu terbaik di {s}",
+"it": "I migliori hotel amati dagli ospiti in {s}",
+"ja": "{s}のベストゲストに愛されるホテル",
+"ko": "{s} 최고의 투숙객이 사랑하는 호텔",
+"pt-BR": "Os melhores hotéis que os hóspedes amam em {s}",
+"zh-Hans": "{s}最佳住客喜爱的酒店"
+},
+"Best hotels guests love in {s} (2026)": {
+"ar": "أفضل فنادق يحبها النزلاء في {s} (2026)",
+"de": "Die besten Hotels, die Gäste lieben in {s} (2026)",
+"es": "Los mejores hoteles que encantan a los huéspedes en {s} (2026)",
+"fa": "بهترین هتل‌های محبوب مهمانان در {s} (2026)",
+"fr": "Les meilleurs hôtels que les clients adorent : {s} (2026)",
+"id": "Hotel favorit tamu terbaik di {s} (2026)",
+"it": "I migliori hotel amati dagli ospiti in {s} (2026)",
+"ja": "{s}のベストゲストに愛されるホテル (2026)",
+"ko": "{s} 최고의 투숙객이 사랑하는 호텔 (2026)",
+"pt-BR": "Os melhores hotéis que os hóspedes amam em {s} (2026)",
+"zh-Hans": "{s}最佳住客喜爱的酒店 (2026)"
+},
+"Best hotels with a heated pool in {s}": {
+"ar": "أفضل فنادق بمسبح مُدفأ في {s}",
+"de": "Die besten Hotels mit beheiztem Pool in {s}",
+"es": "Los mejores hoteles con piscina climatizada en {s}",
+"fa": "بهترین هتل‌های دارای استخر گرم در {s}",
+"fr": "Les meilleurs hôtels avec piscine chauffée : {s}",
+"id": "Hotel dengan kolam air hangat terbaik di {s}",
+"it": "I migliori hotel con piscina riscaldata in {s}",
+"ja": "{s}のベスト温水プールのあるホテル",
+"ko": "{s} 최고의 온수 수영장이 있는 호텔",
+"pt-BR": "Os melhores hotéis com piscina aquecida em {s}",
+"zh-Hans": "{s}最佳设有恒温泳池的酒店"
+},
+"Best hotels with a heated pool in {s} (2026)": {
+"ar": "أفضل فنادق بمسبح مُدفأ في {s} (2026)",
+"de": "Die besten Hotels mit beheiztem Pool in {s} (2026)",
+"es": "Los mejores hoteles con piscina climatizada en {s} (2026)",
+"fa": "بهترین هتل‌های دارای استخر گرم در {s} (2026)",
+"fr": "Les meilleurs hôtels avec piscine chauffée : {s} (2026)",
+"id": "Hotel dengan kolam air hangat terbaik di {s} (2026)",
+"it": "I migliori hotel con piscina riscaldata in {s} (2026)",
+"ja": "{s}のベスト温水プールのあるホテル (2026)",
+"ko": "{s} 최고의 온수 수영장이 있는 호텔 (2026)",
+"pt-BR": "Os melhores hotéis com piscina aquecida em {s} (2026)",
+"zh-Hans": "{s}最佳设有恒温泳池的酒店 (2026)"
+},
+"Best hotels with an infinity pool in {s}": {
+"ar": "أفضل فنادق بمسبح لا متناهٍ في {s}",
+"de": "Die besten Hotels mit Infinity-Pool in {s}",
+"es": "Los mejores hoteles con piscina infinita en {s}",
+"fa": "بهترین هتل‌های دارای استخر بی‌نهایت در {s}",
+"fr": "Les meilleurs hôtels avec piscine à débordement : {s}",
+"id": "Hotel dengan kolam infinity terbaik di {s}",
+"it": "I migliori hotel con piscina a sfioro in {s}",
+"ja": "{s}のベストインフィニティプールのあるホテル",
+"ko": "{s} 최고의 인피니티 풀이 있는 호텔",
+"pt-BR": "Os melhores hotéis com piscina de borda infinita em {s}",
+"zh-Hans": "{s}最佳设有无边泳池的酒店"
+},
+"Best hotels with an infinity pool in {s} (2026)": {
+"ar": "أفضل فنادق بمسبح لا متناهٍ في {s} (2026)",
+"de": "Die besten Hotels mit Infinity-Pool in {s} (2026)",
+"es": "Los mejores hoteles con piscina infinita en {s} (2026)",
+"fa": "بهترین هتل‌های دارای استخر بی‌نهایت در {s} (2026)",
+"fr": "Les meilleurs hôtels avec piscine à débordement : {s} (2026)",
+"id": "Hotel dengan kolam infinity terbaik di {s} (2026)",
+"it": "I migliori hotel con piscina a sfioro in {s} (2026)",
+"ja": "{s}のベストインフィニティプールのあるホテル (2026)",
+"ko": "{s} 최고의 인피니티 풀이 있는 호텔 (2026)",
+"pt-BR": "Os melhores hotéis com piscina de borda infinita em {s} (2026)",
+"zh-Hans": "{s}最佳设有无边泳池的酒店 (2026)"
+},
+"Best of": {
+"ar": "الأفضل",
+"de": "Die Besten",
+"es": "Lo mejor",
+"fa": "بهترین‌ها",
+"fr": "Le meilleur",
+"id": "Terbaik",
+"it": "Il meglio",
+"ja": "ベスト",
+"ko": "베스트",
+"pt-BR": "O melhor",
+"zh-Hans": "精选榜单"
+},
+"Best overwater villa resorts in {s}": {
+"ar": "أفضل منتجعات الفلل فوق الماء في {s}",
+"de": "Die besten Resorts mit Overwater-Villen in {s}",
+"es": "Los mejores resorts con villas sobre el agua en {s}",
+"fa": "بهترین استراحتگاه‌های ویلای روی آب در {s}",
+"fr": "Les meilleurs resorts avec villas sur pilotis : {s}",
+"id": "Resor vila di atas air terbaik di {s}",
+"it": "I migliori resort con ville sull'acqua in {s}",
+"ja": "{s}のベスト水上ヴィラリゾート",
+"ko": "{s} 최고의 수상 빌라 리조트",
+"pt-BR": "Os melhores resorts com villas sobre a água em {s}",
+"zh-Hans": "{s}最佳水上别墅度假村"
+},
+"Best overwater villa resorts in {s} (2026)": {
+"ar": "أفضل منتجعات الفلل فوق الماء في {s} (2026)",
+"de": "Die besten Resorts mit Overwater-Villen in {s} (2026)",
+"es": "Los mejores resorts con villas sobre el agua en {s} (2026)",
+"fa": "بهترین استراحتگاه‌های ویلای روی آب در {s} (2026)",
+"fr": "Les meilleurs resorts avec villas sur pilotis : {s} (2026)",
+"id": "Resor vila di atas air terbaik di {s} (2026)",
+"it": "I migliori resort con ville sull'acqua in {s} (2026)",
+"ja": "{s}のベスト水上ヴィラリゾート (2026)",
+"ko": "{s} 최고의 수상 빌라 리조트 (2026)",
+"pt-BR": "Os melhores resorts com villas sobre a água em {s} (2026)",
+"zh-Hans": "{s}最佳水上别墅度假村 (2026)"
+},
+"Best private island resorts in {s}": {
+"ar": "أفضل منتجعات الجزر الخاصة في {s}",
+"de": "Die besten Privatinsel-Resorts in {s}",
+"es": "Los mejores resorts en islas privadas en {s}",
+"fa": "بهترین استراحتگاه‌های جزیرهٔ خصوصی در {s}",
+"fr": "Les meilleurs resorts sur île privée : {s}",
+"id": "Resor pulau pribadi terbaik di {s}",
+"it": "I migliori resort su isole private in {s}",
+"ja": "{s}のベストプライベートアイランドリゾート",
+"ko": "{s} 최고의 프라이빗 아일랜드 리조트",
+"pt-BR": "Os melhores resorts em ilhas particulares em {s}",
+"zh-Hans": "{s}最佳私人岛屿度假村"
+},
+"Best private island resorts in {s} (2026)": {
+"ar": "أفضل منتجعات الجزر الخاصة في {s} (2026)",
+"de": "Die besten Privatinsel-Resorts in {s} (2026)",
+"es": "Los mejores resorts en islas privadas en {s} (2026)",
+"fa": "بهترین استراحتگاه‌های جزیرهٔ خصوصی در {s} (2026)",
+"fr": "Les meilleurs resorts sur île privée : {s} (2026)",
+"id": "Resor pulau pribadi terbaik di {s} (2026)",
+"it": "I migliori resort su isole private in {s} (2026)",
+"ja": "{s}のベストプライベートアイランドリゾート (2026)",
+"ko": "{s} 최고의 프라이빗 아일랜드 리조트 (2026)",
+"pt-BR": "Os melhores resorts em ilhas particulares em {s} (2026)",
+"zh-Hans": "{s}最佳私人岛屿度假村 (2026)"
+},
+"Best ryokans & onsen stays in {s}": {
+"ar": "أفضل فنادق الريوكان والينابيع الحارة في {s}",
+"de": "Die besten Ryokans & Onsen-Unterkünfte in {s}",
+"es": "Los mejores ryokans y estancias con onsen en {s}",
+"fa": "بهترین ریوکان‌ها و اقامتگاه‌های آب‌گرم در {s}",
+"fr": "Les meilleurs ryokans et séjours onsen : {s}",
+"id": "Ryokan & penginapan onsen terbaik di {s}",
+"it": "I migliori ryokan e soggiorni con onsen in {s}",
+"ja": "{s}のベスト旅館・温泉宿",
+"ko": "{s} 최고의 료칸 & 온천 숙소",
+"pt-BR": "Os melhores ryokans e estadias com onsen em {s}",
+"zh-Hans": "{s}最佳日式旅馆与温泉住宿"
+},
+"Best ryokans & onsen stays in {s} (2026)": {
+"ar": "أفضل فنادق الريوكان والينابيع الحارة في {s} (2026)",
+"de": "Die besten Ryokans & Onsen-Unterkünfte in {s} (2026)",
+"es": "Los mejores ryokans y estancias con onsen en {s} (2026)",
+"fa": "بهترین ریوکان‌ها و اقامتگاه‌های آب‌گرم در {s} (2026)",
+"fr": "Les meilleurs ryokans et séjours onsen : {s} (2026)",
+"id": "Ryokan & penginapan onsen terbaik di {s} (2026)",
+"it": "I migliori ryokan e soggiorni con onsen in {s} (2026)",
+"ja": "{s}のベスト旅館・温泉宿 (2026)",
+"ko": "{s} 최고의 료칸 & 온천 숙소 (2026)",
+"pt-BR": "Os melhores ryokans e estadias com onsen em {s} (2026)",
+"zh-Hans": "{s}最佳日式旅馆与温泉住宿 (2026)"
+},
+"Best safari lodges & camps in {s}": {
+"ar": "أفضل نُزل ومخيمات السفاري في {s}",
+"de": "Die besten Safari-Lodges & Camps in {s}",
+"es": "Los mejores lodges y campamentos de safari en {s}",
+"fa": "بهترین اقامتگاه‌ها و کمپ‌های سافاری در {s}",
+"fr": "Les meilleurs lodges et camps de safari : {s}",
+"id": "Lodge & kamp safari terbaik di {s}",
+"it": "I migliori lodge e campi safari in {s}",
+"ja": "{s}のベストサファリロッジ＆キャンプ",
+"ko": "{s} 최고의 사파리 롯지 & 캠프",
+"pt-BR": "Os melhores lodges e acampamentos de safári em {s}",
+"zh-Hans": "{s}最佳野生动物营地与小屋"
+},
+"Best safari lodges & camps in {s} (2026)": {
+"ar": "أفضل نُزل ومخيمات السفاري في {s} (2026)",
+"de": "Die besten Safari-Lodges & Camps in {s} (2026)",
+"es": "Los mejores lodges y campamentos de safari en {s} (2026)",
+"fa": "بهترین اقامتگاه‌ها و کمپ‌های سافاری در {s} (2026)",
+"fr": "Les meilleurs lodges et camps de safari : {s} (2026)",
+"id": "Lodge & kamp safari terbaik di {s} (2026)",
+"it": "I migliori lodge e campi safari in {s} (2026)",
+"ja": "{s}のベストサファリロッジ＆キャンプ (2026)",
+"ko": "{s} 최고의 사파리 롯지 & 캠프 (2026)",
+"pt-BR": "Os melhores lodges e acampamentos de safári em {s} (2026)",
+"zh-Hans": "{s}最佳野生动物营地与小屋 (2026)"
+},
+"Best ski hotels in {s}": {
+"ar": "أفضل فنادق التزلج في {s}",
+"de": "Die besten Skihotels in {s}",
+"es": "Los mejores hoteles de esquí en {s}",
+"fa": "بهترین هتل‌های اسکی در {s}",
+"fr": "Les meilleurs hôtels au ski : {s}",
+"id": "Hotel ski terbaik di {s}",
+"it": "I migliori hotel sulla neve in {s}",
+"ja": "{s}のベストスキーホテル",
+"ko": "{s} 최고의 스키 호텔",
+"pt-BR": "Os melhores hotéis de esqui em {s}",
+"zh-Hans": "{s}最佳滑雪酒店"
+},
+"Best ski hotels in {s} (2026)": {
+"ar": "أفضل فنادق التزلج في {s} (2026)",
+"de": "Die besten Skihotels in {s} (2026)",
+"es": "Los mejores hoteles de esquí en {s} (2026)",
+"fa": "بهترین هتل‌های اسکی در {s} (2026)",
+"fr": "Les meilleurs hôtels au ski : {s} (2026)",
+"id": "Hotel ski terbaik di {s} (2026)",
+"it": "I migliori hotel sulla neve in {s} (2026)",
+"ja": "{s}のベストスキーホテル (2026)",
+"ko": "{s} 최고의 스키 호텔 (2026)",
+"pt-BR": "Os melhores hotéis de esqui em {s} (2026)",
+"zh-Hans": "{s}最佳滑雪酒店 (2026)"
+},
 "Best: {s}": {
 "ar": "أفضل وقت: {s}",
 "de": "Beste Zeit: {s}",
@@ -913,6 +1277,45 @@
 "ko": "추천 시기: {s}",
 "pt-BR": "Melhor época: {s}",
 "zh-Hans": "最佳时间:{s}"
+},
+"Both hotels have a StayOdds score of {0}%. Choose on location, style and price.": {
+"ar": "لكلا الفندقين تقييم StayOdds قدره {0}%. اختر حسب الموقع والطابع والسعر.",
+"de": "Beide Hotels haben einen StayOdds-Score von {0} %. Entscheide nach Lage, Stil und Preis.",
+"es": "Ambos hoteles tienen una puntuación StayOdds del {0}%. Elige por ubicación, estilo y precio.",
+"fa": "هر دو هتل امتیاز StayOdds {0}% دارند. بر اساس موقعیت، سبک و قیمت انتخاب کنید.",
+"fr": "Les deux hôtels ont un score StayOdds de {0} %. Choisissez selon l'emplacement, le style et le prix.",
+"id": "Kedua hotel punya skor StayOdds {0}%. Pilih berdasarkan lokasi, gaya, dan harga.",
+"it": "Entrambi gli hotel hanno un punteggio StayOdds del {0}%. Scegli in base a posizione, stile e prezzo.",
+"ja": "どちらもStayOddsスコアは{0}%。立地、雰囲気、料金で選びましょう。",
+"ko": "두 호텔 모두 StayOdds 점수 {0}%입니다. 위치, 스타일, 가격으로 고르세요.",
+"pt-BR": "Os dois hotéis têm nota StayOdds de {0}%. Escolha pela localização, estilo e preço.",
+"zh-Hans": "两家酒店的 StayOdds 评分都是 {0}%，可按位置、风格和价格选择。"
+},
+"Both score {0}/100 with guests ({1} and {2} reviews).": {
+"ar": "كلاهما يحصل على {0}/100 من النزلاء ({1} و{2} مراجعة).",
+"de": "Beide erreichen bei Gästen {0}/100 ({1} und {2} Bewertungen).",
+"es": "Ambos tienen {0}/100 con los huéspedes ({1} y {2} reseñas).",
+"fa": "هر دو {0}/100 از مهمانان گرفته‌اند ({1} و {2} نقد).",
+"fr": "Tous deux obtiennent {0}/100 auprès des clients ({1} et {2} avis).",
+"id": "Keduanya mendapat {0}/100 dari tamu ({1} dan {2} ulasan).",
+"it": "Entrambi hanno {0}/100 dagli ospiti ({1} e {2} recensioni).",
+"ja": "ゲスト評価はどちらも{0}/100（{1}件と{2}件）。",
+"ko": "두 곳 모두 투숙객 평점 {0}/100입니다(리뷰 {1}개, {2}개).",
+"pt-BR": "Os dois têm {0}/100 dos hóspedes ({1} e {2} avaliações).",
+"zh-Hans": "两家住客评分均为 {0}/100（{1} 和 {2} 条点评）。"
+},
+"Brand": {
+"ar": "العلامة",
+"de": "Marke",
+"es": "Marca",
+"fa": "برند",
+"fr": "Marque",
+"id": "Merek",
+"it": "Marchio",
+"ja": "ブランド",
+"ko": "브랜드",
+"pt-BR": "Marca",
+"zh-Hans": "品牌"
 },
 "Breakfast Score: {0}/{1}": {
 "ar": "درجة الإفطار: {0}/{1}",
@@ -1070,6 +1473,19 @@
 "pt-BR": "Natal",
 "zh-Hans": "圣诞节"
 },
+"Collections": {
+"ar": "المجموعات",
+"de": "Kollektionen",
+"es": "Colecciones",
+"fa": "مجموعه‌ها",
+"fr": "Collections",
+"id": "Koleksi",
+"it": "Collezioni",
+"ja": "コレクション",
+"ko": "컬렉션",
+"pt-BR": "Coleções",
+"zh-Hans": "精选系列"
+},
 "Compare all {0} verified luxury hotels, explore the interactive world map, or head back to The Uncharted Itinerary.": {
 "ar": "قارن بين جميع الفنادق الفاخرة الموثّقة الـ{0}، أو استكشف خريطة العالم التفاعلية، أو عُد إلى The Uncharted Itinerary.",
 "de": "Vergleiche alle {0} verifizierten Luxushotels, erkunde die interaktive Weltkarte oder kehre zu The Uncharted Itinerary zurück.",
@@ -1109,6 +1525,32 @@
 "pt-BR": "Compare os prêmios da crítica com as notas reais dos hóspedes de {0} hotéis de luxo, além das estadias que filmamos e pagamos do nosso bolso.",
 "zh-Hans": "对比 {0} 家奢华酒店的评论家奖项与真实住客评分,还有我们自费入住并拍摄的体验。"
 },
+"Compare live": {
+"ar": "قارن مباشرة",
+"de": "Live vergleichen",
+"es": "Comparar en vivo",
+"fa": "مقایسهٔ زنده",
+"fr": "Comparer en direct",
+"id": "Bandingkan langsung",
+"it": "Confronta dal vivo",
+"ja": "ライブで比較",
+"ko": "실시간 비교",
+"pt-BR": "Comparar ao vivo",
+"zh-Hans": "实时对比"
+},
+"Consensus": {
+"ar": "الإجماع",
+"de": "Konsens",
+"es": "Consenso",
+"fa": "اجماع",
+"fr": "Consensus",
+"id": "Konsensus",
+"it": "Consenso",
+"ja": "総合評価",
+"ko": "종합 평가",
+"pt-BR": "Consenso",
+"zh-Hans": "综合评价"
+},
 "Critic score against guest score": {
 "ar": "تقييم النقاد مقابل تقييم النزلاء",
 "de": "Kritikerwertung im Vergleich zur Gästebewertung",
@@ -1121,6 +1563,19 @@
 "ko": "평론가 점수 대 투숙객 점수",
 "pt-BR": "Nota da crítica vs. nota dos hóspedes",
 "zh-Hans": "评论家评分与住客评分对比"
+},
+"Critics": {
+"ar": "النقاد",
+"de": "Kritiker",
+"es": "Crítica",
+"fa": "منتقدان",
+"fr": "Critiques",
+"id": "Kritikus",
+"it": "Critica",
+"ja": "評論家",
+"ko": "평론가",
+"pt-BR": "Crítica",
+"zh-Hans": "评论家"
 },
 "Critics +{0} pts": {
 "ar": "النقاد +{0} نقطة",
@@ -1147,6 +1602,19 @@
 "ko": "평론가 / 기타 리뷰",
 "pt-BR": "Crítica / outras avaliações",
 "zh-Hans": "评论家 / 其他评价"
+},
+"Critics score it higher ({0}/100)": {
+"ar": "النقاد يقيّمونه أعلى ({0}/100)",
+"de": "Kritiker bewerten es besser ({0}/100)",
+"es": "La crítica lo puntúa mejor ({0}/100)",
+"fa": "منتقدان امتیاز بالاتری داده‌اند ({0}/100)",
+"fr": "Mieux noté par la critique ({0}/100)",
+"id": "Kritikus menilainya lebih tinggi ({0}/100)",
+"it": "La critica lo valuta meglio ({0}/100)",
+"ja": "評論家の評価が高い（{0}/100）",
+"ko": "평론가 점수가 더 높음 ({0}/100)",
+"pt-BR": "A crítica dá nota maior ({0}/100)",
+"zh-Hans": "评论家评分更高（{0}/100）"
 },
 "Critics {0}": {
 "ar": "النقاد {0}",
@@ -1199,6 +1667,19 @@
 "ko": "다이닝 {0}/{1}",
 "pt-BR": "Gastronomia {0}/{1}",
 "zh-Hans": "餐饮 {0}/{1}"
+},
+"Each list is ranked by StayOdds score and updates as hotels are added.": {
+"ar": "كل قائمة مرتبة حسب تقييم StayOdds وتتحدث مع إضافة الفنادق.",
+"de": "Jede Liste ist nach StayOdds-Score sortiert und wird aktualisiert, wenn Hotels dazukommen.",
+"es": "Cada lista se ordena por puntuación StayOdds y se actualiza al añadir hoteles.",
+"fa": "هر فهرست به ترتیب امتیاز StayOdds است و با افزوده شدن هتل‌ها به‌روز می‌شود.",
+"fr": "Chaque liste est classée par score StayOdds et se met à jour quand des hôtels sont ajoutés.",
+"id": "Setiap daftar diurutkan menurut skor StayOdds dan diperbarui saat hotel ditambahkan.",
+"it": "Ogni lista è ordinata per punteggio StayOdds e si aggiorna quando si aggiungono hotel.",
+"ja": "各リストはStayOddsスコア順で、ホテルが追加されると更新されます。",
+"ko": "각 목록은 StayOdds 점수순이며 호텔이 추가되면 업데이트됩니다.",
+"pt-BR": "Cada lista é ordenada pela nota StayOdds e é atualizada quando hotéis são adicionados.",
+"zh-Hans": "每份榜单按 StayOdds 评分排序，并随新增酒店更新。"
 },
 "Easter": {
 "ar": "عيد الفصح",
@@ -1616,6 +2097,19 @@
 "pt-BR": "Os hóspedes dão nota maior",
 "zh-Hans": "住客评分更高"
 },
+"Guests rate it higher ({0}/100)": {
+"ar": "النزلاء يقيّمونه أعلى ({0}/100)",
+"de": "Gäste bewerten es besser ({0}/100)",
+"es": "Los huéspedes lo puntúan mejor ({0}/100)",
+"fa": "مهمانان امتیاز بالاتری داده‌اند ({0}/100)",
+"fr": "Mieux noté par les clients ({0}/100)",
+"id": "Tamu menilainya lebih tinggi ({0}/100)",
+"it": "Gli ospiti lo valutano meglio ({0}/100)",
+"ja": "ゲスト評価が高い（{0}/100）",
+"ko": "투숙객 평점이 더 높음 ({0}/100)",
+"pt-BR": "Os hóspedes dão nota maior ({0}/100)",
+"zh-Hans": "住客评分更高（{0}/100）"
+},
 "Guests rate it highest: {0}/{1} from {2} reviews, against {3}/{4} for {s}.": {
 "ar": "النزلاء يمنحونه أعلى تقييم: {0}/{1} من {2} مراجعة، مقابل {3}/{4} لـ{s}.",
 "de": "Gäste bewerten es am besten: {0}/{1} aus {2} Bewertungen, gegenüber {3}/{4} für {s}.",
@@ -1654,6 +2148,19 @@
 "ko": "투숙객 평가: 리뷰 {2}개 기준 {0}/{1}.",
 "pt-BR": "Os hóspedes dão {0}/{1} em {2} avaliações.",
 "zh-Hans": "住客评分：{2} 条点评 {0}/{1}。"
+},
+"Guests rate {s} {0}/100 from {1} reviews and {s} {2}/100 from {3}.": {
+"ar": "يقيّم النزلاء {s} بـ{0}/100 من {1} مراجعة و{s} بـ{2}/100 من {3}.",
+"de": "Gäste bewerten {s} mit {0}/100 aus {1} Bewertungen und {s} mit {2}/100 aus {3}.",
+"es": "Los huéspedes dan a {s} un {0}/100 en {1} reseñas y a {s} un {2}/100 en {3}.",
+"fa": "مهمانان به {s} امتیاز {0}/100 از {1} نقد و به {s} امتیاز {2}/100 از {3} نقد داده‌اند.",
+"fr": "Les clients donnent {0}/100 à {s} sur {1} avis et {2}/100 à {s} sur {3}.",
+"id": "Tamu memberi {s} nilai {0}/100 dari {1} ulasan dan {s} {2}/100 dari {3}.",
+"it": "Gli ospiti danno a {s} {0}/100 su {1} recensioni e a {s} {2}/100 su {3}.",
+"ja": "ゲスト評価は{s}が{0}/100（{1}件）、{s}が{2}/100（{3}件）。",
+"ko": "투숙객 평점은 {s} {0}/100(리뷰 {1}개), {s} {2}/100(리뷰 {3}개)입니다.",
+"pt-BR": "Os hóspedes dão a {s} {0}/100 em {1} avaliações e a {s} {2}/100 em {3}.",
+"zh-Hans": "住客给 {s} 打 {0}/100（{1} 条点评），给 {s} 打 {2}/100（{3} 条）。"
 },
 "Guests {0}": {
 "ar": "الضيوف {0}",
@@ -1720,6 +2227,45 @@
 "pt-BR": "Academia: grátis ({0} relato de hóspede, {s} {1}). Fonte",
 "zh-Hans": "健身房:免费({0} 条住客反馈,{1} 年{s})。来源"
 },
+"Head-to-head": {
+"ar": "مواجهة مباشرة",
+"de": "Direktvergleich",
+"es": "Cara a cara",
+"fa": "رودررو",
+"fr": "Face-à-face",
+"id": "Adu langsung",
+"it": "Testa a testa",
+"ja": "直接対決",
+"ko": "맞대결",
+"pt-BR": "Frente a frente",
+"zh-Hans": "正面对比"
+},
+"Higher StayOdds score": {
+"ar": "تقييم StayOdds أعلى",
+"de": "Höherer StayOdds-Score",
+"es": "Mayor puntuación StayOdds",
+"fa": "امتیاز StayOdds بالاتر",
+"fr": "Meilleur score StayOdds",
+"id": "Skor StayOdds lebih tinggi",
+"it": "Punteggio StayOdds più alto",
+"ja": "StayOddsスコアが高い",
+"ko": "StayOdds 점수가 더 높음",
+"pt-BR": "Nota StayOdds maior",
+"zh-Hans": "StayOdds 评分更高"
+},
+"Higher Tripadvisor rating ({0}/5)": {
+"ar": "تقييم Tripadvisor أعلى ({0}/5)",
+"de": "Bessere Tripadvisor-Bewertung ({0}/5)",
+"es": "Mejor nota en Tripadvisor ({0}/5)",
+"fa": "امتیاز Tripadvisor بالاتر ({0}/5)",
+"fr": "Meilleure note Tripadvisor ({0}/5)",
+"id": "Rating Tripadvisor lebih tinggi ({0}/5)",
+"it": "Voto Tripadvisor più alto ({0}/5)",
+"ja": "Tripadvisor評価が高い（{0}/5）",
+"ko": "Tripadvisor 평점이 더 높음 ({0}/5)",
+"pt-BR": "Nota maior no Tripadvisor ({0}/5)",
+"zh-Hans": "Tripadvisor 评分更高（{0}/5）"
+},
 "Highest StayOdds score": {
 "ar": "أعلى تقييم StayOdds",
 "de": "Höchster StayOdds-Score",
@@ -1745,6 +2291,19 @@
 "ko": "호텔",
 "pt-BR": "Hotel",
 "zh-Hans": "酒店"
+},
+"Hotel matchups": {
+"ar": "مقارنات الفنادق",
+"de": "Hotel-Duelle",
+"es": "Duelos de hoteles",
+"fa": "مقایسهٔ هتل‌ها",
+"fr": "Duels d'hôtels",
+"id": "Adu hotel",
+"it": "Sfide tra hotel",
+"ja": "ホテル対決",
+"ko": "호텔 맞대결",
+"pt-BR": "Duelos de hotéis",
+"zh-Hans": "酒店对决"
 },
 "Hotel {0} open photo {1}": {
 "ar": "فندق {0}، افتح الصورة {1}",
@@ -1798,6 +2357,32 @@
 "pt-BR": "Hotéis com nota {0} ou mais dos hóspedes ({1}+ avaliações), do mais barato ao mais caro. Cada preço foi verificado para {2} noites e {3} adultos em três datas, cerca de {4}, {5} e {6} meses à frente; mostramos o preço mediano por noite, e só para hotéis cujo anúncio de reserva confirmamos ser o mesmo hotel. Os preços mudam, então confira suas datas.",
 "zh-Hans": "住客评分 {0} 分及以上（{1}+ 条点评）的酒店，按价格从低到高排列。每个价格都按 {2} 晚、{3} 位成人，在约 {4}、{5} 和 {6} 个月后的三个日期查询；我们显示每晚的中间价，且只列出已确认预订页面为同一家酒店的价格。价格会变动，请以您自己的日期为准。"
 },
+"How StayOdds scores hotels": {
+"ar": "كيف يقيّم StayOdds الفنادق",
+"de": "So bewertet StayOdds Hotels",
+"es": "Cómo puntúa StayOdds los hoteles",
+"fa": "StayOdds چگونه به هتل‌ها امتیاز می‌دهد",
+"fr": "Comment StayOdds note les hôtels",
+"id": "Cara StayOdds menilai hotel",
+"it": "Come StayOdds valuta gli hotel",
+"ja": "StayOddsのスコアの付け方",
+"ko": "StayOdds의 호텔 평가 방법",
+"pt-BR": "Como o StayOdds avalia hotéis",
+"zh-Hans": "StayOdds 如何为酒店评分"
+},
+"Independent": {
+"ar": "مستقل",
+"de": "Unabhängig",
+"es": "Independiente",
+"fa": "مستقل",
+"fr": "Indépendant",
+"id": "Independen",
+"it": "Indipendente",
+"ja": "独立系",
+"ko": "독립 호텔",
+"pt-BR": "Independente",
+"zh-Hans": "独立酒店"
+},
 "Insights by brand": {
 "ar": "رؤى حسب العلامة",
 "de": "Einblicke nach Marke",
@@ -1823,6 +2408,19 @@
 "ko": "Stay Odds가 유용한가요?",
 "pt-BR": "O Stay Odds é útil?",
 "zh-Hans": "Stay Odds 对你有帮助吗?"
+},
+"It's a tie": {
+"ar": "تعادل",
+"de": "Unentschieden",
+"es": "Empate",
+"fa": "مساوی",
+"fr": "Égalité",
+"id": "Seri",
+"it": "Pareggio",
+"ja": "引き分け",
+"ko": "무승부",
+"pt-BR": "Empate",
+"zh-Hans": "平分秋色"
 },
 "It-Factor {0}/{1}": {
 "ar": "التميّز {0}/{1}",
@@ -1924,6 +2522,19 @@
 "ko": "LaListe {1} 톱 {0}: {2}/{3} +{4}",
 "zh-Hans": "LaListe {1} 年前 {0} 名：{2}/{3} +{4}"
 },
+"Level or behind on every measure": {
+"ar": "متعادل أو متأخر في كل المقاييس",
+"de": "In jedem Punkt gleichauf oder dahinter",
+"es": "Igual o por detrás en todos los aspectos",
+"fa": "در همهٔ معیارها برابر یا عقب‌تر",
+"fr": "À égalité ou derrière sur tous les critères",
+"id": "Setara atau tertinggal di semua ukuran",
+"it": "Pari o dietro su ogni voce",
+"ja": "すべての項目で同等か下回る",
+"ko": "모든 항목에서 같거나 뒤처짐",
+"pt-BR": "Empatado ou atrás em todos os quesitos",
+"zh-Hans": "各项持平或落后"
+},
 "Live Trip Total": {
 "ar": "إجمالي الرحلة المباشر",
 "de": "Reise gesamt (live)",
@@ -1962,6 +2573,32 @@
 "ko": "지도에서 보기",
 "pt-BR": "Ver no mapa",
 "zh-Hans": "在地图上定位"
+},
+"Location": {
+"ar": "الموقع",
+"de": "Lage",
+"es": "Ubicación",
+"fa": "موقعیت",
+"fr": "Emplacement",
+"id": "Lokasi",
+"it": "Posizione",
+"ja": "立地",
+"ko": "위치",
+"pt-BR": "Localização",
+"zh-Hans": "位置"
+},
+"Lower starting price": {
+"ar": "سعر بداية أقل",
+"de": "Niedrigerer Einstiegspreis",
+"es": "Precio de partida más bajo",
+"fa": "قیمت شروع پایین‌تر",
+"fr": "Prix de départ plus bas",
+"id": "Harga mulai lebih rendah",
+"it": "Prezzo di partenza più basso",
+"ja": "最低料金が安い",
+"ko": "시작 가격이 더 낮음",
+"pt-BR": "Preço inicial menor",
+"zh-Hans": "起价更低"
 },
 "Luxury Brand": {
 "ar": "العلامة الفاخرة",
@@ -2015,6 +2652,19 @@
 "pt-BR": "Falta um hotel?",
 "zh-Hans": "缺少酒店?"
 },
+"More awards ({0})": {
+"ar": "جوائز أكثر ({0})",
+"de": "Mehr Auszeichnungen ({0})",
+"es": "Más premios ({0})",
+"fa": "جوایز بیشتر ({0})",
+"fr": "Plus de distinctions ({0})",
+"id": "Lebih banyak penghargaan ({0})",
+"it": "Più premi ({0})",
+"ja": "受賞数が多い（{0}）",
+"ko": "수상 경력이 더 많음 ({0})",
+"pt-BR": "Mais prêmios ({0})",
+"zh-Hans": "奖项更多（{0} 项）"
+},
 "More details & sources": {
 "ar": "مزيد من التفاصيل والمصادر",
 "de": "Mehr Details & Quellen",
@@ -2027,6 +2677,32 @@
 "ko": "자세한 내용 및 출처",
 "pt-BR": "Mais detalhes e fontes",
 "zh-Hans": "更多详情与来源"
+},
+"More guest reviews ({0})": {
+"ar": "مراجعات نزلاء أكثر ({0})",
+"de": "Mehr Gästebewertungen ({0})",
+"es": "Más reseñas de huéspedes ({0})",
+"fa": "نقدهای بیشتر مهمانان ({0})",
+"fr": "Plus d'avis clients ({0})",
+"id": "Lebih banyak ulasan tamu ({0})",
+"it": "Più recensioni degli ospiti ({0})",
+"ja": "ゲストレビューが多い（{0}件）",
+"ko": "투숙객 리뷰가 더 많음 ({0}개)",
+"pt-BR": "Mais avaliações de hóspedes ({0})",
+"zh-Hans": "住客点评更多（{0} 条）"
+},
+"More {s} matchups": {
+"ar": "مقارنات أخرى في {s}",
+"de": "Weitere Duelle in {s}",
+"es": "Más duelos en {s}",
+"fa": "مقایسه‌های بیشتر در {s}",
+"fr": "Autres duels à {s}",
+"id": "Adu hotel lain di {s}",
+"it": "Altre sfide a {s}",
+"ja": "{s}のほかの対決",
+"ko": "{s}의 다른 맞대결",
+"pt-BR": "Mais duelos em {s}",
+"zh-Hans": "更多{s}酒店对决"
 },
 "My First-Hand Stays ({0})": {
 "ar": "إقاماتي بتجربة مباشرة ({0})",
@@ -2288,6 +2964,19 @@
 "pt-BR": "Duelos populares entre rivais em {s}",
 "zh-Hans": "{s}热门对手正面比较"
 },
+"Price": {
+"ar": "السعر",
+"de": "Preis",
+"es": "Precio",
+"fa": "قیمت",
+"fr": "Prix",
+"id": "Harga",
+"it": "Prezzo",
+"ja": "料金",
+"ko": "가격",
+"pt-BR": "Preço",
+"zh-Hans": "价格"
+},
 "Published critic score (out of {0})": {
 "ar": "تقييم النقاد المنشور (من {0})",
 "de": "Veröffentlichte Kritikerwertung (von {0})",
@@ -2300,6 +2989,32 @@
 "ko": "공개된 평론가 점수 ({0}점 만점)",
 "pt-BR": "Nota publicada da crítica (de {0})",
 "zh-Hans": "公开评论家评分(满分 {0})"
+},
+"Published critics give {0}/100 and {1}/100.": {
+"ar": "يمنح النقاد {0}/100 و{1}/100.",
+"de": "Veröffentlichte Kritiken geben {0}/100 und {1}/100.",
+"es": "La crítica publicada da {0}/100 y {1}/100.",
+"fa": "منتقدان {0}/100 و {1}/100 داده‌اند.",
+"fr": "Les critiques publiées donnent {0}/100 et {1}/100.",
+"id": "Kritikus memberi {0}/100 dan {1}/100.",
+"it": "La critica pubblicata dà {0}/100 e {1}/100.",
+"ja": "評論家の評価は{0}/100と{1}/100。",
+"ko": "평론가 점수는 {0}/100과 {1}/100입니다.",
+"pt-BR": "A crítica publicada dá {0}/100 e {1}/100.",
+"zh-Hans": "评论家分别给出 {0}/100 和 {1}/100。"
+},
+"Questions": {
+"ar": "أسئلة",
+"de": "Fragen",
+"es": "Preguntas",
+"fa": "پرسش‌ها",
+"fr": "Questions",
+"id": "Pertanyaan",
+"it": "Domande",
+"ja": "よくある質問",
+"ko": "자주 묻는 질문",
+"pt-BR": "Perguntas",
+"zh-Hans": "常见问题"
 },
 "Quick Feedback": {
 "ar": "ملاحظات سريعة",
@@ -2404,6 +3119,19 @@
 "ko": "후보 목록에 저장",
 "pt-BR": "Salvar na lista",
 "zh-Hans": "保存到候选清单"
+},
+"Score basis": {
+"ar": "أساس التقييم",
+"de": "Score-Grundlage",
+"es": "Base de la puntuación",
+"fa": "مبنای امتیاز",
+"fr": "Base du score",
+"id": "Dasar skor",
+"it": "Base del punteggio",
+"ja": "スコアの内訳",
+"ko": "점수 기준",
+"pt-BR": "Base da nota",
+"zh-Hans": "评分依据"
 },
 "Search brands": {
 "ar": "البحث عن العلامات",
@@ -2639,6 +3367,32 @@
 "pt-BR": "O StayOdds compara {0} hotéis e resorts de luxo pelo mundo colocando o prestígio oficial da crítica (Chaves MICHELIN, Forbes Five-Star, World’s {1} Best e La Liste) lado a lado com avaliações verificadas de hóspedes e nossas próprias estadias, pagas por nós e filmadas para o The Uncharted Itinerary.",
 "zh-Hans": "StayOdds 将官方评论家声誉(米其林钥匙、福布斯五星、World’s {1} Best 和 La Liste)与经过核实的住客评分,以及我们为 The Uncharted Itinerary 自费入住并拍摄的亲身体验放在一起,比较全球 {0} 家奢华酒店和度假村。"
 },
+"StayOdds score {0}% against {1}% for {s}.": {
+"ar": "تقييم StayOdds {0}% مقابل {1}% لـ{s}.",
+"de": "StayOdds-Score {0} % gegenüber {1} % für {s}.",
+"es": "Puntuación StayOdds del {0}% frente al {1}% de {s}.",
+"fa": "امتیاز StayOdds {0}% در برابر {1}% برای {s}.",
+"fr": "Score StayOdds de {0} % contre {1} % pour {s}.",
+"id": "Skor StayOdds {0}% dibanding {1}% untuk {s}.",
+"it": "Punteggio StayOdds del {0}% contro il {1}% di {s}.",
+"ja": "StayOddsスコアは{0}%、{s}は{1}%。",
+"ko": "StayOdds 점수 {0}%, {s}은(는) {1}%.",
+"pt-BR": "Nota StayOdds de {0}% contra {1}% de {s}.",
+"zh-Hans": "StayOdds 评分 {0}%，{s} 为 {1}%。"
+},
+"StayOdds score: 70% Uncharted Stay + 30% Consensus where we filmed a stay; otherwise verified guest reviews and published critics combined.": {
+"ar": "تقييم StayOdds: 70% إقامة Uncharted + 30% إجماع حيث صوّرنا إقامة، وإلا فهو مزيج من مراجعات النزلاء الموثّقة والنقاد.",
+"de": "StayOdds-Score: 70 % Uncharted Stay + 30 % Konsens, wo wir einen Aufenthalt gefilmt haben; sonst verifizierte Gästebewertungen und veröffentlichte Kritiken zusammen.",
+"es": "Puntuación StayOdds: 70% Uncharted Stay + 30% consenso donde grabamos una estancia; si no, reseñas verificadas y crítica publicada combinadas.",
+"fa": "امتیاز StayOdds: ۷۰٪ اقامت Uncharted + ۳۰٪ اجماع، در جاهایی که اقامت را فیلم گرفته‌ایم؛ در غیر این صورت ترکیب نقدهای تأییدشدهٔ مهمانان و منتقدان.",
+"fr": "Score StayOdds : 70 % Uncharted Stay + 30 % consensus quand nous avons filmé un séjour ; sinon, avis clients vérifiés et critiques publiées combinés.",
+"id": "Skor StayOdds: 70% Uncharted Stay + 30% konsensus jika kami merekam masa inap; selain itu gabungan ulasan tamu terverifikasi dan kritikus.",
+"it": "Punteggio StayOdds: 70% Uncharted Stay + 30% consenso dove abbiamo filmato un soggiorno; altrimenti recensioni verificate e critica pubblicata insieme.",
+"ja": "StayOddsスコア：撮影した滞在がある場合はUncharted Stay 70%＋総合評価30%。それ以外は認証済みゲストのレビューと評論家の評価を合算。",
+"ko": "StayOdds 점수: 저희가 숙박을 촬영한 곳은 Uncharted Stay 70% + 종합 평가 30%, 그 외에는 인증된 투숙객 리뷰와 평론가 점수를 합산합니다.",
+"pt-BR": "Nota StayOdds: 70% Uncharted Stay + 30% consenso onde filmamos uma estadia; caso contrário, avaliações verificadas e crítica publicada combinadas.",
+"zh-Hans": "StayOdds 评分：有我们拍摄的入住时为 70% Uncharted Stay + 30% 综合评价；否则综合认证住客点评与评论家评分。"
+},
 "Submit Feedback": {
 "ar": "إرسال الملاحظات",
 "de": "Feedback senden",
@@ -2755,6 +3509,32 @@
 "ko": "세계 최고의 호텔 {0} ({1})",
 "pt-BR": "Os {0} melhores hotéis do mundo {1}",
 "zh-Hans": "{1} 全球 {0} 佳酒店"
+},
+"The best hotels, by place and by what you want": {
+"ar": "أفضل الفنادق حسب المكان وما تبحث عنه",
+"de": "Die besten Hotels, nach Ort und nach Wunsch",
+"es": "Los mejores hoteles, por lugar y por lo que buscas",
+"fa": "بهترین هتل‌ها، بر اساس مکان و آنچه می‌خواهید",
+"fr": "Les meilleurs hôtels, par lieu et par envie",
+"id": "Hotel terbaik menurut tempat dan keinginan Anda",
+"it": "I migliori hotel, per luogo e per quello che cerchi",
+"ja": "場所と目的で選ぶベストホテル",
+"ko": "장소와 원하는 스타일로 고르는 베스트 호텔",
+"pt-BR": "Os melhores hotéis, por lugar e pelo que você procura",
+"zh-Hans": "按地点与需求精选的最佳酒店"
+},
+"They are level on StayOdds score ({0}%), so location, style and price decide it.": {
+"ar": "هما متعادلان في تقييم StayOdds ({0}%)، لذا يحسم الأمر الموقع والطابع والسعر.",
+"de": "Beim StayOdds-Score liegen sie gleichauf ({0} %), also entscheiden Lage, Stil und Preis.",
+"es": "Empatan en puntuación StayOdds ({0}%), así que deciden la ubicación, el estilo y el precio.",
+"fa": "در امتیاز StayOdds برابرند ({0}%)، پس موقعیت، سبک و قیمت تعیین‌کننده است.",
+"fr": "Ils sont à égalité au score StayOdds ({0} %) : l'emplacement, le style et le prix feront la différence.",
+"id": "Skor StayOdds-nya setara ({0}%), jadi lokasi, gaya, dan harga yang menentukan.",
+"it": "Sono pari nel punteggio StayOdds ({0}%), quindi decidono posizione, stile e prezzo.",
+"ja": "StayOddsスコアは同じ（{0}%）なので、立地・雰囲気・料金で決まります。",
+"ko": "StayOdds 점수는 같아서({0}%) 위치, 스타일, 가격이 결정합니다.",
+"pt-BR": "Estão empatados na nota StayOdds ({0}%), então localização, estilo e preço decidem.",
+"zh-Hans": "两者 StayOdds 评分相同（{0}%），取决于位置、风格和价格。"
 },
 "Tight agreement (+{0} pts)": {
 "ar": "توافق كبير (+{0} نقطة)",
@@ -3066,6 +3846,19 @@
 "pt-BR": "Avaliação verificada de hóspede com reserva",
 "zh-Hans": "已验证预订的住客评价"
 },
+"Verified guests": {
+"ar": "نزلاء موثّقون",
+"de": "Verifizierte Gäste",
+"es": "Huéspedes verificados",
+"fa": "مهمانان تأییدشده",
+"fr": "Clients vérifiés",
+"id": "Tamu terverifikasi",
+"it": "Ospiti verificati",
+"ja": "認証済みゲスト",
+"ko": "인증된 투숙객",
+"pt-BR": "Hóspedes verificados",
+"zh-Hans": "认证住客"
+},
 "Video Reviews ({0})": {
 "ar": "مراجعات فيديو ({0})",
 "de": "Videobewertungen ({0})",
@@ -3100,6 +3893,19 @@
 "ja": "Walker Hotel Index：{0}/{1}（雰囲気 {2}/{3}、客室 {4}/{5}、食事 {6}/{7}、サービス {8}/{9}、特別感 {10}/{11}）。",
 "ko": "Walker Hotel Index: {0}/{1} (분위기 {2}/{3}, 객실 {4}/{5}, 다이닝 {6}/{7}, 서비스 {8}/{9}, 특별함 {10}/{11}).",
 "zh-Hans": "Walker Hotel Index：{0}/{1}（氛围 {2}/{3}、客房 {4}/{5}、餐饮 {6}/{7}、服务 {8}/{9}、独特魅力 {10}/{11}）。"
+},
+"We filmed a full stay here": {
+"ar": "صوّرنا إقامة كاملة هنا",
+"de": "Wir haben hier einen ganzen Aufenthalt gefilmt",
+"es": "Grabamos una estancia completa aquí",
+"fa": "یک اقامت کامل را اینجا فیلم گرفتیم",
+"fr": "Nous y avons filmé un séjour complet",
+"id": "Kami merekam satu masa inap penuh di sini",
+"it": "Abbiamo filmato un soggiorno completo qui",
+"ja": "私たちが滞在を全編撮影",
+"ko": "저희가 숙박 전체를 촬영했어요",
+"pt-BR": "Filmamos uma estadia completa aqui",
+"zh-Hans": "我们在这里拍摄了完整入住"
 },
 "We haven't stayed yet.": {
 "ar": "لم نقم بالإقامة فيه بعد.",
@@ -3139,6 +3945,84 @@
 "ko": "부족하거나 헷갈리거나 더 좋아질 수 있는 점은 무엇인가요?",
 "pt-BR": "O que está faltando, confuso ou poderia ser melhor?",
 "zh-Hans": "有什么缺失、令人困惑或可以改进的地方?"
+},
+"Where {s} wins": {
+"ar": "أين يتفوق {s}",
+"de": "Wo {s} vorne liegt",
+"es": "Dónde gana {s}",
+"fa": "برتری‌های {s}",
+"fr": "Où {s} l'emporte",
+"id": "Keunggulan {s}",
+"it": "Dove vince {s}",
+"ja": "{s}が勝る点",
+"ko": "{s}이(가) 앞서는 점",
+"pt-BR": "Onde {s} vence",
+"zh-Hans": "{s} 的优势"
+},
+"Which has better guest reviews, {s} or {s}?": {
+"ar": "أيهما يحظى بتقييمات نزلاء أفضل، {s} أم {s}؟",
+"de": "Wer hat die besseren Gästebewertungen, {s} oder {s}?",
+"es": "¿Cuál tiene mejores reseñas de huéspedes, {s} o {s}?",
+"fa": "کدام نقدهای بهتری از مهمانان دارد، {s} یا {s}؟",
+"fr": "Lequel a les meilleurs avis clients, {s} ou {s} ?",
+"id": "Mana yang ulasan tamunya lebih baik, {s} atau {s}?",
+"it": "Quale ha recensioni migliori, {s} o {s}?",
+"ja": "ゲストの評価が高いのは{s}と{s}のどちら？",
+"ko": "{s}와 {s} 중 투숙객 리뷰가 더 좋은 곳은?",
+"pt-BR": "Qual tem avaliações melhores, {s} ou {s}?",
+"zh-Hans": "{s} 和 {s} 哪家住客点评更好？"
+},
+"Which is better, {s} or {s}?": {
+"ar": "أيهما أفضل، {s} أم {s}؟",
+"de": "Was ist besser, {s} oder {s}?",
+"es": "¿Cuál es mejor, {s} o {s}?",
+"fa": "کدام بهتر است، {s} یا {s}؟",
+"fr": "Lequel est le meilleur, {s} ou {s} ?",
+"id": "Mana yang lebih baik, {s} atau {s}?",
+"it": "Quale è meglio, {s} o {s}?",
+"ja": "{s}と{s}、どちらが良い？",
+"ko": "{s}와 {s} 중 어디가 더 나을까요?",
+"pt-BR": "Qual é melhor, {s} ou {s}?",
+"zh-Hans": "{s} 和 {s} 哪家更好？"
+},
+"Which is cheaper, {s} or {s}?": {
+"ar": "أيهما أرخص، {s} أم {s}؟",
+"de": "Was ist günstiger, {s} oder {s}?",
+"es": "¿Cuál es más barato, {s} o {s}?",
+"fa": "کدام ارزان‌تر است، {s} یا {s}؟",
+"fr": "Lequel est le moins cher, {s} ou {s} ?",
+"id": "Mana yang lebih murah, {s} atau {s}?",
+"it": "Quale costa meno, {s} o {s}?",
+"ja": "安いのは{s}と{s}のどちら？",
+"ko": "{s}와 {s} 중 더 저렴한 곳은?",
+"pt-BR": "Qual é mais barato, {s} ou {s}?",
+"zh-Hans": "{s} 和 {s} 哪家更便宜？"
+},
+"Which luxury hotel is better?": {
+"ar": "أي فندق فاخر أفضل؟",
+"de": "Welches Luxushotel ist besser?",
+"es": "¿Qué hotel de lujo es mejor?",
+"fa": "کدام هتل لوکس بهتر است؟",
+"fr": "Quel hôtel de luxe choisir ?",
+"id": "Hotel mewah mana yang lebih baik?",
+"it": "Quale hotel di lusso è migliore?",
+"ja": "どちらの高級ホテルが上？",
+"ko": "어느 럭셔리 호텔이 더 나을까?",
+"pt-BR": "Qual hotel de luxo é melhor?",
+"zh-Hans": "哪家豪华酒店更好？"
+},
+"Winner": {
+"ar": "الفائز",
+"de": "Sieger",
+"es": "Ganador",
+"fa": "برنده",
+"fr": "Gagnant",
+"id": "Pemenang",
+"it": "Vincitore",
+"ja": "勝者",
+"ko": "승자",
+"pt-BR": "Vencedor",
+"zh-Hans": "胜出"
 },
 "World's {0} Best #{1}": {
 "ar": "World's {0} Best، المرتبة {1}",
@@ -3374,6 +4258,123 @@
 "pt-BR": "nota",
 "zh-Hans": "评分"
 },
+"the Amalfi Coast": {
+"ar": "ساحل أمالفي",
+"de": "der Amalfiküste",
+"es": "la Costa Amalfitana",
+"fa": "ساحل آمالفی",
+"fr": "côte amalfitaine",
+"id": "Pantai Amalfi",
+"it": "Costiera Amalfitana",
+"ja": "アマルフィ海岸",
+"ko": "아말피 해안",
+"pt-BR": "Costa Amalfitana",
+"zh-Hans": "阿马尔菲海岸"
+},
+"the Bahamas": {
+"ar": "جزر البهاما",
+"de": "den Bahamas",
+"es": "Bahamas",
+"fa": "باهاما",
+"fr": "Bahamas",
+"id": "Bahama",
+"it": "Bahamas",
+"ja": "バハマ",
+"ko": "바하마",
+"pt-BR": "Bahamas",
+"zh-Hans": "巴哈马"
+},
+"the Dominican Republic": {
+"ar": "جمهورية الدومينيكان",
+"de": "der Dominikanischen Republik",
+"es": "República Dominicana",
+"fa": "جمهوری دومینیکن",
+"fr": "République dominicaine",
+"id": "Republik Dominika",
+"it": "Repubblica Dominicana",
+"ja": "ドミニカ共和国",
+"ko": "도미니카 공화국",
+"pt-BR": "República Dominicana",
+"zh-Hans": "多米尼加共和国"
+},
+"the Maldives": {
+"ar": "جزر المالديف",
+"de": "den Malediven",
+"es": "Maldivas",
+"fa": "مالدیو",
+"fr": "Maldives",
+"id": "Maladewa",
+"it": "Maldive",
+"ja": "モルディブ",
+"ko": "몰디브",
+"pt-BR": "Maldivas",
+"zh-Hans": "马尔代夫"
+},
+"the Riviera Maya": {
+"ar": "ريفييرا مايا",
+"de": "der Riviera Maya",
+"es": "la Riviera Maya",
+"fa": "ریویرا مایا",
+"fr": "Riviera Maya",
+"id": "Riviera Maya",
+"it": "Riviera Maya",
+"ja": "リビエラ・マヤ",
+"ko": "리비에라 마야",
+"pt-BR": "Riviera Maya",
+"zh-Hans": "玛雅海岸"
+},
+"the Seychelles": {
+"ar": "سيشل",
+"de": "den Seychellen",
+"es": "Seychelles",
+"fa": "سیشل",
+"fr": "Seychelles",
+"id": "Seychelles",
+"it": "Seychelles",
+"ja": "セーシェル",
+"ko": "세이셸",
+"pt-BR": "Seychelles",
+"zh-Hans": "塞舌尔"
+},
+"the United Arab Emirates": {
+"ar": "الإمارات",
+"de": "den VAE",
+"es": "Emiratos Árabes Unidos",
+"fa": "امارات متحده عربی",
+"fr": "Émirats arabes unis",
+"id": "Uni Emirat Arab",
+"it": "Emirati Arabi Uniti",
+"ja": "アラブ首長国連邦",
+"ko": "아랍에미리트",
+"pt-BR": "Emirados Árabes Unidos",
+"zh-Hans": "阿联酋"
+},
+"the United Kingdom": {
+"ar": "المملكة المتحدة",
+"de": "Großbritannien",
+"es": "Reino Unido",
+"fa": "بریتانیا",
+"fr": "Royaume-Uni",
+"id": "Inggris",
+"it": "Regno Unito",
+"ja": "イギリス",
+"ko": "영국",
+"pt-BR": "Reino Unido",
+"zh-Hans": "英国"
+},
+"the United States": {
+"ar": "الولايات المتحدة",
+"de": "den USA",
+"es": "Estados Unidos",
+"fa": "ایالات متحده",
+"fr": "États-Unis",
+"id": "Amerika Serikat",
+"it": "Stati Uniti",
+"ja": "アメリカ",
+"ko": "미국",
+"pt-BR": "Estados Unidos",
+"zh-Hans": "美国"
+},
 "typical guest score": {
 "ar": "تقييم النزلاء المعتاد",
 "de": "typische Gästebewertung",
@@ -3399,6 +4400,19 @@
 "ko": "£{0} 미만",
 "pt-BR": "abaixo de £{0}",
 "zh-Hans": "低于 £{0}"
+},
+"vs": {
+"ar": "أم",
+"de": "vs.",
+"es": "vs.",
+"fa": "یا",
+"fr": "ou",
+"id": "vs",
+"it": "o",
+"ja": "vs",
+"ko": "vs",
+"pt-BR": "ou",
+"zh-Hans": "对比"
 },
 "with exact source counts across {0} global hotels.": {
 "ar": "مع عدد المصادر الدقيق لكل فندق من {0} فندقًا حول العالم.",
@@ -3816,6 +4830,19 @@
 "pt-BR": "{0} hóspedes",
 "zh-Hans": "{0} 位住客"
 },
+"{0} head-to-head comparisons of hotels in the same destination, each scored on verified guests, published critics and our own stays.": {
+"ar": "{0} مقارنة مباشرة بين فنادق في الوجهة نفسها، كلها مقيّمة حسب النزلاء الموثّقين والنقاد وإقاماتنا.",
+"de": "{0} direkte Vergleiche von Hotels am selben Ort, bewertet nach verifizierten Gästen, veröffentlichten Kritiken und unseren eigenen Aufenthalten.",
+"es": "{0} comparativas directas de hoteles en el mismo destino, puntuadas con huéspedes verificados, crítica publicada y nuestras propias estancias.",
+"fa": "{0} مقایسهٔ رودررو میان هتل‌های یک مقصد، با امتیاز مهمانان تأییدشده، منتقدان و اقامت‌های خود ما.",
+"fr": "{0} duels entre hôtels d'une même destination, notés d'après les clients vérifiés, les critiques publiées et nos propres séjours.",
+"id": "{0} perbandingan langsung hotel di destinasi yang sama, dinilai dari tamu terverifikasi, kritikus, dan masa inap kami sendiri.",
+"it": "{0} confronti diretti tra hotel della stessa destinazione, valutati su ospiti verificati, critica pubblicata e nostri soggiorni.",
+"ja": "同じ旅先のホテル同士を比べた{0}件の対決。認証済みゲスト、評論家、私たち自身の滞在で評価。",
+"ko": "같은 여행지 호텔끼리 맞붙인 {0}개의 비교. 인증된 투숙객, 평론가, 저희 숙박 경험으로 평가했어요.",
+"pt-BR": "{0} comparações diretas de hotéis no mesmo destino, avaliadas por hóspedes verificados, crítica publicada e nossas próprias estadias.",
+"zh-Hans": "{0} 组同一目的地酒店的正面对比，依据认证住客、评论家和我们自己的入住评分。"
+},
 "{0} hotel": {
 "ar": "{0} فندق",
 "de": "{0} Hotel",
@@ -3854,6 +4881,19 @@
 "ko": "{0}곳의 호텔에 The Telegraph 공개 점수가 있습니다. 평론가와 투숙객의 평가가 가장 엇갈리는 곳들입니다.",
 "pt-BR": "{0} hotéis têm nota publicada pelo The Telegraph. Estes são aqueles em que crítica e hóspedes mais discordam.",
 "zh-Hans": "有 {0} 家酒店拥有 The Telegraph 公开评分。以下是评论家与住客分歧最大的酒店。"
+},
+"{0} hotels, ranked by StayOdds score. {s} leads with {1}%; scores run from {2}% to {3}%.": {
+"ar": "{0} فندقًا مرتبة حسب تقييم StayOdds. يتصدر {s} بنسبة {1}%، وتتراوح التقييمات بين {2}% و{3}%.",
+"de": "{0} Hotels, sortiert nach StayOdds-Score. {s} führt mit {1} %; die Werte reichen von {2} % bis {3} %.",
+"es": "{0} hoteles ordenados por puntuación StayOdds. {s} lidera con un {1}%; las puntuaciones van del {2}% al {3}%.",
+"fa": "{0} هتل به ترتیب امتیاز StayOdds. {s} با {1}% در صدر است؛ امتیازها از {2}% تا {3}% است.",
+"fr": "{0} hôtels classés par score StayOdds. {s} est en tête avec {1} % ; les scores vont de {2} % à {3} %.",
+"id": "{0} hotel diurutkan menurut skor StayOdds. {s} memimpin dengan {1}%; skor berkisar {2}% hingga {3}%.",
+"it": "{0} hotel ordinati per punteggio StayOdds. In testa {s} con il {1}%; i punteggi vanno dal {2}% al {3}%.",
+"ja": "StayOddsスコア順の{0}軒。トップは{s}の{1}%で、スコアは{2}%〜{3}%。",
+"ko": "StayOdds 점수순 {0}개 호텔. {s}이(가) {1}%로 1위이며, 점수는 {2}%~{3}%입니다.",
+"pt-BR": "{0} hotéis ordenados pela nota StayOdds. {s} lidera com {1}%; as notas vão de {2}% a {3}%.",
+"zh-Hans": "按 StayOdds 评分排序的 {0} 家酒店。{s} 以 {1}% 居首，评分介于 {2}% 至 {3}%。"
 },
 "{0} km away": {
 "ar": "على بعد {0} كم",
@@ -4319,6 +5359,19 @@
 "pt-BR": "Diretório de hotéis de luxo de {s} ({0})",
 "zh-Hans": "{s}奢华酒店名录({0})"
 },
+"{s} has the higher StayOdds score ({0}% against {1}%), which combines verified guest reviews, published critics and our own filmed stays where we have one.": {
+"ar": "يحصل {s} على تقييم StayOdds أعلى ({0}% مقابل {1}%)، وهو يجمع مراجعات النزلاء الموثّقة والنقاد وإقاماتنا المصوّرة إن وُجدت.",
+"de": "{s} hat den höheren StayOdds-Score ({0} % gegenüber {1} %), der verifizierte Gästebewertungen, veröffentlichte Kritiken und, wo vorhanden, unseren eigenen gefilmten Aufenthalt kombiniert.",
+"es": "{s} tiene la mayor puntuación StayOdds ({0}% frente a {1}%), que combina reseñas verificadas, crítica publicada y nuestra propia estancia grabada cuando la hay.",
+"fa": "{s} امتیاز StayOdds بالاتری دارد ({0}% در برابر {1}%) که نقدهای تأییدشدهٔ مهمانان، منتقدان و در صورت وجود اقامت فیلم‌برداری‌شدهٔ خود ما را ترکیب می‌کند.",
+"fr": "{s} a le meilleur score StayOdds ({0} % contre {1} %), qui combine avis clients vérifiés, critiques publiées et, quand il existe, notre propre séjour filmé.",
+"id": "{s} punya skor StayOdds lebih tinggi ({0}% dibanding {1}%), gabungan ulasan tamu terverifikasi, kritikus, dan masa inap yang kami rekam jika ada.",
+"it": "{s} ha il punteggio StayOdds più alto ({0}% contro {1}%), che unisce recensioni verificate, critica pubblicata e, quando c'è, il nostro soggiorno filmato.",
+"ja": "StayOddsスコアが高いのは{s}（{0}%対{1}%）。認証済みゲストのレビュー、評論家、そして撮影した滞在がある場合はそれを合わせたスコアです。",
+"ko": "{s}의 StayOdds 점수가 더 높습니다({0}% 대 {1}%). 인증된 투숙객 리뷰, 평론가 점수, 그리고 저희가 촬영한 숙박이 있으면 그것까지 합친 점수예요.",
+"pt-BR": "{s} tem a nota StayOdds maior ({0}% contra {1}%), que junta avaliações verificadas, crítica publicada e, quando há, nossa própria estadia filmada.",
+"zh-Hans": "{s} 的 StayOdds 评分更高（{0}% 对 {1}%），该评分综合了认证住客点评、评论家评分，以及我们拍摄过的入住体验（如有）。"
+},
 "{s} hotels on StayOdds": {
 "ar": "فنادق {s} على StayOdds",
 "de": "{s}: Hotels auf StayOdds",
@@ -4331,6 +5384,71 @@
 "ko": "StayOdds의 {s} 호텔",
 "pt-BR": "{s}: hotéis no StayOdds",
 "zh-Hans": "StayOdds 上的{s}酒店"
+},
+"{s} scorecard": {
+"ar": "بطاقة تقييم {s}",
+"de": "{s}: Bewertungskarte",
+"es": "Ficha de {s}",
+"fa": "کارنامهٔ {s}",
+"fr": "Fiche de {s}",
+"id": "Kartu skor {s}",
+"it": "Scheda di {s}",
+"ja": "{s}のスコアカード",
+"ko": "{s} 스코어카드",
+"pt-BR": "Ficha de {s}",
+"zh-Hans": "{s} 评分卡"
+},
+"{s} vs {s}": {
+"ar": "{s} أم {s}",
+"de": "{s} vs. {s}",
+"es": "{s} vs. {s}",
+"fa": "{s} یا {s}",
+"fr": "{s} ou {s}",
+"id": "{s} vs {s}",
+"it": "{s} o {s}",
+"ja": "{s} vs {s}",
+"ko": "{s} vs {s}",
+"pt-BR": "{s} ou {s}",
+"zh-Hans": "{s} 对比 {s}"
+},
+"{s} vs {s}: Which Luxury Hotel Is Better?": {
+"ar": "{s} أم {s}: أي فندق فاخر أفضل؟",
+"de": "{s} vs. {s}: Welches Luxushotel ist besser?",
+"es": "{s} vs. {s}: ¿qué hotel de lujo es mejor?",
+"fa": "{s} یا {s}: کدام هتل لوکس بهتر است؟",
+"fr": "{s} ou {s} : quel hôtel de luxe choisir ?",
+"id": "{s} vs {s}: Hotel mewah mana yang lebih baik?",
+"it": "{s} o {s}: quale hotel di lusso è migliore?",
+"ja": "{s} と {s}：どちらの高級ホテルが上？",
+"ko": "{s} vs {s}: 어느 럭셔리 호텔이 더 나을까?",
+"pt-BR": "{s} ou {s}: qual hotel de luxo é melhor?",
+"zh-Hans": "{s} 对比 {s}：哪家豪华酒店更好？"
+},
+"{s} wins by {0} points": {
+"ar": "{s} يفوز بفارق {0} نقاط",
+"de": "{s} gewinnt mit {0} Punkten Vorsprung",
+"es": "{s} gana por {0} puntos",
+"fa": "{s} با {0} امتیاز اختلاف برنده است",
+"fr": "{s} l'emporte de {0} points",
+"id": "{s} menang dengan selisih {0} poin",
+"it": "{s} vince di {0} punti",
+"ja": "{s}が{0}ポイント差で勝利",
+"ko": "{s}이(가) {0}점 차로 우세",
+"pt-BR": "{s} vence por {0} pontos",
+"zh-Hans": "{s} 以 {0} 分胜出"
+},
+"{s}: {0}/100 against {1}/100 ({2} and {3} reviews).": {
+"ar": "{s}: {0}/100 مقابل {1}/100 ({2} و{3} مراجعة).",
+"de": "{s}: {0}/100 gegenüber {1}/100 ({2} und {3} Bewertungen).",
+"es": "{s}: {0}/100 frente a {1}/100 ({2} y {3} reseñas).",
+"fa": "{s}: {0}/100 در برابر {1}/100 ({2} و {3} نقد).",
+"fr": "{s} : {0}/100 contre {1}/100 ({2} et {3} avis).",
+"id": "{s}: {0}/100 dibanding {1}/100 ({2} dan {3} ulasan).",
+"it": "{s}: {0}/100 contro {1}/100 ({2} e {3} recensioni).",
+"ja": "{s}：{0}/100対{1}/100（{2}件と{3}件）。",
+"ko": "{s}: {0}/100 대 {1}/100 (리뷰 {2}개, {3}개).",
+"pt-BR": "{s}: {0}/100 contra {1}/100 ({2} e {3} avaliações).",
+"zh-Hans": "{s}：{0}/100 对 {1}/100（{2} 和 {3} 条点评）。"
 },
 "~{0} km": {
 "ar": "~{0} كم",

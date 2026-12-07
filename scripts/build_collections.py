@@ -356,7 +356,9 @@ def write_collections(dist: Path, hotels: list[dict[str, Any]], template: str, c
         + '<main><div class="al-wrap"><div class="al-eyebrow">Collections</div><h1>Find your kind of stay</h1>'
         '<p class="al-sub">Northern Lights, Christmas markets, winter sun, overwater villas, safari camps, ski chalets and more, each ranked by StayOdds score.</p>'
         f'<ol class="co-grid">{cards}</ol>'
-        '<p class="al-actions" style="margin-top:22px"><a class="al-btn ghost" href="/lists/">Award lists &rarr;</a></p>'
+        '<p class="al-actions" style="margin-top:22px"><a class="al-btn ghost" href="/lists/">Award lists &rarr;</a> '
+        '<a class="al-btn ghost" href="/best/">Best by destination &rarr;</a> '
+        '<a class="al-btn ghost" href="/matchups/">Hotel matchups &rarr;</a></p>'
         "</div></main>" + foot + "</body>\n</html>\n"
     )
     (dist / "collections").mkdir(parents=True, exist_ok=True)
