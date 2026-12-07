@@ -9,7 +9,11 @@ permissions:
   contents: read
 
 env:
-  PYTHONPATH: ${{ github.workspace }}/scripts/hold  # holds Supabase writes while data/supabase-hold.json says so
+  PYTHONPATH: ${{ github.workspace }}/scripts/hold
+  # Writes go straight to Supabase (Oliver, 6 Dec 2026 evening: uploads can be sent any time; only downloads are
+  # watched). Before this, the hold queued these writes in the runner and this job never committed the queue, so every
+  # run since 6 Dec 10:10 was lost (Lindner status, the wrong Four Seasons videos, The Halcyon).
+  SUPABASE_FLUSHING: "1"
   SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
   SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
 
