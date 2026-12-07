@@ -848,6 +848,105 @@
     "lindner-hotel-vienna-am-belvedere": {
       "name": "Hotel Am Belvedere",
       "brand": "Independent"
+    },
+    "the-brecon": {
+      "name": "The Brecon"
+    },
+    "karpaha-sands": {
+      "name": "Karpaha Sands"
+    },
+    "zannier-le-chalet": {
+      "name": "Zannier Le Chalet"
+    },
+    "glenapp-castle": {
+      "name": "Glenapp Castle"
+    },
+    "hotel-lungarno": {
+      "name": "Hotel Lungarno"
+    },
+    "hotel-la-compania-casco-antiguo": {
+      "name": "Hotel la Compañia Casco Antiguo"
+    },
+    "maison-bouvier-les-suites": {
+      "name": "Maison Bouvier - Les Suites"
+    },
+    "singureni-manor-equestrian-retreat": {
+      "name": "Singureni Manor Equestrian Retreat"
+    },
+    "torre-de-palma-wine-hotel": {
+      "name": "Torre de Palma Wine Hotel"
+    },
+    "vico-milano": {
+      "name": "Vico Milano"
+    },
+    "the-one-monumental-palace": {
+      "name": "The One Monumental Palace"
+    },
+    "capri-tiberio-palace": {
+      "name": "Capri Tiberio Palace"
+    },
+    "futangue-hotel-spa": {
+      "name": "Futangue Hotel & Spa"
+    },
+    "grand-hotel-majestic": {
+      "name": "Grand Hotel Majestic"
+    },
+    "hyatt-zilara-cancun-google-hoteles": {
+      "name": "Hyatt Zilara Cancun"
+    },
+    "the-place-firenze": {
+      "name": "The Place Firenze"
+    },
+    "hotel-casa-santo-origen": {
+      "name": "Hotel Casa Santo Origen"
+    },
+    "royal-savoy-hotel-spa": {
+      "name": "Royal Savoy Hotel & Spa"
+    },
+    "the-phoenicia-malta": {
+      "name": "The Phoenicia Malta"
+    },
+    "beach-plum-farm-cottages": {
+      "name": "Beach Plum Farm Cottages"
+    },
+    "central-park-voorburg": {
+      "name": "Central Park Voorburg"
+    },
+    "hotel-clermont": {
+      "name": "Hotel Clermont"
+    },
+    "hotel-villa-sorgenfrei-restaurant-atelier-sanssouci": {
+      "name": "Hotel Villa Sorgenfrei & Restaurant Atelier Sanssouci"
+    },
+    "kashmir-wellness-spa-hotel": {
+      "name": "Kashmir Wellness & Spa Hotel"
+    },
+    "the-florentin-by-althoff-collection": {
+      "name": "The Florentin by Althoff Collection"
+    },
+    "ansitz-heufler-by-norbert-niederkofler": {
+      "name": "Ansitz Heufler by Norbert Niederkofler"
+    },
+    "grand-hotel-minerva": {
+      "name": "Grand Hotel Minerva"
+    },
+    "hotel-henrietta": {
+      "name": "Hotel Henrietta"
+    },
+    "the-adria": {
+      "name": "The Adria"
+    },
+    "the-idle-rocks": {
+      "name": "The Idle Rocks"
+    },
+    "la-reserve-eden-au-lac-zurich": {
+      "name": "La Réserve Eden au Lac Zurich"
+    },
+    "hotel-puntagrande": {
+      "name": "Hotel Puntagrande"
+    },
+    "the-georgian": {
+      "name": "The Georgian"
     }
   },
   "property_facts": {
@@ -7844,6 +7943,7 @@
   ],
   "page_slug": {
     "raffles-maldives-meradhoo": "the-halcyon-private-isles-maldives",
-    "lindner-hotel-vienna-am-belvedere": "hotel-am-belvedere-vienna"
+    "lindner-hotel-vienna-am-belvedere": "hotel-am-belvedere-vienna",
+    "hyatt-zilara-cancun-google-hoteles": "hyatt-zilara-cancun"
   }
 }
