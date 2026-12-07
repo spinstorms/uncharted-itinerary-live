@@ -3708,6 +3708,10 @@ def main() -> None:
         _ap = ROOT / "data" / "app-tables.json"
         if not _ap.exists() or _ap.read_text(encoding="utf-8") != _blob:
             _ap.write_text(_blob, encoding="utf-8")
+        # the apps only re-download when data-version.json changes, so a change in these tables (e.g. a photo filled
+        # in for the app) must change the version too, not just the directory fields above (Oliver, 7 Dec 2026)
+        _sig2 = _hl.sha1((_sig + _hl.sha1(_blob.encode()).hexdigest()).encode()).hexdigest()[:16]
+        (ROOT / "data" / "data-version.json").write_text(json.dumps({"v": _sig2, "at": now_iso}), encoding="utf-8")
     out_json = ROOT / "data" / "stayodds-directory.json"
     out_json.write_text(
         json.dumps(
