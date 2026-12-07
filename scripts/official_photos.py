@@ -32,8 +32,18 @@ def get(url: str, headers: dict | None = None, timeout: int = 25) -> tuple[bytes
 def website(h: dict, key: str) -> str:
     if h.get("officialSite"):
         return h["officialSite"]
-    if not (h.get("googlePlaceId") and key):
+    if not key:
         return ""
+    if not h.get("googlePlaceId"):
+        # no place id yet (new hotels): find the place by name near its pin (Places Text Search; free-trial credit)
+        body = {"textQuery": h.get("name") or ""}
+        if h.get("lat") is not None and h.get("lng") is not None:
+            body["locationBias"] = {"circle": {"center": {"latitude": float(h["lat"]), "longitude": float(h["lng"])}, "radius": 3000.0}}
+        req = urllib.request.Request("https://places.googleapis.com/v1/places:searchText", data=json.dumps(body).encode(),
+                                     headers={"X-Goog-Api-Key": key, "Content-Type": "application/json",
+                                              "X-Goog-FieldMask": "places.websiteUri,places.displayName"})
+        res = json.loads(urllib.request.urlopen(req, timeout=25).read())
+        return ((res.get("places") or [{}])[0]).get("websiteUri") or ""
     raw, _ = get(f"https://places.googleapis.com/v1/places/{urllib.parse.quote(h['googlePlaceId'])}",
                  {"X-Goog-Api-Key": key, "X-Goog-FieldMask": "websiteUri"})
     return json.loads(raw).get("websiteUri") or ""

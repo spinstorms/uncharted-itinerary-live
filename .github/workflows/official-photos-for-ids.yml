@@ -1,0 +1,32 @@
+name: Official photo candidates for listed hotels (Google Places trial credit)
+
+# For hotels with no photo yet: finds each hotel's own website (Places Text Search by name near its pin, about
+# $0.04 a hotel from the free-trial credit Oliver approved), takes the site's share image and first large photos,
+# and saves review sheets to the probe-photos branch. Nothing is published until the picks are added by hand to
+# data/gallery-manual.json. No Supabase.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  probe:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install pillow
+      - name: Collect candidates
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GOOGLE_PLACES_API_KEY: ${{ secrets.GOOGLE_PLACES_API_KEY }}
+        run: |
+          IDS=$(python3 -c "import json;print(' '.join(json.load(open('data/official-photo-ids.json'))['ids']))")
+          python3 scripts/official_photos.py /tmp/out $IDS
+          cd /tmp/out && git init -q && git checkout -q -b probe-photos
+          git config user.name "github-actions" && git config user.email "actions@github.com"
+          git add . && git commit -qm "official photo candidates for listed hotels"
+          git push -qf "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" probe-photos
