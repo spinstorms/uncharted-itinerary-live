@@ -23,7 +23,6 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
   assets/hotel-logos-hd/, data/hotel-logos-hd.json; app side (stayscore-app lib/hotelLogos.ts, components/BrandPlate.tsx, LogoPinIcons, TripRouteMap, plugin).
 
 ## Requests
-- from "insights/prices" (23:10): whoever flushes Supabase next, run sync-free-data-to-supabase.yml first so the LiteAPI links added at 17:35 (`nuitee_hotel_id` in property-corrections.json, ~146 hotels) are queued too; the re-queued Flip-Flop editorial rows (one row per write) are already in data/supabase-queue/.
 
 ## Done today (6 Dec)
 - cloud chat "insights/prices": prices (rate-limit retries, summer dates, 194 new LiteAPI links), uncharteditinerary.com home page, guide photos/maps, flight guides, Aluka Bingin review. Booking.com prices for unlisted hotels not started (waiting on Oliver).
