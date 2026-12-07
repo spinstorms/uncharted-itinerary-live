@@ -3,6 +3,10 @@
 42.4153636,
 -8.3865602
 ],
+"Abidjan, Ivory Coast": [
+5.320357,
+-4.016107
+],
 "Abu Dhabi, United Arab Emirates": [
 24.4538352,
 54.3774014
@@ -478,6 +482,10 @@
 "Bala, United Kingdom": [
 52.9112205,
 -3.59947
+],
+"Balaclava, Mauritius": [
+-20.0829486,
+57.5172955
 ],
 "Balatonfüred, Hungary": [
 46.9567254,
@@ -1299,6 +1307,10 @@
 26.0501535,
 76.1533256
 ],
+"Chelsea, Massachusetts, United States": [
+42.3912241,
+-71.0369301
+],
 "Cheltenham, United Kingdom": [
 51.8995685,
 -2.0711559
@@ -1483,6 +1495,10 @@
 55.6867243,
 12.5700724
 ],
+"Coral Coast, Fiji": [
+-18.1342388,
+178.4255702
+],
 "Cork, Ireland": [
 51.8985136,
 -8.4726423
@@ -1619,6 +1635,10 @@
 16.068501,
 108.2240242
 ],
+"Dakar, Senegal": [
+14.693425,
+-17.447938
+],
 "Dalfsen, Netherlands": [
 52.5117837,
 6.2566367
@@ -1631,6 +1651,10 @@
 33.4669721,
 -117.6981075
 ],
+"Dar es Salaam, Tanzania": [
+-6.8160837,
+39.2803583
+],
 "Darby, Montana, United States": [
 46.022659,
 -114.178093
@@ -1642,6 +1666,10 @@
 "Darwin City, Australia": [
 -12.463508,
 130.8435555
+],
+"Darwin, Australia": [
+-12.46044,
+130.8410469
 ],
 "Davos, Switzerland": [
 46.796198,
@@ -1671,9 +1699,17 @@
 7.227836,
 81.1691019
 ],
+"Denarau Island, Fiji": [
+-17.7690547,
+177.3725539
+],
 "Denis Island, Seychelles": [
 -3.8067859,
 55.6674994
+],
+"Denver, Colorado, United States": [
+39.7392364,
+-104.984862
 ],
 "Denver, United States": [
 39.7392364,
@@ -1694,6 +1730,10 @@
 "Detroit, United States": [
 42.3315509,
 -83.0466403
+],
+"Dhaka, Bangladesh": [
+23.7643863,
+90.3890144
 ],
 "Dhulikhel, Nepal": [
 27.618921,
@@ -2459,6 +2499,10 @@
 66.0877069,
 20.9525418
 ],
+"Harare, Zimbabwe": [
+-17.831773,
+31.045686
+],
 "Haro, Spain": [
 42.5768922,
 -2.8466768
@@ -2542,6 +2586,10 @@
 "Hermanus, South Africa": [
 -34.4175,
 19.2361111
+],
+"Hersonissos, Crete, Greece": [
+35.308168,
+25.3720231
 ],
 "Higashiyama, Kyoto, Japan": [
 34.9970931,
@@ -2723,6 +2771,10 @@
 39.6639818,
 20.8522784
 ],
+"Irving, Texas, United States": [
+32.8295183,
+-96.9442177
+],
 "Irving, United States": [
 32.8295183,
 -96.9442177
@@ -2787,6 +2839,10 @@
 39.5713763,
 141.4253574
 ],
+"Izmir, Turkey": [
+38.4192537,
+27.128469
+],
 "Izu, Japan": [
 34.9764551,
 138.9467078
@@ -2818,6 +2874,10 @@
 "Jakarta, Indonesia": [
 -6.1754049,
 106.827168
+],
+"Jamaica, Queens, New York, United States": [
+40.7017206,
+-73.8078911
 ],
 "James Street, Brisbane, Australia": [
 -27.4566874,
@@ -2966,6 +3026,10 @@
 "Kapolei, United States": [
 21.3340079,
 -158.077849
+],
+"Karachi, Pakistan": [
+24.8546842,
+67.0207055
 ],
 "Karaköy, Istanbul, Turkey": [
 41.0234354,
@@ -3275,6 +3339,10 @@
 33.5426975,
 -117.785366
 ],
+"Lahore, Pakistan": [
+31.5656822,
+74.3141829
+],
 "Lake Chuzenji, Nikko, Japan": [
 36.7368493,
 139.4768685
@@ -3575,6 +3643,10 @@
 34.0414173,
 -118.1768445
 ],
+"Los Angeles, California, United States": [
+34.0536923,
+-118.2427676
+],
 "Los Angeles, United States": [
 34.0536923,
 -118.2427676
@@ -3618,6 +3690,10 @@
 "Lusail, Doha, Qatar": [
 25.3547105,
 51.5197127
+],
+"Lusaka, Zambia": [
+-15.4163395,
+28.2818414
 ],
 "Luxembourg City, Luxembourg": [
 49.601051,
@@ -3755,6 +3831,10 @@
 51.58447,
 -2.0982042
 ],
+"Malmö, Sweden": [
+55.6052931,
+13.0001566
+],
 "Malé Atoll, Maldives": [
 4.3543735,
 73.5760022
@@ -3766,6 +3846,10 @@
 "Manama, Bahrain": [
 26.2235041,
 50.5822436
+],
+"Mandalika, Lombok, Indonesia": [
+-8.8716995,
+116.2797692
 ],
 "Manggis, East Bali, Indonesia": [
 -8.6721084,
@@ -4343,6 +4427,10 @@
 36.1622767,
 -86.7742984
 ],
+"Natadola, Fiji": [
+-18.1029786,
+177.3218775
+],
 "Naturno, Italy": [
 46.6498856,
 11.0041954
@@ -4398,6 +4486,10 @@
 "New Orleans, United States": [
 29.9574657,
 -90.0629493
+],
+"New Taipei, Taiwan": [
+25.011997,
+121.4656619
 ],
 "New York City, United States": [
 40.7127281,
@@ -5459,6 +5551,10 @@
 -42.233042,
 148.0178957
 ],
+"Roissy-en-France, France": [
+49.0032865,
+2.5176985
+],
 "Roma, Italy": [
 41.8933203,
 12.4829321
@@ -5779,6 +5875,10 @@
 37.050096,
 -121.99059
 ],
+"Santa Eulària des Riu, Ibiza, Spain": [
+38.9910587,
+1.474252
+],
 "Santa Fe, United States": [
 35.6876096,
 -105.938456
@@ -5846,6 +5946,10 @@
 "Santorini, Greece": [
 36.6951313,
 25.1239298
+],
+"Sanur, Bali, Indonesia": [
+-8.6946473,
+115.2605838
 ],
 "Sanya, China": [
 18.2534658,
@@ -5966,6 +6070,10 @@
 "Seminyak, Bali, Indonesia": [
 -8.6898586,
 115.1667783
+],
+"Senggigi, Lombok, Indonesia": [
+-8.4951706,
+116.0447453
 ],
 "Sentosa Island, Singapore": [
 1.2489459,
@@ -6203,6 +6311,10 @@
 43.6899651,
 7.3327399
 ],
+"St Julian's, Malta": [
+35.9199225,
+14.4877119
+],
 "St Mawes, United Kingdom": [
 50.1586134,
 -5.0148258
@@ -6415,6 +6527,10 @@
 6.0250847,
 80.7949279
 ],
+"Tangerang, Indonesia": [
+-6.1761924,
+106.6382161
+],
 "Tanunda, Australia": [
 -34.5217025,
 138.9603091
@@ -6434,6 +6550,10 @@
 "Taormina, Sicily, Italy": [
 37.8512218,
 15.2830191
+],
+"Taoyuan, Taiwan": [
+24.9929995,
+121.3010003
 ],
 "Taplow, United Kingdom": [
 51.5304391,
@@ -6682,6 +6802,10 @@
 "Tulum, Mexico": [
 20.429647,
 -87.6529306
+],
+"Tunis, Tunisia": [
+36.8002068,
+10.1857757
 ],
 "Tunuyan, Argentina": [
 -33.5812925,
