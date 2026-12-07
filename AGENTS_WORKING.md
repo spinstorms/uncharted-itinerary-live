@@ -14,6 +14,9 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 6. Lines older than 12 hours with no commit from that session can be treated as finished.
 
 ## Now
+- 2026-12-07 12:50 · cloud chat "translations + SEO plan" (session_01LHrGLCy83i3rGLDRFa2W7C) · new `scripts/build_matchups.py`, new `scripts/build_best_pages.py`,
+  new `assets/stayodds-utm.js`, hook lines in `scripts/build_stayodds_domain.py` (matchups/best/utm/smart-banner only), `scripts/build_press.py`
+  (count line), `scripts/build_insights.py` (count), `scripts/count_sync.py`, translation files.
 - 2026-12-06 20:32 · cloud chat "flip-flop data run" (session_01LHrGLGXb1PscB8tLQAt5jt) resumes the paused logos work (Oliver "go"):
   same files as the walker/logos line had (`data/brand-logos.json`, `assets/brand-logos/`, `data/hotel-logos*.json`, `assets/hotel-logos/`,
   `data/hotel-sites-found.json`, `data/logo-downloads.json`, `data/hotel-logo-run.json`, logo scripts/workflows; stayscore-app logo files),
