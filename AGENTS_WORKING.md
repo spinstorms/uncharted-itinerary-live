@@ -14,6 +14,7 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 6. Lines older than 12 hours with no commit from that session can be treated as finished.
 
 ## Now
+- 2026-12-07 22:35 · cloud chat "partners/booking links" (session_01LHrGLHNMATYa37iPvjwvec): matching WhataHotel! hotel IDs to StayOdds hotels; will create only NEW files `data/whatahotel-ids.json` and `scripts/match_whatahotel.py` (no existing files changed).
 - 2026-12-06 20:32 · cloud chat "flip-flop data run" (session_01LHrGLGXb1PscB8tLQAt5jt) resumes the paused logos work (Oliver "go"):
   same files as the walker/logos line had (`data/brand-logos.json`, `assets/brand-logos/`, `data/hotel-logos*.json`, `assets/hotel-logos/`,
   `data/hotel-sites-found.json`, `data/logo-downloads.json`, `data/hotel-logo-run.json`, logo scripts/workflows; stayscore-app logo files),
