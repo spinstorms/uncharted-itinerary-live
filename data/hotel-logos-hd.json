@@ -3630,17 +3630,11 @@
       "checked": true
     },
     "thorngrove-manor": {
-      "hd": "assets/hotel-logos-hd/thorngrove-manor.png",
-      "size": [
-        623,
-        232
-      ],
+      "none": "rejected on review 7 Dec (extra badges / photo in the image)",
       "old_size": [
         240,
         89
       ],
-      "from": "https://thorngrove.com.au/wp-content/uploads/2026/10/2026headerOCT-1.jpg",
-      "match": 0.0,
       "checked": true
     },
     "torel-1884": {
