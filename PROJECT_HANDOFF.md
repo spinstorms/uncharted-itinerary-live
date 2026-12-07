@@ -1155,3 +1155,14 @@ Logos (Oliver: "I don't want any missing logos"):
   lib/theme.ts MidnightColors / SunsetColors; fixed dark colours in 34 screens wrapped in dkTone() so they follow the
   look; HotelDetailContent uses darkStylesFor() per look. User guide updated. LEFT: check each screen on a phone in
   Midnight and Sunset; widgets/Watch/CarPlay still follow the phone (native: would need a build to follow the app).
+- 7 Dec 04:00:
+  - Flip-Flop Traveller: no mention of his map anywhere. 340 editorial_ratings rows re-pointed (property-corrections
+    delete + upsert): 114 to his video for that hotel, the rest to youtube.com/@tfft; text "Recommended / Not recommended
+    on The Flip-Flop Traveller's YouTube channel" or "Flip-Flop Traveller score: N/100 (from his YouTube channel)".
+    import_flipflop_map.py changed to match. Applied (628 corrections).
+  - Misread score guard: build drops browser-extra scores above their scale (ibis Styles Siem Reap Expedia 109.4/10 removed).
+  - New collection "Budget gems" (build_collections.py budget-gems): guest 88%+ from 200+ reviews AND midscale brand or
+    price range up to £180. ~30 hotels. Apps pick it up from stayodds-collections.json.
+  - Photos for the 175 new Flip-Flop hotels (all on the placeholder): complete-hotels.yml (quick, free LiteAPI + Wikimedia)
+    started 03:58. LEFT: when it ends, check data/app-photos.json no longer has placeholders for them; any still missing ->
+    official-sites.json route (official_photos.py) or the browser.
