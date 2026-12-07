@@ -1180,3 +1180,8 @@ Logos (Oliver: "I don't want any missing logos"):
   data/app-photos.json: 127 of the 128 had a real photo; royal-victoria-hotel (Tunis) got its official entrance photo at 08:05
   (hotel-royalvictoria.com/gallery, found via Claude in Chrome). Trip.com China run scheduled for Fri 11 Dec 08:00
   (send_later trig_01EX54goiRy7rp83Sy1Znwdv). next app OTA picks them up (app reads the live photo map).
+- 7 Dec 08:15: last two placeholders fixed. rio-hotel-casino: official exterior photo (riolasvegas.com).
+  lindner-hotel-vienna-am-belvedere: left Lindner / World of Hyatt on 15 Nov 2026 (notice on lindnerhotels.com
+  "goodbye" page); now "Hotel Am Belvedere", independent, www.hotel-am-belvedere.com. Renamed via
+  property-corrections (name, brand Independent, page_slug hotel-am-belvedere-vienna) + official photo. Same building
+  and rooms, so ratings kept (Oliver told).

@@ -846,6 +846,7 @@
       "city": "Tunis"
     },
     "lindner-hotel-vienna-am-belvedere": {
+      "name": "Hotel Am Belvedere",
       "brand": "Independent"
     }
   },
@@ -7842,6 +7843,7 @@
     }
   ],
   "page_slug": {
-    "raffles-maldives-meradhoo": "the-halcyon-private-isles-maldives"
+    "raffles-maldives-meradhoo": "the-halcyon-private-isles-maldives",
+    "lindner-hotel-vienna-am-belvedere": "hotel-am-belvedere-vienna"
   }
 }
