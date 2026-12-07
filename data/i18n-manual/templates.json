@@ -1291,18 +1291,18 @@
 "pt-BR": "Os dois hotéis têm nota StayOdds de {0}%. Escolha pela localização, estilo e preço.",
 "zh-Hans": "两家酒店的 StayOdds 评分都是 {0}%，可按位置、风格和价格选择。"
 },
-"Both score {0}/100 with guests ({1} and {2} reviews).": {
-"ar": "كلاهما يحصل على {0}/100 من النزلاء ({1} و{2} مراجعة).",
-"de": "Beide erreichen bei Gästen {0}/100 ({1} und {2} Bewertungen).",
-"es": "Ambos tienen {0}/100 con los huéspedes ({1} y {2} reseñas).",
-"fa": "هر دو {0}/100 از مهمانان گرفته‌اند ({1} و {2} نقد).",
-"fr": "Tous deux obtiennent {0}/100 auprès des clients ({1} et {2} avis).",
-"id": "Keduanya mendapat {0}/100 dari tamu ({1} dan {2} ulasan).",
-"it": "Entrambi hanno {0}/100 dagli ospiti ({1} e {2} recensioni).",
-"ja": "ゲスト評価はどちらも{0}/100（{1}件と{2}件）。",
-"ko": "두 곳 모두 투숙객 평점 {0}/100입니다(리뷰 {1}개, {2}개).",
-"pt-BR": "Os dois têm {0}/100 dos hóspedes ({1} e {2} avaliações).",
-"zh-Hans": "两家住客评分均为 {0}/100（{1} 和 {2} 条点评）。"
+"Both score {0}/{1} with guests ({2} and {3} reviews).": {
+"ar": "كلاهما يحصل على {0}/{1} من النزلاء ({2} و{3} مراجعة).",
+"de": "Beide erreichen bei Gästen {0}/{1} ({2} und {3} Bewertungen).",
+"es": "Ambos tienen {0}/{1} con los huéspedes ({2} y {3} reseñas).",
+"fa": "هر دو {0}/{1} از مهمانان گرفته‌اند ({2} و {3} نقد).",
+"fr": "Tous deux obtiennent {0}/{1} auprès des clients ({2} et {3} avis).",
+"id": "Keduanya mendapat {0}/{1} dari tamu ({2} dan {3} ulasan).",
+"it": "Entrambi hanno {0}/{1} dagli ospiti ({2} e {3} recensioni).",
+"ja": "ゲスト評価はどちらも{0}/{1}（{2}件と{3}件）。",
+"ko": "두 곳 모두 투숙객 평점 {0}/{1}입니다(리뷰 {2}개, {3}개).",
+"pt-BR": "Os dois têm {0}/{1} dos hóspedes ({2} e {3} avaliações).",
+"zh-Hans": "两家住客评分均为 {0}/{1}（{2} 和 {3} 条点评）。"
 },
 "Brand": {
 "ar": "العلامة",
@@ -1603,18 +1603,18 @@
 "pt-BR": "Crítica / outras avaliações",
 "zh-Hans": "评论家 / 其他评价"
 },
-"Critics score it higher ({0}/100)": {
-"ar": "النقاد يقيّمونه أعلى ({0}/100)",
-"de": "Kritiker bewerten es besser ({0}/100)",
-"es": "La crítica lo puntúa mejor ({0}/100)",
-"fa": "منتقدان امتیاز بالاتری داده‌اند ({0}/100)",
-"fr": "Mieux noté par la critique ({0}/100)",
-"id": "Kritikus menilainya lebih tinggi ({0}/100)",
-"it": "La critica lo valuta meglio ({0}/100)",
-"ja": "評論家の評価が高い（{0}/100）",
-"ko": "평론가 점수가 더 높음 ({0}/100)",
-"pt-BR": "A crítica dá nota maior ({0}/100)",
-"zh-Hans": "评论家评分更高（{0}/100）"
+"Critics score it higher ({0}/{1})": {
+"ar": "النقاد يقيّمونه أعلى ({0}/{1})",
+"de": "Kritiker bewerten es besser ({0}/{1})",
+"es": "La crítica lo puntúa mejor ({0}/{1})",
+"fa": "منتقدان امتیاز بالاتری داده‌اند ({0}/{1})",
+"fr": "Mieux noté par la critique ({0}/{1})",
+"id": "Kritikus menilainya lebih tinggi ({0}/{1})",
+"it": "La critica lo valuta meglio ({0}/{1})",
+"ja": "評論家の評価が高い（{0}/{1}）",
+"ko": "평론가 점수가 더 높음 ({0}/{1})",
+"pt-BR": "A crítica dá nota maior ({0}/{1})",
+"zh-Hans": "评论家评分更高（{0}/{1}）"
 },
 "Critics {0}": {
 "ar": "النقاد {0}",
@@ -2097,18 +2097,18 @@
 "pt-BR": "Os hóspedes dão nota maior",
 "zh-Hans": "住客评分更高"
 },
-"Guests rate it higher ({0}/100)": {
-"ar": "النزلاء يقيّمونه أعلى ({0}/100)",
-"de": "Gäste bewerten es besser ({0}/100)",
-"es": "Los huéspedes lo puntúan mejor ({0}/100)",
-"fa": "مهمانان امتیاز بالاتری داده‌اند ({0}/100)",
-"fr": "Mieux noté par les clients ({0}/100)",
-"id": "Tamu menilainya lebih tinggi ({0}/100)",
-"it": "Gli ospiti lo valutano meglio ({0}/100)",
-"ja": "ゲスト評価が高い（{0}/100）",
-"ko": "투숙객 평점이 더 높음 ({0}/100)",
-"pt-BR": "Os hóspedes dão nota maior ({0}/100)",
-"zh-Hans": "住客评分更高（{0}/100）"
+"Guests rate it higher ({0}/{1})": {
+"ar": "النزلاء يقيّمونه أعلى ({0}/{1})",
+"de": "Gäste bewerten es besser ({0}/{1})",
+"es": "Los huéspedes lo puntúan mejor ({0}/{1})",
+"fa": "مهمانان امتیاز بالاتری داده‌اند ({0}/{1})",
+"fr": "Mieux noté par les clients ({0}/{1})",
+"id": "Tamu menilainya lebih tinggi ({0}/{1})",
+"it": "Gli ospiti lo valutano meglio ({0}/{1})",
+"ja": "ゲスト評価が高い（{0}/{1}）",
+"ko": "투숙객 평점이 더 높음 ({0}/{1})",
+"pt-BR": "Os hóspedes dão nota maior ({0}/{1})",
+"zh-Hans": "住客评分更高（{0}/{1}）"
 },
 "Guests rate it highest: {0}/{1} from {2} reviews, against {3}/{4} for {s}.": {
 "ar": "النزلاء يمنحونه أعلى تقييم: {0}/{1} من {2} مراجعة، مقابل {3}/{4} لـ{s}.",
@@ -2253,18 +2253,18 @@
 "pt-BR": "Nota StayOdds maior",
 "zh-Hans": "StayOdds 评分更高"
 },
-"Higher Tripadvisor rating ({0}/5)": {
-"ar": "تقييم Tripadvisor أعلى ({0}/5)",
-"de": "Bessere Tripadvisor-Bewertung ({0}/5)",
-"es": "Mejor nota en Tripadvisor ({0}/5)",
-"fa": "امتیاز Tripadvisor بالاتر ({0}/5)",
-"fr": "Meilleure note Tripadvisor ({0}/5)",
-"id": "Rating Tripadvisor lebih tinggi ({0}/5)",
-"it": "Voto Tripadvisor più alto ({0}/5)",
-"ja": "Tripadvisor評価が高い（{0}/5）",
-"ko": "Tripadvisor 평점이 더 높음 ({0}/5)",
-"pt-BR": "Nota maior no Tripadvisor ({0}/5)",
-"zh-Hans": "Tripadvisor 评分更高（{0}/5）"
+"Higher Tripadvisor rating ({0}/{1})": {
+"ar": "تقييم Tripadvisor أعلى ({0}/{1})",
+"de": "Bessere Tripadvisor-Bewertung ({0}/{1})",
+"es": "Mejor nota en Tripadvisor ({0}/{1})",
+"fa": "امتیاز Tripadvisor بالاتر ({0}/{1})",
+"fr": "Meilleure note Tripadvisor ({0}/{1})",
+"id": "Rating Tripadvisor lebih tinggi ({0}/{1})",
+"it": "Voto Tripadvisor più alto ({0}/{1})",
+"ja": "Tripadvisor評価が高い（{0}/{1}）",
+"ko": "Tripadvisor 평점이 더 높음 ({0}/{1})",
+"pt-BR": "Nota maior no Tripadvisor ({0}/{1})",
+"zh-Hans": "Tripadvisor 评分更高（{0}/{1}）"
 },
 "Highest StayOdds score": {
 "ar": "أعلى تقييم StayOdds",
@@ -2990,18 +2990,18 @@
 "pt-BR": "Nota publicada da crítica (de {0})",
 "zh-Hans": "公开评论家评分(满分 {0})"
 },
-"Published critics give {0}/100 and {1}/100.": {
-"ar": "يمنح النقاد {0}/100 و{1}/100.",
-"de": "Veröffentlichte Kritiken geben {0}/100 und {1}/100.",
-"es": "La crítica publicada da {0}/100 y {1}/100.",
-"fa": "منتقدان {0}/100 و {1}/100 داده‌اند.",
-"fr": "Les critiques publiées donnent {0}/100 et {1}/100.",
-"id": "Kritikus memberi {0}/100 dan {1}/100.",
-"it": "La critica pubblicata dà {0}/100 e {1}/100.",
-"ja": "評論家の評価は{0}/100と{1}/100。",
-"ko": "평론가 점수는 {0}/100과 {1}/100입니다.",
-"pt-BR": "A crítica publicada dá {0}/100 e {1}/100.",
-"zh-Hans": "评论家分别给出 {0}/100 和 {1}/100。"
+"Published critics give {0}/{1} and {2}/{3}.": {
+"ar": "يمنح النقاد {0}/{1} و{2}/{3}.",
+"de": "Veröffentlichte Kritiken geben {0}/{1} und {2}/{3}.",
+"es": "La crítica publicada da {0}/{1} y {2}/{3}.",
+"fa": "منتقدان {0}/{1} و {2}/{3} داده‌اند.",
+"fr": "Les critiques publiées donnent {0}/{1} et {2}/{3}.",
+"id": "Kritikus memberi {0}/{1} dan {2}/{3}.",
+"it": "La critica pubblicata dà {0}/{1} e {2}/{3}.",
+"ja": "評論家の評価は{0}/{1}と{2}/{3}。",
+"ko": "평론가 점수는 {0}/{1}과 {2}/{3}입니다.",
+"pt-BR": "A crítica publicada dá {0}/{1} e {2}/{3}.",
+"zh-Hans": "评论家分别给出 {0}/{1} 和 {2}/{3}。"
 },
 "Questions": {
 "ar": "أسئلة",

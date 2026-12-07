@@ -86,6 +86,9 @@ def _og_image(head: str, h: dict[str, Any], photos: dict[str, list[str]]) -> str
 
 
 def write_best_pages(dist: Path, hotels: list[dict[str, Any]], template: str, compute: Callable) -> list[str]:
+    # tidy names scraped with a site suffix ("Hyatt Zilara Cancun - Google Hoteles")
+    hotels = [dict(h, name=re.sub(r"\s+[-–|]\s+Google\s+Hot\w*$", "", h.get("name") or "").strip() or h.get("name"))
+              if re.search(r"Google\s+Hot\w*$", h.get("name") or "") else h for h in hotels]
     head, foot = _shell(template)
     head, foot = head.replace('"../../', '"/').replace("'../../", "'/"), foot.replace('"../../', '"/').replace("'../../", "'/")
     cache: dict[str, int | None] = {}

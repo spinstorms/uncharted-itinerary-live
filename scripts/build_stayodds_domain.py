@@ -679,7 +679,7 @@ def main() -> None:
         mu_pairs = json.loads((DIST / "data" / "stayodds-matchups.json").read_text(encoding="utf-8"))["pairs"]
     except (OSError, ValueError, KeyError):
         mu_pairs = []
-    names = {h["id"]: h["name"] for h in hotels}
+    names = {h["id"]: re.sub(r"\s+[-–|]\s+Google\s+Hot\w*$", "", h["name"]) for h in hotels}
     vs_of: dict[str, list[dict]] = {}
     for pr in mu_pairs:
         vs_of.setdefault(pr["a"], []).append(pr)

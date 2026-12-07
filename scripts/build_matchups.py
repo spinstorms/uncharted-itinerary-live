@@ -168,11 +168,24 @@ def _og_image(head: str, h: dict[str, Any], photos: dict[str, list[str]]) -> str
     """Social preview image = the hotel's own photo (absolute URL)."""
     from build_collections import _imgs
     l = _imgs(h, photos)
+    l = [x for x in l if "/assets/thumbs/" not in x] + [x for x in l if "/assets/thumbs/" in x]
     if not l:
         return head
     u = l[0] if l[0].startswith("http") else SITE + l[0]
     head = re.sub(r'(<meta property="og:image" content=")[^"]*(")', lambda m: m.group(1) + esc(u) + m.group(2), head)
     return re.sub(r'(<meta name="twitter:image" content=")[^"]*(")', lambda m: m.group(1) + esc(u) + m.group(2), head)
+
+
+def _photo_tag(h: dict[str, Any], photos: dict[str, list[str]]) -> str:
+    """The big matchup cards want a clean hotel photo: video thumbnails (text on them) go last."""
+    from build_collections import _imgs
+    l = _imgs(h, photos)
+    l = [u for u in l if "/assets/thumbs/" not in u] + [u for u in l if "/assets/thumbs/" in u]
+    if not l:
+        return ""
+    onerr = "var n=(this.dataset.next||'').split('|').filter(Boolean);if(n.length){this.dataset.next=n.slice(1).join('|');this.src=n[0];}else{this.remove();}"
+    return (f'<img class="co-ph" src="{esc(l[0])}" data-next="{esc("|".join(l[1:]))}" onerror="{esc(onerr)}" alt="{esc(h["name"])}" '
+            'referrerpolicy="no-referrer">')
 
 
 def pair_slug(a: dict[str, Any], b: dict[str, Any]) -> str:
@@ -224,6 +237,9 @@ def _cmp(x: float | None, y: float | None) -> int:
 
 
 def write_matchups(dist: Path, hotels: list[dict[str, Any]], template: str, compute: Callable) -> list[str]:
+    # tidy names scraped with a site suffix ("Hyatt Zilara Cancun - Google Hoteles")
+    hotels = [dict(h, name=re.sub(r"\s+[-–|]\s+Google\s+Hot\w*$", "", h.get("name") or "").strip() or h.get("name"))
+              if re.search(r"Google\s+Hot\w*$", h.get("name") or "") else h for h in hotels]
     head, foot = _shell(template)
     head, foot = head.replace('"../../', '"/').replace("'../../", "'/"), foot.replace('"../../', '"/').replace("'../../", "'/")
     cache: dict[str, dict[str, Any] | None] = {}
@@ -324,7 +340,7 @@ def write_matchups(dist: Path, hotels: list[dict[str, Any]], template: str, comp
               + "<script type=\"application/ld+json\">" + json.dumps(faq, ensure_ascii=False) + "</script>")
 
         def card(h: dict[str, Any], pct: Any, is_win: bool) -> str:
-            return (f'<a class="mu-h" href="/stayodds/{esc(h["id"])}/">' + _img_tag(h, photos, h["name"])
+            return (f'<a class="mu-h" href="/stayodds/{esc(h["id"])}/">' + _photo_tag(h, photos)
                     + ('<span class="mu-win">Winner</span>' if is_win else "")
                     + f'<span class="mu-p">{pct}%</span><span class="mu-t"><div class="mu-n">{esc(h["name"])}</div>'
                     f'<div class="mu-l">{esc(_loc(h))}</div></span></a>')
