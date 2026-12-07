@@ -3696,6 +3696,14 @@ def main() -> None:
     _need = ("properties", "property_facts", "first_hand_reviews", "licensed_guest_scores", "official_awards",
              "editorial_ratings", "youtube_reviews", "booking_links")
     if all(t in _APP_TABLES for t in _need):
+        # Oliver 7 Dec 2026: 558 hotels (the newer ones, e.g. most "Budget gems") had no hero_image_url in Supabase,
+        # so the apps showed the placeholder although the site had a photo. Give the apps the same photo as the site.
+        _thumb_by_id = {h.get("id"): h.get("thumbnail") for h in directory if h.get("thumbnail")}
+        _APP_TABLES["properties"] = [
+            ({**r, "hero_image_url": _thumb_by_id[r.get("id")]} if not str(r.get("hero_image_url") or "").strip()
+             and _thumb_by_id.get(r.get("id")) else r)
+            for r in _APP_TABLES["properties"]
+        ]
         _blob = json.dumps({t: _APP_TABLES[t] for t in _need}, separators=(",", ":"), ensure_ascii=False, sort_keys=True)
         _ap = ROOT / "data" / "app-tables.json"
         if not _ap.exists() or _ap.read_text(encoding="utf-8") != _blob:

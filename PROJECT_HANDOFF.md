@@ -1206,3 +1206,4 @@ Logos (Oliver: "I don't want any missing logos"):
 - WhataHotel!: asked for the affiliate set-up details (see above).
 
 **Next:** check again on 10 Dec. Third and final attempt for anyone still silent, ending "if anything changes, keep me in mind". Once WhataHotel! sends links, add them to the StayOdds hotel pages (website and apps).
+- 7 Dec 10:40: (1) app Budget gems (and ~558 newer hotels) showed placeholder photos: their Supabase properties.hero_image_url is empty, and the apps read that table from data/app-tables.json. build_stayodds_site.py now fills empty hero_image_url there with the same photo the website uses (directory thumbnail). (2) First trip's logo pin missing again after the logos went inline (data-URI) on 6 Dec: LogoPinIcons decodes the logo with ExpoImage.loadAsync before drawing/capturing the plate (safety net 2.5 s); TripRouteMap waits up to 6 s for the picture. OTA.
