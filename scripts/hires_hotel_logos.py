@@ -99,7 +99,7 @@ def main() -> int:
                 "file in assets/hotel-logos-hd/; 'none' = nothing bigger and identical found (reason given).",
         "hotels": {}}
     want = [x for x in a.ids.split(",") if x] or list(hl)
-    checked = lambda o: bool(o.get("checked") or o.get("manual"))  # noqa: E731
+    checked = lambda o: bool(o.get("checked") or (o.get("manual") and not o.get("auto")))  # noqa: E731  (auto finds are "manual" too)
     want = sorted(want, key=lambda k: (not checked(hl.get(k, {})), k))
     if a.checked_only:
         want = [k for k in want if checked(hl.get(k, {}))]
