@@ -2252,6 +2252,1536 @@
       "from": "https://www.limewoodhotel.co.uk/img/lime-wood-logo.svg",
       "match": 0.4,
       "checked": true
+    },
+    "limestone-santorini": {
+      "hd": "assets/hotel-logos-hd/limestone-santorini.png",
+      "size": [
+        486,
+        240
+      ],
+      "old_size": [
+        194,
+        96
+      ],
+      "from": "https://limestonesantorini.com/wp-content/uploads/limestone-logo-final.svg",
+      "match": 0.5,
+      "checked": true
+    },
+    "locanda-al-colle": {
+      "hd": "assets/hotel-logos-hd/locanda-al-colle.png",
+      "size": [
+        720,
+        187
+      ],
+      "old_size": [
+        240,
+        63
+      ],
+      "from": "https://www.locandaalcolle.com/wp-content/uploads/Logo_color.svg",
+      "match": 4.4,
+      "checked": true
+    },
+    "lon-retreat-spa": {
+      "hd": "assets/hotel-logos-hd/lon-retreat-spa.png",
+      "size": [
+        720,
+        155
+      ],
+      "old_size": [
+        240,
+        52
+      ],
+      "from": "https://lonretreat.com.au/asset/img/logo.svg",
+      "match": 4.1,
+      "checked": true
+    },
+    "londolozi-game-reserve": {
+      "hd": "assets/hotel-logos-hd/londolozi-game-reserve.png",
+      "size": [
+        339,
+        240
+      ],
+      "old_size": [
+        135,
+        96
+      ],
+      "from": "https://www.londolozi.com/londolozi-logo.jpg",
+      "match": 0.8,
+      "checked": true
+    },
+    "lost-lindenberg": {
+      "hd": "assets/hotel-logos-hd/lost-lindenberg.png",
+      "size": [
+        720,
+        92
+      ],
+      "old_size": [
+        240,
+        31
+      ],
+      "from": "https://www.thelindenberg.com/wp-content/uploads/2022/12/regular-black.svg",
+      "match": 5.0,
+      "checked": true
+    },
+    "lotte-hotel-st-petersburg": {
+      "none": "no source to re-download",
+      "old_size": [
+        240,
+        33
+      ],
+      "checked": true
+    },
+    "lure-hotel-spa": {
+      "hd": "assets/hotel-logos-hd/lure-hotel-spa.png",
+      "size": [
+        284,
+        152
+      ],
+      "old_size": [
+        179,
+        96
+      ],
+      "from": "https://www.lurehotelmalta.com/images/logo-lure-hotel-dark.png",
+      "match": 0.0,
+      "checked": true
+    },
+    "lux-belle-mare": {
+      "none": "largest copy of the same logo is (112, 55), not clearly bigger than (112, 55)",
+      "old_size": [
+        112,
+        55
+      ],
+      "checked": true
+    },
+    "lux-south-ari-atoll": {
+      "none": "largest copy of the same logo is (112, 55), not clearly bigger than (112, 55)",
+      "old_size": [
+        112,
+        55
+      ],
+      "checked": true
+    },
+    "magee-homestead": {
+      "hd": "assets/hotel-logos-hd/magee-homestead.png",
+      "size": [
+        393,
+        240
+      ],
+      "old_size": [
+        157,
+        96
+      ],
+      "from": "https://website.brushcreekranch.com/magee-homestead/wp-content/uploads/sites/4/2022/08/bcr-logo-footer.svg",
+      "match": 0.1,
+      "checked": true
+    },
+    "maison-mystique-khao-yai": {
+      "hd": "assets/hotel-logos-hd/maison-mystique-khao-yai.png",
+      "size": [
+        111,
+        110
+      ],
+      "old_size": [
+        47,
+        46
+      ],
+      "from": "https://static.wixstatic.com/media/a5403c_024df8c23f304fad8926db6142f8f3af~mv2.png/v1/crop/x_0,y_39,w_2246,h_2194/fill/w_113,h_112,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/maison%20MystiqueLogo%20Thick%20Stroke-01.svg",
+      "match": 7.8,
+      "checked": true
+    },
+    "maison-souquet": {
+      "hd": "assets/hotel-logos-hd/maison-souquet.png",
+      "size": [
+        278,
+        240
+      ],
+      "old_size": [
+        111,
+        96
+      ],
+      "from": "https://www.maisonsouquet.com/wp-content/uploads/2023/09/logo.png",
+      "match": 1.0,
+      "checked": true
+    },
+    "makanyi-private-game-lodge-luxury-safari-south-africa": {
+      "hd": "assets/hotel-logos-hd/makanyi-private-game-lodge-luxury-safari-south-africa.png",
+      "size": [
+        720,
+        107
+      ],
+      "old_size": [
+        240,
+        36
+      ],
+      "from": "https://makanyilodge.com/wp-content/uploads/2026/02/Makanyi-Lodge-logo.png",
+      "match": 0.2,
+      "checked": true
+    },
+    "mandarin-oriental-ritz-madrid": {
+      "hd": "assets/hotel-logos-hd/mandarin-oriental-ritz-madrid.png",
+      "size": [
+        239,
+        240
+      ],
+      "old_size": [
+        96,
+        96
+      ],
+      "from": "https://media.base44.com/images/public/6a0102ba5d309cbb9ad53e4a/62c51c366_Madrid.png",
+      "match": 1.3,
+      "checked": true
+    },
+    "mango-bay-resort": {
+      "hd": "assets/hotel-logos-hd/mango-bay-resort.png",
+      "size": [
+        223,
+        240
+      ],
+      "old_size": [
+        89,
+        96
+      ],
+      "from": "https://mangobayphuquoc.com/wp-content/uploads/2024/08/MB-1.png",
+      "match": 0.6,
+      "checked": true
+    },
+    "masai-mara-sopa-lodge": {
+      "none": "largest copy of the same logo is (110, 110), not clearly bigger than (96, 96)",
+      "old_size": [
+        96,
+        96
+      ],
+      "checked": true
+    },
+    "mia-resort-nha-trang": {
+      "hd": "assets/hotel-logos-hd/mia-resort-nha-trang.png",
+      "size": [
+        497,
+        240
+      ],
+      "old_size": [
+        199,
+        96
+      ],
+      "from": "https://mianhatrang.com/wp-content/uploads/2023/02/MNT-Logo-Blue.svg",
+      "match": 1.2,
+      "checked": true
+    },
+    "missing-hotel": {
+      "hd": "assets/hotel-logos-hd/missing-hotel.png",
+      "size": [
+        700,
+        240
+      ],
+      "old_size": [
+        240,
+        82
+      ],
+      "from": "https://assets-global.website-files.com/601f6b439239ef92d0db1043/602c582c65edd704aa5a222e_MH-logo-white-piper.svg",
+      "match": 0.5,
+      "checked": true
+    },
+    "monastero-di-cortona": {
+      "hd": "assets/hotel-logos-hd/monastero-di-cortona.png",
+      "size": [
+        135,
+        240
+      ],
+      "old_size": [
+        54,
+        96
+      ],
+      "from": "https://cdn.blastness.biz/cdn-cgi/image/format=auto/logos/1374/2529/logo.png",
+      "match": 1.4,
+      "checked": true
+    },
+    "monastero-santa-rosa-amalfi": {
+      "hd": "assets/hotel-logos-hd/monastero-santa-rosa-amalfi.png",
+      "size": [
+        158,
+        240
+      ],
+      "old_size": [
+        63,
+        96
+      ],
+      "from": "https://monasterosantarosa.com/wp-content/uploads/2022/04/cropped-SRlogo512white.png",
+      "match": 0.5,
+      "checked": true
+    },
+    "mt-mulligan-lodge": {
+      "hd": "assets/hotel-logos-hd/mt-mulligan-lodge.png",
+      "size": [
+        240,
+        240
+      ],
+      "old_size": [
+        96,
+        96
+      ],
+      "from": "https://www.mountmulligan.com/wp-content/uploads/2024/06/Mt-Mulligan-Lodge_Symbol_White-RGB.png",
+      "match": 0.4,
+      "checked": true
+    },
+    "mwiba-lodge": {
+      "hd": "assets/hotel-logos-hd/mwiba-lodge.png",
+      "size": [
+        556,
+        240
+      ],
+      "old_size": [
+        222,
+        96
+      ],
+      "from": "https://cdn.prod.website-files.com/68f6504dbf30f71512836ac2/69f8557dd40737ee13f74b2c_auberge-logo-for-pop-up.svg",
+      "match": 3.2,
+      "checked": true
+    },
+    "myconian-panoptis-escape": {
+      "hd": "assets/hotel-logos-hd/myconian-panoptis-escape.png",
+      "size": [
+        376,
+        240
+      ],
+      "old_size": [
+        151,
+        96
+      ],
+      "from": "https://www.panoptisescapemykonos.com/wp-content/uploads/2022/05/logo-myconian-collection.svg",
+      "match": 0.5,
+      "checked": true
+    },
+    "namia-river-retreat-wellness-inclusive-resort": {
+      "hd": "assets/hotel-logos-hd/namia-river-retreat-wellness-inclusive-resort.png",
+      "size": [
+        720,
+        207
+      ],
+      "old_size": [
+        240,
+        69
+      ],
+      "from": "https://namiariverretreat.com/wp-content/themes/namia/assets/img/NAmia-SVG-Logo.svg",
+      "match": 0.9,
+      "checked": true
+    },
+    "napasai-samui-residence": {
+      "none": "largest copy of the same logo is (288, 86), not clearly bigger than (240, 72)",
+      "old_size": [
+        240,
+        72
+      ],
+      "checked": true
+    },
+    "naturhotel-waldklause": {
+      "hd": "assets/hotel-logos-hd/naturhotel-waldklause.png",
+      "size": [
+        421,
+        240
+      ],
+      "old_size": [
+        168,
+        96
+      ],
+      "from": "https://www.waldklause.at/fileadmin/svgs/logo-footer.svg",
+      "match": 0.9,
+      "checked": true
+    },
+    "nay-palad-hideaway-siargao": {
+      "hd": "assets/hotel-logos-hd/nay-palad-hideaway-siargao.png",
+      "size": [
+        665,
+        240
+      ],
+      "old_size": [
+        240,
+        87
+      ],
+      "from": "https://naypaladhideaway.com/wp-content/uploads/2024/10/NP_HIDEAWAY_LOGO-_TYPE_RGB_BLACK.svg",
+      "match": 0.4,
+      "checked": true
+    },
+    "nima-local-house-hotel-spa": {
+      "hd": "assets/hotel-logos-hd/nima-local-house-hotel-spa.png",
+      "size": [
+        720,
+        201
+      ],
+      "old_size": [
+        240,
+        67
+      ],
+      "from": "https://cdn.prod.website-files.com/67f57227f259a635652d5412/67f6b7126e8573fad6c137c4_LOGO-FOOTER.svg",
+      "match": 0.3,
+      "checked": true
+    },
+    "nirjhara": {
+      "hd": "assets/hotel-logos-hd/nirjhara.png",
+      "size": [
+        720,
+        164
+      ],
+      "old_size": [
+        240,
+        55
+      ],
+      "from": "https://nirjhara.com/images/svg/logo.svg",
+      "match": 0.7,
+      "checked": true
+    },
+    "nobnocket-boutique-inn": {
+      "hd": "assets/hotel-logos-hd/nobnocket-boutique-inn.png",
+      "size": [
+        580,
+        229
+      ],
+      "old_size": [
+        240,
+        95
+      ],
+      "from": "https://www.nobnocket.com/wp-content/themes/nobnocket/images/logo.png",
+      "match": 0.0,
+      "checked": true
+    },
+    "noma-milos": {
+      "none": "largest copy of the same logo is (152, 113), not clearly bigger than (129, 96)",
+      "old_size": [
+        129,
+        96
+      ],
+      "checked": true
+    },
+    "ozen-reserve-bolifushi": {
+      "hd": "assets/hotel-logos-hd/ozen-reserve-bolifushi.png",
+      "size": [
+        378,
+        240
+      ],
+      "old_size": [
+        151,
+        96
+      ],
+      "from": "https://theozencollection.com/_next/static/media/ozen.d94e84d8.svg",
+      "match": 0.4,
+      "checked": true
+    },
+    "padstow-townhouse": {
+      "hd": "assets/hotel-logos-hd/padstow-townhouse.png",
+      "size": [
+        240,
+        240
+      ],
+      "old_size": [
+        96,
+        96
+      ],
+      "from": "https://padstow-townhouse.co.uk/wp-content/uploads/2024/11/cropped-MarinersFav.png",
+      "match": 0.2,
+      "checked": true
+    },
+    "palacio-principe-real": {
+      "hd": "assets/hotel-logos-hd/palacio-principe-real.png",
+      "size": [
+        233,
+        143
+      ],
+      "old_size": [
+        156,
+        96
+      ],
+      "from": "https://www.palacioprincipereal.com/palacioprincipereal_hotel_bin/hotellogo.png",
+      "match": 0.0,
+      "checked": true
+    },
+    "palazzo-albricci-peregrini": {
+      "hd": "assets/hotel-logos-hd/palazzo-albricci-peregrini.png",
+      "size": [
+        250,
+        174
+      ],
+      "old_size": [
+        138,
+        96
+      ],
+      "from": "https://www.palazzoalbricciperegrini.it/app/resources/images/header/crown-white.png",
+      "match": 0.0,
+      "checked": true
+    },
+    "palazzo-petrvs": {
+      "none": "largest copy of the same logo is (60, 60), not clearly bigger than (60, 60)",
+      "old_size": [
+        60,
+        60
+      ],
+      "checked": true
+    },
+    "palladium-hotel-mykonos": {
+      "hd": "assets/hotel-logos-hd/palladium-hotel-mykonos.png",
+      "size": [
+        154,
+        220
+      ],
+      "old_size": [
+        67,
+        96
+      ],
+      "from": "https://www.hotelpalladium.gr/wp-content/themes/palladium/assets/images/main-logo.png",
+      "match": 0.0,
+      "checked": true
+    },
+    "palm-heights-grand-cayman": {
+      "hd": "assets/hotel-logos-hd/palm-heights-grand-cayman.png",
+      "size": [
+        720,
+        127
+      ],
+      "old_size": [
+        240,
+        43
+      ],
+      "from": "inline SVG on https://palmheights.com/",
+      "match": 2.3,
+      "checked": true
+    },
+    "palma-riad": {
+      "hd": "assets/hotel-logos-hd/palma-riad.png",
+      "size": [
+        647,
+        219
+      ],
+      "old_size": [
+        240,
+        81
+      ],
+      "from": "https://palmariad.com/wp-content/uploads/2021/06/logo-palma-riad.png",
+      "match": 0.0,
+      "checked": true
+    },
+    "pensione-america": {
+      "hd": "assets/hotel-logos-hd/pensione-america.png",
+      "size": [
+        351,
+        240
+      ],
+      "old_size": [
+        140,
+        96
+      ],
+      "from": "https://www.pensioneamerica.com/wp-content/themes/startup_pro/images/logo.svg",
+      "match": 1.0,
+      "checked": true
+    },
+    "playa-viva": {
+      "none": "largest copy of the same logo is (205, 25), not clearly bigger than (205, 25)",
+      "old_size": [
+        205,
+        25
+      ],
+      "checked": true
+    },
+    "pnoe-breathing-life": {
+      "none": "only different pictures found",
+      "old_size": [
+        183,
+        96
+      ],
+      "checked": true
+    },
+    "poronui-lodge": {
+      "none": "largest copy of the same logo is (51, 56), not clearly bigger than (51, 56)",
+      "old_size": [
+        51,
+        56
+      ],
+      "checked": true
+    },
+    "posada-ayana": {
+      "hd": "assets/hotel-logos-hd/posada-ayana.png",
+      "size": [
+        224,
+        240
+      ],
+      "old_size": [
+        89,
+        96
+      ],
+      "from": "https://cdn.prod.website-files.com/5f8016d2a800a6583578c74b/5f858932a25bf1435779289f_Ayana%20Mark.png",
+      "match": 0.3,
+      "checked": true
+    },
+    "quercus": {
+      "hd": "assets/hotel-logos-hd/quercus.png",
+      "size": [
+        475,
+        240
+      ],
+      "old_size": [
+        190,
+        96
+      ],
+      "from": "https://cdn.prod.website-files.com/64878e31cdb7744bea971838/69b04f5793c1638c8680c9a0_QF_Logo__White-56.png",
+      "match": 0.2,
+      "checked": true
+    },
+    "quinta-de-sao-bernardo-winery-farmhouse": {
+      "none": "largest copy of the same logo is (189, 106), not clearly bigger than (171, 96)",
+      "old_size": [
+        171,
+        96
+      ],
+      "checked": true
+    },
+    "quisisana-resort": {
+      "hd": "assets/hotel-logos-hd/quisisana-resort.png",
+      "size": [
+        486,
+        240
+      ],
+      "old_size": [
+        195,
+        96
+      ],
+      "from": "https://cdn.prod.website-files.com/600e329b9baa16ecfff5cc71/600e329b9baa165239f5cd95_quisisana_fulllogo_white-01.svg",
+      "match": 1.2,
+      "checked": true
+    },
+    "rancho-caymus-inn": {
+      "hd": "assets/hotel-logos-hd/rancho-caymus-inn.png",
+      "size": [
+        720,
+        68
+      ],
+      "old_size": [
+        240,
+        23
+      ],
+      "from": "https://assets.milestoneinternet.com/lark-hotels-parent/rancho-caymus-inn-393823-32/rancho-caymus-logo.svg",
+      "match": 2.4,
+      "checked": true
+    },
+    "riad-due": {
+      "hd": "assets/hotel-logos-hd/riad-due.png",
+      "size": [
+        492,
+        240
+      ],
+      "old_size": [
+        197,
+        96
+      ],
+      "from": "https://www.riaddue.com/wp-content/uploads/2024/09/Logo_Riad-Due.png",
+      "match": 0.3,
+      "checked": true
+    },
+    "riad-laaroussa": {
+      "none": "largest copy of the same logo is (50, 50), not clearly bigger than (50, 50)",
+      "old_size": [
+        50,
+        50
+      ],
+      "checked": true
+    },
+    "riad-no-37": {
+      "hd": "assets/hotel-logos-hd/riad-no-37.png",
+      "size": [
+        180,
+        240
+      ],
+      "old_size": [
+        72,
+        96
+      ],
+      "from": "https://riadno37.com/wp-content/uploads/2022/08/Groupe-59684.svg",
+      "match": 0.5,
+      "checked": true
+    },
+    "sabi-sabi-earth-lodge": {
+      "hd": "assets/hotel-logos-hd/sabi-sabi-earth-lodge.png",
+      "size": [
+        598,
+        180
+      ],
+      "old_size": [
+        240,
+        72
+      ],
+      "from": "https://www.sabisabi.com/application/files/thumbnails/image_836x752/7217/7254/5718/sabi-sabi-collection-final-logo-web_p3.png?fID=39679&ftid=28&d=0",
+      "match": 0.0,
+      "checked": true
+    },
+    "saffire-freycinet-tasmania": {
+      "hd": "assets/hotel-logos-hd/saffire-freycinet-tasmania.png",
+      "size": [
+        490,
+        240
+      ],
+      "old_size": [
+        196,
+        96
+      ],
+      "from": "https://dam.federalgroup.com.au/asset/977f82a7-44c8-4174-94b2-97d67525d2b3/thumbnail/webimage-Saffire_Brandmark_Primary_RGB_White",
+      "match": 0.3,
+      "checked": true
+    },
+    "sala-lodges": {
+      "hd": "assets/hotel-logos-hd/sala-lodges.png",
+      "size": [
+        150,
+        146
+      ],
+      "old_size": [
+        99,
+        96
+      ],
+      "from": "https://www.salalodges.com/wp-content/uploads/sites/1359/2018/04/logo_header_white.png",
+      "match": 0.0,
+      "checked": true
+    },
+    "samsara-ubud": {
+      "none": "largest copy of the same logo is (290, 122), not clearly bigger than (228, 96)",
+      "old_size": [
+        228,
+        96
+      ],
+      "checked": true
+    },
+    "sebali-nusa-penida": {
+      "none": "largest copy of the same logo is (100, 65), not clearly bigger than (100, 65)",
+      "old_size": [
+        100,
+        65
+      ],
+      "checked": true
+    },
+    "serras-barcelona": {
+      "none": "download failed: cannot identify image file <_io.BytesIO object at 0x7f24d037d0d0>",
+      "old_size": [
+        240,
+        51
+      ],
+      "checked": true
+    },
+    "seven-rooms-villadorata": {
+      "hd": "assets/hotel-logos-hd/seven-rooms-villadorata.png",
+      "size": [
+        149,
+        240
+      ],
+      "old_size": [
+        60,
+        96
+      ],
+      "from": "https://sevenrooms.villadorata.com/wp-content/uploads/2023/09/favicon-SevenRooms_3.svg",
+      "match": 2.1,
+      "checked": true
+    },
+    "sextantio-le-grotte-della-civita": {
+      "hd": "assets/hotel-logos-hd/sextantio-le-grotte-della-civita.png",
+      "size": [
+        350,
+        110
+      ],
+      "old_size": [
+        240,
+        75
+      ],
+      "from": "https://www.sextantio.it/wp-content/uploads/2019/10/logo1-1.png",
+      "match": 0.0,
+      "checked": true
+    },
+    "shamwari-long-lee-manor": {
+      "hd": "assets/hotel-logos-hd/shamwari-long-lee-manor.png",
+      "size": [
+        720,
+        82
+      ],
+      "old_size": [
+        240,
+        28
+      ],
+      "from": "https://www.shamwari.com/wp-content/uploads/2026/04/shamwari-main-logo_2026.svg",
+      "match": 3.3,
+      "checked": true
+    },
+    "shinta-mani-wild": {
+      "hd": "assets/hotel-logos-hd/shinta-mani-wild.png",
+      "size": [
+        582,
+        178
+      ],
+      "old_size": [
+        240,
+        73
+      ],
+      "from": "https://cdn.prod.website-files.com/6a4b2cdf2c073faf65eb8ac9/6a5859bcc48e0f844c540809_shintamani%20wild%20logo%20(2).webp",
+      "match": 0.0,
+      "checked": true
+    },
+    "shoraiso": {
+      "none": "largest copy of the same logo is (153, 106), not clearly bigger than (139, 96)",
+      "old_size": [
+        139,
+        96
+      ],
+      "checked": true
+    },
+    "siena-house": {
+      "hd": "assets/hotel-logos-hd/siena-house.png",
+      "size": [
+        419,
+        99
+      ],
+      "old_size": [
+        240,
+        57
+      ],
+      "from": "https://web.archive.org/web/2026id_/https://www.sienahouse.net/wp-content/uploads/2024/06/siena-house-logo-large.png",
+      "match": 0.0,
+      "checked": true
+    },
+    "signiel-busan": {
+      "hd": "assets/hotel-logos-hd/signiel-busan.png",
+      "size": [
+        720,
+        95
+      ],
+      "old_size": [
+        240,
+        32
+      ],
+      "from": "https://media.base44.com/images/public/6a0102ba5d309cbb9ad53e4a/760a4a900_signiel.png",
+      "match": 0.3,
+      "checked": true
+    },
+    "signiel-seoul": {
+      "hd": "assets/hotel-logos-hd/signiel-seoul.png",
+      "size": [
+        720,
+        95
+      ],
+      "old_size": [
+        240,
+        32
+      ],
+      "from": "https://media.base44.com/images/public/6a0102ba5d309cbb9ad53e4a/760a4a900_signiel.png",
+      "match": 0.3,
+      "checked": true
+    },
+    "silvan-safari-lodge": {
+      "hd": "assets/hotel-logos-hd/silvan-safari-lodge.png",
+      "size": [
+        157,
+        144
+      ],
+      "old_size": [
+        105,
+        96
+      ],
+      "from": "https://www.africandreams.travel/uploads/2/4/1/8/24188171/editor/silvan-safari-logo.jpg?1642767506",
+      "match": 0.0,
+      "checked": true
+    },
+    "silvestre-nosara-hotel-residences": {
+      "hd": "assets/hotel-logos-hd/silvestre-nosara-hotel-residences.png",
+      "size": [
+        265,
+        240
+      ],
+      "old_size": [
+        106,
+        96
+      ],
+      "from": "https://media.purebotswana.com/21/logo_mark_e2054142f6.webp",
+      "match": 0.4,
+      "checked": true
+    },
+    "singer-palace-hotel-roma": {
+      "none": "download failed: cannot identify image file <_io.BytesIO object at 0x7f24d037ede0>",
+      "old_size": [
+        240,
+        67
+      ],
+      "checked": true
+    },
+    "siri-sala-private-thai-villa": {
+      "none": "largest copy of the same logo is (48, 53), not clearly bigger than (48, 53)",
+      "old_size": [
+        48,
+        53
+      ],
+      "checked": true
+    },
+    "soho-house-paris": {
+      "hd": "assets/hotel-logos-hd/soho-house-paris.png",
+      "size": [
+        720,
+        76
+      ],
+      "old_size": [
+        240,
+        26
+      ],
+      "from": "page-svg:https://www.sohohouse.com/houses/soho-house-paris#M108.937 1.18417",
+      "match": 2.6,
+      "checked": true
+    },
+    "stoes-boutique-hotel": {
+      "hd": "assets/hotel-logos-hd/stoes-boutique-hotel.png",
+      "size": [
+        122,
+        240
+      ],
+      "old_size": [
+        49,
+        96
+      ],
+      "from": "https://www.hotelstoes.gr/img/layout/nava_logo.png",
+      "match": 0.8,
+      "checked": true
+    },
+    "supetar": {
+      "none": "download failed: cannot identify image file <_io.BytesIO object at 0x7f24d14983b0>",
+      "old_size": [
+        117,
+        96
+      ],
+      "checked": true
+    },
+    "sussurro": {
+      "hd": "assets/hotel-logos-hd/sussurro.png",
+      "size": [
+        720,
+        71
+      ],
+      "old_size": [
+        240,
+        24
+      ],
+      "from": "https://images.squarespace-cdn.com/content/v1/5b000c8e96e76fb4bb850c32/1597587169264-WDAYS8951CNRIWKE2OT2/sussurro-logotype-black+copy.svg",
+      "match": 0.6,
+      "checked": true
+    },
+    "tainaron-blue-retreat": {
+      "hd": "assets/hotel-logos-hd/tainaron-blue-retreat.png",
+      "size": [
+        511,
+        240
+      ],
+      "old_size": [
+        204,
+        96
+      ],
+      "from": "https://tainaron-blue.com/wp-content/uploads/2022/12/tainaron-blue-2022-colored.svg",
+      "match": 0.7,
+      "checked": true
+    },
+    "tayuta": {
+      "hd": "assets/hotel-logos-hd/tayuta.png",
+      "size": [
+        720,
+        124
+      ],
+      "old_size": [
+        240,
+        41
+      ],
+      "from": "https://amakusa-tayuta.com/assets/img/svg/logo-w.svg",
+      "match": 0.5,
+      "checked": true
+    },
+    "the-biltmore-villas": {
+      "hd": "assets/hotel-logos-hd/the-biltmore-villas.png",
+      "size": [
+        720,
+        193
+      ],
+      "old_size": [
+        240,
+        64
+      ],
+      "from": "https://www.thebiltmorehotels.com/mhb-media/biltmore/global/bilt-masterbrand-stacked-gold.png?rev=d84070578eb542889a0a8f0481bb74a0&hash=124E6C383EE8BE927817A94258B8F8A1",
+      "match": 0.2,
+      "checked": true
+    },
+    "the-blackpine": {
+      "hd": "assets/hotel-logos-hd/the-blackpine.png",
+      "size": [
+        701,
+        240
+      ],
+      "old_size": [
+        240,
+        82
+      ],
+      "from": "https://blackpinehotel.com/wp-content/uploads/2025/06/Logo-Blackpine-Hotel.png",
+      "match": 0.2,
+      "checked": true
+    },
+    "the-boulevard-inn": {
+      "hd": "assets/hotel-logos-hd/the-boulevard-inn.png",
+      "size": [
+        720,
+        78
+      ],
+      "old_size": [
+        240,
+        26
+      ],
+      "from": "https://boulevardinn.com/wp-content/uploads/2021/12/Boulevard-Inn-Horizontal.png",
+      "match": 1.1,
+      "checked": true
+    },
+    "the-brant": {
+      "hd": "assets/hotel-logos-hd/the-brant.png",
+      "size": [
+        720,
+        124
+      ],
+      "old_size": [
+        240,
+        41
+      ],
+      "from": "inline SVG on https://www.thebrantnantucket.com/",
+      "match": 0.4,
+      "checked": true
+    },
+    "the-brecon": {
+      "hd": "assets/hotel-logos-hd/the-brecon.png",
+      "size": [
+        240,
+        240
+      ],
+      "old_size": [
+        96,
+        96
+      ],
+      "from": "https://www.thecambrianadelboden.com/images/icons/logo.svg",
+      "match": 0.3,
+      "checked": true
+    },
+    "the-collective-at-woolsery": {
+      "hd": "assets/hotel-logos-hd/the-collective-at-woolsery.png",
+      "size": [
+        720,
+        190
+      ],
+      "old_size": [
+        240,
+        63
+      ],
+      "from": "https://woolsery.com/wp-content/uploads/2022/11/the-collective-at-woolsery.svg",
+      "match": 1.4,
+      "checked": true
+    },
+    "the-cosmopolitan-las-vegas": {
+      "hd": "assets/hotel-logos-hd/the-cosmopolitan-las-vegas.png",
+      "size": [
+        240,
+        240
+      ],
+      "old_size": [
+        96,
+        96
+      ],
+      "from": "https://media.base44.com/images/public/6a0102ba5d309cbb9ad53e4a/d2e7e016d_cosmo.png",
+      "match": 0.1,
+      "checked": true
+    },
+    "the-douglas": {
+      "hd": "assets/hotel-logos-hd/the-douglas.png",
+      "size": [
+        188,
+        54
+      ],
+      "old_size": [
+        140,
+        39
+      ],
+      "from": "https://thedouglas.com/hs-fs/hubfs/raw_assets/public/douglas-may-2025/images/Logo-footer.png?width=189&height=72&name=Logo-footer.png",
+      "match": 10.3,
+      "checked": true
+    },
+    "the-edge-bali": {
+      "none": "largest copy of the same logo is (160, 76), not clearly bigger than (160, 76)",
+      "old_size": [
+        160,
+        76
+      ],
+      "checked": true
+    },
+    "the-frances-modern-inn": {
+      "hd": "assets/hotel-logos-hd/the-frances-modern-inn.png",
+      "size": [
+        628,
+        240
+      ],
+      "old_size": [
+        240,
+        92
+      ],
+      "from": "https://cdn.prod.website-files.com/65b45289535505e5d821241b/65b45289535505e5d8212517_Frances_Wheat-tall.png",
+      "match": 0.3,
+      "checked": true
+    },
+    "the-francis-house": {
+      "none": "largest copy of the same logo is (123, 58), not clearly bigger than (123, 58)",
+      "old_size": [
+        123,
+        58
+      ],
+      "checked": true
+    },
+    "the-hazelton-hotel": {
+      "hd": "assets/hotel-logos-hd/the-hazelton-hotel.png",
+      "size": [
+        247,
+        134
+      ],
+      "old_size": [
+        177,
+        96
+      ],
+      "from": "https://roltek.com/wp-content/uploads/2018/01/ClientLogo_Hazelton.jpg",
+      "match": 0.0,
+      "checked": true
+    },
+    "the-heywood-hotel": {
+      "hd": "assets/hotel-logos-hd/the-heywood-hotel.png",
+      "size": [
+        237,
+        240
+      ],
+      "old_size": [
+        95,
+        96
+      ],
+      "from": "https://www.heywoodhotel.com/wp-content/uploads/2021/08/cropped-small-156-1568032_heart-png-gold-foil-vintage-black-heart-png.png",
+      "match": 0.7,
+      "checked": true
+    },
+    "the-ivy-hotel": {
+      "hd": "assets/hotel-logos-hd/the-ivy-hotel.png",
+      "size": [
+        388,
+        130
+      ],
+      "old_size": [
+        137,
+        45
+      ],
+      "from": "https://www.theivybaltimore.com/hs-fs/hubfs/Website/the-ivy-hotel-nav-logo-w.png?width=388&height=130&name=the-ivy-hotel-nav-logo-w.png",
+      "match": 0.9,
+      "checked": true
+    },
+    "the-killarney-park": {
+      "hd": "assets/hotel-logos-hd/the-killarney-park.png",
+      "size": [
+        720,
+        65
+      ],
+      "old_size": [
+        240,
+        22
+      ],
+      "from": "page-svg:https://www.killarneyparkhotel.ie/#M242.335 8.253",
+      "match": 1.2,
+      "checked": true
+    },
+    "the-londoner-hotel-macau": {
+      "hd": "assets/hotel-logos-hd/the-londoner-hotel-macau.png",
+      "size": [
+        185,
+        143
+      ],
+      "old_size": [
+        124,
+        96
+      ],
+      "from": "https://assets.sandsresortsmacao.cn/content/londonermacao/logos/londoner-logo_253x168_en.png",
+      "match": 0.0,
+      "checked": true
+    },
+    "the-manse": {
+      "hd": "assets/hotel-logos-hd/the-manse.png",
+      "size": [
+        629,
+        163
+      ],
+      "old_size": [
+        240,
+        62
+      ],
+      "from": "https://images.squarespace-cdn.com/content/v1/5f73ebd0db61a0134acd7d3f/8b706813-137b-4810-91e2-3e90137a171a/themanse_logo_v1.png?format=1500w",
+      "match": 0.0,
+      "checked": true
+    },
+    "the-ned-doha": {
+      "hd": "assets/hotel-logos-hd/the-ned-doha.png",
+      "size": [
+        684,
+        240
+      ],
+      "old_size": [
+        240,
+        84
+      ],
+      "from": "https://storage.googleapis.com/talentfunnel-cms-career-site-storage/the-ned/The_Ned_No_Location_Black_0ed29ac6f3/The_Ned_No_Location_Black_0ed29ac6f3.png",
+      "match": 0.2,
+      "checked": true
+    },
+    "the-norumbega": {
+      "hd": "assets/hotel-logos-hd/the-norumbega.png",
+      "size": [
+        720,
+        206
+      ],
+      "old_size": [
+        240,
+        69
+      ],
+      "from": "inline SVG on https://norumbegainn.com/",
+      "match": 6.2,
+      "checked": true
+    },
+    "the-omnia": {
+      "hd": "assets/hotel-logos-hd/the-omnia.png",
+      "size": [
+        720,
+        57
+      ],
+      "old_size": [
+        240,
+        20
+      ],
+      "from": "inline SVG on https://the-omnia.com",
+      "match": 11.0,
+      "checked": true
+    },
+    "the-pinch-charleston": {
+      "hd": "assets/hotel-logos-hd/the-pinch-charleston.png",
+      "size": [
+        238,
+        240
+      ],
+      "old_size": [
+        95,
+        96
+      ],
+      "from": "https://www.thepinch.com/hubfs/The%20Pinch/Website/logo-pinch-insider-2026.svg",
+      "match": 0.4,
+      "checked": true
+    },
+    "the-pod-singapore": {
+      "none": "largest copy of the same logo is (130, 84), not clearly bigger than (126, 81)",
+      "old_size": [
+        126,
+        81
+      ],
+      "checked": true
+    },
+    "the-prospect-hollywood": {
+      "none": "download failed: cannot identify image file <_io.BytesIO object at 0x7f24d147df80>",
+      "old_size": [
+        93,
+        96
+      ],
+      "checked": true
+    },
+    "the-puli-shanghai": {
+      "hd": "assets/hotel-logos-hd/the-puli-shanghai.png",
+      "size": [
+        312,
+        240
+      ],
+      "old_size": [
+        123,
+        96
+      ],
+      "from": "https://thepuli.com/favicon.svg",
+      "match": 7.6,
+      "checked": true
+    },
+    "the-puxuan-hotel-and-spa": {
+      "none": "largest copy of the same logo is (110, 89), not clearly bigger than (110, 89)",
+      "old_size": [
+        110,
+        89
+      ],
+      "checked": true
+    },
+    "the-remote-resort": {
+      "hd": "assets/hotel-logos-hd/the-remote-resort.png",
+      "size": [
+        720,
+        143
+      ],
+      "old_size": [
+        240,
+        48
+      ],
+      "from": "https://images.squarespace-cdn.com/content/v1/5301dbfde4b02368396d3b78/dbde9bfc-2c3e-4735-a888-7dfd8b30c8b4/Remote+Resort+Fiji+Logo.png?format=1500w",
+      "match": 0.4,
+      "checked": true
+    },
+    "the-reserve-hotel": {
+      "none": "largest copy of the same logo is (305, 70), not clearly bigger than (240, 55)",
+      "old_size": [
+        240,
+        55
+      ],
+      "checked": true
+    },
+    "the-ridge-bali": {
+      "hd": "assets/hotel-logos-hd/the-ridge-bali.png",
+      "size": [
+        240,
+        240
+      ],
+      "old_size": [
+        96,
+        96
+      ],
+      "from": "https://theridgebali.com/wp-content/uploads/2026/03/siteicon.svg",
+      "match": 0.3,
+      "checked": true
+    },
+    "the-royal-madikwe-luxury-safari-villas": {
+      "hd": "assets/hotel-logos-hd/the-royal-madikwe-luxury-safari-villas.png",
+      "size": [
+        720,
+        182
+      ],
+      "old_size": [
+        240,
+        61
+      ],
+      "from": "inline SVG on https://royalmadikwe.com/",
+      "match": 2.9,
+      "checked": true
+    },
+    "the-stanley-hotel-estes-park": {
+      "hd": "assets/hotel-logos-hd/the-stanley-hotel-estes-park.png",
+      "size": [
+        591,
+        240
+      ],
+      "old_size": [
+        236,
+        96
+      ],
+      "from": "https://media.base44.com/images/public/6a0102ba5d309cbb9ad53e4a/78b02c112_stanley.png",
+      "match": 0.2,
+      "checked": true
+    },
+    "the-ungasan-bali": {
+      "hd": "assets/hotel-logos-hd/the-ungasan-bali.png",
+      "size": [
+        720,
+        157
+      ],
+      "old_size": [
+        240,
+        52
+      ],
+      "from": "https://cdn.theungasan.com/wp-content/uploads/2026/01/ungasan_name_logo.svg",
+      "match": 0.5,
+      "checked": true
+    },
+    "the-upper-house-hk": {
+      "hd": "assets/hotel-logos-hd/the-upper-house-hk.png",
+      "size": [
+        235,
+        240
+      ],
+      "old_size": [
+        94,
+        96
+      ],
+      "from": "https://media.base44.com/images/public/6a0102ba5d309cbb9ad53e4a/b3a85298b_upperhouse.png",
+      "match": 0.2,
+      "checked": true
+    },
+    "the-whitney-hotel-boston": {
+      "hd": "assets/hotel-logos-hd/the-whitney-hotel-boston.png",
+      "size": [
+        608,
+        240
+      ],
+      "old_size": [
+        240,
+        95
+      ],
+      "from": "https://assets.talentronic.com/brands/employers/logos/000/274/929/logo.jpg?1545155068",
+      "match": 0.5,
+      "checked": true
+    },
+    "the-windsor-court": {
+      "hd": "assets/hotel-logos-hd/the-windsor-court.png",
+      "size": [
+        191,
+        240
+      ],
+      "old_size": [
+        76,
+        96
+      ],
+      "from": "https://thewindsorcourt.com/wp-content/uploads/2023/04/logomark.svg",
+      "match": 0.7,
+      "checked": true
+    },
+    "thorngrove-manor": {
+      "hd": "assets/hotel-logos-hd/thorngrove-manor.png",
+      "size": [
+        623,
+        232
+      ],
+      "old_size": [
+        240,
+        89
+      ],
+      "from": "https://thorngrove.com.au/wp-content/uploads/2026/10/2026headerOCT-1.jpg",
+      "match": 0.0,
+      "checked": true
+    },
+    "torel-1884": {
+      "hd": "assets/hotel-logos-hd/torel-1884.png",
+      "size": [
+        720,
+        122
+      ],
+      "old_size": [
+        240,
+        41
+      ],
+      "from": "https://static-resources-elementor.mirai.com/wp-content/uploads/sites/1187/logotorel1884.svg",
+      "match": 1.1,
+      "checked": true
+    },
+    "torel-palace-porto": {
+      "hd": "assets/hotel-logos-hd/torel-palace-porto.png",
+      "size": [
+        720,
+        132
+      ],
+      "old_size": [
+        240,
+        44
+      ],
+      "from": "https://static-resources-elementor.mirai.com/wp-content/uploads/sites/1203/sitelogo-new-white-croped.png",
+      "match": 0.3,
+      "checked": true
+    },
+    "torel-quinta-da-vacaria-douro-valley": {
+      "hd": "assets/hotel-logos-hd/torel-quinta-da-vacaria-douro-valley.png",
+      "size": [
+        720,
+        99
+      ],
+      "old_size": [
+        240,
+        33
+      ],
+      "from": "https://www.torelquintadavacaria.com/app/uploads/sites/1139/Torel-Quinta-da-Vacaria.svg",
+      "match": 1.1,
+      "checked": true
+    },
+    "torel-saboaria": {
+      "hd": "assets/hotel-logos-hd/torel-saboaria.png",
+      "size": [
+        720,
+        134
+      ],
+      "old_size": [
+        240,
+        45
+      ],
+      "from": "https://static-resources-elementor.mirai.com/wp-content/uploads/sites/1442/TOREL-BABOARIA-BRANDS-05-copy-scaled.webp",
+      "match": 0.3,
+      "checked": true
+    },
+    "triple-creek-ranch": {
+      "hd": "assets/hotel-logos-hd/triple-creek-ranch.png",
+      "size": [
+        720,
+        158
+      ],
+      "old_size": [
+        240,
+        53
+      ],
+      "from": "https://www.triplecreekranch.com/wp-content/themes/triple-creek/assets/img/triple-creek-ranch-logo-desktop.svg",
+      "match": 0.4,
+      "checked": true
+    },
+    "twa-hotel": {
+      "hd": "assets/hotel-logos-hd/twa-hotel.png",
+      "size": [
+        289,
+        240
+      ],
+      "old_size": [
+        116,
+        96
+      ],
+      "from": "https://www.twahotel.com/sites/default/files/twa-logo_0.png",
+      "match": 0.5,
+      "checked": true
+    },
+    "vakkaru-maldives": {
+      "hd": "assets/hotel-logos-hd/vakkaru-maldives.png",
+      "size": [
+        191,
+        240
+      ],
+      "old_size": [
+        76,
+        96
+      ],
+      "from": "https://www.vakkarumaldives.com/images/site-specific/logos/vakkaru-full-logo.svg",
+      "match": 0.5,
+      "checked": true
+    },
+    "velona-s-jungle-luxury-suites": {
+      "hd": "assets/hotel-logos-hd/velona-s-jungle-luxury-suites.png",
+      "size": [
+        720,
+        151
+      ],
+      "old_size": [
+        240,
+        50
+      ],
+      "from": "https://www.velonasjungle.com/wp-content/uploads/velona-jungle_logo.svg",
+      "match": 0.4,
+      "checked": true
+    },
+    "vila-muhr": {
+      "hd": "assets/hotel-logos-hd/vila-muhr.png",
+      "size": [
+        162,
+        140
+      ],
+      "old_size": [
+        111,
+        96
+      ],
+      "from": "https://vilamuhr.si/wp-content/uploads/2023/08/logo-2.png",
+      "match": 0.0,
+      "checked": true
+    },
+    "villa-boutique-1880": {
+      "hd": "assets/hotel-logos-hd/villa-boutique-1880.png",
+      "size": [
+        473,
+        169
+      ],
+      "old_size": [
+        161,
+        58
+      ],
+      "from": "https://hotelboutique1880.com/wp-content/uploads/2024/07/logog.jpg",
+      "match": 7.0,
+      "checked": true
     }
   }
 }
