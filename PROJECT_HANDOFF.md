@@ -1217,3 +1217,9 @@ Logos (Oliver: "I don't want any missing logos"):
 - All new page text has templates in data/i18n-manual/templates.json (11 languages). Everything goes into sitemap.xml via list_paths. Local build OK (4,470 pages tagged, 292 new sitemap URLs).
 - To grow: raise MAX_PAIRS / PER_AREA_TOP (matchups) and MAX_PAGES / PER_THEME (best pages).
 - 13:50 hotel names: data/property-corrections.json now fixes 33 names (stray spaces; "Hyatt Zilara Cancun - Google Hoteles" -> "Hyatt Zilara Cancun", page_slug hyatt-zilara-cancun). apply-corrections run #8 wrote them to Supabase (apps). The website picks them up on the next directory rebuild (apply-pending-reviews, which reads Supabase); I did not start that run.
+
+
+### 7 Dec 2026 15:10 · app tables trimmed to site hotels (insights/prices chat)
+1. Oliver: hotels with no details should not show in the apps. 51 hotels in data/app-tables.json were merge sources or removed hotels (not on the site, no photo).
+2. build_stayodds_site.py now filters app-tables properties and every child table to the site directory ids, and the data-version hash changes so the apps re-download.
+3. Left: nothing for this item.

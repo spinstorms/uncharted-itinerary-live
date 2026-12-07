@@ -3704,6 +3704,14 @@ def main() -> None:
              and _thumb_by_id.get(r.get("id")) else r)
             for r in _APP_TABLES["properties"]
         ]
+        # Oliver 7 Dec 2026: "if there are no details for the hotels they should be removed". Hotels that were merged
+        # into another listing or removed (51, e.g. crown-sydney -> crown-towers-sydney) are no longer on the site but
+        # were still in the app tables with no photo. Keep the apps to exactly the hotels the website shows.
+        _site_ids = {h.get("id") for h in directory}
+        _APP_TABLES["properties"] = [r for r in _APP_TABLES["properties"] if r.get("id") in _site_ids]
+        for _t in _need:
+            if _t != "properties":
+                _APP_TABLES[_t] = [r for r in _APP_TABLES[_t] if r.get("property_id") in _site_ids]
         _blob = json.dumps({t: _APP_TABLES[t] for t in _need}, separators=(",", ":"), ensure_ascii=False, sort_keys=True)
         _ap = ROOT / "data" / "app-tables.json"
         if not _ap.exists() or _ap.read_text(encoding="utf-8") != _blob:
