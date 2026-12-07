@@ -108,6 +108,36 @@ COLLECTIONS += [
      "sub": "The 100 best-scored hotels where December and January are warm and sunny.", "cover": "ambergris-cay-turks-caicos",
      "test": lambda h, t: h.get("country") in WINTER_SUN},
 ]
+
+# budget but high quality (Oliver, 7 Dec 2026): midscale brands or a price range topping out at £180 or less, that
+# guests rate 88% or more from at least 200 reviews
+BUDGET_BRANDS = re.compile(r"^(ibis( styles| budget)?|holiday inn( express)?|hyatt (place|house)|fairfield( by marriott)?|"
+                           r"moxy|citizenm|premier inn|hampton( by hilton)?|hilton garden inn|aloft( hotels)?|"
+                           r"element( by (westin|marriott))?|motel one|yotel|novotel|mercure|courtyard( by marriott)?|"
+                           r"four points( by sheraton)?|tryp|ruby|zoku|boutique capsule)$", re.I)
+
+
+def _max_price(h: dict[str, Any]) -> int | None:
+    m = re.findall(r"£([\d,]+)", h.get("priceRange") or "")
+    return max(int(x.replace(",", "")) for x in m) if m else None
+
+
+def _budget_gem(h: dict[str, Any]) -> bool:
+    g = ((h.get("verifiedGuest") or {}).get("licensed") or {})
+    n, rc = g.get("normalized100"), g.get("reviewCount") or 0
+    if not n or n > 100 or n < 88 or rc < 200:
+        return False
+    mp = _max_price(h)
+    if mp is not None:
+        return mp <= 180
+    return bool(BUDGET_BRANDS.match((h.get("brand") or "").strip()))
+
+
+COLLECTIONS.append(
+    {"slug": "budget-gems", "title": "Best budget hotels that guests love", "short": "Budget gems",
+     "sub": "Affordable hotels guests rate like luxury ones: 88% or more from at least 200 reviews.",
+     "test": lambda h, t: _budget_gem(h)})
+
 from datetime import date as _date  # noqa: E402
 
 if _date.today().month in (11, 12, 1, 2):

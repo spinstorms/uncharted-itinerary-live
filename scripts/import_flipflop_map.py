@@ -28,13 +28,13 @@ def rating_row(e: dict) -> dict:
     parts: list[str] = []
     if e["score"] is not None:
         raw = f"{e['score']}/100" + (f" (Breakfast {e['breakfast']})" if e["breakfast"] else "")
-        parts.append(f"Verified Flip-Flop Traveller Score: {e['score']}/100")
+        parts.append(f"Flip-Flop Traveller score: {e['score']}/100 (from his YouTube channel)")
         norm = int(e["score"])
     else:
         label = e["folder"]  # "Unscored: Recommend" / "Unscored: Do Not Recommend"
-        raw = label
-        parts.append(f"Listed in The Flip-Flop Traveller Master Hotel Map under '{label}' — excluded from numeric "
-                     f"StayOdds math because no exact /100 figure is published.")
+        # Oliver, 7 Dec 2026: never mention the map; say it is from his channel (and link his video when there is one)
+        raw = "Recommended" if "Do Not" not in label else "Not recommended"
+        parts.append(f"{raw} on The Flip-Flop Traveller's YouTube channel")
         norm = None
     if e["breakfast"]:
         parts.append(f"Breakfast Score: {e['breakfast']}")
@@ -43,7 +43,7 @@ def rating_row(e: dict) -> dict:
             parts.append(f"{lab}: {e[k]}")
     if e.get("favorite"):
         parts.append(f"Verdict: {e['favorite']}")
-    return {"property_id": e["property_id"], "source_name": SOURCE, "source_url": e["maps_url"], "raw_score": raw,
+    return {"property_id": e["property_id"], "source_name": SOURCE, "source_url": e.get("video_url") or "https://www.youtube.com/@tfft", "raw_score": raw,
             "normalized_100": norm, "takeaway": " • ".join(parts), "published_at": None}
 
 

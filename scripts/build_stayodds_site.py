@@ -215,7 +215,10 @@ TRIPADVISOR_FEW = ({k: v for k, v in _load_json("tripadvisor.json").get("hotels"
 
 
 # Extra review sites collected in the browser (Booking.com, Expedia, Hotels.com guest scores; critic reviews with bylines)
-EXTRA_SOURCES = {k: v for k, v in _load_json("browser-extra-sources.json").items() if isinstance(v, list)}
+# a score above its own scale is a misread page (ibis Styles Siem Reap showed Expedia 109.4/10, 7 Dec 2026): drop it
+EXTRA_SOURCES = {k: [r for r in v if not (isinstance(r, dict) and r.get("score") is not None and r.get("scale")
+                                         and float(r["score"]) > float(r["scale"]))]
+                 for k, v in _load_json("browser-extra-sources.json").items() if isinstance(v, list)}
 # Oliver 6 Dec 2026: no guest rating unless a listing matches the exact bookable property (umbrella resorts, towers,
 # club levels, villas inside a resort). property-corrections.json "no_guest_rating": {id: reason}
 NO_GUEST_RATING = set((_load_json("property-corrections.json").get("no_guest_rating") or {}).keys())
