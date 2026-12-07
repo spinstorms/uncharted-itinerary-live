@@ -1149,3 +1149,4 @@ Logos (Oliver: "I don't want any missing logos"):
   commit): fix the same way before using them.
 - 7 Dec 00:15: app OTA with Regent's new wordmark and the first 12 sharp hotel logos. hires-hotel-logos.yml restarted with
   the corrected checked-only filter (6 chunks); a check-in at 04:13 UTC finishes the app sync + OTA.
+- 7 Dec: staff-travel guide's Honolulu–San Francisco leg corrected to Hawaiian Airlines (Oliver). Booking.com price checks for unpriced hotels scheduled for Fri 11 Dec 08:00 (scheduled task).

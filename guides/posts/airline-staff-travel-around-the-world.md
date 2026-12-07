@@ -19,7 +19,7 @@ I was in Bali visiting my partner. After about a week of going to the airport an
 
 - **Bali (DPS) to Sydney (SYD):** Qantas economy, about 5.5 hours, roughly 4,600 km, on a Boeing 737
 - **Sydney (SYD) to Honolulu (HNL):** Qantas economy, about 9 hours 50 minutes, roughly 8,200 km, on an Airbus A330
-- **Honolulu (HNL) to San Francisco (SFO):** American Airlines, about 5 hours, roughly 3,900 km
+- **Honolulu (HNL) to San Francisco (SFO):** Hawaiian Airlines, about 5 hours, roughly 3,900 km
 - **San Francisco (SFO) to London (LHR):** British Airways business class (Club World), about 10.5 hours, roughly 8,600 km
 - **Time from first try to London:** about 8 days, with a night in Sydney and a stop in Honolulu
 
@@ -37,7 +37,7 @@ I was in Bali visiting my partner. After about a week of going to the airport an
 2. **Stuck in Sydney.** Flights to Los Angeles were too full, and Fiji Airways (my plan B via Fiji) was sold out. At 6am there was no one at the check-in desk to confirm a seat, so I spent a rainy 24 hours in Sydney. Every direct flight to the US mainland was sold out.
 3. **Sydney → Honolulu (Qantas, about 9 hours 50 minutes).** Fine, but long in economy, with no Wi-Fi.
 4. **Honolulu.** I stayed at the newly renovated Marriott Waikiki Beach Resort: two double beds (a bit stingy), a view of Waikiki, an old bath-with-shower I didn't like, and an off-brand Japanese toilet. Waikiki's water is cooler than Bali's (cold currents around the volcanic islands), and right in front of the hotels it smelled of sunscreen and chemicals, so you'll want a shower. Highlight: an amazing poke bowl at a famous spot (Tanioka's), which opens 9am–2pm, five days a week, with a queue outside.
-5. **Honolulu → San Francisco (American Airlines).** I was 24th on a standby list that also includes paying passengers waiting for upgrades, with about 27 seats free, and got on. The crew were relaxed, and there was a free cocktail and Hawaiian boxed water.
+5. **Honolulu → San Francisco (Hawaiian Airlines).** I was 24th on a standby list that also includes paying passengers waiting for upgrades, with about 27 seats free, and got on. The crew were relaxed, and there was a free cocktail and Hawaiian boxed water.
 6. **San Francisco → London (British Airways, business class).** Finally home, about 8 days after I first tried and nearly two weeks after the disruption began.
 
 ## The Airports Along the Way
