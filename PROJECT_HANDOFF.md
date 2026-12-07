@@ -1169,3 +1169,7 @@ Logos (Oliver: "I don't want any missing logos"):
 - 7 Dec 04:30: sharper logos DONE. 218 of the 258 checked logos got a sharp copy; 2 rejected by eye (Thorngrove Manor:
   award badges in the image; Akademie Street: photo strip); 40 had nothing bigger that matched. App OTA published
   (216 hd in lib/hotelLogos.ts, files in assets/hotel-logos-hd/ for the N66 widgets; still 965 OTA files).
+- 7 Dec 06:35: complete-hotels (quick) gave 47 of the 175 new Flip-Flop hotels real photos; 128 still on the
+  placeholder (list in data/official-photo-ids.json). official-photos-for-ids.yml (new) finds each one's website via
+  Places Text Search (trial credit, ~$5 total) and puts photo review sheets on probe-photos. LEFT: review sheets by eye,
+  add picks to gallery-manual.json "photos", rebuild. Budget gems live (25 hotels). ibis Styles Siem Reap guest 91%.
