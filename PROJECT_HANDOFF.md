@@ -1230,3 +1230,11 @@ Logos (Oliver: "I don't want any missing logos"):
 3. Settings: "Rate StayOdds" row in the Appearance sheet (components/TripHome.tsx) opens the App Store write-review page or Google Play (market:// with https fallback). Translated in 11 languages.
 4. Shipped by OTA. Native N67 (AppStore.requestReview on iOS 16+) is in the next-build list and verify-next-build.py.
 5. Left: nothing, apart from N67 going out with the next build. Note: verify-next-build currently shows one older ✗ (widget extension art size), not from this change.
+
+
+## 7 Dec 2026 (late): WhataHotel! booking partner, hotel ID matching
+- Greg Guiteras (WhataHotel! / Lorraine Travel) agreed to 75% split (Oliver handles customer service; can switch to 25% later). Referral code: `uncharted`.
+- Deep link format (confirmed by Greg, 7 Dec 21:36): `https://www.whatahotel.com/booking/showRates.cfm?hotelID=<ID>&guests=2&checkIn=YYYY-MM-DD&checkOut=YYYY-MM-DD&referCode=uncharted`. Guests still hit login/account creation before rates; Greg offered to drop email verification (Oliver wants that, plus ideally Apple/Google sign-in).
+- Their hotel list (HotelID, HotelName; 3,303 rows) matched to StayOdds ids by name with `scripts/match_whatahotel.py`: 1,077 confident exact matches in `data/whatahotel-ids.json` ({stayodds_id: whatahotel_id}); 43 uncertain pairs in `data/whatahotel-review.json` (accents/spelling variants plus a few wrong ones, e.g. Hangzhou vs Guangzhou, so check before adding).
+- NOT done yet: adding "Book" links to website hotel pages and both apps (needs default dates, 2 guests; a date picker later), and Oliver's go-ahead to reply to Greg (draft ready: yes, remove email verification, ask for Apple/Google sign-in, test together).
+- Stars Desk (Miroslav Atanasov): 75% share of the hotel commission (Four Seasons/Marriott ~10% of pre-tax room rate), they handle the guest; pays 30-45 days (FS) / ~90 days (Marriott) after stay. Booking page needs OTP. Tracking parameter still to be set up by their tech team; Oliver told them he has 0 bookings so far. Do not add Stars Desk links until they send a link format.

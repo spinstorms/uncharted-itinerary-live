@@ -1,0 +1,664 @@
+[
+ {
+  "why": "fuzzy match, check",
+  "wh": [
+   [
+    928,
+    "Four Seasons Hotel Hangzhou"
+   ]
+  ],
+  "stayodds": [
+   "four-seasons-hotel-guangzhou"
+  ],
+  "stayodds_name": "Four Seasons Hotel Guangzhou",
+  "location": "Guangzhou",
+  "country": "China"
+ },
+ {
+  "why": "duplicate name at WhataHotel",
+  "wh": [
+   [
+    984,
+    "The St. Regis Aspen"
+   ],
+   [
+    2835,
+    "St Regis Residence  Aspen Resort"
+   ]
+  ],
+  "stayodds": [
+   "st-regis-aspen"
+  ]
+ },
+ {
+  "why": "fuzzy match, check",
+  "wh": [
+   [
+    1116,
+    "Eden Rock Hotel"
+   ]
+  ],
+  "stayodds": [
+   "hotel-eden-roc"
+  ],
+  "stayodds_name": "Hotel Eden Roc",
+  "location": "Ascona",
+  "country": "Switzerland"
+ },
+ {
+  "why": "fuzzy match, check",
+  "wh": [
+   [
+    1320,
+    "Park Hyatt Milan"
+   ]
+  ],
+  "stayodds": [
+   "park-hyatt-milano"
+  ],
+  "stayodds_name": "Park Hyatt Milano",
+  "location": "Milan",
+  "country": "Italy"
+ },
+ {
+  "why": "fuzzy match, check",
+  "wh": [
+   [
+    1666,
+    "Anantaraa Golden Triangle Elephant Camp"
+   ]
+  ],
+  "stayodds": [
+   "anantara-golden-triangle-elephant-camp-and-resort"
+  ],
+  "stayodds_name": "Anantara Golden Triangle Elephant Camp & Resort",
+  "location": "Chiang Rai",
+  "country": "Thailand"
+ },
+ {
+  "why": "duplicate name at WhataHotel",
+  "wh": [
+   [
+    1678,
+    "Hotel Hermitage"
+   ],
+   [
+    3668,
+    "The Hermitage Hotel"
+   ]
+  ],
+  "stayodds": [
+   "the-hermitage-hotel"
+  ]
+ },
+ {
+  "why": "duplicate name at WhataHotel",
+  "wh": [
+   [
+    1732,
+    "Wharekauhau Country Estate"
+   ],
+   [
+    1733,
+    "Wharekauhau Country Estate"
+   ]
+  ],
+  "stayodds": [
+   "wharekauhau-country-estate"
+  ]
+ },
+ {
+  "why": "fuzzy match, check",
+  "wh": [
+   [
+    2061,
+    "Hôtel d’Angleterre Geneva"
+   ]
+  ],
+  "stayodds": [
+   "hotel-d-angleterre-geneva"
+  ],
+  "stayodds_name": "Hotel d'Angleterre Geneva",
+  "location": "Geneva",
+  "country": "Switzerland"
+ },
+ {
+  "why": "fuzzy match, check",
+  "wh": [
+   [
+    2108,
+    "Pavillon de la Reine"
+   ]
+  ],
+  "stayodds": [
+   "le-pavillon-de-la-reine"
+  ],
+  "stayodds_name": "Le Pavillon De La Reine",
+  "location": "Paris",
+  "country": "France"
+ },
+ {
+  "why": "fuzzy match, check",
+  "wh": [
+   [
+    2190,
+    "Sofitel Rome Villa Borghese"
+   ]
+  ],
+  "stayodds": [
+   "sofitel-roma-villa-borghese"
+  ],
+  "stayodds_name": "Sofitel Roma Villa Borghese",
+  "location": "Roma",
+  "country": "Italy"
+ },
+ {
+  "why": "fuzzy match, check",
+  "wh": [
+   [
+    2331,
+    "Oceana Beach Club Hotel"
+   ]
+  ],
+  "stayodds": [
+   "cocana-gili-t"
+  ],
+  "stayodds_name": "Cocana Resort & Beach Club",
+  "location": "Gili Trawangan",
+  "country": "Indonesia"
+ },
+ {
+  "why": "several StayOdds hotels share this name",
+  "wh": [
+   [
+    2434,
+    "The Savoy"
+   ]
+  ],
+  "stayodds": [
+   "hotel-savoy",
+   "the-savoy-london"
+  ]
+ },
+ {
+  "why": "duplicate name at WhataHotel",
+  "wh": [
+   [
+    2640,
+    "Auberge Saint-Antoine"
+   ],
+   [
+    2643,
+    "Auberge Saint-Antoine"
+   ]
+  ],
+  "stayodds": [
+   "auberge-saint-antoine"
+  ]
+ },
+ {
+  "why": "fuzzy match, check",
+  "wh": [
+   [
+    2839,
+    "W San Francisco"
+   ]
+  ],
+  "stayodds": [
+   "1-hotel-san-francisco"
+  ],
+  "stayodds_name": "1 Hotel San Francisco",
+  "location": "San Francisco Bay Area",
+  "country": "United States"
+ },
+ {
+  "why": "duplicate name at WhataHotel",
+  "wh": [
+   [
+    3059,
+    "Argos in Cappadocia"
+   ],
+   [
+    7035,
+    "Argos in Cappadocia"
+   ]
+  ],
+  "stayodds": [
+   "argos-in-cappadocia"
+  ]
+ },
+ {
+  "why": "fuzzy match, check",
+  "wh": [
+   [
+    3082,
+    "Shangri-La's Rasa Ria Resort & Spa, Kota Kinabalu"
+   ]
+  ],
+  "stayodds": [
+   "shangri-la-rasa-ria"
+  ],
+  "stayodds_name": "Shangri-La Rasa Ria, Kota Kinabalu",
+  "location": "Kota Kinabalu",
+  "country": "Malaysia"
+ },
+ {
+  "why": "fuzzy match, check",
+  "wh": [
+   [
+    3087,
+    "Shangri-La's Le Touessrok Resort & Spa, Mauritius"
+   ]
+  ],
+  "stayodds": [
+   "shangri-la-le-touessrok-mauritius"
+  ],
+  "stayodds_name": "Shangri-La Le Touessrok, Mauritius",
+  "location": "Trou d'Eau Douce",
+  "country": "Mauritius"
+ },
+ {
+  "why": "fuzzy match, check",
+  "wh": [
+   [
+    3166,
+    "Hotel Muenchen Palace"
+   ]
+  ],
+  "stayodds": [
+   "hotel-munchen-palace"
+  ],
+  "stayodds_name": "Hotel München Palace",
+  "location": "Munich",
+  "country": "Germany"
+ },
+ {
+  "why": "several StayOdds hotels share this name",
+  "wh": [
+   [
+    3318,
+    "Monument Hotel"
+   ]
+  ],
+  "stayodds": [
+   "monument",
+   "monument-hotel"
+  ]
+ },
+ {
+  "why": "fuzzy match, check",
+  "wh": [
+   [
+    3364,
+    "Bvlgari Shanghai"
+   ]
+  ],
+  "stayodds": [
+   "bulgari-hotel-shanghai"
+  ],
+  "stayodds_name": "Bulgari Hotel Shanghai",
+  "location": "Shanghai",
+  "country": "China"
+ },
+ {
+  "why": "fuzzy match, check",
+  "wh": [
+   [
+    3372,
+    "The Ritz Carlton Ras Al Khaima, Al Hamra Beach"
+   ]
+  ],
+  "stayodds": [
+   "the-ritz-carlton-ras-al-khaimah-al-hamra-beach"
+  ],
+  "stayodds_name": "The Ritz-Carlton Ras Al Khaimah, Al Hamra Beach",
+  "location": "Al Jazirah Al Hamra",
+  "country": "United Arab Emirates"
+ },
+ {
+  "why": "fuzzy match, check",
+  "wh": [
+   [
+    3479,
+    "Rosewood San Miguel Allende"
+   ]
+  ],
+  "stayodds": [
+   "rosewood-san-miguel-de-allende"
+  ],
+  "stayodds_name": "Rosewood San Miguel de Allende",
+  "location": "San Miguel de Allende",
+  "country": "Mexico"
+ },
+ {
+  "why": "fuzzy match, check",
+  "wh": [
+   [
+    3500,
+    "Beau-Rivage Geneva"
+   ]
+  ],
+  "stayodds": [
+   "beau-rivage-geneve"
+  ],
+  "stayodds_name": "Beau-Rivage Genève",
+  "location": "Geneva",
+  "country": "Switzerland"
+ },
+ {
+  "why": "duplicate name at WhataHotel",
+  "wh": [
+   [
+    3504,
+    "The Ritz-Carlton Reynolds, Lake Oconee"
+   ],
+   [
+    3505,
+    "The Ritz-Carlton Reynolds, Lake Oconee"
+   ]
+  ],
+  "stayodds": [
+   "the-ritz-carlton-reynolds-lake-oconee"
+  ]
+ },
+ {
+  "why": "fuzzy match, check",
+  "wh": [
+   [
+    3508,
+    "Bvlgari Hotel Beijing"
+   ]
+  ],
+  "stayodds": [
+   "bulgari-hotel-beijing"
+  ],
+  "stayodds_name": "Bulgari Hotel Beijing",
+  "location": "Beijing",
+  "country": "China"
+ },
+ {
+  "why": "duplicate name at WhataHotel",
+  "wh": [
+   [
+    3905,
+    "Hyatt Centric San Isidro Lima"
+   ],
+   [
+    3934,
+    "Hyatt Centric San Isidro Lima"
+   ]
+  ],
+  "stayodds": [
+   "hyatt-centric-san-isidro-lima"
+  ]
+ },
+ {
+  "why": "duplicate name at WhataHotel",
+  "wh": [
+   [
+    3940,
+    "Hapuku Lodge & Tree Houses"
+   ],
+   [
+    3941,
+    "Hapuku Lodge & Tree Houses"
+   ]
+  ],
+  "stayodds": [
+   "hapuku-lodge-tree-houses"
+  ]
+ },
+ {
+  "why": "duplicate name at WhataHotel",
+  "wh": [
+   [
+    4050,
+    "The Ritz Carlton Mexico City"
+   ],
+   [
+    6706,
+    "The Ritz-Carlton Residences Mexico City"
+   ]
+  ],
+  "stayodds": [
+   "ritz-carlton-mexico-city"
+  ]
+ },
+ {
+  "why": "duplicate name at WhataHotel",
+  "wh": [
+   [
+    4208,
+    "Hyatt Centric Milan Centrale"
+   ],
+   [
+    4210,
+    "Hyatt Centric Milan Centrale"
+   ]
+  ],
+  "stayodds": [
+   "hyatt-centric-milan-centrale"
+  ]
+ },
+ {
+  "why": "several StayOdds hotels share this name",
+  "wh": [
+   [
+    4215,
+    "Sonnenalp Hotel"
+   ]
+  ],
+  "stayodds": [
+   "sonnenalp-hotel",
+   "sonnenalp-resort"
+  ]
+ },
+ {
+  "why": "fuzzy match, check",
+  "wh": [
+   [
+    4271,
+    "Nyungwe Tea Forrest Resort"
+   ]
+  ],
+  "stayodds": [
+   "one-and-only-nyungwe-house"
+  ],
+  "stayodds_name": "Nyungwe Tea Forest Resort",
+  "location": "Nyungwe Forest",
+  "country": "Rwanda"
+ },
+ {
+  "why": "fuzzy match, check",
+  "wh": [
+   [
+    4578,
+    "The Clement Hotel"
+   ]
+  ],
+  "stayodds": [
+   "the-clements-hotel"
+  ],
+  "stayodds_name": "The Clements Hotel",
+  "location": "Waikato",
+  "country": "New Zealand"
+ },
+ {
+  "why": "duplicate name at WhataHotel",
+  "wh": [
+   [
+    4670,
+    "Ritz-Carlton, Turks & Caicos"
+   ],
+   [
+    6705,
+    "Ritz Carlton Residences, Turks & Caicos"
+   ]
+  ],
+  "stayodds": [
+   "the-ritz-carlton-turks-caicos"
+  ]
+ },
+ {
+  "why": "fuzzy match, check",
+  "wh": [
+   [
+    4800,
+    "InterContinental Phu Quoc Long Beach Resort"
+   ]
+  ],
+  "stayodds": [
+   "intercontinental-phu-quoc"
+  ],
+  "stayodds_name": "InterContinental Phu Quoc Long Beach Resort by IHG",
+  "location": "Phu Quoc",
+  "country": "Vietnam"
+ },
+ {
+  "why": "fuzzy match, check",
+  "wh": [
+   [
+    4886,
+    "Fairmont Royal Palm Marrakech"
+   ]
+  ],
+  "stayodds": [
+   "fairmont-royal-palm-marrakesh"
+  ],
+  "stayodds_name": "Fairmont Royal Palm Marrakesh",
+  "location": "Marrakech",
+  "country": "Morocco"
+ },
+ {
+  "why": "fuzzy match, check",
+  "wh": [
+   [
+    4918,
+    "Sofitel Legend Peoples Grand Hotel Xian"
+   ]
+  ],
+  "stayodds": [
+   "sofitel-legend-peoples-grand-hotel-xi-an"
+  ],
+  "stayodds_name": "Sofitel Legend Peoples Grand Hotel Xi'an",
+  "location": "Xi'an",
+  "country": "China"
+ },
+ {
+  "why": "fuzzy match, check",
+  "wh": [
+   [
+    6201,
+    "Mandarin Oriental Jumeirah, Dubai"
+   ]
+  ],
+  "stayodds": [
+   "mandarin-oriental-jumeira-dubai"
+  ],
+  "stayodds_name": "Mandarin Oriental Jumeira, Dubai",
+  "location": "Dubai",
+  "country": "United Arab Emirates"
+ },
+ {
+  "why": "duplicate name at WhataHotel",
+  "wh": [
+   [
+    6214,
+    "Cordis Hotel Auckland"
+   ],
+   [
+    6215,
+    "Cordis Hotel Auckland"
+   ]
+  ],
+  "stayodds": [
+   "cordis-auckland"
+  ]
+ },
+ {
+  "why": "duplicate name at WhataHotel",
+  "wh": [
+   [
+    6539,
+    "One&Only Kea Island"
+   ],
+   [
+    6540,
+    "One&Only Kea Island"
+   ],
+   [
+    6541,
+    "One&Only Kea Island"
+   ],
+   [
+    6542,
+    "One&Only Kea Island"
+   ]
+  ],
+  "stayodds": [
+   "one-and-only-kea-island"
+  ]
+ },
+ {
+  "why": "duplicate name at WhataHotel",
+  "wh": [
+   [
+    6702,
+    "St. Regis Cap Cana"
+   ],
+   [
+    7127,
+    "The Residences at The St. Regis Cap Cana Resort"
+   ]
+  ],
+  "stayodds": [
+   "st-regis-cap-cana"
+  ]
+ },
+ {
+  "why": "fuzzy match, check",
+  "wh": [
+   [
+    6709,
+    "Conrad Bahrain Financial Harbor"
+   ]
+  ],
+  "stayodds": [
+   "conrad-bahrain-financial-harbour"
+  ],
+  "stayodds_name": "Conrad Bahrain Financial Harbour",
+  "location": "Manama",
+  "country": "Bahrain"
+ },
+ {
+  "why": "fuzzy match, check",
+  "wh": [
+   [
+    6740,
+    "Six Senses Fort Barwana"
+   ]
+  ],
+  "stayodds": [
+   "six-senses-fort-barwara"
+  ],
+  "stayodds_name": "Six Senses Fort Barwara",
+  "location": "Chauth Ka Barwara, Rajasthan",
+  "country": "India"
+ },
+ {
+  "why": "duplicate name at WhataHotel",
+  "wh": [
+   [
+    6781,
+    "Nekajui, A Ritz Carlton Reserve"
+   ],
+   [
+    7172,
+    "Nekajui, a Ritz Carlton Reserve Residences"
+   ]
+  ],
+  "stayodds": [
+   "nekajui-ritz-carlton-reserve-costa-rica"
+  ]
+ }
+]

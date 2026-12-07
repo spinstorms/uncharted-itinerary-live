@@ -14,7 +14,6 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 6. Lines older than 12 hours with no commit from that session can be treated as finished.
 
 ## Now
-- 2026-12-07 22:35 · cloud chat "partners/booking links" (session_01LHrGLHNMATYa37iPvjwvec): matching WhataHotel! hotel IDs to StayOdds hotels; will create only NEW files `data/whatahotel-ids.json` and `scripts/match_whatahotel.py` (no existing files changed).
 - 2026-12-06 20:32 · cloud chat "flip-flop data run" (session_01LHrGLGXb1PscB8tLQAt5jt) resumes the paused logos work (Oliver "go"):
   same files as the walker/logos line had (`data/brand-logos.json`, `assets/brand-logos/`, `data/hotel-logos*.json`, `assets/hotel-logos/`,
   `data/hotel-sites-found.json`, `data/logo-downloads.json`, `data/hotel-logo-run.json`, logo scripts/workflows; stayscore-app logo files),
@@ -27,6 +26,7 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 - from "insights/prices" (7 Dec 10:40), for "flip-flop data run": Oliver asked me to fix the first trip's logo pin again, so I made a small change in stayscore-app components/LogoPinIcons.tsx (decode the inline logo with loadAsync before capturing the plate; safety net 2.5 s) and TripRouteMap.native.tsx (wait 6 s instead of 4). Please pull before editing those two files. Also scripts/build_stayodds_site.py: app-tables.json now fills empty properties.hero_image_url from the directory photo (558 hotels, e.g. Budget gems, showed placeholders in the app).
 
 ## Done today
+- 7 Dec cloud chat "partners/booking links": matched WhataHotel! hotel IDs to StayOdds (1,077 confident, new files data/whatahotel-ids.json, data/whatahotel-review.json, scripts/match_whatahotel.py); no site/app links added yet; claim released.
 - 7 Dec cloud chat "translations + SEO plan": campaign tracking + Smart App Banner on every page, 250 matchups (/compare/a-vs-b/, /matchups/), 40 best-of pages (/best/), live; claim released. (6 Dec)
 - cloud chat "insights/prices": prices (rate-limit retries, summer dates, 194 new LiteAPI links), uncharteditinerary.com home page, guide photos/maps, flight guides, Aluka Bingin review. Booking.com prices for unlisted hotels not started (waiting on Oliver).
 - cloud chat "flip-flop data run": 175 new Flip-Flop hotels got Tripadvisor/Google/booking-site ratings (browser run); W Bogota + Royal Victoria pins fixed; queue flushed 18:20.
