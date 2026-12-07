@@ -1223,3 +1223,10 @@ Logos (Oliver: "I don't want any missing logos"):
 1. Oliver: hotels with no details should not show in the apps. 51 hotels in data/app-tables.json were merge sources or removed hotels (not on the site, no photo).
 2. build_stayodds_site.py now filters app-tables properties and every child table to the site directory ids, and the data-version hash changes so the apps re-download.
 3. Left: nothing for this item.
+
+## 2026-12-07 21:15 · In-app rating prompt (stayscore-app, commit 353377a)
+1. lib/storeReview.ts (new): APP_STORE_ID 6839838086, ANDROID_PACKAGE com.stayodds.app. AsyncStorage counters meaningfulActionCount, hasPromptedForVersion, lastPromptDate, installDate.
+2. Prompt only after 3 good actions (opening "How the score works" = 1, shortlisting = 3, saving a trip = 3), 2+ days after install, never twice on one app version, and not within 120 days. No pre-popup, nothing on launch, never on a button tap. Uses the existing bridge (iOS StoreKit, Android Play ReviewManager).
+3. Settings: "Rate StayOdds" row in the Appearance sheet (components/TripHome.tsx) opens the App Store write-review page or Google Play (market:// with https fallback). Translated in 11 languages.
+4. Shipped by OTA. Native N67 (AppStore.requestReview on iOS 16+) is in the next-build list and verify-next-build.py.
+5. Left: nothing, apart from N67 going out with the next build. Note: verify-next-build currently shows one older ✗ (widget extension art size), not from this change.
