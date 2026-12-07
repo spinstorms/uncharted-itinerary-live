@@ -3782,6 +3782,90 @@
       "from": "https://hotelboutique1880.com/wp-content/uploads/2024/07/logog.jpg",
       "match": 7.0,
       "checked": true
+    },
+    "villa-le-prata-residenza-del-vescovo": {
+      "hd": "assets/hotel-logos-hd/villa-le-prata-residenza-del-vescovo.png",
+      "size": [
+        425,
+        240
+      ],
+      "old_size": [
+        170,
+        96
+      ],
+      "from": "https://villaleprata.com/storage/media/2b06a048-3e79-453e-8f2c-276a95f0d9f7/LogoGray_RDV.svg",
+      "match": 0.9,
+      "checked": true
+    },
+    "villa-rene-lalique": {
+      "hd": "assets/hotel-logos-hd/villa-rene-lalique.png",
+      "size": [
+        498,
+        240
+      ],
+      "old_size": [
+        199,
+        96
+      ],
+      "from": "https://villarenelalique.com/bundles/apiciuswebsite/images/logo-full.svg",
+      "match": 0.5,
+      "checked": true
+    },
+    "wa-ale-resort": {
+      "hd": "assets/hotel-logos-hd/wa-ale-resort.png",
+      "size": [
+        368,
+        240
+      ],
+      "old_size": [
+        147,
+        96
+      ],
+      "from": "https://framerusercontent.com/images/d6MYEFTyJImP3xfx3YI3jOqg.png?scale-down-to=512",
+      "match": 0.3,
+      "checked": true
+    },
+    "wakax-hacienda": {
+      "hd": "assets/hotel-logos-hd/wakax-hacienda.png",
+      "size": [
+        153,
+        149
+      ],
+      "old_size": [
+        99,
+        96
+      ],
+      "from": "https://static-resources-elementor.mirai.com/wp-content/uploads/sites/521/logo-wakax-footer.png",
+      "match": 0.0,
+      "checked": true
+    },
+    "wallingford-homestead": {
+      "hd": "assets/hotel-logos-hd/wallingford-homestead.png",
+      "size": [
+        720,
+        231
+      ],
+      "old_size": [
+        240,
+        77
+      ],
+      "from": "https://images.squarespace-cdn.com/content/v1/6672ceb3a65dc42920c33d66/43eda36f-6d22-4d58-b26c-5ff81bd8c802/welcome+page.png?format=2500w",
+      "match": 0.3,
+      "checked": true
+    },
+    "xenodocheio-milos": {
+      "hd": "assets/hotel-logos-hd/xenodocheio-milos.png",
+      "size": [
+        151,
+        240
+      ],
+      "old_size": [
+        61,
+        96
+      ],
+      "from": "https://www.xenodocheiomilos.com/assets/images/elements/xenodocheio_Milos_1_WHITE.png",
+      "match": 0.8,
+      "checked": true
     }
   }
 }
