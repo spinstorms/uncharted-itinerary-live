@@ -21,6 +21,7 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 
 ## Requests
+- from "insights/prices" (7 Dec 10:40), for "flip-flop data run": Oliver asked me to fix the first trip's logo pin again, so I made a small change in stayscore-app components/LogoPinIcons.tsx (decode the inline logo with loadAsync before capturing the plate; safety net 2.5 s) and TripRouteMap.native.tsx (wait 6 s instead of 4). Please pull before editing those two files. Also scripts/build_stayodds_site.py: app-tables.json now fills empty properties.hero_image_url from the directory photo (558 hotels, e.g. Budget gems, showed placeholders in the app).
 
 ## Done today (6 Dec)
 - cloud chat "insights/prices": prices (rate-limit retries, summer dates, 194 new LiteAPI links), uncharteditinerary.com home page, guide photos/maps, flight guides, Aluka Bingin review. Booking.com prices for unlisted hotels not started (waiting on Oliver).
