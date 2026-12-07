@@ -1,1 +1,0 @@
-{"at": "2026-12-06T23:42:39Z", "method": "PATCH", "path": "/rest/v1/properties?id=eq.raffles-maldives-meradhoo", "headers": {"Accept": "application/json", "Content-type": "application/json", "Prefer": "return=minimal"}, "body": "{\"hero_image_url\": \"assets/card-photos/raffles-maldives-meradhoo.webp\"}", "workflow": "Set hand-picked hotel photos and brand logos"}
