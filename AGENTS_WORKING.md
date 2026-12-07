@@ -14,6 +14,9 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 6. Lines older than 12 hours with no commit from that session can be treated as finished.
 
 ## Now
+- 2026-12-07 21:00 · cloud chat "translations + SEO plan" (session_01LHrGLCy83i3rGLDRFa2W7C) · stayscore-app store rating: `lib/nearby.ts` (rating prompt part),
+  new `lib/storeReview.ts`, `lib/store.tsx` (shortlist call), `components/HotelDetailContent.tsx` (score explainer call), `app/_layout.tsx` (one line),
+  `components/TripHome.tsx` (Rate StayOdds row in the Appearance sheet), `modules/stayodds-widget-bridge/ios/StayOddsNearby.swift` (requestReview), i18n-dict, ota.txt, verify-next-build.py, CLAUDE_HANDOVER.md.
 - 2026-12-06 20:32 · cloud chat "flip-flop data run" (session_01LHrGLGXb1PscB8tLQAt5jt) resumes the paused logos work (Oliver "go"):
   same files as the walker/logos line had (`data/brand-logos.json`, `assets/brand-logos/`, `data/hotel-logos*.json`, `assets/hotel-logos/`,
   `data/hotel-sites-found.json`, `data/logo-downloads.json`, `data/hotel-logo-run.json`, logo scripts/workflows; stayscore-app logo files),
