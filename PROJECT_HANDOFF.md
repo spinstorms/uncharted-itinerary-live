@@ -1189,3 +1189,20 @@ Logos (Oliver: "I don't want any missing logos"):
 - Overnight: the 175 Flip-Flop hotels got photos/logos; their review lines now use "Flip-Flop Traveller score: {0}/100 • … • from his YouTube channel". Translated: that template (11 langs), "from his YouTube channel", (Not) recommended lines, Halcyon and Hotel Am Belvedere texts (batch 108, 11 langs). App: Appearance options (Automatic/Light/Dark, Midnight, Sunset) in all 11 languages, OTA fa92110.
 - Left: de/fr/es/it/pt-BR/ar machine fill for yesterday's new hotel lines comes from today's 09:23 free run.
 - 09:30: new "Budget gems" collection translated (batch 109, 11 langs). stayscore-app OTA/EAS workflows fixed: the data-slot step failed between 08:00 and 09:59 UTC because "08"/"09" was read as an octal number (now 10#$(date -u +%H)); Appearance-translation OTA shipped (cdfea78). Live check in ja/ar: new Flip-Flop hotel pages show only names and guests' own words in English. Translate run due 09:23 UTC fills de/fr/es/it/pt-BR/ar for the new hotels.
+
+### 7 Dec 2026 (10:20): partner outreach check-in (emails from 4 Dec)
+**Replies received**
+- **WhataHotel! (whatahotel@lorrainetravel.com), 4 Dec: a YES to the free route.** They work with UK partners (as an independent consultant; they would still issue a US 1099). We can start with free affiliate referral links. A custom-branded WhataHotel! portal is an optional $19,000 one-off later; NOT pursuing that (nothing paid). We replied today asking for the affiliate sign-up page and link format/tracking ID.
+- **Fora:** only automated emails (5 Dec invite, 6 Dec "expires in 5 days", 7 Dec "Welcome to the community"). Nobody has answered the fee waiver/deferral question across 3 attempts (4 Dec x2, 5 Dec). The invite expires around 11 Dec. The only human contact offered is their Zoom demo, so Oliver should decide whether to book it. No 4th email sent.
+- **Embark Beyond:** auto-reply only (4 Dec).
+- **Classic Travel, Stars Desk, Live Luxe Travel:** no reply.
+- Unrelated: Travel Codex (admin@travelcodex.com) has a soft bounce; Gmail stopped retrying on 7 Dec. Their mail server rejects mail, so drop them.
+
+**Sent today (follow-up 2, each in its original thread, with the App Store QR code and direct link)**
+- Classic Travel (lance@): asked for the affiliate application. New angle: a Classic Travel link on StayOdds pages of Virtuoso hotels.
+- Stars Desk (bookings@): new angle: a Stars Desk link on the StayOdds pages of Four Seasons and Marriott STARS hotels. Asked whether they take referral partners.
+- Live Luxe Travel (booking@): new angle: a set-up like their 10xTravel arrangement.
+- Embark Beyond (info@): pointed out that only the auto-reply came back, and asked who looks after creator or referral partnerships.
+- WhataHotel!: asked for the affiliate set-up details (see above).
+
+**Next:** check again on 10 Dec. Third and final attempt for anyone still silent, ending "if anything changes, keep me in mind". Once WhataHotel! sends links, add them to the StayOdds hotel pages (website and apps).
