@@ -1141,3 +1141,11 @@ Logos (Oliver: "I don't want any missing logos"):
   Palace/Yihe and Star Tower skipped, no exact match); 112 scores read but not saved before the run was stopped. LEFT: re-run
   the read (browser, trip.com page, /hotels/detail/?hotelId=<id> aggregateRating) and ingest with ingest_x.py rows
   [id,'trip.com',score,10,reviews,'',url,1] (add 'trip.com':'Trip.com' to NAMES).
+- 7 Dec 00:10 IMPORTANT FIX: apply-corrections.yml ran under the Supabase hold, which queued its writes inside the runner,
+  and the job never committed the queue, so every run since 6 Dec 10:10 was silently lost (Lindner status, the 7 wrong
+  Four Seasons videos, Rock House, The Halcyon). It now sets SUPABASE_FLUSHING=1 (writes go straight in, per Oliver's
+  "uploads any time" rule). Re-run done and checked in data/app-tables.json: all of them are in now, site rebuilt.
+  Same risk in add-expansion-batch.yml, add-named-hotels.yml, add-tl-awards.yml and probe-reviews.yml (hold on, no queue
+  commit): fix the same way before using them.
+- 7 Dec 00:15: app OTA with Regent's new wordmark and the first 12 sharp hotel logos. hires-hotel-logos.yml restarted with
+  the corrected checked-only filter (6 chunks); a check-in at 04:13 UTC finishes the app sync + OTA.
