@@ -1,56 +1,7 @@
 {
- "updatedAt": "2026-12-07T07:30:04+00:00",
+ "updatedAt": "2026-12-07T07:46:49+00:00",
  "note": "LiteAPI (Nuitee) hotel photos, licensed for display with bookings. Max 8 per hotel.",
- "matchedByName": [
-  {
-   "id": "eco-palms-house-sapa-retreat",
-   "name": "Eco Palms House - Sapa Retreat",
-   "liteapiName": "Eco Palms House - Sapa Retreat",
-   "liteapiId": "lp8300e"
-  },
-  {
-   "id": "grand-hyatt-amman",
-   "name": "Grand Hyatt Amman",
-   "liteapiName": "Grand Hyatt Amman",
-   "liteapiId": "lp2214d"
-  },
-  {
-   "id": "grand-hyatt-incheon",
-   "name": "Grand Hyatt Incheon",
-   "liteapiName": "Grand Hyatt Incheon",
-   "liteapiId": "lp1b3f7"
-  },
-  {
-   "id": "hyatt-place-bangkok-sukhumvit-1",
-   "name": "Hyatt Place Bangkok Sukhumvit 1",
-   "liteapiName": "Hyatt Place Bangkok Sukhumvit 1",
-   "liteapiId": "lp63fe6"
-  },
-  {
-   "id": "hyatt-place-dubai-al-rigga",
-   "name": "Hyatt Place Dubai Al Rigga",
-   "liteapiName": "Hyatt Place Dubai Al Rigga",
-   "liteapiId": "lp70ff7"
-  },
-  {
-   "id": "hyatt-regency-delhi",
-   "name": "Hyatt Regency Delhi",
-   "liteapiName": "Hyatt Regency Delhi",
-   "liteapiId": "lp22155"
-  },
-  {
-   "id": "pullman-tokyo-tamachi",
-   "name": "Pullman Tokyo Tamachi",
-   "liteapiName": "Pullman Tokyo Tamachi",
-   "liteapiId": "lpfdefe"
-  },
-  {
-   "id": "residence-inn-by-marriott-munich-central",
-   "name": "Residence Inn by Marriott Munich Central",
-   "liteapiName": "Residence Inn by Marriott Munich Central",
-   "liteapiId": "lp21e8a"
-  }
- ],
+ "matchedByName": [],
  "hotels": {
   "1-hotel-brooklyn-bridge": {
    "src": "liteapi",
@@ -51675,6 +51626,45 @@
     }
    ]
   },
+  "grand-hyatt-izmir-istinyepark": {
+   "src": "liteapi",
+   "liteapiId": "lp65583f97",
+   "liteapiName": "Grand Hyatt Izmir IstinyePark",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/517518183.jpg",
+     "c": "building"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/492907959.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/492907949.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/422262399.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/422272832.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/422262321.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/492907957.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/422269001.jpg",
+     "c": ""
+    }
+   ]
+  },
   "grand-hyatt-kuala-lumpur": {
    "src": "liteapi",
    "liteapiId": "lp64e44",
@@ -51749,6 +51739,45 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/255938803.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "grand-hyatt-sao-paulo": {
+   "src": "liteapi",
+   "liteapiId": "lp31d38",
+   "liteapiName": "Grand Hyatt São Paulo",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/535068240.jpg",
+     "c": "building"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/535068263.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/535068346.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/535068388.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/535068333.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/154282907.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/535068276.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/154282888.jpg",
      "c": ""
     }
    ]
@@ -67476,6 +67505,45 @@
     }
    ]
   },
+  "hyatt-place-london-heathrow-airport": {
+   "src": "liteapi",
+   "liteapiId": "lp4f3f5",
+   "liteapiName": "Hyatt Place London Heathrow Airport",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/ex_w3833h2308x5y0-c0d6f050_z.jpg",
+     "c": "hotel room"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_bf22dc5c_z.jpg",
+     "c": "dining"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_d7ae8a5d_z.jpg",
+     "c": "dining"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_d83d0c21_z.jpg",
+     "c": "breakfast"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_eb361e5f_z.jpg",
+     "c": "meeting room"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_f27a3eb4_z.jpg",
+     "c": "food"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_fe9523af_z.jpg",
+     "c": "meeting room"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_4453c7e2_z.jpg",
+     "c": "breakfast"
+    }
+   ]
+  },
   "hyatt-place-new-taipei-xinzhuang": {
    "src": "liteapi",
    "liteapiId": "lp6557e060",
@@ -70278,6 +70346,45 @@
     {
      "u": "https://static.cupid.travel/hotels/279702840.jpg",
      "c": ""
+    }
+   ]
+  },
+  "intercontinental-cairo-semiramis": {
+   "src": "liteapi",
+   "liteapiId": "lp1aa4f",
+   "liteapiName": "InterContinental Cairo Semiramis by IHG",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/372329819.jpg",
+     "c": "hotel building"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/372330046.jpg",
+     "c": "lobby"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/372330043.jpg",
+     "c": "view"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/445624999.jpg",
+     "c": "lobby"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/377756609.jpg",
+     "c": "bathroom"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/372330103.jpg",
+     "c": "living room"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/411834481.jpg",
+     "c": "hotel room"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/607614015.jpg",
+     "c": "building"
     }
    ]
   },
@@ -96896,6 +97003,45 @@
     }
    ]
   },
+  "novotel-cairo-airport": {
+   "src": "liteapi",
+   "liteapiId": "lp1ac1d",
+   "liteapiName": "Novotel Cairo Airport",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/619282326.jpg",
+     "c": "building"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/25185588.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/279745865.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/619282354.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/277751164.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/25185612.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/590602896.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/280565930.jpg",
+     "c": ""
+    }
+   ]
+  },
   "novotel-dakar": {
    "src": "liteapi",
    "liteapiId": "lp1b0c2",
@@ -122961,6 +123107,45 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/ex_54ad19a3_z.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "sofitel-fiji-resort-and-spa": {
+   "src": "liteapi",
+   "liteapiId": "lp655b92af",
+   "liteapiName": "Sofitel Fiji Resort & Spa",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/538625709.jpg",
+     "c": "building"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/612287687.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/479013242.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/612287857.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/612287907.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/612287709.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/612288042.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/479013425.jpg",
      "c": ""
     }
    ]
