@@ -1150,3 +1150,8 @@ Logos (Oliver: "I don't want any missing logos"):
 - 7 Dec 00:15: app OTA with Regent's new wordmark and the first 12 sharp hotel logos. hires-hotel-logos.yml restarted with
   the corrected checked-only filter (6 chunks); a check-in at 04:13 UTC finishes the app sync + OTA.
 - 7 Dec: staff-travel guide's Honolulu–San Francisco leg corrected to Hawaiian Airlines (Oliver). Booking.com price checks for unpriced hotels scheduled for Fri 11 Dec 08:00 (scheduled task).
+- 7 Dec 03:45: Appearance button on Home (beside the language button): Automatic / Light / Dark / Midnight / Sunset,
+  OTA'd to Android and iOS. lib/appearance.ts (Appearance.setColorScheme + saved choice, restored in app/_layout.tsx);
+  lib/theme.ts MidnightColors / SunsetColors; fixed dark colours in 34 screens wrapped in dkTone() so they follow the
+  look; HotelDetailContent uses darkStylesFor() per look. User guide updated. LEFT: check each screen on a phone in
+  Midnight and Sunset; widgets/Watch/CarPlay still follow the phone (native: would need a build to follow the app).
