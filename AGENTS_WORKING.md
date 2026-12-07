@@ -19,8 +19,6 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
   `data/hotel-sites-found.json`, `data/logo-downloads.json`, `data/hotel-logo-run.json`, logo scripts/workflows; stayscore-app logo files),
   plus `scripts/apply_corrections.py` and `delete`/`property_facts` entries in `data/property-corrections.json`; Supabase queue flush.
 
-- cloud chat "flip-flop data run" (23:15): sharper hotel logos — scripts/hires_hotel_logos.py, .github/workflows/hires-hotel-logos.yml,
-  assets/hotel-logos-hd/, data/hotel-logos-hd.json; app side (stayscore-app lib/hotelLogos.ts, components/BrandPlate.tsx, LogoPinIcons, TripRouteMap, plugin).
 
 ## Requests
 
