@@ -1173,3 +1173,10 @@ Logos (Oliver: "I don't want any missing logos"):
   placeholder (list in data/official-photo-ids.json). official-photos-for-ids.yml (new) finds each one's website via
   Places Text Search (trial credit, ~$5 total) and puts photo review sheets on probe-photos. LEFT: review sheets by eye,
   add picks to gallery-manual.json "photos", rebuild. Budget gems live (25 hotels). ibis Styles Siem Reap guest 91%.
+- 7 Dec 07:55: photos for the new Flip-Flop hotels, done in three pushes to data/gallery-manual.json "photos":
+  37 from the probe sheets, 46 read from each hotel's official page in the built-in browser (Marriott, IHG, Hilton,
+  Meliá, NH, Barceló, Thon, Accor, independents), 39 Hyatt-group hotels via Claude in Chrome (hyatt.com returns 429
+  to the built-in browser). Each push runs fetch-gallery.yml, then the rebuild. Still without a photo (no usable
+  image on their sites): elia-palatino (site shows only the group logo), holiday-inn-suites-shin-osaka (site down
+  for maintenance), royal-victoria-hotel (site has no photos). LEFT: confirm data/app-photos.json after the last run;
+  next app OTA picks them up (app reads the live photo map).
