@@ -22,7 +22,7 @@ import sys
 import urllib.parse
 import urllib.request
 from collections import Counter
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
 
@@ -3574,6 +3574,22 @@ def main() -> None:
                 else {}
             )
         price_snap = None if pid in wrong_lite else globals()["_price_snaps_loaded"].get(pid)
+        # Oliver 8 Dec 2026: hotels LiteAPI can't price get the Booking.com price for one night (2 adults), checked in the
+        # browser (data/booking-prices.json, kept 60 days). LiteAPI's price wins whenever there is one.
+        if not price_snap:
+            if "_bk_prices_loaded" not in globals():
+                _bkp = ROOT / "data" / "booking-prices.json"
+                globals()["_bk_prices_loaded"] = json.loads(_bkp.read_text(encoding="utf-8")) if _bkp.exists() else {}
+            _bk = globals()["_bk_prices_loaded"].get(pid)
+            if _bk and _bk.get("nightlyGbp") and str(_bk.get("checkedAt") or "") >= (datetime.now(timezone.utc) - timedelta(days=60)).strftime("%Y-%m-%d"):
+                price_snap = {
+                    "nightlyGbp": int(_bk["nightlyGbp"]),
+                    "label": f"From £{int(_bk['nightlyGbp']):,}/nt",
+                    "currency": "GBP",
+                    "source": "Booking.com price for one night, 2 adults, incl. taxes",
+                    "sampleCheckin": _bk.get("checkin"),
+                    "checkedAt": _bk.get("checkedAt"),
+                }
 
         rec = {
             "id": pid,
