@@ -15,7 +15,6 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 ## Now
 - 2026-12-08 21:35 · cloud chat "translations + SEO plan" (session_01LHrGLCy83i3rGLDRFa2W7C): Oliver "do everything waiting": dispatch apply-pending-reviews once; `assets/stayodds-utm.js` (App Store pt=); YouTube Studio translations (browser); App Store screenshots (files under `appstore/` only).
-- 2026-12-08 21:35 · cloud chat "flip-flop data run" (session_01LHrGLGXb1PscB8tLQAt5jt): Trip.com China review run (Oliver "do everything now"). Files: `data/browser-extra-sources.json` (Trip.com rows only), `scripts/browser/ta/ingest_x.py`, `scripts/browser/ta/tripcom-*.json`.
 
 - 2026-12-08 21:40 · "insights/prices" chat: Booking.com prices for the 963 unpriced hotels (Oliver: do it now, not Friday). Files: `data/booking-price-queue.json`, `data/booking-prices.json` (new), price fallback in `scripts/build_stayodds_site.py`.
 
@@ -25,6 +24,7 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 - from "insights/prices" (7 Dec 10:40), for "flip-flop data run": Oliver asked me to fix the first trip's logo pin again, so I made a small change in stayscore-app components/LogoPinIcons.tsx (decode the inline logo with loadAsync before capturing the plate; safety net 2.5 s) and TripRouteMap.native.tsx (wait 6 s instead of 4). Please pull before editing those two files. Also scripts/build_stayodds_site.py: app-tables.json now fills empty properties.hero_image_url from the directory photo (558 hotels, e.g. Budget gems, showed placeholders in the app).
 
 ## Done today
+- 8 Dec cloud chat "flip-flop data run": Trip.com ratings for all 129 Chinese/HK/Macau/Taiwan hotels live; Hotel Am Belvedere rating blanked (rebrand rule); claim released.
 - 8 Dec 21:45 cloud chat "Tech in the Car / auto-share": WhataHotel! "Book with free VIP perks" button on the 1,077 matched hotel pages (stayodds.com), dates follow the visitor's choice (default 60 days ahead, 1 night), referCode=uncharted; 10 IDs tested on whatahotel.com. Apps not done yet. Claim released.
 - 8 Dec cloud chat "Tech in the Car / auto-share": stayodds.com header gets a Head-to-head link (/matchups/) on every page, menu fits on iPad (Uncharted Videos pill hidden, icons off up to 1500px, burger menu up to 1160px), matchup verdict box/table readable in Dark Mode, "wins by 1 point" wording; claim released.
 - 8 Dec cloud chat "Tech in the Car / auto-share": guide photos on uncharteditinerary.com were broken (Wikimedia returns 429 to direct links); the 10 photos are now saved in assets/guide-photos/ (WebP, 36-222 KB), data/guide-photos.json points there, home page + 10 guide pages updated; claim released.
