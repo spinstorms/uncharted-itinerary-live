@@ -2170,6 +2170,8 @@ def render_seo_page(
             f'<a class="so2-btn-perks" id="detailPerksBtn" data-wh-id="{int(_wh_id)}" href="{_wh_href}" target="_blank" '
             f'rel="sponsored noopener noreferrer" title="Book through WhataHotel! for free extra perks; hotel points still count">'
             f'Book with free VIP perks &nearr;</a>'
+            '<p class="so2-perks-note">Usually breakfast for two, a hotel credit and an upgrade if available, booked through our partner WhataHotel! '
+            'This rate can be higher than Booking.com, so compare both.</p>'
         )
     so_hero_html = f"""
           <div class="so2-score">{so_ring}<div class="so2-verdict"><strong>{esc(so_verdict)}</strong><span>{esc(so_sub)}</span></div></div>
@@ -2315,7 +2317,7 @@ def render_seo_page(
   <script>if(window.self!==window.top||location.search.includes("embed=1"))document.documentElement.classList.add("is-embedded");</script>
   <style>.site-header{{background:#071323!important;}}html.is-embedded .site-header,html.is-embedded .site-footer,html.is-embedded .hub-back-link{{display:none!important;}}</style>
   <link rel="stylesheet" href="../../assets/styles.min.css?v=48" />
-  <link rel="stylesheet" href="../../assets/stayodds-hotel.css?v=13" />
+  <link rel="stylesheet" href="../../assets/stayodds-hotel.css?v=14" />
   <script data-goatcounter="https://stayodds.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
   <script type="text/javascript">
       (function(c,l,a,r,i,t,y){{
