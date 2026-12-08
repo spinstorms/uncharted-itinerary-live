@@ -14,6 +14,7 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 6. Lines older than 12 hours with no commit from that session can be treated as finished.
 
 ## Now
+- 2026-12-08 21:35 · cloud chat "translations + SEO plan" (session_01LHrGLCy83i3rGLDRFa2W7C): Oliver "do everything waiting": dispatch apply-pending-reviews once; `assets/stayodds-utm.js` (App Store pt=); YouTube Studio translations (browser); App Store screenshots (files under `appstore/` only).
 - 2026-12-08 21:30 · cloud chat "Tech in the Car / auto-share" (session_01LHrGLDzB5reqDycJRH6PzU): WhataHotel! perks booking button on matched hotel pages. Files: `scripts/build_stayodds_site.py` (hotel hero actions + date JS only), `assets/stayodds-hotel.css` (one new button rule), `data/whatahotel-ids.json` (read only).
 - 2026-12-06 20:32 · cloud chat "flip-flop data run" (session_01LHrGLGXb1PscB8tLQAt5jt) resumes the paused logos work (Oliver "go"):
   same files as the walker/logos line had (`data/brand-logos.json`, `assets/brand-logos/`, `data/hotel-logos*.json`, `assets/hotel-logos/`,
