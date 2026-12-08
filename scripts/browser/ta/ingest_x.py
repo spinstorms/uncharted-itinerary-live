@@ -3,13 +3,13 @@
 import json,sys,datetime
 rows=json.load(open(sys.argv[1]))
 W='data/browser-extra-sources.json'; D=json.load(open(W))
-NAMES={'booking':'Booking.com','expedia':'Expedia','hotels.com':'Hotels.com','telegraph':'The Telegraph','forbes':'Forbes Travel Guide','travelandleisure':'Travel + Leisure','holidaycheck':'HolidayCheck'}
+NAMES={'booking':'Booking.com','expedia':'Expedia','hotels.com':'Hotels.com','telegraph':'The Telegraph','forbes':'Forbes Travel Guide','travelandleisure':'Travel + Leisure','holidaycheck':'HolidayCheck','trip.com':'Trip.com'}
 CRITIC={'telegraph','forbes','travelandleisure','cntraveller'}
 day=datetime.date.today().isoformat(); added=[]; skipped=[]
 for id,src,score,scale,n,by,url,nm in rows:
     if (nm or 0)<0.5: skipped.append((id,src,'name')); continue
     name=NAMES.get(src) or ('Condé Nast Traveller' if 'cntraveller' in url else 'Condé Nast Traveler')
-    if src in ('booking','expedia','hotels.com','holidaycheck') and score is None: skipped.append((id,src,'no score')); continue
+    if src in ('booking','expedia','hotels.com','holidaycheck','trip.com') and score is None: skipped.append((id,src,'no score')); continue
     note=None
     if isinstance(score,str): note=score; score=None
     r={'source':name,'score':score,'scale':scale,'reviews':n,'url':url,'checked':day}

@@ -1259,3 +1259,10 @@ Logos (Oliver: "I don't want any missing logos"):
 2. Tested 10 random IDs on whatahotel.com: every one opened the right hotel with the perks block and "Referrer: uncharted". Their <title> always says "The Times Square EDITION" (their bug, cosmetic).
 3. Greg sent an API key (8 Dec 21:15, method=namerates by hotel name + city, returns rates and booking links with the referCode). NOT stored in this public repo. If live WhataHotel! prices are wanted, Oliver adds it as a GitHub secret (WHATAHOTEL_API_KEY) and a server-side job calls it; never put it in page or app code.
 4. To do: same button in the StayOdds apps (OTA if the hotel screen is JS; needs whatahotel id in app data); check the 43 pairs in data/whatahotel-review.json.
+- 8 Dec 22:00: Trip.com run for the 129 Chinese / Hong Kong / Macau / Taiwan hotels done (brought forward from Fri at
+  Oliver's request). Normal page loads in Oliver's Chrome; score/scale/review count read from each page's own
+  aggregateRating (what the page shows). All 129 names checked against ours (all match). Added to
+  data/browser-extra-sources.json as "Trip.com" (ingest_x.py now knows trip.com). Small samples kept for information
+  (e.g. The One Nanyuan 5, MGM Macau 28, Londoner Court 32). Ids: scripts/browser/ta/tripcom-china-ids.json.
+- 8 Dec: Hotel Am Belvedere (ex Lindner, Vienna): guest rating blanked via no_guest_rating (Oliver: apply the rebrand rule).
+- Oliver 8 Dec 21:30: NO MORE EAS BUILDS until he says he's happy; the current version is good. N66 stays written, not built.
