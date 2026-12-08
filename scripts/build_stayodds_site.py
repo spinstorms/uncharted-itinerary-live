@@ -2656,15 +2656,27 @@ def render_seo_page(
         if (!best) {{ txt.textContent = "No live perks rate came back for these dates. The perks button still opens WhataHotel! to check."; return; }}
         const cur = {{ USD: "$", EUR: "€", GBP: "£" }}[best.currency] || (best.currency + " ");
         const money = (n) => cur + Math.round(n).toLocaleString("en-GB");
-        const perks = String(best.perks || "").replace(/(WhataHotel!\s*)+/g, "WhataHotel! ").trim();
+        const perks = String(best.perks || "").replace(/(WhataHotel!\\s*)+/g, "WhataHotel! ").trim();
         const cxl = best.cancelBy ? new Date(best.cancelBy + "T12:00").toLocaleDateString("en-GB", {{ day: "numeric", month: "short" }}) : "";
         pb.href = best.url;
         if (book) {{ book.href = best.url; book.hidden = false; book.textContent = `Book with VIP perks · ${{money(best.total)}} ↗`; }}
+        pb.textContent = `Book with free VIP perks · ${{money(best.total)}} ↗`;
         if (btn) btn.hidden = true;
         txt.textContent = `${{money(best.total)}} total for your dates · ${{best.room}}${{perks ? " · Includes: " + perks : ""}}${{cxl ? " · Free cancellation until " + cxl : ""}}. This can be more than Booking.com, so compare both.`;
       }} catch (_) {{ txt.textContent = "Live perks prices aren't available right now. The perks button still opens WhataHotel!."; }}
     }};
     document.getElementById("whLiveBtn")?.addEventListener("click", () => {{ window.__whLiveOn = true; window.__whFetch(); }});
+    // live perks price loads by itself once the price box is on screen (one small call per visit)
+    (() => {{
+      const box = document.getElementById("whLive");
+      if (!box || !("IntersectionObserver" in window)) return;
+      const io = new IntersectionObserver((es) => {{
+        if (es.some((e) => e.isIntersecting)) {{ io.disconnect(); window.__whLiveOn = true; window.__whFetch(); }}
+      }}, {{ rootMargin: "200px" }});
+      io.observe(box);
+      const hero = document.getElementById("detailPerksBtn");
+      if (hero) io.observe(hero);
+    }})();
     document.getElementById("detailLiveRateBtn")?.addEventListener("click", () => {{ if (document.getElementById("whLive")) {{ window.__whLiveOn = true; window.__whFetch(); }} }});
 
     function updateDatedBookingLink() {{
