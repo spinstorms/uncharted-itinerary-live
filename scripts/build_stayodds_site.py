@@ -45,6 +45,12 @@ from stayodds_chrome import (  # noqa: E402
 )
 
 ROOT = Path(__file__).resolve().parent.parent
+# WhataHotel! (Lorraine Travel) booking partner, referral code "uncharted": {stayodds_id: whatahotel_hotel_id}
+# from scripts/match_whatahotel.py. Their links open the hotel with free WhataHotel! perks (Oliver, 8 Dec 2026).
+try:
+    WHATAHOTEL_IDS = json.loads((ROOT / "data" / "whatahotel-ids.json").read_text(encoding="utf-8"))
+except Exception:
+    WHATAHOTEL_IDS = {}
 SITE_URL = "https://uncharteditinerary.com"
 
 
@@ -2153,10 +2159,23 @@ def render_seo_page(
         + '</div>'
     ) if _spills else ""
 
+    _wh_id = WHATAHOTEL_IDS.get(slug)
+    perks_btn_html = ""
+    if _wh_id:
+        import datetime as _dtm
+        _d0 = _dtm.date.today() + _dtm.timedelta(days=60)
+        _wh_href = (f"https://www.whatahotel.com/booking/showRates.cfm?hotelID={int(_wh_id)}&amp;guests=2"
+                    f"&amp;checkIn={_d0.isoformat()}&amp;checkOut={(_d0 + _dtm.timedelta(days=1)).isoformat()}&amp;referCode=uncharted")
+        perks_btn_html = (
+            f'<a class="so2-btn-perks" id="detailPerksBtn" data-wh-id="{int(_wh_id)}" href="{_wh_href}" target="_blank" '
+            f'rel="sponsored noopener noreferrer" title="Book through WhataHotel! for free extra perks; hotel points still count">'
+            f'Book with free VIP perks &nearr;</a>'
+        )
     so_hero_html = f"""
           <div class="so2-score">{so_ring}<div class="so2-verdict"><strong>{esc(so_verdict)}</strong><span>{esc(so_sub)}</span></div></div>
           <div class="so2-actions">
             <a class="so2-btn-price" id="detailPrimaryBookingBtn" data-base-url="{esc(h['bookingUrl'])}" href="{esc(h['bookingUrl'])}" target="_blank" rel="{primary_book_rel}">Check live prices{price_bits} &nearr;</a>
+            {perks_btn_html}
             <div class="so2-actions-secondary">
               {yt_watch_btn(h, "Watch " + ("Short" if h.get("coverageType") == "Short Tour" else "review"), "btn btn-outline btn-yt-hero") if review_href else ""}
               <details class="so3-more"><summary class="btn btn-outline" aria-label="More actions">More <span aria-hidden="true">&#8943;</span></summary>
@@ -2296,7 +2315,7 @@ def render_seo_page(
   <script>if(window.self!==window.top||location.search.includes("embed=1"))document.documentElement.classList.add("is-embedded");</script>
   <style>.site-header{{background:#071323!important;}}html.is-embedded .site-header,html.is-embedded .site-footer,html.is-embedded .hub-back-link{{display:none!important;}}</style>
   <link rel="stylesheet" href="../../assets/styles.min.css?v=48" />
-  <link rel="stylesheet" href="../../assets/stayodds-hotel.css?v=12" />
+  <link rel="stylesheet" href="../../assets/stayodds-hotel.css?v=13" />
   <script data-goatcounter="https://stayodds.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
   <script type="text/javascript">
       (function(c,l,a,r,i,t,y){{
@@ -2612,6 +2631,12 @@ def render_seo_page(
     if (adEl && (qsParams.get("adults") || saved?.ad)) adEl.value = qsParams.get("adults") || saved.ad;
 
     function updateDatedBookingLink() {{
+      const perksBtn = document.getElementById("detailPerksBtn");
+      if (perksBtn) {{
+        let pci = ciEl?.value || "", pco = coEl?.value || "";
+        if (!(pci && pco && pco > pci)) {{ const d0 = addDays(today, 60); pci = fmtDate(d0); pco = fmtDate(addDays(d0, 1)); }}
+        perksBtn.href = `https://www.whatahotel.com/booking/showRates.cfm?hotelID=${{perksBtn.dataset.whId}}&guests=${{adEl?.value || "2"}}&checkIn=${{pci}}&checkOut=${{pco}}&referCode=uncharted`;
+      }}
       if (!bookBtn) return;
       const baseUrl = bookBtn.getAttribute("data-base-url") || bookBtn.href;
       const ci = ciEl?.value || "";
