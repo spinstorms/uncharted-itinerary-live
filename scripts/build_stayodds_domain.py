@@ -126,7 +126,7 @@ def rewrite_html_for_stayodds(html: str, page_kind: str) -> str:
     if "stayodds-trip-nav.js" not in html and "</body>" in html:
         html = html.replace("</body>", '  <script src="/assets/stayodds-trip-nav.js?v=4" defer></script>\n</body>', 1)
     if "stayodds-light.css" not in html and "</head>" in html:
-        html = html.replace("</head>", '  <link rel="stylesheet" href="/assets/stayodds-light.css?v=30" />\n</head>', 1)
+        html = html.replace("</head>", '  <link rel="stylesheet" href="/assets/stayodds-light.css?v=31" />\n</head>', 1)
     if "stayodds-i18n.js" not in html and "</head>" in html:
         html = html.replace("</head>", '  <script src="/assets/stayodds-i18n.js?v=9" defer></script>\n</head>', 1)
     # 2. Root-absolute assets, favicons, data preloads & banner CSS vars
@@ -347,7 +347,7 @@ def write_404_page(out_dir: Path) -> None:
   <link rel="icon" type="image/svg+xml" href="/assets/stayodds-favicon.svg?v=4" />
   <link rel="stylesheet" href="/assets/styles.min.css?v=48" />
 {STAYODDS_GA4_SNIPPET}
-  <link rel="stylesheet" href="/assets/stayodds-light.css?v=30" />
+  <link rel="stylesheet" href="/assets/stayodds-light.css?v=31" />
   <script src="/assets/stayodds-i18n.js?v=9" defer></script>
 </head>
 <body style="background:#f8f6f1;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px;">
@@ -758,6 +758,9 @@ def main() -> None:
     pill = (f'<a class="nav-app-pill" href="/app/">{apple}<span class="t-long">Get the app</span><span class="t-short">App</span></a>')
     _H2H_ICO = ('<svg class="so-ico" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" '
                 'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4l-4 4 4 4M3 8h12M17 12l4 4-4 4M21 16H9"/></svg>')
+    _PERKS_ICO = ('<svg class="so-ico" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" '
+                  'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="4" rx="1"/>'
+                  '<path d="M12 8v13M19 12v9H5v-9M7.5 8a2.5 2.5 0 0 1 0-5C11 3 12 8 12 8s1-5 4.5-5a2.5 2.5 0 0 1 0 5"/></svg>')
     _H2H_LANGS = {"it", "ar", "ja", "id", "fa", "zh-Hans", "ko", "es", "pt-BR", "fr", "de"}
     foot_links = [("/app/", "Get the app"), ("/guide/", "User guide"), ("/press/", "Press kit")]
     for page in DIST.rglob("*.html"):
@@ -774,6 +777,13 @@ def main() -> None:
                           lambda mm: mm.group(1) + f'\n        <a href="{pre}/matchups/"{_act}>\n          {_H2H_ICO}\n          Head-to-head\n        </a>', text, count=1, flags=re.S)
             text = re.sub(r'(<nav class="mobile-nav" id="mobileNav"[^>]*>.*?<a [^>]*mode=compare[^>]*>[^<]*</a>)',
                           lambda mm: mm.group(1) + f'\n      <a href="{pre}/matchups/">Head-to-head</a>', text, count=1, flags=re.S)
+        # VIP perks (/perks/) in the header menu, after Head-to-head (Oliver, 8 Dec 2026: people need to find it)
+        if "stayodds-clean-nav" in text and 'href="/perks/"' not in text.split("</header>", 1)[0]:
+            _pact = ' class="active"' if page.parts[-2:-1] == ("perks",) else ""
+            text = re.sub(r'(<nav class="nav-links stayodds-clean-nav"[^>]*>.*?<a href="[^"]*/matchups/"[^>]*>.*?</a>)',
+                          lambda mm: mm.group(1) + f'\n        <a href="/perks/"{_pact}>\n          {_PERKS_ICO}\n          VIP Perks\n        </a>', text, count=1, flags=re.S)
+            text = re.sub(r'(<nav class="mobile-nav" id="mobileNav"[^>]*>.*?<a href="[^"]*/matchups/">[^<]*</a>)',
+                          lambda mm: mm.group(1) + '\n      <a href="/perks/">VIP Perks</a>', text, count=1, flags=re.S)
         if 'class="header-actions">' in text and "nav-app-pill" not in text:
             text = text.replace('class="header-actions">', 'class="header-actions">' + pill, 1)
             if 'id="mobileNav"' in text:

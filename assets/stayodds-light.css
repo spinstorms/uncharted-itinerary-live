@@ -32,12 +32,12 @@ html .site-header .header-actions + div > button svg{stroke:var(--so-ink)!import
 html .site-header .mobile-nav,html .mobile-nav{background:var(--so-sand)!important;border-top:1px solid var(--so-line)}
 html .mobile-nav a{color:var(--so-ink)!important}
 html .mobile-nav a.active{color:var(--so-coral)!important}
-@media (max-width:1500px){html .site-header .nav-links a svg{display:none!important}html .site-header .nav-links a{padding-left:8px!important;padding-right:8px!important}html .site-header .nav-links{gap:2px!important}}
+@media (max-width:1860px){html .site-header .nav-links a svg{display:none!important}html .site-header .nav-links a{padding-left:8px!important;padding-right:8px!important}html .site-header .nav-links{gap:2px!important}}
 /* Uncharted Videos pill hidden: the "by The Uncharted Itinerary" line under the logo already links there, and the menu
    ran out of room on iPad (8 Dec 2026). It stays in the mobile menu. */
 html .site-header .nav-uncharted-pill{display:none!important}
-@media (min-width:1501px){html .site-header>.container.header-inner{max-width:1480px}}
-@media (max-width:1160px){html .site-header .nav-links,html .site-header .header-actions .nav-deals-btn{display:none!important}html .site-header .mobile-menu-btn{display:inline-flex!important}}
+@media (min-width:1501px){html .site-header>.container.header-inner{max-width:1480px}}@media (min-width:1861px){html .site-header>.container.header-inner{max-width:1820px}}
+@media (max-width:1360px){html .site-header .nav-links,html .site-header .header-actions .nav-deals-btn{display:none!important}html .site-header .mobile-menu-btn{display:inline-flex!important}}
 html .site-header .header-actions,html .site-header .stayodds-brand-group,html #so-lang{flex-shrink:0}
 
 /* Editorial Warm Page Headers (replacing harsh orange full-bleed bands) */
