@@ -155,7 +155,11 @@ def so_photo_strip(h: dict, raw_thumb: str, hero_src: str = "") -> str:
             f'<button type="button" class="so2-ph" data-ph="{i + off}" aria-label="{esc(h["name"])}, open photo {i + 1 + off}">'
             f'<img src="{esc(p)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" />{more}</button>'
         )
-    return f"<div class=\"so2-photos\" data-photos='{esc(big)}' data-name=\"{esc(h['name'])}\">{''.join(btns)}</div>"
+    # openly licensed photos (Wikimedia Commons) need their credit next to them (Oliver 8 Dec 2026: fill thin galleries)
+    creds = list(dict.fromkeys(p["cr"] for p in so_gallery(h["id"]) if isinstance(p, dict) and p.get("cr")))
+    credit = (f'<p class="so2-phcredit" style="font-size:12px;opacity:.7;margin:6px 2px 0">Photos: {esc("; ".join(creds))}, via Wikimedia Commons</p>'
+              if creds else "")
+    return f"<div class=\"so2-photos\" data-photos='{esc(big)}' data-name=\"{esc(h['name'])}\">{''.join(btns)}</div>{credit}"
 
 
 def _marriott_camref() -> str:
@@ -3775,7 +3779,7 @@ def main() -> None:
         return u if u.startswith("http") else f"https://uncharteditinerary.com/{u.lstrip('/')}" if u else ""
     (ROOT / "data" / "app-photos.json").write_text(
         json.dumps({"updatedAt": now_iso, "photos": {h["id"]: _abs(h.get("thumbnail")) for h in directory if h.get("thumbnail")},
-                    "galleries": {k: [p["u"] for p in v.get("photos", [])[:12]] for k, v in (_GALLERY or {}).items()}},
+                    "galleries": {k: [p["u"] for p in v.get("photos", []) if not p.get("cr")][:12] for k, v in (_GALLERY or {}).items()}},  # credited (Commons) photos stay web-only: the apps show no credit line
                    separators=(",", ":"), ensure_ascii=False),
         encoding="utf-8",
     )

@@ -25195,6 +25195,26 @@
      "w": 1938,
      "h": 868,
      "c": ""
+    },
+    {
+     "u": "https://static.wixstatic.com/media/6dd8e0_ef43e18d07e0467d9fc9c2fa0b557420~mv2.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.wixstatic.com/media/3cc082_cc4011e04c744e4ea4956636e7e9e7f2~mv2.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.wixstatic.com/media/3cc082_75eb92c2197740a3b96fd94fffdc54b8~mv2.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.wixstatic.com/media/3cc082_0ced3f5134c84897b84aa96ee5aff7a6~mv2.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.wixstatic.com/media/3cc082_8bbc0cb8a15249e1a1e52f697307831b~mv2.jpg",
+     "c": ""
     }
    ]
   },
@@ -25548,6 +25568,22 @@
      "u": "https://static.wixstatic.com/media/9d44a4_227996895ec84c3c9faf724d8bfb93a9%7Emv2.jpg/v1/fit/w_2500,h_1330,al_c/9d44a4_227996895ec84c3c9faf724d8bfb93a9%7Emv2.jpg",
      "w": 1800,
      "h": 1200,
+     "c": ""
+    },
+    {
+     "u": "https://static.wixstatic.com/media/9d44a4_227996895ec84c3c9faf724d8bfb93a9~mv2.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.wixstatic.com/media/9d44a4_e0f7811f9a9d4782a76f2c67c94f8331~mv2.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.wixstatic.com/media/9d44a4_9e669a3e238d4c95812fec0d0c66f545~mv2.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.wixstatic.com/media/9d44a4_94ff3652a77d4bb48ba87cf6f7302360~mv2.jpeg",
      "c": ""
     }
    ]
@@ -26240,6 +26276,11 @@
      "w": 1920,
      "h": 1080,
      "c": ""
+    },
+    {
+     "u": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/The_official_hotel_of_the_State_Hermitage_Museum_in_St._Petersburg_1912-1913_-_panoramio.jpg/1920px-The_official_hotel_of_the_State_Hermitage_Museum_in_St._Petersburg_1912-1913_-_panoramio.jpg",
+     "c": "",
+     "cr": "angelius1979, CC BY-SA 3.0"
     }
    ]
   },
@@ -27278,6 +27319,30 @@
      "u": "https://verinahotelsifnos.com/wp-content/uploads/2025/12/fb-sharing.jpg",
      "w": 1200,
      "h": 630,
+     "c": ""
+    },
+    {
+     "u": "https://verinahotelsifnos.com/wp-content/uploads/2019/12/GALLERY_VERINA-ASTRA_01-1.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://verinahotelsifnos.com/wp-content/uploads/2019/12/GALLERY_VERINA-ASTRA_02-1.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://verinahotelsifnos.com/wp-content/uploads/2019/12/GALLERY_VERINA-ASTRA_03-1.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://verinahotelsifnos.com/wp-content/uploads/2019/12/GALLERY_VERINA-ASTRA_04-1.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://verinahotelsifnos.com/wp-content/uploads/2019/12/GALLERY_VERINA-ASTRA_05-1.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://verinahotelsifnos.com/wp-content/uploads/2019/12/GALLERY_VERINA-ASTRA_08.jpg",
      "c": ""
     }
    ]
@@ -29527,6 +29592,91 @@
     {
      "u": "https://static.showit.co/1200/1F6Sy-VmRBu_jr9IiuVIww/210868/g-5-careyes-mexico-bungalows-playa-rosa-color-3261.jpg",
      "c": ""
+    }
+   ]
+  },
+  "caravelle-hotel": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Caravelle_Saigon-Facade-01.jpg/1920px-Caravelle_Saigon-Facade-01.jpg",
+     "c": "",
+     "cr": "Caravellesaigon, CC BY-SA 4.0"
+    },
+    {
+     "u": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Caravelle_in_the_Heart_of_Saigon_2.jpg/1920px-Caravelle_in_the_Heart_of_Saigon_2.jpg",
+     "c": "",
+     "cr": "BaonguyenCaravelas, CC BY-SA 4.0"
+    }
+   ]
+  },
+  "four-seasons-hotel-moscow": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Moscow_-_Close_view_of_Four_Seasons_Hotel.jpg/1920px-Moscow_-_Close_view_of_Four_Seasons_Hotel.jpg",
+     "c": "",
+     "cr": "Юрий Д.К., CC BY 4.0"
+    },
+    {
+     "u": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Four_Seasons_Hotel_Moscow_in_summer_sunset_light_2025_03.jpg/1920px-Four_Seasons_Hotel_Moscow_in_summer_sunset_light_2025_03.jpg",
+     "c": "",
+     "cr": "Юрий Д.К., CC BY 4.0"
+    },
+    {
+     "u": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Four_Seasons_Hotel_Moscow_-_Facade_details_-_2025_2.jpg/1920px-Four_Seasons_Hotel_Moscow_-_Facade_details_-_2025_2.jpg",
+     "c": "",
+     "cr": "Юрий Д.К., CC BY 4.0"
+    }
+   ]
+  },
+  "gran-hotel-manzana-kempinski-havana": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Gran_Hotel_Manzana_Kempinski%2C_La_Habana_%2850236030241%29.jpg/1920px-Gran_Hotel_Manzana_Kempinski%2C_La_Habana_%2850236030241%29.jpg",
+     "c": "",
+     "cr": "Robert Cutts, CC BY 2.0"
+    }
+   ]
+  },
+  "hotel-barriere-le-fouquet-s": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Fouquet%27s_Barri%C3%A8re_Paris.jpg/1920px-Fouquet%27s_Barri%C3%A8re_Paris.jpg",
+     "c": "",
+     "cr": "Grenouille vert, CC BY-SA 3.0"
+    },
+    {
+     "u": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Facade_de_l%27h%C3%B4tel_Fouquet%27s_-_rue_vernet.jpg/1920px-Facade_de_l%27h%C3%B4tel_Fouquet%27s_-_rue_vernet.jpg",
+     "c": "",
+     "cr": "Sophiecharra1, CC BY-SA 4.0"
+    },
+    {
+     "u": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/H%C3%B4tel_Fouquet%27s_Barri%C3%A8re_%287570478858%29.jpg/1920px-H%C3%B4tel_Fouquet%27s_Barri%C3%A8re_%287570478858%29.jpg",
+     "c": "",
+     "cr": "Alexandre Prevot, CC BY-SA 2.0"
+    },
+    {
+     "u": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Fouquets-Barriere.jpg/1920px-Fouquets-Barriere.jpg",
+     "c": "",
+     "cr": "Kiwipedia, CC BY-SA 3.0"
+    }
+   ]
+  },
+  "royal-victoria-hotel": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Royal_victoria_Hotel.jpg/1920px-Royal_victoria_Hotel.jpg",
+     "c": "",
+     "cr": "Wildtunis, CC BY-SA 4.0"
+    },
+    {
+     "u": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Hotel_Royal_Victoria_%C3%A0_Tunis_%28Ex_consulat_d%E2%80%99Angleterre%29.jpg/1920px-Hotel_Royal_Victoria_%C3%A0_Tunis_%28Ex_consulat_d%E2%80%99Angleterre%29.jpg",
+     "c": "",
+     "cr": "Youssefbensaad, CC BY-SA 4.0"
     }
    ]
   }

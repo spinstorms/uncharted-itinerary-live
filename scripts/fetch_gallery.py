@@ -129,7 +129,7 @@ def main() -> None:
                 if len(rec["photos"]) >= 12:
                     break
                 if p["u"] not in have:
-                    rec["photos"].append({"u": p["u"], "c": p.get("c") or ""})
+                    rec["photos"].append({"u": p["u"], "c": p.get("c") or "", **({"cr": p["cr"]} if p.get("cr") else {})})
                     have.add(p["u"])
             res[hid] = rec
     OUT.write_text(json.dumps({"updatedAt": datetime.now(timezone.utc).isoformat(timespec="seconds"),
