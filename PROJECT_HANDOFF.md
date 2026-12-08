@@ -1266,3 +1266,11 @@ Logos (Oliver: "I don't want any missing logos"):
   (e.g. The One Nanyuan 5, MGM Macau 28, Londoner Court 32). Ids: scripts/browser/ta/tripcom-china-ids.json.
 - 8 Dec: Hotel Am Belvedere (ex Lindner, Vienna): guest rating blanked via no_guest_rating (Oliver: apply the rebrand rule).
 - Oliver 8 Dec 21:30: NO MORE EAS BUILDS until he says he's happy; the current version is good. N66 stays written, not built.
+
+## 2026-12-08 21:35–23:00 · "Do everything waiting" (Oliver) — cloud chat "translations + SEO plan"
+1. Hotel name fixes (33 + Hyatt Zilara Cancun slug): already live (apply-pending-reviews ran 7 Dec 15:33); old Zilara address redirects.
+2. App Store campaign token: provider id 117846794 ("Oliver Khademi" account, which holds StayOdds). assets/stayodds-utm.js now adds pt=117846794&mt=8&ct=<campaign> to App Store links (commit dc3abbe).
+3. YouTube Studio title translations (Oliver approved, titles only, 11 languages): data/youtube-title-translations.json (115 videos/Shorts; names alone like "Diamond Beach 🇮🇩" stay English; all ≤ 100 characters).
+   Added through Studio's own Add language dialog with scripts/youtube/studio_title_translations_frame.js (paste into one Studio tab; it opens each video in a same-origin iframe). Languages YouTube already auto-translated (greyed out in the menu) are left as they are.
+   Status: see the line below when the run finishes.
+4. Not done on purpose: App Store screenshots (Oliver: not needed today; Friday 11 Dec 09:00 scheduled task still exists), no builds, no deletions.
