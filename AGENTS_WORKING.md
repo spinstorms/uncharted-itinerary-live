@@ -14,7 +14,6 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 6. Lines older than 12 hours with no commit from that session can be treated as finished.
 
 ## Now
-- 2026-12-08 18:25 · cloud chat "Tech in the Car / auto-share" (session_01LHrGLDzB5reqDycJRH6PzU): stayodds.com header (Head-to-head link, menu fitting on iPad) and matchup page colours. Files: `assets/stayodds-light.css` (header rules only), `scripts/build_stayodds_domain.py` (last every-page pass only), `scripts/stayodds_chrome.py` (header nav), `scripts/build_matchups.py` (CSS + verdict wording).
 - 2026-12-06 20:32 · cloud chat "flip-flop data run" (session_01LHrGLGXb1PscB8tLQAt5jt) resumes the paused logos work (Oliver "go"):
   same files as the walker/logos line had (`data/brand-logos.json`, `assets/brand-logos/`, `data/hotel-logos*.json`, `assets/hotel-logos/`,
   `data/hotel-sites-found.json`, `data/logo-downloads.json`, `data/hotel-logo-run.json`, logo scripts/workflows; stayscore-app logo files),
@@ -27,6 +26,7 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 - from "insights/prices" (7 Dec 10:40), for "flip-flop data run": Oliver asked me to fix the first trip's logo pin again, so I made a small change in stayscore-app components/LogoPinIcons.tsx (decode the inline logo with loadAsync before capturing the plate; safety net 2.5 s) and TripRouteMap.native.tsx (wait 6 s instead of 4). Please pull before editing those two files. Also scripts/build_stayodds_site.py: app-tables.json now fills empty properties.hero_image_url from the directory photo (558 hotels, e.g. Budget gems, showed placeholders in the app).
 
 ## Done today
+- 8 Dec cloud chat "Tech in the Car / auto-share": stayodds.com header gets a Head-to-head link (/matchups/) on every page, menu fits on iPad (Uncharted Videos pill hidden, icons off up to 1500px, burger menu up to 1160px), matchup verdict box/table readable in Dark Mode, "wins by 1 point" wording; claim released.
 - 8 Dec cloud chat "Tech in the Car / auto-share": guide photos on uncharteditinerary.com were broken (Wikimedia returns 429 to direct links); the 10 photos are now saved in assets/guide-photos/ (WebP, 36-222 KB), data/guide-photos.json points there, home page + 10 guide pages updated; claim released.
 - 7 Dec cloud chat "partners/booking links": matched WhataHotel! hotel IDs to StayOdds (1,077 confident, new files data/whatahotel-ids.json, data/whatahotel-review.json, scripts/match_whatahotel.py); no site/app links added yet; claim released.
 - 7 Dec cloud chat "translations + SEO plan": campaign tracking + Smart App Banner on every page, 250 matchups (/compare/a-vs-b/, /matchups/), 40 best-of pages (/best/), live; claim released. (6 Dec)

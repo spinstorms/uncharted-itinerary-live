@@ -220,7 +220,9 @@ CSS = """
 .mu-rel a{display:block;padding:12px 14px;border:1px solid #EDE7DF;border-radius:14px;text-decoration:none;color:#1D1916;font-weight:700;background:#fff}
 .mu-faq dt{font-weight:800;margin-top:12px}.mu-faq dd{margin:4px 0 0}
 @media (max-width:640px){.mu-vs{grid-template-columns:1fr}.mu-mid{padding:2px 0}.mu-wins{grid-template-columns:1fr}.mu-h{min-height:190px}}
-@media (prefers-color-scheme:dark){.mu-verdict{background:#2a1d14;border-color:#7c2d12}.mu-tab th,.mu-tab td{border-color:#3a332c}.mu-tab th{color:#c9bfb4}.mu-wins div,.mu-rel a{background:#1f1b18;border-color:#3a332c;color:#f3ede6}}
+/* The page stays light in Dark Mode (like the rest of stayodds.com), so these boxes do too: a dark box with
+   dark text was unreadable on iPad (Oliver, 8 Dec 2026). */
+.mu-verdict p{color:#3b302a}.mu-tab td{color:#1D1916}
 </style>
 """
 
@@ -278,7 +280,7 @@ def write_matchups(dist: Path, hotels: list[dict[str, Any]], template: str, comp
         url = f"{SITE}/compare/{slug}/"
         if winner:
             sw, sl = (pa, pb) if winner is a else (pb, pa)
-            verdict_head = f"{winner['name']} wins by {diff} points"
+            verdict_head = f"{winner['name']} wins by {diff} point{'' if diff == 1 else 's'}"
             verdict_line = f"StayOdds score {sw}% against {sl}% for {loser['name']}."
         else:
             verdict_head = "It's a tie"

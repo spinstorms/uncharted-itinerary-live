@@ -1248,3 +1248,8 @@ Logos (Oliver: "I don't want any missing logos"):
 1. Problem: home page and guide pages linked photos straight from upload.wikimedia.org; Wikimedia now answers those with 429 Too Many Requests, so the cards showed broken images.
 2. Done: downloaded the 10 Commons photos (all still exist) and saved them as WebP in assets/guide-photos/<guide-slug>.webp; data/guide-photos.json now uses /assets/guide-photos/... (credits and Commons links unchanged); index.html and guides/*/index.html updated in place.
 3. For new guides: save the photo into assets/guide-photos/ too. Don't hotlink Wikimedia. These photos are only on the website, never in the apps (bandwidth rule).
+
+## 8 Dec 2026 — stayodds.com header + matchup pages (cloud chat, session_01LHrGLDzB5reqDycJRH6PzU)
+1. Head-to-head link to /matchups/ added after Compare in the desktop menu and the mobile menu on every page (last every-page pass in scripts/build_stayodds_domain.py; marked active on matchup pages). "Head-to-head" translated in data/i18n-manual/<lang>.json.
+2. Menu was cut off on iPad ("Uncharted Vid…"): assets/stayodds-light.css (now ?v=30) hides the Uncharted Videos pill (the "by The Uncharted Itinerary" line under the logo already links there; still in the mobile menu), hides menu icons up to 1500 px, widens the header to 1480 px above that, and switches to the burger menu at 1160 px (was 1120). Checked with screenshots at 1100, 1180, 1376 and 1600 px.
+3. Matchup pages: the Dark Mode rules made the verdict box and table dark while the text stayed dark (unreadable). The page stays light like the rest of the site; removed those rules in scripts/build_matchups.py. "wins by 1 points" -> "wins by 1 point" (+ template in templates.json).

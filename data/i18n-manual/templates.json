@@ -5527,5 +5527,18 @@
 "ko": "1박 £{0}–£{1} (올인클루시브)",
 "pt-BR": "£{0}–£{1}/noite (all inclusive)",
 "zh-Hans": "£{0}–£{1}/晚（全包）"
+},
+"{s} wins by {0} point": {
+"ar": "{s} يفوز بفارق نقطة واحدة",
+"de": "{s} gewinnt mit {0} Punkt Vorsprung",
+"es": "{s} gana por {0} punto",
+"fa": "{s} با {0} امتیاز اختلاف برنده است",
+"fr": "{s} l'emporte de {0} point",
+"id": "{s} menang dengan selisih {0} poin",
+"it": "{s} vince di {0} punto",
+"ja": "{s}が{0}ポイント差で勝利",
+"ko": "{s}이(가) {0}점 차로 우세",
+"pt-BR": "{s} vence por {0} ponto",
+"zh-Hans": "{s} 以 {0} 分胜出"
 }
 }

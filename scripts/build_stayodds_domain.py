@@ -126,7 +126,7 @@ def rewrite_html_for_stayodds(html: str, page_kind: str) -> str:
     if "stayodds-trip-nav.js" not in html and "</body>" in html:
         html = html.replace("</body>", '  <script src="/assets/stayodds-trip-nav.js?v=4" defer></script>\n</body>', 1)
     if "stayodds-light.css" not in html and "</head>" in html:
-        html = html.replace("</head>", '  <link rel="stylesheet" href="/assets/stayodds-light.css?v=29" />\n</head>', 1)
+        html = html.replace("</head>", '  <link rel="stylesheet" href="/assets/stayodds-light.css?v=30" />\n</head>', 1)
     if "stayodds-i18n.js" not in html and "</head>" in html:
         html = html.replace("</head>", '  <script src="/assets/stayodds-i18n.js?v=9" defer></script>\n</head>', 1)
     # 2. Root-absolute assets, favicons, data preloads & banner CSS vars
@@ -347,7 +347,7 @@ def write_404_page(out_dir: Path) -> None:
   <link rel="icon" type="image/svg+xml" href="/assets/stayodds-favicon.svg?v=4" />
   <link rel="stylesheet" href="/assets/styles.min.css?v=48" />
 {STAYODDS_GA4_SNIPPET}
-  <link rel="stylesheet" href="/assets/stayodds-light.css?v=29" />
+  <link rel="stylesheet" href="/assets/stayodds-light.css?v=30" />
   <script src="/assets/stayodds-i18n.js?v=9" defer></script>
 </head>
 <body style="background:#f8f6f1;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px;">
@@ -753,12 +753,24 @@ def main() -> None:
                '.so-foot-app{display:flex;flex-wrap:wrap;gap:10px 18px;justify-content:center;margin:14px auto 0;font-weight:700}'
                '.so-foot-app a{color:inherit}</style>')
     pill = (f'<a class="nav-app-pill" href="/app/">{apple}<span class="t-long">Get the app</span><span class="t-short">App</span></a>')
+    _H2H_ICO = ('<svg class="so-ico" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" '
+                'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4l-4 4 4 4M3 8h12M17 12l4 4-4 4M21 16H9"/></svg>')
+    _H2H_LANGS = {"it", "ar", "ja", "id", "fa", "zh-Hans", "ko", "es", "pt-BR", "fr", "de"}
     foot_links = [("/app/", "Get the app"), ("/guide/", "User guide"), ("/press/", "Press kit")]
     for page in DIST.rglob("*.html"):
         text = page.read_text(encoding="utf-8")
         if "</body>" not in text or 'http-equiv="refresh"' in text or "window.location.replace" in text[:3000]:
             continue
         orig = text
+        # Head-to-head (the /matchups/ pages) in the header menu, after Compare (Oliver, 8 Dec 2026)
+        if "stayodds-clean-nav" in text and 'href="/matchups/"' not in text.split("</header>", 1)[0]:
+            lang = page.relative_to(DIST).parts[0] if len(page.relative_to(DIST).parts) > 1 else ""
+            _act = ' class="active"' if "/matchups/" in str(page) or "-vs-" in str(page) else ""
+            pre = f"/{lang}" if lang in _H2H_LANGS and (DIST / lang / "matchups").is_dir() else ""
+            text = re.sub(r'(<nav class="nav-links stayodds-clean-nav"[^>]*>.*?<a [^>]*(?:navStayOddsLink|mode=compare)[^>]*>.*?</a>)',
+                          lambda mm: mm.group(1) + f'\n        <a href="{pre}/matchups/"{_act}>\n          {_H2H_ICO}\n          Head-to-head\n        </a>', text, count=1, flags=re.S)
+            text = re.sub(r'(<nav class="mobile-nav" id="mobileNav"[^>]*>.*?<a [^>]*mode=compare[^>]*>[^<]*</a>)',
+                          lambda mm: mm.group(1) + f'\n      <a href="{pre}/matchups/">Head-to-head</a>', text, count=1, flags=re.S)
         if 'class="header-actions">' in text and "nav-app-pill" not in text:
             text = text.replace('class="header-actions">', 'class="header-actions">' + pill, 1)
             if 'id="mobileNav"' in text:
