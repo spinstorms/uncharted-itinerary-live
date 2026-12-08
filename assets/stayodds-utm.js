@@ -142,7 +142,9 @@
     try {
       var u = new URL(href, window.location.href);
       if (kind === "app-store-click") {
-        // App Store Connect campaign analytics also needs the provider token (pt); add it here once known.
+        // App Store Connect campaign analytics: provider token (pt, Oliver's provider 117846794) + campaign (ct).
+        u.searchParams.set("pt", "117846794");
+        u.searchParams.set("mt", "8");
         u.searchParams.set("ct", (c.utm_campaign || c.utm_source || "stayodds-web").slice(0, 40));
       } else {
         var ref = "utm_source=" + encodeURIComponent(c.utm_source || "stayodds.com") +
