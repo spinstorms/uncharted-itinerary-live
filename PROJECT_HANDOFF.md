@@ -1242,3 +1242,9 @@ Logos (Oliver: "I don't want any missing logos"):
 ### 8 Dec 2026 11:20 · Android exit confirmation (insights/prices chat)
 1. Google Play tester feedback: ask before closing the app on Back. stayscore-app app/_layout.tsx (RootStack) now adds a BackHandler: when there is nothing to go back to, it shows "Close StayOdds?" with Cancel / Exit (translated in lib/i18n-dict.json). Everywhere else Back works as before.
 2. Shipped as an OTA (commit f63fb0e). No native build needed.
+
+
+## 8 Dec 2026 — guide photos fixed (uncharteditinerary.com)
+1. Problem: home page and guide pages linked photos straight from upload.wikimedia.org; Wikimedia now answers those with 429 Too Many Requests, so the cards showed broken images.
+2. Done: downloaded the 10 Commons photos (all still exist) and saved them as WebP in assets/guide-photos/<guide-slug>.webp; data/guide-photos.json now uses /assets/guide-photos/... (credits and Commons links unchanged); index.html and guides/*/index.html updated in place.
+3. For new guides: save the photo into assets/guide-photos/ too. Don't hotlink Wikimedia. These photos are only on the website, never in the apps (bandwidth rule).
