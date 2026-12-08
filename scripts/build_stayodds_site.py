@@ -3581,14 +3581,14 @@ def main() -> None:
         if not price_snap:
             if "_bk_prices_loaded" not in globals():
                 _bkp = ROOT / "data" / "booking-prices.json"
-                globals()["_bk_prices_loaded"] = json.loads(_bkp.read_text(encoding="utf-8")) if _bkp.exists() else {}
+                globals()["_bk_prices_loaded"] = (json.loads(_bkp.read_text(encoding="utf-8")).get("prices") or {}) if _bkp.exists() else {}
             _bk = globals()["_bk_prices_loaded"].get(pid)
             if _bk and _bk.get("nightlyGbp") and str(_bk.get("checkedAt") or "") >= (datetime.now(timezone.utc) - timedelta(days=60)).strftime("%Y-%m-%d"):
                 price_snap = {
                     "nightlyGbp": int(_bk["nightlyGbp"]),
                     "label": f"From £{int(_bk['nightlyGbp']):,}/nt",
                     "currency": "GBP",
-                    "source": "Booking.com price for one night, 2 adults, incl. taxes",
+                    "source": "Booking.com price for one night, 2 adults",
                     "sampleCheckin": _bk.get("checkin"),
                     "checkedAt": _bk.get("checkedAt"),
                 }

@@ -17,7 +17,7 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 - 2026-12-08 22:30 · Claude Code (Mac) "PostRelay iOS": new PostRelay pages only: `postrelay/index.html`, `postrelay/privacy/`, `postrelay/terms/`, `postrelay/support/` (new folder, nothing else touched).
 - 2026-12-08 21:35 · cloud chat "translations + SEO plan" (session_01LHrGLCy83i3rGLDRFa2W7C): Oliver "do everything waiting": dispatch apply-pending-reviews once; `assets/stayodds-utm.js` (App Store pt=); YouTube Studio translations (browser); App Store screenshots (files under `appstore/` only).
 
-- 2026-12-08 21:40 · "insights/prices" chat: Booking.com prices for the 963 unpriced hotels (Oliver: do it now, not Friday). Files: `data/booking-price-queue.json`, `data/booking-prices.json` (new), price fallback in `scripts/build_stayodds_site.py`.
+- 2026-12-08 · "insights/prices" chat: DONE Booking.com prices (300 hotels, data/booking-prices.json), Careyes split, Booking photos for 25 thin galleries.
 
 ## Requests
 - from "insights/prices" (7 Dec 15:10), FYI for everyone: scripts/build_stayodds_site.py now keeps data/app-tables.json to the hotels the website lists (51 merged/removed hotels, e.g. crown-sydney, dropped with their child rows), so the apps never show a hotel with no details. No change to property-corrections.json.
