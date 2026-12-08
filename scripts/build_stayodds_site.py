@@ -2167,11 +2167,12 @@ def render_seo_page(
         _wh_href = (f"https://www.whatahotel.com/booking/showRates.cfm?hotelID={int(_wh_id)}&amp;guests=2"
                     f"&amp;checkIn={_d0.isoformat()}&amp;checkOut={(_d0 + _dtm.timedelta(days=1)).isoformat()}&amp;referCode=uncharted")
         perks_btn_html = (
-            f'<a class="so2-btn-perks" id="detailPerksBtn" data-wh-id="{int(_wh_id)}" href="{_wh_href}" target="_blank" '
+            f'<a class="so2-btn-perks" id="detailPerksBtn" data-wh-id="{int(_wh_id)}" data-wh-name="{esc(h["name"])}" '
+            f'data-wh-city="{esc((h.get("location") or "").split(",")[0].strip())}" href="{_wh_href}" target="_blank" '
             f'rel="sponsored noopener noreferrer" title="Book through WhataHotel! for free extra perks; hotel points still count">'
             f'Book with free VIP perks &nearr;</a>'
             '<p class="so2-perks-note">Usually breakfast for two, a hotel credit and an upgrade if available, booked through our partner WhataHotel! '
-            'This rate can be higher than Booking.com, so compare both.</p>'
+            'This rate can be higher than Booking.com, so compare both. <a href="/perks/">All hotels with perks</a></p>'
         )
     so_hero_html = f"""
           <div class="so2-score">{so_ring}<div class="so2-verdict"><strong>{esc(so_verdict)}</strong><span>{esc(so_sub)}</span></div></div>
@@ -2191,6 +2192,12 @@ def render_seo_page(
             </div>
           </div>"""
 
+    perks_row_html = (
+        '<div class="so2-perks-row" id="whLive"><div class="so2-perks-row-txt"><strong>VIP perks rate</strong>'
+        '<span id="whLiveTxt">Breakfast for two, a hotel credit and an upgrade if available, through our partner WhataHotel!</span></div>'
+        '<button type="button" class="so2-btn-perks" id="whLiveBtn">Check VIP perks price</button>'
+        f'<a class="so2-btn-perks" id="whLiveBook" href="{_wh_href}" target="_blank" rel="sponsored noopener noreferrer" hidden>Book with VIP perks &nearr;</a></div>'
+    ) if _wh_id else ""
     so_dates_html = f"""
           <section class="so2-dates" id="so2-dates" aria-label="Choose your dates">
             <div class="so2-dates-head"><strong>When are you going?</strong><span id="soDatesPicked"></span></div>
@@ -2209,6 +2216,7 @@ def render_seo_page(
                 {f"Indicative: <strong>{esc(h['priceSnapshot']['label'])}</strong>" if h.get("priceSnapshot") else date_hint}
               </div>
             </div>
+            {perks_row_html}
           </section>
 {DETAIL_OTA_STRIP}"""
 
@@ -2317,7 +2325,7 @@ def render_seo_page(
   <script>if(window.self!==window.top||location.search.includes("embed=1"))document.documentElement.classList.add("is-embedded");</script>
   <style>.site-header{{background:#071323!important;}}html.is-embedded .site-header,html.is-embedded .site-footer,html.is-embedded .hub-back-link{{display:none!important;}}</style>
   <link rel="stylesheet" href="../../assets/styles.min.css?v=48" />
-  <link rel="stylesheet" href="../../assets/stayodds-hotel.css?v=14" />
+  <link rel="stylesheet" href="../../assets/stayodds-hotel.css?v=16" />
   <script data-goatcounter="https://stayodds.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
   <script type="text/javascript">
       (function(c,l,a,r,i,t,y){{
@@ -2632,12 +2640,43 @@ def render_seo_page(
     if (coEl && !coEl.value) coEl.value = qsParams.get("checkout") || (whenQ && fmtDate(whenQ.range[1])) || saved?.co || fmtDate(defCo);
     if (adEl && (qsParams.get("adults") || saved?.ad)) adEl.value = qsParams.get("adults") || saved.ad;
 
+    // Live WhataHotel! perks price: only after the visitor asks (button), then it follows their dates.
+    // Small answers (about 1 KB) from our Supabase function, cached 30 minutes, to keep egress tiny.
+    window.__whFetch = async function () {{
+      const pb = document.getElementById("detailPerksBtn"), txt = document.getElementById("whLiveTxt");
+      const btn = document.getElementById("whLiveBtn"), book = document.getElementById("whLiveBook");
+      const ci = ciEl?.value || "", co = coEl?.value || "", ad = adEl?.value || "2";
+      if (!pb || !txt || !(ci && co && co > ci)) return;
+      txt.textContent = "Checking live perks prices…";
+      try {{
+        const q = new URLSearchParams({{ id: pb.dataset.whId, name: pb.dataset.whName || "", city: pb.dataset.whCity || "", checkin: ci, checkout: co, adults: ad }});
+        const r = await fetch("https://yfupehkygkkccybefuam.supabase.co/functions/v1/whatahotel-rates?" + q.toString());
+        const d = r.ok ? await r.json() : null;
+        const best = d && d.rates && d.rates[0];
+        if (!best) {{ txt.textContent = "No live perks rate came back for these dates. The perks button still opens WhataHotel! to check."; return; }}
+        const cur = {{ USD: "$", EUR: "€", GBP: "£" }}[best.currency] || (best.currency + " ");
+        const money = (n) => cur + Math.round(n).toLocaleString("en-GB");
+        const perks = String(best.perks || "").replace(/(WhataHotel!\s*)+/g, "WhataHotel! ").trim();
+        const cxl = best.cancelBy ? new Date(best.cancelBy + "T12:00").toLocaleDateString("en-GB", {{ day: "numeric", month: "short" }}) : "";
+        pb.href = best.url;
+        if (book) {{ book.href = best.url; book.hidden = false; book.textContent = `Book with VIP perks · ${{money(best.total)}} ↗`; }}
+        if (btn) btn.hidden = true;
+        txt.textContent = `${{money(best.total)}} total for your dates · ${{best.room}}${{perks ? " · Includes: " + perks : ""}}${{cxl ? " · Free cancellation until " + cxl : ""}}. This can be more than Booking.com, so compare both.`;
+      }} catch (_) {{ txt.textContent = "Live perks prices aren't available right now. The perks button still opens WhataHotel!."; }}
+    }};
+    document.getElementById("whLiveBtn")?.addEventListener("click", () => {{ window.__whLiveOn = true; window.__whFetch(); }});
+    document.getElementById("detailLiveRateBtn")?.addEventListener("click", () => {{ if (document.getElementById("whLive")) {{ window.__whLiveOn = true; window.__whFetch(); }} }});
+
     function updateDatedBookingLink() {{
       const perksBtn = document.getElementById("detailPerksBtn");
       if (perksBtn) {{
         let pci = ciEl?.value || "", pco = coEl?.value || "";
         if (!(pci && pco && pco > pci)) {{ const d0 = addDays(today, 60); pci = fmtDate(d0); pco = fmtDate(addDays(d0, 1)); }}
         perksBtn.href = `https://www.whatahotel.com/booking/showRates.cfm?hotelID=${{perksBtn.dataset.whId}}&guests=${{adEl?.value || "2"}}&checkIn=${{pci}}&checkOut=${{pco}}&referCode=uncharted`;
+      }}
+      if (perksBtn && window.__whLiveOn) {{
+        clearTimeout(window.__whT);
+        window.__whT = setTimeout(() => window.__whFetch && window.__whFetch(), 500);
       }}
       if (!bookBtn) return;
       const baseUrl = bookBtn.getAttribute("data-base-url") || bookBtn.href;

@@ -558,6 +558,9 @@ def main() -> None:
     list_paths += write_matchups(DIST, hotels, load_template("hotels/index.html"), compute_stayodds_py)
     from build_best_pages import write_best_pages
     list_paths += write_best_pages(DIST, hotels, load_template("hotels/index.html"), compute_stayodds_py)
+    # /perks/: hotels bookable with free VIP perks through travel-agent partners (WhataHotel! first)
+    from build_perks_page import write_perks_page
+    list_paths += write_perks_page(DIST, hotels, load_template("hotels/index.html"), compute_stayodds_py)
     # share cards (website and apps): every hotel's sources, ranks, price and photo in one small file
     from build_insights import share_facts
     from build_stayodds_site import get_best_months_py

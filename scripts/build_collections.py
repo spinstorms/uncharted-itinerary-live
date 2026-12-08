@@ -388,9 +388,20 @@ def write_collections(dist: Path, hotels: list[dict[str, Any]], template: str, c
         if "<!--SO_COLLECTIONS_STRIP-->" in text:
             home.write_text(text.replace("<!--SO_COLLECTIONS_STRIP-->", strip, 1), encoding="utf-8")
     # data for the apps: ids only (the apps already have every hotel)
+    app_cols = [{"slug": c["slug"], "title": c["title"], "short": c["short"], "sub": c["sub"],
+                 "ids": [h["id"] for h in sel[c["slug"]]]} for c in live]
+    # apps only: hotels bookable with free VIP perks (the website has its own /perks/ page, built by build_perks_page.py)
+    try:
+        _wh = json.loads((Path(__file__).resolve().parent.parent / "data" / "whatahotel-ids.json").read_text(encoding="utf-8"))
+        _pk = sorted((h for h in hotels if h["id"] in _wh), key=lambda h: (-(score(h) or 0), h["name"].lower()))
+        if _pk:
+            app_cols.insert(0, {"slug": "vip-perks", "title": "Hotels with free VIP perks", "short": "VIP perks",
+                                "sub": "Book through our travel-agent partner for extras like breakfast, a hotel credit and an upgrade.",
+                                "ids": [h["id"] for h in _pk]})
+    except (OSError, ValueError):
+        pass
     (dist / "data" / "stayodds-collections.json").write_text(json.dumps({
-        "collections": [{"slug": c["slug"], "title": c["title"], "short": c["short"], "sub": c["sub"],
-                         "ids": [h["id"] for h in sel[c["slug"]]]} for c in live]},
+        "collections": app_cols},
         separators=(",", ":"), ensure_ascii=False), encoding="utf-8")
     return paths
 

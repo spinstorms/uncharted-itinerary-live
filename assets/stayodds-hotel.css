@@ -201,4 +201,6 @@ a.so-ge-tile:hover{background:#F0E8DD}
 /* WhataHotel! perks booking button (8 Dec 2026): secondary to "Check live prices", same height */
 .so2-btn-perks{background:#fff!important;color:#B8400F!important;border:1.5px solid #E8501A!important;text-decoration:none;font-weight:900;font-size:14.5px;padding:11px 18px;border-radius:16px!important;display:inline-flex;align-items:center;justify-content:center;min-height:44px;flex:1 1 190px;box-sizing:border-box}
 .so2-btn-perks:hover{background:#FFF4EC!important}
+.so2-perks-live{flex:1 1 100%;margin:2px 0 0;font-size:13px;line-height:1.45;color:#3B302A}.so2-perks-live strong{color:#B8400F}.so2-perks-live button{background:none;border:0;padding:0;color:#B8400F;font:inherit;font-weight:800;text-decoration:underline;cursor:pointer;min-height:32px}
+.so2-perks-row{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin-top:12px;padding:12px 14px;border:1.5px solid #F3C9AE;border-radius:16px;background:#FFF8F2}.so2-perks-row-txt{flex:1 1 260px;font-size:13.5px;line-height:1.45;color:#3B302A}.so2-perks-row-txt strong{display:block;color:#B8400F;font-size:14.5px}.so2-perks-row .so2-btn-perks{flex:0 0 auto;cursor:pointer;font-family:inherit}
 .so2-perks-note{flex:1 1 100%;margin:2px 0 0;font-size:12.5px;line-height:1.45;color:#6B5E55}
