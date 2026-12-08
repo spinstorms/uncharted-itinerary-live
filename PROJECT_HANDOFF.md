@@ -1274,3 +1274,9 @@ Logos (Oliver: "I don't want any missing logos"):
    Added through Studio's own Add language dialog with scripts/youtube/studio_title_translations_frame.js (paste into one Studio tab; it opens each video in a same-origin iframe). Languages YouTube already auto-translated (greyed out in the menu) are left as they are.
    Status: see the line below when the run finishes.
 4. Not done on purpose: App Store screenshots (Oliver: not needed today; Friday 11 Dec 09:00 scheduled task still exists), no builds, no deletions.
+
+## 8 Dec 2026 22:30 — WhataHotel! perks in the apps + compare note (cloud chat session_01LHrGLDzB5reqDycJRH6PzU)
+1. Apps (stayscore-app branch app-duo-foldables-and-website-parity, 92826dd, OTA to iOS + Android): Prices section (components/WhenBox.tsx) shows "Book with free VIP perks" under the Booking.com button for the 1,077 hotels in lib/whatahotelIds.json (a copy of data/whatahotel-ids.json; refresh it and send an OTA when matches are added). Link uses the chosen dates and adults, referCode=uncharted.
+2. Under the button, in the apps and on stayodds.com hotel pages: "Usually breakfast for two, a hotel credit and an upgrade if available, booked through our partner WhataHotel! This rate can be higher than Booking.com, so compare both." (Oliver: perks rate may cost more, so offer both.) 11 languages.
+3. Greg's API (method=namerates, by hotel name + city; returns live room rates in USD, perks per rate, cancel date and a booking link with referCode) tested OK on 8 Dec. Key is NOT in the repos. To show live perks prices: a Supabase Edge Function (like live-hotel-rates) with the key as a Supabase secret WHATAHOTEL_API_KEY, called by the apps and site for the chosen dates. Not built yet.
+4. Still to do: the 43 pairs in data/whatahotel-review.json.
