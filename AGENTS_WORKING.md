@@ -14,7 +14,7 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 6. Lines older than 12 hours with no commit from that session can be treated as finished.
 
 ## Now
-- 2026-12-08 22:30 · Claude Code (Mac) "PostRelay iOS": new PostRelay pages only: `postrelay/index.html`, `postrelay/privacy/`, `postrelay/terms/`, `postrelay/support/` (new folder, nothing else touched).
+- 2026-12-08 22:30 · Claude Code (Mac) "PostRelay iOS": new PostRelay pages only: `postrelay/index.html`, `postrelay/privacy/`, `postrelay/terms/`, `postrelay/support/`, `postrelay/data-deletion/` (new folder, nothing else touched).
 - 2026-12-08 21:35 · cloud chat "translations + SEO plan" (session_01LHrGLCy83i3rGLDRFa2W7C): Oliver "do everything waiting": dispatch apply-pending-reviews once; `assets/stayodds-utm.js` (App Store pt=); YouTube Studio translations (browser); App Store screenshots (files under `appstore/` only).
 
 - 2026-12-08 · "insights/prices" chat: DONE Booking.com prices (300 hotels, data/booking-prices.json), Careyes split, Booking photos for 25 thin galleries.
