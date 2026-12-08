@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T21:31:16Z",
+  "updatedAt": "2026-12-08T21:36:17Z",
   "channel": {
     "channelId": "UCtSEMj7vSYDUYbDeIumnEOw",
     "handle": "@TheUnchartedItinerary",
@@ -1603,7 +1603,7 @@
       "isShort": false,
       "thumbnail": "https://i.ytimg.com/vi/n9RsiNReoFI/maxresdefault.jpg",
       "fallbackThumbnail": "https://i3.ytimg.com/vi/n9RsiNReoFI/hqdefault.jpg",
-      "views": 606,
+      "views": 607,
       "category": "Bali & Indonesia",
       "location": "Komodo National Park, Indonesia",
       "chapters": [
@@ -1671,31 +1671,22 @@
           "url": "https://stayodds.com/stayodds/taaktana-labuan-bajo/"
         },
         {
-          "title": "🍎 iPhone app (with Apple Watch & widgets)",
+          "title": "🏨 Compare 4,000+ luxury hotels",
           "section": "Promotions & Codes",
-          "category": "Travel & Perks",
+          "category": "Hotels & Booking",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "",
+          "url": "https://stayodds.com/"
+        },
+        {
+          "title": "📱 StayOdds iPhone app",
+          "section": "Promotions & Codes",
+          "category": "Hotels & Booking",
           "badge": "From Video",
           "buttonLabel": "Open Link",
           "promoCode": "",
           "url": "https://apps.apple.com/app/id6839838086"
-        },
-        {
-          "title": "🌍 Web:  · Android coming soon",
-          "section": "Promotions & Codes",
-          "category": "Travel & Perks",
-          "badge": "From Video",
-          "buttonLabel": "Open Link",
-          "promoCode": "",
-          "url": "https://stayodds.com"
-        },
-        {
-          "title": "🎁 All travel deals, eSIM discount codes & our full packing gear",
-          "section": "Promotions & Codes",
-          "category": "Travel & Perks",
-          "badge": "From Video",
-          "buttonLabel": "Open Link",
-          "promoCode": "",
-          "url": "https://live.uncharteditinerary.com/links/"
         },
         {
           "title": "Holafly Unlimited Travel eSIM",
@@ -1707,31 +1698,22 @@
           "url": "https://holafly.sjv.io/Tripready"
         },
         {
-          "title": "Saily eSIM (by Nord Security)",
+          "title": "Airalo eSIM",
           "section": "Promotions & Codes",
           "category": "Travel & Perks",
           "badge": "From Video",
           "buttonLabel": "Open Link",
           "promoCode": "TRIPREADY",
-          "url": "https://saily.tpx.lu/bIVFTBvq"
-        },
-        {
-          "title": "Airalo Global & Regional eSIMs",
-          "section": "Promotions & Codes",
-          "category": "Travel & Perks",
-          "badge": "From Video",
-          "buttonLabel": "Open Link",
-          "promoCode": "",
           "url": "https://airalo.tpx.lu/WSdkjcJz"
         },
         {
-          "title": "Klook Travel Activities & Airport Transfers",
+          "title": "Saily eSIM",
           "section": "Promotions & Codes",
           "category": "Travel & Perks",
           "badge": "From Video",
           "buttonLabel": "Open Link",
           "promoCode": "",
-          "url": "https://klook.tpx.lu/TsCmTC1L"
+          "url": "https://saily.tpx.lu/bIVFTBvq"
         },
         {
           "title": "American Express Preferred Rewards Gold (UK)",
@@ -1752,22 +1734,22 @@
           "url": "https://marriottbonvoy.currensea.co.uk/refer-a-friend?utm_source=refer-a-friend&friend-referral-code=OKM2ZH"
         },
         {
-          "title": "Wise Multi-Currency Travel Card (spend abroad with no hidden FX fees)",
+          "title": "Wise travel card",
           "section": "Promotions & Codes",
           "category": "Travel & Perks",
           "badge": "From Video",
           "buttonLabel": "Open Link",
-          "promoCode": "",
+          "promoCode": "OKM2ZH",
           "url": "https://wise.com/invite/dic/oliverarrashk"
         },
         {
-          "title": "Insta360 Luna Ultra, DJI Osmo Pocket 4P, DJI Mic Mini 2 & our full Pocke",
+          "title": "Freetrade Commission-Free Investing",
           "section": "Promotions & Codes",
-          "category": "Travel & Perks",
-          "badge": "From Video",
-          "buttonLabel": "Open Link",
+          "category": "Everyday Perks",
+          "badge": "Free Share £3–£200",
+          "buttonLabel": "Get Free Share",
           "promoCode": "",
-          "url": "https://live.uncharteditinerary.com/cameras/"
+          "url": "https://magic.freetrade.io/join/oliver/238af2d9"
         },
         {
           "title": "Fuse Energy UK",
@@ -1779,13 +1761,229 @@
           "url": "https://www.fuseenergy.com/"
         },
         {
-          "title": "Freetrade Commission-Free Investing",
+          "title": "Booking.com",
           "section": "Promotions & Codes",
-          "category": "Everyday Perks",
-          "badge": "Free Share £3–£200",
-          "buttonLabel": "Get Free Share",
-          "promoCode": "OLIVER97690",
-          "url": "https://magic.freetrade.io/join/oliver/238af2d9"
+          "category": "Hotels & Booking",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "",
+          "url": "https://booking.tpx.lu/dddKFSMf"
+        },
+        {
+          "title": "Agoda",
+          "section": "Promotions & Codes",
+          "category": "Hotels & Booking",
+          "badge": "Hotel Partner",
+          "buttonLabel": "Check Rates",
+          "promoCode": "",
+          "url": "https://agoda.tpx.lu/p5JSiiU0"
+        },
+        {
+          "title": "Expedia",
+          "section": "Promotions & Codes",
+          "category": "Hotels & Booking",
+          "badge": "Hotel Partner",
+          "buttonLabel": "Check Rates",
+          "promoCode": "",
+          "url": "https://expedia.tpx.lu/9LHschol"
+        },
+        {
+          "title": "Hotels.com",
+          "section": "Promotions & Codes",
+          "category": "Hotels & Booking",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "",
+          "url": "https://hotels.tpx.lu/2JsCNIZh"
+        },
+        {
+          "title": "Trip.com",
+          "section": "Promotions & Codes",
+          "category": "Travel & Perks",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "",
+          "url": "https://trip.tpx.lu/BbtDtE5w"
+        },
+        {
+          "title": "Kiwi.com flights",
+          "section": "Promotions & Codes",
+          "category": "Travel & Perks",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "",
+          "url": "https://kiwi.tpx.lu/fDgPG9Ew"
+        },
+        {
+          "title": "GetYourGuide",
+          "section": "Promotions & Codes",
+          "category": "Travel & Perks",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "",
+          "url": "https://getyourguide.tpx.lu/q0UlPSkz"
+        },
+        {
+          "title": "Klook",
+          "section": "Promotions & Codes",
+          "category": "Travel & Perks",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "",
+          "url": "https://klook.tpx.lu/TsCmTC1L"
+        },
+        {
+          "title": "Viator",
+          "section": "Promotions & Codes",
+          "category": "Travel & Perks",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "",
+          "url": "https://viator.tpx.lu/ByHwSqC5"
+        },
+        {
+          "title": "Apple AirTag 4-pack",
+          "section": "Shopping & Gear",
+          "category": "Camera & Travel Gear",
+          "badge": "Filming Gear",
+          "buttonLabel": "Shop on Amazon",
+          "promoCode": "",
+          "url": "https://link.amazon/B0dbSsPB9"
+        },
+        {
+          "title": "Twelve South AirFly Pro",
+          "section": "Shopping & Gear",
+          "category": "Camera & Travel Gear",
+          "badge": "Filming Gear",
+          "buttonLabel": "Shop on Amazon",
+          "promoCode": "",
+          "url": "https://link.amazon/B05jf5y5l"
+        },
+        {
+          "title": "Anker MagGo 3-in-1 travel charger",
+          "section": "Shopping & Gear",
+          "category": "Camera & Travel Gear",
+          "badge": "Filming Gear",
+          "buttonLabel": "Shop on Amazon",
+          "promoCode": "",
+          "url": "https://link.amazon/B02HKwrm7"
+        },
+        {
+          "title": "Anker Prime 20,000mAh power bank",
+          "section": "Shopping & Gear",
+          "category": "Camera & Travel Gear",
+          "badge": "Filming Gear",
+          "buttonLabel": "Shop on Amazon",
+          "promoCode": "",
+          "url": "https://link.amazon/B0czEBL1z"
+        },
+        {
+          "title": "GaN travel adapter 65W",
+          "section": "Shopping & Gear",
+          "category": "Camera & Travel Gear",
+          "badge": "Filming Gear",
+          "buttonLabel": "Shop on Amazon",
+          "promoCode": "",
+          "url": "https://link.amazon/B0j8zbXPL"
+        },
+        {
+          "title": "Kindle Paperwhite",
+          "section": "Shopping & Gear",
+          "category": "Camera & Travel Gear",
+          "badge": "Filming Gear",
+          "buttonLabel": "Shop on Amazon",
+          "promoCode": "",
+          "url": "https://link.amazon/B04kfX3sH"
+        },
+        {
+          "title": "Noise-cancelling headphones",
+          "section": "Shopping & Gear",
+          "category": "Camera & Travel Gear",
+          "badge": "Filming Gear",
+          "buttonLabel": "Shop on Amazon",
+          "promoCode": "",
+          "url": "https://link.amazon/B0iL03Bao"
+        },
+        {
+          "title": "Loop earplugs",
+          "section": "Shopping & Gear",
+          "category": "Camera & Travel Gear",
+          "badge": "Filming Gear",
+          "buttonLabel": "Shop on Amazon",
+          "promoCode": "",
+          "url": "https://link.amazon/B0cv0D74a"
+        },
+        {
+          "title": "Trtl travel pillow",
+          "section": "Shopping & Gear",
+          "category": "Camera & Travel Gear",
+          "badge": "Filming Gear",
+          "buttonLabel": "Shop on Amazon",
+          "promoCode": "",
+          "url": "https://link.amazon/B02vlt0pY"
+        },
+        {
+          "title": "Carry-on suitcase",
+          "section": "Shopping & Gear",
+          "category": "Camera & Travel Gear",
+          "badge": "Filming Gear",
+          "buttonLabel": "Shop on Amazon",
+          "promoCode": "",
+          "url": "https://link.amazon/B085bupkO"
+        },
+        {
+          "title": "Peak Design packing cubes",
+          "section": "Shopping & Gear",
+          "category": "Camera & Travel Gear",
+          "badge": "Filming Gear",
+          "buttonLabel": "Shop on Amazon",
+          "promoCode": "",
+          "url": "https://link.amazon/B0avm7UHJ"
+        },
+        {
+          "title": "Luggage scale",
+          "section": "Shopping & Gear",
+          "category": "Camera & Travel Gear",
+          "badge": "Filming Gear",
+          "buttonLabel": "Shop on Amazon",
+          "promoCode": "",
+          "url": "https://link.amazon/B052mv1sw"
+        },
+        {
+          "title": "Travel steamer",
+          "section": "Shopping & Gear",
+          "category": "Camera & Travel Gear",
+          "badge": "Filming Gear",
+          "buttonLabel": "Shop on Amazon",
+          "promoCode": "",
+          "url": "https://link.amazon/B0dKIY1SV"
+        },
+        {
+          "title": "Reef-safe sunscreen",
+          "section": "Shopping & Gear",
+          "category": "Camera & Travel Gear",
+          "badge": "Filming Gear",
+          "buttonLabel": "Shop on Amazon",
+          "promoCode": "",
+          "url": "https://link.amazon/B0izEdtGX"
+        },
+        {
+          "title": "Mosquito repellent",
+          "section": "Shopping & Gear",
+          "category": "Camera & Travel Gear",
+          "badge": "Filming Gear",
+          "buttonLabel": "Shop on Amazon",
+          "promoCode": "",
+          "url": "https://link.amazon/B02euxVHy"
+        },
+        {
+          "title": "Dry bag & phone pouch",
+          "section": "Shopping & Gear",
+          "category": "Camera & Travel Gear",
+          "badge": "Filming Gear",
+          "buttonLabel": "Shop on Amazon",
+          "promoCode": "",
+          "url": "https://link.amazon/B09jsoPRK"
         },
         {
           "title": "Epidemic Sound — Royalty-Free Music",
@@ -6978,7 +7176,7 @@
       "isShort": true,
       "thumbnail": "https://i.ytimg.com/vi/HuVQ-ijhu6o/hqdefault.jpg",
       "fallbackThumbnail": "https://i1.ytimg.com/vi/HuVQ-ijhu6o/hqdefault.jpg",
-      "views": 915,
+      "views": 954,
       "category": "Maldives",
       "location": "Maldives",
       "chapters": [],
