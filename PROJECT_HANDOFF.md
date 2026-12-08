@@ -1238,3 +1238,7 @@ Logos (Oliver: "I don't want any missing logos"):
 - Their hotel list (HotelID, HotelName; 3,303 rows) matched to StayOdds ids by name with `scripts/match_whatahotel.py`: 1,077 confident exact matches in `data/whatahotel-ids.json` ({stayodds_id: whatahotel_id}); 43 uncertain pairs in `data/whatahotel-review.json` (accents/spelling variants plus a few wrong ones, e.g. Hangzhou vs Guangzhou, so check before adding).
 - NOT done yet: adding "Book" links to website hotel pages and both apps (needs default dates, 2 guests; a date picker later), and Oliver's go-ahead to reply to Greg (draft ready: yes, remove email verification, ask for Apple/Google sign-in, test together).
 - Stars Desk (Miroslav Atanasov): 75% share of the hotel commission (Four Seasons/Marriott ~10% of pre-tax room rate), they handle the guest; pays 30-45 days (FS) / ~90 days (Marriott) after stay. Booking page needs OTP. Tracking parameter still to be set up by their tech team; Oliver told them he has 0 bookings so far. Do not add Stars Desk links until they send a link format.
+
+### 8 Dec 2026 11:20 · Android exit confirmation (insights/prices chat)
+1. Google Play tester feedback: ask before closing the app on Back. stayscore-app app/_layout.tsx (RootStack) now adds a BackHandler: when there is nothing to go back to, it shows "Close StayOdds?" with Cancel / Exit (translated in lib/i18n-dict.json). Everywhere else Back works as before.
+2. Shipped as an OTA (commit f63fb0e). No native build needed.
