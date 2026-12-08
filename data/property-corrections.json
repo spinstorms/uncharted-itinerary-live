@@ -984,6 +984,20 @@
       "status_source_url": "https://larevuedeshotels.com/en/world-first-ritz-carlton-lodge-four-more-luxury-hotels-set-open",
       "status_source_note": "La Revue des Hôtels, citing Emirates' statement of 13 October 2026",
       "status_verified_at": "2026-12-08T23:20:00+00:00"
+    },
+    "blantyre": {
+      "operating_status": "Temporarily Closed",
+      "renovations_extensions": "Closed since late 2021 for a full renovation that stalled. A new owner bought the estate in 2025 and plans to finish the work and reopen it as a hotel; no reopening date has been announced.",
+      "status_source_url": "https://en.wikipedia.org/wiki/Blantyre_(estate)",
+      "status_source_note": "Google Maps lists it as closed; Wikipedia and local press on the renovation",
+      "status_verified_at": "2026-12-08T23:55:00+00:00"
+    },
+    "hotel-amade-chateau": {
+      "operating_status": "Temporarily Closed",
+      "renovations_extensions": "Google Maps lists the hotel and its spa as temporarily closed. No reopening date has been announced.",
+      "status_source_url": "https://www.google.com/maps/search/Hotel+Amade+Chateau+Vrakun",
+      "status_source_note": "Google Maps business listing, checked 8 Dec 2026",
+      "status_verified_at": "2026-12-08T23:55:00+00:00"
     }
   },
   "first_hand_reviews": {
@@ -3156,7 +3170,8 @@
   "remove": {
     "hilton-frankfurt-gravenbruch": "Permanently closed (Google Maps, checked 5 Dec 2026)",
     "the-opposite-house-beijing": "Closed 30 June 2024 (announced by the hotel; Swire is turning the building into retail)",
-    "soneva-kiri": "Closed July 2025 (funding pulled, staff let go, no reopening date; old domain now a gambling site). Oliver, 6 Dec 2026"
+    "soneva-kiri": "Closed July 2025 (funding pulled, staff let go, no reopening date; old domain now a gambling site). Oliver, 6 Dec 2026",
+    "marino-ridge": "Permanently closed 2026: the owners sold Marino Ridge as a private home and retired (Google listing, Oct 2026)"
   },
   "no_guest_rating": {
     "sani-resort": "Umbrella entry for several hotels; no listing for the whole resort (Oliver, 6 Dec 2026)",
