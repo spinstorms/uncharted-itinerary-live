@@ -947,6 +947,11 @@
     },
     "the-georgian": {
       "name": "The Georgian"
+    },
+    "bungalows-casitas-de-las-flores-in-careyes": {
+      "name": "Casitas de las Flores, Careyes",
+      "lat": 19.44386,
+      "lng": -105.031
     }
   },
   "property_facts": {
@@ -7938,6 +7943,25 @@
         "takeaway": "Flip-Flop Traveller score: 90/100 • Breakfast Score: 8/10 • Best: Quirky-but-controlled design, well-laid-out rooms, fantastic food, and great pool. • from his YouTube channel",
         "published_at": null,
         "verified_at": "2026-12-06T18:15:16.57123+00:00"
+      }
+    },
+    {
+      "table": "properties",
+      "on_conflict": "id",
+      "row": {
+        "id": "playa-rosa-bungalows-careyes",
+        "name": "Playa Rosa Bungalows, Careyes",
+        "city": "Careyes",
+        "country": "Mexico",
+        "region": "Caribbean & Mexico",
+        "lat": 19.44476,
+        "lng": -105.0322,
+        "brand": "",
+        "tier": "global_directory",
+        "price_tier": "",
+        "visited_by_founder": false,
+        "hero_image_url": "https://static.showit.co/1600/3GUb_2xzTz2l07AvE6UxBQ/210868/g-4-careyes-mexico-bungalows-playa-rosa-0612.jpg",
+        "image_license_source": "careyes.net"
       }
     }
   ],

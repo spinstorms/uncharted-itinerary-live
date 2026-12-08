@@ -3082,17 +3082,6 @@
    "checked": "2026-12-05"
   }
  ],
- "bungalows-casitas-de-las-flores-in-careyes": [
-  {
-   "source": "Expedia",
-   "score": 9.4,
-   "scale": 10.0,
-   "reviews": 25,
-   "url": "https://www.expedia.co.uk/h16006000.Hotel-Information",
-   "checked": "2026-12-05",
-   "note": "Listing now titled Playa Rosa Bungalows; same property (Michelin, Booking.com and Hotels.com list Bungalows & Casitas de las Flores as one 8-room property)"
-  }
- ],
  "burg-vital-resort": [
   {
    "source": "Booking.com",
@@ -25660,6 +25649,17 @@
    "reviews": 272,
    "url": "https://www.expedia.co.uk/Los-Cabos-Hotels-Casa-Del-Mar-Boutique-Resort-Spa.h11803507.Hotel-Information",
    "checked": "2026-12-05"
+  }
+ ],
+ "playa-rosa-bungalows-careyes": [
+  {
+   "source": "Expedia",
+   "score": 9.4,
+   "scale": 10.0,
+   "reviews": 25,
+   "url": "https://www.expedia.co.uk/h16006000.Hotel-Information",
+   "checked": "2026-12-05",
+   "note": "Expedia listing h16006000 is Playa Rosa Bungalows (careyes.net lists the bungalows and Casitas de las Flores separately)"
   }
  ]
 }
