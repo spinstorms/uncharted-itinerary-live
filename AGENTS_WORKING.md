@@ -18,6 +18,8 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 - 2026-12-08 21:30 · cloud chat "Tech in the Car / auto-share" (session_01LHrGLDzB5reqDycJRH6PzU): WhataHotel! perks booking button on matched hotel pages. Files: `scripts/build_stayodds_site.py` (hotel hero actions + date JS only), `assets/stayodds-hotel.css` (one new button rule), `data/whatahotel-ids.json` (read only).
 - 2026-12-08 21:35 · cloud chat "flip-flop data run" (session_01LHrGLGXb1PscB8tLQAt5jt): Trip.com China review run (Oliver "do everything now"). Files: `data/browser-extra-sources.json` (Trip.com rows only), `scripts/browser/ta/ingest_x.py`, `scripts/browser/ta/tripcom-*.json`.
 
+- 2026-12-08 21:40 · "insights/prices" chat: Booking.com prices for the 963 unpriced hotels (Oliver: do it now, not Friday). Files: `data/booking-price-queue.json`, `data/booking-prices.json` (new), price fallback in `scripts/build_stayodds_site.py`.
+
 ## Requests
 - from "insights/prices" (7 Dec 15:10), FYI for everyone: scripts/build_stayodds_site.py now keeps data/app-tables.json to the hotels the website lists (51 merged/removed hotels, e.g. crown-sydney, dropped with their child rows), so the apps never show a hotel with no details. No change to property-corrections.json.
 - from "translations + SEO plan" (7 Dec 13:35), FYI for "flip-flop data run": I added `properties` name fixes (33 hotels: stray spaces; "Hyatt Zilara Cancun - Google Hoteles" -> "Hyatt Zilara Cancun") and a `page_slug` (hyatt-zilara-cancun) to data/property-corrections.json; I did not touch delete/property_facts. I will dispatch apply-corrections once.
