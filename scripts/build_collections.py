@@ -203,7 +203,7 @@ CSS = """
 .co-card .co-loc{font-size:13px;opacity:.9;margin-top:2px}
 .co-pct{position:absolute;top:12px;right:12px;background:#ff5d22;color:#fff;font-weight:800;font-size:15px;padding:5px 10px;border-radius:999px;box-shadow:0 2px 8px rgba(0,0,0,.25)}
 .co-rank{position:absolute;top:12px;left:12px;background:rgba(255,255,255,.92);color:#0f172a;font-weight:800;font-size:13px;min-width:28px;height:28px;border-radius:999px;display:flex;align-items:center;justify-content:center;padding:0 8px}
-.co-logo{position:absolute;left:12px;bottom:66px;background:#fff;border-radius:8px;padding:4px 8px;height:30px;display:flex;align-items:center;box-shadow:0 2px 8px rgba(0,0,0,.2)}
+.co-logo{display:inline-flex;align-items:center;background:#fff;border-radius:8px;padding:4px 8px;height:30px;margin:0 0 8px;box-shadow:0 2px 8px rgba(0,0,0,.2)}
 .co-logo img{max-height:22px;max-width:96px;display:block}
 .co-film{display:inline-block;margin-top:6px;background:#FFE4D6;color:#9A3412;font-size:11.5px;font-weight:700;padding:2px 8px;border-radius:999px}
 .co-tabs{display:flex;gap:8px;overflow-x:auto;padding:2px 0 8px;margin:0 0 18px}
@@ -240,6 +240,9 @@ def _imgs(h: dict[str, Any], photos: dict[str, list[str]]) -> list[str]:
     out: list[str] = []
     if _sharp(h["id"]):
         out.append(_sharp(h["id"]))
+    # Oliver (8 Dec 2026): real hotel photos on cards, not our video thumbnails or the placeholder art,
+    # so the hotel's own gallery comes before our saved card photo / thumbnail
+    out += (photos.get(h["id"]) or [])[:3]
     if h.get("cardPhoto"):
         out.append("/" + h["cardPhoto"])
     if h["id"] in THUMBS:
@@ -272,16 +275,53 @@ def _img_tag(h: dict[str, Any], photos: dict[str, list[str]], alt: str) -> str:
             'loading="lazy" referrerpolicy="no-referrer">')
 
 
+_LOGO_ALIAS = {"Taj": "Taj Hotels", "The Oberoi": "Oberoi", "Bulgari": "Bulgari Hotels", "Peninsula": "The Peninsula",
+               "Montage Hotels": "Montage", "Rosewood Hotels": "Rosewood", "Rosewood Hotels & Resorts": "Rosewood",
+               "Conrad Hotels": "Conrad", "Nobu": "Nobu Hotels", "Auberge": "Auberge Resorts Collection",
+               "Maybourne Group": "Maybourne", "SLH": "Small Luxury Hotels", "Small Luxury Hotels of the World": "Small Luxury Hotels",
+               "Leading Hotels": "Leading Hotels of the World", "Sofitel Legend": "Sofitel", "Luxury Collection": "The Luxury Collection",
+               "Marriott Luxury Collection": "The Luxury Collection", "Elewana": "Elewana Collection", "Thompson": "Thompson Hotels"}
+# names that say the brand even when the brand field is empty or a group ("Marriott / EDITION")
+_NAME_BRANDS = ["Ritz-Carlton Reserve", "Ritz-Carlton", "Ritz Carlton", "St. Regis", "Four Seasons", "Six Senses", "InterContinental",
+                "Mandarin Oriental", "EDITION", "Park Hyatt", "Grand Hyatt", "Hyatt Regency", "Hyatt Centric", "Hyatt Ziva", "Hyatt Zilara", "Andaz", "Alila",
+                "Waldorf Astoria", "Conrad", "JW Marriott", "W ", "Luxury Collection", "Autograph Collection", "Shangri-La", "Fairmont",
+                "Raffles", "Sofitel", "Banyan Tree", "Anantara", "Rosewood", "Belmond", "Aman", "Capella", "One&Only", "Kempinski",
+                "Jumeirah", "Regent", "Kimpton", "Langham", "Peninsula", "Oberoi", "Taj ", "Bulgari", "Bvlgari", "Thompson", "Auberge",
+                "Rocco Forte", "Dorchester Collection", "Nobu", "Montage", "COMO", "Janu", "Vignette Collection", "Le Méridien", "Westin"]
+_NAME_KEY = {"Ritz Carlton": "Ritz-Carlton", "W ": "W Hotels", "Luxury Collection": "The Luxury Collection", "Taj ": "Taj Hotels",
+             "Bulgari": "Bulgari Hotels", "Bvlgari": "Bulgari Hotels", "Peninsula": "The Peninsula", "Thompson": "Thompson Hotels",
+             "Auberge": "Auberge Resorts Collection", "Nobu": "Nobu Hotels"}
+
+
+def _logo_for(h: dict[str, Any], logos: dict[str, str]) -> str:
+    b = (h.get("brand") or "").strip()
+    for k in (b, b.split("/")[-1].strip(), _LOGO_ALIAS.get(b, ""), _LOGO_ALIAS.get(b.split("/")[-1].strip(), "")):
+        if k and logos.get(k):
+            return logos[k]
+    name = " " + (h.get("name") or "") + " "
+    for nb in _NAME_BRANDS:
+        if (" " + nb) in name or (nb.endswith(" ") and name.startswith(" " + nb)):
+            k = _NAME_KEY.get(nb, nb)
+            if logos.get(k):
+                return logos[k]
+    # independents: the hotel's own logo when we have one
+    for d in ("hotel-logos-hd", "hotel-logos"):
+        if (ROOT / "assets" / d / f"{h['id']}.png").exists():
+            return f"/assets/{d}/{h['id']}.png"
+    return ""
+
+
 def _card(i: int, h: dict[str, Any], pct: int, photos: dict[str, list[str]], logos: dict[str, str]) -> str:
     src = _img(h, photos)
-    logo = logos.get(h.get("brand") or "")
+    logo = _logo_for(h, logos)
     return (
         f'<li class="co-card"><a href="/stayodds/{esc(h["id"])}/">'
         + _img_tag(h, photos, h["name"])
         + '<span class="co-shade"></span>'
         f'<span class="co-rank">{i}</span><span class="co-pct">{pct}%</span>'
+        + f'<span class="co-txt">'
         + (f'<span class="co-logo"><img src="{esc(logo)}" alt="{esc(h.get("brand"))}" loading="lazy"></span>' if logo else "")
-        + f'<span class="co-txt"><div class="co-name">{esc(h["name"])}</div>'
+        + f'<div class="co-name">{esc(h["name"])}</div>'
         f'<div class="co-loc">{esc(", ".join(x for x in (h.get("location"), h.get("country")) if x and str(x).strip()))}</div>'
         + ('<span class="co-film">&#9654; We filmed it</span>' if h.get("visitedByUs") else "")
         + "</span></a></li>"
