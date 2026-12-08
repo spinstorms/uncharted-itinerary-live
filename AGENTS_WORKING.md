@@ -16,11 +16,7 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 ## Now
 - 2026-12-08 21:35 · cloud chat "translations + SEO plan" (session_01LHrGLCy83i3rGLDRFa2W7C): Oliver "do everything waiting": dispatch apply-pending-reviews once; `assets/stayodds-utm.js` (App Store pt=); YouTube Studio translations (browser); App Store screenshots (files under `appstore/` only).
 - 2026-12-08 21:30 · cloud chat "Tech in the Car / auto-share" (session_01LHrGLDzB5reqDycJRH6PzU): WhataHotel! perks booking button on matched hotel pages. Files: `scripts/build_stayodds_site.py` (hotel hero actions + date JS only), `assets/stayodds-hotel.css` (one new button rule), `data/whatahotel-ids.json` (read only).
-- 2026-12-06 20:32 · cloud chat "flip-flop data run" (session_01LHrGLGXb1PscB8tLQAt5jt) resumes the paused logos work (Oliver "go"):
-  same files as the walker/logos line had (`data/brand-logos.json`, `assets/brand-logos/`, `data/hotel-logos*.json`, `assets/hotel-logos/`,
-  `data/hotel-sites-found.json`, `data/logo-downloads.json`, `data/hotel-logo-run.json`, logo scripts/workflows; stayscore-app logo files),
-  plus `scripts/apply_corrections.py` and `delete`/`property_facts` entries in `data/property-corrections.json`; Supabase queue flush.
-
+- 2026-12-08 21:35 · cloud chat "flip-flop data run" (session_01LHrGLGXb1PscB8tLQAt5jt): Trip.com China review run (Oliver "do everything now"). Files: `data/browser-extra-sources.json` (Trip.com rows only), `scripts/browser/ta/ingest_x.py`, `scripts/browser/ta/tripcom-*.json`.
 
 ## Requests
 - from "insights/prices" (7 Dec 15:10), FYI for everyone: scripts/build_stayodds_site.py now keeps data/app-tables.json to the hotels the website lists (51 merged/removed hotels, e.g. crown-sydney, dropped with their child rows), so the apps never show a hotel with no details. No change to property-corrections.json.
