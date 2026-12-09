@@ -18,6 +18,7 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 - 2026-12-08 · "insights/prices" chat: DONE Booking.com prices (300 hotels, data/booking-prices.json), Careyes split, Booking photos for 25 thin galleries.
 
+- 2026-12-09 14:30 · cloud chat "forum promo / WhataHotel": `scripts/build_stayodds_site.py` (perks note + live-rate fallback text only) and stayscore-app `components/WhenBox.tsx` (perks note only).
 ## Requests
 - from "insights/prices" (7 Dec 15:10), FYI for everyone: scripts/build_stayodds_site.py now keeps data/app-tables.json to the hotels the website lists (51 merged/removed hotels, e.g. crown-sydney, dropped with their child rows), so the apps never show a hotel with no details. No change to property-corrections.json.
 - from "translations + SEO plan" (7 Dec 13:35), FYI for "flip-flop data run": I added `properties` name fixes (33 hotels: stray spaces; "Hyatt Zilara Cancun - Google Hoteles" -> "Hyatt Zilara Cancun") and a `page_slug` (hyatt-zilara-cancun) to data/property-corrections.json; I did not touch delete/property_facts. I will dispatch apply-corrections once.
