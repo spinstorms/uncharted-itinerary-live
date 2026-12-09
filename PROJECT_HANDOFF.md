@@ -1344,3 +1344,11 @@ Research first (Oliver's rule): Expedia/Hotels.com/Vrbo (Oct 2026) and Airbnb (S
 4. 9 Dec 09:40, all five extras written (stayscore-app f07eb49, OTA ✓): N70 Siri "Ask StayOdds" App Intent (native, next build, 10th App Shortcut = Apple's max); N71 AI booking import (checked against the email text); N72 AI price-drop alert wording (kept only if both real prices appear); N73 Rate Scout "Best value this season" (8 dates over ~6 months, best months marked); N74 perks rate vs standard difference line + "Is it worth it?". Paid Claude tier on hold until there are users.
 
 - 9 Dec: crash in TestFlight 1.3.0 (39) (expo-image NaN image position) fixed natively as N75 for the next build (stayscore-app 42a44f6). Checked each build's commit: iPhone build 39 already has N1–N64; only N65–N70 + N75 are new for iPhone. Android build 6 has N1–N23 + N58. NEXT_BUILD_FEATURES.md shows "Already built?" per item; do not redo items already in a build.
+
+
+## 9 Dec 2026, 10:30 UK — StayOdds 1.3.0 local builds (Claude Code on the Mac)
+- Built with `eas build --local --profile production` (no EAS cloud build, no OTA published) from stayscore-app `0574643` (branch app-duo-foldables-and-website-parity).
+- iPhone 1.3.0 (40): uploaded to App Store Connect / TestFlight (not sent to review). Android 1.3.0 (7): Google Play INTERNAL track; the closed test was not touched.
+- Both checked: channel production, runtime 1.3.0, same updates URL, so OTAs keep reaching them. Build numbers came from EAS (remote version source).
+- Last OTA before the build: commit 00b6919. In the builds but not yet in any OTA: 42a44f6 (N75 expo-image NaN crash guard), 2c9eeeb (logo size check, Android hotel logos in drawable-nodpi), 0574643 (build list).
+- NEXT_BUILD_FEATURES.md / scripts/features-list.py now compare against builds 40 / 7: every item up to N75 is built.
