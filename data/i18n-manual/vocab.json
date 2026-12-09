@@ -4145,6 +4145,699 @@
    "pt-BR": "Los Angeles",
    "fr": "Los Angeles",
    "de": "Los Angeles"
+  },
+  "Amadores": {
+   "ja": "アマドーレス",
+   "zh-Hans": "阿马多雷斯",
+   "ko": "아마도레스",
+   "fa": "آمادورس",
+   "ar": "أمادوريس"
+  },
+  "Arguineguín": {
+   "ja": "アルギネギン",
+   "zh-Hans": "阿吉内金",
+   "ko": "아르기네긴",
+   "fa": "آرگینگین",
+   "ar": "أرغينيغين"
+  },
+  "Arrecife": {
+   "ja": "アレシフェ",
+   "zh-Hans": "阿雷西费",
+   "ko": "아레시페",
+   "fa": "آرسیفه",
+   "ar": "أريسيفي"
+  },
+  "Avenue Bab Jdid": {
+   "ja": "バブ・ジディド通り",
+   "zh-Hans": "巴布杰迪德大道",
+   "ko": "바브 즈디드 거리",
+   "fa": "خیابان باب جدید",
+   "ar": "شارع باب الجديد"
+  },
+  "Ayung River Valley": {
+   "ja": "アユン川渓谷",
+   "zh-Hans": "阿勇河谷",
+   "ko": "아융강 계곡",
+   "fa": "دره رود آیونگ",
+   "ar": "وادي نهر أيونغ",
+   "es": "Valle del río Ayung",
+   "fr": "Vallée de l'Ayung",
+   "de": "Ayung-Tal",
+   "it": "Valle del fiume Ayung",
+   "pt-BR": "Vale do rio Ayung",
+   "id": "Lembah Sungai Ayung"
+  },
+  "Big Island": {
+   "ja": "ハワイ島",
+   "zh-Hans": "大岛",
+   "ko": "빅아일랜드",
+   "fa": "جزیره بزرگ",
+   "ar": "الجزيرة الكبيرة"
+  },
+  "Brixen": {
+   "ja": "ブリクセン",
+   "zh-Hans": "布里克森",
+   "ko": "브릭센",
+   "fa": "بریکسن",
+   "ar": "بريكسن",
+   "es": "Bresanona",
+   "fr": "Bressanone",
+   "de": "Brixen",
+   "it": "Bressanone",
+   "pt-BR": "Bressanone",
+   "id": "Brixen"
+  },
+  "Cabo San Lucas": {
+   "ja": "カボ・サン・ルーカス",
+   "zh-Hans": "卡波圣卢卡斯",
+   "ko": "카보산루카스",
+   "fa": "کابو سان لوکاس",
+   "ar": "كابو سان لوكاس"
+  },
+  "Caleta de Fuste": {
+   "ja": "カレタ・デ・フステ",
+   "zh-Hans": "卡莱塔德富斯特",
+   "ko": "칼레타 데 푸스테",
+   "fa": "کالتا د فوسته",
+   "ar": "كاليتا دي فوستي"
+  },
+  "Cap Cana": {
+   "ja": "キャップ・カナ",
+   "zh-Hans": "卡普卡纳",
+   "ko": "캡 카나",
+   "fa": "کپ کانا",
+   "ar": "كاب كانا"
+  },
+  "Chao Phraya River": {
+   "ja": "チャオプラヤー川",
+   "zh-Hans": "湄南河",
+   "ko": "짜오프라야강",
+   "fa": "رود چائوپرایا",
+   "ar": "نهر تشاو فرايا",
+   "es": "Río Chao Phraya",
+   "fr": "Chao Phraya",
+   "de": "Chao Phraya",
+   "it": "Fiume Chao Phraya",
+   "pt-BR": "Rio Chao Phraya",
+   "id": "Sungai Chao Phraya"
+  },
+  "Chauth Ka Barwara": {
+   "ja": "チョース・カ・バルワラ",
+   "zh-Hans": "乔特卡巴瓦拉",
+   "ko": "초트 카 바르와라",
+   "fa": "چوت کا بارواره",
+   "ar": "تشوث كا بارفارا"
+  },
+  "Chennai": {
+   "ja": "チェンナイ",
+   "zh-Hans": "金奈",
+   "ko": "첸나이",
+   "fa": "چنای",
+   "ar": "تشيناي"
+  },
+  "Chiang Rai": {
+   "ja": "チェンライ",
+   "zh-Hans": "清莱",
+   "ko": "치앙라이",
+   "fa": "چیانگ رای",
+   "ar": "تشيانغ راي"
+  },
+  "Corralejo": {
+   "ja": "コラレホ",
+   "zh-Hans": "科拉莱霍",
+   "ko": "코랄레호",
+   "fa": "کورالخو",
+   "ar": "كوراليخو"
+  },
+  "Corridor": {
+   "ja": "コリドー",
+   "zh-Hans": "走廊区",
+   "ko": "코리도어",
+   "fa": "کریدور",
+   "ar": "الممر"
+  },
+  "Costa Calma": {
+   "ja": "コスタ・カルマ",
+   "zh-Hans": "科斯塔卡尔马",
+   "ko": "코스타 칼마",
+   "fa": "کوستا کالما",
+   "ar": "كوستا كالما"
+  },
+  "Costa Mujeres": {
+   "ja": "コスタ・ムヘーレス",
+   "zh-Hans": "穆赫雷斯海岸",
+   "ko": "코스타 무헤레스",
+   "fa": "کوستا موخرس",
+   "ar": "كوستا موخيريس"
+  },
+  "Costa Teguise": {
+   "ja": "コスタ・テギセ",
+   "zh-Hans": "科斯塔特吉塞",
+   "ko": "코스타 테기세",
+   "fa": "کوستا تگیسه",
+   "ar": "كوستا تيغيسي"
+  },
+  "Cusco": {
+   "ja": "クスコ",
+   "zh-Hans": "库斯科",
+   "ko": "쿠스코",
+   "fa": "کوسکو",
+   "ar": "كوسكو"
+  },
+  "Datai Bay": {
+   "ja": "ダタイ湾",
+   "zh-Hans": "达泰湾",
+   "ko": "다타이 베이",
+   "fa": "خلیج داتای",
+   "ar": "خليج داتاي",
+   "es": "Bahía de Datai",
+   "fr": "Baie de Datai",
+   "de": "Datai-Bucht",
+   "it": "Baia di Datai",
+   "pt-BR": "Baía de Datai",
+   "id": "Teluk Datai"
+  },
+  "Fujikawaguchiko": {
+   "ja": "富士河口湖",
+   "zh-Hans": "富士河口湖",
+   "ko": "후지카와구치코",
+   "fa": "فوجیکاواگوچیکو",
+   "ar": "فوجيكاواغوتشيكو"
+  },
+  "Funchal": {
+   "ja": "フンシャル",
+   "zh-Hans": "丰沙尔",
+   "ko": "푼샬",
+   "fa": "فونشال",
+   "ar": "فونشال"
+  },
+  "Geneve": {
+   "ja": "ジュネーブ",
+   "zh-Hans": "日内瓦",
+   "ko": "제네바",
+   "fa": "ژنو",
+   "ar": "جنيف",
+   "es": "Ginebra",
+   "fr": "Genève",
+   "de": "Genf",
+   "it": "Ginevra",
+   "pt-BR": "Genebra",
+   "id": "Jenewa"
+  },
+  "Gili Meno": {
+   "ja": "ギリ・メノ",
+   "zh-Hans": "吉利美诺",
+   "ko": "길리 메노",
+   "fa": "گیلی منو",
+   "ar": "جيلي مينو"
+  },
+  "Grossarl": {
+   "ja": "グロースアール",
+   "zh-Hans": "格罗萨尔",
+   "ko": "그로사를",
+   "fa": "گروسارل",
+   "ar": "غروسارل"
+  },
+  "Haitang Bay": {
+   "ja": "海棠湾",
+   "zh-Hans": "海棠湾",
+   "ko": "하이탕만",
+   "fa": "خلیج هایتانگ",
+   "ar": "خليج هايتانغ",
+   "es": "Bahía de Haitang",
+   "fr": "Baie de Haitang",
+   "de": "Haitang-Bucht",
+   "it": "Baia di Haitang",
+   "pt-BR": "Baía de Haitang",
+   "id": "Teluk Haitang"
+  },
+  "Ho Chi Minh City": {
+   "ja": "ホーチミン市",
+   "zh-Hans": "胡志明市",
+   "ko": "호찌민시",
+   "fa": "شهر هوشی‌مین",
+   "ar": "مدينة هو تشي منه",
+   "es": "Ciudad Ho Chi Minh",
+   "fr": "Hô-Chi-Minh-Ville",
+   "de": "Ho-Chi-Minh-Stadt",
+   "it": "Città di Ho Chi Minh",
+   "pt-BR": "Cidade de Ho Chi Minh",
+   "id": "Kota Ho Chi Minh"
+  },
+  "Kalafati": {
+   "ja": "カラファティ",
+   "zh-Hans": "卡拉法蒂",
+   "ko": "칼라파티",
+   "fa": "کالافاتی",
+   "ar": "كالافاتي"
+  },
+  "Kanai": {
+   "ja": "カナイ",
+   "zh-Hans": "卡奈",
+   "ko": "카나이",
+   "fa": "کانای",
+   "ar": "كاناي"
+  },
+  "Karuizawa": {
+   "ja": "軽井沢",
+   "zh-Hans": "轻井泽",
+   "ko": "가루이자와",
+   "fa": "کارویزاوا",
+   "ar": "كارويزاوا"
+  },
+  "Kowloon": {
+   "ja": "九龍",
+   "zh-Hans": "九龙",
+   "ko": "구룡",
+   "fa": "کولون",
+   "ar": "كولون"
+  },
+  "Krabi": {
+   "ja": "クラビ",
+   "zh-Hans": "甲米",
+   "ko": "끄라비",
+   "fa": "کرابی",
+   "ar": "كرابي"
+  },
+  "La Palma": {
+   "ja": "ラ・パルマ",
+   "zh-Hans": "拉帕尔马",
+   "ko": "라팔마",
+   "fa": "لا پالما",
+   "ar": "لا بالما"
+  },
+  "Lake Chuzenji": {
+   "ja": "中禅寺湖",
+   "zh-Hans": "中禅寺湖",
+   "ko": "주젠지호",
+   "fa": "دریاچه چوزنجی",
+   "ar": "بحيرة تشوزنجي",
+   "es": "Lago Chuzenji",
+   "fr": "Lac Chūzenji",
+   "de": "Chūzenji-See",
+   "it": "Lago Chūzenji",
+   "pt-BR": "Lago Chuzenji",
+   "id": "Danau Chuzenji"
+  },
+  "Lake Como": {
+   "ja": "コモ湖",
+   "zh-Hans": "科莫湖",
+   "ko": "코모 호수",
+   "fa": "دریاچه کومو",
+   "ar": "بحيرة كومو",
+   "es": "Lago de Como",
+   "fr": "Lac de Côme",
+   "de": "Comer See",
+   "it": "Lago di Como",
+   "pt-BR": "Lago de Como",
+   "id": "Danau Como"
+  },
+  "Lanai": {
+   "ja": "ラナイ島",
+   "zh-Hans": "拉奈岛",
+   "ko": "라나이",
+   "fa": "لانای",
+   "ar": "لاناي"
+  },
+  "Langkawi": {
+   "ja": "ランカウイ",
+   "zh-Hans": "兰卡威",
+   "ko": "랑카위",
+   "fa": "لنکاوی",
+   "ar": "لنكاوي"
+  },
+  "Las Palmas": {
+   "ja": "ラス・パルマス",
+   "zh-Hans": "拉斯帕尔马斯",
+   "ko": "라스팔마스",
+   "fa": "لاس پالماس",
+   "ar": "لاس بالماس"
+  },
+  "Las Vegas": {
+   "ja": "ラスベガス",
+   "zh-Hans": "拉斯维加斯",
+   "ko": "라스베이거스",
+   "fa": "لاس وگاس",
+   "ar": "لاس فيغاس"
+  },
+  "Lisciano Niccone": {
+   "ja": "リシャーノ・ニッコーネ",
+   "zh-Hans": "利夏诺尼科内",
+   "ko": "리시아노 니코네",
+   "fa": "لیشانو نیکونه",
+   "ar": "ليشانو نيكوني"
+  },
+  "Marina Del Rey": {
+   "ja": "マリナ・デル・レイ",
+   "zh-Hans": "玛丽安德尔湾",
+   "ko": "마리나 델 레이",
+   "fa": "مارینا دل ری",
+   "ar": "مارينا ديل ري"
+  },
+  "Marunouchi": {
+   "ja": "丸の内",
+   "zh-Hans": "丸之内",
+   "ko": "마루노우치",
+   "fa": "مارونوچی",
+   "ar": "مارونوتشي"
+  },
+  "Mayakoba": {
+   "ja": "マヤコバ",
+   "zh-Hans": "玛雅科巴",
+   "ko": "마야코바",
+   "fa": "مایاکوبا",
+   "ar": "ماياكوبا"
+  },
+  "Medina": {
+   "ja": "メディナ",
+   "zh-Hans": "麦地那老城",
+   "ko": "메디나",
+   "fa": "مدینه",
+   "ar": "المدينة القديمة"
+  },
+  "Meloneras": {
+   "ja": "メロネラス",
+   "zh-Hans": "梅洛内拉斯",
+   "ko": "멜로네라스",
+   "fa": "ملونراس",
+   "ar": "ميلونيراس"
+  },
+  "Monuments Beach": {
+   "ja": "モニュメンツ・ビーチ",
+   "zh-Hans": "纪念碑海滩",
+   "ko": "모뉴먼츠 비치",
+   "fa": "ساحل مانیومنتس",
+   "ar": "شاطئ مونيومنتس"
+  },
+  "Motu Tape": {
+   "ja": "モツ・タペ",
+   "zh-Hans": "莫图塔佩",
+   "ko": "모투 타페",
+   "fa": "موتو تاپه",
+   "ar": "موتو تابي"
+  },
+  "Mozhizhen": {
+   "ja": "莫干镇",
+   "zh-Hans": "莫干镇",
+   "ko": "모간전",
+   "fa": "موژیژن",
+   "ar": "موتشيتشن"
+  },
+  "Nagano": {
+   "ja": "長野",
+   "zh-Hans": "长野",
+   "ko": "나가노",
+   "fa": "ناگانو",
+   "ar": "ناغانو"
+  },
+  "Palm Jumeirah": {
+   "ja": "パーム・ジュメイラ",
+   "zh-Hans": "朱美拉棕榈岛",
+   "ko": "팜 주메이라",
+   "fa": "پالم جمیرا",
+   "ar": "نخلة جميرا"
+  },
+  "Palo Alto": {
+   "ja": "パロアルト",
+   "zh-Hans": "帕洛阿尔托",
+   "ko": "팰로앨토",
+   "fa": "پالو آلتو",
+   "ar": "بالو ألتو"
+  },
+  "Pansea Beach": {
+   "ja": "パンシービーチ",
+   "zh-Hans": "潘西海滩",
+   "ko": "판시 비치",
+   "fa": "ساحل پانسی",
+   "ar": "شاطئ بانسي"
+  },
+  "Pasadena": {
+   "ja": "パサデナ",
+   "zh-Hans": "帕萨迪纳",
+   "ko": "패서디나",
+   "fa": "پاسادنا",
+   "ar": "باسادينا"
+  },
+  "Payangan": {
+   "ja": "パヤンガン",
+   "zh-Hans": "帕扬安",
+   "ko": "파양안",
+   "fa": "پایانگان",
+   "ar": "باياغان"
+  },
+  "Phang Nga Bay": {
+   "ja": "パンガー湾",
+   "zh-Hans": "攀牙湾",
+   "ko": "팡아만",
+   "fa": "خلیج پانگ‌نگا",
+   "ar": "خليج فانغ نغا",
+   "es": "Bahía de Phang Nga",
+   "fr": "Baie de Phang Nga",
+   "de": "Phang-Nga-Bucht",
+   "it": "Baia di Phang Nga",
+   "pt-BR": "Baía de Phang Nga",
+   "id": "Teluk Phang Nga"
+  },
+  "Phu Quoc": {
+   "ja": "フーコック",
+   "zh-Hans": "富国岛",
+   "ko": "푸꾸옥",
+   "fa": "فوکوک",
+   "ar": "فو كوك"
+  },
+  "Playa La Ropa": {
+   "ja": "プラヤ・ラ・ロパ",
+   "zh-Hans": "拉罗帕海滩",
+   "ko": "플라야 라 로파",
+   "fa": "پلایا لا روپا",
+   "ar": "شاطئ لا روبا"
+  },
+  "Playa de las Américas": {
+   "ja": "プラヤ・デ・ラス・アメリカス",
+   "zh-Hans": "美洲海滩",
+   "ko": "플라야 데 라스 아메리카스",
+   "fa": "پلایا د لاس آمریکاس",
+   "ar": "شاطئ لاس أمريكاس"
+  },
+  "Playa del Carmen": {
+   "ja": "プラヤ・デル・カルメン",
+   "zh-Hans": "卡门海滩",
+   "ko": "플라야 델 카르멘",
+   "fa": "پلایا دل کارمن",
+   "ar": "بلايا ديل كارمن"
+  },
+  "Ploenchit": {
+   "ja": "プルンチット",
+   "zh-Hans": "奔集",
+   "ko": "플른칫",
+   "fa": "پلونچیت",
+   "ar": "بلونتشيت"
+  },
+  "Puerto Calero": {
+   "ja": "プエルト・カレロ",
+   "zh-Hans": "卡莱罗港",
+   "ko": "푸에르토 칼레로",
+   "fa": "پوئرتو کالرو",
+   "ar": "بويرتو كاليرو"
+  },
+  "Punta Nizuc": {
+   "ja": "プンタ・ニスック",
+   "zh-Hans": "尼苏克角",
+   "ko": "푼타 니수크",
+   "fa": "پونتا نیزوک",
+   "ar": "بونتا نيزوك"
+  },
+  "Punta de Mita": {
+   "ja": "プンタ・デ・ミタ",
+   "zh-Hans": "米塔角",
+   "ko": "푼타 데 미타",
+   "fa": "پونتا د میتا",
+   "ar": "بونتا دي ميتا"
+  },
+  "Rancho Encantado": {
+   "ja": "ランチョ・エンカンタード",
+   "zh-Hans": "魔法牧场",
+   "ko": "란초 엔칸타도",
+   "fa": "رانچو انکانتادو",
+   "ar": "رانشو إنكانتادو"
+  },
+  "Rio de Janeiro": {
+   "ja": "リオデジャネイロ",
+   "zh-Hans": "里约热内卢",
+   "ko": "리우데자네이루",
+   "fa": "ریودوژانیرو",
+   "ar": "ريو دي جانيرو"
+  },
+  "Sagres": {
+   "ja": "サグレス",
+   "zh-Hans": "萨格里什",
+   "ko": "사그레스",
+   "fa": "ساگرش",
+   "ar": "ساغريش"
+  },
+  "San José del Cabo": {
+   "ja": "サン・ホセ・デル・カボ",
+   "zh-Hans": "圣何塞德尔卡沃",
+   "ko": "산호세 델 카보",
+   "fa": "سن خوزه دل کابو",
+   "ar": "سان خوسيه ديل كابو"
+  },
+  "San Miguel de Abona": {
+   "ja": "サン・ミゲル・デ・アボナ",
+   "zh-Hans": "圣米格尔德阿沃纳",
+   "ko": "산미겔 데 아보나",
+   "fa": "سن میگل د آبونا",
+   "ar": "سان ميغيل دي أبونا"
+  },
+  "Santa Margherita Ligure": {
+   "ja": "サンタ・マルゲリータ・リグレ",
+   "zh-Hans": "圣玛格丽塔利古雷",
+   "ko": "산타 마르게리타 리구레",
+   "fa": "سانتا مارگریتا لیگوره",
+   "ar": "سانتا مارغريتا ليغوري"
+  },
+  "Santa Monica": {
+   "ja": "サンタモニカ",
+   "zh-Hans": "圣莫尼卡",
+   "ko": "샌타모니카",
+   "fa": "سانتا مونیکا",
+   "ar": "سانتا مونيكا"
+  },
+  "Sao Paulo": {
+   "ja": "サンパウロ",
+   "zh-Hans": "圣保罗",
+   "ko": "상파울루",
+   "fa": "سائوپائولو",
+   "ar": "ساو باولو"
+  },
+  "São Paulo": {
+   "ja": "サンパウロ",
+   "zh-Hans": "圣保罗",
+   "ko": "상파울루",
+   "fa": "سائوپائولو",
+   "ar": "ساو باولو"
+  },
+  "Savannah": {
+   "ja": "サバンナ",
+   "zh-Hans": "萨凡纳",
+   "ko": "서배너",
+   "fa": "ساوانا",
+   "ar": "سافانا"
+  },
+  "Sentosa Island": {
+   "ja": "セントーサ島",
+   "zh-Hans": "圣淘沙岛",
+   "ko": "센토사섬",
+   "fa": "جزیره سنتوسا",
+   "ar": "جزيرة سنتوسا",
+   "es": "Isla de Sentosa",
+   "fr": "Île de Sentosa",
+   "de": "Insel Sentosa",
+   "it": "Isola di Sentosa",
+   "pt-BR": "Ilha de Sentosa",
+   "id": "Pulau Sentosa"
+  },
+  "Sicily": {
+   "ja": "シチリア",
+   "zh-Hans": "西西里",
+   "ko": "시칠리아",
+   "fa": "سیسیل",
+   "ar": "صقلية",
+   "es": "Sicilia",
+   "fr": "Sicile",
+   "de": "Sizilien",
+   "it": "Sicilia",
+   "pt-BR": "Sicília",
+   "id": "Sisilia"
+  },
+  "South Tyrol": {
+   "ja": "南チロル",
+   "zh-Hans": "南蒂罗尔",
+   "ko": "남티롤",
+   "fa": "تیرول جنوبی",
+   "ar": "جنوب تيرول",
+   "es": "Tirol del Sur",
+   "fr": "Haut-Adige",
+   "de": "Südtirol",
+   "it": "Alto Adige",
+   "pt-BR": "Tirol do Sul",
+   "id": "Tirol Selatan"
+  },
+  "Surat Thani": {
+   "ja": "スラートターニー",
+   "zh-Hans": "素叻他尼",
+   "ko": "수랏타니",
+   "fa": "سورات تانی",
+   "ar": "سورات ثاني"
+  },
+  "Tazacorte": {
+   "ja": "タサコルテ",
+   "zh-Hans": "塔萨科尔特",
+   "ko": "타사코르테",
+   "fa": "تاساکورته",
+   "ar": "تاساكورتي"
+  },
+  "Tubkaak": {
+   "ja": "トゥブカーク",
+   "zh-Hans": "图布卡克",
+   "ko": "툽깍",
+   "fa": "توبکاک",
+   "ar": "توبكاك"
+  },
+  "Umbria": {
+   "ja": "ウンブリア",
+   "zh-Hans": "翁布里亚",
+   "ko": "움브리아",
+   "fa": "اومبریا",
+   "ar": "أومبريا",
+   "es": "Umbría",
+   "fr": "Ombrie",
+   "de": "Umbrien",
+   "it": "Umbria",
+   "pt-BR": "Úmbria",
+   "id": "Umbria"
+  },
+  "V&A Waterfront": {
+   "ja": "V&Aウォーターフロント",
+   "zh-Hans": "V&A 滨水区",
+   "ko": "V&A 워터프런트",
+   "fa": "اسکله V&A",
+   "ar": "واجهة V&A البحرية"
+  },
+  "Versailles": {
+   "ja": "ヴェルサイユ",
+   "zh-Hans": "凡尔赛",
+   "ko": "베르사유",
+   "fa": "ورسای",
+   "ar": "فرساي"
+  },
+  "Victoria Dockside": {
+   "ja": "ヴィクトリア・ドックサイド",
+   "zh-Hans": "维港文化汇",
+   "ko": "빅토리아 독사이드",
+   "fa": "ویکتوریا داک‌ساید",
+   "ar": "فيكتوريا دوكسايد"
+  },
+  "Vila Nova de Gaia": {
+   "ja": "ヴィラ・ノヴァ・デ・ガイア",
+   "zh-Hans": "新盖亚",
+   "ko": "빌라노바드가이아",
+   "fa": "ویلا نوا د گایا",
+   "ar": "فيلا نوفا دي غايا"
+  },
+  "Yamanashi": {
+   "ja": "山梨",
+   "zh-Hans": "山梨",
+   "ko": "야마나시",
+   "fa": "یاماناشی",
+   "ar": "ياماناشي"
+  },
+  "Yomitan": {
+   "ja": "読谷",
+   "zh-Hans": "读谷",
+   "ko": "요미탄",
+   "fa": "یومیتان",
+   "ar": "يوميتان"
   }
  }
 }

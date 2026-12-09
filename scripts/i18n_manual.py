@@ -329,7 +329,22 @@ def place_line(s: str, lang: str) -> str | None:
     """'Onna, Okinawa, Japan' -> each part through the place list."""
     parts = [p.strip() for p in s.split(",")]
     sep = "، " if lang in ("ar", "fa") else ("、" if lang in ("ja", "zh-Hans") else ", ")
-    return sep.join(v("place", p, lang) for p in parts)
+    return sep.join(v("place", p, lang) or p for p in parts)
+
+
+def _rule_or_template(lang: str, s: str, known: dict[str, str]) -> str | None:
+    try:
+        r = rules(s, lang, {k: x for k, x in known.items() if k != s})
+        if r and r != s:
+            return r
+        a, core, b = EDGE.match(s).groups()
+        tpl, nums = numify(core)
+        te = templates().get(tpl)
+        if te and te.get(lang):
+            return a + fill(te[lang], nums) + b
+    except Exception:
+        return None
+    return None
 
 
 SPLITS = [" · ", " • ", " + ", " = ", " | "]
@@ -344,7 +359,11 @@ def translate(lang: str, s: str, known: dict[str, str] | None = None, depth: int
     if s in ex:
         return ex[s]
     if s in known:
-        return known[s]
+        if known[s] != s:
+            return known[s]
+        # Gemini kept the English: a template or place rule may still translate it (LaListe lines, "£550+/night",
+        # "Athens hotels on StayOdds"); otherwise keep it as it was (guests' own words stay as written)
+        return _rule_or_template(lang, s, known) or s
     r = rules(s, lang, known)
     if r:
         return r
