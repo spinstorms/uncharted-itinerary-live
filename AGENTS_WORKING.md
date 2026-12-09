@@ -15,6 +15,8 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 ## Now
 
+- 2026-12-09 22:58 · Claude Code (Mac) "PostRelay": naming Little Italy (Eastbourne) Limited as operator in postrelay/privacy/index.html and postrelay/terms/index.html.
+
 - 2026-12-09 22:55 · Claude Code (Mac) "Live Activity redesign": stayscore-app targets/widgets/StayOddsLiveActivity.swift, StayOddsLiveActivityAttributes.swift (+ bridge copy), lib/widgetSync.ts (startStayLiveIfDue), lib/demoTrip.ts.
 - 2026-12-08 · "insights/prices" chat: DONE Booking.com prices (300 hotels, data/booking-prices.json), Careyes split, Booking photos for 25 thin galleries.
 
