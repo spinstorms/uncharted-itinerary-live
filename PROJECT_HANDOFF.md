@@ -1304,3 +1304,8 @@ Logos (Oliver: "I don't want any missing logos"):
 3. Commons photos carry "cr" (credit). build_stayodds_site.py shows "Photos: ..., via Wikimedia Commons" under the photo strip and leaves credited photos out of app-photos.json (the apps show no credit). fetch_gallery.py keeps "cr" when it merges gallery-boost.
 4. Status (property_facts in corrections): Emirates One&Only Wolgan Valley Temporarily Closed, reopening early 2027 as Emirates Wolgan Valley, a Ritz-Carlton Lodge; Blantyre Temporarily Closed (renovation since 2021, new owner 2025 plans to reopen, no date); Hotel Amade Chateau Temporarily Closed (Google Maps, no date). Marino Ridge removed (closed for good in 2026, sold as a private home).
 5. Left: hotels still under 4 photos are listed by the check in this entry's commit message run (mostly small or closed places with no usable official photos).
+
+### 9 Dec 2026 01:00 · every hotel has a gallery (insights/prices chat)
+1. Oliver: keep going until every hotel has several photos. Done: every listed hotel now has at least 2 gallery photos plus its card photo (all but Blantyre have 4+); no card placeholders left (4,119 hotels).
+2. Sources this round: Hotels.com/Expedia photos (images.trvl-media.com, 1920px) for 13 hotels; official/brand sites for Four Seasons Moscow (thelegendofmoscow.com), Kempinski Havana, Playa Luxury Cayo Guillermo (gaviotahotels.com), Riverview Ranch (SLH page), The Boatshed (Boutique Hotels NZ page), Villa Palladio (The Hotel Guru), The Heights Melasti (developer page), Santa Clara 1728; Wolgan Valley gets the Ritz-Carlton Lodge renders.
+3. Removed: courtyard-chiang-mai (no Courtyard by Marriott exists in Chiang Mai).
