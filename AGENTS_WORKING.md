@@ -15,6 +15,7 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 ## Now
 
+- 2026-12-09 23:45 · Claude Code (Mac) "App Store 1.3.1 listing": stayscore-app store/release-1.3.1.md, store/asc-screenshots.json, scripts/asc-screenshots.js, promo-artwork/make_store_shots_v10.py + final-v10/. Creates 1.3.1 in App Store Connect (English text + screenshots); no Submit for Review.
 
 - 2026-12-09 22:55 · Claude Code (Mac) "Live Activity redesign": stayscore-app targets/widgets/StayOddsLiveActivity.swift, StayOddsLiveActivityAttributes.swift (+ bridge copy), lib/widgetSync.ts (startStayLiveIfDue), lib/demoTrip.ts.
 - 2026-12-08 · "insights/prices" chat: DONE Booking.com prices (300 hotels, data/booking-prices.json), Careyes split, Booking photos for 25 thin galleries.
