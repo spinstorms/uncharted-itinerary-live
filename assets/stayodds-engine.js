@@ -467,14 +467,19 @@ export function computeStayOdds(hotel) {
       scoreTrack === "verified" && founderVsMarketDelta != null
         ? Math.abs(founderVsMarketDelta)
         : Math.max(...activeScores) - Math.min(...activeScores);
-    if (spread100 <= 6) {
+    // Gap bands, the same as the app (lib/agreement.ts), Oliver 9 Dec 2026: scores on 0-100, gap = highest - lowest.
+    // 0-3 agree (rounding size), 4-6 close, 7-9 differ, 10+ a big gap (luxury hotels mostly sit between 85 and 98).
+    if (spread100 <= 3) {
       statusBadge = "Strong Agreement";
       statusTone = "accent";
-    } else if (spread100 <= 12) {
+    } else if (spread100 <= 6) {
       statusBadge = "Mostly Aligned";
       statusTone = "teal";
-    } else {
+    } else if (spread100 <= 9) {
       statusBadge = "Opinions Differ";
+      statusTone = "amber";
+    } else {
+      statusBadge = "Big Gap";
       statusTone = "amber";
     }
   }
@@ -497,18 +502,19 @@ export function computeStayOdds(hotel) {
   if (delta100 != null) {
     const criticName =
       scoredEditorial.length === 1 ? primaryCritic.sourceName : `${scoredEditorial.length} published critics`;
-    if (Math.abs(delta100) <= 5) {
+    const bigGap = Math.abs(delta100) >= 10 ? " That is a big gap." : "";
+    if (Math.abs(delta100) <= 3) {
       gapHeadline = firstHand
         ? `Tight agreement (${delta100 >= 0 ? `+${delta100}` : delta100} pts) — The Uncharted Itinerary matched the wider consensus.`
         : `Tight agreement (${delta100 >= 0 ? `+${delta100}` : delta100} pts) — ${criticName} and real guests agree.`;
-    } else if (delta100 > 5) {
+    } else if (delta100 > 0) {
       gapHeadline = firstHand
-        ? `The Uncharted Itinerary rated this +${delta100} pts higher than consensus — see what stood out.`
-        : `${criticName} rated this +${delta100} pts higher than real guests.`;
+        ? `The Uncharted Itinerary rated this +${delta100} pts higher than consensus — see what stood out.${bigGap}`
+        : `${criticName} rated this +${delta100} pts higher than real guests.${bigGap}`;
     } else {
       gapHeadline = firstHand
-        ? `The Uncharted Itinerary rated this ${delta100} pts stricter than consensus — see what held it back.`
-        : `Real guests rated this +${Math.abs(delta100)} pts higher than ${criticName}.`;
+        ? `The Uncharted Itinerary rated this ${delta100} pts stricter than consensus — see what held it back.${bigGap}`
+        : `Real guests rated this +${Math.abs(delta100)} pts higher than ${criticName}.${bigGap}`;
     }
   }
 

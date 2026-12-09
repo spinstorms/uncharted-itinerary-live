@@ -1370,3 +1370,5 @@ Research first (Oliver's rule): Expedia/Hotels.com/Vrbo (Oct 2026) and Airbnb (S
 - 2026-12-09 20:10 Emailed Greg (WhataHotel!) in the lorrainetravel thread: asked the service fee amount, elite night credit on Marriott/Hilton, and flagged Koh Samui page title (Suzhou) and 2024 perk dates. Do NOT add a service-fee line on site/app until he gives the real figure.
 
 - 2026-12-09 20:20 Marriott (Dashae Gray, Acceleration Partners) DECLINED StayOdds: programme does not work with app-based partners; website UVM and social subscribers below minimums. Try 1 reply sent (asked for the thresholds, offered to apply via the YouTube channel, ended "if anything changes, keep me in mind"). Two more tries if no yes. Site emits no Marriott links, nothing to remove. Marriott perks still go via WhataHotel!.
+
+- 9 Dec 2026 (Claude Code, Mac): agreement wording made stricter, same as the app (lib/agreement.ts). Scores on 0-100, gap = highest - lowest: 0-3 Strong Agreement, 4-6 Mostly Aligned, 7-9 Opinions Differ, 10+ Big Gap (new). assets/stayodds-engine.js badge + opinion-gap headline ("That is a big gap."), FAQ Opinion Gap answer, compare filter option.
