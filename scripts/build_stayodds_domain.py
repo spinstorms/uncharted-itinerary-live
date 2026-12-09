@@ -514,6 +514,12 @@ def main() -> None:
         (DIST / "app").mkdir(parents=True, exist_ok=True)
         (DIST / "app" / "index.html").write_text(with_i18n(app_src.read_text(encoding="utf-8")), encoding="utf-8")
 
+    # Rate Scout page (stayodds.com/rate-scout/): cheapest dates from two price sources + WhataHotel! VIP perks
+    scout_src = SRC_TEMPLATES / "rate-scout" / "index.html"
+    if scout_src.is_file():
+        (DIST / "rate-scout").mkdir(parents=True, exist_ok=True)
+        (DIST / "rate-scout" / "index.html").write_text(with_i18n(scout_src.read_text(encoding="utf-8")), encoding="utf-8")
+
     for section in ("hotels", "brands"):
         sec_dir = DIST / section
         sec_dir.mkdir(parents=True, exist_ok=True)
@@ -654,6 +660,7 @@ def main() -> None:
         (f"{STAYODDS_URL}/brands/", "0.9", "weekly"),
         (f"{STAYODDS_URL}/guide/", "0.6", "monthly"),
         (f"{STAYODDS_URL}/app/", "0.8", "monthly"),
+        (f"{STAYODDS_URL}/rate-scout/", "0.7", "monthly"),
     ]
     for lp in list_paths:
         urls.append((f"{STAYODDS_URL}{lp}", "0.9", "weekly"))

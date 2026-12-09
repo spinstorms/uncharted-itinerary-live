@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/svg+xml" href="/assets/stayodds-favicon.svg?v=4" />
+  <link rel="apple-touch-icon" href="/assets/stayodds-apple-touch-icon.png?v=3" />
+  <title>Rate Scout: the cheapest dates for a luxury hotel, with VIP perks · StayOdds</title>
+  <meta name="description" content="Rate Scout in the StayOdds app checks live prices for a hotel over the coming weeks or the whole season, from the standard rate and the WhataHotel! VIP perks rate, and shows the cheapest dates first." />
+  <link rel="canonical" href="https://stayodds.com/rate-scout/" />
+  <meta name="apple-itunes-app" content="app-id=6839838086" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://stayodds.com/rate-scout/" />
+  <meta property="og:title" content="Rate Scout: cheapest dates, with VIP perks" />
+  <meta property="og:description" content="Live prices from two sources, cheapest dates first, and breakfast and hotel credit when the VIP perks rate wins." />
+  <meta property="og:image" content="https://stayodds.com/assets/app-page/store/header.webp?v=1" />
+  <style>
+    :root { --orange: #E8501A; --coral: #EC7A59; --navy: #1B2A42; --ink: #1F1A16; --sub: #6B6158; --sand: #FBF7F2; --card: #FFFFFF; --line: #E6D6C5; --soft: #FFF4EC; }
+    @media (prefers-color-scheme: dark) {
+      :root { --ink: #F5EEE8; --sub: #C9BBAF; --sand: #14110F; --card: #1E1915; --line: #3A302A; --soft: #2A211B; }
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--sand); color: var(--ink); line-height: 1.55; }
+    a { color: var(--orange); }
+    header.top { position: sticky; top: 0; z-index: 5; background: var(--sand); border-bottom: 1px solid var(--line); }
+    header.top .in { max-width: 1040px; margin: 0 auto; padding: 12px 18px; display: flex; align-items: center; gap: 14px; }
+    .brand { font-weight: 900; letter-spacing: -0.02em; font-size: 20px; color: var(--ink); text-decoration: none; }
+    .brand span { color: var(--orange); }
+    header.top nav { margin-left: auto; display: flex; gap: 16px; font-weight: 700; font-size: 14px; }
+    header.top nav a { color: var(--sub); text-decoration: none; }
+    header.top nav a:hover { color: var(--orange); }
+    header.top #so-lang-btn { color: var(--ink); border-color: var(--line); }
+    main { max-width: 1040px; margin: 0 auto; padding: 28px 18px 80px; }
+
+    .hero { display: grid; grid-template-columns: 1.05fr 1fr; gap: 34px; align-items: center; margin-bottom: 40px; }
+    .hero .icon { width: 84px; height: 84px; border-radius: 20px; background: linear-gradient(#F7F1E2, #E9DFCB); display: grid; place-items: center; box-shadow: 0 6px 18px rgba(0,0,0,.08); }
+    .hero .icon svg { width: 62px; height: 62px; }
+    .hero h1 { font-size: 46px; line-height: 1.04; letter-spacing: -0.03em; margin: 18px 0 10px; }
+    .hero h1 span { color: var(--orange); }
+    .lead { color: var(--sub); font-size: 18px; margin: 0 0 20px; }
+    .stores { display: flex; gap: 10px; flex-wrap: wrap; }
+    .store { display: inline-flex; align-items: center; gap: 10px; border-radius: 14px; padding: 12px 18px; font-weight: 800; text-decoration: none; font-size: 15px; line-height: 1.15; }
+    .store small { display: block; font-weight: 600; font-size: 11.5px; opacity: .8; }
+    .store.ios { background: var(--ink); color: var(--sand); }
+    .store.android { border: 1.5px dashed var(--line); color: var(--sub); cursor: default; }
+    .store svg { width: 22px; height: 22px; flex: none; }
+    .webnote { margin: 14px 0 0; padding: 12px 14px; border-radius: 14px; background: #FFF4EC; border: 1px solid #F7C9AE; font-size: 15px; color: #2A1F17; }
+    .webnote a { font-weight: 800; color: var(--orange); white-space: nowrap; }
+    .webnote.android { font-size: 16.5px; background: var(--orange); border-color: var(--orange); color: #fff; }
+    .webnote.android a { color: #fff; text-decoration: underline; }
+    @media (prefers-color-scheme: dark) { .webnote:not(.android) { background: #2A211B; border-color: #4A382C; color: #F4EDE3; } .webnote:not(.android) a { color: #FF9B6B; } }
+    .made { margin-top: 16px; font-size: 14px; color: var(--sub); }
+    .made a { font-weight: 700; }
+    .hero-art { margin: 0; border-radius: 28px; overflow: hidden; background: #FBDCC4; box-shadow: 0 24px 60px rgba(0,0,0,.12); }
+    .hero-art img { display: block; width: 100%; height: auto; }
+
+    h2 { font-size: 30px; letter-spacing: -0.02em; margin: 46px 0 6px; }
+    .sub { color: var(--sub); margin: 0 0 18px; }
+    .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+    .card { background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 18px 18px 16px; }
+    .card h3 { font-size: 17px; margin: 8px 0 4px; }
+    .card p { margin: 0; color: var(--sub); font-size: 14.5px; }
+    .card .k { font-size: 12px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; color: var(--orange); }
+    .tags { margin-top: 10px; display: flex; gap: 6px; flex-wrap: wrap; }
+    .tag { font-size: 11.5px; font-weight: 700; border-radius: 999px; padding: 3px 9px; background: var(--soft); color: var(--ink); }
+    .tag.soon { background: transparent; border: 1px dashed var(--line); color: var(--sub); }
+
+    .gallery { margin-top: 6px; }
+    .dev-tabs { display: inline-flex; gap: 4px; padding: 4px; border-radius: 999px; background: var(--soft); border: 1px solid var(--line); margin-bottom: 14px; }
+    .dev-tabs button { font: inherit; font-size: 14.5px; font-weight: 700; border: 0; border-radius: 999px; padding: 8px 16px; background: transparent; color: var(--sub); cursor: pointer; }
+    .dev-tabs button[aria-selected="true"] { background: var(--ink); color: var(--sand); }
+    .reel { display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 4px 2px 14px; -webkit-overflow-scrolling: touch; scrollbar-width: thin; }
+    .reel[hidden] { display: none; }
+    .reel-wrap { position: relative; }
+    .reel-nav { position: absolute; top: 50%; transform: translateY(-60%); width: 44px; height: 44px; border-radius: 50%; border: 1px solid var(--line); background: var(--card); color: var(--ink); font-size: 22px; line-height: 1; cursor: pointer; box-shadow: 0 6px 18px rgba(0,0,0,.14); z-index: 2; }
+    .reel-nav.prev { left: -18px; } .reel-nav.next { right: -18px; }
+    @media (hover: none), (max-width: 860px) { .reel-nav { display: none; } }
+    .reel img { flex: none; height: 500px; width: auto; border-radius: 22px; scroll-snap-align: start; box-shadow: 0 10px 30px rgba(0,0,0,.10); background: #FBDCC4; }
+    .reel.ipad img { height: 480px; border-radius: 18px; }
+
+    .soon-box { background: var(--soft); border: 1px solid var(--line); border-radius: 22px; padding: 22px; }
+    .soon-box ul { margin: 6px 0 0; padding-left: 20px; columns: 2; column-gap: 32px; }
+    .soon-box li { margin: 6px 0; break-inside: avoid; }
+    .soon-box li b { color: var(--ink); }
+
+    .cta { text-align: center; margin-top: 52px; background: var(--card); border: 1px solid var(--line); border-radius: 24px; padding: 30px 20px; }
+    .cta h2 { margin-top: 0; }
+    .cta .stores { justify-content: center; }
+    footer { text-align: center; color: var(--sub); font-size: 13px; margin-top: 34px; }
+
+    @media (max-width: 860px) {
+      .hero { grid-template-columns: 1fr; }
+      .grid { grid-template-columns: 1fr 1fr; }
+      .reel img { height: 440px; }
+      .reel.ipad img { height: 400px; }
+      .soon-box ul { columns: 1; }
+    }
+    @media (max-width: 560px) {
+      .hero h1 { font-size: 36px; }
+      .grid { grid-template-columns: 1fr; }
+      header.top nav { display: none; }
+      .reel img { height: 400px; border-radius: 18px; }
+      .reel.ipad img { height: 340px; }
+    }
+  </style>
+  <style>
+    .example { background: var(--card); border: 1px solid var(--line); border-radius: 26px; padding: 20px; box-shadow: 0 24px 60px rgba(0,0,0,.10); }
+    .example .kick { font-size: 12px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; color: var(--orange); }
+    .example h3 { margin: 6px 0 2px; font-size: 21px; }
+    .example .d { color: var(--sub); font-size: 14px; margin: 0 0 12px; }
+    .rate { display: flex; justify-content: space-between; align-items: baseline; padding: 10px 0; border-top: 1px solid var(--line); }
+    .rate b { font-size: 19px; }
+    .vip { border: 2px solid var(--orange); background: var(--soft); border-radius: 16px; padding: 12px 14px; margin: 8px 0; }
+    .vip .row { display: flex; justify-content: space-between; align-items: baseline; font-weight: 800; color: #C2410C; }
+    .vip .row b { font-size: 22px; }
+    .vip p { margin: 4px 0 0; font-size: 14.5px; color: var(--sub); }
+    .vip .save { color: #0F7A5C; font-weight: 700; }
+    @media (prefers-color-scheme: dark) { .vip .row { color: #FF9B6B; } .vip .save { color: #4ADE80; } }
+    .btn { display: block; text-align: center; background: var(--orange); color: #fff; font-weight: 800; border-radius: 14px; padding: 12px; text-decoration: none; margin-top: 10px; }
+    .steps { counter-reset: s; list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+    .steps li { background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 18px; }
+    .steps li::before { counter-increment: s; content: counter(s); display: inline-grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; background: var(--orange); color: #fff; font-weight: 900; margin-bottom: 8px; }
+    .steps b { display: block; font-size: 17px; margin-bottom: 4px; }
+    .steps span { color: var(--sub); font-size: 15px; }
+    .note { background: var(--soft); border: 1px solid var(--line); border-radius: 20px; padding: 18px 20px; font-size: 15px; }
+    .note li { margin: 6px 0; }
+    .devices { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    @media (max-width: 860px) { .steps { grid-template-columns: 1fr; } .devices { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <header class="top"><div class="in">
+    <a class="brand" href="/">StayOdds<span>.</span></a>
+    <nav><a href="#how">How it works</a><a href="#perks">VIP perks</a><a href="#ai">Ask StayOdds</a><a href="/app/">The app</a><a href="/guide/#rate-scout">Guide</a></nav>
+  </div></header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <div class="kick" style="font-size:13px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--orange)">New in StayOdds 1.3</div>
+        <h1>Find the cheapest dates, <span>with VIP perks</span></h1>
+        <p class="lead">Pick a hotel and how many nights. Rate Scout checks live prices for the next six weeks, or across the season, and puts the cheapest stays first. It checks two prices for every stay: the standard rate and the WhataHotel! VIP perks rate, which can add breakfast, hotel credit and an upgrade.</p>
+        <div class="stores">
+          <a class="store ios" href="https://apps.apple.com/app/id6839838086" target="_blank" rel="noopener"><span><small>Get it on the</small>App Store</span></a>
+          <span class="store android"><span><small>Coming soon to</small>Google Play</span></span>
+        </div>
+        <p class="made">Free, in the app on iPhone, iPad, Mac and Android. No sign-up.</p>
+      </div>
+      <div class="example" aria-label="Example: Rate Scout for Four Seasons Resort Koh Samui">
+        <a href="/stayodds/four-seasons-koh-samui/" style="display:block;margin:-20px -20px 14px;border-radius:26px 26px 0 0;overflow:hidden"><img src="/assets/card-photos/four-seasons-koh-samui.webp" alt="Four Seasons Resort Koh Samui" width="800" height="450" style="display:block;width:100%;height:190px;object-fit:cover" /></a>
+        <div class="kick">Rate Scout · example</div>
+        <h3><a href="/stayodds/four-seasons-koh-samui/" style="color:inherit;text-decoration:none">Four Seasons Resort Koh Samui</a></h3>
+        <p class="d">4 nights for two, 20 to 24 January 2027, checked on 9 December 2026</p>
+        <div class="vip">
+          <div class="row"><span>VIP perks rate</span><b>£7,349</b></div>
+          <p>Includes: extended stay with breakfast</p>
+          <p class="save">£364 less than the standard rate, and the perks are included.</p>
+        </div>
+        <div class="rate"><span>Standard rate</span><b>£7,713</b></div>
+        <div class="rate"><span>13 to 17 January</span><b>£8,971</b></div>
+        <div class="rate"><span>30 December to 3 January</span><span style="color:var(--sub)">Sold out</span></div>
+        <span class="btn" aria-hidden="true">Book with VIP perks ↗</span>
+      </div>
+    </section>
+
+    <h2 id="how">How it works</h2>
+    <p class="sub">On a hotel page, or on Home without a tap.</p>
+    <ol class="steps">
+      <li><b>On any hotel page</b><span>Scroll to Rate Scout, pick 3, 4, 5 or 7 nights, choose Next 6 weeks or Best value this season, and tap Find cheapest dates.</span></li>
+      <li><b>On Home, by itself</b><span>Home shows the cheapest 4 nights at a hotel on your trip, or the last hotel you looked at. It checks once a day.</span></li>
+      <li><b>Book the stay you want</b><span>Tap Book with VIP perks to open that rate on WhataHotel! with your dates filled in, or open the hotel page for every date and price.</span></li>
+    </ol>
+
+    <h2 id="perks">Why we show the VIP perks rate first</h2>
+    <p class="sub">Rate Scout checks both prices for every stay and puts the cheaper one on top.</p>
+    <div class="grid" style="grid-template-columns:1fr 1fr">
+      <div class="card"><div class="k">Standard rate</div><h3>The live room price</h3><p>Today's price for your dates and two guests from our live-rate partner, the same kind of rate you'd see on a booking site.</p></div>
+      <div class="card"><div class="k">VIP perks rate</div><h3>Extras from WhataHotel!</h3><p>WhataHotel! (Lorraine Travel) has VIP rates at about 1,400 of our hotels. Depending on the hotel these can include daily breakfast, hotel or spa credit, an upgrade when one is free, and early check-in or late check-out. Rate Scout lists the perks for each rate.</p></div>
+    </div>
+    <p style="margin-top:16px">The perks rate is often the same price as the standard rate, sometimes less, and sometimes a little more. Rate Scout shows the real difference for your dates, so you can decide whether the extras are worth it.</p>
+
+    <h2 id="ai">Ask StayOdds sums it up</h2>
+    <p class="sub">On phones with on-device AI, a short summary appears under the prices. It names the cheapest dates and says when the perks are worth it. Rate Scout works without it on every phone.</p>
+    <div class="devices">
+      <div class="card"><div class="k">iPhone</div><h3>Apple Intelligence</h3><p>iPhone 15 Pro or newer with iOS 26 and Apple Intelligence turned on (Settings › Apple Intelligence &amp; Siri). Needs StayOdds 1.3.1 or newer. It runs on your iPhone, so it's free and private.</p></div>
+      <div class="card"><div class="k">Android</div><h3>Gemini Nano</h3><p>Phones with Gemini Nano, such as Pixel 9 and 10, Galaxy S26 and some Xiaomi, Honor and vivo phones. The first time, Android downloads it in the background. It runs on your phone.</p></div>
+    </div>
+    <p style="margin-top:16px">The same AI also lets you type a sentence in the Home search, like "quiet beach hotel for two in May", and tap Ask. <a href="/guide/#ai">More in the guide</a></p>
+
+    <h2>Good to know</h2>
+    <div class="note">
+      <ul>
+        <li><b>No rooms for some dates?</b> The hotel may be full then (holidays sell out first), or neither price source sells those nights. Try other nights or Best value this season.</li>
+        <li>WhataHotel! may charge in the hotel's own currency, for example Thai baht. Prices in your currency use today's exchange rate, so the amount on your card can differ a little.</li>
+        <li>Prices are live when Rate Scout checks them and change after that. The example above is from 9 December 2026.</li>
+        <li>If you book through these links we may earn a commission. It doesn't change the price you pay or the StayOdds score.</li>
+      </ul>
+    </div>
+
+    <div class="cta">
+      <h2>Try Rate Scout</h2>
+      <p class="sub">Free on iPhone, iPad and Mac. Android coming soon to Google Play.</p>
+      <div class="stores">
+        <a class="store ios" href="https://apps.apple.com/app/id6839838086" target="_blank" rel="noopener"><span><small>Out now on</small>App Store</span></a>
+        <a class="store ios" style="background:var(--orange);color:#fff" href="/"><span><small>Or browse hotels on</small>stayodds.com</span></a>
+      </div>
+    </div>
+
+    <footer>StayOdds · <a href="/guide/">User guide</a> · <a href="/app/">The app</a> · <a href="/">stayodds.com</a></footer>
+  </main>
+</body>
+</html>
