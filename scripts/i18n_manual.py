@@ -334,7 +334,7 @@ def place_line(s: str, lang: str) -> str | None:
 
 def _rule_or_template(lang: str, s: str, known: dict[str, str]) -> str | None:
     try:
-        r = rules(s, lang, {k: x for k, x in known.items() if k != s})
+        r = rules(s, lang, known)
         if r and r != s:
             return r
         a, core, b = EDGE.match(s).groups()
