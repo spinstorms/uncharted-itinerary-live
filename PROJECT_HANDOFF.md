@@ -1272,7 +1272,8 @@ Logos (Oliver: "I don't want any missing logos"):
 2. App Store campaign token: provider id 117846794 ("Oliver Khademi" account, which holds StayOdds). assets/stayodds-utm.js now adds pt=117846794&mt=8&ct=<campaign> to App Store links (commit dc3abbe).
 3. YouTube Studio title translations (Oliver approved, titles only, 11 languages): data/youtube-title-translations.json (115 videos/Shorts; names alone like "Diamond Beach 🇮🇩" stay English; all ≤ 100 characters).
    Added through Studio's own Add language dialog with scripts/youtube/studio_title_translations_frame.js (paste into one Studio tab; it opens each video in a same-origin iframe). Languages YouTube already auto-translated (greyed out in the menu) are left as they are.
-   Status: see the line below when the run finishes.
+   Status 9 Dec ~01:30: DONE. All 115 videos/Shorts have titles in all 11 languages (our own where YouTube had none, YouTube's auto-translations left in place where they existed). Spot-checked live (fa, zh-CN, es) with a signed-out request: translated title shows, original English description with every affiliate/StayOdds link stays.
+   Notes for next time: run with the browser pane VISIBLE (hidden pages throttle timers); do 20 videos per page load (Studio runs out of memory after ~30); scripts/youtube/studio_title_translations_batch.js is the working version (MessageChannel timing, longer waits for long videos). New videos: add their titles to data/youtube-title-translations.json and run it on just those IDs.
 4. Not done on purpose: App Store screenshots (Oliver: not needed today; Friday 11 Dec 09:00 scheduled task still exists), no builds, no deletions.
 
 ## 8 Dec 2026 22:30 — WhataHotel! perks in the apps + compare note (cloud chat session_01LHrGLDzB5reqDycJRH6PzU)

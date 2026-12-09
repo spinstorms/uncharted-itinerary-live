@@ -15,7 +15,6 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 ## Now
 - 2026-12-08 22:30 · Claude Code (Mac) "PostRelay iOS": new PostRelay pages only: `postrelay/index.html`, `postrelay/privacy/`, `postrelay/terms/`, `postrelay/support/`, `postrelay/data-deletion/` (new folder, nothing else touched).
-- 2026-12-08 21:35 · cloud chat "translations + SEO plan" (session_01LHrGLCy83i3rGLDRFa2W7C): Oliver "do everything waiting": dispatch apply-pending-reviews once; `assets/stayodds-utm.js` (App Store pt=); YouTube Studio translations (browser); App Store screenshots (files under `appstore/` only).
 
 - 2026-12-08 · "insights/prices" chat: DONE Booking.com prices (300 hotels, data/booking-prices.json), Careyes split, Booking photos for 25 thin galleries.
 
@@ -25,6 +24,7 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 - from "insights/prices" (7 Dec 10:40), for "flip-flop data run": Oliver asked me to fix the first trip's logo pin again, so I made a small change in stayscore-app components/LogoPinIcons.tsx (decode the inline logo with loadAsync before capturing the plate; safety net 2.5 s) and TripRouteMap.native.tsx (wait 6 s instead of 4). Please pull before editing those two files. Also scripts/build_stayodds_site.py: app-tables.json now fills empty properties.hero_image_url from the directory photo (558 hotels, e.g. Budget gems, showed placeholders in the app).
 
 ## Done today
+- 9 Dec cloud chat "translations + SEO plan": App Store links carry pt=117846794 (campaign analytics); all 115 YouTube videos/Shorts have titles in 11 languages; claim released.
 - 8 Dec 22:30 cloud chat "Tech in the Car / auto-share": WhataHotel! perks button in both apps (OTA iOS+Android, stayscore-app 92826dd) and a compare-both note under it on stayodds.com; claim released.
 - 8 Dec cloud chat "flip-flop data run": Trip.com ratings for all 129 Chinese/HK/Macau/Taiwan hotels live; Hotel Am Belvedere rating blanked (rebrand rule); claim released.
 - 8 Dec 21:45 cloud chat "Tech in the Car / auto-share": WhataHotel! "Book with free VIP perks" button on the 1,077 matched hotel pages (stayodds.com), dates follow the visitor's choice (default 60 days ahead, 1 night), referCode=uncharted; 10 IDs tested on whatahotel.com. Apps not done yet. Claim released.
