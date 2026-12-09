@@ -2173,7 +2173,7 @@ def render_seo_page(
         perks_btn_html = (
             f'<a class="so2-btn-perks" id="detailPerksBtn" data-wh-id="{int(_wh_id)}" data-wh-name="{esc(h["name"])}" '
             f'data-wh-city="{esc((h.get("location") or "").split(",")[0].strip())}" data-wh-loc="{esc(h.get("location") or "")}" href="{_wh_href}" target="_blank" '
-            f'rel="sponsored noopener noreferrer" title="Book through WhataHotel! for free extra perks; hotel points still count">'
+            f'rel="sponsored noopener noreferrer" title="Book through WhataHotel! for free extra perks">'
             f'VIP perks rate &nearr;</a>'
             '<p class="so2-perks-note">The VIP perks rate adds extras like breakfast and hotel credit. '
             '<a href="#so2-dates">Compare both for your dates</a> · <a href="/perks/">All hotels with perks</a></p>'
