@@ -55,6 +55,8 @@ FEATURES = [
     ("One honest score", "Every hotel gets a StayOdds %: the odds you'll have a great stay, built from verified guest reviews, published critics, major awards and our own filmed stays. Tap any score to see exactly how it was made."),
     ("{n:,} luxury hotels", "MICHELIN Keys, World's 50 Best, LA LISTE and Travel + Leisure winners on a 3D globe, filterable by brand, price, month and type of stay (overwater villas, safari lodges, ski, ryokans…)."),
     ("Trip planner with live prices", "Build a multi-stop trip with hotels, flights, seaplanes and transfers on one map and timeline, with live room prices for your dates and a score for the whole trip. Fly My Trip replays it as a 3D flyover."),
+    ("Rate Scout: cheapest dates, with VIP perks", "Checks live prices for a hotel over the next six weeks or the whole season and lists the cheapest stays first. Every stay is priced twice, at the standard rate and at the WhataHotel! VIP perks rate, which can add breakfast, hotel credit or an upgrade."),
+    ("Ask StayOdds (on-device AI)", "Describe a trip in a sentence, like \"quiet beach hotel for two in May\", and StayOdds picks hotels from its scores and says why each one fits. It runs on the phone with Apple Intelligence or Gemini Nano, so it's free and private. Coming soon in StayOdds 1.3.1."),
     ("Live flights", "Flights draw along a realistic route with boarding-pass cards, local and home times, and a Live Activity on the Lock Screen, Dynamic Island and Apple Watch (live notification on Android)."),
     ("Head to head", "Put two or three hotels side by side and StayOdds says which wins and why, then share it as a picture card."),
     ("Everywhere you are", "Home Screen, Lock Screen, StandBy and CarPlay widgets, Apple Watch app and complications, Siri, iPad, Mac and foldables including iPhone Duo and Pixel Fold. 12 languages."),
@@ -115,6 +117,11 @@ def write_press(dist: Path, hotels: list[dict[str, Any]], template: str) -> list
         f'<a href="mailto:{EMAIL}?subject=StayOdds%20press">Email us</a>'
         f'<a href="{YOUTUBE}" target="_blank" rel="noopener">Our YouTube channel</a></div>'
         f'<div class="pk-facts">{"".join(f"<div class=pk-fact><b>{esc(a)}</b><span>{esc(b)}</span></div>" for a, b in facts)}</div>'
+        '<h2>New in 1.3</h2>'
+        '<div class="pk-try">Luxury hotel prices move by hundreds of pounds from one week to the next, and the rate with breakfast included is sometimes cheaper than the room on its own. Finding that means checking every date on two sites. '
+        '<b>Rate Scout</b> does the checking: on 9 December 2026 it found 4 nights at Four Seasons Resort Koh Samui (20 to 24 January 2027) at £7,349 on the WhataHotel! VIP perks rate with breakfast, £364 less than the standard rate of £7,713 for the same dates. '
+        '<b>Ask StayOdds</b> adds on-device AI: Apple Intelligence on iPhone 15 Pro and newer, and Gemini Nano on recent Pixel and Galaxy phones. '
+        'Rate Scout is live on iPhone now. Ask StayOdds on iPhone comes with StayOdds 1.3.1, coming soon, and the Android app is coming soon to Google Play. <a href="/rate-scout/">How Rate Scout works</a></div>'
         '<h2>Try it in two minutes</h2>'
         '<div class="pk-try">Open the app and the <b>demo trip</b> (Grand Asia &amp; Maldives) is already there with its flights. '
         'Tap <b>Fly My Trip</b> on the map for the 3D flyover, open any hotel to see <b>how its score was made</b>, and use the <b>Demo</b> card on Home '
