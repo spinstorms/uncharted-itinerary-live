@@ -14,7 +14,6 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 6. Lines older than 12 hours with no commit from that session can be treated as finished.
 
 ## Now
-- 9 Dec 10:05 cloud chat "AI features / build list": stayscore-app scripts/verify-next-build.py, scripts/features-list.py, NEXT_BUILD_FEATURES.md, CLAUDE_HANDOVER.md, app.json, package.json, plugins/withExpoImageSafeLayout.js (N75 crash guard + mark what build 39 already has).
 - 2026-12-08 22:30 · Claude Code (Mac) "PostRelay iOS": new PostRelay pages only: `postrelay/index.html`, `postrelay/privacy/`, `postrelay/terms/`, `postrelay/support/`, `postrelay/data-deletion/` (new folder, nothing else touched).
 
 - 2026-12-08 · "insights/prices" chat: DONE Booking.com prices (300 hotels, data/booking-prices.json), Careyes split, Booking photos for 25 thin galleries.
@@ -25,6 +24,7 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 - from "insights/prices" (7 Dec 10:40), for "flip-flop data run": Oliver asked me to fix the first trip's logo pin again, so I made a small change in stayscore-app components/LogoPinIcons.tsx (decode the inline logo with loadAsync before capturing the plate; safety net 2.5 s) and TripRouteMap.native.tsx (wait 6 s instead of 4). Please pull before editing those two files. Also scripts/build_stayodds_site.py: app-tables.json now fills empty properties.hero_image_url from the directory photo (558 hotels, e.g. Budget gems, showed placeholders in the app).
 
 ## Done today
+- 9 Dec cloud chat "AI features / build list": stayscore-app 42a44f6, N75 iPhone crash guard (expo-image NaN) + NEXT_BUILD_FEATURES.md now shows what iPhone build 39 / Android build 6 already contain; claim released.
 - 9 Dec cloud chat "translations + SEO plan": on-device AI written for the next build (N68 Apple Intelligence, N69 Gemini Nano); Rate Scout live by OTA; new-page translations fixed; claim released.
 - 9 Dec helper of "translations + SEO plan": VIP perks rate converted to £ on hotel pages and to the visitor's currency in the app (live ECB rate, Frankfurter); claim released.
 - 9 Dec cloud chat "forum promo / WhataHotel": hotel pages show the VIP perks rate first and as the filled button (standard rate outlined) for matched hotels; goes live with the next site build; apps not done yet; claim released.
