@@ -14,7 +14,6 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 6. Lines older than 12 hours with no commit from that session can be treated as finished.
 
 ## Now
-- 2026-12-09 13:45 · Claude Code (Mac) "local builds": Rate Scout + VIP perks. stayscore-app: new lib/perksRates.ts, components/WhenBox.tsx (move perks lookup out), components/AIInsightCard.tsx, lib/onDeviceAI.ts, new components/RateScoutHomeCard.tsx, components/TripHome.tsx, components/WelcomeTour.tsx, lib/i18n-dict.json. Website: stayodds-src/guide/index.html, new stayodds-src/rate-scout/, stayodds-src/app/index.html, scripts/build_stayodds_domain.py (copy + sitemap lines only).
 - 2026-12-08 22:30 · Claude Code (Mac) "PostRelay iOS": new PostRelay pages only: `postrelay/index.html`, `postrelay/privacy/`, `postrelay/terms/`, `postrelay/support/`, `postrelay/data-deletion/` (new folder, nothing else touched).
 
 - 2026-12-08 · "insights/prices" chat: DONE Booking.com prices (300 hotels, data/booking-prices.json), Careyes split, Booking photos for 25 thin galleries.
@@ -25,6 +24,7 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 - from "insights/prices" (7 Dec 10:40), for "flip-flop data run": Oliver asked me to fix the first trip's logo pin again, so I made a small change in stayscore-app components/LogoPinIcons.tsx (decode the inline logo with loadAsync before capturing the plate; safety net 2.5 s) and TripRouteMap.native.tsx (wait 6 s instead of 4). Please pull before editing those two files. Also scripts/build_stayodds_site.py: app-tables.json now fills empty properties.hero_image_url from the directory photo (558 hotels, e.g. Budget gems, showed placeholders in the app).
 
 ## Done today
+- 9 Dec Claude Code (Mac) "local builds": Rate Scout + WhataHotel! VIP perks in the app (OTA 2973cb6: lib/perksRates.ts, RateScoutHomeCard, AIInsightCard, WelcomeTour/GuideSheet) and on stayodds.com (/rate-scout/, guide #ai #rate-scout, app page). Claim released.
 - 9 Dec Claude Code (Mac) "local builds": OTA 2c0e857: Rate Scout retries failed lookups (fetchLiveStopRate no longer caches errors) + clearer no-rooms message; AI guide page gives the reason AI is missing; claim released.
 - 9 Dec Claude Code (Mac) "local builds": OTAs 00ae45e (Home box asks on-device AI; "Ask AI" guide page, 11 languages) and 42f0c95 (Android trip maps: logo plates fixed, pills instead of red pins); claim released.
 - 9 Dec Claude Code (Mac) "local builds": iPhone 1.3.0 (40) refused by Apple (1.3.0 train closed); iOS bumped to 1.3.1, iPhone 1.3.1 (41) on TestFlight; ota-update.yml now also publishes to 1.3.0.
