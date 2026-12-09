@@ -14,7 +14,7 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 6. Lines older than 12 hours with no commit from that session can be treated as finished.
 
 ## Now
-- 2026-12-09 14:20 · Claude Code (Mac) "local builds": stayscore-app currency fix: new lib/deviceCurrency.ts, lib/perksRates.ts, components/AIInsightCard.tsx, components/RateScoutHomeCard.tsx, components/WhenBox.tsx (localeCurrency only), lib/i18n-dict.json.
+- 2026-12-09 14:20 · Claude Code (Mac) "local builds": stayscore-app currency fix: new lib/deviceCurrency.ts, lib/perksRates.ts, components/AIInsightCard.tsx, components/RateScoutHomeCard.tsx, components/WhenBox.tsx (localeCurrency only), lib/i18n-dict.json. Website: scripts/build_press.py (FEATURES + New in 1.3 block), stayodds-src/guide/index.html, stayodds-src/app/index.html, stayodds-src/rate-scout/index.html.
 - 2026-12-08 22:30 · Claude Code (Mac) "PostRelay iOS": new PostRelay pages only: `postrelay/index.html`, `postrelay/privacy/`, `postrelay/terms/`, `postrelay/support/`, `postrelay/data-deletion/` (new folder, nothing else touched).
 
 - 2026-12-08 · "insights/prices" chat: DONE Booking.com prices (300 hotels, data/booking-prices.json), Careyes split, Booking photos for 25 thin galleries.
