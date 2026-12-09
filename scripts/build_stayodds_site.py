@@ -2175,7 +2175,7 @@ def render_seo_page(
             f'data-wh-city="{esc((h.get("location") or "").split(",")[0].strip())}" data-wh-loc="{esc(h.get("location") or "")}" href="{_wh_href}" target="_blank" '
             f'rel="sponsored noopener noreferrer" title="Book through WhataHotel! for free extra perks; hotel points still count">'
             f'VIP perks rate &nearr;</a>'
-            '<p class="so2-perks-note">The VIP perks rate adds extras like breakfast and can cost more than the standard rate. '
+            '<p class="so2-perks-note">The VIP perks rate adds extras like breakfast and hotel credit. '
             '<a href="#so2-dates">Compare both for your dates</a> · <a href="/perks/">All hotels with perks</a></p>'
         )
     so_hero_html = f"""
@@ -2594,6 +2594,8 @@ def render_seo_page(
     const bookBtn = document.getElementById("detailPrimaryBookingBtn");
     const rateBtn = document.getElementById("detailLiveRateBtn");
     const rateStatus = document.getElementById("detailLiveRateStatus");
+    const hasPerks = !!document.getElementById("detailPerksBtn");
+    const altRate = hasPerks ? "tap VIP perks rate above to check this stay on WhataHotel! (your dates are filled in)" : "click Check Live Rates on Booking.com above (your dates are already pre-filled)";
 
     const fmtDate = (d) => d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
     const addDays = (d, n) => new Date(d.getFullYear(), d.getMonth(), d.getDate() + n);
@@ -2762,6 +2764,7 @@ def render_seo_page(
       const ad = adEl?.value || "2";
       if (!nid) {{
         // Not covered by live pricing: say so and point to where rates can be checked.
+        if (hasPerks) {{ window.__whLiveOn = true; if (window.__whFetch) window.__whFetch(); if (rateStatus) rateStatus.textContent = "Checking the VIP perks rate on WhataHotel! for your dates."; return; }}
         if (rateStatus) rateStatus.innerHTML = {live_unavailable_js};
         return;
       }}
@@ -2783,12 +2786,12 @@ def render_seo_page(
             if (window.soPriceWatch) window.soPriceWatch.button(rateStatus, {{ id: {json.dumps(h.get("id"))}, name: {json.dumps(h.get("name"))}, nid, ci, co, ad, start: Math.round(Number(r.total)), photo: {json.dumps(("/assets/card-photos/" + h["id"] + ".webp") if (ROOT / "assets" / "card-photos" / f"{h['id']}.webp").exists() else (h.get("thumbnail") if str(h.get("thumbnail") or "").startswith("http") else ""))} }});
           }}
         }} else if (data?.status === "cap_reached") {{
-          if (rateStatus) rateStatus.textContent = "Daily live-rate quota reached — click Check Live Rates on Booking.com above (your dates are already pre-filled).";
+          if (rateStatus) rateStatus.textContent = "Daily live-rate quota reached, " + altRate + ".";
         }} else {{
-          if (rateStatus) rateStatus.textContent = "No instant partner rooms returned for those exact dates — click Check Live Rates on Booking.com above (dates pre-filled).";
+          if (rateStatus) rateStatus.textContent = "No instant rooms returned for those exact dates, " + altRate + ".";
         }}
       }} catch (_) {{
-        if (rateStatus) rateStatus.textContent = "Unable to check live rate right now — click Booking.com above with your dates pre-filled.";
+        if (rateStatus) rateStatus.textContent = "Unable to check live rate right now, " + altRate + ".";
       }} finally {{
         rateBtn.disabled = false;
         rateBtn.textContent = "Check live rates";

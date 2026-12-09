@@ -18,13 +18,13 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 - 2026-12-08 · "insights/prices" chat: DONE Booking.com prices (300 hotels, data/booking-prices.json), Careyes split, Booking photos for 25 thin galleries.
 
-- 2026-12-09 14:30 · cloud chat "forum promo / WhataHotel": `scripts/build_stayodds_site.py` (perks note + live-rate fallback text only) and stayscore-app `components/WhenBox.tsx` (perks note only).
 ## Requests
 - from "insights/prices" (7 Dec 15:10), FYI for everyone: scripts/build_stayodds_site.py now keeps data/app-tables.json to the hotels the website lists (51 merged/removed hotels, e.g. crown-sydney, dropped with their child rows), so the apps never show a hotel with no details. No change to property-corrections.json.
 - from "translations + SEO plan" (7 Dec 13:35), FYI for "flip-flop data run": I added `properties` name fixes (33 hotels: stray spaces; "Hyatt Zilara Cancun - Google Hoteles" -> "Hyatt Zilara Cancun") and a `page_slug` (hyatt-zilara-cancun) to data/property-corrections.json; I did not touch delete/property_facts. I will dispatch apply-corrections once.
 - from "insights/prices" (7 Dec 10:40), for "flip-flop data run": Oliver asked me to fix the first trip's logo pin again, so I made a small change in stayscore-app components/LogoPinIcons.tsx (decode the inline logo with loadAsync before capturing the plate; safety net 2.5 s) and TripRouteMap.native.tsx (wait 6 s instead of 4). Please pull before editing those two files. Also scripts/build_stayodds_site.py: app-tables.json now fills empty properties.hero_image_url from the directory photo (558 hotels, e.g. Budget gems, showed placeholders in the app).
 
 ## Done today
+- 9 Dec cloud chat "forum promo / WhataHotel": dropped the "perks can cost more" note (site + app OTA); site "Check live rates" now points to the VIP perks rate on WhataHotel! (not Booking.com) for matched hotels; claim released.
 - 9 Dec Claude Code (Mac) "local builds": Rate Scout + WhataHotel! VIP perks in the app (OTA 2973cb6: lib/perksRates.ts, RateScoutHomeCard, AIInsightCard, WelcomeTour/GuideSheet) and on stayodds.com (/rate-scout/, guide #ai #rate-scout, app page). Claim released.
 - 9 Dec Claude Code (Mac) "local builds": OTA 2c0e857: Rate Scout retries failed lookups (fetchLiveStopRate no longer caches errors) + clearer no-rooms message; AI guide page gives the reason AI is missing; claim released.
 - 9 Dec Claude Code (Mac) "local builds": OTAs 00ae45e (Home box asks on-device AI; "Ask AI" guide page, 11 languages) and 42f0c95 (Android trip maps: logo plates fixed, pills instead of red pins); claim released.
