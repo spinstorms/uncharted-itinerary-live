@@ -14,7 +14,6 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 6. Lines older than 12 hours with no commit from that session can be treated as finished.
 
 ## Now
-- 2026-12-09 14:20 · Claude Code (Mac) "local builds": stayscore-app currency fix: new lib/deviceCurrency.ts, lib/perksRates.ts, components/AIInsightCard.tsx, components/RateScoutHomeCard.tsx, components/WhenBox.tsx (localeCurrency only), lib/i18n-dict.json. Website: scripts/build_press.py (FEATURES + New in 1.3 block), stayodds-src/guide/index.html, stayodds-src/app/index.html, stayodds-src/rate-scout/index.html.
 - 2026-12-08 22:30 · Claude Code (Mac) "PostRelay iOS": new PostRelay pages only: `postrelay/index.html`, `postrelay/privacy/`, `postrelay/terms/`, `postrelay/support/`, `postrelay/data-deletion/` (new folder, nothing else touched).
 
 - 2026-12-08 · "insights/prices" chat: DONE Booking.com prices (300 hotels, data/booking-prices.json), Careyes split, Booking photos for 25 thin galleries.
@@ -25,6 +24,7 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 - from "insights/prices" (7 Dec 10:40), for "flip-flop data run": Oliver asked me to fix the first trip's logo pin again, so I made a small change in stayscore-app components/LogoPinIcons.tsx (decode the inline logo with loadAsync before capturing the plate; safety net 2.5 s) and TripRouteMap.native.tsx (wait 6 s instead of 4). Please pull before editing those two files. Also scripts/build_stayodds_site.py: app-tables.json now fills empty properties.hero_image_url from the directory photo (558 hotels, e.g. Budget gems, showed placeholders in the app).
 
 ## Done today
+- 9 Dec 14:30 Claude Code (Mac) "local builds": app OTAs dc0a9c1 (currency from phone region) + bba9446 (Rate Scout card below the scores, guide spacing); press kit Rate Scout + Ask StayOdds; site marks iPhone AI as coming with 1.3.1. Claim released. Pages deploys timing out at syncing_files (GitHub side) since 13:56.
 - 9 Dec cloud chat "forum promo / WhataHotel": dropped the "perks can cost more" note (site + app OTA); site "Check live rates" now points to the VIP perks rate on WhataHotel! (not Booking.com) for matched hotels; claim released.
 - 9 Dec Claude Code (Mac) "local builds": Rate Scout + WhataHotel! VIP perks in the app (OTA 2973cb6: lib/perksRates.ts, RateScoutHomeCard, AIInsightCard, WelcomeTour/GuideSheet) and on stayodds.com (/rate-scout/, guide #ai #rate-scout, app page). Claim released.
 - 9 Dec Claude Code (Mac) "local builds": OTA 2c0e857: Rate Scout retries failed lookups (fetchLiveStopRate no longer caches errors) + clearer no-rooms message; AI guide page gives the reason AI is missing; claim released.
