@@ -2674,15 +2674,27 @@ def render_seo_page(
         }}
         const best = d && d.rates && d.rates[0];
         if (!best) {{ txt.textContent = "No live perks rate came back for these dates. The perks button still opens WhataHotel! to check."; return; }}
-        const cur = {{ USD: "$", EUR: "€", GBP: "£" }}[best.currency] || (best.currency + " ");
-        const money = (n) => cur + Math.round(n).toLocaleString("en-GB");
+        // WhataHotel! often quotes in US$ or €. The standard rate beside it is in £, so show the perks rate in £ too
+        // (approximate, today's ECB rate from the free Frankfurter API) and keep what WhataHotel! charges small.
+        const sym = {{ USD: "US$", EUR: "€", GBP: "£" }};
+        const fmt = (c, n) => (sym[c] || (c + " ")) + Math.round(n).toLocaleString("en-GB");
+        let gbp = null;
+        if (best.currency && best.currency !== "GBP") {{
+          try {{
+            const fx = await fetch("https://api.frankfurter.dev/v1/latest?from=" + encodeURIComponent(best.currency) + "&to=GBP").then((r) => r.ok ? r.json() : null);
+            const rate = fx && fx.rates && Number(fx.rates.GBP);
+            if (rate > 0) gbp = best.total * rate;
+          }} catch (_) {{}}
+        }}
+        const money = (n) => gbp != null ? "≈" + fmt("GBP", n === best.total ? gbp : n) : fmt(best.currency, n);
+        const charged = gbp != null ? fmt(best.currency, best.total) : "";
         const perks = String(best.perks || "").replace(/(WhataHotel!\\s*)+/g, "WhataHotel! ").trim();
         const cxl = best.cancelBy ? new Date(best.cancelBy + "T12:00").toLocaleDateString("en-GB", {{ day: "numeric", month: "short" }}) : "";
         pb.href = best.url;
         if (book) {{ book.href = best.url; book.hidden = false; book.textContent = `Book VIP perks rate · ${{money(best.total)}} ↗`; }}
         pb.textContent = `VIP perks rate · ${{money(best.total)}} total ↗`;
         if (btn) btn.hidden = true;
-        txt.innerHTML = ""; const big = document.createElement("strong"); big.textContent = `${{money(best.total)}} total for your dates`; txt.appendChild(big); const det = document.createElement("span"); det.textContent = ` · ${{best.room}}${{perks ? " · Includes: " + perks : ""}}${{cxl ? " · Free cancellation until " + cxl : ""}}`; txt.appendChild(det);
+        txt.innerHTML = ""; const big = document.createElement("strong"); big.textContent = `${{money(best.total)}} total for your dates`; txt.appendChild(big); const det = document.createElement("span"); det.textContent = ` · ${{best.room}}${{perks ? " · Includes: " + perks : ""}}${{cxl ? " · Free cancellation until " + cxl : ""}}${{charged ? " · Charged by WhataHotel! as " + charged : ""}}`; txt.appendChild(det);
       }} catch (_) {{ txt.textContent = "Live perks prices aren't available right now. The perks button still opens WhataHotel!."; }}
     }};
     document.getElementById("whLiveBtn")?.addEventListener("click", () => {{ window.__whLiveOn = true; window.__whFetch(); }});
