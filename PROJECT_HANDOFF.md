@@ -1352,3 +1352,5 @@ Research first (Oliver's rule): Expedia/Hotels.com/Vrbo (Oct 2026) and Airbnb (S
 - Both checked: channel production, runtime 1.3.0, same updates URL, so OTAs keep reaching them. Build numbers came from EAS (remote version source).
 - Last OTA before the build: commit 00b6919. In the builds but not yet in any OTA: 42a44f6 (N75 expo-image NaN crash guard), 2c9eeeb (logo size check, Android hotel logos in drawable-nodpi), 0574643 (build list).
 - NEXT_BUILD_FEATURES.md / scripts/features-list.py now compare against builds 40 / 7: every item up to N75 is built.
+
+- 9 Dec 13:00: Apple refused iPhone 1.3.0 (40) (ITMS-90186/90062, 1.3.0 already approved). stayscore-app fe5be9e: app.json 1.3.1; ota-update.yml publishes every OTA to 1.3.1, 1.3.0 and 1.2.0 (production + preview). iPhone 1.3.1 (41) built locally and uploaded to TestFlight (submission 9bbe984f). Android 1.3.0 (7) unchanged on internal testing.
