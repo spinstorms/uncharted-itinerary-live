@@ -2172,7 +2172,7 @@ def render_seo_page(
                     f"&amp;checkIn={_d0.isoformat()}&amp;checkOut={(_d0 + _dtm.timedelta(days=1)).isoformat()}&amp;referCode=uncharted")
         perks_btn_html = (
             f'<a class="so2-btn-perks" id="detailPerksBtn" data-wh-id="{int(_wh_id)}" data-wh-name="{esc(h["name"])}" '
-            f'data-wh-city="{esc((h.get("location") or "").split(",")[0].strip())}" href="{_wh_href}" target="_blank" '
+            f'data-wh-city="{esc((h.get("location") or "").split(",")[0].strip())}" data-wh-loc="{esc(h.get("location") or "")}" href="{_wh_href}" target="_blank" '
             f'rel="sponsored noopener noreferrer" title="Book through WhataHotel! for free extra perks; hotel points still count">'
             f'VIP perks rate &nearr;</a>'
             '<p class="so2-perks-note">The VIP perks rate adds extras like breakfast and can cost more than the standard rate. '
@@ -2661,9 +2661,17 @@ def render_seo_page(
       if (!pb || !txt || !(ci && co && co > ci)) return;
       txt.textContent = "Checking live perks prices…";
       try {{
-        const q = new URLSearchParams({{ id: pb.dataset.whId, name: pb.dataset.whName || "", city: pb.dataset.whCity || "", checkin: ci, checkout: co, adults: ad }});
-        const r = await fetch("https://yfupehkygkkccybefuam.supabase.co/functions/v1/whatahotel-rates?" + q.toString());
-        const d = r.ok ? await r.json() : null;
+        // WhataHotel! looks hotels up by name + a place. Our first location part is often a neighbourhood or island, so try the
+        // other parts too (country first), and stop at the first one that returns rates (usually one call).
+        const parts = String(pb.dataset.whLoc || pb.dataset.whCity || "").split(",").map((x) => x.trim()).filter(Boolean);
+        const tries = Array.from(new Set(parts.length > 1 ? [...parts.slice(1).reverse(), parts[0]] : parts));
+        let d = null;
+        for (const place of tries.slice(0, 4)) {{
+          const q = new URLSearchParams({{ id: pb.dataset.whId, name: pb.dataset.whName || "", city: place, checkin: ci, checkout: co, adults: ad }});
+          const r = await fetch("https://yfupehkygkkccybefuam.supabase.co/functions/v1/whatahotel-rates?" + q.toString());
+          d = r.ok ? await r.json() : null;
+          if (d && d.rates && d.rates[0]) break;
+        }}
         const best = d && d.rates && d.rates[0];
         if (!best) {{ txt.textContent = "No live perks rate came back for these dates. The perks button still opens WhataHotel! to check."; return; }}
         const cur = {{ USD: "$", EUR: "€", GBP: "£" }}[best.currency] || (best.currency + " ");
