@@ -15,7 +15,6 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 ## Now
 
-- 2026-12-09 22:10 · cloud chat "PostRelay Meta verification": postrelay/*.html footers + privacy/terms operator wording (name Little Italy (Eastbourne) Limited).
 - 2026-12-08 · "insights/prices" chat: DONE Booking.com prices (300 hotels, data/booking-prices.json), Careyes split, Booking photos for 25 thin galleries.
 
 ## Requests
@@ -24,8 +23,9 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 - from "insights/prices" (7 Dec 10:40), for "flip-flop data run": Oliver asked me to fix the first trip's logo pin again, so I made a small change in stayscore-app components/LogoPinIcons.tsx (decode the inline logo with loadAsync before capturing the plate; safety net 2.5 s) and TripRouteMap.native.tsx (wait 6 s instead of 4). Please pull before editing those two files. Also scripts/build_stayodds_site.py: app-tables.json now fills empty properties.hero_image_url from the directory photo (558 hotels, e.g. Budget gems, showed placeholders in the app).
 
 
-
 ## Done today
+
+- 9 Dec 22:15 cloud chat "PostRelay Meta verification": PostRelay pages (/postrelay/, privacy, terms, support, data-deletion) now name Little Italy (Eastbourne) Limited (07783179) as publisher, The Uncharted Itinerary as developer; claim released.
 - 9 Dec 15:05 Claude Code (Mac) "local builds": site note under both plain-English search boxes (AI search is in the app) + Rate Scout page says app-only (live 15:00). App OTA 9776240: prices always in the phone currency (AI facts, Rate Scout, VIP perks, second FX source). Claim released.
 - 9 Dec 18:30 Claude Code (Mac) "local builds": Rate Scout site work done and live; claim released. Now drafting App Store 1.3.1 listing + screenshots v9 in stayscore-app (store/, promo-artwork/), nothing uploaded.
 - 9 Dec 14:45 Claude Code (Mac) "local builds": app OTA 96499b1, Rate Scout as a half tile beside Score of the Day on phones (wide screens keep the card below the scores). stayodds.com deploy went through at 14:33 (rate-scout, press, guide live).
