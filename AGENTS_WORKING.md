@@ -14,7 +14,7 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 6. Lines older than 12 hours with no commit from that session can be treated as finished.
 
 ## Now
-- 2026-12-09 13:05 · Claude Code (Mac) "local builds": looking into Android Gemini Nano (Ask box does nothing) and Android map logo plates (pins only). Reading first; will claim files before editing.
+- 2026-12-09 13:30 · Claude Code (Mac) "local builds": stayscore-app components/TripHome.tsx (Home box asks on-device AI), components/WelcomeTour.tsx (AI page in the opening guide), lib/i18n-dict.json (new strings), components/LogoPinIcons.tsx + map files (Android logo plates, testing in the emulator).
 - 2026-12-08 22:30 · Claude Code (Mac) "PostRelay iOS": new PostRelay pages only: `postrelay/index.html`, `postrelay/privacy/`, `postrelay/terms/`, `postrelay/support/`, `postrelay/data-deletion/` (new folder, nothing else touched).
 
 - 2026-12-08 · "insights/prices" chat: DONE Booking.com prices (300 hotels, data/booking-prices.json), Careyes split, Booking photos for 25 thin galleries.
