@@ -207,3 +207,11 @@ a.so-ge-tile:hover{background:#F0E8DD}
 
 .so2-rate-compare{display:grid;grid-template-columns:1fr;gap:12px;margin-top:12px}.so2-rate-compare.has-perks{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}.so2-rate-card{border-radius:16px;padding:12px 14px;border:1.5px solid #E2DAD0;background:#fff;display:flex;flex-direction:column;gap:6px}.so2-rate-card.is-vip{border-color:#F0B48E;background:#FFF8F2}.so2-rate-kicker{font-size:11.5px;font-weight:900;letter-spacing:.08em;text-transform:uppercase;color:#1D1916}.so2-rate-card.is-vip .so2-rate-kicker{color:#B8400F}.so2-rate-sub{font-size:12.5px;line-height:1.4;color:#6B5E55}.so2-rate-card .date-rate-status,.so2-rate-val{font-size:14px;line-height:1.45;color:#1D1916;margin:0}.so2-rate-val strong{font-size:16px}.so2-rate-card .so2-btn-perks{align-self:flex-start;margin-top:4px}
 .so2-rate-card .so2-btn-perks,.so2-rate-card .so2-rate-book{flex:0 0 auto;align-self:flex-start;margin-top:auto;min-height:42px;padding:10px 16px}
+
+/* Hotels with a WhataHotel! match: the VIP perks rate leads and is the filled button; the standard rate is the outlined one (Oliver, 9 Dec 2026). */
+.so2-actions.has-perks #detailPerksBtn{background:#E8501A!important;color:#fff!important;border:0!important;box-shadow:0 8px 18px rgba(232,80,26,.22)}
+.so2-actions.has-perks #detailPerksBtn:hover{background:#C2410C!important}
+.so2-actions.has-perks .so2-btn-price{background:#fff!important;color:#B8400F!important;border:1.5px solid #E8501A!important;box-shadow:none}
+.so2-actions.has-perks .so2-btn-price:hover{background:#FFF4EC!important}
+.so2-actions.has-perks .so2-perks-note{order:2}
+.so2-actions.has-perks .so2-btn-price{order:1}
