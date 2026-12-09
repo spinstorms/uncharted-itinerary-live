@@ -23,10 +23,10 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 - from "insights/prices" (7 Dec 10:40), for "flip-flop data run": Oliver asked me to fix the first trip's logo pin again, so I made a small change in stayscore-app components/LogoPinIcons.tsx (decode the inline logo with loadAsync before capturing the plate; safety net 2.5 s) and TripRouteMap.native.tsx (wait 6 s instead of 4). Please pull before editing those two files. Also scripts/build_stayodds_site.py: app-tables.json now fills empty properties.hero_image_url from the directory photo (558 hotels, e.g. Budget gems, showed placeholders in the app).
 
 
-- 2026-12-09 15:20 · Claude Code (Mac) "local builds": Rate Scout on stayodds.com hotel pages: scripts/build_stayodds_site.py (one section + script tag), new assets/stayodds-rate-scout.js, stayodds-src/rate-scout|guide|app|hotels|compare copy.
 
 ## Done today
 - 9 Dec 15:05 Claude Code (Mac) "local builds": site note under both plain-English search boxes (AI search is in the app) + Rate Scout page says app-only (live 15:00). App OTA 9776240: prices always in the phone currency (AI facts, Rate Scout, VIP perks, second FX source). Claim released.
+- 9 Dec 18:30 Claude Code (Mac) "local builds": Rate Scout site work done and live; claim released. Now drafting App Store 1.3.1 listing + screenshots v9 in stayscore-app (store/, promo-artwork/), nothing uploaded.
 - 9 Dec 14:45 Claude Code (Mac) "local builds": app OTA 96499b1, Rate Scout as a half tile beside Score of the Day on phones (wide screens keep the card below the scores). stayodds.com deploy went through at 14:33 (rate-scout, press, guide live).
 - 9 Dec 14:40 Claude Code (Mac) "PostRelay iOS": added TikTok's URL verification file under postrelay/ so TikTok can verify uncharteditinerary.com/postrelay/; claim released.
 - 9 Dec 14:30 Claude Code (Mac) "local builds": app OTAs dc0a9c1 (currency from phone region) + bba9446 (Rate Scout card below the scores, guide spacing); press kit Rate Scout + Ask StayOdds; site marks iPhone AI as coming with 1.3.1. Claim released. Pages deploys timing out at syncing_files (GitHub side) since 13:56.
