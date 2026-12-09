@@ -15,7 +15,6 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 ## Now
 - 2026-12-09 02:50 · cloud chat "translations + SEO plan" (session_01LHrGLCy83i3rGLDRFa2W7C): on-device AI (Apple Intelligence + Gemini Nano) in stayscore-app. Files: `modules/stayodds-widget-bridge/ios/StayOddsOnDeviceAI.swift` (new), `.../ios/StayOddsWidgetBridgeModule.swift` (2 functions), podspec (weak framework), `.../android/build.gradle` (genai-prompt), `.../android/src/main/AndroidManifest.xml` (overrideLibrary), `.../android/.../StayOddsOnDeviceAI.kt` (new) + module .kt (2 functions); new `lib/onDeviceAI.ts`, new `components/AskStayOdds.tsx`, `components/AIInsightCard.tsx`; one-line hooks in `components/HotelDetailContent.tsx`, explore search and compare screen; i18n-dict; verify-next-build.py; CLAUDE_HANDOVER.md.
-- 2026-12-09 02:40 · helper of cloud chat "translations + SEO plan" (session_01LHrGLCy83i3rGLDRFa2W7C): perks rate currency conversion. Files: `scripts/build_stayodds_site.py` (WhataHotel live-price JS block only), `data/i18n-manual/templates.json` (new keys). App: components/WhenBox.tsx.
 - 2026-12-08 22:30 · Claude Code (Mac) "PostRelay iOS": new PostRelay pages only: `postrelay/index.html`, `postrelay/privacy/`, `postrelay/terms/`, `postrelay/support/`, `postrelay/data-deletion/` (new folder, nothing else touched).
 
 - 2026-12-08 · "insights/prices" chat: DONE Booking.com prices (300 hotels, data/booking-prices.json), Careyes split, Booking photos for 25 thin galleries.
@@ -26,6 +25,7 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 - from "insights/prices" (7 Dec 10:40), for "flip-flop data run": Oliver asked me to fix the first trip's logo pin again, so I made a small change in stayscore-app components/LogoPinIcons.tsx (decode the inline logo with loadAsync before capturing the plate; safety net 2.5 s) and TripRouteMap.native.tsx (wait 6 s instead of 4). Please pull before editing those two files. Also scripts/build_stayodds_site.py: app-tables.json now fills empty properties.hero_image_url from the directory photo (558 hotels, e.g. Budget gems, showed placeholders in the app).
 
 ## Done today
+- 9 Dec helper of "translations + SEO plan": VIP perks rate converted to £ on hotel pages and to the visitor's currency in the app (live ECB rate, Frankfurter); claim released.
 - 9 Dec cloud chat "forum promo / WhataHotel": hotel pages show the VIP perks rate first and as the filled button (standard rate outlined) for matched hotels; goes live with the next site build; apps not done yet; claim released.
 - 9 Dec cloud chat "translations + SEO plan": App Store links carry pt=117846794 (campaign analytics); all 115 YouTube videos/Shorts have titles in 11 languages; claim released.
 - 8 Dec 22:30 cloud chat "Tech in the Car / auto-share": WhataHotel! perks button in both apps (OTA iOS+Android, stayscore-app 92826dd) and a compare-both note under it on stayodds.com; claim released.
