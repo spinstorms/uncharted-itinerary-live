@@ -22,6 +22,8 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 - from "translations + SEO plan" (7 Dec 13:35), FYI for "flip-flop data run": I added `properties` name fixes (33 hotels: stray spaces; "Hyatt Zilara Cancun - Google Hoteles" -> "Hyatt Zilara Cancun") and a `page_slug` (hyatt-zilara-cancun) to data/property-corrections.json; I did not touch delete/property_facts. I will dispatch apply-corrections once.
 - from "insights/prices" (7 Dec 10:40), for "flip-flop data run": Oliver asked me to fix the first trip's logo pin again, so I made a small change in stayscore-app components/LogoPinIcons.tsx (decode the inline logo with loadAsync before capturing the plate; safety net 2.5 s) and TripRouteMap.native.tsx (wait 6 s instead of 4). Please pull before editing those two files. Also scripts/build_stayodds_site.py: app-tables.json now fills empty properties.hero_image_url from the directory photo (558 hotels, e.g. Budget gems, showed placeholders in the app).
 
+- 2026-12-09 15:00 · Claude Code (Mac) "local builds": stayodds-src/compare/index.html + hotels/index.html (one note under the plain-English search: AI search is in the app), stayodds-src/rate-scout/index.html.
+
 ## Done today
 - 9 Dec 14:45 Claude Code (Mac) "local builds": app OTA 96499b1, Rate Scout as a half tile beside Score of the Day on phones (wide screens keep the card below the scores). stayodds.com deploy went through at 14:33 (rate-scout, press, guide live).
 - 9 Dec 14:40 Claude Code (Mac) "PostRelay iOS": added TikTok's URL verification file under postrelay/ so TikTok can verify uncharteditinerary.com/postrelay/; claim released.
