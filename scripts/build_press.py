@@ -121,7 +121,7 @@ def write_press(dist: Path, hotels: list[dict[str, Any]], template: str) -> list
         '<div class="pk-try">Luxury hotel prices move by hundreds of pounds from one week to the next, and the rate with breakfast included is sometimes cheaper than the room on its own. Finding that means checking every date on two sites. '
         '<b>Rate Scout</b> does the checking: on 9 December 2026 it found 4 nights at Four Seasons Resort Koh Samui (20 to 24 January 2027) at £7,349 on the WhataHotel! VIP perks rate with breakfast, £364 less than the standard rate of £7,713 for the same dates. '
         '<b>Ask StayOdds</b> adds on-device AI: Apple Intelligence on iPhone 15 Pro and newer, and Gemini Nano on recent Pixel and Galaxy phones. '
-        'Rate Scout is live on iPhone now. Ask StayOdds on iPhone comes with StayOdds 1.3.1, coming soon, and the Android app is coming soon to Google Play. <a href="/rate-scout/">How Rate Scout works</a></div>'
+        'Rate Scout is live now in the iPhone app and on every hotel page at stayodds.com. Ask StayOdds on iPhone comes with StayOdds 1.3.1, coming soon, and the Android app is coming soon to Google Play. <a href="/rate-scout/">How Rate Scout works</a></div>'
         '<h2>Try it in two minutes</h2>'
         '<div class="pk-try">Open the app and the <b>demo trip</b> (Grand Asia &amp; Maldives) is already there with its flights. '
         'Tap <b>Fly My Trip</b> on the map for the 3D flyover, open any hotel to see <b>how its score was made</b>, and use the <b>Demo</b> card on Home '

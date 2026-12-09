@@ -2230,6 +2230,7 @@ def render_seo_page(
               {perks_row_html}
             </div>
           </section>
+          <section id="soScout" aria-label="Rate Scout: cheapest dates" data-nid="{esc(h.get("nuiteeHotelId") or "")}" data-wh-id="{int(_wh_id) if _wh_id else ""}" data-wh-name="{esc(h["name"])}" data-wh-loc="{esc(", ".join(x for x in [h.get("location") or "", h.get("country") or ""] if x))}"></section>
 {DETAIL_OTA_STRIP}"""
 
     # Extra dining / press distinctions (only if not already covered by top ShareCard pills)
@@ -2526,6 +2527,7 @@ def render_seo_page(
   <script src="../../assets/stayodds-feedback.js?v=4" defer></script>
   <script src="../../assets/stayodds-video.js?v=2" defer></script>
   <script src="../../assets/stayodds-price-watch.js?v=1" defer></script>
+  <script src="../../assets/stayodds-rate-scout.js?v=1" defer></script>
   <script>
     document.querySelectorAll("[data-open-tab]").forEach(function (a) {{
       a.addEventListener("click", function (e) {{
@@ -2696,7 +2698,7 @@ def render_seo_page(
         if (book) {{ book.href = best.url; book.hidden = false; book.textContent = `Book VIP perks rate · ${{money(best.total)}} ↗`; }}
         pb.textContent = `VIP perks rate · ${{money(best.total)}} total ↗`;
         if (btn) btn.hidden = true;
-        txt.innerHTML = ""; const big = document.createElement("strong"); big.textContent = `${{money(best.total)}} total for your dates`; txt.appendChild(big); const det = document.createElement("span"); det.textContent = ` · ${{best.room}}${{perks ? " · Includes: " + perks : ""}}${{cxl ? " · Free cancellation until " + cxl : ""}}${{charged ? " · Charged by WhataHotel! as " + charged : ""}}`; txt.appendChild(det);
+        txt.innerHTML = ""; const big = document.createElement("strong"); big.textContent = `${{money(best.total)}} total for your dates`; txt.appendChild(big); const det = document.createElement("span"); det.textContent = ` · ${{best.room}}${{perks ? " · Includes: " + perks : ""}}${{cxl ? " · Free cancellation until " + cxl : ""}}${{charged ? " · A close guide at today's exchange rate: click through for the exact amount" : ""}}`; txt.appendChild(det);
       }} catch (_) {{ txt.textContent = "Live perks prices aren't available right now. The perks button still opens WhataHotel!."; }}
     }};
     document.getElementById("whLiveBtn")?.addEventListener("click", () => {{ window.__whLiveOn = true; window.__whFetch(); }});
@@ -3517,6 +3519,7 @@ def render_destination_page(
   <script src="../../assets/stayodds-feedback.js?v=4" defer></script>
   <script src="../../assets/stayodds-video.js?v=2" defer></script>
   <script src="../../assets/stayodds-price-watch.js?v=1" defer></script>
+  <script src="../../assets/stayodds-rate-scout.js?v=1" defer></script>
 </body>
 </html>
 """
