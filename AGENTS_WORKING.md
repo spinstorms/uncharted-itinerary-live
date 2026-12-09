@@ -14,6 +14,7 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 6. Lines older than 12 hours with no commit from that session can be treated as finished.
 
 ## Now
+- 2026-12-09 02:50 · cloud chat "translations + SEO plan" (session_01LHrGLCy83i3rGLDRFa2W7C): on-device AI (Apple Intelligence + Gemini Nano) in stayscore-app. Files: `modules/stayodds-widget-bridge/ios/StayOddsOnDeviceAI.swift` (new), `.../ios/StayOddsWidgetBridgeModule.swift` (2 functions), podspec (weak framework), `.../android/build.gradle` (genai-prompt), `.../android/src/main/AndroidManifest.xml` (overrideLibrary), `.../android/.../StayOddsOnDeviceAI.kt` (new) + module .kt (2 functions); new `lib/onDeviceAI.ts`, new `components/AskStayOdds.tsx`, `components/AIInsightCard.tsx`; one-line hooks in `components/HotelDetailContent.tsx`, explore search and compare screen; i18n-dict; verify-next-build.py; CLAUDE_HANDOVER.md.
 - 2026-12-09 02:40 · helper of cloud chat "translations + SEO plan" (session_01LHrGLCy83i3rGLDRFa2W7C): perks rate currency conversion. Files: `scripts/build_stayodds_site.py` (WhataHotel live-price JS block only), `data/i18n-manual/templates.json` (new keys). App: components/WhenBox.tsx.
 - 2026-12-08 22:30 · Claude Code (Mac) "PostRelay iOS": new PostRelay pages only: `postrelay/index.html`, `postrelay/privacy/`, `postrelay/terms/`, `postrelay/support/`, `postrelay/data-deletion/` (new folder, nothing else touched).
 
