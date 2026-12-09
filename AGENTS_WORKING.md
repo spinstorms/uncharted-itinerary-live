@@ -15,7 +15,6 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 ## Now
 
-- 2026-12-09 22:58 · Claude Code (Mac) "PostRelay": naming Little Italy (Eastbourne) Limited as operator in postrelay/privacy/index.html and postrelay/terms/index.html.
 
 - 2026-12-09 22:55 · Claude Code (Mac) "Live Activity redesign": stayscore-app targets/widgets/StayOddsLiveActivity.swift, StayOddsLiveActivityAttributes.swift (+ bridge copy), lib/widgetSync.ts (startStayLiveIfDue), lib/demoTrip.ts.
 - 2026-12-08 · "insights/prices" chat: DONE Booking.com prices (300 hotels, data/booking-prices.json), Careyes split, Booking photos for 25 thin galleries.
@@ -27,6 +26,7 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 
 ## Done today
+- 9 Dec 23:00 Claude Code (Mac) "PostRelay": checked PostRelay privacy/terms; they already name Little Italy (Eastbourne) Limited as publisher, no change needed. Claim released.
 
 - 9 Dec 22:15 cloud chat "PostRelay Meta verification": PostRelay pages (/postrelay/, privacy, terms, support, data-deletion) now name Little Italy (Eastbourne) Limited (07783179) as publisher, The Uncharted Itinerary as developer; claim released.
 - 9 Dec 15:05 Claude Code (Mac) "local builds": site note under both plain-English search boxes (AI search is in the app) + Rate Scout page says app-only (live 15:00). App OTA 9776240: prices always in the phone currency (AI facts, Rate Scout, VIP perks, second FX source). Claim released.
