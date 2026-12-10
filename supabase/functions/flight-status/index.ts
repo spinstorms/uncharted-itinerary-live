@@ -76,7 +76,8 @@ async function schedule(flight: string): Promise<Response> {
   if (!apiKey || !sbUrl || !sbKey) return json({ status: "estimate", reason: "not_configured" });
   const c = await rest(sbUrl, sbKey, `flight_status_cache?flight_iata=eq.${flight}&flight_date=eq.1970-01-01&select=payload,fetched_at`);
   const cached = c.ok ? (await c.json())[0] : undefined;
-  if (cached && Date.now() - Date.parse(cached.fetched_at) < 60 * 24 * HOUR) {
+  // a found schedule is kept 60 days; "not found" only 6 hours (one bad answer must not hide a flight for two months)
+  if (cached && Date.now() - Date.parse(cached.fetched_at) < (cached.payload ? 60 * 24 : 6) * HOUR) {
     return cached.payload ? json({ status: "schedule", ...cached.payload }) : json({ status: "estimate", reason: "not_found" });
   }
   const quota = await consume(sbUrl, sbKey);
@@ -84,15 +85,23 @@ async function schedule(flight: string): Promise<Response> {
   const api = await fetch(`https://api.aviationstack.com/v1/flights?access_key=${encodeURIComponent(apiKey)}&flight_iata=${flight}&limit=5`);
   const body = api.ok ? await api.json() : null;
   const rows: any[] = Array.isArray(body?.data) ? body.data : [];
-  const r = rows.find((x) => hm(x?.departure?.scheduled) && hm(x?.arrival?.scheduled)) ?? null;
+  const timed = rows.filter((x) => hm(x?.departure?.scheduled) && hm(x?.arrival?.scheduled));
+  // the airline's own row first: a codeshare row (e.g. Qatar Airways selling BA800) gave the wrong airline (Oliver 10 Dec)
+  const own = (x: any) => !x?.flight?.codeshared && String(x?.flight?.iata ?? "").toUpperCase() === flight;
+  const sameCarrier = (x: any) => String(x?.airline?.iata ?? "").toUpperCase() === flight.slice(0, 2);
+  const r = timed.find(own) ?? timed.find(sameCarrier) ?? timed[0] ?? null;
+  const airline = r ? (sameCarrier(r) ? r.airline?.name : r.flight?.codeshared?.airline_name ?? r.airline?.name) ?? null : null;
   const payload = r
-    ? { fromCode: r.departure?.iata ?? null, toCode: r.arrival?.iata ?? null, departTime: hm(r.departure.scheduled), arriveTime: hm(r.arrival.scheduled), airline: r.airline?.name ?? null, aircraft: r.aircraft?.iata ?? r.aircraft?.icao ?? null }
+    ? { fromCode: r.departure?.iata ?? null, toCode: r.arrival?.iata ?? null, departTime: hm(r.departure.scheduled), arriveTime: hm(r.arrival.scheduled), airline, aircraft: r.aircraft?.iata ?? r.aircraft?.icao ?? null }
     : null;
-  await rest(sbUrl, sbKey, "flight_status_cache", {
-    method: "POST", headers: { Prefer: "resolution=merge-duplicates" },
-    body: JSON.stringify({ flight_iata: flight, flight_date: "1970-01-01", payload, lookups: 1, fetched_at: new Date().toISOString() }),
-  });
-  return payload ? json({ status: "schedule", ...payload }) : json({ status: "estimate", reason: api.ok ? "not_found" : "api_error" });
+  // only remember a real answer: an API error (or error body) must not be stored as "not found"
+  if (api.ok && !body?.error) {
+    await rest(sbUrl, sbKey, "flight_status_cache", {
+      method: "POST", headers: { Prefer: "resolution=merge-duplicates" },
+      body: JSON.stringify({ flight_iata: flight, flight_date: "1970-01-01", payload, lookups: 1, fetched_at: new Date().toISOString() }),
+    });
+  }
+  return payload ? json({ status: "schedule", ...payload }) : json({ status: "estimate", reason: api.ok && !body?.error ? "not_found" : "api_error" });
 }
 
 Deno.serve(async (req: Request) => {
