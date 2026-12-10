@@ -214,8 +214,16 @@ def _fill_written_takeaways(props: list[dict[str, Any]], facts: dict[str, dict[s
             if rows is not None:
                 rows.append(row)
         for f in ("standout", "watch_out"):
-            if str(w.get(f) or "").strip() and not str(row.get(f) or "").strip():
+            have = str(row.get(f) or "").strip()
+            # also replace a line copied from guest comments in another script (Japanese, Chinese, Hebrew, Arabic):
+            # the English app showed "非常に暖かく親切な従業員" as Why guests love it (Oliver 10 Dec 2026)
+            if str(w.get(f) or "").strip() and (not have or _non_latin(have)):
                 row[f] = w[f]
+
+
+def _non_latin(s: str) -> bool:
+    import unicodedata
+    return any(c.isalpha() and not unicodedata.name(c, "").startswith("LATIN") for c in s)
 
 
 def _load_json(name: str) -> dict[str, Any]:
