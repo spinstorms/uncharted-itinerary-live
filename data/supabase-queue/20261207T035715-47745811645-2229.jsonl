@@ -1,1 +1,0 @@
-{"at": "2026-12-07T04:06:07Z", "method": "PATCH", "path": "/rest/v1/properties?id=eq.the-leela-palace-bengaluru-garden-city-s-only-modern-palace-hotel", "headers": {"Accept": "application/json", "Content-type": "application/json", "Prefer": "return=minimal"}, "body": "{\"lat\": null, \"lng\": null}", "workflow": "Complete hotel data and publish"}
