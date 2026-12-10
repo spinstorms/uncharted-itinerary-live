@@ -3608,13 +3608,6 @@
    "name": "Casas del XVI, Vignette Collection",
    "fetched": "2026-12-03"
   },
-  "cascioni-eco-retreat": {
-   "rating": 4.8,
-   "reviewCount": 98,
-   "name": "Cascioni Eco Retreat",
-   "fetched": "2026-12-05",
-   "source": "browser (Google Maps place page)"
-  },
   "cashel-palace": {
    "rating": 4.7,
    "reviewCount": 745,
@@ -8410,13 +8403,6 @@
    "reviewCount": 403,
    "name": "Heights House Hotel",
    "fetched": "2026-12-03"
-  },
-  "heights-melasti-bali": {
-   "rating": 5.0,
-   "reviewCount": 9,
-   "name": "The Heights - Melasti by Conceptive",
-   "fetched": "2026-12-05",
-   "source": "browser (Google Maps place page)"
   },
   "helena-bay-lodge": {
    "rating": 4.4,
@@ -16319,6 +16305,12 @@
    "name": "Hotel Playa Luxury Cayo Guillermo",
    "fetched": "2026-12-01"
   },
+  "playa-rosa-bungalows-careyes": {
+   "rating": 4.7,
+   "reviewCount": 17,
+   "name": "Bungalows in Playa Rosa",
+   "fetched": "2026-12-08"
+  },
   "playa-viva": {
    "rating": 4.9,
    "reviewCount": 292,
@@ -19325,13 +19317,6 @@
    "reviewCount": 1592,
    "name": "Hotel Splendide Royal Lugano",
    "fetched": "2026-12-03"
-  },
-  "splendido-belmond-portofino": {
-   "rating": 4.7,
-   "reviewCount": 687,
-   "name": "Splendido, A Belmond Hotel, Portofino",
-   "fetched": "2026-12-05",
-   "source": "browser (Google Maps place page)"
   },
   "splendido-mare-a-belmond-hotel-portofino": {
    "rating": 4.6,
@@ -25081,13 +25066,7 @@
    "reviewCount": 775,
    "name": "Zulal Wellness Resort by Chiva-Som",
    "fetched": "2026-12-03"
-  },
-  "playa-rosa-bungalows-careyes": {
-   "rating": 4.7,
-   "reviewCount": 17,
-   "name": "Bungalows in Playa Rosa",
-   "fetched": "2026-12-08"
   }
  },
- "updated": "2026-12-04"
+ "updated": "2026-12-10"
 }
