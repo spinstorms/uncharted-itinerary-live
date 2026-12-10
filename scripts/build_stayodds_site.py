@@ -4128,12 +4128,29 @@ def main() -> None:
     render_static_pages_from_directory(directory, out_dir, write_root_sitemap=(out_dir == ROOT))
 
 
+def fix_self_booking_links(directory: list[dict[str, Any]]) -> int:
+    """Oliver 10 Dec 2026: "Standard rate" on The Reykjavik EDITION reopened the same page. 3,942 hotels had a "StayOdds
+    Web Rates" booking link that is their own StayOdds page; on the website that link becomes a Booking.com search for
+    the hotel (the page then fills in the dates picked). Hotels with a real partner link are left alone."""
+    from urllib.parse import urlencode
+    n = 0
+    for h in directory:
+        u = str(h.get("bookingUrl") or "")
+        if u and not re.match(r"https?://(www\.)?stayodds\.com/", u, re.I):
+            continue
+        where = ", ".join(x for x in (h.get("name") or "", h.get("location") or "", h.get("country") or "") if x)
+        h["bookingUrl"] = "https://www.booking.com/searchresults.html?" + urlencode({"ss": where})
+        n += 1
+    return n
+
+
 def render_static_pages_from_directory(
     directory: list[dict[str, Any]],
     out_dir: Path,
     write_root_sitemap: bool = False,
 ) -> tuple[int, list[str]]:
     apply_live_rate_policy(directory)  # idempotent; keeps pages safe even if the data files are stale
+    fix_self_booking_links(directory)  # idempotent; the saved directory still has the StayOdds self-links
     visited_hotels = [h for h in directory if h.get("videoId")]
     total_props = len(directory)
     world_props = total_props - len(visited_hotels)
