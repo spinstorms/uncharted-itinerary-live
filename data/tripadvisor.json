@@ -7290,6 +7290,18 @@
    "status": "OPEN",
    "fetched": "2026-11-29"
   },
+  "conrad-orlando": {
+   "locationId": null,
+   "name": "Conrad Orlando At Evermore",
+   "rating": 4.3,
+   "reviewCount": 307,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Search?q=Conrad%20Orlando%20At%20Evermore",
+   "status": "OPEN",
+   "fetched": "2026-12-10",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "conrad-osaka": {
    "locationId": 12279129,
    "name": "Conrad Osaka",
@@ -13974,6 +13986,18 @@
    "fetched": "2026-12-05",
    "source": "browser (Tripadvisor listing page)"
   },
+  "hotel-beaux-arts-miami": {
+   "locationId": null,
+   "name": "Hotel Beaux Arts Miami",
+   "rating": 4.4,
+   "reviewCount": 416,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Search?q=Hotel%20Beaux%20Arts%20Miami",
+   "status": "OPEN",
+   "fetched": "2026-12-10",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "hotel-bei-schumann": {
    "locationId": 1188639,
    "name": "Hotel BEI SCHUMANN",
@@ -14314,6 +14338,18 @@
    "url": "https://www.tripadvisor.co.uk/Hotel_Review-g60898-d13144637-Reviews-Hotel_Clermont-Atlanta_Georgia.html",
    "status": "OPEN",
    "fetched": "2026-12-04",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "hotel-colonnade-coral-gables-autograph-collection": {
+   "locationId": null,
+   "name": "Hotel Colonnade Coral Gables",
+   "rating": 4.2,
+   "reviewCount": 1473,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Search?q=Hotel%20Colonnade%20Coral%20Gables",
+   "status": "OPEN",
+   "fetched": "2026-12-10",
    "source": "browser (Tripadvisor listing via Google result)"
   },
   "hotel-continental": {
@@ -15011,6 +15047,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g635602-d622307-Reviews-Hotel_Landhaus_Wachtelhof-Rotenburg_(Wumme)_Lower_Saxony.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-01"
+  },
+  "hotel-landy-orlando-tribute-portfolio": {
+   "locationId": null,
+   "name": "Hotel Landy Orlando Universal Blvd., a Tribute Portfolio Hotel",
+   "rating": 4.2,
+   "reviewCount": 219,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Search?q=Hotel%20Landy%20Orlando%20Universal%20Blvd.%2C%20a%20Tribute%20Portfolio%20Hotel",
+   "status": "OPEN",
+   "fetched": "2026-12-10",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "hotel-lava-beach-lanzarote": {
    "locationId": 14960082,
@@ -18442,6 +18490,18 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g188590-d229478-Reviews-Kimpton_de_Witt_by_IHG-Amsterdam_North_Holland_Province.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "kimpton-epic-hotel-miami": {
+   "locationId": null,
+   "name": "Kimpton Epic Hotel by IHG",
+   "rating": 4.5,
+   "reviewCount": 5291,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Search?q=Kimpton%20Epic%20Hotel%20by%20IHG",
+   "status": "OPEN",
+   "fetched": "2026-12-10",
+   "source": "browser (Tripadvisor listing via Google result)"
   },
   "kimpton-era-midtown-new-york": {
    "locationId": 34205766,
@@ -22340,6 +22400,18 @@
    "url": "https://www.tripadvisor.co.uk/Hotel_Review-g187514-d229687-Reviews-Melia_Madrid_Princesa-Madrid.html",
    "status": "OPEN",
    "fetched": "2026-12-06",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "melia-orlando-celebration": {
+   "locationId": null,
+   "name": "Melia Orlando Celebration",
+   "rating": 4.0,
+   "reviewCount": 4363,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Search?q=Melia%20Orlando%20Celebration",
+   "status": "OPEN",
+   "fetched": "2026-12-10",
    "source": "browser (Tripadvisor listing via Google result)"
   },
   "melia-phuket-mai-khao": {
@@ -38940,6 +39012,18 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "w-miami": {
+   "locationId": null,
+   "name": "W Miami",
+   "rating": 3.8,
+   "reviewCount": 590,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Search?q=W%20Miami",
+   "status": "OPEN",
+   "fetched": "2026-12-10",
+   "source": "browser (Tripadvisor listing via Google result)"
+  },
   "w-muscat": {
    "locationId": 16712486,
    "name": "W MUSCAT",
@@ -40217,7 +40301,6 @@
   "casa-caban-hayama": "2026-12-01",
   "cavas-wine-lodge": "2026-12-03",
   "chalet-sofija": "2026-12-01",
-  "conrad-orlando": "2026-12-10",
   "courtyard-by-marriott-chiang-mai": "2026-12-02",
   "coverley-villa-est-round-hill-hotel-and-villas": "2026-12-02",
   "deqin-meri-poodom": "2026-12-01",
@@ -40230,17 +40313,13 @@
   "heights-melasti-bali": "2026-11-25",
   "hilton-frankfurt-gravenbruch": "2026-12-03",
   "hitotsu-notojima": "2026-12-01",
-  "hotel-beaux-arts-miami": "2026-12-10",
   "hotel-biaclyn-hakodate": "2026-12-01",
-  "hotel-colonnade-coral-gables-autograph-collection": "2026-12-10",
   "hotel-fitzroy-curated-by-fable": "2026-12-01",
-  "hotel-landy-orlando-tribute-portfolio": "2026-12-10",
   "ishara-masai-mara": "2026-11-25",
   "jackalope-hotel-mornington-peninsula": "2026-11-25",
   "jaskolka-dom-i-spa": "2026-12-03",
   "katikies-santorini-gea-house": "2026-12-05",
   "katikies-santorini-pelagos-house": "2026-12-03",
-  "kimpton-epic-hotel-miami": "2026-12-10",
   "kimpton-era-midtown-new-york": "2026-12-05",
   "kin-house-wiltshire": "2026-11-25",
   "kinugawa-keisui": "2026-12-03",
@@ -40248,7 +40327,6 @@
   "lilly-lindenberg": "2026-12-01",
   "lion-sands-game-reserve": "2026-11-29",
   "mandarin-oriental-lake-como": "2026-11-25",
-  "melia-orlando-celebration": "2026-12-10",
   "nustar-hotel-cebu": "2026-12-03",
   "osteria-sincerita": "2026-12-01",
   "quercus": "2026-12-01",
@@ -40272,7 +40350,6 @@
   "the-opposite-house-beijing": "2026-11-27",
   "tsuruko": "2026-12-01",
   "villa-korta-katarina-winery": "2026-12-01",
-  "w-miami": "2026-12-10",
   "yanbai-villa-beijing": "2026-12-01",
   "youonejae": "2026-12-01"
  },
