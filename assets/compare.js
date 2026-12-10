@@ -18,6 +18,42 @@ function soClose(a, b, max) {
   }
   return prev[b.length] <= max;
 }
+/* Searching for a country shows hotels in that country only (Oliver 10 Dec 2026: "Iceland" found Maldives hotels whose
+ * write-ups mention Iceland). Same rule as the app's lib/countrySearch.ts. */
+var SO_COUNTRY_ALIASES = { usa: 'united states', us: 'united states', america: 'united states', 'united states of america': 'united states', uae: 'united arab emirates', emirates: 'united arab emirates', uk: 'united kingdom', britain: 'united kingdom', 'great britain': 'united kingdom', england: 'united kingdom', scotland: 'united kingdom', wales: 'united kingdom', 'northern ireland': 'united kingdom', holland: 'netherlands', 'the netherlands': 'netherlands', turkiye: 'turkey', 'the maldives': 'maldives', 'the bahamas': 'bahamas', 'st barts': 'saint barthelemy', 'st barths': 'saint barthelemy', 'st barth': 'saint barthelemy', 'saint barths': 'saint barthelemy', 'st lucia': 'saint lucia', 'turks and caicos': 'turks and caicos islands', 'turks caicos': 'turks and caicos islands', czechia: 'czech republic', korea: 'south korea' };
+var SO_COUNTRY_AMBIGUOUS = { jordan: 1, chile: 1, turkey: 1, us: 1 };
+var SO_COUNTRY_FILLER = { hotel: 1, hotels: 1, resort: 1, resorts: 1, 'in': 1, luxury: 1, best: 1, the: 1, stay: 1, stays: 1, villa: 1, villas: 1 };
+function soCountryNorm(x) { return String(x || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim(); }
+function soCanonicalCountry(c) { var n = soCountryNorm(c); return SO_COUNTRY_ALIASES[n] || n; }
+var __soCountryCacheFor = null, __soCountryNames = [];
+function soCountryFilter(query, hotels) {
+  var all = { keep: function () { return true; }, rest: String(query || ''), country: null };
+  var q = ' ' + soCountryNorm(query) + ' ';
+  if (q.trim().length < 2 || !hotels) return all;
+  if (__soCountryCacheFor !== hotels) {
+    var set = {};
+    hotels.forEach(function (h) { var n = soCountryNorm(h.country); if (n) set[n] = 1; });
+    var canon = {}; Object.keys(set).forEach(function (n) { canon[soCanonicalCountry(n)] = 1; });
+    Object.keys(SO_COUNTRY_ALIASES).forEach(function (a) { if (canon[SO_COUNTRY_ALIASES[a]]) set[a] = 1; });
+    __soCountryNames = Object.keys(set).sort(function (a, b) { return b.length - a.length; });
+    __soCountryCacheFor = hotels;
+  }
+  for (var i = 0; i < __soCountryNames.length; i++) {
+    var name = __soCountryNames[i];
+    if (name === 'georgia') continue; // also a US state: left to the normal search
+    if ((name.length < 3 || SO_COUNTRY_AMBIGUOUS[name]) && q.trim() !== name) continue;
+    if (q.indexOf(' ' + name + ' ') === -1) continue;
+    var country = soCanonicalCountry(name);
+    var rest = q.replace(' ' + name + ' ', ' ').split(' ').filter(function (w) { return w && !SO_COUNTRY_FILLER[w]; }).join(' ');
+    return {
+      country: country,
+      rest: rest,
+      keep: function (h) { return soCanonicalCountry(h.country) === country || (' ' + soCountryNorm(h.location) + ' ').indexOf(' ' + country + ' ') !== -1; },
+    };
+  }
+  return all;
+}
+
 function soFuzzyMatch(text, query) {
   const q = soNorm(query); if (!q) return true;
   const t = soNorm(text);
@@ -426,7 +462,9 @@ function initCommonUi() {
 }
 
 function matchesSelectorQuery(h, query) {
-  const q = (query || "").trim().toLowerCase();
+  const cf = soCountryFilter(query, state.hotels);
+  if (!cf.keep(h)) return false;
+  const q = (cf.rest || "").trim().toLowerCase();
   if (!q) return true;
   const hay = `${h.name || ""} ${h.location || ""} ${h.country || ""} ${h.brand || ""} ${h.region || ""}`.toLowerCase();
   return q.split(/\s+/).every((tok) => hay.includes(tok));
@@ -1461,10 +1499,12 @@ function renderLeaderboard() {
   renderShortlistUtilityBar();
   renderActiveFiltersAndDrawerBadge();
 
-  const q = state.search.trim().toLowerCase();
+  const __cf = soCountryFilter(state.search, getScopedHotels());
+  const q = __cf.rest.trim().toLowerCase();
   const activeFeature = VERIFIED_FEATURES.find((f) => f.id === state.feature) || VERIFIED_FEATURES[0];
   let __fz = false;
   const __keep = (h) => {
+    if (!__cf.keep(h)) return false;
     const o = getOdds(h);
     if (state.region !== "All" && h.region !== state.region) return false;
     if (
