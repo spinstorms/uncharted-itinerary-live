@@ -14,6 +14,7 @@ on:
       - "data/hotel-gallery.json"
       - "data/family-hotels.json"
       - "data/bad-photos.json"
+      - "data/written-takeaways.json"
       - "scripts/build_stayodds_domain.py"
       - "scripts/translate_site.py"
       - "scripts/i18n_manual.py"
