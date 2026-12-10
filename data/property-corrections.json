@@ -952,6 +952,24 @@
       "name": "Casitas de las Flores, Careyes",
       "lat": 19.44386,
       "lng": -105.031
+    },
+    "intercontinental-miami": {
+      "nuitee_hotel_id": "lp19f0a"
+    },
+    "kimpton-epic-hotel-miami": {
+      "nuitee_hotel_id": "lp42e7e"
+    },
+    "omni-orlando-resort-at-championsgate": {
+      "nuitee_hotel_id": "lp35c21"
+    },
+    "grand-bohemian-hotel-orlando-autograph-collection": {
+      "nuitee_hotel_id": "lp2de4c"
+    },
+    "the-biltmore-hotel-coral-gables": {
+      "nuitee_hotel_id": "lp243c1"
+    },
+    "melia-orlando-celebration": {
+      "nuitee_hotel_id": "lp41004"
     }
   },
   "property_facts": {
