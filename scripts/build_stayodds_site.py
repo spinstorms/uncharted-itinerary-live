@@ -2218,7 +2218,7 @@ def render_seo_page(
           <div class="so2-score">{so_ring}<div class="so2-verdict"><strong>{esc(so_verdict)}</strong><span>{esc(so_sub)}</span></div></div>
           <div class="so2-actions{" has-perks" if _wh_id else ""}">
             {perks_btn_html}
-            <a class="so2-btn-price" id="detailPrimaryBookingBtn" data-base-url="{esc(h['bookingUrl'])}" href="{esc(h['bookingUrl'])}" target="_blank" rel="{primary_book_rel}">{"Standard rate" if _wh_id else "Check live prices"}{price_bits} &nearr;</a>
+            <a class="so2-btn-price" id="detailPrimaryBookingBtn" data-base-url="{esc(h['bookingUrl'])}" href="{esc(h['bookingUrl'])}" target="_blank" rel="{primary_book_rel}"{" hidden" if _wh_id else ""}>{"Standard rate" if _wh_id else "Check live prices"}{price_bits} &nearr;</a>
             <div class="so2-actions-secondary">
               {yt_watch_btn(h, "Watch " + ("Short" if h.get("coverageType") == "Short Tour" else "review"), "btn btn-outline btn-yt-hero") if review_href else ""}
               <details class="so3-more"><summary class="btn btn-outline" aria-label="More actions">More <span aria-hidden="true">&#8943;</span></summary>
@@ -2254,8 +2254,10 @@ def render_seo_page(
                 <button type="button" class="{live_btn_cls}" id="detailLiveRateBtn" data-nuitee-id="{esc(h.get("nuiteeHotelId") or "")}">Check live rates</button>
               </div>
             </div>
-            <div class="so2-rate-compare{' has-perks' if perks_row_html else ''}">
-              <div class="so2-rate-card is-std">
+            <div class="so2-rate-compare{' has-perks is-vip-only' if perks_row_html else ''}" id="soRateCompare">
+              {perks_row_html}
+              {'<details class="so2-std-more" id="soStdMore"><summary><span id="soStdSum">Standard rate, room only</span></summary>' if perks_row_html else ''}
+              <div class="so2-rate-card is-std" id="soStdCard">
                 <div class="so2-rate-kicker">Standard rate</div>
                 <details class="so2-rate-more"><summary>What is included</summary><div class="so2-rate-sub">Room only, booked on Booking.com or our partner sites</div></details>
                 <div class="date-rate-status" id="detailLiveRateStatus">
@@ -2263,7 +2265,7 @@ def render_seo_page(
                 </div>
                 <a class="so2-btn-price so2-rate-book" id="detailStdBook" href="{esc(h['bookingUrl'])}" target="_blank" rel="{primary_book_rel}" onclick="var b=document.getElementById('detailPrimaryBookingBtn');if(b)this.href=b.href;">Book standard rate &nearr;</a>
               </div>
-              {perks_row_html}
+              {'</details>' if perks_row_html else ''}
             </div>
           </section>
           <section id="soScout" aria-label="Rate Scout: cheapest dates" data-nid="{esc(h.get("nuiteeHotelId") or "")}" data-wh-id="{int(_wh_id) if _wh_id else ""}" data-wh-name="{esc(h["name"])}" data-wh-loc="{esc(", ".join(x for x in [h.get("location") or "", h.get("country") or ""] if x))}"></section>
@@ -2374,7 +2376,7 @@ def render_seo_page(
   <script>if(window.self!==window.top||location.search.includes("embed=1"))document.documentElement.classList.add("is-embedded");</script>
   <style>.site-header{{background:#071323!important;}}html.is-embedded .site-header,html.is-embedded .site-footer,html.is-embedded .hub-back-link{{display:none!important;}}</style>
   <link rel="stylesheet" href="../../assets/styles.min.css?v=48" />
-  <link rel="stylesheet" href="../../assets/stayodds-hotel.css?v=20" />
+  <link rel="stylesheet" href="../../assets/stayodds-hotel.css?v=21" />
   <script data-goatcounter="https://stayodds.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
   <script type="text/javascript">
       (function(c,l,a,r,i,t,y){{
@@ -2694,6 +2696,23 @@ def render_seo_page(
 
     // Live WhataHotel! perks price: only after the visitor asks (button), then it follows their dates.
     // Small answers (about 1 KB) from our Supabase function, cached 30 minutes, to keep egress tiny.
+    // Oliver 10 Dec 2026, same rule as the app: the VIP perks rate leads. When it costs the same as or less than the
+    // standard rate (within £4) both sit side by side; otherwise, or until both prices are known, VIP shows alone and
+    // the standard rate waits in a drop-down underneath with its price.
+    window.__soArrange = function () {{
+      const box = document.getElementById("soRateCompare"), card = document.getElementById("soStdCard");
+      const more = document.getElementById("soStdMore"), sum = document.getElementById("soStdSum");
+      if (!box || !card || !more) return;
+      const p = window.__soPerksGBP, st = window.__soStdGBP;
+      const side = p != null && st != null && st - p >= -4;
+      box.classList.toggle("is-vip-only", !side);
+      if (side && card.parentElement === more) box.appendChild(card);
+      if (!side && card.parentElement !== more) more.appendChild(card);
+      more.hidden = side;
+      if (sum) sum.textContent = st != null ? `Standard rate, room only · £${{Math.round(st).toLocaleString("en-GB")}} total` : "Standard rate, room only";
+      const heroStd = document.getElementById("detailPrimaryBookingBtn");
+      if (heroStd && document.getElementById("detailPerksBtn")) heroStd.hidden = !side;
+    }};
     window.__whFetch = async function () {{
       const pb = document.getElementById("detailPerksBtn"), txt = document.getElementById("whLiveTxt");
       const btn = document.getElementById("whLiveBtn"), book = document.getElementById("whLiveBook");
@@ -2713,7 +2732,7 @@ def render_seo_page(
           if (d && d.rates && d.rates[0]) break;
         }}
         const best = d && d.rates && d.rates[0];
-        if (!best) {{ txt.textContent = "No live perks rate came back for these dates. The perks button still opens WhataHotel! to check."; return; }}
+        if (!best) {{ window.__soPerksGBP = null; window.__soArrange(); txt.textContent = "No live perks rate came back for these dates. The perks button still opens WhataHotel! to check."; return; }}
         // WhataHotel! often quotes in US$ or €. The standard rate beside it is in £, so show the perks rate in £ too
         // (approximate, today's ECB rate from the free Frankfurter API) and keep what WhataHotel! charges small.
         const sym = {{ USD: "US$", EUR: "€", GBP: "£" }};
@@ -2730,6 +2749,8 @@ def render_seo_page(
         const charged = gbp != null ? fmt(best.currency, best.total) : "";
         const perks = String(best.perks || "").replace(/(WhataHotel!\\s*)+/g, "WhataHotel! ").trim();
         const cxl = best.cancelBy ? new Date(best.cancelBy + "T12:00").toLocaleDateString("en-GB", {{ day: "numeric", month: "short" }}) : "";
+        window.__soPerksGBP = gbp != null ? gbp : (best.currency === "GBP" ? Number(best.total) : null);
+        window.__soArrange();
         pb.href = best.url;
         if (book) {{ book.href = best.url; book.hidden = false; book.textContent = `Book VIP perks rate · ${{money(best.total)}} ↗`; }}
         pb.textContent = `VIP perks rate · ${{money(best.total)}} total ↗`;
@@ -2818,6 +2839,8 @@ def render_seo_page(
         const res = await fetch(url, {{ headers: {{ Accept: "application/json" }} }});
         const data = await res.json();
         const r = data?.rates?.[nid];
+        window.__soStdGBP = r && r.total ? Number(r.total) : null;
+        if (window.__soArrange) window.__soArrange();
         if (r && r.perNight) {{
           if (rateStatus) {{
             rateStatus.innerHTML = `<strong style="color:#0f766e;">Live Rate (${{ci}} → ${{co}}): £${{Number(r.perNight).toLocaleString("en-GB")}}/nt</strong> (£${{Number(r.total).toLocaleString("en-GB")}} total for ${{r.nights}} nt${{r.refundable ? " • Refundable" : ""}})`;
@@ -3616,6 +3639,11 @@ def main() -> None:
 
     bk_map: dict[str, list[dict[str, Any]]] = {}
     for r in sb_get_all(sb_url, sb_key, "booking_links"):
+        # Oliver 10 Dec 2026: 3,942 hotels have a "StayOdds Web Rates" link that is the hotel's own StayOdds page, so on
+        # the website "Standard rate" just reopened the page (The Reykjavik EDITION). Never link a page to itself; those
+        # hotels get a Booking.com search instead (below). The apps keep the row (data/app-tables.json is unchanged).
+        if re.match(r"https?://(www\.)?stayodds\.com/", str(r.get("url") or ""), re.I):
+            continue
         bk_map.setdefault(r["property_id"], []).append(
             {
                 "channelType": r["channel_type"],
@@ -3654,6 +3682,11 @@ def main() -> None:
         web_booking = next((b["url"] for b in bks if b["channelType"] == "ota_affiliate"), "") or (
             bks[0]["url"] if bks else ""
         )
+        if not web_booking:
+            # no booking partner: a Booking.com search for the hotel (the page fills in the dates picked)
+            from urllib.parse import urlencode as _ue
+            _where = ", ".join(x for x in (p.get("name") or "", p.get("city") or p.get("location") or "", p.get("country") or "") if x)
+            web_booking = "https://www.booking.com/searchresults.html?" + _ue({"ss": _where})
         _mlink = marriott_affiliate_link(pid, p.get("name") or "", p.get("city") or p.get("location") or "", p.get("brand") or p.get("brand_name") or "")
         if _mlink:
             web_booking = _mlink
