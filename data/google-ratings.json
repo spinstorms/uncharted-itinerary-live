@@ -2839,6 +2839,12 @@
    "name": "Brick Hotel México City",
    "fetched": "2026-12-01"
   },
+  "brickell-arch-a-luxury-collection-hotel-miami": {
+   "rating": 4.3,
+   "reviewCount": 2535,
+   "name": "Brickell Arch, a Luxury Collection Hotel, Miami",
+   "fetched": "2026-12-10"
+  },
   "brindos-lac-chateau": {
    "rating": 4.7,
    "reviewCount": 1544,
@@ -4580,6 +4586,12 @@
    "name": "Conrad Manila",
    "fetched": "2026-12-01"
   },
+  "conrad-orlando": {
+   "rating": 4.4,
+   "reviewCount": 944,
+   "name": "Conrad Orlando at Evermore",
+   "fetched": "2026-12-10"
+  },
   "conrad-osaka": {
    "rating": 4.6,
    "reviewCount": 3991,
@@ -5144,6 +5156,12 @@
    "name": "Delamore Lodge",
    "fetched": "2026-11-25"
   },
+  "delano-miami-beach": {
+   "rating": 4.4,
+   "reviewCount": 162,
+   "name": "Delano Miami Beach",
+   "fetched": "2026-12-10"
+  },
   "denis-private-island-seychelles": {
    "rating": 4.7,
    "reviewCount": 83,
@@ -5542,6 +5560,12 @@
    "reviewCount": 720,
    "name": "EALA - My lakeside dream",
    "fetched": "2026-11-25"
+  },
+  "east-miami": {
+   "rating": 4.5,
+   "reviewCount": 4048,
+   "name": "EAST Miami",
+   "fetched": "2026-12-10"
   },
   "eaton-dc": {
    "rating": 4.4,
@@ -6478,6 +6502,12 @@
    "reviewCount": 10924,
    "name": "Fontainebleau Las Vegas",
    "fetched": "2026-11-25"
+  },
+  "fontainebleau-miami-beach": {
+   "rating": 4.1,
+   "reviewCount": 17395,
+   "name": "Fontainebleau Miami Beach",
+   "fetched": "2026-12-10"
   },
   "fontevraud-l-ermitage": {
    "rating": 4.7,
@@ -7760,6 +7790,12 @@
    "name": "GRANA B&B",
    "fetched": "2026-12-03"
   },
+  "grand-bohemian-hotel-orlando-autograph-collection": {
+   "rating": 4.4,
+   "reviewCount": 3278,
+   "name": "Hotel Beauden, Autograph Collection",
+   "fetched": "2026-12-10"
+  },
   "grand-elysee-hotel": {
    "rating": 4.6,
    "reviewCount": 5129,
@@ -8884,6 +8920,12 @@
    "name": "Hôtel Barrière Les Neiges",
    "fetched": "2026-12-02"
   },
+  "hotel-beaux-arts-miami": {
+   "rating": 4.3,
+   "reviewCount": 230,
+   "name": "Hotel Beaux Arts, Autograph Collection",
+   "fetched": "2026-12-10"
+  },
   "hotel-bei-schumann": {
    "rating": 4.7,
    "reviewCount": 1190,
@@ -9089,6 +9131,12 @@
    "reviewCount": 1298,
    "name": "Hotel Clermont Atlanta, by Oliver",
    "fetched": "2026-12-03"
+  },
+  "hotel-colonnade-coral-gables-autograph-collection": {
+   "rating": 4.5,
+   "reviewCount": 1782,
+   "name": "Hotel Colonnade Coral Gables, Autograph Collection",
+   "fetched": "2026-12-10"
   },
   "hotel-continental": {
    "rating": 4.5,
@@ -9489,6 +9537,12 @@
    "fetched": "2026-12-06",
    "source": "browser (Google business panel)"
   },
+  "hotel-indigo-miami-brickell": {
+   "rating": 4.1,
+   "reviewCount": 1295,
+   "name": "Hotel Indigo Miami Brickell by IHG",
+   "fetched": "2026-12-10"
+  },
   "hotel-irada-pune-wine-country": {
    "rating": 4.6,
    "reviewCount": 291,
@@ -9572,6 +9626,12 @@
    "reviewCount": 857,
    "name": "Hotel Landhaus Wachtelhof",
    "fetched": "2026-12-03"
+  },
+  "hotel-landy-orlando-tribute-portfolio": {
+   "rating": 4.4,
+   "reviewCount": 2020,
+   "name": "Hotel Landy Orlando Universal Blvd., a Tribute Portfolio™ Hotel",
+   "fetched": "2026-12-10"
   },
   "hotel-lava-beach-lanzarote": {
    "rating": 4.8,
@@ -10301,6 +10361,12 @@
    "name": "Hyakuna Garan",
    "fetched": "2026-12-03"
   },
+  "hyatt-centric-brickell-miami": {
+   "rating": 4.3,
+   "reviewCount": 1429,
+   "name": "Hyatt Centric Brickell Miami",
+   "fetched": "2026-12-10"
+  },
   "hyatt-centric-ginza-tokyo": {
    "rating": 4.5,
    "reviewCount": 1395,
@@ -10474,6 +10540,12 @@
    "name": "Hyatt Regency Cairo West",
    "fetched": "2026-12-06",
    "source": "browser (Google business panel)"
+  },
+  "hyatt-regency-coral-gables": {
+   "rating": 4.5,
+   "reviewCount": 1935,
+   "name": "Hyatt Regency Coral Gables",
+   "fetched": "2026-12-10"
   },
   "hyatt-regency-danang-resort-and-spa": {
    "rating": 4.5,
@@ -10969,6 +11041,12 @@
    "reviewCount": 480,
    "name": "InterContinental Maldives Maamunagau Resort by IHG",
    "fetched": "2026-11-25"
+  },
+  "intercontinental-miami": {
+   "rating": 4.5,
+   "reviewCount": 8073,
+   "name": "InterContinental Miami by IHG",
+   "fetched": "2026-12-10"
   },
   "intercontinental-new-york-times-square": {
    "rating": 4.3,
@@ -11472,6 +11550,12 @@
    "name": "JW Marriott Hotel Kuala Lumpur",
    "fetched": "2026-12-01"
   },
+  "jw-marriott-marquis-miami": {
+   "rating": 4.4,
+   "reviewCount": 2790,
+   "name": "JW Marriott Marquis Miami",
+   "fetched": "2026-12-10"
+  },
   "jw-marriott-masai-mara-lodge": {
    "rating": 4.8,
    "reviewCount": 194,
@@ -11484,11 +11568,35 @@
    "name": "The St. Regis Le Morne Resort, Mauritius",
    "fetched": "2026-11-25"
   },
+  "jw-marriott-miami": {
+   "rating": 4.3,
+   "reviewCount": 2323,
+   "name": "JW Marriott Miami",
+   "fetched": "2026-12-10"
+  },
+  "jw-marriott-miami-turnberry-resort-spa": {
+   "rating": 4.3,
+   "reviewCount": 4206,
+   "name": "JW Marriott Miami Turnberry Resort & Spa",
+   "fetched": "2026-12-10"
+  },
   "jw-marriott-mumbai-juhu": {
    "rating": 4.6,
    "reviewCount": 31722,
    "name": "JW Marriott Mumbai Juhu",
    "fetched": "2026-12-01"
+  },
+  "jw-marriott-orlando-bonnet-creek-resort-spa": {
+   "rating": 4.6,
+   "reviewCount": 1634,
+   "name": "JW Marriott Orlando Bonnet Creek Resort & Spa",
+   "fetched": "2026-12-10"
+  },
+  "jw-marriott-orlando-grande-lakes": {
+   "rating": 4.6,
+   "reviewCount": 5581,
+   "name": "JW Marriott Orlando, Grande Lakes",
+   "fetched": "2026-12-10"
   },
   "jw-marriott-panama": {
    "rating": 4.6,
@@ -11761,6 +11869,12 @@
    "reviewCount": 2973,
    "name": "Kimpton De Witt Hotel",
    "fetched": "2026-11-25"
+  },
+  "kimpton-epic-hotel-miami": {
+   "rating": 4.4,
+   "reviewCount": 4472,
+   "name": "Kimpton EPIC Hotel",
+   "fetched": "2026-12-10"
   },
   "kimpton-era-midtown-new-york": {
    "rating": 4.2,
@@ -12921,6 +13035,12 @@
    "name": "Legacy Yen Tu Resort & Retreat - MGallery Collection",
    "fetched": "2026-12-01"
   },
+  "lennox-miami-beach": {
+   "rating": 4.0,
+   "reviewCount": 837,
+   "name": "Lennox Miami Beach",
+   "fetched": "2026-12-10"
+  },
   "leonardo-trulli-resort": {
    "rating": 4.8,
    "reviewCount": 471,
@@ -13169,6 +13289,12 @@
    "reviewCount": 879,
    "name": "Loden Hotel",
    "fetched": "2026-12-01"
+  },
+  "loews-coral-gables-hotel": {
+   "rating": 4.6,
+   "reviewCount": 811,
+   "name": "Loews Coral Gables Hotel",
+   "fetched": "2026-12-10"
   },
   "loft-hotel-wilson-palace": {
    "rating": 4.8,
@@ -13981,6 +14107,12 @@
    "name": "Marriott Mena House, Cairo",
    "fetched": "2026-11-25"
   },
+  "marriott-stanton-south-beach": {
+   "rating": 4.1,
+   "reviewCount": 2584,
+   "name": "Marriott Stanton South Beach",
+   "fetched": "2026-12-10"
+  },
   "marrol-s-boutique-hotel": {
    "rating": 4.7,
    "reviewCount": 1564,
@@ -14167,6 +14299,12 @@
    "name": "Meliá Madrid Princesa",
    "fetched": "2026-12-06",
    "source": "browser (Google business panel)"
+  },
+  "melia-orlando-celebration": {
+   "rating": 4.3,
+   "reviewCount": 4839,
+   "name": "Meliá Orlando Celebration",
+   "fetched": "2026-12-10"
   },
   "melia-phuket-mai-khao": {
    "rating": 4.6,
@@ -15202,6 +15340,12 @@
    "reviewCount": 527,
    "name": "Olea All Suite Hotel, A Member of Design Hotels",
    "fetched": "2026-12-03"
+  },
+  "omni-orlando-resort-at-championsgate": {
+   "rating": 4.5,
+   "reviewCount": 8869,
+   "name": "Omni Orlando Resort at ChampionsGate",
+   "fetched": "2026-12-10"
   },
   "on-residence": {
    "rating": 4.9,
@@ -17014,6 +17158,12 @@
    "reviewCount": 147,
    "name": "Relais Roncolo 1888",
    "fetched": "2026-12-03"
+  },
+  "renaissance-orlando-at-seaworld": {
+   "rating": 4.4,
+   "reviewCount": 6164,
+   "name": "Renaissance Orlando at SeaWorld®",
+   "fetched": "2026-12-10"
   },
   "renaissance-sao-paulo-hotel": {
    "rating": 4.7,
@@ -20073,6 +20223,12 @@
    "name": "The Bernic Hotel New York City, Tapestry Collection by Hilton",
    "fetched": "2026-11-25"
   },
+  "the-biltmore-hotel-coral-gables": {
+   "rating": 4.5,
+   "reviewCount": 2829,
+   "name": "Biltmore Hotel Miami Coral Gables",
+   "fetched": "2026-12-10"
+  },
   "the-biltmore-villas": {
    "rating": 4.7,
    "reviewCount": 259,
@@ -21340,6 +21496,12 @@
    "name": "The Merrion Hotel Dublin",
    "fetched": "2026-11-25"
   },
+  "the-miami-beach-edition": {
+   "rating": 4.5,
+   "reviewCount": 2661,
+   "name": "The Miami Beach EDITION",
+   "fetched": "2026-12-10"
+  },
   "the-middle-house-shanghai": {
    "rating": 4.5,
    "reviewCount": 104,
@@ -22002,6 +22164,12 @@
    "name": "The Ritz-Carlton, Chengdu",
    "fetched": "2026-12-01"
   },
+  "the-ritz-carlton-coconut-grove-miami": {
+   "rating": 4.5,
+   "reviewCount": 1315,
+   "name": "The Ritz-Carlton Coconut Grove, Miami",
+   "fetched": "2026-12-10"
+  },
   "the-ritz-carlton-dallas-las-colinas": {
    "rating": 4.7,
    "reviewCount": 2821,
@@ -22085,6 +22253,12 @@
    "reviewCount": 15571,
    "name": "The Ritz-Carlton Jeddah",
    "fetched": "2026-12-01"
+  },
+  "the-ritz-carlton-key-biscayne-miami": {
+   "rating": 4.5,
+   "reviewCount": 2983,
+   "name": "The Ritz-Carlton Key Biscayne, Miami",
+   "fetched": "2026-12-10"
   },
   "the-ritz-carlton-koh-samui": {
    "rating": 4.4,
@@ -22812,6 +22986,12 @@
    "fetched": "2026-12-06",
    "source": "browser (Google business panel)"
   },
+  "the-standard-spa-miami-beach": {
+   "rating": 4.5,
+   "reviewCount": 2692,
+   "name": "The Standard Spa, Miami Beach",
+   "fetched": "2026-12-10"
+  },
   "the-stanley-hotel-estes-park": {
    "rating": 4.4,
    "reviewCount": 18021,
@@ -23537,6 +23717,12 @@
    "reviewCount": 1118,
    "name": "Trump International Hotel & Tower New York",
    "fetched": "2026-12-02"
+  },
+  "trump-national-doral-miami": {
+   "rating": 4.5,
+   "reviewCount": 2353,
+   "name": "Trump National Doral Miami",
+   "fetched": "2026-12-10"
   },
   "trump-turnberry": {
    "rating": 4.6,
@@ -24315,6 +24501,12 @@
    "name": "W Maldives",
    "fetched": "2026-11-25"
   },
+  "w-miami": {
+   "rating": 4.3,
+   "reviewCount": 3108,
+   "name": "W Miami",
+   "fetched": "2026-12-10"
+  },
   "w-muscat": {
    "rating": 4.6,
    "reviewCount": 3865,
@@ -24608,6 +24800,18 @@
    "reviewCount": 689,
    "name": "Walliserhof Grand-Hotel & Spa",
    "fetched": "2026-12-01"
+  },
+  "walt-disney-world-swan": {
+   "rating": 4.3,
+   "reviewCount": 1856,
+   "name": "Walt Disney World Swan",
+   "fetched": "2026-12-10"
+  },
+  "walt-disney-world-swan-reserve": {
+   "rating": 4.4,
+   "reviewCount": 960,
+   "name": "Walt Disney World Swan Reserve",
+   "fetched": "2026-12-10"
   },
   "wanosato": {
    "rating": 4.7,
