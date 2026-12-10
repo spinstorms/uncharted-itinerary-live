@@ -1,0 +1,250 @@
+{
+ "note": "WhataHotel! (Greg) Miami and Orlando hotels StayOdds did not list. Oliver approved adding them 10 Dec 2026. Left out: JW Marriott Singapore South Beach (Singapore), Ritz-Carlton Residences Orlando (apartments), Ritz-Carlton South Beach (open status unconfirmed).",
+ "hotels": [
+  {
+   "name": "The Ritz-Carlton Key Biscayne, Miami",
+   "city": "Key Biscayne, Miami",
+   "country": "United States",
+   "brand": "The Ritz-Carlton",
+   "whatahotel_id": 1198
+  },
+  {
+   "name": "The Ritz-Carlton Coconut Grove, Miami",
+   "city": "Coconut Grove, Miami",
+   "country": "United States",
+   "brand": "The Ritz-Carlton",
+   "whatahotel_id": 1584
+  },
+  {
+   "name": "Delano Miami Beach",
+   "city": "Miami Beach",
+   "country": "United States",
+   "brand": "Independent",
+   "whatahotel_id": 1933
+  },
+  {
+   "name": "The Standard Spa, Miami Beach",
+   "city": "Miami Beach",
+   "country": "United States",
+   "brand": "The Standard",
+   "whatahotel_id": 1953
+  },
+  {
+   "name": "Hotel Beaux Arts Miami",
+   "city": "Miami",
+   "country": "United States",
+   "brand": "Autograph Collection",
+   "whatahotel_id": 2542
+  },
+  {
+   "name": "The Biltmore Hotel, Coral Gables",
+   "city": "Coral Gables, Miami",
+   "country": "United States",
+   "brand": "Independent",
+   "whatahotel_id": 2554
+  },
+  {
+   "name": "W Miami",
+   "city": "Brickell, Miami",
+   "country": "United States",
+   "brand": "W Hotels",
+   "whatahotel_id": 2625
+  },
+  {
+   "name": "Kimpton EPIC Hotel, Miami",
+   "city": "Miami",
+   "country": "United States",
+   "brand": "Kimpton",
+   "whatahotel_id": 2708
+  },
+  {
+   "name": "Trump National Doral Miami",
+   "city": "Doral, Miami",
+   "country": "United States",
+   "brand": "Independent",
+   "whatahotel_id": 2882
+  },
+  {
+   "name": "The Miami Beach EDITION",
+   "city": "Miami Beach",
+   "country": "United States",
+   "brand": "EDITION",
+   "whatahotel_id": 2962
+  },
+  {
+   "name": "EAST Miami",
+   "city": "Brickell, Miami",
+   "country": "United States",
+   "brand": "Swire / House Collective",
+   "whatahotel_id": 3149
+  },
+  {
+   "name": "JW Marriott Marquis Miami",
+   "city": "Miami",
+   "country": "United States",
+   "brand": "JW Marriott",
+   "whatahotel_id": 3261
+  },
+  {
+   "name": "Grand Bohemian Hotel Orlando, Autograph Collection",
+   "city": "Orlando",
+   "country": "United States",
+   "brand": "Autograph Collection",
+   "whatahotel_id": 3265
+  },
+  {
+   "name": "JW Marriott Orlando Grande Lakes",
+   "city": "Orlando",
+   "country": "United States",
+   "brand": "JW Marriott",
+   "whatahotel_id": 3268
+  },
+  {
+   "name": "JW Marriott Miami Turnberry Resort & Spa",
+   "city": "Aventura, Miami",
+   "country": "United States",
+   "brand": "JW Marriott",
+   "whatahotel_id": 3269
+  },
+  {
+   "name": "Renaissance Orlando at SeaWorld",
+   "city": "Orlando",
+   "country": "United States",
+   "brand": "Renaissance",
+   "whatahotel_id": 3270
+  },
+  {
+   "name": "InterContinental Miami",
+   "city": "Miami",
+   "country": "United States",
+   "brand": "InterContinental",
+   "whatahotel_id": 3561
+  },
+  {
+   "name": "Hyatt Regency Coral Gables",
+   "city": "Coral Gables, Miami",
+   "country": "United States",
+   "brand": "Hyatt Regency",
+   "whatahotel_id": 3639
+  },
+  {
+   "name": "JW Marriott Miami",
+   "city": "Brickell, Miami",
+   "country": "United States",
+   "brand": "JW Marriott",
+   "whatahotel_id": 3735
+  },
+  {
+   "name": "Hyatt Centric Brickell Miami",
+   "city": "Brickell, Miami",
+   "country": "United States",
+   "brand": "Hyatt Centric",
+   "whatahotel_id": 3933
+  },
+  {
+   "name": "Fontainebleau Miami Beach",
+   "city": "Miami Beach",
+   "country": "United States",
+   "brand": "Fontainebleau",
+   "whatahotel_id": 4103
+  },
+  {
+   "name": "JW Marriott Orlando Bonnet Creek Resort & Spa",
+   "city": "Orlando",
+   "country": "United States",
+   "brand": "JW Marriott",
+   "whatahotel_id": 4223
+  },
+  {
+   "name": "Meliá Orlando Celebration",
+   "city": "Celebration, Orlando",
+   "country": "United States",
+   "brand": "Meliá",
+   "whatahotel_id": 4262
+  },
+  {
+   "name": "Lennox Miami Beach",
+   "city": "Miami Beach",
+   "country": "United States",
+   "brand": "Independent",
+   "whatahotel_id": 4342
+  },
+  {
+   "name": "Marriott Stanton South Beach",
+   "city": "Miami Beach",
+   "country": "United States",
+   "brand": "Marriott",
+   "whatahotel_id": 4686
+  },
+  {
+   "name": "Walt Disney World Swan",
+   "city": "Lake Buena Vista, Orlando",
+   "country": "United States",
+   "brand": "Marriott",
+   "whatahotel_id": 4733
+  },
+  {
+   "name": "Walt Disney World Swan Reserve",
+   "city": "Lake Buena Vista, Orlando",
+   "country": "United States",
+   "brand": "Autograph Collection",
+   "whatahotel_id": 4739
+  },
+  {
+   "name": "Hotel Indigo Miami Brickell",
+   "city": "Brickell, Miami",
+   "country": "United States",
+   "brand": "Hotel Indigo",
+   "whatahotel_id": 4820
+  },
+  {
+   "name": "Loews Coral Gables Hotel",
+   "city": "Coral Gables, Miami",
+   "country": "United States",
+   "brand": "Independent",
+   "whatahotel_id": 6257
+  },
+  {
+   "name": "Conrad Orlando",
+   "city": "Orlando",
+   "country": "United States",
+   "brand": "Conrad",
+   "whatahotel_id": 6384
+  },
+  {
+   "name": "Hotel Colonnade Coral Gables, Autograph Collection",
+   "city": "Coral Gables, Miami",
+   "country": "United States",
+   "brand": "Autograph Collection",
+   "whatahotel_id": 6638
+  },
+  {
+   "name": "Hotel Landy Orlando, Tribute Portfolio",
+   "city": "Orlando",
+   "country": "United States",
+   "brand": "Tribute Portfolio",
+   "whatahotel_id": 6681
+  },
+  {
+   "name": "Thompson Miami Beach",
+   "city": "Miami Beach",
+   "country": "United States",
+   "brand": "Thompson Hotels",
+   "whatahotel_id": 6770
+  },
+  {
+   "name": "Omni Orlando Resort at ChampionsGate",
+   "city": "Orlando",
+   "country": "United States",
+   "brand": "Independent",
+   "whatahotel_id": 7078
+  },
+  {
+   "name": "Brickell Arch, a Luxury Collection Hotel, Miami",
+   "city": "Brickell, Miami",
+   "country": "United States",
+   "brand": "The Luxury Collection",
+   "whatahotel_id": 7105
+  }
+ ]
+}

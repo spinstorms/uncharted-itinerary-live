@@ -7,6 +7,10 @@ on:
         description: "Only list what would be sent"
         type: boolean
         default: true
+      only_runs:
+        description: "Only send the writes from these run ids (comma separated); empty = everything"
+        type: string
+        default: ""
 
 permissions:
   contents: write
@@ -29,11 +33,11 @@ jobs:
           python-version: "3.12"
       - name: List held writes
         if: ${{ inputs.dry_run }}
-        run: python3 scripts/flush_supabase_queue.py --dry-run
+        run: python3 scripts/flush_supabase_queue.py --dry-run ${{ inputs.only_runs && format('--only-runs {0}', inputs.only_runs) || '' }}
       - name: "Send held writes and empty the queue (holding stays ON: Oliver's standing rule)"
         if: ${{ !inputs.dry_run }}
         run: |
-          rc=0; python3 scripts/flush_supabase_queue.py || rc=$?
+          rc=0; python3 scripts/flush_supabase_queue.py ${{ inputs.only_runs && format('--only-runs {0}', inputs.only_runs) || '' }} || rc=$?
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A data/supabase-queue data/supabase-hold.json

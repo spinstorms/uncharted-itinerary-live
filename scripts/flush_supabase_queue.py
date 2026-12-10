@@ -2,6 +2,8 @@
 """Send the held Supabase writes (data/supabase-queue/*.jsonl) in the order they were made, then empty the queue.
 
 Run only when Oliver says everything is finished. --dry-run lists what would be sent.
+--only-runs <id,id> sends just the writes queued by those GitHub run ids (the file name holds the run id) and leaves
+the rest of the queue held (Oliver approves one batch at a time, e.g. 10 Dec 2026: the WhataHotel! Miami/Orlando hotels).
 Env: SUPABASE_URL, SUPABASE_SECRET_KEY
 """
 from __future__ import annotations
@@ -19,7 +21,11 @@ QDIR = ROOT / "data" / "supabase-queue"
 
 def main() -> int:
     dry = "--dry-run" in sys.argv
-    files = sorted(QDIR.glob("*.jsonl"))
+    only = ""
+    if "--only-runs" in sys.argv:
+        only = sys.argv[sys.argv.index("--only-runs") + 1]
+    runs = {x.strip() for x in only.split(",") if x.strip()}
+    files = sorted(f for f in QDIR.glob("*.jsonl") if f.name != "failed.jsonl" and (not runs or f.name.split("-")[1] in runs))
     rows = [json.loads(l) for f in files for l in f.read_text(encoding="utf-8").splitlines() if l.strip()]
     rows.sort(key=lambda r: r.get("at", ""))
     print(f"{len(rows)} held write(s) in {len(files)} file(s)")
