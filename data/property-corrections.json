@@ -970,6 +970,14 @@
     },
     "melia-orlando-celebration": {
       "nuitee_hotel_id": "lp41004"
+    },
+    "hotel-beaux-arts-miami": {
+      "lat": 25.7713,
+      "lng": -80.1892
+    },
+    "thompson-miami-beach": {
+      "lat": 25.8146,
+      "lng": -80.1222
     }
   },
   "property_facts": {
