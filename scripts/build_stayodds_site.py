@@ -190,6 +190,34 @@ def marriott_affiliate_link(pid: str, name: str, city: str, brand: str) -> str:
     )
     return f"https://prf.hn/click/camref:{MARRIOTT_CAMREF}/pubref:{pid}/destination:{quote(dest, safe='')}"
 
+def _fill_written_takeaways(props: list[dict[str, Any]], facts: dict[str, dict[str, Any]]) -> None:
+    """Fill EMPTY "standout" (why go) and "watch_out" (know before you book) lines from data/written-takeaways.json.
+
+    Oliver 10 Dec 2026: hotel text lives on GitHub, not in Supabase (writes and downloads there cost him). The lines
+    were written by StayOdds from data we already hold. A line already in the database is never replaced, and hotels
+    Oliver has stayed at (visited_by_founder) keep his own notes. Rows are changed in place, so the website pages AND
+    data/app-tables.json (what the apps and their on-device AI read) both get them.
+    """
+    written = _load_json("written-takeaways.json")
+    if not written:
+        return
+    visited = {p.get("id") for p in props if p.get("visited_by_founder")}
+    known = {p.get("id") for p in props}
+    rows = _APP_TABLES.get("property_facts")
+    for pid, w in written.items():
+        if pid in visited or pid not in known:
+            continue
+        row = facts.get(pid)
+        if row is None:
+            row = {"property_id": pid}
+            facts[pid] = row
+            if rows is not None:
+                rows.append(row)
+        for f in ("standout", "watch_out"):
+            if str(w.get(f) or "").strip() and not str(row.get(f) or "").strip():
+                row[f] = w[f]
+
+
 def _load_json(name: str) -> dict[str, Any]:
     try:
         return json.loads((Path(__file__).resolve().parent.parent / "data" / name).read_text(encoding="utf-8"))
@@ -3532,6 +3560,7 @@ def main() -> None:
 
     props = sb_get_all(sb_url, sb_key, "properties")
     facts = {r["property_id"]: r for r in sb_get_all(sb_url, sb_key, "property_facts")}
+    _fill_written_takeaways(props, facts)
     fh_map = {r["property_id"]: r for r in sb_get_all(sb_url, sb_key, "first_hand_reviews")}
     guest_map: dict[str, dict[str, Any]] = {}
     for r in sb_get_all(sb_url, sb_key, "licensed_guest_scores"):
