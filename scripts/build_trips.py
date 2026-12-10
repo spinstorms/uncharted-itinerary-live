@@ -160,7 +160,7 @@ def write_trips(dist: Path, shell_html: str) -> list[str]:
     )
     foot_part = foot_part.replace(
         "</body>",
-        leaflet_tag + '  <script src="/assets/stayodds-trips.js?v=7" defer></script>\n</body>',
+        leaflet_tag + '  <script src="/assets/stayodds-trips.js?v=8" defer></script>\n</body>',
         1,
     )
 
