@@ -14,7 +14,7 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 6. Lines older than 12 hours with no commit from that session can be treated as finished.
 
 ## Now
-
+- 2026-12-10 01:15 cloud chat "agent onboarding / site parity": WhataHotel! $10.95 fee note (scripts/build_stayodds_site.py, stayscore-app components/WhenBox.tsx + ota.txt), then app-vs-website feature parity (site templates/CSS in scripts/ and stayodds-src/), PROJECT_HANDOFF.md.
 
 - 2026-12-08 · "insights/prices" chat: DONE Booking.com prices (300 hotels, data/booking-prices.json), Careyes split, Booking photos for 25 thin galleries.
 
