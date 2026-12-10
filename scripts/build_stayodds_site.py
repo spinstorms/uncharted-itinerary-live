@@ -2198,7 +2198,7 @@ def render_seo_page(
 
     perks_row_html = (
         '<div class="so2-rate-card is-vip" id="whLive"><div class="so2-rate-kicker">VIP perks rate</div>'
-        '<div class="so2-rate-sub">Through our partner WhataHotel!: usually breakfast for two, a hotel credit and an upgrade if available</div>'
+        '<details class="so2-rate-more"><summary>What is included</summary><div class="so2-rate-sub">Through our partner WhataHotel!: usually breakfast for two, a hotel credit and an upgrade if available</div><div class="so2-rate-sub" id="whLiveMore"></div></details>'
         '<div class="so2-rate-val" id="whLiveTxt">Checking the VIP perks rate for your dates…</div>'
         '<button type="button" class="so2-btn-perks" id="whLiveBtn" hidden>Check VIP perks rate</button>'
         f'<a class="so2-btn-perks" id="whLiveBook" href="{_wh_href}" target="_blank" rel="sponsored noopener noreferrer" hidden>Book VIP perks rate &nearr;</a></div>'
@@ -2221,7 +2221,7 @@ def render_seo_page(
             <div class="so2-rate-compare{' has-perks' if perks_row_html else ''}">
               <div class="so2-rate-card is-std">
                 <div class="so2-rate-kicker">Standard rate</div>
-                <div class="so2-rate-sub">Room only, booked on Booking.com or our partner sites</div>
+                <details class="so2-rate-more"><summary>What is included</summary><div class="so2-rate-sub">Room only, booked on Booking.com or our partner sites</div></details>
                 <div class="date-rate-status" id="detailLiveRateStatus">
                   {f"Indicative: <strong>{esc(h['priceSnapshot']['label'])}</strong>" if h.get("priceSnapshot") else date_hint}
                 </div>
@@ -2338,7 +2338,7 @@ def render_seo_page(
   <script>if(window.self!==window.top||location.search.includes("embed=1"))document.documentElement.classList.add("is-embedded");</script>
   <style>.site-header{{background:#071323!important;}}html.is-embedded .site-header,html.is-embedded .site-footer,html.is-embedded .hub-back-link{{display:none!important;}}</style>
   <link rel="stylesheet" href="../../assets/styles.min.css?v=48" />
-  <link rel="stylesheet" href="../../assets/stayodds-hotel.css?v=19" />
+  <link rel="stylesheet" href="../../assets/stayodds-hotel.css?v=20" />
   <script data-goatcounter="https://stayodds.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
   <script type="text/javascript">
       (function(c,l,a,r,i,t,y){{
@@ -2698,7 +2698,7 @@ def render_seo_page(
         if (book) {{ book.href = best.url; book.hidden = false; book.textContent = `Book VIP perks rate · ${{money(best.total)}} ↗`; }}
         pb.textContent = `VIP perks rate · ${{money(best.total)}} total ↗`;
         if (btn) btn.hidden = true;
-        txt.innerHTML = ""; const big = document.createElement("strong"); big.textContent = `${{money(best.total)}} total for your dates`; txt.appendChild(big); const det = document.createElement("span"); det.textContent = ` · ${{best.room}}${{perks ? " · Includes: " + perks : ""}}${{cxl ? " · Free cancellation until " + cxl : ""}}${{charged ? " · A close guide at today's exchange rate: click through for the exact amount" : ""}}`; txt.appendChild(det);
+        txt.innerHTML = ""; const big = document.createElement("strong"); big.textContent = `${{money(best.total)}} total for your dates`; txt.appendChild(big); const more = document.getElementById("whLiveMore"); if (more) more.textContent = [best.room, perks ? "Includes: " + perks : "", cxl ? "Free cancellation until " + cxl : "", charged ? "A close guide at today's exchange rate: click through for the exact amount" : ""].filter(Boolean).join(". ") + ".";
       }} catch (_) {{ txt.textContent = "Live perks prices aren't available right now. The perks button still opens WhataHotel!."; }}
     }};
     document.getElementById("whLiveBtn")?.addEventListener("click", () => {{ window.__whLiveOn = true; window.__whFetch(); }});

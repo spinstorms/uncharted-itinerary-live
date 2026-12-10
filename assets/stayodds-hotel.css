@@ -215,3 +215,5 @@ a.so-ge-tile:hover{background:#F0E8DD}
 .so2-actions.has-perks .so2-btn-price:hover{background:#FFF4EC!important}
 .so2-actions.has-perks .so2-perks-note{order:2}
 .so2-actions.has-perks .so2-btn-price{order:1}
+
+.so2-rate-more{margin:0}.so2-rate-more summary{cursor:pointer;font-size:13px;font-weight:700;color:#6B5E55;list-style:none;padding:2px 0}.so2-rate-more summary::-webkit-details-marker{display:none}.so2-rate-more summary::after{content:" \25BE"}.so2-rate-more[open] summary::after{content:" \25B4"}.so2-rate-card.is-vip .so2-rate-more summary{color:#B8400F}.so2-rate-more .so2-rate-sub{margin-top:4px}
