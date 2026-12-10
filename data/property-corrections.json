@@ -973,11 +973,33 @@
     },
     "hotel-beaux-arts-miami": {
       "lat": 25.7713,
-      "lng": -80.1892
+      "lng": -80.1892,
+      "nuitee_hotel_id": "lp569d1"
     },
     "thompson-miami-beach": {
       "lat": 25.8146,
       "lng": -80.1222
+    },
+    "amanoi-vietnam": {
+      "nuitee_hotel_id": "lp233bcb"
+    },
+    "amansara-siem-reap": {
+      "nuitee_hotel_id": "lpf0c2a"
+    },
+    "amanjiwo-java": {
+      "nuitee_hotel_id": "lpf0c1f"
+    },
+    "amankila-bali": {
+      "nuitee_hotel_id": "lp2790e5"
+    },
+    "amanpulo-palawan": {
+      "nuitee_hotel_id": "lpf0c20"
+    },
+    "amanpuri-phuket": {
+      "nuitee_hotel_id": "lp6556b71b"
+    },
+    "amangani-jackson-hole": {
+      "nuitee_hotel_id": "lpf0c1e"
     }
   },
   "property_facts": {
