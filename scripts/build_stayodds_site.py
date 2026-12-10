@@ -2218,7 +2218,7 @@ def render_seo_page(
           <div class="so2-score">{so_ring}<div class="so2-verdict"><strong>{esc(so_verdict)}</strong><span>{esc(so_sub)}</span></div></div>
           <div class="so2-actions{" has-perks" if _wh_id else ""}">
             {perks_btn_html}
-            <a class="so2-btn-price" id="detailPrimaryBookingBtn" data-base-url="{esc(h['bookingUrl'])}" href="{esc(h['bookingUrl'])}" target="_blank" rel="{primary_book_rel}"{" hidden" if _wh_id else ""}>{"Standard rate" if _wh_id else "Check live prices"}{price_bits} &nearr;</a>
+            <a class="so2-btn-price" id="detailPrimaryBookingBtn" data-base-url="{esc(h['bookingUrl'])}" href="{esc(tp_wrap(h['bookingUrl']))}" target="_blank" rel="{primary_book_rel}"{' data-quiet="1"' if _wh_id else ""}>{"Standard rate" if _wh_id else "Check live prices"}{price_bits} &nearr;</a>
             <div class="so2-actions-secondary">
               {yt_watch_btn(h, "Watch " + ("Short" if h.get("coverageType") == "Short Tour" else "review"), "btn btn-outline btn-yt-hero") if review_href else ""}
               <details class="so3-more"><summary class="btn btn-outline" aria-label="More actions">More <span aria-hidden="true">&#8943;</span></summary>
@@ -2263,13 +2263,13 @@ def render_seo_page(
                 <div class="date-rate-status" id="detailLiveRateStatus">
                   {f"Indicative: <strong>{esc(h['priceSnapshot']['label'])}</strong>" if h.get("priceSnapshot") else date_hint}
                 </div>
-                <a class="so2-btn-price so2-rate-book" id="detailStdBook" href="{esc(h['bookingUrl'])}" target="_blank" rel="{primary_book_rel}" onclick="var b=document.getElementById('detailPrimaryBookingBtn');if(b)this.href=b.href;">Book standard rate &nearr;</a>
+                <a class="so2-btn-price so2-rate-book" id="detailStdBook" href="{esc(tp_wrap(h['bookingUrl']))}" target="_blank" rel="{primary_book_rel}" onclick="var b=document.getElementById('detailPrimaryBookingBtn');if(b)this.href=b.href;">Book standard rate &nearr;</a>
               </div>
               {'</details>' if perks_row_html else ''}
             </div>
           </section>
           <section id="soScout" aria-label="Rate Scout: cheapest dates" data-nid="{esc(h.get("nuiteeHotelId") or "")}" data-wh-id="{int(_wh_id) if _wh_id else ""}" data-wh-name="{esc(h["name"])}" data-wh-loc="{esc(", ".join(x for x in [h.get("location") or "", h.get("country") or ""] if x))}"></section>
-{DETAIL_OTA_STRIP}"""
+{tp_wrap_html(DETAIL_OTA_STRIP)}"""
 
     # Extra dining / press distinctions (only if not already covered by top ShareCard pills)
     _chips = []
@@ -2376,7 +2376,7 @@ def render_seo_page(
   <script>if(window.self!==window.top||location.search.includes("embed=1"))document.documentElement.classList.add("is-embedded");</script>
   <style>.site-header{{background:#071323!important;}}html.is-embedded .site-header,html.is-embedded .site-footer,html.is-embedded .hub-back-link{{display:none!important;}}</style>
   <link rel="stylesheet" href="../../assets/styles.min.css?v=48" />
-  <link rel="stylesheet" href="../../assets/stayodds-hotel.css?v=21" />
+  <link rel="stylesheet" href="../../assets/stayodds-hotel.css?v=22" />
   <script data-goatcounter="https://stayodds.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
   <script type="text/javascript">
       (function(c,l,a,r,i,t,y){{
@@ -2699,6 +2699,16 @@ def render_seo_page(
     // Oliver 10 Dec 2026, same rule as the app: the VIP perks rate leads. When it costs the same as or less than the
     // standard rate (within £4) both sit side by side; otherwise, or until both prices are known, VIP shows alone and
     // the standard rate waits in a drop-down underneath with its price.
+    // affiliate tracking for the dated Booking.com link (same pattern as tp_wrap in the build)
+    const TP = {json.dumps(TP_PROGRAMS)};
+    function soTp(url) {{
+      try {{
+        const host = new URL(url).hostname;
+        const key = /booking\.com/.test(host) ? "booking" : /agoda\.com/.test(host) ? "agoda" : /expedia\./.test(host) ? "expedia" : /hotels\.com/.test(host) ? "hotels" : /trip\.com/.test(host) ? "trip" : "";
+        const pr = TP[key];
+        return pr ? `https://tp.media/r?marker=${{pr.marker}}&trs=${{pr.trs}}&p=${{pr.p}}&campaign_id=${{pr.campaign_id}}&u=${{encodeURIComponent(url)}}` : url;
+      }} catch (_) {{ return url; }}
+    }}
     window.__soArrange = function () {{
       const box = document.getElementById("soRateCompare"), card = document.getElementById("soStdCard");
       const more = document.getElementById("soStdMore"), sum = document.getElementById("soStdSum");
@@ -2711,7 +2721,11 @@ def render_seo_page(
       more.hidden = side;
       if (sum) sum.textContent = st != null ? `Standard rate, room only · £${{Math.round(st).toLocaleString("en-GB")}} total` : "Standard rate, room only";
       const heroStd = document.getElementById("detailPrimaryBookingBtn");
-      if (heroStd && document.getElementById("detailPerksBtn")) heroStd.hidden = !side;
+      if (heroStd && document.getElementById("detailPerksBtn")) {{
+        heroStd.removeAttribute("data-quiet");
+        heroStd.classList.toggle("is-quiet", !side);
+        if (st != null && !side) heroStd.textContent = `Standard rate · £${{Math.round(st).toLocaleString("en-GB")}} ↗`;
+      }}
     }};
     window.__whFetch = async function () {{
       const pb = document.getElementById("detailPerksBtn"), txt = document.getElementById("whLiveTxt");
@@ -2765,7 +2779,12 @@ def render_seo_page(
       if (!box) return;
       if (!("IntersectionObserver" in window)) {{ window.__whLiveOn = true; window.__whFetch(); return; }}
       const io = new IntersectionObserver((es) => {{
-        if (es.some((e) => e.isIntersecting)) {{ io.disconnect(); window.__whLiveOn = true; window.__whFetch(); }}
+        if (es.some((e) => e.isIntersecting)) {{
+          io.disconnect(); window.__whLiveOn = true;
+          // the standard price comes too (one small call), so VIP and standard can be compared without a click
+          const rb = document.getElementById("detailLiveRateBtn");
+          if (rb && rb.getAttribute("data-nuitee-id")) rb.click(); else window.__whFetch();
+        }}
       }}, {{ rootMargin: "200px" }});
       io.observe(box);
       const hero = document.getElementById("detailPerksBtn");
@@ -2807,7 +2826,7 @@ def render_seo_page(
           u.searchParams.set("checkout", co);
           u.searchParams.set("group_adults", ad);
           u.searchParams.set("no_rooms", "1");
-          bookBtn.href = u.toString();
+          bookBtn.href = soTp(u.toString());
         }}
       }} catch (_) {{}}
     }}
@@ -3391,7 +3410,7 @@ def render_destination_page(
               <a class="btn btn-primary" href="../../stayodds/{esc(h['id'])}/">Full Breakdown &rarr;</a>
               <a class="btn btn-outline" href="../../compare/?a={esc(h['id'])}">Compare VS</a>
               <button type="button" class="btn btn-outline shortlist-btn" data-shortlist-id="{esc(h['id'])}" data-shortlist-compact="1" data-resort-name="{esc(h['name'])}" aria-pressed="false">&#9825; Save</button>
-              <a class="btn btn-primary check-prices-btn" style="background:#16a34a;border-color:#16a34a;color:#fff;font-weight:700" href="{esc(h['bookingUrl'])}" target="_blank" rel="sponsored noopener noreferrer">Check prices{(" · from £" + format(int((h.get("priceSnapshot") or {}).get("nightlyGbp")), ",")) if (h.get("priceSnapshot") or {}).get("nightlyGbp") else ""} &nearr;</a>
+              <a class="btn btn-primary check-prices-btn" style="background:#16a34a;border-color:#16a34a;color:#fff;font-weight:700" href="{esc(tp_wrap(h['bookingUrl']))}" target="_blank" rel="sponsored noopener noreferrer">Check prices{(" · from £" + format(int((h.get("priceSnapshot") or {}).get("nightlyGbp")), ",")) if (h.get("priceSnapshot") or {}).get("nightlyGbp") else ""} &nearr;</a>
             </div>
           </div>
         </article>"""
@@ -4126,6 +4145,37 @@ def main() -> None:
         return
 
     render_static_pages_from_directory(directory, out_dir, write_root_sitemap=(out_dir == ROOT))
+
+
+def _tp_programs() -> dict[str, Any]:
+    try:
+        return json.loads((ROOT / "data" / "travelpayouts-programs.json").read_text(encoding="utf-8")).get("programs") or {}
+    except Exception:
+        return {}
+
+
+TP_PROGRAMS = {k: v for k, v in _tp_programs().items() if k in ("booking", "agoda", "expedia", "hotels", "trip")}
+_TP_HOSTS = (("booking.com", "booking"), ("agoda.com", "agoda"), ("expedia.", "expedia"), ("hotels.com", "hotels"), ("trip.com", "trip"))
+
+
+def tp_wrap(url: str) -> str:
+    """Oliver 10 Dec 2026: the website's Booking.com / Agoda / Expedia / Hotels.com / Trip.com links earned nothing.
+    Wrap them in his Travelpayouts tracking (data/travelpayouts-programs.json), as the apps already do."""
+    from urllib.parse import urlparse, quote
+    try:
+        host = (urlparse(url).hostname or "").lower()
+    except Exception:
+        return url
+    for needle, key in _TP_HOSTS:
+        pr = TP_PROGRAMS.get(key)
+        if pr and needle in host:
+            return (f"https://tp.media/r?marker={pr['marker']}&trs={pr['trs']}&p={pr['p']}&campaign_id={pr['campaign_id']}"
+                    f"&u={quote(url, safe='')}")
+    return url
+
+
+def tp_wrap_html(fragment: str) -> str:
+    return re.sub(r'href="(https://[^"]+)"', lambda m: 'href="' + esc(tp_wrap(html.unescape(m.group(1)))) + '"', fragment)
 
 
 def fix_self_booking_links(directory: list[dict[str, Any]]) -> int:
