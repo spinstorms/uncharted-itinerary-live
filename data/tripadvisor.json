@@ -366,6 +366,50 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "adaaran-club-rannalhi": {
+   "locationId": 1019235,
+   "name": "Adaaran Club Rannalhi",
+   "rating": 4.6,
+   "reviewCount": 6809,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g3612492-d1019235-Reviews-Adaaran_Club_Rannalhi-Rannalhi_South_Male_Atoll.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-11"
+  },
+  "adaaran-prestige-vadoo": {
+   "locationId": 638253,
+   "name": "Adaaran Prestige Vadoo",
+   "rating": 4.8,
+   "reviewCount": 5795,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g298571-d638253-Reviews-Adaaran_Prestige_Vadoo-Male_North_Male_Atoll.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-11"
+  },
+  "adaaran-prestige-water-villas": {
+   "locationId": 621485,
+   "name": "Adaaran Prestige Water Villas",
+   "rating": 4.9,
+   "reviewCount": 1443,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g6851904-d621485-Reviews-Adaaran_Prestige_Water_Villas-Meedhupparu_Island_Raa_Atoll.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-11"
+  },
+  "adaaran-select-meedhupparu": {
+   "locationId": 614592,
+   "name": "Adaaran Select Meedhupparu - 24 Hours Dine Around Premium All Inclusive",
+   "rating": 4.6,
+   "reviewCount": 6251,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g6851904-d614592-Reviews-Adaaran_Select_Meedhupparu__24_Hours_Dine_Around_Premium_All_Inclusive-Meedhupparu_Isl.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-11"
+  },
   "adare-manor-ireland": {
    "locationId": 208488,
    "name": "Adare Manor",
@@ -1658,6 +1702,17 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "ananea-madivaru-maldives": {
+   "locationId": 34423295,
+   "name": "Ananea Madivaru Maldives",
+   "rating": 5.0,
+   "reviewCount": 1,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g298323-d34423295-Reviews-Ananea_Madivaru_Maldives-North_Ari_Atoll_Alifu_Atoll.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-11"
+  },
   "anantara-al-jabal-al-akhdar-resort": {
    "locationId": 10255938,
    "name": "Anantara Al Jabal Al Akhdar Resort",
@@ -1701,6 +1756,17 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g187780-d1523030-Reviews-Anantara_Convento_di_Amalfi_Grand_Hotel-Amalfi_Amalfi_Coast.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-03"
+  },
+  "anantara-dhigu-maldives": {
+   "locationId": 610745,
+   "name": "Anantara Dhigu Maldives Resort",
+   "rating": 4.8,
+   "reviewCount": 4433,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g4014588-d610745-Reviews-Anantara_Dhigu_Maldives_Resort-Dhigufinolhu_Island_South_Male_Atoll.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-11"
   },
   "anantara-golden-triangle-elephant-camp-and-resort": {
    "locationId": 325842,
@@ -1924,6 +1990,17 @@
    "status": "OPEN",
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "anantara-veli-maldives": {
+   "locationId": 1024787,
+   "name": "Anantara Veli Maldives Resort",
+   "rating": 4.9,
+   "reviewCount": 4255,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g8029318-d1024787-Reviews-Anantara_Veli_Maldives_Resort-Veligandu_South_Male_Atoll.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-11"
   },
   "anantara-villa-padierna-palace-benahavis-marbella-resort": {
    "locationId": 305573,
@@ -2225,6 +2302,17 @@
    "status": "TEMPORARILY_CLOSED",
    "fetched": "2026-12-01"
   },
+  "angaga-island-resort-spa": {
+   "locationId": 478445,
+   "name": "Angaga Island Resort & Spa",
+   "rating": 4.3,
+   "reviewCount": 720,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g2339148-d478445-Reviews-Angaga_Island_Resort_&_Spa-Angaga_Island_Southern_Ari_Atoll.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-11"
+  },
   "angama-mara-kenya": {
    "locationId": 8426025,
    "name": "Angama Mara",
@@ -2235,6 +2323,17 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g294209-d8426025-Reviews-Angama_Mara-Maasai_Mara_National_Reserve_Rift_Valley_Province.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "angsana-velavaru": {
+   "locationId": 635444,
+   "name": "Angsana Velavaru",
+   "rating": 4.9,
+   "reviewCount": 7320,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g25339888-d635444-Reviews-Angsana_Velavaru-Furi_Dhaalu_Atoll.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-11"
   },
   "anna-bel": {
    "locationId": 28039414,
@@ -2734,6 +2833,17 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "atmosphere-kanifushi-maldives": {
+   "locationId": 5944160,
+   "name": "Atmosphere Kanifushi Maldives",
+   "rating": 4.9,
+   "reviewCount": 6107,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g6851953-d5944160-Reviews-Atmosphere_Kanifushi_Maldives-Kanifushi_Island_Lhaviyani_Atoll.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-11"
+  },
   "atticus-hotel": {
    "locationId": 13533135,
    "name": "Atticus Hotel",
@@ -2835,6 +2945,17 @@
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
   },
+  "avani-fares-maldives-resort": {
+   "locationId": 25237236,
+   "name": "Avani+ Fares Maldives Resort",
+   "rating": 4.9,
+   "reviewCount": 1418,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g25268470-d25237236-Reviews-Avani+_Fares_Maldives_Resort-Fares_Baa_Atoll.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-11"
+  },
   "avani-quy-nhon-resort": {
    "locationId": 578208,
    "name": "AVANI QUY NHON RESORT",
@@ -2926,6 +3047,17 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g616048-d12235975-Reviews-Aya_Estate_Estate_Relais_&_Chateaux-Sandanski_Blagoevgrad_Province.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-01"
+  },
+  "ayada-maldives": {
+   "locationId": 2371045,
+   "name": "Ayada Maldives",
+   "rating": 5.0,
+   "reviewCount": 9366,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g2371284-d2371045-Reviews-Ayada_Maldives-Maguhdhuvaa_South_Huvadhoo_(Gaafu_Dhaalu)_Atoll.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-11"
   },
   "ayan-zalaat": {
    "locationId": 25929362,
@@ -3085,6 +3217,17 @@
    "status": "OPEN",
    "fetched": "2026-12-01"
   },
+  "baglioni-resort-maldives": {
+   "locationId": 33985253,
+   "name": "Baglioni Resort Maldives - All Inclusive",
+   "rating": 5.0,
+   "reviewCount": 1,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g3612500-d33985253-Reviews-Baglioni_Resort_Maldives__All_Inclusive-Dhaalu_Atoll_Maldives.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-11"
+  },
   "bahia-vik-jose-ignacio": {
    "locationId": 7645608,
    "name": "BAHIA VIK JOSE IGNACIO",
@@ -3130,6 +3273,17 @@
    "status": "OPEN",
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "bandos-maldives": {
+   "locationId": 34373477,
+   "name": "Bandos Maldives",
+   "rating": 5.0,
+   "reviewCount": 1,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g1203006-d34373477-Reviews-Bandos_Maldives-Bandos_North_Male_Atoll.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-11"
   },
   "bangkok-marriott-hotel-the-surawongse": {
    "locationId": 13341534,
@@ -4395,6 +4549,17 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "brennia-kottefaru": {
+   "locationId": 17529129,
+   "name": "Brennia Kottefaru",
+   "rating": 4.5,
+   "reviewCount": 1201,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g25341452-d17529129-Reviews-Brennia_Kottefaru-Kottefaru_Raa_Atoll.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-11"
+  },
   "brick-hotel": {
    "locationId": 15041733,
    "name": "THE BRICK HOTEL",
@@ -4877,6 +5042,17 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g642222-d22873105-Reviews-Can_Mascort_Eco_Hotel-Palafrugell_Costa_Brava.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-01"
+  },
+  "canareef-resort-maldives": {
+   "locationId": 677547,
+   "name": "Canareef Resort Maldives",
+   "rating": 4.5,
+   "reviewCount": 1216,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g7811360-d677547-Reviews-Canareef_Resort_Maldives-Herathera_Island_Addu_City.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-11"
   },
   "canaves-ena": {
    "locationId": 228905,
@@ -6015,6 +6191,28 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "centara-grand-lagoon-maldives": {
+   "locationId": 29283992,
+   "name": "Centara Grand Lagoon Maldives",
+   "rating": 4.9,
+   "reviewCount": 661,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g298571-d29283992-Reviews-Centara_Grand_Lagoon_Maldives-Male_North_Male_Atoll.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-11"
+  },
+  "centara-mirage-lagoon-maldives": {
+   "locationId": 28014821,
+   "name": "Centara Mirage Lagoon Maldives",
+   "rating": 4.9,
+   "reviewCount": 1112,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g23940544-d28014821-Reviews-Centara_Mirage_Lagoon_Maldives-Nakachchafushi_North_Male_Atoll.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-11"
+  },
   "centara-muscat-hotel-oman": {
    "locationId": 12283444,
    "name": "CENTARA MUSCAT HOTEL OMAN",
@@ -6026,6 +6224,17 @@
    "status": "OPEN",
    "fetched": "2026-12-06",
    "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "centara-ras-fushi-resort-spa": {
+   "locationId": 3941005,
+   "name": "Centara Ras Fushi Resort & Spa Maldives",
+   "rating": 4.7,
+   "reviewCount": 7358,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g298571-d3941005-Reviews-Centara_Ras_Fushi_Resort_&_Spa_Maldives-Male_North_Male_Atoll.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-11"
   },
   "centara-reserve-samui": {
    "locationId": 506952,
@@ -6746,6 +6955,39 @@
    "status": "OPEN",
    "fetched": "2026-12-01"
   },
+  "cinnamon-dhonveli-maldives": {
+   "locationId": 594693,
+   "name": "Cinnamon Dhonveli Maldives",
+   "rating": 4.7,
+   "reviewCount": 9505,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g7897492-d594693-Reviews-Cinnamon_Dhonveli_Maldives-Kanuhuraa_Kaafu_Atoll.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-11"
+  },
+  "cinnamon-hakuraa-huraa": {
+   "locationId": 647964,
+   "name": "Cinnamon Hakuraa Huraa Maldives",
+   "rating": 4.8,
+   "reviewCount": 4674,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g6695197-d647964-Reviews-Cinnamon_Hakuraa_Huraa_Maldives-Hakuraa_Island_Meemu_Atoll.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-11"
+  },
+  "cinnamon-velifushi-maldives": {
+   "locationId": 17789963,
+   "name": "Cinnamon Velifushi Maldives",
+   "rating": 4.8,
+   "reviewCount": 3793,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g28000121-d17789963-Reviews-Cinnamon_Velifushi_Maldives-Aarah_Vaavu_Atoll.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-11"
+  },
   "cirqa-by-andean": {
    "locationId": 17782922,
    "name": "Cirqa by Andean",
@@ -6869,6 +7111,17 @@
    "status": "OPEN",
    "fetched": "2026-12-01"
   },
+  "club-med-finolhu-villas": {
+   "locationId": 7385762,
+   "name": "Club Med Finolhu Villas - Maldives",
+   "rating": 4.9,
+   "reviewCount": 2081,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g6855030-d7385762-Reviews-Club_Med_Finolhu_Villas__Maldives-Gasfinolhu_Island_North_Male_Atoll.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-11"
+  },
   "club-med-kani": {
    "locationId": 556493,
    "name": "Club Med Kani - Maldives",
@@ -6923,6 +7176,17 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g188673-d26695378-Reviews-Cobergher_Hotel-Kortrijk_West_Flanders_Province.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "cocoon-maldives": {
+   "locationId": 10043134,
+   "name": "Cocoon Maldives",
+   "rating": 4.8,
+   "reviewCount": 5777,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g12219030-d10043134-Reviews-Cocoon_Maldives-Ookolhufinolhu_Lhaviyani_Atoll.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-11"
   },
   "colegio-charm-house": {
    "locationId": 23560635,
@@ -7290,18 +7554,6 @@
    "status": "OPEN",
    "fetched": "2026-11-29"
   },
-  "conrad-orlando": {
-   "locationId": null,
-   "name": "Conrad Orlando At Evermore",
-   "rating": 4.3,
-   "reviewCount": 307,
-   "ranking": null,
-   "awards": [],
-   "url": "https://www.tripadvisor.com/Search?q=Conrad%20Orlando%20At%20Evermore",
-   "status": "OPEN",
-   "fetched": "2026-12-10",
-   "source": "browser (Tripadvisor listing via Google result)"
-  },
   "conrad-osaka": {
    "locationId": 12279129,
    "name": "Conrad Osaka",
@@ -7391,6 +7643,17 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "constance-halaveli": {
+   "locationId": 1627571,
+   "name": "Constance Halaveli",
+   "rating": 4.9,
+   "reviewCount": 3914,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g6534377-d1627571-Reviews-Constance_Halaveli-Halaveli_Island_North_Ari_Atoll.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-11"
+  },
   "constance-lemuria": {
    "locationId": 304188,
    "name": "CONSTANCE LÉMURIA",
@@ -7402,6 +7665,17 @@
    "status": "OPEN",
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "constance-moofushi-maldives": {
+   "locationId": 1053329,
+   "name": "Constance Moofushi Maldives",
+   "rating": 4.9,
+   "reviewCount": 4682,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g6852323-d1053329-Reviews-Constance_Moofushi_Maldives-Moofushi_Island_Southern_Ari_Atoll.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-11"
   },
   "constance-prince-maurice": {
    "locationId": 304181,
@@ -7501,6 +7775,17 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g680767-d1226543-Reviews-Coquillade_Provence-Gargas_Apt.html?m=70260",
    "status": "TEMPORARILY_CLOSED",
    "fetched": "2026-11-25"
+  },
+  "cora-cora-maldives": {
+   "locationId": 7161802,
+   "name": "Cora Cora Maldives",
+   "rating": 4.9,
+   "reviewCount": 3041,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g25340089-d7161802-Reviews-Cora_Cora_Maldives-Raa_Maamigili_Raa_Atoll.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-11"
   },
   "coral-reef-club-barbados": {
    "locationId": 150698,
@@ -8197,6 +8482,39 @@
    "status": "OPEN",
    "fetched": "2026-12-01"
   },
+  "dhawa-ihuru": {
+   "locationId": 305954,
+   "name": "Dhawa Ihuru",
+   "rating": 4.9,
+   "reviewCount": 3703,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g737289-d305954-Reviews-Dhawa_Ihuru-Ihuru_Island_North_Male_Atoll.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-11"
+  },
+  "dhigufaru-island-resort": {
+   "locationId": 10266316,
+   "name": "Dhigufaru Island Resort",
+   "rating": 4.7,
+   "reviewCount": 1373,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g12218994-d10266316-Reviews-Dhigufaru_Island_Resort-Dhigu_faru_Island_Baa_Atoll.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-11"
+  },
+  "diamonds-thudufushi": {
+   "locationId": 316952,
+   "name": "Diamonds Thudufushi Maldives Resort & Spa",
+   "rating": 4.7,
+   "reviewCount": 1373,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g1997042-d316952-Reviews-Diamonds_Thudufushi_Maldives_Resort_&_Spa-Thudufushi_Island_Southern_Ari_Atoll.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-11"
+  },
   "die-hochkonigin-mountain-resort": {
    "locationId": 1342682,
    "name": "Die Hochkönigin - Mountain Resort",
@@ -8631,6 +8949,28 @@
    "status": "OPEN",
    "fetched": "2026-12-01"
   },
+  "dusit-thani-maldives": {
+   "locationId": 2288545,
+   "name": "Dusit Thani Maldives",
+   "rating": 4.9,
+   "reviewCount": 3701,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g3612482-d2288545-Reviews-Dusit_Thani_Maldives-Mudhdhoo_Baa_Atoll.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-11"
+  },
+  "dusitd2-feydhoo-maldives": {
+   "locationId": 32988558,
+   "name": "dusitD2 Feydhoo Maldives",
+   "rating": 4.9,
+   "reviewCount": 1085,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g33400062-d32988558-Reviews-dusitD2_Feydhoo_Maldives-Feydhoofinolhu_North_Male_Atoll.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-11"
+  },
   "dylan-hotel": {
    "locationId": 601516,
    "name": "Dylan Hotel",
@@ -8949,6 +9289,17 @@
    "status": "OPEN",
    "fetched": "2026-12-01"
   },
+  "ellaidhoo-maldives-by-cinnamon": {
+   "locationId": 967464,
+   "name": "Ellaidhoo Maldives by Cinnamon",
+   "rating": 4.6,
+   "reviewCount": 5919,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g6695188-d967464-Reviews-Ellaidhoo_Maldives_by_Cinnamon-Ellaidhoo_Island_North_Ari_Atoll.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-11"
+  },
   "ellerman-house-cape-town": {
    "locationId": 304197,
    "name": "Ellerman House",
@@ -8981,6 +9332,39 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g15288777-d26350944-Reviews-Elva_Hotel_&_Restaurant-Skulestadmo_Voss_Municipality.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-01"
+  },
+  "embudu-village": {
+   "locationId": 478404,
+   "name": "Embudu Village",
+   "rating": 4.4,
+   "reviewCount": 1666,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g4324375-d478404-Reviews-Embudu_Village-Embudu_South_Male_Atoll.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-11"
+  },
+  "emerald-faarufushi-resort-spa": {
+   "locationId": 15122249,
+   "name": "Emerald Faarufushi Resort and Spa",
+   "rating": 5.0,
+   "reviewCount": 4242,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g25055825-d15122249-Reviews-Emerald_Faarufushi_Resort_and_Spa-Faarufushi_Raa_Atoll.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-11"
+  },
+  "emerald-maldives-resort-spa": {
+   "locationId": 14015916,
+   "name": "Emerald Maldives Resort And Spa",
+   "rating": 5.0,
+   "reviewCount": 4902,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g15009258-d14015916-Reviews-Emerald_Maldives_Resort_And_Spa-Fasmendhoo_Raa_Atoll.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-11"
   },
   "emirates-one-only-wolgan-valley": {
    "locationId": 1563867,
@@ -9049,6 +9433,17 @@
    "status": "OPEN",
    "fetched": "2026-11-29"
   },
+  "equator-village-maldives": {
+   "locationId": 621204,
+   "name": "Equator Village Maldives",
+   "rating": 4.0,
+   "reviewCount": 377,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g1220186-d621204-Reviews-Equator_Village_Maldives-Gan_Island_Addu_City.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-11"
+  },
   "equinox-hotel-new-york": {
    "locationId": 17780633,
    "name": "Equinox Hotel New York",
@@ -9070,6 +9465,17 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g189400-d17433284-Reviews-Ergon_House_Athens-Athens_Attica.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-01"
+  },
+  "eri-maldives": {
+   "locationId": 478386,
+   "name": "Eri Maldives",
+   "rating": 4.3,
+   "reviewCount": 1883,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g6855204-d478386-Reviews-Eri_Maldives-Eriyadu_Island_North_Male_Atoll.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-11"
   },
   "ermitage-wellness-spa-hotel": {
    "locationId": 253998,
@@ -10118,6 +10524,17 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g34439-d111883-Reviews-Fisher_Island_Club-Miami_Beach_Florida.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-02"
+  },
+  "fiyavalhu-resort-maldives": {
+   "locationId": 21286576,
+   "name": "Fiyavalhu Resort Maldives",
+   "rating": 4.7,
+   "reviewCount": 697,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g14914611-d21286576-Reviews-Fiyavalhu_Resort_Maldives-Mandhoo_Southern_Ari_Atoll.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-11"
   },
   "flemings-mayfair": {
    "locationId": 255225,
@@ -11700,6 +12117,28 @@
    "status": "OPEN",
    "fetched": "2026-12-01"
   },
+  "furaveri-maldives": {
+   "locationId": 8759275,
+   "name": "Furaveri Maldives",
+   "rating": 4.6,
+   "reviewCount": 4132,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g12219024-d8759275-Reviews-Furaveri_Maldives-Furaveri_Raa_Atoll.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-11"
+  },
+  "fushifaru-maldives": {
+   "locationId": 12570827,
+   "name": "Fushifaru Maldives",
+   "rating": 4.9,
+   "reviewCount": 2424,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g14991100-d12570827-Reviews-Fushifaru_Maldives-Fushifaru_Lhaviyani_Atoll.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-11"
+  },
   "fusion-resort-cam-ranh": {
    "locationId": 7905210,
    "name": "FUSION RESORT CAM RANH",
@@ -11802,6 +12241,17 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g23909256-d24047156-Reviews-Galopina-Seye_Yucatan.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-01"
+  },
+  "gangehi-island-resort-spa": {
+   "locationId": 1025412,
+   "name": "Gangehi Island Resort & Spa",
+   "rating": 4.6,
+   "reviewCount": 1474,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g6852755-d1025412-Reviews-Gangehi_Island_Resort_&_Spa-Gangehi_Island_North_Ari_Atoll.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-11"
   },
   "gangtey-lodge": {
    "locationId": 5494353,
@@ -12728,6 +13178,17 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "grand-park-kodhipparu-maldives": {
+   "locationId": 12420698,
+   "name": "Grand Park Kodhipparu Maldives",
+   "rating": 4.6,
+   "reviewCount": 2205,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g12431777-d12420698-Reviews-Grand_Park_Kodhipparu_Maldives-Kodhipparu_Island_North_Male_Atoll.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-11"
+  },
   "grand-poet-hotel-and-spa-by-semarah": {
    "locationId": 13286067,
    "name": "Grand Poet Hotel by Semarah",
@@ -13265,6 +13726,17 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "hard-rock-hotel-maldives": {
+   "locationId": 15556116,
+   "name": "Hard Rock Hotel Maldives",
+   "rating": 4.9,
+   "reviewCount": 3905,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g23811804-d15556116-Reviews-Hard_Rock_Hotel_Maldives-Akasdhoo_South_Male_Atoll.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-11"
+  },
   "hayfield-manor-hotel": {
    "locationId": 213383,
    "name": "Hayfield Manor Hotel",
@@ -13353,6 +13825,17 @@
    "status": "OPEN",
    "fetched": "2026-12-01"
   },
+  "heritance-aarah": {
+   "locationId": 34513347,
+   "name": "Heritance Aarah - Premium All Inclusive",
+   "rating": 5.0,
+   "reviewCount": 1,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g298339-d34513347-Reviews-Heritance_Aarah__Premium_All_Inclusive-Raa_Atoll_Maldives.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-11"
+  },
   "hermitage-bay-antigua": {
    "locationId": 634067,
    "name": "Hermitage Bay – Antigua and Barbuda",
@@ -13385,6 +13868,17 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g8728830-d8728348-Reviews-Heron_Live_Hotel-Sienna_Lesser_Poland_Province.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-01"
+  },
+  "hideaway-beach-resort-spa": {
+   "locationId": 601092,
+   "name": "Hideaway Beach Resort and Spa",
+   "rating": 4.9,
+   "reviewCount": 3479,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g3644851-d601092-Reviews-Hideaway_Beach_Resort_and_Spa-Dhonakulhi_Island_Haa_Alif_Atoll.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-11"
   },
   "higashiyama-niseko-village-ritz-carlton-reserve": {
    "locationId": 23002488,
@@ -13520,6 +14014,17 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g293924-d3532609-Reviews-Hilton_Garden_Inn_Hanoi-Hanoi.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-02"
+  },
+  "hilton-maldives-amingiri-resort-spa": {
+   "locationId": 24069570,
+   "name": "Hilton Maldives Amingiri Resort & Spa",
+   "rating": 4.9,
+   "reviewCount": 2324,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g298332-d24069570-Reviews-Hilton_Maldives_Amingiri_Resort_&_Spa-North_Male_Atoll_Kaafu_Atoll.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-11"
   },
   "hilton-rio-de-janeiro-copacabana": {
    "locationId": 301412,
@@ -14340,18 +14845,6 @@
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
   },
-  "hotel-colonnade-coral-gables-autograph-collection": {
-   "locationId": null,
-   "name": "Hotel Colonnade Coral Gables",
-   "rating": 4.2,
-   "reviewCount": 1473,
-   "ranking": null,
-   "awards": [],
-   "url": "https://www.tripadvisor.com/Search?q=Hotel%20Colonnade%20Coral%20Gables",
-   "status": "OPEN",
-   "fetched": "2026-12-10",
-   "source": "browser (Tripadvisor listing via Google result)"
-  },
   "hotel-continental": {
    "locationId": 232475,
    "name": "HOTEL CONTINENTAL",
@@ -15048,18 +15541,6 @@
    "status": "OPEN",
    "fetched": "2026-12-01"
   },
-  "hotel-landy-orlando-tribute-portfolio": {
-   "locationId": null,
-   "name": "Hotel Landy Orlando Universal Blvd., a Tribute Portfolio Hotel",
-   "rating": 4.2,
-   "reviewCount": 219,
-   "ranking": null,
-   "awards": [],
-   "url": "https://www.tripadvisor.com/Search?q=Hotel%20Landy%20Orlando%20Universal%20Blvd.%2C%20a%20Tribute%20Portfolio%20Hotel",
-   "status": "OPEN",
-   "fetched": "2026-12-10",
-   "source": "browser (Tripadvisor listing via Google result)"
-  },
   "hotel-lava-beach-lanzarote": {
    "locationId": 14960082,
    "name": "Hotel Lava Beach",
@@ -15538,6 +16019,17 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g187493-d236219-Reviews-Hotel_Rector-Salamanca_Province_of_Salamanca.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-01"
+  },
+  "hotel-riu-atoll": {
+   "locationId": 16743565,
+   "name": "Hotel Riu Atoll",
+   "rating": 4.7,
+   "reviewCount": 1862,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g6851922-d16743565-Reviews-Hotel_Riu_Atoll-Kudahuvadhoo_Island_Dhaalu_Atoll.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-11"
   },
   "hotel-riu-plaza-espana": {
    "locationId": 15235805,
@@ -16114,6 +16606,17 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g580336-d33232689-Reviews-Huus_Quell-Gonten_Canton_of_Appenzell.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-01"
+  },
+  "huvafen-fushi": {
+   "locationId": 320990,
+   "name": "Huvafen Fushi",
+   "rating": 4.8,
+   "reviewCount": 1579,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g2104645-d320990-Reviews-Huvafen_Fushi-Huvafen_Fushi_Island_North_Male_Atoll.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-11"
   },
   "hyakuna-garan": {
    "locationId": 3322486,
@@ -16801,6 +17304,17 @@
    "fetched": "2026-12-06",
    "source": "browser (Tripadvisor listing via Google result)"
   },
+  "ifuru-island-maldives": {
+   "locationId": 32728911,
+   "name": "Ifuru Island Maldives",
+   "rating": 5.0,
+   "reviewCount": 4,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g26636997-d32728911-Reviews-Ifuru_Island_Maldives-Ifuru_Raa_Atoll.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-11"
+  },
   "ignacia-guest-house": {
    "locationId": 12202718,
    "name": "Ignacia Guest House",
@@ -17469,6 +17983,17 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "ja-manafaru": {
+   "locationId": 874402,
+   "name": "JA Manafaru",
+   "rating": 4.9,
+   "reviewCount": 3379,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g6697242-d874402-Reviews-JA_Manafaru-Manafaru_Island_Haa_Alif_Atoll.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-11"
+  },
   "ja-the-resort-ja-palm-tree-court": {
    "locationId": 575718,
    "name": "ja-the-resort-ja-palm-tree-court",
@@ -17636,6 +18161,17 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "joy-island-maldives-by-cocoon-collection": {
+   "locationId": 26369748,
+   "name": "Joy Island Maldives by Cocoon Collection",
+   "rating": 4.9,
+   "reviewCount": 3068,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g298332-d26369748-Reviews-Joy_Island_Maldives_by_Cocoon_Collection-North_Male_Atoll_Kaafu_Atoll.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-11"
+  },
   "juliana-hotel-brussels": {
    "locationId": 23353020,
    "name": "Juliana Hotel Brussels",
@@ -17758,6 +18294,17 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g23814826-d23814827-Reviews-Jumeirah_Muscat_Bay-Bandar_Jissah_Muscat_Governorate.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "jumeirah-olhahali-island": {
+   "locationId": 15572029,
+   "name": "Jumeirah Olhahali Island",
+   "rating": 4.9,
+   "reviewCount": 767,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g15708796-d15572029-Reviews-Jumeirah_Olhahali_Island-Olhahali_North_Male_Atoll.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-11"
   },
   "juno-hotel-sofia": {
    "locationId": 26095445,
@@ -17981,6 +18528,17 @@
    "status": "OPEN",
    "fetched": "2026-11-29"
   },
+  "jw-marriott-maldives-resort-spa": {
+   "locationId": 15100939,
+   "name": "JW Marriott Maldives Resort & Spa",
+   "rating": 4.7,
+   "reviewCount": 473,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g6697230-d15100939-Reviews-JW_Marriott_Maldives_Resort_&_Spa-Vagaru_Island_Shaviyani_Atoll.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-11"
+  },
   "jw-marriott-marquis-miami": {
    "locationId": 1815254,
    "name": "JW Marriott Marquis Miami",
@@ -18191,6 +18749,39 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g298564-d1092021-Reviews-Kanamean_Nishitomiya-Kyoto_Kyoto_Prefecture.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "kandima-maldives": {
+   "locationId": 10717754,
+   "name": "Kandima Maldives",
+   "rating": 4.7,
+   "reviewCount": 3633,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g13313626-d10717754-Reviews-Kandima_Maldives-Kandima_Dhaalu_Atoll.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-11"
+  },
+  "kandolhu-maldives": {
+   "locationId": 24191960,
+   "name": "Kandolhu Maldives",
+   "rating": 5.0,
+   "reviewCount": 1,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g25339822-d24191960-Reviews-Kandolhu_Maldives-Kandolhudhoo_North_Ari_Atoll.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-11"
+  },
+  "kandooma-maldives": {
+   "locationId": 316985,
+   "name": "Kandooma Maldives",
+   "rating": 4.7,
+   "reviewCount": 3409,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g6855296-d316985-Reviews-Kandooma_Maldives-Kandoomaafushi_Island_South_Male_Atoll.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-11"
   },
   "kapama-karula": {
    "locationId": 1554886,
@@ -18491,18 +19082,6 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
-  "kimpton-epic-hotel-miami": {
-   "locationId": null,
-   "name": "Kimpton Epic Hotel by IHG",
-   "rating": 4.5,
-   "reviewCount": 5291,
-   "ranking": null,
-   "awards": [],
-   "url": "https://www.tripadvisor.com/Search?q=Kimpton%20Epic%20Hotel%20by%20IHG",
-   "status": "OPEN",
-   "fetched": "2026-12-10",
-   "source": "browser (Tripadvisor listing via Google result)"
-  },
   "kimpton-era-midtown-new-york": {
    "locationId": 34205766,
    "name": "Kimpton Era Midtown New York By Ihg",
@@ -18683,6 +19262,17 @@
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
   },
+  "komandoo-island-resort": {
+   "locationId": 316980,
+   "name": "Komandoo Island Resort & Spa",
+   "rating": 4.9,
+   "reviewCount": 4226,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g3612487-d316980-Reviews-Komandoo_Island_Resort_&_Spa-Komandoo_Lhaviyani_Atoll.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-11"
+  },
   "kona-village-rosewood": {
    "locationId": 25279867,
    "name": "Kona Village, A Rosewood Resort",
@@ -18693,6 +19283,17 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g60872-d25279867-Reviews-Kona_Village_A_Rosewood_Resort-Kailua_Kona_Island_of_Hawaii.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "konotta-maldives": {
+   "locationId": 7935402,
+   "name": "Konotta Maldives Resort",
+   "rating": 4.8,
+   "reviewCount": 366,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g2487852-d7935402-Reviews-Konotta_Maldives_Resort-South_Huvadhoo_(Gaafu_Dhaalu)_Atoll_Maldives.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-11"
   },
   "kozmo-hotel-suites-spa": {
    "locationId": 19938265,
@@ -18739,6 +19340,17 @@
    "status": "OPEN",
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "kudafushi-resort-spa": {
+   "locationId": 11888741,
+   "name": "Kudafushi Resort & Spa",
+   "rating": 4.8,
+   "reviewCount": 1986,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g12219163-d11888741-Reviews-Kudafushi_Resort_&_Spa-Kudafushi_Raa_Atoll.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-11"
   },
   "kulturhof-stanggass": {
    "locationId": 23792253,
@@ -20602,6 +21214,17 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "lily-beach-resort-spa": {
+   "locationId": 316979,
+   "name": "Lily Beach Resort and Spa",
+   "rating": 4.8,
+   "reviewCount": 6885,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g6855020-d316979-Reviews-Lily_Beach_Resort_and_Spa-Huvahandhoo_Island_Southern_Ari_Atoll.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-11"
+  },
   "lime-wood-hotel": {
    "locationId": 1593058,
    "name": "Lime Wood Hotel",
@@ -21337,6 +21960,17 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g612380-d20281920-Reviews-Malabar_Hill_Sri_Lanka-Weligama_Matara.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-03"
+  },
+  "malahini-kuda-bandos": {
+   "locationId": 10290638,
+   "name": "Malahini Kuda Bandos Resort",
+   "rating": 4.5,
+   "reviewCount": 2181,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g26831238-d10290638-Reviews-Malahini_Kuda_Bandos_Resort-Kuda_Bandos_North_Male_Atoll.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-11"
   },
   "malat-weingut-und-hotel": {
    "locationId": 3161112,
@@ -22356,6 +22990,17 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "medhufushi-island-resort": {
+   "locationId": 316987,
+   "name": "Medhufushi Island Resort",
+   "rating": 4.3,
+   "reviewCount": 2057,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g6853032-d316987-Reviews-Medhufushi_Island_Resort-Medhufushi_Island_Meemu_Atoll.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-11"
+  },
   "mediterraneo-sorrento": {
    "locationId": 622826,
    "name": "Hotel Mediterraneo Sorrento",
@@ -22484,6 +23129,17 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "mercure-maldives-kooddoo-resort": {
+   "locationId": 10521392,
+   "name": "Mercure Maldives Kooddoo Resort",
+   "rating": 4.8,
+   "reviewCount": 1517,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g12219069-d10521392-Reviews-Mercure_Maldives_Kooddoo_Resort-Kooddoo_North_Huvadhu_(Gaafa_Alifu)_Atoll.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-11"
+  },
   "mercure-paris-montmartre-sacre-coeur": {
    "locationId": 197567,
    "name": "Mercure Paris Montmartre Sacre Coeur",
@@ -22540,6 +23196,17 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g294265-d33422418-Reviews-METT_Singapore-Singapore.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-01"
+  },
+  "meyyafushi-maldives": {
+   "locationId": 33877559,
+   "name": "Meyyafushi Maldives",
+   "rating": 4.9,
+   "reviewCount": 374,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g298336-d33877559-Reviews-Meyyafushi_Maldives-Lhaviyani_Atoll_Maldives.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-11"
   },
   "mezzatorre-hotel-thermal-spa": {
    "locationId": 316494,
@@ -23208,6 +23875,28 @@
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
   },
+  "nala-maldives-by-jawakara": {
+   "locationId": 34033091,
+   "name": "Nala Maldives by Jawakara",
+   "rating": 5.0,
+   "reviewCount": 570,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g25312224-d34033091-Reviews-Nala_Maldives_by_Jawakara-Olhuvelifushi_Lhaviyani_Atoll.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-11"
+  },
+  "naladhu-private-island-maldives": {
+   "locationId": 651419,
+   "name": "Naladhu Private Island Maldives",
+   "rating": 4.9,
+   "reviewCount": 888,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g6902716-d651419-Reviews-Naladhu_Private_Island_Maldives-Naladhu_Island_South_Male_Atoll.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-11"
+  },
   "namia-river-retreat-wellness-inclusive-resort": {
    "locationId": 30212079,
    "name": "Namia River Retreat - Wellness Inclusive Resort",
@@ -23410,6 +24099,39 @@
    "fetched": "2026-12-06",
    "source": "browser (Tripadvisor listing via Google result)"
   },
+  "nh-collection-maldives-havodda-resort": {
+   "locationId": 8498740,
+   "name": "NH Collection Maldives Havodda Resort",
+   "rating": 4.9,
+   "reviewCount": 4129,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g28660681-d8498740-Reviews-NH_Collection_Maldives_Havodda_Resort-Havoddaa_South_Huvadhoo_(Gaafu_Dhaalu)_Atoll.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-11"
+  },
+  "nh-collection-maldives-reethi-resort": {
+   "locationId": 316948,
+   "name": "NH Collection Maldives Reethi Resort",
+   "rating": 4.6,
+   "reviewCount": 3861,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g15673425-d316948-Reviews-NH_Collection_Maldives_Reethi_Resort-Fonimagoodhoo_Island_Baa_Atoll.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-11"
+  },
+  "nh-maldives-kuda-rah-resort": {
+   "locationId": 10748915,
+   "name": "NH Maldives Kuda Rah Resort",
+   "rating": 4.8,
+   "reviewCount": 1444,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g6852745-d10748915-Reviews-NH_Maldives_Kuda_Rah_Resort-Kuda_Rah_Island_Southern_Ari_Atoll.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-11"
+  },
   "niccolo-chengdu": {
    "locationId": 7945939,
    "name": "Niccolo Chengdu",
@@ -23442,6 +24164,17 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g26855124-d486594-Reviews-NIHI_Sumba-Wanokaka_Sumba.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "nika-island-resort-spa": {
+   "locationId": 583157,
+   "name": "Nika Island Resort & Spa",
+   "rating": 4.6,
+   "reviewCount": 1185,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g6854935-d583157-Reviews-Nika_Island_Resort_&_Spa-Kudafolhudhoo_Island_North_Ari_Atoll.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-11"
   },
   "nima-local-house-hotel-spa": {
    "locationId": 11706849,
@@ -23520,6 +24253,50 @@
    "status": "OPEN",
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "niva-dhigali-maldives": {
+   "locationId": 11695802,
+   "name": "Niva Dhigali Maldives",
+   "rating": 4.7,
+   "reviewCount": 1569,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g13359735-d11695802-Reviews-Niva_Dhigali_Maldives-Dhigali_Raa_Atoll.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-11"
+  },
+  "niva-kuramathi": {
+   "locationId": 317347,
+   "name": "Niva Kuramathi Maldives",
+   "rating": 4.8,
+   "reviewCount": 7542,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g608516-d317347-Reviews-Niva_Kuramathi_Maldives-Kuramathi_North_Ari_Atoll.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-11"
+  },
+  "niva-kurumba-maldives": {
+   "locationId": 502125,
+   "name": "Niva Kurumba Maldives",
+   "rating": 4.8,
+   "reviewCount": 6038,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g4764667-d502125-Reviews-Niva_Kurumba_Maldives-Vihamanafushi_North_Male_Atoll.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-11"
+  },
+  "niva-velassaru-maldives": {
+   "locationId": 1170364,
+   "name": "Niva Velassaru Maldives",
+   "rating": 4.8,
+   "reviewCount": 2885,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g6854854-d1170364-Reviews-Niva_Velassaru_Maldives-Velassaru_Island_South_Male_Atoll.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-11"
   },
   "nixe-boutiquehotel-spa": {
    "locationId": 1584285,
@@ -23653,6 +24430,17 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "noku-maldives": {
+   "locationId": 20085587,
+   "name": "Noku Maldives",
+   "rating": 5.0,
+   "reviewCount": 12,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g6855175-d20085587-Reviews-Noku_Maldives-Kuda_Funafaru_Island_Noonu_Atoll.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-11"
+  },
   "nolinski": {
    "locationId": 10410118,
    "name": "NOLINSKI Paris",
@@ -23719,6 +24507,17 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "nooe-maldives-kunaavashi": {
+   "locationId": 21129946,
+   "name": "NOOE Maldives Kunaavashi",
+   "rating": 4.8,
+   "reviewCount": 720,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g298340-d21129946-Reviews-NOOE_Maldives_Kunaavashi-Vaavu_Atoll_Maldives.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-11"
+  },
   "nordelaia": {
    "locationId": 23173520,
    "name": "Nordelaia",
@@ -23776,6 +24575,17 @@
    "status": "OPEN",
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
+  },
+  "nova-maldives": {
+   "locationId": 23604492,
+   "name": "Nova Maldives",
+   "rating": 4.9,
+   "reviewCount": 1249,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g6854959-d23604492-Reviews-Nova_Maldives-Vakarufalhi_Island_Southern_Ari_Atoll.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-11"
   },
   "novotel-amsterdam-city": {
    "locationId": 1071829,
@@ -23915,6 +24725,17 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "oaga-art-resort": {
+   "locationId": 25088556,
+   "name": "Oaga Art Resort",
+   "rating": 4.8,
+   "reviewCount": 502,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g298332-d25088556-Reviews-Oaga_Art_Resort-North_Male_Atoll_Kaafu_Atoll.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-11"
+  },
   "oberoi-udaivilas": {
    "locationId": 302891,
    "name": "The Oberoi Udaivilas, Udaipur",
@@ -23925,6 +24746,50 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g297672-d302891-Reviews-The_Oberoi_Udaivilas_Udaipur-Udaipur_Udaipur_District.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "oblu-nature-helengeli": {
+   "locationId": 34438506,
+   "name": "Oblu Nature Helengeli",
+   "rating": 5.0,
+   "reviewCount": 1,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g6855209-d34438506-Reviews-Oblu_Nature_Helengeli-Helengeli_Island_North_Male_Atoll.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-11"
+  },
+  "oblu-select-lobigili": {
+   "locationId": 23932833,
+   "name": "OBLU SELECT Lobigili",
+   "rating": 5.0,
+   "reviewCount": 3323,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g298571-d23932833-Reviews-OBLU_SELECT_Lobigili-Male_North_Male_Atoll.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-11"
+  },
+  "oblu-select-sangeli": {
+   "locationId": 13558132,
+   "name": "Oblu Select Sangeli",
+   "rating": 4.9,
+   "reviewCount": 4513,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g16705680-d13558132-Reviews-Oblu_Select_Sangeli-Sangeli_Island_North_Male_Atoll.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-11"
+  },
+  "oblu-xperience-ailafushi": {
+   "locationId": 34232091,
+   "name": "OBLU XPERIENCE Ailafushi",
+   "rating": 5.0,
+   "reviewCount": 4,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g34128194-d34232091-Reviews-OBLU_XPERIENCE_Ailafushi-Ailafushi_North_Male_Atoll.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-11"
   },
   "ocean-house": {
    "locationId": 1723668,
@@ -24417,6 +25282,17 @@
    "status": "OPEN",
    "fetched": "2026-12-03"
   },
+  "outrigger-maldives-maafushivaru-resort": {
+   "locationId": 1212388,
+   "name": "OUTRIGGER Maldives Maafushivaru Resort",
+   "rating": 4.9,
+   "reviewCount": 1221,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g25339855-d1212388-Reviews-OUTRIGGER_Maldives_Maafushivaru_Resort-Maafushivaru_Southern_Ari_Atoll.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-11"
+  },
   "oyado-the-earth": {
    "locationId": 1484341,
    "name": "Oyado The Earth",
@@ -24427,6 +25303,17 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g298195-d1484341-Reviews-Oyado_The_Earth-Toba_Mie_Prefecture.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-01"
+  },
+  "ozen-life-maadhoo": {
+   "locationId": 10754393,
+   "name": "Ozen Life Maadhoo",
+   "rating": 4.9,
+   "reviewCount": 4965,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g11672676-d10754393-Reviews-Ozen_Life_Maadhoo-Maadhoo_Island_South_Male_Atoll.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-11"
   },
   "ozen-reserve-bolifushi": {
    "locationId": 21512218,
@@ -26459,6 +27346,17 @@
    "fetched": "2026-12-04",
    "source": "browser (Tripadvisor listing via Google result)"
   },
+  "raaya-by-atmosphere": {
+   "locationId": 25445470,
+   "name": "Raaya By Atmosphere",
+   "rating": 4.9,
+   "reviewCount": 2065,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g25444656-d25445470-Reviews-Raaya_By_Atmosphere-Kudakurathu_Raa_Atoll.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-11"
+  },
   "rachamankha": {
    "locationId": 506899,
    "name": "Rachamankha",
@@ -26738,6 +27636,28 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "rah-gili-maldives": {
+   "locationId": 34229263,
+   "name": "Rah Gili Maldives",
+   "rating": 4.5,
+   "reviewCount": 60,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g6855316-d34229263-Reviews-Rah_Gili_Maldives-Mahaanaelhihuraa_Island_South_Male_Atoll.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-11"
+  },
+  "rahaa-resort": {
+   "locationId": 18545594,
+   "name": "Rahaa Resort",
+   "rating": 4.2,
+   "reviewCount": 517,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g19060548-d18545594-Reviews-Rahaa_Resort-Kudafares_Laamu_Atoll.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-11"
+  },
   "rajmahal-palace-raas-jaipur": {
    "locationId": 308558,
    "name": "Rajmahal Palace RAAS Jaipur",
@@ -26849,6 +27769,17 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g186338-d15200081-Reviews-Redchurch_Townhouse-London_England.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-03"
+  },
+  "reethi-faru-resort": {
+   "locationId": 12658112,
+   "name": "Reethi Faru Resort",
+   "rating": 4.6,
+   "reviewCount": 1526,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g13321832-d12658112-Reviews-Reethi_Faru_Resort-Filaidhoo_Raa_Atoll.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-11"
   },
   "refinery-hotel": {
    "locationId": 3344640,
@@ -27400,6 +28331,17 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "riu-palace-maldivas": {
+   "locationId": 16774491,
+   "name": "Hotel Riu Palace Maldivas",
+   "rating": 4.8,
+   "reviewCount": 1851,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g17499383-d16774491-Reviews-Hotel_Riu_Palace_Maldivas-Gadifuri_Dhaalu_Atoll.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-11"
+  },
   "riu-palace-meloneras-gran-canaria": {
    "locationId": 237098,
    "name": "Hotel Riu Palace Meloneras",
@@ -27498,6 +28440,17 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g294013-d15132109-Reviews-Rixos_Premium_Saadiyat_Island-Abu_Dhabi_Emirate_of_Abu_Dhabi.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-01"
+  },
+  "robinson-noonu": {
+   "locationId": 34845787,
+   "name": "Robinson Noonu",
+   "rating": 5.0,
+   "reviewCount": 1,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g298571-d34845787-Reviews-Robinson_Noonu-Male_North_Male_Atoll.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-11"
   },
   "rock-house-turks-caicos": {
    "locationId": 23875305,
@@ -28278,6 +29231,17 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "saii-lagoon-maldives-curio-collection-by-hilton": {
+   "locationId": 15326480,
+   "name": "SAii Lagoon Maldives, Curio Collection by Hilton",
+   "rating": 4.8,
+   "reviewCount": 2416,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g23353839-d15326480-Reviews-SAii_Lagoon_Maldives_Curio_Collection_by_Hilton-Eh’mafushi_South_Male_Atoll.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-11"
+  },
   "saint-james-paris": {
    "locationId": 222913,
    "name": "Saint James Paris",
@@ -28554,6 +29518,17 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g25211303-d32981027-Reviews-Sandals_Saint_Vincent_and_the_Grenadines-Buccament_St_Vincent_and_the_Grenadines.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-11-25"
+  },
+  "sandies-bathala-maldives": {
+   "locationId": 478413,
+   "name": "Sandies Bathala Maldives",
+   "rating": 4.7,
+   "reviewCount": 1084,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g2339162-d478413-Reviews-Sandies_Bathala_Maldives-Bathala_Island_North_Ari_Atoll.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-11"
   },
   "sandos-papagayo-lanzarote": {
    "locationId": 286724,
@@ -29446,6 +30421,17 @@
    "fetched": "2026-12-06",
    "source": "browser (Tripadvisor listing via Google result)"
   },
+  "sheraton-maldives-full-moon-resort-spa": {
+   "locationId": 478381,
+   "name": "Sheraton Maldives Full Moon Resort & Spa",
+   "rating": 4.5,
+   "reviewCount": 4010,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g6695203-d478381-Reviews-Sheraton_Maldives_Full_Moon_Resort_&_Spa-Furanafushi_Island_Kaafu_Atoll.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-11"
+  },
   "sheraton-senggigi-beach-resort": {
    "locationId": 304529,
    "name": "Sheraton Senggigi Beach Resort",
@@ -30105,6 +31091,17 @@
    "status": "OPEN",
    "fetched": "2026-11-25"
   },
+  "siyam-world-maldives": {
+   "locationId": 21178071,
+   "name": "Siyam World Maldives",
+   "rating": 4.9,
+   "reviewCount": 6672,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g21402210-d21178071-Reviews-Siyam_World_Maldives-Dhigurah_Noonu_Atoll.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-11"
+  },
   "skyra-retreat": {
    "locationId": 34067538,
    "name": "SKÝRA RETREAT",
@@ -30160,6 +31157,17 @@
    "url": "https://www.tripadvisor.com/Hotel_Review-g293916-d2421117-Reviews-SO_Bangkok-Bangkok.html?m=70260",
    "status": "OPEN",
    "fetched": "2026-12-03"
+  },
+  "so-maldives": {
+   "locationId": 27112879,
+   "name": "SO/ Maldives",
+   "rating": 4.9,
+   "reviewCount": 1216,
+   "ranking": null,
+   "awards": [],
+   "url": "https://www.tripadvisor.com/Hotel_Review-g298571-d27112879-Reviews-SO_Maldives-Male_North_Male_Atoll.html?m=70260",
+   "status": "OPEN",
+   "fetched": "2026-12-11"
   },
   "sofitel-bali-nusa-dua": {
    "locationId": 5039960,
@@ -40294,43 +41302,71 @@
   }
  },
  "unmatched": {
+  "adaaran-select-hudhuranfushi": "2026-12-11",
+  "alimatha-aquatic-resort": "2026-12-11",
   "alpine-falls-ranch": "2026-11-25",
   "atami-izusan-karaku": "2026-12-01",
   "auberge-tokito": "2026-12-01",
   "avalon-coastal-retreat": "2026-12-02",
+  "biyaadhoo-island-resort": "2026-12-11",
   "casa-caban-hayama": "2026-12-01",
   "cavas-wine-lodge": "2026-12-03",
   "chalet-sofija": "2026-12-01",
+  "coco-bodu-hithi-maldives": "2026-12-11",
+  "coco-palm-dhuni-kolhu-maldives": "2026-12-11",
   "courtyard-by-marriott-chiang-mai": "2026-12-02",
   "coverley-villa-est-round-hill-hotel-and-villas": "2026-12-02",
   "deqin-meri-poodom": "2026-12-01",
+  "dhiggiri-resort": "2026-12-11",
+  "diamonds-athuruga": "2026-12-11",
+  "dreamland-maldives": "2026-12-11",
   "eclipse-at-half-moon-jamaica": "2026-11-25",
+  "fihalhohi-island-resort": "2026-12-11",
+  "filitheyo-island-resort-maldives": "2026-12-11",
   "four-seasons-yacht-i": "2026-11-25",
   "fufu-tokyo-ginza": "2026-12-01",
+  "fun-island-resort-maldives": "2026-12-11",
   "grand-bohemian-hotel-orlando-autograph-collection": "2026-12-10",
   "grand-park-hotel-rovinj-by-maistra-collection": "2026-12-01",
   "hacienda-vison-hotel": "2026-12-01",
   "heights-melasti-bali": "2026-11-25",
+  "here-baa-atoll": "2026-12-11",
   "hilton-frankfurt-gravenbruch": "2026-12-03",
   "hitotsu-notojima": "2026-12-01",
   "hotel-biaclyn-hakodate": "2026-12-01",
   "hotel-fitzroy-curated-by-fable": "2026-12-01",
+  "innahuraa-maldives-resort": "2026-12-11",
   "ishara-masai-mara": "2026-11-25",
   "jackalope-hotel-mornington-peninsula": "2026-11-25",
   "jaskolka-dom-i-spa": "2026-12-03",
+  "jawakara-islands-maldives": "2026-12-11",
+  "jw-marriott-maldives-kaafu-atoll-resort": "2026-12-11",
+  "kagi-maldives-spa-island": "2026-12-11",
   "katikies-santorini-gea-house": "2026-12-05",
   "katikies-santorini-pelagos-house": "2026-12-03",
+  "kihaa-maldives": "2026-12-11",
   "kimpton-era-midtown-new-york": "2026-12-05",
   "kin-house-wiltshire": "2026-11-25",
   "kinugawa-keisui": "2026-12-03",
+  "kuredhivaru-resort-and-spa": "2026-12-11",
+  "kuredu-island-resort-spa": "2026-12-11",
   "lieperts-cafe-dinner-rooms": "2026-12-01",
   "lilly-lindenberg": "2026-12-01",
   "lion-sands-game-reserve": "2026-11-29",
+  "maayafushi-tourist-resort": "2026-12-11",
+  "machchafushi-island-resort-maldives": "2026-12-11",
+  "makunudu-island-maldives": "2026-12-11",
   "mandarin-oriental-lake-como": "2026-11-25",
+  "meeru-island-resort-spa": "2026-12-11",
+  "melia-whale-lagoon-maldives": "2026-12-11",
   "nustar-hotel-cebu": "2026-12-03",
   "osteria-sincerita": "2026-12-01",
+  "pullman-maldives-maamutaa-resort": "2026-12-11",
   "quercus": "2026-12-01",
   "raffles-at-galaxy-macau": "2026-12-03",
+  "robinson-club-maldives": "2026-12-11",
+  "royal-island-resort-maldives": "2026-12-11",
+  "safari-island-resort-maldives": "2026-12-11",
   "sani-resort": "2026-11-27",
   "seminary-hill-orchard-cidery": "2026-12-01",
   "shiguchi": "2026-12-01",
@@ -40353,5 +41389,5 @@
   "yanbai-villa-beijing": "2026-12-01",
   "youonejae": "2026-12-01"
  },
- "updated": "2026-12-10"
+ "updated": "2026-12-11"
 }
