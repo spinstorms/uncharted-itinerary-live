@@ -99,6 +99,45 @@ def with_i18n(html: str) -> str:
     return html
 
 
+# Links to other sites open in a new tab (Oliver, 11 Dec 2026: "I don't want them pulling anyone away from the
+# website"). Static <a> tags get target="_blank" in the HTML itself; the small script catches links that pages add
+# later with JavaScript (rate buttons, booking links, cards drawn from data).
+_SAME_SITE_HOSTS = ("stayodds.com", "www.stayodds.com")
+_NEW_TAB_SCRIPT = (
+    '<script id="so-new-tab">(function(){var H=location.hostname;function ext(a){try{var u=new URL(a.href,location.href);'
+    'return(u.protocol==="http:"||u.protocol==="https:")&&u.hostname!==H&&u.hostname!=="www."+H&&"www."+u.hostname!==H}catch(e){return false}}'
+    'function mark(a){if(a.hasAttribute("download")||a.getAttribute("target"))return;if(ext(a)){a.target="_blank";'
+    'var r=(a.getAttribute("rel")||"");if(!/noopener/.test(r))a.setAttribute("rel",(r+" noopener").trim())}}'
+    'document.addEventListener("click",function(e){var a=e.target&&e.target.closest?e.target.closest("a[href]"):null;'
+    'if(a&&a.getAttribute("target")!=="_blank"&&!a.hasAttribute("download")&&ext(a)){a.target="_blank";'
+    'var r=(a.getAttribute("rel")||"");if(!/noopener/.test(r))a.setAttribute("rel",(r+" noopener").trim())}},true);'
+    'document.addEventListener("DOMContentLoaded",function(){document.querySelectorAll("a[href]").forEach(mark)})})();</script>'
+)
+_A_TAG = re.compile(r"<a\b[^>]*>", re.I)
+
+
+def external_links_new_tab(html: str) -> str:
+    def fix(m: re.Match) -> str:
+        tag = m.group(0)
+        hm = re.search(r'\bhref\s*=\s*"(https?://[^"]+)"', tag, re.I)
+        if not hm or re.search(r"\btarget\s*=", tag, re.I) or re.search(r"\bdownload\b", tag, re.I):
+            return tag
+        host = re.sub(r"^https?://", "", hm.group(1), flags=re.I).split("/")[0].split("?")[0].split("#")[0].split(":")[0].lower()
+        if host in _SAME_SITE_HOSTS:
+            return tag
+        rel = re.search(r'\brel\s*=\s*"([^"]*)"', tag, re.I)
+        if rel:
+            if "noopener" not in rel.group(1):
+                tag = tag[: rel.start(1)] + (rel.group(1) + " noopener").strip() + tag[rel.end(1):]
+            return tag[:-1].rstrip("/").rstrip() + ' target="_blank">' if not tag.endswith("/>") else tag[:-2] + ' target="_blank" />'
+        return tag[:-1].rstrip() + ' target="_blank" rel="noopener">'
+    # only touch the page body (not <link>/<meta> in the head, which aren't <a> tags anyway)
+    out = _A_TAG.sub(fix, html)
+    if "so-new-tab" not in out:
+        out = out.replace("</body>", _NEW_TAB_SCRIPT + "\n</body>", 1)
+    return out
+
+
 def rewrite_html_for_stayodds(html: str, page_kind: str) -> str:
     """
     Transform a StayOdds HTML page into its standalone stayodds.com counterpart.
@@ -747,6 +786,18 @@ def main() -> None:
         if "stayodds-key-icon-48" in text or "</head>" not in text or 'http-equiv="refresh"' in text:
             continue
         page.write_text(text.replace("</head>", icon_links + "</head>", 1), encoding="utf-8")
+
+    # every link to another site opens in a new tab, so nobody is taken off StayOdds (Oliver, 11 Dec 2026)
+    n_new_tab = 0
+    for page in DIST.rglob("*.html"):
+        text = page.read_text(encoding="utf-8")
+        if "</body>" not in text or 'http-equiv="refresh"' in text:
+            continue
+        new_text = external_links_new_tab(text)
+        if new_text != text:
+            page.write_text(new_text, encoding="utf-8")
+            n_new_tab += 1
+    print(f"Outside links set to open in a new tab on {n_new_tab} pages")
 
     # every page: a prominent "Get the app" pill in the header, and Get the app / User guide / Press kit in the
     # footer (Oliver, 6 Dec 2026: some footers had neither the press kit nor the guide)
