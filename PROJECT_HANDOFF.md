@@ -1436,3 +1436,5 @@ Maldives:
    - Galleries: at least 2 photos each.
    - Remove any resort that has no listing anywhere.
    - Then take "Maldives" out of HOLD_COUNTRIES.
+
+- 11 Dec 2026 (Claude Code, Mac, "App Clip"): stayodds.com/.well-known/apple-app-site-association is written by scripts/build_stayodds_domain.py write_apple_app_site_association(): appclips 28FL3NRRMJ.com.stayodds.app.Clip and applinks for 28FL3NRRMJ.com.stayodds.app on /stayodds/* and /hotel/*. Served by Pages as application/octet-stream (Pages cannot set JSON for a file with no extension); Apple's CDN (app-site-association.cdn-apple.com/a/v1/stayodds.com) already has it. The App Clip itself is in stayscore-app targets/clip/ (app 1.3.5).
