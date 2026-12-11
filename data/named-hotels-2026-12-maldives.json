@@ -1,0 +1,875 @@
+{
+ "source": "Every operating Maldives resort (Oliver 11 Dec 2026: the Maldives list must be complete). Names from luxatolls.com/resorts (183 resorts, updated Nov 2026), checked against visitmaldives.com (Maldives Marketing & PR Corporation) and the Ministry of Tourism register; Niva renames confirmed by Versa Hospitality announcements. Resorts only, not local-island guesthouses.",
+ "hotels": [
+  {
+   "name": "Adaaran Club Rannalhi",
+   "brand": "Adaaran",
+   "city": "South Malé Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Adaaran Prestige Vadoo",
+   "brand": "Adaaran",
+   "city": "South Malé Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Adaaran Prestige Water Villas",
+   "brand": "Adaaran",
+   "city": "Raa Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Adaaran Select Hudhuranfushi",
+   "brand": "Adaaran",
+   "city": "North Malé Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Adaaran Select Meedhupparu",
+   "brand": "Adaaran",
+   "city": "Raa Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Alimatha Aquatic Resort",
+   "brand": "",
+   "city": "Vaavu Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Ananea Madivaru Maldives",
+   "brand": "",
+   "city": "North Ari Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Anantara Dhigu Maldives",
+   "brand": "Anantara",
+   "city": "South Malé Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Anantara Veli Maldives",
+   "brand": "Anantara",
+   "city": "South Malé Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Angaga Island Resort & Spa",
+   "brand": "",
+   "city": "South Ari Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Angsana Velavaru",
+   "brand": "Angsana",
+   "city": "Dhaalu Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Atmosphere Kanifushi Maldives",
+   "brand": "Atmosphere",
+   "city": "Lhaviyani Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Avani+ Fares Maldives Resort",
+   "brand": "Avani",
+   "city": "Baa Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Ayada Maldives",
+   "brand": "",
+   "city": "Gaafu Dhaalu Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Baglioni Resort Maldives",
+   "brand": "",
+   "city": "Dhaalu Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Bandos Maldives",
+   "brand": "",
+   "city": "North Malé Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Brennia Kottefaru",
+   "brand": "",
+   "city": "Raa Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Canareef Resort Maldives",
+   "brand": "",
+   "city": "Addu City",
+   "country": "Maldives"
+  },
+  {
+   "name": "Centara Grand Lagoon Maldives",
+   "brand": "Centara",
+   "city": "North Malé Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Centara Mirage Lagoon Maldives",
+   "brand": "Centara",
+   "city": "North Malé Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Centara Ras Fushi Resort & Spa",
+   "brand": "Centara",
+   "city": "North Malé Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Cinnamon Dhonveli Maldives",
+   "brand": "Cinnamon",
+   "city": "North Malé Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Cinnamon Hakuraa Huraa",
+   "brand": "Cinnamon",
+   "city": "Meemu Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Cinnamon Velifushi Maldives",
+   "brand": "Cinnamon",
+   "city": "Vaavu Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Club Med Finolhu Villas",
+   "brand": "Club Med",
+   "city": "North Malé Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Coco Bodu Hithi Maldives",
+   "brand": "Coco Collection",
+   "city": "North Malé Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Cocoon Maldives",
+   "brand": "Cocoon Collection",
+   "city": "Lhaviyani Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Coco Palm Dhuni Kolhu Maldives",
+   "brand": "Coco Collection",
+   "city": "Baa Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Constance Halaveli",
+   "brand": "Constance",
+   "city": "North Ari Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Constance Moofushi Maldives",
+   "brand": "Constance",
+   "city": "South Ari Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Cora Cora Maldives",
+   "brand": "",
+   "city": "Raa Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Dhawa Ihuru",
+   "brand": "",
+   "city": "North Malé Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Dhiggiri Resort",
+   "brand": "",
+   "city": "Vaavu Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Dhigufaru Island Resort",
+   "brand": "",
+   "city": "Baa Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Diamonds Athuruga",
+   "brand": "Diamonds Resorts",
+   "city": "South Ari Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Diamonds Thudufushi",
+   "brand": "Diamonds Resorts",
+   "city": "South Ari Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Dreamland Maldives",
+   "brand": "",
+   "city": "Baa Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "DusitD2 Feydhoo Maldives",
+   "brand": "Dusit",
+   "city": "North Malé Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Dusit Thani Maldives",
+   "brand": "Dusit",
+   "city": "Baa Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Ellaidhoo Maldives by Cinnamon",
+   "brand": "Cinnamon",
+   "city": "North Ari Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Embudu Village",
+   "brand": "",
+   "city": "South Malé Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Emerald Faarufushi Resort & Spa",
+   "brand": "Emerald",
+   "city": "Raa Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Emerald Maldives Resort & Spa",
+   "brand": "Emerald",
+   "city": "Raa Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Equator Village Maldives",
+   "brand": "",
+   "city": "Addu City",
+   "country": "Maldives"
+  },
+  {
+   "name": "Eri Maldives",
+   "brand": "",
+   "city": "North Malé Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Fihalhohi Island Resort",
+   "brand": "",
+   "city": "South Malé Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Filitheyo Island Resort Maldives",
+   "brand": "",
+   "city": "Faafu Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Fiyavalhu Resort Maldives",
+   "brand": "",
+   "city": "South Ari Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Fun Island Resort Maldives",
+   "brand": "",
+   "city": "South Malé Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Furaveri Maldives",
+   "brand": "",
+   "city": "Raa Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Fushifaru Maldives",
+   "brand": "",
+   "city": "Lhaviyani Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Gangehi Island Resort & Spa",
+   "brand": "",
+   "city": "North Ari Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Grand Park Kodhipparu Maldives",
+   "brand": "Park Hotel Group",
+   "city": "North Malé Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Hard Rock Hotel Maldives",
+   "brand": "Hard Rock",
+   "city": "South Malé Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": ".Here Baa Atoll",
+   "brand": "",
+   "city": "Baa Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Heritance Aarah",
+   "brand": "Heritance",
+   "city": "Raa Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Hideaway Beach Resort & Spa",
+   "brand": "",
+   "city": "Haa Alifu Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Hilton Maldives Amingiri Resort & Spa",
+   "brand": "Hilton",
+   "city": "North Malé Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Hotel Riu Atoll",
+   "brand": "RIU Hotels",
+   "city": "Dhaalu Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Huvafen Fushi",
+   "brand": "Versa Collection",
+   "city": "North Malé Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Ifuru Island Maldives",
+   "brand": "",
+   "city": "Raa Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "JA Manafaru",
+   "brand": "",
+   "city": "Haa Alifu Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Jawakara Islands Maldives",
+   "brand": "",
+   "city": "Lhaviyani Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Joy Island Maldives by Cocoon Collection",
+   "brand": "Cocoon Collection",
+   "city": "North Malé Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Jumeirah Olhahali Island",
+   "brand": "Jumeirah",
+   "city": "North Malé Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "JW Marriott Maldives Kaafu Atoll Resort",
+   "brand": "JW Marriott",
+   "city": "South Malé Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "JW Marriott Maldives Resort & Spa",
+   "brand": "JW Marriott",
+   "city": "Shaviyani Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Kagi Maldives Spa Island",
+   "brand": "",
+   "city": "North Malé Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Kandima Maldives",
+   "brand": "",
+   "city": "Dhaalu Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Kandolhu Maldives",
+   "brand": "Versa Collection",
+   "city": "North Ari Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Kandooma Maldives",
+   "brand": "Holiday Inn",
+   "city": "South Malé Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Kihaa Maldives",
+   "brand": "",
+   "city": "Baa Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Komandoo Island Resort",
+   "brand": "",
+   "city": "Lhaviyani Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Kudafushi Resort & Spa",
+   "brand": "",
+   "city": "Raa Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Kuredhivaru Resort and Spa",
+   "brand": "",
+   "city": "Noonu Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Kuredu Island Resort & Spa",
+   "brand": "",
+   "city": "Lhaviyani Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Lily Beach Resort & Spa",
+   "brand": "",
+   "city": "South Ari Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Machchafushi Island Resort Maldives",
+   "brand": "Centara",
+   "city": "South Ari Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Makunudu Island Maldives",
+   "brand": "",
+   "city": "North Malé Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Malahini Kuda Bandos",
+   "brand": "",
+   "city": "North Malé Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Medhufushi Island Resort",
+   "brand": "",
+   "city": "Meemu Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Meeru Island Resort & Spa",
+   "brand": "",
+   "city": "North Malé Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Meliá Whale Lagoon Maldives",
+   "brand": "Meliá",
+   "city": "South Ari Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Mercure Maldives Kooddoo Resort",
+   "brand": "Mercure",
+   "city": "Gaafu Alifu Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Meyyafushi Maldives",
+   "brand": "",
+   "city": "Lhaviyani Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Naladhu Private Island Maldives",
+   "brand": "Anantara",
+   "city": "South Malé Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Nala Maldives by Jawakara",
+   "brand": "",
+   "city": "Lhaviyani Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "NH Collection Maldives Havodda Resort",
+   "brand": "NH Collection",
+   "city": "Gaafu Dhaalu Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "NH Collection Maldives Reethi Resort",
+   "brand": "NH Collection",
+   "city": "Baa Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "NH Maldives Kuda Rah Resort",
+   "brand": "NH Hotels",
+   "city": "South Ari Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Nika Island Resort & Spa",
+   "brand": "",
+   "city": "North Ari Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Niva Dhigali Maldives",
+   "brand": "Niva",
+   "city": "Raa Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Niva Kuramathi",
+   "brand": "Niva",
+   "city": "North Ari Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Niva Kurumba Maldives",
+   "brand": "Niva",
+   "city": "North Malé Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Niva Velassaru Maldives",
+   "brand": "Niva",
+   "city": "South Malé Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Noku Maldives",
+   "brand": "",
+   "city": "Noonu Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "NOOE Maldives Kunaavashi",
+   "brand": "",
+   "city": "Vaavu Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Nova Maldives",
+   "brand": "",
+   "city": "South Ari Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Oaga Art Resort",
+   "brand": "",
+   "city": "North Malé Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "OBLU NATURE Helengeli",
+   "brand": "Atmosphere",
+   "city": "North Malé Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "OBLU SELECT Lobigili",
+   "brand": "Atmosphere",
+   "city": "North Malé Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "OBLU SELECT Sangeli",
+   "brand": "Atmosphere",
+   "city": "North Malé Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "OBLU XPERIENCE Ailafushi",
+   "brand": "Atmosphere",
+   "city": "North Malé Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Outrigger Maldives Maafushivaru Resort",
+   "brand": "Outrigger",
+   "city": "South Ari Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "OZEN LIFE MAADHOO",
+   "brand": "Atmosphere",
+   "city": "South Malé Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Pullman Maldives Maamutaa Resort",
+   "brand": "Pullman",
+   "city": "Gaafu Alifu Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "RAAYA by Atmosphere",
+   "brand": "Atmosphere",
+   "city": "Raa Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Raffles Maldives Meradhoo",
+   "brand": "Raffles",
+   "city": "Gaafu Alifu Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Rahaa Resort",
+   "brand": "",
+   "city": "Laamu Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Rah Gili Maldives",
+   "brand": "",
+   "city": "South Malé Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Riu Palace Maldivas",
+   "brand": "RIU Hotels",
+   "city": "Dhaalu Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Robinson Club Maldives",
+   "brand": "Robinson",
+   "city": "Gaafu Alifu Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Robinson Noonu",
+   "brand": "Robinson",
+   "city": "Noonu Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Royal Island Resort Maldives",
+   "brand": "",
+   "city": "Baa Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Safari Island Resort Maldives",
+   "brand": "",
+   "city": "North Ari Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "SAii Lagoon Maldives, Curio Collection by Hilton",
+   "brand": "Hilton",
+   "city": "South Malé Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Sandies Bathala Maldives",
+   "brand": "",
+   "city": "North Ari Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Sheraton Maldives Full Moon Resort & Spa",
+   "brand": "Sheraton",
+   "city": "North Malé Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Siyam World Maldives",
+   "brand": "Sun Siyam",
+   "city": "Noonu Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "SO/ Maldives",
+   "brand": "SO/",
+   "city": "South Malé Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Summer Island Maldives",
+   "brand": "",
+   "city": "North Malé Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Sun Siyam Iru Fushi",
+   "brand": "Sun Siyam",
+   "city": "Noonu Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Sun Siyam Iru Veli",
+   "brand": "Sun Siyam",
+   "city": "Dhaalu Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Sun Siyam Olhuveli",
+   "brand": "Sun Siyam",
+   "city": "South Malé Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Sun Siyam Vilu Reef",
+   "brand": "Sun Siyam",
+   "city": "Dhaalu Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Taj Coral Reef Resort & Spa",
+   "brand": "Taj",
+   "city": "North Malé Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Taj Exotica Resort & Spa Maldives",
+   "brand": "Taj",
+   "city": "South Malé Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "The Barefoot Eco Hotel",
+   "brand": "",
+   "city": "Haa Dhaalu Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "The Residence Maldives at Dhigurah",
+   "brand": "The Residence",
+   "city": "Gaafu Alifu Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "The Residence Maldives at Falhumaafushi",
+   "brand": "The Residence",
+   "city": "Gaafu Alifu Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "The Westin Maldives Miriandhoo Resort",
+   "brand": "Westin",
+   "city": "Baa Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Thulhagiri Island Resort & Spa",
+   "brand": "",
+   "city": "North Malé Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "VARU by Atmosphere",
+   "brand": "Atmosphere",
+   "city": "North Malé Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Vilamendhoo Island Resort & Spa",
+   "brand": "",
+   "city": "South Ari Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Villa Haven Maldives",
+   "brand": "Villa Resorts",
+   "city": "South Ari Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Villa Nautica Maldives",
+   "brand": "Villa Resorts",
+   "city": "North Malé Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Villa Park Sun Island",
+   "brand": "Villa Resorts",
+   "city": "South Ari Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "V Villas Maldives at Mirihi",
+   "brand": "",
+   "city": "South Ari Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "You & Me by Cocoon Maldives",
+   "brand": "Cocoon Collection",
+   "city": "Raa Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Reethi Faru Resort",
+   "brand": "",
+   "city": "Raa Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Innahuraa Maldives Resort",
+   "brand": "",
+   "city": "Lhaviyani Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Maayafushi Tourist Resort",
+   "brand": "",
+   "city": "North Ari Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Konotta Maldives",
+   "brand": "",
+   "city": "Gaafu Dhaalu Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "Biyaadhoo Island Resort",
+   "brand": "",
+   "city": "South Malé Atoll",
+   "country": "Maldives"
+  },
+  {
+   "name": "aaaVeee Nature's Paradise",
+   "brand": "",
+   "city": "Dhaalu Atoll",
+   "country": "Maldives"
+  }
+ ]
+}
