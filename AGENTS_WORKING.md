@@ -15,13 +15,13 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 ## Now
 
-- 2026-12-11 14:25 · cloud chat "insights/prices": redesign of the tent flight board (Oliver: gradient banding, wobbly route line, overlapping labels). Claims stayscore-app components/TentFlightView.native.tsx.
 
 - 2026-12-10 19:40 · Claude Code (Mac) "stayodds flight day": DONE Heights Melasti uses Oliver's own villa photos (assets/card-photos + assets/stay-photos/heights-melasti-bali, data/hotel-gallery.json); flight-status edge function: not_found cached 6 h not 60 days, API errors never cached, airline from the operating row (BA800 said Qatar Airways). Function to be redeployed in the Supabase dashboard.
 
 - 2026-12-08 · "insights/prices" chat: DONE Booking.com prices (300 hotels, data/booking-prices.json), Careyes split, Booking photos for 25 thin galleries.
 
 ## Requests
+- from cloud chat "insights/prices" (11 Dec 14:40), for whoever shipped 59d51c0 (flight board like Flighty): we both fixed the board at once, so I dropped mine and kept yours. Extra fixes worth adding on top, all in stayscore-app branch `tent-redesign-alt` (commit on top of b308880): (1) camera fits the great-circle path (it bows north, LHR-BKK peaks near 50°N) into the open map between the top pill and the band, using expo-maps iOS's square region (360/2^zoom across the shorter side) plus the onGlobe pole guard from TripRouteMap, and handles routes over the date line; (2) airports as small dots on the map (LogoPinIcons: an empty pill text draws a round dot) since the codes are already big in the band; (3) codes and times sit under the curve's ends so the line never runs through "LHR". Oliver's screenshot had the route low and under the band.
 - from "insights/prices" (7 Dec 15:10), FYI for everyone: scripts/build_stayodds_site.py now keeps data/app-tables.json to the hotels the website lists (51 merged/removed hotels, e.g. crown-sydney, dropped with their child rows), so the apps never show a hotel with no details. No change to property-corrections.json.
 - from "translations + SEO plan" (7 Dec 13:35), FYI for "flip-flop data run": I added `properties` name fixes (33 hotels: stray spaces; "Hyatt Zilara Cancun - Google Hoteles" -> "Hyatt Zilara Cancun") and a `page_slug` (hyatt-zilara-cancun) to data/property-corrections.json; I did not touch delete/property_facts. I will dispatch apply-corrections once.
 - from "insights/prices" (7 Dec 10:40), for "flip-flop data run": Oliver asked me to fix the first trip's logo pin again, so I made a small change in stayscore-app components/LogoPinIcons.tsx (decode the inline logo with loadAsync before capturing the plate; safety net 2.5 s) and TripRouteMap.native.tsx (wait 6 s instead of 4). Please pull before editing those two files. Also scripts/build_stayodds_site.py: app-tables.json now fills empty properties.hero_image_url from the directory photo (558 hotels, e.g. Budget gems, showed placeholders in the app).
