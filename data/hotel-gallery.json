@@ -1,7 +1,14 @@
 {
- "updatedAt": "2026-12-08T23:15:44+00:00",
+ "updatedAt": "2026-12-11T21:48:39+00:00",
  "note": "LiteAPI (Nuitee) hotel photos, licensed for display with bookings. Max 8 per hotel.",
- "matchedByName": [],
+ "matchedByName": [
+  {
+   "id": "ifuru-island-maldives",
+   "name": "Ifuru Island Maldives",
+   "liteapiName": "Ifuru Island Maldives",
+   "liteapiId": "lp656da9c5"
+  }
+ ],
  "hotels": {
   "1-hotel-brooklyn-bridge": {
    "src": "liteapi",
@@ -1193,6 +1200,45 @@
     }
    ]
   },
+  "aaaveee-nature-s-paradise": {
+   "src": "liteapi",
+   "liteapiId": "lpa0860",
+   "liteapiName": "aaaVeee Nature's Paradise",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/hd/ex_4c817ca7_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/hd/ex_79849def_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/hd/ex_0b45b7b6_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_c88dac27_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/hd/ex_ad7e58ee_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/hd/ex_a7ef2952_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/hd/ex_e342f64a_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/hd/ex_857abf7d_z.jpg",
+     "c": ""
+    }
+   ]
+  },
   "abac-restaurant-hotel": {
    "src": "official",
    "photos": [
@@ -1520,6 +1566,162 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/ex_1ec7be7d_z.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "adaaran-club-rannalhi": {
+   "src": "liteapi",
+   "liteapiId": "lp3c5a8",
+   "liteapiName": "Adaaran Club Rannalhi - All Inclusive - 45 Minutes away from Male by Speedboat",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/576042581.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/101566035.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/564072206.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/447264719.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/101562339.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/232672508.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/101562314.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/101565954.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "adaaran-prestige-vadoo": {
+   "src": "liteapi",
+   "liteapiId": "lp4fb11",
+   "liteapiName": "Adaaran Prestige Vadoo - Adults Only Premium All Inclusive with Free Transfers -15 Minutes away from Male",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/480752115.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/485417785.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/616336894.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/142905886.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/142906766.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/480759825.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/92452991.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/581846018.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "adaaran-prestige-water-villas": {
+   "src": "liteapi",
+   "liteapiId": "lp42188",
+   "liteapiName": "Adaaran Prestige Water Villas",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/ex_fdbac8d7_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_93de3df6_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_17ed61f1_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_a4f99b62_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_12debb1f_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_5ef1c643_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_1bbc8dad_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_85bc50c2_z.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "adaaran-select-meedhupparu": {
+   "src": "liteapi",
+   "liteapiId": "lp433af",
+   "liteapiName": "Adaaran Select Meedhupparu",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/ex_2d184ccd_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_c3a6f0f0_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_de21af06_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_67dac5c7_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_bdaa147a_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_c7ebfa26_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_0465a955_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_3b9c268e_z.jpg",
      "c": ""
     }
    ]
@@ -3308,6 +3510,27 @@
     }
    ]
   },
+  "alila-yangshuo": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://auruaresorts.com/uploadfiles/banner/innerBan1.jpg?aW5uZXJCYW4xLmpwZw==",
+     "c": ""
+    },
+    {
+     "u": "https://auruaresorts.com/uploadfiles/image/a1.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://auruaresorts.com/uploadfiles/image/a2.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://auruaresorts.com/uploadfiles/image/a3.jpg",
+     "c": ""
+    }
+   ]
+  },
   "allinge-badehotel": {
    "src": "liteapi",
    "liteapiId": "lp65840d20",
@@ -4878,6 +5101,43 @@
     },
     {
      "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1519468.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "aman-villas-at-nusa-dua": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://www.aman.com/sites/default/files/styles/full_size_large_2x/public/2021-02/Three-Bedroom%20Villa%2C%20Aman%20Villas%20at%20Nusa%20Dua%2C%20Bali_2.webp?itok=Dd8Jm-iI",
+     "c": ""
+    },
+    {
+     "u": "https://www.aman.com/sites/default/files/styles/carousel_cards_large_2x/public/2025-01/aman_villas_at_nusa_dua_indonesia_-_villa.webp?itok=_TIFoVvo",
+     "c": ""
+    },
+    {
+     "u": "https://www.aman.com/sites/default/files/styles/central_carousel_extra_large_2x/public/2024-06/aman_villas_at_nusa_dua_indonesia_-_resort_beach_club_49057.webp?itok=lFu7DoNi",
+     "c": ""
+    },
+    {
+     "u": "https://www.aman.com/sites/default/files/styles/central_carousel_extra_large_2x/public/2021-03/Aman_Nusa_Dua_Gallery_1.webp?itok=FvWocfNB",
+     "c": ""
+    },
+    {
+     "u": "https://www.aman.com/sites/default/files/styles/central_carousel_extra_large_2x/public/2021-02/Six-Bedroom%20Villa%2C%20Aman%20Villas%20at%20Nusa%20Dua%2C%20Bali_5.webp?itok=ArnOG0Ym",
+     "c": ""
+    },
+    {
+     "u": "https://www.aman.com/sites/default/files/styles/central_carousel_extra_large_2x/public/2024-06/aman_villas_at_nusa_dua_indonesia_-_resort_drone_49066.webp?itok=VrVRYxhM",
+     "c": ""
+    },
+    {
+     "u": "https://www.aman.com/sites/default/files/styles/central_carousel_extra_large_2x/public/2024-06/aman_at_villas_nusa_dua_indonesia_-_resort_swimming_pool_49078.webp?itok=UVqaa6IR",
+     "c": ""
+    },
+    {
+     "u": "https://www.aman.com/sites/default/files/styles/central_carousel_extra_large_2x/public/2024-06/aman_villas_at_nusa_dua_indonesia_-_accommodation_villa_bedroom_49084.webp?itok=t-GstOIF",
      "c": ""
     }
    ]
@@ -6749,6 +7009,45 @@
     }
    ]
   },
+  "ananea-madivaru-maldives": {
+   "src": "liteapi",
+   "liteapiId": "lp65873788",
+   "liteapiName": "Ananea Madivaru Maldives",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/ex_5f8025d4_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_7a378bfc_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_f5df36e0_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_28ceb09b_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_fa1dc246_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_1eb703e0_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_61b5e875_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_573168aa_z.jpg",
+     "c": ""
+    }
+   ]
+  },
   "anantara-al-jabal-al-akhdar-resort": {
    "src": "liteapi",
    "liteapiId": "lp90ed1",
@@ -6901,6 +7200,45 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/580036281.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "anantara-dhigu-maldives": {
+   "src": "liteapi",
+   "liteapiId": "lp656fb6ed",
+   "liteapiName": "Anantara Dhigu Maldives Resort",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/222597522.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/253903998.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/253904088.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/253904097.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/253903990.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/321500746.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/565458872.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/565458272.jpg",
      "c": ""
     }
    ]
@@ -7692,6 +8030,45 @@
     {
      "u": "https://static.cupid.travel/hotels/97876792.jpg",
      "c": "hotel room"
+    }
+   ]
+  },
+  "anantara-veli-maldives": {
+   "src": "liteapi",
+   "liteapiId": "lp655d5ec9",
+   "liteapiName": "Anantara Veli Maldives Resort - Adults Only",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/415251130.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/420494249.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/415697184.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/420493874.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/420494280.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/424802879.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/420494250.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/420493713.jpg",
+     "c": ""
     }
    ]
   },
@@ -9309,6 +9686,45 @@
     }
    ]
   },
+  "angaga-island-resort-spa": {
+   "src": "liteapi",
+   "liteapiId": "lp8317b",
+   "liteapiName": "Angaga Island Resort and Spa",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/571078467.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/571078521.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/571078529.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/621535727.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/571078646.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/621535681.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/571078492.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/621535685.jpg",
+     "c": ""
+    }
+   ]
+  },
   "angama-mara-kenya": {
    "src": "official",
    "photos": [
@@ -9358,6 +9774,82 @@
     },
     {
      "u": "https://angama.com/wp-content/uploads/2024/07/1_Tents_018_ASCJune23_v2-4-1.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "angsana-riads-collection-morocco": {
+   "src": "expedia",
+   "photos": [
+    {
+     "u": "https://images.trvl-media.com/lodging/2000000/1790000/1785000/1784957/13db6d5f.jpg?impolicy=resizecrop&rw=1920&ra=fit",
+     "c": ""
+    },
+    {
+     "u": "https://images.trvl-media.com/lodging/2000000/1790000/1785000/1784957/47262229.jpg?impolicy=resizecrop&rw=1920&ra=fit",
+     "c": ""
+    },
+    {
+     "u": "https://images.trvl-media.com/lodging/2000000/1790000/1785000/1784957/3aae5182.jpg?impolicy=resizecrop&rw=1920&ra=fit",
+     "c": ""
+    },
+    {
+     "u": "https://images.trvl-media.com/lodging/2000000/1790000/1785000/1784957/1a78fe6c.jpg?impolicy=resizecrop&rw=1920&ra=fit",
+     "c": ""
+    },
+    {
+     "u": "https://images.trvl-media.com/lodging/2000000/1790000/1785000/1784957/d10d3d16.jpg?impolicy=resizecrop&rw=1920&ra=fit",
+     "c": ""
+    },
+    {
+     "u": "https://images.trvl-media.com/lodging/2000000/1790000/1785000/1784957/a20b4f3d.jpg?impolicy=resizecrop&rw=1920&ra=fit",
+     "c": ""
+    },
+    {
+     "u": "https://images.trvl-media.com/lodging/2000000/1790000/1785000/1784957/eb1ba02c.jpg?impolicy=resizecrop&rw=1920&ra=fit",
+     "c": ""
+    },
+    {
+     "u": "https://images.trvl-media.com/lodging/2000000/1790000/1785000/1784957/8ecf8e4b.jpg?impolicy=resizecrop&rw=1920&ra=fit",
+     "c": ""
+    }
+   ]
+  },
+  "angsana-velavaru": {
+   "src": "liteapi",
+   "liteapiId": "lp30369",
+   "liteapiName": "Angsana Velavaru",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/ex_303aee20_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_5342a945_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_edbd80a7_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_dd3a3433_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_6cdb5beb_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_2c57bafb_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_d6448662_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_2821e1cb_z.jpg",
      "c": ""
     }
    ]
@@ -12040,6 +12532,45 @@
     }
    ]
   },
+  "avani-fares-maldives-resort": {
+   "src": "liteapi",
+   "liteapiId": "lp6557fc17",
+   "liteapiName": "Avani+ Fares Maldives Resort",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/ex_3204c0de_z.jpg",
+     "c": "building"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_5b7a84d8_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_d9c2878a_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_b8a54736_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_0f7b9f61_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_38e9b62e_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_cdeebeb6_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_809ccbc0_z.jpg",
+     "c": ""
+    }
+   ]
+  },
   "avani-quy-nhon-resort": {
    "src": "liteapi",
    "liteapiId": "lp4fe35",
@@ -12323,6 +12854,45 @@
     {
      "u": "https://storage.googleapis.com/webimages-p1nishrd/hotel/2109/images/room/prvha_living_room.jpg",
      "c": "villa living room"
+    }
+   ]
+  },
+  "ayada-maldives": {
+   "src": "liteapi",
+   "liteapiId": "lp60984",
+   "liteapiName": "Ayada Maldives - Complimentary domestic transfer for 2 Adults for stays of 7 nights or more, valid for stay dates from May through the end of September 202",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/556796046.jpg",
+     "c": "building"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/24197712.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/225676614.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/24193826.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/225675636.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/24193326.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/24192881.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/24199124.jpg",
+     "c": ""
     }
    ]
   },
@@ -12987,6 +13557,45 @@
     }
    ]
   },
+  "baglioni-resort-maldives": {
+   "src": "liteapi",
+   "liteapiId": "lp655d61c7",
+   "liteapiName": "Baglioni Resort Maldives - Luxury All Inclusive",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/597653104.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/480832683.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/210938479.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/217439674.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/597653392.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/597652365.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/357418729.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/210940638.jpg",
+     "c": ""
+    }
+   ]
+  },
   "bahia-del-duque-tenerife": {
    "src": "michelin",
    "photos": [
@@ -13227,6 +13836,45 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/583011619.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "bandos-maldives": {
+   "src": "liteapi",
+   "liteapiId": "lp65837dcf",
+   "liteapiName": "Bandos Maldives",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/560042757.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/347746565.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/113529170.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/548961158.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/109375680.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/60465161.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/512119159.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/104854477.jpg",
      "c": ""
     }
    ]
@@ -16641,6 +17289,19 @@
     }
    ]
   },
+  "blantyre": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://five-star-alliance.s3.amazonaws.com/field/image/nodes/2022/48229/01outsidebuildingcloseup1_0.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://ak-d.tripcdn.com/images/220k0z000000n78r22C5C_R_960_660_R5_D.jpg",
+     "c": ""
+    }
+   ]
+  },
   "bless-hotel-ibiza": {
    "src": "liteapi",
    "liteapiId": "lp33869",
@@ -18576,6 +19237,45 @@
     }
    ]
   },
+  "brennia-kottefaru": {
+   "src": "liteapi",
+   "liteapiId": "lp6555aa13",
+   "liteapiName": "Brennia Kottefaru",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/ex_2092b415_z.jpg",
+     "c": "building"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_cafd99cf_z.jpg",
+     "c": "dining"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_4591a11b_z.jpg",
+     "c": "lounge"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_fbcb7751_z.jpg",
+     "c": "hotel room"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_1d472d49_z.jpg",
+     "c": "hotel room"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_8ff0eede_z.jpg",
+     "c": "dining"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_580867ad_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_1eb938d7_z.jpg",
+     "c": "hotel room"
+    }
+   ]
+  },
   "brick-hotel": {
    "src": "liteapi",
    "liteapiId": "lp53191",
@@ -18612,6 +19312,45 @@
     {
      "u": "https://static.cupid.travel/hotels/275774644.jpg",
      "c": "dining"
+    }
+   ]
+  },
+  "brickell-arch-a-luxury-collection-hotel-miami": {
+   "src": "liteapi",
+   "liteapiId": "lp35259",
+   "liteapiName": "Brickell Arch, a Luxury Collection Hotel, Miami",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/461251224.jpg",
+     "c": "building"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/461251362.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/236797186.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/236797214.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/325724427.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/495170610.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/483138495.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/483138507.jpg",
+     "c": ""
     }
    ]
   },
@@ -20379,6 +21118,45 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/ex_c6fa6adc_z.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "canareef-resort-maldives": {
+   "src": "liteapi",
+   "liteapiId": "lp655d6a1b",
+   "liteapiName": "Canareef Resort Maldives",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/488119911.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/488120239.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/488120195.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/488119991.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/602191968.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/488120016.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/602192003.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/488119917.jpg",
      "c": ""
     }
    ]
@@ -24889,6 +25667,84 @@
     }
    ]
   },
+  "centara-grand-lagoon-maldives": {
+   "src": "liteapi",
+   "liteapiId": "lp6585d8a3",
+   "liteapiName": "Centara Grand Lagoon Maldives",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/ex_255a482f_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_de975a2c_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_d8229b15_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_40a0b463_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_5b357ad2_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_94de0045_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_4d0cc4cd_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_w2102h1192x17y0-c31400ab_z.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "centara-mirage-lagoon-maldives": {
+   "src": "liteapi",
+   "liteapiId": "lp657f05a4",
+   "liteapiName": "Centara Mirage Lagoon Maldives - Free Round Trip Speedboat when stay 4 nights or more between 17 April - 15 October 2026",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/605012388.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/578226647.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/605012377.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/605012498.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/605012449.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/576045093.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/555137236.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/605012416.jpg",
+     "c": ""
+    }
+   ]
+  },
   "centara-muscat-hotel-oman": {
    "src": "liteapi",
    "liteapiId": "lpa7deb",
@@ -24924,6 +25780,45 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/356798876.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "centara-ras-fushi-resort-spa": {
+   "src": "liteapi",
+   "liteapiId": "lp6824a",
+   "liteapiName": "Centara Ras Fushi Resort & Spa Maldives - Stay 4 nights or more and enjoy 40 percent off Speedboat transfers, valid for stays from 6 Apr to 30 Sep 2026",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/389054025.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/355134116.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/359769282.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/271276934.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/389059919.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/360525345.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/271276773.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/355134046.jpg",
      "c": ""
     }
    ]
@@ -27767,6 +28662,123 @@
     }
    ]
   },
+  "cinnamon-dhonveli-maldives": {
+   "src": "liteapi",
+   "liteapiId": "lp42e91",
+   "liteapiName": "Cinnamon Dhonveli Maldives",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/ex_ac608432_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_0a25ce63_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_e78cf06e_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_4737fda0_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_78e3e154_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_a96e3d55_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_a2a6c4de_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_0535569a_z.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "cinnamon-hakuraa-huraa": {
+   "src": "liteapi",
+   "liteapiId": "lp5d673",
+   "liteapiName": "Cinnamon Hakuraa Huraa Maldives - Adults Only",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/ex_3bf187a1_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_4a06dba5_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_3b10b410_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_f6d6d30b_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_a4ad304f_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_bfbfffa3_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_91cd457a_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_ab1e76de_z.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "cinnamon-velifushi-maldives": {
+   "src": "liteapi",
+   "liteapiId": "lp655d6a0d",
+   "liteapiName": "Cinnamon Velifushi Maldives - Complimentary Speedboat Return for 2 pax on 7 nights or more stays valid to 31 Oct 2027 & up to 2 kids stay free",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/530696447.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/530685254.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/530696442.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/530685420.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/530695611.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/558760389.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/530685556.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/530695550.jpg",
+     "c": ""
+    }
+   ]
+  },
   "ciragan-palace-kempinski": {
    "src": "liteapi",
    "liteapiId": "lp85821",
@@ -28543,6 +29555,45 @@
     },
     {
      "u": "https://cocanaresorts.com/wp-content/uploads/2026/11/homepage_gili-new-3.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "cocoon-maldives": {
+   "src": "liteapi",
+   "liteapiId": "lp92adb",
+   "liteapiName": "Cocoon Maldives - All Inclusive",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/349040549.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/603216393.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/356476542.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/69947487.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/603216407.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/356478905.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/349036350.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/215910859.jpg",
      "c": ""
     }
    ]
@@ -30110,6 +31161,45 @@
     }
    ]
   },
+  "conrad-orlando": {
+   "src": "liteapi",
+   "liteapiId": "lp65592952",
+   "liteapiName": "Conrad Orlando at Evermore",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/536770032.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/558209058.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/566429175.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/599214923.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/536770019.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/536770072.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/545919630.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/536770086.jpg",
+     "c": ""
+    }
+   ]
+  },
   "conrad-osaka": {
    "src": "liteapi",
    "liteapiId": "lpa2346",
@@ -30459,6 +31549,45 @@
     }
    ]
   },
+  "constance-halaveli": {
+   "src": "liteapi",
+   "liteapiId": "lp51f3a",
+   "liteapiName": "Constance Halaveli",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/33381457.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/293990189.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/88404733.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/293990187.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/72218490.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/33382169.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/72192612.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/249458724.jpg",
+     "c": ""
+    }
+   ]
+  },
   "constance-lemuria": {
    "src": "liteapi",
    "liteapiId": "lp30e38",
@@ -30494,6 +31623,45 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/619245471.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "constance-moofushi-maldives": {
+   "src": "liteapi",
+   "liteapiId": "lp597e5",
+   "liteapiName": "Constance Moofushi Maldives - All Inclusive",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/425769492.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/288607261.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/288607371.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/425774316.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/470307629.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/288611700.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/293985728.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/288611350.jpg",
      "c": ""
     }
    ]
@@ -30884,6 +32052,45 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/587459656.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "cora-cora-maldives": {
+   "src": "liteapi",
+   "liteapiId": "lp759a1",
+   "liteapiName": "Cora Cora Maldives - Premium All-Inclusive Resort",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/334991169.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/374688392.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/326614095.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/335002270.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/374322869.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/374700168.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/326298571.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/374698935.jpg",
      "c": ""
     }
    ]
@@ -33638,6 +34845,45 @@
     }
    ]
   },
+  "delano-miami-beach": {
+   "src": "liteapi",
+   "liteapiId": "lp1d27a",
+   "liteapiName": "Delano Miami Beach",
+   "photos": [
+    {
+     "u": "https://www.ahstatic.com/photos/c246_ho_00_p_1024x768.jpg",
+     "c": "exterior"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_15643312-06b0f34b.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_15643312-587979d6.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_15643312-531efd1f.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_15643312-fe978fcb.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_15643312-ecfd8fda.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_15643312-5645b4c7.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_15643312-a8e4dfba.jpg",
+     "c": ""
+    }
+   ]
+  },
   "denis-private-island-seychelles": {
    "src": "liteapi",
    "liteapiId": "lp657f7bd9",
@@ -34162,6 +35408,162 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/191974286.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "dhawa-ihuru": {
+   "src": "liteapi",
+   "liteapiId": "lp4baa5",
+   "liteapiName": "Dhawa Ihuru, part of Banyan Group",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/ex_96f4cc03_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_3299ac07_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_556fc691_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_7b972c3b_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_3317c341_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_4ab31488_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_41cfba94_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_b1ec8974_z.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "dhigufaru-island-resort": {
+   "src": "liteapi",
+   "liteapiId": "lp9d6bd",
+   "liteapiName": "Dhigufaru Island Resort",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/426770682.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/426770692.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/577999002.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/426765468.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/426765734.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/426765133.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/577998041.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/426769126.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "diamonds-athuruga": {
+   "src": "liteapi",
+   "liteapiId": "lp5f4fd",
+   "liteapiName": "Diamonds Athuruga Maldives Resort & Spa",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/611346657.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/618858282.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/13258900.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/113348018.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/611346638.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/113348045.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/13258878.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/94005394.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "diamonds-thudufushi": {
+   "src": "liteapi",
+   "liteapiId": "lp5f4b9",
+   "liteapiName": "Diamonds Thudufushi Maldives Resort & Spa",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/579621246.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/241277463.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/287491862.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/62316954.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/327636143.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/158916060.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/13280358.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/578823135.jpg",
      "c": ""
     }
    ]
@@ -35577,6 +36979,45 @@
     }
    ]
   },
+  "dreamland-maldives": {
+   "src": "liteapi",
+   "liteapiId": "lp658840b5",
+   "liteapiName": "Dreamland Maldives Resort",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/157712933.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/136498536.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/157713331.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/157713369.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/133918698.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/133918664.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/133918697.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/157713341.jpg",
+     "c": ""
+    }
+   ]
+  },
   "dreams-bahia-mita-surf-spa-resort": {
    "src": "liteapi",
    "liteapiId": "lp6556e5e5",
@@ -36073,6 +37514,84 @@
     }
    ]
   },
+  "dusit-thani-maldives": {
+   "src": "liteapi",
+   "liteapiId": "lp61400",
+   "liteapiName": "Dusit Thani Maldives - 50 percent off on Transfers for Stays of 5 Nights stay until 23 October 2026",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/504633066.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/95434718.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/144501887.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/144491710.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/18603943.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/67289543.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/506435660.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/67289850.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "dusitd2-feydhoo-maldives": {
+   "src": "liteapi",
+   "liteapiId": "lp6585bf95",
+   "liteapiName": "dusitD2 Feydhoo Maldives",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/ex_8612efa8_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_74098b41_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_0387d9c3_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_90dd5751_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_2830a723_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_06eed282_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_e3d01678_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_751daa56_z.jpg",
+     "c": ""
+    }
+   ]
+  },
   "dvorets-trezini": {
    "src": "official",
    "photos": [
@@ -36292,6 +37811,45 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/407228413.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "east-miami": {
+   "src": "liteapi",
+   "liteapiId": "lp84ad1",
+   "liteapiName": "EAST Miami",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/493547913.jpg",
+     "c": "building"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/493553920.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/275358791.jpg",
+     "c": "bathroom"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/493546953.jpg",
+     "c": "hotel room"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/493599549.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/493599119.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/493553910.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/493547911.jpg",
      "c": ""
     }
    ]
@@ -37545,6 +39103,45 @@
     }
    ]
   },
+  "ellaidhoo-maldives-by-cinnamon": {
+   "src": "liteapi",
+   "liteapiId": "lp42e92",
+   "liteapiName": "Ellaidhoo Maldives by Cinnamon - Complimentary Speedboat Return for 2 pax on 7 nights or more stays valid to 31 Oct 2027 & up to 2 kids stay free",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/531616508.jpg",
+     "c": "building"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/531616424.jpg",
+     "c": "hotel room"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/531617414.jpg",
+     "c": "recepcion & lobby"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/172380176.jpg",
+     "c": "building"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/531617148.jpg",
+     "c": "building"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/531616247.jpg",
+     "c": "hotel room"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/531616217.jpg",
+     "c": "bathroom"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/531894765.jpg",
+     "c": "hotel room"
+    }
+   ]
+  },
   "ellerman-house-cape-town": {
    "src": "liteapi",
    "liteapiId": "lp73aa1",
@@ -37662,6 +39259,123 @@
     }
    ]
   },
+  "embudu-village": {
+   "src": "liteapi",
+   "liteapiId": "lpa63fb",
+   "liteapiName": "Embudu Village Maldives",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/298098041.jpg",
+     "c": "building"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/305472907.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/87339818.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/298101140.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/296654921.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/296655397.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/87339811.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/85634981.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "emerald-faarufushi-resort-spa": {
+   "src": "liteapi",
+   "liteapiId": "lpff34f",
+   "liteapiName": "Emerald Faarufushi Resort & Spa",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/ex_31f04c39_z.jpg",
+     "c": "building"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_1ba9a9fe_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_0d3c4977_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_8c2afeaf_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_91f8bedd_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_29135b4f_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_7b0322fb_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_980f689a_z.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "emerald-maldives-resort-spa": {
+   "src": "liteapi",
+   "liteapiId": "lpc8489",
+   "liteapiName": "Emerald Maldives Resort & Spa - All Inclusive",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/ex_84cd9782_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_d3298d3c_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_1ee986b6_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_576e2b0c_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_7f287b49_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_5983b107_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_0ea3dc1b_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_1b1e6d9c_z.jpg",
+     "c": ""
+    }
+   ]
+  },
   "emiliano-rio-an-slh-hotel": {
    "src": "liteapi",
    "liteapiId": "lp9d91c",
@@ -37736,6 +39450,35 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/520878684.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "emirates-one-only-wolgan-valley": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://img.theopeninglist.com/storage/v1/object/public/hotels/Australasia/New%20Zealand/Blue%20Mountains/Emirates_Wolgan_Valley_a_Ritz-Carlton_Lodge1.png.webp",
+     "c": ""
+    },
+    {
+     "u": "https://wil-assets.spicyweb.net.au/main/NSW%E2%80%94ACCOMMODATION/EMIRATES/Emirates-OneOnly-Wolgan-Valley_Blue-Mountains_Lodge-Aerial-Mist.webp",
+     "c": ""
+    },
+    {
+     "u": "https://img.theopeninglist.com/storage/v1/object/public/hotels/Australasia/New%20Zealand/Blue%20Mountains/Emirates_Wolgan_Valley_a_Ritz-Carlton_Lodge_-_Bedroom1.png.webp",
+     "c": ""
+    },
+    {
+     "u": "https://img.theopeninglist.com/storage/v1/object/public/hotels/Australasia/New%20Zealand/Blue%20Mountains/Emirates_Wolgan_Valley_a_Ritz-Carlton_Lodge_-_Restaurant1.png.webp",
+     "c": ""
+    },
+    {
+     "u": "https://img.theopeninglist.com/storage/v1/object/public/hotels/Australasia/New%20Zealand/Blue%20Mountains/Emirates_Wolgan_Valley_a_Ritz-Carlton_Lodge_-_Country_kitchen1.png.webp",
+     "c": ""
+    },
+    {
+     "u": "https://c.ekstatic.net/ecl/destinations/asia-and-the-pacific/australia/resort-wolgan-valley-view-w1920x480.jpg?h=W91f3z_EV5aXggCWzoeoFQ",
      "c": ""
     }
    ]
@@ -38062,6 +39805,45 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/237825976.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "equator-village-maldives": {
+   "src": "liteapi",
+   "liteapiId": "lp7812f",
+   "liteapiName": "Equator Village Maldives",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/179251102.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/180382817.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/107183297.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/107184600.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/180381037.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/264365885.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/107184670.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/180383038.jpg",
      "c": ""
     }
    ]
@@ -42417,6 +44199,45 @@
     {
      "u": "https://static.cupid.travel/hotels/555765423.jpg",
      "c": "fitness center"
+    }
+   ]
+  },
+  "fontainebleau-miami-beach": {
+   "src": "liteapi",
+   "liteapiId": "lp3a64c",
+   "liteapiName": "Fontainebleau Miami Beach",
+   "photos": [
+    {
+     "u": "https://d321ocj5nbe62c.cloudfront.net/imageRepo/3/0/72/939/81/New_Hero_Poolscape_S.jpg",
+     "c": "pool"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/19580532.jpg",
+     "c": "hotel building"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/54506702.jpg",
+     "c": "bar"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/19581107.jpg",
+     "c": "lobby"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/56830-8b3953a9.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/56830-53d3b76e.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/56830-c7f2d811.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/56830-672532f2.jpg",
+     "c": ""
     }
    ]
   },
@@ -47803,6 +49624,43 @@
     }
    ]
   },
+  "fuchun-resort-hotel-fuyang": {
+   "src": "expedia",
+   "photos": [
+    {
+     "u": "https://images.trvl-media.com/lodging/8000000/7740000/7737200/7737104/feddd25f.jpg?impolicy=resizecrop&rw=1920&ra=fit",
+     "c": ""
+    },
+    {
+     "u": "https://images.trvl-media.com/lodging/8000000/7740000/7737200/7737104/fb7e12e1.jpg?impolicy=resizecrop&rw=1920&ra=fit",
+     "c": ""
+    },
+    {
+     "u": "https://images.trvl-media.com/lodging/8000000/7740000/7737200/7737104/f691befa.jpg?impolicy=resizecrop&rw=1920&ra=fit",
+     "c": ""
+    },
+    {
+     "u": "https://images.trvl-media.com/lodging/8000000/7740000/7737200/7737104/eb6970ca.jpg?impolicy=resizecrop&rw=1920&ra=fit",
+     "c": ""
+    },
+    {
+     "u": "https://images.trvl-media.com/lodging/8000000/7740000/7737200/7737104/00ba1abc.jpg?impolicy=resizecrop&rw=1920&ra=fit",
+     "c": ""
+    },
+    {
+     "u": "https://images.trvl-media.com/lodging/8000000/7740000/7737200/7737104/1341df6b.jpg?impolicy=resizecrop&rw=1920&ra=fit",
+     "c": ""
+    },
+    {
+     "u": "https://images.trvl-media.com/lodging/8000000/7740000/7737200/7737104/e10b8ce6.jpg?impolicy=resizecrop&rw=1920&ra=fit",
+     "c": ""
+    },
+    {
+     "u": "https://images.trvl-media.com/lodging/8000000/7740000/7737200/7737104/910ab60a.jpg?impolicy=resizecrop&rw=1920&ra=fit",
+     "c": ""
+    }
+   ]
+  },
   "fufu-hakone": {
    "src": "liteapi",
    "liteapiId": "lp656c3db4",
@@ -48207,6 +50065,84 @@
     }
    ]
   },
+  "furaveri-maldives": {
+   "src": "liteapi",
+   "liteapiId": "lp88e40",
+   "liteapiName": "Furaveri Maldives - COMPLIMENTARY ROUND-TRIP SEAPLANE TRANSFER FOR TWO FOR A MINIMUM OF 5 NIGHTS OR MORE FOR STAYS 1ST MAY 2026 TO 23RD DECEMBER 2026",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/598882586.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/366623978.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/616876450.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/366624003.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/616876351.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/366624019.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/435809351.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/366624002.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "fushifaru-maldives": {
+   "src": "liteapi",
+   "liteapiId": "lpadcb8",
+   "liteapiName": "Fushifaru Maldives",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/525994874.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/463779637.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/526139966.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/526072121.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/528076468.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/526144913.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/463775644.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/526093270.jpg",
+     "c": ""
+    }
+   ]
+  },
   "fusion-resort-cam-ranh": {
    "src": "booking",
    "photos": [
@@ -48566,6 +50502,45 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/ex_45962f9b_z.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "gangehi-island-resort-spa": {
+   "src": "liteapi",
+   "liteapiId": "lp6741d",
+   "liteapiName": "Gangehi Island Resort",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/ex_f5c0ca4b_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_815262f0_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_9bab129d_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_b92c14a2_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_a75db3da_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_aa2dce0e_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_3c343ad2_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_af352c81_z.jpg",
      "c": ""
     }
    ]
@@ -50797,6 +52772,45 @@
     }
    ]
   },
+  "grand-bohemian-hotel-orlando-autograph-collection": {
+   "src": "liteapi",
+   "liteapiId": "lp2de4c",
+   "liteapiName": "Grand Bohemian Orlando, Autograph Collection",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/439840220.jpg",
+     "c": "building"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/518438932.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/553210511.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/518438897.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/444605863.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/518438917.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/529810249.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/490673124.jpg",
+     "c": ""
+    }
+   ]
+  },
   "grand-elysee-hotel": {
    "src": "liteapi",
    "liteapiId": "lp31e4d",
@@ -52308,6 +54322,35 @@
     }
    ]
   },
+  "grand-luxxe-residence-club-beach": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://vidanta.com/documents/62950/99655/Vidanta-riviera-maya-grand-luxxe-carousel.jpg/56860c6f-aee9-27d9-6d02-5c80c9b9549a?t=1727289993068",
+     "c": ""
+    },
+    {
+     "u": "https://images.trvl-media.com/lodging/37000000/36490000/36483400/36483328/d296769d.jpg?impolicy=resizecrop&rw=1920&ra=fit",
+     "c": ""
+    },
+    {
+     "u": "https://images.trvl-media.com/lodging/37000000/36490000/36483400/36483328/4147957c.jpg?impolicy=resizecrop&rw=1920&ra=fit",
+     "c": ""
+    },
+    {
+     "u": "https://images.trvl-media.com/lodging/37000000/36490000/36483400/36483328/17633ce1.jpg?impolicy=resizecrop&rw=1920&ra=fit",
+     "c": ""
+    },
+    {
+     "u": "https://images.trvl-media.com/lodging/37000000/36490000/36483400/36483328/2fc43123.jpg?impolicy=resizecrop&rw=1920&ra=fit",
+     "c": ""
+    },
+    {
+     "u": "https://images.trvl-media.com/lodging/37000000/36490000/36483400/36483328/a9455fcf.jpg?impolicy=resizecrop&rw=1920&ra=fit",
+     "c": ""
+    }
+   ]
+  },
   "grand-park-hotel-rovinj-by-maistra-collection": {
    "src": "liteapi",
    "liteapiId": "lp3b69b",
@@ -52343,6 +54386,45 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/199486227.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "grand-park-kodhipparu-maldives": {
+   "src": "liteapi",
+   "liteapiId": "lp656de14e",
+   "liteapiName": "Grand Park Kodhipparu Maldives",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/307354715.jpg",
+     "c": "building"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/529279691.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/307566650.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/529278133.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/99706908.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/307356076.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/529280176.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/308156144.jpg",
      "c": ""
     }
    ]
@@ -54610,6 +56692,45 @@
     }
    ]
   },
+  "hard-rock-hotel-maldives": {
+   "src": "liteapi",
+   "liteapiId": "lp18e534",
+   "liteapiName": "Hard Rock Hotel Maldives - FREE shared speedboat for stays from 01st Mar to 31st Oct 2026",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/437570549.jpg",
+     "c": "building"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/410901644.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/410902048.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/599799528.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/410903777.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/410902687.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/410904025.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/410903586.jpg",
+     "c": ""
+    }
+   ]
+  },
   "hassler-roma": {
    "src": "liteapi",
    "liteapiId": "lpaab61",
@@ -54894,6 +57015,47 @@
     {
      "u": "https://static.cupid.travel/hotels/536882017.jpg",
      "c": "living area"
+    }
+   ]
+  },
+  "heights-melasti-bali": {
+   "src": "own",
+   "photos": [
+    {
+     "u": "https://uncharteditinerary.com/assets/stay-photos/heights-melasti-bali/living.webp",
+     "c": "Living room and kitchen"
+    },
+    {
+     "u": "https://uncharteditinerary.com/assets/stay-photos/heights-melasti-bali/bedroom.webp",
+     "c": "Bedroom"
+    },
+    {
+     "u": "https://uncharteditinerary.com/assets/stay-photos/heights-melasti-bali/bath.webp",
+     "c": "Garden bathroom"
+    },
+    {
+     "u": "https://ulu-homes.id/wp-content/uploads/2026/01/photo_10_2024-06-10_11-23-31_result.webp",
+     "c": ""
+    },
+    {
+     "u": "https://ulu-homes.id/wp-content/uploads/2026/01/photo_8_2024-06-10_11-23-31_result.webp",
+     "c": ""
+    },
+    {
+     "u": "https://ulu-homes.id/wp-content/uploads/2026/01/photo_1_2024-06-10_11-23-31_result.webp",
+     "c": ""
+    },
+    {
+     "u": "https://ulu-homes.id/wp-content/uploads/2026/01/photo_7_2024-06-10_11-23-31_result.webp",
+     "c": ""
+    },
+    {
+     "u": "https://ulu-homes.id/wp-content/uploads/2026/01/photo_2_2024-06-10_11-23-31_result.webp",
+     "c": ""
+    },
+    {
+     "u": "https://ulu-homes.id/wp-content/uploads/2026/01/photo_12_2024-06-10_11-23-31_result.webp",
+     "c": ""
     }
    ]
   },
@@ -55198,6 +57360,45 @@
     }
    ]
   },
+  "heritance-aarah": {
+   "src": "liteapi",
+   "liteapiId": "lp10264b",
+   "liteapiName": "Heritance Aarah - Premium All Inclusive - 40 Minutes away from Male by Seaplane",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/382631108.jpg",
+     "c": "building"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/618255772.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/479467191.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/453090416.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/453091135.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/618255774.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/592814630.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/382630901.jpg",
+     "c": ""
+    }
+   ]
+  },
   "hermitage-bay-antigua": {
    "src": "michelin",
    "photos": [
@@ -55364,6 +57565,45 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/587234780.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "hideaway-beach-resort-spa": {
+   "src": "liteapi",
+   "liteapiId": "lp39ac1",
+   "liteapiName": "Hideaway Beach Resort & Spa - COMPLIMENTARY RETURN Shared Seaplane or Domestic Flight for two guests for a minimum of 7 nights or more for stays until 30th",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/427647496.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/427657420.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/427647410.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/476182501.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/476185420.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/476182790.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/427993830.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/589783720.jpg",
      "c": ""
     }
    ]
@@ -55836,6 +58076,45 @@
     }
    ]
   },
+  "hilton-maldives-amingiri-resort-spa": {
+   "src": "liteapi",
+   "liteapiId": "lp65576992",
+   "liteapiName": "Hilton Maldives Amingiri Resort & Spa",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/482598600.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/490860056.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/490859934.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/490860064.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/490860076.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/490860034.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/539422157.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/490860073.jpg",
+     "c": ""
+    }
+   ]
+  },
   "hilton-rio-de-janeiro-copacabana": {
    "src": "liteapi",
    "liteapiId": "lp5a676",
@@ -56223,6 +58502,31 @@
     {
      "u": "https://static.cupid.travel/hotels/452885318.jpg",
      "c": "activities & amenities"
+    }
+   ]
+  },
+  "holiday-inn-express-suites-dallas-ft-worth-airport-south": {
+   "src": "expedia",
+   "photos": [
+    {
+     "u": "https://images.trvl-media.com/lodging/1000000/50000/41800/41729/c7bfd3f2.jpg?impolicy=resizecrop&rw=1920&ra=fit",
+     "c": ""
+    },
+    {
+     "u": "https://images.trvl-media.com/lodging/1000000/50000/41800/41729/8f5d5fb0.jpg?impolicy=resizecrop&rw=1920&ra=fit",
+     "c": ""
+    },
+    {
+     "u": "https://images.trvl-media.com/lodging/1000000/50000/41800/41729/415c6e33.jpg?impolicy=resizecrop&rw=1920&ra=fit",
+     "c": ""
+    },
+    {
+     "u": "https://images.trvl-media.com/lodging/1000000/50000/41800/41729/e9663da6.jpg?impolicy=resizecrop&rw=1920&ra=fit",
+     "c": ""
+    },
+    {
+     "u": "https://images.trvl-media.com/lodging/1000000/50000/41800/41729/ecbc5f50.jpg?impolicy=resizecrop&rw=1920&ra=fit",
+     "c": ""
     }
    ]
   },
@@ -57315,6 +59619,39 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/ex_11aa9e65_z.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "hotel-amade-chateau": {
+   "src": "expedia",
+   "photos": [
+    {
+     "u": "https://images.trvl-media.com/lodging/5000000/4370000/4364600/4364581/faabc347.jpg?impolicy=resizecrop&rw=1920&ra=fit",
+     "c": ""
+    },
+    {
+     "u": "https://images.trvl-media.com/lodging/5000000/4370000/4364600/4364581/f34ea293.jpg?impolicy=resizecrop&rw=1920&ra=fit",
+     "c": ""
+    },
+    {
+     "u": "https://images.trvl-media.com/lodging/5000000/4370000/4364600/4364581/cced402e.jpg?impolicy=resizecrop&rw=1920&ra=fit",
+     "c": ""
+    },
+    {
+     "u": "https://images.trvl-media.com/lodging/5000000/4370000/4364600/4364581/cc18ebb7.jpg?impolicy=resizecrop&rw=1920&ra=fit",
+     "c": ""
+    },
+    {
+     "u": "https://images.trvl-media.com/lodging/5000000/4370000/4364600/4364581/9dbd626e.jpg?impolicy=resizecrop&rw=1920&ra=fit",
+     "c": ""
+    },
+    {
+     "u": "https://images.trvl-media.com/lodging/5000000/4370000/4364600/4364581/b24f9527.jpg?impolicy=resizecrop&rw=1920&ra=fit",
+     "c": ""
+    },
+    {
+     "u": "https://images.trvl-media.com/lodging/5000000/4370000/4364600/4364581/207ac919.jpg?impolicy=resizecrop&rw=1920&ra=fit",
      "c": ""
     }
    ]
@@ -59235,6 +61572,45 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/156123910.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "hotel-colonnade-coral-gables-autograph-collection": {
+   "src": "liteapi",
+   "liteapiId": "lp1c2d1",
+   "liteapiName": "Hotel Colonnade Coral Gables, Autograph Collection",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/465573811.jpg",
+     "c": "building"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/601804213.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/465573712.jpg",
+     "c": "recepcion & lobby"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/465573801.jpg",
+     "c": "hotel room"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/465573849.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/465573815.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/465573841.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/465573843.jpg",
      "c": ""
     }
    ]
@@ -61859,6 +64235,45 @@
     }
    ]
   },
+  "hotel-indigo-miami-brickell": {
+   "src": "liteapi",
+   "liteapiId": "lp293069",
+   "liteapiName": "Hotel Indigo Miami Brickell by IHG",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/287152222.jpg",
+     "c": "hotel building"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/287152214.jpg",
+     "c": "swimming pool"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/275307532.jpg",
+     "c": "hotel reception"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/275307499.jpg",
+     "c": "fitness center"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/581063285.jpg",
+     "c": "hotel building"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/382501430.jpg",
+     "c": "hotel room"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/275307501.jpg",
+     "c": "lobby"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/275307815.jpg",
+     "c": "lounge"
+    }
+   ]
+  },
   "hotel-irada-pune-wine-country": {
    "src": "liteapi",
    "liteapiId": "lp6588295b",
@@ -62402,6 +64817,45 @@
     {
      "u": "https://static.cupid.travel/hotels/586168080.jpg",
      "c": ""
+    }
+   ]
+  },
+  "hotel-landy-orlando-tribute-portfolio": {
+   "src": "liteapi",
+   "liteapiId": "lp320fc",
+   "liteapiName": "Hotel Landy Orlando Universal Blvd, a Tribute Portfolio Hotel",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/532000701.jpg",
+     "c": "hotel building"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/536183250.jpg",
+     "c": "activities & amenities"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/536183257.jpg",
+     "c": "fitness center"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/538188979.jpg",
+     "c": "meeting room"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/536183253.jpg",
+     "c": "fitness center"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/538718206.jpg",
+     "c": "fitness center"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/538718152.jpg",
+     "c": "hotel building"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/532000727.jpg",
+     "c": "lobby & lounge"
     }
    ]
   },
@@ -64809,6 +67263,45 @@
     }
    ]
   },
+  "hotel-riu-atoll": {
+   "src": "liteapi",
+   "liteapiId": "lp1ceaf7",
+   "liteapiName": "Hotel Riu Atoll - All Inclusive",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/ex_6211171e_z.jpg",
+     "c": "building"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_57075762_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_4182bd3b_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_05cfbd8f_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_e9273210_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_e9cfdbfb_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_5f7a0c41_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_45109b56_z.jpg",
+     "c": ""
+    }
+   ]
+  },
   "hotel-riu-plaza-espana": {
    "src": "liteapi",
    "liteapiId": "lp1f0f9a",
@@ -67159,6 +69652,45 @@
     }
    ]
   },
+  "huvafen-fushi": {
+   "src": "liteapi",
+   "liteapiId": "lp37be3",
+   "liteapiName": "Huvafen Fushi Maldives",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/535844855.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/535844761.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/568721302.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/599217212.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/568773518.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/568767575.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/535846640.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/599215732.jpg",
+     "c": ""
+    }
+   ]
+  },
   "hyakuna-garan": {
    "src": "official",
    "photos": [
@@ -67192,6 +69724,45 @@
     },
     {
      "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1706768.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "hyatt-centric-brickell-miami": {
+   "src": "liteapi",
+   "liteapiId": "lpc9a9a",
+   "liteapiName": "Hyatt Centric Brickell Miami",
+   "photos": [
+    {
+     "u": "https://q-xx.bstatic.com/xdata/images/hotel/max500/832072673.jpg?k=9c325744ad8640544ec41e75a6ce739f59a7eb3631061818b206159d7a2a0861&o=&a=2002366",
+     "c": "lobby_entrance"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/318386226.jpg",
+     "c": "building"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/321654261.jpg",
+     "c": "dining"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/272848802.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/272854554.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/307704469.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/307704622.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/434441208.jpg",
      "c": ""
     }
    ]
@@ -68245,6 +70816,45 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/334002899.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "hyatt-regency-coral-gables": {
+   "src": "liteapi",
+   "liteapiId": "lp1bba8",
+   "liteapiName": "Hyatt Regency Coral Gables in Miami",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/581167583.jpg",
+     "c": "building"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/113605717.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/433650044.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/113605753.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/113605708.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/360297209.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/581167518.jpg",
+     "c": "dining"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/530152791.jpg",
      "c": ""
     }
    ]
@@ -69702,6 +72312,35 @@
     }
    ]
   },
+  "ibis-styles-paris-cdg-airport-roissy": {
+   "src": "expedia",
+   "photos": [
+    {
+     "u": "https://images.trvl-media.com/lodging/1000000/20000/18100/18074/1f17ebdd.jpg?impolicy=resizecrop&rw=1920&ra=fit",
+     "c": ""
+    },
+    {
+     "u": "https://images.trvl-media.com/lodging/1000000/20000/18100/18074/5962e94c.jpg?impolicy=resizecrop&rw=1920&ra=fit",
+     "c": ""
+    },
+    {
+     "u": "https://images.trvl-media.com/lodging/1000000/20000/18100/18074/906cedb9.jpg?impolicy=resizecrop&rw=1920&ra=fit",
+     "c": ""
+    },
+    {
+     "u": "https://images.trvl-media.com/lodging/1000000/20000/18100/18074/bbf64ad8.jpg?impolicy=resizecrop&rw=1920&ra=fit",
+     "c": ""
+    },
+    {
+     "u": "https://images.trvl-media.com/lodging/1000000/20000/18100/18074/e8ebe5da.jpg?impolicy=resizecrop&rw=1920&ra=fit",
+     "c": ""
+    },
+    {
+     "u": "https://images.trvl-media.com/lodging/1000000/20000/18100/18074/7a911fff.jpg?impolicy=resizecrop&rw=1920&ra=fit",
+     "c": ""
+    }
+   ]
+  },
   "ibis-styles-siem-reap": {
    "src": "liteapi",
    "liteapiId": "lpec35d",
@@ -69737,6 +72376,45 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/591426707.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "ifuru-island-maldives": {
+   "src": "liteapi",
+   "liteapiId": "lp656da9c5",
+   "liteapiName": "Ifuru Island Maldives",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/ex_7b36039a_z.jpg",
+     "c": "building"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_a677c590_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_9ba4b521_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_691aa257_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_819c6475_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_c8817210_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_44bff9ce_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_3b368bb8_z.jpg",
      "c": ""
     }
    ]
@@ -71362,6 +74040,45 @@
     }
    ]
   },
+  "intercontinental-miami": {
+   "src": "liteapi",
+   "liteapiId": "lp19f0a",
+   "liteapiName": "InterContinental Miami by IHG",
+   "photos": [
+    {
+     "u": "https://digital.ihg.com/is/image/ihg/intercontinental-miami-9162891103-2x1?wid=1100",
+     "c": "pool"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/338436023.jpg",
+     "c": "hotel building"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/317419793.jpg",
+     "c": "swimming pool"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/560800776.jpg",
+     "c": "restaurant"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/537315339.jpg",
+     "c": "terrace"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/535775507.jpg",
+     "c": "bar"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/339101561.jpg",
+     "c": "view from hotel room"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/560800852.jpg",
+     "c": "living & dining"
+    }
+   ]
+  },
   "intercontinental-new-york-times-square": {
    "src": "liteapi",
    "liteapiId": "lp530bc",
@@ -72441,6 +75158,45 @@
     }
    ]
   },
+  "ja-manafaru": {
+   "src": "liteapi",
+   "liteapiId": "lp6ee03",
+   "liteapiName": "JA Manafaru, The Real Maldives - Complimentary Seaplane for 7 nights and more - Stay Period 01 May 2026 to 23 Dec 2026",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/ex_a8ccbcae_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_8a9c9402_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_81b8a781_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_b2084341_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_d46fe9f8_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_c48bd329_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_22ddc34d_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_b63f4b58_z.jpg",
+     "c": ""
+    }
+   ]
+  },
   "ja-the-resort-ja-palm-tree-court": {
    "src": "liteapi",
    "liteapiId": "lp378b3",
@@ -72855,6 +75611,45 @@
     },
     {
      "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1421383.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "jawakara-islands-maldives": {
+   "src": "liteapi",
+   "liteapiId": "lp6581f7bf",
+   "liteapiName": "Jawakara Islands Maldives",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/538979753.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/539021351.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/539456415.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/538979196.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/539021277.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/538978855.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/457082640.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/538980590.jpg",
      "c": ""
     }
    ]
@@ -73800,6 +76595,45 @@
     }
    ]
   },
+  "jumeirah-olhahali-island": {
+   "src": "liteapi",
+   "liteapiId": "lp1902d4",
+   "liteapiName": "Jumeirah Olhahali Island Maldives",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/427254681.jpg",
+     "c": "building"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/436324225.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/501559193.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/503521010.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/439404659.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/501559161.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/501559152.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/428103773.jpg",
+     "c": ""
+    }
+   ]
+  },
   "juno-hotel-sofia": {
    "src": "liteapi",
    "liteapiId": "lp656d9423",
@@ -74621,6 +77455,84 @@
     }
    ]
   },
+  "jw-marriott-maldives-resort-spa": {
+   "src": "liteapi",
+   "liteapiId": "lp22f366",
+   "liteapiName": "JW Marriott Maldives Resort & Spa",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/433334354.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/433334575.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/612621352.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/433334504.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/433334477.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/461591884.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/433334508.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/433334356.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "jw-marriott-marquis-miami": {
+   "src": "liteapi",
+   "liteapiId": "lp56915",
+   "liteapiName": "JW Marriott Marquis Miami",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/426571391.jpg",
+     "c": "building"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/516836035.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/426571800.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/516836028.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/426571764.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/426571704.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/512249301.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/513890852.jpg",
+     "c": ""
+    }
+   ]
+  },
   "jw-marriott-masai-mara-lodge": {
    "src": "liteapi",
    "liteapiId": "lp656d5512",
@@ -74699,6 +77611,84 @@
     }
    ]
   },
+  "jw-marriott-miami": {
+   "src": "liteapi",
+   "liteapiId": "lp29c7d",
+   "liteapiName": "JW Marriott Miami",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/489586308.jpg",
+     "c": "building"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/489586369.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/505072469.jpg",
+     "c": "hotel room"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/493958221.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/493958236.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/489586330.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/434738461.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/493958230.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "jw-marriott-miami-turnberry-resort-spa": {
+   "src": "liteapi",
+   "liteapiId": "lp1b26e",
+   "liteapiName": "JW Marriott Miami Turnberry Resort & Spa",
+   "photos": [
+    {
+     "u": "https://cache.marriott.com/is/image/marriotts7prod/jw-miajt-10-4-dacdoc-31201:Wide-Hor?wid=1336&fit=constrain",
+     "c": "view_surroundings"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/619783096.jpg",
+     "c": "building"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/612979689.jpg",
+     "c": "meeting room"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/612979641.jpg",
+     "c": "garden"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/612979618.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/612979644.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/604506378.jpg",
+     "c": "lobby"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/434560626.jpg",
+     "c": "hotel building"
+    }
+   ]
+  },
   "jw-marriott-mumbai-juhu": {
    "src": "liteapi",
    "liteapiId": "lp38fc6",
@@ -74734,6 +77724,84 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/510598164.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "jw-marriott-orlando-bonnet-creek-resort-spa": {
+   "src": "liteapi",
+   "liteapiId": "lp2938b0",
+   "liteapiName": "JW Marriott Orlando Bonnet Creek Resort & Spa",
+   "photos": [
+    {
+     "u": "https://cache.marriott.com/is/image/marriotts7prod/jw-mcojb-exterior-26947:Wide-Hor?wid=1336&fit=constrain",
+     "c": "exterior"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/547368684.jpg",
+     "c": "building"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/608232977.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/494346748.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/548076579.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/494346765.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/430854836.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/430854926.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "jw-marriott-orlando-grande-lakes": {
+   "src": "liteapi",
+   "liteapiId": "lp40cb4",
+   "liteapiName": "JW Marriott Orlando Grande Lakes",
+   "photos": [
+    {
+     "u": "https://cache.marriott.com/is/image/marriotts7prod/jw-mcojw-rcmco-jw-exterio12384-58420:Wide-Hor?wid=1336&fit=constrain",
+     "c": "exterior"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/505620396.jpg",
+     "c": "building"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/531586813.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/515676055.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/426603649.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/551771861.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/426603653.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/515676073.jpg",
      "c": ""
     }
    ]
@@ -75306,6 +78374,123 @@
     }
    ]
   },
+  "kandima-maldives": {
+   "src": "liteapi",
+   "liteapiId": "lp97fb8",
+   "liteapiName": "Kandima Maldives - 50 Percent Off Return Domestic Flights for stays of 4 nights or more between 11th April 2026 to 31st October 2026",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/484174483.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/480981580.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/81569298.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/188889211.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/181126236.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/81569284.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/480981545.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/480981528.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "kandolhu-maldives": {
+   "src": "liteapi",
+   "liteapiId": "lp6e571",
+   "liteapiName": "Kandolhu Maldives",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/602232551.jpg",
+     "c": "building"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/26933690.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/461950054.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/52391251.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/52430106.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/457156072.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/27498982.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/461950040.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "kandooma-maldives": {
+   "src": "liteapi",
+   "liteapiId": "lp52df8",
+   "liteapiName": "Holiday Inn Resort Kandooma Maldives - Kids Stay & Eat Free and Free Roundtrip Speed Boat for a minimum 4 nights stay",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/444975435.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/420508990.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/275200339.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/375143987.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/504647092.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/275200369.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/431813605.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/419322539.jpg",
+     "c": ""
+    }
+   ]
+  },
   "kapama-karula": {
    "src": "liteapi",
    "liteapiId": "lp8ce58",
@@ -75771,6 +78956,39 @@
     {
      "u": "https://static.cupid.travel/hotels/437226609.jpg",
      "c": "hotel room"
+    }
+   ]
+  },
+  "kayumanis-jimbaran-private-estate": {
+   "src": "expedia",
+   "photos": [
+    {
+     "u": "https://images.trvl-media.com/lodging/3000000/2770000/2769500/2769462/5ae662a3.jpg?impolicy=resizecrop&rw=1920&ra=fit",
+     "c": ""
+    },
+    {
+     "u": "https://images.trvl-media.com/lodging/3000000/2770000/2769500/2769462/0b435353.jpg?impolicy=resizecrop&rw=1920&ra=fit",
+     "c": ""
+    },
+    {
+     "u": "https://images.trvl-media.com/lodging/3000000/2770000/2769500/2769462/cd6956de.jpg?impolicy=resizecrop&rw=1920&ra=fit",
+     "c": ""
+    },
+    {
+     "u": "https://images.trvl-media.com/lodging/3000000/2770000/2769500/2769462/56309551.jpg?impolicy=resizecrop&rw=1920&ra=fit",
+     "c": ""
+    },
+    {
+     "u": "https://images.trvl-media.com/lodging/3000000/2770000/2769500/2769462/3295b9e9.jpg?impolicy=resizecrop&rw=1920&ra=fit",
+     "c": ""
+    },
+    {
+     "u": "https://images.trvl-media.com/lodging/3000000/2770000/2769500/2769462/3cbdda1b.jpg?impolicy=resizecrop&rw=1920&ra=fit",
+     "c": ""
+    },
+    {
+     "u": "https://images.trvl-media.com/lodging/3000000/2770000/2769500/2769462/8857e9a5.jpg?impolicy=resizecrop&rw=1920&ra=fit",
+     "c": ""
     }
    ]
   },
@@ -76524,6 +79742,45 @@
     {
      "u": "https://static.cupid.travel/hotels/557607666.jpg",
      "c": "bedroom"
+    }
+   ]
+  },
+  "kimpton-epic-hotel-miami": {
+   "src": "liteapi",
+   "liteapiId": "lp42e7e",
+   "liteapiName": "Kimpton EPIC Hotel by IHG",
+   "photos": [
+    {
+     "u": "https://www.epichotel.com/images/1700-960/lobby_04-ad2e4dc6.jpg",
+     "c": "lobby_entrance"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/242170411.jpg",
+     "c": "hotel building"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/234689643.jpg",
+     "c": "living area"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/24831-6c7eb9cd.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/24831-0f8c82c7.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/24831-a538e838.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/24831-6abf1ea1.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/24831-4aac7e77.jpg",
+     "c": ""
     }
    ]
   },
@@ -77363,6 +80620,45 @@
     }
    ]
   },
+  "komandoo-island-resort": {
+   "src": "liteapi",
+   "liteapiId": "lp6573b23a",
+   "liteapiName": "Komandoo Island Resort & Spa",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/198868789.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/139704770.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/139704732.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/80208928.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/139704884.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/80209170.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/80209181.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/80209178.jpg",
+     "c": ""
+    }
+   ]
+  },
   "kona-village-rosewood": {
    "src": "liteapi",
    "liteapiId": "lp6558a9a2",
@@ -77597,6 +80893,45 @@
     }
    ]
   },
+  "kudafushi-resort-spa": {
+   "src": "liteapi",
+   "liteapiId": "lp9cd9c",
+   "liteapiName": "Kudafushi Resort & Spa",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/171571094.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/98836953.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/94836894.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/102006444.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/171108663.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/98837095.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/98836982.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/588712786.jpg",
+     "c": ""
+    }
+   ]
+  },
   "kulm-hotel-st-moritz": {
    "src": "liteapi",
    "liteapiId": "lp1c1f8",
@@ -77710,6 +81045,84 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/528844828.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "kuredhivaru-resort-and-spa": {
+   "src": "liteapi",
+   "liteapiId": "lpfd76b",
+   "liteapiName": "Kuredhivaru Resort & Spa Maldives by Accor",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/ex_0a6e5f29_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_cf918750_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_211c473f_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_df3d3831_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_5629d552_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_58ce8160_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_d0e6608e_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_abdca6bc_z.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "kuredu-island-resort-spa": {
+   "src": "liteapi",
+   "liteapiId": "lp3bf06",
+   "liteapiName": "Kuredu Island Resort & Spa",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/80169615.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/539841448.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/80170466.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/80197617.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/228304569.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/118204782.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/153345385.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/539840853.jpg",
      "c": ""
     }
    ]
@@ -84169,6 +87582,45 @@
     }
    ]
   },
+  "lennox-miami-beach": {
+   "src": "liteapi",
+   "liteapiId": "lp218ad7",
+   "liteapiName": "Lennox Miami Beach",
+   "photos": [
+    {
+     "u": "https://assets.milestoneinternet.com/cdn-cgi/image/f=auto/yurbban-hospitality-group-parent/lennox-miami-beach/home-hero-slider/lennoxmiamibeach-main-banner01.jpg?width=1920&height=1200",
+     "c": "pool"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/241524740.jpg",
+     "c": "building"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/233033493.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/231036288.jpg",
+     "c": "bedroom"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/231031325.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/457216877.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/532602378.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/258064718.jpg",
+     "c": ""
+    }
+   ]
+  },
   "leonardo-trulli-resort": {
    "src": "liteapi",
    "liteapiId": "lp8ae59",
@@ -85355,6 +88807,45 @@
     }
    ]
   },
+  "lily-beach-resort-spa": {
+   "src": "liteapi",
+   "liteapiId": "lp72957",
+   "liteapiName": "Lily Beach Resort and Spa - All Inclusive",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/115898075.jpg",
+     "c": "building"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/434350612.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/434336039.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/434332671.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/434332477.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/589792481.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/434333048.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/434332688.jpg",
+     "c": ""
+    }
+   ]
+  },
   "lime-wood-hotel": {
    "src": "michelin",
    "photos": [
@@ -85862,6 +89353,45 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/ex_2d06e2d5_z.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "loews-coral-gables-hotel": {
+   "src": "liteapi",
+   "liteapiId": "lp6557f638",
+   "liteapiName": "Loews Coral Gables Hotel",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/434486140.jpg",
+     "c": "building"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/585821577.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/585821493.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/433893458.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/585821520.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/585821600.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/436390803.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/433893469.jpg",
      "c": ""
     }
    ]
@@ -87686,6 +91216,43 @@
     }
    ]
   },
+  "maia-resort-quy-nhon": {
+   "src": "expedia",
+   "photos": [
+    {
+     "u": "https://images.trvl-media.com/lodging/55000000/54020000/54012600/54012506/8784f271.jpg?impolicy=resizecrop&rw=1920&ra=fit",
+     "c": ""
+    },
+    {
+     "u": "https://images.trvl-media.com/lodging/55000000/54020000/54012600/54012506/25a988f0.jpg?impolicy=resizecrop&rw=1920&ra=fit",
+     "c": ""
+    },
+    {
+     "u": "https://images.trvl-media.com/lodging/55000000/54020000/54012600/54012506/e3d4ec6b.jpg?impolicy=resizecrop&rw=1920&ra=fit",
+     "c": ""
+    },
+    {
+     "u": "https://images.trvl-media.com/lodging/55000000/54020000/54012600/54012506/a67ed6f1.jpg?impolicy=resizecrop&rw=1920&ra=fit",
+     "c": ""
+    },
+    {
+     "u": "https://images.trvl-media.com/lodging/55000000/54020000/54012600/54012506/b2e69ad9.jpg?impolicy=resizecrop&rw=1920&ra=fit",
+     "c": ""
+    },
+    {
+     "u": "https://images.trvl-media.com/lodging/55000000/54020000/54012600/54012506/67f8632c.jpg?impolicy=resizecrop&rw=1920&ra=fit",
+     "c": ""
+    },
+    {
+     "u": "https://images.trvl-media.com/lodging/55000000/54020000/54012600/54012506/1035fdc6.jpg?impolicy=resizecrop&rw=1920&ra=fit",
+     "c": ""
+    },
+    {
+     "u": "https://images.trvl-media.com/lodging/55000000/54020000/54012600/54012506/cfca5fe1.jpg?impolicy=resizecrop&rw=1920&ra=fit",
+     "c": ""
+    }
+   ]
+  },
   "maison-albar-le-victoria": {
    "src": "liteapi",
    "liteapiId": "lp65724fda",
@@ -88386,6 +91953,45 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/469621749.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "malahini-kuda-bandos": {
+   "src": "liteapi",
+   "liteapiId": "lp9068d",
+   "liteapiName": "Malahini Kuda Bandos Special Offer Begin your island escape with ease airport pick up and return by shared speedboat at just USD 50 per person stays stay u",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/380034794.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/490490817.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/363332169.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/490490800.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/491556803.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/491557167.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/402102012.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/504078953.jpg",
      "c": ""
     }
    ]
@@ -89553,45 +93159,6 @@
     {
      "u": "https://static.cupid.travel/hotels/566026938.jpg",
      "c": "room & living area"
-    }
-   ]
-  },
-  "mandarin-oriental-miami": {
-   "src": "liteapi",
-   "liteapiId": "lp2a9aa",
-   "liteapiName": "Mandarin Oriental, Miami",
-   "photos": [
-    {
-     "u": "https://static.cupid.travel/hotels/580157872.jpg",
-     "c": "building"
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/586065001.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/586058788.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/586055734.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/580158017.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/580158033.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/580158041.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/580157939.jpg",
-     "c": ""
     }
    ]
   },
@@ -91101,6 +94668,45 @@
     }
    ]
   },
+  "marriott-stanton-south-beach": {
+   "src": "liteapi",
+   "liteapiId": "lp27f19",
+   "liteapiName": "Marriott Stanton South Beach",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/560178019.jpg",
+     "c": "building"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/508470500.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/456062842.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/456062794.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/456062808.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/508470534.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/456062780.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/456062732.jpg",
+     "c": ""
+    }
+   ]
+  },
   "marrol-s-boutique-hotel": {
    "src": "liteapi",
    "liteapiId": "lp374f2",
@@ -92178,6 +95784,45 @@
     }
    ]
   },
+  "medhufushi-island-resort": {
+   "src": "liteapi",
+   "liteapiId": "lp3fabe",
+   "liteapiName": "Medhufushi Island Resort",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/33652025.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/100074455.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/33656785.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/33694109.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/115890520.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/34107536.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/33694111.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/115146154.jpg",
+     "c": ""
+    }
+   ]
+  },
   "mediterraneo-sorrento": {
    "src": "liteapi",
    "liteapiId": "lp384e8",
@@ -92345,6 +95990,45 @@
     {
      "u": "https://static.cupid.travel/hotels/335062361.jpg",
      "c": "hotel room"
+    }
+   ]
+  },
+  "melia-orlando-celebration": {
+   "src": "liteapi",
+   "liteapiId": "lp41004",
+   "liteapiName": "Meliá Orlando Celebration",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/462600543.jpg",
+     "c": "building"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/338422927.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/338674915.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/315883307.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/315883394.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/325966695.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/462600700.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/338420975.jpg",
+     "c": ""
     }
    ]
   },
@@ -92826,6 +96510,45 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/765615657.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "meyyafushi-maldives": {
+   "src": "liteapi",
+   "liteapiId": "lp658818df",
+   "liteapiName": "Meyyafushi Maldives",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/ex_bcd69115_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_11c37ffa_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_549fe05e_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_5413a570_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_de70964f_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_b2493a02_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_cc169ba7_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_0bfd9e98_z.jpg",
      "c": ""
     }
    ]
@@ -95500,6 +99223,45 @@
     }
    ]
   },
+  "naladhu-private-island-maldives": {
+   "src": "liteapi",
+   "liteapiId": "lp3dcb7",
+   "liteapiName": "Naladhu Private Island Maldives",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/328763487.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/342825373.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/342812145.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/342811441.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/342812154.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/364543816.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/328765035.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/342812156.jpg",
+     "c": ""
+    }
+   ]
+  },
   "namale-the-fiji-islands-resort-and-spa": {
    "src": "official",
    "photos": [
@@ -96297,6 +100059,123 @@
     }
    ]
   },
+  "nh-collection-maldives-havodda-resort": {
+   "src": "liteapi",
+   "liteapiId": "lp6574094b",
+   "liteapiName": "NH Collection Maldives Havodda Resort",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/501726021.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/501584957.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/501580568.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/501725922.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/63438984.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/60716144.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/285714914.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/501725865.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "nh-collection-maldives-reethi-resort": {
+   "src": "liteapi",
+   "liteapiId": "lpb604b",
+   "liteapiName": "NH Collection Maldives Reethi Resort",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/462426605.jpg",
+     "c": "building"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/462426608.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/297370971.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/462672285.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/462672392.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/297372736.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/471841890.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/297369059.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "nh-maldives-kuda-rah-resort": {
+   "src": "liteapi",
+   "liteapiId": "lp7d688",
+   "liteapiName": "NH Maldives Kuda Rah Resort",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/ex_cefa552f_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_b6acc240_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_7afa12e7_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_70c5d1e0_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_bc300e74_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_f1db7c11_edited_5b41_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_cce2a5cb_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_717cf9cf_z.jpg",
+     "c": ""
+    }
+   ]
+  },
   "niccolo-chengdu": {
    "src": "liteapi",
    "liteapiId": "lp76d49",
@@ -96410,6 +100289,45 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/137003013.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "nika-island-resort-spa": {
+   "src": "liteapi",
+   "liteapiId": "lp6aacc",
+   "liteapiName": "Nika Island Resort & Spa",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/ex_5af2c163_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_5dcfc134_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_cb6ef47b_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_c13855ea_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_922e916a_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_406f7a16_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_d333ec75_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_ac0653af_z.jpg",
      "c": ""
     }
    ]
@@ -96722,6 +100640,84 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/428575575.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "niva-dhigali-maldives": {
+   "src": "liteapi",
+   "liteapiId": "lp655d60ff",
+   "liteapiName": "Niva Dhigali Maldives - A Premium All-Inclusive Resort",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/138352893.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/96246764.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/177573608.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/138352760.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/138462624.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/80373431.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/138352852.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/103928465.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "niva-kuramathi": {
+   "src": "liteapi",
+   "liteapiId": "lp655d6d4c",
+   "liteapiName": "Niva Kuramathi Maldives",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/270956112.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/31571556.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/31571164.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/66666350.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/31868740.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/576457904.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/31565867.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/66663402.jpg",
      "c": ""
     }
    ]
@@ -97260,6 +101256,45 @@
     }
    ]
   },
+  "noku-maldives": {
+   "src": "liteapi",
+   "liteapiId": "lp42751",
+   "liteapiName": "Noku Maldives",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/ex_6042bef4_z.jpg",
+     "c": "building"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_cffddc05_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_481c56a6_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_815abe37_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_cd7bf153_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_10a7f4a3_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_fa5b9575_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_14b23fa2_z.jpg",
+     "c": ""
+    }
+   ]
+  },
   "nolinski": {
    "src": "liteapi",
    "liteapiId": "lp9d2d7",
@@ -97685,6 +101720,45 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/529693933.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "nova-maldives": {
+   "src": "liteapi",
+   "liteapiId": "lp3a94e",
+   "liteapiName": "Nova Maldives",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/475247371.jpg",
+     "c": "building"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/415689102.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/379445536.jpg",
+     "c": "activities & amenities"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/584084331.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/379444696.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/415689096.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/462439840.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/379445506.jpg",
      "c": ""
     }
    ]
@@ -98327,6 +102401,45 @@
     }
    ]
   },
+  "oaga-art-resort": {
+   "src": "liteapi",
+   "liteapiId": "lp655893ae",
+   "liteapiName": "Oaga Art Resort Maldives - All Inclusive",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/515100754.jpg",
+     "c": "building"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/491690777.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/515103498.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/403181082.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/411677211.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/432002196.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/411646770.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/411646790.jpg",
+     "c": ""
+    }
+   ]
+  },
   "oberoi-amarvilas-agra": {
    "src": "liteapi",
    "liteapiId": "lp2ee34",
@@ -98440,6 +102553,162 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/552740147.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "oblu-nature-helengeli": {
+   "src": "liteapi",
+   "liteapiId": "lp9aa37",
+   "liteapiName": "OBLU NATURE Helengeli - All-Inclusive with Free Transfers",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/ex_9254a1bc_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_396f8bc4_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_a58c01f1_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_ea88d037_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_w6486h4317x7y0-753b2db7_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_b46b8402_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_642a029d_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_f2d059f7_z.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "oblu-select-lobigili": {
+   "src": "liteapi",
+   "liteapiId": "lp65577cef",
+   "liteapiName": "OBLU SELECT Lobigili  with Free Transfers",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/ex_55b1e537_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_5e532d15_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_dcee10a0_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_736d781c_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_1080a387_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_e3fa0b12_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_05b6c3e1_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_5c532814_z.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "oblu-select-sangeli": {
+   "src": "liteapi",
+   "liteapiId": "lpc9f01",
+   "liteapiName": "OBLU SELECT Sangeli - Premium All Inclusive with Free Transfers",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/ex_5ed252f3_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_62c09e7e_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_a1e67b0f_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_a76916a2_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_0af10314_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_0c7ece19_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_ee0dafa3_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_6fc013b7_z.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "oblu-xperience-ailafushi": {
+   "src": "liteapi",
+   "liteapiId": "lp65577268",
+   "liteapiName": "OBLU XPERIENCE Ailafushi - All Inclusive with Free Transfers",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/364904914.jpg",
+     "c": "building"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/327158395.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/364904926.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/367051513.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/405435294.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/364904883.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/522593588.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/522595413.jpg",
      "c": ""
     }
    ]
@@ -98986,6 +103255,45 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/ex_dae6f683_z.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "omni-orlando-resort-at-championsgate": {
+   "src": "liteapi",
+   "liteapiId": "lp35c21",
+   "liteapiName": "Omni Orlando Resort at Championsgate",
+   "photos": [
+    {
+     "u": "https://www.omnihotels.com/-/media/images/hotels/mcocha/photogallery/resort/mcocha-omni-orlando-resort-championsgate-front-exterior-day.jpg",
+     "c": "exterior"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/374715092.jpg",
+     "c": "building"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/374715249.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/374715585.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/374715190.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/565683473.jpg",
+     "c": "other"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/374715402.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/556149057.jpg",
      "c": ""
     }
    ]
@@ -100302,6 +104610,45 @@
     }
    ]
   },
+  "outrigger-maldives-maafushivaru-resort": {
+   "src": "liteapi",
+   "liteapiId": "lp655fa",
+   "liteapiName": "OUTRIGGER Maldives Maafushivaru Resort",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/406648887.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/453505573.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/406648953.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/406648945.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/406648927.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/406648952.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/267371894.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/406648925.jpg",
+     "c": ""
+    }
+   ]
+  },
   "oyado-the-earth": {
    "src": "liteapi",
    "liteapiId": "lp65798eff",
@@ -100337,6 +104684,45 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/497309837.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "ozen-life-maadhoo": {
+   "src": "liteapi",
+   "liteapiId": "lp9e326",
+   "liteapiName": "OZEN LIFE MAADHOO - Luxury All Inclusive with Free Transfers",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/513732018.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/531607927.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/271561845.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/283678105.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/283686581.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/283678229.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/531606933.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/566019268.jpg",
      "c": ""
     }
    ]
@@ -106264,6 +110650,43 @@
     }
    ]
   },
+  "playa-luxury-cayo-guillermo": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://www.gaviotahotels.com/dam/ADG-GaviotaHotels/hoteles/fotos-bien-nombradas/jardines-del-rey/hotel-playa-cayo-guillermo/habitaciones/luxury-presidential-suite-hemingway-/PRESIDENTIAL-WATER-VILLA-.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.gaviotahotels.com/dam/ADG-GaviotaHotels/hoteles/fotos-bien-nombradas/jardines-del-rey/hotel-playa-cayo-guillermo/habitaciones/luxury-water-villa/PLAYA-PILAR-WATER-VILLA-.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.gaviotahotels.com/dam/ADG-GaviotaHotels/hoteles/fotos-bien-nombradas/jardines-del-rey/hotel-playa-cayo-guillermo/habitaciones/luxury-garden-villa/SUNSET-VILLA-WITH-PRIVATE-POOL.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.gaviotahotels.com/dam/ADG-GaviotaHotels/hoteles/fotos-bien-nombradas/jardines-del-rey/hotel-playa-cayo-guillermo/habitaciones/luxury-ocean-view/DELUXE-ROOM-OCEAN-FRONT.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.gaviotahotels.com/dam/ADG-GaviotaHotels/hoteles/fotos-bien-nombradas/jardines-del-rey/hotel-playa-cayo-guillermo/habitaciones/luxury-suites/DELUXE-OCEAN-SUITE.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.gaviotahotels.com/dam/ADG-GaviotaHotels/hoteles/fotos-bien-nombradas/jardines-del-rey/hotel-playa-cayo-guillermo/habitaciones/luxury-water-villa/PLAYA-PILAR-WATER-VILLA---2-.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.gaviotahotels.com/dam/ADG-GaviotaHotels/hoteles/fotos-bien-nombradas/jardines-del-rey/hotel-playa-cayo-guillermo/habitaciones/luxury-garden-villa/SUNSET-VILLA-INTERIOR-.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.gaviotahotels.com/dam/ADG-GaviotaHotels/hoteles/fotos-bien-nombradas/jardines-del-rey/hotel-playa-cayo-guillermo/habitaciones/luxury-ocean-view/DELUXE-ROOM-OCEAN-VIEW.jpg",
+     "c": ""
+    }
+   ]
+  },
   "playa-rosa-bungalows-careyes": {
    "src": "official",
    "photos": [
@@ -108640,6 +113063,45 @@
     }
    ]
   },
+  "raaya-by-atmosphere": {
+   "src": "liteapi",
+   "liteapiId": "lp6576014a",
+   "liteapiName": "RAAYA By Atmosphere - Premium All Inclusive with Free Transfers",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/598331827.jpg",
+     "c": "building"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/547214661.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/547219975.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/598331538.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/620562570.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/598331371.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/598330765.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/598312873.jpg",
+     "c": ""
+    }
+   ]
+  },
   "rachamankha": {
    "src": "liteapi",
    "liteapiId": "lp3e3b4",
@@ -109772,6 +114234,45 @@
     }
    ]
   },
+  "rahaa-resort": {
+   "src": "liteapi",
+   "liteapiId": "lp655d727c",
+   "liteapiName": "Rahaa Resort Maldives",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/478614103.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/225443595.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/298280255.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/298279139.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/298280244.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/298279024.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/298273166.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/298275737.jpg",
+     "c": ""
+    }
+   ]
+  },
   "rajmahal-palace-raas-jaipur": {
    "src": "liteapi",
    "liteapiId": "lp811bf",
@@ -110245,6 +114746,45 @@
     {
      "u": "https://static.cupid.travel/hotels/216738684.jpg",
      "c": "furniture"
+    }
+   ]
+  },
+  "reethi-faru-resort": {
+   "src": "liteapi",
+   "liteapiId": "lpbc3df",
+   "liteapiName": "Reethi Faru Resort",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/ex_15e6b3a0_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_3db02d7c_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_6ab295c6_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_1596ea64_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_1e37097d_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_a899c081_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_2ed0a8b5_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_e2b8ede0_z.jpg",
+     "c": ""
     }
    ]
   },
@@ -110946,6 +115486,45 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/559308374.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "renaissance-orlando-at-seaworld": {
+   "src": "liteapi",
+   "liteapiId": "lp1b5c7",
+   "liteapiName": "Renaissance Orlando at SeaWorld®",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/530953979.jpg",
+     "c": "building"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/530953991.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/530954053.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/459603171.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/530954007.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/459603417.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/530954140.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/596866014.jpg",
      "c": ""
     }
    ]
@@ -112419,6 +116998,45 @@
     }
    ]
   },
+  "riu-palace-maldivas": {
+   "src": "liteapi",
+   "liteapiId": "lp655d61c2",
+   "liteapiName": "Riu Palace Maldivas- All Inclusive",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/408480194.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/200753123.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/474908394.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/200753144.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/474908319.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/400904631.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/456958668.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/400904637.jpg",
+     "c": ""
+    }
+   ]
+  },
   "riu-palace-maspalomas-gran-canaria": {
    "src": "liteapi",
    "liteapiId": "lp61964",
@@ -112807,6 +117425,45 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/ex_de89e730_z.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "robinson-noonu": {
+   "src": "liteapi",
+   "liteapiId": "lpbb43e",
+   "liteapiName": "ROBINSON NOONU - All inclusive",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/ex_fa3abb7f_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_fd0f2614_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_01b2db9f_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_4f216cce_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_a8931222_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_8fdcd928_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_f73eaa8f_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_46db9863_z.jpg",
      "c": ""
     }
    ]
@@ -115239,6 +119896,45 @@
     }
    ]
   },
+  "royal-island-resort-maldives": {
+   "src": "liteapi",
+   "liteapiId": "lp5acda",
+   "liteapiName": "Royal Island Resort Maldives",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/500134724.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/436775817.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/436776336.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/436761552.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/436775604.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/94856807.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/436768050.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/436774311.jpg",
+     "c": ""
+    }
+   ]
+  },
   "royal-malewane-south-africa": {
    "src": "liteapi",
    "liteapiId": "lp6556a1c5",
@@ -116096,6 +120792,45 @@
     {
      "u": "https://static.cupid.travel/hotels/564001762.jpg",
      "c": "hotel room"
+    }
+   ]
+  },
+  "saii-lagoon-maldives-curio-collection-by-hilton": {
+   "src": "liteapi",
+   "liteapiId": "lp190092",
+   "liteapiName": "SAii Lagoon Maldives, Curio Collection By Hilton",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/474435139.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/474435272.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/542925784.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/474435631.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/480408568.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/476285691.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/474435538.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/542925756.jpg",
+     "c": ""
     }
    ]
   },
@@ -120888,6 +125623,45 @@
     }
    ]
   },
+  "sheraton-maldives-full-moon-resort-spa": {
+   "src": "liteapi",
+   "liteapiId": "lp36ed5",
+   "liteapiName": "Sheraton Maldives Full Moon Resort & Spa",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/ex_81143fd6_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_336c67c5_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_60b0157f_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_6a30b985_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_99575a50_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_29bc9518_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_20b71a0c_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_f4c0db4c_z.jpg",
+     "c": ""
+    }
+   ]
+  },
   "sheraton-senggigi-beach-resort": {
    "src": "liteapi",
    "liteapiId": "lp1f027",
@@ -123620,6 +128394,45 @@
     }
    ]
   },
+  "siyam-world-maldives": {
+   "src": "liteapi",
+   "liteapiId": "lp6555a4bb",
+   "liteapiName": "Siyam World Maldives - 24-Hour Premium All-inclusive with Free Transfer",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/ex_91296c3c_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_8832b777_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_beb27a3c_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_6a227d94_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_d11c6eab_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_f5c740ba_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_19a64bd0_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_c958714f_z.jpg",
+     "c": ""
+    }
+   ]
+  },
   "sky-tower-at-solaire-resort": {
    "src": "official",
    "photos": [
@@ -123898,6 +128711,45 @@
     {
      "u": "https://static.cupid.travel/hotels/248239415.jpg",
      "c": "human"
+    }
+   ]
+  },
+  "so-maldives": {
+   "src": "liteapi",
+   "liteapiId": "lp6588a546",
+   "liteapiName": "SO/ Maldives",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/562805237.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/584053719.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/584053684.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/584053671.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/584053638.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/584053685.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/584053665.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/580217909.jpg",
+     "c": ""
     }
    ]
   },
@@ -128355,6 +133207,201 @@
     }
    ]
   },
+  "summer-island-maldives": {
+   "src": "liteapi",
+   "liteapiId": "lp78125",
+   "liteapiName": "Summer Island Maldives",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/245364380.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/120680432.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/120497711.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/120496975.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/120480549.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/123940652.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/120681719.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/120481710.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "sun-siyam-iru-fushi": {
+   "src": "liteapi",
+   "liteapiId": "lp4f1f0",
+   "liteapiName": "Sun Siyam Iru Fushi",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/ex_248a1b90_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_4fdf07ed_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_64ef4f7d_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_27dd60c0_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_880638e1_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_89e57d7e_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_a6a83016_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_bb1c3ad4_z.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "sun-siyam-iru-veli": {
+   "src": "liteapi",
+   "liteapiId": "lpf720e",
+   "liteapiName": "Sun Siyam Iru Veli - 24 Hours Premium All-Inclusive with Free Transfers",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/ex_a607a8ee_z.jpg",
+     "c": "building"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_63df115b_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_63b4474c_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_2bb4a2e4_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_0dd0fbc6_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_44120a9c_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_06d3e880_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_a6559648_z.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "sun-siyam-olhuveli": {
+   "src": "liteapi",
+   "liteapiId": "lp685b0",
+   "liteapiName": "Sun Siyam Olhuveli",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/190196558.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/470294946.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/257728527.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/257792432.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/257759999.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/603526554.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/113869144.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/364908662.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "sun-siyam-vilu-reef": {
+   "src": "liteapi",
+   "liteapiId": "lp65702cb7",
+   "liteapiName": "Sun Siyam Vilu Reef - 24 Hours All-Inclusive Dine-Around with Complimentary Return Trip",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/88016660.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/257139055.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/88017697.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/257129185.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/426137881.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/68486722.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/473721396.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/473721985.jpg",
+     "c": ""
+    }
+   ]
+  },
   "sundance-resort": {
    "src": "liteapi",
    "liteapiId": "lp3f7d0",
@@ -129079,6 +134126,45 @@
     }
    ]
   },
+  "taj-coral-reef-resort-spa": {
+   "src": "liteapi",
+   "liteapiId": "lp33de8",
+   "liteapiName": "Taj Coral Reef Resort & Spa,Maldives - Premium All Inclusive with Free Transfers",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/124918239.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/598775938.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/124925400.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/124925471.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/124861305.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/124916986.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/13399806.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/124925396.jpg",
+     "c": ""
+    }
+   ]
+  },
   "taj-devi-ratn-resort-spa-jaipur": {
    "src": "liteapi",
    "liteapiId": "lp5d92f",
@@ -129154,6 +134240,45 @@
     {
      "u": "https://static.cupid.travel/hotels/ex_36a2c73c_z.jpg",
      "c": "hotel room"
+    }
+   ]
+  },
+  "taj-exotica-resort-spa-maldives": {
+   "src": "liteapi",
+   "liteapiId": "lp655d6410",
+   "liteapiName": "Taj Exotica Resort & Spa, Maldives - Free Airport Transfers",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/19613751.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/599543176.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/599543353.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/13850241.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/13851194.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/54876741.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/213589451.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/213593221.jpg",
+     "c": ""
     }
    ]
   },
@@ -131106,6 +136231,45 @@
     }
    ]
   },
+  "the-barefoot-eco-hotel": {
+   "src": "liteapi",
+   "liteapiId": "lp72bb3",
+   "liteapiName": "The Barefoot Eco Hotel",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/98939023.jpg",
+     "c": "building"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/512100943.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/512100946.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/512101883.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/41307883.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/429775224.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/429777239.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/183492291.jpg",
+     "c": ""
+    }
+   ]
+  },
   "the-battery": {
    "src": "michelin",
    "photos": [
@@ -131315,6 +136479,45 @@
     }
    ]
   },
+  "the-biltmore-hotel-coral-gables": {
+   "src": "liteapi",
+   "liteapiId": "lp243c1",
+   "liteapiName": "Biltmore Hotel Miami Coral Gables",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/168307400.jpg",
+     "c": "building"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/80384388.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/80391116.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/38017955.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/168307398.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/168431449.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/38018473.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/168307748.jpg",
+     "c": ""
+    }
+   ]
+  },
   "the-biltmore-villas": {
    "src": "liteapi",
    "liteapiId": "lp656d4142",
@@ -131467,6 +136670,43 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/469992378.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "the-boatshed-waiheke": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://www.boutiquehotels.co.nz/wp-content/uploads/2026/08/boatshed-1800x1012.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.boutiquehotels.co.nz/wp-content/uploads/2021/01/Boatshed-Exterior-evening-2400-x-1000-2048x853.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.boutiquehotels.co.nz/wp-content/uploads/2021/02/The-Boatshed-Lighthouse-Suite.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.boutiquehotels.co.nz/wp-content/uploads/2021/05/Boatshed-1920-x-1080.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.boutiquehotels.co.nz/wp-content/uploads/2021/01/Boatshed-Owners-Cottage-Private-pool.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.boutiquehotels.co.nz/wp-content/uploads/2021/01/Bridge-Suite-2.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.boutiquehotels.co.nz/wp-content/uploads/2021/01/Bungalows-Gazebo.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.boutiquehotels.co.nz/wp-content/uploads/2021/01/Boatshed-Watertower-roof.jpg",
      "c": ""
     }
    ]
@@ -139346,6 +144586,45 @@
     }
    ]
   },
+  "the-miami-beach-edition": {
+   "src": "liteapi",
+   "liteapiId": "lp1bd86",
+   "liteapiName": "The Miami Beach EDITION",
+   "photos": [
+    {
+     "u": "https://cache.marriott.com/content/dam/marriott-renditions/MIAEB/miaeb-lobby-0016-hor-wide.jpg?output-quality=70&interpolation=progressive-bilinear&downsize=1336px:*",
+     "c": "lobby_entrance"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/600307296.jpg",
+     "c": "balance & terrace"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/444107946.jpg",
+     "c": "recepcion & lobby"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/548860773.jpg",
+     "c": "recepcion & lobby"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/444107908.jpg",
+     "c": "dining"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/600307302.jpg",
+     "c": "balance & terrace"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/548860782.jpg",
+     "c": "bathroom"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/444107842.jpg",
+     "c": "hotel room"
+    }
+   ]
+  },
   "the-middle-house-shanghai": {
    "src": "liteapi",
    "liteapiId": "lp655b9868",
@@ -142647,6 +147926,45 @@
     }
    ]
   },
+  "the-residence-maldives-at-dhigurah": {
+   "src": "liteapi",
+   "liteapiId": "lp1fbe68",
+   "liteapiName": "The Residence Maldives at Dhigurah",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/ex_c4a69ffd_z.jpg",
+     "c": "building"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_dd0c5d64_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_72354174_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_493991ef_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_f2ecbd5b_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_934e13a1_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_f101c585_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_c4d3f539_z.jpg",
+     "c": ""
+    }
+   ]
+  },
   "the-resort-at-paws-up": {
    "src": "liteapi",
    "liteapiId": "lp65892382",
@@ -143618,6 +148936,45 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/587672935.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "the-ritz-carlton-coconut-grove-miami": {
+   "src": "liteapi",
+   "liteapiId": "lp3b8da",
+   "liteapiName": "The Ritz-Carlton Coconut Grove, Miami",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/448681717.jpg",
+     "c": "building"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/482978080.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/463582700.jpg",
+     "c": "recepcion & lobby"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/591397096.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/448681792.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/549511571.jpg",
+     "c": "balance & terrace"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/448681716.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/482978073.jpg",
      "c": ""
     }
    ]
@@ -148806,6 +154163,45 @@
     }
    ]
   },
+  "the-standard-spa-miami-beach": {
+   "src": "liteapi",
+   "liteapiId": "lp2d605",
+   "liteapiName": "The Standard Spa, Miami Beach",
+   "photos": [
+    {
+     "u": "https://duvx7h32ggrur.cloudfront.net/attachments/6219103658de81ee56fb8b78b8a06c6c52cfcccf/store/optimize_v1_webp/1920/70/plane/581f9c7088044e5473c97c86efa99a50921495e2853782cba444991981fe/thestandardspamiami_pool.webp",
+     "c": "pool"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/21004967.jpg",
+     "c": "building"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/553209068.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/553209211.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/376699626.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/376699520.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/376699647.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/553208717.jpg",
+     "c": ""
+    }
+   ]
+  },
   "the-stanley-hotel-estes-park": {
    "src": "liteapi",
    "liteapiId": "lp1c4d6",
@@ -150623,6 +156019,45 @@
     }
    ]
   },
+  "the-westin-maldives-miriandhoo-resort": {
+   "src": "liteapi",
+   "liteapiId": "lpe4bcf",
+   "liteapiName": "The Westin Maldives Miriandhoo Resort",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/ex_a46861a3_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_028e431c_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_28a9b121_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_1096036d_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_w3995h2667x0y0-2af0ede1_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_9bdbd6bc_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_8a4a6a1c_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_2163f1dd_z.jpg",
+     "c": ""
+    }
+   ]
+  },
   "the-westin-palace-milan": {
    "src": "liteapi",
    "liteapiId": "lp2277c",
@@ -151724,6 +157159,45 @@
     {
      "u": "https://static.cupid.travel/hotels/516505339.jpg",
      "c": ""
+    }
+   ]
+  },
+  "thulhagiri-island-resort-spa": {
+   "src": "liteapi",
+   "liteapiId": "lp9e599",
+   "liteapiName": "Thulhagiri Island Resort & Spa",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/114058084.jpg",
+     "c": "building"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/112494236.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/112494212.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/114058082.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/114057724.jpg",
+     "c": "other"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/112494231.jpg",
+     "c": "bathroom"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/114057629.jpg",
+     "c": "recepcion & lobby"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/254272406.jpg",
+     "c": "hotel room"
     }
    ]
   },
@@ -153554,6 +159028,45 @@
     }
    ]
   },
+  "trump-national-doral-miami": {
+   "src": "liteapi",
+   "liteapiId": "lp1efb3",
+   "liteapiName": "Trump National Doral Miami",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/ex_95f5dbda_z.jpg",
+     "c": "building"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_7a48a5c1_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_97846343_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_07e7c368_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_b89ead91_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_2814dc39_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_be87d60d_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_6d632188_z.jpg",
+     "c": ""
+    }
+   ]
+  },
   "trump-turnberry": {
    "src": "liteapi",
    "liteapiId": "lp381b8",
@@ -154418,6 +159931,45 @@
     }
    ]
   },
+  "v-villas-maldives-at-mirihi": {
+   "src": "liteapi",
+   "liteapiId": "lp5ad4a",
+   "liteapiName": "V Villas Maldives at Mirihi - MGallery Collection",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/ex_8392aa75_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_3ce3885e_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_0b344050_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_07f67dfe_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_e806dd95_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_71559fcc_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_8458cb6e_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_93ab7427_z.jpg",
+     "c": ""
+    }
+   ]
+  },
   "vakkaru-maldives": {
    "src": "liteapi",
    "liteapiId": "lpab022",
@@ -154648,6 +160200,45 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/467568486.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "varu-by-atmosphere": {
+   "src": "liteapi",
+   "liteapiId": "lp21a17a",
+   "liteapiName": "VARU by Atmosphere - Premium All Inclusive with Free Transfers",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/400706723.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/609492064.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/531612937.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/400704475.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/609492048.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/531612931.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/531612948.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/202355585.jpg",
      "c": ""
     }
    ]
@@ -155645,6 +161236,45 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/571263854.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "vilamendhoo-island-resort-spa": {
+   "src": "liteapi",
+   "liteapiId": "lp3e3c6",
+   "liteapiName": "Vilamendhoo Island Resort & Spa",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/ex_52c63ab3_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_798de09c_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_df0ea82d_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_88fa8ebc_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_d1fd59bb_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_3052fe93_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_fc6ad410_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_c4cf0fd6_z.jpg",
      "c": ""
     }
    ]
@@ -157173,6 +162803,74 @@
     }
    ]
   },
+  "villa-palladio-jaipur": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://www.thehotelguru.com/_images/64/d5/64d58bae8f8012ac8fd01359116fe21f/s1654x900.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.thehotelguru.com/_images/07/72/07723d385e9af349384e26ee040236cb/s1654x900.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.thehotelguru.com/_images/22/c3/22c31bdc21c5a47c9fd6cbdd868d2c27/s1654x900.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.thehotelguru.com/_images/64/79/6479354663c008e116a9de1723673592/s1654x900.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.thehotelguru.com/_images/86/c1/86c19cf6bd8c11f6fb8c59fa33074b1b/s1654x900.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://www.thehotelguru.com/_images/ce/24/ce24f72cf02fdd89ca2004d4ace16b72/s1654x900.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "villa-park-sun-island": {
+   "src": "liteapi",
+   "liteapiId": "lp5acb3",
+   "liteapiName": "Villa Park Sun Island Resort",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/ex_7c952b55_z.jpg",
+     "c": "building"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_4985e20b_z.jpg",
+     "c": "hotel room"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_bbc90abd_z.jpg",
+     "c": "dining"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_997cce45_z.jpg",
+     "c": "dining"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_c0c3b7cd_z.jpg",
+     "c": "hotel room"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_f42e4e4f_z.jpg",
+     "c": "hotel room"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_d9e1c3e2_z.jpg",
+     "c": "building"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_af24f122_z.jpg",
+     "c": "building"
+    }
+   ]
+  },
   "villa-petriolo": {
    "src": "liteapi",
    "liteapiId": "lp6556b586",
@@ -158548,6 +164246,45 @@
     {
      "u": "https://static.cupid.travel/hotels/606143821.jpg",
      "c": ""
+    }
+   ]
+  },
+  "w-miami": {
+   "src": "liteapi",
+   "liteapiId": "lp4b5f5",
+   "liteapiName": "W Miami",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/488054495.jpg",
+     "c": "building"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/453278715.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/559415805.jpg",
+     "c": "dining"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/524587405.jpg",
+     "c": "human"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/463122313.jpg",
+     "c": "human"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/559941869.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/559941874.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/463106648.jpg",
+     "c": "hotel room"
     }
    ]
   },
@@ -160458,6 +166195,84 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/ex_17b14b87_z.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "walt-disney-world-swan": {
+   "src": "liteapi",
+   "liteapiId": "lp28039",
+   "liteapiName": "Walt Disney World Swan",
+   "photos": [
+    {
+     "u": "https://cache.marriott.com/is/image/marriotts7prod/wi-mcodw-resort-exterior-11730:Wide-Hor?wid=1336&fit=constrain",
+     "c": "exterior"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/520854802.jpg",
+     "c": "hotel building"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/341282-df86b7d0.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/341282-8b8f71bf.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/341282-53b5c0a7.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/341282-dafd993e.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/341282-523d80ec.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/341282-97dcb29f.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "walt-disney-world-swan-reserve": {
+   "src": "liteapi",
+   "liteapiId": "lp6556e81b",
+   "liteapiName": "Walt Disney World Swan Reserve",
+   "photos": [
+    {
+     "u": "https://swandolphin.com/wp-content/uploads/2025/07/A185.jpg",
+     "c": "exterior"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/437385416.jpg",
+     "c": "building"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/567533385.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/522470922.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/482619513.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/482619136.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/437385563.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/482619610.jpg",
      "c": ""
     }
    ]
@@ -163599,486 +169414,6 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/414226710.jpg",
-     "c": ""
-    }
-   ]
-  },
-  "aman-villas-at-nusa-dua": {
-   "src": "official",
-   "photos": [
-    {
-     "u": "https://www.aman.com/sites/default/files/styles/full_size_large_2x/public/2021-02/Three-Bedroom%20Villa%2C%20Aman%20Villas%20at%20Nusa%20Dua%2C%20Bali_2.webp?itok=Dd8Jm-iI",
-     "c": ""
-    },
-    {
-     "u": "https://www.aman.com/sites/default/files/styles/carousel_cards_large_2x/public/2025-01/aman_villas_at_nusa_dua_indonesia_-_villa.webp?itok=_TIFoVvo",
-     "c": ""
-    },
-    {
-     "u": "https://www.aman.com/sites/default/files/styles/central_carousel_extra_large_2x/public/2024-06/aman_villas_at_nusa_dua_indonesia_-_resort_beach_club_49057.webp?itok=lFu7DoNi",
-     "c": ""
-    },
-    {
-     "u": "https://www.aman.com/sites/default/files/styles/central_carousel_extra_large_2x/public/2021-03/Aman_Nusa_Dua_Gallery_1.webp?itok=FvWocfNB",
-     "c": ""
-    },
-    {
-     "u": "https://www.aman.com/sites/default/files/styles/central_carousel_extra_large_2x/public/2021-02/Six-Bedroom%20Villa%2C%20Aman%20Villas%20at%20Nusa%20Dua%2C%20Bali_5.webp?itok=ArnOG0Ym",
-     "c": ""
-    },
-    {
-     "u": "https://www.aman.com/sites/default/files/styles/central_carousel_extra_large_2x/public/2024-06/aman_villas_at_nusa_dua_indonesia_-_resort_drone_49066.webp?itok=VrVRYxhM",
-     "c": ""
-    },
-    {
-     "u": "https://www.aman.com/sites/default/files/styles/central_carousel_extra_large_2x/public/2024-06/aman_at_villas_nusa_dua_indonesia_-_resort_swimming_pool_49078.webp?itok=UVqaa6IR",
-     "c": ""
-    },
-    {
-     "u": "https://www.aman.com/sites/default/files/styles/central_carousel_extra_large_2x/public/2024-06/aman_villas_at_nusa_dua_indonesia_-_accommodation_villa_bedroom_49084.webp?itok=t-GstOIF",
-     "c": ""
-    }
-   ]
-  },
-  "grand-luxxe-residence-club-beach": {
-   "src": "official",
-   "photos": [
-    {
-     "u": "https://vidanta.com/documents/62950/99655/Vidanta-riviera-maya-grand-luxxe-carousel.jpg/56860c6f-aee9-27d9-6d02-5c80c9b9549a?t=1727289993068",
-     "c": ""
-    },
-    {
-     "u": "https://images.trvl-media.com/lodging/37000000/36490000/36483400/36483328/d296769d.jpg?impolicy=resizecrop&rw=1920&ra=fit",
-     "c": ""
-    },
-    {
-     "u": "https://images.trvl-media.com/lodging/37000000/36490000/36483400/36483328/4147957c.jpg?impolicy=resizecrop&rw=1920&ra=fit",
-     "c": ""
-    },
-    {
-     "u": "https://images.trvl-media.com/lodging/37000000/36490000/36483400/36483328/17633ce1.jpg?impolicy=resizecrop&rw=1920&ra=fit",
-     "c": ""
-    },
-    {
-     "u": "https://images.trvl-media.com/lodging/37000000/36490000/36483400/36483328/2fc43123.jpg?impolicy=resizecrop&rw=1920&ra=fit",
-     "c": ""
-    },
-    {
-     "u": "https://images.trvl-media.com/lodging/37000000/36490000/36483400/36483328/a9455fcf.jpg?impolicy=resizecrop&rw=1920&ra=fit",
-     "c": ""
-    }
-   ]
-  },
-  "alila-yangshuo": {
-   "src": "official",
-   "photos": [
-    {
-     "u": "https://auruaresorts.com/uploadfiles/banner/innerBan1.jpg?aW5uZXJCYW4xLmpwZw==",
-     "c": ""
-    },
-    {
-     "u": "https://auruaresorts.com/uploadfiles/image/a1.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://auruaresorts.com/uploadfiles/image/a2.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://auruaresorts.com/uploadfiles/image/a3.jpg",
-     "c": ""
-    }
-   ]
-  },
-  "kayumanis-jimbaran-private-estate": {
-   "src": "expedia",
-   "photos": [
-    {
-     "u": "https://images.trvl-media.com/lodging/3000000/2770000/2769500/2769462/5ae662a3.jpg?impolicy=resizecrop&rw=1920&ra=fit",
-     "c": ""
-    },
-    {
-     "u": "https://images.trvl-media.com/lodging/3000000/2770000/2769500/2769462/0b435353.jpg?impolicy=resizecrop&rw=1920&ra=fit",
-     "c": ""
-    },
-    {
-     "u": "https://images.trvl-media.com/lodging/3000000/2770000/2769500/2769462/cd6956de.jpg?impolicy=resizecrop&rw=1920&ra=fit",
-     "c": ""
-    },
-    {
-     "u": "https://images.trvl-media.com/lodging/3000000/2770000/2769500/2769462/56309551.jpg?impolicy=resizecrop&rw=1920&ra=fit",
-     "c": ""
-    },
-    {
-     "u": "https://images.trvl-media.com/lodging/3000000/2770000/2769500/2769462/3295b9e9.jpg?impolicy=resizecrop&rw=1920&ra=fit",
-     "c": ""
-    },
-    {
-     "u": "https://images.trvl-media.com/lodging/3000000/2770000/2769500/2769462/3cbdda1b.jpg?impolicy=resizecrop&rw=1920&ra=fit",
-     "c": ""
-    },
-    {
-     "u": "https://images.trvl-media.com/lodging/3000000/2770000/2769500/2769462/8857e9a5.jpg?impolicy=resizecrop&rw=1920&ra=fit",
-     "c": ""
-    }
-   ]
-  },
-  "fuchun-resort-hotel-fuyang": {
-   "src": "expedia",
-   "photos": [
-    {
-     "u": "https://images.trvl-media.com/lodging/8000000/7740000/7737200/7737104/feddd25f.jpg?impolicy=resizecrop&rw=1920&ra=fit",
-     "c": ""
-    },
-    {
-     "u": "https://images.trvl-media.com/lodging/8000000/7740000/7737200/7737104/fb7e12e1.jpg?impolicy=resizecrop&rw=1920&ra=fit",
-     "c": ""
-    },
-    {
-     "u": "https://images.trvl-media.com/lodging/8000000/7740000/7737200/7737104/f691befa.jpg?impolicy=resizecrop&rw=1920&ra=fit",
-     "c": ""
-    },
-    {
-     "u": "https://images.trvl-media.com/lodging/8000000/7740000/7737200/7737104/eb6970ca.jpg?impolicy=resizecrop&rw=1920&ra=fit",
-     "c": ""
-    },
-    {
-     "u": "https://images.trvl-media.com/lodging/8000000/7740000/7737200/7737104/00ba1abc.jpg?impolicy=resizecrop&rw=1920&ra=fit",
-     "c": ""
-    },
-    {
-     "u": "https://images.trvl-media.com/lodging/8000000/7740000/7737200/7737104/1341df6b.jpg?impolicy=resizecrop&rw=1920&ra=fit",
-     "c": ""
-    },
-    {
-     "u": "https://images.trvl-media.com/lodging/8000000/7740000/7737200/7737104/e10b8ce6.jpg?impolicy=resizecrop&rw=1920&ra=fit",
-     "c": ""
-    },
-    {
-     "u": "https://images.trvl-media.com/lodging/8000000/7740000/7737200/7737104/910ab60a.jpg?impolicy=resizecrop&rw=1920&ra=fit",
-     "c": ""
-    }
-   ]
-  },
-  "maia-resort-quy-nhon": {
-   "src": "expedia",
-   "photos": [
-    {
-     "u": "https://images.trvl-media.com/lodging/55000000/54020000/54012600/54012506/8784f271.jpg?impolicy=resizecrop&rw=1920&ra=fit",
-     "c": ""
-    },
-    {
-     "u": "https://images.trvl-media.com/lodging/55000000/54020000/54012600/54012506/25a988f0.jpg?impolicy=resizecrop&rw=1920&ra=fit",
-     "c": ""
-    },
-    {
-     "u": "https://images.trvl-media.com/lodging/55000000/54020000/54012600/54012506/e3d4ec6b.jpg?impolicy=resizecrop&rw=1920&ra=fit",
-     "c": ""
-    },
-    {
-     "u": "https://images.trvl-media.com/lodging/55000000/54020000/54012600/54012506/a67ed6f1.jpg?impolicy=resizecrop&rw=1920&ra=fit",
-     "c": ""
-    },
-    {
-     "u": "https://images.trvl-media.com/lodging/55000000/54020000/54012600/54012506/b2e69ad9.jpg?impolicy=resizecrop&rw=1920&ra=fit",
-     "c": ""
-    },
-    {
-     "u": "https://images.trvl-media.com/lodging/55000000/54020000/54012600/54012506/67f8632c.jpg?impolicy=resizecrop&rw=1920&ra=fit",
-     "c": ""
-    },
-    {
-     "u": "https://images.trvl-media.com/lodging/55000000/54020000/54012600/54012506/1035fdc6.jpg?impolicy=resizecrop&rw=1920&ra=fit",
-     "c": ""
-    },
-    {
-     "u": "https://images.trvl-media.com/lodging/55000000/54020000/54012600/54012506/cfca5fe1.jpg?impolicy=resizecrop&rw=1920&ra=fit",
-     "c": ""
-    }
-   ]
-  },
-  "angsana-riads-collection-morocco": {
-   "src": "expedia",
-   "photos": [
-    {
-     "u": "https://images.trvl-media.com/lodging/2000000/1790000/1785000/1784957/13db6d5f.jpg?impolicy=resizecrop&rw=1920&ra=fit",
-     "c": ""
-    },
-    {
-     "u": "https://images.trvl-media.com/lodging/2000000/1790000/1785000/1784957/47262229.jpg?impolicy=resizecrop&rw=1920&ra=fit",
-     "c": ""
-    },
-    {
-     "u": "https://images.trvl-media.com/lodging/2000000/1790000/1785000/1784957/3aae5182.jpg?impolicy=resizecrop&rw=1920&ra=fit",
-     "c": ""
-    },
-    {
-     "u": "https://images.trvl-media.com/lodging/2000000/1790000/1785000/1784957/1a78fe6c.jpg?impolicy=resizecrop&rw=1920&ra=fit",
-     "c": ""
-    },
-    {
-     "u": "https://images.trvl-media.com/lodging/2000000/1790000/1785000/1784957/d10d3d16.jpg?impolicy=resizecrop&rw=1920&ra=fit",
-     "c": ""
-    },
-    {
-     "u": "https://images.trvl-media.com/lodging/2000000/1790000/1785000/1784957/a20b4f3d.jpg?impolicy=resizecrop&rw=1920&ra=fit",
-     "c": ""
-    },
-    {
-     "u": "https://images.trvl-media.com/lodging/2000000/1790000/1785000/1784957/eb1ba02c.jpg?impolicy=resizecrop&rw=1920&ra=fit",
-     "c": ""
-    },
-    {
-     "u": "https://images.trvl-media.com/lodging/2000000/1790000/1785000/1784957/8ecf8e4b.jpg?impolicy=resizecrop&rw=1920&ra=fit",
-     "c": ""
-    }
-   ]
-  },
-  "holiday-inn-express-suites-dallas-ft-worth-airport-south": {
-   "src": "expedia",
-   "photos": [
-    {
-     "u": "https://images.trvl-media.com/lodging/1000000/50000/41800/41729/c7bfd3f2.jpg?impolicy=resizecrop&rw=1920&ra=fit",
-     "c": ""
-    },
-    {
-     "u": "https://images.trvl-media.com/lodging/1000000/50000/41800/41729/8f5d5fb0.jpg?impolicy=resizecrop&rw=1920&ra=fit",
-     "c": ""
-    },
-    {
-     "u": "https://images.trvl-media.com/lodging/1000000/50000/41800/41729/415c6e33.jpg?impolicy=resizecrop&rw=1920&ra=fit",
-     "c": ""
-    },
-    {
-     "u": "https://images.trvl-media.com/lodging/1000000/50000/41800/41729/e9663da6.jpg?impolicy=resizecrop&rw=1920&ra=fit",
-     "c": ""
-    },
-    {
-     "u": "https://images.trvl-media.com/lodging/1000000/50000/41800/41729/ecbc5f50.jpg?impolicy=resizecrop&rw=1920&ra=fit",
-     "c": ""
-    }
-   ]
-  },
-  "ibis-styles-paris-cdg-airport-roissy": {
-   "src": "expedia",
-   "photos": [
-    {
-     "u": "https://images.trvl-media.com/lodging/1000000/20000/18100/18074/1f17ebdd.jpg?impolicy=resizecrop&rw=1920&ra=fit",
-     "c": ""
-    },
-    {
-     "u": "https://images.trvl-media.com/lodging/1000000/20000/18100/18074/5962e94c.jpg?impolicy=resizecrop&rw=1920&ra=fit",
-     "c": ""
-    },
-    {
-     "u": "https://images.trvl-media.com/lodging/1000000/20000/18100/18074/906cedb9.jpg?impolicy=resizecrop&rw=1920&ra=fit",
-     "c": ""
-    },
-    {
-     "u": "https://images.trvl-media.com/lodging/1000000/20000/18100/18074/bbf64ad8.jpg?impolicy=resizecrop&rw=1920&ra=fit",
-     "c": ""
-    },
-    {
-     "u": "https://images.trvl-media.com/lodging/1000000/20000/18100/18074/e8ebe5da.jpg?impolicy=resizecrop&rw=1920&ra=fit",
-     "c": ""
-    },
-    {
-     "u": "https://images.trvl-media.com/lodging/1000000/20000/18100/18074/7a911fff.jpg?impolicy=resizecrop&rw=1920&ra=fit",
-     "c": ""
-    }
-   ]
-  },
-  "hotel-amade-chateau": {
-   "src": "expedia",
-   "photos": [
-    {
-     "u": "https://images.trvl-media.com/lodging/5000000/4370000/4364600/4364581/faabc347.jpg?impolicy=resizecrop&rw=1920&ra=fit",
-     "c": ""
-    },
-    {
-     "u": "https://images.trvl-media.com/lodging/5000000/4370000/4364600/4364581/f34ea293.jpg?impolicy=resizecrop&rw=1920&ra=fit",
-     "c": ""
-    },
-    {
-     "u": "https://images.trvl-media.com/lodging/5000000/4370000/4364600/4364581/cced402e.jpg?impolicy=resizecrop&rw=1920&ra=fit",
-     "c": ""
-    },
-    {
-     "u": "https://images.trvl-media.com/lodging/5000000/4370000/4364600/4364581/cc18ebb7.jpg?impolicy=resizecrop&rw=1920&ra=fit",
-     "c": ""
-    },
-    {
-     "u": "https://images.trvl-media.com/lodging/5000000/4370000/4364600/4364581/9dbd626e.jpg?impolicy=resizecrop&rw=1920&ra=fit",
-     "c": ""
-    },
-    {
-     "u": "https://images.trvl-media.com/lodging/5000000/4370000/4364600/4364581/b24f9527.jpg?impolicy=resizecrop&rw=1920&ra=fit",
-     "c": ""
-    },
-    {
-     "u": "https://images.trvl-media.com/lodging/5000000/4370000/4364600/4364581/207ac919.jpg?impolicy=resizecrop&rw=1920&ra=fit",
-     "c": ""
-    }
-   ]
-  },
-  "heights-melasti-bali": {
-   "src": "own",
-   "photos": [
-    {
-     "u": "https://uncharteditinerary.com/assets/stay-photos/heights-melasti-bali/living.webp",
-     "c": "Living room and kitchen"
-    },
-    {
-     "u": "https://uncharteditinerary.com/assets/stay-photos/heights-melasti-bali/bedroom.webp",
-     "c": "Bedroom"
-    },
-    {
-     "u": "https://uncharteditinerary.com/assets/stay-photos/heights-melasti-bali/bath.webp",
-     "c": "Garden bathroom"
-    }
-   ]
-  },
-  "villa-palladio-jaipur": {
-   "src": "official",
-   "photos": [
-    {
-     "u": "https://www.thehotelguru.com/_images/64/d5/64d58bae8f8012ac8fd01359116fe21f/s1654x900.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://www.thehotelguru.com/_images/07/72/07723d385e9af349384e26ee040236cb/s1654x900.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://www.thehotelguru.com/_images/22/c3/22c31bdc21c5a47c9fd6cbdd868d2c27/s1654x900.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://www.thehotelguru.com/_images/64/79/6479354663c008e116a9de1723673592/s1654x900.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://www.thehotelguru.com/_images/86/c1/86c19cf6bd8c11f6fb8c59fa33074b1b/s1654x900.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://www.thehotelguru.com/_images/ce/24/ce24f72cf02fdd89ca2004d4ace16b72/s1654x900.jpg",
-     "c": ""
-    }
-   ]
-  },
-  "playa-luxury-cayo-guillermo": {
-   "src": "official",
-   "photos": [
-    {
-     "u": "https://www.gaviotahotels.com/dam/ADG-GaviotaHotels/hoteles/fotos-bien-nombradas/jardines-del-rey/hotel-playa-cayo-guillermo/habitaciones/luxury-presidential-suite-hemingway-/PRESIDENTIAL-WATER-VILLA-.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://www.gaviotahotels.com/dam/ADG-GaviotaHotels/hoteles/fotos-bien-nombradas/jardines-del-rey/hotel-playa-cayo-guillermo/habitaciones/luxury-water-villa/PLAYA-PILAR-WATER-VILLA-.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://www.gaviotahotels.com/dam/ADG-GaviotaHotels/hoteles/fotos-bien-nombradas/jardines-del-rey/hotel-playa-cayo-guillermo/habitaciones/luxury-garden-villa/SUNSET-VILLA-WITH-PRIVATE-POOL.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://www.gaviotahotels.com/dam/ADG-GaviotaHotels/hoteles/fotos-bien-nombradas/jardines-del-rey/hotel-playa-cayo-guillermo/habitaciones/luxury-ocean-view/DELUXE-ROOM-OCEAN-FRONT.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://www.gaviotahotels.com/dam/ADG-GaviotaHotels/hoteles/fotos-bien-nombradas/jardines-del-rey/hotel-playa-cayo-guillermo/habitaciones/luxury-suites/DELUXE-OCEAN-SUITE.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://www.gaviotahotels.com/dam/ADG-GaviotaHotels/hoteles/fotos-bien-nombradas/jardines-del-rey/hotel-playa-cayo-guillermo/habitaciones/luxury-water-villa/PLAYA-PILAR-WATER-VILLA---2-.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://www.gaviotahotels.com/dam/ADG-GaviotaHotels/hoteles/fotos-bien-nombradas/jardines-del-rey/hotel-playa-cayo-guillermo/habitaciones/luxury-garden-villa/SUNSET-VILLA-INTERIOR-.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://www.gaviotahotels.com/dam/ADG-GaviotaHotels/hoteles/fotos-bien-nombradas/jardines-del-rey/hotel-playa-cayo-guillermo/habitaciones/luxury-ocean-view/DELUXE-ROOM-OCEAN-VIEW.jpg",
-     "c": ""
-    }
-   ]
-  },
-  "the-boatshed-waiheke": {
-   "src": "official",
-   "photos": [
-    {
-     "u": "https://www.boutiquehotels.co.nz/wp-content/uploads/2026/08/boatshed-1800x1012.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://www.boutiquehotels.co.nz/wp-content/uploads/2021/01/Boatshed-Exterior-evening-2400-x-1000-2048x853.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://www.boutiquehotels.co.nz/wp-content/uploads/2021/02/The-Boatshed-Lighthouse-Suite.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://www.boutiquehotels.co.nz/wp-content/uploads/2021/05/Boatshed-1920-x-1080.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://www.boutiquehotels.co.nz/wp-content/uploads/2021/01/Boatshed-Owners-Cottage-Private-pool.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://www.boutiquehotels.co.nz/wp-content/uploads/2021/01/Bridge-Suite-2.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://www.boutiquehotels.co.nz/wp-content/uploads/2021/01/Bungalows-Gazebo.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://www.boutiquehotels.co.nz/wp-content/uploads/2021/01/Boatshed-Watertower-roof.jpg",
-     "c": ""
-    }
-   ]
-  },
-  "emirates-one-only-wolgan-valley": {
-   "src": "official",
-   "photos": [
-    {
-     "u": "https://img.theopeninglist.com/storage/v1/object/public/hotels/Australasia/New%20Zealand/Blue%20Mountains/Emirates_Wolgan_Valley_a_Ritz-Carlton_Lodge1.png.webp",
-     "c": ""
-    },
-    {
-     "u": "https://wil-assets.spicyweb.net.au/main/NSW%E2%80%94ACCOMMODATION/EMIRATES/Emirates-OneOnly-Wolgan-Valley_Blue-Mountains_Lodge-Aerial-Mist.webp",
-     "c": ""
-    },
-    {
-     "u": "https://img.theopeninglist.com/storage/v1/object/public/hotels/Australasia/New%20Zealand/Blue%20Mountains/Emirates_Wolgan_Valley_a_Ritz-Carlton_Lodge_-_Bedroom1.png.webp",
-     "c": ""
-    },
-    {
-     "u": "https://img.theopeninglist.com/storage/v1/object/public/hotels/Australasia/New%20Zealand/Blue%20Mountains/Emirates_Wolgan_Valley_a_Ritz-Carlton_Lodge_-_Restaurant1.png.webp",
-     "c": ""
-    },
-    {
-     "u": "https://img.theopeninglist.com/storage/v1/object/public/hotels/Australasia/New%20Zealand/Blue%20Mountains/Emirates_Wolgan_Valley_a_Ritz-Carlton_Lodge_-_Country_kitchen1.png.webp",
-     "c": ""
-    },
-    {
-     "u": "https://c.ekstatic.net/ecl/destinations/asia-and-the-pacific/australia/resort-wolgan-valley-view-w1920x480.jpg?h=W91f3z_EV5aXggCWzoeoFQ",
-     "c": ""
-    }
-   ]
-  },
-  "blantyre": {
-   "src": "official",
-   "photos": [
-    {
-     "u": "https://five-star-alliance.s3.amazonaws.com/field/image/nodes/2022/48229/01outsidebuildingcloseup1_0.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://ak-d.tripcdn.com/images/220k0z000000n78r22C5C_R_960_660_R5_D.jpg",
      "c": ""
     }
    ]
