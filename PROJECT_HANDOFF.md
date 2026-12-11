@@ -1409,3 +1409,30 @@ Next: about a week after the change goes live (so around 18 Dec), Oliver clicks 
 1. DONE: every link to another site on stayodds.com opens in a new tab. build_stayodds_domain.py `external_links_new_tab` adds target="_blank" rel="noopener" to static <a> tags; the inline script #so-new-tab handles links added by JavaScript.
 2. DONE: when hotels share the same StayOdds %, the one with more guest reviews goes first instead of A to Z. Website: assets/compare.js `soRevCount`. App: compare.tsx and explore.tsx (shipped as an OTA).
 3. ON HOLD: StayOdds Top 100 (scripts/build_top100.py; the call is commented out in build_stayodds_domain.py). Oliver isn't convinced a pure-data "best hotel in the world" is fair: a small boutique, then InterContinental Danang, ranked too high. Options sent to him on 11 Dec: (1) "Most-loved hotels", guests only and honestly named; (2) a luxury qualifier first (MICHELIN Key, Forbes, 50 Best, La Liste or about £400+/night), then guests set the order; (3) ranked lists within peer groups (by region or type); (4) an unranked StayOdds 100 grouped by region. Waiting for his choice.
+
+## 11 Dec 2026 (evening, later): Top 10 lists + every Maldives resort (cloud chat "insights/prices")
+Oliver chose (17:57):
+- "StayOdds Top 10": top-class hotels ranked by guests.
+- "Guest Favourites": the top 50 at any price.
+- A Top 10 for each country.
+- The Maldives list has to be complete.
+
+Code: scripts/build_top_lists.py (it replaces build_top100.py). build_stayodds_domain.py calls it. It writes:
+- /top-10/
+- /guest-favourites/
+- /top-10/<country>/ for each country with at least 10 qualifying hotels.
+- The first two collections in data/stayodds-collections.json. The apps read these and keep the order, so no OTA is needed.
+
+The Maldives page is held by HOLD_COUNTRIES = {"Maldives"} until the new resorts have their scores.
+
+Maldives:
+1. data/named-hotels-2026-12-maldives.json lists 145 resorts (from luxatolls.com/resorts, checked against visitmaldives.com and the Ministry of Tourism register). Raffles Meradhoo was skipped because it is now The Halcyon and already in StayOdds.
+2. add-named-hotels added 144 of them. The held writes were sent with flush-supabase-queue (only_runs=48842227218).
+3. complete-hotels run 48842632255 was started at 18:01 to match LiteAPI ids and fill in photos, pins, guest scores and Google ids.
+4. Still to do:
+   - Flush that run's held writes.
+   - Get Google ratings for the new ids (Places is allowed while the free trial lasts) with new-hotels-paid-ratings, tripadvisor_ok=false.
+   - Collect Booking.com and Expedia scores in the browser.
+   - Galleries: at least 2 photos each.
+   - Remove any resort that has no listing anywhere.
+   - Then take "Maldives" out of HOLD_COUNTRIES.
