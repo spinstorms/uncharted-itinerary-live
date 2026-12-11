@@ -1,8 +1,7 @@
 """StayOdds ranked lists (Oliver, 11 Dec 2026):
 
-* /top-10/                The StayOdds Top 10: the world's best hotels. Only top-class hotels qualify (a nightly
-                          price of £400+ in our latest check, or 2-3 MICHELIN Keys, Forbes Five-Star or a World's
-                          50 Best place); then guest scores alone set the order. Awards only let a hotel in.
+* /top-10/                The StayOdds Top 10: the world's best hotels. Only hotels with an independent award qualify
+                          (a MICHELIN Key, Forbes Five-Star or World's 50 Best 1-100; price plays no part, Oliver 11 Dec); then guest scores alone set the order. Awards only let a hotel in.
 * /top-10/<country>/      The same, within one country (top 10 for each country with enough qualifying hotels).
 * /guest-favourites/      Guest Favourites: the 50 hotels guests rate highest, with no luxury test.
 
@@ -56,13 +55,12 @@ def _lead_img(h: dict, photos: dict, alt: str, eager: bool = False) -> str:
 TRUST_WEIGHT = 2000
 WORLD = {"sites": 3, "reviews": 1000}
 COUNTRY = {"sites": 2, "reviews": 500}
-LUX_PRICE_GBP = 400
 TOP_N = 10
 FAV_N = 50
 COUNTRY_MIN = 10  # a country gets its own Top 10 page when at least this many hotels qualify
 # countries whose list is held back until every hotel there is in StayOdds (Oliver 11 Dec: the Maldives list must be complete;
 # 144 resorts were added that day and are still getting their scores). Remove "Maldives" once they have them.
-HOLD_COUNTRIES = {"Maldives"}
+HOLD_COUNTRIES: set[str] = set()  # Maldives released 11 Dec once every resort had its scores
 
 
 def _closed(h: dict[str, Any]) -> bool:
@@ -93,15 +91,18 @@ def _awards(h: dict[str, Any]) -> list[str]:
                 out.append(v)
         m = re.search(r"No\. (\d+) (?:Hotel )?in the World", lab)
         if m:
-            out.append(f"World's 50 Best #{m.group(1)}")
+            tl = "travelandleisure" in str(a.get("sourceUrl", ""))
+            out.append(f"Travel + Leisure World's Best #{m.group(1)}" if tl else f"World's 50 Best #{m.group(1)}")
+        if lab.startswith("LaListe") and "La Liste Top 1000" not in out:
+            out.append("La Liste Top 1000")
     return out
 
 
 def is_top_class(h: dict[str, Any]) -> bool:
-    p = (h.get("priceSnapshot") or {}).get("nightlyGbp")
-    if isinstance(p, (int, float)) and p >= LUX_PRICE_GBP:
-        return True
-    return any(a.startswith(("2 MICHELIN", "3 MICHELIN", "Forbes Five", "World's 50 Best")) for a in _awards(h))
+    # Oliver 11 Dec: price is not a fair test of a great hotel (Bali, Thailand, Vietnam). Entry needs an independent award only.
+    # Oliver chose option B: inspector or expert-panel awards only. La Liste and Travel + Leisure are built from reviews and
+    # reader votes, so letting them in would count guest opinion twice. They still show on each hotel's write-up.
+    return any(a.startswith(("3 MICHELIN", "2 MICHELIN", "1 MICHELIN", "Forbes Five", "World's 50 Best")) for a in _awards(h))
 
 
 # Page artwork (Oliver 11 Dec, second pass): the laurel badge looked machine-made and text over photos was hard to read.
@@ -129,6 +130,11 @@ def _hero(rows: list[dict[str, Any]], photos: dict[str, list[str]], kicker: str,
             f'<figcaption>No. 1: <b>{esc(h["name"])}</b>, {esc(where)}</figcaption></figure>')
 
 
+from site_weights import SITE_CAP, _capped  # noqa: E402,F401
+
+SITE_MIN_REVIEWS = 100  # a review site only counts towards the 3 (or 2) sites a list needs if it has 100+ reviews
+
+
 def rank(hotels: list[dict[str, Any]], compute: Callable, min_sites: int, min_reviews: int,
          keep: Callable[[dict[str, Any]], bool] = lambda h: True) -> list[dict[str, Any]]:
     by_site: dict[str, list[float]] = defaultdict(list)
@@ -145,7 +151,7 @@ def rank(hotels: list[dict[str, Any]], compute: Callable, min_sites: int, min_re
             continue
         srcs = [s for s in _sources(h) if s["name"] in stats]
         n = sum(int(s["reviewCount"]) for s in srcs)
-        if len(srcs) < min_sites or n < min_reviews:
+        if sum(1 for s in srcs if int(s["reviewCount"]) >= SITE_MIN_REVIEWS) < min_sites or n < min_reviews:
             continue
         try:
             c = compute(h)
@@ -153,8 +159,10 @@ def rank(hotels: list[dict[str, Any]], compute: Callable, min_sites: int, min_re
             continue
         if c.get("guest100") is None or c.get("greatStayOdds") is None:
             continue
-        z = sum((100 * float(s["rating"]) / float(s["scale"]) - stats[s["name"]][0]) / stats[s["name"]][1] * int(s["reviewCount"])
-                for s in srcs) / n
+        w = _capped([int(s["reviewCount"]) for s in srcs])
+        wn = sum(w)
+        z = sum((100 * float(s["rating"]) / float(s["scale"]) - stats[s["name"]][0]) / stats[s["name"]][1] * wi
+                for s, wi in zip(srcs, w)) / wn
         guest = ((g_mean + z * g_sd) * n + g_mean * TRUST_WEIGHT) / (n + TRUST_WEIGHT)
         critic = c.get("critic100")
         market = critic * 0.35 + guest * 0.65 if critic is not None else guest
@@ -284,7 +292,8 @@ def _feature(i: int, r: dict[str, Any], photos: dict[str, list[str]], logos: dic
     aw = _awards(h)
     rec = []
     if aw:
-        rec.append(_join([re.sub(r"World's 50 Best #(\d+)", r"No. \1 in the World's 50 Best Hotels", a) for a in aw[:3]]))
+        rec.append(_join([re.sub(r"Travel \+ Leisure World's Best #(\d+)", r"No. \1 in Travel + Leisure's World's Best Hotels",
+                            re.sub(r"World's 50 Best #(\d+)", r"No. \1 in the World's 50 Best Hotels", a)) for a in aw[:3]]))
     for dn in (h.get("dining") or [])[:1]:
         if dn.get("name") and dn.get("distinction"):
             rec.append(f'{dn["distinction"]} for its restaurant {dn["name"]}')
@@ -337,12 +346,16 @@ def _method_top(min_sites: int, min_reviews: int) -> str:
         '<section class="co-guide" style="margin:26px 0 8px;max-width:780px;font-size:15.5px;line-height:1.6">'
         '<h2 style="font-size:18px;margin:0 0 6px">How the Top 10 is chosen</h2>'
         '<ol style="padding-left:20px;margin:6px 0">'
-        f'<li><b>Top-class hotels only.</b> To be considered, a hotel needs a nightly price of £{LUX_PRICE_GBP}+ in our latest check, or '
-        "2 or 3 MICHELIN Keys, a Forbes Five-Star rating or a place in the World's 50 Best Hotels. These only decide who gets in; "
+        "<li><b>Recognised hotels only.</b> To be considered, a hotel needs at least one independent award: a MICHELIN Key, "
+        "a Forbes Five-Star rating or a place in the World's 50 Best Hotels (1 to 100). All three are judged by inspectors or "
+        "expert panels. Price plays no part. These awards only decide who gets in; "
         'they never move a hotel up or down.</li>'
-        f'<li><b>Then guests decide the order.</b> We use guest scores from at least {min_sites} review sites and {min_reviews:,} reviews, '
+        f'<li><b>Then guests decide the order.</b> We use guest scores from at least {min_sites} review sites with 100+ reviews each, and {min_reviews:,} reviews in all, '
         "for the exact hotel you can book. Each site is compared with its own average, because some sites score every hotel "
         "higher than others do.</li>"
+        '<li><b>No one site decides.</b> Sites count by their number of reviews, but none can make up more than 40% of a hotel\'s '
+        'guest score. Otherwise one site with tens of thousands of glowing reviews, or two sites from the same company, would '
+        'drown out every other guest.</li>'
         '<li><b>More reviews, more trust.</b> A score from a few hundred guests is pulled toward the average, so a near-perfect '
         'score from 30,000 guests is not beaten by a perfect one from 300.</li>'
         '<li><b>Critics and our own stays</b> count as they do in every StayOdds %: published critic scores are 35% of the outside '
@@ -399,10 +412,10 @@ def write_top_lists(dist: Path, hotels: list[dict[str, Any]], template: str, com
 
     paths = []
     page("/top-10/", "StayOdds Top 10: the best hotels in the world",
-         "The world's 10 best hotels: top-class hotels ranked by what guests say on Google, Tripadvisor, Booking.com and Expedia.",
+         "The world's 10 best hotels: award-winning hotels ranked by what guests say on Google, Tripadvisor, Booking.com and Expedia.",
          "StayOdds Top 10", "The best hotels in the world",
-         f"Ten top-class hotels that guests rate highest, from {sum(r['reviews'] for r in world_top):,} reviews. "
-         "Awards and price only decide who is considered; guests decide the order.",
+         f"Ten award-winning hotels that guests rate highest, from {sum(r['reviews'] for r in world_top):,} reviews. "
+         "Awards only decide who is considered; guests decide the order.",
          world_top, _method_top(WORLD["sites"], WORLD["reviews"]), True, ("STAYODDS", "TOP 10", "THE WORLD"))
     paths.append("/top-10/")
     page("/guest-favourites/", f"Guest Favourites: the {len(favs)} hotels guests love most",
@@ -414,7 +427,7 @@ def write_top_lists(dist: Path, hotels: list[dict[str, Any]], template: str, com
     paths.append("/guest-favourites/")
     for c in countries:
         p = f"/top-10/{_slug(c)}/"
-        scope = "the resorts of the Maldives" if c == "Maldives" else f"{len(by_country[c])} top-class hotels in {c}"
+        scope = "the resorts of the Maldives" if c == "Maldives" else f"{len(by_country[c])} award-winning hotels in {c}"
         page(p, f"The 10 best hotels in {c} | StayOdds Top 10",
              f"The 10 best hotels in {c}, ranked by guest reviews on Google, Tripadvisor, Booking.com and Expedia.",
              f"StayOdds Top 10 · {c}", f"The 10 best hotels in {c}",
@@ -435,7 +448,7 @@ def write_top_lists(dist: Path, hotels: list[dict[str, Any]], template: str, com
         rest = [c for c in cols.get("collections", []) if c.get("slug") not in ("top-100", "top-10", "guest-favourites")]
         cols["collections"] = [
             {"slug": "top-10", "title": "StayOdds Top 10", "short": "Top 10",
-             "sub": "The best hotels in the world: top-class hotels ranked by what guests say.", "ids": [r["h"]["id"] for r in world_top]},
+             "sub": "The best hotels in the world: award-winning hotels ranked by what guests say.", "ids": [r["h"]["id"] for r in world_top]},
             {"slug": "guest-favourites", "title": "Guest Favourites", "short": "Guest favourites",
              "sub": f"The {len(favs)} hotels guests rate highest, at any price.", "ids": [r["h"]["id"] for r in favs]},
         ] + rest

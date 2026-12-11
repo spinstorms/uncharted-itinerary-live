@@ -1194,7 +1194,10 @@ def combined_guest_score(gs: dict[str, Any] | None, ta: dict[str, Any] | None,
         return None
     counts = [int(p["reviewCount"] or 0) for p in parts]
     if sum(counts) > 0:
-        n100 = int(round(sum(p["normalized100"] * c for p, c in zip(parts, counts)) / sum(counts)))
+        from site_weights import _capped  # no one site over 40% of the score (Oliver 11 Dec)
+
+        w = _capped(counts)
+        n100 = int(round(sum(p["normalized100"] * c for p, c in zip(parts, w)) / sum(w)))
     else:
         n100 = int(round(sum(p["normalized100"] for p in parts) / len(parts)))
     total = sum(counts) or None

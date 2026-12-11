@@ -61,7 +61,7 @@ def main() -> int:
     photos = _photos()
     tpl = (ROOT / "guides" / "index.html").read_text(encoding="utf-8")
     title = "The Best Hotels in the World, Ranked With StayOdds | The Uncharted Itinerary"
-    desc = ("The Uncharted Itinerary's best hotels in the world: top-class hotels ranked by what guests say on Google, "
+    desc = ("The Uncharted Itinerary's best hotels in the world: award-winning hotels ranked by what guests say on Google, "
             "Tripadvisor, Booking.com and Expedia, using StayOdds.")
     head = tpl.split("<main>", 1)[0]
     head = re.sub(r"<title>.*?</title>", f"<title>{esc(title)}</title>", head, flags=re.S)
@@ -85,9 +85,9 @@ def main() -> int:
         '<div class="rev-card"><span class="faq-kicker is-orange">Best hotels in the world</span>'
         '<h1 style="margin:6px 0 10px;font-size:clamp(26px,4vw,38px);">The Uncharted Itinerary\'s Best Hotels in the World</h1>'
         '<p style="font-size:15.5px;color:#475569;line-height:1.68;margin:0;">We stay in a lot of hotels, but no one can stay in all of them. '
-        'So this list uses StayOdds, the hotel scoring site we built, to rank the world\'s top-class hotels by what guests actually say '
+        'So this list uses StayOdds, the hotel scoring site we built, to rank the world\'s award-winning hotels by what guests actually say '
         f'across Google, Tripadvisor, Booking.com and Expedia: {sum(r["reviews"] for r in world):,} reviews behind the top ten alone. '
-        "Awards and price only decide which hotels are considered; guests decide the order.</p></div>"
+        "Awards only decide which hotels are considered; guests decide the order.</p></div>"
         f'<section class="rev-card"><h2 style="margin:0 0 14px;font-size:22px;">The top 10</h2><div class="rev-photo-grid">'
         + "".join(card(i, r, photos) for i, r in enumerate(world, 1)) + "</div>"
         f'<p class="rev-credit" style="margin-top:14px">The % is each hotel\'s StayOdds score. '

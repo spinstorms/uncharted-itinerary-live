@@ -101,7 +101,7 @@ PAGES: dict[str, dict[str, str]] = {
         <h2>1. The StayOdds Percentage (0&ndash;100%)</h2>
         <p>Each hotel&rsquo;s StayOdds score blends only the verified numeric signals available for that property:</p>
         <ul>
-          <li><strong>Verified Guest Consensus:</strong> Normalized guest ratings from public review platforms (Google Reviews and Tripadvisor, weighted by review volume where available) so real paying travellers carry primary weight.</li>
+          <li><strong>Verified Guest Consensus:</strong> Normalized guest ratings from public review platforms (Google Reviews and Tripadvisor, weighted by review volume where available, with no single site counting for more than 40% of the guest score) so real paying travellers carry primary weight.</li>
           <li><strong>Sourced Editorial Critics &amp; Official Awards:</strong> Direct, linked ratings from established hotel critics alongside official distinctions including MICHELIN Keys (1, 2, or 3 Keys), Forbes Travel Guide Star Awards, The World&rsquo;s 50 Best Hotels, La Liste, and Travel + Leisure World&rsquo;s Best.</li>
           <li><strong>First-Hand Uncharted Stay Score:</strong> For the {{VISITED_HOTELS}} properties we have personally stayed at and filmed, our own scored stay is blended directly into the StayOdds percentage and clearly badged as <em>First-Hand Verified</em>.</li>
         </ul>
