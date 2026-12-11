@@ -4,6 +4,12 @@
 
 A summary for the next agent. Read this first; only open the files it points to.
 
+> ## 11 Dec 2026 (cloud chat, BA800 flight day): Supabase functions now deploy from GitHub
+> 1. Oliver added the repo secret `SUPABASE_ACCESS_TOKEN` (Supabase personal access token).
+> 2. New workflow `.github/workflows/deploy-supabase-functions.yml`: runs on pushes to main that touch `supabase/functions/**` (deploys the changed functions) and by hand (Actions > Deploy Supabase functions > Run workflow, optional list of names). It reads each function's current Verify JWT setting from the Supabase API and keeps it (flight-status = on, live-activity-push = off). **No more dashboard pasting.**
+> 3. Deployed (run 48792086043, success): **flight-status** with 6 Aviationstack checks per flight (A 8h-2h, B 2h-60m, C last 60m for the gate, D 15-90 min after departure, M halfway through the flight, E 10 min before to 60 min after landing for the belt; needs `arriveUtc`, sent by app OTAs from 11 Dec; monthly cap 90 unchanged) and **live-activity-push** passing delayMinutes/departNew/arriveNew/baggage/arriveTerminal/cancelled through every 5-minute push. Smoke test: flight-status answers `too_early` for a future flight (no paid lookup).
+> 4. App side (stayscore-app, branch app-duo-foldables-and-website-parity): see CLAUDE_HANDOVER.md "START HERE (11 Dec, for Claude Code on the Mac)" for the next build 1.3.4 (N93-N97, none compiled yet).
+
 
 
 > ## ⚠️ VERY IMPORTANT: MUST DO IN THE NEXT APP BUILD (Oliver asked more than once; missed in 1.2.0)

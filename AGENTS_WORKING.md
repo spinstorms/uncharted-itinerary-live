@@ -15,7 +15,6 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 ## Now
 
-- 2026-12-11 13:25 · cloud chat "BA800 flight day": deploying edge functions flight-status + live-activity-push via a new GitHub workflow (.github/workflows/deploy-supabase-functions.yml); files: supabase/functions/flight-status/index.ts, supabase/functions/live-activity-push/index.ts, that workflow.
 
 - 2026-12-10 19:40 · Claude Code (Mac) "stayodds flight day": DONE Heights Melasti uses Oliver's own villa photos (assets/card-photos + assets/stay-photos/heights-melasti-bali, data/hotel-gallery.json); flight-status edge function: not_found cached 6 h not 60 days, API errors never cached, airline from the operating row (BA800 said Qatar Airways). Function to be redeployed in the Supabase dashboard.
 
@@ -28,6 +27,7 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 
 ## Done today
+- 11 Dec 13:30 cloud chat "BA800 flight day": Supabase functions deploy from GitHub (deploy-supabase-functions.yml); flight-status (6 checks) and live-activity-push deployed and answering; claim released.
 - 10 Dec cloud chat "agent onboarding / site parity": rate cards collapse to price + button (app OTA b28bb1e, site build), Score of the Day + Near you band on stayodds.com home, PROJECT_HANDOFF updated; claim released.
 - 9 Dec 23:59 Claude Code (Mac) "App Store 1.3.1 listing": iOS 1.3.1 created in App Store Connect (not submitted), build 46, AI-led English text + v10 iPhone screenshots (stayscore-app 9de9f28); claim released.
 - 9 Dec 23:00 Claude Code (Mac) "PostRelay": checked PostRelay privacy/terms; they already name Little Italy (Eastbourne) Limited as publisher, no change needed. Claim released.
