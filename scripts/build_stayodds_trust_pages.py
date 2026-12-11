@@ -61,6 +61,18 @@ PAGES: dict[str, dict[str, str]] = {
       </section>
 
       <section class="so-trust-card">
+        <h2>How we check the numbers</h2>
+        <p>Every guest score on StayOdds is copied from the site that publishes it, with the number of reviews behind it: Google, Tripadvisor, Booking.com, Expedia and other booking sites. We only use a listing when it is the exact hotel you would book. If a resort shares one listing with a separate villa or tower, that part gets no guest score rather than borrowing one. When a hotel is renamed or rebuilt, its older reviews are not carried over.</p>
+        <p>Critic scores come from published reviews that give a number, such as Forbes or LaListe. Awards like MICHELIN Keys are listed by name and linked to the source, but never turned into points. Prices are real nightly rates from our own checks, dated, and never estimated.</p>
+        <p>Hotels close, reopen and change hands. When we learn a hotel has closed for good, it leaves the list. When it is closed for a renovation or a rebuild, its page says so, with the reopening plans the owners have published.</p>
+      </section>
+
+      <section class="so-trust-card">
+        <h2>Our own stays</h2>
+        <p>Oliver and Novi pay for their own rooms, film the stay and score it out of 25 across six categories: value, the room, facilities, resort feel, food, and service. Those scores, and the written reviews that go with them, make up the first-hand part of StayOdds. Where we have stayed, our score counts for 70% of the hotel's StayOdds percentage, and guests and critics make up the rest.</p>
+      </section>
+
+      <section class="so-trust-card">
         <h2>The StayOdds app and The Uncharted Itinerary</h2>
         <p>StayOdds is available on the web at <a href="https://stayodds.com/">stayodds.com</a> and in the <a href="https://apps.apple.com/app/id6839838086" target="_blank" rel="noopener noreferrer">iPhone app</a> (Android coming soon). For full room tours and written reviews, visit <a href="https://uncharteditinerary.com/">uncharteditinerary.com</a>.</p>
         <div class="so-trust-links">

@@ -75,6 +75,43 @@ COLLECTIONS: list[dict[str, Any]] = [
      "test": lambda h, t: bool(re.search(r"\bdesert\b|\bdunes?\b|sahara|wadi|canyon point|kalahari|sossusvlei|atacama", t))},
 ]
 
+# Written guide for each collection (Oliver 11 Dec 2026: AdSense wants more original writing on stayodds.com)
+GUIDE_TEXT: dict[str, str] = {
+    "overwater-villas": "An overwater villa is worth the money when the water under it is worth looking at. Ask which side of the jetty the villa faces: sunset villas cost more and get the evening light, sunrise villas are often calmer and cheaper. Check that the ladder goes straight into swimmable water rather than a shallow sandbank, and whether the house reef is close enough to snorkel from the deck. Seaplane transfers and meal plans can add as much as the room itself, so compare the full price.",
+    "safari-lodges": "The lodge matters less than the land it sits on. A camp inside a private concession can drive off-road and run night drives, which most national-park camps cannot, and that decides how close you get. Look at the number of guests per vehicle, whether game drives and park fees are included, and the season: the dry months put the animals around the waterholes, while the green season brings lower prices and newborn animals.",
+    "ski-hotels": "For a ski trip the location within the resort counts as much as the hotel. Ski-in, ski-out sounds simple but often means a short walk or a shuttle, so read the small print. Boot rooms, a ski valet and lift-pass sales at the desk save a lot of time each morning. Early and late season bring the best prices, while snow is surest from mid January to early March in the Alps.",
+    "adults-only": "Adults-only can mean very different things. Some hotels never take children, others only keep certain pools or restaurants adult-only, and a few set the age limit at 12 or 16. Read the policy before you book. The best ones use the quiet well, with more space around the pool, later dinners and fewer room types.",
+    "private-islands": "On a private island the island is the hotel, so everything from food to transfers costs island prices. Find out how you get there and how long it takes, whether meals and drinks are included, and how many other guests share the island. With only a few villas, the quality of the staff shapes the whole stay, which is why guest reviews matter here more than usual.",
+    "ryokans": "A ryokan stay is built around the evening: a long kaiseki dinner, often served in your room, then the hot-spring baths. Check whether your room has its own open-air bath or whether you use the shared baths, which may have set hours for men and women. Most ryokans include dinner and breakfast in the price, so compare like with like, and expect futons on tatami in traditional rooms.",
+    "castles-and-palaces": "A grand building does not always make a comfortable hotel. In castles and palaces, room sizes and views vary a lot between the historic wing and newer extensions, so ask which part your room is in. Thick walls can mean weak wifi and few lifts. The best of them keep the history while running like a modern luxury hotel.",
+    "desert-escapes": "Desert hotels are about space, silence and the sky. Days can be very hot and nights cold, so check when the pools are heated and when activities run. Most offer dune drives, camel rides or stargazing; see which are included. The best months are usually the cooler ones, from October to April north of the equator.",
+    "northern-lights": "Seeing the aurora takes darkness, clear skies and luck. These hotels sit far enough north to see it on a good night between September and March. Choose a place away from town lights, stay three nights or more to give the weather a chance, and look for hotels that offer a wake-up call when the lights appear or rooms with glass roofs.",
+    "christmas-markets": "These hotels are close enough to a well-known Christmas market to walk there and back. Most markets open from late November to Christmas Eve, and a few stay on into early January. Weekends are busy and prices rise, so a midweek stay gets you quieter stalls and better room rates.",
+    "winter-sun": "These hotels are warm when Europe is cold, from December to March. Check the local rainy season before you book: the Caribbean, the Gulf and the Indian Ocean are at their best in this window, while parts of Southeast Asia can still be wet. School holidays push prices up sharply over Christmas and February half-term.",
+    "budget-gems": "Here guest scores are high and prices are low for the area. A budget gem usually means a smaller hotel that does a few things very well, such as a friendly team, a good breakfast or a great location, rather than one with every facility. Check what is included and how far it is from what you want to see.",
+}
+
+
+def _guide_html(c: dict[str, Any], rows: list[dict[str, Any]], score) -> str:
+    txt = GUIDE_TEXT.get(c["slug"], "")
+    countries = sorted({h.get("country") for h in rows if h.get("country")})
+    top = [h for h in rows[:3]]
+    facts = f"This list has {len(rows)} hotels in {len(countries)} {'country' if len(countries) == 1 else 'countries'}."
+    if top:
+        names = [f"{h['name']} ({score(h)})" if score(h) is not None else h["name"] for h in top]
+        facts += " The highest scored are " + (", ".join(names[:-1]) + " and " + names[-1] if len(names) > 1 else names[0]) + "."
+    prices = sorted(int((h.get("priceSnapshot") or {}).get("nightlyGbp")) for h in rows
+                    if isinstance((h.get("priceSnapshot") or {}).get("nightlyGbp"), (int, float)) and (h.get("priceSnapshot") or {}).get("nightlyGbp") > 0)
+    if len(prices) >= 3:
+        mid = prices[len(prices) // 2]
+        facts += f" In our latest price check, rooms ran from £{prices[0]:,} to £{prices[-1]:,} a night, with half of them under £{mid:,}."
+    filmed = sum(1 for h in rows if h.get("visitedByUs"))
+    if filmed:
+        facts += f" We have stayed at and filmed {filmed} of them ourselves."
+    return (f'<section class="co-guide" style="margin:6px 0 18px;max-width:780px;font-size:15.5px;line-height:1.6">'
+            + (f'<h2 style="font-size:18px;margin:0 0 6px">What to look for</h2><p>{esc(txt)}</p>' if txt else "")
+            + f'<p>{esc(facts)}</p></section>')
+
 def _lat(h: dict[str, Any]) -> float | None:
     try:
         return float(h.get("lat"))
@@ -370,6 +407,7 @@ def write_collections(dist: Path, hotels: list[dict[str, Any]], template: str, c
             f'<main><div class="al-wrap"><div class="al-eyebrow">Collections</div><h1>{esc(c["title"])}</h1>'
             f'<p class="al-sub">{esc(c["sub"])} {len(rows)} hotels.</p>'
             f'<nav class="co-tabs" aria-label="Collections">{tabs(c["slug"])}</nav>'
+            f'{_guide_html(c, rows, score)}'
             f'<ol class="co-grid">{"".join(_card(i, h, score(h), photos, logos) for i, h in enumerate(rows, 1))}</ol>'
             '<p class="al-note" style="margin-top:22px">Ranked by StayOdds score (verified guests, published critics and our own filmed stays). '
             'A hotel is listed when its own description or location places it in this collection. '
