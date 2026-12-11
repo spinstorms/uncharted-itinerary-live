@@ -57,5 +57,5 @@ jobs:
             flag=""
             [ "$verify" = "false" ] && flag="--no-verify-jwt"
             echo "== $fn (verify_jwt=$verify)"
-            supabase functions deploy "$fn" --project-ref "$PROJECT_REF" $flag --use-api
+            supabase functions deploy "$fn" --project-ref "$PROJECT_REF" $flag --use-api --yes
           done
