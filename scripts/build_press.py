@@ -99,8 +99,8 @@ NEW_136 = [
     ("A taxi card that speaks", "The card goes to full brightness and keeps the screen on. StayOdds reads the address and phrases aloud in the local language, which in Hong Kong means Cantonese."),
     ("Add to Calendar", "Stays and flights go into the phone's calendar."),
     ("Reminders as proper banners", "StayOdds asks once, when your first trip gets dates. The check-in day reminder comes at 8:30."),
-    ("A bedside clock for the whole night", "It dims, stays on until morning and wakes you with a soft chime."),
-    ("Rating prompt", "StayOdds asks for a rating once a trip has finished."),
+    ("A bedside clock for the whole night", "It dims and stays on until morning, and a soft chime tells you the wake-up alarm is set."),
+    ("Rating prompt", "When you open the recap of a finished trip, the phone's own rating box may ask you to rate StayOdds."),
 ]
 
 NEW_SHOTS = [  # iPhone Duo captures, 11 Dec 2026 (stayscore-app press-shots/2026-12-11)
