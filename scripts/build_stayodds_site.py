@@ -1275,6 +1275,86 @@ def voices_section_html(h: dict[str, Any]) -> str:
       <div class="detail-two-col">{left}{right}</div></section>'''
 
 
+
+def _in_brief_html(h: dict[str, Any], o: dict[str, Any], gr: dict[str, Any], price_medians: dict[str, Any] | None,
+                   best_lbl: str, best_reason: str) -> str:
+    """A short written summary of the facts on the page, unique to each hotel (Oliver 11 Dec 2026: AdSense found the
+    directory pages thin, but he wants every hotel page to stay in Google). Only facts the page already holds: no
+    invented claims, no estimates."""
+    import hashlib as _hb
+    pick = int(_hb.md5(h.get("id", "").encode()).hexdigest(), 16)
+    def v(*opts):
+        return opts[pick % len(opts)]
+    name = h.get("name") or ""
+    loc = ", ".join(x for x in [h.get("location"), h.get("country")] if x)
+    out: list[str] = []
+    brand = (h.get("brand") or "").strip()
+    generic = brand.lower() in ("", "boutique", "independent", "luxury")
+    kind = "an independent hotel" if generic else f"a {brand} hotel"
+    first = f"{name} is {kind} in {loc}" if loc else name
+    if o.get("greatStayOdds") is not None:
+        first += v(f", with a StayOdds score of {o['greatStayOdds']}%.", f". It scores {o['greatStayOdds']}% on StayOdds.")
+    else:
+        first += "."
+    out.append(first)
+    vg = o.get("vg") or {}
+    srcs = [x for x in (vg.get("sources") or []) if x.get("reviewCount")]
+    if vg.get("reviewCount") and srcs:
+        names = [("verified booking sites" if str(x.get("name")).lower().startswith("verified") else x.get("name")) for x in srcs]
+        nm = names[0] if len(names) == 1 else ", ".join(names[:-1]) + " and " + names[-1]
+        out.append(v(f"Guests give it {vg.get('normalized100')} out of 100 across {int(vg['reviewCount']):,} reviews on {nm}.",
+                     f"Across {int(vg['reviewCount']):,} reviews on {nm}, guests rate it {vg.get('normalized100')} out of 100."))
+    crit = o.get("scoredEditorial") or []
+    if crit and o.get("critic100") is not None:
+        outlets = [c.get("sourceName") for c in crit if c.get("sourceName")][:3]
+        ol = outlets[0] if len(outlets) == 1 else ", ".join(outlets[:-1]) + " and " + outlets[-1] if outlets else "published critics"
+        line = f"Published critic scores from {ol} average {o['critic100']}."
+        if o.get("guest100") is not None:
+            d = int(o["guest100"]) - int(o["critic100"])
+            if abs(d) >= 3:
+                line += f" Guests rate it {abs(d)} points {'higher' if d > 0 else 'lower'} than the critics do."
+            else:
+                line += " Guests and critics broadly agree."
+        out.append(line)
+    a = (gr or {}).get("area")
+    if a and a.get("of", 0) >= 3:
+        def _ord(n: int) -> str:
+            return f"{n}{'th' if 10 <= n % 100 <= 20 else {1: 'st', 2: 'nd', 3: 'rd'}.get(n % 10, 'th')}"
+        if a["rank"] == 1:
+            out.append(f"Guests rate it the best of the {a['of']} {a['group']} hotels we track.")
+        else:
+            out.append(v(f"Of the {a['of']} {a['group']} hotels on StayOdds, guests rank it {_ord(a['rank'])}; {a['top']} leads with {a['topScore']}.",
+                         f"It sits {_ord(a['rank'])} of {a['of']} {a['group']} hotels by guest score, behind {a['top']} ({a['topScore']})."))
+    snap = h.get("priceSnapshot") or {}
+    gbp = snap.get("nightlyGbp")
+    if isinstance(gbp, (int, float)) and gbp > 0:
+        src = "on Booking.com" if str(snap.get("source") or "").startswith("Booking") else "in our latest price check"
+        line = f"Rooms started at £{int(gbp):,} a night {src}"
+        med = None
+        if price_medians:
+            if h.get("country") in price_medians.get("country", {}):
+                med = (price_medians["country"][h["country"]], h["country"])
+            elif h.get("region") in price_medians.get("region", {}):
+                med = (price_medians["region"][h["region"]], h["region"])
+        if med:
+            (mg, _mc), scope = med
+            pct = int(round((float(gbp) - mg) / mg * 100))
+            line += (", about the typical price for " + scope if abs(pct) <= 5 else
+                     f", {abs(pct)}% {'below' if pct < 0 else 'above'} the typical luxury price in {scope} (£{mg:,})")
+        out.append(line + ".")
+    aw = [x.get("label") for x in (o.get("awards") or []) if x.get("label")]
+    if aw:
+        bodies = [x.get("awardBody") for x in (o.get("awards") or []) if x.get("awardBody")]
+        out.append(f"Recognition includes {aw[0]}" + (f" from {bodies[0]}" if bodies and bodies[0] not in aw[0] else "")
+                   + (f", plus {len(aw) - 1} more award{'s' if len(aw) > 2 else ''}" if len(aw) > 1 else "") + ".")
+    st = str(h.get("propertyStatus") or "")
+    if best_lbl and best_reason:
+        out.append(f"The best time to go is {best_lbl}: {best_reason[:1].lower() + best_reason[1:]}.")
+    if len(out) < 3:
+        return ""
+    return (f'<section class="so2-section" id="in-brief"><h2 class="so2-h2">{esc(name)} in brief</h2>'
+            f'<p class="so3-text" style="font-size:15.5px;line-height:1.6">{esc(" ".join(out))}</p></section>')
+
 def render_seo_page(
     h: dict[str, Any],
     o: dict[str, Any],
@@ -2358,7 +2438,7 @@ def render_seo_page(
   <link rel="shortcut icon" href="../../favicon.ico?v=4" />
   <link rel="apple-touch-icon" sizes="180x180" href="../../assets/stayodds-apple-touch-icon.png?v=3" />
   <meta name="google-adsense-account" content="ca-pub-4618281487216833" />
-  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4618281487216833" crossorigin="anonymous"></script>
+  {'<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4618281487216833" crossorigin="anonymous"></script>' if h.get("visitedByUs") else ''}
   <title>{esc(title_text)}</title>
   <meta name="description" content="{esc(meta_desc)}" />
   <link rel="canonical" href="{esc(canonical)}" />
@@ -2438,6 +2518,7 @@ def render_seo_page(
           {so_highlights_html}
         </div>
       </section>
+      {_in_brief_html(h, o, gr, price_medians, best_months_lbl, best_months_reason)}
       <div class="so3-stack">{so_voices_html}{so_love_html}</div>
       {so_dates_html}
       <div id="full-details" style="scroll-margin-top:84px"></div>
