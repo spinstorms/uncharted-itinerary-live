@@ -408,6 +408,31 @@ def write_404_page(out_dir: Path) -> None:
     )
 
 
+def write_apple_app_site_association(out_dir: Path) -> None:
+    """stayodds.com/.well-known/apple-app-site-association (Dec 2026, app 1.3.5): lets the StayOdds App Clip
+    (com.stayodds.app.Clip) open from hotel links, QR codes and NFC tags, and lets the full app open hotel pages as
+    universal links. No file extension, as Apple asks; the Pages deploy (upload-pages-artifact@v3) keeps the dot
+    folder, and Pages is deployed by a workflow, so there is no Jekyll step to drop it."""
+    team = "28FL3NRRMJ"
+    aasa = {
+        "applinks": {
+            "details": [
+                {
+                    "appIDs": [f"{team}.com.stayodds.app"],
+                    "components": [
+                        {"/": "/stayodds/?*", "comment": "hotel pages: the app opens the hotel"},
+                        {"/": "/hotel/?*", "comment": "older share links from the app"},
+                    ],
+                }
+            ]
+        },
+        "appclips": {"apps": [f"{team}.com.stayodds.app.Clip"]},
+    }
+    wk = out_dir / ".well-known"
+    wk.mkdir(parents=True, exist_ok=True)
+    (wk / "apple-app-site-association").write_text(json.dumps(aasa, indent=2) + "\n", encoding="utf-8")
+
+
 def write_pages_workflow(out_dir: Path) -> None:
     wf_dir = out_dir / ".github" / "workflows"
     wf_dir.mkdir(parents=True, exist_ok=True)
@@ -482,6 +507,7 @@ def main() -> None:
         f"User-agent: *\nAllow: /\n\nSitemap: {STAYODDS_URL}/sitemap.xml\n",
         encoding="utf-8",
     )
+    write_apple_app_site_association(DIST)
     if (ROOT / "ads.txt").exists():
         shutil.copy2(ROOT / "ads.txt", DIST / "ads.txt")
     # stayodds.com's own favicon.ico (Sun & Key), not the Uncharted Itinerary one
