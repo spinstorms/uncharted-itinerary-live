@@ -15,7 +15,6 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 ## Now
 
-- 2026-12-11 19:00 · Claude Code (Mac) "guide + press 1.3.4": adding the new flight-day, hotel, planning and foldable features plus a Claude credit to the user guide and press kit. Files: stayodds-src/guide/index.html, scripts/build_press.py.
 - 2026-12-11 18:25 · Claude Code (Mac) "fold + travel features": building 11 features in stayscore-app (hinge time dial, jet-lag plan, arrival card, taxi card, bedside clock, privacy fold, book-mode trip journal, packing list, booked-hotel price watch, road trip hotels). Files: components/TentFlightView*.tsx, TripHome.tsx, TripsBuilderScreen.tsx, RateScoutHomeCard.tsx, lib/priceWatch.ts, new lib/ + components/ files. Then build 1.3.4.
 - 2026-12-11 18:05 · cloud chat "insights/prices": adding every Maldives resort (data/named-hotels-2026-12-maldives.json, ~145 new) via add-named-hotels + complete-hotels; then Top 10 / Guest Favourites / country Top 10 pages (scripts/build_top100.py).
 
@@ -32,6 +31,7 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 
 ## Done today
+- 11 Dec 19:30 Claude Code (Mac) "guide + press 1.3.4": user guide has a "New: fold, fly and land" section (flight day, at your hotel, planning, foldables, coming next) and the press kit has New in 1.3.4 plus four feature cards, both with a credit to Claude; claim released.
 - 11 Dec · Claude Code (Mac) "open items": user guide has a "New: your travel day" section (flight card on the day, six live checks, auto Lock Screen card, Share, flight board, Around you, What I paid) and an updated flight tracking table; claim released.
 - 11 Dec 13:30 cloud chat "BA800 flight day": Supabase functions deploy from GitHub (deploy-supabase-functions.yml); flight-status (6 checks) and live-activity-push deployed and answering; claim released.
 - 10 Dec cloud chat "agent onboarding / site parity": rate cards collapse to price + button (app OTA b28bb1e, site build), Score of the Day + Near you band on stayodds.com home, PROJECT_HANDOFF updated; claim released.
