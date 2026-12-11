@@ -1,13 +1,13 @@
 """StayOdds Top 100 hotels in the world (stayodds.com/top-100/), Oliver 11 Dec 2026.
 
 Ranking (also explained on the page):
-1. Who qualifies: open, guest scores from at least 2 review sites, at least 500 reviews in total, and the usual
+1. Who qualifies: open, guest scores from at least 3 review sites, at least 1,000 reviews in total, and the usual
    exact-listing rules (a hotel only has a guest score when the listing is the exact bookable property).
 2. Each site is compared with itself: a hotel's score on a site is measured against that site's own average and
    spread across all StayOdds hotels (some sites are kinder than others), then the sites are combined, weighted by
    their review counts, and put back on Google's scale.
-3. More reviews, more trust: the result is pulled toward the average by the weight of 400 reviews, so a perfect
-   score from a few hundred guests can't beat a near-perfect one from tens of thousands.
+3. More reviews, more trust: the result is pulled toward the average by the weight of 2,000 reviews, so a perfect
+   score from a couple of thousand guests can't beat a near-perfect one from tens of thousands.
 4. Critics count 35% of the outside score where there are published critic scores; our own filmed stay counts 70%
    where we've stayed (the same weights as the StayOdds %).
 5. Ties: more reviews first.
@@ -24,9 +24,10 @@ from typing import Any, Callable
 from build_award_lists import PAGE_CSS, _shell
 from build_collections import CSS, SITE, _img_tag, _logo_for, _logos, _meta, _photos, esc
 
-MIN_SITES = 2
-MIN_REVIEWS = 500
-TRUST_WEIGHT = 400
+MIN_SITES = 3
+MIN_REVIEWS = 1000
+# Oliver 11 Dec: a small hotel with 1,679 reviews shouldn't top hotels with tens of thousands, so the review weight is strong
+TRUST_WEIGHT = 2000
 TOP_N = 100
 
 
@@ -126,7 +127,7 @@ def write_top100(dist: Path, hotels: list[dict[str, Any]], template: str, comput
                   i, json.dumps(r["h"]["name"], ensure_ascii=False), json.dumps(f"{SITE}/stayodds/{r['h']['id']}/"))
                   for i, r in enumerate(rows, 1))))
     lead = (f"These are the {len(rows)} hotels guests rate most highly, worldwide. The list is built from "
-            f"{total_rev:,} reviews of the exact hotels you can book, from at least two review sites each. "
+            f"{total_rev:,} reviews of the exact hotels you can book, from at least three review sites each. "
             + (f"{top_c[0][1]} has the most entries ({top_c[0][0]})"
                + (f", then {top_c[1][1]} ({top_c[1][0]})" if len(top_c) > 1 else "")
                + (f" and {top_c[2][1]} ({top_c[2][0]})" if len(top_c) > 2 else "") + "." if top_c else ""))
@@ -140,8 +141,8 @@ def write_top100(dist: Path, hotels: list[dict[str, Any]], template: str, comput
         '<li><b>Each site is compared with itself.</b> Some review sites score every hotel higher than others do. A hotel\'s '
         'score on each site is measured against that site\'s own average, and the sites are then combined by their number '
         'of reviews.</li>'
-        '<li><b>More reviews, more trust.</b> Scores from a few hundred guests are pulled slightly toward the average, so a '
-        'perfect score from 300 guests does not outrank a near-perfect one from 30,000.</li>'
+        '<li><b>More reviews, more trust.</b> Every score is pulled toward the average as if it had 2,000 extra average reviews, so a '
+        'perfect score from 1,500 guests does not outrank a near-perfect one from 30,000.</li>'
         '<li><b>Critics and our own stays.</b> Published critic scores make up 35% of the outside score where they exist, '
         'and where we have stayed and filmed, our own score counts for 70%, as in every StayOdds %.</li>'
         '<li><b>Ties.</b> When two hotels end up level, the one with more reviews goes first.</li></ol>'
@@ -169,7 +170,7 @@ def write_top100(dist: Path, hotels: list[dict[str, Any]], template: str, comput
         cols["collections"] = [c for c in cols.get("collections", []) if c.get("slug") != "top-100"]
         cols["collections"].insert(0, {
             "slug": "top-100", "title": f"StayOdds Top {len(rows)}", "short": f"Top {len(rows)}",
-            "sub": "The best-rated hotels in the world, from guest reviews on at least two sites, critics and our own stays.",
+            "sub": "The best-rated hotels in the world, from guest reviews on at least three sites, critics and our own stays.",
             "ids": [r["h"]["id"] for r in rows]})
         cols_file.write_text(json.dumps(cols, separators=(",", ":"), ensure_ascii=False), encoding="utf-8")
     except (OSError, ValueError):
