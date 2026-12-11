@@ -52,6 +52,10 @@ CSS = """
 """
 
 FEATURES = [
+    ("A flight board that uses the hinge", "Half-open a foldable such as iPhone Duo, Galaxy Z Fold or Pixel Fold on a flight day for a full-screen flight board with your hotel in it. The map stays on your plane, then zooms to the airport and your hotel after landing, with the hotel's StayOdds %, the drive time and your baggage belt. In the air, open the phone wider to see where the plane will be later."),
+    ("Taxi card and bedside clock", "The taxi card shows the driver your hotel's name and street in the local script, Thai for example. At night, stand a foldable half open for a dim amber clock with the sunrise time and tomorrow's weather."),
+    ("Road trip planner", "Choose a start, a finish and how many hours you want to drive each day, and StayOdds picks the three best hotels for each night."),
+    ("Price watch on booked stays", "StayOdds tells you when the hotel you've booked is cheaper than what you paid."),
     ("One honest score", "Every hotel gets a StayOdds %: the odds you'll have a great stay, built from verified guest reviews, published critics, major awards and our own filmed stays. Tap any score to see exactly how it was made."),
     ("{n:,} luxury hotels", "MICHELIN Keys, World's 50 Best, LA LISTE and Travel + Leisure winners on a 3D globe, filterable by brand, price, month and type of stay (overwater villas, safari lodges, ski, ryokans…)."),
     ("Trip planner with live prices", "Build a multi-stop trip with hotels, flights, seaplanes and transfers on one map and timeline, with live room prices for your dates and a score for the whole trip. Fly My Trip replays it as a 3D flyover."),
@@ -117,6 +121,10 @@ def write_press(dist: Path, hotels: list[dict[str, Any]], template: str) -> list
         f'<a href="mailto:{EMAIL}?subject=StayOdds%20press">Email us</a>'
         f'<a href="{YOUTUBE}" target="_blank" rel="noopener">Our YouTube channel</a></div>'
         f'<div class="pk-facts">{"".join(f"<div class=pk-fact><b>{esc(a)}</b><span>{esc(b)}</span></div>" for a, b in facts)}</div>'
+        '<h2>New in 1.3.4</h2>'
+        '<div class="pk-try" style="margin-bottom:12px">StayOdds now uses the hinge on folding phones. On a flight day, half-open a Galaxy Z Fold, Pixel Fold or iPhone Duo for a <b>flight board</b> with your hotel on it. In the air, open it wider to see where the plane will be later. '
+        'At night, stand it half open for a <b>bedside clock</b>. Half close it and prices and booking references are hidden, and open it like a book on a trip for a <b>journal</b> with one day per spread. '
+        'Plenty works on any phone too: a jet-lag plan, an arrival card (plugs, money, tipping, the emergency number), a <b>taxi card</b> in the local script, a packing list from the forecast, <b>price watch</b> on booked stays and a <b>road trip planner</b>. All of it is live now in the app on iPhone and Android.</div>'
         '<h2>New in 1.3</h2>'
         '<div class="pk-try">Luxury hotel prices move by hundreds of pounds from one week to the next, and the rate with breakfast included is sometimes cheaper than the room on its own. Finding that means checking every date on two sites. '
         '<b>Rate Scout</b> does the checking: on 9 December 2026 it found 4 nights at Four Seasons Resort Koh Samui (20 to 24 January 2027) at £7,349 on the WhataHotel! VIP perks rate with breakfast, £364 less than the standard rate of £7,713 for the same dates. '
@@ -144,6 +152,7 @@ def write_press(dist: Path, hotels: list[dict[str, Any]], template: str) -> list
         "<h2>About us</h2>"
         "<p>StayOdds is made by <strong>The Uncharted Itinerary</strong>, a UK-based YouTube channel reviewing luxury hotels around the world. "
         "We built it because review sites, critics and awards rarely agree, and we wanted one honest number we'd trust ourselves.</p>"
+        "<p>StayOdds is designed by Oliver and built with Claude, Anthropic's AI, which wrote much of the app's code.</p>"
         '<p class="pk-quote">&ldquo;Every score shows its working: what guests say, what critics say, and what we found when we stayed.&rdquo;</p>'
         "<h2>Contact</h2>"
         f'<p>Interviews, review access and partnerships: <a href="mailto:{EMAIL}">{EMAIL}</a>. '

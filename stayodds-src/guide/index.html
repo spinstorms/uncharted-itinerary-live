@@ -61,7 +61,8 @@
     .ios { background: #E9EEF9; color: #23408E; }
     .and { background: #E3F4E7; color: #1E6B35; }
     .soon { background: #FDEBD3; color: #8A4B00; }
-    @media (prefers-color-scheme: dark) { .ios { background: #1F2A44; color: #AFC3FF; } .and { background: #183323; color: #9FE0B2; } .soon { background: #3A2A12; color: #FFC78A; } }
+    .fold { background: #EFE7FB; color: #4B2A8A; }
+    @media (prefers-color-scheme: dark) { .ios { background: #1F2A44; color: #AFC3FF; } .and { background: #183323; color: #9FE0B2; } .soon { background: #3A2A12; color: #FFC78A; } .fold { background: #2C2240; color: #CDB8FF; } }
     table { width: 100%; border-collapse: collapse; margin: 8px 0; font-size: 14.5px; }
     th, td { text-align: left; padding: 7px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
     th { font-size: 12.5px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--sub); }
@@ -89,6 +90,7 @@
       </div>
 
     <nav class="toc" aria-label="Contents">
+      <a href="#new134">New: fold, fly and land</a>
       <a href="#travelday">New: your travel day</a>
       <a href="#new13">New in 1.3.0</a>
       <a href="#new">New in 1.2.0</a>
@@ -111,6 +113,46 @@
       <a href="#ai">Ask StayOdds (on-device AI)</a>
       <a href="#rate-scout">Rate Scout and VIP perks</a>
     </nav>
+
+    <section id="new134">
+      <h2>New: fold, fly and land</h2>
+      <p>These are in the app now on iPhone and Android, with no store update needed. Most of them work on any phone. The ones marked <span class="tag fold">Foldable</span> need a phone that folds, such as iPhone Duo, Galaxy Z Fold or Pixel Fold. To try them, tap <b>Try the new features</b> on Home.</p>
+      <h3>Flight day</h3>
+      <ul>
+        <li><b>Flight board on a foldable.</b> Half-open the phone or stand it up like a tent for a flight board in the style of Flighty, with your hotel added. The map stays framed on your plane. After you land it zooms out to show the airport and your hotel, and the row shows the hotel's logo and StayOdds %, then the drive time from the airport. Your baggage belt is highlighted. <span class="tag fold">Foldable</span></li>
+        <li><b>Hinge time dial.</b> In the air, open the phone wider to see where the plane will be later, for example "In 2h 10m, near Tehran". The <b>−</b> and <b>+</b> buttons move the time too, and <b>Now</b> takes you back. <span class="tag fold">Foldable</span></li>
+        <li><b>Jet-lag plan.</b> One line of advice worked out from the time zones, for the plane and for your first day.</li>
+        <li><b>Arrival card.</b> After you land, a card covers plugs, money, tipping, the emergency number and SIM cards. It has partner links for an eSIM (Holafly with the code TRIPREADY, Airalo or Saily), airport transfers (Kiwitaxi or Klook), travel money (Wise or Currensea) and a travel adapter.</li>
+        <li><b>Taxi card.</b> Show it to the driver: it has your hotel's name and street in the local script, Thai for example.</li>
+      </ul>
+      <h3>At your hotel</h3>
+      <ul>
+        <li><b>Bedside clock.</b> At night at the hotel, stand the phone half open and it becomes a dim amber clock with the sunrise time and tomorrow's weather. <span class="tag fold">Foldable</span></li>
+        <li><b>Around you.</b> Sights with photos, places to eat and drink with <b>Open now</b>, the weather and sunset, and tours and tickets from GetYourGuide, Klook and Viator.</li>
+        <li><b>Privacy fold.</b> Half close the phone and prices and booking references are hidden. <span class="tag fold">Foldable</span></li>
+      </ul>
+      <h3>Planning</h3>
+      <ul>
+        <li><b>Packing list.</b> In the week before a trip, Home shows a packing list based on the forecast where you're going. Tick things off as you pack.</li>
+        <li><b>Price watch on booked stays.</b> StayOdds tells you when the hotel you've booked is cheaper than what you paid.</li>
+        <li><b>Road trip planner.</b> In Explore, choose where you start and finish and how many hours you want to drive each day. StayOdds picks the three best hotels for each night.</li>
+      </ul>
+      <h3>Foldables</h3>
+      <ul>
+        <li><b>Trip journal in book mode.</b> On a trip, open the phone like a book. Each spread is one day, with the plan on the left and the map on the right. <span class="tag fold">Foldable</span></li>
+        <li>The flight board, hinge time dial, bedside clock and privacy fold above all use the hinge too.</li>
+      </ul>
+      <h3>Coming in the next app update <span class="tag soon">Soon</span></h3>
+      <ul>
+        <li>Phrases and translation on your phone, with Apple Translation on iPhone and Google's on-device translation on Android.</li>
+        <li class="ios-only">Wake-up alarms from the bedside clock (AlarmKit, iOS 26). <span class="tag ios">iPhone</span></li>
+        <li>Look Around or Street View of the hotel entrance.</li>
+        <li>Home Screen quick actions.</li>
+        <li>Scan a printed booking confirmation.</li>
+        <li class="ios-only">A Travel Focus filter. <span class="tag ios">iPhone</span></li>
+        <li class="ios-only">Visual Intelligence on iOS 26: point the camera at a hotel to see its StayOdds. <span class="tag ios">iPhone</span></li>
+      </ul>
+    </section>
 
     <section id="travelday">
       <h2>New: your travel day</h2>
@@ -285,8 +327,8 @@
         <tr><td>24 hours before</td><td>A reminder that online check-in should be open, and the full card opens by itself on the trip map.</td></tr>
         <tr><td>8 hours before</td><td>StayOdds checks the flight's live status and shows the <b>gate</b>, <b>terminal</b> and any <b>delay</b> on the flight card, in the trip list and in the flight's details. It checks again nearer departure and in the last hour, when the gate is usually out, so open the app for a moment to refresh it. A delay moves the times everywhere, with the old time crossed out.</td></tr>
         <tr><td>4 hours before</td><td>A reminder that it's time to head to the airport, with the terminal if you added it.</td></tr>
-        <tr><td>In the air</td><td>A plane moves along the flight line on the trip map and the card shows how far along you are (for example <i>62% there</i>) and how long until you land. The position is worked out from the take-off time and checked again halfway, so it won't show a holding pattern.</td></tr>
-        <tr><td>Landing</td><td>The card shows when you land, in local time and back-home time, then the arrival terminal and baggage belt once they're known.</td></tr>
+        <tr><td>In the air</td><td>A plane moves along the flight line on the trip map and the card shows how far along you are (for example <i>62% there</i>) and how long until you land. The position is worked out from the take-off time and checked again halfway, so it won't show a holding pattern. On a foldable, open the phone wider to see where the plane will be later.</td></tr>
+        <tr><td>Landing</td><td>The card shows when you land, in local time and back-home time, then the arrival terminal and baggage belt once they're known. On a foldable, the flight board zooms to the airport and your hotel, with the belt highlighted and the drive time to the hotel.</td></tr>
       </table>
       <ul>
         <li>Tap the flight line or a flight label on the trip map to see that flight's card, edit it or update its times.</li>
@@ -505,7 +547,7 @@
     </section>
 
 
-    <footer>StayOdds · <a href="/">stayodds.com</a></footer>
+    <footer><p>StayOdds is designed by Oliver and built with Claude, Anthropic's AI, which wrote much of the app's code.</p>StayOdds · <a href="/">stayodds.com</a></footer>
   </main>
   <script>
     (function () {
