@@ -1,5 +1,9 @@
 /* Forgiving search (5 Dec 2026): used only when the exact search finds nothing. "ritz carlton" finds
    "Ritz-Carlton", "ritc cartlon maldives" still finds The Ritz-Carlton Maldives. Same rules as the app (lib/fuzzy.ts). */
+// same StayOdds %: the hotel with more guest reviews behind it ranks first (Oliver, 11 Dec 2026)
+function soRevCount(o) {
+  return o && o.verifiedGuest && o.verifiedGuest.reviewCount != null ? Number(o.verifiedGuest.reviewCount) || 0 : 0;
+}
 function soNorm(s) {
   return String(s || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/&/g, " and ").replace(/[^a-z0-9]+/g, " ").trim();
 }
@@ -1612,7 +1616,7 @@ function renderLeaderboard() {
         diff = cmpNullableNum(getPriceDisplay(a).numericGbp, getPriceDisplay(b).numericGbp, d);
       }
       if (diff !== 0) return diff;
-      return (ob.greatStayOdds ?? -1) - (oa.greatStayOdds ?? -1) || a.name.localeCompare(b.name);
+      return (ob.greatStayOdds ?? -1) - (oa.greatStayOdds ?? -1) || soRevCount(ob) - soRevCount(oa) || a.name.localeCompare(b.name);
     }
 
     if (state.sortBy.startsWith("pillar_")) {
@@ -1627,50 +1631,50 @@ function renderLeaderboard() {
         "desc"
       );
       if (totDiff !== 0) return totDiff;
-      return (ob.greatStayOdds ?? -1) - (oa.greatStayOdds ?? -1) || a.name.localeCompare(b.name);
+      return (ob.greatStayOdds ?? -1) - (oa.greatStayOdds ?? -1) || soRevCount(ob) - soRevCount(oa) || a.name.localeCompare(b.name);
     }
 
     if (state.sortBy === "name") return a.name.localeCompare(b.name);
     if (state.sortBy === "award_50best") {
       const diff = cmpNullableNum(getW50BestRank(a), getW50BestRank(b), "asc");
       if (diff !== 0) return diff;
-      return (ob.greatStayOdds ?? -1) - (oa.greatStayOdds ?? -1) || a.name.localeCompare(b.name);
+      return (ob.greatStayOdds ?? -1) - (oa.greatStayOdds ?? -1) || soRevCount(ob) - soRevCount(oa) || a.name.localeCompare(b.name);
     }
     if (state.sortBy === "award_michelin") {
       const diff = cmpNullableNum(getMichelinKeyCount(a), getMichelinKeyCount(b), "desc");
       if (diff !== 0) return diff;
       if (rank(ob) !== rank(oa)) return rank(ob) - rank(oa);
-      return (ob.greatStayOdds ?? -1) - (oa.greatStayOdds ?? -1) || a.name.localeCompare(b.name);
+      return (ob.greatStayOdds ?? -1) - (oa.greatStayOdds ?? -1) || soRevCount(ob) - soRevCount(oa) || a.name.localeCompare(b.name);
     }
     if (state.sortBy === "award_forbes") {
       const diff = cmpNullableNum(getForbesRank(a), getForbesRank(b), "desc");
       if (diff !== 0) return diff;
-      return (ob.greatStayOdds ?? -1) - (oa.greatStayOdds ?? -1) || a.name.localeCompare(b.name);
+      return (ob.greatStayOdds ?? -1) - (oa.greatStayOdds ?? -1) || soRevCount(ob) - soRevCount(oa) || a.name.localeCompare(b.name);
     }
     if (state.sortBy === "odds") {
-      return (ob.greatStayOdds ?? -1) - (oa.greatStayOdds ?? -1) || a.name.localeCompare(b.name);
+      return (ob.greatStayOdds ?? -1) - (oa.greatStayOdds ?? -1) || soRevCount(ob) - soRevCount(oa) || a.name.localeCompare(b.name);
     }
     if (state.sortBy === "price_asc") {
       const diff = cmpNullableNum(getPriceDisplay(a).numericGbp, getPriceDisplay(b).numericGbp, "asc");
       if (diff !== 0) return diff;
-      return (ob.greatStayOdds ?? -1) - (oa.greatStayOdds ?? -1) || a.name.localeCompare(b.name);
+      return (ob.greatStayOdds ?? -1) - (oa.greatStayOdds ?? -1) || soRevCount(ob) - soRevCount(oa) || a.name.localeCompare(b.name);
     }
     if (state.sortBy === "gap") {
       const ga = getDisagreementPtsNullable(oa) ?? -1;
       const gb = getDisagreementPtsNullable(ob) ?? -1;
       if (gb !== ga) return gb - ga;
       if (rank(ob) !== rank(oa)) return rank(ob) - rank(oa);
-      return (ob.greatStayOdds ?? -1) - (oa.greatStayOdds ?? -1) || a.name.localeCompare(b.name);
+      return (ob.greatStayOdds ?? -1) - (oa.greatStayOdds ?? -1) || soRevCount(ob) - soRevCount(oa) || a.name.localeCompare(b.name);
     }
     if (state.sortBy === "reviews") {
       const ra = oa.verifiedGuest && oa.verifiedGuest.reviewCount != null ? Number(oa.verifiedGuest.reviewCount) : -1;
       const rb = ob.verifiedGuest && ob.verifiedGuest.reviewCount != null ? Number(ob.verifiedGuest.reviewCount) : -1;
       if (rb !== ra) return rb - ra;
-      return (ob.greatStayOdds ?? -1) - (oa.greatStayOdds ?? -1) || a.name.localeCompare(b.name);
+      return (ob.greatStayOdds ?? -1) - (oa.greatStayOdds ?? -1) || soRevCount(ob) - soRevCount(oa) || a.name.localeCompare(b.name);
     }
     // searching a place ("Singapore"): highest StayOdds first (Oliver, 6 Dec 2026)
     if (!q && rank(ob) !== rank(oa)) return rank(ob) - rank(oa);
-    return (ob.greatStayOdds ?? -1) - (oa.greatStayOdds ?? -1) || a.name.localeCompare(b.name);
+    return (ob.greatStayOdds ?? -1) - (oa.greatStayOdds ?? -1) || soRevCount(ob) - soRevCount(oa) || a.name.localeCompare(b.name);
   });
 
   state.lastFilteredList = list;
