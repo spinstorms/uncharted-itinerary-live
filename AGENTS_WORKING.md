@@ -15,7 +15,6 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 ## Now
 
-- 2026-12-11 23:10 · Claude Code (Mac) "wallet pass look": peach Apple Wallet pass with the hotel photo and booking details. Files (stayscore-app): supabase/functions/wallet-pass/*, lib/walletPass.ts, lib/bookingImport.ts, new lib/stayBookings.ts, components/BookingImportModal.tsx (one call on apply). Not touching TripsBuilderScreen.tsx.
 - 2026-12-11 18:25 · Claude Code (Mac) "fold + travel features": building 11 features in stayscore-app (hinge time dial, jet-lag plan, arrival card, taxi card, bedside clock, privacy fold, book-mode trip journal, packing list, booked-hotel price watch, road trip hotels). Files: components/TentFlightView*.tsx, TripHome.tsx, TripsBuilderScreen.tsx, RateScoutHomeCard.tsx, lib/priceWatch.ts, new lib/ + components/ files. Then build 1.3.4.
 - 2026-12-11 18:05 · cloud chat "insights/prices": adding every Maldives resort (data/named-hotels-2026-12-maldives.json, ~145 new) via add-named-hotels + complete-hotels; then Top 10 / Guest Favourites / country Top 10 pages (scripts/build_top100.py).
 
@@ -32,6 +31,7 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 
 ## Done today
+- 11 Dec 22:50 Claude Code (Mac) "wallet pass look": Wallet pass is now soft peach with the hotel photo melting into it, booking details from imported confirmations (confirmation QR, room, guests, total, booked via, hotel phone, address, taxi address); wallet-pass function deployed (signer ready), app side OTA 374d092; claim released.
 - 11 Dec 22:45 Claude Code (Mac) "guide 1.3.5/1.3.6 how-to": every 1.3.5 and 1.3.6 feature has its own how-to in the guide (where to find it, steps, what you need), linked from What's new; new section 8 "Flight day and at the hotel"; press kit bedside chime wording fixed; claim released.
 - 11 Dec 21:55 Claude Code (Mac) "guide + press 1.3.5/1.3.6": guide has #new136 and #new135 above #new134, press kit has New in 1.3.5 and 1.3.6 (marked as in TestFlight/Google Play testing) plus five new screenshots with full-size downloads (assets/app-page/shots-136/), and Android now says Google Play closed testing everywhere on the press page; claim released.
 - 11 Dec Claude Code (Mac) "taxi card local names": data/hotel-local-names.json (2,896 hotels, 376 local names, all with a local street, OpenStreetMap) + scripts/fill_hotel_local_names.py; merged into app-tables.json as hotel_local_names at the next build_stayodds_site.py run; claim released.
