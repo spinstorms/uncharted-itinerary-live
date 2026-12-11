@@ -15,6 +15,7 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 ## Now
 
+- 2026-12-11 18:25 · Claude Code (Mac) "fold + travel features": building 11 features in stayscore-app (hinge time dial, jet-lag plan, arrival card, taxi card, bedside clock, privacy fold, book-mode trip journal, packing list, booked-hotel price watch, road trip hotels). Files: components/TentFlightView*.tsx, TripHome.tsx, TripsBuilderScreen.tsx, RateScoutHomeCard.tsx, lib/priceWatch.ts, new lib/ + components/ files. Then build 1.3.4.
 - 2026-12-11 18:05 · cloud chat "insights/prices": adding every Maldives resort (data/named-hotels-2026-12-maldives.json, ~145 new) via add-named-hotels + complete-hotels; then Top 10 / Guest Favourites / country Top 10 pages (scripts/build_top100.py).
 
 - 2026-12-10 19:40 · Claude Code (Mac) "stayodds flight day": DONE Heights Melasti uses Oliver's own villa photos (assets/card-photos + assets/stay-photos/heights-melasti-bali, data/hotel-gallery.json); flight-status edge function: not_found cached 6 h not 60 days, API errors never cached, airline from the operating row (BA800 said Qatar Airways). Function to be redeployed in the Supabase dashboard.
