@@ -47,6 +47,9 @@ CSS = """
 .pk-dl a.solid{background:#E8501A;color:#fff}
 .pk-try{background:#0b2540;color:#fff;border-radius:18px;padding:18px 20px;line-height:1.6;font-size:15px}
 .pk-try b{color:#FFB38F}
+.pk-wrap h3{font-size:17px;margin:18px 0 8px}
+.pk-shots a{color:inherit;text-decoration:none}
+.pk-shots figcaption small{display:block;font-weight:600;color:#E8501A;margin-top:3px}
 .pk-quote{font-size:18px;line-height:1.5;border-left:4px solid #E8501A;padding:4px 0 4px 16px;margin:8px 0 0;color:#2a241f}
 </style>
 """
@@ -78,6 +81,34 @@ SHOTS = [  # Oliver's light-mode captures (5 Dec 2026) in Apple's official devic
     ("iphone-live-activity.webp", 520, "iPhone: your flight live, with the landing time and the time at home"),
     ("iphone-widgets.webp", 520, "iPhone: Home Screen widgets with real hotel photos"),
     ("watch-best-near-you.webp", 360, "Apple Watch: the best hotel near you on your watch face"),
+]
+
+NEW_135 = [
+    ("App Clip (iPhone)", "Open any hotel's StayOdds card from a stayodds.com link, a QR code or an NFC tag, without installing the app."),
+    ("Stay passes in Apple Wallet (iPhone)", "Check-in and check-out in the hotel's own time, a photo, the hotel's logo and its StayOdds %. The pass comes up on the Lock Screen on check-in day and when you're near the hotel."),
+    ("Flight board widget", "Your next flight on the Home Screen, on iPhone and Android."),
+    ("Apple Watch", "The taxi card and the bedside clock on your wrist, and a Taxi card complication for the watch face."),
+    ("Airport map after landing", "The map zooms to your terminal, with indoor floor plans where Google has them."),
+    ("Trip recap", "A picture of your trip to share: the route map, your hotels, the flags, the nights, the kilometres flown and your own star ratings."),
+    ("A taxi card for every country", "Hotel names and streets as local people write them, taken from OpenStreetMap, under a hand-written \"Please take me to\"."),
+    ("Smaller changes", "Every new feature is translated into 11 languages, the flight board has zoom buttons and frames the route better, and a crash when restarting after an update is fixed."),
+]
+
+NEW_136 = [
+    ("Directions inside the app", "The route shows on StayOdds's own map with the hotel's logo, with Drive, Walk and Transit times and the steps. Start in Maps hands over for turn-by-turn. Routes come from Apple Maps on iPhone and OpenStreetMap on Android."),
+    ("A taxi card that speaks", "The card goes to full brightness and keeps the screen on. StayOdds reads the address and phrases aloud in the local language, which in Hong Kong means Cantonese."),
+    ("Add to Calendar", "Stays and flights go into the phone's calendar."),
+    ("Reminders as proper banners", "StayOdds asks once, when your first trip gets dates. The check-in day reminder comes at 8:30."),
+    ("A bedside clock for the whole night", "It dims, stays on until morning and wakes you with a soft chime."),
+    ("Rating prompt", "StayOdds asks for a rating once a trip has finished."),
+]
+
+NEW_SHOTS = [  # iPhone Duo captures, 11 Dec 2026 (stayscore-app press-shots/2026-12-11)
+    ("tent-flight-board-landed-bangkok.jpg", 1400, 985, "Flight board after landing in Bangkok, with the Airport map button"),
+    ("taxi-card-thai-capella-bangkok.jpg", 1600, 1125, "Taxi card in Thai for Capella Bangkok"),
+    ("around-you-board-bangkok.jpg", 1400, 985, "Around you at Capella Bangkok, with the taxi card and bedside clock one tap away"),
+    ("bedside-clock-bangkok.jpg", 1600, 1125, "Bedside clock at night in Bangkok"),
+    ("folded-duo-trip-page-thailand.jpg", 1000, 1455, "iPhone Duo folded: a Thailand trip with its Trip recap button"),
 ]
 
 PHONE_SHOTS = [f"iphone-{i:02d}.webp" for i in range(1, 8)]  # the App Store screenshots (iPhone 6.9")
@@ -114,22 +145,30 @@ def write_press(dist: Path, hotels: list[dict[str, Any]], template: str) -> list
     body = (
         '<main><div class="al-wrap pk-wrap"><div class="al-eyebrow">Press kit</div>'
         "<h1>StayOdds: Your Travel Sidekick</h1>"
-        f'<p class="al-sub">Picking a luxury hotel shouldn\'t be a gamble. StayOdds gives every hotel one honest score, then helps you plan the whole trip around it. Free on iPhone, iPad, Mac and Apple Watch; Android coming soon, and everything also works at stayodds.com.</p>'
+        f'<p class="al-sub">Picking a luxury hotel shouldn\'t be a gamble. StayOdds gives every hotel one honest score, then helps you plan the whole trip around it. Free on iPhone, iPad, Mac and Apple Watch. The Android app is in closed testing on Google Play, and everything also works at stayodds.com.</p>'
         f'<div class="pk-hero"><img src="/assets/app-page/store/header.webp?v=1" width="1920" height="823" alt="StayOdds: Your Travel Sidekick. Luxury hotels, scored honestly, on iPad, iPhone and Apple Watch"></div>'
         '<div class="pk-dl" style="margin:0 0 22px">'
         f'<a class="solid" href="{APP_STORE}" target="_blank" rel="noopener">Download on the App Store</a>'
         f'<a href="mailto:{EMAIL}?subject=StayOdds%20press">Email us</a>'
         f'<a href="{YOUTUBE}" target="_blank" rel="noopener">Our YouTube channel</a></div>'
         f'<div class="pk-facts">{"".join(f"<div class=pk-fact><b>{esc(a)}</b><span>{esc(b)}</span></div>" for a, b in facts)}</div>'
+        '<h2>New in 1.3.5 and 1.3.6</h2>'
+        '<div class="pk-try" style="margin-bottom:12px">StayOdds 1.3.5 and 1.3.6 are in TestFlight and Google Play testing now, and come to the App Store and Google Play soon. '
+        '1.3.5 adds an <b>App Clip</b>, <b>stay passes in Apple Wallet</b>, a <b>trip recap</b> to share and a taxi card in the local language for every country. '
+        '1.3.6 adds <b>directions inside the app</b>, a taxi card that reads the address aloud and <b>Add to Calendar</b> for stays and flights.</div>'
+        '<h3>1.3.6</h3>'
+        f'<div class="pk-feat">{"".join(f"<div><strong>{esc(t)}</strong><p>{esc(d)}</p></div>" for t, d in NEW_136)}</div>'
+        '<h3>1.3.5</h3>'
+        f'<div class="pk-feat">{"".join(f"<div><strong>{esc(t)}</strong><p>{esc(d)}</p></div>" for t, d in NEW_135)}</div>'
         '<h2>New in 1.3.4</h2>'
         '<div class="pk-try" style="margin-bottom:12px">StayOdds now uses the hinge on folding phones. On a flight day, half-open a Galaxy Z Fold, Pixel Fold or iPhone Duo for a <b>flight board</b> with your hotel on it. In the air, open it wider to see where the plane will be later. '
         'At night, stand it half open for a <b>bedside clock</b>. Half close it and prices and booking references are hidden, and open it like a book on a trip for a <b>journal</b> with one day per spread. '
-        'Plenty works on any phone too: a jet-lag plan, an arrival card (plugs, money, tipping, the emergency number), a <b>taxi card</b> in the local script, a packing list from the forecast, <b>price watch</b> on booked stays and a <b>road trip planner</b>. All of it is live now in the app on iPhone and Android.</div>'
+        'Plenty works on any phone too: a jet-lag plan, an arrival card (plugs, money, tipping, the emergency number), a <b>taxi card</b> in the local script, a packing list from the forecast, <b>price watch</b> on booked stays and a <b>road trip planner</b>. All of it is live now in the iPhone app, and on Android for testers in the Google Play closed test.</div>'
         '<h2>New in 1.3</h2>'
         '<div class="pk-try">Luxury hotel prices move by hundreds of pounds from one week to the next, and the rate with breakfast included is sometimes cheaper than the room on its own. Finding that means checking every date on two sites. '
         '<b>Rate Scout</b> does the checking: on 9 December 2026 it found 4 nights at Four Seasons Resort Koh Samui (20 to 24 January 2027) at £7,349 on the WhataHotel! VIP perks rate with breakfast, £364 less than the standard rate of £7,713 for the same dates. '
         '<b>Ask StayOdds</b> adds on-device AI: Apple Intelligence on iPhone 15 Pro and newer, and Gemini Nano on recent Pixel and Galaxy phones. '
-        'Rate Scout is live now in the iPhone app and on every hotel page at stayodds.com. Ask StayOdds on iPhone comes with StayOdds 1.3.1, coming soon, and the Android app is coming soon to Google Play. <a href="/rate-scout/">How Rate Scout works</a></div>'
+        'Rate Scout is live now in the iPhone app and on every hotel page at stayodds.com. Ask StayOdds on iPhone comes with StayOdds 1.3.1, coming soon, and the Android app is in closed testing on Google Play. <a href="/rate-scout/">How Rate Scout works</a></div>'
         '<h2>Try it in two minutes</h2>'
         '<div class="pk-try">Open the app and the <b>demo trip</b> (Grand Asia &amp; Maldives) is already there with its flights. '
         'Tap <b>Fly My Trip</b> on the map for the 3D flyover, open any hotel to see <b>how its score was made</b>, and use the <b>Demo</b> card on Home '
@@ -138,6 +177,8 @@ def write_press(dist: Path, hotels: list[dict[str, Any]], template: str) -> list
         f'<div class="pk-feat">{"".join(f"<div><strong>{esc(t)}</strong><p>{esc(d)}</p></div>" for t, d in ((t.replace("{n:,}", f"{n:,}"), d) for t, d in FEATURES))}</div>'
         "<h2>App Store screenshots</h2>"
         f'<div class="pk-store">{"".join(f"<img src=/assets/app-page/store/{f}?v=1 width=600 height=1304 loading=lazy alt=\"StayOdds App Store screenshot {i}\">" for i, f in enumerate(PHONE_SHOTS, 1))}</div>'
+        "<h2>New screens in 1.3.5 and 1.3.6</h2>"
+        f'<div class="pk-shots">{"".join(f"<figure><a href=/assets/app-page/shots-136/full/{f} target=_blank rel=noopener><img src=/assets/app-page/shots-136/{f}?v=1 width={w} height={h} loading=lazy alt=\"{esc(c)}\"><figcaption>{esc(c)}<small>Full size</small></figcaption></a></figure>" for f, w, h, c in NEW_SHOTS)}</div>'
         "<h2>In the app</h2>"
         f'<div class="pk-shots">{"".join(f"<figure><img src=/assets/app-page/framed/{f}?v=1 loading=lazy alt=\"{esc(c)}\"><figcaption>{esc(c)}</figcaption></figure>" for f, w, c in SHOTS)}</div>'
         "<h2>Downloads</h2>"
