@@ -4015,7 +4015,14 @@ def main() -> None:
         for _t in _need:
             if _t != "properties":
                 _APP_TABLES[_t] = [r for r in _APP_TABLES[_t] if r.get("property_id") in _site_ids]
-        _blob = json.dumps({t: _APP_TABLES[t] for t in _need}, separators=(",", ":"), ensure_ascii=False, sort_keys=True)
+        _tables_out: dict[str, Any] = {t: _APP_TABLES[t] for t in _need}
+        # Oliver 11 Dec 2026: the taxi card shows the hotel in the country's own language everywhere. Names and streets
+        # come from OpenStreetMap (data/hotel-local-names.json, scripts/fill_hotel_local_names.py, free, ODbL); the app
+        # also reads that file directly. Only hotels the site lists.
+        _ln = _load_json("hotel-local-names.json").get("hotels")
+        if isinstance(_ln, dict) and _ln:
+            _tables_out["hotel_local_names"] = {k: v for k, v in _ln.items() if k in _site_ids}
+        _blob = json.dumps(_tables_out, separators=(",", ":"), ensure_ascii=False, sort_keys=True)
         _ap = ROOT / "data" / "app-tables.json"
         if not _ap.exists() or _ap.read_text(encoding="utf-8") != _blob:
             _ap.write_text(_blob, encoding="utf-8")

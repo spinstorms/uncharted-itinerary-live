@@ -1,0 +1,88 @@
+{
+"updatedAt":"2026-12-11T19:50:58Z",
+"source":"OpenStreetMap contributors (ODbL), via Nominatim. Names only where the map has a local-language name.",
+"hotels":{
+"airelles-courchevel":{
+"lang":"fr",
+"address":"118 Rue du Jardin Alpin, Saint-Bon-Tarentaise, Courchevel"
+},
+"amanpuri-phuket":{
+"lang":"th",
+"address":"Soi Hadurin 8, หาดสุรินทร์, ตำบลเชิงทะเล"
+},
+"andaz-one-bangkok-by-hyatt":{
+"lang":"th",
+"address":"ถนนวิทยุ 208, เขตปทุมวัน, กรุงเทพมหานคร"
+},
+"capella-bangkok":{
+"lang":"th",
+"address":"ซอยเจริญกรุง 62, เขตสาทร, กรุงเทพมหานคร"
+},
+"deplar-farm-iceland":{
+"lang":"is",
+"address":"Deplar"
+},
+"four-seasons-koh-samui":{
+"lang":"th",
+"address":"เทศบาลนครเกาะสมุย, อำเภอเกาะสมุย"
+},
+"highland-base-kerlingarfjoll":{
+"lang":"is",
+"address":"Ásgarður"
+},
+"hotel-cheval-blanc-st-tropez":{
+"lang":"fr",
+"address":"91 Avenue du 15 Août 1944, Saint-Tropez"
+},
+"hotel-du-cap-eden-roc":{
+"lang":"fr",
+"name":"Hôtel du Cap-Eden-Roc",
+"address":"165 Boulevard John Fitzgerald Kennedy, Cap d'Antibes, Antibes"
+},
+"hotel-ranga":{
+"lang":"is",
+"name":"Hotel Rangá",
+"address":"Rangárkot"
+},
+"lapogee-courchevel":{
+"lang":"fr",
+"address":"234 Rue Émile Allais, Saint-Bon-Tarentaise, Courchevel"
+},
+"les-pres-deugenie":{
+"lang":"fr",
+"address":"334 Rue René Vielle, Eugénie-les-Bains"
+},
+"les-sources-de-cheverny":{
+"lang":"fr",
+"address":"Chemin du Breuil, Cheverny"
+},
+"phulay-bay-krabi":{
+"lang":"th",
+"address":"กบ.4024, อำเภอเมืองกระบี่"
+},
+"rayavadee-krabi":{
+"lang":"th",
+"address":"Rayavadee Footpath Network, บ้านอ่าวนาง"
+},
+"rosewood-phuket":{
+"lang":"th",
+"address":"ถนนหมื่นเงิน, ตำบลป่าตอง"
+},
+"the-retreat-blue-lagoon-iceland":{
+"lang":"is",
+"address":"Norðurljósavegur 9, Grindavík"
+},
+"the-reykjavik-edition":{
+"lang":"is",
+"address":"Austurbakki 2, Miðborg, Reykjavíkurborg"
+},
+"umi-hotel":{
+"lang":"is",
+"address":"Leirnavegur"
+},
+"w-koh-samui":{
+"lang":"th",
+"address":"เทศบาลนครเกาะสมุย, อำเภอเกาะสมุย"
+}
+}
+}
