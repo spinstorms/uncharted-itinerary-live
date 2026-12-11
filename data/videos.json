@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T09:37:44Z",
+  "updatedAt": "2026-12-11T11:21:47Z",
   "channel": {
     "channelId": "UCtSEMj7vSYDUYbDeIumnEOw",
     "handle": "@TheUnchartedItinerary",
@@ -5437,7 +5437,7 @@
       "isShort": false,
       "thumbnail": "https://i.ytimg.com/vi/JV1HuujJJ4k/maxresdefault.jpg",
       "fallbackThumbnail": "https://i3.ytimg.com/vi/JV1HuujJJ4k/hqdefault.jpg",
-      "views": 4730,
+      "views": 4734,
       "category": "Hotel Reviews",
       "location": "Nusa Dua, Bali",
       "chapters": [
@@ -6354,7 +6354,7 @@
       "isShort": false,
       "thumbnail": "https://i.ytimg.com/vi/NL2ccUHteZs/maxresdefault.jpg",
       "fallbackThumbnail": "https://i3.ytimg.com/vi/NL2ccUHteZs/hqdefault.jpg",
-      "views": 5200,
+      "views": 5202,
       "category": "Hotel Reviews",
       "location": "Nusa Dua, Bali",
       "chapters": [
@@ -9274,6 +9274,259 @@
   ],
   "shorts": [
     {
+      "id": "ytxh55_zpzg",
+      "title": "The journey is even more special when you’re with your loved one 🇲🇻#Parkhyattmaldives",
+      "url": "https://www.youtube.com/shorts/ytxh55_zpzg",
+      "publishedAt": "2026-12-11T10:00:07+00:00",
+      "publishedDate": "2026-12-11",
+      "isShort": true,
+      "thumbnail": "https://i.ytimg.com/vi/ytxh55_zpzg/hqdefault.jpg",
+      "fallbackThumbnail": "https://i2.ytimg.com/vi/ytxh55_zpzg/hqdefault.jpg",
+      "views": 458,
+      "category": "Maldives",
+      "location": "Maldives",
+      "chapters": [],
+      "summary": {
+        "tldr": "⭐ See how Park Hyatt Maldives Hadahaa scores on StayOdds: 📱 StayOdds — compare nearly 4,000 luxury hotels (free): 🍎 Get the free iPhone app: 🔔 Like, subscribe & turn on notifications for more honest luxury hotel reviews and travel guides!",
+        "highlights": [
+          "Holafly Unlimited Data eSIM — use code TRIPREADY for a discount: https://holafly.sjv.io/Tripready",
+          "Saily eSIM (by Nord Security): https://saily.tpx.lu/bIVFTBvq",
+          "Airalo Global & Regional eSIMs: https://airalo.tpx.lu/WSdkjcJz",
+          "Klook Travel Activities & Airport Transfers: https://klook.tpx.lu/TsCmTC1L"
+        ],
+        "bestFor": "Quick visual preview from Maldives",
+        "aiGenerated": false,
+        "model": "auto-extracted"
+      },
+      "affiliateLinks": [
+        {
+          "title": "⭐ See how Park Hyatt Maldives Hadahaa scores on StayOdds",
+          "section": "Promotions & Codes",
+          "category": "Hotels & Booking",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "",
+          "url": "https://stayodds.com/stayodds/park-hyatt-maldives/"
+        },
+        {
+          "title": "📱 StayOdds — compare nearly 4,000 luxury hotels (free)",
+          "section": "Promotions & Codes",
+          "category": "Hotels & Booking",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "",
+          "url": "https://stayodds.com"
+        },
+        {
+          "title": "🍎 Get the free iPhone app",
+          "section": "Promotions & Codes",
+          "category": "Travel & Perks",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "",
+          "url": "https://apps.apple.com/app/id6839838086"
+        },
+        {
+          "title": "🎁 All travel deals, eSIM discount codes & our full packing gear",
+          "section": "Promotions & Codes",
+          "category": "Travel & Perks",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "",
+          "url": "https://live.uncharteditinerary.com/links/"
+        },
+        {
+          "title": "Holafly Unlimited Travel eSIM",
+          "section": "Promotions & Codes",
+          "category": "eSIM & Travel",
+          "badge": "Discount Code",
+          "buttonLabel": "Get Holafly Discount",
+          "promoCode": "TRIPREADY",
+          "url": "https://holafly.sjv.io/Tripready"
+        },
+        {
+          "title": "Saily eSIM (by Nord Security)",
+          "section": "Promotions & Codes",
+          "category": "Travel & Perks",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "TRIPREADY",
+          "url": "https://saily.tpx.lu/bIVFTBvq"
+        },
+        {
+          "title": "Airalo Global & Regional eSIMs",
+          "section": "Promotions & Codes",
+          "category": "Travel & Perks",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "",
+          "url": "https://airalo.tpx.lu/WSdkjcJz"
+        },
+        {
+          "title": "Klook Travel Activities & Airport Transfers",
+          "section": "Promotions & Codes",
+          "category": "Travel & Perks",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "",
+          "url": "https://klook.tpx.lu/TsCmTC1L"
+        },
+        {
+          "title": "American Express Preferred Rewards Gold (UK)",
+          "section": "Promotions & Codes",
+          "category": "Points & Cards",
+          "badge": "Bonus Points",
+          "buttonLabel": "Claim Referral Bonus",
+          "promoCode": "",
+          "url": "https://americanexpress.com/en-gb/referral/gold-credit?ref=oLIVEK1B4w"
+        },
+        {
+          "title": "Marriott Bonvoy Currensea Debit Card",
+          "section": "Promotions & Codes",
+          "category": "Points & Cards",
+          "badge": "Up to 2,000 Bonus Pts",
+          "buttonLabel": "Get Card & Bonus",
+          "promoCode": "OKM2ZH",
+          "url": "https://marriottbonvoy.currensea.co.uk/refer-a-friend?utm_source=refer-a-friend&friend-referral-code=OKM2ZH"
+        },
+        {
+          "title": "Wise Multi-Currency Travel Card (spend abroad with no hidden FX fees)",
+          "section": "Promotions & Codes",
+          "category": "Travel & Perks",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "",
+          "url": "https://wise.com/invite/dic/oliverarrashk"
+        },
+        {
+          "title": "Full Pocket 4P vs Luna Ultra review",
+          "section": "Promotions & Codes",
+          "category": "Travel & Perks",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "",
+          "url": "https://live.uncharteditinerary.com/cameras/"
+        },
+        {
+          "title": "Insta360 Luna Ultra Standard Kit",
+          "section": "Shopping & Gear",
+          "category": "Camera & Travel Gear",
+          "badge": "Filming Gear",
+          "buttonLabel": "Shop on Amazon",
+          "promoCode": "",
+          "url": "https://link.amazon/B0fpiIMTi"
+        },
+        {
+          "title": "Insta360 Luna Ultra Creator Kit (Black)",
+          "section": "Shopping & Gear",
+          "category": "Camera & Travel Gear",
+          "badge": "Filming Gear",
+          "buttonLabel": "Shop on Amazon",
+          "promoCode": "",
+          "url": "https://link.amazon/B03YstgcC"
+        },
+        {
+          "title": "Insta360 Luna Ultra Creator Kit (White)",
+          "section": "Shopping & Gear",
+          "category": "Camera & Travel Gear",
+          "badge": "Filming Gear",
+          "buttonLabel": "Shop on Amazon",
+          "promoCode": "",
+          "url": "https://link.amazon/B09TARLyD"
+        },
+        {
+          "title": "Insta360 Luna Ultra Wide Angle Lens",
+          "section": "Shopping & Gear",
+          "category": "Camera & Travel Gear",
+          "badge": "Filming Gear",
+          "buttonLabel": "Shop on Amazon",
+          "promoCode": "",
+          "url": "https://link.amazon/B00hjVInJ"
+        },
+        {
+          "title": "Insta360 Luna Ultra Battery Handle",
+          "section": "Shopping & Gear",
+          "category": "Camera & Travel Gear",
+          "badge": "Filming Gear",
+          "buttonLabel": "Shop on Amazon",
+          "promoCode": "",
+          "url": "https://link.amazon/B0cxr0rKz"
+        },
+        {
+          "title": "DJI Osmo Pocket 4P Vlog Combo (Black)",
+          "section": "Shopping & Gear",
+          "category": "Camera & Travel Gear",
+          "badge": "Filming Gear",
+          "buttonLabel": "Shop on Amazon",
+          "promoCode": "",
+          "url": "https://link.amazon/B0i23UUah"
+        },
+        {
+          "title": "DJI Osmo Pocket 4P Vlog Combo (Pearl White)",
+          "section": "Shopping & Gear",
+          "category": "Camera & Travel Gear",
+          "badge": "Filming Gear",
+          "buttonLabel": "Shop on Amazon",
+          "promoCode": "",
+          "url": "https://link.amazon/B0cFNVPHy"
+        },
+        {
+          "title": "DJI Osmo Pocket Creator Combo",
+          "section": "Shopping & Gear",
+          "category": "Camera & Travel Gear",
+          "badge": "Filming Gear",
+          "buttonLabel": "Shop on Amazon",
+          "promoCode": "",
+          "url": "https://link.amazon/B09YrzbtD"
+        },
+        {
+          "title": "DJI Mic Mini 2 Wireless Microphone",
+          "section": "Shopping & Gear",
+          "category": "Camera & Travel Gear",
+          "badge": "Filming Gear",
+          "buttonLabel": "Shop on Amazon",
+          "promoCode": "",
+          "url": "https://link.amazon/B0fl4hwFa"
+        },
+        {
+          "title": "Fuse Energy UK",
+          "section": "Promotions & Codes",
+          "category": "Everyday Perks",
+          "badge": "£100 Credit",
+          "buttonLabel": "Join Fuse Energy",
+          "promoCode": "OLIVER97690",
+          "url": "https://www.fuseenergy.com/"
+        },
+        {
+          "title": "Freetrade Commission-Free Investing",
+          "section": "Promotions & Codes",
+          "category": "Everyday Perks",
+          "badge": "Free Share £3–£200",
+          "buttonLabel": "Get Free Share",
+          "promoCode": "OLIVER97690",
+          "url": "https://magic.freetrade.io/join/oliver/238af2d9"
+        },
+        {
+          "title": "Epidemic Sound — Royalty-Free Music",
+          "section": "Promotions & Codes",
+          "category": "Creator Offers",
+          "badge": "Free Trial Referral",
+          "buttonLabel": "Try Epidemic Sound",
+          "promoCode": "",
+          "url": "https://www.epidemicsound.com/referral/vo2tr9/"
+        },
+        {
+          "title": "TubeBuddy — YouTube Growth Tool",
+          "section": "Promotions & Codes",
+          "category": "Creator Offers",
+          "badge": "Creator Offer",
+          "buttonLabel": "Explore TubeBuddy",
+          "promoCode": "",
+          "url": "https://www.tubebuddy.com/Techinthecar"
+        }
+      ]
+    },
+    {
       "id": "-ktGlI__psc",
       "title": "Flying over the Maldives is an experience in itself 🇲🇻 Malé to South Atoll",
       "url": "https://www.youtube.com/shorts/-ktGlI__psc",
@@ -9282,7 +9535,7 @@
       "isShort": true,
       "thumbnail": "https://i.ytimg.com/vi/-ktGlI__psc/hqdefault.jpg",
       "fallbackThumbnail": "https://i2.ytimg.com/vi/-ktGlI__psc/hqdefault.jpg",
-      "views": 1262,
+      "views": 1293,
       "category": "Maldives",
       "location": "Maldives",
       "chapters": [],
@@ -9788,7 +10041,7 @@
       "isShort": true,
       "thumbnail": "https://i.ytimg.com/vi/HuVQ-ijhu6o/hqdefault.jpg",
       "fallbackThumbnail": "https://i1.ytimg.com/vi/HuVQ-ijhu6o/hqdefault.jpg",
-      "views": 1143,
+      "views": 1149,
       "category": "Maldives",
       "location": "Maldives",
       "chapters": [],
@@ -10554,7 +10807,7 @@
       "isShort": true,
       "thumbnail": "https://i.ytimg.com/vi/4NEYoqaD1Mo/hqdefault.jpg",
       "fallbackThumbnail": "https://i1.ytimg.com/vi/4NEYoqaD1Mo/hqdefault.jpg",
-      "views": 925,
+      "views": 926,
       "category": "Travel Gear",
       "location": "Maldives",
       "chapters": [],
@@ -16680,29 +16933,6 @@
       "chapters": [],
       "summary": {
         "tldr": "A piece of heaven in Sumba 🇮🇩💖🤍📍",
-        "highlights": [],
-        "bestFor": "Quick visual preview",
-        "aiGenerated": false,
-        "model": "short"
-      },
-      "affiliateLinks": []
-    },
-    {
-      "id": "KekO58GIaWk",
-      "title": "Sunday Beach Club Bali 🌴💜💙",
-      "url": "https://www.youtube.com/shorts/KekO58GIaWk",
-      "publishedAt": "2026-01-01T00:20:00Z",
-      "publishedDate": "",
-      "isShort": true,
-      "thumbnail": "https://i.ytimg.com/vi/KekO58GIaWk/hqdefault.jpg",
-      "fallbackThumbnail": "https://i.ytimg.com/vi/KekO58GIaWk/hqdefault.jpg",
-      "views": 2300,
-      "viewsText": "2.3K views",
-      "category": "Bali & Indonesia",
-      "location": "Bali, Indonesia",
-      "chapters": [],
-      "summary": {
-        "tldr": "Sunday Beach Club Bali 🌴💜💙",
         "highlights": [],
         "bestFor": "Quick visual preview",
         "aiGenerated": false,
