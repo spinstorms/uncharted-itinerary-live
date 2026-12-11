@@ -1395,3 +1395,12 @@ Research first (Oliver's rule): Expedia/Hotels.com/Vrbo (Oct 2026) and Airbnb (S
 - [x] Added BingSiteAuth.xml at site root (https://uncharteditinerary.com/BingSiteAuth.xml)
 - [x] Added msvalidate.01 meta tag to index.html head as backup method
 - [ ] Oliver: click Verify in Bing Webmaster Tools once deployed; then submit sitemap https://uncharteditinerary.com/sitemap.xml
+
+## 11 Dec 2026: stayodds.com AdSense "Low-value content" (cloud chat "insights/prices")
+Oliver's rule: nothing gets hidden from Google (no noindex). Fix it by adding real writing instead.
+Done:
+1. Each hotel page has an "{name} in brief" paragraph (build_stayodds_site.py `_in_brief_html`) written from that hotel's own data: type and place, StayOdds %, guest score with review count and sources, critic average and the guest-vs-critic gap, area rank, price against the typical price for the country, awards, and best months. The wording varies from hotel to hotel (md5 pick), and it's skipped when there are fewer than 3 facts.
+2. The AdSense script now only loads on hotel pages that have our own written review (visitedByUs). The google-adsense-account meta tag stays on every page. Directory pages stay indexed; they just don't serve ads.
+3. Each collection page (build_collections.py GUIDE_TEXT + `_guide_html`) has a "What to look for" guide for that kind of stay, plus a facts line: how many hotels and countries, the top three with their scores, the price range from our price check, and how many we filmed.
+4. The About page (build_stayodds_trust_pages.py) has two new sections: "How we check the numbers" and "Our own stays".
+Next: about a week after the change goes live (so around 18 Dec), Oliver clicks "Request review" in AdSense. Approval isn't guaranteed, because the review covers the whole site.
