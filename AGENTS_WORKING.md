@@ -15,6 +15,7 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 ## Now
 
+- 2026-12-11 19:55 · Claude Code (Mac) "taxi card local names": new scripts/fill_hotel_local_names.py + new data/hotel-local-names.json (hotel names/addresses in the local language from OpenStreetMap, free, 1 req/s), and a small addition to scripts/build_stayodds_site.py (merge it into data/app-tables.json as hotel_local_names; touches only the app-tables blob lines). App side: stayscore-app lib/travelExtras.ts, lib/translate.ts, components/TaxiCard.tsx, new lib/localLanguage.ts.
 - 2026-12-11 18:25 · Claude Code (Mac) "fold + travel features": building 11 features in stayscore-app (hinge time dial, jet-lag plan, arrival card, taxi card, bedside clock, privacy fold, book-mode trip journal, packing list, booked-hotel price watch, road trip hotels). Files: components/TentFlightView*.tsx, TripHome.tsx, TripsBuilderScreen.tsx, RateScoutHomeCard.tsx, lib/priceWatch.ts, new lib/ + components/ files. Then build 1.3.4.
 - 2026-12-11 18:05 · cloud chat "insights/prices": adding every Maldives resort (data/named-hotels-2026-12-maldives.json, ~145 new) via add-named-hotels + complete-hotels; then Top 10 / Guest Favourites / country Top 10 pages (scripts/build_top100.py).
 
