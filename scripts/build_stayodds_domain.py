@@ -823,6 +823,10 @@ def main() -> None:
         text = page.read_text(encoding="utf-8")
         if "</body>" not in text or 'http-equiv="refresh"' in text:
             continue
+        # pages that only exist on uncharteditinerary.com (shared menus/footers linked them on stayodds.com: 404s, 11 Dec 2026)
+        text = re.sub(r'href="(?:/[a-z]{2}(?:-[A-Za-z]{2,4})?)?/(guides|reviews|cameras|links|faq|contact)/"',
+                      r'href="https://uncharteditinerary.com/\1/"', text)
+        text = text.replace('<a href="/">Latest Videos</a>', '<a href="https://uncharteditinerary.com/">Latest Videos</a>')
         new_text = external_links_new_tab(text)
         if new_text != text:
             page.write_text(new_text, encoding="utf-8")
@@ -850,7 +854,7 @@ def main() -> None:
                   'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="4" rx="1"/>'
                   '<path d="M12 8v13M19 12v9H5v-9M7.5 8a2.5 2.5 0 0 1 0-5C11 3 12 8 12 8s1-5 4.5-5a2.5 2.5 0 0 1 0 5"/></svg>')
     _H2H_LANGS = {"it", "ar", "ja", "id", "fa", "zh-Hans", "ko", "es", "pt-BR", "fr", "de"}
-    foot_links = [("/app/", "Get the app"), ("/guide/", "User guide"), ("/press/", "Press kit")]
+    foot_links = [("/app/", "Get the app"), ("/guide/", "User guide"), ("/press/", "Press kit"), ("/top-10/", "Top 10 hotels")]
     for page in DIST.rglob("*.html"):
         text = page.read_text(encoding="utf-8")
         if "</body>" not in text or 'http-equiv="refresh"' in text or "window.location.replace" in text[:3000]:
@@ -872,6 +876,16 @@ def main() -> None:
                           lambda mm: mm.group(1) + f'\n        <a href="/perks/"{_pact}>\n          {_PERKS_ICO}\n          VIP Perks\n        </a>', text, count=1, flags=re.S)
             text = re.sub(r'(<nav class="mobile-nav" id="mobileNav"[^>]*>.*?<a href="[^"]*/matchups/">[^<]*</a>)',
                           lambda mm: mm.group(1) + '\n      <a href="/perks/">VIP Perks</a>', text, count=1, flags=re.S)
+        # StayOdds Top 10 lists in the header menu, after VIP Perks (Oliver, 11 Dec 2026: "I'd like to see our top 10 lists on the website")
+        if "stayodds-clean-nav" in text and 'href="/top-10/"' not in text.split("</header>", 1)[0]:
+            _tact = ' class="active"' if "top-10" in page.parts or "guest-favourites" in page.parts else ""
+            _TOP_ICO = ('<svg class="so-ico" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" '
+                        'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0z"/>'
+                        '<path d="M17 5h3v2a3 3 0 0 1-3 3M7 5H4v2a3 3 0 0 0 3 3"/></svg>')
+            text = re.sub(r'(<nav class="nav-links stayodds-clean-nav"[^>]*>.*?<a href="/perks/"[^>]*>.*?</a>)',
+                          lambda mm: mm.group(1) + f'\n        <a href="/top-10/"{_tact}>\n          {_TOP_ICO}\n          Top 10\n        </a>', text, count=1, flags=re.S)
+            text = re.sub(r'(<nav class="mobile-nav" id="mobileNav"[^>]*>.*?<a href="/perks/">[^<]*</a>)',
+                          lambda mm: mm.group(1) + '\n      <a href="/top-10/">Top 10 hotels</a>', text, count=1, flags=re.S)
         if 'class="header-actions">' in text and "nav-app-pill" not in text:
             text = text.replace('class="header-actions">', 'class="header-actions">' + pill, 1)
             if 'id="mobileNav"' in text:

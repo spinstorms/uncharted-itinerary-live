@@ -29,7 +29,7 @@ from pathlib import Path
 from typing import Any, Callable
 
 from build_award_lists import PAGE_CSS, _shell
-from build_collections import CSS, SITE, _img_tag, _logo_for, _logos, _meta, _photos, esc
+from build_collections import CSS, SITE, _img_tag, _imgs, _logo_for, _logos, _meta, _photos, esc
 
 TRUST_WEIGHT = 2000
 WORLD = {"sites": 3, "reviews": 1000}
@@ -184,6 +184,134 @@ def _card(i: int, r: dict[str, Any], photos: dict[str, list[str]], logos: dict[s
     )
 
 
+# Top 10 entries as short write-ups, not just names and numbers (Oliver 11 Dec 2026: "we want to know why it's done well
+# and what's key about it"). Every line comes from the hotel's own data: guest scores per site, guest themes, a real
+# guest comment, awards, Michelin-starred dining, press mentions and our latest price check. Nothing is made up.
+FEAT_CSS = """<style>
+.tf-list{list-style:none;margin:0;padding:0;display:grid;gap:22px}
+.tf{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:0;border-radius:22px;overflow:hidden;background:#fff;border:1px solid #ece0d3;box-shadow:0 10px 28px rgba(31,26,22,.07)}
+.tf-ph{position:relative;display:grid;grid-template-rows:1fr 92px;gap:4px;min-height:360px;background:#0b2540}
+.tf-ph .tf-main{position:relative;overflow:hidden}.tf-ph img.co-ph{width:100%;height:100%;object-fit:cover;display:block}
+.tf-ph .tf-thumbs{display:grid;grid-template-columns:1fr 1fr 1fr;gap:4px}.tf-ph .tf-thumbs div{position:relative;overflow:hidden}
+.tf-rank{position:absolute;left:14px;top:12px;z-index:2;font:700 44px/1 Georgia,serif;color:#fff;text-shadow:0 3px 14px rgba(0,0,0,.55)}
+.tf-pct{position:absolute;right:12px;top:12px;z-index:2;background:#E8501A;color:#fff;font-weight:900;font-size:15px;padding:6px 12px;border-radius:999px;box-shadow:0 4px 12px rgba(0,0,0,.25)}
+.tf-logo{position:absolute;left:12px;bottom:12px;z-index:2;background:rgba(255,255,255,.94);border-radius:12px;padding:6px 10px;display:flex;align-items:center;height:40px}
+.tf-logo img{max-height:28px;max-width:120px;object-fit:contain}
+.tf-tx{padding:22px 24px 20px;display:flex;flex-direction:column;gap:10px;font-size:15px;line-height:1.6;color:#334155}
+.tf-tx h2{margin:0;font-size:22px;line-height:1.2;color:#1f1a16}.tf-tx h2 a{color:inherit;text-decoration:none}
+.tf-where{font-size:12.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#c2410c}
+.tf-why{margin:0}.tf-chips{display:flex;flex-wrap:wrap;gap:6px}
+.tf-chip{background:#faf6f0;border:1px solid #f2d7c3;border-radius:999px;padding:4px 10px;font-size:12.5px;font-weight:700;color:#7c2d12}
+.tf-k{font-size:11.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#64748b;margin:2px 0 -4px}
+.tf-q{margin:0;padding:10px 14px;border-left:3px solid #E8501A;background:#fff7f2;border-radius:0 12px 12px 0;font-size:14.5px}
+.tf-q small{display:block;color:#64748b;font-size:12px;margin-top:4px}
+.tf-go{margin-top:auto;font-weight:800;color:#E8501A;text-decoration:none}
+@media (max-width:820px){.tf{grid-template-columns:1fr}.tf-ph{min-height:280px}}
+@media (prefers-color-scheme:dark){.tf{background:#1d1916;border-color:#2e2823}.tf-tx{color:#d6ccc2}.tf-tx h2{color:#f3ece4}
+.tf-chip{background:#2a221c;border-color:#3a2f27;color:#f4b48f}.tf-q{background:#2a1f19}}
+</style>"""
+
+
+def _join(items: list[str]) -> str:
+    items = [i for i in items if i]
+    return ", ".join(items[:-1]) + " and " + items[-1] if len(items) > 1 else (items[0] if items else "")
+
+
+def _themes(text: str) -> list[str]:
+    out = []
+    for t in (text or "").split("•"):
+        t = re.sub(r"\s+", " ", t).strip(" .;")
+        t = t.replace(";", ",")
+        t = re.sub(r"^(some|a few|certain)\s+", "", t, flags=re.I)
+        if t and len(t) < 90:
+            words = t.split(" ")
+            if all(w[:1].isupper() for w in words if w[:1].isalpha()):  # "Exceptional Service": Title Case, lower it all
+                t = " ".join(w if (w.isupper() and len(w) > 1) else w.lower() for w in words)
+            elif t[1:2].islower():
+                t = t[0].lower() + t[1:]
+            out.append(t)
+    return out[:3]
+
+
+def _quote(h: dict[str, Any]) -> dict[str, Any] | None:
+    q = [x for x in ((h.get("guestQuotes") or {}).get("quotes") or [])
+         if (x.get("language") in (None, "en")) and (x.get("score") or 0) >= 9 and len(x.get("liked") or "") >= 40]
+    if not q:
+        return None
+    x = q[0]
+    liked = re.sub(r"\s+", " ", x["liked"]).strip()
+    if len(liked) > 210:
+        cut = liked[:210]
+        dot = max(cut.rfind(". "), cut.rfind("! "))
+        liked = cut[: dot + 1] if dot > 60 else cut.rsplit(" ", 1)[0] + "…"
+    return {"text": liked, "who": (x.get("travellerType") or "guest").replace("_", " "), "date": (x.get("date") or "")[:7]}
+
+
+def _site_chips(h: dict[str, Any]) -> list[str]:
+    out = []
+    for s in _sources(h)[:5]:
+        sc = float(s["rating"])
+        nm = "Verified guests" if s["name"] == "Verified booking guests" else s["name"]
+        out.append(f'{nm} {sc:g}/{float(s["scale"]):g} · {int(s["reviewCount"]):,} reviews')
+    return out
+
+
+def _feature(i: int, r: dict[str, Any], photos: dict[str, list[str]], logos: dict[str, str]) -> str:
+    h = r["h"]
+    name = h["name"]
+    imgs = _imgs(h, photos)
+    logo = _logo_for(h, logos)
+    where = ", ".join(x for x in (h.get("location"), h.get("country")) if x and str(x).strip())
+    g100 = None
+    lic = (h.get("verifiedGuest") or {}).get("licensed") or {}
+    if lic.get("normalized100"):
+        g100 = int(lic["normalized100"])
+    sites = r["sites"]
+    sites = [("verified booking guests" if x == "Verified booking guests" else x) for x in sites]
+    why = (f"Guests rate it {f'{g100 / 10:.1f}'.removesuffix('.0')} out of 10 on average, across {r['reviews']:,} reviews on {_join(sites)}."
+           if g100 else f"It has {r['reviews']:,} guest reviews on {_join(sites)}, and they are among the strongest anywhere.")
+    aw = _awards(h)
+    rec = []
+    if aw:
+        rec.append(_join([re.sub(r"World's 50 Best #(\d+)", r"No. \1 in the World's 50 Best Hotels", a) for a in aw[:3]]))
+    for dn in (h.get("dining") or [])[:1]:
+        if dn.get("name") and dn.get("distinction"):
+            rec.append(f'{dn["distinction"]} for its restaurant {dn["name"]}')
+    press = [e.get("sourceName") for e in (h.get("editorialRatings") or []) if e.get("sourceName") and str(e.get("sourceUrl", "")).startswith("http")]
+    loves = _themes(h.get("standout"))
+    watch = _themes(h.get("watchOut"))
+    q = _quote(h)
+    price = (h.get("priceSnapshot") or {}).get("nightlyGbp")
+    thumbs = "".join(
+        f'<div><img class="co-ph" src="{esc(u)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>'
+        for u in imgs[1:4])
+    parts = [
+        f'<li class="tf"><div class="tf-ph"><div class="tf-main">{_img_tag(h, photos, name)}'
+        f'<span class="tf-rank">{i}</span><span class="tf-pct">{r["pct"]}%</span>'
+        + (f'<span class="tf-logo"><img src="{esc(logo)}" alt="{esc(h.get("brand") or name)}" loading="lazy"></span>' if logo else "")
+        + f'</div><div class="tf-thumbs">{thumbs}</div></div>',
+        f'<div class="tf-tx"><span class="tf-where">{esc(where)}</span>'
+        f'<h2><a href="/stayodds/{esc(h["id"])}/">{esc(name)}</a></h2>',
+        f'<p class="tf-why">{esc(why)}'
+        + (f' {esc("It also holds " + rec[0] + ".")}' if rec else "")
+        + (f' {esc(rec[1][0].upper() + rec[1][1:] + ".")}' if len(rec) > 1 else "")
+        + "</p>",
+        f'<div class="tf-chips">{"".join(f"<span class=tf-chip>{esc(c)}</span>" for c in _site_chips(h))}</div>',
+    ]
+    if loves:
+        parts.append(f'<p class="tf-k">What guests mention most</p><p class="tf-why">{esc(_join(loves)[0].upper() + _join(loves)[1:])}.</p>')
+    if q:
+        parts.append(f'<blockquote class="tf-q">“{esc(q["text"])}”<small>A verified {esc(q["who"])} guest, {esc(q["date"])}</small></blockquote>')
+    if watch:
+        parts.append(f'<p class="tf-k">Worth knowing</p><p class="tf-why">Some guests mention {esc(_join(watch))}.</p>')
+    if press:
+        parts.append(f'<p class="tf-why" style="font-size:13.5px;color:#64748b">Written up by {esc(_join(press[:3]))}.</p>')
+    parts.append(f'<a class="tf-go" href="/stayodds/{esc(h["id"])}/">'
+                 + (f"From £{int(price):,} a night in our latest check · " if price else "")
+                 + "Full StayOdds breakdown &rarr;</a></div></li>")
+    return "".join(parts)
+
+
 def _ld(title: str, url: str, rows: list[dict[str, Any]]) -> str:
     return ('<script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":%s,"url":%s,'
             '"numberOfItems":%d,"itemListElement":[%s]}</script>' % (
@@ -241,20 +369,21 @@ def write_top_lists(dist: Path, hotels: list[dict[str, Any]], template: str, com
            + "".join(f'<a href="/top-10/{_slug(c)}/">{esc(c)}</a>' for c in countries) + "</nav>")
 
     def page(path: str, title: str, desc: str, eyebrow: str, h1: str, lead: str, rows: list[dict[str, Any]], method: str,
-             show_awards: bool, emb: tuple[str, str, str]) -> None:
+             show_awards: bool, emb: tuple[str, str, str], features: bool = True) -> None:
         url = f"{SITE}{path}"
         body = (
             f'<main><div class="al-wrap"><div class="al-eyebrow">{esc(eyebrow)}</div><h1>{esc(h1)}</h1>'
             + _hero(rows, photos, *emb)
             + f'<p class="al-sub">{esc(lead)}</p>'
             + nav.replace(f'href="{path}"', f'href="{path}" class=on', 1)
-            + f'<ol class="co-grid">{"".join(_card(i, r, photos, logos, show_awards) for i, r in enumerate(rows, 1))}</ol>'
-            f'{method}</div></main>'
+            + (f'<ol class="tf-list">{"".join(_feature(i, r, photos, logos) for i, r in enumerate(rows, 1))}</ol>' if features
+               else f'<ol class="co-grid">{"".join(_card(i, r, photos, logos, show_awards) for i, r in enumerate(rows, 1))}</ol>')
+            + f'{method}</div></main>'
         )
         out = dist / path.strip("/")
         out.mkdir(parents=True, exist_ok=True)
         (out / "index.html").write_text(
-            _meta(head, title, desc, url).replace("</head>", PAGE_CSS + CSS + HERO_CSS + _ld(title, url, rows) + "</head>", 1) + body + foot
+            _meta(head, title, desc, url).replace("</head>", PAGE_CSS + CSS + HERO_CSS + FEAT_CSS + _ld(title, url, rows) + "</head>", 1) + body + foot
             + "</body>\n</html>\n", encoding="utf-8")
 
     paths = []
@@ -270,7 +399,7 @@ def write_top_lists(dist: Path, hotels: list[dict[str, Any]], template: str, com
          "Guest Favourites", f"The {len(favs)} hotels guests love most",
          f"Any hotel, at any price: the {len(favs)} with the highest guest scores across at least three review sites, "
          f"from {sum(r['reviews'] for r in favs):,} reviews.",
-         favs, _METHOD_FAV, False, ("GUEST", "♥", "FAVOURITES"))
+         favs, _METHOD_FAV, False, ("GUEST", "♥", "FAVOURITES"), features=False)
     paths.append("/guest-favourites/")
     for c in countries:
         p = f"/top-10/{_slug(c)}/"
