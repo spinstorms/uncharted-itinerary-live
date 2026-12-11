@@ -1404,3 +1404,8 @@ Done:
 3. Each collection page (build_collections.py GUIDE_TEXT + `_guide_html`) has a "What to look for" guide for that kind of stay, plus a facts line: how many hotels and countries, the top three with their scores, the price range from our price check, and how many we filmed.
 4. The About page (build_stayodds_trust_pages.py) has two new sections: "How we check the numbers" and "Our own stays".
 Next: about a week after the change goes live (so around 18 Dec), Oliver clicks "Request review" in AdSense. Approval isn't guaranteed, because the review covers the whole site.
+
+## 11 Dec 2026 (evening): outside links, tie order, Top 100 (cloud chat "insights/prices")
+1. DONE: every link to another site on stayodds.com opens in a new tab. build_stayodds_domain.py `external_links_new_tab` adds target="_blank" rel="noopener" to static <a> tags; the inline script #so-new-tab handles links added by JavaScript.
+2. DONE: when hotels share the same StayOdds %, the one with more guest reviews goes first instead of A to Z. Website: assets/compare.js `soRevCount`. App: compare.tsx and explore.tsx (shipped as an OTA).
+3. ON HOLD: StayOdds Top 100 (scripts/build_top100.py; the call is commented out in build_stayodds_domain.py). Oliver isn't convinced a pure-data "best hotel in the world" is fair: a small boutique, then InterContinental Danang, ranked too high. Options sent to him on 11 Dec: (1) "Most-loved hotels", guests only and honestly named; (2) a luxury qualifier first (MICHELIN Key, Forbes, 50 Best, La Liste or about £400+/night), then guests set the order; (3) ranked lists within peer groups (by region or type); (4) an unranked StayOdds 100 grouped by region. Waiting for his choice.

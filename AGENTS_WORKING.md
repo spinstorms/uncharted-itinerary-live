@@ -15,7 +15,6 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 ## Now
 
-- 2026-12-11 17:30 · cloud chat "insights/prices": outside links open in a new tab on stayodds.com (and uncharteditinerary.com). Claims scripts/build_stayodds_domain.py (last pass over all pages only).
 
 - 2026-12-10 19:40 · Claude Code (Mac) "stayodds flight day": DONE Heights Melasti uses Oliver's own villa photos (assets/card-photos + assets/stay-photos/heights-melasti-bali, data/hotel-gallery.json); flight-status edge function: not_found cached 6 h not 60 days, API errors never cached, airline from the operating row (BA800 said Qatar Airways). Function to be redeployed in the Supabase dashboard.
 
