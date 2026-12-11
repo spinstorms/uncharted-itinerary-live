@@ -1439,6 +1439,17 @@ Maldives:
 
 - 11 Dec 2026 (Claude Code, Mac, "App Clip"): stayodds.com/.well-known/apple-app-site-association is written by scripts/build_stayodds_domain.py write_apple_app_site_association(): appclips 28FL3NRRMJ.com.stayodds.app.Clip and applinks for 28FL3NRRMJ.com.stayodds.app on /stayodds/* and /hotel/*. Served by Pages as application/octet-stream (Pages cannot set JSON for a file with no extension); Apple's CDN (app-site-association.cdn-apple.com/a/v1/stayodds.com) already has it. The App Clip itself is in stayscore-app targets/clip/ (app 1.3.5).
 
+## 11 Dec 2026 (night): Top 10 rule change, 40% site cap, Maldives photos (cloud chat "insights/prices")
+Done:
+1. Top 10 entry: no £400 price floor (Oliver: arbitrary). A hotel needs a MICHELIN Key, Forbes Five-Star or a World's 50 Best place (1-100). Oliver's option B: La Liste and T+L are review/reader-vote based, so they don't let a hotel in (still shown in write-ups). Guests still set the order.
+2. scripts/site_weights.py (new, shared): no review site counts for more than 40% of a guest score (half with two sites), never trimmed below 1,000 reviews. Used by build_top_lists.rank and build_stayodds_site.combined_guest_score (every StayOdds %). App: lib/payload.ts cappedWeights (OTA d9447f3). Effect: 659 of 4,133 hotels move 1+ pt, 72 move 2+ (biggest: Punta Cana/Egypt resorts with 30k+ glowing Google reviews). Reason: Trip.com and Tripadvisor China are one joint venture since 2019, so Chinese hotels were counted twice.
+3. Lists: a site only counts towards the 3 (2) sites a list needs with 100+ reviews (SITE_MIN_REVIEWS). Method text on the pages explains all of this.
+4. Fixed: Travel + Leisure "No. X Hotel in the World" ranks were labelled World's 50 Best.
+5. Maldives released (HOLD_COUNTRIES empty): /top-10/maldives/ live. Country lists now include Indonesia and Thailand.
+6. Maldives photos: 106 resorts got LiteAPI galleries; 22 more LiteAPI ids pinned (property-corrections + gallery-manual liteapiIds); official-site photo sets for 18 resorts in gallery-manual galleries (picked by eye in the browser). Konotta removed (closed since 2020, for sale). Finolhu renamed "Finolhu, a Seaside Collection Resort"; Kandooma no longer Holiday Inn.
+Left:
+- complete-hotels (full) running 22:05 -> flush queue -> run again so guest quotes, standout/watch-out and facts reach the new resorts (writes are held inside a run). Then re-audit Maldives gaps and publish.
+
 ## 11 Dec 2026: guide and press kit for 1.3.5 and 1.3.6
 - stayodds-src/guide/index.html: new sections #new136 and #new135 above #new134 (with TOC links), tagged "In testing"; #new134 intro now says Android is in the Google Play closed test.
 - scripts/build_press.py: NEW_135, NEW_136 and NEW_SHOTS lists; "New in 1.3.5 and 1.3.6" block above 1.3.4; "New screens in 1.3.5 and 1.3.6" grid linking to full-size JPEGs; Android wording changed from "coming soon" / "live" to closed testing on Google Play. Claude credit unchanged.
