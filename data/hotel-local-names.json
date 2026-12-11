@@ -1,72 +1,2096 @@
 {
-"updatedAt":"2026-12-11T19:50:58Z",
+"updatedAt":"2026-12-11T20:11:56Z",
 "source":"OpenStreetMap contributors (ODbL), via Nominatim. Names only where the map has a local-language name.",
 "hotels":{
+"abadia-retuerta-ledomaine":{
+"lang":"es",
+"address":"Carretera Zaragoza a Portugal, Sardón de Duero"
+},
+"airelles-chateau-de-versailles":{
+"lang":"fr",
+"address":"1 Rue du Vieux Versailles, Saint-Louis, Versailles"
+},
 "airelles-courchevel":{
 "lang":"fr",
 "address":"118 Rue du Jardin Alpin, Saint-Bon-Tarentaise, Courchevel"
+},
+"aktiv-and-wellnesshotel-bergfried":{
+"lang":"de",
+"address":"Lanersbach"
+},
+"al-moudira-hotel":{
+"lang":"ar",
+"address":"Al-Qarnah"
+},
+"alila-jabal-akhdar":{
+"lang":"ar",
+"address":"621 Lost Villages Hike, Masirat Ash Shirayqiyyin"
+},
+"alila-seminyak":{
+"lang":"id",
+"address":"9 Jalan Petitenget, Kerobokan Kelod, Kuta Utara"
+},
+"alila-ubud":{
+"lang":"id",
+"address":"Jalan Raya Payangan, Ubud"
+},
+"aloft-bali-kuta-at-beachwalk":{
+"lang":"id",
+"address":"Gang Mangga, Kuta"
+},
+"althoff-seehotel-uberfahrt":{
+"lang":"de",
+"address":"Überfahrtstraße 10, Rottach-Egern"
+},
+"alua-atlantico-golf-tenerife":{
+"lang":"es",
+"address":"Avenida del Atlántico 11, Golf del Sur, San Miguel de Abona"
+},
+"alvear-palace-hotel":{
+"lang":"es",
+"address":"Avenida Alvear, Recoleta, Buenos Aires"
+},
+"aman-kyoto":{
+"lang":"ja",
+"name":"アマン京都",
+"address":"北区, 京都市"
+},
+"aman-le-melezin":{
+"lang":"fr",
+"address":"306 Rue de Bellecôte, Saint-Bon-Tarentaise, Courchevel"
+},
+"aman-nai-lert-bangkok":{
+"lang":"th",
+"name":"เมอเวนพิค บีดีเอ็มเอส เวลเนส รีสอร์ท กรุงเทพ",
+"address":"2 ถนนวิทยุ, เขตปทุมวัน, กรุงเทพมหานคร"
+},
+"aman-tokyo":{
+"lang":"ja",
+"name":"アマン東京",
+"address":"錦町有楽町線, 大手町, 千代田区"
+},
+"aman-venice":{
+"lang":"it",
+"address":"Calle Tiepolo 1364, Venezia-Murano-Burano, Venezia"
+},
+"amanbagh":{
+"lang":"hi",
+"address":"SH77, अजबगढ"
+},
+"amandari-ubud":{
+"lang":"id",
+"address":"Jalan Raya Kedewatan, Ubud"
+},
+"amandayan-lijiang":{
+"lang":"zh",
+"name":"丽江大研安缦酒店",
+"address":"29 狮山路, 大研街道, 古城区"
+},
+"amanemu-ise-shima":{
+"lang":"ja",
+"address":"志摩市"
+},
+"amanera-dominican-republic":{
+"lang":"es",
+"address":"Río San Juan - Cabrera, Residencial Brisas del Atlántico, Río San Juan"
+},
+"amangalla-sri-lanka":{
+"lang":"si",
+"address":"පල්ලිය වීදිය, Talbot Town, ගාල්ල"
+},
+"amanjiwo-java":{
+"lang":"id",
+"address":"Gang Senggol, Majaksingi"
+},
+"amankila-bali":{
+"lang":"id",
+"address":"Jalan Raya Manggis, Manggis"
+},
+"amanoi-vietnam":{
+"lang":"vi",
+"address":"Đường Hoàng Sa, Xã Vĩnh Hải, Khánh Hòa"
+},
+"amanpulo-palawan":{
+"lang":"tl",
+"address":"Cuyo"
 },
 "amanpuri-phuket":{
 "lang":"th",
 "address":"Soi Hadurin 8, หาดสุรินทร์, ตำบลเชิงทะเล"
 },
+"amanruya-bodrum":{
+"lang":"tr",
+"address":"Bodrum"
+},
+"amansara-siem-reap":{
+"lang":"km",
+"address":"ផ្លូវ ២០ ឧសភា, ក្រុងសៀមរាប"
+},
+"amanzoe-greece":{
+"lang":"el",
+"address":"Αριστοτέλους, Κοινότητα Κρανιδίου, Δημοτική Ενότητα Κρανιδίου"
+},
+"ana-mandara-cam-ranh":{
+"lang":"vi",
+"address":"Nguyễn Tất Thành, Cam Lâm"
+},
+"anantara-ubud-bali-resort":{
+"lang":"id",
+"address":"Payangan"
+},
+"andaz-bali-by-hyatt":{
+"lang":"id",
+"address":"Jalan Danau Tamblingan, Sanur, Denpasar"
+},
+"andaz-capital-gate-abu-dhabi-by":{
+"lang":"ar",
+"address":"6 شارع النَّوفَل, الروضة, أبو ظبي"
+},
+"andaz-delhi-by-hyatt":{
+"lang":"hi",
+"address":"Asset No.1 Pacific Avenue, दिल्ली छावनी"
+},
 "andaz-one-bangkok-by-hyatt":{
 "lang":"th",
-"address":"ถนนวิทยุ 208, เขตปทุมวัน, กรุงเทพมหานคร"
+"address":"208 ถนนวิทยุ, เขตปทุมวัน, กรุงเทพมหานคร"
+},
+"andaz-pattaya-jomtien-beach-by-hyatt":{
+"lang":"th",
+"address":"บางเสร่"
+},
+"andaz-peninsula-papagayo":{
+"lang":"es",
+"address":"Nacascolo"
+},
+"andaz-seoul-gangnam-by-hyatt":{
+"lang":"ko",
+"address":"854 논현로, 신사동, 서울특별시"
+},
+"andbeyond-mnemba-island":{
+"lang":"sw",
+"address":"Muyuni, Matemwe 73108, Tansania, Mkoa wa Unguja Kaskazini"
+},
+"andronis-arcadia":{
+"lang":"el",
+"address":"Andronis Arcadia 1, Κοινότητα Οίας, Δημοτική Ενότητα Οίας"
+},
+"aristi-mountain-resort":{
+"lang":"el",
+"address":"Καλπακίου - Αρίστης, Αρίστη"
+},
+"armani-hotel-dubai":{
+"lang":"ar",
+"address":"1 شارع الشيخ محمد بن راشد, برج خليفة, دبي"
+},
+"arrecife-gran-hotel-lanzarote":{
+"lang":"es",
+"address":"Parque Islas Canarias, Centro Ciudad, Arrecife"
+},
+"asaba-ryokan-izu":{
+"lang":"ja",
+"name":"あさば旅館",
+"address":"伊豆市"
+},
+"atlantis-the-royal":{
+"lang":"ar",
+"address":"شارع الهلال الشرقي, نخلة جميرا, دبي"
+},
+"atrio-caceres":{
+"lang":"es",
+"address":"Plaza de San Mateo 1, Ciudad Monumental, Cáceres"
+},
+"awasi-atacama-chile":{
+"lang":"es",
+"address":"Tocopilla, Población Los Algarrobos, San Pedro de Atacama"
+},
+"ayana-resort-bali":{
+"lang":"id",
+"address":"Jalan Ritz Carlton, Jimbaran, Kuta Selatan"
+},
+"azumi-setoda":{
+"lang":"ja",
+"address":"瀬戸田町瀬戸田, 尾道市"
+},
+"badrutts-palace":{
+"lang":"de",
+"address":"Via Serlas, St. Moritz Bad, St. Moritz"
+},
+"banyan-tree-alula":{
+"lang":"ar",
+"address":"King Abdulaziz Road, العلا, محافظة العلا"
+},
+"banyan-tree-anji":{
+"lang":"zh",
+"address":"S205? ; X314?, 安吉县"
+},
+"banyan-tree-krabi":{
+"lang":"th",
+"address":"กบ.4024, อำเภอเมืองกระบี่"
+},
+"banyan-tree-kuala-lumpur":{
+"lang":"ms",
+"name":"Banyan Tree Hotel",
+"address":"Jalan Conlay, Bukit Bintang, Kuala Lumpur"
+},
+"banyan-tree-lijiang":{
+"lang":"zh",
+"name":"丽江悦榕庄酒店",
+"address":"束白路, 古城区"
+},
+"banyan-tree-mayakoba":{
+"lang":"es",
+"address":"Prolongación 5ta Avenida, La Gloria, Playa del Carmen"
+},
+"banyan-tree-phuket":{
+"lang":"th",
+"address":"ถนนป่าสัก-โคกโตนด, ตำบลเชิงทะเล"
+},
+"banyan-tree-samui":{
+"lang":"th",
+"address":"ถนนทวีราษฎร์ภักดี, เทศบาลนครเกาะสมุย, อำเภอเกาะสมุย"
+},
+"baoase-luxury-resort-curacao":{
+"lang":"nl",
+"address":"Winterswijkstraat 2, Koraal Specht, Willemstad"
+},
+"barcelo-corralejo-bay-fuerteventura":{
+"lang":"es",
+"address":"Avenida Grandes Playas, Corralejo Playa, La Oliva"
+},
+"barcelo-fuerteventura-mar":{
+"lang":"es",
+"address":"Calle Alcalde Juan Évora Suárez, Costa de Antigua, Antigua"
+},
+"barcelo-maya-riviera":{
+"lang":"es",
+"address":"Carretera Reforma Agraria - Puerto Juárez, Ciudad Aventuras"
+},
+"barcelo-playa-blanca-lanzarote":{
+"lang":"es",
+"address":"Avenida de Papagayo 26, Playa Blanca, Yaiza"
+},
+"barcelo-santiago-tenerife":{
+"lang":"es",
+"name":"Barceló Santiago",
+"address":"Calle la Hondura, Puerto Santiago, Santiago del Teide"
+},
+"barcelo-teguise-beach-lanzarote":{
+"lang":"es",
+"address":"Plaza El Janubio 1, Costa Teguise, Teguise"
+},
+"barcelo-tenerife":{
+"lang":"es",
+"address":"Avenida Greñamora, Golf del Sur, San Miguel de Abona"
+},
+"bask-gili-meno":{
+"lang":"id",
+"address":"Jalan Adeng-Adeng, Tanjung"
+},
+"baumaniere-les-baux-de-provence":{
+"lang":"fr",
+"address":"Chemin de Carita, Saint-Martin, Les Baux-de-Provence"
+},
+"baur-au-lac":{
+"lang":"de",
+"address":"Talstrasse 1, Altstadt, Zürich"
+},
+"beau-rivage-palace":{
+"lang":"fr",
+"address":"Chemin de Beau-Rivage, Lausanne"
+},
+"belmond-sanctuary-lodge-machu-picchu":{
+"lang":"es",
+"address":"Carretera Hiram Bingham, Machupicchu"
+},
+"benesse-house-naoshima":{
+"lang":"ja",
+"address":"北風戸積浦線, 直島町"
+},
+"borgo-egnazia-puglia":{
+"lang":"it",
+"address":"Strada Comunale Carceri di Egnazia - Pezze di Chiave - San Domenico, Fasano"
+},
+"borgo-santandrea-amalfi":{
+"lang":"it",
+"address":"Strada Statale Amalfitana 33, Tovere, Lone"
+},
+"borgo-santo-pietro":{
+"lang":"it",
+"address":"Chiusdino"
+},
+"britannia-hotel-trondheim":{
+"lang":"no",
+"address":"Dronningens gate, Midtbyen, Trondheim"
+},
+"burgenstock-hotel-switzerland":{
+"lang":"de",
+"address":"Ennetbürgen"
+},
+"burj-al-arab":{
+"lang":"ar",
+"name":"برج العرب جميرا",
+"address":"شارع جميرا, أم سقيم, دبي"
+},
+"cali-mykonos":{
+"lang":"el",
+"address":"Κοινότητα Άνω Μεράς, Δήμος Μυκόνου"
+},
+"canaves-oia-epitome":{
+"lang":"el",
+"address":"Κοινότητα Οίας, Δημοτική Ενότητα Οίας"
+},
+"cap-karoso-sumba":{
+"lang":"id",
+"address":"Jalan Desa, Kmp. Lengga Luri, Bondo Kodi"
+},
+"cape-weligama-sri-lanka":{
+"lang":"si",
+"address":"Kalukanda Road, Kumbalgama, වැලිගම"
 },
 "capella-bangkok":{
 "lang":"th",
 "address":"ซอยเจริญกรุง 62, เขตสาทร, กรุงเทพมหานคร"
 },
+"capella-hanoi":{
+"lang":"vi",
+"address":"11 Phố Lê Phụng Hiểu, Phường Hoàn Kiếm, Hà Nội"
+},
+"capella-ubud":{
+"lang":"id",
+"address":"Tegallalang"
+},
+"carlton-cannes-regent":{
+"lang":"fr",
+"name":"Intercontinental Carlton Cannes",
+"address":"Rue François Einesy, La Lepre, Cannes"
+},
+"casa-maria-luigia-modena":{
+"lang":"it",
+"address":"Stradello Bonaghino 56/2, Buon Pastore-Sant'Agnese-San Damaso, Modena"
+},
+"castel-fragsburg":{
+"lang":"it",
+"address":"Via Castel Verruca 3a, Merano"
+},
+"castello-di-casole-a-belmond-hotel-tuscany":{
+"lang":"it",
+"address":"Via di Fronzano, Casole d'Elsa"
+},
+"castello-di-reschio-umbria":{
+"lang":"it",
+"address":"Lisciano Niccone"
+},
+"chable-maroma":{
+"lang":"es",
+"address":"Carretera Reforma Agraria - Puerto Juárez, Playa del Carmen"
+},
+"chable-yucatan":{
+"lang":"es",
+"address":"Calle 19 642, Chocholá"
+},
+"chateau-du-grand-luce":{
+"lang":"fr",
+"address":"Rue Auguste Leconte, Le Grand-Lucé"
+},
+"chateau-eza":{
+"lang":"fr",
+"address":"Rue de la Pise, Èze-Bord-de-Mer, Èze"
+},
+"chateau-richeux-les-maisons-de-bricourt":{
+"lang":"fr",
+"address":"Route du Buot au Point du Jour, Saint-Méloir-des-Ondes"
+},
+"cheval-blanc-paris":{
+"lang":"fr",
+"address":"8 Dépose minute Samaritaine, Paris 1er Arrondissement, Paris"
+},
+"ciragan-palace-kempinski":{
+"lang":"tr",
+"name":"Çırağan Sarayı Kempinski",
+"address":"Çırağan Caddesi, Yıldız Mahallesi, Beşiktaş"
+},
+"city-of-dreams-morpheus":{
+"lang":"zh",
+"address":"COD2B 霍英東博士大馬路, 氹仔舊城區, 路氹填海區"
+},
+"club-med-miches-playa-esmeralda":{
+"lang":"es",
+"address":"Avenida Club Med, Miches"
+},
+"cocana-gili-t":{
+"lang":"id",
+"address":"Jalan Kelapa, Tanjung"
+},
+"colegio-charm-house":{
+"lang":"pt",
+"address":"Rua Chefe António Afonso 7, Tavira (Santa Maria e Santiago), Tavira"
+},
+"collegio-alla-querce-florence":{
+"lang":"it",
+"address":"Via delle Forbici 21B, Quartiere 2, Firenze"
+},
+"colon-guanahani-tenerife":{
+"lang":"es",
+"address":"Calle Londres, Costa Adeje, Adeje"
+},
+"como-point-yamu":{
+"lang":"th",
+"address":"ตำบลป่าคลอก"
+},
+"como-shambhala-estate":{
+"lang":"id",
+"address":"Jalan Raya Payangan, Payangan"
+},
+"como-uma-canggu":{
+"lang":"id",
+"address":"Jalan Pantai Batu Mejan, Kuta Utara"
+},
+"como-uma-ubud":{
+"lang":"id",
+"address":"Jalan Raya Sanggingan, Ubud"
+},
+"conrad-bali":{
+"lang":"id",
+"address":"168 Jalan Pratama, Benoa, Kuta Selatan"
+},
+"conrad-bora-bora-nui":{
+"lang":"fr",
+"address":"Route de Ceinture, Tiipoto, Bora-Bora"
+},
+"cordial-mogan-playa-gran-canaria":{
+"lang":"es",
+"address":"Avenida Los Marrero 2, Mogán"
+},
+"corte-della-maesta":{
+"lang":"it",
+"address":"Bagnoregio"
+},
+"cosme-paros":{
+"lang":"el",
+"address":"Νάουσας - Αμπελά, Νάουσα"
+},
+"courtyard-seminyak":{
+"lang":"id",
+"address":"103 Jalan Camplung Tanduk, Seminyak, Kuta"
+},
+"dar-tantora-the-house-hotel":{
+"lang":"ar",
+"address":"375, العلا, محافظة العلا"
+},
+"de-leurope-amsterdam":{
+"lang":"nl",
+"address":"Nieuwe Doelenstraat 2-14, Centrum, Amsterdam"
+},
 "deplar-farm-iceland":{
 "lang":"is",
-"address":"Deplar"
+"address":"Ólafsfjarðarvegur 570 Fljót, Skagafjörður"
+},
+"deqin-meri-poodom":{
+"lang":"zh",
+"address":"德钦县"
+},
+"desa-hay-canggu":{
+"lang":"id",
+"address":"Jalan Raya Tumbak Bayuh, Mengwi"
+},
+"desa-potato-head-bali":{
+"lang":"id",
+"name":"Potato Head Studios",
+"address":"51B Jalan Petitenget, Kerobokan Kelod, Kuta Utara"
+},
+"desert-rock-resort":{
+"lang":"ar",
+"address":"محافظة املج"
+},
+"domaine-les-crayeres":{
+"lang":"fr",
+"address":"Avenue du Général Giraud, Reims"
+},
+"dorado-beach-ritz-carlton-reserve":{
+"lang":"es",
+"address":"Dorado Beach Drive 100, Higuillar, Dorado"
+},
+"dreams-lanzarote-playa-dorada":{
+"lang":"es",
+"address":"Avenida de Papagayo 24, Costa de Papagayo, Yaiza"
+},
+"dusit-thani-bangkok":{
+"lang":"th",
+"name":"โรงแรมดุสิตธานี",
+"address":"ถนนพระรามที่ 4, เขตปทุมวัน, กรุงเทพมหานคร"
+},
+"dusit-thani-krabi-beach-resort":{
+"lang":"th",
+"address":"กบ.4024, บ้านเกาะกวาง"
+},
+"eden-roc-cap-cana":{
+"lang":"es",
+"address":"Higüey"
+},
+"elba-lanzarote-royal-village":{
+"lang":"es",
+"address":"Avenida Faro de Pechiguera, Montaña Roja, Yaiza"
+},
+"elba-palace-golf-fuerteventura":{
+"lang":"es",
+"address":"Calle Islas Canarias, Antigua"
+},
+"emirates-palace-abu-dhabi":{
+"lang":"ar",
+"address":"شارع الملك عبدالله بن عبدالعزيز آل سعود, الرأس الأخضر, أبو ظبي"
+},
+"ett-hem-stockholm":{
+"lang":"sv",
+"address":"Friggagatan, Östermalm, Norra innerstadens stadsdelsområde, Stockholm"
+},
+"excelsior-hotel-ernst":{
+"lang":"de",
+"address":"Trankgasse 1-5, Altstadt-Nord, Innenstadt, Köln"
+},
+"fairmont-hotel-vier-jahreszeiten":{
+"lang":"de",
+"address":"Neuer Jungfernstieg 9, Neustadt, Hamburg"
+},
+"fairmont-jaipur":{
+"lang":"hi",
+"address":"Arya College Road, कुकस"
+},
+"fairmont-udaipur-palace":{
+"lang":"hi",
+"address":"NH58, उदयपुर"
+},
+"forestis-dolomites":{
+"lang":"it",
+"address":"Via Plancios, Eores, Bressanone"
+},
+"fouquets-saint-barth":{
+"lang":"fr",
+"address":"33 Route de Lurin, Gustavia, Saint-Barthélemy"
+},
+"four-seasons-astir-palace-athens":{
+"lang":"el",
+"address":"Απόλλωνος, Βουλιαγμένη, Κοινότητα Βουλιαγμένης, Δημοτική Ενότητα Βουλιαγμένης"
+},
+"four-seasons-bora-bora":{
+"lang":"fr",
+"address":"West Pontoon, Faanui, Bora-Bora"
+},
+"four-seasons-chiang-mai":{
+"lang":"th",
+"address":"ถนนแม่ริม-สะเมิง, ชุมชนห้วยโจ้, แม่ริม"
+},
+"four-seasons-dubai-jumeirah":{
+"lang":"ar",
+"address":"شارع جميرا, جميرا 2, دبي"
+},
+"four-seasons-firenze":{
+"lang":"it",
+"address":"Borgo Pinti, Quartiere 1, Firenze"
+},
+"four-seasons-george-v-paris":{
+"lang":"fr",
+"name":"Four Seasons Hôtel George V",
+"address":"31 Avenue George V, Paris 8e Arrondissement, Paris"
+},
+"four-seasons-hong-kong":{
+"lang":"zh",
+"address":"8 金融街, 中環, 香港島, 香港"
+},
+"four-seasons-hotel-jakarta":{
+"lang":"id",
+"name":"Four Seasons",
+"address":"Jalan Poncol Gang II, Mampang Prapatan, Jakarta Selatan, Daerah Khusus Ibukota Jakarta"
+},
+"four-seasons-hotel-madrid":{
+"lang":"es",
+"address":"Calle de Sevilla 3, Sol, Centro, Madrid"
+},
+"four-seasons-hotel-osaka":{
+"lang":"ja",
+"name":"フォーシーズンズホテル大阪",
+"address":"堂島中通, 北区, 大阪市"
+},
+"four-seasons-hotel-ritz-lisbon":{
+"lang":"pt",
+"name":"Ritz Four Seasons Hotel Lisboa",
+"address":"Rua Rodrigo da Fonseca 88, Campo Pequeno, Avenidas Novas, Lisboa"
+},
+"four-seasons-hotel-tokyo-at-marunouchi":{
+"lang":"ja",
+"address":"丸の内, 千代田区"
+},
+"four-seasons-jimbaran":{
+"lang":"id",
+"name":"Four Seasons Resort",
+"address":"Jalan Bukit Permai, Jimbaran, Kuta Selatan"
 },
 "four-seasons-koh-samui":{
 "lang":"th",
 "address":"เทศบาลนครเกาะสมุย, อำเภอเกาะสมุย"
 },
+"four-seasons-kyoto":{
+"lang":"ja",
+"address":"渋谷街道, 東山区, 京都市"
+},
+"four-seasons-mauritius-anahita":{
+"lang":"fr",
+"address":"Anaihta Access, Grand River South East VCA"
+},
+"four-seasons-peninsula-papagayo":{
+"lang":"es",
+"address":"Nacascolo"
+},
+"four-seasons-sayan":{
+"lang":"id",
+"name":"River Song",
+"address":"Jalan Raya Sayan, Ubud"
+},
+"four-seasons-seoul":{
+"lang":"ko",
+"address":"97 새문안로, 사직동, 서울특별시"
+},
+"four-seasons-serengeti":{
+"lang":"sw",
+"address":"Buggy road, Ikoma, Mkoa wa Mara"
+},
+"four-seasons-sultanahmet-istanbul":{
+"lang":"tr",
+"name":"Four Seasons Hotel",
+"address":"Tevkifhane Sokağı, Cankurtaran Mahallesi, İstanbul"
+},
+"four-seasons-tented-camp-golden-triangle":{
+"lang":"th",
+"address":"1290, อำเภอเชียงแสน"
+},
+"four-seasons-tokyo-otemachi":{
+"lang":"ja",
+"name":"フォーシーズンズホテル東京大手町",
+"address":"日比谷通り, 大手町, 千代田区"
+},
+"french-coco-martinique":{
+"lang":"fr",
+"address":"33 Rue de la Distillerie, La Trinité"
+},
+"fufu-hakone":{
+"lang":"ja",
+"address":"仙石原強羅停車場線, 強羅, 箱根町"
+},
+"gf-fanabe-tenerife":{
+"lang":"es",
+"name":"GF Fañabe",
+"address":"Avenida de Bruselas, Costa Adeje, Adeje"
+},
+"gf-gran-costa-adeje-tenerife":{
+"lang":"es",
+"address":"Avenida de Bruselas, Costa Adeje, Adeje"
+},
+"gf-victoria-tenerife":{
+"lang":"es",
+"address":"Avenida Alc. Walter Paetzmann 1, Costa Adeje, Adeje"
+},
+"gibb-s-farm":{
+"lang":"sw",
+"address":"Highview Hotel Road, Karatu"
+},
+"gloria-palace-amadores-gran-canaria":{
+"lang":"es",
+"address":"Calle La Palma 1, Playa Amadores, Mogán"
+},
+"gloria-palace-royal-gran-canaria":{
+"lang":"es",
+"address":"Calle Tamara 1, Playa Amadores, Mogán"
+},
+"goda-hakone-gora-kadan":{
+"lang":"ja",
+"name":"強羅花壇",
+"address":"関本小涌谷線, 木賀, 箱根町"
+},
+"grace-hotel-santorini":{
+"lang":"el",
+"address":"Odos Vattou 21, Δημοτική Ενότητα Θήρας"
+},
+"gran-melia-palacio-de-isora-tenerife":{
+"lang":"es",
+"address":"Calle Caleta de las Damas, Alcalá, Guía de Isora"
+},
+"grand-hotel-a-villa-feltrinelli":{
+"lang":"it",
+"address":"Via Rimembranza 38-40, Muslone"
+},
+"grand-hotel-du-cap-ferrat":{
+"lang":"fr",
+"name":"Grand Hôtel du Cap Ferrat",
+"address":"Avenue Dehouve - Voyenne, Saint-Jean-Cap-Ferrat"
+},
+"grand-hotel-principe-di-piemonte":{
+"lang":"it",
+"address":"Piazza Giacomo Puccini 1, Viareggio"
+},
+"grand-hotel-stockholm":{
+"lang":"sv",
+"address":"Södra Blasieholmshamnen, Norrmalm, Norra innerstadens stadsdelsområde, Stockholm"
+},
+"grand-hyatt-athens":{
+"lang":"el",
+"address":"Ανδρέα Συγγρού 115, Δουργούτι, 2η Κοινότητα Αθηνών, Αθήνα"
+},
+"grand-hyatt-sao-paulo":{
+"lang":"pt",
+"address":"Rua Evandro Carlos de Andrade, Brooklin Novo, São Paulo"
+},
+"grand-velas-riviera-maya":{
+"lang":"es",
+"address":"Prolongación 5ta Avenida, La Gloria, Playa del Carmen"
+},
+"gstaad-palace":{
+"lang":"de",
+"address":"Palacestrasse 28, Gstaad"
+},
+"h10-atlantic-sunset-tenerife":{
+"lang":"es",
+"address":"Avenida Adeje 300, Playa Paraíso, Adeje"
+},
+"h10-costa-adeje-palace-tenerife":{
+"lang":"es",
+"address":"Paseo de la Pedrera, Costa Adeje, Adeje"
+},
+"h10-lanzarote-princess":{
+"lang":"es",
+"address":"Avenida de Papagayo, Costa de Papagayo, Yaiza"
+},
+"h10-ocean-suites-fuerteventura":{
+"lang":"es",
+"address":"Avenida Nuestra Señora del Carmen, Corralejo Playa, La Oliva"
+},
+"h10-playa-meloneras-palace-gran-canaria":{
+"lang":"es",
+"address":"Calle Mar Blanco, Sonnenland, San Bartolomé de Tirajana"
+},
+"h10-rubicon-palace-lanzarote":{
+"lang":"es",
+"address":"Rubicón Palace, Montaña Roja, Yaiza"
+},
+"hacienda-altagracia-auberge":{
+"lang":"es",
+"address":"Calle Roble, Cajón"
+},
+"halekulani-okinawa":{
+"lang":"ja",
+"name":"ハレクラニ沖縄",
+"address":"名嘉真, 恩納村"
+},
 "highland-base-kerlingarfjoll":{
 "lang":"is",
 "address":"Ásgarður"
 },
+"hiliwatu-ubud":{
+"lang":"id",
+"address":"Jalan Raya Beresela, Payangan"
+},
+"hipotels-natura-palace-lanzarote":{
+"lang":"es",
+"address":"Calle Lanzarote 9, Montaña Roja, Yaiza"
+},
+"hoshinoya-fuji":{
+"lang":"ja",
+"name":"星のや富士",
+"address":"河口湖上九一色線, 大石, 富士河口湖町"
+},
+"hoshinoya-karuizawa":{
+"lang":"ja",
+"name":"星のや 軽井沢",
+"address":"北佐久郡"
+},
+"hoshinoya-okinawa":{
+"lang":"ja",
+"name":"星のや沖縄",
+"address":"中頭郡"
+},
+"hoshinoya-taketomi-island":{
+"lang":"ja",
+"name":"星のや竹富島",
+"address":"八重山郡"
+},
+"hoshinoya-tokyo":{
+"lang":"ja",
+"name":"星のや東京",
+"address":"大手町, 千代田区"
+},
+"hotel-and-spa-du-castellet":{
+"lang":"fr",
+"address":"3001 Route des Hauts du Camp, Le Castellet"
+},
+"hotel-bareiss":{
+"lang":"de",
+"address":"Eulengrundweg, Baiersbronn"
+},
 "hotel-cheval-blanc-st-tropez":{
 "lang":"fr",
-"address":"91 Avenue du 15 Août 1944, Saint-Tropez"
+"address":"Avenue Pierre de Coubertin, Saint-Tropez"
+},
+"hotel-cipriani-venice":{
+"lang":"it",
+"address":"Fondamenta San Giovanni, Venezia-Murano-Burano, Venezia"
+},
+"hotel-dangleterre-copenhagen":{
+"lang":"da",
+"name":"Hotel d’Angleterre",
+"address":"Hovedvagtsgade, Indre By, København"
+},
+"hotel-de-crillon-paris":{
+"lang":"fr",
+"name":"Hôtel de Crillon",
+"address":"10 Place de la Concorde, Paris 8e Arrondissement, Paris"
+},
+"hotel-de-russie-rome":{
+"lang":"it",
+"address":"Via del Babuino 9, Municipio Roma I, Roma"
 },
 "hotel-du-cap-eden-roc":{
 "lang":"fr",
 "name":"Hôtel du Cap-Eden-Roc",
 "address":"165 Boulevard John Fitzgerald Kennedy, Cap d'Antibes, Antibes"
 },
+"hotel-du-couvent-nice":{
+"lang":"fr",
+"address":"1 Rue Honoré Ugo, Carabacel, Nice"
+},
+"hotel-fariones-lanzarote":{
+"lang":"es",
+"address":"Calle Acatife, Puerto del Carmen, Tías"
+},
+"hotel-grande-bretagne-athens":{
+"lang":"el",
+"name":"Μεγάλη Βρεταννία",
+"address":"Βασιλέως Γεωργίου Α' 1, Πλάκα, 1η Κοινότητα Αθηνών, Αθήνα"
+},
+"hotel-hacienda-de-abajo-la-palma":{
+"lang":"es",
+"address":"Calle Miguel de Unamuno 11, Puerto de Tazacorte"
+},
+"hotel-il-pellicano-tuscany":{
+"lang":"it",
+"address":"Monte Argentario"
+},
+"hotel-indigo-bintan-lagoi-beach-by":{
+"lang":"id",
+"address":"Buggy track, Bintan"
+},
+"hotel-lava-beach-lanzarote":{
+"lang":"es",
+"address":"Calle Marte 6, Matagorda, Tías"
+},
+"hotel-les-trois-rois":{
+"lang":"de",
+"name":"Les Trois Rois",
+"address":"Dreikönig-Weglein, Altstadt Grossbasel, Basel"
+},
+"hotel-lou-pinet-saint-tropez":{
+"lang":"fr",
+"address":"Chemin du Pinet, Saint-Tropez"
+},
+"hotel-petit-bois":{
+"lang":"hu",
+"address":"Táncsics Mihály utca 7, Reformkori Városrész, Balatonfüred"
+},
+"hotel-plaza-athenee-paris":{
+"lang":"fr",
+"name":"Plaza Athénée",
+"address":"Avenue Montaigne, Paris 8e Arrondissement, Paris"
+},
 "hotel-ranga":{
 "lang":"is",
 "name":"Hotel Rangá",
 "address":"Rangárkot"
 },
+"hotel-sacher-vienna":{
+"lang":"de",
+"name":"Hotel Sacher",
+"address":"Philharmonikerstraße, Innere Stadt, Wien"
+},
+"hotel-suite-villa-maria-tenerife":{
+"lang":"es",
+"address":"Avenida de los Acantilados, Las Nieves, Adeje"
+},
+"hotel-traube-tonbach":{
+"lang":"de",
+"address":"Tonbachstraße 232, Baiersbronn"
+},
+"hotel-villa-dubrovnik":{
+"lang":"hr",
+"address":"Vlaha Bukovca 6, Gradski kotar Ploče iza Grada, Dubrovnik, Grad Dubrovnik"
+},
+"hyatt-place-bangkok-sukhumvit":{
+"lang":"th",
+"address":"ซอยสุขุมวิท 24, เขตคลองเตย, กรุงเทพมหานคร"
+},
+"hyatt-regency-bali":{
+"lang":"id",
+"address":"Jalan Danau Tamblingan, Sanur, Denpasar"
+},
+"hyatt-regency-bangkok-sukhumvit":{
+"lang":"th",
+"name":"โรงแรม ไฮแอท รีเจนซี่ กรุงเทพฯ สุขุมวิท",
+"address":"1 ซอยสุขุมวิท 13, วัฒนา, กรุงเทพมหานคร"
+},
+"hyatt-zilara-cap-cana":{
+"lang":"es",
+"address":"Paseo Juanillo, Higüey"
+},
+"iberostar-grand-el-mirador-tenerife":{
+"lang":"es",
+"address":"Avenida Virgen de Guadalupe, Costa Adeje, Adeje"
+},
+"iberostar-playa-gaviotas-park-fuerteventura":{
+"lang":"es",
+"address":"Pasaje Playas 3, Pájara"
+},
+"iberostar-selection-anthelia-tenerife":{
+"lang":"es",
+"address":"Calle Londres 15, Costa Adeje, Adeje"
+},
+"iberostar-selection-fuerteventura-palace":{
+"lang":"es",
+"address":"Pasaje Playas 1, Pájara"
+},
+"iberostar-selection-lanzarote-park":{
+"lang":"es",
+"address":"Avenida Archipielago 7, Montaña Roja, Yaiza"
+},
+"iberostar-selection-sabila-tenerife":{
+"lang":"es",
+"address":"Avenida Ernesto Sarti 8, Torviscas Bajo, Adeje"
+},
+"ikos-aria":{
+"lang":"el",
+"address":"Κέφαλος"
+},
+"il-san-pietro-positano":{
+"lang":"it",
+"address":"Strada Statale Amalfitana, Nocelle"
+},
+"intercontinental-phu-quoc":{
+"lang":"vi",
+"name":"InterContinental Phu Quoc Long Beach Resort",
+"address":"Đường tỉnh 975, Đặc khu Phú Quốc"
+},
+"islas-secas-panama":{
+"lang":"es",
+"address":"San Lorenzo"
+},
+"itc-grand-chola-a-luxury-collection":{
+"lang":"hi",
+"address":"63 Anna Salai (Mount Road), Zone 13 Adyar, चेन्नई"
+},
+"janu-tokyo":{
+"lang":"ja",
+"name":"ジャヌ東京",
+"address":"麻布台, 港区"
+},
+"jardines-de-nivaria-tenerife":{
+"lang":"es",
+"address":"Calle Londres, Costa Adeje, Adeje"
+},
+"jimbaran-puri-a-belmond-hotel-bali":{
+"lang":"id",
+"address":"Jalan Yoga Perkanthi, Jimbaran, Kuta Selatan"
+},
+"josun-palace-seoul":{
+"lang":"ko",
+"address":"역삼1동, 서울특별시"
+},
+"jumana-bali-ungasan":{
+"lang":"id",
+"address":"Jalan Klapa Raya, Kuta Selatan"
+},
+"jumeirah-al-naseem":{
+"lang":"ar",
+"name":"فندق النسيم جميرا",
+"address":"شارع جميرا, أم سقيم 3, دبي"
+},
+"jumeirah-al-qasr-dubai":{
+"lang":"ar",
+"address":"Al Qasr Hotel, أم سقيم 3, دبي"
+},
+"jumeirah-dar-al-masyaf":{
+"lang":"ar",
+"address":"Al Qasr Hotel, أم سقيم 3, دبي"
+},
+"jumeirah-marsa-al-arab-dubai":{
+"lang":"ar",
+"address":"شارع الدرميت, أم سقيم, دبي"
+},
+"jw-marriott-hotel-and-suites-saigon":{
+"lang":"vi",
+"address":"Đường Nguyễn Du, Phường Sài Gòn, Thành phố Hồ Chí Minh"
+},
+"jw-marriott-mauritius":{
+"lang":"fr",
+"address":"Le Morne Road, Le Morne VCA"
+},
+"jw-marriott-phu-quoc":{
+"lang":"vi",
+"address":"Diamond D2, Đặc khu Phú Quốc"
+},
+"kalesma-mykonos":{
+"lang":"el",
+"address":"Όρμος Αγίου Ιωάννου - Γλυφάδι, Κοινότητα Μυκονίων, Ορνός"
+},
+"kasbah-tamadot-morocco":{
+"lang":"ar",
+"address":"RP2030, أسني"
+},
+"keemala-phuket":{
+"lang":"th",
+"address":"ถนนพระบารมี, ตำบลกมลา"
+},
+"kempinski-hotel-berchtesgaden":{
+"lang":"de",
+"address":"Hintereck 1, Untersalzberg I, Berchtesgaden"
+},
+"kimpton-kitalay-samui":{
+"lang":"th",
+"address":"10/79 ซอยบ้านแหลม 6, อำเภอเกาะสมุย"
+},
+"kisawa-sanctuary":{
+"lang":"pt",
+"address":"Inhambane"
+},
+"kk-sapa-hotel":{
+"lang":"vi",
+"address":"025 Đường Violet, Phường Sa Pa"
+},
+"kulm-hotel-st-moritz":{
+"lang":"de",
+"address":"Via Veglia 18, St. Moritz Bad, St. Moritz"
+},
+"la-fiermontina-palazzo-bozzi-corso":{
+"lang":"it",
+"address":"Via Umberto Primo 38, Lecce"
+},
+"la-mamounia-marrakech":{
+"lang":"ar",
+"address":"Avenue Houman El Fetouaki, المدينة, مراكش"
+},
+"la-palma-princess":{
+"lang":"es",
+"address":"Calle José Cabrera Blanch, Fuencaliente de La Palma"
+},
+"la-reserve-paris":{
+"lang":"fr",
+"address":"42 Avenue Gabriel, Paris 8e Arrondissement, Paris"
+},
+"la-residencia-mallorca":{
+"lang":"es",
+"address":"Carrer de l'Arxiduc Lluís Salvador 10, es Clot, Deià"
+},
+"la-toubana-guadeloupe":{
+"lang":"fr",
+"address":"Route de l'Hôtel Toubana, Sainte-Anne"
+},
+"lalya-ninh-van-bay":{
+"lang":"vi",
+"address":"Cầu tàu Ninh Vân Bay 1, Phường Đông Ninh Hòa, Nha Trang"
+},
+"landhaus-stricker":{
+"lang":"de",
+"address":"Boy-Nielsen-Straße 10, Tinnum, Munkmarsch"
+},
+"landmar-costa-los-gigantes-tenerife":{
+"lang":"es",
+"address":"Calle Juan Manuel Capdevielle San Martín 11, Puerto Santiago, Santiago del Teide"
+},
+"landmar-playa-la-arena-tenerife":{
+"lang":"es",
+"address":"Calle Manuel Ravelo 4, Playa de la Arena, Santiago del Teide"
+},
 "lapogee-courchevel":{
 "lang":"fr",
 "address":"234 Rue Émile Allais, Saint-Bon-Tarentaise, Courchevel"
+},
+"las-casitas-a-belmond-hotel":{
+"lang":"es",
+"name":"Las Casitas del Colca",
+"address":"AR-681, Coporaque"
+},
+"las-ventanas-al-paraiso":{
+"lang":"es",
+"name":"Las Ventanas al Paraíso",
+"address":"Carretera Cabo San Lucas - La Paz, Cabo Real, San José del Cabo"
+},
+"le-bora-bora":{
+"lang":"fr",
+"address":"Route de Ceinture, Faanui, Bora-Bora"
+},
+"le-bristol-paris":{
+"lang":"fr",
+"address":"Rue du Faubourg Saint-Honoré, Paris 8e Arrondissement, Paris"
+},
+"le-k2-chogori":{
+"lang":"fr",
+"address":"143 Avenue du Prariond, L'Adroit, La Daille"
+},
+"le-k2-palace":{
+"lang":"fr",
+"address":"210 Rue des Clarines, Saint-Bon-Tarentaise, Courchevel"
+},
+"le-meurice":{
+"lang":"fr",
+"address":"Rue de Rivoli, Paris 1er Arrondissement, Paris"
+},
+"le-negresco":{
+"lang":"fr",
+"address":"37 Promenade des Anglais, La Buffa, Nice"
+},
+"le-sirenuse-positano":{
+"lang":"it",
+"address":"Via Cristoforo Colombo 30, Arienzo"
+},
+"le-tahaa-pearl-resorts":{
+"lang":"fr",
+"address":"RT 141, Tapuamu, Taha’a"
+},
+"legacy-yen-tu-mgallery":{
+"lang":"vi",
+"address":"Đường Tùng, Phường Yên Tử, Thành phố Quảng Ninh"
+},
+"les-fermes-de-marie":{
+"lang":"fr",
+"address":"163 Chemin de Riante Colline, Megève"
 },
 "les-pres-deugenie":{
 "lang":"fr",
 "address":"334 Rue René Vielle, Eugénie-les-Bains"
 },
+"les-roches-blanches":{
+"lang":"fr",
+"address":"Avenue des Calanques, Cassis"
+},
+"les-sources-de-caudalie":{
+"lang":"fr",
+"address":"Chemin du Platane, Martillac"
+},
 "les-sources-de-cheverny":{
 "lang":"fr",
 "address":"Chemin du Breuil, Cheverny"
+},
+"les-sources-de-vougeot":{
+"lang":"fr",
+"address":"Place de l'Église, Gilly-lès-Cîteaux"
+},
+"lopesan-baobab-resort-gran-canaria":{
+"lang":"es",
+"address":"Calle Mar Báltico 1, Campo de Golf, San Bartolomé de Tirajana"
+},
+"lopesan-costa-meloneras-gran-canaria":{
+"lang":"es",
+"address":"Calle Mar Mediterráneo 1, Campo de Golf, San Bartolomé de Tirajana"
+},
+"lopesan-villa-del-conde-gran-canaria":{
+"lang":"es",
+"address":"Paseo de las Meloneras, Sonnenland, San Bartolomé de Tirajana"
+},
+"luisenhohe":{
+"lang":"de",
+"address":"Luisenhöhestraße, Horben"
+},
+"luz-culinary-wine-lodge":{
+"lang":"es",
+"address":"Camino de la Escuela Nº 41, Maldonado"
+},
+"macakizi-bodrum":{
+"lang":"tr",
+"address":"Keleş Harim Caddesi, Türkbükü, Bodrum"
+},
+"maia-resort-quy-nhon":{
+"lang":"vi",
+"address":"Quốc lộ 19B, Phường Quy Nhơn Đông, Phước Hoà"
+},
+"mandapa-ubud":{
+"lang":"id",
+"address":"Jalan Raya Kedewatan, Ubud"
+},
+"mandarin-oriental-bodrum":{
+"lang":"tr",
+"address":"Cennet Koyu, Bodrum"
+},
+"mandarin-oriental-costa-navarino":{
+"lang":"el",
+"address":"Δήμος Πύλου - Νέστορος"
+},
+"mandarin-oriental-doha":{
+"lang":"ar",
+"address":"شارع براحة مشيرب, مشيرب قلب الدوحة, الدوحة"
+},
+"mandarin-oriental-hong-kong":{
+"lang":"zh",
+"name":"香港置地文華東方酒店",
+"address":"15 皇后大道中, 中環, 香港島, 香港"
+},
+"mandarin-oriental-jumeira-dubai":{
+"lang":"ar",
+"address":"شارع جميرا, جميرا 1, دبي"
+},
+"mandarin-oriental-kuala-lumpur":{
+"lang":"ms",
+"address":"Persiaran Petronas, Pusat Bandar Kuala Lumpur (KLCC), Kuala Lumpur"
+},
+"mandarin-oriental-lago-di-como":{
+"lang":"it",
+"address":"Via Enrico Caronti 116, Blevio"
+},
+"mandarin-oriental-pudong-shanghai":{
+"lang":"zh",
+"address":"陆家嘴街道, 浦东新区"
+},
+"mandarin-oriental-qianmen-beijing":{
+"lang":"zh",
+"address":"新怡家园东路, 崇文门外街道, 东城区"
+},
+"mandarin-oriental-ritz-madrid":{
+"lang":"es",
+"address":"Plaza de la Lealtad 5, Retiro, Madrid"
+},
+"mandarin-oriental-shenzhen":{
+"lang":"zh",
+"address":"华富街道, 福田区"
+},
+"mandarin-oriental-tokyo":{
+"lang":"ja",
+"name":"マンダリンオリエンタル",
+"address":"中央通り, 日本橋室町, 中央区"
+},
+"mango-bay-resort":{
+"lang":"vi",
+"address":"Đường tỉnh 975B, Gành Gió Cửa Dương, Đặc khu Phú Quốc"
+},
+"marbella-club-hotel":{
+"lang":"es",
+"address":"Bulevar del Príncipe Alfonso de Hohenlohe, El Vicario, Marbella"
+},
+"maroma-belmond-riviera-maya":{
+"lang":"es",
+"address":"Carretera Reforma Agraria - Puerto Juárez, Playa del Carmen"
+},
+"marriott-mena-house-cairo":{
+"lang":"ar",
+"address":"طريق القاهرة, الاسكندرية الصحراوي, كوم الأخضر, كفرة نصار"
+},
+"mashpi-lodge":{
+"lang":"es",
+"address":"Via Guayabillas-La Delicia, Pacto"
+},
+"melia-jardines-del-teide-tenerife":{
+"lang":"es",
+"address":"Calle Agando, Costa Adeje, Adeje"
+},
+"monastero-santa-rosa-amalfi":{
+"lang":"it",
+"address":"Via Giovanni d'Amalfi, Grado, Conca dei Marini"
+},
+"montage-los-cabos":{
+"lang":"es",
+"address":"Carretera Cabo San Lucas - La Paz 12.5, Maravilla, Cabo San Lucas"
+},
+"museum-hotel-cappadocia":{
+"lang":"tr",
+"address":"Göreme Caddesi, Uçhisar Beldesi"
+},
+"mykonos-bliss":{
+"lang":"el",
+"address":"Κοινότητα Άνω Μεράς, Άνω Μερά"
+},
+"naturhotel-waldklause":{
+"lang":"de",
+"address":"Astlehn"
+},
+"nayara-bocas-del-toro":{
+"lang":"es",
+"address":"Tierra Oscura"
+},
+"nayara-gardens":{
+"lang":"es",
+"address":"Calle Palo Verde, La Fortuna"
+},
+"nayara-springs":{
+"lang":"es",
+"address":"Calle Palo Verde, La Fortuna"
+},
+"nayara-tented-camp-costa-rica":{
+"lang":"es",
+"address":"Calle Palo Verde, La Fortuna"
+},
+"nekajui-ritz-carlton-reserve-costa-rica":{
+"lang":"es",
+"address":"Avenida Brisas del Mar, Nacascolo"
+},
+"nihi-sumba":{
+"lang":"id",
+"name":"NIHI Sumba - Edge of Wildness™",
+"address":"Jalan Desa, Waimangoma"
+},
+"nimb-hotel-copenhagen":{
+"lang":"da",
+"address":"Bernstorffsgade, Kødbyen, København"
+},
+"nishimuraya-honkan-kinosaki":{
+"lang":"ja",
+"name":"西村屋本館",
+"address":"豊岡竹野線, 城崎町湯島, 豊岡市"
+},
+"nizuc-resort-spa-cancun":{
+"lang":"es",
+"address":"Zona Hotelera, Distrito 8, Cancún"
+},
+"nolinski":{
+"lang":"fr",
+"address":"16 Avenue de l'Opéra, Paris 1er Arrondissement, Paris"
+},
+"nujuma-ritz-carlton-reserve":{
+"lang":"ar",
+"address":"محافظة املج"
+},
+"oberoi-amarvilas-agra":{
+"lang":"hi",
+"address":"ताज ईस्ट गेट रोड, ताज गंज, आगरा"
+},
+"oberoi-beach-resort-sahl-hasheesh":{
+"lang":"ar",
+"address":"البحر الأحمر"
+},
+"one-and-only-aesthesis-athens":{
+"lang":"el",
+"address":"Ποσειδώνος, Γλυφάδα, Δήμος Γλυφάδας"
+},
+"one-and-only-kea-island":{
+"lang":"el",
+"address":"Κορησσιας-Ιουλίδος-Κούνδουρου, Δήμος Κέας"
+},
+"one-and-only-le-saint-geran":{
+"lang":"fr",
+"address":"Poste de Flacq VCA"
+},
+"one-and-only-one-zaabeel":{
+"lang":"ar",
+"address":"شارع قصر زعبيل, الكفاف, دبي"
+},
+"one-and-only-palmilla":{
+"lang":"es",
+"address":"Punto Palmilla, Palmilla, San José del Cabo"
+},
+"one-and-only-portonovi":{
+"lang":"sr",
+"address":"Adria Street, Кумбор"
+},
+"one-and-only-royal-mirage":{
+"lang":"ar",
+"address":"شارع الملك سلمان بن عبدالعزيز آل سعود, مرسى دبي, دبي"
+},
+"one-and-only-the-palm":{
+"lang":"ar",
+"address":"نخلة جميرا, دبي"
+},
+"orient-express-la-minerva-rome":{
+"lang":"it",
+"address":"Municipio Roma I, Roma"
+},
+"pacuare-lodge":{
+"lang":"es",
+"address":"Corredor Suratlántico, Santa Marta, Pacuarito"
+},
+"palace-hotel-tokyo":{
+"lang":"ja",
+"name":"パレスホテル東京",
+"address":"内堀通り, 丸の内, 千代田区"
+},
+"palacio-nazarenas-cusco":{
+"lang":"es",
+"address":"Plazoleta de Nazarenas 223, San Blas, Cuzco"
+},
+"paradisus-gran-canaria":{
+"lang":"es",
+"address":"Calle Las Retamas 3, San Agustín, San Bartolomé de Tirajana"
+},
+"parador-de-la-gomera":{
+"lang":"es",
+"address":"Calle Náutico, San Sebastián de la Gomera"
+},
+"park-hyatt-bangkok":{
+"lang":"th",
+"address":"ถนนวิทยุ, เขตปทุมวัน, กรุงเทพมหานคร"
+},
+"park-hyatt-dubai":{
+"lang":"ar",
+"address":"طريق الشيخ راشد, بور سعيد, دبي"
+},
+"park-hyatt-jakarta":{
+"lang":"id",
+"address":"Jalan Kebon Sirih Timur Gang 10, Menteng, Jakarta Pusat"
+},
+"park-hyatt-kyoto":{
+"lang":"ja",
+"address":"維新の道, 東山区, 京都市"
+},
+"park-hyatt-saigon":{
+"lang":"vi",
+"name":"Khách sạn Park Hyatt Sài Gòn",
+"address":"2 Công trường Lam Sơn, Phường Sài Gòn, Thành phố Hồ Chí Minh"
+},
+"park-hyatt-tokyo":{
+"lang":"ja",
+"name":"パーク ハイアット 東京",
+"address":"甲州街道, 西新宿, 新宿区"
+},
+"park-hyatt-vienna":{
+"lang":"de",
+"address":"Am Hof 2, Innere Stadt, Wien"
+},
+"parkhotel-egerner-hofe":{
+"lang":"de",
+"address":"Aribostraße 19, Rottach-Egern"
+},
+"passalacqua-lake-como":{
+"lang":"it",
+"address":"Via Püs Palazz, Vignola, Moltrasio"
+},
+"patina-osaka":{
+"lang":"ja",
+"name":"Patina Osaka パティーナ大阪",
+"address":"中央区, 大阪市"
+},
+"patrick-hellmann-schlosshotel":{
+"lang":"de",
+"address":"Brahmsstraße 10, Grunewald, Berlin"
+},
+"peninsula-tokyo":{
+"lang":"ja",
+"name":"ザ・ペニンシュラ東京",
+"address":"有楽町, 千代田区"
 },
 "phulay-bay-krabi":{
 "lang":"th",
 "address":"กบ.4024, อำเภอเมืองกระบี่"
 },
+"pikaia-lodge-galapagos":{
+"lang":"es",
+"address":"Vía Bellavista - Cerro Mesa, Parroquia Bella Vista"
+},
+"portrait-firenze":{
+"lang":"it",
+"address":"Lungarno degli Acciaioli 4, Quartiere 1, Firenze"
+},
+"portrait-milano":{
+"lang":"it",
+"address":"Corso Venezia, Municipio 1, Milano"
+},
+"princesa-yaiza-lanzarote":{
+"lang":"es",
+"address":"Avenida de Papagayo, Costa de Papagayo, Yaiza"
+},
+"qasr-al-sarab-anantara":{
+"lang":"ar",
+"address":"شارع نيمور, المِرَيْر"
+},
+"raas-devigarh":{
+"lang":"hi",
+"address":"NH58, बिलोता"
+},
+"raas-jodhpur":{
+"lang":"hi",
+"address":"लायाकान मोहाल्ला, Paota, जोधपुर"
+},
+"radisson-blu-mogan-gran-canaria":{
+"lang":"es",
+"address":"Mogán"
+},
+"radisson-blu-resort-cam-ranh":{
+"lang":"vi",
+"name":"Radisson Blu",
+"address":"Hon Mun, Xã Cam Lâm"
+},
+"radisson-blu-resort-gran-canaria":{
+"lang":"es",
+"address":"Avenida Los Canarios, Patalavaca, Mogán"
+},
+"raffles-al-areen-palace-bahrain":{
+"lang":"ar",
+"address":"شارع 60, الزلاق"
+},
+"raffles-bali":{
+"lang":"id",
+"address":"Jalan Karang Mas, Jimbaran, Kuta Selatan"
+},
+"raffles-doha":{
+"lang":"ar",
+"address":"شارع 6, لوسيل"
+},
+"raffles-jakarta":{
+"lang":"id",
+"name":"Raffles Hotel Ciputra World",
+"address":"Kav 4-5 Jalan Profesor Doktor Satrio, Jakarta Selatan, Daerah Khusus Ibukota Jakarta"
+},
+"raffles-the-palm-dubai":{
+"lang":"ar",
+"address":"شارع الهلال غرب, نخلة جميرا, دبي"
+},
+"raffles-udaipur":{
+"lang":"hi",
+"address":"Udainiwas Road, लकड़वास"
+},
+"rambagh-palace-jaipur":{
+"lang":"hi",
+"address":"Bhawani Singh Road, Adarsh Nagar, जयपुर"
+},
+"rancho-pacifico":{
+"lang":"es",
+"address":"Calle Ojo de Ballena, Bahía Ballena"
+},
 "rayavadee-krabi":{
 "lang":"th",
 "address":"Rayavadee Footpath Network, บ้านอ่าวนาง"
 },
+"refugia-chiloe":{
+"lang":"es",
+"name":"Hotel Refugia Chiloé",
+"address":"Ruta W-539, Castro"
+},
+"regent-bali-canggu":{
+"lang":"id",
+"address":"Jalan Munduk Catu, Kuta Utara"
+},
+"regent-hong-kong":{
+"lang":"zh",
+"name":"香港麗晶酒店",
+"address":"星光大道, 尖沙咀, 香港"
+},
+"regent-phu-quoc":{
+"lang":"vi",
+"address":"Đặc khu Phú Quốc"
+},
+"regent-taipei":{
+"lang":"zh",
+"name":"台北晶華酒店",
+"address":"3 中山北路二段39巷, 中山區, 臺北市"
+},
+"riad-no-37":{
+"lang":"ar",
+"address":"Rue Dar El Bacha, المدينة, مراكش"
+},
+"rio-perdido":{
+"lang":"es",
+"address":"Calle Santa Fe, La Fortuna"
+},
+"rissai-valley-a-ritz-carlton-reserve":{
+"lang":"zh",
+"address":"10 Z121, 漳扎镇"
+},
+"ritz-carlton-abama-tenerife":{
+"lang":"es",
+"address":"Calle Abama, Piedra Hincada, Guía de Isora"
+},
+"ritz-carlton-bali":{
+"lang":"id",
+"name":"The Ritz-Carlton Bali",
+"address":"Benoa, Kuta Selatan"
+},
+"ritz-carlton-hong-kong":{
+"lang":"zh",
+"address":"1 車站環迴路南, 油麻地, 香港"
+},
+"ritz-carlton-kyoto":{
+"lang":"ja",
+"name":"ザ・リッツ・カールトン京都",
+"address":"銅駝経1号線, 中京区, 京都市"
+},
+"ritz-carlton-langkawi":{
+"lang":"ms",
+"address":"Jalan Pantai Kok, Kampung Batu Ara, Daerah Langkawi, Kuala Teriang"
+},
+"ritz-carlton-nikko":{
+"lang":"ja",
+"name":"ザ・リッツ・カールトン日光",
+"address":"中禅寺足尾線, 日光市"
+},
+"ritz-paris":{
+"lang":"fr",
+"name":"Le Ritz",
+"address":"Place Vendôme, Paris 1er Arrondissement, Paris"
+},
+"riu-arecas-tenerife":{
+"lang":"es",
+"address":"Avenida Virgen de Guadalupe, Costa Adeje, Adeje"
+},
+"riu-gran-canaria":{
+"lang":"es",
+"address":"Calle Mar Mediterráneo, Campo de Golf, San Bartolomé de Tirajana"
+},
+"riu-palace-jandia-fuerteventura":{
+"lang":"es",
+"address":"Avenida del Saladar, Morro Jable, Pájara"
+},
+"riu-palace-maspalomas-gran-canaria":{
+"lang":"es",
+"address":"Avenida de Tirajana, Playa del Inglés, San Bartolomé de Tirajana"
+},
+"riu-palace-meloneras-gran-canaria":{
+"lang":"es",
+"address":"Calle Mar Mediterráneo, Campo de Golf, San Bartolomé de Tirajana"
+},
+"riu-palace-tres-islas-fuerteventura":{
+"lang":"es",
+"address":"Avenida Grandes Playas, Corralejo Playa, La Oliva"
+},
+"riu-paraiso-lanzarote":{
+"lang":"es",
+"address":"Calle Caracol 4, Puerto del Carmen, Tías"
+},
+"riviera-maya-edition-kanai":{
+"lang":"es",
+"address":"Carretera Reforma Agraria - Puerto Juárez 15, Playa del Carmen"
+},
+"roca-nivaria-gh-tenerife":{
+"lang":"es",
+"address":"Avenida Adeje 300, Playa Paraíso, Adeje"
+},
+"rosewood-bangkok":{
+"lang":"th",
+"name":"โรงแรมโรสวูด กรุงเทพฯ",
+"address":"1037/1 ถนนเพลินจิต, เขตปทุมวัน, กรุงเทพมหานคร"
+},
+"rosewood-beijing":{
+"lang":"zh",
+"address":"1 朝阳门外大街, 呼家楼街道, 朝阳区"
+},
+"rosewood-castiglion-del-bosco":{
+"lang":"it",
+"address":"Strada Provinciale Castiglion del Bosco, Montalcino"
+},
+"rosewood-courchevel-le-jardin-alpin":{
+"lang":"fr",
+"address":"38 Rue du Jardin Alpin, Saint-Bon-Tarentaise, Courchevel"
+},
+"rosewood-guangzhou":{
+"lang":"zh",
+"address":"猎德西浦大街, 猎德街道, 天河区"
+},
+"rosewood-hong-kong":{
+"lang":"zh",
+"address":"梳士巴利道, 油尖旺區, 香港"
+},
+"rosewood-luang-prabang":{
+"lang":"lo",
+"address":"Ban Naduan"
+},
+"rosewood-mayakoba":{
+"lang":"es",
+"address":"Carretera Reforma Agraria - Puerto Juárez, Playa del Carmen"
+},
 "rosewood-phuket":{
 "lang":"th",
 "address":"ถนนหมื่นเงิน, ตำบลป่าตอง"
+},
+"rosewood-schloss-fuschl":{
+"lang":"de",
+"address":"Schloss-Straße 11, Katastralgemeinde Hof, Hof bei Salzburg"
+},
+"rosewood-vienna":{
+"lang":"de",
+"address":"Petersplatz 1, Innere Stadt, Wien"
+},
+"rosewood-villa-magna-madrid":{
+"lang":"es",
+"address":"Paseo de la Castellana 22, Salamanca, Madrid"
+},
+"royal-champagne-hotel-and-spa":{
+"lang":"fr",
+"address":"Route Nationаle, Champillon"
+},
+"royal-hideaway-corales-suites-tenerife":{
+"lang":"es",
+"address":"Avenida Virgen de Guadalupe, Costa Adeje, Adeje"
+},
+"royal-mansour-marrakech":{
+"lang":"ar",
+"address":"Rue Abou El Abbas Sebti, المدينة, مراكش"
+},
+"royal-palm-beachcomber-mauritius":{
+"lang":"fr",
+"address":"Le Mauricia - Curb drive, Morcellement Swan, Grand Baie VCA, East"
+},
+"saii-koh-samui-villas-adult-only":{
+"lang":"th",
+"address":"เทศบาลนครเกาะสมุย, อำเภอเกาะสมุย"
+},
+"saint-james-paris":{
+"lang":"fr",
+"name":"Saint-James",
+"address":"5 Place du Chancelier Adenauer, Paris 16e Arrondissement, Paris"
+},
+"sala-samui-chaweng-beach-resort":{
+"lang":"th",
+"address":"ถนนเฉวง-เชิงมนต์, เทศบาลนครเกาะสมุย, อำเภอเกาะสมุย"
+},
+"salobre-hotel-resort-gran-canaria":{
+"lang":"es",
+"address":"Calle Swing, El Llanillo, San Bartolomé de Tirajana"
+},
+"san-domenico-palace-taormina":{
+"lang":"it",
+"address":"Via Roma, Taormina"
+},
+"sandos-papagayo-lanzarote":{
+"lang":"es",
+"address":"Playa Blanca, Yaiza"
+},
+"sankara-hotel-yakushima":{
+"lang":"ja",
+"address":"麦生, 屋久島町"
+},
+"santa-catalina-royal-hideaway-gran-canaria":{
+"lang":"es",
+"address":"Calle León y Castillo 227, Ciudad Jardin, Ciudad Jardín, Las Palmas de Gran Canaria"
+},
+"santa-marina-mykonos":{
+"lang":"el",
+"address":"Όρμος Αγίου Ιωάννου - Γλυφάδι, Κοινότητα Μυκονίων, Ορνός"
+},
+"santani-wellness-kandy":{
+"lang":"si",
+"address":"Giddawa Waradiwela"
+},
+"sapa-jade-hill":{
+"lang":"vi",
+"name":"Jade Hill Resort & Spa",
+"address":"Đường tỉnh 152, Cầu Mây, Phường Sa Pa"
+},
+"schloss-elmau-luxury-spa-retreat-and-cultural-hideaway":{
+"lang":"de",
+"address":"Elmau"
+},
+"seaside-grand-hotel-residencia-gran-canaria":{
+"lang":"es",
+"address":"Avenida del Oasis 3, Campo de Golf, San Bartolomé de Tirajana"
+},
+"seaside-palm-beach-gran-canaria":{
+"lang":"es",
+"address":"Avenida de las Dunas, Campo de Golf, San Bartolomé de Tirajana"
+},
+"sebali-nusa-penida":{
+"lang":"id",
+"address":"Jalan Raya Toya Pakeh - Ped, Nusa Penida"
+},
+"secrets-la-romana-resort-and-spa":{
+"lang":"es",
+"address":"Camino Playa Bayahibe, Bayahibe"
+},
+"secrets-lanzarote-resort-and-spa":{
+"lang":"es",
+"address":"Calle Hesperia 1, Yaiza"
+},
+"severins-resort-and-spa":{
+"lang":"de",
+"address":"Am Tipkenhoog 18, Keitum"
+},
+"shangri-la-boracay":{
+"lang":"tl",
+"address":"Boracay Main Road, Yapak, Malay"
+},
+"shangri-la-le-touessrok-mauritius":{
+"lang":"fr",
+"address":"Patiroo Road, Trou d’Eau Douce VCA"
+},
+"sheraton-fuerteventura":{
+"lang":"es",
+"address":"Avenida de las Marismas, Antigua"
+},
+"signiel-seoul":{
+"lang":"ko",
+"address":"300 올림픽로, 잠실6동, 서울특별시"
+},
+"sindhorn-kempinski-hotel-bangkok":{
+"lang":"th",
+"name":"โรงแรมสินธร เคมปินสกี้",
+"address":"ซอยต้นสน, เขตปทุมวัน, กรุงเทพมหานคร"
+},
+"siro-one-zaabeel-dubai":{
+"lang":"ar",
+"address":"شارع قصر زعبيل, الكفاف, دبي"
+},
+"sitara-himalaya":{
+"lang":"hi",
+"address":"NH3, Palchan"
+},
+"six-senses-douro-valley":{
+"lang":"pt",
+"address":"EN 222, Lagares, Lamego"
+},
+"six-senses-fort-barwara":{
+"lang":"hi",
+"address":"MDR182, चौथ का बरवाड़ा"
+},
+"six-senses-ibiza":{
+"lang":"es",
+"address":"Carrer de Camí de sa Torre 71, Sant Joan de Labritja"
+},
+"six-senses-kyoto":{
+"lang":"ja",
+"name":"シックスセンシズ 京都",
+"address":"東大路通, 東山区, 京都市"
+},
+"six-senses-ninh-van-bay":{
+"lang":"vi",
+"name":"Six Senses Ninh Vân Bay",
+"address":"Cầu tàu Ninh Vân Bay 1, Phường Đông Ninh Hòa, Nha Trang"
+},
+"six-senses-samui":{
+"lang":"th",
+"address":"เทศบาลนครเกาะสมุย, อำเภอเกาะสมุย"
+},
+"six-senses-uluwatu":{
+"lang":"id",
+"address":"Jalan Penaga, Kuta Selatan"
+},
+"six-senses-yao-noi":{
+"lang":"th",
+"address":"accessible when low tide, หาดท่าเขา"
+},
+"six-senses-zighy-bay":{
+"lang":"ar",
+"address":"طريق خليج زيغي, ولاية دبا"
+},
+"sofitel-bali-nusa-dua":{
+"lang":"id",
+"address":"Beach Access Path, Benoa, Kuta Selatan"
+},
+"sofitel-legend-casco-viejo-panama":{
+"lang":"es",
+"address":"Calle Central, San Felipe, Panamá"
+},
+"sofitel-legend-metropole-hanoi":{
+"lang":"vi",
+"name":"Sofitel Legend Metropole Hà Nội",
+"address":"15 Phố Ngô Quyền, Phường Hoàn Kiếm, Hà Nội"
+},
+"sofitel-legend-santa-clara-cartagena":{
+"lang":"es",
+"address":"Calle del Torno de Santa Clara 39-29, San Diego, Cartagena de Indias"
+},
+"sofitel-winter-palace-luxor":{
+"lang":"ar",
+"address":"شارع كورنيش النيل, مدينه الاقصر, الأقصر"
+},
+"son-bunyola-mallorca":{
+"lang":"es",
+"address":"camí de Baix, ses Cases Noves, Banyalbufar"
+},
+"song-saa-private-island":{
+"lang":"km",
+"name":"កោះសង្សារ",
+"address":"local dirt track, កោះរ៉ុង"
+},
+"soori-bali":{
+"lang":"id",
+"address":"Kerambitan"
+},
+"sowaka-kyoto":{
+"lang":"ja",
+"address":"東山区, 京都市"
+},
+"spring-hotel-bitacora-tenerife":{
+"lang":"es",
+"address":"Calle California 1, Playa de las Américas, Arona"
+},
+"st-regis-bali":{
+"lang":"id",
+"address":"Mayaloka Residence III, Benoa, Kuta Selatan"
+},
+"st-regis-bora-bora":{
+"lang":"fr",
+"address":"East Pontoon, Polynésie française"
+},
+"st-regis-costa-mujeres":{
+"lang":"es",
+"address":"Carretera Ramal a Punta Sam, Punta Sam, Cancún"
+},
+"st-regis-kanai-riviera-maya":{
+"lang":"es",
+"name":"St. Regis Kanai Resort",
+"address":"Carretera Reforma Agraria - Puerto Juárez 15, Playa del Carmen"
+},
+"st-regis-langkawi":{
+"lang":"ms",
+"address":"Jalan Pantai Beringin, Daerah Langkawi, Kuah"
+},
+"st-regis-red-sea":{
+"lang":"ar",
+"address":"محافظة املج"
+},
+"st-regis-saadiyat-island":{
+"lang":"ar",
+"address":"جزيرة السعديات, أبو ظبي"
+},
+"storfjord-hotel-norway":{
+"lang":"no",
+"address":"Glomsetvegen, Glomset, Ålesund"
+},
+"sublime-comporta-portugal":{
+"lang":"pt",
+"address":"Grândola e Santa Margarida da Serra, Grândola"
+},
+"suiran-kyoto":{
+"lang":"ja",
+"address":"二条停車場嵐山線, 右京区, 京都市"
+},
+"sujan-jawai-india":{
+"lang":"hi",
+"address":"Bali Tehsil"
+},
+"taaktana-labuan-bajo":{
+"lang":"id",
+"address":"Jalan Binongko, Labuan Bajo"
+},
+"taj-falaknuma-palace-hyderabad":{
+"lang":"hi",
+"address":"Falaknuma Road, Falaknuma, Greater Hyderabad Municipal Corporation South Zone, हैदराबाद"
+},
+"taj-fateh-prakash-palace":{
+"lang":"hi",
+"address":"Shitla Marg, उदयपुर"
+},
+"taj-lake-palace-udaipur":{
+"lang":"hi",
+"address":"Lal Ghat, उदयपुर"
+},
+"taj-lalit-bagh-udaipur":{
+"lang":"hi",
+"address":"SH9, डबोक"
+},
+"terra-dominicata":{
+"lang":"es",
+"address":"T-702, la Morera de Montsant"
+},
+"the-apurva-kempinski-bali":{
+"lang":"id",
+"address":"Jalan Nusa Dua Selatan, Benoa, Kuta Selatan"
+},
+"the-bodrum-edition":{
+"lang":"tr",
+"address":"Dirmil, Bodrum"
+},
+"the-brando":{
+"lang":"fr",
+"address":"ʻĀrue"
+},
+"the-chedi-andermatt":{
+"lang":"de",
+"address":"Gotthardstrasse 4, Andermatt"
+},
+"the-chedi-muscat":{
+"lang":"ar",
+"address":"P.O. Box 964 Dirt Road, الغبرة الشمالية, ولاية بوشر"
+},
+"the-datai-langkawi":{
+"lang":"ms",
+"name":"The Datai",
+"address":"Jalan Teluk Datai, Daerah Langkawi, Kedah"
+},
+"the-dolder-grand-zurich":{
+"lang":"de",
+"address":"Kurhausstrasse 65, Hottingen, Kreis 7, Zürich"
+},
+"the-edge-bali":{
+"lang":"id",
+"address":"Jalan Goa Lempeh, Kuta Selatan"
+},
+"the-fontenay":{
+"lang":"de",
+"address":"Fontenay 10, Rotherbaum, Hamburg"
+},
+"the-ibiza-twiins":{
+"lang":"es",
+"address":"Avinguda de Pere Matutes Noguera 82, la Punta, Ibiza"
+},
+"the-johri-jaipur":{
+"lang":"hi",
+"address":"MSB Ka Rasta, रामगंज, जयपुर"
+},
+"the-lana-dorchester-dubai":{
+"lang":"ar",
+"address":"Canal Walk, الخليج التجاري, دبي"
+},
+"the-langham-jakarta":{
+"lang":"id",
+"address":"Jakarta Selatan, Daerah Khusus Ibukota Jakarta"
+},
+"the-leela-hyderabad":{
+"lang":"hi",
+"address":"Road No. 3, Banjara Hills, Greater Hyderabad Municipal Corporation Central Zone, हैदराबाद"
+},
+"the-leela-palace-bengaluru-garden-citys":{
+"lang":"hi",
+"address":"6th Cross Road, Kodihalli, Bengaluru Central City Corporation, बेंगलुरु"
+},
+"the-leela-palace-chennai-seaside-modern":{
+"lang":"hi",
+"address":"Satyadev Avenue, Zone 13 Adyar, चेन्नई"
+},
+"the-leela-palace-new-delhi-the":{
+"lang":"hi",
+"address":"अफ्रीका एवेन्यू, किदवई नगर, नई दिल्ली"
+},
+"the-leela-palace-udaipur-udaipurs-only":{
+"lang":"hi",
+"address":"Lake Pichola Road, उदयपुर"
+},
+"the-legian-seminyak":{
+"lang":"id",
+"address":"Jalan Kayu Aya, Seminyak, Kuta"
+},
+"the-maybourne-riviera":{
+"lang":"fr",
+"address":"1551 Route de la Turbie, Roquebrune-Cap-Martin"
+},
+"the-mitsui-kyoto":{
+"lang":"ja",
+"name":"ホテル ザ 三井 京都",
+"address":"京都市"
+},
+"the-mulia":{
+"lang":"id",
+"address":"Jalan Nusa Dua Selatan, Benoa, Kuta Selatan"
+},
+"the-naka-island-a-luxury-collection":{
+"lang":"th",
+"address":"ภก.4066, ตำบลป่าคลอก"
+},
+"the-oberoi-beach-resort-bali":{
+"lang":"id",
+"address":"Seminyak, Kuta"
+},
+"the-oberoi-beach-resort-lombok":{
+"lang":"id",
+"address":"Jalan Papuk Dana, Tanjung"
+},
+"the-oberoi-mumbai":{
+"lang":"hi",
+"address":"Marine Drive Promenade, फोर्ट, मुंबई झोन १, मुंबई"
+},
+"the-okura-prestige-bangkok":{
+"lang":"th",
+"address":"ถนนวิทยุ, เขตปทุมวัน, กรุงเทพมหานคร"
+},
+"the-peninsula-hong-kong":{
+"lang":"zh",
+"address":"22 梳士巴利道, 油尖旺區, 香港"
+},
+"the-peninsula-istanbul":{
+"lang":"tr",
+"address":"Kemankeş Caddesi, Kemankeş Karamustafa Paşa, Kemankeş Karamustafa Paşa Mahallesi, Beyoğlu"
+},
+"the-peninsula-shanghai":{
+"lang":"zh",
+"name":"半岛饭店",
+"address":"32 中山东一路, 外滩街道, 上海市"
 },
 "the-retreat-blue-lagoon-iceland":{
 "lang":"is",
@@ -76,13 +2100,202 @@
 "lang":"is",
 "address":"Austurbakki 2, Miðborg, Reykjavíkurborg"
 },
+"the-ritz-carlton-bangkok":{
+"lang":"th",
+"address":"วัน แบงค็อก บูเลอวาร์ด, เขตปทุมวัน, กรุงเทพมหานคร"
+},
+"the-ritz-carlton-fukuoka":{
+"lang":"ja",
+"address":"天神西通り, 中央区, 福岡市"
+},
+"the-ritz-carlton-guangzhou":{
+"lang":"zh",
+"name":"丽思卡尔顿酒店",
+"address":"临江大道, 猎德街道, 天河区"
+},
+"the-ritz-carlton-koh-samui":{
+"lang":"th",
+"address":"เทศบาลนครเกาะสมุย, อำเภอเกาะสมุย"
+},
+"the-sanchaya":{
+"lang":"id",
+"address":"Buggy track, Bintan"
+},
+"the-shilla-seoul":{
+"lang":"ko",
+"address":"장충단로, 장충동, 서울특별시"
+},
+"the-sira-lombok":{
+"lang":"id",
+"address":"Jalan Pantai Sira, Tanjung"
+},
+"the-st-regis-cairo":{
+"lang":"ar",
+"address":"1189 شارع كورنيش النيل, السبتية, القاهرة"
+},
+"the-taj-mahal-palace-mumbai":{
+"lang":"hi",
+"address":"Prem J. Ramchandani Road, A Ward, मुंबई झोन १, मुंबई"
+},
+"the-tokyo-edition-toranomon":{
+"lang":"ja",
+"address":"桜田通り, 虎ノ門, 港区"
+},
+"the-ungasan-bali":{
+"lang":"id",
+"address":"Gang Bukal Seletan, Kuta Selatan"
+},
+"the-upper-house-hk":{
+"lang":"zh",
+"address":"柏暉徑, 金鐘, 香港島, 香港"
+},
+"the-westin-langkawi-resort-and-spa":{
+"lang":"ms",
+"address":"Jalan Dato Syed Omar, Daerah Langkawi, Kuah"
+},
+"the-woodward":{
+"lang":"fr",
+"address":"37 Quai Wilson, Pâquis, Genève"
+},
+"the-yihe-mansions":{
+"lang":"zh",
+"address":"云南路, 湖南路街道, 鼓楼区"
+},
+"tierra-patagonia-chile":{
+"lang":"es",
+"address":"Tierra Patagonia, Torres del Paine"
+},
+"tivoli-la-caleta-tenerife":{
+"lang":"es",
+"address":"Paseo Barranco del Agua, Costa Adeje, Adeje"
+},
+"torre-del-marques-hotel-spa-and-winery":{
+"lang":"es",
+"address":"Monroyo"
+},
+"trisara-phuket":{
+"lang":"th",
+"address":"ภก.4018, ตำบลเชิงทะเล"
+},
 "umi-hotel":{
 "lang":"is",
 "address":"Leirnavegur"
 },
+"vana-belle-a-luxury-collection-resort":{
+"lang":"th",
+"address":"ถนนทวีราษฎร์ภักดี, เทศบาลนครเกาะสมุย, อำเภอเกาะสมุย"
+},
+"vetera-matera":{
+"lang":"it",
+"address":"Rione Vetera, Rioni Sassi, Matera"
+},
+"vila-vita-parc":{
+"lang":"pt",
+"address":"Rua de Turiquintas, Alporchinhos, Porches"
+},
+"villa-eden-the-private-retreat":{
+"lang":"it",
+"address":"Via Winkel 68, Untermais - Maia Bassa, Merano"
+},
+"villa-nai-33":{
+"lang":"hr",
+"address":"D109, Žman"
+},
+"villa-san-michele-a-belmond-hotel-florence":{
+"lang":"it",
+"address":"Via di Doccia 4, Fiesole"
+},
+"villa-santa-cruz":{
+"lang":"es",
+"address":"Calle Las Playitas, Todos Santos"
+},
+"villa-santandrea-a-belmond-hotel":{
+"lang":"it",
+"address":"Via Nazionale, Taormina"
+},
+"villa-treville-positano":{
+"lang":"it",
+"address":"via Arienzo 21, Arienzo"
+},
+"villeroy":{
+"lang":"fr",
+"address":"33 Rue Jean Goujon, Paris 8e Arrondissement, Paris"
+},
+"vincci-seleccion-la-plantacion-del-sur-tenerife":{
+"lang":"es",
+"address":"Calle Roque Nublo 1, Costa Adeje, Adeje"
+},
+"w-algarve":{
+"lang":"pt",
+"address":"Estrada da Galé 11, Sesmarias, Albufeira e Olhos de Água, Albufeira"
+},
+"w-bali-seminyak":{
+"lang":"id",
+"name":"W Bali - Seminyak",
+"address":"Jalan Petitenget, Kerobokan Kelod, Kuta Utara"
+},
 "w-koh-samui":{
 "lang":"th",
 "address":"เทศบาลนครเกาะสมุย, อำเภอเกาะสมุย"
+},
+"w-osaka":{
+"lang":"ja",
+"address":"中央区, 大阪市"
+},
+"w-punta-cana-all-inclusive":{
+"lang":"es",
+"address":"Carretera Uvero Alto, Higüey"
+},
+"w-sardinia":{
+"lang":"it",
+"address":"Strada 3 Poltu Qualtu 12, Poltu Quatu"
+},
+"waldorf-astoria-amsterdam":{
+"lang":"nl",
+"address":"Herengracht 548, Centrum, Amsterdam"
+},
+"waldorf-astoria-bangkok":{
+"lang":"th",
+"address":"151 ถนนราชดำริ, เขตปทุมวัน, กรุงเทพมหานคร"
+},
+"waldorf-astoria-difc-dubai":{
+"lang":"ar",
+"address":"شارع المستقبل, زعبيل 2, دبي"
+},
+"waldorf-astoria-los-cabos-pedregal":{
+"lang":"es",
+"address":"Camino de Los Gatos, Pedregal, Cabo San Lucas"
+},
+"waldorf-astoria-osaka":{
+"lang":"ja",
+"name":"ウォルドーフ・アストリア大阪",
+"address":"北区, 大阪市"
+},
+"wild-coast-tented-lodge":{
+"lang":"si",
+"address":"Chaaya Wild Yala Hotel Road, Palatupana"
+},
+"wynn-palace-macau":{
+"lang":"zh",
+"address":"溜冰路, 路氹填海區"
+},
+"xinalani":{
+"lang":"es",
+"address":"Carretera Manzanillo - Puerto Vallarta, Mismaloya"
+},
+"zaborin-niseko":{
+"lang":"ja",
+"name":"坐忘林",
+"address":"倶知安ニセコ線, 倶知安町"
+},
+"zannier-bai-san-ho":{
+"lang":"vi",
+"name":"Bãi San Hô",
+"address":"Quốc lộ 1, Phường Sông Cầu, Hòa Mỹ"
+},
+"zaya-nurai-island":{
+"lang":"ar",
+"address":"شارع 10, جزيرة السعديات"
 }
 }
 }

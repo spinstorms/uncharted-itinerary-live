@@ -147,6 +147,16 @@ class Osm:
 HOTEL_TYPES = {"hotel", "resort", "guest_house", "motel", "chalet", "apartment", "hostel"}
 
 
+def dist_m(p, h) -> float:
+    try:
+        lat, lon = float(p["lat"]), float(p["lon"])
+    except Exception:
+        return float("inf")
+    dy = (lat - h["lat"]) * 111_000
+    dx = (lon - h["lng"]) * 111_000 * math.cos(math.radians(h["lat"]))
+    return math.hypot(dx, dy)
+
+
 def is_the_hotel(p, h) -> bool:
     """Is this OpenStreetMap place really the hotel? It must be mapped as a hotel (not the lagoon, spa, restaurant or
     car park next to it), and either share at least half of the name's real words or sit within 300 m."""
@@ -159,13 +169,7 @@ def is_the_hotel(p, h) -> bool:
     names = " | ".join(fold(str(v)) for k, v in (p.get("namedetails") or {}).items() if k.startswith("name") or k == "int_name")
     if words and sum(1 for w in words if w in names) * 2 >= len(words):
         return True
-    try:
-        lat, lon = float(p["lat"]), float(p["lon"])
-    except Exception:
-        return False
-    dy = (lat - h["lat"]) * 111_000
-    dx = (lon - h["lng"]) * 111_000 * math.cos(math.radians(h["lat"]))
-    return math.hypot(dx, dy) < 300
+    return dist_m(p, h) < 300
 
 
 def local_name_from(nd: dict | None, lang: str, english: str, traditional: bool) -> str | None:
@@ -222,11 +226,16 @@ def lookup(osm: Osm, h: dict, lang: str) -> dict | None:
                 f"&limit=3&bounded=1&viewbox={box}&accept-language={al}")
     p = next((x for x in j if is_the_hotel(x, h)), None) if isinstance(j, list) else None
     name = local_name_from((p or {}).get("namedetails"), lang, h["name"], traditional)
-    rj = osm.get(f"https://nominatim.openstreetmap.org/reverse?lat={lat}&lon={lng}&format=jsonv2&zoom=18"
-                 f"&addressdetails=1&namedetails=1&accept-language={al}")
-    if not name and isinstance(rj, dict) and is_the_hotel(rj, h):
-        name = local_name_from(rj.get("namedetails"), lang, h["name"], traditional)
-    ad = (rj.get("address") if isinstance(rj, dict) else None) or (p or {}).get("address")
+    # the street and district in the local language: from the hotel itself when the map has it, otherwise from the
+    # coordinates (works even when the hotel isn't on the map). Skipping the second request when it isn't needed
+    # halves the run.
+    ad = p.get("address") if p and (p.get("address") or {}).get("road") and dist_m(p, h) < 300 else None
+    if ad is None:
+        rj = osm.get(f"https://nominatim.openstreetmap.org/reverse?lat={lat}&lon={lng}&format=jsonv2&zoom=18"
+                     f"&addressdetails=1&namedetails=1&accept-language={al}")
+        if not name and isinstance(rj, dict) and is_the_hotel(rj, h):
+            name = local_name_from(rj.get("namedetails"), lang, h["name"], traditional)
+        ad = (rj.get("address") if isinstance(rj, dict) else None) or (p or {}).get("address")
     address = address_from(ad, lang)
     if not name and not address:
         return None
