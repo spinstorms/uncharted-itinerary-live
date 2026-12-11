@@ -82,6 +82,45 @@ def is_top_class(h: dict[str, Any]) -> bool:
     return any(a.startswith(("2 MICHELIN", "3 MICHELIN", "Forbes Five", "World's 50 Best")) for a in _awards(h))
 
 
+# Page artwork (Oliver 11 Dec: "cool artwork" for the lists): a mosaic of the list's own top three hotels (real photos),
+# with a gold laurel emblem on top. Nothing stock; each page's art is made from the hotels it ranks.
+HERO_CSS = """<style>
+.tl-hero{position:relative;display:grid;grid-template-columns:2fr 1fr;grid-template-rows:1fr 1fr;gap:6px;height:340px;border-radius:24px;overflow:hidden;margin:8px 0 20px;background:#0b2540}
+.tl-hero .tl-p{position:relative;overflow:hidden}.tl-hero .tl-p:first-child{grid-row:1/3}
+.tl-hero img.co-ph{width:100%;height:100%;object-fit:cover;display:block}
+.tl-hero:after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 30% 60%,rgba(8,12,20,.15),rgba(8,12,20,.62));pointer-events:none}
+.tl-emb{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:2;width:230px;height:230px;filter:drop-shadow(0 10px 28px rgba(0,0,0,.45))}
+.tl-tag{position:absolute;left:16px;bottom:14px;z-index:2;color:#fff;font-size:12.5px;font-weight:700;letter-spacing:.02em;background:rgba(0,0,0,.38);padding:6px 11px;border-radius:999px;backdrop-filter:blur(6px)}
+@media (max-width:640px){.tl-hero{height:240px;grid-template-columns:1fr;grid-template-rows:1fr}.tl-hero .tl-p:not(:first-child){display:none}.tl-hero .tl-p:first-child{grid-row:auto}.tl-emb{width:170px;height:170px}}
+</style>"""
+
+
+def _emblem(top: str, big: str, bottom: str) -> str:
+    leaf = ('<path d="M0 0c-9-6-14-16-12-27 9 5 14 15 12 27z" fill="url(#tlg)"/>')
+    import math
+    left = "".join(
+        f'<g transform="translate({115 + 92 * math.cos(math.pi * (0.62 + i * 0.075)):.1f},{118 + 92 * math.sin(math.pi * (0.62 + i * 0.075)):.1f}) '
+        f'rotate({110 + i * 13.5:.0f})">{leaf}</g>' for i in range(10))
+    leaves = left + f'<g transform="translate(230,0) scale(-1,1)">{left}</g>'
+    big_size = 64 if len(big) <= 3 else (40 if len(big) <= 6 else 28)
+    return (
+        '<svg class="tl-emb" viewBox="0 0 230 230" aria-hidden="true"><defs>'
+        '<linearGradient id="tlg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FCE7A6"/><stop offset=".5" stop-color="#E2B453"/>'
+        '<stop offset="1" stop-color="#B07A24"/></linearGradient></defs>'
+        '<circle cx="115" cy="115" r="74" fill="rgba(10,14,22,.72)" stroke="url(#tlg)" stroke-width="2.5"/>'
+        + leaves
+        + f'<text x="115" y="88" text-anchor="middle" fill="#FCE7A6" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="12" font-weight="800" letter-spacing="2.6">{esc(top)}</text>'
+        f'<text x="115" y="{118 + big_size * 0.35:.0f}" text-anchor="middle" fill="url(#tlg)" font-family="Georgia,serif" font-size="{big_size}" font-weight="700">{esc(big)}</text>'
+        f'<text x="115" y="160" text-anchor="middle" fill="#FCE7A6" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" font-weight="700" letter-spacing="2">{esc(bottom)}</text>'
+        "</svg>")
+
+
+def _hero(rows: list[dict[str, Any]], photos: dict[str, list[str]], top: str, big: str, bottom: str) -> str:
+    cells = "".join(f'<div class="tl-p">{_img_tag(r["h"], photos, r["h"]["name"])}</div>' for r in rows[:3])
+    tag = f'No. 1: {rows[0]["h"]["name"]}' if rows else ""
+    return f'<div class="tl-hero">{cells}{_emblem(top, big, bottom)}<span class="tl-tag">{esc(tag)}</span></div>'
+
+
 def rank(hotels: list[dict[str, Any]], compute: Callable, min_sites: int, min_reviews: int,
          keep: Callable[[dict[str, Any]], bool] = lambda h: True) -> list[dict[str, Any]]:
     by_site: dict[str, list[float]] = defaultdict(list)
@@ -202,11 +241,12 @@ def write_top_lists(dist: Path, hotels: list[dict[str, Any]], template: str, com
            + "".join(f'<a href="/top-10/{_slug(c)}/">{esc(c)}</a>' for c in countries) + "</nav>")
 
     def page(path: str, title: str, desc: str, eyebrow: str, h1: str, lead: str, rows: list[dict[str, Any]], method: str,
-             show_awards: bool) -> None:
+             show_awards: bool, emb: tuple[str, str, str]) -> None:
         url = f"{SITE}{path}"
         body = (
             f'<main><div class="al-wrap"><div class="al-eyebrow">{esc(eyebrow)}</div><h1>{esc(h1)}</h1>'
-            f'<p class="al-sub">{esc(lead)}</p>'
+            + _hero(rows, photos, *emb)
+            + f'<p class="al-sub">{esc(lead)}</p>'
             + nav.replace(f'href="{path}"', f'href="{path}" class=on', 1)
             + f'<ol class="co-grid">{"".join(_card(i, r, photos, logos, show_awards) for i, r in enumerate(rows, 1))}</ol>'
             f'{method}</div></main>'
@@ -214,7 +254,7 @@ def write_top_lists(dist: Path, hotels: list[dict[str, Any]], template: str, com
         out = dist / path.strip("/")
         out.mkdir(parents=True, exist_ok=True)
         (out / "index.html").write_text(
-            _meta(head, title, desc, url).replace("</head>", PAGE_CSS + CSS + _ld(title, url, rows) + "</head>", 1) + body + foot
+            _meta(head, title, desc, url).replace("</head>", PAGE_CSS + CSS + HERO_CSS + _ld(title, url, rows) + "</head>", 1) + body + foot
             + "</body>\n</html>\n", encoding="utf-8")
 
     paths = []
@@ -223,14 +263,14 @@ def write_top_lists(dist: Path, hotels: list[dict[str, Any]], template: str, com
          "StayOdds Top 10", "The best hotels in the world",
          f"Ten top-class hotels that guests rate highest, from {sum(r['reviews'] for r in world_top):,} reviews. "
          "Awards and price only decide who is considered; guests decide the order.",
-         world_top, _method_top(WORLD["sites"], WORLD["reviews"]), True)
+         world_top, _method_top(WORLD["sites"], WORLD["reviews"]), True, ("STAYODDS", "TOP 10", "THE WORLD"))
     paths.append("/top-10/")
     page("/guest-favourites/", f"Guest Favourites: the {len(favs)} hotels guests love most",
          f"The {len(favs)} hotels with the highest guest scores in the world, at any price, from reviews on at least three sites.",
          "Guest Favourites", f"The {len(favs)} hotels guests love most",
          f"Any hotel, at any price: the {len(favs)} with the highest guest scores across at least three review sites, "
          f"from {sum(r['reviews'] for r in favs):,} reviews.",
-         favs, _METHOD_FAV, False)
+         favs, _METHOD_FAV, False, ("GUEST", "♥", "FAVOURITES"))
     paths.append("/guest-favourites/")
     for c in countries:
         p = f"/top-10/{_slug(c)}/"
@@ -239,7 +279,7 @@ def write_top_lists(dist: Path, hotels: list[dict[str, Any]], template: str, com
              f"The 10 best hotels in {c}, ranked by guest reviews on Google, Tripadvisor, Booking.com and Expedia.",
              f"StayOdds Top 10 · {c}", f"The 10 best hotels in {c}",
              f"Chosen from {scope} and ranked by what guests say on at least {COUNTRY['sites']} review sites.",
-             by_country[c][:TOP_N], _method_top(COUNTRY["sites"], COUNTRY["reviews"]), True)
+             by_country[c][:TOP_N], _method_top(COUNTRY["sites"], COUNTRY["reviews"]), True, ("STAYODDS TOP 10", c.upper() if len(c) <= 11 else "TOP 10", c.upper() if len(c) > 11 else "BEST HOTELS"))
         paths.append(p)
     # the apps: both world lists as the first collections (lib/collections.ts reads this file)
     cols_file = dist / "data" / "stayodds-collections.json"
