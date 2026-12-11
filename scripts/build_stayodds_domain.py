@@ -595,6 +595,10 @@ def main() -> None:
     from build_collections import write_collections
 
     list_paths += write_collections(DIST, hotels, load_template("hotels/index.html"), compute_stayodds_py)
+    # /top-100/: the StayOdds Top 100 hotels in the world (Oliver, 11 Dec 2026); also added to the apps' collections
+    from build_top100 import write_top100
+
+    list_paths += write_top100(DIST, hotels, load_template("hotels/index.html"), compute_stayodds_py)
     from build_collections import write_destinations_index
 
     list_paths += write_destinations_index(DIST, hotels, load_template("hotels/index.html"), compute_stayodds_py)
