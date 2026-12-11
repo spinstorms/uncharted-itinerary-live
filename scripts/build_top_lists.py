@@ -29,7 +29,29 @@ from pathlib import Path
 from typing import Any, Callable
 
 from build_award_lists import PAGE_CSS, _shell
-from build_collections import CSS, SITE, _img_tag, _imgs, _logo_for, _logos, _meta, _photos, esc
+from build_collections import CSS, SITE, _img_tag, _logo_for, _logos, _meta, _photos, esc
+from build_collections import _imgs as _gallery_imgs
+from pathlib import Path as _P
+
+try:  # hand-picked lead photos for listed hotels (data/list-photos.json)
+    _LIST_PHOTOS = json.loads((_P(__file__).resolve().parent.parent / "data" / "list-photos.json").read_text(encoding="utf-8")).get("hotels", {})
+except (OSError, ValueError):
+    _LIST_PHOTOS = {}
+
+
+def _imgs(h: dict, photos: dict) -> list:
+    picked = _LIST_PHOTOS.get(h.get("id"), [])
+    return picked + [u for u in _gallery_imgs(h, photos) if u not in picked]
+
+
+def _lead_img(h: dict, photos: dict, alt: str, eager: bool = False) -> str:
+    l = _imgs(h, photos)
+    if not l:
+        return ""
+    rest = "|".join(l[1:])
+    onerr = "var n=(this.dataset.next||'').split('|').filter(Boolean);if(n.length){this.dataset.next=n.slice(1).join('|');this.src=n[0];}else{this.remove();}"
+    return (f'<img class="co-ph" src="{esc(l[0])}" data-next="{esc(rest)}" onerror="{esc(onerr)}" alt="{esc(alt)}" '
+            f'loading="{"eager" if eager else "lazy"}" referrerpolicy="no-referrer">')
 
 TRUST_WEIGHT = 2000
 WORLD = {"sites": 3, "reviews": 1000}
@@ -82,43 +104,29 @@ def is_top_class(h: dict[str, Any]) -> bool:
     return any(a.startswith(("2 MICHELIN", "3 MICHELIN", "Forbes Five", "World's 50 Best")) for a in _awards(h))
 
 
-# Page artwork (Oliver 11 Dec: "cool artwork" for the lists): a mosaic of the list's own top three hotels (real photos),
-# with a gold laurel emblem on top. Nothing stock; each page's art is made from the hotels it ranks.
+# Page artwork (Oliver 11 Dec, second pass): the laurel badge looked machine-made and text over photos was hard to read.
+# Now: a clean editorial header with the No. 1 hotel's best photo full width, and its caption underneath, not on top.
 HERO_CSS = """<style>
-.tl-hero{position:relative;display:grid;grid-template-columns:2fr 1fr;grid-template-rows:1fr 1fr;gap:6px;height:340px;border-radius:24px;overflow:hidden;margin:8px 0 20px;background:#0b2540}
-.tl-hero .tl-p{position:relative;overflow:hidden}.tl-hero .tl-p:first-child{grid-row:1/3}
-.tl-hero img.co-ph{width:100%;height:100%;object-fit:cover;display:block}
-.tl-hero:after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 30% 60%,rgba(8,12,20,.15),rgba(8,12,20,.62));pointer-events:none}
-.tl-emb{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:2;width:230px;height:230px;filter:drop-shadow(0 10px 28px rgba(0,0,0,.45))}
-.tl-tag{position:absolute;left:16px;bottom:14px;z-index:2;color:#fff;font-size:12.5px;font-weight:700;letter-spacing:.02em;background:rgba(0,0,0,.38);padding:6px 11px;border-radius:999px;backdrop-filter:blur(6px)}
-@media (max-width:640px){.tl-hero{height:240px;grid-template-columns:1fr;grid-template-rows:1fr}.tl-hero .tl-p:not(:first-child){display:none}.tl-hero .tl-p:first-child{grid-row:auto}.tl-emb{width:170px;height:170px}}
+.tl-kicker{display:inline-flex;align-items:center;gap:10px;font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#E8501A;margin:2px 0 6px}
+.tl-kicker:before{content:"";width:28px;height:2px;background:#E8501A;display:inline-block}
+.tl-title{font-family:Georgia,"Times New Roman",serif;font-weight:700;font-size:clamp(34px,5.2vw,56px);line-height:1.04;letter-spacing:-.01em;margin:0 0 10px}
+.tl-fig{margin:14px 0 6px}
+.tl-fig .tl-img{position:relative;border-radius:20px;overflow:hidden;aspect-ratio:21/9;background:#0b2540}
+.tl-fig img.co-ph{width:100%;height:100%;object-fit:cover;display:block}
+.tl-fig figcaption{font-size:13px;color:#64748b;margin-top:8px}
+.tl-fig figcaption b{color:inherit}
+@media (max-width:640px){.tl-fig .tl-img{aspect-ratio:4/3}}
 </style>"""
 
 
-def _emblem(top: str, big: str, bottom: str) -> str:
-    leaf = ('<path d="M0 0c-9-6-14-16-12-27 9 5 14 15 12 27z" fill="url(#tlg)"/>')
-    import math
-    left = "".join(
-        f'<g transform="translate({115 + 92 * math.cos(math.pi * (0.62 + i * 0.075)):.1f},{118 + 92 * math.sin(math.pi * (0.62 + i * 0.075)):.1f}) '
-        f'rotate({110 + i * 13.5:.0f})">{leaf}</g>' for i in range(10))
-    leaves = left + f'<g transform="translate(230,0) scale(-1,1)">{left}</g>'
-    big_size = 64 if len(big) <= 3 else (40 if len(big) <= 6 else 28)
-    return (
-        '<svg class="tl-emb" viewBox="0 0 230 230" aria-hidden="true"><defs>'
-        '<linearGradient id="tlg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FCE7A6"/><stop offset=".5" stop-color="#E2B453"/>'
-        '<stop offset="1" stop-color="#B07A24"/></linearGradient></defs>'
-        '<circle cx="115" cy="115" r="74" fill="rgba(10,14,22,.72)" stroke="url(#tlg)" stroke-width="2.5"/>'
-        + leaves
-        + f'<text x="115" y="88" text-anchor="middle" fill="#FCE7A6" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="12" font-weight="800" letter-spacing="2.6">{esc(top)}</text>'
-        f'<text x="115" y="{118 + big_size * 0.35:.0f}" text-anchor="middle" fill="url(#tlg)" font-family="Georgia,serif" font-size="{big_size}" font-weight="700">{esc(big)}</text>'
-        f'<text x="115" y="160" text-anchor="middle" fill="#FCE7A6" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" font-weight="700" letter-spacing="2">{esc(bottom)}</text>'
-        "</svg>")
-
-
-def _hero(rows: list[dict[str, Any]], photos: dict[str, list[str]], top: str, big: str, bottom: str) -> str:
-    cells = "".join(f'<div class="tl-p">{_img_tag(r["h"], photos, r["h"]["name"])}</div>' for r in rows[:3])
-    tag = f'No. 1: {rows[0]["h"]["name"]}' if rows else ""
-    return f'<div class="tl-hero">{cells}{_emblem(top, big, bottom)}<span class="tl-tag">{esc(tag)}</span></div>'
+def _hero(rows: list[dict[str, Any]], photos: dict[str, list[str]], kicker: str, title: str) -> str:
+    if not rows:
+        return ""
+    h = rows[0]["h"]
+    where = ", ".join(x for x in (h.get("location"), h.get("country")) if x and str(x).strip())
+    return (f'<div class="tl-kicker">{esc(kicker)}</div><h1 class="tl-title">{esc(title)}</h1>'
+            f'<figure class="tl-fig"><div class="tl-img">{_lead_img(h, photos, h["name"], eager=True)}</div>'
+            f'<figcaption>No. 1: <b>{esc(h["name"])}</b>, {esc(where)}</figcaption></figure>')
 
 
 def rank(hotels: list[dict[str, Any]], compute: Callable, min_sites: int, min_reviews: int,
@@ -170,7 +178,7 @@ def _card(i: int, r: dict[str, Any], photos: dict[str, list[str]], logos: dict[s
     aw = _awards(h)[:2] if show_awards else []
     return (
         f'<li class="co-card"><a href="/stayodds/{esc(h["id"])}/">'
-        + _img_tag(h, photos, h["name"])
+        + _lead_img(h, photos, h["name"])
         + '<span class="co-shade"></span>'
         f'<span class="co-rank">{i}</span><span class="co-pct">{r["pct"]}%</span>'
         + '<span class="co-txt">'
@@ -193,8 +201,11 @@ FEAT_CSS = """<style>
 .tf-ph{position:relative;display:grid;grid-template-rows:1fr 92px;gap:4px;min-height:360px;background:#0b2540}
 .tf-ph .tf-main{position:relative;overflow:hidden}.tf-ph img.co-ph{width:100%;height:100%;object-fit:cover;display:block}
 .tf-ph .tf-thumbs{display:grid;grid-template-columns:1fr 1fr 1fr;gap:4px}.tf-ph .tf-thumbs div{position:relative;overflow:hidden}
-.tf-rank{position:absolute;left:14px;top:12px;z-index:2;font:700 44px/1 Georgia,serif;color:#fff;text-shadow:0 3px 14px rgba(0,0,0,.55)}
-.tf-pct{position:absolute;right:12px;top:12px;z-index:2;background:#E8501A;color:#fff;font-weight:900;font-size:15px;padding:6px 12px;border-radius:999px;box-shadow:0 4px 12px rgba(0,0,0,.25)}
+.tf-head{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.tf-no{font:700 46px/1 Georgia,"Times New Roman",serif;color:#E8501A}
+.tf-pct{display:flex;flex-direction:column;align-items:flex-end;font-weight:900;font-size:24px;line-height:1;color:#1f1a16}
+.tf-pct small{font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#64748b;margin-top:3px}
+@media (prefers-color-scheme:dark){.tf-pct{color:#f3ece4}}
 .tf-logo{position:absolute;left:12px;bottom:12px;z-index:2;background:rgba(255,255,255,.94);border-radius:12px;padding:6px 10px;display:flex;align-items:center;height:40px}
 .tf-logo img{max-height:28px;max-width:120px;object-fit:contain}
 .tf-tx{padding:22px 24px 20px;display:flex;flex-direction:column;gap:10px;font-size:15px;line-height:1.6;color:#334155}
@@ -286,11 +297,11 @@ def _feature(i: int, r: dict[str, Any], photos: dict[str, list[str]], logos: dic
         f'<div><img class="co-ph" src="{esc(u)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>'
         for u in imgs[1:4])
     parts = [
-        f'<li class="tf"><div class="tf-ph"><div class="tf-main">{_img_tag(h, photos, name)}'
-        f'<span class="tf-rank">{i}</span><span class="tf-pct">{r["pct"]}%</span>'
+        f'<li class="tf"><div class="tf-ph"><div class="tf-main">{_lead_img(h, photos, name)}'
         + (f'<span class="tf-logo"><img src="{esc(logo)}" alt="{esc(h.get("brand") or name)}" loading="lazy"></span>' if logo else "")
         + f'</div><div class="tf-thumbs">{thumbs}</div></div>',
-        f'<div class="tf-tx"><span class="tf-where">{esc(where)}</span>'
+        f'<div class="tf-tx"><div class="tf-head"><span class="tf-no">{i}</span><span class="tf-pct">{r["pct"]}%<small>StayOdds</small></span></div>'
+        f'<span class="tf-where">{esc(where)}</span>'
         f'<h2><a href="/stayodds/{esc(h["id"])}/">{esc(name)}</a></h2>',
         f'<p class="tf-why">{esc(why)}'
         + (f' {esc("It also holds " + rec[0] + ".")}' if rec else "")
@@ -372,8 +383,8 @@ def write_top_lists(dist: Path, hotels: list[dict[str, Any]], template: str, com
              show_awards: bool, emb: tuple[str, str, str], features: bool = True) -> None:
         url = f"{SITE}{path}"
         body = (
-            f'<main><div class="al-wrap"><div class="al-eyebrow">{esc(eyebrow)}</div><h1>{esc(h1)}</h1>'
-            + _hero(rows, photos, *emb)
+            f'<main><div class="al-wrap">'
+            + _hero(rows, photos, eyebrow, h1)
             + f'<p class="al-sub">{esc(lead)}</p>'
             + nav.replace(f'href="{path}"', f'href="{path}" class=on', 1)
             + (f'<ol class="tf-list">{"".join(_feature(i, r, photos, logos) for i, r in enumerate(rows, 1))}</ol>' if features

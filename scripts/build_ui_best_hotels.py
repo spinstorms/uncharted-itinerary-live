@@ -16,7 +16,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 
-from build_collections import _imgs, _photos  # noqa: E402
+from build_collections import _photos  # noqa: E402
+from build_top_lists import _imgs  # noqa: E402  (hand-picked lead photos first)
 from build_stayodds_site import compute_stayodds_py  # noqa: E402
 from build_top_lists import (COUNTRY, HOLD_COUNTRIES, TOP_N, WORLD, _awards, _slug, is_top_class,  # noqa: E402
                              rank)
