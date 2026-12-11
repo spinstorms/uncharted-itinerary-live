@@ -281,6 +281,13 @@ def write_top_lists(dist: Path, hotels: list[dict[str, Any]], template: str, com
              f"Chosen from {scope} and ranked by what guests say on at least {COUNTRY['sites']} review sites.",
              by_country[c][:TOP_N], _method_top(COUNTRY["sites"], COUNTRY["reviews"]), True, ("STAYODDS TOP 10", c.upper() if len(c) <= 11 else "TOP 10", c.upper() if len(c) > 11 else "BEST HOTELS"))
         paths.append(p)
+    # every list for the apps in one small file (ids only; the apps already have every hotel)
+    (dist / "data").mkdir(parents=True, exist_ok=True)
+    (dist / "data" / "stayodds-top-lists.json").write_text(json.dumps({
+        "world": [r["h"]["id"] for r in world_top],
+        "guestFavourites": [r["h"]["id"] for r in favs],
+        "countries": {c: [r["h"]["id"] for r in by_country[c][:TOP_N]] for c in countries},
+    }, separators=(",", ":"), ensure_ascii=False), encoding="utf-8")
     # the apps: both world lists as the first collections (lib/collections.ts reads this file)
     cols_file = dist / "data" / "stayodds-collections.json"
     try:
