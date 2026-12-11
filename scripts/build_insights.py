@@ -642,7 +642,8 @@ def write_insights(dist: Path, hotels: list[dict[str, Any]], template: str, comp
 
 def better_alternatives(hotels: list[dict[str, Any]], limit: int = 3) -> dict[str, list[dict[str, Any]]]:
     """Up to `limit` hotels guests rate at least 2 points higher, in the same area used for the rank scale, at the same
-    price level or cheaper (when both prices are known). Guest scores need 20+ reviews."""
+    price level or cheaper (when both prices are known), that still come out ahead once review numbers are weighed.
+    Guest scores need 20+ reviews."""
     ranks = guest_ranks(hotels)
     scored = {h["id"]: (h, *_guest(h)) for h in hotels}
     scored = {k: v for k, v in scored.items() if v[1] is not None}
@@ -661,6 +662,11 @@ def better_alternatives(hotels: list[dict[str, Any]], limit: int = 3) -> dict[st
                 continue
             o, og, orc = scored[oid]
             if og < g + 2:
+                continue
+            # the other hotel must also win once review numbers are weighed (same idea as the Top 10 lists): a 99 from
+            # 300 reviews is not "better-rated" than a 97 from 4,300 (Oliver, 11 Dec 2026: Il San Pietro, No. 1 in the
+            # world, was told "Italy has better-rated options at this price")
+            if (og * orc + 90 * 2000) / (orc + 2000) <= (g * rc + 90 * 2000) / (rc + 2000):
                 continue
             ob = _price_band(o)
             if my_band and ob and band_order[ob] > band_order[my_band]:

@@ -236,6 +236,7 @@ def _load_json(name: str) -> dict[str, Any]:
 GUEST_RANKS: dict[str, dict[str, Any]] = {}  # filled in render_static_pages_from_directory()
 NEARBY: dict[str, list[dict[str, Any]]] = {}  # closest scored hotels (build_insights.nearby_compare)
 ALTERNATIVES: dict[str, list[dict[str, Any]]] = {}  # better-rated hotels nearby (build_insights.better_alternatives)
+TOP_RANKS: dict[str, str] = {}  # id -> "No. 1 in the world on the StayOdds Top 10" (build_top_lists), shown in the verdict
 from water_rules import summarise as water_summary  # noqa: E402
 ITWF = _load_json("isthewaterfree.json")  # water policy, critic lists (isthewaterfree.com, shared by its owner)
 DINING = _load_json("hotel-dining.json")  # restaurants at the hotel, MICHELIN Guide (scripts/michelin_dining.py)
@@ -2169,7 +2170,10 @@ def render_seo_page(
         so_sub = "We only show a score when there are 20+ guest reviews or a published critic score."
         so_gap_title = ""
         so_left_lbl = so_right_lbl = ""
-    if so_alts and so_area.get("group"):
+    so_top = TOP_RANKS.get(h.get("id", ""))
+    if so_top:
+        so_verdict = so_verdict.rstrip(".") + f". {so_top}."
+    elif so_alts and so_area.get("group"):
         so_verdict = so_verdict.rstrip(".") + f", but {so_area['group']} has better-rated options at this price."
     elif so_area.get("rank") == 1 and so_area.get("group"):
         so_verdict = so_verdict.rstrip(".") + f". Guests' top-rated hotel in {so_area['group']}."
@@ -4300,6 +4304,22 @@ def render_static_pages_from_directory(
     GUEST_RANKS.update(guest_ranks(directory))
     ALTERNATIVES.clear()
     ALTERNATIVES.update(better_alternatives(directory))
+    # hotels on a StayOdds Top 10 say so in their verdict, instead of "has better-rated options at this price" (Oliver 11 Dec)
+    TOP_RANKS.clear()
+    try:
+        from build_top_lists import COUNTRY, COUNTRY_MIN, HOLD_COUNTRIES, TOP_N, WORLD, _slug, is_top_class, rank as _top_rank
+
+        for i, r in enumerate(_top_rank(directory, compute_stayodds_py, WORLD["sites"], WORLD["reviews"], is_top_class)[:TOP_N], 1):
+            TOP_RANKS[r["h"]["id"]] = f'No. {i} in the world on the StayOdds Top 10'
+        _byc: dict[str, list] = {}
+        for r in _top_rank(directory, compute_stayodds_py, COUNTRY["sites"], COUNTRY["reviews"], is_top_class):
+            _byc.setdefault((r["h"].get("country") or "").strip(), []).append(r)
+        for c, rs in _byc.items():
+            if c and len(rs) >= COUNTRY_MIN and c not in HOLD_COUNTRIES:
+                for i, r in enumerate(rs[:TOP_N], 1):
+                    TOP_RANKS.setdefault(r["h"]["id"], f'No. {i} on the StayOdds Top 10 for {c}')
+    except Exception as e:  # lists are a bonus; never break the build
+        print("top ranks skipped:", e)
     from build_insights import nearby_compare
     NEARBY.update(nearby_compare(directory))
 
