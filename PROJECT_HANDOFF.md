@@ -1438,3 +1438,9 @@ Maldives:
    - Then take "Maldives" out of HOLD_COUNTRIES.
 
 - 11 Dec 2026 (Claude Code, Mac, "App Clip"): stayodds.com/.well-known/apple-app-site-association is written by scripts/build_stayodds_domain.py write_apple_app_site_association(): appclips 28FL3NRRMJ.com.stayodds.app.Clip and applinks for 28FL3NRRMJ.com.stayodds.app on /stayodds/* and /hotel/*. Served by Pages as application/octet-stream (Pages cannot set JSON for a file with no extension); Apple's CDN (app-site-association.cdn-apple.com/a/v1/stayodds.com) already has it. The App Clip itself is in stayscore-app targets/clip/ (app 1.3.5).
+
+## 11 Dec 2026: guide and press kit for 1.3.5 and 1.3.6
+- stayodds-src/guide/index.html: new sections #new136 and #new135 above #new134 (with TOC links), tagged "In testing"; #new134 intro now says Android is in the Google Play closed test.
+- scripts/build_press.py: NEW_135, NEW_136 and NEW_SHOTS lists; "New in 1.3.5 and 1.3.6" block above 1.3.4; "New screens in 1.3.5 and 1.3.6" grid linking to full-size JPEGs; Android wording changed from "coming soon" / "live" to closed testing on Google Play. Claude credit unchanged.
+- Images: assets/app-page/shots-136/*.jpg (web size, max 1600 px) and shots-136/full/*.jpg (original 2853 px), from stayscore-app press-shots/2026-12-11 shots 02, 03, 04, 05 and 09. Shots 01, 06, 07 and 08 not used yet (known faults).
+- When 1.3.5/1.3.6 reach the stores, change the "In testing" tags and the two "in TestFlight and Google Play testing" sentences.
