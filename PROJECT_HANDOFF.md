@@ -1447,8 +1447,9 @@ Done:
 4. Fixed: Travel + Leisure "No. X Hotel in the World" ranks were labelled World's 50 Best.
 5. Maldives released (HOLD_COUNTRIES empty): /top-10/maldives/ live. Country lists now include Indonesia and Thailand.
 6. Maldives photos: 106 resorts got LiteAPI galleries; 22 more LiteAPI ids pinned (property-corrections + gallery-manual liteapiIds); official-site photo sets for 18 resorts in gallery-manual galleries (picked by eye in the browser). Konotta removed (closed since 2020, for sale). Finolhu renamed "Finolhu, a Seaside Collection Resort"; Kandooma no longer Holiday Inn.
-Left:
-- complete-hotels (full) running 22:05 -> flush queue -> run again so guest quotes, standout/watch-out and facts reach the new resorts (writes are held inside a run). Then re-audit Maldives gaps and publish.
+7. 12 Dec 00:50: complete-hotels full + quick passes done and flushed (1,667 + 1,216 writes). Guest highlights/watch-outs written from real LiteAPI guest reviews for 21 resorts (property-corrections property_facts). All new Maldives resorts now have 2+ real photos.
+8. WhataHotel! (Greg's VIP list, Downloads/hotels (1).xlsx): 26 Maldives resorts on it; 20 were linked, added Taj Exotica (1246), JW Marriott Resort & Spa (3890), JW Marriott Kaafu Atoll (7031), Raffles Meradhoo/The Halcyon (4945, WH still lists the old name), Baglioni (5046). Their "Jumeirah Vittaveli" (2745) is OZEN Reserve Bolifushi since 2020: not linked (stale listing), and the duplicate I added was removed. App lib/whatahotelIds.json matches (OTA).
+Left (gaps only the sources can fill): ~37 new resorts have no guest quotes in the LiteAPI feed, ~29 no price (not sold on LiteAPI), ~44 no Tripadvisor match, ~17 no standout (no reviews to draw from). Check that the Halcyon WhataHotel! link still opens the right resort.
 
 ## 11 Dec 2026: guide and press kit for 1.3.5 and 1.3.6
 - stayodds-src/guide/index.html: new sections #new136 and #new135 above #new134 (with TOC links), tagged "In testing"; #new134 intro now says Android is in the Google Play closed test.
