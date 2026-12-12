@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T22:05:36+00:00",
+ "updatedAt": "2026-12-12T00:58:29+00:00",
  "note": "LiteAPI (Nuitee) hotel photos, licensed for display with bookings. Max 8 per hotel.",
  "matchedByName": [],
  "hotels": {
@@ -29714,6 +29714,45 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/ex_9843ec03_z.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "coco-palm-dhuni-kolhu-maldives": {
+   "src": "liteapi",
+   "liteapiId": "lp2bbb8",
+   "liteapiName": "Coco Palm Dhuni Kolhu",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/44763696.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/160431389.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/160431400.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/400636481.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/160431816.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/400636443.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/400636240.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/400636225.jpg",
      "c": ""
     }
    ]
@@ -96508,6 +96547,45 @@
     {
      "u": "https://static.cupid.travel/hotels/469337170.jpg",
      "c": ""
+    }
+   ]
+  },
+  "meeru-island-resort-spa": {
+   "src": "liteapi",
+   "liteapiId": "lp3a8a1",
+   "liteapiName": "Meeru Maldives Resort Island",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/95540728.jpg",
+     "c": "swimming pool"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/79585205.jpg",
+     "c": "activities & amenities"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/79578014.jpg",
+     "c": "golf"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/95539649.jpg",
+     "c": "beachfront"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/95554857.jpg",
+     "c": "beach"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/79577885.jpg",
+     "c": "activities & amenities"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/536771300.jpg",
+     "c": "dining"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/536708489.jpg",
+     "c": "beach"
     }
    ]
   },
