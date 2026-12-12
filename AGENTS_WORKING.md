@@ -15,7 +15,7 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 ## Now
 
-- 2026-12-11 18:25 · Claude Code (Mac) "fold + travel features": building 11 features in stayscore-app (hinge time dial, jet-lag plan, arrival card, taxi card, bedside clock, privacy fold, book-mode trip journal, packing list, booked-hotel price watch, road trip hotels). Files: components/TentFlightView*.tsx, TripHome.tsx, TripsBuilderScreen.tsx, RateScoutHomeCard.tsx, lib/priceWatch.ts, new lib/ + components/ files. Then build 1.3.4.
+- 2026-12-12 03:05 · Claude Code (Mac) "1.3.8 release": last QA fixes then local build 1.3.8 to replace 1.3.7 at Apple. Files: components/TentFlightView*.tsx, BedsideClock.tsx, TripsBuilderScreen.tsx, RoadTripMap.native.tsx, RoadTripPlanner.tsx, app/(tabs)/map*, app.json, .github/workflows/ota-update.yml, scripts/verify-next-build.py.
 - 2026-12-11 18:05 · cloud chat "insights/prices": adding every Maldives resort (data/named-hotels-2026-12-maldives.json, ~145 new) via add-named-hotels + complete-hotels; then Top 10 / Guest Favourites / country Top 10 pages (scripts/build_top100.py).
 
 - 2026-12-10 19:40 · Claude Code (Mac) "stayodds flight day": DONE Heights Melasti uses Oliver's own villa photos (assets/card-photos + assets/stay-photos/heights-melasti-bali, data/hotel-gallery.json); flight-status edge function: not_found cached 6 h not 60 days, API errors never cached, airline from the operating row (BA800 said Qatar Airways). Function to be redeployed in the Supabase dashboard.
@@ -31,6 +31,7 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 
 ## Done today
+- 12 Dec "fold + travel features" (Claude Code Mac): features shipped in 1.3.5 to 1.3.7; claim released.
 - 12 Dec 00:15 Claude Code (Mac) "wallet pass status + points": hotel status and points estimate on stay passes, airline status cards (made by you, not issued by the airline) and flight details passes in Wallet; QA fixes to the hotel pass (readable name over the photo, sharper strip, short links, address only with a street); function deployed (signer ready), app OTA 9a4a4fd; guide #wallet updated; claim released.
 - 11 Dec 22:50 Claude Code (Mac) "wallet pass look": Wallet pass is now soft peach with the hotel photo melting into it, booking details from imported confirmations (confirmation QR, room, guests, total, booked via, hotel phone, address, taxi address); wallet-pass function deployed (signer ready), app side OTA 374d092; claim released.
 - 11 Dec 22:45 Claude Code (Mac) "guide 1.3.5/1.3.6 how-to": every 1.3.5 and 1.3.6 feature has its own how-to in the guide (where to find it, steps, what you need), linked from What's new; new section 8 "Flight day and at the hotel"; press kit bedside chime wording fixed; claim released.
