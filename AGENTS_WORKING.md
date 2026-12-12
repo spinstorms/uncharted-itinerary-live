@@ -15,6 +15,7 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 ## Now
 
+- 2026-12-12 14:40 · Claude Code (Mac) "site leftovers 2": taxi-card local names clean-up (data/hotel-local-names*.json, scripts/fill_hotel_local_names.py, hotel_local_names merge in scripts/build_stayodds_site.py) and Top 10 method text (scripts/build_top_lists.py).
 - 2026-12-12 03:05 · Claude Code (Mac) "1.3.8 release": last QA fixes then local build 1.3.8 to replace 1.3.7 at Apple. Files: components/TentFlightView*.tsx, BedsideClock.tsx, TripsBuilderScreen.tsx, RoadTripMap.native.tsx, RoadTripPlanner.tsx, app/(tabs)/map*, app.json, .github/workflows/ota-update.yml, scripts/verify-next-build.py.
 - 2026-12-11 18:05 · cloud chat "insights/prices": adding every Maldives resort (data/named-hotels-2026-12-maldives.json, ~145 new) via add-named-hotels + complete-hotels; then Top 10 / Guest Favourites / country Top 10 pages (scripts/build_top100.py).
 
