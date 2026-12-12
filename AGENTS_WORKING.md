@@ -15,7 +15,6 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 ## Now
 
-- 2026-12-12 13:40 · Claude Code (Mac) "site leftovers": Top 10 / Guest Favourites show the guest score they rank by (scripts/build_top_lists.py), Emirates wordmark (data/airline-logos/EK.png, scripts/airline_logos.py), Thai taxi names for Capella Bangkok + Aman Nai Lert (data/hotel-local-names*.json, scripts/fill_hotel_local_names.py, the hotel_local_names merge in scripts/build_stayodds_site.py).
 - 2026-12-12 03:05 · Claude Code (Mac) "1.3.8 release": last QA fixes then local build 1.3.8 to replace 1.3.7 at Apple. Files: components/TentFlightView*.tsx, BedsideClock.tsx, TripsBuilderScreen.tsx, RoadTripMap.native.tsx, RoadTripPlanner.tsx, app/(tabs)/map*, app.json, .github/workflows/ota-update.yml, scripts/verify-next-build.py.
 - 2026-12-11 18:05 · cloud chat "insights/prices": adding every Maldives resort (data/named-hotels-2026-12-maldives.json, ~145 new) via add-named-hotels + complete-hotels; then Top 10 / Guest Favourites / country Top 10 pages (scripts/build_top100.py).
 
@@ -32,6 +31,7 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 
 ## Done today
+- 12 Dec 14:10 Claude Code (Mac) "site leftovers": Top 10 / Guest Favourites / country Top 10 show the guest score (people icon) and run in that order, like the apps; Emirates wordmark in data/airline-logos (kept by airline_logos.py); Thai taxi names + addresses for Capella Bangkok and Aman Nai Lert via new data/hotel-local-names-overrides.json; claim released.
 - 12 Dec "fold + travel features" (Claude Code Mac): features shipped in 1.3.5 to 1.3.7; claim released.
 - 12 Dec 00:15 Claude Code (Mac) "wallet pass status + points": hotel status and points estimate on stay passes, airline status cards (made by you, not issued by the airline) and flight details passes in Wallet; QA fixes to the hotel pass (readable name over the photo, sharper strip, short links, address only with a street); function deployed (signer ready), app OTA 9a4a4fd; guide #wallet updated; claim released.
 - 11 Dec 22:50 Claude Code (Mac) "wallet pass look": Wallet pass is now soft peach with the hotel photo melting into it, booking details from imported confirmations (confirmation QR, room, guests, total, booked via, hotel phone, address, taxi address); wallet-pass function deployed (signer ready), app side OTA 374d092; claim released.
