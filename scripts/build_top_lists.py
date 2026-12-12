@@ -168,9 +168,23 @@ def rank(hotels: list[dict[str, Any]], compute: Callable, min_sites: int, min_re
         market = critic * 0.35 + guest * 0.65 if critic is not None else guest
         ours = c.get("ours100") if c.get("firstHand") else None
         score = ours * 0.7 + market * 0.3 if ours is not None else market
-        rows.append({"h": h, "score": score, "reviews": n, "sites": [s["name"] for s in srcs], "pct": c["greatStayOdds"]})
+        rows.append({"h": h, "score": score, "reviews": n, "sites": [s["name"] for s in srcs], "pct": c["greatStayOdds"],
+                     "guest": int(round(c["guest100"]))})
     rows.sort(key=lambda r: (-r["score"], -r["reviews"], r["h"]["name"].lower()))
     return rows
+
+
+def by_guest(rows: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    """A chosen list in the order of the number it shows: the guest score, highest first, the full ranking above breaking
+    ties. Same as the apps (stayscore-app app/collections.tsx, 12 Dec 2026): showing the StayOdds % while ranking by
+    guests put 98% above 99%."""
+    return [r for _, r in sorted(enumerate(rows), key=lambda x: (-x[1]["guest"], x[0]))]
+
+
+# people icon beside the guest score (the apps use Ionicons "people"), so it never reads as the StayOdds %
+PEOPLE = ('<svg class="g-ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor">'
+          '<circle cx="9" cy="8" r="3.6"/><path d="M2.5 19.5c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6z"/>'
+          '<circle cx="16.8" cy="9" r="2.9"/><path d="M15.4 13.7c3.3-.5 6.1 1.6 6.1 5.8h-4.6c0-2.3-.5-4.2-1.5-5.8z"/></svg>')
 
 
 def _slug(s: str) -> str:
@@ -188,7 +202,7 @@ def _card(i: int, r: dict[str, Any], photos: dict[str, list[str]], logos: dict[s
         f'<li class="co-card"><a href="/stayodds/{esc(h["id"])}/">'
         + _lead_img(h, photos, h["name"])
         + '<span class="co-shade"></span>'
-        f'<span class="co-rank">{i}</span><span class="co-pct">{r["pct"]}%</span>'
+        f'<span class="co-rank">{i}</span><span class="co-pct g-pct" title="Guest score" aria-label="Guest score {r["guest"]}%">{PEOPLE}{r["guest"]}%</span>'
         + '<span class="co-txt">'
         + (f'<span class="co-logo"><img src="{esc(logo)}" alt="{esc(h.get("brand"))}" loading="lazy"></span>' if logo else "")
         + f'<div class="co-name">{esc(h["name"])}</div>'
@@ -214,6 +228,8 @@ FEAT_CSS = """<style>
 .tf-pct{display:flex;flex-direction:column;align-items:flex-end;font-weight:900;font-size:24px;line-height:1;color:#1f1a16}
 .tf-pct small{font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#64748b;margin-top:3px}
 @media (prefers-color-scheme:dark){.tf-pct{color:#f3ece4}}
+.g-num{display:inline-flex;align-items:center;gap:6px}.g-num .g-ico{width:20px;height:20px;color:#E8501A}
+.g-pct{display:inline-flex;align-items:center;gap:5px}
 .tf-logo{position:absolute;left:12px;bottom:12px;z-index:2;background:rgba(255,255,255,.94);border-radius:12px;padding:6px 10px;display:flex;align-items:center;height:40px}
 .tf-logo img{max-height:28px;max-width:120px;object-fit:contain}
 .tf-tx{padding:22px 24px 20px;display:flex;flex-direction:column;gap:10px;font-size:15px;line-height:1.6;color:#334155}
@@ -309,7 +325,7 @@ def _feature(i: int, r: dict[str, Any], photos: dict[str, list[str]], logos: dic
         f'<li class="tf"><div class="tf-ph"><div class="tf-main">{_lead_img(h, photos, name)}'
         + (f'<span class="tf-logo"><img src="{esc(logo)}" alt="{esc(h.get("brand") or name)}" loading="lazy"></span>' if logo else "")
         + f'</div><div class="tf-thumbs">{thumbs}</div></div>',
-        f'<div class="tf-tx"><div class="tf-head"><span class="tf-no">{i}</span><span class="tf-pct">{r["pct"]}%<small>StayOdds</small></span></div>'
+        f'<div class="tf-tx"><div class="tf-head"><span class="tf-no">{i}</span><span class="tf-pct"><span class="g-num">{PEOPLE}{r["guest"]}%</span><small>Guest score</small></span></div>'
         f'<span class="tf-where">{esc(where)}</span>'
         f'<h2><a href="/stayodds/{esc(h["id"])}/">{esc(name)}</a></h2>',
         f'<p class="tf-why">{esc(why)}'
@@ -361,7 +377,9 @@ def _method_top(min_sites: int, min_reviews: int) -> str:
         '<li><b>Critics and our own stays</b> count as they do in every StayOdds %: published critic scores are 35% of the outside '
         'score, and where we have stayed and filmed, our own score counts for 70%.</li>'
         '<li><b>Ties:</b> more reviews first.</li></ol>'
-        "<p>The % on each card is the hotel's normal StayOdds score. <a href=\"/methodology/\">How StayOdds scores hotels &rarr;</a></p></section>"
+        "<p>The number beside each hotel is its guest score, and the list runs from the highest guest score down (where two "
+        "are level, the steps above decide). It is not the hotel's StayOdds %, which you'll find on its own page. "
+        '<a href="/methodology/">How StayOdds scores hotels &rarr;</a></p></section>'
     )
 
 
@@ -371,7 +389,9 @@ _METHOD_FAV = (
     '<p>This list is about one thing: how much guests loved their stay. Any open hotel can be on it, at any price, '
     f'with guest scores from at least {WORLD["sites"]} review sites and {WORLD["reviews"]:,} reviews in total. Each site is compared '
     'with its own average, more reviews count for more, and ties go to the hotel with more reviews. It is not a list of the '
-    'most luxurious hotels: for that, see the <a href="/top-10/">StayOdds Top 10</a>.</p></section>'
+    'most luxurious hotels: for that, see the <a href="/top-10/">StayOdds Top 10</a>.</p>'
+    '<p>The number on each photo is the hotel\'s guest score, and the list runs from highest to lowest. '
+    'It is not the hotel\'s StayOdds %, which you\'ll find on its own page.</p></section>'
 )
 
 
@@ -379,8 +399,8 @@ def write_top_lists(dist: Path, hotels: list[dict[str, Any]], template: str, com
     head, foot = _shell(template)
     head, foot = head.replace('"../../', '"/').replace("'../../", "'/"), foot.replace('"../../', '"/').replace("'../../", "'/")
     photos, logos = _photos(), _logos()
-    world_top = rank(hotels, compute, WORLD["sites"], WORLD["reviews"], is_top_class)[:TOP_N]
-    favs = rank(hotels, compute, WORLD["sites"], WORLD["reviews"])[:FAV_N]
+    world_top = by_guest(rank(hotels, compute, WORLD["sites"], WORLD["reviews"], is_top_class)[:TOP_N])
+    favs = by_guest(rank(hotels, compute, WORLD["sites"], WORLD["reviews"])[:FAV_N])
     if len(world_top) < TOP_N or len(favs) < 20:
         return []
     by_country: dict[str, list[dict[str, Any]]] = defaultdict(list)
@@ -432,14 +452,14 @@ def write_top_lists(dist: Path, hotels: list[dict[str, Any]], template: str, com
              f"The 10 best hotels in {c}, ranked by guest reviews on Google, Tripadvisor, Booking.com and Expedia.",
              f"StayOdds Top 10 · {c}", f"The 10 best hotels in {c}",
              f"Chosen from {scope} and ranked by what guests say on at least {COUNTRY['sites']} review sites.",
-             by_country[c][:TOP_N], _method_top(COUNTRY["sites"], COUNTRY["reviews"]), True, ("STAYODDS TOP 10", c.upper() if len(c) <= 11 else "TOP 10", c.upper() if len(c) > 11 else "BEST HOTELS"))
+             by_guest(by_country[c][:TOP_N]), _method_top(COUNTRY["sites"], COUNTRY["reviews"]), True, ("STAYODDS TOP 10", c.upper() if len(c) <= 11 else "TOP 10", c.upper() if len(c) > 11 else "BEST HOTELS"))
         paths.append(p)
     # every list for the apps in one small file (ids only; the apps already have every hotel)
     (dist / "data").mkdir(parents=True, exist_ok=True)
     (dist / "data" / "stayodds-top-lists.json").write_text(json.dumps({
         "world": [r["h"]["id"] for r in world_top],
         "guestFavourites": [r["h"]["id"] for r in favs],
-        "countries": {c: [r["h"]["id"] for r in by_country[c][:TOP_N]] for c in countries},
+        "countries": {c: [r["h"]["id"] for r in by_guest(by_country[c][:TOP_N])] for c in countries},
     }, separators=(",", ":"), ensure_ascii=False), encoding="utf-8")
     # the apps: both world lists as the first collections (lib/collections.ts reads this file)
     cols_file = dist / "data" / "stayodds-collections.json"
