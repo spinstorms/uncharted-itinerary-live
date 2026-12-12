@@ -32,6 +32,7 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 ## Done today
 
+- 12 Dec Claude Code (Mac) "PostRelay Android": postrelay/privacy now covers Android (Gemini Nano on device, Android encrypted storage, no sales on Android yet) for the new Google Play listing; claim released.
 - 2026-12-12 14:45 · cloud chat "Duo home width": DONE stayscore-app 4527241 (OTA): open Duo Home top rows end at the same right edge as the rows below; rail clearance moved from DuoHomeTop to TripHome body padding (only when the Duo gives no right inset).
 - 12 Dec 14:55 Claude Code (Mac) "site leftovers 2": taxi-card local names cleaned (COMO Metropolitan fixed, 66 wrong/brand-only names dropped, 4 added from Wikidata, shared names now rejected by the fill script); Top 10 method text says critics and our stays pick the ten, guest score sets the order; claim released.
 - 12 Dec 14:10 Claude Code (Mac) "site leftovers": Top 10 / Guest Favourites / country Top 10 show the guest score (people icon) and run in that order, like the apps; Emirates wordmark in data/airline-logos (kept by airline_logos.py); Thai taxi names + addresses for Capella Bangkok and Aman Nai Lert via new data/hotel-local-names-overrides.json; claim released.
