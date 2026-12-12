@@ -7,6 +7,13 @@ from pathlib import Path
 UA = "StayOddsAirlineLogos/1.0 (https://stayodds.com; hello@uncharteditinerary.com)"
 OUT = Path(__file__).resolve().parent.parent / "data" / "airline-logos"
 OUT.mkdir(parents=True, exist_ok=True)
+# Hand-cropped logos a rerun must not replace (12 Dec 2026: Emirates is its wide white-on-red wordmark, cropped from
+# the same Commons file; the square badge drew as a tiny red square in the apps). Same files as stayscore-app assets.
+KEEP = {"EK"}
+try:
+    KEEP_CREDITS = json.loads((OUT / "credits.json").read_text(encoding="utf-8"))
+except (OSError, ValueError):
+    KEEP_CREDITS = {}
 Q = """SELECT ?iata ?logo ?name ?links WHERE {
   ?a wdt:P31/wdt:P279* wd:Q46970; wdt:P229 ?iata; wdt:P154 ?logo; wikibase:sitelinks ?links.
   FILTER NOT EXISTS { ?a wdt:P576 ?end }
@@ -21,6 +28,9 @@ for r in rows:
         continue
     seen.add(code)
     fname = urllib.parse.unquote(r["logo"]["value"].rsplit("/", 1)[-1])
+    if code in KEEP and (OUT / f"{code}.png").exists():
+        credits[code] = KEEP_CREDITS.get(code) or {"airline": r.get("name", {}).get("value"), "file": fname}
+        continue
     q = urllib.parse.urlencode({"action": "query", "titles": "File:" + fname, "prop": "imageinfo", "iiprop": "url|extmetadata", "iiurlwidth": 320, "format": "json", "formatversion": 2})
     try:
         pages = json.loads(urllib.request.urlopen(urllib.request.Request("https://commons.wikimedia.org/w/api.php?" + q, headers={"User-Agent": UA}), timeout=30).read())["query"]["pages"]
