@@ -364,22 +364,15 @@ def _method_top(min_sites: int, min_reviews: int) -> str:
         '<ol style="padding-left:20px;margin:6px 0">'
         "<li><b>Recognised hotels only.</b> To be considered, a hotel needs at least one independent award: a MICHELIN Key, "
         "a Forbes Five-Star rating or a place in the World's 50 Best Hotels (1 to 100). All three are judged by inspectors or "
-        "expert panels. Price plays no part. These awards only decide who gets in; "
-        'they never move a hotel up or down.</li>'
-        f'<li><b>Then guests decide the order.</b> We use guest scores from at least {min_sites} review sites with 100+ reviews each, and {min_reviews:,} reviews in all, '
-        "for the exact hotel you can book. Each site is compared with its own average, because some sites score every hotel "
-        "higher than others do.</li>"
-        '<li><b>No one site decides.</b> Sites count by their number of reviews, but none can make up more than 40% of a hotel\'s '
-        'guest score. Otherwise one site with tens of thousands of glowing reviews, or two sites from the same company, would '
-        'drown out every other guest.</li>'
-        '<li><b>More reviews, more trust.</b> A score from a few hundred guests is pulled toward the average, so a near-perfect '
-        'score from 30,000 guests is not beaten by a perfect one from 300.</li>'
-        '<li><b>Critics and our own stays</b> count as they do in every StayOdds %: published critic scores are 35% of the outside '
-        'score, and where we have stayed and filmed, our own score counts for 70%.</li>'
-        '<li><b>Ties:</b> more reviews first.</li></ol>'
-        "<p>The number beside each hotel is its guest score, and the list runs from the highest guest score down (where two "
-        "are level, the steps above decide). It is not the hotel's StayOdds %, which you'll find on its own page. "
-        '<a href="/methodology/">How StayOdds scores hotels &rarr;</a></p></section>'
+        "expert panels. Price plays no part.</li>"
+        f'<li><b>Enough guests.</b> Guest scores from at least {min_sites} review sites with 100+ reviews each, and {min_reviews:,} reviews in all, '
+        "for the exact hotel you can book.</li>"
+        "<li><b>Who makes the ten.</b> Guest scores lead, with each site compared with its own average, no one site over 40% "
+        "of a hotel's guest score, and small review counts pulled toward the average. Published critic scores (35% of the "
+        "outside score) and our own filmed stays (70% where we have stayed) count here too.</li>"
+        "<li><b>The order is by guest score.</b> The number beside each hotel is its guest score, highest first. Where two are "
+        "level, the step above decides. It is not the hotel's StayOdds %, which you'll find on its own page.</li></ol>"
+        '<p><a href="/methodology/">How StayOdds scores hotels &rarr;</a></p></section>'
     )
 
 
