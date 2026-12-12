@@ -785,6 +785,7 @@ CLIMATE_RULES_PY: list[tuple[re.Pattern[str], str, str]] = [
     (re.compile(r"mauritius", re.I), "May–Nov", "Cool, dry winter & spring avoiding Jan–Mar cyclone season"),
     (re.compile(r"sri lanka|yala|galle|tangalle|weligama|colombo", re.I), "Dec–Apr", "Dry south & west coast season with calm seas"),
     (re.compile(r"maldives|baa atoll|noonu|raa atoll|ari atoll|mal[eé]|lhaviyani|gaafu|laamu|dhaalu", re.I), "Nov–Apr", "Dry NE monsoon, calmest lagoons & clearest house-reef visibility"),
+    (re.compile(r"ubud|payangan|tegallalang|sidemen|munduk|bedugul", re.I), "May–Oct", "Dry season with sunny skies & lower humidity, cooler nights in the hills"),
     (re.compile(r"bali|lombok|gili|labuan bajo|flores|sumba|ubud|seminyak|canggu|nusa dua|uluwatu|jimbaran|indonesia|penida|bintan|jakarta", re.I), "May–Oct", "Dry season with sunny skies, lower humidity & calm seas"),
     (re.compile(r"koh samui|samui|koh phangan", re.I), "Jan–Aug", "Gulf of Thailand dry window (avoids Oct–Dec NE monsoon)"),
     (re.compile(r"krabi|phuket|yao noi|khao lak|koh lanta|phi phi", re.I), "Nov–Apr", "Cool dry season & calm Andaman Sea conditions"),
