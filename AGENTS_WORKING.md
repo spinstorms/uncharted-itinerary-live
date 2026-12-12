@@ -15,7 +15,6 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 ## Now
 
-- 2026-12-12 14:35 · cloud chat "Duo home width": Home top rows use the full width like the rows below. Files (stayscore-app): components/WideHome.tsx (DuoHomeTop), components/TripHome.tsx (body right padding).
 - 2026-12-12 03:05 · Claude Code (Mac) "1.3.8 release": last QA fixes then local build 1.3.8 to replace 1.3.7 at Apple. Files: components/TentFlightView*.tsx, BedsideClock.tsx, TripsBuilderScreen.tsx, RoadTripMap.native.tsx, RoadTripPlanner.tsx, app/(tabs)/map*, app.json, .github/workflows/ota-update.yml, scripts/verify-next-build.py.
 - 2026-12-11 18:05 · cloud chat "insights/prices": adding every Maldives resort (data/named-hotels-2026-12-maldives.json, ~145 new) via add-named-hotels + complete-hotels; then Top 10 / Guest Favourites / country Top 10 pages (scripts/build_top100.py).
 
@@ -32,6 +31,8 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 
 ## Done today
+
+- 2026-12-12 14:45 · cloud chat "Duo home width": DONE stayscore-app 4527241 (OTA): open Duo Home top rows end at the same right edge as the rows below; rail clearance moved from DuoHomeTop to TripHome body padding (only when the Duo gives no right inset).
 - 12 Dec 14:55 Claude Code (Mac) "site leftovers 2": taxi-card local names cleaned (COMO Metropolitan fixed, 66 wrong/brand-only names dropped, 4 added from Wikidata, shared names now rejected by the fill script); Top 10 method text says critics and our stays pick the ten, guest score sets the order; claim released.
 - 12 Dec 14:10 Claude Code (Mac) "site leftovers": Top 10 / Guest Favourites / country Top 10 show the guest score (people icon) and run in that order, like the apps; Emirates wordmark in data/airline-logos (kept by airline_logos.py); Thai taxi names + addresses for Capella Bangkok and Aman Nai Lert via new data/hotel-local-names-overrides.json; claim released.
 - 12 Dec "fold + travel features" (Claude Code Mac): features shipped in 1.3.5 to 1.3.7; claim released.
