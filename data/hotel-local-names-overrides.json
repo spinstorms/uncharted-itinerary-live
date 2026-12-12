@@ -1,0 +1,17 @@
+{
+"note": "Hand-checked local names and street addresses for the taxi card. They win over the OpenStreetMap rows in data/hotel-local-names.json: scripts/fill_hotel_local_names.py writes them in on every run and scripts/build_stayodds_site.py lays them over hotel_local_names in app-tables.json. Sources per hotel, free only.",
+"hotels":{
+"aman-nai-lert-bangkok":{
+"lang":"th",
+"name":"โรงแรมอมัน นายเลิศ กรุงเทพ",
+"address":"1 ซอยสมคิด, แขวงลุมพินี, เขตปทุมวัน, กรุงเทพมหานคร 10330",
+"sources":"Name as Thai press writes it (Thairath, Naewna, Tatler Asia Thai); address from aman.com (1 Soi Somkid, Lumpini, Pathumwan 10330). OpenStreetMap had given another hotel's Thai name (Mövenpick BDMS)."
+},
+"capella-bangkok":{
+"lang":"th",
+"name":"โรงแรมคาเพลลา กรุงเทพ",
+"address":"300/2 ถนนเจริญกรุง, แขวงยานนาวา, เขตสาทร, กรุงเทพมหานคร 10120",
+"sources":"Name from Thai Wikipedia / Wikidata Q130425967; address from the hotel's published 300/2 Charoen Krung Road, Yannawa, Sathorn 10120 (MICHELIN Guide, Booking.com)."
+}
+}
+}

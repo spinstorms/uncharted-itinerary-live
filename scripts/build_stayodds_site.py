@@ -4030,6 +4030,10 @@ def main() -> None:
         # come from OpenStreetMap (data/hotel-local-names.json, scripts/fill_hotel_local_names.py, free, ODbL); the app
         # also reads that file directly. Only hotels the site lists.
         _ln = _load_json("hotel-local-names.json").get("hotels")
+        # hand-checked rows win over the map (data/hotel-local-names-overrides.json, 12 Dec 2026)
+        _lno = _load_json("hotel-local-names-overrides.json").get("hotels")
+        if isinstance(_ln, dict) and isinstance(_lno, dict):
+            _ln = {**_ln, **{k: {x: v[x] for x in ("lang", "name", "address") if v.get(x)} for k, v in _lno.items() if isinstance(v, dict)}}
         if isinstance(_ln, dict) and _ln:
             _tables_out["hotel_local_names"] = {k: v for k, v in _ln.items() if k in _site_ids}
         _blob = json.dumps(_tables_out, separators=(",", ":"), ensure_ascii=False, sort_keys=True)

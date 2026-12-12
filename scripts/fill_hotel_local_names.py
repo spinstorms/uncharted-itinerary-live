@@ -247,7 +247,21 @@ def lookup(osm: Osm, h: dict, lang: str) -> dict | None:
     return row
 
 
+OVERRIDES = ROOT / "data" / "hotel-local-names-overrides.json"
+
+
+def overrides() -> dict:
+    """Hand-checked rows (official names, hotel's own address) that beat the map, e.g. OpenStreetMap gave Aman Nai Lert
+    Bangkok the Thai name of the Mövenpick next door (12 Dec 2026)."""
+    try:
+        hs = json.loads(OVERRIDES.read_text(encoding="utf-8")).get("hotels") or {}
+    except (OSError, ValueError):
+        return {}
+    return {k: {x: v[x] for x in ("lang", "name", "address") if v.get(x)} for k, v in hs.items() if isinstance(v, dict)}
+
+
 def write(rows: dict) -> None:
+    rows = {**rows, **overrides()}
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps({
         "updatedAt": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
