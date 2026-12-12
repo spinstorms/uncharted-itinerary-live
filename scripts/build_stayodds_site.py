@@ -4033,7 +4033,21 @@ def main() -> None:
         # hand-checked rows win over the map (data/hotel-local-names-overrides.json, 12 Dec 2026)
         _lno = _load_json("hotel-local-names-overrides.json").get("hotels")
         if isinstance(_ln, dict) and isinstance(_lno, dict):
-            _ln = {**_ln, **{k: {x: v[x] for x in ("lang", "name", "address") if v.get(x)} for k, v in _lno.items() if isinstance(v, dict)}}
+            _ln = dict(_ln)
+            for _k, _v in _lno.items():  # field by field; null removes the map's value
+                if not isinstance(_v, dict):
+                    continue
+                _row = dict(_ln.get(_k) or {})
+                for _f in ("lang", "name", "address"):
+                    if _f in _v:
+                        if _v[_f]:
+                            _row[_f] = _v[_f]
+                        else:
+                            _row.pop(_f, None)
+                if _row.get("name") or _row.get("address"):
+                    _ln[_k] = _row
+                else:
+                    _ln.pop(_k, None)
         if isinstance(_ln, dict) and _ln:
             _tables_out["hotel_local_names"] = {k: v for k, v in _ln.items() if k in _site_ids}
         _blob = json.dumps(_tables_out, separators=(",", ":"), ensure_ascii=False, sort_keys=True)

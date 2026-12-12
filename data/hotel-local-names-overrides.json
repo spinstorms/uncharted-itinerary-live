@@ -1,17 +1,308 @@
 {
-"note": "Hand-checked local names and street addresses for the taxi card. They win over the OpenStreetMap rows in data/hotel-local-names.json: scripts/fill_hotel_local_names.py writes them in on every run and scripts/build_stayodds_site.py lays them over hotel_local_names in app-tables.json. Sources per hotel, free only.",
+"note":"Hand-checked local names and street addresses for the taxi card. They win over the OpenStreetMap rows in data/hotel-local-names.json field by field: a value replaces the map's, null removes it (no local name is better than a wrong one; the card then shows the English name and the local address). scripts/fill_hotel_local_names.py writes them in on every run and scripts/build_stayodds_site.py applies them to hotel_local_names in app-tables.json. Sources per hotel, free only.",
 "hotels":{
+"ajwa-sultanahmet":{
+"name":null,
+"sources":"OpenStreetMap name belongs to another or former hotel: Hotel Aziyadé. Dropped (12 Dec 2026); the card shows the English name and the local address."
+},
+"alila-manggis":{
+"name":null,
+"sources":"OpenStreetMap name belongs to another or former hotel: Alila Spa Manggis. Dropped (12 Dec 2026); the card shows the English name and the local address."
+},
 "aman-nai-lert-bangkok":{
 "lang":"th",
 "name":"โรงแรมอมัน นายเลิศ กรุงเทพ",
 "address":"1 ซอยสมคิด, แขวงลุมพินี, เขตปทุมวัน, กรุงเทพมหานคร 10330",
 "sources":"Name as Thai press writes it (Thairath, Naewna, Tatler Asia Thai); address from aman.com (1 Soi Somkid, Lumpini, Pathumwan 10330). OpenStreetMap had given another hotel's Thai name (Mövenpick BDMS)."
 },
+"banyan-tree-kuala-lumpur":{
+"name":null,
+"sources":"OpenStreetMap name is only the brand, or shared by several hotels: Banyan Tree Hotel. Dropped (12 Dec 2026); the card shows the English name and the local address."
+},
 "capella-bangkok":{
 "lang":"th",
 "name":"โรงแรมคาเพลลา กรุงเทพ",
 "address":"300/2 ถนนเจริญกรุง, แขวงยานนาวา, เขตสาทร, กรุงเทพมหานคร 10120",
 "sources":"Name from Thai Wikipedia / Wikidata Q130425967; address from the hotel's published 300/2 Charoen Krung Road, Yannawa, Sathorn 10120 (MICHELIN Guide, Booking.com)."
+},
+"carlton-cannes-regent":{
+"name":null,
+"sources":"OpenStreetMap name belongs to another or former hotel: Intercontinental Carlton Cannes. Dropped (12 Dec 2026); the card shows the English name and the local address."
+},
+"centara-reserve-samui":{
+"name":null,
+"sources":"OpenStreetMap name belongs to another or former hotel: เซนทาราแกรนด์. Dropped (12 Dec 2026); the card shows the English name and the local address."
+},
+"como-metropolitan-bangkok":{
+"lang":"th",
+"name":null,
+"address":"27 ถนนสาทรใต้, แขวงทุ่งมหาเมฆ, เขตสาทร, กรุงเทพมหานคร 10120",
+"sources":"Address from comohotels.com and the MICHELIN Guide (27 South Sathorn Road, Tungmahamek, Sathorn 10120). No Thai name found in a reliable source (hotel site, MICHELIN Thai page, Thai Wikipedia), so none is shown. OpenStreetMap had given The Sukhothai's Thai name."
+},
+"courtyard-by-marriott-baku":{
+"name":null,
+"sources":"OpenStreetMap name is only the brand, or shared by several hotels: Courtyard Mariott. Dropped (12 Dec 2026); the card shows the English name and the local address."
+},
+"crowne-plaza-budapest":{
+"name":null,
+"sources":"OpenStreetMap name is only the brand, or shared by several hotels: Crowne Plaza. Dropped (12 Dec 2026); the card shows the English name and the local address."
+},
+"desa-potato-head-bali":{
+"name":null,
+"sources":"OpenStreetMap name belongs to another or former hotel: Potato Head Studios. Dropped (12 Dec 2026); the card shows the English name and the local address."
+},
+"eco-palms-house-sapa-retreat":{
+"name":null,
+"sources":"OpenStreetMap name belongs to another or former hotel: Sapa Paramount Hotel. Dropped (12 Dec 2026); the card shows the English name and the local address."
+},
+"fairfield-by-marriott-chow-kit-kuala-lumpur":{
+"name":null,
+"sources":"OpenStreetMap name is only the brand, or shared by several hotels: Fairfield By Marriott. Dropped (12 Dec 2026); the card shows the English name and the local address."
+},
+"fairmont-monte-carlo":{
+"name":null,
+"sources":"OpenStreetMap name is only the brand, or shared by several hotels: Fairmont. Dropped (12 Dec 2026); the card shows the English name and the local address."
+},
+"four-seasons-bosphorus-istanbul":{
+"name":null,
+"sources":"OpenStreetMap name is only the brand, or shared by several hotels: Four Seasons. Dropped (12 Dec 2026); the card shows the English name and the local address."
+},
+"four-seasons-hotel-baku":{
+"name":null,
+"sources":"OpenStreetMap name is only the brand, or shared by several hotels: Four Seasons. Dropped (12 Dec 2026); the card shows the English name and the local address."
+},
+"four-seasons-hotel-bogota":{
+"name":null,
+"sources":"OpenStreetMap name belongs to another or former hotel: Four Seasons Hotel Casa Medina Bogota. Dropped (12 Dec 2026); the card shows the English name and the local address."
+},
+"four-seasons-hotel-jakarta":{
+"name":null,
+"sources":"OpenStreetMap name is only the brand, or shared by several hotels: Four Seasons. Dropped (12 Dec 2026); the card shows the English name and the local address."
+},
+"four-seasons-jimbaran":{
+"name":null,
+"sources":"OpenStreetMap name is only the brand, or shared by several hotels: Four Seasons Resort. Dropped (12 Dec 2026); the card shows the English name and the local address."
+},
+"four-seasons-sayan":{
+"name":null,
+"sources":"OpenStreetMap name belongs to another or former hotel: River Song. Dropped (12 Dec 2026); the card shows the English name and the local address."
+},
+"four-seasons-sultanahmet-istanbul":{
+"name":null,
+"sources":"OpenStreetMap name is only the brand, or shared by several hotels: Four Seasons Hotel. Dropped (12 Dec 2026); the card shows the English name and the local address."
+},
+"fusion-resort-cam-ranh":{
+"name":null,
+"sources":"OpenStreetMap name belongs to another or former hotel: JW Marriott Cam Ranh Resort & Spa. Dropped (12 Dec 2026); the card shows the English name and the local address."
+},
+"grand-hyatt-kuala-lumpur":{
+"name":null,
+"sources":"OpenStreetMap name is only the brand, or shared by several hotels: Grand Hyatt. Dropped (12 Dec 2026); the card shows the English name and the local address."
+},
+"grand-velas-los-cabos":{
+"name":null,
+"sources":"OpenStreetMap name is only the brand, or shared by several hotels: Grand Velas. Dropped (12 Dec 2026); the card shows the English name and the local address."
+},
+"hotel-imperial":{
+"name":null,
+"sources":"OpenStreetMap name is only the brand, or shared by several hotels: Imperial. Dropped (12 Dec 2026); the card shows the English name and the local address."
+},
+"hotel-montevideo":{
+"name":null,
+"sources":"OpenStreetMap name belongs to another or former hotel: Radisson Montevideo Victoria Plaza Hotel. Dropped (12 Dec 2026); the card shows the English name and the local address."
+},
+"hotel-new-otani-tokyo-executive-house-zen":{
+"name":null,
+"sources":"OpenStreetMap name belongs to another or former hotel: ホテルニューオータニ ザ・メイン. Dropped (12 Dec 2026); the card shows the English name and the local address."
+},
+"hyatt-house-jeddah-sari-street":{
+"name":null,
+"sources":"OpenStreetMap name is only the brand, or shared by several hotels: هياة هاووس. Dropped (12 Dec 2026); the card shows the English name and the local address."
+},
+"ibis-styles-abidjan-marcory":{
+"name":null,
+"sources":"OpenStreetMap name is only the brand, or shared by several hotels: Ibis Styles. Dropped (12 Dec 2026); the card shows the English name and the local address."
+},
+"intercontinental-resort-jiuzhai-paradise":{
+"name":null,
+"sources":"OpenStreetMap name is only the brand, or shared by several hotels: 洲际酒店. Dropped (12 Dec 2026); the card shows the English name and the local address."
+},
+"jw-marriott-hotel-tokyo":{
+"name":null,
+"sources":"OpenStreetMap name is only the brand, or shared by several hotels: JWマリオット・ホテル. Dropped (12 Dec 2026); the card shows the English name and the local address."
+},
+"langham-place-xiamen":{
+"name":null,
+"sources":"OpenStreetMap name is only the brand, or shared by several hotels: 朗豪酒店. Dropped (12 Dec 2026); the card shows the English name and the local address."
+},
+"mandarin-oriental-jakarta":{
+"name":null,
+"sources":"OpenStreetMap name is only the brand, or shared by several hotels: Mandarin Oriental. Dropped (12 Dec 2026); the card shows the English name and the local address."
+},
+"mandarin-oriental-lutetia-paris":{
+"name":null,
+"sources":"OpenStreetMap name is only the brand, or shared by several hotels: Mandarin Oriental. Dropped (12 Dec 2026); the card shows the English name and the local address."
+},
+"mandarin-oriental-paris":{
+"name":null,
+"sources":"OpenStreetMap name is only the brand, or shared by several hotels: Mandarin Oriental. Dropped (12 Dec 2026); the card shows the English name and the local address."
+},
+"mandarin-oriental-tokyo":{
+"lang":"ja",
+"name":"マンダリン・オリエンタル東京",
+"sources":"Wikidata Q6747859 (ja label); OpenStreetMap only had the bare brand."
+},
+"margaritaville-island-reserve-riviera-maya":{
+"name":null,
+"sources":"OpenStreetMap name belongs to another or former hotel: Iberostar Selection Riviera Cancún. Dropped (12 Dec 2026); the card shows the English name and the local address."
+},
+"novotel-amsterdam-city":{
+"name":null,
+"sources":"OpenStreetMap name is only the brand, or shared by several hotels: Novotel. Dropped (12 Dec 2026); the card shows the English name and the local address."
+},
+"novotel-dakar":{
+"name":null,
+"sources":"OpenStreetMap name is only the brand, or shared by several hotels: Novotel. Dropped (12 Dec 2026); the card shows the English name and the local address."
+},
+"octant-douro":{
+"name":null,
+"sources":"OpenStreetMap name belongs to another or former hotel: Eurostars Rio Douro. Dropped (12 Dec 2026); the card shows the English name and the local address."
+},
+"paradise-city":{
+"name":null,
+"sources":"OpenStreetMap name belongs to another or former hotel: 그랜드하얏트 인천 웨스트타워. Dropped (12 Dec 2026); the card shows the English name and the local address."
+},
+"park-hyatt-seoul":{
+"name":null,
+"sources":"OpenStreetMap name is only the brand, or shared by several hotels: 파크 하얏트. Dropped (12 Dec 2026); the card shows the English name and the local address."
+},
+"radisson-blu-resort-cam-ranh":{
+"name":null,
+"sources":"OpenStreetMap name is only the brand, or shared by several hotels: Radisson Blu. Dropped (12 Dec 2026); the card shows the English name and the local address."
+},
+"regent-porto-montenegro":{
+"name":null,
+"sources":"OpenStreetMap name is only the brand, or shared by several hotels: Регент. Dropped (12 Dec 2026); the card shows the English name and the local address."
+},
+"residence-inn-by-marriott-munich-central":{
+"name":null,
+"sources":"OpenStreetMap name is only the brand, or shared by several hotels: Marriott Residence Inn. Dropped (12 Dec 2026); the card shows the English name and the local address."
+},
+"rixos-montaza-alexandria":{
+"name":null,
+"sources":"OpenStreetMap name belongs to another or former hotel: فندق هيلنين فلسطين. Dropped (12 Dec 2026); the card shows the English name and the local address."
+},
+"rosewood-munich":{
+"name":null,
+"sources":"OpenStreetMap name is only the brand, or shared by several hotels: Rosewood. Dropped (12 Dec 2026); the card shows the English name and the local address."
+},
+"shangri-la-paris":{
+"name":null,
+"sources":"OpenStreetMap name is only the brand, or shared by several hotels: Shangri-La Hotel. Dropped (12 Dec 2026); the card shows the English name and the local address."
+},
+"shangri-la-tokyo":{
+"name":null,
+"sources":"OpenStreetMap name is only the brand, or shared by several hotels: シャングリ・ラ ホテル. Dropped (12 Dec 2026); the card shows the English name and the local address."
+},
+"the-james-suite-hotel-firenze-1564":{
+"name":null,
+"sources":"OpenStreetMap name belongs to another or former hotel: Jandj Hotel. Dropped (12 Dec 2026); the card shows the English name and the local address."
+},
+"the-londoner-hotel-macau":{
+"name":null,
+"sources":"OpenStreetMap name belongs to another or former hotel: 倫敦人名匯邦德樓2. Dropped (12 Dec 2026); the card shows the English name and the local address."
+},
+"the-nile-ritz-carlton-cairo":{
+"name":null,
+"sources":"OpenStreetMap name is only the brand, or shared by several hotels: النيل. Dropped (12 Dec 2026); the card shows the English name and the local address."
+},
+"the-peninsula-shanghai":{
+"lang":"zh",
+"name":"上海半岛酒店",
+"sources":"Wikidata Q24911653 (zh label); OpenStreetMap only had the bare brand."
+},
+"the-reserve-hotel":{
+"name":null,
+"sources":"OpenStreetMap name belongs to another or former hotel: Savoy Palace. Dropped (12 Dec 2026); the card shows the English name and the local address."
+},
+"the-ritz-carlton-berlin":{
+"name":null,
+"sources":"OpenStreetMap name is only the brand, or shared by several hotels: The Ritz-Carlton. Dropped (12 Dec 2026); the card shows the English name and the local address."
+},
+"the-ritz-carlton-guangzhou":{
+"name":null,
+"sources":"OpenStreetMap name is only the brand, or shared by several hotels: 丽思卡尔顿酒店. Dropped (12 Dec 2026); the card shows the English name and the local address."
+},
+"the-ritz-carlton-istanbul":{
+"name":null,
+"sources":"OpenStreetMap name is only the brand, or shared by several hotels: The Ritz-Carlton. Dropped (12 Dec 2026); the card shows the English name and the local address."
+},
+"the-ritz-carlton-jakarta-mega-kuningan":{
+"name":null,
+"sources":"OpenStreetMap name is only the brand, or shared by several hotels: The Ritz-Carlton Jakarta. Dropped (12 Dec 2026); the card shows the English name and the local address."
+},
+"the-ritz-carlton-jakarta-pacific-place":{
+"name":null,
+"sources":"OpenStreetMap name is only the brand, or shared by several hotels: The Ritz-Carlton Jakarta. Dropped (12 Dec 2026); the card shows the English name and the local address."
+},
+"the-ritz-carlton-riyadh":{
+"name":null,
+"sources":"OpenStreetMap name is only the brand, or shared by several hotels: ريتز كارلتون. Dropped (12 Dec 2026); the card shows the English name and the local address."
+},
+"the-ritz-carlton-santiago":{
+"name":null,
+"sources":"OpenStreetMap name is only the brand, or shared by several hotels: The Ritz-Carlton. Dropped (12 Dec 2026); the card shows the English name and the local address."
+},
+"the-ritz-carlton-vienna":{
+"name":null,
+"sources":"OpenStreetMap name is only the brand, or shared by several hotels: Ritz Carlton. Dropped (12 Dec 2026); the card shows the English name and the local address."
+},
+"the-ritz-carlton-wolfsburg":{
+"name":null,
+"sources":"OpenStreetMap name is only the brand, or shared by several hotels: The Ritz-Carlton. Dropped (12 Dec 2026); the card shows the English name and the local address."
+},
+"the-st-regis-jakarta":{
+"name":null,
+"sources":"OpenStreetMap name is only the brand, or shared by several hotels: St. Regis. Dropped (12 Dec 2026); the card shows the English name and the local address."
+},
+"the-st-regis-marsa-arabia-island-the-pearl-qatar":{
+"name":null,
+"sources":"OpenStreetMap name is only the brand, or shared by several hotels: سانت ريجيس. Dropped (12 Dec 2026); the card shows the English name and the local address."
+},
+"the-standard-hua-hin":{
+"name":null,
+"sources":"OpenStreetMap name is only the brand, or shared by several hotels: เดอะ สแตนดาร์ด. Dropped (12 Dec 2026); the card shows the English name and the local address."
+},
+"the-state-hermitage-museum-official-hotel":{
+"name":null,
+"sources":"OpenStreetMap name is only the brand, or shared by several hotels: Эрмитаж. Dropped (12 Dec 2026); the card shows the English name and the local address."
+},
+"the-sukhothai-bangkok":{
+"lang":"th",
+"name":"โรงแรมสุโขทัย กรุงเทพฯ",
+"sources":"OpenStreetMap's own entry for The Sukhothai (the name was wrongly also matched to COMO Metropolitan next door, so the shared-name rule would otherwise drop it)."
+},
+"the-temple-house-chengdu":{
+"name":null,
+"sources":"OpenStreetMap name belongs to another or former hotel: 居舍. Dropped (12 Dec 2026); the card shows the English name and the local address."
+},
+"vik-chile":{
+"name":null,
+"sources":"OpenStreetMap name belongs to another or former hotel: Vik Suites. Dropped (12 Dec 2026); the card shows the English name and the local address."
+},
+"waldorf-astoria-beijing":{
+"lang":"zh",
+"name":"北京华尔道夫酒店",
+"sources":"Wikidata Q28192892 (zh label); OpenStreetMap only had the bare brand."
+},
+"waldorf-astoria-riviera-maya":{
+"name":null,
+"sources":"OpenStreetMap name belongs to another or former hotel: Hilton Cancun, an All-Inclusive Resort. Dropped (12 Dec 2026); the card shows the English name and the local address."
+},
+"waldorf-astoria-shanghai-on-the-bund":{
+"lang":"zh",
+"name":"上海外滩华尔道夫酒店",
+"sources":"Wikidata Q25112766 (zh label); OpenStreetMap only had the bare brand."
 }
 }
 }

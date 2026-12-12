@@ -251,17 +251,42 @@ OVERRIDES = ROOT / "data" / "hotel-local-names-overrides.json"
 
 
 def overrides() -> dict:
-    """Hand-checked rows (official names, hotel's own address) that beat the map, e.g. OpenStreetMap gave Aman Nai Lert
-    Bangkok the Thai name of the Mövenpick next door (12 Dec 2026)."""
+    """Hand-checked rows (official names, the hotel's own address) that beat the map, e.g. OpenStreetMap gave Aman Nai Lert
+    Bangkok the Thai name of the Mövenpick next door (12 Dec 2026). Field by field; null removes the map's value."""
     try:
         hs = json.loads(OVERRIDES.read_text(encoding="utf-8")).get("hotels") or {}
     except (OSError, ValueError):
         return {}
-    return {k: {x: v[x] for x in ("lang", "name", "address") if v.get(x)} for k, v in hs.items() if isinstance(v, dict)}
+    return {k: v for k, v in hs.items() if isinstance(v, dict)}
+
+
+def apply_overrides(rows: dict, ov: dict) -> dict:
+    out = dict(rows)
+    for k, v in ov.items():
+        row = dict(out.get(k) or {})
+        for f in ("lang", "name", "address"):
+            if f in v:
+                if v[f]:
+                    row[f] = v[f]
+                else:
+                    row.pop(f, None)
+        if row.get("name") or row.get("address"):
+            out[k] = row
+        else:
+            out.pop(k, None)
+    return out
 
 
 def write(rows: dict) -> None:
-    rows = {**rows, **overrides()}
+    ov = overrides()
+    # a "local name" several hotels share is a bare brand ("The Ritz-Carlton", "Four Seasons") or a neighbour's name:
+    # never show it unless a hand-checked row says so (12 Dec 2026)
+    seen: dict = {}
+    for k, r in rows.items():
+        if r.get("name"):
+            seen.setdefault(r["name"], []).append(k)
+    rows = {k: ({x: y for x, y in r.items() if x != "name"} if len(seen.get(r.get("name"), [])) > 1 else r) for k, r in rows.items()}
+    rows = apply_overrides(rows, ov)
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps({
         "updatedAt": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
