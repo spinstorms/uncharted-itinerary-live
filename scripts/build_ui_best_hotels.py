@@ -19,8 +19,8 @@ sys.path.insert(0, str(ROOT / "scripts"))
 from build_collections import _photos  # noqa: E402
 from build_top_lists import _imgs  # noqa: E402  (hand-picked lead photos first)
 from build_stayodds_site import compute_stayodds_py  # noqa: E402
-from build_top_lists import (COUNTRY, HOLD_COUNTRIES, TOP_N, WORLD, _awards, _slug, is_top_class,  # noqa: E402
-                             rank)
+from build_top_lists import (COUNTRY, FAV_N, HOLD_COUNTRIES, TOP_N, WORLD, _awards, _slug, by_guest,  # noqa: E402
+                             is_top_class, rank)
 
 esc = html.escape
 SITE = "https://uncharteditinerary.com"
@@ -37,7 +37,7 @@ def card(i: int, r: dict, photos: dict) -> str:
     site_txt = ", ".join(sites[:-1]) + " and " + sites[-1] if len(sites) > 1 else sites[0]
     return (
         f'<a class="rev-photo-card" href="{SO}/stayodds/{esc(h["id"])}/" target="_blank" rel="noopener">'
-        f'<div class="ph">{img}<span class="sc">#{i} · {r["pct"]}%</span></div>'
+        f'<div class="ph">{img}<span class="sc" title="Guest score">#{i} · Guests {r["guest"]}%</span></div>'
         f'<div class="tx"><span class="where">{esc(where)}</span><strong>{esc(h["name"])}</strong>'
         f'<span class="sum">{r["reviews"]:,} guest reviews on {esc(site_txt)}{(" · " + esc(aw)) if aw else ""}</span>'
         '<span class="go">See the full StayOdds breakdown &rarr;</span></div></a>'
@@ -47,8 +47,9 @@ def card(i: int, r: dict, photos: dict) -> str:
 def main() -> int:
     d = json.loads((ROOT / "data" / "stayodds-directory.json").read_text(encoding="utf-8"))
     hotels = d if isinstance(d, list) else d.get("hotels", [])
-    world = rank(hotels, compute_stayodds_py, WORLD["sites"], WORLD["reviews"], is_top_class)[:TOP_N]
-    favs = rank(hotels, compute_stayodds_py, WORLD["sites"], WORLD["reviews"])[:10]
+    # Same order as stayodds.com/top-10/ and the apps: the chosen hotels by guest score, highest first (12 Dec)
+    world = by_guest(rank(hotels, compute_stayodds_py, WORLD["sites"], WORLD["reviews"], is_top_class)[:TOP_N])
+    favs = by_guest(rank(hotels, compute_stayodds_py, WORLD["sites"], WORLD["reviews"])[:FAV_N])[:10]
     if len(world) < TOP_N:
         print("not enough data; page not written")
         return 0
@@ -90,7 +91,7 @@ def main() -> int:
         "Awards only decide which hotels are considered; guests decide the order.</p></div>"
         f'<section class="rev-card"><h2 style="margin:0 0 14px;font-size:22px;">The top 10</h2><div class="rev-photo-grid">'
         + "".join(card(i, r, photos) for i, r in enumerate(world, 1)) + "</div>"
-        f'<p class="rev-credit" style="margin-top:14px">The % is each hotel\'s StayOdds score. '
+        f'<p class="rev-credit" style="margin-top:14px">The % is each hotel\'s guest score, highest first, the same order as on StayOdds. '
         f'<a href="{SO}/top-10/" target="_blank" rel="noopener">How the list is made &rarr;</a></p></section>'
         '<section class="rev-card"><h2 style="margin:0 0 6px;font-size:22px;">Guest favourites</h2>'
         '<p style="font-size:15px;color:#475569;line-height:1.65;margin:0 0 14px;">Any hotel, at any price: the ten that guests rate highest of all. '
