@@ -93,8 +93,10 @@ async function push(row: Row, jwt: string): Promise<number> {
     timestamp: Math.floor(now / 1000),
     event: ending ? "end" : "update",
     "content-state": contentState,
-    // if pushes stop (no signal), the island drops back to its own clock + live countdown after 12 minutes
-    "stale-date": Math.floor((arrive ?? target) / 1000),
+    // N140: stale 15 minutes after this push (never after landing). While pushes arrive the plane moves on the bar;
+    // when they stop (no Wi-Fi) the card goes stale and Apple's own moving timer bar takes over
+    // (1.4.0+ cards only, which say so with shortStale: older cards read "stale" as "landed")
+    "stale-date": Math.floor((st.shortStale === true ? Math.min(arrive ?? target + 60 * MIN, Math.max(now, depart ?? now) + 15 * MIN) : arrive ?? target) / 1000),
   };
   if (ending) aps["dismissal-date"] = Math.floor(now / 1000) + 15 * 60;
   const host = Deno.env.get("APNS_SANDBOX") === "1" ? "api.sandbox.push.apple.com" : "api.push.apple.com";
@@ -112,6 +114,55 @@ async function push(row: Row, jwt: string): Promise<number> {
   if (ending || res.status === 410 || res.status === 400) {
     await db().from("live_activity_pushes").delete().eq("token", row.token);
   }
+  return res.status;
+}
+
+// ---- N137 push-to-start (Oliver 13 Dec, "like Flighty"): the flight card appears on the Lock Screen by itself ----
+// Rows for this live in the same table, token "start:<push-to-start token>:<n>", state {kind:"start", payload}, and
+// target_at = when to send (12 hours before take-off; for flights over 7 hours a second one 7 hours after take-off,
+// because Apple ends a card after 8 hours). Each row is sent once, then deleted.
+const START_FIELDS = ["tripName", "title", "flightCode", "mode", "deepLink", "fromCode", "toCode", "fromCity", "toCity", "departTime",
+  "arriveTime", "imageKey", "regionKey", "nights", "seat", "terminal", "arrival", "airlineLogoKey", "aircraftLogoKey", "aircraft",
+  "hotelName", "hotelLogoKey", "destFlag"];
+
+async function pushStart(row: Row, jwt: string): Promise<number> {
+  const now = Date.now();
+  const device = row.token.split(":")[1] ?? "";
+  const p = ((row.state ?? {}) as { payload?: Record<string, unknown> }).payload ?? {};
+  const depart = row.depart_at ? Date.parse(row.depart_at) : null;
+  const arrive = row.arrive_at ? Date.parse(row.arrive_at) : null;
+  const target = arrive ?? (depart ? depart + 3 * 60 * MIN : now + 60 * MIN);
+  const attributes: Record<string, unknown> = { tripName: "Your trip", title: "", mode: "flight", deepLink: "stayodds://my-trips" };
+  for (const k of START_FIELDS) if (p[k] !== undefined && p[k] !== null && p[k] !== "") attributes[k] = p[k];
+  const contentState: Record<string, unknown> = {
+    subtitle: String(p.subtitle ?? ""),
+    targetDate: swiftDate(target),
+    hasStarlink: false,
+    statusLabel: String(p.statusLabel ?? "FLIGHT"),
+  };
+  if (typeof p.stayOdds === "number") contentState.stayOdds = p.stayOdds;
+  if (depart) contentState.departAt = swiftDate(depart);
+  if (arrive) contentState.arriveAt = swiftDate(arrive);
+  if (typeof p.homeArrive === "string") contentState.homeArrive = p.homeArrive;
+  if (typeof p.gate === "string" && p.gate) contentState.gate = p.gate;
+  const flight = String(p.flightNumber ?? "").trim();
+  const route = `${p.fromCode ?? ""} → ${p.toCode ?? ""}`;
+  const aps: Record<string, unknown> = {
+    timestamp: Math.floor(now / 1000),
+    event: "start",
+    "attributes-type": "StayOddsTripAttributes",
+    attributes,
+    "content-state": contentState,
+    "stale-date": Math.floor(Math.min(arrive ?? target, Math.max(now, depart ?? now) + 15 * MIN) / 1000),
+    alert: { title: flight ? `${flight} today` : "Your flight today", body: p.departTime ? `${route} leaves ${p.departTime}` : route },
+  };
+  const host = Deno.env.get("APNS_SANDBOX") === "1" ? "api.sandbox.push.apple.com" : "api.push.apple.com";
+  const res = await fetch(`https://${host}/3/device/${device}`, {
+    method: "POST",
+    headers: { authorization: `bearer ${jwt}`, "apns-topic": TOPIC, "apns-push-type": "liveactivity", "apns-priority": "10" },
+    body: JSON.stringify({ aps }),
+  });
+  await db().from("live_activity_pushes").delete().eq("token", row.token);
   return res.status;
 }
 
@@ -151,6 +202,29 @@ Deno.serve(async (req) => {
     return json({ ok: true });
   }
 
+  if (body?.action === "register_start") {
+    const token = String(body.token ?? "");
+    if (!/^[0-9a-f]{32,400}$/i.test(token)) return json({ error: "bad token" }, 400);
+    const now = Date.now();
+    const flights = Array.isArray(body.flights) ? body.flights.slice(0, 6) : [];
+    // this phone's list replaces what it sent before
+    await db().from("live_activity_pushes").delete().like("token", `start:${token}:%`);
+    const rows: Record<string, unknown>[] = [];
+    let n = 0;
+    for (const f of flights) {
+      const dep = Number(f?.departAt), arr = f?.arriveAt == null ? null : Number(f.arriveAt);
+      if (!Number.isFinite(dep) || dep < now || dep > now + 8 * 24 * 60 * MIN || typeof f?.payload !== "object") continue;
+      const base = { state: { kind: "start", payload: f.payload }, depart_at: new Date(dep).toISOString(), arrive_at: arr && Number.isFinite(arr) && arr > dep ? new Date(arr).toISOString() : null };
+      rows.push({ ...base, token: `start:${token}:${n++}`, target_at: new Date(Math.max(now, dep - 12 * 60 * MIN)).toISOString() });
+      if (arr && arr - dep > 7 * 60 * MIN) rows.push({ ...base, token: `start:${token}:${n++}`, target_at: new Date(dep + 7 * 60 * MIN).toISOString() });
+    }
+    if (rows.length) {
+      const { error } = await db().from("live_activity_pushes").insert(rows);
+      if (error) return json({ error: error.message }, 500);
+    }
+    return json({ ok: true, flights: rows.length });
+  }
+
   if (body?.action === "tick") {
     // No shared secret to manage: a tick runs at most once every 4 minutes, whoever calls it (pg_cron every 5).
     const now = Date.now();
@@ -162,11 +236,20 @@ Deno.serve(async (req) => {
     const { data, error } = await db().from("live_activity_pushes").select("*").limit(500);
     if (error) return json({ error: error.message }, 500);
     let sent = 0;
+    let started = 0;
     for (const row of (data ?? []) as Row[]) {
+      if (row.token.startsWith("start:")) {
+        // N137: due, and the flight hasn't landed yet
+        const due = Date.parse(row.target_at) <= now;
+        const over = (row.arrive_at ? Date.parse(row.arrive_at) : Date.parse(row.depart_at ?? row.target_at) + 3 * 60 * MIN) < now;
+        if (over) await db().from("live_activity_pushes").delete().eq("token", row.token);
+        else if (due && (await pushStart(row, jwt).catch(() => 0)) === 200) started++;
+        continue;
+      }
       const s = await push(row, jwt).catch(() => 0);
       if (s === 200) sent++;
     }
-    return json({ ok: true, flights: data?.length ?? 0, sent });
+    return json({ ok: true, flights: data?.length ?? 0, sent, started });
   }
 
   return json({ error: "unknown action" }, 400);
