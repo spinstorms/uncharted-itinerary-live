@@ -1494,3 +1494,10 @@ Left: blogger follow-up emails drafted for Oliver (not sent).
 - Earlier the same evening: eSIM prompt hidden on the flight home (88e5a73); Android Home/tent board showing the trip under way instead of the demo (ef5edbe); new Wallet flight pass with a destination photo strip (5154ac7, wallet-pass deployed by workflow run 49138148839).
 - Not checked: dark mode beyond the board (the board is always dark) and an Android foldable emulator.
 
+
+## 13 Dec 2026 (late evening, cloud chat "blogger follow-ups"): 28 follow-up drafts in hello@ Drafts (NOT sent)
+- Round 1 (4 Dec, 29 emails to bloggers and editors) got no real replies: only auto-replies from Hotel Scoop (Chris, on a road trip) and Suitcase (their pitch form text). Suitcase is skipped in round 2.
+- Round 2 = follow-up 2 of Oliver's 3-try rule, new angle, subjects "StayOdds now tracks your flight too" (18 points, miles and flight blogs: flight card, gate/terminal/belt, delays, tent-mode flight board, Android flight tracking in closed testing, public release "soon") and "a Top 10 of the world's best hotels, ranked by guests" (10 luxury/editorial contacts: stayodds.com/top-10/, entry rule, 40% site cap, Wallet pass, taxi card). Links carry utm_campaign=blogger-followup. No em/en dashes.
+- Drafts are in hello@uncharteditinerary.com Drafts, first 28 rows. Oliver reviews and sends himself (or tells a session to send). Check wording on two things before sending: "I can get you into the Android test too" (needs Play closed-test invites) and that Android is still described as closed testing.
+- Third and final try (about a week later): different angle again, end with "if anything changes, keep me in mind".
+- No repo code changed. Claude Code's claimed work (1.4.0 builds + Flights tab) was left alone.
