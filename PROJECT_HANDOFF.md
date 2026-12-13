@@ -1479,3 +1479,18 @@ Done (app repo, branch app-duo-foldables-and-website-parity; OTAs 1694489 and 51
 5. Next build (native, on verify list): N138 no stranded plane on the moving Live Activity bar; landed widget shows TERMINAL 5. N139 Pixel Fold tent mode: rear display mode (WindowAreaController, androidx.window 1.4.0) moves the board to the outer screen; JS hooks are no-ops until then. Compile-check both before Oliver approves a build.
 6. Reykjavik EDITION: Oliver's first-hand scores in data/pending-reviews.json (room 4, vibe 3, food 3, service 4, value 5, overall 3.8, liveNow); apply-pending-reviews dispatched.
 Left: blogger follow-up emails drafted for Oliver (not sent).
+
+## 13 Dec 2026 (late evening): flight-day QA part 2, results
+
+- Type check (`npx tsc --noEmit`) is clean. verify-next-build.py is all ✓ apart from N137 (push-to-start, next build).
+- N139 (Android rear display): `:stayodds-widget-bridge:compileReleaseKotlin` failed on `onContainerVisibilityChanged` overrides nothing in RearDisplay.kt, because the Jetpack WindowManager callback no longer has it. The override is removed; the throwaway prebuild compiles. Commit c96e24b.
+- N138 (iOS widgets): the StayOddsWidgets target builds unsigned for the simulator in a throwaway prebuild (StayOddsLiveActivity.swift and StayOddsWidgets.swift).
+- iPhone Duo checks (half open, Travel boards, clock 09:00), screenshots in stayscore-app qa/2026-12-13/:
+  - online board and offline saved map are fine: land and sea drawn, no blank tiles, nothing under the pill or the band.
+  - Bug fixed: on the open Duo the rail dropped every optional button at once, so the sun/moon keep-screen-on button disappeared. MapRail now adds optional buttons one at a time while they fit, and keeps zoom in/out as a pair.
+  - Bug fixed: the "Keep the screen on?" card was drawn under the board's opaque frame, so nobody saw it and the screen just slept after two minutes. It is now on top. Checked with a locally lowered timer (not committed).
+  - The recap waits for the flight home (lib/tripEnded.ts): landing, phone at the arrival airport, or 10 minutes before landing.
+  - Both fixes are in f13ef6e, OTA to every version.
+- Earlier the same evening: eSIM prompt hidden on the flight home (88e5a73); Android Home/tent board showing the trip under way instead of the demo (ef5edbe); new Wallet flight pass with a destination photo strip (5154ac7, wallet-pass deployed by workflow run 49138148839).
+- Not checked: dark mode beyond the board (the board is always dark) and an Android foldable emulator.
+

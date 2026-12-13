@@ -15,7 +15,6 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 ## Now
 
-- 2026-12-13 evening · Claude Code (Mac) "flight-day QA part 2": type check, compile-check N138/N139 in throwaway copies, simulator QA of tonight's OTA, screenshots to stayscore-app qa/2026-12-13/. Files: the 9 files in PROJECT_HANDOFF 13 Dec evening (fixes only), RearDisplay.kt + widget-bridge build.gradle, targets/widgets/*.swift.
 - 2026-12-11 18:05 · cloud chat "insights/prices": adding every Maldives resort (data/named-hotels-2026-12-maldives.json, ~145 new) via add-named-hotels + complete-hotels; then Top 10 / Guest Favourites / country Top 10 pages (scripts/build_top100.py).
 
 - 2026-12-10 19:40 · Claude Code (Mac) "stayodds flight day": DONE Heights Melasti uses Oliver's own villa photos (assets/card-photos + assets/stay-photos/heights-melasti-bali, data/hotel-gallery.json); flight-status edge function: not_found cached 6 h not 60 days, API errors never cached, airline from the operating row (BA800 said Qatar Airways). Function to be redeployed in the Supabase dashboard.
@@ -32,6 +31,7 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 ## Done today
 
+- 13 Dec evening Claude Code (Mac) "flight-day QA part 2": tsc clean; Android widget bridge compiles after removing a stale override in RearDisplay.kt (c96e24b); iOS widgets target builds; Duo QA found and fixed the missing keep-screen-on button and the hidden "Keep the screen on?" card (f13ef6e, OTA); claim released.
 - 12 Dec Claude Code (Mac) "PostRelay Android": postrelay/privacy now covers Android (Gemini Nano on device, Android encrypted storage, no sales on Android yet) for the new Google Play listing; claim released.
 - 2026-12-12 14:45 · cloud chat "Duo home width": DONE stayscore-app 4527241 (OTA): open Duo Home top rows end at the same right edge as the rows below; rail clearance moved from DuoHomeTop to TripHome body padding (only when the Duo gives no right inset).
 - 12 Dec 14:55 Claude Code (Mac) "site leftovers 2": taxi-card local names cleaned (COMO Metropolitan fixed, 66 wrong/brand-only names dropped, 4 added from Wikidata, shared names now rejected by the fill script); Top 10 method text says critics and our stays pick the ten, guest score sets the order; claim released.
