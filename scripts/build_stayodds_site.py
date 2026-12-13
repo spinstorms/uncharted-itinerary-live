@@ -4331,16 +4331,18 @@ def render_static_pages_from_directory(
     # hotels on a StayOdds Top 10 say so in their verdict, instead of "has better-rated options at this price" (Oliver 11 Dec)
     TOP_RANKS.clear()
     try:
-        from build_top_lists import COUNTRY, COUNTRY_MIN, HOLD_COUNTRIES, TOP_N, WORLD, _slug, is_top_class, rank as _top_rank
+        from build_top_lists import (COUNTRY, COUNTRY_MIN, HOLD_COUNTRIES, TOP_N, WORLD, _slug, by_guest, is_top_class,
+                                     rank as _top_rank)
 
-        for i, r in enumerate(_top_rank(directory, compute_stayodds_py, WORLD["sites"], WORLD["reviews"], is_top_class)[:TOP_N], 1):
+        # same order as the published lists: the chosen ten by guest score (by_guest), so the verdict matches the page (13 Dec)
+        for i, r in enumerate(by_guest(_top_rank(directory, compute_stayodds_py, WORLD["sites"], WORLD["reviews"], is_top_class)[:TOP_N]), 1):
             TOP_RANKS[r["h"]["id"]] = f'No. {i} in the world on the StayOdds Top 10'
         _byc: dict[str, list] = {}
         for r in _top_rank(directory, compute_stayodds_py, COUNTRY["sites"], COUNTRY["reviews"], is_top_class):
             _byc.setdefault((r["h"].get("country") or "").strip(), []).append(r)
         for c, rs in _byc.items():
             if c and len(rs) >= COUNTRY_MIN and c not in HOLD_COUNTRIES:
-                for i, r in enumerate(rs[:TOP_N], 1):
+                for i, r in enumerate(by_guest(rs[:TOP_N]), 1):
                     TOP_RANKS.setdefault(r["h"]["id"], f'No. {i} on the StayOdds Top 10 for {c}')
     except Exception as e:  # lists are a bonus; never break the build
         print("top ranks skipped:", e)
