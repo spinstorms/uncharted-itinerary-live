@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<title>PostRelay: finishing sign-in</title>
+<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+<link rel="stylesheet" href="/postrelay/postrelay.css">
+<script>
+  // Hand Google's answer (code and state) to the PostRelay server, which finishes the sign-in.
+  (function () {
+    var target = 'https://postrelay-scheduler.uncharteditinerary.workers.dev/oauth/callback/youtube' + location.search;
+    location.replace(target);
+    document.addEventListener('DOMContentLoaded', function () {
+      var a = document.getElementById('go');
+      if (a) a.href = target;
+    });
+  })();
+</script>
+</head>
+<body><div class="wrap">
+<header><div class="logo">P</div><a href="/postrelay/">PostRelay</a></header>
+<h1>Finishing sign-in…</h1>
+<p>Connecting your YouTube channel to PostRelay. If nothing happens in a few seconds, <a id="go" href="https://postrelay-scheduler.uncharteditinerary.workers.dev/oauth/callback/youtube">tap here to continue</a>.</p>
+</div></body></html>
