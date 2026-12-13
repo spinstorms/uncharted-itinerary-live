@@ -3,7 +3,7 @@
 // Guardrails (free plan = 100 requests a month, personal use):
 //   1. Only answers from 8 h before departure until 90 min after the timetable departure.
 //   2. At most 6 paid lookups per flight per day, shared by every device through flight_status_cache:
-//        A 8 h → 2 h before, B 2 h → 60 min, C last 60 min (gate), D 15–90 min after departure (in the air), M halfway through the flight, E 10 min before to 1 h after landing (belt).
+//        A 8 h → 2 h before, B 2 h → 90 min, C 90 → 45 min (gate), G last 45 min (gate again if still unknown), D 15–90 min after departure (in the air), M halfway through the flight, E 10 min before to 1 h after landing (belt).
 //   3. Atomic monthly cap via try_consume_monthly_quota (AVIATIONSTACK_MONTHLY_CAP, default 90).
 //   4. No key / cap reached / outside window → { status: "estimate" } and the app keeps its free estimate.
 //   5. ?mode=schedule&flight=TG917 (asked only when someone types a flight number into a trip): the usual
@@ -133,9 +133,11 @@ Deno.serve(async (req: Request) => {
     const inM = !inE && isFinite(flown) && flown >= 0.4 && flown <= 0.6;
     if (!inE && !inM && toGo <= -90 * MIN) return json({ status: "estimate", reason: "departed" });
     if (!inE && !inM && toGo <= 0 && toGo > -15 * MIN) return json({ status: "estimate", reason: "taxiing" });
-    const window = inE ? "E" : inM ? "M" : toGo > 2 * HOUR ? "A" : toGo > 60 * MIN ? "B" : toGo > 0 ? "C" : "D";
+    // Gate looks moved earlier (Oliver 13 Dec, at Keflavik with no gate 90 min out): B 2 h-90 min, C 90-45 min (the gate),
+    // G last 45 min: a second gate look, only when the C answer had no gate yet.
+    const window = inE ? "E" : inM ? "M" : toGo > 2 * HOUR ? "A" : toGo > 90 * MIN ? "B" : toGo > 45 * MIN ? "C" : toGo > 0 ? "G" : "D";
     const windowStart = {
-      A: departUtc - 8 * HOUR, B: departUtc - 2 * HOUR, C: departUtc - 60 * MIN, D: departUtc + 15 * MIN,
+      A: departUtc - 8 * HOUR, B: departUtc - 2 * HOUR, C: departUtc - 90 * MIN, G: departUtc - 45 * MIN, D: departUtc + 15 * MIN,
       M: departUtc + 0.4 * (isFinite(span) ? span : 0), E: (isFinite(arriveUtc) ? arriveUtc : departUtc) - 10 * MIN,
     }[window];
 
@@ -148,12 +150,14 @@ Deno.serve(async (req: Request) => {
     const cacheRes = await rest(sbUrl, sbKey,
       `flight_status_cache?flight_iata=eq.${flight}&flight_date=eq.${date}&select=payload,lookups,fetched_at`);
     const cached = cacheRes.ok ? (await cacheRes.json())[0] : undefined;
-    if (cached && Date.parse(cached.fetched_at) >= windowStart) {
+    // G: if the gate is already known, the earlier answer stands (no new call)
+    const gateKnown = !!cached?.payload?.depart?.gate;
+    if (cached && (Date.parse(cached.fetched_at) >= windowStart || (window === "G" && gateKnown))) {
       return cached.payload
         ? json({ status: "live", fetchedAt: cached.fetched_at, ...cached.payload })
         : json({ status: "estimate", reason: "not_found" });
     }
-    if (cached && cached.lookups >= 6) {
+    if (cached && cached.lookups >= 7) {
       return cached.payload ? json({ status: "live", fetchedAt: cached.fetched_at, ...cached.payload }) : json({ status: "estimate", reason: "not_found" });
     }
 
