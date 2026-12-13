@@ -1469,3 +1469,13 @@ Left (gaps only the sources can fill): ~37 new resorts have no guest quotes in t
 
 ## 13 Dec 2026: gate lookups earlier (Oliver at Keflavik, BA803)
 - flight-status edge function (deployed 7036023) and app lib/flightStatus.ts (OTA): B 2 h-90 min, C 90-45 min (gate), G last 45 min (second gate look, only if no gate yet). Per-flight lookup cap 6 -> 7. Aviationstack use: 15 of 90 this month.
+
+## 13 Dec 2026 (evening, Oliver on BA803 KEF→LHR): flight-day fixes, part 2
+Done (app repo, branch app-duo-foldables-and-website-parity; OTAs 1694489 and 5134800):
+1. Tent mode saved map: components/OfflineRouteMap.tsx + 64 bundled tiles (assets/images/offline-map, Natural Earth 1:50m land, public domain, ~1.2 MB, made by scripts/offline-map-tiles.py). Shown automatically with no internet (lib/network useOnline) and from a new rail button (for plane Wi-Fi that counts as online but won't load map tiles).
+2. Tent mode keeps the screen on (useKeepScreenOn in lib/screenBrightness.ts). Plane marker is now white with a ring in the flight colour; route overlays get a new id as the plane moves so the line redraws.
+3. Trip recap no longer opens on the last check-out day while the flight home is in the air: lib/tripEnded.ts waits for landing time −10 min, the flight data saying landed, or the phone at the arrival airport after take-off. NextUpBlock keeps the flight card until then.
+4. Widgets read the saved live-flight cache before building legs (the big trip widget said LANDED at the timetable time after a restart). Live Activity take-off time uses the actual time (Lock Screen said 18:18, widget 18:27). Bare arrival terminal "5" is sent as "T5".
+5. Next build (native, on verify list): N138 no stranded plane on the moving Live Activity bar; landed widget shows TERMINAL 5. N139 Pixel Fold tent mode: rear display mode (WindowAreaController, androidx.window 1.4.0) moves the board to the outer screen; JS hooks are no-ops until then. Compile-check both before Oliver approves a build.
+6. Reykjavik EDITION: Oliver's first-hand scores in data/pending-reviews.json (room 4, vibe 3, food 3, service 4, value 5, overall 3.8, liveNow); apply-pending-reviews dispatched.
+Left: blogger follow-up emails drafted for Oliver (not sent).
