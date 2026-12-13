@@ -29,6 +29,35 @@
       "liveNow": true,
       "reviewedDate": "2026-12-02",
       "appliedVideoId": "Zn7Ge20SNsI"
+    },
+    "the-reykjavik-edition": {
+      "name": "The Reykjavik EDITION",
+      "aliases": [
+        "reykjavik edition",
+        "edition reykjavik",
+        "the reykjavik edition"
+      ],
+      "location": "Reykjavík",
+      "country": "Iceland",
+      "region": "Europe",
+      "lat": 64.1497906,
+      "lng": -21.9353278,
+      "brand": "EDITION",
+      "priceRange": "",
+      "scores": {
+        "rooms": 4,
+        "grounds": 3,
+        "food": 3,
+        "service": 4,
+        "value": 5
+      },
+      "overall": 3.8,
+      "verdict": "A great room and fantastic service in a good spot by the harbour, and strong value for Reykjavík. The food was average, and as a city-centre hotel there isn't much going on in the building itself.",
+      "standout": "Fantastic service and a great room, in a good location for exploring Reykjavík",
+      "watchOut": "Average food, and little going on inside the hotel: it's a city-centre base rather than a destination",
+      "givenBy": "Oliver, 13 Dec 2026",
+      "liveNow": true,
+      "reviewedDate": "2026-12-13"
     }
   }
 }
