@@ -1466,3 +1466,6 @@ Left (gaps only the sources can fill): ~37 new resorts have no guest quotes in t
 
 ### 2026-12-12 14:45: open Duo Home full width (OTA, stayscore-app 4527241)
 - Oliver: the top two Home rows (flight/check-in, Near you/films) stopped short of the right edge while Rate Scout/Ask below ran full width. DuoHomeTop had its own railPad (72/44 pt) on the right page only. Removed it; TripHome adds duoRailPad (72) to the body and header padding only when iOS + duoOpen + safe.right < 40 (the orientation where the Duo gives no inset for its tab rail), so every row shares one right edge.
+
+## 13 Dec 2026: gate lookups earlier (Oliver at Keflavik, BA803)
+- flight-status edge function (deployed 7036023) and app lib/flightStatus.ts (OTA): B 2 h-90 min, C 90-45 min (gate), G last 45 min (second gate look, only if no gate yet). Per-flight lookup cap 6 -> 7. Aviationstack use: 15 of 90 this month.
