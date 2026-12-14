@@ -78,6 +78,7 @@
     .ios { background: #E9EEF9; color: #23408E; }
     .and { background: #E3F4E7; color: #1E6B35; }
     .soon { background: #FDEBD3; color: #8A4B00; }
+    .tag.v { background: #E3F1E8; color: #1E6B45; }
     .fold { background: #EFE7FB; color: #4B2A8A; }
     table { width: 100%; border-collapse: collapse; margin: 8px 0; font-size: 14.5px; }
     th, td { text-align: left; padding: 7px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
@@ -130,7 +131,7 @@
 
     <section id="whatsnew">
       <h2>What's new</h2>
-      <p>The newest first, with the version each one arrived in. StayOdds 1.4.1 is with Apple for review and in Google Play testing; most of its features reach your phone by an in-app update before that. Tap <b>How to use it</b> for the steps.</p>
+      <p>The newest first, with the version each one arrived in. StayOdds 1.4.1 is on the App Store now, and in Google Play testing on Android. Most new features reach your phone by an in-app update, without waiting for a new version. Tap <b>How to use it</b> for the steps.</p>
       <div class="newshots">
         <a href="#weather"><img loading="lazy" src="/assets/app-page/shots-141/weather-top.jpg?v=1" width="1547" height="1600" alt="The new trip weather page" /><span>Trip weather</span></a>
         <a href="#flights"><img loading="lazy" src="/assets/app-page/shots-141/flights-globe.jpg?v=1" width="1600" height="1125" alt="Flights on the globe" /><span>Flights</span></a>
@@ -185,7 +186,7 @@
         <li class="ios-only"><b>iPhone:</b> Apple Intelligence on iPhone 15 Pro or newer with iOS 26, turned on in Settings › Apple Intelligence &amp; Siri. You can also say "Ask StayOdds" to Siri. <span class="tag ios">iPhone</span></li>
         <li class="and-only"><b>Android:</b> Gemini Nano on Pixel 9 and 10, Galaxy S26 and some Xiaomi, Honor and vivo phones. The first time, Android downloads it in the background, so it may take a little while to appear. <span class="tag and">Android</span></li>
         <li>It runs on your phone, so it's free and your questions stay on it. Phones without it get the normal search, and everything else works the same.</li>
-        <li>Not showing? Open Home › Guide › Ask StayOdds. It says whether the AI is ready, still downloading, switched off, or needs a newer StayOdds.</li>
+        <li>Not showing? Open <a href="#settings">Settings</a> › <b>AI on this device</b>. It says whether the AI is ready, still downloading, switched off, or needs a newer StayOdds.</li>
       </ul>
     </section>
 
@@ -226,8 +227,8 @@
       <p>Search understands plain English: try <kbd>Bali in May under £400</kbd>.</p>
       <p><b>Light or Dark:</b> tap the gear button at the top of Home to open <a href="#settings">Settings</a>, then pick an appearance: <b>Automatic</b> (follows your phone), <b>Light</b>, <b>Dark</b>, <b>Midnight</b> (true black, easy on the eyes at night and kind to OLED batteries) or <b>Sunset</b> (deep warm brown with amber). The whole app changes straight away and remembers your choice. Before 1.4.1, this was the round button beside the language button at the top of Home.</p>
       <p><b>Share to StayOdds:</b> <span class="ios-only">in Safari, Maps or Instagram, tap <b>Share</b> › <b>StayOdds</b> on a hotel page or place, then open StayOdds and it searches for that hotel.</span><span class="and-only">share a hotel page or map pin to StayOdds and it searches for that hotel.</span></p>
-      <h3 id="settings">Settings <span class="tag soon">1.4.1</span></h3>
-      <p>All the app's choices in one place. The language and appearance buttons that used to sit at the top of Home are here now.</p>
+      <h3 id="settings">Settings <span class="tag v">1.4.1</span></h3>
+      <p>All the app's choices in one place. The language and appearance buttons, the demo controls and the AI check that used to sit on Home are here now, so Home is just hotels and your trip.</p>
       <p><b>Where:</b> the gear button at the top of Home.</p>
       <ul>
         <li><b>Appearance:</b> Automatic, Light, Dark, Midnight or Sunset.</li>
@@ -236,9 +237,11 @@
         <li><b>Currency</b> for prices, and your <b>home time zone</b>, which StayOdds uses for times back home.</li>
         <li><b>Trip countdown:</b> turn the <span class="ios-only">Lock Screen card (Live Activity)</span><span class="and-only">countdown notification</span> for your flights on or off. <a href="#flightlive">More</a></li>
         <li><b>Privacy fold:</b> on a foldable, choose whether half closing the phone hides prices and booking references. <span class="tag fold">Foldable</span></li>
-        <li><b>Help:</b> this guide, the welcome tour, what's new, rate StayOdds, and contact us.</li>
+        <li><b>Demo and new features:</b> hide or bring back the demo trip, play the demo flight and demo hotel check-in, preview the flight board, and try the travel tools.</li>
+        <li><b>AI on this device:</b> whether <a href="#ai">Ask StayOdds</a> is ready on your phone, with a one-tap test.</li>
+        <li><b>Help:</b> this guide, the welcome tour, what's new, suggest a hotel, feedback and ideas, rate StayOdds, and contact us.</li>
       </ul>
-      <p class="need"><b>You need:</b> StayOdds 1.4.1 (coming soon to the App Store, and in Google Play testing on Android).</p>
+      <p class="need"><b>You need:</b> StayOdds 1.4.1 (on the App Store; in Google Play testing on Android).</p>
     </section>
 
     <section id="alerts">
@@ -321,7 +324,7 @@
         <li>Between stops, tap <b>+ Add transport</b> for the flight, seaplane, boat, train or transfer, with times, seat and booking reference. <b>Getting there</b> and <b>Going home</b> hold your first and last journeys.</li>
         <li>Add the <b>From</b> and <b>To</b> airport codes to a flight (for example LHR and KEF), or import the booking, and the trip map draws the flight from airport to airport, then on to your hotel.</li>
       </ol>
-      <h3 id="flights">The Flights screen <span class="tag soon">1.4.1</span></h3>
+      <h3 id="flights">The Flights screen <span class="tag v">1.4.1</span></h3>
       <figure class="gshot wide"><a href="/assets/app-page/shots-141/full/flights-globe.jpg"><img loading="lazy" src="/assets/app-page/shots-141/flights-globe.jpg?v=1" width="1600" height="1125" alt="Flights on an open iPhone Duo: the list, the route on the globe and the flight card" /></a><figcaption>Flights on an open iPhone Duo: the list, the route on the globe and the flight card</figcaption></figure>
       <p>Every flight in all your trips, in one place, with tabs for <b>Flights</b>, <a href="#family">Family</a> and <a href="#passport">Passport</a>. The flight you're looking at sits on a live <span class="ios-only">globe</span><span class="and-only">map</span>, with a countdown to take-off, the gate once it's known, the terminal, and the weather where you land.</p>
       <p><b>Where:</b> the plane button in the trip planner, or the flight on Home when one is coming up. The Flights screen and the trip planner open each other: on Flights, the trip button beside the map takes you to that flight's trip.</p>
@@ -331,8 +334,8 @@
         <li>Pick a flight in the list to see it on the <span class="ios-only">globe</span><span class="and-only">map</span> with its countdown, terminal, gate and the weather on landing.</li>
         <li>Use the buttons beside the map to open the trip planner, see the <a href="#weather">trip weather</a><span class="ios-only"> or add the flight to <a href="#wallet-flight">Apple Wallet</a></span>.</li>
       </ol>
-      <p class="need"><b>You need:</b> StayOdds 1.4.1 (coming soon to the App Store, and in Google Play testing on Android) and a flight with a number, a date and both airports in one of your trips.</p>
-      <h3 id="passport">Passport <span class="tag soon">1.4.1</span></h3>
+      <p class="need"><b>You need:</b> StayOdds 1.4.1 (on the App Store; in Google Play testing on Android) and a flight with a number, a date and both airports in one of your trips.</p>
+      <h3 id="passport">Passport <span class="tag v">1.4.1</span></h3>
       <figure class="gshot wide"><a href="/assets/app-page/shots-141/full/passport.jpg"><img loading="lazy" src="/assets/app-page/shots-141/passport.jpg?v=1" width="1600" height="1125" alt="Passport: the year's flight log, with the longest flight" /></a><figcaption>Passport: the year's flight log, with the longest flight</figcaption></figure>
       <p>Your year of flying on a globe: every route you've flown this year, with the miles, the hours in the air, and how many airports and countries.</p>
       <p><b>Where:</b> the <b>Passport</b> tab at the top of the Flights screen.</p>
@@ -341,7 +344,7 @@
         <li>Tap <b>Passport</b> at the top. Tap <b>Flights</b> to go back to the list.</li>
       </ol>
       <p class="need"><b>You need:</b> StayOdds 1.4.1 and flights in your trips. Passport counts the flights in your trips.</p>
-      <h3 id="family">Family flights <span class="tag soon">1.4.1</span></h3>
+      <h3 id="family">Family flights <span class="tag v">1.4.1</span></h3>
       <figure class="gshot wide"><a href="/assets/app-page/shots-141/full/family-flight.jpg"><img loading="lazy" src="/assets/app-page/shots-141/family-flight.jpg?v=1" width="1600" height="1125" alt="Family: Mum's flight to New York, with her name on the card" /></a><figcaption>Family: Mum's flight to New York, with her name on the card</figcaption></figure>
       <p>Follow the flights of friends and family who aren't on your trip: when Mum flies to New York, you see the times, the terminal and the weather where she lands.</p>
       <p><b>Where:</b> the <b>Family</b> tab at the top of the Flights screen.</p>
@@ -352,7 +355,7 @@
         <li>To stop, open the flight and tap <b>Stop following this flight</b>.</li>
       </ol>
       <p class="need"><b>Good to know:</b> family flights stay on your phone and aren't added to any trip, so they have no seat, booking code or Wallet pass.</p>
-      <h3 id="weather">Trip weather <span class="tag soon">1.4.1</span></h3>
+      <h3 id="weather">Trip weather <span class="tag v">1.4.1</span></h3>
       <div class="gpair">
         <figure><a href="/assets/app-page/shots-141/full/weather-top.jpg"><img loading="lazy" src="/assets/app-page/shots-141/weather-top.jpg?v=1" width="1547" height="1600" alt="Each stop's sky, temperature and Highlights" /></a><figcaption>Each stop's sky, temperature and Highlights</figcaption></figure>
         <figure><a href="/assets/app-page/shots-141/full/weather-tiles.jpg"><img loading="lazy" src="/assets/app-page/shots-141/weather-tiles.jpg?v=1" width="1547" height="1600" alt="Tiles for sunshine, golden hour and the moon" /></a><figcaption>Tiles for sunshine, golden hour and the moon</figcaption></figure>
@@ -459,11 +462,11 @@
 
     <section id="travelkit">
       <h2><span class="n">8</span>Flight day and at the hotel</h2>
-      <p>These are the tools for the travelling part of a trip, from the airport to your hotel room. To try any of them before you travel, use <b>Try the new features</b> on the Demo card on Home.</p>
+      <p>These are the tools for the travelling part of a trip, from the airport to your hotel room. To try any of them before you travel, use <b>Try the new features</b> in <a href="#settings">Settings</a> › <b>Demo and new features</b>.</p>
 
       <h3 id="flightboard">The flight board</h3>
       <p>A full-screen board for your flight, like a departures board: the route on a map with the plane, a large countdown, and the facts for each part of the day, such as the gate before boarding and the baggage belt after landing.</p>
-      <p><b>Where:</b> it opens by itself on a flight day when you turn your phone on its side, or half open a foldable such as iPhone Duo, Galaxy Z Fold or Pixel Fold. You can also open it any time with the expand button on the flight clock on the trip map, or from <b>Flight board</b> › <b>Preview</b> on the Demo card on Home.</p>
+      <p><b>Where:</b> it opens by itself on a flight day when you turn your phone on its side, or half open a foldable such as iPhone Duo, Galaxy Z Fold or Pixel Fold. You can also open it any time with the expand button on the flight clock on the trip map, or from <b>Flight board</b> › <b>Preview</b> in <a href="#settings">Settings</a> › <b>Demo and new features</b>.</p>
       <ol>
         <li>On the day of a flight in your trip, turn the phone on its side, or stand a foldable half open like a tent.</li>
         <li>Use <b>+</b> and <b>−</b> in the column on the left to zoom the map <span class="tag soon">1.3.5</span>, and the map button at the top of that column to switch between satellite and standard.</li>
@@ -481,12 +484,12 @@
         <li>Tap <b>Airport map</b>. The map zooms to your terminal.</li>
         <li>Tap <b>Trip map</b> to go back to the whole route.</li>
       </ol>
-      <p class="need"><b>You need:</b> StayOdds 1.3.5 or later and a flight in your trip that has landed, at an airport where StayOdds knows where the terminals are. To try it, tap <b>After landing</b> under <b>Try the new features</b> on Home.</p>
+      <p class="need"><b>You need:</b> StayOdds 1.3.5 or later and a flight in your trip that has landed, at an airport where StayOdds knows where the terminals are. To try it, tap <b>After landing</b> under <b>Try the new features</b> in <a href="#settings">Settings</a>.</p>
 
       <h3 id="arrivalboard">The arrival board: Around you</h3>
       <figure class="gshot wide"><img loading="lazy" src="/assets/app-page/shots-136/around-you-board-bangkok.jpg?v=1" width="1400" height="985" alt="Around you at Capella Bangkok, with the Taxi card, Tours and Bedside clock pills and nearby places" /><figcaption>The arrival board at Capella Bangkok</figcaption></figure>
       <p>When you're at or near a hotel on your trip, the board moves on from your flight to your hotel: its name and StayOdds % at the top, places worth seeing nearby with photos, food and drink with what's open now, and the weather and sunset. The pills at the top open the <a href="#taxicard">Taxi card</a>, <b>Tours</b>, the <a href="#bedside">Bedside clock</a> and your last <b>Flight board</b>.</p>
-      <p><b>Where:</b> turn the phone on its side, or half open a foldable, while you're near a hotel on your trip. To try it anywhere, tap <b>Taxi card</b> or <b>Bedside clock</b> under <b>Try the new features</b> on Home, which uses a demo stay at Capella Bangkok.</p>
+      <p><b>Where:</b> turn the phone on its side, or half open a foldable, while you're near a hotel on your trip. To try it anywhere, tap <b>Taxi card</b> or <b>Bedside clock</b> under <b>Try the new features</b> in <a href="#settings">Settings</a>, which uses a demo stay at Capella Bangkok.</p>
       <ol>
         <li>Tap a place card at the bottom for <a href="#directions">directions</a> to it.</li>
         <li>Tap the arrow button on the left for directions back to your hotel.</li>
@@ -611,10 +614,10 @@
           <li><b>Check-in:</b> after you land, it counts down to check-in at your hotel, with the hotel's logo and StayOdds %.</li>
           <li><b>Your stay:</b> during the stay it shows the night you're on ("Night 1 of 3") and the time to check-out.</li>
           <li>Press and hold the Dynamic Island to see more. It also shows in StandBy.</li>
-          <li>To try it now, use the demo flight on Home. To stop StayOdds starting them by itself, turn off <b>Trip countdown</b> in StayOdds <a href="#settings">Settings</a> (before 1.4.1, the Live Activity switch on the Trips tab).</li>
+          <li>To try it now, play the demo flight in <a href="#settings">Settings</a> › <b>Demo and new features</b>. To stop StayOdds starting them by itself, turn off <b>Trip countdown</b> in StayOdds <a href="#settings">Settings</a> (before 1.4.1, the Live Activity switch on the Trips tab).</li>
           <li>Apple shows a Live Activity for up to 8 hours, so StayOdds starts it close to the flight or check-in. If nothing appears, turn on <b>Live Activities</b> for StayOdds in <b>Settings › Apps › StayOdds</b>.</li>
         </ol>
-        <h4 id="flightlive">Starts by itself on the day <span class="tag soon">1.4.1</span></h4>
+        <h4 id="flightlive">Starts by itself on the day <span class="tag v">1.4.1</span></h4>
         <p>From StayOdds 1.4.1, your flight's Live Activity starts on its own on the day of the flight, even if you haven't opened the app (iOS 17.2 or newer). Between live updates, a small plane moves along the route so you can see how far along the flight is. When the flight is more than a day away, the Dynamic Island shows the days to go. Turn it off with <b>Trip countdown</b> in <a href="#settings">Settings</a>.</p>
       </div>
       <div class="and-only">
@@ -639,7 +642,7 @@
         </ol>
         <h3>Check-in countdown <span class="tag and">Android</span></h3>
         <p>Open your trip › <b>•••</b> › <b>Check-in countdown notification</b> for a live countdown to your next hotel in your notifications.</p>
-        <h3 id="flightlive-android">Flight countdown notification <span class="tag and">Android</span> <span class="tag soon">1.4.1</span></h3>
+        <h3 id="flightlive-android">Flight countdown notification <span class="tag and">Android</span> <span class="tag v">1.4.1</span></h3>
         <p>From StayOdds 1.4.1 (in Google Play testing), your next flight sits in an ongoing notification. Before the day of the flight it shows it as "in N days". Turn it off with <b>Trip countdown</b> in <a href="#settings">Settings</a>.</p>
       </div>
       <h3 id="flightwidget">Flight Board widget <span class="tag soon">1.3.5</span></h3>
