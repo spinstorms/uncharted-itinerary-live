@@ -17,8 +17,6 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 - 2026-12-15 00:00 · Claude Code (Mac) "Lapland 3": data/named-hotels-2026-12-lapland-3.json (19 themed aurora hotels) via add-named-hotels + complete-hotels; data/card-photo-overrides.json + assets/card-photos for Lapland hotels; scripts/build_collections.py christmas-in-lapland order and towns.
 
-- 2026-12-14 23:20 · Claude Code (Mac) "email banner": new outreach banner from fresh 1.4.3 captures (assets/outreach/stayodds-email-banner.jpg/.png); then press kit, guide and /app/ screenshots (assets/app-page/framed-143, stayodds-src/press, guide, app); stayscore-app promo-artwork/email-banner + store art source.
-
 - 2026-12-14 21:40 · Claude Code (Mac) "Lapland": data/named-hotels-2026-12-lapland.json (19 Lapland hotels) ready for add-named-hotels + complete-hotels; added and flushed (Oliver OK 14 Dec), complete-hotels quick running; also scripts/build_collections.py christmas-in-lapland list.
 
 - 2026-12-11 18:05 · cloud chat "insights/prices": adding every Maldives resort (data/named-hotels-2026-12-maldives.json, ~145 new) via add-named-hotels + complete-hotels; then Top 10 / Guest Favourites / country Top 10 pages (scripts/build_top100.py).
@@ -36,6 +34,7 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 
 ## Done today
+- 15 Dec 00:10 Claude Code (Mac) "email banner": stayodds.com/assets/outreach/stayodds-email-banner.jpg live (newest 1.4.3 screens), same screens on the press kit, /app/ and guide, App Store art source in stayscore-app promo-artwork/final-v143; claim released.
 - 14 Dec 22:05 Claude Code (Mac) "stayodds framed shots": every app screenshot in the guide and press kit is now in Apple's official iPhone Duo frames (assets/app-page/framed-142, full sizes in framed-142/full), with new weather, Flights, Family, Passport and trip map captures; claim released.
 - 14 Dec 21:00 Claude Code (Mac) "stayodds weather/home": guide says 1.4.1 is on the App Store (Android still Play testing), demo/AI/try-outs point to Settings; live-activity-push keeps wxTemp/wxSymbol/wxWords; claim released.
 
