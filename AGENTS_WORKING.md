@@ -15,8 +15,6 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 ## Now
 
-- 2026-12-14 19:20 · Claude Code (Mac) "stayodds-app weather/flights": simplifying the guide's "New in" sections into one list with version numbers, and refreshing guide + press kit screenshots and features (stayodds-src/guide/index.html, stayodds-src/press/, their images).
-
 - 2026-12-11 18:05 · cloud chat "insights/prices": adding every Maldives resort (data/named-hotels-2026-12-maldives.json, ~145 new) via add-named-hotels + complete-hotels; then Top 10 / Guest Favourites / country Top 10 pages (scripts/build_top100.py).
 
 - 2026-12-10 19:40 · Claude Code (Mac) "stayodds flight day": DONE Heights Melasti uses Oliver's own villa photos (assets/card-photos + assets/stay-photos/heights-melasti-bali, data/hotel-gallery.json); flight-status edge function: not_found cached 6 h not 60 days, API errors never cached, airline from the operating row (BA800 said Qatar Airways). Function to be redeployed in the Supabase dashboard.
@@ -32,6 +30,8 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 
 ## Done today
+
+- 2026-12-14 · Claude Code (Mac) "stayodds-app weather/flights": DONE guide "What's new" is one list with version badges (old New-in anchors kept); Family flights and full weather how-tos; new 1.4.1 Duo screenshots in assets/app-page/shots-141 used by the guide and press kit; press kit gets Family/weather cards and an "Every version" list.
 
 - 14 Dec 10:45 scheduled run "blogger follow-up try 2": 28 replies + 1 contact form sent from hello@ (details in PROJECT_HANDOFF.md); claim released.
 - 14 Dec Claude Code (Mac) "docs 1.4.1": guide has New in 1.4.1 (#new141) plus how-tos #flights, #passport, #weather, #settings, #flightlive, #flightlive-android (old trip-planner flights how-to now #add-flight); press kit has New in 1.4.1; /app/ has Flights, Trip weather and Wallet cards; 1.3.5/1.3.6 no longer marked "in testing" on iPhone; claim released.

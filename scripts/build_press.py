@@ -31,6 +31,10 @@ CSS = """
 .pk-fact b{display:block;font-size:26px;color:#E8501A;letter-spacing:-.5px}
 .pk-fact span{font-size:13.5px;color:#5b4a3f;font-weight:600}
 .pk-wrap h2{font-size:22px;margin:28px 0 10px}
+.pk-changes{list-style:none;padding:0;margin:0 0 18px}
+.pk-changes li{position:relative;padding:9px 0 9px 66px;border-top:1px solid #EADBCD;font-size:15px;line-height:1.5}
+.pk-changes li:first-child{border-top:0}
+.pk-changes span{position:absolute;left:0;top:10px;min-width:50px;text-align:center;font-size:12px;font-weight:800;border-radius:999px;padding:2px 7px;background:#FFF4EC;color:#E8501A}
 .pk-feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
 .pk-feat div{background:#fff;border:1px solid #EADBCD;border-radius:16px;padding:14px 16px}
 .pk-feat strong{display:block;font-size:16px;margin-bottom:4px}
@@ -64,7 +68,8 @@ FEATURES = [
     ("Trip planner with live prices", "Build a multi-stop trip with hotels, flights, seaplanes and transfers on one map and timeline, with live room prices for your dates and a score for the whole trip. Fly My Trip replays it as a 3D flyover."),
     ("Rate Scout: cheapest dates, with VIP perks", "Checks live prices for a hotel over the next six weeks or the whole season and lists the cheapest stays first. Every stay is priced twice, at the standard rate and at the WhataHotel! VIP perks rate, which can add breakfast, hotel credit or an upgrade."),
     ("Ask StayOdds (on-device AI)", "Describe a trip in a sentence, like \"quiet beach hotel for two in May\", and StayOdds picks hotels from its scores and says why each one fits. It runs on the phone with Apple Intelligence or Gemini Nano, so it's free and private."),
-    ("Live flights", "Flights draw along a realistic route with boarding-pass cards, local and home times, and a Live Activity on the Lock Screen, Dynamic Island and Apple Watch (live notification on Android). From 1.4.1 every flight also sits on one Flights screen with the weather where you land."),
+    ("Live flights", "Flights draw along a realistic route with boarding-pass cards, local and home times, and a Live Activity on the Lock Screen, Dynamic Island and Apple Watch (live notification on Android). Every flight sits on one Flights screen with the weather where you land, and a Family tab follows other people's flights."),
+    ("Weather for the whole trip", "A page for each stop like Apple Weather: the forecast hour by hour, the sea, air quality, sunshine and golden hour, or the usual weather for dates further off."),
     ("Head to head", "Put two or three hotels side by side and StayOdds says which wins and why, then share it as a picture card."),
     ("Everywhere you are", "Home Screen, Lock Screen, StandBy and CarPlay widgets, Apple Watch app and complications, Siri, iPad, Mac and foldables including iPhone Duo and Pixel Fold. 12 languages."),
     ("Price-drop alerts", "Switch on an alert under any live price and StayOdds tells you when it falls for your dates."),
@@ -88,7 +93,8 @@ NEW_141 = [
     ("Passport", "The year's flights on a globe, with the miles, the hours in the air, and the airports and countries."),
     ("A flight pass for Apple Wallet (iPhone)", "A pass laid out like a boarding pass, added from the Flights screen."),
     ("A Lock Screen card that starts by itself", "On iPhone the flight's Live Activity starts on its own on the day (iOS 17.2 or newer), and a plane moves along the route between updates. When the flight is more than a day away, the Dynamic Island shows the days to go. On Android an ongoing notification shows the flight \"in N days\". Both can be turned off in Settings."),
-    ("Trip weather", "The weather for each stop of a trip, day by day, with the chance of rain and the UV index: a 16-day forecast, then the usual weather for those dates from ten years of climate data. It opens from the weather button in the trip planner and in Flights."),
+    ("Family flights", "A Family tab on the Flights screen follows other people's flights: type a name, a flight number and a date, and the flight shows with the times, terminal and the weather where they land, on the Home Screen widget too. It stays on the phone and isn't added to any trip."),
+    ("A full weather page for every stop", "Laid out like Apple Weather, with a sky that matches the weather: the hour by hour forecast with temperature, rain and wind views, each day of the stay, and tiles for sunrise and sunset, UV, wind, sea temperature and waves, air quality and pollen, sunshine, golden hour and the moon. A Highlights card says how the forecast compares with the usual for those dates and picks the best day to be outside. Within 16 days it's the forecast; further off, the usual weather from ten years of records."),
     ("Foldables", "On Pixel Fold the travel boards use the outer screen in tent mode, so they face you, and the new screens are laid out for iPhone Duo."),
     ("Settings", "A new Settings screen behind the gear button on Home: appearance (Automatic, Light, Dark, Midnight, Sunset), language, temperature unit, currency, home time zone, the trip countdown, the privacy fold on foldables, and links to the guide, welcome tour, what's new, rating and contact."),
 ]
@@ -111,6 +117,25 @@ NEW_136 = [
     ("Reminders as proper banners", "StayOdds asks once, when your first trip gets dates. The check-in day reminder comes at 8:30."),
     ("A bedside clock for the whole night", "It dims and stays on until morning, and a soft chime tells you the wake-up alarm is set."),
     ("Rating prompt", "When you open the recap of a finished trip, the phone's own rating box may ask you to rate StayOdds."),
+]
+
+SHOTS_141 = [  # iPhone Duo captures, 14 Dec 2026
+    ("flights-globe.jpg", 1600, 1125, "Flights: every flight in your trips on a live globe"),
+    ("weather-top.jpg", 1547, 1600, "Trip weather: each stop's sky, temperature and Highlights"),
+    ("family-flight.jpg", 1600, 1125, "Family: follow someone else's flight, here Mum's to New York"),
+    ("weather-tiles.jpg", 1547, 1600, "Trip weather: sunshine, golden hour and the moon"),
+    ("passport.jpg", 1600, 1125, "Passport: the year's flight log on a globe"),
+]
+
+CHANGES = [  # one list, newest first, with the version each arrived in
+    ("1.4.1", "Flights, Family flights and Passport", "every flight in your trips on a live globe, friends' and family's flights in their own tab, and the year's flying in a flight log"),
+    ("1.4.1", "A full weather page for every stop", "hour by hour with rain and wind views, the sea, air quality and pollen, sunshine, golden hour and a Highlights card"),
+    ("1.4.1", "A Lock Screen flight card that starts by itself", "on iPhone (iOS 17.2 or newer), with a flight countdown notification on Android"),
+    ("1.4.1", "Wallet flight passes and a Settings screen", "a boarding-pass style flight pass in Apple Wallet, passes in Google Wallet on Android, and one place for appearance, language, units and currency"),
+    ("1.3.6", "Directions inside the app", "Drive, Walk and Transit to your hotel on StayOdds's own map, a taxi card that reads the address aloud, and Add to Calendar"),
+    ("1.3.5", "App Clip, stay passes and a trip recap", "a hotel's card without installing the app, Apple Wallet passes for each stay, a flight board widget and a picture of your trip to share"),
+    ("1.3.4", "Fold, fly and land", "a flight board on folding phones, a bedside clock, a taxi card in the local script, an arrival card, a packing list from the forecast, price watch on booked stays and a road trip planner"),
+    ("1.3.0", "Ask StayOdds and Rate Scout", "on-device AI that finds hotels from a sentence, and the cheapest dates for a hotel with the VIP perks rate alongside the standard one"),
 ]
 
 NEW_SHOTS = [  # iPhone Duo captures, 11 Dec 2026 (stayscore-app press-shots/2026-12-11)
@@ -164,26 +189,14 @@ def write_press(dist: Path, hotels: list[dict[str, Any]], template: str) -> list
         f'<div class="pk-facts">{"".join(f"<div class=pk-fact><b>{esc(a)}</b><span>{esc(b)}</span></div>" for a, b in facts)}</div>'
         '<h2>New in 1.4.1</h2>'
         '<div class="pk-try" style="margin-bottom:12px">StayOdds 1.4.1 is with Apple for review and comes to the App Store soon. On Android it is in Google Play testing. '
-        'It adds a <b>Flights</b> screen with every flight on a live globe, a <b>Passport</b> of the year\'s flying, <b>trip weather</b> for every stop, '
-        'a Lock Screen card that starts by itself on the day of a flight, and a new <b>Settings</b> screen.</div>'
+        'Most of it reaches phones already on StayOdds through an in-app update: a <b>Flights</b> screen with every flight on a live globe, <b>Family flights</b> for following someone else\'s flight, '
+        'a <b>Passport</b> of the year\'s flying, a <b>full weather page</b> for every stop of a trip and a new <b>Settings</b> screen.</div>'
         f'<div class="pk-feat">{"".join(f"<div><strong>{esc(t)}</strong><p>{esc(d)}</p></div>" for t, d in NEW_141)}</div>'
-        '<h2>New in 1.3.5 and 1.3.6</h2>'
-        '<div class="pk-try" style="margin-bottom:12px">StayOdds 1.3.5 and 1.3.6 are in the App Store on iPhone, and in Google Play testing on Android. '
-        '1.3.5 adds an <b>App Clip</b>, <b>stay passes in Apple Wallet</b>, a <b>trip recap</b> to share and a taxi card in the local language for every country. '
-        '1.3.6 adds <b>directions inside the app</b>, a taxi card that reads the address aloud and <b>Add to Calendar</b> for stays and flights.</div>'
-        '<h3>1.3.6</h3>'
-        f'<div class="pk-feat">{"".join(f"<div><strong>{esc(t)}</strong><p>{esc(d)}</p></div>" for t, d in NEW_136)}</div>'
-        '<h3>1.3.5</h3>'
-        f'<div class="pk-feat">{"".join(f"<div><strong>{esc(t)}</strong><p>{esc(d)}</p></div>" for t, d in NEW_135)}</div>'
-        '<h2>New in 1.3.4</h2>'
-        '<div class="pk-try" style="margin-bottom:12px">StayOdds now uses the hinge on folding phones. On a flight day, half-open a Galaxy Z Fold, Pixel Fold or iPhone Duo for a <b>flight board</b> with your hotel on it. In the air, open it wider to see where the plane will be later. '
-        'At night, stand it half open for a <b>bedside clock</b>. Half close it and prices and booking references are hidden, and open it like a book on a trip for a <b>journal</b> with one day per spread. '
-        'Plenty works on any phone too: a jet-lag plan, an arrival card (plugs, money, tipping, the emergency number), a <b>taxi card</b> in the local script, a packing list from the forecast, <b>price watch</b> on booked stays and a <b>road trip planner</b>. All of it is live now in the iPhone app, and on Android for testers in the Google Play closed test.</div>'
-        '<h2>New in 1.3</h2>'
+        "<h2>Every version</h2>"
+        f'<ul class="pk-changes">{"".join(f"<li><span>{esc(v)}</span><b>{esc(t)}:</b> {esc(d)}.</li>" for v, t, d in CHANGES)}</ul>'
         '<div class="pk-try">Luxury hotel prices move by hundreds of pounds from one week to the next, and the rate with breakfast included is sometimes cheaper than the room on its own. Finding that means checking every date on two sites. '
         '<b>Rate Scout</b> does the checking: on 9 December 2026 it found 4 nights at Four Seasons Resort Koh Samui (20 to 24 January 2027) at £7,349 on the WhataHotel! VIP perks rate with breakfast, £364 less than the standard rate of £7,713 for the same dates. '
-        '<b>Ask StayOdds</b> adds on-device AI: Apple Intelligence on iPhone 15 Pro and newer, and Gemini Nano on recent Pixel and Galaxy phones. '
-        'Rate Scout is live now in the iPhone app and on every hotel page at stayodds.com. Ask StayOdds is in the iPhone app now, and the Android app is in closed testing on Google Play. <a href="/rate-scout/">How Rate Scout works</a></div>'
+        '<b>Ask StayOdds</b> runs on the phone with Apple Intelligence on iPhone 15 Pro and newer, and Gemini Nano on recent Pixel and Galaxy phones, so it is free and private. <a href="/rate-scout/">How Rate Scout works</a></div>'
         '<h2>Try it in two minutes</h2>'
         '<div class="pk-try">Open the app and the <b>demo trip</b> (Grand Asia &amp; Maldives) is already there with its flights. '
         'Tap <b>Fly My Trip</b> on the map for the 3D flyover, open any hotel to see <b>how its score was made</b>, and use the <b>Demo</b> card on Home '
@@ -192,7 +205,9 @@ def write_press(dist: Path, hotels: list[dict[str, Any]], template: str) -> list
         f'<div class="pk-feat">{"".join(f"<div><strong>{esc(t)}</strong><p>{esc(d)}</p></div>" for t, d in ((t.replace("{n:,}", f"{n:,}"), d) for t, d in FEATURES))}</div>'
         "<h2>App Store screenshots</h2>"
         f'<div class="pk-store">{"".join(f"<img src=/assets/app-page/store/{f}?v=1 width=600 height=1304 loading=lazy alt=\"StayOdds App Store screenshot {i}\">" for i, f in enumerate(PHONE_SHOTS, 1))}</div>'
-        "<h2>New screens in 1.3.5 and 1.3.6</h2>"
+        "<h2>New screens in 1.4.1</h2>"
+        f'<div class="pk-shots">{"".join(f"<figure><a href=/assets/app-page/shots-141/full/{f} target=_blank rel=noopener><img src=/assets/app-page/shots-141/{f}?v=1 width={w} height={h} loading=lazy alt=\"{esc(c)}\"><figcaption>{esc(c)}<small>Full size</small></figcaption></a></figure>" for f, w, h, c in SHOTS_141)}</div>'
+        "<h2>Screens from 1.3.5 and 1.3.6</h2>"
         f'<div class="pk-shots">{"".join(f"<figure><a href=/assets/app-page/shots-136/full/{f} target=_blank rel=noopener><img src=/assets/app-page/shots-136/{f}?v=1 width={w} height={h} loading=lazy alt=\"{esc(c)}\"><figcaption>{esc(c)}<small>Full size</small></figcaption></a></figure>" for f, w, h, c in NEW_SHOTS)}</div>'
         "<h2>In the app</h2>"
         f'<div class="pk-shots">{"".join(f"<figure><img src=/assets/app-page/framed/{f}?v=1 loading=lazy alt=\"{esc(c)}\"><figcaption>{esc(c)}</figcaption></figure>" for f, w, c in SHOTS)}</div>'

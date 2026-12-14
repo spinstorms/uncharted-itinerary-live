@@ -8,7 +8,7 @@
   <meta name="description" content="How to use StayOdds 1.4.1: the score, hotels near you, trips, the Flights screen and Passport, trip weather, Settings, reminders, importing bookings, sharing, widgets, Live Activities, CarPlay, Siri, Apple Watch and Android." />
   <link rel="canonical" href="https://stayodds.com/guide/" />
   <meta property="og:title" content="StayOdds user guide" />
-  <meta property="og:description" content="Every StayOdds feature, step by step." />
+  <meta property="og:description" content="Every StayOdds feature, step by step, and what's new in each version." />
   <style>
     :root { --orange: #E8501A; --ink: #1F1A16; --sub: #6B6158; --sand: #FBF7F2; --card: #FFFFFF; --line: #E6D6C5; --soft: #FFF4EC; }
     @media (prefers-color-scheme: dark) {
@@ -54,7 +54,17 @@
     .tip b { color: var(--orange); }
     .need { font-size: 14px; color: var(--sub); background: var(--soft); border-radius: 12px; padding: 8px 12px; margin: 8px 0 4px; }
     .need b { color: var(--ink); }
+    ul.changes { list-style: none; padding-left: 0; }
+    ul.changes li { padding: 9px 0 9px 64px; position: relative; border-top: 1px solid var(--line); }
+    ul.changes li:first-child { border-top: 0; }
+    .ver { position: absolute; left: 0; top: 10px; min-width: 50px; text-align: center; font-size: 12px; font-weight: 800; border-radius: 999px; padding: 2px 7px; background: var(--soft); color: var(--orange); }
+    .ver.soon { background: #FDEBD3; color: #8A4B00; }
+    @media (prefers-color-scheme: dark) { .ver.soon { background: #3A2A12; color: #FFC78A; } }
     .how { font-weight: 700; font-size: 13.5px; white-space: nowrap; }
+    .gpair { display: flex; gap: 14px; margin: 8px 0 14px; clear: both; }
+    .gpair figure { flex: 1; margin: 0; text-align: center; }
+    .gpair img { width: 100%; max-width: 300px; height: auto; border-radius: 14px; }
+    .gpair figcaption { font-size: 12.5px; color: var(--sub); font-weight: 700; margin-top: 6px; }
     .gshot { float: right; margin: 4px 0 12px 20px; text-align: center; }
     .gshot img { display: block; height: auto; margin: 0 auto; }
     .gshot.phone img { width: 190px; } .gshot.wide img { width: 360px; } .gshot.tall img { width: 250px; }
@@ -94,13 +104,7 @@
       </div>
 
     <nav class="toc" aria-label="Contents">
-      <a href="#new141">New in 1.4.1: Flights, Passport, weather, Settings</a>
-      <a href="#new136">New in 1.3.6: directions, read aloud, calendar</a>
-      <a href="#new135">New in 1.3.5: App Clip, Wallet, trip recap</a>
-      <a href="#new134">New: fold, fly and land</a>
-      <a href="#travelday">New: your travel day</a>
-      <a href="#new13">New in 1.3.0</a>
-      <a href="#new">New in 1.2.0</a>
+      <a href="#whatsnew">What's new, by version</a>
       <a href="#score">1. The StayOdds score</a>
       <a href="#home">2. Home, hotels near you and Settings</a>
       <a href="#alerts">3. Nearby alerts</a>
@@ -122,123 +126,53 @@
       <a href="#rate-scout">Rate Scout and VIP perks</a>
     </nav>
 
-    <section id="new141">
-      <h2>New in 1.4.1 <span class="tag soon">Coming soon</span></h2>
-      <p>StayOdds 1.4.1 is with Apple for review now and comes to the App Store soon. On Android it's in Google Play testing. Each feature links to its own how-to section further down.</p>
-      <ul>
-        <li><b>Flights.</b> Every flight in your trips in one place, on a live <span class="ios-only">globe</span><span class="and-only">map</span>, with a countdown, the gate once it's known, the terminal and the weather where you land. Open it from the plane button in the trip planner, or from Home when a flight is coming up. <a class="how" href="#flights">How to use it</a></li>
-        <li><b>Passport.</b> Your flights for the year on a globe, with the miles, the hours in the air, the airports and the countries. <a class="how" href="#passport">How to use it</a></li>
-        <li class="ios-only"><b>A flight pass like a boarding pass.</b> Add your flight to Apple Wallet from the Flights screen. <span class="tag ios">iPhone</span> <a class="how" href="#wallet-flight">How to use it</a></li>
-        <li><span class="ios-only"><b>The Lock Screen card starts by itself.</b> On the day of a flight, your flight's Live Activity starts on its own (iOS 17.2 or newer), and a plane moves along the route between updates. When the flight is more than a day away, the Dynamic Island shows the days to go.</span><span class="and-only"><b>A flight countdown in your notifications.</b> Before the day, an ongoing notification shows your next flight "in N days".</span> You can turn it off in Settings. <a class="how" href="#flightlive">How it works</a></li>
-        <li><b>Trip weather.</b> The forecast for each stop of your trip, day by day, with the chance of rain and the UV index. Further ahead, you see the usual weather for those dates. <a class="how" href="#weather">How to use it</a></li>
-        <li><b>Foldables.</b> <span class="and-only">On Pixel Fold, the travel boards use the outer screen in tent mode, so they face you. </span>The new screens are laid out for iPhone Duo too. <span class="tag fold">Foldable</span> <a class="how" href="#flightboard">More</a></li>
-        <li><b>Settings.</b> A new Settings screen behind the gear button at the top of Home: appearance, language, temperature, currency, home time zone, the trip countdown, the privacy fold and help. The language and appearance buttons that sat at the top of Home have moved here. <a class="how" href="#settings">How to use it</a></li>
+    <section id="whatsnew">
+      <h2>What's new</h2>
+      <p>The newest first, with the version each one arrived in. StayOdds 1.4.1 is with Apple for review and in Google Play testing; most of its features reach your phone by an in-app update before that. Tap <b>How to use it</b> for the steps.</p>
+      <ul class="changes">
+        <li><span id="new141"></span><span class="ver">1.4.1</span><b>Family flights.</b> Follow a friend's or relative's flight in the new <b>Family</b> tab on the Flights screen: type their name, the flight number and the date. It shows like your own flights, on the Home Screen widget too. <a class="how" href="#family">How to use it</a></li>
+        <li><span class="ver">1.4.1</span><b>A full weather page.</b> Each stop of your trip gets a page like Apple Weather: the hour by hour forecast with temperature, rain and wind views, each day of the stay, sunrise and sunset, UV, the sea temperature and waves, air quality and pollen, sunshine, golden hour and the moon. A Highlights card picks out the best day and says how the forecast compares with normal. <a class="how" href="#weather">How to use it</a></li>
+        <li><span class="ver">1.4.1</span><b>Flights.</b> Every flight in your trips in one place, on a live <span class="ios-only">globe</span><span class="and-only">map</span>, with a countdown, the gate once it's known, the terminal and the weather where you land. <a class="how" href="#flights">How to use it</a></li>
+        <li><span class="ver">1.4.1</span><b>Passport.</b> Your flights for the year on a globe, with the miles, the hours in the air, the airports and the countries. <a class="how" href="#passport">How to use it</a></li>
+        <li><span class="ver">1.4.1</span><b>Settings.</b> Appearance, language, temperature, currency, home time zone, the trip countdown, the privacy fold and help, behind the gear button at the top of Home. <a class="how" href="#settings">How to use it</a></li>
+        <li class="ios-only"><span class="ver">1.4.1</span><b>A flight pass in Apple Wallet.</b> Add your flight from the Flights screen and it looks like a boarding pass. <a class="how" href="#wallet-flight">How to use it</a></li>
+        <li class="and-only"><span class="ver">1.4.1</span><b>Passes in Google Wallet.</b> Add a stay or a flight to Google Wallet from the trip planner or the Flights screen. <a class="how" href="#wallet">How to use it</a></li>
+        <li class="ios-only"><span class="ver">1.4.1</span><b>The Lock Screen card starts by itself.</b> On the day of a flight its Live Activity starts on its own (iOS 17.2 or newer) and the plane moves along the route with each update. <a class="how" href="#flightlive">How to use it</a></li>
+        <li class="and-only"><span class="ver">1.4.1</span><b>A flight countdown in your notifications.</b> Before the day, an ongoing notification shows your next flight "in 2 days". <a class="how" href="#flightlive-android">How to use it</a></li>
+        <li><span class="ver">1.4.1</span><b>Foldables.</b> <span class="and-only">On Pixel Fold the flight board uses the outer screen in tent mode, so it faces you. </span>The new screens are laid out for iPhone Duo too. <a class="how" href="#flightboard">How to use it</a></li>
+        <li><span id="new136"></span><span class="ver">1.3.6</span><b>Directions inside the app.</b> The route to your hotel on StayOdds's own map, with times for Drive, Walk and Transit and the steps to follow. <a class="how" href="#directions">How to use it</a></li>
+        <li><span class="ver">1.3.6</span><b>Read aloud.</b> StayOdds says the taxi address and the phrases out loud in the local language. <a class="how" href="#phrases">How to use it</a></li>
+        <li><span class="ver">1.3.6</span><b>Add to Calendar.</b> Put your stays and flights in your phone's calendar. <a class="how" href="#calendar">How to use it</a></li>
+        <li><span class="ver">1.3.6</span><b>Reminders as proper banners,</b> with the check-in day reminder at 8:30, and a bedside clock that dims and lasts the night. <a class="how" href="#banners">How to use it</a></li>
+        <li class="ios-only"><span id="new135"></span><span class="ver">1.3.5</span><b>App Clip.</b> Open any hotel's StayOdds card from a stayodds.com link, a QR code or an NFC tag without installing the app. <a class="how" href="#appclip">How to use it</a></li>
+        <li class="ios-only"><span class="ver">1.3.5</span><b>Stay passes in Apple Wallet,</b> with check-in and check-out in the hotel's own time, its photo, logo and StayOdds %. <a class="how" href="#wallet">How to use it</a></li>
+        <li><span class="ver">1.3.5</span><b>Flight board widget.</b> Your next flight on the Home Screen. <a class="how" href="#flightwidget">How to use it</a></li>
+        <li><span class="ver">1.3.5</span><b>Trip recap.</b> A picture of your trip to share: the route, your hotels, the flags, the nights and the distance flown. <a class="how" href="#recap">How to use it</a></li>
+        <li><span class="ver">1.3.5</span><b>Airport map after landing.</b> The map zooms to your terminal, with indoor floor plans where Google has them. <a class="how" href="#airportmap">How to use it</a></li>
+        <li><span id="new134"></span><span class="ver">1.3.4</span><b>Flight board on a foldable.</b> Half-open the phone or stand it up like a tent for a full-screen flight board, then your hotel and the drive there after you land. Open the phone wider to see where the plane will be later. <a class="how" href="#flightboard">How to use it</a></li>
+        <li><span class="ver">1.3.4</span><b>Taxi card and arrival card.</b> Your hotel's name and street in the local script for the driver, and plugs, money, tipping and SIM cards when you land. <a class="how" href="#taxicard">How to use it</a></li>
+        <li><span class="ver">1.3.4</span><b>Bedside clock.</b> At night, stand the phone half open for a dim clock with the sunrise and tomorrow's weather. <a class="how" href="#bedside">How to use it</a></li>
+        <li><span id="travelday"></span><span class="ver">1.3.4</span><b>The flight card follows the day,</b> with the terminal, gate, seat and live status from 24 hours before take-off, and the baggage belt after you land. <a class="how" href="#tracking">How to use it</a></li>
+        <li><span class="ver">1.3.4</span><b>Around you.</b> Sights, places to eat and drink, and tours near your hotel. <a class="how" href="#around">How to use it</a></li>
+        <li><span id="new13"></span><span class="ver">1.3.0</span><b>Ask StayOdds.</b> Describe a trip in a sentence and get matching hotels, using Apple Intelligence on iPhone or Gemini Nano on Android, on your phone and free. <a class="how" href="#ai">How to use it</a></li>
+        <li><span class="ver">1.3.0</span><b>Rate Scout with VIP perks.</b> The cheapest dates for a hotel from two live price sources, with breakfast and credit when the perks rate wins. <a class="how" href="#rate-scout">How to use it</a></li>
+        <li class="ios-only"><span class="ver">1.3.0</span><b>Live Activities and new widgets.</b> Your flight and stay in the Dynamic Island and on the Lock Screen, and widgets with real photos and brand logos. <a class="how" href="#live">How to use it</a></li>
+        <li><span class="ver">1.3.0</span><b>The map,</b> with every hotel's logo and StayOdds %, plus collections and price-drop alerts. <a class="how" href="#map">How to use it</a></li>
+        <li><span id="new"></span><span class="ver">1.2.0</span><b>Flights in your trips.</b> Type a flight number and StayOdds fills in the airports and times, with reminders before check-in and take-off. <a class="how" href="#add-flight">How to use it</a></li>
+        <li class="ios-only"><span class="ver">1.2.0</span><b>Apple Watch and more widgets.</b> Trips, stops and directions on your wrist, and widgets in StandBy and CarPlay. <a class="how" href="#watch">How to use it</a></li>
+        <li class="and-only"><span class="ver">1.2.0</span><b>Quick Settings tile.</b> The best hotel near you from your phone's quick settings. <a class="how" href="#widgets">How to use it</a></li>
       </ul>
-    </section>
-
-    <section id="new136">
-      <h2>New in 1.3.6</h2>
-      <p>These are in the App Store version of StayOdds on iPhone, and on Android in Google Play testing. Each feature links to its own how-to section further down.</p>
-      <ul>
-        <li><b>Directions inside the app.</b> The route to your hotel shows on StayOdds's own map with the hotel's logo, with times for Drive, Walk and Transit and the steps to follow. Tap <b>Start in Maps</b> when you want turn-by-turn directions. <span class="ios-only">iPhone uses Apple Maps routes.</span><span class="and-only">Android uses routes from OpenStreetMap.</span> <a class="how" href="#directions">How to use it</a></li>
-        <li><b>A brighter taxi card.</b> The card turns the screen up to full brightness and keeps it on while the driver reads it. <a class="how" href="#taxicard">How to use it</a></li>
-        <li><b>Read aloud.</b> StayOdds can say the taxi address and the phrases out loud in the local language. In Hong Kong that means Cantonese. <a class="how" href="#phrases">How to use it</a></li>
-        <li><b>Add to Calendar.</b> Put your stays and flights in your phone's calendar. <a class="how" href="#calendar">How to use it</a></li>
-        <li><b>Reminders that show up.</b> Reminders now arrive as proper banners. StayOdds asks once, when your first trip gets dates, and the check-in day reminder comes at 8:30. <a class="how" href="#banners">How to use it</a></li>
-        <li><b>The bedside clock lasts the night.</b> It dims and stays on until morning, and a soft chime tells you the wake-up alarm is set. <a class="how" href="#bedside">How to use it</a></li>
-        <li><b>A rating prompt.</b> Your phone may ask you to rate StayOdds when you open the recap of a finished trip. <a class="how" href="#rating">How to use it</a></li>
-      </ul>
-    </section>
-
-    <section id="new135">
-      <h2>New in 1.3.5</h2>
-      <p>These are in the App Store version of StayOdds on iPhone, and on Android in Google Play testing. Each feature links to its own how-to section further down.</p>
-      <ul>
-        <li class="ios-only"><b>App Clip.</b> Open any hotel's StayOdds card from a stayodds.com link, a QR code or an NFC tag, without installing the app. <span class="tag ios">iPhone</span> <a class="how" href="#appclip">How to use it</a></li>
-        <li class="ios-only"><b>Stay passes in Apple Wallet.</b> Each stay gets a pass with check-in and check-out in the hotel's own time, a photo, the hotel's logo and its StayOdds %. It comes up on your Lock Screen on check-in day and when you're near the hotel. <span class="tag ios">iPhone</span> <a class="how" href="#wallet">How to use it</a></li>
-        <li><b>Flight board widget.</b> Your next flight on the Home Screen. <span class="tag ios">iPhone</span> <span class="tag and">Android</span> <a class="how" href="#flightwidget">How to use it</a></li>
-        <li class="ios-only"><b>Apple Watch.</b> The taxi card and the bedside clock now open on the Watch, and a Taxi card complication puts the card on your watch face. <span class="tag ios">Apple Watch</span> <a class="how" href="#watchtaxi">How to use it</a></li>
-        <li><b>Airport map after landing.</b> When you land, the map zooms to your terminal. Where Google has indoor floor plans for the airport, you get those too. <a class="how" href="#airportmap">How to use it</a></li>
-        <li><b>Trip recap.</b> Make a picture of your trip to share: the route map, your hotels, the flags, the nights, the kilometres flown and your own star ratings. <a class="how" href="#recap">How to use it</a></li>
-        <li><b>A taxi card for every country.</b> The card now uses the local language wherever you are. Hotel names and streets come from OpenStreetMap as local people write them, under a hand-written "Please take me to". <a class="how" href="#taxicard">How to use it</a></li>
-        <li><b>Smaller changes.</b> All the new features are translated into the app's 11 other languages. The flight board has zoom buttons and frames the route better, and we fixed a crash when the app restarted after an update. <a class="how" href="#flightboard">How to use it</a></li>
-      </ul>
-    </section>
-
-    <section id="new134">
-      <h2>New: fold, fly and land</h2>
-      <p>These are in the app now on iPhone with no store update needed, and on Android for testers in the Google Play closed test. Most of them work on any phone. The ones marked <span class="tag fold">Foldable</span> need a phone that folds, such as iPhone Duo, Galaxy Z Fold or Pixel Fold. To try them, tap <b>Try the new features</b> on Home.</p>
-      <h3>Flight day</h3>
-      <ul>
-        <li><b>Flight board on a foldable.</b> Half-open the phone or stand it up like a tent for a flight board in the style of Flighty, with your hotel added. The map stays framed on your plane. After you land it zooms out to show the airport and your hotel, and the row shows the hotel's logo and StayOdds %, then the drive time from the airport. Your baggage belt is highlighted. <span class="tag fold">Foldable</span></li>
-        <li><b>Hinge time dial.</b> In the air, open the phone wider to see where the plane will be later, for example "In 2h 10m, near Tehran". The <b>−</b> and <b>+</b> buttons move the time too, and <b>Now</b> takes you back. <span class="tag fold">Foldable</span></li>
-        <li><b>Jet-lag plan.</b> One line of advice worked out from the time zones, for the plane and for your first day.</li>
-        <li><b>Arrival card.</b> After you land, a card covers plugs, money, tipping, the emergency number and SIM cards. It has partner links for an eSIM (Holafly with the code TRIPREADY, Airalo or Saily), airport transfers (Kiwitaxi or Klook), travel money (Wise or Currensea) and a travel adapter.</li>
-        <li><b>Taxi card.</b> Show it to the driver: it has your hotel's name and street in the local script, Thai for example.</li>
-      </ul>
-      <h3>At your hotel</h3>
-      <ul>
-        <li><b>Bedside clock.</b> At night at the hotel, stand the phone half open and it becomes a dim amber clock with the sunrise time and tomorrow's weather. <span class="tag fold">Foldable</span></li>
-        <li><b>Around you.</b> Sights with photos, places to eat and drink with <b>Open now</b>, the weather and sunset, and tours and tickets from GetYourGuide, Klook and Viator.</li>
-        <li><b>Privacy fold.</b> Half close the phone and prices and booking references are hidden. <span class="tag fold">Foldable</span></li>
-      </ul>
-      <h3>Planning</h3>
-      <ul>
-        <li><b>Packing list.</b> In the week before a trip, Home shows a packing list based on the forecast where you're going. Tick things off as you pack.</li>
-        <li><b>Price watch on booked stays.</b> StayOdds tells you when the hotel you've booked is cheaper than what you paid.</li>
-        <li><b>Road trip planner.</b> In Explore, choose where you start and finish and how many hours you want to drive each day. StayOdds picks the three best hotels for each night.</li>
-      </ul>
-      <h3>Foldables</h3>
-      <ul>
-        <li><b>Trip journal in book mode.</b> On a trip, open the phone like a book. Each spread is one day, with the plan on the left and the map on the right. <span class="tag fold">Foldable</span></li>
-        <li>The flight board, hinge time dial, bedside clock and privacy fold above all use the hinge too.</li>
-      </ul>
-      <h3>Coming in the next app update <span class="tag soon">Soon</span></h3>
-      <ul>
-        <li>Phrases and translation on your phone, with Apple Translation on iPhone and Google's on-device translation on Android.</li>
-        <li class="ios-only">Wake-up alarms from the bedside clock (AlarmKit, iOS 26). <span class="tag ios">iPhone</span></li>
-        <li>Look Around or Street View of the hotel entrance.</li>
-        <li>Home Screen quick actions.</li>
-        <li>Scan a printed booking confirmation.</li>
-        <li class="ios-only">A Travel Focus filter. <span class="tag ios">iPhone</span></li>
-        <li class="ios-only">Visual Intelligence on iOS 26: point the camera at a hotel to see its StayOdds. <span class="tag ios">iPhone</span></li>
-      </ul>
-    </section>
-
-    <section id="travelday">
-      <h2>New: your travel day</h2>
-      <p>These came out of a real flight (BA800 London to Reykjavik) and reach the app by itself, with no update from the store needed.</p>
-      <ul>
-        <li><b>The flight card follows the day.</b> From 24 hours before take-off, the flight card on Home counts down to departure and shows your terminal, gate, seat and live status (on time, late or cancelled). If the flight is delayed, the new time shows with the old one crossed out. In the air it counts down to landing, and after you land it shows the arrival terminal and the baggage belt.</li>
-        <li><b>More live checks.</b> StayOdds checks the flight up to six times: from 8 hours before, nearer departure, in the last hour (when the gate is usually out), after take-off, halfway through the flight and around landing (for the belt).</li>
-        <li class="ios-only"><b>The Lock Screen card starts by itself.</b> From StayOdds 1.4.1, the Live Activity starts on its own on the day of the flight, without opening the app (iOS 17.2 or newer). On older versions, open StayOdds in the 12 hours before a flight and it appears. <a href="#flightlive">More</a></li>
-        <li><b>Share your flight.</b> Tap <b>Share</b> on the flight card (on Home or in the trip planner). Pick <b>Trip</b>, <b>Flight</b> (your route on a map with the times, terminal and gate) or <b>Hotel</b> (where you're staying, with its score), in story, square or wide. You can also send it as a message with a link to follow the flight.</li>
-        <li><b>The flight board.</b> On a flight day, half-open a foldable or turn your phone on its side and StayOdds shows a full-screen flight board: the route on a map with the plane, a big countdown and the facts that matter for each part of the day. After landing it shows the belt, then your hotel with directions. Tap the expand button on the flight clock to open it any time, or try it from <b>Flight board · Preview</b> on the Demo card.</li>
-        <li><b>Around you.</b> When you're near a hotel on your trip, the <a href="#around">Map tab</a> shows places worth seeing close by, with photos from Wikipedia. Tap one for directions. They show on the flight board after you land too. This needs your location, so it's in the app only.</li>
-        <li><b>What I paid.</b> In the trip planner, tap <b>+ What I paid</b> under a stop's price and enter the total for the stay. StayOdds compares it with today's live price for the same dates, so you can see if the price has dropped since you booked. What you paid stays on your phone.</li>
-      </ul>
-    </section>
-
-    <section id="new13">
-      <h2>New in 1.3.0</h2>
-      <figure class="gshot phone ios-only"><img loading="lazy" src="/assets/app-page/framed/iphone-live-activity.webp?v=1" width="520" height="1078" alt="Your flight live: landing time, the time at home and a countdown" /><figcaption>Your flight live: landing time, the time at home and a countdown</figcaption></figure>
-      <ul>
-        <li class="ios-only"><b>Your trip in the Dynamic Island and on the Lock Screen.</b> A Live Activity follows your flight (landing time, the time at home and a live countdown), then counts down to check-in and shows your stay night by night. <a href="#live">How it works</a></li>
-        <li class="ios-only"><b>New widgets with real photos and brand logos:</b> Trip Countdown, Hotel Score (tap ‹ › to step through your hotels), Next Flight, Near Me, Head-to-Head and Drive There. They work in StandBy and CarPlay too. <a href="#widgets">More</a></li>
-        <li class="ios-only"><b>"Start my trip"</b> for Siri, Spotlight and the Action button. <a href="#siri">More</a></li>
-        <li class="ios-only"><b>Watch face complications:</b> trip countdown, hotel score, next leg and best near you. <a href="#watch">More</a></li>
-        <li><b>The map:</b> every hotel shows its logo and StayOdds %, the map follows Light and Dark mode, and a compass appears when you turn it.</li>
-        <li><b>Collections</b> (overwater villas, safaris, ski, ryokans, castles and more) and <b>price-drop alerts</b> for hotels you're watching.</li>
-        <li><b>Airline and aircraft logos</b> on your flights, widgets, Watch and CarPlay.</li>
-        <li><b>Ask StayOdds</b> with Apple Intelligence on iPhone and Gemini on Android: describe a trip in a sentence and get matching hotels. <a href="#ai">More</a></li>
-        <li><b>Rate Scout with VIP perks:</b> the cheapest dates for a hotel from two live price sources, with breakfast and credit when the perks rate wins. <a href="#rate-scout">More</a></li>
-        <li><b>A demo trip and flight</b> so you can see everything before you plan your own, easy to hide and bring back.</li>
-        <li><b>Easier to use for everyone:</b> every button is labelled for VoiceOver and TalkBack, text follows your phone's text size, and no text is smaller than 11 points. <a href="#access">More</a></li>
+      <h3>Coming soon</h3>
+      <ul class="changes">
+        <li class="ios-only"><span class="ver soon">Soon</span>Wake-up alarms from the bedside clock (iOS 26).</li>
+        <li><span class="ver soon">Soon</span>Look Around or Street View of the hotel entrance.</li>
+        <li><span class="ver soon">Soon</span>Scan a printed booking confirmation.</li>
+        <li class="ios-only"><span class="ver soon">Soon</span>Visual Intelligence: point the camera at a hotel to see its StayOdds (iOS 26).</li>
       </ul>
     </section>
 
     <section id="ai">
-      <h2>Ask StayOdds: Apple Intelligence and Gemini <span class="tag">New in 1.3</span></h2>
+      <h2>Ask StayOdds: Apple Intelligence and Gemini</h2>
       <p>Type a sentence in the Home or Explore search, like "quiet beach hotel for two in May", and tap <b>Ask</b> (the search icon turns into orange sparkles when it's ready). StayOdds finds matching hotels from its scores and says in a line why each one fits. On a hotel page, <b>Ask about this hotel</b> answers questions such as "is it right for a honeymoon?" from that hotel's StayOdds data. It also sums up Rate Scout and reads booking emails the normal reader can't.</p>
       <ul>
         <li class="ios-only"><b>iPhone:</b> Apple Intelligence on iPhone 15 Pro or newer with iOS 26, turned on in Settings › Apple Intelligence &amp; Siri. You can also say "Ask StayOdds" to Siri. <span class="tag ios">iPhone</span></li>
@@ -249,7 +183,7 @@
     </section>
 
     <section id="rate-scout">
-      <h2>Rate Scout and VIP perks <span class="tag">New in 1.3</span></h2>
+      <h2>Rate Scout and VIP perks</h2>
       <p>On a hotel page, scroll to <b>Rate Scout</b>, pick 3, 4, 5 or 7 nights, choose <b>Next 6 weeks</b> or <b>Best value this season</b> (it marks the best months to visit), and tap <b>Find cheapest dates</b>. For every stay it checks two live prices, the standard rate and the WhataHotel! VIP perks rate, and lists the stays cheapest first. Home also shows a Rate Scout card for a hotel on your trip, or the last hotel you opened, checked once a day.</p>
       <ul>
         <li><b>The ribbon means VIP perks.</b> The box shows what's included (for example breakfast, hotel credit or an upgrade when one is free) and the real difference against the standard rate. <b>Book with VIP perks</b> opens that rate on WhataHotel! with your dates filled in.</li>
@@ -258,20 +192,6 @@
         <li><b>On the website too.</b> Every hotel page on stayodds.com has Rate Scout under the prices. It works the same way, without the AI summary.</li>
       </ul>
       <p><a href="/rate-scout/">More about Rate Scout</a></p>
-    </section>
-
-    <section id="new">
-      <h2>New in 1.2.0</h2>
-      <ul>
-        <li><b>Flights, done properly.</b> Type a flight number and StayOdds fills in the usual airports and times. Flights curve along a realistic route on the trip map, and a boarding-pass card shows local times, when you land in home time and the time difference. <a href="#add-flight">More</a> · <a href="#tracking">How flight tracking works</a></li>
-        <li><b>On the day of a flight:</b> gate, terminal and delays appear in green from 8 hours before take-off.</li>
-        <li><b>Reminders:</b> 3 days and 48 hours before each hotel check-in, when online check-in should be open (24 hours before a flight) and 4 hours before take-off. <a href="#reminders">More</a></li>
-        <li><b>Trip widget:</b> flip between all your trips with ‹ ›, and see when you land in home time.</li>
-        <li class="ios-only"><b>iPhone:</b> new small and Lock Screen widgets, every widget in StandBy and CarPlay, a Drive to your hotel widget, widgets that look right on Tinted and Clear Home Screens, and dark and tinted app icons. <span class="tag ios">iPhone</span></li>
-        <li class="ios-only"><b>Share to StayOdds</b> from Safari, Maps or Instagram to look up that hotel. <span class="tag ios">iPhone</span></li>
-        <li class="ios-only"><b>Apple Watch:</b> tap into trips, stops and hotels, get directions from your wrist, see hotels near you, and add StayOdds to your watch face. <a href="#watch">More</a> <span class="tag ios">Apple Watch</span></li>
-        <li class="and-only"><b>Android:</b> a Quick Settings tile for the best hotel near you, and real previews in the widget picker. <span class="tag and">Android</span></li>
-      </ul>
     </section>
 
     <section id="score">
@@ -395,7 +315,8 @@
         <li>Add the <b>From</b> and <b>To</b> airport codes to a flight (for example LHR and KEF), or import the booking, and the trip map draws the flight from airport to airport, then on to your hotel.</li>
       </ol>
       <h3 id="flights">The Flights screen <span class="tag soon">1.4.1</span></h3>
-      <p>Every flight in all your trips, in one place. The flight you're looking at sits on a live <span class="ios-only">globe</span><span class="and-only">map</span>, with a countdown to take-off, the gate once it's known, the terminal, and the weather where you land.</p>
+      <figure class="gshot wide"><a href="/assets/app-page/shots-141/full/flights-globe.jpg"><img loading="lazy" src="/assets/app-page/shots-141/flights-globe.jpg?v=1" width="1600" height="1125" alt="Flights on an open iPhone Duo: the list, the route on the globe and the flight card" /></a><figcaption>Flights on an open iPhone Duo: the list, the route on the globe and the flight card</figcaption></figure>
+      <p>Every flight in all your trips, in one place, with tabs for <b>Flights</b>, <a href="#family">Family</a> and <a href="#passport">Passport</a>. The flight you're looking at sits on a live <span class="ios-only">globe</span><span class="and-only">map</span>, with a countdown to take-off, the gate once it's known, the terminal, and the weather where you land.</p>
       <p><b>Where:</b> the plane button in the trip planner, or the flight on Home when one is coming up. The Flights screen and the trip planner open each other: on Flights, the trip button beside the map takes you to that flight's trip.</p>
       <ol>
         <li>Add a flight to a trip (see <a href="#add-flight">Adding a flight</a> below), or import the booking.</li>
@@ -405,6 +326,7 @@
       </ol>
       <p class="need"><b>You need:</b> StayOdds 1.4.1 (coming soon to the App Store, and in Google Play testing on Android) and a flight with a number, a date and both airports in one of your trips.</p>
       <h3 id="passport">Passport <span class="tag soon">1.4.1</span></h3>
+      <figure class="gshot wide"><a href="/assets/app-page/shots-141/full/passport.jpg"><img loading="lazy" src="/assets/app-page/shots-141/passport.jpg?v=1" width="1600" height="1125" alt="Passport: the year's flight log, with the longest flight" /></a><figcaption>Passport: the year's flight log, with the longest flight</figcaption></figure>
       <p>Your year of flying on a globe: every route you've flown this year, with the miles, the hours in the air, and how many airports and countries.</p>
       <p><b>Where:</b> the <b>Passport</b> tab at the top of the Flights screen.</p>
       <ol>
@@ -412,15 +334,33 @@
         <li>Tap <b>Passport</b> at the top. Tap <b>Flights</b> to go back to the list.</li>
       </ol>
       <p class="need"><b>You need:</b> StayOdds 1.4.1 and flights in your trips. Passport counts the flights in your trips.</p>
-      <h3 id="weather">Trip weather <span class="tag soon">1.4.1</span></h3>
-      <p>The weather for each stop of your trip, day by day, with the chance of rain and the UV index. For the next 16 days it's the forecast. Further ahead, StayOdds shows the typical weather for those dates, worked out from ten years of climate records.</p>
-      <p><b>Where:</b> the weather button in the trip planner, and the weather button on the Flights screen.</p>
+      <h3 id="family">Family flights <span class="tag soon">1.4.1</span></h3>
+      <figure class="gshot wide"><a href="/assets/app-page/shots-141/full/family-flight.jpg"><img loading="lazy" src="/assets/app-page/shots-141/family-flight.jpg?v=1" width="1600" height="1125" alt="Family: Mum's flight to New York, with her name on the card" /></a><figcaption>Family: Mum's flight to New York, with her name on the card</figcaption></figure>
+      <p>Follow the flights of friends and family who aren't on your trip: when Mum flies to New York, you see the times, the terminal and the weather where she lands.</p>
+      <p><b>Where:</b> the <b>Family</b> tab at the top of the Flights screen.</p>
       <ol>
-        <li>Open a trip with dates and tap the weather button.</li>
-        <li>Each stop shows its days one by one, with the chance of rain and the UV index.</li>
+        <li>Open the Flights screen and tap <b>Family</b>.</li>
+        <li>Tap <b>Follow someone's flight</b>. Type who it is, the flight number (for example BA117) and the date, then tap <b>Follow this flight</b>. StayOdds looks up the airports and times. If it can't find the time, it asks when the flight leaves.</li>
+        <li>The flight shows with the person's name, the same as your own flights. Your next one, yours or theirs, also shows on the flight board widget.</li>
+        <li>To stop, open the flight and tap <b>Stop following this flight</b>.</li>
+      </ol>
+      <p class="need"><b>Good to know:</b> family flights stay on your phone and aren't added to any trip, so they have no seat, booking code or Wallet pass.</p>
+      <h3 id="weather">Trip weather <span class="tag soon">1.4.1</span></h3>
+      <div class="gpair">
+        <figure><a href="/assets/app-page/shots-141/full/weather-top.jpg"><img loading="lazy" src="/assets/app-page/shots-141/weather-top.jpg?v=1" width="1547" height="1600" alt="Each stop's sky, temperature and Highlights" /></a><figcaption>Each stop's sky, temperature and Highlights</figcaption></figure>
+        <figure><a href="/assets/app-page/shots-141/full/weather-tiles.jpg"><img loading="lazy" src="/assets/app-page/shots-141/weather-tiles.jpg?v=1" width="1547" height="1600" alt="Tiles for sunshine, golden hour and the moon" /></a><figcaption>Tiles for sunshine, golden hour and the moon</figcaption></figure>
+      </div>
+      <p>A full weather page for each stop of your trip, laid out like Apple Weather, with a sky that matches the weather there. For the next 16 days it's the forecast. Further ahead, StayOdds shows the usual weather for those dates, worked out from ten years of records.</p>
+      <p><b>Where:</b> the weather button in the trip planner, the weather card under your trip, and the weather button on the Flights screen.</p>
+      <ol>
+        <li>Open a trip with dates and tap the weather button. <span class="ios-only">On a phone, swipe sideways between stops; on iPad or an open iPhone Duo the stops are listed on the left.</span><span class="and-only">On a phone, swipe sideways between stops; on a tablet or an open foldable the stops are listed on the left.</span></li>
+        <li><b>At a glance</b> sums up the stay in a line. On phones with Apple Intelligence or Gemini Nano, the phone's own AI writes it, and it's labelled as AI.</li>
+        <li><b>Highlights</b> picks out what matters: how the forecast compares with the usual for those dates, the best day to be outside, the sea, and air quality or pollen when they're worth a mention. During the stay it says whether rain is coming in the next two hours.</li>
+        <li><b>Hourly forecast</b> has three views: <b>Temperature</b>, <b>Rain</b> (the chance and the millimetres each hour) and <b>Wind</b> (the speed and which way it blows). Sunrise and sunset sit between the hours.</li>
+        <li>Below are your days, then tiles for sunrise and sunset, UV, wind, feels like, rain, humidity, visibility, the sea temperature and waves (by the sea), air quality and pollen (for the next five days), sunshine, golden hour for photos, and the moon.</li>
         <li>Temperatures follow your choice in <a href="#settings">Settings</a> (Celsius, Fahrenheit, or Automatic to follow your phone).</li>
       </ol>
-      <p class="need"><b>You need:</b> StayOdds 1.4.1 and a trip with dates. Stays that have finished show no forecast.</p>
+      <p class="need"><b>You need:</b> a trip with dates. Stays that have finished show no forecast. Weather data comes from Open-Meteo.</p>
       <h3 id="add-flight">Adding a flight</h3>
       <ol>
         <li>In <b>+ Add transport</b>, choose Flight and type the flight number, for example <kbd>BA 803</kbd>. StayOdds suggests the usual route and times. Tap <b>Use</b> to fill them in. It never changes airports you've already typed.</li>
