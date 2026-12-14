@@ -15,6 +15,8 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 ## Now
 
+- 2026-12-14 23:20 · Claude Code (Mac) "email banner": new outreach banner from fresh 1.4.3 captures (assets/outreach/stayodds-email-banner.jpg/.png); then press kit, guide and /app/ screenshots (assets/app-page/framed-143, stayodds-src/press, guide, app); stayscore-app promo-artwork/email-banner + store art source.
+
 - 2026-12-14 21:40 · Claude Code (Mac) "Lapland": data/named-hotels-2026-12-lapland.json (19 Lapland hotels) ready for add-named-hotels + complete-hotels; added and flushed (Oliver OK 14 Dec), complete-hotels quick running; also scripts/build_collections.py christmas-in-lapland list.
 
 - 2026-12-11 18:05 · cloud chat "insights/prices": adding every Maldives resort (data/named-hotels-2026-12-maldives.json, ~145 new) via add-named-hotels + complete-hotels; then Top 10 / Guest Favourites / country Top 10 pages (scripts/build_top100.py).
