@@ -1,0 +1,77 @@
+{
+  "source": "Oliver 14 Dec 2026: second batch for Lapland and the Arctic (after data/named-hotels-2026-12-lapland.json), from the same Lapland guides.",
+  "hotels": [
+    {
+      "name": "Wilderness Hotel Nellim",
+      "brand": "",
+      "city": "Inari",
+      "country": "Finland"
+    },
+    {
+      "name": "Lapland Hotels Sky Ounasvaara",
+      "brand": "",
+      "city": "Rovaniemi",
+      "country": "Finland"
+    },
+    {
+      "name": "Arctic Fox Igloos",
+      "brand": "",
+      "city": "Ranua",
+      "country": "Finland"
+    },
+    {
+      "name": "Harriniva Hotel",
+      "brand": "",
+      "city": "Muonio",
+      "country": "Finland"
+    },
+    {
+      "name": "Torassieppi Reindeer Farm",
+      "brand": "",
+      "city": "Muonio",
+      "country": "Finland"
+    },
+    {
+      "name": "Hotel Pallas",
+      "brand": "",
+      "city": "Pallastunturi",
+      "country": "Finland"
+    },
+    {
+      "name": "Loggers Lodge",
+      "brand": "",
+      "city": "Harads",
+      "country": "Sweden"
+    },
+    {
+      "name": "Lapland Guesthouse",
+      "brand": "",
+      "city": "Kangos",
+      "country": "Sweden"
+    },
+    {
+      "name": "Lyngen Lodge",
+      "brand": "",
+      "city": "Lyngen",
+      "country": "Norway"
+    },
+    {
+      "name": "Malangen Resort",
+      "brand": "",
+      "city": "Malangen",
+      "country": "Norway"
+    },
+    {
+      "name": "Sorrisniva Igloo Hotel",
+      "brand": "",
+      "city": "Alta",
+      "country": "Norway"
+    },
+    {
+      "name": "Kirkenes Snowhotel",
+      "brand": "",
+      "city": "Kirkenes",
+      "country": "Norway"
+    }
+  ]
+}
