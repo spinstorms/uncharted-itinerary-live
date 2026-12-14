@@ -14,7 +14,6 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 6. Lines older than 12 hours with no commit from that session can be treated as finished.
 
 ## Now
-- 2026-12-14 21:30 · Claude Code (Mac) "stayodds framed shots": every app screenshot in the guide and press kit goes into Apple's official device frames (new assets/app-page/framed-142/); files: stayodds-src/guide/index.html, scripts/build_press.py.
 
 - 2026-12-11 18:05 · cloud chat "insights/prices": adding every Maldives resort (data/named-hotels-2026-12-maldives.json, ~145 new) via add-named-hotels + complete-hotels; then Top 10 / Guest Favourites / country Top 10 pages (scripts/build_top100.py).
 
@@ -31,6 +30,7 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 
 ## Done today
+- 14 Dec 22:05 Claude Code (Mac) "stayodds framed shots": every app screenshot in the guide and press kit is now in Apple's official iPhone Duo frames (assets/app-page/framed-142, full sizes in framed-142/full), with new weather, Flights, Family, Passport and trip map captures; claim released.
 - 14 Dec 21:00 Claude Code (Mac) "stayodds weather/home": guide says 1.4.1 is on the App Store (Android still Play testing), demo/AI/try-outs point to Settings; live-activity-push keeps wxTemp/wxSymbol/wxWords; claim released.
 
 - 2026-12-14 · Claude Code (Mac) "stayodds-app weather/flights": DONE guide "What's new" is one list with version badges (old New-in anchors kept); Family flights and full weather how-tos; new 1.4.1 Duo screenshots in assets/app-page/shots-141 used by the guide and press kit; press kit gets Family/weather cards and an "Every version" list.
