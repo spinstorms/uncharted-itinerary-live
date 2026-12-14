@@ -126,6 +126,10 @@ AURORA_PLACES = re.compile(r"lofoten|nusfjord|troms[oø]|abisko|kiruna|lapland|r
 LAPLAND_PLACES = re.compile(r"lapland|lappi|rovaniemi|saariselk|inari|ivalo|nellim|levi\b|kittil|k[oö]ng[aä]s|muonio|ranua|pallas|"
                             r"sodankyl|harads|kiruna|jukkasj|abisko|kangos|kalix|gunnarsbyn|lule[aå]|alta\b|kirkenes|lyngen|olderdalen|utsjoki|luosto|riksgr|ul[oø]ya|"
                             r"malangen|balsfjord|troms[oø]|finnmark", re.I)
+# stays built for the Arctic winter: glass igloos, aurora cabins, ice and snow hotels, treehouses, wilderness lodges
+LAPLAND_THEMED = re.compile(r"igloo|iglut|glass|aurora|northern light|ice ?hotel|snow ?hotel|tree ?house|treehotel|arctic bath|"
+                            r"wilderness|skyland|skyra|star arctic|apukka|octola|torassieppi|beana|mobile cabins|lyngen|niehku|"
+                            r"abisko|arctic panorama|ripan|m[aá]tt[aá]r|sky ounasvaara|husky|natur lodge|j[aá]vri|kakslauttanen", re.I)
 XMAS_MARKETS = re.compile(r"vienna|wien|prague|praha|strasbourg|colmar|munich|münchen|nuremberg|nürnberg|salzburg|"
                           r"copenhagen|zurich|zürich|budapest|tallinn|cologne|köln|dresden|brussels|bruges|innsbruck|basel|"
                           r"krak[oó]w|edinburgh|riga|stockholm|berlin|hamburg|frankfurt", re.I)
@@ -141,7 +145,10 @@ WINTER_SUN = {"Maldives", "Seychelles", "Mauritius", "Thailand", "United Arab Em
 COLLECTIONS += [
     # Oliver 14 Dec 2026: "a Christmas Lapland list": Finnish, Swedish and Norwegian Lapland (above 65.5° N), the same
     # rule the app's search uses for "Lapland" (stayscore-app lib/placeAreas.ts)
+    # Oliver 15 Dec 2026: the list looked "boring", so the glass igloos, aurora cabins, ice and tree hotels and wilderness
+    # lodges come first (best score first among them), then the ordinary hotels
     {"slug": "christmas-in-lapland", "title": "Best hotels for Christmas in Lapland", "short": "Christmas in Lapland", "winter": True,
+     "first": LAPLAND_THEMED,
      "sub": "Snow, reindeer and the northern lights: Finnish, Swedish and Norwegian Lapland for Christmas and New Year.",
      "test": lambda h, t: (h.get("country") in ("Finland", "Sweden", "Norway") and _lat(h) is None
                            and bool(LAPLAND_PLACES.search(f"{h.get('location') or ''} {h.get('name') or ''}")))
@@ -233,7 +240,7 @@ def select(hotels: list[dict[str, Any]], score: Callable[[dict[str, Any]], int |
     out: dict[str, list[dict[str, Any]]] = {}
     for c in COLLECTIONS:
         rows = [h for h in live if c["test"](h, _text(h)) and score(h) is not None]
-        rows.sort(key=lambda h: (-(score(h) or 0), h["name"].lower()))
+        rows.sort(key=lambda h: (not (c.get("first") and c["first"].search(h["name"])), -(score(h) or 0), h["name"].lower()))
         if c.get("cap"):
             rows = rows[: c["cap"]]
         if len(rows) >= MIN_IN_COLLECTION:
