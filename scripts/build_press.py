@@ -83,9 +83,14 @@ SHOTS = [  # Oliver's light-mode captures (5 Dec 2026) in Apple's official devic
     ("ipad-trip-globe.webp", 800, "iPad: plan the whole trip, flights included"),
     ("duo-guest-ratings.webp", 760, "iPhone Duo: every review site, side by side"),
     ("duo-head-to-head.webp", 1100, "iPhone Duo: head to head, with the gap in points"),
-    ("iphone-live-activity.webp", 520, "iPhone: your flight live, with the landing time and the time at home"),
     ("iphone-widgets.webp", 520, "iPhone: Home Screen widgets with real hotel photos"),
-    ("watch-best-near-you.webp", 360, "Apple Watch: the best hotel near you on your watch face"),
+]
+
+SHOTS_143 = [  # iPhone 17 Pro and Apple Watch Ultra 4 captures, 14 Dec 2026, current code (1.4.3), Apple's official frames (assets/app-page/framed-143)
+    ("home-flight-delayed.webp", 600, 1226, "full/", "Home on flight day: the flight card shows the new time, with the old one crossed out"),
+    ("hotel-amangiri-score.webp", 600, 1226, "full/", "A hotel's score with the gap between guests and critics, and the brand logo"),
+    ("live-activity-tg917.webp", 900, 385, "", "The flight on the Lock Screen: time to landing, the weather in Bangkok and the time at home"),
+    ("watch-travel-tg917.webp", 420, 636, "", "Apple Watch: the new Travel page with the next flight"),
 ]
 
 NEW_141 = [
@@ -182,14 +187,14 @@ def write_press(dist: Path, hotels: list[dict[str, Any]], template: str) -> list
         '<main><div class="al-wrap pk-wrap"><div class="al-eyebrow">Press kit</div>'
         "<h1>StayOdds: Your Travel Sidekick</h1>"
         f'<p class="al-sub">Picking a luxury hotel shouldn\'t be a gamble. StayOdds gives every hotel one honest score, then helps you plan the whole trip around it. Free on iPhone, iPad, Mac and Apple Watch. The Android app is in closed testing on Google Play, and everything also works at stayodds.com.</p>'
-        f'<div class="pk-hero"><img src="/assets/app-page/store/header.webp?v=1" width="1920" height="823" alt="StayOdds: Your Travel Sidekick. Luxury hotels, scored honestly, on iPad, iPhone and Apple Watch"></div>'
+        f'<div class="pk-hero"><img src="/assets/outreach/stayodds-email-banner.jpg?v=1" width="1200" height="750" alt="StayOdds on iPhone and Apple Watch: a delayed flight on Home, the flight on the Lock Screen, the score for Amangiri and the Watch Travel page"></div>'
         '<div class="pk-dl" style="margin:0 0 22px">'
         f'<a class="solid" href="{APP_STORE}" target="_blank" rel="noopener">Download on the App Store</a>'
         f'<a href="mailto:{EMAIL}?subject=StayOdds%20press">Email us</a>'
         f'<a href="{YOUTUBE}" target="_blank" rel="noopener">Our YouTube channel</a></div>'
         f'<div class="pk-facts">{"".join(f"<div class=pk-fact><b>{esc(a)}</b><span>{esc(b)}</span></div>" for a, b in facts)}</div>'
         '<h2>New in 1.4.1</h2>'
-        '<div class="pk-try" style="margin-bottom:12px">StayOdds 1.4.1 is with Apple for review and comes to the App Store soon. On Android it is in Google Play testing. '
+        '<div class="pk-try" style="margin-bottom:12px">StayOdds 1.4.1 is on the App Store. On Android it is in Google Play testing. '
         'Most of it reaches phones already on StayOdds through an in-app update: a <b>Flights</b> screen with every flight on a live globe, <b>Family flights</b> for following someone else\'s flight, '
         'a <b>Passport</b> of the year\'s flying, a <b>full weather page</b> for every stop of a trip and a new <b>Settings</b> screen.</div>'
         f'<div class="pk-feat">{"".join(f"<div><strong>{esc(t)}</strong><p>{esc(d)}</p></div>" for t, d in NEW_141)}</div>'
@@ -200,12 +205,14 @@ def write_press(dist: Path, hotels: list[dict[str, Any]], template: str) -> list
         '<b>Ask StayOdds</b> runs on the phone with Apple Intelligence on iPhone 15 Pro and newer, and Gemini Nano on recent Pixel and Galaxy phones, so it is free and private. <a href="/rate-scout/">How Rate Scout works</a></div>'
         '<h2>Try it in two minutes</h2>'
         '<div class="pk-try">Open the app and the <b>demo trip</b> (Grand Asia &amp; Maldives) is already there with its flights. '
-        'Tap <b>Fly My Trip</b> on the map for the 3D flyover, open any hotel to see <b>how its score was made</b>, and use the <b>Demo</b> card on Home '
+        'Tap the plane on the map for every flight on a globe, open any hotel to see <b>how its score was made</b>, and use the <b>Demo</b> card on Home '
         'to play the <b>demo flight</b> on your Lock Screen and Dynamic Island. Hide the demo there any time, or bring it back.</div>'
         "<h2>What it does</h2>"
         f'<div class="pk-feat">{"".join(f"<div><strong>{esc(t)}</strong><p>{esc(d)}</p></div>" for t, d in ((t.replace("{n:,}", f"{n:,}"), d) for t, d in FEATURES))}</div>'
         "<h2>App Store screenshots</h2>"
         f'<div class="pk-store">{"".join(f"<img src=/assets/app-page/store/{f}?v=1 width=600 height=1304 loading=lazy alt=\"StayOdds App Store screenshot {i}\">" for i, f in enumerate(PHONE_SHOTS, 1))}</div>'
+        "<h2>Newest screens</h2>"
+        f'<div class="pk-shots">{"".join(f"<figure><a href=/assets/app-page/framed-143/{full}{f} target=_blank rel=noopener><img src=/assets/app-page/framed-143/{f}?v=1 width={w} height={h} loading=lazy alt=\"{esc(c)}\"><figcaption>{esc(c)}<small>Full size</small></figcaption></a></figure>" for f, w, h, full, c in SHOTS_143)}</div>'
         "<h2>New screens in 1.4.1</h2>"
         f'<div class="pk-shots">{"".join(f"<figure><a href=/assets/app-page/framed-142/full/{f} target=_blank rel=noopener><img src=/assets/app-page/framed-142/{f}?v=1 width={w} height={h} loading=lazy alt=\"{esc(c)}\"><figcaption>{esc(c)}<small>Full size</small></figcaption></a></figure>" for f, w, h, c in SHOTS_141)}</div>'
         "<h2>Screens from 1.3.5 and 1.3.6</h2>"
@@ -214,6 +221,8 @@ def write_press(dist: Path, hotels: list[dict[str, Any]], template: str) -> list
         f'<div class="pk-shots">{"".join(f"<figure><img src=/assets/app-page/framed/{f}?v=1 loading=lazy alt=\"{esc(c)}\"><figcaption>{esc(c)}</figcaption></figure>" for f, w, c in SHOTS)}</div>'
         "<h2>Downloads</h2>"
         '<div class="pk-dl">'
+        '<a href="/assets/outreach/stayodds-email-banner.jpg" target="_blank" rel="noopener">Banner, newest screens (1200×750 JPG)</a>'
+        '<a href="/assets/outreach/stayodds-email-banner@2x.png" target="_blank" rel="noopener">Banner, newest screens (2400×1500 PNG)</a>'
         f'<a href="{RAW}/final-v8/header-3840x1646.png" target="_blank" rel="noopener">Header artwork (3840×1646)</a>'
         f'<a href="{RAW}/final-v8/search-3840x2560.png" target="_blank" rel="noopener">3:2 artwork (3840×2560)</a>'
         f'<a href="{TREE}/final-v8/iphone-6.9" target="_blank" rel="noopener">iPhone screenshots (full size)</a>'

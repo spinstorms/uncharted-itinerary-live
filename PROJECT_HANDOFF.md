@@ -4,6 +4,12 @@
 
 A summary for the next agent. Read this first; only open the files it points to.
 
+> ## 14 Dec 2026 (late, Claude Code Mac "email banner"): outreach banner and app pictures from the newest screens
+> 1. **Email banner** for Oliver's press and blogger emails: https://stayodds.com/assets/outreach/stayodds-email-banner.jpg (1200x750 JPG, 221 KB) plus `stayodds-email-banner@2x.png`. Made by `promo-artwork/make_email_banner_143.py` in stayscore-app.
+> 2. Screens captured 14 Dec 23:27 to 23:35 UK from the current code (stayscore-app 1dec86f, app.json 1.4.3, JS from Metro on the 1.4.2 debug build) on the iPhone 17 Pro simulator, light mode, and the Apple Watch Ultra 4 simulator: Home with demo flight TG917 delayed (22:20, 21:35 crossed out), the Lock Screen Live Activity, Amangiri's score (Guests +4, Aman logo), the Watch Travel page. Sources in `promo-artwork/real-dec14-143/`; status clocks set to 09:00 with `fix_clocks_143.py` (the iOS 27.2 simulator refuses `simctl status_bar --time`).
+> 3. Same screens now on the press kit (hero = the banner, "Newest screens" section, banner downloads; the old 5 Dec Live Activity and Watch shots dropped), /app/ (hero `framed-143/devices-143.webp`, two new App Store style panels first in the iPhone reel) and the guide (#flights, #flightlive, #watch). App Store art source: `promo-artwork/final-v143/` (iphone-6.9 and 6.1, "Flight day, sorted." and "One honest score for every hotel."), not uploaded to App Store Connect.
+> 4. Press kit copy fixed while there: 1.4.1 is on the App Store (said "with Apple for review"), and the demo tip no longer mentions Fly My Trip (removed in 30dcd7e).
+
 > ## 11 Dec 2026 (cloud chat, BA800 flight day): Supabase functions now deploy from GitHub
 > 1. Oliver added the repo secret `SUPABASE_ACCESS_TOKEN` (Supabase personal access token).
 > 2. New workflow `.github/workflows/deploy-supabase-functions.yml`: runs on pushes to main that touch `supabase/functions/**` (deploys the changed functions) and by hand (Actions > Deploy Supabase functions > Run workflow, optional list of names). It reads each function's current Verify JWT setting from the Supabase API and keeps it (flight-status = on, live-activity-push = off). **No more dashboard pasting.**
