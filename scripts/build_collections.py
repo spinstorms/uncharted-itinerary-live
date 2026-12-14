@@ -122,6 +122,10 @@ def _lat(h: dict[str, Any]) -> float | None:
 
 AURORA_PLACES = re.compile(r"lofoten|nusfjord|troms[oø]|abisko|kiruna|lapland|rovaniemi|saariselk|levi\b|svalbard|"
                            r"fairbanks|yukon|yellowknife|greenland|ilulissat", re.I)
+# Lapland towns, for hotels whose map pin isn't in yet (Finland, Sweden, Troms and Finnmark)
+LAPLAND_PLACES = re.compile(r"lapland|lappi|rovaniemi|saariselk|inari|ivalo|nellim|levi\b|kittil|k[oö]ng[aä]s|muonio|ranua|pallas|"
+                            r"sodankyl|harads|kiruna|jukkasj|abisko|kangos|kalix|gunnarsbyn|lule[aå]|alta\b|kirkenes|lyngen|olderdalen|"
+                            r"malangen|balsfjord|troms[oø]|finnmark", re.I)
 XMAS_MARKETS = re.compile(r"vienna|wien|prague|praha|strasbourg|colmar|munich|münchen|nuremberg|nürnberg|salzburg|"
                           r"copenhagen|zurich|zürich|budapest|tallinn|cologne|köln|dresden|brussels|bruges|innsbruck|basel|"
                           r"krak[oó]w|edinburgh|riga|stockholm|berlin|hamburg|frankfurt", re.I)
@@ -139,7 +143,9 @@ COLLECTIONS += [
     # rule the app's search uses for "Lapland" (stayscore-app lib/placeAreas.ts)
     {"slug": "christmas-in-lapland", "title": "Best hotels for Christmas in Lapland", "short": "Christmas in Lapland", "winter": True,
      "sub": "Snow, reindeer and the northern lights: Finnish, Swedish and Norwegian Lapland for Christmas and New Year.",
-     "test": lambda h, t: (h.get("country") in ("Finland", "Sweden") and (_lat(h) or 0) >= 65.5)
+     "test": lambda h, t: (h.get("country") in ("Finland", "Sweden", "Norway") and _lat(h) is None
+                           and bool(LAPLAND_PLACES.search(f"{h.get('location') or ''} {h.get('name') or ''}")))
+                         or (h.get("country") in ("Finland", "Sweden") and (_lat(h) or 0) >= 65.5)
                          # Norway's Lapland is Troms and Finnmark (Tromsø eastwards), not Lofoten
                          or (h.get("country") == "Norway" and (_lat(h) or 0) >= 68.5 and float(h.get("lng") or 0) >= 17)},
     {"slug": "northern-lights", "title": "Best hotels for the Northern Lights", "short": "Northern Lights", "winter": True,
