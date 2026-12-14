@@ -1725,6 +1725,14 @@
    "reviews": 455,
    "url": "https://www.booking.com/hotel/fi/arctic-treehouse.en-gb.html",
    "checked": "2026-12-14"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 226,
+   "url": "https://www.expedia.co.uk/Rovaniemi-Hotels-Arctic-TreeHouse-Hotel.h29968502.Hotel-Information",
+   "checked": "2026-12-14"
   }
  ],
  "aristi-mountain-resort": [
@@ -2029,6 +2037,17 @@
    "reviews": null,
    "url": "https://www.cntraveler.com/hotels/czech-republic/prague/the-augustine",
    "checked": "2026-12-04",
+   "type": "critic"
+  }
+ ],
+ "aurora-safari-camp": [
+  {
+   "source": "BBC Travel",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.bbc.com/travel/article/20231010-aurora-safari-camp-the-safari-with-no-animals",
+   "checked": "2026-12-14",
    "type": "critic"
   }
  ],
@@ -13354,6 +13373,17 @@
    "checked": "2026-12-05"
   }
  ],
+ "javri-lodge": [
+  {
+   "source": "The Hotel Guru",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.thehotelguru.com/hotel/javri-lapland",
+   "checked": "2026-12-14",
+   "type": "critic"
+  }
+ ],
  "jawakara-islands-maldives": [
   {
    "source": "Booking.com",
@@ -15908,6 +15938,15 @@
    "checked": "2026-12-14",
    "byline": "Mary Lussiana",
    "type": "critic"
+  },
+  {
+   "source": "Tatler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.tatler.com/article/loggers-lodge",
+   "checked": "2026-12-14",
+   "type": "critic"
   }
  ],
  "logis-de-la-cadene": [
@@ -18442,6 +18481,35 @@
    "reviews": 36,
    "url": "https://www.expedia.co.uk/Izu-Hotels-Ochiairo.h9622464.Hotel-Information",
    "checked": "2026-12-05"
+  }
+ ],
+ "octola-private-wilderness": [
+  {
+   "source": "Condé Nast Traveller",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveller.com/hotels/octola-ii-finland",
+   "checked": "2026-12-14",
+   "type": "critic"
+  },
+  {
+   "source": "Elite Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://elitetraveler.com/travel/news/octola-ii-review",
+   "checked": "2026-12-14",
+   "type": "critic"
+  },
+  {
+   "source": "Mr & Mrs Smith",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.mrandmrssmith.com/luxury-hotels/octola-private-wilderness",
+   "checked": "2026-12-14",
+   "type": "critic"
   }
  ],
  "oil-nut-bay-bvi": [
@@ -28293,6 +28361,22 @@
    "scale": 10,
    "reviews": 1330,
    "url": "https://www.booking.com/hotel/fi/wilderness-juutua.en-gb.html",
+   "checked": "2026-12-14"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.0,
+   "scale": 10,
+   "reviews": 437,
+   "url": "https://www.expedia.co.uk/Inari-Hotels-Tradition-Hotel-Kultahovi.h4675539.Hotel-Information",
+   "checked": "2026-12-14"
+  },
+  {
+   "source": "Hotels.com",
+   "score": 9.0,
+   "scale": 10,
+   "reviews": 437,
+   "url": "https://uk.hotels.com/ho394150/tradition-hotel-kultahovi-inari-finland/",
    "checked": "2026-12-14"
   }
  ],
