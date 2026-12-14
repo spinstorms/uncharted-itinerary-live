@@ -87,7 +87,7 @@ async function push(row: Row, jwt: string): Promise<number> {
   // keep what the app last knew (delay, new times, belt, cancelled), so a push never puts the old times back
   // (Oliver 11 Dec, BA800: the island and the Lock Screen disagreed after a push)
   if (typeof st.delayMinutes === "number") contentState.delayMinutes = st.delayMinutes;
-  for (const k of ["departNew", "arriveNew", "baggage", "arriveTerminal"]) if (typeof st[k] === "string" && st[k]) contentState[k] = st[k];
+  for (const k of ["departNew", "arriveNew", "baggage", "arriveTerminal", "wxTemp", "wxSymbol", "wxWords"]) if (typeof st[k] === "string" && st[k]) contentState[k] = st[k];
   if (st.cancelled === true) contentState.cancelled = true;
   const aps: Record<string, unknown> = {
     timestamp: Math.floor(now / 1000),
@@ -145,6 +145,8 @@ async function pushStart(row: Row, jwt: string): Promise<number> {
   if (arrive) contentState.arriveAt = swiftDate(arrive);
   if (typeof p.homeArrive === "string") contentState.homeArrive = p.homeArrive;
   if (typeof p.gate === "string" && p.gate) contentState.gate = p.gate;
+  // 1.4.2: the weather where you land (temperature, SF Symbol, words), kept on every push
+  for (const k of ["wxTemp", "wxSymbol", "wxWords"]) if (typeof p[k] === "string" && p[k]) contentState[k] = p[k];
   const flight = String(p.flightNumber ?? "").trim();
   const route = `${p.fromCode ?? ""} → ${p.toCode ?? ""}`;
   const aps: Record<string, unknown> = {
