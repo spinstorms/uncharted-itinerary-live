@@ -291,6 +291,56 @@
    "checked": "2026-12-05"
   }
  ],
+ "adaaran-club-rannalhi": [
+  {
+   "source": "Booking.com",
+   "score": 8.9,
+   "scale": 10,
+   "reviews": 235,
+   "url": "https://www.booking.com/hotel/mv/adaaran-club-rannalhi.en-gb.html",
+   "checked": "2026-12-11"
+  }
+ ],
+ "adaaran-prestige-vadoo": [
+  {
+   "source": "Booking.com",
+   "score": 8.9,
+   "scale": 10,
+   "reviews": 368,
+   "url": "https://www.booking.com/hotel/mv/adaaran-prestige-vadoo.en-gb.html",
+   "checked": "2026-12-11"
+  }
+ ],
+ "adaaran-prestige-water-villas": [
+  {
+   "source": "Booking.com",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 27,
+   "url": "https://www.booking.com/hotel/mv/adaaran-prestige-water-villas.en-gb.html",
+   "checked": "2026-12-11"
+  }
+ ],
+ "adaaran-select-hudhuranfushi": [
+  {
+   "source": "Booking.com",
+   "score": 8.7,
+   "scale": 10,
+   "reviews": 172,
+   "url": "https://www.booking.com/hotel/mv/adaaran-select-hudhuranfushi.en-gb.html",
+   "checked": "2026-12-11"
+  }
+ ],
+ "adaaran-select-meedhupparu": [
+  {
+   "source": "Booking.com",
+   "score": 9,
+   "scale": 10,
+   "reviews": 134,
+   "url": "https://www.booking.com/hotel/mv/adaaran-select-meedhupparu.en-gb.html",
+   "checked": "2026-12-11"
+  }
+ ],
  "adler": [
   {
    "source": "Condé Nast Traveler",
@@ -896,6 +946,26 @@
    "checked": "2026-12-05"
   }
  ],
+ "ananea-madivaru-maldives": [
+  {
+   "source": "Booking.com",
+   "score": 9.2,
+   "scale": 10,
+   "reviews": 18,
+   "url": "https://www.booking.com/hotel/mv/ananea-madivaru-maldives.en-gb.html",
+   "checked": "2026-12-11"
+  }
+ ],
+ "anantara-dhigu-maldives": [
+  {
+   "source": "Booking.com",
+   "score": 9.2,
+   "scale": 10,
+   "reviews": 145,
+   "url": "https://www.booking.com/hotel/mv/anantara-dhigu-maldives.en-gb.html",
+   "checked": "2026-12-11"
+  }
+ ],
  "anantara-lawana-koh-samui-resort": [
   {
    "source": "Booking.com",
@@ -1002,6 +1072,16 @@
    "reviews": 21,
    "url": "https://www.expedia.co.uk/Payangan-Hotels-Anantara-Ubud-Bali-Resort.h91139459.Hotel-Information",
    "checked": "2026-12-05"
+  }
+ ],
+ "anantara-veli-maldives": [
+  {
+   "source": "Booking.com",
+   "score": 9.2,
+   "scale": 10,
+   "reviews": 135,
+   "url": "https://www.booking.com/hotel/mv/anantara-veli-maldives.en-gb.html",
+   "checked": "2026-12-11"
   }
  ],
  "anantara-villa-padierna-palace-benahavis-marbella-resort": [
@@ -1418,6 +1498,16 @@
    "checked": "2026-12-06"
   }
  ],
+ "angsana-velavaru": [
+  {
+   "source": "Booking.com",
+   "score": 8.8,
+   "scale": 10,
+   "reviews": 407,
+   "url": "https://www.booking.com/hotel/mv/angsana-velavaru-all-inclusive-select.en-gb.html",
+   "checked": "2026-12-11"
+  }
+ ],
  "annandale-coastal-farm": [
   {
    "source": "Booking.com",
@@ -1501,6 +1591,24 @@
    "checked": "2026-12-05"
   }
  ],
+ "apukka-resort": [
+  {
+   "source": "Expedia",
+   "score": 9.2,
+   "scale": 10,
+   "reviews": 398,
+   "url": "https://www.expedia.co.uk/Rovaniemi-Hotels-Apukka-Resort.h20059117.Hotel-Information",
+   "checked": "2026-12-14"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.3,
+   "scale": 10,
+   "reviews": 881,
+   "url": "https://www.booking.com/hotel/fi/apukka-resort.en-gb.html",
+   "checked": "2026-12-14"
+  }
+ ],
  "araya-totoan": [
   {
    "source": "Booking.com",
@@ -1517,6 +1625,106 @@
    "reviews": 42,
    "url": "https://www.expedia.co.uk/Kaga-Hotels-Araya-Totoan.h16055158.Hotel-Information",
    "checked": "2026-12-05"
+  }
+ ],
+ "arctic-fox-igloos": [
+  {
+   "source": "Expedia",
+   "score": 9.2,
+   "scale": 10,
+   "reviews": 88,
+   "url": "https://www.expedia.co.uk/Ranua-Hotels-Arctic-Fox-Igloos.h25782158.Hotel-Information",
+   "checked": "2026-12-14"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.1,
+   "scale": 10,
+   "reviews": 170,
+   "url": "https://www.booking.com/hotel/fi/arctic-fox-igloos.en-gb.html",
+   "checked": "2026-12-14"
+  }
+ ],
+ "arctic-light-hotel": [
+  {
+   "source": "The Telegraph",
+   "score": 8,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/europe/finland/lapland/rovaniemi/hotels/arctic-light-hotel/",
+   "checked": "2026-12-14",
+   "byline": "Tim Bird",
+   "type": "critic"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.8,
+   "scale": 10,
+   "reviews": 1017,
+   "url": "https://www.expedia.co.uk/Rovaniemi-Hotels-Arctic-Light-Hotel.h9359896.Hotel-Information",
+   "checked": "2026-12-14"
+  },
+  {
+   "source": "Hotels.com",
+   "score": 9.8,
+   "scale": 10,
+   "reviews": 1024,
+   "url": "https://uk.hotels.com/ho479344/arctic-light-hotel-rovaniemi-finland/",
+   "checked": "2026-12-14"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 1603,
+   "url": "https://www.booking.com/hotel/fi/arctic-light-rovaniemi.en-gb.html",
+   "checked": "2026-12-14"
+  }
+ ],
+ "arctic-snowhotel-glass-igloos": [
+  {
+   "source": "Expedia",
+   "score": 9,
+   "scale": 10,
+   "reviews": 198,
+   "url": "https://www.expedia.co.uk/Rovaniemi-Hotels-Arctic-SnowHotel-Glass-Igloos.h12689601.Hotel-Information",
+   "checked": "2026-12-14"
+  },
+  {
+   "source": "The Telegraph",
+   "score": 7,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/europe/finland/lapland/hotels/arctic-snowhotel-and-glass-igloos-hotel/",
+   "checked": "2026-12-14",
+   "byline": "Tim Bird",
+   "type": "critic"
+  },
+  {
+   "source": "Booking.com",
+   "score": 8.6,
+   "scale": 10,
+   "reviews": 681,
+   "url": "https://www.booking.com/hotel/fi/arctic-glass-igloos.en-gb.html",
+   "checked": "2026-12-14"
+  }
+ ],
+ "arctic-treehouse-hotel": [
+  {
+   "source": "Hotels.com",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 222,
+   "url": "https://uk.hotels.com/ho959992064/arctic-treehouse-hotel-rovaniemi-finland/",
+   "checked": "2026-12-14"
+  },
+  {
+   "source": "Booking.com",
+   "score": 8.7,
+   "scale": 10,
+   "reviews": 455,
+   "url": "https://www.booking.com/hotel/fi/arctic-treehouse.en-gb.html",
+   "checked": "2026-12-14"
   }
  ],
  "aristi-mountain-resort": [
@@ -1740,6 +1948,16 @@
    "checked": "2026-12-08"
   }
  ],
+ "atmosphere-kanifushi-maldives": [
+  {
+   "source": "Booking.com",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 405,
+   "url": "https://www.booking.com/hotel/mv/atmosphere-kanifushi-maldives.en-gb.html",
+   "checked": "2026-12-11"
+  }
+ ],
  "atrio-caceres": [
   {
    "source": "Condé Nast Traveler",
@@ -1814,6 +2032,32 @@
    "type": "critic"
   }
  ],
+ "aurora-village-ivalo": [
+  {
+   "source": "Booking.com",
+   "score": 9.2,
+   "scale": 10,
+   "reviews": 384,
+   "url": "https://www.booking.com/hotel/fi/aurora-village-ivalo.en-gb.html",
+   "checked": "2026-12-14"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 177,
+   "url": "https://www.expedia.co.uk/Inari-Hotels-Aurora-Village-Ivalo.h17452695.Hotel-Information",
+   "checked": "2026-12-14"
+  },
+  {
+   "source": "Hotels.com",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 177,
+   "url": "https://uk.hotels.com/ho668626/aurora-village-ivalo-inari-finland/",
+   "checked": "2026-12-14"
+  }
+ ],
  "austin-proper-hotel": [
   {
    "source": "Condé Nast Traveler",
@@ -1849,6 +2093,16 @@
    "reviews": 1,
    "url": "https://www.expedia.co.uk/Rocky-Hills-Hotels-Luxury-Modernist-Beach-House-Retreat-On-Tasmanias-Beautiful-East-Coast.h34614766.Hotel-Information",
    "checked": "2026-12-05"
+  }
+ ],
+ "avani-fares-maldives-resort": [
+  {
+   "source": "Booking.com",
+   "score": 8.7,
+   "scale": 10,
+   "reviews": 128,
+   "url": "https://www.booking.com/hotel/mv/avani-fares-maldives-resort.en-gb.html",
+   "checked": "2026-12-11"
   }
  ],
  "avani-quy-nhon-resort": [
@@ -1940,6 +2194,16 @@
    "reviews": 40,
    "url": "https://www.expedia.co.uk/Sandanski-Hotels-Zornitza-Family-Estate-Relais-Chateaux.h36715635.Hotel-Information",
    "checked": "2026-12-05"
+  }
+ ],
+ "ayada-maldives": [
+  {
+   "source": "Booking.com",
+   "score": 9.6,
+   "scale": 10,
+   "reviews": 47,
+   "url": "https://www.booking.com/hotel/mv/ayada-maldives.en-gb.html",
+   "checked": "2026-12-11"
   }
  ],
  "ayana-komodo-waecicu-beach": [
@@ -2077,6 +2341,16 @@
    "checked": "2026-12-04"
   }
  ],
+ "baglioni-resort-maldives": [
+  {
+   "source": "Booking.com",
+   "score": 9.8,
+   "scale": 10,
+   "reviews": 34,
+   "url": "https://www.booking.com/hotel/mv/baglioni-restort-maldives.en-gb.html",
+   "checked": "2026-12-11"
+  }
+ ],
  "bahia-del-duque-tenerife": [
   {
    "source": "Expedia",
@@ -2112,6 +2386,16 @@
    "reviews": 345,
    "url": "https://www.booking.com/hotel/fr/balzac.en-gb.html",
    "checked": "2026-12-04"
+  }
+ ],
+ "bandos-maldives": [
+  {
+   "source": "Booking.com",
+   "score": 9,
+   "scale": 10,
+   "reviews": 1244,
+   "url": "https://www.booking.com/hotel/mv/bandos-island-resort-spa.en-gb.html",
+   "checked": "2026-12-11"
   }
  ],
  "bank-hotel": [
@@ -2961,6 +3245,16 @@
    "checked": "2026-12-05"
   }
  ],
+ "brennia-kottefaru": [
+  {
+   "source": "Booking.com",
+   "score": 8.7,
+   "scale": 10,
+   "reviews": 108,
+   "url": "https://www.booking.com/hotel/mv/brennia-kottefaru-kottefaru.en-gb.html",
+   "checked": "2026-12-11"
+  }
+ ],
  "brick-hotel": [
   {
    "source": "Condé Nast Traveler",
@@ -3407,6 +3701,16 @@
    "reviews": 38,
    "url": "https://www.expedia.co.uk/Palafrugell-Hotels-Hotel-Can-Mascort.h61418210.Hotel-Information",
    "checked": "2026-12-05"
+  }
+ ],
+ "canareef-resort-maldives": [
+  {
+   "source": "Booking.com",
+   "score": 9,
+   "scale": 10,
+   "reviews": 337,
+   "url": "https://www.booking.com/hotel/mv/canareef-resort-maldives.en-gb.html",
+   "checked": "2026-12-11"
   }
  ],
  "cap-maison-st-lucia": [
@@ -3993,6 +4297,26 @@
    "type": "critic"
   }
  ],
+ "centara-grand-lagoon-maldives": [
+  {
+   "source": "Booking.com",
+   "score": 8.8,
+   "scale": 10,
+   "reviews": 68,
+   "url": "https://www.booking.com/hotel/mv/centara-grand-lagoon-maldives.en-gb.html",
+   "checked": "2026-12-11"
+  }
+ ],
+ "centara-mirage-lagoon-maldives": [
+  {
+   "source": "Booking.com",
+   "score": 9,
+   "scale": 10,
+   "reviews": 86,
+   "url": "https://www.booking.com/hotel/mv/centara-mirage-lagoon-maldives.en-gb.html",
+   "checked": "2026-12-11"
+  }
+ ],
  "centara-muscat-hotel-oman": [
   {
    "source": "Booking.com",
@@ -4001,6 +4325,16 @@
    "reviews": 7662,
    "url": "https://www.booking.com/hotel/om/centara-muscat-oman.en-gb.html",
    "checked": "2026-12-06"
+  }
+ ],
+ "centara-ras-fushi-resort-spa": [
+  {
+   "source": "Booking.com",
+   "score": 8.8,
+   "scale": 10,
+   "reviews": 930,
+   "url": "https://www.booking.com/hotel/mv/centara-ras-fushi-resort-amp-spa-maldives.en-gb.html",
+   "checked": "2026-12-11"
   }
  ],
  "centara-reserve-samui": [
@@ -4555,6 +4889,36 @@
    "checked": "2026-12-05"
   }
  ],
+ "cinnamon-dhonveli-maldives": [
+  {
+   "source": "Booking.com",
+   "score": 9.2,
+   "scale": 10,
+   "reviews": 713,
+   "url": "https://www.booking.com/hotel/mv/chaaya-island-dhonveli.en-gb.html",
+   "checked": "2026-12-11"
+  }
+ ],
+ "cinnamon-hakuraa-huraa": [
+  {
+   "source": "Booking.com",
+   "score": 9.2,
+   "scale": 10,
+   "reviews": 556,
+   "url": "https://www.booking.com/hotel/mv/chaaya-lagoon-hakuraa-huraa.en-gb.html",
+   "checked": "2026-12-11"
+  }
+ ],
+ "cinnamon-velifushi-maldives": [
+  {
+   "source": "Booking.com",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 825,
+   "url": "https://www.booking.com/hotel/mv/cinnamon-velifushi-maldives-vaavu-atoll.en-gb.html",
+   "checked": "2026-12-11"
+  }
+ ],
  "cirqa-by-andean": [
   {
    "source": "Booking.com",
@@ -4673,6 +5037,36 @@
    "reviews": 150,
    "url": "https://www.expedia.co.uk/Gili-Trawangan-Hotels-Cocana-Resort-Gili-Trawangan.h100009082.Hotel-Information",
    "checked": "2026-12-05"
+  }
+ ],
+ "coco-bodu-hithi-maldives": [
+  {
+   "source": "Booking.com",
+   "score": 8.9,
+   "scale": 10,
+   "reviews": 184,
+   "url": "https://www.booking.com/hotel/mv/coco-palm-bodu-hithi.en-gb.html",
+   "checked": "2026-12-11"
+  }
+ ],
+ "coco-palm-dhuni-kolhu-maldives": [
+  {
+   "source": "Booking.com",
+   "score": 9.1,
+   "scale": 10,
+   "reviews": 65,
+   "url": "https://www.booking.com/hotel/mv/coco-palm-dhuni-kolhu.en-gb.html",
+   "checked": "2026-12-11"
+  }
+ ],
+ "cocoon-maldives": [
+  {
+   "source": "Booking.com",
+   "score": 9.7,
+   "scale": 10,
+   "reviews": 167,
+   "url": "https://www.booking.com/hotel/mv/cocoon-maldives.en-gb.html",
+   "checked": "2026-12-11"
   }
  ],
  "cocos-hotel-antigua": [
@@ -4903,6 +5297,16 @@
    "type": "critic"
   }
  ],
+ "constance-halaveli": [
+  {
+   "source": "Booking.com",
+   "score": 9.8,
+   "scale": 10,
+   "reviews": 162,
+   "url": "https://www.booking.com/hotel/mv/constance-halaveli.en-gb.html",
+   "checked": "2026-12-11"
+  }
+ ],
  "constance-lemuria": [
   {
    "source": "Expedia",
@@ -4931,6 +5335,16 @@
    "checked": "2026-12-04"
   }
  ],
+ "constance-moofushi-maldives": [
+  {
+   "source": "Booking.com",
+   "score": 9.9,
+   "scale": 10,
+   "reviews": 284,
+   "url": "https://www.booking.com/hotel/mv/constance-moofushi-maldives-all-inclusive.en-gb.html",
+   "checked": "2026-12-11"
+  }
+ ],
  "constance-prince-maurice": [
   {
    "source": "Booking.com",
@@ -4947,6 +5361,16 @@
    "reviews": 195,
    "url": "https://www.expedia.co.uk/Poste-De-Flacq-Hotels-Constance-Prince-Maurice.h574313.Hotel-Information",
    "checked": "2026-12-05"
+  }
+ ],
+ "cora-cora-maldives": [
+  {
+   "source": "Booking.com",
+   "score": 9.7,
+   "scale": 10,
+   "reviews": 47,
+   "url": "https://www.booking.com/hotel/mv/cora-cora-maldives-premium-all-inclusive-resort.en-gb.html",
+   "checked": "2026-12-11"
   }
  ],
  "coral-bay-resort-phu-quoc": [
@@ -5446,6 +5870,46 @@
    "checked": "2026-12-04"
   }
  ],
+ "dhawa-ihuru": [
+  {
+   "source": "Booking.com",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 249,
+   "url": "https://www.booking.com/hotel/mv/angsana-ihuru-all-inclusive-select.en-gb.html",
+   "checked": "2026-12-11"
+  }
+ ],
+ "dhigufaru-island-resort": [
+  {
+   "source": "Booking.com",
+   "score": 8.9,
+   "scale": 10,
+   "reviews": 77,
+   "url": "https://www.booking.com/hotel/mv/dhigufaru-island-resort.en-gb.html",
+   "checked": "2026-12-11"
+  }
+ ],
+ "diamonds-athuruga": [
+  {
+   "source": "Booking.com",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 85,
+   "url": "https://www.booking.com/hotel/mv/diamonds-athuruga-beach-amp-water-villas.en-gb.html",
+   "checked": "2026-12-11"
+  }
+ ],
+ "diamonds-thudufushi": [
+  {
+   "source": "Booking.com",
+   "score": 9.3,
+   "scale": 10,
+   "reviews": 75,
+   "url": "https://www.booking.com/hotel/mv/diamonds-thudufushi-beach-amp-water-villas.en-gb.html",
+   "checked": "2026-12-11"
+  }
+ ],
  "diepeschrather-muhle": [
   {
    "source": "Booking.com",
@@ -5755,6 +6219,16 @@
    "checked": "2026-12-06"
   }
  ],
+ "dreamland-maldives": [
+  {
+   "source": "Booking.com",
+   "score": 9.5,
+   "scale": 10,
+   "reviews": 27,
+   "url": "https://www.booking.com/hotel/mv/dreamland-the-unique-sea-amp-lake-resor-47-spa.en-gb.html",
+   "checked": "2026-12-11"
+  }
+ ],
  "dreams-bahia-mita-surf-spa-resort": [
   {
    "source": "Expedia",
@@ -5835,6 +6309,26 @@
    "reviews": 368,
    "url": "https://www.expedia.co.uk/Cairo-Hotels-Dusit-Thani-LakeView-Cairo.h2073749.Hotel-Information",
    "checked": "2026-12-05"
+  }
+ ],
+ "dusit-thani-maldives": [
+  {
+   "source": "Booking.com",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 177,
+   "url": "https://www.booking.com/hotel/mv/dusit-thani-maldives.en-gb.html",
+   "checked": "2026-12-11"
+  }
+ ],
+ "dusitd2-feydhoo-maldives": [
+  {
+   "source": "Booking.com",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 358,
+   "url": "https://www.booking.com/hotel/mv/dusitd2-feydhoo-maldives-all-inclusive-resort.en-gb.html",
+   "checked": "2026-12-11"
   }
  ],
  "dwarikas-sanctuary": [
@@ -6119,6 +6613,46 @@
    "checked": "2026-12-04"
   }
  ],
+ "ellaidhoo-maldives-by-cinnamon": [
+  {
+   "source": "Booking.com",
+   "score": 9.1,
+   "scale": 10,
+   "reviews": 641,
+   "url": "https://www.booking.com/hotel/mv/chaaya-reef-ellaidhoo.en-gb.html",
+   "checked": "2026-12-11"
+  }
+ ],
+ "embudu-village": [
+  {
+   "source": "Booking.com",
+   "score": 9,
+   "scale": 10,
+   "reviews": 468,
+   "url": "https://www.booking.com/hotel/mv/embudu-village-south-male-atoll.en-gb.html",
+   "checked": "2026-12-11"
+  }
+ ],
+ "emerald-faarufushi-resort-spa": [
+  {
+   "source": "Booking.com",
+   "score": 9.9,
+   "scale": 10,
+   "reviews": 219,
+   "url": "https://www.booking.com/hotel/mv/faarufushi-maldives.en-gb.html",
+   "checked": "2026-12-11"
+  }
+ ],
+ "emerald-maldives-resort-spa": [
+  {
+   "source": "Booking.com",
+   "score": 9.9,
+   "scale": 10,
+   "reviews": 612,
+   "url": "https://www.booking.com/hotel/mv/emerald-maldives-resort-amp-spa.en-gb.html",
+   "checked": "2026-12-11"
+  }
+ ],
  "emiliano-rio-an-slh-hotel": [
   {
    "source": "Condé Nast Traveler",
@@ -6283,6 +6817,16 @@
    "reviews": 619,
    "url": "https://www.booking.com/hotel/ro/epoque.en-gb.html",
    "checked": "2026-12-04"
+  }
+ ],
+ "eri-maldives": [
+  {
+   "source": "Booking.com",
+   "score": 9.3,
+   "scale": 10,
+   "reviews": 70,
+   "url": "https://www.booking.com/hotel/mv/eri-maldives.en-gb.html",
+   "checked": "2026-12-11"
   }
  ],
  "ermitage-wellness-spa-hotel": [
@@ -6920,6 +7464,26 @@
    "checked": "2026-12-06"
   }
  ],
+ "fihalhohi-island-resort": [
+  {
+   "source": "Booking.com",
+   "score": 9.0,
+   "scale": 10,
+   "reviews": 36,
+   "url": "https://www.booking.com/hotel/mv/fihalhohi-island-resort.en-gb.html",
+   "checked": "2026-12-11"
+  }
+ ],
+ "filitheyo-island-resort-maldives": [
+  {
+   "source": "Booking.com",
+   "score": 9,
+   "scale": 10,
+   "reviews": 42,
+   "url": "https://www.booking.com/hotel/mv/filitheyo-island-resort.en-gb.html",
+   "checked": "2026-12-11"
+  }
+ ],
  "finca-victoria-hotel-spa": [
   {
    "source": "Booking.com",
@@ -6964,6 +7528,16 @@
    "reviews": 25,
    "url": "https://www.expedia.co.uk/Miami-Hotels-Fisher-Island-Club-And-Resort.h3015.Hotel-Information",
    "checked": "2026-12-05"
+  }
+ ],
+ "fiyavalhu-resort-maldives": [
+  {
+   "source": "Booking.com",
+   "score": 7.7,
+   "scale": 10,
+   "reviews": 35,
+   "url": "https://www.booking.com/hotel/mv/fiyavalhu-maldives.en-gb.html",
+   "checked": "2026-12-11"
   }
  ],
  "flocons-de-sel": [
@@ -7561,6 +8135,26 @@
    "checked": "2026-12-05"
   }
  ],
+ "furaveri-maldives": [
+  {
+   "source": "Booking.com",
+   "score": 9.3,
+   "scale": 10,
+   "reviews": 1139,
+   "url": "https://www.booking.com/hotel/mv/furaveri-island-resort-amp-spa.en-gb.html",
+   "checked": "2026-12-11"
+  }
+ ],
+ "fushifaru-maldives": [
+  {
+   "source": "Booking.com",
+   "score": 9.7,
+   "scale": 10,
+   "reviews": 169,
+   "url": "https://www.booking.com/hotel/mv/fushifaru-maldives.en-gb.html",
+   "checked": "2026-12-11"
+  }
+ ],
  "fusion-resort-cam-ranh": [
   {
    "source": "Hotels.com",
@@ -7605,6 +8199,16 @@
    "reviews": 3,
    "url": "https://www.expedia.co.uk/Seye-Hotels-Galopina.h83135820.Hotel-Information",
    "checked": "2026-12-05"
+  }
+ ],
+ "gangehi-island-resort-spa": [
+  {
+   "source": "Booking.com",
+   "score": 9,
+   "scale": 10,
+   "reviews": 51,
+   "url": "https://www.booking.com/hotel/mv/gangehi-island-resort.en-gb.html",
+   "checked": "2026-12-11"
   }
  ],
  "garrya-mu-cang-chai": [
@@ -8224,6 +8828,16 @@
    "checked": "2026-12-04"
   }
  ],
+ "grand-park-kodhipparu-maldives": [
+  {
+   "source": "Booking.com",
+   "score": 9,
+   "scale": 10,
+   "reviews": 760,
+   "url": "https://www.booking.com/hotel/mv/grand-park-kodhipparu-maldives.en-gb.html",
+   "checked": "2026-12-11"
+  }
+ ],
  "grand-poet-hotel-and-spa-by-semarah": [
   {
    "source": "Booking.com",
@@ -8619,6 +9233,26 @@
    "checked": "2026-12-06"
   }
  ],
+ "hard-rock-hotel-maldives": [
+  {
+   "source": "Booking.com",
+   "score": 9.1,
+   "scale": 10,
+   "reviews": 1447,
+   "url": "https://www.booking.com/hotel/mv/hard-rock-maldives.en-gb.html",
+   "checked": "2026-12-11"
+  }
+ ],
+ "harriniva-hotel": [
+  {
+   "source": "Booking.com",
+   "score": 8.4,
+   "scale": 10,
+   "reviews": 457,
+   "url": "https://www.booking.com/hotel/fi/harriniva.en-gb.html",
+   "checked": "2026-12-14"
+  }
+ ],
  "hassler-roma": [
   {
    "source": "The Telegraph",
@@ -8751,6 +9385,16 @@
    "checked": "2026-12-05"
   }
  ],
+ "heritance-aarah": [
+  {
+   "source": "Booking.com",
+   "score": 9.7,
+   "scale": 10,
+   "reviews": 59,
+   "url": "https://www.booking.com/hotel/mv/heritance-aarah-raa-atoll.en-gb.html",
+   "checked": "2026-12-11"
+  }
+ ],
  "hermitage-bay-antigua": [
   {
    "source": "Booking.com",
@@ -8767,6 +9411,16 @@
    "reviews": 34,
    "url": "https://www.expedia.co.uk/Jennings-Hotels-Hermitage-Bay-All-Inclusive.h1583285.Hotel-Information",
    "checked": "2026-12-05"
+  }
+ ],
+ "hideaway-beach-resort-spa": [
+  {
+   "source": "Booking.com",
+   "score": 9,
+   "scale": 10,
+   "reviews": 140,
+   "url": "https://www.booking.com/hotel/mv/island-hideaway-resort-spa-marina.en-gb.html",
+   "checked": "2026-12-11"
   }
  ],
  "highland-base-kerlingarfjoll": [
@@ -8874,6 +9528,16 @@
    "reviews": 208,
    "url": "https://www.booking.com/hotel/mx/hilton-cancun-an-all-inclusive-resort.en-gb.html",
    "checked": "2026-12-06"
+  }
+ ],
+ "hilton-maldives-amingiri-resort-spa": [
+  {
+   "source": "Booking.com",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 230,
+   "url": "https://www.booking.com/hotel/mv/hilton-maldives-amingiri-resort-spa.en-gb.html",
+   "checked": "2026-12-11"
   }
  ],
  "hilton-rio-de-janeiro-copacabana": [
@@ -10635,6 +11299,32 @@
    "checked": "2026-12-05"
   }
  ],
+ "hotel-pallas": [
+  {
+   "source": "Expedia",
+   "score": 8.2,
+   "scale": 10,
+   "reviews": 204,
+   "url": "https://www.expedia.co.uk/Kittila-Hotels-Lapland-Hotels-Pallas.h1636406.Hotel-Information",
+   "checked": "2026-12-14"
+  },
+  {
+   "source": "Booking.com",
+   "score": 8.3,
+   "scale": 10,
+   "reviews": 577,
+   "url": "https://www.booking.com/hotel/fi/lapland-pallas.en-gb.html",
+   "checked": "2026-12-14"
+  },
+  {
+   "source": "Hotels.com",
+   "score": 8.2,
+   "scale": 10,
+   "reviews": 204,
+   "url": "https://uk.hotels.com/ho476963/lapland-hotels-pallas-muonio-finland/",
+   "checked": "2026-12-14"
+  }
+ ],
  "hotel-perk": [
   {
    "source": "Booking.com",
@@ -10824,6 +11514,16 @@
    "reviews": 148,
    "url": "https://www.booking.com/hotel/fr/relais-du-silence-origines-by-adrien-descouls.en-gb.html",
    "checked": "2026-12-04"
+  }
+ ],
+ "hotel-riu-atoll": [
+  {
+   "source": "Booking.com",
+   "score": 9.0,
+   "scale": 10,
+   "reviews": 228,
+   "url": "https://www.booking.com/hotel/mv/riu-atoll.en-gb.html",
+   "checked": "2026-12-11"
   }
  ],
  "hotel-riu-plaza-espana": [
@@ -11207,6 +11907,16 @@
    "reviews": 3,
    "url": "https://www.expedia.co.uk/Gonten-Hotels-Huus-Quell-By-Appenzeller-Huus.h115565604.Hotel-Information",
    "checked": "2026-12-05"
+  }
+ ],
+ "huvafen-fushi": [
+  {
+   "source": "Booking.com",
+   "score": 9.5,
+   "scale": 10,
+   "reviews": 74,
+   "url": "https://www.booking.com/hotel/mv/huvafen-fushi.en-gb.html",
+   "checked": "2026-12-11"
   }
  ],
  "hyakuna-garan": [
@@ -12049,6 +12759,42 @@
    "checked": "2026-12-06"
   }
  ],
+ "icehotel": [
+  {
+   "source": "Hotels.com",
+   "score": 9,
+   "scale": 10,
+   "reviews": 910,
+   "url": "https://uk.hotels.com/ho247452/ice-hotel-an-ascend-collection-hotel/",
+   "checked": "2026-12-14"
+  },
+  {
+   "source": "Expedia",
+   "score": 9,
+   "scale": 10,
+   "reviews": 913,
+   "url": "https://www.expedia.co.uk/Jukkasjarvi-Hotels-Ice-Hotel.h1545892.Hotel-Information",
+   "checked": "2026-12-14"
+  },
+  {
+   "source": "Booking.com",
+   "score": 8.9,
+   "scale": 10,
+   "reviews": 2236,
+   "url": "https://www.booking.com/hotel/se/icehotel.en-gb.html",
+   "checked": "2026-12-14"
+  }
+ ],
+ "ifuru-island-maldives": [
+  {
+   "source": "Booking.com",
+   "score": 9.3,
+   "scale": 10,
+   "reviews": 96,
+   "url": "https://www.booking.com/hotel/mv/ifuru-island-premium-all-inclusive-resort.en-gb.html",
+   "checked": "2026-12-11"
+  }
+ ],
  "il-delfino-seaside-inn": [
   {
    "source": "Booking.com",
@@ -12524,6 +13270,16 @@
    "checked": "2026-12-05"
   }
  ],
+ "ja-manafaru": [
+  {
+   "source": "Booking.com",
+   "score": 9.5,
+   "scale": 10,
+   "reviews": 148,
+   "url": "https://www.booking.com/hotel/mv/ja-manafaru-maldives.en-gb.html",
+   "checked": "2026-12-11"
+  }
+ ],
  "ja-the-resort-ja-palm-tree-court": [
   {
    "source": "Booking.com",
@@ -12598,6 +13354,16 @@
    "checked": "2026-12-05"
   }
  ],
+ "jawakara-islands-maldives": [
+  {
+   "source": "Booking.com",
+   "score": 9.5,
+   "scale": 10,
+   "reviews": 266,
+   "url": "https://www.booking.com/hotel/mv/jawakara-islands-maldives.en-gb.html",
+   "checked": "2026-12-11"
+  }
+ ],
  "jaya-house-river-park-hotel": [
   {
    "source": "Booking.com",
@@ -12670,6 +13436,16 @@
    "reviews": 17,
    "url": "https://www.expedia.co.uk/Capri-Hotels-JK-Place-Capri.h54069567.Hotel-Information",
    "checked": "2026-12-05"
+  }
+ ],
+ "joy-island-maldives-by-cocoon-collection": [
+  {
+   "source": "Booking.com",
+   "score": 9.5,
+   "scale": 10,
+   "reviews": 148,
+   "url": "https://www.booking.com/hotel/mv/joy-island.en-gb.html",
+   "checked": "2026-12-11"
   }
  ],
  "jumby-bay-island-antigua": [
@@ -12761,6 +13537,16 @@
    "reviews": 229,
    "url": "https://www.expedia.co.uk/Muscat-Hotels-Jumeirah-Muscat-Bay.h69345971.Hotel-Information",
    "checked": "2026-12-05"
+  }
+ ],
+ "jumeirah-olhahali-island": [
+  {
+   "source": "Booking.com",
+   "score": 9.3,
+   "scale": 10,
+   "reviews": 87,
+   "url": "https://www.booking.com/hotel/mv/jumeirah-maldives-olhahali-island.en-gb.html",
+   "checked": "2026-12-11"
   }
  ],
  "jusandi": [
@@ -12901,6 +13687,26 @@
    "checked": "2026-12-05"
   }
  ],
+ "jw-marriott-maldives-kaafu-atoll-resort": [
+  {
+   "source": "Booking.com",
+   "score": 9,
+   "scale": 10,
+   "reviews": 23,
+   "url": "https://www.booking.com/hotel/mv/jw-marriott-kaafu-atoll-island-resort.en-gb.html",
+   "checked": "2026-12-11"
+  }
+ ],
+ "jw-marriott-maldives-resort-spa": [
+  {
+   "source": "Booking.com",
+   "score": 8.9,
+   "scale": 10,
+   "reviews": 30,
+   "url": "https://www.booking.com/hotel/mv/jw-marriott-maldives-resortandspa.en-gb.html",
+   "checked": "2026-12-11"
+  }
+ ],
  "jw-marriott-masai-mara-lodge": [
   {
    "source": "Booking.com",
@@ -12994,6 +13800,16 @@
    "checked": "2026-12-05"
   }
  ],
+ "kagi-maldives-spa-island": [
+  {
+   "source": "Booking.com",
+   "score": 9.3,
+   "scale": 10,
+   "reviews": 111,
+   "url": "https://www.booking.com/hotel/mv/kagi-maldives.en-gb.html",
+   "checked": "2026-12-11"
+  }
+ ],
  "kahanda-kanda-galle": [
   {
    "source": "Booking.com",
@@ -13030,6 +13846,24 @@
    "checked": "2026-12-05"
   }
  ],
+ "kakslauttanen-arctic-resort": [
+  {
+   "source": "Expedia",
+   "score": 8.4,
+   "scale": 10,
+   "reviews": 248,
+   "url": "https://www.expedia.co.uk/Sodankyla-Hotels-Kakslauttanen-Arctic-Resort.h12318138.Hotel-Information",
+   "checked": "2026-12-14"
+  },
+  {
+   "source": "Booking.com",
+   "score": 8.1,
+   "scale": 10,
+   "reviews": 752,
+   "url": "https://www.booking.com/hotel/fi/hotelli-kakslauttanen.en-gb.html",
+   "checked": "2026-12-14"
+  }
+ ],
  "kalesma-mykonos": [
   {
    "source": "Booking.com",
@@ -13046,6 +13880,36 @@
    "reviews": 40,
    "url": "https://www.expedia.co.uk/Mykonos-Hotels-Kalesma-Mykonos.h45917922.Hotel-Information",
    "checked": "2026-12-05"
+  }
+ ],
+ "kandima-maldives": [
+  {
+   "source": "Booking.com",
+   "score": 8.7,
+   "scale": 10,
+   "reviews": 1220,
+   "url": "https://www.booking.com/hotel/mv/kandima-maldives.en-gb.html",
+   "checked": "2026-12-11"
+  }
+ ],
+ "kandolhu-maldives": [
+  {
+   "source": "Booking.com",
+   "score": 9.8,
+   "scale": 10,
+   "reviews": 42,
+   "url": "https://www.booking.com/hotel/mv/kandolhu-island.en-gb.html",
+   "checked": "2026-12-11"
+  }
+ ],
+ "kandooma-maldives": [
+  {
+   "source": "Booking.com",
+   "score": 8.8,
+   "scale": 10,
+   "reviews": 332,
+   "url": "https://www.booking.com/hotel/mv/holiday-inn-resort-kandooma-maldives.en-gb.html",
+   "checked": "2026-12-11"
   }
  ],
  "kasbah-tamadot-morocco": [
@@ -13292,6 +14156,24 @@
    "checked": "2026-12-06"
   }
  ],
+ "kirkenes-snowhotel": [
+  {
+   "source": "Booking.com",
+   "score": 8.9,
+   "scale": 10,
+   "reviews": 541,
+   "url": "https://www.booking.com/hotel/no/kirkenes-snowhotel.en-gb.html",
+   "checked": "2026-12-14"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 186,
+   "url": "https://www.expedia.co.uk/South-Varanger-Hotels-Snowhotel-Kirkenes.h33802052.Hotel-Information",
+   "checked": "2026-12-14"
+  }
+ ],
  "kivotos-santorini": [
   {
    "source": "Booking.com",
@@ -13347,6 +14229,16 @@
    "note": "read by Oliver"
   }
  ],
+ "komandoo-island-resort": [
+  {
+   "source": "Booking.com",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 46,
+   "url": "https://www.booking.com/hotel/mv/komandoo-island-resort-amp-spa.en-gb.html",
+   "checked": "2026-12-11"
+  }
+ ],
  "kuda-villingili-maldives": [
   {
    "source": "Booking.com",
@@ -13383,6 +14275,16 @@
    "checked": "2026-12-05"
   }
  ],
+ "kudafushi-resort-spa": [
+  {
+   "source": "Booking.com",
+   "score": 9.3,
+   "scale": 10,
+   "reviews": 152,
+   "url": "https://www.booking.com/hotel/mv/kudafushi-resort-amp-spa.en-gb.html",
+   "checked": "2026-12-11"
+  }
+ ],
  "kulm-hotel-st-moritz": [
   {
    "source": "Expedia",
@@ -13399,6 +14301,26 @@
    "reviews": 116,
    "url": "https://www.booking.com/hotel/ch/kulm-st-moritz.en-gb.html",
    "checked": "2026-12-04"
+  }
+ ],
+ "kuredhivaru-resort-and-spa": [
+  {
+   "source": "Booking.com",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 185,
+   "url": "https://www.booking.com/hotel/mv/movenpick-resort-kuredhivaru-maldives.en-gb.html",
+   "checked": "2026-12-11"
+  }
+ ],
+ "kuredu-island-resort-spa": [
+  {
+   "source": "Booking.com",
+   "score": 9.1,
+   "scale": 10,
+   "reviews": 166,
+   "url": "https://www.booking.com/hotel/mv/kuredu-island-resort-amp-spa.en-gb.html",
+   "checked": "2026-12-11"
   }
  ],
  "kurland-estate": [
@@ -13989,6 +14911,24 @@
    "reviews": 30,
    "url": "https://www.expedia.co.uk/Puerto-Jimenez-Hotels-Lapa-Rios-Lodge.h1447895.Hotel-Information",
    "checked": "2026-12-05"
+  }
+ ],
+ "lapland-hotels-sky-ounasvaara": [
+  {
+   "source": "Expedia",
+   "score": 9,
+   "scale": 10,
+   "reviews": 596,
+   "url": "https://www.expedia.co.uk/Rovaniemi-Hotels-Lapland-Hotels-Sky-Ounasvaara.h1425192.Hotel-Information",
+   "checked": "2026-12-14"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.1,
+   "scale": 10,
+   "reviews": 1193,
+   "url": "https://www.booking.com/hotel/fi/lapland-sky-ounasvaara.en-gb.html",
+   "checked": "2026-12-14"
   }
  ],
  "lapogee-courchevel": [
@@ -14755,6 +15695,16 @@
    "checked": "2026-12-05"
   }
  ],
+ "levin-iglut-golden-crown": [
+  {
+   "source": "Booking.com",
+   "score": 8.8,
+   "scale": 10,
+   "reviews": 160,
+   "url": "https://www.booking.com/hotel/fi/golden-crown-levin-iglut.en-gb.html",
+   "checked": "2026-12-14"
+  }
+ ],
  "lieperts-cafe-dinner-rooms": [
   {
    "source": "Booking.com",
@@ -14820,6 +15770,16 @@
    "url": "https://www.cntraveller.com/hotels/lilloy-lindenberg-norway",
    "checked": "2026-12-04",
    "type": "critic"
+  }
+ ],
+ "lily-beach-resort-spa": [
+  {
+   "source": "Booking.com",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 231,
+   "url": "https://www.booking.com/hotel/mv/lily-beach-resort-and-spa.en-gb.html",
+   "checked": "2026-12-11"
   }
  ],
  "limestone-santorini": [
@@ -14936,6 +15896,18 @@
    "reviews": 1002,
    "url": "https://www.expedia.co.uk/Vancouver-Hotels-Loden-Hotel.h1759251.Hotel-Information",
    "checked": "2026-12-05"
+  }
+ ],
+ "loggers-lodge": [
+  {
+   "source": "The Telegraph",
+   "score": 9,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/europe/sweden/swedish-lapland/hotels/loggers-lodge-hotel/",
+   "checked": "2026-12-14",
+   "byline": "Mary Lussiana",
+   "type": "critic"
   }
  ],
  "logis-de-la-cadene": [
@@ -15259,6 +16231,26 @@
    "checked": "2026-12-04"
   }
  ],
+ "lyngen-lodge": [
+  {
+   "source": "Booking.com",
+   "score": 9.2,
+   "scale": 10,
+   "reviews": 30,
+   "url": "https://www.booking.com/hotel/no/lyngen-experience-lodge.en-gb.html",
+   "checked": "2026-12-14"
+  }
+ ],
+ "machchafushi-island-resort-maldives": [
+  {
+   "source": "Booking.com",
+   "score": 9.3,
+   "scale": 10,
+   "reviews": 313,
+   "url": "https://www.booking.com/hotel/mv/centara-grand-island-resort-spa-maldives.en-gb.html",
+   "checked": "2026-12-11"
+  }
+ ],
  "mahali-mzuri": [
   {
    "source": "Booking.com",
@@ -15475,6 +16467,52 @@
    "reviews": 425,
    "url": "https://www.booking.com/hotel/fr/soclo.en-gb.html",
    "checked": "2026-12-04"
+  }
+ ],
+ "makunudu-island-maldives": [
+  {
+   "source": "Booking.com",
+   "score": 9.1,
+   "scale": 10,
+   "reviews": 157,
+   "url": "https://www.booking.com/hotel/mv/makunudu-island.en-gb.html",
+   "checked": "2026-12-11"
+  }
+ ],
+ "malahini-kuda-bandos": [
+  {
+   "source": "Booking.com",
+   "score": 8.4,
+   "scale": 10,
+   "reviews": 1269,
+   "url": "https://www.booking.com/hotel/mv/malahini-kuda-bandos-resort.en-gb.html",
+   "checked": "2026-12-11"
+  }
+ ],
+ "malangen-resort": [
+  {
+   "source": "Expedia",
+   "score": 8.6,
+   "scale": 10,
+   "reviews": 183,
+   "url": "https://www.expedia.co.uk/Balsfjord-Hotels-Malangen-Resort.h7862730.Hotel-Information",
+   "checked": "2026-12-14"
+  },
+  {
+   "source": "Hotels.com",
+   "score": 8.6,
+   "scale": 10,
+   "reviews": 181,
+   "url": "https://uk.hotels.com/ho454109/malangen-resort-balsfjord-norway/",
+   "checked": "2026-12-14"
+  },
+  {
+   "source": "Booking.com",
+   "score": 8.1,
+   "scale": 10,
+   "reviews": 618,
+   "url": "https://www.booking.com/hotel/no/malangen-resort.en-gb.html",
+   "checked": "2026-12-14"
   }
  ],
  "malat-weingut-und-hotel": [
@@ -15950,6 +16988,26 @@
    "checked": "2026-12-05"
   }
  ],
+ "medhufushi-island-resort": [
+  {
+   "source": "Booking.com",
+   "score": 8.4,
+   "scale": 10,
+   "reviews": 56,
+   "url": "https://www.booking.com/hotel/mv/medhufushi-island-resort.en-gb.html",
+   "checked": "2026-12-11"
+  }
+ ],
+ "meeru-island-resort-spa": [
+  {
+   "source": "Booking.com",
+   "score": 9.3,
+   "scale": 10,
+   "reviews": 989,
+   "url": "https://www.booking.com/hotel/mv/meeru-island-resort-amp-spa.en-gb.html",
+   "checked": "2026-12-11"
+  }
+ ],
  "melia-fuerteventura": [
   {
    "source": "Booking.com",
@@ -16050,6 +17108,16 @@
    "checked": "2026-12-04"
   }
  ],
+ "melia-whale-lagoon-maldives": [
+  {
+   "source": "Booking.com",
+   "score": 9.1,
+   "scale": 10,
+   "reviews": 37,
+   "url": "https://www.booking.com/hotel/mv/melia-whale-lagoon-maldivas.en-gb.html",
+   "checked": "2026-12-11"
+  }
+ ],
  "memmo-principe-real": [
   {
    "source": "Condé Nast Traveller",
@@ -16120,6 +17188,16 @@
    "reviews": 311,
    "url": "https://www.expedia.co.uk/Barcelona-Hotels-Mercer-Hotel-Barcelona.h15291443.Hotel-Information",
    "checked": "2026-12-05"
+  }
+ ],
+ "mercure-maldives-kooddoo-resort": [
+  {
+   "source": "Booking.com",
+   "score": 8.8,
+   "scale": 10,
+   "reviews": 46,
+   "url": "https://www.booking.com/hotel/mv/mercure-maldives-kooddoo-resort.en-gb.html",
+   "checked": "2026-12-11"
   }
  ],
  "mercure-paris-montmartre-sacre-coeur": [
@@ -16200,6 +17278,16 @@
    "reviews": 63,
    "url": "https://www.expedia.co.uk/Singapore-Hotels-METT-Singapore.h121855402.Hotel-Information",
    "checked": "2026-12-05"
+  }
+ ],
+ "meyyafushi-maldives": [
+  {
+   "source": "Booking.com",
+   "score": 9.9,
+   "scale": 10,
+   "reviews": 7,
+   "url": "https://www.booking.com/hotel/mv/meyyafushi-maldives.en-gb.html",
+   "checked": "2026-12-11"
   }
  ],
  "mgm-cotai": [
@@ -16543,6 +17631,26 @@
    "checked": "2026-12-05"
   }
  ],
+ "nala-maldives-by-jawakara": [
+  {
+   "source": "Booking.com",
+   "score": 1,
+   "scale": 10,
+   "reviews": 1,
+   "url": "https://www.booking.com/hotel/mv/nala-maldives-by-jawakara.en-gb.html",
+   "checked": "2026-12-11"
+  }
+ ],
+ "naladhu-private-island-maldives": [
+  {
+   "source": "Booking.com",
+   "score": 9.8,
+   "scale": 10,
+   "reviews": 21,
+   "url": "https://www.booking.com/hotel/mv/naladhu-maldives.en-gb.html",
+   "checked": "2026-12-11"
+  }
+ ],
  "namale-the-fiji-islands-resort-and-spa": [
   {
    "source": "Booking.com",
@@ -16653,6 +17761,36 @@
    "checked": "2026-12-06"
   }
  ],
+ "nh-collection-maldives-havodda-resort": [
+  {
+   "source": "Booking.com",
+   "score": 8.8,
+   "scale": 10,
+   "reviews": 22,
+   "url": "https://www.booking.com/hotel/mv/nh-collection-havodda-maldives.en-gb.html",
+   "checked": "2026-12-11"
+  }
+ ],
+ "nh-collection-maldives-reethi-resort": [
+  {
+   "source": "Booking.com",
+   "score": 9.1,
+   "scale": 10,
+   "reviews": 138,
+   "url": "https://www.booking.com/hotel/mv/nh-collection-maldives-reethi-resort.en-gb.html",
+   "checked": "2026-12-11"
+  }
+ ],
+ "nh-maldives-kuda-rah-resort": [
+  {
+   "source": "Booking.com",
+   "score": 8.8,
+   "scale": 10,
+   "reviews": 93,
+   "url": "https://www.booking.com/hotel/mv/nh-maldives-kuda-rah-resort.en-gb.html",
+   "checked": "2026-12-11"
+  }
+ ],
  "niccolo-chengdu": [
   {
    "source": "Trip.com",
@@ -16661,6 +17799,16 @@
    "reviews": 6326,
    "url": "https://www.trip.com/hotels/chengdu-hotel-detail-1666127/niccolo-chengdu/",
    "checked": "2026-12-06"
+  }
+ ],
+ "nika-island-resort-spa": [
+  {
+   "source": "Booking.com",
+   "score": 9.1,
+   "scale": 10,
+   "reviews": 132,
+   "url": "https://www.booking.com/hotel/mv/nika-island-resort-amp-spa-maldives.en-gb.html",
+   "checked": "2026-12-11"
   }
  ],
  "nine-skies": [
@@ -16740,6 +17888,46 @@
    "reviews": 706,
    "url": "https://www.booking.com/hotel/ca/nita-lake-lodge.en-gb.html",
    "checked": "2026-12-04"
+  }
+ ],
+ "niva-dhigali-maldives": [
+  {
+   "source": "Booking.com",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 219,
+   "url": "https://www.booking.com/hotel/mv/dhigali-maldives.en-gb.html",
+   "checked": "2026-12-11"
+  }
+ ],
+ "niva-kuramathi": [
+  {
+   "source": "Booking.com",
+   "score": 9.3,
+   "scale": 10,
+   "reviews": 823,
+   "url": "https://www.booking.com/hotel/mv/kuramathi-island-resort.en-gb.html",
+   "checked": "2026-12-11"
+  }
+ ],
+ "niva-kurumba-maldives": [
+  {
+   "source": "Booking.com",
+   "score": 9.1,
+   "scale": 10,
+   "reviews": 1335,
+   "url": "https://www.booking.com/hotel/mv/kurumba-maldives.en-gb.html",
+   "checked": "2026-12-11"
+  }
+ ],
+ "niva-velassaru-maldives": [
+  {
+   "source": "Booking.com",
+   "score": 9.3,
+   "scale": 10,
+   "reviews": 570,
+   "url": "https://www.booking.com/hotel/mv/velassaru-maldives.en-gb.html",
+   "checked": "2026-12-11"
   }
  ],
  "no-1-pery-square": [
@@ -16826,6 +18014,16 @@
    "checked": "2026-12-04"
   }
  ],
+ "noku-maldives": [
+  {
+   "source": "Booking.com",
+   "score": 9.5,
+   "scale": 10,
+   "reviews": 74,
+   "url": "https://www.booking.com/hotel/mv/noku-maldives-vignette-collection-an-ihg-hotel.en-gb.html",
+   "checked": "2026-12-11"
+  }
+ ],
  "noma-milos": [
   {
    "source": "Booking.com",
@@ -16860,6 +18058,70 @@
    "reviews": 7,
    "url": "https://www.expedia.co.uk/Mykonos-Hotels-Nomad-Mykonos.h67525631.Hotel-Information",
    "checked": "2026-12-05"
+  }
+ ],
+ "nooe-maldives-kunaavashi": [
+  {
+   "source": "Booking.com",
+   "score": 9.1,
+   "scale": 10,
+   "reviews": 806,
+   "url": "https://www.booking.com/hotel/mv/kunaavashi-resort-amp-spa.en-gb.html",
+   "checked": "2026-12-11"
+  }
+ ],
+ "northern-lights-ranch": [
+  {
+   "source": "Booking.com",
+   "score": 9.5,
+   "scale": 10,
+   "reviews": 447,
+   "url": "https://www.booking.com/hotel/fi/northern-lights-ranch.en-gb.html",
+   "checked": "2026-12-14"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.6,
+   "scale": 10,
+   "reviews": 109,
+   "url": "https://www.expedia.co.uk/Kittila-Hotels-Northern-Lights-Ranch.h20171667.Hotel-Information",
+   "checked": "2026-12-14"
+  },
+  {
+   "source": "Hotels.com",
+   "score": 9.6,
+   "scale": 10,
+   "reviews": 106,
+   "url": "https://uk.hotels.com/ho646493344/northern-lights-ranch-koengaes-finland/",
+   "checked": "2026-12-14"
+  }
+ ],
+ "nova-maldives": [
+  {
+   "source": "Booking.com",
+   "score": 9.3,
+   "scale": 10,
+   "reviews": 288,
+   "url": "https://www.booking.com/hotel/mv/nova-maldives-vakarufalhi.en-gb.html",
+   "checked": "2026-12-11"
+  }
+ ],
+ "nova-skyland-hotel": [
+  {
+   "source": "Expedia",
+   "score": 9.6,
+   "scale": 10,
+   "reviews": 309,
+   "url": "https://www.expedia.co.uk/Rovaniemi-Hotels-Nova-Skyland-Hotel.h21030116.Hotel-Information",
+   "checked": "2026-12-14"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 846,
+   "url": "https://www.booking.com/hotel/fi/nova-skyland.en-gb.html",
+   "checked": "2026-12-14"
   }
  ],
  "novotel-amsterdam-city": [
@@ -17066,6 +18328,16 @@
    "checked": "2026-12-05"
   }
  ],
+ "oaga-art-resort": [
+  {
+   "source": "Booking.com",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 261,
+   "url": "https://www.booking.com/hotel/mv/oaga-art-resort.en-gb.html",
+   "checked": "2026-12-11"
+  }
+ ],
  "oberoi-beach-resort-sahl-hasheesh": [
   {
    "source": "The Telegraph",
@@ -17101,6 +18373,46 @@
    "reviews": 579,
    "url": "https://www.booking.com/hotel/eg/the-oberoi-sahl-hasheesh-hurghada.en-gb.html",
    "checked": "2026-12-04"
+  }
+ ],
+ "oblu-nature-helengeli": [
+  {
+   "source": "Booking.com",
+   "score": 9.1,
+   "scale": 10,
+   "reviews": 497,
+   "url": "https://www.booking.com/hotel/mv/oblu-at-helengeli-by-atmosphere.en-gb.html",
+   "checked": "2026-12-11"
+  }
+ ],
+ "oblu-select-lobigili": [
+  {
+   "source": "Booking.com",
+   "score": 9.7,
+   "scale": 10,
+   "reviews": 386,
+   "url": "https://www.booking.com/hotel/mv/oblu-select-lobigili.en-gb.html",
+   "checked": "2026-12-11"
+  }
+ ],
+ "oblu-select-sangeli": [
+  {
+   "source": "Booking.com",
+   "score": 9.3,
+   "scale": 10,
+   "reviews": 675,
+   "url": "https://www.booking.com/hotel/mv/oblu-select-sangeli.en-gb.html",
+   "checked": "2026-12-11"
+  }
+ ],
+ "oblu-xperience-ailafushi": [
+  {
+   "source": "Booking.com",
+   "score": 9.1,
+   "scale": 10,
+   "reviews": 1899,
+   "url": "https://www.booking.com/hotel/mv/oblu-xperience-ailafushi.en-gb.html",
+   "checked": "2026-12-11"
   }
  ],
  "ocean-house": [
@@ -17367,6 +18679,16 @@
    "checked": "2026-12-05"
   }
  ],
+ "outrigger-maldives-maafushivaru-resort": [
+  {
+   "source": "Booking.com",
+   "score": 9.6,
+   "scale": 10,
+   "reviews": 52,
+   "url": "https://www.booking.com/hotel/mv/maafushivaru-maldives.en-gb.html",
+   "checked": "2026-12-11"
+  }
+ ],
  "oyado-the-earth": [
   {
    "source": "Booking.com",
@@ -17375,6 +18697,16 @@
    "reviews": 3,
    "url": "https://www.booking.com/hotel/jp/yu-su-the-earth.en-gb.html",
    "checked": "2026-12-05"
+  }
+ ],
+ "ozen-life-maadhoo": [
+  {
+   "source": "Booking.com",
+   "score": 9.1,
+   "scale": 10,
+   "reviews": 159,
+   "url": "https://www.booking.com/hotel/mv/ozen-life-maadhoo.en-gb.html",
+   "checked": "2026-12-11"
   }
  ],
  "paac-ciekocinko-hotel-resort-wellness": [
@@ -18516,6 +19848,16 @@
    "checked": "2026-12-06"
   }
  ],
+ "pullman-maldives-maamutaa-resort": [
+  {
+   "source": "Booking.com",
+   "score": 9.3,
+   "scale": 10,
+   "reviews": 53,
+   "url": "https://www.booking.com/hotel/mv/pullman-maldives-maamutaa-resort.en-gb.html",
+   "checked": "2026-12-11"
+  }
+ ],
  "pullman-phu-quoc-beach-resort": [
   {
    "source": "Expedia",
@@ -18683,6 +20025,16 @@
    "checked": "2026-12-04"
   }
  ],
+ "raaya-by-atmosphere": [
+  {
+   "source": "Booking.com",
+   "score": 9.2,
+   "scale": 10,
+   "reviews": 336,
+   "url": "https://www.booking.com/hotel/mv/raaya-maldives.en-gb.html",
+   "checked": "2026-12-11"
+  }
+ ],
  "radisson-blu-resort-cam-ranh": [
   {
    "source": "Expedia",
@@ -18793,6 +20145,26 @@
    "checked": "2026-12-06"
   }
  ],
+ "rah-gili-maldives": [
+  {
+   "source": "Booking.com",
+   "score": 7.2,
+   "scale": 10,
+   "reviews": 11,
+   "url": "https://www.booking.com/hotel/mv/rah-gili-maldives.en-gb.html",
+   "checked": "2026-12-11"
+  }
+ ],
+ "rahaa-resort": [
+  {
+   "source": "Booking.com",
+   "score": 3.3,
+   "scale": 10,
+   "reviews": 3,
+   "url": "https://www.booking.com/hotel/mv/rahaa-resort.en-gb.html",
+   "checked": "2026-12-11"
+  }
+ ],
  "ramada-by-wyndham-lahore-gulberg-ii": [
   {
    "source": "Expedia",
@@ -18853,6 +20225,16 @@
    "reviews": 725,
    "url": "https://www.expedia.co.uk/Krabi-Hotels-Rayavadee.h874163.Hotel-Information",
    "checked": "2026-12-05"
+  }
+ ],
+ "reethi-faru-resort": [
+  {
+   "source": "Booking.com",
+   "score": 8.7,
+   "scale": 10,
+   "reviews": 133,
+   "url": "https://www.booking.com/hotel/mv/reethi-faru-resort.en-gb.html",
+   "checked": "2026-12-11"
   }
  ],
  "refinery-hotel": [
@@ -19271,6 +20653,16 @@
    "checked": "2026-12-05"
   }
  ],
+ "riu-palace-maldivas": [
+  {
+   "source": "Booking.com",
+   "score": 9.2,
+   "scale": 10,
+   "reviews": 249,
+   "url": "https://www.booking.com/hotel/mv/riu-palace-maldivas.en-gb.html",
+   "checked": "2026-12-11"
+  }
+ ],
  "rixos-premium-saadiyat-island": [
   {
    "source": "Booking.com",
@@ -19287,6 +20679,26 @@
    "reviews": 263,
    "url": "https://www.expedia.co.uk/Abu-Dhabi-Hotels-Rixos-Premium-Saadiyat-Island.h27521937.Hotel-Information",
    "checked": "2026-12-05"
+  }
+ ],
+ "robinson-club-maldives": [
+  {
+   "source": "Booking.com",
+   "score": 9.6,
+   "scale": 10,
+   "reviews": 24,
+   "url": "https://www.booking.com/hotel/mv/robinson-club-maldives.en-gb.html",
+   "checked": "2026-12-11"
+  }
+ ],
+ "robinson-noonu": [
+  {
+   "source": "Booking.com",
+   "score": 8.2,
+   "scale": 10,
+   "reviews": 9,
+   "url": "https://www.booking.com/hotel/mv/robinson-club-noonu.en-gb.html",
+   "checked": "2026-12-11"
   }
  ],
  "roca-nivaria-gh-tenerife": [
@@ -19778,6 +21190,16 @@
    "type": "critic"
   }
  ],
+ "royal-island-resort-maldives": [
+  {
+   "source": "Booking.com",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 1486,
+   "url": "https://www.booking.com/hotel/mv/royal-island-resort-spa.en-gb.html",
+   "checked": "2026-12-11"
+  }
+ ],
  "royal-malewane-south-africa": [
   {
    "source": "Booking.com",
@@ -19876,6 +21298,16 @@
    "checked": "2026-12-05"
   }
  ],
+ "safari-island-resort-maldives": [
+  {
+   "source": "Booking.com",
+   "score": 9.7,
+   "scale": 10,
+   "reviews": 23,
+   "url": "https://www.booking.com/hotel/mv/safari-island.en-gb.html",
+   "checked": "2026-12-11"
+  }
+ ],
  "saffire-freycinet-tasmania": [
   {
    "source": "Expedia",
@@ -19919,6 +21351,16 @@
    "reviews": 1000,
    "url": "https://uk.hotels.com/ho557668704/sagamore-pendry-baltimore-baltimore-united-states-of-america/",
    "checked": "2026-12-04"
+  }
+ ],
+ "saii-lagoon-maldives-curio-collection-by-hilton": [
+  {
+   "source": "Booking.com",
+   "score": 8.8,
+   "scale": 10,
+   "reviews": 267,
+   "url": "https://www.booking.com/hotel/mv/saii-lagoon-maldives-curio-collection-by-hilton.en-gb.html",
+   "checked": "2026-12-11"
   }
  ],
  "sal-salis-ningaloo-reef-safari-camp": [
@@ -20060,6 +21502,16 @@
    "checked": "2026-12-05"
   }
  ],
+ "sandies-bathala-maldives": [
+  {
+   "source": "Booking.com",
+   "score": 9.1,
+   "scale": 10,
+   "reviews": 104,
+   "url": "https://www.booking.com/hotel/mv/sandies-bathala.en-gb.html",
+   "checked": "2026-12-11"
+  }
+ ],
  "sani-asterias": [
   {
    "source": "Expedia",
@@ -20116,6 +21568,24 @@
    "reviews": 207,
    "url": "https://www.booking.com/hotel/it/santa-caterina-amalfi.en-gb.html",
    "checked": "2026-12-04"
+  }
+ ],
+ "santa-s-igloos-arctic-circle": [
+  {
+   "source": "Booking.com",
+   "score": 9,
+   "scale": 10,
+   "reviews": 388,
+   "url": "https://www.booking.com/hotel/fi/santas-igloos-arctic-circle.en-gb.html",
+   "checked": "2026-12-14"
+  },
+  {
+   "source": "Hotels.com",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 395,
+   "url": "https://uk.hotels.com/ho867771840/santa-s-igloos-arctic-circle-rovaniemi-finland/",
+   "checked": "2026-12-14"
   }
  ],
  "santa-teresa-rio-mgallery": [
@@ -20604,6 +22074,16 @@
    "checked": "2026-12-06"
   }
  ],
+ "sheraton-maldives-full-moon-resort-spa": [
+  {
+   "source": "Booking.com",
+   "score": 9.1,
+   "scale": 10,
+   "reviews": 769,
+   "url": "https://www.booking.com/hotel/mv/sheraton-maldives-full-moon-resort-amp-spa.en-gb.html",
+   "checked": "2026-12-11"
+  }
+ ],
  "sheraton-senggigi-beach-resort": [
   {
    "source": "Expedia",
@@ -20975,6 +22455,16 @@
    "checked": "2026-12-04"
   }
  ],
+ "siyam-world-maldives": [
+  {
+   "source": "Booking.com",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 622,
+   "url": "https://www.booking.com/hotel/mv/siyam-world-maldives.en-gb.html",
+   "checked": "2026-12-11"
+  }
+ ],
  "skyra-retreat": [
   {
    "source": "Condé Nast Traveller",
@@ -21037,6 +22527,16 @@
    "checked": "2026-12-04",
    "byline": "Paul Sullivan",
    "type": "critic"
+  }
+ ],
+ "so-maldives": [
+  {
+   "source": "Booking.com",
+   "score": 8.2,
+   "scale": 10,
+   "reviews": 144,
+   "url": "https://www.booking.com/hotel/mv/so-maldives.en-gb.html",
+   "checked": "2026-12-11"
   }
  ],
  "sofitel-baru-cartagena-beach-resort": [
@@ -21305,6 +22805,32 @@
    "checked": "2026-12-05"
   }
  ],
+ "sorrisniva-igloo-hotel": [
+  {
+   "source": "Expedia",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 78,
+   "url": "https://www.expedia.co.uk/Alta-Hotels-Sorrisniva-Igloo-Hotel.h19656440.Hotel-Information",
+   "checked": "2026-12-14"
+  },
+  {
+   "source": "Hotels.com",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 78,
+   "url": "https://uk.hotels.com/ho630006080/sorrisniva-igloo-hotel-alta-norway/",
+   "checked": "2026-12-14"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.1,
+   "scale": 10,
+   "reviews": 155,
+   "url": "https://www.booking.com/hotel/no/sorrisniva-iglo.en-gb.html",
+   "checked": "2026-12-14"
+  }
+ ],
  "spa-and-golf-hotel-weimarer-land": [
   {
    "source": "Booking.com",
@@ -21477,6 +23003,32 @@
    "reviews": 6,
    "url": "https://www.expedia.co.uk/The-St-Regis-Red-Sea-Resort.h100148700.Hotel-Information",
    "checked": "2026-12-05"
+  }
+ ],
+ "star-arctic-hotel": [
+  {
+   "source": "Expedia",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 274,
+   "url": "https://www.expedia.co.uk/Saariselka-Hotels-Star-Arctic-Hotel.h19362341.Hotel-Information",
+   "checked": "2026-12-14"
+  },
+  {
+   "source": "Hotels.com",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 274,
+   "url": "https://uk.hotels.com/ho620594912/star-arctic-hotel-saariselka-finland/",
+   "checked": "2026-12-14"
+  },
+  {
+   "source": "Booking.com",
+   "score": 8.9,
+   "scale": 10,
+   "reviews": 318,
+   "url": "https://www.booking.com/hotel/fi/star-arctic.en-gb.html",
+   "checked": "2026-12-14"
   }
  ],
  "star-tower-studio-city-macao": [
@@ -21730,6 +23282,56 @@
    "checked": "2026-12-05"
   }
  ],
+ "summer-island-maldives": [
+  {
+   "source": "Booking.com",
+   "score": 9.2,
+   "scale": 10,
+   "reviews": 1281,
+   "url": "https://www.booking.com/hotel/mv/summer-island-maldives.en-gb.html",
+   "checked": "2026-12-11"
+  }
+ ],
+ "sun-siyam-iru-fushi": [
+  {
+   "source": "Booking.com",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 485,
+   "url": "https://www.booking.com/hotel/mv/iru-fushi-beach-amp-spa-maldives.en-gb.html",
+   "checked": "2026-12-11"
+  }
+ ],
+ "sun-siyam-iru-veli": [
+  {
+   "source": "Booking.com",
+   "score": 9.2,
+   "scale": 10,
+   "reviews": 391,
+   "url": "https://www.booking.com/hotel/mv/sun-aqua-iru-veli.en-gb.html",
+   "checked": "2026-12-11"
+  }
+ ],
+ "sun-siyam-olhuveli": [
+  {
+   "source": "Booking.com",
+   "score": 9.2,
+   "scale": 10,
+   "reviews": 2602,
+   "url": "https://www.booking.com/hotel/mv/olhuveli-beach-and-spa-resort.en-gb.html",
+   "checked": "2026-12-11"
+  }
+ ],
+ "sun-siyam-vilu-reef": [
+  {
+   "source": "Booking.com",
+   "score": 9.3,
+   "scale": 10,
+   "reviews": 543,
+   "url": "https://www.booking.com/hotel/mv/villi-reef-beach-and-spa-resort.en-gb.html",
+   "checked": "2026-12-11"
+  }
+ ],
  "sunny-valley-mountain-lodge": [
   {
    "source": "Booking.com",
@@ -21837,6 +23439,26 @@
    "reviews": 770,
    "url": "https://www.expedia.co.uk/London-Hotels-Taj-51-Buckingham-Gate.h8563.Hotel-Information",
    "checked": "2026-12-04"
+  }
+ ],
+ "taj-coral-reef-resort-spa": [
+  {
+   "source": "Booking.com",
+   "score": 9,
+   "scale": 10,
+   "reviews": 192,
+   "url": "https://www.booking.com/hotel/mv/vivanta-by-taj-coral-reef.en-gb.html",
+   "checked": "2026-12-11"
+  }
+ ],
+ "taj-exotica-resort-spa-maldives": [
+  {
+   "source": "Booking.com",
+   "score": 9.1,
+   "scale": 10,
+   "reviews": 229,
+   "url": "https://www.booking.com/hotel/mv/taj-exotica-resort-spa.en-gb.html",
+   "checked": "2026-12-11"
   }
  ],
  "taj-lake-palace-udaipur": [
@@ -22095,6 +23717,16 @@
    "reviews": 1,
    "url": "https://www.expedia.co.uk/Hua-Hin-Hotels-The-Barai-Hua-Hin.h127373882.Hotel-Information",
    "checked": "2026-12-05"
+  }
+ ],
+ "the-barefoot-eco-hotel": [
+  {
+   "source": "Booking.com",
+   "score": 8.6,
+   "scale": 10,
+   "reviews": 36,
+   "url": "https://www.booking.com/hotel/mv/the-barefoot-eco.en-gb.html",
+   "checked": "2026-12-11"
   }
  ],
  "the-beaumont-hotel": [
@@ -23784,6 +25416,16 @@
    "checked": "2026-12-05"
   }
  ],
+ "the-residence-maldives-at-dhigurah": [
+  {
+   "source": "Booking.com",
+   "score": 8.7,
+   "scale": 10,
+   "reviews": 88,
+   "url": "https://www.booking.com/hotel/mv/the-residence-maldives-at-dhigurah.en-gb.html",
+   "checked": "2026-12-11"
+  }
+ ],
  "the-ritz-carlton-beijing": [
   {
    "source": "Trip.com",
@@ -24885,6 +26527,16 @@
    "checked": "2026-12-06"
   }
  ],
+ "the-westin-maldives-miriandhoo-resort": [
+  {
+   "source": "Booking.com",
+   "score": 8.9,
+   "scale": 10,
+   "reviews": 23,
+   "url": "https://www.booking.com/hotel/mv/the-westin-maldives-miriandhoo-resort.en-gb.html",
+   "checked": "2026-12-11"
+  }
+ ],
  "the-westin-palace-milan": [
   {
    "source": "The Telegraph",
@@ -25041,6 +26693,16 @@
    "reviews": 2,
    "url": "https://www.booking.com/hotel/au/thorngrove-manor-stirling1.en-gb.html",
    "checked": "2026-12-05"
+  }
+ ],
+ "thulhagiri-island-resort-spa": [
+  {
+   "source": "Booking.com",
+   "score": 8.8,
+   "scale": 10,
+   "reviews": 9,
+   "url": "https://www.booking.com/hotel/mv/thulhagiri-island-resort-amp-spa.en-gb.html",
+   "checked": "2026-12-11"
   }
  ],
  "thyme": [
@@ -25243,6 +26905,51 @@
    "reviews": 1003,
    "url": "https://www.expedia.co.uk/Boston-Hotels-TownePlace-Suites-Boston-Logan-AirportChelsea.h9312529.Hotel-Information",
    "checked": "2026-12-06"
+  }
+ ],
+ "treehotel": [
+  {
+   "source": "Expedia",
+   "score": 9.2,
+   "scale": 10,
+   "reviews": 75,
+   "url": "https://www.expedia.co.uk/Lulea-Hotels-Tree-Hotel.h7749094.Hotel-Information",
+   "checked": "2026-12-14"
+  },
+  {
+   "source": "Booking.com",
+   "score": 8.9,
+   "scale": 10,
+   "reviews": 75,
+   "url": "https://www.booking.com/hotel/se/treehotel.en-gb.html",
+   "checked": "2026-12-14"
+  },
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/haras/treehotel",
+   "checked": "2026-12-14",
+   "type": "critic"
+  },
+  {
+   "source": "The Telegraph",
+   "score": 9,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/europe/sweden/swedish-lapland/hotels/treehotel-hotel/",
+   "checked": "2026-12-14",
+   "byline": "Mary Lussiana",
+   "type": "critic"
+  },
+  {
+   "source": "Hotels.com",
+   "score": 9.2,
+   "scale": 10,
+   "reviews": 75,
+   "url": "https://uk.hotels.com/ho452094/tree-hotel-harads-sweden/",
+   "checked": "2026-12-14"
   }
  ],
  "troutbeck": [
@@ -25511,6 +27218,16 @@
    "type": "critic"
   }
  ],
+ "v-villas-maldives-at-mirihi": [
+  {
+   "source": "Booking.com",
+   "score": 9.8,
+   "scale": 10,
+   "reviews": 7,
+   "url": "https://www.booking.com/hotel/mv/mirihi-island-resort.en-gb.html",
+   "checked": "2026-12-11"
+  }
+ ],
  "valverde-lisboa-hotel-garden-relais-chateaux": [
   {
    "source": "Booking.com",
@@ -25527,6 +27244,16 @@
    "reviews": 555,
    "url": "https://www.expedia.co.uk/Lisbon-District-Hotels-Valverde-Hotel.h8392275.Hotel-Information",
    "checked": "2026-12-05"
+  }
+ ],
+ "varu-by-atmosphere": [
+  {
+   "source": "Booking.com",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 664,
+   "url": "https://www.booking.com/hotel/mv/varu-by-atmosphere.en-gb.html",
+   "checked": "2026-12-11"
   }
  ],
  "vazisubani-estate": [
@@ -25711,6 +27438,16 @@
    "checked": "2026-12-05"
   }
  ],
+ "vilamendhoo-island-resort-spa": [
+  {
+   "source": "Booking.com",
+   "score": 9.3,
+   "scale": 10,
+   "reviews": 298,
+   "url": "https://www.booking.com/hotel/mv/vilamendhoo-island-resort-amp-spa.en-gb.html",
+   "checked": "2026-12-11"
+  }
+ ],
  "villa-32": [
   {
    "source": "Booking.com",
@@ -25884,6 +27621,16 @@
    "checked": "2026-12-05"
   }
  ],
+ "villa-nautica-maldives": [
+  {
+   "source": "Booking.com",
+   "score": 9,
+   "scale": 10,
+   "reviews": 2781,
+   "url": "https://www.booking.com/hotel/mv/paradise-island-resort-spa.en-gb.html",
+   "checked": "2026-12-11"
+  }
+ ],
  "villa-orsula-dubrovnik": [
   {
    "source": "Booking.com",
@@ -25892,6 +27639,16 @@
    "reviews": 1,
    "url": "https://www.booking.com/hotel/hr/villa-orsula-dubrovnik.en-gb.html",
    "checked": "2026-12-05"
+  }
+ ],
+ "villa-park-sun-island": [
+  {
+   "source": "Booking.com",
+   "score": 8.8,
+   "scale": 10,
+   "reviews": 653,
+   "url": "https://www.booking.com/hotel/mv/sun-island-resort-spa.en-gb.html",
+   "checked": "2026-12-11"
   }
  ],
  "villa-petrusse": [
@@ -26511,6 +28268,86 @@
    "checked": "2026-12-04"
   }
  ],
+ "wilderness-hotel-inari": [
+  {
+   "source": "Expedia",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 450,
+   "url": "https://www.expedia.co.uk/Inari-Hotels-Wilderness-Hotel-Inari.h24043653.Hotel-Information",
+   "checked": "2026-12-14"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9.3,
+   "scale": 10,
+   "reviews": 1766,
+   "url": "https://www.booking.com/hotel/fi/wilderness-inari.en-gb.html",
+   "checked": "2026-12-14"
+  }
+ ],
+ "wilderness-hotel-juutua": [
+  {
+   "source": "Booking.com",
+   "score": 9.1,
+   "scale": 10,
+   "reviews": 1330,
+   "url": "https://www.booking.com/hotel/fi/wilderness-juutua.en-gb.html",
+   "checked": "2026-12-14"
+  }
+ ],
+ "wilderness-hotel-muotka": [
+  {
+   "source": "Expedia",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 186,
+   "url": "https://www.expedia.co.uk/Sodankyla-Hotels-Wilderness-Hotel-Muotka.h24043751.Hotel-Information",
+   "checked": "2026-12-14"
+  },
+  {
+   "source": "Booking.com",
+   "score": 9,
+   "scale": 10,
+   "reviews": 530,
+   "url": "https://www.booking.com/hotel/fi/muotka-igloos.en-gb.html",
+   "checked": "2026-12-14"
+  },
+  {
+   "source": "Hotels.com",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 189,
+   "url": "https://uk.hotels.com/ho770400032/wilderness-hotel-muotka-igloos-sodankyla-finland/",
+   "checked": "2026-12-14"
+  }
+ ],
+ "wilderness-hotel-nellim": [
+  {
+   "source": "Booking.com",
+   "score": 8.9,
+   "scale": 10,
+   "reviews": 165,
+   "url": "https://www.booking.com/hotel/fi/wilderness-nellim.en-gb.html",
+   "checked": "2026-12-14"
+  },
+  {
+   "source": "Expedia",
+   "score": 9.2,
+   "scale": 10,
+   "reviews": 67,
+   "url": "https://www.expedia.co.uk/Inari-Hotels-Wilderness-Hotel-Nellim.h24043818.Hotel-Information",
+   "checked": "2026-12-14"
+  },
+  {
+   "source": "Hotels.com",
+   "score": 9.2,
+   "scale": 10,
+   "reviews": 67,
+   "url": "https://uk.hotels.com/ho770402176/wilderness-hotel-nellim-igloos-inari-finland/",
+   "checked": "2026-12-14"
+  }
+ ],
  "wymara-resort-villas-turks-and-caicos": [
   {
    "source": "Booking.com",
@@ -26683,6 +28520,16 @@
    "reviews": 1185,
    "url": "https://www.expedia.co.uk/Singapore-Hotels-YotelAir-Singapore-Changi-Airport.h37996413.Hotel-Information",
    "checked": "2026-12-06"
+  }
+ ],
+ "you-me-by-cocoon-maldives": [
+  {
+   "source": "Booking.com",
+   "score": 9.4,
+   "scale": 10,
+   "reviews": 164,
+   "url": "https://www.booking.com/hotel/mv/you-amp-me-maldives.en-gb.html",
+   "checked": "2026-12-11"
   }
  ],
  "yurbban-passage-hotel-spa": [
@@ -26882,1296 +28729,6 @@
    "reviews": 272,
    "url": "https://www.expedia.co.uk/Los-Cabos-Hotels-Casa-Del-Mar-Boutique-Resort-Spa.h11803507.Hotel-Information",
    "checked": "2026-12-05"
-  }
- ],
- "adaaran-club-rannalhi": [
-  {
-   "source": "Booking.com",
-   "score": 8.9,
-   "scale": 10,
-   "reviews": 235,
-   "url": "https://www.booking.com/hotel/mv/adaaran-club-rannalhi.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "adaaran-prestige-vadoo": [
-  {
-   "source": "Booking.com",
-   "score": 8.9,
-   "scale": 10,
-   "reviews": 368,
-   "url": "https://www.booking.com/hotel/mv/adaaran-prestige-vadoo.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "adaaran-prestige-water-villas": [
-  {
-   "source": "Booking.com",
-   "score": 9.4,
-   "scale": 10,
-   "reviews": 27,
-   "url": "https://www.booking.com/hotel/mv/adaaran-prestige-water-villas.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "adaaran-select-hudhuranfushi": [
-  {
-   "source": "Booking.com",
-   "score": 8.7,
-   "scale": 10,
-   "reviews": 172,
-   "url": "https://www.booking.com/hotel/mv/adaaran-select-hudhuranfushi.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "adaaran-select-meedhupparu": [
-  {
-   "source": "Booking.com",
-   "score": 9,
-   "scale": 10,
-   "reviews": 134,
-   "url": "https://www.booking.com/hotel/mv/adaaran-select-meedhupparu.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "ananea-madivaru-maldives": [
-  {
-   "source": "Booking.com",
-   "score": 9.2,
-   "scale": 10,
-   "reviews": 18,
-   "url": "https://www.booking.com/hotel/mv/ananea-madivaru-maldives.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "anantara-dhigu-maldives": [
-  {
-   "source": "Booking.com",
-   "score": 9.2,
-   "scale": 10,
-   "reviews": 145,
-   "url": "https://www.booking.com/hotel/mv/anantara-dhigu-maldives.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "anantara-veli-maldives": [
-  {
-   "source": "Booking.com",
-   "score": 9.2,
-   "scale": 10,
-   "reviews": 135,
-   "url": "https://www.booking.com/hotel/mv/anantara-veli-maldives.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "angsana-velavaru": [
-  {
-   "source": "Booking.com",
-   "score": 8.8,
-   "scale": 10,
-   "reviews": 407,
-   "url": "https://www.booking.com/hotel/mv/angsana-velavaru-all-inclusive-select.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "atmosphere-kanifushi-maldives": [
-  {
-   "source": "Booking.com",
-   "score": 9.4,
-   "scale": 10,
-   "reviews": 405,
-   "url": "https://www.booking.com/hotel/mv/atmosphere-kanifushi-maldives.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "avani-fares-maldives-resort": [
-  {
-   "source": "Booking.com",
-   "score": 8.7,
-   "scale": 10,
-   "reviews": 128,
-   "url": "https://www.booking.com/hotel/mv/avani-fares-maldives-resort.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "ayada-maldives": [
-  {
-   "source": "Booking.com",
-   "score": 9.6,
-   "scale": 10,
-   "reviews": 47,
-   "url": "https://www.booking.com/hotel/mv/ayada-maldives.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "baglioni-resort-maldives": [
-  {
-   "source": "Booking.com",
-   "score": 9.8,
-   "scale": 10,
-   "reviews": 34,
-   "url": "https://www.booking.com/hotel/mv/baglioni-restort-maldives.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "bandos-maldives": [
-  {
-   "source": "Booking.com",
-   "score": 9,
-   "scale": 10,
-   "reviews": 1244,
-   "url": "https://www.booking.com/hotel/mv/bandos-island-resort-spa.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "brennia-kottefaru": [
-  {
-   "source": "Booking.com",
-   "score": 8.7,
-   "scale": 10,
-   "reviews": 108,
-   "url": "https://www.booking.com/hotel/mv/brennia-kottefaru-kottefaru.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "canareef-resort-maldives": [
-  {
-   "source": "Booking.com",
-   "score": 9,
-   "scale": 10,
-   "reviews": 337,
-   "url": "https://www.booking.com/hotel/mv/canareef-resort-maldives.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "centara-grand-lagoon-maldives": [
-  {
-   "source": "Booking.com",
-   "score": 8.8,
-   "scale": 10,
-   "reviews": 68,
-   "url": "https://www.booking.com/hotel/mv/centara-grand-lagoon-maldives.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "centara-mirage-lagoon-maldives": [
-  {
-   "source": "Booking.com",
-   "score": 9,
-   "scale": 10,
-   "reviews": 86,
-   "url": "https://www.booking.com/hotel/mv/centara-mirage-lagoon-maldives.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "centara-ras-fushi-resort-spa": [
-  {
-   "source": "Booking.com",
-   "score": 8.8,
-   "scale": 10,
-   "reviews": 930,
-   "url": "https://www.booking.com/hotel/mv/centara-ras-fushi-resort-amp-spa-maldives.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "cinnamon-dhonveli-maldives": [
-  {
-   "source": "Booking.com",
-   "score": 9.2,
-   "scale": 10,
-   "reviews": 713,
-   "url": "https://www.booking.com/hotel/mv/chaaya-island-dhonveli.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "cinnamon-hakuraa-huraa": [
-  {
-   "source": "Booking.com",
-   "score": 9.2,
-   "scale": 10,
-   "reviews": 556,
-   "url": "https://www.booking.com/hotel/mv/chaaya-lagoon-hakuraa-huraa.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "cinnamon-velifushi-maldives": [
-  {
-   "source": "Booking.com",
-   "score": 9.4,
-   "scale": 10,
-   "reviews": 825,
-   "url": "https://www.booking.com/hotel/mv/cinnamon-velifushi-maldives-vaavu-atoll.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "coco-bodu-hithi-maldives": [
-  {
-   "source": "Booking.com",
-   "score": 8.9,
-   "scale": 10,
-   "reviews": 184,
-   "url": "https://www.booking.com/hotel/mv/coco-palm-bodu-hithi.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "coco-palm-dhuni-kolhu-maldives": [
-  {
-   "source": "Booking.com",
-   "score": 9.1,
-   "scale": 10,
-   "reviews": 65,
-   "url": "https://www.booking.com/hotel/mv/coco-palm-dhuni-kolhu.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "constance-halaveli": [
-  {
-   "source": "Booking.com",
-   "score": 9.8,
-   "scale": 10,
-   "reviews": 162,
-   "url": "https://www.booking.com/hotel/mv/constance-halaveli.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "constance-moofushi-maldives": [
-  {
-   "source": "Booking.com",
-   "score": 9.9,
-   "scale": 10,
-   "reviews": 284,
-   "url": "https://www.booking.com/hotel/mv/constance-moofushi-maldives-all-inclusive.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "cora-cora-maldives": [
-  {
-   "source": "Booking.com",
-   "score": 9.7,
-   "scale": 10,
-   "reviews": 47,
-   "url": "https://www.booking.com/hotel/mv/cora-cora-maldives-premium-all-inclusive-resort.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "dhawa-ihuru": [
-  {
-   "source": "Booking.com",
-   "score": 9.4,
-   "scale": 10,
-   "reviews": 249,
-   "url": "https://www.booking.com/hotel/mv/angsana-ihuru-all-inclusive-select.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "dhigufaru-island-resort": [
-  {
-   "source": "Booking.com",
-   "score": 8.9,
-   "scale": 10,
-   "reviews": 77,
-   "url": "https://www.booking.com/hotel/mv/dhigufaru-island-resort.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "diamonds-athuruga": [
-  {
-   "source": "Booking.com",
-   "score": 9.4,
-   "scale": 10,
-   "reviews": 85,
-   "url": "https://www.booking.com/hotel/mv/diamonds-athuruga-beach-amp-water-villas.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "diamonds-thudufushi": [
-  {
-   "source": "Booking.com",
-   "score": 9.3,
-   "scale": 10,
-   "reviews": 75,
-   "url": "https://www.booking.com/hotel/mv/diamonds-thudufushi-beach-amp-water-villas.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "dreamland-maldives": [
-  {
-   "source": "Booking.com",
-   "score": 9.5,
-   "scale": 10,
-   "reviews": 27,
-   "url": "https://www.booking.com/hotel/mv/dreamland-the-unique-sea-amp-lake-resor-47-spa.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "dusitd2-feydhoo-maldives": [
-  {
-   "source": "Booking.com",
-   "score": 9.4,
-   "scale": 10,
-   "reviews": 358,
-   "url": "https://www.booking.com/hotel/mv/dusitd2-feydhoo-maldives-all-inclusive-resort.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "dusit-thani-maldives": [
-  {
-   "source": "Booking.com",
-   "score": 9.4,
-   "scale": 10,
-   "reviews": 177,
-   "url": "https://www.booking.com/hotel/mv/dusit-thani-maldives.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "ellaidhoo-maldives-by-cinnamon": [
-  {
-   "source": "Booking.com",
-   "score": 9.1,
-   "scale": 10,
-   "reviews": 641,
-   "url": "https://www.booking.com/hotel/mv/chaaya-reef-ellaidhoo.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "embudu-village": [
-  {
-   "source": "Booking.com",
-   "score": 9,
-   "scale": 10,
-   "reviews": 468,
-   "url": "https://www.booking.com/hotel/mv/embudu-village-south-male-atoll.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "emerald-faarufushi-resort-spa": [
-  {
-   "source": "Booking.com",
-   "score": 9.9,
-   "scale": 10,
-   "reviews": 219,
-   "url": "https://www.booking.com/hotel/mv/faarufushi-maldives.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "emerald-maldives-resort-spa": [
-  {
-   "source": "Booking.com",
-   "score": 9.9,
-   "scale": 10,
-   "reviews": 612,
-   "url": "https://www.booking.com/hotel/mv/emerald-maldives-resort-amp-spa.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "eri-maldives": [
-  {
-   "source": "Booking.com",
-   "score": 9.3,
-   "scale": 10,
-   "reviews": 70,
-   "url": "https://www.booking.com/hotel/mv/eri-maldives.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "filitheyo-island-resort-maldives": [
-  {
-   "source": "Booking.com",
-   "score": 9,
-   "scale": 10,
-   "reviews": 42,
-   "url": "https://www.booking.com/hotel/mv/filitheyo-island-resort.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "fiyavalhu-resort-maldives": [
-  {
-   "source": "Booking.com",
-   "score": 7.7,
-   "scale": 10,
-   "reviews": 35,
-   "url": "https://www.booking.com/hotel/mv/fiyavalhu-maldives.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "furaveri-maldives": [
-  {
-   "source": "Booking.com",
-   "score": 9.3,
-   "scale": 10,
-   "reviews": 1139,
-   "url": "https://www.booking.com/hotel/mv/furaveri-island-resort-amp-spa.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "fushifaru-maldives": [
-  {
-   "source": "Booking.com",
-   "score": 9.7,
-   "scale": 10,
-   "reviews": 169,
-   "url": "https://www.booking.com/hotel/mv/fushifaru-maldives.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "gangehi-island-resort-spa": [
-  {
-   "source": "Booking.com",
-   "score": 9,
-   "scale": 10,
-   "reviews": 51,
-   "url": "https://www.booking.com/hotel/mv/gangehi-island-resort.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "grand-park-kodhipparu-maldives": [
-  {
-   "source": "Booking.com",
-   "score": 9,
-   "scale": 10,
-   "reviews": 760,
-   "url": "https://www.booking.com/hotel/mv/grand-park-kodhipparu-maldives.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "hard-rock-hotel-maldives": [
-  {
-   "source": "Booking.com",
-   "score": 9.1,
-   "scale": 10,
-   "reviews": 1447,
-   "url": "https://www.booking.com/hotel/mv/hard-rock-maldives.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "heritance-aarah": [
-  {
-   "source": "Booking.com",
-   "score": 9.7,
-   "scale": 10,
-   "reviews": 59,
-   "url": "https://www.booking.com/hotel/mv/heritance-aarah-raa-atoll.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "hideaway-beach-resort-spa": [
-  {
-   "source": "Booking.com",
-   "score": 9,
-   "scale": 10,
-   "reviews": 140,
-   "url": "https://www.booking.com/hotel/mv/island-hideaway-resort-spa-marina.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "hilton-maldives-amingiri-resort-spa": [
-  {
-   "source": "Booking.com",
-   "score": 9.4,
-   "scale": 10,
-   "reviews": 230,
-   "url": "https://www.booking.com/hotel/mv/hilton-maldives-amingiri-resort-spa.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "huvafen-fushi": [
-  {
-   "source": "Booking.com",
-   "score": 9.5,
-   "scale": 10,
-   "reviews": 74,
-   "url": "https://www.booking.com/hotel/mv/huvafen-fushi.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "ifuru-island-maldives": [
-  {
-   "source": "Booking.com",
-   "score": 9.3,
-   "scale": 10,
-   "reviews": 96,
-   "url": "https://www.booking.com/hotel/mv/ifuru-island-premium-all-inclusive-resort.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "ja-manafaru": [
-  {
-   "source": "Booking.com",
-   "score": 9.5,
-   "scale": 10,
-   "reviews": 148,
-   "url": "https://www.booking.com/hotel/mv/ja-manafaru-maldives.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "jawakara-islands-maldives": [
-  {
-   "source": "Booking.com",
-   "score": 9.5,
-   "scale": 10,
-   "reviews": 266,
-   "url": "https://www.booking.com/hotel/mv/jawakara-islands-maldives.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "jumeirah-olhahali-island": [
-  {
-   "source": "Booking.com",
-   "score": 9.3,
-   "scale": 10,
-   "reviews": 87,
-   "url": "https://www.booking.com/hotel/mv/jumeirah-maldives-olhahali-island.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "jw-marriott-maldives-kaafu-atoll-resort": [
-  {
-   "source": "Booking.com",
-   "score": 9,
-   "scale": 10,
-   "reviews": 23,
-   "url": "https://www.booking.com/hotel/mv/jw-marriott-kaafu-atoll-island-resort.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "jw-marriott-maldives-resort-spa": [
-  {
-   "source": "Booking.com",
-   "score": 8.9,
-   "scale": 10,
-   "reviews": 30,
-   "url": "https://www.booking.com/hotel/mv/jw-marriott-maldives-resortandspa.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "kandima-maldives": [
-  {
-   "source": "Booking.com",
-   "score": 8.7,
-   "scale": 10,
-   "reviews": 1220,
-   "url": "https://www.booking.com/hotel/mv/kandima-maldives.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "kandolhu-maldives": [
-  {
-   "source": "Booking.com",
-   "score": 9.8,
-   "scale": 10,
-   "reviews": 42,
-   "url": "https://www.booking.com/hotel/mv/kandolhu-island.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "kandooma-maldives": [
-  {
-   "source": "Booking.com",
-   "score": 8.8,
-   "scale": 10,
-   "reviews": 332,
-   "url": "https://www.booking.com/hotel/mv/holiday-inn-resort-kandooma-maldives.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "komandoo-island-resort": [
-  {
-   "source": "Booking.com",
-   "score": 9.4,
-   "scale": 10,
-   "reviews": 46,
-   "url": "https://www.booking.com/hotel/mv/komandoo-island-resort-amp-spa.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "kudafushi-resort-spa": [
-  {
-   "source": "Booking.com",
-   "score": 9.3,
-   "scale": 10,
-   "reviews": 152,
-   "url": "https://www.booking.com/hotel/mv/kudafushi-resort-amp-spa.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "kuredhivaru-resort-and-spa": [
-  {
-   "source": "Booking.com",
-   "score": 9.4,
-   "scale": 10,
-   "reviews": 185,
-   "url": "https://www.booking.com/hotel/mv/movenpick-resort-kuredhivaru-maldives.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "kuredu-island-resort-spa": [
-  {
-   "source": "Booking.com",
-   "score": 9.1,
-   "scale": 10,
-   "reviews": 166,
-   "url": "https://www.booking.com/hotel/mv/kuredu-island-resort-amp-spa.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "lily-beach-resort-spa": [
-  {
-   "source": "Booking.com",
-   "score": 9.4,
-   "scale": 10,
-   "reviews": 231,
-   "url": "https://www.booking.com/hotel/mv/lily-beach-resort-and-spa.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "machchafushi-island-resort-maldives": [
-  {
-   "source": "Booking.com",
-   "score": 9.3,
-   "scale": 10,
-   "reviews": 313,
-   "url": "https://www.booking.com/hotel/mv/centara-grand-island-resort-spa-maldives.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "makunudu-island-maldives": [
-  {
-   "source": "Booking.com",
-   "score": 9.1,
-   "scale": 10,
-   "reviews": 157,
-   "url": "https://www.booking.com/hotel/mv/makunudu-island.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "malahini-kuda-bandos": [
-  {
-   "source": "Booking.com",
-   "score": 8.4,
-   "scale": 10,
-   "reviews": 1269,
-   "url": "https://www.booking.com/hotel/mv/malahini-kuda-bandos-resort.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "medhufushi-island-resort": [
-  {
-   "source": "Booking.com",
-   "score": 8.4,
-   "scale": 10,
-   "reviews": 56,
-   "url": "https://www.booking.com/hotel/mv/medhufushi-island-resort.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "melia-whale-lagoon-maldives": [
-  {
-   "source": "Booking.com",
-   "score": 9.1,
-   "scale": 10,
-   "reviews": 37,
-   "url": "https://www.booking.com/hotel/mv/melia-whale-lagoon-maldivas.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "meyyafushi-maldives": [
-  {
-   "source": "Booking.com",
-   "score": 9.9,
-   "scale": 10,
-   "reviews": 7,
-   "url": "https://www.booking.com/hotel/mv/meyyafushi-maldives.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "naladhu-private-island-maldives": [
-  {
-   "source": "Booking.com",
-   "score": 9.8,
-   "scale": 10,
-   "reviews": 21,
-   "url": "https://www.booking.com/hotel/mv/naladhu-maldives.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "nala-maldives-by-jawakara": [
-  {
-   "source": "Booking.com",
-   "score": 1,
-   "scale": 10,
-   "reviews": 1,
-   "url": "https://www.booking.com/hotel/mv/nala-maldives-by-jawakara.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "nh-collection-maldives-havodda-resort": [
-  {
-   "source": "Booking.com",
-   "score": 8.8,
-   "scale": 10,
-   "reviews": 22,
-   "url": "https://www.booking.com/hotel/mv/nh-collection-havodda-maldives.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "nh-collection-maldives-reethi-resort": [
-  {
-   "source": "Booking.com",
-   "score": 9.1,
-   "scale": 10,
-   "reviews": 138,
-   "url": "https://www.booking.com/hotel/mv/nh-collection-maldives-reethi-resort.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "nh-maldives-kuda-rah-resort": [
-  {
-   "source": "Booking.com",
-   "score": 8.8,
-   "scale": 10,
-   "reviews": 93,
-   "url": "https://www.booking.com/hotel/mv/nh-maldives-kuda-rah-resort.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "nika-island-resort-spa": [
-  {
-   "source": "Booking.com",
-   "score": 9.1,
-   "scale": 10,
-   "reviews": 132,
-   "url": "https://www.booking.com/hotel/mv/nika-island-resort-amp-spa-maldives.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "niva-dhigali-maldives": [
-  {
-   "source": "Booking.com",
-   "score": 9.4,
-   "scale": 10,
-   "reviews": 219,
-   "url": "https://www.booking.com/hotel/mv/dhigali-maldives.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "niva-kuramathi": [
-  {
-   "source": "Booking.com",
-   "score": 9.3,
-   "scale": 10,
-   "reviews": 823,
-   "url": "https://www.booking.com/hotel/mv/kuramathi-island-resort.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "niva-kurumba-maldives": [
-  {
-   "source": "Booking.com",
-   "score": 9.1,
-   "scale": 10,
-   "reviews": 1335,
-   "url": "https://www.booking.com/hotel/mv/kurumba-maldives.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "niva-velassaru-maldives": [
-  {
-   "source": "Booking.com",
-   "score": 9.3,
-   "scale": 10,
-   "reviews": 570,
-   "url": "https://www.booking.com/hotel/mv/velassaru-maldives.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "noku-maldives": [
-  {
-   "source": "Booking.com",
-   "score": 9.5,
-   "scale": 10,
-   "reviews": 74,
-   "url": "https://www.booking.com/hotel/mv/noku-maldives-vignette-collection-an-ihg-hotel.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "nooe-maldives-kunaavashi": [
-  {
-   "source": "Booking.com",
-   "score": 9.1,
-   "scale": 10,
-   "reviews": 806,
-   "url": "https://www.booking.com/hotel/mv/kunaavashi-resort-amp-spa.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "nova-maldives": [
-  {
-   "source": "Booking.com",
-   "score": 9.3,
-   "scale": 10,
-   "reviews": 288,
-   "url": "https://www.booking.com/hotel/mv/nova-maldives-vakarufalhi.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "oaga-art-resort": [
-  {
-   "source": "Booking.com",
-   "score": 9.4,
-   "scale": 10,
-   "reviews": 261,
-   "url": "https://www.booking.com/hotel/mv/oaga-art-resort.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "oblu-nature-helengeli": [
-  {
-   "source": "Booking.com",
-   "score": 9.1,
-   "scale": 10,
-   "reviews": 497,
-   "url": "https://www.booking.com/hotel/mv/oblu-at-helengeli-by-atmosphere.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "oblu-select-lobigili": [
-  {
-   "source": "Booking.com",
-   "score": 9.7,
-   "scale": 10,
-   "reviews": 386,
-   "url": "https://www.booking.com/hotel/mv/oblu-select-lobigili.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "oblu-select-sangeli": [
-  {
-   "source": "Booking.com",
-   "score": 9.3,
-   "scale": 10,
-   "reviews": 675,
-   "url": "https://www.booking.com/hotel/mv/oblu-select-sangeli.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "oblu-xperience-ailafushi": [
-  {
-   "source": "Booking.com",
-   "score": 9.1,
-   "scale": 10,
-   "reviews": 1899,
-   "url": "https://www.booking.com/hotel/mv/oblu-xperience-ailafushi.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "outrigger-maldives-maafushivaru-resort": [
-  {
-   "source": "Booking.com",
-   "score": 9.6,
-   "scale": 10,
-   "reviews": 52,
-   "url": "https://www.booking.com/hotel/mv/maafushivaru-maldives.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "ozen-life-maadhoo": [
-  {
-   "source": "Booking.com",
-   "score": 9.1,
-   "scale": 10,
-   "reviews": 159,
-   "url": "https://www.booking.com/hotel/mv/ozen-life-maadhoo.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "pullman-maldives-maamutaa-resort": [
-  {
-   "source": "Booking.com",
-   "score": 9.3,
-   "scale": 10,
-   "reviews": 53,
-   "url": "https://www.booking.com/hotel/mv/pullman-maldives-maamutaa-resort.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "raaya-by-atmosphere": [
-  {
-   "source": "Booking.com",
-   "score": 9.2,
-   "scale": 10,
-   "reviews": 336,
-   "url": "https://www.booking.com/hotel/mv/raaya-maldives.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "rahaa-resort": [
-  {
-   "source": "Booking.com",
-   "score": 3.3,
-   "scale": 10,
-   "reviews": 3,
-   "url": "https://www.booking.com/hotel/mv/rahaa-resort.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "rah-gili-maldives": [
-  {
-   "source": "Booking.com",
-   "score": 7.2,
-   "scale": 10,
-   "reviews": 11,
-   "url": "https://www.booking.com/hotel/mv/rah-gili-maldives.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "riu-palace-maldivas": [
-  {
-   "source": "Booking.com",
-   "score": 9.2,
-   "scale": 10,
-   "reviews": 249,
-   "url": "https://www.booking.com/hotel/mv/riu-palace-maldivas.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "robinson-noonu": [
-  {
-   "source": "Booking.com",
-   "score": 8.2,
-   "scale": 10,
-   "reviews": 9,
-   "url": "https://www.booking.com/hotel/mv/robinson-club-noonu.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "royal-island-resort-maldives": [
-  {
-   "source": "Booking.com",
-   "score": 9.4,
-   "scale": 10,
-   "reviews": 1486,
-   "url": "https://www.booking.com/hotel/mv/royal-island-resort-spa.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "safari-island-resort-maldives": [
-  {
-   "source": "Booking.com",
-   "score": 9.7,
-   "scale": 10,
-   "reviews": 23,
-   "url": "https://www.booking.com/hotel/mv/safari-island.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "saii-lagoon-maldives-curio-collection-by-hilton": [
-  {
-   "source": "Booking.com",
-   "score": 8.8,
-   "scale": 10,
-   "reviews": 267,
-   "url": "https://www.booking.com/hotel/mv/saii-lagoon-maldives-curio-collection-by-hilton.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "sandies-bathala-maldives": [
-  {
-   "source": "Booking.com",
-   "score": 9.1,
-   "scale": 10,
-   "reviews": 104,
-   "url": "https://www.booking.com/hotel/mv/sandies-bathala.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "sheraton-maldives-full-moon-resort-spa": [
-  {
-   "source": "Booking.com",
-   "score": 9.1,
-   "scale": 10,
-   "reviews": 769,
-   "url": "https://www.booking.com/hotel/mv/sheraton-maldives-full-moon-resort-amp-spa.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "siyam-world-maldives": [
-  {
-   "source": "Booking.com",
-   "score": 9.4,
-   "scale": 10,
-   "reviews": 622,
-   "url": "https://www.booking.com/hotel/mv/siyam-world-maldives.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "so-maldives": [
-  {
-   "source": "Booking.com",
-   "score": 8.2,
-   "scale": 10,
-   "reviews": 144,
-   "url": "https://www.booking.com/hotel/mv/so-maldives.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "summer-island-maldives": [
-  {
-   "source": "Booking.com",
-   "score": 9.2,
-   "scale": 10,
-   "reviews": 1281,
-   "url": "https://www.booking.com/hotel/mv/summer-island-maldives.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "sun-siyam-iru-fushi": [
-  {
-   "source": "Booking.com",
-   "score": 9.4,
-   "scale": 10,
-   "reviews": 485,
-   "url": "https://www.booking.com/hotel/mv/iru-fushi-beach-amp-spa-maldives.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "sun-siyam-iru-veli": [
-  {
-   "source": "Booking.com",
-   "score": 9.2,
-   "scale": 10,
-   "reviews": 391,
-   "url": "https://www.booking.com/hotel/mv/sun-aqua-iru-veli.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "sun-siyam-olhuveli": [
-  {
-   "source": "Booking.com",
-   "score": 9.2,
-   "scale": 10,
-   "reviews": 2602,
-   "url": "https://www.booking.com/hotel/mv/olhuveli-beach-and-spa-resort.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "sun-siyam-vilu-reef": [
-  {
-   "source": "Booking.com",
-   "score": 9.3,
-   "scale": 10,
-   "reviews": 543,
-   "url": "https://www.booking.com/hotel/mv/villi-reef-beach-and-spa-resort.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "taj-coral-reef-resort-spa": [
-  {
-   "source": "Booking.com",
-   "score": 9,
-   "scale": 10,
-   "reviews": 192,
-   "url": "https://www.booking.com/hotel/mv/vivanta-by-taj-coral-reef.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "taj-exotica-resort-spa-maldives": [
-  {
-   "source": "Booking.com",
-   "score": 9.1,
-   "scale": 10,
-   "reviews": 229,
-   "url": "https://www.booking.com/hotel/mv/taj-exotica-resort-spa.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "the-barefoot-eco-hotel": [
-  {
-   "source": "Booking.com",
-   "score": 8.6,
-   "scale": 10,
-   "reviews": 36,
-   "url": "https://www.booking.com/hotel/mv/the-barefoot-eco.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "the-residence-maldives-at-dhigurah": [
-  {
-   "source": "Booking.com",
-   "score": 8.7,
-   "scale": 10,
-   "reviews": 88,
-   "url": "https://www.booking.com/hotel/mv/the-residence-maldives-at-dhigurah.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "the-westin-maldives-miriandhoo-resort": [
-  {
-   "source": "Booking.com",
-   "score": 8.9,
-   "scale": 10,
-   "reviews": 23,
-   "url": "https://www.booking.com/hotel/mv/the-westin-maldives-miriandhoo-resort.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "thulhagiri-island-resort-spa": [
-  {
-   "source": "Booking.com",
-   "score": 8.8,
-   "scale": 10,
-   "reviews": 9,
-   "url": "https://www.booking.com/hotel/mv/thulhagiri-island-resort-amp-spa.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "varu-by-atmosphere": [
-  {
-   "source": "Booking.com",
-   "score": 9.4,
-   "scale": 10,
-   "reviews": 664,
-   "url": "https://www.booking.com/hotel/mv/varu-by-atmosphere.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "villa-nautica-maldives": [
-  {
-   "source": "Booking.com",
-   "score": 9,
-   "scale": 10,
-   "reviews": 2781,
-   "url": "https://www.booking.com/hotel/mv/paradise-island-resort-spa.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "villa-park-sun-island": [
-  {
-   "source": "Booking.com",
-   "score": 8.8,
-   "scale": 10,
-   "reviews": 653,
-   "url": "https://www.booking.com/hotel/mv/sun-island-resort-spa.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "v-villas-maldives-at-mirihi": [
-  {
-   "source": "Booking.com",
-   "score": 9.8,
-   "scale": 10,
-   "reviews": 7,
-   "url": "https://www.booking.com/hotel/mv/mirihi-island-resort.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "reethi-faru-resort": [
-  {
-   "source": "Booking.com",
-   "score": 8.7,
-   "scale": 10,
-   "reviews": 133,
-   "url": "https://www.booking.com/hotel/mv/reethi-faru-resort.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "cocoon-maldives": [
-  {
-   "source": "Booking.com",
-   "score": 9.7,
-   "scale": 10,
-   "reviews": 167,
-   "url": "https://www.booking.com/hotel/mv/cocoon-maldives.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "fihalhohi-island-resort": [
-  {
-   "source": "Booking.com",
-   "score": 9.0,
-   "scale": 10,
-   "reviews": 36,
-   "url": "https://www.booking.com/hotel/mv/fihalhohi-island-resort.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "hotel-riu-atoll": [
-  {
-   "source": "Booking.com",
-   "score": 9.0,
-   "scale": 10,
-   "reviews": 228,
-   "url": "https://www.booking.com/hotel/mv/riu-atoll.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "joy-island-maldives-by-cocoon-collection": [
-  {
-   "source": "Booking.com",
-   "score": 9.5,
-   "scale": 10,
-   "reviews": 148,
-   "url": "https://www.booking.com/hotel/mv/joy-island.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "kagi-maldives-spa-island": [
-  {
-   "source": "Booking.com",
-   "score": 9.3,
-   "scale": 10,
-   "reviews": 111,
-   "url": "https://www.booking.com/hotel/mv/kagi-maldives.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "meeru-island-resort-spa": [
-  {
-   "source": "Booking.com",
-   "score": 9.3,
-   "scale": 10,
-   "reviews": 989,
-   "url": "https://www.booking.com/hotel/mv/meeru-island-resort-amp-spa.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "mercure-maldives-kooddoo-resort": [
-  {
-   "source": "Booking.com",
-   "score": 8.8,
-   "scale": 10,
-   "reviews": 46,
-   "url": "https://www.booking.com/hotel/mv/mercure-maldives-kooddoo-resort.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "robinson-club-maldives": [
-  {
-   "source": "Booking.com",
-   "score": 9.6,
-   "scale": 10,
-   "reviews": 24,
-   "url": "https://www.booking.com/hotel/mv/robinson-club-maldives.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "vilamendhoo-island-resort-spa": [
-  {
-   "source": "Booking.com",
-   "score": 9.3,
-   "scale": 10,
-   "reviews": 298,
-   "url": "https://www.booking.com/hotel/mv/vilamendhoo-island-resort-amp-spa.en-gb.html",
-   "checked": "2026-12-11"
-  }
- ],
- "you-me-by-cocoon-maldives": [
-  {
-   "source": "Booking.com",
-   "score": 9.4,
-   "scale": 10,
-   "reviews": 164,
-   "url": "https://www.booking.com/hotel/mv/you-amp-me-maldives.en-gb.html",
-   "checked": "2026-12-11"
   }
  ]
 }
