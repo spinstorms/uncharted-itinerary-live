@@ -1501,3 +1501,9 @@ Left: blogger follow-up emails drafted for Oliver (not sent).
 - Drafts are in hello@uncharteditinerary.com Drafts, first 28 rows. Oliver reviews and sends himself (or tells a session to send). Check wording on two things before sending: "I can get you into the Android test too" (needs Play closed-test invites) and that Android is still described as closed testing.
 - Third and final try (about a week later): different angle again, end with "if anything changes, keep me in mind".
 - No repo code changed. Claude Code's claimed work (1.4.0 builds + Flights tab) was left alone.
+
+## 14 Dec 2026: user docs for StayOdds 1.4.1 (Claude Code, Mac)
+- stayodds-src/guide/index.html: new #new141 summary (1.4.1 with Apple for review; Android in Google Play testing), Settings how-to (#settings, in section 2), Flights screen (#flights), Passport (#passport) and Trip weather (#weather) in section 7, Live Activity that starts itself on the day (#flightlive, iOS) and Android flight countdown notification (#flightlive-android), Pixel Fold tent mode on the outer screen (under #flightboard, Android only). The old "Flights" how-to (adding a flight in the trip planner) moved from #flights to #add-flight. Appearance text now points to Settings, not the old Home button. 1.3.5/1.3.6 "in testing" notes removed (iOS App Store is on 1.3.9); Ask StayOdds no longer says "coming with 1.3.1".
+- scripts/build_press.py: NEW_141 list and "New in 1.4.1" block above 1.3.5/1.3.6. Google Wallet for Android deliberately not mentioned (not public yet).
+- stayodds-src/app/index.html: Flights and Trip weather cards, Wallet card, Live Activities and foldables cards updated.
+- When 1.4.1 is live in the App Store, drop the "Coming soon" tag on #new141 and the "coming soon to the App Store" need lines.
