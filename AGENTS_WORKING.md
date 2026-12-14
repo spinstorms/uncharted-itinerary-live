@@ -14,6 +14,7 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 6. Lines older than 12 hours with no commit from that session can be treated as finished.
 
 ## Now
+- 2026-12-14 21:30 · Claude Code (Mac) "stayodds framed shots": every app screenshot in the guide and press kit goes into Apple's official device frames (new assets/app-page/framed-142/); files: stayodds-src/guide/index.html, scripts/build_press.py.
 
 - 2026-12-11 18:05 · cloud chat "insights/prices": adding every Maldives resort (data/named-hotels-2026-12-maldives.json, ~145 new) via add-named-hotels + complete-hotels; then Top 10 / Guest Favourites / country Top 10 pages (scripts/build_top100.py).
 
