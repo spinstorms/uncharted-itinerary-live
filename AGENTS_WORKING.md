@@ -15,8 +15,6 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 ## Now
 
-- 2026-12-14 10:15 · scheduled run "blogger follow-up try 2": sending try 2 replies from hello@ webmail (built-in browser); will add a log section to PROJECT_HANDOFF.md only.
-
 - 2026-12-11 18:05 · cloud chat "insights/prices": adding every Maldives resort (data/named-hotels-2026-12-maldives.json, ~145 new) via add-named-hotels + complete-hotels; then Top 10 / Guest Favourites / country Top 10 pages (scripts/build_top100.py).
 
 - 2026-12-10 19:40 · Claude Code (Mac) "stayodds flight day": DONE Heights Melasti uses Oliver's own villa photos (assets/card-photos + assets/stay-photos/heights-melasti-bali, data/hotel-gallery.json); flight-status edge function: not_found cached 6 h not 60 days, API errors never cached, airline from the operating row (BA800 said Qatar Airways). Function to be redeployed in the Supabase dashboard.
@@ -33,6 +31,7 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 ## Done today
 
+- 14 Dec 10:45 scheduled run "blogger follow-up try 2": 28 replies + 1 contact form sent from hello@ (details in PROJECT_HANDOFF.md); claim released.
 - 14 Dec Claude Code (Mac) "docs 1.4.1": guide has New in 1.4.1 (#new141) plus how-tos #flights, #passport, #weather, #settings, #flightlive, #flightlive-android (old trip-planner flights how-to now #add-flight); press kit has New in 1.4.1; /app/ has Flights, Trip weather and Wallet cards; 1.3.5/1.3.6 no longer marked "in testing" on iPhone; claim released.
 - 14 Dec Claude Code (Mac) "stay weather": each trip stop shows its weather (forecast up to ~16 days, then the 10-year average for those dates, Open-Meteo), weather on landing on the flight card, live satellite map on the flight card, Flights rail button on iPhone; app OTA c64cafb; claim released.
 - 13 Dec evening Claude Code (Mac) "flight-day QA part 2": tsc clean; Android widget bridge compiles after removing a stale override in RearDisplay.kt (c96e24b); iOS widgets target builds; Duo QA found and fixed the missing keep-screen-on button and the hidden "Keep the screen on?" card (f13ef6e, OTA); claim released.
