@@ -1360,6 +1360,120 @@
       "url": "https://cache.marriott.com/is/image/marriotts7prod/ak-mlehp-aerial-35718:Wide-Hor?wid=1920&fit=constrain",
       "source": "official",
       "note": "The Halcyon (ex Raffles): official Marriott aerial, replaces the Raffles-era photo"
+    },
+    "lapland-guesthouse": {
+      "url": "https://laplandguesthouse.com/wp-content/uploads/2024/05/260206-JP_172734-copy.jpg",
+      "source": "official",
+      "site": "https://laplandguesthouse.com/",
+      "note": "northern lights over the snowy guesthouse cabins"
+    },
+    "lyngen-lodge": {
+      "url": "https://www.lyngenlodge.com/fileadmin/user_upload/Standard_Images/NorthernLights_2.jpg",
+      "source": "official",
+      "site": "https://www.lyngenlodge.com/en/",
+      "note": "northern lights over the lodge, Lyngen Alps and fjord"
+    },
+    "skyra-retreat": {
+      "url": "https://skyraretreat.com/media/gallery/nordic-spa/skyra-retreat-nordic-spa-loungers.jpg",
+      "source": "official",
+      "site": "https://skyraretreat.com/en",
+      "note": "lit retreat at night with snowy outdoor spa and fire"
+    },
+    "sorrisniva-igloo-hotel": {
+      "url": "https://cdn.prod.website-files.com/656f143f0e28058704c0ebf9/694865338cd86ccdc8600483_Sorrisniva%20Igloo%20Hotel%20Arctic%20Norway_30.jpg",
+      "source": "official",
+      "site": "https://www.sorrisniva.no/",
+      "note": "carved ice corridor of the igloo hotel"
+    },
+    "santa-s-igloos-arctic-circle": {
+      "url": "https://santashotels.fi/wp-content/uploads/2026/05/igloos-aurora-borealis.jpg",
+      "source": "official",
+      "site": "https://santashotels.fi/en/hotel/igloos-arctic-circle-rovaniemi/",
+      "note": "glass igloos in snow under the aurora"
+    },
+    "arctic-treehouse-hotel": {
+      "url": "https://arctictreehousehotel.com/wp-content/uploads/2026/10/Arctic-Treehouse-Hotel-suite-christmas-time.jpg",
+      "source": "official",
+      "site": "https://arctictreehousehotel.com/",
+      "note": "treehouse suites on stilts in snowy forest"
+    },
+    "arctic-fox-igloos": {
+      "url": "https://ranuaresort.com/wp-content/uploads/2022/04/Ranua-Resort-arctic-igloos-e1651567553592.jpg",
+      "source": "official",
+      "site": "https://ranuaresort.com/en/accommodation/arctic-igloos/",
+      "note": "glass igloo with snowy view (now run by Ranua Resort as Arctic Igloos)"
+    },
+    "torassieppi-reindeer-farm": {
+      "url": "https://harriniva.fi/wp-content/uploads/2026/11/torassieppi-hero.jpg",
+      "source": "official",
+      "site": "https://harriniva.fi/en/3-wilderness-resorts/torassieppi-eco-reindeer-resort/",
+      "note": "aerial of the snowy farm with sled team on the frozen lake"
+    },
+    "loggers-lodge": {
+      "url": "https://www.loggerslodge.com/wp-content/uploads/2025/06/01.Drone-Winter_Loggers-Lodge_Loggers-Lodge-kopiera-2048x1365.jpg",
+      "source": "official",
+      "site": "https://www.loggerslodge.com/",
+      "note": "aerial of the lodge in deep-snow forest"
+    },
+    "kirkenes-snowhotel": {
+      "url": "https://www.snowresortkirkenes.com/design/r/accommodation-ice-hotel.598098a2.2400.webp",
+      "source": "official",
+      "site": "https://www.snowresortkirkenes.com/",
+      "note": "ice room with snow-carved bed"
+    },
+    "lapland-hotels-sky-ounasvaara": {
+      "url": "https://a.storyblok.com/f/279002/6544x4363/eca8c04cd8/lapland-hotels-sky-ounasvaara-sky-kitchen-view-winter-evening.jpg/m/2000x0",
+      "source": "official",
+      "site": "https://www.laplandhotels.com/en/hotels-and-destinations/rovaniemi/lapland-hotels-sky-ounasvaara",
+      "note": "candlelit Sky Kitchen restaurant with snowy forest view"
+    },
+    "harriniva-hotel": {
+      "url": "https://harriniva.fi/wp-content/uploads/2026/09/Harriniva_Hotels_and_Safaris_Arctic_Glass_Suite-Muonio-Lapland-5-1.jpg",
+      "source": "official",
+      "site": "https://harriniva.fi/en/",
+      "note": "aurora over Arctic Glass Suites in snow"
+    },
+    "javri-lodge": {
+      "url": "https://www.javri.fi/wp-content/uploads/2026/12/20261124_095601-scaled.jpg",
+      "source": "official",
+      "site": "https://www.javri.fi/",
+      "note": "villa in frost-covered forest"
+    },
+    "levin-iglut-golden-crown": {
+      "url": "https://leviniglut.fi/wp-content/uploads/levin_iglut_og_main.jpg",
+      "source": "official",
+      "site": "https://leviniglut.fi/",
+      "note": "glass igloos on the snowy fell"
+    },
+    "hotel-pallas": {
+      "url": "https://a.storyblok.com/f/279002/5663x3579/1bf846f1bc/lapland-hotels-pallas-facade-winter-sunset-rajattu.jpg/m/2000x0",
+      "source": "official",
+      "site": "https://www.laplandhotels.com/en/hotels-and-destinations/pallas/lapland-hotels-pallas",
+      "note": "hotel in snow below the fells at dusk"
+    },
+    "arctic-snowhotel-glass-igloos": {
+      "url": "https://arcticsnowhotel.fi/wp-content/uploads/2024/12/Revontulet-Lumi-ja-jaahotelli-Sisaankaynti-Rovaniemi-Arctic-Snowhotel-Glass-igloos.jpg",
+      "source": "official",
+      "site": "https://arcticsnowhotel.fi/",
+      "note": "aurora over the snow hotel entrance"
+    },
+    "octola-private-wilderness": {
+      "url": "https://octola.com/wp-content/uploads/2025/08/Octola_website_ENTRY_16x9.jpg",
+      "source": "official",
+      "site": "https://octola.com/",
+      "note": "lodge in snowy wilderness at sunrise"
+    },
+    "aurora-safari-camp": {
+      "url": "https://www.aurorasafaris.com/wp-content/uploads/Tipi-Cabin.jpg",
+      "source": "official",
+      "site": "https://www.aurorasafaris.com/aurora-safari-camp/",
+      "note": "tipi cabin in snowy forest"
+    },
+    "malangen-resort": {
+      "url": "https://www.malangenresort.com/wp-content/uploads/2022/02/Malangen_Resort_Nlights.jpg",
+      "source": "official",
+      "site": "https://www.malangenresort.com/",
+      "note": "northern lights over the resort reflected in the fjord"
     }
   }
 }
