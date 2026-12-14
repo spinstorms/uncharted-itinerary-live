@@ -11,9 +11,8 @@
   <meta property="og:description" content="Every StayOdds feature, step by step, and what's new in each version." />
   <style>
     :root { --orange: #E8501A; --ink: #1F1A16; --sub: #6B6158; --sand: #FBF7F2; --card: #FFFFFF; --line: #E6D6C5; --soft: #FFF4EC; }
-    @media (prefers-color-scheme: dark) {
-      :root { --ink: #F5EEE8; --sub: #C9BBAF; --sand: #14110F; --card: #1E1915; --line: #3A302A; --soft: #2A211B; }
-    }
+    /* always light and airy, like the rest of stayodds.com, even when the phone is in dark mode (Oliver 14 Dec) */
+    :root { color-scheme: light; }
     * { box-sizing: border-box; }
     html { scroll-behavior: smooth; }
     body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--sand); color: var(--ink); line-height: 1.55; }
@@ -54,12 +53,16 @@
     .tip b { color: var(--orange); }
     .need { font-size: 14px; color: var(--sub); background: var(--soft); border-radius: 12px; padding: 8px 12px; margin: 8px 0 4px; }
     .need b { color: var(--ink); }
+    .newshots { display: grid; grid-template-columns: 0.75fr 1fr 1fr; gap: 12px; margin: 6px 0 16px; }
+    .newshots a { display: block; text-decoration: none; color: var(--ink); background: var(--card); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; }
+    .newshots img { display: block; width: 100%; height: 170px; object-fit: cover; object-position: top; }
+    .newshots span { display: block; padding: 8px 12px; font-weight: 800; font-size: 14px; }
+    @media (max-width: 680px) { .newshots { grid-template-columns: 1fr 1fr; } .newshots a:first-child { grid-row: span 2; display: flex; flex-direction: column; } .newshots a:first-child img { flex: 1; height: auto; min-height: 300px; object-position: center top; } }
     ul.changes { list-style: none; padding-left: 0; }
     ul.changes li { padding: 9px 0 9px 64px; position: relative; border-top: 1px solid var(--line); }
     ul.changes li:first-child { border-top: 0; }
     .ver { position: absolute; left: 0; top: 10px; min-width: 50px; text-align: center; font-size: 12px; font-weight: 800; border-radius: 999px; padding: 2px 7px; background: var(--soft); color: var(--orange); }
     .ver.soon { background: #FDEBD3; color: #8A4B00; }
-    @media (prefers-color-scheme: dark) { .ver.soon { background: #3A2A12; color: #FFC78A; } }
     .how { font-weight: 700; font-size: 13.5px; white-space: nowrap; }
     .gpair { display: flex; gap: 14px; margin: 8px 0 14px; clear: both; }
     .gpair figure { flex: 1; margin: 0; text-align: center; }
@@ -76,7 +79,6 @@
     .and { background: #E3F4E7; color: #1E6B35; }
     .soon { background: #FDEBD3; color: #8A4B00; }
     .fold { background: #EFE7FB; color: #4B2A8A; }
-    @media (prefers-color-scheme: dark) { .ios { background: #1F2A44; color: #AFC3FF; } .and { background: #183323; color: #9FE0B2; } .soon { background: #3A2A12; color: #FFC78A; } .fold { background: #2C2240; color: #CDB8FF; } }
     table { width: 100%; border-collapse: collapse; margin: 8px 0; font-size: 14.5px; }
     th, td { text-align: left; padding: 7px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
     th { font-size: 12.5px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--sub); }
@@ -129,6 +131,11 @@
     <section id="whatsnew">
       <h2>What's new</h2>
       <p>The newest first, with the version each one arrived in. StayOdds 1.4.1 is with Apple for review and in Google Play testing; most of its features reach your phone by an in-app update before that. Tap <b>How to use it</b> for the steps.</p>
+      <div class="newshots">
+        <a href="#weather"><img loading="lazy" src="/assets/app-page/shots-141/weather-top.jpg?v=1" width="1547" height="1600" alt="The new trip weather page" /><span>Trip weather</span></a>
+        <a href="#flights"><img loading="lazy" src="/assets/app-page/shots-141/flights-globe.jpg?v=1" width="1600" height="1125" alt="Flights on the globe" /><span>Flights</span></a>
+        <a href="#family"><img loading="lazy" src="/assets/app-page/shots-141/family-flight.jpg?v=1" width="1600" height="1125" alt="Family flights" /><span>Family flights</span></a>
+      </div>
       <ul class="changes">
         <li><span id="new141"></span><span class="ver">1.4.1</span><b>Family flights.</b> Follow a friend's or relative's flight in the new <b>Family</b> tab on the Flights screen: type their name, the flight number and the date. It shows like your own flights, on the Home Screen widget too. <a class="how" href="#family">How to use it</a></li>
         <li><span class="ver">1.4.1</span><b>A full weather page.</b> Each stop of your trip gets a page like Apple Weather: the hour by hour forecast with temperature, rain and wind views, each day of the stay, sunrise and sunset, UV, the sea temperature and waves, air quality and pollen, sunshine, golden hour and the moon. A Highlights card picks out the best day and says how the forecast compares with normal. <a class="how" href="#weather">How to use it</a></li>
