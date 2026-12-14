@@ -15,7 +15,7 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 ## Now
 
-- 2026-12-14 21:40 · Claude Code (Mac) "Lapland": data/named-hotels-2026-12-lapland.json (19 Lapland hotels) ready for add-named-hotels + complete-hotels; NOT run yet, waiting for Oliver's Supabase OK.
+- 2026-12-14 21:40 · Claude Code (Mac) "Lapland": data/named-hotels-2026-12-lapland.json (19 Lapland hotels) ready for add-named-hotels + complete-hotels; added and flushed (Oliver OK 14 Dec), complete-hotels quick running; also scripts/build_collections.py christmas-in-lapland list.
 
 - 2026-12-11 18:05 · cloud chat "insights/prices": adding every Maldives resort (data/named-hotels-2026-12-maldives.json, ~145 new) via add-named-hotels + complete-hotels; then Top 10 / Guest Favourites / country Top 10 pages (scripts/build_top100.py).
 

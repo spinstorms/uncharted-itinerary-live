@@ -85,6 +85,7 @@ GUIDE_TEXT: dict[str, str] = {
     "ryokans": "A ryokan stay is built around the evening: a long kaiseki dinner, often served in your room, then the hot-spring baths. Check whether your room has its own open-air bath or whether you use the shared baths, which may have set hours for men and women. Most ryokans include dinner and breakfast in the price, so compare like with like, and expect futons on tatami in traditional rooms.",
     "castles-and-palaces": "A grand building does not always make a comfortable hotel. In castles and palaces, room sizes and views vary a lot between the historic wing and newer extensions, so ask which part your room is in. Thick walls can mean weak wifi and few lifts. The best of them keep the history while running like a modern luxury hotel.",
     "desert-escapes": "Desert hotels are about space, silence and the sky. Days can be very hot and nights cold, so check when the pools are heated and when activities run. Most offer dune drives, camel rides or stargazing; see which are included. The best months are usually the cooler ones, from October to April north of the equator.",
+    "christmas-in-lapland": "Lapland at Christmas means snow, reindeer, huskies and four or five hours of soft blue daylight, with the northern lights possible on clear nights. Rovaniemi has Santa Claus Village on the Arctic Circle and is the easiest to reach, with direct winter flights from the UK; Saariselkä, Inari and Levi are quieter and darker, so better for the aurora. Glass igloos and treehouses sell out first for Christmas week and New Year, so book early, and check what the price includes: many places bundle husky or reindeer safaris, snowmobiles and warm clothing. Expect minus 10 to minus 25 °C, so bring thermal layers even where suits are lent.",
     "northern-lights": "Seeing the aurora takes darkness, clear skies and luck. These hotels sit far enough north to see it on a good night between September and March. Choose a place away from town lights, stay three nights or more to give the weather a chance, and look for hotels that offer a wake-up call when the lights appear or rooms with glass roofs.",
     "christmas-markets": "These hotels are close enough to a well-known Christmas market to walk there and back. Most markets open from late November to Christmas Eve, and a few stay on into early January. Weekends are busy and prices rise, so a midweek stay gets you quieter stalls and better room rates.",
     "winter-sun": "These hotels are warm when Europe is cold, from December to March. Check the local rainy season before you book: the Caribbean, the Gulf and the Indian Ocean are at their best in this window, while parts of Southeast Asia can still be wet. School holidays push prices up sharply over Christmas and February half-term.",
@@ -134,6 +135,13 @@ WINTER_SUN = {"Maldives", "Seychelles", "Mauritius", "Thailand", "United Arab Em
 
 # winter collections (Dec 2026, Oliver): shown first from November to February
 COLLECTIONS += [
+    # Oliver 14 Dec 2026: "a Christmas Lapland list": Finnish, Swedish and Norwegian Lapland (above 65.5° N), the same
+    # rule the app's search uses for "Lapland" (stayscore-app lib/placeAreas.ts)
+    {"slug": "christmas-in-lapland", "title": "Best hotels for Christmas in Lapland", "short": "Christmas in Lapland", "winter": True,
+     "sub": "Snow, reindeer and the northern lights: Finnish, Swedish and Norwegian Lapland for Christmas and New Year.",
+     "test": lambda h, t: (h.get("country") in ("Finland", "Sweden") and (_lat(h) or 0) >= 65.5)
+                         # Norway's Lapland is Troms and Finnmark (Tromsø eastwards), not Lofoten
+                         or (h.get("country") == "Norway" and (_lat(h) or 0) >= 68.5 and float(h.get("lng") or 0) >= 17)},
     {"slug": "northern-lights", "title": "Best hotels for the Northern Lights", "short": "Northern Lights", "winter": True,
      "sub": "Far enough north to see the aurora on clear, dark nights, September to March.",
      "test": lambda h, t: ((_lat(h) or 0) >= 63.5 or h.get("country") == "Iceland"
