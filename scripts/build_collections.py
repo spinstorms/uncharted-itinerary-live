@@ -124,7 +124,7 @@ AURORA_PLACES = re.compile(r"lofoten|nusfjord|troms[oø]|abisko|kiruna|lapland|r
                            r"fairbanks|yukon|yellowknife|greenland|ilulissat", re.I)
 # Lapland towns, for hotels whose map pin isn't in yet (Finland, Sweden, Troms and Finnmark)
 LAPLAND_PLACES = re.compile(r"lapland|lappi|rovaniemi|saariselk|inari|ivalo|nellim|levi\b|kittil|k[oö]ng[aä]s|muonio|ranua|pallas|"
-                            r"sodankyl|harads|kiruna|jukkasj|abisko|kangos|kalix|gunnarsbyn|lule[aå]|alta\b|kirkenes|lyngen|olderdalen|"
+                            r"sodankyl|harads|kiruna|jukkasj|abisko|kangos|kalix|gunnarsbyn|lule[aå]|alta\b|kirkenes|lyngen|olderdalen|utsjoki|luosto|riksgr|ul[oø]ya|"
                             r"malangen|balsfjord|troms[oø]|finnmark", re.I)
 XMAS_MARKETS = re.compile(r"vienna|wien|prague|praha|strasbourg|colmar|munich|münchen|nuremberg|nürnberg|salzburg|"
                           r"copenhagen|zurich|zürich|budapest|tallinn|cologne|köln|dresden|brussels|bruges|innsbruck|basel|"
