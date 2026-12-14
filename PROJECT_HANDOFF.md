@@ -1517,3 +1517,4 @@ Left: blogger follow-up emails drafted for Oliver (not sent).
 - Skipped on purpose: Suitcase (their auto-reply says they can't answer pitches; skipped since 13 Dec). Turning Left for Less and God Save the Points: no first message found in Sent, so no follow-up. Affiliate/agency partners not touched.
 - The 28 unsent round 2 drafts from 13 Dec ("StayOdds now tracks your flight too" / "a Top 10 ...") are still in hello@ Drafts. They are now superseded: do NOT send them, or recipients get the follow-up twice. Oliver can delete them.
 - Next: try 3 (final) about 21 Dec for anyone still silent, new angle, ending "if anything changes, keep me in mind". After that, no more emails to this list.
+- 14 Dec (later): Oliver says Chris (chris2x@gmail.com, listed as Hotel Scoop) has since replied a few times, not interested. He has replied, so he is OFF the list: no try 3.
