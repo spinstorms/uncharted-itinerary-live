@@ -148,7 +148,7 @@ COLLECTIONS += [
     # Oliver 15 Dec 2026: the list looked "boring", so the glass igloos, aurora cabins, ice and tree hotels and wilderness
     # lodges come first (best score first among them), then the ordinary hotels
     {"slug": "christmas-in-lapland", "title": "Best hotels for Christmas in Lapland", "short": "Christmas in Lapland", "winter": True,
-     "first": LAPLAND_THEMED,
+     "first": LAPLAND_THEMED, "skip": {"lapland-guesthouse"},  # Oliver 15 Dec: a small guesthouse, not a Lapland Christmas stay
      "sub": "Snow, reindeer and the northern lights: Finnish, Swedish and Norwegian Lapland for Christmas and New Year.",
      "test": lambda h, t: (h.get("country") in ("Finland", "Sweden", "Norway") and _lat(h) is None
                            and bool(LAPLAND_PLACES.search(f"{h.get('location') or ''} {h.get('name') or ''}")))
@@ -239,7 +239,7 @@ def select(hotels: list[dict[str, Any]], score: Callable[[dict[str, Any]], int |
     live = [h for h in hotels if "closed" not in str((h.get("propertyStatus") or {}).get("operatingStatus", "open")).lower()]
     out: dict[str, list[dict[str, Any]]] = {}
     for c in COLLECTIONS:
-        rows = [h for h in live if c["test"](h, _text(h)) and score(h) is not None]
+        rows = [h for h in live if c["test"](h, _text(h)) and score(h) is not None and h["id"] not in c.get("skip", ())]
         rows.sort(key=lambda h: (not (c.get("first") and c["first"].search(h["name"])), -(score(h) or 0), h["name"].lower()))
         if c.get("cap"):
             rows = rows[: c["cap"]]
