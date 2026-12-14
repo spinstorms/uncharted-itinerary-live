@@ -34,7 +34,7 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 
 ## Done today
-- 15 Dec 00:10 Claude Code (Mac) "email banner": stayodds.com/assets/outreach/stayodds-email-banner.jpg live (newest 1.4.3 screens), same screens on the press kit, /app/ and guide, App Store art source in stayscore-app promo-artwork/final-v143; claim released.
+- 14 Dec 23:50 Claude Code (Mac) "email banner": stayodds.com/assets/outreach/stayodds-email-banner.jpg live (newest 1.4.3 screens), same screens on the press kit, /app/ and guide, App Store art source in stayscore-app promo-artwork/final-v143; claim released.
 - 14 Dec 22:05 Claude Code (Mac) "stayodds framed shots": every app screenshot in the guide and press kit is now in Apple's official iPhone Duo frames (assets/app-page/framed-142, full sizes in framed-142/full), with new weather, Flights, Family, Passport and trip map captures; claim released.
 - 14 Dec 21:00 Claude Code (Mac) "stayodds weather/home": guide says 1.4.1 is on the App Store (Android still Play testing), demo/AI/try-outs point to Settings; live-activity-push keeps wxTemp/wxSymbol/wxWords; claim released.
 
