@@ -119,12 +119,13 @@ NEW_136 = [
     ("Rating prompt", "When you open the recap of a finished trip, the phone's own rating box may ask you to rate StayOdds."),
 ]
 
-SHOTS_141 = [  # iPhone Duo captures, 14 Dec 2026
-    ("flights-globe.jpg", 1600, 1125, "Flights: every flight in your trips on a live globe"),
-    ("weather-top.jpg", 1547, 1600, "Trip weather: each stop's sky, temperature and Highlights"),
-    ("family-flight.jpg", 1600, 1125, "Family: follow someone else's flight, here Mum's to New York"),
-    ("weather-tiles.jpg", 1547, 1600, "Trip weather: sunshine, golden hour and the moon"),
-    ("passport.jpg", 1600, 1125, "Passport: the year's flight log on a globe"),
+SHOTS_141 = [  # iPhone Duo captures, 14 Dec 2026, in Apple's official iPhone Duo frame (assets/app-page/framed-142)
+    ("weather-top.webp", 1600, 1147, "Trip weather: each stop's sky on the hotel's own photo, with Highlights"),
+    ("flights-globe.webp", 1600, 1147, "Flights: every flight in your trips on a live globe"),
+    ("weather-tiles.webp", 1600, 1147, "Trip weather: the hour by hour forecast and your days at each stop"),
+    ("family-flight.webp", 1600, 1147, "Family: follow someone else's flight, here Mum's to New York"),
+    ("trip-map.webp", 1600, 1147, "A trip on the map: flights, hotels, scores and each stop's forecast"),
+    ("passport.webp", 1600, 1147, "Passport: the year's flight log on a globe"),
 ]
 
 CHANGES = [  # one list, newest first, with the version each arrived in
@@ -138,12 +139,12 @@ CHANGES = [  # one list, newest first, with the version each arrived in
     ("1.3.0", "Ask StayOdds and Rate Scout", "on-device AI that finds hotels from a sentence, and the cheapest dates for a hotel with the VIP perks rate alongside the standard one"),
 ]
 
-NEW_SHOTS = [  # iPhone Duo captures, 11 Dec 2026 (stayscore-app press-shots/2026-12-11)
-    ("tent-flight-board-landed-bangkok.jpg", 1400, 985, "Flight board after landing in Bangkok, with the Airport map button"),
-    ("taxi-card-thai-capella-bangkok.jpg", 1600, 1125, "Taxi card in Thai for Capella Bangkok"),
-    ("around-you-board-bangkok.jpg", 1400, 985, "Around you at Capella Bangkok, with the taxi card and bedside clock one tap away"),
-    ("bedside-clock-bangkok.jpg", 1600, 1125, "Bedside clock at night in Bangkok"),
-    ("folded-duo-trip-page-thailand.jpg", 1000, 1455, "iPhone Duo folded: a Thailand trip with its Trip recap button"),
+NEW_SHOTS = [  # iPhone Duo captures, 11 Dec 2026, in Apple's official iPhone Duo frames (assets/app-page/framed-142)
+    ("tent-flight-board-landed-bangkok.webp", 1600, 1147, "Flight board after landing in Bangkok, with the Airport map button"),
+    ("taxi-card-thai-capella-bangkok.webp", 1600, 1147, "Taxi card in Thai for Capella Bangkok"),
+    ("around-you-board-bangkok.webp", 1600, 1147, "Around you at Capella Bangkok, with the taxi card and bedside clock one tap away"),
+    ("bedside-clock-bangkok.webp", 1600, 1147, "Bedside clock at night in Bangkok"),
+    ("folded-duo-trip-page-thailand.webp", 900, 1257, "iPhone Duo folded: a Thailand trip with its Trip recap button"),
 ]
 
 PHONE_SHOTS = [f"iphone-{i:02d}.webp" for i in range(1, 8)]  # the App Store screenshots (iPhone 6.9")
@@ -206,9 +207,9 @@ def write_press(dist: Path, hotels: list[dict[str, Any]], template: str) -> list
         "<h2>App Store screenshots</h2>"
         f'<div class="pk-store">{"".join(f"<img src=/assets/app-page/store/{f}?v=1 width=600 height=1304 loading=lazy alt=\"StayOdds App Store screenshot {i}\">" for i, f in enumerate(PHONE_SHOTS, 1))}</div>'
         "<h2>New screens in 1.4.1</h2>"
-        f'<div class="pk-shots">{"".join(f"<figure><a href=/assets/app-page/shots-141/full/{f} target=_blank rel=noopener><img src=/assets/app-page/shots-141/{f}?v=1 width={w} height={h} loading=lazy alt=\"{esc(c)}\"><figcaption>{esc(c)}<small>Full size</small></figcaption></a></figure>" for f, w, h, c in SHOTS_141)}</div>'
+        f'<div class="pk-shots">{"".join(f"<figure><a href=/assets/app-page/framed-142/full/{f} target=_blank rel=noopener><img src=/assets/app-page/framed-142/{f}?v=1 width={w} height={h} loading=lazy alt=\"{esc(c)}\"><figcaption>{esc(c)}<small>Full size</small></figcaption></a></figure>" for f, w, h, c in SHOTS_141)}</div>'
         "<h2>Screens from 1.3.5 and 1.3.6</h2>"
-        f'<div class="pk-shots">{"".join(f"<figure><a href=/assets/app-page/shots-136/full/{f} target=_blank rel=noopener><img src=/assets/app-page/shots-136/{f}?v=1 width={w} height={h} loading=lazy alt=\"{esc(c)}\"><figcaption>{esc(c)}<small>Full size</small></figcaption></a></figure>" for f, w, h, c in NEW_SHOTS)}</div>'
+        f'<div class="pk-shots">{"".join(f"<figure><a href=/assets/app-page/framed-142/full/{f} target=_blank rel=noopener><img src=/assets/app-page/framed-142/{f}?v=1 width={w} height={h} loading=lazy alt=\"{esc(c)}\"><figcaption>{esc(c)}<small>Full size</small></figcaption></a></figure>" for f, w, h, c in NEW_SHOTS)}</div>'
         "<h2>In the app</h2>"
         f'<div class="pk-shots">{"".join(f"<figure><img src=/assets/app-page/framed/{f}?v=1 loading=lazy alt=\"{esc(c)}\"><figcaption>{esc(c)}</figcaption></figure>" for f, w, c in SHOTS)}</div>'
         "<h2>Downloads</h2>"

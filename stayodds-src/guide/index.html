@@ -53,11 +53,11 @@
     .tip b { color: var(--orange); }
     .need { font-size: 14px; color: var(--sub); background: var(--soft); border-radius: 12px; padding: 8px 12px; margin: 8px 0 4px; }
     .need b { color: var(--ink); }
-    .newshots { display: grid; grid-template-columns: 0.75fr 1fr 1fr; gap: 12px; margin: 6px 0 16px; }
-    .newshots a { display: block; text-decoration: none; color: var(--ink); background: var(--card); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; }
-    .newshots img { display: block; width: 100%; height: 170px; object-fit: cover; object-position: top; }
-    .newshots span { display: block; padding: 8px 12px; font-weight: 800; font-size: 14px; }
-    @media (max-width: 680px) { .newshots { grid-template-columns: 1fr 1fr; } .newshots a:first-child { grid-row: span 2; display: flex; flex-direction: column; } .newshots a:first-child img { flex: 1; height: auto; min-height: 300px; object-position: center top; } }
+    .newshots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 6px 0 16px; }
+    .newshots a { display: block; text-decoration: none; color: var(--ink); background: linear-gradient(180deg, #FFF4EC, #FBDCC4); border-radius: 16px; overflow: hidden; padding: 14px 12px 0; }
+    .newshots img { display: block; width: 100%; height: auto; }
+    .newshots span { display: block; padding: 10px 2px 12px; font-weight: 800; font-size: 14px; text-align: center; }
+    @media (max-width: 680px) { .newshots { grid-template-columns: 1fr; } }
     ul.changes { list-style: none; padding-left: 0; }
     ul.changes li { padding: 9px 0 9px 64px; position: relative; border-top: 1px solid var(--line); }
     ul.changes li:first-child { border-top: 0; }
@@ -66,7 +66,7 @@
     .how { font-weight: 700; font-size: 13.5px; white-space: nowrap; }
     .gpair { display: flex; gap: 14px; margin: 8px 0 14px; clear: both; }
     .gpair figure { flex: 1; margin: 0; text-align: center; }
-    .gpair img { width: 100%; max-width: 300px; height: auto; border-radius: 14px; }
+    .gpair img { width: 100%; max-width: 420px; height: auto; }
     .gpair figcaption { font-size: 12.5px; color: var(--sub); font-weight: 700; margin-top: 6px; }
     .gshot { float: right; margin: 4px 0 12px 20px; text-align: center; }
     .gshot img { display: block; height: auto; margin: 0 auto; }
@@ -133,9 +133,9 @@
       <h2>What's new</h2>
       <p>The newest first, with the version each one arrived in. StayOdds 1.4.1 is on the App Store now, and in Google Play testing on Android. Most new features reach your phone by an in-app update, without waiting for a new version. Tap <b>How to use it</b> for the steps.</p>
       <div class="newshots">
-        <a href="#weather"><img loading="lazy" src="/assets/app-page/shots-141/weather-top.jpg?v=1" width="1547" height="1600" alt="The new trip weather page" /><span>Trip weather</span></a>
-        <a href="#flights"><img loading="lazy" src="/assets/app-page/shots-141/flights-globe.jpg?v=1" width="1600" height="1125" alt="Flights on the globe" /><span>Flights</span></a>
-        <a href="#family"><img loading="lazy" src="/assets/app-page/shots-141/family-flight.jpg?v=1" width="1600" height="1125" alt="Family flights" /><span>Family flights</span></a>
+        <a href="#weather"><img loading="lazy" src="/assets/app-page/framed-142/weather-top.webp?v=1" width="1600" height="1147" alt="The new trip weather page" /><span>Trip weather</span></a>
+        <a href="#flights"><img loading="lazy" src="/assets/app-page/framed-142/flights-globe.webp?v=1" width="1600" height="1147" alt="Flights on the globe" /><span>Flights</span></a>
+        <a href="#family"><img loading="lazy" src="/assets/app-page/framed-142/family-flight.webp?v=1" width="1600" height="1147" alt="Family flights" /><span>Family flights</span></a>
       </div>
       <ul class="changes">
         <li><span id="new141"></span><span class="ver">1.4.1</span><b>Family flights.</b> Follow a friend's or relative's flight in the new <b>Family</b> tab on the Flights screen: type their name, the flight number and the date. It shows like your own flights, on the Home Screen widget too. <a class="how" href="#family">How to use it</a></li>
@@ -325,7 +325,7 @@
         <li>Add the <b>From</b> and <b>To</b> airport codes to a flight (for example LHR and KEF), or import the booking, and the trip map draws the flight from airport to airport, then on to your hotel.</li>
       </ol>
       <h3 id="flights">The Flights screen <span class="tag v">1.4.1</span></h3>
-      <figure class="gshot wide"><a href="/assets/app-page/shots-141/full/flights-globe.jpg"><img loading="lazy" src="/assets/app-page/shots-141/flights-globe.jpg?v=1" width="1600" height="1125" alt="Flights on an open iPhone Duo: the list, the route on the globe and the flight card" /></a><figcaption>Flights on an open iPhone Duo: the list, the route on the globe and the flight card</figcaption></figure>
+      <figure class="gshot wide"><a href="/assets/app-page/framed-142/full/flights-globe.webp"><img loading="lazy" src="/assets/app-page/framed-142/flights-globe.webp?v=1" width="1600" height="1147" alt="Flights on an open iPhone Duo: the list, the route on the globe and the flight card" /></a><figcaption>Flights on an open iPhone Duo: the list, the route on the globe and the flight card</figcaption></figure>
       <p>Every flight in all your trips, in one place, with tabs for <b>Flights</b>, <a href="#family">Family</a> and <a href="#passport">Passport</a>. The flight you're looking at sits on a live <span class="ios-only">globe</span><span class="and-only">map</span>, with a countdown to take-off, the gate once it's known, the terminal, and the weather where you land.</p>
       <p><b>Where:</b> the plane button in the trip planner, or the flight on Home when one is coming up. The Flights screen and the trip planner open each other: on Flights, the trip button beside the map takes you to that flight's trip.</p>
       <ol>
@@ -336,7 +336,7 @@
       </ol>
       <p class="need"><b>You need:</b> StayOdds 1.4.1 (on the App Store; in Google Play testing on Android) and a flight with a number, a date and both airports in one of your trips.</p>
       <h3 id="passport">Passport <span class="tag v">1.4.1</span></h3>
-      <figure class="gshot wide"><a href="/assets/app-page/shots-141/full/passport.jpg"><img loading="lazy" src="/assets/app-page/shots-141/passport.jpg?v=1" width="1600" height="1125" alt="Passport: the year's flight log, with the longest flight" /></a><figcaption>Passport: the year's flight log, with the longest flight</figcaption></figure>
+      <figure class="gshot wide"><a href="/assets/app-page/framed-142/full/passport.webp"><img loading="lazy" src="/assets/app-page/framed-142/passport.webp?v=1" width="1600" height="1147" alt="Passport: the year's flight log, with the longest flight" /></a><figcaption>Passport: the year's flight log, with the longest flight</figcaption></figure>
       <p>Your year of flying on a globe: every route you've flown this year, with the miles, the hours in the air, and how many airports and countries.</p>
       <p><b>Where:</b> the <b>Passport</b> tab at the top of the Flights screen.</p>
       <ol>
@@ -345,7 +345,7 @@
       </ol>
       <p class="need"><b>You need:</b> StayOdds 1.4.1 and flights in your trips. Passport counts the flights in your trips.</p>
       <h3 id="family">Family flights <span class="tag v">1.4.1</span></h3>
-      <figure class="gshot wide"><a href="/assets/app-page/shots-141/full/family-flight.jpg"><img loading="lazy" src="/assets/app-page/shots-141/family-flight.jpg?v=1" width="1600" height="1125" alt="Family: Mum's flight to New York, with her name on the card" /></a><figcaption>Family: Mum's flight to New York, with her name on the card</figcaption></figure>
+      <figure class="gshot wide"><a href="/assets/app-page/framed-142/full/family-flight.webp"><img loading="lazy" src="/assets/app-page/framed-142/family-flight.webp?v=1" width="1600" height="1147" alt="Family: Mum's flight to New York, with her name on the card" /></a><figcaption>Family: Mum's flight to New York, with her name on the card</figcaption></figure>
       <p>Follow the flights of friends and family who aren't on your trip: when Mum flies to New York, you see the times, the terminal and the weather where she lands.</p>
       <p><b>Where:</b> the <b>Family</b> tab at the top of the Flights screen.</p>
       <ol>
@@ -357,8 +357,8 @@
       <p class="need"><b>Good to know:</b> family flights stay on your phone and aren't added to any trip, so they have no seat, booking code or Wallet pass.</p>
       <h3 id="weather">Trip weather <span class="tag v">1.4.1</span></h3>
       <div class="gpair">
-        <figure><a href="/assets/app-page/shots-141/full/weather-top.jpg"><img loading="lazy" src="/assets/app-page/shots-141/weather-top.jpg?v=1" width="1547" height="1600" alt="Each stop's sky, temperature and Highlights" /></a><figcaption>Each stop's sky, temperature and Highlights</figcaption></figure>
-        <figure><a href="/assets/app-page/shots-141/full/weather-tiles.jpg"><img loading="lazy" src="/assets/app-page/shots-141/weather-tiles.jpg?v=1" width="1547" height="1600" alt="Tiles for sunshine, golden hour and the moon" /></a><figcaption>Tiles for sunshine, golden hour and the moon</figcaption></figure>
+        <figure><a href="/assets/app-page/framed-142/full/weather-top.webp"><img loading="lazy" src="/assets/app-page/framed-142/weather-top.webp?v=1" width="1600" height="1147" alt="Each stop's sky, temperature and Highlights" /></a><figcaption>Each stop's sky, temperature and Highlights</figcaption></figure>
+        <figure><a href="/assets/app-page/framed-142/full/weather-tiles.webp"><img loading="lazy" src="/assets/app-page/framed-142/weather-tiles.webp?v=1" width="1600" height="1147" alt="Tiles for sunshine, golden hour and the moon" /></a><figcaption>Tiles for sunshine, golden hour and the moon</figcaption></figure>
       </div>
       <p>A full weather page for each stop of your trip, laid out like Apple Weather, with a sky that matches the weather there. For the next 16 days it's the forecast. Further ahead, StayOdds shows the usual weather for those dates, worked out from ten years of records.</p>
       <p><b>Where:</b> the weather button in the trip planner, the weather card under your trip, and the weather button on the Flights screen.</p>
@@ -447,7 +447,7 @@
       </ol>
       <p class="need"><b>You need:</b> StayOdds 1.3.6 or later and a trip with dates. Older versions have <b>Save to Calendar (.ics)</b> in the same menu, which makes a calendar file instead.</p>
       <h3 id="recap">Trip recap <span class="tag soon">1.3.5</span></h3>
-      <figure class="gshot tall"><img loading="lazy" src="/assets/app-page/shots-136/folded-duo-trip-page-thailand.jpg?v=1" width="1000" height="1455" alt="A Thailand trip on the folded iPhone Duo, with the Trip recap button under the trip score" /><figcaption>The Trip recap button on a trip page</figcaption></figure>
+      <figure class="gshot tall"><img loading="lazy" src="/assets/app-page/framed-142/folded-duo-trip-page-thailand.webp?v=1" width="900" height="1257" alt="A Thailand trip on the folded iPhone Duo, with the Trip recap button under the trip score" /><figcaption>The Trip recap button on a trip page</figcaption></figure>
       <p>When a trip is over, StayOdds makes a recap to share: the trip's name and dates, the route on a map with each hotel's logo, every stay with its photo, StayOdds % and nights, your flights and the kilometres flown, the countries with their flags, and your best stay. Give each stay stars and your own score goes on it too.</p>
       <p><b>Where:</b> the trip page in <b>Trips</b>. Before the trip, a small <b>Trip recap</b> button lets you preview it. Once the last stay has ended, a large <b>Your trip recap</b> banner takes its place, and the recap opens by itself the first time you open the trip in the three weeks after you get home.</p>
       <ol>
@@ -476,7 +476,7 @@
       <p class="need"><b>You need:</b> a flight with its times in one of your trips. The zoom buttons and better framing of the route came with StayOdds 1.3.5. There's also a <a href="#flightwidget">Flight Board widget</a> for the Home Screen.</p>
 
       <h3 id="airportmap">Airport map after landing <span class="tag soon">1.3.5</span></h3>
-      <figure class="gshot wide"><img loading="lazy" src="/assets/app-page/shots-136/tent-flight-board-landed-bangkok.jpg?v=1" width="1400" height="985" alt="The flight board after landing in Bangkok, with the Airport map button, arrival tips and the time in Bangkok" /><figcaption>Landed in Bangkok: tap Airport map to zoom to your terminal</figcaption></figure>
+      <figure class="gshot wide"><img loading="lazy" src="/assets/app-page/framed-142/tent-flight-board-landed-bangkok.webp?v=1" width="1600" height="1147" alt="The flight board after landing in Bangkok, with the Airport map button, arrival tips and the time in Bangkok" /><figcaption>Landed in Bangkok: tap Airport map to zoom to your terminal</figcaption></figure>
       <p>Once you've landed, the flight board can zoom in on your arrival terminal to help you find your way out. On Android, where Google has indoor floor plans for the airport, you see the floors too. On iPhone the terminal buildings show in 3D.</p>
       <p><b>Where:</b> the flight board after you land: tap the <b>Airport map</b> pill. When StayOdds knows your terminal it says so, for example <b>Airport map · T1</b>.</p>
       <ol>
@@ -487,7 +487,7 @@
       <p class="need"><b>You need:</b> StayOdds 1.3.5 or later and a flight in your trip that has landed, at an airport where StayOdds knows where the terminals are. To try it, tap <b>After landing</b> under <b>Try the new features</b> in <a href="#settings">Settings</a>.</p>
 
       <h3 id="arrivalboard">The arrival board: Around you</h3>
-      <figure class="gshot wide"><img loading="lazy" src="/assets/app-page/shots-136/around-you-board-bangkok.jpg?v=1" width="1400" height="985" alt="Around you at Capella Bangkok, with the Taxi card, Tours and Bedside clock pills and nearby places" /><figcaption>The arrival board at Capella Bangkok</figcaption></figure>
+      <figure class="gshot wide"><img loading="lazy" src="/assets/app-page/framed-142/around-you-board-bangkok.webp?v=1" width="1600" height="1147" alt="Around you at Capella Bangkok, with the Taxi card, Tours and Bedside clock pills and nearby places" /><figcaption>The arrival board at Capella Bangkok</figcaption></figure>
       <p>When you're at or near a hotel on your trip, the board moves on from your flight to your hotel: its name and StayOdds % at the top, places worth seeing nearby with photos, food and drink with what's open now, and the weather and sunset. The pills at the top open the <a href="#taxicard">Taxi card</a>, <b>Tours</b>, the <a href="#bedside">Bedside clock</a> and your last <b>Flight board</b>.</p>
       <p><b>Where:</b> turn the phone on its side, or half open a foldable, while you're near a hotel on your trip. To try it anywhere, tap <b>Taxi card</b> or <b>Bedside clock</b> under <b>Try the new features</b> in <a href="#settings">Settings</a>, which uses a demo stay at Capella Bangkok.</p>
       <ol>
@@ -498,7 +498,7 @@
       <p class="need"><b>You need:</b> location turned on and a trip with dates. The nearby places are also on the <a href="#around">Map tab</a>.</p>
 
       <h3 id="taxicard">Taxi card <span class="tag soon">1.3.5</span> <span class="tag soon">1.3.6</span></h3>
-      <figure class="gshot wide"><img loading="lazy" src="/assets/app-page/shots-136/taxi-card-thai-capella-bangkok.jpg?v=1" width="1600" height="1125" alt="The taxi card for Capella Bangkok, with the address in Thai" /><figcaption>The taxi card for Capella Bangkok, in Thai</figcaption></figure>
+      <figure class="gshot wide"><img loading="lazy" src="/assets/app-page/framed-142/taxi-card-thai-capella-bangkok.webp?v=1" width="1600" height="1147" alt="The taxi card for Capella Bangkok, with the address in Thai" /><figcaption>The taxi card for Capella Bangkok, in Thai</figcaption></figure>
       <p>A large card to show a taxi driver, with your hotel's name and street written the way local people write them, under a hand-written "Please take me to" in the local language. It works in every country. Names and streets come from OpenStreetMap; where there's no local name, your phone translates it and the card says <b>Translated on this phone</b>.</p>
       <p><b>Where:</b> the <b>Taxi card</b> pill on the <a href="#arrivalboard">arrival board</a>, or <b>Show the driver</b> on the flight board after you land. To try it, tap <b>Taxi card</b> under <b>Try the new features</b> on Home.</p>
       <ol>
@@ -520,7 +520,7 @@
       <p class="need"><b>You need:</b> StayOdds 1.3.6 or later for reading aloud. The first time, your phone may need to download the language, so try it on wifi.</p>
 
       <h3 id="bedside">Bedside clock <span class="tag soon">1.3.6</span></h3>
-      <figure class="gshot wide"><img loading="lazy" src="/assets/app-page/shots-136/bedside-clock-bangkok.jpg?v=1" width="1600" height="1125" alt="The bedside clock at night in Bangkok, with sunrise and tomorrow's weather" /><figcaption>The bedside clock at night in Bangkok</figcaption></figure>
+      <figure class="gshot wide"><img loading="lazy" src="/assets/app-page/framed-142/bedside-clock-bangkok.webp?v=1" width="1600" height="1147" alt="The bedside clock at night in Bangkok, with sunrise and tomorrow's weather" /><figcaption>The bedside clock at night in Bangkok</figcaption></figure>
       <p>A dim amber clock for the hotel room at night, with the time where you are, sunrise, tomorrow's weather and, on your last night, a checkout reminder. From 1.3.6 it turns the screen right down and keeps it on all night.</p>
       <p><b>Where:</b> at night (21:00 to 06:00 hotel time) it comes on by itself when the <a href="#arrivalboard">arrival board</a> is open at your hotel, so stand a foldable half open, or prop the phone on its side, on the bedside table. Any other time, tap the <b>Bedside clock</b> pill on the arrival board. To try it, tap <b>Bedside clock</b> under <b>Try the new features</b> on Home.</p>
       <ol>
