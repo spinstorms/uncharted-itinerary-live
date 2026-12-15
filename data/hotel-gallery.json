@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T10:10:36+00:00",
+ "updatedAt": "2026-12-15T10:13:18+00:00",
  "note": "LiteAPI (Nuitee) hotel photos, licensed for display with bookings. Max 8 per hotel.",
  "matchedByName": [],
  "hotels": {
@@ -57621,6 +57621,43 @@
     }
    ]
   },
+  "harriniva-hotel": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://harriniva.fi/wp-content/uploads/2026/02/Harriniva-Adventure-Resort-Outside-24.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://harriniva.fi/wp-content/uploads/2026/02/Harriniva-Adventure-Resort-Outside-30.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://harriniva.fi/wp-content/uploads/2026/01/Harriniva_Hotels_and_Safaris_Arctic_Glass_Suite-Muonio-Lapland-1.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://harriniva.fi/wp-content/uploads/2026/01/Harriniva-Hotels-and-Safaris-Arctic-Glass-Suite-exterior-2.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://harriniva.fi/wp-content/uploads/2025/11/Harriniva-Hotels-and-Safaris-Arctic-Glass-Suite-5.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://harriniva.fi/wp-content/uploads/2022/12/Harriniva-Sauna-Room-Plus-1.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://harriniva.fi/wp-content/uploads/2023/06/Harriniva_double_twin-room2-kopio2.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://harriniva.fi/wp-content/uploads/2023/06/Harriniva-Riverside-cabin8.jpg",
+     "c": ""
+    }
+   ]
+  },
   "hassler-roma": {
    "src": "liteapi",
    "liteapiId": "lpaab61",
@@ -89923,6 +89960,26 @@
     },
     {
      "u": "https://leviniglut.fi/wp-content/uploads/northern_lights_house_square-1.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://leviniglut.fi/wp-content/uploads/suite_autumn-04372.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://leviniglut.fi/wp-content/uploads/img_0039.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://leviniglut.fi/wp-content/uploads/img_0009.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://leviniglut.fi/wp-content/uploads/autumn-2019-09-02_suite-igloo_hot-tub_dscf4229-1.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://leviniglut.fi/wp-content/uploads/autumn-2019-09-02_suite-igloo_exterior_dscf4076-1.jpg",
      "c": ""
     }
    ]
