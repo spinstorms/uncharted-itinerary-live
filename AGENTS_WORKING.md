@@ -15,7 +15,6 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 ## Now
 
-- 2026-12-15 20:55 · Claude Code (Mac) "Lapland duplicate": flushing the Supabase queue (flush-supabase-queue.yml, Oliver approved), then rebuild + publish.
 
 - 2026-12-11 18:05 · cloud chat "insights/prices": adding every Maldives resort (data/named-hotels-2026-12-maldives.json, ~145 new) via add-named-hotels + complete-hotels; then Top 10 / Guest Favourites / country Top 10 pages (scripts/build_top100.py).
 
@@ -32,6 +31,7 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 
 ## Done today
+- 15 Dec 21:25 Claude Code (Mac): Supabase queue flushed (192 writes, 0 failed: Aluka Bingin + Reykjavik EDITION first-hand scores, repeated per run), site + app data rebuilt and redeployed; claim released.
 - 15 Dec Claude Code (Mac) "Lapland duplicate": merged snowman-world-glass-igloos into glass-resort (same hotel, Rovaniemi); glass-resort keeps the card photo, a 16-photo gallery and the /stayodds/glass-resort-rovaniemi/ address; old addresses forward there. Merge forwards now go straight to a renamed page. Claim released.
 - 15 Dec Claude Code (Mac) "PostRelay OAuth": postrelay/privacy and terms now carry Google's asks from the 15 Dec verification email (Google data accessed, data protection, YouTube ToS in Terms); claim released.
 - 2026-12-15 11:40 · Claude Code (Mac) "placeholder follow-ups": DONE Thompson Miami Beach renamed UNFRAMED, Snowman World renamed Glass Resort (open), Arctic Lodges Utsjoki renamed Hotel Utsjoki, Booking.com galleries for four small lodges. Details in PROJECT_HANDOFF.md.
