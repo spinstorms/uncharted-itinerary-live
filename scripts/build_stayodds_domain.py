@@ -584,6 +584,11 @@ def main() -> None:
     if scout_src.is_file():
         (DIST / "rate-scout").mkdir(parents=True, exist_ok=True)
         (DIST / "rate-scout" / "index.html").write_text(with_i18n(scout_src.read_text(encoding="utf-8")), encoding="utf-8")
+    # Connect your AI (stayodds.com/connect/): add the StayOdds connector to Claude, ChatGPT, Gemini or Grok (15 Dec 2026)
+    connect_src = SRC_TEMPLATES / "connect" / "index.html"
+    if connect_src.exists():
+        (DIST / "connect").mkdir(parents=True, exist_ok=True)
+        (DIST / "connect" / "index.html").write_text(with_i18n(connect_src.read_text(encoding="utf-8")), encoding="utf-8")
 
     for section in ("hotels", "brands"):
         sec_dir = DIST / section
@@ -730,6 +735,7 @@ def main() -> None:
         (f"{STAYODDS_URL}/guide/", "0.6", "monthly"),
         (f"{STAYODDS_URL}/app/", "0.8", "monthly"),
         (f"{STAYODDS_URL}/rate-scout/", "0.7", "monthly"),
+        (f"{STAYODDS_URL}/connect/", "0.6", "monthly"),
     ]
     for lp in list_paths:
         urls.append((f"{STAYODDS_URL}{lp}", "0.9", "weekly"))

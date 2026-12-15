@@ -172,7 +172,10 @@ async function getCollection(a: any) {
   };
 }
 
-const RO = { readOnlyHint: true, openWorldHint: false };
+// every tool only reads stayodds.com's public JSON. destructiveHint and idempotentHint are spelled out too: Gemini filed
+// the tools under "Write/Delete" with readOnlyHint alone (Oliver 15 Dec 2026), as some clients read a missing
+// destructiveHint as true
+const RO = { readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false };
 const TOOLS = [
   {
     name: "search_hotels",

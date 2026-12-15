@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/svg+xml" href="/assets/stayodds-favicon.svg?v=4" />
+  <link rel="apple-touch-icon" href="/assets/stayodds-apple-touch-icon.png?v=3" />
+  <title>Connect StayOdds to Claude, ChatGPT, Gemini or Grok · StayOdds</title>
+  <meta name="description" content="Add StayOdds to your AI assistant in about a minute. It can then search StayOdds hotel scores, compare hotels and read our lists for you. Read only: it can't change anything." />
+  <link rel="canonical" href="https://stayodds.com/connect/" />
+  <meta name="apple-itunes-app" content="app-id=6839838086" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://stayodds.com/connect/" />
+  <meta property="og:title" content="Connect StayOdds to your AI assistant" />
+  <meta property="og:description" content="Claude, ChatGPT, Gemini or Grok can check StayOdds hotel scores for you. About a minute to set up." />
+  <meta property="og:image" content="https://stayodds.com/assets/app-page/store/header.webp?v=1" />
+  <style>
+    :root { --orange: #E8501A; --ink: #1F1A16; --sub: #6B6158; --sand: #FBF7F2; --card: #FFFFFF; --line: #E6D6C5; --soft: #FFF4EC; }
+    @media (prefers-color-scheme: dark) {
+      :root { --ink: #F5EEE8; --sub: #C9BBAF; --sand: #14110F; --card: #1E1915; --line: #3A302A; --soft: #2A211B; }
+      .logo.chatgpt, .logo.grok { filter: invert(1); }
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--sand); color: var(--ink); line-height: 1.55; }
+    a { color: var(--orange); }
+    header.top { position: sticky; top: 0; z-index: 5; background: var(--sand); border-bottom: 1px solid var(--line); }
+    header.top .in { max-width: 860px; margin: 0 auto; padding: 12px 18px; display: flex; align-items: center; gap: 14px; }
+    .brand { font-weight: 900; letter-spacing: -0.02em; font-size: 20px; color: var(--ink); text-decoration: none; }
+    .brand span { color: var(--orange); }
+    header.top nav { margin-left: auto; display: flex; gap: 16px; font-weight: 700; font-size: 14px; flex-wrap: wrap; }
+    header.top nav a { color: var(--sub); text-decoration: none; }
+    header.top nav a:hover { color: var(--orange); }
+    main { max-width: 860px; margin: 0 auto; padding: 28px 18px 80px; }
+    .logos { display: flex; gap: 16px; margin-bottom: 14px; }
+    .logos img { width: 40px; height: 40px; }
+    h1 { font-size: 42px; line-height: 1.06; letter-spacing: -0.03em; margin: 0 0 10px; }
+    h1 span { color: var(--orange); }
+    .lead { color: var(--sub); font-size: 18px; margin: 0 0 22px; }
+
+    .addr { background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 16px 18px; display: flex; gap: 14px; align-items: center; flex-wrap: wrap; }
+    .addr .lbl { font-size: 12px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; color: var(--sub); }
+    .addr code { display: block; font-size: 15px; word-break: break-all; color: var(--ink); margin-top: 2px; }
+    .addr .txt { flex: 1 1 320px; min-width: 0; }
+    button.copy, a.btn { appearance: none; border: 0; cursor: pointer; font: inherit; font-weight: 800; font-size: 16px; border-radius: 999px; padding: 12px 20px; text-decoration: none; display: inline-flex; align-items: center; gap: 8px; }
+    button.copy { background: var(--orange); color: #fff; }
+    button.copy.done { background: #1E8E4E; }
+    a.btn { background: var(--orange); color: #fff; }
+    a.btn.ghost { background: var(--soft); color: var(--orange); }
+
+    .apps { display: grid; gap: 14px; margin-top: 26px; }
+    .app { background: var(--card); border: 1px solid var(--line); border-radius: 22px; padding: 20px; scroll-margin-top: 80px; }
+    .app:target { border-color: var(--orange); box-shadow: 0 0 0 3px rgba(232,80,26,.18); }
+    .app .head { display: flex; align-items: center; gap: 14px; margin-bottom: 6px; }
+    .app .head img { width: 40px; height: 40px; }
+    .app h2 { margin: 0; font-size: 24px; letter-spacing: -0.02em; }
+    .app .who { color: var(--sub); font-size: 14px; margin: 0 0 12px; }
+    .app ol { margin: 0 0 16px; padding: 0; list-style: none; counter-reset: s; display: grid; gap: 10px; }
+    .app li { counter-increment: s; display: flex; gap: 12px; align-items: flex-start; font-size: 16.5px; }
+    .app li::before { content: counter(s); flex: none; width: 28px; height: 28px; border-radius: 9px; background: var(--soft); color: var(--orange); font-weight: 800; font-size: 15px; display: grid; place-items: center; margin-top: 1px; }
+    .app b { font-weight: 800; }
+    .app .row { display: flex; gap: 10px; flex-wrap: wrap; }
+    .tip { margin: 14px 0 0; padding: 12px 14px; border-radius: 14px; background: var(--soft); font-size: 15px; }
+
+    h3 { font-size: 22px; margin: 40px 0 8px; letter-spacing: -0.01em; }
+    .asks { display: grid; gap: 8px; padding: 0; margin: 0; list-style: none; }
+    .asks li { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 12px 14px; font-size: 16px; }
+    .safe { color: var(--sub); font-size: 15px; margin-top: 30px; }
+    footer { margin-top: 40px; color: var(--sub); font-size: 14px; }
+    @media (max-width: 600px) { h1 { font-size: 32px; } .addr button.copy { width: 100%; justify-content: center; } }
+  </style>
+</head>
+<body>
+  <header class="top"><div class="in">
+    <a class="brand" href="/">StayOdds<span>.</span></a>
+    <nav><a href="#claude">Claude</a><a href="#chatgpt">ChatGPT</a><a href="#gemini">Gemini</a><a href="#grok">Grok</a><a href="/app/">The app</a></nav>
+  </div></header>
+
+  <main>
+    <div class="logos">
+      <img class="logo claude" src="/assets/ai-logos/claude.png" alt="Claude" />
+      <img class="logo chatgpt" src="/assets/ai-logos/chatgpt.png" alt="ChatGPT" />
+      <img class="logo gemini" src="/assets/ai-logos/gemini.png" alt="Gemini" />
+      <img class="logo grok" src="/assets/ai-logos/grok.png" alt="Grok" />
+    </div>
+    <h1>Connect StayOdds to <span>your AI</span></h1>
+    <p class="lead">Add StayOdds to Claude, ChatGPT, Gemini or Grok once, and it checks StayOdds for you when you plan: hotel scores, guest and critic ratings, prices and what guests say. It takes about a minute.</p>
+
+    <div class="addr">
+      <div class="txt">
+        <div class="lbl">The StayOdds address</div>
+        <code id="mcp">https://yfupehkygkkccybefuam.supabase.co/functions/v1/stayodds-mcp</code>
+      </div>
+      <button class="copy" type="button" data-copy>Copy address</button>
+    </div>
+
+    <div class="apps">
+      <section class="app" id="claude">
+        <div class="head"><img class="logo claude" src="/assets/ai-logos/claude.png" alt="" /><h2>Claude</h2></div>
+        <p class="who">Every plan, including Free. One tap, nothing to paste.</p>
+        <ol>
+          <li><span>Tap <b>Add to Claude</b>. Claude opens with StayOdds already filled in.</span></li>
+          <li><span>Sign in if asked, check the name and address, then tap <b>Add</b>.</span></li>
+          <li><span>Ask about any hotel. It works in the Claude app on your phone too.</span></li>
+        </ol>
+        <div class="row"><a class="btn" href="https://claude.ai/customize/connectors?modal=add-custom-connector&amp;connectorName=StayOdds&amp;connectorUrl=https%3A%2F%2Fyfupehkygkkccybefuam.supabase.co%2Ffunctions%2Fv1%2Fstayodds-mcp" target="_blank" rel="noopener">Add to Claude</a></div>
+      </section>
+
+      <section class="app" id="gemini">
+        <div class="head"><img class="logo gemini" src="/assets/ai-logos/gemini.png" alt="" /><h2>Gemini</h2></div>
+        <p class="who">Personal Google accounts. Use a web browser (a computer, or Chrome on Android). The Gemini app can't add one, but uses it once it's added.</p>
+        <ol>
+          <li><span>Tap <b>Copy address</b>, then <b>Open Gemini connectors</b>.</span></li>
+          <li><span>Click <b>+ Custom</b>, paste the address and click <b>Next</b>.</span></li>
+          <li><span>Tick the box, click <b>Connect</b>, then <b>Accept and continue</b>. StayOdds needs no sign-in.</span></li>
+          <li><span>In any chat, type <b>@StayOdds</b> and ask about a hotel.</span></li>
+        </ol>
+        <div class="row"><button class="copy" type="button" data-copy>Copy address</button><a class="btn ghost" href="https://gemini.google.com/customize/connectors" target="_blank" rel="noopener">Open Gemini connectors</a></div>
+        <p class="tip">If Gemini files StayOdds' actions under “Write/Delete”, that's Gemini's caution with custom apps: StayOdds only reads public hotel scores and can't write or delete anything. Leave them on <b>Always ask</b>, or set <b>Always allow</b> if you'd rather not be asked.</p>
+      </section>
+
+      <section class="app" id="chatgpt">
+        <div class="head"><img class="logo chatgpt" src="/assets/ai-logos/chatgpt.png" alt="" /><h2>ChatGPT</h2></div>
+        <p class="who">Plus, Pro, Business and Enterprise, on chatgpt.com in a web browser.</p>
+        <ol>
+          <li><span>On Plus or Pro, first turn on <b>Developer mode</b> in Settings, Security.</span></li>
+          <li><span>Tap <b>Copy address</b>, then <b>Open ChatGPT</b>. In Plugins, click <b>+</b>, then <b>Add custom MCP server</b>.</span></li>
+          <li><span>Name it StayOdds, paste the address, choose <b>No authentication</b> and click <b>Create</b>.</span></li>
+        </ol>
+        <div class="row"><button class="copy" type="button" data-copy>Copy address</button><a class="btn ghost" href="https://chatgpt.com/plugins" target="_blank" rel="noopener">Open ChatGPT</a></div>
+      </section>
+
+      <section class="app" id="grok">
+        <div class="head"><img class="logo grok" src="/assets/ai-logos/grok.png" alt="" /><h2>Grok</h2></div>
+        <p class="who">Grok on the web.</p>
+        <ol>
+          <li><span>Tap <b>Copy address</b>, then <b>Open Grok connectors</b>.</span></li>
+          <li><span>Click <b>New connector</b>, then <b>Custom</b>. Name it StayOdds, paste the address and save.</span></li>
+        </ol>
+        <div class="row"><button class="copy" type="button" data-copy>Copy address</button><a class="btn ghost" href="https://grok.com/connectors" target="_blank" rel="noopener">Open Grok connectors</a></div>
+      </section>
+    </div>
+
+    <h3>Then try asking</h3>
+    <ul class="asks">
+      <li>Find me a quiet beach hotel in the Maldives under £800 a night with a StayOdds score over 90.</li>
+      <li>Compare Aman Tokyo, The Peninsula Tokyo and Park Hyatt Tokyo.</li>
+      <li>Which Lapland glass igloo hotels have the best scores?</li>
+      <li>What do guests say about Capella Bangkok?</li>
+    </ul>
+
+    <p class="safe">Read only and private. StayOdds gives your assistant five read-only actions: search hotels, get a hotel, compare hotels, list our collections and get a collection. They read the same public scores as stayodds.com. It can't change or delete anything, and it never sees your trips. ChatGPT, Claude, Gemini and Grok are trademarks of their owners.</p>
+
+    <footer>StayOdds · <a href="/guide/">User guide</a> · <a href="/app/">The app</a> · <a href="/">stayodds.com</a></footer>
+  </main>
+  <script>
+    (function () {
+      var url = document.getElementById('mcp').textContent.trim();
+      document.querySelectorAll('[data-copy]').forEach(function (b) {
+        var label = b.textContent;
+        b.addEventListener('click', function () {
+          var done = function () { b.textContent = 'Copied'; b.classList.add('done'); setTimeout(function () { b.textContent = label; b.classList.remove('done'); }, 2200); };
+          if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(url).then(done, function () { window.prompt('Copy the address:', url); });
+          else window.prompt('Copy the address:', url);
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
