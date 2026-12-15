@@ -22,9 +22,45 @@ ROOT = Path(__file__).resolve().parent.parent
 def main() -> int:
     pending = json.loads((ROOT / "data" / "pending-reviews.json").read_text(encoding="utf-8")).get("reviews", {})
     now = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-    n = 0
+    # what Supabase already holds, from the copy the site build saves (data/app-tables.json): a review that is
+    # already live is skipped, so the same writes aren't sent (or queued while writes are held) on every run.
+    # Oliver, 15 Dec 2026: the same two reviews had been queued 31 times in a day.
+    have_fh, have_props, have_facts = {}, {}, {}
+    try:
+        t = json.loads((ROOT / "data" / "app-tables.json").read_text(encoding="utf-8"))
+        have_fh = {r.get("property_id"): r for r in t.get("first_hand_reviews") or []}
+        have_props = {r.get("id"): r for r in t.get("properties") or []}
+        have_facts = {r.get("property_id"): r for r in t.get("property_facts") or []}
+    except Exception as e:  # noqa: BLE001
+        print(f"  no saved tables ({e}): applying everything")
+
+    def _same(a, b) -> bool:
+        try:
+            return a is None and b is None or (a is not None and b is not None and float(a) == float(b))
+        except (TypeError, ValueError):
+            return str(a or "") == str(b or "")
+
+    def already_live(pid: str, pr: dict) -> bool:
+        r, p, f = have_fh.get(pid), have_props.get(pid), have_facts.get(pid) or {}
+        if not r or not p:
+            return False
+        s = pr["scores"]
+        return (
+            all(_same(r.get(f"{k}_score"), s.get(k)) for k in ("rooms", "grounds", "food", "service", "value"))
+            and _same(r.get("overall_score"), pr["overall"])
+            and str(r.get("verdict") or "") == str(pr.get("verdict", ""))
+            and str(r.get("youtube_video_id") or "") == str(pr.get("appliedVideoId") or "")
+            and p.get("visited_by_founder") is True
+            and p.get("tier") == "first_hand_verified"
+            and (not pr.get("standout") or f.get("standout") == pr["standout"])
+        )
+
+    n = skipped = 0
     for pid, pr in pending.items():
         if not pr.get("liveNow"):
+            continue
+        if already_live(pid, pr):
+            skipped += 1
             continue
         s = pr["scores"]
         row = {
@@ -58,7 +94,7 @@ def main() -> int:
                 print(f"  facts {pid}: skipped ({e})")
         n += 1
         print(f"  {pid}: our score {pr['overall']} live")
-    print(f"Pending reviews made live: {n}")
+    print(f"Pending reviews made live: {n} (already live, skipped: {skipped})")
     return 0
 
 
