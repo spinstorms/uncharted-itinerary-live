@@ -456,10 +456,15 @@ def _sb_get_all_live(sb_url: str, key: str, table: str, select: str = "*") -> li
         url = f"{sb_url}/rest/v1/{table}?select={urllib.parse.quote(select)}&limit={page_size}&offset={offset}"
         req = urllib.request.Request(
             url,
-            headers={"apikey": key, "Authorization": f"Bearer {key}", "Accept": "application/json"},
+            # gzip: the same rows in about a sixth of the bytes, which is what Supabase's 5 GB egress counts (15 Dec 2026)
+            headers={"apikey": key, "Authorization": f"Bearer {key}", "Accept": "application/json", "Accept-Encoding": "gzip"},
         )
         with urllib.request.urlopen(req, timeout=30) as resp:
-            page = json.loads(resp.read().decode("utf-8"))
+            raw = resp.read()
+            if resp.headers.get("Content-Encoding", "").lower() == "gzip" or raw[:2] == b"\x1f\x8b":
+                import gzip
+                raw = gzip.decompress(raw)
+            page = json.loads(raw.decode("utf-8"))
         all_rows.extend(page)
         if len(page) < page_size:
             break
