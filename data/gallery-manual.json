@@ -448,7 +448,9 @@
     "moxy-troms": "https://images.trvl-media.com/lodging/92000000/91420000/91416900/91416843/ced912bd.jpg?impolicy=resizecrop&rw=1920&ra=fit",
     "the-ritz-carlton-key-biscayne-miami": "https://images.trvl-media.com/lodging/1000000/580000/571600/571569/5ee475c2.jpg?impolicy=resizecrop&rw=1920&ra=fit",
     "lyngen-north": "https://images.trvl-media.com/lodging/20000000/19960000/19952900/19952871/0d67ceae.jpg?impolicy=resizecrop&rw=1920&ra=fit",
-    "northern-lights-village-levi": "https://images.trvl-media.com/lodging/32000000/31370000/31367700/31367688/4e4a960b.jpg?impolicy=resizecrop&rw=1920&ra=fit"
+    "northern-lights-village-levi": "https://images.trvl-media.com/lodging/32000000/31370000/31367700/31367688/4e4a960b.jpg?impolicy=resizecrop&rw=1920&ra=fit",
+    "holmen-husky-lodge": "https://cdn.prod.website-files.com/6848ff8fd3001185d7e9bd10/6848ff8fd3001185d7e9c31a__DSC7591_resized.jpg",
+    "brandon-lodge": "https://static.wixstatic.com/media/826f92_472bf43ad07142debe90fbba71818c94~mv2.jpg/v1/fit/w_1920,h_1920,q_85/826f92_472bf43ad07142debe90fbba71818c94~mv2.jpg"
   },
   "galleries": {
     "aluka-bingin": [
@@ -2177,6 +2179,26 @@
       {
         "u": "https://static.wixstatic.com/media/17ccf0_24fba5b42f63450ab51369a7cf1503da~mv2.jpg/v1/fill/w_1120,h_630,q_90,enc_avif,quality_auto/17ccf0_24fba5b42f63450ab51369a7cf1503da~mv2.jpg",
         "c": "villa pool"
+      },
+      {
+        "u": "https://static.wixstatic.com/media/17ccf0_fcf8a335edd749fc840e5889d56d393f~mv2.jpg/v1/fit/w_1920,h_1920,q_85/17ccf0_fcf8a335edd749fc840e5889d56d393f~mv2.jpg",
+        "c": ""
+      },
+      {
+        "u": "https://static.wixstatic.com/media/17ccf0_edb3bfdf3d22425a8f7e2e12e5e3a0e4~mv2.jpg/v1/fit/w_1920,h_1920,q_85/17ccf0_edb3bfdf3d22425a8f7e2e12e5e3a0e4~mv2.jpg",
+        "c": ""
+      },
+      {
+        "u": "https://static.wixstatic.com/media/17ccf0_f158cc529bad438788d452336a90d07c~mv2.jpg/v1/fit/w_1920,h_1920,q_85/17ccf0_f158cc529bad438788d452336a90d07c~mv2.jpg",
+        "c": ""
+      },
+      {
+        "u": "https://static.wixstatic.com/media/17ccf0_e2a5bf5332e3439788beaf4053123fcf~mv2.jpg/v1/fit/w_1920,h_1920,q_85/17ccf0_e2a5bf5332e3439788beaf4053123fcf~mv2.jpg",
+        "c": ""
+      },
+      {
+        "u": "https://static.wixstatic.com/media/17ccf0_c9a9ae4a8ebf441383cb6060cf3a303a~mv2.jpg/v1/fit/w_1920,h_1920,q_85/17ccf0_c9a9ae4a8ebf441383cb6060cf3a303a~mv2.jpg",
+        "c": ""
       }
     ],
     "robinson-club-maldives": [
@@ -2225,6 +2247,22 @@
       {
         "u": "https://cdn-ildpmhc.nitrocdn.com/BsnHZNHvaLYuTsueSRUQXaPwnSiHWLDh/assets/images/optimized/rev-4a068d4/www.nivavelassaru.com/wp-content/uploads/2026/01/Water-Bungalow_Interior-to-View.webp",
         "c": "water villa interior"
+      },
+      {
+        "u": "https://cdn-ildpmhc.nitrocdn.com/BsnHZNHvaLYuTsueSRUQXaPwnSiHWLDh/assets/images/optimized/rev-4a068d4/www.nivavelassaru.com/wp-content/uploads/2026/01/Water_Villas_Lagoon.webp",
+        "c": ""
+      },
+      {
+        "u": "https://cdn-ildpmhc.nitrocdn.com/BsnHZNHvaLYuTsueSRUQXaPwnSiHWLDh/assets/images/optimized/rev-4a068d4/www.nivavelassaru.com/wp-content/uploads/2025/09/Vel_Dining_Sand_OWCabana_Couple.webp",
+        "c": ""
+      },
+      {
+        "u": "https://cdn-ildpmhc.nitrocdn.com/BsnHZNHvaLYuTsueSRUQXaPwnSiHWLDh/assets/images/optimized/rev-4a068d4/www.nivavelassaru.com/wp-content/uploads/2026/01/Nov-Vela-Spa-Deck_037.webp",
+        "c": ""
+      },
+      {
+        "u": "https://cdn-ildpmhc.nitrocdn.com/BsnHZNHvaLYuTsueSRUQXaPwnSiHWLDh/assets/images/optimized/rev-4a068d4/www.nivavelassaru.com/wp-content/uploads/2025/09/BeachLoungeSet.webp",
+        "c": ""
       }
     ],
     "niva-kurumba-maldives": [
@@ -2257,6 +2295,26 @@
       {
         "u": "https://www.cenizaro.com/images/maldives-fm/TRML_RomanticEscape_Highlights.jpg",
         "c": "dinner on the beach"
+      },
+      {
+        "u": "https://www.cenizaro.com/images/maldives-fm/accommodation-masthead.jpg",
+        "c": ""
+      },
+      {
+        "u": "https://www.cenizaro.com/images/maldives-fm/accommodation-deluxe-water-pool-villas-one-bedroom.jpg",
+        "c": ""
+      },
+      {
+        "u": "https://www.cenizaro.com/images/maldives-fm/accommodation-beach-pool-villa.jpg",
+        "c": ""
+      },
+      {
+        "u": "https://www.cenizaro.com/images/maldives-fm/gallery-03.jpg",
+        "c": ""
+      },
+      {
+        "u": "https://www.cenizaro.com/images/maldives-fm/gallery-07.jpg",
+        "c": ""
       }
     ],
     "atmosphere-kanifushi-maldives": [
@@ -3392,6 +3450,316 @@
       },
       {
         "u": "https://images.trvl-media.com/lodging/20000000/19370000/19362400/19362341/4bce6f28.jpg?impolicy=resizecrop&rw=1920&ra=fit",
+        "c": ""
+      }
+    ],
+    "lapland-hotels-sky-ounasvaara": [
+      {
+        "u": "https://a.storyblok.com/f/279002/6646x4431/7d597e236e/lapland-hotels-sky-ounasvaara-mystique-deluxe-sauna-1.jpg/m/1920x0",
+        "c": ""
+      },
+      {
+        "u": "https://a.storyblok.com/f/279002/7902x5271/c64b4a57bd/lapland-hotels-sky-ounasvaara-in-the-room-4.jpg/m/1920x0",
+        "c": ""
+      },
+      {
+        "u": "https://a.storyblok.com/f/279002/7911x5277/ec6fea7f55/lapland-hotels-sky-ounasvaara-room-sauna-2.jpg/m/1920x0",
+        "c": ""
+      },
+      {
+        "u": "https://a.storyblok.com/f/279002/6400x4267/fc9110724c/lapland-hotels-sky-ounasvaara-breakfast.jpg/m/1920x0",
+        "c": ""
+      }
+    ],
+    "hotel-pallas": [
+      {
+        "u": "https://a.storyblok.com/f/279002/8239x3747/ac53228978/lapland-hotels-pallas-facade-winter-sunset.jpg/m/1920x0",
+        "c": ""
+      },
+      {
+        "u": "https://a.storyblok.com/f/279002/5211x2772/d86e1fe2e9/lapland-hotels-pallas-winter.jpg/m/1920x0",
+        "c": ""
+      },
+      {
+        "u": "https://a.storyblok.com/f/279002/6540x4360/f454353128/lapland-hotels-pallas-hillasuon-hunaja-19.jpg/m/1920x0",
+        "c": ""
+      },
+      {
+        "u": "https://a.storyblok.com/f/279002/6000x4000/ea8a3c3030/pallas-area-winter.jpg/m/1920x0",
+        "c": ""
+      }
+    ],
+    "invisible-forest-lodge": [
+      {
+        "u": "https://invisibleforestlodge.com/img/aurora-hut-forest-night-visualisation.webp",
+        "c": ""
+      },
+      {
+        "u": "https://invisibleforestlodge.com/img/dsc02965-scaled.webp",
+        "c": ""
+      },
+      {
+        "u": "https://invisibleforestlodge.com/img/dji_0311-scaled.jpg",
+        "c": ""
+      },
+      {
+        "u": "https://invisibleforestlodge.com/img/stage9-log-cabin-gallery-1.webp",
+        "c": ""
+      },
+      {
+        "u": "https://invisibleforestlodge.com/img/dji_0306-copy-scaled.webp",
+        "c": ""
+      },
+      {
+        "u": "https://invisibleforestlodge.com/img/dsc06939-scaled.webp",
+        "c": ""
+      },
+      {
+        "u": "https://invisibleforestlodge.com/img/daynote-lagoon-spring-domes.webp",
+        "c": ""
+      },
+      {
+        "u": "https://invisibleforestlodge.com/img/dinner-dome-guests-marina.webp",
+        "c": ""
+      }
+    ],
+    "holmen-husky-lodge": [
+      {
+        "u": "https://cdn.prod.website-files.com/6848ff8fd3001185d7e9bd10/6848ff8fd3001185d7e9c31a__DSC7591_resized.jpg",
+        "c": ""
+      },
+      {
+        "u": "https://cdn.prod.website-files.com/6848ff8fd3001185d7e9bd10/6848ff8fd3001185d7e9c31e_HolmenHusky_Barsk_2025_33_resized.jpg",
+        "c": ""
+      },
+      {
+        "u": "https://cdn.prod.website-files.com/6848ff8fd3001185d7e9bd10/6848ff8fd3001185d7e9c324_HolmenHusky_Barsk_2025_24_resized.jpg",
+        "c": ""
+      },
+      {
+        "u": "https://cdn.prod.website-files.com/6848ff8fd3001185d7e9bd10/6ad26d3e6906040a9e042a33_Holmen-Husky_Forest-Suite_Living-Room_Fireplace-View%20%E2%80%93%20stort.jpeg",
+        "c": ""
+      },
+      {
+        "u": "https://cdn.prod.website-files.com/6848ff8fd3001185d7e9bd10/69f4dad224fec012ba91d1a1_DJI_0276-HDR%202%20%E2%80%93%20stort.jpeg",
+        "c": ""
+      },
+      {
+        "u": "https://cdn.prod.website-files.com/6848ff8fd3001185d7e9bd02/6848ff8fd3001185d7e9c1c9_HOLMEN_HUSKY_MICHAELKAACK-9394.avif",
+        "c": ""
+      },
+      {
+        "u": "https://cdn.prod.website-files.com/6848ff8fd3001185d7e9bd02/6ad9193a6b5b2e1c83641aaf_Holmen%20Husky%20-%20Frozen%20Tundra%20mushing1.jpeg",
+        "c": ""
+      },
+      {
+        "u": "https://cdn.prod.website-files.com/6848ff8fd3001185d7e9bd02/689096d35adddd112c1935f1_DSC01935%20%E2%80%93%20stort.jpeg",
+        "c": ""
+      }
+    ],
+    "aurora-village-ivalo": [
+      {
+        "u": "https://www.auroravillage.fi/wp-content/uploads/2026/01/Tower-Suite-Inside-7.jpg",
+        "c": ""
+      },
+      {
+        "u": "https://www.auroravillage.fi/wp-content/uploads/2026/01/Tower-Suite-Inside-8.jpg",
+        "c": ""
+      },
+      {
+        "u": "https://www.auroravillage.fi/wp-content/uploads/2024/04/Around-Hotel-11.jpg",
+        "c": ""
+      },
+      {
+        "u": "https://www.auroravillage.fi/wp-content/uploads/2024/04/KUVA-22.jpg",
+        "c": ""
+      },
+      {
+        "u": "https://www.auroravillage.fi/wp-content/uploads/2022/09/aurora_talvi_pysty.jpeg",
+        "c": ""
+      },
+      {
+        "u": "https://www.auroravillage.fi/wp-content/uploads/2024/04/DRONE-AURORAVILLAGE.jpg",
+        "c": ""
+      },
+      {
+        "u": "https://www.auroravillage.fi/wp-content/uploads/2024/04/Around-Hotel-10.jpg",
+        "c": ""
+      },
+      {
+        "u": "https://www.auroravillage.fi/wp-content/uploads/2024/04/Inside-Cabin-Couple.jpg",
+        "c": ""
+      }
+    ],
+    "lapland-guesthouse": [
+      {
+        "u": "https://laplandguesthouse.com/wp-content/uploads/2024/09/LaplandGuesthouse-Aerial-Whiter.jpg?id=868",
+        "c": ""
+      },
+      {
+        "u": "https://laplandguesthouse.com/wp-content/uploads/2024/05/260206-JP_172734-copy.jpg",
+        "c": ""
+      },
+      {
+        "u": "https://laplandguesthouse.com/wp-content/uploads/2024/05/LG_entrance.jpg",
+        "c": ""
+      },
+      {
+        "u": "https://laplandguesthouse.com/wp-content/uploads/2024/07/Winter-Summer-poster-1500x844.jpg",
+        "c": ""
+      },
+      {
+        "u": "https://laplandguesthouse.com/wp-content/uploads/2024/05/Lapland-Guesthoue-Lainio-River.jpg",
+        "c": ""
+      }
+    ],
+    "brandon-lodge": [
+      {
+        "u": "https://static.wixstatic.com/media/826f92_472bf43ad07142debe90fbba71818c94~mv2.jpg/v1/fit/w_1920,h_1920,q_85/826f92_472bf43ad07142debe90fbba71818c94~mv2.jpg",
+        "c": ""
+      },
+      {
+        "u": "https://static.wixstatic.com/media/826f92_342b5856007940139ef350fe241167dcf000.jpg/v1/fit/w_1920,h_1920,q_85/826f92_342b5856007940139ef350fe241167dcf000.jpg",
+        "c": ""
+      },
+      {
+        "u": "https://static.wixstatic.com/media/826f92_983d5250f9854f3db4717038a9d04bb0~mv2.jpg/v1/fit/w_1920,h_1920,q_85/826f92_983d5250f9854f3db4717038a9d04bb0~mv2.jpg",
+        "c": ""
+      },
+      {
+        "u": "https://static.wixstatic.com/media/826f92_3fb0c972f43e426f91855eef44f16184f000.jpg/v1/fit/w_1920,h_1920,q_85/826f92_3fb0c972f43e426f91855eef44f16184f000.jpg",
+        "c": ""
+      },
+      {
+        "u": "https://static.wixstatic.com/media/826f92_49dec6ebef7b43b6aba8e693c2b68839~mv2.jpg/v1/fit/w_1920,h_1920,q_85/826f92_49dec6ebef7b43b6aba8e693c2b68839~mv2.jpg",
+        "c": ""
+      },
+      {
+        "u": "https://static.wixstatic.com/media/826f92_b06fe9cc21a24b47816b1fca48f903ebf000.jpg/v1/fit/w_1920,h_1920,q_85/826f92_b06fe9cc21a24b47816b1fca48f903ebf000.jpg",
+        "c": ""
+      },
+      {
+        "u": "https://static.wixstatic.com/media/826f92_15212cc080db4795b40a94c8c3cf96a3~mv2.jpg/v1/fit/w_1920,h_1920,q_85/826f92_15212cc080db4795b40a94c8c3cf96a3~mv2.jpg",
+        "c": ""
+      },
+      {
+        "u": "https://static.wixstatic.com/media/826f92_b530cb7d980b4fa49a3a8d635b5ed313~mv2.jpeg/v1/fit/w_1920,h_1920,q_85/826f92_b530cb7d980b4fa49a3a8d635b5ed313~mv2.jpeg",
+        "c": ""
+      }
+    ],
+    "arctic-light-hotel": [
+      {
+        "u": "https://wa-uploads.profitroom.com/arcticlighthotel/1638x925/17598307450135_arcticlighthotelrovaniemientrancehires.jpg",
+        "c": ""
+      },
+      {
+        "u": "https://wa-uploads.profitroom.com/arcticlighthotel/1638x925/17470524442926_arcticlighthotelhotelcarousel4.jpg",
+        "c": ""
+      },
+      {
+        "u": "https://wa-uploads.profitroom.com/arcticlighthotel/1638x925/17470524701187_arcticlighthotelhotelcarousel5.jpg",
+        "c": ""
+      },
+      {
+        "u": "https://wa-uploads.profitroom.com/arcticlighthotel/1638x925/17470524432569_arcticlighthotelhotelcarousel2.jpg",
+        "c": ""
+      },
+      {
+        "u": "https://wa-uploads.profitroom.com/arcticlighthotel/1638x925/17761489411236_dsc9671.jpg",
+        "c": ""
+      }
+    ],
+    "malangen-resort": [
+      {
+        "u": "https://www.malangenresort.com/wp-content/uploads/2022/06/Forsidebilde.jpg",
+        "c": ""
+      },
+      {
+        "u": "https://www.malangenresort.com/wp-content/uploads/2023/12/Malangen_Resort_Nlights-C5.jpg",
+        "c": ""
+      },
+      {
+        "u": "https://www.malangenresort.com/wp-content/uploads/2022/06/Kopi-av-Drone-rorbu.jpeg",
+        "c": ""
+      },
+      {
+        "u": "https://www.malangenresort.com/wp-content/uploads/2022/03/malangen_resort_sea_view_apartments_02.jpg",
+        "c": ""
+      },
+      {
+        "u": "https://www.malangenresort.com/wp-content/uploads/2023/12/BG_forside_rom_nordlys.jpg",
+        "c": ""
+      },
+      {
+        "u": "https://www.malangenresort.com/wp-content/uploads/2022/03/malangen_resort_hotel_superior_room.jpg",
+        "c": ""
+      },
+      {
+        "u": "https://www.malangenresort.com/wp-content/uploads/2023/11/IMG_1147.jpg",
+        "c": ""
+      }
+    ],
+    "abisko-mountain-lodge": [
+      {
+        "u": "https://abiskomountainlodge.se/wp/wp-content/uploads/2026/09/abisko-mountain-lodge-1.jpg",
+        "c": ""
+      },
+      {
+        "u": "https://abiskomountainlodge.se/wp/wp-content/uploads/2026/10/DSC_1940-kopiera-1.png",
+        "c": ""
+      },
+      {
+        "u": "https://abiskomountainlodge.se/wp/wp-content/uploads/2026/10/DSC_1597-kopiera.jpg",
+        "c": ""
+      },
+      {
+        "u": "https://abiskomountainlodge.se/wp/wp-content/uploads/2026/10/DSC_1615-kopiera.jpg",
+        "c": ""
+      },
+      {
+        "u": "https://abiskomountainlodge.se/wp/wp-content/uploads/2026/10/20K_2949.jpg",
+        "c": ""
+      },
+      {
+        "u": "https://abiskomountainlodge.se/wp/wp-content/uploads/2026/10/Foto-2025-07-29-13-40-24.jpg",
+        "c": ""
+      },
+      {
+        "u": "https://abiskomountainlodge.se/wp/wp-content/uploads/2026/10/aml_2734.jpg",
+        "c": ""
+      },
+      {
+        "u": "https://abiskomountainlodge.se/wp/wp-content/uploads/2026/10/DSC_1588-kopiera.jpg",
+        "c": ""
+      }
+    ],
+    "aurora-queen-resort": [
+      {
+        "u": "https://auroraqueenresort.fi/wp-content/uploads/2024/11/AQR_kasitellyt_mallikuvat_Page_3-scaled-1-aspect-ratio-1440-725.jpg",
+        "c": ""
+      },
+      {
+        "u": "https://auroraqueenresort.fi/wp-content/uploads/2024/11/Aurora-Queen-Resort-aspect-ratio-1440-725-2.jpg",
+        "c": ""
+      },
+      {
+        "u": "https://auroraqueenresort.fi/wp-content/uploads/2024/10/AQR_igloo_11-aspect-ratio-1090-700.jpg",
+        "c": ""
+      },
+      {
+        "u": "https://auroraqueenresort.fi/wp-content/uploads/2024/10/Panorama-Sauna-Suite-aspect-ratio-1090-700.jpg",
+        "c": ""
+      },
+      {
+        "u": "https://auroraqueenresort.fi/wp-content/uploads/2024/10/AQR-Panorama-Sauna-Suite-aspect-ratio-1090-700.jpg",
+        "c": ""
+      },
+      {
+        "u": "https://auroraqueenresort.fi/wp-content/uploads/2024/10/AQR-Bathroom-Igloo-aspect-ratio-1090-700.jpg",
+        "c": ""
+      },
+      {
+        "u": "https://auroraqueenresort.fi/wp-content/uploads/2024/11/sauna_gold-scaled.jpg",
         "c": ""
       }
     ]
