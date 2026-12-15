@@ -8,6 +8,9 @@
 //   4. No key / cap reached / outside window → { status: "estimate" } and the app keeps its free estimate.
 //   5. ?mode=schedule&flight=TG917 (asked only when someone types a flight number into a trip): the usual
 //      departure/arrival times, cached for everyone for 60 days, so each flight number costs ~1 request.
+//   6. ?mode=route&from=LHR&to=BKK (asked when someone types both airports of a flight leg): every flight on that
+//      route with its usual times, so you pick one instead of guessing (Oliver 15 Dec 2026). One request per route,
+//      cached for everyone for 60 days; each flight found is saved as its schedule too, so picking it costs nothing.
 // Secret (added by Oliver in Supabase → Edge Functions → Secrets): AVIATIONSTACK_KEY
 
 const CORS = {
@@ -105,12 +108,75 @@ async function schedule(flight: string): Promise<Response> {
   return payload ? json({ status: "schedule", ...payload }) : json({ status: "estimate", reason: api.ok && !body?.error ? "not_found" : "api_error" });
 }
 
+// Every flight on a route with its usual local times, shared by everyone (row flight_iata = "LHRBKK", flight_date =
+// 1970-01-02), refreshed every 60 days. Each operating flight is also stored as its own schedule (1970-01-01 row).
+async function route(from: string, to: string): Promise<Response> {
+  if (!/^[A-Z]{3}$/.test(from) || !/^[A-Z]{3}$/.test(to) || from === to) return json({ status: "bad_request" }, 400);
+  const apiKey = Deno.env.get("AVIATIONSTACK_KEY");
+  const sbUrl = (Deno.env.get("SUPABASE_URL") ?? "").replace(/\/$/, "");
+  const sbKey = Deno.env.get("SUPABASE_SERVICE_ROLE_KEY") ?? "";
+  if (!apiKey || !sbUrl || !sbKey) return json({ status: "estimate", reason: "not_configured" });
+  const key = `${from}${to}`;
+  const c = await rest(sbUrl, sbKey, `flight_status_cache?flight_iata=eq.${key}&flight_date=eq.1970-01-02&select=payload,fetched_at`);
+  const cached = c.ok ? (await c.json())[0] : undefined;
+  const found = (p: any) => Array.isArray(p?.flights) && p.flights.length > 0;
+  if (cached && Date.now() - Date.parse(cached.fetched_at) < (found(cached.payload) ? 60 * 24 : 6) * HOUR) {
+    return found(cached.payload) ? json({ status: "route", ...cached.payload }) : json({ status: "estimate", reason: "not_found" });
+  }
+  const quota = await consume(sbUrl, sbKey);
+  if (!quota?.allowed) return found(cached?.payload) ? json({ status: "route", ...cached.payload }) : json({ status: "estimate", reason: "cap_reached" });
+  const api = await fetch(`https://api.aviationstack.com/v1/flights?access_key=${encodeURIComponent(apiKey)}&dep_iata=${from}&arr_iata=${to}&limit=100`);
+  const body = api.ok ? await api.json() : null;
+  const rows: any[] = Array.isArray(body?.data) ? body.data : [];
+  // one entry per real (operating) flight: codeshare rows (the same plane sold by partners) point at the operator
+  const byFlight = new Map<string, any>();
+  for (const x of rows) {
+    const dep = x?.departure?.scheduled, arr = x?.arrival?.scheduled;
+    if (!hm(dep) || !hm(arr)) continue;
+    const cs = x?.flight?.codeshared;
+    const no = String((cs ? cs.flight_iata : x?.flight?.iata) ?? "").toUpperCase();
+    if (!/^[A-Z0-9]{2}\d{1,4}[A-Z]?$/.test(no)) continue;
+    const prev = byFlight.get(no);
+    if (prev && !prev.codeshare) continue;
+    const days = Math.round((Date.parse(String(arr).slice(0, 10)) - Date.parse(String(dep).slice(0, 10))) / 86400000);
+    byFlight.set(no, {
+      flight: no,
+      airline: (cs ? cs.airline_name : x?.airline?.name) ?? null,
+      departTime: hm(dep),
+      arriveTime: hm(arr),
+      days: Number.isFinite(days) ? days : 0,
+      aircraft: x?.aircraft?.iata ?? x?.aircraft?.icao ?? null,
+      codeshare: Boolean(cs),
+    });
+  }
+  const flights = [...byFlight.values()]
+    .sort((a, b) => String(a.departTime).localeCompare(String(b.departTime)))
+    .map(({ codeshare: _c, ...f }) => f);
+  const payload = { from, to, flights };
+  if (api.ok && !body?.error) {
+    const now = new Date().toISOString();
+    const save = [{ flight_iata: key, flight_date: "1970-01-02", payload, lookups: 1, fetched_at: now }].concat(
+      flights.map((f) => ({
+        flight_iata: f.flight, flight_date: "1970-01-01", lookups: 1, fetched_at: now,
+        payload: { fromCode: from, toCode: to, departTime: f.departTime, arriveTime: f.arriveTime, airline: f.airline, aircraft: f.aircraft },
+      })) as any[],
+    );
+    await rest(sbUrl, sbKey, "flight_status_cache", {
+      method: "POST", headers: { Prefer: "resolution=merge-duplicates" }, body: JSON.stringify(save),
+    });
+  }
+  return flights.length ? json({ status: "route", ...payload }) : json({ status: "estimate", reason: api.ok && !body?.error ? "not_found" : "api_error" });
+}
+
 Deno.serve(async (req: Request) => {
   if (req.method === "OPTIONS") return new Response("ok", { headers: CORS });
   try {
     const u = new URL(req.url);
     const flight = (u.searchParams.get("flight") ?? "").toUpperCase().replace(/\s+/g, "");
     if (u.searchParams.get("mode") === "schedule") return await schedule(flight);
+    if (u.searchParams.get("mode") === "route") {
+      return await route((u.searchParams.get("from") ?? "").toUpperCase(), (u.searchParams.get("to") ?? "").toUpperCase());
+    }
     const date = u.searchParams.get("date") ?? "";            // local departure date YYYY-MM-DD
     const departUtc = Date.parse(u.searchParams.get("departUtc") ?? "");
     if (!/^[A-Z0-9]{2}\d{1,4}[A-Z]?$/.test(flight) || !/^\d{4}-\d{2}-\d{2}$/.test(date) || !isFinite(departUtc)) {

@@ -31,6 +31,7 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 
 ## Done today
+- 15 Dec (Mac Claude): flight-status ?mode=route&from&to lists flights on a route (one shared lookup per route, 60 days); app flight form lists them to pick
 - 15 Dec 21:25 Claude Code (Mac): Supabase queue flushed (192 writes, 0 failed: Aluka Bingin + Reykjavik EDITION first-hand scores, repeated per run), site + app data rebuilt and redeployed; claim released.
 - 15 Dec Claude Code (Mac) "Lapland duplicate": merged snowman-world-glass-igloos into glass-resort (same hotel, Rovaniemi); glass-resort keeps the card photo, a 16-photo gallery and the /stayodds/glass-resort-rovaniemi/ address; old addresses forward there. Merge forwards now go straight to a renamed page. Claim released.
 - 15 Dec Claude Code (Mac) "PostRelay OAuth": postrelay/privacy and terms now carry Google's asks from the 15 Dec verification email (Google data accessed, data protection, YouTube ToS in Terms); claim released.
