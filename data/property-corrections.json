@@ -977,8 +977,11 @@
       "nuitee_hotel_id": "lp569d1"
     },
     "thompson-miami-beach": {
-      "lat": 25.8146,
-      "lng": -80.1222
+      "lat": 25.79225,
+      "lng": -80.131444,
+      "name": "UNFRAMED, Miami Beach, Autograph Collection",
+      "brand": "Autograph Collection",
+      "official_website": "https://www.marriott.com/en-us/hotels/miasp-unframed-miami-beach-autograph-collection/overview/"
     },
     "amanoi-vietnam": {
       "nuitee_hotel_id": "lp233bcb"
@@ -1098,6 +1101,15 @@
     },
     "you-me-by-cocoon-maldives": {
       "nuitee_hotel_id": "lp655d6a06"
+    },
+    "snowman-world-glass-igloos": {
+      "name": "Glass Resort",
+      "lat": 66.541173,
+      "lng": 25.850728,
+      "official_website": "https://glassresort.fi/"
+    },
+    "arctic-lodges-hotelli-utsjoki": {
+      "name": "Hotel Utsjoki"
     }
   },
   "property_facts": {
@@ -3513,7 +3525,10 @@
     "montage-kapalua-bay": "https://onemileatatime.com/news/resort-kapalua-bay-maui-marriott-st-regis",
     "anantara-uluwatu-bali-resort": "https://whatsnewindonesia.com/bali/feature/anantara-uluwatu-bali-resort-now-svanata-uluwatu-bali-resort",
     "dreams-lanzarote-playa-dorada": "https://www.hyatt.com/grand-hyatt/en-US/drepd-grand-hyatt-lanzarote-playa-dorada-resort/reviews",
-    "st-regis-bahia-beach-puerto-rico": "https://www.caribjournal.com/2025/11/25/four-seasons-puerto-rico-open/"
+    "st-regis-bahia-beach-puerto-rico": "https://www.caribjournal.com/2025/11/25/four-seasons-puerto-rico-open/",
+    "thompson-miami-beach": "https://www.hoteldive.com/news/thompson-miami-beach-drops-hyatt-affiliation/761095/",
+    "snowman-world-glass-igloos": "https://www.visitfinland.com/en/product/eba58150-e055-4f7f-9b99-e27b2de5cecb/glass-resort/",
+    "arctic-lodges-hotelli-utsjoki": "https://www.utsjoki.fi/yritysrekisteri/en/kohde/hotel-utsjoki-en/"
   },
   "remove": {
     "mandarin-oriental-miami": "Closed 31 May 2025 and imploded 12 April 2026; Swire is building a new Mandarin Oriental hotel and residences on Brickell Key, due 2030 (Travel Weekly, WLRN). Spotted by Greg at WhataHotel, 10 Dec 2026",
@@ -8345,6 +8360,9 @@
   "page_slug": {
     "raffles-maldives-meradhoo": "the-halcyon-private-isles-maldives",
     "lindner-hotel-vienna-am-belvedere": "hotel-am-belvedere-vienna",
-    "hyatt-zilara-cancun-google-hoteles": "hyatt-zilara-cancun"
+    "hyatt-zilara-cancun-google-hoteles": "hyatt-zilara-cancun",
+    "thompson-miami-beach": "unframed-miami-beach-autograph-collection",
+    "snowman-world-glass-igloos": "glass-resort-rovaniemi",
+    "arctic-lodges-hotelli-utsjoki": "hotel-utsjoki"
   }
 }

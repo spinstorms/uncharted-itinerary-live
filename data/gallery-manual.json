@@ -450,7 +450,9 @@
     "lyngen-north": "https://images.trvl-media.com/lodging/20000000/19960000/19952900/19952871/0d67ceae.jpg?impolicy=resizecrop&rw=1920&ra=fit",
     "northern-lights-village-levi": "https://images.trvl-media.com/lodging/32000000/31370000/31367700/31367688/4e4a960b.jpg?impolicy=resizecrop&rw=1920&ra=fit",
     "holmen-husky-lodge": "https://cdn.prod.website-files.com/6848ff8fd3001185d7e9bd10/6848ff8fd3001185d7e9c31a__DSC7591_resized.jpg",
-    "brandon-lodge": "https://static.wixstatic.com/media/826f92_472bf43ad07142debe90fbba71818c94~mv2.jpg/v1/fit/w_1920,h_1920,q_85/826f92_472bf43ad07142debe90fbba71818c94~mv2.jpg"
+    "brandon-lodge": "https://static.wixstatic.com/media/826f92_472bf43ad07142debe90fbba71818c94~mv2.jpg/v1/fit/w_1920,h_1920,q_85/826f92_472bf43ad07142debe90fbba71818c94~mv2.jpg",
+    "snowman-world-glass-igloos": "https://cf.bstatic.com/xdata/images/hotel/max1920x1080/250953412.jpg?k=d9e3988510fa3b53e48a488136a69ccfa34174570ed1eb05c58da9727f8b051e",
+    "thompson-miami-beach": "https://cache.marriott.com/is/image/marriotts7prod/ak-miasp-pool--33579:Wide-Hor?wid=1920&fit=constrain"
   },
   "galleries": {
     "aluka-bingin": [
@@ -2289,10 +2291,6 @@
         "c": "pool bar at dusk"
       },
       {
-        "u": "https://www.cenizaro.com/images/maldives-dg/trmld-highlights-festive-2026.jpg",
-        "c": "beach"
-      },
-      {
         "u": "https://www.cenizaro.com/images/maldives-fm/TRML_RomanticEscape_Highlights.jpg",
         "c": "dinner on the beach"
       },
@@ -3814,6 +3812,194 @@
       },
       {
         "u": "https://harriniva.fi/wp-content/uploads/2023/06/Harriniva-Riverside-cabin8.jpg",
+        "c": ""
+      }
+    ],
+    "northern-lights-ranch": [
+      {
+        "u": "https://cf.bstatic.com/xdata/images/hotel/max1920x1080/838960673.jpg?k=91a99972da99415b80cebba826a90f1cf038f5091f753dd3f27f81cb824d977a",
+        "c": ""
+      },
+      {
+        "u": "https://cf.bstatic.com/xdata/images/hotel/max1920x1080/838960593.jpg?k=ea8160f31420310162f32cc7b17a519d4c0532908d84b942f2eec10d946a99ea",
+        "c": ""
+      },
+      {
+        "u": "https://cf.bstatic.com/xdata/images/hotel/max1920x1080/838960631.jpg?k=c00b7d8987c014205131b2c742e66c2b26a95b80f12c771293844c6171c67fff",
+        "c": ""
+      },
+      {
+        "u": "https://cf.bstatic.com/xdata/images/hotel/max1920x1080/842019625.jpg?k=206787c5e04abe1bf81c5d11bd30a6dc1b41df9000c1bf3b40fcd2456e8e421b",
+        "c": ""
+      },
+      {
+        "u": "https://cf.bstatic.com/xdata/images/hotel/max1920x1080/938578611.jpg?k=457d6e40cc9e09194a5ea9eb556bb1f8230fbdc11a9888766785b23a1aebc72d",
+        "c": ""
+      },
+      {
+        "u": "https://cf.bstatic.com/xdata/images/hotel/max1920x1080/90299713.jpg?k=74ea343e03bcd760bd5267aeaec2cfeab95dbdc04eba35b2a0924b5c22f96670",
+        "c": ""
+      },
+      {
+        "u": "https://cf.bstatic.com/xdata/images/hotel/max1920x1080/838960661.jpg?k=46a49fba385a322d12db09604d4f072587d57dc5aa77c1aa30d28c97574cf746",
+        "c": ""
+      }
+    ],
+    "flatmoen-natur-lodge": [
+      {
+        "u": "https://cf.bstatic.com/xdata/images/hotel/max1920x1080/344613827.jpg?k=ef70c3eb9a6124d45dea2beb092efcd59bd876099ad79faf5be86774bc587cd1",
+        "c": ""
+      },
+      {
+        "u": "https://cf.bstatic.com/xdata/images/hotel/max1920x1080/344613869.jpg?k=05a5ecd49d90a6fddfb3319f1b13038d3f9a14211f19de615ba10b221cdd6bb3",
+        "c": ""
+      },
+      {
+        "u": "https://cf.bstatic.com/xdata/images/hotel/max1920x1080/344613964.jpg?k=398aee8345c0e555f657e1142fa4906b6dbc92ac719f348f2dd3f987d40192b3",
+        "c": ""
+      },
+      {
+        "u": "https://cf.bstatic.com/xdata/images/hotel/max1920x1080/344613910.jpg?k=001d6bed1dbcc209ab8731ea34bad33969cdec0e483131aef31611381b37b611",
+        "c": ""
+      },
+      {
+        "u": "https://cf.bstatic.com/xdata/images/hotel/max1920x1080/344614392.jpg?k=8b6776ffb26d677e4570df9ffb07b5a10443f6208104c4e90d638f0357ed2af7",
+        "c": ""
+      },
+      {
+        "u": "https://cf.bstatic.com/xdata/images/hotel/max1920x1080/344614060.jpg?k=4f4be0db4a1613ca383644a69db4674efdb420642aa5f11a6c7133ac61851c28",
+        "c": ""
+      },
+      {
+        "u": "https://cf.bstatic.com/xdata/images/hotel/max1920x1080/434096939.jpg?k=1c93ad6f42e5c6f08c959589b5bc00df31d205072f72ce82a6e1ae8c1f2e2f15",
+        "c": ""
+      },
+      {
+        "u": "https://cf.bstatic.com/xdata/images/hotel/max1920x1080/344614876.jpg?k=571823fc3d06634c030cab091699bb9fe656dea6d9e3143be86abdd860e20cb6",
+        "c": ""
+      }
+    ],
+    "mattarahkka-northern-light-lodge": [
+      {
+        "u": "https://cf.bstatic.com/xdata/images/hotel/max1920x1080/404041641.jpg?k=e61674765fb9e1bdea146158841edd2b33a24bab9d3543cacbb360b0ff0db8bb",
+        "c": ""
+      },
+      {
+        "u": "https://cf.bstatic.com/xdata/images/hotel/max1920x1080/404041557.jpg?k=9a9c7a0aac6b4f7dae372b3a74445f02fa33e8e78347eff7fa3ce2fe7cc72a7e",
+        "c": ""
+      },
+      {
+        "u": "https://cf.bstatic.com/xdata/images/hotel/max1920x1080/404041759.jpg?k=f90ec5292ace1e11766d1c549818ab4021cb8cd7d89bb92e3d2020ba2c6924fa",
+        "c": ""
+      },
+      {
+        "u": "https://cf.bstatic.com/xdata/images/hotel/max1920x1080/404041616.jpg?k=0d81c07c4a22555410dfac73f8d2eaaac6609e8e3af028a799a4bde970ac0ccf",
+        "c": ""
+      },
+      {
+        "u": "https://cf.bstatic.com/xdata/images/hotel/max1920x1080/404041592.jpg?k=e85c5baebe5ff8cd9abc246f4db89a5f546a4295d47e96b646a830468a3e6f14",
+        "c": ""
+      }
+    ],
+    "lake-inari-mobile-cabins": [
+      {
+        "u": "https://cf.bstatic.com/xdata/images/hotel/max1920x1080/322545110.jpg?k=3fd93a3cc18928af1c7f76237ea027878568d63773f9173ca5d9a5fef945ebcb",
+        "c": ""
+      },
+      {
+        "u": "https://cf.bstatic.com/xdata/images/hotel/max1920x1080/87412488.jpg?k=d0b87b693e4b72be2a6e0b7d29249e38c535094c67577063a63f2a7c4c7555f2",
+        "c": ""
+      },
+      {
+        "u": "https://cf.bstatic.com/xdata/images/hotel/max1920x1080/87412492.jpg?k=7347b14bfd2c23934d7ee4f4a218076bf74ca6f96ae78ea8991be95d09b55169",
+        "c": ""
+      },
+      {
+        "u": "https://cf.bstatic.com/xdata/images/hotel/max1920x1080/328657547.jpg?k=c9a80bb2b76d8b0849b875600a1111a0b0e7ff14defd667a383151cd75794156",
+        "c": ""
+      },
+      {
+        "u": "https://cf.bstatic.com/xdata/images/hotel/max1920x1080/328659300.jpg?k=7b0c87d0911fb3e3dfa188eb44b1744dcf14623be280497c50bb28399f8b7d96",
+        "c": ""
+      },
+      {
+        "u": "https://cf.bstatic.com/xdata/images/hotel/max1920x1080/278506219.jpg?k=083fccee10f4cf810ea041ee544a763dc3a67edd98b6b526c8d88df72d35974a",
+        "c": ""
+      },
+      {
+        "u": "https://cf.bstatic.com/xdata/images/hotel/max1920x1080/249585329.jpg?k=249f76464579f975367b043f808a64eac77864063f713b1d90f9fc095a3836e6",
+        "c": ""
+      },
+      {
+        "u": "https://cf.bstatic.com/xdata/images/hotel/max1920x1080/87412481.jpg?k=deb05260d757ea384095fde4972046e7dc1b68cff3921f4d99f29c4fea6b1107",
+        "c": ""
+      }
+    ],
+    "snowman-world-glass-igloos": [
+      {
+        "u": "https://cf.bstatic.com/xdata/images/hotel/max1920x1080/250953412.jpg?k=d9e3988510fa3b53e48a488136a69ccfa34174570ed1eb05c58da9727f8b051e",
+        "c": ""
+      },
+      {
+        "u": "https://cf.bstatic.com/xdata/images/hotel/max1920x1080/563184046.jpg?k=d02078d1f74c80e51466cce9975999c05d741e4a6419aa31de22ed3dd4fb1100",
+        "c": ""
+      },
+      {
+        "u": "https://cf.bstatic.com/xdata/images/hotel/max1920x1080/416067773.jpg?k=3cdd64004ea926a40ebe2be6fb44e1c3ecb470f1a85fe32eee9589e38e7c19c2",
+        "c": ""
+      },
+      {
+        "u": "https://cf.bstatic.com/xdata/images/hotel/max1920x1080/689339909.jpg?k=df8acc34b8267aa8428c137315241519ef7092c1853b4d767c97281658b989e4",
+        "c": ""
+      },
+      {
+        "u": "https://cf.bstatic.com/xdata/images/hotel/max1920x1080/689020598.jpg?k=c35b9e5787d6f3a0e259cecfc0e6632f0e40bc9a0c57c629a38bc2c1e40aa384",
+        "c": ""
+      },
+      {
+        "u": "https://cf.bstatic.com/xdata/images/hotel/max1920x1080/689415957.jpg?k=bf0127c618d72c87e35436a85dbd60c1dbb3733e5fcb679ac084d851f282319f",
+        "c": ""
+      },
+      {
+        "u": "https://cf.bstatic.com/xdata/images/hotel/max1920x1080/681422979.jpg?k=b3debd03c02df86919db75359144f797a430b75f6b3c2e8c25a2ec490d620b3d",
+        "c": ""
+      },
+      {
+        "u": "https://cf.bstatic.com/xdata/images/hotel/max1920x1080/290006499.jpg?k=e1da78a058ee711d514a03a7de6ed00c8a1cb00b8903bc4e971ab8442568e83c",
+        "c": ""
+      }
+    ],
+    "thompson-miami-beach": [
+      {
+        "u": "https://cache.marriott.com/is/image/marriotts7prod/ak-miasp-pool--33579:Wide-Hor?wid=1920&fit=constrain",
+        "c": ""
+      },
+      {
+        "u": "https://cache.marriott.com/is/image/marriotts7prod/ak-miasp-lobby-seating--32876:Wide-Hor?wid=1920&fit=constrain",
+        "c": ""
+      },
+      {
+        "u": "https://cache.marriott.com/is/image/marriotts7prod/ak-miasp-king-balcony-skyline-view-22994:Wide-Hor?wid=1920&fit=constrain",
+        "c": ""
+      },
+      {
+        "u": "https://cache.marriott.com/is/image/marriotts7prod/ak-miasp-unframed-suite-terra17939-16370:Wide-Hor?wid=1920&fit=constrain",
+        "c": ""
+      },
+      {
+        "u": "https://cache.marriott.com/is/image/marriotts7prod/ak-miasp-rooftop-bar-32957:Wide-Hor?wid=1920&fit=constrain",
+        "c": ""
+      },
+      {
+        "u": "https://cache.marriott.com/is/image/marriotts7prod/ak-miasp-corner-king--23732:Wide-Hor?wid=1920&fit=constrain",
+        "c": ""
+      },
+      {
+        "u": "https://cache.marriott.com/is/image/marriotts7prod/ak-miasp-exterior--17712:Wide-Hor?wid=1920&fit=constrain",
+        "c": ""
+      },
+      {
+        "u": "https://cache.marriott.com/is/image/marriotts7prod/ak-miasp-lobby-bar-27359:Wide-Hor?wid=1920&fit=constrain",
         "c": ""
       }
     ]
