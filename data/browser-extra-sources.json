@@ -1607,6 +1607,15 @@
    "reviews": 881,
    "url": "https://www.booking.com/hotel/fi/apukka-resort.en-gb.html",
    "checked": "2026-12-14"
+  },
+  {
+   "source": "The Telegraph",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/europe/finland/lapland/rovaniemi/hotels/apukka-resort-hotel/",
+   "checked": "2026-12-15",
+   "type": "critic"
   }
  ],
  "araya-totoan": [
@@ -1733,6 +1742,16 @@
    "reviews": 226,
    "url": "https://www.expedia.co.uk/Rovaniemi-Hotels-Arctic-TreeHouse-Hotel.h29968502.Hotel-Information",
    "checked": "2026-12-14"
+  },
+  {
+   "source": "The Telegraph",
+   "score": 8,
+   "scale": 10,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/europe/finland/lapland/rovaniemi/hotels/arctic-treehouse-hotel/",
+   "checked": "2026-12-15",
+   "byline": "Tim Bird",
+   "type": "critic"
   }
  ],
  "aristi-mountain-resort": [
@@ -12802,6 +12821,42 @@
    "reviews": 2236,
    "url": "https://www.booking.com/hotel/se/icehotel.en-gb.html",
    "checked": "2026-12-14"
+  },
+  {
+   "source": "The Guardian",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.theguardian.com/travel/2017/jan/15/new-ice-hotel-swedish-lapland-arxtic-adventure",
+   "checked": "2026-12-15",
+   "type": "critic"
+  },
+  {
+   "source": "The Independent",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.independent.co.uk/travel/europe/icehotel-sweden-ice-bed-sleep-hotel-freezing-snow-lapland-jukkasjarvi-video-a8693496.html",
+   "checked": "2026-12-15",
+   "type": "critic"
+  },
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/jukkasjarvi/icehotel",
+   "checked": "2026-12-15",
+   "type": "critic"
+  },
+  {
+   "source": "Evening Standard",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.standard.co.uk/lifestyle/swedens-icehotel-review-a3230081.html",
+   "checked": "2026-12-15",
+   "type": "critic"
   }
  ],
  "ifuru-island-maldives": [
@@ -13892,6 +13947,15 @@
    "reviews": 752,
    "url": "https://www.booking.com/hotel/fi/hotelli-kakslauttanen.en-gb.html",
    "checked": "2026-12-14"
+  },
+  {
+   "source": "The Telegraph",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/europe/finland/lapland/hotels/kakslauttanen-arctic-resort-hotel/",
+   "checked": "2026-12-15",
+   "type": "critic"
   }
  ],
  "kalesma-mykonos": [
@@ -14959,6 +15023,15 @@
    "reviews": 1193,
    "url": "https://www.booking.com/hotel/fi/lapland-sky-ounasvaara.en-gb.html",
    "checked": "2026-12-14"
+  },
+  {
+   "source": "The Telegraph",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/europe/finland/lapland/rovaniemi/hotels/lapland-hotel-sky-ounasvaara/",
+   "checked": "2026-12-15",
+   "type": "critic"
   }
  ],
  "lapogee-courchevel": [
@@ -15946,6 +16019,15 @@
    "reviews": null,
    "url": "https://www.tatler.com/article/loggers-lodge",
    "checked": "2026-12-14",
+   "type": "critic"
+  },
+  {
+   "source": "Evening Standard",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.standard.co.uk/lifestyle/travel/loggers-lodge-swedish-lapland-review-a3530656.html",
+   "checked": "2026-12-15",
    "type": "critic"
   }
  ],
@@ -22558,6 +22640,16 @@
    "reviews": 60,
    "url": "https://www.booking.com/hotel/fi/royal-reindeer-lakeside-apartments.en-gb.html",
    "checked": "2026-12-05"
+  },
+  {
+   "source": "The Times",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.thetimes.com/life-style/luxury/article/skyra-retreat-finland-review-times-luxury-588bgzxtv",
+   "checked": "2026-12-15",
+   "byline": "Helen Rumbelow",
+   "type": "critic"
   }
  ],
  "so-berlin-das-stue": [
@@ -27018,6 +27110,15 @@
    "reviews": 75,
    "url": "https://uk.hotels.com/ho452094/tree-hotel-harads-sweden/",
    "checked": "2026-12-14"
+  },
+  {
+   "source": "The Guardian",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.theguardian.com/travel/2010/aug/28/treehouse-sweden-hotel",
+   "checked": "2026-12-15",
+   "type": "critic"
   }
  ],
  "troutbeck": [
@@ -28404,6 +28505,15 @@
    "reviews": 189,
    "url": "https://uk.hotels.com/ho770400032/wilderness-hotel-muotka-igloos-sodankyla-finland/",
    "checked": "2026-12-14"
+  },
+  {
+   "source": "Fodor's",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.fodors.com/world/europe/finland/lapland/hotels/reviews/muotka-wilderness-hotel-s808846",
+   "checked": "2026-12-15",
+   "type": "critic"
   }
  ],
  "wilderness-hotel-nellim": [
@@ -28973,6 +29083,53 @@
    "reviews": 17,
    "url": "https://www.booking.com/hotel/no/arctic-panorama-lodge.en-gb.html",
    "checked": "2026-12-15"
+  }
+ ],
+ "arctic-bath": [
+  {
+   "source": "The Telegraph",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.telegraph.co.uk/travel/destinations/europe/sweden/swedish-lapland/hotels/arctic-bath-hotel/",
+   "checked": "2026-12-15",
+   "type": "critic"
+  },
+  {
+   "source": "The Times",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.thetimes.com/article/the-arctic-bath-hotel-review-chilling-out-just-south-of-the-arctic-circle-in-sweden-5dhfsrww0",
+   "checked": "2026-12-15",
+   "type": "critic"
+  },
+  {
+   "source": "Condé Nast Traveller",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveller.com/article/arctic-bath-hotel-review",
+   "checked": "2026-12-15",
+   "type": "critic"
+  },
+  {
+   "source": "Condé Nast Traveler",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.cntraveler.com/hotels/harads/arctic-bath-hotel",
+   "checked": "2026-12-15",
+   "type": "critic"
+  },
+  {
+   "source": "Wanderlust",
+   "score": null,
+   "scale": null,
+   "reviews": null,
+   "url": "https://www.wanderlustmagazine.com/inspiration/arctic-bath-hotel-swedish-lapland-review/",
+   "checked": "2026-12-15",
+   "type": "critic"
   }
  ]
 }
