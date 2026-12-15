@@ -24,6 +24,7 @@ A summary for the next agent. Read this first; only open the files it points to.
 > Test both on a real Watch and iPhone before calling them done. Don't mark either done from the code alone.
 
 
+- 2026-12-15 01:15 · Claude Code (Mac): StayOdds connector for ChatGPT and Claude (MCP), Oliver's idea after Tripsy. supabase/functions/stayodds-mcp, live at https://yfupehkygkkccybefuam.supabase.co/functions/v1/stayodds-mcp (Verify JWT off via NO_VERIFY_JWT; deploy-supabase-functions.yml now honours that file). Tools: search_hotels, get_hotel, compare_hotels, list_collections, get_collection. Reads only stayodds.com/data JSON (index, directory, collections), cached 30 min per instance: no database, keys or paid APIs. Not yet: ChatGPT app directory submission, a 'Use StayOdds in ChatGPT / Claude' page, personal trips (needs sign-in).
 - 5 Dec 2026: Trip Planner "Open in the app" button: the whole trip goes inside a link (stayodds.com/join/?t=… or stayodds://import-trip?t=…), shown as a QR code on computers; the app adds/refreshes it (stayscore-app lib/webTripImport.ts). No server, no Supabase.
 
 ## What StayOdds is
