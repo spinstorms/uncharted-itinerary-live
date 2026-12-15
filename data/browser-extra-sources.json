@@ -29131,5 +29131,23 @@
    "checked": "2026-12-15",
    "type": "critic"
   }
+ ],
+ "moxy-troms": [
+  {
+   "source": "Kayak",
+   "score": 8.4,
+   "scale": 10,
+   "reviews": 1121,
+   "url": "https://www.kayak.com/Tromso-Hotels-Moxy-Tromso.1070709204.ksp",
+   "checked": "2026-12-15"
+  },
+  {
+   "source": "Priceline",
+   "score": 8.4,
+   "scale": 10,
+   "reviews": 2314,
+   "url": "https://www.priceline.com/hotel-deals/en-us/P5000453945/H209139304/moxy-tromso.ssp",
+   "checked": "2026-12-15"
+  }
  ]
 }
