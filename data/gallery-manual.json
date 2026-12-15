@@ -452,7 +452,8 @@
     "holmen-husky-lodge": "https://cdn.prod.website-files.com/6848ff8fd3001185d7e9bd10/6848ff8fd3001185d7e9c31a__DSC7591_resized.jpg",
     "brandon-lodge": "https://static.wixstatic.com/media/826f92_472bf43ad07142debe90fbba71818c94~mv2.jpg/v1/fit/w_1920,h_1920,q_85/826f92_472bf43ad07142debe90fbba71818c94~mv2.jpg",
     "snowman-world-glass-igloos": "https://cf.bstatic.com/xdata/images/hotel/max1920x1080/250953412.jpg?k=d9e3988510fa3b53e48a488136a69ccfa34174570ed1eb05c58da9727f8b051e",
-    "thompson-miami-beach": "https://cache.marriott.com/is/image/marriotts7prod/ak-miasp-pool--33579:Wide-Hor?wid=1920&fit=constrain"
+    "thompson-miami-beach": "https://cache.marriott.com/is/image/marriotts7prod/ak-miasp-pool--33579:Wide-Hor?wid=1920&fit=constrain",
+    "glass-resort": "https://cf.bstatic.com/xdata/images/hotel/max1920x1080/250953412.jpg?k=d9e3988510fa3b53e48a488136a69ccfa34174570ed1eb05c58da9727f8b051e"
   },
   "galleries": {
     "aluka-bingin": [
@@ -3102,6 +3103,38 @@
       }
     ],
     "glass-resort": [
+      {
+        "u": "https://cf.bstatic.com/xdata/images/hotel/max1920x1080/250953412.jpg?k=d9e3988510fa3b53e48a488136a69ccfa34174570ed1eb05c58da9727f8b051e",
+        "c": ""
+      },
+      {
+        "u": "https://cf.bstatic.com/xdata/images/hotel/max1920x1080/563184046.jpg?k=d02078d1f74c80e51466cce9975999c05d741e4a6419aa31de22ed3dd4fb1100",
+        "c": ""
+      },
+      {
+        "u": "https://cf.bstatic.com/xdata/images/hotel/max1920x1080/416067773.jpg?k=3cdd64004ea926a40ebe2be6fb44e1c3ecb470f1a85fe32eee9589e38e7c19c2",
+        "c": ""
+      },
+      {
+        "u": "https://cf.bstatic.com/xdata/images/hotel/max1920x1080/689339909.jpg?k=df8acc34b8267aa8428c137315241519ef7092c1853b4d767c97281658b989e4",
+        "c": ""
+      },
+      {
+        "u": "https://cf.bstatic.com/xdata/images/hotel/max1920x1080/689020598.jpg?k=c35b9e5787d6f3a0e259cecfc0e6632f0e40bc9a0c57c629a38bc2c1e40aa384",
+        "c": ""
+      },
+      {
+        "u": "https://cf.bstatic.com/xdata/images/hotel/max1920x1080/689415957.jpg?k=bf0127c618d72c87e35436a85dbd60c1dbb3733e5fcb679ac084d851f282319f",
+        "c": ""
+      },
+      {
+        "u": "https://cf.bstatic.com/xdata/images/hotel/max1920x1080/681422979.jpg?k=b3debd03c02df86919db75359144f797a430b75f6b3c2e8c25a2ec490d620b3d",
+        "c": ""
+      },
+      {
+        "u": "https://cf.bstatic.com/xdata/images/hotel/max1920x1080/290006499.jpg?k=e1da78a058ee711d514a03a7de6ed00c8a1cb00b8903bc4e971ab8442568e83c",
+        "c": ""
+      },
       {
         "u": "https://images.trvl-media.com/lodging/64000000/63010000/63003100/63003039/c5778cf0.jpg?impolicy=resizecrop&rw=1920&ra=fit",
         "c": ""

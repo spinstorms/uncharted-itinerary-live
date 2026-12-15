@@ -1102,14 +1102,11 @@
     "you-me-by-cocoon-maldives": {
       "nuitee_hotel_id": "lp655d6a06"
     },
-    "snowman-world-glass-igloos": {
-      "name": "Glass Resort",
-      "lat": 66.541173,
-      "lng": 25.850728,
-      "official_website": "https://glassresort.fi/"
-    },
     "arctic-lodges-hotelli-utsjoki": {
       "name": "Hotel Utsjoki"
+    },
+    "glass-resort": {
+      "official_website": "https://glassresort.fi/"
     }
   },
   "property_facts": {
@@ -1418,7 +1415,8 @@
     "the-oberoi-vanyavilas-wildlife-resort-ranthambore": "the-oberoi-vanyavilas",
     "the-stavrand-russian-river-valley": "the-stavrand",
     "villa-sant-andrea-a-belmond-hotel-taormina-mare": "villa-santandrea-a-belmond-hotel",
-    "courtyard-by-marriott-chiang-mai": "courtyard-chiang-mai"
+    "courtyard-by-marriott-chiang-mai": "courtyard-chiang-mai",
+    "snowman-world-glass-igloos": "glass-resort"
   },
   "delete": [
     {
@@ -8362,7 +8360,7 @@
     "lindner-hotel-vienna-am-belvedere": "hotel-am-belvedere-vienna",
     "hyatt-zilara-cancun-google-hoteles": "hyatt-zilara-cancun",
     "thompson-miami-beach": "unframed-miami-beach-autograph-collection",
-    "snowman-world-glass-igloos": "glass-resort-rovaniemi",
-    "arctic-lodges-hotelli-utsjoki": "hotel-utsjoki"
+    "arctic-lodges-hotelli-utsjoki": "hotel-utsjoki",
+    "glass-resort": "glass-resort-rovaniemi"
   }
 }

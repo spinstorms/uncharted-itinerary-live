@@ -664,12 +664,17 @@ def main() -> None:
         merges = json.loads((ROOT / "data" / "property-corrections.json").read_text(encoding="utf-8")).get("merge") or {}
     except Exception:
         merges = {}
+    try:
+        _merge_slugs = json.loads((ROOT / "data" / "property-corrections.json").read_text(encoding="utf-8")).get("page_slug") or {}
+    except Exception:
+        _merge_slugs = {}
     for dup, keep in merges.items():
         d = DIST / "stayodds" / dup
         if (d / "index.html").exists():
             continue
         d.mkdir(parents=True, exist_ok=True)
-        url = f"{STAYODDS_URL}/stayodds/{keep}/"
+        # straight to the kept hotel's final page (its renamed address, if it has one), not via a second forward
+        url = f"{STAYODDS_URL}/stayodds/{_merge_slugs.get(keep, keep)}/"
         (d / "index.html").write_text(
             f'<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Moved</title>'
             f'<link rel="canonical" href="{url}"><meta http-equiv="refresh" content="0; url={url}">'
