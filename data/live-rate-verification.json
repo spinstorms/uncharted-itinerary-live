@@ -1,9 +1,9 @@
 {
-  "checkedAt": "2026-12-14T23:09:54Z",
+  "checkedAt": "2026-12-15T00:31:09Z",
   "counts": {
-    "verified": 3876,
+    "verified": 3873,
     "conflict": 6,
-    "unchecked": 15,
+    "unchecked": 18,
     "mismatch": 5
   },
   "mismatch": [
@@ -124,11 +124,27 @@
       "status": "unchecked"
     },
     {
+      "id": "lagacio-hotel-mountain-residence",
+      "name": "Lagació Hotel Mountain Residence",
+      "liteapiId": "lp58b04",
+      "liteapiName": "",
+      "km": null,
+      "status": "unchecked"
+    },
+    {
       "id": "hacienda-bambusa",
       "name": "Hacienda Bambusa",
       "liteapiId": "lp6583dee0",
       "liteapiName": "Hacienda Bambusa",
       "km": 9.2,
+      "status": "unchecked"
+    },
+    {
+      "id": "au-cur-du-village",
+      "name": "Au Cœur du Village",
+      "liteapiId": "lp583e2",
+      "liteapiName": "",
+      "km": null,
       "status": "unchecked"
     },
     {
@@ -209,6 +225,14 @@
       "liteapiId": "lp6556adea",
       "liteapiName": "Hotel Castello di Reschio",
       "km": 5.6,
+      "status": "unchecked"
+    },
+    {
+      "id": "aurora-village-ivalo",
+      "name": "Aurora Village Ivalo",
+      "liteapiId": "lpa33d2",
+      "liteapiName": "",
+      "km": null,
       "status": "unchecked"
     },
     {

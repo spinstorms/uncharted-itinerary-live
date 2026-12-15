@@ -7,7 +7,7 @@
     "verifiedLiveRates: hotel ids you have confirmed map to the right LiteAPI hotel. They override the automatic rules below.",
     "Automatic rules: hotels sharing one LiteAPI id, an indicative price under minPlausibleNightlyGbp, or an indicative price under minShareOfStatedPriceFloor of the editorial price range floor."
   ],
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "minPlausibleNightlyGbp": 90,
   "minShareOfStatedPriceFloor": 0.35,
   "officialSites": {
