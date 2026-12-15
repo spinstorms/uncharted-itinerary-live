@@ -15,8 +15,6 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 ## Now
 
-- 2026-12-15 01:20 · Claude Code (Mac) "settings + connect AI": app/settings.tsx redesign (Apple / Material 3), new app/connect-ai.tsx and app/settings-more.tsx, Connect AI shortcut; stayodds-mcp stays on Supabase.
-
 - 2026-12-15 00:00 · Claude Code (Mac) "Lapland 3": data/named-hotels-2026-12-lapland-3.json (19 themed aurora hotels) via add-named-hotels + complete-hotels; data/card-photo-overrides.json + assets/card-photos for Lapland hotels; scripts/build_collections.py christmas-in-lapland order and towns.
 
 - 2026-12-14 21:40 · Claude Code (Mac) "Lapland": data/named-hotels-2026-12-lapland.json (19 Lapland hotels) ready for add-named-hotels + complete-hotels; added and flushed (Oliver OK 14 Dec), complete-hotels quick running; also scripts/build_collections.py christmas-in-lapland list.
