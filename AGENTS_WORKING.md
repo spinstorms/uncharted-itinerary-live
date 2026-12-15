@@ -30,6 +30,7 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 
 ## Done today
+- 15 Dec Claude Code (Mac) "PostRelay OAuth": postrelay/privacy and terms now carry Google's asks from the 15 Dec verification email (Google data accessed, data protection, YouTube ToS in Terms); claim released.
 - 2026-12-15 11:40 · Claude Code (Mac) "placeholder follow-ups": DONE Thompson Miami Beach renamed UNFRAMED, Snowman World renamed Glass Resort (open), Arctic Lodges Utsjoki renamed Hotel Utsjoki, Booking.com galleries for four small lodges. Details in PROJECT_HANDOFF.md.
 - 2026-12-15 10:35 · Claude Code (Mac) "placeholder + thin photos": DONE card photos for 8 of 11 placeholder hotels and official galleries for about 48 thin ones; every Christmas in Lapland hotel now has 4+ real photos except Snowman World (looks closed). Details in PROJECT_HANDOFF.md.
 - 14 Dec 23:50 Claude Code (Mac) "email banner": stayodds.com/assets/outreach/stayodds-email-banner.jpg live (newest 1.4.3 screens), same screens on the press kit, /app/ and guide, App Store art source in stayscore-app promo-artwork/final-v143; claim released.
