@@ -15813,6 +15813,177 @@
    "manual": true,
    "auto": true,
    "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "nova-skyland-hotel": {
+   "name": "Nova Skyland Hotel",
+   "file": "assets/hotel-logos/nova-skyland-hotel.png",
+   "source": "https://novaskyland.com/",
+   "image": "https://novaskyland.com/templates/novaskyland/images/biosphere.png",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "sorrisniva-igloo-hotel": {
+   "name": "Sorrisniva Igloo Hotel",
+   "file": "assets/hotel-logos/sorrisniva-igloo-hotel.png",
+   "source": "https://www.sorrisniva.no/",
+   "image": "https://cdn.prod.website-files.com/656f143f0e28058704c0ebe7/656f143f0e28058704c0ec47_Sorrisniva%20Logo%20White.avif",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "wilderness-hotel-inari": {
+   "name": "Wilderness Hotel Inari",
+   "file": "assets/hotel-logos/wilderness-hotel-inari.png",
+   "source": "https://wildernesshotels.fi/",
+   "image": "https://wa-uploads.profitroom.com/wildernesshotels/1728301305712/favicon180x180.png",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "wilderness-hotel-muotka": {
+   "name": "Wilderness Hotel Muotka",
+   "file": "assets/hotel-logos/wilderness-hotel-muotka.png",
+   "source": "https://wildernesshotels.fi/",
+   "image": "https://wa-uploads.profitroom.com/wildernesshotels/1728301305712/favicon180x180.png",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "wilderness-hotel-nellim": {
+   "name": "Wilderness Hotel Nellim",
+   "file": "assets/hotel-logos/wilderness-hotel-nellim.png",
+   "source": "https://wildernesshotels.fi/",
+   "image": "https://wa-uploads.profitroom.com/wildernesshotels/1728301305712/favicon180x180.png",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "wilderness-hotel-juutua": {
+   "name": "Wilderness Hotel Juutua",
+   "file": "assets/hotel-logos/wilderness-hotel-juutua.png",
+   "source": "https://wildernesshotels.fi/",
+   "image": "https://wa-uploads.profitroom.com/wildernesshotels/1728301305712/favicon180x180.png",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "arctic-fox-igloos": {
+   "name": "Arctic Fox Igloos",
+   "file": "assets/hotel-logos/arctic-fox-igloos.png",
+   "source": "https://ranuaresort.com/en/accommodation/arctic-igloos/",
+   "image": "https://ranuaresort.com/wp-content/uploads/2022/06/Ranua-Resort-profiilikuva.png",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "torassieppi-reindeer-farm": {
+   "name": "Torassieppi Reindeer Farm",
+   "file": "assets/hotel-logos/torassieppi-reindeer-farm.png",
+   "source": "https://harriniva.fi/en/3-wilderness-resorts/torassieppi-eco-reindeer-resort/",
+   "image": "https://harriniva.fi/wp-content/uploads/2025/09/Harriniva_hotelssafaris_green.png",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "arctic-treehouse-hotel": {
+   "name": "Arctic TreeHouse Hotel",
+   "file": "assets/hotel-logos/arctic-treehouse-hotel.png",
+   "source": "https://arctictreehousehotel.com/",
+   "image": "https://arctictreehousehotel.com/wp-content/uploads/2017/10/athh-favicon.png",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "icehotel": {
+   "name": "ICEHOTEL",
+   "file": "assets/hotel-logos/icehotel.png",
+   "source": "https://www.icehotel.com/",
+   "image": "https://www.icehotel.com/sites/cb_icehotelweb/files/inline-images/image.png",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "kirkenes-snowhotel": {
+   "name": "Kirkenes Snowhotel",
+   "file": "assets/hotel-logos/kirkenes-snowhotel.png",
+   "source": "https://www.snowresortkirkenes.com/",
+   "image": "https://www.snowresortkirkenes.com/icon.png",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "lapland-hotels-sky-ounasvaara": {
+   "name": "Lapland Hotels Sky Ounasvaara",
+   "file": "assets/hotel-logos/lapland-hotels-sky-ounasvaara.png",
+   "source": "https://www.laplandhotels.com/en/hotels-and-destinations/rovaniemi/lapland-hotels-sky-ounasvaara",
+   "image": "https://www.laplandhotels.com/apple-icon.png?apple-icon.0vzg3jr1ao2aq.png",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "harriniva-hotel": {
+   "name": "Harriniva Hotel",
+   "file": "assets/hotel-logos/harriniva-hotel.png",
+   "source": "https://harriniva.fi/en/",
+   "image": "https://harriniva.fi/wp-content/uploads/2025/09/Harriniva_hotelssafaris_green.png",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "levin-iglut-golden-crown": {
+   "name": "Levin Iglut Golden Crown",
+   "file": "assets/hotel-logos/levin-iglut-golden-crown.png",
+   "source": "https://leviniglut.fi/",
+   "image": "https://leviniglut.fi/wp-content/uploads/cropped-crown_gold-1-192x192.png",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "arctic-snowhotel-glass-igloos": {
+   "name": "Arctic SnowHotel & Glass Igloos",
+   "file": "assets/hotel-logos/arctic-snowhotel-glass-igloos.png",
+   "source": "https://arcticsnowhotel.fi/",
+   "image": "https://arcticsnowhotel.fi/wp-content/uploads/2024/09/ASH_logo_part-of_pysty_RGB.png",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "hotel-pallas": {
+   "name": "Hotel Pallas",
+   "file": "assets/hotel-logos/hotel-pallas.png",
+   "source": "https://www.laplandhotels.com/en/hotels-and-destinations/pallas/lapland-hotels-pallas",
+   "image": "https://www.laplandhotels.com/apple-icon.png?apple-icon.0vzg3jr1ao2aq.png",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "malangen-resort": {
+   "name": "Malangen Resort",
+   "file": "assets/hotel-logos/malangen-resort.png",
+   "source": "https://www.malangenresort.com/",
+   "image": "https://www.malangenresort.com/wp-content/uploads/2022/02/cropped-Malangen_Resort_Favicon_512-192x192.png",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "loggers-lodge": {
+   "name": "Loggers Lodge",
+   "file": "assets/hotel-logos/loggers-lodge.png",
+   "source": "https://www.loggerslodge.com/",
+   "image": "https://www.loggerslodge.com/wp-content/uploads/2024/12/loggers-logo-stacked-wood.png",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
+  },
+  "octola-private-wilderness": {
+   "name": "Octola Private Wilderness",
+   "file": "assets/hotel-logos/octola-private-wilderness.png",
+   "source": "https://octola.com/",
+   "image": "https://octola.com/wp-content/uploads/2025/07/cropped-octola-black-1.jpg",
+   "manual": true,
+   "auto": true,
+   "note": "Logo from the hotel's site (found via the official-site lists)"
   }
  }
 }

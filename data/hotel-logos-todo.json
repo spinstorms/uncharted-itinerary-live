@@ -3074,6 +3074,47 @@
   "the-sanctuary-at-alba-thermal-springs-spa": {
    "name": "The Sanctuary at Alba Thermal Springs & Spa",
    "why": "no official site found in search"
+  },
+  "northern-lights-ranch": {
+   "name": "Northern Lights Ranch",
+   "site": "https://northernlightsranch.fi/",
+   "why": "site https://northernlightsranch.fi/: HTTP Error 404: NOT FOUND"
+  },
+  "lyngen-lodge": {
+   "name": "Lyngen Lodge",
+   "site": "https://www.lyngenlodge.com/en/",
+   "why": "https://www.lyngenlodge.com/fileadmin/user_upload/Logo-PeakPerformance.svg: no library called \"cairo-2\" was found\nno library called \"cairo\" was found\nno library called \"libcairo-2\" was found\ncannot lo"
+  },
+  "apukka-resort": {
+   "name": "Apukka Resort",
+   "site": "https://apukkaresort.fi/",
+   "why": "no logo on the site"
+  },
+  "star-arctic-hotel": {
+   "name": "Star Arctic Hotel",
+   "site": "https://www.stararctichotel.com/",
+   "why": "no logo on the site"
+  },
+  "aurora-safari-camp": {
+   "name": "Aurora Safari Camp",
+   "site": "https://www.aurorasafaris.com/aurora-safari-camp/",
+   "why": "no logo on the site"
+  },
+  "javri-lodge": {
+   "name": "javri-lodge",
+   "why": "checked by eye 15 Dec 2026: site logo was an EU funding badge"
+  },
+  "kakslauttanen-arctic-resort": {
+   "name": "kakslauttanen-arctic-resort",
+   "why": "checked by eye 15 Dec 2026: site logo was an Asiakastieto badge"
+  },
+  "santa-s-igloos-arctic-circle": {
+   "name": "santa-s-igloos-arctic-circle",
+   "why": "checked by eye 15 Dec 2026: site logo was a Green Key label"
+  },
+  "treehotel": {
+   "name": "treehotel",
+   "why": "checked by eye 15 Dec 2026: white logo, invisible on a white plate"
   }
  }
 }
