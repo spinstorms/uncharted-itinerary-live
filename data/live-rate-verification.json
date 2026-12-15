@@ -1,10 +1,10 @@
 {
-  "checkedAt": "2026-12-15T00:31:09Z",
+  "checkedAt": "2026-12-15T01:33:07Z",
   "counts": {
-    "verified": 3873,
+    "verified": 3872,
+    "unchecked": 20,
     "conflict": 6,
-    "unchecked": 18,
-    "mismatch": 5
+    "mismatch": 4
   },
   "mismatch": [
     {
@@ -13,14 +13,6 @@
       "liteapiId": "lp6570093a",
       "liteapiName": "SUJÁN JAWAI - Relais & Chateaux",
       "km": 75.6,
-      "status": "mismatch"
-    },
-    {
-      "id": "hotel-du-palais",
-      "name": "Hôtel du Palais",
-      "liteapiId": "lp86c7c",
-      "liteapiName": "Grand Hôtel Du Palais Royal",
-      "km": 668.6,
       "status": "mismatch"
     },
     {
@@ -100,6 +92,14 @@
   ],
   "unchecked": [
     {
+      "id": "fufu-hakone",
+      "name": "FUFU Hakone",
+      "liteapiId": "lp656c3db4",
+      "liteapiName": "",
+      "km": null,
+      "status": "unchecked"
+    },
+    {
       "id": "one-and-only-nyungwe-house",
       "name": "Nyungwe Tea Forest Resort",
       "liteapiId": "lp7698e",
@@ -116,19 +116,19 @@
       "status": "unchecked"
     },
     {
+      "id": "hotel-du-palais",
+      "name": "Hôtel du Palais",
+      "liteapiId": "lp86c7c",
+      "liteapiName": "",
+      "km": null,
+      "status": "unchecked"
+    },
+    {
       "id": "camissa-house",
       "name": "Camissa House",
       "liteapiId": "lp2709d5",
       "liteapiName": "Camissa House",
       "km": 9.9,
-      "status": "unchecked"
-    },
-    {
-      "id": "lagacio-hotel-mountain-residence",
-      "name": "Lagació Hotel Mountain Residence",
-      "liteapiId": "lp58b04",
-      "liteapiName": "",
-      "km": null,
       "status": "unchecked"
     },
     {
@@ -140,9 +140,9 @@
       "status": "unchecked"
     },
     {
-      "id": "au-cur-du-village",
-      "name": "Au Cœur du Village",
-      "liteapiId": "lp583e2",
+      "id": "hotel-pacai",
+      "name": "Hotel Pacai",
+      "liteapiId": "lpd3806",
       "liteapiName": "",
       "km": null,
       "status": "unchecked"
@@ -188,6 +188,14 @@
       "status": "unchecked"
     },
     {
+      "id": "grand-hotel-du-palais-royal",
+      "name": "Grand Hôtel du Palais Royal",
+      "liteapiId": "lp86c7c",
+      "liteapiName": "",
+      "km": null,
+      "status": "unchecked"
+    },
+    {
       "id": "fusion-resort-cam-ranh",
       "name": "Fusion Resort Cam Ranh",
       "liteapiId": "lp7cdeb",
@@ -228,9 +236,9 @@
       "status": "unchecked"
     },
     {
-      "id": "aurora-village-ivalo",
-      "name": "Aurora Village Ivalo",
-      "liteapiId": "lpa33d2",
+      "id": "novotel-darwin-airport",
+      "name": "Novotel Darwin Airport",
+      "liteapiId": "lp5e339",
       "liteapiName": "",
       "km": null,
       "status": "unchecked"
