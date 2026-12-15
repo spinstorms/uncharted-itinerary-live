@@ -28,7 +28,27 @@ def main() -> int:
     files = sorted(f for f in QDIR.glob("*.jsonl") if f.name != "failed.jsonl" and (not runs or f.name.split("-")[1] in runs))
     rows = [json.loads(l) for f in files for l in f.read_text(encoding="utf-8").splitlines() if l.strip()]
     rows.sort(key=lambda r: r.get("at", ""))
-    print(f"{len(rows)} held write(s) in {len(files)} file(s)")
+    # the same write queued more than once (same table, row and values; only the time stamp differs) is sent once,
+    # the latest copy, so repeats never reach Supabase (Oliver, 15 Dec 2026: one review was queued 31 times)
+    def _sig(r: dict) -> str:
+        body = r.get("body")
+        try:
+            def strip(o):
+                if isinstance(o, dict):
+                    return {k: strip(v) for k, v in o.items() if k != "updated_at"}
+                if isinstance(o, list):
+                    return [strip(v) for v in o]
+                return o
+            body = json.dumps(strip(json.loads(body)), sort_keys=True) if body else ""
+        except (TypeError, ValueError):
+            pass
+        return f"{r['method']} {r['path']} {body}"
+    latest = {}
+    for r in rows:
+        latest[_sig(r)] = r
+    repeats = len(rows) - len(latest)
+    rows = sorted(latest.values(), key=lambda r: r.get("at", ""))
+    print(f"{len(rows)} held write(s) in {len(files)} file(s)" + (f", {repeats} repeat(s) dropped" if repeats else ""))
     if dry:
         for r in rows:
             print(f"  {r['at']} {r['method']} {r['path'][:120]}  ({r.get('workflow')})")
