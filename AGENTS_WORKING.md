@@ -15,7 +15,6 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 ## Now
 
-- 2026-12-15 10:50 · Claude Code (Mac) "placeholder follow-ups": Thompson Miami Beach rename, Snowman World status, Arctic Lodges Utsjoki, Residence Falhumaafushi photo, photos for Flatmoen/Mattarahkka/Lake Inari Mobile Cabins/Northern Lights Ranch; files data/property-corrections.json (those ids only), data/gallery-manual.json, data/stayodds-collections source, assets/card-photos/.
 - 2026-12-11 18:05 · cloud chat "insights/prices": adding every Maldives resort (data/named-hotels-2026-12-maldives.json, ~145 new) via add-named-hotels + complete-hotels; then Top 10 / Guest Favourites / country Top 10 pages (scripts/build_top100.py).
 
 - 2026-12-10 19:40 · Claude Code (Mac) "stayodds flight day": DONE Heights Melasti uses Oliver's own villa photos (assets/card-photos + assets/stay-photos/heights-melasti-bali, data/hotel-gallery.json); flight-status edge function: not_found cached 6 h not 60 days, API errors never cached, airline from the operating row (BA800 said Qatar Airways). Function to be redeployed in the Supabase dashboard.
@@ -31,6 +30,7 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 
 ## Done today
+- 2026-12-15 11:40 · Claude Code (Mac) "placeholder follow-ups": DONE Thompson Miami Beach renamed UNFRAMED, Snowman World renamed Glass Resort (open), Arctic Lodges Utsjoki renamed Hotel Utsjoki, Booking.com galleries for four small lodges. Details in PROJECT_HANDOFF.md.
 - 2026-12-15 10:35 · Claude Code (Mac) "placeholder + thin photos": DONE card photos for 8 of 11 placeholder hotels and official galleries for about 48 thin ones; every Christmas in Lapland hotel now has 4+ real photos except Snowman World (looks closed). Details in PROJECT_HANDOFF.md.
 - 14 Dec 23:50 Claude Code (Mac) "email banner": stayodds.com/assets/outreach/stayodds-email-banner.jpg live (newest 1.4.3 screens), same screens on the press kit, /app/ and guide, App Store art source in stayscore-app promo-artwork/final-v143; claim released.
 - 14 Dec 22:05 Claude Code (Mac) "stayodds framed shots": every app screenshot in the guide and press kit is now in Apple's official iPhone Duo frames (assets/app-page/framed-142, full sizes in framed-142/full), with new weather, Flights, Family, Passport and trip map captures; claim released.
