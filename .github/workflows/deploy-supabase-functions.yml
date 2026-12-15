@@ -54,6 +54,8 @@ jobs:
           for fn in ${{ steps.which.outputs.list }}; do
             [ -f "supabase/functions/$fn/index.ts" ] || { echo "skip $fn (no index.ts)"; continue; }
             verify=$(curl -s -H "Authorization: Bearer $SUPABASE_ACCESS_TOKEN" "https://api.supabase.com/v1/projects/$PROJECT_REF/functions/$fn" | jq -r 'if .verify_jwt == false then "false" else "true" end' 2>/dev/null || echo true)
+            # a public function (e.g. the stayodds-mcp connector) says so with a NO_VERIFY_JWT file, which also covers its first deploy
+            [ -f "supabase/functions/$fn/NO_VERIFY_JWT" ] && verify=false
             flag=""
             [ "$verify" = "false" ] && flag="--no-verify-jwt"
             echo "== $fn (verify_jwt=$verify)"
