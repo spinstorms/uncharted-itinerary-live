@@ -3,6 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- Safari 27.3: keep the light design; Adaptive Dark Mode would recolour photos and brand colours -->
+  <meta name="color-scheme" content="light only" />
   <link rel="icon" type="image/svg+xml" href="/assets/stayodds-favicon.svg?v=4" />
   <title>StayOdds user guide · every feature on iPhone, iPad, Mac and Android</title>
   <meta name="description" content="How to use StayOdds 1.4.1: the score, hotels near you, trips, the Flights screen and Passport, trip weather, Settings, reminders, importing bookings, sharing, widgets, Live Activities, CarPlay, Siri, Apple Watch and Android." />
@@ -12,7 +14,7 @@
   <style>
     :root { --orange: #E8501A; --ink: #1F1A16; --sub: #6B6158; --sand: #FBF7F2; --card: #FFFFFF; --line: #E6D6C5; --soft: #FFF4EC; }
     /* always light and airy, like the rest of stayodds.com, even when the phone is in dark mode (Oliver 14 Dec) */
-    :root { color-scheme: light; }
+    :root { color-scheme: only light; }
     * { box-sizing: border-box; }
     html { scroll-behavior: smooth; }
     body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--sand); color: var(--ink); line-height: 1.55; }
