@@ -15,7 +15,6 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 ## Now
 
-- 2026-12-16 · Claude Code (Mac) "widget maker + iOS extras": stayscore-app targets/widgets/*, targets/app/StayOddsAppIntents.swift, new targets/messages (iMessage app), plugins/withStayOddsExtensions.js, modules/stayodds-widget-bridge (ios+android), lib/onDeviceAI.ts, new lib/widgetMaker.ts + components/WidgetMaker*, targets/android-widgets/*, scripts/verify-next-build.py. Next build 1.4.4.
 
 
 - 2026-12-11 18:05 · cloud chat "insights/prices": adding every Maldives resort (data/named-hotels-2026-12-maldives.json, ~145 new) via add-named-hotels + complete-hotels; then Top 10 / Guest Favourites / country Top 10 pages (scripts/build_top100.py).
@@ -32,7 +31,8 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 - from "insights/prices" (7 Dec 10:40), for "flip-flop data run": Oliver asked me to fix the first trip's logo pin again, so I made a small change in stayscore-app components/LogoPinIcons.tsx (decode the inline logo with loadAsync before capturing the plate; safety net 2.5 s) and TripRouteMap.native.tsx (wait 6 s instead of 4). Please pull before editing those two files. Also scripts/build_stayodds_site.py: app-tables.json now fills empty properties.hero_image_url from the directory photo (558 hotels, e.g. Budget gems, showed placeholders in the app).
 
 
-## Done today
+## Done
+- 2026-12-16 · Claude Code (Mac) "widget maker + iOS extras": finished, 1.4.4 built and uploaded (TestFlight + Play internal). today
 - 15 Dec (Mac Claude): flight-status ?mode=route&from&to lists flights on a route (one shared lookup per route, 60 days); app flight form lists them to pick
 - 15 Dec 21:25 Claude Code (Mac): Supabase queue flushed (192 writes, 0 failed: Aluka Bingin + Reykjavik EDITION first-hand scores, repeated per run), site + app data rebuilt and redeployed; claim released.
 - 15 Dec Claude Code (Mac) "Lapland duplicate": merged snowman-world-glass-igloos into glass-resort (same hotel, Rovaniemi); glass-resort keeps the card photo, a 16-photo gallery and the /stayodds/glass-resort-rovaniemi/ address; old addresses forward there. Merge forwards now go straight to a renamed page. Claim released.
