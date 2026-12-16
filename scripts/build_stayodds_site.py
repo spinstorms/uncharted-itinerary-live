@@ -417,8 +417,19 @@ def _sb_fingerprint(sb_url: str, key: str, table: str) -> str | None:
 _APP_TABLES: dict[str, list[dict[str, Any]]] = {}  # whole tables read this run, published for the apps (data/app-tables.json)
 
 
+def _unbacked_verdict(r: dict[str, Any]) -> bool:
+    """Oliver 16 Dec 2026: Moxy Bangkok showed "Not recommended on The Flip-Flop Traveller's YouTube channel", but that
+    came from a pin in a "Do Not Recommend" folder on the Google map he exported (6 Dec), with no video and no review
+    behind it; he has stayed there 4 or 5 times and rates it. A verdict we can't point to never shows: the 21 unscored
+    "Not recommended" Flip-Flop rows are left out of the website and the apps (the Supabase rows are untouched)."""
+    return (r.get("source_name") == "The Flip-Flop Traveller" and r.get("normalized_100") is None
+            and str(r.get("raw_score") or "").strip().lower() == "not recommended")
+
+
 def sb_get_all(sb_url: str, key: str, table: str, select: str = "*") -> list[dict[str, Any]]:
     rows = _sb_get_all_cached(sb_url, key, table, select)
+    if table == "editorial_ratings":
+        rows = [r for r in rows if not _unbacked_verdict(r)]
     if select == "*":
         _APP_TABLES[table] = rows
     return rows
@@ -4007,7 +4018,11 @@ def main() -> None:
     # re-downloading everything from Supabase on a timer
     import hashlib as _hl
     _sig = _hl.sha1(json.dumps([[h.get("id"), h.get("lat"), h.get("lng"), h.get("thumbnail"), h.get("overall"), h.get("scores"),
-                                 h.get("name"), h.get("visitedByUs")] for h in directory], sort_keys=True, default=str).encode()).hexdigest()[:16]
+                                 h.get("name"), h.get("visitedByUs")] for h in directory]
+                                + [len(_APP_TABLES.get(t) or []) for t in ("editorial_ratings", "youtube_reviews", "first_hand_reviews")],
+                                sort_keys=True, default=str).encode()).hexdigest()[:16]
+    # (review counts are in the version too: a review taken away, like the unbacked Flip-Flop verdicts on 16 Dec,
+    # has to reach the apps, and the hotel list alone didn't change)
     (ROOT / "data" / "data-version.json").write_text(json.dumps({"v": _sig, "at": now_iso}), encoding="utf-8")
     # Oliver 6 Dec 2026: the apps read these tables from the website (GitHub Pages, free) instead of Supabase,
     # so app use costs no Supabase egress. Same rows the app used to fetch itself; only rewritten when they change.
