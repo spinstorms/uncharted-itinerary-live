@@ -2495,16 +2495,12 @@ function v2BuiltFrom(F) {
   const parts = [];
   if (F.reviews) parts.push(`Built from ${num(F.reviews)} guest reviews (${F.g.map((s) => srcName(s[0]).replace(/^verified /, "verified ")).join(", ")})`);
   else if (F.g.length) parts.push(`Built from guest ratings on ${F.g.map((s) => srcName(s[0])).join(", ")}`);
-  else parts.push("No guest ratings with enough reviews yet");
   const extra = [];
   if (F.crit.length) extra.push(`critics (${F.crit.slice(0, 2).join(", ")})`);
   if (F.ours) extra.push("our own stay");
-  let s = parts[0] + (extra.length ? `, plus ${extra.join(" and ")}.` : ".");
-  const missing = [];
-  if (!F.crit.length) missing.push("No published critic score yet");
-  if (!F.visited) missing.push(missing.length ? "we haven't stayed yet" : "We haven't stayed yet");
-  if (missing.length) s += ` ${missing.join(", and ")}.`;
-  return s;
+  // Oliver 16 Dec: say what the score is built from, never who hasn't reviewed it yet
+  if (!parts.length) return extra.length ? `Built from ${extra.join(" and ")}.` : "";
+  return parts[0] + (extra.length ? `, plus ${extra.join(" and ")}.` : ".");
 }
 function v2ScoreText(F) {
   return F.score != null ? `${F.score}%` : "—";
@@ -2594,7 +2590,7 @@ function v2Verdict(list) {
   const tail = [];
   if (!anyCrit) tail.push("No critic scores yet");
   if (!anyVisit) tail.push(tail.length ? "we haven't stayed at these" : "We haven't stayed at these");
-  const tailRun = tail.length ? [{ t: ` ${tail.join(", and ")}.`, c: V2.muted }] : [];
+  const tailRun = [];
   const names = list.map((e) => e.F.name);
   if (closed.length) {
     out.runs.push({ t: `${closed[0].F.name} is ${closed[0].F.st.operatingStatus}. ` });
