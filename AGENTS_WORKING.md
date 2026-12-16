@@ -15,6 +15,8 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 ## Now
 
+- 2026-12-16 · Claude Code (Mac) "widget maker + iOS extras": stayscore-app targets/widgets/*, targets/app/StayOddsAppIntents.swift, new targets/messages (iMessage app), plugins/withStayOddsExtensions.js, modules/stayodds-widget-bridge (ios+android), lib/onDeviceAI.ts, new lib/widgetMaker.ts + components/WidgetMaker*, targets/android-widgets/*, scripts/verify-next-build.py. Next build 1.4.4.
+
 
 - 2026-12-11 18:05 · cloud chat "insights/prices": adding every Maldives resort (data/named-hotels-2026-12-maldives.json, ~145 new) via add-named-hotels + complete-hotels; then Top 10 / Guest Favourites / country Top 10 pages (scripts/build_top100.py).
 
