@@ -422,8 +422,11 @@ def _unbacked_verdict(r: dict[str, Any]) -> bool:
     came from a pin in a "Do Not Recommend" folder on the Google map he exported (6 Dec), with no video and no review
     behind it; he has stayed there 4 or 5 times and rates it. A verdict we can't point to never shows: the 21 unscored
     "Not recommended" Flip-Flop rows are left out of the website and the apps (the Supabase rows are untouched)."""
+    # Oliver, same day: the 84 unscored "Recommended" ones go too; no video or page backs them either. His scored
+    # hotels (x/100) stay, and any verdict that links one of his videos stays.
     return (r.get("source_name") == "The Flip-Flop Traveller" and r.get("normalized_100") is None
-            and str(r.get("raw_score") or "").strip().lower() == "not recommended")
+            and str(r.get("raw_score") or "").strip().lower() in ("not recommended", "recommended")
+            and "youtube.com/watch" not in str(r.get("source_url") or "") and "youtu.be/" not in str(r.get("source_url") or ""))
 
 
 def sb_get_all(sb_url: str, key: str, table: str, select: str = "*") -> list[dict[str, Any]]:
