@@ -15,6 +15,8 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 ## Now
 
+- 2026-12-16 · Claude Code (Mac) "StayOdds 27.3": Safari 27.3 Adaptive Dark Mode: colour-scheme meta on stayodds-src/{guide,join,app,rate-scout,connect}/index.html and the 404 page in scripts/build_stayodds_domain.py.
+
 
 
 - 2026-12-11 18:05 · cloud chat "insights/prices": adding every Maldives resort (data/named-hotels-2026-12-maldives.json, ~145 new) via add-named-hotels + complete-hotels; then Top 10 / Guest Favourites / country Top 10 pages (scripts/build_top100.py).
