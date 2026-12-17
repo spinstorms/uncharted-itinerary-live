@@ -15,6 +15,8 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 ## Now
 
+- 2026-12-17 19:35 · Claude Code (Mac) "flights/widgets": My Widget Small/Large hotel photos + 1.4.7 local builds (stayscore-app: targets/widgets/StayOddsWidgets.swift, targets/android-widgets/*, components/WidgetMakerScreen.tsx, lib/widgetMaker.ts, app.json, ota-update.yml).
+
 
 
 
