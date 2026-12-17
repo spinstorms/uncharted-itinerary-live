@@ -199,8 +199,8 @@ async function route(from: string, to: string, date: string | null): Promise<Res
   if (all.length) body = { data: all };
   const errCode = String(body?.error?.code ?? "");
   if (!all.length && errCode === "function_access_restricted" || errCode === "https_access_restricted") return json({ status: "estimate", reason: "plan" });
-  if (!all.length && errCode === "usage_limit_reached" || (api?.status === 429 && !errCode)) return json({ status: "estimate", reason: "cap_reached", code: errCode || 429 });
-  if (!all.length && errCode === "rate_limit_reached") return json({ status: "estimate", reason: "busy", code: errCode });
+  if (!all.length && errCode === "usage_limit_reached" || (api?.status === 429 && !errCode)) return json({ status: "estimate", reason: "cap_reached", code: errCode || 429, msg: String(body?.error?.message ?? body?.message ?? "").slice(0, 200) });
+  if (!all.length && errCode === "rate_limit_reached") return json({ status: "estimate", reason: "busy", code: errCode, msg: String(body?.error?.message ?? "").slice(0, 200) });
   if (!all.length && errCode && /date/i.test(errCode)) return json({ status: "estimate", reason: "not_yet", code: errCode });
   if (!all.length && (!api || !api.ok || body?.error)) return json({ status: "estimate", reason: "api_error", code: errCode || api?.status });
   const rows: any[] = Array.isArray(body?.data) ? body.data : [];
