@@ -244,7 +244,9 @@
       "nuitee_hotel_id": "lpd71b6"
     },
     "the-royal-madikwe-luxury-safari-villas": {
-      "name": "The Royal Madikwe Luxury Safari Lodge"
+      "name": "The Royal Madikwe Luxury Safari Lodge",
+      "lat": -24.777554,
+      "lng": 26.1854
     },
     "alpen-wellness-resort-hochfirst": {
       "name": "Hochfirst Luxury Mountain Resort"
@@ -1103,10 +1105,330 @@
       "nuitee_hotel_id": "lp655d6a06"
     },
     "arctic-lodges-hotelli-utsjoki": {
-      "name": "Hotel Utsjoki"
+      "name": "Hotel Utsjoki",
+      "lat": 69.905938,
+      "lng": 27.035115
     },
     "glass-resort": {
       "official_website": "https://glassresort.fi/"
+    },
+    "jabali-ridge": {
+      "lat": -7.61534,
+      "lng": 34.8396
+    },
+    "cempedak-island": {
+      "lat": 0.843288,
+      "lng": 104.70218
+    },
+    "nay-palad-hideaway-siargao": {
+      "lat": 9.757786,
+      "lng": 126.122765
+    },
+    "sonora-resort-relais-chateaux": {
+      "lat": 50.381879,
+      "lng": -125.156855
+    },
+    "aya-estate-relais-chateaux": {
+      "lat": 41.486,
+      "lng": 23.3667
+    },
+    "riverview-ranch-retreat-western-adventures": {
+      "lat": 47.014134,
+      "lng": -114.397774
+    },
+    "ayurveda-resort-sonnhof-gmbh-co-kg": {
+      "lat": 47.583762,
+      "lng": 12.068223
+    },
+    "hacienda-vison-hotel": {
+      "lat": 34.459484,
+      "lng": 136.511525
+    },
+    "shamwari-private-game-reserve": {
+      "lat": -33.47791,
+      "lng": 26.036236
+    },
+    "the-marlborough-boutique-hotel-vineyard": {
+      "lat": -41.471426,
+      "lng": 173.909484
+    },
+    "villa-spalletti-trivelli-dimora-d-epoca": {
+      "lat": 41.899125,
+      "lng": 12.488464
+    },
+    "hotel-el-vicenc-de-la-mar-adults-only-12": {
+      "lat": 39.919849,
+      "lng": 3.056419
+    },
+    "design-hotel-i-restoran-navis": {
+      "lat": 45.355651,
+      "lng": 14.326805
+    },
+    "hotel-hirschen-fine-hotel-restaurant-spa-schwarzenberg": {
+      "lat": 47.413898,
+      "lng": 9.852104
+    },
+    "magee-homestead": {
+      "lat": 41.349179,
+      "lng": -106.668495
+    },
+    "seesteg-norderney": {
+      "lat": 53.707415,
+      "lng": 7.138794
+    },
+    "eau-palm-beach-resort-spa": {
+      "lat": 26.583029,
+      "lng": -80.038519
+    },
+    "ka-la-i-waikiki-beach-lxr-hotels-resorts": {
+      "lat": 21.279426,
+      "lng": -157.832077
+    },
+    "ponte-vedra-inn-club": {
+      "lat": 30.242357,
+      "lng": -81.379593
+    },
+    "bellagio-hotel-casino": {
+      "lat": 36.113115,
+      "lng": -115.177007
+    },
+    "es-saadi-marrakech-resort-palace": {
+      "lat": 31.622446,
+      "lng": -8.004326
+    },
+    "takanawa-hanakohro": {
+      "lat": 35.631734,
+      "lng": 139.73523
+    },
+    "beaverbrook-surrey": {
+      "lat": 51.277068,
+      "lng": -0.312063
+    },
+    "levin-iglut-golden-crown": {
+      "lat": 67.78731,
+      "lng": 24.892487
+    },
+    "trump-international-hotel-tower-new-york": {
+      "lat": 40.769147,
+      "lng": -73.98154
+    },
+    "klaserie-drift-safari-camps": {
+      "lat": -24.16037,
+      "lng": 31.172637
+    },
+    "sky-tower-at-solaire-resort": {
+      "lat": 14.522453,
+      "lng": 120.982261
+    },
+    "sussurro": {
+      "lat": -21.272178,
+      "lng": 35.110122
+    },
+    "hemingways-ol-seki-mara-camp": {
+      "lat": -1.399766,
+      "lng": 35.39133,
+      "city": "Maasai Mara"
+    },
+    "holmen-husky-lodge": {
+      "lat": 69.940482,
+      "lng": 23.273134,
+      "city": "Alta"
+    },
+    "singita-sweni": {
+      "lat": -24.453851,
+      "lng": 31.980511
+    },
+    "fuchun-resort-hotel-fuyang": {
+      "lat": 30.079344,
+      "lng": 119.988492
+    },
+    "juvet-landscape-hotel": {
+      "lat": 62.333014,
+      "lng": 7.470455
+    },
+    "the-lodge-spa-at-brush-creek-ranch": {
+      "lat": 41.330875,
+      "lng": -106.606163
+    },
+    "the-oberoi-vindhyavilas-wildlife-resort-bandhavgarh": {
+      "lat": 23.745542,
+      "lng": 81.076989
+    },
+    "andbeyond-ngorongoro-crater-lodge": {
+      "lat": -3.239454,
+      "lng": 35.49809
+    },
+    "roset-hotel-residence": {
+      "lat": 48.142629,
+      "lng": 17.114005
+    },
+    "emirates-one-only-wolgan-valley": {
+      "lat": -33.253637,
+      "lng": 150.194286
+    },
+    "kamalaya-wellness-sanctuary": {
+      "lat": 9.423254,
+      "lng": 100.007876
+    },
+    "namale-the-fiji-islands-resort-and-spa": {
+      "lat": -16.802821,
+      "lng": 179.373331
+    },
+    "the-inn-at-little-washington": {
+      "lat": 38.713845,
+      "lng": -78.159576
+    },
+    "ermitage-wellness-spa-hotel": {
+      "lat": 46.503596,
+      "lng": 7.288098
+    },
+    "la-lancha": {
+      "lat": 17.016855,
+      "lng": -89.79438
+    },
+    "casa-mae-hotel": {
+      "lat": 37.103012,
+      "lng": -8.675273
+    },
+    "blantyre": {
+      "lat": 42.336778,
+      "lng": -73.258756
+    },
+    "hotel-barriere-le-fouquet-s": {
+      "lat": 48.871481,
+      "lng": 2.301301
+    },
+    "trump-international-hotel-tower-chicago": {
+      "lat": 41.888863,
+      "lng": -87.626475
+    },
+    "rakkojae-seoul-main-hanok": {
+      "lat": 37.580063,
+      "lng": 126.986142
+    },
+    "the-green-o": {
+      "lat": 46.906844,
+      "lng": -113.433185
+    },
+    "playa-luxury-cayo-guillermo": {
+      "lat": 22.611612,
+      "lng": -78.705894
+    },
+    "coverley-villa-est-round-hill-hotel-and-villas": {
+      "lat": 18.459356,
+      "lng": -78.011446
+    },
+    "loggers-lodge": {
+      "lat": 66.132128,
+      "lng": 20.783267
+    },
+    "star-tower-studio-city-macao": {
+      "lat": 22.140932,
+      "lng": 113.563321
+    },
+    "mwiba-lodge": {
+      "lat": -3.447778,
+      "lng": 34.866389
+    },
+    "makanyi-private-game-lodge-luxury-safari-south-africa": {
+      "lat": -24.470691,
+      "lng": 31.254307
+    },
+    "somalisa-camp": {
+      "lat": -19.044937,
+      "lng": 27.048121
+    },
+    "andbeyond-phinda-vlei-lodge": {
+      "lat": -27.780167,
+      "lng": 32.35253
+    },
+    "lux-south-ari-atoll": {
+      "lat": 3.498379,
+      "lng": 72.895576
+    },
+    "wilderness-bisate": {
+      "lat": -1.444295,
+      "lng": 29.525565
+    },
+    "gesundheitszentrum-park-igls": {
+      "lat": 47.231081,
+      "lng": 11.406191
+    },
+    "lotte-hotel-st-petersburg": {
+      "lat": 59.931515,
+      "lng": 30.310698
+    },
+    "the-lodge-at-sea-island-golf-club": {
+      "lat": 31.138384,
+      "lng": -81.405668
+    },
+    "verina-astra-hotel": {
+      "lat": 36.981855,
+      "lng": 24.734159
+    },
+    "acqualina-resort-residences-on-the-beach": {
+      "lat": 25.940795,
+      "lng": -80.120495
+    },
+    "welcomhotel-by-itc-hotels-pine-n-peak-pahalgam-premium-resort-overlook": {
+      "lat": 34.024114,
+      "lng": 75.312319
+    },
+    "hotel-amade-chateau": {
+      "lat": 47.938101,
+      "lng": 17.60334
+    },
+    "la-posta-vecchia-hotel-ladispoli": {
+      "lat": 41.932797,
+      "lng": 12.104449
+    },
+    "savute-elephant-lodge-a-belmond-safari-botswana": {
+      "lat": -18.569277,
+      "lng": 24.054302
+    },
+    "adaaran-select-hudhuranfushi": {
+      "lat": 4.348893,
+      "lng": 73.61844
+    },
+    "hotel-capo-d-orso-thalasso-spa": {
+      "lat": 41.169371,
+      "lng": 9.420752
+    },
+    "le-blanc-spa-resort-cancun-all-inclusive-adults-only": {
+      "lat": 21.125385,
+      "lng": -86.752624
+    },
+    "winvian": {
+      "lat": 41.696865,
+      "lng": -73.201981
+    },
+    "encore-wynn-vegas": {
+      "lat": 36.129456,
+      "lng": -115.164726
+    },
+    "spa-resort-bachmair-weiach": {
+      "lat": 47.686373,
+      "lng": 11.757772
+    },
+    "weekapaug-inn": {
+      "lat": 41.330485,
+      "lng": -71.750422
+    },
+    "javri-lodge": {
+      "lat": 68.416803,
+      "lng": 27.419008
+    },
+    "tivoli-carvoeiro-algarve-resort": {
+      "lat": 37.094191,
+      "lng": -8.459514
+    },
+    "peppers-noosa-resort-villas": {
+      "lat": -26.391699,
+      "lng": 153.092956
+    },
+    "beana-laponia": {
+      "lat": 66.907055,
+      "lng": 25.382565
     }
   },
   "property_facts": {
