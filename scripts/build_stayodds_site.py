@@ -190,6 +190,46 @@ def marriott_affiliate_link(pid: str, name: str, city: str, brand: str) -> str:
     )
     return f"https://prf.hn/click/camref:{MARRIOTT_CAMREF}/pubref:{pid}/destination:{quote(dest, safe='')}"
 
+# Oliver 17 Dec 2026: "Can we add a Westin logo? And not just Marriott". A hotel whose brand is only the Marriott
+# Bonvoy programme, but whose own name says which Marriott brand it is, shows that brand (and its logo) instead.
+_MARRIOTT_SUB_BRANDS: list[tuple[str, str]] = [
+    (r"\bjw marriott\b", "JW Marriott"),
+    (r"\britz-carlton reserve\b", "Ritz-Carlton Reserve"),
+    (r"\britz-carlton\b", "The Ritz-Carlton"),
+    (r"\bst\.? regis\b", "St. Regis"),
+    (r"\bedition\b", "EDITION"),
+    (r"\bluxury collection\b", "The Luxury Collection"),
+    (r"\bw (hotel|resort|retreat)|^w [a-z]", "W Hotels"),
+    (r"\belement by westin\b", "Element by Westin"),
+    (r"\bwestin\b", "Westin"),
+    (r"\bfour points\b", "Four Points by Sheraton"),
+    (r"\bsheraton\b", "Sheraton"),
+    (r"\ble m[eé]ridien\b", "Le Méridien"),
+    (r"\brenaissance\b", "Renaissance"),
+    (r"\baloft\b", "Aloft Hotels"),
+    (r"\bcourtyard\b", "Courtyard by Marriott"),
+]
+
+
+def _marriott_sub_brand(name: str, brand: str) -> str | None:
+    """The Marriott brand a hotel's name gives, when its brand is only the programme ("Marriott Bonvoy") or empty."""
+    if (brand or "").strip().lower() not in ("", "marriott bonvoy", "marriott", "marriott international"):
+        return None
+    n = (name or "").strip().lower()
+    for pat, sub in _MARRIOTT_SUB_BRANDS:
+        if re.search(pat, n):
+            return sub
+    return None
+
+
+def _fix_marriott_brands(props: list[dict[str, Any]]) -> None:
+    """Rows are changed in place, so the website and data/app-tables.json (what the apps read) both get the brand."""
+    for p in props:
+        sub = _marriott_sub_brand(p.get("name") or "", p.get("brand") or "")
+        if sub and (p.get("brand") or "").strip():
+            p["brand"] = sub
+
+
 def _fill_written_takeaways(props: list[dict[str, Any]], facts: dict[str, dict[str, Any]]) -> None:
     """Fill EMPTY "standout" (why go) and "watch_out" (know before you book) lines from data/written-takeaways.json.
 
@@ -3721,6 +3761,7 @@ def main() -> None:
     props = sb_get_all(sb_url, sb_key, "properties")
     facts = {r["property_id"]: r for r in sb_get_all(sb_url, sb_key, "property_facts")}
     _fill_written_takeaways(props, facts)
+    _fix_marriott_brands(props)
     fh_map = {r["property_id"]: r for r in sb_get_all(sb_url, sb_key, "first_hand_reviews")}
     guest_map: dict[str, dict[str, Any]] = {}
     for r in sb_get_all(sb_url, sb_key, "licensed_guest_scores"):
