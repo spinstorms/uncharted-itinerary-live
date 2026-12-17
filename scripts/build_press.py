@@ -14,6 +14,7 @@ SITE = "https://stayodds.com"
 RAW = "https://raw.githubusercontent.com/spinstorms/stayscore-app/fc4079e18ccbd0fd290c451edb8ad26e71778c1b/promo-artwork"
 TREE = "https://github.com/spinstorms/stayscore-app/tree/fc4079e18ccbd0fd290c451edb8ad26e71778c1b/promo-artwork"
 APP_STORE = "https://apps.apple.com/app/id6839838086"
+GOOGLE_PLAY = "https://play.google.com/store/apps/details?id=com.stayodds.app"
 YOUTUBE = "https://www.youtube.com/@TheUnchartedItinerary"
 EMAIL = "hello@uncharteditinerary.com"
 
@@ -95,6 +96,9 @@ NEW_146 = [
 ]
 
 NEW_UPDATE = [
+    ("Out on Android", "StayOdds is out on Google Play for Android phones, tablets and foldables, with home screen widgets, live flight notifications, Google Wallet passes and the Pixel Fold flight board. Version 1.4.9, with review at Google now, adds StayOdds for Wear OS: your next flight, trip countdown and hotels on your watch, with a Tile and a watch face countdown."),
+    ("Top score today", "Each time you open StayOdds, a different top-scoring hotel greets you with its photo and its score counting up while the app loads."),
+    ("Easier for everyone", "Clearer VoiceOver and TalkBack labels, text that grows with your text size setting, and calmer screens when Reduce Motion is on."),
     ("Prices for your dates, on the map and in search", "Pick your dates and every hotel on the map shows its live price a night, on its pin and its card, with the total for the stay. Filter to the hotels under a price, and see the same prices on search results. In Bangkok for 23 to 27 December, Capella scores 92% at £3,487 a night, and the Bangkok Marriott Hotel The Surawongse scores 95% at £197. Looking at Rovaniemi for 18 to 20 December, it showed that only 3 of 9 hotels had rooms left, from £664 a night. Out now on every version through an in-app update."),
 ]
 
@@ -222,23 +226,24 @@ def write_press(dist: Path, hotels: list[dict[str, Any]], template: str) -> list
         (f"{reviews / 1e6:.1f}M+" if reviews >= 1e6 else f"{reviews:,}", "verified guest reviews behind the scores"),
         (f"{filmed}", "hotels we've filmed ourselves"),
         ("12", "languages"),
-        ("Free", "iPhone, iPad, Mac and Apple Watch"),
+        ("Free", "iPhone, iPad, Mac, Apple Watch and Android"),
     ]
     body = (
         '<main><div class="al-wrap pk-wrap"><div class="al-eyebrow">Press kit</div>'
         "<h1>StayOdds: Your Travel Sidekick</h1>"
-        f'<p class="al-sub">Picking a luxury hotel shouldn\'t be a gamble. StayOdds gives every hotel one honest score, then helps you plan the whole trip around it. Free on iPhone, iPad, Mac and Apple Watch. The Android app is in closed testing on Google Play, and everything also works at stayodds.com.</p>'
+        f'<p class="al-sub">Picking a luxury hotel shouldn\'t be a gamble. StayOdds gives every hotel one honest score, then helps you plan the whole trip around it. Free on iPhone, iPad, Mac and Apple Watch, and on Android from Google Play (out since 17 December 2026). Everything also works at stayodds.com.</p>'
         f'<div class="pk-hero"><img src="/assets/outreach/stayodds-146-banner.jpg?v=2" width="1200" height="750" alt="StayOdds 1.4.6 on iPhone Duo, iPhone and Apple Watch: Bangkok hotels with their scores and prices on the open Duo, the entrance of The Savoy, Make a widget, a hotel vote in Messages and a hotel check-in on the Watch"></div>'
         '<div class="pk-dl" style="margin:0 0 22px">'
         f'<a class="solid" href="{APP_STORE}" target="_blank" rel="noopener">Download on the App Store</a>'
+        f'<a class="solid" href="{GOOGLE_PLAY}" target="_blank" rel="noopener">Get it on Google Play</a>'
         f'<a href="mailto:{EMAIL}?subject=StayOdds%20press">Email us</a>'
         f'<a href="{YOUTUBE}" target="_blank" rel="noopener">Our YouTube channel</a></div>'
         f'<div class="pk-facts">{"".join(f"<div class=pk-fact><b>{esc(a)}</b><span>{esc(b)}</span></div>" for a, b in facts)}</div>'
         f'<h2>New in 1.4.6</h2>'
         + (
-            '<div class="pk-try" style="margin-bottom:12px">StayOdds 1.4.6 is on the App Store now. On Android it is in Google Play testing. '
+            '<div class="pk-try" style="margin-bottom:12px">StayOdds 1.4.6 is on the App Store now, and StayOdds is out on Google Play for Android. '
             if LIVE_146
-            else '<div class="pk-try" style="margin-bottom:12px">StayOdds 1.4.6 is with Apple for review and should be on the App Store in the next few days; 1.4.3 is on the App Store now. On Android it is in Google Play testing. '
+            else '<div class="pk-try" style="margin-bottom:12px">StayOdds 1.4.6 is with Apple for review and should be on the App Store in the next few days; 1.4.3 is on the App Store now, and StayOdds is out on Google Play for Android. '
         )
         + '1.4.6 is about choosing the hotel: <b>Plan it like Uncharted Itinerary</b> builds a trip from the hotels we filmed, <b>Why this score?</b> shows the figures behind every score, and on the <b>iPhone Duo</b> the map opens beside the list. '
         'The app needs iOS 16.4 or newer; the Apple Intelligence features need an iPhone 15 Pro or newer.</div>'
