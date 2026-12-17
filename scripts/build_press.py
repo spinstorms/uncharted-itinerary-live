@@ -79,7 +79,7 @@ FEATURES = [
 
 # 1.4.6: with Apple for review since 16 Dec 2026. Set True when the App Store has it (the guide's 1.4.6 tags change
 # from "soon" at the same time)
-LIVE_146 = False
+LIVE_146 = True
 
 NEW_146 = [
     ("Plan it like Uncharted Itinerary", "Type \"a week in Thailand in March\" and get a route made only of hotels we stayed in and filmed, with the nights at each stop and our film for each. Plus Higher or Lower, a quick game with hotel scores."),
