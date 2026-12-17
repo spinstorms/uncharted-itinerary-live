@@ -14,6 +14,7 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 6. Lines older than 12 hours with no commit from that session can be treated as finished.
 
 ## Now
+- 2026-12-18 · Claude Code (Mac) "app translations": filling missing app translations in stayscore-app lib/i18n-dict.json (+ i18n-src batch, scripts/check-i18n.py, tr() wraps on accessibility labels), then OTA.
 
 
 
