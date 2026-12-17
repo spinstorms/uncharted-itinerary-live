@@ -171,11 +171,10 @@ async function route(from: string, to: string, date: string | null): Promise<Res
   };
   const base = `https://api.aviationstack.com/v1`;
   const k = `access_key=${encodeURIComponent(apiKey)}`;
-  // the future timetable lists one airport's day: the arrival airport's arrivals first (usually far fewer), then the
-  // departure airport's departures, each up to 3 pages of 100
+  // the future timetable lists one airport's day, and the free plan allows one such call a minute: ask for the
+  // arrival airport's arrivals (usually the shorter list). Flights not in it are left out, never guessed.
   const tries = future
-    ? [0, 100, 200].map((o) => `${base}/flightsFuture?${k}&iataCode=${to}&type=arrival&date=${date}&offset=${o}`)
-        .concat([0, 100, 200].map((o) => `${base}/flightsFuture?${k}&iataCode=${from}&type=departure&date=${date}&offset=${o}`))
+    ? [`${base}/flightsFuture?${k}&iataCode=${to}&type=arrival&date=${date}`]
     : [`${base}/flights?${k}&dep_iata=${from}&arr_iata=${to}&limit=100`];
   let api: Response | null = null;
   let body: any = null;
