@@ -15,7 +15,6 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 ## Now
 
-- 2026-12-17 01:20 · Claude Code (Mac) "StayOdds 1.4.6 press": scripts/build_press.py (press page to 1.4.6), stayodds-src/guide/index.html (prices for your dates), assets/outreach + assets/app-page/framed-146, data/i18n-manual/*.
 
 
 

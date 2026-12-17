@@ -59,21 +59,57 @@ CSS = """
 """
 
 FEATURES = [
-    ("A flight board that uses the hinge", "Half-open a foldable such as iPhone Duo, Galaxy Z Fold or Pixel Fold on a flight day for a full-screen flight board with your hotel in it. The map stays on your plane, then zooms to the airport and your hotel after landing, with the hotel's StayOdds %, the drive time and your baggage belt. In the air, open the phone wider to see where the plane will be later."),
-    ("Taxi card and bedside clock", "The taxi card shows the driver your hotel's name and street in the local script, Thai for example. At night, stand a foldable half open for a dim amber clock with the sunrise time and tomorrow's weather."),
-    ("Road trip planner", "Choose a start, a finish and how many hours you want to drive each day, and StayOdds picks the three best hotels for each night."),
-    ("Price watch on booked stays", "StayOdds tells you when the hotel you've booked is cheaper than what you paid."),
     ("One honest score", "Every hotel gets a StayOdds %: the odds you'll have a great stay, built from verified guest reviews, published critics, major awards and our own filmed stays. Tap any score to see exactly how it was made."),
     ("{n:,} luxury hotels", "MICHELIN Keys, World's 50 Best, LA LISTE and Travel + Leisure winners on a 3D globe, filterable by brand, price, month and type of stay (overwater villas, safari lodges, ski, ryokans…)."),
+    ("Head to head", "Put two or three hotels side by side and StayOdds says which wins and why, then share it as a picture card."),
+    ("Prices for your dates on the map", "Pick your dates and every hotel on the map shows its live price a night. Keep only the ones under your budget, and see the same prices in search."),
     ("Trip planner with live prices", "Build a multi-stop trip with hotels, flights, seaplanes and transfers on one map and timeline, with live room prices for your dates and a score for the whole trip. Fly My Trip replays it as a 3D flyover."),
     ("Rate Scout: cheapest dates, with VIP perks", "Checks live prices for a hotel over the next six weeks or the whole season and lists the cheapest stays first. Every stay is priced twice, at the standard rate and at the WhataHotel! VIP perks rate, which can add breakfast, hotel credit or an upgrade."),
     ("Ask StayOdds (on-device AI)", "Describe a trip in a sentence, like \"quiet beach hotel for two in May\", and StayOdds picks hotels from its scores and says why each one fits. It runs on the phone with Apple Intelligence or Gemini Nano, so it's free and private."),
-    ("Live flights", "Flights draw along a realistic route with boarding-pass cards, local and home times, and a Live Activity on the Lock Screen, Dynamic Island and Apple Watch (live notification on Android). Every flight sits on one Flights screen with the weather where you land, and a Family tab follows other people's flights."),
-    ("Weather for the whole trip", "A page for each stop like Apple Weather: the forecast hour by hour, the sea, air quality, sunshine and golden hour, or the usual weather for dates further off."),
-    ("Head to head", "Put two or three hotels side by side and StayOdds says which wins and why, then share it as a picture card."),
-    ("Everywhere you are", "Home Screen, Lock Screen, StandBy and CarPlay widgets, Apple Watch app and complications, Siri, iPad, Mac and foldables including iPhone Duo and Pixel Fold. 12 languages."),
+    ("Road trip planner", "Choose a start, a finish and how many hours you want to drive each day, and StayOdds picks the three best hotels for each night."),
+    ("Price watch on booked stays", "StayOdds tells you when the hotel you've booked is cheaper than what you paid."),
     ("Price-drop alerts", "Switch on an alert under any live price and StayOdds tells you when it falls for your dates."),
+    ("Weather for the whole trip", "A page for each stop like Apple Weather: the forecast hour by hour, the sea, air quality, sunshine and golden hour, or the usual weather for dates further off."),
+    ("Everywhere you are", "Home Screen, Lock Screen, StandBy and CarPlay widgets (or describe your own), Apple Watch app and complications, Siri, Messages, iPad, Mac and foldables including iPhone Duo and Pixel Fold. 12 languages."),
+    ("Taxi card and bedside clock", "The taxi card shows the driver your hotel's name and street in the local script, Thai for example. At night, stand a foldable half open for a dim amber clock with the sunrise time and tomorrow's weather."),
+    ("Live flights", "Flights draw along a realistic route with boarding-pass cards, local and home times, and a Live Activity on the Lock Screen, Dynamic Island and Apple Watch (live notification on Android). Every flight sits on one Flights screen with the weather where you land, and a Family tab follows other people's flights."),
+    ("A flight board that uses the hinge", "Half-open a foldable such as iPhone Duo, Galaxy Z Fold or Pixel Fold on a flight day for a full-screen flight board with your hotel in it. The map stays on your plane, then zooms to the airport and your hotel after landing, with the hotel's StayOdds %, the drive time and your baggage belt. In the air, open the phone wider to see where the plane will be later."),
     ("Made by travellers", "From The Uncharted Itinerary, the luxury hotel YouTube channel: our own hotel films are linked to each score, and we say where we disagree with guests."),
+]
+
+# 1.4.6: with Apple for review since 16 Dec 2026. Set True when the App Store has it (the guide's 1.4.6 tags change
+# from "soon" at the same time)
+LIVE_146 = False
+
+NEW_146 = [
+    ("Plan it like Uncharted Itinerary", "Type \"a week in Thailand in March\" and get a route made only of hotels we stayed in and filmed, with the nights at each stop and our film for each. Plus Higher or Lower, a quick game with hotel scores."),
+    ("Why this score?", "One tap shows what a hotel's StayOdds score is built from, why it isn't higher and why it isn't lower."),
+    ("See the entrance before you arrive", "Right under the scores, Apple Maps Look Around shows the street and the front door, so you know what to look for when the taxi pulls up. It appears wherever Apple has Look Around imagery."),
+    ("Hotel votes in Messages", "Pick two to four hotels and send them to a group chat. Everyone taps their favourite, and the card shows the votes so far."),
+    ("Made for iPhone Duo", "Folded, StayOdds works like any iPhone. Open the Duo and a hotel becomes a two-page spread: photos on the left, the score, verdict and prices on the right. Or open the map beside the list, with every hotel's score and price for your dates."),
+    ("Make a widget", "Say what you want in a sentence, like \"countdown to Thailand with the weather there\", and Apple Intelligence builds that Home Screen widget on the phone from your own trips and hotels. Change it by asking again (\"make it dark\")."),
+    ("Your bags", "List the bags you're taking, open Find My for the AirTag in each one, share a lost bag's location with the airline, and get a reminder to check your bags after you land."),
+    ("Postcards with Image Playground", "Turn any hotel into a postcard to send, drawn on the phone."),
+    ("Siri and Shortcuts answers you can tap", "Ask for a hotel's score and the answer comes back as the hotel's card, with buttons to open it or get directions."),
+    ("Everything StayOdds can do", "Every feature on one page, at the top of Settings, with the steps for each."),
+]
+
+NEW_UPDATE = [
+    ("Prices for your dates, on the map and in search", "Pick your dates and every hotel on the map shows its live price a night, on its pin and its card, with the total for the stay. Filter to the hotels under a price, and see the same prices on search results. In Bangkok for 23 to 27 December, Capella scores 92% at £3,487 a night, and the Bangkok Marriott Hotel The Surawongse scores 95% at £197. Looking at Rovaniemi for 18 to 20 December, it showed that only 3 of 9 hotels had rooms left, from £664 a night. Out now on every version through an in-app update."),
+]
+
+SHOTS_146 = [  # 1.4.6 captures, 16 Dec 2026, in Apple's official iPhone Duo, iPhone 17 and iPhone 18 frames (assets/app-page/framed-146)
+    ("duo-open-map-prices.webp", 1200, 910, "iPhone Duo open: Bangkok hotels with their scores and prices for 23 to 27 December"),
+    ("duo-open-hotel.webp", 1200, 910, "iPhone Duo open: The Savoy as a two-page spread"),
+    ("duo-why-score.webp", 1200, 910, "iPhone Duo open: Why this score?"),
+    ("duo-closed-lookaround.webp", 600, 802, "iPhone Duo folded: the entrance before you arrive"),
+    ("search-prices.webp", 600, 1106, "Prices for your dates: Rovaniemi for 18 to 20 December, under £1,500 a night"),
+    ("widget-maker.webp", 600, 1106, "Make a widget: a countdown to Thailand with the weather"),
+    ("2-hotel-vote-card.webp", 600, 1106, "A hotel vote in Messages"),
+    ("hotel-page.webp", 600, 1106, "The Savoy: the entrance right under the scores"),
+    ("iphone18pro-lookaround.webp", 600, 1109, "iPhone 18 Pro: Look Around at the hotel's door"),
+    ("iphone18promax-features.webp", 600, 1106, "iPhone 18 Pro Max: everything StayOdds can do"),
+    ("iphone17-home.webp", 600, 1109, "iPhone 17: Home"),
 ]
 
 SHOTS = [  # Oliver's light-mode captures (5 Dec 2026) in Apple's official device frames
@@ -134,6 +170,11 @@ SHOTS_141 = [  # iPhone Duo captures, 14 Dec 2026, in Apple's official iPhone Du
 ]
 
 CHANGES = [  # one list, newest first, with the version each arrived in
+    ("Update", "Prices for your dates", "live prices a night on the map's pins and cards and on search results, with a price filter"),
+    ("1.4.6", "Plan it like Uncharted Itinerary, Why this score? and hotel votes in Messages", "routes built from the hotels we filmed, the figures behind every score, a group vote on hotels, the hotel's entrance under the scores and Higher or Lower"),
+    ("1.4.6", "Made for iPhone Duo, Make a widget, your bags and postcards", "the map beside the list on the open Duo, widgets you describe in a sentence, AirTags in Find My for each bag with a reminder when you land, and Image Playground postcards"),
+    ("1.4.3", "Choose what a widget shows", "Edit Widget picks the trip or hotel, with new widgets for trip weather, Passport, Price watch and Packing, and more Apple Watch complications"),
+    ("1.4.3", "The weather where you land", "on the flight's Lock Screen card, with a Flight Board that follows your next journey of any kind and Dynamic Island day countdowns"),
     ("1.4.1", "Flights, Family flights and Passport", "every flight in your trips on a live globe, friends' and family's flights in their own tab, and the year's flying in a flight log"),
     ("1.4.1", "A full weather page for every stop", "hour by hour with rain and wind views, the sea, air quality and pollen, sunshine, golden hour and a Highlights card"),
     ("1.4.1", "A Lock Screen flight card that starts by itself", "on iPhone (iOS 17.2 or newer), with a flight countdown notification on Android"),
@@ -169,7 +210,7 @@ def write_press(dist: Path, hotels: list[dict[str, Any]], template: str) -> list
         except Exception:
             pass
     title = "StayOdds press kit"
-    desc = f"StayOdds: Your Travel Sidekick. One honest score for {n:,} luxury hotels, 3D trips, live flights, widgets, Siri and Apple Watch. Facts, screenshots, logos and contact."
+    desc = f"StayOdds: Your Travel Sidekick. One honest score for {n:,} luxury hotels, with live prices for your dates, trips planned in a sentence, and apps for iPhone Duo, iPad and Apple Watch. Facts, screenshots, logos and contact."
     head = re.sub(r"<title>.*?</title>", f"<title>{esc(title)} | StayOdds</title>", head, flags=re.S)
     head = re.sub(r'(<meta name="description" content=")[^"]*(")', lambda m: m.group(1) + esc(desc) + m.group(2), head)
     head = re.sub(r'(<link rel="canonical" href=")[^"]*(")', lambda m: m.group(1) + f"{SITE}/press/" + m.group(2), head)
@@ -187,17 +228,25 @@ def write_press(dist: Path, hotels: list[dict[str, Any]], template: str) -> list
         '<main><div class="al-wrap pk-wrap"><div class="al-eyebrow">Press kit</div>'
         "<h1>StayOdds: Your Travel Sidekick</h1>"
         f'<p class="al-sub">Picking a luxury hotel shouldn\'t be a gamble. StayOdds gives every hotel one honest score, then helps you plan the whole trip around it. Free on iPhone, iPad, Mac and Apple Watch. The Android app is in closed testing on Google Play, and everything also works at stayodds.com.</p>'
-        f'<div class="pk-hero"><img src="/assets/outreach/stayodds-email-banner.jpg?v=1" width="1200" height="750" alt="StayOdds on iPhone and Apple Watch: a delayed flight on Home, the flight on the Lock Screen, the score for Amangiri and the Watch Travel page"></div>'
+        f'<div class="pk-hero"><img src="/assets/outreach/stayodds-146-banner.jpg?v=2" width="1200" height="750" alt="StayOdds 1.4.6 on iPhone Duo, iPhone and Apple Watch: Bangkok hotels with their scores and prices on the open Duo, the entrance of The Savoy, Make a widget, a hotel vote in Messages and a hotel check-in on the Watch"></div>'
         '<div class="pk-dl" style="margin:0 0 22px">'
         f'<a class="solid" href="{APP_STORE}" target="_blank" rel="noopener">Download on the App Store</a>'
         f'<a href="mailto:{EMAIL}?subject=StayOdds%20press">Email us</a>'
         f'<a href="{YOUTUBE}" target="_blank" rel="noopener">Our YouTube channel</a></div>'
         f'<div class="pk-facts">{"".join(f"<div class=pk-fact><b>{esc(a)}</b><span>{esc(b)}</span></div>" for a, b in facts)}</div>'
-        '<h2>New in 1.4.1</h2>'
-        '<div class="pk-try" style="margin-bottom:12px">StayOdds 1.4.1 is on the App Store. On Android it is in Google Play testing. '
-        'Most of it reaches phones already on StayOdds through an in-app update: a <b>Flights</b> screen with every flight on a live globe, <b>Family flights</b> for following someone else\'s flight, '
-        'a <b>Passport</b> of the year\'s flying, a <b>full weather page</b> for every stop of a trip and a new <b>Settings</b> screen.</div>'
-        f'<div class="pk-feat">{"".join(f"<div><strong>{esc(t)}</strong><p>{esc(d)}</p></div>" for t, d in NEW_141)}</div>'
+        f'<h2>New in 1.4.6</h2>'
+        + (
+            '<div class="pk-try" style="margin-bottom:12px">StayOdds 1.4.6 is on the App Store now. On Android it is in Google Play testing. '
+            if LIVE_146
+            else '<div class="pk-try" style="margin-bottom:12px">StayOdds 1.4.6 is with Apple for review and should be on the App Store in the next few days; 1.4.3 is on the App Store now. On Android it is in Google Play testing. '
+        )
+        + '1.4.6 is about choosing the hotel: <b>Plan it like Uncharted Itinerary</b> builds a trip from the hotels we filmed, <b>Why this score?</b> shows the figures behind every score, and on the <b>iPhone Duo</b> the map opens beside the list. '
+        'The app needs iOS 16.4 or newer; the Apple Intelligence features need an iPhone 15 Pro or newer.</div>'
+        f'<div class="pk-feat">{"".join(f"<div><strong>{esc(t)}</strong><p>{esc(d)}</p></div>" for t, d in NEW_146)}</div>'
+        "<h2>Out now by in-app update</h2>"
+        f'<div class="pk-feat">{"".join(f"<div><strong>{esc(t)}</strong><p>{esc(d)}</p></div>" for t, d in NEW_UPDATE)}</div>'
+        "<h2>New screens in 1.4.6</h2>"
+        f'<div class="pk-shots">{"".join(f"<figure><a href=/assets/app-page/framed-146/full/{f[:-5]}.jpg target=_blank rel=noopener><img src=/assets/app-page/framed-146/{f}?v=1 width={w} height={h} loading=lazy alt=\"{esc(c)}\"><figcaption>{esc(c)}<small>Full size</small></figcaption></a></figure>" for f, w, h, c in SHOTS_146)}</div>'
         "<h2>Every version</h2>"
         f'<ul class="pk-changes">{"".join(f"<li><span>{esc(v)}</span><b>{esc(t)}:</b> {esc(d)}.</li>" for v, t, d in CHANGES)}</ul>'
         '<div class="pk-try">Luxury hotel prices move by hundreds of pounds from one week to the next, and the rate with breakfast included is sometimes cheaper than the room on its own. Finding that means checking every date on two sites. '
@@ -211,7 +260,7 @@ def write_press(dist: Path, hotels: list[dict[str, Any]], template: str) -> list
         f'<div class="pk-feat">{"".join(f"<div><strong>{esc(t)}</strong><p>{esc(d)}</p></div>" for t, d in ((t.replace("{n:,}", f"{n:,}"), d) for t, d in FEATURES))}</div>'
         "<h2>App Store screenshots</h2>"
         f'<div class="pk-store">{"".join(f"<img src=/assets/app-page/store/{f}?v=1 width=600 height=1304 loading=lazy alt=\"StayOdds App Store screenshot {i}\">" for i, f in enumerate(PHONE_SHOTS, 1))}</div>'
-        "<h2>Newest screens</h2>"
+        "<h2>Screens from 1.4.3</h2>"
         f'<div class="pk-shots">{"".join(f"<figure><a href=/assets/app-page/framed-143/{full}{f} target=_blank rel=noopener><img src=/assets/app-page/framed-143/{f}?v=1 width={w} height={h} loading=lazy alt=\"{esc(c)}\"><figcaption>{esc(c)}<small>Full size</small></figcaption></a></figure>" for f, w, h, full, c in SHOTS_143)}</div>'
         "<h2>New screens in 1.4.1</h2>"
         f'<div class="pk-shots">{"".join(f"<figure><a href=/assets/app-page/framed-142/full/{f} target=_blank rel=noopener><img src=/assets/app-page/framed-142/{f}?v=1 width={w} height={h} loading=lazy alt=\"{esc(c)}\"><figcaption>{esc(c)}<small>Full size</small></figcaption></a></figure>" for f, w, h, c in SHOTS_141)}</div>'
@@ -221,8 +270,9 @@ def write_press(dist: Path, hotels: list[dict[str, Any]], template: str) -> list
         f'<div class="pk-shots">{"".join(f"<figure><img src=/assets/app-page/framed/{f}?v=1 loading=lazy alt=\"{esc(c)}\"><figcaption>{esc(c)}</figcaption></figure>" for f, w, c in SHOTS)}</div>'
         "<h2>Downloads</h2>"
         '<div class="pk-dl">'
-        '<a href="/assets/outreach/stayodds-email-banner.jpg" target="_blank" rel="noopener">Banner, newest screens (1200×750 JPG)</a>'
-        '<a href="/assets/outreach/stayodds-email-banner@2x.png" target="_blank" rel="noopener">Banner, newest screens (2400×1500 PNG)</a>'
+        '<a href="/assets/outreach/stayodds-146-banner.jpg" target="_blank" rel="noopener">1.4.6 banner (1200×750 JPG)</a>'
+        '<a href="/assets/outreach/stayodds-146-banner@2x.png" target="_blank" rel="noopener">1.4.6 banner (2400×1500 PNG)</a>'
+        '<a href="/assets/outreach/stayodds-email-banner.jpg" target="_blank" rel="noopener">1.4.3 banner (1200×750 JPG)</a>'
         f'<a href="{RAW}/final-v8/header-3840x1646.png" target="_blank" rel="noopener">Header artwork (3840×1646)</a>'
         f'<a href="{RAW}/final-v8/search-3840x2560.png" target="_blank" rel="noopener">3:2 artwork (3840×2560)</a>'
         f'<a href="{TREE}/final-v8/iphone-6.9" target="_blank" rel="noopener">iPhone screenshots (full size)</a>'
