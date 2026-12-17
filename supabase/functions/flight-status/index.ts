@@ -155,8 +155,8 @@ async function route(from: string, to: string, date: string | null): Promise<Res
   const c = await rest(sbUrl, sbKey, `flight_status_cache?flight_iata=eq.${key}&flight_date=eq.${date}&select=payload,fetched_at`);
   const cached = c.ok ? (await c.json())[0] : undefined;
   const found = (p: any) => Array.isArray(p?.flights) && p.flights.length > 0;
-  if (cached && Date.now() - Date.parse(cached.fetched_at) < (found(cached.payload) ? 12 : 3) * HOUR) {
-    return found(cached.payload) ? json({ status: "route", ...cached.payload }) : json({ status: "estimate", reason: cached.payload?.reason ?? "not_found" });
+  if (cached && found(cached.payload) && Date.now() - Date.parse(cached.fetched_at) < 12 * HOUR) {
+    return json({ status: "route", ...cached.payload });
   }
   const daysOut = (Date.parse(`${date}T12:00:00Z`) - Date.now()) / (24 * HOUR);
   if (daysOut < -1) return json({ status: "estimate", reason: "past" });
