@@ -1552,3 +1552,9 @@ Left: blogger follow-up emails drafted for Oliver (not sent).
 - Galleries from Booking.com listings (no official photo sites): Flatmoen Natur Lodge (8), Máttaráhkká Northern Light Lodge (5), Lake Inari Mobile Cabins (8, Booking slug inari-aurora-cabins), Northern Lights Ranch (7).
 - Collection ids checked: all 2,109 ids in stayodds-collections.json are live directory ids, so none point at an old or merged hotel. raffles-maldives-meradhoo and hyatt-zilara-cancun-google-hoteles keep their ids on purpose: page_slug only moves the web page (the old address forwards), and both have a card photo and 8 or more gallery photos in app-photos.json. No builder change was needed. The Halcyon rename (1 Nov 2025) is confirmed by Luxury Escapes, Reisetopia and Expedia.
 - Checked live after publish: no placeholder card left in Christmas in Lapland; the UNFRAMED and Glass Resort pages show their new names and photos. Hotel Utsjoki is the one hotel still on the placeholder, and it isn't in any collection.
+
+### 17 Dec 2026: StayOdds out on Google Play
+- App page, compare, rate-scout and hotels pages: Google Play buttons are real links (com.stayodds.app); "coming soon" Android wording removed; 4,000+ hotels.
+- QR page (stayodds-src/app): visitors who did not come from the site are sent to Play on Android and to the App Store on iPhone.
+- Guide: new Wear OS section (#wearos, and-only), Top score today, airport countdown, VoiceOver/TalkBack items. Intro says 1.4.9 is with Apple and Google for review: change it once both are approved.
+- Press kit (scripts/build_press.py): Google Play link and download button, "Out on Android" in the new-update list.

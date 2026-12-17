@@ -14,7 +14,6 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 6. Lines older than 12 hours with no commit from that session can be treated as finished.
 
 ## Now
-- 2026-12-17 23:59 · Claude Code (Mac) "android launch copy": Android is out on Google Play; updating stayodds-src/app (QR page sends Android to Play), stayodds-src/guide, stayodds-src/compare, stayodds-src/rate-scout, scripts/build_press.py, index.html QR card text.
 
 
 
