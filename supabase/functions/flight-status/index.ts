@@ -11,7 +11,7 @@
 //   6. ?mode=route&from=LHR&to=BKK (asked when someone types both airports of a flight leg): every flight on that
 //      route with its usual times, so you pick one instead of guessing (Oliver 15 Dec 2026). One request per route,
 //      cached for everyone for 60 days; each flight found is saved as its schedule too, so picking it costs nothing.
-// Secret (added by Oliver in Supabase → Edge Functions → Secrets): AVIATIONSTACK_KEY
+// Secrets (added by Oliver in Supabase → Edge Functions → Secrets): AVIATIONSTACK_KEY, AERODATABOX_RAPIDAPI_KEY (timetables, 17 Dec 2026)
 
 const CORS = {
   "Access-Control-Allow-Origin": "*",
@@ -71,6 +71,87 @@ async function consume(sbUrl: string, sbKey: string): Promise<{ allowed: boolean
   return q.ok ? (await q.json())[0] : null;
 }
 
+
+// ---- AeroDataBox (RapidAPI free Basic plan: 400 units a month, hard limit; Oliver 17 Dec 2026) ----
+// Used for timetables (the flight list on a route and date, a flight number's times on a date); Aviationstack stays
+// for the day-of-flight looks (gate, delay, belt). Each reads the other's answers from the shared cache and takes
+// over when the other has run out. Times are the airline's timetable for that exact date, never another day's.
+// Secret: AERODATABOX_RAPIDAPI_KEY. Calls cost 2 units each (Tier 2), so the cap counts calls (190 = 380 units).
+const ADB = "https://aerodatabox.p.rapidapi.com";
+async function adbConsume(sbUrl: string, sbKey: string): Promise<boolean> {
+  const rawCap = Number(Deno.env.get("AERODATABOX_MONTHLY_CALLS") ?? "190");
+  const cap = Number.isFinite(rawCap) ? Math.min(Math.max(Math.floor(rawCap), 0), 195) : 190;
+  const q = await rest(sbUrl, sbKey, "rpc/try_consume_monthly_quota", {
+    method: "POST", body: JSON.stringify({ p_service: "aerodatabox", p_monthly_cap: cap }),
+  });
+  return q.ok ? Boolean((await q.json())[0]?.allowed) : false;
+}
+let adbLast = 0;
+async function adbGet(path: string, sbUrl: string, sbKey: string): Promise<{ ok: boolean; status: number; body: any }> {
+  const key = Deno.env.get("AERODATABOX_RAPIDAPI_KEY");
+  if (!key) return { ok: false, status: 0, body: null };
+  if (!(await adbConsume(sbUrl, sbKey))) return { ok: false, status: 429, body: null };
+  // the free plan allows one request a second
+  const wait = adbLast + 1100 - Date.now();
+  if (wait > 0) await new Promise((r) => setTimeout(r, wait));
+  adbLast = Date.now();
+  const r = await fetch(`${ADB}${path}`, { headers: { "X-RapidAPI-Key": key, "X-RapidAPI-Host": "aerodatabox.p.rapidapi.com" } });
+  const text = await r.text();
+  let body: any = null;
+  try { body = text ? JSON.parse(text) : null; } catch { body = null; }
+  // 204 = nothing on that date
+  return { ok: r.ok, status: r.status, body };
+}
+// "2026-12-20 07:00+00:00" (airport-local) → date and HH:MM
+const adbLocal = (t: any): string | null => {
+  const v = t?.scheduledTime?.local ?? t?.scheduledTimeLocal ?? null;
+  return typeof v === "string" && v.length >= 16 ? v : null;
+};
+const adbNo = (n: unknown) => String(n ?? "").toUpperCase().replace(/\s+/g, "");
+
+// One flight number on one date: { fromCode, toCode, departTime, arriveTime, airline, aircraft } or null
+async function adbFlight(flight: string, date: string, sbUrl: string, sbKey: string) {
+  const r = await adbGet(`/flights/number/${flight}/${date}?dateLocalRole=Departure&withAircraftImage=false&withLocation=false`, sbUrl, sbKey);
+  if (!r.ok || !Array.isArray(r.body)) return { hit: null as any, status: r.status };
+  const rows = r.body.filter((x: any) => adbLocal(x?.departure)?.slice(0, 10) === date && adbLocal(x?.arrival));
+  const x = rows.find((y: any) => adbNo(y?.number) === flight && y?.codeshareStatus !== "IsCodeshared") ?? rows[0];
+  if (!x) return { hit: null as any, status: r.status };
+  const d = adbLocal(x.departure)!, a = adbLocal(x.arrival)!;
+  return {
+    status: r.status,
+    hit: {
+      fromCode: x.departure?.airport?.iata ?? null, toCode: x.arrival?.airport?.iata ?? null,
+      departTime: d.slice(11, 16), arriveTime: a.slice(11, 16),
+      airline: x.airline?.name ?? null, aircraft: x.aircraft?.model ?? null,
+    },
+  };
+}
+
+// Every flight from one airport to another leaving on one date (two 12-hour departure boards, the plan's limit)
+async function adbRoute(from: string, to: string, date: string, sbUrl: string, sbKey: string) {
+  const out = new Map<string, any>();
+  let status = 0, rows = 0;
+  for (const [a, b] of [["00:00", "11:59"], ["12:00", "23:59"]]) {
+    const r = await adbGet(`/flights/airports/iata/${from}/${date}T${a}/${date}T${b}?withLeg=true&direction=Departure&withCancelled=true&withCodeshared=false&withCargo=false&withPrivate=false&withLocation=false`, sbUrl, sbKey);
+    status = r.status;
+    if (!r.ok) { if (r.status === 204) continue; return { flights: null as any[] | null, status, rows }; }
+    const list: any[] = Array.isArray(r.body?.departures) ? r.body.departures : [];
+    rows += list.length;
+    for (const x of list) {
+      const dep = x?.departure ?? x?.movement ?? null;
+      const arr = x?.arrival ?? null;
+      const dest = String(arr?.airport?.iata ?? x?.movement?.airport?.iata ?? "").toUpperCase();
+      if (dest !== to || x?.codeshareStatus === "IsCodeshared" || x?.isCargo) continue;
+      const no = adbNo(x?.number);
+      const d = adbLocal(dep), aa = adbLocal(arr);
+      if (!/^[A-Z0-9]{2}\d{1,4}[A-Z]?$/.test(no) || !d || !aa || d.slice(0, 10) !== date) continue;
+      const days = Math.round((Date.parse(aa.slice(0, 10)) - Date.parse(date)) / 86400000);
+      out.set(no, { flight: no, airline: x?.airline?.name ?? null, departTime: d.slice(11, 16), arriveTime: aa.slice(11, 16), days: Number.isFinite(days) ? days : 0, aircraft: x?.aircraft?.model ?? null, cancelled: /cancel/i.test(String(x?.status ?? "")) || undefined });
+    }
+  }
+  return { flights: [...out.values()].sort((p, q) => String(p.departTime).localeCompare(String(q.departTime))), status, rows };
+}
+
 // Usual times for a flight number, shared by everyone (row flight_date = 1970-01-01), refreshed every 60 days.
 // A flight's times are only ever given as fact for the exact date they were seen on (Oliver 17 Dec 2026: BA612 showed
 // 11:40, one sample day's time reused for every date). "byDate" keeps each date's times; a dated request (&date=) gets
@@ -93,20 +174,37 @@ const soon = (date: string | null) => {
 
 async function schedule(flight: string, date: string | null = null): Promise<Response> {
   if (!/^[A-Z0-9]{2}\d{1,4}[A-Z]?$/.test(flight)) return json({ status: "bad_request" }, 400);
-  const apiKey = Deno.env.get("AVIATIONSTACK_KEY");
+  const apiKey = Deno.env.get("AVIATIONSTACK_KEY") ?? "";
   const sbUrl = (Deno.env.get("SUPABASE_URL") ?? "").replace(/\/$/, "");
   const sbKey = Deno.env.get("SUPABASE_SERVICE_ROLE_KEY") ?? "";
-  if (!apiKey || !sbUrl || !sbKey) return json({ status: "estimate", reason: "not_configured" });
+  if (!sbUrl || !sbKey) return json({ status: "estimate", reason: "not_configured" });
   const c = await rest(sbUrl, sbKey, `flight_status_cache?flight_iata=eq.${flight}&flight_date=eq.1970-01-01&select=payload,fetched_at`);
   const cached = c.ok ? (await c.json())[0] : undefined;
   // a found schedule is kept 60 days; "not found" only 6 hours (one bad answer must not hide a flight for two months)
   // look again when the flight is today or tomorrow and that date isn't known yet (at most every 3 hours)
   const needDate = Boolean(date && soon(date) && !cached?.payload?.byDate?.[date!] && (!cached || Date.now() - Date.parse(cached.fetched_at) > 3 * HOUR));
   const fresh = !needDate && cached && Date.now() - Date.parse(cached.fetched_at) < (cached.payload ? 60 * 24 : 6) * HOUR;
+  if (fresh && (!date || cached?.payload?.byDate?.[date])) {
+    return cached.payload ? forDate(cached.payload, date) : json({ status: "estimate", reason: "not_found" });
+  }
+  // the exact date's timetable from AeroDataBox (any date up to a year ahead), kept under that date
+  if (date && /^\d{4}-\d{2}-\d{2}$/.test(date) && !cached?.payload?.byDate?.[date]) {
+    const { hit } = await adbFlight(flight, date, sbUrl, sbKey);
+    if (hit) {
+      const prev = cached?.payload ?? {};
+      const byDate = { ...(prev.byDate ?? {}), [date]: { departTime: hit.departTime, arriveTime: hit.arriveTime, fromCode: hit.fromCode, toCode: hit.toCode } };
+      const payload = { ...prev, fromCode: hit.fromCode, toCode: hit.toCode, airline: hit.airline ?? prev.airline ?? null, aircraft: prev.aircraft ?? hit.aircraft ?? null, departTime: hit.departTime, arriveTime: hit.arriveTime, byDate };
+      await rest(sbUrl, sbKey, "flight_status_cache", {
+        method: "POST", headers: { Prefer: "resolution=merge-duplicates" },
+        body: JSON.stringify({ flight_iata: flight, flight_date: "1970-01-01", payload, lookups: 1, fetched_at: cached?.fetched_at ?? new Date().toISOString() }),
+      });
+      return forDate(payload, date);
+    }
+  }
   if (fresh) {
     return cached.payload ? forDate(cached.payload, date) : json({ status: "estimate", reason: "not_found" });
   }
-  const quota = await consume(sbUrl, sbKey);
+  const quota = apiKey ? await consume(sbUrl, sbKey) : null;
   if (!quota?.allowed) return cached?.payload ? forDate(cached.payload, date) : json({ status: "estimate", reason: "cap_reached" });
   const api = await fetch(`https://api.aviationstack.com/v1/flights?access_key=${encodeURIComponent(apiKey)}&flight_iata=${flight}&limit=100`);
   const body = api.ok ? await api.json() : null;
@@ -147,10 +245,10 @@ async function schedule(flight: string, date: string | null = null): Promise<Res
 async function route(from: string, to: string, date: string | null): Promise<Response> {
   if (!/^[A-Z]{3}$/.test(from) || !/^[A-Z]{3}$/.test(to) || from === to) return json({ status: "bad_request" }, 400);
   if (!date || !/^\d{4}-\d{2}-\d{2}$/.test(date)) return json({ status: "estimate", reason: "need_date" });
-  const apiKey = Deno.env.get("AVIATIONSTACK_KEY");
+  const apiKey = Deno.env.get("AVIATIONSTACK_KEY") ?? "";
   const sbUrl = (Deno.env.get("SUPABASE_URL") ?? "").replace(/\/$/, "");
   const sbKey = Deno.env.get("SUPABASE_SERVICE_ROLE_KEY") ?? "";
-  if (!apiKey || !sbUrl || !sbKey) return json({ status: "estimate", reason: "not_configured" });
+  if (!sbUrl || !sbKey) return json({ status: "estimate", reason: "not_configured" });
   const key = `R:${from}${to}`;
   const c = await rest(sbUrl, sbKey, `flight_status_cache?flight_iata=eq.${key}&flight_date=eq.${date}&select=payload,fetched_at`);
   const cached = c.ok ? (await c.json())[0] : undefined;
@@ -160,6 +258,19 @@ async function route(from: string, to: string, date: string | null): Promise<Res
   }
   const daysOut = (Date.parse(`${date}T12:00:00Z`) - Date.now()) / (24 * HOUR);
   if (daysOut < -1) return json({ status: "estimate", reason: "past" });
+  // AeroDataBox: that date's departure boards at the first airport, filtered to the second
+  const adb = await adbRoute(from, to, date, sbUrl, sbKey);
+  if (adb.flights && adb.flights.length) {
+    const payload = { from, to, date, flights: adb.flights, source: "aerodatabox" };
+    await rest(sbUrl, sbKey, "flight_status_cache", {
+      method: "POST", headers: { Prefer: "resolution=merge-duplicates" },
+      body: JSON.stringify({ flight_iata: key, flight_date: date, payload, lookups: 2, fetched_at: new Date().toISOString() }),
+    });
+    return json({ status: "route", ...payload });
+  }
+  // the boards were read and hold no flight to that airport: say so (no Aviationstack call needed)
+  if (adb.flights && adb.rows > 0) return json({ status: "estimate", reason: "not_found", seen: { rows: adb.rows, source: "aerodatabox" } });
+  if (!apiKey) return json({ status: "estimate", reason: adb.status === 429 ? "cap_reached" : "api_error", code: adb.status });
   // today: the live list (it holds yesterday and today only); any later date: the future timetable
   const today = new Date().toISOString().slice(0, 10);
   const future = date > today;
