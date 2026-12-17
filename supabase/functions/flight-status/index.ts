@@ -173,7 +173,7 @@ async function route(from: string, to: string, date: string | null): Promise<Res
   const errCode = String(body?.error?.code ?? "");
   if (errCode === "function_access_restricted" || errCode === "https_access_restricted") return json({ status: "estimate", reason: "plan" });
   if (errCode === "usage_limit_reached") return json({ status: "estimate", reason: "cap_reached" });
-  if (!api.ok || body?.error) return json({ status: "estimate", reason: "api_error" });
+  if (!api.ok || body?.error) return json({ status: "estimate", reason: "api_error", code: errCode || api.status });
   const rows: any[] = Array.isArray(body?.data) ? body.data : [];
   const byFlight = new Map<string, any>();
   for (const x of rows) {
@@ -201,12 +201,15 @@ async function route(from: string, to: string, date: string | null): Promise<Res
     byFlight.set(no, { flight: no, airline, departTime: dep, arriveTime: arr, days, aircraft });
   }
   const flights = [...byFlight.values()].sort((a, b) => String(a.departTime).localeCompare(String(b.departTime)));
-  const payload = flights.length ? { from, to, date, flights } : { reason: "not_found" };
-  await rest(sbUrl, sbKey, "flight_status_cache", {
+  const payload = flights.length ? { from, to, date, flights } : null;
+  // only a real list is kept; a miss is asked again next time
+  if (payload) await rest(sbUrl, sbKey, "flight_status_cache", {
     method: "POST", headers: { Prefer: "resolution=merge-duplicates" },
     body: JSON.stringify({ flight_iata: key, flight_date: date, payload, lookups: 1, fetched_at: new Date().toISOString() }),
   });
-  return flights.length ? json({ status: "route", from, to, date, flights }) : json({ status: "estimate", reason: "not_found" });
+  // what the data held (counts and dates only), so a "not found" can be checked
+  const seen = { rows: rows.length, dates: [...new Set(rows.map((x) => String(future ? date : x?.departure?.scheduled ?? "").slice(0, 10)))].slice(0, 8), to: [...new Set(rows.map((x) => String((future ? x?.arrival?.iataCode : x?.arrival?.iata) ?? "")))].slice(0, 12) };
+  return flights.length ? json({ status: "route", from, to, date, flights }) : json({ status: "estimate", reason: "not_found", seen });
 }
 
 Deno.serve(async (req: Request) => {
