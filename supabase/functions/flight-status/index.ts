@@ -72,16 +72,24 @@ async function consume(sbUrl: string, sbKey: string): Promise<{ allowed: boolean
 }
 
 // Usual times for a flight number, shared by everyone (row flight_date = 1970-01-01), refreshed every 60 days.
-// Airlines fly the same number at different times on different days (BA612 LHR-TOS: 07:45 Mondays, 08:25 Thursdays,
-// 11:40 on another day). One lookup now keeps the times for every weekday it saw ("byDay", 0 = Sunday), and a request
-// with &date=YYYY-MM-DD gets that weekday's times; otherwise the most common times, marked usual (Oliver 17 Dec 2026).
+// A flight's times are only ever given as fact for the exact date they were seen on (Oliver 17 Dec 2026: BA612 showed
+// 11:40, one sample day's time reused for every date). "byDate" keeps each date's times; a dated request (&date=) gets
+// those, looks again when the flight is today or tomorrow, and otherwise gets the route with day: "unknown" and no
+// times, so the app asks for the booking's times instead of guessing.
 type DayTimes = { departTime: string; arriveTime: string; fromCode: string | null; toCode: string | null };
 function forDate(payload: any, date: string | null): Response {
-  const dow = date && /^\d{4}-\d{2}-\d{2}$/.test(date) ? new Date(`${date}T12:00:00Z`).getUTCDay() : null;
-  const day: DayTimes | undefined = dow != null ? payload?.byDay?.[String(dow)] : undefined;
-  if (day) return json({ status: "schedule", ...payload, ...day, byDay: undefined, day: "matched" });
-  return json({ status: "schedule", ...payload, byDay: undefined, day: "usual" });
+  const base = { ...payload, byDate: undefined, byDay: undefined, varies: undefined };
+  // no date, no times: a time from another day must never be shown as this flight's
+  if (!date) return json({ status: "schedule", ...base, departTime: null, arriveTime: null, day: "unknown" });
+  const d: DayTimes | undefined = payload?.byDate?.[date];
+  if (d) return json({ status: "schedule", ...base, ...d, day: "matched" });
+  return json({ status: "schedule", ...base, departTime: null, arriveTime: null, day: "unknown" });
 }
+const soon = (date: string | null) => {
+  if (!date || !/^\d{4}-\d{2}-\d{2}$/.test(date)) return false;
+  const ms = Date.parse(`${date}T12:00:00Z`) - Date.now();
+  return ms > -36 * HOUR && ms < 60 * HOUR;
+};
 
 async function schedule(flight: string, date: string | null = null): Promise<Response> {
   if (!/^[A-Z0-9]{2}\d{1,4}[A-Z]?$/.test(flight)) return json({ status: "bad_request" }, 400);
@@ -92,8 +100,9 @@ async function schedule(flight: string, date: string | null = null): Promise<Res
   const c = await rest(sbUrl, sbKey, `flight_status_cache?flight_iata=eq.${flight}&flight_date=eq.1970-01-01&select=payload,fetched_at`);
   const cached = c.ok ? (await c.json())[0] : undefined;
   // a found schedule is kept 60 days; "not found" only 6 hours (one bad answer must not hide a flight for two months)
-  // schedules saved before 17 Dec 2026 have no weekdays: look again once, so dated requests get the right day
-  const fresh = cached && Date.now() - Date.parse(cached.fetched_at) < (cached.payload ? 60 * 24 : 6) * HOUR && (!cached.payload || cached.payload.byDay);
+  // look again when the flight is today or tomorrow and that date isn't known yet (at most every 3 hours)
+  const needDate = Boolean(date && soon(date) && !cached?.payload?.byDate?.[date!] && (!cached || Date.now() - Date.parse(cached.fetched_at) > 3 * HOUR));
+  const fresh = !needDate && cached && Date.now() - Date.parse(cached.fetched_at) < (cached.payload ? 60 * 24 : 6) * HOUR;
   if (fresh) {
     return cached.payload ? forDate(cached.payload, date) : json({ status: "estimate", reason: "not_found" });
   }
@@ -108,29 +117,19 @@ async function schedule(flight: string, date: string | null = null): Promise<Res
   const sameCarrier = (x: any) => String(x?.airline?.iata ?? "").toUpperCase() === flight.slice(0, 2);
   const r = timed.find(own) ?? timed.find(sameCarrier) ?? timed[0] ?? null;
   const airline = r ? (sameCarrier(r) ? r.airline?.name : r.flight?.codeshared?.airline_name ?? r.airline?.name) ?? null : null;
-  // the airline's own rows, one per weekday (the latest seen wins), and the most common times as the usual ones
+  // the airline's own rows, each kept under its own date (never reused for another date)
   const mine = timed.filter(own).length ? timed.filter(own) : timed.filter(sameCarrier).length ? timed.filter(sameCarrier) : timed;
-  const byDay: Record<string, DayTimes> = {};
-  const counts = new Map<string, number>();
+  const byDate: Record<string, DayTimes> = { ...(cached?.payload?.byDate ?? {}) };
   for (const x of mine) {
     const d = String(x.departure.scheduled).slice(0, 10);
     if (!/^\d{4}-\d{2}-\d{2}$/.test(d)) continue;
-    const dow = String(new Date(`${d}T12:00:00Z`).getUTCDay());
-    const t = { departTime: hm(x.departure.scheduled)!, arriveTime: hm(x.arrival.scheduled)!, fromCode: x.departure?.iata ?? null, toCode: x.arrival?.iata ?? null };
-    if (!byDay[dow]) byDay[dow] = t;
-    const k = `${t.departTime}|${t.arriveTime}`;
-    counts.set(k, (counts.get(k) ?? 0) + 1);
+    byDate[d] = { departTime: hm(x.departure.scheduled)!, arriveTime: hm(x.arrival.scheduled)!, fromCode: x.departure?.iata ?? null, toCode: x.arrival?.iata ?? null };
   }
-  const common = [...counts.entries()].sort((a, b) => b[1] - a[1])[0]?.[0]?.split("|");
+  // drop dates more than 30 days old
+  for (const d of Object.keys(byDate)) if (Date.parse(`${d}T00:00:00Z`) < Date.now() - 30 * 24 * HOUR) delete byDate[d];
   const payload = r
-    ? {
-        fromCode: r.departure?.iata ?? null, toCode: r.arrival?.iata ?? null,
-        departTime: common?.[0] ?? hm(r.departure.scheduled), arriveTime: common?.[1] ?? hm(r.arrival.scheduled),
-        airline, aircraft: r.aircraft?.iata ?? r.aircraft?.icao ?? null, byDay,
-        // every time seen, so the app can say when they vary
-        varies: counts.size > 1,
-      }
-    : null;
+    ? { fromCode: r.departure?.iata ?? null, toCode: r.arrival?.iata ?? null, departTime: hm(r.departure.scheduled), arriveTime: hm(r.arrival.scheduled), airline, aircraft: r.aircraft?.iata ?? r.aircraft?.icao ?? null, byDate }
+    : cached?.payload ?? null;
   // only remember a real answer: an API error (or error body) must not be stored as "not found"
   if (api.ok && !body?.error) {
     await rest(sbUrl, sbKey, "flight_status_cache", {
