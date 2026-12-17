@@ -169,10 +169,11 @@ async function route(from: string, to: string, date: string | null): Promise<Res
     ? `https://api.aviationstack.com/v1/flightsFuture?access_key=${encodeURIComponent(apiKey)}&iataCode=${from}&type=departure&date=${date}`
     : `https://api.aviationstack.com/v1/flights?access_key=${encodeURIComponent(apiKey)}&dep_iata=${from}&arr_iata=${to}&limit=100`;
   const api = await fetch(url);
-  const body = api.ok || api.status === 403 ? await api.json().catch(() => null) : null;
+  const body = await api.json().catch(() => null);
   const errCode = String(body?.error?.code ?? "");
   if (errCode === "function_access_restricted" || errCode === "https_access_restricted") return json({ status: "estimate", reason: "plan" });
-  if (errCode === "usage_limit_reached") return json({ status: "estimate", reason: "cap_reached" });
+  if (errCode === "usage_limit_reached" || (api.status === 429 && !errCode)) return json({ status: "estimate", reason: "cap_reached", code: errCode || 429 });
+  if (errCode === "rate_limit_reached") return json({ status: "estimate", reason: "busy", code: errCode });
   if (!api.ok || body?.error) return json({ status: "estimate", reason: "api_error", code: errCode || api.status });
   const rows: any[] = Array.isArray(body?.data) ? body.data : [];
   const byFlight = new Map<string, any>();
