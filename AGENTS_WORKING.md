@@ -15,7 +15,6 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 ## Now
 - 2026-12-17 23:59 · Claude Code (Mac) "android launch copy": Android is out on Google Play; updating stayodds-src/app (QR page sends Android to Play), stayodds-src/guide, stayodds-src/compare, stayodds-src/rate-scout, scripts/build_press.py, index.html QR card text.
-- 2026-12-18 · Claude Code (Mac) "app translations": filling missing app translations in stayscore-app lib/i18n-dict.json (+ i18n-src batch, scripts/check-i18n.py, tr() wraps on accessibility labels), then OTA.
 
 
 
@@ -38,6 +37,7 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 
 ## Done
+- 2026-12-17 23:20 · Claude Code (Mac) "app translations": DONE. ~500 untranslated app strings added in all 11 languages, labels/alerts now through t(), scripts/check-i18n.js; stayscore-app 95fca98 + OTA 3e45332. Claim released.
 - 2026-12-17 23:50 · Claude Code (Mac) "wear os": DONE. Wear OS companion app (targets/wear) built and tested on the emulator; Android 1.4.9 on Play internal, watch bundle in Play's library. Details in stayscore-app CLAUDE_HANDOVER.md.
 - 2026-12-17 20:00 · Claude Code (Mac) "flights/widgets": DONE. 1.4.7 (N165 My Widget hotel photos Small/Large) built locally, iOS on TestFlight, Android on Play internal; Pixel fixes + Marriott sub-brand logos shipped over the air.
 - 2026-12-16 · Claude Code (Mac) "widget maker + iOS extras": finished, 1.4.4 built and uploaded (TestFlight + Play internal). today
