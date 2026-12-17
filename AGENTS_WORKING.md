@@ -15,7 +15,6 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 ## Now
 
-- 2026-12-17 19:35 · Claude Code (Mac) "flights/widgets": My Widget Small/Large hotel photos + 1.4.7 local builds (stayscore-app: targets/widgets/StayOddsWidgets.swift, targets/android-widgets/*, components/WidgetMakerScreen.tsx, lib/widgetMaker.ts, app.json, ota-update.yml).
 
 
 
@@ -37,6 +36,7 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 
 ## Done
+- 2026-12-17 20:00 · Claude Code (Mac) "flights/widgets": DONE. 1.4.7 (N165 My Widget hotel photos Small/Large) built locally, iOS on TestFlight, Android on Play internal; Pixel fixes + Marriott sub-brand logos shipped over the air.
 - 2026-12-16 · Claude Code (Mac) "widget maker + iOS extras": finished, 1.4.4 built and uploaded (TestFlight + Play internal). today
 - 15 Dec (Mac Claude): flight-status ?mode=route&from&to lists flights on a route (one shared lookup per route, 60 days); app flight form lists them to pick
 - 15 Dec 21:25 Claude Code (Mac): Supabase queue flushed (192 writes, 0 failed: Aluka Bingin + Reykjavik EDITION first-hand scores, repeated per run), site + app data rebuilt and redeployed; claim released.
