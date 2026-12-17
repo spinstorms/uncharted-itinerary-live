@@ -160,27 +160,55 @@ async function route(from: string, to: string, date: string | null): Promise<Res
   }
   const daysOut = (Date.parse(`${date}T12:00:00Z`) - Date.now()) / (24 * HOUR);
   if (daysOut < -1) return json({ status: "estimate", reason: "past" });
-  const future = daysOut >= 7;
-  // between the live list (today, tomorrow) and the future timetable (7+ days) the data has nothing: say so
-  if (!future && daysOut > 1.6) return json({ status: "estimate", reason: "not_yet" });
-  const quota = await consume(sbUrl, sbKey);
-  if (!quota?.allowed) return json({ status: "estimate", reason: "cap_reached" });
-  const url = future
-    ? `https://api.aviationstack.com/v1/flightsFuture?access_key=${encodeURIComponent(apiKey)}&iataCode=${from}&type=departure&date=${date}`
-    : `https://api.aviationstack.com/v1/flights?access_key=${encodeURIComponent(apiKey)}&dep_iata=${from}&arr_iata=${to}&limit=100`;
-  const api = await fetch(url);
-  const body = await api.json().catch(() => null);
+  // today: the live list (it holds yesterday and today only); any later date: the future timetable
+  const today = new Date().toISOString().slice(0, 10);
+  const future = date > today;
+  const call = async (url: string) => {
+    const quota = await consume(sbUrl, sbKey);
+    if (!quota?.allowed) return { api: null as Response | null, body: { error: { code: "usage_limit_reached" } } as any };
+    const api = await fetch(url);
+    return { api, body: await api.json().catch(() => null) };
+  };
+  const base = `https://api.aviationstack.com/v1`;
+  const k = `access_key=${encodeURIComponent(apiKey)}`;
+  // the future timetable lists one airport's day: the arrival airport's arrivals first (usually far fewer), then the
+  // departure airport's departures, each up to 3 pages of 100
+  const tries = future
+    ? [0, 100, 200].map((o) => `${base}/flightsFuture?${k}&iataCode=${to}&type=arrival&date=${date}&offset=${o}`)
+        .concat([0, 100, 200].map((o) => `${base}/flightsFuture?${k}&iataCode=${from}&type=departure&date=${date}&offset=${o}`))
+    : [`${base}/flights?${k}&dep_iata=${from}&arr_iata=${to}&limit=100`];
+  let api: Response | null = null;
+  let body: any = null;
+  const all: any[] = [];
+  for (const u of tries) {
+    const side = u.includes("type=arrival") ? "arrival" : "departure";
+    if (future && side === "departure" && all.some((x) => String(x?.departure?.iataCode ?? "").toUpperCase() === from)) break;
+    const r = await call(u);
+    api = r.api;
+    body = r.body;
+    if (!api || !api.ok || body?.error) break;
+    const page: any[] = Array.isArray(body?.data) ? body.data : [];
+    all.push(...page);
+    // this side's day is complete when a page comes back short
+    if (future && page.length < 100) {
+      if (side === "arrival") { if (all.some((x) => String(x?.departure?.iataCode ?? "").toUpperCase() === from)) break; else continue; }
+      break;
+    }
+    if (!future) break;
+  }
+  if (all.length) body = { data: all };
   const errCode = String(body?.error?.code ?? "");
-  if (errCode === "function_access_restricted" || errCode === "https_access_restricted") return json({ status: "estimate", reason: "plan" });
-  if (errCode === "usage_limit_reached" || (api.status === 429 && !errCode)) return json({ status: "estimate", reason: "cap_reached", code: errCode || 429 });
-  if (errCode === "rate_limit_reached") return json({ status: "estimate", reason: "busy", code: errCode });
-  if (!api.ok || body?.error) return json({ status: "estimate", reason: "api_error", code: errCode || api.status });
+  if (!all.length && errCode === "function_access_restricted" || errCode === "https_access_restricted") return json({ status: "estimate", reason: "plan" });
+  if (!all.length && errCode === "usage_limit_reached" || (api?.status === 429 && !errCode)) return json({ status: "estimate", reason: "cap_reached", code: errCode || 429 });
+  if (!all.length && errCode === "rate_limit_reached") return json({ status: "estimate", reason: "busy", code: errCode });
+  if (!all.length && errCode && /date/i.test(errCode)) return json({ status: "estimate", reason: "not_yet", code: errCode });
+  if (!all.length && (!api || !api.ok || body?.error)) return json({ status: "estimate", reason: "api_error", code: errCode || api?.status });
   const rows: any[] = Array.isArray(body?.data) ? body.data : [];
   const byFlight = new Map<string, any>();
   for (const x of rows) {
     let no: string, dep: string | null, arr: string | null, days = 0, airline: string | null, aircraft: string | null;
     if (future) {
-      if (String(x?.arrival?.iataCode ?? "").toUpperCase() !== to || x?.codeshared) continue;
+      if (String(x?.arrival?.iataCode ?? "").toUpperCase() !== to || String(x?.departure?.iataCode ?? "").toUpperCase() !== from || x?.codeshared) continue;
       no = String(x?.flight?.iataNumber ?? "").toUpperCase();
       dep = /^\d{2}:\d{2}/.test(x?.departure?.scheduledTime ?? "") ? x.departure.scheduledTime.slice(0, 5) : null;
       arr = /^\d{2}:\d{2}/.test(x?.arrival?.scheduledTime ?? "") ? x.arrival.scheduledTime.slice(0, 5) : null;
