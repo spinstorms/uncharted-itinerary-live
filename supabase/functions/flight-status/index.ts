@@ -72,7 +72,18 @@ async function consume(sbUrl: string, sbKey: string): Promise<{ allowed: boolean
 }
 
 // Usual times for a flight number, shared by everyone (row flight_date = 1970-01-01), refreshed every 60 days.
-async function schedule(flight: string): Promise<Response> {
+// Airlines fly the same number at different times on different days (BA612 LHR-TOS: 07:45 Mondays, 08:25 Thursdays,
+// 11:40 on another day). One lookup now keeps the times for every weekday it saw ("byDay", 0 = Sunday), and a request
+// with &date=YYYY-MM-DD gets that weekday's times; otherwise the most common times, marked usual (Oliver 17 Dec 2026).
+type DayTimes = { departTime: string; arriveTime: string; fromCode: string | null; toCode: string | null };
+function forDate(payload: any, date: string | null): Response {
+  const dow = date && /^\d{4}-\d{2}-\d{2}$/.test(date) ? new Date(`${date}T12:00:00Z`).getUTCDay() : null;
+  const day: DayTimes | undefined = dow != null ? payload?.byDay?.[String(dow)] : undefined;
+  if (day) return json({ status: "schedule", ...payload, ...day, byDay: undefined, day: "matched" });
+  return json({ status: "schedule", ...payload, byDay: undefined, day: "usual" });
+}
+
+async function schedule(flight: string, date: string | null = null): Promise<Response> {
   if (!/^[A-Z0-9]{2}\d{1,4}[A-Z]?$/.test(flight)) return json({ status: "bad_request" }, 400);
   const apiKey = Deno.env.get("AVIATIONSTACK_KEY");
   const sbUrl = (Deno.env.get("SUPABASE_URL") ?? "").replace(/\/$/, "");
@@ -81,12 +92,14 @@ async function schedule(flight: string): Promise<Response> {
   const c = await rest(sbUrl, sbKey, `flight_status_cache?flight_iata=eq.${flight}&flight_date=eq.1970-01-01&select=payload,fetched_at`);
   const cached = c.ok ? (await c.json())[0] : undefined;
   // a found schedule is kept 60 days; "not found" only 6 hours (one bad answer must not hide a flight for two months)
-  if (cached && Date.now() - Date.parse(cached.fetched_at) < (cached.payload ? 60 * 24 : 6) * HOUR) {
-    return cached.payload ? json({ status: "schedule", ...cached.payload }) : json({ status: "estimate", reason: "not_found" });
+  // schedules saved before 17 Dec 2026 have no weekdays: look again once, so dated requests get the right day
+  const fresh = cached && Date.now() - Date.parse(cached.fetched_at) < (cached.payload ? 60 * 24 : 6) * HOUR && (!cached.payload || cached.payload.byDay);
+  if (fresh) {
+    return cached.payload ? forDate(cached.payload, date) : json({ status: "estimate", reason: "not_found" });
   }
   const quota = await consume(sbUrl, sbKey);
-  if (!quota?.allowed) return cached?.payload ? json({ status: "schedule", ...cached.payload }) : json({ status: "estimate", reason: "cap_reached" });
-  const api = await fetch(`https://api.aviationstack.com/v1/flights?access_key=${encodeURIComponent(apiKey)}&flight_iata=${flight}&limit=5`);
+  if (!quota?.allowed) return cached?.payload ? forDate(cached.payload, date) : json({ status: "estimate", reason: "cap_reached" });
+  const api = await fetch(`https://api.aviationstack.com/v1/flights?access_key=${encodeURIComponent(apiKey)}&flight_iata=${flight}&limit=100`);
   const body = api.ok ? await api.json() : null;
   const rows: any[] = Array.isArray(body?.data) ? body.data : [];
   const timed = rows.filter((x) => hm(x?.departure?.scheduled) && hm(x?.arrival?.scheduled));
@@ -95,8 +108,28 @@ async function schedule(flight: string): Promise<Response> {
   const sameCarrier = (x: any) => String(x?.airline?.iata ?? "").toUpperCase() === flight.slice(0, 2);
   const r = timed.find(own) ?? timed.find(sameCarrier) ?? timed[0] ?? null;
   const airline = r ? (sameCarrier(r) ? r.airline?.name : r.flight?.codeshared?.airline_name ?? r.airline?.name) ?? null : null;
+  // the airline's own rows, one per weekday (the latest seen wins), and the most common times as the usual ones
+  const mine = timed.filter(own).length ? timed.filter(own) : timed.filter(sameCarrier).length ? timed.filter(sameCarrier) : timed;
+  const byDay: Record<string, DayTimes> = {};
+  const counts = new Map<string, number>();
+  for (const x of mine) {
+    const d = String(x.departure.scheduled).slice(0, 10);
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(d)) continue;
+    const dow = String(new Date(`${d}T12:00:00Z`).getUTCDay());
+    const t = { departTime: hm(x.departure.scheduled)!, arriveTime: hm(x.arrival.scheduled)!, fromCode: x.departure?.iata ?? null, toCode: x.arrival?.iata ?? null };
+    if (!byDay[dow]) byDay[dow] = t;
+    const k = `${t.departTime}|${t.arriveTime}`;
+    counts.set(k, (counts.get(k) ?? 0) + 1);
+  }
+  const common = [...counts.entries()].sort((a, b) => b[1] - a[1])[0]?.[0]?.split("|");
   const payload = r
-    ? { fromCode: r.departure?.iata ?? null, toCode: r.arrival?.iata ?? null, departTime: hm(r.departure.scheduled), arriveTime: hm(r.arrival.scheduled), airline, aircraft: r.aircraft?.iata ?? r.aircraft?.icao ?? null }
+    ? {
+        fromCode: r.departure?.iata ?? null, toCode: r.arrival?.iata ?? null,
+        departTime: common?.[0] ?? hm(r.departure.scheduled), arriveTime: common?.[1] ?? hm(r.arrival.scheduled),
+        airline, aircraft: r.aircraft?.iata ?? r.aircraft?.icao ?? null, byDay,
+        // every time seen, so the app can say when they vary
+        varies: counts.size > 1,
+      }
     : null;
   // only remember a real answer: an API error (or error body) must not be stored as "not found"
   if (api.ok && !body?.error) {
@@ -105,7 +138,7 @@ async function schedule(flight: string): Promise<Response> {
       body: JSON.stringify({ flight_iata: flight, flight_date: "1970-01-01", payload, lookups: 1, fetched_at: new Date().toISOString() }),
     });
   }
-  return payload ? json({ status: "schedule", ...payload }) : json({ status: "estimate", reason: api.ok && !body?.error ? "not_found" : "api_error" });
+  return payload ? forDate(payload, date) : json({ status: "estimate", reason: api.ok && !body?.error ? "not_found" : "api_error" });
 }
 
 // Every flight on a route with its usual local times, shared by everyone (row flight_iata = "LHRBKK", flight_date =
@@ -173,7 +206,7 @@ Deno.serve(async (req: Request) => {
   try {
     const u = new URL(req.url);
     const flight = (u.searchParams.get("flight") ?? "").toUpperCase().replace(/\s+/g, "");
-    if (u.searchParams.get("mode") === "schedule") return await schedule(flight);
+    if (u.searchParams.get("mode") === "schedule") return await schedule(flight, u.searchParams.get("date"));
     if (u.searchParams.get("mode") === "route") {
       return await route((u.searchParams.get("from") ?? "").toUpperCase(), (u.searchParams.get("to") ?? "").toUpperCase());
     }
