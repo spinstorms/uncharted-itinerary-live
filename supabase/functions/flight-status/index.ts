@@ -140,64 +140,73 @@ async function schedule(flight: string, date: string | null = null): Promise<Res
   return payload ? forDate(payload, date) : json({ status: "estimate", reason: api.ok && !body?.error ? "not_found" : "api_error" });
 }
 
-// Every flight on a route with its usual local times, shared by everyone (row flight_iata = "LHRBKK", flight_date =
-// 1970-01-02), refreshed every 60 days. Each operating flight is also stored as its own schedule (1970-01-01 row).
-async function route(from: string, to: string): Promise<Response> {
+// Every flight on a route ON ONE DATE with that date's timetable (Oliver 17 Dec 2026: "No guesses ever. If we run
+// out of lookups, then we have to say, sorry, we can't get the correct times"). Today and tomorrow come from the
+// live flights list; dates 7+ days out from the future timetable; anything the data can't give says so (reason),
+// and the app shows "check with your airline" instead of a time. Each answer is kept for that route and date only.
+async function route(from: string, to: string, date: string | null): Promise<Response> {
   if (!/^[A-Z]{3}$/.test(from) || !/^[A-Z]{3}$/.test(to) || from === to) return json({ status: "bad_request" }, 400);
+  if (!date || !/^\d{4}-\d{2}-\d{2}$/.test(date)) return json({ status: "estimate", reason: "need_date" });
   const apiKey = Deno.env.get("AVIATIONSTACK_KEY");
   const sbUrl = (Deno.env.get("SUPABASE_URL") ?? "").replace(/\/$/, "");
   const sbKey = Deno.env.get("SUPABASE_SERVICE_ROLE_KEY") ?? "";
   if (!apiKey || !sbUrl || !sbKey) return json({ status: "estimate", reason: "not_configured" });
-  const key = `${from}${to}`;
-  const c = await rest(sbUrl, sbKey, `flight_status_cache?flight_iata=eq.${key}&flight_date=eq.1970-01-02&select=payload,fetched_at`);
+  const key = `R:${from}${to}`;
+  const c = await rest(sbUrl, sbKey, `flight_status_cache?flight_iata=eq.${key}&flight_date=eq.${date}&select=payload,fetched_at`);
   const cached = c.ok ? (await c.json())[0] : undefined;
   const found = (p: any) => Array.isArray(p?.flights) && p.flights.length > 0;
-  if (cached && Date.now() - Date.parse(cached.fetched_at) < (found(cached.payload) ? 60 * 24 : 6) * HOUR) {
-    return found(cached.payload) ? json({ status: "route", ...cached.payload }) : json({ status: "estimate", reason: "not_found" });
+  if (cached && Date.now() - Date.parse(cached.fetched_at) < (found(cached.payload) ? 12 : 3) * HOUR) {
+    return found(cached.payload) ? json({ status: "route", ...cached.payload }) : json({ status: "estimate", reason: cached.payload?.reason ?? "not_found" });
   }
+  const daysOut = (Date.parse(`${date}T12:00:00Z`) - Date.now()) / (24 * HOUR);
+  if (daysOut < -1) return json({ status: "estimate", reason: "past" });
+  const future = daysOut >= 7;
+  // between the live list (today, tomorrow) and the future timetable (7+ days) the data has nothing: say so
+  if (!future && daysOut > 1.6) return json({ status: "estimate", reason: "not_yet" });
   const quota = await consume(sbUrl, sbKey);
-  if (!quota?.allowed) return found(cached?.payload) ? json({ status: "route", ...cached.payload }) : json({ status: "estimate", reason: "cap_reached" });
-  const api = await fetch(`https://api.aviationstack.com/v1/flights?access_key=${encodeURIComponent(apiKey)}&dep_iata=${from}&arr_iata=${to}&limit=100`);
-  const body = api.ok ? await api.json() : null;
+  if (!quota?.allowed) return json({ status: "estimate", reason: "cap_reached" });
+  const url = future
+    ? `https://api.aviationstack.com/v1/flightsFuture?access_key=${encodeURIComponent(apiKey)}&iataCode=${from}&type=departure&date=${date}`
+    : `https://api.aviationstack.com/v1/flights?access_key=${encodeURIComponent(apiKey)}&dep_iata=${from}&arr_iata=${to}&limit=100`;
+  const api = await fetch(url);
+  const body = api.ok || api.status === 403 ? await api.json().catch(() => null) : null;
+  const errCode = String(body?.error?.code ?? "");
+  if (errCode === "function_access_restricted" || errCode === "https_access_restricted") return json({ status: "estimate", reason: "plan" });
+  if (errCode === "usage_limit_reached") return json({ status: "estimate", reason: "cap_reached" });
+  if (!api.ok || body?.error) return json({ status: "estimate", reason: "api_error" });
   const rows: any[] = Array.isArray(body?.data) ? body.data : [];
-  // one entry per real (operating) flight: codeshare rows (the same plane sold by partners) point at the operator
   const byFlight = new Map<string, any>();
   for (const x of rows) {
-    const dep = x?.departure?.scheduled, arr = x?.arrival?.scheduled;
-    if (!hm(dep) || !hm(arr)) continue;
-    const cs = x?.flight?.codeshared;
-    const no = String((cs ? cs.flight_iata : x?.flight?.iata) ?? "").toUpperCase();
-    if (!/^[A-Z0-9]{2}\d{1,4}[A-Z]?$/.test(no)) continue;
-    const prev = byFlight.get(no);
-    if (prev && !prev.codeshare) continue;
-    const days = Math.round((Date.parse(String(arr).slice(0, 10)) - Date.parse(String(dep).slice(0, 10))) / 86400000);
-    byFlight.set(no, {
-      flight: no,
-      airline: (cs ? cs.airline_name : x?.airline?.name) ?? null,
-      departTime: hm(dep),
-      arriveTime: hm(arr),
-      days: Number.isFinite(days) ? days : 0,
-      aircraft: x?.aircraft?.iata ?? x?.aircraft?.icao ?? null,
-      codeshare: Boolean(cs),
-    });
+    let no: string, dep: string | null, arr: string | null, days = 0, airline: string | null, aircraft: string | null;
+    if (future) {
+      if (String(x?.arrival?.iataCode ?? "").toUpperCase() !== to || x?.codeshared) continue;
+      no = String(x?.flight?.iataNumber ?? "").toUpperCase();
+      dep = /^\d{2}:\d{2}/.test(x?.departure?.scheduledTime ?? "") ? x.departure.scheduledTime.slice(0, 5) : null;
+      arr = /^\d{2}:\d{2}/.test(x?.arrival?.scheduledTime ?? "") ? x.arrival.scheduledTime.slice(0, 5) : null;
+      if (dep && arr && arr < dep) days = 1;
+      airline = x?.airline?.name ?? null;
+      aircraft = x?.aircraft?.modelCode ?? null;
+    } else {
+      // only this date's own flights, never another day's
+      if (String(x?.departure?.scheduled ?? "").slice(0, 10) !== date || x?.flight?.codeshared) continue;
+      no = String(x?.flight?.iata ?? "").toUpperCase();
+      dep = hm(x?.departure?.scheduled);
+      arr = hm(x?.arrival?.scheduled);
+      const d = Math.round((Date.parse(String(x?.arrival?.scheduled).slice(0, 10)) - Date.parse(date)) / 86400000);
+      days = Number.isFinite(d) ? d : 0;
+      airline = x?.airline?.name ?? null;
+      aircraft = x?.aircraft?.iata ?? x?.aircraft?.icao ?? null;
+    }
+    if (!/^[A-Z0-9]{2}\d{1,4}[A-Z]?$/.test(no) || !dep || !arr) continue;
+    byFlight.set(no, { flight: no, airline, departTime: dep, arriveTime: arr, days, aircraft });
   }
-  const flights = [...byFlight.values()]
-    .sort((a, b) => String(a.departTime).localeCompare(String(b.departTime)))
-    .map(({ codeshare: _c, ...f }) => f);
-  const payload = { from, to, flights };
-  if (api.ok && !body?.error) {
-    const now = new Date().toISOString();
-    const save = [{ flight_iata: key, flight_date: "1970-01-02", payload, lookups: 1, fetched_at: now }].concat(
-      flights.map((f) => ({
-        flight_iata: f.flight, flight_date: "1970-01-01", lookups: 1, fetched_at: now,
-        payload: { fromCode: from, toCode: to, departTime: f.departTime, arriveTime: f.arriveTime, airline: f.airline, aircraft: f.aircraft },
-      })) as any[],
-    );
-    await rest(sbUrl, sbKey, "flight_status_cache", {
-      method: "POST", headers: { Prefer: "resolution=merge-duplicates" }, body: JSON.stringify(save),
-    });
-  }
-  return flights.length ? json({ status: "route", ...payload }) : json({ status: "estimate", reason: api.ok && !body?.error ? "not_found" : "api_error" });
+  const flights = [...byFlight.values()].sort((a, b) => String(a.departTime).localeCompare(String(b.departTime)));
+  const payload = flights.length ? { from, to, date, flights } : { reason: "not_found" };
+  await rest(sbUrl, sbKey, "flight_status_cache", {
+    method: "POST", headers: { Prefer: "resolution=merge-duplicates" },
+    body: JSON.stringify({ flight_iata: key, flight_date: date, payload, lookups: 1, fetched_at: new Date().toISOString() }),
+  });
+  return flights.length ? json({ status: "route", from, to, date, flights }) : json({ status: "estimate", reason: "not_found" });
 }
 
 Deno.serve(async (req: Request) => {
@@ -207,7 +216,7 @@ Deno.serve(async (req: Request) => {
     const flight = (u.searchParams.get("flight") ?? "").toUpperCase().replace(/\s+/g, "");
     if (u.searchParams.get("mode") === "schedule") return await schedule(flight, u.searchParams.get("date"));
     if (u.searchParams.get("mode") === "route") {
-      return await route((u.searchParams.get("from") ?? "").toUpperCase(), (u.searchParams.get("to") ?? "").toUpperCase());
+      return await route((u.searchParams.get("from") ?? "").toUpperCase(), (u.searchParams.get("to") ?? "").toUpperCase(), u.searchParams.get("date"));
     }
     const date = u.searchParams.get("date") ?? "";            // local departure date YYYY-MM-DD
     const departUtc = Date.parse(u.searchParams.get("departUtc") ?? "");
