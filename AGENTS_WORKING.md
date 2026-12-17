@@ -14,7 +14,6 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 6. Lines older than 12 hours with no commit from that session can be treated as finished.
 
 ## Now
-- 2026-12-17 22:30 · Claude Code (Mac) "wear os": building a Wear OS companion app in stayscore-app: new targets/wear/ (Kotlin), plugins/withWearOs.js, modules/stayodds-widget-bridge/android (phone-to-watch sync), lib/watchExtras.ts.
 
 
 
@@ -37,6 +36,7 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 
 ## Done
+- 2026-12-17 23:50 · Claude Code (Mac) "wear os": DONE. Wear OS companion app (targets/wear) built and tested on the emulator; Android 1.4.9 on Play internal, watch bundle in Play's library. Details in stayscore-app CLAUDE_HANDOVER.md.
 - 2026-12-17 20:00 · Claude Code (Mac) "flights/widgets": DONE. 1.4.7 (N165 My Widget hotel photos Small/Large) built locally, iOS on TestFlight, Android on Play internal; Pixel fixes + Marriott sub-brand logos shipped over the air.
 - 2026-12-16 · Claude Code (Mac) "widget maker + iOS extras": finished, 1.4.4 built and uploaded (TestFlight + Play internal). today
 - 15 Dec (Mac Claude): flight-status ?mode=route&from&to lists flights on a route (one shared lookup per route, 60 days); app flight form lists them to pick
