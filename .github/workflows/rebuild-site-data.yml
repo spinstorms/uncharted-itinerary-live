@@ -1,0 +1,62 @@
+name: Rebuild hotel data and publish (free, reads only)
+
+# For changes to data/*.json in the repo (e.g. property-corrections.json): rebuilds data/stayodds-directory.json and the
+# other app/site data files from Supabase plus the repo's corrections, commits them and publishes stayodds.com.
+# Reads Supabase only; any write is held by scripts/hold.
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: complete-hotels
+  cancel-in-progress: false
+
+env:
+  PYTHONPATH: ${{ github.workspace }}/scripts/hold
+
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    env:
+      SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+      SUPABASE_PUBLISHABLE_KEY: ${{ secrets.SUPABASE_PUBLISHABLE_KEY }}
+      SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Supabase cache day
+        id: sbday
+        run: echo "day=$(date -u +%Y%m%d)" >> "$GITHUB_OUTPUT"
+      - name: Reuse today's unchanged Supabase tables (free 5 GB egress)
+        uses: actions/cache@v4
+        with:
+          path: .sb-cache
+          key: sbcache-${{ steps.sbday.outputs.day }}-${{ github.run_id }}-${{ github.job }}
+          restore-keys: sbcache-${{ steps.sbday.outputs.day }}-
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Rebuild site data (free)
+        run: python3 scripts/build_stayodds_site.py --data-only
+      - name: Commit results
+        id: commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A data/ assets/thumbs/
+          if git diff --cached --quiet; then echo "pushed=false" >> "$GITHUB_OUTPUT"; exit 0; fi
+          git commit -m "chore: rebuild hotel data from corrections"
+          git stash push --include-untracked -q || true
+          for i in 1 2 3 4 5; do
+            git pull --rebase -X ours origin main && git push origin main && { echo "pushed=true" >> "$GITHUB_OUTPUT"; exit 0; }
+            sleep $((i * 10))
+          done
+          exit 1
+      - name: Publish stayodds.com
+        if: steps.commit.outputs.pushed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run publish-stayodds.yml --ref main
