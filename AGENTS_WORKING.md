@@ -14,7 +14,6 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 6. Lines older than 12 hours with no commit from that session can be treated as finished.
 
 ## Now
-- 2026-12-18 · Claude Code (Mac) "android site shots": framed Pixel 10 + Pixel Fold screenshots on /app/, guide and press kit, plus an Android/foldables/Wear OS audit. Files: stayodds-src/app/index.html, stayodds-src/guide/index.html, stayodds-src/index (home), scripts/build_press.py, assets/app-page/android-149/.
 
 
 
@@ -37,6 +36,7 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 
 ## Done
+- 2026-12-18 01:00 · Claude Code (Mac) "android site shots": DONE. Pixel 10 and Pixel 10 Pro Fold screenshots (Google frames, assets/app-page/android-149) on /app/, guide (Android view) and press kit, plus Android/Wallet/widget/foldable wording fixes. Details in PROJECT_HANDOFF.md. Claim released.
 - 2026-12-17 23:20 · Claude Code (Mac) "app translations": DONE. ~500 untranslated app strings added in all 11 languages, labels/alerts now through t(), scripts/check-i18n.js; stayscore-app 95fca98 + OTA 3e45332. Claim released.
 - 2026-12-17 23:50 · Claude Code (Mac) "wear os": DONE. Wear OS companion app (targets/wear) built and tested on the emulator; Android 1.4.9 on Play internal, watch bundle in Play's library. Details in stayscore-app CLAUDE_HANDOVER.md.
 - 2026-12-17 20:00 · Claude Code (Mac) "flights/widgets": DONE. 1.4.7 (N165 My Widget hotel photos Small/Large) built locally, iOS on TestFlight, Android on Play internal; Pixel fixes + Marriott sub-brand logos shipped over the air.
