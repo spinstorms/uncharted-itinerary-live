@@ -14,6 +14,7 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 6. Lines older than 12 hours with no commit from that session can be treated as finished.
 
 ## Now
+- 2026-12-18 Claude Code (Mac) "YouTube store badges": claims scripts/youtube/badges, scripts/youtube/make*.py, assets/press/youtube-4k (official App Store + Google Play badges into the 4K graphics).
 
 
 
