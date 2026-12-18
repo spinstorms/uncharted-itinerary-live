@@ -130,6 +130,19 @@ SHOTS_ANDROID = [  # StayOdds 1.4.9 captures, 18 Dec 2026, Pixel 10 and Pixel 10
     ("fold-folded-hotel.webp", 600, 1122, "Pixel 10 Pro Fold folded: Capella Bangkok on the outer screen"),
 ]
 
+SHOTS_WEAR = [  # StayOdds 1.4.9 Wear OS captures (18 Dec 2026) in Google's own Pixel Watch 5 render (Stephen Curry Edition, from
+    # Google's product pages); sources in stayscore-app promo-artwork/wear-pixelwatch, site copies in assets/app-page/wear-149
+    ("flight.webp", "Pixel Watch 5: the flight board for TG 108, Bangkok to Koh Samui, in the air"),
+    ("tile-stay.webp", "Pixel Watch 5 tile: staying now at Capella Bangkok, 97%"),
+    ("scorecard.webp", "Pixel Watch 5: Capella Bangkok's scorecard, guests 98%, critics 95%"),
+    ("nearby.webp", "Pixel Watch 5: the best hotels near you"),
+    ("taxi.webp", "Pixel Watch 5: the taxi card in Thai"),
+    ("tile-flight.webp", "Pixel Watch 5 tile: the flight with gate and seat"),
+    ("tile-weather.webp", "Pixel Watch 5 tile: Bangkok's weather"),
+    ("bedside.webp", "Pixel Watch 5: the bedside clock in hotel time"),
+    ("shortlist.webp", "Pixel Watch 5: your shortlist"),
+]
+
 SHOTS = [  # Oliver's light-mode captures (5 Dec 2026) in Apple's official device frames
     ("ipad-home.webp", 800, "iPad: Home with the trip map, Score of the Day and top picks"),
     ("duo-hotel-verdict.webp", 1100, "iPhone Duo: every score explained, with the verdict"),
@@ -269,7 +282,9 @@ def write_press(dist: Path, hotels: list[dict[str, Any]], template: str) -> list
         "<h2>On Android</h2>"
         '<p>Out now on Google Play for Android phones, tablets and foldables. These are from StayOdds 1.4.9 on a Pixel 10 and a Pixel 10 Pro Fold, in Google\'s own device frames.</p>'
         f'<div class="pk-shots">{"".join(f"<figure><a href=/assets/app-page/android-149/full/{f[:-5]}.jpg target=_blank rel=noopener><img src=/assets/app-page/android-149/{f}?v=1 width={w} height={h} loading=lazy alt=\"{esc(c)}\"><figcaption>{esc(c)}<small>Full size</small></figcaption></a></figure>" for f, w, h, c in SHOTS_ANDROID)}</div>'
-        "<!-- WEAR-OS-SHOTS -->"
+        "<h2>On Wear OS</h2>"
+        '<p>The Wear OS watch app comes with StayOdds 1.4.9: trips, flights, hotels near you, a taxi card, a bedside clock, Tiles and watch-face complications. Shown on a Google Pixel Watch 5.</p>'
+        f'<div class="pk-shots">{"".join(f"<figure><a href=/assets/app-page/wear-149/full/{f[:-5]}.jpg target=_blank rel=noopener><img src=/assets/app-page/wear-149/{f}?v=1 width=600 height=600 loading=lazy alt=\"{esc(c)}\"><figcaption>{esc(c)}<small>Full size</small></figcaption></a></figure>" for f, c in SHOTS_WEAR)}</div>'
         "<h2>Every version</h2>"
         f'<ul class="pk-changes">{"".join(f"<li><span>{esc(v)}</span><b>{esc(t)}:</b> {esc(d)}.</li>" for v, t, d in CHANGES)}</ul>'
         '<div class="pk-try">Luxury hotel prices move by hundreds of pounds from one week to the next, and the rate with breakfast included is sometimes cheaper than the room on its own. Finding that means checking every date on two sites. '
