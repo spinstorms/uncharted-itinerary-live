@@ -106,4 +106,4 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 - cloud chat "insights/prices": insights brand logos + priced counts; website guest-ratings design E; press band; guide nav;
   "Get the app" header pill and footer links on every page; Northern Lights / Christmas markets / Winter sun collections;
   Supabase queue sent (368 of 369; the failed batch re-queued row by row, its redacted Google Maps link fixed).
-- 2026-12-18 00:50 · Claude Code (Mac) "wear os shots": CLAIMED stayodds-src/app/index.html, stayodds-src/guide/index.html, scripts/build_press.py, assets/app-page/wear-149 (Pixel Watch images at WEAR-OS-SHOTS markers).
+- 2026-12-18 00:50 · Claude Code (Mac) "wear os shots": DONE stayodds-src/app/index.html, stayodds-src/guide/index.html, scripts/build_press.py, assets/app-page/wear-149 (Pixel Watch images at WEAR-OS-SHOTS markers).
