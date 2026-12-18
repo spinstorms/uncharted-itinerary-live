@@ -12,7 +12,7 @@ NAVY = (27, 42, 66)
 CORAL = (236, 122, 89)
 ORANGE = (240, 90, 40)
 INK = (31, 26, 22)
-F = '/usr/share/fonts/opentype/inter/'
+F = os.path.join(os.environ.get('INTER_FONTS', '/usr/share/fonts/opentype/inter'), '')  # Mac: INTER_FONTS=folder with the Inter OTFs
 def font(name, size): return ImageFont.truetype(F + name, size)
 SS = 3  # supersample for smooth shapes
 
@@ -146,6 +146,43 @@ def pill(canvas, x, y, label, fsize, bg=ORANGE, fg=(255, 255, 255), padx=None, h
     return w, h
 
 
+BADGES = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'badges')
+
+
+def pixel_0900(path):
+    """Pixel screenshots: the status bar reads 9:00: repaint it as 09:00, left-aligned like Android, same digit height."""
+    im = cv2.imread(path); h, w = im.shape[:2]
+    x0, x1, y0, y1 = int(w * 0.14), int(w * 0.21), int(h * 0.074), int(h * 0.090)
+    g = cv2.cvtColor(im[y0:y1, x0:x1], cv2.COLOR_BGR2GRAY)
+    ys, xs = np.where(g < 120); bx0, by0, by1 = x0 + xs.min(), y0 + ys.min(), y0 + ys.max()
+    hole = cv2.dilate((g < 120).astype(np.uint8) * 255, np.ones((5, 5), np.uint8))  # only the old digits, so a map behind stays
+    im[y0:y1, x0:x1] = cv2.inpaint(np.ascontiguousarray(im[y0:y1, x0:x1]), hole, 3, cv2.INPAINT_TELEA)
+    pil = Image.fromarray(cv2.cvtColor(im, cv2.COLOR_BGR2RGB)); d = ImageDraw.Draw(pil)
+    f = font('Inter-Medium.otf', 10); tb = d.textbbox((0, 0), '0', font=f)
+    f = font('Inter-Medium.otf', round(10 * (by1 - by0 + 1) / (tb[3] - tb[1]))); tb = d.textbbox((0, 0), '09:00', font=f)
+    d.text((bx0 - tb[0], by0 - tb[1]), '09:00', font=f, fill=(0, 0, 0))
+    out = os.path.join(os.environ.get('TMPDIR', '/tmp'), os.path.basename(path) + '-0900.png'); pil.save(out)
+    return out
+
+
+def badge_row(canvas, cx, y, height):
+    import glob
+    """Official badges when the files are there; otherwise the link pill and a line of text. Returns True with badges."""
+    files = [next(iter(sorted(glob.glob(f'{BADGES}/{n}.png'))), None) for n in ('app-store', 'google-play')]
+    if all(files):
+        bs = [Image.open(f).convert('RGBA') for f in files]
+        bs = [b.resize((round(b.width * height / b.height), height), Image.LANCZOS) for b in bs]
+        gap = 36; tw = sum(b.width for b in bs) + gap
+        x = cx - tw // 2
+        for b in bs:
+            canvas.alpha_composite(b, (x, y)); x += b.width + gap
+        return True
+    w_, h_ = pill(canvas, 0, -999, 'stayodds.com', 60)
+    pill(canvas, cx - w_ // 2, y - 20, 'stayodds.com', 60)
+    text(ImageDraw.Draw(canvas), (cx, y + 170), 'Free on iPhone and Android', font('Inter-SemiBold.otf', 40), (110, 98, 88), 'mb')
+    return False
+
+
 def side_panel(name, shot, title, sub, fix_clock):
     cv_ = Image.new('RGBA', (W, H), (0, 0, 0, 0))
     pw, ph = 1060, 1960
@@ -156,17 +193,15 @@ def side_panel(name, shot, title, sub, fix_clock):
     d = ImageDraw.Draw(cv_)
     text(d, (px + 80, py + 300), title, font('InterDisplay-Bold.otf', 70), INK)
     text(d, (px + 80, py + 392), sub, font('Inter-Medium.otf', 44), (110, 98, 88))
-    p = phone(shot, fix_clock)
+    p = phone(pixel_0900(shot) if 'pixel10' in shot else shot, fix_clock)
     target_h = 1215
     p = p.resize((int(p.width * target_h / p.height), target_h), Image.LANCZOS)
     ppx, ppy = px + (pw - p.width) // 2, py + 470
     drop_shadow(cv_, p, ppx, ppy, 30, 95)
     cv_.alpha_composite(p, (ppx, ppy))
-    # footer: link pill and stores
-    w_, h_ = pill(cv_, 0, -999, 'stayodds.com', 60)  # measure only
+    # footer: official store badges (link pill and a line of text until the badge files are there)
     cv_2 = cv_
-    pill(cv_2, px + (pw - w_) // 2, py + ph - 240, 'stayodds.com', 60)
-    text(ImageDraw.Draw(cv_2), (px + pw // 2, py + ph - 52), 'Free on iPhone and Android', font('Inter-SemiBold.otf', 40), (110, 98, 88), 'mb')
+    badge_row(cv_2, px + pw // 2, py + ph - 230, 130)
     cv_2.save(f'{OUT}/{name}.png')
     return cv_2
 
@@ -205,7 +240,7 @@ def lower_third():
     ax = lx + lw - 175
     cv_.alpha_composite(card(130, 130, 65, ORANGE), (ax, ly + 60))
     f = font('InterDisplay-Bold.otf', 76)
-    text(ImageDraw.Draw(cv_), (ax + 65, ly + 125), '\u2197', ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf', 70), (255, 255, 255), 'mm')
+    text(ImageDraw.Draw(cv_), (ax + 65, ly + 125), '\u2197', ImageFont.truetype(F + 'DejaVuSans-Bold.ttf' if os.path.exists(F + 'DejaVuSans-Bold.ttf') else '/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf', 70), (255, 255, 255), 'mm')
     cv_.save(f'{OUT}/stayodds-yt-lower-third-link.png')
     return cv_
 
@@ -219,22 +254,22 @@ def end_screen():
     d = ImageDraw.Draw(bg)
     # right side: two phones + QR
     p1 = phone(f'{REPO}/assets/app-page/framed-146/full/hotel-page.jpg', True)
-    p2 = phone(f'{REPO}/assets/app-page/android-149/full/pixel10-flights.jpg')
+    p2 = phone(pixel_0900(f'{REPO}/assets/app-page/android-149/full/pixel10-flights.jpg'))
     th = 1500
     p1 = p1.resize((int(p1.width * th / p1.height), th), Image.LANCZOS)
     p2 = p2.resize((int(p2.width * th / p2.height), th), Image.LANCZOS)
     for p, x, y in [(p2, 3090, 330), (p1, 2530, 470)]:
         drop_shadow(bg, p, x, y, 40, 85, 14, 40)
         bg.alpha_composite(p, (x, y))
-    # left of the phones: name, two lines, QR
-    wordmark(bg, 2010, 250, 150)
+    # left of the phones: name, two lines, QR (starts at 1950 so 'Every hotel,' clears the front phone)
+    wordmark(bg, 1950, 250, 150)
     d = ImageDraw.Draw(bg)
-    text(d, (2010, 560), 'Every hotel,', font('InterDisplay-Bold.otf', 96), INK)
-    text(d, (2010, 676), 'scored.', font('InterDisplay-Bold.otf', 96), ORANGE)
-    text(d, (2010, 836), 'Your flight,', font('InterDisplay-Bold.otf', 96), INK)
-    text(d, (2010, 952), 'tracked.', font('InterDisplay-Bold.otf', 96), ORANGE)
+    text(d, (1950, 560), 'Every hotel,', font('InterDisplay-Bold.otf', 96), INK)
+    text(d, (1950, 676), 'scored.', font('InterDisplay-Bold.otf', 96), ORANGE)
+    text(d, (1950, 836), 'Your flight,', font('InterDisplay-Bold.otf', 96), INK)
+    text(d, (1950, 952), 'tracked.', font('InterDisplay-Bold.otf', 96), ORANGE)
     q = qr_image(440)
-    qx, qy = 2030, 1290
+    qx, qy = 1970, 1290
     shadow(bg, (qx - 20, qy - 20, q.width + 40, q.height + 130), 40, blur=40, opacity=70, dy=14)
     bg.alpha_composite(card(q.width + 40, q.height + 130, 40, (255, 255, 255)), (qx - 20, qy - 20))
     bg.alpha_composite(q, (qx, qy))

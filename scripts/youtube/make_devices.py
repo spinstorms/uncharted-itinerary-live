@@ -3,7 +3,6 @@ Store badges: put the official files in badges/app-store.(svg|png) and badges/go
 import sys, os, glob
 src = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'make.py')).read().split("\na = side_panel(")[0]
 exec(src)
-BADGES = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'badges')
 A = f'{REPO}/assets/app-page'
 
 
@@ -24,22 +23,6 @@ def watch(path, keyed):
 def fit(p, w=None, h=None):
     s = min((w or 1e9) / p.width, (h or 1e9) / p.height)
     return p.resize((int(p.width * s), int(p.height * s)), Image.LANCZOS)
-
-
-def badge_row(canvas, cx, y, height):
-    """Official badges when the files are there; otherwise the link pill and a line of text. Returns True with badges."""
-    files = [next(iter(sorted(glob.glob(f'{BADGES}/{n}.png'))), None) for n in ('app-store', 'google-play')]
-    if all(files):
-        bs = [fit(Image.open(f).convert('RGBA'), h=height) for f in files]
-        gap = 36; tw = sum(b.width for b in bs) + gap
-        x = cx - tw // 2
-        for b in bs:
-            canvas.alpha_composite(b, (x, y)); x += b.width + gap
-        return True
-    w_, h_ = pill(canvas, 0, -999, 'stayodds.com', 60)
-    pill(canvas, cx - w_ // 2, y - 20, 'stayodds.com', 60)
-    text(ImageDraw.Draw(canvas), (cx, y + 170), 'Free on iPhone and Android', font('Inter-SemiBold.otf', 40), (110, 98, 88), 'mb')
-    return False
 
 
 def panel(name, title, sub, devices, dev_h, pw=1060):
@@ -78,7 +61,7 @@ def wear_like(aw_img):
     return wear_src.resize((int(wear_src.width * s_), int(wear_src.height * s_)), Image.LANCZOS)
 wear = wear_like(aw)
 fold = fit(phone(f'{A}/android-149/full/fold-open-hotel.jpg'), w=900)
-pixel = fit(phone(f'{A}/android-149/full/pixel10-hotel.jpg'), h=1150)
+pixel = fit(phone(pixel_0900(f'{A}/android-149/full/pixel10-hotel.jpg')), h=1150)
 
 out = [
     panel('stayodds-yt-side-panel-duo', 'Two screens, one hotel', 'StayOdds on iPhone Duo', [(duo, 0, 0)], duo.height),
