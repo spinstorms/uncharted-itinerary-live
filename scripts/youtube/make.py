@@ -50,10 +50,10 @@ def drop_shadow(canvas, p, x, y, blur, opacity, dx=10, dy=30):
     canvas.alpha_composite(layer, (x - pad + dx, y - pad + dy))
 
 
-def phone(path, fix_clock=False):
+def phone(path, fix_clock=False, region=None):
     """A framed screenshot (Apple or Google frame on sand) with the sand and its baked shadow made transparent."""
     im = cv2.imread(path)
-    if fix_clock: im = clock_0900(im)
+    if fix_clock: im = clock_0900(im, region)
     h, w = im.shape[:2]
     mask = np.zeros((h + 2, w + 2), np.uint8)
     flags = 4 | cv2.FLOODFILL_MASK_ONLY | (255 << 8)
@@ -68,10 +68,11 @@ def phone(path, fix_clock=False):
     return p.crop(p.getbbox())
 
 
-def clock_0900(im):
+def clock_0900(im, region=None):
     """Oliver's rule: screenshots show 09:00. Redraw the iPhone status-bar clock."""
     h, w = im.shape[:2]
-    x0, x1, y0, y1 = int(w * 0.207), int(w * 0.343), int(h * 0.071), int(h * 0.103)  # the clock, inside the screen
+    fx0, fx1, fy0, fy1 = region or (0.207, 0.343, 0.071, 0.103)  # the clock, inside the screen
+    x0, x1, y0, y1 = int(w * fx0), int(w * fx1), int(h * fy0), int(h * fy1)
     reg = im[y0:y1, x0:x1]
     g = cv2.cvtColor(reg, cv2.COLOR_BGR2GRAY)
     bgv = int(np.median(g))
