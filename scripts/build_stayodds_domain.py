@@ -423,6 +423,7 @@ def write_apple_app_site_association(out_dir: Path) -> None:
                     "components": [
                         {"/": "/stayodds/?*", "comment": "hotel pages: the app opens the hotel"},
                         {"/": "/hotel/?*", "comment": "older share links from the app"},
+                        {"/": "/link", "comment": "Sync my devices QR code: the app links the two devices"},
                     ],
                 }
             ]
@@ -567,6 +568,14 @@ def main() -> None:
     if join_src.is_file():
         (DIST / "join").mkdir(parents=True, exist_ok=True)
         (DIST / "join" / "index.html").write_text(with_i18n(join_src.read_text(encoding="utf-8")), encoding="utf-8")
+
+    # Device-link page (stayodds.com/link?c=..&k=..): the Sync my devices QR code. iPhones open the app straight from
+    # it (universal link); Android cameras open this page, whose button opens the app (Oliver 18 Dec: the old
+    # stayodds:// QR did nothing when scanned on Android)
+    link_src = SRC_TEMPLATES / "link" / "index.html"
+    if link_src.is_file():
+        (DIST / "link").mkdir(parents=True, exist_ok=True)
+        (DIST / "link" / "index.html").write_text(with_i18n(link_src.read_text(encoding="utf-8")), encoding="utf-8")
 
     # User guide (stayodds.com/guide/): opened from Home › Guide in both apps
     guide_src = SRC_TEMPLATES / "guide" / "index.html"

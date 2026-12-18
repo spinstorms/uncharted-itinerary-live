@@ -381,12 +381,13 @@ Deno.serve(async (req: Request) => {
     const flown = isFinite(span) ? (now - departUtc) / span : NaN;
     const inM = !inE && isFinite(flown) && flown >= 0.4 && flown <= 0.6;
     if (!inE && !inM && toGo <= -90 * MIN) return json({ status: "estimate", reason: "departed" });
-    if (!inE && !inM && toGo <= 0 && toGo > -15 * MIN) return json({ status: "estimate", reason: "taxiing" });
+    // H: from the timetable departure until 15 min after it, still at the gate or taxiing. It used to answer
+    // nothing here, so a delay announced after the last pre-departure look never showed (Oliver 18 Dec, BA612).
     // Gate looks moved earlier (Oliver 13 Dec, at Keflavik with no gate 90 min out): B 2 h-90 min, C 90-45 min (the gate),
     // G last 45 min: a second gate look, only when the C answer had no gate yet.
-    const window = inE ? "E" : inM ? "M" : toGo > 2 * HOUR ? "A" : toGo > 90 * MIN ? "B" : toGo > 45 * MIN ? "C" : toGo > 0 ? "G" : "D";
+    const window = inE ? "E" : inM ? "M" : toGo > 2 * HOUR ? "A" : toGo > 90 * MIN ? "B" : toGo > 45 * MIN ? "C" : toGo > 0 ? "G" : toGo > -15 * MIN ? "H" : "D";
     const windowStart = {
-      A: departUtc - 8 * HOUR, B: departUtc - 2 * HOUR, C: departUtc - 90 * MIN, G: departUtc - 45 * MIN, D: departUtc + 15 * MIN,
+      A: departUtc - 8 * HOUR, B: departUtc - 2 * HOUR, C: departUtc - 90 * MIN, G: departUtc - 45 * MIN, H: departUtc, D: departUtc + 15 * MIN,
       M: departUtc + 0.4 * (isFinite(span) ? span : 0), E: (isFinite(arriveUtc) ? arriveUtc : departUtc) - 10 * MIN,
     }[window];
 
@@ -403,13 +404,15 @@ Deno.serve(async (req: Request) => {
     const gateKnown = !!cached?.payload?.depart?.gate;
     // G with no gate yet: look again every 15 min until departure (Oliver 18 Dec, BA612: boarded with "Gate TBC"
     // because G looked once at 44 min out, before Heathrow had published it, and never again)
-    const gRetry = window === "G" && !gateKnown && cached && now - Date.parse(cached.fetched_at) >= 15 * MIN;
+    const gRetry = (window === "G" && !gateKnown && cached && now - Date.parse(cached.fetched_at) >= 15 * MIN)
+      // at or past the timetable departure with no take-off yet (a delay): look again every 15 min until it leaves
+      || ((window === "H" || window === "D") && cached && !cached.payload?.depart?.actual && now - Date.parse(cached.fetched_at) >= 15 * MIN);
     if (cached && !gRetry && (Date.parse(cached.fetched_at) >= windowStart || (window === "G" && gateKnown))) {
       return cached.payload
         ? json({ status: "live", fetchedAt: cached.fetched_at, ...cached.payload })
         : json({ status: "estimate", reason: "not_found" });
     }
-    if (cached && cached.lookups >= 10) {
+    if (cached && cached.lookups >= 12) {
       return cached.payload ? json({ status: "live", fetchedAt: cached.fetched_at, ...cached.payload }) : json({ status: "estimate", reason: "not_found" });
     }
 
@@ -432,7 +435,7 @@ Deno.serve(async (req: Request) => {
     const payload = match ? normalise(match) : null;
     // C/G with no gate from Aviationstack: ask AeroDataBox for the departure gate too (its free feed often has the
     // airport's gate first). One call, 2 units; only fills gaps, never overwrites a gate or times.
-    if ((window === "C" || window === "G") && (!payload || !payload.depart?.gate)) {
+    if ((window === "C" || window === "G" || window === "H" || window === "D") && (!payload || !payload.depart?.gate || !payload.depart?.actual)) {
       try {
         const r = await adbGet(`/flights/number/${flight}/${date}?dateLocalRole=Departure&withAircraftImage=false&withLocation=false`, sbUrl, sbKey);
         const rowsA: any[] = r.ok && Array.isArray(r.body) ? r.body : [];
@@ -442,6 +445,18 @@ Deno.serve(async (req: Request) => {
         if (payload && (gate || term)) {
           payload.depart = { ...(payload.depart ?? {}), gate: payload.depart?.gate ?? gate, terminal: payload.depart?.terminal ?? term };
           if (x?.arrival?.gate && payload.arrive && !payload.arrive.gate) payload.arrive.gate = x.arrival.gate;
+        // a new departure time from AeroDataBox when Aviationstack still says on time
+        const sch = Date.parse(x?.departure?.scheduledTime?.utc ?? "");
+        const rev = Date.parse(x?.departure?.revisedTime?.utc ?? x?.departure?.runwayTime?.utc ?? "");
+        if (payload && isFinite(sch) && isFinite(rev) && !payload.depart?.actual) {
+          const late = Math.round((rev - sch) / MIN);
+          if (late >= 5 && !(Number(payload.depart?.delay) >= late)) {
+            const loc = adbLocal({ scheduledTime: { local: x?.departure?.revisedTime?.local } });
+            payload.depart = { ...(payload.depart ?? {}), delay: late, ...(loc ? { estimated: loc.slice(0, 16).replace(" ", "T") } : {}) };
+            const aRev = x?.arrival?.revisedTime?.local;
+            if (payload.arrive && typeof aRev === "string" && aRev.length >= 16) payload.arrive = { ...payload.arrive, estimated: aRev.slice(0, 16).replace(" ", "T"), delay: payload.arrive.delay ?? late };
+          }
+        }
         }
       } catch { /* the Aviationstack answer stands */ }
     }
