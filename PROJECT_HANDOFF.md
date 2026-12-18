@@ -4,6 +4,12 @@
 
 A summary for the next agent. Read this first; only open the files it points to.
 
+> ## 18 Dec 2026 (Claude Code Mac "airport transfer web"): airport to hotel on the stayodds.com trip planner (same as app 5aacaac8)
+> 1. `/trips/` (assets/stayodds-trips.js v9, scripts/build_trips.py): for every **flight** leg, "{hotel} to the airport" (above the leg) and "Airport to {hotel}" (below) buttons, plus a solid orange map line from each airport to its hotel (clickable, with a wide invisible hit line and a navy airport dot).
+> 2. Each opens a chooser: Public transport, Drive or taxi, and Walk when under 3 km; each is a Google Maps directions link (origin airport, or the hotel for the way out) in a new tab, `target="_blank" rel="noopener"`.
+> 3. Airports: the leg's new "Departure airport" / "Arrival airport" code fields (saved as fromCode/toCode, which the "Open in the app" link already carries), else the nearest airport to the hotel within 220 km from `assets/stayodds-airports.json` (the app's lib/airports.ts list, 173 airports, same main-airport-first rule). Saving a leg now keeps date/departTime/arriveTime sent by the app.
+> 4. Strings in all 11 languages in data/i18n-manual/templates.json (wording from the app's i18n-dict).
+
 > ## 18 Dec 2026 (Claude Code Mac "android site shots"): Android screenshots and an Android audit on /app/, guide and press kit
 > 1. **Captures:** StayOdds 1.4.9 (universal APK from ~/stayodds-builds/stayodds-1.4.9.aab via bundletool, debug key, latest OTA applied in-app) on a new **Pixel_10_Site** AVD (pixel_10, android-36.1) and on **Pixel_10_Pro_Fold** (its old 1.3.7 install had another signature, so it was uninstalled and 1.4.9 put on). Demo-mode status bar 09:00, app locale en-GB, location Windsor. Fold flight board: `adb emu posture 2` + hinge 100 + rotate (the emulator can't light the outer screen, so tent mode's rear-display switch fails; the board is shown half open on the inner screen). Older 17 Dec Fold captures (promo-artwork/real-dec17-android) used for Fold home/trip/compare/map/folded.
 > 2. **Frames:** Android Studio device-art-resources pixel_10 and pixel_10_pro_fold (default + closed), layout offsets, back.webp under, mask.webp over. Script: stayscore-app `promo-artwork/make_site_android_149.py` (framed PNGs in `promo-artwork/site-android-149/`, raw captures in its `captures/`). Web copies: `assets/app-page/android-149/` (600 or 1200 wide webp, `full/` JPGs, `guide-*.webp` tiles).

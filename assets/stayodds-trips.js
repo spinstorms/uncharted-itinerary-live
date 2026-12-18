@@ -301,6 +301,93 @@ function soCountryFilter(query, hotels) {
     return Math.round(2 * 6371 * Math.asin(Math.min(1, Math.sqrt(x))));
   }
 
+  /* Airport to hotel (same as the app, stayscore-app 5aacaac8, lib/directions.ts chooseTransfer): for a flight leg,
+     a button and an orange map line between each airport and its hotel, offering public transport, drive or taxi,
+     and walking when it is under 3 km. Each opens Google Maps directions from the airport (reversed for the way back). */
+  var AIRPORTS = null; // IATA code -> [lat, lng, name], the app's list (lib/airports.ts)
+  // smaller second airports of a city count as this much further away, so the main airport comes first (as the app)
+  var SECONDARY_KM = { DMK: 60, LGW: 40, STN: 50, LTN: 50, LCY: 30, ORY: 35, LIN: 40 };
+  function exactKm(aLat, aLng, bLat, bLng) {
+    var r = Math.PI / 180;
+    var h = Math.pow(Math.sin(((bLat - aLat) * r) / 2), 2) + Math.cos(aLat * r) * Math.cos(bLat * r) * Math.pow(Math.sin(((bLng - aLng) * r) / 2), 2);
+    return 12742 * Math.asin(Math.min(1, Math.sqrt(h)));
+  }
+  function airportByCode(code) {
+    if (!AIRPORTS || !code) return null;
+    var c = String(code).trim().toUpperCase(), a = AIRPORTS[c];
+    return a ? { code: c, lat: a[0], lng: a[1], name: a[2] } : null;
+  }
+  function nearestAirport(lat, lng, maxKm) {
+    if (!AIRPORTS || typeof lat !== 'number' || typeof lng !== 'number') return null;
+    var best = null, bestRank = Infinity;
+    Object.keys(AIRPORTS).forEach(function (c) {
+      var a = AIRPORTS[c], d = exactKm(lat, lng, a[0], a[1]);
+      if (d >= (maxKm || 220)) return;
+      var rank = d + (SECONDARY_KM[c] || 0);
+      if (rank < bestRank) { bestRank = rank; best = { code: c, lat: a[0], lng: a[1], name: a[2] }; }
+    });
+    return best;
+  }
+  function hasGeo(h) { return h && typeof h.lat === 'number' && typeof h.lng === 'number' && isFinite(h.lat) && isFinite(h.lng); }
+  /* The airport transfers of a trip: for each flight between two stops, hotel to the departure airport and the arrival
+     airport to the next hotel. Airports come from the leg's codes, else the nearest listed airport to the hotel. */
+  function tripTransfers(trip, schedule) {
+    var out = [];
+    if (!AIRPORTS || !trip || !trip.legsByPair) return out;
+    schedule.forEach(function (s, idx) {
+      var nx = schedule[idx + 1];
+      if (!nx) return;
+      var key = pairKey(s.hotel.id, nx.hotel.id), leg = trip.legsByPair[key];
+      if (!leg || leg.mode !== 'flight') return;
+      var dep = airportByCode(leg.fromCode) || (hasGeo(s.hotel) ? nearestAirport(s.hotel.lat, s.hotel.lng) : null);
+      var arr = airportByCode(leg.toCode) || (hasGeo(nx.hotel) ? nearestAirport(nx.hotel.lat, nx.hotel.lng) : null);
+      if (dep && arr && dep.code === arr.code) return; // a flight that starts and ends at one airport tells us nothing
+      if (dep && hasGeo(s.hotel)) out.push({ key: key, dir: 'out', airport: dep, hotel: s.hotel, label: s.hotel.name + ' to the airport' });
+      if (arr && hasGeo(nx.hotel)) out.push({ key: key, dir: 'in', airport: arr, hotel: nx.hotel, label: 'Airport to ' + nx.hotel.name });
+    });
+    return out;
+  }
+  function chooseTransfer(tr) {
+    var ap = { lat: tr.airport.lat, lng: tr.airport.lng }, ho = { lat: tr.hotel.lat, lng: tr.hotel.lng };
+    var from = tr.dir === 'in' ? ap : ho, to = tr.dir === 'in' ? ho : ap;
+    var km = exactKm(from.lat, from.lng, to.lat, to.lng);
+    var dist = km < 10 ? km.toFixed(1) : String(Math.round(km));
+    var url = function (mode) {
+      return 'https://www.google.com/maps/dir/?api=1&origin=' + from.lat + ',' + from.lng + '&destination=' + to.lat + ',' + to.lng + '&travelmode=' + mode;
+    };
+    var btn = 'display:block;border-radius:999px;padding:12px 16px;text-decoration:none;font-weight:800;margin-top:8px;';
+    var opts = [['transit', 'Public transport'], ['driving', 'Drive or taxi']];
+    if (km <= 3) opts.push(['walking', 'Walk']);
+    var old = document.getElementById('tbTransferModal'); if (old) old.remove();
+    var m = document.createElement('div');
+    m.id = 'tbTransferModal';
+    m.setAttribute('role', 'dialog');
+    m.setAttribute('aria-modal', 'true');
+    m.style.cssText = 'position:fixed;inset:0;z-index:9999;background:rgba(20,18,16,.6);display:flex;align-items:center;justify-content:center;padding:20px';
+    m.innerHTML =
+      '<div style="background:#FFFDF9;color:#1B1A17;border-radius:22px;max-width:380px;width:100%;padding:24px;text-align:center;box-shadow:0 20px 60px rgba(0,0,0,.3);font-family:inherit">' +
+        '<h3 style="margin:0 0 4px;font-size:20px;line-height:1.25">' + esc(tr.label) + '</h3>' +
+        '<div style="font-size:13px;font-weight:700;color:#E8501A;margin-bottom:8px">' + esc(tr.airport.name + ' (' + tr.airport.code + ')') + '</div>' +
+        '<p style="margin:0 0 8px;color:#4A443C;font-size:14px;line-height:1.45">' + esc(dist + ' km. Pick how you want to get there; Google Maps shows the times.') + '</p>' +
+        opts.map(function (o, i) {
+          return '<a href="' + esc(url(o[0])) + '" target="_blank" rel="noopener" data-transfer-go="1" style="' + btn +
+            (i === 0 ? 'background:#E8501A;color:#fff' : 'background:#fff;color:#C2410C;border:1px solid #E8501A') + '">' + esc(o[1]) + '</a>';
+        }).join('') +
+        '<button type="button" id="tbTransferClose" style="margin-top:12px;background:none;border:0;color:#6B6257;font-weight:700;cursor:pointer">Cancel</button>' +
+      '</div>';
+    document.body.appendChild(m);
+    var close = function () { m.remove(); };
+    m.addEventListener('click', function (e) { if (e.target === m) close(); });
+    document.getElementById('tbTransferClose').addEventListener('click', close);
+    m.querySelectorAll('[data-transfer-go]').forEach(function (a) { a.addEventListener('click', function () { setTimeout(close, 0); }); });
+  }
+  function loadAirports() {
+    fetch('/assets/stayodds-airports.json?v=1')
+      .then(function (r) { return r.json(); })
+      .then(function (d) { AIRPORTS = d || {}; if (allHotels.length) render(true); })
+      .catch(function () {});
+  }
+
   function defaultStartDate(month) {
     var now = new Date();
     var m = month && month >= 1 && month <= 12 ? month : ((now.getMonth() + 1) % 12) + 1;
@@ -909,13 +996,36 @@ function soCountryFilter(query, hotels) {
     if (coords.length >= 2) {
       window.L.polyline(coords, { color: '#E8501A', weight: 3.5, dashArray: '8 8', opacity: 0.9 }).addTo(mapLayerGroup);
     }
-    if (coords.length === 1) {
-      map.setView(coords[0], 11);
+    // airport to hotel: a solid orange line you can click for public transport, taxi or walking directions
+    var boundsPts = coords.slice();
+    tripTransfers(activeTrip(), schedule).forEach(function (tr) {
+      var ll = [[tr.airport.lat, tr.airport.lng], [tr.hotel.lat, tr.hotel.lng]];
+      var open = function () { chooseTransfer(tr); };
+      window.L.polyline(ll, { color: '#E8501A', weight: 4, opacity: 1 }).bindTooltip(esc(tr.label), { sticky: true }).on('click', open).addTo(mapLayerGroup);
+      // a wider invisible line on top so it is easy to hit with a finger
+      window.L.polyline(ll, { color: '#E8501A', weight: 18, opacity: 0 }).bindTooltip(esc(tr.label), { sticky: true }).on('click', open).addTo(mapLayerGroup);
+      window.L.circleMarker(ll[0], { radius: 6, color: '#FFFFFF', weight: 2, fillColor: '#0B3B5C', fillOpacity: 1 })
+        .bindTooltip(esc(tr.airport.name + ' (' + tr.airport.code + ')'))
+        .addTo(mapLayerGroup);
+      boundsPts.push(ll[0]);
+    });
+    if (boundsPts.length === 1) {
+      map.setView(boundsPts[0], 11);
     } else {
-      map.fitBounds(window.L.latLngBounds(coords).pad(0.28));
+      map.fitBounds(window.L.latLngBounds(boundsPts).pad(0.28));
     }
     setTimeout(function () { if (map) map.invalidateSize(); }, 120);
     setTimeout(function () { if (map) map.invalidateSize(); }, 450);
+  }
+
+  function transferBtns(transfers, key, dir) {
+    if (!key) return '';
+    var html = '';
+    transfers.forEach(function (tr, i) {
+      if (tr.key !== key || tr.dir !== dir) return;
+      html += '<button type="button" class="tb-transfer" data-transfer="' + i + '"><span aria-hidden="true">🚌</span> ' + esc(tr.label) + '</button>';
+    });
+    return html ? '<div class="tb-transfers">' + html + '</div>' : '';
   }
 
   function render(skipAutoFetch) {
@@ -979,6 +1089,7 @@ function soCountryFilter(query, hotels) {
       }).join('') +
       '</select></label>';
 
+    var transfers = tripTransfers(trip, schedule);
     var timelineHtml = !schedule.length
       ? '<div class="tb-empty-stops"><strong>No hotels added yet</strong><p>Click "+ Add Hotels" above to add stays to your route.</p></div>'
       : schedule.map(function (s, idx) {
@@ -993,16 +1104,18 @@ function soCountryFilter(query, hotels) {
           if (nx) {
             legHtml =
               '<div class="tb-conn"><div class="tb-conn-line"></div>' +
+              transferBtns(transfers, leg ? pairKey(h.id, nx.hotel.id) : null, 'out') +
               '<button type="button" class="tb-leg' + (leg ? ' has-leg' : '') + '" data-edit-leg="' + esc(h.id) + '|' + esc(nx.hotel.id) + '">' +
                 '<span class="tb-leg-body">' +
                   (leg && mo
                     ? (leg.mode === 'flight' ? airlineLogoHtml(leg.carrier) : '') + '<strong>' + esc(mo.label) + ' · ' + esc(h.location) + ' → ' + esc(nx.hotel.location) + '</strong>' +
-                      '<small>' + esc([dist != null ? dist.toLocaleString() + ' km' : '', leg.duration, leg.carrier, leg.cost ? fmtMoney(leg.cost) : ''].filter(Boolean).join(' · ') || 'Click to edit details') + '</small>'
+                      '<small>' + esc([leg.fromCode && leg.toCode ? leg.fromCode + ' → ' + leg.toCode : '', dist != null ? dist.toLocaleString() + ' km' : '', leg.duration, leg.carrier, leg.cost ? fmtMoney(leg.cost) : ''].filter(Boolean).join(' · ') || 'Click to edit details') + '</small>'
                     : '<strong class="tb-leg-add">+ Add transport · ' + esc(h.location) + ' → ' + esc(nx.hotel.location) + '</strong>' +
                       '<small>' + (dist != null ? '~' + dist.toLocaleString() + ' km · ' : '') + 'Flight, seaplane, boat, train or private car</small>') +
                 '</span>' +
                 '<span class="tb-leg-arr">›</span>' +
               '</button>' +
+              transferBtns(transfers, leg ? pairKey(h.id, nx.hotel.id) : null, 'in') +
               '<div class="tb-conn-line"></div></div>';
           }
           var priceBlock = s.isLive && s.liveRate
@@ -1172,15 +1285,37 @@ function soCountryFilter(query, hotels) {
       costInp.placeholder = 'Cost (' + activeCurrency + ')';
     }
     document.getElementById('tbLegNotes').value = editingLeg.notes || '';
+    var apRow = document.getElementById('tbLegAirports');
+    if (apRow) {
+      apRow.style.display = editingLeg.mode === 'flight' ? 'flex' : 'none';
+      document.getElementById('tbLegFromCode').value = editingLeg.fromCode || '';
+      document.getElementById('tbLegToCode').value = editingLeg.toCode || '';
+    }
     document.querySelectorAll('#tbLegModes [data-leg-mode]').forEach(function (b) {
       b.addEventListener('click', function () {
         editingLeg.mode = b.getAttribute('data-leg-mode');
+        ['carrier', 'duration', 'cost', 'notes'].forEach(function (f) {
+          var el = document.getElementById('tbLeg' + f.charAt(0).toUpperCase() + f.slice(1));
+          if (el) editingLeg[f] = el.value;
+        });
+        var fc = document.getElementById('tbLegFromCode'), tc = document.getElementById('tbLegToCode');
+        if (fc) editingLeg.fromCode = fc.value;
+        if (tc) editingLeg.toCode = tc.value;
         renderLegModal();
       });
     });
   }
 
   function bindEvents(trip, schedule) {
+    if (trip) {
+      var trs = tripTransfers(trip, schedule);
+      document.querySelectorAll('[data-transfer]').forEach(function (b) {
+        b.addEventListener('click', function () {
+          var tr = trs[Number(b.getAttribute('data-transfer'))];
+          if (tr) chooseTransfer(tr);
+        });
+      });
+    }
     document.querySelectorAll('[data-select-trip]').forEach(function (b) {
       b.addEventListener('click', function () {
         store.activeId = b.getAttribute('data-select-trip');
@@ -1386,6 +1521,9 @@ function soCountryFilter(query, hotels) {
           duration: cur.duration || '',
           cost: cur.cost ? String(fromUsd(cur.cost)) : '',
           notes: cur.notes || '',
+          fromCode: cur.fromCode || '',
+          toCode: cur.toCode || '',
+          prev: cur,
         };
         renderLegModal();
       });
@@ -1407,13 +1545,25 @@ function soCountryFilter(query, hotels) {
         if (!trip || !editingLeg) return;
         trip.legsByPair = trip.legsByPair || {};
         var cost = Number(String(document.getElementById('tbLegCost').value || '').replace(/[^0-9.]/g, ''));
-        trip.legsByPair[pairKey(editingLeg.from.id, editingLeg.to.id)] = {
-          mode: editingLeg.mode,
-          carrier: document.getElementById('tbLegCarrier').value.trim(),
-          duration: document.getElementById('tbLegDuration').value.trim(),
-          cost: isFinite(cost) && cost > 0 ? toUsd(cost) : 0,
-          notes: document.getElementById('tbLegNotes').value.trim(),
+        var code = function (id) {
+          var el = document.getElementById(id), v = el ? el.value.trim().toUpperCase() : '';
+          return /^[A-Z]{3}$/.test(v) ? v : '';
         };
+        var saved = {};
+        // keep what the app sent with the leg (dates, times) that this form doesn't show
+        var prev = editingLeg.prev || {};
+        ['date', 'departTime', 'arriveTime'].forEach(function (f) { if (prev[f]) saved[f] = prev[f]; });
+        saved.mode = editingLeg.mode;
+        saved.carrier = document.getElementById('tbLegCarrier').value.trim();
+        saved.duration = document.getElementById('tbLegDuration').value.trim();
+        saved.cost = isFinite(cost) && cost > 0 ? toUsd(cost) : 0;
+        saved.notes = document.getElementById('tbLegNotes').value.trim();
+        if (editingLeg.mode === 'flight') {
+          var fcode = code('tbLegFromCode'), tcode = code('tbLegToCode');
+          if (fcode) saved.fromCode = fcode;
+          if (tcode) saved.toCode = tcode;
+        }
+        trip.legsByPair[pairKey(editingLeg.from.id, editingLeg.to.id)] = saved;
         editingLeg = null;
         saveStore();
         renderLegModal();
@@ -1462,6 +1612,7 @@ function soCountryFilter(query, hotels) {
   window.soAddDemoTrip = function () { addDemoTrip(); store.activeId = DEMO_ID; saveStore(); render(); };
 
   loadFxRates();
+  loadAirports();
   fetch('/data/stayodds-index.json')
     .then(function (r) { return r.json(); })
     .then(function (d) {

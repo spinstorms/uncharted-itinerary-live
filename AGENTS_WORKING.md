@@ -14,7 +14,6 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 6. Lines older than 12 hours with no commit from that session can be treated as finished.
 
 ## Now
-- 2026-12-18 13:30 · Claude Code (Mac) "airport transfer web": airport to hotel transfer on stayodds.com/trips (orange clickable map line, leg buttons, Google Maps transit/drive/walk). Files: assets/stayodds-trips.js, assets/stayodds-airports.json (new), scripts/build_trips.py, data/i18n-manual/templates.json.
 
 
 
@@ -37,6 +36,7 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 
 ## Done
+- 2026-12-18 · Claude Code (Mac) "airport transfer web": DONE. stayodds.com/trips: flight legs get "{hotel} to the airport" / "Airport to {hotel}" buttons and solid orange clickable map lines; each offers public transport, drive or taxi (and walk under 3 km) via Google Maps in a new tab. Airports from the leg (new departure/arrival code fields) or the nearest one in assets/stayodds-airports.json (the app's list). 11 languages in data/i18n-manual/templates.json. Claim released.
 - 2026-12-18 01:00 · Claude Code (Mac) "android site shots": DONE. Pixel 10 and Pixel 10 Pro Fold screenshots (Google frames, assets/app-page/android-149) on /app/, guide (Android view) and press kit, plus Android/Wallet/widget/foldable wording fixes. Details in PROJECT_HANDOFF.md. Claim released.
 - 2026-12-17 23:20 · Claude Code (Mac) "app translations": DONE. ~500 untranslated app strings added in all 11 languages, labels/alerts now through t(), scripts/check-i18n.js; stayscore-app 95fca98 + OTA 3e45332. Claim released.
 - 2026-12-17 23:50 · Claude Code (Mac) "wear os": DONE. Wear OS companion app (targets/wear) built and tested on the emulator; Android 1.4.9 on Play internal, watch bundle in Play's library. Details in stayscore-app CLAUDE_HANDOVER.md.

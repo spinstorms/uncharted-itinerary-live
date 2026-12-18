@@ -84,6 +84,9 @@ TRIPS_CSS = """
 .tb-leg-body strong.tb-leg-add{color:#C2410C}
 .tb-leg-body small{display:block;font-size:12px;color:#6B6257;margin-top:2px}
 .tb-leg-arr{font-size:18px;color:#6B6257}
+.tb-transfers{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin:8px 0}
+.tb-transfer{display:inline-flex;align-items:center;gap:6px;padding:7px 12px;border-radius:999px;border:0;background:#FFEFE4;color:#C2410C;font-weight:700;font-size:13px;cursor:pointer;font-family:inherit}
+.tb-transfer:hover{background:#FFE1CC}
 .tb-airline{display:inline-flex;align-items:center;background:#FFFFFF;border:1px solid #E8DDD0;border-radius:999px;padding:3px 9px;margin-bottom:4px}
 .tb-airline img{height:16px;max-width:110px;object-fit:contain;display:block}
 .tb-empty,.tb-empty-stops{background:#FFEFE4;border:1px solid #F2D7C3;border-radius:24px;padding:30px 22px;text-align:center}
@@ -160,7 +163,7 @@ def write_trips(dist: Path, shell_html: str) -> list[str]:
     )
     foot_part = foot_part.replace(
         "</body>",
-        leaflet_tag + '  <script src="/assets/stayodds-trips.js?v=8" defer></script>\n</body>',
+        leaflet_tag + '  <script src="/assets/stayodds-trips.js?v=9" defer></script>\n</body>',
         1,
     )
 
@@ -216,6 +219,10 @@ def write_trips(dist: Path, shell_html: str) -> list[str]:
       <div style="display:flex;gap:10px">
         <input type="text" id="tbLegDuration" class="tb-inp" placeholder="Duration (e.g. 1h 05m)" />
         <input type="number" id="tbLegCost" class="tb-inp" style="max-width:140px" placeholder="Cost ($)" />
+      </div>
+      <div id="tbLegAirports" style="display:flex;gap:10px">
+        <input type="text" id="tbLegFromCode" class="tb-inp" maxlength="3" autocapitalize="characters" placeholder="Departure airport (e.g. LHR)" />
+        <input type="text" id="tbLegToCode" class="tb-inp" maxlength="3" autocapitalize="characters" placeholder="Arrival airport (e.g. DPS)" />
       </div>
       <input type="text" id="tbLegNotes" class="tb-inp" placeholder="Notes (e.g. Private airport transfer included)" />
       <div style="display:flex;gap:8px">
