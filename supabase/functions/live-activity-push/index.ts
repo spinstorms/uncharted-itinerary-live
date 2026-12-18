@@ -111,6 +111,61 @@ async function refreshFromFlightData(row: Row): Promise<{ row: Row; alert?: { ti
   return { row: { ...row, state, depart_at, arrive_at }, alert };
 }
 
+// ---- N169 Android: the same flight updates over Google's push service (Firebase Cloud Messaging, free) ----
+// Secret FCM_SERVICE_ACCOUNT: the Firebase project's service-account JSON (Project settings › Service accounts ›
+// Generate new private key). Rows are "fcm:<token>". Data messages only: the phone's StayOddsFcmService updates its
+// live flight notification itself, and shows the alert when there is one.
+let fcmAuth: { token: string; at: number } | null = null;
+async function fcmAccessToken(): Promise<{ token: string; project: string } | null> {
+  const raw = Deno.env.get("FCM_SERVICE_ACCOUNT");
+  if (!raw) return null;
+  let sa: any;
+  try { sa = JSON.parse(raw); } catch { return null; }
+  if (fcmAuth && Date.now() - fcmAuth.at < 50 * MIN) return { token: fcmAuth.token, project: sa.project_id };
+  const enc = (o: unknown) => b64url(new TextEncoder().encode(JSON.stringify(o)));
+  const now = Math.floor(Date.now() / 1000);
+  const unsigned = `${enc({ alg: "RS256", typ: "JWT" })}.${enc({ iss: sa.client_email, scope: "https://www.googleapis.com/auth/firebase.messaging", aud: "https://oauth2.googleapis.com/token", iat: now, exp: now + 3600 })}`;
+  const pem = String(sa.private_key).replace(/-----[^-]+-----/g, "").replace(/\s+/g, "");
+  const der = Uint8Array.from(atob(pem), (c) => c.charCodeAt(0));
+  const key = await crypto.subtle.importKey("pkcs8", der, { name: "RSASSA-PKCS1-v1_5", hash: "SHA-256" }, false, ["sign"]);
+  const sig = await crypto.subtle.sign("RSASSA-PKCS1-v1_5", key, new TextEncoder().encode(unsigned));
+  const r = await fetch("https://oauth2.googleapis.com/token", {
+    method: "POST",
+    headers: { "Content-Type": "application/x-www-form-urlencoded" },
+    body: `grant_type=urn%3Aietf%3Aparams%3Aoauth%3Agrant-type%3Ajwt-bearer&assertion=${unsigned}.${b64url(sig)}`,
+  });
+  const j = r.ok ? await r.json() : null;
+  if (!j?.access_token) return null;
+  fcmAuth = { token: j.access_token, at: Date.now() };
+  return { token: j.access_token, project: sa.project_id };
+}
+async function pushAndroid(row: Row, alert?: { title: string; body: string }): Promise<number> {
+  const auth = await fcmAccessToken();
+  if (!auth) return 0;
+  const now = Date.now();
+  const arrive = row.arrive_at ? Date.parse(row.arrive_at) : Date.parse(row.target_at);
+  if (now - arrive > 20 * MIN) {
+    await db().from("live_activity_pushes").delete().eq("token", row.token);
+    return 0;
+  }
+  const st = (row.state ?? {}) as Record<string, any>;
+  const data: Record<string, string> = {};
+  if (row.depart_at) data.departAtMs = String(Date.parse(row.depart_at));
+  if (row.arrive_at) data.arriveAtMs = String(Date.parse(row.arrive_at));
+  for (const k of ["gate", "departNew", "arriveNew", "baggage", "arriveTerminal"]) if (typeof st[k] === "string" && st[k]) data[k] = st[k];
+  if (typeof st.delayMinutes === "number") data.delayMinutes = String(st.delayMinutes);
+  if (st.cancelled === true) data.cancelled = "1";
+  if (alert) { data.alertTitle = alert.title; data.alertBody = alert.body; }
+  const r = await fetch(`https://fcm.googleapis.com/v1/projects/${auth.project}/messages:send`, {
+    method: "POST",
+    headers: { authorization: `Bearer ${auth.token}`, "Content-Type": "application/json" },
+    // high priority only when something changed (Android limits high-priority messages that show nothing)
+    body: JSON.stringify({ message: { token: row.token.slice(4), data, android: { priority: alert ? "high" : "normal", ttl: "600s" } } }),
+  });
+  if (r.status === 404 || r.status === 400) await db().from("live_activity_pushes").delete().eq("token", row.token);
+  return r.status;
+}
+
 async function push(row: Row, jwt: string, alert?: { title: string; body: string }): Promise<number> {
   const now = Date.now();
   const depart = row.depart_at ? Date.parse(row.depart_at) : null;
@@ -257,6 +312,18 @@ Deno.serve(async (req) => {
     return json({ ok: true });
   }
 
+  if (body?.action === "register_android") {
+    const token = String(body.token ?? "");
+    if (!/^[\w:-]{20,400}$/.test(token)) return json({ error: "bad token" }, 400);
+    const target = Number(body.targetAt);
+    if (!Number.isFinite(target) || target > Date.now() + 48 * 60 * MIN) return json({ ok: false, reason: "too far ahead" });
+    const iso = (v: unknown) => (typeof v === "number" && Number.isFinite(v) ? new Date(v).toISOString() : null);
+    const state = typeof body.state === "object" && body.state ? body.state : {};
+    const { error } = await db().from("live_activity_pushes").upsert({ token: `fcm:${token}`, state, depart_at: iso(body.departAt), arrive_at: iso(body.arriveAt), target_at: new Date(target).toISOString() });
+    if (error) return json({ error: error.message }, 500);
+    return json({ ok: true });
+  }
+
   if (body?.action === "register_start") {
     const token = String(body.token ?? "");
     if (!/^[0-9a-f]{32,400}$/i.test(token)) return json({ error: "bad token" }, 400);
@@ -302,6 +369,10 @@ Deno.serve(async (req) => {
         continue;
       }
       const fresh = await refreshFromFlightData(row).catch(() => ({ row } as { row: Row; alert?: { title: string; body: string } }));
+      if (row.token.startsWith("fcm:")) {
+        if ((await pushAndroid(fresh.row, fresh.alert).catch(() => 0)) === 200) sent++;
+        continue;
+      }
       const s = await push(fresh.row, jwt, fresh.alert).catch(() => 0);
       if (s === 200) sent++;
     }
