@@ -59,7 +59,59 @@ type Row = {
   target_at: string;
 };
 
-async function push(row: Row, jwt: string): Promise<number> {
+// ---- Messaging Wi-Fi (Oliver 18 Dec, "like Flighty"): planes' free messaging Wi-Fi lets Apple's push service through,
+// which is how Live Activities are updated. So each tick refreshes the flight's data on the server (the same
+// flight-status lookups and caps the app uses) and pushes it: delay, gate, new times, belt, cancelled, all inside
+// Apple's 4 KB. A real change also lights the screen with a short alert. The phone needs no internet of its own.
+const hhmm = (iso: string | null | undefined) => (iso && iso.length >= 16 ? iso.slice(11, 16) : "");
+const isoMin = (x: string | null | undefined) => (x && x.length >= 16 ? Date.UTC(+x.slice(0, 4), +x.slice(5, 7) - 1, +x.slice(8, 10), +x.slice(11, 13), +x.slice(14, 16)) / MIN : null);
+async function refreshFromFlightData(row: Row): Promise<{ row: Row; alert?: { title: string; body: string } }> {
+  const st = (row.state ?? {}) as Record<string, any>;
+  const flight = String(st.flightNumber ?? "").toUpperCase().replace(/\s+/g, "");
+  const date = String(st.flightDate ?? "");
+  const schedDep = Number(st.schedDepartAt), schedArr = Number(st.schedArriveAt);
+  if (!/^[A-Z0-9]{2}\d{1,4}[A-Z]?$/.test(flight) || !/^\d{4}-\d{2}-\d{2}$/.test(date) || !Number.isFinite(schedDep)) return { row };
+  const base = (Deno.env.get("SUPABASE_URL") ?? "").replace(/\/$/, "");
+  const key = Deno.env.get("SUPABASE_ANON_KEY") ?? Deno.env.get("SUPABASE_SERVICE_ROLE_KEY") ?? "";
+  let l: any = null;
+  try {
+    const u = `${base}/functions/v1/flight-status?flight=${flight}&date=${date}&departUtc=${encodeURIComponent(new Date(schedDep).toISOString())}${Number.isFinite(schedArr) ? `&arriveUtc=${encodeURIComponent(new Date(schedArr).toISOString())}` : ""}`;
+    const r = await fetch(u, { headers: { apikey: key, Authorization: `Bearer ${key}` } });
+    const j = r.ok ? await r.json() : null;
+    if (j?.status === "live") l = j;
+  } catch { /* keep what we have */ }
+  if (!l) return { row };
+  const act = isoMin(l.depart?.actual), sch = isoMin(l.depart?.scheduled);
+  const delay = act != null && sch != null ? Math.max(0, Math.round(act - sch)) : Math.max(0, Math.round(l.depart?.delay ?? 0));
+  const arrDelay = Math.max(0, Math.round(l.arrive?.delay ?? 0));
+  const term = l.arrive?.terminal ? String(l.arrive.terminal).trim() : "";
+  const next: Record<string, unknown> = {
+    delayMinutes: delay >= 5 ? delay : 0,
+    departNew: delay >= 5 ? hhmm(l.depart?.actual || l.depart?.estimated) : "",
+    arriveNew: arrDelay >= 5 && l.arrive?.estimated && l.arrive.estimated !== l.arrive.scheduled ? hhmm(l.arrive.estimated) : "",
+    ...(l.depart?.gate ? { gate: String(l.depart.gate) } : {}),
+    ...(l.arrive?.baggage ? { baggage: String(l.arrive.baggage) } : {}),
+    ...(term ? { arriveTerminal: /^\d+[A-Z]?$/i.test(term) ? `T${term}` : term } : {}),
+    cancelled: l.flightStatus === "cancelled",
+  };
+  const changed = Object.entries(next).filter(([k, v]) => (st[k] ?? (typeof v === "string" ? "" : typeof v === "number" ? 0 : false)) !== v);
+  if (!changed.length) return { row };
+  const ch = Object.fromEntries(changed);
+  const state = { ...st, ...next };
+  const depart_at = new Date(schedDep + (delay >= 5 ? delay * MIN : 0)).toISOString();
+  const arrive_at = Number.isFinite(schedArr) ? new Date(schedArr + (arrDelay >= 5 ? arrDelay * MIN : 0)).toISOString() : row.arrive_at;
+  await db().from("live_activity_pushes").update({ state, depart_at, arrive_at }).eq("token", row.token);
+  const code = flight.replace(/^([A-Z0-9]{2})(\d)/, "$1 $2");
+  let alert: { title: string; body: string } | undefined;
+  if (ch.cancelled === true) alert = { title: `${code} is cancelled`, body: "Check the airline app for your new flight" };
+  else if (typeof ch.delayMinutes === "number" && ch.delayMinutes >= 5 && ch.delayMinutes - Number(st.delayMinutes ?? 0) >= 10) alert = { title: `${code} delayed ${ch.delayMinutes} min`, body: next.departNew ? `Now leaves ${next.departNew}` : "New times on your Lock Screen" };
+  else if (ch.gate) alert = { title: `${code}: gate ${ch.gate}`, body: `${st.fromCode ?? ""} → ${st.toCode ?? ""}`.trim() };
+  else if (ch.arriveNew) alert = { title: `${code} now lands ${ch.arriveNew}`, body: st.toCode ? `Arriving ${st.toCode}` : "New landing time" };
+  else if (ch.baggage) alert = { title: `Bags on belt ${ch.baggage}`, body: `${code}${next.arriveTerminal ? ` · ${next.arriveTerminal}` : ""}` };
+  return { row: { ...row, state, depart_at, arrive_at }, alert };
+}
+
+async function push(row: Row, jwt: string, alert?: { title: string; body: string }): Promise<number> {
   const now = Date.now();
   const depart = row.depart_at ? Date.parse(row.depart_at) : null;
   const arrive = row.arrive_at ? Date.parse(row.arrive_at) : null;
@@ -99,6 +151,7 @@ async function push(row: Row, jwt: string): Promise<number> {
     "stale-date": Math.floor((st.shortStale === true ? Math.min(arrive ?? target + 60 * MIN, Math.max(now, depart ?? now) + 15 * MIN) : arrive ?? target) / 1000),
   };
   if (ending) aps["dismissal-date"] = Math.floor(now / 1000) + 15 * 60;
+  if (alert && !ending) aps.alert = { title: alert.title, body: alert.body };
   const host = Deno.env.get("APNS_SANDBOX") === "1" ? "api.sandbox.push.apple.com" : "api.push.apple.com";
   const res = await fetch(`https://${host}/3/device/${row.token}`, {
     method: "POST",
@@ -106,8 +159,8 @@ async function push(row: Row, jwt: string): Promise<number> {
       authorization: `bearer ${jwt}`,
       "apns-topic": TOPIC,
       "apns-push-type": "liveactivity",
-      // 5 = quiet, doesn't use the Live Activity's high-priority budget
-      "apns-priority": "5",
+      // 5 = quiet, doesn't use the Live Activity's high-priority budget; 10 only for a real change with an alert
+      "apns-priority": alert ? "10" : "5",
     },
     body: JSON.stringify({ aps }),
   });
@@ -248,7 +301,8 @@ Deno.serve(async (req) => {
         else if (due && (await pushStart(row, jwt).catch(() => 0)) === 200) started++;
         continue;
       }
-      const s = await push(row, jwt).catch(() => 0);
+      const fresh = await refreshFromFlightData(row).catch(() => ({ row } as { row: Row; alert?: { title: string; body: string } }));
+      const s = await push(fresh.row, jwt, fresh.alert).catch(() => 0);
       if (s === 200) sent++;
     }
     return json({ ok: true, flights: data?.length ?? 0, sent, started });
