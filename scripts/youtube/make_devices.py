@@ -68,14 +68,22 @@ DUO_CLOCK = (0.835, 0.9, 0.13, 0.165)
 duo = fit(phone(f'{A}/framed-146/full/duo-open-hotel.jpg', True, DUO_CLOCK), w=900)
 ipad = fit(rgba(f'{A}/framed/ipad-trip-globe.webp'), h=1150)
 aw = fit(watch(f'{A}/framed/watch-best-near-you.webp', False), h=850)
-wear = fit(watch(f'{A}/wear-149/full/scorecard.jpg', True), h=850)
+# real sizes (Oliver 18 Dec: the Wear OS watch looked far bigger): Apple Watch Ultra is 44 mm wide plus the crown,
+# the Pixel Watch 45 mm across plus the crown, so both are drawn at the same millimetres per pixel. In the source
+# pictures the Ultra is 360 px across (about 47 mm with crown), the Pixel Watch 563 px (about 48 mm).
+MM_AW, MM_WEAR = 360 / 47.0, 563 / 48.0
+wear_src = watch(f'{A}/wear-149/full/scorecard.jpg', True)
+def wear_like(aw_img):
+    s_ = (aw_img.width / 360) * MM_AW / MM_WEAR
+    return wear_src.resize((int(wear_src.width * s_), int(wear_src.height * s_)), Image.LANCZOS)
+wear = wear_like(aw)
 fold = fit(phone(f'{A}/android-149/full/fold-open-hotel.jpg'), w=900)
 pixel = fit(phone(f'{A}/android-149/full/pixel10-hotel.jpg'), h=1150)
 
 out = [
     panel('stayodds-yt-side-panel-duo', 'Two screens, one hotel', 'StayOdds on iPhone Duo', [(duo, 0, 0)], duo.height),
     panel('stayodds-yt-side-panel-ipad', 'Plan the whole trip', 'StayOdds on iPad', [(ipad, 0, 0)], ipad.height),
-    panel('stayodds-yt-side-panel-watches', 'On your wrist', 'Apple Watch and Wear OS', [(aw, -265, 0), (wear, 270, 0)], 850),
+    panel('stayodds-yt-side-panel-watches', 'On your wrist', 'Apple Watch and Wear OS', [(aw, -255, 0), (wear, 275, (aw.height - wear.height) // 2)], 850),
     panel('stayodds-yt-side-panel-android', 'On Android too', 'Pixel and Galaxy, phones and foldables', [(fold, 0, 0)], fold.height),
 ]
 
@@ -91,7 +99,7 @@ def lineup():
     text(d, (200, 460), 'Every hotel scored, every flight tracked.', font('InterDisplay-Bold.otf', 104), INK)
     text(d, (200, 580), 'On iPhone, iPhone Duo, iPad, Apple Watch, Android phones, foldables and Wear OS.', font('Inter-Medium.otf', 52), (110, 98, 88))
     base_y = 2010
-    imgs = [fit(ipad, h=1150), fit(duo, h=800), fit(pixel, h=1180), fit(aw, h=800), fit(wear, h=800)]
+    imgs = [fit(ipad, h=1150), fit(duo, h=800), fit(pixel, h=1180), fit(aw, h=800), wear_like(fit(aw, h=800))]
     gap = 90
     tot = sum(i.width for i in imgs) + gap * (len(imgs) - 1)
     if tot > W - 400:
