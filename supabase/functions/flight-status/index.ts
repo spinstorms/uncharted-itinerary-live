@@ -401,12 +401,15 @@ Deno.serve(async (req: Request) => {
     const cached = cacheRes.ok ? (await cacheRes.json())[0] : undefined;
     // G: if the gate is already known, the earlier answer stands (no new call)
     const gateKnown = !!cached?.payload?.depart?.gate;
-    if (cached && (Date.parse(cached.fetched_at) >= windowStart || (window === "G" && gateKnown))) {
+    // G with no gate yet: look again every 15 min until departure (Oliver 18 Dec, BA612: boarded with "Gate TBC"
+    // because G looked once at 44 min out, before Heathrow had published it, and never again)
+    const gRetry = window === "G" && !gateKnown && cached && now - Date.parse(cached.fetched_at) >= 15 * MIN;
+    if (cached && !gRetry && (Date.parse(cached.fetched_at) >= windowStart || (window === "G" && gateKnown))) {
       return cached.payload
         ? json({ status: "live", fetchedAt: cached.fetched_at, ...cached.payload })
         : json({ status: "estimate", reason: "not_found" });
     }
-    if (cached && cached.lookups >= 7) {
+    if (cached && cached.lookups >= 10) {
       return cached.payload ? json({ status: "live", fetchedAt: cached.fetched_at, ...cached.payload }) : json({ status: "estimate", reason: "not_found" });
     }
 
@@ -427,6 +430,21 @@ Deno.serve(async (req: Request) => {
     const rows: any[] = Array.isArray(body?.data) ? body.data : [];
     const match = rows.find((r) => r?.flight_date === date) ?? null;
     const payload = match ? normalise(match) : null;
+    // C/G with no gate from Aviationstack: ask AeroDataBox for the departure gate too (its free feed often has the
+    // airport's gate first). One call, 2 units; only fills gaps, never overwrites a gate or times.
+    if ((window === "C" || window === "G") && (!payload || !payload.depart?.gate)) {
+      try {
+        const r = await adbGet(`/flights/number/${flight}/${date}?dateLocalRole=Departure&withAircraftImage=false&withLocation=false`, sbUrl, sbKey);
+        const rowsA: any[] = r.ok && Array.isArray(r.body) ? r.body : [];
+        const x = rowsA.find((y: any) => adbLocal(y?.departure)?.slice(0, 10) === date && adbNo(y?.number) === flight) ?? rowsA[0];
+        const gate = x?.departure?.gate ?? null;
+        const term = x?.departure?.terminal ?? null;
+        if (payload && (gate || term)) {
+          payload.depart = { ...(payload.depart ?? {}), gate: payload.depart?.gate ?? gate, terminal: payload.depart?.terminal ?? term };
+          if (x?.arrival?.gate && payload.arrive && !payload.arrive.gate) payload.arrive.gate = x.arrival.gate;
+        }
+      } catch { /* the Aviationstack answer stands */ }
+    }
     const fetchedAt = new Date().toISOString();
 
     await rest(sbUrl, sbKey, "flight_status_cache", {
