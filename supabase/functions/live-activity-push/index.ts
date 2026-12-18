@@ -65,7 +65,7 @@ type Row = {
 // Apple's 4 KB. A real change also lights the screen with a short alert. The phone needs no internet of its own.
 const hhmm = (iso: string | null | undefined) => (iso && iso.length >= 16 ? iso.slice(11, 16) : "");
 const isoMin = (x: string | null | undefined) => (x && x.length >= 16 ? Date.UTC(+x.slice(0, 4), +x.slice(5, 7) - 1, +x.slice(8, 10), +x.slice(11, 13), +x.slice(14, 16)) / MIN : null);
-async function refreshFromFlightData(row: Row): Promise<{ row: Row; alert?: { title: string; body: string } }> {
+async function refreshFromFlightData(row: Row): Promise<{ row: Row; alert?: { title: string; body: string }; changed?: boolean }> {
   const st = (row.state ?? {}) as Record<string, any>;
   const flight = String(st.flightNumber ?? "").toUpperCase().replace(/\s+/g, "");
   const date = String(st.flightDate ?? "");
@@ -110,7 +110,7 @@ async function refreshFromFlightData(row: Row): Promise<{ row: Row; alert?: { ti
   else if (ch.gate) alert = { title: `${code}: gate ${ch.gate}`, body: `${st.fromCode ?? ""} → ${st.toCode ?? ""}`.trim() };
   else if (ch.arriveNew) alert = { title: `${code} now lands ${ch.arriveNew}`, body: st.toCode ? `Arriving ${st.toCode}` : "New landing time" };
   else if (ch.baggage) alert = { title: `Bags on belt ${ch.baggage}`, body: `${code}${next.arriveTerminal ? ` · ${next.arriveTerminal}` : ""}` };
-  return { row: { ...row, state, depart_at, arrive_at }, alert };
+  return { row: { ...row, state, depart_at, arrive_at }, alert, changed: true };
 }
 
 // ---- N169 Android: the same flight updates over Google's push service (Firebase Cloud Messaging, free) ----
@@ -165,6 +165,19 @@ async function pushAndroid(row: Row, alert?: { title: string; body: string }): P
     body: JSON.stringify({ message: { token: row.token.slice(4), data, android: { priority: alert ? "high" : "normal", ttl: "600s" } } }),
   });
   if (r.status === 404 || r.status === 400) await db().from("live_activity_pushes").delete().eq("token", row.token);
+  return r.status;
+}
+
+// N172: reload the phone's flight widgets (iOS 26 WidgetKit push; same Apple push path, so plane messaging Wi-Fi too).
+// The widget then takes the Lock Screen card's new times (N171). Only when something changed: Apple budgets these.
+async function pushWidgets(token: string, jwt: string): Promise<number> {
+  if (!/^[0-9a-f]{32,400}$/i.test(token)) return 0;
+  const host = Deno.env.get("APNS_SANDBOX") === "1" ? "api.sandbox.push.apple.com" : "api.push.apple.com";
+  const r = await fetch(`https://${host}/3/device/${token}`, {
+    method: "POST",
+    headers: { authorization: `bearer ${jwt}`, "apns-topic": "com.stayodds.app.push-type.widgets", "apns-push-type": "widgets", "apns-priority": "5" },
+    body: JSON.stringify({ aps: { "content-changed": true } }),
+  });
   return r.status;
 }
 
@@ -370,12 +383,15 @@ Deno.serve(async (req) => {
         else if (due && (await pushStart(row, jwt).catch(() => 0)) === 200) started++;
         continue;
       }
-      const fresh = await refreshFromFlightData(row).catch(() => ({ row } as { row: Row; alert?: { title: string; body: string } }));
+      const fresh = await refreshFromFlightData(row).catch(() => ({ row } as { row: Row; alert?: { title: string; body: string }; changed?: boolean }));
       if (row.token.startsWith("fcm:")) {
         if ((await pushAndroid(fresh.row, fresh.alert).catch(() => 0)) === 200) sent++;
         continue;
       }
       const s = await push(fresh.row, jwt, fresh.alert).catch(() => 0);
+      const wt = (fresh.row.state as Record<string, any>)?.widgetToken;
+      // a moment after the card's push, so the card has drawn and saved its new times for the widgets
+      if (fresh.changed && typeof wt === "string") { await new Promise((r) => setTimeout(r, 3000)); await pushWidgets(wt, jwt).catch(() => 0); }
       if (s === 200) sent++;
     }
     return json({ ok: true, flights: data?.length ?? 0, sent, started });
