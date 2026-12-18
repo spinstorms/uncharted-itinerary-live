@@ -87,6 +87,12 @@ async function refreshFromFlightData(row: Row): Promise<{ row: Row; alert?: { ti
   const noArr = l.arrive?.delay == null && (!l.arrive?.estimated || l.arrive.estimated === l.arrive.scheduled);
   const arrDelay = Math.max(0, Math.round(l.arrive?.delay ?? 0)) || (noArr && delay >= 15 ? delay : 0);
   const term = l.arrive?.terminal ? String(l.arrive.terminal).trim() : "";
+  // "12:55 at home" moves with the landing (BA612 18 Dec: the card said 14:05 in Tromsø but still 12:55 at home)
+  const estMin = isoMin(l.arrive?.estimated), schMinA = isoMin(l.arrive?.scheduled);
+  const landLate = estMin != null && schMinA != null && estMin !== schMinA ? Math.round(estMin - schMinA) : arrDelay;
+  const homeBase = typeof st.homeArriveBase === "string" ? st.homeArriveBase : typeof st.homeArrive === "string" ? st.homeArrive : "";
+  const hm = /^(\d{1,2}):(\d{2})/.exec(homeBase);
+  const homeMoved = hm ? homeBase.replace(hm[0], (() => { const t = (((+hm[1] * 60 + +hm[2] + landLate) % 1440) + 1440) % 1440; return `${String(Math.floor(t / 60)).padStart(2, "0")}:${String(t % 60).padStart(2, "0")}`; })()) : "";
   const next: Record<string, unknown> = {
     delayMinutes: delay >= 5 ? delay : 0,
     departNew: delay >= 5 ? hhmm(l.depart?.actual || l.depart?.estimated) : "",
@@ -95,11 +101,12 @@ async function refreshFromFlightData(row: Row): Promise<{ row: Row; alert?: { ti
     ...(l.arrive?.baggage ? { baggage: String(l.arrive.baggage) } : {}),
     ...(term ? { arriveTerminal: /^\d+[A-Z]?$/i.test(term) ? `T${term}` : term } : {}),
     cancelled: l.flightStatus === "cancelled",
+    ...(homeMoved ? { homeArrive: homeMoved } : {}),
   };
   const changed = Object.entries(next).filter(([k, v]) => (st[k] ?? (typeof v === "string" ? "" : typeof v === "number" ? 0 : false)) !== v);
   if (!changed.length) return { row };
   const ch = Object.fromEntries(changed);
-  const state = { ...st, ...next };
+  const state = { ...st, ...(homeBase && !st.homeArriveBase ? { homeArriveBase: homeBase } : {}), ...next };
   const depart_at = new Date(schedDep + (delay >= 5 ? delay * MIN : 0)).toISOString();
   const arrive_at = Number.isFinite(schedArr) ? new Date(schedArr + (arrDelay >= 5 ? arrDelay * MIN : 0)).toISOString() : row.arrive_at;
   await db().from("live_activity_pushes").update({ state, depart_at, arrive_at }).eq("token", row.token);
