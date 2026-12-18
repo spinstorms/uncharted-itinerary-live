@@ -15,7 +15,6 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 ## Now
 - 2026-12-18 13:30 · Claude Code (Mac) "airport transfer web": airport to hotel transfer on stayodds.com/trips (orange clickable map line, leg buttons, Google Maps transit/drive/walk). Files: assets/stayodds-trips.js, assets/stayodds-airports.json (new), scripts/build_trips.py, data/i18n-manual/templates.json.
-- 2026-12-18 Claude Code (Mac) "YouTube store badges": claims scripts/youtube/badges, scripts/youtube/make*.py, assets/press/youtube-4k (official App Store + Google Play badges into the 4K graphics).
 
 
 
@@ -108,4 +107,5 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 - cloud chat "insights/prices": insights brand logos + priced counts; website guest-ratings design E; press band; guide nav;
   "Get the app" header pill and footer links on every page; Northern Lights / Christmas markets / Winter sun collections;
   Supabase queue sent (368 of 369; the failed batch re-queued row by row, its redacted Google Maps link fixed).
+- 2026-12-18 Claude Code (Mac) "YouTube store badges": DONE scripts/youtube/badges, make.py, make_devices.py, assets/press/youtube-4k: official App Store + Google Play badges on all six side panels and the line-up card; Pixel clocks 09:00; claim released.
 - 2026-12-18 00:50 · Claude Code (Mac) "wear os shots": DONE stayodds-src/app/index.html, stayodds-src/guide/index.html, scripts/build_press.py, assets/app-page/wear-149 (Pixel Watch images at WEAR-OS-SHOTS markers).
