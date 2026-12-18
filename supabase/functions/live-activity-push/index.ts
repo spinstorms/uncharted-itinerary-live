@@ -83,12 +83,14 @@ async function refreshFromFlightData(row: Row): Promise<{ row: Row; alert?: { ti
   if (!l) return { row };
   const act = isoMin(l.depart?.actual), sch = isoMin(l.depart?.scheduled);
   const delay = act != null && sch != null ? Math.max(0, Math.round(act - sch)) : Math.max(0, Math.round(l.depart?.delay ?? 0));
-  const arrDelay = Math.max(0, Math.round(l.arrive?.delay ?? 0));
+  // a late take-off with no landing estimate lands that much later too, as in the app (BA612, 18 Dec)
+  const noArr = l.arrive?.delay == null && (!l.arrive?.estimated || l.arrive.estimated === l.arrive.scheduled);
+  const arrDelay = Math.max(0, Math.round(l.arrive?.delay ?? 0)) || (noArr && delay >= 15 ? delay : 0);
   const term = l.arrive?.terminal ? String(l.arrive.terminal).trim() : "";
   const next: Record<string, unknown> = {
     delayMinutes: delay >= 5 ? delay : 0,
     departNew: delay >= 5 ? hhmm(l.depart?.actual || l.depart?.estimated) : "",
-    arriveNew: arrDelay >= 5 && l.arrive?.estimated && l.arrive.estimated !== l.arrive.scheduled ? hhmm(l.arrive.estimated) : "",
+    arriveNew: arrDelay >= 5 && l.arrive?.estimated && l.arrive.estimated !== l.arrive.scheduled ? hhmm(l.arrive.estimated) : noArr && arrDelay >= 15 && l.arrive?.scheduled ? new Date(Date.parse(l.arrive.scheduled + "Z") + arrDelay * MIN).toISOString().slice(11, 16) : "",
     ...(l.depart?.gate ? { gate: String(l.depart.gate) } : {}),
     ...(l.arrive?.baggage ? { baggage: String(l.arrive.baggage) } : {}),
     ...(term ? { arriveTerminal: /^\d+[A-Z]?$/i.test(term) ? `T${term}` : term } : {}),
