@@ -71,10 +71,10 @@ FEATURES = [
     ("Price watch on booked stays", "StayOdds tells you when the hotel you've booked is cheaper than what you paid."),
     ("Price-drop alerts", "Switch on an alert under any live price and StayOdds tells you when it falls for your dates."),
     ("Weather for the whole trip", "A page for each stop like Apple Weather: the forecast hour by hour, the sea, air quality, sunshine and golden hour, or the usual weather for dates further off."),
-    ("Everywhere you are", "Home Screen, Lock Screen, StandBy and CarPlay widgets (or describe your own), Apple Watch app and complications, Siri, Messages, iPad, Mac and foldables including iPhone Duo and Pixel Fold. 12 languages."),
+    ("Everywhere you are", "Home Screen, Lock Screen, StandBy and CarPlay widgets (or describe your own), Apple Watch app and complications, Siri, Messages, iPad, Mac, Android phones and tablets, Wear OS watches (from 1.4.9), and foldables: iPhone Duo and Android foldables (Galaxy Z Fold, Pixel Fold and others). 12 languages."),
     ("Taxi card and bedside clock", "The taxi card shows the driver your hotel's name and street in the local script, Thai for example. At night, stand a foldable half open for a dim amber clock with the sunrise time and tomorrow's weather."),
     ("Live flights", "Flights draw along a realistic route with boarding-pass cards, local and home times, and a Live Activity on the Lock Screen, Dynamic Island and Apple Watch (live notification on Android). Every flight sits on one Flights screen with the weather where you land, and a Family tab follows other people's flights."),
-    ("A flight board that uses the hinge", "Half-open a foldable such as iPhone Duo, Galaxy Z Fold or Pixel Fold on a flight day for a full-screen flight board with your hotel in it. The map stays on your plane, then zooms to the airport and your hotel after landing, with the hotel's StayOdds %, the drive time and your baggage belt. In the air, open the phone wider to see where the plane will be later."),
+    ("A flight board that uses the hinge", "Half-open a foldable such as iPhone Duo or an Android foldable (Galaxy Z Fold, Pixel Fold and others) on a flight day for a full-screen flight board with your hotel in it. The map stays on your plane, then zooms to the airport and your hotel after landing, with the hotel's StayOdds %, the drive time and your baggage belt. In the air, open the phone wider to see where the plane will be later."),
     ("Made by travellers", "From The Uncharted Itinerary, the luxury hotel YouTube channel: our own hotel films are linked to each score, and we say where we disagree with guests."),
 ]
 
@@ -85,18 +85,18 @@ LIVE_146 = True
 NEW_146 = [
     ("Plan it like Uncharted Itinerary", "Type \"a week in Thailand in March\" and get a route made only of hotels we stayed in and filmed, with the nights at each stop and our film for each. Plus Higher or Lower, a quick game with hotel scores."),
     ("Why this score?", "One tap shows what a hotel's StayOdds score is built from, why it isn't higher and why it isn't lower."),
-    ("See the entrance before you arrive", "Right under the scores, Apple Maps Look Around shows the street and the front door, so you know what to look for when the taxi pulls up. It appears wherever Apple has Look Around imagery."),
+    ("See the entrance before you arrive", "Right under the scores, Apple Maps Look Around (Google Street View on Android) shows the street and the front door, so you know what to look for when the taxi pulls up. It appears wherever there is imagery of the street."),
     ("Hotel votes in Messages", "Pick two to four hotels and send them to a group chat. Everyone taps their favourite, and the card shows the votes so far."),
     ("Made for iPhone Duo", "Folded, StayOdds works like any iPhone. Open the Duo and a hotel becomes a two-page spread: photos on the left, the score, verdict and prices on the right. Or open the map beside the list, with every hotel's score and price for your dates."),
-    ("Make a widget", "Say what you want in a sentence, like \"countdown to Thailand with the weather there\", and Apple Intelligence builds that Home Screen widget on the phone from your own trips and hotels. Change it by asking again (\"make it dark\")."),
-    ("Your bags", "List the bags you're taking, open Find My for the AirTag in each one, share a lost bag's location with the airline, and get a reminder to check your bags after you land."),
+    ("Make a widget", "Say what you want in a sentence, like \"countdown to Thailand with the weather there\", and StayOdds builds that Home Screen widget on the phone from your own trips and hotels, with Apple Intelligence on iPhone or Gemini Nano on Android where the phone has it. Change it by asking again (\"make it dark\")."),
+    ("Your bags", "List the bags you're taking, open Find My for the AirTag in each one (Find Hub for a Google tracker on Android), share a lost bag's location with the airline, and get a reminder to check your bags after you land."),
     ("Postcards with Image Playground", "Turn any hotel into a postcard to send, drawn on the phone."),
     ("Siri and Shortcuts answers you can tap", "Ask for a hotel's score and the answer comes back as the hotel's card, with buttons to open it or get directions."),
     ("Everything StayOdds can do", "Every feature on one page, at the top of Settings, with the steps for each."),
 ]
 
 NEW_UPDATE = [
-    ("Out on Android", "StayOdds is out on Google Play for Android phones, tablets and foldables, with home screen widgets, live flight notifications, Google Wallet passes and the Pixel Fold flight board. Version 1.4.9, with review at Google now, adds StayOdds for Wear OS: your next flight, trip countdown and hotels on your watch, with a Tile and a watch face countdown."),
+    ("Out on Android", "StayOdds is out on Google Play for Android phones, tablets and foldables, with home screen widgets, live flight notifications, Google Wallet passes and the flight board on Android foldables (Galaxy Z Fold, Pixel Fold and others). Version 1.4.9, with Google for review now, adds StayOdds for Wear OS: your next flight, trip countdown and hotels on your watch, with a Tile and a watch face countdown."),
     ("Top score today", "Each time you open StayOdds, a different top-scoring hotel greets you with its photo and its score counting up while the app loads."),
     ("Easier for everyone", "Clearer VoiceOver and TalkBack labels, text that grows with your text size setting, and calmer screens when Reduce Motion is on."),
     ("Prices for your dates, on the map and in search", "Pick your dates and every hotel on the map shows its live price a night, on its pin and its card, with the total for the stay. Filter to the hotels under a price, and see the same prices on search results. In Bangkok for 23 to 27 December, Capella scores 92% at £3,487 a night, and the Bangkok Marriott Hotel The Surawongse scores 95% at £197. Looking at Rovaniemi for 18 to 20 December, it showed that only 3 of 9 hotels had rooms left, from £664 a night. Out now on every version through an in-app update."),
@@ -114,6 +114,20 @@ SHOTS_146 = [  # 1.4.6 captures, 16 Dec 2026, in Apple's official iPhone Duo, iP
     ("iphone18pro-lookaround.webp", 600, 1109, "iPhone 18 Pro: Look Around at the hotel's door"),
     ("iphone18promax-features.webp", 600, 1106, "iPhone 18 Pro Max: everything StayOdds can do"),
     ("iphone17-home.webp", 600, 1109, "iPhone 17: Home"),
+]
+
+SHOTS_ANDROID = [  # StayOdds 1.4.9 captures, 18 Dec 2026, Pixel 10 and Pixel 10 Pro Fold emulators, in Google's own device
+    # frames from Android Studio (assets/app-page/android-149; sources in stayscore-app promo-artwork/site-android-149)
+    ("pixel10-home.webp", 600, 1165, "Pixel 10: Home, with hotels near you, Score of the Day and the next flight"),
+    ("pixel10-hotel.webp", 600, 1165, "Pixel 10: Capella Bangkok, 92%, guests 15 points above the critics"),
+    ("pixel10-trip.webp", 600, 1165, "Pixel 10: a trip through Bangkok, Bali and the Maldives on the map"),
+    ("pixel10-flights.webp", 600, 1165, "Pixel 10: London to Bangkok on the Flights map"),
+    ("pixel10-compare.webp", 600, 1165, "Pixel 10: head to head, TA'AKTANA against The St. Regis Bali"),
+    ("fold-open-hotel.webp", 1200, 1230, "Pixel 10 Pro Fold open: Fairmont Windsor Park as a two-page spread"),
+    ("fold-half-open-flight-board.webp", 1200, 1230, "Pixel 10 Pro Fold half open: the flight board on the way to Bangkok"),
+    ("fold-open-home.webp", 1200, 1230, "Pixel 10 Pro Fold open: Home with the trip map and hotels near you"),
+    ("fold-open-trip.webp", 1200, 1230, "Pixel 10 Pro Fold open: a trip beside the map"),
+    ("fold-folded-hotel.webp", 600, 1122, "Pixel 10 Pro Fold folded: Capella Bangkok on the outer screen"),
 ]
 
 SHOTS = [  # Oliver's light-mode captures (5 Dec 2026) in Apple's official device frames
@@ -140,7 +154,7 @@ NEW_141 = [
     ("A Lock Screen card that starts by itself", "On iPhone the flight's Live Activity starts on its own on the day (iOS 17.2 or newer), and a plane moves along the route between updates. When the flight is more than a day away, the Dynamic Island shows the days to go. On Android an ongoing notification shows the flight \"in N days\". Both can be turned off in Settings."),
     ("Family flights", "A Family tab on the Flights screen follows other people's flights: type a name, a flight number and a date, and the flight shows with the times, terminal and the weather where they land, on the Home Screen widget too. It stays on the phone and isn't added to any trip."),
     ("A full weather page for every stop", "Laid out like Apple Weather, with a sky that matches the weather: the hour by hour forecast with temperature, rain and wind views, each day of the stay, and tiles for sunrise and sunset, UV, wind, sea temperature and waves, air quality and pollen, sunshine, golden hour and the moon. A Highlights card says how the forecast compares with the usual for those dates and picks the best day to be outside. Within 16 days it's the forecast; further off, the usual weather from ten years of records."),
-    ("Foldables", "On Pixel Fold the travel boards use the outer screen in tent mode, so they face you, and the new screens are laid out for iPhone Duo."),
+    ("Foldables", "On Android foldables (Galaxy Z Fold, Pixel Fold and others) the travel boards use the outer screen in tent mode, so they face you, and the new screens are laid out for iPhone Duo."),
     ("Settings", "A new Settings screen behind the gear button on Home: appearance (Automatic, Light, Dark, Midnight, Sunset), language, temperature unit, currency, home time zone, the trip countdown, the privacy fold on foldables, and links to the guide, welcome tour, what's new, rating and contact."),
 ]
 
@@ -214,24 +228,24 @@ def write_press(dist: Path, hotels: list[dict[str, Any]], template: str) -> list
         except Exception:
             pass
     title = "StayOdds press kit"
-    desc = f"StayOdds: Your Travel Sidekick. One honest score for {n:,} luxury hotels, with live prices for your dates, trips planned in a sentence, and apps for iPhone Duo, iPad and Apple Watch. Facts, screenshots, logos and contact."
+    desc = f"StayOdds: Your Travel Sidekick. One honest score for {n // 1000:,},000+ luxury hotels, with live prices for your dates, trips planned in a sentence, and apps for iPhone, iPad, Apple Watch, Android phones and Android foldables. Facts, screenshots, logos and contact."
     head = re.sub(r"<title>.*?</title>", f"<title>{esc(title)} | StayOdds</title>", head, flags=re.S)
     head = re.sub(r'(<meta name="description" content=")[^"]*(")', lambda m: m.group(1) + esc(desc) + m.group(2), head)
     head = re.sub(r'(<link rel="canonical" href=")[^"]*(")', lambda m: m.group(1) + f"{SITE}/press/" + m.group(2), head)
     head = re.sub(r'(<meta property="og:title" content=")[^"]*(")', lambda m: m.group(1) + esc(title) + m.group(2), head)
     head = re.sub(r'(<meta property="og:description" content=")[^"]*(")', lambda m: m.group(1) + esc(desc) + m.group(2), head)
     facts = [
-        (f"{n:,}", "luxury hotels scored"),
+        (f"{n // 1000:,},000+", "luxury hotels scored"),
         (f"{countries}", "countries"),
         (f"{reviews / 1e6:.1f}M+" if reviews >= 1e6 else f"{reviews:,}", "verified guest reviews behind the scores"),
         (f"{filmed}", "hotels we've filmed ourselves"),
         ("12", "languages"),
-        ("Free", "iPhone, iPad, Mac, Apple Watch and Android"),
+        ("Free", "iPhone, iPad, Mac, Apple Watch, Android phones, tablets and foldables"),
     ]
     body = (
         '<main><div class="al-wrap pk-wrap"><div class="al-eyebrow">Press kit</div>'
         "<h1>StayOdds: Your Travel Sidekick</h1>"
-        f'<p class="al-sub">Picking a luxury hotel shouldn\'t be a gamble. StayOdds gives every hotel one honest score, then helps you plan the whole trip around it. Free on iPhone, iPad, Mac and Apple Watch, and on Android from Google Play (out since 17 December 2026). Everything also works at stayodds.com.</p>'
+        f'<p class="al-sub">Picking a luxury hotel shouldn\'t be a gamble. StayOdds gives every hotel one honest score, then helps you plan the whole trip around it. Free on iPhone, iPad, Mac and Apple Watch, and on Android phones, tablets and foldables from Google Play (out since 17 December 2026). StayOdds for Wear OS comes with version 1.4.9, with Google for review now. Everything also works at stayodds.com.</p>'
         f'<div class="pk-hero"><img src="/assets/outreach/stayodds-146-banner.jpg?v=2" width="1200" height="750" alt="StayOdds 1.4.6 on iPhone Duo, iPhone and Apple Watch: Bangkok hotels with their scores and prices on the open Duo, the entrance of The Savoy, Make a widget, a hotel vote in Messages and a hotel check-in on the Watch"></div>'
         '<div class="pk-dl" style="margin:0 0 22px">'
         f'<a class="solid" href="{APP_STORE}" target="_blank" rel="noopener">Download on the App Store</a>'
@@ -252,6 +266,10 @@ def write_press(dist: Path, hotels: list[dict[str, Any]], template: str) -> list
         f'<div class="pk-feat">{"".join(f"<div><strong>{esc(t)}</strong><p>{esc(d)}</p></div>" for t, d in NEW_UPDATE)}</div>'
         "<h2>New screens in 1.4.6</h2>"
         f'<div class="pk-shots">{"".join(f"<figure><a href=/assets/app-page/framed-146/full/{f[:-5]}.jpg target=_blank rel=noopener><img src=/assets/app-page/framed-146/{f}?v=1 width={w} height={h} loading=lazy alt=\"{esc(c)}\"><figcaption>{esc(c)}<small>Full size</small></figcaption></a></figure>" for f, w, h, c in SHOTS_146)}</div>'
+        "<h2>On Android</h2>"
+        '<p>Out now on Google Play for Android phones, tablets and foldables. These are from StayOdds 1.4.9 on a Pixel 10 and a Pixel 10 Pro Fold, in Google\'s own device frames.</p>'
+        f'<div class="pk-shots">{"".join(f"<figure><a href=/assets/app-page/android-149/full/{f[:-5]}.jpg target=_blank rel=noopener><img src=/assets/app-page/android-149/{f}?v=1 width={w} height={h} loading=lazy alt=\"{esc(c)}\"><figcaption>{esc(c)}<small>Full size</small></figcaption></a></figure>" for f, w, h, c in SHOTS_ANDROID)}</div>'
+        "<!-- WEAR-OS-SHOTS -->"
         "<h2>Every version</h2>"
         f'<ul class="pk-changes">{"".join(f"<li><span>{esc(v)}</span><b>{esc(t)}:</b> {esc(d)}.</li>" for v, t, d in CHANGES)}</ul>'
         '<div class="pk-try">Luxury hotel prices move by hundreds of pounds from one week to the next, and the rate with breakfast included is sometimes cheaper than the room on its own. Finding that means checking every date on two sites. '
@@ -259,10 +277,10 @@ def write_press(dist: Path, hotels: list[dict[str, Any]], template: str) -> list
         '<b>Ask StayOdds</b> runs on the phone with Apple Intelligence on iPhone 15 Pro and newer, and Gemini Nano on recent Pixel and Galaxy phones, so it is free and private. <a href="/rate-scout/">How Rate Scout works</a></div>'
         '<h2>Try it in two minutes</h2>'
         '<div class="pk-try">Open the app and the <b>demo trip</b> (Grand Asia &amp; Maldives) is already there with its flights. '
-        'Tap the plane on the map for every flight on a globe, open any hotel to see <b>how its score was made</b>, and use the <b>Demo</b> card on Home '
-        'to play the <b>demo flight</b> on your Lock Screen and Dynamic Island. Hide the demo there any time, or bring it back.</div>'
+        'Tap the plane on the map for every flight on a globe (a map on Android), open any hotel to see <b>how its score was made</b>, and use <b>Settings › Demo and try-outs</b> '
+        'to play the <b>demo flight</b> on your Lock Screen and Dynamic Island (in your notifications on Android). Hide the demo there any time, or bring it back.</div>'
         "<h2>What it does</h2>"
-        f'<div class="pk-feat">{"".join(f"<div><strong>{esc(t)}</strong><p>{esc(d)}</p></div>" for t, d in ((t.replace("{n:,}", f"{n:,}"), d) for t, d in FEATURES))}</div>'
+        f'<div class="pk-feat">{"".join(f"<div><strong>{esc(t)}</strong><p>{esc(d)}</p></div>" for t, d in ((t.replace("{n:,}", f"{n // 1000:,},000+"), d) for t, d in FEATURES))}</div>'
         "<h2>App Store screenshots</h2>"
         f'<div class="pk-store">{"".join(f"<img src=/assets/app-page/store/{f}?v=1 width=600 height=1304 loading=lazy alt=\"StayOdds App Store screenshot {i}\">" for i, f in enumerate(PHONE_SHOTS, 1))}</div>'
         "<h2>Screens from 1.4.3</h2>"
@@ -283,6 +301,9 @@ def write_press(dist: Path, hotels: list[dict[str, Any]], template: str) -> list
         f'<a href="{TREE}/final-v8/iphone-6.9" target="_blank" rel="noopener">iPhone screenshots (full size)</a>'
         f'<a href="{TREE}/final-v8/ipad-13" target="_blank" rel="noopener">iPad screenshots (full size)</a>'
         f'<a href="{TREE}/final-v7/duo" target="_blank" rel="noopener">iPhone Duo screenshots (full size)</a>'
+        '<a href="/assets/app-page/android-149/full/pixel10-home.jpg" target="_blank" rel="noopener">Pixel 10 screenshot (full size)</a>'
+        '<a href="/assets/app-page/android-149/full/fold-open-hotel.jpg" target="_blank" rel="noopener">Pixel Fold open (full size)</a>'
+        '<a href="/assets/app-page/android-149/full/fold-half-open-flight-board.jpg" target="_blank" rel="noopener">Pixel Fold flight board (full size)</a>'
         f'<a href="{RAW}/youtube/stayodds-app-qr.png" target="_blank" rel="noopener">App QR code</a>'
         '<a href="/assets/stayodds-logo.png" target="_blank" rel="noopener">Logo (PNG)</a></div>'
         "<h2>About us</h2>"
