@@ -14,6 +14,7 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 6. Lines older than 12 hours with no commit from that session can be treated as finished.
 
 ## Now
+- 2026-12-18 · Claude Code (Mac) "android site shots": framed Pixel 10 + Pixel Fold screenshots on /app/, guide and press kit, plus an Android/foldables/Wear OS audit. Files: stayodds-src/app/index.html, stayodds-src/guide/index.html, stayodds-src/index (home), scripts/build_press.py, assets/app-page/android-149/.
 
 
 
