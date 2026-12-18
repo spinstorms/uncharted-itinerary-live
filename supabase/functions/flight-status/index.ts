@@ -44,6 +44,8 @@ function normalise(f: any) {
       iata: d.iata ?? null, terminal: d.terminal ?? null, gate: d.gate ?? null,
       delay: typeof d.delay === "number" ? d.delay : null,
       scheduled: local(d.scheduled), estimated: local(d.estimated), actual: local(d.actual),
+      // took off (actual = left the gate; BA612 18 Dec pushed back 09:24 then sat 25 min with a runway closed)
+      runway: local(d.actual_runway),
     },
     arrive: {
       iata: a.iata ?? null, terminal: a.terminal ?? null, gate: a.gate ?? null, baggage: a.baggage ?? null,
@@ -406,7 +408,7 @@ Deno.serve(async (req: Request) => {
     // because G looked once at 44 min out, before Heathrow had published it, and never again)
     const gRetry = (window === "G" && !gateKnown && cached && now - Date.parse(cached.fetched_at) >= 15 * MIN)
       // at or past the timetable departure with no take-off yet (a delay): look again every 15 min until it leaves
-      || ((window === "H" || window === "D") && cached && !cached.payload?.depart?.actual && now - Date.parse(cached.fetched_at) >= 15 * MIN);
+      || ((window === "H" || window === "D") && cached && !cached.payload?.depart?.runway && cached.payload?.flightStatus !== "active" && now - Date.parse(cached.fetched_at) >= 15 * MIN);
     if (cached && !gRetry && (Date.parse(cached.fetched_at) >= windowStart || (window === "G" && gateKnown))) {
       return cached.payload
         ? json({ status: "live", fetchedAt: cached.fetched_at, ...cached.payload })
@@ -435,7 +437,7 @@ Deno.serve(async (req: Request) => {
     const payload = match ? normalise(match) : null;
     // C/G with no gate from Aviationstack: ask AeroDataBox for the departure gate too (its free feed often has the
     // airport's gate first). One call, 2 units; only fills gaps, never overwrites a gate or times.
-    if ((window === "C" || window === "G" || window === "H" || window === "D") && (!payload || !payload.depart?.gate || !payload.depart?.actual)) {
+    if ((window === "C" || window === "G" || window === "H" || window === "D") && (!payload || !payload.depart?.gate || !payload.depart?.runway)) {
       try {
         const r = await adbGet(`/flights/number/${flight}/${date}?dateLocalRole=Departure&withAircraftImage=false&withLocation=false`, sbUrl, sbKey);
         const rowsA: any[] = r.ok && Array.isArray(r.body) ? r.body : [];
@@ -448,6 +450,8 @@ Deno.serve(async (req: Request) => {
         // a new departure time from AeroDataBox when Aviationstack still says on time
         const sch = Date.parse(x?.departure?.scheduledTime?.utc ?? "");
         const rev = Date.parse(x?.departure?.revisedTime?.utc ?? x?.departure?.runwayTime?.utc ?? "");
+        const rw = x?.departure?.runwayTime?.local;
+        if (payload && typeof rw === "string" && rw.length >= 16 && !payload.depart?.runway) payload.depart = { ...payload.depart, runway: rw.slice(0, 16).replace(" ", "T") };
         if (payload && isFinite(sch) && isFinite(rev) && !payload.depart?.actual) {
           const late = Math.round((rev - sch) / MIN);
           if (late >= 5 && !(Number(payload.depart?.delay) >= late)) {
