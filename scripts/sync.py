@@ -931,10 +931,18 @@ def main() -> None:
     long_url = f"https://www.youtube.com/feeds/videos.xml?playlist_id={yt_cfg['longFormPlaylistId']}"
     shorts_url = f"https://www.youtube.com/feeds/videos.xml?playlist_id={yt_cfg['shortsPlaylistId']}"
 
-    print(f"Fetching long-form feed: {long_url}")
-    long_entries = fetch_rss_entries(long_url, is_short=False)
-    print(f"Fetching Shorts feed: {shorts_url}")
-    short_entries = fetch_rss_entries(shorts_url, is_short=True)
+    def feed_or_keep(url: str, is_short: bool, label: str) -> list[dict[str, Any]]:
+        # If YouTube's feed is still down after the retries, keep the videos we already have
+        # and let the rest of the site build and deploy, instead of failing the whole run.
+        print(f"Fetching {label} feed: {url}")
+        try:
+            return fetch_rss_entries(url, is_short=is_short)
+        except (urllib.error.URLError, TimeoutError, ET.ParseError) as e:
+            print(f"::warning::YouTube {label} feed unavailable ({e}); keeping the saved videos this run")
+            return []
+
+    long_entries = feed_or_keep(long_url, False, "long-form")
+    short_entries = feed_or_keep(shorts_url, True, "Shorts")
 
     gemini_key = os.environ.get("GEMINI_API_KEY", "").strip()
     openai_key = os.environ.get("OPENAI_API_KEY", "").strip()
