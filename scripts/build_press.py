@@ -132,6 +132,7 @@ SHOTS_ANDROID = [  # StayOdds 1.4.9 captures, 18 Dec 2026, Pixel 10 and Pixel 10
 
 SHOTS_WEAR = [  # StayOdds 1.4.9 Wear OS captures (18 Dec 2026) in Google's own Pixel Watch 5 render (Stephen Curry Edition, from
     # Google's product pages); sources in stayscore-app promo-artwork/wear-pixelwatch, site copies in assets/app-page/wear-149
+    ("face-photo.webp", "Pixel Watch 5 face: StayOdds complications with hotel photos, the flight board and trip weather"),
     ("flight.webp", "Pixel Watch 5: the flight board for TG 108, Bangkok to Koh Samui, in the air"),
     ("tile-stay.webp", "Pixel Watch 5 tile: staying now at Capella Bangkok, 97%"),
     ("scorecard.webp", "Pixel Watch 5: Capella Bangkok's scorecard, guests 98%, critics 95%"),
