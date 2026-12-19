@@ -1,6 +1,50 @@
 {
-  "updatedAt": "2026-12-18T10:05:22Z",
+  "updatedAt": "2026-12-19T14:19:15Z",
   "hotels": [
+    {
+      "id": "the-reykjavik-edition",
+      "name": "The Reykjavik EDITION",
+      "location": "Reykjavík",
+      "country": "Iceland",
+      "region": "Europe",
+      "lat": 64.1497906,
+      "lng": -21.9353278,
+      "brand": "EDITION",
+      "priceRange": "",
+      "reviewedDate": "2026-12-19",
+      "videoId": "VAJ18kRfdjY",
+      "inLiveFeed": true,
+      "visitedByUs": true,
+      "coverageType": "Full Review",
+      "tier": "first_hand_verified",
+      "thumbnail": "https://i.ytimg.com/vi/VAJ18kRfdjY/hqdefault.jpg",
+      "scores": {
+        "rooms": 4,
+        "grounds": 3,
+        "food": 3,
+        "service": 4,
+        "value": 5
+      },
+      "overall": 3.8,
+      "verdict": "A stylish and modern luxury stay with gorgeous design touches, though pre-arrival service left much to be desired.",
+      "standout": "The stunning Deluxe Suite upgrade and the fun Thor's hammer welcome gift.",
+      "watchOut": "Initial interactions with management were surprisingly rude before our arrival.",
+      "bookingUrl": "https://www.booking.com/searchresults.html?ss=The+Reykjavik+EDITION",
+      "bookingLinks": [
+        {
+          "channelType": "ota_affiliate",
+          "partnerName": "Booking.com",
+          "url": "https://www.booking.com/searchresults.html?ss=The+Reykjavik+EDITION",
+          "priority": 1
+        }
+      ],
+      "shorts": [],
+      "verifiedGuest": null,
+      "editorialRatings": [],
+      "youtubeReviews": [],
+      "officialAwards": [],
+      "redFlags": []
+    },
     {
       "videoId": "Zn7Ge20SNsI",
       "inLiveFeed": true,

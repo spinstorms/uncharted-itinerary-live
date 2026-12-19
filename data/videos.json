@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T13:53:11Z",
+  "updatedAt": "2026-12-19T14:19:15Z",
   "channel": {
     "channelId": "UCtSEMj7vSYDUYbDeIumnEOw",
     "handle": "@TheUnchartedItinerary",
@@ -7,9 +7,357 @@
     "longFormPlaylistId": "UULFtSEMj7vSYDUYbDeIumnEOw",
     "shortsPlaylistId": "UUSHtSEMj7vSYDUYbDeIumnEOw"
   },
-  "totalVideos": 38,
+  "totalVideos": 39,
   "totalShorts": 80,
   "videos": [
+    {
+      "id": "VAJ18kRfdjY",
+      "title": "Reykjavik EDITION Review: Iceland's ONLY Luxury Marriott… Worth £300?",
+      "url": "https://www.youtube.com/watch?v=VAJ18kRfdjY",
+      "publishedAt": "2026-12-19T14:03:47+00:00",
+      "publishedDate": "2026-12-19",
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/VAJ18kRfdjY/maxresdefault.jpg",
+      "fallbackThumbnail": "https://i3.ytimg.com/vi/VAJ18kRfdjY/hqdefault.jpg",
+      "views": 1,
+      "category": "Hotel Reviews",
+      "location": "Reykjavik, Iceland",
+      "chapters": [
+        {
+          "time": "00:00",
+          "seconds": 0,
+          "label": "Iceland's only luxury Marriott"
+        },
+        {
+          "time": "01:02",
+          "seconds": 62,
+          "label": "The entrance"
+        },
+        {
+          "time": "01:53",
+          "seconds": 113,
+          "label": "The lobby"
+        },
+        {
+          "time": "02:47",
+          "seconds": 167,
+          "label": "The bar"
+        },
+        {
+          "time": "03:13",
+          "seconds": 193,
+          "label": "Northern lights wall"
+        },
+        {
+          "time": "03:45",
+          "seconds": 225,
+          "label": "Deluxe Suite tour"
+        },
+        {
+          "time": "06:45",
+          "seconds": 405,
+          "label": "Room score"
+        },
+        {
+          "time": "07:18",
+          "seconds": 438,
+          "label": "Thor's hammer welcome gift"
+        },
+        {
+          "time": "08:49",
+          "seconds": 529,
+          "label": "Service score (and a rude manager)"
+        },
+        {
+          "time": "09:48",
+          "seconds": 588,
+          "label": "Tides restaurant"
+        },
+        {
+          "time": "10:41",
+          "seconds": 641,
+          "label": "Lunch with free hotel credit"
+        },
+        {
+          "time": "11:05",
+          "seconds": 665,
+          "label": "Food score"
+        },
+        {
+          "time": "11:36",
+          "seconds": 696,
+          "label": "The spa"
+        },
+        {
+          "time": "12:04",
+          "seconds": 724,
+          "label": "Rooftop bar"
+        },
+        {
+          "time": "12:23",
+          "seconds": 743,
+          "label": "Vibe score"
+        },
+        {
+          "time": "12:51",
+          "seconds": 771,
+          "label": "Blue Lagoon at night"
+        },
+        {
+          "time": "13:54",
+          "seconds": 834,
+          "label": "Value and final verdict"
+        }
+      ],
+      "summary": {
+        "tldr": "We experienced a rough start when the manager was rude to us before arrival, but a surprise free suite upgrade and a Thor's hammer full of sweets turned things around. At around £300 a night, Iceland's only luxury Marriott gave us quite a mixed bag of experiences.",
+        "highlights": [
+          "Surprise complimentary upgrade to the spacious Deluxe Suite",
+          "Creative welcome gift featuring a Thor's hammer filled with sweets",
+          "Dining at Tides restaurant using our free hotel credit",
+          "Stunning design elements including the striking northern lights wall"
+        ],
+        "bestFor": "Luxury travelers seeking a stylish design-forward base in Iceland",
+        "aiGenerated": true,
+        "model": "gemini-flash-lite-latest"
+      },
+      "affiliateLinks": [
+        {
+          "title": "⭐ Our scores: Room 4/5 · Service 4/5 · Food 3/5 · Vibe 3/5 · Value 5/5",
+          "section": "Promotions & Codes",
+          "category": "Travel & Perks",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "",
+          "url": "https://stayodds.com/stayodds/the-reykjavik-edition/"
+        },
+        {
+          "title": "🏨 Compare nearly 4,000 verified luxury hotels on StayOdds — one clear St",
+          "section": "Promotions & Codes",
+          "category": "Hotels & Booking",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "",
+          "url": "https://stayodds.com"
+        },
+        {
+          "title": "📲 Get the free StayOdds App (iPhone, iPad, Mac & Apple Watch — Android) ",
+          "section": "Promotions & Codes",
+          "category": "Hotels & Booking",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "",
+          "url": "https://stayodds.com/app/"
+        },
+        {
+          "title": "🗺️ Explore nearly 4,000 luxury hotels on the interactive StayOdds World ",
+          "section": "Promotions & Codes",
+          "category": "Hotels & Booking",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "",
+          "url": "https://stayodds.com/hotels/"
+        },
+        {
+          "title": "🎁 All Travel Deals, eSIM Discount Codes & Our Full Packing Gear",
+          "section": "Promotions & Codes",
+          "category": "Travel & Perks",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "",
+          "url": "https://live.uncharteditinerary.com/links/"
+        },
+        {
+          "title": "Holafly Unlimited Travel eSIM",
+          "section": "Promotions & Codes",
+          "category": "eSIM & Travel",
+          "badge": "Discount Code",
+          "buttonLabel": "Get Holafly Discount",
+          "promoCode": "TRIPREADY",
+          "url": "https://holafly.sjv.io/Tripready"
+        },
+        {
+          "title": "Saily eSIM (by Nord Security)",
+          "section": "Promotions & Codes",
+          "category": "Travel & Perks",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "TRIPREADY",
+          "url": "https://saily.tpx.lu/bIVFTBvq"
+        },
+        {
+          "title": "Airalo Global & Regional eSIMs",
+          "section": "Promotions & Codes",
+          "category": "Travel & Perks",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "",
+          "url": "https://airalo.tpx.lu/WSdkjcJz"
+        },
+        {
+          "title": "Klook Travel Activities & Airport Transfers",
+          "section": "Promotions & Codes",
+          "category": "Travel & Perks",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "",
+          "url": "https://klook.tpx.lu/TsCmTC1L"
+        },
+        {
+          "title": "American Express Preferred Rewards Gold (UK)",
+          "section": "Promotions & Codes",
+          "category": "Points & Cards",
+          "badge": "Bonus Points",
+          "buttonLabel": "Claim Referral Bonus",
+          "promoCode": "",
+          "url": "https://americanexpress.com/en-gb/referral/gold-credit?ref=oLIVEK1B4w"
+        },
+        {
+          "title": "Marriott Bonvoy Currensea Debit Card",
+          "section": "Promotions & Codes",
+          "category": "Points & Cards",
+          "badge": "Up to 2,000 Bonus Pts",
+          "buttonLabel": "Get Card & Bonus",
+          "promoCode": "OKM2ZH",
+          "url": "https://marriottbonvoy.currensea.co.uk/refer-a-friend?utm_source=refer-a-friend&friend-referral-code=OKM2ZH"
+        },
+        {
+          "title": "Wise Multi-Currency Travel Card (spend abroad with zero hidden FX fees)",
+          "section": "Promotions & Codes",
+          "category": "Travel & Perks",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "",
+          "url": "https://wise.com/invite/dic/oliverarrashk"
+        },
+        {
+          "title": "Full Pocket 4P vs Luna Ultra review",
+          "section": "Promotions & Codes",
+          "category": "Travel & Perks",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "",
+          "url": "https://live.uncharteditinerary.com/cameras/"
+        },
+        {
+          "title": "Insta360 Luna Ultra Standard Kit",
+          "section": "Shopping & Gear",
+          "category": "Camera & Travel Gear",
+          "badge": "Filming Gear",
+          "buttonLabel": "Shop on Amazon",
+          "promoCode": "",
+          "url": "https://link.amazon/B0fpiIMTi"
+        },
+        {
+          "title": "Insta360 Luna Ultra Creator Kit (Black)",
+          "section": "Shopping & Gear",
+          "category": "Camera & Travel Gear",
+          "badge": "Filming Gear",
+          "buttonLabel": "Shop on Amazon",
+          "promoCode": "",
+          "url": "https://link.amazon/B03YstgcC"
+        },
+        {
+          "title": "Insta360 Luna Ultra Creator Kit (White)",
+          "section": "Shopping & Gear",
+          "category": "Camera & Travel Gear",
+          "badge": "Filming Gear",
+          "buttonLabel": "Shop on Amazon",
+          "promoCode": "",
+          "url": "https://link.amazon/B09TARLyD"
+        },
+        {
+          "title": "Insta360 Luna Ultra Wide Angle Lens",
+          "section": "Shopping & Gear",
+          "category": "Camera & Travel Gear",
+          "badge": "Filming Gear",
+          "buttonLabel": "Shop on Amazon",
+          "promoCode": "",
+          "url": "https://link.amazon/B00hjVInJ"
+        },
+        {
+          "title": "Insta360 Luna Ultra Battery Handle",
+          "section": "Shopping & Gear",
+          "category": "Camera & Travel Gear",
+          "badge": "Filming Gear",
+          "buttonLabel": "Shop on Amazon",
+          "promoCode": "",
+          "url": "https://link.amazon/B0cxr0rKz"
+        },
+        {
+          "title": "DJI Osmo Pocket 4P Vlog Combo (Black)",
+          "section": "Shopping & Gear",
+          "category": "Camera & Travel Gear",
+          "badge": "Filming Gear",
+          "buttonLabel": "Shop on Amazon",
+          "promoCode": "",
+          "url": "https://link.amazon/B0i23UUah"
+        },
+        {
+          "title": "DJI Osmo Pocket 4P Vlog Combo (Pearl White)",
+          "section": "Shopping & Gear",
+          "category": "Camera & Travel Gear",
+          "badge": "Filming Gear",
+          "buttonLabel": "Shop on Amazon",
+          "promoCode": "",
+          "url": "https://link.amazon/B0cFNVPHy"
+        },
+        {
+          "title": "DJI Osmo Pocket Creator Combo",
+          "section": "Shopping & Gear",
+          "category": "Camera & Travel Gear",
+          "badge": "Filming Gear",
+          "buttonLabel": "Shop on Amazon",
+          "promoCode": "",
+          "url": "https://link.amazon/B09YrzbtD"
+        },
+        {
+          "title": "DJI Mic Mini 2 Wireless Microphone",
+          "section": "Shopping & Gear",
+          "category": "Camera & Travel Gear",
+          "badge": "Filming Gear",
+          "buttonLabel": "Shop on Amazon",
+          "promoCode": "",
+          "url": "https://link.amazon/B0fl4hwFa"
+        },
+        {
+          "title": "Fuse Energy UK",
+          "section": "Promotions & Codes",
+          "category": "Everyday Perks",
+          "badge": "£100 Credit",
+          "buttonLabel": "Join Fuse Energy",
+          "promoCode": "OLIVER97690",
+          "url": "https://www.fuseenergy.com/"
+        },
+        {
+          "title": "Freetrade Commission-Free Investing",
+          "section": "Promotions & Codes",
+          "category": "Everyday Perks",
+          "badge": "Free Share £3–£200",
+          "buttonLabel": "Get Free Share",
+          "promoCode": "OLIVER97690",
+          "url": "https://magic.freetrade.io/join/oliver/238af2d9"
+        },
+        {
+          "title": "Epidemic Sound — Royalty-Free Music",
+          "section": "Promotions & Codes",
+          "category": "Creator Offers",
+          "badge": "Free Trial Referral",
+          "buttonLabel": "Try Epidemic Sound",
+          "promoCode": "",
+          "url": "https://www.epidemicsound.com/referral/vo2tr9/"
+        },
+        {
+          "title": "TubeBuddy — YouTube Growth Tool",
+          "section": "Promotions & Codes",
+          "category": "Creator Offers",
+          "badge": "Creator Offer",
+          "buttonLabel": "Explore TubeBuddy",
+          "promoCode": "",
+          "url": "https://www.tubebuddy.com/Techinthecar"
+        }
+      ]
+    },
     {
       "id": "Zn7Ge20SNsI",
       "title": "Is This Bingin’s Best Hidden Villa? | Aluka Bingin & Klive Beach Club",
@@ -5903,7 +6251,7 @@
       "isShort": false,
       "thumbnail": "https://i.ytimg.com/vi/3ll3ENeUxJg/maxresdefault.jpg",
       "fallbackThumbnail": "https://i4.ytimg.com/vi/3ll3ENeUxJg/hqdefault.jpg",
-      "views": 7341,
+      "views": 7342,
       "category": "Hotel Reviews",
       "location": "Seminyak, Bali",
       "chapters": [
@@ -9282,7 +9630,7 @@
       "isShort": true,
       "thumbnail": "https://i.ytimg.com/vi/ZYDTtxDNhRY/hqdefault.jpg",
       "fallbackThumbnail": "https://i3.ytimg.com/vi/ZYDTtxDNhRY/hqdefault.jpg",
-      "views": 1205,
+      "views": 1208,
       "category": "Maldives",
       "location": "Maldives",
       "chapters": [],
@@ -11306,7 +11654,7 @@
       "isShort": true,
       "thumbnail": "https://i.ytimg.com/vi/HuVQ-ijhu6o/hqdefault.jpg",
       "fallbackThumbnail": "https://i1.ytimg.com/vi/HuVQ-ijhu6o/hqdefault.jpg",
-      "views": 1273,
+      "views": 1274,
       "category": "Maldives",
       "location": "Maldives",
       "chapters": [],
