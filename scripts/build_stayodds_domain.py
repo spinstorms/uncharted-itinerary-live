@@ -864,11 +864,16 @@ def main() -> None:
     app_css = ('<style id="so-app-pill-css">.nav-app-pill{display:inline-flex;align-items:center;gap:6px;background:#141210;color:#fff!important;'
                'border-radius:999px;padding:9px 15px;font-weight:800;font-size:14px;text-decoration:none!important;white-space:nowrap;'
                'margin-right:8px;box-shadow:0 4px 12px rgba(20,18,16,.18)}.nav-app-pill:hover{background:#E8501A}'
+               '.nav-app-pill .so-apple-ic{display:inline-flex}.nav-app-pill .so-play-ic{display:none;height:15px;width:auto}'
+               '.so-android .nav-app-pill .so-apple-ic{display:none}.so-android .nav-app-pill .so-play-ic{display:block}'
                '@media (max-width:640px){.nav-app-pill{padding:8px 11px;font-size:13px;margin-right:6px}.nav-app-pill .t-long{display:none}}'
                '@media (min-width:641px) and (max-width:1399px){.nav-app-pill .t-long{display:none}}@media (min-width:1400px),(max-width:640px){.nav-app-pill .t-short{display:none}}'
                '.so-foot-app{display:flex;flex-wrap:wrap;gap:10px 18px;justify-content:center;margin:14px auto 0;font-weight:700}'
                '.so-foot-app a{color:inherit}</style>')
-    pill = (f'<a class="nav-app-pill" href="/app/">{apple}<span class="t-long">Get the app</span><span class="t-short">App</span></a>')
+    # Android phones see the Google Play logo (cut from Google's official badge), everyone else Apple's (Oliver, 19 Dec 2026)
+    play = '<img class="so-play-ic" src="/assets/app-page/store/google-play-logo.webp?v=1" width="43" height="48" alt="" />'
+    pill = (f'<a class="nav-app-pill" href="/app/"><span class="so-apple-ic">{apple}</span>{play}<span class="t-long">Get the app</span><span class="t-short">App</span></a>'
+            '<script>if(/Android/i.test(navigator.userAgent))document.documentElement.classList.add("so-android")</script>')
     _H2H_ICO = ('<svg class="so-ico" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" '
                 'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4l-4 4 4 4M3 8h12M17 12l4 4-4 4M21 16H9"/></svg>')
     _PERKS_ICO = ('<svg class="so-ico" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" '
