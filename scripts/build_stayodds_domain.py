@@ -926,6 +926,51 @@ def main() -> None:
                 text = text.replace("</head>", app_css + "</head>", 1)
             page.write_text(text, encoding="utf-8")
 
+    # every page: a slim "better in the app" bar at the very top with the official store badges (Oliver, 19 Dec 2026:
+    # the best experience is the app). Phones see only their own store's badge, computers both; iPhone Safari already
+    # shows Apple's own Smart App Banner (apple-itunes-app above), so the bar stays hidden there. Hidden in ?embed=1
+    # views (the app opens some pages inside itself) and for the rest of the visit once closed.
+    app_bar = (
+        '<style id="so-appbar-css">.so-appbar{display:flex;align-items:center;gap:10px;justify-content:center;flex-wrap:wrap;'
+        'background:#141210;color:#fff;padding:8px 44px 8px 16px;position:relative;font:600 15px/1.3 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;z-index:60}'
+        '.so-appbar[hidden]{display:none}.so-appbar .so-appbar-t{margin-right:4px}.so-appbar .so-appbar-t b{font-weight:800}'
+        '.so-appbar .so-appbar-t span{opacity:.75;font-weight:600}'
+        '.so-appbar a{display:block;line-height:0;border-radius:7px}.so-appbar img{display:block;height:40px;width:auto}'
+        '.so-appbar button{position:absolute;right:8px;top:50%;transform:translateY(-50%);width:32px;height:32px;border:0;border-radius:999px;'
+        'background:transparent;color:#fff;opacity:.7;font-size:22px;line-height:1;cursor:pointer}.so-appbar button:hover{opacity:1}'
+        '@media (max-width:640px){.so-appbar{justify-content:space-between;flex-wrap:nowrap;font-size:14px;padding-left:12px}.so-appbar .so-appbar-t span{display:none}}'
+        '</style>'
+        '<div class="so-appbar" id="soAppBar" role="region" aria-label="Get the StayOdds app" hidden>'
+        '<span class="so-appbar-t"><b>StayOdds is better in the app.</b> <span>Free on iPhone, iPad and Android.</span></span>'
+        '<a class="so-ab-ios" href="https://apps.apple.com/app/id6839838086" target="_blank" rel="noopener">'
+        '<img src="/assets/app-page/store/badge-app-store.webp?v=1" width="479" height="160" alt="Download on the App Store" /></a>'
+        '<a class="so-ab-android" href="https://play.google.com/store/apps/details?id=com.stayodds.app" target="_blank" rel="noopener">'
+        '<img src="/assets/app-page/store/badge-google-play.webp?v=1" width="538" height="160" alt="Get it on Google Play" /></a>'
+        '<button type="button" aria-label="Close">&times;</button></div>'
+        '<script>(function(){var b=document.getElementById("soAppBar");if(!b)return;var u=navigator.userAgent,'
+        'ios=/iPhone|iPad|iPod/.test(u)||(/Macintosh/.test(u)&&navigator.maxTouchPoints>1),and=/Android/i.test(u),'
+        'safari=ios&&!/CriOS|FxiOS|EdgiOS|OPiOS|GSA\//.test(u),closed=false;'
+        'try{closed=sessionStorage.getItem("soAppBarClosed")==="1"}catch(e){}'
+        'if(closed||safari||/[?&]embed=1/.test(location.search))return;'
+        'if(ios)b.querySelector(".so-ab-android").remove();if(and)b.querySelector(".so-ab-ios").remove();b.hidden=false;'
+        'b.querySelector("button").addEventListener("click",function(){b.remove();try{sessionStorage.setItem("soAppBarClosed","1")}catch(e){}});})();</script>'
+    )
+    n_bar = 0
+    for page in DIST.rglob("*.html"):
+        rel = page.relative_to(DIST).as_posix()
+        if rel.split("/")[0] in ("app", "link") or rel.split("/")[1:2] in (["app"], ["link"]):
+            continue  # the app page has the badges at the top already; /link is the app's sync hand-off
+        text = page.read_text(encoding="utf-8")
+        if "so-appbar" in text or 'http-equiv="refresh"' in text:
+            continue
+        m_body = re.search(r"<body\b[^>]*>", text)
+        if not m_body:
+            continue
+        text = text[: m_body.end()] + "\n" + app_bar + text[m_body.end():]
+        page.write_text(text, encoding="utf-8")
+        n_bar += 1
+    print(f"App bar added to {n_bar} pages")
+
     print(
         f"BUILT STAYODDS.COM BUNDLE -> {DIST}\n"
         f"  Root comparator: /index.html + /compare/ alias\n"
