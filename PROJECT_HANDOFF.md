@@ -1581,3 +1581,12 @@ Done:
 
 ### 18 Dec later (still on BA612)
 - App: Watch/widgets get the new departure time + delayMinutes; a late take-off with no landing estimate moves the landing (app, Lock Screen, server pushes); open flight screens redraw as soon as data changes; N170 Apple Watch "We're delayed" (next build). Full list for Claude Code: stayscore-app CLAUDE_HANDOVER.md, "18 Dec 2026" block at the top.
+
+## 19 Dec 2026 — StayOdds app: flights into the right part of a trip, new-trip option, weather along the way (OTA eb08750)
+Done:
+1. lib/legSlots.ts: one rule for every trip. Journeys leaving from by the stays are Going home, landing by them Getting there; with no positions, a flight after the trip's first day is never Getting there. Wrongly placed journeys move by themselves (readTripMeta and the trip planner).
+2. lib/flightTrips.ts matchTrip: a mid-stay flight is the flight home once the trip has started.
+3. Add a flight: "Start a new trip with this flight" checkbox, "New trip" chip, "Start a new trip" in the add/replace alert.
+4. Weather: connection and landing cities (e.g. Warsaw, London) on the planner weather card/page and the Flights weather button.
+Left:
+- Live Activity / widget weather for connection cities needs native code (next build).
