@@ -14,6 +14,7 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 6. Lines older than 12 hours with no commit from that session can be treated as finished.
 
 ## Now
+- 2026-12-19 · Claude Code (Mac) "app store badges": official App Store + Google Play badges, same height, on /app (stayodds-src/app/index.html, assets/app-page/store/badge-*).
 
 
 
