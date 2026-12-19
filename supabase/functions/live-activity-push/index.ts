@@ -294,8 +294,40 @@ async function pushStart(row: Row, jwt: string): Promise<number> {
     headers: { authorization: `bearer ${jwt}`, "apns-topic": TOPIC, "apns-push-type": "liveactivity", "apns-priority": "10" },
     body: JSON.stringify({ aps }),
   });
-  await db().from("live_activity_pushes").delete().eq("token", row.token);
+  // kept (marked sent) until the flight lands, not deleted: the card Apple starts registers its own update token with
+  // only what's on the card, no flight number or date, so the 5-minute look-ups never ran and the gate never arrived
+  // (Oliver 19 Dec, LO 492: gate E20 known, Lock Screen "Gate –"). register fills those in from this row.
+  if (res.status === 200) await db().from("live_activity_pushes").update({ state: { kind: "sent", payload: p } }).eq("token", row.token);
+  else await db().from("live_activity_pushes").delete().eq("token", row.token);
   return res.status;
+}
+
+// The flight details a card needs for its look-ups (flight number, local date, airports, timetable times), from the
+// push-to-start row Apple's card came from. Matched on the card's flight code and departure time.
+async function enrichFromStart(state: Record<string, any>, flightCode: unknown, departAt: number | null): Promise<Record<string, any>> {
+  if (state.flightNumber && state.flightDate) return state;
+  const code = typeof flightCode === "string" ? flightCode.trim() : "";
+  if (!code) return state;
+  const { data } = await db().from("live_activity_pushes").select("state,depart_at,arrive_at").like("token", "start:%").limit(200);
+  const hit = ((data ?? []) as Row[]).find((r) => {
+    const p = (r.state as any)?.payload;
+    if (!p || String(p.flightCode ?? "").trim() !== code) return false;
+    const d = r.depart_at ? Date.parse(r.depart_at) : NaN;
+    return departAt == null || !Number.isFinite(d) || Math.abs(d - departAt) < 6 * 60 * MIN;
+  });
+  const p = (hit?.state as any)?.payload;
+  if (!p) return state;
+  return {
+    ...state,
+    flightNumber: state.flightNumber ?? p.flightNumber ?? code.split(" · ")[0],
+    flightDate: state.flightDate ?? p.flightDate ?? null,
+    fromCode: state.fromCode ?? p.fromCode ?? null,
+    toCode: state.toCode ?? p.toCode ?? null,
+    schedDepartAt: state.schedDepartAt ?? (hit!.depart_at ? Date.parse(hit!.depart_at) : null),
+    schedArriveAt: state.schedArriveAt ?? (hit!.arrive_at ? Date.parse(hit!.arrive_at) : null),
+    homeArriveBase: state.homeArriveBase ?? p.homeArrive ?? null,
+    gate: state.gate ?? p.gate ?? null,
+  };
 }
 
 Deno.serve(async (req) => {
@@ -316,7 +348,9 @@ Deno.serve(async (req) => {
     const iso = (v: unknown) => (typeof v === "number" && Number.isFinite(v) ? new Date(v).toISOString() : null);
     // flights only up to 2 days away and no longer than a day in the air: keeps the table (and pushes) small
     if (target > Date.now() + 48 * 60 * MIN) return json({ ok: false, reason: "too far ahead" });
-    const state = typeof body.state === "object" && body.state ? body.state : {};
+    const given = typeof body.state === "object" && body.state ? body.state : {};
+    // a card Apple started by itself sends no flight number or date: take them from the row that started it
+    const state = await enrichFromStart({ ...given, flightCode: given.flightCode ?? body.flightCode ?? null }, body.flightCode, typeof body.departAt === "number" ? body.departAt : null).catch(() => given);
     const { error } = await db().from("live_activity_pushes").upsert({
       token,
       state,
@@ -387,8 +421,13 @@ Deno.serve(async (req) => {
         const due = Date.parse(row.target_at) <= now;
         const over = (row.arrive_at ? Date.parse(row.arrive_at) : Date.parse(row.depart_at ?? row.target_at) + 3 * 60 * MIN) < now;
         if (over) await db().from("live_activity_pushes").delete().eq("token", row.token);
+        else if ((row.state as any)?.kind === "sent") { /* already started; kept for register's look-up */ }
         else if (due && (await pushStart(row, jwt).catch(() => 0)) === 200) started++;
         continue;
+      }
+      if (!(row.state as any)?.flightNumber && (row.state as any)?.flightCode) {
+        const st = await enrichFromStart(row.state as Record<string, any>, (row.state as any).flightCode, row.depart_at ? Date.parse(row.depart_at) : null).catch(() => null);
+        if (st && st.flightNumber) { await db().from("live_activity_pushes").update({ state: st }).eq("token", row.token); row.state = st; }
       }
       const fresh = await refreshFromFlightData(row).catch(() => ({ row } as { row: Row; alert?: { title: string; body: string }; changed?: boolean }));
       if (row.token.startsWith("fcm:")) {
