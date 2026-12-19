@@ -36,6 +36,7 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 
 ## Done
+- 2026-12-19 · cloud chat "LO 1285 fixes": DONE (stayscore-app 8026ac5, 08b094e, OTAs). Lock Screen city name, UK & UK label, no Early after late take-off, Flighty follow zoom, offline satellite strip (lib/satelliteCorridor.ts), trip map transfer join; native N184 watch delay cap, N186 Android Live Update badges. See TEST_PLAN_19DEC.md 16–17.
 - 2026-12-19 · Claude Code (Mac) "wallet cards": DONE (stayscore-app e4d9a1f2, wallet-pass deployed). Flight Wallet cards get Flightradar24, airport directions, explore links and an Open StayOdds button; Google flight card in airline colour with its logo. Google Wallet publishing access requested (In review).
 - 2026-12-19 · cloud chat "flights into trips + flight weather": DONE (stayscore-app eb08750, OTA). Journeys go to Getting there / Going home by airports then dates for every trip and wrong ones move themselves; Add a flight can start a new trip; trip weather adds connection and landing cities.
 - 2026-12-19 · Claude Code (Mac) "app bar guide link": DONE. The "better in the app" bar now has a "See what it can do" link to /guide/ (hidden on /guide/ itself; under the headline on phones). scripts/build_stayodds_domain.py.
