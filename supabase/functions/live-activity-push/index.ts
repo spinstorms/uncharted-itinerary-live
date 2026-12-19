@@ -389,11 +389,21 @@ Deno.serve(async (req) => {
     await db().from("live_activity_pushes").delete().like("token", `start:${token}:%`);
     const rows: Record<string, unknown>[] = [];
     let n = 0;
-    for (const f of flights) {
+    // in time order, so a connection knows the flight before it
+    const sorted = [...flights].sort((a: any, b: any) => Number(a?.departAt) - Number(b?.departAt));
+    let prevLand: number | null = null;
+    for (const f of sorted) {
       const dep = Number(f?.departAt), arr = f?.arriveAt == null ? null : Number(f.arriveAt);
-      if (!Number.isFinite(dep) || dep < now || dep > now + 8 * 24 * 60 * MIN || typeof f?.payload !== "object") continue;
+      if (!Number.isFinite(dep) || dep < now - 6 * 60 * MIN || dep > now + 8 * 24 * 60 * MIN || typeof f?.payload !== "object") continue;
+      const land = arr && Number.isFinite(arr) && arr > dep ? arr : dep + 3 * 60 * MIN;
+      // a connection (the flight before lands within 12 hours of this one leaving): its card starts when that flight
+      // lands, not 12 hours ahead with both cards on the Lock Screen at once (Oliver 19 Dec, TOS → WAW → LHR)
+      const after = prevLand != null && prevLand < dep && prevLand > dep - 12 * 60 * MIN ? prevLand + 5 * MIN : null;
+      prevLand = land;
+      // only cards still to come: a flight leaving within 30 minutes (or gone) has the app's own card
+      if (dep < now + 30 * MIN) continue;
       const base = { state: { kind: "start", payload: f.payload }, depart_at: new Date(dep).toISOString(), arrive_at: arr && Number.isFinite(arr) && arr > dep ? new Date(arr).toISOString() : null };
-      rows.push({ ...base, token: `start:${token}:${n++}`, target_at: new Date(Math.max(now, dep - 12 * 60 * MIN)).toISOString() });
+      rows.push({ ...base, token: `start:${token}:${n++}`, target_at: new Date(Math.max(now, after ?? dep - 12 * 60 * MIN)).toISOString() });
       if (arr && arr - dep > 7 * 60 * MIN) rows.push({ ...base, token: `start:${token}:${n++}`, target_at: new Date(dep + 7 * 60 * MIN).toISOString() });
     }
     if (rows.length) {
