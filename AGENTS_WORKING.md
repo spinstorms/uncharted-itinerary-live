@@ -14,6 +14,7 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 6. Lines older than 12 hours with no commit from that session can be treated as finished.
 
 ## Now
+- 2026-12-19 · Claude Code (Mac) "wallet cards": Google Wallet publishing access (console) + tracking links/airline colours on flight Wallet cards. Files: stayscore-app supabase/functions/wallet-pass/* only.
 - 2026-12-19 · Claude Code (Mac) "19 Dec test plan QA": testing and fixing stayscore-app TEST_PLAN_19DEC.md items (flights in trips, flight cards, Live Activity, watch complications N176-N178). Files: stayscore-app lib/flightTrips.ts, lib/legSlots.ts, lib/liveFlight.ts, lib/tripBags.ts, components/FlightsScreen.tsx, TripsBuilderScreen.tsx, trips/*, TripBagsCard.tsx, targets/watch-widgets, targets/wear, targets/widgets, TEST_PLAN_19DEC.md; server supabase/functions/live-activity-push if needed.
 
 
