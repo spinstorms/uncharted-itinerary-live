@@ -259,7 +259,10 @@ async function route(from: string, to: string, date: string | null): Promise<Res
     return json({ status: "route", ...cached.payload });
   }
   const daysOut = (Date.parse(`${date}T12:00:00Z`) - Date.now()) / (24 * HOUR);
-  if (daysOut < -1) return json({ status: "estimate", reason: "past" });
+  // flights already flown can be added too (Oliver 19 Dec, Tromsø: "I can't add a flight in the past"): up to a year back,
+  // from AeroDataBox's history only (Aviationstack's live list holds yesterday and today, so it isn't asked)
+  if (daysOut < -366) return json({ status: "estimate", reason: "past" });
+  const past = daysOut < -1;
   // AeroDataBox: that date's departure boards at the first airport, filtered to the second
   const adb = await adbRoute(from, to, date, sbUrl, sbKey);
   if (adb.flights && adb.flights.length) {
@@ -272,6 +275,7 @@ async function route(from: string, to: string, date: string | null): Promise<Res
   }
   // the boards were read and hold no flight to that airport: say so (no Aviationstack call needed)
   if (adb.flights && adb.rows > 0) return json({ status: "estimate", reason: "not_found", seen: { rows: adb.rows, source: "aerodatabox" } });
+  if (past) return json({ status: "estimate", reason: "past", code: adb.status });
   if (!apiKey) return json({ status: "estimate", reason: adb.status === 429 ? "cap_reached" : "api_error", code: adb.status });
   // today: the live list (it holds yesterday and today only); any later date: the future timetable
   const today = new Date().toISOString().slice(0, 10);
