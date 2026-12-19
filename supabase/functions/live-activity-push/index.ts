@@ -85,7 +85,12 @@ async function refreshFromFlightData(row: Row): Promise<{ row: Row; alert?: { ti
   const delay = act != null && sch != null ? Math.max(0, Math.round(act - sch)) : Math.max(0, Math.round(l.depart?.delay ?? 0));
   // a late take-off with no landing estimate lands that much later too, as in the app (BA612, 18 Dec)
   const noArr = l.arrive?.delay == null && (!l.arrive?.estimated || l.arrive.estimated === l.arrive.scheduled);
-  const arrDelay = Math.max(0, Math.round(l.arrive?.delay ?? 0)) || (noArr && delay >= 15 ? delay : 0);
+  const arrDelay0 = Math.max(0, Math.round(l.arrive?.delay ?? 0)) || (noArr && delay >= 15 ? delay : 0);
+  // after a late take-off the landing can't come sooner than the timetable's flying time allows (about 20 minutes can
+  // be made up): LO 1285 on 19 Dec took off 39 min late but the data still said 22:04, so the card said "Landed" in the
+  // air. For every flight: once it has taken off, it lands at least (take-off delay - 20) minutes late.
+  const tookOff = !!(l.depart?.runway || l.depart?.actual) || l.flightStatus === "active" || l.flightStatus === "landed";
+  const arrDelay = l.flightStatus !== "landed" && tookOff ? Math.max(arrDelay0, delay - 20) : arrDelay0;
   const term = l.arrive?.terminal ? String(l.arrive.terminal).trim() : "";
   // "12:55 at home" moves with the landing (BA612 18 Dec: the card said 14:05 in Tromsø but still 12:55 at home)
   const estMin = isoMin(l.arrive?.estimated), schMinA = isoMin(l.arrive?.scheduled);
@@ -96,7 +101,10 @@ async function refreshFromFlightData(row: Row): Promise<{ row: Row; alert?: { ti
   const next: Record<string, unknown> = {
     delayMinutes: delay >= 5 ? delay : 0,
     departNew: delay >= 5 ? hhmm(l.depart?.actual || l.depart?.estimated) : "",
-    arriveNew: arrDelay >= 5 && l.arrive?.estimated && l.arrive.estimated !== l.arrive.scheduled ? hhmm(l.arrive.estimated) : noArr && arrDelay >= 15 && l.arrive?.scheduled ? new Date(Date.parse(l.arrive.scheduled + "Z") + arrDelay * MIN).toISOString().slice(11, 16) : "",
+    arriveNew: arrDelay > arrDelay0 && arrDelay >= 5 && l.arrive?.scheduled ? new Date(Date.parse(l.arrive.scheduled + "Z") + arrDelay * MIN).toISOString().slice(11, 16) : arrDelay >= 5 && l.arrive?.estimated && l.arrive.estimated !== l.arrive.scheduled ? hhmm(l.arrive.estimated) : noArr && arrDelay >= 15 && l.arrive?.scheduled ? new Date(Date.parse(l.arrive.scheduled + "Z") + arrDelay * MIN).toISOString().slice(11, 16) : "",
+    // the stage from the flight data, so the card never says "Landed" while the flight is in the air (and never stays
+    // "in the air" more than 20 minutes past the landing time if the data stops)
+    phase: l.flightStatus === "landed" ? "landed" : tookOff && Number.isFinite(schedArr) && Date.now() < schedArr + (arrDelay + 20) * MIN ? "air" : "",
     ...(l.depart?.gate ? { gate: String(l.depart.gate) } : {}),
     ...(l.arrive?.baggage ? { baggage: String(l.arrive.baggage) } : {}),
     ...(term ? { arriveTerminal: /^\d+[A-Z]?$/i.test(term) ? `T${term}` : term } : {}),
@@ -218,6 +226,7 @@ async function push(row: Row, jwt: string, alert?: { title: string; body: string
   if (typeof st.delayMinutes === "number") contentState.delayMinutes = st.delayMinutes;
   for (const k of ["departNew", "arriveNew", "baggage", "arriveTerminal", "wxTemp", "wxSymbol", "wxWords"]) if (typeof st[k] === "string" && st[k]) contentState[k] = st[k];
   if (st.cancelled === true) contentState.cancelled = true;
+  if (st.phase === "air" || st.phase === "landed") contentState.phase = st.phase;
   const aps: Record<string, unknown> = {
     timestamp: Math.floor(now / 1000),
     event: ending ? "end" : "update",
