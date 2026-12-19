@@ -1591,3 +1591,8 @@ Done:
 4. Weather: connection and landing cities (e.g. Warsaw, London) on the planner weather card/page and the Flights weather button.
 Left:
 - Live Activity / widget weather for connection cities needs native code (next build).
+
+## 19 Dec 2026 (later) — test plan for the day's StayOdds changes
+Done: past flights can be added (flight-status route look-ups up to a year back), delay button reworded, In the air once departure passes, offline flight map zoom, map button labels on long press, watch complications N176/N177 (Apple Watch + Wear OS), Passport glow on Android.
+Left: Claude Code on Oliver's Mac works through spinstorms/stayscore-app TEST_PLAN_19DEC.md (iPhone, Duo, Android, Pixel Fold), compiles N176/N177 locally, fixes anything failing as OTA. Live Activity redesign waits for Oliver's pick from the mockup canvas.
+
