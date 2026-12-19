@@ -14,7 +14,6 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 6. Lines older than 12 hours with no commit from that session can be treated as finished.
 
 ## Now
-- 2026-12-19 · Claude Code (Mac) "wallet cards": Google Wallet publishing access (console) + tracking links/airline colours on flight Wallet cards. Files: stayscore-app supabase/functions/wallet-pass/* only.
 - 2026-12-19 · Claude Code (Mac) "19 Dec test plan QA": testing and fixing stayscore-app TEST_PLAN_19DEC.md items (flights in trips, flight cards, Live Activity, watch complications N176-N178). Files: stayscore-app lib/flightTrips.ts, lib/legSlots.ts, lib/liveFlight.ts, lib/tripBags.ts, components/FlightsScreen.tsx, TripsBuilderScreen.tsx, trips/*, TripBagsCard.tsx, targets/watch-widgets, targets/wear, targets/widgets, TEST_PLAN_19DEC.md; server supabase/functions/live-activity-push if needed.
 
 
@@ -38,6 +37,7 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 
 ## Done
+- 2026-12-19 · Claude Code (Mac) "wallet cards": DONE (stayscore-app e4d9a1f2, wallet-pass deployed). Flight Wallet cards get Flightradar24, airport directions, explore links and an Open StayOdds button; Google flight card in airline colour with its logo. Google Wallet publishing access requested (In review).
 - 2026-12-19 · cloud chat "flights into trips + flight weather": DONE (stayscore-app eb08750, OTA). Journeys go to Getting there / Going home by airports then dates for every trip and wrong ones move themselves; Add a flight can start a new trip; trip weather adds connection and landing cities.
 - 2026-12-19 · Claude Code (Mac) "app bar guide link": DONE. The "better in the app" bar now has a "See what it can do" link to /guide/ (hidden on /guide/ itself; under the headline on phones). scripts/build_stayodds_domain.py.
 - 2026-12-19 · Claude Code (Mac) "app store badges": DONE. /app uses the official App Store and Google Play badges at the same 48px height (assets/app-page/store/badge-*.webp); tab renamed "Android Foldable"; every page (not /app, /link) gets a slim "StayOdds is better in the app" bar with the badges (scripts/build_stayodds_domain.py final pass; own store only on phones, hidden in iPhone Safari, ?embed=1 and once closed). Claim released.
