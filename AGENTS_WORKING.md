@@ -15,6 +15,8 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 ## Now
 
+- 2026-12-20 14:20 · Claude Code (Mac) "1.5.6 / flights restyle": stayscore-app components/FlightsScreen.tsx (lighter type, plain rows, rail rides with the sheet) as an OTA.
+
 
 
 
