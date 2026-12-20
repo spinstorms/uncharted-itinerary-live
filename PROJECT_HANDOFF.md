@@ -4,7 +4,7 @@
 
 A summary for the next agent. Read this first; only open the files it points to.
 
-> ## 20 Dec 2026 04:00 (Claude Code Mac): app 1.5.6 replaces 1.5.5 in Apple review
+> ## 20 Dec 2026 04:00 (Claude Code Mac): app 1.5.6 replaces 1.5.5 in Apple review Later 20 Dec: island and Lock Screen tiles line up under the pill, the plane is a badge at the end of the line, and the facts beside the big value sit on one line (N203). Android and Wear 1.5.6 are on Play internal; iOS 1.5.6 is building to replace 1.5.5 in review.
 > Held-open island sizing (home never bigger than arrival, no doubled Belt, one flight and route line); countdowns and flight times in the flight colour (green, amber, red) on every surface; the plane on a line on the Android Next flight widget; Wear "Lands 11:03 UK". Android/Wear 1.5.6 to Play internal only. App repo: CLAUDE_HANDOVER.md, TEST_PLAN_19DEC.md section 22.
 >
 > ## 20 Dec 2026 03:00 (Claude Code Mac): app 1.5.5 replaces 1.5.4 in Apple review
