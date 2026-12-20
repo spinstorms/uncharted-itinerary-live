@@ -4,6 +4,9 @@
 
 A summary for the next agent. Read this first; only open the files it points to.
 
+> ## 20 Dec 2026 (Claude Code Mac): app 1.5.4 to Apple
+> Home clock on every flight surface (live-activity-push now passes homeTz/homeName/homeAway, commit 6ab57bb). App 1.5.3 stays TestFlight only; 1.5.4 (watch delay in the air moves only the landing, Next leg = Flight board with drive time and gate, then bags belt, then the hotel) submitted for App Review. Android/Wear on Play internal. Details: stayscore-app CLAUDE_HANDOVER.md and TEST_PLAN_19DEC.md section 20.
+
 > ## 18 Dec 2026 (Claude Code Mac "airport transfer web"): airport to hotel on the stayodds.com trip planner (same as app 5aacaac8)
 > 1. `/trips/` (assets/stayodds-trips.js v9, scripts/build_trips.py): for every **flight** leg, "{hotel} to the airport" (above the leg) and "Airport to {hotel}" (below) buttons, plus a solid orange map line from each airport to its hotel (clickable, with a wide invisible hit line and a navy airport dot).
 > 2. Each opens a chooser: Public transport, Drive or taxi, and Walk when under 3 km; each is a Google Maps directions link (origin airport, or the hotel for the way out) in a new tab, `target="_blank" rel="noopener"`.
