@@ -39,10 +39,6 @@ jobs:
           code=$(curl -s -o /dev/null -w '%{http_code}' -H "Authorization: Bearer $SUPABASE_ACCESS_TOKEN" "https://api.supabase.com/v1/projects/$PROJECT_REF/functions")
           echo "Supabase API answered $code"
           [ "$code" = "200" ] || { echo "::error::the token can't read this project's functions (HTTP $code)"; exit 1; }
-      - name: Android flight push key (name only, never the value)
-        run: |
-          supabase secrets list --project-ref "$PROJECT_REF" 2>&1 | awk -F"|" 'NR>2{gsub(/ /,"",$1); print "secret name:", $1}'
-          if supabase secrets list --project-ref "$PROJECT_REF" 2>/dev/null | grep -q "FCM_SERVICE_ACCOUNT"; then echo "FCM_SERVICE_ACCOUNT is set"; else echo "::warning::FCM_SERVICE_ACCOUNT is NOT set: Android flight pushes are skipped"; fi
       - name: Work out which functions
         id: which
         run: |

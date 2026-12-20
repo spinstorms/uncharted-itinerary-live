@@ -351,6 +351,15 @@ Deno.serve(async (req) => {
     return json({ error: "bad json" }, 400);
   }
 
+  // yes/no only (never the value): is the Android push key set, and can it sign in to Google? (20 Dec: the GitHub
+  // token can't list secret names, so this is how a session checks N169 without asking Oliver)
+  if (body?.action === "health") {
+    const raw = Deno.env.get("FCM_SERVICE_ACCOUNT");
+    const auth = raw ? await fcmAccessToken().catch(() => null) : null;
+    const { count } = await db().from("live_activity_pushes").select("token", { count: "exact", head: true }).like("token", "fcm:%");
+    return json({ fcmKeySet: !!raw, fcmSignIn: !!auth, fcmPhones: count ?? 0 });
+  }
+
   if (body?.action === "register") {
     const token = String(body.token ?? "");
     if (!/^[0-9a-f]{32,400}$/i.test(token)) return json({ error: "bad token" }, 400);
