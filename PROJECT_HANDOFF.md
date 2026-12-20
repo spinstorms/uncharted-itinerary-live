@@ -1596,3 +1596,6 @@ Left:
 Done: past flights can be added (flight-status route look-ups up to a year back), delay button reworded, In the air once departure passes, offline flight map zoom, map button labels on long press, watch complications N176/N177 (Apple Watch + Wear OS), Passport glow on Android.
 Left: Claude Code on Oliver's Mac works through spinstorms/stayscore-app TEST_PLAN_19DEC.md (iPhone, Duo, Android, Pixel Fold), compiles N176/N177 locally, fixes anything failing as OTA. Live Activity redesign waits for Oliver's pick from the mockup canvas.
 
+## 20 Dec 2026 01:00 (Claude Code on the Mac): one landing time, FCM health
+- supabase/functions/live-activity-push: the landing rule now matches the app's applyLiveTimes exactly (estimate or arrival delay when given; once the departure is 15+ min late, before or after take-off, never before timetable + (delay - 20) and never early). Early estimates now move the card too (they were ignored, so the card said 22:00 while the app said 21:37 on LO 1285).
+- New `{"action":"health"}` POST: `fcmKeySet`, `fcmSignIn`, `fcmPhones` (yes/no and a count, never the key). 20 Dec: true, true, 0. The GitHub SUPABASE_ACCESS_TOKEN can't list secret names (403 edge_functions_secrets_read), so use this instead.
