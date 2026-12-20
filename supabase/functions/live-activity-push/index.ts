@@ -93,7 +93,7 @@ async function refreshFromFlightData(row: Row): Promise<{ row: Row; alert?: { ti
   const estMin = isoMin(l.arrive?.estimated), schMinA = isoMin(l.arrive?.scheduled);
   const noArr = l.arrive?.delay == null && (estMin == null || estMin === schMinA);
   const fromData = estMin != null && schMinA != null && estMin !== schMinA ? Math.round(estMin - schMinA) : typeof l.arrive?.delay === "number" ? Math.round(l.arrive.delay) : noArr && delay >= 15 ? delay : 0;
-  const arrDelay = l.flightStatus !== "landed" && delay >= 15 ? Math.max(fromData, delay - 20) : fromData;
+  const arrDelay = l.flightStatus !== "landed" && delay >= 15 ? Math.max(fromData, delay - 20, 0) : fromData;
   const term = l.arrive?.terminal ? String(l.arrive.terminal).trim() : "";
   // "12:55 at home" moves with the landing (BA612 18 Dec: the card said 14:05 in Tromsø but still 12:55 at home)
   const landLate = arrDelay;
