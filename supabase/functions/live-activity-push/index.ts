@@ -226,7 +226,9 @@ async function push(row: Row, jwt: string, alert?: { title: string; body: string
   // keep what the app last knew (delay, new times, belt, cancelled), so a push never puts the old times back
   // (Oliver 11 Dec, BA800: the island and the Lock Screen disagreed after a push)
   if (typeof st.delayMinutes === "number") contentState.delayMinutes = st.delayMinutes;
-  for (const k of ["departNew", "arriveNew", "baggage", "arriveTerminal", "wxTemp", "wxSymbol", "wxWords"]) if (typeof st[k] === "string" && st[k]) contentState[k] = st[k];
+  for (const k of ["departNew", "arriveNew", "baggage", "arriveTerminal", "wxTemp", "wxSymbol", "wxWords", "homeTz", "homeName"]) if (typeof st[k] === "string" && st[k]) contentState[k] = st[k];
+  // 1.5.3: the live home clock on the card (Oliver 20 Dec: home time visible at all times); a push must not drop it
+  if (typeof st.homeAway === "boolean") contentState.homeAway = st.homeAway;
   if (st.cancelled === true) contentState.cancelled = true;
   if (st.phase === "air" || st.phase === "landed") contentState.phase = st.phase;
   const aps: Record<string, unknown> = {
