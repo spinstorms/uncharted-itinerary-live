@@ -433,6 +433,22 @@ def write_apple_app_site_association(out_dir: Path) -> None:
     wk = out_dir / ".well-known"
     wk.mkdir(parents=True, exist_ok=True)
     (wk / "apple-app-site-association").write_text(json.dumps(aasa, indent=2) + "\n", encoding="utf-8")
+    # Android App Links (20 Dec 2026, app 1.5.8): the Sync QR (/link) and hotel pages open the Android app straight
+    # away instead of a browser page. The fingerprint is a PUBLIC certificate hash: Google Play's app signing key
+    # (what Play installs carry), from Play Console > Test and release > App integrity > App signing.
+    assetlinks = [
+        {
+            "relation": ["delegate_permission/common.handle_all_urls"],
+            "target": {
+                "namespace": "android_app",
+                "package_name": "com.stayodds.app",
+                "sha256_cert_fingerprints": [
+                    "87:E1:85:F5:F8:7D:4C:C7:CD:4E:70:A6:D6:81:0E:F4:E1:FA:A5:66:D1:8D:16:29:33:8A:C7:05:3C:29:C2:75",
+                ],
+            },
+        }
+    ]
+    (wk / "assetlinks.json").write_text(json.dumps(assetlinks, indent=2) + "\n", encoding="utf-8")
 
 
 def write_pages_workflow(out_dir: Path) -> None:
