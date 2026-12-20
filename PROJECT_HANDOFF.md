@@ -4,6 +4,9 @@
 
 A summary for the next agent. Read this first; only open the files it points to.
 
+> ## 20 Dec 2026 03:00 (Claude Code Mac): app 1.5.5 replaces 1.5.4 in Apple review
+> Live countdown before take-off and a smaller live "home now" in flight on Apple Watch, Wear and the Android Next flight widget; home zone names short (EST, PST, CET, UK); Android widgets fixed on Android 16 (plain View spacers made them "Can't load widget"); Sentinel-2 satellite by OTA. Android/Wear 1.5.5 to Play internal only. App repo: CLAUDE_HANDOVER.md, TEST_PLAN_19DEC.md section 21.
+>
 > ## 20 Dec 2026 (Claude Code Mac): app 1.5.4 to Apple
 > Home clock on every flight surface (live-activity-push now passes homeTz/homeName/homeAway, commit 6ab57bb). App 1.5.3 stays TestFlight only; 1.5.4 (watch delay in the air moves only the landing, Next leg = Flight board with drive time and gate, then bags belt, then the hotel) submitted for App Review. Android/Wear on Play internal. Details: stayscore-app CLAUDE_HANDOVER.md and TEST_PLAN_19DEC.md section 20.
 
