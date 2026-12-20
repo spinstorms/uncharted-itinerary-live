@@ -14,7 +14,6 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 6. Lines older than 12 hours with no commit from that session can be treated as finished.
 
 ## Now
-- 2026-12-20 16:55 · Claude Code (Mac) "flights/motion": app-wide animations on stayscore-app branch motion-preview only (Motion.tsx + PressableBounce in ~20 screen/card files); not merged to the app branch until Oliver approves
 
 
 
