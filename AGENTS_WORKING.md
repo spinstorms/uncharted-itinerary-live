@@ -15,6 +15,8 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 ## Now
 
+- 2026-12-20 · Claude Code (Mac) "20 Dec flight QA": TEST_PLAN_19DEC checks in simulators, one arrival time across Flights/Lock Screen/watch/Android, FCM secret check. Files: stayscore-app lib/flightStatus.ts, lib/liveFlight.ts, components/FlightsScreen.tsx, TEST_PLAN_19DEC.md, CLAUDE_HANDOVER.md; site supabase/functions/flight-status, live-activity-push if needed.
+
 
 
 
