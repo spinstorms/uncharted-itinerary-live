@@ -4,6 +4,9 @@
 
 A summary for the next agent. Read this first; only open the files it points to.
 
+> ## 20 Dec 2026 04:00 (Claude Code Mac): app 1.5.6 replaces 1.5.5 in Apple review
+> Held-open island sizing (home never bigger than arrival, no doubled Belt, one flight and route line); countdowns and flight times in the flight colour (green, amber, red) on every surface; the plane on a line on the Android Next flight widget; Wear "Lands 11:03 UK". Android/Wear 1.5.6 to Play internal only. App repo: CLAUDE_HANDOVER.md, TEST_PLAN_19DEC.md section 22.
+>
 > ## 20 Dec 2026 03:00 (Claude Code Mac): app 1.5.5 replaces 1.5.4 in Apple review
 > Live countdown before take-off and a smaller live "home now" in flight on Apple Watch, Wear and the Android Next flight widget; home zone names short (EST, PST, CET, UK); Android widgets fixed on Android 16 (plain View spacers made them "Can't load widget"); Sentinel-2 satellite by OTA. Android/Wear 1.5.5 to Play internal only. App repo: CLAUDE_HANDOVER.md, TEST_PLAN_19DEC.md section 21.
 >
