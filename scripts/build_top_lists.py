@@ -192,12 +192,25 @@ def _slug(s: str) -> str:
     return re.sub(r"[^a-z0-9]+", "-", s).strip("-")
 
 
+def _card_awards(h: dict[str, Any]) -> list[str]:
+    """Card wording: ranks say whose list ("No. 6 · T+L World's Best 2026"), like the hotel pages and apps (Oliver 21 Dec)."""
+    from award_labels import award_list_id, award_short_label
+    names = {}
+    for a in h.get("officialAwards") or []:
+        lid = award_list_id(a)
+        m = re.search(r"No\. (\d+)", str(a.get("label") or ""))
+        if lid in ("tl100", "w50") and m:
+            old = f"Travel + Leisure World's Best #{m.group(1)}" if lid == "tl100" else f"World's 50 Best #{m.group(1)}"
+            names[old] = award_short_label(a)
+    return [names.get(x, x) for x in _awards(h)]
+
+
 def _card(i: int, r: dict[str, Any], photos: dict[str, list[str]], logos: dict[str, str], show_awards: bool) -> str:
     h = r["h"]
     logo = _logo_for(h, logos)
     sites = r["sites"]
     site_txt = ", ".join(sites[:-1]) + " and " + sites[-1] if len(sites) > 1 else sites[0]
-    aw = _awards(h)[:2] if show_awards else []
+    aw = _card_awards(h)[:2] if show_awards else []
     return (
         f'<li class="co-card"><a href="/stayodds/{esc(h["id"])}/">'
         + _lead_img(h, photos, h["name"])

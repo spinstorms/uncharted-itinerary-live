@@ -76,6 +76,7 @@ import {
   isVisitedProperty,
 } from "./stayodds-engine.js?v=14";
 import { TRAVEL_STYLES, matchesTravelStyle } from "./stayodds-categories.js?v=3";
+import { awardLinkAttrs, awardListHref, awardShortLabel, awardTag } from "./stayodds-awards.js?v=1";
 import { svgIcon, ytOverlay, ytWatchBtn, ytStaticOverlay } from "./stayodds-icons.js?v=2";
 import {
   MONTH_LABELS,
@@ -776,7 +777,7 @@ function buildPopupHtml(h) {
   const priceInfo = getPriceDisplay(h);
   const awardsBadges = (h.officialAwards || [])
     .slice(0, 1)
-    .map((a) => `<span class="tag tag-teal" style="font-size:10.5px;">${svgIcon("trophy", 12)} ${escapeHtml(a.label)}</span>`)
+    .map((a) => `<span style="font-size:10.5px;display:inline-flex">${awardTag(a, "tag tag-teal", `${svgIcon("trophy", 12)} ${escapeHtml(awardShortLabel(a))}`, escapeHtml)}</span>`)
     .join(" ");
 
   const reviewHref = getReviewHref(h);
@@ -1061,13 +1062,13 @@ function renderScorecards(hotels) {
         };
 
         const topAwardChip = (h.officialAwards || []).length
-          ? `<a class="tag tag-teal" href="${escapeHtml(h.officialAwards[0].sourceUrl)}" target="_blank" rel="noopener noreferrer" style="text-decoration:none;">${svgIcon("trophy", 12)} ${escapeHtml(h.officialAwards[0].label)} ↗</a>`
+          ? `<a class="tag tag-teal" ${awardLinkAttrs(h.officialAwards[0], escapeHtml)} style="text-decoration:none;">${svgIcon("trophy", 12)} ${escapeHtml(awardShortLabel(h.officialAwards[0]))}${awardListHref(h.officialAwards[0]) ? "" : " ↗"}</a>`
           : "";
 
         const editorialUrlSet = new Set((o.editorialRatings || []).map((e) => e.sourceUrl));
         const linkedReviewsHtml = [
           ...(h.officialAwards || []).map(
-            (a) => `<a class="source-chip" href="${escapeHtml(a.sourceUrl)}" target="_blank" rel="noopener noreferrer">${svgIcon("trophy", 12)} ${escapeHtml(a.label)} ↗</a>`
+            (a) => `<a class="source-chip" ${awardLinkAttrs(a, escapeHtml)}>${svgIcon("trophy", 12)} ${escapeHtml(awardShortLabel(a))}${awardListHref(a) ? "" : " ↗"}</a>`
           ),
           ...(o.editorialRatings || []).map((e) => {
             const suffix = isScoreUnverified(e)

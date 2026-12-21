@@ -83,6 +83,7 @@ import {
   isVisitedProperty,
 } from "./stayodds-engine.js?v=14";
 import { TRAVEL_STYLES, matchesTravelStyle } from "./stayodds-categories.js?v=3";
+import { awardLinkAttrs, awardListHref, awardShortLabel, awardTag } from "./stayodds-awards.js?v=1";
 import { renderCompareInsights } from "./stayodds-compare-insights.js?v=3";
 import { svgIcon, ytOverlay, ytWatchBtn, ytStaticOverlay } from "./stayodds-icons.js?v=2";
 import {
@@ -656,7 +657,7 @@ function renderH2HCard(h, allCompared) {
       ? o.officialAwards
           .map(
             (a) =>
-              `<a href="${escapeHtml(a.sourceUrl)}" target="_blank" rel="noopener noreferrer" style="color:var(--accent);text-decoration:underline;">${escapeHtml(a.label)} ↗</a>`
+              `<a ${awardLinkAttrs(a, escapeHtml)} style="color:var(--accent);text-decoration:underline;">${escapeHtml(awardShortLabel(a))}${awardListHref(a) ? "" : " ↗"}</a>`
           )
           .join(" • ")
       : "None listed";
@@ -813,7 +814,7 @@ function renderH2HCard(h, allCompared) {
       <div class="so-opt-a-pills">
         ${o.verifiedGuest ? `<span class="so-opt-a-pill"><b>${o.verifiedGuest.rating.toFixed(1)}/${o.verifiedGuest.scale}</b> Guests</span>` : ""}
         ${o.personalScoreLabel ? `<span class="so-opt-a-pill is-deep">Our Stay <b>${escapeHtml(o.personalScoreLabel)}</b></span>` : `<span class="so-opt-a-pill is-deep">${escapeHtml(o.scoreTrackLabel)}</span>`}
-        ${o.officialAwards?.[0]?.label ? `<span class="so-opt-a-pill is-deep">${escapeHtml(o.officialAwards[0].label)}</span>` : ""}
+        ${o.officialAwards?.[0]?.label ? awardTag(o.officialAwards[0], "so-opt-a-pill is-deep", escapeHtml(awardShortLabel(o.officialAwards[0])), escapeHtml) : ""}
         ${o.founderVsMarketDelta != null ? `<span class="so-opt-a-pill">${o.founderVsMarketDelta > 0 ? "+" : ""}${o.founderVsMarketDelta} pts vs Consensus</span>` : ""}
       </div>
 
@@ -1887,9 +1888,7 @@ function renderLeaderboard() {
         const sourceChips = [
           ...o.officialAwards.map(
             (a) =>
-              `<a class="source-chip" href="${escapeHtml(a.sourceUrl)}" target="_blank" rel="noopener noreferrer">${I("trophy",12)} ${escapeHtml(
-                a.label
-              )} ↗</a>`
+              `<a class="source-chip" ${awardLinkAttrs(a, escapeHtml)}>${I("trophy",12)} ${escapeHtml(awardShortLabel(a))}${awardListHref(a) ? "" : " ↗"}</a>`
           ),
           ...o.editorialRatings.map((e) => {
             const suffix = isScoreUnverified(e)
@@ -1949,7 +1948,7 @@ function renderLeaderboard() {
 
         // Max 3 high-signal top badges (+ indicative price chip)
         const topAwardChip = o.officialAwards.length
-          ? `<span class="tag tag-teal">${I("trophy",12)} ${escapeHtml(o.officialAwards[0].label)}</span>`
+          ? awardTag(o.officialAwards[0], "tag tag-teal", `${I("trophy",12)} ${escapeHtml(awardShortLabel(o.officialAwards[0]))}`, escapeHtml)
           : "";
         const secondaryTopBadge =
           activeAwardRankPill ||
@@ -1979,7 +1978,7 @@ function renderLeaderboard() {
           : `<span class="so-opt-a-pill is-deep">${escapeHtml(o.scoreTrackLabel)}</span>`;
         const weatherPill = `<span class="so-opt-a-pill" title="${escapeHtml(climate.reason)}">Best: ${escapeHtml(climate.label)}</span>`;
         const awardPill = o.officialAwards?.[0]?.label
-          ? `<span class="so-opt-a-pill is-deep">${escapeHtml(o.officialAwards[0].label)}</span>`
+          ? awardTag(o.officialAwards[0], "so-opt-a-pill is-deep", escapeHtml(awardShortLabel(o.officialAwards[0])), escapeHtml)
           : "";
         const pricePill = priceInfo.label
           ? `<span class="so-opt-a-pill is-deep">${escapeHtml(priceInfo.label)}</span>`
@@ -2626,7 +2625,7 @@ async function boot() {
           ? `<span class="so-opt-a-pill">&#9728; ${escapeHtml(summary.bestMonths.shortLabel)}</span>`
           : "";
         const awardPill = o.officialAwards?.[0]?.label
-          ? `<span class="so-opt-a-pill is-deep">${escapeHtml(o.officialAwards[0].label)}</span>`
+          ? awardTag(o.officialAwards[0], "so-opt-a-pill is-deep", escapeHtml(awardShortLabel(o.officialAwards[0])), escapeHtml)
           : "";
         return `
           <article class="tf-card so-opt-a-card ${trackCls}">

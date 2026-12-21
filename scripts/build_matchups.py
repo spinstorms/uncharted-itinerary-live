@@ -20,6 +20,7 @@ from itertools import combinations
 from pathlib import Path
 from typing import Any, Callable
 
+from award_labels import award_list_href, award_short_label
 from build_award_lists import PAGE_CSS, _shell
 from build_collections import SITE, _logos, _meta, _photos, _img_tag
 
@@ -99,6 +100,18 @@ def _awards(h: dict[str, Any]) -> list[str]:
         if name and str(name) not in out:
             out.append(str(name))
     return out
+
+
+def _awards_html(h: dict[str, Any], n: int = 4) -> str:
+    """Awards for the table: each says whose list it is and links to that list on StayOdds (Oliver 21 Dec)."""
+    out, seen = [], set()
+    for a in h.get("officialAwards") or []:
+        if not isinstance(a, dict) or not a.get("label") or a["label"] in seen:
+            continue
+        seen.add(a["label"])
+        t, href = esc(award_short_label(a)), award_list_href(a)
+        out.append(f'<a href="{esc(href)}">{t}</a>' if href else t)
+    return ", ".join(out[:n]) or "—"
 
 
 def _price_band(h: dict[str, Any]) -> tuple[str, int | None]:
@@ -363,7 +376,7 @@ def write_matchups(dist: Path, hotels: list[dict[str, Any]], template: str, comp
             + _row("Location", esc(_loc(a)), esc(_loc(b)))
             + _row("Price", esc(pra or "—"), esc(prb or "—"))
             + _row("Brand", esc(a.get("brand") or "Independent"), esc(b.get("brand") or "Independent"))
-            + _row("Awards", esc(", ".join(aw_a[:4]) or "—"), esc(", ".join(aw_b[:4]) or "—"), _cmp(len(aw_a), len(aw_b)))
+            + _row("Awards", _awards_html(a), _awards_html(b), _cmp(len(aw_a), len(aw_b)))
         )
         related = [p for p in by_area[ar] if pair_slug(*p) != slug][:6]
         rel_html = "".join(f'<li><a href="/compare/{pair_slug(x, y)}/">{esc(x["name"])} vs {esc(y["name"])}</a></li>' for x, y in related)

@@ -28,6 +28,7 @@ from typing import Any
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from live_rate_policy import apply_live_rate_policy  # noqa: E402
+from award_labels import award_list_href, award_short_label  # noqa: E402
 from stayodds_chrome import (  # noqa: E402
     ICO_ALERT,
     ICO_BED,
@@ -640,7 +641,9 @@ def compute_stayodds_py(h: dict[str, Any]) -> dict[str, Any]:
     )
 
     editorial = [e for e in (h.get("editorialRatings") or []) if str(e.get("sourceUrl", "")).startswith("http")]
-    awards = [a for a in (h.get("officialAwards") or []) if str(a.get("sourceUrl", "")).startswith("http")]
+    # copies with the list-naming label and the /lists/ page (Oliver 21 Dec: every award says whose list and opens it)
+    awards = [dict(a, shortLabel=award_short_label(a), listHref=award_list_href(a))
+              for a in (h.get("officialAwards") or []) if str(a.get("sourceUrl", "")).startswith("http")]
     yt_reviews = [y for y in (h.get("youtubeReviews") or []) if str(y.get("sourceUrl", "")).startswith("http")]
 
     # STRICT RULE: Numeric critic score ONLY comes from published, verified numeric critic reviews (e.g. 9/10, 18/20, 88/100).
@@ -1691,15 +1694,20 @@ def render_seo_page(
     )
 
     hero_awards_html = "".join(
-        f'<a class="tag tag-accent" href="{esc(a["sourceUrl"])}" target="_blank" rel="noopener noreferrer" style="text-decoration:none;">{ICO_TROPHY} {esc(a["label"])} ↗</a>'
+        (f'<a class="tag tag-accent" href="{esc(a["listHref"])}" title="{esc(a["label"])}: see the list" style="text-decoration:none;">{ICO_TROPHY} {esc(a["shortLabel"])}</a>'
+         if a.get("listHref") else
+         f'<a class="tag tag-accent" href="{esc(a["sourceUrl"])}" target="_blank" rel="noopener noreferrer" style="text-decoration:none;">{ICO_TROPHY} {esc(a["shortLabel"])} ↗</a>')
         for a in o["awards"]
     )
 
     awards_html = "".join(
         f'<article class="channel-row"><div class="channel-row-head"><div>'
         f'<span class="tag tag-accent">{esc(a.get("awardBody") or "Official Award")}</span>'
-        f'<h4><a href="{esc(a["sourceUrl"])}" target="_blank" rel="noopener noreferrer">{ICO_TROPHY} {esc(a["label"])} ↗</a></h4>'
-        f'</div><div class="channel-row-score"><strong>{esc(a.get("year") or "Official")}</strong>'
+        + (f'<h4><a href="{esc(a["listHref"])}">{ICO_TROPHY} {esc(a["shortLabel"])}</a></h4>'
+           f'<a class="detail-panel-sub" href="{esc(a["sourceUrl"])}" target="_blank" rel="noopener noreferrer">Official source ↗</a>'
+           if a.get("listHref") else
+           f'<h4><a href="{esc(a["sourceUrl"])}" target="_blank" rel="noopener noreferrer">{ICO_TROPHY} {esc(a["shortLabel"])} ↗</a></h4>')
+        + f'</div><div class="channel-row-score"><strong>{esc(a.get("year") or "Official")}</strong>'
         f'<span>Official Honour</span></div></div></article>'
         for a in o["awards"]
     )
@@ -2061,7 +2069,7 @@ def render_seo_page(
 
     # Plain-English Quick Summary placed RIGHT AT THE TOP (before KPIs & detailed boxes)
     price_summary_str = (snap.get("label") if isinstance(snap, dict) else "") or h.get("priceRange") or ""
-    awards_summary_str = " • ".join(a["label"] for a in o["awards"][:2]) if o["awards"] else ""
+    awards_summary_str = " • ".join(a["shortLabel"] for a in o["awards"][:2]) if o["awards"] else ""
     if o["scoreTrack"] == "verified" and o["greatStayOdds"] is not None:
         my_bit = f" ({o['personalScoreLabel']} from our filmed stay)" if o.get("personalScoreLabel") else " (filmed on The Uncharted Itinerary)"
         score_summary_line = f"<strong>{o['greatStayOdds']}% StayOdds</strong> — Uncharted Verified{esc(my_bit)}"
@@ -2189,7 +2197,7 @@ def render_seo_page(
             "editorialCount": len(o.get("editorial") or []),
             "youtubeCount": len(o.get("ytReviews") or []),
             "verifiedGuest": {"rating": vg["rating"], "scale": int(vg.get("scale", 10))} if (vg and vg.get("rating")) else None,
-            "officialAwards": [{"label": a["label"]} for a in o["awards"]],
+            "officialAwards": [{"label": a["shortLabel"]} for a in o["awards"]],
             "opinionGap": {
                 "title": "Uncharted Stay vs. Consensus" if o["firstHand"] else "Critics & Awards vs. Real Guest Score",
                 "headline": o["gapHeadline"],
@@ -2330,11 +2338,14 @@ def render_seo_page(
             f'<span>Live dates</span></a>'
         )
     if o["awards"]:
-        _a0 = o["awards"][0]["label"]
+        _a0 = o["awards"][0]["shortLabel"]
         _a_extra = f" +{len(o['awards']) - 1}" if len(o["awards"]) > 1 else ""
+        _a_href = o["awards"][0].get("listHref")
         _spills.append(
-            f'<a class="so2-spill is-award" href="#more-reviews" data-open-tab="reviews" title="See official awards &amp; critic links">'
-            f'<b>{ICO_TROPHY} {esc(_a0)}{esc(_a_extra)}</b></a>'
+            (f'<a class="so2-spill is-award" href="{esc(_a_href)}" title="{esc(o["awards"][0]["label"])}: see the list">'
+             if _a_href else
+             f'<a class="so2-spill is-award" href="#more-reviews" data-open-tab="reviews" title="See official awards &amp; critic links">')
+            + f'<b>{ICO_TROPHY} {esc(_a0)}{esc(_a_extra)}</b></a>'
         )
     if o["ytReviews"] or review_href:
         _vn = (1 if review_href else 0) + len(o["ytReviews"])
@@ -3524,7 +3535,9 @@ def render_destination_page(
         odds_lbl = "StayOdds" if o["greatStayOdds"] is not None else ("Official Award" if o["awards"] else "Breakdown")
 
         award_badges = "".join(
-            f'<a class="source-chip" href="{esc(a["sourceUrl"])}" target="_blank" rel="noopener noreferrer">{ICO_TROPHY} {esc(a["label"])} &nearr;</a>'
+            (f'<a class="source-chip" href="{esc(a["listHref"])}" title="{esc(a["label"])}: see the list">{ICO_TROPHY} {esc(a["shortLabel"])}</a>'
+             if a.get("listHref") else
+             f'<a class="source-chip" href="{esc(a["sourceUrl"])}" target="_blank" rel="noopener noreferrer">{ICO_TROPHY} {esc(a["shortLabel"])} &nearr;</a>')
             for a in o["awards"][:2]
         )
         press_badges = "".join(

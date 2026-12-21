@@ -288,6 +288,19 @@ def _awards(h: dict[str, Any]) -> list[str]:
     return [str(a.get("label") or "") for a in h.get("officialAwards") or []]
 
 
+def _award_chips(h: dict[str, Any], pattern: str, n: int = 2) -> list[dict[str, str]]:
+    """Award chips for the pages: {"t": "No. 6 · T+L World's Best 2026", "href": "/lists/.../"} (href only when the award has a list)."""
+    from award_labels import award_list_href, award_short_label
+    out = []
+    for a in h.get("officialAwards") or []:
+        if re.search(pattern, str(a.get("label") or "")):
+            c = {"t": award_short_label(a)}
+            if award_list_href(a):
+                c["href"] = award_list_href(a)
+            out.append(c)
+    return out[:n]
+
+
 def _data(hotels: list[dict[str, Any]], compute) -> dict[str, Any]:
     rows = []
     for h in hotels:
@@ -310,7 +323,8 @@ def _data(hotels: list[dict[str, Any]], compute) -> dict[str, Any]:
             big = [a for a in r["awards"] if re.search(r"in the World|3 MICHELIN Keys|Forbes Five-Star", a)]
             if any(re.search(r"in the World|3 MICHELIN Keys", a) for a in big):
                 low.append({"id": r["h"]["id"], "name": r["h"]["name"], "guest": r["g"], "reviews": r["rc"], "rank": i, "of": len(ordered),
-                            "group": country, "awards": big[:2], "pct": i / len(ordered)})
+                            "group": country, "awards": _award_chips(r["h"], r"in the World|3 MICHELIN Keys|Forbes Five-Star"),
+                            "pct": i / len(ordered)})
     low.sort(key=lambda x: (-x["pct"], x["guest"]))
     for x in low:
         x.pop("pct")
@@ -731,7 +745,7 @@ def brand_insights(hotels: list[dict[str, Any]], compute, min_hotels: int = 5) -
             "out": {"id": h["id"], "name": h["name"], "where": _city(h) or _country(h), "country": _country(h), "g": g, "rc": rc,
                     "local": {"rank": loc.get("rank"), "of": loc.get("of"), "in": loc.get("group")} if loc.get("of") else None,
                     "gbp": (h.get("priceSnapshot") or {}).get("nightlyGbp"), "band": _price_band(h) or "",
-                    "awards": [a for a in _awards(h) if re.search(r"in the World|MICHELIN Key|Forbes Five-Star", a)][:2],
+                    "awards": _award_chips(h, r"in the World|MICHELIN Key|Forbes Five-Star"),
                     "ours": int(o["ours100"]) if o.get("firstHand") and o.get("ours100") is not None else None,
                     "tel": tel, "water": ((h.get("itwf") or {}).get("status") or ""),
                     "brand": b,

@@ -264,7 +264,8 @@ document.getElementById('giMosaic').innerHTML = (D.favourites || []).filter((f) 
 // Idea 1
 document.getElementById('disappoint').innerHTML = D.disappoint.map((r) => {
   const pct = r.of > 1 ? (r.rank - 1) / (r.of - 1) * 100 : 0;
-  const chips = r.awards.map((a) => `<span class="tag">${esc(a.replace(' (2026)', '').replace('in the World', "World's 50 Best").replace(/^No\. (\d+) World's 50 Best$/, "World's 50 Best #$1"))}</span>`).join('');
+  const chips = r.awards.map((a) => typeof a === 'string' ? `<span class="tag">${esc(a)}</span>`
+    : a.href ? `<a class="tag" href="${esc(a.href)}" style="text-decoration:none">${esc(a.t)}</a>` : `<span class="tag">${esc(a.t)}</span>`).join('');
   return `<div style="display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:10px 18px;align-items:center">
     <div class="gi-row" style="min-width:0">${ph(r.id)}<div style="min-width:0"><a href="${hotelUrl(r.id)}" style="font-family:var(--display);font-weight:800;font-size:17px;color:var(--ink);text-decoration:none">${esc(r.name)}</a>${lg(r.id)}<div style="margin-top:4px">${chips}</div></div></div>
     <div style="min-width:0"><div style="position:relative;height:14px;border-radius:99px;background:var(--track)" aria-hidden="true">
@@ -410,4 +411,4 @@ for (const [cid, logos] of Object.entries(D.seclogos || {})) {
 </script>
 <script src="/assets/stayodds-insights-share.js?v=4" defer></script>
 <script src="/assets/stayodds-rank-list.js?v=1" defer></script>
-<script src="/assets/stayodds-insights-brands.js?v=12" defer></script>
+<script src="/assets/stayodds-insights-brands.js?v=13" defer></script>
