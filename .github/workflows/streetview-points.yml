@@ -1,0 +1,31 @@
+name: Street View points (free metadata)
+on:
+  workflow_dispatch:
+    inputs:
+      ids:
+        description: "Only these hotel ids (comma list); empty = all hotels not done yet"
+        required: false
+      limit:
+        description: "Stop after N hotels (0 = no limit)"
+        required: false
+        default: "0"
+permissions:
+  contents: write
+concurrency:
+  group: streetview-points
+jobs:
+  points:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/streetview_points.py
+        env:
+          GOOGLE_PLACES_API_KEY: ${{ secrets.GOOGLE_PLACES_API_KEY }}
+          IDS: ${{ inputs.ids }}
+          LIMIT: ${{ inputs.limit }}
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add data/streetview-points.json
+          git commit -m "Street View points" || exit 0
+          for i in 1 2 3; do git pull --rebase -q origin main && git push -q && break; sleep 5; done
