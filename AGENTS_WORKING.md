@@ -14,6 +14,7 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 6. Lines older than 12 hours with no commit from that session can be treated as finished.
 
 ## Now
+- 2026-12-21 19:10 · Claude Code (Mac) "award badges web": every hotel award badge says its list (No. 6 · T+L World's Best 2026) and links to that list page; scripts/build_stayodds_site.py award badge code + list page builder (read only), hotel/compare page templates.
 
 
 
