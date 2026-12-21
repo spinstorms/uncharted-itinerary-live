@@ -4,7 +4,7 @@ and for The Sira Lombok Google Maps opened on the phone's own location because t
 Free Street View *metadata* requests only (Google does not charge for metadata; no images are downloaded).
 For each hotel: the nearest OUTDOOR panorama within RADIUS m of its pin, and the compass heading from that panorama
 to the hotel, so the app opens Street View already facing the building. No panorama -> 0, and the app hides the card.
-Manual entrance picks in data/streetview-overrides.json ({id: {"lat":..,"lng":..}} = where to stand) win.
+Manual entrance picks in data/streetview-overrides.json ({id: {"lat":..,"lng":..}} = where to stand; optional look_lat/look_lng = what to face, when the hotel pin is off) win.
 Writes data/streetview-points.json: {id: [pano_id, heading] | 0}."""
 import json, math, os, sys, time, urllib.parse, urllib.request
 KEY = os.environ["GOOGLE_PLACES_API_KEY"]
@@ -55,7 +55,7 @@ for p in props:
         sys.exit(f"REQUEST_DENIED: {m.get('error_message')}")
     if st == "OK" and m.get("pano_id"):
         loc = m["location"]
-        out[hid] = [m["pano_id"], round(bearing(loc["lat"], loc["lng"], lat, lng))]
+        out[hid] = [m["pano_id"], round(bearing(loc["lat"], loc["lng"], stand.get("look_lat", lat), stand.get("look_lng", lng)))]
         found += 1
     else:
         out[hid] = 0
