@@ -41,9 +41,15 @@ for p in props:
         continue
     if not isinstance(lat, (int, float)) or not isinstance(lng, (int, float)) or (lat == 0 and lng == 0):
         continue
-    if not only and hid in prev and hid not in overrides:
+    # visitors' own 360 photos (ids start CAoS) can be a kitchen or a bedroom tagged "outdoor": check those again
+    if not only and hid in prev and hid not in overrides and not (prev[hid] and str(prev[hid][0]).startswith("CAoS")):
         continue
     stand = overrides.get(hid) or {}
+    if stand.get("pano"):  # a view picked by hand: use it as it is
+        out[hid] = [stand["pano"], int(stand.get("heading", 0))]
+        found += 1
+        n += 1
+        continue
     s_lat, s_lng = stand.get("lat", lat), stand.get("lng", lng)
     try:
         m = meta(s_lat, s_lng, 40 if stand else RADIUS)
@@ -53,7 +59,10 @@ for p in props:
     st = m.get("status")
     if st == "REQUEST_DENIED":
         sys.exit(f"REQUEST_DENIED: {m.get('error_message')}")
-    if st == "OK" and m.get("pano_id"):
+    if st == "OK" and m.get("pano_id") and "Google" not in str(m.get("copyright", "")):
+        # only a visitor's photo here: leave the hotel out so the app opens Google Maps at the spot instead
+        out.pop(hid, None)
+    elif st == "OK" and m.get("pano_id"):
         loc = m["location"]
         out[hid] = [m["pano_id"], round(bearing(loc["lat"], loc["lng"], stand.get("look_lat", lat), stand.get("look_lng", lng)))]
         found += 1
