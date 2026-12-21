@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T00:38:06Z",
+  "updatedAt": "2026-12-21T02:45:05Z",
   "channel": {
     "channelId": "UCtSEMj7vSYDUYbDeIumnEOw",
     "handle": "@TheUnchartedItinerary",
@@ -19,7 +19,7 @@
       "isShort": false,
       "thumbnail": "https://i.ytimg.com/vi/VAJ18kRfdjY/maxresdefault.jpg",
       "fallbackThumbnail": "https://i3.ytimg.com/vi/VAJ18kRfdjY/hqdefault.jpg",
-      "views": 76,
+      "views": 79,
       "category": "Hotel Reviews",
       "location": "Reykjavik, Iceland",
       "chapters": [
@@ -2767,7 +2767,7 @@
       "isShort": false,
       "thumbnail": "https://i.ytimg.com/vi/1y19wX4Varg/maxresdefault.jpg",
       "fallbackThumbnail": "https://i2.ytimg.com/vi/1y19wX4Varg/hqdefault.jpg",
-      "views": 2411,
+      "views": 2413,
       "category": "Hotel Reviews",
       "location": "Jimbaran, Bali",
       "chapters": [
@@ -3730,7 +3730,7 @@
       "isShort": false,
       "thumbnail": "https://i.ytimg.com/vi/TMDrvTY7bKk/maxresdefault.jpg",
       "fallbackThumbnail": "https://i1.ytimg.com/vi/TMDrvTY7bKk/hqdefault.jpg",
-      "views": 1451,
+      "views": 1453,
       "category": "Hotel Reviews",
       "location": "Costa Smeralda, Sardinia",
       "chapters": [
@@ -4031,7 +4031,7 @@
       "isShort": false,
       "thumbnail": "https://i.ytimg.com/vi/qUx1lEfMlRE/maxresdefault.jpg",
       "fallbackThumbnail": "https://i2.ytimg.com/vi/qUx1lEfMlRE/hqdefault.jpg",
-      "views": 2115,
+      "views": 2116,
       "category": "Hotel Reviews",
       "location": "Labuan Bajo, Indonesia",
       "chapters": [
@@ -4547,7 +4547,7 @@
       "isShort": false,
       "thumbnail": "https://i.ytimg.com/vi/7UF4R3g8gjc/maxresdefault.jpg",
       "fallbackThumbnail": "https://i4.ytimg.com/vi/7UF4R3g8gjc/hqdefault.jpg",
-      "views": 3400,
+      "views": 3401,
       "category": "Hotel Reviews",
       "location": "Canggu, Bali",
       "chapters": [
@@ -6233,7 +6233,7 @@
       "isShort": false,
       "thumbnail": "https://i.ytimg.com/vi/3ll3ENeUxJg/maxresdefault.jpg",
       "fallbackThumbnail": "https://i4.ytimg.com/vi/3ll3ENeUxJg/hqdefault.jpg",
-      "views": 7434,
+      "views": 7436,
       "category": "Hotel Reviews",
       "location": "Seminyak, Bali",
       "chapters": [
@@ -9604,6 +9604,257 @@
   ],
   "shorts": [
     {
+      "id": "EchHe5pkSJE",
+      "title": "Avengers: Doomsday hotel?",
+      "url": "https://www.youtube.com/shorts/EchHe5pkSJE",
+      "publishedAt": "2026-12-21T01:04:59+00:00",
+      "publishedDate": "2026-12-21",
+      "isShort": true,
+      "thumbnail": "https://i.ytimg.com/vi/EchHe5pkSJE/hqdefault.jpg",
+      "fallbackThumbnail": "https://i2.ytimg.com/vi/EchHe5pkSJE/hqdefault.jpg",
+      "views": 16,
+      "category": "Hotel Reviews",
+      "location": "Global Travel",
+      "chapters": [],
+      "summary": {
+        "tldr": "Is this the Avengers: Doomsday hotel? 🎬 We stayed at The Reykjavik EDITION, Iceland's only luxury Marriott, and got a free suite upgrade, a Thor's hammer full of sweets and a night swim at the Blue Lagoon. 🇮🇸 ▶️ Watch our full hotel review: ⭐ See how it scores on StayOdds:",
+        "highlights": [
+          "Destination focus: Global Travel",
+          "First-hand walkthrough and honest impressions from The Uncharted Itinerary"
+        ],
+        "bestFor": "Quick visual preview from Global Travel",
+        "aiGenerated": false,
+        "model": "auto-extracted"
+      },
+      "affiliateLinks": [
+        {
+          "title": "⭐ See how it scores on StayOdds",
+          "section": "Promotions & Codes",
+          "category": "Hotels & Booking",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "",
+          "url": "https://stayodds.com/hotels/"
+        },
+        {
+          "title": "🏨 Compare nearly 4,000 verified luxury hotels on StayOdds — one clear St",
+          "section": "Promotions & Codes",
+          "category": "Hotels & Booking",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "",
+          "url": "https://stayodds.com"
+        },
+        {
+          "title": "📲 Get the free StayOdds App (iPhone, iPad, Mac & Apple Watch — Android c",
+          "section": "Promotions & Codes",
+          "category": "Hotels & Booking",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "",
+          "url": "https://stayodds.com/app/"
+        },
+        {
+          "title": "🎁 All Travel Deals, eSIM Discount Codes & Our Full Packing Gear",
+          "section": "Promotions & Codes",
+          "category": "Travel & Perks",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "",
+          "url": "https://live.uncharteditinerary.com/links/"
+        },
+        {
+          "title": "Holafly Unlimited Travel eSIM",
+          "section": "Promotions & Codes",
+          "category": "eSIM & Travel",
+          "badge": "Discount Code",
+          "buttonLabel": "Get Holafly Discount",
+          "promoCode": "TRIPREADY",
+          "url": "https://holafly.sjv.io/Tripready"
+        },
+        {
+          "title": "Saily eSIM (by Nord Security)",
+          "section": "Promotions & Codes",
+          "category": "Travel & Perks",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "TRIPREADY",
+          "url": "https://saily.tpx.lu/bIVFTBvq"
+        },
+        {
+          "title": "Airalo Global & Regional eSIMs",
+          "section": "Promotions & Codes",
+          "category": "Travel & Perks",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "",
+          "url": "https://airalo.tpx.lu/WSdkjcJz"
+        },
+        {
+          "title": "Klook Travel Activities & Airport Transfers",
+          "section": "Promotions & Codes",
+          "category": "Travel & Perks",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "",
+          "url": "https://klook.tpx.lu/TsCmTC1L"
+        },
+        {
+          "title": "American Express Preferred Rewards Gold (UK)",
+          "section": "Promotions & Codes",
+          "category": "Points & Cards",
+          "badge": "Bonus Points",
+          "buttonLabel": "Claim Referral Bonus",
+          "promoCode": "",
+          "url": "https://americanexpress.com/en-gb/referral/gold-credit?ref=oLIVEK1B4w"
+        },
+        {
+          "title": "Marriott Bonvoy Currensea Debit Card",
+          "section": "Promotions & Codes",
+          "category": "Points & Cards",
+          "badge": "Up to 2,000 Bonus Pts",
+          "buttonLabel": "Get Card & Bonus",
+          "promoCode": "OKM2ZH",
+          "url": "https://marriottbonvoy.currensea.co.uk/refer-a-friend?utm_source=refer-a-friend&friend-referral-code=OKM2ZH"
+        },
+        {
+          "title": "Wise Multi-Currency Travel Card (spend abroad with zero hidden FX fees)",
+          "section": "Promotions & Codes",
+          "category": "Travel & Perks",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "",
+          "url": "https://wise.com/invite/dic/oliverarrashk"
+        },
+        {
+          "title": "Full Pocket 4P vs Luna Ultra review",
+          "section": "Promotions & Codes",
+          "category": "Travel & Perks",
+          "badge": "From Video",
+          "buttonLabel": "Open Link",
+          "promoCode": "",
+          "url": "https://live.uncharteditinerary.com/cameras/"
+        },
+        {
+          "title": "Insta360 Luna Ultra Standard Kit",
+          "section": "Shopping & Gear",
+          "category": "Camera & Travel Gear",
+          "badge": "Filming Gear",
+          "buttonLabel": "Shop on Amazon",
+          "promoCode": "",
+          "url": "https://link.amazon/B0fpiIMTi"
+        },
+        {
+          "title": "Insta360 Luna Ultra Creator Kit (Black)",
+          "section": "Shopping & Gear",
+          "category": "Camera & Travel Gear",
+          "badge": "Filming Gear",
+          "buttonLabel": "Shop on Amazon",
+          "promoCode": "",
+          "url": "https://link.amazon/B03YstgcC"
+        },
+        {
+          "title": "Insta360 Luna Ultra Creator Kit (White)",
+          "section": "Shopping & Gear",
+          "category": "Camera & Travel Gear",
+          "badge": "Filming Gear",
+          "buttonLabel": "Shop on Amazon",
+          "promoCode": "",
+          "url": "https://link.amazon/B09TARLyD"
+        },
+        {
+          "title": "Insta360 Luna Ultra Wide Angle Lens",
+          "section": "Shopping & Gear",
+          "category": "Camera & Travel Gear",
+          "badge": "Filming Gear",
+          "buttonLabel": "Shop on Amazon",
+          "promoCode": "",
+          "url": "https://link.amazon/B00hjVInJ"
+        },
+        {
+          "title": "Insta360 Luna Ultra Battery Handle",
+          "section": "Shopping & Gear",
+          "category": "Camera & Travel Gear",
+          "badge": "Filming Gear",
+          "buttonLabel": "Shop on Amazon",
+          "promoCode": "",
+          "url": "https://link.amazon/B0cxr0rKz"
+        },
+        {
+          "title": "DJI Osmo Pocket 4P Vlog Combo (Black)",
+          "section": "Shopping & Gear",
+          "category": "Camera & Travel Gear",
+          "badge": "Filming Gear",
+          "buttonLabel": "Shop on Amazon",
+          "promoCode": "",
+          "url": "https://link.amazon/B0i23UUah"
+        },
+        {
+          "title": "DJI Osmo Pocket 4P Vlog Combo (Pearl White)",
+          "section": "Shopping & Gear",
+          "category": "Camera & Travel Gear",
+          "badge": "Filming Gear",
+          "buttonLabel": "Shop on Amazon",
+          "promoCode": "",
+          "url": "https://link.amazon/B0cFNVPHy"
+        },
+        {
+          "title": "DJI Osmo Pocket Creator Combo",
+          "section": "Shopping & Gear",
+          "category": "Camera & Travel Gear",
+          "badge": "Filming Gear",
+          "buttonLabel": "Shop on Amazon",
+          "promoCode": "",
+          "url": "https://link.amazon/B09YrzbtD"
+        },
+        {
+          "title": "DJI Mic Mini 2 Wireless Microphone",
+          "section": "Shopping & Gear",
+          "category": "Camera & Travel Gear",
+          "badge": "Filming Gear",
+          "buttonLabel": "Shop on Amazon",
+          "promoCode": "",
+          "url": "https://link.amazon/B0fl4hwFa"
+        },
+        {
+          "title": "Fuse Energy UK",
+          "section": "Promotions & Codes",
+          "category": "Everyday Perks",
+          "badge": "£100 Credit",
+          "buttonLabel": "Join Fuse Energy",
+          "promoCode": "OLIVER97690",
+          "url": "https://www.fuseenergy.com/"
+        },
+        {
+          "title": "Freetrade Commission-Free Investing",
+          "section": "Promotions & Codes",
+          "category": "Everyday Perks",
+          "badge": "Free Share £3–£200",
+          "buttonLabel": "Get Free Share",
+          "promoCode": "OLIVER97690",
+          "url": "https://magic.freetrade.io/join/oliver/238af2d9"
+        },
+        {
+          "title": "Epidemic Sound — Royalty-Free Music",
+          "section": "Promotions & Codes",
+          "category": "Creator Offers",
+          "badge": "Free Trial Referral",
+          "buttonLabel": "Try Epidemic Sound",
+          "promoCode": "",
+          "url": "https://www.epidemicsound.com/referral/vo2tr9/"
+        },
+        {
+          "title": "TubeBuddy — YouTube Growth Tool",
+          "section": "Promotions & Codes",
+          "category": "Creator Offers",
+          "badge": "Creator Offer",
+          "buttonLabel": "Explore TubeBuddy",
+          "promoCode": "",
+          "url": "https://www.tubebuddy.com/Techinthecar"
+        }
+      ]
+    },
+    {
       "id": "WMaXs5pbP_U",
       "title": "Gaathafushi, W Maldives 🇲🇻❤️",
       "url": "https://www.youtube.com/shorts/WMaXs5pbP_U",
@@ -9612,7 +9863,7 @@
       "isShort": true,
       "thumbnail": "https://i.ytimg.com/vi/WMaXs5pbP_U/hqdefault.jpg",
       "fallbackThumbnail": "https://i4.ytimg.com/vi/WMaXs5pbP_U/hqdefault.jpg",
-      "views": 1035,
+      "views": 1036,
       "category": "Maldives",
       "location": "Maldives",
       "chapters": [],
@@ -10371,7 +10622,7 @@
       "isShort": true,
       "thumbnail": "https://i.ytimg.com/vi/ymwuqweKyeQ/hqdefault.jpg",
       "fallbackThumbnail": "https://i2.ytimg.com/vi/ymwuqweKyeQ/hqdefault.jpg",
-      "views": 1180,
+      "views": 1181,
       "category": "Maldives",
       "location": "Maldives",
       "chapters": [],
@@ -18620,29 +18871,6 @@
       "chapters": [],
       "summary": {
         "tldr": "It’s a rainy day in St Regis Bali ☔️🌧️🌈",
-        "highlights": [],
-        "bestFor": "Quick visual preview",
-        "aiGenerated": false,
-        "model": "short"
-      },
-      "affiliateLinks": []
-    },
-    {
-      "id": "_qZCr8Yiknw",
-      "title": "Woke up with a view like this if you stay in Pandawa Cliff Estate Bali 🇮🇩",
-      "url": "https://www.youtube.com/shorts/_qZCr8Yiknw",
-      "publishedAt": "2026-01-01T00:29:00Z",
-      "publishedDate": "",
-      "isShort": true,
-      "thumbnail": "https://i.ytimg.com/vi/_qZCr8Yiknw/hqdefault.jpg",
-      "fallbackThumbnail": "https://i.ytimg.com/vi/_qZCr8Yiknw/hqdefault.jpg",
-      "views": 615,
-      "viewsText": "615 views",
-      "category": "Bali & Indonesia",
-      "location": "Bali, Indonesia",
-      "chapters": [],
-      "summary": {
-        "tldr": "Woke up with a view like this if you stay in Pandawa Cliff Estate Bali 🇮🇩",
         "highlights": [],
         "bestFor": "Quick visual preview",
         "aiGenerated": false,
