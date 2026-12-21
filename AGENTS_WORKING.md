@@ -15,7 +15,6 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 ## Now
 
-- 2026-12-21 20:30 · Claude Code (Mac) "stayodds fold/streetview": adding scripts/streetview_points.py + .github/workflows/streetview-points.yml, writes data/streetview-points.json (free Street View metadata, no Supabase).
 
 
 
