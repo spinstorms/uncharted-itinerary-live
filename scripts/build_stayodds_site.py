@@ -474,6 +474,12 @@ def sb_get_all(sb_url: str, key: str, table: str, select: str = "*") -> list[dic
     rows = _sb_get_all_cached(sb_url, key, table, select)
     if table == "editorial_ratings":
         rows = [r for r in rows if not _unbacked_verdict(r)]
+    if table == "properties":
+        # Oliver 22 Dec 2026: Street View faced the back of the Four Seasons Bangkok because its pin was 200 m off.
+        # Checked pin fixes live in data/pin-overrides.json (Supabase writes are on hold), for the site and the apps.
+        _po = _load_json("pin-overrides.json").get("hotels") or {}
+        if _po:
+            rows = [({**r, "lat": _po[r["id"]]["lat"], "lng": _po[r["id"]]["lng"]} if r.get("id") in _po else r) for r in rows]
     if select == "*":
         _APP_TABLES[table] = rows
     return rows

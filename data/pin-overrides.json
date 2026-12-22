@@ -1,0 +1,590 @@
+{
+ "_note": "Map pin fixes (Oliver 22 Dec 2026: Street View showed the back of the Four Seasons Bangkok because its pin was 200 m off). The build puts these over the Supabase pins for the website and the apps; Supabase is untouched. From the free pin check of 30 Nov (data/pin-audit-full.json, LiteAPI + OpenStreetMap) where the pin was still the old one.",
+ "hotels": {
+  "al-maha-dubai": {
+   "lat": 24.823288,
+   "lng": 55.66253,
+   "source": "liteapi (Al Maha, A Luxury Collection Desert Resort & Spa, Dubai)",
+   "was": [
+    24.8325,
+    55.6644
+   ]
+  },
+  "amangiri-utah": {
+   "lat": 37.0146238,
+   "lng": -111.6111371,
+   "source": "openstreetmap (Amangiri)",
+   "was": [
+    37.0189,
+    -111.5947
+   ]
+  },
+  "amilla-maldives": {
+   "lat": 5.2350822,
+   "lng": 73.1117974,
+   "source": "openstreetmap+liteapi agree",
+   "was": [
+    5.234003,
+    73.113381
+   ]
+  },
+  "ashford-castle": {
+   "lat": 53.5344314,
+   "lng": -9.2845995,
+   "source": "openstreetmap (Ashford Castle)",
+   "was": [
+    53.534725,
+    -9.272081
+   ]
+  },
+  "atlantis-sanya": {
+   "lat": 18.3587774,
+   "lng": 109.7408281,
+   "source": "openstreetmap+liteapi agree",
+   "was": [
+    18.357786,
+    109.74189
+   ]
+  },
+  "banyan-tree-macau": {
+   "lat": 22.1484385,
+   "lng": 113.5528182,
+   "source": "openstreetmap+liteapi agree",
+   "was": [
+    22.150359,
+    113.553727
+   ]
+  },
+  "barcelo-bavaro-palace": {
+   "lat": 18.6636871,
+   "lng": -68.3960501,
+   "source": "openstreetmap+liteapi agree",
+   "was": [
+    18.667284,
+    -68.400475
+   ]
+  },
+  "baumaniere-les-baux-de-provence": {
+   "lat": 43.746874,
+   "lng": 4.795548,
+   "source": "liteapi (Baumanière - Les Baux de Provence)",
+   "was": [
+    43.740064,
+    4.788683
+   ]
+  },
+  "bawah-reserve": {
+   "lat": 2.513705,
+   "lng": 106.049071,
+   "source": "liteapi (Bawah Reserve)",
+   "was": [
+    2.5178,
+    106.0472
+   ]
+  },
+  "belmond-caruso-amalfi": {
+   "lat": 40.651523,
+   "lng": 14.614036,
+   "source": "liteapi (Caruso, A Belmond Hotel, Amalfi Coast)",
+   "was": [
+    40.6486,
+    14.6147
+   ]
+  },
+  "bulgari-resort-bali": {
+   "lat": -8.8438452,
+   "lng": 115.1206599,
+   "source": "openstreetmap+liteapi agree",
+   "was": [
+    -8.8427,
+    115.1257
+   ]
+  },
+  "bulgari-resort-dubai": {
+   "lat": 25.2110406,
+   "lng": 55.234673,
+   "source": "openstreetmap+liteapi agree",
+   "was": [
+    25.2116,
+    55.2389
+   ]
+  },
+  "cali-mykonos": {
+   "lat": 37.437753,
+   "lng": 25.419916,
+   "source": "liteapi (Cali Mykonos)",
+   "was": [
+    37.442944,
+    25.425848
+   ]
+  },
+  "cap-rocat": {
+   "lat": 39.4756218,
+   "lng": 2.7247051,
+   "source": "openstreetmap+liteapi agree",
+   "was": [
+    39.475939,
+    2.726635
+   ]
+  },
+  "cavallo-point-lodge": {
+   "lat": 37.834908,
+   "lng": -122.479836,
+   "source": "liteapi (Cavallo Point)",
+   "was": [
+    37.8376806,
+    -122.4794021
+   ]
+  },
+  "cheval-blanc-st-barth": {
+   "lat": 17.9191396,
+   "lng": -62.8544915,
+   "source": "openstreetmap (Cheval Blanc St-Barth)",
+   "was": [
+    17.9194,
+    -62.8556
+   ]
+  },
+  "chileno-bay-auberge-cabo": {
+   "lat": 22.95396,
+   "lng": -109.802355,
+   "source": "liteapi (Chileno Bay Resort & Residences, Auberge Collection)",
+   "was": [
+    22.947432,
+    -109.808516
+   ]
+  },
+  "coquillade-provence": {
+   "lat": 43.8798269,
+   "lng": 5.3171184,
+   "source": "openstreetmap+liteapi agree",
+   "was": [
+    43.884114,
+    5.31985
+   ]
+  },
+  "daios-cove-crete": {
+   "lat": 35.1464888,
+   "lng": 25.7221881,
+   "source": "openstreetmap+liteapi agree",
+   "was": [
+    35.147793,
+    25.719852
+   ]
+  },
+  "domaine-des-etangs": {
+   "lat": 45.7758818,
+   "lng": 0.6426941,
+   "source": "openstreetmap+liteapi agree",
+   "was": [
+    45.7763,
+    0.64446
+   ]
+  },
+  "four-seasons-bangkok": {
+   "lat": 13.7119,
+   "lng": 100.5101,
+   "source": "liteapi (Four Seasons Hotel Bangkok at Chao Phraya River)",
+   "was": [
+    13.7135,
+    100.5112
+   ]
+  },
+  "four-seasons-hotel-philadelphia-at-comcast-center": {
+   "lat": 39.9550947,
+   "lng": -75.170895,
+   "source": "openstreetmap+liteapi agree",
+   "was": [
+    39.953416,
+    -75.171573
+   ]
+  },
+  "four-seasons-landaa-giraavaru": {
+   "lat": 5.285478,
+   "lng": 73.1131,
+   "source": "liteapi (Four Seasons Maldives at Landaa Giraavaru)",
+   "was": [
+    5.2862,
+    73.1118
+   ]
+  },
+  "four-seasons-maui": {
+   "lat": 20.678999,
+   "lng": -156.441203,
+   "source": "liteapi (Four Seasons Resort Maui at Wailea)",
+   "was": [
+    20.6801,
+    -156.4426
+   ]
+  },
+  "four-seasons-resort-marrakech": {
+   "lat": 31.6198214,
+   "lng": -8.0173351,
+   "source": "openstreetmap+liteapi agree",
+   "was": [
+    31.620703,
+    -8.018706
+   ]
+  },
+  "four-seasons-resort-the-nam-hai-hoi-an": {
+   "lat": 15.92743,
+   "lng": 108.316333,
+   "source": "liteapi (Four Seasons The Nam Hai, Hoi An, Vietnam)",
+   "was": [
+    15.940699,
+    108.306456
+   ]
+  },
+  "gilpin-hotel-and-lake-house": {
+   "lat": 54.3419963,
+   "lng": -2.8815793,
+   "source": "openstreetmap+liteapi agree",
+   "was": [
+    54.354893,
+    -2.880328
+   ]
+  },
+  "gleneagles-scotland": {
+   "lat": 56.283787,
+   "lng": -3.754086,
+   "source": "liteapi (The Gleneagles Hotel)",
+   "was": [
+    56.2836,
+    -3.7519
+   ]
+  },
+  "grand-lisboa-palace-macau": {
+   "lat": 22.1440883,
+   "lng": 113.5742011,
+   "source": "openstreetmap+liteapi agree",
+   "was": [
+    22.145004,
+    113.572058
+   ]
+  },
+  "grand-wailea-waldorf-astoria": {
+   "lat": 20.6830548,
+   "lng": -156.4413019,
+   "source": "openstreetmap+liteapi agree",
+   "was": [
+    20.684254,
+    -156.440463
+   ]
+  },
+  "harbour-village-beach-club-bonaire": {
+   "lat": 12.163278,
+   "lng": -68.286137,
+   "source": "liteapi (Harbour Village Beach Club)",
+   "was": [
+    12.1642,
+    -68.2849
+   ]
+  },
+  "hoshinoya-kyoto": {
+   "lat": 35.0162666,
+   "lng": 135.6666274,
+   "source": "openstreetmap (HOSHINOYA Kyoto)",
+   "was": [
+    35.0125,
+    135.6683
+   ]
+  },
+  "j-hotel-shanghai-tower": {
+   "lat": 31.235435,
+   "lng": 121.5013841,
+   "source": "openstreetmap+liteapi agree",
+   "was": [
+    31.233518,
+    121.505618
+   ]
+  },
+  "kinsterna-hotel": {
+   "lat": 36.6435861,
+   "lng": 23.0163557,
+   "source": "openstreetmap+liteapi agree",
+   "was": [
+    36.640781,
+    23.019332
+   ]
+  },
+  "longitude-131-uluru": {
+   "lat": -25.241805,
+   "lng": 130.985319,
+   "source": "liteapi (Longitude 131)",
+   "was": [
+    -25.250359,
+    131.008058
+   ]
+  },
+  "lux-marijani-zanzibar": {
+   "lat": -5.922973,
+   "lng": 39.356286,
+   "source": "liteapi (LUX* Marijani Zanzibar)",
+   "was": [
+    -5.9301,
+    39.3599
+   ]
+  },
+  "nayara-alto-atacama": {
+   "lat": -22.8882857,
+   "lng": -68.2189964,
+   "source": "openstreetmap+liteapi agree",
+   "was": [
+    -22.889623,
+    -68.217663
+   ]
+  },
+  "nickelodeon-hotels-resorts-punta-cana": {
+   "lat": 18.8015929,
+   "lng": -68.5724228,
+   "source": "openstreetmap+liteapi agree",
+   "was": [
+    18.800767,
+    -68.57606
+   ]
+  },
+  "o2-beach-club-barbados": {
+   "lat": 13.06668,
+   "lng": -59.569368,
+   "source": "liteapi (O2 Beach Club & Spa All Inclusive by Ocean Hotels)",
+   "was": [
+    13.0659,
+    -59.5665
+   ]
+  },
+  "one-and-only-the-palm": {
+   "lat": 25.0992694,
+   "lng": 55.133443,
+   "source": "openstreetmap+liteapi agree",
+   "was": [
+    25.0989,
+    55.1186
+   ]
+  },
+  "otahuna-lodge-christchurch": {
+   "lat": -43.6598288,
+   "lng": 172.5837781,
+   "source": "openstreetmap (Otahuna Lodge)",
+   "was": [
+    -43.657375,
+    172.581389
+   ]
+  },
+  "palacio-tangara": {
+   "lat": -23.6318149,
+   "lng": -46.7225683,
+   "source": "openstreetmap+liteapi agree",
+   "was": [
+    -23.629996,
+    -46.723849
+   ]
+  },
+  "park-hotel-kenmare": {
+   "lat": 51.8778167,
+   "lng": -9.5804801,
+   "source": "openstreetmap+liteapi agree",
+   "was": [
+    51.878705,
+    -9.5815
+   ]
+  },
+  "park-hyatt-shanghai": {
+   "lat": 31.2363302,
+   "lng": 121.5029741,
+   "source": "openstreetmap+liteapi agree",
+   "was": [
+    31.23452,
+    121.50793
+   ]
+  },
+  "pendry-west-hollywood": {
+   "lat": 34.0948284,
+   "lng": -118.3734953,
+   "source": "openstreetmap (The Sun Rose West Hollywood)",
+   "was": [
+    34.0898288,
+    -118.3790187
+   ]
+  },
+  "pimalai-resort-and-spa": {
+   "lat": 7.494104,
+   "lng": 99.0760542,
+   "source": "openstreetmap+liteapi agree",
+   "was": [
+    7.49701,
+    99.076547
+   ]
+  },
+  "post-ranch-inn": {
+   "lat": 36.229726,
+   "lng": -121.769626,
+   "source": "liteapi (Post Ranch Inn)",
+   "was": [
+    36.2305,
+    -121.7731
+   ]
+  },
+  "pretty-beach-house": {
+   "lat": -33.530313,
+   "lng": 151.347185,
+   "source": "liteapi (Pretty Beach House)",
+   "was": [
+    -33.531767,
+    151.34537
+   ]
+  },
+  "saltmoore": {
+   "lat": 54.4922495,
+   "lng": -0.661524,
+   "source": "openstreetmap+liteapi agree",
+   "was": [
+    54.496465,
+    -0.65536
+   ]
+  },
+  "six-senses-krabey-island": {
+   "lat": 10.5098411,
+   "lng": 103.5651074,
+   "source": "openstreetmap+liteapi agree",
+   "was": [
+    10.508088,
+    103.56456
+   ]
+  },
+  "soneva-fushi": {
+   "lat": 5.112082,
+   "lng": 73.080304,
+   "source": "liteapi (Soneva Fushi)",
+   "was": [
+    5.1117,
+    73.0778
+   ]
+  },
+  "sublime-comporta-portugal": {
+   "lat": 38.278937,
+   "lng": -8.700957,
+   "source": "liteapi (Sublime Comporta)",
+   "was": [
+    38.277668,
+    -8.699165
+   ]
+  },
+  "susana-balbo-winemakers-house-and-spa-suites-relais-and-chat": {
+   "lat": -32.989577,
+   "lng": -68.885627,
+   "source": "liteapi (Susana Balbo Winemaker's House - Relais & Chateaux)",
+   "was": [
+    -32.989975,
+    -68.887397
+   ]
+  },
+  "the-alpina-gstaad": {
+   "lat": 46.4761599,
+   "lng": 7.2884942,
+   "source": "openstreetmap+liteapi agree",
+   "was": [
+    46.475066,
+    7.288847
+   ]
+  },
+  "the-cove-atlantis": {
+   "lat": 25.0866837,
+   "lng": -77.3268641,
+   "source": "openstreetmap+liteapi agree",
+   "was": [
+    25.085084,
+    -77.326946
+   ]
+  },
+  "the-karl-lagerfeld": {
+   "lat": 22.143912,
+   "lng": 113.5748874,
+   "source": "openstreetmap+liteapi agree",
+   "was": [
+    22.145019,
+    113.571996
+   ]
+  },
+  "the-oberoi-marrakech": {
+   "lat": 31.6116181,
+   "lng": -7.8963844,
+   "source": "openstreetmap+liteapi agree",
+   "was": [
+    31.612286,
+    -7.904374
+   ]
+  },
+  "the-romanos-costa-navarino": {
+   "lat": 36.9972842,
+   "lng": 21.6496542,
+   "source": "openstreetmap+liteapi agree",
+   "was": [
+    36.996135,
+    21.652068
+   ]
+  },
+  "the-shore-club-turks-and-caicos": {
+   "lat": 21.7941297,
+   "lng": -72.1515639,
+   "source": "openstreetmap+liteapi agree",
+   "was": [
+    21.797797,
+    -72.148619
+   ]
+  },
+  "the-siam-bangkok": {
+   "lat": 13.7814475,
+   "lng": 100.5053826,
+   "source": "openstreetmap (The Siam)",
+   "was": [
+    13.72948,
+    100.530484
+   ]
+  },
+  "the-sukhothai-bangkok": {
+   "lat": 13.7232135,
+   "lng": 100.5410908,
+   "source": "openstreetmap+liteapi agree",
+   "was": [
+    13.724679,
+    100.54047
+   ]
+  },
+  "villa-bokeh": {
+   "lat": 14.542214,
+   "lng": -90.743097,
+   "source": "liteapi (Villa Bokeh - Relais & Chateaux)",
+   "was": [
+    14.542522,
+    -90.739761
+   ]
+  },
+  "waldorf-astoria-shanghai-on-the-bund": {
+   "lat": 31.2357244,
+   "lng": 121.4863049,
+   "source": "openstreetmap+liteapi agree",
+   "was": [
+    31.233922,
+    121.49129
+   ]
+  },
+  "westin-bora-bora": {
+   "lat": -16.496778,
+   "lng": -151.701784,
+   "source": "openstreetmap+liteapi agree",
+   "was": [
+    -16.5177,
+    -151.7037
+   ]
+  },
+  "zaborin-niseko": {
+   "lat": 42.903398,
+   "lng": 140.677357,
+   "source": "liteapi (Zaborin)",
+   "was": [
+    42.904616,
+    140.677359
+   ]
+  }
+ }
+}
