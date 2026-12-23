@@ -124,4 +124,3 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 - 2026-12-18 Claude Code (Mac) "YouTube store badges": DONE scripts/youtube/badges, make.py, make_devices.py, assets/press/youtube-4k: official App Store + Google Play badges on all six side panels and the line-up card; Pixel clocks 09:00; claim released.
 - 2026-12-18 00:50 · Claude Code (Mac) "wear os shots": DONE stayodds-src/app/index.html, stayodds-src/guide/index.html, scripts/build_press.py, assets/app-page/wear-149 (Pixel Watch images at WEAR-OS-SHOTS markers).
 - Done 20 Dec: OTA stayscore-app Flights weather (FlightsScreen.tsx, TripWeatherScreen.tsx); claim released
-- 2026-12-23T20:59Z chat-session: postrelay/*.html footer credit (claimed)
