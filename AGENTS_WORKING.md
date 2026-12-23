@@ -14,6 +14,7 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 6. Lines older than 12 hours with no commit from that session can be treated as finished.
 
 ## Now
+- 23 Dec 23:45 stayscore-app main-app session: components/FlightsScreen.tsx (Passport cards: true gradient)
 
 
 
