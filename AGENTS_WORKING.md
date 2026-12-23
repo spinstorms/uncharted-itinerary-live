@@ -14,7 +14,6 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 6. Lines older than 12 hours with no commit from that session can be treated as finished.
 
 ## Now
-- 2026-12-23 · Claude Code (Mac) "duo launch rail 2": stayscore-app lib/duoRail.ts, lib/splashState.ts, ota.txt, CLAUDE_HANDOVER.md (rail still at the bottom on slow folded launches).
 
 
 
@@ -41,6 +40,7 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 
 ## Done
+- 2026-12-23 · Claude Code (Mac) "duo launch rail 2": DONE (stayscore-app ac3706ed, OTA). Duo rail at the side on every folded launch, also when it waits for the update check; update bar clear of the camera. Claim released.
 - 2026-12-23 · Claude Code (Mac) "duo launch rail": DONE (stayscore-app, OTA). Duo tab rail at the side from launch, layout follows the hinge only at the angles that matter. Claim released.
 - 2026-12-23 · Claude Code (Mac) "duo + fold fixes": DONE (stayscore-app ee7c44e7, OTA). Flights and Trips cards reopen at their opening height after folding, VoiceOver/TalkBack keep the tent board buttons, each edge its own margin on Android. Claim released.
 - 2026-12-21 · Claude Code (Mac) "award badges web": DONE. Every hotel award badge on stayodds.com says its list (No. 6 · T+L World's Best 2026, No. N · World's 50 Best Hotels 2026) and links to /lists/<slug>/ for T+L, World's 50 Best, LA LISTE and MICHELIN Keys (hotel pages, compare pages, map and compare cards, Top 10 cards, insights); helpers scripts/award_labels.py + assets/stayodds-awards.js. Claim released.
