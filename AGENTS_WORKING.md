@@ -14,7 +14,6 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 6. Lines older than 12 hours with no commit from that session can be treated as finished.
 
 ## Now
-- 2026-12-23 19:20 · Claude Code (Mac) "duo launch rail": stayscore-app app/_layout.tsx, app/(tabs)/_layout.tsx, lib/layout.ts, components/StayOddsSplashOverlay.tsx, components/TripHome.tsx (Duo tab rail starts at the bottom, open screen redraws late).
 
 
 
@@ -41,6 +40,7 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 
 ## Done
+- 2026-12-23 · Claude Code (Mac) "duo launch rail": DONE (stayscore-app, OTA). Duo tab rail at the side from launch, layout follows the hinge only at the angles that matter. Claim released.
 - 2026-12-23 · Claude Code (Mac) "duo + fold fixes": DONE (stayscore-app ee7c44e7, OTA). Flights and Trips cards reopen at their opening height after folding, VoiceOver/TalkBack keep the tent board buttons, each edge its own margin on Android. Claim released.
 - 2026-12-21 · Claude Code (Mac) "award badges web": DONE. Every hotel award badge on stayodds.com says its list (No. 6 · T+L World's Best 2026, No. N · World's 50 Best Hotels 2026) and links to /lists/<slug>/ for T+L, World's 50 Best, LA LISTE and MICHELIN Keys (hotel pages, compare pages, map and compare cards, Top 10 cards, insights); helpers scripts/award_labels.py + assets/stayodds-awards.js. Claim released.
 - 2026-12-19 · cloud chat "LO 1285 fixes": DONE (stayscore-app 8026ac5, 08b094e, OTAs). Lock Screen city name, UK & UK label, no Early after late take-off, Flighty follow zoom, offline satellite strip (lib/satelliteCorridor.ts), trip map transfer join; native N184 watch delay cap, N186 Android Live Update badges. See TEST_PLAN_19DEC.md 16–17.
