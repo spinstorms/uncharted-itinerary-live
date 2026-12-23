@@ -15,7 +15,6 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 ## Now
 
-- 2026-12-23 · Claude Code (Mac) "duo + fold fixes": stayscore-app components/TentFlightView.native.tsx, FlightsScreen.tsx, TripsBuilderScreen.tsx, SyncShareModal.tsx, weather/TripWeatherScreen.tsx, lib/layout.ts (screen reader keeps the tent controls; cards reset after folding; side column on either edge).
 
 
 
@@ -41,6 +40,7 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 
 ## Done
+- 2026-12-23 · Claude Code (Mac) "duo + fold fixes": DONE (stayscore-app ee7c44e7, OTA). Flights and Trips cards reopen at their opening height after folding, VoiceOver/TalkBack keep the tent board buttons, each edge its own margin on Android. Claim released.
 - 2026-12-21 · Claude Code (Mac) "award badges web": DONE. Every hotel award badge on stayodds.com says its list (No. 6 · T+L World's Best 2026, No. N · World's 50 Best Hotels 2026) and links to /lists/<slug>/ for T+L, World's 50 Best, LA LISTE and MICHELIN Keys (hotel pages, compare pages, map and compare cards, Top 10 cards, insights); helpers scripts/award_labels.py + assets/stayodds-awards.js. Claim released.
 - 2026-12-19 · cloud chat "LO 1285 fixes": DONE (stayscore-app 8026ac5, 08b094e, OTAs). Lock Screen city name, UK & UK label, no Early after late take-off, Flighty follow zoom, offline satellite strip (lib/satelliteCorridor.ts), trip map transfer join; native N184 watch delay cap, N186 Android Live Update badges. See TEST_PLAN_19DEC.md 16–17.
 - 2026-12-19 · Claude Code (Mac) "wallet cards": DONE (stayscore-app e4d9a1f2, wallet-pass deployed). Flight Wallet cards get Flightradar24, airport directions, explore links and an Open StayOdds button; Google flight card in airline colour with its logo. Google Wallet publishing access requested (In review).
