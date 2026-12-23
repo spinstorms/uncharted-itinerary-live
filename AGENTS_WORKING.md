@@ -15,6 +15,8 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 ## Now
 
+- 2026-12-23 · Claude Code (Mac) "duo + fold fixes": stayscore-app components/TentFlightView.native.tsx, FlightsScreen.tsx, TripsBuilderScreen.tsx, SyncShareModal.tsx, weather/TripWeatherScreen.tsx, lib/layout.ts (screen reader keeps the tent controls; cards reset after folding; side column on either edge).
+
 
 
 
