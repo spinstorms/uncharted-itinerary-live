@@ -14,7 +14,6 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 6. Lines older than 12 hours with no commit from that session can be treated as finished.
 
 ## Now
-- 23 Dec 23:45 stayscore-app main-app session: components/FlightsScreen.tsx (Passport cards: true gradient)
 
 
 
@@ -41,6 +40,7 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 
 ## Done
+- 23 Dec stayscore-app main-app session: DONE Passport cards use a true smooth gradient (OTA).
 - 2026-12-23 · Claude Code (Mac) "duo launch rail 2": DONE (stayscore-app ac3706ed, OTA). Duo rail at the side on every folded launch, also when it waits for the update check; update bar clear of the camera. Claim released.
 - 2026-12-23 · Claude Code (Mac) "duo launch rail": DONE (stayscore-app, OTA). Duo tab rail at the side from launch, layout follows the hinge only at the angles that matter. Claim released.
 - 2026-12-23 · Claude Code (Mac) "duo + fold fixes": DONE (stayscore-app ee7c44e7, OTA). Flights and Trips cards reopen at their opening height after folding, VoiceOver/TalkBack keep the tent board buttons, each edge its own margin on Android. Claim released.
