@@ -14,6 +14,7 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 6. Lines older than 12 hours with no commit from that session can be treated as finished.
 
 ## Now
+- 2026-12-23 · Claude Code (Mac) "duo launch rail 2": stayscore-app lib/duoRail.ts, lib/splashState.ts, ota.txt, CLAUDE_HANDOVER.md (rail still at the bottom on slow folded launches).
 
 
 
