@@ -14,7 +14,6 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 6. Lines older than 12 hours with no commit from that session can be treated as finished.
 
 ## Now
-- 24 Dec 07:20 · Claude Code (Mac): stayscore-app targets/wear (all watch files) for Google's 1.6.5 rejection: cut text, ongoing activity, listing text.
 
 
 
@@ -41,7 +40,8 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 
 ## Done
-- 24 Dec: stayscore-app Compare map, comparison map widget, short names and text fitting: 1.6.6 on testing (iPhone, Android, Wear), last OTA d3df3f6a. Files free. Still waiting for Oliver's OK: 39 hotel positions for the website data (not pushed).
+- 24 Dec 09:10: stayscore-app targets/wear, Android 1.6.7 (phone 89, Wear 900106070) for Google's second Wear OS rejection: built on the Mac, on Play internal and both production tracks, sent for review with the new description and watch pictures. Files free. Details in stayscore-app CLAUDE_HANDOVER.md.
+- 24 Dec: stayscore-app Compare map, comparison map widget, short names and text fitting: 1.6.6 on testing (iPhone, Android, Wear), last OTA d3df3f6a. Files free. The 39 hotel positions are live in the website data.
 - 24 Dec: stayscore-app Compare map and neighbours, Explore loading, clock colour rule (lib/useScreenStatusBar.ts, components/SheetModal.tsx), far-off flights in days: shipped as OTA e88d1bfb and 0f966567. Files free.
 - 23 Dec stayscore-app main-app session: DONE Passport departure board, flags, arc; globe on wide screens (OTA).
 - 23 Dec stayscore-app main-app session: DONE Passport cards use a true smooth gradient (OTA).
