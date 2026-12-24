@@ -14,6 +14,7 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 6. Lines older than 12 hours with no commit from that session can be treated as finished.
 
 ## Now
+stayscore-app (Explore loading, Compare photos, share card, comparison map): components/LazyTab.tsx, app/(tabs)/(explore)/explore.tsx, app/(tabs)/(compare)/compare.tsx, components/ShareCardV2.tsx, components/ShareCardModal.tsx, components/CompareMap*, lib/compareNearby.ts, lib/collections.ts, lib/bundledMedia.ts
 
 
 
