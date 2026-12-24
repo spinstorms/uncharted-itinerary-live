@@ -14,7 +14,6 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 6. Lines older than 12 hours with no commit from that session can be treated as finished.
 
 ## Now
-StayOdds app session (24 Dec): Compare map pins and card widths (components/CompareMap.native.tsx, components/LogoPinIcons.tsx, app/(tabs)/(compare)/compare.tsx), comparison map widget (targets/widgets, targets/android-widgets, lib/widgetSync.ts, lib/widgetMaker.ts), hotel positions
 
 
 
@@ -41,6 +40,7 @@ StayOdds app session (24 Dec): Compare map pins and card widths (components/Comp
 
 
 ## Done
+- 24 Dec: stayscore-app Compare map, comparison map widget, short names and text fitting: 1.6.6 on testing (iPhone, Android, Wear), last OTA d3df3f6a. Files free. Still waiting for Oliver's OK: 39 hotel positions for the website data (not pushed).
 - 24 Dec: stayscore-app Compare map and neighbours, Explore loading, clock colour rule (lib/useScreenStatusBar.ts, components/SheetModal.tsx), far-off flights in days: shipped as OTA e88d1bfb and 0f966567. Files free.
 - 23 Dec stayscore-app main-app session: DONE Passport departure board, flags, arc; globe on wide screens (OTA).
 - 23 Dec stayscore-app main-app session: DONE Passport cards use a true smooth gradient (OTA).
