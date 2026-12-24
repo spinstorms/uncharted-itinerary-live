@@ -14,7 +14,7 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 6. Lines older than 12 hours with no commit from that session can be treated as finished.
 
 ## Now
-app/(tabs)/(compare)/compare.tsx: Compare page in the share card layout (Mac Claude, 24 Dec)
+- 2026-12-24 19:45 · Claude Code (Mac) "app main": hotel text never in the first person (scripts/third_person.py new, data/third-person.json new, small hook in scripts/build_stayodds_site.py sb_get_all + after _fill_written_takeaways; then one rebuild-site-data run). Compare page in the share card layout is DONE (app OTA 6ce1b628).
 
 
 
