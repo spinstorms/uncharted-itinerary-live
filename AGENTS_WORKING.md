@@ -41,6 +41,7 @@ app/(tabs)/(compare)/compare.tsx: Compare page in the share card layout (Mac Cla
 
 
 ## Done
+Compare in the share card layout shipped OTA (Mac Claude, 24 Dec)
 - 24 Dec 15:20 · Claude Code (Mac): Android 1.6.9 (phone 91, Wear 900106090) sent to Google for review, replacing 1.6.7, with new watch pictures and a new Play feature graphic. Files free. Details in stayscore-app CLAUDE_HANDOVER.md.
 - 24 Dec 12:50 · Claude Code (Mac): watch 1.6.8 follow-ups built and tested (commit 07c1178c), nothing sent to Google; iPhone 1.6.6 submitted to Apple.
 - 24 Dec 09:10: stayscore-app targets/wear, Android 1.6.7 (phone 89, Wear 900106070) for Google's second Wear OS rejection: built on the Mac, on Play internal and both production tracks, sent for review with the new description and watch pictures. Files free. Details in stayscore-app CLAUDE_HANDOVER.md.
