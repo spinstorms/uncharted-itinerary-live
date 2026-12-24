@@ -14,7 +14,6 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 6. Lines older than 12 hours with no commit from that session can be treated as finished.
 
 ## Now
-24 Dec 14:40 · Claude Code (Mac): watch + phone 1.6.9 (targets/wear, app.json, ota-update.yml, scripts/verify-next-build.py, Play listing); building and sending to Google on Oliver's instruction
 
 
 
@@ -41,6 +40,7 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 
 ## Done
+- 24 Dec 15:20 · Claude Code (Mac): Android 1.6.9 (phone 91, Wear 900106090) sent to Google for review, replacing 1.6.7, with new watch pictures and a new Play feature graphic. Files free. Details in stayscore-app CLAUDE_HANDOVER.md.
 - 24 Dec 12:50 · Claude Code (Mac): watch 1.6.8 follow-ups built and tested (commit 07c1178c), nothing sent to Google; iPhone 1.6.6 submitted to Apple.
 - 24 Dec 09:10: stayscore-app targets/wear, Android 1.6.7 (phone 89, Wear 900106070) for Google's second Wear OS rejection: built on the Mac, on Play internal and both production tracks, sent for review with the new description and watch pictures. Files free. Details in stayscore-app CLAUDE_HANDOVER.md.
 - 24 Dec: stayscore-app Compare map, comparison map widget, short names and text fitting: 1.6.6 on testing (iPhone, Android, Wear), last OTA d3df3f6a. Files free. The 39 hotel positions are live in the website data.
