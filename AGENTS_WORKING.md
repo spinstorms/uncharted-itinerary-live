@@ -14,7 +14,6 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 6. Lines older than 12 hours with no commit from that session can be treated as finished.
 
 ## Now
-- 2026-12-24 19:45 · Claude Code (Mac) "app main": hotel text never in the first person (scripts/third_person.py new, data/third-person.json new, small hook in scripts/build_stayodds_site.py sb_get_all + after _fill_written_takeaways; then one rebuild-site-data run). Compare page in the share card layout is DONE (app OTA 6ce1b628).
 
 
 
@@ -133,3 +132,5 @@ Compare in the share card layout shipped OTA (Mac Claude, 24 Dec)
 - 2026-12-18 Claude Code (Mac) "YouTube store badges": DONE scripts/youtube/badges, make.py, make_devices.py, assets/press/youtube-4k: official App Store + Google Play badges on all six side panels and the line-up card; Pixel clocks 09:00; claim released.
 - 2026-12-18 00:50 · Claude Code (Mac) "wear os shots": DONE stayodds-src/app/index.html, stayodds-src/guide/index.html, scripts/build_press.py, assets/app-page/wear-149 (Pixel Watch images at WEAR-OS-SHOTS markers).
 - Done 20 Dec: OTA stayscore-app Flights weather (FlightsScreen.tsx, TripWeatherScreen.tsx); claim released
+
+- 2026-12-24 · Claude Code (Mac) "app main": DONE hotel text never in the first person (scripts/third_person.py + data/third-person.json, hooked into build_stayodds_site.py sb_get_all; site data rebuilt).
