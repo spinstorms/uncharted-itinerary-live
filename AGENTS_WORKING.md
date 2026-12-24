@@ -14,6 +14,7 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 6. Lines older than 12 hours with no commit from that session can be treated as finished.
 
 ## Now
+StayOdds app session (24 Dec): Compare map pins and card widths (components/CompareMap.native.tsx, components/LogoPinIcons.tsx, app/(tabs)/(compare)/compare.tsx), comparison map widget (targets/widgets, targets/android-widgets, lib/widgetSync.ts, lib/widgetMaker.ts), hotel positions
 
 
 
