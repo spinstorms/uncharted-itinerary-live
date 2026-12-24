@@ -4092,6 +4092,12 @@ def main() -> None:
     _need = ("properties", "property_facts", "first_hand_reviews", "licensed_guest_scores", "official_awards",
              "editorial_ratings", "youtube_reviews", "booking_links")
     if all(t in _APP_TABLES for t in _need):
+        # Oliver 24 Dec 2026 (Bulgari Bali 400 m out on the app's map): corrected map positions only reached the website's
+        # own list, never the apps. Positions only: names and photos stay as the apps have them. Thompson Miami Beach waits:
+        # its correction also renames it to another hotel (UNFRAMED), so moving only its pin would be wrong
+        _pos = {k: {f: v[f] for f in ("lat", "lng")} for k, v in (corr.get("properties") or {}).items()
+                if k != "thompson-miami-beach" and isinstance(v, dict) and isinstance(v.get("lat"), (int, float)) and isinstance(v.get("lng"), (int, float))}
+        _APP_TABLES["properties"] = [{**r, **_pos.get(r["id"], {})} for r in _APP_TABLES["properties"]]
         # Oliver 7 Dec 2026: 558 hotels (the newer ones, e.g. most "Budget gems") had no hero_image_url in Supabase,
         # so the apps showed the placeholder although the site had a photo. Give the apps the same photo as the site.
         _thumb_by_id = {h.get("id"): h.get("thumbnail") for h in directory if h.get("thumbnail")}

@@ -53,11 +53,15 @@
       "nuitee_hotel_id": "lp656c3da0"
     },
     "cheval-blanc-courchevel": {
-      "hero_image_url": ""
+      "hero_image_url": "",
+      "lat": 45.4094685,
+      "lng": 6.633618
     },
     "cheval-blanc-randheli": {
       "hero_image_url": "",
-      "region": "Maldives & Indian Ocean"
+      "region": "Maldives & Indian Ocean",
+      "lat": 5.6917526,
+      "lng": 73.3411163
     },
     "cheval-blanc-st-barth": {
       "hero_image_url": "",
@@ -67,7 +71,9 @@
       "hero_image_url": ""
     },
     "four-seasons-anguilla": {
-      "hero_image_url": ""
+      "hero_image_url": "",
+      "lat": 18.1787844,
+      "lng": -63.1458709
     },
     "giraffe-manor-kenya": {
       "hero_image_url": ""
@@ -145,29 +151,43 @@
       "name": "Calcot Manor & Spa"
     },
     "four-seasons-bangkok": {
-      "region": "Asia"
+      "region": "Asia",
+      "lat": 13.7118959,
+      "lng": 100.5105096
     },
     "westin-bora-bora": {
-      "region": "Australia & Pacific"
+      "region": "Australia & Pacific",
+      "lat": -16.4971437,
+      "lng": -151.7018279
     },
     "park-hyatt-maldives": {
       "region": "Maldives & Indian Ocean",
-      "brand": "Park Hyatt"
+      "brand": "Park Hyatt",
+      "lat": 0.5065286,
+      "lng": 73.4532702
     },
     "bulgari-resort-bali": {
-      "brand": "Bulgari"
+      "brand": "Bulgari",
+      "lat": -8.8428662,
+      "lng": 115.1219814
     },
     "bulgari-resort-dubai": {
-      "brand": "Bulgari"
+      "brand": "Bulgari",
+      "lat": 25.2084357,
+      "lng": 55.2340221
     },
     "singita-kruger": {
       "region": "Africa"
     },
     "bawah-reserve": {
-      "region": "Asia"
+      "region": "Asia",
+      "lat": 2.514452,
+      "lng": 106.04699
     },
     "velaa-private-island": {
-      "region": "Maldives & Indian Ocean"
+      "region": "Maldives & Indian Ocean",
+      "lat": 5.831142,
+      "lng": 73.2094021
     },
     "mandarin-oriental-bangkok": {
       "region": "Asia"
@@ -176,10 +196,14 @@
       "region": "Caribbean & Mexico"
     },
     "amangiri-utah": {
-      "region": "Americas"
+      "region": "Americas",
+      "lat": 37.0146071,
+      "lng": -111.6111159
     },
     "amanyara-turks-caicos": {
-      "region": "Caribbean & Mexico"
+      "region": "Caribbean & Mexico",
+      "lat": 21.8288998,
+      "lng": -72.3391449
     },
     "fairmont-miramar-santa-monica": {
       "region": "Americas"
@@ -489,7 +513,9 @@
       "nuitee_hotel_id": "lp19f3a"
     },
     "grand-hyatt-bali": {
-      "nuitee_hotel_id": "lp2214c"
+      "nuitee_hotel_id": "lp2214c",
+      "lat": -8.8034801,
+      "lng": 115.2330091
     },
     "grand-hyatt-berlin": {
       "nuitee_hotel_id": "lp2214b"
@@ -636,7 +662,9 @@
       "nuitee_hotel_id": "lp19e5c"
     },
     "hyatt-regency-manila-city-of-dreams": {
-      "nuitee_hotel_id": "lp74939"
+      "nuitee_hotel_id": "lp74939",
+      "lat": 14.5226504,
+      "lng": 120.992667
     },
     "hyatt-regency-oryx-doha": {
       "nuitee_hotel_id": "lp573eb"
@@ -696,7 +724,9 @@
       "nuitee_hotel_id": "lp1e53e"
     },
     "melia-punta-cana-beach-wellness-inclusive-adults-only": {
-      "nuitee_hotel_id": "lpe3a45"
+      "nuitee_hotel_id": "lpe3a45",
+      "lat": 18.6705854,
+      "lng": -68.413674
     },
     "mercure-paris-montmartre-sacre-coeur": {
       "nuitee_hotel_id": "lp1ae88"
@@ -765,7 +795,9 @@
       "nuitee_hotel_id": "lp216c6"
     },
     "salinda-resort-phu-quoc-island": {
-      "nuitee_hotel_id": "lp6edee"
+      "nuitee_hotel_id": "lp6edee",
+      "lat": 10.1826059,
+      "lng": 103.9686458
     },
     "salvio-parque-93-bogota-curio-collection-by-hilton": {
       "nuitee_hotel_id": "lp1fb5e5"
@@ -1429,6 +1461,98 @@
     "beana-laponia": {
       "lat": 66.907055,
       "lng": 25.382565
+    },
+    "barcelo-maya-riviera": {
+      "lat": 20.4896985,
+      "lng": -87.2421725
+    },
+    "raffles-bali": {
+      "lat": -8.7828615,
+      "lng": 115.1536717
+    },
+    "four-seasons-landaa-giraavaru": {
+      "lat": 5.2862976,
+      "lng": 73.1149214
+    },
+    "one-and-only-the-palm": {
+      "lat": 25.0992843,
+      "lng": 55.1327929
+    },
+    "collegio-alla-querce-florence": {
+      "lat": 43.7875277,
+      "lng": 11.2776858
+    },
+    "the-oberoi-beach-resort-bali": {
+      "lat": -8.6882126,
+      "lng": 115.1559931
+    },
+    "cobblers-cove-barbados": {
+      "lat": 13.2420551,
+      "lng": -59.6435738
+    },
+    "harbour-village-beach-club-bonaire": {
+      "lat": 12.163278,
+      "lng": -68.286137
+    },
+    "ritz-carlton-grand-cayman": {
+      "lat": 19.3365578,
+      "lng": -81.3807985
+    },
+    "el-silencio-lodge-and-spa": {
+      "lat": 10.2045699,
+      "lng": -84.3054963
+    },
+    "the-barai": {
+      "lat": 12.5354491,
+      "lng": 99.9673371
+    },
+    "singita-sabora": {
+      "lat": -2.1247451,
+      "lng": 34.4132835
+    },
+    "hotel-palafitte": {
+      "lat": 47.0044694,
+      "lng": 6.9647344
+    },
+    "fairmont-le-montreux-palace": {
+      "lat": 46.43861,
+      "lng": 6.90683
+    },
+    "grand-hyatt-incheon": {
+      "lat": 37.4405022,
+      "lng": 126.4573681
+    },
+    "grand-hyatt-amman": {
+      "lat": 31.9557191,
+      "lng": 35.9097941
+    },
+    "ramada-by-wyndham-lahore-gulberg-ii": {
+      "lat": 31.5228928,
+      "lng": 74.3567016
+    },
+    "dunton-hot-springs": {
+      "lat": 37.7729367,
+      "lng": -108.0940104
+    },
+    "caravelle-hotel": {
+      "lat": 10.7763552,
+      "lng": 106.7036176
+    },
+    "al-maha-dubai": {
+      "lat": 24.8151701,
+      "lng": 55.6605301
+    },
+    "belmond-caruso-amalfi": {
+      "lat": 40.6514224,
+      "lng": 14.6131039
+    },
+    "soneva-secret-maldives": {
+      "lat": 6.319756,
+      "lng": 72.6410007
+    },
+    "hyatt-place-kuala-lumpur-bukit-jalil": {
+      "lat": 3.0536451,
+      "lng": 101.6708571
     }
   },
   "property_facts": {
