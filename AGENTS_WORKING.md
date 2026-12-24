@@ -14,7 +14,6 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 6. Lines older than 12 hours with no commit from that session can be treated as finished.
 
 ## Now
-stayscore-app (Explore loading, Compare photos, share card, comparison map): components/LazyTab.tsx, app/(tabs)/(explore)/explore.tsx, app/(tabs)/(compare)/compare.tsx, components/ShareCardV2.tsx, components/ShareCardModal.tsx, components/CompareMap*, lib/compareNearby.ts, lib/collections.ts, lib/bundledMedia.ts
 
 
 
@@ -41,6 +40,7 @@ stayscore-app (Explore loading, Compare photos, share card, comparison map): com
 
 
 ## Done
+- 24 Dec: stayscore-app Compare map and neighbours, Explore loading, clock colour rule (lib/useScreenStatusBar.ts, components/SheetModal.tsx), far-off flights in days: shipped as OTA e88d1bfb and 0f966567. Files free.
 - 23 Dec stayscore-app main-app session: DONE Passport departure board, flags, arc; globe on wide screens (OTA).
 - 23 Dec stayscore-app main-app session: DONE Passport cards use a true smooth gradient (OTA).
 - 2026-12-23 · Claude Code (Mac) "duo launch rail 2": DONE (stayscore-app ac3706ed, OTA). Duo rail at the side on every folded launch, also when it waits for the update check; update bar clear of the camera. Claim released.
