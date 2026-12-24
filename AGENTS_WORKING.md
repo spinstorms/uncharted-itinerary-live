@@ -14,6 +14,7 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 6. Lines older than 12 hours with no commit from that session can be treated as finished.
 
 ## Now
+- 2026-12-24 22:40 · Claude Code (Mac): user guide and first-run walkthrough. Files: stayodds-src/guide/index.html, stayodds-src/app/index.html (here); stayscore-app components/WelcomeTour.tsx, GuideSheet.tsx, FeatureTip.tsx, app/features.tsx, lib/tips.ts, i18n-src.
 
 
 
