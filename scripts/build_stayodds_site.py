@@ -29,6 +29,7 @@ from typing import Any
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from live_rate_policy import apply_live_rate_policy  # noqa: E402
 from award_labels import award_list_href, award_short_label  # noqa: E402
+from third_person import fix_rows as third_person_rows  # noqa: E402
 from stayodds_chrome import (  # noqa: E402
     ICO_ALERT,
     ICO_BED,
@@ -480,6 +481,7 @@ def sb_get_all(sb_url: str, key: str, table: str, select: str = "*") -> list[dic
         _po = _load_json("pin-overrides.json").get("hotels") or {}
         if _po:
             rows = [({**r, "lat": _po[r["id"]]["lat"], "lng": _po[r["id"]]["lng"]} if r.get("id") in _po else r) for r in rows]
+    rows = third_person_rows(table, rows)  # reviewers' words never read as ours (Oliver 24 Dec 2026)
     if select == "*":
         _APP_TABLES[table] = rows
     return rows
