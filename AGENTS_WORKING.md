@@ -14,6 +14,7 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 6. Lines older than 12 hours with no commit from that session can be treated as finished.
 
 ## Now
+- 24 Dec 10:00 · Claude Code (Mac): stayscore-app targets/wear (all watch files), plugins/withWearOs.js, app.json: watch follow-ups for 1.6.8 (install prompt, state on resume, complications, tile entries). Build and test only, nothing sent to Google.
 
 
 
