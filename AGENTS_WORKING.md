@@ -14,7 +14,6 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 6. Lines older than 12 hours with no commit from that session can be treated as finished.
 
 ## Now
-- 24 Dec 10:00 · Claude Code (Mac): stayscore-app targets/wear (all watch files), plugins/withWearOs.js, app.json: watch follow-ups for 1.6.8 (install prompt, state on resume, complications, tile entries). Build and test only, nothing sent to Google.
 
 
 
@@ -41,6 +40,7 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 
 ## Done
+- 24 Dec 12:50 · Claude Code (Mac): watch 1.6.8 follow-ups built and tested (commit 07c1178c), nothing sent to Google; iPhone 1.6.6 submitted to Apple.
 - 24 Dec 09:10: stayscore-app targets/wear, Android 1.6.7 (phone 89, Wear 900106070) for Google's second Wear OS rejection: built on the Mac, on Play internal and both production tracks, sent for review with the new description and watch pictures. Files free. Details in stayscore-app CLAUDE_HANDOVER.md.
 - 24 Dec: stayscore-app Compare map, comparison map widget, short names and text fitting: 1.6.6 on testing (iPhone, Android, Wear), last OTA d3df3f6a. Files free. The 39 hotel positions are live in the website data.
 - 24 Dec: stayscore-app Compare map and neighbours, Explore loading, clock colour rule (lib/useScreenStatusBar.ts, components/SheetModal.tsx), far-off flights in days: shipped as OTA e88d1bfb and 0f966567. Files free.
