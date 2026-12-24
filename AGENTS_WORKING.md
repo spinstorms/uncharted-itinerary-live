@@ -14,6 +14,7 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 6. Lines older than 12 hours with no commit from that session can be treated as finished.
 
 ## Now
+app/(tabs)/(compare)/compare.tsx: Compare page in the share card layout (Mac Claude, 24 Dec)
 
 
 
