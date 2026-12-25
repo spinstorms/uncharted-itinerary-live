@@ -140,8 +140,40 @@ def publish(today: date | None = None) -> dict:
     return {"v": 1, "from": start.isoformat(), "updatedAt": datetime.now(timezone.utc).isoformat()[:16] + "Z", "currency": "GBP", "h": h}
 
 
+def build_partner(lines: list[str], raw: dict, fx: dict, checked: str) -> dict:
+    """WhataHotel! rate against the ordinary price for the same two nights, a night in pounds: {slug: {date: [partner, ordinary]}}.
+    More than twice or under half the ordinary price is another kind of room, so it is left out."""
+    hotels: dict[str, dict] = {}
+    for line in lines:
+        r = json.loads(line)
+        rates = [t / fx[c] for t, c, *_ in r["r"] if c in fx]
+        d = date.fromisoformat(r["d"])
+        ordinary = [raw.get(r["id"], {}).get((d + timedelta(i)).isoformat()) for i in (0, 1)]
+        if not rates or not all(ordinary):
+            continue
+        a, b = min(rates) / 2, sum(ordinary) / 2
+        if 0.5 <= a / b <= 2:
+            hotels.setdefault(r["id"], {})[r["d"]] = [round(a * fx["GBP"]), round(b * fx["GBP"])]
+    return {"checked": checked, "hotels": {k: v for k, v in sorted(hotels.items()) if len(v) >= 4}}
+
+
+def add_partner(out: dict) -> None:
+    """partner prices for the app: "pd" the dates, "p" 4 characters a date (partner, ordinary), "pc" the day they were checked"""
+    try:
+        src = json.loads((DATA / "partner-year.json").read_text(encoding="utf-8"))
+    except FileNotFoundError:
+        return
+    days = sorted({d for h in src["hotels"].values() for d in h if d > out["updatedAt"][:10]})
+    p = {}
+    for slug, h in src["hotels"].items():
+        if slug in out["h"] and sum(1 for d in days if d in h) >= 4:
+            p[slug] = "".join(enc(h[d][0]) + enc(h[d][1]) if d in h else "----" for d in days)
+    out.update(pc=src["checked"], pd=days, p=p)
+
+
 def write_publish() -> None:
     out = publish()
+    add_partner(out)
     if len(out["h"]) < 500:
         print(f"Only {len(out['h'])} hotels have a year of prices: data/price-year.json left as it is")
         return
@@ -157,5 +189,10 @@ if __name__ == "__main__":
         body = ",\n".join(f"{json.dumps(k)}:{json.dumps(v, separators=(',', ':'))}" for k, v in sorted(b["hotels"].items()))
         (DATA / "price-year-base.json").write_text(json.dumps(head)[:-1] + ',"hotels":{\n' + body + "\n}}\n", encoding="utf-8")
         print(f"{len(b['hotels'])} hotels -> data/price-year-base.json")
+    elif sys.argv[1] == "partner":  # partner ANSWERS.jsonl RAW.json RATES.json DAY
+        b = build_partner(Path(sys.argv[2]).read_text(encoding="utf-8").splitlines(), *(json.loads(Path(x).read_text(encoding="utf-8")) for x in sys.argv[3:5]), sys.argv[5])
+        body = ",\n".join(f"{json.dumps(k)}:{json.dumps(v, separators=(',', ':'))}" for k, v in b["hotels"].items())
+        (DATA / "partner-year.json").write_text('{"checked":' + json.dumps(b["checked"]) + ',"hotels":{\n' + body + "\n}}\n", encoding="utf-8")
+        print(f"{len(b['hotels'])} hotels -> data/partner-year.json")
     else:
         write_publish()
