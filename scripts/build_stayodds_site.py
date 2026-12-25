@@ -923,7 +923,7 @@ VERIFIED_FIRST_HAND_ROOM_TIPS_PY: dict[str, str] = {
     "heights-melasti-bali": "The modern 2-Bedroom Private Pool Villa is strong Uluwatu value (pack mosquito repellent for open-air bathrooms).",
     "the-pod-singapore": "Book a single 'bookshelf' capsule with privacy blind for 1–2 night solo stopovers (expect shared-room noise).",
     "the-edge-bali": "Book an ultra-private Cliffside Villa — includes privileged quiet access outside busy dayclub hours.",
-    "sebali-nusa-penida": "Book a Pool-Access Room for rare beachfront resort polish on Nusa Penida.",
+    "sebali-nusa-penida": "Book a Pool-Access Room to step straight into the water from your room.",
     "hiliwatu-ubud": "Modern rainforest-valley balcony suites deliver dramatic jungle views at a fraction of Mandapa's nightly rate.",
     "four-seasons-bangkok": "Standard riverside rooms already outclass many resort suites — spacious Jean-Michel Gathy design throughout.",
     "the-ungasan-bali": "Private multi-bedroom clifftop villas are grouped into intimate neighborhoods sharing huge infinity pools.",
@@ -4119,6 +4119,9 @@ def main() -> None:
                 _APP_TABLES[_t] = [r for r in _APP_TABLES[_t] if r.get("property_id") in _site_ids]
         # Oliver 25 Dec 2026: a corrected stay (e.g. The Sebali's full video in place of its Short) reaches the apps too
         _APP_TABLES["first_hand_reviews"] = [_corr("first_hand_reviews", r, r["property_id"]) for r in _APP_TABLES["first_hand_reviews"]]
+        _APP_TABLES["property_facts"] = [_corr("property_facts", r, r["property_id"]) for r in _APP_TABLES["property_facts"]]
+        _tier = {k: v["tier"] for k, v in (corr.get("properties") or {}).items() if isinstance(v, dict) and v.get("tier")}
+        _APP_TABLES["properties"] = [({**r, "tier": _tier[r["id"]]} if r["id"] in _tier else r) for r in _APP_TABLES["properties"]]
         _tables_out: dict[str, Any] = {t: _APP_TABLES[t] for t in _need}
         # Oliver 11 Dec 2026: the taxi card shows the hotel in the country's own language everywhere. Names and streets
         # come from OpenStreetMap (data/hotel-local-names.json, scripts/fill_hotel_local_names.py, free, ODbL); the app

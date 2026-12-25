@@ -1553,6 +1553,9 @@
     "hyatt-place-kuala-lumpur-bukit-jalil": {
       "lat": 3.0536451,
       "lng": 101.6708571
+    },
+    "sebali-nusa-penida": {
+      "tier": "first_hand_verified"
     }
   },
   "property_facts": {
@@ -1801,6 +1804,10 @@
     },
     "passalacqua-lake-como": {
       "beach_or_reef": "Lakeside gardens with its own lake access on Lake Como"
+    },
+    "sebali-nusa-penida": {
+      "standout": "Fun manta ray shaped pool and good rooms, and great value because it isn't expensive",
+      "watch_out": "The build quality feels cheap, the food isn't a highlight, and the area around it isn't that exciting"
     }
   },
   "first_hand_reviews": {
@@ -1816,8 +1823,14 @@
       "youtube_video_id": "-YVVwwlUTTs",
       "coverage_type": "Full Review",
       "reviewed_date": "2026-09-18",
-      "verdict": "Stayed here for our Nusa Penida video: one of the nicest beachfront stays on rugged Nusa Penida, with direct pool-access suites, sea views, and a standout on-site restaurant (Padi).",
-      "shorts": "from data/hotels.json"
+      "verdict": "A nice local hotel with some fun parts, like the manta ray shaped swimming pool, but let down by the cheap quality of the build. The area isn't that exciting, though the island itself is very beautiful.",
+      "shorts": "from data/hotels.json",
+      "rooms_score": 3.5,
+      "grounds_score": 3,
+      "food_score": 3,
+      "service_score": 3,
+      "value_score": 5,
+      "overall_score": 3.5
     }
   },
   "merge": {

@@ -1887,13 +1887,19 @@
       "inLiveFeed": false,
       "visitedByUs": true,
       "coverageType": "Full Review",
-      "tier": "short_preview",
+      "tier": "first_hand_verified",
       "thumbnail": "https://i.ytimg.com/vi/iJjyV8LrNbI/hqdefault.jpg",
-      "scores": null,
-      "overall": null,
-      "verdict": "Stayed here for our Nusa Penida video: one of the nicest beachfront stays on rugged Nusa Penida, with direct pool-access suites, sea views, and a standout on-site restaurant (Padi).",
-      "standout": "Rare beachfront polish & pool-access rooms on Nusa Penida, plus the standout on-site Padi Restaurant",
-      "watchOut": "Nusa Penida roads to Kelingking & Diamond Beach are still rough — hire a local driver",
+      "scores": {
+        "rooms": 3.5,
+        "grounds": 3,
+        "food": 3,
+        "service": 3,
+        "value": 5
+      },
+      "overall": 3.5,
+      "verdict": "A nice local hotel with some fun parts, like the manta ray shaped swimming pool, but let down by the cheap quality of the build. The area isn't that exciting, though the island itself is very beautiful.",
+      "standout": "Fun manta ray shaped pool and good rooms, and great value because it isn't expensive",
+      "watchOut": "The build quality feels cheap, the food isn't a highlight, and the area around it isn't that exciting",
       "bookingUrl": "https://www.booking.com/searchresults.html?ss=The+Sebali+Penida+Beach+Resort+Nusa+Penida",
       "bookingLinks": [
         {
