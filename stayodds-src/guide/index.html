@@ -55,7 +55,7 @@
     .tip b { color: var(--orange); }
     .need { font-size: 14px; color: var(--sub); background: var(--soft); border-radius: 12px; padding: 8px 12px; margin: 8px 0 4px; }
     .need b { color: var(--ink); }
-    .newshots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 6px 0 16px; }
+    .newshots { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin: 6px 0 16px; }
     .newshots a { display: block; text-decoration: none; color: var(--ink); background: linear-gradient(180deg, #FFF4EC, #FBDCC4); border-radius: 16px; overflow: hidden; padding: 14px 12px 0; }
     .newshots img { display: block; width: 100%; height: auto; }
     .newshots span { display: block; padding: 10px 2px 12px; font-weight: 800; font-size: 14px; text-align: center; }
@@ -102,7 +102,7 @@
   </header>
   <main>
     <h1>StayOdds user guide</h1>
-    <p class="lead">Everything the app can do, step by step. Pick your phone to hide steps that don't apply to you. In the app you can open this guide any time from <b>Home › Guide</b>, or from <b>Settings</b> (the gear button at the top of Home).</p>
+    <p class="lead">Everything the app can do, step by step. Pick your phone to hide steps that don't apply to you. In the app you can open this guide any time from <span class="ios-only">the round button at the top left of Home › <b>Guide</b></span><span class="and-only">the <b>Guide</b> shortcut on Home</span>, or from <b>Settings</b> (the gear button at the top of Home).</p>
     <div class="platform" role="group" aria-label="Show steps for">
         <button type="button" data-p="all" class="on">All</button>
         <button type="button" data-p="ios">iPhone &amp; iPad</button>
@@ -115,7 +115,8 @@
       <a href="#home">2. Home, hotels near you and Settings</a>
       <a href="#alerts">3. Nearby alerts</a>
       <a href="#hotel">4. The StayOdds Scorecard</a>
-      <a href="#explore">5. Explore, shortlist and compare</a>
+      <a href="#explore">5. Explore and your shortlist</a>
+      <a href="#compare">Compare hotels, side by side and on a map</a>
       <a href="#map">6. The map</a>
       <a href="#trips">7. Planning a trip, flights and reminders</a>
       <a href="#travelkit">8. Flight day and at the hotel</a>
@@ -135,8 +136,10 @@
 
     <section id="whatsnew">
       <h2>What's new</h2>
-      <p>The newest first, with the version each one arrived in. StayOdds is on the App Store and on Google Play now, and 1.4.9 is with Apple and Google for review. Most new features reach your phone by an in-app update, without waiting for a new version. Tap <b>How to use it</b> for the steps.</p>
+      <p>The newest first, with the version each one arrived in. <span class="ios-only">StayOdds 1.6.6 is on the App Store now.</span> <span class="and-only">StayOdds is on Google Play now, and 1.6.9, with the Wear OS watch app, is with Google for review.</span> Most new features reach your phone by an in-app update, without waiting for a new version. Tap <b>How to use it</b> for the steps.</p>
       <div class="newshots">
+        <a class="ios-only" href="#compare"><img loading="lazy" src="/assets/app-page/compare-166/guide-iphone-compare.webp?v=1" width="1600" height="1147" alt="Compare on iPhone: two hotels in Koh Samui head to head, and on one map" /><span>Compare hotels</span></a>
+        <a class="and-only" href="#compare"><img loading="lazy" src="/assets/app-page/compare-166/guide-android-compare.webp?v=1" width="1600" height="1147" alt="Compare on an open Pixel Fold: two hotels head to head and on one map" /><span>Compare hotels</span></a>
         <a class="ios-only" href="#duo"><img loading="lazy" src="/assets/app-page/framed-146/guide-duo-flight-board.webp?v=1" width="1600" height="1147" alt="iPhone Duo half-open: the Flight Board" /><span>iPhone Duo</span></a>
         <a class="ios-only" href="#widgetmaker"><img loading="lazy" src="/assets/app-page/framed-146/guide-widget-maker.webp?v=1" width="1600" height="1147" alt="Make a widget" /><span>Make a widget</span></a>
         <a class="ios-only" href="#vote"><img loading="lazy" src="/assets/app-page/framed-146/guide-hotel-vote.webp?v=1" width="1600" height="1147" alt="A hotel vote in Messages" /><span>Hotel vote</span></a>
@@ -145,10 +148,22 @@
         <a class="and-only" href="#hotel"><img loading="lazy" src="/assets/app-page/android-149/guide-fold-hotel.webp?v=1" width="1600" height="1147" alt="Pixel 10 Pro Fold open: Fairmont Windsor Park as a two-page spread" /><span>A hotel on the open Fold</span></a>
       </div>
       <ul class="changes">
+        <li><span id="new166"></span><span class="ver ios-only">1.6.6</span><span class="ver and-only">New</span><b>Compare on a map.</b> Pick two or three hotels and see them on one map, with how far each one is from the airport, the town, the shops and the beach, and which is closest. <a class="how" href="#compare">How to use it</a></li>
+        <li><span class="ver ios-only">1.6.6</span><span class="ver and-only">New</span><b>A new Compare page.</b> The big photo and the big score come first, the text is larger, and <b>The difference</b> says in one line which hotel wins and why. <a class="how" href="#compare">How to use it</a></li>
+        <li><span class="ver ios-only">1.6.6</span><span class="ver and-only">New</span><b>A calmer flight board.</b> In the air, the buttons fade after a few seconds and you see only your flight. Tap the screen to bring them back. <a class="how" href="#flightboard">How to use it</a></li>
+        <li><span class="ver ios-only">1.6.6</span><span class="ver and-only">New</span><b>Passport departure board.</b> Your flights spelled out on an airport departures board, with the flags of the countries you flew to and from. <a class="how" href="#passport">How to use it</a></li>
+        <li><span class="ver ios-only">1.6.6</span><span class="ver and-only">New</span><b>Transit times inside the app.</b> Trains, buses and walks to your hotel, step by step, and when to leave. <a class="how" href="#directions">How to use it</a></li>
+        <li><span class="ver ios-only">1.6.6</span><span class="ver and-only">New</span><b>Set the landing time yourself.</b> In the air and the seat screen shows a different time? Tell StayOdds and every countdown follows. <a class="how" href="#landingtime">How to use it</a></li>
+        <li><span class="ver ios-only">1.6.6</span><span class="ver and-only">New</span><b>Running late?</b> Add 15, 30 or 60 minutes to a flight when the crew knows before the flight data does. <a class="how" href="#landingtime">How to use it</a></li>
+        <li><span class="ver ios-only">1.6.6</span><span class="ver and-only">New</span><b>Green, amber or red.</b> Flight times are green when on time, amber from 15 minutes late and red from 45. <a class="how" href="#tracking">How to use it</a></li>
+        <li><span class="ver ios-only">1.6.6</span><span class="ver and-only">New</span><b>Did you mean?</b> Spell a place wrong and StayOdds offers the places you probably meant. <a class="how" href="#explore">How to use it</a></li>
+        <li class="ios-only"><span class="ver">1.6.6</span><b>Comparison map widget.</b> The two hotels you last compared, on a map, on your Home Screen. Apple Watch has a new Compare page too. <a class="how" href="#widgets">How to use it</a></li>
+        <li class="and-only"><span class="ver">1.6.9</span><b>Comparison map widget.</b> The two hotels you last compared, on a map, on your home screen. It arrives with 1.6.9. <a class="how" href="#widgets">How to use it</a></li>
+        <li class="and-only"><span class="ver">1.6.9</span><b>StayOdds for Wear OS.</b> Trips, your live flight, hotels near you with photos, the taxi card and bedside clock on your Android watch, plus Tiles and watch face complications. It arrives with 1.6.9. <a class="how" href="#wearos">How to use it</a></li>
+        <li class="and-only"><span class="ver">1.6.9</span><b>Google Wallet without leaving the app.</b> Adding a stay or a flight opens the Wallet sheet inside StayOdds. It arrives with 1.6.9. <a class="how" href="#wallet">How to use it</a></li>
         <li><span id="new149"></span><span class="ver">New</span><b>Top score today.</b> Each time you open StayOdds, a different top-scoring hotel greets you with its photo and score while the app loads. Tap to skip. It reaches the app by an in-app update.</li>
         <li><span class="ver">New</span><b>Airport countdown with the real drive.</b> The countdown to leave for the airport uses the real driving time from where you are. It reaches the app by an in-app update.</li>
         <li><span class="ver">New</span><b>Easier with <span class="ios-only">VoiceOver</span><span class="and-only">TalkBack</span>.</b> Clearer spoken labels, and calmer screens when <span class="ios-only">Reduce Motion</span><span class="and-only">Remove animations</span> is on. <a class="how" href="#access">How to use it</a></li>
-        <li class="and-only"><span class="ver">1.4.9</span><b>StayOdds for Wear OS.</b> Everything from the Apple Watch app on your Android watch: trips, your flight, hotels near you with photos, the taxi card and bedside clock, plus Tiles and 12 watch face complications. <a class="how" href="#wearos">How to use it</a></li>
         <li><span class="ver">New</span><b>Prices for your dates on the map and in search.</b> Pick your dates and every hotel on the map shows its live price a night, on its pin and its card. Filter to the ones under a price, and see the same prices on Explore search results. It reaches the app by an in-app update. <a class="how" href="#mapprices">How to use it</a></li>
         <li class="ios-only"><span id="new146"></span><span class="ver">1.4.6</span><b>Make a widget.</b> Say what you want in a sentence, like "countdown to Thailand with the weather there", and Apple Intelligence builds the Home Screen widget from your own trips. <a class="how" href="#widgetmaker">How to use it</a></li>
         <li class="and-only"><span class="ver">1.4.5</span><b>Make a widget.</b> Say what you want in a sentence, like "countdown to Thailand with the weather there", and StayOdds builds the home screen widget from your own trips, with Gemini Nano on phones that have it. <a class="how" href="#widgetmaker">How to use it</a></li>
@@ -177,7 +192,6 @@
         <li class="and-only"><span class="ver">1.4.1</span><b>Passes in Google Wallet.</b> Add a stay or a flight to Google Wallet from the trip planner or the Flights screen. <a class="how" href="#wallet">How to use it</a></li>
         <li class="ios-only"><span class="ver">1.4.1</span><b>The Lock Screen card starts by itself.</b> On the day of a flight its Live Activity starts on its own (iOS 17.2 or newer) and the plane moves along the route with each update. <a class="how" href="#flightlive">How to use it</a></li>
         <li><b>Add an address to a journal plan.</b> In the trip journal, tap a day's plan (or <b>Add to this day</b>), type the address in <b>Add an address</b>, tap <b>Find</b> and pick the match. The plan gets a numbered pin on that day's map.</li>
-        <li><b>We're delayed.</b> If the flight data still says on time but the crew has told you otherwise, tap <b>We're delayed</b> on the flight card and choose +15, +30 or +60 min. The times, Lock Screen and widgets move at once, and the real flight data takes over when it catches up.</li>
         <li class="and-only"><span class="ver">1.4.1</span><b>A flight countdown in your notifications.</b> Before the day, an ongoing notification shows your next flight "in 2 days". <a class="how" href="#flightlive-android">How to use it</a></li>
         <li><span class="ver">1.4.1</span><b>Foldables.</b> <span class="and-only">On Android foldables (Galaxy Z Fold, Pixel Fold and others) the flight board uses the outer screen in tent mode, so it faces you. </span>The new screens are laid out for iPhone Duo too. <a class="how" href="#flightboard">How to use it</a></li>
         <li><span id="new136"></span><span class="ver">1.3.6</span><b>Directions inside the app.</b> The route to your hotel on StayOdds's own map, with times for Drive, Walk and Transit and the steps to follow. <a class="how" href="#directions">How to use it</a></li>
@@ -254,7 +268,7 @@
         <li>Swipe the cards, or tap one to open the hotel.</li>
         <li>Tap <b>Map</b> on the card's header to see them all around your blue dot.</li>
       </ol>
-      <p>The round shortcuts under the search box take you to Trips, YouTube, Top Rated, What's new, <b>Guide</b>, Brands, Insights and Map.</p>
+      <p><span class="ios-only">The round button at the top left opens Insights, our videos, Deals, Holiday dates, the <b>Guide</b> and <b>Settings</b>.</span><span class="and-only">The row of shortcuts lower down Home opens Trips, YouTube, Top Rated, What's new and the <b>Guide</b>. On an open foldable or a tablet, the Guide is also under <b>Hub</b>.</span></p>
       <p>Search understands plain English: try <kbd>Bali in May under £400</kbd>.</p>
       <p><b>Light or Dark:</b> tap the gear button at the top of Home to open <a href="#settings">Settings</a>, then pick an appearance: <b>Automatic</b> (follows your phone), <b>Light</b>, <b>Dark</b>, <b>Midnight</b> (true black, easy on the eyes at night and kind to OLED batteries) or <b>Sunset</b> (deep warm brown with amber). The whole app changes straight away and remembers your choice. Before 1.4.1, this was the round button beside the language button at the top of Home.</p>
       <p><b>Share to StayOdds:</b> <span class="ios-only">in Safari, Maps or Instagram, tap <b>Share</b> › <b>StayOdds</b> on a hotel page or place, then open StayOdds and it searches for that hotel.</span><span class="and-only">share a hotel page or map pin to StayOdds and it searches for that hotel.</span></p>
@@ -312,20 +326,40 @@
         <li>Pick <b>Drive</b>, <b>Walk</b> or <b>Transit</b> at the top. The time and distance show in large type, with the steps underneath.</li>
         <li>When you set off, tap <b>Start in Maps</b>. <span class="ios-only">Apple Maps opens with spoken turn-by-turn directions, and CarPlay works too.</span><span class="and-only">Google Maps opens with spoken turn-by-turn directions, and Android Auto works too.</span></li>
       </ol>
-      <p class="need"><b>You need:</b> location turned on. <span class="ios-only">On iPhone, routes and Transit times come from Apple Maps (StayOdds 1.3.6 or later).</span><span class="and-only">On Android, driving and walking routes come from OpenStreetMap, and Transit hands you over to Google Maps for trains and buses.</span> If you're a long way from the hotel, the route appears when you're nearer, and Start in Maps works any time.</p>
+      <p class="need"><b>You need:</b> location turned on. <span class="ios-only">On iPhone, routes and Transit times come from Apple Maps or from Transitous, which uses open timetables and live times where it has them.</span><span class="and-only">On Android, driving and walking routes come from OpenStreetMap, and Transit times come from Transitous, which uses open timetables and live times where it has them.</span> If you're a long way from the hotel, the route appears when you're nearer, and Start in Maps works any time.</p>
     </section>
 
     <section id="explore">
       <h2><span class="n">5</span>Explore, shortlist and compare</h2>
-      <figure class="gshot phone ios-only"><img loading="lazy" src="/assets/app-page/framed/iphone-head-to-head.webp?v=1" width="520" height="1078" alt="Head to head: which hotel wins" /><figcaption>Head to head: which hotel wins</figcaption></figure><figure class="gshot phone and-only"><a href="/assets/app-page/android-149/full/pixel10-compare.jpg"><img loading="lazy" src="/assets/app-page/android-149/pixel10-compare.webp?v=1" width="600" height="1165" alt="Compare on a Pixel 10: TA'AKTANA, a Luxury Collection Resort at 93% against The St. Regis Bali Resort at 91%" /></a><figcaption>Head to head on a Pixel 10: which hotel wins</figcaption></figure>
       <ul>
         <li><b>Explore</b> lists every hotel ranked by score, with filters for place, brand, price and month.</li>
         <li>Start typing in the search box and StayOdds suggests places, brands and hotels as you go: type <b>sing</b> and tap <b>Singapore</b>. Your recent searches sit under the box for one-tap repeats.</li>
         <li>Search results are listed with the highest StayOdds first. Tap <b>Map of …</b> to see the place you searched on the map.</li>
         <li>Tap <b>Prices for your dates</b> above the results to see each hotel's live price a night for your dates, and filter by price. <a href="#mapprices">More</a></li>
         <li>Saved hotels make your <b>shortlist</b>.</li>
-        <li><b>Compare</b> puts two or three hotels side by side, score against score, and says which wins.</li>
+        <li><b>Spelled it wrong?</b> If StayOdds doesn't know a place, it asks <b>Did you mean</b> and offers the closest ones.</li>
+        <li><a href="#compare"><b>Compare</b></a> puts two or three hotels side by side and on one map, and says which wins.</li>
       </ul>
+      <h3 id="compare">Compare hotels <span class="tag v ios-only">1.6.6</span><span class="tag v and-only">New</span></h3>
+      <div class="gpair ios-only">
+        <figure><img loading="lazy" src="/assets/app-page/compare-166/iphone-compare.webp?v=1" width="600" height="1133" style="max-width:260px" alt="Compare on iPhone: Vana Belle at 97% against Kimpton Kitalay Samui at 89%" /><figcaption>The winner first, with both scores</figcaption></figure>
+        <figure><img loading="lazy" src="/assets/app-page/compare-166/iphone-compare-map.webp?v=1" width="600" height="1133" style="max-width:260px" alt="The same two hotels on a map, with the distance from each to the airport, the town and the shops" /><figcaption>Both on one map, with the distances</figcaption></figure>
+      </div>
+      <div class="gpair and-only">
+        <figure><img loading="lazy" src="/assets/app-page/compare-166/fold-compare.webp?v=1" width="1200" height="1230" alt="Compare on an open Pixel 10 Pro Fold: two hotels head to head" /><figcaption>The winner first, with both scores</figcaption></figure>
+        <figure><img loading="lazy" src="/assets/app-page/compare-166/fold-compare-map.webp?v=1" width="1200" height="1230" alt="The same two hotels on a map, with the distances" /><figcaption>Both on one map, with the distances</figcaption></figure>
+      </div>
+      <p>Can't decide between hotels? Put two or three head to head and see which one wins, why, and where each one is.</p>
+      <p><b>Where:</b> the <b>Compare</b> tab.</p>
+      <ol>
+        <li>Open <b>Compare</b>. Tap a hotel's photo to change it, and search for the one you want.</li>
+        <li>Tap <b>+ 3rd</b> to add a third hotel.</li>
+        <li><b>The difference</b> says in one line which hotel wins and why. On phones with Apple Intelligence or Gemini Nano, <b>Why one wins</b> also answers for <b>Couples</b>, <b>Families</b> or <b>Best value</b>.</li>
+        <li>Tap <b>See both on the map</b> (or <b>See all three on the map</b>) for the distance from each hotel to the airport, the town, the shops, the beach and the sights. The closest one is in colour. Tap a place for directions.</li>
+        <li>Tap <b>Compare neighbours</b> for hotels that are close to each other.</li>
+        <li>Tap <b>Generate insights for these hotels</b> for the longer comparison, or <b>Share Card</b> to send a picture of it.</li>
+      </ol>
+      <p class="need"><b>Good to know:</b> distances on the map are in a straight line, so the drive is a little longer. The last pair you compared is also on the <a href="#widgets">Head-to-Head and Comparison map widgets</a>.</p>
     </section>
 
     <section id="map">
@@ -357,7 +391,7 @@
         <li>Pick a category: <b>Top picks</b>, <b>Food</b>, <b>Coffee</b>, <b>Sights</b>, <b>Nature</b>, <b>Nightlife</b>, <b>Shopping</b> or <b>Wellness</b>.</li>
         <li>The numbers in the list match the dots on the map. Tap a place for <a href="#directions">directions</a>.</li>
       </ol>
-      <p class="need"><b>You need:</b> a trip with dates and a hotel in it. Places come from Wikipedia and OpenStreetMap. This is moving to the Map tab in an app update that's going out now. Until it reaches your phone, the same places are on the <a href="#arrivalboard">arrival board</a>.</p>
+      <p class="need"><b>You need:</b> a trip with dates and a hotel in it. Places come from Wikipedia and OpenStreetMap. The same places are on the <a href="#arrivalboard">arrival board</a>.</p>
     </section>
 
     <section id="planlike">
@@ -397,6 +431,7 @@
       <ol>
         <li>Open the Flights screen.</li>
         <li>Tap <b>Passport</b> at the top. Tap <b>Flights</b> to go back to the list.</li>
+        <li>At the top of the flight log, a <b>departure board</b> spells out your flights, with the flags of the countries you flew to and from.</li>
       </ol>
       <p class="need"><b>You need:</b> StayOdds 1.4.1 and flights in your trips. Passport counts the flights in your trips.</p>
       <h3 id="family">Family flights <span class="tag v">1.4.1</span></h3>
@@ -429,6 +464,7 @@
       <h3 id="add-flight">Adding a flight</h3>
       <ol>
         <li>In <b>+ Add transport</b>, choose Flight and type the flight number, for example <kbd>BA 803</kbd>. StayOdds suggests the usual route and times. Tap <b>Use</b> to fill them in. It never changes airports you've already typed.</li>
+        <li>No trip yet? On the Flights screen tap <b>Add a flight</b>, then <b>Start a new trip with this flight</b>.</li>
         <li>Your flight appears as a boarding-pass card: departure and landing in local time, <b>Lands … UK</b> (when that is back home) and the time difference.</li>
         <li>On the full-screen trip map, the next flight sits in a small pill at the top (for example <i>TG917 · LHR→BKK · in 41 days</i>). Tap it for the full card, and use <b>1 of 2 ›</b> to see later flights. From 24 hours before take-off it opens by itself.</li>
         <li>Flight lines follow a rough version of the real route and avoid closed airspace. A faint line means the times are estimated.</li>
@@ -447,11 +483,19 @@
       </table>
       <ul>
         <li>Tap the flight line or a flight label on the trip map to see that flight's card, edit it or update its times.</li>
+        <li><b>The colours:</b> green is on time, amber is 15 minutes late or more, and red is 45 minutes late or more.</li>
         <li>A faint flight line means the times are estimated. Add the real times (or type the flight number) for an accurate countdown.</li>
         <li class="ios-only">Widgets: <b>Next Flight or Transfer</b> and <b>Trip Countdown</b> show the next flight and when you land in home time, on the Home Screen, Lock Screen, StandBy and CarPlay. <span class="tag ios">iPhone</span></li>
         <li class="ios-only">Apple Watch: the <b>Travel</b> page lists every flight with a countdown and when you land at home, plus a flight timer you can start at take-off. <span class="tag ios">Apple Watch</span></li>
         <li class="and-only">The <b>Trip Countdown</b> widget shows your next flight and when you land in home time. <span class="tag and">Android</span></li>
       </ul>
+      <h4 id="landingtime">Set a delay or the landing time yourself</h4>
+      <p>The crew and the seat screen often know before the flight data does. Tell StayOdds, and the times, the widgets, the <span class="ios-only">Lock Screen</span><span class="and-only">notification</span> and your watch all follow.</p>
+      <ol>
+        <li><b>Before take-off:</b> from 3 hours before, tap <b>Running late? Set a delay</b> on the flight card and choose +15, +30 or +60 minutes.</li>
+        <li><b>In the air:</b> tap <b>Landing time wrong? Set it</b> and move it by 5 or 15 minutes either way. You can also use <b>Paste the plane's timer</b>, or <b>Scan the screen</b> to read the time left from the seat screen with your camera, or <b>From a photo</b>.</li>
+        <li>To undo it, tap the same button and choose <b>Clear my delay</b> or <b>Use the flight data</b>.</li>
+      </ol>
       <div class="tip"><b>Always check with your airline.</b> Live status covers most major airlines but not every flight. Gates and times can change at the last minute, and the airline's app or the airport screens have the final word.</div>
       <h3 id="reminders">Reminders</h3>
       <p>StayOdds reminds you automatically, with nothing to set up:</p>
@@ -544,6 +588,7 @@
       <ol>
         <li>On the day of a flight in your trip, turn the phone on its side, or stand a foldable half open like a tent.</li>
         <li>Use <b>+</b> and <b>−</b> in the column on the left to zoom the map <span class="tag soon">1.3.5</span>, and the map button at the top of that column to switch between satellite and standard.</li>
+        <li>In the air, the buttons fade after a few seconds so you see only your flight. Tap the screen to bring them back.</li>
         <li>Tap <b>✕</b> to close it. It comes back the next time you turn or fold the phone.</li>
       </ol>
       <figure class="gshot wide and-only"><a href="/assets/app-page/android-149/full/fold-half-open-flight-board.jpg"><img loading="lazy" src="/assets/app-page/android-149/fold-half-open-flight-board.webp?v=1" width="1200" height="1230" alt="The flight board on a half-open Pixel 10 Pro Fold: TG917 over India on the way to Bangkok, 1 hour 27 minutes to go, Capella Bangkok at 92%" /></a><figcaption>The flight board on a half-open Pixel Fold</figcaption></figure>
@@ -703,6 +748,11 @@
           <tr><td>Top Pick Score</td><td>Your best saved hotel, great on the Lock Screen and in StandBy</td></tr>
           <tr><td>Shortlist Watchlist</td><td>Your top saved hotels side by side</td></tr>
           <tr><td>Head-to-Head</td><td>The two hotels you last compared and which wins</td></tr>
+          <tr><td>Comparison map</td><td>The two hotels you last compared, on a map (<a href="#compare">Compare</a>)</td></tr>
+          <tr><td>Flight Board</td><td>Your next flight like a departures board (<a href="#flightwidget">more</a>)</td></tr>
+          <tr><td>Trip weather</td><td>The weather at each stop of your trip</td></tr>
+          <tr><td>Passport, Price watch and Packing</td><td>Your year of flying, the price of a booked stay, and your packing list</td></tr>
+          <tr><td>My Widget</td><td>A widget you described in a sentence (<a href="#widgetmaker">Make a widget</a>)</td></tr>
           <tr><td>Latest Filmed Review</td><td>Our newest hotel film</td></tr>
           <tr><td>Drive to your hotel</td><td>Your next hotel. One tap opens Apple Maps directions (great in CarPlay and StandBy)</td></tr>
         </table>
@@ -738,6 +788,7 @@
           <tr><td>Top Pick Score</td><td>Your best saved hotel</td></tr>
           <tr><td>Shortlist Watchlist</td><td>Your top saved hotels</td></tr>
           <tr><td>Head-to-Head</td><td>The two hotels you last compared and which wins</td></tr>
+          <tr><td>Comparison map</td><td>The two hotels you last compared, on a map (<a href="#compare">Compare</a>), from 1.6.9</td></tr>
           <tr><td>Drive to your hotel</td><td>Your next hotel. One tap opens Google Maps directions</td></tr>
           <tr><td>Passport, Price watch and Packing</td><td>Your year of flying, the price of a booked stay, and your packing list</td></tr>
           <tr><td>My Widget</td><td>A widget you described in a sentence (<a href="#widgetmaker">Make a widget</a>)</td></tr>
@@ -810,6 +861,7 @@
         <li><b>Trips:</b> every trip. Tap one to see its stops, then tap a stop for <b>Directions</b> from your wrist.</li>
         <li><b>Travel:</b> every flight, boat and transfer with countdowns and when you land in home time, plus a flight timer.</li>
         <li><b>Near you:</b> the best-scoring hotels around where you are.</li>
+        <li><b>Compare:</b> the two hotels you last compared, on a map, with how far apart they are.</li>
         <li><b>Shortlist:</b> tap any hotel for its full scorecard. While it's open, a StayOdds icon appears in your iPhone's app switcher. Tap it to carry on with that hotel on the phone (Handoff).</li>
       </ul>
       <figure style="margin:16px 0;text-align:center">
@@ -819,7 +871,7 @@
       <h3>On your watch face</h3>
       <ol>
         <li>Touch and hold the watch face › <b>Edit</b> › swipe to <b>Complications</b>.</li>
-        <li>Tap a spot and choose <b>StayOdds</b>: trip countdown, hotel score, next journey or best near you.</li>
+        <li>Tap a spot and choose <b>StayOdds</b>: trip countdown, hotel score, next leg, best near you, taxi card, trip weather, top pick, flight board, head to head, Passport, price watch or packing.</li>
       </ol>
       <p>Complications take on your watch face's colours with no background of their own; that's how Apple designs them. You can also add them to the Smart Stack (turn the Digital Crown from the watch face).</p>
       <h3 id="watchtaxi">Taxi card and bedside clock on your wrist <span class="tag soon">1.3.5</span></h3>
@@ -833,27 +885,28 @@
     </section>
 
     <section id="wearos" class="and-only">
-      <h2><span class="n">14</span>Wear OS watch <span class="tag and">Wear OS</span> <span class="tag v">1.4.9</span></h2>
+      <h2><span class="n">14</span>Wear OS watch <span class="tag and">Wear OS</span> <span class="tag v">1.6.9</span></h2>
       <style>.wear-row{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:10px 0 18px}.wear-row figure{margin:0;text-align:center}.wear-row img{display:block;width:100%;height:auto;border-radius:18px}.wear-row figcaption{font-size:12.5px;font-weight:700;opacity:.7;margin-top:6px}</style><div class="wear-row"><figure><img loading="lazy" src="/assets/app-page/wear-149/flight.webp?v=1" width="600" height="600" alt="StayOdds on a Google Pixel Watch 5: the flight board for TG 108 Bangkok to Koh Samui, in the air" /><figcaption>Your flight, live</figcaption></figure><figure><img loading="lazy" src="/assets/app-page/wear-149/tile-stay.webp?v=1" width="600" height="600" alt="StayOdds tile on a Pixel Watch 5: staying now at Capella Bangkok, 97%, on the hotel photo" /><figcaption>Tonight's hotel tile</figcaption></figure><figure><img loading="lazy" src="/assets/app-page/wear-149/taxi.webp?v=1" width="600" height="600" alt="StayOdds taxi card on a Pixel Watch 5: Capella Bangkok's name and address in Thai" /><figcaption>Taxi card in Thai</figcaption></figure></div>
-      <p>StayOdds for Wear OS comes with version 1.4.9, which is with Google for review now. The watch app comes with StayOdds from Google Play. If it isn't on your watch, open the <b>Play Store</b> on the watch, search for <b>StayOdds</b> and tap <b>Install</b>.</p>
+      <p>StayOdds for Wear OS comes with version 1.6.9, which is with Google for review now. The watch app comes with StayOdds from Google Play. If it isn't on your watch, open the <b>Play Store</b> on the watch, search for <b>StayOdds</b> and tap <b>Install</b>.</p>
       <ul>
         <li><b>Trips:</b> every trip. Tap one to see its stops with their nights and StayOdds %, then tap a stop for directions.</li>
         <li><b>Travel:</b> your flight with the airports, times, terminal, gate, seat and bags, a live countdown and the flight's progress once you're in the air, then your boats and transfers.</li>
         <li><b>Near you:</b> the best-scoring hotels around where you are, with their photos.</li>
         <li><b>Shortlist:</b> tap any hotel for its full scorecard.</li>
         <li><b>Taxi to:</b> your hotel's name and address in the local language, large enough for a driver to read.</li>
+        <li><b>Compare:</b> the two hotels you last compared, on a map.</li>
         <li><b>Bedside clock:</b> the hotel's time, sunrise and tomorrow's weather.</li>
       </ul>
       <p>Swipe up and down between the pages, or turn the crown.</p>
       <h3>Tiles</h3>
-      <p>Swipe left from the watch face to reach the StayOdds Tiles: your trip countdown, tonight's hotel, your flight, the best hotel near you, the trip weather and the taxi card, each on the hotel's own photo. To add one, touch and hold a Tile › <b>Add tile</b> › choose a StayOdds Tile.</p>
+      <p>Swipe left from the watch face to reach the StayOdds Tiles: your trip countdown, tonight's hotel, your flight, the best hotel near you, the trip weather, the comparison map and the taxi card, each on the hotel's own photo. To add one, touch and hold a Tile › <b>Add tile</b> › choose a StayOdds Tile.</p>
       <h3>On your watch face</h3>
       <ol>
         <li>Touch and hold the watch face › <b>Customise</b> (or <b>Edit</b>) › swipe to the complications.</li>
         <li>Tap a spot and choose <b>StayOdds</b>: trip countdown, hotel score, next leg, best near you, taxi card, trip weather, top pick, flight board, head to head, Passport, price watch or packing.</li>
       </ol>
       <p>Each one fits the spot you pick: a ring that fills as your trip comes closer, a short countdown, a line of text, or the hotel's photo on faces that show pictures. Tap it to open that page on the watch.</p>
-      <p class="need"><b>You need:</b> StayOdds 1.4.9 on your Android phone and a Wear OS 3 or later watch paired with it. Open StayOdds on the phone once so your trip reaches the watch.</p>
+      <p class="need"><b>You need:</b> StayOdds 1.6.9 on your Android phone and a Wear OS 3 or later watch paired with it. Open StayOdds on the phone once so your trip reaches the watch.</p>
     </section>
 
     <section id="more">
@@ -870,7 +923,7 @@
       <h2><span class="n">16</span>Tips, the Guide menu and fixes</h2>
       <ul>
         <li>The first time you reach some features, a small tip explains them. Tap <b>Got it</b> to hide it.</li>
-        <li><b>Home › Guide</b> opens this guide, replays the welcome tour or What's new, and can bring all the tips back.</li>
+        <li>The <b>Guide</b> menu (<span class="ios-only">the round button at the top left of Home › <b>Guide</b></span><span class="and-only">the <b>Guide</b> shortcut lower down Home</span>) opens this guide, goes straight to <a href="#compare">Compare</a> or <a href="#flights">Live flights</a>, replays the welcome tour, and can bring all the tips back.</li>
         <li>From 1.4.1, <a href="#settings">Settings</a> (the gear button at the top of Home) also has the guide, the welcome tour, what's new, a link to rate StayOdds and a way to contact us.</li>
       </ul>
       <h3>Something not right?</h3>

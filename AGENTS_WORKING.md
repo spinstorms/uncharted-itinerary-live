@@ -14,7 +14,6 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 6. Lines older than 12 hours with no commit from that session can be treated as finished.
 
 ## Now
-- 2026-12-24 22:40 · Claude Code (Mac): user guide and first-run walkthrough. Files: stayodds-src/guide/index.html, stayodds-src/app/index.html (here); stayscore-app components/WelcomeTour.tsx, GuideSheet.tsx, FeatureTip.tsx, app/features.tsx, lib/tips.ts, i18n-src.
 
 
 
@@ -42,6 +41,7 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 ## Done
 Compare in the share card layout shipped OTA (Mac Claude, 24 Dec)
+- 2026-12-25 00:25 · Claude Code (Mac) "guide and walkthrough": DONE. Guide has #compare and #landingtime, entries up to 1.6.6 / 1.6.9, new Compare pictures (assets/app-page/compare-166); /app/ Wear OS text says 1.6.9. App welcome and Guide menu updated over the air. Claim released.
 - 24 Dec 15:20 · Claude Code (Mac): Android 1.6.9 (phone 91, Wear 900106090) sent to Google for review, replacing 1.6.7, with new watch pictures and a new Play feature graphic. Files free. Details in stayscore-app CLAUDE_HANDOVER.md.
 - 24 Dec 12:50 · Claude Code (Mac): watch 1.6.8 follow-ups built and tested (commit 07c1178c), nothing sent to Google; iPhone 1.6.6 submitted to Apple.
 - 24 Dec 09:10: stayscore-app targets/wear, Android 1.6.7 (phone 89, Wear 900106070) for Google's second Wear OS rejection: built on the Mac, on Play internal and both production tracks, sent for review with the new description and watch pictures. Files free. Details in stayscore-app CLAUDE_HANDOVER.md.
