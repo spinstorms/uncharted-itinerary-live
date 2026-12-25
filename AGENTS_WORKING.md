@@ -15,6 +15,8 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 ## Now
 
+- 2026-12-25 · Claude Code (Mac) "next build 1.7.0": boarding pass scan, flight history import, trips from photos, shared flight page (/flight/), window side, delay rights, passport reminder, flight tracking paywall (off). Files: stayscore-app components/FlightsScreen.tsx, FlightShareCardModal.tsx, lib/flight*, modules/stayodds-booking-import, new modules/stayodds-purchases, targets/widgets, targets/watch*, targets/wear, targets/android-widgets, targets/clip, app.json; website /flight/ page, scripts/build_stayodds_domain.py.
+
 
 
 
