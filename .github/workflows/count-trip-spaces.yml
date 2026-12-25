@@ -1,0 +1,26 @@
+name: Count synced trips (read only, totals only)
+# How many phones have a sync copy on the server. Asks the database for totals only: no trip, name or code is read.
+on:
+  workflow_dispatch:
+permissions: {}
+jobs:
+  count:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - env:
+          URL: ${{ secrets.SUPABASE_URL }}
+          KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
+        run: |
+          count() {
+            n=$(curl -sS -I -H "apikey: $KEY" -H "Authorization: Bearer $KEY" -H "Prefer: count=exact" -H "Range: 0-0" \
+              "${URL%/}/rest/v1/trip_spaces?select=kind&$2" | tr -d '\r' | awk 'tolower($1)=="content-range:"{split($2,a,"/");print a[2]}')
+            echo "$1: ${n:-no answer}"
+          }
+          week=$(date -u -d '7 days ago' +%F); month=$(date -u -d '30 days ago' +%F)
+          count "personal copies" "kind=eq.personal"
+          count "personal copies with at least one trip" "kind=eq.personal&data->trips->0=not.is.null"
+          count "with a trip, used in the last 7 days" "kind=eq.personal&data->trips->0=not.is.null&updated_at=gte.$week"
+          count "with a trip, changed more than 5 times" "kind=eq.personal&data->trips->0=not.is.null&version=gt.5"
+          count "personal copies made in the last 30 days" "kind=eq.personal&created_at=gte.$month"
+          count "shared trips" "kind=eq.trip"
