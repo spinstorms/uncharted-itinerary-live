@@ -15,6 +15,8 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 ## Now
 
+- 2026-12-25 22:40 · Claude Code (Mac) "stayodds app": all app icons unlocked (data/app-flags.json), Passport wording in privacy/index.html and stayodds-src/guide/index.html: DONE, files free
+
 - 2026-12-25 16:45 · Claude Code (Mac) "stayodds app": DONE Passport by the person's own iCloud is written for the next build, location wording is out over the air; files free
 
 
