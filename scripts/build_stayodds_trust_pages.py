@@ -195,23 +195,23 @@ PAGES: dict[str, dict[str, str]] = {
     },
     "privacy": {
         "title": "Privacy Policy | StayOdds",
-        "description": "Privacy Policy for stayodds.com explaining analytics, Google AdSense advertising cookies, affiliate links, local browser storage, and your privacy choices.",
+        "description": "Privacy Policy for stayodds.com and the StayOdds app explaining what the app stores and sends, analytics, Google AdSense advertising cookies, affiliate links, local browser storage, and your privacy choices.",
         "schema_type": "WebPage",
         "body": """
     <div class="so-trust-wrap">
       <section class="so-trust-hero">
         <span class="so-trust-kicker">Privacy Policy</span>
         <h1>StayOdds Privacy &amp; Cookie Policy</h1>
-        <p>Effective date: December 2026 &bull; Applies to <strong>stayodds.com</strong> (operated by The Uncharted Itinerary).</p>
+        <p>Effective date: 25 December 2026 &bull; Applies to <strong>stayodds.com</strong> and the <strong>StayOdds app</strong> (operated by The Uncharted Itinerary).</p>
       </section>
 
       <section class="so-trust-card">
         <h2>1. Information We Collect</h2>
         <p>StayOdds does not require account registration or login to browse, compare hotels, or build trip itineraries.</p>
         <ul>
-          <li><strong>Local browser storage:</strong> Your saved hotel shortlists, Trip Planner itineraries, and language/display preferences are stored locally in your browser&rsquo;s <code>localStorage</code> and are not sent to our servers unless you explicitly submit a resort request or email us.</li>
+          <li><strong>Local browser storage:</strong> Your saved hotel shortlists, Trip Planner itineraries, and language/display preferences are stored locally in your browser&rsquo;s <code>localStorage</code> and are not sent to our servers unless you open or edit a shared trip, submit a resort request or email us.</li>
           <li><strong>Contact emails:</strong> If you email <a href="mailto:hello@uncharteditinerary.com">hello@uncharteditinerary.com</a>, we use your email address solely to respond to your inquiry.</li>
-          <li><strong>Analytics:</strong> We use privacy-focused GoatCounter and Google Analytics 4 (GA4) to understand aggregate page traffic, popular destinations, and site performance.</li>
+          <li><strong>Analytics:</strong> We use privacy-focused GoatCounter and Google Analytics 4 (GA4) to understand aggregate page traffic, popular destinations, and site performance, and Microsoft Clarity for heatmaps and recordings of how pages are used, so we can fix layout problems.</li>
         </ul>
       </section>
 
@@ -226,8 +226,14 @@ PAGES: dict[str, dict[str, str]] = {
         <p>Some outbound links to hotel booking platforms (such as Booking.com, Expedia, Hotels.com, Agoda, Trip.com), flights, tours, eSIMs, and travel cards are affiliate links managed via partners including Travelpayouts. When you click an outbound link, that partner&rsquo;s own privacy and cookie policy applies.</p>
       </section>
 
+      <section class="so-trust-card" id="app">
+        <h2>4. The StayOdds App (iPhone, iPad &amp; Android)</h2>
+        <ul>
+<!--APP_PRIVACY-->        </ul>
+      </section>
+
       <section class="so-trust-card">
-        <h2>4. Your Rights &amp; Contact</h2>
+        <h2>5. Your Rights &amp; Contact</h2>
         <p>Depending on your region (including UK/EEA GDPR and California CCPA), you may request access to, correction of, or deletion of personal data you have directly shared with us. Contact <a href="mailto:hello@uncharteditinerary.com">hello@uncharteditinerary.com</a> for any privacy request.</p>
       </section>
     </div>
@@ -273,6 +279,17 @@ PAGES: dict[str, dict[str, str]] = {
 """,
     },
 }
+
+
+def app_privacy_items() -> str:
+    """The app's list, read from privacy/index.html (uncharteditinerary.com/privacy), so both pages always say the same."""
+    html = (Path(__file__).resolve().parent.parent / "privacy" / "index.html").read_text(encoding="utf-8")
+    section = html[html.index("6. The StayOdds App"):]
+    items = section[section.index("<ul"):section.index("</ul>")]
+    found = re.findall(r"<li>.*?</li>", items, re.S)
+    if len(found) < 10:
+        raise SystemExit("privacy/index.html: the StayOdds app list was not found")
+    return "".join(f"          {x}\n" for x in found)
 
 
 def write_stayodds_trust_pages(
@@ -349,7 +366,7 @@ def write_stayodds_trust_pages(
         h = h.replace("</head>", f"{TRUST_CSS}\n</head>", 1)
 
         body = (
-            cfg["body"]
+            cfg["body"].replace("<!--APP_PRIVACY-->", app_privacy_items() if slug == "privacy" else "")
             .replace("{{TOTAL_HOTELS}}", f"{total_hotels:,}")
             .replace("{{VISITED_HOTELS}}", f"{visited_hotels:,}")
         )
