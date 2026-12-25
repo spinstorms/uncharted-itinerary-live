@@ -425,6 +425,7 @@ def write_apple_app_site_association(out_dir: Path) -> None:
                     "components": [
                         {"/": "/stayodds/?*", "comment": "hotel pages: the app opens the hotel"},
                         {"/": "/hotel/?*", "comment": "older share links from the app"},
+                        {"/": "/flight/", "?": {"f": "?*"}, "comment": "a shared flight: the app offers to follow it"},
                         {"/": "/link", "comment": "Sync my devices QR code: the app links the two devices"},
                     ],
                 }
@@ -590,6 +591,13 @@ def main() -> None:
     if join_src.is_file():
         (DIST / "join").mkdir(parents=True, exist_ok=True)
         (DIST / "join" / "index.html").write_text(with_i18n(join_src.read_text(encoding="utf-8")), encoding="utf-8")
+
+    # Shared flight page (stayodds.com/flight/?f=BA117&..., Oliver 25 Dec 2026, "just like you get with Flighty"): the
+    # flight is inside the link. It has its own words (assets/flight/words.json), so no site language script.
+    flight_src = SRC_TEMPLATES / "flight" / "index.html"
+    if flight_src.is_file():
+        (DIST / "flight").mkdir(parents=True, exist_ok=True)
+        (DIST / "flight" / "index.html").write_text(flight_src.read_text(encoding="utf-8"), encoding="utf-8")
 
     # Device-link page (stayodds.com/link?c=..&k=..): the Sync my devices QR code. iPhones open the app straight from
     # it (universal link); Android cameras open this page, whose button opens the app (Oliver 18 Dec: the old

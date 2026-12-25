@@ -1,0 +1,221 @@
+/* stayodds.com/flight/?f=BA117&a=LHR&b=JFK&t=<leaves>&u=<lands>[&h=<hotel>]
+   A flight someone shared from the StayOdds app. The timetable is inside the link (minutes since 1970, base 36), so the
+   page works with nothing stored anywhere. On the day it asks the same live service as the app, at the same moments,
+   so opening the page never uses more lookups than the app does. */
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var q = new URLSearchParams(location.search), MIN = 60000, HOUR = 3600000;
+  var fl = (q.get('f') || '').toUpperCase(), A = (q.get('a') || '').toUpperCase(), B = (q.get('b') || '').toUpperCase();
+  var hotel = /^[a-z0-9-]{3,90}$/.test(q.get('h') || '') ? q.get('h') : '';
+  var t36 = function (v) { return /^[a-z0-9]{5,6}$/.test(v || '') ? parseInt(v, 36) * MIN : NaN; };
+  var dep0 = t36(q.get('t')), arr0 = t36(q.get('u'));
+  var okFlight = /^[A-Z0-9]{2}\d{1,4}[A-Z]?$/.test(fl);
+  // the page's own words (assets/flight/words.json), in the language chosen on the website, else the phone's
+  var CODES = ['es', 'pt-BR', 'fr', 'de', 'it', 'ar', 'ja', 'id', 'fa', 'zh-Hans', 'ko'], LANG = '', W = {};
+  try { LANG = localStorage.getItem('stayodds-lang') || ''; } catch (e) {}
+  if (!LANG) { var n0 = (navigator.language || 'en').toLowerCase().replace(/^in\b/, 'id'); LANG = CODES.filter(function (c) { return c.slice(0, 2).toLowerCase() === n0.slice(0, 2); })[0] || 'en-GB'; }
+  if (LANG === 'en') LANG = 'en-GB';
+  var T = function (k) { return W[k] || k; };
+  function words() {
+    if (CODES.indexOf(LANG) < 0) return Promise.resolve();
+    return get('/assets/flight/words.json').then(function (d) {
+      W = (d && d[LANG]) || {};
+      document.documentElement.lang = LANG; if (LANG === 'ar' || LANG === 'fa') document.documentElement.dir = 'rtl';
+      document.title = T(document.title);
+      document.querySelectorAll('[data-t]').forEach(function (e) { e.textContent = T(e.textContent.trim()); });
+    });
+  }
+  function get(u) { return fetch(u).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }); }
+  function bad() { words().then(function () { $('bad').hidden = false; }); }
+  if (!okFlight || !/^[A-Z]{3}$/.test(A) || !/^[A-Z]{3}$/.test(B) || !(arr0 > dep0) || arr0 - dep0 > 30 * HOUR) return bad();
+  var URL_BASE = 'https://yfupehkygkkccybefuam.supabase.co/functions/v1/flight-status', KEY = 'sb_publishable_uOxstpHWaiYEhRUnmKY4hg_o_30iq0U';
+  var HERE = Intl.DateTimeFormat().resolvedOptions().timeZone;
+  var fmt = function (ms, zone, o) { o.timeZone = zone; return new Intl.DateTimeFormat(LANG, o).format(ms); };
+  var clock = function (ms, zone) { return new Intl.DateTimeFormat('en-GB', { timeZone: zone, hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).format(ms); };
+  var iso = function (ms, zone) { return new Intl.DateTimeFormat('en-CA', { timeZone: zone, year: 'numeric', month: '2-digit', day: '2-digit' }).format(ms); };
+  var hhmm = function (s) { return s && s.length >= 16 ? s.slice(11, 16) : null; };
+  var mins = function (c) { var m = /^(\d{1,2}):(\d{2})/.exec(c || ''); return m ? +m[1] * 60 + +m[2] : null; };
+  var gap = function (to, from) { if (to == null || from == null) return 0; var d = to - from; return d > 720 ? d - 1440 : d < -720 ? d + 1440 : d; };
+  // the live gap between two "2026-12-25T14:05" strings from the same airport
+  var stamp = function (s) { return s && s.length >= 16 ? Date.UTC(+s.slice(0, 4), +s.slice(5, 7) - 1, +s.slice(8, 10), +s.slice(11, 13), +s.slice(14, 16)) / MIN : null; };
+
+  var a, b, date, live = null, seen = null, KEYS;
+
+  /* the app's rule for new times (lib/flightStatus.ts applyLiveTimes) */
+  function now() {
+    var o = { dep: dep0, arr: arr0, late: 0, arrLate: 0, off: false, landed: false, cancelled: false, diverted: false };
+    var l = live;
+    if (!l) return o;
+    o.cancelled = l.flightStatus === 'cancelled'; o.diverted = l.flightStatus === 'diverted'; o.landed = l.flightStatus === 'landed';
+    if (o.cancelled) return o;
+    o.off = !!l.depart.runway || l.flightStatus === 'active' || o.landed;
+    var act = stamp(l.depart.actual), sch = stamp(l.depart.scheduled);
+    var al = act != null && sch != null ? Math.round(act - sch) : null;
+    var d = al != null ? (al >= 5 ? al : 0) : l.depart.delay >= 5 ? Math.round(l.depart.delay) : 0;
+    var none = l.arrive.delay == null && (!l.arrive.estimated || l.arrive.estimated === l.arrive.scheduled);
+    var ad = l.arrive.delay >= 5 ? Math.round(l.arrive.delay) : none && d >= 15 ? d : 0;
+    var dSch = mins(hhmm(l.depart.scheduled)), aSch = mins(hhmm(l.arrive.scheduled)), aEst = mins(hhmm(l.arrive.estimated));
+    var dTo = mins(hhmm(l.depart.actual));
+    if (dTo == null) dTo = d ? (mins(hhmm(l.depart.estimated)) != null ? mins(hhmm(l.depart.estimated)) : dSch != null ? (dSch + d) % 1440 : null) : dSch;
+    o.dep = dep0 + gap(dTo, mins(clock(dep0, a[4]))) * MIN; o.late = d;
+    var aTo = aSch;
+    if (ad || (aEst != null && aSch != null && aEst !== aSch)) aTo = aEst != null ? aEst : aSch != null ? (aSch + ad) % 1440 : null;
+    if (!o.landed && aSch != null && d >= 15) {
+      var floor = Math.max(0, d - 20);
+      if (floor > gap(aTo, aSch)) aTo = (aSch + floor) % 1440;
+    }
+    o.arr = arr0 + gap(aTo, mins(clock(arr0, b[4]))) * MIN;
+    o.arrLate = gap(aTo, aSch);
+    return o;
+  }
+
+  /* when to ask, the same looks as the app: from 8 h before, around the gate, take-off, half way, and landing */
+  function look(o) {
+    var n = Date.now(), toGo = o.dep - n, toLand = o.arr - n, part = (n - o.dep) / Math.max(1, o.arr - o.dep);
+    if (toGo > 8 * HOUR || toLand <= -60 * MIN) return null;
+    if (toLand <= 10 * MIN) return 'E';
+    if (part >= .4 && part <= .6) return 'M';
+    if (toGo <= -90 * MIN) return null;
+    return toGo > 2 * HOUR ? 'A' : toGo > 90 * MIN ? 'B' : toGo > 45 * MIN ? 'C' : toGo > 0 ? 'G' : toGo > -15 * MIN ? 'H' : 'D';
+  }
+  var asking = false;
+  function ask() {
+    var o = now(), w = look(o);
+    if (!w || asking || document.hidden) return;
+    var order = 'ABCGHDME', old = seen && Date.now() - seen.at >= 10 * MIN;
+    var again = old && ((w === 'G' && !(live && live.depart.gate)) || ((w === 'H' || w === 'D') && !o.off) || (w === 'E' && !o.landed));
+    if (seen && order.indexOf(seen.w) >= order.indexOf(w) && !again) return;
+    asking = true;
+    fetch(URL_BASE + '?flight=' + fl + '&date=' + date + '&departUtc=' + encodeURIComponent(new Date(dep0).toISOString()) + '&arriveUtc=' + encodeURIComponent(new Date(arr0).toISOString()), { headers: { apikey: KEY, Authorization: 'Bearer ' + KEY } })
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (j) {
+        if (!j) return;
+        if (j.status === 'live' && j.depart && j.arrive) live = j;
+        seen = { at: Date.now(), w: w, data: live };
+        try { localStorage.setItem(KEYS, JSON.stringify(seen)); } catch (e) {}
+        draw();
+      })
+      .catch(function () {})
+      .then(function () { asking = false; });
+  }
+
+  function tiles(ms) {
+    var m = Math.max(0, Math.ceil(ms / MIN)), d = Math.floor(m / 1440), h = Math.floor((m % 1440) / 60), r = m % 60;
+    var parts = d > 1 ? [[d, 'd'], [h, 'h']] : [[Math.floor(m / 60), 'h'], [r, 'm']];
+    if (!parts[0][0]) parts.shift();
+    var text = parts.map(function (x) { return x[0] + x[1]; }).join(' ');
+    if ($('tiles').getAttribute('aria-label') === text) return;
+    $('tiles').setAttribute('aria-label', text);
+    $('tiles').textContent = '';
+    parts.forEach(function (x) {
+      String(x[0]).padStart(x[1] === 'm' && parts.length > 1 ? 2 : 1, '0').split('').forEach(function (c) { var e = document.createElement('span'); e.className = 'tile'; e.textContent = c; e.setAttribute('translate', 'no'); $('tiles').appendChild(e); });
+      var u = document.createElement('span'); u.className = 'unit'; u.textContent = x[1]; u.setAttribute('translate', 'no'); $('tiles').appendChild(u);
+    });
+  }
+  function put(id, text) { var e = $(id); if (e.textContent !== text) e.textContent = text; }
+  function lines(id, list) {
+    var e = $(id), key = list.join('|');
+    if (e.dataset.k === key) return;
+    e.dataset.k = key; e.textContent = '';
+    list.forEach(function (x) { var d = document.createElement('div'); d.textContent = x; e.appendChild(d); });
+  }
+
+  var path = null, lastW = 0;
+  function map(part) {
+    var box = $('map'), W = box.clientWidth, H = box.clientHeight, C = window.SOFlight;
+    if (!W || !C) return;
+    if (!path || lastW !== W) {
+      lastW = W; box.textContent = '';
+      var w = C.routeWindow(C.flightRoute({ lat: a[0], lng: a[1] }, { lat: b[0], lng: b[1] }), W, H, 34), world = 360 * w.k, add = function (cls, css) { var e = document.createElement('div'); e.className = cls; for (var k in css) e.style[k] = css[k]; box.appendChild(e); return e; };
+      [-1, 0, 1].forEach(function (n) { var left = (-180 - w.left) * w.k + n * world; if (left < W && left + world > 0) add('world', { left: left + 'px', top: (w.top - 90) * w.k + 'px', width: world + 'px', height: world / 2 + 'px', backgroundImage: 'url(/assets/flight/dot-map.png)', backgroundSize: '100% 100%' }); });
+      var p = w.points, run = [0], i, N = Math.max(24, Math.min(64, Math.round(W / 9)));
+      for (i = 1; i < p.length; i++) run.push(run[i - 1] + Math.hypot(p[i].x - p[i - 1].x, p[i].y - p[i - 1].y));
+      var tot = run[run.length - 1] || 1;
+      var at = function (f) { var d = tot * f, j = 1; while (j < p.length - 1 && run[j] < d) j++; var g = Math.min(1, Math.max(0, (d - run[j - 1]) / (run[j] - run[j - 1] || 1))); return { x: p[j - 1].x + (p[j].x - p[j - 1].x) * g, y: p[j - 1].y + (p[j].y - p[j - 1].y) * g }; };
+      path = { at: at, dots: [] };
+      for (i = 0; i <= N; i++) { var c = at(i / N); path.dots.push([i / N, add('', { left: c.x - 2 + 'px', top: c.y - 2 + 'px', width: '4px', height: '4px', borderRadius: '50%' })]); }
+      [[at(0), at(1), A], [at(1), at(0), B]].forEach(function (x) {
+        add('ring', { left: x[0].x - 6 + 'px', top: x[0].y - 6 + 'px' });
+        var up = x[0].y <= x[1].y && x[0].y > 28, e = add('code', { left: Math.max(4, Math.min(W - 48, x[0].x - 22)) + 'px', top: (up ? x[0].y - 29 : Math.min(H - 22, x[0].y + 11)) + 'px' });
+        e.textContent = x[2]; e.setAttribute('translate', 'no');
+      });
+      path.plane = add('plane', {});
+      path.plane.innerHTML = '<svg viewBox="0 0 24 24"><path d="M22 12c0-.8-.7-1.5-1.5-1.5H14L8.5 2h-2l2.8 8.5H4.6L2.8 8H1.4l1 4-1 4h1.4l1.8-2.5h4.7L6.5 22h2l5.5-8.5h6.5c.8 0 1.5-.7 1.5-1.5z"/></svg>';
+    }
+    path.dots.forEach(function (d) { d[1].style.background = d[0] <= part ? '#FF9A62' : 'rgba(255,255,255,.55)'; });
+    var m = path.at(part), u = path.at(Math.min(1, part + .02)), v = path.at(Math.max(0, part - .02));
+    path.plane.style.left = m.x - 16 + 'px'; path.plane.style.top = m.y - 16 + 'px';
+    path.plane.style.transform = 'rotate(' + Math.atan2(u.y - v.y, u.x - v.x) * 180 / Math.PI + 'deg)';
+  }
+
+  function draw() {
+    var o = now(), n = Date.now(), up = n >= o.dep && (o.off || !live || n >= o.dep + 90 * MIN), down = o.landed || n >= o.arr + (live ? 20 * MIN : 0);
+    // still at the gate or taxiing after its time
+    var wait = !down && !up && n >= o.dep;
+    var chip = $('chip');
+    $('tiles').hidden = false;
+    if (o.cancelled) { put('label', T('This flight is cancelled')); $('tiles').hidden = true; }
+    else if (down) { put('label', T(o.landed || !live ? 'Landed' : 'Should have landed')); $('tiles').hidden = true; }
+    else if (wait) { put('label', T('Waiting to take off')); $('tiles').hidden = true; }
+    else { put('label', T(up ? 'Lands in' : 'Leaves in')); tiles((up ? o.arr : o.dep) - n); }
+    $('label').className = $('tiles').hidden ? 'big' : 'label';
+    var late = up || down ? o.arrLate : o.late, text, cls = 'ok';
+    if (o.cancelled) { text = 'Cancelled'; cls = 'bad'; }
+    else if (o.diverted) { text = 'Diverted'; cls = 'bad'; }
+    else if (!live) { text = 'Timetable'; cls = ''; }
+    else if (late >= 5) { text = (late >= 60 ? Math.floor(late / 60) + 'h ' + (late % 60) + 'm' : late + 'm') + ' late'; cls = 'late'; }
+    else if (late <= -5) text = -late + 'm early';
+    else text = 'On time';
+    put('chip', cls === 'late' || /early$/.test(text) ? text.replace(/(late|early)$/, function (x) { return T(x); }) : T(text)); chip.className = 'chip ' + cls;
+
+    var side = function (i, ms, was, ap, info) {
+      put('p' + i, ap[2]); put('t' + i, clock(ms, ap[4]));
+      var w = $('w' + i), show = clock(ms, ap[4]) !== clock(was, ap[4]);
+      w.hidden = !show; if (show) { w.textContent = T('was') + ' '; var s = document.createElement('s'); s.textContent = clock(was, ap[4]); w.appendChild(s); }
+      var list = [fmt(ms, ap[4], { weekday: 'short', day: 'numeric', month: 'short' })];
+      if (clock(ms, HERE) !== clock(ms, ap[4])) list.push(clock(ms, HERE) + ' ' + T('your time'));
+      lines('s' + i, list.concat(info.filter(Boolean)));
+    };
+    var L = live || { depart: {}, arrive: {} };
+    side(0, o.dep, dep0, a, down ? [] : [L.depart.terminal && T('Terminal') + ' ' + L.depart.terminal, L.depart.gate && T('Gate') + ' ' + L.depart.gate]);
+    side(1, o.arr, arr0, b, [L.arrive.terminal && T('Terminal') + ' ' + L.arrive.terminal, L.arrive.gate && T('Gate') + ' ' + L.arrive.gate, L.arrive.baggage && T('Bags at belt') + ' ' + L.arrive.baggage]);
+    map(o.cancelled || (!up && !down) ? 0 : down ? 1 : Math.min(.98, Math.max(.02, (n - o.dep) / (o.arr - o.dep))));
+    put('about', T(down || o.cancelled ? 'Times are local to each airport.' : live ? 'Times are local to each airport and update by themselves.' : 'Times are local to each airport. Delays, the gate and the bag belt show here from 8 hours before it leaves.'));
+  }
+
+  Promise.all([get('/assets/flight/airports/' + A[0] + '.json'), get('/assets/flight/airports/' + B[0] + '.json'), words()]).then(function (r) {
+    a = r[0] && r[0][A]; b = r[1] && r[1][B];
+    if (!a || !b) return bad();
+    date = iso(dep0, a[4]); KEYS = 'so-flight-' + fl + '|' + date;
+    try { for (var i = localStorage.length - 1; i >= 0; i--) { var k = localStorage.key(i); if (k && k.indexOf('so-flight-') === 0) { var v = JSON.parse(localStorage.getItem(k)); if (k === KEYS) { seen = v; live = v.data || null; } else if (Date.now() - v.at > 48 * HOUR) localStorage.removeItem(k); } } } catch (e) {}
+    var air = fl.slice(0, 2), num = air + ' ' + fl.slice(2).replace(/^0+(?=\d)/, '');
+    put('num', num); $('num').setAttribute('translate', 'no');
+    put('day', fmt(dep0, a[4], { weekday: 'long', day: 'numeric', month: 'long' }));
+    var h1 = $('title'); h1.textContent = ''; [a[5], ' ' + T('to') + ' ', b[5]].forEach(function (x, i) { var s = document.createElement('span'); s.textContent = x; if (i !== 1) s.setAttribute('translate', 'no'); h1.appendChild(s); });
+    document.title = num + ' ' + a[5] + ' ' + T('to') + ' ' + b[5] + ' · StayOdds';
+    $('logo').onload = function () { $('plate').hidden = false; };
+    $('logo').src = '/assets/flight/airlines/' + air + '.png';
+    var show = function (src, c, place) {
+      var img = new Image(); img.onload = function () { $('photo').style.backgroundImage = 'url(' + src + ')'; $('photo').classList.add('on'); }; img.src = src;
+      if (place) $('photo').setAttribute('aria-label', place);
+      if (!c || !c.author) return;
+      $('credit').textContent = [place, c.author, c.licence].filter(Boolean).join(', ') + ' ';
+      if (/^https:\/\/commons\.wikimedia\.org\//.test(c.page || '')) { var l = document.createElement('a'); l.href = c.page; l.target = '_blank'; l.rel = 'noopener'; l.textContent = 'Wikimedia Commons'; $('credit').appendChild(l); }
+      $('credit').hidden = false;
+    };
+    get('/assets/flight/places.json').then(function (d) {
+      if (d && d[b[3]]) return show('/assets/flight/places/' + b[3] + '.webp', d[b[3]]);
+      return get('/data/country-photos.json').then(function (w) { if (w && w[b[3]]) show('/assets/country-photos/' + b[3] + '.jpg', w[b[3]], w[b[3]].place); });
+    });
+    $('open').href = 'stayodds://flights?f=' + fl + '&a=' + A + '&b=' + B + '&t=' + q.get('t') + '&u=' + q.get('u');
+    $('state').hidden = $('side').hidden = false;
+    draw(); ask();
+    setInterval(function () { draw(); ask(); }, 20000);
+    document.addEventListener('visibilitychange', function () { if (!document.hidden) { draw(); ask(); } });
+    window.addEventListener('resize', draw);
+    if (hotel) get('/data/share-facts.json').then(function (f) {
+      f = f && (f.hotels || f); var h = f && f[hotel]; if (!h) return;
+      $('hn').textContent = h.n; if (h.p) $('hp').src = '/' + h.p; $('stay').href = '/stayodds/' + hotel + '/'; $('stay').hidden = false;
+    });
+  });
+})();

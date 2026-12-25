@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <!-- one dark design, like the flight board in the app -->
+  <meta name="color-scheme" content="dark only" />
+  <meta name="theme-color" content="#0A1024" />
+  <meta name="robots" content="noindex" />
+  <meta name="referrer" content="no-referrer" />
+  <meta name="apple-itunes-app" content="app-id=6839838086, app-clip-bundle-id=com.stayodds.app.Clip, app-clip-display=card" />
+  <link rel="icon" type="image/svg+xml" href="/assets/stayodds-favicon.svg?v=4" />
+  <title>Follow this flight · StayOdds</title>
+  <meta property="og:title" content="Follow this flight on StayOdds" />
+  <meta property="og:description" content="When it leaves, where it is now and when it lands." />
+  <meta property="og:image" content="https://stayodds.com/assets/flight/share.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <style>
+    :root { --bg: #0A1024; --ink: #FFFFFF; --sub: #B9C4E6; --line: rgba(255,255,255,.14); --orange: #E8501A; --tile: #0A1130; --green: #5BE39A; --amber: #FFC061; --red: #FF8F8F; }
+    * { box-sizing: border-box; }
+    html { background: var(--bg); }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--ink); -webkit-text-size-adjust: 100%; }
+    .photo { position: absolute; inset: 0 0 auto 0; height: 440px; background-size: cover; background-position: center; opacity: 0; transition: opacity .6s; }
+    .photo.on { opacity: 1; }
+    .photo::after { content: ""; position: absolute; inset: 0 0 -1px 0; background: linear-gradient(to bottom, rgba(10,16,36,.62) 0%, rgba(10,16,36,.12) 34%, rgba(10,16,36,.78) 76%, #0A1024 100%); }
+    main { position: relative; max-width: 560px; margin: 0 auto; padding: max(18px, env(safe-area-inset-top)) 18px 40px; }
+    header { display: flex; align-items: center; justify-content: space-between; min-height: 40px; }
+    .brand { font-weight: 900; letter-spacing: -.02em; font-size: 21px; color: #fff; text-decoration: none; text-shadow: 0 1px 8px rgba(0,0,0,.45); }
+    .brand span { color: #FF7A45; }
+    .top { padding-top: 168px; }
+    .flight { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; font-weight: 700; font-size: 16px; text-shadow: 0 1px 8px rgba(0,0,0,.6); }
+    .plate { background: #fff; border-radius: 10px; padding: 7px 11px; display: inline-flex; align-items: center; }
+    .plate img { display: block; height: 20px; width: auto; max-width: 130px; object-fit: contain; }
+    h1 { font-size: clamp(32px, 9.4vw, 46px); line-height: 1.04; letter-spacing: -.025em; margin: 12px 0 0; font-weight: 900; text-shadow: 0 2px 16px rgba(0,0,0,.5); overflow-wrap: anywhere; }
+    .state { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 14px; margin-top: 20px; }
+    .label { font-size: 16px; font-weight: 700; color: var(--sub); }
+    .tiles { display: flex; align-items: flex-end; gap: 4px; margin-top: 8px; direction: ltr; }
+    .tile { position: relative; width: 36px; height: 50px; border-radius: 8px; background: linear-gradient(to bottom, #232C52 0 50%, #121A3C 50% 100%); display: grid; place-items: center; font: 800 35px/1 ui-monospace, Menlo, monospace; box-shadow: 0 6px 18px rgba(0,0,0,.35); }
+    .tile::after { content: ""; position: absolute; left: 0; right: 0; top: calc(50% - .75px); height: 1.5px; background: #060A1C; }
+    .unit { font-weight: 800; font-size: 20px; color: var(--sub); margin: 0 9px 5px 2px; }
+    .big { font-size: 34px; font-weight: 900; margin-top: 6px; }
+    .chip { font-weight: 800; font-size: 16px; border-radius: 999px; padding: 9px 15px; background: rgba(255,255,255,.1); }
+    .chip.ok { background: rgba(91,227,154,.16); color: var(--green); } .chip.late { background: rgba(255,192,97,.17); color: var(--amber); } .chip.bad { background: rgba(255,143,143,.17); color: var(--red); }
+    .card { border-radius: 24px; overflow: hidden; margin-top: 18px; background: linear-gradient(to bottom left, #3F62CF 0%, #223C8C 45%, #14204F 100%); }
+    .map { position: relative; height: 210px; overflow: hidden; direction: ltr; }
+    .map > * { position: absolute; }
+    .world { opacity: .5; }
+    .code { font-size: 14px; font-weight: 900; width: 44px; text-align: center; }
+    .ring { width: 12px; height: 12px; border-radius: 50%; background: #fff; border: 2.5px solid var(--orange); }
+    .plane { width: 32px; height: 32px; border-radius: 50%; background: #fff; display: grid; place-items: center; box-shadow: 0 3px 12px rgba(0,0,0,.35); }
+    .plane svg { width: 19px; height: 19px; fill: var(--orange); }
+    .ends { display: grid; grid-template-columns: 1fr 1fr; }
+    .end { padding: 16px 18px 18px; min-width: 0; }
+    .end + .end { border-inline-start: 1px solid var(--line); }
+    .end .place { font-weight: 800; font-size: 16px; overflow-wrap: anywhere; }
+    .end .time { font-size: 38px; font-weight: 900; letter-spacing: -.02em; line-height: 1.1; margin-top: 6px; font-variant-numeric: tabular-nums; }
+    .was { color: var(--sub); font-size: 16px; font-weight: 700; } .was s { font-variant-numeric: tabular-nums; }
+    .small { color: #D3DCF8; font-size: 15px; line-height: 1.45; margin-top: 4px; }
+    .small b { color: #fff; }
+    .stay { display: flex; align-items: stretch; margin-top: 14px; border-radius: 22px; overflow: hidden; background: #1A2348; color: inherit; text-decoration: none; }
+    .stay img { width: 122px; min-height: 108px; object-fit: cover; background: #26315F; }
+    .stay div { padding: 14px 16px; align-self: center; min-width: 0; }
+    .stay .n { font-weight: 800; font-size: 18px; line-height: 1.2; }
+    .btn { display: block; text-align: center; background: var(--orange); color: #fff; font-weight: 800; font-size: 18px; text-decoration: none; border-radius: 18px; padding: 17px; margin-top: 18px; }
+    .row { display: flex; gap: 10px; margin-top: 10px; }
+    .row a { flex: 1; text-align: center; border: 1.5px solid rgba(255,255,255,.35); border-radius: 16px; padding: 13px 8px; color: #fff; font-weight: 700; font-size: 16px; text-decoration: none; }
+    .note { color: var(--sub); font-size: 15px; line-height: 1.5; margin: 18px 0 0; }
+    .note a, .credit a { color: inherit; }
+    .credit { color: #93A0C8; font-size: 13px; margin: 10px 0 0; }
+    a:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+    [hidden] { display: none !important; }
+    @media (min-width: 900px) {
+      .photo { height: 100vh; position: fixed; }
+      .photo::after { background: linear-gradient(to right, rgba(10,16,36,.72) 0%, rgba(10,16,36,.3) 48%, rgba(10,16,36,.55) 100%), linear-gradient(to bottom, rgba(10,16,36,.35), rgba(10,16,36,.62)); }
+      main { max-width: 1120px; min-height: 100vh; display: grid; grid-template-columns: 1fr 460px; grid-template-rows: auto 1fr; column-gap: 56px; padding: 30px 32px 48px; }
+      header { grid-column: 1 / -1; }
+      .top { padding: 0; align-self: center; }
+      h1 { font-size: 66px; }
+      .side { align-self: center; }
+      .state { justify-content: flex-start; gap: 28px; }
+      .tile { width: 52px; height: 72px; font-size: 50px; }
+      .note, .credit { color: #D3DCF8; }
+    }
+    @media (prefers-reduced-motion: reduce) { .photo { transition: none; } }
+  </style>
+</head>
+<body>
+  <div class="photo" id="photo" role="img"></div>
+  <main>
+    <header><a class="brand" href="/">StayOdds<span>.</span></a></header>
+    <section class="top">
+      <div class="flight"><span class="plate" id="plate" hidden><img id="logo" alt="" /></span><span id="num"></span><span id="day"></span></div>
+      <h1 id="title" data-t>Follow this flight</h1>
+      <div class="state" id="state" hidden>
+        <div><div class="label" id="label"></div><div class="tiles" id="tiles" role="timer"></div></div>
+        <div class="chip" id="chip"></div>
+      </div>
+      <p class="note" id="bad" hidden data-t>This link is missing part of the flight. Ask for it to be sent again.</p>
+    </section>
+    <section class="side" id="side" hidden>
+      <div class="card">
+        <div class="map" id="map" aria-hidden="true"></div>
+        <div class="ends">
+          <div class="end"><div class="place" id="p0"></div><div class="time" id="t0"></div><div class="was" id="w0" hidden></div><div class="small" id="s0"></div></div>
+          <div class="end"><div class="place" id="p1"></div><div class="time" id="t1"></div><div class="was" id="w1" hidden></div><div class="small" id="s1"></div></div>
+        </div>
+      </div>
+      <a class="stay" id="stay" hidden><img id="hp" alt="" /><div><div class="small" data-t>Staying at</div><div class="n" id="hn" translate="no"></div></div></a>
+      <a class="btn" id="open" href="#" data-t>Follow it in the StayOdds app</a>
+      <div class="row">
+        <a href="https://apps.apple.com/app/id6839838086" target="_blank" rel="noopener">App Store</a>
+        <a href="https://play.google.com/store/apps/details?id=com.stayodds.app" target="_blank" rel="noopener">Google Play</a>
+      </div>
+      <p class="note" id="about"></p>
+      <p class="credit" id="credit" translate="no" hidden></p>
+    </section>
+  </main>
+  <script src="/assets/flight/core.js?v=1"></script>
+  <script src="/assets/flight/page.js?v=1"></script>
+</body>
+</html>
