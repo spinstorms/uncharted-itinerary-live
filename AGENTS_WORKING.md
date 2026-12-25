@@ -15,6 +15,8 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 ## Now
 
+- 2026-12-25 16:45 · Claude Code (Mac) "stayodds app": Passport by the person's own iCloud, location wording (stayscore-app lib/sync.ts, lib/past*.ts, lib/cloud*.ts, locales, app.json, widget bridge Swift)
+
 
 
 
