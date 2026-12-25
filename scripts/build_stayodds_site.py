@@ -4117,6 +4117,8 @@ def main() -> None:
         for _t in _need:
             if _t != "properties":
                 _APP_TABLES[_t] = [r for r in _APP_TABLES[_t] if r.get("property_id") in _site_ids]
+        # Oliver 25 Dec 2026: a corrected stay (e.g. The Sebali's full video in place of its Short) reaches the apps too
+        _APP_TABLES["first_hand_reviews"] = [_corr("first_hand_reviews", r, r["property_id"]) for r in _APP_TABLES["first_hand_reviews"]]
         _tables_out: dict[str, Any] = {t: _APP_TABLES[t] for t in _need}
         # Oliver 11 Dec 2026: the taxi card shows the hotel in the country's own language everywhere. Names and streets
         # come from OpenStreetMap (data/hotel-local-names.json, scripts/fill_hotel_local_names.py, free, ODbL); the app

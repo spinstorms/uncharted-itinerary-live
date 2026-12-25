@@ -1811,6 +1811,13 @@
     },
     "the-ungasan-bali": {
       "shorts": "from data/hotels.json"
+    },
+    "sebali-nusa-penida": {
+      "youtube_video_id": "-YVVwwlUTTs",
+      "coverage_type": "Full Review",
+      "reviewed_date": "2026-09-18",
+      "verdict": "Stayed here for our Nusa Penida video: one of the nicest beachfront stays on rugged Nusa Penida, with direct pool-access suites, sea views, and a standout on-site restaurant (Padi).",
+      "shorts": "from data/hotels.json"
     }
   },
   "merge": {
