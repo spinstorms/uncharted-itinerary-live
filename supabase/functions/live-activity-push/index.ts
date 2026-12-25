@@ -67,6 +67,8 @@ const hhmm = (iso: string | null | undefined) => (iso && iso.length >= 16 ? iso.
 const isoMin = (x: string | null | undefined) => (x && x.length >= 16 ? Date.UTC(+x.slice(0, 4), +x.slice(5, 7) - 1, +x.slice(8, 10), +x.slice(11, 13), +x.slice(14, 16)) / MIN : null);
 async function refreshFromFlightData(row: Row): Promise<{ row: Row; alert?: { title: string; body: string }; changed?: boolean }> {
   const st = (row.state ?? {}) as Record<string, any>;
+  // a flight without live updates (the paywall, off for now): its card keeps the timetable countdown
+  if (st.noLive === true) return { row };
   const flight = String(st.flightNumber ?? "").toUpperCase().replace(/\s+/g, "");
   const date = String(st.flightDate ?? "");
   const schedDep = Number(st.schedDepartAt), schedArr = Number(st.schedArriveAt);
@@ -76,7 +78,7 @@ async function refreshFromFlightData(row: Row): Promise<{ row: Row; alert?: { ti
   let l: any = null;
   try {
     const u = `${base}/functions/v1/flight-status?flight=${flight}&date=${date}&departUtc=${encodeURIComponent(new Date(schedDep).toISOString())}${Number.isFinite(schedArr) ? `&arriveUtc=${encodeURIComponent(new Date(schedArr).toISOString())}` : ""}`;
-    const r = await fetch(u, { headers: { apikey: key, Authorization: `Bearer ${key}` } });
+    const r = await fetch(u, { headers: { apikey: key, Authorization: `Bearer ${key}`, ...(typeof st.plusPass === "string" ? { "x-stayodds-pass": st.plusPass } : {}) } });
     const j = r.ok ? await r.json() : null;
     if (j?.status === "live") l = j;
   } catch { /* keep what we have */ }

@@ -5,6 +5,9 @@
 //   2. At most 6 paid lookups per flight per day, shared by every device through flight_status_cache:
 //        A 8 h → 2 h before, B 2 h → 90 min, C 90 → 45 min (gate), G last 45 min (gate again if still unknown), D 15–90 min after departure (in the air), M halfway through the flight, E 10 min before to 1 h after landing (belt).
 //   3. Atomic monthly cap via try_consume_monthly_quota (AVIATIONSTACK_MONTHLY_CAP, default 90).
+//      With the paywall on (data/app-flags.json), callers without a paid pass stop at freeShare of the cap, so paying
+//      people always have some left (_shared/plus.ts). A bigger data plan = raise the two cap secrets
+//      (they count only once the paywall is on; until then 95 and 195 a month are the most, whatever they say).
 //   4. No key / cap reached / outside window → { status: "estimate" } and the app keeps its free estimate.
 //   5. ?mode=schedule&flight=TG917 (asked only when someone types a flight number into a trip): the usual
 //      departure/arrival times, cached for everyone for 60 days, so each flight number costs ~1 request.
@@ -13,9 +16,11 @@
 //      cached for everyone for 60 days; each flight found is saved as its schedule too, so picking it costs nothing.
 // Secrets (added by Oliver in Supabase → Edge Functions → Secrets): AVIATIONSTACK_KEY, AERODATABOX_RAPIDAPI_KEY (timetables, 17 Dec 2026)
 
+import { capFor } from "../_shared/plus.ts";
+
 const CORS = {
   "Access-Control-Allow-Origin": "*",
-  "Access-Control-Allow-Headers": "authorization, x-client-info, apikey, content-type",
+  "Access-Control-Allow-Headers": "authorization, x-client-info, apikey, content-type, x-stayodds-pass",
   "Access-Control-Allow-Methods": "GET, OPTIONS",
 };
 const SERVICE = "aviationstack";
@@ -64,11 +69,11 @@ async function rest(url: string, key: string, path: string, init: RequestInit = 
 
 const hm = (v: unknown) => (typeof v === "string" && v.length >= 16 ? v.slice(11, 16) : null);
 
-async function consume(sbUrl: string, sbKey: string): Promise<{ allowed: boolean; current_count: number } | null> {
+async function consume(sbUrl: string, sbKey: string, pass: string | null): Promise<{ allowed: boolean; current_count: number } | null> {
   const rawCap = Number(Deno.env.get("AVIATIONSTACK_MONTHLY_CAP") ?? "90");
-  const cap = Number.isFinite(rawCap) ? Math.min(Math.max(Math.floor(rawCap), 0), 95) : 90;
+  const cap = Number.isFinite(rawCap) ? Math.min(Math.max(Math.floor(rawCap), 0), 1_000_000) : 90;
   const q = await rest(sbUrl, sbKey, "rpc/try_consume_monthly_quota", {
-    method: "POST", body: JSON.stringify({ p_service: SERVICE, p_monthly_cap: cap }),
+    method: "POST", body: JSON.stringify({ p_service: SERVICE, p_monthly_cap: await capFor(cap, pass, 95) }),
   });
   return q.ok ? (await q.json())[0] : null;
 }
@@ -80,19 +85,19 @@ async function consume(sbUrl: string, sbKey: string): Promise<{ allowed: boolean
 // over when the other has run out. Times are the airline's timetable for that exact date, never another day's.
 // Secret: AERODATABOX_RAPIDAPI_KEY. Calls cost 2 units each (Tier 2), so the cap counts calls (190 = 380 units).
 const ADB = "https://aerodatabox.p.rapidapi.com";
-async function adbConsume(sbUrl: string, sbKey: string): Promise<boolean> {
+async function adbConsume(sbUrl: string, sbKey: string, pass: string | null): Promise<boolean> {
   const rawCap = Number(Deno.env.get("AERODATABOX_MONTHLY_CALLS") ?? "190");
-  const cap = Number.isFinite(rawCap) ? Math.min(Math.max(Math.floor(rawCap), 0), 195) : 190;
+  const cap = Number.isFinite(rawCap) ? Math.min(Math.max(Math.floor(rawCap), 0), 1_000_000) : 190;
   const q = await rest(sbUrl, sbKey, "rpc/try_consume_monthly_quota", {
-    method: "POST", body: JSON.stringify({ p_service: "aerodatabox", p_monthly_cap: cap }),
+    method: "POST", body: JSON.stringify({ p_service: "aerodatabox", p_monthly_cap: await capFor(cap, pass, 195) }),
   });
   return q.ok ? Boolean((await q.json())[0]?.allowed) : false;
 }
 let adbLast = 0;
-async function adbGet(path: string, sbUrl: string, sbKey: string): Promise<{ ok: boolean; status: number; body: any }> {
+async function adbGet(path: string, sbUrl: string, sbKey: string, pass: string | null): Promise<{ ok: boolean; status: number; body: any }> {
   const key = Deno.env.get("AERODATABOX_RAPIDAPI_KEY");
   if (!key) return { ok: false, status: 0, body: null };
-  if (!(await adbConsume(sbUrl, sbKey))) return { ok: false, status: 429, body: null };
+  if (!(await adbConsume(sbUrl, sbKey, pass))) return { ok: false, status: 429, body: null };
   // the free plan allows one request a second
   const wait = adbLast + 1100 - Date.now();
   if (wait > 0) await new Promise((r) => setTimeout(r, wait));
@@ -112,8 +117,8 @@ const adbLocal = (t: any): string | null => {
 const adbNo = (n: unknown) => String(n ?? "").toUpperCase().replace(/\s+/g, "");
 
 // One flight number on one date: { fromCode, toCode, departTime, arriveTime, airline, aircraft } or null
-async function adbFlight(flight: string, date: string, sbUrl: string, sbKey: string) {
-  const r = await adbGet(`/flights/number/${flight}/${date}?dateLocalRole=Departure&withAircraftImage=false&withLocation=false`, sbUrl, sbKey);
+async function adbFlight(flight: string, date: string, sbUrl: string, sbKey: string, pass: string | null) {
+  const r = await adbGet(`/flights/number/${flight}/${date}?dateLocalRole=Departure&withAircraftImage=false&withLocation=false`, sbUrl, sbKey, pass);
   if (!r.ok || !Array.isArray(r.body)) return { hit: null as any, status: r.status };
   const rows = r.body.filter((x: any) => adbLocal(x?.departure)?.slice(0, 10) === date && adbLocal(x?.arrival));
   const x = rows.find((y: any) => adbNo(y?.number) === flight && y?.codeshareStatus !== "IsCodeshared") ?? rows[0];
@@ -130,11 +135,11 @@ async function adbFlight(flight: string, date: string, sbUrl: string, sbKey: str
 }
 
 // Every flight from one airport to another leaving on one date (two 12-hour departure boards, the plan's limit)
-async function adbRoute(from: string, to: string, date: string, sbUrl: string, sbKey: string) {
+async function adbRoute(from: string, to: string, date: string, sbUrl: string, sbKey: string, pass: string | null) {
   const out = new Map<string, any>();
   let status = 0, rows = 0;
   for (const [a, b] of [["00:00", "11:59"], ["12:00", "23:59"]]) {
-    const r = await adbGet(`/flights/airports/iata/${from}/${date}T${a}/${date}T${b}?withLeg=true&direction=Departure&withCancelled=true&withCodeshared=false&withCargo=false&withPrivate=false&withLocation=false`, sbUrl, sbKey);
+    const r = await adbGet(`/flights/airports/iata/${from}/${date}T${a}/${date}T${b}?withLeg=true&direction=Departure&withCancelled=true&withCodeshared=false&withCargo=false&withPrivate=false&withLocation=false`, sbUrl, sbKey, pass);
     status = r.status;
     if (!r.ok) { if (r.status === 204) continue; return { flights: null as any[] | null, status, rows }; }
     const list: any[] = Array.isArray(r.body?.departures) ? r.body.departures : [];
@@ -174,7 +179,7 @@ const soon = (date: string | null) => {
   return ms > -36 * HOUR && ms < 60 * HOUR;
 };
 
-async function schedule(flight: string, date: string | null = null): Promise<Response> {
+async function schedule(flight: string, date: string | null, pass: string | null): Promise<Response> {
   if (!/^[A-Z0-9]{2}\d{1,4}[A-Z]?$/.test(flight)) return json({ status: "bad_request" }, 400);
   const apiKey = Deno.env.get("AVIATIONSTACK_KEY") ?? "";
   const sbUrl = (Deno.env.get("SUPABASE_URL") ?? "").replace(/\/$/, "");
@@ -191,7 +196,7 @@ async function schedule(flight: string, date: string | null = null): Promise<Res
   }
   // the exact date's timetable from AeroDataBox (any date up to a year ahead), kept under that date
   if (date && /^\d{4}-\d{2}-\d{2}$/.test(date) && !cached?.payload?.byDate?.[date]) {
-    const { hit } = await adbFlight(flight, date, sbUrl, sbKey);
+    const { hit } = await adbFlight(flight, date, sbUrl, sbKey, pass);
     if (hit) {
       const prev = cached?.payload ?? {};
       const byDate = { ...(prev.byDate ?? {}), [date]: { departTime: hit.departTime, arriveTime: hit.arriveTime, fromCode: hit.fromCode, toCode: hit.toCode } };
@@ -206,7 +211,7 @@ async function schedule(flight: string, date: string | null = null): Promise<Res
   if (fresh) {
     return cached.payload ? forDate(cached.payload, date) : json({ status: "estimate", reason: "not_found" });
   }
-  const quota = apiKey ? await consume(sbUrl, sbKey) : null;
+  const quota = apiKey ? await consume(sbUrl, sbKey, pass) : null;
   if (!quota?.allowed) return cached?.payload ? forDate(cached.payload, date) : json({ status: "estimate", reason: "cap_reached" });
   const api = await fetch(`https://api.aviationstack.com/v1/flights?access_key=${encodeURIComponent(apiKey)}&flight_iata=${flight}&limit=100`);
   const body = api.ok ? await api.json() : null;
@@ -244,7 +249,7 @@ async function schedule(flight: string, date: string | null = null): Promise<Res
 // out of lookups, then we have to say, sorry, we can't get the correct times"). Today and tomorrow come from the
 // live flights list; dates 7+ days out from the future timetable; anything the data can't give says so (reason),
 // and the app shows "check with your airline" instead of a time. Each answer is kept for that route and date only.
-async function route(from: string, to: string, date: string | null): Promise<Response> {
+async function route(from: string, to: string, date: string | null, pass: string | null): Promise<Response> {
   if (!/^[A-Z]{3}$/.test(from) || !/^[A-Z]{3}$/.test(to) || from === to) return json({ status: "bad_request" }, 400);
   if (!date || !/^\d{4}-\d{2}-\d{2}$/.test(date)) return json({ status: "estimate", reason: "need_date" });
   const apiKey = Deno.env.get("AVIATIONSTACK_KEY") ?? "";
@@ -264,7 +269,7 @@ async function route(from: string, to: string, date: string | null): Promise<Res
   if (daysOut < -366) return json({ status: "estimate", reason: "past" });
   const past = daysOut < -1;
   // AeroDataBox: that date's departure boards at the first airport, filtered to the second
-  const adb = await adbRoute(from, to, date, sbUrl, sbKey);
+  const adb = await adbRoute(from, to, date, sbUrl, sbKey, pass);
   if (adb.flights && adb.flights.length) {
     const payload = { from, to, date, flights: adb.flights, source: "aerodatabox" };
     await rest(sbUrl, sbKey, "flight_status_cache", {
@@ -281,7 +286,7 @@ async function route(from: string, to: string, date: string | null): Promise<Res
   const today = new Date().toISOString().slice(0, 10);
   const future = date > today;
   const call = async (url: string) => {
-    const quota = await consume(sbUrl, sbKey);
+    const quota = await consume(sbUrl, sbKey, pass);
     if (!quota?.allowed) return { api: null as Response | null, body: { error: { code: "usage_limit_reached" } } as any };
     const api = await fetch(url);
     return { api, body: await api.json().catch(() => null) };
@@ -362,9 +367,10 @@ Deno.serve(async (req: Request) => {
   try {
     const u = new URL(req.url);
     const flight = (u.searchParams.get("flight") ?? "").toUpperCase().replace(/\s+/g, "");
-    if (u.searchParams.get("mode") === "schedule") return await schedule(flight, u.searchParams.get("date"));
+    const pass = req.headers.get("x-stayodds-pass");
+    if (u.searchParams.get("mode") === "schedule") return await schedule(flight, u.searchParams.get("date"), pass);
     if (u.searchParams.get("mode") === "route") {
-      return await route((u.searchParams.get("from") ?? "").toUpperCase(), (u.searchParams.get("to") ?? "").toUpperCase(), u.searchParams.get("date"));
+      return await route((u.searchParams.get("from") ?? "").toUpperCase(), (u.searchParams.get("to") ?? "").toUpperCase(), u.searchParams.get("date"), pass);
     }
     const date = u.searchParams.get("date") ?? "";            // local departure date YYYY-MM-DD
     const departUtc = Date.parse(u.searchParams.get("departUtc") ?? "");
@@ -423,9 +429,9 @@ Deno.serve(async (req: Request) => {
     }
 
     const rawCap = Number(Deno.env.get("AVIATIONSTACK_MONTHLY_CAP") ?? "90");
-    const cap = Number.isFinite(rawCap) ? Math.min(Math.max(Math.floor(rawCap), 0), 95) : 90;
+    const cap = Number.isFinite(rawCap) ? Math.min(Math.max(Math.floor(rawCap), 0), 1_000_000) : 90;
     const q = await rest(sbUrl, sbKey, "rpc/try_consume_monthly_quota", {
-      method: "POST", body: JSON.stringify({ p_service: SERVICE, p_monthly_cap: cap }),
+      method: "POST", body: JSON.stringify({ p_service: SERVICE, p_monthly_cap: await capFor(cap, pass, 95) }),
     });
     const quota = q.ok ? (await q.json())[0] : null;
     if (!quota?.allowed) {
@@ -443,7 +449,7 @@ Deno.serve(async (req: Request) => {
     // airport's gate first). One call, 2 units; only fills gaps, never overwrites a gate or times.
     if ((window === "C" || window === "G" || window === "H" || window === "D") && (!payload || !payload.depart?.gate || !payload.depart?.runway)) {
       try {
-        const r = await adbGet(`/flights/number/${flight}/${date}?dateLocalRole=Departure&withAircraftImage=false&withLocation=false`, sbUrl, sbKey);
+        const r = await adbGet(`/flights/number/${flight}/${date}?dateLocalRole=Departure&withAircraftImage=false&withLocation=false`, sbUrl, sbKey, pass);
         const rowsA: any[] = r.ok && Array.isArray(r.body) ? r.body : [];
         const x = rowsA.find((y: any) => adbLocal(y?.departure)?.slice(0, 10) === date && adbNo(y?.number) === flight) ?? rowsA[0];
         const gate = x?.departure?.gate ?? null;
