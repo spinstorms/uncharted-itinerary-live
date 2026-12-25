@@ -84,6 +84,8 @@ import {
 } from "./stayodds-engine.js?v=14";
 import { TRAVEL_STYLES, matchesTravelStyle } from "./stayodds-categories.js?v=3";
 import { awardLinkAttrs, awardListHref, awardShortLabel, awardTag } from "./stayodds-awards.js?v=1";
+import { compareFactPills, compareFacts, compareVerdict, extractTopKeyFacts, loadShareFacts } from "./stayodds-share-card.js?v=14";
+import { mountCompareMap, neighboursHtml, word } from "./stayodds-compare-map.js?v=1";
 import { renderCompareInsights } from "./stayodds-compare-insights.js?v=3";
 import { svgIcon, ytOverlay, ytWatchBtn, ytStaticOverlay } from "./stayodds-icons.js?v=2";
 import {
@@ -365,8 +367,9 @@ const state = {
   smartExcludeCountries: [],
   smartIncludeLocations: [],
   smartMaxGbp: null,
-  idA: "taaktana-labuan-bajo",
-  idB: "st-regis-bali",
+  // two hotels near each other, so the map has something to say (same first pair as the app)
+  idA: "vana-belle-a-luxury-collection-resort",
+  idB: "kimpton-kitalay-samui",
   idC: "w-maldives",
 };
 
@@ -613,100 +616,25 @@ function syncThreeWayUi() {
 
 function renderH2HCard(h, allCompared) {
   const o = getOdds(h);
-  const otherOdds = allCompared.filter((x) => x !== h).map((x) => ({ h: x, o: getOdds(x), s: x.scores || {} }));
-  const s = h.scores || {};
   const reviewHref = getReviewHref(h);
-  const ext = isExternalReview(h) ? ' target="_blank" rel="noopener noreferrer"' : "";
   const st = getPropertyStatusMeta(h);
 
-  const metricRow = (label, a, otherVals, suffix = "", missingText = "—", customDisplay = null) => {
-    const aMissing = a == null || Number.isNaN(Number(a));
-    const validOthers = (otherVals || []).filter((v) => v != null && !Number.isNaN(Number(v))).map(Number);
-    const wins = !aMissing && validOthers.length > 0 && Number(a) > Math.max(...validOthers);
-    const display = aMissing ? missingText : customDisplay != null ? customDisplay : `${a}${suffix}`;
-    return `
-      <div class="h2h-metric ${wins ? "is-best" : ""}">
-        <span>${escapeHtml(label)}</span>
-        <strong>${escapeHtml(display)} ${wins ? "★" : ""}</strong>
-      </div>
-    `;
-  };
-
-  const guestDisplay = o.verifiedGuest
-    ? `${o.verifiedGuest.rating.toFixed(1)} / ${o.verifiedGuest.scale}`
-    : null;
-  const unratedLabel = o.visited
-    ? h.coverageType === "Short Tour"
-      ? "Short Tour"
-      : "Filmed (Unscored)"
-    : "Not Visited";
-
-  const criticDisplay =
-    o.scoredEditorial.length === 1
-      ? `${o.primaryCritic.rawScore || `${o.critic100}/100`} (${o.primaryCritic.sourceName})`
-      : o.scoredEditorial.length > 1
-      ? `${o.critic100}/100 (${o.scoredEditorial.length} critics)`
-      : o.unverifiedEditorial && o.unverifiedEditorial.length > 0
-      ? `Score awarded — unverified (${o.unverifiedEditorial[0].sourceName})`
-      : (o.editorialRatings.length + o.youtubeReviews.length) > 0
-      ? `${o.editorialRatings.length + o.youtubeReviews.length} review${o.editorialRatings.length + o.youtubeReviews.length > 1 ? "s" : ""} (no score)`
-      : null;
-
-  const awardsHtml =
-    o.officialAwards.length > 0
-      ? o.officialAwards
-          .map(
-            (a) =>
-              `<a ${awardLinkAttrs(a, escapeHtml)} style="color:var(--accent);text-decoration:underline;">${escapeHtml(awardShortLabel(a))}${awardListHref(a) ? "" : " ↗"}</a>`
-          )
-          .join(" • ")
-      : "None listed";
-
-  const statusToneClass =
-    st.tone === "danger"
-      ? "is-danger"
-      : st.tone === "warn"
-      ? "is-warn"
-      : st.tone === "open"
-      ? "is-open"
+  const F = compareFacts(h, o);
+  // "3rd" is English only: other languages say "3"
+  const plainRank = (document.documentElement.lang || "en") !== "en";
+  const colPills = compareFactPills(F, 6).map((runs) => (plainRank ? runs.map((r) => ({ ...r, t: r.t.replace(/^(\d+)(st|nd|rd|th)$/, "$1") })) : runs));
+  const facts = extractTopKeyFacts(h, o, 3).filter((f) => f.label !== "Price Tier");
+  // only when there is something to say: "no works listed" is not news
+  const statusHtml =
+    st.tone !== "neutral" && !/^no confirmed/i.test(st.shortSummary || "")
+      ? `<p class="h2h-note is-${st.tone}"><b>${escapeHtml(st.badge)}:</b> ${escapeHtml(st.shortSummary)}${
+          st.sourceUrl ? ` <a href="${escapeHtml(st.sourceUrl)}" target="_blank" rel="noopener noreferrer">Verified source &nearr;</a>` : ""
+        }</p>`
       : "";
-  const statusTagClass =
-    st.tone === "danger"
-      ? "tag-danger"
-      : st.tone === "warn"
-      ? "tag-caution"
-      : st.tone === "open"
-      ? "tag-teal"
-      : "tag-slate";
-
-  const statusHtml = `
-    <div class="h2h-status-strip ${statusToneClass}">
-      <div class="h2h-status-strip-head">
-        <span>Property Status &amp; Works</span>
-        <span class="tag ${statusTagClass}" style="font-size:10.5px;padding:2px 7px;">${escapeHtml(st.badge)}</span>
-      </div>
-      <div>${escapeHtml(st.shortSummary)}</div>
-      ${
-        st.sourceUrl
-          ? `<div style="margin-top:4px;font-size:11.5px;"><a href="${escapeHtml(st.sourceUrl)}" target="_blank" rel="noopener noreferrer" style="color:var(--accent);text-decoration:underline;">Verified source &nearr;</a></div>`
-          : ""
-      }
-    </div>
-  `;
-
-  const anyFirstHandCompared = allCompared.some((x) => getOdds(x).firstHand);
   const priceInfo = getPriceDisplay(h);
   const liveRate = h.nuiteeHotelId ? state.liveRates[h.nuiteeHotelId] : null;
   const datedBookingUrl = buildDatedBookingUrl(h.bookingUrl, state.checkin, state.checkout, state.adults);
   const trackCls = o.scoreTrack === "verified" ? "is-verified-track" : "is-market-track";
-  const deltaToneCls =
-    o.founderVsMarketDelta != null
-      ? o.founderVsMarketDelta < -4
-        ? "is-neg"
-        : o.founderVsMarketDelta > 4
-        ? "is-pos"
-        : ""
-      : "";
 
   // Zero-API-waste relative indicative price comparison across compared hotels
   const effectiveGbp = (item) => {
@@ -730,66 +658,10 @@ function renderH2HCard(h, allCompared) {
       priceDeltaNote = `+£${diffVsMin.toLocaleString("en-GB")}/nt vs lowest`;
     }
   }
-  const priceRowDisplay = liveRate
-    ? `£${Number(liveRate.perNight).toLocaleString("en-GB")}/nt (live)`
-    : priceInfo.label
-    ? `${priceInfo.label}${priceDeltaNote ? ` · ${priceDeltaNote}` : ""}`
-    : "Check Dates";
-
   const partner = getPartnerPrograms(h);
   const profile = getGuestProfile(h);
   const climate = getBestMonthsMeta(h);
   const roomTip = getVerifiedRoomTip(h);
-
-  const personalPillarRowsHtml = anyFirstHandCompared
-    ? `
-        ${metricRow(
-          "Value",
-          o.firstHand ? formatPersonalScore(s.value) : null,
-          otherOdds.map((x) => (x.o.firstHand ? formatPersonalScore(x.s.value) : null)),
-          " / 5",
-          unratedLabel
-        )}
-        ${metricRow(
-          "Room Quality",
-          o.firstHand ? formatPersonalScore(s.rooms) : null,
-          otherOdds.map((x) => (x.o.firstHand ? formatPersonalScore(x.s.rooms) : null)),
-          " / 5",
-          unratedLabel
-        )}
-        ${metricRow(
-          "Vibe",
-          o.firstHand ? formatPersonalScore(s.grounds) : null,
-          otherOdds.map((x) => (x.o.firstHand ? formatPersonalScore(x.s.grounds) : null)),
-          " / 5",
-          unratedLabel
-        )}
-        ${metricRow(
-          "Food",
-          o.firstHand ? formatPersonalScore(s.food) : null,
-          otherOdds.map((x) => (x.o.firstHand ? formatPersonalScore(x.s.food) : null)),
-          " / 5",
-          unratedLabel
-        )}
-        ${metricRow(
-          "Service",
-          o.firstHand ? formatPersonalScore(s.service) : null,
-          otherOdds.map((x) => (x.o.firstHand ? formatPersonalScore(x.s.service) : null)),
-          " / 5",
-          unratedLabel
-        )}
-      `
-    : "";
-
-  const tagsHtml = [
-    partner.preferredProgram ? `<span class="tag tag-accent" title="${escapeHtml(partner.perksNote)}">${I("sparkles",12)} ${escapeHtml(partner.preferredProgram)}</span>` : "",
-    partner.pointsProgram ? `<span class="tag tag-teal">★ ${escapeHtml(partner.pointsProgram)}</span>` : "",
-    profile.isAdultsOnly ? `<span class="tag tag-slate">Adults-Only</span>` : profile.isFamilyFriendly ? `<span class="tag tag-slate">Family / Kids</span>` : "",
-  ].filter(Boolean).join("");
-
-  const roomTipHtml = roomTip
-    ? `<div class="h2h-room-tip-box"><strong>${I("bed")} ${escapeHtml(roomTip.label)}:</strong> ${escapeHtml(roomTip.text)}</div>`
-    : "";
 
   return `
     <article class="h2h-card so-opt-a-card ${trackCls}" data-resort-name="${escapeHtml(h.name)}">
@@ -811,86 +683,26 @@ function renderH2HCard(h, allCompared) {
         ${h.videoId && h.coverageType !== "Short Tour" ? ytWatchBtn(h, "Watch our film", "so-film-btn") : ytOverlay(h, "mini")}
       </div>
 
-      <div class="so-opt-a-pills">
-        ${o.verifiedGuest ? `<span class="so-opt-a-pill"><b>${o.verifiedGuest.rating.toFixed(1)}/${o.verifiedGuest.scale}</b> Guests</span>` : ""}
-        ${o.personalScoreLabel ? `<span class="so-opt-a-pill is-deep">Our Stay <b>${escapeHtml(o.personalScoreLabel)}</b></span>` : `<span class="so-opt-a-pill is-deep">${escapeHtml(o.scoreTrackLabel)}</span>`}
-        ${o.officialAwards?.[0]?.label ? awardTag(o.officialAwards[0], "so-opt-a-pill is-deep", escapeHtml(awardShortLabel(o.officialAwards[0])), escapeHtml) : ""}
-        ${o.founderVsMarketDelta != null ? `<span class="so-opt-a-pill">${o.founderVsMarketDelta > 0 ? "+" : ""}${o.founderVsMarketDelta} pts vs Consensus</span>` : ""}
-      </div>
-
-      ${
-        liveRate
+      ${liveRate
           ? `<div class="h2h-live-rate-pill">${I("tag")} Live: £${Number(liveRate.perNight).toLocaleString("en-GB")}/nt (£${Number(liveRate.total).toLocaleString("en-GB")} for ${liveRate.nights}nt${liveRate.refundable ? " · Refundable" : ""})</div>`
-          : priceInfo.label
-          ? `<div style="margin-bottom:10px;display:flex;flex-wrap:wrap;gap:6px;align-items:center;"><span class="price-chip-indicative">${escapeHtml(priceInfo.label)}${priceInfo.isIndicative ? " (indicative)" : ""}</span>${
-              priceDeltaNote ? `<span class="tag ${isLowestPrice ? "tag-teal" : "tag-slate"}" style="font-size:11px;">${escapeHtml(priceDeltaNote)}</span>` : ""
-            }${
-              o.founderVsMarketLabel
-                ? `<span class="founder-delta-pill ${deltaToneCls}">${escapeHtml(o.founderVsMarketLabel)}</span>`
-                : ""
-            }</div>`
-          : o.founderVsMarketLabel
-          ? `<div style="margin-bottom:10px;"><span class="founder-delta-pill ${deltaToneCls}">${escapeHtml(o.founderVsMarketLabel)}</span></div>`
-          : ""
-      }
-
-      ${statusHtml}
-
-      <div class="h2h-metrics-list">
-        ${metricRow(
-          "Uncharted Video Stay",
-          o.ours100,
-          otherOdds.map((x) => x.o.ours100),
-          "",
-          unratedLabel,
-          o.personalScoreLabel || unratedLabel
-        )}
-        ${metricRow(
-          "Guest & Critic Consensus",
-          o.marketOdds,
-          otherOdds.map((x) => x.o.marketOdds),
-          "%",
-          "—",
-          o.marketOdds != null ? `${o.marketOdds}%` : "—"
-        )}
-        ${metricRow(
-          "Critics / Other Reviews",
-          o.critic100,
-          otherOdds.map((x) => x.o.critic100),
-          "",
-          criticDisplay || "— (None listed)",
-          criticDisplay || "— (None listed)"
-        )}
-        ${metricRow(
-          "Guest Reviews",
-          o.guest100,
-          otherOdds.map((x) => x.o.guest100),
-          "",
-          "Open Breakdown",
-          guestDisplay || "Open Breakdown"
-        )}
-        <div class="h2h-metric ${isLowestPrice ? "is-best" : ""}">
-          <span>Indicative Nightly Rate</span>
-          <strong>${escapeHtml(priceRowDisplay)}${isLowestPrice ? " ★" : ""}</strong>
-        </div>
-        <div class="h2h-metric" title="${escapeHtml(climate.reason)}">
-          <span>Best Dry Months</span>
-          <strong>${I("sun")} ${escapeHtml(climate.label)}</strong>
-        </div>
-        <div class="h2h-metric">
-          <span>Official Awards</span>
-          <strong style="text-align:right;font-size:12.5px;">${awardsHtml}</strong>
-        </div>
-        ${personalPillarRowsHtml}
+          : ""}
+      <div class="h2h-facts">
+        ${colPills.map((runs) => `<span class="h2h-fact">${runs.map((r) => (r.b ? `<b>${escapeHtml(r.t)}</b>` : escapeHtml(r.t))).join("")}</span>`).join("")}
+        ${!liveRate && priceInfo.label ? `<span class="h2h-fact"><b>${escapeHtml(priceInfo.label)}</b></span>` : ""}
+        ${priceDeltaNote ? `<span class="h2h-fact">${escapeHtml(priceDeltaNote)}</span>` : ""}
+        <span class="h2h-fact" title="${escapeHtml(climate.reason)}">${I("sun", 15)} <b>${escapeHtml(climate.label)}</b></span>
+        ${o.officialAwards?.[0]?.label ? awardTag(o.officialAwards[0], "h2h-fact is-award", escapeHtml(awardShortLabel(o.officialAwards[0])), escapeHtml) : ""}
+        ${partner.preferredProgram ? `<span class="h2h-fact" title="${escapeHtml(partner.perksNote)}">${I("sparkles", 15)} <b>${escapeHtml(partner.preferredProgram)}</b></span>` : ""}
+        ${partner.pointsProgram ? `<span class="h2h-fact">★ ${escapeHtml(partner.pointsProgram)}</span>` : ""}
+        ${profile.isAdultsOnly ? `<span class="h2h-fact">Adults-Only</span>` : profile.isFamilyFriendly ? `<span class="h2h-fact">Family / Kids</span>` : ""}
       </div>
 
-      ${roomTipHtml}
-
-      <p class="h2h-diff"><strong>${escapeHtml(o.opinionGap.title)}:</strong> ${escapeHtml(o.opinionGap.headline)}${
-        h.whereWeDiffer && h.whereWeDiffer !== roomTip ? `<br><span style="color:#334155;"><strong>My Take:</strong> ${escapeHtml(h.whereWeDiffer)}</span>` : ""
-      }</p>
-
-      ${tagsHtml ? `<div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px;">${tagsHtml}</div>` : ""}
+      <div class="h2h-notes">
+        ${statusHtml}
+        ${roomTip ? `<p class="h2h-note"><b>${escapeHtml(roomTip.label)}:</b> ${escapeHtml(roomTip.text)}</p>` : ""}
+        ${facts.length ? `<div class="h2h-note">${facts.map((f) => `<p><b>${escapeHtml(f.label)}:</b> ${escapeHtml(f.value)}</p>`).join("")}</div>` : ""}
+        ${h.watchOut ? `<p class="h2h-note is-watch"><b>${escapeHtml(word("Watch-Out"))}:</b> <span>${escapeHtml(h.watchOut)}</span></p>` : ""}
+      </div>
 
       <div class="scorecard-actions">
         <a class="btn btn-primary" href="${getSeoHref(h)}">Full Breakdown &rarr;</a>
@@ -909,10 +721,16 @@ function renderH2HCard(h, allCompared) {
   `;
 }
 
+let factsIn = false;
 function renderH2H() {
   syncThreeWayUi();
   const out = qs("#h2hOutput");
   if (!out) return;
+  // the review counts and ranks come from the share card's own file, asked for once Compare is on screen
+  if (!factsIn && !qs("#h2hSection")?.hidden) {
+    factsIn = true;
+    loadShareFacts().then(() => renderH2H());
+  }
   const a = state.hotels.find((h) => h.id === state.idA) || state.hotels[0];
   const b = state.hotels.find((h) => h.id === state.idB) || state.hotels[1];
   if (!a || !b) return;
@@ -959,7 +777,22 @@ function renderH2H() {
       });
     });
   }
+  showCompareMap(compared);
   window.stayOddsShortlist?.syncButtons?.();
+}
+
+let mapFor = "";
+let stopMap = null;
+/** The map and distances under the verdict: drawn again only when the hotels change, not for every price update. */
+function showCompareMap(compared) {
+  const el = qs("#h2hWhere");
+  const key = compared.map((h) => h.id).join("|");
+  if (!el || key === mapFor) return;
+  mapFor = key;
+  stopMap?.();
+  stopMap = mountCompareMap(el, compared.map((h) => ({ id: h.id, name: h.name, location: h.location, country: h.country, lat: h.lat, lng: h.lng, pct: getOdds(h).greatStayOdds })));
+  const near = qs("#h2hNeighbours");
+  if (near) near.innerHTML = neighboursHtml(state.hotels, compared.map((h) => h.id), (h) => resolveThumb(h.thumbnail), (h) => getOdds(h).greatStayOdds);
 }
 
 /* ---------------------------------------------------------------------------------------------
@@ -1068,9 +901,11 @@ function renderPickBox(compared) {
   const runner = second || null;
   const isClearWin = top.score != null && (!runner || runner.score == null || top.score > runner.score);
   const winMargin = isClearWin && margin != null && margin > 0 ? margin : null;
-  const winStatus = top.o?.statusBadge || "StayOdds Pick";
 
-  const conciseWhy = why.slice(0, 2).join(" · ");
+  // English gets the share card's one clear sentence; the other languages keep the lines that are already translated
+  const english = (document.documentElement.lang || "en") === "en";
+  const said = english ? compareVerdict(compared.map((h) => ({ h, F: compareFacts(h, computeStayOdds(h)) }))) : null;
+  const conciseWhy = said ? said.runs.map((r) => (r.b ? `<b class="${r.c ? "is-key" : ""}">${esc(r.t)}</b>` : esc(r.t))).join("") : why.slice(0, 2).join(" · ");
   const conciseNote = consider[0] || "";
 
   return `
@@ -1081,13 +916,14 @@ function renderPickBox(compared) {
           ${winMargin != null ? `<span class="h2h-pick-lead-pill">+${winMargin} pts</span>` : `<span class="h2h-pick-lead-pill">Tied</span>`}
         </div>
         <div class="h2h-pick-compact-copy">
-          <div class="h2h-pick-kicker">${isClearWin ? `StayOdds Verdict · ${esc(top.h.name)} Leads` : `StayOdds Verdict · ${esc(winStatus)}`}</div>
+          <div class="h2h-pick-kicker">★ StayOdds pick</div>
+          <h3 class="h2h-pick-title">${isClearWin ? esc(top.h.name) : "Too close to call"}</h3>
           <div class="h2h-pick-compact-line">${conciseWhy || title}</div>
           ${conciseNote ? `<div class="h2h-pick-compact-note">${conciseNote}</div>` : ""}
         </div>
       </div>
       <div class="h2h-pick-compact-actions">
-        <button type="button" class="btn btn-primary" onclick="document.getElementById('openShareModalBtn')?.click()" style="font-size:12.5px;padding:8px 14px;border-radius:12px;">Share Card</button>
+        <button type="button" class="btn btn-primary" onclick="document.getElementById('shareVsCardBtn')?.click()">Share Card</button>
       </div>
     </div>`;
 }
@@ -2205,8 +2041,9 @@ async function boot() {
   qs("#toggleThreeWayBtn")?.addEventListener("click", () => setThreeWayMode(!state.threeWay));
   qs("#removeHotelCBtn")?.addEventListener("click", () => setThreeWayMode(false));
 
-  qs("#h2hQuickMatchups")?.querySelectorAll("[data-matchup-a]").forEach((btn) => {
-    btn.addEventListener("click", () => {
+  qs("#h2hSection")?.addEventListener("click", (e) => {
+      const btn = e.target.closest("[data-matchup-a]");
+      if (!btn) return;
       const a = btn.dataset.matchupA;
       const b = btn.dataset.matchupB;
       if (!a || !b) return;
@@ -2224,7 +2061,7 @@ async function boot() {
       renderH2H();
       syncUrlParams(true);
       trackH2HDropdown();
-    });
+      qs("#h2hSelectorsWrap")?.scrollIntoView({ block: "start" });
   });
 
   qs("#shareVsCardBtn")?.addEventListener("click", async () => {
@@ -2236,7 +2073,7 @@ async function boot() {
         state.hotels.find((h) => h.id === state.idC) ||
         state.hotels.find((h) => h.id !== ha.id && h.id !== hb.id);
       if (hc) {
-        const { openThreeWayShareModal } = await import("./stayodds-share-card.js?v=12");
+        const { openThreeWayShareModal } = await import("./stayodds-share-card.js?v=14");
         openThreeWayShareModal(ha, hb, hc, getOdds(ha), getOdds(hb), getOdds(hc));
         if (typeof window.trackEvent === "function") {
           window.trackEvent("open_share_card", "vs_three_hotel", `${ha.name} vs ${hb.name} vs ${hc.name}`);
@@ -2244,7 +2081,7 @@ async function boot() {
         return;
       }
     }
-    const { openVsShareModal } = await import("./stayodds-share-card.js?v=12");
+    const { openVsShareModal } = await import("./stayodds-share-card.js?v=14");
     openVsShareModal(ha, hb, getOdds(ha), getOdds(hb));
     if (typeof window.trackEvent === "function") {
       window.trackEvent("open_share_card", "vs_pair", `${ha.name} vs ${hb.name}`);
@@ -2720,6 +2557,7 @@ async function boot() {
     ["#navStayOddsLink", "#mobileCompareLink"].forEach((sel) => qs(sel)?.classList.toggle("active", !isFinder));
 
     if (isFinder) renderTripFinderResults();
+    else if (state.hotels.length) renderH2H();
 
     if (updateUrl) {
       try {

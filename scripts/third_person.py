@@ -2,6 +2,7 @@
 
 Reviewers' own words ("dated to me", "one of my favorites") read as if StayOdds said them. The checked rewording is in
 data/third-person.json. Text inside quotation marks (a creator's quote, a video title) is left as it was said.
+The same file also holds guests' notes that arrived in another language, put into English (25 Dec 2026).
 Oliver's own reviews (first_hand_reviews) are not touched.
 """
 from __future__ import annotations
@@ -26,7 +27,7 @@ def is_first_person(v: Any) -> bool:
 
 
 def third_person(v: Any) -> Any:
-    if not isinstance(v, str) or not _FIRST.search(v):
+    if not isinstance(v, str):
         return v
     text = _MAP["text"]
     return " \u2022 ".join(text.get(s.strip(), s) for s in v.split(" \u2022 "))

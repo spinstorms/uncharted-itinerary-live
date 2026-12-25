@@ -165,7 +165,7 @@ def rewrite_html_for_stayodds(html: str, page_kind: str) -> str:
     if "stayodds-trip-nav.js" not in html and "</body>" in html:
         html = html.replace("</body>", '  <script src="/assets/stayodds-trip-nav.js?v=4" defer></script>\n</body>', 1)
     if "stayodds-light.css" not in html and "</head>" in html:
-        html = html.replace("</head>", '  <link rel="stylesheet" href="/assets/stayodds-light.css?v=31" />\n</head>', 1)
+        html = html.replace("</head>", '  <link rel="stylesheet" href="/assets/stayodds-light.css?v=32" />\n</head>', 1)
     if "stayodds-i18n.js" not in html and "</head>" in html:
         html = html.replace("</head>", '  <script src="/assets/stayodds-i18n.js?v=9" defer></script>\n</head>', 1)
     # 2. Root-absolute assets, favicons, data preloads & banner CSS vars
@@ -387,7 +387,7 @@ def write_404_page(out_dir: Path) -> None:
   <link rel="icon" type="image/svg+xml" href="/assets/stayodds-favicon.svg?v=4" />
   <link rel="stylesheet" href="/assets/styles.min.css?v=48" />
 {STAYODDS_GA4_SNIPPET}
-  <link rel="stylesheet" href="/assets/stayodds-light.css?v=31" />
+  <link rel="stylesheet" href="/assets/stayodds-light.css?v=32" />
   <script src="/assets/stayodds-i18n.js?v=9" defer></script>
 </head>
 <body style="background:#f8f6f1;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px;">
@@ -667,6 +667,18 @@ def main() -> None:
     # /perks/: hotels bookable with free VIP perks through travel-agent partners (WhataHotel! first)
     from build_perks_page import write_perks_page
     list_paths += write_perks_page(DIST, hotels, load_template("hotels/index.html"), compute_stayodds_py)
+    # Compare's map: each hotel's logo (its own, else its brand's), a short list of files and which hotel uses which
+    from brand_logo_map import logo_for_hotel
+
+    files: list[str] = []
+    which: dict[str, int] = {}
+    for h in hotels:
+        lg = logo_for_hotel(h.get("brand"), h.get("id"), h.get("name") or "")
+        if lg:
+            if lg[0] not in files:
+                files.append(lg[0])
+            which[h["id"]] = files.index(lg[0])
+    (DIST / "data" / "compare-logos.json").write_text(json.dumps({"l": files, "h": which}, separators=(",", ":"), ensure_ascii=False), encoding="utf-8")
     # share cards (website and apps): every hotel's sources, ranks, price and photo in one small file
     from build_insights import share_facts
     from build_stayodds_site import get_best_months_py

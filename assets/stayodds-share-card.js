@@ -2607,7 +2607,7 @@ function v2Verdict(list) {
       ? `${top.F.name} wins, ${top.F.score}% to ${second.F.score}%`
       : `${top.F.name} comes out on top at ${top.F.score}%`;
     const why = [];
-    if (top.F.guest100 != null && second.F.guest100 != null && top.F.guest100 !== second.F.guest100) {
+    if (top.F.guest100 != null && second.F.guest100 != null && top.F.guest100 > second.F.guest100) {
       const a = top.F.g[0], b = second.F.g[0];
       if (a && b && a[0] === b[0]) why.push(`guests on ${srcName(a[0])} rate it ${fmtRating(a[1], a[2])} against ${fmtRating(b[1], b[2])}`);
       else why.push(`guests rate it ${top.F.guest100}% against ${second.F.guest100}%`);
@@ -2777,3 +2777,6 @@ export function renderVsCanvas(canvas, hotelA, hotelB, oddsA, oddsB, format = "1
 export function renderThreeWayCanvas(canvas, hotelA, hotelB, hotelC, oddsA, oddsB, oddsC, format = "1:1") {
   v2Compare(canvas, [[hotelA, oddsA], [hotelB, oddsB], [hotelC, oddsC]], format);
 }
+
+// the Compare page shows the same facts and the same verdict as the share card
+export { loadShareFacts, v2Facts as compareFacts, v2ColPills as compareFactPills, v2Verdict as compareVerdict };
