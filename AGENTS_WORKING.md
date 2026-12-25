@@ -14,7 +14,6 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 6. Lines older than 12 hours with no commit from that session can be treated as finished.
 
 ## Now
-- 2026-12-25 · Claude Code (Mac) "payment check": putting flight-plus, flight-status and live-activity-push on Supabase (Oliver said yes). Files: supabase/functions/{_shared/plus.ts,flight-plus,flight-status,live-activity-push}. Paywall stays off.
 
 
 
@@ -42,6 +41,7 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 
 ## Done
+- 2026-12-25 08:20 · Claude Code (Mac) "payment check": DONE. flight-plus, flight-status and live-activity-push are on Supabase (5c0efa8b). Paywall still off; monthly lookup limits stay at 95 and 195 while it is off. Android selling still needs the secret PLAY_BILLING_SA_JSON from Oliver.
 - 2026-12-25 04:15 · Claude Code (Mac) "next build 1.7.0": DONE. 1.7.1 is on TestFlight and Google's testing tracks (phone and Wear), fixes sent over the air, guide updated. Not for review yet. Payment check is on the local branch flight-plus-server, not deployed: waits for Oliver.
 - 2026-12-25 01:25 · Claude Code (Mac) "website parity": done. Compare map and cards, Around the hotel, Higher or Lower, Did you mean, prices for your dates on the /hotels/ map.
 Compare in the share card layout shipped OTA (Mac Claude, 24 Dec)
