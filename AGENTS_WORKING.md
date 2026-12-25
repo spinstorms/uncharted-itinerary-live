@@ -15,7 +15,6 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 ## Now
 
-- 2026-12-25 17:15 · Claude Code (Mac) "stayodds app": a year of prices for every hotel (paid, Oliver said yes to one run of about $4): scripts/price_year.py, .github/workflows/price-year.yml, data/price-year.json. Do not run that workflow yourself
 - 2026-12-25 16:45 · Claude Code (Mac) "stayodds app": DONE Passport by the person's own iCloud is written for the next build, location wording is out over the air; files free
 
 
