@@ -556,7 +556,7 @@ def main() -> None:
         if (DIST / "assets" / new_name).exists():
             shutil.copy2(DIST / "assets" / new_name, DIST / "assets" / old_name)
     (DIST / "data").mkdir(parents=True, exist_ok=True)
-    for jf in ("stayodds-index.json", "stayodds-directory.json", "stayodds-visited.json", "price-snapshots.json", "airline-logo-files.json", "country-photos.json"):
+    for jf in ("stayodds-index.json", "stayodds-directory.json", "stayodds-visited.json", "price-snapshots.json", "airline-logo-files.json", "country-photos.json", "app-flags.json"):
         src = ROOT / "data" / jf
         if src.exists():
             shutil.copy2(src, DIST / "data" / jf)

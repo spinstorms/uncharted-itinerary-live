@@ -10,6 +10,7 @@ on:
       - "data/stayodds-*.json"
       - "data/airports/**"
       - "data/country-photos.json"
+      - "data/app-flags.json"
       - "data/price-snapshots.json"
       - "data/i18n-cache/**"
       - "data/i18n-manual/**"
