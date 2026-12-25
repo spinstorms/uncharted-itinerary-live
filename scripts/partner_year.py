@@ -2,7 +2,7 @@
 """A year of WhataHotel! partner rates: one two-night stay a month for each hotel that has a year of ordinary prices.
 Goes through our own whatahotel-rates function (read only, the key stays there). Saves every answer as it comes, so it can
 be stopped and started again. Slows down when answers fail and stops by itself if they keep failing.
-  python3 scripts/partner_year.py OUT.jsonl [threads]"""
+  python3 scripts/partner_year.py OUT.jsonl [threads] [SLUGS.txt]   SLUGS.txt: only these hotels, with or without a year of prices"""
 import json, sys, threading, time, urllib.parse, urllib.request
 from collections import deque
 from concurrent.futures import ThreadPoolExecutor
@@ -78,7 +78,8 @@ def hotel(slug):
                 print(time.strftime("%H:%M:%S"), n, flush=True)
 
 
-todo = sorted(s for s in ids if s in year and s in props)
+only = set(Path(sys.argv[3]).read_text().split()) if len(sys.argv) > 3 else None
+todo = sorted(s for s in ids if s in props and (s in only if only is not None else s in year))
 print(len(todo), "hotels", dates[0], "to", dates[-1], "already", len(done), flush=True)
 with ThreadPoolExecutor(threads) as ex:
     list(ex.map(hotel, todo))

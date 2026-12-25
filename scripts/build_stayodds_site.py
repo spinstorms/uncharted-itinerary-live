@@ -224,9 +224,16 @@ def _marriott_sub_brand(name: str, brand: str) -> str | None:
     return None
 
 
+# filed under a group they don't belong to (25 Dec 2026): two were down as Aman, and Cheval Blanc Lembach is a family
+# hotel in Alsace, not one of LVMH's Cheval Blanc hotels
+_NOT_A_BRAND = {"rachamankha", "las-alamandas", "cheval-blanc-lembach"}
+
+
 def _fix_marriott_brands(props: list[dict[str, Any]]) -> None:
     """Rows are changed in place, so the website and data/app-tables.json (what the apps read) both get the brand."""
     for p in props:
+        if p.get("id") in _NOT_A_BRAND:
+            p["brand"] = "Independent"
         sub = _marriott_sub_brand(p.get("name") or "", p.get("brand") or "")
         if sub and (p.get("brand") or "").strip():
             p["brand"] = sub
