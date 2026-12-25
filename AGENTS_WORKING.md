@@ -14,6 +14,7 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 6. Lines older than 12 hours with no commit from that session can be treated as finished.
 
 ## Now
+- 2026-12-25 00:45 · Claude Code (Mac) "website parity": Compare map and other app features on the website. Files: assets/compare.js, new assets/stayodds-compare-map.js/.css, stayodds-src/compare/index.html, stayodds-src/hotels/index.html, assets/stayodds-trips.js, stayodds-src/guide + app.
 
 
 
