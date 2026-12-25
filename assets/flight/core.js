@@ -43,6 +43,8 @@ const WAYPOINTS                     = [
   [65.6, -168.9], [74.0, -170.0], [70.5, 18.0],
   // the Gulf to Turkey and the Caucasus over Jordan and Cyprus
   [30.3, 36.6], [34.0, 33.0], [36.9, 34.6],
+  // west of Libya, over Tunisia and Algeria
+  [35.0, 9.5], [29.0, 6.0], [21.0, 4.0],
 ];
 
 const R = Math.PI / 180;
@@ -55,7 +57,7 @@ function inRing(lng        , lat        , ring                    )          {
   }
   return inside;
 }
-const blocked = (p    ) => AVOID.some((ring) => inRing(p.lng, p.lat, ring));
+const blocked = (p    , rings = AVOID) => rings.some((ring) => inRing(p.lng, p.lat, ring));
 
 function distKm(a    , b    )         {
   const h = Math.sin(((b.lat - a.lat) * R) / 2) ** 2 + Math.cos(a.lat * R) * Math.cos(b.lat * R) * Math.sin(((b.lng - a.lng) * R) / 2) ** 2;
@@ -75,13 +77,13 @@ function alongGC(a    , b    , f        )     {
 }
 
 /** Does the great-circle hop a→b cross avoided airspace (ignoring the first/last 250 km near the airports)? */
-function hopClear(a    , b    , ends      )          {
+function hopClear(a    , b    , ends      , rings              )          {
   const km = distKm(a, b);
   const n = Math.max(2, Math.ceil(km / 120));
   for (let i = 1; i < n; i++) {
     const p = alongGC(a, b, i / n);
     if (ends.some((e) => distKm(p, e) < 250)) continue;
-    if (blocked(p)) return false;
+    if (blocked(p, rings)) return false;
   }
   return true;
 }
@@ -95,7 +97,9 @@ function flightRoute(from    , to    )       {
   if (hit) return hit;
   const ends = [from, to];
   let out       = [from, to];
-  if (distKm(from, to) > 1200 && !hopClear(from, to, ends)) {
+  // a flight to or from one of those countries flies over it (Dubai to Tehran went round by Turkey)
+  const rings = AVOID.filter((ring) => !ends.some((e) => inRing(e.lng, e.lat, ring)));
+  if (distKm(from, to) > 1200 && !hopClear(from, to, ends, rings)) {
     const nodes       = [from, to, ...WAYPOINTS.map(([lat, lng]) => ({ lat, lng })).filter((w) => !blocked(w))];
     const N = nodes.length;
     const dist = new Array(N).fill(Infinity), prev = new Array(N).fill(-1), done = new Array(N).fill(false);
@@ -109,12 +113,13 @@ function flightRoute(from    , to    )       {
         if (done[v] || v === u) continue;
         const km = distKm(nodes[u], nodes[v]);
         if (km > 7000 || dist[u] + km >= dist[v]) continue;
-        if (!hopClear(nodes[u], nodes[v], ends)) continue;
+        if (!hopClear(nodes[u], nodes[v], ends, rings)) continue;
         dist[v] = dist[u] + km;
         prev[v] = u;
       }
     }
-    if (prev[1] >= 0) {
+    // no sensible way round: the straight line is nearer the truth than a tour of the world
+    if (prev[1] >= 0 && dist[1] < distKm(from, to) * 1.8) {
       const path       = [];
       for (let v = 1; v >= 0; v = prev[v]) path.unshift(nodes[v]);
       out = path;
