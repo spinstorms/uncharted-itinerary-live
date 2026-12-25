@@ -53,6 +53,10 @@ try:
     WHATAHOTEL_IDS = json.loads((ROOT / "data" / "whatahotel-ids.json").read_text(encoding="utf-8"))
 except Exception:
     WHATAHOTEL_IDS = {}
+try:  # what WhataHotel! calls a hotel, where our name finds no live rates there (all of Belmond, 25 Dec 2026)
+    WHATAHOTEL_NAMES = json.loads((ROOT / "data" / "whatahotel-names.json").read_text(encoding="utf-8"))
+except Exception:
+    WHATAHOTEL_NAMES = {}
 SITE_URL = "https://uncharteditinerary.com"
 
 
@@ -2384,7 +2388,7 @@ def render_seo_page(
         _wh_href = (f"https://www.whatahotel.com/booking/showRates.cfm?hotelID={int(_wh_id)}&amp;guests=2"
                     f"&amp;checkIn={_d0.isoformat()}&amp;checkOut={(_d0 + _dtm.timedelta(days=1)).isoformat()}&amp;referCode=uncharted")
         perks_btn_html = (
-            f'<a class="so2-btn-perks" id="detailPerksBtn" data-wh-id="{int(_wh_id)}" data-wh-name="{esc(h["name"])}" '
+            f'<a class="so2-btn-perks" id="detailPerksBtn" data-wh-id="{int(_wh_id)}" data-wh-name="{esc(WHATAHOTEL_NAMES.get(slug) or h["name"])}" '
             f'data-wh-city="{esc((h.get("location") or "").split(",")[0].strip())}" data-wh-loc="{esc(h.get("location") or "")}" href="{_wh_href}" target="_blank" '
             f'rel="sponsored noopener noreferrer" title="Book through WhataHotel! for free extra perks; WhataHotel! says you still earn the hotel loyalty points">'
             f'VIP perks rate &nearr;</a>'
@@ -2445,7 +2449,7 @@ def render_seo_page(
               {'</details>' if perks_row_html else ''}
             </div>
           </section>
-          <section id="soScout" aria-label="Rate Scout: cheapest dates" data-nid="{esc(h.get("nuiteeHotelId") or "")}" data-wh-id="{int(_wh_id) if _wh_id else ""}" data-wh-name="{esc(h["name"])}" data-wh-loc="{esc(", ".join(x for x in [h.get("location") or "", h.get("country") or ""] if x))}"></section>
+          <section id="soScout" aria-label="Rate Scout: cheapest dates" data-nid="{esc(h.get("nuiteeHotelId") or "")}" data-wh-id="{int(_wh_id) if _wh_id else ""}" data-wh-name="{esc(WHATAHOTEL_NAMES.get(slug) or h["name"])}" data-wh-loc="{esc(", ".join(x for x in [h.get("location") or "", h.get("country") or ""] if x))}"></section>
 {tp_wrap_html(DETAIL_OTA_STRIP)}"""
 
     # Extra dining / press distinctions (only if not already covered by top ShareCard pills)

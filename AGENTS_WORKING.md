@@ -145,3 +145,5 @@ Compare in the share card layout shipped OTA (Mac Claude, 24 Dec)
 - 2026-12-25 · Claude Code (Mac) "app main": DONE data/price-year.json + data/partner-year.json (VIP perks rate against the ordinary rate, one stay a month, 621 hotels), scripts/partner_year.py, scripts/price_year_build.py; claim released.
 
 - 2026-12-25 · Claude Code (Mac) "app main": DONE scripts/partner_year.py (can be given a list of hotels), data/whatahotel-ids.json (2 more links), build_stayodds_site.py (3 hotels wrongly filed under Aman / Cheval Blanc become Independent at the next build); claim released.
+
+- 2026-12-25 · Claude Code (Mac) "app main": DONE data/whatahotel-names.json (new: WhataHotel!'s own hotel names, used by build_stayodds_site.py and partner_year.py), data/whatahotel-ids.json (+8), data/partner-year.json and data/price-year.json rebuilt (734 hotels with partner prices); claim released.
