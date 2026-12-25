@@ -1,0 +1,428 @@
+{
+ "_note": "Lounges read on the airports' and operators' own pages, 25 Dec 2026. full: replaces the map's lounges; otherwise added to them.",
+ "LHR": {
+  "full": true,
+  "lounges": [
+   [
+    "Lufthansa Senator / Business Lounge",
+    "2",
+    "https://www.heathrow.com/content/experience-fragments/heathrow/en/lounge/t2/other-lounges/master/jcr:content/root/responsivegrid/loungecards.html"
+   ],
+   [
+    "Singapore Airlines SilverKris Lounge",
+    "2",
+    "https://www.heathrow.com/content/experience-fragments/heathrow/en/lounge/t2/other-lounges/master/jcr:content/root/responsivegrid/loungecards.html"
+   ],
+   [
+    "Air Canada Maple Leaf Lounge",
+    "2",
+    "https://www.heathrow.com/content/experience-fragments/heathrow/en/lounge/t2/other-lounges/master/jcr:content/root/responsivegrid/loungecards.html"
+   ],
+   [
+    "United Club",
+    "2",
+    "https://www.heathrow.com/content/experience-fragments/heathrow/en/lounge/t2/other-lounges/master/jcr:content/root/responsivegrid/loungecards.html"
+   ],
+   [
+    "United Airlines Arrivals Lounge",
+    "2",
+    "https://www.heathrow.com/content/experience-fragments/heathrow/en/lounge/t2/other-lounges/master/jcr:content/root/responsivegrid/loungecards.html"
+   ],
+   [
+    "No1 Lounge",
+    "2",
+    "https://no1lounges.com/locations/london-heathrow/"
+   ],
+   [
+    "Plaza Premium Lounge",
+    "2",
+    "https://www.heathrow.com/at-the-airport/terminal-facilities/toilets-and-showers"
+   ],
+   [
+    "American Admirals Club",
+    "3",
+    "https://www.heathrow.com/content/experience-fragments/heathrow/en/lounge/t3/other-lounges/master/jcr:content/root/responsivegrid/loungecards.html"
+   ],
+   [
+    "American Arrivals Lounge",
+    "3",
+    "https://www.heathrow.com/content/experience-fragments/heathrow/en/lounge/t3/other-lounges/master/jcr:content/root/responsivegrid/loungecards.html"
+   ],
+   [
+    "American Express Centurion Lounge",
+    "3",
+    "https://www.heathrow.com/content/experience-fragments/heathrow/en/lounge/t3/other-lounges/master/jcr:content/root/responsivegrid/loungecards.html"
+   ],
+   [
+    "British Airways Galleries Club Lounge",
+    "3",
+    "https://www.heathrow.com/content/experience-fragments/heathrow/en/lounge/t3/other-lounges/master/jcr:content/root/responsivegrid/loungecards.html"
+   ],
+   [
+    "Cathay Pacific Lounge",
+    "3",
+    "https://www.heathrow.com/content/experience-fragments/heathrow/en/lounge/t3/other-lounges/master/jcr:content/root/responsivegrid/loungecards.html"
+   ],
+   [
+    "Emirates Lounge",
+    "3",
+    "https://www.heathrow.com/content/experience-fragments/heathrow/en/lounge/t3/other-lounges/master/jcr:content/root/responsivegrid/loungecards.html"
+   ],
+   [
+    "Qantas London Lounge",
+    "3",
+    "https://www.heathrow.com/content/experience-fragments/heathrow/en/lounge/t3/other-lounges/master/jcr:content/root/responsivegrid/loungecards.html"
+   ],
+   [
+    "Virgin Atlantic Clubhouse",
+    "3",
+    "https://www.heathrow.com/content/experience-fragments/heathrow/en/lounge/t3/other-lounges/master/jcr:content/root/responsivegrid/loungecards.html"
+   ],
+   [
+    "Virgin Atlantic Revivals Lounge",
+    "3",
+    "https://www.heathrow.com/content/experience-fragments/heathrow/en/lounge/t3/other-lounges/master/jcr:content/root/responsivegrid/loungecards.html"
+   ],
+   [
+    "No1 Lounge",
+    "3",
+    "https://no1lounges.com/lounges-by-location/no1-lounge-at-heathrow-t3/"
+   ],
+   [
+    "Clubrooms",
+    "3",
+    "https://no1lounges.com/locations/london-heathrow/"
+   ],
+   [
+    "My Lounge",
+    "3",
+    "https://www.heathrow.com/at-the-airport/lounges-hotels-spas/terminal-3/my-lounge"
+   ],
+   [
+    "Air France Lounge",
+    "4",
+    "https://www.heathrow.com/content/experience-fragments/heathrow/en/lounge/t4/other-lounges/master/jcr:content/root/responsivegrid/loungecards.html"
+   ],
+   [
+    "Etihad Lounge",
+    "4",
+    "https://www.heathrow.com/content/experience-fragments/heathrow/en/lounge/t4/other-lounges/master/jcr:content/root/responsivegrid/loungecards.html"
+   ],
+   [
+    "Gulf Air Falcon Gold Lounge",
+    "4",
+    "https://www.heathrow.com/content/experience-fragments/heathrow/en/lounge/t4/other-lounges/master/jcr:content/root/responsivegrid/loungecards.html"
+   ],
+   [
+    "Qatar Airways Premium Lounge",
+    "4",
+    "https://www.heathrow.com/content/experience-fragments/heathrow/en/lounge/t4/other-lounges/master/jcr:content/root/responsivegrid/loungecards.html"
+   ],
+   [
+    "Saudia Lounge",
+    "4",
+    "https://www.heathrow.com/content/experience-fragments/heathrow/en/lounge/t4/other-lounges/master/jcr:content/root/responsivegrid/loungecards.html"
+   ],
+   [
+    "Plaza Premium Lounge",
+    "4",
+    "https://www.heathrow.com/at-the-airport/terminal-facilities/toilets-and-showers"
+   ],
+   [
+    "British Airways First Class Lounge",
+    "5",
+    "https://www.heathrow.com/content/experience-fragments/heathrow/en/lounge/t5/other-lounges/master/jcr:content/root/responsivegrid/loungecards.html"
+   ],
+   [
+    "British Airways Galleries Arrivals Lounge",
+    "5",
+    "https://www.heathrow.com/content/experience-fragments/heathrow/en/lounge/t5/other-lounges/master/jcr:content/root/responsivegrid/loungecards.html"
+   ],
+   [
+    "British Airways Galleries Club Lounge",
+    "5",
+    "https://www.heathrow.com/content/experience-fragments/heathrow/en/lounge/t5/other-lounges/master/jcr:content/root/responsivegrid/loungecards.html"
+   ],
+   [
+    "British Airways Galleries Club Lounge North",
+    "5",
+    "https://www.heathrow.com/content/experience-fragments/heathrow/en/lounge/t5/other-lounges/master/jcr:content/root/responsivegrid/loungecards.html"
+   ],
+   [
+    "British Airways Concorde Room",
+    "5",
+    "https://www.heathrow.com/content/experience-fragments/heathrow/en/lounge/t5/other-lounges/master/jcr:content/root/responsivegrid/loungecards.html"
+   ],
+   [
+    "Plaza Premium Lounge",
+    "5",
+    "https://www.heathrow.com/at-the-airport/terminal-facilities/toilets-and-showers"
+   ]
+  ]
+ },
+ "LGW": {
+  "full": true,
+  "lounges": [
+   [
+    "No1 Lounge",
+    "North",
+    "https://www.gatwickairport.com/premium-services/lounge-airport.html"
+   ],
+   [
+    "My Lounge",
+    "North",
+    "https://www.gatwickairport.com/premium-services/lounge-airport.html"
+   ],
+   [
+    "Clubrooms",
+    "North",
+    "https://www.gatwickairport.com/premium-services/lounge-airport.html"
+   ],
+   [
+    "No1 Lounge",
+    "South",
+    "https://www.gatwickairport.com/premium-services/lounge-airport.html"
+   ],
+   [
+    "My Lounge",
+    "South",
+    "https://www.gatwickairport.com/premium-services/lounge-airport.html"
+   ],
+   [
+    "Clubrooms",
+    "South",
+    "https://www.gatwickairport.com/premium-services/lounge-airport.html"
+   ],
+   [
+    "Plaza Premium Lounge",
+    "North",
+    "https://www.gatwickairport.com/premium-services/lounge-airport.html"
+   ],
+   [
+    "Club Aspire",
+    "South",
+    "https://www.gatwickairport.com/premium-services/lounge-airport.html"
+   ]
+  ]
+ },
+ "MAN": {
+  "full": false,
+  "lounges": [
+   [
+    "Escape Lounge",
+    "2",
+    "https://www.manchesterairport.co.uk/at-the-airport/airport-lounges/escape-lounges/"
+   ],
+   [
+    "The Executive by Escape Lounges",
+    "2",
+    "https://www.escapelounges.com/uk/"
+   ],
+   [
+    "Escape Lounge",
+    "3",
+    "https://www.manchesterairport.co.uk/at-the-airport/airport-lounges/escape-lounges/"
+   ]
+  ]
+ },
+ "EDI": {
+  "full": false,
+  "lounges": [
+   [
+    "Escape Lounge",
+    "",
+    "https://www.escapelounges.com/uk/"
+   ]
+  ]
+ },
+ "BHX": {
+  "full": false,
+  "lounges": [
+   [
+    "No1 Lounge",
+    "",
+    "https://no1lounges.com/locations/birmingham/"
+   ],
+   [
+    "Clubrooms",
+    "",
+    "https://no1lounges.com/locations/birmingham/"
+   ]
+  ]
+ },
+ "STN": {
+  "full": false,
+  "lounges": [
+   [
+    "Essence by Escape Lounges",
+    "",
+    "https://www.stanstedairport.com/at-the-airport/airport-lounges/"
+   ]
+  ]
+ },
+ "LTN": {
+  "full": true,
+  "lounges": [
+   [
+    "My Lounge",
+    "",
+    "https://www.london-luton.co.uk/executive-lounges"
+   ],
+   [
+    "No1 Lounge",
+    "",
+    "https://www.london-luton.co.uk/executive-lounges"
+   ]
+  ]
+ },
+ "BRS": {
+  "full": false,
+  "lounges": [
+   [
+    "Escape Lounge",
+    "",
+    "https://www.escapelounges.com/uk/"
+   ],
+   [
+    "Essence by Escape Lounges",
+    "",
+    "https://www.escapelounges.com/uk/"
+   ]
+  ]
+ },
+ "DUB": {
+  "full": true,
+  "lounges": [
+   [
+    "The Phoenix Lounge",
+    "1",
+    "https://www.dublinairport.com/enhance-your-journey/lounges"
+   ],
+   [
+    "The Martello Lounge",
+    "",
+    "https://www.dublinairport.com/enhance-your-journey/lounges"
+   ],
+   [
+    "The Liffey Lounge",
+    "",
+    "https://www.dublinairport.com/enhance-your-journey/lounges"
+   ],
+   [
+    "51st & Green Lounge",
+    "2",
+    "https://www.dublinairport.com/enhance-your-journey/lounges"
+   ]
+  ]
+ },
+ "JFK": {
+  "full": false,
+  "lounges": [
+   [
+    "Air India Maharaja Lounge",
+    "4",
+    "https://www.jfkairport.com/explore-jfk/terminals/terminal-4"
+   ],
+   [
+    "Capital One Lounge",
+    "4",
+    "https://www.jfkairport.com/explore-jfk/terminals/terminal-4"
+   ],
+   [
+    "Centurion Lounge",
+    "4",
+    "https://www.jfkairport.com/explore-jfk/terminals/terminal-4"
+   ],
+   [
+    "Chase Sapphire Lounge",
+    "4",
+    "https://www.jfkairport.com/explore-jfk/terminals/terminal-4"
+   ],
+   [
+    "Delta One Lounge",
+    "4",
+    "https://www.jfkairport.com/explore-jfk/terminals/terminal-4"
+   ],
+   [
+    "Delta Sky Club",
+    "4",
+    "https://www.jfkairport.com/explore-jfk/terminals/terminal-4"
+   ],
+   [
+    "HelloSky Lounge",
+    "4",
+    "https://www.jfkairport.com/explore-jfk/terminals/terminal-4"
+   ],
+   [
+    "Virgin Atlantic Clubhouse",
+    "4",
+    "https://www.jfkairport.com/explore-jfk/terminals/terminal-4"
+   ]
+  ]
+ },
+ "ORD": {
+  "full": true,
+  "lounges": [
+   [
+    "United Club",
+    "1",
+    "https://www.flychicago.com/ohare/ServicesAmenities/services/Pages/lounges.aspx"
+   ],
+   [
+    "United Polaris Lounge",
+    "1",
+    "https://www.flychicago.com/ohare/ServicesAmenities/services/Pages/lounges.aspx"
+   ],
+   [
+    "United Club",
+    "2",
+    "https://www.flychicago.com/ohare/ServicesAmenities/services/Pages/lounges.aspx"
+   ],
+   [
+    "American Admirals Club",
+    "3",
+    "https://www.flychicago.com/ohare/ServicesAmenities/services/Pages/lounges.aspx"
+   ],
+   [
+    "American Flagship Lounge",
+    "3",
+    "https://www.flychicago.com/ohare/ServicesAmenities/services/Pages/lounges.aspx"
+   ],
+   [
+    "Air France Business Lounge",
+    "5",
+    "https://www.flychicago.com/ohare/ServicesAmenities/services/Pages/lounges.aspx"
+   ],
+   [
+    "Delta Sky Club",
+    "5",
+    "https://www.flychicago.com/ohare/ServicesAmenities/services/Pages/lounges.aspx"
+   ],
+   [
+    "LOT Business Lounge",
+    "5",
+    "https://www.flychicago.com/ohare/ServicesAmenities/services/Pages/lounges.aspx"
+   ],
+   [
+    "Wingtips Lounge",
+    "5",
+    "https://www.flychicago.com/ohare/ServicesAmenities/services/Pages/lounges.aspx"
+   ]
+  ]
+ },
+ "VIE": {
+  "full": false,
+  "lounges": [
+   [
+    "VIENNA Lounge",
+    "1",
+    "https://www.viennaairport.com/en/lounges"
+   ],
+   [
+    "SKY Lounge",
+    "3",
+    "https://www.viennaairport.com/en/lounges"
+   ]
+  ]
+ }
+}

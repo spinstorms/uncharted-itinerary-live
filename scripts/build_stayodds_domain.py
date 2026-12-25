@@ -555,10 +555,14 @@ def main() -> None:
         if (DIST / "assets" / new_name).exists():
             shutil.copy2(DIST / "assets" / new_name, DIST / "assets" / old_name)
     (DIST / "data").mkdir(parents=True, exist_ok=True)
-    for jf in ("stayodds-index.json", "stayodds-directory.json", "stayodds-visited.json", "price-snapshots.json", "airline-logo-files.json"):
+    for jf in ("stayodds-index.json", "stayodds-directory.json", "stayodds-visited.json", "price-snapshots.json", "airline-logo-files.json", "country-photos.json"):
         src = ROOT / "data" / jf
         if src.exists():
             shutil.copy2(src, DIST / "data" / jf)
+
+    # what's inside the big airports (scripts/build_airport_places.py): the apps' "Lounges, coffee and shops"
+    if (ROOT / "data" / "airports").is_dir():
+        shutil.copytree(ROOT / "data" / "airports", DIST / "data" / "airports", dirs_exist_ok=True)
 
     # 3. Rewrite JS files inside .stayodds-dist/assets/ for stayodds.com
     rewrite_js_for_stayodds(DIST / "assets")
