@@ -173,6 +173,8 @@ def main() -> int:
     for f in sorted(Path(sys.argv[1]).glob("???.json")):
         rows, terms = build(f.stem, json.loads(f.read_text(encoding="utf-8")))
         rows = with_checked(f.stem, rows)
+        lounges = {r[0].lower() for r in rows if r[1] == "lounge"}
+        rows = [r for r in rows if r[1] == "lounge" or r[0].lower() not in lounges]  # a lounge drawn as a bar too
         named = [r for r in rows if r[1] in ("lounge", "coffee", "food", "bar", "shop")]
         if len(named) < 6:
             continue  # too thin to be useful: the app keeps the plain map there
