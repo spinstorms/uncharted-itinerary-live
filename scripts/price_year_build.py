@@ -1,0 +1,161 @@
+#!/usr/bin/env python3
+"""The app's "A year of prices" (stayodds.com/data/price-year.json), from two sources:
+
+  data/price-year-base.json   weekly prices from the one paid price-index run (25 Dec 2026), kept as the pattern
+  data/price-checks.json      prices the free Monday job has seen since, any date (normalize_regions_and_prices.py)
+
+  python3 scripts/price_year_build.py base RAW.json USD_TO_GBP   raw index run -> data/price-year-base.json
+  python3 scripts/price_year_build.py publish                    both -> data/price-year.json
+
+A newer check moves its week: the index is the hotel's average price and a check is its cheapest room, so each check is
+first put on the index's scale (the hotel's own usual gap between the two). A week nobody has a price for stays empty:
+nothing is guessed. After the index's year runs out, the same week a year earlier stands in until a check replaces it.
+"""
+from __future__ import annotations
+import json, math, statistics as st, sys
+from datetime import date, datetime, timedelta, timezone
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+DATA = ROOT / "data"
+WEEKS = 52
+FAR_OUT = 4.0  # a week this many times over or under the hotel's middle week is a wrong or last-suite price
+MIN_WEEKS = 26  # fewer weeks than this is not a year: the app shows no chart
+D36 = "0123456789abcdefghijklmnopqrstuvwxyz"
+LO, HI = 20.0, 50000.0  # two base-36 characters, evenly spaced on a log scale: within 0.4% of the real price
+
+
+def monday(d: date) -> date:
+    return d - timedelta(days=d.weekday())
+
+
+def enc(v: float | None) -> str:
+    if not v:
+        return "--"
+    n = round(math.log(min(HI, max(LO, v)) / LO) / math.log(HI / LO) * 1295)
+    return D36[n // 36] + D36[n % 36]
+
+
+def dec(s: str) -> float | None:
+    return None if s == "--" else LO * (HI / LO) ** ((D36.index(s[0]) * 36 + D36.index(s[1])) / 1295)
+
+
+def drop_spikes(w: dict[str, tuple[float, int]]) -> dict[str, float]:
+    """One odd week (often the last suite in a full hotel) far from the weeks around it is left out."""
+    out = {}
+    for k, (v, days) in w.items():
+        d = date.fromisoformat(k)
+        near = [w[n][0] for o in (-14, -7, 7, 14) if (n := (d + timedelta(days=o)).isoformat()) in w]
+        if days <= 5 and len(near) >= 2 and (v > 1.7 * max(near) or v < 0.5 * min(near)):
+            continue
+        out[k] = v
+    return out
+
+
+def build_base(raw: dict[str, dict[str, float]], fx: float) -> dict:
+    hotels = {}
+    for slug, days in raw.items():
+        by: dict[str, list[float]] = {}
+        for day, usd in days.items():
+            by.setdefault(monday(date.fromisoformat(day)).isoformat(), []).append(usd * fx)
+        w = drop_spikes({k: (st.median(v), len(v)) for k, v in by.items() if len(v) >= 2})
+        if not w:
+            continue
+        # how each weekday sits against its week (Friday and Saturday often cost more)
+        rel: list[list[float]] = [[] for _ in range(7)]
+        for day, usd in days.items():
+            d = date.fromisoformat(day)
+            k = monday(d).isoformat()
+            if k in w and len(by[k]) >= 5:
+                rel[d.weekday()].append(usd * fx / w[k])
+        wd = [round(st.median(r), 3) for r in rel] if all(len(r) >= 6 for r in rel) else None
+        hotels[slug] = {"w": {k: round(v) for k, v in sorted(w.items())}, **({"d": wd} if wd else {})}
+    return {"source": "LiteAPI price index, average nightly price", "madeAt": date.today().isoformat(), "usdToGbp": fx, "hotels": hotels}
+
+
+def merge(base: dict | None, checks: dict[str, list], start: date) -> list[float | None]:
+    """52 weekly prices from `start` (a Monday). checks: {monday: [price, checked on]}"""
+    b = (base or {}).get("w") or {}
+
+    def index(k: date) -> float | None:
+        return b.get(k.isoformat()) or b.get((k - timedelta(days=364)).isoformat())
+
+    gaps = [c[0] / i for k, c in checks.items() if (i := index(date.fromisoformat(k)))]
+    gap = min(2.0, max(0.5, st.median(gaps))) if len(gaps) >= 3 else None
+    out: list[float | None] = []
+    for n in range(WEEKS):
+        k = start + timedelta(days=7 * n)
+        i, c = index(k), checks.get(k.isoformat())
+        if c and i and gap:
+            # half way between the pattern and the new price, so one odd night can't redraw the chart
+            out.append(math.sqrt(i * c[0] / gap))
+        elif i:
+            out.append(i)
+        elif c and gap:
+            out.append(c[0] / gap)
+        else:
+            out.append(c[0] if c and not b else None)
+    return out
+
+
+def believable(w: list[float | None], known: float | None) -> list[float | None] | None:
+    """Odd prices out (25 Dec 2026: the index had a £8,362 night in Indianapolis). None when the hotel can't be trusted:
+    more than a few odd weeks, or a year nowhere near the price we already know for it."""
+    have = [v for v in w if v]
+    if len(have) < MIN_WEEKS:
+        return None
+    mid = st.median(have)
+    if known and not 0.4 <= mid / known <= 2.5:
+        return None
+    out = [v if v and mid / FAR_OUT <= v <= mid * FAR_OUT else None for v in w]
+    kept = sum(1 for v in out if v)
+    return out if kept >= MIN_WEEKS and len(have) - kept <= 4 else None
+
+
+def publish(today: date | None = None) -> dict:
+    today = today or date.today()
+    start = monday(today)
+
+    def load(n: str) -> dict:
+        try:
+            return json.loads((DATA / n).read_text(encoding="utf-8"))["hotels"]
+        except FileNotFoundError:
+            return {}
+
+    base, checks = load("price-year-base.json"), load("price-checks.json")
+    try:
+        known = json.loads((DATA / "price-snapshots.json").read_text(encoding="utf-8"))["prices"]
+    except FileNotFoundError:
+        known = {}
+    h = {}
+    for slug in sorted(set(base) | set(checks)):
+        w = believable(merge(base.get(slug), checks.get(slug) or {}, start), (known.get(slug) or {}).get("nightlyGbp"))
+        if not w:
+            continue
+        s = "".join(enc(v) for v in w)
+        d = (base.get(slug) or {}).get("d")
+        if d:
+            s += "".join(D36[min(35, max(0, round((f - 0.65) / 0.02)))] for f in d)
+        h[slug] = s
+    return {"v": 1, "from": start.isoformat(), "updatedAt": datetime.now(timezone.utc).isoformat()[:16] + "Z", "currency": "GBP", "h": h}
+
+
+def write_publish() -> None:
+    out = publish()
+    if len(out["h"]) < 500:
+        print(f"Only {len(out['h'])} hotels have a year of prices: data/price-year.json left as it is")
+        return
+    (DATA / "price-year.json").write_text(json.dumps(out, separators=(",", ":")) + "\n", encoding="utf-8")
+    print(f"A year of prices for {len(out['h'])} hotels -> data/price-year.json")
+
+
+if __name__ == "__main__":
+    if sys.argv[1] == "base":
+        b = build_base(json.loads(Path(sys.argv[2]).read_text(encoding="utf-8")), float(sys.argv[3]))
+        head = {k: v for k, v in b.items() if k != "hotels"}
+        # one hotel a line, so a later change shows as a small difference
+        body = ",\n".join(f"{json.dumps(k)}:{json.dumps(v, separators=(',', ':'))}" for k, v in sorted(b["hotels"].items()))
+        (DATA / "price-year-base.json").write_text(json.dumps(head)[:-1] + ',"hotels":{\n' + body + "\n}}\n", encoding="utf-8")
+        print(f"{len(b['hotels'])} hotels -> data/price-year-base.json")
+    else:
+        write_publish()

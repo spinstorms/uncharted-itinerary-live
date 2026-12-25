@@ -341,6 +341,22 @@ def fetch_liteapi_batch(hotel_ids: list[str], checkin: str, checkout: str, api_k
     return out
 
 
+def far_days(today: date) -> int:
+    """This Monday's far sample date: weeks 18 to 50 ahead, five weeks on each time, so 33 Mondays cover them all."""
+    return 7 * (18 + (today.toordinal() // 7) * 5 % 33) + 1
+
+
+def near_prices(seen: dict[str, list], last: dict[str, Any], today: date) -> list[int]:
+    """Prices for stays 2 weeks to 4 months ahead that were checked in the last 5 weeks."""
+    since = (today - timedelta(days=35)).isoformat()
+    lo, hi = (today + timedelta(days=14)).isoformat(), (today + timedelta(days=125)).isoformat()
+    out = [p for k, (p, at) in seen.items() if lo <= k <= hi and at >= since]
+    # the first weeks: last time's middle price still counts as one of the three
+    if len(out) < 3 and last.get("nightlyGbp") and last.get("checkedAt", "") >= since and last.get("checkedAt") != today.isoformat() and lo <= str(last.get("sampleCheckin")) <= hi:
+        out.append(last["nightlyGbp"])
+    return out
+
+
 def sync_price_snapshots(props: list[dict[str, Any]], nuitee_key: str) -> None:
     # Skip hotels blocked in data/live-rate-coverage.json (official-site-only brands etc.): no point pricing them.
     from live_rate_policy import blocked_ids
@@ -362,20 +378,44 @@ def sync_price_snapshots(props: list[dict[str, Any]], nuitee_key: str) -> None:
     batches = [unique_nids[i : i + 35] for i in range(0, len(unique_nids), 35)]
     print(f"Fetching indicative GBP nightly snapshots for {len(unique_nids)} LiteAPI hotels ({len(batches)} batches, {ci} -> {co})...")
 
-    # Three sample dates (about 1, 2 and 4 months out); the indicative price is the middle one, so a single odd
-    # cheap (or sold-out-premium) date can't set a hotel's "from" price.
+    # Three sample dates a week, the same number of lookups as always (Oliver, 25 Dec 2026: the free way to keep "A year of
+    # prices" fresh). Two are near (about 1 and 2 months out) and set the "From" price; the third walks round the rest of
+    # the year, a different week every Monday. Every price seen is kept in data/price-checks.json.
     import statistics as _st
-    samples: dict[str, list[int]] = {}
-    for days in (30, 60, 120):
-        w_ci = (date.today() + timedelta(days=days)).isoformat()
-        w_co = (date.today() + timedelta(days=days + 2)).isoformat()
+    today = date.today()
+    checks_path = ROOT / "data" / "price-checks.json"
+    try:
+        checks: dict[str, dict[str, list]] = json.loads(checks_path.read_text(encoding="utf-8"))["hotels"]
+    except FileNotFoundError:
+        checks = {}
+
+    def keep(nid: str, checkin: str, price: int) -> None:
+        d = date.fromisoformat(checkin)
+        for slug in id_by_nuitee.get(nid, []):
+            checks.setdefault(slug, {})[(d - timedelta(days=d.weekday())).isoformat()] = [price, today.isoformat()]
+
+    far = far_days(today)
+    far_rates: dict[str, int] = {}
+    for days in (30, 60, far):
+        w_ci = (today + timedelta(days=days)).isoformat()
+        w_co = (today + timedelta(days=days + 2)).isoformat()
         with concurrent.futures.ThreadPoolExecutor(max_workers=2) as ex:
             futs = [ex.submit(fetch_liteapi_batch, b, w_ci, w_co, nuitee_key) for b in batches]
             for f in concurrent.futures.as_completed(futs):
                 for k, v in f.result().items():
-                    samples.setdefault(k, []).append(v)
-    # middle of the dates that had a room; a hotel with a room on only one date still gets that date's price
-    nid_rates: dict[str, int] = {k: int(round(_st.median(v) / 5.0) * 5) for k, v in samples.items() if v}
+                    keep(k, w_ci, v)
+                    if days == far:
+                        far_rates[k] = v
+    try:
+        last = json.loads((ROOT / "data" / "price-snapshots.json").read_text(encoding="utf-8")).get("prices") or {}
+    except Exception:
+        last = {}
+    # the "From" price: the middle of the prices seen in the last 5 weeks for stays 2 weeks to 4 months ahead
+    nid_rates: dict[str, int] = {}
+    for nid, slugs in id_by_nuitee.items():
+        near = near_prices(checks.get(slugs[0]) or {}, last.get(slugs[0]) or {}, today)
+        if near:
+            nid_rates[nid] = int(round(_st.median(near) / 5.0) * 5)
 
     # Retry misses once with a 75-day window (catches seasonal closures / sold-out weekends)
     misses = [nid for nid in unique_nids if nid not in nid_rates]
@@ -388,12 +428,19 @@ def sync_price_snapshots(props: list[dict[str, Any]], nuitee_key: str) -> None:
             futs = [ex.submit(fetch_liteapi_batch, b, ci2, co2, nuitee_key) for b in retry_batches]
             for f in concurrent.futures.as_completed(futs):
                 for k, v in f.result().items():
+                    keep(k, ci2, v)
                     nid_rates.setdefault(k, v)
 
     # Summer-only hotels (Greek islands, the Med, Alpine summer lodges) have no rooms in winter: try next
     # summer's dates for anything still unpriced, so they get a price before they reopen
     misses = [nid for nid in unique_nids if nid not in nid_rates]
     summer_from: dict[str, str] = {}
+    far_ci = (today + timedelta(days=far)).isoformat()
+    for nid in misses:
+        if nid in far_rates:  # this week's far date already has a price: no need to ask again
+            nid_rates[nid] = far_rates[nid]
+            summer_from[nid] = far_ci
+    misses = [nid for nid in misses if nid not in nid_rates]
     if misses:
         yr = date.today().year + (1 if date.today().month >= 8 else 0)
         for ci_s in (f"{yr}-06-20", f"{yr}-07-25", f"{yr}-09-10"):
@@ -407,6 +454,7 @@ def sync_price_snapshots(props: list[dict[str, Any]], nuitee_key: str) -> None:
                 futs = [ex.submit(fetch_liteapi_batch, b, ci_s, co_s, nuitee_key) for b in sb]
                 for f in concurrent.futures.as_completed(futs):
                     for k, v in f.result().items():
+                        keep(k, ci_s, v)
                         if k not in nid_rates:
                             nid_rates[k] = v
                             summer_from[k] = ci_s
@@ -419,7 +467,7 @@ def sync_price_snapshots(props: list[dict[str, Any]], nuitee_key: str) -> None:
                 "nightlyGbp": rate_gbp,
                 "label": f"From £{rate_gbp:,}/nt",
                 "currency": "GBP",
-                "source": ("LiteAPI indicative price, summer dates (closed or full on the winter dates)" if nid in summer_from
+                "source": ("LiteAPI indicative price, later dates (closed or full in the next few months)" if nid in summer_from
                            else "LiteAPI indicative price (middle of the sample dates with a room)"),
                 "sampleCheckin": summer_from.get(nid, ci),
                 "checkedAt": now_iso[:10],
@@ -456,6 +504,16 @@ def sync_price_snapshots(props: list[dict[str, Any]], nuitee_key: str) -> None:
         + "\n",
         encoding="utf-8",
     )
+    old = (today - timedelta(days=400)).isoformat()
+    lines = []
+    for slug in sorted(checks):
+        w = {k: v for k, v in sorted(checks[slug].items()) if k >= old}
+        if w and slug in linked:
+            lines.append(f"{json.dumps(slug)}:{json.dumps(w, separators=(',', ':'))}")
+    checks_path.write_text('{"hotels":{\n' + ",\n".join(lines) + "\n}}\n", encoding="utf-8")
+    from price_year_build import write_publish
+
+    write_publish()
     print(f"Saved {len(snapshots)}/{len(unique_nids)} indicative nightly price snapshots -> {out_path}")
 
 

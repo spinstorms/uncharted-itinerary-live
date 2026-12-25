@@ -12,6 +12,7 @@ on:
       - "data/country-photos.json"
       - "data/app-flags.json"
       - "data/price-snapshots.json"
+      - "data/price-year.json"
       - "data/i18n-cache/**"
       - "data/i18n-manual/**"
       - "data/hotel-gallery.json"
