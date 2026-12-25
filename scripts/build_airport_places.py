@@ -137,6 +137,8 @@ def build(code, els):
         if not name:
             continue
         name = name.replace("Prenium", "Premium")
+        if len(name) > 40 and "," in name:
+            name = name.split(",")[0].strip()  # three banks sharing one machine
         key = name.lower()
         if any(key == o and term == ot and metres(pt, op) < 45 for o, ot, op in seen):
             continue  # drawn twice on the map
