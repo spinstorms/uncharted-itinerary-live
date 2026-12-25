@@ -4,5 +4,8 @@
   "ios": [],
   "android": [],
   "freeFlights": 2
+ },
+ "icons": {
+  "preview": ["1.7.0"]
  }
 }
