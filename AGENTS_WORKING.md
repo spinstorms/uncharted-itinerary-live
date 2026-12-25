@@ -14,7 +14,6 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 6. Lines older than 12 hours with no commit from that session can be treated as finished.
 
 ## Now
-- 2026-12-25 00:45 · Claude Code (Mac) "website parity": Compare map and other app features on the website. Files: assets/compare.js, new assets/stayodds-compare-map.js/.css, stayodds-src/compare/index.html, stayodds-src/hotels/index.html, assets/stayodds-trips.js, stayodds-src/guide + app.
 
 
 
@@ -41,6 +40,7 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 
 ## Done
+- 2026-12-25 01:25 · Claude Code (Mac) "website parity": done. Compare map and cards, Around the hotel, Higher or Lower, Did you mean, prices for your dates on the /hotels/ map.
 Compare in the share card layout shipped OTA (Mac Claude, 24 Dec)
 - 2026-12-25 00:25 · Claude Code (Mac) "guide and walkthrough": DONE. Guide has #compare and #landingtime, entries up to 1.6.6 / 1.6.9, new Compare pictures (assets/app-page/compare-166); /app/ Wear OS text says 1.6.9. App welcome and Guide menu updated over the air. Claim released.
 - 24 Dec 15:20 · Claude Code (Mac): Android 1.6.9 (phone 91, Wear 900106090) sent to Google for review, replacing 1.6.7, with new watch pictures and a new Play feature graphic. Files free. Details in stayscore-app CLAUDE_HANDOVER.md.

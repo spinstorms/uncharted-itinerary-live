@@ -74,7 +74,10 @@ import {
   isFirstHandVerified,
   isScoreUnverified,
   isVisitedProperty,
+  fetchLiveHotelRates,
 } from "./stayodds-engine.js?v=14";
+import { didYouMeanHtml } from "./stayodds-suggest.js?v=1";
+import { word } from "./stayodds-compare-map.js?v=1";
 import { TRAVEL_STYLES, matchesTravelStyle } from "./stayodds-categories.js?v=3";
 import { awardLinkAttrs, awardListHref, awardShortLabel, awardTag } from "./stayodds-awards.js?v=1";
 import { svgIcon, ytOverlay, ytWatchBtn, ytStaticOverlay } from "./stayodds-icons.js?v=2";
@@ -383,6 +386,8 @@ function initMap() {
   state.map = map;
   state.canvasRenderer = L.canvas({ padding: 0.5 });
   state.markersLayer = L.layerGroup().addTo(map);
+  initDatePrices();
+  map.on("zoomend", () => setTimeout(spreadPrices, 60));
 }
 
 const AWARD_FILTERS = [
@@ -774,7 +779,8 @@ function populateBrands() {
 
 function buildPopupHtml(h) {
   const o = getOdds(h);
-  const priceInfo = getPriceDisplay(h);
+  const live = datePrices.got[h.id];
+  const priceInfo = live ? { label: `£${Number(live.perNight).toLocaleString("en-GB")}/nt` } : getPriceDisplay(h);
   const awardsBadges = (h.officialAwards || [])
     .slice(0, 1)
     .map((a) => `<span style="font-size:10.5px;display:inline-flex">${awardTag(a, "tag tag-teal", `${svgIcon("trophy", 12)} ${escapeHtml(awardShortLabel(a))}`, escapeHtml)}</span>`)
@@ -822,6 +828,80 @@ function buildPopupHtml(h) {
   `;
 }
 
+/** Price labels never cover each other: the best score keeps its label, the rest are dots until there is room (zoom in). */
+function spreadPrices() {
+  const pins = [...document.querySelectorAll(".so-price-pin")];
+  pins.forEach((p) => p.classList.remove("is-dot"));
+  const kept = [];
+  pins.map((p) => ({ p, r: p.getBoundingClientRect(), n: Number(p.dataset.rank) })).sort((a, b) => b.n - a.n).forEach(({ p, r }) => {
+    if (kept.some((k) => r.left < k.right + 3 && r.right > k.left - 3 && r.top < k.bottom + 3 && r.bottom > k.top - 3)) p.classList.add("is-dot");
+    else kept.push(r);
+  });
+}
+
+/** Prices for your dates on the map, as in the app: looked up only when someone asks, at most 20 hotels a tap. */
+const datePrices = { got: {}, asked: new Set(), key: "", busy: false };
+const PRICE_LIMIT = 20;
+function initDatePrices() {
+  const shell = qs(".map-shell");
+  if (!shell || !state.map) return;
+  const day = (n) => { const d = new Date(); d.setDate(d.getDate() + n); return d.toLocaleDateString("en-CA"); };
+  const box = document.createElement("form");
+  box.className = "so-dates";
+  shell.before(box);
+  let said = "Move the map to the hotels you want, pick your nights, then tap Show prices.";
+  const paintWords = () => {
+    box.querySelector("[data-w=title]").textContent = word("Prices for your dates");
+    box.querySelector("[data-w=go]").textContent = word("Show prices");
+    box.querySelector("[data-w=say]").textContent = Array.isArray(said) ? word(...said) : word(said);
+  };
+  box.innerHTML = `<strong data-w="title"></strong><label>Check-in<input type="date" name="in" required min="${day(0)}" value="${day(45)}" /></label><label>Check-out<input type="date" name="out" required min="${day(1)}" value="${day(47)}" /></label><button type="submit" class="btn btn-primary" data-w="go"></button><p data-w="say" role="status"></p>`;
+  paintWords();
+  new MutationObserver(paintWords).observe(document.documentElement, { attributes: true, attributeFilter: ["lang"] });
+  const say = (x) => { said = x; paintWords(); };
+  box.elements.in.addEventListener("change", () => {
+    const i = box.elements.in.value, o = box.elements.out;
+    if (!i) return;
+    const next = new Date(`${i}T12:00:00`);
+    next.setDate(next.getDate() + 1);
+    o.min = next.toLocaleDateString("en-CA");
+    if (o.value <= i) { next.setDate(next.getDate() + 1); o.value = next.toLocaleDateString("en-CA"); }
+  });
+  box.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    if (datePrices.busy) return;
+    const key = `${box.elements.in.value}|${box.elements.out.value}`;
+    if (key !== datePrices.key) Object.assign(datePrices, { key, got: {}, asked: new Set() });
+    const view = state.map.getBounds(), mid = state.map.getCenter();
+    const inView = getFilteredHotels().filter((h) => h.nuiteeHotelId && !datePrices.asked.has(h.id) && typeof h.lat === "number" && view.contains([h.lat, h.lng]));
+    const want = inView.sort((a, b) => mid.distanceTo([a.lat, a.lng]) - mid.distanceTo([b.lat, b.lng])).slice(0, PRICE_LIMIT);
+    if (!want.length) return say(Object.keys(datePrices.got).length ? ["Prices shown for {n} hotels. Move the map and tap again for more.", { n: Object.keys(datePrices.got).length }] : "No live prices for the hotels in view. Move the map or try other nights.");
+    datePrices.busy = true;
+    const go = box.querySelector("button");
+    go.disabled = true;
+    box.classList.add("is-busy");
+    const sets = [];
+    for (let i = 0; i < want.length; i += 5) sets.push(want.slice(i, i + 5));
+    const answers = await Promise.all(sets.map((s) => fetchLiveHotelRates(s.map((h) => h.nuiteeHotelId), box.elements.in.value, box.elements.out.value, 2)));
+    let down = 0, found = 0;
+    answers.forEach((r, i) => {
+      if (r.status !== "ok") { down++; return; }
+      for (const h of sets[i]) {
+        datePrices.asked.add(h.id);
+        const p = r.rates?.[h.nuiteeHotelId];
+        if (p?.perNight) { datePrices.got[h.id] = p; found++; }
+      }
+    });
+    datePrices.busy = false;
+    go.disabled = false;
+    box.classList.remove("is-busy");
+    renderMapMarkers(getFilteredHotels(), false);
+    spreadPrices();
+    const n = Object.keys(datePrices.got).length;
+    say(down === answers.length ? "Live prices are busy just now. Please try again later." : !found ? "No live prices for the hotels in view. Move the map or try other nights." : ["Prices shown for {n} hotels. Move the map and tap again for more.", { n }]);
+  });
+}
+
 function renderMapMarkers(hotels, fitBounds = true) {
   if (!state.map || !state.markersLayer) return;
   state.markersLayer.clearLayers();
@@ -839,7 +919,11 @@ function renderMapMarkers(hotels, fitBounds = true) {
     const isMichelin = hasMichelinKey(h);
 
     let marker;
-    if (isVisited) {
+    const live = datePrices.got[h.id];
+    if (live) {
+      const icon = L.divIcon({ className: "hotel-score-pin-wrap", html: `<span class="so-price-pin" data-rank="${o.greatStayOdds || 0}">£${Number(live.perNight).toLocaleString("en-GB")}${o.greatStayOdds != null ? `<b>${o.greatStayOdds}%</b>` : ""}</span>`, iconSize: [0, 0], popupAnchor: [0, -34] });
+      marker = L.marker([h.lat, h.lng], { icon, zIndexOffset: 900, title: h.name });
+    } else if (isVisited) {
       const pinClass = o.firstHand ? "" : "is-short";
       const pinText = o.personalScoreLabel
         ? o.personalScoreLabel.replace(/ /g, "")
@@ -901,6 +985,15 @@ function renderScorecards(hotels) {
     grid.style.display = "";
     tableWrap.style.display = "none";
     grid.innerHTML = `<div class="empty-state">No hotels matched those filters. Try switching back to "All Luxury Hotels".</div>`;
+    const typed = state.search || qs("#mapSmartTripInput")?.value || "";
+    grid.insertAdjacentHTML("beforeend", didYouMeanHtml(typed, state.hotels));
+    grid.querySelectorAll("[data-mean]").forEach((b) => b.addEventListener("click", () => {
+      const own = qs("#hotelSearch");
+      if (state.search && own) {
+        own.value = b.dataset.mean;
+        own.dispatchEvent(new Event("input", { bubbles: true }));
+      } else applyMapPrompt(b.dataset.mean);
+    }));
     return;
   }
 

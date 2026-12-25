@@ -5852,5 +5852,31 @@
   "fa": "دو هتل عالی در یک مکان. کدام به همه‌چیز نزدیک‌تر است؟",
   "zh-Hans": "同一地点的两家好酒店，哪家去哪都更近？",
   "ko": "같은 곳에 있는 두 멋진 호텔. 어디가 모든 곳에 더 가까울까요?"
+ },
+ "Higher or Lower game": {
+  "es": "Más alto o más bajo",
+  "pt-BR": "Mais alto ou mais baixo",
+  "fr": "Plus haut ou plus bas",
+  "de": "Höher oder niedriger",
+  "it": "Più alto o più basso",
+  "ar": "أعلى أم أقل",
+  "ja": "ハイ＆ロー",
+  "id": "Lebih Tinggi atau Rendah",
+  "fa": "بالاتر یا پایین‌تر",
+  "zh-Hans": "比高低",
+  "ko": "하이 앤 로우"
+ },
+ "Compare works on the website too, with the map. Open it": {
+  "es": "Comparar también funciona en la web, con el mapa. Ábrelo",
+  "pt-BR": "Comparar também funciona no site, com o mapa. Abrir",
+  "fr": "Comparer fonctionne aussi sur le site, avec la carte. Ouvrir",
+  "de": "Der Vergleich geht auch auf der Website, mit Karte. Öffnen",
+  "it": "Confronta funziona anche sul sito, con la mappa. Apri",
+  "ar": "المقارنة تعمل على الموقع أيضًا مع الخريطة. افتحها",
+  "ja": "比較は地図付きでウェブサイトでも使えます。開く",
+  "id": "Bandingkan juga tersedia di situs web, lengkap dengan peta. Buka",
+  "fa": "مقایسه با نقشه در وب‌سایت هم کار می‌کند. باز کنید",
+  "zh-Hans": "网站上也可以对比酒店，并带地图。打开",
+  "ko": "비교는 웹사이트에서도 지도와 함께 쓸 수 있어요. 열기"
  }
 }

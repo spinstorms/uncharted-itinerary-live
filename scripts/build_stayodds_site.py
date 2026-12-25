@@ -2622,6 +2622,7 @@ def render_seo_page(
       <section class="so2-section" id="before-book"><h2 class="so2-h2">Before you book</h2>{trip_context_html}{so_more_facts}</section>
       {so_critics_html}
 
+      {f"""<section class="so2-section so-around" id="soAround" data-id="{esc(h['id'])}" data-name="{esc(h['name'])}" data-country="{esc(h.get('country') or '')}" data-lat="{h['lat']}" data-lng="{h['lng']}" hidden></section>""" if h.get('lat') and h.get('lng') else ''}
       <section class="so2-tabs" data-so2-tabs id="more-reviews">
         <div class="so2-tablist" role="tablist">
           <button type="button" role="tab" aria-selected="true" data-tab="comments">Guest comments</button>

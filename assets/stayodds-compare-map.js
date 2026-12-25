@@ -6,7 +6,7 @@ import { WORDS, distanceKm, flightBetween, fmtNearKm, fmtRoadKm, greatCircle, ho
 const COLORS = ["#E8501A", "#0B7A7A", "#6D4BC3"];
 const P = (d) => `<svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
 const PLANE = '<svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor" aria-hidden="true"><path d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5z"/></svg>';
-const KIND = {
+export const KIND = {
   flight: { bg: "#1F5FA8", label: "Flight from home", icon: P('<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/>') },
   airport: { bg: "#1F5FA8", label: "Airport", icon: PLANE },
   centre: { bg: "#3A3530", label: "Town centre", icon: P('<path d="M4 21V6l8-3v18M12 9h8v12M2 21h20M8 8v.01M8 12v.01M8 16v.01M16 13v.01M16 17v.01"/>') },
@@ -14,12 +14,12 @@ const KIND = {
   beach: { bg: "#0E86A8", label: "Nearest beach", icon: P('<path d="M12 3v18M3.5 12a8.5 8.5 0 0 1 17 0zM6 21h12"/>') },
   sight: { bg: "#7A5A12", label: "Worth seeing", icon: P('<path d="M4 8h3.5L9 5.5h6L16.5 8H20v11H4z"/><circle cx="12" cy="13" r="3.4"/>') },
 };
-const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+export const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
 const t = (s, v = {}) => {
   const w = WORDS[s]?.[document.documentElement.lang] || s;
   return w.replace(/\{(\w+)\}/g, (m, k) => (v[k] != null ? v[k] : m));
 };
-const dist = (km) => (km < 1 ? fmtNearKm(km) : fmtRoadKm(km));
+export const dist = (km) => (km < 1 ? fmtNearKm(km) : fmtRoadKm(km));
 const flightTime = (m) => (m % 60 ? t("about {h}h {m}m", { h: Math.floor(m / 60), m: m % 60 }) : t("about {h}h", { h: m / 60 }));
 /** "Vana Belle, a Luxury Collection Resort, Koh Samui" reads "Vana Belle" */
 export const shortHotel = (n) => String(n || "").split(/,|\s[-–—|]\s/)[0].trim();

@@ -160,12 +160,14 @@ def rewrite_html_for_stayodds(html: str, page_kind: str) -> str:
         html = html.replace("</body>", '  <script src="/assets/stayodds-rank-list.js?v=1" defer></script>\n</body>', 1)
     if "so2-photos" in html and "stayodds-photo-viewer.js" not in html and "</body>" in html:
         html = html.replace("</body>", '  <script src="/assets/stayodds-photo-viewer.js?v=3" defer></script>\n</body>', 1)
+    if 'id="soAround"' in html and "stayodds-around.js" not in html and "</body>" in html:
+        html = html.replace("</body>", '  <script type="module" src="/assets/stayodds-around.js?v=1"></script>\n</body>', 1)
     if "stayodds-bands.js" not in html and "</body>" in html:
         html = html.replace("</body>", '  <script src="/assets/stayodds-bands.js?v=1" defer></script>\n</body>', 1)
     if "stayodds-trip-nav.js" not in html and "</body>" in html:
         html = html.replace("</body>", '  <script src="/assets/stayodds-trip-nav.js?v=4" defer></script>\n</body>', 1)
     if "stayodds-light.css" not in html and "</head>" in html:
-        html = html.replace("</head>", '  <link rel="stylesheet" href="/assets/stayodds-light.css?v=32" />\n</head>', 1)
+        html = html.replace("</head>", '  <link rel="stylesheet" href="/assets/stayodds-light.css?v=33" />\n</head>', 1)
     if "stayodds-i18n.js" not in html and "</head>" in html:
         html = html.replace("</head>", '  <script src="/assets/stayodds-i18n.js?v=9" defer></script>\n</head>', 1)
     # 2. Root-absolute assets, favicons, data preloads & banner CSS vars
@@ -387,7 +389,7 @@ def write_404_page(out_dir: Path) -> None:
   <link rel="icon" type="image/svg+xml" href="/assets/stayodds-favicon.svg?v=4" />
   <link rel="stylesheet" href="/assets/styles.min.css?v=48" />
 {STAYODDS_GA4_SNIPPET}
-  <link rel="stylesheet" href="/assets/stayodds-light.css?v=32" />
+  <link rel="stylesheet" href="/assets/stayodds-light.css?v=33" />
   <script src="/assets/stayodds-i18n.js?v=9" defer></script>
 </head>
 <body style="background:#f8f6f1;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px;">
@@ -687,6 +689,9 @@ def main() -> None:
         json.dumps(share_facts(hotels, compute_stayodds_py, get_best_months_py, ROOT), separators=(",", ":"), ensure_ascii=False),
         encoding="utf-8",
     )
+    from build_higher_lower import write_higher_lower
+
+    list_paths += write_higher_lower(DIST, hotels, load_template("hotels/index.html"), json.loads((DIST / "data" / "share-facts.json").read_text(encoding="utf-8")))
     from build_holidays import write_holidays
 
     list_paths += write_holidays(DIST, hotels, load_template("hotels/index.html"))

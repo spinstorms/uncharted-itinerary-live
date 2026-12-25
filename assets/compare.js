@@ -85,6 +85,7 @@ import {
 import { TRAVEL_STYLES, matchesTravelStyle } from "./stayodds-categories.js?v=3";
 import { awardLinkAttrs, awardListHref, awardShortLabel, awardTag } from "./stayodds-awards.js?v=1";
 import { compareFactPills, compareFacts, compareVerdict, extractTopKeyFacts, loadShareFacts } from "./stayodds-share-card.js?v=14";
+import { didYouMeanHtml } from "./stayodds-suggest.js?v=1";
 import { mountCompareMap, neighboursHtml, word } from "./stayodds-compare-map.js?v=1";
 import { renderCompareInsights } from "./stayodds-compare-insights.js?v=3";
 import { svgIcon, ytOverlay, ytWatchBtn, ytStaticOverlay } from "./stayodds-icons.js?v=2";
@@ -531,6 +532,14 @@ function populateSingleSelector(side) {
     if (metaEl) metaEl.textContent = `0 of ${state.hotels.length} hotels matched`;
     if (emptyEl) {
       emptyEl.textContent = `No hotels matched "${trimmed}". Try a different hotel name, city, country, or brand — or click × to clear.`;
+      emptyEl.insertAdjacentHTML("beforeend", didYouMeanHtml(trimmed, state.hotels));
+      emptyEl.querySelectorAll("[data-mean]").forEach((b) => b.addEventListener("click", () => {
+        const inp = qs(`#compareSearch${side}`);
+        if (!inp) return;
+        inp.value = b.dataset.mean;
+        inp.dispatchEvent(new Event("input", { bubbles: true }));
+        inp.focus();
+      }));
       emptyEl.classList.add("is-visible");
     }
     return;
@@ -2394,7 +2403,7 @@ async function boot() {
         headEl.innerHTML = `
           <div>
             <h3>No exact matches for &ldquo;${escapeHtml(state.smartPrompt)}&rdquo;</h3>
-            <p>Try broadening your budget, month, or destination — or switch to Full Filters to fine-tune manually.</p>
+            <p>Try broadening your budget, month, or destination — or switch to Full Filters to fine-tune manually.</p>${didYouMeanHtml(state.smartPrompt, state.hotels)}
           </div>
           <button type="button" class="btn btn-outline" id="tfSwitchToAllBtn" style="font-size:13px;padding:7px 13px;">Open Full Directory &rarr;</button>
         `;
@@ -2416,6 +2425,7 @@ async function boot() {
         `;
       }
 
+      headEl.querySelectorAll("[data-mean]").forEach((b) => b.addEventListener("click", () => window.dispatchEvent(new CustomEvent("so-mean", { detail: b.dataset.mean }))));
       headEl.querySelector("#tfSwitchToAllBtn")?.addEventListener("click", () => {
         setWorkspaceMode("directory", true);
         requestAnimationFrame(() => {
@@ -2591,6 +2601,13 @@ async function boot() {
   ["#navTripFinderLink", "#mobileTripFinderLink", "#openTripFinderInlineBtn"].forEach((sel) =>
     qs(sel)?.addEventListener("click", goFinder)
   );
+
+  // a tap on a "Did you mean" suggestion
+  window.addEventListener("so-mean", (e) => {
+    const inp = qs("#smartTripInput");
+    if (inp) inp.value = e.detail;
+    applySmartTripPrompt(e.detail);
+  });
 
   function applySmartTripPrompt(rawText) {
     const inp = qs("#smartTripInput");

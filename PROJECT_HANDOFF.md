@@ -4,6 +4,11 @@
 
 A summary for the next agent. Read this first; only open the files it points to.
 
+> ## 25 Dec 2026 (Claude Code Mac "website parity"): app features now on stayodds.com
+> 1. Shared rules: `assets/stayodds-near-core.js` is BUILT from the app (stayscore-app `scripts/web-shared/build.mjs`); never edit it by hand. Words come from the app's i18n-dict through `words-list.json`.
+> 2. Compare (`/?mode=compare`): map, distances, neighbours, large cards (assets/stayodds-compare-map.js, compare.js). Hotel pages: Around the hotel (stayodds-around.js). `/higher-or-lower/` (scripts/build_higher_lower.py, data/higher-lower.json). Did you mean (stayodds-suggest.js). `/hotels/`: Prices for your dates, 20 hotels a tap, 4 calls, only on a tap; shares the live-hotel-rates daily allowance with the app.
+> 3. App only: live flight tracking (paid, limited lookups), widgets, Lock Screen, Wallet, watch, offline, Ask StayOdds.
+>
 > ## 20 Dec 2026 04:00 (Claude Code Mac): app 1.5.6 replaces 1.5.5 in Apple review Later 20 Dec: island and Lock Screen tiles line up under the pill, the plane is a badge at the end of the line, and the facts beside the big value sit on one line (N203). Android and Wear 1.5.6 are on Play internal; iOS 1.5.6 is building to replace 1.5.5 in review.
 > Held-open island sizing (home never bigger than arrival, no doubled Belt, one flight and route line); countdowns and flight times in the flight colour (green, amber, red) on every surface; the plane on a line on the Android Next flight widget; Wear "Lands 11:03 UK". Android/Wear 1.5.6 to Play internal only. App repo: CLAUDE_HANDOVER.md, TEST_PLAN_19DEC.md section 22.
 >
