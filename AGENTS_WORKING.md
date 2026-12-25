@@ -14,6 +14,7 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 6. Lines older than 12 hours with no commit from that session can be treated as finished.
 
 ## Now
+- 2026-12-25 · Claude Code (Mac) "payment check": putting flight-plus, flight-status and live-activity-push on Supabase (Oliver said yes). Files: supabase/functions/{_shared/plus.ts,flight-plus,flight-status,live-activity-push}. Paywall stays off.
 
 
 
