@@ -1,0 +1,37 @@
+name: A year of prices (PAID per request, run by hand only)
+
+# About $0.02 to $0.05 a request: trial = 1 request, all = about 78 (up to $4). Oliver said yes to one full run, 25 Dec 2026.
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        type: choice
+        options: [trial, all]
+        default: trial
+
+permissions:
+  contents: read
+
+concurrency:
+  group: price-year
+
+jobs:
+  prices:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python3 -u scripts/price_year.py --mode "${{ inputs.mode }}" --out price-year-raw.json
+        env:
+          NUITEE_API_KEY: ${{ secrets.NUITEE_API_KEY }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: price-year-raw
+          path: price-year-raw.json
+          retention-days: 90
