@@ -1014,8 +1014,8 @@ def main() -> None:
     n_bar = 0
     for page in DIST.rglob("*.html"):
         rel = page.relative_to(DIST).as_posix()
-        if rel.split("/")[0] in ("app", "link") or rel.split("/")[1:2] in (["app"], ["link"]):
-            continue  # the app page has the badges at the top already; /link is the app's sync hand-off
+        if rel.split("/")[0] in ("app", "link", "flight") or rel.split("/")[1:2] in (["app"], ["link"], ["flight"]):
+            continue  # the app page has the badges at the top already; /link is the app's sync hand-off; /flight has its own store buttons
         text = page.read_text(encoding="utf-8")
         if "so-appbar" in text or 'http-equiv="refresh"' in text:
             continue
