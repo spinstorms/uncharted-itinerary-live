@@ -202,6 +202,7 @@ SHOTS_141 = [  # iPhone Duo captures, 14 Dec 2026, in Apple's official iPhone Du
 ]
 
 CHANGES = [  # one list, newest first, with the version each arrived in
+    ("Update", "Flights: the view, the airport and your history", "which side to sit on for the sunset or Mount Fuji, shops and lounges by terminal, delay compensation under UK and EU rules, past flights from Flighty, and a web page to share a flight"),
     ("Update", "Prices for your dates", "live prices a night on the map's pins and cards and on search results, with a price filter"),
     ("1.4.6", "Plan it like Uncharted Itinerary, Why this score? and hotel votes in Messages", "routes built from the hotels we filmed, the figures behind every score, a group vote on hotels, the hotel's entrance under the scores and Higher or Lower"),
     ("1.4.6", "Made for iPhone Duo, Make a widget, your bags and postcards", "the map beside the list on the open Duo, widgets you describe in a sentence, AirTags in Find My for each bag with a reminder when you land, and Image Playground postcards"),
