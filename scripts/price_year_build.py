@@ -20,6 +20,8 @@ ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 WEEKS = 52
 FAR_OUT = 4.0  # a week this many times over or under the hotel's middle week is a wrong or last-suite price
+# looked at by eye and wrong from this week on (another room, or a closed season): left out until a new check replaces it
+WRONG_FROM = {"wedgewood": "2027-11-01", "the-bodrum-edition": "2027-10-25", "hacienda-pena-pobre": "2026-01-01"}
 MIN_WEEKS = 26  # fewer weeks than this is not a year: the app shows no chart
 D36 = "0123456789abcdefghijklmnopqrstuvwxyz"
 LO, HI = 20.0, 50000.0  # two base-36 characters, evenly spaced on a log scale: within 0.4% of the real price
@@ -119,14 +121,23 @@ def fill_partner(w: list[float | None], partner: dict[str, float], start: date) 
     return [a or (v * gap if v and gap else None) for a, v in zip(p, w)] if sum(1 for a in p if a) >= 4 else w
 
 
-def believable(w: list[float | None], known: float | None) -> list[float | None] | None:
+def agree(mid: float, sources: list[dict[str, float]]) -> bool:
+    """Two of our sources (index, live checks, WhataHotel!) put the hotel within twice the price of each other, and the year
+    is at that level. Each needs 8 weeks or more."""
+    m = [st.median(s.values()) for s in sources if len(s) >= 8]
+    return any(max(a, b) <= 2 * min(a, b) and all(0.4 <= mid / x <= 2.5 for x in (a, b)) for i, a in enumerate(m) for b in m[i + 1:])
+
+
+def believable(w: list[float | None], known: float | None, sources: list[dict[str, float]] = []) -> list[float | None] | None:
     """Odd prices out (25 Dec 2026: the index had a £8,362 night in Indianapolis). None when the hotel can't be trusted:
-    more than a few odd weeks, or a year nowhere near the price we already know for it."""
+    more than a few odd weeks, or a year nowhere near the price we already know for it. That known price is from a few
+    dates in one month, so a summer or ski hotel can be far from it: two sources that agree count for more (26 Dec 2026:
+    The Bodrum EDITION, St. Regis Aspen and about 40 others had no chart because of it)."""
     have = [v for v in w if v]
     if len(have) < MIN_WEEKS:
         return None
     mid = st.median(have)
-    if known and not 0.4 <= mid / known <= 2.5:
+    if known and not 0.4 <= mid / known <= 2.5 and not agree(mid, sources):
         return None
     out = [v if v and mid / FAR_OUT <= v <= mid * FAR_OUT else None for v in w]
     kept = sum(1 for v in out if v)
@@ -153,7 +164,11 @@ def publish(today: date | None = None) -> dict:
         # new prices never cost a hotel its chart (five lost theirs on 26 Dec 2026): when the mix looks odd, the partner's
         # weeks are left out, then the live ones too
         usual, own = (known.get(slug) or {}).get("nightlyGbp"), merge(base.get(slug), checks.get(slug) or {}, start)
-        w = believable(fill_partner(own, partner.get(slug) or {}, start), usual) or believable(own, usual) or believable(merge(base.get(slug), {}, start), usual)
+        src = [(base.get(slug) or {}).get("w") or {}, {k: c[0] for k, c in (checks.get(slug) or {}).items()}, partner.get(slug) or {}]
+        w = believable(fill_partner(own, partner.get(slug) or {}, start), usual, src) or believable(own, usual, src) or believable(merge(base.get(slug), {}, start), usual, src)
+        if w and slug in WRONG_FROM:
+            w = [v if (start + timedelta(days=7 * n)).isoformat() < WRONG_FROM[slug] else None for n, v in enumerate(w)]
+            w = w if sum(1 for v in w if v) >= MIN_WEEKS else None
         if not w:
             continue
         s = "".join(enc(v) for v in w)
