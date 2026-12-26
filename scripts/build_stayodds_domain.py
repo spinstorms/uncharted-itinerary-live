@@ -612,6 +612,11 @@ def main() -> None:
     if flight_src.is_file():
         (DIST / "flight").mkdir(parents=True, exist_ok=True)
         (DIST / "flight" / "index.html").write_text(flight_src.read_text(encoding="utf-8"), encoding="utf-8")
+    # Hotel vote link (stayodds.com/vote/#hotel,hotel, Oliver, 26 Dec 2026): works in any chat, nothing stored
+    vote_src = SRC_TEMPLATES / "vote" / "index.html"
+    if vote_src.is_file():
+        (DIST / "vote").mkdir(parents=True, exist_ok=True)
+        (DIST / "vote" / "index.html").write_text(vote_src.read_text(encoding="utf-8"), encoding="utf-8")
     # Track a flight (Oliver, 26 Dec 2026): a flight number typed in on the website leads to the same page
     track_src = SRC_TEMPLATES / "flight-tracker" / "index.html"
     if track_src.is_file():
@@ -1038,7 +1043,7 @@ def main() -> None:
     n_bar = 0
     for page in DIST.rglob("*.html"):
         rel = page.relative_to(DIST).as_posix()
-        if rel.split("/")[0] in ("app", "link", "flight", "flight-tracker") or rel.split("/")[1:2] in (["app"], ["link"], ["flight"], ["flight-tracker"]):
+        if rel.split("/")[0] in ("app", "link", "flight", "flight-tracker", "vote") or rel.split("/")[1:2] in (["app"], ["link"], ["flight"], ["flight-tracker"], ["vote"]):
             continue  # the app page has the badges at the top already; /link is the app's sync hand-off; /flight has its own store buttons
         text = page.read_text(encoding="utf-8")
         if "so-appbar" in text or 'http-equiv="refresh"' in text:
