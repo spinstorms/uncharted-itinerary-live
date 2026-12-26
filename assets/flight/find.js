@@ -30,6 +30,39 @@
   }
   function flightNo() { var m = $('f').value.trim().toUpperCase().match(/^([A-Z0-9]{2})[\s-]*0*(\d{1,4})[A-Z]?$/); return m && !/^\d{2}$/.test(m[1]) ? m[1] + m[2] : null; }
 
+  /* everything free about a number (our own server: route from adsbdb.com, the plane itself from adsb.lol). Shown as soon as
+     the number is typed, before any date (Oliver, 26 Dec 2026: "it brings the details first, the date can even come after") */
+  var SB = 'https://yfupehkygkkccybefuam.supabase.co/functions/v1/', nums = {};
+  function number(f) {
+    if (!nums[f] || Date.now() - nums[f].at > 4 * MIN) nums[f] = { at: Date.now(), p: get(SB + 'plane-position?mode=number&flight=' + f).then(function (j) { return j && j.status === 'found' ? j : null; }) };
+    return nums[f].p;
+  }
+  var TYPES = { A388: 'Airbus A380', A359: 'Airbus A350-900', A35K: 'Airbus A350-1000', A333: 'Airbus A330-300', A332: 'Airbus A330-200', A339: 'Airbus A330-900neo', A338: 'Airbus A330-800neo', A343: 'Airbus A340-300', A346: 'Airbus A340-600', A318: 'Airbus A318', A319: 'Airbus A319', A320: 'Airbus A320', A321: 'Airbus A321', A19N: 'Airbus A319neo', A20N: 'Airbus A320neo', A21N: 'Airbus A321neo', BCS1: 'Airbus A220-100', BCS3: 'Airbus A220-300',
+    B788: 'Boeing 787-8', B789: 'Boeing 787-9', B78X: 'Boeing 787-10', B77W: 'Boeing 777-300ER', B77L: 'Boeing 777-200LR', B772: 'Boeing 777-200', B773: 'Boeing 777-300', B744: 'Boeing 747-400', B748: 'Boeing 747-8', B752: 'Boeing 757-200', B753: 'Boeing 757-300', B763: 'Boeing 767-300', B764: 'Boeing 767-400', B737: 'Boeing 737-700', B738: 'Boeing 737-800', B739: 'Boeing 737-900', B38M: 'Boeing 737 MAX 8', B39M: 'Boeing 737 MAX 9', E170: 'Embraer E170', E75L: 'Embraer E175', E75S: 'Embraer E175', E190: 'Embraer E190', E195: 'Embraer E195', E290: 'Embraer E190-E2', E295: 'Embraer E195-E2', AT72: 'ATR 72', AT75: 'ATR 72', AT76: 'ATR 72', DH8D: 'Dash 8-400', CRJ9: 'CRJ900', CRJ7: 'CRJ700' };
+  function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e; }
+  var touched = false, ymd = function (ms, zone) { return new Intl.DateTimeFormat('en-CA', { timeZone: zone, year: 'numeric', month: '2-digit', day: '2-digit' }).format(ms); };
+  function dayName(n) { var d = new Date(); d.setDate(d.getDate() + n); return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); }
+  function marks() { document.querySelectorAll('.day').forEach(function (b, i) { var on = $('d').value === dayName(i); b.classList.toggle('on', on); b.setAttribute('aria-pressed', on); }); }
+  function card(f, j) {
+    var a = port.a, b = port.b, c = $('card'); c.textContent = ''; c.hidden = !(a && b); $('when').hidden = false;
+    if (c.hidden) return;
+    var pl = el('div', 'plate'), img = new Image(); img.alt = (j && j.airline) || ''; img.src = '/assets/flight/airlines/' + f.slice(0, 2) + '.png'; img.onerror = function () { pl.remove(); }; pl.appendChild(img); c.appendChild(pl);
+    c.appendChild(el('h2', '', a[5] + ' ' + T('to') + ' ' + b[5]));
+    c.appendChild(el('p', '', f.slice(0, 2) + ' ' + f.slice(2) + ', ' + $('a').value + ' ' + T('to') + ' ' + $('b').value));
+    var n = j && j.now, unit = /^en-US/.test(navigator.language || '') || LANG === 'en-GB' ? 'mile' : 'kilometer';
+    if (!n || !n.on) return;
+    var far = function (k) { return new Intl.NumberFormat(LANG, { style: 'unit', unit: unit, maximumFractionDigits: 0 }).format(unit === 'mile' ? k / 1.609344 : k); };
+    if (!n.ground) {
+      c.appendChild(el('div', 'up', T('In the air now')));
+      var bar = el('div', 'bar'), i = el('i'); i.style.width = Math.round(100 * n.done / Math.max(1, n.done + n.left)) + '%'; bar.appendChild(i); c.appendChild(bar);
+      c.appendChild(el('p', '', T('{n} flown').replace('{n}', far(n.done)) + ', ' + T('{n} to go').replace('{n}', far(n.left))));
+      if (n.gateAt) c.appendChild(el('p', '', T('Should land about {t}, local time').replace('{t}', new Intl.DateTimeFormat('en-GB', { timeZone: b[4], hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).format(Math.round(n.gateAt / 3e5) * 3e5))));
+      // the plane up there now may have left yesterday: the day it left is filled in, unless one was chosen
+      if (!touched) { $('d').value = ymd(n.at - (n.done / 850 + .25) * 36e5, a[4]); marks(); }
+    }
+    if (n.type && TYPES[n.type]) c.appendChild(el('p', '', T('Plane') + ': ' + TYPES[n.type]));
+  }
+
   function free(path) { return fetch('https://api.adsbdb.com/v0/' + path, { referrerPolicy: 'no-referrer' }).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }); }
   /* the airline's times on that date, from the same lookup and shared answers as the app. Each new flight uses one of the
      month's free lookups, so it is asked only on Track, and at most five new ones a day in one browser */
@@ -50,7 +83,7 @@
   function pick(legs) {
     return Promise.all(legs.map(function (l) { return Promise.all([airport(l.fromCode), airport(l.toCode)]); })).then(function (p) {
       return new Promise(function (done) {
-        $('legs').textContent = ''; say('Which part of the flight?');
+        $('legs').textContent = ''; say('Which part of the flight?'); $('card').hidden = true;
         legs.forEach(function (l, i) {
           if (!p[i][0] || !p[i][1]) return;
           var b = document.createElement('button'), n = document.createElement('b'), s = document.createElement('small');
@@ -70,7 +103,12 @@
     var f = flightNo();
     if (!f || f === asked) return Promise.resolve();
     asked = f; $('legs').textContent = ''; $('t').value = $('u').value = '';
-    routes[f] = routes[f] || free('callsign/' + f).then(function (j) {
+    $('card').hidden = true;
+    var all = null;
+    routes[f] = routes[f] || number(f).then(function (x) {
+      if (x && x.from && x.to) return { response: { flightroute: { origin: { iata_code: x.from.code }, destination: { iata_code: x.to.code } } } };
+      return free('callsign/' + f);
+    }).then(function (j) {
       if (j && j.response && j.response.flightroute) return j;
       // short numbers (QF1, EK4) are only known the airline's long way: QFA1, UAE4
       var main = MAIN[f.slice(0, 2)];
@@ -80,12 +118,13 @@
         return l.length ? free('callsign/' + l[0].icao + f.slice(2)) : null;
       });
     });
-    return routes[f].then(function (j) {
+    return Promise.all([routes[f], number(f)]).then(function (both) {
       if (asked !== f) return;
+      var j = both[0]; all = both[1]; $('when').hidden = false;
       var r = j && j.response && j.response.flightroute, o = r && r.origin && r.origin.iata_code, d = r && r.destination && r.destination.iata_code;
       if (!o || !d) { delete routes[f]; $('a').value = $('b').value = ''; port.a = port.b = null; $('ah').textContent = $('bh').textContent = ''; return; }
       $('a').value = o; $('b').value = d;
-      return Promise.all([check('a'), check('b')]);
+      return Promise.all([check('a'), check('b')]).then(function () { if (asked === f) card(f, all); });
     });
   }
 
@@ -170,12 +209,20 @@
     });
   });
   $('f').addEventListener('change', route);
+  // no need to press anything: half a second after the last letter the flight shows by itself
+  var wait = 0;
+  $('f').addEventListener('input', function () {
+    clearTimeout(wait); say('');
+    if (flightNo() !== asked) { $('card').hidden = true; asked = ''; $('a').value = $('b').value = ''; port.a = port.b = null; if (!touched) { $('d').value = dayName(0); marks(); } }
+    if (flightNo()) wait = setTimeout(route, 500);
+  });
+  document.querySelectorAll('.day').forEach(function (b, i) { b.onclick = function () { $('d').value = dayName(i); $('d').dispatchEvent(new Event('change')); }; });
   ['a', 'b'].forEach(function (i) { $(i).addEventListener('input', function () { check(i); }); });
   ['d', 't', 'u'].forEach(function (i) { $(i).addEventListener('input', preview); });
   // another day: its own times
-  $('d').addEventListener('change', function () { $('legs').textContent = ''; $('t').value = $('u').value = ''; });
-  var day = new Date(); $('d').value = day.getFullYear() + '-' + String(day.getMonth() + 1).padStart(2, '0') + '-' + String(day.getDate()).padStart(2, '0');
-  (CODES.indexOf(LANG) < 0 ? Promise.resolve() : get('/assets/flight/words.json?v=6').then(function (d) {
+  $('d').addEventListener('change', function () { touched = true; marks(); $('legs').textContent = ''; $('t').value = $('u').value = ''; });
+  $('d').value = dayName(0); marks();
+  (CODES.indexOf(LANG) < 0 ? Promise.resolve() : get('/assets/flight/words.json?v=7').then(function (d) {
     W = (d && d[LANG]) || {}; document.documentElement.lang = LANG; if (LANG === 'ar' || LANG === 'fa') document.documentElement.dir = 'rtl';
     document.title = T('Track a flight') + ' · StayOdds'; document.querySelectorAll('[data-t]').forEach(function (e) { e.textContent = T(e.textContent.trim()); });
   })).then(function () {

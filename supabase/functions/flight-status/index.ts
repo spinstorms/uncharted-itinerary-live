@@ -8,6 +8,9 @@
 //      With the paywall on (data/app-flags.json), callers without a paid pass stop at freeShare of the cap, so paying
 //      people always have some left (_shared/plus.ts). A bigger data plan = raise the two cap secrets
 //      (they count only once the paywall is on; until then 95 and 195 a month are the most, whatever they say).
+//   3b. FREE FIRST (Oliver, 26 Dec 2026): from the timetable departure on, the plane itself is looked for on adsb.lol. Once
+//      it is heard in the air there is no paid look for the take-off or half way; its position gives the landing time, and
+//      the one paid look left is the belt, near the real landing. Before take-off gates and delays still need the paid data.
 //   4. No key / cap reached / outside window → { status: "estimate" } and the app keeps its free estimate.
 //   5. ?mode=schedule&flight=TG917 (asked only when someone types a flight number into a trip): the usual
 //      departure/arrival times, cached for everyone for 60 days, so each flight number costs ~1 request.
@@ -17,6 +20,7 @@
 // Secrets (added by Oliver in Supabase → Edge Functions → Secrets): AVIATIONSTACK_KEY, AERODATABOX_RAPIDAPI_KEY (timetables, 17 Dec 2026)
 
 import { capFor } from "../_shared/plus.ts";
+import { gateAt, km, tookOffAt, onRoute, planesOf, routeOf } from "../_shared/air.ts";
 
 const CORS = {
   "Access-Control-Allow-Origin": "*",
@@ -370,6 +374,74 @@ async function route(from: string, to: string, date: string | null, pass: string
   return flights.length ? json({ status: "route", from, to, date, flights }) : json({ status: "estimate", reason: "not_found", seen });
 }
 
+// ---- the plane itself, free (see 3b) ----
+type Air = { to: string; at: number; asked: number; up: boolean; down: boolean; gateAt: number | null; /** about when it took off, when it was heard early enough to say */ off?: number | null; type: string | null; reg: string | null };
+const placeFiles = new Map<string, Promise<any>>();
+/** an airport's position and time zone, from the website's own list */
+async function place(code: string | null | undefined): Promise<{ lat: number; lng: number; zone: string } | null> {
+  if (!code || !/^[A-Z]{3}$/.test(code)) return null;
+  const k = code[0];
+  if (!placeFiles.has(k)) placeFiles.set(k, fetch(`https://stayodds.com/assets/flight/airports/${k}.json`, { signal: AbortSignal.timeout(4000) }).then((r) => (r.ok ? r.json() : Promise.reject(new Error(String(r.status))))));
+  try {
+    const x = (await placeFiles.get(k)!)[code];
+    return Array.isArray(x) ? { lat: x[0], lng: x[1], zone: x[4] } : null;
+  } catch { placeFiles.delete(k); return null; }
+}
+/** a moment as that airport's own clock, "2026-12-26T20:15" */
+function clockAt(ms: number, zone: string): string {
+  const p = Object.fromEntries(new Intl.DateTimeFormat("en-GB", { timeZone: zone, year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", hourCycle: "h23" }).formatToParts(ms).map((x) => [x.type, x.value]));
+  return `${p.year}-${p.month}-${p.day}T${p.hour}:${p.minute}`;
+}
+const localMin = (v: string | null | undefined) => (v && v.length >= 16 ? Date.parse(`${v.slice(0, 16)}Z`) / MIN : null);
+const lastAsked = new Map<string, number>();
+/** how far out the landing time can be: five minutes, or 3% of the time left (the wind further on is not known) */
+const give = (left: number) => Math.max(5 * MIN, left * 0.03);
+
+/** look for the plane when it is due another look: seldom far out, often near landing. Null: not heard, nothing changes */
+async function lookUp(flight: string, date: string, from: string | null, to: string | null, departUtc: number, arriveUtc: number, had: Air | null): Promise<Air | null> {
+  const now = Date.now();
+  if (now < departUtc - 5 * MIN || had?.down || now > (isFinite(arriveUtc) ? arriveUtc : departUtc + 16 * HOUR) + 6 * HOUR) return had;
+  const left = had?.gateAt ? had.gateAt - now : 0;
+  const key = `${flight}|${date}|${from}|${to}`, every = Math.min(20 * MIN, Math.max(4 * MIN, left / 8));
+  if (now - Math.max(had?.asked ?? 0, lastAsked.get(key) ?? 0) < every) return had;
+  if (lastAsked.size > 2000) lastAsked.clear();
+  lastAsked.set(key, now);
+  const [a, b] = await Promise.all([place(from), place(to)]);
+  if (!a || !b) return had;
+  try {
+    // it can't have flown further than its own departure allows: yesterday's late plane, or another leg, is not this flight
+    const p = (await planesOf(flight)).find((x) => onRoute(x, a, b) && km(a, x) <= Math.max(0, (x.at - departUtc) / HOUR + 0.35) * 1080 + 30);
+    if (!p) return had;
+    const near = km(p, b) < 10 && km(a, b) > 40;
+    if (p.ground) return had?.up || near ? { ...(had ?? { up: true, gateAt: null, type: null, reg: null }), to: to!, at: p.at, asked: now, down: near, gateAt: near ? Math.min(had?.gateAt ?? Infinity, now) : had?.gateAt ?? null, type: p.type ?? had?.type ?? null, reg: p.reg ?? had?.reg ?? null } : had;
+    let g = gateAt(p, b);
+    // small wobbles are not news: a new time only when it moved by more than the sum can be out (see give)
+    if (g != null && had?.gateAt && Math.abs(g - had.gateAt) < give(g - p.at)) g = had.gateAt;
+    return { to: to!, at: p.at, asked: now, up: true, down: false, off: had?.off ?? tookOffAt(p, a), gateAt: g ?? had?.gateAt ?? null, type: p.type, reg: p.reg };
+  } catch { return had; }
+}
+/** the flight's data with the plane's own news on top. The airline's data and the plane cross-check each other: what the
+ * plane does wins for "in the air", the landing time and "landed"; gates, belts and a cancellation stay the airline's */
+async function withAir(payload: any, air: Air | null, from: string | null, to: string | null, departUtc: number, arriveUtc: number): Promise<any> {
+  if (!air) return payload;
+  const [a, b] = await Promise.all([place(from), place(to)]);
+  const out = structuredClone(payload ?? {
+    flightStatus: null, aircraft: null,
+    depart: { iata: from, terminal: null, gate: null, delay: null, scheduled: a ? clockAt(departUtc, a.zone) : null, estimated: null, actual: null, runway: null },
+    arrive: { iata: to, terminal: null, gate: null, baggage: null, delay: null, scheduled: b && isFinite(arriveUtc) ? clockAt(arriveUtc, b.zone) : null, estimated: null },
+  });
+  out.air = air;
+  out.aircraft = out.aircraft ?? air.type;
+  if (out.flightStatus !== "landed" && out.flightStatus !== "diverted") out.flightStatus = air.down ? "landed" : "active";
+  if (air.gateAt && b && out.arrive) {
+    const est = clockAt(air.gateAt, b.zone), sch = localMin(out.arrive.scheduled);
+    const late = sch == null ? null : Math.round(localMin(est)! - sch);
+    // more than a day out: these are not the same flight's times
+    if (late == null || Math.abs(late) < 20 * 60) out.arrive = { ...out.arrive, ...(late != null && Math.abs(late) * MIN < give(air.gateAt - air.at) ? { estimated: out.arrive.scheduled, delay: 0 } : { estimated: est, delay: late }), by: "plane" };
+  }
+  return out;
+}
+
 Deno.serve(async (req: Request) => {
   if (req.method === "OPTIONS") return new Response("ok", { headers: CORS });
   try {
@@ -395,45 +467,78 @@ Deno.serve(async (req: Request) => {
     // E: from 10 min before landing to 1 h after (baggage belt, arrival terminal), when the app sends arriveUtc
     const arriveUtc = Date.parse(u.searchParams.get("arriveUtc") ?? "");
     const toLand = isFinite(arriveUtc) ? arriveUtc - now : NaN;
-    const inE = isFinite(toLand) && toLand <= 10 * MIN && toLand > -60 * MIN;
+    let inE = isFinite(toLand) && toLand <= 10 * MIN && toLand > -60 * MIN;
     // M: halfway through the flight (40-60% of the way), still on time or late? (Oliver 11 Dec)
     const span = isFinite(arriveUtc) ? Math.max(1, arriveUtc - departUtc) : NaN;
     const flown = isFinite(span) ? (now - departUtc) / span : NaN;
     const inM = !inE && isFinite(flown) && flown >= 0.4 && flown <= 0.6;
-    if (!inE && !inM && toGo <= -90 * MIN) return json({ status: "estimate", reason: "departed" });
-    // H: from the timetable departure until 15 min after it, still at the gate or taxiing. It used to answer
-    // nothing here, so a delay announced after the last pre-departure look never showed (Oliver 18 Dec, BA612).
-    // Gate looks moved earlier (Oliver 13 Dec, at Keflavik with no gate 90 min out): B 2 h-90 min, C 90-45 min (the gate),
-    // G last 45 min: a second gate look, only when the C answer had no gate yet.
-    const window = inE ? "E" : inM ? "M" : toGo > 2 * HOUR ? "A" : toGo > 90 * MIN ? "B" : toGo > 45 * MIN ? "C" : toGo > 0 ? "G" : toGo > -15 * MIN ? "H" : "D";
-    const windowStart = {
-      A: departUtc - 8 * HOUR, B: departUtc - 2 * HOUR, C: departUtc - 90 * MIN, G: departUtc - 45 * MIN, H: departUtc, D: departUtc + 15 * MIN,
-      M: departUtc + 0.4 * (isFinite(span) ? span : 0), E: (isFinite(arriveUtc) ? arriveUtc : departUtc) - 10 * MIN,
-    }[window];
-
     const apiKey = Deno.env.get("AVIATIONSTACK_KEY");
     const sbUrl = (Deno.env.get("SUPABASE_URL") ?? "").replace(/\/$/, "");
     const sbKey = Deno.env.get("SUPABASE_SERVICE_ROLE_KEY") ?? "";
-    if (!apiKey || !sbUrl || !sbKey) return json({ status: "estimate", reason: "not_configured" });
+    if (!sbUrl || !sbKey) return json({ status: "estimate", reason: "not_configured" });
 
     // Shared cache: reuse anything fetched inside the current window.
     const cacheRes = await rest(sbUrl, sbKey,
       `flight_status_cache?flight_iata=eq.${flight}&flight_date=eq.${date}&select=payload,lookups,fetched_at`);
-    const cached = cacheRes.ok ? (await cacheRes.json())[0] : undefined;
+    let cached = cacheRes.ok ? (await cacheRes.json())[0] : undefined;
+    // free first: the plane itself
+    const code = (v: unknown) => (/^[A-Z]{3}$/.test(String(v ?? "").toUpperCase()) ? String(v).toUpperCase() : null);
+    let from = code(cached?.payload?.depart?.iata) ?? code(u.searchParams.get("from")), to = code(cached?.payload?.arrive?.iata) ?? code(u.searchParams.get("to"));
+    const before: Air | null = cached?.payload?.air?.to === to ? cached.payload.air : null;
+    // the airline's own data only: what the plane says is kept beside it and put on top in the answer, never saved into it
+    // (times typed in by one person must not become everybody's timetable)
+    const real = cached?.payload?.depart ? cached.payload : null;
+    if (toGo <= 5 * MIN && !(from && to)) {
+      const r = await routeOf(flight).catch(() => null);
+      if (r) { from = from ?? r.from.code; to = to ?? r.to.code; }
+    }
+    const air = toGo <= 5 * MIN ? await lookUp(flight, date, from, to, departUtc, arriveUtc, before) : null;
+    if (air && air !== before) {
+      const payload = { ...(cached?.payload ?? {}), air };
+      // fetched_at stays the last PAID look: the windows below go by it
+      await rest(sbUrl, sbKey, "flight_status_cache", {
+        method: "POST", headers: { Prefer: "resolution=merge-duplicates" },
+        body: JSON.stringify({ flight_iata: flight, flight_date: date, payload, lookups: cached?.lookups ?? 0, fetched_at: cached?.fetched_at ?? new Date(departUtc - 9 * HOUR).toISOString() }),
+      });
+      cached = { ...(cached ?? { lookups: 0, fetched_at: new Date(departUtc - 9 * HOUR).toISOString() }), payload };
+    }
+    const answer = await withAir(real, air ?? before, from, to, departUtc, arriveUtc);
+    const asOf = air ? new Date(air.at).toISOString() : cached?.fetched_at;
+    if (air?.up) {
+      // the belt is worth one paid look, from 10 min before the plane is really there (a late flight used to spend it early)
+      const gate = air.gateAt ?? (isFinite(arriveUtc) ? arriveUtc : NaN);
+      inE = isFinite(gate) && now >= gate - 10 * MIN && now < gate + 60 * MIN;
+      // it left late and the airline's data hasn't said so: one paid look for the real departure time (an on-time flight
+      // never needs it, and it is never guessed from the plane)
+      const late = air.off != null && air.off > departUtc + 35 * MIN && toGo > -3 * HOUR && !real?.depart?.actual && !(Number(real?.depart?.delay) >= 5);
+      if (!inE && !late) return json({ status: "live", ...answer, fetchedAt: asOf });
+    }
+    if (!inE && !inM && !air?.up && toGo <= -90 * MIN) return air ? json({ status: "live", ...answer, fetchedAt: asOf }) : json({ status: "estimate", reason: "departed" });
+    if (!apiKey) return json({ status: "estimate", reason: "not_configured" });
+    // H: from the timetable departure until 15 min after it, still at the gate or taxiing. It used to answer
+    // nothing here, so a delay announced after the last pre-departure look never showed (Oliver 18 Dec, BA612).
+    // Gate looks moved earlier (Oliver 13 Dec, at Keflavik with no gate 90 min out): B 2 h-90 min, C 90-45 min (the gate),
+    // G last 45 min: a second gate look, only when the C answer had no gate yet.
+    const window = inE ? "E" : inM && !air?.up ? "M" : toGo > 2 * HOUR ? "A" : toGo > 90 * MIN ? "B" : toGo > 45 * MIN ? "C" : toGo > 0 ? "G" : toGo > -15 * MIN ? "H" : "D";
+    const windowStart = {
+      A: departUtc - 8 * HOUR, B: departUtc - 2 * HOUR, C: departUtc - 90 * MIN, G: departUtc - 45 * MIN, H: departUtc, D: departUtc + 15 * MIN,
+      M: departUtc + 0.4 * (isFinite(span) ? span : 0), E: (air?.gateAt ?? (isFinite(arriveUtc) ? arriveUtc : departUtc)) - 10 * MIN,
+    }[window];
+
     // G: if the gate is already known, the earlier answer stands (no new call)
     const gateKnown = !!cached?.payload?.depart?.gate;
     // G with no gate yet: look again every 15 min until departure (Oliver 18 Dec, BA612: boarded with "Gate TBC"
     // because G looked once at 44 min out, before Heathrow had published it, and never again)
     const gRetry = (window === "G" && !gateKnown && cached && now - Date.parse(cached.fetched_at) >= 15 * MIN)
       // at or past the timetable departure with no take-off yet (a delay): look again every 15 min until it leaves
-      || ((window === "H" || window === "D") && cached && !cached.payload?.depart?.runway && cached.payload?.flightStatus !== "active" && now - Date.parse(cached.fetched_at) >= 15 * MIN);
+      || ((window === "H" || window === "D") && cached && !cached.payload?.depart?.runway && cached.payload?.flightStatus !== "active" && !air?.up && now - Date.parse(cached.fetched_at) >= 15 * MIN);
     if (cached && !gRetry && (Date.parse(cached.fetched_at) >= windowStart || (window === "G" && gateKnown))) {
-      return cached.payload
-        ? json({ status: "live", fetchedAt: cached.fetched_at, ...cached.payload })
+      return answer
+        ? json({ status: "live", ...answer, fetchedAt: asOf })
         : json({ status: "estimate", reason: "not_found" });
     }
     if (cached && cached.lookups >= 12) {
-      return cached.payload ? json({ status: "live", fetchedAt: cached.fetched_at, ...cached.payload }) : json({ status: "estimate", reason: "not_found" });
+      return answer ? json({ status: "live", ...answer, fetchedAt: asOf }) : json({ status: "estimate", reason: "not_found" });
     }
 
     const rawCap = Number(Deno.env.get("AVIATIONSTACK_MONTHLY_CAP") ?? "90");
@@ -443,8 +548,8 @@ Deno.serve(async (req: Request) => {
     });
     const quota = q.ok ? (await q.json())[0] : null;
     if (!quota?.allowed) {
-      return cached?.payload
-        ? json({ status: "live", fetchedAt: cached.fetched_at, ...cached.payload })
+      return answer
+        ? json({ status: "live", ...answer, fetchedAt: asOf })
         : json({ status: "estimate", reason: "cap_reached" });
     }
 
@@ -452,7 +557,7 @@ Deno.serve(async (req: Request) => {
     const body = api.ok ? await api.json() : null;
     const rows: any[] = Array.isArray(body?.data) ? body.data : [];
     const match = rows.find((r) => r?.flight_date === date) ?? null;
-    const payload = match ? normalise(match) : null;
+    let payload: any = match ? normalise(match) : null;
     // C/G with no gate from Aviationstack: ask AeroDataBox for the departure gate too (its free feed often has the
     // airport's gate first). One call, 2 units; only fills gaps, never overwrites a gate or times.
     if ((window === "C" || window === "G" || window === "H" || window === "D") && (!payload || !payload.depart?.gate || !payload.depart?.runway)) {
@@ -483,15 +588,18 @@ Deno.serve(async (req: Request) => {
       } catch { /* the Aviationstack answer stands */ }
     }
     const fetchedAt = new Date().toISOString();
+    // nothing found this time: keep what was known
+    payload = payload ?? real;
+    const told = await withAir(payload, air, from, to, departUtc, arriveUtc);
 
     await rest(sbUrl, sbKey, "flight_status_cache", {
       method: "POST",
       headers: { Prefer: "resolution=merge-duplicates" },
-      body: JSON.stringify({ flight_iata: flight, flight_date: date, payload, lookups: (cached?.lookups ?? 0) + 1, fetched_at: fetchedAt }),
+      body: JSON.stringify({ flight_iata: flight, flight_date: date, payload: air ? { ...(payload ?? {}), air } : payload, lookups: (cached?.lookups ?? 0) + 1, fetched_at: fetchedAt }),
     });
 
-    return payload
-      ? json({ status: "live", fetchedAt, ...payload, used: quota.current_count, cap })
+    return told
+      ? json({ status: "live", ...told, fetchedAt, used: quota.current_count, cap })
       : json({ status: "estimate", reason: api.ok ? "not_found" : "api_error" });
   } catch (e) {
     return json({ status: "estimate", reason: "error", detail: String(e).slice(0, 200) });

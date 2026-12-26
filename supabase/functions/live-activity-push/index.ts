@@ -77,7 +77,7 @@ async function refreshFromFlightData(row: Row): Promise<{ row: Row; alert?: { ti
   const key = Deno.env.get("SUPABASE_ANON_KEY") ?? Deno.env.get("SUPABASE_SERVICE_ROLE_KEY") ?? "";
   let l: any = null;
   try {
-    const u = `${base}/functions/v1/flight-status?flight=${flight}&date=${date}&departUtc=${encodeURIComponent(new Date(schedDep).toISOString())}${Number.isFinite(schedArr) ? `&arriveUtc=${encodeURIComponent(new Date(schedArr).toISOString())}` : ""}`;
+    const u = `${base}/functions/v1/flight-status?flight=${flight}&date=${date}&departUtc=${encodeURIComponent(new Date(schedDep).toISOString())}${Number.isFinite(schedArr) ? `&arriveUtc=${encodeURIComponent(new Date(schedArr).toISOString())}` : ""}${/^[A-Z]{3}$/.test(String(st.fromCode ?? "")) && /^[A-Z]{3}$/.test(String(st.toCode ?? "")) ? `&from=${st.fromCode}&to=${st.toCode}` : ""}`;
     const r = await fetch(u, { headers: { apikey: key, Authorization: `Bearer ${key}`, ...(typeof st.plusPass === "string" ? { "x-stayodds-pass": st.plusPass } : {}) } });
     const j = r.ok ? await r.json() : null;
     if (j?.status === "live") l = j;
@@ -95,7 +95,8 @@ async function refreshFromFlightData(row: Row): Promise<{ row: Row; alert?: { ti
   const estMin = isoMin(l.arrive?.estimated), schMinA = isoMin(l.arrive?.scheduled);
   const noArr = l.arrive?.delay == null && (estMin == null || estMin === schMinA);
   const fromData = estMin != null && schMinA != null && estMin !== schMinA ? Math.round(estMin - schMinA) : typeof l.arrive?.delay === "number" ? Math.round(l.arrive.delay) : noArr && delay >= 15 ? delay : 0;
-  const arrDelay = l.flightStatus !== "landed" && delay >= 15 ? Math.max(fromData, delay - 20, 0) : fromData;
+  // (a landing time worked out from the plane itself needs no such floor: it is what the plane is doing)
+  const arrDelay = l.flightStatus !== "landed" && l.arrive?.by !== "plane" && delay >= 15 ? Math.max(fromData, delay - 20, 0) : fromData;
   const term = l.arrive?.terminal ? String(l.arrive.terminal).trim() : "";
   // "12:55 at home" moves with the landing (BA612 18 Dec: the card said 14:05 in Tromsø but still 12:55 at home)
   const landLate = arrDelay;
@@ -121,14 +122,17 @@ async function refreshFromFlightData(row: Row): Promise<{ row: Row; alert?: { ti
   const state = { ...st, ...(homeBase && !st.homeArriveBase ? { homeArriveBase: homeBase } : {}), ...next };
   const depart_at = new Date(schedDep + (delay >= 5 ? delay * MIN : 0)).toISOString();
   const arrive_at = Number.isFinite(schedArr) ? new Date(schedArr + (Math.abs(arrDelay) >= 5 ? arrDelay * MIN : 0)).toISOString() : row.arrive_at;
-  await db().from("live_activity_pushes").update({ state, depart_at, arrive_at }).eq("token", row.token);
   const code = flight.replace(/^([A-Z0-9]{2})(\d)/, "$1 $2");
   let alert: { title: string; body: string } | undefined;
   if (ch.cancelled === true) alert = { title: `${code} is cancelled`, body: "Check the airline app for your new flight" };
   else if (typeof ch.delayMinutes === "number" && ch.delayMinutes >= 5 && ch.delayMinutes - Number(st.delayMinutes ?? 0) >= 10) alert = { title: `${code} delayed ${ch.delayMinutes} min`, body: next.departNew ? `Now leaves ${next.departNew}` : "New times on your Lock Screen" };
   else if (ch.gate) alert = { title: `${code}: gate ${ch.gate}`, body: `${st.fromCode ?? ""} → ${st.toCode ?? ""}`.trim() };
-  else if (ch.arriveNew) alert = { title: `${code} now lands ${ch.arriveNew}`, body: st.toCode ? `Arriving ${st.toCode}` : "New landing time" };
+  // the plane's own landing time moves by a few minutes now and then: the card always follows, the screen only lights up
+  // for ten minutes or more
+  else if (ch.arriveNew && (l.arrive?.by !== "plane" || Math.abs(arrDelay - Number(st.toldLate ?? 0)) >= 10)) alert = { title: `${code} now lands ${ch.arriveNew}`, body: st.toCode ? `Arriving ${st.toCode}` : "New landing time" };
   else if (ch.baggage) alert = { title: `Bags on belt ${ch.baggage}`, body: `${code}${next.arriveTerminal ? ` · ${next.arriveTerminal}` : ""}` };
+  if (alert) (state as Record<string, unknown>).toldLate = arrDelay;
+  await db().from("live_activity_pushes").update({ state, depart_at, arrive_at }).eq("token", row.token);
   return { row: { ...row, state, depart_at, arrive_at }, alert, changed: true };
 }
 

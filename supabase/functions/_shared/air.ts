@@ -1,0 +1,119 @@
+// What the free services know about a flight: adsb.lol (where the plane is now, volunteer receivers, no key) and adsbdb.com
+// (the airline and route of a flight number). Used by plane-position (website, app) and flight-status, so a paid lookup is
+// only spent on what these can't tell: the timetable, gates, delays before take-off and the baggage belt (Oliver, 26 Dec
+// 2026: "use the free look up to get all the flight details, and then use the actual lookups for gates").
+
+const MIN = 60_000;
+export type P = { lat: number; lng: number };
+export type Plane = P & { altM: number | null; kmh: number | null; track: number | null; ground: boolean; at: number; type: string | null; reg: string | null };
+
+/** two-letter codes several airlines share (QF is also three small Australian ones; Qantas came third in the free list,
+ * so QF2 was never found, 26 Dec 2026): the airline people mean. The same list is in the app's lib/airlineMain.ts */
+const MAIN: Record<string, string> = { "4C": "ARE", "4Y": "OCN", "5Y": "GTI", "7C": "JJA", "7G": "SFJ", "AD": "AZU", "AF": "AFR", "AZ": "ITY", "B8": "ERT", "BF": "FBU", "BX": "ABL", "CA": "CCA", "CV": "CLX", "D7": "XAX", "D8": "NSZ", "EC": "EJU", "FY": "FFM", "G3": "GLO", "GF": "GFA", "GL": "GRL", "GR": "AUR", "J9": "JZR", "JJ": "TAM", "JX": "SJX", "LH": "DLH", "LX": "SWR", "MH": "MAS", "MM": "APJ", "MS": "MSR", "MX": "MXY", "NZ": "ANZ", "OB": "BOV", "OD": "MXD", "OZ": "AAR", "PC": "PGT", "PK": "PIA", "PO": "PAC", "QF": "QFA", "QG": "CTV", "QS": "TVS", "SA": "SAA", "SN": "BEL", "SQ": "SIA", "SU": "AFL", "TB": "TUB", "TH": "RMY", "TN": "THT", "TO": "TVF", "TR": "TGW", "TW": "TWB", "VJ": "VJC", "W6": "WZZ", "WK": "EDW", "WY": "OMA", "X3": "TUI", "YP": "APZ", "Z2": "APG", "ZE": "ESR" };
+
+async function get(url: string) {
+  const r = await fetch(url, { signal: AbortSignal.timeout(6000), headers: { "User-Agent": "StayOdds" } });
+  if (!r.ok) throw new Error(String(r.status));
+  return await r.json();
+}
+export function km(a: P, b: P): number {
+  const R = Math.PI / 180, s = Math.sin(((b.lat - a.lat) * R) / 2) ** 2 + Math.cos(a.lat * R) * Math.cos(b.lat * R) * Math.sin(((b.lng - a.lng) * R) / 2) ** 2;
+  return 12742 * Math.asin(Math.min(1, Math.sqrt(s)));
+}
+
+const codes = new Map<string, string[]>();
+/** EK -> UAE. An airline and its cargo arm can share one code, so there can be two */
+async function icao(iata: string): Promise<string[]> {
+  if (MAIN[iata]) return [MAIN[iata]];
+  const had = codes.get(iata);
+  if (had) return had;
+  const r = await get(`https://api.adsbdb.com/v0/airline/${iata}`);
+  const list = (Array.isArray(r?.response) ? r.response : []).filter((x: any) => x?.iata === iata && /^[A-Z]{3}$/.test(x?.icao ?? "")).map((x: any) => x.icao).slice(0, 2);
+  if (list.length) codes.set(iata, list);
+  return list;
+}
+/** "QF 1" -> ["QF", "1"] */
+export function split(flight: string): [string, string] | null {
+  const m = /^([A-Z0-9]{2})0*(\d{1,4}[A-Z]?)$/.exec(flight.toUpperCase().replace(/\s/g, ""));
+  return m && !/^\d\d$/.test(m[1]) ? [m[1], m[2]] : null;
+}
+
+export type Airport = P & { code: string; city: string; name: string };
+export type Route = { airline: string | null; from: Airport; to: Airport };
+const routes = new Map<string, { at: number; r: Route | null }>();
+/** the airline and airports of a flight number (one leg of a flight that stops on the way) */
+export async function routeOf(flight: string): Promise<Route | null> {
+  const f = split(flight);
+  if (!f) return null;
+  const had = routes.get(f.join(""));
+  if (had && Date.now() - had.at < (had.r ? 24 * 60 : 30) * MIN) return had.r;
+  let r: Route | null = null;
+  for (const code of await icao(f[0])) {
+    const j = await get(`https://api.adsbdb.com/v0/callsign/${code}${f[1]}`).catch((e) => { if (String(e?.message) === "404") return null; throw e; });
+    const w = j?.response?.flightroute;
+    const end = (x: any): Airport | null => x?.iata_code && Number.isFinite(x.latitude) ? { code: x.iata_code, city: x.municipality ?? x.iata_code, name: x.name ?? "", lat: x.latitude, lng: x.longitude } : null;
+    const a = end(w?.origin), b = end(w?.destination);
+    if (a && b) { r = { airline: w.airline?.name ?? null, from: a, to: b }; break; }
+  }
+  if (routes.size > 3000) routes.clear();
+  routes.set(f.join(""), { at: Date.now(), r });
+  return r;
+}
+
+const KEEP = 4 * MIN, DAY_CAP = 450; // adsb.lol allows 500 requests a day for each address
+const heard = new Map<string, { at: number; all: Plane[] }>();
+let day = "", used = 0;
+/** every plane using this flight's callsign now (nearly always none or one). Throws when the service can't be asked */
+export async function planesOf(flight: string): Promise<Plane[]> {
+  const f = split(flight), now = Date.now();
+  if (!f) return [];
+  const had = heard.get(f.join(""));
+  if (had && now - had.at < KEEP) return had.all;
+  const today = new Date(now).toISOString().slice(0, 10);
+  if (day !== today) { day = today; used = 0; }
+  const all: Plane[] = [];
+  for (const code of await icao(f[0])) {
+    if (used >= DAY_CAP) throw new Error("cap");
+    used++;
+    const r = await get(`https://api.adsb.lol/v2/callsign/${code}${f[1]}`);
+    for (const x of r?.ac ?? []) {
+      if (typeof x.lat !== "number" || typeof x.lon !== "number" || !((x.seen_pos ?? 999) < 300)) continue;
+      const ground = x.alt_baro === "ground", feet = ground ? 0 : x.alt_geom ?? x.alt_baro;
+      all.push({
+        lat: x.lat, lng: x.lon, ground,
+        altM: typeof feet === "number" ? Math.max(0, Math.round(feet * 0.3048)) : null,
+        kmh: typeof x.gs === "number" ? Math.round(x.gs * 1.852) : null,
+        track: typeof x.track === "number" ? Math.round(x.track) : null,
+        at: Math.round(now - (x.seen_pos ?? 0) * 1000),
+        type: typeof x.t === "string" && x.t ? x.t : null, reg: typeof x.r === "string" && x.r ? x.r : null,
+      });
+    }
+    if (all.length) break;
+  }
+  if (heard.size > 2000) heard.clear();
+  heard.set(f.join(""), { at: now, all });
+  return all;
+}
+/** the same number flies other days and other legs: only a plane that is on this route counts */
+export const onRoute = (p: P, a: P, b: P) => km(a, p) + km(p, b) <= km(a, b) * 1.25 + 250;
+
+/** the moment it should be at the gate, from where it is and how fast it goes (measured on real flights, 26 Dec 2026).
+ * The timetable's landing time is the gate, so a few minutes of taxiing are in it. null: too early to say */
+export function gateAt(p: Plane, b: P): number | null {
+  const far = km(p, b), m = minutesLeft(far, p.kmh, p.altM);
+  return p.ground || m == null || far > NEAR ? null : p.at + (m + TAXI) * MIN;
+}
+export const TAXI = 8;
+/** further out than this the wind ahead makes it a guess, so the airline's own time stands */
+export const NEAR = 1500;
+export function minutesLeft(left: number, kmh: number | null, altM: number | null): number | null {
+  if (kmh == null || kmh < 150) return null;
+  // still climbing, or already slow for the landing: the speed now says little, so take a usual cruising speed
+  const v = altM != null && altM > 7500 && kmh > 600 ? kmh : 830;
+  return left > 250 ? (left * 60) / v + 9 : (left * 60) / 560 + 4;
+}
+/** about when it took off, from how far it has come; only within the first hour and a half or so, before the wind makes it a guess */
+export function tookOffAt(p: Plane, a: P): number | null {
+  const d = km(a, p);
+  return p.ground || d > 1200 ? null : Math.round(p.at - ((Math.min(d, 150) * 60) / 520 + 2 + (Math.max(0, d - 150) * 60) / 830) * MIN);
+}

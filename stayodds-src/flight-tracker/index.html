@@ -39,6 +39,17 @@
     /* Safari draws the date at the top left of a tall box unless its inside fills the box */
     input::-webkit-date-and-time-value { min-height: 54px; line-height: 54px; margin: 0; text-align: start; }
     .leg { display: block; width: 100%; margin-top: 10px; padding: 13px 15px; border: 0; border-radius: 14px; background: #fff; color: #0A1024; font-family: inherit; text-align: start; cursor: pointer; } .leg b { display: block; font-size: 18px; } .leg small { font-size: 15px; font-weight: 600; color: #47506E; }
+    .big { height: 62px; font-size: 26px; text-transform: uppercase; letter-spacing: .01em; }
+    .found { margin-top: 14px; padding: 16px; border-radius: 18px; background: #fff; color: #0A1024; }
+    .found .plate { height: 30px; } .found .plate img { display: block; max-width: 150px; max-height: 30px; }
+    .found h2 { margin: 10px 0 0; font-size: 25px; line-height: 1.15; } .found p { margin: 5px 0 0; font-size: 16px; line-height: 1.4; font-weight: 600; color: #47506E; }
+    .found .up { display: flex; align-items: center; gap: 9px; margin-top: 13px; padding-top: 13px; border-top: 1px solid #DDE2F0; font-size: 17px; font-weight: 800; color: #B93A0B; } .found .up::before { content: ""; width: 10px; height: 10px; border-radius: 50%; background: #E8501A; }
+    .bar { height: 6px; margin: 11px 0 9px; border-radius: 3px; background: #E3E7F2; overflow: hidden; } .bar i { display: block; height: 100%; border-radius: 3px; background: #E8501A; }
+    .lab { display: block; margin-top: 18px; font-size: 15px; font-weight: 700; color: #DCE4FB; }
+    .days { display: grid; grid-template-columns: 1fr 1fr 1.45fr; gap: 9px; margin-top: 8px; } .days input { margin: 0; }
+    .day { min-width: 0; min-height: 54px; padding: 0 6px; border: 2px solid rgba(255,255,255,.35); border-radius: 14px; background: none; color: #fff; font-family: inherit; font-size: 16px; font-weight: 800; cursor: pointer; overflow-wrap: anywhere; } .day.on { border-color: #fff; background: #fff; color: #0A1024; }
+    @media (max-width: 420px) { .days { grid-template-columns: 1fr 1fr; } .days label { grid-column: 1 / -1; } }
+    .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
     .code { text-transform: uppercase; } .code::placeholder { text-transform: none; }
     .hint { min-height: 1.35em; margin-top: 5px; font-size: 14px; line-height: 1.35; font-weight: 600; color: var(--sub); overflow-wrap: anywhere; }
     .say { margin: 14px 0 0; font-size: 16px; line-height: 1.4; font-weight: 700; } .say.bad { color: #FFD0A8; }
@@ -67,13 +78,15 @@
     <header><a class="brand" href="/"><img src="/assets/stayodds-logo.png?v=5" alt="" width="36" height="36" /><span translate="no">StayOdds<span>.</span></span></a></header>
     <section class="top">
       <h1 data-t>Track a flight</h1>
-      <p class="lead" data-t>Type the flight number and the date, and see the plane on the globe.</p>
+      <p class="lead" data-t>Type the flight number and see where it flies and where the plane is now.</p>
     </section>
     <section class="side">
       <form id="form" novalidate>
-        <div class="two">
-          <label><span data-t>Flight number</span><input id="f" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="BA 117" maxlength="9" /></label>
-          <label><span data-t>Date</span><input id="d" type="date" /></label>
+        <label><span data-t>Flight number</span><input id="f" class="big" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="BA 117" maxlength="9" enterkeyhint="search" /></label>
+        <div id="card" class="found" aria-live="polite" hidden></div>
+        <div id="when" hidden>
+          <span class="lab" data-t>Which day does it leave?</span>
+          <div class="days"><button type="button" class="day" data-t>Today</button><button type="button" class="day" data-t>Tomorrow</button><label><span class="sr" data-t>Date</span><input id="d" type="date" /></label></div>
         </div>
         <div class="two" id="more" hidden>
           <label><span data-t>From</span><input id="a" class="code" list="ports" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="LHR" maxlength="3" /><span class="hint" id="ah"></span></label>
@@ -90,6 +103,6 @@
       <a class="app" href="/app/"><img src="/assets/stayodds-logo.png?v=5" alt="" width="56" height="56" /><span data-t>Get gate changes, delays and the bag belt in the free app.</span></a>
     </section>
   </main>
-  <script src="/assets/flight/find.js?v=6"></script>
+  <script src="/assets/flight/find.js?v=7"></script>
 </body>
 </html>

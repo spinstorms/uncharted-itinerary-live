@@ -22,7 +22,7 @@
   var T = function (k) { return W[k] || k; };
   function words() {
     if (CODES.indexOf(LANG) < 0) return Promise.resolve();
-    return get('/assets/flight/words.json?v=6').then(function (d) {
+    return get('/assets/flight/words.json?v=7').then(function (d) {
       W = (d && d[LANG]) || {};
       document.documentElement.lang = LANG; if (LANG === 'ar' || LANG === 'fa') document.documentElement.dir = 'rtl';
       document.title = T(document.title);
@@ -83,7 +83,7 @@
     o.dep = dep0 + gap(dTo, mins(clock(dep0, a[4]))) * MIN; o.late = d;
     var aTo = aSch;
     if (ad || (aEst != null && aSch != null && aEst !== aSch)) aTo = aEst != null ? aEst : aSch != null ? (aSch + ad) % 1440 : null;
-    if (!o.landed && aSch != null && d >= 15) {
+    if (!o.landed && aSch != null && d >= 15 && l.arrive.by !== 'plane') { // (a time from the plane itself needs no floor)
       var floor = Math.max(0, d - 20);
       if (floor > gap(aTo, aSch)) aTo = (aSch + floor) % 1440;
     }
@@ -97,19 +97,19 @@
     var n = Date.now(), toGo = o.dep - n, toLand = o.arr - n, part = (n - o.dep) / Math.max(1, o.arr - o.dep);
     if (toGo > 8 * HOUR || toLand <= -60 * MIN) return null;
     if (toLand <= 10 * MIN) return 'E';
-    if (part >= .4 && part <= .6) return 'M';
-    if (toGo <= -90 * MIN) return null;
+    // in the air our server looks for the plane itself, free, so it is asked all the way (the paid looks are its own business)
+    if (part >= .4 && part <= .6 && !few) return 'M';
     return toGo > 2 * HOUR ? 'A' : toGo > 90 * MIN ? 'B' : toGo > 45 * MIN ? 'C' : toGo > 0 ? 'G' : toGo > -15 * MIN ? 'H' : 'D';
   }
   var asking = false;
   function ask() {
     var o = now(), w = look(o);
     if (typed || !w || (few && 'AGDE'.indexOf(w) < 0) || asking || document.hidden) return;
-    var order = 'ABCGHDME', old = seen && Date.now() - seen.at >= 10 * MIN;
-    var again = old && ((w === 'G' && !(live && live.depart.gate)) || ((w === 'H' || w === 'D') && !o.off) || (w === 'E' && !o.landed));
+    var toAir = Date.now() >= o.dep, order = 'ABCGHDME', old = seen && Date.now() - seen.at >= 10 * MIN;
+    var again = old && ((w === 'G' && !(live && live.depart.gate)) || ((w === 'H' || w === 'D') && !o.off) || (w === 'E' && !o.landed) || (toAir && !o.landed));
     if (seen && order.indexOf(seen.w) >= order.indexOf(w) && !again) return;
     asking = true;
-    fetch(URL_BASE + '?flight=' + fl + '&date=' + date + '&departUtc=' + encodeURIComponent(new Date(dep0).toISOString()) + '&arriveUtc=' + encodeURIComponent(new Date(arr0).toISOString()), { headers: { apikey: KEY, Authorization: 'Bearer ' + KEY } })
+    fetch(URL_BASE + '?flight=' + fl + '&date=' + date + '&departUtc=' + encodeURIComponent(new Date(dep0).toISOString()) + '&arriveUtc=' + encodeURIComponent(new Date(arr0).toISOString()) + '&from=' + A + '&to=' + B, { headers: { apikey: KEY, Authorization: 'Bearer ' + KEY } })
       .then(function (r) { return r.ok ? r.json() : null; })
       .then(function (j) {
         if (!j) return;
@@ -192,7 +192,7 @@
     var H = 'The plane\'s place is worked out from its times.';
     if (s.pos) {
       var N = function (v, step) { return new Intl.NumberFormat(LANG).format(Math.round(v / step) * step); };
-      put('how', T('The plane\'s real position, from adsb.lol.') + (real.altM ? ' ' + T('{h} up at {s}').replace('{h}', MILES ? N(real.altM * 3.28084, 100) + ' ft' : N(real.altM, 100) + ' m').replace('{s}', MILES ? N(real.kmh / 1.609344, 10) + ' mph' : N(real.kmh, 10) + ' km/h') + '.' : ''));
+      put('how', T('The plane\'s real position, from adsb.lol.') + (real.altM ? ' ' + T('{h} up at {s}').replace('{h}', MILES ? N(real.altM * 3.28084, 100) + ' ft' : N(real.altM, 100) + ' m').replace('{s}', MILES ? N(real.kmh / 1.609344, 10) + ' mph' : N(real.kmh, 10) + ' km/h') + '.' : '') + (live && live.arrive.by === 'plane' ? ' ' + T('Landing time worked out from where the plane is.') : ''));
     } else put('how', T(H));
   }
   var km = 0, globe = false;

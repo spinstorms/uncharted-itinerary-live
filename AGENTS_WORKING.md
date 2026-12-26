@@ -156,3 +156,5 @@ Compare in the share card layout shipped OTA (Mac Claude, 24 Dec)
 - 2026-12-25 · Claude Code (Mac) "app main": DONE scripts/partner_year.py (can be given a list of hotels), data/whatahotel-ids.json (2 more links), build_stayodds_site.py (3 hotels wrongly filed under Aman / Cheval Blanc become Independent at the next build); claim released.
 
 - 2026-12-25 · Claude Code (Mac) "app main": DONE data/whatahotel-names.json (new: WhataHotel!'s own hotel names, used by build_stayodds_site.py and partner_year.py), data/whatahotel-ids.json (+8), data/partner-year.json and data/price-year.json rebuilt (734 hotels with partner prices); claim released.
+
+- 2026-12-26 22:10 · Claude Code (Mac) "app main": WORKING ON supabase/functions/{flight-status,plane-position,live-activity-push,_shared/air.ts}, assets/flight/*, stayodds-src/flight-tracker/index.html, stayodds-src/flight/index.html, privacy/index.html.
