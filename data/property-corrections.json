@@ -218,7 +218,8 @@
     },
     "genieerhotel-bergergut": {
       "google_place_id": "ChIJ69aXlvh7c0cROG2UiaQfHFo",
-      "name": "Boutiquehotel Bergergut"
+      "name": "Boutiquehotel Bergergut",
+      "nuitee_hotel_id": "lp655aa168"
     },
     "cascioni-eco-retreat": {
       "google_place_id": null
@@ -1125,7 +1126,8 @@
     },
     "finolhu-baa-atoll": {
       "name": "Finolhu, a Seaside Collection Resort",
-      "brand": "Seaside Collection"
+      "brand": "Seaside Collection",
+      "nuitee_hotel_id": "lp90c41"
     },
     "kandooma-maldives": {
       "brand": "Independent"
@@ -1404,7 +1406,8 @@
     },
     "welcomhotel-by-itc-hotels-pine-n-peak-pahalgam-premium-resort-overlook": {
       "lat": 34.024114,
-      "lng": 75.312319
+      "lng": 75.312319,
+      "nuitee_hotel_id": "lp655a7265"
     },
     "hotel-amade-chateau": {
       "lat": 47.938101,
@@ -1520,7 +1523,8 @@
     },
     "grand-hyatt-incheon": {
       "lat": 37.4405022,
-      "lng": 126.4573681
+      "lng": 126.4573681,
+      "nuitee_hotel_id": "lp1b3f7"
     },
     "grand-hyatt-amman": {
       "lat": 31.9557191,
@@ -1528,7 +1532,8 @@
     },
     "ramada-by-wyndham-lahore-gulberg-ii": {
       "lat": 31.5228928,
-      "lng": 74.3567016
+      "lng": 74.3567016,
+      "nuitee_hotel_id": "lp6555507b"
     },
     "dunton-hot-springs": {
       "lat": 37.7729367,
@@ -1536,7 +1541,8 @@
     },
     "caravelle-hotel": {
       "lat": 10.7763552,
-      "lng": 106.7036176
+      "lng": 106.7036176,
+      "nuitee_hotel_id": "lp2b827"
     },
     "al-maha-dubai": {
       "lat": 24.8151701,
@@ -1556,6 +1562,96 @@
     },
     "sebali-nusa-penida": {
       "tier": "first_hand_verified"
+    },
+    "brown-s-avenue-hotel": {
+      "nuitee_hotel_id": "lp6557dd2e"
+    },
+    "hotel-maximilian-s": {
+      "nuitee_hotel_id": "lp1c47b"
+    },
+    "le-chalet-dadrien": {
+      "nuitee_hotel_id": "lp84980"
+    },
+    "dwarikas-sanctuary": {
+      "nuitee_hotel_id": "lp655d7a78"
+    },
+    "hotel-twentyseven-amsterdam": {
+      "nuitee_hotel_id": "lpbb646"
+    },
+    "landana": {
+      "nuitee_hotel_id": "lp39a77"
+    },
+    "grays-court-hotel-and-the-bow-room-restaurant": {
+      "nuitee_hotel_id": "lp656d28b4"
+    },
+    "hotel-place-darmes": {
+      "nuitee_hotel_id": "lp3221c"
+    },
+    "perivolas-lifestyle-houses": {
+      "nuitee_hotel_id": "lp69707"
+    },
+    "le-tahaa-pearl-resorts": {
+      "nuitee_hotel_id": "lp36b2d"
+    },
+    "esperanza-lake-resort": {
+      "nuitee_hotel_id": "lp5c909"
+    },
+    "taaktana-labuan-bajo": {
+      "nuitee_hotel_id": "lp656ce8aa"
+    },
+    "teranka-formentera": {
+      "nuitee_hotel_id": "lp6558385d"
+    },
+    "enowa-yufu": {
+      "nuitee_hotel_id": "lp65850466"
+    },
+    "origins-floral-lodge": {
+      "nuitee_hotel_id": "lp65820689"
+    },
+    "anantara-quy-nhon-villas": {
+      "nuitee_hotel_id": "lp10274e"
+    },
+    "sujan-sher-bagh": {
+      "nuitee_hotel_id": "lp65592e49"
+    },
+    "hyatt-regency-delhi": {
+      "nuitee_hotel_id": "lp22155"
+    },
+    "fairmont-riyadh": {
+      "nuitee_hotel_id": "lp103213"
+    },
+    "jumeirah-mallorca": {
+      "nuitee_hotel_id": "lp61813"
+    },
+    "sujan-the-serai": {
+      "nuitee_hotel_id": "lp657bce20"
+    },
+    "el-questro-the-homestead": {
+      "nuitee_hotel_id": "lp658746fa"
+    },
+    "cirqa-by-andean": {
+      "nuitee_hotel_id": "lp218e91"
+    },
+    "platan-manor": {
+      "nuitee_hotel_id": "lp6567410e"
+    },
+    "hotel-metropole-venice": {
+      "nuitee_hotel_id": "lp1f040"
+    },
+    "dolce-vita-hotel-preidlhof": {
+      "nuitee_hotel_id": "lp1a78e5"
+    },
+    "patrick-hellmann-schlosshotel": {
+      "nuitee_hotel_id": "lp1d34b"
+    },
+    "riffelalp-resort-2222-m": {
+      "nuitee_hotel_id": "lp81889"
+    },
+    "bettei-senjuan": {
+      "nuitee_hotel_id": "lp5b793"
+    },
+    "ryotei-hanzuiryo": {
+      "nuitee_hotel_id": "lp1d4d31"
     }
   },
   "property_facts": {

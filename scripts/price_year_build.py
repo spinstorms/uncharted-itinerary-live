@@ -81,8 +81,18 @@ def merge(base: dict | None, checks: dict[str, list], start: date) -> list[float
         return b.get(k.isoformat()) or b.get((k - timedelta(days=364)).isoformat())
 
     gaps = [c[0] / i for k, c in checks.items() if (i := index(date.fromisoformat(k)))]
+    out: list[float | None]
     gap = min(2.0, max(0.5, st.median(gaps))) if len(gaps) >= 3 else None
-    out: list[float | None] = []
+    if sum(1 for n in range(WEEKS) if index(start + timedelta(days=7 * n))) < MIN_WEEKS:
+        # the index had too little for a chart (The Sira: 7 weeks). The live prices make the year on their own, and the
+        # index only fills weeks they miss, brought to the live level first (Oliver, 26 Dec 2026: a chart for every hotel)
+        out = []
+        for n in range(WEEKS):
+            k = start + timedelta(days=7 * n)
+            i, c = index(k), checks.get(k.isoformat())
+            out.append(c[0] if c else i * gap if i and gap else i if not checks else None)
+        return out
+    out = []
     for n in range(WEEKS):
         k = start + timedelta(days=7 * n)
         i, c = index(k), checks.get(k.isoformat())

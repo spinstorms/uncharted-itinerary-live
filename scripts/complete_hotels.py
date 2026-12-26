@@ -76,6 +76,8 @@ def now_iso() -> str:
 
 
 def words(s: str) -> set[str]:
+    # straight and curly apostrophes go the same way: "Dwarika’s" and "Dwarika's" were two different names
+    s = re.sub(r"['’‘`´]", "", s or "")
     s = unicodedata.normalize("NFKD", s or "").encode("ascii", "ignore").decode().lower()
     s = s.replace("bvlgari", "bulgari").replace("&", " ")
     return {w for w in re.sub(r"[^a-z0-9]+", " ", s).split() if w and w not in STOP and len(w) > 1}

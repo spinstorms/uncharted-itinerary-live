@@ -120,7 +120,9 @@ def main() -> int:
     blocked = set((json.loads((ROOT / "data" / "live-rate-coverage.json").read_text(encoding="utf-8")).get("blockLiveRates") or {}))
     wrong = {k for k, v in props.items() if "nuitee_hotel_id" in v and not v["nuitee_hotel_id"]}
     used = {str(h["nuiteeHotelId"]) for h in hotels if h.get("nuiteeHotelId")}
-    todo = [h for h in hotels if not h.get("nuiteeHotelId") and h["id"] not in blocked and h["id"] not in wrong]
+    used |= {str(v["nuitee_hotel_id"]) for v in props.values() if v.get("nuitee_hotel_id")}
+    done = {k for k, v in props.items() if v.get("nuitee_hotel_id")}  # linked since the directory was last built
+    todo = [h for h in hotels if not h.get("nuiteeHotelId") and h["id"] not in done and h["id"] not in blocked and h["id"] not in wrong]
     print(f"{len(todo)} hotels without a LiteAPI id")
 
     def job(h):

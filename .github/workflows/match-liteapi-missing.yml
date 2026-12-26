@@ -33,6 +33,12 @@ jobs:
           NUITEE_API_KEY: ${{ secrets.NUITEE_API_KEY }}
           DENY: ${{ inputs.deny }}
         run: python3 scripts/match_liteapi_missing.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: match-review
+          path: |
+            data/liteapi-match-review.json
+            data/property-corrections.json
       - name: Commit links
         if: ${{ inputs.apply }}
         run: |

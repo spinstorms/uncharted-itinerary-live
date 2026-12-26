@@ -24,18 +24,23 @@ def main() -> None:
     ap.add_argument("--part", type=int, required=True)
     ap.add_argument("--out", required=True)
     ap.add_argument("--max", type=int, default=0, help="only this many batches (a trial)")
+    ap.add_argument("--new", action="store_true", help="only hotels with no live prices saved yet (just linked)")
     a = ap.parse_args()
     key = os.environ["NUITEE_API_KEY"]
     have = json.loads((ROOT / "data/price-year.json").read_text(encoding="utf-8"))["h"]
     skip = blocked_ids()
+    fixes = json.loads((ROOT / "data/property-corrections.json").read_text(encoding="utf-8"))["properties"]
+    checks = ROOT / "data/price-checks.json"
+    asked = set(json.loads(checks.read_text(encoding="utf-8"))["hotels"]) if a.new and checks.exists() else set()
     missing: dict[str, list[str]] = {}
     control: dict[str, list[str]] = {}
     for p in json.loads((ROOT / "data/app-tables.json").read_text(encoding="utf-8"))["properties"]:
-        nid = str(p.get("nuitee_hotel_id") or "").strip()
-        if nid and p["id"] not in skip:
+        fix = fixes.get(p["id"], {})
+        nid = str((fix["nuitee_hotel_id"] if "nuitee_hotel_id" in fix else p.get("nuitee_hotel_id")) or "").strip()
+        if nid and p["id"] not in skip and p["id"] not in asked:
             (control if p["id"] in have else missing).setdefault(nid, []).append(p["id"])
     every = max(1, len(control) // CONTROL)
-    ids = {**{k: control[k] for k in sorted(control)[::every][:CONTROL]}, **missing}
+    ids = missing if a.new else {**{k: control[k] for k in sorted(control)[::every][:CONTROL]}, **missing}
     nids = list(ids)
     batches = [nids[i : i + 35] for i in range(0, len(nids), 35)][: a.max or None]
     today = date.today()
