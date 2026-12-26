@@ -177,7 +177,10 @@
   })).then(function () {
     list();
     var n = new URLSearchParams(location.search).get('n'); // from the box on the home page
-    if (n) { $('f').value = n.slice(0, 9); if (flightNo()) route(); else say("That flight number doesn't look right. Try one like BA 117.", true); }
+    // Track was already pressed there, so don't ask for it twice (a link from anywhere else only fills the box in)
+    var ours = false; try { ours = new URL(document.referrer).origin === location.origin; } catch (e) {}
+    if (n && ours && !(performance.getEntriesByType && (performance.getEntriesByType('navigation')[0] || {}).type !== 'navigate')) history.replaceState(null, '', location.pathname);
+    if (n) { $('f').value = n.slice(0, 9); if (flightNo()) { if (ours && !location.search) $('form').requestSubmit(); else route(); } else say("That flight number doesn't look right. Try one like BA 117.", true); }
   });
   window.addEventListener('pageshow', function (e) { if (e.persisted) list(); });
 })();

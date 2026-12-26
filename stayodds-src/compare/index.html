@@ -111,6 +111,7 @@
 
     <nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation">
       <a href="./" class="active" id="mobileTripFinderLink">Discover Hotels</a>
+      <a href="/flight-tracker/">Track a flight</a>
       <a href="/reviews/">Hotel Reviews</a>
       <a href="/guides/">Travel Guides</a>
       <a href="./?mode=compare" id="mobileCompareLink">Compare VS &amp; Directory</a>
@@ -136,6 +137,24 @@
     <!-- ==================== DEFAULT MODE: OPTION 1 EDITORIAL DISCOVER HERO ==================== -->
     <section class="discover-hero-section is-editorial-v1" id="discoverHeroSection">
       <div class="container">
+        <!-- flight tracking comes first (Oliver, 26 Dec 2026) -->
+        <style>
+          .fly-first{position:relative;overflow:hidden;display:grid;grid-template-columns:minmax(0,1fr);gap:16px;margin:0 0 16px;padding:22px 20px;border-radius:24px;color:#fff;background:linear-gradient(to bottom left,#3F62CF 0%,#223C8C 45%,#14204F 100%)}
+          .fly-first:before{content:"";position:absolute;inset:0;background:url(/assets/flight/dot-map.png) center/cover;opacity:.16}
+          .fly-first>*{position:relative}
+          .fly-first h2{margin:0;color:#fff;font-size:clamp(28px,4vw,40px);line-height:1.05;letter-spacing:-.03em;font-weight:900}
+          .fly-first p{margin:8px 0 0;color:#E4EAFB;font-size:17px;line-height:1.4}
+          .fly-first form{display:flex;gap:8px;margin:0}
+          .fly-first input{flex:1;width:100%;min-width:0;height:56px;border:0;border-radius:18px;padding:0 18px;background:#fff;color:#0A1024;font-family:inherit;font-size:20px;font-weight:800;text-transform:uppercase}
+          .fly-first input::placeholder{color:#6F7891;font-size:20px;font-weight:600;opacity:1}
+          .fly-first button{flex:none;border:0;border-radius:18px;background:#E8501A;color:#fff;font-family:inherit;font-size:18px;font-weight:800;padding:0 26px;min-height:56px;cursor:pointer}
+          .fly-first input:focus-visible,.fly-first button:focus-visible{outline:3px solid #FFB08A;outline-offset:2px}
+          @media(min-width:800px){.fly-first{grid-template-columns:1fr minmax(360px,460px);align-items:center;padding:30px 34px}}
+        </style>
+        <div class="fly-first">
+          <div><h2>Track a flight</h2><p>See the plane on a globe and when it lands. Free, with no sign-up.</p></div>
+          <form action="/flight-tracker/"><input name="n" aria-label="Flight number" placeholder="BA 117" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="9" required /><button type="submit">Track</button></form>
+        </div>
         <div class="discover-hero-canvas is-editorial-v1" style="--hero-bg: url('../assets/banners/maldives.jpg');" data-hero-rotate="1" data-hero-base="../assets/banners/" data-hero-start="0">
           <div class="discover-hero-inner is-editorial-v1">
             <div class="hero-v1-top-row">
@@ -736,6 +755,6 @@
   <script src="../assets/stayodds-video.js?v=2" defer></script>
   <script type="module" src="../assets/compare.js?v=48"></script>
   <script src="../assets/stayodds-price-watch.js?v=1" defer></script>
-  <script src="../assets/stayodds-today.js?v=2" defer></script>
+  <script src="../assets/stayodds-today.js?v=3" defer></script>
 </body>
 </html>
