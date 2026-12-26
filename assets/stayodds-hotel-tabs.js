@@ -8,7 +8,7 @@
     { key: "scores", label: "Scores", tip: "Our filmed stay, guests and critics side by side, and how it ranks against hotels nearby", pick: ["so2-three", "guest-rank"] },
     { key: "guests", label: "What guests say", tip: "What guests love, what to know, and every review source with how we weigh it", pick: ["so2-two", "more-reviews"] },
     { key: "before", label: "Before you book", tip: "Best months to go, the room to book, tips and similar hotels to compare", pick: ["so2-section"] },
-    { key: "prices", label: "Prices", tip: "Live prices for your dates, holiday dates and partner sites", pick: ["so2-dates", "detail-ota-strip"] }
+    { key: "prices", label: "Prices", tip: "Live prices for your dates, holiday dates and partner sites", pick: ["soYear", "so2-dates", "detail-ota-strip"] }
   ];
   function find(name) {
     return document.getElementById(name) || document.querySelector("." + name);

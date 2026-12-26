@@ -138,6 +138,19 @@ def external_links_new_tab(html: str) -> str:
     return out
 
 
+def with_price_year(html: str, slug: str, year: dict) -> str:
+    """The app's "A year of prices" chart above the dates (Oliver, 26 Dec 2026). Each page carries only its own hotel's
+    year, so a visitor never downloads the whole file. Drawn by assets/stayodds-price-year.js."""
+    weeks = (year.get("h") or {}).get(slug, "")
+    spot = '<section class="so2-dates" id="so2-dates"'
+    if len(weeks) < 104 or spot not in html or 'id="soYear"' in html:
+        return html
+    perks = (year.get("p") or {}).get(slug, "")
+    extra = f' data-pd="{" ".join(year.get("pd") or [])}" data-p="{perks}"' if perks else ""
+    html = html.replace(spot, f'<section id="soYear" aria-label="A year of prices" data-from="{year["from"]}" data-y="{weeks[:104]}"{extra}></section>\n          {spot}', 1)
+    return html.replace("</body>", '  <script src="/assets/stayodds-price-year.js?v=1" defer></script>\n</body>', 1)
+
+
 def rewrite_html_for_stayodds(html: str, page_kind: str) -> str:
     """
     Transform a StayOdds HTML page into its standalone stayodds.com counterpart.
@@ -155,7 +168,7 @@ def rewrite_html_for_stayodds(html: str, page_kind: str) -> str:
 
     # languages: one small script + per-language JSON, no per-language page copies
     if ("so2-details-jump" in html or "so2-share-pills" in html) and "stayodds-hotel-tabs.js" not in html and "</body>" in html:
-        html = html.replace("</body>", '  <script src="/assets/stayodds-hotel-tabs.js?v=7" defer></script>\n</body>', 1)
+        html = html.replace("</body>", '  <script src="/assets/stayodds-hotel-tabs.js?v=8" defer></script>\n</body>', 1)
     if 'id="guest-rank"' in html and "stayodds-rank-list.js" not in html and "</body>" in html:
         html = html.replace("</body>", '  <script src="/assets/stayodds-rank-list.js?v=1" defer></script>\n</body>', 1)
     if "so2-photos" in html and "stayodds-photo-viewer.js" not in html and "</body>" in html:
@@ -640,10 +653,12 @@ def main() -> None:
 
     # 5 & 6. Render all hotel SEO pages + 19 destination guides straight from directory JSON into DIST
     hotel_count, dest_slugs = render_static_pages_from_directory(hotels, DIST, write_root_sitemap=False)
+    price_year = json.loads((ROOT / "data" / "price-year.json").read_text(encoding="utf-8"))
     for h in hotels:
         pfile = DIST / "stayodds" / h["id"] / "index.html"
         if pfile.is_file():
-            pfile.write_text(rewrite_html_for_stayodds(pfile.read_text(encoding="utf-8"), "detail"), encoding="utf-8")
+            page = rewrite_html_for_stayodds(pfile.read_text(encoding="utf-8"), "detail")
+            pfile.write_text(with_price_year(page, h["id"], price_year), encoding="utf-8")
     for dslug in dest_slugs:
         dfile = DIST / "destinations" / dslug / "index.html"
         if dfile.is_file():
