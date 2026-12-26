@@ -1,0 +1,38 @@
+name: A year of prices for hotels without one (free live lookups, run by hand)
+
+on:
+  workflow_dispatch:
+    inputs:
+      max:
+        description: Only this many batches of 35 hotels (a trial); 0 = all
+        default: "0"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: price-year-fill
+
+jobs:
+  prices:
+    runs-on: ubuntu-latest
+    timeout-minutes: 170
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0, 1, 2, 3]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python3 -u scripts/price_year_fill.py --part ${{ matrix.part }} --out fill-${{ matrix.part }}.json --max "${{ inputs.max }}"
+        env:
+          NUITEE_API_KEY: ${{ secrets.NUITEE_API_KEY }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fill-${{ matrix.part }}
+          path: fill-${{ matrix.part }}.json

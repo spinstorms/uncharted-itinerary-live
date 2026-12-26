@@ -15,6 +15,8 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 ## Now
 
+- 2026-12-26 14:10 · Claude Code (Mac) "stayodds app": a year of prices for the hotels without one: scripts/price_year_fill.py, scripts/price_year_build.py, data/price-checks.json, data/price-year.json, .github/workflows/price-year-fill.yml
+
 - 2026-12-25 23:50 · Claude Code (Mac) "stayodds app": Move your Passport (a file between iPhone and Android) added to privacy/index.html and stayodds-src/guide/index.html: DONE, files free
 
 - 2026-12-25 22:40 · Claude Code (Mac) "stayodds app": all app icons unlocked (data/app-flags.json), Passport wording in privacy/index.html and stayodds-src/guide/index.html: DONE, files free
