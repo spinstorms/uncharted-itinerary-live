@@ -1141,7 +1141,8 @@
     "arctic-lodges-hotelli-utsjoki": {
       "name": "Hotel Utsjoki",
       "lat": 69.905938,
-      "lng": 27.035115
+      "lng": 27.035115,
+      "nuitee_hotel_id": "lp279d87"
     },
     "glass-resort": {
       "official_website": "https://glassresort.fi/"
@@ -1156,7 +1157,8 @@
     },
     "nay-palad-hideaway-siargao": {
       "lat": 9.757786,
-      "lng": 126.122765
+      "lng": 126.122765,
+      "nuitee_hotel_id": "lp8ac59"
     },
     "sonora-resort-relais-chateaux": {
       "lat": 50.381879,
@@ -1164,7 +1166,8 @@
     },
     "aya-estate-relais-chateaux": {
       "lat": 41.486,
-      "lng": 23.3667
+      "lng": 23.3667,
+      "nuitee_hotel_id": "lp1fcef7"
     },
     "riverview-ranch-retreat-western-adventures": {
       "lat": 47.014134,
@@ -1176,7 +1179,8 @@
     },
     "hacienda-vison-hotel": {
       "lat": 34.459484,
-      "lng": 136.511525
+      "lng": 136.511525,
+      "nuitee_hotel_id": "lp655814fb"
     },
     "shamwari-private-game-reserve": {
       "lat": -33.47791,
@@ -1184,23 +1188,28 @@
     },
     "the-marlborough-boutique-hotel-vineyard": {
       "lat": -41.471426,
-      "lng": 173.909484
+      "lng": 173.909484,
+      "nuitee_hotel_id": "lp5ab6c"
     },
     "villa-spalletti-trivelli-dimora-d-epoca": {
       "lat": 41.899125,
-      "lng": 12.488464
+      "lng": 12.488464,
+      "nuitee_hotel_id": "lp6ec24"
     },
     "hotel-el-vicenc-de-la-mar-adults-only-12": {
       "lat": 39.919849,
-      "lng": 3.056419
+      "lng": 3.056419,
+      "nuitee_hotel_id": "lp655754ab"
     },
     "design-hotel-i-restoran-navis": {
       "lat": 45.355651,
-      "lng": 14.326805
+      "lng": 14.326805,
+      "nuitee_hotel_id": "lp7dc8e"
     },
     "hotel-hirschen-fine-hotel-restaurant-spa-schwarzenberg": {
       "lat": 47.413898,
-      "lng": 9.852104
+      "lng": 9.852104,
+      "nuitee_hotel_id": "lp42ca1"
     },
     "magee-homestead": {
       "lat": 41.349179,
@@ -1220,15 +1229,18 @@
     },
     "ponte-vedra-inn-club": {
       "lat": 30.242357,
-      "lng": -81.379593
+      "lng": -81.379593,
+      "nuitee_hotel_id": "lp30f44"
     },
     "bellagio-hotel-casino": {
       "lat": 36.113115,
-      "lng": -115.177007
+      "lng": -115.177007,
+      "nuitee_hotel_id": "lp1d30e"
     },
     "es-saadi-marrakech-resort-palace": {
       "lat": 31.622446,
-      "lng": -8.004326
+      "lng": -8.004326,
+      "nuitee_hotel_id": "lp40cb9"
     },
     "takanawa-hanakohro": {
       "lat": 35.631734,
@@ -1236,11 +1248,13 @@
     },
     "beaverbrook-surrey": {
       "lat": 51.277068,
-      "lng": -0.312063
+      "lng": -0.312063,
+      "nuitee_hotel_id": "lpa41c3"
     },
     "levin-iglut-golden-crown": {
       "lat": 67.78731,
-      "lng": 24.892487
+      "lng": 24.892487,
+      "nuitee_hotel_id": "lp6568728e"
     },
     "trump-international-hotel-tower-new-york": {
       "lat": 40.769147,
@@ -1266,7 +1280,8 @@
     "holmen-husky-lodge": {
       "lat": 69.940482,
       "lng": 23.273134,
-      "city": "Alta"
+      "city": "Alta",
+      "nuitee_hotel_id": "lp655bf252"
     },
     "singita-sweni": {
       "lat": -24.453851,
@@ -1294,7 +1309,8 @@
     },
     "roset-hotel-residence": {
       "lat": 48.142629,
-      "lng": 17.114005
+      "lng": 17.114005,
+      "nuitee_hotel_id": "lp43912"
     },
     "emirates-one-only-wolgan-valley": {
       "lat": -33.253637,
@@ -1314,7 +1330,8 @@
     },
     "ermitage-wellness-spa-hotel": {
       "lat": 46.503596,
-      "lng": 7.288098
+      "lng": 7.288098,
+      "nuitee_hotel_id": "lp468d4"
     },
     "la-lancha": {
       "lat": 17.016855,
@@ -1322,7 +1339,8 @@
     },
     "casa-mae-hotel": {
       "lat": 37.103012,
-      "lng": -8.675273
+      "lng": -8.675273,
+      "nuitee_hotel_id": "lpa202e"
     },
     "blantyre": {
       "lat": 42.336778,
@@ -1334,7 +1352,8 @@
     },
     "trump-international-hotel-tower-chicago": {
       "lat": 41.888863,
-      "lng": -87.626475
+      "lng": -87.626475,
+      "nuitee_hotel_id": "lp3ee08"
     },
     "rakkojae-seoul-main-hanok": {
       "lat": 37.580063,
@@ -1366,7 +1385,8 @@
     },
     "makanyi-private-game-lodge-luxury-safari-south-africa": {
       "lat": -24.470691,
-      "lng": 31.254307
+      "lng": 31.254307,
+      "nuitee_hotel_id": "lp656d13be"
     },
     "somalisa-camp": {
       "lat": -19.044937,
@@ -1378,7 +1398,8 @@
     },
     "lux-south-ari-atoll": {
       "lat": 3.498379,
-      "lng": 72.895576
+      "lng": 72.895576,
+      "nuitee_hotel_id": "lp3c239"
     },
     "wilderness-bisate": {
       "lat": -1.444295,
@@ -1386,7 +1407,8 @@
     },
     "gesundheitszentrum-park-igls": {
       "lat": 47.231081,
-      "lng": 11.406191
+      "lng": 11.406191,
+      "nuitee_hotel_id": "lp6571a998"
     },
     "lotte-hotel-st-petersburg": {
       "lat": 59.931515,
@@ -1394,11 +1416,13 @@
     },
     "the-lodge-at-sea-island-golf-club": {
       "lat": 31.138384,
-      "lng": -81.405668
+      "lng": -81.405668,
+      "nuitee_hotel_id": "lp226bab"
     },
     "verina-astra-hotel": {
       "lat": 36.981855,
-      "lng": 24.734159
+      "lng": 24.734159,
+      "nuitee_hotel_id": "lp897f3"
     },
     "acqualina-resort-residences-on-the-beach": {
       "lat": 25.940795,
@@ -1411,11 +1435,13 @@
     },
     "hotel-amade-chateau": {
       "lat": 47.938101,
-      "lng": 17.60334
+      "lng": 17.60334,
+      "nuitee_hotel_id": "lp5ccd1"
     },
     "la-posta-vecchia-hotel-ladispoli": {
       "lat": 41.932797,
-      "lng": 12.104449
+      "lng": 12.104449,
+      "nuitee_hotel_id": "lpad33f"
     },
     "savute-elephant-lodge-a-belmond-safari-botswana": {
       "lat": -18.569277,
@@ -1423,7 +1449,8 @@
     },
     "adaaran-select-hudhuranfushi": {
       "lat": 4.348893,
-      "lng": 73.61844
+      "lng": 73.61844,
+      "nuitee_hotel_id": "lp43257"
     },
     "hotel-capo-d-orso-thalasso-spa": {
       "lat": 41.169371,
@@ -1431,7 +1458,8 @@
     },
     "le-blanc-spa-resort-cancun-all-inclusive-adults-only": {
       "lat": 21.125385,
-      "lng": -86.752624
+      "lng": -86.752624,
+      "nuitee_hotel_id": "lp1d505"
     },
     "winvian": {
       "lat": 41.696865,
@@ -1455,7 +1483,8 @@
     },
     "tivoli-carvoeiro-algarve-resort": {
       "lat": 37.094191,
-      "lng": -8.459514
+      "lng": -8.459514,
+      "nuitee_hotel_id": "lp3574c"
     },
     "peppers-noosa-resort-villas": {
       "lat": -26.391699,
@@ -1463,7 +1492,8 @@
     },
     "beana-laponia": {
       "lat": 66.907055,
-      "lng": 25.382565
+      "lng": 25.382565,
+      "nuitee_hotel_id": "lp655a5ea0"
     },
     "barcelo-maya-riviera": {
       "lat": 20.4896985,
@@ -1652,6 +1682,24 @@
     },
     "ryotei-hanzuiryo": {
       "nuitee_hotel_id": "lp1d4d31"
+    },
+    "lyngen-north": {
+      "nuitee_hotel_id": "lpb6b8c"
+    },
+    "arctic-panorama-lodge": {
+      "nuitee_hotel_id": "lp704ce"
+    },
+    "northern-lights-village-levi": {
+      "nuitee_hotel_id": "lp18dd2d"
+    },
+    "ballyvolane-house": {
+      "nuitee_hotel_id": "lpf686f"
+    },
+    "como-laucala-island-fiji": {
+      "nuitee_hotel_id": "lp65892388"
+    },
+    "backstage-hotel-vernissage": {
+      "nuitee_hotel_id": "lp5e636"
     }
   },
   "property_facts": {

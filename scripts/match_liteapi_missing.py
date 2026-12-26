@@ -32,6 +32,10 @@ CORR = ROOT / "data" / "property-corrections.json"
 REVIEW = ROOT / "data" / "liteapi-match-review.json"
 
 
+# looked at by eye on 26 Dec 2026: the rule picks a neighbour or a private flat for these
+NEVER = {"palazzo-portinari-salviati-residenza-depoca", "maia-resort-quy-nhon", "hotel-and-spa-du-castellet", "the-ritz-carlton-key-biscayne-miami", "encore-wynn-vegas"}
+
+
 def _num(x):
     try:
         return float(x)
@@ -131,7 +135,7 @@ def main() -> int:
 
     with ThreadPoolExecutor(max_workers=6) as ex:
         results = list(ex.map(job, todo))
-    deny = set(os.environ.get("DENY", "").split(",")) - {""}
+    deny = (set(os.environ.get("DENY", "").split(",")) - {""}) | NEVER
     linked, review = 0, {}
     for h, m in results:
         if m.get("ok") and m["nuiteeId"] not in used and h["id"] not in deny:
