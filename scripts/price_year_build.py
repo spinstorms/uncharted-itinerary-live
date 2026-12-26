@@ -150,7 +150,10 @@ def publish(today: date | None = None) -> dict:
         known = {}
     h = {}
     for slug in sorted(set(base) | set(checks) | set(partner)):
-        w = believable(fill_partner(merge(base.get(slug), checks.get(slug) or {}, start), partner.get(slug) or {}, start), (known.get(slug) or {}).get("nightlyGbp"))
+        # new prices never cost a hotel its chart (five lost theirs on 26 Dec 2026): when the mix looks odd, the partner's
+        # weeks are left out, then the live ones too
+        usual, own = (known.get(slug) or {}).get("nightlyGbp"), merge(base.get(slug), checks.get(slug) or {}, start)
+        w = believable(fill_partner(own, partner.get(slug) or {}, start), usual) or believable(own, usual) or believable(merge(base.get(slug), {}, start), usual)
         if not w:
             continue
         s = "".join(enc(v) for v in w)
