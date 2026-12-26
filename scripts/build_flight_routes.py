@@ -5,11 +5,12 @@ the city airports?"). Source: github.com/vradarserver/standing-data, CC0 (public
   curl -L -o /tmp/v.zip https://github.com/vradarserver/standing-data/archive/refs/heads/main.zip && unzip /tmp/v.zip -d /tmp/v
   python3 scripts/build_flight_routes.py /tmp/v/standing-data-main
 
+A second argument is the notes of flight_seen.py (branch "flight-seen"): a number not heard flying for five weeks is left out.
 Writes assets/flight/routes/<first two letters>.json = {"LHR": {"SIN": "BA11 QF2 SQ305", "SYD": "QF2/SIN"}} ("/SIN": stops at
 Singapore) and assets/flight/cities.json = [[code, city, airport name, country, number of flights], ...], busiest first.
 Only numbers people see on a ticket: passenger airlines whose logo we have, no letters after the number (radio names only), no
 positioning or charter numbers. Some are out of date or missing, and the pages say so."""
-import collections, csv, glob, json, os, re, sys
+import collections, csv, datetime, glob, json, math, os, re, sys
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 SRC = sys.argv[1]
@@ -57,18 +58,59 @@ for r in rows("routes"):
         for j in range(i + 1, len(stops)):
             if a != stops[j]:
                 pairs[a][stops[j]].add((line[0], int(n), "/".join(stops[i + 1:j])))
+
+
+# numbers that have stopped flying (Oliver, 26 Dec 2026). Careful on purpose: only after listening on 30 of the last days for
+# five weeks; only where that kind of plane of that airline calls its real number (British Airways' short flights mostly use
+# letters, so silence says nothing there); and only when at least four in ten of its numbers of that kind have been heard
+def gone(notes, pairs, lines, today):
+    if len(notes.get("days", [])) < 30 or (today - datetime.date.fromisoformat(notes["since"])).days < 35:
+        return set()
+    cut = (today - datetime.timedelta(days=35)).isoformat()
+    call = {}
+    for code, (c, _) in lines.items():
+        call[c] = code
+    far = collections.defaultdict(float)
+    for a, to in pairs.items():
+        for b, got in to.items():
+            p, q = [[math.radians(v) for v in ours[x][:2]] for x in (a, b)]
+            d = 12742 * math.asin(math.sqrt(math.sin((q[0] - p[0]) / 2) ** 2 + math.cos(p[0]) * math.cos(q[0]) * math.sin((q[1] - p[1]) / 2) ** 2))
+            for c, n, via in got:
+                if not via:
+                    far[(c, n)] = max(far[(c, n)], d)
+    kinds = collections.defaultdict(list)
+    for (c, n), d in far.items():
+        kinds[(c, "big" if d > 5500 else "small")].append((n, notes["seen"].get(f"{call.get(c)}{n}", "") >= cut))
+    out = set()
+    for (c, kind), l in kinds.items():
+        num, let = notes.get("mix", {}).get(call.get(c), {}).get(kind, [0, 0])
+        if num >= 50 and let <= 0.1 * (num + let) and sum(h for _, h in l) >= 0.4 * len(l):
+            out |= {(c, n) for n, h in l if not h}
+    return out
+
+
+drop = set()
+if len(sys.argv) > 2:
+    drop = gone(json.load(open(sys.argv[2])), pairs, lines, datetime.date.today())
 files = collections.defaultdict(dict)
 busy = collections.Counter()
 for a, to in pairs.items():
     for b, got in to.items():
         small = {c for c, n, _ in got if n < 1000}
         # cargo and extra flights carry 7000 and up at airlines that also fly this route under a normal number
-        keep = sorted(x for x in got if not (x[1] >= 7000 and x[0] in small))
+        keep = sorted(x for x in got if (x[0], x[1]) not in drop and not (x[1] >= 7000 and x[0] in small))
+        if not keep:
+            continue
         # the airline with the most flights on the route first
         many = collections.Counter(x[0] for x in keep)
         keep.sort(key=lambda x: (-many[x[0]], x))
         files[a[:2]].setdefault(a, {})[b] = " ".join(f"{c}{n}" + (f"/{v}" if v else "") for c, n, v in keep)
         busy[a] += len(keep); busy[b] += len(keep)
+# a broken download or a silly result must never empty the list
+was = sum(len(v.split()) for f in glob.glob(OUT + "/*.json") for a in json.load(open(f)).values() for v in a.values())
+now = sum(len(v.split()) for f in files.values() for a in f.values() for v in a.values())
+if now < 0.7 * was:
+    sys.exit(f"only {now} flights now and {was} before: nothing written")
 os.makedirs(OUT, exist_ok=True)
 for f in os.listdir(OUT):
     os.remove(os.path.join(OUT, f))
@@ -80,4 +122,4 @@ for k, v in files.items():
 cities = [[c, ours[c][5], ours[c][2], ours[c][3], n] for c, n in busy.most_common() if n >= 2]
 s = json.dumps(cities, ensure_ascii=False, separators=(",", ":"))
 open(os.path.join(ROOT, "assets/flight/cities.json"), "w").write(s)
-print(len(files), "files", size // 1024, "KB, biggest", max(os.path.getsize(os.path.join(OUT, f)) for f in os.listdir(OUT)) // 1024, "KB;", len(cities), "airports", len(s) // 1024, "KB;", len(lines), "airlines")
+print(len(files), "files", size // 1024, "KB, biggest", max(os.path.getsize(os.path.join(OUT, f)) for f in os.listdir(OUT)) // 1024, "KB;", len(cities), "airports; left out as not flying:", len(drop), ";", len(s) // 1024, "KB;", len(lines), "airlines")

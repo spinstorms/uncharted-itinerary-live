@@ -1,0 +1,67 @@
+# Free check of the flight list against planes really in the air (Oliver, 26 Dec 2026: "do a free daily check ... in the
+# cloud"). Every three hours: which flight numbers are flying (scripts/flight_seen.py), noted on the branch "flight-seen".
+# Once a day: the newest public route list, without the numbers that have stopped flying, goes on the site if it changed.
+name: Flight list check
+
+on:
+  schedule:
+    - cron: "23 */3 * * *"
+  workflow_dispatch:
+    inputs:
+      rebuild:
+        description: "Also rebuild the list now"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: flight-seen
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Listen
+        run: |
+          mkdir -p /tmp/seen
+          if git ls-remote --exit-code origin refs/heads/flight-seen >/dev/null; then
+            git fetch -q --depth 1 origin flight-seen && git show FETCH_HEAD:seen.json > /tmp/seen/seen.json
+          fi
+          python3 scripts/flight_seen.py /tmp/seen/seen.json
+      - name: Keep the notes
+        run: |
+          cd /tmp/seen && printf '%s\n' "Radio names of flights heard in the air and the last day each was heard. Data: adsb.lol, ODbL 1.0 (opendatacommons.org/licenses/odbl). Written by .github/workflows/flight-seen.yml; only ever one commit." > README.md
+          rm -rf .git && git init -q && git config user.name "github-actions[bot]" && git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add seen.json README.md && git commit -qm "Flights heard in the air" 
+          git push -qf "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:refs/heads/flight-seen
+      - name: Is it time to rebuild the list?
+        id: time
+        run: |
+          H=$(date -u +%H)
+          if [ "${{ inputs.rebuild }}" = "true" ] || { [ "${{ github.event_name }}" = "schedule" ] && [ "$H" -ge 3 ] && [ "$H" -lt 6 ]; }; then echo "go=yes" >> "$GITHUB_OUTPUT"; fi
+      - name: Rebuild the list
+        id: list
+        if: steps.time.outputs.go == 'yes'
+        run: |
+          curl -sfL --retry 3 -o /tmp/v.zip https://github.com/vradarserver/standing-data/archive/refs/heads/main.zip
+          mkdir -p /tmp/v && unzip -q /tmp/v.zip -d /tmp/v
+          python3 scripts/build_flight_routes.py /tmp/v/standing-data-main /tmp/seen/seen.json
+          git config user.name "github-actions[bot]" && git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/flight/routes assets/flight/cities.json
+          if git diff --cached --quiet; then echo "no change"; exit 0; fi
+          git commit -qm "Flight list: today's routes, checked against planes in the air"
+          for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && { echo "pushed=yes" >> "$GITHUB_OUTPUT"; exit 0; }; sleep 10; done
+          exit 1
+      - name: Publish
+        if: steps.list.outputs.pushed == 'yes'
+        run: gh workflow run publish-stayodds.yml --ref main
