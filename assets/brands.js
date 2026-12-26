@@ -340,7 +340,7 @@ function renderPillarLeaderboard() {
                 <td><span class="table-rank-pill is-key" style="font-size:13px;">${escapeHtml(formatPersonalScore(h.scores[key]))} / 5</span></td>
                 <td><strong>${escapeHtml(o.personalScoreLabel || "—")}</strong></td>
                 <td><strong>${o.greatStayOdds != null ? `${o.greatStayOdds}%` : "Live"}</strong></td>
-                <td style="max-width:340px;font-size:12.5px;color:#334155;">${escapeHtml(tip.slice(0, 150))}${tip.length > 150 ? "…" : ""}</td>
+                <td style="max-width:340px;font-size:12.5px;color:#334155;">${escapeHtml(tip)}</td>
                 <td style="white-space:nowrap;">
                   <a class="btn btn-primary" style="padding:6px 10px;font-size:12px;" href="../stayodds/${encodeURIComponent(h.id)}/">Open</a>
                   <a class="btn btn-outline" style="padding:6px 10px;font-size:12px;" href="../compare/?a=${encodeURIComponent(h.id)}">VS</a>

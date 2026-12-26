@@ -5878,5 +5878,70 @@
   "fa": "مقایسه با نقشه در وب‌سایت هم کار می‌کند. باز کنید",
   "zh-Hans": "网站上也可以对比酒店，并带地图。打开",
   "ko": "비교는 웹사이트에서도 지도와 함께 쓸 수 있어요. 열기"
+ },
+ "Good weather costs more here: about £{0} a night above usual.": {
+  "ar": "الطقس الجيد أغلى هنا: أعلى من المعتاد بنحو £{0} لليلة.",
+  "de": "Gutes Wetter kostet hier mehr: etwa £{0} pro Nacht über dem Üblichen.",
+  "es": "Aquí el buen tiempo cuesta más: unos £{0} por noche por encima de lo habitual.",
+  "fa": "اینجا هوای خوب گران‌تر است: هر شب حدود £{0} بیشتر از معمول.",
+  "fr": "Ici, le beau temps coûte plus cher : environ £{0} de plus par nuit que d’habitude.",
+  "id": "Cuaca baik lebih mahal di sini: sekitar £{0} per malam di atas biasanya.",
+  "it": "Qui il bel tempo costa di più: circa £{0} a notte in più del solito.",
+  "ja": "ここでは天気の良い時期は高めです。1泊あたり普段より約£{0}高くなります。",
+  "ko": "이곳은 날씨가 좋을 때 더 비쌉니다. 1박에 평소보다 약 £{0} 비쌉니다.",
+  "pt-BR": "Aqui o bom tempo custa mais: cerca de £{0} por noite acima do normal.",
+  "zh-Hans": "这里天气好时更贵：每晚比平时贵约 £{0}。"
+ },
+ "Good weather, and about £{0} a night less than usual.": {
+  "ar": "طقس جيد، وأقل من المعتاد بنحو £{0} لليلة.",
+  "de": "Gutes Wetter und etwa £{0} weniger pro Nacht als üblich.",
+  "es": "Buen tiempo y unos £{0} menos por noche de lo habitual.",
+  "fa": "هوای خوب، و هر شب حدود £{0} کمتر از معمول.",
+  "fr": "Beau temps, et environ £{0} de moins par nuit que d’habitude.",
+  "id": "Cuaca baik, dan sekitar £{0} per malam lebih murah dari biasanya.",
+  "it": "Bel tempo e circa £{0} in meno a notte rispetto al solito.",
+  "ja": "天気が良く、1泊あたり普段より約£{0}安くなります。",
+  "ko": "날씨가 좋고, 1박에 평소보다 약 £{0} 저렴합니다.",
+  "pt-BR": "Bom tempo e cerca de £{0} a menos por noite do que o normal.",
+  "zh-Hans": "天气好，每晚比平时便宜约 £{0}。"
+ },
+ "Est. £{0}": {
+  "ar": "تقديري £{0}",
+  "de": "Ca. {0} £",
+  "es": "Est. {0} £",
+  "fa": "تقریبی {0} پوند",
+  "fr": "Env. {0} £",
+  "id": "Perk. £{0}",
+  "it": "Circa {0} £",
+  "ja": "概算 £{0}",
+  "ko": "약 £{0}",
+  "pt-BR": "Est. £{0}",
+  "zh-Hans": "约 £{0}"
+ },
+ "ESTIMATED TRIP BUDGET ({s})": {
+  "ar": "ميزانية الرحلة التقديرية ({s})",
+  "de": "GESCHÄTZTES REISEBUDGET ({s})",
+  "es": "PRESUPUESTO ESTIMADO DEL VIAJE ({s})",
+  "fa": "بودجهٔ تقریبی سفر ({s})",
+  "fr": "BUDGET ESTIMÉ DU VOYAGE ({s})",
+  "id": "PERKIRAAN ANGGARAN PERJALANAN ({s})",
+  "it": "BUDGET STIMATO DEL VIAGGIO ({s})",
+  "ja": "旅行予算の概算（{s}）",
+  "ko": "예상 여행 예산({s})",
+  "pt-BR": "ORÇAMENTO ESTIMADO DA VIAGEM ({s})",
+  "zh-Hans": "行程预算估算（{s}）"
+ },
+ "LIVE + ESTIMATED TRIP BUDGET ({s})": {
+  "ar": "ميزانية الرحلة المباشرة والتقديرية ({s})",
+  "de": "LIVE- UND GESCHÄTZTES REISEBUDGET ({s})",
+  "es": "PRESUPUESTO EN DIRECTO Y ESTIMADO ({s})",
+  "fa": "بودجهٔ زنده و تقریبی سفر ({s})",
+  "fr": "BUDGET EN DIRECT ET ESTIMÉ ({s})",
+  "id": "ANGGARAN LANGSUNG DAN PERKIRAAN ({s})",
+  "it": "BUDGET LIVE E STIMATO ({s})",
+  "ja": "最新料金と概算の旅行予算（{s}）",
+  "ko": "실시간 및 예상 여행 예산({s})",
+  "pt-BR": "ORÇAMENTO AO VIVO E ESTIMADO ({s})",
+  "zh-Hans": "实时与估算行程预算（{s}）"
  }
 }

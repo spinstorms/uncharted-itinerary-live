@@ -86,6 +86,7 @@ import { TRAVEL_STYLES, matchesTravelStyle } from "./stayodds-categories.js?v=3"
 import { awardLinkAttrs, awardListHref, awardShortLabel, awardTag } from "./stayodds-awards.js?v=1";
 import { compareFactPills, compareFacts, compareVerdict, extractTopKeyFacts, loadShareFacts } from "./stayodds-share-card.js?v=14";
 import { didYouMeanHtml } from "./stayodds-suggest.js?v=1";
+import { mountCompareWeather } from "./stayodds-compare-weather.js?v=1";
 import { mountCompareMap, neighboursHtml, word } from "./stayodds-compare-map.js?v=1";
 import { renderCompareInsights } from "./stayodds-compare-insights.js?v=3";
 import { svgIcon, ytOverlay, ytWatchBtn, ytStaticOverlay } from "./stayodds-icons.js?v=2";
@@ -800,6 +801,8 @@ function showCompareMap(compared) {
   mapFor = key;
   stopMap?.();
   stopMap = mountCompareMap(el, compared.map((h) => ({ id: h.id, name: h.name, location: h.location, country: h.country, lat: h.lat, lng: h.lng, pct: getOdds(h).greatStayOdds })));
+  const wx = qs("#h2hWeather");
+  if (wx) mountCompareWeather(wx, compared);
   const near = qs("#h2hNeighbours");
   if (near) near.innerHTML = neighboursHtml(state.hotels, compared.map((h) => h.id), (h) => resolveThumb(h.thumbnail), (h) => getOdds(h).greatStayOdds);
 }

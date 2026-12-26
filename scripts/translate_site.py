@@ -457,7 +457,14 @@ def shards(dist: Path) -> None:
             k = iter(range(99))
             return numre.sub(lambda m_: "{%d}" % next(k), x)
 
-        page_pats = {numify(s0) for s0 in counts if any(len(n.replace(",", "")) >= 3 for n in numre.findall(s0))}
+        page_pats: dict[str, set[str]] = {}
+        for pk, strs in pages.items():
+            for s0 in strs:
+                if any(len(n.replace(",", "")) >= 3 for n in numre.findall(s0)):
+                    page_pats.setdefault(numify(s0), set()).add(pk)
+        # a sentence that belongs to a few pages (one hotel's own answers) goes with those pages only. All 4,700 of them
+        # used to sit in common.json (7.5 MB), which every page and every opening of the app in that language loads.
+        pat_pages: dict[str, dict[str, str]] = {}
         for s0, t0 in cache.items():
             if not t0 or t0 == s0 or not re.search(r"\d{3}|\d,\d{3}", s0):
                 continue
@@ -473,12 +480,16 @@ def shards(dist: Path) -> None:
                 else:
                     ok = False
                     break
-            if ok:
+            if ok and len(page_pats[pat]) >= COMMON_MIN_PAGES:
                 common[pat] = t1
+            elif ok:
+                for pk in page_pats[pat]:
+                    pat_pages.setdefault(pk, {})[pat] = t1
         (out / "common.json").write_text(json.dumps(common, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
         n = 0
         for pk, strs in pages.items():
             d = {s: cache[s] for s in strs if s in cache and s not in common_keys and cache[s] != s}
+            d.update(pat_pages.get(pk, {}))
             if d:
                 (out / "p" / f"{pk}.json").write_text(json.dumps(d, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
                 n += 1

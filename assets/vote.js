@@ -49,7 +49,7 @@
     Promise.all([facts, logos]).then(function (r) { draw(ids, (r[0] && (r[0].hotels || r[0])) || {}, pick(ids, r[1]), !r[0]); });
   }
   function pick(ids, d) { var o = {}; ids.forEach(function (i) { var u = d && d.h && d.h[i] != null && d.l[d.h[i]]; if (u) o[i] = u; }); return o; }
-  (CODES.indexOf(LANG) < 0 ? Promise.resolve() : get('/assets/vote-words.json?v=1').then(function (d) {
+  (CODES.indexOf(LANG) < 0 ? Promise.resolve() : get('/assets/vote-words.json?v=2').then(function (d) {
     W = (d && d[LANG]) || {}; document.documentElement.lang = LANG; if (LANG === 'ar' || LANG === 'fa') document.documentElement.dir = 'rtl';
     document.title = T('Which hotel would you pick?') + ' · StayOdds'; document.querySelectorAll('[data-t]').forEach(function (e) { e.textContent = T(e.textContent.trim()); });
   })).then(run);

@@ -151,6 +151,45 @@ def with_price_year(html: str, slug: str, year: dict) -> str:
     return html.replace("</body>", '  <script src="/assets/stayodds-price-year.js?v=1" defer></script>\n</body>', 1)
 
 
+_MONTHS = "jan feb mar apr may jun jul aug sep oct nov dec".split()
+
+
+def good_months(label: str, high: list, rain: list) -> list:
+    """The months we call best for this place, without any the records show to be very wet (0 = January). The same rule as
+    goodMonths and monthsFromLabel in the app (lib/climateMath.ts, lib/insights.ts)."""
+    if re.search("year-round", label, re.I):
+        best = set(range(12))
+    else:
+        best = set()
+        for a, b in re.findall(r"([A-Z][a-z]{2})\s*[–-]\s*([A-Z][a-z]{2})", label):
+            if a.lower() in _MONTHS and b.lower() in _MONTHS:
+                k, end = _MONTHS.index(a.lower()), _MONTHS.index(b.lower())
+                best.add(k)
+                while k != end:
+                    k = (k + 1) % 12
+                    best.add(k)
+        best = best or {2, 3, 4, 8, 9, 10}
+    mid = sorted(rain)[6]
+    return [m for m in sorted(best) if not (rain[m] > 150 and rain[m] > mid * 1.5 and high[m] > 8)]
+
+
+def with_weather_year(html: str, hotel: dict, climate: dict) -> str:
+    """The app's "Weather through the year" under the year of prices (Oliver, 26 Dec 2026). Only this hotel's own 24
+    figures. Drawn by assets/stayodds-weather-year.js, which has to run before the price chart's script."""
+    row = climate.get(hotel["id"])
+    spot = '<section class="so2-dates" id="so2-dates"'
+    if not row or spot not in html or 'id="soWx"' in html:
+        return html
+    from build_stayodds_site import get_best_months_py
+
+    nums = lambda v: ",".join(map(str, v))  # noqa: E731
+    best = nums(good_months(get_best_months_py(hotel)[0], *row))
+    html = html.replace(spot, f'<section id="soWx" aria-label="Weather through the year" data-t="{nums(row[0])}" data-r="{nums(row[1])}" data-b="{best}"></section>\n          {spot}', 1)
+    script = '  <script src="/assets/stayodds-weather-year.js?v=1" defer></script>\n'
+    price = '  <script src="/assets/stayodds-price-year.js'
+    return html.replace(price, script + price, 1) if price in html else html.replace("</body>", script + "</body>", 1)
+
+
 def rewrite_html_for_stayodds(html: str, page_kind: str) -> str:
     """
     Transform a StayOdds HTML page into its standalone stayodds.com counterpart.
@@ -570,7 +609,7 @@ def main() -> None:
         if (DIST / "assets" / new_name).exists():
             shutil.copy2(DIST / "assets" / new_name, DIST / "assets" / old_name)
     (DIST / "data").mkdir(parents=True, exist_ok=True)
-    for jf in ("stayodds-index.json", "stayodds-directory.json", "stayodds-visited.json", "price-snapshots.json", "price-year.json", "airline-logo-files.json", "country-photos.json", "app-flags.json"):
+    for jf in ("stayodds-index.json", "stayodds-directory.json", "stayodds-visited.json", "price-snapshots.json", "price-year.json", "climate-year.json", "airline-logo-files.json", "country-photos.json", "app-flags.json"):
         src = ROOT / "data" / jf
         if src.exists():
             shutil.copy2(src, DIST / "data" / jf)
@@ -665,11 +704,12 @@ def main() -> None:
     # 5 & 6. Render all hotel SEO pages + 19 destination guides straight from directory JSON into DIST
     hotel_count, dest_slugs = render_static_pages_from_directory(hotels, DIST, write_root_sitemap=False)
     price_year = json.loads((ROOT / "data" / "price-year.json").read_text(encoding="utf-8"))
+    climate = json.loads((ROOT / "data" / "climate-year.json").read_text(encoding="utf-8"))["h"]
     for h in hotels:
         pfile = DIST / "stayodds" / h["id"] / "index.html"
         if pfile.is_file():
             page = rewrite_html_for_stayodds(pfile.read_text(encoding="utf-8"), "detail")
-            pfile.write_text(with_price_year(page, h["id"], price_year), encoding="utf-8")
+            pfile.write_text(with_weather_year(with_price_year(page, h["id"], price_year), h, climate), encoding="utf-8")
     for dslug in dest_slugs:
         dfile = DIST / "destinations" / dslug / "index.html"
         if dfile.is_file():
@@ -992,7 +1032,7 @@ def main() -> None:
                 text = re.sub(r'(<nav class="mobile-nav" id="mobileNav"[^>]*>)', r'\1<a href="/app/">Get the StayOdds app</a>', text, count=1)
         missing = [(h, t) for h, t in foot_links if f'href="{h}"' not in text.split("<footer", 1)[-1]] if "<footer" in text else foot_links
         if missing:
-            links = "".join(f'<a href="{h}">{t}</a>' for h, t in missing)
+            links = "".join(f'<a href="{h}" data-t>{t}</a>' for h, t in missing)
             if '<div class="footer-links">' in text:
                 text = text.replace('<div class="footer-links">', '<div class="footer-links">' + links, 1)
             elif "</footer>" in text:
