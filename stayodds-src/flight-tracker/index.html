@@ -36,6 +36,9 @@
     label { display: block; min-width: 0; font-size: 15px; font-weight: 700; color: #DCE4FB; }
     input { display: block; width: 100%; min-width: 0; height: 54px; margin-top: 6px; padding: 0 13px; border: 0; border-radius: 14px; background: #fff; color: #0A1024; font-family: inherit; font-size: 20px; font-weight: 800; -webkit-appearance: none; appearance: none; }
     input[type=date], input[type=time] { font-size: 17px; text-align: start; } input[type=date] { padding: 0 8px 0 12px; } @media (max-width: 420px) { input[type=date] { font-size: 16px; letter-spacing: -.02em; padding: 0 4px 0 10px; } } input::placeholder { color: #69728F; font-weight: 600; }
+    /* Safari draws the date at the top left of a tall box unless its inside fills the box */
+    input::-webkit-date-and-time-value { min-height: 54px; line-height: 54px; margin: 0; text-align: start; }
+    .leg { display: block; width: 100%; margin-top: 10px; padding: 13px 15px; border: 0; border-radius: 14px; background: #fff; color: #0A1024; font-family: inherit; text-align: start; cursor: pointer; } .leg b { display: block; font-size: 18px; } .leg small { font-size: 15px; font-weight: 600; color: #47506E; }
     .code { text-transform: uppercase; } .code::placeholder { text-transform: none; }
     .hint { min-height: 1.35em; margin-top: 5px; font-size: 14px; line-height: 1.35; font-weight: 600; color: var(--sub); overflow-wrap: anywhere; }
     .say { margin: 14px 0 0; font-size: 16px; line-height: 1.4; font-weight: 700; } .say.bad { color: #FFD0A8; }
@@ -64,7 +67,7 @@
     <header><a class="brand" href="/"><img src="/assets/stayodds-logo.png?v=5" alt="" width="36" height="36" /><span translate="no">StayOdds<span>.</span></span></a></header>
     <section class="top">
       <h1 data-t>Track a flight</h1>
-      <p class="lead" data-t>Type the flight number and we find the airports. Add the times from your booking to see the plane on the globe.</p>
+      <p class="lead" data-t>Type the flight number and the date, and see the plane on the globe.</p>
     </section>
     <section class="side">
       <form id="form" novalidate>
@@ -72,7 +75,7 @@
           <label><span data-t>Flight number</span><input id="f" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="BA 117" maxlength="9" /></label>
           <label><span data-t>Date</span><input id="d" type="date" /></label>
         </div>
-        <div class="two">
+        <div class="two" id="more" hidden>
           <label><span data-t>From</span><input id="a" class="code" list="ports" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="LHR" maxlength="3" /><span class="hint" id="ah"></span></label>
           <label><span data-t>To</span><input id="b" class="code" list="ports" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="JFK" maxlength="3" /><span class="hint" id="bh"></span></label>
           <label><span data-t>Leaves</span><input id="t" type="time" /><span class="hint" data-t>Local time</span></label>
@@ -80,12 +83,13 @@
         </div>
         <datalist id="ports"></datalist>
         <p class="say" id="say" role="status" hidden></p>
+        <div id="legs"></div>
         <button class="go" type="submit" data-t>Track this flight</button>
       </form>
       <div id="mine" hidden><h2 data-t>Your flights</h2><p class="note" data-t>Kept in this browser only.</p><div id="list"></div></div>
       <a class="app" href="/app/"><img src="/assets/stayodds-logo.png?v=5" alt="" width="56" height="56" /><span data-t>Get gate changes, delays and the bag belt in the free app.</span></a>
     </section>
   </main>
-  <script src="/assets/flight/find.js?v=3"></script>
+  <script src="/assets/flight/find.js?v=4"></script>
 </body>
 </html>

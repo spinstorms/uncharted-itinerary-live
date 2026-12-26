@@ -41,6 +41,19 @@ function sharedOf(rows) {
   const g = every(rows.map((r) => r.good));
   return g.length && g.length < 10 ? { kind: "weather", months: g } : null;
 }
+/** hotels near each other share one weather (the app's sameWeather in lib/climateMath.ts: within 40 km, never over 2 degrees apart) */
+function sameWeather(rows) {
+  const out = [], R = Math.PI / 180;
+  const near = (a, b) => {
+    const [p, q] = [a.h, b.h].map((h) => [h.lat, h.lng].map((x) => (x == null || x === "" ? NaN : +x)));
+    if (!a.w || !b.w || [...p, ...q].some(Number.isNaN)) return false;
+    const x = Math.sin(((q[0] - p[0]) * R) / 2) ** 2 + Math.cos(p[0] * R) * Math.cos(q[0] * R) * Math.sin(((q[1] - p[1]) * R) / 2) ** 2;
+    return 12742 * Math.asin(Math.min(1, Math.sqrt(x))) <= 40 && a.w[0].every((t, m) => Math.abs(t - b.w[0][m]) <= 2);
+  };
+  rows.forEach((r) => { const g = out.find((l) => l.every((x) => near(x, r))); if (g) g.push(r); else out.push([r]); });
+  const mean = (l) => l[0].map((_, m) => Math.round(l.reduce((t, x) => t + x[m], 0) / l.length));
+  return out.map((l) => ({ rows: l, w: l.length === 1 ? l[0].w : [mean(l.map((r) => r.w[0])), mean(l.map((r) => r.w[1]))] }));
+}
 function runs(ms, wrap) {
   const out = [];
   ms.forEach((m) => { const l = out[out.length - 1]; if (l && l[1] === m - 1) l[1] = m; else out.push([m, m]); });
@@ -94,22 +107,28 @@ export async function mountCompareWeather(el, hotels) {
   const shared = have.length === rows.length ? sharedOf(rows) : null, three = rows.length > 2, priced = have.some((r) => r.ratios);
   const max = Math.max(1, ...have.flatMap((r) => r.w[1]));
   const unit = us ? "F" : "C", mm = us ? "inches" : "mm";
+  const groups = sameWeather(rows), twelve = [...Array(12).keys()];
+  const head = ({ h, best }) => `<div class="c-n" translate="no">${esc(h.name)}</div>` +
+    (best ? `<p class="c-b"><span>${best.kind === "both" ? "Best for price and weather" : best.kind === "least" ? "Cheapest months with good weather" : "Best months for weather"}</span>: <b>${names(best.months)}</b></p>` : "");
+  const none = ({ w, ratios }) => (w && !ratios && priced ? `<p>We do not have a year of prices for this hotel yet.</p>` : "");
+  // twelve columns: the weather, the prices, or both, over the months, with the best months outlined
+  const strips = (on, w, ratios) =>
+    `<div class="w-box">${runs(on).map((r) => `<div class="w-band" data-a="${r[0]}" data-z="${r[1]}"></div>`).join("")}` +
+    (w ? `<div class="w-g w-t">${w[0].map((x) => `<i style="background:${heat(x)}">${temp(x)}</i>`).join("")}</div>` +
+      `<div class="w-g w-r">${w[1].map((x) => `<i><em>${rain(x)}</em><u style="height:${Math.max(3, (x / max) * 40).toFixed(0)}px"></u></i>`).join("")}</div>` : "") +
+    (ratios ? `<div class="w-g w-p"${w ? "" : ' style="margin-top:0"'}>${ratios.map((r) => `<i style="background:${tint(r)}${w ? "" : ";height:16px"}"></i>`).join("")}</div>` : "") +
+    `<div class="w-g w-m">${twelve.map((m) => `<i${on.includes(m) ? ' class="on"' : ""} aria-label="${name(m, "long")}">${name(m, "narrow")}</i>`).join("")}</div></div>`;
   el.className = "cwx";
   if (lang === "ar" || lang === "fa") el.dir = "rtl"; // the months keep running left to right, as in the hotel page's card
   el.innerHTML = `<h3>Weather and price by month</h3>` +
     (shared ? `<div class="w-best"><svg width="26" height="26" viewBox="0 0 24 24" fill="#1F8C7B" aria-hidden="true"><path d="M12 2l2.9 6.3 6.8.7-5.1 4.6 1.5 6.8L12 16.9 5.9 20.4l1.5-6.8L2.3 9l6.8-.7z"/></svg><div><span>${shared.kind === "both" ? (three ? "Good for price and weather at all three" : "Good for price and weather at both") : three ? "Good weather at all three" : "Good weather at both"}</span><b>${names(shared.months)}</b></div></div>` : "") +
-    `<p>${priced ? `From the top: afternoon high (°${unit}), rain (${mm}) and price.` : `From the top: afternoon high (°${unit}) and rain (${mm}).`}</p>` +
-    rows.map(({ h, w, ratios, best }) => {
-      const on = best ? best.months : [];
-      return `<div class="c-n" translate="no">${esc(h.name)}</div>` +
-        (best ? `<p class="c-b"><span>${best.kind === "both" ? "Best for price and weather" : best.kind === "least" ? "Cheapest months with good weather" : "Best months for weather"}</span>: <b>${names(on)}</b></p>` : "") +
-        (!w ? `<p>We do not have the weather by month for this hotel yet.</p>` :
-          `<div class="w-box">${runs(on).map((r) => `<div class="w-band" data-a="${r[0]}" data-z="${r[1]}"></div>`).join("")}` +
-          `<div class="w-g w-t">${w[0].map((x) => `<i style="background:${heat(x)}">${temp(x)}</i>`).join("")}</div>` +
-          `<div class="w-g w-r">${w[1].map((x) => `<i><em>${rain(x)}</em><u style="height:${Math.max(3, (x / max) * 40).toFixed(0)}px"></u></i>`).join("")}</div>` +
-          (ratios ? `<div class="w-g w-p">${ratios.map((r) => `<i style="background:${tint(r)}"></i>`).join("")}</div>` : "") +
-          `<div class="w-g w-m">${w[0].map((_, m) => `<i${on.includes(m) ? ' class="on"' : ""} aria-label="${name(m, "long")}">${name(m, "narrow")}</i>`).join("")}</div></div>`) +
-        (w && !ratios && priced ? `<p>We do not have a year of prices for this hotel yet.</p>` : "");
+    groups.map((g, i) => {
+      const one = g.rows.length === 1 ? g.rows[0] : null, all = one ? one.best : sharedOf(g.rows);
+      const intro = !one ? `<p>Much the same weather at ${g.rows.length > 2 ? "all three" : "both"}, so here it is once: afternoon high (°${unit}) and rain (${mm}).</p>`
+        : i === groups.findIndex((x) => x.rows.length === 1) ? `<p>${priced ? `From the top: afternoon high (°${unit}), rain (${mm}) and price.` : `From the top: afternoon high (°${unit}) and rain (${mm}).`}</p>` : "";
+      return (!one && groups.length > 1 ? `<div class="c-n" translate="no">${g.rows.map((r) => esc(r.h.name)).join(", ")}</div>` : "") + intro + (one ? head(one) : "") +
+        (g.w ? strips(all ? all.months : [], g.w, one ? one.ratios : null) : `<p>We do not have the weather by month for this hotel yet.</p>`) +
+        (one ? none(one) : g.rows.map((r) => head(r) + (r.ratios ? strips(r.best ? r.best.months : [], null, r.ratios) : "") + none(r)).join(""));
     }).join("") +
     (priced ? `<div class="c-k"><span><u style="background:#1F8C7B"></u><em style="font-style:normal">Below usual</em></span><span><u style="background:#E3D8C6"></u><em style="font-style:normal">Usual</em></span><span><u style="background:#E8501A"></u><em style="font-style:normal">Above usual</em></span></div>` : "") +
     `<p>Typical weather from past years. Check the forecast before you travel.</p>` + (priced ? `<p style="margin-top:4px">Price colours are against each hotel’s own usual price.</p>` : "");

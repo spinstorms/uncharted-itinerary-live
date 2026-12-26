@@ -1,5 +1,6 @@
 /* stayodds.com/flight-tracker/ : a flight typed in by hand. The airports come from the flight number (adsbdb.com, free, the
-   same lookup as the app), the times from the person's booking. It opens the same live page as a flight shared from the app.
+   same lookup as the app), the times from our own timetable lookup when Track is pressed (Oliver, 26 Dec 2026: "QF1 should be
+   enough information"). Only when one can't be found do the boxes for it appear. It opens the same live page as a flight shared from the app.
    Two new flights a month are live in each browser (Oliver, 26 Dec 2026: creating more than two a month is the part to be
    paid for); after that a flight follows its timetable. Opening a flight somebody shared is always free and live.
    Flights are remembered in this browser only. */
@@ -29,17 +30,57 @@
   }
   function flightNo() { var m = $('f').value.trim().toUpperCase().match(/^([A-Z0-9]{2})[\s-]*0*(\d{1,4})[A-Z]?$/); return m && !/^\d{2}$/.test(m[1]) ? m[1] + m[2] : null; }
 
+  function free(path) { return fetch('https://api.adsbdb.com/v0/' + path, { referrerPolicy: 'no-referrer' }).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }); }
+  /* the airline's times on that date, from the same lookup and shared answers as the app. Each new flight uses one of the
+     month's free lookups, so it is asked only on Track, and at most five new ones a day in one browser */
+  var days = {}, ASKS = 'stayodds-time-lookups';
+  function timetable(f, day) {
+    var k = f + '|' + day, today = new Date().toISOString().slice(0, 10), c = null;
+    if (days[k]) return days[k];
+    try { c = JSON.parse(localStorage.getItem(ASKS) || 'null'); } catch (e) {}
+    if (!c || c.d !== today) c = { d: today, n: 0 };
+    if (c.n >= 5) return Promise.resolve(null);
+    c.n++; try { localStorage.setItem(ASKS, JSON.stringify(c)); } catch (e) {}
+    var key = 'sb_publishable_uOxstpHWaiYEhRUnmKY4hg_o_30iq0U';
+    return days[k] = fetch('https://yfupehkygkkccybefuam.supabase.co/functions/v1/flight-status?mode=schedule&flight=' + f + '&date=' + day, { headers: { apikey: key, Authorization: 'Bearer ' + key } })
+      .then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; });
+  }
+  function more(on) { $('more').hidden = !on; }
+  /* one number, two flights (QF1: Sydney to Singapore, then on to London): which one? */
+  function pick(legs) {
+    return Promise.all(legs.map(function (l) { return Promise.all([airport(l.fromCode), airport(l.toCode)]); })).then(function (p) {
+      return new Promise(function (done) {
+        $('legs').textContent = ''; say('Which part of the flight?');
+        legs.forEach(function (l, i) {
+          if (!p[i][0] || !p[i][1]) return;
+          var b = document.createElement('button'), n = document.createElement('b'), s = document.createElement('small');
+          b.type = 'button'; b.className = 'leg'; n.textContent = p[i][0][5] + ' ' + T('to') + ' ' + p[i][1][5];
+          s.textContent = new Intl.DateTimeFormat(LANG, { timeZone: 'UTC', weekday: 'short', day: 'numeric', month: 'short' }).format(Date.parse(l.date + 'T12:00:00Z')) + ', ' + l.departTime + ' - ' + l.arriveTime;
+          b.appendChild(n); b.appendChild(s); b.onclick = function () { $('legs').textContent = ''; say(''); done(l); }; $('legs').appendChild(b);
+        });
+      });
+    });
+  }
+  function fill(l) { $('a').value = l.fromCode; $('b').value = l.toCode; if (l.date) $('d').value = l.date; if (l.departTime && l.arriveTime) { $('t').value = l.departTime; $('u').value = l.arriveTime; } return Promise.all([check('a'), check('b')]); }
+
   var asked = '', routes = {};
   function route() {
     var f = flightNo();
     if (!f || f === asked) return Promise.resolve();
-    asked = f; say('Looking for the airports…');
-    routes[f] = routes[f] || fetch('https://api.adsbdb.com/v0/callsign/' + f, { referrerPolicy: 'no-referrer' }).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; });
+    asked = f; $('legs').textContent = ''; $('t').value = $('u').value = '';
+    routes[f] = routes[f] || free('callsign/' + f).then(function (j) {
+      if (j && j.response && j.response.flightroute) return j;
+      // short numbers (QF1, EK4) are only known the airline's long way: QFA1, UAE4
+      return free('airline/' + f.slice(0, 2)).then(function (d) {
+        var l = d && Array.isArray(d.response) ? d.response.filter(function (x) { return x.iata === f.slice(0, 2) && x.icao; }) : [];
+        return l.length ? free('callsign/' + l[0].icao + f.slice(2)) : null;
+      });
+    });
     return routes[f].then(function (j) {
       if (asked !== f) return;
       var r = j && j.response && j.response.flightroute, o = r && r.origin && r.origin.iata_code, d = r && r.destination && r.destination.iata_code;
-      if (!o || !d) { delete routes[f]; $('a').value = $('b').value = ''; port.a = port.b = null; $('ah').textContent = $('bh').textContent = ''; say("We couldn't find that flight. Type the airport codes from your booking.", true); return; }
-      say(''); $('a').value = o; $('b').value = d;
+      if (!o || !d) { delete routes[f]; $('a').value = $('b').value = ''; port.a = port.b = null; $('ah').textContent = $('bh').textContent = ''; return; }
+      $('a').value = o; $('b').value = d;
       return Promise.all([check('a'), check('b')]);
     });
   }
@@ -103,10 +144,18 @@
     e.preventDefault();
     var f = flightNo();
     if (!f) { say("That flight number doesn't look right. Try one like BA 117.", true); $('f').focus(); return; }
+    say('Finding your flight…');
     route().then(function () { return Promise.all([check('a'), check('b')]); }).then(function () {
+      if (times() || !$('d').value) return;
+      return timetable(f, $('d').value).then(function (j) {
+        if (!j || j.status !== 'schedule' || !j.fromCode || !j.toCode) return;
+        return j.legs && j.legs.length > 1 ? pick(j.legs).then(fill) : fill(j);
+      });
+    }).then(function () {
+      if (!port.a || !port.b || !times()) more(true);
       if (!port.a || !port.b) { say("We couldn't find that flight. Type the airport codes from your booking.", true); $(port.a ? 'b' : 'a').focus(); return; }
       var miss = ['d', 't', 'u'].filter(function (i) { return !$(i).value; })[0];
-      if (miss) { say('Add the date and both times from your booking.', true); $(miss).focus(); return; }
+      if (miss) { say(miss === 'd' ? 'Add the date and both times from your booking.' : "We couldn't find the times for that day. Add them from your booking.", true); $(miss).focus(); return; }
       var x = times();
       if (!x) { say("Those times don't fit this route. Check them with your booking.", true); return; }
       var one = { f: f, a: $('a').value.trim().toUpperCase(), b: $('b').value.trim().toUpperCase(), t: x.dep, u: x.arr, p: port.a[5], q: port.b[5], z: port.a[4] };
@@ -119,8 +168,10 @@
   $('f').addEventListener('change', route);
   ['a', 'b'].forEach(function (i) { $(i).addEventListener('input', function () { check(i); }); });
   ['d', 't', 'u'].forEach(function (i) { $(i).addEventListener('input', preview); });
+  // another day: its own times
+  $('d').addEventListener('change', function () { $('legs').textContent = ''; $('t').value = $('u').value = ''; });
   var day = new Date(); $('d').value = day.getFullYear() + '-' + String(day.getMonth() + 1).padStart(2, '0') + '-' + String(day.getDate()).padStart(2, '0');
-  (CODES.indexOf(LANG) < 0 ? Promise.resolve() : get('/assets/flight/words.json?v=5').then(function (d) {
+  (CODES.indexOf(LANG) < 0 ? Promise.resolve() : get('/assets/flight/words.json?v=6').then(function (d) {
     W = (d && d[LANG]) || {}; document.documentElement.lang = LANG; if (LANG === 'ar' || LANG === 'fa') document.documentElement.dir = 'rtl';
     document.title = T('Track a flight') + ' · StayOdds'; document.querySelectorAll('[data-t]').forEach(function (e) { e.textContent = T(e.textContent.trim()); });
   })).then(function () {

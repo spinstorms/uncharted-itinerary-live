@@ -124,9 +124,17 @@ async function adbFlight(flight: string, date: string, sbUrl: string, sbKey: str
   const x = rows.find((y: any) => adbNo(y?.number) === flight && y?.codeshareStatus !== "IsCodeshared") ?? rows[0];
   if (!x) return { hit: null as any, status: r.status };
   const d = adbLocal(x.departure)!, a = adbLocal(x.arrival)!;
+  // one number, two flights (QF1 is Sydney to Singapore, then Singapore to London): every leg, in order. Their dates are
+  // each airport's own, so the second leg may leave the day after
+  const own = r.body.filter((y: any) => adbNo(y?.number) === flight && y?.codeshareStatus !== "IsCodeshared" && adbLocal(y?.departure) && adbLocal(y?.arrival));
+  const legs = own.length > 1
+    ? own.map((y: any) => ({ fromCode: y.departure?.airport?.iata ?? null, toCode: y.arrival?.airport?.iata ?? null, date: adbLocal(y.departure)!.slice(0, 10), departTime: adbLocal(y.departure)!.slice(11, 16), arriveTime: adbLocal(y.arrival)!.slice(11, 16) }))
+      .filter((y: any) => y.fromCode && y.toCode).sort((p: any, q: any) => `${p.date}${p.departTime}`.localeCompare(`${q.date}${q.departTime}`)).slice(0, 4)
+    : undefined;
   return {
     status: r.status,
     hit: {
+      ...(legs && legs.length > 1 ? { legs } : {}),
       fromCode: x.departure?.airport?.iata ?? null, toCode: x.arrival?.airport?.iata ?? null,
       departTime: d.slice(11, 16), arriveTime: a.slice(11, 16),
       airline: x.airline?.name ?? null, aircraft: x.aircraft?.model ?? null,
@@ -199,7 +207,7 @@ async function schedule(flight: string, date: string | null, pass: string | null
     const { hit } = await adbFlight(flight, date, sbUrl, sbKey, pass);
     if (hit) {
       const prev = cached?.payload ?? {};
-      const byDate = { ...(prev.byDate ?? {}), [date]: { departTime: hit.departTime, arriveTime: hit.arriveTime, fromCode: hit.fromCode, toCode: hit.toCode } };
+      const byDate = { ...(prev.byDate ?? {}), [date]: { departTime: hit.departTime, arriveTime: hit.arriveTime, fromCode: hit.fromCode, toCode: hit.toCode, ...(hit.legs ? { legs: hit.legs } : {}) } };
       const payload = { ...prev, fromCode: hit.fromCode, toCode: hit.toCode, airline: hit.airline ?? prev.airline ?? null, aircraft: prev.aircraft ?? hit.aircraft ?? null, departTime: hit.departTime, arriveTime: hit.arriveTime, byDate };
       await rest(sbUrl, sbKey, "flight_status_cache", {
         method: "POST", headers: { Prefer: "resolution=merge-duplicates" },
