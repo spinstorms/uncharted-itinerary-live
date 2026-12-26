@@ -1,5 +1,5 @@
 /* The moving map on stayodds.com/flight/: a satellite globe with the route, day and night, and the plane.
-   There is no aircraft position feed: the plane's place is worked out from its take-off and landing times, and the page
+   The plane stands where adsb.lol last heard it (state().pos), else its place is worked out from its times, and the page
    says so. window.SOGlobe(box, {a, b, codes, t, state, done}) is loaded by page.js; if the globe can't be drawn the
    dotted map underneath stays. */
 (function () {
@@ -110,7 +110,7 @@
       var plane = new ml.Marker({ element: el, rotationAlignment: 'map', pitchAlignment: 'map', opacityWhenCovered: '0' }).setLngLat(xy[0]).addTo(map);
       var btn = document.createElement('button'); btn.type = 'button'; btn.className = 'gbtn'; btn.hidden = true; box.appendChild(btn);
       var near = false, shade = Date.now(), last = -1, ready = false;
-      var view = function (ms) { var v = near ? { center: at(o.state().part), zoom: Math.max(4.6, first.zoom + 1) } : (first = whole()); map.easeTo({ center: v.center, zoom: v.zoom, duration: still ? 0 : ms, essential: false }); };
+      var view = function (ms) { var v = near ? { center: (function (s) { return s.pos ? [s.pos.lng, s.pos.lat] : at(s.part); })(o.state()), zoom: Math.max(4.6, first.zoom + 1) } : (first = whole()); map.easeTo({ center: v.center, zoom: v.zoom, duration: still ? 0 : ms, essential: false }); };
       btn.onclick = function () { near = !near; view(1400); tick(); };
       // moved by hand: stop following, so the map does not jump back
       map.on('dragstart', function (e) { if (e.originalEvent && near) { near = false; tick(); } });
@@ -119,7 +119,8 @@
         var s = o.state(), p = s.part;
         if (p !== last) {
           last = p;
-          plane.setLngLat(at(p)).setRotation(turn(p) - 90);
+          if (s.pos) plane.setLngLat([s.pos.lng, s.pos.lat]).setRotation((s.pos.track == null ? turn(p) : s.pos.track) - 90);
+          else plane.setLngLat(at(p)).setRotation(turn(p) - 90);
           if (ready) { map.getSource('done').setData(line(0, Math.max(.0001, p))); if (near && s.up && !map.isMoving()) map.easeTo({ center: at(p), duration: still ? 0 : 900, easing: function (t) { return t; } }); }
         }
         // at the gate the airport's code moves off the plane

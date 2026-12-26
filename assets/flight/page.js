@@ -22,7 +22,7 @@
   var T = function (k) { return W[k] || k; };
   function words() {
     if (CODES.indexOf(LANG) < 0) return Promise.resolve();
-    return get('/assets/flight/words.json?v=4').then(function (d) {
+    return get('/assets/flight/words.json?v=5').then(function (d) {
       W = (d && d[LANG]) || {};
       document.documentElement.lang = LANG; if (LANG === 'ar' || LANG === 'fa') document.documentElement.dir = 'rtl';
       document.title = T(document.title);
@@ -45,8 +45,27 @@
 
   var a, b, date, live = null, seen = null, KEYS;
 
+  /* the landing time the traveller read off the plane's own screen. The app sends it when the phone has internet
+     (flight-share, under this link's own code k); a link sent again from the plane carries it itself (l = lands, m = read at) */
+  var note = null, noteAsked = 0, K = /^[a-z0-9]{12}$/.test(q.get('k') || '') ? q.get('k') : '';
+  if (t36(q.get('l')) && t36(q.get('m'))) note = { land: t36(q.get('l')), at: t36(q.get('m')) };
+  function askNote() {
+    var n = Date.now();
+    if (!K || document.hidden || n < dep0 - HOUR || n > arr0 + 12 * HOUR || n - noteAsked < 3 * MIN) return;
+    noteAsked = n;
+    get(URL_BASE.replace('flight-status', 'flight-share') + '?k=' + K).then(function (x) {
+      if (x && x.status === 'set' && (!note || x.at > note.at)) { note = x; draw(); }
+    });
+  }
+  function noteNow() { return note && note.land && Math.abs(note.land - arr0) < 24 * HOUR && note.land > dep0 && !(live && seen && seen.at > note.at) ? note : null; }
+
   /* the app's rule for new times (lib/flightStatus.ts applyLiveTimes) */
   function now() {
+    var o = now0(), x = noteNow();
+    if (x && !o.cancelled && !o.landed && Date.now() >= dep0) { o.arr = x.land; o.arrLate = Math.round((x.land - arr0) / MIN); o.off = true; o.told = x.at; }
+    return o;
+  }
+  function now0() {
     var o = { dep: dep0, arr: arr0, late: 0, arrLate: 0, off: false, landed: false, cancelled: false, diverted: false };
     var l = live;
     if (!l) return o;
@@ -103,6 +122,27 @@
       .then(function () { asking = false; });
   }
 
+  /* where the plane really is, free, from adsb.lol through our own server (plane-position): every five minutes in the air */
+  var real = null, realAsked = 0;
+  function findPlane() {
+    var o = now(), n = Date.now();
+    if (document.hidden || o.cancelled || o.landed || n < o.dep - 5 * MIN || n > o.arr + 90 * MIN || n - realAsked < 5 * MIN) return;
+    realAsked = n;
+    get(URL_BASE.replace('flight-status', 'plane-position') + '?flight=' + fl + '&ax=' + a[0] + '&ay=' + a[1] + '&bx=' + b[0] + '&by=' + b[1]).then(function (p) {
+      if (p && p.status === 'live') real = p;
+      draw();
+    });
+  }
+  /* the last position moved on by its own speed; null once it is over 12 minutes old (no receivers out at sea) */
+  function plane() {
+    var age = real ? Date.now() - real.at : 1e9, C = window.SOFlight;
+    if (age > 12 * MIN || !C) return null;
+    var go = real.ground || !real.kmh || real.track == null ? 0 : real.kmh * age / HOUR, t = (real.track || 0) * Math.PI / 180;
+    var p = { lat: real.lat + go * Math.cos(t) / 111.2, lng: real.lng + go * Math.sin(t) / (111.2 * Math.max(.1, Math.cos(real.lat * Math.PI / 180))), track: real.track, ground: real.ground };
+    p.done = C.distKm({ lat: a[0], lng: a[1] }, p); p.left = C.distKm(p, { lat: b[0], lng: b[1] });
+    return p;
+  }
+
   function tiles(ms) {
     var m = Math.max(0, Math.ceil(ms / MIN)), d = Math.floor(m / 1440), h = Math.floor((m % 1440) / 60), r = m % 60;
     var parts = d > 1 ? [[d, 'd'], [h, 'h']] : [[Math.floor(m / 60), 'h'], [r, 'm']];
@@ -126,8 +166,18 @@
 
   /* where the flight is now: 0 at the gate, 1 landed */
   function where() {
-    var o = now(), n = Date.now(), up = n >= o.dep && (o.off || !live || n >= o.dep + 90 * MIN), down = o.landed || n >= o.arr + (live ? 20 * MIN : 0);
+    var o = now(), n = Date.now(), up = n >= o.dep && (o.off || !live || n >= o.dep + 90 * MIN), down = o.landed || n >= o.arr + (live || o.told ? 20 * MIN : 0);
     if (o.cancelled) up = down = false;
+    var p = o.cancelled || o.landed ? null : plane();
+    if (p) {
+      if (p.ground) { up = down = p.left < 12; }
+      else {
+        up = true; down = false;
+        // close enough for a fair landing time (the last part is slower than the cruise), when nothing better is known
+        if (!live && !o.told && p.left < 1500 && real.kmh > 300) { o.arr = n + (p.left / real.kmh * 60 + 12) * MIN; o.arrLate = Math.round((o.arr - arr0) / MIN); }
+      }
+      if (up && !down) return { o: o, n: n, up: true, off: true, down: false, pos: p, part: Math.min(.985, Math.max(.002, p.done / Math.max(1, p.done + p.left))) };
+    }
     return { o: o, n: n, up: up && !down, off: up, down: down, part: down ? 1 : up ? Math.min(.985, Math.max(.002, (n - o.dep) / (o.arr - o.dep))) : 0 };
   }
   // miles in Britain, America and Liberia, kilometres elsewhere
@@ -139,6 +189,11 @@
     put('far1', s.up ? say('{n} to go', km * (1 - s.part)) : '');
     $('bar').firstElementChild.style.width = s.part * 100 + '%';
     $('far').hidden = s.o.cancelled || s.o.diverted; $('how').hidden = s.o.cancelled;
+    var H = 'The plane\'s place is worked out from its times.';
+    if (s.pos) {
+      var N = function (v, step) { return new Intl.NumberFormat(LANG).format(Math.round(v / step) * step); };
+      put('how', T('The plane\'s real position, from adsb.lol.') + (real.altM ? ' ' + T('{h} up at {s}').replace('{h}', MILES ? N(real.altM * 3.28084, 100) + ' ft' : N(real.altM, 100) + ' m').replace('{s}', MILES ? N(real.kmh / 1.609344, 10) + ' mph' : N(real.kmh, 10) + ' km/h') + '.' : ''));
+    } else put('how', T(H));
   }
   var km = 0, globe = false;
   /* the satellite globe, loaded after the page is up; the dotted map stays when it can't be drawn */
@@ -146,7 +201,7 @@
     var C = window.SOFlight, p = [{ lat: a[0], lng: a[1] }, { lat: b[0], lng: b[1] }];
     km = C.distKm(p[0], p[1]); // airport to airport, the same figure as the app
     far(where());
-    var s = document.createElement('script'); s.src = '/assets/flight/globe.js?v=1';
+    var s = document.createElement('script'); s.src = '/assets/flight/globe.js?v=2';
     s.onload = function () {
       window.SOGlobe($('globe'), { a: p[0], b: p[1], codes: [A, B], t: T, state: where }).then(function () {
         globe = true; $('globe').classList.add('on'); $('map').classList.add('off');
@@ -198,7 +253,7 @@
     var late = up || down ? o.arrLate : o.late, text, cls = 'ok';
     if (o.cancelled) { text = 'Cancelled'; cls = 'bad'; }
     else if (o.diverted) { text = 'Diverted'; cls = 'bad'; }
-    else if (!live) { text = 'Timetable'; cls = ''; }
+    else if (!live && !(o.told && up)) { text = s0.pos ? 'In the air' : 'Timetable'; cls = s0.pos ? 'ok' : ''; }
     else if (late >= 5) { text = (late >= 60 ? Math.floor(late / 60) + 'h ' + (late % 60) + 'm' : late + 'm') + ' late'; cls = 'late'; }
     else if (late <= -5) text = -late + 'm early';
     else text = 'On time';
@@ -214,7 +269,7 @@
     };
     var L = live || { depart: {}, arrive: {} };
     side(0, o.dep, dep0, a, down ? [] : [L.depart.terminal && T('Terminal') + ' ' + L.depart.terminal, L.depart.gate && T('Gate') + ' ' + L.depart.gate]);
-    side(1, o.arr, arr0, b, [L.arrive.terminal && T('Terminal') + ' ' + L.arrive.terminal, L.arrive.gate && T('Gate') + ' ' + L.arrive.gate, L.arrive.baggage && T('Bags at belt') + ' ' + L.arrive.baggage]);
+    side(1, o.arr, arr0, b, [L.arrive.terminal && T('Terminal') + ' ' + L.arrive.terminal, L.arrive.gate && T('Gate') + ' ' + L.arrive.gate, L.arrive.baggage && T('Bags at belt') + ' ' + L.arrive.baggage, o.told && !down && T('From the plane\'s own screen at {t}').replace('{t}', clock(o.told, HERE))]);
     map(s0.part); far(s0);
     put('about', T(typed ? 'Times are local to each airport. This is the timetable you typed in. Delays, the gate and the bag belt are in the free app.' : down || o.cancelled ? 'Times are local to each airport.' : live ? 'Times are local to each airport and update by themselves.' : 'Times are local to each airport. Delays, the gate and the bag belt show here from 8 hours before it leaves.'));
   }
@@ -251,9 +306,13 @@
       navigator.clipboard && navigator.clipboard.writeText(u).then(function () { var e = $('share'); e.textContent = T('Link copied'); setTimeout(function () { e.textContent = T('Share this flight'); }, 2500); });
     };
     $('share').hidden = typed;
-    draw(); ask(); bigMap();
-    setInterval(function () { draw(); ask(); }, 20000);
-    document.addEventListener('visibilitychange', function () { if (!document.hidden) { draw(); ask(); } });
+    // the same flight on the two big trackers, in a new tab: their pages, opened by the person, never read by us
+    $('fr24').href = 'https://www.flightradar24.com/data/flights/' + fl.toLowerCase();
+    $('fa').href = 'https://www.flightaware.com/live/flight/' + fl;
+    $('others').hidden = false;
+    draw(); ask(); bigMap(); findPlane(); askNote();
+    setInterval(function () { draw(); ask(); findPlane(); askNote(); }, 20000);
+    document.addEventListener('visibilitychange', function () { if (!document.hidden) { draw(); ask(); findPlane(); askNote(); } });
     window.addEventListener('resize', draw);
     if (hotel) get('/data/share-facts.json').then(function (f) {
       f = f && (f.hotels || f); var h = f && f[hotel]; if (!h) return;
