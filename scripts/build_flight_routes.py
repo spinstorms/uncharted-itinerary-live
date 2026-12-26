@@ -49,6 +49,8 @@ for r in rows("routes"):
     if not line or not re.fullmatch(r"[1-9]\d{0,3}", n) or any(p.match(n) for p in line[1]):
         continue
     stops = [iata.get(x) for x in r["AirportCodes"].split("-")]
+    if line[0] == "TK" and 6000 <= int(n) < 7000:  # Turkish Cargo
+        continue
     if None in stops or len(stops) > 4:
         continue
     for i, a in enumerate(stops):

@@ -544,7 +544,8 @@ Deno.serve(async (req: Request) => {
     const gateKnown = !!cached?.payload?.depart?.gate;
     // G with no gate yet: look again every 15 min until departure (Oliver 18 Dec, BA612: boarded with "Gate TBC"
     // because G looked once at 44 min out, before Heathrow had published it, and never again)
-    const gRetry = (window === "G" && !gateKnown && cached && now - Date.parse(cached.fetched_at) >= 15 * MIN)
+    const gRetry = (window === "G" && gateKnown && !!cached && toGo <= 25 * MIN && Date.parse(cached.fetched_at) < departUtc - 25 * MIN) // the gate can change: one more look
+      || (window === "G" && !gateKnown && cached && now - Date.parse(cached.fetched_at) >= 15 * MIN)
       // at or past the timetable departure with no take-off yet (a delay): look again every 15 min until it leaves
       || ((window === "H" || window === "D") && cached && !cached.payload?.depart?.runway && cached.payload?.flightStatus !== "active" && !air?.up && now - Date.parse(cached.fetched_at) >= 15 * MIN);
     if (cached && !gRetry && !extra && (Date.parse(cached.fetched_at) >= windowStart || (window === "G" && gateKnown))) {
@@ -562,46 +563,69 @@ Deno.serve(async (req: Request) => {
       method: "POST", body: JSON.stringify({ p_service: SERVICE, p_monthly_cap: await capFor(cap, pass, 95) }),
     });
     const quota = q.ok ? (await q.json())[0] : null;
-    if (!quota?.allowed) {
+    // Aviationstack used up for the month: near departure AeroDataBox is still asked, so the two really share the load
+    const near = window === "C" || window === "G" || window === "H" || window === "D";
+    if (!quota?.allowed && !(near && Deno.env.get("AERODATABOX_RAPIDAPI_KEY"))) {
       return answer
         ? json({ status: "live", ...answer, fetchedAt: asOf })
         : json({ status: "estimate", reason: "cap_reached" });
     }
 
-    const api = await fetch(`https://api.aviationstack.com/v1/flights?access_key=${encodeURIComponent(apiKey)}&flight_iata=${flight}&limit=10`);
-    const body = api.ok ? await api.json() : null;
+    const api = quota?.allowed ? await fetch(`https://api.aviationstack.com/v1/flights?access_key=${encodeURIComponent(apiKey)}&flight_iata=${flight}&limit=10`).catch(() => null) : null;
+    const body = api?.ok ? await api.json() : null;
     const rows: any[] = Array.isArray(body?.data) ? body.data : [];
     const match = rows.find((r) => r?.flight_date === date) ?? null;
     let payload: any = match ? normalise(match) : null;
-    // C/G with no gate from Aviationstack: ask AeroDataBox for the departure gate too (its free feed often has the
-    // airport's gate first). One call, 2 units; only fills gaps, never overwrites a gate or times.
-    if ((window === "C" || window === "G" || window === "H" || window === "D") && (!payload || !payload.depart?.gate || !payload.depart?.runway)) {
+    // Near departure AeroDataBox is asked as well (its free feed often has the airport's gate first). One call, 2 units. It
+    // also stands alone when Aviationstack has nothing (Oliver, 26 Dec 2026: Iceland and Norway were flown with no gate; its
+    // gate used to be thrown away then).
+    let second = false;
+    if (near && (!payload || !payload.depart?.gate || !payload.depart?.runway)) {
       try {
         const r = await adbGet(`/flights/number/${flight}/${date}?dateLocalRole=Departure&withAircraftImage=false&withLocation=false`, sbUrl, sbKey, pass);
+        second = r.ok;
         const rowsA: any[] = r.ok && Array.isArray(r.body) ? r.body : [];
-        const x = rowsA.find((y: any) => adbLocal(y?.departure)?.slice(0, 10) === date && adbNo(y?.number) === flight) ?? rowsA[0];
-        const gate = x?.departure?.gate ?? null;
-        const term = x?.departure?.terminal ?? null;
-        if (payload && (gate || term)) {
-          payload.depart = { ...(payload.depart ?? {}), gate: payload.depart?.gate ?? gate, terminal: payload.depart?.terminal ?? term };
-          if (x?.arrival?.gate && payload.arrive && !payload.arrive.gate) payload.arrive.gate = x.arrival.gate;
-        // a new departure time from AeroDataBox when Aviationstack still says on time
-        const sch = Date.parse(x?.departure?.scheduledTime?.utc ?? "");
-        const rev = Date.parse(x?.departure?.revisedTime?.utc ?? x?.departure?.runwayTime?.utc ?? "");
-        const rw = x?.departure?.runwayTime?.local;
-        if (payload && typeof rw === "string" && rw.length >= 16 && !payload.depart?.runway) payload.depart = { ...payload.depart, runway: rw.slice(0, 16).replace(" ", "T") };
-        if (payload && isFinite(sch) && isFinite(rev) && !payload.depart?.actual) {
-          const late = Math.round((rev - sch) / MIN);
-          if (late >= 5 && !(Number(payload.depart?.delay) >= late)) {
-            const loc = adbLocal({ scheduledTime: { local: x?.departure?.revisedTime?.local } });
-            payload.depart = { ...(payload.depart ?? {}), delay: late, ...(loc ? { estimated: loc.slice(0, 16).replace(" ", "T") } : {}) };
-            const aRev = x?.arrival?.revisedTime?.local;
-            if (payload.arrive && typeof aRev === "string" && aRev.length >= 16) payload.arrive = { ...payload.arrive, estimated: aRev.slice(0, 16).replace(" ", "T"), delay: payload.arrive.delay ?? late };
-          }
+        const own = rowsA.find((y: any) => adbLocal(y?.departure)?.slice(0, 10) === date && adbNo(y?.number) === flight);
+        const x = own ?? rowsA[0];
+        const at = (t: any) => (typeof t?.local === "string" && t.local.length >= 16 ? t.local.slice(0, 16).replace(" ", "T") : null);
+        if (!payload && own) {
+          const d = own.departure ?? {}, a = own.arrival ?? {};
+          payload = real ? { ...real, depart: { ...real.depart }, arrive: { ...real.arrive } } : {
+            flightStatus: "scheduled", aircraft: null,
+            depart: { iata: d.airport?.iata ?? null, terminal: null, gate: null, delay: null, scheduled: at(d.scheduledTime), estimated: null, actual: null, runway: null },
+            arrive: { iata: a.airport?.iata ?? null, terminal: a.terminal ?? null, gate: a.gate ?? null, baggage: a.baggageBelt ?? null, delay: null, scheduled: at(a.scheduledTime), estimated: null },
+          };
+          payload.depart.gate = null; // what it says now is put in below
         }
+        const gate = x?.departure?.gate ?? null, term = x?.departure?.terminal ?? null;
+        if (payload && x) {
+          // the two can differ for a while when a gate changes: the one that has just changed is right
+          const mine = payload.depart?.gate ?? null, had = real?.depart?.gates ?? {}, old = real?.depart?.gate ?? null;
+          const newA = !!mine && mine !== had.a, newB = !!gate && gate !== had.b;
+          const best = mine && gate && mine !== gate ? (newB && !newA ? gate : newA ? mine : old ?? mine) : mine ?? gate ?? old;
+          payload.depart = { ...(payload.depart ?? {}), gate: best, gates: { a: mine ?? had.a ?? null, b: gate ?? had.b ?? null }, terminal: payload.depart?.terminal ?? term };
+          if (x?.arrival?.gate && payload.arrive && !payload.arrive.gate) payload.arrive.gate = x.arrival.gate;
+          // a new departure time from AeroDataBox when Aviationstack still says on time
+          const sch = Date.parse(x?.departure?.scheduledTime?.utc ?? "");
+          const rev = Date.parse(x?.departure?.revisedTime?.utc ?? x?.departure?.runwayTime?.utc ?? "");
+          const rw = at(x?.departure?.runwayTime);
+          if (rw && !payload.depart?.runway) payload.depart = { ...payload.depart, runway: rw };
+          if (isFinite(sch) && isFinite(rev) && !payload.depart?.actual) {
+            const late = Math.round((rev - sch) / MIN);
+            if (late >= 5 && !(Number(payload.depart?.delay) >= late)) {
+              const est = at(x?.departure?.revisedTime);
+              payload.depart = { ...payload.depart, delay: late, ...(est ? { estimated: est } : {}) };
+              const aEst = at(x?.arrival?.revisedTime);
+              if (payload.arrive && aEst) payload.arrive = { ...payload.arrive, estimated: aEst, delay: payload.arrive.delay ?? late };
+            }
+          }
         }
       } catch { /* the Aviationstack answer stands */ }
     }
+    // a gate once known is kept when a later answer leaves it out
+    if (payload?.depart && !payload.depart.gate && real?.depart?.gate) payload.depart = { ...payload.depart, gate: real.depart.gate, gates: real.depart.gates };
+    // neither could be asked (both used up): nothing is saved as a look
+    if (!api && !second) return answer ? json({ status: "live", ...answer, fetchedAt: asOf }) : json({ status: "estimate", reason: "cap_reached" });
     const fetchedAt = new Date().toISOString();
     // nothing found this time: keep what was known
     payload = payload ?? real;
@@ -614,8 +638,8 @@ Deno.serve(async (req: Request) => {
     });
 
     return told
-      ? json({ status: "live", ...told, fetchedAt, used: quota.current_count, cap })
-      : json({ status: "estimate", reason: api.ok ? "not_found" : "api_error" });
+      ? json({ status: "live", ...told, fetchedAt, used: quota?.current_count, cap })
+      : json({ status: "estimate", reason: api?.ok || second ? "not_found" : "api_error" });
   } catch (e) {
     return json({ status: "estimate", reason: "error", detail: String(e).slice(0, 200) });
   }
