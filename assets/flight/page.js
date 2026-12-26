@@ -18,7 +18,7 @@
   var T = function (k) { return W[k] || k; };
   function words() {
     if (CODES.indexOf(LANG) < 0) return Promise.resolve();
-    return get('/assets/flight/words.json').then(function (d) {
+    return get('/assets/flight/words.json?v=2').then(function (d) {
       W = (d && d[LANG]) || {};
       document.documentElement.lang = LANG; if (LANG === 'ar' || LANG === 'fa') document.documentElement.dir = 'rtl';
       document.title = T(document.title);
@@ -120,10 +120,42 @@
     list.forEach(function (x) { var d = document.createElement('div'); d.textContent = x; e.appendChild(d); });
   }
 
+  /* where the flight is now: 0 at the gate, 1 landed */
+  function where() {
+    var o = now(), n = Date.now(), up = n >= o.dep && (o.off || !live || n >= o.dep + 90 * MIN), down = o.landed || n >= o.arr + (live ? 20 * MIN : 0);
+    if (o.cancelled) up = down = false;
+    return { o: o, n: n, up: up && !down, off: up, down: down, part: down ? 1 : up ? Math.min(.985, Math.max(.002, (n - o.dep) / (o.arr - o.dep))) : 0 };
+  }
+  // miles in Britain, America and Liberia, kilometres elsewhere
+  var MILES = /-(GB|US|LR|MM)$/i.test(navigator.language || '') || /^en$/i.test(navigator.language || '');
+  function far(s) {
+    if (!km) return;
+    var d = function (k) { return new Intl.NumberFormat(LANG, { maximumFractionDigits: 0 }).format(MILES ? k / 1.609344 : k) + (MILES ? ' mi' : ' km'); }, say = function (k, n) { return T(k).replace('{n}', d(n)); };
+    put('far0', s.up || s.down ? say('{n} flown', km * s.part) : say('{n} to fly', km));
+    put('far1', s.up ? say('{n} to go', km * (1 - s.part)) : '');
+    $('bar').firstElementChild.style.width = s.part * 100 + '%';
+    $('far').hidden = s.o.cancelled || s.o.diverted; $('how').hidden = s.o.cancelled;
+  }
+  var km = 0, globe = false;
+  /* the satellite globe, loaded after the page is up; the dotted map stays when it can't be drawn */
+  function bigMap() {
+    var C = window.SOFlight, p = [{ lat: a[0], lng: a[1] }, { lat: b[0], lng: b[1] }], line = C.smoothFlightPath(p[0], p[1]);
+    for (var i = 1; i < line.length; i++) km += C.distKm(line[i - 1], line[i]);
+    far(where());
+    var s = document.createElement('script'); s.src = '/assets/flight/globe.js?v=1';
+    s.onload = function () {
+      window.SOGlobe($('globe'), { a: p[0], b: p[1], codes: [A, B], t: T, state: where }).then(function () {
+        globe = true; $('globe').classList.add('on'); $('map').classList.add('off');
+        setInterval(function () { if (!document.hidden) far(where()); }, 1000);
+      }).catch(function () { $('globe').remove(); });
+    };
+    document.head.appendChild(s);
+  }
+
   var path = null, lastW = 0;
   function map(part) {
     var box = $('map'), W = box.clientWidth, H = box.clientHeight, C = window.SOFlight;
-    if (!W || !C) return;
+    if (!W || !C || globe) return;
     if (!path || lastW !== W) {
       lastW = W; box.textContent = '';
       var w = C.routeWindow(C.flightRoute({ lat: a[0], lng: a[1] }, { lat: b[0], lng: b[1] }), W, H, 34), world = 360 * w.k, add = function (cls, css) { var e = document.createElement('div'); e.className = cls; for (var k in css) e.style[k] = css[k]; box.appendChild(e); return e; };
@@ -149,7 +181,7 @@
   }
 
   function draw() {
-    var o = now(), n = Date.now(), up = n >= o.dep && (o.off || !live || n >= o.dep + 90 * MIN), down = o.landed || n >= o.arr + (live ? 20 * MIN : 0);
+    var s0 = where(), o = s0.o, n = s0.n, up = s0.off, down = s0.down;
     // still at the gate or taxiing after its time
     var wait = !down && !up && n >= o.dep;
     var chip = $('chip');
@@ -179,7 +211,7 @@
     var L = live || { depart: {}, arrive: {} };
     side(0, o.dep, dep0, a, down ? [] : [L.depart.terminal && T('Terminal') + ' ' + L.depart.terminal, L.depart.gate && T('Gate') + ' ' + L.depart.gate]);
     side(1, o.arr, arr0, b, [L.arrive.terminal && T('Terminal') + ' ' + L.arrive.terminal, L.arrive.gate && T('Gate') + ' ' + L.arrive.gate, L.arrive.baggage && T('Bags at belt') + ' ' + L.arrive.baggage]);
-    map(o.cancelled || (!up && !down) ? 0 : down ? 1 : Math.min(.98, Math.max(.02, (n - o.dep) / (o.arr - o.dep))));
+    map(s0.part); far(s0);
     put('about', T(down || o.cancelled ? 'Times are local to each airport.' : live ? 'Times are local to each airport and update by themselves.' : 'Times are local to each airport. Delays, the gate and the bag belt show here from 8 hours before it leaves.'));
   }
 
@@ -209,7 +241,7 @@
     });
     $('open').href = 'stayodds://flights?f=' + fl + '&a=' + A + '&b=' + B + '&t=' + q.get('t') + '&u=' + q.get('u');
     $('state').hidden = $('side').hidden = false;
-    draw(); ask();
+    draw(); ask(); bigMap();
     setInterval(function () { draw(); ask(); }, 20000);
     document.addEventListener('visibilitychange', function () { if (!document.hidden) { draw(); ask(); } });
     window.addEventListener('resize', draw);

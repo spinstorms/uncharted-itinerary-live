@@ -256,5 +256,5 @@ function routeWindow(route                                , width        , heigh
   return { k, left, top, points: route.map((q, i) => ({ x: (xs[i] - left) * k, y: (top - q.lat) * k })) };
 }
 
-window.SOFlight={flightRoute,alongRoute,distKm,routeWindow};
+window.SOFlight={flightRoute,alongRoute,distKm,routeWindow,smoothFlightPath};
 })();

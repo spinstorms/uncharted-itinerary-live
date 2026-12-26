@@ -42,7 +42,33 @@
     .chip { font-weight: 800; font-size: 16px; border-radius: 999px; padding: 9px 15px; background: rgba(255,255,255,.1); }
     .chip.ok { background: rgba(91,227,154,.16); color: var(--green); } .chip.late { background: rgba(255,192,97,.17); color: var(--amber); } .chip.bad { background: rgba(255,143,143,.17); color: var(--red); }
     .card { border-radius: 24px; overflow: hidden; margin-top: 18px; background: linear-gradient(to bottom left, #3F62CF 0%, #223C8C 45%, #14204F 100%); }
-    .map { position: relative; height: 210px; overflow: hidden; direction: ltr; }
+    .maps { position: relative; height: 340px; direction: ltr; background: radial-gradient(circle at 50% 45%, #14204F, #060A1C 75%); }
+    .map { position: absolute; inset: 0; overflow: hidden; background: linear-gradient(to bottom left, #3F62CF 0%, #223C8C 45%, #14204F 100%); transition: opacity .6s; }
+    .map.off { opacity: 0; }
+    .globe { position: absolute !important; inset: 0; opacity: 0; transition: opacity .8s; font-family: inherit !important; color: #fff; }
+    .globe.on { opacity: 1; }
+    .globe.maplibregl-pseudo-fullscreen { position: fixed !important; inset: 0; z-index: 50; background: radial-gradient(circle at 50% 45%, #14204F, #060A1C 75%); }
+    .maplibregl-pseudo-fullscreen .maplibregl-ctrl-top-right { top: env(safe-area-inset-top); } .maplibregl-pseudo-fullscreen .gbtn { bottom: max(18px, env(safe-area-inset-bottom)); }
+    .gport { display: flex; flex-direction: column; align-items: center; gap: 4px; pointer-events: none; }
+    .gport.here b { margin-bottom: 14px; } .gport.under.here b { margin: 14px 0 0; }
+    .gport.under { flex-direction: column-reverse; }
+    .gport b { background: #fff; color: #0A1024; font-size: 15px; font-weight: 900; border-radius: 9px; padding: 3px 9px; box-shadow: 0 2px 10px rgba(0,0,0,.45); }
+    .gport i { width: 13px; height: 13px; border-radius: 50%; background: #fff; border: 3px solid var(--orange); }
+    .gplane { width: 38px; height: 38px; display: grid; place-items: center; pointer-events: none; }
+    .gplane > * { grid-area: 1 / 1; }
+    .gplane svg { width: 38px; height: 38px; fill: var(--orange); stroke: #fff; stroke-width: 1.7; paint-order: stroke; stroke-linejoin: round; overflow: visible; filter: drop-shadow(0 3px 5px rgba(0,0,0,.55)); }
+    .gplane span { width: 38px; height: 38px; border-radius: 50%; background: rgba(255,122,61,.55); opacity: 0; }
+    .gplane.on span { animation: ping 2.4s ease-out infinite; }
+    @keyframes ping { from { transform: scale(.5); opacity: .8; } to { transform: scale(2); opacity: 0; } }
+    .gbtn { position: absolute; left: 12px; bottom: 12px; z-index: 3; min-height: 44px; border: 0; border-radius: 999px; padding: 0 17px; background: #fff; color: #0A1024; font-family: inherit; font-size: 16px; font-weight: 800; box-shadow: 0 4px 16px rgba(0,0,0,.4); cursor: pointer; }
+    .globe .maplibregl-ctrl-group button { width: 40px; height: 40px; }
+    .globe .maplibregl-ctrl-attrib { color: #333; font-size: 12px; }
+    .globe .maplibregl-cooperative-gesture-screen { font-size: 17px; }
+    .far { padding: 15px 18px 14px; border-bottom: 1px solid var(--line); }
+    .bar { height: 7px; border-radius: 9px; background: rgba(255,255,255,.22); overflow: hidden; }
+    .bar i { display: block; height: 100%; border-radius: 9px; background: #FF7A3D; }
+    .fars { display: flex; justify-content: space-between; gap: 12px; margin-top: 9px; font-weight: 800; font-size: 16px; font-variant-numeric: tabular-nums; }
+    .why { margin-top: 10px; text-align: center; } .how { margin-top: 4px; }
     .map > * { position: absolute; }
     .world { opacity: .5; }
     .code { font-size: 14px; font-weight: 900; width: 44px; text-align: center; }
@@ -67,21 +93,22 @@
     .note { color: var(--sub); font-size: 15px; line-height: 1.5; margin: 18px 0 0; }
     .note a, .credit a { color: inherit; }
     .credit { color: #93A0C8; font-size: 13px; margin: 10px 0 0; }
-    a:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+    a:focus-visible, button:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
     [hidden] { display: none !important; }
     @media (min-width: 900px) {
       .photo { height: 100vh; position: fixed; }
       .photo::after { background: linear-gradient(to right, rgba(10,16,36,.72) 0%, rgba(10,16,36,.3) 48%, rgba(10,16,36,.55) 100%), linear-gradient(to bottom, rgba(10,16,36,.35), rgba(10,16,36,.62)); }
-      main { max-width: 1120px; min-height: 100vh; display: grid; grid-template-columns: 1fr 460px; grid-template-rows: auto 1fr; column-gap: 56px; padding: 30px 32px 48px; }
+      main { max-width: 1320px; min-height: 100vh; display: grid; grid-template-columns: 1fr minmax(460px, 1.15fr); grid-template-rows: auto 1fr; column-gap: 56px; padding: 30px 32px 48px; }
       header { grid-column: 1 / -1; }
       .top { padding: 0; align-self: center; }
       h1 { font-size: 66px; }
       .side { align-self: center; }
+      .maps { height: min(48vh, 480px); min-height: 340px; }
       .state { justify-content: flex-start; gap: 28px; }
       .tile { width: 52px; height: 72px; font-size: 50px; }
       .note, .credit { color: #D3DCF8; }
     }
-    @media (prefers-reduced-motion: reduce) { .photo { transition: none; } }
+    @media (prefers-reduced-motion: reduce) { .photo, .map, .globe { transition: none; } .gplane.on span { animation: none; } }
   </style>
 </head>
 <body>
@@ -99,7 +126,11 @@
     </section>
     <section class="side" id="side" hidden>
       <div class="card">
-        <div class="map" id="map" aria-hidden="true"></div>
+        <div class="maps">
+          <div class="map" id="map" aria-hidden="true"></div>
+          <div class="globe" id="globe"></div>
+        </div>
+        <div class="far" id="far" hidden><div class="bar" id="bar"><i></i></div><div class="fars"><span id="far0"></span><span id="far1"></span></div></div>
         <div class="ends">
           <div class="end"><div class="place" id="p0"></div><div class="time" id="t0"></div><div class="was" id="w0" hidden></div><div class="small" id="s0"></div></div>
           <div class="end"><div class="place" id="p1"></div><div class="time" id="t1"></div><div class="was" id="w1" hidden></div><div class="small" id="s1"></div></div>
@@ -107,15 +138,17 @@
       </div>
       <a class="stay" id="stay" hidden><img id="hp" alt="" /><div><div class="small" data-t>Staying at</div><div class="n" id="hn" translate="no"></div></div></a>
       <a class="btn" id="open" href="#" data-t>Follow it in the StayOdds app</a>
+      <p class="note why" data-t>In the app it joins your Family flights and your Home Screen widget.</p>
       <div class="row">
         <a href="https://apps.apple.com/app/id6839838086" target="_blank" rel="noopener">App Store</a>
         <a href="https://play.google.com/store/apps/details?id=com.stayodds.app" target="_blank" rel="noopener">Google Play</a>
       </div>
       <p class="note" id="about"></p>
+      <p class="note how" id="how" data-t hidden>The plane's place is worked out from its times.</p>
       <p class="credit" id="credit" translate="no" hidden></p>
     </section>
   </main>
-  <script src="/assets/flight/core.js?v=1"></script>
-  <script src="/assets/flight/page.js?v=1"></script>
+  <script src="/assets/flight/core.js?v=2"></script>
+  <script src="/assets/flight/page.js?v=2"></script>
 </body>
 </html>
