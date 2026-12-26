@@ -163,8 +163,9 @@ def rewrite_html_for_stayodds(html: str, page_kind: str) -> str:
     html = html.replace(f"{HUB_URL}/stayodds/", f"{STAYODDS_URL}/stayodds/")
     html = html.replace(f"{HUB_URL}/destinations/", f"{STAYODDS_URL}/destinations/")
     html = html.replace(f"{HUB_URL}/assets/", f"{STAYODDS_URL}/assets/")
-    html = html.replace("stayodds_v3_bright_og_hero_1200x630.png", "stayodds_v5_og_hero_1200x630.png")
-    html = html.replace("stayodds_v4_bright_og_hero_1200x630.png", "stayodds_v5_og_hero_1200x630.png")
+    html = html.replace("stayodds_v5_og_hero_1200x630.png", "stayodds_v7_hotel_flight_tracker_1200x630.jpg")
+    html = html.replace("stayodds_v3_bright_og_hero_1200x630.png", "stayodds_v7_hotel_flight_tracker_1200x630.jpg")
+    html = html.replace("stayodds_v4_bright_og_hero_1200x630.png", "stayodds_v7_hotel_flight_tracker_1200x630.jpg")
 
     # languages: one small script + per-language JSON, no per-language page copies
     if ("so2-details-jump" in html or "so2-share-pills" in html) and "stayodds-hotel-tabs.js" not in html and "</body>" in html:
@@ -186,19 +187,19 @@ def rewrite_html_for_stayodds(html: str, page_kind: str) -> str:
     # 2. Root-absolute assets, favicons, data preloads & banner CSS vars
     html = re.sub(r'((?:href|src)=["\'])(?:\.\./)+assets/', r'\1/assets/', html)
     html = re.sub(r'((?:href|src)=["\'])(?:\.\./)+data/', r'\1/data/', html)
-    html = re.sub(r'((?:href|src)=["\'])(?:\.\./)+favicon\.ico(?:\?v=\d+)?', r'\1/favicon.ico?v=4', html)
+    html = re.sub(r'((?:href|src)=["\'])(?:\.\./)+favicon\.ico(?:\?v=\d+)?', r'\1/favicon.ico?v=5', html)
     # stayodds.com has its own Sun & Key icons (the Uncharted Itinerary site keeps its own)
-    html = re.sub(r'/assets/favicon\.svg(\?v=\d+)?', '/assets/stayodds-favicon.svg?v=4', html)
-    html = re.sub(r'/assets/favicon-32\.png(\?v=\d+)?', '/assets/stayodds-favicon-32.png?v=4', html)
-    html = re.sub(r'/assets/apple-touch-icon\.png(\?v=\d+)?', '/assets/stayodds-apple-touch-icon.png?v=3', html)
+    html = re.sub(r'/assets/favicon\.svg(\?v=\d+)?', '/assets/stayodds-favicon.svg?v=5', html)
+    html = re.sub(r'/assets/favicon-32\.png(\?v=\d+)?', '/assets/stayodds-favicon-32.png?v=5', html)
+    html = re.sub(r'/assets/apple-touch-icon\.png(\?v=\d+)?', '/assets/stayodds-apple-touch-icon.png?v=5', html)
     # Google shows the site icon in search results and keeps its own copy for weeks; give it the key at sizes it
     # prefers (multiples of 48 px) under new names, so it fetches the current logo rather than the old "SO." badge
     if "stayodds-key-icon-48.png" not in html and "</head>" in html:
         html = html.replace(
             "</head>",
-            '  <link rel="icon" type="image/png" sizes="48x48" href="/assets/stayodds-key-icon-48.png" />\n'
-            '  <link rel="icon" type="image/png" sizes="96x96" href="/assets/stayodds-key-icon-96.png" />\n'
-            '  <link rel="icon" type="image/png" sizes="192x192" href="/assets/stayodds-key-icon-192.png" />\n</head>',
+            '  <link rel="icon" type="image/png" sizes="48x48" href="/assets/stayodds-key-icon-48.png?v=5" />\n'
+            '  <link rel="icon" type="image/png" sizes="96x96" href="/assets/stayodds-key-icon-96.png?v=5" />\n'
+            '  <link rel="icon" type="image/png" sizes="192x192" href="/assets/stayodds-key-icon-192.png?v=5" />\n</head>',
             1,
         )
     html = re.sub(r"url\(['\"]?(?:\.\./)+assets/", "url('/assets/", html)
@@ -399,7 +400,7 @@ def write_404_page(out_dir: Path) -> None:
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="color-scheme" content="light only" />
   <title>Page Not Found | StayOdds</title>
-  <link rel="icon" type="image/svg+xml" href="/assets/stayodds-favicon.svg?v=4" />
+  <link rel="icon" type="image/svg+xml" href="/assets/stayodds-favicon.svg?v=5" />
   <link rel="stylesheet" href="/assets/styles.min.css?v=48" />
 {STAYODDS_GA4_SNIPPET}
   <link rel="stylesheet" href="/assets/stayodds-light.css?v=33" />
@@ -611,6 +612,11 @@ def main() -> None:
     if flight_src.is_file():
         (DIST / "flight").mkdir(parents=True, exist_ok=True)
         (DIST / "flight" / "index.html").write_text(flight_src.read_text(encoding="utf-8"), encoding="utf-8")
+    # Track a flight (Oliver, 26 Dec 2026): a flight number typed in on the website leads to the same page
+    track_src = SRC_TEMPLATES / "flight-tracker" / "index.html"
+    if track_src.is_file():
+        (DIST / "flight-tracker").mkdir(parents=True, exist_ok=True)
+        (DIST / "flight-tracker" / "index.html").write_text(track_src.read_text(encoding="utf-8"), encoding="utf-8")
 
     # Device-link page (stayodds.com/link?c=..&k=..): the Sync my devices QR code. iPhones open the app straight from
     # it (universal link); Android cameras open this page, whose button opens the app (Oliver 18 Dec: the old
@@ -811,6 +817,7 @@ def main() -> None:
         (f"{STAYODDS_URL}/app/", "0.8", "monthly"),
         (f"{STAYODDS_URL}/rate-scout/", "0.7", "monthly"),
         (f"{STAYODDS_URL}/connect/", "0.6", "monthly"),
+        (f"{STAYODDS_URL}/flight-tracker/", "0.8", "monthly"),
     ]
     for lp in list_paths:
         urls.append((f"{STAYODDS_URL}{lp}", "0.9", "weekly"))
@@ -888,9 +895,9 @@ def main() -> None:
     write_pages_workflow(DIST)
     # pages copied as they are (app, guide, compare, join, 404) get the same search-result icons
     icon_links = (
-        '  <link rel="icon" type="image/png" sizes="48x48" href="/assets/stayodds-key-icon-48.png" />\n'
-        '  <link rel="icon" type="image/png" sizes="96x96" href="/assets/stayodds-key-icon-96.png" />\n'
-        '  <link rel="icon" type="image/png" sizes="192x192" href="/assets/stayodds-key-icon-192.png" />\n'
+        '  <link rel="icon" type="image/png" sizes="48x48" href="/assets/stayodds-key-icon-48.png?v=5" />\n'
+        '  <link rel="icon" type="image/png" sizes="96x96" href="/assets/stayodds-key-icon-96.png?v=5" />\n'
+        '  <link rel="icon" type="image/png" sizes="192x192" href="/assets/stayodds-key-icon-192.png?v=5" />\n'
     )
     for page in DIST.rglob("*.html"):
         text = page.read_text(encoding="utf-8")
@@ -940,7 +947,7 @@ def main() -> None:
                   'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="4" rx="1"/>'
                   '<path d="M12 8v13M19 12v9H5v-9M7.5 8a2.5 2.5 0 0 1 0-5C11 3 12 8 12 8s1-5 4.5-5a2.5 2.5 0 0 1 0 5"/></svg>')
     _H2H_LANGS = {"it", "ar", "ja", "id", "fa", "zh-Hans", "ko", "es", "pt-BR", "fr", "de"}
-    foot_links = [("/app/", "Get the app"), ("/guide/", "User guide"), ("/press/", "Press kit"), ("/top-10/", "Top 10 hotels")]
+    foot_links = [("/flight-tracker/", "Track a flight"), ("/app/", "Get the app"), ("/guide/", "User guide"), ("/press/", "Press kit"), ("/top-10/", "Top 10 hotels")]
     for page in DIST.rglob("*.html"):
         text = page.read_text(encoding="utf-8")
         if "</body>" not in text or 'http-equiv="refresh"' in text or "window.location.replace" in text[:3000]:
@@ -972,6 +979,8 @@ def main() -> None:
                           lambda mm: mm.group(1) + f'\n        <a href="/top-10/"{_tact}>\n          {_TOP_ICO}\n          Top 10\n        </a>', text, count=1, flags=re.S)
             text = re.sub(r'(<nav class="mobile-nav" id="mobileNav"[^>]*>.*?<a href="/perks/">[^<]*</a>)',
                           lambda mm: mm.group(1) + '\n      <a href="/top-10/">Top 10 hotels</a>', text, count=1, flags=re.S)
+        if 'id="mobileNav"' in text and 'href="/flight-tracker/"' not in text.split("</header>", 1)[0]:
+            text = re.sub(r'(<nav class="mobile-nav" id="mobileNav"[^>]*>)', r'\1<a href="/flight-tracker/">Track a flight</a>', text, count=1)
         if 'class="header-actions">' in text and "nav-app-pill" not in text:
             text = text.replace('class="header-actions">', 'class="header-actions">' + pill, 1)
             if 'id="mobileNav"' in text:
@@ -1029,7 +1038,7 @@ def main() -> None:
     n_bar = 0
     for page in DIST.rglob("*.html"):
         rel = page.relative_to(DIST).as_posix()
-        if rel.split("/")[0] in ("app", "link", "flight") or rel.split("/")[1:2] in (["app"], ["link"], ["flight"]):
+        if rel.split("/")[0] in ("app", "link", "flight", "flight-tracker") or rel.split("/")[1:2] in (["app"], ["link"], ["flight"], ["flight-tracker"]):
             continue  # the app page has the badges at the top already; /link is the app's sync hand-off; /flight has its own store buttons
         text = page.read_text(encoding="utf-8")
         if "so-appbar" in text or 'http-equiv="refresh"' in text:

@@ -9,6 +9,10 @@
   var hotel = /^[a-z0-9-]{3,90}$/.test(q.get('h') || '') ? q.get('h') : '';
   var t36 = function (v) { return /^[a-z0-9]{5,6}$/.test(v || '') ? parseInt(v, 36) * MIN : NaN; };
   var dep0 = t36(q.get('t')), arr0 = t36(q.get('u'));
+  // typed in at /flight-tracker/: w=2 is live, with four looks instead of eight; w=1 (past that browser's two live
+  // flights a month) keeps to the timetable and never asks the live service
+  var typed = q.get('w') === '1', few = q.get('w') === '2';
+  if (!q.get('f')) { location.replace('/flight-tracker/'); return; }
   var okFlight = /^[A-Z0-9]{2}\d{1,4}[A-Z]?$/.test(fl);
   // the page's own words (assets/flight/words.json), in the language chosen on the website, else the phone's
   var CODES = ['es', 'pt-BR', 'fr', 'de', 'it', 'ar', 'ja', 'id', 'fa', 'zh-Hans', 'ko'], LANG = '', W = {};
@@ -18,7 +22,7 @@
   var T = function (k) { return W[k] || k; };
   function words() {
     if (CODES.indexOf(LANG) < 0) return Promise.resolve();
-    return get('/assets/flight/words.json?v=2').then(function (d) {
+    return get('/assets/flight/words.json?v=3').then(function (d) {
       W = (d && d[LANG]) || {};
       document.documentElement.lang = LANG; if (LANG === 'ar' || LANG === 'fa') document.documentElement.dir = 'rtl';
       document.title = T(document.title);
@@ -81,7 +85,7 @@
   var asking = false;
   function ask() {
     var o = now(), w = look(o);
-    if (!w || asking || document.hidden) return;
+    if (typed || !w || (few && 'AGDE'.indexOf(w) < 0) || asking || document.hidden) return;
     var order = 'ABCGHDME', old = seen && Date.now() - seen.at >= 10 * MIN;
     var again = old && ((w === 'G' && !(live && live.depart.gate)) || ((w === 'H' || w === 'D') && !o.off) || (w === 'E' && !o.landed));
     if (seen && order.indexOf(seen.w) >= order.indexOf(w) && !again) return;
@@ -212,7 +216,7 @@
     side(0, o.dep, dep0, a, down ? [] : [L.depart.terminal && T('Terminal') + ' ' + L.depart.terminal, L.depart.gate && T('Gate') + ' ' + L.depart.gate]);
     side(1, o.arr, arr0, b, [L.arrive.terminal && T('Terminal') + ' ' + L.arrive.terminal, L.arrive.gate && T('Gate') + ' ' + L.arrive.gate, L.arrive.baggage && T('Bags at belt') + ' ' + L.arrive.baggage]);
     map(s0.part); far(s0);
-    put('about', T(down || o.cancelled ? 'Times are local to each airport.' : live ? 'Times are local to each airport and update by themselves.' : 'Times are local to each airport. Delays, the gate and the bag belt show here from 8 hours before it leaves.'));
+    put('about', T(typed ? 'Times are local to each airport. This is the timetable you typed in. Delays, the gate and the bag belt are in the free app.' : down || o.cancelled ? 'Times are local to each airport.' : live ? 'Times are local to each airport and update by themselves.' : 'Times are local to each airport. Delays, the gate and the bag belt show here from 8 hours before it leaves.'));
   }
 
   Promise.all([get('/assets/flight/airports/' + A[0] + '.json'), get('/assets/flight/airports/' + B[0] + '.json'), words()]).then(function (r) {
@@ -241,6 +245,12 @@
     });
     $('open').href = 'stayodds://flights?f=' + fl + '&a=' + A + '&b=' + B + '&t=' + q.get('t') + '&u=' + q.get('u');
     $('state').hidden = $('side').hidden = false;
+    $('share').onclick = function () {
+      var u = location.origin + location.pathname + location.search, t = document.title;
+      if (navigator.share) return void navigator.share({ title: t, url: u }).catch(function () {});
+      navigator.clipboard && navigator.clipboard.writeText(u).then(function () { var e = $('share'); e.textContent = T('Link copied'); setTimeout(function () { e.textContent = T('Share this flight'); }, 2500); });
+    };
+    $('share').hidden = typed;
     draw(); ask(); bigMap();
     setInterval(function () { draw(); ask(); }, 20000);
     document.addEventListener('visibilitychange', function () { if (!document.hidden) { draw(); ask(); } });

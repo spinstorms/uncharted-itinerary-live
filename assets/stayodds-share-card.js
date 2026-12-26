@@ -2227,7 +2227,7 @@ function loadShareFacts() {
 let KEY_IMG = null;
 let KEY_P = null;
 function loadKeyImg() {
-  if (!KEY_P) KEY_P = loadImgOnce("/assets/stayodds-favicon-128.png").then((i) => (KEY_IMG = i));
+  if (!KEY_P) KEY_P = loadImgOnce("/assets/stayodds-favicon-128.png?v=5").then((i) => (KEY_IMG = i));
   return KEY_P;
 }
 function loadV2Fonts() {

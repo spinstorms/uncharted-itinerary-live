@@ -243,7 +243,7 @@ def write_press(dist: Path, hotels: list[dict[str, Any]], template: str) -> list
         except Exception:
             pass
     title = "StayOdds press kit"
-    desc = f"StayOdds: Your Travel Sidekick. One honest score for {n // 1000:,},000+ luxury hotels, with live prices for your dates, trips planned in a sentence, and apps for iPhone, iPad, Apple Watch, Android phones and Android foldables. Facts, screenshots, logos and contact."
+    desc = f"StayOdds: Hotel + Flight Tracker. One honest score for {n // 1000:,},000+ luxury hotels, with live prices for your dates, trips planned in a sentence, and apps for iPhone, iPad, Apple Watch, Android phones and Android foldables. Facts, screenshots, logos and contact."
     head = re.sub(r"<title>.*?</title>", f"<title>{esc(title)} | StayOdds</title>", head, flags=re.S)
     head = re.sub(r'(<meta name="description" content=")[^"]*(")', lambda m: m.group(1) + esc(desc) + m.group(2), head)
     head = re.sub(r'(<link rel="canonical" href=")[^"]*(")', lambda m: m.group(1) + f"{SITE}/press/" + m.group(2), head)
@@ -259,9 +259,9 @@ def write_press(dist: Path, hotels: list[dict[str, Any]], template: str) -> list
     ]
     body = (
         '<main><div class="al-wrap pk-wrap"><div class="al-eyebrow">Press kit</div>'
-        "<h1>StayOdds: Your Travel Sidekick</h1>"
-        f'<p class="al-sub">Picking a luxury hotel shouldn\'t be a gamble. StayOdds gives every hotel one honest score, then helps you plan the whole trip around it. Free on iPhone, iPad, Mac and Apple Watch, and on Android phones, tablets and foldables from Google Play (out since 17 December 2026). StayOdds for Wear OS comes with version 1.4.9, with Google for review now. Everything also works at stayodds.com.</p>'
-        f'<div class="pk-hero"><img src="/assets/outreach/stayodds-146-banner.jpg?v=2" width="1200" height="750" alt="StayOdds 1.4.6 on iPhone Duo, iPhone and Apple Watch: Bangkok hotels with their scores and prices on the open Duo, the entrance of The Savoy, Make a widget, a hotel vote in Messages and a hotel check-in on the Watch"></div>'
+        "<h1>StayOdds: Hotel + Flight Tracker</h1>"
+        f'<p class="al-sub">Picking a luxury hotel shouldn\'t be a gamble. StayOdds gives every hotel one honest score, tracks your flights with live gates and delays, and keeps the whole trip in one place. Free on iPhone, iPad, Mac and Apple Watch, and on Android phones, tablets and foldables from Google Play (out since 17 December 2026). StayOdds for Wear OS is with Google for review now. Everything also works at stayodds.com.</p>'
+        f'<div class="pk-hero"><img src="/assets/press/stayodds-press-hero.webp?v=2" width="1920" height="823" alt="StayOdds on two iPhones: a Singapore Airlines flight live on the map, and Hotel Eiger Mürren with its 97% score"></div>'
         '<div class="pk-dl" style="margin:0 0 22px">'
         f'<a class="solid" href="{APP_STORE}" target="_blank" rel="noopener">Download on the App Store</a>'
         f'<a class="solid" href="{GOOGLE_PLAY}" target="_blank" rel="noopener">Get it on Google Play</a>'

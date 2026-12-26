@@ -19,7 +19,10 @@
     ".tn-item{display:block;text-decoration:none;color:inherit;border-radius:14px;overflow:hidden;border:1px solid #E2DAD0;background:#fff}" +
     ".tn-item img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}.tn-item div{padding:8px 10px;font-size:13.5px;line-height:1.3}" +
     ".tn-item b{display:block;font-size:14px}.tn-item span{color:#6B5E55}.tn-item i{font-style:normal;font-weight:900;color:#B8400F}" +
-    "@media(prefers-color-scheme:dark){.tn-card,.tn-item{background:#1E1A17;border-color:#3A322C;color:#F5EFEA}.tn-near p,.tn-item span{color:#BDB1A8}.tn-btn{background:#F5EFEA;color:#1D1916}.tn-item i{color:#FB923C}}";
+    ""; // the website is always light
+  css += ".tn-side{display:grid;gap:14px;grid-template-rows:auto 1fr}.tn-fly{position:relative;display:flex;flex-direction:column;justify-content:flex-end;min-height:190px;padding:16px;color:#fff;border:0;background:#0A1024 url(/assets/flight/share.jpg) center/cover}" +
+    ".tn-fly:before{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,16,36,.25),rgba(10,16,36,.9))}.tn-fly>*{position:relative}.tn-fly h3{margin:0 0 4px;font-size:22px}.tn-fly p{margin:0 0 12px;font-size:15px;color:#E4EAFB}" +
+    ".tn-fly form{display:flex;gap:8px}.tn-fly input{flex:1;min-width:0;max-width:260px;height:46px;border:0;border-radius:999px;padding:0 18px;background:#fff;color:#0A1024;font-family:inherit;font-size:16px;font-weight:700}.tn-fly button{flex:none;border:0;border-radius:999px;background:#E8501A;color:#fff;font-family:inherit;font-size:16px;font-weight:800;padding:0 22px;min-height:46px;cursor:pointer}";
   var st = document.createElement("style"); st.textContent = css; document.head.appendChild(st);
 
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
@@ -42,8 +45,9 @@
       '<div class="tn-pick-body"><div class="tn-kicker">Score of the Day</div><div class="tn-name">' + esc(pick.name) + '</div><div class="tn-loc">' +
       esc([pick.location, pick.country].filter(Boolean).join(", ")) + '</div><span class="tn-score">' + esc(pick.stayOdds) + '% StayOdds</span></div></a>' : "";
     host.innerHTML = '<div class="container"><div class="tn-wrap">' + pickHtml +
-      '<div class="tn-card tn-near"><h3>Hotels near you</h3><p>Tap to see the best-scoring hotels around where you are. Your location stays in your browser.</p>' +
-      '<button type="button" class="tn-btn" id="tnNearBtn">Show hotels near me</button><div class="tn-list" id="tnNearList" aria-live="polite"></div></div></div></div>';
+      '<div class="tn-side"><div class="tn-card tn-near"><h3>Hotels near you</h3><p>Tap to see the best-scoring hotels around where you are. Your location stays in your browser.</p>' +
+      '<button type="button" class="tn-btn" id="tnNearBtn">Show hotels near me</button><div class="tn-list" id="tnNearList" aria-live="polite"></div></div>' +
+      '<div class="tn-card tn-fly"><h3>Track a flight</h3><p>See the plane on a globe and when it lands. Free, with no sign-up.</p><form action="/flight-tracker/"><input name="n" aria-label="Flight number" placeholder="BA 117" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="9"><button type="submit">Track</button></form></div></div></div></div>';
     host.hidden = false;
     var btn = document.getElementById("tnNearBtn"), list = document.getElementById("tnNearList");
     btn.addEventListener("click", function () {
