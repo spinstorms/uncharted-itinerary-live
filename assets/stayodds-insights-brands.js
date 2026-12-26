@@ -123,7 +123,7 @@
     if (v) {
       var vsTxt = v.vs > 0 ? "score " + fmt(v.vs) + " points higher than" : v.vs < 0 ? "score " + fmt(-v.vs) + " points lower than" : "score the same as";
       out.push(panel("Price and quality", "Is " + esc(nm) + " worth what it costs?",
-        "A typical " + esc(nm) + " night costs " + gbp(v.price) + ". On average its hotels " + vsTxt + " other StayOdds hotels at the same price level, and " + v.beats + " of " + v.n + " beat their price level." + (v.of > v.n ? " " + v.n + " of its " + v.of + " rated hotels had a price on our latest nightly price check; the others are left out here." : " Prices are indicative, from our latest nightly price check."),
+        "A typical " + esc(nm) + " night costs " + gbp(v.price) + ". On average its hotels " + vsTxt + " other StayOdds hotels at the same price level, and " + v.beats + " of " + v.n + " beat their price level." + (v.of > v.n ? " " + v.n + " of its " + v.of + " rated hotels have a price we could check; the others are left out here." : " Prices are what a night usually costs over a whole year."),
         '<div class="ideas"><div class="idea"><h3>Best value</h3><p><a href="/stayodds/' + esc(v.best.id) + '/">' + esc(v.best.name) + "</a><br>Guests " + v.best.g + " · from " + gbp(v.best.gbp) + " · " + sgn(v.best.vs) + " vs its price level</p></div>" +
         '<div class="idea"><h3>Least for the money</h3><p><a href="/stayodds/' + esc(v.worst.id) + '/">' + esc(v.worst.name) + "</a><br>Guests " + v.worst.g + " · from " + gbp(v.worst.gbp) + " · " + sgn(v.worst.vs) + " vs its price level</p></div></div>",
         "b-" + key + "-value"));
@@ -136,7 +136,7 @@
         }).join("") + "</div>", "b-" + key + "-members"));
       var mv = d.members.filter(function (m) { return m.value; }).sort(function (a, b) { return b.value.vs - a.value.vs; });
       if (mv.length >= 2) out.push(panel("Price and quality", "Which " + esc(nm) + " brand gives the most for the money?",
-        "Each brand's typical nightly price, and how far its hotels score above or below other StayOdds hotels at the same price level. Only hotels with a price on our latest nightly price check count here, so a brand can show fewer hotels than in the guest-score chart. A pricier brand isn't always the better-rated one.",
+        "Each brand's typical nightly price, and how far its hotels score above or below other StayOdds hotels at the same price level. Only hotels with a price count here, so a brand can show fewer hotels than in the guest-score chart. A pricier brand isn't always the better-rated one.",
         VHEAD + '<div class="so-rows">' + mv.map(function (m, i) {
           return vrow(i + 1, mini(m.logo) + esc(m.brand), (m.value.of > m.value.n ? m.value.n + " of " + m.value.of + " hotels priced" : hotels(m.value.n) + ", all priced") + " · guests " + fmt(m.median), m.value.price, m.value.vs);
         }).join("") + "</div>", "b-" + key + "-value-brands"));
@@ -162,7 +162,7 @@
     }
     // 5. price
     if (d.bands && d.bands.length >= 2) {
-      out.push(panel("Price and value", "Does a pricier " + esc(nm) + " mean happier guests?", "Typical guest score at each price level (from our latest nightly price checks).",
+      out.push(panel("Price and value", "Does a pricier " + esc(nm) + " mean happier guests?", "Typical guest score at each price level (what a night usually costs over a year).",
         '<div class="so-rows">' + d.bands.map(function (b) {
           return '<div class="so-row"><span class="r"></span><span>' + esc(b.band) + '<span class="w">' + hotels(b.n) + "</span></span>" + bar(b.median) + '<span class="s">' + fmt(b.median) + "</span></div>";
         }).join("") + "</div>", "b-" + key + "-price"));
@@ -211,7 +211,7 @@
     }).join("");
     var keep = STRIP; STRIP = stripOf(d.value.map(function (v) { return v.logo; }));
     sec.innerHTML = panel("Price and quality", "Which luxury brands give the most for the money?",
-      "Each brand's typical nightly price, and how far its hotels score above or below other StayOdds hotels at the same price level (brands with 3 or more priced hotels). Prices are indicative, from our latest nightly price check.",
+      "Each brand's typical nightly price, and how far its hotels score above or below other StayOdds hotels at the same price level (brands with 3 or more priced hotels). Prices are what a night usually costs over a whole year.",
       VHEAD + '<div class="so-rows">' + rows + "</div>" + (d.value.length > 12 ? '<button type="button" class="so-more" data-vmore-btn>Show all ' + d.value.length + " brands</button>" : ""), "brand-value");
     STRIP = keep;
     var el = sec.firstChild; el.removeAttribute("data-brand-panel");

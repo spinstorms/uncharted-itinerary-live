@@ -168,8 +168,15 @@ AREA_MIN = 6  # smallest group worth ranking in
 PRICE_BANDS = ((0, 300, "under £300"), (300, 600, "£300–£600"), (600, 1000, "£600–£1,000"), (1000, 10**9, "£1,000+"))
 
 
+def _gbp(h: dict[str, Any]) -> int | None:
+    """what a night usually costs: the middle week of the year of prices (26 Dec 2026), else the latest single check"""
+    from year_insights import usual_price
+
+    return usual_price(h["id"]) or (h.get("priceSnapshot") or {}).get("nightlyGbp")
+
+
 def _price_band(h: dict[str, Any]) -> str | None:
-    gbp = (h.get("priceSnapshot") or {}).get("nightlyGbp")
+    gbp = _gbp(h)
     if not gbp:
         return None
     for lo, hi, label in PRICE_BANDS:
@@ -494,21 +501,11 @@ def _data(hotels: list[dict[str, Any]], compute) -> dict[str, Any]:
     tel_over = sorted([x for x in tel if x["gap"] > 0], key=lambda x: -x["gap"])[:5]
     tel_under = sorted([x for x in tel if x["gap"] < 0], key=lambda x: x["gap"])[:5]
 
-    # 6. best value: guest score 95+ (300+ reviews), priced carefully by scripts/value_check.py
-    #    (LiteAPI id confirmed as the same hotel; middle price of 3 sample dates, 2 nights, 2 adults)
-    try:
-        vc = json.loads((ROOT / "data" / "value-check.json").read_text(encoding="utf-8"))
-    except Exception:
-        vc = {"hotels": {}}
-    byid = {r["h"]["id"]: r for r in guests}
-    val = []
-    for hid, v in (vc.get("hotels") or {}).items():
-        r = byid.get(hid)
-        if r and r["g"] >= 95 and r["rc"] >= 300:
-            val.append({**_hid(r), "gbp": v["nightlyGbp"], "where": _city(r["h"]) or _country(r["h"]),
-                        "dates": [f'{x["checkin"][5:]} £{x["nightlyGbp"]}' for x in v["dates"]]})
-    val.sort(key=lambda x: (x["gbp"], -x["g"]))
-    value_checked = vc.get("checked", "")
+    # 6. best value: guest score 95+ (300+ reviews), by the usual price over the whole year
+    from year_insights import best_value
+
+    val = best_value(hotels, _guest)
+    value_checked = ""
 
     return {"disappoint": low[:6], "brands": brands, "tiers": tier_stats, "scatter": scatter, "n": len(guests),
             "price": price, "areas": areas, "favourites": favourites,
@@ -545,6 +542,9 @@ def write_insights(dist: Path, hotels: list[dict[str, Any]], template: str, comp
                       f"Typical guest score: {pr[0]['median']:g} at {pr[0]['band']}, {pr[-1]['median']:g} at {pr[-1]['band']}.")
     data = {k: d[k] for k in ("disappoint", "brands", "tiers", "scatter", "price", "areas", "favourites", "ours", "rivals",
                               "dining", "water", "waterCharged", "telOver", "telUnder", "telN", "value", "valueChecked")}
+    from year_insights import page_data
+
+    data["year"] = page_data(hotels, _guest)  # the Prices and Weather tabs
     # headline numbers for the hero, and a photo + brand logo for every hotel the page names (thumbnails are already
     # on the site; logos are the same files as the brand chart)
     rated = [(h, *_guest(h)) for h in hotels]
@@ -573,7 +573,7 @@ def write_insights(dist: Path, hotels: list[dict[str, Any]], template: str, comp
             for v in x:
                 _ids(v)
     for k in ("disappoint", "price", "favourites", "ours", "rivals", "telOver", "telUnder", "value", "waterCharged",
-              "tiers", "areas", "dining"):
+              "tiers", "areas", "dining", "year"):
         _ids(data.get(k))
     want.update(x["id"] for x in sorted(d["scatter"], key=lambda x: x["g"] - x["c"])[:12])
     global LAST_NAMED
@@ -717,7 +717,7 @@ def nearby_compare(hotels: list[dict[str, Any]], limit: int = 5, max_km: float =
             if km <= max_km:
                 near.append({"id": o["id"], "name": o["name"], "g": g, "rc": rc, "km": round(km, 1),
                              "band": _price_band(o) or "",
-                             "gbp": int((o.get("priceSnapshot") or {}).get("nightlyGbp") or 0) or None})
+                             "gbp": int(_gbp(o) or 0) or None})
         near.sort(key=lambda x: x["km"])
         if near:
             out[h["id"]] = near[:limit]
@@ -744,7 +744,7 @@ def brand_insights(hotels: list[dict[str, Any]], compute, min_hotels: int = 5) -
             "h": h, "brand": b, "group": BRAND_GROUP.get(b, ""),
             "out": {"id": h["id"], "name": h["name"], "where": _city(h) or _country(h), "country": _country(h), "g": g, "rc": rc,
                     "local": {"rank": loc.get("rank"), "of": loc.get("of"), "in": loc.get("group")} if loc.get("of") else None,
-                    "gbp": (h.get("priceSnapshot") or {}).get("nightlyGbp"), "band": _price_band(h) or "",
+                    "gbp": _gbp(h), "band": _price_band(h) or "",
                     "awards": _award_chips(h, r"in the World|MICHELIN Key|Forbes Five-Star"),
                     "ours": int(o["ours100"]) if o.get("firstHand") and o.get("ours100") is not None else None,
                     "tel": tel, "water": ((h.get("itwf") or {}).get("status") or ""),

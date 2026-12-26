@@ -23,7 +23,7 @@ def write_credits(dist: Path, template: str) -> list[str]:
         return []
     head, foot = _shell(template)
     head, foot = head.replace('"../../', '"/').replace("'../../", "'/"), foot.replace('"../../', '"/').replace("'../../", "'/")
-    head = re.sub(r"<title>.*?</title>", "<title>Photo credits | StayOdds</title>", head, flags=re.S)
+    head = re.sub(r"<title>.*?</title>", "<title>Photo and data credits | StayOdds</title>", head, flags=re.S)
     rows = []
     for key, c in sorted(meta.get("credits", {}).items()):
         place = key.replace("region-", "").replace("-", " ").title()
@@ -34,11 +34,17 @@ def write_credits(dist: Path, template: str) -> list[str]:
             f'<div class="al-score" style="text-align:right">{esc(c.get("author"))}<br>{esc(c.get("licence"))}</div></li>'
         )
     body = (
-        '<main><div class="al-wrap"><div class="al-eyebrow">Credits</div><h1>Photo credits</h1>'
+        '<main><div class="al-wrap"><div class="al-eyebrow">Credits</div><h1>Photo and data credits</h1>'
         '<p class="al-sub">Hotel photos come from each hotel or our own stays. The destination photos the StayOdds apps show '
         "when a hotel has no photo of its own are by these Wikimedia Commons photographers, used under the licence shown "
         "(cropped and resized). Thank you.</p>"
-        f'<ol class="al-list">{"".join(rows)}</ol></div></main>'
+        f'<ol class="al-list">{"".join(rows)}</ol>'
+        '<h2 id="data" style="margin-top:34px">Data</h2><ul class="al-sub" style="padding-left:20px;line-height:1.7">'
+        '<li>Usual weather: <a href="https://www.chelsa-climate.org/datasets/chelsa_climatologies" target="_blank" rel="noopener">CHELSA V2.1</a> (CC0), '
+        'set to nearby weather stations from the <a href="https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/" target="_blank" rel="noopener">WMO Climatological Normals 1991-2020</a> and GHCN, both from NOAA.</li>'
+        '<li>Live planes: <a href="https://adsb.lol" target="_blank" rel="noopener">adsb.lol</a>, open data under the <a href="https://opendatacommons.org/licenses/odbl/1-0/" target="_blank" rel="noopener">ODbL 1.0</a>.</li>'
+        '<li>Flight routes: <a href="https://www.adsbdb.com" target="_blank" rel="noopener">adsbdb.com</a>.</li>'
+        '<li>The Earth at night in the StayOdds app: NASA Earth Observatory, Black Marble 2016.</li></ul></div></main>'
     )
     out = dist / "credits"
     out.mkdir(parents=True, exist_ok=True)
