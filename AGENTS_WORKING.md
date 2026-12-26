@@ -15,6 +15,7 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 ## Now
 
+- 2026-12-26 22:00 · Claude Code (Mac) "stayodds app": WORKING ON temperature and rain by month (data/climate-year.json, scripts/climate_year.py, assets/stayodds-price-year.js, scripts/build_stayodds_domain.py), flight tracking first on the home page (stayodds-src/compare/index.html, assets/stayodds-today.js), real plane position (supabase/functions/plane-position, assets/flight/*), privacy/index.html, guide
 - 2026-12-26 20:40 · Claude Code (Mac) "stayodds app": DONE new logo files, /flight-tracker/, /vote/, home/app/press pictures and name, 15 more price charts, guide up to date, privacy line. All files free
 - 2026-12-26 18:45 · Claude Code (Mac) "stayodds app": DONE a year of prices on every hotel page (assets/stayodds-price-year.js, scripts/build_stayodds_domain.py), trip deletion line in privacy/index.html, data/price-year.json. Next: stayodds-src/vote/ (new page, vote links), stayodds-src/guide/index.html
 
