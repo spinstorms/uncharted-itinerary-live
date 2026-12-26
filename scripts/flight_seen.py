@@ -7,7 +7,7 @@ Asks adsb.lol (free, open data, ODbL 1.0) which planes are near the world's busy
 name (BAW11) was last heard. Run every three hours in the cloud by .github/workflows/flight-seen.yml, about 350 questions a
 day; the notes live on the branch "flight-seen". build_flight_routes.py then leaves out numbers not heard for five weeks.
 No people, no positions: only radio names, days and counts."""
-import datetime, json, os, re, sys, time, urllib.request
+import datetime, json, os, random, re, sys, time, urllib.error, urllib.request
 
 PLACES = """51.5,-0.3 53.4,-2.2 50.0,8.5 48.9,2.4 40.4,-3.6 41.6,12.4 52.3,4.8 59.6,17.9 47.5,19.2 41.0,28.9 37.9,23.9 55.6,37.5
 25.2,55.3 24.7,46.7 32.0,34.9 30.1,31.4 28.6,77.1 19.1,72.9 13.0,77.6 13.7,100.7 1.4,104.0 -6.1,106.7 14.5,121.0 22.3,113.9
@@ -48,14 +48,26 @@ if __name__ == "__main__":
     old = json.load(open(path)) if os.path.exists(path) else {}
     day = datetime.datetime.now(datetime.timezone.utc).date().isoformat()
     ok = names = 0
-    for p in PLACES[: int(sys.argv[2]) if len(sys.argv) > 2 else None]:
+    places = PLACES[:]
+    random.shuffle(places)  # if the service asks us to stop early, it is not always the same places that miss out
+    slow = 0
+    for p in places[: int(sys.argv[2]) if len(sys.argv) > 2 else None]:
         la, lo = p.split(",")
-        try:
-            r = urllib.request.Request(f"https://api.adsb.lol/v2/point/{la}/{lo}/250", headers={"User-Agent": "flight-list-check/1.0"})
-            names += note(old, json.load(urllib.request.urlopen(r, timeout=15)).get("ac") or [], day); ok += 1
-        except Exception as e:
-            print(p, str(e)[:80])
-        time.sleep(1.1)
+        for go in range(2):
+            try:
+                r = urllib.request.Request(f"https://api.adsb.lol/v2/point/{la}/{lo}/250", headers={"User-Agent": "flight-list-check/1.0"})
+                names += note(old, json.load(urllib.request.urlopen(r, timeout=15)).get("ac") or [], day); ok += 1
+                break
+            except Exception as e:
+                print(p, str(e)[:80])
+                if getattr(e, "code", 0) != 429:
+                    break
+                slow += 1
+                time.sleep(30)  # it is a free service: when it says slow down, wait
+        if slow >= 6:
+            print("asked to slow down too often: enough for now")
+            break
+        time.sleep(4)
     if not ok:
         sys.exit("adsb.lol gave nothing: the notes stay as they were")
     tidy(old, day)
