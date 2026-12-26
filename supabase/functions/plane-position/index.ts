@@ -24,8 +24,13 @@ async function get(url: string) {
   if (!r.ok) throw new Error(String(r.status));
   return await r.json();
 }
+/** two-letter codes several airlines share (QF is also three small Australian ones; Qantas came third in the free list,
+ * so QF2 was never found, 26 Dec 2026): the airline people mean. The same list is in assets/flight/find.js and the app's
+ * lib/airlineMain.ts */
+const MAIN: Record<string, string> = { "4C": "ARE", "4Y": "OCN", "5Y": "GTI", "7C": "JJA", "7G": "SFJ", "AD": "AZU", "AF": "AFR", "AZ": "ITY", "B8": "ERT", "BF": "FBU", "BX": "ABL", "CA": "CCA", "CV": "CLX", "D7": "XAX", "D8": "NSZ", "EC": "EJU", "FY": "FFM", "G3": "GLO", "GF": "GFA", "GL": "GRL", "GR": "AUR", "J9": "JZR", "JJ": "TAM", "JX": "SJX", "LH": "DLH", "LX": "SWR", "MH": "MAS", "MM": "APJ", "MS": "MSR", "MX": "MXY", "NZ": "ANZ", "OB": "BOV", "OD": "MXD", "OZ": "AAR", "PC": "PGT", "PK": "PIA", "PO": "PAC", "QF": "QFA", "QG": "CTV", "QS": "TVS", "SA": "SAA", "SN": "BEL", "SQ": "SIA", "SU": "AFL", "TB": "TUB", "TH": "RMY", "TN": "THT", "TO": "TVF", "TR": "TGW", "TW": "TWB", "VJ": "VJC", "W6": "WZZ", "WK": "EDW", "WY": "OMA", "X3": "TUI", "YP": "APZ", "Z2": "APG", "ZE": "ESR" };
 /** EK -> UAE. An airline and its cargo arm can share one code, so there can be two */
 async function icao(iata: string): Promise<string[]> {
+  if (MAIN[iata]) return [MAIN[iata]];
   const had = codes.get(iata);
   if (had) return had;
   const r = await get(`https://api.adsbdb.com/v0/airline/${iata}`);

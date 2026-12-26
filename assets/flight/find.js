@@ -63,6 +63,8 @@
   }
   function fill(l) { $('a').value = l.fromCode; $('b').value = l.toCode; if (l.date) $('d').value = l.date; if (l.departTime && l.arriveTime) { $('t').value = l.departTime; $('u').value = l.arriveTime; } return Promise.all([check('a'), check('b')]); }
 
+  // codes several airlines share: the one people mean (the same list as supabase/functions/plane-position)
+  var MAIN = { "4C": "ARE", "4Y": "OCN", "5Y": "GTI", "7C": "JJA", "7G": "SFJ", "AD": "AZU", "AF": "AFR", "AZ": "ITY", "B8": "ERT", "BF": "FBU", "BX": "ABL", "CA": "CCA", "CV": "CLX", "D7": "XAX", "D8": "NSZ", "EC": "EJU", "FY": "FFM", "G3": "GLO", "GF": "GFA", "GL": "GRL", "GR": "AUR", "J9": "JZR", "JJ": "TAM", "JX": "SJX", "LH": "DLH", "LX": "SWR", "MH": "MAS", "MM": "APJ", "MS": "MSR", "MX": "MXY", "NZ": "ANZ", "OB": "BOV", "OD": "MXD", "OZ": "AAR", "PC": "PGT", "PK": "PIA", "PO": "PAC", "QF": "QFA", "QG": "CTV", "QS": "TVS", "SA": "SAA", "SN": "BEL", "SQ": "SIA", "SU": "AFL", "TB": "TUB", "TH": "RMY", "TN": "THT", "TO": "TVF", "TR": "TGW", "TW": "TWB", "VJ": "VJC", "W6": "WZZ", "WK": "EDW", "WY": "OMA", "X3": "TUI", "YP": "APZ", "Z2": "APG", "ZE": "ESR" };
   var asked = '', routes = {};
   function route() {
     var f = flightNo();
@@ -71,6 +73,8 @@
     routes[f] = routes[f] || free('callsign/' + f).then(function (j) {
       if (j && j.response && j.response.flightroute) return j;
       // short numbers (QF1, EK4) are only known the airline's long way: QFA1, UAE4
+      var main = MAIN[f.slice(0, 2)];
+      if (main) return free('callsign/' + main + f.slice(2));
       return free('airline/' + f.slice(0, 2)).then(function (d) {
         var l = d && Array.isArray(d.response) ? d.response.filter(function (x) { return x.iata === f.slice(0, 2) && x.icao; }) : [];
         return l.length ? free('callsign/' + l[0].icao + f.slice(2)) : null;
