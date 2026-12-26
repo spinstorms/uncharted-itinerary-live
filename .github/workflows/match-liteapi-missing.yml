@@ -11,6 +11,10 @@ on:
         description: "Hotel ids never to link (comma-separated)"
         default: ""
 
+      check:
+        description: "Only show LiteAPI's name and address for these hotel ids (comma-separated)"
+        default: ""
+
 permissions:
   contents: write
   actions: write
@@ -28,19 +32,27 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Check links
+        if: ${{ inputs.check != '' }}
+        env:
+          NUITEE_API_KEY: ${{ secrets.NUITEE_API_KEY }}
+          CHECK: ${{ inputs.check }}
+        run: python3 scripts/check_liteapi_links.py "$CHECK"
       - name: Match with LiteAPI's free /data/hotels search
+        if: ${{ inputs.check == '' }}
         env:
           NUITEE_API_KEY: ${{ secrets.NUITEE_API_KEY }}
           DENY: ${{ inputs.deny }}
         run: python3 scripts/match_liteapi_missing.py
       - uses: actions/upload-artifact@v4
+        if: ${{ inputs.check == '' }}
         with:
           name: match-review
           path: |
             data/liteapi-match-review.json
             data/property-corrections.json
       - name: Commit links
-        if: ${{ inputs.apply }}
+        if: ${{ inputs.apply && inputs.check == '' }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
