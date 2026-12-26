@@ -139,8 +139,8 @@
   var km = 0, globe = false;
   /* the satellite globe, loaded after the page is up; the dotted map stays when it can't be drawn */
   function bigMap() {
-    var C = window.SOFlight, p = [{ lat: a[0], lng: a[1] }, { lat: b[0], lng: b[1] }], line = C.smoothFlightPath(p[0], p[1]);
-    for (var i = 1; i < line.length; i++) km += C.distKm(line[i - 1], line[i]);
+    var C = window.SOFlight, p = [{ lat: a[0], lng: a[1] }, { lat: b[0], lng: b[1] }];
+    km = C.distKm(p[0], p[1]); // airport to airport, the same figure as the app
     far(where());
     var s = document.createElement('script'); s.src = '/assets/flight/globe.js?v=1';
     s.onload = function () {
