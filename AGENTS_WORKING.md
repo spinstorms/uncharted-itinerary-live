@@ -158,3 +158,5 @@ Compare in the share card layout shipped OTA (Mac Claude, 24 Dec)
 - 2026-12-25 · Claude Code (Mac) "app main": DONE data/whatahotel-names.json (new: WhataHotel!'s own hotel names, used by build_stayodds_site.py and partner_year.py), data/whatahotel-ids.json (+8), data/partner-year.json and data/price-year.json rebuilt (734 hotels with partner prices); claim released.
 
 - 2026-12-26 22:10 · Claude Code (Mac) "app main": DONE (22:45), released: supabase/functions/{flight-status,plane-position,live-activity-push,_shared/air.ts}, assets/flight/*, stayodds-src/flight-tracker/index.html, stayodds-src/flight/index.html, privacy/index.html.
+
+- 2026-12-26 23:40 · Claude Code (Mac) "app main": WORKING ON stayscore-app Home (components/TripHome.tsx, SimpleHome.tsx, WelcomeTour.tsx, app/settings.tsx), then Insights pages.
