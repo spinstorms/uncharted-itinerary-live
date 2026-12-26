@@ -5,7 +5,7 @@
 
 const MIN = 60_000;
 export type P = { lat: number; lng: number };
-export type Plane = P & { altM: number | null; kmh: number | null; track: number | null; ground: boolean; at: number; type: string | null; reg: string | null };
+export type Plane = P & { altM: number | null; kmh: number | null; track: number | null; ground: boolean; /** feet a minute: up is more than 0 */ climb: number | null; at: number; type: string | null; reg: string | null };
 
 /** two-letter codes several airlines share (QF is also three small Australian ones; Qantas came third in the free list,
  * so QF2 was never found, 26 Dec 2026): the airline people mean. The same list is in the app's lib/airlineMain.ts */
@@ -84,6 +84,7 @@ export async function planesOf(flight: string): Promise<Plane[]> {
         altM: typeof feet === "number" ? Math.max(0, Math.round(feet * 0.3048)) : null,
         kmh: typeof x.gs === "number" ? Math.round(x.gs * 1.852) : null,
         track: typeof x.track === "number" ? Math.round(x.track) : null,
+        climb: typeof x.baro_rate === "number" ? x.baro_rate : typeof x.geom_rate === "number" ? x.geom_rate : null,
         at: Math.round(now - (x.seen_pos ?? 0) * 1000),
         type: typeof x.t === "string" && x.t ? x.t : null, reg: typeof x.r === "string" && x.r ? x.r : null,
       });
@@ -94,23 +95,35 @@ export async function planesOf(flight: string): Promise<Plane[]> {
   heard.set(f.join(""), { at: now, all });
   return all;
 }
-/** the same number flies other days and other legs: only a plane that is on this route counts */
-export const onRoute = (p: P, a: P, b: P) => km(a, p) + km(p, b) <= km(a, b) * 1.25 + 250;
+/** compass direction from one place to another */
+export function heading(a: P, b: P): number {
+  const R = Math.PI / 180, d = (b.lng - a.lng) * R;
+  return (Math.atan2(Math.sin(d) * Math.cos(b.lat * R), Math.cos(a.lat * R) * Math.sin(b.lat * R) - Math.sin(a.lat * R) * Math.cos(b.lat * R) * Math.cos(d)) / R + 360) % 360;
+}
+/** the same number flies other days and other legs: only a plane that is on this route counts, and one well away from both
+ * airports has to be flying towards the destination (the free route list sometimes has the way back; 26 Dec 2026, about one
+ * in four short American flights) */
+export function onRoute(p: P & { track?: number | null; ground?: boolean }, a: P, b: P): boolean {
+  const far = km(a, b), out = km(a, p), left = km(p, b);
+  if (out + left > far * 1.25 + 250) return false;
+  if (p.ground || p.track == null || out < 90 || left < 90) return true;
+  return Math.abs(((p.track - heading(p, b) + 540) % 360) - 180) < 80;
+}
 
 /** the moment it should be at the gate, from where it is and how fast it goes (measured on real flights, 26 Dec 2026).
  * The timetable's landing time is the gate, so a few minutes of taxiing are in it. null: too early to say */
 export function gateAt(p: Plane, b: P): number | null {
-  const far = km(p, b), m = minutesLeft(far, p.kmh, p.altM);
+  const far = km(p, b), m = minutesLeft(far, p.kmh, p.climb);
   return p.ground || m == null || far > NEAR ? null : p.at + (m + TAXI) * MIN;
 }
 export const TAXI = 8;
 /** further out than this the wind ahead makes it a guess, so the airline's own time stands */
 export const NEAR = 1500;
-export function minutesLeft(left: number, kmh: number | null, altM: number | null): number | null {
+export function minutesLeft(left: number, kmh: number | null, climb: number | null): number | null {
   if (kmh == null || kmh < 150) return null;
-  // still climbing, or already slow for the landing: the speed now says little, so take a usual cruising speed
-  const v = altM != null && altM > 7500 && kmh > 600 ? kmh : 830;
-  return left > 250 ? (left * 60) / v + 9 : (left * 60) / 560 + 4;
+  // still climbing: its speed says nothing yet about the rest of the way
+  if (climb != null && climb > 400 && left > 90) return null;
+  return left > 250 ? (left * 60) / Math.max(300, kmh) + 9 : (left * 60) / 560 + 4;
 }
 /** about when it took off, from how far it has come; only within the first hour and a half or so, before the wind makes it a guess */
 export function tookOffAt(p: Plane, a: P): number | null {
