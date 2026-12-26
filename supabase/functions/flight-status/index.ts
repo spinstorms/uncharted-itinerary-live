@@ -191,7 +191,7 @@ const soon = (date: string | null) => {
   return ms > -36 * HOUR && ms < 60 * HOUR;
 };
 
-async function schedule(flight: string, date: string | null, pass: string | null, again = false): Promise<Response> {
+async function schedule(flight: string, date: string | null, pass: string | null, again = false, site = false): Promise<Response> {
   if (!/^[A-Z0-9]{2}\d{1,4}[A-Z]?$/.test(flight)) return json({ status: "bad_request" }, 400);
   const apiKey = Deno.env.get("AVIATIONSTACK_KEY") ?? "";
   const sbUrl = (Deno.env.get("SUPABASE_URL") ?? "").replace(/\/$/, "");
@@ -199,6 +199,7 @@ async function schedule(flight: string, date: string | null, pass: string | null
   if (!sbUrl || !sbKey) return json({ status: "estimate", reason: "not_configured" });
   const c = await rest(sbUrl, sbKey, `flight_status_cache?flight_iata=eq.${flight}&flight_date=eq.1970-01-01&select=payload,fetched_at`);
   const cached = c.ok ? (await c.json())[0] : undefined;
+  if (site) return cached?.payload ? forDate(cached.payload, date) : json({ status: "estimate", reason: "not_found" });
   // a found schedule is kept 60 days; "not found" only 6 hours (one bad answer must not hide a flight for two months)
   // look again when the flight is today or tomorrow and that date isn't known yet (at most every 3 hours)
   const needDate = Boolean(date && soon(date) && !cached?.payload?.byDate?.[date!] && (!cached || Date.now() - Date.parse(cached.fetched_at) > 3 * HOUR));
@@ -451,8 +452,13 @@ Deno.serve(async (req: Request) => {
     const u = new URL(req.url);
     const flight = (u.searchParams.get("flight") ?? "").toUpperCase().replace(/\s+/g, "");
     const pass = req.headers.get("x-stayodds-pass");
-    if (u.searchParams.get("mode") === "schedule") return await schedule(flight, u.searchParams.get("date"), pass, u.searchParams.get("fresh") === "1");
+    // the website never spends a paid lookup (Oliver, 26 Dec 2026: "through the website, I don't want any paid searches"): it
+    // gets what the app has already found out, and the plane itself, which is free. A browser always says which site it is
+    // on (Origin); the app never does. So pages kept from before this rule are covered as well.
+    const site = !!req.headers.get("origin") || u.searchParams.get("free") === "1";
+    if (u.searchParams.get("mode") === "schedule") return await schedule(flight, u.searchParams.get("date"), pass, u.searchParams.get("fresh") === "1", site);
     if (u.searchParams.get("mode") === "route") {
+      if (site) return json({ status: "estimate", reason: "app_only" });
       return await route((u.searchParams.get("from") ?? "").toUpperCase(), (u.searchParams.get("to") ?? "").toUpperCase(), u.searchParams.get("date"), pass);
     }
     const date = u.searchParams.get("date") ?? "";            // local departure date YYYY-MM-DD
@@ -512,6 +518,7 @@ Deno.serve(async (req: Request) => {
     }
     const answer = await withAir(real, air ?? before, from, to, departUtc, arriveUtc);
     const asOf = air ? new Date(air.at).toISOString() : cached?.fetched_at;
+    if (site) return answer ? json({ status: "live", ...answer, fetchedAt: asOf }) : json({ status: "estimate", reason: "not_found" });
     if (air?.up) {
       // the belt is worth one paid look, from 10 min before the plane is really there (a late flight used to spend it early)
       const gate = air.gateAt ?? (isFinite(arriveUtc) ? arriveUtc : NaN);

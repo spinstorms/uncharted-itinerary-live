@@ -16,11 +16,12 @@ const CORS = {
   "Access-Control-Allow-Headers": "authorization, x-client-info, apikey, content-type",
   "Access-Control-Allow-Methods": "GET, OPTIONS",
 };
-const json = (body: Record<string, unknown>, status = 200) =>
-  new Response(JSON.stringify(body), { status, headers: { ...CORS, "Content-Type": "application/json", "Cache-Control": status === 200 ? "public, max-age=60" : "no-store" } });
+const json = (body: Record<string, unknown>, status = 200, fleeting = false) =>
+  new Response(JSON.stringify(body), { status, headers: { ...CORS, "Content-Type": "application/json", "Cache-Control": status === 200 && !fleeting ? "public, max-age=60" : "no-store" } });
 
 async function number(flight: string): Promise<Response> {
-  const [route, planes] = await Promise.all([routeOf(flight).catch(() => null), planesOf(flight).catch(() => [])]);
+  let busy = false;
+  const [route, planes] = await Promise.all([routeOf(flight).catch(() => null), planesOf(flight).catch(() => { busy = true; return []; })]);
   const p = (route && planes.find((x) => onRoute(x, route.from, route.to))) || planes[0] || null;
   if (!route && !p) return json({ status: "none" });
   const on = !!(p && route && onRoute(p, route.from, route.to));
@@ -30,7 +31,7 @@ async function number(flight: string): Promise<Response> {
       ground: p.ground, altM: p.altM, kmh: p.kmh, at: p.at, type: p.type, reg: p.reg, lat: p.lat, lng: p.lng, on,
       ...(on ? { done: Math.round(km(route!.from, p)), left: Math.round(km(p, route!.to)), gateAt: gateAt(p, route!.to) } : {}),
     } : null, source: "adsb.lol, adsbdb.com",
-  });
+  }, 200, busy);
 }
 
 Deno.serve(async (req) => {

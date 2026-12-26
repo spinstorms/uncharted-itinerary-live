@@ -12,6 +12,9 @@
   // typed in at /flight-tracker/: w=2 is live, with four looks instead of eight; w=1 (past that browser's two live
   // flights a month) keeps to the timetable and never asks the live service
   var typed = q.get('w') === '1', few = q.get('w') === '2';
+  // e=1: found on the website while it was in the air. Nobody told us when it left, so that is never shown, and the landing
+  // time comes from the plane itself
+  var est = q.get('e') === '1';
   if (!q.get('f')) { location.replace('/flight-tracker/'); return; }
   var okFlight = /^[A-Z0-9]{2}\d{1,4}[A-Z]?$/.test(fl);
   // the page's own words (assets/flight/words.json), in the language chosen on the website, else the phone's
@@ -22,7 +25,7 @@
   var T = function (k) { return W[k] || k; };
   function words() {
     if (CODES.indexOf(LANG) < 0) return Promise.resolve();
-    return get('/assets/flight/words.json?v=7').then(function (d) {
+    return get('/assets/flight/words.json?v=8').then(function (d) {
       W = (d && d[LANG]) || {};
       document.documentElement.lang = LANG; if (LANG === 'ar' || LANG === 'fa') document.documentElement.dir = 'rtl';
       document.title = T(document.title);
@@ -104,7 +107,7 @@
   var asking = false;
   function ask() {
     var o = now(), w = look(o);
-    if (typed || !w || (few && 'AGDE'.indexOf(w) < 0) || asking || document.hidden) return;
+    if (typed || est || !w || (few && 'AGDE'.indexOf(w) < 0) || asking || document.hidden) return;
     var toAir = Date.now() >= o.dep, order = 'ABCGHDME', old = seen && Date.now() - seen.at >= 10 * MIN;
     var again = old && ((w === 'G' && !(live && live.depart.gate)) || ((w === 'H' || w === 'D') && !o.off) || (w === 'E' && !o.landed) || (toAir && !o.landed));
     if (seen && order.indexOf(seen.w) >= order.indexOf(w) && !again) return;
@@ -174,7 +177,7 @@
       else {
         up = true; down = false;
         // close enough for a fair landing time (the last part is slower than the cruise), when nothing better is known
-        if (!live && !o.told && p.left < 1500 && real.kmh > 300) { o.arr = n + (p.left / real.kmh * 60 + 12) * MIN; o.arrLate = Math.round((o.arr - arr0) / MIN); }
+        if (!live && !o.told && (est || p.left < 1500) && real.kmh > 300) { o.arr = n + (p.left / real.kmh * 60 + 12) * MIN; o.arrLate = Math.round((o.arr - arr0) / MIN); }
       }
       if (up && !down) return { o: o, n: n, up: true, off: true, down: false, pos: p, part: Math.min(.985, Math.max(.002, p.done / Math.max(1, p.done + p.left))) };
     }
@@ -260,18 +263,18 @@
     put('chip', cls === 'late' || /early$/.test(text) ? text.replace(/(late|early)$/, function (x) { return T(x); }) : T(text)); chip.className = 'chip ' + cls;
 
     var side = function (i, ms, was, ap, info) {
-      put('p' + i, ap[2]); put('t' + i, clock(ms, ap[4]));
-      var w = $('w' + i), show = clock(ms, ap[4]) !== clock(was, ap[4]);
+      put('p' + i, ap[2]); put('t' + i, est && !i ? '' : (est ? '≈' : '') + clock(est ? Math.round(ms / 3e5) * 3e5 : ms, ap[4]));
+      var w = $('w' + i), show = !est && clock(ms, ap[4]) !== clock(was, ap[4]);
       w.hidden = !show; if (show) { w.textContent = T('was') + ' '; var s = document.createElement('s'); s.textContent = clock(was, ap[4]); w.appendChild(s); }
       var list = [fmt(ms, ap[4], { weekday: 'short', day: 'numeric', month: 'short' })];
-      if (clock(ms, HERE) !== clock(ms, ap[4])) list.push(clock(ms, HERE) + ' ' + T('your time'));
+      if (!(est && !i) && clock(ms, HERE) !== clock(ms, ap[4])) list.push(clock(est ? Math.round(ms / 3e5) * 3e5 : ms, HERE) + ' ' + T('your time'));
       lines('s' + i, list.concat(info.filter(Boolean)));
     };
     var L = live || { depart: {}, arrive: {} };
     side(0, o.dep, dep0, a, down ? [] : [L.depart.terminal && T('Terminal') + ' ' + L.depart.terminal, L.depart.gate && T('Gate') + ' ' + L.depart.gate]);
-    side(1, o.arr, arr0, b, [L.arrive.terminal && T('Terminal') + ' ' + L.arrive.terminal, L.arrive.gate && T('Gate') + ' ' + L.arrive.gate, L.arrive.baggage && T('Bags at belt') + ' ' + L.arrive.baggage, o.told && !down && T('From the plane\'s own screen at {t}').replace('{t}', clock(o.told, HERE))]);
+    side(1, o.arr, arr0, b, [est && !down && !o.told && T('Worked out from where the plane is'), L.arrive.terminal && T('Terminal') + ' ' + L.arrive.terminal, L.arrive.gate && T('Gate') + ' ' + L.arrive.gate, L.arrive.baggage && T('Bags at belt') + ' ' + L.arrive.baggage, o.told && !down && T('From the plane\'s own screen at {t}').replace('{t}', clock(o.told, HERE))]);
     map(s0.part); far(s0);
-    put('about', T(typed ? 'Times are local to each airport. This is the timetable you typed in. Delays, the gate and the bag belt are in the free app.' : down || o.cancelled ? 'Times are local to each airport.' : live ? 'Times are local to each airport and update by themselves.' : 'Times are local to each airport. Delays, the gate and the bag belt show here from 8 hours before it leaves.'));
+    put('about', T(est || (few && !live && !down && !o.cancelled) ? 'Times are local to each airport. Delays, the gate and the bag belt are in the free app.' : typed ? 'Times are local to each airport. This is the timetable you typed in. Delays, the gate and the bag belt are in the free app.' : down || o.cancelled ? 'Times are local to each airport.' : live ? 'Times are local to each airport and update by themselves.' : 'Times are local to each airport. Delays, the gate and the bag belt show here from 8 hours before it leaves.'));
   }
 
   Promise.all([get('/assets/flight/airports/' + A[0] + '.json'), get('/assets/flight/airports/' + B[0] + '.json'), words()]).then(function (r) {

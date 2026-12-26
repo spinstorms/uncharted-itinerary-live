@@ -60,6 +60,10 @@
     .mine .plate { flex: none; width: 74px; height: 38px; display: grid; place-items: center; padding: 6px; border-radius: 10px; background: #fff; } .mine img { max-width: 100%; max-height: 24px; }
     .mine b { display: block; font-size: 17px; line-height: 1.25; } .mine span span, .mine small { font-size: 15px; color: var(--sub); }
     .mine button { flex: none; width: 48px; height: 48px; border: 0; background: none; color: var(--sub); font-size: 24px; cursor: pointer; }
+    button.alt { margin-top: 12px; padding: 10px 0; border: 0; background: none; color: #FFB59B; font-family: inherit; font-size: 16px; font-weight: 700; text-align: start; text-decoration: underline; text-underline-offset: 4px; cursor: pointer; }
+    #bycity .two { margin-top: 6px; } #nums:not(:empty) { margin-bottom: 6px; }
+    .line { display: flex; align-items: flex-start; gap: 12px; margin-top: 12px; } .line .plate { flex: none; width: 84px; height: 44px; display: grid; place-items: center; padding: 6px; border-radius: 12px; background: #fff; } .line .plate img { max-width: 100%; max-height: 28px; font-size: 14px; color: #0A1024; }
+    .nos { display: flex; flex-wrap: wrap; gap: 8px; min-width: 0; } .no { min-height: 44px; padding: 6px 13px; border: 1.5px solid rgba(255,255,255,.35); border-radius: 12px; background: none; color: #fff; font-family: inherit; font-size: 16px; font-weight: 800; cursor: pointer; } .no small { display: block; font-size: 13px; font-weight: 600; color: var(--sub); } .no.all { border-style: dashed; color: var(--sub); }
     .note { color: var(--sub); font-size: 15px; line-height: 1.5; margin: 6px 0 0; }
     .app { display: flex; align-items: center; gap: 14px; margin-top: 26px; padding: 16px; border-radius: 20px; background: #1A2348; color: #fff; text-decoration: none; font-size: 17px; font-weight: 700; line-height: 1.35; }
     .app img { width: 56px; height: 56px; flex: none; }
@@ -83,6 +87,15 @@
     <section class="side">
       <form id="form" novalidate>
         <label><span data-t>Flight number</span><input id="f" class="big" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="BA 117" maxlength="9" enterkeyhint="search" /></label>
+        <button type="button" id="city" class="alt" aria-expanded="false" aria-controls="bycity" data-t>Don't know the number? Search by city</button>
+        <div id="bycity" hidden>
+          <div class="two">
+            <label><span data-t>From</span><input id="ca" autocomplete="off" spellcheck="false" placeholder="London" /><span class="hint" id="cah"></span></label>
+            <label><span data-t>To</span><input id="cb" autocomplete="off" spellcheck="false" placeholder="Singapore" /><span class="hint" id="cbh"></span></label>
+          </div>
+          <div id="cas" class="sug"></div><div id="cbs" class="sug"></div>
+          <div id="nums" aria-live="polite"></div>
+        </div>
         <div id="card" class="found" aria-live="polite" hidden></div>
         <div id="when" hidden>
           <span class="lab" data-t>Which day does it leave?</span>
@@ -103,6 +116,6 @@
       <a class="app" href="/app/"><img src="/assets/stayodds-logo.png?v=5" alt="" width="56" height="56" /><span data-t>Get gate changes, delays and the bag belt in the free app.</span></a>
     </section>
   </main>
-  <script src="/assets/flight/find.js?v=8"></script>
+  <script src="/assets/flight/find.js?v=9"></script>
 </body>
 </html>
