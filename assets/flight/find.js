@@ -269,7 +269,7 @@
       if (!port.a || !port.b || !times()) more(true);
       if (!port.a || !port.b) { say("We couldn't find that flight. Type the airport codes from your booking.", true); $(port.a ? 'b' : 'a').focus(); return; }
       var miss = ['d', 't', 'u'].filter(function (i) { return !$(i).value; })[0];
-      if (miss) { say(miss === 'd' ? 'Add the date and both times from your booking.' : "We don't have the times for that day. Add them from your booking, or come back once it has taken off.", true); $(miss).focus(); return; }
+      if (miss) { say(miss === 'd' ? 'Add the date and both times from your booking.' : "There may be no flight on this date. Try another date, or add the times from your booking.", true); $(miss).focus(); return; }
       var x = times();
       if (!x) { say("Those times don't fit this route. Check them with your booking.", true); return; }
       var one = { f: f, a: $('a').value.trim().toUpperCase(), b: $('b').value.trim().toUpperCase(), t: x.dep, u: x.arr, p: port.a[5], q: port.b[5], z: port.a[4] };
@@ -295,7 +295,7 @@
   // another day: its own times
   $('d').addEventListener('change', function () { touched = true; marks(); $('legs').textContent = ''; $('t').value = $('u').value = ''; });
   $('d').value = dayName(0); marks();
-  (CODES.indexOf(LANG) < 0 ? Promise.resolve() : get('/assets/flight/words.json?v=8').then(function (d) {
+  (CODES.indexOf(LANG) < 0 ? Promise.resolve() : get('/assets/flight/words.json?v=9').then(function (d) {
     W = (d && d[LANG]) || {}; document.documentElement.lang = LANG; if (LANG === 'ar' || LANG === 'fa') document.documentElement.dir = 'rtl';
     document.title = T('Track a flight') + ' · StayOdds'; document.querySelectorAll('[data-t]').forEach(function (e) { e.textContent = T(e.textContent.trim()); });
   })).then(function () {

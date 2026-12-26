@@ -5,7 +5,7 @@
 
 const MIN = 60_000;
 export type P = { lat: number; lng: number };
-export type Plane = P & { altM: number | null; kmh: number | null; track: number | null; ground: boolean; /** feet a minute: up is more than 0 */ climb: number | null; at: number; type: string | null; reg: string | null };
+export type Plane = P & { altM: number | null; kmh: number | null; track: number | null; ground: boolean; /** feet a minute: up is more than 0 */ climb: number | null; at: number; type: string | null; reg: string | null; hex?: string };
 
 /** two-letter codes several airlines share (QF is also three small Australian ones; Qantas came third in the free list,
  * so QF2 was never found, 26 Dec 2026): the airline people mean. The same list is in the app's lib/airlineMain.ts */
@@ -86,7 +86,7 @@ export async function planesOf(flight: string): Promise<Plane[]> {
         track: typeof x.track === "number" ? Math.round(x.track) : null,
         climb: typeof x.baro_rate === "number" ? x.baro_rate : typeof x.geom_rate === "number" ? x.geom_rate : null,
         at: Math.round(now - (x.seen_pos ?? 0) * 1000),
-        type: typeof x.t === "string" && x.t ? x.t : null, reg: typeof x.r === "string" && x.r ? x.r : null,
+        type: typeof x.t === "string" && x.t ? x.t : null, reg: typeof x.r === "string" && x.r ? x.r : null, hex: /^[0-9a-f]{6}$/i.test(x.hex ?? "") ? x.hex : undefined,
       });
     }
     if (all.length) break;
@@ -94,6 +94,33 @@ export async function planesOf(flight: string): Promise<Plane[]> {
   if (heard.size > 2000) heard.clear();
   heard.set(f.join(""), { at: now, all });
   return all;
+}
+const trails = new Map<string, { at: number; t: [number, number][] }>();
+/** the line this plane has really flown since it took off, as [lat, lng] every 25 km or so (adsb.lol's documented trace, 26 Dec
+ * 2026: "does that draw a line as well we can use?"). Looked at every 15 minutes at most, and only while there are plenty of the
+ * day's requests left, as where the plane is now matters more. Empty when nobody heard it */
+export async function trailOf(p: Plane, a: P, b: P): Promise<[number, number][]> {
+  if (!p.hex || p.ground) return [];
+  const now = Date.now(), had = trails.get(p.hex);
+  if (had && now - had.at < 15 * MIN) return had.t;
+  if (used >= 300) return had?.t ?? [];
+  used++;
+  if (trails.size > 500) trails.clear();
+  trails.set(p.hex, { at: now, t: had?.t ?? [] }); // a miss is not asked again for a while either
+  const all: any[] = (await get(`https://api.adsb.lol/1/trace/full/${p.hex}`))?.trace ?? [];
+  const t: [number, number][] = [];
+  let last: P | null = null;
+  // back from now to the last time it stood on the ground or began a new flight, on this route only
+  for (let i = all.length - 1; i >= 0; i--) {
+    const x = all[i], q = { lat: x?.[1], lng: x?.[2] };
+    if (typeof q.lat !== "number" || typeof q.lng !== "number") continue;
+    if (x[3] === "ground" || !onRoute(q, a, b)) break;
+    if (!last || km(last, q) >= 25) { t.unshift([+q.lat.toFixed(3), +q.lng.toFixed(3)]); last = q; }
+    if (x[6] & 2) break;
+  }
+  const every = Math.ceil(t.length / 150), out = t.filter((_, i) => i % every === 0 || i === t.length - 1);
+  trails.set(p.hex, { at: now, t: out });
+  return out;
 }
 /** compass direction from one place to another */
 export function heading(a: P, b: P): number {

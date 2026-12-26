@@ -114,6 +114,17 @@
       btn.onclick = function () { near = !near; view(1400); tick(); };
       // moved by hand: stop following, so the map does not jump back
       map.on('dragstart', function (e) { if (e.originalEvent && near) { near = false; tick(); } });
+      // the line runs through where the plane really is: it is often 100 km or more to one side of the usual route
+      var feature = function (c) { return { type: 'Feature', properties: {}, geometry: { type: 'LineString', coordinates: c } }; }, bent = false;
+      var draw = function (s, p) {
+        if (s.pos) {
+          var t = F.flightLine(xy.map(function (q) { return { lng: q[0], lat: q[1] }; }), s.pos, s.pos.trail), c = t.path.map(function (q) { return [q.lng, q.lat]; });
+          map.getSource('rest').setData(feature(c)); map.getSource('done').setData(feature(c.slice(0, t.cut + 1))); bent = true;
+          return;
+        }
+        if (bent) { map.getSource('rest').setData(line(0, 1)); bent = false; }
+        map.getSource('done').setData(line(0, Math.max(.0001, p)));
+      };
       var tick = function () {
         if (document.hidden) return;
         var s = o.state(), p = s.part;
@@ -121,7 +132,7 @@
           last = p;
           if (s.pos) plane.setLngLat([s.pos.lng, s.pos.lat]).setRotation((s.pos.track == null ? turn(p) : s.pos.track) - 90);
           else plane.setLngLat(at(p)).setRotation(turn(p) - 90);
-          if (ready) { map.getSource('done').setData(line(0, Math.max(.0001, p))); if (near && s.up && !map.isMoving()) map.easeTo({ center: at(p), duration: still ? 0 : 900, easing: function (t) { return t; } }); }
+          if (ready) { draw(s, p); if (near && s.up && !map.isMoving()) map.easeTo({ center: s.pos ? [s.pos.lng, s.pos.lat] : at(p), duration: still ? 0 : 900, easing: function (t) { return t; } }); }
         }
         // at the gate the airport's code moves off the plane
         ports[0].classList.toggle('here', p < .01); ports[1].classList.toggle('here', p > .985);

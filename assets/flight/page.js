@@ -25,7 +25,7 @@
   var T = function (k) { return W[k] || k; };
   function words() {
     if (CODES.indexOf(LANG) < 0) return Promise.resolve();
-    return get('/assets/flight/words.json?v=8').then(function (d) {
+    return get('/assets/flight/words.json?v=9').then(function (d) {
       W = (d && d[LANG]) || {};
       document.documentElement.lang = LANG; if (LANG === 'ar' || LANG === 'fa') document.documentElement.dir = 'rtl';
       document.title = T(document.title);
@@ -141,7 +141,7 @@
     var age = real ? Date.now() - real.at : 1e9, C = window.SOFlight;
     if (age > 12 * MIN || !C) return null;
     var go = real.ground || !real.kmh || real.track == null ? 0 : real.kmh * age / HOUR, t = (real.track || 0) * Math.PI / 180;
-    var p = { lat: real.lat + go * Math.cos(t) / 111.2, lng: real.lng + go * Math.sin(t) / (111.2 * Math.max(.1, Math.cos(real.lat * Math.PI / 180))), track: real.track, ground: real.ground };
+    var p = { lat: real.lat + go * Math.cos(t) / 111.2, lng: real.lng + go * Math.sin(t) / (111.2 * Math.max(.1, Math.cos(real.lat * Math.PI / 180))), track: real.track, ground: real.ground, trail: real.trail };
     p.done = C.distKm({ lat: a[0], lng: a[1] }, p); p.left = C.distKm(p, { lat: b[0], lng: b[1] });
     return p;
   }
@@ -204,7 +204,7 @@
     var C = window.SOFlight, p = [{ lat: a[0], lng: a[1] }, { lat: b[0], lng: b[1] }];
     km = C.distKm(p[0], p[1]); // airport to airport, the same figure as the app
     far(where());
-    var s = document.createElement('script'); s.src = '/assets/flight/globe.js?v=2';
+    var s = document.createElement('script'); s.src = '/assets/flight/globe.js?v=3';
     s.onload = function () {
       window.SOGlobe($('globe'), { a: p[0], b: p[1], codes: [A, B], t: T, state: where }).then(function () {
         globe = true; $('globe').classList.add('on'); $('map').classList.add('off');

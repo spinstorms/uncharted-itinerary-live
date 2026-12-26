@@ -4,12 +4,12 @@
 // it is shown). No database and no paid lookups: answers are kept in the memory of _shared/air.ts for four minutes, so
 // everyone following the same flight shares one look. Nothing about who asks is kept.
 //   GET ?flight=EK4&ax=25.25&ay=55.36&bx=51.47&by=-0.45   (a = from, b = to; x = latitude, y = longitude)
-//   -> { status: "live", lat, lng, altM, kmh, track, ground, at, type, reg } or { status: "none" }
+//   -> { status: "live", lat, lng, altM, kmh, track, ground, at, type, reg, trail: [[lat, lng], …] the line flown so far } or { status: "none" }
 //   GET ?mode=number&flight=QF1    everything free about a number, shown as soon as it is typed (no date needed)
 //   -> { status: "found", airline, from, to, now: null | { ground, altM, kmh, at, type, reg, on, done, left, gateAt } }
 //      on: it is on the from-to leg (a number can have two: QF1 goes on from Singapore to London)
 
-import { gateAt, km, onRoute, planesOf, routeOf, split } from "../_shared/air.ts";
+import { gateAt, km, onRoute, planesOf, routeOf, split, trailOf } from "../_shared/air.ts";
 
 const CORS = {
   "Access-Control-Allow-Origin": "*",
@@ -45,7 +45,7 @@ Deno.serve(async (req) => {
   try {
     const a = { lat: ax, lng: ay }, b = { lat: bx, lng: by };
     const p = (await planesOf(flight)).find((x) => onRoute(x, a, b));
-    return json(p ? { status: "live", ...p, source: "adsb.lol" } : { status: "none" });
+    return json(p ? { status: "live", ...p, trail: await trailOf(p, a, b).catch(() => []), source: "adsb.lol" } : { status: "none" });
   } catch (_) {
     // the free services are down, busy or used up for today: the page goes by the flight's times, as before
     return json({ status: "none", why: "busy" });

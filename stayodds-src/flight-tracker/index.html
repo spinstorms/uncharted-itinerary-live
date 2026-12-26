@@ -46,7 +46,7 @@
     .found .up { display: flex; align-items: center; gap: 9px; margin-top: 13px; padding-top: 13px; border-top: 1px solid #DDE2F0; font-size: 17px; font-weight: 800; color: #B93A0B; } .found .up::before { content: ""; width: 10px; height: 10px; border-radius: 50%; background: #E8501A; }
     .bar { height: 6px; margin: 11px 0 9px; border-radius: 3px; background: #E3E7F2; overflow: hidden; } .bar i { display: block; height: 100%; border-radius: 3px; background: #E8501A; }
     .lab { display: block; margin-top: 18px; font-size: 15px; font-weight: 700; color: #DCE4FB; }
-    .days { display: grid; grid-template-columns: 1fr 1fr 1.45fr; gap: 9px; margin-top: 8px; } .days input { margin: 0; }
+    .days { display: grid; grid-template-columns: 1fr 1fr 1.45fr; gap: 9px; margin-top: 8px; } .days input { margin: 0; } .days + .two, #when + .two { margin-top: 16px; }
     .day { min-width: 0; min-height: 54px; padding: 0 6px; border: 2px solid rgba(255,255,255,.35); border-radius: 14px; background: none; color: #fff; font-family: inherit; font-size: 16px; font-weight: 800; cursor: pointer; overflow-wrap: anywhere; } .day.on { border-color: #fff; background: #fff; color: #0A1024; }
     @media (max-width: 420px) { .days { grid-template-columns: 1fr 1fr; } .days label { grid-column: 1 / -1; } }
     .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
@@ -116,6 +116,6 @@
       <a class="app" href="/app/"><img src="/assets/stayodds-logo.png?v=5" alt="" width="56" height="56" /><span data-t>Get gate changes, delays and the bag belt in the free app.</span></a>
     </section>
   </main>
-  <script src="/assets/flight/find.js?v=9"></script>
+  <script src="/assets/flight/find.js?v=10"></script>
 </body>
 </html>
