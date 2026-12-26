@@ -176,7 +176,7 @@ async function adbRoute(from: string, to: string, date: string, sbUrl: string, s
 // 11:40, one sample day's time reused for every date). "byDate" keeps each date's times; a dated request (&date=) gets
 // those, looks again when the flight is today or tomorrow, and otherwise gets the route with day: "unknown" and no
 // times, so the app asks for the booking's times instead of guessing.
-type DayTimes = { departTime: string; arriveTime: string; fromCode: string | null; toCode: string | null };
+type DayTimes = { /** when the airline's timetable was asked */ at?: string; departTime: string; arriveTime: string; fromCode: string | null; toCode: string | null };
 function forDate(payload: any, date: string | null): Response {
   const base = { ...payload, byDate: undefined, byDay: undefined, varies: undefined };
   // no date, no times: a time from another day must never be shown as this flight's
@@ -191,7 +191,7 @@ const soon = (date: string | null) => {
   return ms > -36 * HOUR && ms < 60 * HOUR;
 };
 
-async function schedule(flight: string, date: string | null, pass: string | null): Promise<Response> {
+async function schedule(flight: string, date: string | null, pass: string | null, again = false): Promise<Response> {
   if (!/^[A-Z0-9]{2}\d{1,4}[A-Z]?$/.test(flight)) return json({ status: "bad_request" }, 400);
   const apiKey = Deno.env.get("AVIATIONSTACK_KEY") ?? "";
   const sbUrl = (Deno.env.get("SUPABASE_URL") ?? "").replace(/\/$/, "");
@@ -202,16 +202,19 @@ async function schedule(flight: string, date: string | null, pass: string | null
   // a found schedule is kept 60 days; "not found" only 6 hours (one bad answer must not hide a flight for two months)
   // look again when the flight is today or tomorrow and that date isn't known yet (at most every 3 hours)
   const needDate = Boolean(date && soon(date) && !cached?.payload?.byDate?.[date!] && (!cached || Date.now() - Date.parse(cached.fetched_at) > 3 * HOUR));
+  // "Check my flights" in the app (Oliver, 26 Dec 2026): that day's timetable is asked again, at most every 12 hours for everyone
+  const known = date ? cached?.payload?.byDate?.[date] : null;
+  const recheck = again && !!date && !!known && !(known.at && Date.now() - Date.parse(known.at) < 12 * HOUR);
   const fresh = !needDate && cached && Date.now() - Date.parse(cached.fetched_at) < (cached.payload ? 60 * 24 : 6) * HOUR;
-  if (fresh && (!date || cached?.payload?.byDate?.[date])) {
+  if (fresh && !recheck && (!date || cached?.payload?.byDate?.[date])) {
     return cached.payload ? forDate(cached.payload, date) : json({ status: "estimate", reason: "not_found" });
   }
   // the exact date's timetable from AeroDataBox (any date up to a year ahead), kept under that date
-  if (date && /^\d{4}-\d{2}-\d{2}$/.test(date) && !cached?.payload?.byDate?.[date]) {
+  if (date && /^\d{4}-\d{2}-\d{2}$/.test(date) && (recheck || !cached?.payload?.byDate?.[date])) {
     const { hit } = await adbFlight(flight, date, sbUrl, sbKey, pass);
     if (hit) {
       const prev = cached?.payload ?? {};
-      const byDate = { ...(prev.byDate ?? {}), [date]: { departTime: hit.departTime, arriveTime: hit.arriveTime, fromCode: hit.fromCode, toCode: hit.toCode, ...(hit.legs ? { legs: hit.legs } : {}) } };
+      const byDate = { ...(prev.byDate ?? {}), [date]: { at: new Date().toISOString(), departTime: hit.departTime, arriveTime: hit.arriveTime, fromCode: hit.fromCode, toCode: hit.toCode, ...(hit.legs ? { legs: hit.legs } : {}) } };
       const payload = { ...prev, fromCode: hit.fromCode, toCode: hit.toCode, airline: hit.airline ?? prev.airline ?? null, aircraft: prev.aircraft ?? hit.aircraft ?? null, departTime: hit.departTime, arriveTime: hit.arriveTime, byDate };
       await rest(sbUrl, sbKey, "flight_status_cache", {
         method: "POST", headers: { Prefer: "resolution=merge-duplicates" },
@@ -398,11 +401,11 @@ const lastAsked = new Map<string, number>();
 const give = (left: number) => Math.max(5 * MIN, left * 0.03);
 
 /** look for the plane when it is due another look: seldom far out, often near landing. Null: not heard, nothing changes */
-async function lookUp(flight: string, date: string, from: string | null, to: string | null, departUtc: number, arriveUtc: number, had: Air | null): Promise<Air | null> {
+async function lookUp(flight: string, date: string, from: string | null, to: string | null, departUtc: number, arriveUtc: number, had: Air | null, again = false): Promise<Air | null> {
   const now = Date.now();
   if (now < departUtc - 5 * MIN || had?.down || now > (isFinite(arriveUtc) ? arriveUtc : departUtc + 16 * HOUR) + 6 * HOUR) return had;
   const left = had?.gateAt ? had.gateAt - now : 0;
-  const key = `${flight}|${date}|${from}|${to}`, every = Math.min(20 * MIN, Math.max(4 * MIN, left / 8));
+  const key = `${flight}|${date}|${from}|${to}`, every = again ? MIN : Math.min(20 * MIN, Math.max(4 * MIN, left / 8));
   if (now - Math.max(had?.asked ?? 0, lastAsked.get(key) ?? 0) < every) return had;
   if (lastAsked.size > 2000) lastAsked.clear();
   lastAsked.set(key, now);
@@ -448,7 +451,7 @@ Deno.serve(async (req: Request) => {
     const u = new URL(req.url);
     const flight = (u.searchParams.get("flight") ?? "").toUpperCase().replace(/\s+/g, "");
     const pass = req.headers.get("x-stayodds-pass");
-    if (u.searchParams.get("mode") === "schedule") return await schedule(flight, u.searchParams.get("date"), pass);
+    if (u.searchParams.get("mode") === "schedule") return await schedule(flight, u.searchParams.get("date"), pass, u.searchParams.get("fresh") === "1");
     if (u.searchParams.get("mode") === "route") {
       return await route((u.searchParams.get("from") ?? "").toUpperCase(), (u.searchParams.get("to") ?? "").toUpperCase(), u.searchParams.get("date"), pass);
     }
@@ -481,6 +484,11 @@ Deno.serve(async (req: Request) => {
     const cacheRes = await rest(sbUrl, sbKey,
       `flight_status_cache?flight_iata=eq.${flight}&flight_date=eq.${date}&select=payload,lookups,fetched_at`);
     let cached = cacheRes.ok ? (await cacheRes.json())[0] : undefined;
+    // somebody pressed "Check again": one paid look outside the usual times, at most twice for a flight and never within
+    // 30 minutes of the last one
+    const again = u.searchParams.get("fresh") === "1";
+    const checks = Number(cached?.payload?.checks ?? 0);
+    const extra = again && checks < 2 && toGo > -20 * HOUR && !(cached && now - Date.parse(cached.fetched_at) < 30 * MIN);
     // free first: the plane itself
     const code = (v: unknown) => (/^[A-Z]{3}$/.test(String(v ?? "").toUpperCase()) ? String(v).toUpperCase() : null);
     let from = code(cached?.payload?.depart?.iata) ?? code(u.searchParams.get("from")), to = code(cached?.payload?.arrive?.iata) ?? code(u.searchParams.get("to"));
@@ -492,7 +500,7 @@ Deno.serve(async (req: Request) => {
       const r = await routeOf(flight).catch(() => null);
       if (r) { from = from ?? r.from.code; to = to ?? r.to.code; }
     }
-    const air = toGo <= 5 * MIN ? await lookUp(flight, date, from, to, departUtc, arriveUtc, before) : null;
+    const air = toGo <= 5 * MIN ? await lookUp(flight, date, from, to, departUtc, arriveUtc, before, again) : null;
     if (air && air !== before) {
       const payload = { ...(cached?.payload ?? {}), air };
       // fetched_at stays the last PAID look: the windows below go by it
@@ -511,9 +519,9 @@ Deno.serve(async (req: Request) => {
       // it left late and the airline's data hasn't said so: one paid look for the real departure time (an on-time flight
       // never needs it, and it is never guessed from the plane)
       const late = air.off != null && air.off > departUtc + 35 * MIN && toGo > -3 * HOUR && !real?.depart?.actual && !(Number(real?.depart?.delay) >= 5);
-      if (!inE && !late) return json({ status: "live", ...answer, fetchedAt: asOf });
+      if (!inE && !late && !extra) return json({ status: "live", ...answer, fetchedAt: asOf });
     }
-    if (!inE && !inM && !air?.up && toGo <= -90 * MIN) return air ? json({ status: "live", ...answer, fetchedAt: asOf }) : json({ status: "estimate", reason: "departed" });
+    if (!inE && !inM && !air?.up && !extra && toGo <= -90 * MIN) return air ? json({ status: "live", ...answer, fetchedAt: asOf }) : json({ status: "estimate", reason: "departed" });
     if (!apiKey) return json({ status: "estimate", reason: "not_configured" });
     // H: from the timetable departure until 15 min after it, still at the gate or taxiing. It used to answer
     // nothing here, so a delay announced after the last pre-departure look never showed (Oliver 18 Dec, BA612).
@@ -532,7 +540,7 @@ Deno.serve(async (req: Request) => {
     const gRetry = (window === "G" && !gateKnown && cached && now - Date.parse(cached.fetched_at) >= 15 * MIN)
       // at or past the timetable departure with no take-off yet (a delay): look again every 15 min until it leaves
       || ((window === "H" || window === "D") && cached && !cached.payload?.depart?.runway && cached.payload?.flightStatus !== "active" && !air?.up && now - Date.parse(cached.fetched_at) >= 15 * MIN);
-    if (cached && !gRetry && (Date.parse(cached.fetched_at) >= windowStart || (window === "G" && gateKnown))) {
+    if (cached && !gRetry && !extra && (Date.parse(cached.fetched_at) >= windowStart || (window === "G" && gateKnown))) {
       return answer
         ? json({ status: "live", ...answer, fetchedAt: asOf })
         : json({ status: "estimate", reason: "not_found" });
@@ -595,7 +603,7 @@ Deno.serve(async (req: Request) => {
     await rest(sbUrl, sbKey, "flight_status_cache", {
       method: "POST",
       headers: { Prefer: "resolution=merge-duplicates" },
-      body: JSON.stringify({ flight_iata: flight, flight_date: date, payload: air ? { ...(payload ?? {}), air } : payload, lookups: (cached?.lookups ?? 0) + 1, fetched_at: fetchedAt }),
+      body: JSON.stringify({ flight_iata: flight, flight_date: date, payload: air || checks || extra ? { ...(payload ?? {}), ...(air ? { air } : {}), ...(checks || extra ? { checks: checks + (extra ? 1 : 0) } : {}) } : payload, lookups: (cached?.lookups ?? 0) + 1, fetched_at: fetchedAt }),
     });
 
     return told
