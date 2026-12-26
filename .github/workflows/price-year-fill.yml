@@ -10,12 +10,16 @@ on:
         description: Only hotels with no live prices saved yet (just linked)
         type: boolean
         default: false
+      gaps:
+        description: Only the empty weeks of hotels that already have a chart
+        type: boolean
+        default: false
 
 permissions:
   contents: read
 
 concurrency:
-  group: price-year-fill
+  group: price-year-fill-${{ inputs.gaps && 'gaps' || 'all' }}
 
 jobs:
   prices:
@@ -32,7 +36,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: python3 -u scripts/price_year_fill.py --part ${{ matrix.part }} --out fill-${{ matrix.part }}.json --max "${{ inputs.max }}" ${{ inputs.new && '--new' || '' }}
+      - run: python3 -u scripts/price_year_fill.py --part ${{ matrix.part }} --out fill-${{ matrix.part }}.json --max "${{ inputs.max }}" ${{ inputs.new && '--new' || '' }} ${{ inputs.gaps && '--gaps' || '' }}
         env:
           NUITEE_API_KEY: ${{ secrets.NUITEE_API_KEY }}
       - uses: actions/upload-artifact@v4

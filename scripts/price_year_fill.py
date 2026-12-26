@@ -25,6 +25,7 @@ def main() -> None:
     ap.add_argument("--out", required=True)
     ap.add_argument("--max", type=int, default=0, help="only this many batches (a trial)")
     ap.add_argument("--new", action="store_true", help="only hotels with no live prices saved yet (just linked)")
+    ap.add_argument("--gaps", action="store_true", help="only the empty weeks of hotels that have a chart, plus about six known weeks each to set the level")
     a = ap.parse_args()
     key = os.environ["NUITEE_API_KEY"]
     have = json.loads((ROOT / "data/price-year.json").read_text(encoding="utf-8"))["h"]
@@ -42,7 +43,19 @@ def main() -> None:
     every = max(1, len(control) // CONTROL)
     ids = missing if a.new else {**{k: control[k] for k in sorted(control)[::every][:CONTROL]}, **missing}
     nids = list(ids)
+    if a.gaps:
+        ids = {k: v for k, v in control.items() if any("--" in [have[s][i : i + 2] for i in range(0, 104, 2)] for s in v)}
+        nids = list(ids)
     batches = [nids[i : i + 35] for i in range(0, len(nids), 35)][: a.max or None]
+    first = date.fromisoformat(json.loads((ROOT / "data/price-year.json").read_text(encoding="utf-8"))["from"])
+
+    def wanted(w: date) -> list[list[str]]:
+        if not a.gaps:
+            return batches
+        n = (w - first).days // 7
+        l = [k for j, k in enumerate(nids) if (j + n) % 8 == 0 or any(have[s][n * 2 : n * 2 + 2] in ("--", "") for s in ids[k])]
+        return [l[i : i + 35] for i in range(0, len(l), 35)][: a.max or None]
+
     today = date.today()
     start = today - timedelta(days=today.weekday())
     weeks = [start + timedelta(days=7 * n) for n in range(1, 52) if n % 4 == a.part]
@@ -53,7 +66,7 @@ def main() -> None:
         co = (w + timedelta(days=4)).isoformat()
         got = 0
         with concurrent.futures.ThreadPoolExecutor(max_workers=2) as ex:
-            for r in ex.map(lambda b: fetch_liteapi_batch(b, ci, co, key), batches):
+            for r in ex.map(lambda b: fetch_liteapi_batch(b, ci, co, key), wanted(w)):
                 for nid, price in r.items():
                     for slug in ids.get(nid, []):
                         out.setdefault(slug, {})[w.isoformat()] = [price, today.isoformat()]

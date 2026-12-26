@@ -108,6 +108,17 @@ def merge(base: dict | None, checks: dict[str, list], start: date) -> list[float
     return out
 
 
+def fill_partner(w: list[float | None], partner: dict[str, float], start: date) -> list[float | None]:
+    """WhataHotel!'s price in the weeks nothing else had one (Oliver, 26 Dec 2026: the Amans, Four Seasons Koh Samui). Where
+    a hotel has both, the partner's is brought to the same level first; a hotel with too little of its own uses the partner's year."""
+    p = [partner.get((start + timedelta(days=7 * n)).isoformat()) for n in range(WEEKS)]
+    both = [a / b for a, b in zip(p, w) if a and b]
+    gap = min(2.0, max(0.5, st.median(both))) if len(both) >= 3 else None
+    if sum(1 for v in w if v) >= MIN_WEEKS:
+        return [v or (a / gap if a and gap else None) for a, v in zip(p, w)]
+    return [a or (v * gap if v and gap else None) for a, v in zip(p, w)] if sum(1 for a in p if a) >= 4 else w
+
+
 def believable(w: list[float | None], known: float | None) -> list[float | None] | None:
     """Odd prices out (25 Dec 2026: the index had a £8,362 night in Indianapolis). None when the hotel can't be trusted:
     more than a few odd weeks, or a year nowhere near the price we already know for it."""
@@ -132,14 +143,14 @@ def publish(today: date | None = None) -> dict:
         except FileNotFoundError:
             return {}
 
-    base, checks = load("price-year-base.json"), load("price-checks.json")
+    base, checks, partner = load("price-year-base.json"), load("price-checks.json"), load("price-partner-weeks.json")
     try:
         known = json.loads((DATA / "price-snapshots.json").read_text(encoding="utf-8"))["prices"]
     except FileNotFoundError:
         known = {}
     h = {}
-    for slug in sorted(set(base) | set(checks)):
-        w = believable(merge(base.get(slug), checks.get(slug) or {}, start), (known.get(slug) or {}).get("nightlyGbp"))
+    for slug in sorted(set(base) | set(checks) | set(partner)):
+        w = believable(fill_partner(merge(base.get(slug), checks.get(slug) or {}, start), partner.get(slug) or {}, start), (known.get(slug) or {}).get("nightlyGbp"))
         if not w:
             continue
         s = "".join(enc(v) for v in w)
