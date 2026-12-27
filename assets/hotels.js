@@ -78,7 +78,7 @@ import {
 } from "./stayodds-engine.js?v=14";
 import { didYouMeanHtml } from "./stayodds-suggest.js?v=1";
 import { word } from "./stayodds-compare-map.js?v=1";
-import { TRAVEL_STYLES, matchesTravelStyle } from "./stayodds-categories.js?v=3";
+import { TRAVEL_STYLES, matchesTravelStyle } from "./stayodds-categories.js?v=4";
 import { awardLinkAttrs, awardListHref, awardShortLabel, awardTag } from "./stayodds-awards.js?v=1";
 import { svgIcon, ytOverlay, ytWatchBtn, ytStaticOverlay } from "./stayodds-icons.js?v=2";
 import {

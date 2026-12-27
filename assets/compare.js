@@ -82,7 +82,8 @@ import {
   isScoreUnverified,
   isVisitedProperty,
 } from "./stayodds-engine.js?v=14";
-import { TRAVEL_STYLES, matchesTravelStyle } from "./stayodds-categories.js?v=3";
+import { TRAVEL_STYLES, matchesTravelStyle } from "./stayodds-categories.js?v=4";
+import { isKind } from "./stayodds-kinds.js?v=1";
 import { awardLinkAttrs, awardListHref, awardShortLabel, awardTag } from "./stayodds-awards.js?v=1";
 import { compareFactPills, compareFacts, compareVerdict, extractTopKeyFacts, loadShareFacts } from "./stayodds-share-card.js?v=14";
 import { didYouMeanHtml } from "./stayodds-suggest.js?v=1";
@@ -275,7 +276,7 @@ const VERIFIED_FEATURES = [
   {
     id: "beach",
     label: "House Reef / Beach",
-    match: (h) => Boolean((h.keyFacts && h.keyFacts.beachOrReef) || h.region === "Maldives"),
+    match: (h) => isKind(h, "b") || isKind(h, "s"),
   },
 ];
 
@@ -1172,7 +1173,7 @@ function syncQuickPresetsUI() {
     if (p === "50best_50" || p === "50best_100" || p === "michelin" || p === "michelin_3" || p === "adults") {
       isActive = state.feature === p;
     } else if (p === "style_island") {
-      isActive = state.style === "island";
+      isActive = state.style === "beach";
     } else if (p === "budget_under500") {
       isActive = state.priceTier === "under500";
     }

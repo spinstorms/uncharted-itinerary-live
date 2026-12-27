@@ -1,3 +1,5 @@
+import { isKind } from "./stayodds-kinds.js?v=1";
+
 /**
  * StayOdds — Travel Style subcategories (shared by /compare/ and /hotels/).
  *
@@ -8,11 +10,6 @@
  *   and mountain/alpine/inland-city properties are strictly excluded from Beach Resorts.
  */
 
-const NO_BEACH_RE =
-  /\b(no\s+(?:swimmable\s+)?(?:resort\s+)?beach|not\s+on\s+the\s+beach|not\s+(?:a\s+)?beachfront|inland\s+mountain|inland\s+unesco|beach\s+road|alpine\s*\/\s*ski)\b/i;
-const BEACH_RE =
-  /\b(beachfront|white-sand|sandy\s+bay|private\s+island|atoll|oceanfront|seafront|coastal\s+resort|private\s+cove|private\s+peninsula|swimmable\s+beach|beach\s+club|beach\s+villas?|beach\s+resort)\b/i;
-
 const NO_REEF_RE =
   /\b(no\s+(?:house\s+)?reef|not\s+a\s+house[- ]reef|lacks\s+a\s+house\s+reef|no\s+snorkell?ing|minimal\s+(?:natural\s+)?coral|poor\s+reef|dead\s+reef)\b/i;
 const REEF_RE =
@@ -22,11 +19,6 @@ const REEF_RE =
 const OVERWATER_VILLA_RE =
   /\b(over-?water\s+(?:[a-z0-9&-]+\s+){0,3}(?:villas?|bungalows?|suites?|reserves?|residences?|retreats?)|water\s+(?:villas?|bungalows?|reserves?))\b/i;
 const NO_OVERWATER_RE = /\b(no\s+over-?water|beach[- ]only|all[- ]beach)\b/i;
-
-const CITY_RE =
-  /\b(tokyo|paris|london|new\s+york|manhattan|bangkok|singapore|hong\s+kong|seoul|madrid|rome|milan|florence|venice|dubai|doha|abu\s+dhabi|kuala\s+lumpur|sydney|melbourne|chicago|los\s+angeles|beverly\s+hills|west\s+hollywood|san\s+francisco|boston|washington|toronto|vancouver|mexico\s+city|buenos\s+aires|santiago|lima|s[aã]o\s+paulo|lisbon|barcelona|amsterdam|vienna|zurich|geneva|munich|berlin|istanbul|athens|cairo|johannesburg|mumbai|new\s+delhi|shanghai|beijing|taipei|osaka|kyoto)\b/i;
-const NON_CITY_LOCATION_RE =
-  /\b(desert\s+conservation|vancouver\s+island|private\s+island|nurai\s+island|wilderness\s+lodge|athens\s+riviera)\b/i;
 
 // Inland cities, lakes, mountains, valleys & deserts that must NEVER match Beach Resorts
 const STRICT_NON_BEACH_LOC_RE =
@@ -70,23 +62,15 @@ export const TRAVEL_STYLES = [
     id: "beach",
     label: "Beach Resorts",
     iconKey: "waves",
-    match: (h) => {
-      const kfReef = (h.keyFacts && h.keyFacts.beachOrReef) || "";
-      const locName = [h.name, h.location, h.country].filter(Boolean).join(" ");
-      // Hard guard: never classify snowy/mountain/ski or strictly inland urban/lake/safari hotels as Beach Resorts
-      if (MOUNTAIN_SKI_RE.test(`${locName} ${kfReef}`)) return false;
-      if (STRICT_NON_BEACH_LOC_RE.test(locName)) return false;
-      const checkNeg = [h.name, kfReef, h.watchOut].filter(Boolean).join(" ");
-      if (NO_BEACH_RE.test(checkNeg)) return false;
-      if (h.country === "Maldives" || h.region === "Maldives" || h.region === "Bora Bora") return true;
-      return BEACH_RE.test(posText(h));
-    },
+    // not by loose words: a cold-water lodge with "Beach" in its name is not a beach resort (Oliver, 27 Dec 2026)
+    match: (h) => isKind(h, "b"),
   },
   {
     id: "snorkel",
     label: "Snorkelling & Reef",
     iconKey: "compass",
     match: (h) => {
+      if (!isKind(h, "b") && !isKind(h, "s")) return false;
       const kfReef = (h.keyFacts && h.keyFacts.beachOrReef) || "";
       const locName = [h.name, h.location, h.country].filter(Boolean).join(" ");
       if (MOUNTAIN_SKI_RE.test(`${locName} ${kfReef}`)) return false;
@@ -114,18 +98,14 @@ export const TRAVEL_STYLES = [
     id: "city",
     label: "City Breaks",
     iconKey: "building",
-    match: (h) => {
-      if (["Maldives", "Bora Bora", "Caribbean"].includes(h.region)) return false;
-      const locName = [h.location, h.name].filter(Boolean).join(" ");
-      if (NON_CITY_LOCATION_RE.test(`${locName} ${h.standout || ""}`)) return false;
-      return CITY_RE.test(locName);
-    },
+    match: (h) => isKind(h, "c"),
   },
   {
     id: "culture",
     label: "Culture & Heritage",
     iconKey: "landmark",
     match: (h) => {
+      if (isKind(h, "b")) return false;
       const cleaned = posText(h).replace(CULTURE_FALSE_POS_RE, "");
       return CULTURE_RE.test(cleaned);
     },
@@ -134,13 +114,13 @@ export const TRAVEL_STYLES = [
     id: "safari",
     label: "Safari & Nature",
     iconKey: "trees",
-    match: (h) => SAFARI_NATURE_RE.test(placeText(h)),
+    match: (h) => isKind(h, "w") || (!isKind(h, "b") && !isKind(h, "c") && SAFARI_NATURE_RE.test(placeText(h))),
   },
   {
     id: "mountain",
     label: "Mountain & Ski",
     iconKey: "mountain",
-    match: (h) => MOUNTAIN_SKI_RE.test(placeText(h)),
+    match: (h) => isKind(h, "m"),
   },
   {
     id: "wellness",
