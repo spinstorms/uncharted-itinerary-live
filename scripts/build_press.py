@@ -83,7 +83,7 @@ FEATURES = [
 LIVE_146 = True
 
 NEW_DEC = [  # late December 2026 (1.7.x), newest first
-    ("Simple pages, or the full ones", "Home, Trips, Explore, Compare and Insights now open on one question and a few big photos. One tap shows the full page with all the maps, prices and scores, and each page remembers which one you chose."),
+    ("Quick view, or the full pages", "Home, Trips, Explore, Compare and Insights now open on one question and a few big photos. One tap shows the full page with all the maps, prices and scores, and each page remembers which one you chose."),
     ("A year of prices", "A chart on about 2,900 hotel pages shows what a usual night costs in every week of the year, with the cheapest and most expensive weeks, and the festivals and holidays behind the busy ones."),
     ("Where is warm, dry and good value", "Pick a month, or any of 126 places, and see the usual afternoon heat, the rain and how far prices sit above or below normal. In Bali, May has dry weather at the lowest price; July costs 19% more than usual."),
     ("Compare two or three hotels", "Scores, price and weather month by month, and one map with the distance to the airport, the town and the beach. One line says which hotel wins and why. If friends need to decide, send them a voting link that opens in any browser."),
@@ -213,7 +213,8 @@ SHOTS_141 = [  # iPhone Duo captures, 14 Dec 2026, in Apple's official iPhone Du
 ]
 
 CHANGES = [  # one list, newest first, with the version each arrived in
-    ("1.7.9", "Photos without internet, and simple pages", "1,000 hotel photos built into the app, a simple view of Home, Trips, Explore, Compare and Insights, a simpler Settings page and a six-step tour"),
+    ("1.7.11", "Where the plane is, on the Lock Screen", "in the air the flight card adds where the plane is, its height, its speed and how far is left, on the Lock Screen, Dynamic Island, widgets and watch"),
+    ("1.7.9", "Photos without internet, and Quick view", "1,000 hotel photos built into the app, a Quick view of Home, Trips, Explore, Compare and Insights, a simpler Settings page and a six-step tour"),
     ("Update", "Weather and prices through the year", "the usual heat, rain and price for every month, on hotel pages, in Compare, in Insights and in the answers from Ask StayOdds"),
     ("Update", "Passport book and hotel stamps", "a page for each country, a stamp for every hotel, and past trips found from the places in your photos"),
     ("Update", "Live tracking and voting links", "friends follow your flight or vote on a hotel in any browser, without the app"),
@@ -243,7 +244,7 @@ NEW_SHOTS = [  # iPhone Duo captures, 11 Dec 2026, in Apple's official iPhone Du
 ]
 
 SHOTS_179 = [  # 27 Dec 2026, made by stayscore-app promo-artwork/make_store_shots_179.py
-    ("iphone-179-01.webp", "The simple Home: Hotels, Flights and Trips"),
+    ("iphone-179-01.webp", "Home in Quick view: Hotels, Flights and Trips"),
     ("iphone-179-02.webp", "A flight to Singapore live on the map"),
     ("iphone-179-03.webp", "A year of prices at Four Seasons Resort Koh Samui"),
     ("iphone-179-04.webp", "Bali's weather and prices month by month"),
