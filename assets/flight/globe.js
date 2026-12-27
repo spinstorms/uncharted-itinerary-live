@@ -90,7 +90,7 @@
             { id: 'names', type: 'raster', source: 'names', paint: { 'raster-opacity': .85 } },
             { id: 'edge', type: 'line', source: 'rest', layout: { 'line-cap': 'round', 'line-join': 'round' }, paint: { 'line-color': '#04102A', 'line-width': 8, 'line-opacity': .4, 'line-blur': 3 } },
             { id: 'rest', type: 'line', source: 'rest', layout: { 'line-cap': 'round', 'line-join': 'round' }, paint: { 'line-color': '#FFFFFF', 'line-width': 3 } },
-            { id: 'done', type: 'line', source: 'done', layout: { 'line-cap': 'round', 'line-join': 'round' }, paint: { 'line-color': '#FF7A3D', 'line-width': 5 } }
+            { id: 'done', type: 'line', source: 'done', layout: { 'line-cap': 'round', 'line-join': 'round' }, paint: { 'line-color': ['coalesce', ['get', 'c'], '#34C76F'], 'line-width': 5 } }
           ]
         }
       });
@@ -108,6 +108,8 @@
       var el = document.createElement('div'); el.className = 'gplane'; el.setAttribute('aria-label', T('The plane\'s place is worked out from its times.'));
       el.innerHTML = '<span></span><svg viewBox="0 0 24 24"><path d="M22 12c0-.8-.7-1.5-1.5-1.5H14L8.5 2h-2l2.8 8.5H4.6L2.8 8H1.4l1 4-1 4h1.4l1.8-2.5h4.7L6.5 22h2l5.5-8.5h6.5c.8 0 1.5-.7 1.5-1.5z"/></svg>';
       var plane = new ml.Marker({ element: el, rotationAlignment: 'map', pitchAlignment: 'map', opacityWhenCovered: '0' }).setLngLat(xy[0]).addTo(map);
+      var over = document.createElement('div'); over.className = 'gover';
+      var overAt = new ml.Marker({ element: over, anchor: 'top', offset: [0, 18], opacityWhenCovered: '0' }).setLngLat(xy[0]).addTo(map);
       var btn = document.createElement('button'); btn.type = 'button'; btn.className = 'gbtn'; btn.hidden = true; box.appendChild(btn);
       var near = false, shade = Date.now(), last = -1, ready = false;
       var view = function (ms) { var v = near ? { center: (function (s) { return s.pos ? [s.pos.lng, s.pos.lat] : at(s.part); })(o.state()), zoom: Math.max(4.6, first.zoom + 1) } : (first = whole()); map.easeTo({ center: v.center, zoom: v.zoom, duration: still ? 0 : ms, essential: false }); };
@@ -115,15 +117,18 @@
       // moved by hand: stop following, so the map does not jump back
       map.on('dragstart', function (e) { if (e.originalEvent && near) { near = false; tick(); } });
       // the line runs through where the plane really is: it is often 100 km or more to one side of the usual route
-      var feature = function (c) { return { type: 'Feature', properties: {}, geometry: { type: 'LineString', coordinates: c } }; }, bent = false;
+      var paler = function (h) { return '#' + [1, 3, 5].map(function (i) { return Math.round((parseInt(h.slice(i, i + 2), 16) + 255) / 2).toString(16).padStart(2, '0'); }).join(''); };
+      var feature = function (c, k) { return { type: 'Feature', properties: k ? { c: k } : {}, geometry: { type: 'LineString', coordinates: c } }; }, bent = false;
       var draw = function (s, p) {
         if (s.pos) {
           var t = F.flightLine(xy.map(function (q) { return { lng: q[0], lat: q[1] }; }), s.pos, s.pos.trail), c = t.path.map(function (q) { return [q.lng, q.lat]; });
-          map.getSource('rest').setData(feature(c)); map.getSource('done').setData(feature(c.slice(0, t.cut + 1))); bent = true;
+          // on time, late or very late in the colour; paler where no receiver heard the plane, so only the way it really went is drawn as fact
+          map.getSource('rest').setData(feature(c)); map.getSource('done').setData({ type: 'FeatureCollection', features: F.flownParts(t.cut, t.gaps).map(function (x) { return feature(c.slice(x.from, x.to + 1), x.heard ? s.color : paler(s.color)); }) }); bent = true;
           return;
         }
         if (bent) { map.getSource('rest').setData(line(0, 1)); bent = false; }
-        map.getSource('done').setData(line(0, Math.max(.0001, p)));
+        // (nobody heard it: its place, and so the whole line, is worked out from the times)
+        map.getSource('done').setData(feature(line(0, Math.max(.0001, p)).geometry.coordinates, p < 1 ? paler(s.color) : s.color));
       };
       var tick = function () {
         if (document.hidden) return;
@@ -134,6 +139,8 @@
           else plane.setLngLat(at(p)).setRotation(turn(p) - 90);
           if (ready) { draw(s, p); if (near && s.up && !map.isMoving()) map.easeTo({ center: s.pos ? [s.pos.lng, s.pos.lat] : at(p), duration: still ? 0 : 900, easing: function (t) { return t; } }); }
         }
+        if (s.pos) overAt.setLngLat([s.pos.lng, s.pos.lat]);
+        if (over.textContent !== (s.over || '')) over.textContent = s.over || '';
         // at the gate the airport's code moves off the plane
         ports[0].classList.toggle('here', p < .01); ports[1].classList.toggle('here', p > .985);
         el.classList.toggle('on', s.up && !still);

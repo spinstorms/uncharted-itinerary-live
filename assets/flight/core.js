@@ -167,22 +167,43 @@ function throughPlane(path      , plane    )                              {
 /**
  * The line for a flight whose plane was heard: what it has really flown (`trail`, from adsb.lol), then the usual route on
  * from where it is. Parts nobody heard, and the start when it was first heard later on, follow the usual route.
+ * `gaps` are those parts, as [first, last] places in the line, so they can be drawn fainter: nobody knows the way it
+ * went there (Oliver, 27 Dec 2026: "is that the real route line? Make sure it is").
  */
-function flightLine(path      , plane    , trail                            )                              {
+const UNHEARD_KM = 400;
+function flightLine(path      , plane    , trail                            )                                                        {
   const on = throughPlane(path, plane);
   const pts = (trail ?? []).map(([lat, lng]) => ({ lat, lng }));
-  if (pts.length < 2 || distKm(pts[pts.length - 1], plane) > 900) return on;
+  if (pts.length < 2 || distKm(pts[pts.length - 1], plane) > 3500) return { ...on, gaps: [[0, on.cut]] };
+  const gaps                     = [];
   const flown       = distKm(path[0], pts[0]) < 60 ? [path[0]] : (() => { const s = throughPlane(path, pts[0]); return s.path.slice(0, s.cut); })();
+  if (flown.length > 1) gaps.push([0, flown.length]);
   for (const p of [...pts, plane]) {
-    const from = flown[flown.length - 1], n = Math.ceil(distKm(from, p) / 300);
-    for (let k = 1; k < n; k++) flown.push(alongGC(from, p, k / n));
+    const from = flown[flown.length - 1], far = distKm(from, p), at = flown.length - 1, n = Math.ceil(far / 300);
+    // a long stretch with no receiver goes the way flights usually do between the two places it was heard
+    if (far > 1200) flown.push(...smoothFlightPath(from, p).slice(1, -1));
+    else for (let k = 1; k < n; k++) flown.push(alongGC(from, p, k / n));
     flown.push(p);
+    if (far > UNHEARD_KM && !(at === 0 && flown.length === 2)) gaps.push([at, flown.length - 1]);
   }
   // keep the longitudes running on over the date line, as the rest of the line does
   let last = flown[0].lng;
   const run = (p    ) => { let lng = p.lng; while (lng - last > 180) lng -= 360; while (lng - last < -180) lng += 360; last = lng; return { lat: p.lat, lng }; };
   const cut = flown.length - 1;
-  return { cut, path: [...flown, ...on.path.slice(on.cut + 1)].map(run) };
+  return { cut, gaps, path: [...flown, ...on.path.slice(on.cut + 1)].map(run) };
+}
+
+/** the flown part cut into pieces: heard, and not heard */
+function flownParts(cut        , gaps                    )                                                 {
+  const out                                                 = [];
+  let at = 0;
+  for (const [a, b] of gaps) {
+    if (a > at) out.push({ from: at, to: a, heard: true });
+    out.push({ from: a, to: Math.min(b, cut), heard: false });
+    at = b;
+  }
+  if (at < cut) out.push({ from: at, to: cut, heard: true });
+  return out;
 }
 
 const smoothMemo = new Map              ();
@@ -280,7 +301,7 @@ function hoursText(ms        )         {
  * Where a route sits on a flat world map: the part of the map to show, in degrees, and the route in pixels. A route
  * over the date line runs on past the edge (the map is drawn again beside itself).
  */
-function routeWindow(route                                , width        , height        , pad = 26) {
+function routeWindow(route                                , width        , height        , pad = 26, closest = 50) {
   const xs           = [];
   for (const [i, q] of route.entries()) {
     let x = q.lng;
@@ -292,12 +313,12 @@ function routeWindow(route                                , width        , heigh
   const x1 = Math.max(...xs);
   const y0 = Math.min(...route.map((q) => q.lat));
   const y1 = Math.max(...route.map((q) => q.lat));
-  // points per degree: the whole route fits, never closer than a 50 degree wide view, never wider than the world
-  const k = Math.max(width / 360, Math.min(width / 50, (width - pad * 2) / Math.max(1, x1 - x0), (height - pad * 2) / Math.max(1, y1 - y0)));
+  // points per degree: the whole route fits, never closer than a `closest` degree wide view, never wider than the world
+  const k = Math.max(width / 360, Math.min(width / closest, (width - pad * 2) / Math.max(1, x1 - x0), (height - pad * 2) / Math.max(1, y1 - y0)));
   const left = (x0 + x1) / 2 - width / k / 2;
   const top = (y0 + y1) / 2 + height / k / 2;
   return { k, left, top, points: route.map((q, i) => ({ x: (xs[i] - left) * k, y: (top - q.lat) * k })) };
 }
 
-window.SOFlight={flightRoute,alongRoute,distKm,routeWindow,smoothFlightPath,flightLine};
+window.SOFlight={flightRoute,alongRoute,distKm,routeWindow,smoothFlightPath,flightLine,flownParts};
 })();

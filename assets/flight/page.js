@@ -25,7 +25,7 @@
   var T = function (k) { return W[k] || k; };
   function words() {
     if (CODES.indexOf(LANG) < 0) return Promise.resolve();
-    return get('/assets/flight/words.json?v=9').then(function (d) {
+    return get('/assets/flight/words.json?v=10').then(function (d) {
       W = (d && d[LANG]) || {};
       document.documentElement.lang = LANG; if (LANG === 'ar' || LANG === 'fa') document.documentElement.dir = 'rtl';
       document.title = T(document.title);
@@ -126,16 +126,68 @@
   }
 
   /* where the plane really is, free, from adsb.lol through our own server (plane-position): every five minutes in the air */
-  var real = null, realAsked = 0;
+  var real = null, realAsked = 0, asking2 = false;
   function findPlane() {
     var o = now(), n = Date.now();
     if (document.hidden || o.cancelled || o.landed || n < o.dep - 5 * MIN || n > o.arr + 90 * MIN || n - realAsked < 5 * MIN) return;
-    realAsked = n;
+    realAsked = n; asking2 = true;
     get(URL_BASE.replace('flight-status', 'plane-position') + '?flight=' + fl + '&ax=' + a[0] + '&ay=' + a[1] + '&bx=' + b[0] + '&by=' + b[1]).then(function (p) {
-      if (p && p.status === 'live') real = p;
+      asking2 = false;
+      if (p && p.status === 'live') { real = p; overCode(); }
       draw();
     });
   }
+  /* country outlines, to say what the plane is over: fetched once, only when a plane is really heard */
+  var overAsked = false;
+  function overCode() {
+    if (overAsked) return; overAsked = true;
+    var s = document.createElement('script'); s.src = '/assets/flight/over.js?v=1'; s.onload = function () { draw(); }; document.head.appendChild(s);
+  }
+  var lands = null; try { lands = new Intl.DisplayNames([LANG], { type: 'region' }); } catch (e) {}
+  function land(c) { try { return lands ? lands.of(c) : c; } catch (e) { return c; } }
+  function flag(c) { return String.fromCodePoint(c.charCodeAt(0) + 127397, c.charCodeAt(1) + 127397); }
+  /* { flag, name } of the country or sea under a place, or null until the outlines are here */
+  function under(p) {
+    var O = window.SOOver; if (!O || !p) return null;
+    var o = O.planeOver(p.lat, p.lng);
+    return { flag: o.iso ? flag(o.iso) : '🌊', name: LANG.slice(0, 2) === 'en' ? O.placeName(p, T, land) : o.iso ? land(o.iso) : T(o.sea) };
+  }
+  /* everything the plane sends (Oliver, 27 Dec 2026: "data rich but beautiful"). What it does not send has no box */
+  var factsKey = '';
+  function facts(s) {
+    var O = window.SOOver, box = $('facts'), p = s.pos, u = p && under(p), r = real;
+    $('overnow').hidden = !u; if (u) put('overnow', u.flag + ' ' + T('Over {place} now').replace('{place}', u.name));
+    document.querySelector('main').classList.toggle('rich', !!(p && O));
+    box.hidden = !p || !O; if (box.hidden) return;
+    var key = r.at + '|' + (r.profile || []).length; if (key === factsKey) return; factsKey = key;
+    var N = function (v, st) { return new Intl.NumberFormat(LANG).format(Math.round(v / st) * st); }, F = /-US$/i.test(navigator.language || '');
+    var high = function (m) { return MILES ? N(m * 3.28084, 100) + ' ft' : N(m, 100) + ' m'; }, fast = function (k) { return MILES ? N(k / 1.609344, 1) + ' mph' : N(k, 1) + ' km/h'; };
+    var up = r.climbM || 0, moving = Math.abs(up) >= 90, list = [];
+    if (r.altM) list.push(['Height', high(r.altM), moving ? T(up > 0 ? 'Climbing {n} a minute' : 'Coming down {n} a minute').replace('{n}', MILES ? N(Math.abs(up) * 3.28084, 100) + ' ft' : N(Math.abs(up), 10) + ' m') + (r.aimM && Math.abs(r.aimM - r.altM) > 250 && (up > 0) === (r.aimM > r.altM) ? ', ' + T('to {h}').replace('{h}', high(r.aimM)) : '') : T('Flying level')]);
+    if (r.kmh) list.push(['Speed over the ground', fast(r.kmh), r.airKmh ? T('{s} through the air').replace('{s}', fast(r.airKmh)) : '']);
+    if (r.windKmh != null && r.windFrom != null && r.track != null) { var w = O.windOnNose(r.windFrom, r.windKmh, r.track); list.push(['Wind', fast(r.windKmh), Math.abs(w) < 15 ? T('From the side') : T(w > 0 ? 'Slowing it down by {s}' : 'Pushing it along by {s}').replace('{s}', fast(Math.abs(w)))]); }
+    if (r.outC != null) { var f = Math.round(r.outC * 9 / 5 + 32) + '°F', c = r.outC + '°C'; list.push(['Air outside', F ? f : c, F ? c : f]); }
+    if (r.mach) list.push(['Speed of sound', Math.round(r.mach * 100) + '%', 'Mach ' + r.mach.toFixed(2)]);
+    if (r.track != null) list.push(['Flying towards', T(O.compassWords(r.track)), r.track + '°']);
+    if (r.reg) list.push(['This plane', r.reg, [O.aircraftName(r.type), r.built ? T('built {y}').replace('{y}', r.built) : ''].filter(Boolean).join(', ')]);
+    if (r.callsign) list.push(['Call sign', r.callsign, r.squawk ? T('Radar code {n}').replace('{n}', r.squawk) : '']);
+    var el = function (cls, text, to) { var e = document.createElement('div'); e.className = cls; if (text) e.textContent = text; to.appendChild(e); return e; };
+    var row = function (a, b, to) { var k = el('k', '', to), s = document.createElement('span'), t = document.createElement('b'); s.textContent = a; t.textContent = b; k.appendChild(s); k.appendChild(t); };
+    box.textContent = '';
+    list.forEach(function (x, i) { var e = el('fact' + (i === list.length - 1 && list.length % 2 ? ' all' : ''), '', box); el('k', T(x[0]), e); el('v', x[1], e); if (x[2]) el('s', x[2], e); });
+    var h = r.profile || [];
+    if (h.length >= 8) {
+      var top = Math.max.apply(null, h.map(function (x) { return x[1]; })), e = el('fact all', '', box), m = h[h.length - 1][0] - h[0][0];
+      row(T('Height so far'), T('Highest {h}').replace('{h}', high(top)), e);
+      var c2 = el('climb', '', e); h.forEach(function (x) { var b = document.createElement('i'); b.style.height = Math.max(4, x[1] / top * 100) + '%'; c2.appendChild(b); });
+      row(T('{t} ago').replace('{t}', (m >= 60 ? Math.floor(m / 60) + 'h ' : '') + m % 60 + 'm'), T('Now'), e);
+    }
+    var on = O.countriesUnder(r.trail || []);
+    if (on.length > 1) { var g = el('fact all', '', box); el('k', T('Flown over so far'), g); var l = el('lands', '', g); on.forEach(function (c) { el('', flag(c) + ' ' + land(c), l); }); }
+  }
+  /* one meaning for flight colours, as in the app: green on time, amber 15 minutes late, red from 45 */
+  function tone(s) { var l = s.off ? s.o.arrLate : s.o.late; return s.o.cancelled || l >= 45 ? '#FF5147' : l >= 15 ? '#FFA31A' : '#34C76F'; }
+
   /* the last position moved on by its own speed; null once it is over 12 minutes old (no receivers out at sea) */
   function plane() {
     var age = real ? Date.now() - real.at : 1e9, C = window.SOFlight;
@@ -190,12 +242,13 @@
     var d = function (k) { return new Intl.NumberFormat(LANG, { maximumFractionDigits: 0 }).format(MILES ? k / 1.609344 : k) + (MILES ? ' mi' : ' km'); }, say = function (k, n) { return T(k).replace('{n}', d(n)); };
     put('far0', s.up || s.down ? say('{n} flown', km * s.part) : say('{n} to fly', km));
     put('far1', s.up ? say('{n} to go', km * (1 - s.part)) : '');
-    $('bar').firstElementChild.style.width = s.part * 100 + '%';
+    $('bar').firstElementChild.style.width = s.part * 100 + '%'; $('bar').firstElementChild.style.background = tone(s);
     $('far').hidden = s.o.cancelled || s.o.diverted; $('how').hidden = s.o.cancelled;
-    var H = 'The plane\'s place is worked out from its times.';
+    // in the air, asked, and nobody near enough to hear it (QF2 over central Asia): say so, as nothing else can be shown
+    var H = s.up && realAsked && !asking2 ? 'No receiver can hear the plane just now, so the map shows where its times put it.' : 'The plane\'s place is worked out from its times.';
     if (s.pos) {
-      var N = function (v, step) { return new Intl.NumberFormat(LANG).format(Math.round(v / step) * step); };
-      put('how', T('The plane\'s real position, from adsb.lol.') + (real.altM ? ' ' + T('{h} up at {s}').replace('{h}', MILES ? N(real.altM * 3.28084, 100) + ' ft' : N(real.altM, 100) + ' m').replace('{s}', MILES ? N(real.kmh / 1.609344, 10) + ' mph' : N(real.kmh, 10) + ' km/h') + '.' : '') + (live && live.arrive.by === 'plane' ? ' ' + T('Landing time worked out from where the plane is.') : ''));
+      var ago = Math.max(0, Math.round((Date.now() - real.at) / MIN));
+      put('how', (ago < 1 ? T('Sent by the plane just now, heard by adsb.lol.') : T(ago === 1 ? 'Sent by the plane 1 minute ago, heard by adsb.lol.' : 'Sent by the plane {n} minutes ago, heard by adsb.lol.').replace('{n}', ago)) + ' ' + T('On the map, the solid colour is the way it really flew, the paler part is where nobody could hear it, and white is the likely way ahead.') + (live && live.arrive.by === 'plane' ? ' ' + T('Landing time worked out from where the plane is.') : ''));
     } else put('how', T(H));
   }
   var km = 0, globe = false;
@@ -204,9 +257,9 @@
     var C = window.SOFlight, p = [{ lat: a[0], lng: a[1] }, { lat: b[0], lng: b[1] }];
     km = C.distKm(p[0], p[1]); // airport to airport, the same figure as the app
     far(where());
-    var s = document.createElement('script'); s.src = '/assets/flight/globe.js?v=3';
+    var s = document.createElement('script'); s.src = '/assets/flight/globe.js?v=4';
     s.onload = function () {
-      window.SOGlobe($('globe'), { a: p[0], b: p[1], codes: [A, B], t: T, state: where }).then(function () {
+      window.SOGlobe($('globe'), { a: p[0], b: p[1], codes: [A, B], t: T, state: function () { var s = where(), u = s.pos && under(s.pos); s.color = tone(s); s.over = u ? T('Over {place}').replace('{place}', u.name) : ''; return s; } }).then(function () {
         globe = true; $('globe').classList.add('on'); $('map').classList.add('off');
         setInterval(function () { if (!document.hidden) far(where()); }, 1000);
       }).catch(function () { $('globe').remove(); });
@@ -236,7 +289,7 @@
       path.plane = add('plane', {});
       path.plane.innerHTML = '<svg viewBox="0 0 24 24"><path d="M22 12c0-.8-.7-1.5-1.5-1.5H14L8.5 2h-2l2.8 8.5H4.6L2.8 8H1.4l1 4-1 4h1.4l1.8-2.5h4.7L6.5 22h2l5.5-8.5h6.5c.8 0 1.5-.7 1.5-1.5z"/></svg>';
     }
-    path.dots.forEach(function (d) { d[1].style.background = d[0] <= part ? '#FF9A62' : 'rgba(255,255,255,.55)'; });
+    path.dots.forEach(function (d) { d[1].style.background = d[0] <= part ? tone(where()) : 'rgba(255,255,255,.55)'; });
     var m = path.at(part), u = path.at(Math.min(1, part + .02)), v = path.at(Math.max(0, part - .02));
     path.plane.style.left = m.x - 16 + 'px'; path.plane.style.top = m.y - 16 + 'px';
     path.plane.style.transform = 'rotate(' + Math.atan2(u.y - v.y, u.x - v.x) * 180 / Math.PI + 'deg)';
@@ -273,7 +326,7 @@
     var L = live || { depart: {}, arrive: {} };
     side(0, o.dep, dep0, a, down ? [] : [L.depart.terminal && T('Terminal') + ' ' + L.depart.terminal, L.depart.gate && T('Gate') + ' ' + L.depart.gate]);
     side(1, o.arr, arr0, b, [est && !down && !o.told && T('Worked out from where the plane is'), L.arrive.terminal && T('Terminal') + ' ' + L.arrive.terminal, L.arrive.gate && T('Gate') + ' ' + L.arrive.gate, L.arrive.baggage && T('Bags at belt') + ' ' + L.arrive.baggage, o.told && !down && T('From the plane\'s own screen at {t}').replace('{t}', clock(o.told, HERE))]);
-    map(s0.part); far(s0);
+    map(s0.part); far(s0); facts(s0);
     put('about', T(est || (few && !live && !down && !o.cancelled) ? 'Times are local to each airport. Delays, the gate and the bag belt are in the free app.' : typed ? 'Times are local to each airport. This is the timetable you typed in. Delays, the gate and the bag belt are in the free app.' : down || o.cancelled ? 'Times are local to each airport.' : live ? 'Times are local to each airport and update by themselves.' : 'Times are local to each airport. Delays, the gate and the bag belt show here from 8 hours before it leaves.'));
   }
 
