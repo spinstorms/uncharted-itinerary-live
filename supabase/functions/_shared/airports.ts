@@ -14,7 +14,7 @@
 // and FAA NAS Status: delays for a whole American airport, with the reason. That is never said to be about one flight.
 const MIN = 60_000;
 export type Says = {
-  /** who says so */ by: "Avinor" | "Taoyuan Airport" | "Amsterdam Airport" | "Finavia" | "Swedavia" | "Israel Airports Authority"; url: string;
+  /** who says so */ by: "Avinor" | "Taoyuan Airport" | "Amsterdam Airport" | "Finavia" | "Swedavia" | "Israel Airports Authority" | "Air France" | "KLM"; url: string;
   gate?: string; belt?: string; terminal?: string; /** check-in desks */ desks?: string;
   /** airport's own clock, "2026-12-27T14:05" */ scheduled?: string; /** a new time */ estimated?: string; /** left, or landed */ done?: string;
   cancelled?: boolean;

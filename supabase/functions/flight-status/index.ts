@@ -25,6 +25,7 @@
 import { capFor } from "../_shared/plus.ts";
 import { gateAt, km, tookOffAt, onRoute, planesOf, routeOf } from "../_shared/air.ts";
 import { airportSays, holds, withAirports } from "../_shared/airports.ts";
+import { airlineSays } from "../_shared/airline.ts";
 
 const CORS = {
   "Access-Control-Allow-Origin": "*",
@@ -521,15 +522,24 @@ Deno.serve(async (req: Request) => {
       });
       cached = { ...(cached ?? { lookups: 0, fetched_at: new Date(departUtc - 9 * HOUR).toISOString() }), payload };
     }
+    // Air France and KLM about their own flights: their answer stands alone, so the airports are only asked without it
+    const own = await airlineSays(flight, from, to, departUtc);
     // what the airports at either end say themselves
     const left = !!(air ?? before)?.up;
     const [saysD, saysA, all] = await Promise.all([
-      airportSays(from, flight, "D", departUtc), airportSays(to, flight, "A", arriveUtc),
+      own ? own.d : airportSays(from, flight, "D", departUtc), own ? own.a : airportSays(to, flight, "A", arriveUtc),
       sure && toGo < 4 * HOUR && toGo > -20 * HOUR && !(air ?? before)?.down ? holds(from, to) : [],
     ]);
     // once it has left, only what waits at the other end can still matter
     const gone = left || !!saysD?.done || !!real?.depart?.runway, held = all.filter((h) => !gone || (h.code === to && (h.kind === "land" || h.kind === "closed")));
     const send = (body: Record<string, unknown>, status = 200) => json(held.length ? { ...body, holds: held } : body, status);
+    if (own) {
+      const told = withAirports(null, own.d, own.a, from, to), plane = air ?? before;
+      if (own.diverted) told.flightStatus = "diverted";
+      if (own.off) told.depart.runway = own.off;
+      // where the plane is, seen by receivers on the ground, is its own thing beside the airline's words. Not put in the shared table, and nothing is spent
+      return send({ status: "live", ...told, aircraft: own.aircraft, ...(plane ? { air: plane } : {}), fetchedAt: new Date().toISOString() });
+    }
     const answer = withAirports(await withAir(real, air ?? before, from, to, departUtc, arriveUtc), saysD, saysA, from, to);
     const asOf = air ? new Date(air.at).toISOString() : cached?.fetched_at;
     if (site) return answer ? send({ status: "live", ...answer, fetchedAt: asOf }) : send({ status: "estimate", reason: "not_found" });

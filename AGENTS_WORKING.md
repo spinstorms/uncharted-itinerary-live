@@ -16,7 +16,6 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 ## Now
 
 - 2026-12-27 18:10 · cloud scheduled task "price check": DONE on branch price-check-dec27 (not merged): 3 wrong-hotel price charts removed, 1 impossible week blanked, report in data/reports/price-check-2026-12-27.md. Files free
-- 2026-12-27 14:35 · Claude Code (Mac) "stayodds app": new flight card in the app; adding assets/planes/ (plane photos) here
 - 2026-12-26 22:55 · Claude Code (Mac) "stayodds app": DONE weather by month (hotel pages, Compare), flight tracking first on the home page, Track a flight from the number alone, real plane position, privacy line. All files free
 - 2026-12-26 20:40 · Claude Code (Mac) "stayodds app": DONE new logo files, /flight-tracker/, /vote/, home/app/press pictures and name, 15 more price charts, guide up to date, privacy line. All files free
 - 2026-12-26 18:45 · Claude Code (Mac) "stayodds app": DONE a year of prices on every hotel page (assets/stayodds-price-year.js, scripts/build_stayodds_domain.py), trip deletion line in privacy/index.html, data/price-year.json. Next: stayodds-src/vote/ (new page, vote links), stayodds-src/guide/index.html
