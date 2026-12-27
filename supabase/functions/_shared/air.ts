@@ -118,7 +118,9 @@ export async function planesOf(flight: string, to?: string): Promise<Plane[]> {
   const f = split(flight), now = Date.now();
   if (!f) return [];
   const id = f.join(""), had = heard.get(id);
-  if (had && now - had.at < KEEP) return had.all;
+  // heard a few minutes ago and not just now (low, waiting to land): asked again sooner than one nobody hears at all
+  const lately = now - (known.get(id)?.at ?? 0) < 20 * MIN;
+  if (had && now - had.at < (had.all.length || !lately ? KEEP : 75_000)) return had.all;
   const today = new Date(now).toISOString().slice(0, 10);
   if (day !== today) { day = today; used = 0; }
   let all: Plane[] = [], failed: unknown = null;

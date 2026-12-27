@@ -127,15 +127,18 @@
   }
 
   /* where the plane really is, free, from adsb.lol through our own server (plane-position): every five minutes in the air */
-  var real = null, realAsked = 0, asking2 = false;
+  var real = null, realAsked = 0, asking2 = false, missed = 0;
   function findPlane() {
     var o = now(), n = Date.now();
     // landed: one look, for the plane and the way it came. Not heard for a while: asked a little sooner
-    if (document.hidden || o.cancelled || (o.landed && (real || realAsked)) || n < o.dep - 5 * MIN || n > o.arr + 90 * MIN || n - realAsked < (real && n - real.at > 6 * MIN ? 2 : 5) * MIN) return;
+    if (document.hidden || o.cancelled || (o.landed && (real || realAsked)) || n < o.dep - 5 * MIN || n > o.arr + 90 * MIN || n - realAsked < (missed && missed < 4 ? 1.5 : real && n - real.at > 6 * MIN ? 2 : 5) * MIN) return;
     realAsked = n; asking2 = true;
     get(URL_BASE.replace('flight-status', 'plane-position') + '?flight=' + fl + '&ax=' + a[0] + '&ay=' + a[1] + '&bx=' + b[0] + '&by=' + b[1]).then(function (p) {
       asking2 = false;
-      if (p && p.status === 'live') { real = p; overCode(); }
+      var ok = p && p.status === 'live';
+      // a receiver often loses a low plane for a few minutes: ask again soon, a few times
+      missed = ok ? 0 : missed + 1;
+      if (ok && !(real && real.at > p.at)) { real = p; overCode(); try { localStorage.setItem(KEYS.replace('so-flight-', 'so-flight-plane-'), JSON.stringify({ at: Date.now(), data: p })); } catch (e) {} }
       draw();
     });
   }
@@ -367,6 +370,8 @@
     if (!a || !b) return bad();
     date = iso(dep0, a[4]); KEYS = 'so-flight-' + fl + '|' + date;
     try { for (var i = localStorage.length - 1; i >= 0; i--) { var k = localStorage.key(i); if (k && k.indexOf('so-flight-') === 0) { var v = JSON.parse(localStorage.getItem(k)); if (k === KEYS) { seen = v; live = v.data || null; } else if (Date.now() - v.at > 48 * HOUR) localStorage.removeItem(k); } } } catch (e) {}
+    // what the plane last sent, kept from the last look, so opening the page again never starts empty
+    try { var had = JSON.parse(localStorage.getItem(KEYS.replace('so-flight-', 'so-flight-plane-')) || 'null'); if (had && had.data && Date.now() - had.data.at < 3 * HOUR) { real = had.data; overCode(); } } catch (e) {}
     var air = fl.slice(0, 2), num = air + ' ' + fl.slice(2).replace(/^0+(?=\d)/, '');
     put('num', num); $('num').setAttribute('translate', 'no');
     put('day', fmt(dep0, a[4], { weekday: 'long', day: 'numeric', month: 'long' }));
