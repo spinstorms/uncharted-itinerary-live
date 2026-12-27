@@ -163,10 +163,13 @@ export function heading(a: P, b: P): number {
 /** the same number flies other days and other legs: only a plane that is on this route counts, and one well away from both
  * airports has to be flying towards the destination (the free route list sometimes has the way back; 26 Dec 2026, about one
  * in four short American flights) */
-export function onRoute(p: P & { track?: number | null; ground?: boolean }, a: P, b: P): boolean {
+export function onRoute(p: P & { track?: number | null; ground?: boolean; altM?: number | null; climb?: number | null }, a: P, b: P): boolean {
   const far = km(a, b), out = km(a, p), left = km(p, b);
   if (out + left > far * 1.25 + 250) return false;
   if (p.ground || p.track == null || out < 90 || left < 90) return true;
+  // circling near the airport until there is room to land: half of every circle points away from it (QF2 over Singapore, 27 Dec
+  // 2026, was hidden for this). The next flight out of there would be climbing, so low and not climbing is the one arriving
+  if (left < 250 && left < out && p.altM != null && p.altM < 7700 && p.climb != null && p.climb < 400) return true;
   return Math.abs(((p.track - heading(p, b) + 540) % 360) - 180) < 80;
 }
 
