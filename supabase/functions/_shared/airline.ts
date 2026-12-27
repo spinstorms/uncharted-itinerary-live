@@ -1,0 +1,75 @@
+// What Air France and KLM say about their own flights, free (Oliver, 27 Dec 2026): times, gate, terminal, desks, belt and the
+// plane. Their Flight Status API; the key AFKLM_KEY is a Supabase secret, and without it this is left out.
+// Their terms (developer.airfranceklm.com, Terms of Use, read 27 Dec 2026), kept here:
+//   8.2, 8.5  their data is never changed and never blended with anybody else's: when they answer, their answer stands alone,
+//             with nothing from an airport or a paid service in it. Where the plane is stays a separate thing beside it
+//   5.6       never past the limit on looks: one look for everybody, kept 5 minutes, and none for a while after a refusal
+//   10.3      not kept in the shared flight table, only in memory for those minutes. A Lock Screen card that is running holds its
+//             own gate, delay and times until it ends (live-activity-push)
+//   6.1       their names are the credit next to the data, and are not used in anything that advertises StayOdds
+import type { Says } from "./airports.ts";
+const MIN = 60_000, HOUR = 60 * MIN;
+export type Own = { d: Says; a: Says; aircraft: string | null; /** off the runway */ off?: string; diverted?: boolean };
+const WHO: Record<string, { by: "Air France" | "KLM"; url: string }> = { AF: { by: "Air France", url: "https://www.airfrance.com" }, KL: { by: "KLM", url: "https://www.klm.com" } };
+
+// "2026-12-27T09:50:00.000+01:00" is the airport's own clock with its offset. With no offset, or in UTC, it is not used: never a guess
+const local = (v: unknown) => (typeof v === "string" && /^\d{4}-\d\d-\d\dT\d\d:\d\d.*[+-]\d\d:?\d\d$/.test(v) && Number.isFinite(Date.parse(v)) ? v.slice(0, 16) : undefined);
+const txt = (v: unknown): string | undefined => {
+  const l = (Array.isArray(v) ? v : [v]).filter((x) => typeof x === "number" || typeof x === "string").map((x) => String(x).trim()).filter(Boolean);
+  return l.length ? [...new Set(l)].join(", ") : undefined;
+};
+const first = (...v: unknown[]) => { for (const x of v) { const s = txt(x); if (s) return s; } return undefined; };
+
+/** this flight's own leg out of their list; null when it is not there */
+export function fromAirline(list: any[], flight: string, from: string | null, to: string | null, departMs: number): Own | null {
+  const code = flight.slice(0, 2), no = Number(/\d+/.exec(flight.slice(2))?.[0]), who = WHO[code];
+  if (!who || !Number.isFinite(no)) return null;
+  const legs = (Array.isArray(list) ? list : []).filter((f) => f?.airline?.code === code && Number(f.flightNumber) === no)
+    .flatMap((f) => (Array.isArray(f.flightLegs) ? f.flightLegs : []).map((l: any) => {
+      const dep = l?.departureInformation ?? {}, arr = l?.arrivalInformation ?? {};
+      return { l, dep, arr, from: dep.airport?.code, to: arr.airport?.code, at: Date.parse(dep.times?.scheduled ?? "") };
+    })).filter((x) => Math.abs(x.at - departMs) <= 6 * HOUR && (!from || x.from === from));
+  const off = (x: { l: any }) => x.l.irregularity?.cancelled === "Y" || x.l.legStatusPublic === "CANCELLED";
+  const near = (a: { at: number }, b: { at: number }) => Math.abs(a.at - departMs) - Math.abs(b.at - departMs);
+  const x = legs.filter((l) => !to || l.to === to).sort((a, b) => Number(off(a)) - Number(off(b)) || near(a, b))[0];
+  if (!x) return null;
+  // sent to another airport: they list the planned leg as cancelled, with a second one from the same place to somewhere else
+  const diverted = x.l.legStatusPublic === "DIVERTED" || !!x.l.irregularity?.divertedTo || (off(x) && legs.some((l) => l !== x && l.from === x.from && l.to !== x.to && l.at === x.at && !off(l)));
+  const dt = x.dep.times ?? {}, at = x.arr.times ?? {}, dp = x.dep.airport?.places ?? {}, ap = x.arr.airport?.places ?? {};
+  const dDue = local(dt.scheduled), aDue = local(at.scheduled);
+  const left = local(dt.actual) ?? local(dt.actualTakeOffTime), down = local(at.actualTouchDownTime) ?? local(at.actual);
+  const dSoon = local(dt.estimatedPublic) ?? local(dt.modified), aSoon = local(at.estimatedPublic) ?? local(at.estimatedArrival) ?? local(at.modified);
+  const cancelled = (off(x) && !diverted) || undefined, type = x.l.aircraft ?? {};
+  return {
+    d: { ...who, gate: txt(dp.gateNumber), terminal: first(dp.boardingTerminal, dp.departureTerminal, dp.terminalCode), desks: txt(dp.checkInZone), scheduled: dDue, estimated: !left && dSoon !== dDue ? dSoon : undefined, done: left, cancelled },
+    a: { ...who, gate: txt(ap.gateNumber), terminal: first(ap.arrivalTerminal, ap.terminalCode), belt: txt(ap.baggageBelt), scheduled: aDue, estimated: !down && aSoon !== aDue ? aSoon : undefined, done: diverted ? undefined : down, cancelled },
+    aircraft: /boeing|airbus|embraer/i.test(type.typeName ?? "") ? String(type.typeName).trim() : first(type.typeCode) ?? null, off: local(dt.actualTakeOffTime), diverted: diverted || undefined,
+  };
+}
+
+const kept = new Map<string, { at: number; v: Promise<any[]> }>();
+let quiet = 0;
+async function ask(flight: string, departMs: number, key: string): Promise<any[]> {
+  const at = (ms: number) => new Date(ms).toISOString().slice(0, 19) + "Z";
+  const q = new URLSearchParams({ startRange: at(departMs - 6 * HOUR), endRange: at(departMs + 6 * HOUR), movementType: "D", timeOriginType: "S", timeType: "U", carrierCode: flight.slice(0, 2), flightNumber: (/\d+/.exec(flight.slice(2))?.[0] ?? "").padStart(4, "0") });
+  const r = await fetch(`https://api.airfranceklm.com/opendata/flightstatus?${q}`, { signal: AbortSignal.timeout(6000), headers: { "API-Key": key, Accept: "application/hal+json", "Accept-Language": "en-GB" } });
+  if (r.ok) return (await r.json())?.operationalFlights ?? [];
+  await r.body?.cancel();
+  // 404: no such flight in that time. The key refused, or too many looks: nothing more is asked for a quarter of an hour
+  if (r.status !== 404) { console.log("Air France/KLM: look refused", r.status); if (r.status === 401 || r.status === 403 || r.status === 429) quiet = Date.now() + 15 * MIN; }
+  return [];
+}
+/** what the airline says about its own flight; null: another airline, not found, or no answer */
+export async function airlineSays(flight: string, from: string | null, to: string | null, departMs: number): Promise<Own | null> {
+  const key = Deno.env.get("AFKLM_KEY")?.trim() ?? "";
+  if (!WHO[flight.slice(0, 2)] || key.length < 10) return null;
+  const name = `${flight} ${new Date(departMs).toISOString().slice(0, 13)}`, had = kept.get(name);
+  let v = had && Date.now() - had.at < 5 * MIN ? had.v : null;
+  if (!v) {
+    if (Date.now() < quiet) return null;
+    v = ask(flight, departMs, key).catch(() => []);
+    for (const [k, x] of kept) if (Date.now() - x.at > 5 * MIN) kept.delete(k);
+    kept.set(name, { at: Date.now(), v });
+  }
+  return fromAirline(await v, flight, from, to, departMs);
+}
