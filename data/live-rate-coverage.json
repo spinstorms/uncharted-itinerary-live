@@ -115,7 +115,10 @@
     "the-okura-tokyo": "LiteAPI link pointed at 'Hotel Okura Tokyo Bay' (13 km away); cleared",
     "the-ritz-carlton-naples": "id_mismatch: LiteAPI id is 'The Ritz-Carlton, San Francisco', 4000.2 km away",
     "tourists": "id_mismatch: LiteAPI id is 'NYC Cozy Private Bedroom with Free Parking & Near Subway - Business & Tourists', 214.3 km away",
-    "villa-deste-como": "LiteAPI link pointed at 'Villa d'Este' (336 km away); cleared"
+    "villa-deste-como": "LiteAPI link pointed at 'Villa d'Este' (336 km away); cleared",
+    "hotel-du-palais": "id_mismatch: LiteAPI id lp86c7c is 'Grand Hôtel Du Palais Royal', Paris, 669 km away",
+    "mandarin-oriental-paris": "id_mismatch: LiteAPI id lpc1bda is 'Mandarin Oriental Lutetia, Paris'; its own is lp5d025",
+    "w-santiago": "id_mismatch: LiteAPI id lp74d60 is 'The Singular Santiago'; its own is lp4cad6"
   },
   "verifiedLiveRates": [
     "1-hotel-brooklyn-bridge",
@@ -2251,7 +2254,6 @@
     "mandarin-oriental-muscat",
     "mandarin-oriental-new-york",
     "mandarin-oriental-palace-luzern",
-    "mandarin-oriental-paris",
     "mandarin-oriental-prague",
     "mandarin-oriental-pudong-shanghai",
     "mandarin-oriental-punta-negra-mallorca",
@@ -3905,7 +3907,6 @@
     "w-new-york-union-square",
     "w-osaka",
     "w-punta-cana-all-inclusive",
-    "w-santiago",
     "w-sardinia",
     "w-sydney",
     "w-verbier",

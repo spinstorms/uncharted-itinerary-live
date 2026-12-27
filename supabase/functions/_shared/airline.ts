@@ -12,8 +12,22 @@ const MIN = 60_000, HOUR = 60 * MIN;
 export type Own = { d: Says; a: Says; aircraft: string | null; /** off the runway */ off?: string; diverted?: boolean };
 const WHO: Record<string, { by: "Air France" | "KLM"; url: string }> = { AF: { by: "Air France", url: "https://www.airfrance.com" }, KL: { by: "KLM", url: "https://www.klm.com" } };
 
-// "2026-12-27T09:50:00.000+01:00" is the airport's own clock with its offset. With no offset, or in UTC, it is not used: never a guess
-const local = (v: unknown) => (typeof v === "string" && /^\d{4}-\d\d-\d\dT\d\d:\d\d.*[+-]\d\d:?\d\d$/.test(v) && Number.isFinite(Date.parse(v)) ? v.slice(0, 16) : undefined);
+/** a moment as that airport's own clock, "2026-12-26T20:15" */
+export function clockAt(ms: number, zone: string): string {
+  const p = Object.fromEntries(new Intl.DateTimeFormat("en-GB", { timeZone: zone, year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", hourCycle: "h23" }).formatToParts(ms).map((x) => [x.type, x.value]));
+  return `${p.year}-${p.month}-${p.day}T${p.hour}:${p.minute}`;
+}
+// "2026-12-27T09:50:00.000+01:00" is the airport's own clock with its offset. "…Z" (London in winter) is turned into the airport's
+// clock by its own time zone; with no zone known, or no offset at all, it is not used: never a guess
+const local = (v: unknown, zone?: string) => {
+  if (typeof v !== "string" || !/^\d{4}-\d\d-\d\dT\d\d:\d\d.*(Z|[+-]\d\d:?\d\d)$/.test(v) || !Number.isFinite(Date.parse(v))) return undefined;
+  return !v.endsWith("Z") ? v.slice(0, 16) : zone ? clockAt(Date.parse(v), zone) : undefined;
+};
+// "AIRBUS A220-300 PASSENGER" → "Airbus A220-300", "EMBRAER 190" → "Embraer E190"
+const plane = (v: string) => {
+  const s = v.replace(/\bpassenger\b|\([^)]*\)/gi, " ").replace(/\s+/g, " ").trim(), e = /^embraer\D*(170|175|190|195)\b(.*\bE2\b)?/i.exec(s);
+  return e ? `Embraer E${e[1]}${e[2] ? "-E2" : ""}` : s.replace(/^(boeing|airbus)/i, (m) => m[0].toUpperCase() + m.slice(1).toLowerCase()).replace(/NEO\b/, "neo");
+};
 const txt = (v: unknown): string | undefined => {
   const l = (Array.isArray(v) ? v : [v]).filter((x) => typeof x === "number" || typeof x === "string").map((x) => String(x).trim()).filter(Boolean);
   return l.length ? [...new Set(l)].join(", ") : undefined;
@@ -24,7 +38,7 @@ const row = (v?: string) => { const l = v?.split(", ").map((x) => x.replace(/^0+
 const first = (...v: unknown[]) => { for (const x of v) { const s = txt(x); if (s) return s; } return undefined; };
 
 /** this flight's own leg out of their list; null when it is not there */
-export function fromAirline(list: any[], flight: string, from: string | null, to: string | null, departMs: number): Own | null {
+export function fromAirline(list: any[], flight: string, from: string | null, to: string | null, departMs: number, zones: Record<string, string> = {}): Own | null {
   const code = flight.slice(0, 2), no = Number(/\d+/.exec(flight.slice(2))?.[0]), who = WHO[code];
   if (!who || !Number.isFinite(no)) return null;
   const legs = (Array.isArray(list) ? list : []).filter((f) => f?.airline?.code === code && Number(f.flightNumber) === no)
@@ -39,14 +53,15 @@ export function fromAirline(list: any[], flight: string, from: string | null, to
   // sent to another airport: they list the planned leg as cancelled, with a second one from the same place to somewhere else
   const diverted = x.l.legStatusPublic === "DIVERTED" || !!x.l.irregularity?.divertedTo || (off(x) && legs.some((l) => l !== x && l.from === x.from && l.to !== x.to && l.at === x.at && !off(l)));
   const dt = x.dep.times ?? {}, at = x.arr.times ?? {}, dp = x.dep.airport?.places ?? {}, ap = x.arr.airport?.places ?? {};
-  const dDue = local(dt.scheduled), aDue = local(at.scheduled);
-  const left = local(dt.actual) ?? local(dt.actualTakeOffTime), down = local(at.actualTouchDownTime) ?? local(at.actual);
-  const dSoon = local(dt.estimatedPublic) ?? local(dt.modified), aSoon = local(at.estimatedPublic) ?? local(at.estimatedArrival) ?? local(at.modified);
+  const dl = (v: unknown) => local(v, zones[x.from]), al = (v: unknown) => local(v, zones[x.to]);
+  const dDue = dl(dt.scheduled), aDue = al(at.scheduled);
+  const left = dl(dt.actual) ?? dl(dt.actualTakeOffTime), down = al(at.actualTouchDownTime) ?? al(at.actual);
+  const dSoon = dl(dt.estimatedPublic) ?? dl(dt.modified), aSoon = al(at.estimatedPublic) ?? al(at.estimatedArrival) ?? al(at.modified);
   const cancelled = (off(x) && !diverted) || undefined, type = x.l.aircraft ?? {};
   return {
     d: { ...who, gate: sign(txt(dp.gateNumber)), terminal: sign(first(dp.boardingTerminal, dp.departureTerminal, dp.terminalCode)), desks: row(txt(dp.checkInZone)), scheduled: dDue, estimated: !left && dSoon !== dDue ? dSoon : undefined, done: left, cancelled },
     a: { ...who, gate: sign(txt(ap.gateNumber)), terminal: sign(first(ap.arrivalTerminal, ap.terminalCode)), belt: sign(txt(ap.baggageBelt)), scheduled: aDue, estimated: !down && aSoon !== aDue ? aSoon : undefined, done: diverted ? undefined : down, cancelled },
-    aircraft: /boeing|airbus|embraer/i.test(type.typeName ?? "") ? String(type.typeName).trim() : first(type.typeCode) ?? null, off: local(dt.actualTakeOffTime), diverted: diverted || undefined,
+    aircraft: /boeing|airbus|embraer/i.test(type.typeName ?? "") ? plane(String(type.typeName)) : first(type.typeCode) ?? null, off: dl(dt.actualTakeOffTime), diverted: diverted || undefined,
   };
 }
 
@@ -63,7 +78,7 @@ async function ask(flight: string, departMs: number, key: string): Promise<any[]
   return [];
 }
 /** what the airline says about its own flight; null: another airline, not found, or no answer */
-export async function airlineSays(flight: string, from: string | null, to: string | null, departMs: number): Promise<Own | null> {
+export async function airlineSays(flight: string, from: string | null, to: string | null, departMs: number, zone: (code: string) => Promise<string | null | undefined>): Promise<Own | null> {
   const key = Deno.env.get("AFKLM_KEY")?.trim() ?? "";
   if (!WHO[flight.slice(0, 2)] || key.length < 10) return null;
   const name = `${flight} ${new Date(departMs).toISOString().slice(0, 13)}`, had = kept.get(name);
@@ -74,5 +89,8 @@ export async function airlineSays(flight: string, from: string | null, to: strin
     for (const [k, x] of kept) if (Date.now() - x.at > 5 * MIN) kept.delete(k);
     kept.set(name, { at: Date.now(), v });
   }
-  return fromAirline(await v, flight, from, to, departMs);
+  const list = await v, zones: Record<string, string> = {};
+  const codes = new Set<string>(list.flatMap((f: any) => (f?.flightLegs ?? []).flatMap((l: any) => [l?.departureInformation?.airport?.code, l?.arrivalInformation?.airport?.code])).filter(Boolean));
+  await Promise.all([...codes].map(async (c) => { const z = await zone(c).catch(() => null); if (z) zones[c] = z; }));
+  return fromAirline(list, flight, from, to, departMs, zones);
 }

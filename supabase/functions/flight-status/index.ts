@@ -25,7 +25,7 @@
 import { capFor } from "../_shared/plus.ts";
 import { gateAt, km, tookOffAt, onRoute, planesOf, routeOf } from "../_shared/air.ts";
 import { airportSays, holds, withAirports } from "../_shared/airports.ts";
-import { airlineSays } from "../_shared/airline.ts";
+import { airlineSays, clockAt } from "../_shared/airline.ts";
 
 const CORS = {
   "Access-Control-Allow-Origin": "*",
@@ -396,11 +396,6 @@ async function place(code: string | null | undefined): Promise<{ lat: number; ln
     return Array.isArray(x) ? { lat: x[0], lng: x[1], zone: x[4] } : null;
   } catch { placeFiles.delete(k); return null; }
 }
-/** a moment as that airport's own clock, "2026-12-26T20:15" */
-function clockAt(ms: number, zone: string): string {
-  const p = Object.fromEntries(new Intl.DateTimeFormat("en-GB", { timeZone: zone, year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", hourCycle: "h23" }).formatToParts(ms).map((x) => [x.type, x.value]));
-  return `${p.year}-${p.month}-${p.day}T${p.hour}:${p.minute}`;
-}
 const localMin = (v: string | null | undefined) => (v && v.length >= 16 ? Date.parse(`${v.slice(0, 16)}Z`) / MIN : null);
 const lastAsked = new Map<string, number>();
 /** how far out the landing time can be: five minutes, or 3% of the time left (the wind further on is not known) */
@@ -523,7 +518,7 @@ Deno.serve(async (req: Request) => {
       cached = { ...(cached ?? { lookups: 0, fetched_at: new Date(departUtc - 9 * HOUR).toISOString() }), payload };
     }
     // Air France and KLM about their own flights: their answer stands alone, so the airports are only asked without it
-    const own = await airlineSays(flight, from, to, departUtc);
+    const own = await airlineSays(flight, from, to, departUtc, async (c) => (await place(c))?.zone);
     // what the airports at either end say themselves
     const left = !!(air ?? before)?.up;
     const [saysD, saysA, all] = await Promise.all([

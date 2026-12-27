@@ -11,10 +11,12 @@
 //              without it it is left out
 //   Tel Aviv   (TLV) the Israel Airports Authority's list on the government's open data site, free with no key, new every 15 minutes:
 //              terminal, desks and times. It has no gates and no belts
+//   Lyon       (LYS) Aéroports de Lyon's list on the city's open data site, free, Licence Mobilités (name the source); the login
+//              LYON_USER and LYON_PASSWORD are Supabase secrets, and without them it is left out. New every minute or so
 // and FAA NAS Status: delays for a whole American airport, with the reason. That is never said to be about one flight.
 const MIN = 60_000;
 export type Says = {
-  /** who says so */ by: "Avinor" | "Taoyuan Airport" | "Amsterdam Airport" | "Finavia" | "Swedavia" | "Israel Airports Authority" | "Air France" | "KLM"; url: string;
+  /** who says so */ by: "Avinor" | "Taoyuan Airport" | "Amsterdam Airport" | "Finavia" | "Swedavia" | "Israel Airports Authority" | "Lyon Airport" | "Air France" | "KLM"; url: string;
   gate?: string; belt?: string; terminal?: string; /** check-in desks */ desks?: string;
   /** airport's own clock, "2026-12-27T14:05" */ scheduled?: string; /** a new time */ estimated?: string; /** left, or landed */ done?: string;
   cancelled?: boolean;
@@ -179,15 +181,39 @@ export function fromSwedavia(list: any[], flight: string, dir: "D" | "A", dueMs:
   };
 }
 
+/** "2026-12-27T18:25:00" with no offset: what the clock there says, turned into a moment, summer time and all */
+function fromClock(v: unknown, zone: string): number {
+  if (typeof v !== "string" || !/^\d{4}-\d\d-\d\d[T ]\d\d:\d\d/.test(v)) return NaN;
+  const as = Date.parse(`${v.slice(0, 10)}T${v.slice(11, 16)}Z`), at = (g: number) => as - (Date.parse(`${clock(g, zone)}Z`) - g);
+  return at(at(as));
+}
+
+// ---- Lyon: one list for a direction, three days back and one ahead, on the airport's own clock ----
+export function fromLyon(list: any[], flight: string, dir: "D" | "A", dueMs: number, now = Date.now()): Says | null {
+  const ZONE = "Europe/Paris", l = Array.isArray(list) ? list : [], ms = (v: unknown) => fromClock(v, ZONE), at = (v: number) => (Number.isFinite(v) ? clock(v, ZONE) : undefined);
+  // every row says when the list was last filled in. Not for half an hour: it has stopped, and old times are never shown
+  if (!(now - Math.max(...l.map((f) => ms(f?.last_update_fme)).filter(Number.isFinite)) < 30 * MIN)) return null;
+  const out = dir === "D", x = l.filter((f) => [f?.flightnumbers_iataflightnumber, f?.flightnumbers_operatoriataflightnumber].some((n) => same(String(n ?? "")) === same(flight)))
+    .map((f) => ({ f, due: ms(out ? f.timestamps_sobt : f.timestamps_sibt) })).filter((r) => Math.abs(r.due - dueMs) <= 6 * 60 * MIN).sort((a, b) => Math.abs(a.due - dueMs) - Math.abs(b.due - dueMs))[0];
+  if (!x) return null;
+  const { f, due } = x, txt = (v: unknown) => String(v ?? "").trim() || undefined, away = !out && !!txt(f.timestamps_diversiondate);
+  // leaving: off the stand, as the timetable means it. Landing: touchdown
+  const done = away ? NaN : out ? ms(f.timestamps_aobt) : [ms(f.timestamps_aldt), ms(f.timestamps_aibt)].find(Number.isFinite) ?? NaN;
+  const soon = away ? NaN : out ? ms(f.timestamps_eobt) : [ms(f.timestamps_eldt), ms(f.timestamps_eibt)].find(Number.isFinite) ?? NaN;
+  // "10.21,10.22,10.23,CCIAF": the numbers are the desks, a run of them as the first and the last
+  const desks = (txt(f.airportresources_checkin_desks) ?? "").split(",").map((v) => v.trim()).filter((v) => /^\d+(\.\d+)?$/.test(v));
+  const run = desks.length > 2 && desks.every((v, i) => !i || (v.split(".")[0] === desks[i - 1].split(".")[0] && Number(v.split(".")[1]) === Number(desks[i - 1].split(".")[1]) + 1));
+  return {
+    by: "Lyon Airport", url: "https://www.lyonaeroports.com/en", gate: txt(out ? f.airportresources_boarding_gates : f.airportresources_unboarding_gates), terminal: txt(f.airportresources_terminal)?.replace(/^T(?=\d)/, ""),
+    belt: out ? undefined : txt(f.airportresources_baggagedelivery_carrousels)?.replace(/\b0+(?=\d)/g, ""), desks: out && desks.length ? (run ? `${desks[0]}-${desks[desks.length - 1]}` : desks.join(", ")) : undefined,
+    scheduled: at(due), estimated: !Number.isFinite(done) && Math.abs(soon - due) > MIN ? at(soon) : undefined, done: at(done), cancelled: !!txt(f.timestamps_cancellationdate) || undefined,
+  };
+}
+
 // ---- Tel Aviv: one list for a direction, from yesterday to three days ahead, on the airport's own clock ----
 const TLV = "Asia/Jerusalem";
 export function fromTelAviv(list: any[], flight: string, dir: "D" | "A", dueMs: number): Says | null {
-  // "2026-12-27T18:25:00" with no offset: what the clock there says, turned into a moment (two hours ahead in winter, three in summer)
-  const ms = (v: unknown) => {
-    if (typeof v !== "string" || !/^\d{4}-\d\d-\d\dT\d\d:\d\d/.test(v)) return NaN;
-    const as = Date.parse(`${v.slice(0, 16)}Z`), at = (g: number) => as - (Date.parse(`${clock(g, TLV)}Z`) - g);
-    return at(at(as));
-  };
+  const ms = (v: unknown) => fromClock(v, TLV);
   const x = (Array.isArray(list) ? list : []).filter((f) => f?.CHAORD === dir && same(`${f.CHOPER}${f.CHFLTN}`) === same(flight)).map((f) => ({ f, due: ms(f.CHSTOL) }))
     .filter((r) => Math.abs(r.due - dueMs) <= 6 * 60 * MIN).sort((a, b) => Math.abs(a.due - dueMs) - Math.abs(b.due - dueMs))[0];
   if (!x) return null;
@@ -215,6 +241,11 @@ export async function airportSays(code: string | null | undefined, flight: strin
     }
     if (code === "TPE") return fromTaoyuan(await keep("TPE", 5, () => text("https://www.taoyuan-airport.com/uploads/flightx/a_flight_v4.txt", "big5")), flight, dir, dueMs);
     if (code === "AMS") return fromAmsterdam(await keep(`AMS ${dir} ${same(flight)} ${Math.round(dueMs / (6 * 60 * MIN))}`, 3, () => askAmsterdam(flight, dir, dueMs)), flight, dir, dueMs);
+    const ly = code === "LYS" ? [Deno.env.get("LYON_USER")?.trim(), Deno.env.get("LYON_PASSWORD")?.trim()] : [];
+    if (ly[0] && ly[1]) {
+      const pass = btoa(String.fromCharCode(...new TextEncoder().encode(ly.join(":"))));
+      return fromLyon(await keep(`LYS ${dir}`, 3, async () => JSON.parse(await text(`https://data.grandlyon.com/fr/datapusher/ws/rdata/adl_aeroport_lyon.adlvoloperationnel${dir === "D" ? "depart" : "arrivee"}/all.json?maxfeatures=1000&start=1`, "utf-8", 9000, { Authorization: `Basic ${pass}`, Accept: "application/json" }))?.values ?? []), flight, dir, dueMs);
+    }
     if (code === "TLV") {
       const q = new URLSearchParams({ resource_id: "e83f763b-b7d7-479e-b172-ae981ddc6de5", limit: "5000", filters: JSON.stringify({ CHAORD: dir }), fields: "CHOPER,CHFLTN,CHSTOL,CHPTOL,CHAORD,CHTERM,CHCINT,CHRMINE" });
       return fromTelAviv(await keep(`TLV ${dir}`, 8, async () => JSON.parse(await text(`https://data.gov.il/api/3/action/datastore_search?${q}`))?.result?.records ?? []), flight, dir, dueMs);

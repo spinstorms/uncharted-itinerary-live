@@ -22,6 +22,16 @@ WEEKS = 52
 FAR_OUT = 4.0  # a week this many times over or under the hotel's middle week is a wrong or last-suite price
 # looked at by eye and wrong from this week on (another room, or a closed season): left out until a new check replaces it
 WRONG_FROM = {"wedgewood": "2027-11-01", "the-bodrum-edition": "2027-10-25", "hacienda-pena-pobre": "2026-01-01"}
+# priced under another hotel's ID, so the index and live prices belong to that other hotel (27 Dec 2026, see
+# data/reports/price-check-2026-12-27.md). WhataHotel! has its own IDs and still counts. Once a hotel has the right ID and
+# fresh prices, take it off this list.
+WRONG_HOTEL = {
+    "hotel-du-palais",  # Biarritz: has the ID of the Grand Hôtel du Palais Royal, Paris
+    "mandarin-oriental-paris",  # has the ID of Mandarin Oriental Lutetia
+    "w-santiago",  # has the ID of The Singular Santiago
+}
+# single index weeks that cannot be a price: £20 beside three weeks of £1
+WRONG_WEEKS = {"gem-forest-hotel-nairobi-mgallery": {"2027-11-01"}}
 MIN_WEEKS = 26  # fewer weeks than this is not a year: the app shows no chart
 D36 = "0123456789abcdefghijklmnopqrstuvwxyz"
 LO, HI = 20.0, 50000.0  # two base-36 characters, evenly spaced on a log scale: within 0.4% of the real price
@@ -155,6 +165,12 @@ def publish(today: date | None = None) -> dict:
             return {}
 
     base, checks, partner = load("price-year-base.json"), load("price-checks.json"), load("price-partner-weeks.json")
+    for slug in WRONG_HOTEL:
+        base.pop(slug, None)
+        checks.pop(slug, None)
+    for slug, weeks in WRONG_WEEKS.items():
+        for k in weeks:
+            (base.get(slug) or {}).get("w", {}).pop(k, None)
     try:
         known = json.loads((DATA / "price-snapshots.json").read_text(encoding="utf-8"))["prices"]
     except FileNotFoundError:
