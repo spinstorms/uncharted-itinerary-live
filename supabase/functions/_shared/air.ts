@@ -5,7 +5,11 @@
 
 const MIN = 60_000;
 export type P = { lat: number; lng: number };
-export type Plane = P & { altM: number | null; kmh: number | null; track: number | null; ground: boolean; /** feet a minute: up is more than 0 */ climb: number | null; at: number; type: string | null; reg: string | null; hex?: string };
+export type Plane = P & { altM: number | null; kmh: number | null; track: number | null; ground: boolean; /** feet a minute: up is more than 0 */ climb: number | null; at: number; type: string | null; reg: string | null; hex?: string;
+  /** what the plane itself tells the receivers (Oliver, 27 Dec 2026: "fill out all the info adsb gives"). Each is left out when it is not sent */
+  callsign?: string; mach?: number; /** speed through the air */ airKmh?: number; /** air outside, °C */ outC?: number;
+  /** where the wind comes from, and how strong */ windFrom?: number; windKmh?: number; /** the height set on the autopilot */ aimM?: number;
+  /** feet a minute turned into metres */ climbM?: number; squawk?: string };
 
 /** two-letter codes several airlines share (QF is also three small Australian ones; Qantas came third in the free list,
  * so QF2 was never found, 26 Dec 2026): the airline people mean. The same list is in the app's lib/airlineMain.ts */
@@ -15,6 +19,25 @@ async function get(url: string) {
   const r = await fetch(url, { signal: AbortSignal.timeout(6000), headers: { "User-Agent": "StayOdds" } });
   if (!r.ok) throw new Error(String(r.status));
   return await r.json();
+}
+const num = (v: unknown, lo: number, hi: number): number | undefined => typeof v === "number" && v >= lo && v <= hi ? v : undefined;
+/** the rest of what the plane sends, only believable values, in metric. The three emergency codes are never passed on: a
+ * family following a flight should not learn of one from a number on a web page */
+function extras(x: any, ground: boolean): Partial<Plane> {
+  const o: Partial<Plane> = {};
+  const call = String(x.flight ?? "").trim();
+  if (/^[A-Z0-9]{3,8}$/.test(call)) o.callsign = call;
+  if (/^[0-7]{4}$/.test(x.squawk ?? "") && !/^(7500|7600|7700)$/.test(x.squawk)) o.squawk = x.squawk;
+  if (ground) return o;
+  const mach = num(x.mach, 0.3, 1), tas = num(x.tas, 80, 650), oat = num(x.oat, -95, 55), wd = num(x.wd, 0, 360), ws = num(x.ws, 0, 260);
+  const aim = num(x.nav_altitude_mcp, 1000, 47000), up = num(x.baro_rate, -9000, 9000) ?? num(x.geom_rate, -9000, 9000);
+  if (mach != null) o.mach = Math.round(mach * 100) / 100;
+  if (tas != null) o.airKmh = Math.round(tas * 1.852);
+  if (oat != null) o.outC = Math.round(oat);
+  if (wd != null && ws != null) { o.windFrom = Math.round(wd); o.windKmh = Math.round(ws * 1.852); }
+  if (aim != null) o.aimM = Math.round(aim * 0.3048);
+  if (up != null) o.climbM = Math.round(up * 0.3048);
+  return o;
 }
 export function km(a: P, b: P): number {
   const R = Math.PI / 180, s = Math.sin(((b.lat - a.lat) * R) / 2) ** 2 + Math.cos(a.lat * R) * Math.cos(b.lat * R) * Math.sin(((b.lng - a.lng) * R) / 2) ** 2;
@@ -86,7 +109,7 @@ export async function planesOf(flight: string): Promise<Plane[]> {
         track: typeof x.track === "number" ? Math.round(x.track) : null,
         climb: typeof x.baro_rate === "number" ? x.baro_rate : typeof x.geom_rate === "number" ? x.geom_rate : null,
         at: Math.round(now - (x.seen_pos ?? 0) * 1000),
-        type: typeof x.t === "string" && x.t ? x.t : null, reg: typeof x.r === "string" && x.r ? x.r : null, hex: /^[0-9a-f]{6}$/i.test(x.hex ?? "") ? x.hex : undefined,
+        type: typeof x.t === "string" && x.t ? x.t : null, reg: typeof x.r === "string" && x.r ? x.r : null, hex: /^[0-9a-f]{6}$/i.test(x.hex ?? "") ? x.hex : undefined, ...extras(x, ground),
       });
     }
     if (all.length) break;
@@ -95,20 +118,25 @@ export async function planesOf(flight: string): Promise<Plane[]> {
   heard.set(f.join(""), { at: now, all });
   return all;
 }
-const trails = new Map<string, { at: number; t: [number, number][] }>();
+export type History = {
+  /** the line really flown, [lat, lng] */ trail: [number, number][];
+  /** the height and speed on the way: [minutes since 1970, metres, km/h] */ profile: [number, number, number][];
+  /** the plane itself: "BOEING 787-10 Dreamliner", 2022 */ name?: string; built?: number };
+const trails = new Map<string, { at: number; h: History }>();
+const NONE: History = { trail: [], profile: [] };
 /** the line this plane has really flown since it took off, as [lat, lng] every 25 km or so (adsb.lol's documented trace, 26 Dec
- * 2026: "does that draw a line as well we can use?"). Looked at every 15 minutes at most, and only while there are plenty of the
- * day's requests left, as where the plane is now matters more. Empty when nobody heard it */
-export async function trailOf(p: Plane, a: P, b: P): Promise<[number, number][]> {
-  if (!p.hex || p.ground) return [];
+ * 2026: "does that draw a line as well we can use?"), with its height and speed on the way. Looked at every 15 minutes at most,
+ * and only while there are plenty of the day's requests left, as where the plane is now matters more. Empty when nobody heard it */
+export async function historyOf(p: Plane, a: P, b: P): Promise<History> {
+  if (!p.hex || p.ground) return NONE;
   const now = Date.now(), had = trails.get(p.hex);
-  if (had && now - had.at < 15 * MIN) return had.t;
-  if (used >= 300) return had?.t ?? [];
+  if (had && now - had.at < 15 * MIN) return had.h;
+  if (used >= 300) return had?.h ?? NONE;
   used++;
   if (trails.size > 500) trails.clear();
-  trails.set(p.hex, { at: now, t: had?.t ?? [] }); // a miss is not asked again for a while either
-  const all: any[] = (await get(`https://api.adsb.lol/1/trace/full/${p.hex}`))?.trace ?? [];
-  const t: [number, number][] = [];
+  trails.set(p.hex, { at: now, h: had?.h ?? NONE }); // a miss is not asked again for a while either
+  const j = await get(`https://api.adsb.lol/1/trace/full/${p.hex}`), all: any[] = j?.trace ?? [], t0 = Number(j?.timestamp) || 0;
+  const t: [number, number][] = [], high: [number, number, number][] = [];
   let last: P | null = null;
   // back from now to the last time it stood on the ground or began a new flight, on this route only
   for (let i = all.length - 1; i >= 0; i--) {
@@ -116,11 +144,16 @@ export async function trailOf(p: Plane, a: P, b: P): Promise<[number, number][]>
     if (typeof q.lat !== "number" || typeof q.lng !== "number") continue;
     if (x[3] === "ground" || !onRoute(q, a, b)) break;
     if (!last || km(last, q) >= 25) { t.unshift([+q.lat.toFixed(3), +q.lng.toFixed(3)]); last = q; }
+    const m = Math.round((t0 + x[0]) / 60);
+    if (t0 && typeof x[3] === "number" && x[3] < 50000 && (!high.length || high[0][0] - m >= 3)) high.unshift([m, Math.max(0, Math.round(x[3] * 0.3048)), typeof x[4] === "number" ? Math.round(x[4] * 1.852) : 0]);
     if (x[6] & 2) break;
   }
-  const every = Math.ceil(t.length / 150), out = t.filter((_, i) => i % every === 0 || i === t.length - 1);
-  trails.set(p.hex, { at: now, t: out });
-  return out;
+  const thin = <T,>(l: T[], most: number) => { const every = Math.ceil(l.length / most); return l.filter((_, i) => i % every === 0 || i === l.length - 1); };
+  const year = Number(j?.year), h: History = { trail: thin(t, 150), profile: thin(high, 90) };
+  if (typeof j?.desc === "string" && j.desc) h.name = j.desc.slice(0, 60);
+  if (year > 1950 && year <= new Date(now).getUTCFullYear()) h.built = year;
+  trails.set(p.hex, { at: now, h });
+  return h;
 }
 /** compass direction from one place to another */
 export function heading(a: P, b: P): number {
