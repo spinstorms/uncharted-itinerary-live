@@ -160,3 +160,5 @@ Compare in the share card layout shipped OTA (Mac Claude, 24 Dec)
 - 2026-12-26 22:10 · Claude Code (Mac) "app main": DONE (22:45), released: supabase/functions/{flight-status,plane-position,live-activity-push,_shared/air.ts}, assets/flight/*, stayodds-src/flight-tracker/index.html, stayodds-src/flight/index.html, privacy/index.html.
 
 - 2026-12-26 23:40 · Claude Code (Mac) "app main": DONE (27 Dec 00:10), released: stayscore-app Home (components/TripHome.tsx, SimpleHome.tsx, WelcomeTour.tsx, app/settings.tsx), then Insights pages.
+
+- 2026-12-27 02:00 · Claude Code (Mac) "app main": DONE, released: scripts/build_press.py, stayodds-src/guide/index.html, assets/app-page/store/iphone-179-*.webp (press page and guide for the simple pages, weather and prices)

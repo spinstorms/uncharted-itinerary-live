@@ -82,6 +82,17 @@ FEATURES = [
 # from "soon" at the same time)
 LIVE_146 = True
 
+NEW_DEC = [  # late December 2026 (1.7.x), newest first
+    ("Simple pages, or the full ones", "Home, Trips, Explore, Compare and Insights now open on one question and a few big photos. One tap shows the full page with all the maps, prices and scores, and each page remembers which one you chose."),
+    ("A year of prices", "A chart on about 2,900 hotel pages shows what a usual night costs in every week of the year, with the cheapest and most expensive weeks, and the festivals and holidays behind the busy ones."),
+    ("Where is warm, dry and good value", "Pick a month, or any of 126 places, and see the usual afternoon heat, the rain and how far prices sit above or below normal. In Bali, May has dry weather at the lowest price; July costs 19% more than usual."),
+    ("Compare two or three hotels", "Scores, price and weather month by month, and one map with the distance to the airport, the town and the beach. One line says which hotel wins and why. If friends need to decide, send them a voting link that opens in any browser."),
+    ("Follow any flight by its number", "Gate, delays, landing time and the plane's position on a map. Updates keep arriving on the free messaging Wi-Fi many airlines offer. Friends can follow from a web link without the app."),
+    ("A passport that opens like a book", "A page for each country, with your flights and a stamp for every hotel. Past trips can come from the places in your photos, or from Flighty, myFlightradar24 and OpenFlights. The Passport stays on your phone and in your own iCloud."),
+    ("Ask about weather and prices", "Ask StayOdds uses the same monthly weather and prices in its answers, on the phone, with Apple Intelligence or Gemini Nano. People who use Claude or ChatGPT can connect StayOdds there too."),
+    ("Photos without internet", "From version 1.7.9, 1,000 hotel photos are built into the app, so they show on the plane."),
+]
+
 NEW_146 = [
     ("Plan it like Uncharted Itinerary", "Type \"a week in Thailand in March\" and get a route made only of hotels we stayed in and filmed, with the nights at each stop and our film for each. Plus Higher or Lower, a quick game with hotel scores."),
     ("Why this score?", "One tap shows what a hotel's StayOdds score is built from, why it isn't higher and why it isn't lower."),
@@ -202,6 +213,11 @@ SHOTS_141 = [  # iPhone Duo captures, 14 Dec 2026, in Apple's official iPhone Du
 ]
 
 CHANGES = [  # one list, newest first, with the version each arrived in
+    ("1.7.9", "Photos without internet, and simple pages", "1,000 hotel photos built into the app, a simple view of Home, Trips, Explore, Compare and Insights, a simpler Settings page and a six-step tour"),
+    ("Update", "Weather and prices through the year", "the usual heat, rain and price for every month, on hotel pages, in Compare, in Insights and in the answers from Ask StayOdds"),
+    ("Update", "Passport book and hotel stamps", "a page for each country, a stamp for every hotel, and past trips found from the places in your photos"),
+    ("Update", "Live tracking and voting links", "friends follow your flight or vote on a hotel in any browser, without the app"),
+    ("1.6.6", "Compare on a map", "two or three hotels on one map, with how far each is from the airport, the town and the beach"),
     ("Update", "Flights: the view, the airport and your history", "which side to sit on for the sunset or Mount Fuji, shops and lounges by terminal, delay compensation under UK and EU rules, past flights from Flighty, and a web page to share a flight"),
     ("Update", "Prices for your dates", "live prices a night on the map's pins and cards and on search results, with a price filter"),
     ("1.4.6", "Plan it like Uncharted Itinerary, Why this score? and hotel votes in Messages", "routes built from the hotels we filmed, the figures behind every score, a group vote on hotels, the hotel's entrance under the scores and Higher or Lower"),
@@ -226,7 +242,18 @@ NEW_SHOTS = [  # iPhone Duo captures, 11 Dec 2026, in Apple's official iPhone Du
     ("folded-duo-trip-page-thailand.webp", 900, 1257, "iPhone Duo folded: a Thailand trip with its Trip recap button"),
 ]
 
-PHONE_SHOTS = [f"iphone-{i:02d}.webp" for i in range(1, 8)]  # the App Store screenshots (iPhone 6.9")
+SHOTS_179 = [  # 27 Dec 2026, made by stayscore-app promo-artwork/make_store_shots_179.py
+    ("iphone-179-01.webp", "The simple Home: Hotels, Flights and Trips"),
+    ("iphone-179-02.webp", "A flight to Singapore live on the map"),
+    ("iphone-179-03.webp", "A year of prices at Four Seasons Resort Koh Samui"),
+    ("iphone-179-04.webp", "Bali's weather and prices month by month"),
+    ("iphone-179-05.webp", "Soneva Jani with its 94% StayOdds score"),
+    ("iphone-179-06.webp", "Three Koh Samui hotels ready to compare"),
+    ("iphone-179-07.webp", "Where do you want to go? Start with the month"),
+    ("iphone-179-08.webp", "All your flights on one globe"),
+    ("iphone-179-09.webp", "The hotel passport: 8 hotels, 64 nights, 8 countries"),
+    ("iphone-179-10.webp", "Ask StayOdds for a cosy ski chalet in the Alps"),
+]
 
 
 def write_press(dist: Path, hotels: list[dict[str, Any]], template: str) -> list[str]:
@@ -268,18 +295,17 @@ def write_press(dist: Path, hotels: list[dict[str, Any]], template: str) -> list
         f'<a href="mailto:{EMAIL}?subject=StayOdds%20press">Email us</a>'
         f'<a href="{YOUTUBE}" target="_blank" rel="noopener">Our YouTube channel</a></div>'
         f'<div class="pk-facts">{"".join(f"<div class=pk-fact><b>{esc(a)}</b><span>{esc(b)}</span></div>" for a, b in facts)}</div>'
-        f'<h2>New in 1.4.6</h2>'
-        + (
-            '<div class="pk-try" style="margin-bottom:12px">StayOdds 1.4.6 is on the App Store now, and StayOdds is out on Google Play for Android. '
-            if LIVE_146
-            else '<div class="pk-try" style="margin-bottom:12px">StayOdds 1.4.6 is with Apple for review and should be on the App Store in the next few days; 1.4.3 is on the App Store now, and StayOdds is out on Google Play for Android. '
-        )
-        + '1.4.6 is about choosing the hotel: <b>Plan it like Uncharted Itinerary</b> builds a trip from the hotels we filmed, <b>Why this score?</b> shows the figures behind every score, and on the <b>iPhone Duo</b> the map opens beside the list. '
+        "<h2>New this month</h2>"
+        '<div class="pk-try" style="margin-bottom:12px">StayOdds got simpler and learned about weather and prices. You can now see when a place is warm, dry and not at its most expensive, then compare two or three hotels for that month. '
         'The app needs iOS 16.4 or newer; the Apple Intelligence features need an iPhone 15 Pro or newer.</div>'
+        f'<div class="pk-feat">{"".join(f"<div><strong>{esc(t)}</strong><p>{esc(d)}</p></div>" for t, d in NEW_DEC)}</div>'
+        "<h2>The app in ten pictures</h2>"
+        f'<div class="pk-store">{"".join(f"<img src=/assets/app-page/store/{f}?v=1 width=600 height=1304 loading=lazy alt=\"{esc(c)}\">" for f, c in SHOTS_179)}</div>'
+        "<h2>Earlier this month, in 1.4.6</h2>"
         f'<div class="pk-feat">{"".join(f"<div><strong>{esc(t)}</strong><p>{esc(d)}</p></div>" for t, d in NEW_146)}</div>'
-        "<h2>Out now by in-app update</h2>"
+        "<h2>Added since, by in-app update</h2>"
         f'<div class="pk-feat">{"".join(f"<div><strong>{esc(t)}</strong><p>{esc(d)}</p></div>" for t, d in NEW_UPDATE)}</div>'
-        "<h2>New screens in 1.4.6</h2>"
+        "<h2>Screens from 1.4.6</h2>"
         f'<div class="pk-shots">{"".join(f"<figure><a href=/assets/app-page/framed-146/full/{f[:-5]}.jpg target=_blank rel=noopener><img src=/assets/app-page/framed-146/{f}?v=1 width={w} height={h} loading=lazy alt=\"{esc(c)}\"><figcaption>{esc(c)}<small>Full size</small></figcaption></a></figure>" for f, w, h, c in SHOTS_146)}</div>'
         "<h2>On Android</h2>"
         '<p>Out now on Google Play for Android phones, tablets and foldables. These are from StayOdds 1.4.9 on a Pixel 10 and a Pixel 10 Pro Fold, in Google\'s own device frames.</p>'
@@ -293,13 +319,11 @@ def write_press(dist: Path, hotels: list[dict[str, Any]], template: str) -> list
         '<b>Rate Scout</b> does the checking: on 9 December 2026 it found 4 nights at Four Seasons Resort Koh Samui (20 to 24 January 2027) at £7,349 on the WhataHotel! VIP perks rate with breakfast, £364 less than the standard rate of £7,713 for the same dates. '
         '<b>Ask StayOdds</b> runs on the phone with Apple Intelligence on iPhone 15 Pro and newer, and Gemini Nano on recent Pixel and Galaxy phones, so it is free and private. <a href="/rate-scout/">How Rate Scout works</a></div>'
         '<h2>Try it in two minutes</h2>'
-        '<div class="pk-try">Open the app and the <b>demo trip</b> (Grand Asia &amp; Maldives) is already there with its flights. '
-        'Tap the plane on the map for every flight on a globe (a map on Android), open any hotel to see <b>how its score was made</b>, and use <b>Settings › Demo and try-outs</b> '
+        '<div class="pk-try">Open the app and take the six-step tour. For a trip to look at, open <b>Settings › All settings › Demo and try-outs</b> and show the <b>demo trip</b> (Grand Asia &amp; Maldives), which comes with its flights. '
+        'Tap the plane on the map for every flight on a globe (a map on Android), open any hotel to see <b>how its score was made</b>, and use the same Settings page '
         'to play the <b>demo flight</b> on your Lock Screen and Dynamic Island (in your notifications on Android). Hide the demo there any time, or bring it back.</div>'
         "<h2>What it does</h2>"
         f'<div class="pk-feat">{"".join(f"<div><strong>{esc(t)}</strong><p>{esc(d)}</p></div>" for t, d in ((t.replace("{n:,}", f"{n // 1000:,},000+"), d) for t, d in FEATURES))}</div>'
-        "<h2>App Store screenshots</h2>"
-        f'<div class="pk-store">{"".join(f"<img src=/assets/app-page/store/{f}?v=1 width=600 height=1304 loading=lazy alt=\"StayOdds App Store screenshot {i}\">" for i, f in enumerate(PHONE_SHOTS, 1))}</div>'
         "<h2>Screens from 1.4.3</h2>"
         f'<div class="pk-shots">{"".join(f"<figure><a href=/assets/app-page/framed-143/{full}{f} target=_blank rel=noopener><img src=/assets/app-page/framed-143/{f}?v=1 width={w} height={h} loading=lazy alt=\"{esc(c)}\"><figcaption>{esc(c)}<small>Full size</small></figcaption></a></figure>" for f, w, h, full, c in SHOTS_143)}</div>'
         "<h2>New screens in 1.4.1</h2>"
