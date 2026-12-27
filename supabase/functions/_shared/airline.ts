@@ -18,6 +18,9 @@ const txt = (v: unknown): string | undefined => {
   const l = (Array.isArray(v) ? v : [v]).filter((x) => typeof x === "number" || typeof x === "string").map((x) => String(x).trim()).filter(Boolean);
   return l.length ? [...new Set(l)].join(", ") : undefined;
 };
+// the same facts, written the way the signs are: "02" is terminal 2, "F09" is gate F9, desks 09, 10, 11 are 9-11
+const sign = (v?: string) => v?.split(", ").map((x) => x.replace(/^([A-Z]*)0+(?=\d)/, "$1")).join(", ");
+const row = (v?: string) => { const l = v?.split(", ").map((x) => x.replace(/^0+(?=\d)/, "")) ?? [], n = l.map(Number); return l.length > 2 && n.every((x, i) => Number.isInteger(x) && (!i || x === n[i - 1] + 1)) ? `${l[0]}-${l[l.length - 1]}` : l.join(", ") || undefined; };
 const first = (...v: unknown[]) => { for (const x of v) { const s = txt(x); if (s) return s; } return undefined; };
 
 /** this flight's own leg out of their list; null when it is not there */
@@ -41,8 +44,8 @@ export function fromAirline(list: any[], flight: string, from: string | null, to
   const dSoon = local(dt.estimatedPublic) ?? local(dt.modified), aSoon = local(at.estimatedPublic) ?? local(at.estimatedArrival) ?? local(at.modified);
   const cancelled = (off(x) && !diverted) || undefined, type = x.l.aircraft ?? {};
   return {
-    d: { ...who, gate: txt(dp.gateNumber), terminal: first(dp.boardingTerminal, dp.departureTerminal, dp.terminalCode), desks: txt(dp.checkInZone), scheduled: dDue, estimated: !left && dSoon !== dDue ? dSoon : undefined, done: left, cancelled },
-    a: { ...who, gate: txt(ap.gateNumber), terminal: first(ap.arrivalTerminal, ap.terminalCode), belt: txt(ap.baggageBelt), scheduled: aDue, estimated: !down && aSoon !== aDue ? aSoon : undefined, done: diverted ? undefined : down, cancelled },
+    d: { ...who, gate: sign(txt(dp.gateNumber)), terminal: sign(first(dp.boardingTerminal, dp.departureTerminal, dp.terminalCode)), desks: row(txt(dp.checkInZone)), scheduled: dDue, estimated: !left && dSoon !== dDue ? dSoon : undefined, done: left, cancelled },
+    a: { ...who, gate: sign(txt(ap.gateNumber)), terminal: sign(first(ap.arrivalTerminal, ap.terminalCode)), belt: sign(txt(ap.baggageBelt)), scheduled: aDue, estimated: !down && aSoon !== aDue ? aSoon : undefined, done: diverted ? undefined : down, cancelled },
     aircraft: /boeing|airbus|embraer/i.test(type.typeName ?? "") ? String(type.typeName).trim() : first(type.typeCode) ?? null, off: local(dt.actualTakeOffTime), diverted: diverted || undefined,
   };
 }
