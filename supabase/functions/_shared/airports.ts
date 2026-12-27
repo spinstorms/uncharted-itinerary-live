@@ -7,10 +7,12 @@
 //              Supabase secrets, and without them it is left out. Their rules: no use of their name or logo, no raw copies sold
 //   Finavia    every Finavia airport in Finland, their free Public Flights API; the key FINAVIA_KEY is a Supabase secret, and
 //              without it it is left out. New about once a minute, at most one look every 30 seconds
+//   Swedavia   their ten airports in Sweden, free up to 10,001 looks in 30 days; the key SWEDAVIA_KEY is a Supabase secret, and
+//              without it it is left out
 // and FAA NAS Status: delays for a whole American airport, with the reason. That is never said to be about one flight.
 const MIN = 60_000;
 export type Says = {
-  /** who says so */ by: "Avinor" | "Taoyuan Airport" | "Amsterdam Airport" | "Finavia"; url: string;
+  /** who says so */ by: "Avinor" | "Taoyuan Airport" | "Amsterdam Airport" | "Finavia" | "Swedavia"; url: string;
   gate?: string; belt?: string; terminal?: string; /** check-in desks */ desks?: string;
   /** airport's own clock, "2026-12-27T14:05" */ scheduled?: string; /** a new time */ estimated?: string; /** left, or landed */ done?: string;
   cancelled?: boolean;
@@ -150,6 +152,31 @@ export function fromFinavia(rows: Finavia[], flight: string, dueMs: number): Say
   };
 }
 
+// ---- Sweden: one list for an airport, a direction and a Swedish day ----
+const SWEDEN = new Set("ARN GOT BMA MMX LLA UME OSD VBY RNB KRN".split(" "));
+export function fromSwedavia(list: any[], flight: string, dir: "D" | "A", dueMs: number): Says | null {
+  const ZONE = "Europe/Stockholm", ms = (v: unknown) => (typeof v === "string" ? Date.parse(v) : NaN), at = (v: number) => (Number.isFinite(v) ? clock(v, ZONE) : undefined);
+  const x = (Array.isArray(list) ? list : []).map((f) => (dir === "D" ? f?.departure : f?.arrival)).filter((f) => f
+      // a flight taken out of the timetable stays in their list as "Deleted", now and then next to the real one
+      && f.locationAndStatus?.flightLegStatus !== "DEL" && [f.flightId, ...(f.codeShareData ?? [])].some((n) => same(String(n ?? "")) === same(flight)))
+    .map((f) => ({ f, t: f.departureTime ?? f.arrivalTime ?? {} })).map((r) => ({ ...r, due: ms(r.t.scheduledUtc) })).filter((r) => Math.abs(r.due - dueMs) <= 6 * 60 * MIN)
+    .sort((a, b) => Math.abs(a.due - dueMs) - Math.abs(b.due - dueMs))[0];
+  if (!x) return null;
+  const { f, t, due } = x, l = f.locationAndStatus ?? {}, says = String(l.flightLegStatusEnglish ?? ""), code = l.flightLegStatus;
+  const done = (dir === "D" ? code === "ACT" : code === "LAN") ? ms(t.actualUtc) : NaN;
+  // the newest time is often only in the words, "Estimated 17:26", on the airport's own clock and with no date
+  let soon = ms(t.estimatedUtc);
+  const hm = /^Estimated (\d\d):(\d\d)/.exec(says);
+  if (hm) { const c = clock(due, ZONE); let d = Number(hm[1]) * 60 + Number(hm[2]) - Number(c.slice(11, 13)) * 60 - Number(c.slice(14, 16)); if (d < -6 * 60) d += 24 * 60; if (d > 18 * 60) d -= 24 * 60; soon = due + d * MIN; }
+  const a = f.checkIn?.checkInDeskFrom, b = f.checkIn?.checkInDeskTo;
+  return {
+    by: "Swedavia", url: "https://www.swedavia.com", gate: l.gate || undefined, terminal: String(l.terminal ?? "").replace(/^T(?=\d)/, "") || undefined,
+    belt: dir === "A" ? f.baggage?.baggageClaimUnit || undefined : undefined, desks: dir === "D" && a ? (b && b !== a ? `${a}-${b}` : String(a)) : undefined,
+    // a minute or less off the timetable is no news
+    scheduled: at(due), estimated: !Number.isFinite(done) && Math.abs(soon - due) > MIN ? at(soon) : undefined, done: at(done), cancelled: code === "CAN" || undefined,
+  };
+}
+
 /** what the airport says about this flight leaving or landing there; null: not one of these airports, or it does not list it */
 export async function airportSays(code: string | null | undefined, flight: string, dir: "D" | "A", dueMs: number): Promise<Says | null> {
   if (!code || !Number.isFinite(dueMs)) return null;
@@ -159,6 +186,11 @@ export async function airportSays(code: string | null | undefined, flight: strin
     if (NORWAY.has(code)) return fromAvinor(await keep(code, 3, async () => readAvinor(await text(`https://asrv.avinor.no/XmlFeed/v1.0?airport=${code}&TimeFrom=20&TimeTo=24`, "iso-8859-1"))), flight, dir, dueMs);
     const fi = FINLAND.has(code) ? Deno.env.get("FINAVIA_KEY")?.trim() : "";
     if (fi) return fromFinavia(await keep(`${code} ${dir}`, 2, async () => readFinavia(await text(`https://apigw.finavia.fi/flights/public/v0/flights/${dir === "D" ? "dep" : "arr"}/${code}`, "utf-8", 7000, { app_key: fi }), dir)), flight, dueMs);
+    const se = SWEDEN.has(code) ? Deno.env.get("SWEDAVIA_KEY")?.trim() : "";
+    if (se) {
+      const day = clock(dueMs, "Europe/Stockholm").slice(2, 10).replaceAll("-", ""), q = new URLSearchParams({ filter: `airport eq '${code}' and scheduled eq '${day}' and flightType eq '${dir}'`, count: "1000" });
+      return fromSwedavia(await keep(`${code} ${dir} ${day}`, 4, async () => JSON.parse(await text(`https://api.swedavia.se/flightinfo/v2/query?${q}`, "utf-8", 7000, { "Ocp-Apim-Subscription-Key": se, Accept: "application/json" }))?.flights ?? []), flight, dir, dueMs);
+    }
     if (code === "TPE") return fromTaoyuan(await keep("TPE", 5, () => text("https://www.taoyuan-airport.com/uploads/flightx/a_flight_v4.txt", "big5")), flight, dir, dueMs);
     if (code === "AMS") return fromAmsterdam(await keep(`AMS ${dir} ${same(flight)} ${Math.round(dueMs / (6 * 60 * MIN))}`, 3, () => askAmsterdam(flight, dir, dueMs)), flight, dir, dueMs);
   } catch { /* the airport's site is down: the other data stands */ }
