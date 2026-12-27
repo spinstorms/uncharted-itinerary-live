@@ -20,7 +20,7 @@
     * { box-sizing: border-box; }
     html { background: var(--bg); }
     body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--ink); -webkit-text-size-adjust: 100%; }
-    .photo { position: absolute; inset: 0 0 auto 0; height: 440px; background-size: cover; background-position: center; opacity: 0; transition: opacity .6s; }
+    .photo { position: absolute; inset: 0 0 auto 0; height: var(--photo, 480px); background-size: cover; background-position: center; opacity: 0; transition: opacity .6s; }
     .photo.on { opacity: 1; }
     .photo::after { content: ""; position: absolute; inset: 0 0 -1px 0; background: linear-gradient(to bottom, rgba(10,16,36,.38) 0%, rgba(10,16,36,0) 28%, rgba(10,16,36,.5) 78%, rgba(10,16,36,.5) 100%); }
     main { position: relative; max-width: 560px; margin: 0 auto; padding: max(18px, env(safe-area-inset-top)) 18px 40px; }
@@ -181,6 +181,13 @@
       </div>
     </section>
   </main>
+  <script>
+    // the photo always ends just below the countdown, however many lines the title takes
+    (function () {
+      var top = document.querySelector('.top'), fit = function () { document.documentElement.style.setProperty('--photo', Math.max(440, top.offsetTop + top.offsetHeight + 48) + 'px'); };
+      if (window.ResizeObserver) new ResizeObserver(fit).observe(top); else addEventListener('load', fit);
+    })();
+  </script>
   <script src="/assets/flight/core.js?v=4"></script>
   <script src="/assets/flight/page.js?v=17"></script>
 </body>
