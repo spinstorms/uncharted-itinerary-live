@@ -1,1 +1,1470 @@
-{"google":{},"tripadvisor":{},"searched":[]}
+{
+ "google": {
+  "marriott-puerto-vallarta-resort-spa": {
+   "rating": 4.6,
+   "reviewCount": 4667,
+   "name": "CasaMagna Marriott Puerto Vallarta Resort & Spa",
+   "source_url": "https://www.weddingwire.com/reviews/casamagna-marriott-puerto-vallarta-resort-spa-puerto-vallarta-jalisco/0bed2379db5c9542.html",
+   "checked": "2026-12-27"
+  },
+  "camp-ripan": {
+   "rating": 4.2,
+   "reviewCount": 2752,
+   "name": "Camp Ripan",
+   "source_url": "https://wanderlog.com/place/details/399085/camp-ripan",
+   "checked": "2026-12-27"
+  },
+  "cascioni-eco-retreat": {
+   "rating": 5.0,
+   "reviewCount": 61,
+   "name": "Cascioni Eco Retreat",
+   "source_url": "https://www.enprimeurclub.com/hotels/cascioni-eco-retreat-arzachena-hotel",
+   "checked": "2026-12-27"
+  },
+  "shamwari-long-lee-manor": {
+   "rating": 4.8,
+   "reviewCount": 704,
+   "name": "Shamwari Long Lee Manor",
+   "source_url": "https://www.enprimeurclub.com/hotels/shamwari-long-lee-manor-paterson",
+   "checked": "2026-12-27"
+  },
+  "icehotel": {
+   "rating": 4.5,
+   "reviewCount": 4933,
+   "name": "ICEHOTEL",
+   "source_url": "https://wanderlog.com/place/details/387975",
+   "checked": "2026-12-27"
+  }
+ },
+ "tripadvisor": {
+  "moxy-troms": {
+   "rating": 3.7,
+   "reviewCount": 117,
+   "name": "Moxy Tromso",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g190475-d25378697-Reviews-Moxy_Tromso-Tromso_Troms_Northern_Norway.html",
+   "checked": "2026-12-27"
+  },
+  "lovella-negra-mountain": {
+   "rating": 4.5,
+   "reviewCount": 21,
+   "name": "L'Ovella Negra Mountain Lodge",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g2385312-d17538166-Reviews-L_Ovella_Negra_Mountain_Lodge-Canillo_Canillo_Parish.html",
+   "checked": "2026-12-27"
+  },
+  "lindner-hotel-vienna-am-belvedere": {
+   "rating": 4.1,
+   "reviewCount": 2087,
+   "name": "Lindner Vienna Am Belvedere, Part Of Jdv By Hyatt",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g190454-d668721-Reviews-or20-Lindner_Vienna_Am_Belvedere_Part_Of_Jdv_By_Hyatt-Vienna.html",
+   "checked": "2026-12-27"
+  },
+  "craggy-range-luxury-vineyard-retreat": {
+   "rating": 4.9,
+   "reviewCount": 398,
+   "name": "Craggy Range",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g1556973-d2515901-Reviews-Craggy_Range-Havelock_North_Hawke_s_Bay_Region_North_Island.html",
+   "checked": "2026-12-27"
+  },
+  "hyatt-place-bangkok-sukhumvit": {
+   "rating": 4.4,
+   "reviewCount": 1239,
+   "name": "Hyatt Place Bangkok Sukhumvit 24",
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g293916-d12918754-Reviews-Hyatt_Place_Bangkok_Sukhumvit_24-Bangkok.html",
+   "checked": "2026-12-27"
+  },
+  "chuini-zanzibar-beach-lodge": {
+   "rating": 4.3,
+   "reviewCount": 147,
+   "name": "Chuini Zanzibar Lodge",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g1170757-d648094-Reviews-Chuini_Zanzibar_Lodge-Bububu_Zanzibar_Island_Zanzibar_Archipelago.html",
+   "checked": "2026-12-27"
+  },
+  "doubletree-by-hilton-bodrum-isil-club-all-inclusive-resort": {
+   "rating": 4.4,
+   "reviewCount": 2075,
+   "name": "DoubleTree by Hilton Bodrum Isil Club Resort",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g298663-d296937-Reviews-or20-Doubletree_by_Hilton_Bodrum_Isil_Club_Resort-Torba_Bodrum_District_Mugla_Province_.html",
+   "checked": "2026-12-27"
+  },
+  "four-points-by-sheraton-dar-es-salaam-new-africa": {
+   "rating": 4.2,
+   "reviewCount": 739,
+   "name": "Four Points by Sheraton Dar es Salaam New Africa",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g293748-d305500-Reviews-Four_Points_by_Sheraton_Dar_es_Salaam_New_Africa-Dar_es_Salaam_Dar_Es_Salaam_Region.html",
+   "checked": "2026-12-27"
+  },
+  "holiday-inn-express-jamaica-jfk-airtrain-nyc": {
+   "rating": 2.3,
+   "reviewCount": 63,
+   "name": "Holiday Inn Express Jamaica - JFK AirTrain - NYC by IHG",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g47962-d21315687-Reviews-Holiday_Inn_Express_Jamaica_Jfk_Airtrain_Nyc_By_IHG-Jamaica_Queens_New_York.html",
+   "checked": "2026-12-27"
+  },
+  "holiday-inn-express-madrid-airport": {
+   "rating": 3.6,
+   "reviewCount": 73,
+   "name": "Holiday Inn Express Madrid - Airport by IHG",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g187514-d24880931-Reviews-Holiday_Inn_Express_Madrid_Airport_By_IHG-Madrid.html",
+   "checked": "2026-12-27"
+  },
+  "hyatt-place-new-taipei-xinzhuang": {
+   "rating": 4.3,
+   "reviewCount": 213,
+   "name": "Hyatt Place New Taipei City Xinzhuang",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g1432365-d25267593-Reviews-Hyatt_Place_New_Taipei_City_Xinzhuang-New_Taipei.html",
+   "checked": "2026-12-27"
+  },
+  "hotel-hacienda-de-abajo-la-palma": {
+   "rating": 4.8,
+   "reviewCount": 923,
+   "name": "Hotel Hacienda De Abajo",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g1177806-d3577949-Reviews-Hotel_Hacienda_De_Abajo-Tazacorte_La_Palma_Canary_Islands.html",
+   "checked": "2026-12-27"
+  },
+  "iberostar-grand-el-mirador-tenerife": {
+   "rating": 4.8,
+   "reviewCount": 3998,
+   "name": "JOIA El Mirador by Iberostar",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g662606-d1141708-Reviews-JOIA_El_Mirador_by_Iberostar-Costa_Adeje_Adeje_Tenerife_Canary_Islands.html",
+   "checked": "2026-12-27"
+  },
+  "iberostar-selection-sabila-tenerife": {
+   "rating": 4.7,
+   "reviewCount": 4238,
+   "name": "Iberostar Selection Sabila",
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g662606-d291408-Reviews-Iberostar_Selection_Sabila-Costa_Adeje_Adeje_Tenerife_Canary_Islands.html",
+   "checked": "2026-12-27"
+  },
+  "jardines-de-nivaria-tenerife": {
+   "rating": 4.7,
+   "reviewCount": 5952,
+   "name": "Jardines de Nivaria - ADRIAN Hoteles",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g662606-d283869-Reviews-Jardines_de_Nivaria_ADRIAN_Hoteles-Costa_Adeje_Adeje_Tenerife_Canary_Islands.html",
+   "checked": "2026-12-27"
+  },
+  "paradisus-gran-canaria": {
+   "rating": 4.7,
+   "reviewCount": 2123,
+   "name": "Paradisus Gran Canaria",
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g562818-d238899-Reviews-Paradisus_Gran_Canaria-San_Agustin_Maspalomas_San_Bartolome_de_Tirajana_Gran_Canaria_Ca.html",
+   "checked": "2026-12-27"
+  },
+  "riu-arecas-tenerife": {
+   "rating": 4.4,
+   "reviewCount": 3892,
+   "name": "Hotel Riu Arecas",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g662606-d500086-Reviews-Hotel_Riu_Arecas-Costa_Adeje_Adeje_Tenerife_Canary_Islands.html",
+   "checked": "2026-12-27"
+  },
+  "riu-palace-maspalomas-gran-canaria": {
+   "rating": 4.6,
+   "reviewCount": 4259,
+   "name": "Hotel Riu Palace Maspalomas",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g562819-d238913-Reviews-Hotel_Riu_Palace_Maspalomas-Playa_del_Ingles_Maspalomas_San_Bartolome_de_Tirajana_Gran_.html",
+   "checked": "2026-12-27"
+  },
+  "roca-nivaria-gh-tenerife": {
+   "rating": 4.6,
+   "reviewCount": 6091,
+   "name": "Roca Nivaria Gran Hotel - Adrian Hoteles",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g2180527-d585074-Reviews-Roca_Nivaria_Gran_Hotel_Adrian_Hoteles-Playa_Paraiso_Adeje_Tenerife_Canary_Islands.html",
+   "checked": "2026-12-27"
+  },
+  "secrets-lanzarote-resort-and-spa": {
+   "rating": 4.3,
+   "reviewCount": 10384,
+   "name": "Secrets Lanzarote Resort & Spa",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g673239-d282759-Reviews-or10-Secrets_Lanzarote_Resort_Spa-Puerto_Calero_Lanzarote_Canary_Islands.html",
+   "checked": "2026-12-27"
+  },
+  "atrio-caceres": {
+   "rating": 4.7,
+   "reviewCount": 449,
+   "name": "Atrio Restaurante Hotel Relais & Chateaux",
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g227852-d2012271-Reviews-Atrio_Restaurante_Hotel_Relais_Chateaux-Caceres_Province_of_Caceres_Extremadura.html",
+   "checked": "2026-12-27"
+  },
+  "de-leurope-amsterdam": {
+   "rating": 4.6,
+   "reviewCount": 2227,
+   "name": "De L'Europe Amsterdam",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g188590-d232492-Reviews-or20-De_L_Europe_Amsterdam-Amsterdam_North_Holland_Province.html",
+   "checked": "2026-12-27"
+  },
+  "hotel-and-spa-du-castellet": {
+   "rating": 4.6,
+   "reviewCount": 947,
+   "name": "Hotel et Spa du Castellet",
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g1596637-d279305-Reviews-Hotel_et_Spa_du_Castellet-Le_Castellet_Var_Provence_Alpes_Cote_d_Azur.html",
+   "checked": "2026-12-27"
+  },
+  "la-bastide-de-gordes": {
+   "rating": 4.6,
+   "reviewCount": 624,
+   "name": "Airelles La Bastide, Gordes",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g187248-d239230-Reviews-La_Bastide-Gordes_Luberon_Vaucluse_Provence_Alpes_Cote_d_Azur.html",
+   "checked": "2026-12-27"
+  },
+  "le-couvent-des-minimes-un-hotel-and-spa-loccitane-en-provenc": {
+   "rating": 4.5,
+   "reviewCount": 168,
+   "name": "Le Couvent des Minimes Hotel & Spa L'Occitane",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g445022-d1006736-Reviews-Le_Couvent_Des_Minimes_Hotel_Spa_L_Occitane-Mane_Alpes_de_Haute_Provence_Provence_Alpe.html",
+   "checked": "2026-12-27"
+  },
+  "macakizi-bodrum": {
+   "rating": 4.4,
+   "reviewCount": 231,
+   "name": "Macakizi Hotel Bodrum",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g298660-d307427-Reviews-Macakizi_Hotel_Bodrum-Golturkbuku_Bodrum_District_Mugla_Province_Turkish_Aegean_Coast.html",
+   "checked": "2026-12-27"
+  },
+  "schloss-elmau-luxury-spa-retreat-and-cultural-hideaway": {
+   "rating": 4.7,
+   "reviewCount": 1283,
+   "name": "Schloss Elmau",
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g1184802-d968821-Reviews-Schloss_Elmau-Elmau_Upper_Bavaria_Bavaria.html",
+   "checked": "2026-12-27"
+  },
+  "villa-treville-positano": {
+   "rating": 4.8,
+   "reviewCount": 269,
+   "name": "Villa Tre Ville",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g194863-d3853410-Reviews-Villa_Tre_Ville-Positano_Amalfi_Coast_Province_of_Salerno_Campania.html",
+   "checked": "2026-12-27"
+  },
+  "airelles-saint-tropez-chateau-de-la-messardiere": {
+   "rating": 4.6,
+   "reviewCount": 657,
+   "name": "Airelles Chateau de la Messardiere",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g187242-d197819-Reviews-Airelles_Chateau_de_la_Messardiere-Saint_Tropez_French_Riviera_Cote_d_Azur_Provence_Alp.html",
+   "checked": "2026-12-27"
+  },
+  "chateau-richeux-les-maisons-de-bricourt": {
+   "rating": 4.6,
+   "reviewCount": 489,
+   "name": "Chateau Richeux",
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g196526-d531421-Reviews-Chateau_Richeux-Cancale_Ille_et_Vilaine_Brittany.html",
+   "checked": "2026-12-27"
+  },
+  "como-laucala-island-fiji": {
+   "rating": 4.9,
+   "reviewCount": 65,
+   "name": "COMO Laucala Island",
+   "url": "https://www.tripadvisor.in/Hotel_Review-g308245-d4076440-Reviews-COMO_Laucala_Island-Laucala_Island.html",
+   "checked": "2026-12-27"
+  },
+  "corinthia-grand-hotel-astoria-brussels": {
+   "rating": 4.6,
+   "reviewCount": 43,
+   "name": "Corinthia Grand Hotel Astoria",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g188644-d206700-Reviews-Corinthia_Grand_Hotel_Astoria-Brussels.html",
+   "checked": "2026-12-27"
+  },
+  "das-edelweiss": {
+   "rating": 4.8,
+   "reviewCount": 406,
+   "name": "Das Edelweiss Salzburg Mountain Resort",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g808078-d953293-Reviews-Das_Edelweiss_Salzburg_Mountain_Resort-Grossarl_Austrian_Alps.html",
+   "checked": "2026-12-27"
+  },
+  "das-kranzbach-hotel-and-wellness-retreat": {
+   "rating": 4.5,
+   "reviewCount": 867,
+   "name": "Das Kranzbach",
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g1053583-d1199323-Reviews-Das_Kranzbach-Krun_Upper_Bavaria_Bavaria.html",
+   "checked": "2026-12-27"
+  },
+  "family-nature-resort-moar-gut": {
+   "rating": 4.8,
+   "reviewCount": 227,
+   "name": "Familien Natur Resort Moar Gut",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g808078-d1868331-Reviews-Familien_Natur_Resort_Moar_Gut-Grossarl_Austrian_Alps.html",
+   "checked": "2026-12-27"
+  },
+  "xinalani": {
+   "rating": 4.7,
+   "reviewCount": 343,
+   "name": "Xinalani Yoga Retreat Mexico",
+   "url": "https://www.tripadvisor.com/Hotel_Feature-g13157762-d2098104-zft9169-Xinalani_Yoga_Retreat_Mexico.html",
+   "checked": "2026-12-27"
+  },
+  "gut-steinbach-hotel-chalets-spa": {
+   "rating": 4.6,
+   "reviewCount": 468,
+   "name": "Relais & Chateaux Gut Steinbach Hotel und Chalets",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g651826-d654844-Reviews-Relais_Chateaux_Gut_Steinbach_Hotel_Und_Chalets-Reit_im_Winkl_Upper_Bavaria_Bavaria.html",
+   "checked": "2026-12-27"
+  },
+  "la-maison": {
+   "rating": 4.8,
+   "reviewCount": 765,
+   "name": "La Maison Hotel",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g198638-d6755781-Reviews-or10-La_Maison_Hotel-SaarLouis_Saarland.html",
+   "checked": "2026-12-27"
+  },
+  "le-tahaa-pearl-resorts": {
+   "rating": 4.7,
+   "reviewCount": 2488,
+   "name": "Le Taha'a By Pearl Resorts",
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g309693-d309929-Reviews-Le_Taha_a_By_Pearl_Resorts-Tahaa_Society_Islands.html",
+   "checked": "2026-12-27"
+  },
+  "parkhotel-egerner-hofe": {
+   "rating": 4.6,
+   "reviewCount": 192,
+   "name": "Parkhotel Egerner Hoefe",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g198563-d239064-Reviews-Parkhotel_Egerner_Hoefe-Rottach_Egern_Upper_Bavaria_Bavaria.html",
+   "checked": "2026-12-27"
+  },
+  "patrick-hellmann-schlosshotel": {
+   "rating": 4.5,
+   "reviewCount": 1123,
+   "name": "Schlosshotel Berlin by Patrick Hellmann",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g187323-d199421-Reviews-or20-Schlosshotel_Berlin_By_Patrick_Hellmann-Berlin.html",
+   "checked": "2026-12-27"
+  },
+  "le-chateau-de-beaulieu": {
+   "rating": 4.0,
+   "reviewCount": 124,
+   "name": "Le Château de Beaulieu",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g673651-d630263-Reviews-Le_Chateau_de_Beaulieu-Busnes_Pas_de_Calais_Hauts_de_France.html",
+   "checked": "2026-12-27"
+  },
+  "rio-perdido": {
+   "rating": 4.9,
+   "reviewCount": 1550,
+   "name": "Rio Perdido Hotel & Thermal River",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g309237-d4961608-Reviews-or315-Rio_Perdido_Hotel_Thermal_River-Bagaces_Province_of_Guanacaste.html",
+   "checked": "2026-12-27"
+  },
+  "rocco-forte-charles-hotel": {
+   "rating": 4.7,
+   "reviewCount": 2385,
+   "name": "The Charles Hotel",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g187309-d656270-Reviews-or1210-The_Charles_Hotel-Munich_Upper_Bavaria_Bavaria.html",
+   "checked": "2026-12-27"
+  },
+  "seesteg-norderney": {
+   "rating": 4.5,
+   "reviewCount": 85,
+   "name": "Hotel Seesteg",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g198599-d1795995-Reviews-Hotel_Seesteg-Norderney_Lower_Saxony.html",
+   "checked": "2026-12-27"
+  },
+  "severins-the-alpine-retreat": {
+   "rating": 4.8,
+   "reviewCount": 29,
+   "name": "Severin*s - The Alpine Retreat",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g262035-d11899234-Reviews-Severin_s_The_Alpine_Retreat-Lech_Vorarlberg_Austrian_Alps.html",
+   "checked": "2026-12-27"
+  },
+  "rosewood-washington-dc": {
+   "rating": 4.6,
+   "reviewCount": 535,
+   "name": "Rosewood Washington DC",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g28970-d3533199-Reviews-or20-Rosewood_Washington_DC-Washington_DC_District_of_Columbia.html",
+   "checked": "2026-12-27"
+  },
+  "spa-and-golf-hotel-weimarer-land": {
+   "rating": 4.6,
+   "reviewCount": 447,
+   "name": "Spa & GolfResort Weimarer Land",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g2615063-d4196260-Reviews-Spa_GolfResort_Weimarer_Land-Blankenhain_Thuringia.html",
+   "checked": "2026-12-27"
+  },
+  "vitalhotel-alter-meierhof": {
+   "rating": 4.3,
+   "reviewCount": 498,
+   "name": "Alter Meierhof",
+   "url": "https://tripadvisor.com/Hotel_Review-g198450-d236641-Reviews-Vitalhotel_Alter_Meierhof-Glucksburg_Schleswig_Holstein.html",
+   "checked": "2026-12-27"
+  },
+  "wellness-and-sport-hotel-jagdhof": {
+   "rating": 4.9,
+   "reviewCount": 1882,
+   "name": "Wellness- & Sporthotel Jagdhof",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g641948-d664233-Reviews-Wellness_Sporthotel_Jagdhof-Rohrnbach_Lower_Bavaria_Bavaria.html",
+   "checked": "2026-12-27"
+  },
+  "enowa-yufu": {
+   "rating": 5.0,
+   "reviewCount": 10,
+   "name": "Enowa Yufuin",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g1023445-d26491779-Reviews-Enowa_Yufuin-Yufu_Oita_Prefecture_Kyushu.html",
+   "checked": "2026-12-27"
+  },
+  "grand-hotel-victoria": {
+   "rating": 4.7,
+   "reviewCount": 219,
+   "name": "Grand Hotel Victoria Concept & Spa",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g194821-d239208-Reviews-or10-Grand_Hotel_Victoria_Concept_Spa-Menaggio_Lake_Como_Lombardy.html",
+   "checked": "2026-12-27"
+  },
+  "la-foresteria-planeta-estate": {
+   "rating": 4.6,
+   "reviewCount": 508,
+   "name": "La Foresteria",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g666980-d2075030-Reviews-La_Foresteria_Planeta_Il_Resort-Menfi_Province_of_Agrigento_Sicily.html",
+   "checked": "2026-12-27"
+  },
+  "la-nauve": {
+   "rating": 4.9,
+   "reviewCount": 119,
+   "name": "La Nauve Hôtel et Jardin",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g187205-d26221692-Reviews-La_Nauve_Hotel_Et_Jardin-Cognac_Charente_Nouvelle_Aquitaine.html",
+   "checked": "2026-12-27"
+  },
+  "la-reserve-geneve": {
+   "rating": 4.6,
+   "reviewCount": 1132,
+   "name": "La Reserve - Hotel, Spa and Villa",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g1190139-d228195-Reviews-La_Reserve_Hotel_Spa_And_Villa-Bellevue_Geneva.html",
+   "checked": "2026-12-27"
+  },
+  "acro-suites": {
+   "rating": 4.2,
+   "reviewCount": 152,
+   "name": "Acro Suites A Wellbeing Resort",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g8242451-d19484814-Reviews-Acro_Suites_A_Wellbeing_Resort-Mononaftis_Crete.html",
+   "checked": "2026-12-27"
+  },
+  "bisma-eight-ubud": {
+   "rating": 4.8,
+   "reviewCount": 1547,
+   "name": "Bisma Eight",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g297701-d7376123-Reviews-Bisma_Eight-Ubud_Gianyar_Regency_Bali.html",
+   "checked": "2026-12-27"
+  },
+  "boheme-mykonos-town": {
+   "rating": 4.8,
+   "reviewCount": 651,
+   "name": "Boheme Hotel, an SLH Hotel",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g662620-d518419-Reviews-Boheme_Hotel_an_SLH_Hotel-Mykonos_Town_Mykonos_Cyclades_South_Aegean.html",
+   "checked": "2026-12-27"
+  },
+  "golden-rock-inn-nevis": {
+   "rating": 4.8,
+   "reviewCount": 271,
+   "name": "Golden Rock Inn",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g3221453-d148261-Reviews-Golden_Rock_Inn-Gingerland_Nevis_St_Kitts_and_Nevis.html",
+   "checked": "2026-12-27"
+  },
+  "hotel-sainte-victoire-vauvenargues": {
+   "rating": 4.7,
+   "reviewCount": 112,
+   "name": "Hotel Sainte Victoire",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g644140-d17759215-Reviews-Hotel_Sainte_Victoire-Vauvenargues_Aix_en_Provence_Bouches_du_Rhone_Provence_Alpes_Co.html",
+   "checked": "2026-12-27"
+  },
+  "istoria-hotel": {
+   "rating": 4.9,
+   "reviewCount": 182,
+   "name": "Istoria Hotel",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g657830-d14168929-Reviews-Istoria_Hotel-Perivolos_Santorini_Cyclades_South_Aegean.html",
+   "checked": "2026-12-27"
+  },
+  "origins-floral-lodge": {
+   "rating": 4.8,
+   "reviewCount": 135,
+   "name": "Origins Lodge",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g666791-d13426655-Reviews-Origins_Lodge-Bijagua_de_Upala_Province_of_Alajuela.html",
+   "checked": "2026-12-27"
+  },
+  "sextantio": {
+   "rating": 4.5,
+   "reviewCount": 1073,
+   "name": "Sextantio Albergo Diffuso",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g1061123-d1047747-Reviews-or10-Sextantio_Albergo_Diffuso-Santo_Stefano_di_Sessanio_Province_of_L_Aquila_Abruzzo.html",
+   "checked": "2026-12-27"
+  },
+  "sundance-resort": {
+   "rating": 4.4,
+   "reviewCount": 879,
+   "name": "Sundance Mountain Resort",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g57140-d116058-Reviews-Sundance_Mountain_Resort-Sundance_Utah.html",
+   "checked": "2026-12-27"
+  },
+  "urso": {
+   "rating": 4.6,
+   "reviewCount": 859,
+   "name": "URSO Hotel & Spa A Small Luxury Hotel of the World",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g187514-d6895631-Reviews-URSO_Hotel_Spa_A_Small_Luxury_Hotel_Of_The_World-Madrid.html",
+   "checked": "2026-12-27"
+  },
+  "villa-fontelunga": {
+   "rating": 4.8,
+   "reviewCount": 476,
+   "name": "Fontelunga Hotel & Villas",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g737118-d233537-Reviews-Fontelunga_Hotel_Villas-Foiano_della_Chiana_Province_of_Arezzo_Tuscany.html",
+   "checked": "2026-12-27"
+  },
+  "villa-le-prata-residenza-del-vescovo": {
+   "rating": 4.9,
+   "reviewCount": 110,
+   "name": "Villa Le Prata",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g635634-d1426366-Reviews-Villa_Le_Prata-Montalcino_Tuscany.html",
+   "checked": "2026-12-27"
+  },
+  "balzac": {
+   "rating": 4.8,
+   "reviewCount": 230,
+   "name": "Hôtel Balzac Paris & Spa Ikoï",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g187147-d194305-Reviews-Hotel_Balzac_Paris_Spa_Ikoi-Paris_Ile_de_France.html",
+   "checked": "2026-12-27"
+  },
+  "boca-de-agua-bacalar": {
+   "rating": 4.8,
+   "reviewCount": 117,
+   "name": "Boca de Agua",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g1202648-d27120171-Reviews-Boca_De_Agua-Bacalar_Yucatan_Peninsula.html",
+   "checked": "2026-12-27"
+  },
+  "castillo-del-buen-amor": {
+   "rating": 4.6,
+   "reviewCount": 1734,
+   "name": "Posada Real Castillo de Buen Amor",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g1072428-d565510-Reviews-Posada_Real_Castillo_de_Buen_Amor-Villanueva_de_Canedo_Province_of_Salamanca_Castile_a.html",
+   "checked": "2026-12-27"
+  },
+  "les-hortensias-du-lac-fontenille-collection": {
+   "rating": 4.6,
+   "reviewCount": 519,
+   "name": "Les Hortensias du Lac",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g425002-d324780-Reviews-Les_Hortensias_du_Lac-Soorts_Hossegor_Landes_Nouvelle_Aquitaine.html",
+   "checked": "2026-12-27"
+  },
+  "morgans-rock-reserve-ecolodge": {
+   "rating": 4.7,
+   "reviewCount": 634,
+   "name": "Morgan's Rock Reserve and Ecolodge, an SLH Hotel",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g8399954-d504689-Reviews-Morgan_s_Rock_Reserve_and_Ecolodge_an_SLH_Hotel-Playa_Ocotal_San_Juan_del_Sur_Rivas_De.html",
+   "checked": "2026-12-27"
+  },
+  "nay-palad-hideaway-siargao": {
+   "rating": 4.9,
+   "reviewCount": 197,
+   "name": "Nay Palad Hideaway",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g674645-d3652000-Reviews-Nay_Palad_Hideaway-Siargao_Island_Surigao_del_Norte_Province_Mindanao.html",
+   "checked": "2026-12-27"
+  },
+  "timbers-kauai-ocean-club-residences": {
+   "rating": 4.7,
+   "reviewCount": 190,
+   "name": "Timbers Kaua'i - Ocean Club & Residences",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g60623-d14898026-Reviews-or50-Timbers_Kaua_i_Ocean_Club_Residences-Lihue_Kauai_Hawaii.html",
+   "checked": "2026-12-27"
+  },
+  "beaverbrook-town-house": {
+   "rating": 4.6,
+   "reviewCount": 57,
+   "name": "Beaverbrook Townhouse",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g186338-d8605005-Reviews-or30-Beaverbrook_Townhouse-London_England.html",
+   "checked": "2026-12-27"
+  },
+  "cap-menorca": {
+   "rating": 3.4,
+   "reviewCount": 35,
+   "name": "Cap Menorca Relais et Chateaux",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g652119-d28102037-Reviews-Cap_Menorca_Relais_Et_Chateaux-Alaior_Menorca_Balearic_Islands.html",
+   "checked": "2026-12-27"
+  },
+  "hideaway-hotel-montestyria-chalets-suiten": {
+   "rating": 5.0,
+   "reviewCount": 55,
+   "name": "Hotel Montestyria Mariazell",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g285707-d25198095-Reviews-Hotel_Montestyria_Mariazell-Mariazell_Styria.html",
+   "checked": "2026-12-27"
+  },
+  "hotel-marthof-basel": {
+   "rating": 4.4,
+   "reviewCount": 137,
+   "name": "Hotel Marthof",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g188049-d23341045-Reviews-or20-Hotel_Marthof-Basel.html",
+   "checked": "2026-12-27"
+  },
+  "hotel-sureno": {
+   "rating": 4.7,
+   "reviewCount": 49,
+   "name": "Hotel Sureño Yucatán",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g150811-d25219128-Reviews-Hotel_Sureno_Yucatan-Merida_Yucatan_Peninsula.html",
+   "checked": "2026-12-27"
+  },
+  "myconian-panoptis-escape": {
+   "rating": 4.9,
+   "reviewCount": 132,
+   "name": "Panoptis Escape",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g4327604-d19910288-Reviews-Panoptis_Escape-Elia_Mykonos_Cyclades_South_Aegean.html",
+   "checked": "2026-12-27"
+  },
+  "pnoe-breathing-life": {
+   "rating": 4.9,
+   "reviewCount": 295,
+   "name": "Pnoé Breathing Life",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g3218366-d25083720-Reviews-Pnoe_Breathing_Life-Karteros_Crete.html",
+   "checked": "2026-12-27"
+  },
+  "post-lech-arlberg": {
+   "rating": 4.1,
+   "reviewCount": 148,
+   "name": "Gasthof Post Lech",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g262035-d262807-Reviews-Gasthof_Post_Lech-Lech_Vorarlberg_Austrian_Alps.html",
+   "checked": "2026-12-27"
+  },
+  "teranka-formentera": {
+   "rating": 4.8,
+   "reviewCount": 116,
+   "name": "Teranka",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g1188762-d24086837-Reviews-Teranka-Es_Calo_Formentera_Balearic_Islands.html",
+   "checked": "2026-12-27"
+  },
+  "the-comodo-bad-gastein": {
+   "rating": 4.2,
+   "reviewCount": 44,
+   "name": "The Cōmodo",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g580116-d26103470-Reviews-The_Comodo-Bad_Gastein_Austrian_Alps.html",
+   "checked": "2026-12-27"
+  },
+  "pillows-grand-boutique-hotel-ter-borch-zwolle": {
+   "rating": 4.8,
+   "reviewCount": 585,
+   "name": "Pillows Grand Boutique Hotel Ter Borch",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g188611-d652941-Reviews-Pillows_Grand_Boutique_Hotel_Ter_Borch-Zwolle_Overijssel_Province.html",
+   "checked": "2026-12-27"
+  },
+  "revivo-wellness-resort-nusa-dua-bali": {
+   "rating": 4.9,
+   "reviewCount": 282,
+   "name": "REVĪVŌ Wellness Resorts",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g14121408-d14074576-Reviews-REVIVO_Wellness_Resort_Nusa_Dua_Bali-Benoa_South_Kuta_Bali.html",
+   "checked": "2026-12-27"
+  },
+  "rio-sagrado-a-belmond-hotel": {
+   "rating": 4.8,
+   "reviewCount": 1311,
+   "name": "Rio Sagrado, A Belmond Hotel, Sacred Valley",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g294321-d1598993-Reviews-Rio_Sagrado_A_Belmond_Hotel_Sacred_Valley-Urubamba_Sacred_Valley_Cusco_Region.html",
+   "checked": "2026-12-27"
+  },
+  "shishi-iwa-house-karuizawa": {
+   "rating": 4.9,
+   "reviewCount": 9,
+   "name": "Shishi-Iwa House",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g325581-d15662662-Reviews-Shishi_Iwa_House-Karuizawa_machi_Kitasaku_gun_Nagano_Prefecture_Koshinetsu_Chubu.html",
+   "checked": "2026-12-27"
+  },
+  "walaker-hotel": {
+   "rating": 4.8,
+   "reviewCount": 576,
+   "name": "Walaker Hotell",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g635650-d621206-Reviews-Walaker_Hotell-Solvorn_Luster_Municipality_Sogn_og_Fjordane_Western_Norway.html",
+   "checked": "2026-12-27"
+  },
+  "hotel-bellevue-palace-bern": {
+   "rating": 4.7,
+   "reviewCount": 1608,
+   "name": "Bellevue Palace",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g188052-d236358-Reviews-Bellevue_Palace-Bern_Bern_Mittelland_District_Canton_of_Bern.html",
+   "checked": "2026-12-27"
+  },
+  "hotel-eiger-murren": {
+   "rating": 4.9,
+   "reviewCount": 1314,
+   "name": "Eiger Murren Swiss Quality Hotel",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g188084-d252429-Reviews-Eiger_Murren_Swiss_Quality_Hotel-Murren_Jungfrau_Region_Bernese_Oberland_Canton_of_Bern.html",
+   "checked": "2026-12-27"
+  },
+  "rooms-hotel-tbilisi": {
+   "rating": 4.6,
+   "reviewCount": 1300,
+   "name": "Rooms Hotel",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g294195-d7171589-Reviews-Rooms_Hotel-Tbilisi.html",
+   "checked": "2026-12-27"
+  },
+  "taj-nadesar-palace-varanasi": {
+   "rating": 4.9,
+   "reviewCount": 984,
+   "name": "Taj Nadesar Palace",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g297685-d1235764-Reviews-Taj_Nadesar_Palace_Varanasi-Varanasi_Varanasi_District_Uttar_Pradesh.html",
+   "checked": "2026-12-27"
+  },
+  "the-oberoi-beach-resort-mauritius": {
+   "rating": 4.9,
+   "reviewCount": 2537,
+   "name": "The Oberoi Beach Resort, Mauritius",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g488101-d302546-Reviews-or740-The_Oberoi_Beach_Resort_Mauritius-Balaclava.html",
+   "checked": "2026-12-27"
+  },
+  "verno-house": {
+   "rating": 4.7,
+   "reviewCount": 78,
+   "name": "Verno House Budapest Vignette Collection by IHG",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g274887-d2156366-Reviews-Verno_House_Budapest_Vignette_Collection_by_IHG-Budapest_Central_Hungary.html",
+   "checked": "2026-12-27"
+  },
+  "el-cielo-resort-valle-de-guadalupe": {
+   "rating": 4.7,
+   "reviewCount": 818,
+   "name": "El Cielo Resort",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g6755849-d13276702-Reviews-or40-El_Cielo_Resort-Ejido_El_Porvenir_Valle_de_Guadalupe_Ensenada_Municipality_Baja.html",
+   "checked": "2026-12-27"
+  },
+  "erosantorini": {
+   "rating": 5.0,
+   "reviewCount": 4,
+   "name": "Erosantorini Estate",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g968383-d23151776-Reviews-Erosantorini_Estate-Mesaria_Santorini_Cyclades_South_Aegean.html",
+   "checked": "2026-12-27"
+  },
+  "georges-blanc": {
+   "rating": 4.4,
+   "reviewCount": 1475,
+   "name": "Georges Blanc Parc & Spa",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g1026920-d251418-Reviews-Georges_Blanc_Parc_Spa-Vonnas_Ain_Auvergne_Rhone_Alpes.html",
+   "checked": "2026-12-27"
+  },
+  "hotel-eden-dorchester-collection": {
+   "rating": 4.8,
+   "reviewCount": 385,
+   "name": "Hotel Eden",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g187791-d191331-Reviews-or10-Hotel_Eden-Rome_Lazio.html",
+   "checked": "2026-12-27"
+  },
+  "hotel-motto-vienna": {
+   "rating": 4.6,
+   "reviewCount": 159,
+   "name": "Hotel Motto",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g190454-d23585844-Reviews-Hotel_Motto-Vienna.html",
+   "checked": "2026-12-27"
+  },
+  "hotel-principe-di-savoia-dorchester-collection": {
+   "rating": 4.6,
+   "reviewCount": 2507,
+   "name": "Principe di Savoia",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g187849-d194975-Reviews-Principe_di_Savoia-Milan_Lombardy.html",
+   "checked": "2026-12-27"
+  },
+  "bottleworks-hotel-indianapolis": {
+   "rating": 4.9,
+   "reviewCount": 526,
+   "name": "Bottleworks Hotel",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g37209-d21513026-Reviews-Bottleworks_Hotel-Indianapolis_Indiana.html",
+   "checked": "2026-12-27"
+  },
+  "boutiquehotel-blaue-burg-falkenstein": {
+   "rating": 4.7,
+   "reviewCount": 401,
+   "name": "Boutique-Hotel Blaue Burg",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g198553-d262161-Reviews-Boutique_Hotel_Blaue_Burg-Pfronten_Swabia_Bavaria.html",
+   "checked": "2026-12-27"
+  },
+  "cheval-blanc-lembach": {
+   "rating": 4.7,
+   "reviewCount": 974,
+   "name": "Auberge du Cheval Blanc",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g424982-d481523-Reviews-Auberge_du_Cheval_Blanc-Lembach_Bas_Rhin_Grand_Est.html",
+   "checked": "2026-12-27"
+  },
+  "das-graseck-mountain-hideaway-healthcare": {
+   "rating": 4.8,
+   "reviewCount": 1207,
+   "name": "Das Graseck - Mountain Hideaway and Health Care",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g187302-d617875-Reviews-Das_Graseck_Mountain_Hideaway_And_Health_Care-Garmisch_Partenkirchen_Upper_Bavaria_Bava.html",
+   "checked": "2026-12-27"
+  },
+  "grand-park-hotel-rovinj-by-maistra-collection": {
+   "rating": 4.7,
+   "reviewCount": 592,
+   "name": "Grand Park Hotel Rovinj by Maistra Collection",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g303833-d313335-Reviews-Grand_Park_Hotel_Rovinj_by_Maistra_Collection-Rovinj_Istria.html",
+   "checked": "2026-12-27"
+  },
+  "guild-house-philadelphia": {
+   "rating": 4.5,
+   "reviewCount": 34,
+   "name": "Guild House Hotel",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g60795-d24843825-Reviews-Guild_House_Hotel-Philadelphia_Pennsylvania.html",
+   "checked": "2026-12-27"
+  },
+  "hotel-piz-buin-klosters": {
+   "rating": 4.5,
+   "reviewCount": 268,
+   "name": "Hotel Piz Buin",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g198825-d253452-Reviews-Hotel_Piz_Buin-Klosters_Canton_of_Graubunden_Swiss_Alps.html",
+   "checked": "2026-12-27"
+  },
+  "kofuyuden-beniya": {
+   "rating": 4.7,
+   "reviewCount": 7,
+   "name": "Kofu Yuden Beniya",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g1021158-d23465511-Reviews-Kofu_Yuden_Beniya-Awara_Fukui_Prefecture_Hokuriku_Chubu.html",
+   "checked": "2026-12-27"
+  },
+  "lieser-castle-autograph-collection": {
+   "rating": 4.1,
+   "reviewCount": 271,
+   "name": "Schloss Lieser, Autograph Collection",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g2002462-d17765027-Reviews-Schloss_Lieser_Autograph_Collection-Lieser_Rhineland_Palatinate.html",
+   "checked": "2026-12-27"
+  },
+  "maalot-roma": {
+   "rating": 4.9,
+   "reviewCount": 155,
+   "name": "Maalot Roma - Small Luxury Hotels of the World",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g187791-d23681270-Reviews-Maalot_Roma_Small_Luxury_Hotels_Of_The_World-Rome_Lazio.html",
+   "checked": "2026-12-27"
+  },
+  "penmaenuchaf": {
+   "rating": 4.8,
+   "reviewCount": 191,
+   "name": "Penmaenuchaf Hotel & Gardens",
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g552011-d265223-Reviews-Penmaenuchaf_Hotel_Gardens-Penmaenpool_Dolgellau_Snowdonia_Eryri_National_Park_North_Wa.html",
+   "checked": "2026-12-27"
+  },
+  "do-co-hotel-munich": {
+   "rating": 4.7,
+   "reviewCount": 177,
+   "name": "DO & CO Hotel München",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g187309-d23322460-Reviews-DO_CO_Hotel_Munchen-Munich_Upper_Bavaria_Bavaria.html",
+   "checked": "2026-12-27"
+  },
+  "en-hotel": {
+   "rating": 5.0,
+   "reviewCount": 1,
+   "name": "En Hotel",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g274793-d26390727-Reviews-En_Hotel-Zakopane_Lesser_Poland_Province_Southern_Poland.html",
+   "checked": "2026-12-27"
+  },
+  "finca-la-donaira": {
+   "rating": 5.0,
+   "reviewCount": 50,
+   "name": "La Donaira",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g1080299-d12262854-Reviews-La_Donaira-Montecorto_Province_of_Malaga_Andalucia.html",
+   "checked": "2026-12-27"
+  },
+  "genieer-romantikhotel-das-schiff": {
+   "rating": 4.9,
+   "reviewCount": 127,
+   "name": "Geniesser- und Romantik Hotel Das Schiff",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g1195553-d1437255-Reviews-Geniesser_und_Romantik_Hotel_Das_Schiff-Hittisau_Bregenzerwald_Vorarlberg_Austrian_Al.html",
+   "checked": "2026-12-27"
+  },
+  "hotel-engel-obertal-wellness-genuss-resort": {
+   "rating": 4.4,
+   "reviewCount": 248,
+   "name": "Hotel Engel Obertal",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g187279-d676242-Reviews-Hotel_Engel_Obertal-Baiersbronn_Baden_Wurttemberg.html",
+   "checked": "2026-12-27"
+  },
+  "landhaus-severin-s-morsum-kliff": {
+   "rating": 4.3,
+   "reviewCount": 155,
+   "name": "Landhaus Severin's",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g681064-d10686733-Reviews-Landhaus_Severin_s-Morsum_Sylt_North_Friesian_Islands_Schleswig_Holstein.html",
+   "checked": "2026-12-27"
+  },
+  "mandarin-oriental-savoy-zurich": {
+   "rating": 4.1,
+   "reviewCount": 67,
+   "name": "Mandarin Oriental Savoy, Zurich",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g188113-d26776821-Reviews-Mandarin_Oriental_Savoy_Zurich-Zurich.html",
+   "checked": "2026-12-27"
+  },
+  "mason-pattaya": {
+   "rating": 4.8,
+   "reviewCount": 237,
+   "name": "Mason",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g2005201-d17532883-Reviews-Mason-Na_Chom_Thian_Sattahip_Chonburi_Province.html",
+   "checked": "2026-12-27"
+  },
+  "mosaic-house": {
+   "rating": 4.9,
+   "reviewCount": 2712,
+   "name": "Mosaic House Design Hotel",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g274707-d1656616-Reviews-Mosaic_House_Design_Hotel-Prague_Bohemia.html",
+   "checked": "2026-12-27"
+  },
+  "quinta-sao-jose-do-barrilario-douro-wine-hotel-e-spa": {
+   "rating": 4.8,
+   "reviewCount": 61,
+   "name": "Quinta São José do Barrilário",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g1178663-d28107266-Reviews-Quinta_Sao_Jose_Do_Barrilario-Armamar_Viseu_District_Northern_Portugal.html",
+   "checked": "2026-12-27"
+  },
+  "ryotei-hanzuiryo": {
+   "rating": 4.4,
+   "reviewCount": 36,
+   "name": "Hanzuiryo",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g1022852-d1106104-Reviews-Hanzuiryo-Unzen_Nagasaki_Prefecture_Kyushu.html",
+   "checked": "2026-12-27"
+  },
+  "sofitel-legend-peoples-grand-hotel-xi-an": {
+   "rating": 4.9,
+   "reviewCount": 1845,
+   "name": "Sofitel Legend Peoples Grand Hotel Xian",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g298557-d6600952-Reviews-Sofitel_Legend_Peoples_Grand_Hotel_Xian-Xi_an_Shaanxi.html",
+   "checked": "2026-12-27"
+  },
+  "strandhaus-spreewald": {
+   "rating": 4.6,
+   "reviewCount": 258,
+   "name": "Strandhaus - Boutique Resort & Spa",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g671956-d2494370-Reviews-Strandhaus_Boutique_Resort_Spa-Lubben_Brandenburg.html",
+   "checked": "2026-12-27"
+  },
+  "the-swan-southwold": {
+   "rating": 4.6,
+   "reviewCount": 1746,
+   "name": "The Swan",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g503753-d246468-Reviews-The_Swan-Southwold_Suffolk_East_Anglia_England.html",
+   "checked": "2026-12-27"
+  },
+  "dukes-palace-brugge": {
+   "rating": 4.5,
+   "reviewCount": 4469,
+   "name": "Hotel Dukes' Palace",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g188671-d815288-Reviews-Hotel_Dukes_Palace-Bruges_West_Flanders_Province.html",
+   "checked": "2026-12-27"
+  },
+  "fairmont-chateau-laurier-gold-experience": {
+   "rating": 4.1,
+   "reviewCount": 4848,
+   "name": "Fairmont Château Laurier",
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g155004-d182974-Reviews-Fairmont_Chateau_Laurier-Ottawa_Ontario.html",
+   "checked": "2026-12-27"
+  },
+  "fugaku-gunjo": {
+   "rating": 3.7,
+   "reviewCount": 79,
+   "name": "Fugakugunjo",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g790340-d2166013-Reviews-Fugakugunjo-Izu_Shizuoka_Prefecture_Tokai_Chubu.html",
+   "checked": "2026-12-27"
+  },
+  "hemingways-nairobi-slh": {
+   "rating": 4.7,
+   "reviewCount": 1574,
+   "name": "Hemingways Nairobi",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g12559418-d3511538-Reviews-Hemingways_Nairobi-Karen_Nairobi.html",
+   "checked": "2026-12-27"
+  },
+  "hemingways-ol-seki-mara-camp": {
+   "rating": 4.9,
+   "reviewCount": 496,
+   "name": "Hemingways Ol Seki Mara",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g294209-d630606-Reviews-Hemingways_Ol_Seki_Mara-Maasai_Mara_National_Reserve_Rift_Valley_Province.html",
+   "checked": "2026-12-27"
+  },
+  "holzleiten-bio-wellness-hotel": {
+   "rating": 4.8,
+   "reviewCount": 1698,
+   "name": "Hotel Holzleiten",
+   "url": "https://www.tripadvisor.in/ShowUserReviews-g1195037-d1437862-r1043994145-Hotel_Holzleiten-Obsteig_Tirol_Austrian_Alps.html",
+   "checked": "2026-12-27"
+  },
+  "hotel-freigold": {
+   "rating": 4.9,
+   "reviewCount": 258,
+   "name": "Hotel Freigold ****Superior",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g1071604-d26657180-Reviews-Freigold_Impulshotel-Freistadt_Upper_Austria.html",
+   "checked": "2026-12-27"
+  },
+  "bless-hotel-ibiza": {
+   "rating": 4.6,
+   "reviewCount": 1063,
+   "name": "BLESS Ibiza Cala Nova",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g664650-d289656-Reviews-BLESS_Ibiza_Cala_Nova-Es_Canar_Santa_Eulalia_del_Rio_Ibiza_Balearic_Islands.html",
+   "checked": "2026-12-27"
+  },
+  "cameron-house": {
+   "rating": 4.0,
+   "reviewCount": 7477,
+   "name": "Cameron House on Loch Lomond",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g1052529-d266256-Reviews-or5120-Cameron_House_On_Loch_Lomond-Alexandria_Loch_Lomond_and_The_Trossachs_National_.html",
+   "checked": "2026-12-27"
+  },
+  "crockfords-hotel-resorts-world-genting-malaysia": {
+   "rating": 4.7,
+   "reviewCount": 637,
+   "name": "Crockfords Resorts World Genting",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g660784-d13274364-Reviews-or50-Crockfords_Resorts_World_Genting-Genting_Highlands_Pahang.html",
+   "checked": "2026-12-27"
+  },
+  "fuchun-resort-hotel-fuyang": {
+   "rating": 4.9,
+   "reviewCount": 618,
+   "name": "Fuchun Resort",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g681012-d305072-Reviews-Fuchun_Resort-Fuyang_Zhejiang.html",
+   "checked": "2026-12-27"
+  },
+  "grootbos-private-nature-reserve": {
+   "rating": 4.8,
+   "reviewCount": 1097,
+   "name": "Grootbos Private Nature Reserve Lodges",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g472522-d477283-Reviews-Grootbos_Private_Nature_Reserve_Lodges-Gansbaai_Overstrand_Overberg_District_Western_Ca.html",
+   "checked": "2026-12-27"
+  },
+  "hotel-fauchon": {
+   "rating": 4.9,
+   "reviewCount": 1066,
+   "name": "Fauchon L'Hotel Paris",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g187147-d14024290-Reviews-or10-Fauchon_L_Hotel_Paris-Paris_Ile_de_France.html",
+   "checked": "2026-12-27"
+  },
+  "inverlochy-castle-an-slh-hotel": {
+   "rating": 4.5,
+   "reviewCount": 1092,
+   "name": "Inverlochy Castle Hotel",
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g186545-d189678-Reviews-Inverlochy_Castle_Hotel-Fort_William_Lochaber_Scottish_Highlands_Scotland.html",
+   "checked": "2026-12-27"
+  },
+  "katikies": {
+   "rating": 4.8,
+   "reviewCount": 1527,
+   "name": "Katikies Santorini",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g482941-d231226-Reviews-Katikies_Santorini-Oia_Santorini_Cyclades_South_Aegean.html",
+   "checked": "2026-12-27"
+  },
+  "namale-the-fiji-islands-resort-and-spa": {
+   "rating": 4.8,
+   "reviewCount": 572,
+   "name": "Namale Resort & Spa",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g297565-d312185-Reviews-or50-Namale_Resort_Spa-Savusavu_Vanua_Levu.html",
+   "checked": "2026-12-27"
+  },
+  "palais-coburg": {
+   "rating": 4.5,
+   "reviewCount": 193,
+   "name": "Palais Coburg Residenz",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g190454-d488395-Reviews-Palais_Coburg_Residenz-Vienna.html",
+   "checked": "2026-12-27"
+  },
+  "schlosshotel-kronberg-an-slh-hotel": {
+   "rating": 4.6,
+   "reviewCount": 1086,
+   "name": "Schlosshotel Kronberg",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g1063626-d202631-Reviews-or40-Schlosshotel_Kronberg-Kronberg_im_Taunus_Hesse.html",
+   "checked": "2026-12-27"
+  },
+  "son-blanc-farmhouse-menorca": {
+   "rating": 4.0,
+   "reviewCount": 4,
+   "name": "Son Blanc Farmhouse",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g27538710-d34350147-Reviews-Son_Blanc_Farmhouse-Torre_Soli_Nou_Alaior_Menorca_Balearic_Islands.html",
+   "checked": "2026-12-27"
+  },
+  "taj-51-buckingham-gate-suites-and-residences": {
+   "rating": 4.8,
+   "reviewCount": 2581,
+   "name": "Taj 51 Buckingham Gates Suites and Residences",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g186338-d559155-Reviews-or20-Taj_51_Buckingham_Gates_Suites_And_Residences-London_England.html",
+   "checked": "2026-12-27"
+  },
+  "taj-palace-new-delhi": {
+   "rating": 4.7,
+   "reviewCount": 9792,
+   "name": "Taj Palace",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g304551-d302181-Reviews-Taj_Palace-New_Delhi_National_Capital_Territory_of_Delhi.html",
+   "checked": "2026-12-27"
+  },
+  "the-barai": {
+   "rating": 5.0,
+   "reviewCount": 161,
+   "name": "The BARAI HUA HIN - The Unbound Collection by Hyatt",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g21374629-d23382184-Reviews-The_BARAI_HUA_HIN_The_Unbound_Collection_by_Hyatt-Nong_Kae_Hua_Hin_Prachuap_Khiri_K.html",
+   "checked": "2026-12-27"
+  },
+  "the-lodge-at-sea-island-golf-club": {
+   "rating": 4.7,
+   "reviewCount": 360,
+   "name": "The Lodge at Sea Island",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g35241-d254752-Reviews-The_Lodge_at_Sea_Island-Saint_Simons_Island_Golden_Isles_of_Georgia_Georgia.html",
+   "checked": "2026-12-27"
+  },
+  "the-oberoi-grand-kolkata": {
+   "rating": 4.8,
+   "reviewCount": 4669,
+   "name": "The Oberoi Grand",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g304558-d302191-Reviews-or20-The_Oberoi_Grand-Kolkata_Calcutta_Kolkata_District_West_Bengal.html",
+   "checked": "2026-12-27"
+  },
+  "vomo-island-fiji": {
+   "rating": 4.8,
+   "reviewCount": 668,
+   "name": "Vomo Island Resort",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g308263-d590111-Reviews-Vomo_Island_Resort-Vomo_Island_Mamanuca_Islands.html",
+   "checked": "2026-12-27"
+  },
+  "welcomhotel-by-itc-hotels-pine-n-peak-pahalgam-premium-resort-overlook": {
+   "rating": 4.7,
+   "reviewCount": 2335,
+   "name": "Welcomhotel by ITC Hotels, Pine N Peak",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g665884-d658324-Reviews-or20-Welcomhotel_By_ITC_Hotels_Pine_N_Peak-Pahalgam_Anantnag_District_Kashmir_Jammu_and.html",
+   "checked": "2026-12-27"
+  },
+  "golden-well-hotel-prague": {
+   "rating": 4.9,
+   "reviewCount": 2252,
+   "name": "Golden Well Hotel",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g274707-d277304-Reviews-Golden_Well_Hotel-Prague_Bohemia.html",
+   "checked": "2026-12-27"
+  },
+  "haus-hirt-alpine-spa-designhotel": {
+   "rating": 4.7,
+   "reviewCount": 331,
+   "name": "Haus Hirt",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g580116-d286604-Reviews-Haus_Hirt-Bad_Gastein_Austrian_Alps.html",
+   "checked": "2026-12-27"
+  },
+  "la-posta-vecchia-hotel-ladispoli": {
+   "rating": 4.6,
+   "reviewCount": 455,
+   "name": "La Posta Vecchia Hotel",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g3651489-d233412-Reviews-or10-La_Posta_Vecchia_Hotel-Palo_Laziale_Ladispoli_Province_of_Rome_Lazio.html",
+   "checked": "2026-12-27"
+  },
+  "le-chalet-dadrien": {
+   "rating": 4.5,
+   "reviewCount": 300,
+   "name": "Le Chalet d'Adrien",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g198848-d275357-Reviews-Le_Chalet_D_Adrien-Verbier_Canton_of_Valais_Swiss_Alps.html",
+   "checked": "2026-12-27"
+  },
+  "nobu-hotel": {
+   "rating": 4.4,
+   "reviewCount": 312,
+   "name": "Nobu Hotel Warsaw",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g274856-d284135-Reviews-Nobu_Hotel_Warsaw-Warsaw_Mazovia_Province_Central_Poland.html",
+   "checked": "2026-12-27"
+  },
+  "so": {
+   "rating": 4.5,
+   "reviewCount": 1599,
+   "name": "SO/ Sofitel St. Petersburg",
+   "url": "https://www.tripadvisor.co.uk/Hotel_Review-g298507-d1569160-Reviews-Hotel_SO_Saint_Petersburg-St_Petersburg_Northwestern_District.html",
+   "checked": "2026-12-27"
+  },
+  "somalisa-camp": {
+   "rating": 4.9,
+   "reviewCount": 491,
+   "name": "Somalisa Camp and Somalisa Acacia - African Bush Camps",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g477977-d735918-Reviews-Somalisa_Camp_and_Somalisa_Acacia_African_Bush_Camps-Hwange_National_Park_Matabeleland_.html",
+   "checked": "2026-12-27"
+  },
+  "the-munro-boutique-hotel": {
+   "rating": 4.5,
+   "reviewCount": 111,
+   "name": "The Munro Boutique Hotel",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g312578-d3874120-Reviews-The_Munro_Boutique_Hotel-Johannesburg_Greater_Johannesburg_Gauteng.html",
+   "checked": "2026-12-27"
+  },
+  "villa-orsula-dubrovnik": {
+   "rating": 4.9,
+   "reviewCount": 105,
+   "name": "Villa Orsula",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g295371-d506265-Reviews-or90-Villa_Orsula-Dubrovnik_Dubrovnik_Neretva_County_Dalmatia.html",
+   "checked": "2026-12-27"
+  },
+  "villa-spalletti-trivelli-dimora-d-epoca": {
+   "rating": 4.9,
+   "reviewCount": 622,
+   "name": "Villa Spalletti Trivelli",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g187791-d597703-Reviews-or260-Villa_Spalletti_Trivelli-Rome_Lazio.html",
+   "checked": "2026-12-27"
+  },
+  "walliserhof-grand-hotel-spa-saas-fee": {
+   "rating": 4.5,
+   "reviewCount": 1147,
+   "name": "Walliserhof Grand-Hotel & Spa",
+   "url": "https://www.tripadvisor.com/Hotel_Review-g198839-d236307-Reviews-or20-Walliserhof_Grand_Hotel_Spa-Saas_Fee_Canton_of_Valais_Swiss_Alps.html",
+   "checked": "2026-12-27"
+  }
+ },
+ "searched": [
+  "hyatt-place-denver-airport",
+  "ibis-styles-paris-cdg-airport-roissy",
+  "kayumanis-ubud-private-villa-spa",
+  "lindner-hotel-vienna-am-belvedere",
+  "sudamala-resort-komodo",
+  "barcelo-maya-riviera",
+  "marriott-puerto-vallarta-resort-spa",
+  "thompson-miami-beach",
+  "here-baa-atoll",
+  "apukka-resort",
+  "arctic-light-hotel",
+  "arctic-snowhotel-glass-igloos",
+  "arctic-treehouse-hotel",
+  "aurora-safari-camp",
+  "aurora-village-ivalo",
+  "icehotel",
+  "javri-lodge",
+  "kakslauttanen-arctic-resort",
+  "levin-iglut-golden-crown",
+  "northern-lights-ranch",
+  "nova-skyland-hotel",
+  "octola-private-wilderness",
+  "santa-s-igloos-arctic-circle",
+  "star-arctic-hotel",
+  "treehotel",
+  "wilderness-hotel-inari",
+  "wilderness-hotel-juutua",
+  "wilderness-hotel-muotka",
+  "arctic-fox-igloos",
+  "harriniva-hotel",
+  "hotel-pallas",
+  "kirkenes-snowhotel",
+  "lapland-guesthouse",
+  "lapland-hotels-sky-ounasvaara",
+  "loggers-lodge",
+  "lyngen-lodge",
+  "malangen-resort",
+  "sorrisniva-igloo-hotel",
+  "torassieppi-reindeer-farm",
+  "wilderness-hotel-nellim",
+  "abisko-mountain-lodge",
+  "arctic-lodges-hotelli-utsjoki",
+  "arctic-panorama-lodge",
+  "aurora-queen-resort",
+  "beana-laponia",
+  "brandon-lodge",
+  "camp-ripan",
+  "flatmoen-natur-lodge",
+  "glass-resort",
+  "holmen-husky-lodge",
+  "invisible-forest-lodge",
+  "lake-inari-mobile-cabins",
+  "lyngen-north",
+  "mattarahkka-northern-light-lodge",
+  "niehku-mountain-villa",
+  "northern-lights-village-levi",
+  "northern-lights-village-saariselka",
+  "santa-s-hotel-aurora",
+  "moxy-troms",
+  "heights-melasti-bali",
+  "eclipse-at-half-moon-jamaica",
+  "splendido-belmond-portofino",
+  "four-seasons-yacht-i",
+  "singita-grumeti",
+  "sani-resort",
+  "lion-sands-game-reserve",
+  "cascioni-eco-retreat",
+  "fairmont-austin-gold-experience",
+  "shamwari-long-lee-manor",
+  "sunshine-yi-hotel-haitang-bay-sanya",
+  "lovella-negra-mountain",
+  "craggy-range-luxury-vineyard-retreat",
+  "yanbai-villa-beijing",
+  "the-yihe-mansions",
+  "klaserie-drift-safari-camps",
+  "kwandwe-private-game-reserve",
+  "grand-luxxe-residence-club-beach",
+  "sky-tower-at-solaire-resort",
+  "coverley-villa-est-round-hill-hotel-and-villas",
+  "star-tower-studio-city-macao",
+  "hyatt-place-bangkok-sukhumvit",
+  "aluka-bingin",
+  "angsana-riads-collection-morocco",
+  "chuini-zanzibar-beach-lodge",
+  "doubletree-by-hilton-bodrum-isil-club-all-inclusive-resort",
+  "four-points-by-sheraton-dar-es-salaam-new-africa",
+  "holiday-inn-express-jamaica-jfk-airtrain-nyc",
+  "holiday-inn-express-madrid-airport",
+  "hyatt-place-new-taipei-xinzhuang",
+  "niranta-airport-transit-hotel",
+  "hotel-hacienda-de-abajo-la-palma",
+  "iberostar-grand-el-mirador-tenerife",
+  "iberostar-selection-sabila-tenerife",
+  "jardines-de-nivaria-tenerife",
+  "paradisus-gran-canaria",
+  "paradisus-salinas-lanzarote",
+  "riu-arecas-tenerife",
+  "riu-palace-maspalomas-gran-canaria",
+  "roca-nivaria-gh-tenerife",
+  "secrets-lanzarote-resort-and-spa",
+  "atrio-caceres",
+  "de-leurope-amsterdam",
+  "hotel-and-spa-du-castellet",
+  "la-bastide-de-gordes",
+  "le-couvent-des-minimes-un-hotel-and-spa-loccitane-en-provenc",
+  "macakizi-bodrum",
+  "schloss-elmau-luxury-spa-retreat-and-cultural-hideaway",
+  "villa-treville-positano",
+  "airelles-saint-tropez-chateau-de-la-messardiere",
+  "alpine-falls-ranch",
+  "chateau-richeux-les-maisons-de-bricourt",
+  "como-laucala-island-fiji",
+  "corinthia-grand-hotel-astoria-brussels",
+  "das-edelweiss",
+  "das-kranzbach-hotel-and-wellness-retreat",
+  "family-nature-resort-moar-gut",
+  "xinalani",
+  "gut-steinbach-hotel-chalets-spa",
+  "la-maison",
+  "le-chateau-de-beaulieu",
+  "le-tahaa-pearl-resorts",
+  "parkhotel-egerner-hofe",
+  "patrick-hellmann-schlosshotel",
+  "rio-perdido",
+  "rocco-forte-charles-hotel",
+  "seesteg-norderney",
+  "severins-the-alpine-retreat",
+  "rosewood-washington-dc",
+  "spa-and-golf-hotel-weimarer-land",
+  "vitalhotel-alter-meierhof",
+  "wellness-and-sport-hotel-jagdhof",
+  "enowa-yufu",
+  "grand-hotel-victoria",
+  "la-foresteria-planeta-estate",
+  "la-nauve",
+  "la-reserve-geneve",
+  "paradero-todos-santos-exclusive-experiences",
+  "platan-manor",
+  "the-collective-at-woolsery",
+  "the-largo",
+  "torel-1884",
+  "acro-suites",
+  "bisma-eight-ubud",
+  "boheme-mykonos-town",
+  "golden-rock-inn-nevis",
+  "hotel-place-darmes",
+  "hotel-sainte-victoire-vauvenargues",
+  "hotel-zaza-dallas",
+  "istoria-hotel",
+  "katikies-santorini-gea-house",
+  "origins-floral-lodge",
+  "sextantio",
+  "sundance-resort",
+  "urso",
+  "villa-fontelunga",
+  "villa-le-prata-residenza-del-vescovo",
+  "balzac",
+  "boca-de-agua-bacalar",
+  "boen-gard",
+  "castillo-del-buen-amor",
+  "ksar-char-bagh",
+  "les-hortensias-du-lac-fontenille-collection",
+  "morgans-rock-reserve-ecolodge",
+  "nay-palad-hideaway-siargao",
+  "timbers-kauai-ocean-club-residences",
+  "titilaka-by-andean",
+  "beaverbrook-town-house",
+  "cap-menorca",
+  "hideaway-hotel-montestyria-chalets-suiten",
+  "hotel-marthof-basel",
+  "hotel-sureno",
+  "jaskolka-dom-i-spa",
+  "kimpton-da-an-taipei",
+  "myconian-panoptis-escape",
+  "pnoe-breathing-life",
+  "post-lech-arlberg",
+  "teranka-formentera",
+  "the-comodo-bad-gastein",
+  "gyp-sea-saint-barth",
+  "hotel-restaurant-origines-par-adrien-descouls",
+  "pillows-grand-boutique-hotel-ter-borch-zwolle",
+  "revivo-wellness-resort-nusa-dua-bali",
+  "rio-sagrado-a-belmond-hotel",
+  "shishi-iwa-house-karuizawa",
+  "soho-house-amsterdam",
+  "soho-house-holloway",
+  "walaker-hotel",
+  "bab-al-shams-a-rare-finds-desert-resort-dubai",
+  "hotel-bellevue-palace-bern",
+  "hotel-eiger-murren",
+  "la-palma-capri-an-oetker-collection-hotel",
+  "limestone-santorini",
+  "rooms-hotel-tbilisi",
+  "soho-house-nashville",
+  "taj-nadesar-palace-varanasi",
+  "the-oberoi-beach-resort-mauritius",
+  "verno-house",
+  "baglio-oneto",
+  "beadnell-towers-hotel",
+  "belvedere-hotel-kingston",
+  "el-cielo-resort-valle-de-guadalupe",
+  "erosantorini",
+  "georges-blanc",
+  "hotel-eden-dorchester-collection",
+  "hotel-fitzroy-curated-by-fable",
+  "hotel-motto-vienna",
+  "hotel-principe-di-savoia-dorchester-collection",
+  "hotel-union-ye",
+  "interno-marche",
+  "le-petit-nice",
+  "les-lumieres-versailles",
+  "lilly-lindenberg",
+  "artist-residence-cornwall",
+  "atami-izusan-karaku",
+  "bottleworks-hotel-indianapolis",
+  "boutiquehotel-blaue-burg-falkenstein",
+  "cheval-blanc-lembach",
+  "das-graseck-mountain-hideaway-healthcare",
+  "grand-park-hotel-rovinj-by-maistra-collection",
+  "guild-house-philadelphia",
+  "hotel-piz-buin-klosters",
+  "kinugawa-keisui",
+  "kofuyuden-beniya",
+  "lieser-castle-autograph-collection",
+  "maalot-roma",
+  "penmaenuchaf",
+  "auberge-tokito",
+  "do-co-hotel-munich",
+  "en-hotel",
+  "finca-la-donaira",
+  "genieer-romantikhotel-das-schiff",
+  "hotel-engel-obertal-wellness-genuss-resort",
+  "landhaus-severin-s-morsum-kliff",
+  "mandarin-oriental-savoy-zurich",
+  "mason-pattaya",
+  "mosaic-house",
+  "number-38-clifton",
+  "quinta-sao-jose-do-barrilario-douro-wine-hotel-e-spa",
+  "ryotei-hanzuiryo",
+  "shiguchi",
+  "sofitel-legend-peoples-grand-hotel-xi-an",
+  "strandhaus-spreewald",
+  "the-swan-southwold",
+  "banyan-tree-chongqing-beibei",
+  "dukes-palace-brugge",
+  "fairmont-chateau-laurier-gold-experience",
+  "fugaku-gunjo",
+  "hemingways-nairobi-slh",
+  "hemingways-ol-seki-mara-camp",
+  "holzleiten-bio-wellness-hotel",
+  "hotel-freigold",
+  "bless-hotel-ibiza",
+  "cameron-house",
+  "crockfords-hotel-resorts-world-genting-malaysia",
+  "fuchun-resort-hotel-fuyang",
+  "grootbos-private-nature-reserve",
+  "hotel-fauchon",
+  "inverlochy-castle-an-slh-hotel",
+  "kamalaya-wellness-sanctuary",
+  "katikies",
+  "namale-the-fiji-islands-resort-and-spa",
+  "palais-coburg",
+  "schlosshotel-kronberg-an-slh-hotel",
+  "son-blanc-farmhouse-menorca",
+  "taj-51-buckingham-gate-suites-and-residences",
+  "taj-palace-new-delhi",
+  "the-barai",
+  "the-lodge-at-sea-island-golf-club",
+  "the-oberoi-grand-kolkata",
+  "vomo-island-fiji",
+  "welcomhotel-by-itc-hotels-pine-n-peak-pahalgam-premium-resort-overlook",
+  "golden-well-hotel-prague",
+  "haus-hirt-alpine-spa-designhotel",
+  "jumeirah-himalayas-hotel-shanghai",
+  "la-posta-vecchia-hotel-ladispoli",
+  "le-chalet-dadrien",
+  "nobu-hotel",
+  "so",
+  "somalisa-camp",
+  "sussurro",
+  "the-munro-boutique-hotel",
+  "the-pierre-a-taj-hotel-new-york",
+  "villa-le-blanc-a-gran-melia-hotel-the-leading-hotels-of-the-world",
+  "villa-orsula-dubrovnik",
+  "villa-spalletti-trivelli-dimora-d-epoca",
+  "walliserhof-grand-hotel-spa-saas-fee"
+ ]
+}
