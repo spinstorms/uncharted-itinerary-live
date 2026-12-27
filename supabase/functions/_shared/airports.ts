@@ -9,10 +9,12 @@
 //              without it it is left out. New about once a minute, at most one look every 30 seconds
 //   Swedavia   their ten airports in Sweden, free up to 10,001 looks in 30 days; the key SWEDAVIA_KEY is a Supabase secret, and
 //              without it it is left out
+//   Tel Aviv   (TLV) the Israel Airports Authority's list on the government's open data site, free with no key, new every 15 minutes:
+//              terminal, desks and times. It has no gates and no belts
 // and FAA NAS Status: delays for a whole American airport, with the reason. That is never said to be about one flight.
 const MIN = 60_000;
 export type Says = {
-  /** who says so */ by: "Avinor" | "Taoyuan Airport" | "Amsterdam Airport" | "Finavia" | "Swedavia"; url: string;
+  /** who says so */ by: "Avinor" | "Taoyuan Airport" | "Amsterdam Airport" | "Finavia" | "Swedavia" | "Israel Airports Authority"; url: string;
   gate?: string; belt?: string; terminal?: string; /** check-in desks */ desks?: string;
   /** airport's own clock, "2026-12-27T14:05" */ scheduled?: string; /** a new time */ estimated?: string; /** left, or landed */ done?: string;
   cancelled?: boolean;
@@ -177,6 +179,26 @@ export function fromSwedavia(list: any[], flight: string, dir: "D" | "A", dueMs:
   };
 }
 
+// ---- Tel Aviv: one list for a direction, from yesterday to three days ahead, on the airport's own clock ----
+const TLV = "Asia/Jerusalem";
+export function fromTelAviv(list: any[], flight: string, dir: "D" | "A", dueMs: number): Says | null {
+  // "2026-12-27T18:25:00" with no offset: what the clock there says, turned into a moment (two hours ahead in winter, three in summer)
+  const ms = (v: unknown) => {
+    if (typeof v !== "string" || !/^\d{4}-\d\d-\d\dT\d\d:\d\d/.test(v)) return NaN;
+    const as = Date.parse(`${v.slice(0, 16)}Z`), at = (g: number) => as - (Date.parse(`${clock(g, TLV)}Z`) - g);
+    return at(at(as));
+  };
+  const x = (Array.isArray(list) ? list : []).filter((f) => f?.CHAORD === dir && same(`${f.CHOPER}${f.CHFLTN}`) === same(flight)).map((f) => ({ f, due: ms(f.CHSTOL) }))
+    .filter((r) => Math.abs(r.due - dueMs) <= 6 * 60 * MIN).sort((a, b) => Math.abs(a.due - dueMs) - Math.abs(b.due - dueMs))[0];
+  if (!x) return null;
+  const { f } = x, says = String(f.CHRMINE ?? "").toUpperCase(), due = String(f.CHSTOL).slice(0, 16), now = Number.isFinite(ms(f.CHPTOL)) ? String(f.CHPTOL).slice(0, 16) : undefined;
+  const cancelled = /^CANCEL/.test(says), done = says === (dir === "D" ? "DEPARTED" : "LANDED") ? now : undefined;
+  return {
+    by: "Israel Airports Authority", url: "https://www.iaa.gov.il/en/", terminal: f.CHTERM ? String(f.CHTERM) : undefined, desks: dir === "D" ? String(f.CHCINT ?? "").trim() || undefined : undefined,
+    scheduled: due, estimated: !done && !cancelled && now !== due ? now : undefined, done, cancelled: cancelled || undefined,
+  };
+}
+
 /** what the airport says about this flight leaving or landing there; null: not one of these airports, or it does not list it */
 export async function airportSays(code: string | null | undefined, flight: string, dir: "D" | "A", dueMs: number): Promise<Says | null> {
   if (!code || !Number.isFinite(dueMs)) return null;
@@ -193,6 +215,10 @@ export async function airportSays(code: string | null | undefined, flight: strin
     }
     if (code === "TPE") return fromTaoyuan(await keep("TPE", 5, () => text("https://www.taoyuan-airport.com/uploads/flightx/a_flight_v4.txt", "big5")), flight, dir, dueMs);
     if (code === "AMS") return fromAmsterdam(await keep(`AMS ${dir} ${same(flight)} ${Math.round(dueMs / (6 * 60 * MIN))}`, 3, () => askAmsterdam(flight, dir, dueMs)), flight, dir, dueMs);
+    if (code === "TLV") {
+      const q = new URLSearchParams({ resource_id: "e83f763b-b7d7-479e-b172-ae981ddc6de5", limit: "5000", filters: JSON.stringify({ CHAORD: dir }), fields: "CHOPER,CHFLTN,CHSTOL,CHPTOL,CHAORD,CHTERM,CHCINT,CHRMINE" });
+      return fromTelAviv(await keep(`TLV ${dir}`, 8, async () => JSON.parse(await text(`https://data.gov.il/api/3/action/datastore_search?${q}`))?.result?.records ?? []), flight, dir, dueMs);
+    }
   } catch { /* the airport's site is down: the other data stands */ }
   return null;
 }
