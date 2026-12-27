@@ -1,8 +1,9 @@
 // Supabase Edge Function: plane-position
 // Where a plane is right now, for the shared flight page and the app (Oliver, 26 Dec 2026: "use it to enhance the other
 // data or provide more live updates"). Free: airline codes from adsbdb.com, positions from adsb.lol (ODbL), or when it hears nothing
-// from another network (_shared/heard.ts); "source" names the one that heard it, credited where it is shown. No database and no paid lookups: answers are kept in the memory of _shared/air.ts for four minutes, so
-// everyone following the same flight shares one look. Nothing about who asks is kept.
+// from another network (_shared/heard.ts); "source" names the one that heard it, credited where it is shown. No paid lookups: answers are kept in the memory of _shared/air.ts for four minutes, so
+// everyone following the same flight shares one look. The last answer of each flight number is saved (one row, written
+// over each time; Oliver, 27 Dec 2026: "make sure that the last data is saved"). Nothing about who asks is kept.
 //   GET ?flight=EK4&ax=25.25&ay=55.36&bx=51.47&by=-0.45   (a = from, b = to; x = latitude, y = longitude)
 //   -> { status: "live", lat, lng, altM, kmh, track, ground, at, type, reg, trail: [[lat, lng], …] the line flown so far,
 //        profile: [[minutes since 1970, metres, km/h], …], name, built, and what the plane sends itself: callsign, squawk, mach, airKmh,
@@ -23,8 +24,23 @@ const json = (body: Record<string, unknown>, status = 200, fleeting = false) =>
 
 /** the last answer for each flight on each route. Receivers lose a low plane for minutes at a time, and somebody opening the page in
  * such a gap saw nothing at all (QF2 waiting to land, 27 Dec 2026): they get what it last sent, and "at" says when that was */
-const last = new Map<string, Record<string, unknown> & { at: number }>();
-const LAST = 45 * 60_000;
+type Said = Record<string, unknown> & { at: number };
+const last = new Map<string, Said>();
+const LAST = 3 * 60 * 60_000;
+/** the same, saved, as this function's memory is lost whenever it is started again: in the flights' own cache table, one row for
+ * each flight number and route, so it never grows with the days */
+async function saved(id: string, answer?: Said): Promise<Said | undefined> {
+  const url = (Deno.env.get("SUPABASE_URL") ?? "").replace(/\/$/, ""), key = Deno.env.get("SUPABASE_SERVICE_ROLE_KEY") ?? "";
+  if (!url || !key) return undefined;
+  const headers = { apikey: key, Authorization: `Bearer ${key}`, "Content-Type": "application/json", Prefer: "resolution=merge-duplicates" };
+  const name = `pos:${id}`, table = `${url}/rest/v1/flight_status_cache`, signal = AbortSignal.timeout(4000);
+  if (answer) {
+    await fetch(table, { method: "POST", headers, signal, body: JSON.stringify({ flight_iata: name, flight_date: "1970-01-01", payload: answer, lookups: 0, fetched_at: new Date().toISOString() }) });
+    return answer;
+  }
+  const r = await fetch(`${table}?flight_iata=eq.${encodeURIComponent(name)}&flight_date=eq.1970-01-01&select=payload`, { headers, signal });
+  return r.ok ? (await r.json())[0]?.payload ?? undefined : undefined;
+}
 
 async function number(flight: string): Promise<Response> {
   let busy = false;
@@ -52,8 +68,14 @@ Deno.serve(async (req) => {
   try {
     const a = { lat: ax, lng: ay }, b = { lat: bx, lng: by };
     const p = (await planesOf(flight)).find((x) => onRoute(x, a, b));
-    const id = [flight, ...[ax, ay, bx, by].map((v) => v.toFixed(1))].join("|"), before = last.get(id);
-    if (!p && before && Date.now() - before.at < LAST) return json({ status: "live", ...before });
+    const id = [flight, ...[ax, ay, bx, by].map((v) => v.toFixed(1))].join("|");
+    if (!p) {
+      const before = last.get(id) ?? await saved(id).catch(() => undefined);
+      if (before && Date.now() - before.at < LAST) {
+        last.set(id, before);
+        return json({ status: "live", ...before, calls: await callsOf(flight).catch(() => []) });
+      }
+    }
     // "calls": what the app listens for if it asks OpenSky itself
     if (!p) return json({ status: "none", calls: await callsOf(flight).catch(() => []) });
     const { hex: _hex, by: _by, ...said } = p;
@@ -61,9 +83,14 @@ Deno.serve(async (req) => {
     // the line flown is always adsb.lol's, so both are named when another network heard it last
     const answer = { ...said, ...past, source: p.by ? (past.trail.length ? `${p.by}, adsb.lol` : p.by) : "adsb.lol" };
     if (last.size > 1000) last.clear();
+    // saved every few minutes at most: the planes are only looked for that often
+    if (last.get(id)?.at !== answer.at) await saved(id, answer).catch(() => undefined);
     last.set(id, answer);
     return json({ status: "live", ...answer });
   } catch (_) {
+    const id = [flight, ...[ax, ay, bx, by].map((v) => v.toFixed(1))].join("|");
+    const before = last.get(id) ?? await saved(id).catch(() => undefined);
+    if (before && Date.now() - before.at < LAST) return json({ status: "live", ...before });
     // the free services are down, busy or used up for today: the page goes by the flight's times, as before
     return json({ status: "none", why: "busy" });
   }

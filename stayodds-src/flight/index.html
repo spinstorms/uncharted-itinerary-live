@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <!-- one dark design, like the flight board in the app -->
-  <meta name="color-scheme" content="dark only" />
-  <meta name="theme-color" content="#0A1024" />
+  <!-- one light design: the place in full colour, white cards on it (Oliver, 27 Dec 2026: the dark one was "just a bit dark") -->
+  <meta name="color-scheme" content="light only" />
+  <meta name="theme-color" content="#EAF1FA" />
   <meta name="robots" content="noindex" />
   <meta name="referrer" content="no-referrer" />
   <meta name="apple-itunes-app" content="app-id=6839838086, app-clip-bundle-id=com.stayodds.app.Clip, app-clip-display=card" />
@@ -16,40 +16,40 @@
   <meta property="og:image" content="https://stayodds.com/assets/flight/share.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
   <style>
-    :root { --bg: #0A1024; --ink: #FFFFFF; --sub: #B9C4E6; --line: rgba(255,255,255,.14); --orange: #E8501A; --tile: #0A1130; --green: #5BE39A; --amber: #FFC061; --red: #FF8F8F; }
+    :root { --bg: #EAF1FA; --ink: #14204F; --sub: #55617F; --line: #DDE5F1; --card: #FFFFFF; --orange: #D9470F; --green: #0F7A43; --amber: #9A5200; --red: #C02323; --lift: 0 10px 30px rgba(20,32,79,.14); }
     * { box-sizing: border-box; }
     html { background: var(--bg); }
     body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--ink); -webkit-text-size-adjust: 100%; }
     .photo { position: absolute; inset: 0 0 auto 0; height: 440px; background-size: cover; background-position: center; opacity: 0; transition: opacity .6s; }
     .photo.on { opacity: 1; }
-    .photo::after { content: ""; position: absolute; inset: 0 0 -1px 0; background: linear-gradient(to bottom, rgba(10,16,36,.62) 0%, rgba(10,16,36,.12) 34%, rgba(10,16,36,.78) 76%, #0A1024 100%); }
+    .photo::after { content: ""; position: absolute; inset: 0 0 -1px 0; background: linear-gradient(to bottom, rgba(10,16,36,.38) 0%, rgba(10,16,36,0) 28%, rgba(10,16,36,.5) 78%, rgba(10,16,36,.5) 100%); }
     main { position: relative; max-width: 560px; margin: 0 auto; padding: max(18px, env(safe-area-inset-top)) 18px 40px; }
     header { display: flex; align-items: center; justify-content: space-between; min-height: 40px; }
     .brand { display: inline-flex; align-items: center; gap: 10px; font-weight: 900; letter-spacing: -.02em; font-size: 21px; color: #fff; text-decoration: none; text-shadow: 0 1px 8px rgba(0,0,0,.45); }
     .brand span { color: #FF7A45; } .brand img { display: block; }
     .more { display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 999px; background: rgba(10,16,36,.55); color: #fff; font-weight: 700; font-size: 16px; text-decoration: none; }
-    .sharef { width: 100%; min-height: 56px; margin-top: 10px; border: 1.5px solid rgba(255,255,255,.35); border-radius: 18px; background: none; color: #fff; font-family: inherit; font-size: 17px; font-weight: 800; cursor: pointer; }
-    .top { padding-top: 168px; }
+    .sharef { width: 100%; min-height: 56px; margin-top: 10px; border: 0; border-radius: 18px; background: var(--card); box-shadow: var(--lift); color: var(--ink); font-family: inherit; font-size: 17px; font-weight: 800; cursor: pointer; }
+    .top { padding-top: 150px; color: #fff; } .top .note { color: #fff; }
     .flight { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; font-weight: 700; font-size: 16px; text-shadow: 0 1px 8px rgba(0,0,0,.6); }
     .plate { background: #fff; border-radius: 10px; padding: 7px 11px; display: inline-flex; align-items: center; }
     .plate img { display: block; height: 20px; width: auto; max-width: 130px; object-fit: contain; }
     h1 { font-size: clamp(32px, 9.4vw, 46px); line-height: 1.04; letter-spacing: -.025em; margin: 12px 0 0; font-weight: 900; text-shadow: 0 2px 16px rgba(0,0,0,.5); overflow-wrap: anywhere; }
     .state { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 14px; margin-top: 20px; }
-    .label { font-size: 16px; font-weight: 700; color: var(--sub); }
+    .label { font-size: 16px; font-weight: 700; color: #fff; text-shadow: 0 1px 8px rgba(0,0,0,.6); }
     .tiles { display: flex; align-items: flex-end; gap: 4px; margin-top: 8px; direction: ltr; }
-    .tile { position: relative; width: 36px; height: 50px; border-radius: 8px; background: linear-gradient(to bottom, #232C52 0 50%, #121A3C 50% 100%); display: grid; place-items: center; font: 800 35px/1 ui-monospace, Menlo, monospace; box-shadow: 0 6px 18px rgba(0,0,0,.35); }
-    .tile::after { content: ""; position: absolute; left: 0; right: 0; top: calc(50% - .75px); height: 1.5px; background: #060A1C; }
-    .unit { font-weight: 800; font-size: 20px; color: var(--sub); margin: 0 9px 5px 2px; }
+    .tile { position: relative; width: 36px; height: 50px; border-radius: 8px; background: linear-gradient(to bottom, #FFFFFF 0 50%, #EDF2FA 50% 100%); color: #14204F; display: grid; place-items: center; font: 800 35px/1 ui-monospace, Menlo, monospace; box-shadow: 0 6px 18px rgba(0,0,0,.35); }
+    .tile::after { content: ""; position: absolute; left: 0; right: 0; top: calc(50% - .75px); height: 1.5px; background: #C9D4E6; }
+    .unit { font-weight: 800; font-size: 20px; color: #fff; text-shadow: 0 1px 8px rgba(0,0,0,.6); margin: 0 9px 5px 2px; }
     .big { font-size: 34px; font-weight: 900; margin-top: 6px; }
-    .chip { font-weight: 800; font-size: 16px; border-radius: 999px; padding: 9px 15px; background: rgba(255,255,255,.1); }
-    .chip.ok { background: rgba(91,227,154,.16); color: var(--green); } .chip.late { background: rgba(255,192,97,.17); color: var(--amber); } .chip.bad { background: rgba(255,143,143,.17); color: var(--red); }
-    .card { border-radius: 24px; overflow: hidden; margin-top: 18px; background: rgba(12,16,34,.82); border: 1px solid var(--line); }
-    .maps { position: relative; height: 340px; direction: ltr; background: radial-gradient(circle at 50% 45%, #14204F, #060A1C 75%); }
+    .chip { font-weight: 800; font-size: 16px; border-radius: 999px; padding: 9px 15px; background: var(--card); color: var(--ink); }
+    .chip.ok { background: #DDF6E7; color: var(--green); } .chip.late { background: #FFEFCF; color: var(--amber); } .chip.bad { background: #FFE1E1; color: var(--red); }
+    .card { border-radius: 24px; overflow: hidden; margin-top: 18px; background: var(--card); box-shadow: var(--lift); }
+    .maps { position: relative; height: 340px; direction: ltr; background: radial-gradient(circle at 50% 45%, #F4F9FF, #B9D6F5 80%); }
     .map { position: absolute; inset: 0; overflow: hidden; background: linear-gradient(to bottom left, #3F62CF 0%, #223C8C 45%, #14204F 100%); transition: opacity .6s; }
     .map.off { opacity: 0; }
     .globe { position: absolute !important; inset: 0; opacity: 0; transition: opacity .8s; font-family: inherit !important; color: #fff; }
     .globe.on { opacity: 1; }
-    .globe.maplibregl-pseudo-fullscreen { position: fixed !important; inset: 0; z-index: 50; background: radial-gradient(circle at 50% 45%, #14204F, #060A1C 75%); }
+    .globe.maplibregl-pseudo-fullscreen { position: fixed !important; inset: 0; z-index: 50; background: radial-gradient(circle at 50% 45%, #F4F9FF, #B9D6F5 80%); }
     .maplibregl-pseudo-fullscreen .maplibregl-ctrl-top-right { top: env(safe-area-inset-top); } .maplibregl-pseudo-fullscreen .gbtn { bottom: max(18px, env(safe-area-inset-bottom)); }
     .gport { display: flex; flex-direction: column; align-items: center; gap: 4px; pointer-events: none; }
     .gport.here b { margin-bottom: 14px; } .gport.under.here b { margin: 14px 0 0; }
@@ -68,7 +68,7 @@
     .globe .maplibregl-ctrl-attrib { color: #333; font-size: 12px; }
     .globe .maplibregl-cooperative-gesture-screen { font-size: 17px; }
     .far { padding: 15px 18px 14px; border-bottom: 1px solid var(--line); }
-    .bar { height: 7px; border-radius: 9px; background: rgba(255,255,255,.22); overflow: hidden; }
+    .bar { height: 7px; border-radius: 9px; background: #E3EAF4; overflow: hidden; }
     .bar i { display: block; height: 100%; border-radius: 9px; background: #34C76F; }
     .overnow { font-size: 24px; font-weight: 900; letter-spacing: -.02em; line-height: 1.15; margin-bottom: 11px; }
     .fars { display: flex; justify-content: space-between; gap: 12px; margin-top: 9px; font-weight: 800; font-size: 16px; font-variant-numeric: tabular-nums; }
@@ -80,20 +80,20 @@
     .plane { width: 32px; height: 32px; display: grid; place-items: center; }
     .plane svg { width: 30px; height: 30px; fill: #fff; stroke: #0A1024; stroke-width: 2.2; paint-order: stroke; stroke-linejoin: round; overflow: visible; }
     /* what the plane itself is sending */
-    .facts { margin-top: 14px; border-radius: 22px; background: rgba(12,16,34,.82); border: 1px solid var(--line); overflow: hidden; }
+    .facts { margin-top: 14px; border-radius: 22px; background: var(--card); color: var(--ink); box-shadow: var(--lift); overflow: hidden; }
     .cells { display: grid; grid-template-columns: 1fr 1fr; gap: 1px; }
     .cells .fact { box-shadow: 0 0 0 1px var(--line); } .cells .odd { grid-column: 1 / -1; }
     .old { padding: 11px 14px; font-size: 15px; font-weight: 700; color: var(--amber); border-bottom: 1px solid var(--line); }
     .facts > .fact { border-top: 1px solid var(--line); }
     .fact { padding: 10px 15px 11px; min-width: 0; }
     .fact .k { display: flex; justify-content: space-between; gap: 10px; color: var(--sub); font-size: 14px; font-weight: 700; }
-    .fact .k b { color: #fff; font-weight: 800; }
+    .fact .k b { color: var(--ink); font-weight: 800; }
     .fact .v { font-size: 22px; font-weight: 900; letter-spacing: -.02em; line-height: 1.15; margin-top: 2px; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
-    .fact .s { color: #D3DCF8; font-size: 14px; line-height: 1.3; margin-top: 2px; }
+    .fact .s { color: var(--sub); font-size: 14px; line-height: 1.3; margin-top: 2px; }
     .climb { display: flex; align-items: flex-end; gap: 1.5px; height: 44px; margin-top: 8px; direction: ltr; }
-    .climb i { flex: 1; min-width: 1px; border-radius: 3px 3px 0 0; background: #6F8BE8; } .climb i:last-child { background: #fff; }
+    .climb i { flex: 1; min-width: 1px; border-radius: 3px 3px 0 0; background: #8FB0F2; } .climb i:last-child { background: var(--orange); }
     .climb + .k { direction: ltr; margin-top: 4px; font-weight: 600; }
-    .news { margin-top: 14px; border-radius: 22px; background: rgba(12,16,34,.82); border-inline-start: 5px solid #FFA31A; padding: 13px 16px; font-size: 15px; line-height: 1.4; color: #D3DCF8; } .news b { display: block; color: #fff; font-size: 17px; font-weight: 800; }
+    .news { margin-top: 14px; border-radius: 22px; background: var(--card); box-shadow: var(--lift); border-inline-start: 5px solid #FFA31A; padding: 13px 16px; font-size: 15px; line-height: 1.4; color: var(--sub); } .news b { display: block; color: var(--ink); font-size: 17px; font-weight: 800; }
     .lands { display: flex; flex-wrap: wrap; gap: 2px 14px; margin: 4px 0 3px; font-size: 15px; font-weight: 800; }
     .ends { display: grid; grid-template-columns: 1fr 1fr; }
     .end { padding: 16px 18px 18px; min-width: 0; }
@@ -101,23 +101,24 @@
     .end .place { font-weight: 800; font-size: 16px; overflow-wrap: anywhere; }
     .end .time { font-size: 38px; font-weight: 900; letter-spacing: -.02em; line-height: 1.1; margin-top: 6px; font-variant-numeric: tabular-nums; }
     .was { color: var(--sub); font-size: 16px; font-weight: 700; } .was s { font-variant-numeric: tabular-nums; }
-    .small { color: #D3DCF8; font-size: 15px; line-height: 1.45; margin-top: 4px; }
-    .small b { color: #fff; }
-    .stay { display: flex; align-items: stretch; margin-top: 14px; border-radius: 22px; overflow: hidden; background: #1A2348; color: inherit; text-decoration: none; }
-    .stay img { width: 122px; min-height: 108px; object-fit: cover; background: #26315F; }
+    .small { color: var(--sub); font-size: 15px; line-height: 1.45; margin-top: 4px; }
+    .small b { color: var(--ink); }
+    .stay { display: flex; align-items: stretch; margin-top: 14px; border-radius: 22px; overflow: hidden; background: var(--card); box-shadow: var(--lift); color: inherit; text-decoration: none; }
+    .stay img { width: 122px; min-height: 108px; object-fit: cover; background: #DDE5F1; }
     .stay > div { padding: 14px 16px; align-self: center; min-width: 0; }
     .stay .n { font-weight: 800; font-size: 18px; line-height: 1.2; }
     .btn { display: block; text-align: center; background: var(--orange); color: #fff; font-weight: 800; font-size: 18px; text-decoration: none; border-radius: 18px; padding: 17px; margin-top: 18px; }
     .row { display: flex; gap: 10px; margin-top: 10px; }
-    .row a { flex: 1; text-align: center; border: 1.5px solid rgba(255,255,255,.35); border-radius: 16px; padding: 13px 8px; color: #fff; font-weight: 700; font-size: 16px; text-decoration: none; }
+    .row a { flex: 1; text-align: center; border: 1.5px solid #C6D1E3; border-radius: 16px; padding: 13px 8px; color: var(--ink); font-weight: 700; font-size: 16px; text-decoration: none; }
     .note { color: var(--sub); font-size: 15px; line-height: 1.5; margin: 18px 0 0; }
     .note a, .credit a { color: inherit; }
-    .credit { color: #93A0C8; font-size: 13px; margin: 10px 0 0; }
-    a:focus-visible, button:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+    .foot { margin-top: 14px; border-radius: 22px; background: var(--card); box-shadow: var(--lift); padding: 16px 18px 18px; } .foot .note { margin-top: 12px; } .foot .why { margin-top: 0; }
+    .credit { color: var(--sub); font-size: 13px; margin: 10px 0 0; }
+    a:focus-visible, button:focus-visible { outline: 3px solid var(--orange); outline-offset: 3px; }
     [hidden] { display: none !important; }
     @media (min-width: 900px) {
       .photo { height: 100vh; position: fixed; }
-      .photo::after { background: linear-gradient(to right, rgba(10,16,36,.72) 0%, rgba(10,16,36,.3) 48%, rgba(10,16,36,.55) 100%), linear-gradient(to bottom, rgba(10,16,36,.35), rgba(10,16,36,.62)); }
+      .photo::after { background: linear-gradient(to right, rgba(10,16,36,.46) 0%, rgba(10,16,36,.1) 50%, rgba(10,16,36,0) 100%), linear-gradient(to bottom, rgba(10,16,36,.25), rgba(10,16,36,0) 30%); }
       main { max-width: 1320px; min-height: 100vh; display: grid; grid-template-columns: 1fr minmax(460px, 1.15fr); grid-template-rows: auto 1fr; column-gap: 56px; padding: 30px 32px 48px; }
       header { grid-column: 1 / -1; }
       .top { padding: 0; align-self: center; }
@@ -132,7 +133,6 @@
       .facts { margin-top: 16px; } .cells { grid-template-columns: repeat(6, 1fr); } .cells .fact { padding: 9px 12px 10px; } .cells .v { font-size: 20px; } .cells .fact { grid-column: span 2; } .cells .last1 { grid-column: 1 / -1; } .cells .last2 { grid-column: span 3; }
       .maps { height: min(48vh, 480px); min-height: 340px; }
       .state { justify-content: flex-start; gap: 28px; }
-      .note, .credit { color: #D3DCF8; }
     }
     @media (prefers-reduced-motion: reduce) { .photo, .map, .globe { transition: none; } .gplane.on span { animation: none; } }
   </style>
@@ -167,6 +167,7 @@
       <a class="stay" id="stay" hidden><img id="hp" alt="" /><div><div class="small" data-t>Staying at</div><div class="n" id="hn" translate="no"></div></div></a>
       <a class="btn" id="open" href="#" data-t>Follow it in the StayOdds app</a>
       <button class="sharef" id="share" type="button" data-t>Share this flight</button>
+      <div class="foot">
       <p class="note why" data-t>In the app it joins your Family flights and your Home Screen widget.</p>
       <div class="row">
         <a href="https://apps.apple.com/app/id6839838086" target="_blank" rel="noopener">App Store</a>
@@ -177,9 +178,10 @@
       <p class="note how" id="from" hidden></p>
       <p class="note" id="others" hidden><span data-t>See this flight on</span> <a id="fr24" target="_blank" rel="noopener" translate="no">Flightradar24</a> · <a id="fa" target="_blank" rel="noopener" translate="no">FlightAware</a></p>
       <p class="credit" id="credit" translate="no" hidden></p>
+      </div>
     </section>
   </main>
   <script src="/assets/flight/core.js?v=4"></script>
-  <script src="/assets/flight/page.js?v=16"></script>
+  <script src="/assets/flight/page.js?v=17"></script>
 </body>
 </html>
