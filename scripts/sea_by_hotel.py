@@ -15,14 +15,15 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "data" / "climate-year.json"
-NEAR = 5  # km. The coast map leaves out small islands, so beach resorts and these countries count as by the sea too
+NEAR = 12  # km on a coarse map: hotels right on the beach can measure 11 (Costa Mujeres, Camps Bay), Ubud and Rome 17 and more.
+# The map leaves out small islands, so beach resorts and these countries count as by the sea too
 ISLANDS = {"Maldives", "Seychelles", "French Polynesia", "Bermuda", "Turks and Caicos Islands", "British Virgin Islands", "Anguilla", "Bahamas", "The Bahamas"}
 SOURCE = "; sea: NOAA OISST V2 High Resolution, 1991-2020 means"
 
 
 def lake(h):
-    """the Great Lakes are in the sea records; a lake is not the sea"""
-    return 41 <= h["lat"] <= 49.5 and -93 <= h["lng"] <= -76
+    """the Great Lakes and the river at Buenos Aires are in the sea records, and neither is the sea"""
+    return (41 <= h["lat"] <= 49.5 and -93 <= h["lng"] <= -76) or (-35 <= h["lat"] <= -34 and -59.5 <= h["lng"] <= -57)
 
 
 def main():
