@@ -163,12 +163,13 @@
     box.hidden = !p || !O; if (box.hidden) return;
     var key = r.at + '|' + (r.profile || []).length; if (key === factsKey) return; factsKey = key;
     var N = function (v, st) { return new Intl.NumberFormat(LANG).format(Math.round(v / st) * st); }, F = /-US$/i.test(navigator.language || '');
-    var high = function (m) { return MILES ? N(m * 3.28084, 100) + ' ft' : N(m, 100) + ' m'; }, fast = function (k) { return MILES ? N(k / 1.609344, 1) + ' mph' : N(k, 1) + ' km/h'; };
+    var L = function (x) { return '\u2066' + x + '\u2069'; }; // a figure and its unit stay together, minus first, in Arabic and Farsi
+    var high = function (m) { return L(MILES ? N(m * 3.28084, 100) + ' ft' : N(m, 100) + ' m'); }, fast = function (k) { return L(MILES ? N(k / 1.609344, 1) + ' mph' : N(k, 1) + ' km/h'); };
     var up = r.climbM || 0, moving = Math.abs(up) >= 90, list = [];
     if (r.altM) list.push(['Height', high(r.altM), moving ? T(up > 0 ? 'Climbing {n} a minute' : 'Coming down {n} a minute').replace('{n}', MILES ? N(Math.abs(up) * 3.28084, 100) + ' ft' : N(Math.abs(up), 10) + ' m') + (r.aimM && Math.abs(r.aimM - r.altM) > 250 && (up > 0) === (r.aimM > r.altM) ? ', ' + T('to {h}').replace('{h}', high(r.aimM)) : '') : T('Flying level')]);
     if (r.kmh) list.push(['Speed', fast(r.kmh), r.airKmh ? T('{s} through the air').replace('{s}', fast(r.airKmh)) : '']);
     if (r.windKmh != null && r.windFrom != null && r.track != null) { var w = O.windOnNose(r.windFrom, r.windKmh, r.track); list.push(['Wind', fast(r.windKmh), Math.abs(w) < 15 ? T('From the side') : T(w > 0 ? 'Slowing it down by {s}' : 'Pushing it along by {s}').replace('{s}', fast(Math.abs(w)))]); }
-    if (r.outC != null) { var f = Math.round(r.outC * 9 / 5 + 32) + '°F', c = r.outC + '°C'; list.push(['Air outside', F ? f : c, F ? c : f]); }
+    if (r.outC != null) { var f = L(Math.round(r.outC * 9 / 5 + 32) + '°F'), c = L(r.outC + '°C'); list.push(['Air outside', F ? f : c, F ? c : f]); }
     if (r.track != null) list.push(['Flying towards', T(O.compassWords(r.track)), r.track + '°']);
     if (r.reg) list.push(['This plane', r.reg, [O.aircraftName(r.type), r.built ? T('built {y}').replace('{y}', r.built) : ''].filter(Boolean).join(', ')]);
     var el = function (cls, text, to) { var e = document.createElement('div'); e.className = cls; if (text) e.textContent = text; to.appendChild(e); return e; };
@@ -182,7 +183,7 @@
       var top = Math.max(r.altM || 0, Math.max.apply(null, h.map(function (x) { return x[1]; }))), e = el('fact', '', box), m = h[h.length - 1][0] - h[0][0];
       row(T('Height so far'), T('Highest {h}').replace('{h}', high(top)), e);
       var c2 = el('climb', '', e); h.forEach(function (x) { var b = document.createElement('i'); b.style.height = Math.max(4, x[1] / top * 100) + '%'; c2.appendChild(b); });
-      row(T('{t} ago').replace('{t}', (m >= 60 ? Math.floor(m / 60) + 'h ' : '') + m % 60 + 'm'), T('Now'), e);
+      row(T('{t} ago').replace('{t}', L((m >= 60 ? Math.floor(m / 60) + 'h ' : '') + m % 60 + 'm')), T('Now'), e);
     }
     var on = O.countriesUnder(r.trail || []);
     var foot = [r.callsign ? T('Call sign') + ' ' + r.callsign : '', r.callsign && r.squawk ? T('Radar code {n}').replace('{n}', r.squawk) : '', r.mach ? 'Mach ' + r.mach.toFixed(2) : ''].filter(Boolean).join(' · ');
