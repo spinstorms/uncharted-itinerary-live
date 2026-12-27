@@ -43,7 +43,7 @@
     .big { font-size: 34px; font-weight: 900; margin-top: 6px; }
     .chip { font-weight: 800; font-size: 16px; border-radius: 999px; padding: 9px 15px; background: rgba(255,255,255,.1); }
     .chip.ok { background: rgba(91,227,154,.16); color: var(--green); } .chip.late { background: rgba(255,192,97,.17); color: var(--amber); } .chip.bad { background: rgba(255,143,143,.17); color: var(--red); }
-    .card { border-radius: 24px; overflow: hidden; margin-top: 18px; background: linear-gradient(to bottom left, #3F62CF 0%, #223C8C 45%, #14204F 100%); }
+    .card { border-radius: 24px; overflow: hidden; margin-top: 18px; background: rgba(12,16,34,.82); border: 1px solid var(--line); }
     .maps { position: relative; height: 340px; direction: ltr; background: radial-gradient(circle at 50% 45%, #14204F, #060A1C 75%); }
     .map { position: absolute; inset: 0; overflow: hidden; background: linear-gradient(to bottom left, #3F62CF 0%, #223C8C 45%, #14204F 100%); transition: opacity .6s; }
     .map.off { opacity: 0; }
@@ -80,9 +80,10 @@
     .plane { width: 32px; height: 32px; display: grid; place-items: center; }
     .plane svg { width: 30px; height: 30px; fill: #fff; stroke: #0A1024; stroke-width: 2.2; paint-order: stroke; stroke-linejoin: round; overflow: visible; }
     /* what the plane itself is sending */
-    .facts { margin-top: 14px; border-radius: 22px; background: #18214A; overflow: hidden; }
-    .cells { display: grid; grid-template-columns: 1fr 1fr; gap: 1px; background: var(--line); }
-    .cells .fact { background: #18214A; } .cells .odd { grid-column: 1 / -1; }
+    .facts { margin-top: 14px; border-radius: 22px; background: rgba(12,16,34,.82); border: 1px solid var(--line); overflow: hidden; }
+    .cells { display: grid; grid-template-columns: 1fr 1fr; gap: 1px; }
+    .cells .fact { box-shadow: 0 0 0 1px var(--line); } .cells .odd { grid-column: 1 / -1; }
+    .old { padding: 11px 14px; font-size: 15px; font-weight: 700; color: var(--amber); border-bottom: 1px solid var(--line); }
     .facts > .fact { border-top: 1px solid var(--line); }
     .fact { padding: 10px 15px 11px; min-width: 0; }
     .fact .k { display: flex; justify-content: space-between; gap: 10px; color: var(--sub); font-size: 14px; font-weight: 700; }
@@ -92,6 +93,7 @@
     .climb { display: flex; align-items: flex-end; gap: 1.5px; height: 44px; margin-top: 8px; direction: ltr; }
     .climb i { flex: 1; min-width: 1px; border-radius: 3px 3px 0 0; background: #6F8BE8; } .climb i:last-child { background: #fff; }
     .climb + .k { direction: ltr; margin-top: 4px; font-weight: 600; }
+    .news { margin-top: 14px; border-radius: 22px; background: rgba(12,16,34,.82); border-inline-start: 5px solid #FFA31A; padding: 13px 16px; font-size: 15px; line-height: 1.4; color: #D3DCF8; } .news b { display: block; color: #fff; font-size: 17px; font-weight: 800; }
     .lands { display: flex; flex-wrap: wrap; gap: 2px 14px; margin: 4px 0 3px; font-size: 15px; font-weight: 800; }
     .ends { display: grid; grid-template-columns: 1fr 1fr; }
     .end { padding: 16px 18px 18px; min-width: 0; }
@@ -127,7 +129,7 @@
       main.rich .top { align-self: start; position: sticky; top: 16px; } main.rich .side { align-self: start; } main.rich .card { margin-top: 0; }
       main.rich h1 { font-size: clamp(34px, 4.1vw, 60px); margin-top: 10px; } main.rich .state { margin-top: 12px; }
       main.rich .tile { width: 40px; height: 54px; font-size: 38px; }
-      .facts { margin-top: 16px; background: rgba(20,29,68,.9); } .cells { grid-template-columns: repeat(3, 1fr); } .cells .fact { background: #161F48; padding: 9px 12px 10px; } .cells .v { font-size: 20px; } .cells .odd { grid-column: auto; }
+      .facts { margin-top: 16px; } .cells { grid-template-columns: repeat(6, 1fr); } .cells .fact { padding: 9px 12px 10px; } .cells .v { font-size: 20px; } .cells .fact { grid-column: span 2; } .cells .last1 { grid-column: 1 / -1; } .cells .last2 { grid-column: span 3; }
       .maps { height: min(48vh, 480px); min-height: 340px; }
       .state { justify-content: flex-start; gap: 28px; }
       .note, .credit { color: #D3DCF8; }
@@ -160,6 +162,7 @@
           <div class="end"><div class="place" id="p1"></div><div class="time" id="t1"></div><div class="was" id="w1" hidden></div><div class="small" id="s1"></div></div>
         </div>
       </div>
+      <div class="news" id="news" hidden></div>
       <div class="facts" id="facts" hidden></div>
       <a class="stay" id="stay" hidden><img id="hp" alt="" /><div><div class="small" data-t>Staying at</div><div class="n" id="hn" translate="no"></div></div></a>
       <a class="btn" id="open" href="#" data-t>Follow it in the StayOdds app</a>
@@ -171,11 +174,12 @@
       </div>
       <p class="note" id="about"></p>
       <p class="note how" id="how" data-t hidden>The plane's place is worked out from its times.</p>
+      <p class="note how" id="from" hidden></p>
       <p class="note" id="others" hidden><span data-t>See this flight on</span> <a id="fr24" target="_blank" rel="noopener" translate="no">Flightradar24</a> · <a id="fa" target="_blank" rel="noopener" translate="no">FlightAware</a></p>
       <p class="credit" id="credit" translate="no" hidden></p>
     </section>
   </main>
   <script src="/assets/flight/core.js?v=4"></script>
-  <script src="/assets/flight/page.js?v=13"></script>
+  <script src="/assets/flight/page.js?v=15"></script>
 </body>
 </html>
