@@ -3,10 +3,12 @@
 //   Avinor     every Avinor airport in Norway. Data from avinor.no, credited and linked where shown. Their rules: at most one
 //              look every 3 minutes for an airport, kept here, and people's phones never ask them directly
 //   Taoyuan    Taipei (TPE), the airport's own list of today and tomorrow. Taiwan's Open Government Data Licence v1
+//   Amsterdam  (AMS) the airport's own flight list, up to 100 looks a minute, free; the keys SCHIPHOL_ID and SCHIPHOL_SECRET are
+//              Supabase secrets, and without them it is left out. Their rules: no use of their name or logo, no raw copies sold
 // and FAA NAS Status: delays for a whole American airport, with the reason. That is never said to be about one flight.
 const MIN = 60_000;
 export type Says = {
-  /** who says so */ by: "Avinor" | "Taoyuan Airport"; url: string;
+  /** who says so */ by: "Avinor" | "Taoyuan Airport" | "Amsterdam Airport"; url: string;
   gate?: string; belt?: string; terminal?: string; /** check-in desks */ desks?: string;
   /** airport's own clock, "2026-12-27T14:05" */ scheduled?: string; /** a new time */ estimated?: string; /** left, or landed */ done?: string;
   cancelled?: boolean;
@@ -22,6 +24,7 @@ function keep<T>(key: string, mins: number, ask: () => Promise<T>): Promise<T> {
   const had = kept.get(key);
   if (had && Date.now() - had.at < mins * MIN) return had.v;
   const v = ask();
+  if (kept.size > 400) for (const [k, x] of kept) if (Date.now() - x.at > 30 * MIN) kept.delete(k);
   kept.set(key, { at: Date.now(), v });
   v.catch(() => { const k = kept.get(key); if (k?.v === v) k.at = Date.now() - (mins - 1) * MIN; });
   return v;
@@ -70,6 +73,53 @@ export function fromTaoyuan(list: string, flight: string, dir: "D" | "A", dueMs:
   };
 }
 
+// ---- Amsterdam: a key good for 30 minutes is asked for with ours, then used for every look ----
+let amsKey: { token: string; till: number } | null = null, amsOff = 0;
+async function amsterdamKey(): Promise<string | null> {
+  const id = Deno.env.get("SCHIPHOL_ID")?.trim() ?? "", secret = Deno.env.get("SCHIPHOL_SECRET")?.trim() ?? "";
+  // no keys yet (or only a stand-in), or they were refused a moment ago
+  if (id.length < 20 || secret.length < 30 || Date.now() < amsOff) return null;
+  if (amsKey && Date.now() < amsKey.till) return amsKey.token;
+  const r = await fetch("https://api.auth.schiphol.nl/oauth/token", {
+    method: "POST", signal: AbortSignal.timeout(6000), headers: { "Content-Type": "application/x-www-form-urlencoded" },
+    body: new URLSearchParams({ grant_type: "client_credentials", client_id: id, client_secret: secret, audience: "https://api.schiphol.nl/public" }),
+  });
+  const j = r.ok ? await r.json() : (await r.body?.cancel(), null);
+  if (!j?.access_token) { amsOff = Date.now() + 10 * MIN; console.log("Amsterdam: key refused", r.status); return null; }
+  amsKey = { token: j.access_token, till: Date.now() + (Number(j.expires_in ?? 1800) - 60) * 1000 };
+  return amsKey.token;
+}
+/** the flight on the day it is due. Low numbers are written both ways ("KL605", "KL0605") */
+async function askAmsterdam(flight: string, dir: "D" | "A", dueMs: number): Promise<any[]> {
+  const key = await amsterdamKey();
+  if (!key) return [];
+  const short = same(flight), long = short.slice(0, 2) + short.slice(2).padStart(4, "0");
+  for (const name of new Set([short, long])) {
+    const q = new URLSearchParams({ flightName: name, flightDirection: dir, scheduleDate: clock(dueMs, "Europe/Amsterdam").slice(0, 10) });
+    const r = await fetch(`https://api.schiphol.nl/public/public-flights/v4/flights?${q}`, { signal: AbortSignal.timeout(6000), headers: { Authorization: `Bearer ${key}`, Accept: "application/json" } });
+    if (r.status === 401) amsKey = null;
+    if (r.status === 401 || r.status === 403 || r.status === 429) { amsOff = Date.now() + 5 * MIN; await r.body?.cancel(); console.log("Amsterdam: look refused", r.status); return []; }
+    const list = r.status === 200 ? (await r.json())?.flights : (await r.body?.cancel(), null);
+    if (Array.isArray(list) && list.length) return list;
+  }
+  return [];
+}
+export function fromAmsterdam(list: any[], flight: string, dir: "D" | "A", dueMs: number): Says | null {
+  // times come as the airport's own clock with its offset, "2026-12-27T14:05:00.000+01:00"
+  const at = (v: unknown) => (typeof v === "string" && /^\d{4}-\d\d-\d\dT\d\d:\d\d/.test(v) && Number.isFinite(Date.parse(v)) ? clock(Date.parse(v), "Europe/Amsterdam") : undefined);
+  const txt = (v: unknown) => (typeof v === "number" || (typeof v === "string" && v.trim()) ? String(v).trim() : undefined);
+  const x = (Array.isArray(list) ? list : []).filter((f) => same(String(f?.flightName ?? "")) === same(flight) && f.flightDirection === dir)
+    .map((f) => ({ f, due: Date.parse(f.scheduleDateTime) })).filter((r) => Math.abs(r.due - dueMs) <= 6 * 60 * MIN).sort((a, b) => Math.abs(a.due - dueMs) - Math.abs(b.due - dueMs))[0];
+  if (!x) return null;
+  const { f } = x, out = dir === "D", states: string[] = f.publicFlightState?.flightStates ?? [], due = at(f.scheduleDateTime);
+  const done = at(out ? f.actualOffBlockTime : f.actualLandingTime), exp = at(out ? f.publicEstimatedOffBlockTime : f.estimatedLandingTime);
+  const belts = (f.baggageClaim?.belts ?? []).map(txt).filter(Boolean).join(", ");
+  return {
+    by: "Amsterdam Airport", url: "https://www.schiphol.nl", gate: txt(f.gate), terminal: txt(f.terminal), belt: !out && belts ? belts : undefined,
+    scheduled: due, estimated: !done && exp && exp !== due ? exp : undefined, done, cancelled: states.includes("CNX") || undefined,
+  };
+}
+
 /** what the airport says about this flight leaving or landing there; null: not one of these airports, or it does not list it */
 export async function airportSays(code: string | null | undefined, flight: string, dir: "D" | "A", dueMs: number): Promise<Says | null> {
   if (!code || !Number.isFinite(dueMs)) return null;
@@ -78,6 +128,7 @@ export async function airportSays(code: string | null | undefined, flight: strin
   try {
     if (NORWAY.has(code)) return fromAvinor(await keep(code, 3, async () => readAvinor(await text(`https://asrv.avinor.no/XmlFeed/v1.0?airport=${code}&TimeFrom=20&TimeTo=24`, "iso-8859-1"))), flight, dir, dueMs);
     if (code === "TPE") return fromTaoyuan(await keep("TPE", 5, () => text("https://www.taoyuan-airport.com/uploads/flightx/a_flight_v4.txt", "big5")), flight, dir, dueMs);
+    if (code === "AMS") return fromAmsterdam(await keep(`AMS ${dir} ${same(flight)} ${Math.round(dueMs / (6 * 60 * MIN))}`, 3, () => askAmsterdam(flight, dir, dueMs)), flight, dir, dueMs);
   } catch { /* the airport's site is down: the other data stands */ }
   return null;
 }

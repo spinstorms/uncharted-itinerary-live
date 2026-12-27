@@ -161,7 +161,7 @@ async function planeFacts(row: Row, asked: Map<string, Promise<unknown>>): Promi
     asked.set(q, fetch(`${(Deno.env.get("SUPABASE_URL") ?? "").replace(/\/$/, "")}/functions/v1/plane-position?${q}`, { headers: { apikey: key, Authorization: `Bearer ${key}` }, signal: AbortSignal.timeout(12_000) })
       .then((r) => (r.ok ? r.json() : null)).catch(() => null));
   }
-  return facts(await asked.get(q), a, b, depart, now);
+  return facts(flight, await asked.get(q), a, b, depart, now);
 }
 const bytes = (v: unknown) => new TextEncoder().encode(JSON.stringify(v)).length;
 
