@@ -199,6 +199,18 @@ export function fromTelAviv(list: any[], flight: string, dir: "D" | "A", dueMs: 
   };
 }
 
+async function lookAtLyon(dir: "D" | "A"): Promise<null> {
+  const user = Deno.env.get("LYON_USER")?.trim(), pass = Deno.env.get("LYON_PASSWORD")?.trim();
+  if (!user || !pass) { console.log("Lyon: no keys"); return null; }
+  const r = await fetch(`https://data.grandlyon.com/fr/datapusher/ws/rdata/adl_aeroport_lyon.adlvoloperationnel${dir === "D" ? "depart" : "arrivee"}/all.json?maxfeatures=1000&start=1`, { signal: AbortSignal.timeout(9000), headers: { Authorization: `Basic ${btoa(String.fromCharCode(...new TextEncoder().encode(`${user}:${pass}`)))}`, Accept: "application/json" } });
+  if (!r.ok) { await r.body?.cancel(); console.log(`Lyon ${dir}: refused ${r.status}`); return null; }
+  const l: any[] = (await r.json())?.values ?? [], top = (k: string) => l.map((x) => String(x?.[k] ?? "")).sort().at(-1);
+  const pick = (x: any) => Object.fromEntries(Object.entries(x ?? {}).filter(([k, v]) => v !== null && v !== "" && /^timestamps|iataflightnumber|tripnumber|gates|desks|belts|carrousels|terminal|status|remark|last_update/.test(k)));
+  console.log(`Lyon ${dir}: ${l.length} rows, now ${new Date().toISOString()}, newest update ${top("last_update_fme")}, changed ${top("timestamps_modificationdate")}, due up to ${top(dir === "D" ? "timestamps_sobt" : "timestamps_sibt")}`);
+  console.log(`Lyon ${dir} sample: ${JSON.stringify([l[0], l[Math.floor(l.length / 2)], l.at(-1)].map(pick))}`);
+  return null;
+}
+
 /** what the airport says about this flight leaving or landing there; null: not one of these airports, or it does not list it */
 export async function airportSays(code: string | null | undefined, flight: string, dir: "D" | "A", dueMs: number): Promise<Says | null> {
   if (!code || !Number.isFinite(dueMs)) return null;
@@ -215,6 +227,8 @@ export async function airportSays(code: string | null | undefined, flight: strin
     }
     if (code === "TPE") return fromTaoyuan(await keep("TPE", 5, () => text("https://www.taoyuan-airport.com/uploads/flightx/a_flight_v4.txt", "big5")), flight, dir, dueMs);
     if (code === "AMS") return fromAmsterdam(await keep(`AMS ${dir} ${same(flight)} ${Math.round(dueMs / (6 * 60 * MIN))}`, 3, () => askAmsterdam(flight, dir, dueMs)), flight, dir, dueMs);
+    // Lyon, a first look: only whether their list is let in, how fresh it is and how its times are written. Nothing is shown from it yet
+    if (code === "LYS") { await keep(`LYS ${dir}`, 10, () => lookAtLyon(dir)); return null; }
     if (code === "TLV") {
       const q = new URLSearchParams({ resource_id: "e83f763b-b7d7-479e-b172-ae981ddc6de5", limit: "5000", filters: JSON.stringify({ CHAORD: dir }), fields: "CHOPER,CHFLTN,CHSTOL,CHPTOL,CHAORD,CHTERM,CHCINT,CHRMINE" });
       return fromTelAviv(await keep(`TLV ${dir}`, 8, async () => JSON.parse(await text(`https://data.gov.il/api/3/action/datastore_search?${q}`))?.result?.records ?? []), flight, dir, dueMs);
