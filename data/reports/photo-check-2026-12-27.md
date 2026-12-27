@@ -123,4 +123,4 @@ Best known first. 'Gallery' means the repo already holds other photos of this ho
 
 None added, and data/plane-photo-credits-next.json was not created. Still to do when Commons is reachable: United (only UA-boeing-777-300er was in assets/planes/ for it), American, Bangkok Airways, El Al, easyJet, Ryanair, Jet2, TUI, Wizz, Vueling, Iberia, ITA, Aegean and Norwegian.
 
-Note: the Mac session "stayodds app" claimed assets/planes/ at 14:35 on 27 December and added photos until about 18:02. Check what it has added before starting job B again.
+Note: the Mac session "stayodds app" added plane photos in assets/planes/ on 27 December and released the flight card later that day. Check what is there before starting job B again.
