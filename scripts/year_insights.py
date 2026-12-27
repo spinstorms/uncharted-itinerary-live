@@ -153,6 +153,42 @@ def _pick(rows: list[dict[str, Any]], n: int, per_country: int) -> list[dict[str
     return out
 
 
+# two places in one country whose rain comes at different times; the month with the biggest difference is worked out
+SWAPS = [("Phuket", "Koh Samui"), ("Koh Samui", "Bangkok"), ("Puerto Vallarta", "Los Cabos"), ("Riviera Maya", "Los Cabos"), ("Sydney", "Melbourne")]
+
+
+def weather_lists(places: list[dict[str, Any]], ref, pct) -> dict[str, Any]:
+    """The rest of the Weather tab (Oliver, 27 Dec 2026: "can we get even more weather data into there")"""
+    by = {p["place"]: p for p in places}
+    # every place, for "look up any place": highs, rain, price against its usual price
+    wx = [{**ref(p), "h": p["high"], "r": p["rain"], "p": [None if v is None else pct(v) for v in p["price"]] if p["price"] else None}
+          for p in sorted(places, key=lambda p: p["place"])]
+    hot = _pick(sorted(({**ref(p), "t": max(p["high"]), "m": p["high"].index(max(p["high"]))} for p in places), key=lambda x: -x["t"]), 8, 2)
+    cool = []
+    for p in places:
+        if p["price"] and p["price"][7] is not None and all(19 <= p["high"][m] <= 26 and p["rain"][m] <= 75 for m in (6, 7)):
+            cool.append({**ref(p), "t": p["high"][7], "r": p["rain"][7], "p": pct(p["price"][7])})
+    cool = _pick(sorted(cool, key=lambda x: (x["p"], x["r"])), 6, 1)
+    # warm all year, so the price difference is about the rain and not the cold
+    save = []
+    for p in places:
+        if not p["price"] or None in p["price"] or min(p["high"]) < 22:
+            continue
+        o = sorted(range(12), key=lambda m: p["rain"][m])
+        if sum(p["rain"][m] for m in o[9:]) < 450:
+            continue
+        save.append({**ref(p), "p": pct(st.mean(p["price"][m] for m in o[9:]) / st.mean(p["price"][m] for m in o[:3])), "m": sorted(o[9:]),
+                     "mm": round(st.mean(p["rain"][m] for m in o[9:]))})
+    save = _pick(sorted((x for x in save if x["p"] <= -10), key=lambda x: x["p"]), 6, 1)
+    swaps = []
+    for a, b in SWAPS:
+        if a in by and b in by:
+            m = max(range(12), key=lambda i: by[a]["rain"][i] - by[b]["rain"][i])
+            swaps.append({**ref(by[a]), "m": m, "mm": by[a]["rain"][m], "to": {**ref(by[b]), "mm": by[b]["rain"][m], "t": by[b]["high"][m]}})
+    span = sorted(({**ref(p), "lo": min(p["high"]), "hi": max(p["high"])} for p in places), key=lambda x: x["hi"] - x["lo"])
+    return {"wx": wx, "hot": hot, "cool": cool, "save": save, "swaps": swaps, "steady": _pick(span, 4, 1), "changes": _pick(span[::-1], 4, 1)}
+
+
 def page_data(hotels: list[dict[str, Any]], guest) -> dict[str, Any] | None:
     """What the Prices and Weather tabs show, on the website and in the apps (D.year)"""
     f = _files()[0]
@@ -201,7 +237,8 @@ def page_data(hotels: list[dict[str, Any]], guest) -> dict[str, Any] | None:
         w, d = max(range(12), key=lambda m: p["rain"][m]), min(range(12), key=lambda m: p["rain"][m])
         wet.append({**ref(p), "m": w, "mm": p["rain"][w], "dry": d, "dmm": p["rain"][d]})
     wet = _pick(sorted(wet, key=lambda x: -x["mm"]), 8, 1)
-    return {"nPriced": len(y["priced"]), "nWeather": sum(1 for h in hotels if h["id"] in _files()[1]), "nPlaces": len(places),
+    more_weather = weather_lists(places, ref, pct)
+    return {**more_weather, "nPriced": len(y["priced"]), "nWeather": sum(1 for h in hotels if h["id"] in _files()[1]), "nPlaces": len(places),
             "updated": f.get("updatedAt", "")[:10], "swing": swing, "ny": ny, "more": more, "less": less, "months": months, "sun": sun, "wet": wet}
 
 
