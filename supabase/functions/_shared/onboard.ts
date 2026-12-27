@@ -3,7 +3,7 @@
 // free messaging Wi-Fi lets Apple's and Google's push services through and nothing else, so everything the card and the
 // app are to know on board has to be in the push. It is JSON inside one text field: a build that does not know a figure
 // leaves it out, and a new figure can be added here without breaking a card.
-import { placeName, windOnNose } from "./over.ts";
+import { placeName, planeOver, windOnNose } from "./over.ts";
 import { km, type P } from "./air.ts";
 
 const MIN = 60_000;
@@ -24,6 +24,9 @@ export function facts(flight: string, p: any, a: P, b: P, leftAt: number, now: n
     flight, at: Math.round(p.at), lat: round(p.lat, 2), lng: round(p.lng, 2), over: placeName(p, (s: string) => s, country),
     left: Math.round(km(p, b)), done: Math.round(km(a, p)),
   };
+  // the country's code, so a watch in another language names it in its own words
+  const under = planeOver(p.lat, p.lng);
+  if ("iso" in under) out.iso = under.iso;
   for (const k of ["altM", "kmh", "track", "climbM", "aimM", "airKmh", "outC", "windFrom", "windKmh", "built"]) if (Number.isFinite(p[k])) out[k] = Math.round(p[k]);
   if (Number.isFinite(p.mach)) out.mach = round(p.mach, 2);
   if (Number.isFinite(p.windFrom) && Number.isFinite(p.windKmh) && Number.isFinite(p.track)) out.nose = windOnNose(p.windFrom, p.windKmh, p.track);
