@@ -174,8 +174,8 @@ def good_months(label: str, high: list, rain: list) -> list:
 
 
 def with_weather_year(html: str, hotel: dict, climate: dict) -> str:
-    """The app's "Weather through the year" under the year of prices (Oliver, 26 Dec 2026). Only this hotel's own 24
-    figures. Drawn by assets/stayodds-weather-year.js, which has to run before the price chart's script."""
+    """The app's "Weather through the year" under the year of prices (Oliver, 26 Dec 2026). Only this hotel's own
+    figures: highs, rain and, by the sea, its temperature. Drawn by assets/stayodds-weather-year.js, which has to run before the price chart's script."""
     row = climate.get(hotel["id"])
     spot = '<section class="so2-dates" id="so2-dates"'
     if not row or spot not in html or 'id="soWx"' in html:
@@ -183,9 +183,10 @@ def with_weather_year(html: str, hotel: dict, climate: dict) -> str:
     from build_stayodds_site import get_best_months_py
 
     nums = lambda v: ",".join(map(str, v))  # noqa: E731
-    best = nums(good_months(get_best_months_py(hotel)[0], *row))
-    html = html.replace(spot, f'<section id="soWx" aria-label="Weather through the year" data-t="{nums(row[0])}" data-r="{nums(row[1])}" data-b="{best}"></section>\n          {spot}', 1)
-    script = '  <script src="/assets/stayodds-weather-year.js?v=1" defer></script>\n'
+    best = nums(good_months(get_best_months_py(hotel)[0], *row[:2]))
+    sea = f' data-s="{nums(row[2])}"' if len(row) > 2 else ""
+    html = html.replace(spot, f'<section id="soWx" aria-label="Weather through the year" data-t="{nums(row[0])}" data-r="{nums(row[1])}" data-b="{best}"{sea}></section>\n          {spot}', 1)
+    script = '  <script src="/assets/stayodds-weather-year.js?v=2" defer></script>\n'
     price = '  <script src="/assets/stayodds-price-year.js'
     return html.replace(price, script + price, 1) if price in html else html.replace("</body>", script + "</body>", 1)
 

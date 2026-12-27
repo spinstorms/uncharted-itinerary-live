@@ -51,7 +51,7 @@ async function loadCollections() {
 
 // the usual weather and typical prices through the year (Oliver, 27 Dec 2026): the same two files the app reads
 type Year = { usualGbp: number; byMonthGbp: (number | null)[]; cheapestWeek: { from: string; gbp: number }; mostExpensiveWeek: { from: string; gbp: number } };
-let years: { at: number; climate: Record<string, [number[], number[]]>; prices: any } | null = null;
+let years: { at: number; climate: Record<string, [number[], number[], number[]?]>; prices: any } | null = null;
 async function loadYears() {
   if (years && Date.now() - years.at < TTL) return years;
   const [c, p] = await Promise.all([getJson("/data/climate-year.json"), getJson("/data/price-year.json")]);
@@ -95,7 +95,7 @@ async function yearOf(id: string) {
     const c = y.climate[id], p = priceYear(y.prices, id);
     if (!c && !p) return null;
     return {
-      months: MONTHS.map((month, i) => ({ month, afternoonHighC: c ? c[0][i] : null, rainMm: c ? c[1][i] : null, typicalNightGbp: p ? p.byMonthGbp[i] : null })),
+      months: MONTHS.map((month, i) => ({ month, afternoonHighC: c ? c[0][i] : null, rainMm: c ? c[1][i] : null, ...(c?.[2] ? { seaC: c[2][i] } : null), typicalNightGbp: p ? p.byMonthGbp[i] : null })),
       usualNightGbp: p?.usualGbp ?? null,
       cheapestWeek: p?.cheapestWeek ?? null,
       mostExpensiveWeek: p?.mostExpensiveWeek ?? null,
@@ -126,7 +126,7 @@ async function hotelsByMonth(a: any) {
     const p = priceYear(y.prices, h.id), night = p?.byMonthGbp[m] ?? null;
     if (maxPrice !== null && (night === null || night > maxPrice)) return [];
     const against = night !== null && p ? Math.round((night / p.usualGbp - 1) * 100) : null;
-    return [{ h, high, rain, night, against }];
+    return [{ h, high, rain, sea: c[2]?.[m] ?? null, night, against }];
   });
   const value = a.sort === "value";
   rows.sort((p, q) => (value ? (p.against ?? 999) - (q.against ?? 999) : 0) || (num(q.h.stayOdds) ?? 0) - (num(p.h.stayOdds) ?? 0));
@@ -134,7 +134,7 @@ async function hotelsByMonth(a: any) {
     month: MONTHS[m],
     found: rows.length,
     note: YEAR_NOTE,
-    hotels: rows.slice(0, limit).map((x) => ({ ...brief(x.h), inThatMonth: { afternoonHighC: x.high, rainMm: x.rain, typicalNightGbp: x.night, percentAgainstItsUsualPrice: x.against } })),
+    hotels: rows.slice(0, limit).map((x) => ({ ...brief(x.h), inThatMonth: { afternoonHighC: x.high, rainMm: x.rain, ...(x.sea != null ? { seaC: x.sea } : null), typicalNightGbp: x.night, percentAgainstItsUsualPrice: x.against } })),
   };
 }
 

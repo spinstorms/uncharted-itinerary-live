@@ -2,14 +2,14 @@
  * "Weather through the year" on stayodds.com hotel pages, the same card and the same rules as the app's
  * (lib/climateMath.ts, components/WeatherYearCard.tsx: change both). The page carries only its own hotel's figures:
  * <section id="soWx" data-t="12 afternoon highs in C" data-r="12 months of rain in mm" data-b="months with good weather,
- * 0 = January">. Prices come from #soYear beside it, so this script runs before stayodds-price-year.js.
+ * 0 = January" data-s="12 months of sea in C, only for hotels by the sea">. Prices come from #soYear beside it, so this script runs before stayodds-price-year.js.
  */
 (function () {
   "use strict";
   var box = document.getElementById("soWx");
   if (!box) return;
   function list(s) { return s ? s.split(",").map(Number) : []; }
-  var T = list(box.dataset.t), R = list(box.dataset.r), good = list(box.dataset.b), D = "0123456789abcdefghijklmnopqrstuvwxyz";
+  var T = list(box.dataset.t), R = list(box.dataset.r), S = list(box.dataset.s), good = list(box.dataset.b), D = "0123456789abcdefghijklmnopqrstuvwxyz";
   if (T.length !== 12 || R.length !== 12) { box.remove(); return; }
   function mid(v) { var s = v.slice().sort(function (a, b) { return a - b; }), h = s.length >> 1; return s.length % 2 ? s[h] : (s[h - 1] + s[h]) / 2; }
 
@@ -56,6 +56,7 @@
   }
   function money(v) { var k = v >= 20000 ? 1000 : v >= 5000 ? 50 : v >= 1000 ? 10 : v >= 20 ? 5 : 1; return "£" + (Math.round(v / k) * k).toLocaleString("en-GB"); }
   function heat(c) { return c < 8 ? "#CFE3F2" : c < 16 ? "#E3EEF0" : c < 24 ? "#F3E9D6" : c < 30 ? "#FBDDB0" : c < 34 ? "#F8C08A" : "#F29A66"; }
+  function water(c) { return c < 12 ? "#DDE9F2" : c < 18 ? "#CCE2EE" : c < 23 ? "#BCE0E6" : c < 27 ? "#A8DDDC" : "#90D8CF"; }
   var us = /-(US|BS|BZ|KY|PW|LR)$/i.test(navigator.language || "");
   function temp(c) { return Math.round(us ? c * 9 / 5 + 32 : c) + "°"; }
   function rain(mm) { return us ? (mm / 25.4).toFixed(1) : String(mm); }
@@ -83,6 +84,7 @@
       (best.kind === "both" ? "Best for price and weather" : best.kind === "least" ? "Cheapest months with good weather" : "Best months for weather") + "</span><b>" + names(best.months) + "</b></div></div>" : "") +
     (why ? '<p class="w-why">' + why + "</p>" : "") +
     '<div class="w-cols"><div class="w-lab"><b>Afternoon high</b><span>' + (us ? "°F" : "°C") + '</span></div><div class="w-box">' + bands + '<div class="w-g w-t">' + T.map(function (t) { return '<i style="background:' + heat(t) + '">' + temp(t) + "</i>"; }).join("") + "</div></div>" +
+    (S.length === 12 ? '<div class="w-lab"><b>Sea</b><span>' + (us ? "°F" : "°C") + '</span></div><div class="w-box">' + bands + '<div class="w-g w-t">' + S.map(function (t) { return '<i style="background:' + water(t) + '">' + temp(t) + "</i>"; }).join("") + "</div></div>" : "") +
     '<div class="w-lab"><b>' + (Math.min.apply(null, T) <= 3 ? "Rain and snow" : "Rain") + "</b><span>" + (us ? "inches in the month" : "mm in the month") + '</span></div><div class="w-box">' + bands + '<div class="w-g w-r">' +
     R.map(function (r) { return "<i><em>" + rain(r) + '</em><u style="height:' + Math.max(3, (r / max) * 84).toFixed(0) + 'px"></u></i>'; }).join("") + "</div>" +
     '<div class="w-g w-m">' + T.map(function (_, m) { return "<i" + (on.indexOf(m) >= 0 ? ' class="on"' : "") + ' aria-label="' + name(m, "long") + '">' + name(m, "narrow") + "</i>"; }).join("") + "</div></div></div>" +

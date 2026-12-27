@@ -52,7 +52,7 @@ function sameWeather(rows) {
   };
   rows.forEach((r) => { const g = out.find((l) => l.every((x) => near(x, r))); if (g) g.push(r); else out.push([r]); });
   const mean = (l) => l[0].map((_, m) => Math.round(l.reduce((t, x) => t + x[m], 0) / l.length));
-  return out.map((l) => ({ rows: l, w: l.length === 1 ? l[0].w : [mean(l.map((r) => r.w[0])), mean(l.map((r) => r.w[1]))] }));
+  return out.map((l) => ({ rows: l, w: l.length === 1 ? l[0].w : [mean(l.map((r) => r.w[0])), mean(l.map((r) => r.w[1])), ...(l.some((r) => r.w[2]) ? [mean(l.flatMap((r) => (r.w[2] ? [r.w[2]] : [])))] : [])] }));
 }
 function runs(ms, wrap) {
   const out = [];
@@ -74,6 +74,7 @@ const names = (ms) => join(runs(ms, true).flatMap(([a, z]) => {
   return n === 1 ? [name(a, "long")] : n === 2 ? [name(a, "long"), name(z, "long")] : [name(a, "long") + (lang === "en" ? " to " : " - ") + name(z, "long")];
 }));
 const heat = (c) => (c < 8 ? "#CFE3F2" : c < 16 ? "#E3EEF0" : c < 24 ? "#F3E9D6" : c < 30 ? "#FBDDB0" : c < 34 ? "#F8C08A" : "#F29A66");
+const water = (c) => (c < 12 ? "#DDE9F2" : c < 18 ? "#CCE2EE" : c < 23 ? "#BCE0E6" : c < 27 ? "#A8DDDC" : "#90D8CF"); // the hotel page's colours
 const tint = (r) => (r == null ? "transparent" : r < 0.95 ? "#1F8C7B" : r > 1.12 ? "#E8501A" : "#E3D8C6");
 const us = /-(US|BS|BZ|KY|PW|LR)$/i.test(navigator.language || "");
 const temp = (c) => Math.round(us ? (c * 9) / 5 + 32 : c) + "°";
@@ -86,7 +87,7 @@ const CSS = `.cwx{margin:0 0 18px;padding:18px 20px;border-radius:22px;backgroun
 .cwx .w-g{position:relative;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:3px;text-align:center}.cwx .w-g i{font-style:normal;min-width:0}
 .cwx .w-t i{padding:7px 0;border-radius:7px;font-size:13px;line-height:1.2;font-weight:700;letter-spacing:-.4px}.cwx .w-r{align-items:end;margin-top:6px}
 .cwx .w-r em{display:block;font-style:normal;font-size:12px;line-height:1.2;font-weight:600;letter-spacing:-.3px;margin-bottom:2px}.cwx .w-r u{display:block;background:#4F93B8;border-radius:4px 4px 0 0}
-.cwx .w-p{margin-top:5px}.cwx .w-p i{height:12px;border-radius:4px}.cwx .w-m i{font-size:13px;color:#5F564D;padding-top:4px}.cwx .w-m .on{font-weight:800;color:#14705F}
+.cwx .w-s{position:relative;margin:9px 0 4px;font-size:14px}.cwx .w-p{margin-top:5px}.cwx .w-p i{height:12px;border-radius:4px}.cwx .w-m i{font-size:13px;color:#5F564D;padding-top:4px}.cwx .w-m .on{font-weight:800;color:#14705F}
 .cwx .c-k{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:14px;font-size:14px;color:#5F564D}.cwx .c-k span{display:flex;align-items:center;gap:6px}.cwx .c-k u{width:11px;height:11px;border-radius:3px}
 @media (max-width:480px){.cwx{padding:16px 12px}.cwx .w-g{gap:2px}.cwx .w-t i{font-size:11.5px;letter-spacing:-.5px}.cwx .w-r em{font-size:10.5px;letter-spacing:-.4px}.cwx .w-m i{font-size:12px}}
 @media (min-width:700px){.cwx .w-g{gap:6px}.cwx .w-t i{font-size:16px;padding:10px 0}.cwx .w-r em{font-size:14.5px}.cwx .w-m i{font-size:15px}}`;
@@ -115,7 +116,8 @@ export async function mountCompareWeather(el, hotels) {
   const strips = (on, w, ratios) =>
     `<div class="w-box">${runs(on).map((r) => `<div class="w-band" data-a="${r[0]}" data-z="${r[1]}"></div>`).join("")}` +
     (w ? `<div class="w-g w-t">${w[0].map((x) => `<i style="background:${heat(x)}">${temp(x)}</i>`).join("")}</div>` +
-      `<div class="w-g w-r">${w[1].map((x) => `<i><em>${rain(x)}</em><u style="height:${Math.max(3, (x / max) * 40).toFixed(0)}px"></u></i>`).join("")}</div>` : "") +
+      `<div class="w-g w-r">${w[1].map((x) => `<i><em>${rain(x)}</em><u style="height:${Math.max(3, (x / max) * 40).toFixed(0)}px"></u></i>`).join("")}</div>` +
+      (w[2] ? `<div class="w-s"><b>Sea</b></div><div class="w-g w-t">${w[2].map((x) => `<i style="background:${water(x)}">${temp(x)}</i>`).join("")}</div>` : "") : "") +
     (ratios ? `<div class="w-g w-p"${w ? "" : ' style="margin-top:0"'}>${ratios.map((r) => `<i style="background:${tint(r)}${w ? "" : ";height:16px"}"></i>`).join("")}</div>` : "") +
     `<div class="w-g w-m">${twelve.map((m) => `<i${on.includes(m) ? ' class="on"' : ""} aria-label="${name(m, "long")}">${name(m, "narrow")}</i>`).join("")}</div></div>`;
   el.className = "cwx";
