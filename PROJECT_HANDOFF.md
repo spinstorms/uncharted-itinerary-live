@@ -4,6 +4,9 @@
 
 A summary for the next agent. Read this first; only open the files it points to.
 
+> ## 27 Dec 2026 (cloud scheduled task): hotel picture check
+> 4,328 card pictures looked at, 67 need fixing or a decision: data/reports/photo-check-2026-12-27.md. None replaced: commons.wikimedia.org and upload.wikimedia.org are blocked in the cloud environment, so no plane photos either.
+>
 > ## 25 Dec 2026 (Claude Code Mac "website parity"): app features now on stayodds.com
 > 1. Shared rules: `assets/stayodds-near-core.js` is BUILT from the app (stayscore-app `scripts/web-shared/build.mjs`); never edit it by hand. Words come from the app's i18n-dict through `words-list.json`.
 > 2. Compare (`/?mode=compare`): map, distances, neighbours, large cards (assets/stayodds-compare-map.js, compare.js). Hotel pages: Around the hotel (stayodds-around.js). `/higher-or-lower/` (scripts/build_higher_lower.py, data/higher-lower.json). Did you mean (stayodds-suggest.js). `/hotels/`: Prices for your dates, 20 hotels a tap, 4 calls, only on a tap; shares the live-hotel-rates daily allowance with the app.

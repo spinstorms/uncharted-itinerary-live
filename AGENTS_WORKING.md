@@ -15,7 +15,7 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 ## Now
 
-- 2026-12-27 18:15 · Claude cloud scheduled task "photo check" (branch photo-check-dec27): checking hotel pictures; data/reports/photo-check-2026-12-27.md, later data/card-photo-overrides.json, assets/card-photos, new files only in assets/planes, data/plane-photo-credits-next.json
+- 2026-12-27 18:40 · Claude cloud scheduled task "photo check" (branch photo-check-dec27): DONE, released. Report data/reports/photo-check-2026-12-27.md (67 hotel pictures to fix). Nothing replaced and no plane photos: Wikimedia is blocked in that cloud environment.
 - 2026-12-27 14:35 · Claude Code (Mac) "stayodds app": new flight card in the app; adding assets/planes/ (plane photos) here
 - 2026-12-26 22:55 · Claude Code (Mac) "stayodds app": DONE weather by month (hotel pages, Compare), flight tracking first on the home page, Track a flight from the number alone, real plane position, privacy line. All files free
 - 2026-12-26 20:40 · Claude Code (Mac) "stayodds app": DONE new logo files, /flight-tracker/, /vote/, home/app/press pictures and name, 15 more price charts, guide up to date, privacy line. All files free
