@@ -6,7 +6,7 @@
 //   GET ?flight=EK4&ax=25.25&ay=55.36&bx=51.47&by=-0.45   (a = from, b = to; x = latitude, y = longitude)
 //   -> { status: "live", lat, lng, altM, kmh, track, ground, at, type, reg, trail: [[lat, lng], …] the line flown so far,
 //        profile: [[minutes since 1970, metres, km/h], …], name, built, and what the plane sends itself: callsign, squawk, mach, airKmh,
-//        outC, windFrom, windKmh, aimM, climbM } or { status: "none" }
+//        outC, windFrom, windKmh, aimM, climbM, turn } or { status: "none" }
 //   GET ?mode=number&flight=QF1    everything free about a number, shown as soon as it is typed (no date needed)
 //   -> { status: "found", airline, from, to, now: null | { ground, altM, kmh, at, type, reg, on, done, left, gateAt } }
 //      on: it is on the from-to leg (a number can have two: QF1 goes on from Singapore to London)
@@ -49,7 +49,9 @@ Deno.serve(async (req) => {
     const p = (await planesOf(flight)).find((x) => onRoute(x, a, b));
     if (!p) return json({ status: "none" });
     const { hex: _hex, by: _by, ...said } = p;
-    return json({ status: "live", ...said, ...(await historyOf(p, a, b).catch(() => ({ trail: [] }))), source: p.by ?? "adsb.lol" });
+    const past = await historyOf(p, a, b).catch(() => ({ trail: [] as [number, number][] }));
+    // the line flown is always adsb.lol's, so both are named when another network heard it last
+    return json({ status: "live", ...said, ...past, source: p.by ? (past.trail.length ? `${p.by}, adsb.lol` : p.by) : "adsb.lol" });
   } catch (_) {
     // the free services are down, busy or used up for today: the page goes by the flight's times, as before
     return json({ status: "none", why: "busy" });

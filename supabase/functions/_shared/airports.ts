@@ -87,7 +87,7 @@ export type Hold = {
   code: string; /** stop: nothing may leave for it. wait: flights to it are held before take-off. leave, land: queues there. closed */ kind: "stop" | "wait" | "leave" | "land" | "closed";
   /** minutes, as the FAA gives them */ min?: number; max?: number; /** "10:00 pm EST" */ until?: string; why: string; worse?: boolean };
 const mins = (v?: string) => { if (!v) return undefined; const h = /(\d+)\s*hour/.exec(v), m = /(\d+)\s*min/.exec(v); return h || m ? Number(h?.[1] ?? 0) * 60 + Number(m?.[1] ?? 0) : undefined; };
-const WHY: [RegExp, string][] = [[/thunder|TSTM/i, "thunderstorms"], [/snow|ice|SN\b/i, "snow or ice"], [/ceiling|visib|fog/i, "low cloud or fog"], [/wind/i, "wind"], [/weather|WX/i, "weather"], [/staff/i, "too few controllers"], [/equip|outage/i, "an equipment fault"], [/runway|RWY|construction/i, "runway work"], [/volume|VOL\b/i, "busy skies"], [/security/i, "security"]];
+const WHY: [RegExp, string][] = [[/thunder|TSTM/i, "thunderstorms"], [/snow|ice|SN\b/i, "snow or ice"], [/ceiling|visib|fog/i, "low cloud or fog"], [/wind/i, "strong wind"], [/weather|WX/i, "bad weather"], [/staff/i, "too few controllers"], [/equip|outage/i, "an equipment fault"], [/runway|RWY|construction/i, "runway work"], [/volume|VOL\b/i, "busy skies"], [/security/i, "a security check"]];
 export const reason = (v: string) => WHY.find(([re]) => re.test(v))?.[1] ?? "";
 export function readFaa(xml: string): Hold[] {
   const out: Hold[] = [], tag = (b: string, n: string) => new RegExp(`<${n}>([\\s\\S]*?)</${n}>`).exec(b)?.[1]?.trim();
