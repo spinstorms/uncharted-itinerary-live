@@ -1,0 +1,135 @@
+// What an airport itself says about a flight, free (Oliver, 27 Dec 2026). The airport decides its gates, belts and desks, so
+// where one of these answers, it wins over the paid data, and the paid look is not needed:
+//   Avinor     every Avinor airport in Norway. Data from avinor.no, credited and linked where shown. Their rules: at most one
+//              look every 3 minutes for an airport, kept here, and people's phones never ask them directly
+//   Taoyuan    Taipei (TPE), the airport's own list of today and tomorrow. Taiwan's Open Government Data Licence v1
+// and FAA NAS Status: delays for a whole American airport, with the reason. That is never said to be about one flight.
+const MIN = 60_000;
+export type Says = {
+  /** who says so */ by: "Avinor" | "Taoyuan Airport"; url: string;
+  gate?: string; belt?: string; terminal?: string; /** check-in desks */ desks?: string;
+  /** airport's own clock, "2026-12-27T14:05" */ scheduled?: string; /** a new time */ estimated?: string; /** left, or landed */ done?: string;
+  cancelled?: boolean;
+};
+async function text(url: string, how = "utf-8", ms = 7000): Promise<string> {
+  const r = await fetch(url, { signal: AbortSignal.timeout(ms), headers: { "User-Agent": "StayOdds" } });
+  if (!r.ok) { await r.body?.cancel(); throw new Error(String(r.status)); }
+  return new TextDecoder(how).decode(await r.arrayBuffer());
+}
+const kept = new Map<string, { at: number; v: Promise<any> }>();
+/** one look for everybody, kept for a few minutes; a failed one is tried again after one minute */
+function keep<T>(key: string, mins: number, ask: () => Promise<T>): Promise<T> {
+  const had = kept.get(key);
+  if (had && Date.now() - had.at < mins * MIN) return had.v;
+  const v = ask();
+  kept.set(key, { at: Date.now(), v });
+  v.catch(() => { const k = kept.get(key); if (k?.v === v) k.at = Date.now() - (mins - 1) * MIN; });
+  return v;
+}
+const same = (v: string) => v.toUpperCase().replace(/\s/g, "").replace(/^([A-Z0-9]{2})0+(?=\d)/, "$1");
+const clock = (ms: number, zone: string) => {
+  const p = Object.fromEntries(new Intl.DateTimeFormat("en-GB", { timeZone: zone, year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", hourCycle: "h23" }).formatToParts(ms).map((x) => [x.type, x.value]));
+  return `${p.year}-${p.month}-${p.day}T${p.hour}:${p.minute}`;
+};
+
+const NORWAY = new Set("AES ALF ANX BDU BGO BJF BNN BOO BVG EVE FAN FDE FRO HAA HAU HFT HMR HOV HVG KKN KRS KSU LAK LKL LKN LYR MEH MJF MOL MQN OSL OSY RET RRS RVK SDN SKN SOG SSJ SVG SVJ TOS TRD TRF VAW VDB VDS VRY".split(" "));
+export type Avinor = { flight: string; dir: string; at: number; gate?: string; belt?: string; desks?: string; code?: string; time?: number };
+export function readAvinor(xml: string): Avinor[] {
+  return [...xml.matchAll(/<flight uniqueID[^>]*>([\s\S]*?)<\/flight>/g)].map((m) => {
+    const tag = (n: string) => new RegExp(`<${n}>([^<]*)</${n}>`).exec(m[1])?.[1]?.trim() || undefined;
+    const st = /<status code="(\w)"(?:\s+time="([^"]*)")?/.exec(m[1]);
+    return { flight: same(tag("flight_id") ?? ""), dir: tag("arr_dep") ?? "", at: Date.parse(tag("schedule_time") ?? ""), gate: tag("gate"), belt: tag("belt"), desks: tag("check_in"), code: st?.[1], time: st?.[2] ? Date.parse(st[2]) : undefined };
+  }).filter((x) => x.flight && Number.isFinite(x.at));
+}
+export function fromAvinor(rows: Avinor[], flight: string, dir: "D" | "A", dueMs: number): Says | null {
+  // the same number twice in a day: the one due nearest to this flight's own time, and never one from another day
+  const x = rows.filter((r) => r.flight === same(flight) && r.dir === dir).sort((a, b) => Math.abs(a.at - dueMs) - Math.abs(b.at - dueMs))[0];
+  if (!x || Math.abs(x.at - dueMs) > 6 * 60 * MIN) return null;
+  const at = (ms?: number) => (ms ? clock(ms, "Europe/Oslo") : undefined);
+  return {
+    by: "Avinor", url: "https://avinor.no", gate: x.gate, belt: x.belt, desks: x.desks, scheduled: at(x.at),
+    estimated: x.code === "E" ? at(x.time) : undefined, done: x.code === dir ? at(x.time) : undefined, cancelled: x.code === "C" || undefined,
+  };
+}
+
+const row = (l: string) => l.split(",").map((v) => v.trim());
+/** Taoyuan's list: terminal, D/A, airline, name, number, gate, due date, time, expected date, time, place x3, status, plane, x3, belt, desks */
+export function fromTaoyuan(list: string, flight: string, dir: "D" | "A", dueMs: number): Says | null {
+  const iata = same(flight).slice(0, 2), no = same(flight).slice(2);
+  const at = (d: string, h: string) => (/^\d{4}\/\d\d\/\d\d$/.test(d) && /^\d\d:\d\d/.test(h) ? `${d.replaceAll("/", "-")}T${h.slice(0, 5)}` : undefined);
+  const ms = (v?: string) => (v ? Date.parse(`${v}:00+08:00`) : NaN);
+  const x = list.split(/\r?\n/).filter((l) => l.includes(`,${dir},${iata},`)).map(row).filter((c) => c[4].replace(/^0+/, "") === no)
+    .map((c) => ({ c, due: at(c[6], c[7]) })).filter((r) => Math.abs(ms(r.due) - dueMs) <= 6 * 60 * MIN).sort((a, b) => Math.abs(ms(a.due) - dueMs) - Math.abs(ms(b.due) - dueMs))[0];
+  if (!x) return null;
+  const { c, due } = x, status = c[13].toUpperCase(), exp = at(c[8], c[9]);
+  const done = /DEPARTED|ARRIVED/.test(status) ? exp : undefined;
+  return {
+    by: "Taoyuan Airport", url: "https://www.taoyuan-airport.com", gate: c[5] || undefined, terminal: /^[123]$/.test(c[0]) ? c[0] : undefined, scheduled: due,
+    belt: dir === "A" && c[18] ? c[18].replace(/^0+(?=\d)/, "") : undefined, desks: dir === "D" ? c[19] || undefined : undefined,
+    estimated: !done && exp && exp !== due ? exp : undefined, done, cancelled: /CANCELLED/.test(status) || undefined,
+  };
+}
+
+/** what the airport says about this flight leaving or landing there; null: not one of these airports, or it does not list it */
+export async function airportSays(code: string | null | undefined, flight: string, dir: "D" | "A", dueMs: number): Promise<Says | null> {
+  if (!code || !Number.isFinite(dueMs)) return null;
+  const off = dueMs - Date.now();
+  if (off > 23 * 60 * MIN || off < -20 * 60 * MIN) return null;
+  try {
+    if (NORWAY.has(code)) return fromAvinor(await keep(code, 3, async () => readAvinor(await text(`https://asrv.avinor.no/XmlFeed/v1.0?airport=${code}&TimeFrom=20&TimeTo=24`, "iso-8859-1"))), flight, dir, dueMs);
+    if (code === "TPE") return fromTaoyuan(await keep("TPE", 5, () => text("https://www.taoyuan-airport.com/uploads/flightx/a_flight_v4.txt", "big5")), flight, dir, dueMs);
+  } catch { /* the airport's site is down: the other data stands */ }
+  return null;
+}
+
+// ---- the FAA's own word on delays at an American airport ----
+export type Hold = {
+  code: string; /** stop: nothing may leave for it. wait: flights to it are held before take-off. leave, land: queues there. closed */ kind: "stop" | "wait" | "leave" | "land" | "closed";
+  /** minutes, as the FAA gives them */ min?: number; max?: number; /** "10:00 pm EST" */ until?: string; why: string; worse?: boolean };
+const mins = (v?: string) => { if (!v) return undefined; const h = /(\d+)\s*hour/.exec(v), m = /(\d+)\s*min/.exec(v); return h || m ? Number(h?.[1] ?? 0) * 60 + Number(m?.[1] ?? 0) : undefined; };
+const WHY: [RegExp, string][] = [[/thunder|TSTM/i, "thunderstorms"], [/snow|ice|SN\b/i, "snow or ice"], [/ceiling|visib|fog/i, "low cloud or fog"], [/wind/i, "wind"], [/weather|WX/i, "weather"], [/staff/i, "too few controllers"], [/equip|outage/i, "an equipment fault"], [/runway|RWY|construction/i, "runway work"], [/volume|VOL\b/i, "busy skies"], [/security/i, "security"]];
+export const reason = (v: string) => WHY.find(([re]) => re.test(v))?.[1] ?? "";
+export function readFaa(xml: string): Hold[] {
+  const out: Hold[] = [], tag = (b: string, n: string) => new RegExp(`<${n}>([\\s\\S]*?)</${n}>`).exec(b)?.[1]?.trim();
+  const each = (n: string, f: (b: string, code: string) => Hold | null) => { for (const m of xml.matchAll(new RegExp(`<${n}>([\\s\\S]*?)</${n}>`, "g"))) { const c = tag(m[1], "ARPT"), h = c && /^[A-Z]{3}$/.test(c) ? f(m[1], c) : null; if (h) out.push(h); } };
+  each("Program", (b, code) => ({ code, kind: "stop", until: tag(b, "End_Time"), why: reason(tag(b, "Reason") ?? "") }));
+  each("Ground_Delay", (b, code) => ({ code, kind: "wait", min: mins(tag(b, "Avg")), max: mins(tag(b, "Max")), why: reason(tag(b, "Reason") ?? "") }));
+  each("Delay", (b, code) => ({ code, kind: /Type="Arr/i.test(b) ? "land" : "leave", min: mins(tag(b, "Min")), max: mins(tag(b, "Max")), worse: /incr/i.test(tag(b, "Trend") ?? "") || undefined, why: reason(tag(b, "Reason") ?? "") }));
+  // most "closures" are only for private planes ("CLSD TO NON SKED…"): those are nobody's holiday flight
+  each("Airport", (b, code) => { const r = tag(b, "Reason") ?? ""; return /CLSD/.test(r) && !/CLSD TO\b|EXC\b/.test(r) ? { code, kind: "closed", why: reason(r.replace(/^.*?CLSD/, "")) } : null; });
+  return out;
+}
+/** delays at either end, the one that matters most first. Only what holds this flight: leaving queues at the start, landing ones at the end */
+export async function holds(from: string | null, to: string | null): Promise<Hold[]> {
+  try {
+    const all = await keep("FAA", 5, async () => readFaa(await text("https://nasstatus.faa.gov/api/airport-status-information")));
+    const rank = { closed: 0, stop: 1, wait: 2, leave: 3, land: 4 };
+    return all.filter((h) => (h.code === from && (h.kind === "leave" || h.kind === "closed")) || (h.code === to && h.kind !== "leave")).sort((a, b) => rank[a.kind] - rank[b.kind]).slice(0, 2);
+  } catch { return []; }
+}
+
+const mark = (v: string | null | undefined) => (v && v.length >= 16 ? Date.parse(`${v.slice(0, 16)}Z`) / MIN : null);
+/** the airports' own words on top of the rest. Theirs win for gate, desks, belt, a new departure time, "left", "landed" and
+ * "cancelled"; the landing time stays the plane's own while it is in the air, which is newer. Never saved with the paid data */
+export function withAirports(payload: any, d: Says | null, a: Says | null, from: string | null, to: string | null): any {
+  if (!d && !a) return payload;
+  const out = structuredClone(payload ?? { flightStatus: "scheduled", aircraft: null, depart: {}, arrive: {} });
+  out.depart = { iata: from, terminal: null, gate: null, delay: null, scheduled: null, estimated: null, actual: null, runway: null, ...(out.depart ?? {}) };
+  out.arrive = { iata: to, terminal: null, gate: null, baggage: null, delay: null, scheduled: null, estimated: null, ...(out.arrive ?? {}) };
+  const late = (said?: string, due?: string | null) => { const x = mark(said), y = mark(due); return x == null || y == null ? null : Math.round(x - y); };
+  if (d) {
+    const due = d.scheduled ?? out.depart.scheduled, now = d.done ?? d.estimated;
+    Object.assign(out.depart, { scheduled: due, gate: d.gate ?? out.depart.gate, terminal: d.terminal ?? out.depart.terminal, ...(d.desks ? { desks: d.desks } : {}) });
+    if (now) Object.assign(out.depart, { delay: Math.max(0, late(now, due) ?? 0), estimated: now });
+    if (d.done) { out.depart.actual = out.depart.actual ?? d.done; if (!/landed|diverted/.test(out.flightStatus ?? "")) out.flightStatus = "active"; }
+  }
+  if (a) {
+    const due = a.scheduled ?? out.arrive.scheduled, now = a.done ?? (out.arrive.by === "plane" ? undefined : a.estimated);
+    Object.assign(out.arrive, { scheduled: due, gate: a.gate ?? out.arrive.gate, terminal: a.terminal ?? out.arrive.terminal, baggage: a.belt ?? out.arrive.baggage });
+    if (now) { Object.assign(out.arrive, { estimated: now, delay: late(now, due) }); delete out.arrive.by; }
+    if (a.done) out.flightStatus = "landed";
+  }
+  if ((d?.cancelled || a?.cancelled) && !d?.done && !a?.done) out.flightStatus = "cancelled";
+  out.airports = [d, a].filter((x): x is Says => !!x).map((x) => ({ by: x.by, url: x.url })).filter((x, i, l) => l.findIndex((y) => y.by === x.by) === i);
+  return out;
+}

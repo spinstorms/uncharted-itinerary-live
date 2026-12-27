@@ -3,13 +3,16 @@
 // only spent on what these can't tell: the timetable, gates, delays before take-off and the baggage belt (Oliver, 26 Dec
 // 2026: "use the free look up to get all the flight details, and then use the actual lookups for gates").
 
+import { elsewhere } from "./heard.ts";
+
 const MIN = 60_000;
 export type P = { lat: number; lng: number };
 export type Plane = P & { altM: number | null; kmh: number | null; track: number | null; ground: boolean; /** feet a minute: up is more than 0 */ climb: number | null; at: number; type: string | null; reg: string | null; hex?: string;
   /** what the plane itself tells the receivers (Oliver, 27 Dec 2026: "fill out all the info adsb gives"). Each is left out when it is not sent */
   callsign?: string; mach?: number; /** speed through the air */ airKmh?: number; /** air outside, °C */ outC?: number;
   /** where the wind comes from, and how strong */ windFrom?: number; windKmh?: number; /** the height set on the autopilot */ aimM?: number;
-  /** feet a minute turned into metres */ climbM?: number; squawk?: string };
+  /** feet a minute turned into metres */ climbM?: number; squawk?: string; /** in a turn just now */ turn?: "left" | "right";
+  /** the network that heard it, when it was not adsb.lol (heard.ts) */ by?: string };
 
 /** two-letter codes several airlines share (QF is also three small Australian ones; Qantas came third in the free list,
  * so QF2 was never found, 26 Dec 2026): the airline people mean. The same list is in the app's lib/airlineMain.ts */
@@ -37,6 +40,8 @@ function extras(x: any, ground: boolean): Partial<Plane> {
   if (wd != null && ws != null) { o.windFrom = Math.round(wd); o.windKmh = Math.round(ws * 1.852); }
   if (aim != null) o.aimM = Math.round(aim * 0.3048);
   if (up != null) o.climbM = Math.round(up * 0.3048);
+  const turn = num(x.track_rate, -8, 8);
+  if (turn != null && Math.abs(turn) >= 0.8) o.turn = turn > 0 ? "right" : "left";
   return o;
 }
 export function km(a: P, b: P): number {
@@ -84,38 +89,53 @@ export async function routeOf(flight: string): Promise<Route | null> {
 }
 
 const KEEP = 4 * MIN, DAY_CAP = 450; // adsb.lol allows 500 requests a day for each address
+/** one plane as the volunteer networks send it (the readsb format: adsb.lol and FlyItalyADSB) */
+function reads(x: any, now: number): Plane | null {
+  if (typeof x?.lat !== "number" || typeof x.lon !== "number" || !((x.seen_pos ?? 999) < 300)) return null;
+  const ground = x.alt_baro === "ground", feet = ground ? 0 : x.alt_geom ?? x.alt_baro;
+  return {
+    lat: x.lat, lng: x.lon, ground,
+    altM: typeof feet === "number" ? Math.max(0, Math.round(feet * 0.3048)) : null,
+    kmh: typeof x.gs === "number" ? Math.round(x.gs * 1.852) : null,
+    track: typeof x.track === "number" ? Math.round(x.track) : null,
+    climb: typeof x.baro_rate === "number" ? x.baro_rate : typeof x.geom_rate === "number" ? x.geom_rate : null,
+    at: Math.round(now - (x.seen_pos ?? 0) * 1000),
+    type: typeof x.t === "string" && x.t ? x.t : null, reg: typeof x.r === "string" && x.r ? x.r : null, hex: /^[0-9a-f]{6}$/i.test(x.hex ?? "") ? x.hex : undefined, ...extras(x, ground),
+  };
+}
 const heard = new Map<string, { at: number; all: Plane[] }>();
+/** the plane last flying this number, so the next look can ask for that one plane */
+const known = new Map<string, { hex: string; type: string | null; reg: string | null; at: number }>();
 let day = "", used = 0;
-/** every plane using this flight's callsign now (nearly always none or one). Throws when the service can't be asked */
-export async function planesOf(flight: string): Promise<Plane[]> {
+/** every plane using this flight's callsign now (nearly always none or one). adsb.lol first; when it hears nothing, or can't
+ * be asked, the other networks in heard.ts. Throws only when nobody could answer */
+export async function planesOf(flight: string, to?: string): Promise<Plane[]> {
   const f = split(flight), now = Date.now();
   if (!f) return [];
-  const had = heard.get(f.join(""));
+  const id = f.join(""), had = heard.get(id);
   if (had && now - had.at < KEEP) return had.all;
   const today = new Date(now).toISOString().slice(0, 10);
   if (day !== today) { day = today; used = 0; }
-  const all: Plane[] = [];
-  for (const code of await icao(f[0])) {
-    if (used >= DAY_CAP) throw new Error("cap");
-    used++;
-    const r = await get(`https://api.adsb.lol/v2/callsign/${code}${f[1]}`);
-    for (const x of r?.ac ?? []) {
-      if (typeof x.lat !== "number" || typeof x.lon !== "number" || !((x.seen_pos ?? 999) < 300)) continue;
-      const ground = x.alt_baro === "ground", feet = ground ? 0 : x.alt_geom ?? x.alt_baro;
-      all.push({
-        lat: x.lat, lng: x.lon, ground,
-        altM: typeof feet === "number" ? Math.max(0, Math.round(feet * 0.3048)) : null,
-        kmh: typeof x.gs === "number" ? Math.round(x.gs * 1.852) : null,
-        track: typeof x.track === "number" ? Math.round(x.track) : null,
-        climb: typeof x.baro_rate === "number" ? x.baro_rate : typeof x.geom_rate === "number" ? x.geom_rate : null,
-        at: Math.round(now - (x.seen_pos ?? 0) * 1000),
-        type: typeof x.t === "string" && x.t ? x.t : null, reg: typeof x.r === "string" && x.r ? x.r : null, hex: /^[0-9a-f]{6}$/i.test(x.hex ?? "") ? x.hex : undefined, ...extras(x, ground),
-      });
+  let all: Plane[] = [], failed: unknown = null;
+  const calls = (await icao(f[0])).map((code) => `${code}${f[1]}`);
+  try {
+    for (const call of calls) {
+      if (used >= DAY_CAP) throw new Error("cap");
+      used++;
+      const r = await get(`https://api.adsb.lol/v2/callsign/${call}`);
+      all = (r?.ac ?? []).map((x: any) => reads(x, now)).filter((p: Plane | null): p is Plane => !!p);
+      if (all.length) break;
     }
-    if (all.length) break;
+  } catch (e) { failed = e; }
+  const k = known.get(id), same = k && now - k.at < 18 * 60 * MIN ? k : undefined;
+  if (!all.length && calls.length) {
+    all = (await elsewhere(f.join(""), calls, reads, { hex: same?.hex, to: async () => to ?? (await routeOf(flight).catch(() => null))?.to.code })).map((p) => (same && p.hex === same.hex ? { ...p, type: p.type ?? same.type, reg: p.reg ?? same.reg } : p));
+    if (!all.length && failed) throw failed;
   }
+  if (known.size > 3000) known.clear();
+  if (all.length === 1 && all[0].hex) known.set(id, { hex: all[0].hex.toLowerCase(), type: all[0].type ?? same?.type ?? null, reg: all[0].reg ?? same?.reg ?? null, at: now });
   if (heard.size > 2000) heard.clear();
-  heard.set(f.join(""), { at: now, all });
+  heard.set(id, { at: now, all });
   return all;
 }
 export type History = {

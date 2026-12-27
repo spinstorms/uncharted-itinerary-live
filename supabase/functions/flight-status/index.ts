@@ -11,6 +11,9 @@
 //   3b. FREE FIRST (Oliver, 26 Dec 2026): from the timetable departure on, the plane itself is looked for on adsb.lol. Once
 //      it is heard in the air there is no paid look for the take-off or half way; its position gives the landing time, and
 //      the one paid look left is the belt, near the real landing. Before take-off gates and delays still need the paid data.
+//   3c. THE AIRPORT ITSELF (Oliver, 27 Dec 2026): Norway's airports and Taipei publish their own boards free (_shared/airports.ts).
+//      Where one answers, its gate, desks, belt and times win, and only the first paid look (A) is still made. American
+//      airports: the FAA's word on delays there comes back as "holds", about the whole airport, never this one flight.
 //   4. No key / cap reached / outside window → { status: "estimate" } and the app keeps its free estimate.
 //   5. ?mode=schedule&flight=TG917 (asked only when someone types a flight number into a trip): the usual
 //      departure/arrival times, cached for everyone for 60 days, so each flight number costs ~1 request.
@@ -21,6 +24,7 @@
 
 import { capFor } from "../_shared/plus.ts";
 import { gateAt, km, tookOffAt, onRoute, planesOf, routeOf } from "../_shared/air.ts";
+import { airportSays, holds, withAirports } from "../_shared/airports.ts";
 
 const CORS = {
   "Access-Control-Allow-Origin": "*",
@@ -414,7 +418,7 @@ async function lookUp(flight: string, date: string, from: string | null, to: str
   if (!a || !b) return had;
   try {
     // it can't have flown further than its own departure allows: yesterday's late plane, or another leg, is not this flight
-    const p = (await planesOf(flight)).find((x) => onRoute(x, a, b) && km(a, x) <= Math.max(0, (x.at - departUtc) / HOUR + 0.35) * 1080 + 30);
+    const p = (await planesOf(flight, to ?? undefined)).find((x) => onRoute(x, a, b) && km(a, x) <= Math.max(0, (x.at - departUtc) / HOUR + 0.35) * 1080 + 30);
     if (!p) return had;
     const near = km(p, b) < 10 && km(a, b) > 40;
     if (p.ground) return had?.up || near ? { ...(had ?? { up: true, gateAt: null, type: null, reg: null }), to: to!, at: p.at, asked: now, down: near, gateAt: near ? Math.min(had?.gateAt ?? Infinity, now) : had?.gateAt ?? null, type: p.type ?? had?.type ?? null, reg: p.reg ?? had?.reg ?? null } : had;
@@ -502,7 +506,8 @@ Deno.serve(async (req: Request) => {
     // the airline's own data only: what the plane says is kept beside it and put on top in the answer, never saved into it
     // (times typed in by one person must not become everybody's timetable)
     const real = cached?.payload?.depart ? cached.payload : null;
-    if (toGo <= 5 * MIN && !(from && to)) {
+    const sure = !!(from && to);
+    if (!sure) {
       const r = await routeOf(flight).catch(() => null);
       if (r) { from = from ?? r.from.code; to = to ?? r.to.code; }
     }
@@ -516,20 +521,29 @@ Deno.serve(async (req: Request) => {
       });
       cached = { ...(cached ?? { lookups: 0, fetched_at: new Date(departUtc - 9 * HOUR).toISOString() }), payload };
     }
-    const answer = await withAir(real, air ?? before, from, to, departUtc, arriveUtc);
+    // what the airports at either end say themselves
+    const left = !!(air ?? before)?.up;
+    const [saysD, saysA, all] = await Promise.all([
+      airportSays(from, flight, "D", departUtc), airportSays(to, flight, "A", arriveUtc),
+      sure && toGo < 4 * HOUR && toGo > -20 * HOUR && !(air ?? before)?.down ? holds(from, to) : [],
+    ]);
+    // once it has left, only what waits at the other end can still matter
+    const gone = left || !!saysD?.done || !!real?.depart?.runway, held = all.filter((h) => !gone || (h.code === to && (h.kind === "land" || h.kind === "closed")));
+    const send = (body: Record<string, unknown>, status = 200) => json(held.length ? { ...body, holds: held } : body, status);
+    const answer = withAirports(await withAir(real, air ?? before, from, to, departUtc, arriveUtc), saysD, saysA, from, to);
     const asOf = air ? new Date(air.at).toISOString() : cached?.fetched_at;
-    if (site) return answer ? json({ status: "live", ...answer, fetchedAt: asOf }) : json({ status: "estimate", reason: "not_found" });
+    if (site) return answer ? send({ status: "live", ...answer, fetchedAt: asOf }) : send({ status: "estimate", reason: "not_found" });
     if (air?.up) {
       // the belt is worth one paid look, from 10 min before the plane is really there (a late flight used to spend it early)
       const gate = air.gateAt ?? (isFinite(arriveUtc) ? arriveUtc : NaN);
       inE = isFinite(gate) && now >= gate - 10 * MIN && now < gate + 60 * MIN;
       // it left late and the airline's data hasn't said so: one paid look for the real departure time (an on-time flight
       // never needs it, and it is never guessed from the plane)
-      const late = air.off != null && air.off > departUtc + 35 * MIN && toGo > -3 * HOUR && !real?.depart?.actual && !(Number(real?.depart?.delay) >= 5);
-      if (!inE && !late && !extra) return json({ status: "live", ...answer, fetchedAt: asOf });
+      const late = air.off != null && air.off > departUtc + 35 * MIN && toGo > -3 * HOUR && !real?.depart?.actual && !saysD?.done && !(Number(real?.depart?.delay) >= 5);
+      if (!inE && !late && !extra) return send({ status: "live", ...answer, fetchedAt: asOf });
     }
-    if (!inE && !inM && !air?.up && !extra && toGo <= -90 * MIN) return air ? json({ status: "live", ...answer, fetchedAt: asOf }) : json({ status: "estimate", reason: "departed" });
-    if (!apiKey) return json({ status: "estimate", reason: "not_configured" });
+    if (!inE && !inM && !air?.up && !extra && toGo <= -90 * MIN) return air ? send({ status: "live", ...answer, fetchedAt: asOf }) : send({ status: "estimate", reason: "departed" });
+    if (!apiKey) return send({ status: "estimate", reason: "not_configured" });
     // H: from the timetable departure until 15 min after it, still at the gate or taxiing. It used to answer
     // nothing here, so a delay announced after the last pre-departure look never showed (Oliver 18 Dec, BA612).
     // Gate looks moved earlier (Oliver 13 Dec, at Keflavik with no gate 90 min out): B 2 h-90 min, C 90-45 min (the gate),
@@ -539,6 +553,9 @@ Deno.serve(async (req: Request) => {
       A: departUtc - 8 * HOUR, B: departUtc - 2 * HOUR, C: departUtc - 90 * MIN, G: departUtc - 45 * MIN, H: departUtc, D: departUtc + 15 * MIN,
       M: departUtc + 0.4 * (isFinite(span) ? span : 0), E: (air?.gateAt ?? (isFinite(arriveUtc) ? arriveUtc : departUtc)) - 10 * MIN,
     }[window];
+
+    // the airport itself has told us, fresher than a paid look could: nothing is spent
+    if (answer && (window === "E" || window === "M" ? saysA : window !== "A" && saysD)) return send({ status: "live", ...answer, fetchedAt: new Date().toISOString() });
 
     // G: if the gate is already known, the earlier answer stands (no new call)
     const gateKnown = !!cached?.payload?.depart?.gate;
@@ -550,11 +567,11 @@ Deno.serve(async (req: Request) => {
       || ((window === "H" || window === "D") && cached && !cached.payload?.depart?.runway && cached.payload?.flightStatus !== "active" && !air?.up && now - Date.parse(cached.fetched_at) >= 15 * MIN);
     if (cached && !gRetry && !extra && (Date.parse(cached.fetched_at) >= windowStart || (window === "G" && gateKnown))) {
       return answer
-        ? json({ status: "live", ...answer, fetchedAt: asOf })
-        : json({ status: "estimate", reason: "not_found" });
+        ? send({ status: "live", ...answer, fetchedAt: asOf })
+        : send({ status: "estimate", reason: "not_found" });
     }
     if (cached && cached.lookups >= 12) {
-      return answer ? json({ status: "live", ...answer, fetchedAt: asOf }) : json({ status: "estimate", reason: "not_found" });
+      return answer ? send({ status: "live", ...answer, fetchedAt: asOf }) : send({ status: "estimate", reason: "not_found" });
     }
 
     const rawCap = Number(Deno.env.get("AVIATIONSTACK_MONTHLY_CAP") ?? "90");
@@ -567,8 +584,8 @@ Deno.serve(async (req: Request) => {
     const near = window === "C" || window === "G" || window === "H" || window === "D";
     if (!quota?.allowed && !(near && Deno.env.get("AERODATABOX_RAPIDAPI_KEY"))) {
       return answer
-        ? json({ status: "live", ...answer, fetchedAt: asOf })
-        : json({ status: "estimate", reason: "cap_reached" });
+        ? send({ status: "live", ...answer, fetchedAt: asOf })
+        : send({ status: "estimate", reason: "cap_reached" });
     }
 
     const api = quota?.allowed ? await fetch(`https://api.aviationstack.com/v1/flights?access_key=${encodeURIComponent(apiKey)}&flight_iata=${flight}&limit=10`).catch(() => null) : null;
@@ -625,11 +642,11 @@ Deno.serve(async (req: Request) => {
     // a gate once known is kept when a later answer leaves it out
     if (payload?.depart && !payload.depart.gate && real?.depart?.gate) payload.depart = { ...payload.depart, gate: real.depart.gate, gates: real.depart.gates };
     // neither could be asked (both used up): nothing is saved as a look
-    if (!api && !second) return answer ? json({ status: "live", ...answer, fetchedAt: asOf }) : json({ status: "estimate", reason: "cap_reached" });
+    if (!api && !second) return answer ? send({ status: "live", ...answer, fetchedAt: asOf }) : send({ status: "estimate", reason: "cap_reached" });
     const fetchedAt = new Date().toISOString();
     // nothing found this time: keep what was known
     payload = payload ?? real;
-    const told = await withAir(payload, air, from, to, departUtc, arriveUtc);
+    const told = withAirports(await withAir(payload, air, from, to, departUtc, arriveUtc), saysD, saysA, from, to);
 
     await rest(sbUrl, sbKey, "flight_status_cache", {
       method: "POST",
@@ -638,8 +655,8 @@ Deno.serve(async (req: Request) => {
     });
 
     return told
-      ? json({ status: "live", ...told, fetchedAt, used: quota?.current_count, cap })
-      : json({ status: "estimate", reason: api?.ok || second ? "not_found" : "api_error" });
+      ? send({ status: "live", ...told, fetchedAt, used: quota?.current_count, cap })
+      : send({ status: "estimate", reason: api?.ok || second ? "not_found" : "api_error" });
   } catch (e) {
     return json({ status: "estimate", reason: "error", detail: String(e).slice(0, 200) });
   }

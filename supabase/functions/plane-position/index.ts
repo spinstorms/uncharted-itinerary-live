@@ -1,7 +1,7 @@
 // Supabase Edge Function: plane-position
 // Where a plane is right now, for the shared flight page and the app (Oliver, 26 Dec 2026: "use it to enhance the other
-// data or provide more live updates"). Free: airline codes from adsbdb.com, positions from adsb.lol (ODbL, credited where
-// it is shown). No database and no paid lookups: answers are kept in the memory of _shared/air.ts for four minutes, so
+// data or provide more live updates"). Free: airline codes from adsbdb.com, positions from adsb.lol (ODbL), or when it hears nothing
+// from another network (_shared/heard.ts); "source" names the one that heard it, credited where it is shown. No database and no paid lookups: answers are kept in the memory of _shared/air.ts for four minutes, so
 // everyone following the same flight shares one look. Nothing about who asks is kept.
 //   GET ?flight=EK4&ax=25.25&ay=55.36&bx=51.47&by=-0.45   (a = from, b = to; x = latitude, y = longitude)
 //   -> { status: "live", lat, lng, altM, kmh, track, ground, at, type, reg, trail: [[lat, lng], …] the line flown so far,
@@ -32,7 +32,7 @@ async function number(flight: string): Promise<Response> {
     now: p ? {
       ground: p.ground, altM: p.altM, kmh: p.kmh, at: p.at, type: p.type, reg: p.reg, lat: p.lat, lng: p.lng, on,
       ...(on ? { done: Math.round(km(route!.from, p)), left: Math.round(km(p, route!.to)), gateAt: gateAt(p, route!.to) } : {}),
-    } : null, source: "adsb.lol, adsbdb.com",
+    } : null, source: `${p?.by ?? "adsb.lol"}, adsbdb.com`,
   }, 200, busy);
 }
 
@@ -48,8 +48,8 @@ Deno.serve(async (req) => {
     const a = { lat: ax, lng: ay }, b = { lat: bx, lng: by };
     const p = (await planesOf(flight)).find((x) => onRoute(x, a, b));
     if (!p) return json({ status: "none" });
-    const { hex: _hex, ...said } = p;
-    return json({ status: "live", ...said, ...(await historyOf(p, a, b).catch(() => ({ trail: [] }))), source: "adsb.lol" });
+    const { hex: _hex, by: _by, ...said } = p;
+    return json({ status: "live", ...said, ...(await historyOf(p, a, b).catch(() => ({ trail: [] }))), source: p.by ?? "adsb.lol" });
   } catch (_) {
     // the free services are down, busy or used up for today: the page goes by the flight's times, as before
     return json({ status: "none", why: "busy" });
