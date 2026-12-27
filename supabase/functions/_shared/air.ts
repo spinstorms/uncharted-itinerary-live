@@ -103,6 +103,11 @@ function reads(x: any, now: number): Plane | null {
     type: typeof x.t === "string" && x.t ? x.t : null, reg: typeof x.r === "string" && x.r ? x.r : null, hex: /^[0-9a-f]{6}$/i.test(x.hex ?? "") ? x.hex : undefined, ...extras(x, ground),
   };
 }
+/** what this flight calls itself on the radio: "QF2" -> ["QFA2"] */
+export async function callsOf(flight: string): Promise<string[]> {
+  const f = split(flight);
+  return f ? (await icao(f[0])).map((code) => `${code}${f[1]}`) : [];
+}
 const heard = new Map<string, { at: number; all: Plane[] }>();
 /** the plane last flying this number, so the next look can ask for that one plane */
 const known = new Map<string, { hex: string; type: string | null; reg: string | null; at: number }>();
@@ -117,7 +122,7 @@ export async function planesOf(flight: string, to?: string): Promise<Plane[]> {
   const today = new Date(now).toISOString().slice(0, 10);
   if (day !== today) { day = today; used = 0; }
   let all: Plane[] = [], failed: unknown = null;
-  const calls = (await icao(f[0])).map((code) => `${code}${f[1]}`);
+  const calls = await callsOf(flight);
   try {
     for (const call of calls) {
       if (used >= DAY_CAP) throw new Error("cap");
@@ -129,7 +134,7 @@ export async function planesOf(flight: string, to?: string): Promise<Plane[]> {
   } catch (e) { failed = e; }
   const k = known.get(id), same = k && now - k.at < 18 * 60 * MIN ? k : undefined;
   if (!all.length && calls.length) {
-    all = (await elsewhere(f.join(""), calls, reads, { hex: same?.hex, to: async () => to ?? (await routeOf(flight).catch(() => null))?.to.code })).map((p) => (same && p.hex === same.hex ? { ...p, type: p.type ?? same.type, reg: p.reg ?? same.reg } : p));
+    all = (await elsewhere(f.join(""), calls, reads, { to: async () => to ?? (await routeOf(flight).catch(() => null))?.to.code })).map((p) => (same && p.hex === same.hex ? { ...p, type: p.type ?? same.type, reg: p.reg ?? same.reg } : p));
     if (!all.length && failed) throw failed;
   }
   if (known.size > 3000) known.clear();

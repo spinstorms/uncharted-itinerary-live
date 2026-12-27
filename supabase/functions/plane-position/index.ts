@@ -11,7 +11,7 @@
 //   -> { status: "found", airline, from, to, now: null | { ground, altM, kmh, at, type, reg, on, done, left, gateAt } }
 //      on: it is on the from-to leg (a number can have two: QF1 goes on from Singapore to London)
 
-import { gateAt, historyOf, km, onRoute, planesOf, routeOf, split } from "../_shared/air.ts";
+import { callsOf, gateAt, historyOf, km, onRoute, planesOf, routeOf, split } from "../_shared/air.ts";
 
 const CORS = {
   "Access-Control-Allow-Origin": "*",
@@ -47,7 +47,8 @@ Deno.serve(async (req) => {
   try {
     const a = { lat: ax, lng: ay }, b = { lat: bx, lng: by };
     const p = (await planesOf(flight)).find((x) => onRoute(x, a, b));
-    if (!p) return json({ status: "none" });
+    // "calls": what the app listens for if it asks OpenSky itself
+    if (!p) return json({ status: "none", calls: await callsOf(flight).catch(() => []) });
     const { hex: _hex, by: _by, ...said } = p;
     const past = await historyOf(p, a, b).catch(() => ({ trail: [] as [number, number][] }));
     // the line flown is always adsb.lol's, so both are named when another network heard it last
