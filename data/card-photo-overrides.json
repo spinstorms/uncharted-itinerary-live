@@ -1474,6 +1474,78 @@
       "source": "official",
       "site": "https://www.malangenresort.com/",
       "note": "northern lights over the resort reflected in the fjord"
+    },
+    "keemala-phuket": {
+      "url": "https://static.cupid.travel/hotels/239651592.jpg",
+      "source": "liteapi",
+      "note": "villa sitting room with curved window"
+    },
+    "palacio-de-los-duques-gran-melia": {
+      "url": "https://static.cupid.travel/hotels/109540573.jpg",
+      "source": "liteapi",
+      "note": "courtyard and garden front"
+    },
+    "shangri-la-paris": {
+      "url": "https://static.cupid.travel/hotels/238751388.jpg",
+      "source": "liteapi",
+      "note": "terrace with Eiffel Tower view"
+    },
+    "waldorf-astoria-jeddah-qasr-al-sharq": {
+      "url": "https://static.cupid.travel/hotels/491577465.jpg",
+      "source": "liteapi",
+      "note": "hotel and Corniche at dusk"
+    },
+    "villa-gallici": {
+      "url": "https://static.cupid.travel/hotels/451379196.jpg",
+      "source": "liteapi",
+      "note": "bedroom with balcony"
+    },
+    "hilton-cancun-an-all-inclusive-resort": {
+      "url": "https://static.cupid.travel/hotels/484122324.jpg",
+      "source": "liteapi",
+      "note": "aerial of resort and sea"
+    },
+    "hilton-vallarta-riviera-all-inclusive-resort": {
+      "url": "https://static.cupid.travel/hotels/484118785.jpg",
+      "source": "liteapi",
+      "note": "aerial of resort and beach"
+    },
+    "dreams-bahia-mita-surf-spa-resort": {
+      "url": "https://static.cupid.travel/hotels/337131565.jpg",
+      "source": "liteapi",
+      "note": "aerial of resort and pools"
+    },
+    "fairmont-kea-lani-maui": {
+      "url": "https://m.ahstatic.com/is/image/accorhotels/aja_p_5946-21:16by9?fmt=webp&op_usm=1.75,0.3,2,0&resMode=sharp2&iccEmbed=true&icc=sRGB&dpr=on,1&wid=1459&hei=820&qlt=80",
+      "source": "official",
+      "site": "https://www.fairmont.com/en/hotels/hawaii-maui/fairmont-kea-lani.html",
+      "note": "hotel's official website: aerial of resort and mountain (checked by eye)"
+    },
+    "nickelodeon-hotels-resorts-punta-cana": {
+      "url": "https://static.cupid.travel/hotels/ex_236c3a94_z.jpg",
+      "source": "liteapi",
+      "note": "suite sitting room"
+    },
+    "crockfords-hotel-resorts-world-genting-malaysia": {
+      "url": "https://snaphotelapi.com/hotels/hd/148955471.jpg",
+      "source": "liteapi",
+      "note": "room with highland view"
+    },
+    "jabulani-safari": {
+      "url": "https://static.cupid.travel/hotels/ex_fdedd1e9_z.jpg",
+      "source": "liteapi",
+      "note": "lodge across the waterhole"
+    },
+    "1-hotel-melbourne": {
+      "url": "https://static.cupid.travel/hotels/ex_w1777h1080x3y0-b5a9930d_z.jpg",
+      "source": "liteapi",
+      "note": "building on the river"
+    },
+    "hotel-maximilian-s": {
+      "url": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1696120.jpg",
+      "source": "official",
+      "site": "https://guide.michelin.com/",
+      "note": "MICHELIN Guide listing (hotel-supplied): reception and chandelier (checked by eye)"
     }
   }
 }
