@@ -100,6 +100,10 @@ def _mid(rows: list[list[float | None]], n: int) -> list[float | None]:
     return out
 
 
+# the hotel whose photo stands for the place, where the best rated one's photo shows little of it
+PLACE_PHOTO = {"San Miguel de Allende": "rosewood-san-miguel-de-allende"}  # was mostly a curtain
+
+
 def year_insights(hotels: list[dict[str, Any]], guest) -> dict[str, Any]:
     """guest(h) -> (score, reviews) as in build_insights"""
     climate = _files()[1]
@@ -120,6 +124,7 @@ def year_insights(hotels: list[dict[str, Any]], guest) -> dict[str, Any]:
         if len(ws) < MIN_PLACE:
             continue
         top = max(rs, key=lambda r: ((r["g"] or 0) if r["rc"] >= 200 else 0, r["rc"]))
+        top = next((r for r in rs if r["id"] == PLACE_PHOTO.get(p)), top)
         places.append({"place": p, "country": c, "id": top["id"], "name": top["name"], "n": len(ys),
                        "price": _mid([r["y"]["m"] for r in ys], 5) if len(ys) >= MIN_PLACE else None,
                        "gbp": round(st.median(r["y"]["usual"] for r in ys)) if len(ys) >= MIN_PLACE else None,
