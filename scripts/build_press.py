@@ -86,6 +86,7 @@ NEW_DEC = [  # late December 2026 (1.7.x), newest first
     ("Quick view, or the full pages", "Home, Trips, Explore, Compare and Insights now open on one question and a few big photos. One tap shows the full page with all the maps, prices and scores, and each page remembers which one you chose."),
     ("A year of prices", "A chart on about 2,900 hotel pages shows what a usual night costs in every week of the year, with the cheapest and most expensive weeks, and the festivals and holidays behind the busy ones."),
     ("Where is warm, dry and good value", "Pick a month, or any of 126 places, and see the usual afternoon heat, the rain and how far prices sit above or below normal. In Bali, May has dry weather at the lowest price; July costs 19% more than usual."),
+    ("Snow, warm seas and sticky heat", "Insights lists the snowiest places (Saariselkä in Finland has snow on the ground 206 days a year), the warmest sea, humidity, blue skies, cool nights and daylight, from public weather records."),
     ("Compare two or three hotels", "Scores, price and weather month by month, and one map with the distance to the airport, the town and the beach. One line says which hotel wins and why. If friends need to decide, send them a voting link that opens in any browser."),
     ("Follow any flight by its number", "Gate, delays, landing time and the plane's position on a map. Updates keep arriving on the free messaging Wi-Fi many airlines offer. Friends can follow from a web link without the app."),
     ("A passport that opens like a book", "A page for each country, with your flights and a stamp for every hotel. Past trips can come from the places in your photos, or from Flighty, myFlightradar24 and OpenFlights. The Passport stays on your phone and in your own iCloud."),
@@ -214,6 +215,7 @@ SHOTS_141 = [  # iPhone Duo captures, 14 Dec 2026, in Apple's official iPhone Du
 
 CHANGES = [  # one list, newest first, with the version each arrived in
     ("1.7.11", "Where the plane is, on the Lock Screen", "in the air the flight card adds where the plane is, its height, its speed and how far is left, on the Lock Screen, Dynamic Island, widgets and watch"),
+    ("Update", "Snow, warm seas and sticky heat", "the snowiest places, the warmest sea, humidity, blue skies, cool nights and daylight in Insights"),
     ("1.7.9", "Photos without internet, and Quick view", "1,000 hotel photos built into the app, a Quick view of Home, Trips, Explore, Compare and Insights, a simpler Settings page and a six-step tour"),
     ("Update", "Weather and prices through the year", "the usual heat, rain and price for every month, on hotel pages, in Compare, in Insights and in the answers from Ask StayOdds"),
     ("Update", "Passport book and hotel stamps", "a page for each country, a stamp for every hotel, and past trips found from the places in your photos"),

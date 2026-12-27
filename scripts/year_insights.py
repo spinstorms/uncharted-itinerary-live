@@ -3,12 +3,14 @@
 Only from what we hold for the whole year:
   data/price-year.json    52 weekly prices a hotel, and how each weekday sits against its week (about 2,900 hotels)
   data/climate-year.json  usual afternoon high and rain for each month (almost every hotel)
+  data/climate-more.json  sea, nights, humidity and clear sky for each place, and snow records (made on the Mac: ~/stayodds-builds/climate-data/more)
 A place is a town, island or country with MIN_PLACE hotels or more that have the figures. Everything about a place is its
 middle hotel, so one odd price cannot move it. Months are 0 (January) to 11.
 """
 from __future__ import annotations
 
 import json
+import math
 import re
 import statistics as st
 from collections import defaultdict
@@ -55,6 +57,22 @@ def _files() -> tuple[dict[str, Any], dict[str, Any]]:
         p = ROOT / "data" / name
         return json.loads(p.read_text(encoding="utf-8")) if p.exists() else {}
     return read("price-year.json"), read("climate-year.json").get("h", {})
+
+
+@lru_cache(maxsize=1)
+def _more() -> dict[str, Any]:
+    p = ROOT / "data" / "climate-more.json"
+    return json.loads(p.read_text(encoding="utf-8")) if p.exists() else {}
+
+
+def daylight(lat: float, day: int) -> int:
+    """minutes from sunrise to sunset on a day of the year (1 to 365), at sea level with the usual bending of light"""
+    g = 2 * math.pi / 365 * (day - 1)
+    d = (0.006918 - 0.399912 * math.cos(g) + 0.070257 * math.sin(g) - 0.006758 * math.cos(2 * g) + 0.000907 * math.sin(2 * g)
+         - 0.002697 * math.cos(3 * g) + 0.00148 * math.sin(3 * g))
+    la = math.radians(lat)
+    c = (math.sin(math.radians(-0.833)) - math.sin(la) * math.sin(d)) / (math.cos(la) * math.cos(d))
+    return 0 if c >= 1 else 1440 if c <= -1 else round(math.degrees(math.acos(c)) * 8)
 
 
 def _dec(c: str) -> float | None:
@@ -118,21 +136,25 @@ def year_insights(hotels: list[dict[str, Any]], guest) -> dict[str, Any]:
             groups[(r["place"], r["country"])].append(r)
         if y:
             priced.append(r)
+    def best(p: str, rs: list[dict[str, Any]]) -> dict[str, Any]:
+        top = max(rs, key=lambda r: ((r["g"] or 0) if r["rc"] >= 200 else 0, r["rc"]))
+        return next((r for r in rs if r["id"] == PLACE_PHOTO.get(p)), top)
+
     places = []
     for (p, c), rs in groups.items():
         ys, ws = [r for r in rs if r["y"]], [r for r in rs if r["w"]]
         if len(ws) < MIN_PLACE:
             continue
-        top = max(rs, key=lambda r: ((r["g"] or 0) if r["rc"] >= 200 else 0, r["rc"]))
-        top = next((r for r in rs if r["id"] == PLACE_PHOTO.get(p)), top)
-        places.append({"place": p, "country": c, "id": top["id"], "name": top["name"], "n": len(ys),
+        top = best(p, rs)
+        places.append({"place": p, "country": c, "id": top["id"], "name": top["name"], "n": len(ys), "all": len(rs),
                        "price": _mid([r["y"]["m"] for r in ys], 5) if len(ys) >= MIN_PLACE else None,
                        "gbp": round(st.median(r["y"]["usual"] for r in ys)) if len(ys) >= MIN_PLACE else None,
                        "days": [st.median(d) for d in zip(*[r["y"]["days"] for r in ys if r["y"]["days"]])] if sum(1 for r in ys if r["y"]["days"]) >= MIN_PLACE else None,
                        "ny": st.median(v) if len(v := [r["y"]["ny"] for r in ys if r["y"]["ny"]]) >= MIN_PLACE else None,
                        "high": [round(st.median(r["w"][0][m] for r in ws)) for m in range(12)],
                        "rain": [round(st.median(r["w"][1][m] for r in ws)) for m in range(12)]})
-    return {"places": places, "priced": priced}
+    refs = {k: {"place": k[0], "country": k[1], "id": (t := best(k[0], rs))["id"], "hotel": t["name"]} for k, rs in groups.items()}
+    return {"places": places, "priced": priced, "refs": refs}
 
 
 MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
@@ -163,6 +185,9 @@ def weather_lists(places: list[dict[str, Any]], ref, pct) -> dict[str, Any]:
     # every place, for "look up any place": highs, rain, price against its usual price
     wx = [{**ref(p), "h": p["high"], "r": p["rain"], "p": [None if v is None else pct(v) for v in p["price"]] if p["price"] else None}
           for p in sorted(places, key=lambda p: p["place"])]
+    extra = (_more() or {}).get("places", {})
+    for x in wx:  # sea, night, humidity, clear sky and latitude (for daylight), where we have them
+        x.update({k: v for k, v in extra.get(f"{x['place']}|{x['country']}", {}).items() if k != "dp"})
     hot = _pick(sorted(({**ref(p), "t": max(p["high"]), "m": p["high"].index(max(p["high"]))} for p in places), key=lambda x: -x["t"]), 8, 2)
     cool = []
     for p in places:
@@ -187,6 +212,49 @@ def weather_lists(places: list[dict[str, Any]], ref, pct) -> dict[str, Any]:
             swaps.append({**ref(by[a]), "m": m, "mm": by[a]["rain"][m], "to": {**ref(by[b]), "mm": by[b]["rain"][m], "t": by[b]["high"][m]}})
     span = sorted(({**ref(p), "lo": min(p["high"]), "hi": max(p["high"])} for p in places), key=lambda x: x["hi"] - x["lo"])
     return {"wx": wx, "hot": hot, "cool": cool, "save": save, "swaps": swaps, "steady": _pick(span, 4, 1), "changes": _pick(span[::-1], 4, 1)}
+
+
+def nature_lists(places: list[dict[str, Any]], refs: dict[tuple[str, str], dict[str, Any]], ref) -> dict[str, Any]:
+    """Snow, sea, humidity, sky and daylight (Oliver, 27 Dec 2026: "what about snowiest places? ... warmest seawater? ... humidity")"""
+    f = _more()
+    if not f:
+        return {}
+    more = {tuple(k.split("|")): v for k, v in f["places"].items()}
+    rows = [(p, more[(p["place"], p["country"])]) for p in places if (p["place"], p["country"]) in more]
+    snow = [{**refs[(p, c)], "d": d, "top": top, **({"x": x} if x is not None else {})} for p, c, d, top, x, *_ in f["snow"] if (p, c) in refs]
+    xmas = [{**refs[(p, c)], "x": x} for p, c, x, *_ in f["xmas"] if (p, c) in refs]
+    coast = [(p, m) for p, m in rows if "sea" in m]
+    sea = _pick(sorted(({**ref(p), "t": max(m["sea"]), "m": m["sea"].index(max(m["sea"])), "lo": min(m["sea"])} for p, m in coast), key=lambda x: (-x["t"], -x["lo"])), 8, 2)
+    swim = []
+    for i in range(12):
+        ok = [{**ref(p), "t": m["sea"][i], "h": p["high"][i], "r": p["rain"][i]} for p, m in coast if m["sea"][i] >= 20 and 24 <= p["high"][i] <= 34 and p["rain"][i] <= 90]
+        swim.append(_pick(sorted(ok, key=lambda x: (-x["t"], x["r"])), 6, 1))
+    # sticky by the dew point, which is how damp the air feels at any temperature: from 21C it feels sticky to most people
+    # by month for the places with the most hotels, and the places where it never stops
+    damp = [(p, m) for p, m in rows if "dp" in m]
+    always = [p["place"] for p, m in sorted(damp, key=lambda r: -r[0]["all"]) if min(m["dp"]) >= 21][:8]
+    sticky = [{**ref(p), "n": sum(d >= 21 for d in m["dp"]), "dp": m["dp"], "m": m["dp"].index(max(m["dp"])), "rh": m["rh"][m["dp"].index(max(m["dp"]))]}
+              for p, m in sorted(damp, key=lambda r: -r[0]["all"]) if 2 <= sum(d >= 21 for d in m["dp"]) <= 11]
+    sticky = sorted(_pick(sticky, 8, 1), key=lambda x: -x["n"])
+    dry = []
+    for p, m in rows:
+        hot = [i for i in range(12) if p["high"][i] >= 28]
+        if "rh" in m and hot:
+            w = min(hot, key=lambda i: m["rh"][i])
+            if m["rh"][w] <= 45:
+                dry.append({**ref(p), "rh": m["rh"][w], "m": w, "t": p["high"][w]})
+    dry = _pick(sorted(dry, key=lambda x: x["rh"]), 6, 1)
+    clear = _pick(sorted(({**ref(p), "c": round(st.mean(m["clear"])), "m": m["clear"].index(max(m["clear"])), "best": max(m["clear"])} for p, m in rows if "clear" in m), key=lambda x: -x["c"]), 8, 2)
+    fresh = []
+    for p, m in rows:
+        ok = [i for i in range(12) if 25 <= p["high"][i] <= 33 and p["rain"][i] <= 60 and "lo" in m]
+        if ok:
+            w = max(ok, key=lambda i: p["high"][i] - m["lo"][i])
+            fresh.append({**ref(p), "m": w, "t": p["high"][w], "lo": m["lo"][w]})
+    fresh = _pick(sorted(fresh, key=lambda x: x["lo"] - x["t"]), 6, 1)
+    light = _pick(sorted(({**ref(p), "hi": max(daylight(m["lat"], 172), daylight(m["lat"], 355)), "lo": min(daylight(m["lat"], 172), daylight(m["lat"], 355))}
+                          for p, m in rows), key=lambda x: (-x["hi"], x["lo"])), 8, 1)
+    return {"snow": snow, "xmas": xmas, "sea": sea, "swim": swim, "sticky": sticky, "always": always, "dry": dry, "clear": clear, "fresh": fresh, "light": light}
 
 
 def page_data(hotels: list[dict[str, Any]], guest) -> dict[str, Any] | None:
@@ -238,7 +306,7 @@ def page_data(hotels: list[dict[str, Any]], guest) -> dict[str, Any] | None:
         wet.append({**ref(p), "m": w, "mm": p["rain"][w], "dry": d, "dmm": p["rain"][d]})
     wet = _pick(sorted(wet, key=lambda x: -x["mm"]), 8, 1)
     more_weather = weather_lists(places, ref, pct)
-    return {**more_weather, "nPriced": len(y["priced"]), "nWeather": sum(1 for h in hotels if h["id"] in _files()[1]), "nPlaces": len(places),
+    return {**more_weather, **nature_lists(places, y["refs"], ref), "nPriced": len(y["priced"]), "nWeather": sum(1 for h in hotels if h["id"] in _files()[1]), "nPlaces": len(places),
             "updated": f.get("updatedAt", "")[:10], "swing": swing, "ny": ny, "more": more, "less": less, "months": months, "sun": sun, "wet": wet}
 
 

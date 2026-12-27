@@ -98,6 +98,30 @@ html body .gi .yi-cards .pct.up{background:#B45309}
 .yi-strip span small{display:block;font-size:10.5px;font-weight:600}
 @media (max-width:560px){.yi-cards > :last-child:nth-child(odd){grid-column:1 / -1}.yi-strip{gap:2px}.yi-strip span{font-size:10.5px}}
 .yi-strip span.no{background:#F4EEE6!important;color:#75695C;font-weight:600}
+.gi i.w{font-style:normal}
+.so-rtl .yi-hero span,.so-rtl #yiAlways{direction:rtl}
+.yi-find{display:flex;align-items:center;gap:12px;font-weight:800;margin-bottom:14px}
+.yi-find select{flex:1;min-width:0;max-width:420px;height:48px;border-radius:14px;border:1px solid #E2D3C3;background:#fff;color:#141210;font:700 17px/1 inherit;padding:0 12px}
+html body .gi .yi-cards.sea .pct{background:#0369A1}html body .gi .yi-cards.red .pct{background:#B91C1C}html body .gi .yi-cards.amber .pct{background:#B45309}
+.yi-hero{position:relative;display:block;height:210px;border-radius:20px;overflow:hidden;background:#2A231E}
+.yi-hero img{width:100%;height:100%;object-fit:cover}
+.yi-hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 35%,rgba(12,10,8,.88))}
+html body .gi .yi-hero span{position:absolute;left:16px;right:16px;bottom:13px;z-index:1;color:#fff!important;font-size:16px;font-weight:700}
+html body .gi .yi-hero span b{display:block;font-size:27px;font-weight:900;color:#fff!important}
+.yi-year{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:3px;margin-top:12px}
+.yi-year button{border:0;border-radius:11px;padding:4px 2px;background:transparent;font:inherit;color:#141210;cursor:pointer;min-width:0}
+.yi-year button[aria-pressed=true]{background:#E3D3BF!important}
+.yi-year b{display:block;border-radius:8px;padding:7px 0;font-size:14px;font-weight:800;letter-spacing:-.03em}
+.yi-year i{position:relative;display:block;height:70px;border-radius:8px;overflow:hidden;background:var(--track);margin:4px 0}
+.yi-year i u{position:absolute;left:0;right:0;bottom:0;background:#0284C7;border-radius:3px}
+.yi-year small{display:block;font-size:12.5px;font-weight:700}
+.yi-facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(118px,1fr));gap:9px;margin-top:10px}
+.yi-facts div{background:#FBF5EC;border-radius:14px;padding:11px 13px;color:#141210}
+.yi-facts small{display:block;font-size:13px;font-weight:700;color:#4A4038}.yi-facts b{font-size:21px;font-weight:900}
+@media (min-width:640px){#yiSwim,#yiCool,#yiDry{grid-template-columns:repeat(3,minmax(0,1fr))}.yi-facts{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.yi-swap{margin-bottom:16px}.yi-swap h3{margin:0 0 7px;font-size:16px}
+.yi-light{display:grid;grid-template-columns:62px minmax(0,1fr) 96px;gap:8px;align-items:center;font-size:13.5px;margin-top:4px}.yi-light .yi-bar{margin:0}.yi-light b{text-align:right}
+@media (max-width:560px){.yi-year{gap:1px}.yi-year button{padding:3px 1px}.yi-year b{font-size:11.5px}.yi-year small{font-size:11px}}
 .yi-more{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
 /* the site's band colours use a very specific rule; ids win */
 html body #giUpdated,html body #giUpdated *{color:#FFB38F!important}
@@ -147,6 +171,7 @@ html body #giMosaic span b{color:#FF8B5E!important}
   </div>
   <div class="gi-mosaic" id="giMosaic" aria-label="Guests' favourite hotels"></div>
 </header>
+<div hidden id="yiWords"><i>Afternoon</i><i>All night too</i><i>Apr</i><i>April</i><i>Aug</i><i>August</i><i>Changes the most</i><i>Clear sky</i><i>Clearest in {s}: {0}%</i><i>Coldest month: {0}°C</i><i>Daylight</i><i>Dec</i><i>December</i><i>Deepest in a usual winter: {0} cm</i><i>Every month</i><i>Feb</i><i>February</i><i>Guest scores</i><i>Hardly changes</i><i>Heat, rain, sea, snow, humidity, blue skies and daylight, next to what hotels cost that month.</i><i>Hotel prices</i><i>Humidity</i><i>Jan</i><i>January</i><i>Jul</i><i>July</i><i>Jun</i><i>June</i><i>Longest</i><i>Mar</i><i>March</i><i>May</i><i>Night-time</i><i>No month is both warm and mostly dry. The driest is {s}.</i><i>No sunrise</i><i>Nov</i><i>November</i><i>Oct</i><i>October</i><i>Place</i><i>Prices</i><i>Rain</i><i>Rainiest: {s}</i><i>Sea</i><i>Sea {0}°C</i><i>Sep</i><i>September</i><i>Shortest</i><i>Snow every year</i><i>Snow most years</i><i>Snow now and then</i><i>Snow some years</i><i>Stickiest in {s}: {0}% humidity</i><i>Sticky all year</i><i>Sticky all year: {s}.</i><i>Usual price</i><i>Warm and mostly dry</i><i>Warm and mostly dry every month</i><i>Warm and mostly dry: {s}</i><i>Weather</i><i>Wettest here</i><i>When luxury hotels cost less</i><i>Where the weather is good each month</i><i>about £{0} a night in {s}, £{1} in {s}</i><i>driest in {s} ({0} mm)</i><i>{0} days</i><i>{0} h {1} min</i><i>{0} mm of rain</i><i>{0} months</i><i>{0} times the usual price</i><i>{0}% above usual</i><i>{0}% below usual</i><i>{0}% clear</i><i>{0}% humidity</i><i>{0}% less</i><i>{0}% less at the weekend</i><i>{0}% more at the weekend</i><i>{0}°C to {1}°C</i><i>{s} {0}% less</i><i>{s} {0}% more</i><i>{s}: {0} mm</i><i>{s}: {0}°C</i></div><!-- the words the script writes, so the language files hold them -->
 <div class="gi-tabs" role="tablist" aria-label="Insights" id="giTabs"></div>
 <nav class="gi-jump" data-t="prices" aria-label="Jump to a section">
   <a href="#cheapest-months"><i style="background:#15803D"></i>Cheapest months</a>
@@ -156,8 +181,17 @@ html body #giMosaic span b{color:#FF8B5E!important}
   <a href="#value"><i style="background:#B45309"></i>Best value</a>
 </nav>
 <nav class="gi-jump" data-t="weather" aria-label="Jump to a section">
+  <a href="#look-up"><i style="background:#E8501A"></i>Any place, all year</a>
   <a href="#where-to-go"><i style="background:#0369A1"></i>Where to go each month</a>
+  <a href="#swimming"><i style="background:#0891B2"></i>Swimming</a>
+  <a href="#snowiest"><i style="background:#38A3D8"></i>Snowiest places</a>
+  <a href="#white-christmas"><i style="background:#B91C1C"></i>White Christmas</a>
   <a href="#warm-all-year"><i style="background:#B45309"></i>Warm all year</a>
+  <a href="#rain-and-prices"><i style="background:#15803D"></i>Rain and prices</a>
+  <a href="#humidity"><i style="background:#0D9488"></i>Humidity</a>
+  <a href="#blue-skies"><i style="background:#CA8A04"></i>Blue skies</a>
+  <a href="#daylight"><i style="background:#6D5BD0"></i>Daylight</a>
+  <a href="#hottest"><i style="background:#EA580C"></i>Hottest months</a>
   <a href="#wettest"><i style="background:#0284C7"></i>Wettest months</a>
 </nav>
 <nav class="gi-jump" aria-label="Jump to a section">
@@ -206,7 +240,7 @@ html body #giMosaic span b{color:#FF8B5E!important}
 <section class="panel t-price wide" data-t="prices" aria-labelledby="y1">
   <div class="eyebrow" id="cheapest-months">Cheapest months</div>
   <h2 id="y1">The same hotels, half the price in the right month</h2>
-  <p class="sub">Places where the month you go changes the price most. Each is the middle hotel of that place, against its own usual price over the year.</p>
+  <p class="sub">Places where the month you go changes the price most, against their own usual price.</p>
   <div id="yiSwing"></div>
   <div class="note" id="yiSwingNote"></div>
 </section>
@@ -219,7 +253,7 @@ html body #giMosaic span b{color:#FF8B5E!important}
 <section class="panel t-brand wide" data-t="prices" aria-labelledby="y3">
   <div class="eyebrow" id="weekends">Weekends</div>
   <h2 id="y3">Weekend or weekday?</h2>
-  <p class="sub">Friday and Saturday nights against Sunday to Thursday. Party cities charge more at the weekend; business cities charge less.</p>
+  <p class="sub">Friday and Saturday nights against Sunday to Thursday.</p>
   <div id="yiWe"></div>
 </section>
 <section class="panel t-critic" data-t="prices" aria-labelledby="h6a">
@@ -291,19 +325,112 @@ html body #giMosaic span b{color:#FF8B5E!important}
   <ol id="valueList" style="margin:0;padding:0;list-style:none;display:grid;gap:10px"></ol>
 </section>
 
+<section class="panel t-dest wide" data-t="weather" aria-labelledby="w1">
+  <div class="eyebrow" id="look-up">Any place, all year</div>
+  <h2 id="w1">Look up the weather where you want to go</h2>
+  <p class="sub">Heat, sea, humidity, daylight, rain and hotel prices for each month.</p>
+  <label class="yi-find"><span>Place</span><select id="yiPlace"></select></label>
+  <div id="yiLook"></div>
+</section>
 <section class="panel t-dest wide" data-t="weather" aria-labelledby="y4">
   <div class="eyebrow" id="where-to-go">Where to go each month</div>
   <h2 id="y4">Good weather, and not at its most expensive</h2>
-  <p class="sub">Places with warm afternoons (21 to 31°C) and little rain that month, cheapest against their own usual price first.</p>
+  <p class="sub">Warm afternoons and little rain, cheapest against their own usual price first.</p>
   <div class="yi-months" id="yiMonths"></div>
   <div class="yi-cards" id="yiPicks"></div>
   <div class="note" id="yiPickNote" hidden></div>
 </section>
+<section class="panel t-water wide" data-t="weather" aria-labelledby="w2">
+  <div class="eyebrow" id="swimming">Swimming</div>
+  <h2 id="w2">Where the sea is warm each month</h2>
+  <p class="sub">Warm sea, warm afternoons and not much rain. Warmest water first.</p>
+  <div class="yi-months" id="yiSwimMonths"></div>
+  <div class="yi-cards sea" id="yiSwim"></div>
+</section>
+<section class="panel t-water wide" data-t="weather" aria-labelledby="w3">
+  <div class="eyebrow" id="warmest-sea">Warmest sea</div>
+  <h2 id="w3">Water as warm as a bath</h2>
+  <p class="sub">The sea in its warmest month, and how cool it gets in the coldest.</p>
+  <div id="yiSea"></div>
+</section>
+<section class="panel t-water wide" data-t="weather" aria-labelledby="w4">
+  <div class="eyebrow" id="snowiest">Snowiest places</div>
+  <h2 id="w4">Where the snow stays longest</h2>
+  <p class="sub">Days a year with at least an inch of snow on the ground, measured in or beside the town.</p>
+  <div id="yiSnow"></div>
+</section>
+<section class="panel t-fav wide" data-t="weather" aria-labelledby="w5">
+  <div class="eyebrow" id="white-christmas">White Christmas</div>
+  <h2 id="w5">Will there be snow on Christmas Day?</h2>
+  <p class="sub">How often there was snow on the ground on 25 December, since 1991.</p>
+  <div class="yi-cards red" id="yiXmas"></div>
+</section>
 <section class="panel t-fav wide" data-t="weather" aria-labelledby="y5">
   <div class="eyebrow" id="warm-all-year">Warm all year</div>
   <h2 id="y5">Places you can go in almost any month</h2>
-  <p class="sub">Coloured months are warm (21 to 32°C in the afternoon) and mostly dry. The number is the usual afternoon high.</p>
+  <p class="sub">Coloured months are warm and mostly dry. The number is the usual afternoon high.</p>
   <div id="yiSun"></div>
+</section>
+<section class="panel t-dest wide" data-t="weather" aria-labelledby="w6">
+  <div class="eyebrow" id="rain-and-prices">Rain and prices</div>
+  <h2 id="w6">What the rainy months save you</h2>
+  <p class="sub">Hotel prices in the three wettest months, against the three driest. Only places that are warm all year.</p>
+  <div id="yiSave"></div>
+</section>
+<section class="panel t-water wide" data-t="weather" aria-labelledby="w7">
+  <div class="eyebrow" id="swap-the-rain">Swap the rain</div>
+  <h2 id="w7">Same country, much less rain</h2>
+  <p class="sub">When one place is at its wettest, the other can be far drier.</p>
+  <div id="yiSwap"></div>
+</section>
+<section class="panel t-dest wide" data-t="weather" aria-labelledby="w8">
+  <div class="eyebrow" id="cool-summers">Cool summers</div>
+  <h2 id="w8">July and August without the heat</h2>
+  <p class="sub">Mild afternoons and modest rain in both months, cheapest in August against their own usual price first.</p>
+  <div class="yi-cards" id="yiCool"></div>
+</section>
+<section class="panel t-fav wide" data-t="weather" aria-labelledby="w9">
+  <div class="eyebrow" id="hottest">Hottest months</div>
+  <h2 id="w9">When it is too hot to sit outside</h2>
+  <p class="sub">The hottest month in each place, by its usual afternoon high.</p>
+  <div id="yiHot"></div>
+</section>
+<section class="panel t-water wide" data-t="weather" aria-labelledby="w10">
+  <div class="eyebrow" id="humidity">Humidity</div>
+  <h2 id="w10">When the air feels sticky</h2>
+  <p class="sub">Coloured months are damp enough to feel sticky even in the shade. The darkest are the worst.</p>
+  <div id="yiSticky"></div>
+  <div class="note" id="yiAlways"></div>
+</section>
+<section class="panel t-fav wide" data-t="weather" aria-labelledby="w11">
+  <div class="eyebrow" id="dry-heat">Dry heat</div>
+  <h2 id="w11">Hot, but not sticky</h2>
+  <p class="sub">Hot months with the driest air, so the shade feels cool.</p>
+  <div class="yi-cards amber" id="yiDry"></div>
+</section>
+<section class="panel t-fav wide" data-t="weather" aria-labelledby="w12">
+  <div class="eyebrow" id="blue-skies">Blue skies</div>
+  <h2 id="w12">The clearest skies</h2>
+  <p class="sub">How much of the daytime sky is usually free of cloud over the whole year, seen from space by NASA.</p>
+  <div id="yiClear"></div>
+</section>
+<section class="panel t-fav wide" data-t="weather" aria-labelledby="w13">
+  <div class="eyebrow" id="cool-nights">Cool nights</div>
+  <h2 id="w13">Warm days, cool nights</h2>
+  <p class="sub">Dry months with a warm afternoon and a real drop after dark. Take a jumper.</p>
+  <div id="yiFresh"></div>
+</section>
+<section class="panel t-dest wide" data-t="weather" aria-labelledby="w14">
+  <div class="eyebrow" id="daylight">Daylight</div>
+  <h2 id="w14">The longest summer days</h2>
+  <p class="sub">From sunrise to sunset on the longest day of the year, and on the shortest.</p>
+  <div id="yiLight"></div>
+</section>
+<section class="panel t-dest wide" data-t="weather" aria-labelledby="w15">
+  <div class="eyebrow" id="hot-and-cold">Hot and cold</div>
+  <h2 id="w15">The same all year, or two places in one</h2>
+  <p class="sub">The usual afternoon high in the coldest month and in the hottest month.</p>
+  <div id="yiRange"></div>
 </section>
 <section class="panel t-water wide" data-t="weather" aria-labelledby="y6">
   <div class="eyebrow" id="wettest">Wettest months</div>
@@ -322,7 +449,7 @@ html body #giMosaic span b{color:#FF8B5E!important}
   <a href="mailto:hello@uncharteditinerary.com?subject=StayOdds%20hotel%20comparison" style="background:#16A34A;color:#fff;font-weight:700;padding:12px 18px;border-radius:12px;text-decoration:none;white-space:nowrap">Get in touch</a>
 </section>
 
-<p class="foot">Sources: StayOdds hotel scorecards (guest reviews from booking sites and Tripadvisor, published critic scores, World's 50 Best Hotels 2026, MICHELIN Guide 2026 Keys, Forbes Travel Guide 2026, The Telegraph and water policies via isthewaterfree.com, restaurant distinctions from the MICHELIN Guide). Groups and ranks are among hotels on StayOdds only. Prices are typical nightly prices over a year, not live quotes. Weather: CHELSA V2.1 climatologies, set to the weather stations nearby (WMO Climatological Normals 1991-2020 and GHCN, NOAA).</p>
+<p class="foot">Sources: StayOdds hotel scorecards (guest reviews from booking sites and Tripadvisor, published critic scores, World's 50 Best Hotels 2026, MICHELIN Guide 2026 Keys, Forbes Travel Guide 2026, The Telegraph and water policies via isthewaterfree.com, restaurant distinctions from the MICHELIN Guide). Groups and ranks are among hotels on StayOdds only. Prices are typical nightly prices over a year, not live quotes. Weather: CHELSA V2.1 climatologies, set to the weather stations nearby (WMO Climatological Normals 1991-2020 and GHCN, NOAA). Sea: NOAA OISST, 1991-2020. Humidity: NOAA Global Summary of the Day, 2016-2025. Clear sky: NASA POWER. Snow: NOAA GHCN-Daily, MeteoSwiss, GeoSphere Austria, Finnish Meteorological Institute and Japan Meteorological Agency, winters from 1991.</p>
 </div>
 </div><div class="tip gi-tip" id="tip" hidden></div>
 <script>
@@ -519,17 +646,66 @@ drawAll();
   mb.innerHTML = S.map((_, i) => (from + i) % 12).map((m) => `<button type="button" data-m="${m}" aria-label="${L[m]}">${S[m]}</button>`).join('');
   mb.addEventListener('click', (e) => { const b = e.target.closest('button'); if (b) draw(+b.dataset.m); });
   draw(from);
-  q('yiSun').innerHTML = Y.sun.map((x) => row(x, `<div class="t"><b>${esc(x.place)}</b><span class="yi-high" style="color:var(--tone)">${x.n === 12 ? 'every month' : x.n + ' months'}</span></div>
+  q('yiSun').innerHTML = Y.sun.map((x) => row(x, `<div class="t"><b>${esc(x.place)}</b><span class="yi-high" style="color:var(--tone)">${x.n === 12 ? 'Every month' : x.n + ' months'}</span></div>
     <div class="yi-strip">${x.high.map((h, m) => { const ok = h >= 21 && h <= 32 && x.rain[m] <= 60; return `<span class="${ok ? '' : 'no'}" style="background:${heat(h)}" title="${L[m]}: ${h}°C, ${x.rain[m]} mm of rain">${h}°<small>${S[m][0]}</small></span>`; }).join('')}</div>`)).join('');
   const mm = Y.wet[0].mm;
-  q('yiWet').innerHTML = Y.wet.map((x) => row(x, `<div class="t"><b>${esc(x.place)}</b><span><b style="color:var(--tone)">${L[x.m]}: ${x.mm} mm</b> · driest in ${L[x.dry]} (${x.dmm} mm)</span></div>
+  q('yiWet').innerHTML = Y.wet.map((x) => row(x, `<div class="t"><b>${esc(x.place)}</b><span><b style="color:var(--tone)"><span>${L[x.m]}</span>: ${x.mm} mm</b> · driest in ${L[x.dry]} (${x.dmm} mm)</span></div>
     <div class="yi-bar" aria-hidden="true"><i style="left:0;width:${x.mm / mm * 100}%;background:linear-gradient(90deg,#7DD3FC,#0284C7)"></i></div>`)).join('');
+  // snow, sea, humidity, sky, daylight and the rest of the weather lists (27 Dec 2026), the same as in the apps
+  const fill = (id, list, f) => { const el = q(id); if (!el) return; if (list && list.length) el.innerHTML = list.map(f).join(''); else el.closest('section').hidden = true; };
+  const bar1 = (share, c) => `<div class="yi-bar" aria-hidden="true"><i style="left:0;width:${share ? Math.max(2, Math.min(100, share * 100)) : 0}%;background:${c}"></i></div>`;
+  const line = (x, right, c, share, bc, sub) => row(x, `<div class="t"><b>${esc(x.place)}</b><b style="color:${c}">${right}</b></div>${bar1(share, bc)}${sub ? `<div style="font-size:13.5px;color:var(--ink2);margin-top:5px">${sub}</div>` : ''}`);
+  const hrs = (v) => v >= 1440 ? 'All night too' : v <= 0 ? 'No sunrise' : `${Math.floor(v / 60)} h ${v % 60} min`;
+  const against = (p) => Math.abs(p) < 3 ? 'Usual price' : p < 0 ? `${-p}% below usual` : `${p}% above usual`;
+  fill('yiSea', Y.sea, (x) => line(x, `<span>${L[x.m]}</span>: ${x.t}°C`, '#0369A1', x.t / 36, '#0891B2', `Coldest month: ${x.lo}°C`));
+  fill('yiSnow', Y.snow, (x) => line(x, `${x.d} days`, '#0369A1', x.d / 240, '#38A3D8', `Deepest in a usual winter: ${x.top} cm`));
+  fill('yiXmas', Y.xmas, (x) => card(x, `${x.x}%`, false, x.x >= 99 ? 'Snow every year' : x.x >= 60 ? 'Snow most years' : x.x >= 25 ? 'Snow some years' : 'Snow now and then'));
+  fill('yiSave', Y.save, (x) => line(x, `${-x.p}% less`, '#15803D', -x.p / 100, '#16A34A', `Rainiest: ${x.m.map((m) => S[m]).join(', ')}`));
+  fill('yiSwap', Y.swaps, (x) => `<div class="yi-swap"><h3>${L[x.m]}</h3><div class="yi-cards">${card(x, `${x.mm} mm of rain`, true, 'Wettest here')}${card(x.to, `${x.to.mm} mm of rain`, false, `${x.to.t}°C`)}</div></div>`);
+  fill('yiCool', Y.cool, (x) => card(x, against(x.p), x.p >= 3, `${x.t}°C · ${x.r} mm of rain`));
+  fill('yiHot', Y.hot, (x) => line(x, `<span>${L[x.m]}</span>: ${x.t}°C`, '#C2410C', x.t / 50, '#EA580C'));
+  fill('yiSticky', Y.sticky, (x) => row(x, `<div class="t"><b>${esc(x.place)}</b><b style="color:#0F766E">${x.n} months</b></div><div class="yi-strip">${x.dp.map((v, m) => `<span class="${v >= 21 ? '' : 'no'}" style="background:${v >= 24 ? '#5CC9BC' : '#B5E6DF'}" title="${L[m]}">${S[m][0]}</span>`).join('')}</div><div style="font-size:13.5px;color:var(--ink2);margin-top:5px">Stickiest in ${L[x.m]}: ${x.rh}% humidity</div>`));
+  if (Y.always && Y.always.length) q('yiAlways').innerHTML = `<i class="w">Sticky all year</i>: ${Y.always.map((x) => `<i class="w">${esc(x)}</i>`).join(', ')}.`; else q('yiAlways').hidden = true;
+  fill('yiDry', Y.dry, (x) => card(x, `${x.rh}% humidity`, false, `${L[x.m]} · ${x.t}°C`));
+  fill('yiClear', Y.clear, (x) => line(x, `${x.c}% clear`, '#A16207', x.c / 100, '#EAB308', `Clearest in ${L[x.m]}: ${x.best}%`));
+  fill('yiFresh', Y.fresh, (x) => row(x, `<div class="t"><b>${esc(x.place)}</b><b>${L[x.m]}</b></div><div style="font-size:15px;margin-top:4px"><span>Afternoon</span> <b style="color:#C2410C">${x.t}°C</b> · <span>Night-time</span> <b style="color:#5B4BC4">${x.lo}°C</b></div>`));
+  fill('yiLight', Y.light, (x) => row(x, `<b>${esc(x.place)}</b>${[['Longest', x.hi, '#F59E0B'], ['Shortest', x.lo, '#6D5BD0']].map(([n, v, c]) => `<div class="yi-light"><span>${n}</span>${bar1(v / 1440, c)}<b>${hrs(v)}</b></div>`).join('')}`));
+  const span = (c) => (x) => row(x, `<div class="t"><b>${esc(x.place)}</b><b>${x.lo}°C to ${x.hi}°C</b></div><div class="yi-bar" aria-hidden="true"><i style="left:${(x.lo + 10) / 50 * 100}%;width:${Math.max(3, (x.hi - x.lo) / 50 * 100)}%;background:${c}"></i></div>`);
+  if (Y.steady && Y.changes) q('yiRange').innerHTML = `<b style="color:#C2410C">Hardly changes</b>${Y.steady.map(span('#EA580C')).join('')}<b style="display:block;color:#0369A1;margin-top:14px">Changes the most</b>${Y.changes.map(span('#0284C7')).join('')}`; else q('yiRange').closest('section').hidden = true;
+  if (Y.swim) {
+    const sb = q('yiSwimMonths'), go = (m) => { [].forEach.call(sb.children, (b) => b.setAttribute('aria-pressed', String(+b.dataset.m === m))); q('yiSwim').innerHTML = Y.swim[m].map((x) => card(x, `Sea ${x.t}°C`, false, `${x.h}°C · ${x.r} mm of rain`)).join(''); };
+    sb.innerHTML = mb.innerHTML;
+    sb.addEventListener('click', (e) => { const b = e.target.closest('button'); if (b) go(+b.dataset.m); });
+    go(from);
+  } else q('yiSwim').closest('section').hidden = true;
+  if (Y.wx && Y.wx.length) {
+    const day = (lat, n) => { // the same sum as daylight() in scripts/year_insights.py
+      const g = 2 * Math.PI / 365 * (n - 1), r = Math.PI / 180, la = lat * r;
+      const d = 0.006918 - 0.399912 * Math.cos(g) + 0.070257 * Math.sin(g) - 0.006758 * Math.cos(2 * g) + 0.000907 * Math.sin(2 * g) - 0.002697 * Math.cos(3 * g) + 0.00148 * Math.sin(3 * g);
+      const c = (Math.sin(-0.833 * r) - Math.sin(la) * Math.sin(d)) / (Math.cos(la) * Math.cos(d));
+      return c >= 1 ? 0 : c <= -1 ? 1440 : Math.round(Math.acos(c) / r * 8);
+    };
+    const warmth = (c) => c < 8 ? '#CFE3F2' : c < 16 ? '#DDEBEC' : c < 24 ? '#F3E9D6' : c < 30 ? '#FBDDB0' : c < 35 ? '#F8C08A' : '#F2996B';
+    const sel = q('yiPlace'); let mon = from;
+    sel.innerHTML = Y.wx.map((x) => `<option${x.place === 'Bali' ? ' selected' : ''}>${esc(x.place)}</option>`).join('');
+    const paint = () => {
+      const x = Y.wx[sel.selectedIndex], tall = Math.max(120, ...x.r), m = mon;
+      const ok = S.map((_, i) => i).filter((i) => x.h[i] >= 21 && x.h[i] <= 33 && x.r[i] <= 60);
+      const facts = [['Afternoon', x.h[m] + '°C'], x.lo && ['Night-time', x.lo[m] + '°C'], x.sea && ['Sea', x.sea[m] + '°C'], ['Rain', x.r[m] + ' mm'], x.rh && ['Humidity', x.rh[m] + '%'], x.clear && ['Clear sky', x.clear[m] + '%'], x.lat != null && ['Daylight', hrs(day(x.lat, m * 30.4 + 15))], x.p && x.p[m] != null && ['Hotel prices', against(x.p[m])]].filter(Boolean);
+      q('yiLook').innerHTML = `<a class="yi-hero" href="${hotelUrl(x.id)}">${PH[x.id] ? `<img src="${esc(PH[x.id])}" alt="" loading="lazy" decoding="async">` : ''}<span><b>${esc(x.place)}</b>${ok.length === 12 ? 'Warm and mostly dry every month' : ok.length ? `<i class="w">Warm and mostly dry</i>: ${ok.map((i) => `<i class="w">${S[i]}</i>`).join(', ')}` : `No month is both warm and mostly dry. The driest is ${L[x.r.indexOf(Math.min(...x.r))]}.`}</span></a>
+      <div class="yi-year">${x.h.map((h, i) => `<button type="button" data-m="${i}" aria-pressed="${i === m}" aria-label="${L[i]}: ${h}°C, ${x.r[i]} mm of rain"><b style="background:${warmth(h)}">${h}°</b><i><u style="height:${Math.max(3, x.r[i] / tall * 100)}%"></u></i><small>${S[i][0]}</small></button>`).join('')}</div>
+      <h3 style="margin:14px 0 0;font-size:17px">${esc(x.place)} · ${L[m]}</h3><div class="yi-facts">${facts.map(([a, b]) => `<div><small>${a}</small><b>${b}</b></div>`).join('')}</div>`;
+    };
+    sel.addEventListener('change', paint);
+    q('yiLook').addEventListener('click', (e) => { const b = e.target.closest('button[data-m]'); if (b) { mon = +b.dataset.m; paint(); } });
+    paint();
+  } else q('yiLook').closest('section').hidden = true;
   const T = [['guests', 'Guest scores', (D.favourites[0] || {}).id], ['prices', 'Prices', Y.ny[0].id], ['weather', 'Weather', Y.sun[0].id]];
   tabs.innerHTML = T.map(([k, n, i]) => `<button type="button" role="tab" data-k="${k}">${PH[i] ? `<img src="${esc(PH[i])}" alt="">` : ''}<span>${n}</span></button>`).join('');
   const H = q('giH'), P = q('giP'), HEAD = {
     guests: [H.textContent, P.textContent],
     prices: ['When luxury hotels cost less', `A year of nightly prices for ${Y.nPriced.toLocaleString('en-GB')} luxury hotels: the cheapest month in each place, what New Year costs, and the best rated hotels for the money.`],
-    weather: ['Where the weather is good each month', 'The usual temperature and rain in each place, next to what hotels cost that month, so you can pick somewhere warm, dry and not at its most expensive.'],
+    weather: ['Where the weather is good each month', 'Heat, rain, sea, snow, humidity, blue skies and daylight, next to what hotels cost that month.'],
   };
   const show = (k) => { wrap.dataset.tab = k; H.textContent = HEAD[k][0]; P.textContent = HEAD[k][1]; [].forEach.call(tabs.children, (b) => b.setAttribute('aria-selected', String(b.dataset.k === k))); };
   // a link to one insight opens its tab first

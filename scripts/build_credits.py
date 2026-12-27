@@ -42,6 +42,7 @@ def write_credits(dist: Path, template: str) -> list[str]:
         '<h2 id="data" style="margin-top:34px">Data</h2><ul class="al-sub" style="padding-left:20px;line-height:1.7">'
         '<li>Usual weather: <a href="https://www.chelsa-climate.org/datasets/chelsa_climatologies" target="_blank" rel="noopener">CHELSA V2.1</a> (CC0), '
         'set to nearby weather stations from the <a href="https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/" target="_blank" rel="noopener">WMO Climatological Normals 1991-2020</a> and GHCN, both from NOAA.</li>'
+        '<li><span>Sea, snow, humidity and clear sky:</span> <span translate="no">NOAA, NASA POWER, MeteoSwiss, GeoSphere Austria (CC BY 4.0), Finnish Meteorological Institute (CC BY 4.0), Japan Meteorological Agency</span></li>'
         '<li>Live planes: <a href="https://adsb.lol" target="_blank" rel="noopener">adsb.lol</a>, open data under the <a href="https://opendatacommons.org/licenses/odbl/1-0/" target="_blank" rel="noopener">ODbL 1.0</a>.</li>'
         '<li>Flight routes: <a href="https://www.adsbdb.com" target="_blank" rel="noopener">adsbdb.com</a>.</li>'
         '<li>The Earth at night in the StayOdds app: NASA Earth Observatory, Black Marble 2016.</li></ul></div></main>'
