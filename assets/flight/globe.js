@@ -65,7 +65,7 @@
           mx = Math.max(mx, Math.abs(Math.cos(u) * Math.sin(dl)));
           my = Math.max(my, Math.abs(Math.cos(la) * Math.sin(u) - Math.sin(la) * Math.cos(u) * Math.cos(dl)));
         });
-        var r = Math.min((W / 2 - 46) / mx, (H / 2 - 62) / my);
+        var r = Math.min((W / 2 - (W > 520 ? 84 : 58)) / mx, (H / 2 - 62) / my);
         return { center: c, zoom: Math.max(.2, Math.min(6.5, Math.log2(r * 2 * Math.PI * Math.cos(la) / 512))) };
       };
       var first = whole(), T = o.t;
@@ -97,7 +97,7 @@
       map.touchZoomRotate.disableRotation(); map.keyboard.disableRotation();
       map.addControl(new ml.AttributionControl({ compact: true }), 'bottom-right');
       map.addControl(new ml.FullscreenControl({ pseudo: true }), 'top-right');
-      if (matchMedia('(pointer: fine)').matches) map.addControl(new ml.NavigationControl({ showCompass: false }), 'top-right');
+      if (matchMedia('(pointer: fine)').matches) map.addControl(new ml.NavigationControl({ showCompass: false }), 'top-left');
       // flying mostly north or south, the code of the lower airport goes under it, clear of the line
       var ports = [], p0 = xy[0], p1 = xy[xy.length - 1], steep = Math.abs(p1[1] - p0[1]) > Math.abs(p1[0] - p0[0]) * Math.cos((p0[1] + p1[1]) / 2 * R);
       [[p0, o.codes[0], steep && p0[1] < p1[1]], [p1, o.codes[1], steep && p1[1] < p0[1]]].forEach(function (e, n) {
@@ -130,6 +130,13 @@
         // (nobody heard it: its place, and so the whole line, is worked out from the times)
         map.getSource('done').setData(feature(line(0, Math.max(.0001, p)).geometry.coordinates, p < 1 ? paler(s.color) : s.color));
       };
+      // near the map's side the words move in, so they are never cut
+      var nudge = function () {
+        if (!over.textContent) return;
+        var x = map.project(overAt.getLngLat()).x, half = over.offsetWidth / 2 + 10, w = box.clientWidth;
+        overAt.setOffset([Math.max(half, Math.min(w - half, x)) - x, 18]);
+      };
+      map.on('move', nudge);
       var tick = function () {
         if (document.hidden) return;
         var s = o.state(), p = s.part;
@@ -141,6 +148,7 @@
         }
         if (s.pos) overAt.setLngLat([s.pos.lng, s.pos.lat]);
         if (over.textContent !== (s.over || '')) over.textContent = s.over || '';
+        nudge();
         // at the gate the airport's code moves off the plane
         ports[0].classList.toggle('here', p < .01); ports[1].classList.toggle('here', p > .985);
         el.classList.toggle('on', s.up && !still);
