@@ -90,7 +90,9 @@ import {
   getGuestProfile,
   exportHotelsToCsv,
   parseNaturalTripQuery,
-} from "./stayodds-insights.js?v=11";
+  narrowToTown,
+  pillLabel,
+} from "./stayodds-insights.js?v=12";
 
 const PAGE_SIZE = 24;
 const MAP_STATE_KEY = "stayodds_map_state_v1";
@@ -124,6 +126,7 @@ const state = {
   smartPrompt: "",
   smartExcludeCountries: [],
   smartIncludeLocations: [],
+  smartTown: null,
   smartMaxGbp: null,
   viewMode: "cards",
   visibleLimit: PAGE_SIZE,
@@ -494,6 +497,7 @@ function getFilteredHotels() {
     __fz = true;
     list = getScopedHotels().filter(__keep);
   }
+  list = narrowToTown(list, state);
 
   const getDisagreementPts = (o) => {
     const absDelta = o.opinionGap && o.opinionGap.delta100 != null ? Math.abs(Number(o.opinionGap.delta100)) : null;
@@ -1444,7 +1448,7 @@ function renderMapUnderstood(p, matchCount) {
   out.hidden = false;
   out.innerHTML =
     `<span class="smart-understood-label">Understood (${matchCount} on map):</span>` +
-    p.chips.map((c) => `<span class="smart-understood-pill">${c.iconKey ? svgIcon(c.iconKey, 13) : ""}${escapeHtml(c.label)}</span>`).join("") +
+    p.chips.map((c) => `<span class="smart-understood-pill">${c.iconKey ? svgIcon(c.iconKey, 13) : ""}${escapeHtml(pillLabel(c, state))}</span>`).join("") +
     `<button type="button" class="btn-link-clear" id="mapSmartResetInline">Reset</button>`;
   out.querySelector("#mapSmartResetInline")?.addEventListener("click", clearMapPrompt);
 }
@@ -1471,6 +1475,7 @@ function applyMapPrompt(raw) {
   state.region = p.region || "All";
   state.smartExcludeCountries = p.excludeCountries || [];
   state.smartIncludeLocations = p.includeLocations || [];
+  state.smartTown = p.town || null;
   state.smartMaxGbp = p.maxGbp;
   state.search = p.search || "";
   state.brand = p.brand || "All";
@@ -1506,6 +1511,7 @@ function clearMapPrompt() {
   state.smartPrompt = "";
   state.smartExcludeCountries = [];
   state.smartIncludeLocations = [];
+  state.smartTown = null;
   state.smartMaxGbp = null;
   renderMapUnderstood({ chips: [] }, 0);
   qs("#resetMapViewBtn")?.click();
@@ -1542,6 +1548,7 @@ async function boot() {
     state.smartPrompt = "";
     state.smartExcludeCountries = [];
     state.smartIncludeLocations = [];
+    state.smartTown = null;
     state.smartMaxGbp = null;
     const smartInp = qs("#mapSmartTripInput");
     if (smartInp) smartInp.value = "";
@@ -1751,6 +1758,7 @@ async function boot() {
           state.smartPrompt = saved.smartPrompt;
           state.smartExcludeCountries = sp.excludeCountries || [];
           state.smartIncludeLocations = sp.includeLocations || [];
+          state.smartTown = sp.town || null;
           state.smartMaxGbp = sp.maxGbp;
           const si = qs("#mapSmartTripInput");
           if (si) si.value = saved.smartPrompt;

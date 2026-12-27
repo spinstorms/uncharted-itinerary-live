@@ -866,52 +866,132 @@ const NLP_MONTH_REGEXES = [
 ];
 
 const NLP_PLACE_RULES = [
-  { re: /\b(?:dominican republic|punta cana|cap cana|la romana|miches|samana)\b/i, region: "Caribbean & Mexico", search: "Dominican Republic", label: "Dominican Republic" },
-  { re: /\b(?:turks (?:and|&) caicos|providenciales)\b/i, region: "Caribbean & Mexico", search: "Turks", label: "Turks & Caicos" },
-  { re: /\b(?:bahamas|nassau)\b/i, region: "Caribbean & Mexico", search: "Bahamas", label: "Bahamas" },
-  { re: /\bjamaica\b/i, region: "Caribbean & Mexico", search: "Jamaica", label: "Jamaica" },
-  { re: /\b(?:china|beijing|shanghai|chengdu|lijiang|sanya|hangzhou|guangzhou|shenzhen)\b/i, region: "Asia", search: "China", label: "China" },
-  { re: /\b(?:sri lanka|galle|yala|tangalle)\b/i, search: "Sri Lanka", label: "Sri Lanka" },
-  { re: /\b(?:india|rajasthan|udaipur|jaipur|goa)\b/i, region: "Asia", search: "India", label: "India" },
-  { re: /\b(?:vietnam|hoi an|phu quoc)\b/i, region: "Asia", search: "Vietnam", label: "Vietnam" },
-  { re: /\b(?:hawaii|maui|kauai|oahu)\b/i, region: "Americas", search: "Hawaii", label: "Hawaii" },
-  { re: /\b(?:portugal|algarve|lisbon|comporta)\b/i, region: "Europe", search: "Portugal", label: "Portugal" },
-  { re: /\bcaribbean\b/i, region: "Caribbean & Mexico", excludeCountries: ["mexico"], label: "Caribbean Islands" },
-  { re: /\bmexico|riviera maya|cancun|cancún|los cabos|cabo|tulum|punta mita\b/i, region: "Caribbean & Mexico", search: "Mexico", label: "Mexico" },
+  { re: /\bcaribbean\b/i, region: 'Caribbean & Mexico', excludeCountries: ['mexico'], label: 'Caribbean Islands' },
+  { re: /\b(?:dominican republic|punta cana|cap cana|la romana|miches|samana)\b/i, region: 'Caribbean & Mexico', search: 'Dominican Republic', label: 'Dominican Republic' },
+  { re: /\b(?:turks (?:and|&) caicos|providenciales)\b/i, region: 'Caribbean & Mexico', search: 'Turks', label: 'Turks & Caicos' },
+  { re: /\b(?:bahamas|nassau)\b/i, region: 'Caribbean & Mexico', search: 'Bahamas', label: 'Bahamas' },
+  { re: /\bjamaica\b/i, region: 'Caribbean & Mexico', search: 'Jamaica', label: 'Jamaica' },
+  { re: /\b(?:china|beijing|shanghai|chengdu|lijiang|sanya|hangzhou|guangzhou|shenzhen)\b/i, region: 'Asia', search: 'China', label: 'China' },
+  { re: /\b(?:mexico|riviera maya|cancun|cancún|los cabos|cabo|tulum|punta mita)\b/i, region: 'Caribbean & Mexico', search: 'Mexico', label: 'Mexico' },
   {
-    re: /\bcanary islands|canaries\b/i,
-    region: "Europe",
-    includeLocations: ["tenerife", "gran canaria", "lanzarote", "fuerteventura", "la palma", "la gomera"],
-    label: "Canary Islands",
+    re: /\b(?:canary islands|canaries)\b/i,
+    region: 'Europe',
+    includeLocations: ['tenerife', 'gran canaria', 'lanzarote', 'fuerteventura', 'la palma', 'la gomera'],
+    label: 'Canary Islands',
   },
-  { re: /\btenerife\b/i, region: "Europe", search: "Tenerife", label: "Tenerife" },
-  { re: /\bgran canaria\b/i, region: "Europe", search: "Gran Canaria", label: "Gran Canaria" },
-  { re: /\blanzarote\b/i, region: "Europe", search: "Lanzarote", label: "Lanzarote" },
-  { re: /\bfuerteventura\b/i, region: "Europe", search: "Fuerteventura", label: "Fuerteventura" },
-  { re: /\bmaldives\b/i, region: "Maldives & Indian Ocean", search: "Maldives", label: "Maldives" },
-  { re: /\bseychelles\b/i, region: "Maldives & Indian Ocean", search: "Seychelles", label: "Seychelles" },
-  { re: /\bmauritius\b/i, region: "Maldives & Indian Ocean", search: "Mauritius", label: "Mauritius" },
-  { re: /\bbora bora|french polynesia|tahiti\b/i, region: "Australia & Pacific", search: "French Polynesia", label: "Bora Bora & French Polynesia" },
-  { re: /\bbali\b/i, region: "Asia", search: "Bali", label: "Bali" },
-  { re: /\bindonesia|lombok\b/i, region: "Asia", search: "Indonesia", label: "Indonesia" },
-  { re: /\bjapan|tokyo|kyoto|niseko\b/i, region: "Asia", search: "Japan", label: "Japan" },
-  { re: /\bthailand|phuket|bangkok|koh samui\b/i, region: "Asia", search: "Thailand", label: "Thailand" },
-  { re: /\bdubai|abu dhabi|uae|oman|qatar|doha|middle east\b/i, region: "Middle East", label: "Middle East" },
-  { re: /\bgreece|santorini|mykonos|athens|crete\b/i, region: "Europe", search: "Greece", label: "Greece" },
-  { re: /\bitaly|amalfi|como|tuscany|rome|milan|venice|florence|sicily\b/i, region: "Europe", search: "Italy", label: "Italy" },
-  { re: /\bfrance|paris|riviera|provence|courchevel\b/i, region: "Europe", search: "France", label: "France" },
-  { re: /\bspain|mallorca|ibiza|marbella|madrid|barcelona\b/i, region: "Europe", search: "Spain", label: "Spain" },
-  { re: /\bswitzerland|st\.?\s*moritz|zermatt|gstaad|andermatt|alps\b/i, region: "Europe", search: "Switzerland", label: "Switzerland" },
-  { re: /\bunited kingdom|\buk\b|london|scotland|cotswolds\b/i, region: "Europe", search: "United Kingdom", label: "United Kingdom" },
-  { re: /\bturkey|bodrum|istanbul\b/i, region: "Europe", search: "Turkey", label: "Turkey" },
-  { re: /\begypt|red sea|cairo\b/i, region: "Middle East", search: "Egypt", label: "Egypt" },
-  { re: /\bafrica|south africa|kenya|tanzania|botswana|morocco|marrakech\b/i, region: "Africa", label: "Africa" },
-  { re: /\baustralia|new zealand|fiji|pacific\b/i, region: "Australia & Pacific", label: "Australia & Pacific" },
-  { re: /\beurope\b/i, region: "Europe", label: "Europe" },
-  { re: /\basia\b/i, region: "Asia", label: "Asia" },
-  { re: /\bamericas|usa|united states|california|new york|hawaii|costa rica\b/i, region: "Americas", label: "Americas" },
-  { re: /\bindian ocean\b/i, region: "Maldives & Indian Ocean", label: "Maldives & Indian Ocean" },
+  { re: /\btenerife\b/i, region: 'Europe', search: 'Tenerife', label: 'Tenerife' },
+  { re: /\bgran canaria\b/i, region: 'Europe', search: 'Gran Canaria', label: 'Gran Canaria' },
+  { re: /\blanzarote\b/i, region: 'Europe', search: 'Lanzarote', label: 'Lanzarote' },
+  { re: /\bfuerteventura\b/i, region: 'Europe', search: 'Fuerteventura', label: 'Fuerteventura' },
+  { re: /\bmaldives\b/i, region: 'Maldives & Indian Ocean', search: 'Maldives', label: 'Maldives' },
+  { re: /\bseychelles\b/i, region: 'Maldives & Indian Ocean', search: 'Seychelles', label: 'Seychelles' },
+  { re: /\bmauritius\b/i, region: 'Maldives & Indian Ocean', search: 'Mauritius', label: 'Mauritius' },
+  { re: /\b(?:bora bora|french polynesia|tahiti)\b/i, region: 'Australia & Pacific', search: 'French Polynesia', label: 'French Polynesia' },
+  { re: /\b(?:sri lanka|galle|yala|tangalle)\b/i, search: 'Sri Lanka', label: 'Sri Lanka' },
+  { re: /\b(?:india|rajasthan|udaipur|jaipur|goa)\b/i, region: 'Asia', search: 'India', label: 'India' },
+  { re: /\b(?:vietnam|hoi an|phu quoc)\b/i, region: 'Asia', search: 'Vietnam', label: 'Vietnam' },
+  { re: /\bfiji\b/i, region: 'Australia & Pacific', search: 'Fiji', label: 'Fiji' },
+  { re: /\b(?:hawaii|maui|kauai|oahu)\b/i, region: 'Americas', search: 'Hawaii', label: 'Hawaii' },
+  { re: /\bcosta rica\b/i, search: 'Costa Rica', label: 'Costa Rica' },
+  { re: /\b(?:portugal|algarve|lisbon|comporta)\b/i, region: 'Europe', search: 'Portugal', label: 'Portugal' },
+  { re: /\bbali\b/i, region: 'Asia', search: 'Bali', label: 'Bali' },
+  { re: /\b(?:indonesia|lombok)\b/i, region: 'Asia', search: 'Indonesia', label: 'Indonesia' },
+  { re: /\b(?:japan|tokyo|kyoto|niseko)\b/i, region: 'Asia', search: 'Japan', label: 'Japan' },
+  { re: /\b(?:thailand|phuket|bangkok|koh samui)\b/i, region: 'Asia', search: 'Thailand', label: 'Thailand' },
+  // each country its own place: "Dubai" listed every Middle East hotel, "Morocco" every hotel in Africa (Mozambique first,
+  // Oliver's dad 22 Dec 2026). Only the region's own name shows the whole region.
+  { re: /\b(?:dubai)\b/i, region: 'Middle East', search: 'Dubai', label: 'Dubai' },
+  { re: /\b(?:abu dhabi)\b/i, region: 'Middle East', search: 'Abu Dhabi', label: 'Abu Dhabi' },
+  { re: /\b(?:uae|united arab emirates|emirates)\b/i, region: 'Middle East', search: 'United Arab Emirates', label: 'United Arab Emirates' },
+  { re: /\b(?:oman|muscat)\b/i, region: 'Middle East', search: 'Oman', label: 'Oman' },
+  { re: /\b(?:qatar|doha)\b/i, region: 'Middle East', search: 'Qatar', label: 'Qatar' },
+  { re: /\b(?:saudi arabia|alula|al ula|riyadh|jeddah)\b/i, region: 'Middle East', search: 'Saudi Arabia', label: 'Saudi Arabia' },
+  { re: /\b(?:jordan|petra|wadi rum)\b/i, search: 'Jordan', label: 'Jordan' },
+  { re: /\bmiddle east\b/i, region: 'Middle East', label: 'Middle East' },
+  { re: /\b(?:greece|santorini|mykonos|athens|crete)\b/i, region: 'Europe', search: 'Greece', label: 'Greece' },
+  { re: /\b(?:italy|amalfi|como|tuscany|rome|milan|venice|florence|sicily)\b/i, region: 'Europe', search: 'Italy', label: 'Italy' },
+  { re: /\b(?:france|paris|riviera|provence|courchevel)\b/i, region: 'Europe', search: 'France', label: 'France' },
+  { re: /\b(?:spain|mallorca|ibiza|marbella|madrid|barcelona)\b/i, region: 'Europe', search: 'Spain', label: 'Spain' },
+  { re: /\b(?:switzerland|st\.?\s*moritz|zermatt|gstaad|andermatt)\b/i, region: 'Europe', search: 'Switzerland', label: 'Switzerland' },
+  { re: /\b(?:alps|alpine)\b/i, region: 'Europe', label: 'The Alps' },
+  { re: /\b(?:united kingdom|\buk\b|london|scotland|cotswolds)\b/i, region: 'Europe', search: 'United Kingdom', label: 'United Kingdom' },
+  { re: /\b(?:turkey|bodrum|istanbul)\b/i, region: 'Europe', search: 'Turkey', label: 'Turkey' },
+  { re: /\b(?:egypt|red sea|cairo)\b/i, region: 'Middle East', search: 'Egypt', label: 'Egypt' },
+  { re: /\b(?:morocco|marrakech|marrakesh|fes|fez|essaouira|atlas mountains)\b/i, search: 'Morocco', label: 'Morocco' },
+  { re: /\b(?:south africa|cape town|kruger|franschhoek|stellenbosch|sabi sand)\b/i, search: 'South Africa', label: 'South Africa' },
+  { re: /\b(?:kenya|masai mara|maasai mara|nairobi)\b/i, search: 'Kenya', label: 'Kenya' },
+  { re: /\b(?:tanzania|serengeti|zanzibar|ngorongoro|kilimanjaro)\b/i, search: 'Tanzania', label: 'Tanzania' },
+  { re: /\b(?:botswana|okavango)\b/i, search: 'Botswana', label: 'Botswana' },
+  { re: /\b(?:namibia|sossusvlei)\b/i, search: 'Namibia', label: 'Namibia' },
+  { re: /\b(?:rwanda)\b/i, search: 'Rwanda', label: 'Rwanda' },
+  { re: /\b(?:zambia)\b/i, search: 'Zambia', label: 'Zambia' },
+  { re: /\b(?:zimbabwe|victoria falls)\b/i, search: 'Zimbabwe', label: 'Zimbabwe' },
+  { re: /\b(?:mozambique)\b/i, search: 'Mozambique', label: 'Mozambique' },
+  { re: /\b(?:madagascar)\b/i, search: 'Madagascar', label: 'Madagascar' },
+  { re: /\b(?:uganda)\b/i, search: 'Uganda', label: 'Uganda' },
+  { re: /\bafrica\b/i, region: 'Africa', label: 'Africa' },
+  { re: /\b(?:new zealand|queenstown|auckland)\b/i, search: 'New Zealand', label: 'New Zealand' },
+  { re: /\b(?:australia|sydney|melbourne|great barrier reef|uluru|tasmania)\b/i, search: 'Australia', label: 'Australia' },
+  { re: /\bpacific\b/i, region: 'Australia & Pacific', label: 'Australia & Pacific' },
+  { re: /\beurope\b/i, region: 'Europe', label: 'Europe' },
+  { re: /\basia\b/i, region: 'Asia', label: 'Asia' },
+  { re: /\b(?:usa|united states|california|new york|los angeles|san francisco|miami|las vegas|chicago|boston)\b/i, region: 'Americas', search: 'United States', label: 'United States' },
+  { re: /\bamericas\b/i, region: 'Americas', label: 'Americas' },
+  { re: /\bindian ocean\b/i, region: 'Maldives & Indian Ocean', label: 'Maldives & Indian Ocean' },
 ];
+
+/** other names for the country itself, never a town in it */
+const TOWN_COUNTRY_WORDS = new Set(['uk', 'uae', 'usa', 'emirates', 'canaries', 'turks and caicos']);
+/** how our hotels spell a place that people spell in two ways */
+const TOWN_SPELLED = { marrakesh: 'Marrakech', fez: 'Fes', 'al ula': 'AlUla', cabo: 'Cabo San Lucas|Los Cabos|Cabo' };
+/** areas whose hotels give their own town as the address (Gordes, not Provence): found on the map, [south, north, west, east] */
+const TOWN_AREAS = {
+  scotland: [[55.05, 61, -8.7, -1.9]],
+  cotswolds: [[51.43, 52.15, -2.35, -1.45]],
+  california: [[37.5, 42, -125, -120], [35, 37.5, -123, -118], [32.5, 35, -121, -114.5]],
+  'los angeles': [[33.7, 34.35, -118.95, -118.1]],
+  tuscany: [[42.35, 44.4, 9.9, 12.07]],
+  sicily: [[36.6, 38.9, 11.9, 15.66]],
+  amalfi: [[40.58, 40.68, 14.4, 14.75]],
+  como: [[45.75, 46.2, 9, 9.45]],
+  provence: [[43.1, 44.5, 4.2, 6.3]],
+  riviera: [[43, 43.95, 6.3, 7.6]],
+  algarve: [[36.9, 37.45, -9.1, -7.4]],
+  rajasthan: [[24, 28.3, 69.5, 76.95]],
+  crete: [[34.8, 35.75, 23.4, 26.4]],
+  mallorca: [[39.2, 40, 2.3, 3.5]],
+};
+const plainPlace = (x) => x.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+/** the towns named in the text, in the words of one PLACES entry; none when only the country is named */
+function townsIn(text, re, country) {
+  const out = new Set();
+  for (const m of text.matchAll(new RegExp(re.source, 'gi'))) {
+    const w = plainPlace(m[0]);
+    if (!TOWN_COUNTRY_WORDS.has(w) && !plainPlace(country).includes(w)) out.add(TOWN_SPELLED[w] ?? m[0].toLowerCase().replace(/(^|\s)\p{L}/gu, (c) => c.toUpperCase()));
+  }
+  return [...out];
+}
+
+/** the hotels in the town that was typed ("Tokyo", not all of Japan); a town with none that fit keeps its country, and
+ *  the pill then says only the country. The app does the same (lib/tripQuery.ts), keep the two alike. */
+export function narrowToTown(list, state) {
+  const t = state.smartTown;
+  if (!t || state.search !== t.search) return list;
+  const areas = t.towns.flatMap((x) => TOWN_AREAS[plainPlace(x)] ?? []);
+  const inArea = (h) => {
+    const la = Number(h.lat), ln = Number(h.lng);
+    return !!la && !!ln && areas.some(([s, n, w, e]) => la >= s && la <= n && ln >= w && ln <= e);
+  };
+  const re = new RegExp(`(^|[^\\p{L}])(?:${t.towns.map((x) => plainPlace(x).replace(/[.*+?^${}()[\]\\]/g, "\\$&")).join("|")})(?![\\p{L}])`, "u");
+  const by = (text) => list.filter((h) => inArea(h) || re.test(plainPlace(text(h))));
+  const there = by((h) => String(h.location || ""));
+  const named = there.length ? there : by((h) => `${h.name} ${h.location}`);
+  t.used = named.length > 0;
+  return named.length ? named : list;
+}
+
+/** the words on the "Understood" pills: the town is left out when none of its hotels fit */
+export const pillLabel = (chip, state) => (chip.town && state.smartTown?.used !== false ? `${chip.town}, ${chip.label}` : chip.label);
 
 const NLP_BRAND_RULES = [
   { re: /\bfour seasons\b/i, brand: "Four Seasons" },
@@ -954,7 +1034,9 @@ export function parseNaturalTripQuery(raw) {
       if (rule.excludeCountries) parsed.excludeCountries = rule.excludeCountries;
       if (rule.includeLocations) parsed.includeLocations = rule.includeLocations;
       if (rule.search) parsed.search = rule.search;
-      parsed.chips.push({ iconKey: "mapPin", label: rule.label });
+      const towns = rule.search ? townsIn(text, rule.re, rule.search) : [];
+      if (towns.length) parsed.town = { towns, search: rule.search };
+      parsed.chips.push({ iconKey: "mapPin", label: rule.label, town: towns.map((x) => x.split("|")[0]).join(", ") });
       break;
     }
   }

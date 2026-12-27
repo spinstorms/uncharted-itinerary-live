@@ -103,7 +103,9 @@ import {
   buildHotelQuickSummary,
   exportHotelsToCsv,
   parseNaturalTripQuery,
-} from "./stayodds-insights.js?v=11";
+  narrowToTown,
+  pillLabel,
+} from "./stayodds-insights.js?v=12";
 
 const I = (name, size = 13) => svgIcon(name, size);
 
@@ -368,6 +370,7 @@ const state = {
   smartPrompt: "",
   smartExcludeCountries: [],
   smartIncludeLocations: [],
+  smartTown: null,
   smartMaxGbp: null,
   // two hotels near each other, so the map has something to say (same first pair as the app)
   idA: "vana-belle-a-luxury-collection-resort",
@@ -1415,6 +1418,7 @@ function renderLeaderboard() {
     __fz = true;
     list = getScopedHotels().filter(__keep);
   }
+  list = narrowToTown(list, state);
 
   const getDisagreementPtsNullable = (o) => {
     const absDelta = o.opinionGap && o.opinionGap.delta100 != null ? Math.abs(Number(o.opinionGap.delta100)) : null;
@@ -2369,6 +2373,7 @@ async function boot() {
     state.smartPrompt = "";
     state.smartExcludeCountries = [];
     state.smartIncludeLocations = [];
+    state.smartTown = null;
     state.smartMaxGbp = null;
   }
 
@@ -2632,6 +2637,7 @@ async function boot() {
     state.region = p.region;
     state.smartExcludeCountries = p.excludeCountries || [];
     state.smartIncludeLocations = p.includeLocations || [];
+    state.smartTown = p.town || null;
     state.smartMaxGbp = p.maxGbp;
     state.search = p.search || "";
     state.verdict = "All";
@@ -2671,7 +2677,7 @@ async function boot() {
       out.hidden = false;
       out.innerHTML = `
         <span class="smart-understood-label">Understood (${matchedCount} match${matchedCount === 1 ? "" : "es"}):</span>
-        ${p.chips.map((c) => `<span class="smart-understood-pill">${c.iconKey ? svgIcon(c.iconKey, 13) : ""}${escapeHtml(c.label)}</span>`).join("")}
+        ${p.chips.map((c) => `<span class="smart-understood-pill">${c.iconKey ? svgIcon(c.iconKey, 13) : ""}${escapeHtml(pillLabel(c, state))}</span>`).join("")}
         <button type="button" class="btn-link-clear" id="smartTripResetInline">Reset</button>
       `;
       out.querySelector("#smartTripResetInline")?.addEventListener("click", () => {

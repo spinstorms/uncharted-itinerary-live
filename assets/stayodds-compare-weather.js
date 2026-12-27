@@ -1,7 +1,7 @@
 /* Compare: weather and price by month, hotel against hotel. The website's version of the app's
    components/CompareWeatherYear.tsx (same figures, same best months as lib/climateMath.ts: change both).
    Weather: data/climate-year.json; prices: data/price-year.json, each hotel against its own usual price. */
-import { getBestMonthsMeta } from "./stayodds-insights.js?v=11";
+import { getBestMonthsMeta } from "./stayodds-insights.js?v=12";
 
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
 const D = "0123456789abcdefghijklmnopqrstuvwxyz";

@@ -1,5 +1,5 @@
 import { computeStayOdds, formatPersonalScore, isFirstHandVerified } from "./stayodds-engine.js?v=14";
-import { normalizeBrandName, getBrandCategories, getPartnerPrograms, getVerifiedRoomTipText } from "./stayodds-insights.js?v=11";
+import { normalizeBrandName, getBrandCategories, getPartnerPrograms, getVerifiedRoomTipText } from "./stayodds-insights.js?v=12";
 
 const qs = (s) => document.querySelector(s);
 const oddsCache = new WeakMap();
