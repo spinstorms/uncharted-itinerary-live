@@ -5,16 +5,18 @@
 //   Taoyuan    Taipei (TPE), the airport's own list of today and tomorrow. Taiwan's Open Government Data Licence v1
 //   Amsterdam  (AMS) the airport's own flight list, up to 100 looks a minute, free; the keys SCHIPHOL_ID and SCHIPHOL_SECRET are
 //              Supabase secrets, and without them it is left out. Their rules: no use of their name or logo, no raw copies sold
+//   Finavia    every Finavia airport in Finland, their free Public Flights API; the key FINAVIA_KEY is a Supabase secret, and
+//              without it it is left out. New about once a minute, at most one look every 30 seconds
 // and FAA NAS Status: delays for a whole American airport, with the reason. That is never said to be about one flight.
 const MIN = 60_000;
 export type Says = {
-  /** who says so */ by: "Avinor" | "Taoyuan Airport" | "Amsterdam Airport"; url: string;
+  /** who says so */ by: "Avinor" | "Taoyuan Airport" | "Amsterdam Airport" | "Finavia"; url: string;
   gate?: string; belt?: string; terminal?: string; /** check-in desks */ desks?: string;
   /** airport's own clock, "2026-12-27T14:05" */ scheduled?: string; /** a new time */ estimated?: string; /** left, or landed */ done?: string;
   cancelled?: boolean;
 };
-async function text(url: string, how = "utf-8", ms = 7000): Promise<string> {
-  const r = await fetch(url, { signal: AbortSignal.timeout(ms), headers: { "User-Agent": "StayOdds" } });
+async function text(url: string, how = "utf-8", ms = 7000, more: Record<string, string> = {}): Promise<string> {
+  const r = await fetch(url, { signal: AbortSignal.timeout(ms), headers: { "User-Agent": "StayOdds", ...more } });
   if (!r.ok) { await r.body?.cancel(); throw new Error(String(r.status)); }
   return new TextDecoder(how).decode(await r.arrayBuffer());
 }
@@ -120,6 +122,34 @@ export function fromAmsterdam(list: any[], flight: string, dir: "D" | "A", dueMs
   };
 }
 
+// ---- Finland: one list for an airport and a direction, times in UTC ----
+const FINLAND = new Set("HEL IVL JOE JYV KAJ KAO KEM KOK KTT KUO MHQ OUL POR RVN TKU TMP VAA".split(" "));
+export type Finavia = { names: string[]; at: number; gate?: string; belt?: string; desks?: string; says?: string; soon?: number; done?: number };
+export function readFinavia(xml: string, dir: "D" | "A"): Finavia[] {
+  return [...xml.matchAll(/<flight>([\s\S]*?)<\/flight>/g)].map((m) => {
+    const tag = (n: string) => new RegExp(`<${n}>([^<]*)</${n}>`).exec(m[1])?.[1]?.trim() || undefined;
+    const time = (...ns: string[]) => { for (const n of ns) { const t = Date.parse(tag(n) ?? ""); if (Number.isFinite(t)) return t; } return undefined; };
+    const a = tag("chkdsk_1"), b = tag("chkdsk_2");
+    return {
+      // the other airlines selling the same plane have their own numbers: BA6019 is AY450
+      names: ["fltnr", "mfltnr", "cflight_1", "cflight_2", "cflight_3", "cflight_4", "cflight_5", "cflight_6"].map(tag).filter((v): v is string => !!v).map(same),
+      at: time("sdt") ?? NaN, gate: tag("gate"), /** the part of the hall, "2B" */ belt: dir === "A" ? tag("bltarea") : undefined,
+      desks: dir === "D" && a ? (b && b !== a ? `${a}-${b}` : a) : undefined, says: tag("prt"), soon: time("pest_d", "est_d"),
+      // leaving: off the gate, as the timetable means it. Landing: touchdown. An airport can fill in the time early: the word decides
+      done: dir === "D" ? (tag("prt") === "Departed" ? time("ablk_d", "act_d") : undefined) : tag("prt") === "Landed" ? time("act_d", "ablk_d") : undefined,
+    };
+  }).filter((x) => x.names.length && Number.isFinite(x.at));
+}
+export function fromFinavia(rows: Finavia[], flight: string, dueMs: number): Says | null {
+  const x = rows.filter((r) => r.names.includes(same(flight)) && Math.abs(r.at - dueMs) <= 6 * 60 * MIN).sort((a, b) => Math.abs(a.at - dueMs) - Math.abs(b.at - dueMs))[0];
+  if (!x) return null;
+  const at = (ms?: number) => (ms ? clock(ms, "Europe/Helsinki") : undefined);
+  return {
+    by: "Finavia", url: "https://www.finavia.fi/en", gate: x.gate, belt: x.belt, desks: x.desks, scheduled: at(x.at),
+    estimated: !x.done && x.soon && x.soon !== x.at ? at(x.soon) : undefined, done: at(x.done), cancelled: x.says === "Cancelled" || undefined,
+  };
+}
+
 /** what the airport says about this flight leaving or landing there; null: not one of these airports, or it does not list it */
 export async function airportSays(code: string | null | undefined, flight: string, dir: "D" | "A", dueMs: number): Promise<Says | null> {
   if (!code || !Number.isFinite(dueMs)) return null;
@@ -127,6 +157,8 @@ export async function airportSays(code: string | null | undefined, flight: strin
   if (off > 23 * 60 * MIN || off < -20 * 60 * MIN) return null;
   try {
     if (NORWAY.has(code)) return fromAvinor(await keep(code, 3, async () => readAvinor(await text(`https://asrv.avinor.no/XmlFeed/v1.0?airport=${code}&TimeFrom=20&TimeTo=24`, "iso-8859-1"))), flight, dir, dueMs);
+    const fi = FINLAND.has(code) ? Deno.env.get("FINAVIA_KEY")?.trim() : "";
+    if (fi) return fromFinavia(await keep(`${code} ${dir}`, 2, async () => readFinavia(await text(`https://apigw.finavia.fi/flights/public/v0/flights/${dir === "D" ? "dep" : "arr"}/${code}`, "utf-8", 7000, { app_key: fi }), dir)), flight, dueMs);
     if (code === "TPE") return fromTaoyuan(await keep("TPE", 5, () => text("https://www.taoyuan-airport.com/uploads/flightx/a_flight_v4.txt", "big5")), flight, dir, dueMs);
     if (code === "AMS") return fromAmsterdam(await keep(`AMS ${dir} ${same(flight)} ${Math.round(dueMs / (6 * 60 * MIN))}`, 3, () => askAmsterdam(flight, dir, dueMs)), flight, dir, dueMs);
   } catch { /* the airport's site is down: the other data stands */ }

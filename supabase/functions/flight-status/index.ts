@@ -11,7 +11,7 @@
 //   3b. FREE FIRST (Oliver, 26 Dec 2026): from the timetable departure on, the plane itself is looked for on adsb.lol. Once
 //      it is heard in the air there is no paid look for the take-off or half way; its position gives the landing time, and
 //      the one paid look left is the belt, near the real landing. Before take-off gates and delays still need the paid data.
-//   3c. THE AIRPORT ITSELF (Oliver, 27 Dec 2026): Norway's airports and Taipei publish their own boards free (_shared/airports.ts).
+//   3c. THE AIRPORT ITSELF (Oliver, 27 Dec 2026): Norway's and Finland's airports, Taipei and Amsterdam publish their own boards free (_shared/airports.ts).
 //      Where one answers, its gate, desks, belt and times win, and only the first paid look (A) is still made. American
 //      airports: the FAA's word on delays there comes back as "holds", about the whole airport, never this one flight.
 //   4. No key / cap reached / outside window → { status: "estimate" } and the app keeps its free estimate.
