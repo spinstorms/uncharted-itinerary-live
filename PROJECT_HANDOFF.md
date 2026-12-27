@@ -1623,3 +1623,6 @@ Left: Claude Code on Oliver's Mac works through spinstorms/stayscore-app TEST_PL
 ## 21 Dec 2026: award badges name their list and link to it (website)
 - `scripts/award_labels.py` (Python) and `assets/stayodds-awards.js` (browser) match the app's `lib/awards.ts` (`awardListIdOf`, `awardShortLabel`): T+L ranks read "No. 6 · T+L World's Best 2026", World's 50 Best ranks "No. N · World's 50 Best Hotels 2026", LA LISTE and MICHELIN Keys keep their labels. Badges with a list link to `/lists/<slug>/`; others (Forbes) stay as before.
 - Used in build_stayodds_site.py (hotel hero tags, award rows, summary pill, destination chips), build_matchups.py (Awards row), build_top_lists.py (card text), build_insights.py + insights_template.html + stayodds-insights-brands.js (chips are now {t, href}), hotels.js and compare.js (popup, cards, source chips). The insights template used to relabel T+L ranks as World's 50 Best; fixed.
+
+### 2026-12-27: price chart check (branch price-check-dec27, waiting for review)
+- Removed 3 charts priced under another hotel's ID and 1 impossible week (scripts/price_year_build.py WRONG_HOTEL, WRONG_WEEKS). What still needs a person: data/reports/price-check-2026-12-27.md.
