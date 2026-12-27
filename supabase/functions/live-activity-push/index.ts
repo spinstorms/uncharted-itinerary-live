@@ -13,6 +13,7 @@
 // Optional: APNS_SANDBOX=1 for development builds (TestFlight and the App Store use production).
 
 import { createClient } from "https://esm.sh/@supabase/supabase-js@2";
+import { facts, packed } from "../_shared/onboard.ts";
 
 const CORS = {
   "Access-Control-Allow-Origin": "*",
@@ -136,6 +137,34 @@ async function refreshFromFlightData(row: Row): Promise<{ row: Row; alert?: { ti
   return { row: { ...row, state, depart_at, arrive_at }, alert, changed: true };
 }
 
+// ---- N250 messaging Wi-Fi (Oliver 27 Dec 2026): where the plane is, how high and how fast, in every push while it is up.
+// Free: our own plane-position answer (volunteer networks), never a paid look-up. Nothing about the plane's place is saved
+// with the phone's row; everyone on the same flight shares one look in a tick.
+type Facts = Record<string, unknown> | null;
+const airports = new Map<string, Promise<Record<string, any>>>();
+async function airport(code: unknown): Promise<{ lat: number; lng: number } | null> {
+  const c = String(code ?? "").toUpperCase();
+  if (!/^[A-Z]{3}$/.test(c)) return null;
+  if (!airports.has(c[0])) airports.set(c[0], fetch(`https://stayodds.com/assets/flight/airports/${c[0]}.json`, { signal: AbortSignal.timeout(4000) }).then((r) => (r.ok ? r.json() : Promise.reject(new Error("no list")))));
+  try { const x = (await airports.get(c[0])!)[c]; return Array.isArray(x) ? { lat: x[0], lng: x[1] } : null; } catch { airports.delete(c[0]); return null; }
+}
+async function planeFacts(row: Row, asked: Map<string, Promise<unknown>>): Promise<Facts> {
+  const st = (row.state ?? {}) as Record<string, any>, now = Date.now();
+  const depart = row.depart_at ? Date.parse(row.depart_at) : NaN, arrive = row.arrive_at ? Date.parse(row.arrive_at) : NaN;
+  const flight = String(st.flightNumber ?? "").toUpperCase().replace(/\s+/g, "");
+  if (st.noLive === true || st.cancelled === true || st.phase === "landed" || !/^[A-Z0-9]{2}\d{1,4}[A-Z]?$/.test(flight) || !(now > depart) || now > arrive + 30 * MIN) return null;
+  const [a, b] = await Promise.all([airport(st.fromCode), airport(st.toCode)]);
+  if (!a || !b) return null;
+  const q = `flight=${flight}&ax=${a.lat}&ay=${a.lng}&bx=${b.lat}&by=${b.lng}`;
+  if (!asked.has(q)) {
+    const key = Deno.env.get("SUPABASE_ANON_KEY") ?? Deno.env.get("SUPABASE_SERVICE_ROLE_KEY") ?? "";
+    asked.set(q, fetch(`${(Deno.env.get("SUPABASE_URL") ?? "").replace(/\/$/, "")}/functions/v1/plane-position?${q}`, { headers: { apikey: key, Authorization: `Bearer ${key}` }, signal: AbortSignal.timeout(12_000) })
+      .then((r) => (r.ok ? r.json() : null)).catch(() => null));
+  }
+  return facts(await asked.get(q), a, b, depart, now);
+}
+const bytes = (v: unknown) => new TextEncoder().encode(JSON.stringify(v)).length;
+
 // ---- N169 Android: the same flight updates over Google's push service (Firebase Cloud Messaging, free) ----
 // Secret FCM_SERVICE_ACCOUNT: the Firebase project's service-account JSON (Project settings › Service accounts ›
 // Generate new private key). Rows are "fcm:<token>". Data messages only: the phone's StayOddsFcmService updates its
@@ -164,7 +193,7 @@ async function fcmAccessToken(): Promise<{ token: string; project: string } | nu
   fcmAuth = { token: j.access_token, at: Date.now() };
   return { token: j.access_token, project: sa.project_id };
 }
-async function pushAndroid(row: Row, alert?: { title: string; body: string }): Promise<number> {
+async function pushAndroid(row: Row, alert?: { title: string; body: string }, plane: Facts = null): Promise<number> {
   const auth = await fcmAccessToken();
   if (!auth) return 0;
   const now = Date.now();
@@ -181,6 +210,8 @@ async function pushAndroid(row: Row, alert?: { title: string; body: string }): P
   if (typeof st.delayMinutes === "number") data.delayMinutes = String(st.delayMinutes);
   if (st.cancelled === true) data.cancelled = "1";
   if (alert) { data.alertTitle = alert.title; data.alertBody = alert.body; }
+  // always sent while it is known, "" otherwise, so an old place never stays on the card
+  data.plane = packed(plane, (text) => bytes({ ...data, plane: text }));
   const r = await fetch(`https://fcm.googleapis.com/v1/projects/${auth.project}/messages:send`, {
     method: "POST",
     headers: { authorization: `Bearer ${auth.token}`, "Content-Type": "application/json" },
@@ -204,7 +235,7 @@ async function pushWidgets(token: string, jwt: string): Promise<number> {
   return r.status;
 }
 
-async function push(row: Row, jwt: string, alert?: { title: string; body: string }): Promise<number> {
+async function push(row: Row, jwt: string, alert?: { title: string; body: string }, plane: Facts = null): Promise<number> {
   const now = Date.now();
   const depart = row.depart_at ? Date.parse(row.depart_at) : null;
   const arrive = row.arrive_at ? Date.parse(row.arrive_at) : null;
@@ -248,6 +279,8 @@ async function push(row: Row, jwt: string, alert?: { title: string; body: string
   };
   if (ending) aps["dismissal-date"] = Math.floor(now / 1000) + 15 * 60;
   if (alert && !ending) aps.alert = { title: alert.title, body: alert.body };
+  const onBoard = ending ? "" : packed(plane, (text) => bytes({ aps: { ...aps, "content-state": { ...contentState, plane: text } } }));
+  if (onBoard) contentState.plane = onBoard;
   const host = Deno.env.get("APNS_SANDBOX") === "1" ? "api.sandbox.push.apple.com" : "api.push.apple.com";
   const res = await fetch(`https://${host}/3/device/${row.token}`, {
     method: "POST",
@@ -391,7 +424,7 @@ Deno.serve(async (req) => {
     const jwt = await apnsJwt();
     if (jwt) {
       const { data } = await db().from("live_activity_pushes").select("*").eq("token", token).single();
-      if (data) await push(data as Row, jwt);
+      if (data) await push(data as Row, jwt, undefined, await planeFacts(data as Row, new Map()).catch(() => null));
     }
     return json({ ok: true });
   }
@@ -453,6 +486,7 @@ Deno.serve(async (req) => {
     if (error) return json({ error: error.message }, 500);
     let sent = 0;
     let started = 0;
+    const asked = new Map<string, Promise<unknown>>();
     for (const row of (data ?? []) as Row[]) {
       if (row.token.startsWith("start:")) {
         // N137: due, and the flight hasn't landed yet
@@ -468,11 +502,12 @@ Deno.serve(async (req) => {
         if (st && st.flightNumber) { await db().from("live_activity_pushes").update({ state: st }).eq("token", row.token); row.state = st; }
       }
       const fresh = await refreshFromFlightData(row).catch(() => ({ row } as { row: Row; alert?: { title: string; body: string }; changed?: boolean }));
+      const plane = await planeFacts(fresh.row, asked).catch(() => null);
       if (row.token.startsWith("fcm:")) {
-        if ((await pushAndroid(fresh.row, fresh.alert).catch(() => 0)) === 200) sent++;
+        if ((await pushAndroid(fresh.row, fresh.alert, plane).catch(() => 0)) === 200) sent++;
         continue;
       }
-      const s = await push(fresh.row, jwt, fresh.alert).catch(() => 0);
+      const s = await push(fresh.row, jwt, fresh.alert, plane).catch(() => 0);
       const wt = (fresh.row.state as Record<string, any>)?.widgetToken;
       // a moment after the card's push, so the card has drawn and saved its new times for the widgets
       if (fresh.changed && typeof wt === "string") { await new Promise((r) => setTimeout(r, 3000)); await pushWidgets(wt, jwt).catch(() => 0); }
