@@ -167,3 +167,5 @@ Compare in the share card layout shipped OTA (Mac Claude, 24 Dec)
 - 2026-12-27 12:19 · Claude Code (Mac) "app main": DONE, released: scripts/insights_template.html, scripts/year_insights.py, data/climate-more.json, data/i18n-manual/*, guide, app, press and credits pages (more weather in Insights, all recent pages translated)
 
 - 2026-12-27 12:55 · Claude Code (Mac) "app main": DONE, released: assets/stayodds-kinds.js (new, same hotel kinds as the app), assets/stayodds-categories.js, compare.js, hotels.js (Beach, City, Mountain and Safari lists by position)
+
+- 2026-12-27 23:22 · Claude Code (Mac) "app main": DONE, released: privacy/index.html (what is around a hotel); stayscore-app Explore, hotel pages, Trips, Home, map colours. IN USE next: four online helpers write only data/reviews-found/*.json and data/reports/ratings-check-2026-12-27.md on their own branches (reviews-found-a, -b, -c, -ratings); "app main" checks and merges them.
