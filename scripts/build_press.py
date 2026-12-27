@@ -249,7 +249,7 @@ SHOTS_179 = [  # 27 Dec 2026, made by stayscore-app promo-artwork/make_store_sho
     ("iphone-179-04.webp", "Bali's weather and prices month by month"),
     ("iphone-179-05.webp", "Soneva Jani with its 94% StayOdds score"),
     ("iphone-179-06.webp", "Three Koh Samui hotels ready to compare"),
-    ("iphone-179-07.webp", "Where do you want to go? Start with the month"),
+    ("iphone-179-07.webp", "How far three Koh Samui hotels are from the airport, the town and the shops"),
     ("iphone-179-08.webp", "All your flights on one globe"),
     ("iphone-179-09.webp", "The hotel passport: 8 hotels, 64 nights, 8 countries"),
     ("iphone-179-10.webp", "Ask StayOdds for a cosy ski chalet in the Alps"),
