@@ -15,6 +15,8 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 ## Now
 
+- 2026-12-28 14:20 · Claude Code (Mac) "stayodds app": Android 1.7.12. stayscore-app: components/HomeFull.tsx, WideHome.tsx, lib/widgetSync.ts, liveFlight.ts, planePhotos.ts, flightBoardWidget.ts, modules/stayodds-widget-bridge, targets/*, plugins, promo-artwork/play-next. Website: supabase/functions/live-activity-push, privacy/index.html
+
 - 2026-12-28 13:05 · cloud scheduled task "Google Play check": DONE. 1.6.9 (with Wear OS) is live on Google Play; app page, guide and press kit say out now. Files free
 - 2026-12-27 18:10 · cloud scheduled task "price check": DONE on branch price-check-dec27 (not merged): 3 wrong-hotel price charts removed, 1 impossible week blanked, report in data/reports/price-check-2026-12-27.md. Files free
 - 2026-12-26 22:55 · Claude Code (Mac) "stayodds app": DONE weather by month (hotel pages, Compare), flight tracking first on the home page, Track a flight from the number alone, real plane position, privacy line. All files free
