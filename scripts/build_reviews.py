@@ -283,6 +283,19 @@ def _hotel_media(hid: str) -> tuple[str, list[str]]:
     return hero, gal
 
 
+def site_scores(hid: str) -> dict[str, Any]:
+    """Oliver's own scores for a hotel. stayodds-visited.json only lists a hotel once its film is attached in the
+    database, which can be days after the film is out, so the full index is the second place to look."""
+    for name in ("stayodds-visited.json", "stayodds-index.json"):
+        try:
+            for h in json.loads((ROOT / "data" / name).read_text(encoding="utf-8"))["hotels"]:
+                if h.get("id") == hid and h.get("scores"):
+                    return h["scores"]
+        except Exception:  # noqa: BLE001
+            continue
+    return {}
+
+
 def build_post(md_path: Path) -> dict[str, Any]:
     raw = md_path.read_text(encoding="utf-8")
     if "[CONFIRM" in raw:
@@ -298,14 +311,7 @@ def build_post(md_path: Path) -> dict[str, Any]:
     upd_date = str(fm.get("updated_date") or pub_date)
 
     # Scores always come from Oliver's existing StayOdds scores on the website (never re-scored from the review)
-    site_scores = {}
-    try:
-        for h in json.loads((ROOT / "data" / "stayodds-visited.json").read_text(encoding="utf-8"))["hotels"]:
-            if h.get("id") == stayodds_slug:
-                site_scores = h.get("scores") or {}
-                break
-    except Exception:  # noqa: BLE001
-        site_scores = {}
+    own_scores = site_scores(stayodds_slug)
     cat_map = [
         ("Value", "value"),
         ("Rooms", "rooms"),
@@ -316,7 +322,7 @@ def build_post(md_path: Path) -> dict[str, Any]:
     score_boxes = []
     numeric_vals = []
     for label, key in cat_map:
-        val = site_scores.get(key)
+        val = own_scores.get(key)
         if val is not None:
             fval = float(val)
             numeric_vals.append(fval)
