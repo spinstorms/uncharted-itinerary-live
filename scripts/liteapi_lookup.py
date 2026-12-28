@@ -1,0 +1,21 @@
+#!/usr/bin/env python3
+"""Free, read only: name, address, map position and next month's price for booking feed ids, to settle which id is ours.
+  IDS=lp1,lp2 NUITEE_API_KEY=... python3 scripts/liteapi_lookup.py        Never prints the key."""
+import json, os, urllib.parse, urllib.request
+from datetime import date, timedelta
+from normalize_regions_and_prices import fetch_liteapi_batch
+
+key = os.environ["NUITEE_API_KEY"]
+ids = [x.strip() for x in os.environ["IDS"].split(",") if x.strip()]
+prices = {}
+for days in (30, 75, 150):
+    d = date.today() + timedelta(days)
+    for k, v in fetch_liteapi_batch(ids, d.isoformat(), (d + timedelta(2)).isoformat(), key).items():
+        prices.setdefault(k, []).append(v)
+for i in ids:
+    try:
+        u = "https://api.liteapi.travel/v3.0/data/hotel?" + urllib.parse.urlencode({"hotelId": i})
+        d = json.load(urllib.request.urlopen(urllib.request.Request(u, headers={"X-API-Key": key, "Accept": "application/json"}), timeout=30)).get("data") or {}
+        print(i, "|", d.get("name"), "|", d.get("address"), d.get("city"), d.get("country"), "|", json.dumps(d.get("location")), "| £", prices.get(i), flush=True)
+    except Exception as e:
+        print(i, "failed", type(e).__name__)

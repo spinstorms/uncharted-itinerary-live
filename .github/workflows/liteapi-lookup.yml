@@ -1,0 +1,27 @@
+name: Look up booking feed ids (free, read only)
+
+on:
+  workflow_dispatch:
+    inputs:
+      ids:
+        description: Booking feed ids, comma separated
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  look:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python3 -u scripts/liteapi_lookup.py
+        env:
+          IDS: ${{ inputs.ids }}
+          NUITEE_API_KEY: ${{ secrets.NUITEE_API_KEY }}
