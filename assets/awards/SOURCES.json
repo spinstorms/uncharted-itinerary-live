@@ -23,5 +23,15 @@
   "file": "michelin-key.webp",
   "owner": "MICHELIN Guide",
   "source": "https://guide.michelin.com/assets/images/icons/key_8519.svg"
+ },
+ {
+  "file": "fifty-best.webp",
+  "owner": "The World's 50 Best",
+  "source": "https://www.theworlds50best.com/filestore/svg/the-50-logo-white.svg"
+ },
+ {
+  "file": "travel-leisure.webp",
+  "owner": "Travel + Leisure",
+  "source": "https://commons.wikimedia.org/wiki/File:Travel_%2B_Leisure.svg"
  }
 ]
