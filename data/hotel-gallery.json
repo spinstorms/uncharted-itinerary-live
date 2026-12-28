@@ -1,7 +1,20 @@
 {
- "updatedAt": "2026-12-28T18:30:34+00:00",
+ "updatedAt": "2026-12-28T18:55:13+00:00",
  "note": "LiteAPI (Nuitee) hotel photos, licensed for display with bookings. Max 8 per hotel.",
- "matchedByName": [],
+ "matchedByName": [
+  {
+   "id": "the-wellesley-knightsbridge-a-luxury-collection-hotel-london",
+   "name": "The Wellesley Knightsbridge, a Luxury Collection Hotel, London",
+   "liteapiName": "The Wellesley Knightsbridge, a Luxury Collection Hotel, London",
+   "liteapiId": "lp67b67"
+  },
+  {
+   "id": "w-bogota",
+   "name": "W Bogota",
+   "liteapiName": "W Bogota",
+   "liteapiId": "lp72a13"
+  }
+ ],
  "hotels": {
   "1-hotel-brooklyn-bridge": {
    "src": "liteapi",
@@ -158216,6 +158229,45 @@
     }
    ]
   },
+  "the-wellesley-knightsbridge-a-luxury-collection-hotel-london": {
+   "src": "liteapi",
+   "liteapiId": "lp67b67",
+   "liteapiName": "The Wellesley Knightsbridge, a Luxury Collection Hotel, London",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/467524786.jpg",
+     "c": "entrance"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/467524811.jpg",
+     "c": "food"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/327683338.jpg",
+     "c": "lounge"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/326866248.jpg",
+     "c": "bar"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/327683344.jpg",
+     "c": "restaurant"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/326866226.jpg",
+     "c": "living area"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/467524766.jpg",
+     "c": "lobby"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/468165827.jpg",
+     "c": "lounge"
+    }
+   ]
+  },
   "the-westin-grand-berlin": {
    "src": "liteapi",
    "liteapiId": "lp1ef8b",
@@ -166519,6 +166571,45 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/560390745.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "w-bogota": {
+   "src": "liteapi",
+   "liteapiId": "lp72a13",
+   "liteapiName": "W Bogota",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/517837296.jpg",
+     "c": "building"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/590836359.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/463619510.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/463619465.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/590836358.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/517837309.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/590836363.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/590836367.jpg",
      "c": ""
     }
    ]
