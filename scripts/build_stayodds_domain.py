@@ -148,7 +148,7 @@ def with_price_year(html: str, slug: str, year: dict) -> str:
     perks = (year.get("p") or {}).get(slug, "")
     extra = f' data-pd="{" ".join(year.get("pd") or [])}" data-p="{perks}"' if perks else ""
     html = html.replace(spot, f'<section id="soYear" aria-label="A year of prices" data-from="{year["from"]}" data-y="{weeks[:104]}"{extra}></section>\n          {spot}', 1)
-    return html.replace("</body>", '  <script src="/assets/stayodds-price-year.js?v=3" defer></script>\n</body>', 1)
+    return html.replace("</body>", '  <script src="/assets/stayodds-price-year.js?v=4" defer></script>\n</body>', 1)
 
 
 _MONTHS = "jan feb mar apr may jun jul aug sep oct nov dec".split()

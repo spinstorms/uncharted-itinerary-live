@@ -20,7 +20,14 @@
     if (add(f, 6) >= today) weeks.push({ from: f, gbp: dec(y.slice(i * 2, i * 2 + 2)) });
   }
   var have = weeks.filter(function (w) { return w.gbp; });
-  if (have.length < 26) { box.remove(); return; }
+  if (have.length < 16) { box.remove(); return; }
+  // fewer than half the weeks: only the stretch we know is drawn, and it says how many months that is (Oliver, 28 Dec 2026)
+  var part = have.length < 26, title = "A year of prices";
+  if (part) {
+    weeks = weeks.slice(weeks.indexOf(have[0]), weeks.indexOf(have[have.length - 1]) + 1);
+    var seen = {}; have.forEach(function (w) { seen[add(w.from, 3).slice(0, 7)] = 1; });
+    title = "Prices for " + Object.keys(seen).length + " months";
+  }
   var sorted = have.map(function (w) { return w.gbp; }).sort(function (a, b) { return a - b; }), h = sorted.length >> 1;
   var usual = sorted.length % 2 ? sorted[h] : (sorted[h - 1] + sorted[h]) / 2, max = sorted[sorted.length - 1];
   function band(v) { return v < usual * 0.95 ? "low" : v > usual * 1.12 ? "high" : "usual"; }
@@ -28,7 +35,7 @@
   var low = ahead.reduce(function (a, b) { return b.gbp < a.gbp ? b : a; }), high = ahead.reduce(function (a, b) { return b.gbp > a.gbp ? b : a; });
   // the Prices tile at the top of the page says the same
   var tile = document.querySelector(".sh-tiles .is-price");
-  if (tile && tile.querySelector(".pt-week")) {
+  if (!part && tile && tile.querySelector(".pt-week")) {
     tile.querySelector(".pt-big").textContent = "~" + money(usual);
     if (high.gbp / low.gbp >= 1.15) tile.querySelector(".pt-week").textContent = span(low);
     else tile.querySelector(".pt-s").textContent = "";
@@ -72,8 +79,8 @@
   document.head.appendChild(css);
   var spread = high.gbp / low.gbp >= 1.15;
   box.innerHTML =
-    '<div class="y-top"><div><h3>A year of prices</h3><div class="y-read" aria-live="off"></div></div><div class="y-us"><b>' + money(usual) + "</b><span>usual night</span></div></div>" +
-    '<div class="y-bars" role="img" aria-label="' + "A year of prices" + '">' +
+    '<div class="y-top"><div><h3>' + title + '</h3><div class="y-read" aria-live="off"></div></div><div class="y-us"><b>' + money(usual) + "</b><span>usual night</span></div></div>" +
+    '<div class="y-bars" role="img" aria-label="' + title + '">' +
     weeks.map(function (w) { return "<i>" + (w.gbp ? '<u class="' + band(w.gbp) + '" style="height:' + ((w.gbp / max) * 100).toFixed(1) + '%"></u>' : "") + "</i>"; }).join("") +
     '<div class="y-line" style="bottom:' + ((usual / max) * 100).toFixed(1) + '%"></div></div>' +
     (hasVip ? '<div class="y-row y-vip" aria-hidden="true">' + months.map(function (m) { return '<span style="flex-grow:' + m.n + '"' + (vip[m.k] ? ' class="v"' : "") + ">" + (vip[m.k] && m.n > 2 ? "VIP" : "") + "</span>"; }).join("") + "</div>" : "") +
@@ -82,7 +89,7 @@
     (spread ? '<div class="y-ends">' + [["l", "Cheapest week", low], ["h", "Most expensive week", high]].map(function (x) {
       return '<button type="button" class="' + x[0] + '" data-from="' + x[2].from + '"><small>' + x[1] + "</small><b>" + money(x[2].gbp) + "</b><span>" + span(x[2]) + "</span></button>";
     }).join("") + "</div>" : "") +
-    '<p class="y-note">Typical prices a night for two, checked every week.' + (have.length < weeks.length ? " A gap means no price was found." : "") + "</p>";
+    '<p class="y-note">Typical prices a night for two, checked every week.' + (part ? " We look for the other months every day." : have.length < weeks.length ? " A gap means no price was found." : "") + "</p>";
 
   // point at a week (or slide a finger along the bars) to read its price
   var bars = box.querySelector(".y-bars"), read = box.querySelector(".y-read"), cells = bars.querySelectorAll("i"), at = -1;

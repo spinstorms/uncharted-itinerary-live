@@ -1639,25 +1639,39 @@
       "nuitee_hotel_id": "lp65820689"
     },
     "anantara-quy-nhon-villas": {
-      "nuitee_hotel_id": "lp10274e"
+      "nuitee_hotel_id": "lp10274e",
+      "lat": 13.680549,
+      "lng": 109.232713
     },
     "sujan-sher-bagh": {
-      "nuitee_hotel_id": "lp65592e49"
+      "nuitee_hotel_id": "lp65592e49",
+      "lat": 26.020294,
+      "lng": 76.344239
     },
     "hyatt-regency-delhi": {
-      "nuitee_hotel_id": "lp22155"
+      "nuitee_hotel_id": "lp22155",
+      "lat": 28.5692867,
+      "lng": 77.1852278
     },
     "fairmont-riyadh": {
-      "nuitee_hotel_id": "lp103213"
+      "nuitee_hotel_id": "lp103213",
+      "lat": 24.8085111,
+      "lng": 46.7176818
     },
     "jumeirah-mallorca": {
-      "nuitee_hotel_id": "lp61813"
+      "nuitee_hotel_id": "lp61813",
+      "lat": 39.8025986,
+      "lng": 2.6957657
     },
     "sujan-the-serai": {
-      "nuitee_hotel_id": "lp657bce20"
+      "nuitee_hotel_id": "lpa52e3",
+      "lat": 26.930906,
+      "lng": 71.275864
     },
     "el-questro-the-homestead": {
-      "nuitee_hotel_id": "lp658746fa"
+      "nuitee_hotel_id": "lp658746fa",
+      "lat": -15.9758482,
+      "lng": 127.9322541
     },
     "cirqa-by-andean": {
       "nuitee_hotel_id": "lp218e91"
@@ -1693,13 +1707,28 @@
       "nuitee_hotel_id": "lp18dd2d"
     },
     "ballyvolane-house": {
-      "nuitee_hotel_id": "lpf686f"
+      "nuitee_hotel_id": "lpf686f",
+      "lat": 52.0559847,
+      "lng": -8.1869918
     },
     "como-laucala-island-fiji": {
       "nuitee_hotel_id": "lp65892388"
     },
     "backstage-hotel-vernissage": {
       "nuitee_hotel_id": "lp5e636"
+    },
+    "mandarin-oriental-paris": {
+      "lat": 48.867133,
+      "lng": 2.327059,
+      "nuitee_hotel_id": "lp5d025"
+    },
+    "w-santiago": {
+      "lat": -33.414139,
+      "lng": -70.598177,
+      "nuitee_hotel_id": "lp4cad6"
+    },
+    "hotel-du-palais": {
+      "nuitee_hotel_id": "lp1c148"
     }
   },
   "property_facts": {

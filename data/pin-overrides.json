@@ -585,6 +585,96 @@
     42.904616,
     140.677359
    ]
+  },
+  "hyatt-regency-delhi": {
+   "lat": 28.5692867,
+   "lng": 77.1852278,
+   "source": "openstreetmap (Hyatt Regency), booking feed agrees",
+   "was": [
+    28.68782,
+    77.15251
+   ]
+  },
+  "fairmont-riyadh": {
+   "lat": 24.8085111,
+   "lng": 46.7176818,
+   "source": "openstreetmap (Fairmont Riyadh), booking feed agrees",
+   "was": [
+    24.638916,
+    46.7160104
+   ]
+  },
+  "jumeirah-mallorca": {
+   "lat": 39.8025986,
+   "lng": 2.6957657,
+   "source": "openstreetmap (Jumeirah Port de Soller), booking feed agrees",
+   "was": [
+    39.6426486,
+    2.9507728
+   ]
+  },
+  "el-questro-the-homestead": {
+   "lat": -15.9758482,
+   "lng": 127.9322541,
+   "source": "openstreetmap (El Questro Homestead), booking feed agrees",
+   "was": [
+    -15.7817,
+    128.71728
+   ]
+  },
+  "anantara-quy-nhon-villas": {
+   "lat": 13.680549,
+   "lng": 109.232713,
+   "source": "booking feed (Anantara Quy Nhon Villas, Bai Dai, Ghenh Rang)",
+   "was": [
+    13.7549672,
+    109.1767596
+   ]
+  },
+  "sujan-the-serai": {
+   "lat": 26.930906,
+   "lng": 71.275864,
+   "source": "booking feed, two entries agree (Bherwa, Chandan)",
+   "was": [
+    26.91276,
+    70.91438
+   ]
+  },
+  "sujan-sher-bagh": {
+   "lat": 26.020294,
+   "lng": 76.344239,
+   "source": "booking feed (Sherpur, Khiljipur, Sawai Madhopur)",
+   "was": [
+    26.0637,
+    76.43899
+   ]
+  },
+  "ballyvolane-house": {
+   "lat": 52.0559847,
+   "lng": -8.1869918,
+   "source": "the hotel's own site and openstreetmap agree",
+   "was": [
+    51.9164919,
+    -8.4647204
+   ]
+  },
+  "mandarin-oriental-paris": {
+   "lat": 48.867133,
+   "lng": 2.327059,
+   "source": "booking feed (251 rue Saint-Honore)",
+   "was": [
+    48.851195,
+    2.327153
+   ]
+  },
+  "w-santiago": {
+   "lat": -33.414139,
+   "lng": -70.598177,
+   "source": "booking feed (Isidora Goyenechea 3000)",
+   "was": [
+    -33.4376995,
+    -70.6510671
+   ]
   }
  }
 }

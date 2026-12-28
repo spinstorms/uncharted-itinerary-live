@@ -17,10 +17,22 @@ load = lambda n: json.loads((DATA / n).read_text(encoding="utf-8"))
 
 
 def ask_all(out: Path, slugs: list[str], threads: int) -> None:
+    """every missing week of these hotels, and eight known ones each"""
+    ids, year, props = load("whatahotel-ids.json"), load("price-year.json"), {p["id"] for p in load("app-tables.json")["properties"]}
+    start, jobs = date.fromisoformat(year["from"]), []
+    for s in slugs:
+        if s not in ids or s not in props:
+            continue
+        w = year["h"].get(s) or "--" * 52
+        weeks = [i for i in range(1, 52) if w[i * 2 : i * 2 + 2] == "--"]
+        have = [i for i in range(1, 52) if i not in weeks]
+        jobs += [(s, start + timedelta(7 * i + 2)) for i in sorted(weeks + have[:: max(1, len(have) // 8)][:8])]
+    ask_jobs(out, jobs, threads)
+
+
+def ask_jobs(out: Path, jobs: list[tuple[str, date]], threads: int, stop_at: float = float("inf")) -> None:
     ids, names = load("whatahotel-ids.json"), load("whatahotel-names.json")
-    year = load("price-year.json")
     props = {p["id"]: p for p in load("app-tables.json")["properties"]}
-    start = date.fromisoformat(year["from"])
     done = {(r["id"], r["d"]) for r in map(json.loads, out.read_text().splitlines())} if out.exists() else set()
     lock, last, stop, n = threading.Lock(), deque(maxlen=60), threading.Event(), {"ok": 0, "none": 0, "fail": 0}
     known: dict[str, str] = {}
@@ -46,7 +58,7 @@ def ask_all(out: Path, slugs: list[str], threads: int) -> None:
 
     def one(job: tuple[str, date]) -> None:
         slug, d = job
-        if stop.is_set() or (slug, str(d)) in done:
+        if stop.is_set() or time.time() > stop_at or (slug, str(d)) in done:
             return
         p = props[slug]
         rates = None
@@ -64,14 +76,6 @@ def ask_all(out: Path, slugs: list[str], threads: int) -> None:
             if sum(n.values()) % 200 == 0:
                 print(time.strftime("%H:%M:%S"), n, flush=True)
 
-    jobs: list[tuple[str, date]] = []
-    for s in slugs:
-        if s not in ids or s not in props:
-            continue
-        w = year["h"].get(s) or "--" * 52
-        weeks = [i for i in range(1, 52) if w[i * 2 : i * 2 + 2] == "--"]
-        have = [i for i in range(1, 52) if i not in weeks]
-        jobs += [(s, start + timedelta(7 * i + 2)) for i in sorted(weeks + have[:: max(1, len(have) // 8)][:8])]
     print(len(jobs), "questions for", len({j[0] for j in jobs}), "hotels", flush=True)
     with ThreadPoolExecutor(threads) as ex:
         list(ex.map(one, jobs))

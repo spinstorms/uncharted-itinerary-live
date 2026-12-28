@@ -25,14 +25,11 @@ WRONG_FROM = {"wedgewood": "2027-11-01", "the-bodrum-edition": "2027-10-25", "ha
 # priced under another hotel's ID, so the index and live prices belong to that other hotel (27 Dec 2026, see
 # data/reports/price-check-2026-12-27.md). WhataHotel! has its own IDs and still counts. Once a hotel has the right ID and
 # fresh prices, take it off this list.
-WRONG_HOTEL = {
-    "hotel-du-palais",  # Biarritz: has the ID of the Grand Hôtel du Palais Royal, Paris
-    "mandarin-oriental-paris",  # has the ID of Mandarin Oriental Lutetia
-    "w-santiago",  # has the ID of The Singular Santiago
-}
+WRONG_HOTEL: set[str] = set()  # Biarritz, Mandarin Oriental Paris and W Santiago got their own IDs on 28 Dec 2026
 # single index weeks that cannot be a price: £20 beside three weeks of £1
 WRONG_WEEKS = {"gem-forest-hotel-nairobi-mgallery": {"2027-11-01"}}
-MIN_WEEKS = 26  # fewer weeks than this is not a year: the app shows no chart
+HALF = 26  # with fewer weeks than this a source is too thin to set the year's level
+MIN_WEEKS = 16  # about four months: the least a chart is drawn from, and it says how many months it has (Oliver, 28 Dec 2026)
 D36 = "0123456789abcdefghijklmnopqrstuvwxyz"
 LO, HI = 20.0, 50000.0  # two base-36 characters, evenly spaced on a log scale: within 0.4% of the real price
 
@@ -95,7 +92,7 @@ def merge(base: dict | None, checks: dict[str, list], start: date) -> list[float
     gaps = [c[0] / i for k, c in checks.items() if (i := index(date.fromisoformat(k)))]
     out: list[float | None]
     gap = min(2.0, max(0.5, st.median(gaps))) if len(gaps) >= 3 else None
-    if sum(1 for n in range(WEEKS) if index(start + timedelta(days=7 * n))) < MIN_WEEKS:
+    if sum(1 for n in range(WEEKS) if index(start + timedelta(days=7 * n))) < HALF:
         # the index had too little for a chart (The Sira: 7 weeks). The live prices make the year on their own, and the
         # index only fills weeks they miss, brought to the live level first (Oliver, 26 Dec 2026: a chart for every hotel)
         out = []
@@ -126,7 +123,7 @@ def fill_partner(w: list[float | None], partner: dict[str, float], start: date) 
     p = [partner.get((start + timedelta(days=7 * n)).isoformat()) for n in range(WEEKS)]
     both = [a / b for a, b in zip(p, w) if a and b]
     gap = min(2.0, max(0.5, st.median(both))) if len(both) >= 3 else None
-    if sum(1 for v in w if v) >= MIN_WEEKS:
+    if sum(1 for v in w if v) >= HALF:
         return [v or (a / gap if a and gap else None) for a, v in zip(p, w)]
     return [a or (v * gap if v and gap else None) for a, v in zip(p, w)] if sum(1 for a in p if a) >= 4 else w
 
