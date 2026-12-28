@@ -386,6 +386,8 @@ def _method_top(min_sites: int, min_reviews: int) -> str:
         "outside score) and our own filmed stays (70% where we have stayed) count here too.</li>"
         "<li><b>The order is by guest score.</b> The number beside each hotel is its guest score, highest first. Where two are "
         "level, the step above decides. It is not the hotel's StayOdds %, which you'll find on its own page.</li></ol>"
+        '<p><b>Not the same as <a href="/lists/stayodds-gold/">StayOdds Gold</a>.</b> Gold is a grade any hotel can earn, with no award needed: '
+        '98% or more, with the review sites agreeing. The Top 10 is our own list of the best award-winning hotels.</p>'
         '<p><a href="/methodology/">How StayOdds scores hotels &rarr;</a></p></section>'
     )
 
