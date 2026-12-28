@@ -15,6 +15,8 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 ## Now
 
+- 2026-12-28 22:40 · Claude Code (Mac) "press emails": redesigning the press kit and the user guide to look like the app (Oliver). Files: scripts/build_press.py, stayodds-src/guide/index.html, assets/press, assets/app-page/store-next/play-*. PLEASE LEAVE THESE
+
 - 2026-12-28 22:25 · Claude Code (Mac) "press emails": DONE press kit and guide say which new things are iPhone only until the next Android update (scripts/build_press.py, stayodds-src/guide/index.html). Files free
 
 - 2026-12-28 20:30 · Claude Code (Mac) "stayodds app": DONE Deals page with the app's own pictures (assets/links.js, links/index.html, assets/deals/at/), home page cards level, phone header, "over 4,000" on the deals page. Files free

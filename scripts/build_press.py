@@ -27,6 +27,7 @@ CSS = """
 <style>
 .pk-hero{border-radius:22px;overflow:hidden;box-shadow:0 10px 32px rgba(15,23,42,.16);margin:6px 0 22px}
 .pk-hero img{display:block;width:100%;height:auto}
+.pk-both{display:flex;flex-direction:column}.pk-both section{min-width:0}.pk-and-first .pk-and{order:-1}
 .pk-facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:0 0 26px}
 .pk-fact{background:#FFF4EC;border:1px solid #F7C9AE;border-radius:16px;padding:14px 16px}
 .pk-fact b{display:block;font-size:26px;color:#C2410C;letter-spacing:-.5px}
@@ -256,6 +257,22 @@ SHOTS_NEXT = [  # 28 Dec 2026, newest design, real flight in the air; made by st
     ("09-trip.webp", "A trip through Asia and the Maldives, flights included"),
     ("10-passport.webp", "The passport: every flight and stay"),
 ]
+SHOTS_PLAY = [  # the Google Play set, 28 Dec 2026; made by stayscore-app press-kit-android/make_press_heroes.py
+    ("play-01-home.webp", "Android: Home, with a flight in the air, hotels and trips"),
+    ("play-02-live.webp", "Android: QF1 from Singapore to London, live over India"),
+    ("play-03-hotel.webp", "Android: W Koh Samui with its 88% StayOdds score"),
+    ("play-04-cmp.webp", "Android: two Koh Samui hotels on one map"),
+    ("play-05-cheap.webp", "Android: where hotels cost least in January"),
+    ("play-06-top.webp", "Android: the MICHELIN three-Key hotels"),
+    ("play-07-ex.webp", "Android: searching the Maldives"),
+    ("play-08-trip.webp", "Android: a trip through Asia and the Maldives, flights included"),
+]
+# The top picture is one iPhone and one Android phone. Someone on a phone sees their own kind, and /press/?p=and (the link in
+# the Android press emails) shows Android first on any device.
+PHONE_JS = """<script>(function(){var q=new URLSearchParams(location.search).get('p'),u=navigator.userAgent,p=q==='and'||q==='ios'?q:location.hash==='#android'||/Android/i.test(u)?'and':/iPhone|iPad/i.test(u)?'ios':'';
+if(!p)return;document.documentElement.classList.add('pk-'+p+'-first');var h=document.getElementById('pk-hero');
+h.src=p==='and'?'/assets/press/stayodds-press-hero-android.webp?v=1':'/assets/press/stayodds-press-hero.webp?v=3';
+h.alt=p==='and'?'StayOdds on an open Pixel Fold and a Pixel phone: a Qantas flight live over India, and W Koh Samui with its 88% score':'StayOdds on two iPhones: a Thai Airways flight live over Germany, and W Maldives with its 94% score'})()</script>"""
 SHOTS_NEXT_BIG = [
     ("fold-live.webp", 1200, 1230, "Open Pixel Fold: a flight in the air beside its map"),
     ("fold-hotel.webp", 1200, 1230, "Open Pixel Fold: W Maldives in photo tiles"),
@@ -304,19 +321,27 @@ def write_press(dist: Path, hotels: list[dict[str, Any]], template: str) -> list
         '<main><div class="al-wrap pk-wrap"><div class="al-eyebrow">Press kit</div>'
         "<h1>StayOdds: Hotel + Flight Tracker</h1>"
         f'<p class="al-sub">Picking a luxury hotel shouldn\'t be a gamble. StayOdds gives every hotel one honest score, tracks your flights with live gates and delays, and keeps the whole trip in one place. Free on iPhone, iPad, Mac and Apple Watch, and on Android phones, tablets and foldables from Google Play (out since 17 December 2026). StayOdds 1.6.9 for Android is out now, with the Wear OS watch app. Everything also works at stayodds.com.</p>'
-        f'<div class="pk-hero"><img src="/assets/press/stayodds-press-hero.webp?v=3" width="1920" height="823" alt="StayOdds on two iPhones: a Thai Airways flight live over Germany, and W Maldives with its 94% score"></div>'
+        '<div class="pk-hero"><img id="pk-hero" src="/assets/press/stayodds-press-hero-both.webp?v=1" width="1920" height="823" alt="StayOdds on an iPhone and an Android phone: a flight live on the map, and a hotel with its score"></div>'
+        + PHONE_JS +
         '<div class="pk-dl" style="margin:0 0 22px">'
         f'<a class="solid" href="{APP_STORE}" target="_blank" rel="noopener">Download on the App Store</a>'
         f'<a class="solid" href="{GOOGLE_PLAY}" target="_blank" rel="noopener">Get it on Google Play</a>'
         f'<a href="mailto:{EMAIL}?subject=StayOdds%20press">Email us</a>'
         f'<a href="{YOUTUBE}" target="_blank" rel="noopener">Our YouTube channel</a></div>'
         f'<div class="pk-facts">{"".join(f"<div class=pk-fact><b>{esc(a)}</b><span>{esc(b)}</span></div>" for a, b in facts)}</div>'
+        '<div class="pk-both"><section class="pk-ios">'
+        "<h2>On iPhone</h2>"
+        f'<div class="pk-store">{"".join(f"<img src=/assets/app-page/store-next/{f}?v=1 width=720 height=1564 loading=lazy alt=\"{esc(c)}\">" for f, c in SHOTS_NEXT)}</div>'
+        '</section><section class="pk-and">'
+        "<h2 id=\"android\">On Android</h2>"
+        '<p>Out now on Google Play for Android phones, tablets and foldables. Shown on a Pixel 10 Pro Fold, folded.</p>'
+        f'<div class="pk-store">{"".join(f"<img src=/assets/app-page/store-next/{f}?v=1 width=720 height=1280 loading=lazy alt=\"{esc(c)}\">" for f, c in SHOTS_PLAY)}</div>'
+        '<p>On a plane with free messaging Wi-Fi, delays, gate changes, new landing times and the baggage belt reach the flight card on your phone. The next Android update adds where the plane is, and keeps the widgets and the watch up to date in the air too.</p>'
+        '</section></div>'
         "<h2>New this month</h2>"
         '<div class="pk-try" style="margin-bottom:12px">StayOdds got simpler and learned about weather and prices. You can now see when a place is warm, dry and not at its most expensive, then compare two or three hotels for that month. '
         'The app needs iOS 16.4 or newer; the Apple Intelligence features need an iPhone 15 Pro or newer.</div>'
         f'<div class="pk-feat">{"".join(f"<div><strong>{esc(t)}</strong><p>{esc(d)}</p></div>" for t, d in NEW_DEC)}</div>'
-        "<h2>The app in ten pictures</h2>"
-        f'<div class="pk-store">{"".join(f"<img src=/assets/app-page/store-next/{f}?v=1 width=720 height=1564 loading=lazy alt=\"{esc(c)}\">" for f, c in SHOTS_NEXT)}</div>'
         "<h2>On iPhone Duo and iPad</h2>"
         f'<div class="pk-shots">{"".join(f"<figure><img src=/assets/app-page/store-next/{f}?v=1 loading=lazy alt=\"{esc(c)}\"><figcaption>{esc(c)}</figcaption></figure>" for f, c in SHOTS_WIDE)}</div>'
         "<h2>Earlier this month, in 1.4.6</h2>"
@@ -325,9 +350,7 @@ def write_press(dist: Path, hotels: list[dict[str, Any]], template: str) -> list
         f'<div class="pk-feat">{"".join(f"<div><strong>{esc(t)}</strong><p>{esc(d)}</p></div>" for t, d in NEW_UPDATE)}</div>'
         "<h2>Widgets, a hotel vote and the entrance</h2>"
         f'<div class="pk-shots">{"".join(f"<figure><a href=/assets/app-page/framed-146/full/{f[:-5]}.jpg target=_blank rel=noopener><img src=/assets/app-page/framed-146/{f}?v=1 width={w} height={h} loading=lazy alt=\"{esc(c)}\"><figcaption>{esc(c)}<small>Full size</small></figcaption></a></figure>" for f, w, h, c in SHOTS_146)}</div>'
-        "<h2 id=\"android\">On Android</h2>"
-        '<p>Out now on Google Play for Android phones, tablets and foldables. Shown on a Pixel 10 Pro Fold, open and folded, in Google\'s own device frames.</p>'
-        '<p>On a plane with free messaging Wi-Fi, delays, gate changes, new landing times and the baggage belt reach the flight card on your phone. The next Android update adds where the plane is, and keeps the widgets and the watch up to date in the air too.</p>'
+        "<h2>On open Android foldables</h2>"
         f'<div class="pk-shots">{"".join(f"<figure><a href=/assets/app-page/store-next/full/{f[:-5]}.jpg target=_blank rel=noopener><img src=/assets/app-page/store-next/{f}?v=1 width={w} height={h} loading=lazy alt=\"{esc(c)}\"><figcaption>{esc(c)}<small>Full size</small></figcaption></a></figure>" for f, w, h, c in SHOTS_NEXT_BIG)}</div>'
         "<h2>On Wear OS</h2>"
         '<p>The Wear OS watch app is out now on Google Play with StayOdds 1.6.9: trips, flights, hotels near you, a taxi card, a bedside clock, Tiles and watch-face complications. Shown on a Google Pixel Watch 5.</p>'
@@ -346,6 +369,7 @@ def write_press(dist: Path, hotels: list[dict[str, Any]], template: str) -> list
         "<h2>Downloads</h2>"
         '<div class="pk-dl">'
         '<a href="/assets/press/stayodds-banner-2400.jpg" target="_blank" rel="noopener">Banner (2400×1029 JPG)</a>'
+        '<a href="/assets/press/stayodds-banner-android-2400.jpg" target="_blank" rel="noopener">Android banner (2400×1029 JPG)</a>'
         '<a href="https://github.com/spinstorms/stayscore-app/tree/8c466bc111e533c6cbffce09516c181b82b7c892/app-store-screenshots/next/iphone-6.9" target="_blank" rel="noopener">iPhone screenshots (full size)</a>'
         '<a href="https://github.com/spinstorms/stayscore-app/tree/8c466bc111e533c6cbffce09516c181b82b7c892/app-store-screenshots/next/ipad-13" target="_blank" rel="noopener">iPad screenshots (full size)</a>'
         '<a href="https://github.com/spinstorms/stayscore-app/tree/8c466bc111e533c6cbffce09516c181b82b7c892/app-store-screenshots/next/iphone-duo-landscape" target="_blank" rel="noopener">iPhone Duo screenshots (full size)</a>'
