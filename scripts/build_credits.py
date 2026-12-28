@@ -16,6 +16,31 @@ def esc(s) -> str:
     return html.escape(str(s or ""), quote=True)
 
 
+LICENCES = {"CC BY-SA": "by-sa", "CC BY": "by", "CC0": "zero"}
+
+
+def _licence(lic: str) -> str:
+    m = re.match(r"(CC BY-SA|CC BY) (\d\.\d)$", lic or "")
+    return f'<a href="https://creativecommons.org/licenses/{LICENCES[m[1]]}/{m[2]}/" target="_blank" rel="noopener">{esc(lic)}</a>' if m else esc(lic)
+
+
+def _app_photos() -> str:
+    """The other photos in the app. The list is made by scripts/photo-credits.py in the app's repo."""
+    try:
+        data = json.loads((ROOT / "data" / "app-photo-credits.json").read_text(encoding="utf-8"))
+    except Exception:
+        return ""
+    out = []
+    for key, head in (("countries", "Countries"), ("places", "Cities"), ("roads", "Famous roads"), ("planes", "Planes"), ("hotels", "Hotels")):
+        rows = "".join(
+            f'<li><span translate="no"><a href="{esc(page)}" target="_blank" rel="noopener">{esc(what)}</a>: {esc(by or "Wikimedia Commons")}</span>, {_licence(lic)}</li>'
+            for what, by, lic, page in data.get(key, [])
+        )
+        if rows:
+            out.append(f'<h2 id="{key}" style="margin-top:34px">{head}</h2><ul class="al-sub" style="padding-left:20px;line-height:1.7">{rows}</ul>')
+    return "".join(out)
+
+
 def write_credits(dist: Path, template: str) -> list[str]:
     try:
         meta = json.loads((ROOT / "data" / "regional-photos.json").read_text(encoding="utf-8"))
@@ -33,12 +58,13 @@ def write_credits(dist: Path, template: str) -> list[str]:
             f'<div class="al-meta"><a href="{esc(c.get("page"))}" target="_blank" rel="noopener">{esc(title)}</a></div></div>'
             f'<div class="al-score" style="text-align:right">{esc(c.get("author"))}<br>{esc(c.get("licence"))}</div></li>'
         )
+    more = _app_photos()
     body = (
         '<main><div class="al-wrap"><div class="al-eyebrow">Credits</div><h1>Photo and data credits</h1>'
         '<p class="al-sub">Hotel photos come from each hotel or our own stays. The destination photos the StayOdds apps show '
         "when a hotel has no photo of its own are by these Wikimedia Commons photographers, used under the licence shown "
         "(cropped and resized). Thank you.</p>"
-        f'<ol class="al-list">{"".join(rows)}</ol>'
+        f'<ol class="al-list">{"".join(rows)}</ol>{more}'
         '<h2 id="data" style="margin-top:34px">Data</h2><ul class="al-sub" style="padding-left:20px;line-height:1.7">'
         '<li>Usual weather: <a href="https://www.chelsa-climate.org/datasets/chelsa_climatologies" target="_blank" rel="noopener">CHELSA V2.1</a> (CC0), '
         'set to nearby weather stations from the <a href="https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/" target="_blank" rel="noopener">WMO Climatological Normals 1991-2020</a> and GHCN, both from NOAA.</li>'

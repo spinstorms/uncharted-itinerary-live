@@ -177,3 +177,5 @@ Compare in the share card layout shipped OTA (Mac Claude, 24 Dec)
 - 2026-12-28 01:05 · Claude Code (Mac) "app main": DONE, released: assets/awards/ (new: award logos for the app), assets/deals/ (five more product pictures)
 
 - 2026-12-28 01:19 · Claude Code (Mac) "app main": DONE, released: scripts/build_holidays.py and the quick dates in build_stayodds_site.py (a holiday that has gone drops off; Lunar New Year added)
+
+- 2026-12-28 01:23 · Claude Code (Mac) "app main": DONE, released: scripts/build_credits.py, data/app-photo-credits.json (every photographer named on /credits/, so the app no longer writes names on pictures)
