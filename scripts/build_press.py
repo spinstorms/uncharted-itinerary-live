@@ -398,8 +398,8 @@ def write_press(dist: Path, hotels: list[dict[str, Any]], template: str) -> list
         "<h2>On Wear OS</h2>"
         + _shots("wear-149", SHOTS_WEAR) +
         '</section></div>'
-        "<h2>iPhone Duo, iPad and widgets</h2>"
-        + _shots("store-next", SHOTS_WIDE, full=False)[:-6] + _shots("framed-146", [(f, c) for f, _, _, c in SHOTS_146])[len('<div class="pk-store">'):] +
+        "<h2>iPhone Duo and iPad</h2>"
+        + _shots("store-next", SHOTS_WIDE, full=False) +
         "<h2>For your story</h2>"
         + _row("Try it in two minutes",
         'Open the app and take the six-step tour. For a trip to look at, open <b>Settings › Help, tour and contact › Demo and try-outs</b> and show the <b>demo trip</b> (Grand Asia &amp; Maldives), which comes with its flights. '
