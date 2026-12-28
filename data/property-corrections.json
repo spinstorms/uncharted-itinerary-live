@@ -1775,6 +1775,21 @@
       "nuitee_hotel_id": null,
       "hero_image_url": "https://www.foyerslodge.co.uk/_webedit/cached-images/37-0-0-652-10000-8975-1024.jpg",
       "image_license_source": "hotel_official_site"
+    },
+    "casa-brera-a-luxury-collection-hotel-milan": {
+      "nuitee_hotel_id": null,
+      "hero_image_url": "",
+      "image_license_source": ""
+    },
+    "riad-kniza-marrakech": {
+      "nuitee_hotel_id": null,
+      "hero_image_url": "https://www.riadkniza.com/images/gallery/high/Riad-1_retina.jpg",
+      "image_license_source": "hotel_official_site"
+    },
+    "riad-fes": {
+      "nuitee_hotel_id": null,
+      "hero_image_url": "https://riadfes.com/_novaimg/5500016-1566270_0_2097_3200_2400_1200_900.jpg",
+      "image_license_source": "hotel_official_site"
     }
   },
   "property_facts": {
@@ -2081,6 +2096,23 @@
       "standout": "",
       "watch_out": "",
       "red_flag_tags": []
+    },
+    "casa-brera-a-luxury-collection-hotel-milan": {
+      "standout": "",
+      "watch_out": "",
+      "red_flag_tags": []
+    },
+    "riad-kniza-marrakech": {
+      "standout": "",
+      "watch_out": "",
+      "red_flag_tags": []
+    },
+    "riad-fes": {
+      "standout": "",
+      "watch_out": "",
+      "red_flag_tags": [],
+      "pool_heating": "",
+      "transfer_logistics": ""
     }
   },
   "first_hand_reviews": {
@@ -4314,6 +4346,51 @@
       "table": "youtube_reviews",
       "property_id": "airelles-val-d-isere",
       "source_url": "https://www.youtube.com/watch?v=yTwt0aXXfUw"
+    },
+    {
+      "table": "licensed_guest_scores",
+      "property_id": "casa-brera-a-luxury-collection-hotel-milan",
+      "partner_source": "nuitee_connect"
+    },
+    {
+      "table": "youtube_reviews",
+      "property_id": "casa-brera-a-luxury-collection-hotel-milan",
+      "source_url": "https://www.youtube.com/watch?v=wxwS0sLzwv0"
+    },
+    {
+      "table": "youtube_reviews",
+      "property_id": "casa-brera-a-luxury-collection-hotel-milan",
+      "source_url": "https://www.youtube.com/watch?v=Bo9K2KFyyEM"
+    },
+    {
+      "table": "licensed_guest_scores",
+      "property_id": "riad-kniza-marrakech",
+      "partner_source": "nuitee_connect"
+    },
+    {
+      "table": "youtube_reviews",
+      "property_id": "riad-kniza-marrakech",
+      "source_url": "https://www.youtube.com/watch?v=7q-ttAjusuQ"
+    },
+    {
+      "table": "youtube_reviews",
+      "property_id": "riad-kniza-marrakech",
+      "source_url": "https://www.youtube.com/watch?v=mR-3BtYqdao"
+    },
+    {
+      "table": "youtube_reviews",
+      "property_id": "riad-kniza-marrakech",
+      "source_url": "https://www.youtube.com/watch?v=eAqXNsC_pMA"
+    },
+    {
+      "table": "licensed_guest_scores",
+      "property_id": "riad-fes",
+      "partner_source": "nuitee_connect"
+    },
+    {
+      "table": "youtube_reviews",
+      "property_id": "riad-fes",
+      "source_url": "https://www.youtube.com/watch?v=ZHFOX9dZ40k"
     }
   ],
   "renamed_sources": {

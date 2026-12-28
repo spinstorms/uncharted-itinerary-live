@@ -40,7 +40,7 @@ def same_hotel(ours: str, theirs: str, city: str = "", country: str = "") -> boo
 
 
 # words that only say what kind of place it is; two different ones ("Foyers Lodge", "Foyers House") are two hotels
-KIND = {"lodge", "house", "inn", "palace", "castle", "manor", "villa", "villas", "camp", "ranch", "chalet", "cottage", "cottages"}
+KIND = {"lodge", "house", "inn", "palace", "castle", "manor", "villa", "villas", "camp", "ranch", "chalet", "cottage", "cottages", "riad"}
 # words a listing adds or drops without it being another hotel
 FILLER = {
     "autograph", "tribute", "portfolio", "curio", "tapestry", "unbound", "leading", "small", "world", "member", "members",
@@ -75,4 +75,8 @@ def different_hotel(ours: str, theirs: str, *places: str) -> str:
         return f"only the place is the same, {' '.join(sorted(a_own))} is missing"
     if not a_own and not shared and a & KIND and b & KIND and not a & b & KIND:
         return f"{' '.join(sorted(a & KIND))} / {' '.join(sorted(b & KIND))}"
+    # a riad called after its town ("Riad Fes"): a listing with a name of its own there ("Riad La Clé De Fès") is another one
+    more = {w for w in _name_words(main_part(theirs)) - skip - place - KIND if w not in joined_a}
+    if not shared and "riad" in a and not a - place - KIND and more:
+        return f"{' '.join(sorted(more))} is not in ours"
     return ""

@@ -24,6 +24,9 @@ WRONG = [
     ("w-bogota", "W Bogota", "Hotel Bogota Resort", "Bogota", "Colombia"),
     ("foyers-lodge", "Foyers Lodge", "Foyers House", "Foyers", "United Kingdom"),
     ("aman-summer-palace-beijing", "Beijing Yihe Hotel (formerly Aman Summer Palace)", "Hanting Hotel Beijing Summer Palace Branch", "Beijing", "China"),
+    ("casa-brera-a-luxury-collection-hotel-milan", "Casa Brera, a Luxury Collection Hotel, Milan", "Casa Baglioni Milan - The Leading Hotels of the World", "Milan", "Italy"),
+    ("riad-kniza-marrakech", "Riad Kniza Marrakech", "La lune de Marrakech Riad", "Marrakech", "Morocco"),
+    ("riad-fes", "Riad Fes", "Riad La Clé De Fès", "Fes", "Morocco"),
 ]
 RIGHT = [
     ("The Yihe Mansions", "Relais & Chateaux Yihe Mansions", "Nanjing", "China"),
@@ -43,9 +46,9 @@ class LinkNames(unittest.TestCase):
             self.assertTrue(different_hotel(ours, theirs, city, country), f"{ours} / {theirs}")
 
     def test_city_unknown(self):
-        """Most pairs are caught even when the feed gives no city; these three need to know what is a place name."""
+        """Most pairs are caught even when the feed gives no city; these four need to know what is a place name."""
         for _, ours, theirs, _, _ in WRONG:
-            if ours not in ("W Bogota", "Airelles Val d'Isère", "Foyers Lodge"):
+            if ours not in ("W Bogota", "Airelles Val d'Isère", "Foyers Lodge", "Riad Fes"):
                 self.assertTrue(different_hotel(ours, theirs), f"{ours} / {theirs}")
 
     def test_right_links_pass(self):

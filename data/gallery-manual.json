@@ -453,7 +453,39 @@
     "brandon-lodge": "https://static.wixstatic.com/media/826f92_472bf43ad07142debe90fbba71818c94~mv2.jpg/v1/fit/w_1920,h_1920,q_85/826f92_472bf43ad07142debe90fbba71818c94~mv2.jpg",
     "snowman-world-glass-igloos": "https://cf.bstatic.com/xdata/images/hotel/max1920x1080/250953412.jpg?k=d9e3988510fa3b53e48a488136a69ccfa34174570ed1eb05c58da9727f8b051e",
     "thompson-miami-beach": "https://cache.marriott.com/is/image/marriotts7prod/ak-miasp-pool--33579:Wide-Hor?wid=1920&fit=constrain",
-    "glass-resort": "https://cf.bstatic.com/xdata/images/hotel/max1920x1080/250953412.jpg?k=d9e3988510fa3b53e48a488136a69ccfa34174570ed1eb05c58da9727f8b051e"
+    "glass-resort": "https://cf.bstatic.com/xdata/images/hotel/max1920x1080/250953412.jpg?k=d9e3988510fa3b53e48a488136a69ccfa34174570ed1eb05c58da9727f8b051e",
+    "riad-kniza-marrakech": [
+      {
+        "u": "https://www.riadkniza.com/images/gallery/high/Riad-1_retina.jpg",
+        "c": "Pool"
+      },
+      {
+        "u": "https://www.riadkniza.com/images/gallery/high/Riad-3_retina.jpg",
+        "c": "Courtyard"
+      },
+      {
+        "u": "https://www.riadkniza.com/images/gallery/high/Riad-8_retina.jpg",
+        "c": "Patio"
+      },
+      {
+        "u": "https://www.riadkniza.com/images/gallery/high/Riad-5_retina.jpg",
+        "c": "Suite"
+      }
+    ],
+    "riad-fes": [
+      {
+        "u": "https://riadfes.com/_novaimg/5500016-1566270_0_2097_3200_2400_1200_900.jpg",
+        "c": "Salon"
+      },
+      {
+        "u": "https://riadfes.com/_novaimg/4631608-1447560_229_0_1851_1388_1200_900.jpg",
+        "c": "Bedroom"
+      },
+      {
+        "u": "https://riadfes.com/_novaimg/4631616-1447558_240_0_4264_3200_1200_900.jpg",
+        "c": "Restaurant"
+      }
+    ]
   },
   "galleries": {
     "aluka-bingin": [

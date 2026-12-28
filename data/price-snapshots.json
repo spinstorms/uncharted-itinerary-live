@@ -11533,14 +11533,6 @@
       "sampleCheckin": "2027-02-11",
       "checkedAt": "2026-12-28"
     },
-    "riad-kniza-marrakech": {
-      "nightlyGbp": 70,
-      "label": "From £70/nt",
-      "currency": "GBP",
-      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
-      "sampleCheckin": "2027-02-11",
-      "checkedAt": "2026-12-28"
-    },
     "thompson-san-antonio-riverwalk": {
       "nightlyGbp": 205,
       "label": "From £205/nt",
@@ -20077,14 +20069,6 @@
       "sampleCheckin": "2027-02-11",
       "checkedAt": "2026-12-28"
     },
-    "riad-fes": {
-      "nightlyGbp": 65,
-      "label": "From £65/nt",
-      "currency": "GBP",
-      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
-      "sampleCheckin": "2027-02-11",
-      "checkedAt": "2026-12-28"
-    },
     "ajwa-sultanahmet": {
       "nightlyGbp": 165,
       "label": "From £165/nt",
@@ -26424,14 +26408,6 @@
     "bab-samhan-a-luxury-collection-hotel-diriyah": {
       "nightlyGbp": 400,
       "label": "From £400/nt",
-      "currency": "GBP",
-      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
-      "sampleCheckin": "2027-02-11",
-      "checkedAt": "2026-12-28"
-    },
-    "casa-brera-a-luxury-collection-hotel-milan": {
-      "nightlyGbp": 840,
-      "label": "From £840/nt",
       "currency": "GBP",
       "source": "LiteAPI indicative price (middle of the sample dates with a room)",
       "sampleCheckin": "2027-02-11",

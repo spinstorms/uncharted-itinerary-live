@@ -23536,45 +23536,6 @@
     }
    ]
   },
-  "casa-brera-a-luxury-collection-hotel-milan": {
-   "src": "liteapi",
-   "liteapiId": "lp656caba0",
-   "liteapiName": "Casa Baglioni Milan - The Leading Hotels of the World",
-   "photos": [
-    {
-     "u": "https://static.cupid.travel/hotels/506555007.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/506560684.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/435949410.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/409370082.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/506560395.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/506557644.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/506561758.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/482891071.jpg",
-     "c": ""
-    }
-   ]
-  },
   "casa-caban-hayama": {
    "src": "official",
    "photos": [
@@ -117835,84 +117796,6 @@
     }
    ]
   },
-  "riad-fes": {
-   "src": "liteapi",
-   "liteapiId": "lp5e6b2",
-   "liteapiName": "Riad La Clé De Fès",
-   "photos": [
-    {
-     "u": "https://static.cupid.travel/hotels/612760492.jpg",
-     "c": "recepcion & lobby"
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/109445018.jpg",
-     "c": "bathroom"
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/338261797.jpg",
-     "c": "recepcion & lobby"
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/76428018.jpg",
-     "c": "lounge"
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/109445400.jpg",
-     "c": "hotel room"
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/612759623.jpg",
-     "c": "bathroom"
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/109238514.jpg",
-     "c": "other"
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/76434193.jpg",
-     "c": "other"
-    }
-   ]
-  },
-  "riad-kniza-marrakech": {
-   "src": "liteapi",
-   "liteapiId": "lp81047",
-   "liteapiName": "La lune de Marrakech Riad",
-   "photos": [
-    {
-     "u": "https://static.cupid.travel/hotels/581537404.jpg",
-     "c": "balance & terrace"
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/581533407.jpg",
-     "c": "hotel room"
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/581537991.jpg",
-     "c": "hotel room"
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/581539016.jpg",
-     "c": "bathroom"
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/581535444.jpg",
-     "c": "hotel room"
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/581538894.jpg",
-     "c": "hotel room"
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/581542902.jpg",
-     "c": "hotel room"
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/581539137.jpg",
-     "c": "dining"
-    }
-   ]
-  },
   "riad-laaroussa": {
    "src": "liteapi",
    "liteapiId": "lp58165",
@@ -172156,6 +172039,44 @@
     {
      "u": "https://static.cupid.travel/hotels/414226710.jpg",
      "c": ""
+    }
+   ]
+  },
+  "riad-kniza-marrakech": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://www.riadkniza.com/images/gallery/high/Riad-1_retina.jpg",
+     "c": "Pool"
+    },
+    {
+     "u": "https://www.riadkniza.com/images/gallery/high/Riad-3_retina.jpg",
+     "c": "Courtyard"
+    },
+    {
+     "u": "https://www.riadkniza.com/images/gallery/high/Riad-8_retina.jpg",
+     "c": "Patio"
+    },
+    {
+     "u": "https://www.riadkniza.com/images/gallery/high/Riad-5_retina.jpg",
+     "c": "Suite"
+    }
+   ]
+  },
+  "riad-fes": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://riadfes.com/_novaimg/5500016-1566270_0_2097_3200_2400_1200_900.jpg",
+     "c": "Salon"
+    },
+    {
+     "u": "https://riadfes.com/_novaimg/4631608-1447560_229_0_1851_1388_1200_900.jpg",
+     "c": "Bedroom"
+    },
+    {
+     "u": "https://riadfes.com/_novaimg/4631616-1447558_240_0_4264_3200_1200_900.jpg",
+     "c": "Restaurant"
     }
    ]
   }
