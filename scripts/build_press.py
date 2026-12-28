@@ -83,6 +83,8 @@ FEATURES = [
 LIVE_146 = True
 
 NEW_DEC = [  # late December 2026 (1.7.x), newest first
+    ("Hotels in pictures", "A hotel page opens with big photos for our stay, prices, weather, reviews and what is nearby. A tap opens the detail behind each one, on every phone, folded or open, and on iPad."),
+    ("Type any flight number", "The list behind the search holds about 360,000 flight numbers from more than 800 airlines and is refreshed every day. If a number isn't there, StayOdds asks where you fly from and to."),
     ("Every review at a glance", "A hotel's page puts its scores side by side: our own filmed stay, guests, critics, and awards from the MICHELIN Guide, Forbes Travel Guide, LA LISTE, The World's 50 Best Hotels and Travel + Leisure."),
     ("StayOdds Gold", "StayOdds Gold is for hotels with an expert award, over 1,000 guest reviews and a score of 97% or more, and the Top 10 is the ten best of them. An orange logo marks hotels we stayed in ourselves and recommend."),
     ("Every colour means one thing", "Orange is StayOdds and anything you tap, green is guests, near-black is critics, yellow is sunshine and blue is water. The app shows its own palette, for day and for night, in Settings."),
@@ -118,17 +120,9 @@ NEW_UPDATE = [
 ]
 
 SHOTS_146 = [  # 1.4.6 captures, 16 Dec 2026, in Apple's official iPhone Duo, iPhone 17 and iPhone 18 frames (assets/app-page/framed-146)
-    ("duo-open-map-prices.webp", 1200, 910, "iPhone Duo open: Bangkok hotels with their scores and prices for 23 to 27 December"),
-    ("duo-open-hotel.webp", 1200, 910, "iPhone Duo open: The Savoy as a two-page spread"),
-    ("duo-why-score.webp", 1200, 910, "iPhone Duo open: Why this score?"),
-    ("duo-closed-lookaround.webp", 600, 802, "iPhone Duo folded: the entrance before you arrive"),
-    ("search-prices.webp", 600, 1106, "Prices for your dates: Rovaniemi for 18 to 20 December, under £1,500 a night"),
     ("widget-maker.webp", 600, 1106, "Make a widget: a countdown to Thailand with the weather"),
     ("2-hotel-vote-card.webp", 600, 1106, "A hotel vote in Messages"),
-    ("hotel-page.webp", 600, 1106, "The Savoy: the entrance right under the scores"),
     ("iphone18pro-lookaround.webp", 600, 1109, "iPhone 18 Pro: Look Around at the hotel's door"),
-    ("iphone18promax-features.webp", 600, 1106, "iPhone 18 Pro Max: everything StayOdds can do"),
-    ("iphone17-home.webp", 600, 1109, "iPhone 17: Home"),
 ]
 
 SHOTS_ANDROID = [  # StayOdds 1.4.9 captures, 18 Dec 2026, Pixel 10 and Pixel 10 Pro Fold emulators, in Google's own device
@@ -249,18 +243,32 @@ NEW_SHOTS = [  # iPhone Duo captures, 11 Dec 2026, in Apple's official iPhone Du
     ("folded-duo-trip-page-thailand.webp", 900, 1257, "iPhone Duo folded: a Thailand trip with its Trip recap button"),
 ]
 
-SHOTS_179 = [  # 27 Dec 2026, made by stayscore-app promo-artwork/make_store_shots_179.py
-    ("iphone-179-01.webp", "Home in Quick view: Hotels, Flights and Trips"),
-    ("iphone-179-02.webp", "A flight to Singapore live on the map"),
-    ("iphone-179-03.webp", "A year of prices at Four Seasons Resort Koh Samui"),
-    ("iphone-179-04.webp", "Bali's weather and prices month by month"),
-    ("iphone-179-05.webp", "Soneva Jani with its 94% StayOdds score"),
-    ("iphone-179-06.webp", "Three Koh Samui hotels ready to compare"),
-    ("iphone-179-07.webp", "How far three Koh Samui hotels are from the airport, the town and the shops"),
-    ("iphone-179-08.webp", "All your flights on one globe"),
-    ("iphone-179-09.webp", "The hotel passport: 8 hotels, 64 nights, 8 countries"),
-    ("iphone-179-10.webp", "Ask StayOdds for a cosy ski chalet in the Alps"),
+SHOTS_NEXT = [  # 28 Dec 2026, newest design, real flight in the air; made by stayscore-app promo-artwork/make_site_next.py
+    ("01-home.webp", "Home in Quick view: hotels, flights and trips"),
+    ("02-live-flight.webp", "TG910 from Bangkok to London, live over Germany"),
+    ("03-hotel.webp", "W Maldives with its 94% StayOdds score"),
+    ("04-weather.webp", "W Maldives in March, with the best months in colour"),
+    ("05-compare.webp", "Three hotels side by side"),
+    ("06-prices.webp", "Where hotels cost least in January"),
+    ("07-top-10.webp", "The StayOdds Top 10"),
+    ("08-explore.webp", "Searching the Maldives"),
+    ("09-trip.webp", "A trip through Asia and the Maldives, flights included"),
+    ("10-passport.webp", "The passport: every flight and stay"),
 ]
+SHOTS_NEXT_BIG = [
+    ("fold-live.webp", 1200, 1230, "Open Pixel Fold: a flight in the air beside its map"),
+    ("fold-hotel.webp", 1200, 1230, "Open Pixel Fold: W Maldives in photo tiles"),
+    ("fold-ex.webp", 1200, 1230, "Open Pixel Fold: searching the Maldives"),
+    ("fold-trip.webp", 1200, 1230, "Open Pixel Fold: a trip beside its map"),
+    ("fold-cmp.webp", 1200, 1230, "Open Pixel Fold: two hotels, and where they are"),
+    ("fold-top.webp", 1200, 1230, "Open Pixel Fold: the StayOdds Top 10"),
+    ("android-home.webp", 600, 1133, "Android phone: Home"),
+    ("android-hotel.webp", 600, 1133, "Android phone: a hotel page in photos"),
+    ("android-live.webp", 600, 1133, "Android phone: a flight in the air"),
+    ("android-trip.webp", 600, 1133, "Android phone: a trip"),
+]
+SHOTS_WIDE = [("duo-live.webp", "iPhone Duo open: a flight in the air"), ("duo-hotel.webp", "iPhone Duo open: W Maldives"), ("duo-ex.webp", "iPhone Duo open: searching the Maldives"),
+              ("ipad-home.webp", "iPad: Home"), ("ipad-hotel.webp", "iPad: W Maldives"), ("ipad-live.webp", "iPad: a flight in the air")]
 
 
 def write_press(dist: Path, hotels: list[dict[str, Any]], template: str) -> list[str]:
@@ -295,7 +303,7 @@ def write_press(dist: Path, hotels: list[dict[str, Any]], template: str) -> list
         '<main><div class="al-wrap pk-wrap"><div class="al-eyebrow">Press kit</div>'
         "<h1>StayOdds: Hotel + Flight Tracker</h1>"
         f'<p class="al-sub">Picking a luxury hotel shouldn\'t be a gamble. StayOdds gives every hotel one honest score, tracks your flights with live gates and delays, and keeps the whole trip in one place. Free on iPhone, iPad, Mac and Apple Watch, and on Android phones, tablets and foldables from Google Play (out since 17 December 2026). StayOdds for Wear OS is with Google for review now. Everything also works at stayodds.com.</p>'
-        f'<div class="pk-hero"><img src="/assets/press/stayodds-press-hero.webp?v=2" width="1920" height="823" alt="StayOdds on two iPhones: a Singapore Airlines flight live on the map, and Hotel Eiger Mürren with its 97% score"></div>'
+        f'<div class="pk-hero"><img src="/assets/press/stayodds-press-hero.webp?v=3" width="1920" height="823" alt="StayOdds on two iPhones: a Thai Airways flight live over Germany, and W Maldives with its 94% score"></div>'
         '<div class="pk-dl" style="margin:0 0 22px">'
         f'<a class="solid" href="{APP_STORE}" target="_blank" rel="noopener">Download on the App Store</a>'
         f'<a class="solid" href="{GOOGLE_PLAY}" target="_blank" rel="noopener">Get it on Google Play</a>'
@@ -307,16 +315,18 @@ def write_press(dist: Path, hotels: list[dict[str, Any]], template: str) -> list
         'The app needs iOS 16.4 or newer; the Apple Intelligence features need an iPhone 15 Pro or newer.</div>'
         f'<div class="pk-feat">{"".join(f"<div><strong>{esc(t)}</strong><p>{esc(d)}</p></div>" for t, d in NEW_DEC)}</div>'
         "<h2>The app in ten pictures</h2>"
-        f'<div class="pk-store">{"".join(f"<img src=/assets/app-page/store/{f}?v=1 width=600 height=1304 loading=lazy alt=\"{esc(c)}\">" for f, c in SHOTS_179)}</div>'
+        f'<div class="pk-store">{"".join(f"<img src=/assets/app-page/store-next/{f}?v=1 width=720 height=1564 loading=lazy alt=\"{esc(c)}\">" for f, c in SHOTS_NEXT)}</div>'
+        "<h2>On iPhone Duo and iPad</h2>"
+        f'<div class="pk-shots">{"".join(f"<figure><img src=/assets/app-page/store-next/{f}?v=1 loading=lazy alt=\"{esc(c)}\"><figcaption>{esc(c)}</figcaption></figure>" for f, c in SHOTS_WIDE)}</div>'
         "<h2>Earlier this month, in 1.4.6</h2>"
         f'<div class="pk-feat">{"".join(f"<div><strong>{esc(t)}</strong><p>{esc(d)}</p></div>" for t, d in NEW_146)}</div>'
         "<h2>Added since, by in-app update</h2>"
         f'<div class="pk-feat">{"".join(f"<div><strong>{esc(t)}</strong><p>{esc(d)}</p></div>" for t, d in NEW_UPDATE)}</div>'
-        "<h2>Screens from 1.4.6</h2>"
+        "<h2>Widgets, a hotel vote and the entrance</h2>"
         f'<div class="pk-shots">{"".join(f"<figure><a href=/assets/app-page/framed-146/full/{f[:-5]}.jpg target=_blank rel=noopener><img src=/assets/app-page/framed-146/{f}?v=1 width={w} height={h} loading=lazy alt=\"{esc(c)}\"><figcaption>{esc(c)}<small>Full size</small></figcaption></a></figure>" for f, w, h, c in SHOTS_146)}</div>'
         "<h2>On Android</h2>"
-        '<p>Out now on Google Play for Android phones, tablets and foldables. These are from StayOdds 1.4.9 on a Pixel 10 and a Pixel 10 Pro Fold, in Google\'s own device frames.</p>'
-        f'<div class="pk-shots">{"".join(f"<figure><a href=/assets/app-page/android-149/full/{f[:-5]}.jpg target=_blank rel=noopener><img src=/assets/app-page/android-149/{f}?v=1 width={w} height={h} loading=lazy alt=\"{esc(c)}\"><figcaption>{esc(c)}<small>Full size</small></figcaption></a></figure>" for f, w, h, c in SHOTS_ANDROID)}</div>'
+        '<p>Out now on Google Play for Android phones, tablets and foldables. Shown on a Pixel 10 Pro Fold, open and folded, in Google\'s own device frames.</p>'
+        f'<div class="pk-shots">{"".join(f"<figure><a href=/assets/app-page/store-next/full/{f[:-5]}.jpg target=_blank rel=noopener><img src=/assets/app-page/store-next/{f}?v=1 width={w} height={h} loading=lazy alt=\"{esc(c)}\"><figcaption>{esc(c)}<small>Full size</small></figcaption></a></figure>" for f, w, h, c in SHOTS_NEXT_BIG)}</div>'
         "<h2>On Wear OS</h2>"
         '<p>The Wear OS watch app comes with StayOdds 1.4.9: trips, flights, hotels near you, a taxi card, a bedside clock, Tiles and watch-face complications. Shown on a Google Pixel Watch 5.</p>'
         f'<div class="pk-shots">{"".join(f"<figure><a href=/assets/app-page/wear-149/full/{f[:-5]}.jpg target=_blank rel=noopener><img src=/assets/app-page/wear-149/{f}?v=1 width=600 height=600 loading=lazy alt=\"{esc(c)}\"><figcaption>{esc(c)}<small>Full size</small></figcaption></a></figure>" for f, c in SHOTS_WEAR)}</div>'
@@ -331,27 +341,14 @@ def write_press(dist: Path, hotels: list[dict[str, Any]], template: str) -> list
         'to play the <b>demo flight</b> on your Lock Screen and Dynamic Island (in your notifications on Android). Hide the demo there any time, or bring it back.</div>'
         "<h2>What it does</h2>"
         f'<div class="pk-feat">{"".join(f"<div><strong>{esc(t)}</strong><p>{esc(d)}</p></div>" for t, d in ((t.replace("{n:,}", f"{n // 1000:,},000"), d) for t, d in FEATURES))}</div>'
-        "<h2>Screens from 1.4.3</h2>"
-        f'<div class="pk-shots">{"".join(f"<figure><a href=/assets/app-page/framed-143/{full}{f} target=_blank rel=noopener><img src=/assets/app-page/framed-143/{f}?v=1 width={w} height={h} loading=lazy alt=\"{esc(c)}\"><figcaption>{esc(c)}<small>Full size</small></figcaption></a></figure>" for f, w, h, full, c in SHOTS_143)}</div>'
-        "<h2>New screens in 1.4.1</h2>"
-        f'<div class="pk-shots">{"".join(f"<figure><a href=/assets/app-page/framed-142/full/{f} target=_blank rel=noopener><img src=/assets/app-page/framed-142/{f}?v=1 width={w} height={h} loading=lazy alt=\"{esc(c)}\"><figcaption>{esc(c)}<small>Full size</small></figcaption></a></figure>" for f, w, h, c in SHOTS_141)}</div>'
-        "<h2>Screens from 1.3.5 and 1.3.6</h2>"
-        f'<div class="pk-shots">{"".join(f"<figure><a href=/assets/app-page/framed-142/full/{f} target=_blank rel=noopener><img src=/assets/app-page/framed-142/{f}?v=1 width={w} height={h} loading=lazy alt=\"{esc(c)}\"><figcaption>{esc(c)}<small>Full size</small></figcaption></a></figure>" for f, w, h, c in NEW_SHOTS)}</div>'
-        "<h2>In the app</h2>"
-        f'<div class="pk-shots">{"".join(f"<figure><img src=/assets/app-page/framed/{f}?v=1 loading=lazy alt=\"{esc(c)}\"><figcaption>{esc(c)}</figcaption></figure>" for f, w, c in SHOTS)}</div>'
         "<h2>Downloads</h2>"
         '<div class="pk-dl">'
-        '<a href="/assets/outreach/stayodds-146-banner.jpg" target="_blank" rel="noopener">1.4.6 banner (1200×750 JPG)</a>'
-        '<a href="/assets/outreach/stayodds-146-banner@2x.png" target="_blank" rel="noopener">1.4.6 banner (2400×1500 PNG)</a>'
-        '<a href="/assets/outreach/stayodds-email-banner.jpg" target="_blank" rel="noopener">1.4.3 banner (1200×750 JPG)</a>'
-        f'<a href="{RAW}/final-v8/header-3840x1646.png" target="_blank" rel="noopener">Header artwork (3840×1646)</a>'
-        f'<a href="{RAW}/final-v8/search-3840x2560.png" target="_blank" rel="noopener">3:2 artwork (3840×2560)</a>'
-        f'<a href="{TREE}/final-v8/iphone-6.9" target="_blank" rel="noopener">iPhone screenshots (full size)</a>'
-        f'<a href="{TREE}/final-v8/ipad-13" target="_blank" rel="noopener">iPad screenshots (full size)</a>'
-        f'<a href="{TREE}/final-v7/duo" target="_blank" rel="noopener">iPhone Duo screenshots (full size)</a>'
-        '<a href="/assets/app-page/android-149/full/pixel10-home.jpg" target="_blank" rel="noopener">Pixel 10 screenshot (full size)</a>'
-        '<a href="/assets/app-page/android-149/full/fold-open-hotel.jpg" target="_blank" rel="noopener">Pixel Fold open (full size)</a>'
-        '<a href="/assets/app-page/android-149/full/fold-half-open-flight-board.jpg" target="_blank" rel="noopener">Pixel Fold flight board (full size)</a>'
+        '<a href="/assets/press/stayodds-banner-2400.jpg" target="_blank" rel="noopener">Banner (2400×1029 JPG)</a>'
+        '<a href="https://github.com/spinstorms/stayscore-app/tree/8c466bc111e533c6cbffce09516c181b82b7c892/app-store-screenshots/next/iphone-6.9" target="_blank" rel="noopener">iPhone screenshots (full size)</a>'
+        '<a href="https://github.com/spinstorms/stayscore-app/tree/8c466bc111e533c6cbffce09516c181b82b7c892/app-store-screenshots/next/ipad-13" target="_blank" rel="noopener">iPad screenshots (full size)</a>'
+        '<a href="https://github.com/spinstorms/stayscore-app/tree/8c466bc111e533c6cbffce09516c181b82b7c892/app-store-screenshots/next/iphone-duo-landscape" target="_blank" rel="noopener">iPhone Duo screenshots (full size)</a>'
+        '<a href="https://github.com/spinstorms/stayscore-app/tree/8c466bc111e533c6cbffce09516c181b82b7c892/promo-artwork/play-next/phone" target="_blank" rel="noopener">Android screenshots (full size)</a>'
+        '<a href="https://github.com/spinstorms/stayscore-app/tree/8c466bc111e533c6cbffce09516c181b82b7c892/promo-artwork/play-next/foldable" target="_blank" rel="noopener">Android foldable screenshots (full size)</a>'
         f'<a href="{RAW}/youtube/stayodds-app-qr.png" target="_blank" rel="noopener">App QR code</a>'
         '<a href="/assets/stayodds-logo.png" target="_blank" rel="noopener">Logo (PNG)</a></div>'
         "<h2>About us</h2>"
