@@ -148,7 +148,7 @@ def with_price_year(html: str, slug: str, year: dict) -> str:
     perks = (year.get("p") or {}).get(slug, "")
     extra = f' data-pd="{" ".join(year.get("pd") or [])}" data-p="{perks}"' if perks else ""
     html = html.replace(spot, f'<section id="soYear" aria-label="A year of prices" data-from="{year["from"]}" data-y="{weeks[:104]}"{extra}></section>\n          {spot}', 1)
-    return html.replace("</body>", '  <script src="/assets/stayodds-price-year.js?v=1" defer></script>\n</body>', 1)
+    return html.replace("</body>", '  <script src="/assets/stayodds-price-year.js?v=2" defer></script>\n</body>', 1)
 
 
 _MONTHS = "jan feb mar apr may jun jul aug sep oct nov dec".split()
@@ -186,7 +186,7 @@ def with_weather_year(html: str, hotel: dict, climate: dict) -> str:
     best = nums(good_months(get_best_months_py(hotel)[0], *row[:2]))
     sea = f' data-s="{nums(row[2])}"' if len(row) > 2 else ""
     html = html.replace(spot, f'<section id="soWx" aria-label="Weather through the year" data-t="{nums(row[0])}" data-r="{nums(row[1])}" data-b="{best}"{sea}></section>\n          {spot}', 1)
-    script = '  <script src="/assets/stayodds-weather-year.js?v=2" defer></script>\n'
+    script = '  <script src="/assets/stayodds-weather-year.js?v=3" defer></script>\n'
     price = '  <script src="/assets/stayodds-price-year.js'
     return html.replace(price, script + price, 1) if price in html else html.replace("</body>", script + "</body>", 1)
 
@@ -221,7 +221,7 @@ def rewrite_html_for_stayodds(html: str, page_kind: str) -> str:
     if "stayodds-trip-nav.js" not in html and "</body>" in html:
         html = html.replace("</body>", '  <script src="/assets/stayodds-trip-nav.js?v=4" defer></script>\n</body>', 1)
     if "stayodds-light.css" not in html and "</head>" in html:
-        html = html.replace("</head>", '  <link rel="stylesheet" href="/assets/stayodds-light.css?v=34" />\n</head>', 1)
+        html = html.replace("</head>", '  <link rel="stylesheet" href="/assets/stayodds-light.css?v=35" />\n</head>', 1)
     if "stayodds-i18n.js" not in html and "</head>" in html:
         html = html.replace("</head>", '  <script src="/assets/stayodds-i18n.js?v=9" defer></script>\n</head>', 1)
     # 2. Root-absolute assets, favicons, data preloads & banner CSS vars
@@ -443,7 +443,7 @@ def write_404_page(out_dir: Path) -> None:
   <link rel="icon" type="image/svg+xml" href="/assets/stayodds-favicon.svg?v=5" />
   <link rel="stylesheet" href="/assets/styles.min.css?v=48" />
 {STAYODDS_GA4_SNIPPET}
-  <link rel="stylesheet" href="/assets/stayodds-light.css?v=34" />
+  <link rel="stylesheet" href="/assets/stayodds-light.css?v=35" />
   <script src="/assets/stayodds-i18n.js?v=9" defer></script>
 </head>
 <body style="background:#f8f6f1;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px;">
@@ -1096,6 +1096,10 @@ def main() -> None:
         page.write_text(text, encoding="utf-8")
         n_bar += 1
     print(f"App bar added to {n_bar} pages")
+
+    # last of all: every colour gets its night partner for phones and computers set to dark (scripts/build_night.py)
+    from build_night import apply as apply_night
+    print(f"Night palette: {apply_night(DIST)} colours")
 
     print(
         f"BUILT STAYODDS.COM BUNDLE -> {DIST}\n"

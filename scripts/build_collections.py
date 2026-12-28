@@ -18,6 +18,7 @@ from pathlib import Path
 from typing import Any, Callable
 
 from build_award_lists import PAGE_CSS, _shell
+from score_logo import mark as score_mark, tier as score_tier
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://stayodds.com"
@@ -251,7 +252,7 @@ def select(hotels: list[dict[str, Any]], score: Callable[[dict[str, Any]], int |
 CSS = """
 <style>
 .co-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px}
-.co-card{position:relative;border-radius:18px;overflow:hidden;background:linear-gradient(135deg,#0f766e,#0b2540);aspect-ratio:4/3;box-shadow:0 6px 22px rgba(15,23,42,.14)}
+.co-card{position:relative;border-radius:18px;overflow:hidden;background:#3A342F;aspect-ratio:4/3;box-shadow:0 6px 22px rgba(15,23,42,.14)}
 .co-card a{position:absolute;inset:0;color:#fff;text-decoration:none}
 .co-card img.co-ph{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
 .co-card:hover img.co-ph{transform:scale(1.04)}
@@ -382,7 +383,7 @@ def _card(i: int, h: dict[str, Any], pct: int, photos: dict[str, list[str]], log
         + f'<div class="co-name">{esc(h["name"])}</div>'
         f'<div class="co-loc">{esc(", ".join(x for x in (h.get("location"), h.get("country")) if x and str(x).strip()))}</div>'
         + ('<span class="co-film">&#9654; We filmed it</span>' if h.get("visitedByUs") else "")
-        + "</span></a></li>"
+        + f'</span><span class="co-tier">{score_mark(score_tier(h, pct), 44)}</span></a></li>'
     )
 
 

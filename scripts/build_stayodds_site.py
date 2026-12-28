@@ -26,6 +26,8 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
 
+from score_logo import NAMES as TIER_NAMES, mark as score_mark, one_per_award, tier as score_tier, without_award_repeats
+
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from live_rate_policy import apply_live_rate_policy  # noqa: E402
 from award_labels import award_list_href, award_short_label  # noqa: E402
@@ -1445,6 +1447,30 @@ def _in_brief_html(h: dict[str, Any], o: dict[str, Any], gr: dict[str, Any], pri
     return (f'<section class="so2-section" id="in-brief"><h2 class="so2-h2">{esc(name)} in brief</h2>'
             f'<p class="so3-text" style="font-size:15.5px;line-height:1.6">{esc(" ".join(out))}</p></section>')
 
+def _award_tile(a: dict[str, Any], tile) -> str:
+    """An award in its owner's colours with its own logo (the app: components/AwardFace.tsx; files and sources in assets/awards)."""
+    body, label = a.get("awardBody") or "", a.get("label") or a.get("shortLabel") or ""
+    href = a.get("listHref") or a.get("sourceUrl") or ""
+    year = str(a["year"]) if a.get("year") and str(a["year"]) not in label else ""
+
+    def logo(file: str, w: int, h: int, name: str) -> str:
+        return f'<img src="/assets/awards/{file}.webp" alt="{esc(name)}" width="{w}" height="{h}" loading="lazy">'
+    if re.search(r"la ?liste", body, re.I):
+        m = re.match(r"la ?liste\s+(.*?):\s*([\d.]+/100)$", label, re.I)
+        return tile("is-laliste has-logo", m.group(2) if m else "", m.group(1) if m else label, href=href, logo=logo("laliste", 133, 24, "La Liste"))
+    if re.search(r"forbes", body, re.I):
+        return tile("is-forbes has-logo", "", re.sub(r"^forbes\s+", "", label, flags=re.I), year, href, logo("forbes", 146, 42, "Forbes Travel Guide"))
+    if re.search(r"michelin", body, re.I):
+        n = re.match(r"([123]) MICHELIN Key", label)
+        keys = f'<span class="so-keys">{logo("michelin-key", 31, 34, "") * int(n.group(1))}</span>' if n else ""
+        return tile("is-white has-logo", "", label, year, href, logo("michelin", 182, 15, "MICHELIN Guide") + keys)
+    if re.search(r"50 best", body, re.I):
+        return tile("is-fifty has-logo", "", label, body, href, logo("fifty-best", 99, 58, "The World's 50 Best"))
+    if re.search(r"travel\s*\+\s*leisure", body, re.I):
+        return tile("is-white has-logo", "", label, re.sub(r"^travel\s*\+\s*leisure\s*", "", body, flags=re.I), href, logo("travel-leisure", 179, 42, "Travel + Leisure"))
+    return tile("is-white has-logo", "", label, body, href, f'<span class="so-medal">{ICO_TROPHY}</span>')
+
+
 def render_seo_page(
     h: dict[str, Any],
     o: dict[str, Any],
@@ -2230,6 +2256,7 @@ def render_seo_page(
 
     # ---------- Redesign (Nov 2026): score story first ----------
     so_odds = o["greatStayOdds"]
+    _tier = score_tier(h, so_odds)
     so_left, so_right, so_d = o.get("left100"), o.get("right100"), o.get("delta100")
     so_alts = ALTERNATIVES.get(h.get("id", "")) or []
     so_area = (GUEST_RANKS.get(h.get("id", "")) or {}).get("area") or {}
@@ -2424,7 +2451,7 @@ def render_seo_page(
           <section class="so2-dates" id="so2-dates" aria-label="Choose your dates">
             <div class="so2-dates-head"><strong>When are you going?</strong><span id="soDatesPicked"></span></div>
             <div class="so2-quick" id="soQuickDates" role="group" aria-label="Quick dates"></div>
-            <a class="so2-hol-link" href="../../holidays/">See our top hotels for Christmas &amp; holidays &rarr;</a>
+            <a class="so2-hol-link" href="../../holidays/">See our top hotels for the holidays &rarr;</a>
             <div class="date-rate-bar" id="detailDateRateBar">
               <div class="date-rate-inputs">
                 <label><span>Check-in</span><input type="date" id="detailCheckin" /></label>
@@ -2506,21 +2533,35 @@ def render_seo_page(
         guest_group = _group("Guests", "Not enough reviews. We show a guest score only from 20+ reviews.", _rows, "guest-scores")
     so_voices_html = (ours_group + guest_group) if o["firstHand"] else (guest_group + ours_group)
 
-    critic_rows = "".join(
-        _bar_row(e["sourceName"], float(e.get("normalized100") or 0), esc(e.get("rawScore") or str(e["normalized100"]) + "/100"),
-                 href=e.get("sourceUrl") or "")
-        for e in scored_ed
-    )
-    so_critics_html = _group("Critics &amp; awards", "" if critic_rows else "No published critic score yet",
-                             critic_rows + (f'<div class="so2-chips so3-pad">{hero_awards_html}</div>' if hero_awards_html else
-                                            '<p class="so3-text">Awards (MICHELIN Keys, Forbes, 50 Best) are listed by name and never turned into points.</p>'),
-                             "critics")
+    # the wall of scores, as in the app (28 Dec 2026): ours first in orange, critics near-black, each award in its owner's colours
+    def _tile(cls, big, title, sub="", href="", logo="", alt=""):
+        n, _, of = str(big).partition("/")
+        head = f'<span class="so-tl">{logo}</span>' if logo else ""
+        inner = (f'<span class="so-tb">{esc(n)}{f"<small>/{esc(of)}</small>" if of else ""}</span>{head}'
+                 f'<span class="so-tx"><b>{esc(title)}</b>{f"<i>{esc(sub)}</i>" if sub else ""}</span>')
+        attrs = f'class="so-t {cls}"' + (f' aria-label="{esc(alt)}"' if alt else "")
+        out = ' target="_blank" rel="noopener"' if href.startswith("http") else ""
+        return f'<a {attrs} href="{esc(href)}"{out}>{inner}</a>' if href else f'<div {attrs}>{inner}</div>'
+
+    _wall = []
+    if o["firstHand"] and o.get("personalScore25") is not None:
+        _wall.append(_tile("is-ours", f'{fmt_score_num(o["personalScore25"])}/{o["personalScoreMax"]}', "Our filmed stay", "Watch the film" if review_href else "",
+                           href=review_href, logo='<img class="so-mark" src="/assets/stayodds-logo.png?v=5" alt="" width="44" height="44">'))
+    _shown = one_per_award(o["awards"])
+    for a in _shown:
+        _wall.append(_award_tile(a, _tile))
+    for e in without_award_repeats(scored_ed, _shown):
+        _raw = str(e.get("rawScore") or "")
+        _m = re.match(r"\s*([\d.]+/\d+)\s*(?:\((.+)\))?", _raw)
+        _wall.append(_tile("is-critic", _m.group(1) if _m else f'{e["normalized100"]}/100', e["sourceName"], (_m.group(2) or "") if _m else "", href=e.get("sourceUrl") or ""))
+    so_critics_html = (f'<section class="so-wall-sec" id="critics"><h2 class="so2-h2">Critics &amp; awards</h2><div class="so-wall">{"".join(_wall)}</div></section>'
+                       if _wall else "")
 
     so_love_html = ""
     if h.get("standout") or h.get("watchOut"):
         so_love_html = _group("Key takeaways", "", (
-            f'<div class="so3-take is-love"><h3>Why guests love it</h3><p>{esc(h.get("standout"))}</p></div>' if h.get("standout") else "") + (
-            f'<div class="so3-take is-know"><h3>Know before you book</h3><p>{esc(h.get("watchOut"))}</p></div>' if h.get("watchOut") else ""), "takeaways")
+            f'<div class="so3-take is-love"><h3>Why guests love it</h3><p>{esc(re.sub(r"\s+[—–]\s+", ", ", h.get("standout")))}</p></div>' if h.get("standout") else "") + (
+            f'<div class="so3-take is-know"><h3>Know before you book</h3><p>{esc(re.sub(r"\s+[—–]\s+", ", ", h.get("watchOut")))}</p></div>' if h.get("watchOut") else ""), "takeaways")
     so_more_facts = ""
     if facts_html or red_flags_html or ps_has:
         so_more_facts = (f'<details class="so2-more"><summary>Hotel facts &amp; property status</summary>'
@@ -2557,7 +2598,7 @@ def render_seo_page(
   <script>if(window.self!==window.top||location.search.includes("embed=1"))document.documentElement.classList.add("is-embedded");</script>
   <style>.site-header{{background:#071323!important;}}html.is-embedded .site-header,html.is-embedded .site-footer,html.is-embedded .hub-back-link{{display:none!important;}}</style>
   <link rel="stylesheet" href="../../assets/styles.min.css?v=48" />
-  <link rel="stylesheet" href="../../assets/stayodds-hotel.css?v=22" />
+  <link rel="stylesheet" href="../../assets/stayodds-hotel.css?v=24" />
   <script data-goatcounter="https://stayodds.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
   <script type="text/javascript">
       (function(c,l,a,r,i,t,y){{
@@ -2604,7 +2645,7 @@ def render_seo_page(
         </div>
         <div class="detail-hero-body">
           <div class="so2-hero-eyebrow">
-            <span class="so2-hero-eyebrow-lbl">StayOdds Score</span>
+            <span class="so2-hero-eyebrow-lbl so-ourmark">{score_mark(_tier, 44 if _tier else 34, True)}{f'<a class="so-tiername" href="/lists/stayodds-gold/">{TIER_NAMES[_tier]}</a>' if _tier else 'StayOdds<em>.</em>'}</span>
           </div>
           {(lambda lg: f'<img class="so2-brand-logo" src="../..{esc(lg[0])}" alt="{esc(lg[1])}" title="{esc(lg[1])}" />' if lg else '')(logo_for_hotel(h.get("brand"), h.get("id"), h.get("name") or ""))}
           <h1 class="detail-title">{esc(h['name'])}</h1>
@@ -2613,13 +2654,13 @@ def render_seo_page(
             {f"<span>&bull;</span><span>{esc(h['brand'])}</span>" if h.get('brand') else ""}
             {f"<span>&bull;</span><span><strong>{esc((h.get('priceSnapshot') or {}).get('label') or h.get('priceRange'))}</strong></span>" if ((h.get('priceSnapshot') or {}).get('label') or h.get('priceRange')) else ""}
           </div>
-          {f'<div class="meta-line" style="margin-top:4px;gap:6px;">{hero_awards_html}</div>' if hero_awards_html else ''}
 
           {so_hero_html}
           {so_highlights_html}
         </div>
       </section>
       {_in_brief_html(h, o, gr, price_medians, best_months_lbl, best_months_reason)}
+      {so_critics_html}
       <div class="so3-stack">{so_voices_html}{so_love_html}</div>
       {so_dates_html}
       <div id="full-details" style="scroll-margin-top:84px"></div>
@@ -2633,7 +2674,6 @@ def render_seo_page(
       </section>''' if rank_html else ''}
 
       <section class="so2-section" id="before-book"><h2 class="so2-h2">Before you book</h2>{trip_context_html}{so_more_facts}</section>
-      {so_critics_html}
 
       {f"""<section class="so2-section so-around" id="soAround" data-id="{esc(h['id'])}" data-name="{esc(h['name'])}" data-country="{esc(h.get('country') or '')}" data-lat="{h['lat']}" data-lng="{h['lng']}" hidden></section>""" if h.get('lat') and h.get('lng') else ''}
       <section class="so2-tabs" data-so2-tabs id="more-reviews">

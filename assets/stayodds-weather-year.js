@@ -55,8 +55,8 @@
     })));
   }
   function money(v) { var k = v >= 20000 ? 1000 : v >= 5000 ? 50 : v >= 1000 ? 10 : v >= 20 ? 5 : 1; return "£" + (Math.round(v / k) * k).toLocaleString("en-GB"); }
-  function heat(c) { return c < 8 ? "#CFE3F2" : c < 16 ? "#E3EEF0" : c < 24 ? "#F3E9D6" : c < 30 ? "#FBDDB0" : c < 34 ? "#F8C08A" : "#F29A66"; }
-  function water(c) { return c < 12 ? "#DDE9F2" : c < 18 ? "#CCE2EE" : c < 23 ? "#BCE0E6" : c < 27 ? "#A8DDDC" : "#90D8CF"; }
+  function heat(c) { return c < 8 ? "#CFE3F2" : c < 16 ? "#E3EEF0" : c < 24 ? "#F3E9D6" : c < 30 ? "#FBE3A6" : c < 34 ? "#F9C74F" : "#F2A541"; }
+  function water(c) { return c < 12 ? "#DDE9F2" : c < 18 ? "#CCE2EE" : c < 23 ? "#BCE0E6" : c < 27 ? "#A3D0E8" : "#8CC4E2"; }
   var us = /-(US|BS|BZ|KY|PW|LR)$/i.test(navigator.language || "");
   function temp(c) { return Math.round(us ? c * 9 / 5 + 32 : c) + "°"; }
   function rain(mm) { return us ? (mm / 25.4).toFixed(1) : String(mm); }
@@ -64,14 +64,14 @@
   var css = document.createElement("style");
   css.textContent =
     "#soWx{margin:14px 0 0;padding:18px 20px;border-radius:22px;background:#fff;border:1px solid #DFCFC0;color:#1B1A17}#soWx h3{margin:0;font-size:20px;line-height:1.25;color:#1B1A17}" +
-    "#soWx .w-best{display:flex;gap:12px;align-items:center;margin-top:14px;padding:12px 14px;border-radius:16px;background:#E2F1ED;font-size:16px;line-height:1.3}#soWx .w-best svg{flex:none}#soWx .w-best b{display:block;font-size:19px;color:#14705F}" +
+    "#soWx .w-best{display:flex;gap:12px;align-items:center;margin-top:14px;padding:12px 14px;border-radius:16px;background:#F7F0E3;font-size:16px;line-height:1.3}#soWx .w-best svg{flex:none}#soWx .w-best b{display:block;font-size:19px;color:#1B1A17}" +
     "#soWx .w-why{margin:12px 0 0;font-size:15px;line-height:1.4;color:#5F564D}#soWx .w-cols{position:relative;margin-top:4px;direction:ltr}" +
-    "#soWx .w-box{position:relative}#soWx .w-band{position:absolute;top:-5px;bottom:-5px;box-sizing:border-box;background:#E2F1ED;border:2px solid #1F8C7B;border-radius:11px}#soWx .w-g{position:relative}" +
+    "#soWx .w-box{position:relative}#soWx .w-band{position:absolute;top:-5px;bottom:-5px;box-sizing:border-box;background:#FFF6DC;border:2px solid #E0A526;border-radius:11px}#soWx .w-g{position:relative}" +
     "#soWx .w-lab{display:flex;justify-content:space-between;padding:16px 0 9px;font-size:15px}#soWx .w-lab span{color:#5F564D}" +
     "#soWx .w-g{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:3px;text-align:center}#soWx .w-g i{font-style:normal;min-width:0}" +
     "#soWx .w-t i{padding:9px 0;border-radius:7px;font-size:13px;line-height:1.2;font-weight:700;letter-spacing:-.4px}#soWx .w-r{align-items:end;border-bottom:1px solid #DFCFC0}" +
-    "#soWx .w-r em{display:block;font-style:normal;font-size:12px;line-height:1.2;font-weight:600;letter-spacing:-.3px;margin-bottom:3px}#soWx .w-r u{display:block;background:#4F93B8;border-radius:4px 4px 0 0}" +
-    "#soWx .w-m i{font-size:13px;color:#5F564D;padding-top:5px}#soWx .w-m .on{font-weight:800;color:#14705F}#soWx .w-note{margin:14px 0 0;font-size:13.5px;line-height:1.45;color:#5F564D}" +
+    "#soWx .w-r em{display:block;font-style:normal;font-size:12px;line-height:1.2;font-weight:600;letter-spacing:-.3px;margin-bottom:3px}#soWx .w-r u{display:block;background:#74B4D8;border-radius:4px 4px 0 0}" +
+    "#soWx .w-m i{font-size:13px;color:#5F564D;padding-top:5px}#soWx .w-m .on{font-weight:800;color:#1B1A17}#soWx .w-note{margin:14px 0 0;font-size:13.5px;line-height:1.45;color:#5F564D}" +
     "@media (min-width:700px){#soWx .w-g{gap:6px}#soWx .w-t i{font-size:17px;padding:12px 0}#soWx .w-r em{font-size:15px}#soWx .w-m i{font-size:15px}}";
   document.head.appendChild(css);
   var max = Math.max.apply(null, R.concat(1)), on = best ? best.months : [];
@@ -80,7 +80,7 @@
   // outlined row by row, so the outline never runs through a label
   var bands = runs(on).map(function (r) { return '<div class="w-band" data-a="' + r[0] + '" data-z="' + r[1] + '"></div>'; }).join("");
   box.innerHTML = "<h3>Weather through the year</h3>" +
-    (best ? '<div class="w-best"><svg width="26" height="26" viewBox="0 0 24 24" fill="#1F8C7B" aria-hidden="true"><path d="M12 2l2.9 6.3 6.8.7-5.1 4.6 1.5 6.8L12 16.9 5.9 20.4l1.5-6.8L2.3 9l6.8-.7z"/></svg><div><span>' +
+    (best ? '<div class="w-best"><svg width="26" height="26" viewBox="0 0 24 24" fill="#E0A526" aria-hidden="true"><path d="M12 2l2.9 6.3 6.8.7-5.1 4.6 1.5 6.8L12 16.9 5.9 20.4l1.5-6.8L2.3 9l6.8-.7z"/></svg><div><span>' +
       (best.kind === "both" ? "Best for price and weather" : best.kind === "least" ? "Cheapest months with good weather" : "Best months for weather") + "</span><b>" + names(best.months) + "</b></div></div>" : "") +
     (why ? '<p class="w-why">' + why + "</p>" : "") +
     '<div class="w-cols"><div class="w-lab"><b>Afternoon high</b><span>' + (us ? "°F" : "°C") + '</span></div><div class="w-box">' + bands + '<div class="w-g w-t">' + T.map(function (t) { return '<i style="background:' + heat(t) + '">' + temp(t) + "</i>"; }).join("") + "</div></div>" +

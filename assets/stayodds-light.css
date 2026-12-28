@@ -3,7 +3,7 @@
   --so-ink:#1B1A17;
   --so-ink-2:#4A443C;
   --so-muted:#6B6257;
-  --so-sand:#FAF6F0;
+  --so-sand:#F7F0E3;
   --so-apricot:#FFEFE4;
   --so-line:#F2D7C3;
   --so-coral:#E8501A;
@@ -579,3 +579,6 @@ html .ai-app-note{text-shadow:none!important}
 html .so-around:empty{margin:0;padding:0;border:0;min-height:0}
 html .so-price-pin.is-dot{font-size:0;padding:0;width:16px;height:16px;bottom:-8px;box-shadow:0 1px 4px rgba(0,0,0,.4)}
 html .so-price-pin.is-dot b{display:none}
+
+/* small orange words on cream take the deeper orange, as in the app (lib/palette.ts TAP) */
+.footer-brand,.footer-links .so-request-footer-link,.partner-deal-cta{color:#C2410C!important}

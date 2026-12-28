@@ -182,4 +182,5 @@ Compare in the share card layout shipped OTA (Mac Claude, 24 Dec)
 
 - 2026-12-28 01:36 · Claude Code (Mac) "app main": DONE, released: assets/awards/ (50 Best and Travel + Leisure logos)
 
-- 2026-12-28 01:44 · Claude Code (Mac) "app main": DONE, released: guide, press page (reviews, colours, weather, nearby, deals), data/i18n-manual. NEXT, claimed: the website colours and hotel page tiles (assets/stayodds*.css, scripts/build_stayodds_domain.py)
+- 2026-12-28 01:44 · Claude Code (Mac) "app main": DONE, released: guide, press page (reviews, colours, weather, nearby, deals), data/i18n-manual. released
+- 2026-12-28 · Claude Code (Mac) "app main": DONE, released: website day and night palettes (scripts/build_night.py), award tiles, StayOdds Gold page and logo rule (scripts/score_logo.py, same rule as the app lib/scoreLogo.ts), guide and press lines

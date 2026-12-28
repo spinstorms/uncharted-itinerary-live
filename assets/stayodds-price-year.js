@@ -45,7 +45,7 @@
   // light only, like the rest of stayodds.com
   var css = document.createElement("style");
   css.textContent =
-    "#soYear{--low:#1F8C7B;--usual:#E3D8C6;--high:#E8501A;--lowT:#14705F;--highT:#C2410C;--ink:#1B1A17;--sub:#5F564D;--bg:#fff;--line:#DFCFC0;--soft:#FBF6F0;margin:18px 0 0;padding:18px 20px;border-radius:22px;background:var(--bg);border:1px solid var(--line);color:var(--ink)}" +
+    "#soYear{--low:#0F7A5C;--usual:#E3D8C6;--high:#C47A12;--lowT:#0F7A5C;--highT:#8A4B0A;--ink:#1B1A17;--sub:#5F564D;--bg:#fff;--line:#DFCFC0;--soft:#FBF6F0;margin:18px 0 0;padding:18px 20px;border-radius:22px;background:var(--bg);border:1px solid var(--line);color:var(--ink)}" +
     "#soYear .y-top{display:flex;justify-content:space-between;align-items:flex-start;gap:14px}#soYear h3{margin:0;font-size:20px;line-height:1.25;color:var(--ink)}" +
     "#soYear .y-read{min-height:22px;margin-top:3px;font-size:15px;color:var(--sub)}#soYear .y-read b{color:var(--ink)}" +
     "#soYear .y-us{text-align:right;white-space:nowrap;font-size:14px;color:var(--sub)}#soYear .y-us b{display:block;font-size:26px;line-height:1.1;font-weight:900;color:var(--ink)}" +

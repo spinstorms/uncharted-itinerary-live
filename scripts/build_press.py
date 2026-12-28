@@ -84,6 +84,7 @@ LIVE_146 = True
 
 NEW_DEC = [  # late December 2026 (1.7.x), newest first
     ("Every review at a glance", "A hotel's page puts its scores side by side: our own filmed stay, guests, critics, and awards from the MICHELIN Guide, Forbes Travel Guide, LA LISTE, The World's 50 Best Hotels and Travel + Leisure."),
+    ("StayOdds Gold", "Hotels at 98% or more, with every review site agreeing, carry a navy and gold logo. Our own favourites, at 95% or more where we stayed and filmed, carry an orange one."),
     ("Every colour means one thing", "Orange is StayOdds and anything you tap, green is guests, near-black is critics, yellow is sunshine and blue is water. The app shows its own palette, for day and for night, in Settings."),
     ("Quick view, or the full pages", "Home, Trips, Explore, Compare and Insights now open on one question and a few big photos. One tap shows the full page with all the maps, prices and scores, and each page remembers which one you chose."),
     ("A year of prices", "A chart on about 2,900 hotel pages shows what a usual night costs in every week of the year, with the cheapest and most expensive weeks, and the festivals and holidays behind the busy ones."),

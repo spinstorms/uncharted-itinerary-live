@@ -222,3 +222,28 @@ a.so-ge-tile:hover{background:#F0E8DD}
 .so2-rate-compare.is-vip-only{grid-template-columns:1fr}.so2-std-more{border-radius:16px;border:1.5px solid #E2DAD0;background:#fff}.so2-std-more>summary{cursor:pointer;list-style:none;padding:12px 14px;font-size:14px;font-weight:800;color:#1D1916}.so2-std-more>summary::-webkit-details-marker{display:none}.so2-std-more>summary::after{content:" \25BE";color:#6B5E55}.so2-std-more[open]>summary::after{content:" \25B4"}.so2-std-more>.so2-rate-card{border:0;border-top:1px solid #EFE7DD;border-radius:0 0 16px 16px}
 @media (prefers-color-scheme:dark){.so2-std-more{background:#221E1B;border-color:#383029}.so2-std-more>summary{color:#F5F2EC}}
 .so2-btn-price[data-quiet],.so2-btn-price.is-quiet{background:none!important;border:0!important;box-shadow:none!important;padding:6px 2px!important;min-height:0!important;font-size:13.5px;font-weight:700;color:#4A443C!important;text-decoration:underline;text-underline-offset:3px}
+
+/* the wall of scores (28 Dec 2026), the same colours and meaning as the app: ours orange, critics near-black, an award its owner's */
+.so-wall-sec{margin:26px 0 20px}
+/* the last row stretches to the edge, so one tile over never leaves a gap */
+.so-wall{display:flex;flex-wrap:wrap;gap:12px;margin-top:12px}
+.so-t{flex:1 1 calc(50% - 6px);min-width:0;box-sizing:border-box}
+.so-t{display:flex;flex-direction:column;justify-content:space-between;gap:16px;min-height:168px;padding:20px;border-radius:22px;text-decoration:none!important;color:#FFFFFF;transition:transform .16s ease-out}
+a.so-t:active{transform:scale(.97)}
+.so-t .so-tb{font-size:54px;line-height:1;font-weight:800;letter-spacing:-2.5px}.so-t .so-tb small{font-size:.42em;letter-spacing:0}
+.so-t .so-tb:empty{display:none}
+.so-t .so-tx b{display:block;font-size:18px;line-height:1.25;font-weight:700}.so-t .so-tx i{display:block;margin-top:3px;font-style:normal;font-size:15px;line-height:1.35;font-weight:500}
+.so-t.has-logo .so-tl{order:-1}.so-t .so-tl img{display:block;max-width:100%;height:auto;object-fit:contain;object-position:left}
+.so-t.has-logo .so-tx b{font-size:22px}
+.so-t.is-ours{position:relative;flex-basis:100%;background:#E8501A}.so-t.is-ours .so-tb{font-size:76px}.so-t.is-ours .so-tl{position:absolute;right:18px;top:18px}
+.so-t .so-mark{width:46px;height:46px;border-radius:11px;background:#FFFFFF}
+.so-t.is-critic{background:#15110F}
+.so-t.is-laliste{background:linear-gradient(to bottom right,#D3DBF9,#A4AFE4);color:#14110E}
+.so-t.is-forbes{background:linear-gradient(to bottom right,#6D5E97,#3A3449)}
+.so-t.is-fifty{background:linear-gradient(to bottom right,#45454F,#1B1B21)}
+.so-t.is-white{background:#FFFFFF;color:#14110E}
+.so-keys{display:flex;gap:8px;margin-top:14px}.so-medal svg{width:26px;height:26px;color:#C08A1E}
+.so-ourmark{display:inline-flex;align-items:center;gap:9px;font-size:20px!important;letter-spacing:-.4px!important;text-transform:none!important;color:#0F2B33!important}
+.so-ourmark img{border-radius:8px}.so-ourmark em{font-style:normal;color:#E8501A;margin-left:-9px}
+@media(min-width:900px){.so-t{flex-basis:calc(25% - 9px)}.so-t.is-ours{flex-basis:calc(50% - 6px)}}
+@media(max-width:420px){.so-t{padding:16px;min-height:150px}.so-t .so-tb{font-size:44px}.so-t.has-logo .so-tx b{font-size:18px}}

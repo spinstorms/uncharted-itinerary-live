@@ -28,6 +28,7 @@ from pathlib import Path
 from typing import Any, Callable
 
 from build_award_lists import PAGE_CSS, _shell
+from score_logo import GUIDE as LOGO_GUIDE, mark as score_mark, tier as score_tier
 from build_collections import CSS, SITE, _img_tag, _logo_for, _logos, _meta, _photos, esc
 from build_collections import _imgs as _gallery_imgs
 from pathlib import Path as _P
@@ -108,7 +109,7 @@ def is_top_class(h: dict[str, Any]) -> bool:
 # Page artwork (Oliver 11 Dec, second pass): the laurel badge looked machine-made and text over photos was hard to read.
 # Now: a clean editorial header with the No. 1 hotel's best photo full width, and its caption underneath, not on top.
 HERO_CSS = """<style>
-.tl-kicker{display:inline-flex;align-items:center;gap:10px;font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#E8501A;margin:2px 0 6px}
+.tl-kicker{display:inline-flex;align-items:center;gap:10px;font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#C2410C;margin:2px 0 6px}
 .tl-kicker:before{content:"";width:28px;height:2px;background:#E8501A;display:inline-block}
 .tl-title{font-family:Georgia,"Times New Roman",serif;font-weight:700;font-size:clamp(34px,5.2vw,56px);line-height:1.04;letter-spacing:-.01em;margin:0 0 10px}
 .tl-fig{margin:14px 0 6px}
@@ -223,7 +224,7 @@ def _card(i: int, r: dict[str, Any], photos: dict[str, list[str]], logos: dict[s
         f'<div class="co-loc" style="opacity:.85">{r["reviews"]:,} guest reviews on {esc(site_txt)}</div>'
         + (f'<div class="co-loc" style="opacity:.85">{esc(" · ".join(aw))}</div>' if aw else "")
         + ('<span class="co-film">&#9654; We filmed it</span>' if h.get("visitedByUs") else "")
-        + "</span></a></li>"
+        + f'</span><span class="co-tier">{score_mark(score_tier(h, r["pct"]), 44)}</span></a></li>'
     )
 
 
@@ -338,7 +339,7 @@ def _feature(i: int, r: dict[str, Any], photos: dict[str, list[str]], logos: dic
         f'<li class="tf"><div class="tf-ph"><div class="tf-main">{_lead_img(h, photos, name)}'
         + (f'<span class="tf-logo"><img src="{esc(logo)}" alt="{esc(h.get("brand") or name)}" loading="lazy"></span>' if logo else "")
         + f'</div><div class="tf-thumbs">{thumbs}</div></div>',
-        f'<div class="tf-tx"><div class="tf-head"><span class="tf-no">{i}</span><span class="tf-pct"><span class="g-num">{PEOPLE}{r["guest"]}%</span><small>Guest score</small></span></div>'
+        f'<div class="tf-tx"><div class="tf-head"><span class="tf-no">{i}</span>{score_mark(score_tier(h, r["pct"]), 52)}<span class="tf-pct"><span class="g-num">{PEOPLE}{r["guest"]}%</span><small>Guest score</small></span></div>'
         f'<span class="tf-where">{esc(where)}</span>'
         f'<h2><a href="/stayodds/{esc(h["id"])}/">{esc(name)}</a></h2>',
         f'<p class="tf-why">{esc(why)}'
@@ -428,7 +429,7 @@ def write_top_lists(dist: Path, hotels: list[dict[str, Any]], template: str, com
             + nav.replace(f'href="{path}"', f'href="{path}" class=on', 1)
             + (f'<ol class="tf-list">{"".join(_feature(i, r, photos, logos) for i, r in enumerate(rows, 1))}</ol>' if features
                else f'<ol class="co-grid">{"".join(_card(i, r, photos, logos, show_awards) for i, r in enumerate(rows, 1))}</ol>')
-            + f'{method}</div></main>'
+            + f'{LOGO_GUIDE}{method}</div></main>'
         )
         out = dist / path.strip("/")
         out.mkdir(parents=True, exist_ok=True)
