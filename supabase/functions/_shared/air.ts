@@ -114,13 +114,15 @@ const known = new Map<string, { hex: string; type: string | null; reg: string | 
 let day = "", used = 0;
 /** every plane using this flight's callsign now (nearly always none or one). adsb.lol first; when it hears nothing, or can't
  * be asked, the other networks in heard.ts. Throws only when nobody could answer */
-export async function planesOf(flight: string, to?: string): Promise<Plane[]> {
+/** `soon`: this plane is coming in to land, so it is looked for again after a minute, not four (while the day's requests last) */
+export async function planesOf(flight: string, to?: string, soon?: (p: Plane) => boolean): Promise<Plane[]> {
   const f = split(flight), now = Date.now();
   if (!f) return [];
   const id = f.join(""), had = heard.get(id);
   // heard a few minutes ago and not just now (low, waiting to land): asked again sooner than one nobody hears at all
   const lately = now - (known.get(id)?.at ?? 0) < 20 * MIN;
-  if (had && now - had.at < (had.all.length || !lately ? KEEP : 75_000)) return had.all;
+  const landing = !!soon && used < DAY_CAP * 0.7 && !!had?.all.some((p) => !p.ground && soon(p));
+  if (had && now - had.at < (landing ? 55_000 : had.all.length || !lately ? KEEP : 75_000)) return had.all;
   const today = new Date(now).toISOString().slice(0, 10);
   if (day !== today) { day = today; used = 0; }
   let all: Plane[] = [], failed: unknown = null;

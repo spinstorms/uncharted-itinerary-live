@@ -1,8 +1,8 @@
 // Supabase Edge Function: plane-position
 // Where a plane is right now, for the shared flight page and the app (Oliver, 26 Dec 2026: "use it to enhance the other
 // data or provide more live updates"). Free: airline codes from adsbdb.com, positions from adsb.lol (ODbL), or when it hears nothing
-// from another network (_shared/heard.ts); "source" names the one that heard it, credited where it is shown. No paid lookups: answers are kept in the memory of _shared/air.ts for four minutes, so
-// everyone following the same flight shares one look. The last answer of each flight number is saved (one row, written
+// from another network (_shared/heard.ts); "source" names the one that heard it, credited where it is shown. No paid lookups: answers are kept in the memory of _shared/air.ts for four minutes (one
+// minute for a plane within 150 km of landing, so the map shows it going round), so everyone following the same flight shares one look. The last answer of each flight number is saved (one row, written
 // over each time; Oliver, 27 Dec 2026: "make sure that the last data is saved"). Nothing about who asks is kept.
 //   GET ?flight=EK4&ax=25.25&ay=55.36&bx=51.47&by=-0.45   (a = from, b = to; x = latitude, y = longitude)
 //   -> { status: "live", lat, lng, altM, kmh, track, ground, at, type, reg, trail: [[lat, lng], …] the line flown so far,
@@ -67,7 +67,7 @@ Deno.serve(async (req) => {
   if (!split(flight) || ![ax, bx].every((v) => Math.abs(v) <= 90) || ![ay, by].every((v) => Math.abs(v) <= 180)) return json({ error: "flight, ax, ay, bx and by are needed" }, 400);
   try {
     const a = { lat: ax, lng: ay }, b = { lat: bx, lng: by };
-    const p = (await planesOf(flight)).find((x) => onRoute(x, a, b));
+    const p = (await planesOf(flight, undefined, (x) => km(x, b) < 150)).find((x) => onRoute(x, a, b));
     const id = [flight, ...[ax, ay, bx, by].map((v) => v.toFixed(1))].join("|");
     if (!p) {
       const before = last.get(id) ?? await saved(id).catch(() => undefined);
