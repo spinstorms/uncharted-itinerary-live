@@ -1626,3 +1626,9 @@ Left: Claude Code on Oliver's Mac works through spinstorms/stayscore-app TEST_PL
 
 ### 2026-12-27: price chart check (branch price-check-dec27, waiting for review)
 - Removed 3 charts priced under another hotel's ID and 1 impossible week (scripts/price_year_build.py WRONG_HOTEL, WRONG_WEEKS). What still needs a person: data/reports/price-check-2026-12-27.md.
+
+### 2026-12-28: StayOdds 1.6.9 is live on Google Play, with Wear OS (scheduled Play check)
+- The public Play listing (checked 28 Dec ~12:55 UTC) shows "New in StayOdds 1.6.9" with Wear OS items, "Updated on 24 Dec 2026" and the Wear OS section (12 complications, 7 Tiles) in the description. On 27 Dec it still said 1.4.5. Phone and watch went out together (one submission).
+- stayodds-src/app/index.html, stayodds-src/guide/index.html and scripts/build_press.py now say 1.6.9 is out now with the Wear OS watch app (no more "with Google for review"; Wear OS "from 1.6.9", not 1.4.9). A 1.6.9 line was added to the press kit's CHANGES. iOS 1.4.9 history and screenshot captions left alone.
+- Press kit still has no current Android + Wear OS banner: assets/press/stayodds-149-android-wear-banner*.jpg says 1.4.9 and shows the old Home, so it was NOT added. A new banner is needed.
+- Android media emails: an up-to-date draft is in the scheduled-task session (not sent). Still to send from the laptop (hello@uncharteditinerary.com) once Oliver approves the recipient list. In-flight updates over messaging Wi-Fi on Android were left out of it: no real Android phone has been confirmed receiving one in flight yet (TEST_PLAN_19DEC.md item unticked).
