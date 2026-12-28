@@ -6,6 +6,7 @@ stayodds-src/compare/index.html holds a marker for each part; this fills them in
   SO_HOME_TODAY    Score of the Day, Hotels near you, where it is warm and dry this month, and one place's cheapest month
   SO_HOME_COMPARE  two real hotels with today's scores, side by side
   SO_HOME_MAP      every hotel as a dot on the map (assets/home-map.svg is written here too)
+  SO_HOME_FILMS    the four newest hotel films, from data/videos.json, which a workflow refreshes every two hours
   SO_HOME_AWARDS   Top 10, StayOdds Gold and StayOdds Recommended
   SO_HOME_PLACES   the destination guides as photos
 Looks: assets/stayodds-tiles.css. The month and the day's hotel are chosen in the browser by assets/stayodds-today.js, so a
@@ -120,6 +121,28 @@ def _count(dist: Path, page: str, words: str) -> str:
     return f"{m.group(1)} {words}" if m else ""
 
 
+def _films(by: dict[str, dict[str, Any]], sharp: dict[str, str], photos: Any, compute: Callable) -> str:
+    """the four newest full films of a hotel we score: the hotel's own photo, never people; the name opens the film"""
+    from build_home_content import reviews
+
+    slugs = reviews()[1]
+    v = json.loads((ROOT / "data" / "videos.json").read_text(encoding="utf-8"))
+    v = v if isinstance(v, list) else v["videos"]
+    tiles: list[str] = []
+    seen: set[str] = set()
+    for x in sorted(v, key=lambda x: x.get("publishedAt") or "", reverse=True):
+        h = by.get(slugs.get(x["id"], ""))
+        if not h or h["id"] in seen or x.get("isShort") is True or len(tiles) == 4:
+            continue
+        seen.add(h["id"])
+        imgs = _imgs(h, photos)
+        tiles.append(f'<a class="pt ht-film" href="{esc(x["url"])}" target="_blank" rel="noopener">{photo(sharp.get(h["id"]) or imgs[0], _saved(h))}'
+                     f'<span class="ht-play" aria-hidden="true"></span><span class="pt-plate"><b>{compute(h).get("greatStayOdds")}%</b></span>'
+                     f'<span class="pt-in"><span class="pt-t">{esc(h["name"].split(",")[0])}</span><span class="pt-s">{esc(h.get("location") or "")}</span></span></a>')
+    return ('<div class="ht-films-head"><h2>Our latest films</h2><a href="https://www.youtube.com/@TheUnchartedItinerary" target="_blank" rel="noopener">All films</a></div>'
+            f'<div class="ht-films">{"".join(tiles)}</div>') if len(tiles) == 4 else ""
+
+
 def write_home(dist: Path, hotels: list[dict[str, Any]], compute: Callable) -> None:
     home = dist / "index.html"
     text = home.read_text(encoding="utf-8")
@@ -178,6 +201,6 @@ def write_home(dist: Path, hotels: list[dict[str, Any]], compute: Callable) -> N
         f'<a class="pt" href="/destinations/{s}/">{photo(f"/assets/home/{cc}.webp")}<span class="pt-in"><span class="pt-t">{esc(n)}</span></span></a>'
         for s, n, cc in GUIDES if (dist / "destinations" / s).is_dir()) + "</div>"
 
-    for mark, part in (("TODAY", today), ("COMPARE", halves), ("AWARDS", awards), ("PLACES", places)):
+    for mark, part in (("TODAY", today), ("COMPARE", halves), ("FILMS", _films(by, sharp, photos, compute)), ("AWARDS", awards), ("PLACES", places)):
         text = text.replace(f"<!--SO_HOME_{mark}-->", part, 1)
     home.write_text(text, encoding="utf-8")

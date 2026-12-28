@@ -257,3 +257,11 @@ html .lt .lt-i:not(:first-child) .pt-t.is-long{font-size:14px;line-height:1.2}
 /* the strip under the score follows the plate's round corners */
 html .sh-plate .so3-gap{border-radius:0 0 22px 22px}
 @media(max-width:760px){html .sh-plate .so3-gap{border-radius:0 0 18px 18px}}
+
+/* home: the four newest films (28 Dec 2026) */
+.ht-films-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin:26px 0 12px}.ht-films-head h2{margin:0;font-size:28px;font-weight:800;letter-spacing:-.03em}.ht-films-head a{color:#C2410C;font-weight:700;font-size:16px;text-decoration:none}
+.ht-films{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-bottom:12px}
+.ht-films .pt{min-height:200px}.ht-films .pt-in{padding:60px 16px 16px}.ht-films .pt-t{font-size:20px}
+.ht-films .pt-plate{position:absolute;top:12px;inset-inline-end:12px;border-radius:14px}.ht-films .pt-plate b{font-size:22px;padding:7px 10px}
+.ht-play{position:absolute;z-index:1;top:12px;inset-inline-start:12px;width:46px;height:36px;border-radius:12px;background:#DA1F26}.ht-play::after{content:"";position:absolute;left:18px;top:10px;border-left:13px solid #fff;border-top:8px solid transparent;border-bottom:8px solid transparent}
+@media(min-width:900px){.ht-films{grid-template-columns:repeat(4,minmax(0,1fr))}.ht-films .pt{min-height:250px}}
