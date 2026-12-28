@@ -171,3 +171,5 @@ Compare in the share card layout shipped OTA (Mac Claude, 24 Dec)
 - 2026-12-27 23:22 · Claude Code (Mac) "app main": DONE, released: privacy/index.html (what is around a hotel); stayscore-app Explore, hotel pages, Trips, Home, map colours. IN USE next: four online helpers write only data/reviews-found/*.json and data/reports/ratings-check-2026-12-27.md on their own branches (reviews-found-a, -b, -c, -ratings); "app main" checks and merges them.
 
 - 2026-12-28 00:37 · Claude Code (Mac) "app main": DONE, released: assets/deals/ (new: makers own product pictures for the app Deals page)
+
+- 2026-12-28 00:50 · Claude Code (Mac) "app main": DONE, released: assets/places/ (new: bright photos of the cities you land in, for the app)
