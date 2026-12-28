@@ -15,7 +15,12 @@
   // e=1: found on the website while it was in the air. Nobody told us when it left, so that is never shown, and the landing
   // time comes from the plane itself
   var est = q.get('e') === '1';
-  if (!q.get('f')) { location.replace('/flight-tracker/'); return; }
+  // ?n=QF1&a=SYD&b=SIN[&d=2026-12-29]: found on the website, and nobody could tell the times for free. The route is enough to
+  // follow it: the map, the way it flies, and the plane itself as soon as it is heard (Oliver, 28 Dec 2026). The number is under
+  // n and not f, as f opens the app, and the app needs the times. No day: today's
+  var bare = !!q.get('n') && !q.get('f'), day = /^\d{4}-\d{2}-\d{2}$/.test(q.get('d') || '') ? q.get('d') : '', gate = false;
+  if (bare) fl = q.get('n').toUpperCase();
+  if (!q.get('f') && !bare) { location.replace('/flight-tracker/'); return; }
   var okFlight = /^[A-Z0-9]{2}\d{1,4}[A-Z]?$/.test(fl);
   // the page's own words (assets/flight/words.json), in the language chosen on the website, else the phone's
   var CODES = ['es', 'pt-BR', 'fr', 'de', 'it', 'ar', 'ja', 'id', 'fa', 'zh-Hans', 'ko'], LANG = '', W = {};
@@ -25,7 +30,7 @@
   var T = function (k) { return W[k] || k; };
   function words() {
     if (CODES.indexOf(LANG) < 0) return Promise.resolve();
-    return get('/assets/flight/words.json?v=13').then(function (d) {
+    return get('/assets/flight/words.json?v=14').then(function (d) {
       W = (d && d[LANG]) || {};
       document.documentElement.lang = LANG; if (LANG === 'ar' || LANG === 'fa') document.documentElement.dir = 'rtl';
       document.title = T(document.title);
@@ -34,7 +39,7 @@
   }
   function get(u) { return fetch(u).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }); }
   function bad() { words().then(function () { $('bad').hidden = false; }); }
-  if (!okFlight || !/^[A-Z]{3}$/.test(A) || !/^[A-Z]{3}$/.test(B) || !(arr0 > dep0) || arr0 - dep0 > 30 * HOUR) return bad();
+  if (!okFlight || !/^[A-Z]{3}$/.test(A) || !/^[A-Z]{3}$/.test(B) || (!bare && (!(arr0 > dep0) || arr0 - dep0 > 30 * HOUR))) return bad();
   var URL_BASE = 'https://yfupehkygkkccybefuam.supabase.co/functions/v1/flight-status', KEY = 'sb_publishable_uOxstpHWaiYEhRUnmKY4hg_o_30iq0U';
   var HERE = Intl.DateTimeFormat().resolvedOptions().timeZone;
   var fmt = function (ms, zone, o) { o.timeZone = zone; return new Intl.DateTimeFormat(LANG, o).format(ms); };
@@ -101,13 +106,13 @@
     if (toGo > 8 * HOUR || toLand <= -60 * MIN) return null;
     if (toLand <= 10 * MIN) return 'E';
     // in the air our server looks for the plane itself, free, so it is asked all the way (the paid looks are its own business)
-    if (part >= .4 && part <= .6 && !few) return 'M';
+    if (part >= .4 && part <= .6) return 'M';
     return toGo > 2 * HOUR ? 'A' : toGo > 90 * MIN ? 'B' : toGo > 45 * MIN ? 'C' : toGo > 0 ? 'G' : toGo > -15 * MIN ? 'H' : 'D';
   }
   var asking = false, held = [];
   function ask() {
     var o = now(), w = look(o);
-    if (typed || est || !w || (few && 'AGDE'.indexOf(w) < 0) || asking || document.hidden) return;
+    if (bare || typed || est || !w || asking || document.hidden) return;
     var toAir = Date.now() >= o.dep, order = 'ABCGHDME', old = seen && Date.now() - seen.at >= 10 * MIN;
     var again = old && ((w === 'G' && !(live && live.depart.gate)) || ((w === 'H' || w === 'D') && !o.off) || (w === 'E' && !o.landed) || (toAir && !o.landed) || !!(live && live.airports));
     if (seen && order.indexOf(seen.w) >= order.indexOf(w) && !again) return;
@@ -129,6 +134,7 @@
   /* where the plane really is, free, from adsb.lol through our own server (plane-position): every five minutes in the air */
   var real = null, realAsked = 0, asking2 = false, missed = 0;
   function findPlane() {
+    if (bare) return seek();
     var o = now(), n = Date.now();
     // landed: one look, for the plane and the way it came. Not heard for a while: asked a little sooner
     if (document.hidden || o.cancelled || (o.landed && (real || realAsked)) || n < o.dep - 5 * MIN || n > o.arr + 90 * MIN || n - realAsked < (missed && missed < 4 ? 1.5 : real && n - real.at > 6 * MIN ? 2 : 5) * MIN) return;
@@ -141,6 +147,50 @@
       if (ok && !(real && real.at > p.at)) { real = p; overCode(); try { localStorage.setItem(KEYS.replace('so-flight-', 'so-flight-plane-'), JSON.stringify({ at: Date.now(), data: p })); } catch (e) {} }
       draw();
     });
+  }
+  /* no times (bare): the plane is asked for by itself, then the day's times once more, as somebody in the app may have looked them
+     up by now. The plane, once heard, says when it left and about when it lands (est), and the page goes on as with any other */
+  function noon(d) { return moment(d, '12:00', a[4]); }
+  function fits(p) {
+    var left = p.at - (C0().distKm({ lat: a[0], lng: a[1] }, p) / 850 + .25) * HOUR;
+    // the number flies every day: only the plane that left on the day asked for, give or take a late night
+    return !q.get('d') || Math.abs(left - noon(day)) < 16 * HOUR ? left : null;
+  }
+  function dayLine() { put('day', fmt(day ? noon(day) : dep0, a[4], { weekday: 'long', day: 'numeric', month: 'long' })); }
+  function C0() { return window.SOFlight; }
+  function heard(p) {
+    var left = fits(p); if (left == null) return;
+    if (p.ground && C0().distKm({ lat: a[0], lng: a[1] }, p) < 12) { gate = true; return; }
+    real = p; overCode(); est = true; bare = false; dep0 = left; if (!q.get('d')) { day = iso(left, a[4]); dayLine(); } arr0 = p.at + (p.ground ? 0 : C0().distKm(p, { lat: b[0], lng: b[1] }) / 850 + .3) * HOUR;
+  }
+  function seek() {
+    var n = Date.now(), start = noon(day) - 12 * HOUR;
+    if (document.hidden || asking2 || n - realAsked < (missed < 4 ? 1.5 : 5) * MIN) return;
+    var first = !realAsked, air = n > start - 3 * HOUR && n < start + 48 * HOUR;
+    if (!first && !air) return;
+    realAsked = n; asking2 = true;
+    (air ? get(URL_BASE.replace('flight-status', 'plane-position') + '?flight=' + fl + '&ax=' + a[0] + '&ay=' + a[1] + '&bx=' + b[0] + '&by=' + b[1]) : Promise.resolve(null)).then(function (p) {
+      missed++;
+      if (p && p.status === 'live' && n - p.at < 3 * HOUR) { gate = false; heard(p); }
+      if (!bare || !first) return;
+      return fetch(URL_BASE + '?mode=schedule&free=1&flight=' + fl + '&date=' + day, { headers: { apikey: KEY, Authorization: 'Bearer ' + KEY } }).then(function (r) { return r.ok ? r.json() : null; }).then(timed);
+    }).catch(function () {}).then(function () { asking2 = false; draw(); if (!bare) { ask(); findPlane(); } });
+  }
+  function timed(j) {
+    var l = j && j.status === 'schedule' ? (j.legs || []).concat(j.departTime ? [{ fromCode: j.fromCode, toCode: j.toCode, departTime: j.departTime, arriveTime: j.arriveTime, date: day }] : []).filter(function (x) { return x.fromCode === A && x.toCode === B && x.date === day && x.departTime && x.arriveTime; })[0] : null;
+    if (!l) return;
+    // the landing day: the first on which the flight is long enough for the distance (as in find.js)
+    var d = moment(day, l.departTime, a[4]), far = C0().distKm({ lat: a[0], lng: a[1] }, { lat: b[0], lng: b[1] });
+    for (var i = -1; i <= 2; i++) {
+      var u = moment(new Date(Date.parse(day + 'T12:00:00Z') + i * 864e5).toISOString().slice(0, 10), l.arriveTime, b[4]), m = (u - d) / MIN;
+      if (m >= Math.max(15, far / 1150 * 60)) { if (m <= far / 480 * 60 + 150) { dep0 = d; arr0 = u; bare = false; real = null; realAsked = 0; missed = 0; opens(); } return; }
+    }
+  }
+  /* a clock time at an airport, as a moment (as in find.js) */
+  function moment(day, time, zone) {
+    var want = Date.parse(day + 'T' + time + ':00Z'), ms = want;
+    for (var i = 0; i < 3; i++) ms += want - Date.parse(iso(ms, zone) + 'T' + clock(ms, zone) + ':00Z');
+    return ms;
   }
   /* country outlines, to say what the plane is over: fetched once, only when a plane is really heard */
   var overAsked = false;
@@ -256,6 +306,7 @@
 
   /* where the flight is now: 0 at the gate, 1 landed */
   function where() {
+    if (bare) return { o: { late: 0, arrLate: 0 }, n: Date.now(), up: false, off: false, down: false, part: 0 };
     var o = now(), n = Date.now(), up = n >= o.dep && (o.off || !live || n >= o.dep + 90 * MIN), down = o.landed || n >= o.arr + (live || o.told ? 20 * MIN : 0);
     if (o.cancelled) up = down = false;
     var p = o.cancelled || o.landed ? null : plane();
@@ -280,7 +331,7 @@
     $('bar').firstElementChild.style.width = s.part * 100 + '%'; $('bar').firstElementChild.style.background = tone(s);
     $('far').hidden = s.o.cancelled || s.o.diverted; $('how').hidden = s.o.cancelled;
     // in the air, asked, and nobody near enough to hear it (QF2 over central Asia): say so, as nothing else can be shown
-    var H = s.up && realAsked && !asking2 ? 'No receiver can hear the plane just now, so the map shows where its times put it.' : 'The plane\'s place is worked out from its times.';
+    var H = bare || (est && !s.pos && !s.down) ? 'The plane shows here by itself as soon as it is heard.' : s.up && realAsked && !asking2 ? 'No receiver can hear the plane just now, so the map shows where its times put it.' : 'The plane\'s place is worked out from its times.';
     if (s.pos) {
       var ago = Math.max(0, Math.round((Date.now() - real.at) / MIN));
       put('how', (ago < 1 ? T('Sent by the plane just now, heard by {source}.') : T(ago === 1 ? 'Sent by the plane 1 minute ago, heard by {source}.' : 'Sent by the plane {n} minutes ago, heard by {source}.').replace('{n}', ago)).replace('{source}', real.source || 'adsb.lol') + ' ' + T('On the map, the solid colour is the way it really flew, the paler part is where nobody could hear it, and white is the likely way ahead.') + (live && live.arrive.by === 'plane' ? ' ' + T('Landing time worked out from where the plane is.') : ''));
@@ -330,7 +381,41 @@
     path.plane.style.transform = 'rotate(' + Math.atan2(u.y - v.y, u.x - v.x) * 180 / Math.PI + 'deg)';
   }
 
+  /* the app opens a flight by its times, so without them there is only the way to get the app */
+  function opens() {
+    var no = !(dep0 > 0) || est || bare, t = function (ms) { return Math.round(ms / MIN).toString(36); };
+    $('open').hidden = no; $('why').hidden = no; $('free').hidden = !no;
+    if (!no) $('open').href = 'stayodds://flights?f=' + fl + '&a=' + A + '&b=' + B + '&t=' + t(dep0) + '&u=' + t(arr0);
+  }
+  /* nobody has told us the times and the plane is not heard: the route, and what time it is at both ends */
+  function drawBare() {
+    var n = Date.now(), later = n < noon(day) - 15 * HOUR;
+    put('label', T(gate ? 'Waiting to take off' : later ? 'Not in the air yet' : !realAsked || (asking2 && !missed) ? 'Looking for the plane…' : "We can't hear the plane just now"));
+    $('label').className = 'big'; $('tiles').hidden = $('chip').hidden = true;
+    [a, b].forEach(function (ap, i) { put('p' + i, ap[2]); put('t' + i, clock(n, ap[4])); lines('s' + i, [T('Local time now')]); });
+    var s = where(); map(0); far(s); put('about', '');
+  }
+  /* one number, two flights (QF1 goes on from Singapore to London): the other parts, each with a page of its own */
+  function parts() {
+    get('/assets/flight/stops/' + fl.slice(0, 2) + '.json').then(function (d) {
+      var way = ((d && d[fl.slice(2)]) || '').split('|').map(function (x) { return x.split(' '); }).filter(function (t) { return t.some(function (x, i) { return x === A && t[i + 1] === B; }); })[0];
+      if (!way || way.length < 3) return;
+      Promise.all(way.map(function (c) { return get('/assets/flight/airports/' + c[0] + '.json').then(function (x) { return x && x[c]; }); })).then(function (p) {
+        var here = way.map(function (x, i) { return x === A && way[i + 1] === B; }).indexOf(true);
+        way.slice(1).forEach(function (c, i) {
+          if (i === here || !p[i] || !p[i + 1]) return;
+          var e = document.createElement('a'); e.href = '/flight/?n=' + fl + '&a=' + way[i] + '&b=' + c;
+          e.textContent = T(i > here ? 'Next: {route}' : 'Before: {route}').replace('{route}', p[i][5] + ' ' + T('to') + ' ' + p[i + 1][5]); $('parts').appendChild(e);
+        });
+        $('parts').hidden = !$('parts').firstChild;
+      });
+    });
+  }
+
   function draw() {
+    document.querySelector('main').classList.toggle('bare', bare);
+    if (bare) return drawBare();
+    $('chip').hidden = false;
     var s0 = where(), o = s0.o, n = s0.n, up = s0.off, down = s0.down;
     // still at the gate or taxiing after its time
     var wait = !down && !up && n >= o.dep;
@@ -344,7 +429,7 @@
     var late = up || down ? o.arrLate : o.late, text, cls = 'ok';
     if (o.cancelled) { text = 'Cancelled'; cls = 'bad'; }
     else if (o.diverted) { text = 'Diverted'; cls = 'bad'; }
-    else if (!live && !(o.told && up)) { text = s0.pos ? 'In the air' : 'Timetable'; cls = s0.pos ? 'ok' : ''; }
+    else if (!live && !(o.told && up)) { text = s0.pos ? 'In the air' : 'Timetable'; cls = s0.pos ? 'ok' : ''; if (est && !s0.pos && up && real) text = T('Last heard {n} minutes ago').replace('{n}', Math.round((n - real.at) / MIN)); }
     else if (late >= 5) { text = (late >= 60 ? Math.floor(late / 60) + 'h ' + (late % 60) + 'm' : late + 'm') + ' late'; cls = 'late'; }
     else if (late <= -5) text = -late + 'm early';
     else text = 'On time';
@@ -354,7 +439,7 @@
       put('p' + i, ap[2]); put('t' + i, est && !i ? '' : (est ? '≈' : '') + clock(est ? Math.round(ms / 3e5) * 3e5 : ms, ap[4]));
       var w = $('w' + i), show = !est && clock(ms, ap[4]) !== clock(was, ap[4]);
       w.hidden = !show; if (show) { w.textContent = T('was') + ' '; var s = document.createElement('s'); s.textContent = clock(was, ap[4]); w.appendChild(s); }
-      var list = [fmt(ms, ap[4], { weekday: 'short', day: 'numeric', month: 'short' })];
+      var list = [fmt(est && !i && day ? noon(day) : ms, ap[4], { weekday: 'short', day: 'numeric', month: 'short' })];
       if (!(est && !i) && clock(ms, HERE) !== clock(ms, ap[4])) list.push(clock(est ? Math.round(ms / 3e5) * 3e5 : ms, HERE) + ' ' + T('your time'));
       lines('s' + i, list.concat(info.filter(Boolean)));
     };
@@ -368,13 +453,14 @@
   Promise.all([get('/assets/flight/airports/' + A[0] + '.json'), get('/assets/flight/airports/' + B[0] + '.json'), words()]).then(function (r) {
     a = r[0] && r[0][A]; b = r[1] && r[1][B];
     if (!a || !b) return bad();
-    date = iso(dep0, a[4]); KEYS = 'so-flight-' + fl + '|' + date;
+    if (bare && !day) day = iso(Date.now(), a[4]);
+    date = bare ? day : iso(dep0, a[4]); KEYS = 'so-flight-' + fl + '|' + date + (bare ? A : '');
     try { for (var i = localStorage.length - 1; i >= 0; i--) { var k = localStorage.key(i); if (k && k.indexOf('so-flight-') === 0) { var v = JSON.parse(localStorage.getItem(k)); if (k === KEYS) { seen = v; live = v.data || null; } else if (Date.now() - v.at > 48 * HOUR) localStorage.removeItem(k); } } } catch (e) {}
     // what the plane last sent, kept from the last look, so opening the page again never starts empty
-    try { var had = JSON.parse(localStorage.getItem(KEYS.replace('so-flight-', 'so-flight-plane-')) || 'null'); if (had && had.data && Date.now() - had.data.at < 3 * HOUR) { real = had.data; overCode(); } } catch (e) {}
+    if (!bare) try { var had = JSON.parse(localStorage.getItem(KEYS.replace('so-flight-', 'so-flight-plane-')) || 'null'); if (had && had.data && Date.now() - had.data.at < 3 * HOUR) { real = had.data; overCode(); } } catch (e) {}
     var air = fl.slice(0, 2), num = air + ' ' + fl.slice(2).replace(/^0+(?=\d)/, '');
     put('num', num); $('num').setAttribute('translate', 'no');
-    put('day', fmt(dep0, a[4], { weekday: 'long', day: 'numeric', month: 'long' }));
+    dayLine();
     var h1 = $('title'); h1.textContent = ''; [a[5], ' ' + T('to') + ' ', b[5]].forEach(function (x, i) { var s = document.createElement('span'); s.textContent = x; if (i !== 1) s.setAttribute('translate', 'no'); h1.appendChild(s); });
     document.title = num + ' ' + a[5] + ' ' + T('to') + ' ' + b[5] + ' · StayOdds';
     $('logo').onload = function () { $('plate').hidden = false; };
@@ -391,7 +477,7 @@
       if (d && d[b[3]]) return show('/assets/flight/places/' + b[3] + '.webp', d[b[3]]);
       return get('/data/country-photos.json').then(function (w) { if (w && w[b[3]]) show('/assets/country-photos/' + b[3] + '.jpg', w[b[3]], w[b[3]].place); });
     });
-    $('open').href = 'stayodds://flights?f=' + fl + '&a=' + A + '&b=' + B + '&t=' + q.get('t') + '&u=' + q.get('u');
+    opens(); parts();
     $('state').hidden = $('side').hidden = false;
     $('share').onclick = function () {
       var u = location.origin + location.pathname + location.search, t = document.title;

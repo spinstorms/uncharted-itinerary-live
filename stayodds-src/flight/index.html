@@ -34,6 +34,9 @@
     .plate { background: #fff; border-radius: 10px; padding: 7px 11px; display: inline-flex; align-items: center; }
     .plate img { display: block; height: 20px; width: auto; max-width: 130px; object-fit: contain; }
     h1 { font-size: clamp(32px, 9.4vw, 46px); line-height: 1.04; letter-spacing: -.025em; margin: 12px 0 0; font-weight: 900; text-shadow: 0 2px 16px rgba(0,0,0,.5); overflow-wrap: anywhere; }
+    .parts { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 14px; } .parts a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 999px; background: #fff; color: #14204F; font-size: 16px; font-weight: 800; text-decoration: none; box-shadow: 0 4px 16px rgba(0,0,0,.25); }
+    .bare .gplane, .bare .plane { visibility: hidden; } .bare .label, .big { max-width: 15em; }
+    .free { margin: 0; font-size: 18px; line-height: 1.4; font-weight: 800; }
     .state { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 14px; margin-top: 20px; }
     .label { font-size: 16px; font-weight: 700; color: #fff; text-shadow: 0 1px 8px rgba(0,0,0,.6); }
     .tiles { display: flex; align-items: flex-end; gap: 4px; margin-top: 8px; direction: ltr; }
@@ -144,6 +147,7 @@
     <section class="top">
       <div class="flight"><span class="plate" id="plate" hidden><img id="logo" alt="" /></span><span id="num"></span><span id="day"></span></div>
       <h1 id="title" data-t>Follow this flight</h1>
+      <div class="parts" id="parts" hidden></div>
       <div class="state" id="state" hidden>
         <div><div class="label" id="label"></div><div class="tiles" id="tiles" role="timer"></div></div>
         <div class="chip" id="chip"></div>
@@ -168,7 +172,8 @@
       <a class="btn" id="open" href="#" data-t>Follow it in the StayOdds app</a>
       <button class="sharef" id="share" type="button" data-t>Share this flight</button>
       <div class="foot">
-      <p class="note why" data-t>In the app it joins your Family flights and your Home Screen widget.</p>
+      <p class="free" id="free" hidden data-t>This website only uses free flight searches. The app can look up the times and gate for this flight.</p>
+      <p class="note why" id="why" data-t>In the app it joins your Family flights and your Home Screen widget.</p>
       <div class="row">
         <a href="https://apps.apple.com/app/id6839838086" target="_blank" rel="noopener">App Store</a>
         <a href="https://play.google.com/store/apps/details?id=com.stayodds.app" target="_blank" rel="noopener">Google Play</a>
@@ -189,6 +194,6 @@
     })();
   </script>
   <script src="/assets/flight/core.js?v=4"></script>
-  <script src="/assets/flight/page.js?v=17"></script>
+  <script src="/assets/flight/page.js?v=18"></script>
 </body>
 </html>
