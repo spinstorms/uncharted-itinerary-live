@@ -7,6 +7,8 @@ Everything is computed from the directory at build time:
 """
 from __future__ import annotations
 
+from count_sync import over_thousands
+
 import json
 import re
 import statistics as st
@@ -617,11 +619,12 @@ def write_insights(dist: Path, hotels: list[dict[str, Any]], template: str, comp
         "waterBars": _sec(brands=[w["brand"] for w in d["water"]]),
         "valueList": _sec([x["id"] for x in d["value"]]),
     }
-    # four big photos for the hero: guests' favourites with a photo
-    data["heroPhotos"] = [photos[f["id"]] for f in d["favourites"] if f["id"] in photos][:4]
+    # the hero's big photos: the full-size one (scripts/sharp_photos.py), not the small list picture stretched
+    sharp = json.loads((ROOT / "data" / "sharp-photos.json").read_text())
+    data["heroPhotos"] = {f["id"]: u for f in d["favourites"][:8] if (u := sharp["same"].get(f["id"]) or sharp["other"].get(f["id"]))}
     page = (page.replace("__DATA__", json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/"))
             .replace("__DATE__", datetime.now(timezone.utc).strftime("%-d %B %Y"))
-            .replace("__NHOTELS__", f"{d['n']:,}")
+            .replace("__NHOTELS__", over_thousands(d["n"]))
             .replace("__NSCATTER__", f"{len(d['scatter']):,}")
             .replace("__BRAND_NOTE__", brand_note)
             .replace("__TIER_NOTE__", tier_note)

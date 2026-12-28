@@ -148,7 +148,7 @@ def write_trips(dist: Path, shell_html: str) -> list[str]:
         ".tb-summary,.tb-stop,.tb-budget,.tb-empty,.tb-empty-stops{background:#FFFFFF!important;border-color:#DFCFC0!important;box-shadow:0 8px 22px rgba(27,26,23,.05)}"
         ".tb-live-pill{display:inline-flex;align-items:center;gap:5px;padding:4px 10px;border-radius:999px;background:#DCFCE7;border:1px solid #86EFAC;color:#166534;font-size:12px;font-weight:800}"
         ".tb-live-pill.is-loading{background:#FFF4EC;border-color:#F2D7C3;color:#9A3412}"
-        ".tb-btn-live{padding:10px 15px;border-radius:14px;font-size:13px;font-weight:800;cursor:pointer;border:1.5px solid #16A34A;background:#ECFDF5;color:#166534}"
+        ".tb-btn-live{padding:10px 15px;border-radius:14px;font-size:13px;font-weight:800;cursor:pointer;border:1.5px solid #E8501A;background:#FFFFFF;color:#C2410C}"
         ".tb-btn-live:disabled{opacity:.55;cursor:wait}"
         "\n</style>"
     )
@@ -163,7 +163,7 @@ def write_trips(dist: Path, shell_html: str) -> list[str]:
     )
     foot_part = foot_part.replace(
         "</body>",
-        leaflet_tag + '  <script src="/assets/stayodds-trips.js?v=9" defer></script>\n</body>',
+        leaflet_tag + '  <script src="/assets/stayodds-trips.js?v=10" defer></script>\n</body>',
         1,
     )
 
@@ -181,7 +181,7 @@ def write_trips(dist: Path, shell_html: str) -> list[str]:
     <section class="tb-summary" aria-label="About the StayOdds Trip Planner" style="margin-top:28px;">
       <div class="tb-kicker">How Trip Planning Works on StayOdds</div>
       <h2 style="margin:0;font-size:20px;font-weight:800;color:#1B1A17;">Map Multi-Hotel Luxury Itineraries With Real StayOdds Scores</h2>
-      <p style="margin:0;font-size:14.5px;line-height:1.68;color:#4A443C;">Luxury trips rarely stop at a single hotel &mdash; whether you are pairing Bangkok with Koh Samui, Tokyo with Kyoto and Okinawa, or splitting a Maldives escape across two atolls. The StayOdds Trip Planner lets you combine any of our 3,967 luxury properties onto one satellite route map, track your average trip StayOdds percentage, estimate nightly room and transfer budgets, and export your confirmed stops straight to Apple or Google Calendar (.ics).</p>
+      <p style="margin:0;font-size:14.5px;line-height:1.68;color:#4A443C;">Luxury trips rarely stop at a single hotel, whether you are pairing Bangkok with Koh Samui, Tokyo with Kyoto and Okinawa, or splitting a Maldives escape across two atolls. The StayOdds Trip Planner lets you combine any of our luxury hotels onto one satellite route map, track your average trip StayOdds percentage, estimate nightly room and transfer budgets, and export your confirmed stops straight to Apple or Google Calendar (.ics).</p>
       <p style="margin:0;font-size:14.5px;line-height:1.68;color:#4A443C;">Every hotel added to your itinerary carries its verified guest consensus, official award status, and (where we have personally stayed) our six-category scorecard covering Value, Room, Facilities, Resort Feel, Food, and Service &amp; Communication. Start from a popular regional guide or review our <a href="/methodology/" style="color:#C2410C;font-weight:700;">scoring methodology</a>:</p>
       <div class="tb-meta-row" style="margin-top:4px;">
         <a class="tb-stat-pill" href="/destinations/thailand/" style="text-decoration:none;">Thailand Luxury Hotels &rarr;</a>
@@ -200,7 +200,7 @@ def write_trips(dist: Path, shell_html: str) -> list[str]:
         <h3>Pick Hotels</h3>
         <button type="button" id="tbPickerClose" class="tb-btn-primary">Done</button>
       </div>
-      <input type="search" id="tbPickerSearch" class="tb-inp" placeholder="Search 3,967 luxury hotels, cities, brands…" />
+      <input type="search" id="tbPickerSearch" class="tb-inp" placeholder="Search over 4,000 hotels, cities, brands…" />
       <div id="tbPickerList" class="tb-pick-list"></div>
     </div>
   </div>

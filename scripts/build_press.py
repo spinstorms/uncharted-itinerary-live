@@ -61,7 +61,7 @@ CSS = """
 
 FEATURES = [
     ("One honest score", "Every hotel gets a StayOdds %: the odds you'll have a great stay, built from verified guest reviews, published critics, major awards and our own filmed stays. Tap any score to see exactly how it was made."),
-    ("{n:,} luxury hotels", "MICHELIN Keys, World's 50 Best, LA LISTE and Travel + Leisure winners on a 3D globe, filterable by brand, price, month and type of stay (overwater villas, safari lodges, ski, ryokans…)."),
+    ("Over {n:,} luxury hotels", "MICHELIN Keys, World's 50 Best, LA LISTE and Travel + Leisure winners on a 3D globe, filterable by brand, price, month and type of stay (overwater villas, safari lodges, ski, ryokans…)."),
     ("Head to head", "Put two or three hotels side by side and StayOdds says which wins and why, then share it as a picture card."),
     ("Prices for your dates on the map", "Pick your dates and every hotel on the map shows its live price a night. Keep only the ones under your budget, and see the same prices in search."),
     ("Trip planner with live prices", "Build a multi-stop trip with hotels, flights, seaplanes and transfers on one map and timeline, with live room prices for your dates and a score for the whole trip. Fly My Trip replays it as a 3D flyover."),
@@ -277,7 +277,7 @@ def write_press(dist: Path, hotels: list[dict[str, Any]], template: str) -> list
         except Exception:
             pass
     title = "StayOdds press kit"
-    desc = f"StayOdds: Hotel + Flight Tracker. One honest score for {n // 1000:,},000+ luxury hotels, with live prices for your dates, trips planned in a sentence, and apps for iPhone, iPad, Apple Watch, Android phones and Android foldables. Facts, screenshots, logos and contact."
+    desc = f"StayOdds: Hotel + Flight Tracker. One honest score for over {n // 1000:,},000 luxury hotels, with live prices for your dates, trips planned in a sentence, and apps for iPhone, iPad, Apple Watch, Android phones and Android foldables. Facts, screenshots, logos and contact."
     head = re.sub(r"<title>.*?</title>", f"<title>{esc(title)} | StayOdds</title>", head, flags=re.S)
     head = re.sub(r'(<meta name="description" content=")[^"]*(")', lambda m: m.group(1) + esc(desc) + m.group(2), head)
     head = re.sub(r'(<link rel="canonical" href=")[^"]*(")', lambda m: m.group(1) + f"{SITE}/press/" + m.group(2), head)
@@ -330,7 +330,7 @@ def write_press(dist: Path, hotels: list[dict[str, Any]], template: str) -> list
         'Tap the plane on the map for every flight on a globe (a map on Android), open any hotel to see <b>how its score was made</b>, and use the same Settings page '
         'to play the <b>demo flight</b> on your Lock Screen and Dynamic Island (in your notifications on Android). Hide the demo there any time, or bring it back.</div>'
         "<h2>What it does</h2>"
-        f'<div class="pk-feat">{"".join(f"<div><strong>{esc(t)}</strong><p>{esc(d)}</p></div>" for t, d in ((t.replace("{n:,}", f"{n // 1000:,},000+"), d) for t, d in FEATURES))}</div>'
+        f'<div class="pk-feat">{"".join(f"<div><strong>{esc(t)}</strong><p>{esc(d)}</p></div>" for t, d in ((t.replace("{n:,}", f"{n // 1000:,},000"), d) for t, d in FEATURES))}</div>'
         "<h2>Screens from 1.4.3</h2>"
         f'<div class="pk-shots">{"".join(f"<figure><a href=/assets/app-page/framed-143/{full}{f} target=_blank rel=noopener><img src=/assets/app-page/framed-143/{f}?v=1 width={w} height={h} loading=lazy alt=\"{esc(c)}\"><figcaption>{esc(c)}<small>Full size</small></figcaption></a></figure>" for f, w, h, full, c in SHOTS_143)}</div>'
         "<h2>New screens in 1.4.1</h2>"

@@ -209,7 +209,7 @@ def pair_slug(a: dict[str, Any], b: dict[str, Any]) -> str:
 CSS = """
 <style>
 .mu-vs{display:grid;grid-template-columns:1fr auto 1fr;gap:14px;align-items:stretch;margin:18px 0}
-.mu-h{position:relative;border-radius:18px;overflow:hidden;background:linear-gradient(135deg,#0f766e,#0b2540);min-height:220px;color:#fff;text-decoration:none;display:block;box-shadow:0 6px 22px rgba(15,23,42,.14)}
+.mu-h{position:relative;border-radius:18px;overflow:hidden;background:#3A342F;min-height:220px;color:#fff;text-decoration:none;display:block;box-shadow:0 6px 22px rgba(15,23,42,.14)}
 .mu-h .co-ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .mu-h:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.05) 30%,rgba(0,0,0,.8))}
 .mu-h .mu-t{position:absolute;left:14px;right:14px;bottom:12px;z-index:1}

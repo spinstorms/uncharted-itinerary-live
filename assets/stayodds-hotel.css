@@ -3,6 +3,10 @@
 .detail-hero-body{order:1;background:transparent!important;border:0!important;border-radius:0!important;padding:0!important;color:#1B1A17!important;display:flex;flex-direction:column;justify-content:space-between;gap:12px}
 .detail-hero-media{order:2;display:flex;flex-direction:column;gap:10px;justify-content:center}
 .detail-hero-media .yt-stage{border-radius:22px!important;overflow:hidden!important;box-shadow:0 10px 26px rgba(27,26,23,.12)!important}
+/* two boxes side by side: guests green, critics and writers near-black (DESIGN.md in the app) */
+html .detail-two-col .detail-panel:first-child{border-top-color:#0F7A5C;background:#FFFFFF}
+html .detail-two-col .detail-panel:last-child{border-top-color:#3A342F;background:#FFFFFF}
+html .detail-two-col .detail-panel:last-child .detail-bar-fill{background:#3A342F}
 .detail-hero-badges{display:flex;flex-wrap:wrap;gap:6px;margin-top:2px}
 .detail-hero-badges .tag{background:#FFFFFF!important;color:#4A443C!important;border:1px solid #F2D7C3!important;border-radius:999px!important;font-weight:800!important;font-size:11.5px!important;padding:4px 11px!important}
 .detail-hero-badges .tag-accent{background:#FFFFFF!important;color:#C2410C!important}
@@ -126,7 +130,8 @@
 .so2-near-bar i{display:block;height:100%;border-radius:99px;background:#A59687}
 .so2-near-row.is-me .so2-near-bar i{background:#E8501A}
 .so2-near-meta{font-size:11.5px;color:#574E45}
-.so2-brand-logo{display:block;max-height:30px;max-width:140px;width:auto;margin:6px 0 2px;object-fit:contain}
+.so2-brand-logo{display:block;align-self:flex-start;max-height:44px;max-width:150px;width:auto;height:auto;margin:6px 0 2px;object-fit:contain}
+.so2-brand-logo.is-pale{background:#141210;border-radius:9px;padding:7px 11px;max-height:52px}
 html{scroll-behavior:smooth}
 /* 5 Dec 2026 redesign (matches the app): grouped lists, scores first, StayOdds Gap on the photo, one More menu */
 .so3-stack{display:grid;gap:16px;margin:20px 0}
@@ -225,7 +230,7 @@ a.so-ge-tile:hover{background:#F0E8DD}
 
 /* the wall of scores (28 Dec 2026), the same colours and meaning as the app: ours orange, critics near-black, an award its owner's */
 .so-wall-sec{margin:26px 0 20px}
-/* the last row stretches to the edge, so one tile over never leaves a gap */
+/* the last row stretches to the edge; no_lone_tile() in build_stayodds_site.py keeps it from being one tile */
 .so-wall{display:flex;flex-wrap:wrap;gap:12px;margin-top:12px}
 .so-t{flex:1 1 calc(50% - 6px);min-width:0;box-sizing:border-box}
 .so-t{display:flex;flex-direction:column;justify-content:space-between;gap:16px;min-height:168px;padding:20px;border-radius:22px;text-decoration:none!important;color:#FFFFFF;transition:transform .16s ease-out}
@@ -245,5 +250,8 @@ a.so-t:active{transform:scale(.97)}
 .so-keys{display:flex;gap:8px;margin-top:14px}.so-medal svg{width:26px;height:26px;color:#C08A1E}
 .so-ourmark{display:inline-flex;align-items:center;gap:9px;font-size:20px!important;letter-spacing:-.4px!important;text-transform:none!important;color:#0F2B33!important}
 .so-ourmark img{border-radius:8px}.so-ourmark em{font-style:normal;color:#E8501A;margin-left:-9px}
-@media(min-width:900px){.so-t{flex-basis:calc(25% - 9px)}.so-t.is-ours{flex-basis:calc(50% - 6px)}}
+@media(min-width:900px){.so-t{flex-basis:calc(25% - 9px)}.so-t.is-ours{flex-basis:calc(50% - 6px)}.so-t.t3{flex-basis:calc(33.333% - 8px)}.so-t.t3.is-ours{flex-basis:calc(66.666% - 4px)}.so-t.t2{flex-basis:calc(50% - 6px)}}
+@media(min-width:600px) and (max-width:899px){.so-t.m3{flex-basis:calc(33.333% - 8px)}}
+.so-t.t1{flex-direction:row;align-items:center;justify-content:flex-start;gap:18px;min-height:0;padding:18px 22px}.so-t.t1 .so-tx{order:3}.so-t.t1 .so-tb,.so-t.t1 .so-tl{flex:none;max-width:45%}
+@media(max-width:599px){.so-t.p1{flex-direction:row;align-items:center;justify-content:flex-start;gap:16px;min-height:0;padding:16px 18px}.so-t.p1 .so-tx{order:3}.so-t.p1 .so-tb,.so-t.p1 .so-tl{flex:none;max-width:45%}}
 @media(max-width:420px){.so-t{padding:16px;min-height:150px}.so-t .so-tb{font-size:44px}.so-t.has-logo .so-tx b{font-size:18px}}

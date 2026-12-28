@@ -76,8 +76,8 @@ import {
   isVisitedProperty,
   fetchLiveHotelRates,
 } from "./stayodds-engine.js?v=14";
-import { didYouMeanHtml } from "./stayodds-suggest.js?v=1";
-import { word } from "./stayodds-compare-map.js?v=1";
+import { didYouMeanHtml } from "./stayodds-suggest.js?v=2";
+import { word } from "./stayodds-compare-map.js?v=2";
 import { TRAVEL_STYLES, matchesTravelStyle } from "./stayodds-categories.js?v=4";
 import { awardLinkAttrs, awardListHref, awardShortLabel, awardTag } from "./stayodds-awards.js?v=1";
 import { svgIcon, ytOverlay, ytWatchBtn, ytStaticOverlay } from "./stayodds-icons.js?v=2";
@@ -582,16 +582,20 @@ function getFilteredHotels() {
   return list;
 }
 
+/* the size of the whole directory is never pinned (Oliver, 28 Dec 2026): 4,344 reads "Over 4,000 hotels" */
+function overThousands(n) {
+  return `Over ${(Math.floor(n / 1000) * 1000).toLocaleString("en-GB")} hotels`;
+}
+
 function renderScopeTabs() {
   const container = qs("#mapScopeTabs");
   if (!container) return;
   const visitedCnt = state.hotels.filter(isVisitedProperty).length;
-  const globalCnt = state.hotels.length - visitedCnt;
 
   const tabs = [
-    { id: "all", label: `All Luxury Hotels (${state.hotels.length})` },
+    { id: "all", label: "All hotels" },
     { id: "visited", label: `My First-Hand Stays (${visitedCnt})` },
-    { id: "global", label: `Global Directory (${globalCnt})` },
+    { id: "global", label: "Global Directory" },
 
   ];
   for (const n of [3, 2, 1]) {
@@ -707,7 +711,7 @@ function renderRegionPills() {
         rawThumb
       )}" alt="" loading="eager" decoding="async" /></span><span class="region-story-lbl">${escapeHtml(
         shortLbl
-      )}</span><span class="region-story-cnt">${cnt}</span></button>`;
+      )}</span><span class="region-story-cnt">${cnt >= 1000 && r === "All" ? `${Math.floor(cnt / 1000)},000+` : cnt}</span></button>`;
     })
     .join("");
 
@@ -735,7 +739,7 @@ function renderStylePills() {
     if (s.id !== "all" && cnt === 0 && state.style !== s.id) return "";
     return `<button class="feature-pill style-pill ${state.style === s.id ? "active" : ""}" data-style="${escapeHtml(
       s.id
-    )}" type="button">${s.iconKey ? `${svgIcon(s.iconKey, 14)} ` : ""}${escapeHtml(s.label)} (${cnt})</button>`;
+    )}" type="button">${s.iconKey ? `${svgIcon(s.iconKey, 14)} ` : ""}${escapeHtml(s.label)}${s.id === "all" ? "" : ` (${cnt})`}</button>`;
   }).join("");
   container.querySelectorAll("[data-style]").forEach((btn) => {
     btn.addEventListener("click", () => {
@@ -1101,8 +1105,8 @@ function renderScorecards(hotels) {
       ${
         remaining > 0
           ? `<div style="display:flex;gap:12px;justify-content:center;padding:18px 0;">
-              <button class="btn btn-primary" id="mapLoadMoreBtn" type="button">Show ${Math.min(PAGE_SIZE, remaining)} More (${visible.length} of ${hotels.length})</button>
-              <button class="btn btn-outline" id="mapShowAllBtn" type="button">Show All ${hotels.length}</button>
+              <button class="btn btn-primary" id="mapLoadMoreBtn" type="button">Show ${Math.min(PAGE_SIZE, remaining)} More${hotels.length >= 1000 ? "" : ` (${visible.length} of ${hotels.length} shown)`}</button>
+              <button class="btn btn-outline" id="mapShowAllBtn" type="button">Show All${hotels.length >= 1000 ? "" : ` ${hotels.length}`}</button>
             </div>`
           : ""
       }
@@ -1283,8 +1287,8 @@ function renderScorecards(hotels) {
     const pagerHtml =
       remaining > 0
         ? `<div style="grid-column:1 / -1;display:flex;gap:12px;justify-content:center;padding:18px 0;flex-wrap:wrap;">
-            <button class="btn btn-primary" id="mapLoadMoreBtn" type="button">Show ${Math.min(PAGE_SIZE, remaining)} More (${visible.length} of ${hotels.length} shown)</button>
-            <button class="btn btn-outline" id="mapShowAllBtn" type="button">Show All ${hotels.length}</button>
+            <button class="btn btn-primary" id="mapLoadMoreBtn" type="button">Show ${Math.min(PAGE_SIZE, remaining)} More${hotels.length >= 1000 ? "" : ` (${visible.length} of ${hotels.length} shown)`}</button>
+            <button class="btn btn-outline" id="mapShowAllBtn" type="button">Show All${hotels.length >= 1000 ? "" : ` ${hotels.length}`}</button>
           </div>`
         : "";
 
@@ -1427,7 +1431,7 @@ function renderAll(fitBounds = false) {
   const filtered = getFilteredHotels();
   const badge = qs("#hotelCountBadge");
   if (badge) {
-    badge.textContent = `${filtered.length} Mapped Hotel${filtered.length === 1 ? "" : "s"}`;
+    badge.textContent = filtered.length >= 1000 ? overThousands(filtered.length) : `${filtered.length} Mapped Hotel${filtered.length === 1 ? "" : "s"}`;
   }
   renderMapMarkers(filtered, fitBounds);
   renderScorecards(filtered);
@@ -1681,7 +1685,7 @@ async function boot() {
     if (!container) return;
     const base = getScopedHotels().filter((h) => state.region === "All" || h.region === state.region);
     container.innerHTML = [
-      `<button class="feature-pill month-pill ${state.month === 0 ? "active" : ""}" data-month="0" type="button">All Months (${base.length})</button>`,
+      `<button class="feature-pill month-pill ${state.month === 0 ? "active" : ""}" data-month="0" type="button">All Months</button>`,
       ...MONTH_LABELS.map((lbl, idx) => {
         const m = idx + 1;
         const cnt = base.filter((h) => matchesBestMonth(h, m)).length;
@@ -1826,6 +1830,6 @@ boot();
 function checkPricesBtn(h, small) {
   if (!h || !h.bookingUrl) return "";
   const p = h.priceSnapshot && h.priceSnapshot.nightlyGbp ? ` · from £${Number(h.priceSnapshot.nightlyGbp).toLocaleString("en-GB")}` : "";
-  const st = `background:#16a34a;border-color:#16a34a;color:#fff;font-weight:700;${small ? "padding:6px 10px;font-size:12px;" : ""}`;
+  const st = `background:#E8501A;border-color:#E8501A;color:#fff;font-weight:700;${small ? "padding:6px 10px;font-size:12px;" : ""}`;
   return `<a class="btn btn-primary check-prices-btn" style="${st}" href="${escapeHtml(h.bookingUrl)}" target="_blank" rel="sponsored noopener noreferrer" data-track="check-prices">Check prices${p} &nearr;</a>`;
 }

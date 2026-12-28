@@ -85,10 +85,10 @@ import {
 import { TRAVEL_STYLES, matchesTravelStyle } from "./stayodds-categories.js?v=4";
 import { isKind } from "./stayodds-kinds.js?v=1";
 import { awardLinkAttrs, awardListHref, awardShortLabel, awardTag } from "./stayodds-awards.js?v=1";
-import { compareFactPills, compareFacts, compareVerdict, extractTopKeyFacts, loadShareFacts } from "./stayodds-share-card.js?v=14";
-import { didYouMeanHtml } from "./stayodds-suggest.js?v=1";
+import { compareFactPills, compareFacts, compareVerdict, extractTopKeyFacts, loadShareFacts } from "./stayodds-share-card.js?v=16";
+import { didYouMeanHtml } from "./stayodds-suggest.js?v=2";
 import { mountCompareWeather } from "./stayodds-compare-weather.js?v=3";
-import { mountCompareMap, neighboursHtml, word } from "./stayodds-compare-map.js?v=1";
+import { mountCompareMap, neighboursHtml, word } from "./stayodds-compare-map.js?v=2";
 import { renderCompareInsights } from "./stayodds-compare-insights.js?v=3";
 import { svgIcon, ytOverlay, ytWatchBtn, ytStaticOverlay } from "./stayodds-icons.js?v=2";
 import {
@@ -557,8 +557,8 @@ function populateSingleSelector(side) {
   }
   if (metaEl) {
     metaEl.textContent = trimmed
-      ? `Showing ${filtered.length} of ${state.hotels.length} matching hotels`
-      : `${state.hotels.length} verified hotels available`;
+      ? `Matching hotels: ${filtered.length}`
+      : overThousands(state.hotels.length);
   }
 
   let html = "";
@@ -1019,6 +1019,11 @@ function renderShortlistUtilityBar() {
   }
 }
 
+/* the size of the whole directory is never pinned (Oliver, 28 Dec 2026): 4,344 reads "Over 4,000 hotels" */
+function overThousands(n) {
+  return `Over ${(Math.floor(n / 1000) * 1000).toLocaleString("en-GB")} hotels`;
+}
+
 function renderScopeTabs() {
   const container = qs("#stayOddsScopeTabs");
   if (!container) return;
@@ -1026,9 +1031,9 @@ function renderScopeTabs() {
   const savedCount = state.hotels.filter((h) => savedIds.includes(h.id)).length;
   const isShared = Array.isArray(state.sharedSavedIds) && state.sharedSavedIds.length > 0;
   const tabs = [
-    { id: "all", label: `All Luxury Properties (${state.hotels.length})` },
+    { id: "all", label: "All hotels" },
     { id: "visited", label: `First-Hand Verified & Shorts (${state.visitedCount})` },
-    { id: "world", label: `Global Directory (${state.worldCount})` },
+    { id: "world", label: "Global Directory" },
     { id: "saved", label: isShared ? `♥ Shared Shortlist (${savedCount})` : `♥ Saved (${savedCount})` },
   ];
   container.innerHTML = tabs
@@ -1197,7 +1202,7 @@ function renderRegionPills() {
       const cnt = r === "All" ? scoped.length : scoped.filter((h) => h.region === r).length;
       return `<button class="pill ${state.region === r ? "active" : ""}" data-region="${escapeHtml(
         r
-      )}" role="tab">${escapeHtml(r)} (${cnt})</button>`;
+      )}" role="tab">${escapeHtml(r)}${r === "All" ? "" : ` (${cnt})`}</button>`;
     })
     .join("");
 
@@ -1226,7 +1231,7 @@ function renderFeaturePills() {
     const cnt = f.id === "all" ? baseList.length : baseList.filter(f.match).length;
     return `<button class="feature-pill ${state.feature === f.id ? "active" : ""}" data-feature="${escapeHtml(
       f.id
-    )}" type="button">${escapeHtml(f.label)} (${cnt})</button>`;
+    )}" type="button">${escapeHtml(f.label)}${f.id === "all" ? "" : ` (${cnt})`}</button>`;
   }).join("");
 
   container.querySelectorAll("[data-feature]").forEach((btn) => {
@@ -1254,7 +1259,7 @@ function renderStylePills() {
     if (s.id !== "all" && cnt === 0 && state.style !== s.id) return "";
     return `<button class="feature-pill style-pill ${state.style === s.id ? "active" : ""}" data-style="${escapeHtml(
       s.id
-    )}" type="button">${s.iconKey ? `${svgIcon(s.iconKey, 14)} ` : ""}${escapeHtml(s.label)} (${cnt})</button>`;
+    )}" type="button">${s.iconKey ? `${svgIcon(s.iconKey, 14)} ` : ""}${escapeHtml(s.label)}${s.id === "all" ? "" : ` (${cnt})`}</button>`;
   }).join("");
 
   container.querySelectorAll("[data-style]").forEach((btn) => {
@@ -1277,7 +1282,7 @@ function renderMonthPills() {
   if (!container) return;
   const baseList = getScopedHotels().filter((h) => state.region === "All" || h.region === state.region);
   const pills = [
-    `<button class="feature-pill month-pill ${state.month === 0 ? "active" : ""}" data-month="0" type="button">All Months (${baseList.length})</button>`,
+    `<button class="feature-pill month-pill ${state.month === 0 ? "active" : ""}" data-month="0" type="button">All Months</button>`,
     ...MONTH_LABELS.map((lbl, idx) => {
       const m = idx + 1;
       const cnt = baseList.filter((h) => matchesBestMonth(h, m)).length;
@@ -1319,11 +1324,11 @@ function renderDirectorySignpost(list) {
   bar.innerHTML = `
     <div class="dir-signpost-copy">
       <span class="dir-signpost-badge">&#9733; ${fhInList} First-Hand Video Stays Shown First</span>
-      <span>Plus <strong>${globalInList.toLocaleString("en-GB")} verified global hotels</strong> right below — not just our own videos.</span>
+      <span>Every other hotel is right below.</span>
     </div>
     <div class="dir-signpost-actions">
-      <button type="button" class="btn btn-primary dir-signpost-btn" id="signpostBrowseGlobalBtn">Browse All ${globalInList} Global Hotels &rarr;</button>
-      <button type="button" class="btn btn-outline dir-signpost-btn" id="signpostSortOddsBtn">Sort All ${list.length} by Highest StayOdds %</button>
+      <button type="button" class="btn btn-primary dir-signpost-btn" id="signpostBrowseGlobalBtn">Browse all hotels &rarr;</button>
+      <button type="button" class="btn btn-outline dir-signpost-btn" id="signpostSortOddsBtn">Sort by highest StayOdds %</button>
     </div>
   `;
   bar.querySelector("#signpostBrowseGlobalBtn")?.addEventListener("click", () => {
@@ -1551,8 +1556,8 @@ function renderLeaderboard() {
   const pagerHtml =
     remaining > 0
       ? `<div class="load-more-bar" style="display:flex;gap:12px;justify-content:center;align-items:center;padding:20px 0 8px;flex-wrap:wrap;">
-          <button class="btn btn-primary" id="loadMoreHotelsBtn" type="button">Show ${Math.min(PAGE_SIZE, remaining)} More (${visibleList.length} of ${list.length} shown)</button>
-          <button class="btn btn-outline" id="showAllHotelsBtn" type="button">Show All ${list.length}</button>
+          <button class="btn btn-primary" id="loadMoreHotelsBtn" type="button">Show ${Math.min(PAGE_SIZE, remaining)} More${list.length >= 1000 ? "" : ` (${visibleList.length} of ${list.length} shown)`}</button>
+          <button class="btn btn-outline" id="showAllHotelsBtn" type="button">Show All${list.length >= 1000 ? "" : ` ${list.length}`}</button>
         </div>`
       : "";
 
@@ -1689,10 +1694,9 @@ function renderLeaderboard() {
           dividerHtml = `
             <div class="directory-section-divider" style="grid-column: 1 / -1; background: #FFF8F2; border: 1px solid #F2D7C3; color: #1B1A17; border-radius: 18px; padding: 14px 18px; display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;">
               <div>
-                <strong style="color: #1B1A17; display: block; font-size: 1rem;">Global Luxury Directory &bull; ${totalGlobalInList.toLocaleString("en-GB")} Additional Hotels</strong>
+                <strong style="color: #1B1A17; display: block; font-size: 1rem;">Global Directory</strong>
                 <span style="color: #6B6257; font-size: 0.88rem;">Verified critic scores, official awards, and real guest ratings from around the world.</span>
               </div>
-              <span class="tag" style="background: #FFEFE4; color: #C2410C; border: 1px solid #F2D7C3; font-weight: 700;">All ${totalGlobalInList} Ranked Below</span>
             </div>
           `;
         }
@@ -2090,7 +2094,7 @@ async function boot() {
         state.hotels.find((h) => h.id === state.idC) ||
         state.hotels.find((h) => h.id !== ha.id && h.id !== hb.id);
       if (hc) {
-        const { openThreeWayShareModal } = await import("./stayodds-share-card.js?v=14");
+        const { openThreeWayShareModal } = await import("./stayodds-share-card.js?v=16");
         openThreeWayShareModal(ha, hb, hc, getOdds(ha), getOdds(hb), getOdds(hc));
         if (typeof window.trackEvent === "function") {
           window.trackEvent("open_share_card", "vs_three_hotel", `${ha.name} vs ${hb.name} vs ${hc.name}`);
@@ -2098,7 +2102,7 @@ async function boot() {
         return;
       }
     }
-    const { openVsShareModal } = await import("./stayodds-share-card.js?v=14");
+    const { openVsShareModal } = await import("./stayodds-share-card.js?v=16");
     openVsShareModal(ha, hb, getOdds(ha), getOdds(hb));
     if (typeof window.trackEvent === "function") {
       window.trackEvent("open_share_card", "vs_pair", `${ha.name} vs ${hb.name}`);
@@ -2406,7 +2410,7 @@ async function boot() {
             <h3>Featured Picks to Spark Ideas</h3>
             <p>Type any destination, month, budget, or vibe above — or explore these standout properties with plain-English summaries.</p>
           </div>
-          <button type="button" class="btn btn-outline" id="tfSwitchToAllBtn" style="font-size:13px;padding:7px 13px;">Browse All ${state.hotels.length} Hotels &rarr;</button>
+          <button type="button" class="btn btn-outline" id="tfSwitchToAllBtn" style="font-size:13px;padding:7px 13px;">Browse all hotels &rarr;</button>
         `;
       } else if (!list.length) {
         headEl.innerHTML = `
@@ -2429,7 +2433,7 @@ async function boot() {
                 ? `<button type="button" class="btn btn-primary" id="tfCompareTop2Btn" style="font-size:13px;padding:7px 14px;">Compare Top 2 VS &rarr;</button>`
                 : ""
             }
-            <button type="button" class="btn btn-outline" id="tfSwitchToAllBtn" style="font-size:13px;padding:7px 13px;">Refine All ${list.length} in Full Filters &rarr;</button>
+            <button type="button" class="btn btn-outline" id="tfSwitchToAllBtn" style="font-size:13px;padding:7px 13px;">Open the full filters &rarr;</button>
           </div>
         `;
       }
@@ -2938,10 +2942,9 @@ async function boot() {
     state.visitedCount = hotels.filter(isVisitedProperty).length;
     state.worldCount = hotels.length - state.visitedCount;
 
-    const ratedCount = hotels.filter(isFirstHandVerified).length;
     const statEl = qs("#consensusSummaryStat");
     if (statEl) {
-      statEl.textContent = `${hotels.length} Luxury Properties • ${ratedCount} Uncharted Verified`;
+      statEl.textContent = overThousands(hotels.length);
     }
 
     const matchedRegion = matchRegionParam(params.get("region"), getScopedHotels());
@@ -2997,6 +3000,6 @@ boot();
 function checkPricesBtn(h, small) {
   if (!h || !h.bookingUrl) return "";
   const p = h.priceSnapshot && h.priceSnapshot.nightlyGbp ? ` · from £${Number(h.priceSnapshot.nightlyGbp).toLocaleString("en-GB")}` : "";
-  const st = `background:#16a34a;border-color:#16a34a;color:#fff;font-weight:700;${small ? "padding:6px 10px;font-size:12px;" : ""}`;
+  const st = `background:#E8501A;border-color:#E8501A;color:#fff;font-weight:700;${small ? "padding:6px 10px;font-size:12px;" : ""}`;
   return `<a class="btn btn-primary check-prices-btn" style="${st}" href="${escapeHtml(h.bookingUrl)}" target="_blank" rel="sponsored noopener noreferrer" data-track="check-prices">Check prices${p} &nearr;</a>`;
 }

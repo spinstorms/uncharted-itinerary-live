@@ -1043,7 +1043,7 @@ function soCountryFilter(query, hotels) {
         '<div class="tb-tabs">' + tabsHtml + '</div>' +
         '<div class="tb-empty">' +
           '<h2>Start your first luxury itinerary</h2>' +
-          '<p>Pick hotels across all ' + allHotels.length.toLocaleString() + ' stays, get live multi-night room pricing, plot them on the route map, add flights or transfers, then save straight to Calendar (.ics).</p>' +
+          '<p>Pick hotels, get live multi-night room pricing, plot them on the route map, add flights or transfers, then save straight to Calendar (.ics).</p>' +
           '<button type="button" class="tb-btn-primary" id="tbEmptyCreateBtn">+ Create Custom Trip</button>' +
           '<div class="tb-starter-kicker">OR START WITH A CURATED ROUTE</div>' +
           '<div class="tb-starters">' +

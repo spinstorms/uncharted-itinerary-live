@@ -6,6 +6,8 @@ and Poppins typography stay 100% consistent with the rest of stayodds.com.
 """
 from __future__ import annotations
 
+from count_sync import over_thousands
+
 import re
 from pathlib import Path
 
@@ -268,7 +270,7 @@ PAGES: dict[str, dict[str, str]] = {
 
       <section class="so-trust-card">
         <h2>4. Limitation of Liability</h2>
-        <p>We strive for accuracy across all {{TOTAL_HOTELS}} hotel profiles, but StayOdds is provided &ldquo;as is&rdquo; without warranties of any kind. We are not a travel agency or booking merchant and are not responsible for reservations, cancellations, or experiences fulfilled by third-party hotels or booking platforms.</p>
+        <p>We strive for accuracy across all hotel profiles, but StayOdds is provided &ldquo;as is&rdquo; without warranties of any kind. We are not a travel agency or booking merchant and are not responsible for reservations, cancellations, or experiences fulfilled by third-party hotels or booking platforms.</p>
       </section>
 
       <section class="so-trust-card">
@@ -367,7 +369,7 @@ def write_stayodds_trust_pages(
 
         body = (
             cfg["body"].replace("<!--APP_PRIVACY-->", app_privacy_items() if slug == "privacy" else "")
-            .replace("{{TOTAL_HOTELS}}", f"{total_hotels:,}")
+            .replace("{{TOTAL_HOTELS}}", over_thousands(total_hotels))
             .replace("{{VISITED_HOTELS}}", f"{visited_hotels:,}")
         )
         page_html = f"{h}\n  <main>\n{body}\n  </main>\n\n  {foot_tpl}"

@@ -53,5 +53,5 @@ def write_higher_lower(dist: Path, hotels: list[dict[str, Any]], template: str, 
     out.mkdir(parents=True, exist_ok=True)
     (out / "index.html").write_text(
         _meta(head, TITLE, DESC, f"{SITE}/higher-or-lower/").replace("</head>", PAGE_CSS + "</head>", 1)
-        + body + foot + '<script type="module" src="/assets/stayodds-higher-lower.js?v=1"></script></body>\n</html>\n', encoding="utf-8")
+        + body + foot + '<script type="module" src="/assets/stayodds-higher-lower.js?v=2"></script></body>\n</html>\n', encoding="utf-8")
     return ["/higher-or-lower/"]

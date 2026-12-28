@@ -99,6 +99,8 @@
     var key = norm(orig);
     if (!key || key.length > 2000) return;
     var t = dict && /[A-Za-z]/.test(key) ? tr(key) : null;
+    // a rounded count on its own ("4,000+") the way the language writes it: 4.000+ in German
+    if (dict && /^\d{1,3},000\+$/.test(key)) t = Number(key.replace(/\D/g, "")).toLocaleString({ ar: "ar-u-nu-latn", es: "de", it: "de" }[lang] || lang) + "+";
     if (t) { if (!originals.has(n)) originals.set(n, orig); n.nodeValue = orig.match(/^\s*/)[0] + t + orig.match(/\s*$/)[0]; if (n.parentNode && n.parentNode.setAttribute) n.parentNode.setAttribute('dir', 'auto'); }
     else if (originals.has(n) && lang === "en") n.nodeValue = orig;
   }
@@ -157,7 +159,7 @@
   }
   function switcher() {
     var css = document.createElement("style");
-    css.textContent = "#so-lang{position:relative;display:inline-flex;margin-left:10px}#so-lang-btn{display:inline-flex;align-items:center;gap:6px;background:transparent;border:1px solid rgba(255,255,255,.35);color:#fff;border-radius:999px;padding:6px 11px;font:600 12px/1 inherit;cursor:pointer}#so-lang-menu{position:fixed;right:12px;top:64px;max-height:calc(100vh - 80px);overflow:auto;background:#fff;color:#0F2B33;border-radius:14px;box-shadow:0 12px 32px rgba(15,43,51,.18);padding:6px;min-width:190px;z-index:2147483000;display:none}#so-lang-menu.open{display:block}#so-lang-menu button{display:block;width:100%;text-align:start;background:none;border:0;padding:9px 12px;border-radius:9px;font:500 14px/1.2 inherit;color:inherit;cursor:pointer}#so-lang-menu button:hover,#so-lang-menu button[aria-current]{background:#E6F2F2;color:#0B7A7A}html.so-rtl [dir=auto]{unicode-bidi:plaintext}@media (max-width:440px){.nav-trips-pill{display:none!important}#so-lang{margin-left:6px}#so-lang-btn{padding:6px 9px}}";
+    css.textContent = "#so-lang{position:relative;display:inline-flex;margin-left:10px}#so-lang-btn{display:inline-flex;align-items:center;gap:6px;background:transparent;border:1px solid rgba(255,255,255,.35);color:#fff;border-radius:999px;padding:6px 11px;font:600 12px/1 inherit;cursor:pointer}#so-lang-menu{position:fixed;right:12px;top:64px;max-height:calc(100vh - 80px);overflow:auto;background:#fff;color:#0F2B33;border-radius:14px;box-shadow:0 12px 32px rgba(15,43,51,.18);padding:6px;min-width:190px;z-index:2147483000;display:none}#so-lang-menu.open{display:block}#so-lang-menu button{display:block;width:100%;text-align:start;background:none;border:0;padding:9px 12px;border-radius:9px;font:500 14px/1.2 inherit;color:inherit;cursor:pointer}#so-lang-menu button:hover,#so-lang-menu button[aria-current]{background:#FFEFE4;color:#C2410C}html.so-rtl [dir=auto]{unicode-bidi:plaintext}@media (max-width:440px){.nav-trips-pill{display:none!important}#so-lang{margin-left:6px}#so-lang-btn{padding:6px 9px}}";
     document.head.appendChild(css);
     var host = document.querySelector(".stayodds-site-header .header-inner") || document.querySelector("header.top .in") || document.querySelector("header");
     if (!host) return;
