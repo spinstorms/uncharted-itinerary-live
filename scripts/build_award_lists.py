@@ -12,6 +12,7 @@ hotel appears here exactly when it carries the award, and the page says how many
 from __future__ import annotations
 
 import html
+import json
 import re
 from pathlib import Path
 from typing import Any
@@ -277,14 +278,17 @@ _LOOKS: dict[str, Any] = {}
 
 def _look(h: dict[str, Any], big: bool) -> tuple[str, str, str]:
     """a list tile's photo, the copy to fall back on, and the brand's logo; the sharp big photo for the first ones only"""
-    from build_collections import _logo_for, _logos, _photos
-    from build_home import _saved
-    from build_top_lists import _imgs
+    from build_collections import _logo_for, _logos
+    from build_home import _saved, _sharp_photos
     if not _LOOKS:
-        _LOOKS.update(photos=_photos(), logos=_logos())
+        _LOOKS.update(sharp=_sharp_photos(), logos=_logos(),
+                      whole=json.loads((ROOT / "assets" / "card-photos" / "sources.json").read_text(encoding="utf-8")))
     card = ROOT / "assets" / "card-photos" / f"{h['id']}.webp"
     back = f"/assets/card-photos/{h['id']}.webp" if card.exists() else _saved(h)
-    lead = (_imgs(h, _LOOKS["photos"]) or [back])[0] if big or not card.exists() else back
+    # the hotel's own chosen cover, full size. Never just the first picture in its gallery: that was a bank card for Element Bali
+    # Ubud and a New Year party for Cocana (Oliver, 28 Dec 2026)
+    whole = str(_LOOKS["whole"].get(h["id"]) or "")
+    lead = (_LOOKS["sharp"].get(h["id"]) or (whole if whole.startswith("http") else back)) if big or not card.exists() else back
     return lead, back, _logo_for(h, _LOOKS["logos"])
 
 
@@ -401,7 +405,7 @@ def write_gold(dist: Path, hotels: list[dict[str, Any]], head: str, foot: str, o
     url = f"{SITE}/lists/{slug}/"
     title, desc = "StayOdds Gold: the best hotels in the world", "Hotels with an expert award, over 1,000 guest reviews and a StayOdds score of 97% or more."
     if ours:
-        title, desc = "StayOdds Recommended: hotels we stayed in ourselves", "Hotels we stayed in and filmed ourselves that score 90% or more on StayOdds."
+        title, desc = "StayOdds Recommended: hotels we stayed in ourselves", "Hotels we stayed in ourselves that score 90% or more on StayOdds."
     h2 = re.sub(r"<title>.*?</title>", f"<title>{title} | StayOdds</title>", head, flags=re.S)
     for a, v in ((r'(<meta name="description" content=")[^"]*(")', desc), (r'(<link rel="canonical" href=")[^"]*(")', url), (r'(<meta property="og:title" content=")[^"]*(")', title),
                  (r'(<meta property="og:description" content=")[^"]*(")', desc), (r'(<meta property="og:url" content=")[^"]*(")', url)):

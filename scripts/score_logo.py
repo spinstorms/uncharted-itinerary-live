@@ -2,7 +2,8 @@
 
   gold      StayOdds Gold: an expert award (MICHELIN Key, Forbes Five-Star, World's 50 Best), 1,000+ guest reviews on 3+ sites
             with 100+ each, and a StayOdds score of 97% or more. The Top 10 is the ten best of these (build_top_lists.py)
-  ours      StayOdds Recommended: we stayed there ourselves and it scores 90% or more (orange)
+  ours      StayOdds Recommended: we stayed there ourselves and it scores 90% or more (orange). Stayed there = our own full-length film,
+            or STAYED: a stay whose film is not out yet. A hotel we only have a short clip of does not count (Oliver, 28 Dec 2026)
   goldours  both (gold with an orange ring)
   A hotel that has closed has no award.
 """
@@ -12,6 +13,7 @@ import re
 from typing import Any
 
 GOLD_FROM, OURS_FROM, EACH, SITES, IN_ALL = 97, 90, 100, 3, 1000
+STAYED = {"hiliwatu-ubud", "park-hyatt-maldives", "cap-karoso-sumba"}
 NAMES = {"gold": "StayOdds Gold", "ours": "StayOdds Recommended", "goldours": "Gold and Recommended"}
 LOGO = "/assets/stayodds-logo.png?v=5"
 
@@ -37,11 +39,15 @@ def is_closed(h: dict[str, Any]) -> bool:
     return "closed" in f'{st.get("operatingStatus") or ""} {st.get("status") or ""}'.lower()
 
 
+def stayed(h: dict[str, Any]) -> bool:
+    return bool(h.get("visitedByUs")) and (h.get("coverageType") == "Full Review" or h.get("id") in STAYED)
+
+
 def tier(h: dict[str, Any], score: float | None) -> str:
     if score is None or is_closed(h):
         return ""
     gold = score >= GOLD_FROM and expert_award(h) and enough_reviews(h)
-    if h.get("visitedByUs") and score >= OURS_FROM:
+    if stayed(h) and score >= OURS_FROM:
         return "goldours" if gold else "ours"
     return "gold" if gold else ""
 

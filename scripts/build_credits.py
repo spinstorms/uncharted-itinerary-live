@@ -71,6 +71,7 @@ def write_credits(dist: Path, template: str) -> list[str]:
         '<li><span>Sea, snow, humidity and clear sky:</span> <span translate="no">NOAA, NASA POWER, MeteoSwiss, GeoSphere Austria (CC BY 4.0), Finnish Meteorological Institute (CC BY 4.0), Japan Meteorological Agency</span></li>'
         '<li>Live planes: <a href="https://adsb.lol" target="_blank" rel="noopener">adsb.lol</a>, open data under the <a href="https://opendatacommons.org/licenses/odbl/1-0/" target="_blank" rel="noopener">ODbL 1.0</a>.</li>'
         '<li>Flight routes: <a href="https://www.adsbdb.com" target="_blank" rel="noopener">adsbdb.com</a>.</li>'
+        '<li>Satellite pictures on the flight maps in the StayOdds app: <a href="https://cloudless.eox.at" target="_blank" rel="noopener">Sentinel-2 cloudless by EOX</a> (Contains modified Copernicus Sentinel data 2025), <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener">CC BY-NC-SA 4.0</a>.</li>'
         '<li>The Earth at night in the StayOdds app: NASA Earth Observatory, Black Marble 2016.</li></ul></div></main>'
     )
     out = dist / "credits"

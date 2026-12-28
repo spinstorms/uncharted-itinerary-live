@@ -34,7 +34,7 @@ MIN_W = 1200     # official photos must be at least this wide
 UA = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36",
       "Accept-Language": "en-GB,en;q=0.9", "Accept": "text/html,application/xhtml+xml,*/*;q=0.8"}
 IMG_UA = dict(UA, Accept="image/avif,image/webp,image/*,*/*;q=0.8", Referer="https://stayodds.com/")
-BAD = re.compile(r"logo|icon|sprite|favicon|badge|award|tripadvisor|avatar|placeholder|blank|pixel|spinner|loader|map|flag|\.svg|\.gif", re.I)
+BAD = re.compile(r"logo|icon|sprite|favicon|badge|award|tripadvisor|avatar|placeholder|blank|pixel|spinner|loader|map|flag|\.svg|\.gif|cobrand|credit-?card|gift-?card|voucher|festive|countdown", re.I)
 GALLERY_LINK = re.compile(r"gallery|galerie|galeria|photos?\b|images|media", re.I)
 
 
