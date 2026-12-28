@@ -397,7 +397,7 @@
   }
   /* one number, two flights (QF1 goes on from Singapore to London): the other parts, each with a page of its own */
   function parts() {
-    get('/assets/flight/stops/' + fl.slice(0, 2) + '.json').then(function (d) {
+    get('/assets/flight/numbers/' + fl.slice(0, 2) + '.json').then(function (d) {
       var way = ((d && d[fl.slice(2)]) || '').split('|').map(function (x) { return x.split(' '); }).filter(function (t) { return t.some(function (x, i) { return x === A && t[i + 1] === B; }); })[0];
       if (!way || way.length < 3) return;
       Promise.all(way.map(function (c) { return get('/assets/flight/airports/' + c[0] + '.json').then(function (x) { return x && x[c]; }); })).then(function (p) {

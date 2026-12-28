@@ -50,7 +50,7 @@
   var legs = [], at = 0, air = null, tapped = false, typedT = false, turn = 0;
   var pair = function (l) { return $('a').value === l[0] && $('b').value === l[1]; };
   function stops(f) {
-    return get('/assets/flight/stops/' + f.slice(0, 2) + '.json').then(function (d) { return d && d[f.slice(2)] ? d[f.slice(2)].split('|').map(function (x) { return x.split(' '); }) : []; });
+    return get('/assets/flight/numbers/' + f.slice(0, 2) + '.json').then(function (d) { return d && d[f.slice(2)] ? d[f.slice(2)].split('|').map(function (x) { return x.split(' '); }) : []; });
   }
   /* the parts of a number: o to d is what the free lookup says, which knows only one of them */
   function partsOf(trips, o, d) {
