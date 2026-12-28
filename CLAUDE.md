@@ -16,3 +16,16 @@ In Dec 2026 we went over (5.22 GB) because jobs downloaded every table again on 
 5. No new scheduled jobs that read Supabase without Oliver's OK. Check usage before big jobs:
    Supabase dashboard → Organization → Usage → Egress (the cycle resets on the 21st).
 6. If a new data table is added, add it to the trigger list in supabase/migrations/006_table_versions.sql.
+
+## Every hotel film gets a written review (Oliver, 28 Dec 2026)
+When a new hotel film goes out, write its review in the same format as the others, without being asked.
+1. `python3 scripts/check_film_reviews.py` lists the hotel films with no review. The 2-hourly sync runs it too and
+   warns in the workflow log and summary; it never stops a publish. Until the review is written, the home page row
+   "Our latest hotel reviews" shows the film in its place.
+2. Follow reviews/REVIEW_WORKFLOW.md and copy the layout of the posts in reviews/posts/. Use only what is said in the
+   film (its public transcript) and Oliver's own scores already in the data. Never invent a score, price, date or
+   opinion; leave out what the film doesn't say. Name staff only when Oliver asks.
+3. Plain British English, no dashes, "expensive" never "dear". Photos come from the hotel's entry in the data.
+4. Build with `python3 scripts/build_reviews.py` then `python3 scripts/build_home_content.py`, look at both pages, and
+   show Oliver before it goes live. build_reviews.py also writes a short sitemap.xml: put the old one back
+   (`git checkout sitemap.xml`), the sync adds the new page by itself.

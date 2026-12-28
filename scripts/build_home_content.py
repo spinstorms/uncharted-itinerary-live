@@ -5,7 +5,9 @@ Writes three blocks into index.html between markers, as plain HTML that is there
 
   <!-- HOME_INTRO_START -->   who we are and how we score (fixed text, below)
   <!-- HOME_REVIEWS_START --> the newest written hotel reviews: photo, score, 3-4 full sentences of the review's
-                              own Quick Verdict, "Read the full review", then "See all written reviews"
+                              own Quick Verdict, "Read the full review", then "See all written reviews".
+                              A hotel film whose review isn't written yet takes its place in the same row by date,
+                              linking to the film and the hotel page, so a new film is never missing (28 Dec 2026)
   <!-- HOME_GUIDES_START -->  every travel guide: title and its opening paragraph in full, with a link
 
 Nothing here is new writing except the intro: verdicts and guide openings are copied from reviews/posts/*.md and
@@ -23,7 +25,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
-from build_reviews import parse_frontmatter  # noqa: E402
+from build_reviews import parse_frontmatter, site_scores  # noqa: E402
+from check_film_reviews import missing_reviews  # noqa: E402
 
 INDEX = ROOT / "index.html"
 N_REVIEWS = 6
@@ -128,15 +131,9 @@ def verdict(body: str, lo: int = 3, hi: int = 4) -> str:
 
 
 def _score(stayodds_slug: str) -> float | None:
-    try:
-        for h in json.loads((ROOT / "data" / "stayodds-visited.json").read_text(encoding="utf-8"))["hotels"]:
-            if h.get("id") == stayodds_slug:
-                vals = [float(h["scores"][k]) for k in ("value", "rooms", "grounds", "food", "service")
-                        if (h.get("scores") or {}).get(k) is not None]
-                return round(sum(vals) / len(vals), 1) if vals else None
-    except Exception:  # noqa: BLE001
-        return None
-    return None
+    own = site_scores(stayodds_slug)
+    vals = [float(own[k]) for k in ("value", "rooms", "grounds", "food", "service") if own.get(k) is not None]
+    return round(sum(vals) / len(vals), 1) if vals else None
 
 
 def _photo(slug: str) -> str:
@@ -183,6 +180,23 @@ def reviews() -> tuple[list[dict], dict[str, str]]:
     # published together on 2 Dec 2026, so the video date is what tells them apart)
     rows.sort(key=lambda r: (r["date"], r["stay"], r["name"]), reverse=True)
     return rows, by_video
+
+
+def films_without_review() -> list[dict]:
+    """Hotel films with no written review yet, as cards for the same row: only text already on the site."""
+    index = {h.get("id"): h for h in json.loads((ROOT / "data" / "stayodds-index.json").read_text(encoding="utf-8"))["hotels"]}
+    rows = []
+    for m in missing_reviews():
+        v, h = m["video"], m["hotel"] or {}
+        so = str(h.get("id") or "")
+        listed = index.get(so) or {}
+        text = listed.get("verdict") or h.get("verdict") or (v.get("summary") or {}).get("tldr") or ""
+        rows.append({"slug": "", "name": str(h.get("name") or v.get("title") or ""),
+                     "where": ", ".join(x for x in (h.get("location"), h.get("country")) if x) or str(v.get("location") or ""),
+                     "date": str(v.get("publishedDate") or ""), "stay": str(v.get("publishedDate") or ""),
+                     "score": _score(so) if so else None, "photo": (_photo(so) if so else "") or str(v.get("thumbnail") or ""),
+                     "verdict": _plain(str(text)), "yt": v["id"], "hotel": so if listed else ""})
+    return rows
 
 
 def guides() -> list[dict]:
@@ -233,18 +247,25 @@ def intro_html() -> str:
 def reviews_html(rows: list[dict], total: int) -> str:
     cards = []
     for r in rows[:N_REVIEWS]:
-        url = f"/reviews/{esc(r['slug'])}/"
+        film = not r["slug"]  # no written review yet: the card opens the film
+        url = f"https://www.youtube.com/watch?v={esc(r['yt'])}" if film else f"/reviews/{esc(r['slug'])}/"
+        tab = ' target="_blank" rel="noopener noreferrer"' if film else ""
         img = (f'<img src="{esc(r["photo"])}" alt="{esc(r["name"])}" width="640" height="360" loading="lazy" decoding="async">'
                if r["photo"] else "")
         sc = f'<span class="sc">{r["score"]:g} / 5</span>' if r["score"] is not None else ""
         vid = (f' <a class="vid" href="https://www.youtube.com/watch?v={esc(r["yt"])}" target="_blank" rel="noopener noreferrer">'
                "Watch the stay on YouTube &nearr;</a>") if r["yt"] else ""
+        go = "Read the full review &rarr;"
+        if film:
+            go = "Watch our film &nearr;"
+            vid = (f' <a class="vid" href="https://stayodds.com/stayodds/{esc(r["hotel"])}/" target="_blank" rel="noopener">'
+                   "See the hotel on StayOdds &nearr;</a>") if r["hotel"] else ""
         cards.append(
-            f'<article class="hc-rev"><a class="ph" href="{url}" tabindex="-1" aria-hidden="true">{img}{sc}</a>'
+            f'<article class="hc-rev"><a class="ph" href="{url}"{tab} tabindex="-1" aria-hidden="true">{img}{sc}</a>'
             f'<div class="tx"><span class="where">{esc(r["where"])}</span>'
-            f'<h3><a href="{url}">{esc(r["name"])}</a></h3>'
+            f'<h3><a href="{url}"{tab}>{esc(r["name"])}</a></h3>'
             f'<p>{esc(r["verdict"])}</p>'
-            f'<a class="go" href="{url}">Read the full review &rarr;</a>{vid}</div></article>'
+            f'<a class="go" href="{url}"{tab}>{go}</a>{vid}</div></article>'
         )
     return (
         '<section class="hc-sec" id="written-reviews" aria-labelledby="hc-rev-h"><div class="container">'
@@ -287,7 +308,9 @@ def main() -> None:
     doc = INDEX.read_text(encoding="utf-8")
     rv, by_video = reviews()
     doc = put(doc, "HOME_INTRO", intro_html())
-    doc = put(doc, "HOME_REVIEWS", reviews_html(rv, len(rv)))
+    # stable sort: written reviews keep their own order, a film not written up yet slots in by its date
+    row = sorted(rv + films_without_review(), key=lambda r: (r["date"], r["stay"], r["name"]), reverse=True)
+    doc = put(doc, "HOME_REVIEWS", reviews_html(row, len(rv)))
     doc = put(doc, "HOME_GUIDES", guides_html(guides()))
     doc = put(doc, "HOME_VIDEO_REVIEWS",
               f"<script>window.__VIDEO_REVIEWS={json.dumps(by_video, separators=(',', ':'))};</script>")

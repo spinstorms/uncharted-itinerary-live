@@ -56,6 +56,10 @@ jobs:
           python3 scripts/build_home_content.py || true
           python3 scripts/build_ui_best_hotels.py || true
 
+      - name: Hotel films with no written review (a warning only, never stops the publish)
+        continue-on-error: true
+        run: python3 scripts/check_film_reviews.py
+
       - name: Commit updated feed data if changed
         run: |
           git config user.name "github-actions[bot]"
