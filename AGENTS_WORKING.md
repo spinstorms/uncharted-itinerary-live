@@ -15,6 +15,7 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 ## Now
 
+- 2026-12-28 13:05 · cloud scheduled task "Google Play check": StayOdds 1.6.9 is live on Google Play. Updating stayodds-src/app/index.html, stayodds-src/guide/index.html, scripts/build_press.py and PROJECT_HANDOFF.md to say out now
 - 2026-12-27 18:10 · cloud scheduled task "price check": DONE on branch price-check-dec27 (not merged): 3 wrong-hotel price charts removed, 1 impossible week blanked, report in data/reports/price-check-2026-12-27.md. Files free
 - 2026-12-26 22:55 · Claude Code (Mac) "stayodds app": DONE weather by month (hotel pages, Compare), flight tracking first on the home page, Track a flight from the number alone, real plane position, privacy line. All files free
 - 2026-12-26 20:40 · Claude Code (Mac) "stayodds app": DONE new logo files, /flight-tracker/, /vote/, home/app/press pictures and name, 15 more price charts, guide up to date, privacy line. All files free
