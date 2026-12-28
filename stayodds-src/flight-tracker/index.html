@@ -43,6 +43,7 @@
     .found { margin-top: 16px; padding-top: 18px; border-top: 1px solid var(--line); }
     /* an airline's logo is drawn for white paper: its own white plate always (Qantas was dark grey on a dark card) */
     .found .plate { display: inline-flex; padding: 9px 13px; border-radius: 12px; background: #fff; box-shadow: 0 0 0 1px #DDE5F1; } .found .plate img { display: block; max-width: 150px; max-height: 28px; }
+    .found .plate.word { font-size: 17px; font-weight: 800; }
     .found h2 { margin: 12px 0 0; font-size: 25px; line-height: 1.15; } .found p { margin: 5px 0 0; font-size: 16px; line-height: 1.4; font-weight: 600; color: var(--sub); }
     .found .up { display: flex; align-items: center; gap: 9px; margin-top: 14px; padding-top: 13px; border-top: 1px solid var(--line); font-size: 17px; font-weight: 800; color: #0F7A43; } .found .up::before { content: ""; width: 10px; height: 10px; border-radius: 50%; background: #34C76F; }
     .bar { height: 7px; margin: 11px 0 9px; border-radius: 9px; background: #E3EAF4; overflow: hidden; } .bar i { display: block; height: 100%; border-radius: 9px; background: #34C76F; }
@@ -52,7 +53,7 @@
     .none { margin-top: 18px; padding: 16px; border-radius: 18px; background: var(--bg); } .none p { margin: 0; font-size: 17px; line-height: 1.4; font-weight: 700; }
     .stores { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 13px; } .stores img { display: block; height: 48px; width: auto; }
     .none .alt { margin-top: 8px; padding-bottom: 0; }
-    body:has(#none:not([hidden])) .app { display: none; } #fromto { display: contents; }
+    body:has(#none:not([hidden])) .app { display: none; }
     .lab { display: block; margin-top: 18px; font-size: 15px; font-weight: 700; }
     .days { display: grid; grid-template-columns: 1fr 1fr 1.45fr; gap: 9px; margin-top: 8px; } .days input { margin: 0; } #more { margin-top: 16px; }
     .day { min-width: 0; min-height: 54px; padding: 0 6px; border: 1.5px solid var(--box); border-radius: 14px; background: #fff; color: var(--ink); font-family: inherit; font-size: 16px; font-weight: 800; cursor: pointer; overflow-wrap: anywhere; } .day.on { border: 2px solid var(--orange); }
@@ -69,7 +70,7 @@
     .mine b { display: block; font-size: 17px; line-height: 1.25; } .mine span span, .mine small { font-size: 15px; color: var(--sub); }
     .mine button { flex: none; width: 48px; height: 48px; border: 0; background: none; color: var(--sub); font-size: 24px; cursor: pointer; }
     button.alt { margin-top: 12px; padding: 10px 0; border: 0; background: none; color: #B93A0B; font-family: inherit; font-size: 16px; font-weight: 700; text-align: start; text-decoration: underline; text-underline-offset: 4px; cursor: pointer; }
-    #bycity .two { margin-top: 6px; } #nums:not(:empty) { margin-bottom: 6px; }
+    #bycity .two { margin-top: 6px; } .found:not([hidden]) + #bycity .two { margin-top: 18px; } #nums:not(:empty) { margin-bottom: 6px; }
     .line { display: flex; align-items: flex-start; gap: 12px; margin-top: 12px; } .line .plate { flex: none; width: 84px; height: 44px; display: grid; place-items: center; padding: 6px; border-radius: 12px; background: #fff; } .line .plate img { max-width: 100%; max-height: 28px; font-size: 14px; color: #0A1024; }
     .nos { display: flex; flex-wrap: wrap; gap: 8px; min-width: 0; } .no { min-height: 44px; padding: 6px 13px; border: 1.5px solid var(--box); border-radius: 12px; background: #fff; color: var(--ink); font-family: inherit; font-size: 16px; font-weight: 800; cursor: pointer; } .no small { display: block; font-size: 13px; font-weight: 600; color: var(--sub); } .no.all { border-style: dashed; color: var(--sub); }
     .note { color: var(--sub); font-size: 15px; line-height: 1.5; margin: 6px 0 0; }
@@ -96,8 +97,9 @@
     </section>
     <section class="side">
       <form id="form" novalidate>
-        <label><span data-t>Flight number</span><input id="f" class="big" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="BA 117" maxlength="9" enterkeyhint="search" /></label>
+        <label><span data-t>Flight number</span><input id="f" class="big" autocomplete="off" autocapitalize="characters" autocorrect="off" spellcheck="false" placeholder="BA 117" maxlength="40" enterkeyhint="search" /></label>
         <button type="button" id="city" class="alt" aria-expanded="false" aria-controls="bycity" data-t>Don't know the number? Search by city</button>
+        <div id="card" class="found" aria-live="polite" hidden></div>
         <div id="bycity" hidden>
           <div class="two">
             <label><span data-t>From</span><input id="ca" autocomplete="off" spellcheck="false" placeholder="London" /><span class="hint" id="cah"></span></label>
@@ -106,18 +108,15 @@
           <div id="cas" class="sug"></div><div id="cbs" class="sug"></div>
           <div id="nums" aria-live="polite"></div>
         </div>
-        <div id="card" class="found" aria-live="polite" hidden></div>
         <div id="when" hidden>
           <span class="lab" data-t>Which day does it leave?</span>
           <div class="days"><button type="button" class="day" data-t>Today</button><button type="button" class="day" data-t>Tomorrow</button><label><span class="sr" data-t>Date</span><input id="d" type="date" /></label></div>
         </div>
         <div class="two" id="more" hidden>
-          <div id="fromto"><label><span data-t>From</span><input id="a" class="code" list="ports" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="LHR" maxlength="3" /><span class="hint" id="ah"></span></label>
-          <label><span data-t>To</span><input id="b" class="code" list="ports" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="JFK" maxlength="3" /><span class="hint" id="bh"></span></label></div>
           <label><span data-t>Leaves</span><input id="t" type="time" /><span class="hint" data-t>Local time</span></label>
           <label><span data-t>Lands</span><input id="u" type="time" /><span class="hint" id="uh" data-t>Local time</span></label>
         </div>
-        <datalist id="ports"></datalist>
+        <input type="hidden" id="a" /><input type="hidden" id="b" />
         <p class="say" id="say" role="status" hidden></p>
         <button class="go" type="submit" data-t>Track this flight</button>
         <div id="none" class="none" hidden>
@@ -130,6 +129,7 @@
       <a class="app" href="/app/"><img src="/assets/stayodds-logo.png?v=5" alt="" width="56" height="56" /><span data-t>Get gate changes, delays and the bag belt in the free app.</span></a>
     </section>
   </main>
-  <script src="/assets/flight/find.js?v=11"></script>
+  <script src="/assets/flight/number.js?v=1"></script>
+  <script src="/assets/flight/find.js?v=12"></script>
 </body>
 </html>
