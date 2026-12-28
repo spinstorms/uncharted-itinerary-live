@@ -115,6 +115,8 @@ async function refreshFromFlightData(row: Row): Promise<{ row: Row; alert?: { ti
     ...(l.arrive?.baggage ? { baggage: String(l.arrive.baggage) } : {}),
     ...(term ? { arriveTerminal: /^\d+[A-Z]?$/i.test(term) ? `T${term}` : term } : {}),
     cancelled: l.flightStatus === "cancelled",
+    // live data has been heard: the cards say "On time" only from here on, "Scheduled" before (N254)
+    liveKnown: true,
     ...(homeMoved ? { homeArrive: homeMoved } : {}),
   };
   const changed = Object.entries(next).filter(([k, v]) => (st[k] ?? (typeof v === "string" ? "" : typeof v === "number" ? 0 : false)) !== v);
@@ -206,7 +208,9 @@ async function pushAndroid(row: Row, alert?: { title: string; body: string }, pl
   const data: Record<string, string> = {};
   if (row.depart_at) data.departAtMs = String(Date.parse(row.depart_at));
   if (row.arrive_at) data.arriveAtMs = String(Date.parse(row.arrive_at));
-  for (const k of ["gate", "departNew", "arriveNew", "baggage", "arriveTerminal"]) if (typeof st[k] === "string" && st[k]) data[k] = st[k];
+  for (const k of ["gate", "departNew", "arriveNew", "baggage", "arriveTerminal", "homeArrive"]) if (typeof st[k] === "string" && st[k]) data[k] = st[k];
+  if (typeof st.phase === "string") data.phase = st.phase;
+  if (st.liveKnown === true) data.liveKnown = "1";
   if (typeof st.delayMinutes === "number") data.delayMinutes = String(st.delayMinutes);
   if (st.cancelled === true) data.cancelled = "1";
   if (alert) { data.alertTitle = alert.title; data.alertBody = alert.body; }
@@ -220,6 +224,19 @@ async function pushAndroid(row: Row, alert?: { title: string; body: string }, pl
   });
   if (r.status === 404 || r.status === 400) await db().from("live_activity_pushes").delete().eq("token", row.token);
   return r.status;
+}
+
+// N259 (Oliver 28 Dec 2026): "Boarding soon" once, 45 minutes before take-off, with StayOdds closed. iPhone cards only: an
+// Android phone says it by itself (LiveFlightTicker.kt)
+async function boardingSoon(row: Row): Promise<{ title: string; body: string } | undefined> {
+  const st = (row.state ?? {}) as Record<string, any>;
+  const left = row.depart_at ? Date.parse(row.depart_at) - Date.now() : NaN;
+  if (!(left > 5 * MIN && left <= 45 * MIN) || st.toldBoarding === true || st.cancelled === true || !st.flightNumber) return undefined;
+  const { error } = await db().from("live_activity_pushes").update({ state: { ...st, toldBoarding: true } }).eq("token", row.token);
+  if (error) return undefined;
+  row.state = { ...st, toldBoarding: true };
+  const code = String(st.flightNumber).toUpperCase().replace(/\s+/g, "").replace(/^([A-Z0-9]{2})(\d)/, "$1 $2");
+  return { title: `${code}: boarding soon`, body: st.gate ? `Gate ${st.gate} · ${st.fromCode ?? ""} → ${st.toCode ?? ""}` : `${st.fromCode ?? ""} → ${st.toCode ?? ""}` };
 }
 
 // N172: reload the phone's flight widgets (iOS 26 WidgetKit push; same Apple push path, so plane messaging Wi-Fi too).
@@ -267,6 +284,7 @@ async function push(row: Row, jwt: string, alert?: { title: string; body: string
   // 1.5.3: the live home clock on the card (Oliver 20 Dec: home time visible at all times); a push must not drop it
   if (typeof st.homeAway === "boolean") contentState.homeAway = st.homeAway;
   if (st.cancelled === true) contentState.cancelled = true;
+  if (st.liveKnown === true) contentState.liveKnown = true;
   if (st.phase === "air" || st.phase === "landed") contentState.phase = st.phase;
   const aps: Record<string, unknown> = {
     timestamp: Math.floor(now / 1000),
@@ -412,6 +430,12 @@ Deno.serve(async (req) => {
     const given = typeof body.state === "object" && body.state ? body.state : {};
     // a card Apple started by itself sends no flight number or date: take them from the row that started it
     const state = await enrichFromStart({ ...given, flightCode: given.flightCode ?? body.flightCode ?? null }, body.flightCode, typeof body.departAt === "number" ? body.departAt : null).catch(() => given);
+    // the app signs the same card up again each time it is opened: an alert already sent stays sent
+    const { data: had } = await db().from("live_activity_pushes").select("state").eq("token", token).maybeSingle();
+    const old = (had?.state ?? {}) as Record<string, any>;
+    if (old.flightNumber && old.flightNumber === (state as any).flightNumber && old.flightDate === (state as any).flightDate) {
+      for (const k of ["toldBoarding", "toldLate", "liveKnown"]) if (old[k] !== undefined && (state as any)[k] == null) (state as any)[k] = old[k];
+    }
     const { error } = await db().from("live_activity_pushes").upsert({
       token,
       state,
@@ -507,7 +531,7 @@ Deno.serve(async (req) => {
         if ((await pushAndroid(fresh.row, fresh.alert, plane).catch(() => 0)) === 200) sent++;
         continue;
       }
-      const s = await push(fresh.row, jwt, fresh.alert, plane).catch(() => 0);
+      const s = await push(fresh.row, jwt, fresh.alert ?? (await boardingSoon(fresh.row)), plane).catch(() => 0);
       const wt = (fresh.row.state as Record<string, any>)?.widgetToken;
       // a moment after the card's push, so the card has drawn and saved its new times for the widgets
       if (fresh.changed && typeof wt === "string") { await new Promise((r) => setTimeout(r, 3000)); await pushWidgets(wt, jwt).catch(() => 0); }
