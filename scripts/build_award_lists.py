@@ -345,7 +345,7 @@ def render(lst: dict[str, Any], hotels: list[dict[str, Any]], head: str, foot: s
     else:
         note = (f"All {total} three-Key hotels in the 2026 selection are listed ({present} entries, as some groups list each property)."
                 if present >= total else f"{present} of {total} three-Key hotels are listed.")
-    tabs = '<a href="/top-10/">StayOdds Top 10</a><a href="/lists/stayodds-gold/">StayOdds Gold</a><a href="/lists/our-picks/">Our picks</a>' + "".join(
+    tabs = '<a href="/top-10/">StayOdds Top 10</a><a href="/lists/stayodds-gold/">StayOdds Gold</a><a href="/lists/recommended/">Recommended</a>' + "".join(
         f'<a href="/lists/{x["slug"]}/"{" class=on" if x["slug"] == lst["slug"] else ""}>{esc(x["short"])}</a>' for x in LISTS
     )
     url = f"{SITE}/lists/{lst['slug']}/"
@@ -390,25 +390,25 @@ def _js(s: str) -> str:
 
 
 def write_gold(dist: Path, hotels: list[dict[str, Any]], head: str, foot: str, ours: bool = False) -> str:
-    """StayOdds Gold, or Our picks (ours=True): one list each, so a 95% pick never sits under the word Gold (Oliver, 28 Dec 2026:
+    """StayOdds Gold, or StayOdds Recommended (ours=True): one list each, so a hotel we stayed at never sits under the word Gold (Oliver, 28 Dec 2026:
     "this is confusing, right?"). A hotel that is both is in both. The rule is in score_logo.py"""
     rows = [(h, _odds(h)) for h in hotels if "closed" not in str((h.get("propertyStatus") or {}).get("status") or "").lower()]
     rows = [(h, o) for h, o in rows if score_tier(h, o) in (("ours", "goldours") if ours else ("gold", "goldours"))]
     n_of = lambda h: ((h.get("verifiedGuest") or {}).get("licensed") or {}).get("reviewCount") or 0
     rows.sort(key=lambda r: (-r[1], -n_of(r[0]), r[0]["name"]))
-    slug, name = ("our-picks", "Our picks") if ours else ("stayodds-gold", "StayOdds Gold")
+    slug, name = ("recommended", "StayOdds Recommended") if ours else ("stayodds-gold", "StayOdds Gold")
     url = f"{SITE}/lists/{slug}/"
-    title, desc = "StayOdds Gold: the best-scoring hotels in the world", "Hotels that score 98% or more on StayOdds with every review site agreeing."
+    title, desc = "StayOdds Gold: the best hotels in the world", "Hotels with an expert award, over 1,000 guest reviews and a StayOdds score of 97% or more."
     if ours:
-        title, desc = "Our picks: the hotels we stayed in and loved", "Hotels that score 95% or more on StayOdds where we stayed and filmed ourselves."
+        title, desc = "StayOdds Recommended: hotels we stayed in ourselves", "Hotels we stayed in and filmed ourselves that score 90% or more on StayOdds."
     h2 = re.sub(r"<title>.*?</title>", f"<title>{title} | StayOdds</title>", head, flags=re.S)
     for a, v in ((r'(<meta name="description" content=")[^"]*(")', desc), (r'(<link rel="canonical" href=")[^"]*(")', url), (r'(<meta property="og:title" content=")[^"]*(")', title),
                  (r'(<meta property="og:description" content=")[^"]*(")', desc), (r'(<meta property="og:url" content=")[^"]*(")', url)):
         h2 = re.sub(a, lambda m, v=v: m.group(1) + esc(v) + m.group(2), h2)
     h2 = re.sub(r'<script type="application/ld\+json">.*?</script>', "", h2, count=1, flags=re.S)
-    tabs = '<a href="/top-10/">StayOdds Top 10</a><a href="/lists/stayodds-gold/">StayOdds Gold</a><a href="/lists/our-picks/">Our picks</a>'.replace(f'href="/lists/{slug}/"', f'href="/lists/{slug}/" class=on') + "".join(f'<a href="/lists/{x["slug"]}/">{esc(x["short"])}</a>' for x in LISTS)
+    tabs = '<a href="/top-10/">StayOdds Top 10</a><a href="/lists/stayodds-gold/">StayOdds Gold</a><a href="/lists/recommended/">Recommended</a>'.replace(f'href="/lists/{slug}/"', f'href="/lists/{slug}/" class=on') + "".join(f'<a href="/lists/{x["slug"]}/">{esc(x["short"])}</a>' for x in LISTS)
     items = "".join(_row(str(i), h, "gold", o, "StayOdds") for i, (h, o) in enumerate(rows, 1))
-    body = (f'<main><div class="al-wrap"><div class="al-banner {"is-ours" if ours else "is-gold"}">{score_mark("ours" if ours else "gold", 96)}<h1>{name}</h1><p>{len(rows)} {"hotels we stayed in and loved" if ours else "hotels have earned it"}</p></div>'
+    body = (f'<main><div class="al-wrap"><div class="al-banner {"is-ours" if ours else "is-gold"}">{score_mark("ours" if ours else "gold", 96)}<h1>{name}</h1><p>{len(rows)} {"hotels we stayed in ourselves and recommend" if ours else "hotels have earned it"}</p></div>'
             f'<nav class="al-tabs" aria-label="Award lists">{tabs}</nav><ol class="al-list">{items}</ol>{LOGO_GUIDE}</div></main>')
     out = dist / "lists" / slug
     out.mkdir(parents=True, exist_ok=True)
@@ -427,6 +427,10 @@ def write_award_lists(dist: Path, hotels: list[dict[str, Any]], template: str) -
         paths.append(f"/lists/{lst['slug']}/")
     paths.append(write_gold(dist, hotels, head, foot))
     paths.append(write_gold(dist, hotels, head, foot, ours=True))
+    # its first address, for a few hours on 28 Dec 2026
+    old = dist / "lists" / "our-picks"
+    old.mkdir(parents=True, exist_ok=True)
+    (old / "index.html").write_text('<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Moved</title><link rel="canonical" href="' + SITE + '/lists/recommended/"><meta http-equiv="refresh" content="0; url=/lists/recommended/"><meta name="robots" content="noindex"></head><body><a href="/lists/recommended/">This page has moved here</a></body></html>\n', encoding="utf-8")
     # index page
     idx = dist / "lists"
     cards = "".join(
@@ -443,7 +447,7 @@ def write_award_lists(dist: Path, hotels: list[dict[str, Any]], template: str) -
         h2.replace("</head>", PAGE_CSS + "</head>", 1)
         + '<main><div class="al-wrap"><div class="al-eyebrow">Award lists</div><h1>Hotel award lists</h1>'
         '<p class="al-sub">The World\'s 50 Best Hotels and the MICHELIN Keys, ordered and linked to full StayOdds scorecards.</p>'
-        f'<ol class="al-list"><li class="al-row"><div class="al-rank">{score_mark("", 44, always=True)}</div><div><a class="al-name" href="/top-10/">StayOdds Top 10</a><div class="al-meta">Our ten best hotels with an expert award</div></div></li><li class="al-row"><div class="al-rank">{score_mark("gold", 44)}</div><div><a class="al-name" href="/lists/stayodds-gold/">StayOdds Gold</a><div class="al-meta">98% and up, and every review site agrees</div></div></li><li class="al-row"><div class="al-rank">{score_mark("ours", 44)}</div><div><a class="al-name" href="/lists/our-picks/">Our picks</a><div class="al-meta">95% and up, and we stayed there ourselves</div></div></li>{cards}</ol>'
+        f'<ol class="al-list"><li class="al-row"><div class="al-rank">{score_mark("", 44, always=True)}</div><div><a class="al-name" href="/top-10/">StayOdds Top 10</a><div class="al-meta">The ten best of StayOdds Gold</div></div></li><li class="al-row"><div class="al-rank">{score_mark("gold", 44)}</div><div><a class="al-name" href="/lists/stayodds-gold/">StayOdds Gold</a><div class="al-meta">97% or more, with an expert award and lots of reviews</div></div></li><li class="al-row"><div class="al-rank">{score_mark("ours", 44)}</div><div><a class="al-name" href="/lists/recommended/">StayOdds Recommended</a><div class="al-meta">We stayed there ourselves, and it scores 90% or more</div></div></li>{cards}</ol>'
         '<p class="al-actions" style="margin-top:18px"><a class="al-btn" href="/insights/">How guests rate award winners →</a></p>'
         f'<section class="al-about">{MICHELIN_ABOUT}</section>'
         f'<section class="al-about">{W50_ABOUT}</section></div></main>' + foot + "</body>\n</html>\n"

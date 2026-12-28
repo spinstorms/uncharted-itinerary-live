@@ -1,36 +1,49 @@
 """Our logo beside a StayOdds score, and one tile per award: the same rules as the app (lib/scoreLogo.ts, lib/awardTiles.ts).
 
-  gold      98% and up, and the review sites agree: two sites with 50+ reviews each (Trip.com is not one of the two), 300+ in all,
-            and every site with 20+ reviews gives 95% or more by itself
-  ours      95% and up where we stayed and filmed (orange)
-  goldours  98% and up AND we stayed there (gold with an orange ring)
+  gold      StayOdds Gold: an expert award (MICHELIN Key, Forbes Five-Star, World's 50 Best), 1,000+ guest reviews on 3+ sites
+            with 100+ each, and a StayOdds score of 97% or more. The Top 10 is the ten best of these (build_top_lists.py)
+  ours      StayOdds Recommended: we stayed there ourselves and it scores 90% or more (orange)
+  goldours  both (gold with an orange ring)
+  A hotel that has closed has no award.
 """
 from __future__ import annotations
 
 import re
 from typing import Any
 
-GOLD_FROM, OURS_FROM, EACH, IN_ALL, EVERY_SITE = 98, 95, 50, 300, 95
-NAMES = {"gold": "StayOdds Gold", "ours": "Our pick", "goldours": "Gold and our pick"}
+GOLD_FROM, OURS_FROM, EACH, SITES, IN_ALL = 97, 90, 100, 3, 1000
+NAMES = {"gold": "StayOdds Gold", "ours": "StayOdds Recommended", "goldours": "Gold and Recommended"}
 LOGO = "/assets/stayodds-logo.png?v=5"
 
 
-def sites_agree(h: dict[str, Any]) -> bool:
+def enough_reviews(h: dict[str, Any]) -> bool:
     lic = (h.get("verifiedGuest") or {}).get("licensed") or {}
-    s = [x for x in lic.get("sources") or [] if (x.get("reviewCount") or 0) >= 20]
-    return (
-        sum(1 for x in s if x["reviewCount"] >= EACH and "trip.com" not in str(x.get("name")).lower()) >= 2
-        and sum(x["reviewCount"] for x in s) >= IN_ALL
-        and all((x.get("normalized100") or 0) >= EVERY_SITE for x in s)
-    )
+    n = [int(x.get("reviewCount") or 0) for x in lic.get("sources") or []]
+    return sum(1 for x in n if x >= EACH) >= SITES and sum(n) >= IN_ALL
+
+
+def expert_award(h: dict[str, Any]) -> bool:
+    """given by inspectors or a panel: La Liste and Travel + Leisure are built from reviews and votes, which the score has already"""
+    for a in h.get("officialAwards") or []:
+        url, lab = str(a.get("sourceUrl") or ""), str(a.get("label") or "")
+        if url.startswith("http") and (re.search(r"[123] MICHELIN|Five-Star", lab)
+                                       or (re.search(r"No\. \d+ (Hotel )?in the World", lab) and "travelandleisure" not in url)):
+            return True
+    return False
+
+
+def is_closed(h: dict[str, Any]) -> bool:
+    st = h.get("propertyStatus") or {}
+    return "closed" in f'{st.get("operatingStatus") or ""} {st.get("status") or ""}'.lower()
 
 
 def tier(h: dict[str, Any], score: float | None) -> str:
-    if score is None:
+    if score is None or is_closed(h):
         return ""
-    if h.get("visitedByUs"):
-        return "goldours" if score >= GOLD_FROM else "ours" if score >= OURS_FROM else ""
-    return "gold" if score >= GOLD_FROM and sites_agree(h) else ""
+    gold = score >= GOLD_FROM and expert_award(h) and enough_reviews(h)
+    if h.get("visitedByUs") and score >= OURS_FROM:
+        return "goldours" if gold else "ours"
+    return "gold" if gold else ""
 
 
 def mark(t: str, size: int, always: bool = False) -> str:
@@ -78,18 +91,18 @@ def without_award_repeats(eds: list[dict[str, Any]], awards: list[dict[str, Any]
 
 
 GUIDE = f"""<section class="so-goldguide"><h2>What our logos mean</h2>
-<div class="so-gg-row">{mark("gold", 60)}<div><b>StayOdds Gold</b><span>98% and up, and every review site agrees</span></div></div>
-<div class="so-gg-row">{mark("ours", 60)}<div><b>Our pick</b><span>95% and up, and we stayed there ourselves</span></div></div>
-<div class="so-gg-row">{mark("goldours", 60)}<div><b>Gold and our pick</b><span>98% and up, and we stayed there ourselves</span></div></div>
+<div class="so-gg-row">{mark("gold", 60)}<div><b>StayOdds Gold</b><span>97% or more, with an expert award and lots of reviews</span></div></div>
+<div class="so-gg-row">{mark("ours", 60)}<div><b>StayOdds Recommended</b><span>We stayed there ourselves, and it scores 90% or more</span></div></div>
+<div class="so-gg-row">{mark("goldours", 60)}<div><b>Gold and Recommended</b><span>Both: earned gold, and we stayed there</span></div></div>
 <div class="so-gg-how"><h3>How a hotel earns gold</h3>
-<p><b>98%</b><span>A StayOdds score of 98% or more</span></p>
-<p><b>300</b><span>reviews or more, on at least two sites with 50 each</span></p>
-<p><b>95%</b><span>or more on every review site, so one site alone cannot win it</span></p>
-<p class="so-gg-last">Where we stayed and filmed, our own score decides.</p></div></section>"""
+<p><b>1</b><span>expert award: a MICHELIN Key, Forbes Five-Star or World's 50 Best</span></p>
+<p><b>1,000</b><span>guest reviews or more, on at least three sites</span></p>
+<p><b>97%</b><span>or more as its StayOdds score</span></p>
+<p class="so-gg-last"><a href="/top-10/" style="color:inherit">The Top 10 is the ten best of these.</a></p></div></section>"""
 
 CSS = """<style>.so-goldguide{margin:26px 0;padding:24px;border-radius:22px;background:#FFFFFF;display:grid;gap:18px;max-width:780px}.so-goldguide h2{margin:0;font-size:22px}
 .so-gg-row{display:flex;align-items:center;gap:16px}.so-gg-row b{display:block;font-size:19px;line-height:1.3}.so-gg-row span{font-size:16px;line-height:1.35;color:#4A443C}
-.so-gg-how{padding:20px;border-radius:18px;background:#1B2A5E;color:#FFFFFF;display:grid;gap:12px}.so-gg-how h3{margin:0;font-size:20px;color:#F2D492}.so-gg-how p{margin:0;display:flex;align-items:center;gap:16px;font-size:16px;line-height:1.35}.so-gg-how p b{flex:none;width:68px;font-size:27px;line-height:1;color:#F2D492;letter-spacing:-.8px}.so-gg-last{font-weight:700}
+.so-gg-how{padding:20px;border-radius:18px;background:#1B2A5E;color:#FFFFFF;display:grid;gap:12px}.so-gg-how h3{margin:0;font-size:20px;color:#F2D492}.so-gg-how p{margin:0;display:flex;align-items:center;gap:16px;font-size:16px;line-height:1.35}.so-gg-how p b{flex:none;width:84px;font-size:27px;line-height:1;color:#F2D492;letter-spacing:-.8px}.so-gg-last{font-weight:700}
 .co-tier{position:absolute;right:12px;top:50px;z-index:2;line-height:0}
 .al-banner{border-radius:24px;padding:26px;margin:0 0 18px}.al-banner img{display:block;max-width:100%;height:auto}.al-banner h1{margin:18px 0 6px!important;color:inherit}.al-banner p{margin:0;font-size:17px;line-height:1.45;max-width:62ch}.al-banner .al-keys{display:flex;gap:10px;margin-top:14px}
 .al-banner.is-ours{background:#E8501A;color:#FFFFFF}.al-banner.is-ours img{border:2px solid #FFFFFF;box-sizing:border-box}.al-banner.is-fifty{background:linear-gradient(to bottom right,#45454F,#1B1B21);color:#FFFFFF}.al-banner.is-laliste{background:linear-gradient(to bottom right,#D3DBF9,#A4AFE4);color:#14110E}.al-banner.is-michelin,.al-banner.is-tl{background:#FFFFFF;color:#14110E}.al-banner.is-gold{background:#1B2A5E;color:#FFFFFF}.al-banner.is-gold h1{color:#F2D492}

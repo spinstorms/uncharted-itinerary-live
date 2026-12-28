@@ -602,6 +602,10 @@ def sb_get_all(sb_url: str, key: str, table: str, select: str = "*") -> list[dic
             rows = [({**r, "lat": _po[r["id"]]["lat"], "lng": _po[r["id"]]["lng"]} if r.get("id") in _po else r) for r in rows]
     rows = third_person_rows(table, rows)  # reviewers' words never read as ours (Oliver 24 Dec 2026)
     if select == "*":
+        for _r in rows:  # "Aman&#x27;s" reads "Aman's", for the website and the apps (Oliver, 28 Dec 2026, Amanpuri)
+            for _k in ("takeaway", "liked", "disliked", "standout", "watch_out"):
+                if isinstance(_r.get(_k), str) and "&" in _r[_k]:
+                    _r[_k] = html.unescape(html.unescape(_r[_k]))
         _APP_TABLES[table] = rows
     return rows
 
