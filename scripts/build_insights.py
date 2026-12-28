@@ -17,6 +17,8 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
+from logo_plates import usable
+
 ROOT = Path(__file__).resolve().parent.parent
 TEMPLATE = Path(__file__).resolve().parent / "insights_template.html"
 MIN_GROUP = 10  # for the insights charts
@@ -122,7 +124,7 @@ def hotel_logo(hid: str | None) -> str | None:
             raw = {}
         for k, v in raw.items():
             f = (v or {}).get("file")
-            if f and (ROOT / f).exists():
+            if f and usable(f) and (ROOT / f).exists():
                 _HOTEL_LOGOS[k] = "/" + f
     return _HOTEL_LOGOS.get(str(hid or ""))
 
@@ -621,7 +623,8 @@ def write_insights(dist: Path, hotels: list[dict[str, Any]], template: str, comp
     }
     # the hero's big photos: the full-size one (scripts/sharp_photos.py), not the small list picture stretched
     sharp = json.loads((ROOT / "data" / "sharp-photos.json").read_text())
-    data["heroPhotos"] = {f["id"]: u for f in d["favourites"][:8] if (u := sharp["same"].get(f["id"]) or sharp["other"].get(f["id"]))}
+    picked = json.loads((ROOT / "data" / "list-photos.json").read_text(encoding="utf-8"))["hotels"]  # chosen by hand: daytime ones
+    data["heroPhotos"] = {f["id"]: u for f in d["favourites"][:8] + d["disappoint"] if (u := (picked.get(f["id"]) or [""])[0] or sharp["same"].get(f["id"]) or sharp["other"].get(f["id"]))}
     page = (page.replace("__DATA__", json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/"))
             .replace("__DATE__", datetime.now(timezone.utc).strftime("%-d %B %Y"))
             .replace("__NHOTELS__", over_thousands(d["n"]))
@@ -651,7 +654,7 @@ def write_insights(dist: Path, hotels: list[dict[str, Any]], template: str, comp
     for k, v in bi["tabs"].items():
         (out / "brands" / f"{k}.json").write_text(json.dumps(v, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     (out / "index.html").write_text(
-        h2 + '<main><div style="max-width:960px;margin:0 auto;padding:28px 16px 56px">' + page + "</div></main>" + foot + "</body>\n</html>\n",
+        h2 + '<main><div style="max-width:1180px;margin:0 auto;padding:28px 16px 56px">' + page + "</div></main>" + foot + "</body>\n</html>\n",
         encoding="utf-8",
     )
     return ["/insights/"]

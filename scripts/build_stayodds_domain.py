@@ -148,7 +148,7 @@ def with_price_year(html: str, slug: str, year: dict) -> str:
     perks = (year.get("p") or {}).get(slug, "")
     extra = f' data-pd="{" ".join(year.get("pd") or [])}" data-p="{perks}"' if perks else ""
     html = html.replace(spot, f'<section id="soYear" aria-label="A year of prices" data-from="{year["from"]}" data-y="{weeks[:104]}"{extra}></section>\n          {spot}', 1)
-    return html.replace("</body>", '  <script src="/assets/stayodds-price-year.js?v=2" defer></script>\n</body>', 1)
+    return html.replace("</body>", '  <script src="/assets/stayodds-price-year.js?v=3" defer></script>\n</body>', 1)
 
 
 _MONTHS = "jan feb mar apr may jun jul aug sep oct nov dec".split()
@@ -737,6 +737,10 @@ def main() -> None:
     from build_top_lists import write_top_lists
 
     list_paths += write_top_lists(DIST, hotels, load_template("hotels/index.html"), compute_stayodds_py)
+    # the photo tiles on the home page: after the lists, whose first hotel and counts they show
+    from build_home import write_home
+
+    write_home(DIST, hotels, compute_stayodds_py)
     from build_collections import write_destinations_index
 
     list_paths += write_destinations_index(DIST, hotels, load_template("hotels/index.html"), compute_stayodds_py)

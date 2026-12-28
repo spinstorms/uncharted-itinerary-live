@@ -216,7 +216,7 @@ def _shell(src_template: str) -> tuple[str, str]:
 
 PAGE_CSS = """
 <style>
-.al-wrap{max-width:1040px;margin:0 auto;padding:28px 16px 56px}
+.al-wrap{max-width:1180px;margin:0 auto;padding:28px 16px 56px}
 .al-eyebrow{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent,#0f766e)}
 .al-wrap h1{font-size:clamp(26px,5vw,40px);line-height:1.15;margin:6px 0 10px}
 .al-sub{color:var(--muted,#5b6472);max-width:70ch;margin:0 0 14px}
@@ -239,6 +239,7 @@ PAGE_CSS = """
 .al-btn{display:inline-flex;align-items:center;gap:6px;padding:9px 16px;border-radius:999px;background:#ff5d22;color:#fff;font-weight:700;font-size:14px;text-decoration:none}
 .al-btn:hover{background:#e44b12}
 .al-btn.ghost{background:transparent;color:inherit;border:1px solid rgba(100,110,130,.4)}
+@media (max-width:640px){.al-tabs{flex-wrap:nowrap;overflow-x:auto;margin-inline:-16px;padding-inline:16px;scrollbar-width:none}.al-tabs::-webkit-scrollbar{display:none}.al-tabs a{flex:none;min-height:44px;display:inline-flex;align-items:center;box-sizing:border-box;font-size:15px}}
 .al-about{margin:30px 0 0;padding:18px 20px;border-radius:14px;background:rgba(100,110,130,.08);font-size:14.5px;line-height:1.6}
 .al-about h2{font-size:19px;margin:0 0 8px}.al-about h2+p{margin-top:0}.al-about ul{margin:6px 0 10px 18px;padding:0}
 .al-about + .al-about{margin-top:14px}
@@ -271,35 +272,35 @@ def banner(slug: str, h1: str, sub: str) -> str:
             f'<h1>{esc(h1)}</h1><p>{esc(sub)}</p></div>')
 
 
-def _photo(h: dict[str, Any]) -> str:
+_LOOKS: dict[str, Any] = {}
+
+
+def _look(h: dict[str, Any], big: bool) -> tuple[str, str, str]:
+    """a list tile's photo, the copy to fall back on, and the brand's logo; the sharp big photo for the first ones only"""
+    from build_collections import _logo_for, _logos, _photos
+    from build_home import _saved
+    from build_top_lists import _imgs
+    if not _LOOKS:
+        _LOOKS.update(photos=_photos(), logos=_logos())
     card = ROOT / "assets" / "card-photos" / f"{h['id']}.webp"
-    u = f"/assets/card-photos/{h['id']}.webp" if card.exists() else (h.get("thumbnail") or "")
-    if u and not u.startswith(("http", "/")):
-        u = "/" + u.lstrip("./")
-    return f'<img class="al-ph" src="{esc(u)}" alt="" width="92" height="74" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.visibility=\'hidden\'">' if u else '<span class="al-ph"></span>'
+    back = f"/assets/card-photos/{h['id']}.webp" if card.exists() else _saved(h)
+    lead = (_imgs(h, _LOOKS["photos"]) or [back])[0] if big or not card.exists() else back
+    return lead, back, _logo_for(h, _LOOKS["logos"])
 
 
-def _row(rank_label: str, h: dict[str, Any], kind: str = "", odds: int | None = None, of: str = "") -> str:
+def _row(rank_label: str, h: dict[str, Any], kind: str = "", odds: int | None = None, of: str = "", big: bool = False) -> str:
+    from award_labels import award_short_label
+    from build_home import list_tile
     g = guest100(h)
-    yt = len(h.get("youtubeReviews") or [])
-    critics = critic_summary(h)
-    badges = []
-    for a in one_per_award(_awards(h))[:3]:
-        badges.append(f'<span class="al-badge">{esc(a.get("label"))}</span>')
-    if yt:
-        badges.append(f'<span class="al-badge">{yt} video review{"s" if yt != 1 else ""}</span>')
-    if critics:
-        badges.append(f'<span class="al-badge">{esc(critics)}</span>')
-    score = f'<strong>{g}</strong>guest score' if g is not None else "<strong>—</strong>no guest score yet"
+    # what else it has won, never this list's own award again (every hotel here has that one)
+    own = {"fifty": "50 BEST", "tl": "LEISURE", "laliste": "LISTE", "michelin": "MICHELIN"}.get(kind, "-")
+    won = [award_short_label(a) for a in one_per_award(_awards(h)) if own not in str(a.get("awardBody") or "").upper()][:2]
+    more = " · ".join(f"<span>{esc(x)}</span>" for x in won if x)
+    rank = f'<span class="al-chip is-{kind}">{esc(rank_label)}</span>'
     if of:
-        score = f"<strong>{odds}%</strong>{of}"
-    return (
-        f'<li class="al-row has-ph"><div class="al-rank"><span class="al-chip is-{kind}">{esc(rank_label)}</span></div>{_photo(h)}'
-        f'<div><a class="al-name" href="../../stayodds/{esc(h["id"])}/">{esc(h["name"])}</a>'
-        f'<div class="al-meta">{esc(h.get("location"))}, {esc(h.get("country"))}</div>'
-        f'<div class="al-badges">{"".join(badges)}</div></div>'
-        f'<div class="al-score">{score_mark(score_tier(h, odds), 34)}{score}</div></li>'
-    )
+        return list_tile(rank, h, *_look(h, True), f"{odds}%", of, more)
+    return list_tile(rank, h, *_look(h, big), str(g) if g is not None else "–", "guest score" if g is not None else "no guest score yet", more,
+                     score_mark(score_tier(h, odds), 40))
 
 
 def _odds(h: dict[str, Any]) -> int | None:
@@ -318,7 +319,7 @@ def render(lst: dict[str, Any], hotels: list[dict[str, Any]], head: str, foot: s
     items = []
     for i, h in enumerate(rows, 1):
         lab = str(w50_rank(h)) if is_rank else str(tl_rank(h)) if is_tl else (f"{laliste_score(h):g}" if is_ll and laliste_score(h) else str(i))
-        items.append(_row(lab, h, _kind(lst["slug"]), _odds(h)))
+        items.append(_row(lab, h, _kind(lst["slug"]), _odds(h), big=i <= 12))
     present = len(rows)
     total = lst["official_total"]
     if is_rank:
@@ -377,7 +378,7 @@ def render(lst: dict[str, Any], hotels: list[dict[str, Any]], head: str, foot: s
         "Guest scores are verified licensed guest ratings; nothing on this page is estimated.</p>"
         f'<nav class="al-tabs" aria-label="Award lists">{tabs}</nav>'
         f'<div class="al-actions"><a class="al-btn" href="/hotels/?scope={MAP_SCOPE[lst["slug"]]}">View these hotels on the map &rarr;</a></div>'
-        f'<ol class="al-list">{"".join(items)}</ol>'
+        f'<ol class="lt is-guests">{"".join(items)}</ol>'
         f'<section class="al-about">{W50_ABOUT if is_rank else (TL_ABOUT if is_tl else (LL_ABOUT if is_ll else MICHELIN_ABOUT))}</section></div></main>'
     )
     return head.replace("</head>", PAGE_CSS + ld + "\n</head>", 1) + body + foot + "</body>\n</html>\n"
@@ -407,9 +408,9 @@ def write_gold(dist: Path, hotels: list[dict[str, Any]], head: str, foot: str, o
         h2 = re.sub(a, lambda m, v=v: m.group(1) + esc(v) + m.group(2), h2)
     h2 = re.sub(r'<script type="application/ld\+json">.*?</script>', "", h2, count=1, flags=re.S)
     tabs = '<a href="/top-10/">StayOdds Top 10</a><a href="/lists/stayodds-gold/">StayOdds Gold</a><a href="/lists/recommended/">Recommended</a>'.replace(f'href="/lists/{slug}/"', f'href="/lists/{slug}/" class=on') + "".join(f'<a href="/lists/{x["slug"]}/">{esc(x["short"])}</a>' for x in LISTS)
-    items = "".join(_row(str(i), h, "gold", o, "StayOdds") for i, (h, o) in enumerate(rows, 1))
+    items = "".join(_row(str(i), h, "ours" if ours else "gold", o, "StayOdds") for i, (h, o) in enumerate(rows, 1))
     body = (f'<main><div class="al-wrap"><div class="al-banner {"is-ours" if ours else "is-gold"}">{score_mark("ours" if ours else "gold", 96)}<h1>{name}</h1><p>{len(rows)} {"hotels we stayed in ourselves and recommend" if ours else "hotels have earned it"}</p></div>'
-            f'<nav class="al-tabs" aria-label="Award lists">{tabs}</nav><ol class="al-list">{items}</ol>{LOGO_GUIDE}</div></main>')
+            f'<nav class="al-tabs" aria-label="Award lists">{tabs}</nav><ol class="lt">{items}</ol>{LOGO_GUIDE}</div></main>')
     out = dist / "lists" / slug
     out.mkdir(parents=True, exist_ok=True)
     (out / "index.html").write_text(h2.replace("</head>", PAGE_CSS + "</head>", 1) + body + foot + "</body>\n</html>\n", encoding="utf-8")

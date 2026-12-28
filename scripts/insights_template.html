@@ -128,7 +128,7 @@ html body #giUpdated,html body #giUpdated *{color:#C2410C!important}
 html body #giStats .gi-stat b{color:#C2410C!important}
 html body #giStats .gi-stat span{color:#4A443C!important}
 html body #giMosaic span{color:#FFFFFF!important}
-html body #giMosaic span b{color:#FF8B5E!important}
+html body #giMosaic span b{color:#FFFFFF!important}
 </style>
 <style>
 .gi{--bg:#f4f6f9;--panel:#ffffff;--ink:#0f172a;--ink2:#475569;--muted:#8392a6;--line:#e3e8ef;--track:#e9edf3;--accent:#ff5d22;--accent-soft:#ffe3d8;--display:inherit;--body:inherit;color:var(--ink)}
@@ -204,11 +204,11 @@ html body #giMosaic span b{color:#FF8B5E!important}
   <a href="#water"><i style="background:#0284C7"></i>Free water</a>
 </nav>
 
-<section class="panel" aria-labelledby="h1a">
+<section class="panel wide" aria-labelledby="h1a">
   <div class="eyebrow">Guests versus awards</div>
   <h2 id="h1a">Award winners guests don't love</h2>
-  <p class="sub">Award-winning hotels that rank lowest with guests in their own country. Each is ranked by guest score against the other hotels in that country on StayOdds (only countries with 10 or more hotels). Left is guests' best, right is guests' worst.</p>
-  <div id="disappoint" style="display:grid;gap:14px"></div>
+  <p class="sub">Award-winning hotels that rank lowest with guests in their own country. Each is ranked by guest score against the other hotels in that country on StayOdds (only countries with 10 or more hotels).</p>
+  <div id="disappoint" class="gi-low"></div>
   <div class="note">Luxury guest scores sit close together (most are between 88 and 98), so a hotel can rank last in its country on a score that is still good. That is why the score and the number of reviews are shown under every rank.</div>
 </section>
 
@@ -472,22 +472,18 @@ if (D.stats) {
   document.getElementById('giStats').innerHTML = [[`${fmt(Math.floor(D.stats.hotels / 1000) * 1000)}+`, 'luxury hotels'], [fmt(D.stats.reviews), 'guest reviews'], [D.stats.brands, 'brands compared'], [D.stats.countries, 'countries']]
     .map(([v, l]) => `<div class="gi-stat"><b>${v}</b><span>${l}</span></div>`).join('');
 }
-document.getElementById('giMosaic').innerHTML = (D.favourites || []).filter((f) => PH[f.id] && f.id !== 'jabulani-safari').slice(0, 3).map((f) =>
+document.getElementById('giMosaic').innerHTML = (D.favourites || []).filter((f) => PH[f.id] && f.id !== 'jabulani-safari').slice(0, 3).map((f, i, a) => a[[1, 0, 2][i]] || f).map((f) =>
   `<a href="${hotelUrl(f.id)}"><img src="${esc((D.heroPhotos || {})[f.id] || PH[f.id])}" alt="" loading="eager" onerror="this.onerror=null;this.src='${esc(PH[f.id])}'"><span><b>${f.g}</b>${esc(f.name)}</span></a>`).join('');
 
 // Idea 1
 document.getElementById('disappoint').innerHTML = D.disappoint.map((r) => {
-  const pct = r.of > 1 ? (r.rank - 1) / (r.of - 1) * 100 : 0;
   const chips = r.awards.map((a) => typeof a === 'string' ? `<span class="tag">${esc(a)}</span>`
     : a.href ? `<a class="tag" href="${esc(a.href)}" style="text-decoration:none">${esc(a.t)}</a>` : `<span class="tag">${esc(a.t)}</span>`).join('');
-  return `<div style="display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:10px 18px;align-items:center">
-    <div class="gi-row" style="min-width:0">${ph(r.id)}<div style="min-width:0"><a href="${hotelUrl(r.id)}" style="font-family:var(--display);font-weight:800;font-size:17px;color:var(--ink);text-decoration:none">${esc(r.name)}</a>${lg(r.id)}<div style="margin-top:4px">${chips}</div></div></div>
-    <div style="min-width:0"><div style="position:relative;height:14px;border-radius:99px;background:var(--track)" aria-hidden="true">
-      <div style="position:absolute;left:0;top:0;bottom:0;width:${pct}%;border-radius:99px;background:var(--accent-soft)"></div>
-      <div style="position:absolute;top:50%;left:${pct}%;width:20px;height:20px;margin:-10px 0 0 -10px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 3px var(--panel)"></div></div>
-      <div style="display:flex;justify-content:space-between;font-size:11px;color:var(--muted);margin-top:4px"><span>guests' best</span><span>guests' worst</span></div>
-      <button type="button" class="so-rl-btn" data-rank-country="${esc(r.group)}" data-rank-me="${esc(r.id)}" style="font-family:var(--display);font-weight:700;font-size:18px;color:var(--accent);line-height:1.2">${ord(r.rank)} of ${r.of} <span style="font-size:12px;font-weight:700">· see all →</span></button>
-      <div style="font-size:12.5px;color:var(--ink2)">${esc(r.group)} hotels on StayOdds · ${r.guest}/100 from ${r.reviews.toLocaleString('en-GB')} reviews</div></div></div>`;
+  const big = (D.heroPhotos || {})[r.id] || PH[r.id], back = PH[r.id];
+  return `<div class="pt">${big ? `<img class="pt-ph" src="${esc(big)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.onerror=null;${back ? `this.src='${esc(back)}'` : 'this.remove()'}">` : ''}
+    <span class="pt-plate"><button type="button" class="so-rl-btn" data-rank-country="${esc(r.group)}" data-rank-me="${esc(r.id)}">${ord(r.rank)} of ${r.of}<small>see all →</small></button></span>
+    <div class="pt-in">${HL[r.id] ? `<span class="pt-logo"><img src="${esc(HL[r.id])}" alt="" loading="lazy"></span>` : ''}<h3 class="pt-t"><a href="${hotelUrl(r.id)}">${esc(r.name)}</a></h3>
+      <span class="pt-s">${esc(r.group)} hotels on StayOdds · ${r.guest}/100 from ${r.reviews.toLocaleString('en-GB')} reviews</span><div class="gi-low-aw">${chips}</div></div></div>`;
 }).join('');
 
 

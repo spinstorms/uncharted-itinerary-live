@@ -26,6 +26,13 @@
   function band(v) { return v < usual * 0.95 ? "low" : v > usual * 1.12 ? "high" : "usual"; }
   var ahead = have.filter(function (w) { return w.from >= today; });
   var low = ahead.reduce(function (a, b) { return b.gbp < a.gbp ? b : a; }), high = ahead.reduce(function (a, b) { return b.gbp > a.gbp ? b : a; });
+  // the Prices tile at the top of the page says the same
+  var tile = document.querySelector(".sh-tiles .is-price");
+  if (tile && tile.querySelector(".pt-week")) {
+    tile.querySelector(".pt-big").textContent = "~" + money(usual);
+    if (high.gbp / low.gbp >= 1.15) tile.querySelector(".pt-week").textContent = span(low);
+    else tile.querySelector(".pt-s").textContent = "";
+  }
   // months where the VIP perks rate was cheaper than the ordinary one
   var vip = {}, pd = (box.dataset.pd || "").split(" "), p = box.dataset.p || "", known = 0;
   pd.forEach(function (d, k) {

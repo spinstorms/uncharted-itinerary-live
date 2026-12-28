@@ -2569,6 +2569,7 @@ async function boot() {
       if (el) el.hidden = !show;
     };
     toggle("#discoverHeroSection", isFinder);
+    toggle("#todayNearSection", isFinder);
     toggle("#homeTripPlannerFeature", isFinder);
     toggle("#tripFinderSection", isFinder);
     toggle("#compareModeBanner", !isFinder);

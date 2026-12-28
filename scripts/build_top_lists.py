@@ -28,6 +28,7 @@ from pathlib import Path
 from typing import Any, Callable
 
 from build_award_lists import PAGE_CSS, _shell
+from logo_plates import plate as logo_plate
 from score_logo import GUIDE as LOGO_GUIDE, mark as score_mark, tier as score_tier
 from build_collections import CSS, SITE, _img_tag, _logo_for, _logos, _meta, _photos, esc
 from build_collections import _imgs as _gallery_imgs
@@ -44,8 +45,9 @@ def _imgs(h: dict, photos: dict) -> list:
     return picked + [u for u in _gallery_imgs(h, photos) if u not in picked]
 
 
-def _lead_img(h: dict, photos: dict, alt: str, eager: bool = False) -> str:
+def _lead_img(h: dict, photos: dict, alt: str, eager: bool = False, skip: int = 0) -> str:
     l = _imgs(h, photos)
+    l = l[skip:] + l[:skip]
     if not l:
         return ""
     rest = "|".join(l[1:])
@@ -126,9 +128,9 @@ def _hero(rows: list[dict[str, Any]], photos: dict[str, list[str]], kicker: str,
         return ""
     h = rows[0]["h"]
     where = ", ".join(x for x in (h.get("location"), h.get("country")) if x and str(x).strip())
-    return (f'<div class="tl-kicker">{esc(kicker)}</div><h1 class="tl-title">{esc(title)}</h1>'
-            f'<figure class="tl-fig"><div class="tl-img">{_lead_img(h, photos, h["name"], eager=True)}</div>'
-            f'<figcaption>No. 1: <b>{esc(h["name"])}</b>, {esc(where)}</figcaption></figure>')
+    return (f'<header class="pt tl-hero">{_lead_img(h, photos, h["name"], eager=True).replace("co-ph", "pt-ph", 1)}'
+            f'<div class="pt-in ht-row"><b class="ht-10" aria-hidden="true">{len(rows)}</b><span><span class="pt-k">{esc(kicker)}</span>'
+            f'<h1 class="pt-t">{esc(title)}</h1><span class="pt-s">No. 1: <b>{esc(h["name"])}</b>, {esc(where)}</span></span></div></header>')
 
 
 from site_weights import SITE_CAP, _capped  # noqa: E402,F401
@@ -214,7 +216,7 @@ def _card(i: int, r: dict[str, Any], photos: dict[str, list[str]], logos: dict[s
     aw = _card_awards(h)[:2] if show_awards else []
     return (
         f'<li class="co-card"><a href="/stayodds/{esc(h["id"])}/">'
-        + _lead_img(h, photos, h["name"])
+        + _lead_img(h, photos, h["name"], skip=1 if i == 1 else 0)  # No. 1's own photo is at the top of the page
         + '<span class="co-shade"></span>'
         f'<span class="co-rank">{i}</span><span class="co-pct g-pct" title="Guest score" aria-label="Guest score {r["guest"]}%">{PEOPLE}{r["guest"]}%</span>'
         + '<span class="co-txt">'
@@ -306,6 +308,8 @@ def _feature(i: int, r: dict[str, Any], photos: dict[str, list[str]], logos: dic
     h = r["h"]
     name = h["name"]
     imgs = _imgs(h, photos)
+    first = 1 if i == 1 and len(imgs) > 1 else 0  # No. 1's own photo is already the big one at the top of the page
+    imgs = imgs[first:] + imgs[:first]
     logo = _logo_for(h, logos)
     where = ", ".join(x for x in (h.get("location"), h.get("country")) if x and str(x).strip())
     g100 = None
@@ -333,12 +337,14 @@ def _feature(i: int, r: dict[str, Any], photos: dict[str, list[str]], logos: dic
         f'<div><img class="co-ph" src="{esc(u)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>'
         for u in imgs[1:4])
     parts = [
-        f'<li class="tf"><div class="tf-ph"><div class="tf-main">{_lead_img(h, photos, name)}'
-        + (f'<span class="tf-logo"><img src="{esc(logo)}" alt="{esc(h.get("brand") or name)}" loading="lazy"></span>' if logo else "")
+        f'<li class="tf"><div class="tf-ph"><div class="tf-main">{_lead_img(h, photos, name, skip=first)}<span class="tf-no">{i}</span>'
+        + (f'<span class="tf-logo{" is-pale" if "is-pale" in logo_plate(logo) else ""}"><img src="{esc(logo)}" alt="{esc(h.get("brand") or name)}" loading="lazy"></span>' if logo else "")
         + f'</div><div class="tf-thumbs">{thumbs}</div></div>',
-        f'<div class="tf-tx"><div class="tf-head"><span class="tf-no">{i}</span>{score_mark(score_tier(h, r["pct"]), 52)}<span class="tf-pct"><span class="g-num">{PEOPLE}{r["guest"]}%</span><small>Guest score</small></span></div>'
+        f'<div class="tf-tx"><h2><a href="/stayodds/{esc(h["id"])}/">{esc(name)}</a></h2>'
         f'<span class="tf-where">{esc(where)}</span>'
-        f'<h2><a href="/stayodds/{esc(h["id"])}/">{esc(name)}</a></h2>',
+        f'<div class="tf-head"><span class="tf-pct"><span class="g-num">{r["guest"]}%</span><small>Guest score</small></span>{score_mark(score_tier(h, r["pct"]), 60)}</div>',
+        (f'<blockquote class="tf-q">“{esc(q["text"])}”<small>A verified {esc(q["who"])} guest, {esc(q["date"])}</small></blockquote>' if q else ""),
+        '<details class="tf-more"><summary>Why it is on the list</summary>',
         f'<p class="tf-why">{esc(why)}'
         + (f' {esc("It also holds " + rec[0] + ".")}' if rec else "")
         + (f' {esc(rec[1][0].upper() + rec[1][1:] + ".")}' if len(rec) > 1 else "")
@@ -347,12 +353,11 @@ def _feature(i: int, r: dict[str, Any], photos: dict[str, list[str]], logos: dic
     ]
     if loves:
         parts.append(f'<p class="tf-k">What guests mention most</p><p class="tf-why">{esc(_join(loves)[0].upper() + _join(loves)[1:])}.</p>')
-    if q:
-        parts.append(f'<blockquote class="tf-q">“{esc(q["text"])}”<small>A verified {esc(q["who"])} guest, {esc(q["date"])}</small></blockquote>')
     if watch:
         parts.append(f'<p class="tf-k">Worth knowing</p><p class="tf-why">Some guests mention {esc(_join(watch))}.</p>')
     if press:
         parts.append(f'<p class="tf-why" style="font-size:13.5px;color:#64748b">Written up by {esc(_join(press[:3]))}.</p>')
+    parts.append("</details>")
     parts.append(f'<a class="tf-go" href="/stayodds/{esc(h["id"])}/">'
                  + (f"From £{int(price):,} a night in our latest check · " if price else "")
                  + "Full StayOdds breakdown &rarr;</a></div></li>")

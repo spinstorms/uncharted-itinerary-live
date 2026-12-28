@@ -24,6 +24,7 @@ import urllib.parse
 import urllib.request
 from collections import Counter
 from datetime import datetime, timedelta, timezone
+from logo_plates import plate as logo_plate
 from pathlib import Path
 from typing import Any
 
@@ -146,8 +147,55 @@ def so_big(u: str) -> str:
     return re.sub(r"/max\d+(x\d+)?/", "/max1920x1080/", u) if "bstatic.com" in u else u
 
 
+def hero_tiles(h: dict, o: dict, vg: dict | None, raw_thumb: str, hero_src: str) -> str:
+    """The app's photo tiles under the big photo (28 Dec 2026): one number each, and a tap goes to the full section. With no
+    photo left for one it keeps its colour: orange is us, gold is weather, green is guests, teal is getting around."""
+    from build_home import MONTHS, photo
+    from datetime import date
+    from year_insights import _dec, _files, usual_price, year_of
+
+    lead = {so_photo_key(raw_thumb), so_photo_key(hero_src)} - {""}
+    pics = [p["u"] for p in so_gallery(h["id"]) if p.get("u") and so_photo_key(p["u"]) not in lead and not OCCASION.search(p["u"].split("/")[-1])]
+    weeks, year = (_files()[0].get("h") or {}).get(h["id"], ""), year_of(h["id"])
+    price, climate = (h.get("priceSnapshot") or {}).get("nightlyGbp"), _files()[1].get(h["id"])
+    tiles = []
+
+    def add(cls: str, href: str, kicker: str, big: str, small: str, extra: str = "") -> None:
+        tiles.append((cls, href, kicker, big, small, extra))
+
+    if o["firstHand"] and o.get("personalScore25") is not None:
+        add("is-ours", "#our-stay", "Our stay", f'{fmt_score_num(o["personalScore25"])}/{o["personalScoreMax"]}', "")
+    if price or year:
+        week = ""
+        if year:  # the same week as the chart below names; stayodds-price-year.js sets it again on the day it is read
+            start = date.fromisoformat(_files()[0]["from"])
+            ahead = [(g, start + timedelta(days=7 * k)) for k in range(52) if (g := _dec(weeks[k * 2:k * 2 + 2])) and start + timedelta(days=7 * k) >= date.today()]
+            if ahead and max(ahead)[0] / min(ahead)[0] >= 1.15:  # when every week costs about the same there is no cheap one
+                d = min(ahead)[1]
+                week = " - ".join(f"{x.day} {x:%b}" for x in (d, d + timedelta(days=6)))
+        add("is-price", "#soYear" if len(weeks) >= 104 and year else "#so2-dates", "Prices", f'~£{usual_price(h["id"]):,}' if year else f'£{int(price):,}',
+            f'<span>Cheapest week</span><br><span class="pt-week">{week}</span>' if week else "a night")
+    if climate:
+        now = date.today().month - 1
+        add("is-sun", "#soWx", "Weather", f"{climate[0][now]}°", f"<span>{MONTHS[now]}</span>", f' data-high="{",".join(map(str, climate[0]))}"')
+    if vg and vg.get("rating"):
+        add("is-good", "#guest-scores", "Guests", f'{vg["rating"]:g}/{int(vg.get("scale", 10))}', f'{int(vg.get("reviewCount") or 0):,} reviews' if vg.get("reviewCount") else "")
+    if h.get("lat") and h.get("lng"):
+        add("is-way", "#soAround", "Nearby", "", "Airport, town and sights")
+    if len(tiles) < 2:
+        return ""
+    if len(pics) > len(tiles):  # a gallery opens with the same view as the hotel's main photo
+        pics = pics[1:]
+    out = ""
+    for i, (cls, href, kicker, big, small, extra) in enumerate(tiles):
+        name = f'<b class="pt-big">{big}</b>' if big else ""
+        out += (f'<a class="pt {cls}" href="{href}"{extra}>{photo(pics[i]) if i < len(pics) else ""}<span class="pt-in"><span class="{"pt-k" if big else "pt-t"}">{kicker}</span>'
+                f'{name}{f"<span class={chr(34)}pt-s{chr(34)}>{small}</span>" if small else ""}</span></a>')
+    return f'<nav class="sh-tiles is-{len(tiles)}" aria-label="On this page">{out}</nav>'
+
+
 def so_photo_strip(h: dict, raw_thumb: str, hero_src: str = "") -> str:
-    """Photo-first hotel pages: a row of the hotel's own photos under the hero. Every photo opens full size."""
+    """Every photo of the hotel behind one small button on its big photo; the photos themselves are on the tiles below."""
     lead = {so_photo_key(raw_thumb), so_photo_key(hero_src)} - {""}
     pics = [p["u"] for p in so_gallery(h["id"]) if p.get("u") and p["u"] != raw_thumb and so_photo_key(p["u"]) not in lead]
     plain = [u for u in pics if not OCCASION.search(u.split("/")[-1])]  # a party or an offer banner says nothing about the hotel
@@ -156,16 +204,9 @@ def so_photo_strip(h: dict, raw_thumb: str, hero_src: str = "") -> str:
         return ""
     allp = ([hero_src] if hero_src else []) + pics
     big = json.dumps([so_big(u) for u in allp])
-    off = 1 if hero_src else 0
-    shown = pics[:4]
-    extra = len(pics) - len(shown)
-    btns = []
-    for i, p in enumerate(shown):
-        more = f'<span class="so2-phmore">+{extra}</span>' if (i == len(shown) - 1 and extra > 0) else ""
-        btns.append(
-            f'<button type="button" class="so2-ph" data-ph="{i + off}" aria-label="{esc(h["name"])}, open photo {i + 1 + off}">'
-            f'<img src="{esc(p)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" />{more}</button>'
-        )
+    btns = [f'<button type="button" class="so2-ph sh-count" data-ph="0" aria-label="{esc(h["name"])}, {len(allp)} photos">'
+            '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true">'
+            f'<rect x="3" y="7" width="14" height="13" rx="2.5"/><path d="M7 7V5.5A1.5 1.5 0 0 1 8.5 4h11A1.5 1.5 0 0 1 21 5.5v9a1.5 1.5 0 0 1-1.5 1.5H17"/></svg>{len(allp)}</button>']
     # openly licensed photos (Wikimedia Commons) need their credit next to them (Oliver 8 Dec 2026: fill thin galleries)
     creds = list(dict.fromkeys(p["cr"] for p in so_gallery(h["id"]) if isinstance(p, dict) and p.get("cr")))
     credit = (f'<p class="so2-phcredit" style="font-size:12px;opacity:.7;margin:6px 2px 0">Photos: {esc("; ".join(creds))}, via Wikimedia Commons</p>'
@@ -208,19 +249,14 @@ def hero_photo(hid: str, raw_thumb: str, img_src: str) -> tuple[str, str, int]:
     back = f"""referrerpolicy="no-referrer" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='{esc(img_src)}'\""""
     same = (_SHARP.get("same") or {}).get(hid)
     if same and width:
-        # a computer screen draws it about 520 wide, so an 800 copy is enough there; phones and fine screens take the original
-        return (f'{small} srcset="{esc(img_src)} {width}w, {esc(same).replace(",", "%2C").replace(" ", "%20")} 2400w" sizes="(max-width: 980px) 92vw, 540px" {back}', same, 0)
+        # a computer screen draws it about 720 wide, so an 800 copy is enough there; phones and fine screens take the original
+        return (f'{small} srcset="{esc(img_src)} {width}w, {esc(same).replace(",", "%2C").replace(" ", "%20")} 2400w" sizes="(max-width: 900px) 94vw, 720px" {back}', same, 0)
     if same:
         return f'src="{esc(same)}" {back}', same, 0
     other = (_SHARP.get("other") or {}).get(hid)
     if other and width < 1000:
         return f'src="{esc(other)}" {back}', other, 0
     return small, "", width
-
-
-# logos drawn in white: on a light plate or the light page nobody can see them, so they get a dark one, day and night
-PALE_LOGOS = {"the-ungasan-bali", "posada-ayana", "lime-wood-hotel", "ozen-reserve-bolifushi", "pensione-america", "hotel-santa-maria-briones",
-              "the-blackpine", "the-frances-modern-inn", "art-legacy-hotel-baixa-chiado"}
 
 
 def no_lone_tile(tiles: list[str]) -> list[str]:
@@ -1554,8 +1590,8 @@ def _in_brief_html(h: dict[str, Any], o: dict[str, Any], gr: dict[str, Any], pri
         out.append(f"The best time to go is {best_lbl}: {best_reason[:1].lower() + best_reason[1:]}.")
     if len(out) < 3:
         return ""
-    return (f'<section class="so2-section" id="in-brief"><h2 class="so2-h2">{esc(name)} in brief</h2>'
-            f'<p class="so3-text" style="font-size:15.5px;line-height:1.6">{esc(" ".join(out))}</p></section>')
+    return (f'<section class="so2-section" id="in-brief"><details class="so-brief"><summary><h2 class="so2-h2">{esc(name)} in brief</h2></summary>'
+            f'<p class="so3-text" style="font-size:16px;line-height:1.6">{esc(" ".join(out))}</p></details></section>')
 
 def _award_tile(a: dict[str, Any], tile) -> str:
     """An award in its owner's colours with its own logo (the app: components/AwardFace.tsx; files and sources in assets/awards)."""
@@ -2446,7 +2482,7 @@ def render_seo_page(
         _big = "Guests agree" if abs(_gm) <= 3 else f"Guests {'+' if _gm > 0 else '−'}{abs(_gm)}"
         _tone = "is-eq" if abs(_gm) <= 3 else ("is-up" if _gm > 0 else "is-down")
         so_gap_photo = (f'<div class="so3-gap {_tone}" title="StayOdds Gap: how far guests are from {_vs}">'
-                        f'<span class="so3-gap-k">Guests vs {_vs}</span><b>{esc(_big)}</b>'
+                        f'<b>{esc(_big)}</b>'
                         f'<span class="so3-gap-l">{"Our stay" if o["firstHand"] else "Critics"} {round(float(so_left))} · Guests {round(float(so_right))}</span></div>')
 
     so_ring = (
@@ -2535,7 +2571,7 @@ def render_seo_page(
             '<a href="#so2-dates">Compare both for your dates</a> · <a href="/perks/">All hotels with perks</a></p>'
         )
     so_hero_html = f"""
-          <div class="so2-score">{so_ring}<div class="so2-verdict"><strong>{esc(so_verdict)}</strong><span>{esc(so_sub)}</span></div></div>
+          <div class="so2-score"><div class="so2-verdict"><strong>{esc(so_verdict)}</strong><span>{esc(so_sub)}</span></div></div>
           <div class="so2-actions{" has-perks" if _wh_id else ""}">
             {perks_btn_html}
             <a class="so2-btn-price" id="detailPrimaryBookingBtn" data-base-url="{esc(h['bookingUrl'])}" href="{esc(tp_wrap(h['bookingUrl']))}" target="_blank" rel="{primary_book_rel}"{' data-quiet="1"' if _wh_id else ""}>{"Standard rate" if _wh_id else "Check live prices"}{price_bits} &nearr;</a>
@@ -2682,6 +2718,8 @@ def render_seo_page(
                          f'{f"<div class=\'key-facts-flags\'>{red_flags_html}</div>" if red_flags_html else ""}'
                          f'{property_status_html if ps_has else ""}</details>')
 
+    _hero_src = hero_big or (img_src if img_src.startswith("http") else "/" + img_src.lstrip("./").lstrip("/"))
+    _hero_strip = so_photo_strip(h, raw_thumb, _hero_src)
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -2711,7 +2749,7 @@ def render_seo_page(
   <script>if(window.self!==window.top||location.search.includes("embed=1"))document.documentElement.classList.add("is-embedded");</script>
   <style>.site-header{{background:#071323!important;}}html.is-embedded .site-header,html.is-embedded .site-footer,html.is-embedded .hub-back-link{{display:none!important;}}</style>
   <link rel="stylesheet" href="../../assets/styles.min.css?v=48" />
-  <link rel="stylesheet" href="../../assets/stayodds-hotel.css?v=26" />
+  <link rel="stylesheet" href="../../assets/stayodds-hotel.css?v=27" />
   <script data-goatcounter="https://stayodds.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
   <script type="text/javascript">
       (function(c,l,a,r,i,t,y){{
@@ -2746,32 +2784,30 @@ def render_seo_page(
       </div>
 
       <section class="detail-hero">
-        <div class="detail-hero-media">
-          <div class="yt-stage"{' data-yt-host' if h.get('videoId') else ''}{f' style="max-width:{hero_max}px"' if hero_max else ''}>
+        <div class="detail-hero-media"{f' style="max-width:{hero_max}px"' if hero_max else ''}>
+          <div class="yt-stage"{' data-yt-host' if h.get('videoId') else ''}>
             <img {hero_attrs} alt="{esc(h['name'])}" fetchpriority="high" decoding="async" />
-            {so_gap_photo}
             {yt_overlay(h, inline=True)}
           </div>
-          {so_photo_strip(h, raw_thumb, hero_big or img_src if hero_big or img_src.startswith('http') else '/' + img_src.lstrip('./').lstrip('/'))}
-          {(f'<p class="photo-credit" style="font-size:11.5px;color:var(--ink-muted,#76736c);margin:6px 2px 0;"><a href="{esc(h["photoCredit"]["url"])}" target="_blank" rel="noopener" style="color:inherit;">{esc(h["photoCredit"]["text"])}</a></p>') if h.get("photoCredit") else ""}
-          {f'<div class="detail-hero-badges"><span class="tag {ps_tag_cls}">{esc(ps_badge_lbl)}</span></div>' if ps_box_cls in ('is-danger', 'is-warn') else ''}
+          {f'<a class="sh-tier" href="/lists/{"recommended" if _tier == "ours" else "stayodds-gold"}/">{score_mark(_tier, 34, True)}<span>{TIER_NAMES[_tier]}</span></a>' if _tier else ''}
+          {_hero_strip}
+          <div class="sh-over">
+            <div class="sh-name">
+              {(lambda lg: f'<span class="{logo_plate(lg[0])}"><img src="../..{esc(lg[0])}" alt="{esc(lg[1])}" title="{esc(lg[1])}" /></span>' if lg else '')(logo_for_hotel(h.get("brand"), h.get("id"), h.get("name") or ""))}
+              <h1 class="detail-title">{esc(h['name'])}</h1>
+              <p class="sh-where">{esc(h['location'])}, {esc(h['country'])}</p>
+            </div>
+            <div class="pt-plate sh-plate">{so_ring}{so_gap_photo}</div>
+          </div>
         </div>
         <div class="detail-hero-body">
-          <div class="so2-hero-eyebrow">
-            <span class="so2-hero-eyebrow-lbl so-ourmark">{score_mark(_tier, 44 if _tier else 34, True)}{f'<a class="so-tiername" href="/lists/stayodds-gold/">{TIER_NAMES[_tier]}</a>' if _tier else 'StayOdds<em>.</em>'}</span>
-          </div>
-          {(lambda lg: f'<img class="so2-brand-logo{" is-pale" if Path(lg[0]).stem in PALE_LOGOS else ""}" src="../..{esc(lg[0])}" alt="{esc(lg[1])}" title="{esc(lg[1])}" />' if lg else '')(logo_for_hotel(h.get("brand"), h.get("id"), h.get("name") or ""))}
-          <h1 class="detail-title">{esc(h['name'])}</h1>
-          <div class="meta-line">
-            <span>{esc(h['location'])}, {esc(h['country'])}</span>
-            {f"<span>&bull;</span><span>{esc(h['brand'])}</span>" if h.get('brand') else ""}
-            {f"<span>&bull;</span><span><strong>{esc((h.get('priceSnapshot') or {}).get('label') or h.get('priceRange'))}</strong></span>" if ((h.get('priceSnapshot') or {}).get('label') or h.get('priceRange')) else ""}
-          </div>
-
+          {f'<div class="detail-hero-badges"><span class="tag {ps_tag_cls}">{esc(ps_badge_lbl)}</span></div>' if ps_box_cls in ('is-danger', 'is-warn') else ''}
+          {(f'<p class="photo-credit" style="font-size:11.5px;color:var(--ink-muted,#76736c);margin:6px 2px 0;"><a href="{esc(h["photoCredit"]["url"])}" target="_blank" rel="noopener" style="color:inherit;">{esc(h["photoCredit"]["text"])}</a></p>') if h.get("photoCredit") else ""}
           {so_hero_html}
           {so_highlights_html}
         </div>
       </section>
+      {hero_tiles(h, o, vg, raw_thumb, _hero_src)}
       {_in_brief_html(h, o, gr, price_medians, best_months_lbl, best_months_reason)}
       {so_critics_html}
       <div class="so3-stack">{so_voices_html}{so_love_html}</div>

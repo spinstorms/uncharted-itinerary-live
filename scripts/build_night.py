@@ -247,6 +247,15 @@ def no_dark_rules(css: str) -> str:
     return "".join(out) + css[i:]
 
 
+def with_tiles(t: str) -> str:
+    """The photo tiles' look and movement, right after the light sheet, on every page that has it."""
+    m = re.search(r'<link rel="stylesheet" href="/assets/stayodds-light\.css[^>]*>', t)
+    if not m or "stayodds-tiles.css" in t:
+        return t
+    t = t[:m.end()] + '\n  <link rel="stylesheet" href="/assets/stayodds-tiles.css?v=1" />' + t[m.end():]
+    return t.replace("</body>", '  <script src="/assets/stayodds-tiles.js?v=1" defer></script>\n</body>', 1)
+
+
 def light_only(dist: Path) -> int:
     """Light for everybody: no dark rule is left in a page or a sheet, and the browser is told so (form boxes, scroll bars, its own bar)."""
     n = 0
@@ -259,6 +268,7 @@ def light_only(dist: Path) -> int:
             metas = '<meta name="color-scheme" content="light only" />\n  <meta name="theme-color" content="%s" />' % bar
             t = re.sub(r'[ \t]*<meta name="(?:color-scheme|theme-color)"[^>]*>[ \t]*\n?', "", t)
             t = re.sub(r"(<head[^>]*>(?:\s*<meta charset=[^>]*>)?)", lambda m: m[1] + "\n  " + metas, t, count=1, flags=re.I)
+            t = with_tiles(t)
         if t != s:
             p.write_text(t, encoding="utf-8")
             n += 1

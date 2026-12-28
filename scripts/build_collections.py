@@ -17,6 +17,8 @@ import re
 from pathlib import Path
 from typing import Any, Callable
 
+from logo_plates import usable
+
 from build_award_lists import PAGE_CSS, _shell
 from score_logo import mark as score_mark, tier as score_tier
 
@@ -47,7 +49,7 @@ COLLECTIONS: list[dict[str, Any]] = [
      "test": lambda h, t: h.get("id") not in NO_WATER_VILLAS
      and (bool(re.search(r"over-?water|water villa|water bungalow|lagoon villa|water pavilion|on stilts", t))
           or h.get("country") in ("Maldives", "French Polynesia"))},
-    {"slug": "safari-lodges", "title": "Best safari lodges & camps", "short": "Safari lodges",
+    {"slug": "safari-lodges", "title": "Best safari lodges & camps", "short": "Safari lodges", "cover": "sabi-sabi-earth-lodge",
      "sub": "Lodges and tented camps in Africa's great game reserves, best StayOdds score first.",
      "test": lambda h, t: h.get("country") in SAFARI_COUNTRIES
      and bool(re.search(r"safari|game (reserve|drive|lodge)|tented|\bcamp\b|maasai|masai|mara\b|serengeti|ngorongoro|"
@@ -160,7 +162,7 @@ COLLECTIONS += [
      "sub": "Far enough north to see the aurora on clear, dark nights, September to March.",
      "test": lambda h, t: ((_lat(h) or 0) >= 63.5 or h.get("country") == "Iceland"
                            or bool(AURORA_PLACES.search(f"{h.get('location') or ''} {h.get('name') or ''}")))},
-    {"slug": "christmas-markets", "title": "Best hotels for Christmas markets", "short": "Christmas markets", "winter": True,
+    {"slug": "christmas-markets", "title": "Best hotels for Christmas markets", "short": "Christmas markets", "winter": True, "cover": "altstadt-vienna",
      "sub": "Europe's Christmas-market cities, from Vienna and Prague to Copenhagen.",
      "test": lambda h, t: bool(XMAS_MARKETS.search(f"{h.get('city') or ''} {h.get('location') or ''}"))},
     {"slug": "winter-sun", "title": "Best hotels for winter sun", "short": "Winter sun", "winter": True, "cap": 100,
@@ -365,7 +367,7 @@ def _logo_for(h: dict[str, Any], logos: dict[str, str]) -> str:
                 return logos[k]
     # independents: the hotel's own logo when we have one
     for d in ("hotel-logos-hd", "hotel-logos"):
-        if (ROOT / "assets" / d / f"{h['id']}.png").exists():
+        if (ROOT / "assets" / d / f"{h['id']}.png").exists() and usable(f"assets/{d}/{h['id']}.png"):
             return f"/assets/{d}/{h['id']}.png"
     return ""
 
@@ -471,13 +473,13 @@ def write_collections(dist: Path, hotels: list[dict[str, Any]], template: str, c
         for c in live)
     strip = (
         '<style>.soc{margin:22px 0 6px}.soc-head{display:flex;align-items:center;justify-content:space-between;margin:0 2px 10px}'
-        '.soc-head h2{margin:0;font-size:20px;font-weight:800}.soc-head a{color:#E8501A;font-weight:800;text-decoration:none;font-size:14px}'
+        '.soc-head h2{margin:0;font-size:26px;font-weight:800;letter-spacing:-.03em}.soc-head a{color:#E8501A;font-weight:800;text-decoration:none;font-size:16px}'
         '.soc-row{list-style:none;margin:0;padding:0 0 4px;display:grid;grid-auto-flow:column;grid-auto-columns:minmax(150px,1fr);gap:10px;overflow-x:auto;scrollbar-width:none}'
-        '.soc-row::-webkit-scrollbar{display:none}.soc-card{position:relative;display:block;height:170px;border-radius:18px;overflow:hidden;background:#1D1916;color:#fff;text-decoration:none}'
+        '.soc-row::-webkit-scrollbar{display:none}.soc-card{position:relative;display:block;height:232px;border-radius:24px;overflow:hidden;background:#1D1916;color:#fff;text-decoration:none}'
         '.soc-card .co-ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .4s}.soc-card:hover .co-ph{transform:scale(1.04)}'
         '.soc-card:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 45%,rgba(0,0,0,.82))}'
         '.soc-txt{position:absolute;left:12px;right:12px;bottom:11px;z-index:1;display:flex;flex-direction:column}'
-        '.soc-txt b{font-size:16px;line-height:1.2}.soc-txt small{font-size:12px;color:#E7DFD6;font-weight:700;margin-top:2px}</style>'
+        '.soc-txt b{font-size:20px;line-height:1.15;letter-spacing:-.02em}.soc-txt small{font-size:14px;color:#E7DFD6;font-weight:700;margin-top:2px}</style>'
         '<div class="soc" aria-label="Collections"><div class="soc-head"><h2>Collections</h2>'
         '<a href="/collections/" style="color:#C2410C">See all &rarr;</a></div>'
         f'<ol class="soc-row">{strip_cards}</ol></div>'

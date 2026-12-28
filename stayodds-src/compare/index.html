@@ -195,54 +195,40 @@
       </div>
     </section>
 
-    <section id="todayNearSection" aria-label="Score of the Day and hotels near you" style="padding:18px 0 4px" hidden></section>
+    <section id="todayNearSection" aria-label="Score of the Day and hotels near you" style="padding:14px 0 0"><div class="container"><!--SO_HOME_TODAY--></div></section>
 
     <!-- Visual 3-Tile Luxury Bento (Trip Planner · World Map · Compare VS) + iOS/Android App & YouTube Banner -->
     <section class="home-trip-feature-section" id="homeTripPlannerFeature">
       <div class="container">
         <div class="home-bento-grid">
-          <!-- 1. Multi-Hotel Trip Planner Tile -->
-          <div class="hb-tile is-apricot">
-            <div>
-              <span class="htf-eyebrow">TRIP PLANNER</span>
-              <h2 class="hb-title">Plan multi-hotel trips</h2>
-              <p class="hb-sub">Live nightly rates in GBP, EUR or USD, satellite route map &amp; Share Card.</p>
-              <div class="hb-starter-pills">
-                <a class="hb-starter-pill" href="../trips/?starter=thailand">Thailand &rarr;</a>
-                <a class="hb-starter-pill" href="../trips/?starter=maldives">Maldives &rarr;</a>
-                <a class="hb-starter-pill" href="../trips/?starter=japan">Japan &rarr;</a>
+          <!-- 1. Trip planner -->
+          <div class="pt ht-trip">
+            <img class="pt-ph" src="/assets/home/trips.webp" alt="" width="1100" height="688" loading="lazy" decoding="async" />
+            <div class="pt-in">
+              <h2 class="pt-t">Plan multi-hotel trips</h2>
+              <div class="ht-pills">
+                <a href="../trips/?starter=thailand">Thailand &rarr;</a>
+                <a href="../trips/?starter=maldives">Maldives &rarr;</a>
+                <a href="../trips/?starter=japan">Japan &rarr;</a>
               </div>
+              <a class="pt-btn" href="../trips/">Open Trip Planner &rarr;</a>
             </div>
-            <a class="btn btn-primary hb-cta" href="../trips/">Open Trip Planner &rarr;</a>
           </div>
 
-          <!-- 2. World Satellite Map Tile (Option C) -->
-          <a class="hb-tile is-map" href="../hotels/">
-            <div class="hb-map-dot" aria-hidden="true"></div>
-            <div>
-              <span class="htf-eyebrow">INTERACTIVE SATELLITE MAP</span>
-              <h2 class="hb-title">World Map</h2>
-              <p class="hb-sub">Explore over 4,000 hotels, MICHELIN Keys &amp; filmed stays across the globe.</p>
-            </div>
-            <span class="hb-link-cta">Open the map &rarr;</span>
+          <!-- 2. World map: every hotel is a dot -->
+          <a class="pt ht-map" href="../hotels/"><i aria-hidden="true"></i>
+            <span class="pt-in"><span class="pt-t" role="heading" aria-level="2">World Map</span><span class="pt-s">Over 4,000 hotels</span></span>
           </a>
 
-          <!-- 3. Visual Head-to-Head Compare Tile -->
-          <button type="button" class="hb-tile is-compare" id="bentoOpenCompareBtn">
-            <div>
-              <span class="htf-eyebrow">HEAD-TO-HEAD</span>
-              <h2 class="hb-title">Compare 2 or 3 Hotels</h2>
-              <div class="hb-vs-mini">
-                <div><strong>96%</strong><span>Bulgari Bali</span></div>
-                <em>VS</em>
-                <div><strong>97%</strong><span>Aman Tokyo</span></div>
-              </div>
-            </div>
-            <span class="hb-link-cta">Compare any hotels &rarr;</span>
+          <!-- 3. Compare: two real hotels and their scores -->
+          <button type="button" class="pt ht-cmp" id="bentoOpenCompareBtn">
+            <span class="ht-pair" aria-hidden="true"><!--SO_HOME_COMPARE--></span>
+            <span class="pt-in"><span class="pt-t" role="heading" aria-level="2">Compare 2 or 3 Hotels</span></span>
           </button>
         </div>
 
         <!-- Prominent StayOdds Mobile App Download + YouTube Channel Banner -->
+        <!--SO_HOME_AWARDS-->
         <!--SO_COLLECTIONS_STRIP-->
         <div class="app-promo-banner" aria-label="StayOdds mobile apps and YouTube channel">
           <div class="app-promo-left">
@@ -591,31 +577,9 @@
         <div class="section-header" style="margin-bottom:14px;">
           <div>
             <h2 class="section-title">Browse by Destination Guide</h2>
-            <p class="section-subtitle">Region and country guides built from StayOdds hotels, their awards and linked press reviews.</p>
           </div>
         </div>
-        <div class="dest-guides-grid">
-          <a class="dest-guide-chip" href="../destinations/maldives/">Maldives &rarr;</a>
-          <a class="dest-guide-chip" href="../destinations/bali-indonesia/">Bali &amp; Indonesia &rarr;</a>
-          <a class="dest-guide-chip" href="../destinations/europe/">Europe &rarr;</a>
-          <a class="dest-guide-chip" href="../destinations/canary-islands/">Canary Islands &rarr;</a>
-          <a class="dest-guide-chip" href="../destinations/mexico/">Mexico &rarr;</a>
-          <a class="dest-guide-chip" href="../destinations/caribbean/">Caribbean &rarr;</a>
-          <a class="dest-guide-chip" href="../destinations/americas/">Americas &rarr;</a>
-          <a class="dest-guide-chip" href="../destinations/asia/">Asia &rarr;</a>
-          <a class="dest-guide-chip" href="../destinations/middle-east/">Middle East &rarr;</a>
-          <a class="dest-guide-chip" href="../destinations/thailand/">Thailand &rarr;</a>
-          <a class="dest-guide-chip" href="../destinations/indian-ocean-africa/">Indian Ocean &amp; Africa &rarr;</a>
-          <a class="dest-guide-chip" href="../destinations/bora-bora/">Bora Bora &rarr;</a>
-          <a class="dest-guide-chip" href="../destinations/italy/">Italy &rarr;</a>
-          <a class="dest-guide-chip" href="../destinations/japan/">Japan &rarr;</a>
-          <a class="dest-guide-chip" href="../destinations/australia-new-zealand/">Australia &amp; New Zealand &rarr;</a>
-          <a class="dest-guide-chip" href="../destinations/greece/">Greece &rarr;</a>
-          <a class="dest-guide-chip" href="../destinations/turkey/">Turkey &rarr;</a>
-          <a class="dest-guide-chip" href="../destinations/egypt/">Egypt &rarr;</a>
-          <a class="dest-guide-chip" href="../destinations/united-kingdom/">United Kingdom &rarr;</a>
-          <a class="dest-guide-chip" href="../destinations/france/">France &rarr;</a>
-        </div>
+        <!--SO_HOME_PLACES-->
       </div>
     </section>
 
@@ -751,8 +715,8 @@
 
   <script src="../assets/stayodds-feedback.js?v=4" defer></script>
   <script src="../assets/stayodds-video.js?v=2" defer></script>
-  <script type="module" src="../assets/compare.js?v=53"></script>
+  <script type="module" src="../assets/compare.js?v=54"></script>
   <script src="../assets/stayodds-price-watch.js?v=2" defer></script>
-  <script src="../assets/stayodds-today.js?v=4" defer></script>
+  <script src="../assets/stayodds-today.js?v=5" defer></script>
 </body>
 </html>

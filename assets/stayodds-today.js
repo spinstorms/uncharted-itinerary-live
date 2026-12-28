@@ -1,28 +1,10 @@
-/* StayOdds home: Today's pick and Hotels near you (the same two Home tiles as the apps).
- * Uses the hotel list the page already loads (cached), so it adds no new download.
+/* StayOdds home: Score of the Day, this month's weather and prices, and Hotels near you (the same Home tiles as the apps).
+ * The boxes and the next weeks' picks are in the page (scripts/build_home.py, looks in stayodds-tiles.css); the hotel list
+ * the page already loads is used for hotels near you, and for the pick when the page is older than its own list.
  * Location is asked for only when the visitor taps the button, and is never stored or sent anywhere. */
 (function () {
   var host = document.getElementById("todayNearSection");
   if (!host) return;
-  var css = ".tn-wrap{display:grid;grid-template-columns:minmax(0,1fr);gap:14px}@media(min-width:860px){.tn-wrap{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}}" +
-    ".tn-card{border:1px solid #E2DAD0;border-radius:20px;background:#fff;overflow:hidden;color:#1D1916}" +
-    ".tn-pick{display:flex;flex-direction:column;text-decoration:none;color:inherit;position:relative;min-height:260px}" +
-    ".tn-pick img{width:100%;height:100%;min-height:260px;object-fit:cover;position:absolute;inset:0}" +
-    ".tn-pick:after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.05) 35%,rgba(0,0,0,.72))}" +
-    ".tn-pick-body{position:relative;z-index:1;margin-top:auto;padding:16px;color:#fff}" +
-    ".tn-kicker{font-size:11.5px;font-weight:900;letter-spacing:.08em;text-transform:uppercase;opacity:.9}" +
-    ".tn-name{font-size:20px;font-weight:800;line-height:1.2;margin:4px 0}.tn-loc{font-size:14px;opacity:.92}" +
-    ".tn-score{display:inline-block;margin-top:8px;background:#F97316;color:#fff;border-radius:999px;padding:4px 12px;font-weight:900;font-size:15px}" +
-    ".tn-near{padding:16px}.tn-near h3{margin:0 0 4px;font-size:18px}.tn-near p{margin:0 0 12px;font-size:14px;color:#6B5E55}" +
-    ".tn-btn{border:0;border-radius:999px;background:#E8501A;color:#fff;font-weight:800;font-size:15px;padding:10px 18px;cursor:pointer}" +
-    ".tn-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin-top:12px}" +
-    ".tn-item{display:block;text-decoration:none;color:inherit;border-radius:14px;overflow:hidden;border:1px solid #E2DAD0;background:#fff}" +
-    ".tn-item img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}.tn-item div{padding:8px 10px;font-size:13.5px;line-height:1.3}" +
-    ".tn-item b{display:block;font-size:14px}.tn-item span{color:#6B5E55}.tn-item i{font-style:normal;font-weight:900;color:#B8400F}" +
-    ""; // the website is always light
-  css += ".tn-side{display:grid}";
-  var st = document.createElement("style"); st.textContent = css; document.head.appendChild(st);
-
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
   function photo(h) { var t = h.cardPhoto || h.thumbnail || ""; if (/^https?:/i.test(t)) return t; return "/" + t.replace(/^(\.\.\/|\/)+/, ""); }
   function link(h) { return "/stayodds/" + encodeURIComponent(h.id) + "/"; }
@@ -33,20 +15,40 @@
   }
   function guests(h) { var l = h.verifiedGuest && h.verifiedGuest.licensed; return l && l.reviewCount ? l.reviewCount : 0; }
 
+  var KEEP = "this.onerror=function(){this.remove()};this.src=this.dataset.back";
+  function img(big, small, alt) {
+    return '<img class="pt-ph" src="' + esc(big || small) + '" data-back="' + esc(small) + '" alt="' + esc(alt) + '" onerror="' + KEEP + '" decoding="async" referrerpolicy="no-referrer">';
+  }
+  var box = document.getElementById("htPick"), data = {};
+  try { data = JSON.parse(document.getElementById("htData").textContent); } catch (e) { /* the list below still gives the pick */ }
+  function drawPick(p) { // [id, name, where, score, photo, saved photo, logo]
+    box.innerHTML = '<a class="pt" href="/stayodds/' + encodeURIComponent(p[0]) + '/">' + img(p[4], p[5], p[1]) +
+      '<span class="pt-in">' + (p[6] ? '<span class="pt-logo' + (p[7] ? " is-pale" : "") + '"><img src="' + esc(p[6]) + '" alt="" onerror="this.parentNode.remove()"></span>' : "") +
+      '<span class="pt-k">Score of the Day</span><span class="pt-t">' + esc(p[1]) + '</span><span class="pt-s">' + esc(p[2]) + '</span></span>' +
+      '<span class="pt-plate"><b>' + esc(p[3]) + '%</b></span></a>';
+  }
+  var day = Math.floor(Date.now() / 86400000), ready = data.p && data.p[day];
+  if (ready) drawPick(ready);
+  // the page was built in one month and may be read in another
+  var mon = data.m && data.m[new Date().getMonth()];
+  if (mon) [["htMonthW", mon.w, "°"], ["htMonthC", mon.c, ""]].forEach(function (x) {
+    var el = document.getElementById(x[0]), v = x[1];
+    if (!el) return;
+    if (!v) { el.hidden = true; return; }
+    if (el.querySelector(".pt-n").textContent === v[0]) return;
+    el.querySelector(".pt-n").textContent = v[0];
+    el.querySelector(".pt-big").textContent = v[1] + x[2];
+    if (v[4]) el.querySelector(".pt-s").textContent = v[4] + "% below usual";
+    var ph = el.querySelector(".pt-ph");
+    if (ph) ph.outerHTML = img(v[2], v[3], "");
+  });
+
   fetch("/data/stayodds-index.json?v=20261125a").then(function (r) { return r.json(); }).then(function (data) {
     var all = (data.hotels || data).filter(function (h) { return h && h.id && h.stayOdds && (h.cardPhoto || h.thumbnail); });
     // Today's pick: well-reviewed hotels only, one per day (same for everybody that day)
     var pool = all.filter(function (h) { return guests(h) >= 500 && h.stayOdds >= 88; });
-    var day = Math.floor(Date.now() / 86400000);
     var pick = pool[(day * 7919) % pool.length];
-    var pickHtml = pick ? '<a class="tn-card tn-pick" href="' + link(pick) + '"><img src="' + esc(photo(pick)) + '" alt="' + esc(pick.name) + '" loading="lazy" decoding="async">' +
-      '<div class="tn-pick-body"><div class="tn-kicker">Score of the Day</div><div class="tn-name">' + esc(pick.name) + '</div><div class="tn-loc">' +
-      esc([pick.location, pick.country].filter(Boolean).join(", ")) + '</div><span class="tn-score">' + esc(pick.stayOdds) + '% StayOdds</span></div></a>' : "";
-    host.innerHTML = '<div class="container"><div class="tn-wrap">' + pickHtml +
-      '<div class="tn-side"><div class="tn-card tn-near"><h3>Hotels near you</h3><p>Tap to see the best-scoring hotels around where you are. Your location stays in your browser.</p>' +
-      '<button type="button" class="tn-btn" id="tnNearBtn">Show hotels near me</button><div class="tn-list" id="tnNearList" aria-live="polite"></div></div>' +
-      '</div></div></div>';
-    host.hidden = false;
+    if (!ready && pick) drawPick([pick.id, pick.name, [pick.location, pick.country].filter(Boolean).join(", "), pick.stayOdds, "", photo(pick), ""]);
     var btn = document.getElementById("tnNearBtn"), list = document.getElementById("tnNearList");
     btn.addEventListener("click", function () {
       if (!navigator.geolocation) { list.textContent = "Your browser can't share a location."; return; }
@@ -61,8 +63,8 @@
         btn.hidden = true;
         if (!near.length) { list.textContent = "No StayOdds hotels within 250 km of you yet. Try the world map."; return; }
         list.innerHTML = near.map(function (x) {
-          return '<a class="tn-item" href="' + link(x.h) + '"><img src="' + esc(photo(x.h)) + '" alt="' + esc(x.h.name) + '" loading="lazy" decoding="async"><div><b>' + esc(x.h.name) +
-            '</b><span>' + Math.round(x.d) + ' km away</span> · <i>' + esc(x.h.stayOdds) + '%</i></div></a>';
+          return '<a class="pt" href="' + link(x.h) + '">' + img("", photo(x.h), x.h.name) + '<span class="pt-plate"><b>' + esc(x.h.stayOdds) + '%</b></span><span class="pt-in"><span class="pt-n">' +
+            esc(x.h.name) + '</span><span class="pt-s">' + Math.round(x.d) + ' km away</span></span></a>';
         }).join("");
       }, function () { btn.disabled = false; btn.textContent = "Show hotels near me"; list.textContent = "Location was not shared, so nothing is shown. You can try again."; }, { timeout: 10000, maximumAge: 600000 });
     });
