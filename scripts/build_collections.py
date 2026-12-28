@@ -42,6 +42,18 @@ NOT_A_PALACE = re.compile(
     r"loft hotel|\bga palace|lido palace|altus palace|coolrooms|patria palace|princes' palace|castle hill inn|"
     r"castello del sole|gran meli[aá] palacio de isora|il palazzo experimental|palazzo president", re.I)
 
+
+def whole_hotel_only(t: str) -> str:
+    """Takes out "an adults-only pool", "family and adults-only wings", "choose an adults-only hotel nearby": one part of a
+    hotel that takes children. The same rule as wholeHotelOnly in the app (lib/askRules.ts); without it Four Seasons
+    Punta Mita and 10 more family resorts were on the adults-only list (28 Dec 2026)."""
+    t = re.sub(r"no (?:children|kids)['’]?s? ?(?=club|pool|menu|activit|facilit|play)", "", t, flags=re.I)
+    t = re.sub(r"(?:family (?:and|&) |neighbou?ring |no |tier |transitioning to |including an |with an |choose an |into an |"
+               r"ambassador, )adults?[-\s]?only(?: \(\d+\+\))?", "", t, flags=re.I)
+    t = re.sub(r"adults?[-\s]?only (?:[A-Za-z]+ ){0,2}(?:pools?|wings?|zone|section|area|floor|beach|manor|tower|lounge)\b", "", t, flags=re.I)
+    return re.sub(r"no children under \d+ in the [a-z ]*rooms", "", t, flags=re.I)
+
+
 # slug, title, short label, one-line description, test(h, text) -> bool
 COLLECTIONS: list[dict[str, Any]] = [
     {"slug": "overwater-villas", "title": "Best overwater villas", "short": "Overwater villas",
@@ -61,7 +73,7 @@ COLLECTIONS: list[dict[str, Any]] = [
      or bool(re.search(r"ski-in|ski in|ski-out|on the slopes|\bpistes?\b|ski resort", t))},
     {"slug": "adults-only", "title": "Best adults-only hotels", "short": "Adults only",
      "sub": "Hotels that only take adults: quieter pools, calmer dinners.",
-     "test": lambda h, t: bool(re.search(r"adults?[ -]only|adult-only|no children|over-?16s only|over-?18s only", t))},
+     "test": lambda h, t: bool(re.search(r"adults?[ -]only|adult-only|no children|over-?16s only|over-?18s only", whole_hotel_only(t)))},
     {"slug": "private-islands", "title": "Best private island resorts", "short": "Private islands",
      "sub": "A whole island to share with only a few other guests.",
      "test": lambda h, t: bool(re.search(r"private island|private-island|own island", t))},
