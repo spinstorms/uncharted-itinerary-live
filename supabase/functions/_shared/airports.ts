@@ -94,12 +94,17 @@ async function amsterdamKey(): Promise<string | null> {
   // no keys yet (or only a stand-in), or they were refused a moment ago
   if (id.length < 20 || secret.length < 30 || Date.now() < amsOff) return null;
   if (amsKey && Date.now() < amsKey.till) return amsKey.token;
-  const r = await fetch("https://api.auth.schiphol.nl/oauth/token", {
-    method: "POST", signal: AbortSignal.timeout(6000), headers: { "Content-Type": "application/x-www-form-urlencoded" },
-    body: new URLSearchParams({ grant_type: "client_credentials", client_id: id, client_secret: secret, audience: "https://api.schiphol.nl/public" }),
+  // the id and secret can go in the form or in the header, and which one a key wants depends on how the portal made it
+  const ask = (inHeader: boolean) => fetch("https://api.auth.schiphol.nl/oauth/token", {
+    method: "POST", signal: AbortSignal.timeout(6000),
+    headers: { "Content-Type": "application/x-www-form-urlencoded", ...(inHeader ? { Authorization: `Basic ${btoa(`${encodeURIComponent(id)}:${encodeURIComponent(secret)}`)}` } : {}) },
+    body: new URLSearchParams({ grant_type: "client_credentials", audience: "https://api.schiphol.nl/public", ...(inHeader ? {} : { client_id: id, client_secret: secret }) }),
   });
-  const j = r.ok ? await r.json() : (await r.body?.cancel(), null);
-  if (!j?.access_token) { amsOff = Date.now() + 10 * MIN; console.log("Amsterdam: key refused", r.status); return null; }
+  let r = await ask(false), why = "";
+  if (r.status === 401) { why = String((await r.json().catch(() => null))?.error ?? ""); r = await ask(true); }
+  const j = await r.json().catch(() => null);
+  // their word for what is wrong ("access_denied", "invalid_client"), never the key
+  if (!r.ok || !j?.access_token) { amsOff = Date.now() + 10 * MIN; console.log("Amsterdam: key refused", r.status, why.slice(0, 40), String(j?.error ?? "").slice(0, 40)); return null; }
   amsKey = { token: j.access_token, till: Date.now() + (Number(j.expires_in ?? 1800) - 60) * 1000 };
   return amsKey.token;
 }
