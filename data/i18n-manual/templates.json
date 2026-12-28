@@ -5969,5 +5969,18 @@
   "es": "Mostrar {0} más",
   "fr": "Afficher {0} de plus",
   "de": "{0} weitere anzeigen"
+ },
+ "Prices for {0} months": {
+  "es": "Precios de {0} meses",
+  "pt-BR": "Preços de {0} meses",
+  "fr": "Prix sur {0} mois",
+  "de": "Preise für {0} Monate",
+  "it": "Prezzi di {0} mesi",
+  "ar": "أسعار {0} أشهر",
+  "ja": "{0}か月分の料金",
+  "id": "Harga untuk {0} bulan",
+  "fa": "قیمت‌های {0} ماه",
+  "zh-Hans": "{0}个月的价格",
+  "ko": "{0}개월 요금"
  }
 }

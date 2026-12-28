@@ -89,7 +89,7 @@
     (spread ? '<div class="y-ends">' + [["l", "Cheapest week", low], ["h", "Most expensive week", high]].map(function (x) {
       return '<button type="button" class="' + x[0] + '" data-from="' + x[2].from + '"><small>' + x[1] + "</small><b>" + money(x[2].gbp) + "</b><span>" + span(x[2]) + "</span></button>";
     }).join("") + "</div>" : "") +
-    '<p class="y-note">Typical prices a night for two, checked every week.' + (part ? " We look for the other months every day." : have.length < weeks.length ? " A gap means no price was found." : "") + "</p>";
+    '<p class="y-note">Typical prices a night for two, checked every week.' + (part ? '</p><p class="y-note">We look for the other months every day.' : have.length < weeks.length ? " A gap means no price was found." : "") + "</p>";
 
   // point at a week (or slide a finger along the bars) to read its price
   var bars = box.querySelector(".y-bars"), read = box.querySelector(".y-read"), cells = bars.querySelectorAll("i"), at = -1;
