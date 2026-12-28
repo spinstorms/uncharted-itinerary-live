@@ -71,7 +71,7 @@ FEATURES = [
     ("Price watch on booked stays", "StayOdds tells you when the hotel you've booked is cheaper than what you paid."),
     ("Price-drop alerts", "Switch on an alert under any live price and StayOdds tells you when it falls for your dates."),
     ("Weather for the whole trip", "A page for each stop like Apple Weather: the forecast hour by hour, the sea, air quality, sunshine and golden hour, or the usual weather for dates further off."),
-    ("Everywhere you are", "Home Screen, Lock Screen, StandBy and CarPlay widgets (or describe your own), Apple Watch app and complications, Siri, Messages, iPad, Mac, Android phones and tablets, Wear OS watches (from 1.4.9), and foldables: iPhone Duo and Android foldables (Galaxy Z Fold, Pixel Fold and others). 12 languages."),
+    ("Everywhere you are", "Home Screen, Lock Screen, StandBy and CarPlay widgets (or describe your own), Apple Watch app and complications, Siri, Messages, iPad, Mac, Android phones and tablets, Wear OS watches (from 1.6.9), and foldables: iPhone Duo and Android foldables (Galaxy Z Fold, Pixel Fold and others). 12 languages."),
     ("Taxi card and bedside clock", "The taxi card shows the driver your hotel's name and street in the local script, Thai for example. At night, stand a foldable half open for a dim amber clock with the sunrise time and tomorrow's weather."),
     ("Live flights", "Flights draw along a realistic route with boarding-pass cards, local and home times, and a Live Activity on the Lock Screen, Dynamic Island and Apple Watch (live notification on Android). Every flight sits on one Flights screen with the weather where you land, and a Family tab follows other people's flights."),
     ("A flight board that uses the hinge", "Half-open a foldable such as iPhone Duo or an Android foldable (Galaxy Z Fold, Pixel Fold and others) on a flight day for a full-screen flight board with your hotel in it. The map stays on your plane, then zooms to the airport and your hotel after landing, with the hotel's StayOdds %, the drive time and your baggage belt. In the air, open the phone wider to see where the plane will be later."),
@@ -113,7 +113,7 @@ NEW_146 = [
 ]
 
 NEW_UPDATE = [
-    ("Out on Android", "StayOdds is out on Google Play for Android phones, tablets and foldables, with home screen widgets, live flight notifications, Google Wallet passes and the flight board on Android foldables (Galaxy Z Fold, Pixel Fold and others). Version 1.4.9, with Google for review now, adds StayOdds for Wear OS: your next flight, trip countdown and hotels on your watch, with a Tile and a watch face countdown."),
+    ("Out on Android", "StayOdds is out on Google Play for Android phones, tablets and foldables, with home screen widgets, live flight notifications, Google Wallet passes and the flight board on Android foldables (Galaxy Z Fold, Pixel Fold and others). Version 1.6.9, out now, adds StayOdds for Wear OS: your next flight, trip countdown and hotels on your watch, with 7 Tiles and 12 watch face complications."),
     ("Top score today", "Each time you open StayOdds, a different top-scoring hotel greets you with its photo and its score counting up while the app loads."),
     ("Easier for everyone", "Clearer VoiceOver and TalkBack labels, text that grows with your text size setting, and calmer screens when Reduce Motion is on."),
     ("Prices for your dates, on the map and in search", "Pick your dates and every hotel on the map shows its live price a night, on its pin and its card, with the total for the stay. Filter to the hotels under a price, and see the same prices on search results. In Bangkok for 23 to 27 December, Capella scores 92% at £3,487 a night, and the Bangkok Marriott Hotel The Surawongse scores 95% at £197. Looking at Rovaniemi for 18 to 20 December, it showed that only 3 of 9 hotels had rooms left, from £664 a night. Out now on every version through an in-app update."),
@@ -211,6 +211,7 @@ SHOTS_141 = [  # iPhone Duo captures, 14 Dec 2026, in Apple's official iPhone Du
 ]
 
 CHANGES = [  # one list, newest first, with the version each arrived in
+    ("1.6.9", "Android 1.6.9 and Wear OS, out on Google Play", "the Wear OS watch app with 12 complications and 7 Tiles, a comparison map widget, and Google Wallet passes added without leaving the app"),
     ("Update", "Reviews, colours and weather", "scores side by side with award logos, one meaning for each colour by day and by night, the best months marked, places near each hotel and deals in pictures"),
     ("1.7.11", "Where the plane is, on the Lock Screen", "in the air the flight card adds where the plane is, its height, its speed and how far is left, on the Lock Screen, Dynamic Island, widgets and watch"),
     ("Update", "Snow, warm seas and sticky heat", "the snowiest places, the warmest sea, humidity, blue skies, cool nights and daylight in Insights"),
@@ -285,7 +286,7 @@ def write_press(dist: Path, hotels: list[dict[str, Any]], template: str) -> list
         except Exception:
             pass
     title = "StayOdds press kit"
-    desc = f"StayOdds: Hotel + Flight Tracker. One honest score for over {n // 1000:,},000 luxury hotels, with live prices for your dates, trips planned in a sentence, and apps for iPhone, iPad, Apple Watch, Android phones and Android foldables. Facts, screenshots, logos and contact."
+    desc = f"StayOdds: Hotel + Flight Tracker. One honest score for over {n // 1000:,},000 luxury hotels, with live prices for your dates, trips planned in a sentence, and apps for iPhone, iPad, Apple Watch, Android phones, Android foldables and Wear OS watches. Facts, screenshots, logos and contact."
     head = re.sub(r"<title>.*?</title>", f"<title>{esc(title)} | StayOdds</title>", head, flags=re.S)
     head = re.sub(r'(<meta name="description" content=")[^"]*(")', lambda m: m.group(1) + esc(desc) + m.group(2), head)
     head = re.sub(r'(<link rel="canonical" href=")[^"]*(")', lambda m: m.group(1) + f"{SITE}/press/" + m.group(2), head)
@@ -297,12 +298,12 @@ def write_press(dist: Path, hotels: list[dict[str, Any]], template: str) -> list
         (f"{reviews / 1e6:.1f}M+" if reviews >= 1e6 else f"{reviews:,}", "verified guest reviews behind the scores"),
         (f"{filmed}", "hotels we've filmed ourselves"),
         ("12", "languages"),
-        ("Free", "iPhone, iPad, Mac, Apple Watch, Android phones, tablets and foldables"),
+        ("Free", "iPhone, iPad, Mac, Apple Watch, Android phones, tablets, foldables and Wear OS watches"),
     ]
     body = (
         '<main><div class="al-wrap pk-wrap"><div class="al-eyebrow">Press kit</div>'
         "<h1>StayOdds: Hotel + Flight Tracker</h1>"
-        f'<p class="al-sub">Picking a luxury hotel shouldn\'t be a gamble. StayOdds gives every hotel one honest score, tracks your flights with live gates and delays, and keeps the whole trip in one place. Free on iPhone, iPad, Mac and Apple Watch, and on Android phones, tablets and foldables from Google Play (out since 17 December 2026). StayOdds for Wear OS is with Google for review now. Everything also works at stayodds.com.</p>'
+        f'<p class="al-sub">Picking a luxury hotel shouldn\'t be a gamble. StayOdds gives every hotel one honest score, tracks your flights with live gates and delays, and keeps the whole trip in one place. Free on iPhone, iPad, Mac and Apple Watch, and on Android phones, tablets and foldables from Google Play (out since 17 December 2026). StayOdds 1.6.9 for Android is out now, with the Wear OS watch app. Everything also works at stayodds.com.</p>'
         f'<div class="pk-hero"><img src="/assets/press/stayodds-press-hero.webp?v=3" width="1920" height="823" alt="StayOdds on two iPhones: a Thai Airways flight live over Germany, and W Maldives with its 94% score"></div>'
         '<div class="pk-dl" style="margin:0 0 22px">'
         f'<a class="solid" href="{APP_STORE}" target="_blank" rel="noopener">Download on the App Store</a>'
@@ -328,7 +329,7 @@ def write_press(dist: Path, hotels: list[dict[str, Any]], template: str) -> list
         '<p>Out now on Google Play for Android phones, tablets and foldables. Shown on a Pixel 10 Pro Fold, open and folded, in Google\'s own device frames.</p>'
         f'<div class="pk-shots">{"".join(f"<figure><a href=/assets/app-page/store-next/full/{f[:-5]}.jpg target=_blank rel=noopener><img src=/assets/app-page/store-next/{f}?v=1 width={w} height={h} loading=lazy alt=\"{esc(c)}\"><figcaption>{esc(c)}<small>Full size</small></figcaption></a></figure>" for f, w, h, c in SHOTS_NEXT_BIG)}</div>'
         "<h2>On Wear OS</h2>"
-        '<p>The Wear OS watch app comes with StayOdds 1.4.9: trips, flights, hotels near you, a taxi card, a bedside clock, Tiles and watch-face complications. Shown on a Google Pixel Watch 5.</p>'
+        '<p>The Wear OS watch app is out now on Google Play with StayOdds 1.6.9: trips, flights, hotels near you, a taxi card, a bedside clock, Tiles and watch-face complications. Shown on a Google Pixel Watch 5.</p>'
         f'<div class="pk-shots">{"".join(f"<figure><a href=/assets/app-page/wear-149/full/{f[:-5]}.jpg target=_blank rel=noopener><img src=/assets/app-page/wear-149/{f}?v=1 width=600 height=600 loading=lazy alt=\"{esc(c)}\"><figcaption>{esc(c)}<small>Full size</small></figcaption></a></figure>" for f, c in SHOTS_WEAR)}</div>'
         "<h2>Every version</h2>"
         f'<ul class="pk-changes">{"".join(f"<li><span>{esc(v)}</span><b>{esc(t)}:</b> {esc(d)}.</li>" for v, t, d in CHANGES)}</ul>'
