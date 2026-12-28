@@ -188,4 +188,4 @@ Compare in the share card layout shipped OTA (Mac Claude, 24 Dec)
 
 - 2026-12-28 03:57 · Claude Code (Mac) "app main": DONE, released: Top 10, StayOdds Gold and Our picks as three separate lists (scripts/build_award_lists.py, build_top_lists.py text, score_logo.py css, data/i18n-manual). released
 - 2026-12-28 04:45 · Claude Code (Mac) "app main": DONE, released: flight tracker finds any of 241,211 flight numbers (assets/flight/numbers), Gold / Recommended / Top 10 by one rule (score_logo.py, build_award_lists.py), stray code in review text. light website for everybody DONE, released (night palette kept but off: NIGHT = False in build_night.py)
-- 2026-12-28 05:50 · Claude Code (Mac) "app main": 130 more wrong videos out (data/editorial-overlay.json) released; NEXT, still claimed: more character on home, hotel page, lists, Compare and Insights (templates and builders, branch light-site)
+- 2026-12-28 06:20 · Claude Code (Mac) "app main": released. Photo tiles on home, hotel page, lists, Top 10, Compare and Insights (assets/stayodds-tiles.*, scripts/build_home.py, data/logo-plates.json); 130 wrong videos out

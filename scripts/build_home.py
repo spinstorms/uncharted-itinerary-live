@@ -57,7 +57,7 @@ def list_tile(rank: str, h: dict[str, Any], src: str, back: str, logo: str, plat
     pic = photo(src, back) if src or back else ""
     return (f'<li class="lt-i"><a class="pt" href="/stayodds/{esc(h["id"])}/">{pic}<span class="lt-top">{rank}<span class="lt-r">{mark}'
             f'<span class="pt-plate"><b>{plate}</b><small>{small}</small></span></span></span><span class="pt-in">{brand}'
-            f'<span class="pt-t">{esc(h["name"])}</span><span class="pt-s">{esc(where)}</span>{more}</span></a></li>')
+            f'<span class="pt-t{" is-long" if len(h["name"]) > 60 else ""}">{esc(h["name"])}</span><span class="pt-s">{esc(where)}</span>{more}</span></a></li>')
 
 
 def _saved(h: dict[str, Any]) -> str:
