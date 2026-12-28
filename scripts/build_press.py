@@ -25,40 +25,94 @@ def esc(s: Any) -> str:
 
 CSS = """
 <style>
-.pk-hero{border-radius:22px;overflow:hidden;box-shadow:0 10px 32px rgba(15,23,42,.16);margin:6px 0 22px}
+/* Looks like the app (Oliver, 28 Dec 2026): photos and big numbers first, long lists behind a tap. Colours: stayscore-app DESIGN.md */
+.pk-wrap{color:#0F2B33}
+.pk-hero{position:relative;border-radius:24px;overflow:hidden;margin:6px 0 14px}
 .pk-hero img{display:block;width:100%;height:auto}
+.pk-wrap h1{margin:0 0 6px}
+.pk-lead{font-size:19px;line-height:1.5;font-weight:600;margin:0 0 16px;max-width:760px;color:#0F2B33}
+.pk-wrap h2{font-size:26px;font-weight:900;letter-spacing:-.02em;margin:34px 0 12px;color:#0F2B33}
 .pk-both{display:flex;flex-direction:column}.pk-both section{min-width:0}.pk-and-first .pk-and{order:-1}
-.pk-facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:0 0 26px}
-.pk-fact{background:#FFF4EC;border:1px solid #F7C9AE;border-radius:16px;padding:14px 16px}
-.pk-fact b{display:block;font-size:26px;color:#C2410C;letter-spacing:-.5px}
-.pk-fact span{font-size:13.5px;color:#5b4a3f;font-weight:600}
-.pk-wrap h2{font-size:22px;margin:28px 0 10px}
-.pk-changes{list-style:none;padding:0;margin:0 0 18px}
-.pk-changes li{position:relative;padding:9px 0 9px 66px;border-top:1px solid #EADBCD;font-size:15px;line-height:1.5}
+.pk-facts{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:0}
+.pk-fact b,.pk-fact span{color:inherit}.pk-fact{border:0;border-radius:24px;padding:20px 22px;background:#fff;color:#0F2B33;min-height:138px;display:flex;flex-direction:column;justify-content:flex-end}
+.pk-fact b{display:block;font-size:clamp(32px,4.6vw,50px);font-weight:900;letter-spacing:-.03em;line-height:1.05}
+.pk-fact span{font-size:16px;font-weight:700;line-height:1.3;margin-top:4px}
+.pk-fact.or{background:#C2410C;color:#fff}.pk-fact.gr{background:#0F7A5C;color:#fff}.pk-fact.rd{background:#DA1F26;color:#fff}
+.pk-tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.pk-tile{position:relative;display:block;aspect-ratio:1/1;border-radius:24px;overflow:hidden;background:#0F2B33;color:#fff!important;text-decoration:none!important}
+.pk-tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pk-tile::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,20,26,0) 30%,rgba(8,20,26,.74) 62%,rgba(8,20,26,.95))}
+.pk-tile span{position:absolute;z-index:1;left:0;right:0;bottom:0;padding:14px 16px;font-size:14px;font-weight:600;line-height:1.3}
+.pk-tile b{display:block;font-size:21px;font-weight:900;letter-spacing:-.02em;line-height:1.15;margin-bottom:3px}
+.pk-tile .i,.pk-and-first .pk-tile .a{display:block}.pk-tile .a,.pk-and-first .pk-tile .i{display:none}
+.pk-store{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:2px 0 12px}
+.pk-store>img{flex:none;height:440px;width:auto;border-radius:24px;scroll-snap-align:start}
+.pk-store figure{flex:none;margin:0;scroll-snap-align:start;background:#fff;border-radius:24px;padding:14px;display:flex;flex-direction:column;justify-content:space-between}
+.pk-store figure img{display:block;height:330px;width:auto;margin:0 auto;border-radius:14px}
+.pk-store figcaption{font-size:15px;font-weight:700;line-height:1.3;width:0;min-width:100%;padding:10px 4px 0;color:#0F2B33}
+.pk-store a{color:inherit;text-decoration:none}
+.pk-note{font-size:16.5px;line-height:1.5;margin:6px 0 0;max-width:820px;color:#0F2B33}
+.pk-row{background:#fff;border-radius:24px;margin:0 0 12px}
+.pk-row>summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:66px;padding:0 24px;font-size:19px;font-weight:800;letter-spacing:-.01em;color:#0F2B33}
+.pk-row>summary::-webkit-details-marker{display:none}
+.pk-row>summary::after{content:"";flex:none;width:10px;height:10px;border:solid #C2410C;border-width:0 3px 3px 0;transform:rotate(45deg);margin:-5px 4px 0 0}
+.pk-row[open]>summary::after{transform:rotate(225deg);margin-top:5px}
+.pk-in{padding:0 24px 22px;font-size:16.5px;line-height:1.55;color:#0F2B33}
+.pk-in p{margin:0 0 10px}
+.pk-feat{display:grid;grid-template-columns:repeat(2,1fr);gap:18px 32px}
+.pk-feat strong{display:block;font-size:17px;margin-bottom:2px}
+.pk-feat p{margin:0;font-size:16px;line-height:1.5;color:#4A443C}
+.pk-changes{list-style:none;padding:0;margin:0}
+.pk-changes li{padding:11px 0;border-top:1px solid #EDE3D3;font-size:16px;line-height:1.5}
 .pk-changes li:first-child{border-top:0}
-.pk-changes span{position:absolute;left:0;top:10px;min-width:50px;text-align:center;font-size:12px;font-weight:800;border-radius:999px;padding:2px 7px;background:#FFF4EC;color:#C2410C}
-.pk-feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
-.pk-feat div{background:#fff;border:1px solid #EADBCD;border-radius:16px;padding:14px 16px}
-.pk-feat strong{display:block;font-size:16px;margin-bottom:4px}
-.pk-feat p{margin:0;font-size:14.5px;color:#4a443c;line-height:1.5}
-.pk-shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
-.pk-shots figure{margin:0;border-radius:18px;background:linear-gradient(180deg,#FFF4EC,#FBDCC4);display:flex;flex-direction:column;justify-content:space-between;padding:18px 16px 12px}
-.pk-shots img{display:block;width:auto;max-width:100%;max-height:340px;height:auto;margin:0 auto}
-.pk-shots figcaption{padding:12px 2px 0;font-size:13.5px;color:#3a2e25;font-weight:700;text-align:center}
-.pk-store{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 0 12px}
-.pk-store img{flex:none;height:440px;width:auto;border-radius:18px;scroll-snap-align:start;box-shadow:0 8px 24px rgba(0,0,0,.10)}
-@media(max-width:600px){.pk-store img{height:380px}}
+.pk-changes span{display:block;font-size:13px;font-weight:800;color:#4A443C}
 .pk-dl{display:flex;flex-wrap:wrap;gap:10px}
-.pk-dl a{display:inline-flex;align-items:center;gap:6px;padding:10px 16px;border-radius:999px;border:1px solid #E8501A;color:#C2410C;font-weight:800;text-decoration:none;font-size:14px}
+.pk-dl a{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:999px;background:#fff;color:#0F2B33;font-weight:800;text-decoration:none;font-size:15.5px}
 .pk-dl a.solid{background:#E8501A;color:#fff}
-.pk-try{background:#fff;border:1px solid #DFCFC0;color:#1B1A17;border-radius:18px;padding:18px 20px;line-height:1.6;font-size:15px}
-.pk-try b{color:#C2410C}
-.pk-wrap h3{font-size:17px;margin:18px 0 8px}
-.pk-shots a{color:inherit;text-decoration:none}
-.pk-shots figcaption small{display:block;font-weight:600;color:#C2410C;margin-top:3px}
-.pk-quote{font-size:18px;line-height:1.5;border-left:4px solid #E8501A;padding:4px 0 4px 16px;margin:8px 0 0;color:#2a241f}
+.pk-end{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:34px}
+.pk-end>div{border-radius:24px;padding:24px;background:#fff;font-size:16.5px;line-height:1.55}
+.pk-end>div.or{background:#C2410C;color:#fff}.pk-end .or a{color:#fff;font-weight:800}
+.pk-end h2{margin:0 0 8px;color:inherit}.pk-end p{margin:0 0 10px}
+.pk-tile:focus-visible,.pk-row>summary:focus-visible,.pk-dl a:focus-visible{outline:3px solid #E8501A;outline-offset:3px}
+@media(max-width:900px){.pk-tiles{grid-template-columns:1fr 1fr}.pk-end{grid-template-columns:1fr}}
+@media(max-width:600px){.pk-lead{font-size:17.5px}.pk-facts{grid-template-columns:1fr 1fr}.pk-fact{min-height:118px;padding:16px}.pk-fact span{font-size:15px}.pk-tile span{padding:12px;font-size:0}.pk-tile b{font-size:18px;margin:0}.pk-store>img{height:390px}.pk-store figure img{height:270px}.pk-feat{grid-template-columns:1fr}.pk-row>summary{padding:0 18px}.pk-in{padding:0 18px 18px}}
 </style>
 """
+
+# Photo tiles: guide topic, iPhone picture, Android picture, title, line. Pictures: stayscore-app press-kit-android/make_guide_tiles.py
+TILES = [
+    ("score", "score-ios", "score-and", "One honest %", "Guests, critics, awards and our stays"),
+    ("flights", "flights-ios", "flights-and", "Your flight, live", "Gate, delays and landing time"),
+    ("compare", "compare-ios", "compare-and", "Which hotel wins?", "Two or three, side by side"),
+    ("best-month", "month-ios", "month-and", "The best month", "Weather and prices through the year"),
+    ("trips", "trip-ios", "trip-and", "The whole trip", "Hotels and flights in one place"),
+    ("flightboard", "board-ios", "board-and", "A board on your tray", "Stand a foldable half open"),
+    ("taxicard", "taxi", "taxi", "Show the driver", "The address in their language"),
+    ("passport", "passport-ios", "passport", "Your Passport", "Every flight and stay"),
+]
+
+
+def _tile(t: tuple[str, ...]) -> str:
+    i, ios, android, name, line = t
+    img = lambda f, c: f'<img class="{c}" src="/assets/app-page/tiles/{f}.webp?v=1" width="960" height="768" loading="lazy" alt="">'
+    return f'<a class="pk-tile" href="/guide/#{i}">{img(ios, "i")}{img(android, "a")}<span><b>{esc(name)}</b>{esc(line)}</span></a>'
+
+
+def _list(rows: list[tuple[str, str]]) -> str:
+    return '<div class="pk-feat">' + "".join(f"<div><strong>{esc(t)}</strong><p>{esc(d)}</p></div>" for t, d in rows) + "</div>"
+
+
+def _row(title: str, inner: str) -> str:
+    return f'<details class="pk-row"><summary>{esc(title)}</summary><div class="pk-in">{inner}</div></details>'
+
+
+def _shots(folder: str, rows: list[tuple[str, str]], full: bool = True) -> str:
+    out = []
+    for f, c in rows:
+        fig = f'<img src="/assets/app-page/{folder}/{f}?v=1" loading="lazy" alt="{esc(c)}"><figcaption>{esc(c)}</figcaption>'
+        out.append(f'<figure><a href="/assets/app-page/{folder}/full/{f[:-5]}.jpg" target="_blank" rel="noopener">{fig}</a></figure>' if full else f"<figure>{fig}</figure>")
+    return f'<div class="pk-store">{"".join(out)}</div>'
+
 
 FEATURES = [
     ("One honest score", "Every hotel gets a StayOdds %: the odds you'll have a great stay, built from verified guest reviews, published critics, major awards and our own filmed stays. Tap any score to see exactly how it was made."),
@@ -312,61 +366,55 @@ def write_press(dist: Path, hotels: list[dict[str, Any]], template: str) -> list
     facts = [
         (f"{n // 1000:,},000+", "luxury hotels scored"),
         (f"{countries}", "countries"),
-        (f"{reviews / 1e6:.1f}M+" if reviews >= 1e6 else f"{reviews:,}", "verified guest reviews behind the scores"),
-        (f"{filmed}", "hotels we've filmed ourselves"),
+        (f"{reviews / 1e6:.1f}M+" if reviews >= 1e6 else f"{reviews:,}", "verified guest reviews"),
+        (f"{filmed}", "hotels we've filmed"),
         ("12", "languages"),
-        ("Free", "iPhone, iPad, Mac, Apple Watch, Android phones, tablets, foldables and Wear OS watches"),
+        ("Free", "on iPhone, iPad, Mac, Android and both watches"),
     ]
+    tone = ["or", "", "gr", "rd", "", ""]  # orange is StayOdds, green is guests, red is our films
     body = (
         '<main><div class="al-wrap pk-wrap"><div class="al-eyebrow">Press kit</div>'
         "<h1>StayOdds: Hotel + Flight Tracker</h1>"
-        f'<p class="al-sub">Picking a luxury hotel shouldn\'t be a gamble. StayOdds gives every hotel one honest score, tracks your flights with live gates and delays, and keeps the whole trip in one place. Free on iPhone, iPad, Mac and Apple Watch, and on Android phones, tablets and foldables from Google Play (out since 17 December 2026). StayOdds 1.6.9 for Android is out now, with the Wear OS watch app. Everything also works at stayodds.com.</p>'
+        '<p class="pk-lead">One honest score for every luxury hotel, and your flight live on a map. Free on iPhone and Android.</p>'
         '<div class="pk-hero"><img id="pk-hero" src="/assets/press/stayodds-press-hero-both.webp?v=1" width="1920" height="823" alt="StayOdds on an iPhone and an Android phone: a flight live on the map, and a hotel with its score"></div>'
         + PHONE_JS +
-        '<div class="pk-dl" style="margin:0 0 22px">'
+        '<div class="pk-dl" style="margin:0 0 14px">'
         f'<a class="solid" href="{APP_STORE}" target="_blank" rel="noopener">Download on the App Store</a>'
         f'<a class="solid" href="{GOOGLE_PLAY}" target="_blank" rel="noopener">Get it on Google Play</a>'
         f'<a href="mailto:{EMAIL}?subject=StayOdds%20press">Email us</a>'
+        '<a href="#downloads">Downloads</a>'
         f'<a href="{YOUTUBE}" target="_blank" rel="noopener">Our YouTube channel</a></div>'
-        f'<div class="pk-facts">{"".join(f"<div class=pk-fact><b>{esc(a)}</b><span>{esc(b)}</span></div>" for a, b in facts)}</div>'
+        f'<div class="pk-facts">{"".join(f"<div class=\"pk-fact {c}\"><b>{esc(a)}</b><span>{esc(b)}</span></div>" for (a, b), c in zip(facts, tone))}</div>'
+        f'<h2>What it does</h2><div class="pk-tiles">{"".join(_tile(t) for t in TILES)}</div>'
         '<div class="pk-both"><section class="pk-ios">'
         "<h2>On iPhone</h2>"
         f'<div class="pk-store">{"".join(f"<img src=/assets/app-page/store-next/{f}?v=1 width=720 height=1564 loading=lazy alt=\"{esc(c)}\">" for f, c in SHOTS_NEXT)}</div>'
         '</section><section class="pk-and">'
         "<h2 id=\"android\">On Android</h2>"
-        '<p>Out now on Google Play for Android phones, tablets and foldables. Shown on a Pixel 10 Pro Fold, folded.</p>'
         f'<div class="pk-store">{"".join(f"<img src=/assets/app-page/store-next/{f}?v=1 width=720 height=1280 loading=lazy alt=\"{esc(c)}\">" for f, c in SHOTS_PLAY)}</div>'
-        '<p>On a plane with free messaging Wi-Fi, delays, gate changes, new landing times and the baggage belt reach the flight card on your phone. The next Android update adds where the plane is, and keeps the widgets and the watch up to date in the air too.</p>'
-        '</section></div>'
-        "<h2>New this month</h2>"
-        '<div class="pk-try" style="margin-bottom:12px">StayOdds got simpler and learned about weather and prices. You can now see when a place is warm, dry and not at its most expensive, then compare two or three hotels for that month. '
-        'The app needs iOS 16.4 or newer; the Apple Intelligence features need an iPhone 15 Pro or newer.</div>'
-        f'<div class="pk-feat">{"".join(f"<div><strong>{esc(t)}</strong><p>{esc(d)}</p></div>" for t, d in NEW_DEC)}</div>'
-        "<h2>On iPhone Duo and iPad</h2>"
-        f'<div class="pk-shots">{"".join(f"<figure><img src=/assets/app-page/store-next/{f}?v=1 loading=lazy alt=\"{esc(c)}\"><figcaption>{esc(c)}</figcaption></figure>" for f, c in SHOTS_WIDE)}</div>'
-        "<h2>Earlier this month, in 1.4.6</h2>"
-        f'<div class="pk-feat">{"".join(f"<div><strong>{esc(t)}</strong><p>{esc(d)}</p></div>" for t, d in NEW_146)}</div>'
-        "<h2>Added since, by in-app update</h2>"
-        f'<div class="pk-feat">{"".join(f"<div><strong>{esc(t)}</strong><p>{esc(d)}</p></div>" for t, d in NEW_UPDATE)}</div>'
-        "<h2>Widgets, a hotel vote and the entrance</h2>"
-        f'<div class="pk-shots">{"".join(f"<figure><a href=/assets/app-page/framed-146/full/{f[:-5]}.jpg target=_blank rel=noopener><img src=/assets/app-page/framed-146/{f}?v=1 width={w} height={h} loading=lazy alt=\"{esc(c)}\"><figcaption>{esc(c)}<small>Full size</small></figcaption></a></figure>" for f, w, h, c in SHOTS_146)}</div>'
+        '<p class="pk-note">On a plane with free messaging Wi-Fi, delays, gate changes, new landing times and the baggage belt reach the flight card on your phone. The next Android update adds where the plane is, and keeps the widgets and the watch up to date in the air too.</p>'
         "<h2>On open Android foldables</h2>"
-        f'<div class="pk-shots">{"".join(f"<figure><a href=/assets/app-page/store-next/full/{f[:-5]}.jpg target=_blank rel=noopener><img src=/assets/app-page/store-next/{f}?v=1 width={w} height={h} loading=lazy alt=\"{esc(c)}\"><figcaption>{esc(c)}<small>Full size</small></figcaption></a></figure>" for f, w, h, c in SHOTS_NEXT_BIG)}</div>'
+        + _shots("store-next", [(f, c) for f, _, _, c in SHOTS_NEXT_BIG if f.startswith("fold-")]) +
         "<h2>On Wear OS</h2>"
-        '<p>The Wear OS watch app is out now on Google Play with StayOdds 1.6.9: trips, flights, hotels near you, a taxi card, a bedside clock, Tiles and watch-face complications. Shown on a Google Pixel Watch 5.</p>'
-        f'<div class="pk-shots">{"".join(f"<figure><a href=/assets/app-page/wear-149/full/{f[:-5]}.jpg target=_blank rel=noopener><img src=/assets/app-page/wear-149/{f}?v=1 width=600 height=600 loading=lazy alt=\"{esc(c)}\"><figcaption>{esc(c)}<small>Full size</small></figcaption></a></figure>" for f, c in SHOTS_WEAR)}</div>'
-        "<h2>Every version</h2>"
-        f'<ul class="pk-changes">{"".join(f"<li><span>{esc(v)}</span><b>{esc(t)}:</b> {esc(d)}.</li>" for v, t, d in CHANGES)}</ul>'
-        '<div class="pk-try">Luxury hotel prices move by hundreds of pounds from one week to the next, and the rate with breakfast included is sometimes cheaper than the room on its own. Finding that means checking every date on two sites. '
-        '<b>Rate Scout</b> does the checking: on 9 December 2026 it found 4 nights at Four Seasons Resort Koh Samui (20 to 24 January 2027) at £7,349 on the WhataHotel! VIP perks rate with breakfast, £364 less than the standard rate of £7,713 for the same dates. '
-        '<b>Ask StayOdds</b> runs on the phone with Apple Intelligence on iPhone 15 Pro and newer, and Gemini Nano on recent Pixel and Galaxy phones, so it is free and private. <a href="/rate-scout/">How Rate Scout works</a></div>'
-        '<h2>Try it in two minutes</h2>'
-        '<div class="pk-try">Open the app and take the six-step tour. For a trip to look at, open <b>Settings › Help, tour and contact › Demo and try-outs</b> and show the <b>demo trip</b> (Grand Asia &amp; Maldives), which comes with its flights. '
+        + _shots("wear-149", SHOTS_WEAR) +
+        '</section></div>'
+        "<h2>iPhone Duo, iPad and widgets</h2>"
+        + _shots("store-next", SHOTS_WIDE, full=False)[:-6] + _shots("framed-146", [(f, c) for f, _, _, c in SHOTS_146])[len('<div class="pk-store">'):] +
+        "<h2>For your story</h2>"
+        + _row("Try it in two minutes",
+        'Open the app and take the six-step tour. For a trip to look at, open <b>Settings › Help, tour and contact › Demo and try-outs</b> and show the <b>demo trip</b> (Grand Asia &amp; Maldives), which comes with its flights. '
         'Tap the plane on the map for every flight on a globe (a map on Android), open any hotel to see <b>how its score was made</b>, and use the same Settings page '
-        'to play the <b>demo flight</b> on your Lock Screen and Dynamic Island (in your notifications on Android). Hide the demo there any time, or bring it back.</div>'
-        "<h2>What it does</h2>"
-        f'<div class="pk-feat">{"".join(f"<div><strong>{esc(t)}</strong><p>{esc(d)}</p></div>" for t, d in ((t.replace("{n:,}", f"{n // 1000:,},000"), d) for t, d in FEATURES))}</div>'
-        "<h2>Downloads</h2>"
+        'to play the <b>demo flight</b> on your Lock Screen and Dynamic Island (in your notifications on Android). Hide the demo there any time, or bring it back.')
+        + _row("New this month", "<p>StayOdds got simpler and learned about weather and prices. The app needs iOS 16.4 or newer; the Apple Intelligence features need an iPhone 15 Pro or newer.</p>" + _list(NEW_DEC))
+        + _row("Every feature", _list([(t.replace("{n:,}", f"{n // 1000:,},000"), d) for t, d in FEATURES]))
+        + _row("A real example: £364 less for the same dates",
+        'Luxury hotel prices move by hundreds of pounds from one week to the next, and the rate with breakfast included is sometimes cheaper than the room on its own. Finding that means checking every date on two sites. '
+        '<b>Rate Scout</b> does the checking: on 9 December 2026 it found 4 nights at Four Seasons Resort Koh Samui (20 to 24 January 2027) at £7,349 on the WhataHotel! VIP perks rate with breakfast, £364 less than the standard rate of £7,713 for the same dates. '
+        '<b>Ask StayOdds</b> runs on the phone with Apple Intelligence on iPhone 15 Pro and newer, and Gemini Nano on recent Pixel and Galaxy phones, so it is free and private. <a href="/rate-scout/">How Rate Scout works</a>')
+        + _row("Out on Android", "<p>Free on Google Play since 17 December 2026, for Android phones, tablets and foldables. StayOdds 1.6.9 is out now, with the Wear OS watch app: trips, flights, hotels near you, a taxi card, a bedside clock, Tiles and watch-face complications. The phone pictures here show a Pixel 10 Pro Fold, folded, and the watch is a Google Pixel Watch 5.</p>" + _list(NEW_UPDATE))
+        + _row("Earlier this month, in 1.4.6", _list(NEW_146))
+        + _row("Every version", f'<ul class="pk-changes">{"".join(f"<li><span>{esc(v)}</span><b>{esc(t)}:</b> {esc(d)}.</li>" for v, t, d in CHANGES)}</ul>') +
+        '<h2 id="downloads">Downloads</h2>'
         '<div class="pk-dl">'
         '<a href="/assets/press/stayodds-banner-2400.jpg" target="_blank" rel="noopener">Banner (2400×1029 JPG)</a>'
         '<a href="/assets/press/stayodds-banner-android-2400.jpg" target="_blank" rel="noopener">Android banner (2400×1029 JPG)</a>'
@@ -377,14 +425,14 @@ def write_press(dist: Path, hotels: list[dict[str, Any]], template: str) -> list
         '<a href="https://github.com/spinstorms/stayscore-app/tree/8c466bc111e533c6cbffce09516c181b82b7c892/promo-artwork/play-next/foldable" target="_blank" rel="noopener">Android foldable screenshots (full size)</a>'
         f'<a href="{RAW}/youtube/stayodds-app-qr.png" target="_blank" rel="noopener">App QR code</a>'
         '<a href="/assets/stayodds-logo.png" target="_blank" rel="noopener">Logo (PNG)</a></div>'
-        "<h2>About us</h2>"
+        '<div class="pk-end"><div><h2>About us</h2>'
         "<p>StayOdds is made by <strong>The Uncharted Itinerary</strong>, a UK-based YouTube channel reviewing luxury hotels around the world. "
         "We built it because review sites, critics and awards rarely agree, and we wanted one honest number we'd trust ourselves.</p>"
-        "<p>StayOdds is designed by Oliver and built with Claude, Anthropic's AI, which wrote much of the app's code.</p>"
-        '<p class="pk-quote">&ldquo;Every score shows its working: what guests say, what critics say, and what we found when we stayed.&rdquo;</p>'
-        "<h2>Contact</h2>"
-        f'<p>Interviews, review access and partnerships: <a href="mailto:{EMAIL}">{EMAIL}</a>. '
-        f'Methodology: <a href="/methodology/">how StayOdds scores hotels</a>. Photo credits: <a href="/credits/">credits</a>.</p>'
+        "<p>StayOdds is designed by Oliver and built with Claude, Anthropic's AI, which wrote much of the app's code.</p></div>"
+        '<div class="or"><h2>Contact</h2>'
+        f'<p>Interviews, review access and partnerships: <a href="mailto:{EMAIL}">{EMAIL}</a></p>'
+        "<p>&ldquo;Every score shows its working: what guests say, what critics say, and what we found when we stayed.&rdquo;</p>"
+        '<p><a href="/methodology/">How StayOdds scores hotels</a> · <a href="/guide/">User guide</a> · <a href="/credits/">Photo credits</a></p></div></div>'
         "</div></main>"
     )
     out = dist / "press"
