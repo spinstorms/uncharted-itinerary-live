@@ -113,7 +113,7 @@ HERO_CSS = """<style>
 .tl-kicker:before{content:"";width:28px;height:2px;background:#E8501A;display:inline-block}
 .tl-title{font-family:Georgia,"Times New Roman",serif;font-weight:700;font-size:clamp(34px,5.2vw,56px);line-height:1.04;letter-spacing:-.01em;margin:0 0 10px}
 .tl-fig{margin:14px 0 6px}
-.tl-fig .tl-img{position:relative;border-radius:20px;overflow:hidden;aspect-ratio:21/9;background:#0b2540}
+.tl-fig .tl-img{position:relative;border-radius:20px;overflow:hidden;aspect-ratio:21/9;background:#F3E5D7}
 .tl-fig img.co-ph{width:100%;height:100%;object-fit:cover;display:block}
 .tl-fig figcaption{font-size:13px;color:#64748b;margin-top:8px}
 .tl-fig figcaption b{color:inherit}
@@ -234,14 +234,13 @@ def _card(i: int, r: dict[str, Any], photos: dict[str, list[str]], logos: dict[s
 FEAT_CSS = """<style>
 .tf-list{list-style:none;margin:0;padding:0;display:grid;gap:22px}
 .tf{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:0;border-radius:22px;overflow:hidden;background:#fff;border:1px solid #ece0d3;box-shadow:0 10px 28px rgba(31,26,22,.07)}
-.tf-ph{position:relative;display:grid;grid-template-rows:1fr 92px;gap:4px;min-height:360px;background:#0b2540}
+.tf-ph{position:relative;display:grid;grid-template-rows:1fr 92px;gap:4px;min-height:360px;background:#fff}
 .tf-ph .tf-main{position:relative;overflow:hidden}.tf-ph img.co-ph{width:100%;height:100%;object-fit:cover;display:block}
 .tf-ph .tf-thumbs{display:grid;grid-template-columns:1fr 1fr 1fr;gap:4px}.tf-ph .tf-thumbs div{position:relative;overflow:hidden}
 .tf-head{display:flex;align-items:center;justify-content:space-between;gap:10px}
 .tf-no{font:700 46px/1 Georgia,"Times New Roman",serif;color:#E8501A}
 .tf-pct{display:flex;flex-direction:column;align-items:flex-end;font-weight:900;font-size:24px;line-height:1;color:#1f1a16}
 .tf-pct small{font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#64748b;margin-top:3px}
-@media (prefers-color-scheme:dark){.tf-pct{color:#f3ece4}}
 .g-num{display:inline-flex;align-items:center;gap:6px}.g-num .g-ico{width:20px;height:20px;color:#E8501A}
 .g-pct{display:inline-flex;align-items:center;gap:5px}
 .tf-logo{position:absolute;left:12px;bottom:12px;z-index:2;background:rgba(255,255,255,.94);border-radius:12px;padding:6px 10px;display:flex;align-items:center;height:40px}
@@ -256,8 +255,6 @@ FEAT_CSS = """<style>
 .tf-q small{display:block;color:#64748b;font-size:12px;margin-top:4px}
 .tf-go{margin-top:auto;font-weight:800;color:#E8501A;text-decoration:none}
 @media (max-width:820px){.tf{grid-template-columns:1fr}.tf-ph{min-height:280px}}
-@media (prefers-color-scheme:dark){.tf{background:#1d1916;border-color:#2e2823}.tf-tx{color:#d6ccc2}.tf-tx h2{color:#f3ece4}
-.tf-chip{background:#2a221c;border-color:#3a2f27;color:#f4b48f}.tf-q{background:#2a1f19}}
 </style>"""
 
 

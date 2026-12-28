@@ -221,7 +221,7 @@ def rewrite_html_for_stayodds(html: str, page_kind: str) -> str:
     if "stayodds-trip-nav.js" not in html and "</body>" in html:
         html = html.replace("</body>", '  <script src="/assets/stayodds-trip-nav.js?v=4" defer></script>\n</body>', 1)
     if "stayodds-light.css" not in html and "</head>" in html:
-        html = html.replace("</head>", '  <link rel="stylesheet" href="/assets/stayodds-light.css?v=36" />\n</head>', 1)
+        html = html.replace("</head>", '  <link rel="stylesheet" href="/assets/stayodds-light.css?v=37" />\n</head>', 1)
     if "stayodds-i18n.js" not in html and "</head>" in html:
         html = html.replace("</head>", '  <script src="/assets/stayodds-i18n.js?v=10" defer></script>\n</head>', 1)
     # 2. Root-absolute assets, favicons, data preloads & banner CSS vars
@@ -443,7 +443,7 @@ def write_404_page(out_dir: Path) -> None:
   <link rel="icon" type="image/svg+xml" href="/assets/stayodds-favicon.svg?v=5" />
   <link rel="stylesheet" href="/assets/styles.min.css?v=48" />
 {STAYODDS_GA4_SNIPPET}
-  <link rel="stylesheet" href="/assets/stayodds-light.css?v=36" />
+  <link rel="stylesheet" href="/assets/stayodds-light.css?v=37" />
   <script src="/assets/stayodds-i18n.js?v=10" defer></script>
 </head>
 <body style="background:#f8f6f1;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px;">
@@ -1052,14 +1052,14 @@ def main() -> None:
     # views (the app opens some pages inside itself) and for the rest of the visit once closed.
     app_bar = (
         '<style id="so-appbar-css">.so-appbar{display:flex;align-items:center;gap:10px;justify-content:center;flex-wrap:wrap;'
-        'background:#141210;color:#fff;padding:8px 44px 8px 16px;position:relative;font:600 15px/1.3 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;z-index:60}'
+        'background:#FFEFE4;border-bottom:1px solid #F2D7C3;color:#1B1A17;padding:8px 44px 8px 16px;position:relative;font:600 15px/1.3 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;z-index:60}'
         '.so-appbar[hidden]{display:none}.so-appbar .so-appbar-t{margin-right:4px}.so-appbar .so-appbar-t b{font-weight:800}'
-        '.so-appbar .so-appbar-t span{opacity:.75;font-weight:600}'
-        '.so-appbar a.so-appbar-more{display:inline;line-height:inherit;color:#FFB089;font-weight:800;text-decoration:underline;'
-        'text-underline-offset:3px;white-space:nowrap;margin-left:6px}.so-appbar a.so-appbar-more:hover{color:#fff}'
+        '.so-appbar .so-appbar-t span{color:#4A443C;font-weight:600}'
+        '.so-appbar a.so-appbar-more{display:inline;line-height:inherit;color:#C2410C;font-weight:800;text-decoration:underline;'
+        'text-underline-offset:3px;white-space:nowrap;margin-left:6px}.so-appbar a.so-appbar-more:hover{color:#1B1A17}'
         '.so-appbar a{display:block;line-height:0;border-radius:7px}.so-appbar img{display:block;height:40px;width:auto}'
         '.so-appbar button{position:absolute;right:8px;top:50%;transform:translateY(-50%);width:32px;height:32px;border:0;border-radius:999px;'
-        'background:transparent;color:#fff;opacity:.7;font-size:22px;line-height:1;cursor:pointer}.so-appbar button:hover{opacity:1}'
+        'background:transparent;color:#1B1A17;opacity:.75;font-size:22px;line-height:1;cursor:pointer}.so-appbar button:hover{opacity:1}'
         '@media (max-width:640px){.so-appbar{justify-content:space-between;flex-wrap:nowrap;font-size:14px;padding-left:12px}.so-appbar .so-appbar-t span{display:none}'
         '.so-appbar .so-appbar-t{display:flex;flex-direction:column;gap:2px}.so-appbar a.so-appbar-more{margin-left:0;font-size:13px}}'
         '</style>'
@@ -1097,9 +1097,9 @@ def main() -> None:
         n_bar += 1
     print(f"App bar added to {n_bar} pages")
 
-    # last of all: every colour gets its night partner for phones and computers set to dark (scripts/build_night.py)
+    # last of all: our own orange and green, and light for everybody whatever the device is set to (scripts/build_night.py)
     from build_night import apply as apply_night
-    print(f"Night palette: {apply_night(DIST)} colours")
+    print(f"Light for everybody: {apply_night(DIST)} files")
 
     print(
         f"BUILT STAYODDS.COM BUNDLE -> {DIST}\n"

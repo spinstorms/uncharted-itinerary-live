@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <!-- Safari 27.3: this page has its own dark design, so Adaptive Dark Mode leaves it alone -->
-  <meta name="color-scheme" content="light dark" />
+  <meta name="color-scheme" content="light only" />
   <link rel="icon" type="image/svg+xml" href="/assets/stayodds-favicon.svg?v=5" />
   <link rel="apple-touch-icon" href="/assets/stayodds-apple-touch-icon.png?v=5" />
   <title>StayOdds app · Hotel + Flight Tracker for iPhone, Apple Watch, Android and Wear OS</title>
@@ -18,20 +18,17 @@
   <meta property="og:image" content="https://stayodds.com/assets/app-page/store/header.webp?v=2" />
   <style>
     :root { --orange: #E8501A; --coral: #EC7A59; --navy: #1B2A42; --ink: #1F1A16; --sub: #6B6158; --sand: #FBF7F2; --card: #FFFFFF; --line: #E6D6C5; --soft: #FFF4EC; }
-    @media (prefers-color-scheme: dark) {
-      :root { --ink: #F5EEE8; --sub: #C9BBAF; --sand: #14110F; --card: #1E1915; --line: #3A302A; --soft: #2A211B; }
-    }
     * { box-sizing: border-box; }
     html { scroll-behavior: smooth; }
     body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--sand); color: var(--ink); line-height: 1.55; }
-    a { color: var(--orange); }
+    a { color: #C2410C; }
     header.top { position: sticky; top: 0; z-index: 5; background: var(--sand); border-bottom: 1px solid var(--line); }
     header.top .in { max-width: 1040px; margin: 0 auto; padding: 12px 18px; display: flex; align-items: center; gap: 14px; }
     .brand { font-weight: 900; letter-spacing: -0.02em; font-size: 20px; color: var(--ink); text-decoration: none; }
     .brand span { color: var(--orange); }
     header.top nav { margin-left: auto; display: flex; gap: 16px; font-weight: 700; font-size: 14px; }
     header.top nav a { color: var(--sub); text-decoration: none; }
-    header.top nav a:hover { color: var(--orange); }
+    header.top nav a:hover { color: #C2410C; }
     header.top #so-lang-btn { color: var(--ink); border-color: var(--line); }
     main { max-width: 1040px; margin: 0 auto; padding: 28px 18px 80px; }
 
@@ -53,10 +50,9 @@
     .badge img { display: block; height: 48px; width: auto; }
     .store.web { background: var(--orange); color: #fff; height: 48px; box-sizing: border-box; padding: 0 18px; border-radius: 9px; }
     .webnote { margin: 14px 0 0; padding: 12px 14px; border-radius: 14px; background: #FFF4EC; border: 1px solid #F7C9AE; font-size: 15px; color: #2A1F17; }
-    .webnote a { font-weight: 800; color: var(--orange); white-space: nowrap; }
+    .webnote a { font-weight: 800; color: #C2410C; white-space: nowrap; }
     .webnote.android { font-size: 16.5px; background: var(--orange); border-color: var(--orange); color: #fff; }
     .webnote.android a { color: #fff; text-decoration: underline; }
-    @media (prefers-color-scheme: dark) { .webnote:not(.android) { background: #2A211B; border-color: #4A382C; color: #F4EDE3; } .webnote:not(.android) a { color: #FF9B6B; } }
     .made { margin-top: 16px; font-size: 14px; color: var(--sub); }
     .made a { font-weight: 700; }
     .hero-art { margin: 0; border-radius: 28px; overflow: hidden; background: #FBDCC4; box-shadow: 0 24px 60px rgba(0,0,0,.12); }
@@ -68,7 +64,7 @@
     .card { background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 18px 18px 16px; }
     .card h3 { font-size: 17px; margin: 8px 0 4px; }
     .card p { margin: 0; color: var(--sub); font-size: 14.5px; }
-    .card .k { font-size: 12px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; color: var(--orange); }
+    .card .k { font-size: 12px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; color: #C2410C; }
     .tags { margin-top: 10px; display: flex; gap: 6px; flex-wrap: wrap; }
     .tag { font-size: 11.5px; font-weight: 700; border-radius: 999px; padding: 3px 9px; background: var(--soft); color: var(--ink); }
     .tag.soon { background: transparent; border: 1px dashed var(--line); color: var(--sub); }

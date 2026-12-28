@@ -2,15 +2,15 @@
 /* ===== Insights v2 (3 Dec 2026): photo hero with headline numbers, jump chips, tinted section pills, photo rows,
    richer charts. The previous design is scripts/insights_template.before-redesign.html (git tag
    insights-before-redesign-2026-12-03). ===== */
-html body .gi .wrap > header.gi-hero{display:grid!important;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:26px;align-items:stretch;padding:30px 32px!important;background:radial-gradient(120% 140% at 0% 0%,#3A2418 0%,#1D1916 55%,#141110 100%)!important;overflow:hidden;position:relative}
+html body .gi .wrap > header.gi-hero{display:grid!important;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:26px;align-items:stretch;padding:30px 32px!important;background:#FFFFFF!important;overflow:hidden;position:relative}
 html body .gi .wrap > header.gi-hero h1{font-size:clamp(30px,4.4vw,48px)!important;line-height:1.04!important;letter-spacing:-.025em!important}
-.gi-updated{display:inline-flex;align-items:center;gap:6px;margin-top:14px;font-size:12.5px;font-weight:700;color:#FFB38F;background:rgba(255,139,94,.12);border:1px solid rgba(255,139,94,.28);border-radius:99px;padding:4px 11px}
+.gi-updated{display:inline-flex;align-items:center;gap:6px;margin-top:14px;font-size:12.5px;font-weight:700;color:#C2410C;background:#FFF1E8;border:1px solid #F2D7C3;border-radius:99px;padding:4px 11px}
 .gi-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:20px}
-.gi-stat{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:12px 14px;min-width:0}
-.gi-stat b{display:block;font-size:clamp(20px,2vw,26px);font-weight:900;letter-spacing:-.02em;white-space:nowrap;color:#FF8B5E;line-height:1.05;font-variant-numeric:tabular-nums}
-.gi-stat span{display:block;hyphens:auto;overflow-wrap:anywhere;font-size:12px;font-weight:700;color:rgba(255,255,255,.78);margin-top:3px}
+.gi-stat{background:#FAF5EE;border:1px solid #E5D6C6;border-radius:16px;padding:12px 14px;min-width:0}
+.gi-stat b{display:block;font-size:clamp(20px,2vw,26px);font-weight:900;letter-spacing:-.02em;white-space:nowrap;color:#C2410C;line-height:1.05;font-variant-numeric:tabular-nums}
+.gi-stat span{display:block;hyphens:auto;overflow-wrap:anywhere;font-size:12px;font-weight:700;color:#4A443C;margin-top:3px}
 .gi-mosaic{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:10px;min-height:260px}
-.gi-mosaic a{position:relative;border-radius:18px;overflow:hidden;background:#2A231E;display:block}
+.gi-mosaic a{position:relative;border-radius:18px;overflow:hidden;background:#EFE6DA;display:block}
 .gi-mosaic a:first-child{grid-row:1 / 3}
 .gi-mosaic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
 .gi-mosaic a:hover img{transform:scale(1.05)}
@@ -25,7 +25,7 @@ html body .gi .gi-jump a:hover{border-color:#E8501A;color:#C2410C}
 /* sections: a tinted pill eyebrow and a colour edge, so the page reads as distinct stories */
 html body .gi .panel{--tone:#E8501A;--tone-soft:#FFF1E8;position:relative;overflow:hidden;border-radius:24px!important;padding:24px!important}
 html body .gi .panel::before{content:"";position:absolute;left:0;right:0;top:0;height:5px;background:linear-gradient(90deg,var(--tone),color-mix(in srgb,var(--tone) 40%,#fff))}
-html body .gi .panel > .eyebrow{display:inline-flex!important;align-items:center;gap:6px;background:var(--tone-soft);color:var(--tone)!important;border-radius:99px;padding:4px 11px;font-size:11px!important;letter-spacing:.12em!important}
+html body .gi .panel > .eyebrow{display:inline-flex!important;align-items:center;gap:6px;background:var(--tone-soft);color:color-mix(in srgb,var(--tone) 78%,#000)!important;border-radius:99px;padding:4px 11px;font-size:11px!important;letter-spacing:.12em!important}
 html body .gi .panel h2{font-size:24px!important;letter-spacing:-.015em!important;margin-top:10px!important}
 html body .gi .panel.t-brand{--tone:#0F766E;--tone-soft:#E6F4F1}
 html body .gi .panel.t-critic{--tone:#15110F;--tone-soft:#EFEBE6}
@@ -44,7 +44,7 @@ html body .gi .panel.t-red{--tone:#DC2626;--tone-soft:#FDECEC}
 .gi-brandstrip img{height:22px;max-width:104px;object-fit:contain;display:block}
 @media (max-width:640px){.gi-brandstrip{padding-right:0}.gi-brandstrip span{height:30px;min-width:50px;padding:4px 8px}.gi-brandstrip img{height:19px;max-width:84px}}
 .gi-favs{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:12px;list-style:none;margin:0;padding:0}
-.gi-fav{position:relative;border-radius:18px;overflow:hidden;background:#2A231E;min-height:210px;display:block;color:#fff!important;text-decoration:none!important;box-shadow:0 8px 22px rgba(27,26,23,.14)}
+.gi-fav{position:relative;border-radius:18px;overflow:hidden;background:#EFE6DA;min-height:210px;display:block;color:#fff!important;text-decoration:none!important;box-shadow:0 8px 22px rgba(27,26,23,.14)}
 .gi-fav img.ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
 .gi-fav:hover img.ph{transform:scale(1.05)}
 .gi-fav::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.25) 0%,rgba(0,0,0,0) 30%,rgba(12,10,8,.85) 100%)}
@@ -55,9 +55,9 @@ html body .gi .panel.t-red{--tone:#DC2626;--tone-soft:#FDECEC}
 .gi-fav .tx strong{display:block;font-size:14.5px;font-weight:800;line-height:1.2;margin-top:4px}
 .gi-fav .tx small{display:block;font-size:11.5px;opacity:.82;margin-top:2px}
 .gi-row{display:flex;gap:12px;align-items:center}
-html body .gi .gi-updated,html body .gi .gi-updated *{color:#FFB38F!important}
-html body .gi .gi-stat b{color:#FF8B5E!important}
-html body .gi .gi-stat span{color:rgba(255,255,255,.8)!important}
+html body .gi .gi-updated,html body .gi .gi-updated *{color:#C2410C!important}
+html body .gi .gi-stat b{color:#C2410C!important}
+html body .gi .gi-stat span{color:#4A443C!important}
 html body .gi .gi-mosaic a::after{content:""!important;position:absolute!important;inset:0!important;z-index:0;background:linear-gradient(180deg,rgba(0,0,0,0) 40%,rgba(12,10,8,.88) 100%)!important}
 html body .gi .gi-mosaic span{color:#FFFFFF!important;text-shadow:0 1px 3px rgba(0,0,0,.6)}
 html body .gi .gi-mosaic span b{color:#FF8B5E!important}
@@ -103,7 +103,7 @@ html body .gi .yi-cards .pct.up{background:#B45309}
 .yi-find{display:flex;align-items:center;gap:12px;font-weight:800;margin-bottom:14px}
 .yi-find select{flex:1;min-width:0;max-width:420px;height:48px;border-radius:14px;border:1px solid #E2D3C3;background:#fff;color:#141210;font:700 17px/1 inherit;padding:0 12px}
 html body .gi .yi-cards.sea .pct{background:#0369A1}html body .gi .yi-cards.red .pct{background:#B91C1C}html body .gi .yi-cards.amber .pct{background:#B45309}
-.yi-hero{position:relative;display:block;height:210px;border-radius:20px;overflow:hidden;background:#2A231E}
+.yi-hero{position:relative;display:block;height:210px;border-radius:20px;overflow:hidden;background:#EFE6DA}
 .yi-hero img{width:100%;height:100%;object-fit:cover}
 .yi-hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 35%,rgba(12,10,8,.88))}
 html body .gi .yi-hero span{position:absolute;left:16px;right:16px;bottom:13px;z-index:1;color:#fff!important;font-size:16px;font-weight:700}
@@ -124,9 +124,9 @@ html body .gi .yi-hero span b{display:block;font-size:27px;font-weight:900;color
 @media (max-width:560px){.yi-year{gap:1px}.yi-year button{padding:3px 1px}.yi-year b{font-size:11.5px}.yi-year small{font-size:11px}}
 .yi-more{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
 /* the site's band colours use a very specific rule; ids win */
-html body #giUpdated,html body #giUpdated *{color:#FFB38F!important}
-html body #giStats .gi-stat b{color:#FF8B5E!important}
-html body #giStats .gi-stat span{color:rgba(255,255,255,.82)!important}
+html body #giUpdated,html body #giUpdated *{color:#C2410C!important}
+html body #giStats .gi-stat b{color:#C2410C!important}
+html body #giStats .gi-stat span{color:#4A443C!important}
 html body #giMosaic span{color:#FFFFFF!important}
 html body #giMosaic span b{color:#FF8B5E!important}
 </style>
@@ -135,10 +135,10 @@ html body #giMosaic span b{color:#FF8B5E!important}
 .gi 
 /* Layout: one reading column of mock-up panels, each panel = one idea, chart first, then what it adds */
 .wrap{max-width:880px;margin:0 auto;display:grid;gap:22px}
-.gi header{background:#1D1916;border:1px solid #2E2722;border-radius:26px;padding:28px 32px;color:#FFFFFF}
-.gi header .eyebrow{color:#FF8C5A!important}
-.gi header h1{font-family:var(--display);font-weight:800;font-size:clamp(26px,5vw,38px);line-height:1.1;letter-spacing:-.02em;margin:6px 0 8px;text-wrap:balance;color:#FFFFFF!important}
-.gi header p{color:rgba(255,255,255,.86)!important;max-width:62ch;margin:0}
+.gi header{background:#FFFFFF;border:1px solid #DFCFC0;border-radius:26px;padding:28px 32px;color:#141210}
+.gi header .eyebrow{color:#C2410C!important}
+.gi header h1{font-family:var(--display);font-weight:800;font-size:clamp(26px,5vw,38px);line-height:1.1;letter-spacing:-.02em;margin:6px 0 8px;text-wrap:balance;color:#141210!important}
+.gi header p{color:#4A443C!important;max-width:62ch;margin:0}
 .gi .eyebrow{font-family:var(--display);font-weight:700;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
 .gi .panel{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:22px;min-width:0}
 .gi .panel h2{font-family:var(--display);font-weight:700;font-size:21px;line-height:1.2;margin:4px 0 4px;text-wrap:balance}
@@ -732,4 +732,4 @@ for (const [cid, logos] of Object.entries(D.seclogos || {})) {
 </script>
 <script src="/assets/stayodds-insights-share.js?v=5" defer></script>
 <script src="/assets/stayodds-rank-list.js?v=1" defer></script>
-<script src="/assets/stayodds-insights-brands.js?v=14" defer></script>
+<script src="/assets/stayodds-insights-brands.js?v=15" defer></script>

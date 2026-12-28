@@ -59,8 +59,6 @@ html .detail-two-col .detail-panel:last-child .detail-bar-fill{background:#3A342
 .so2-actions-secondary{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
 .so2-actions .btn-outline{background:#FFFFFF!important;border:1px solid #F2D7C3!important;color:#1B1A17!important;border-radius:16px!important;font-weight:800!important;font-size:13px!important;padding:10px 14px!important;min-height:44px}
 .so2-actions .btn-outline:hover{border-color:#E8501A!important;color:#C2410C!important}
-#shareHotelCardBtn{background:#1B1A17!important;border-color:#1B1A17!important;color:#FFFFFF!important}
-#shareHotelCardBtn:hover{background:#342F2A!important;color:#FFFFFF!important}
 .so2-dates{margin-top:18px;background:#FFFFFF;border:1px solid #DFCFC0;border-radius:22px;padding:18px 20px;box-shadow:0 6px 18px rgba(27,26,23,.05)}
 .so2-dates-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px;margin-bottom:10px}
 .so2-dates-head strong{font-size:15px;color:#141210}
@@ -185,16 +183,16 @@ html{scroll-behavior:smooth}
 .so-ge-pin::after{content:"";width:2px;height:6px;border-radius:1px;background:#B9AFA3;margin-top:2px}
 .so-ge-pin.is-low{top:auto;bottom:0;flex-direction:column-reverse}.so-ge-pin.is-low::after{margin:0 0 2px}
 .so-ge-pin .so-mk{border:2px solid #fff;box-shadow:0 2px 6px rgba(27,26,23,.12)}
-.so-ge-axis{display:flex;justify-content:space-between;font-size:13px;color:#8A8077;margin-top:-6px}
+.so-ge-axis{display:flex;justify-content:space-between;font-size:13px;color:#6B6257;margin-top:-6px}
 .so-ge-tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
 @media(min-width:900px){.so-ge-tiles.is-three{grid-template-columns:repeat(3,minmax(0,1fr))}}
 .so-ge-tile{display:flex;align-items:center;gap:12px;padding:12px;border-radius:16px;background:#F7F3EE;color:#141210!important;text-decoration:none!important;transition:background .15s}
 a.so-ge-tile:hover{background:#F0E8DD}
 .so-ge-tile.is-faded{opacity:.75}
 .so-ge-tx{display:flex;flex-direction:column;min-width:0}
-.so-ge-tx b{font-size:23px;font-weight:800;font-variant-numeric:tabular-nums;line-height:1.1}.so-ge-tx b small{font-size:14px;font-weight:600;color:#8A8077}
+.so-ge-tx b{font-size:23px;font-weight:800;font-variant-numeric:tabular-nums;line-height:1.1}.so-ge-tx b small{font-size:14px;font-weight:600;color:#6B6257}
 .so-ge-nm{font-size:14px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.so-ge-tx>small{font-size:12.5px;color:#8A8077;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.so-ge-tx>small{font-size:12.5px;color:#6B6257;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .so-mk{position:relative;flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;overflow:hidden;font-weight:800;line-height:1}
 .so-mk-l{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}
 .so-mk img{position:relative;width:78%;height:78%;object-fit:contain;display:block}
@@ -225,7 +223,6 @@ a.so-ge-tile:hover{background:#F0E8DD}
 
 /* Oliver 10 Dec 2026: VIP perks rate leads; the standard rate sits in a drop-down unless VIP is the same or cheaper */
 .so2-rate-compare.is-vip-only{grid-template-columns:1fr}.so2-std-more{border-radius:16px;border:1.5px solid #E2DAD0;background:#fff}.so2-std-more>summary{cursor:pointer;list-style:none;padding:12px 14px;font-size:14px;font-weight:800;color:#1D1916}.so2-std-more>summary::-webkit-details-marker{display:none}.so2-std-more>summary::after{content:" \25BE";color:#6B5E55}.so2-std-more[open]>summary::after{content:" \25B4"}.so2-std-more>.so2-rate-card{border:0;border-top:1px solid #EFE7DD;border-radius:0 0 16px 16px}
-@media (prefers-color-scheme:dark){.so2-std-more{background:#221E1B;border-color:#383029}.so2-std-more>summary{color:#F5F2EC}}
 .so2-btn-price[data-quiet],.so2-btn-price.is-quiet{background:none!important;border:0!important;box-shadow:none!important;padding:6px 2px!important;min-height:0!important;font-size:13.5px;font-weight:700;color:#4A443C!important;text-decoration:underline;text-underline-offset:3px}
 
 /* the wall of scores (28 Dec 2026), the same colours and meaning as the app: ours orange, critics near-black, an award its owner's */

@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <!-- Safari 27.3: this page has its own dark design, so Adaptive Dark Mode leaves it alone -->
-  <meta name="color-scheme" content="light dark" />
+  <meta name="color-scheme" content="light only" />
   <link rel="icon" type="image/svg+xml" href="/assets/stayodds-favicon.svg?v=5" />
   <link rel="apple-touch-icon" href="/assets/stayodds-apple-touch-icon.png?v=5" />
   <title>Connect StayOdds to Claude, ChatGPT, Gemini or Grok · StayOdds</title>
@@ -18,21 +18,18 @@
   <meta property="og:image" content="https://stayodds.com/assets/app-page/store/header.webp?v=2" />
   <style>
     :root { --orange: #E8501A; --ink: #1F1A16; --sub: #6B6158; --sand: #FBF7F2; --card: #FFFFFF; --line: #E6D6C5; --soft: #FFF4EC; }
-    @media (prefers-color-scheme: dark) {
-      :root { --ink: #F5EEE8; --sub: #C9BBAF; --sand: #14110F; --card: #1E1915; --line: #3A302A; --soft: #2A211B; }
-      .logo.chatgpt, .logo.grok { filter: invert(1); }
-    }
     * { box-sizing: border-box; }
     html { scroll-behavior: smooth; }
     body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--sand); color: var(--ink); line-height: 1.55; }
-    a { color: var(--orange); }
+    a { color: #C2410C; }
     header.top { position: sticky; top: 0; z-index: 5; background: var(--sand); border-bottom: 1px solid var(--line); }
     header.top .in { max-width: 860px; margin: 0 auto; padding: 12px 18px; display: flex; align-items: center; gap: 14px; }
     .brand { font-weight: 900; letter-spacing: -0.02em; font-size: 20px; color: var(--ink); text-decoration: none; }
     .brand span { color: var(--orange); }
     header.top nav { margin-left: auto; display: flex; gap: 16px; font-weight: 700; font-size: 14px; flex-wrap: wrap; }
     header.top nav a { color: var(--sub); text-decoration: none; }
-    header.top nav a:hover { color: var(--orange); }
+    header.top nav a:hover { color: #C2410C; }
+    header.top #so-lang-btn { color: var(--ink); border-color: var(--line); }
     main { max-width: 860px; margin: 0 auto; padding: 28px 18px 80px; }
     .logos { display: flex; gap: 16px; margin-bottom: 14px; }
     .logos img { width: 40px; height: 40px; }
@@ -48,7 +45,7 @@
     button.copy { background: var(--orange); color: #fff; }
     button.copy.done { background: #1E8E4E; }
     a.btn { background: var(--orange); color: #fff; }
-    a.btn.ghost { background: var(--soft); color: var(--orange); }
+    a.btn.ghost { background: var(--soft); color: #C2410C; }
 
     .apps { display: grid; gap: 14px; margin-top: 26px; }
     .app { background: var(--card); border: 1px solid var(--line); border-radius: 22px; padding: 20px; scroll-margin-top: 80px; }
@@ -59,7 +56,7 @@
     .app .who { color: var(--sub); font-size: 14px; margin: 0 0 12px; }
     .app ol { margin: 0 0 16px; padding: 0; list-style: none; counter-reset: s; display: grid; gap: 10px; }
     .app li { counter-increment: s; display: flex; gap: 12px; align-items: flex-start; font-size: 16.5px; }
-    .app li::before { content: counter(s); flex: none; width: 28px; height: 28px; border-radius: 9px; background: var(--soft); color: var(--orange); font-weight: 800; font-size: 15px; display: grid; place-items: center; margin-top: 1px; }
+    .app li::before { content: counter(s); flex: none; width: 28px; height: 28px; border-radius: 9px; background: var(--soft); color: #C2410C; font-weight: 800; font-size: 15px; display: grid; place-items: center; margin-top: 1px; }
     .app b { font-weight: 800; }
     .app .row { display: flex; gap: 10px; flex-wrap: wrap; }
     .tip { margin: 14px 0 0; padding: 12px 14px; border-radius: 14px; background: var(--soft); font-size: 15px; }
