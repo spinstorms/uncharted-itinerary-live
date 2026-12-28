@@ -3,7 +3,7 @@
   "currency": "GBP",
   "benchmarkWindow": "2027-02-11 to 2027-02-13",
   "totalMapped": 3954,
-  "totalPriced": 3522,
+  "totalPriced": 3515,
   "prices": {
     "four-seasons-koh-samui": {
       "nightlyGbp": 1885,
@@ -11269,14 +11269,6 @@
       "sampleCheckin": "2027-02-11",
       "checkedAt": "2026-12-28"
     },
-    "bahia-vik-jose-ignacio": {
-      "nightlyGbp": 880,
-      "label": "From £880/nt",
-      "currency": "GBP",
-      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
-      "sampleCheckin": "2027-02-11",
-      "checkedAt": "2026-12-28"
-    },
     "the-prospect-hollywood": {
       "nightlyGbp": 220,
       "label": "From £220/nt",
@@ -15093,14 +15085,6 @@
       "sampleCheckin": "2027-02-11",
       "checkedAt": "2026-12-28"
     },
-    "el-cielo-resort-valle-de-guadalupe": {
-      "nightlyGbp": 305,
-      "label": "From £305/nt",
-      "currency": "GBP",
-      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
-      "sampleCheckin": "2027-02-11",
-      "checkedAt": "2026-12-28"
-    },
     "esh-hotel-spa": {
       "nightlyGbp": 415,
       "label": "From £415/nt",
@@ -18101,14 +18085,6 @@
       "sampleCheckin": "2027-02-11",
       "checkedAt": "2026-12-28"
     },
-    "fufu-tokyo-ginza": {
-      "nightlyGbp": 250,
-      "label": "From £250/nt",
-      "currency": "GBP",
-      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
-      "sampleCheckin": "2027-02-11",
-      "checkedAt": "2026-12-28"
-    },
     "ancora-cortina": {
       "nightlyGbp": 785,
       "label": "From £785/nt",
@@ -19645,25 +19621,9 @@
       "sampleCheckin": "2027-02-11",
       "checkedAt": "2026-12-28"
     },
-    "airelles-val-d-isere": {
-      "nightlyGbp": 410,
-      "label": "From £410/nt",
-      "currency": "GBP",
-      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
-      "sampleCheckin": "2027-02-11",
-      "checkedAt": "2026-12-28"
-    },
     "anantara-jewel-bagh-jaipur": {
       "nightlyGbp": 440,
       "label": "From £440/nt",
-      "currency": "GBP",
-      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
-      "sampleCheckin": "2027-02-11",
-      "checkedAt": "2026-12-28"
-    },
-    "anantara-hua-hin-resort-spa": {
-      "nightlyGbp": 205,
-      "label": "From £205/nt",
       "currency": "GBP",
       "source": "LiteAPI indicative price (middle of the sample dates with a room)",
       "sampleCheckin": "2027-02-11",
@@ -19968,14 +19928,6 @@
     "bulgari-resort-bali": {
       "nightlyGbp": 1155,
       "label": "From £1,155/nt",
-      "currency": "GBP",
-      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
-      "sampleCheckin": "2027-02-11",
-      "checkedAt": "2026-12-28"
-    },
-    "the-wellesley-knightsbridge-a-luxury-collection-hotel-london": {
-      "nightlyGbp": 160,
-      "label": "From £160/nt",
       "currency": "GBP",
       "source": "LiteAPI indicative price (middle of the sample dates with a room)",
       "sampleCheckin": "2027-02-11",
@@ -23216,14 +23168,6 @@
     "hotel-president-wilson-a-luxury-collection-hotel-geneva": {
       "nightlyGbp": 555,
       "label": "From £555/nt",
-      "currency": "GBP",
-      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
-      "sampleCheckin": "2027-02-11",
-      "checkedAt": "2026-12-28"
-    },
-    "1-hotel-mayfair": {
-      "nightlyGbp": 285,
-      "label": "From £285/nt",
       "currency": "GBP",
       "source": "LiteAPI indicative price (middle of the sample dates with a room)",
       "sampleCheckin": "2027-02-11",

@@ -16,8 +16,12 @@ import json
 import os
 import urllib.parse
 import urllib.request
+import sys
 from pathlib import Path
 from PIL import Image, ImageOps
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from live_rate_policy import wrong_link_ids  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 THUMBS_DIR = ROOT / "assets" / "thumbs"
@@ -162,6 +166,8 @@ def main() -> None:
 
     dir_path = ROOT / "data" / "stayodds-directory.json"
     hotels = json.loads(dir_path.read_text(encoding="utf-8"))["hotels"]
+    wrong = wrong_link_ids()  # linked to another hotel: its photo must not come back
+    hotels = [{**h, "nuiteeHotelId": None} if h["id"] in wrong else h for h in hotels]
 
     results = []
     with concurrent.futures.ThreadPoolExecutor(max_workers=16) as ex:

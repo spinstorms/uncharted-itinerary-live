@@ -9,7 +9,7 @@ fetches the LiteAPI hotel record and compares its location and name with ours:
   conflict  more than 10 km away but same name -> left alone (our coordinates are probably off); listed in report
   mismatch  more than 10 km away, names differ -> added to ``blockLiveRates``. Live pricing is hidden and the
             page explains why (see scripts/live_rate_policy.py).
-  unchecked API error, no coordinates, 5-10 km away or weak name overlap -> left exactly as it is.
+  unchecked API error, no coordinates, 5-10 km away, weak name overlap or only the area's name in common -> left exactly as it is.
 
 Hotels listed under ``officialSites`` (Aman) are skipped: they are official-site-only by design.
 
@@ -33,6 +33,7 @@ from typing import Any, Callable
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from enrich_missing_hotels import km_between, norm_tokens, nuitee_get  # noqa: E402
 from live_rate_policy import POLICY_PATH, load_policy  # noqa: E402
+from strict_names import different_hotel  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 REPORT_PATH = ROOT / "data" / "live-rate-verification.json"
@@ -65,7 +66,9 @@ def classify(
         # Same name but far away usually means OUR coordinates are off: report it, don't hide live pricing.
         return ("conflict" if strong_name_match(ours, theirs) else "mismatch"), km, lite_name
     overlap = len(ours & theirs) / max(1, min(len(ours), len(theirs)))
-    if km <= VERIFIED_KM and overlap >= 0.5:
+    # sharing only the area's name does not verify a link (FUFU Tokyo Ginza / Millennium Mitsui Garden Tokyo Ginza)
+    clash = different_hotel(our_name, lite_name, str(detail.get("city") or ""), str(detail.get("country") or ""))
+    if km <= VERIFIED_KM and overlap >= 0.5 and not clash:
         return "verified", km, lite_name
     return "unchecked", km, lite_name
 

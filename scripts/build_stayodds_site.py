@@ -4307,6 +4307,13 @@ def main() -> None:
         _pos = {k: {f: v[f] for f in ("lat", "lng")} for k, v in (corr.get("properties") or {}).items()
                 if k != "thompson-miami-beach" and isinstance(v, dict) and isinstance(v.get("lat"), (int, float)) and isinstance(v.get("lng"), (int, float))}
         _APP_TABLES["properties"] = [{**r, **_pos.get(r["id"], {})} for r in _APP_TABLES["properties"]]
+        # Oliver 28 Dec 2026 (FUFU Tokyo Ginza showed another hotel): a booking link found to be another hotel's gave the
+        # apps that hotel's prices, guest score and photo until the database was corrected. Dropped here as on the website.
+        _APP_TABLES["properties"] = [
+            ({**r, **{f: v for f, v in corr["properties"][r["id"]].items() if f in ("nuitee_hotel_id", "hero_image_url", "image_license_source")}}
+             if r["id"] in wrong_lite else r) for r in _APP_TABLES["properties"]]
+        _APP_TABLES["licensed_guest_scores"] = [r for r in _APP_TABLES["licensed_guest_scores"]
+                                                if not (r["property_id"] in wrong_lite and r.get("partner_source") == "nuitee_connect")]
         # Oliver 7 Dec 2026: 558 hotels (the newer ones, e.g. most "Budget gems") had no hero_image_url in Supabase,
         # so the apps showed the placeholder although the site had a photo. Give the apps the same photo as the site.
         _thumb_by_id = {h.get("id"): h.get("thumbnail") for h in directory if h.get("thumbnail")}

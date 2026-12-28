@@ -26,6 +26,11 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
+import sys
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from live_rate_policy import wrong_link_ids  # noqa: E402
+from strict_names import different_hotel  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 
@@ -308,6 +313,8 @@ def find_nuitee_hotel_smart(
             dist_km = km_between(lat, lng, item.get("latitude"), item.get("longitude"))
             if dist_km is not None and dist_km > MAX_MATCH_KM:
                 continue
+            if different_hotel(name, cand_name, city or ""):
+                continue
             overlap_t = len(target_tokens & cand_tokens) / max(1, len(target_tokens))
             overlap_c = len(target_tokens & cand_tokens) / max(1, len(cand_tokens))
             # Strict dual check: avoid matching generic single-word chains in wrong city
@@ -411,12 +418,14 @@ def main() -> None:
                       if r.get("partner_source") not in ("tripadvisor", "google")}
     facts_existing = {r["property_id"]: r for r in sb_get_all(sb_url, sb_secret, "property_facts", "property_id,standout,watch_out,pool_heating,beach_or_reef,transfer_logistics,red_flag_tags,source_note")}
 
+    wrong = wrong_link_ids()  # linked to another hotel before: a person picks the right one
     targets = [
         p for p in props
-        if not p.get("nuitee_hotel_id")
+        if p["id"] not in wrong and (
+        not p.get("nuitee_hotel_id")
         or p["id"] not in guest_existing
         or not (facts_existing.get(p["id"], {}).get("standout") or "").strip()
-        or not (facts_existing.get(p["id"], {}).get("watch_out") or "").strip()
+        or not (facts_existing.get(p["id"], {}).get("watch_out") or "").strip())
     ]
     print(f"Loaded {len(props)} properties | Targeting {len(targets)} with missing Nuitee ID, guest score, or standout/watch-out facts...", flush=True)
 

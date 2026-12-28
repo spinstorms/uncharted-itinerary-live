@@ -1563,11 +1563,6 @@
       "source": "liteapi",
       "note": "from the hotel gallery (checked by eye)"
     },
-    "aman-summer-palace-beijing": {
-      "url": "https://static.cupid.travel/hotels/609475038.jpg",
-      "source": "liteapi",
-      "note": "the Summer Palace beside the hotel, not the hotel"
-    },
     "savute-elephant-lodge-a-belmond-safari-botswana": {
       "url": "https://img.belmond.com/f_auto/t_3840_ar_4_5/photos/saf/saf-sel-acc20.jpg",
       "source": "official",
@@ -1971,6 +1966,42 @@
       "url": "https://static.cupid.travel/hotels/309415020.jpg",
       "source": "liteapi",
       "note": "the hotel, not people (28 Dec 2026, checked by eye); cut above the woman in the pool"
+    },
+    "fufu-tokyo-ginza": {
+      "url": "https://www.fufutokyo.jp/wp/wp-content/themes/fufu-tokyo/images/top/fufu_tokyo_room0101.jpg",
+      "source": "official",
+      "site": "https://www.fufutokyo.jp/",
+      "note": "a suite; the hotel's own site (28 Dec 2026, checked by eye)"
+    },
+    "1-hotel-mayfair": {
+      "url": "https://www.1hotels.com/sites/1hotels.com/files/styles/showcase/public/brandfolder/prfvvk68jkgr75p6f7mkm97s/1_Hotels_LDN_Architecture_Greenpark_Penthouse_717_02_0006_LESS_BLUE_1_1-3000x2000-111bcaeh1280.jpg?h=c6980913&itok=A_yQGJXr",
+      "source": "official",
+      "site": "https://www.1hotels.com/mayfair",
+      "note": "the Green Park penthouse; the brand's own site (28 Dec 2026, checked by eye)"
+    },
+    "airelles-val-d-isere": {
+      "url": "https://images.prismic.io/airelles2023/65d1f16a9be9a5b998b5f885_VDI-AirellesVald%27Is%C3%A8re-Fa%C3%A7ade.jpg?auto=format,compress&w=2000",
+      "source": "official",
+      "site": "https://airelles.com/en/destination/val-d-isere-hotel",
+      "note": "the hotel in the snow; the brand's own site (28 Dec 2026, checked by eye)"
+    },
+    "bahia-vik-jose-ignacio": {
+      "url": "https://www.bahiavik.com/wp-content/uploads/2022/03/1_BV-0439.jpg",
+      "source": "official",
+      "site": "https://www.bahiavik.com/",
+      "note": "the hotel, its pool and the sea; the hotel's own site (28 Dec 2026, checked by eye)"
+    },
+    "el-cielo-resort-valle-de-guadalupe": {
+      "url": "https://elcielovalledeguadalupe.com/wp-content/uploads/2025/11/1920x8000_Villas_Uno_032_02.jpg",
+      "source": "official",
+      "site": "https://elcielovalledeguadalupe.com/",
+      "note": "the villas by the lake; the hotel's own site (28 Dec 2026, checked by eye)"
+    },
+    "foyers-lodge": {
+      "url": "https://www.foyerslodge.co.uk/_webedit/cached-images/37-0-0-652-10000-8975-1024.jpg",
+      "source": "official",
+      "site": "https://www.foyerslodge.co.uk/",
+      "note": "the lodge; the hotel's own site (28 Dec 2026, checked by eye)"
     }
   }
 }

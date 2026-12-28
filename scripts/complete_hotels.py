@@ -31,6 +31,7 @@ from typing import Any
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from add_award_hotels import city_point, km_between, name_ok, sb, sb_all, upsert  # noqa: E402
 from enrich_missing_hotels import COUNTRY_TO_ISO2, strip_accents  # noqa: E402
+from strict_names import different_hotel  # noqa: E402
 from sync_250_hotels import extract_key_facts_from_nuitee, nuitee_get  # noqa: E402
 
 PLACEHOLDER = "placeholders/default-stayodds"
@@ -127,6 +128,8 @@ def best_match(p: dict[str, Any], iso2: str, key: str, used: set[str]) -> tuple[
         if not cid or cid in used:
             continue
         theirs = words(str(c.get("name") or ""))
+        if different_hotel(p["name"], str(c.get("name") or ""), p.get("city") or "", str(c.get("city") or ""), p.get("country") or ""):
+            continue
         tcore = theirs - BRANDW - city - words(str(c.get("city") or ""))
         # the words that make this hotel different from its brand-mates must match
         if core and not (core & theirs):

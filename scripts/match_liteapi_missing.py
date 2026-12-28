@@ -25,6 +25,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from complete_hotels import BRANDW, EXTRA_ISO, km, similarity, words  # noqa: E402
 from enrich_missing_hotels import COUNTRY_TO_ISO2, strip_accents  # noqa: E402
+from strict_names import different_hotel  # noqa: E402
 from sync_250_hotels import nuitee_get  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -108,7 +109,8 @@ def judge(h: dict, iso2: str, key: str, used: set[str]) -> dict:
             core_ok = len(o_core & theirs) >= need and len(t_core - ours) <= max(1, len(o_core))
         else:  # e.g. "Bulgari Hotel Paris": only brand + place, so the listing may add nothing distinctive
             core_ok = bool(o_brand) and not (t_core - ours)
-        ok = brand_ok and core_ok and d is not None and ((d <= 1.0 and s >= 0.5) or (d <= 3 and s >= 0.9))
+        clash = different_hotel(h["name"], cname, h.get("city") or h.get("location") or "", str(c.get("city") or ""), h.get("country") or "")
+        ok = brand_ok and core_ok and not clash and d is not None and ((d <= 1.0 and s >= 0.5) or (d <= 3 and s >= 0.9))
         row = {"nuiteeId": cid, "name": cname, "km": round(d, 2) if d is not None else None, "score": round(s, 2), "ok": ok}
         rank = (ok, s, -(d if d is not None else 99))
         if best is None or rank > best[0]:

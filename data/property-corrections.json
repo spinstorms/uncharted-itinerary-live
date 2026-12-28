@@ -135,7 +135,10 @@
     },
     "aman-summer-palace-beijing": {
       "name": "Beijing Yihe Hotel (formerly Aman Summer Palace)",
-      "brand": "Independent"
+      "brand": "Independent",
+      "nuitee_hotel_id": null,
+      "hero_image_url": "",
+      "image_license_source": ""
     },
     "the-middle-house-shanghai": {
       "name": "Upper House Shanghai"
@@ -436,7 +439,10 @@
     "w-bogota": {
       "lat": 4.6932355,
       "lng": -74.0345406,
-      "city": "Bogota"
+      "city": "Bogota",
+      "nuitee_hotel_id": null,
+      "hero_image_url": "",
+      "image_license_source": ""
     },
     "palladium-hotel-mykonos": {
       "nuitee_hotel_id": "lp23361"
@@ -1729,6 +1735,46 @@
     },
     "hotel-du-palais": {
       "nuitee_hotel_id": "lp1c148"
+    },
+    "fufu-tokyo-ginza": {
+      "nuitee_hotel_id": null,
+      "hero_image_url": "https://www.fufutokyo.jp/wp/wp-content/themes/fufu-tokyo/images/top/fufu_tokyo_room0101.jpg",
+      "image_license_source": "hotel_official_site"
+    },
+    "1-hotel-mayfair": {
+      "nuitee_hotel_id": null,
+      "hero_image_url": "https://www.1hotels.com/sites/1hotels.com/files/styles/showcase/public/brandfolder/prfvvk68jkgr75p6f7mkm97s/1_Hotels_LDN_Architecture_Greenpark_Penthouse_717_02_0006_LESS_BLUE_1_1-3000x2000-111bcaeh1280.jpg?h=c6980913&itok=A_yQGJXr",
+      "image_license_source": "hotel_official_site"
+    },
+    "the-wellesley-knightsbridge-a-luxury-collection-hotel-london": {
+      "nuitee_hotel_id": null,
+      "hero_image_url": "",
+      "image_license_source": ""
+    },
+    "anantara-hua-hin-resort-spa": {
+      "nuitee_hotel_id": null,
+      "hero_image_url": "",
+      "image_license_source": ""
+    },
+    "airelles-val-d-isere": {
+      "nuitee_hotel_id": null,
+      "hero_image_url": "https://images.prismic.io/airelles2023/65d1f16a9be9a5b998b5f885_VDI-AirellesVald%27Is%C3%A8re-Fa%C3%A7ade.jpg?auto=format,compress&w=2000",
+      "image_license_source": "hotel_official_site"
+    },
+    "bahia-vik-jose-ignacio": {
+      "nuitee_hotel_id": null,
+      "hero_image_url": "https://www.bahiavik.com/wp-content/uploads/2022/03/1_BV-0439.jpg",
+      "image_license_source": "hotel_official_site"
+    },
+    "el-cielo-resort-valle-de-guadalupe": {
+      "nuitee_hotel_id": null,
+      "hero_image_url": "https://elcielovalledeguadalupe.com/wp-content/uploads/2025/11/1920x8000_Villas_Uno_032_02.jpg",
+      "image_license_source": "hotel_official_site"
+    },
+    "foyers-lodge": {
+      "nuitee_hotel_id": null,
+      "hero_image_url": "https://www.foyerslodge.co.uk/_webedit/cached-images/37-0-0-652-10000-8975-1024.jpg",
+      "image_license_source": "hotel_official_site"
     }
   },
   "property_facts": {
@@ -1981,6 +2027,60 @@
     "sebali-nusa-penida": {
       "standout": "Fun manta ray shaped pool and good rooms, and great value because it isn't expensive",
       "watch_out": "The build quality feels cheap, the food isn't a highlight, and the area around it isn't that exciting"
+    },
+    "fufu-tokyo-ginza": {
+      "standout": "",
+      "watch_out": "",
+      "red_flag_tags": []
+    },
+    "1-hotel-mayfair": {
+      "standout": "",
+      "watch_out": "",
+      "red_flag_tags": []
+    },
+    "the-wellesley-knightsbridge-a-luxury-collection-hotel-london": {
+      "standout": "",
+      "watch_out": "",
+      "red_flag_tags": []
+    },
+    "anantara-hua-hin-resort-spa": {
+      "standout": "",
+      "watch_out": "",
+      "red_flag_tags": [],
+      "pool_heating": "",
+      "beach_or_reef": "",
+      "transfer_logistics": ""
+    },
+    "airelles-val-d-isere": {
+      "standout": "",
+      "watch_out": "",
+      "red_flag_tags": []
+    },
+    "bahia-vik-jose-ignacio": {
+      "standout": "",
+      "watch_out": "",
+      "red_flag_tags": [],
+      "pool_heating": "",
+      "beach_or_reef": "",
+      "transfer_logistics": ""
+    },
+    "el-cielo-resort-valle-de-guadalupe": {
+      "standout": "",
+      "watch_out": "",
+      "red_flag_tags": [],
+      "pool_heating": "",
+      "transfer_logistics": ""
+    },
+    "w-bogota": {
+      "standout": "",
+      "watch_out": "",
+      "red_flag_tags": [],
+      "transfer_logistics": ""
+    },
+    "foyers-lodge": {
+      "standout": "",
+      "watch_out": "",
+      "red_flag_tags": []
     }
   },
   "first_hand_reviews": {
@@ -4154,6 +4254,66 @@
       "property_id": "the-standard-bangkok-mahanakhon",
       "source_name": "The Flip-Flop Traveller",
       "source_url": "https://www.google.com/maps?cid=4032496881830631630"
+    },
+    {
+      "table": "licensed_guest_scores",
+      "property_id": "fufu-tokyo-ginza",
+      "partner_source": "nuitee_connect"
+    },
+    {
+      "table": "licensed_guest_scores",
+      "property_id": "1-hotel-mayfair",
+      "partner_source": "nuitee_connect"
+    },
+    {
+      "table": "licensed_guest_scores",
+      "property_id": "the-wellesley-knightsbridge-a-luxury-collection-hotel-london",
+      "partner_source": "nuitee_connect"
+    },
+    {
+      "table": "licensed_guest_scores",
+      "property_id": "anantara-hua-hin-resort-spa",
+      "partner_source": "nuitee_connect"
+    },
+    {
+      "table": "licensed_guest_scores",
+      "property_id": "airelles-val-d-isere",
+      "partner_source": "nuitee_connect"
+    },
+    {
+      "table": "licensed_guest_scores",
+      "property_id": "bahia-vik-jose-ignacio",
+      "partner_source": "nuitee_connect"
+    },
+    {
+      "table": "licensed_guest_scores",
+      "property_id": "el-cielo-resort-valle-de-guadalupe",
+      "partner_source": "nuitee_connect"
+    },
+    {
+      "table": "licensed_guest_scores",
+      "property_id": "w-bogota",
+      "partner_source": "nuitee_connect"
+    },
+    {
+      "table": "licensed_guest_scores",
+      "property_id": "foyers-lodge",
+      "partner_source": "nuitee_connect"
+    },
+    {
+      "table": "youtube_reviews",
+      "property_id": "fufu-tokyo-ginza",
+      "source_url": "https://www.youtube.com/watch?v=Nx_JVSWWQn8"
+    },
+    {
+      "table": "youtube_reviews",
+      "property_id": "bahia-vik-jose-ignacio",
+      "source_url": "https://www.youtube.com/watch?v=TEn1gpAFUks"
+    },
+    {
+      "table": "youtube_reviews",
+      "property_id": "airelles-val-d-isere",
+      "source_url": "https://www.youtube.com/watch?v=yTwt0aXXfUw"
     }
   ],
   "renamed_sources": {

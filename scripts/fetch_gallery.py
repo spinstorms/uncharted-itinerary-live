@@ -17,6 +17,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+from live_rate_policy import wrong_link_ids  # noqa: E402
 from sync_250_hotels import COUNTRY_TO_ISO2, load_env_local, norm_tokens, nuitee_get  # noqa: E402
 import urllib.parse  # noqa: E402
 
@@ -85,6 +86,7 @@ def main() -> None:
     old = json.loads(OUT.read_text(encoding="utf-8")) if OUT.exists() else {"hotels": {}}
     only = set(a for a in sys.argv[1:] if not a.startswith("--"))
     refresh = "--refresh" in sys.argv
+    wrong = wrong_link_ids()
 
     def work(h: dict):
         hid = h["id"]
@@ -94,7 +96,7 @@ def main() -> None:
             return hid, old["hotels"].get(hid), None
         if not refresh and not only and old["hotels"].get(hid, {}).get("photos"):
             return hid, old["hotels"][hid], None
-        lid = manual.get(hid) or h.get("nuiteeHotelId")
+        lid = manual.get(hid) or (None if hid in wrong else h.get("nuiteeHotelId"))
         by_name = None
         if not lid:
             m = find_by_name(h["name"], h.get("country") or "", key)

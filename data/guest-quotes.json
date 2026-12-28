@@ -207,55 +207,6 @@
   ],
   "waterChecked": 2
  },
- "1-hotel-mayfair": {
-  "fetched": "2026-12-01",
-  "provider": "LiteAPI (Nuitée)",
-  "reviewsInFeed": 2495,
-  "quotes": [
-   {
-    "date": "2026-11-28",
-    "source": "Verified booking guest",
-    "score": 10.0,
-    "travellerType": "couple",
-    "headline": "Excellent hotel in central location with great staff.",
-    "liked": "Excellent hotel, perfect central location, amazing staff.",
-    "disliked": "Some vegetables for breakfast would be nice!",
-    "language": "en"
-   },
-   {
-    "date": "2026-11-26",
-    "source": "Verified booking guest",
-    "score": 7.0,
-    "travellerType": "solo traveller",
-    "headline": "Well located, good value, comfortable hotel in Mayfair",
-    "liked": "Well located in Mayfair, large room with large comfortable bed. Nice festive feel in the lobby with pretty Christmas trees! Excellent value for money.",
-    "disliked": "Decor a little tired, heavy fabrics, and bathroom old fashioned marble design",
-    "language": "en"
-   },
-   {
-    "date": "2026-11-26",
-    "source": "Verified booking guest",
-    "score": 10.0,
-    "travellerType": "solo traveller",
-    "headline": "Perfect for an overnight stay, close to the Embackment abd Central London.",
-    "liked": "Like an olde world hotel. Huge leather armchairs, comfortable and welcome vibe. Not far from Green Park Station. Staff very friendly. I was a solo traveller and room was comfortable. Bathroom: the bath sheets were the softest I have even seen. Small bar area, with attentive staff. For the location, price of a single room was good. Expensive but not as expensive as others nearby.",
-    "disliked": "",
-    "language": "en"
-   },
-   {
-    "date": "2026-11-24",
-    "source": "Verified booking guest",
-    "score": 10.0,
-    "travellerType": "couple",
-    "headline": "A beautiful, traditional, welcoming hotel where the staff made you feel special. A lovely stay, thank you",
-    "liked": "Loved the traditional look and feel of the hotel, which was exactly what I was looking for to celebrate my husband’s birthday. Everything was well presented, staff very helpful and welcoming and we appreciated the bedding requests were met. Best hollandaise sauce ever on the eggs Benedict for breakfast. Stanley’s rooftop bar was an added bonus.",
-    "disliked": "Minor point was the fixed shower head. Whilst the shower was lovely, as I didn’t want to wash my hair again (and I did use the provided shower cap) you could not avoid the water stream to access the toiletries which I personally found a little frustrating. But the shower was powerful and lovely and hot.",
-    "language": "en"
-   }
-  ],
-  "waterMentions": [],
-  "waterChecked": 2
- },
  "1-hotel-melbourne": {
   "fetched": "2026-12-01",
   "provider": "LiteAPI (Nuitée)",
@@ -2283,55 +2234,6 @@
     "travellerType": "Solo travel",
     "headline": "Exceptional",
     "liked": "Exceptional hotel! It is boutiques type. Very quiet, luxury and peaceful. Most comfortable rooms with a touch to any detail. They spoiled me with so much personal attention! I have a lot of gifts on my bed, the whole minibar with excellent bottle of wine, snacks, cake and exc. I was very impressed by the notebook with mine initials on it. The bathroom is very convenient and comfortable and they spoiled me with so muc…",
-    "disliked": "",
-    "language": "en"
-   }
-  ],
-  "waterMentions": [],
-  "waterChecked": 2
- },
- "airelles-val-d-isere": {
-  "fetched": "2026-12-01",
-  "provider": "LiteAPI (Nuitée)",
-  "reviewsInFeed": 54,
-  "quotes": [
-   {
-    "date": "2025-08-13",
-    "source": "Verified booking guest",
-    "score": 10.0,
-    "travellerType": "",
-    "headline": "Très bien",
-    "liked": "Super hôtel en plein centre du village. Très bon accueil, grande chambre très propre avec balcon et très belle SDB, très bonne literie, piscine superbe, excellent petit-déjeuner (mais SVP, pensez aux personnes qui ont des problèmes de dos ou autres et qui ont du mal à s'asseoir sur des chaises hautes ou dans de profonds fauteils ; quelques tables et chaises classiques en plus seraient fortement appréciées).",
-    "disliked": "",
-    "language": "en"
-   },
-   {
-    "date": "2025-07-03",
-    "source": "Verified booking guest",
-    "score": 10.0,
-    "travellerType": "",
-    "headline": "",
-    "liked": "Amazing staff and hospitality. So kind to us after arriving very late from a full day of cycling. Fed us late dinner and even sent us to our rooms with pre-maid breakfasts. Can’t say enough about the staff at this hotel.",
-    "disliked": "",
-    "language": "en"
-   },
-   {
-    "date": "2025-04-26",
-    "source": "Verified booking guest",
-    "score": 10.0,
-    "travellerType": "",
-    "headline": "",
-    "liked": "Très chouette séjour! Emplacement au top ! On reviendra !",
-    "disliked": "",
-    "language": "en"
-   },
-   {
-    "date": "2025-02-26",
-    "source": "Verified booking guest",
-    "score": 8.0,
-    "travellerType": "",
-    "headline": "",
-    "liked": "Good place to stay in VD very very central . The luggage to the room tjing is little hassel but staff is always willing to help. overal staf and place is excellent , really cant go wrong. Very central to bara and shopping , like you are in it.",
     "disliked": "",
     "language": "en"
    }
@@ -4992,14 +4894,6 @@
   "waterMentions": [],
   "waterChecked": 2
  },
- "aman-summer-palace-beijing": {
-  "fetched": "2026-11-29",
-  "provider": "LiteAPI (Nuitée)",
-  "reviewsInFeed": 0,
-  "quotes": [],
-  "waterMentions": [],
-  "waterChecked": 2
- },
  "aman-tokyo": {
   "fetched": "2026-11-25",
   "provider": "LiteAPI (Nuitée)",
@@ -6158,61 +6052,6 @@
     "date": "2025-12-10",
     "source": "Tripadvisor",
     "text": "Homemade macaroons and a welcome water bottle to keep."
-   }
-  ],
-  "waterChecked": 2
- },
- "anantara-hua-hin-resort-spa": {
-  "fetched": "2026-12-01",
-  "provider": "LiteAPI (Nuitée)",
-  "reviewsInFeed": 2128,
-  "quotes": [
-   {
-    "date": "2026-11-26",
-    "source": "Verified booking guest",
-    "score": 9.0,
-    "travellerType": "couple",
-    "headline": "Perfect stay for our week of golfing in Hua Hin.",
-    "liked": "Breakfast was amazing, so many options! Beautiful grounds with an adult only pool, perfect! Room was beautiful, spacious and well appointed with a lovely view from the deck. The bed was very comfortable and luxurious, loved the turn down in the evenings.",
-    "disliked": "",
-    "language": "en"
-   },
-   {
-    "date": "2026-11-23",
-    "source": "Verified booking guest",
-    "score": 10.0,
-    "travellerType": "solo traveller",
-    "headline": "Excellent all round",
-    "liked": "excellent service, nice and very helpful people, call up for service and they arrive within minutes. breakfast were great.",
-    "disliked": "nothing at all.",
-    "language": "en"
-   },
-   {
-    "date": "2026-11-23",
-    "source": "Verified booking guest",
-    "score": 10.0,
-    "travellerType": "solo traveller",
-    "headline": "Great hotel, great location",
-    "liked": "Lovely grounds. Great location near shopping centre, lots of bars, restaurants. Hua Hin a lovely place. There were kids there but well behaved plus separate pool for adults",
-    "disliked": "Beach not great.",
-    "language": "en"
-   },
-   {
-    "date": "2026-11-20",
-    "source": "Verified booking guest",
-    "score": 9.0,
-    "travellerType": "couple",
-    "headline": "Amazing hotel! Will be back.",
-    "liked": "The standard of everything was brilliant!",
-    "disliked": "Asked to add 1 addition night to the trip and even tho they had space they refused us as they said it was a new booking and it was a 3 Days minimum … poor tbh",
-    "language": "en"
-   }
-  ],
-  "waterMentions": [
-   {
-    "date": "2026-07-10",
-    "source": "Tripadvisor",
-    "text": "Rooms are smart and comfortable with complimentary drinking water and quality toiletries always kept well stocked."
    }
   ],
   "waterChecked": 2
@@ -13190,55 +13029,6 @@
     "travellerType": "group",
     "headline": "Exceptional",
     "liked": "alles perfekt! Outstanding resort and service!",
-    "disliked": "",
-    "language": "en"
-   }
-  ],
-  "waterMentions": [],
-  "waterChecked": 2
- },
- "bahia-vik-jose-ignacio": {
-  "fetched": "2026-11-29",
-  "provider": "LiteAPI (Nuitée)",
-  "reviewsInFeed": 34,
-  "quotes": [
-   {
-    "date": "2025-04-17",
-    "source": "Verified booking guest",
-    "score": 10.0,
-    "travellerType": "",
-    "headline": "Espectacular todo",
-    "liked": "El lugar es bellísimo. Las instalaciones y el personal son geniales. Nos sorprendió que no tenga Lobby. El desayuno exquisito y gruten free!!",
-    "disliked": "",
-    "language": "en"
-   },
-   {
-    "date": "2025-04-15",
-    "source": "Verified booking guest",
-    "score": 6.0,
-    "travellerType": "",
-    "headline": "Disappointing!",
-    "liked": "Play Vik has the perfect location and the architecture is really spectacular in this particular setting. However, the hotel really needs lots of TLC. It is looking VERY tired. Outdoor and indoor sofas need to be re-uphostered and or cleaned. Screens need to be changed. The plaster from our sink was broken. The corner of the vanity was damaged by water and the veneer peeling … Need i say more? (I have take photos). No…",
-    "disliked": "",
-    "language": "en"
-   },
-   {
-    "date": "2025-04-14",
-    "source": "Verified booking guest",
-    "score": 10.0,
-    "travellerType": "",
-    "headline": "",
-    "liked": "Tudo maravilhoso, lugar, vista, tamanho dos quartos, pressao da água, staff... Meu unico ponto é a gastronomia que é mto ruim. O café da manhã muito modesto, croissaint triste, sem crocância... O restaurante tinha um gnocchi um dos piores que ja comi, nem.consegui terminar, o peixe cheirava mal e o pure era amargo. Muito ruim. Nem quis tomar cafe novamente e nunca mais comeria no hotel.",
-    "disliked": "",
-    "language": "en"
-   },
-   {
-    "date": "2025-04-02",
-    "source": "Tripadvisor",
-    "score": 10.0,
-    "travellerType": "Friends getaway",
-    "headline": "My favorite hotel in my own country",
-    "liked": "Im uruguayan and I stayed over at playa vik with a friend for one night at the end of march. We were already in punta del este and when I told my friend about this place, we decided on the spot to stay there on Sunday, instead of leaving for Montevideo. The day was perfect for march and we swam on the pool all day, watched the sunset and it was perfect, and at night swimming with the star like lights is truly a dream…",
     "disliked": "",
     "language": "en"
    }
@@ -40187,55 +39977,6 @@
   "waterMentions": [],
   "waterChecked": 2
  },
- "el-cielo-resort-valle-de-guadalupe": {
-  "fetched": "2026-12-01",
-  "provider": "LiteAPI (Nuitée)",
-  "reviewsInFeed": 81,
-  "quotes": [
-   {
-    "date": "2026-11-27",
-    "source": "Verified booking guest",
-    "score": 9.0,
-    "travellerType": "family with children",
-    "headline": "fantastic place to stay",
-    "liked": "the hotel is fantastic",
-    "disliked": "the restaurant's staff, they really need a lot of training their service was liking in many many aspects",
-    "language": "en"
-   },
-   {
-    "date": "2026-07-09",
-    "source": "Verified booking guest",
-    "score": 10.0,
-    "travellerType": "couple",
-    "headline": "Staff was really polite and kind.",
-    "liked": "Quiet and private. The room we stayed at really made the difference. Perfect for a weekend getaway with your partner.",
-    "disliked": "",
-    "language": "en"
-   },
-   {
-    "date": "2026-06-23",
-    "source": "Verified booking guest",
-    "score": 10.0,
-    "travellerType": "couple",
-    "headline": "",
-    "liked": "",
-    "disliked": "Los 2 últimos días uno de los meseros olvidó acercar el café y las órdenes de los alimentos era con menos porcion de lo que se le requirió. Acerca de las reservas para el spa que se le pidió al personal de recepción no se reservaron porque llegando a las oficinas del spa, mencionar que no había nada reservado bajo mi nombre",
-    "language": "en"
-   },
-   {
-    "date": "2025-12-09",
-    "source": "Verified booking guest",
-    "score": 8.0,
-    "travellerType": "extended group",
-    "headline": "",
-    "liked": "The breakfast was good quality for being included. The hotel room was very beautiful and serene. The touches were placed for my birthday which was thoughtful.",
-    "disliked": "They did tell us valet parking was included and charged us. Ultimately, the hotel credited the charge. The fireplace in the room did make us all smell of smoke as it did not ventilate properly. The items at the hotel were extremely expensive. The food experience was sub par as the wine wasn't explained or paired well with the food. The food was also repetitive. For the cost, it was not a chef experience.",
-    "language": "en"
-   }
-  ],
-  "waterMentions": [],
-  "waterChecked": 2
- },
  "el-encanto": {
   "fetched": "2026-12-01",
   "provider": "LiteAPI (Nuitée)",
@@ -52793,55 +52534,6 @@
   "waterMentions": [],
   "waterChecked": 2
  },
- "foyers-lodge": {
-  "fetched": "2026-12-01",
-  "provider": "LiteAPI (Nuitée)",
-  "reviewsInFeed": 369,
-  "quotes": [
-   {
-    "date": "2025-09-20",
-    "source": "Verified booking guest",
-    "score": 6.0,
-    "travellerType": "couple",
-    "headline": "",
-    "liked": "The view is worth the hassle of paying for a cab and waiting for the bus. Location is really remote, so neither frequent. If you don't have a car, you might be stuck there",
-    "disliked": "Very Homely to the point that the host started sounding like my mother. Don't damage my wooden floor. Don't use iron in the room, which is all may be fair on her end, but i don't need a reminder 3 times a day.",
-    "language": "en"
-   },
-   {
-    "date": "2025-09-20",
-    "source": "Verified booking guest",
-    "score": 10.0,
-    "travellerType": "couple",
-    "headline": "Louise and Terry made us feel very welcome and comfortable!",
-    "liked": "Beautifully situated and lovely private accommodations.",
-    "disliked": "",
-    "language": "en"
-   },
-   {
-    "date": "2025-09-19",
-    "source": "Verified booking guest",
-    "score": 9.0,
-    "travellerType": "couple",
-    "headline": "Overall, a lovely place to stay. Would stay here again if we find ourselves back in the area.",
-    "liked": "The food and staff we amazing. Also the amenities offered on sight were great.",
-    "disliked": "",
-    "language": "en"
-   },
-   {
-    "date": "2025-09-15",
-    "source": "Verified booking guest",
-    "score": 9.0,
-    "travellerType": "extended group",
-    "headline": "An easy and comfortable stay on Loch Ness",
-    "liked": "We arrived late and were just in time for a meal, they provided a nice Chilli for us. They had an exceptional Whisky bar!! The room was comfortable and the bed really good. Had a good breakfast in the morning and checkout simple.",
-    "disliked": "",
-    "language": "en"
-   }
-  ],
-  "waterMentions": [],
-  "waterChecked": 2
- },
  "french-coco-martinique": {
   "fetched": "2026-11-25",
   "provider": "LiteAPI (Nuitée)",
@@ -53283,55 +52975,6 @@
     "headline": "",
     "liked": "広々とした部屋と部屋風呂の大きさに驚いた 鉄板焼きの夕飯はどれも絶品で美味しかった",
     "disliked": "",
-    "language": "en"
-   }
-  ],
-  "waterMentions": [],
-  "waterChecked": 2
- },
- "fufu-tokyo-ginza": {
-  "fetched": "2026-12-01",
-  "provider": "LiteAPI (Nuitée)",
-  "reviewsInFeed": 3266,
-  "quotes": [
-   {
-    "date": "2026-11-27",
-    "source": "Verified booking guest",
-    "score": 10.0,
-    "travellerType": "couple",
-    "headline": "Very satisfied experience",
-    "liked": "Great location, clean.",
-    "disliked": "Nothing",
-    "language": "en"
-   },
-   {
-    "date": "2026-11-27",
-    "source": "Verified booking guest",
-    "score": 7.0,
-    "travellerType": "couple",
-    "headline": "good location",
-    "liked": "location and facility",
-    "disliked": "small room",
-    "language": "en"
-   },
-   {
-    "date": "2026-11-24",
-    "source": "Verified booking guest",
-    "score": 6.0,
-    "travellerType": "solo traveller",
-    "headline": "Excellent location, but housekeeping, soundproofing and internet connectivity need improvement",
-    "liked": "- Excellent location Conveniently located directly above Exit A1 of Higashi-Ginza Station, with direct train access from Haneda Airport and lift access upon arrival. However, when departing with luggage, I recommend crossing the road towards Kabukiza and using Exit A3, as the narrow staircase at A1 can be particularly inconvenient during rush hour. The central location also makes it easy to drop off shopping bags and…",
-    "disliked": "-Housekeeping For a hotel of this standard, I was disappointed to find my personal belongings scattered across the bed after housekeeping. Staff should be trained to return guests' belongings to their original positions if they need to be moved during cleaning. -Internet connectivity The hotel Wi-Fi appears to have network restrictions that prevented file uploads to shared drives and unexpectedly blocked access to on…",
-    "language": "en"
-   },
-   {
-    "date": "2026-11-17",
-    "source": "Verified booking guest",
-    "score": 9.0,
-    "travellerType": "extended group",
-    "headline": "",
-    "liked": "Location",
-    "disliked": "The price is getting way too high",
     "language": "en"
    }
   ],
@@ -171770,55 +171413,6 @@
   "waterMentions": [],
   "waterChecked": 2
  },
- "the-wellesley-knightsbridge-a-luxury-collection-hotel-london": {
-  "fetched": "2026-12-03",
-  "provider": "LiteAPI (Nuitée)",
-  "reviewsInFeed": 3605,
-  "quotes": [
-   {
-    "date": "2026-11-28",
-    "source": "Verified booking guest",
-    "score": 8.0,
-    "travellerType": "extended group",
-    "headline": "Good experience",
-    "liked": "Location. And cleanness",
-    "disliked": "I got room with defect in curtain but eventually the changed it for me",
-    "language": "en"
-   },
-   {
-    "date": "2026-11-27",
-    "source": "Verified booking guest",
-    "score": 7.0,
-    "travellerType": "family with children",
-    "headline": "The perfect location for London shopping and sights",
-    "liked": "The location is incredible! Situated next to Gucci and across from Dior - does it get much better tree r? Just a short walk to Sloane Square, where there are lovely French cafes and the start of the Kings Road. And a stone’s throw from Harrods. The PERFECT spot for some shopping and sightseeing.",
-    "disliked": "Rooms are a little dated and the hotel itself is mainly about the rooms rather than other facilities. The foyer is really just the desk and a small bar, but it wasn’t an issue for us as we were keen to make the most of London anyway. This likely made it much more affordable for the wonderful location.",
-    "language": "en"
-   },
-   {
-    "date": "2026-11-23",
-    "source": "Verified booking guest",
-    "score": 4.0,
-    "travellerType": "couple",
-    "headline": "Great location but didn’t live up to our expectations.",
-    "liked": "We’ve visited at the Millennium Hotel in Sloane St many times over the last 20 years but this time it was disappointing. Only one lift working so a lot of time standing around. Air conditioning in bedroom wasn’t working and the hotel overall was vey tired. There were no staff at the breakfast reception 2 out of the 3 days and our room had dirty wishes not taken away over 2 out of 3 days. The location is excellent but…",
-    "disliked": "We did get an email confirmation after the booking saying there was work being carried out at the hotel to refurbish the rooms. These were on the top floor working down.",
-    "language": "en"
-   },
-   {
-    "date": "2026-11-22",
-    "source": "Verified booking guest",
-    "score": 10.0,
-    "travellerType": "couple",
-    "headline": "Great rooms with freindly staff",
-    "liked": "This hotel is rare in London in that it has reasonably sized rooms. Most London hotels are tiny and very poor value, but the Millenium is better than most. The staff were friendly and helpful, the room was great, and the breakfast was better than most - a full buffet breakfast with cooked stuff, bread ham and cheese, fruits and yoghurt, cereals .... very good !",
-    "disliked": "The only thing I didn't like was the pillows - very hard and not matching the excellence of the rest of the hotel.",
-    "language": "en"
-   }
-  ],
-  "waterMentions": [],
-  "waterChecked": 2
- },
  "the-westin-grand-berlin": {
   "fetched": "2026-12-01",
   "provider": "LiteAPI (Nuitée)",
@@ -180759,55 +180353,6 @@
     "headline": "Okay property but had its time",
     "liked": "Nice views",
     "disliked": "Outdoor corridors, lobby and eateries (most) makes it for a hot experience. The pool area music kept us up past 11 pm most nights",
-    "language": "en"
-   }
-  ],
-  "waterMentions": [],
-  "waterChecked": 2
- },
- "w-bogota": {
-  "fetched": "2026-12-01",
-  "provider": "LiteAPI (Nuitée)",
-  "reviewsInFeed": 265,
-  "quotes": [
-   {
-    "date": "2026-07-04",
-    "source": "Verified booking guest",
-    "score": 9.0,
-    "travellerType": "extended group",
-    "headline": "Es un hotel muy bueno, buena atención, limpio y cómodo.",
-    "liked": "Es muy cómodo y seguro. Buena zona.",
-    "disliked": "",
-    "language": "en"
-   },
-   {
-    "date": "2026-05-27",
-    "source": "Verified booking guest",
-    "score": 4.0,
-    "travellerType": "family with children",
-    "headline": "Good customer service and breakfast, but rooms need a lot of improvement",
-    "liked": "The breakfast and the customer service of the staff was very good",
-    "disliked": "The toilets didn’t work properly, also they didn’t give us shampoo, hand towels, floor towels, hair dryer. In some rooms the door of the toilet was not closing properly, there was in a room a fridge but it was not working properly and making the floor wet.",
-    "language": "en"
-   },
-   {
-    "date": "2026-04-17",
-    "source": "Verified booking guest",
-    "score": 10.0,
-    "travellerType": "solo traveller",
-    "headline": "",
-    "liked": "The bed is really comfortable no voice only the breakfast could be a little better everyday is just bread and eggs but i don't know if the country dish",
-    "disliked": "",
-    "language": "en"
-   },
-   {
-    "date": "2026-04-16",
-    "source": "Verified booking guest",
-    "score": 9.0,
-    "travellerType": "solo traveller",
-    "headline": "Good place",
-    "liked": "This hotel is very close to the airport. The location is awesome.. El hotel queda super cerca del aeropuerto casi 12 minutos en carro..",
-    "disliked": "Nothing, everything is ok..",
     "language": "en"
    }
   ],

@@ -53,6 +53,14 @@ def blocked_ids(policy: dict[str, Any] | None = None) -> set[str]:
     return (set(p["officialSites"]) | set(p["blockLiveRates"])) - p["verifiedLiveRates"]
 
 
+def wrong_link_ids() -> set[str]:
+    """Hotels whose LiteAPI link was another hotel: blocked here, or set to null in data/property-corrections.json. The
+    database and the last built directory can still hold the old id for a while, so nothing may be fetched with it."""
+    corr = json.loads((ROOT / "data" / "property-corrections.json").read_text(encoding="utf-8"))
+    nulled = {k for k, v in (corr.get("properties") or {}).items() if "nuitee_hotel_id" in v and not v["nuitee_hotel_id"]}
+    return nulled | set(load_policy()["blockLiveRates"])
+
+
 def _price_floor(price_range: Any) -> int | None:
     m = re.search(r"£\s*([\d,]+)", str(price_range or ""))
     return int(m.group(1).replace(",", "")) if m else None

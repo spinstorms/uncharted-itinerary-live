@@ -4035,6 +4035,142 @@
         "u": "https://cache.marriott.com/is/image/marriotts7prod/ak-miasp-lobby-bar-27359:Wide-Hor?wid=1920&fit=constrain",
         "c": ""
       }
+    ],
+    "fufu-tokyo-ginza": [
+      {
+        "u": "https://www.fufutokyo.jp/wp/wp-content/themes/fufu-tokyo/images/top/fufu_tokyo_room0101.jpg",
+        "c": "Suite"
+      },
+      {
+        "u": "https://www.fufutokyo.jp/wp/wp-content/themes/fufu-tokyo/images/top/fufu_tokyo_room0102.jpg",
+        "c": "Suite"
+      },
+      {
+        "u": "https://www.fufutokyo.jp/wp/wp-content/themes/fufu-tokyo/images/top/fufu_tokyo_msg.jpg",
+        "c": "Terrace"
+      },
+      {
+        "u": "https://www.fufutokyo.jp/wp/wp-content/themes/fufu-tokyo/images/top/fufu_tokyo_hotspring_img0101.jpg",
+        "c": "Hot spring bath"
+      }
+    ],
+    "1-hotel-mayfair": [
+      {
+        "u": "https://www.1hotels.com/sites/1hotels.com/files/styles/showcase/public/brandfolder/prfvvk68jkgr75p6f7mkm97s/1_Hotels_LDN_Architecture_Greenpark_Penthouse_717_02_0006_LESS_BLUE_1_1-3000x2000-111bcaeh1280.jpg?h=c6980913&itok=A_yQGJXr",
+        "c": "Green Park penthouse"
+      },
+      {
+        "u": "https://www.1hotels.com/sites/1hotels.com/files/styles/showcase/public/brandfolder/gnjgk42jfsmwnxc76fhx8k5/1HM_Lobbyh1275.jpg?h=405b7779&itok=uAzCS-UR",
+        "c": "Lobby"
+      },
+      {
+        "u": "https://www.1hotels.com/sites/1hotels.com/files/styles/card/public/brandfolder/hj9bfhfwhvhghbmj68s2jt/1_Hotel_Mayfair_DOVER_TERRACE_SUITE2_LoResh2880.jpg?h=38e55b31&itok=OWmsRddN",
+        "c": "Dover terrace suite"
+      },
+      {
+        "u": "https://www.1hotels.com/sites/1hotels.com/files/styles/card/public/brandfolder/5jkk435p8mfqg7p9zk3sfgc/1_Hotel_Mayfair_GARDEN_TERRACE_SUITE_LoResh1280.jpg?h=90be18a8&itok=hGgy7WgU",
+        "c": "Garden terrace suite"
+      },
+      {
+        "u": "https://www.1hotels.com/sites/1hotels.com/files/styles/card/public/brandfolder/6bzxc4wttjw97m386xpnxr/1_Hotels_LDN_Architecture_Suite_816_01_0099_LESS_BLUE_1_1-3000x2000-111bcaeh1280.jpg?h=c6980913&itok=mBDUEeAM",
+        "c": "Suite"
+      },
+      {
+        "u": "https://www.1hotels.com/sites/1hotels.com/files/styles/card/public/brandfolder/p9vqtnq38nwv2svfc66r8p6n/Terrace_King_Wideh1280.jpg?h=859de7e9&itok=u1UGkue7",
+        "c": "Terrace king room"
+      }
+    ],
+    "airelles-val-d-isere": [
+      {
+        "u": "https://images.prismic.io/airelles2023/65d1f16a9be9a5b998b5f885_VDI-AirellesVald%27Is%C3%A8re-Fa%C3%A7ade.jpg?auto=format,compress&w=2000",
+        "c": "The hotel"
+      },
+      {
+        "u": "https://images.prismic.io/airelles2023/q-jDbfkACcQVQs54_VDI-Fac%CC%A7ade%C2%A9YoannetMarco.png?auto=format,compress&w=2000",
+        "c": "The hotel"
+      },
+      {
+        "u": "https://images.prismic.io/airelles2023/aNuuiJ5xUNkB1Q-h_VDI-ChambreJuniorSuite%C2%A9YoannetMarco.jpg?auto=format,compress&w=2000",
+        "c": "Junior suite"
+      },
+      {
+        "u": "https://images.prismic.io/airelles2023/-FOlXGk2UPFxgFHd_VDI-Spa-Vald%27ise%CC%80re%40VincentLeroux-1-.jpg?auto=format,compress&w=2000",
+        "c": "Pool"
+      }
+    ],
+    "bahia-vik-jose-ignacio": [
+      {
+        "u": "https://www.bahiavik.com/wp-content/uploads/2022/03/1_BV-0439.jpg",
+        "c": "The hotel"
+      },
+      {
+        "u": "https://www.bahiavik.com/wp-content/uploads/2022/03/bahia-vik-127.jpg",
+        "c": "Pool"
+      },
+      {
+        "u": "https://www.bahiavik.com/wp-content/uploads/2022/03/CP-BahiaVik-0026.jpg",
+        "c": ""
+      },
+      {
+        "u": "https://www.bahiavik.com/wp-content/uploads/2022/03/b2uEsVKQ.jpeg",
+        "c": ""
+      },
+      {
+        "u": "https://www.bahiavik.com/wp-content/uploads/2023/09/3_BV-0298-1.jpg",
+        "c": ""
+      },
+      {
+        "u": "https://www.bahiavik.com/wp-content/uploads/2022/03/7_BV-0363.jpg",
+        "c": ""
+      }
+    ],
+    "el-cielo-resort-valle-de-guadalupe": [
+      {
+        "u": "https://elcielovalledeguadalupe.com/wp-content/uploads/2025/11/1920x8000_Villas_Uno_032_02.jpg",
+        "c": "Villas by the lake"
+      },
+      {
+        "u": "https://elcielovalledeguadalupe.com/wp-content/uploads/2024/11/valle-guadalupe-hotel-boutique-alberca-1.jpg",
+        "c": "Pool"
+      },
+      {
+        "u": "https://elcielovalledeguadalupe.com/wp-content/uploads/2026/01/el-cielo-resort-baja-california-villas-2.jpg",
+        "c": "Villas"
+      },
+      {
+        "u": "https://elcielovalledeguadalupe.com/wp-content/uploads/2026/01/alojamiento-vinedos-junior-suite-1.jpg",
+        "c": "Junior suite"
+      },
+      {
+        "u": "https://elcielovalledeguadalupe.com/wp-content/uploads/2026/01/alojamiento-vinedos-villa-presidencial-1.jpg",
+        "c": "Presidential villa"
+      },
+      {
+        "u": "https://elcielovalledeguadalupe.com/wp-content/uploads/2026/01/cabanas-vinedos-villa-presidencial-1.jpg",
+        "c": "Presidential villa"
+      }
+    ],
+    "foyers-lodge": [
+      {
+        "u": "https://www.foyerslodge.co.uk/_webedit/cached-images/37-0-0-652-10000-8975-1024.jpg",
+        "c": "The lodge"
+      },
+      {
+        "u": "https://www.foyerslodge.co.uk/_webedit/cached-images/135.jpg",
+        "c": "Room"
+      },
+      {
+        "u": "https://www.foyerslodge.co.uk/_webedit/cached-images/130.jpg",
+        "c": "Room"
+      },
+      {
+        "u": "https://www.foyerslodge.co.uk/_webedit/cached-images/117.jpg",
+        "c": "Room with a loch view"
+      },
+      {
+        "u": "https://www.foyerslodge.co.uk/_webedit/cached-images/121.jpg",
+        "c": "Room"
+      }
     ]
   }
 }
