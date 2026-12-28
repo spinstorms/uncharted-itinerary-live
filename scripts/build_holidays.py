@@ -74,7 +74,7 @@ def _row(h: dict[str, Any]) -> str:
         f'<div class="al-meta">{esc(h.get("location"))}, {esc(h.get("country"))}</div>'
         f'<div class="al-badges">{"".join(badges)}</div></div>'
         f'<div class="hd-side"><div class="al-score">{score}</div>{from_txt}'
-        f'<a class="hd-cta" data-hotel="{esc(h["id"])}" href="/stayodds/{esc(h["id"])}/?when=christmas">Check <span class="hd-occ">Christmas</span> prices &rarr;</a></div></li>'
+        f'<a class="hd-cta" data-hotel="{esc(h["id"])}" href="/stayodds/{esc(h["id"])}/">Check <span class="hd-occ">live</span> prices &rarr;</a></div></li>'
     )
 
 
@@ -114,17 +114,21 @@ JS = r"""
   function easter(y){const a=y%19,b=Math.floor(y/100),c=y%100,d=Math.floor(b/4),e=b%4,f=Math.floor((b+8)/25),g=Math.floor((b-f+1)/3),h=(19*a+b-d-g+15)%30,i=Math.floor(c/4),k=c%4,l=(32+2*e+2*i-h-k)%7,m=Math.floor((a+11*h+22*l)/451),mo=Math.floor((h+l-7*m+114)/31);return new Date(y,mo-1,((h+l-7*m+114)%31)+1);}
   function nextOf(fn){const y=today.getFullYear();let r=fn(y);if(r[0]<=today)r=fn(y+1);return r;}
   const fri=add(today,((5-today.getDay()+7)%7)||7);
+  // Lunar New Year follows the moon, so its days are looked up; a holiday that has just gone stays away until it is within 300 days
+  const MOON={2027:[1,6],2028:[0,26],2029:[1,13],2030:[1,3],2031:[0,23]};
+  const moon=()=>{for(const y of [today.getFullYear(),today.getFullYear()+1]){const m=MOON[y];if(!m)continue;const d=new Date(y,m[0],m[1]);if(add(d,-1)>today)return [add(d,-1),add(d,2)];}return [add(today,9999),add(today,9999)];};
   const Q=[
     {key:"christmas",label:"Christmas",range:nextOf(y=>[new Date(y,11,23),new Date(y,11,27)])},
     {key:"newyear",label:"New Year",range:nextOf(y=>[new Date(y,11,30),new Date(y+1,0,2)])},
+    {key:"lunar",label:"Lunar New Year",range:moon()},
     {key:"valentines",label:"Valentine's",range:nextOf(y=>[new Date(y,1,13),new Date(y,1,15)])},
     {key:"easter",label:"Easter",range:nextOf(y=>{const e=easter(y);return [add(e,-2),add(e,2)];})},
     {key:"summer",label:"Summer week",range:nextOf(y=>[new Date(y,7,1),new Date(y,7,8)])},
     {key:"weekend",label:(fri-today)<=5*86400000?"This weekend":"Next weekend",range:[fri,add(fri,2)]},
-  ];
+  ].filter(q=>q.range[0]<=add(today,300)).sort((a,b)=>(a.key==="weekend")-(b.key==="weekend")||a.range[0]-b.range[0]);
   const sd=(d)=>d.toLocaleDateString("en-GB",{day:"numeric",month:"short"});
   const wrap=document.getElementById("hdQuick"),picked=document.getElementById("hdPicked");
-  let cur=new URLSearchParams(location.search).get("when");if(!Q.some(q=>q.key===cur))cur="christmas";
+  let cur=new URLSearchParams(location.search).get("when");if(!Q.some(q=>q.key===cur))cur=Q[0].key;
   function apply(){
     const q=Q.find(x=>x.key===cur);
     wrap.querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.key===cur)));
@@ -175,8 +179,8 @@ def write_holidays(dist: Path, hotels: list[dict[str, Any]], template: str) -> l
     reg_btns = '<button type="button" data-region="" aria-pressed="true">All</button>' + "".join(
         f'<button type="button" data-region="{esc(r)}" aria-pressed="false">{esc(r)}</button>' for r in regions
     )
-    title = "Christmas, New Year & holiday hotel dates"
-    desc = "Pick Christmas, New Year, Easter or another holiday and check live prices at top-rated luxury hotels with those dates already set."
+    title = "Holiday dates and hotel prices"
+    desc = "Pick your next holiday and check live prices at top-rated luxury hotels with those dates already set."
     url = f"{SITE}/holidays/"
     head = re.sub(r"<title>.*?</title>", f"<title>{esc(title)} | StayOdds</title>", head, flags=re.S)
     for prop, val in (("description", desc),):
@@ -187,7 +191,7 @@ def write_holidays(dist: Path, hotels: list[dict[str, Any]], template: str) -> l
     head = re.sub(r'(<meta property="og:url" content=")[^"]*(")', lambda m: m.group(1) + url + m.group(2), head)
     body = (
         '<main><div class="al-wrap hd-wrap"><div class="al-eyebrow">Holiday dates</div>'
-        "<h1>Where to stay this Christmas, New Year or Easter</h1>"
+        "<h1>Where to stay for the next holidays</h1>"
         '<p class="al-sub">Pick your holiday. Every hotel below then opens with those dates already chosen, '
         "and the live price for them is checked for you.</p>"
         '<div class="hd-quick" id="hdQuick" role="group" aria-label="Holiday dates"></div>'

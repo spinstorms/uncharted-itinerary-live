@@ -2832,14 +2832,18 @@ def render_seo_page(
     }}
     function nextOf(fn) {{ const y = today.getFullYear(); let r = fn(y); if (r[0] <= today) r = fn(y + 1); return r; }}
     const fri = addDays(today, ((5 - today.getDay() + 7) % 7) || 7);
+    // Lunar New Year follows the moon, so its days are looked up; a holiday that has just gone stays away until it is within 300 days
+    const MOON = {{ 2027: [1, 6], 2028: [0, 26], 2029: [1, 13], 2030: [1, 3], 2031: [0, 23] }};
+    const moon = () => {{ for (const y of [today.getFullYear(), today.getFullYear() + 1]) {{ const m = MOON[y]; if (!m) continue; const d = new Date(y, m[0], m[1]); if (addDays(d, -1) > today) return [addDays(d, -1), addDays(d, 2)]; }} return [addDays(today, 9999), addDays(today, 9999)]; }};
     const QUICK = [
       {{ key: "weekend", label: (fri - today) <= 5 * 86400000 ? "This weekend" : "Next weekend", range: [fri, addDays(fri, 2)] }},
       {{ key: "christmas", label: "Christmas", range: nextOf((y) => [new Date(y, 11, 23), new Date(y, 11, 27)]) }},
       {{ key: "newyear", label: "New Year", range: nextOf((y) => [new Date(y, 11, 30), new Date(y + 1, 0, 2)]) }},
+      {{ key: "lunar", label: "Lunar New Year", range: moon() }},
       {{ key: "valentines", label: "Valentine's", range: nextOf((y) => [new Date(y, 1, 13), new Date(y, 1, 15)]) }},
       {{ key: "easter", label: "Easter", range: nextOf((y) => {{ const e = easterSunday(y); return [addDays(e, -2), addDays(e, 2)]; }}) }},
       {{ key: "summer", label: "Summer week", range: nextOf((y) => [new Date(y, 7, 1), new Date(y, 7, 8)]) }},
-    ];
+    ].filter((q) => q.range[0] <= addDays(today, 300));
     const shortD = (d) => d.toLocaleDateString("en-GB", {{ day: "numeric", month: "short" }});
     const quickWrap = document.getElementById("soQuickDates");
     const pickedEl = document.getElementById("soDatesPicked");
