@@ -25,7 +25,7 @@ export type Says = {
   gate?: string; belt?: string; terminal?: string; /** check-in desks */ desks?: string;
   /** airport's own clock, "2026-12-27T14:05" */ scheduled?: string; /** a new time */ estimated?: string; /** left, or landed */ done?: string;
   cancelled?: boolean;
-  /** it can never give a gate, a belt or "landed": the looks for those are still made */ thin?: true;
+  /** it can never give the gate or the belt (Hamburg: nor "landed"): the looks for those are still made */ thin?: true;
 };
 async function text(url: string, how = "utf-8", ms = 7000, more: Record<string, string> = {}): Promise<string> {
   const r = await fetch(url, { signal: AbortSignal.timeout(ms), headers: { "User-Agent": "StayOdds", ...more } });
@@ -248,7 +248,8 @@ export function fromTelAviv(list: any[], flight: string, dir: "D" | "A", dueMs: 
   const { f } = x, says = String(f.CHRMINE ?? "").toUpperCase(), due = String(f.CHSTOL).slice(0, 16), now = Number.isFinite(ms(f.CHPTOL)) ? String(f.CHPTOL).slice(0, 16) : undefined;
   const cancelled = /^CANCEL/.test(says), done = says === (dir === "D" ? "DEPARTED" : "LANDED") ? now : undefined;
   return {
-    by: "Israel Airports Authority", url: "https://www.iaa.gov.il/en/", terminal: f.CHTERM ? String(f.CHTERM) : undefined, desks: dir === "D" ? String(f.CHCINT ?? "").trim() || undefined : undefined,
+    // no gates and no belts in its list, so the looks for those go on: the gate until it has left, the belt also after it landed
+    by: "Israel Airports Authority", url: "https://www.iaa.gov.il/en/", thin: cancelled || (dir === "D" && done) ? undefined : true, terminal: f.CHTERM ? String(f.CHTERM) : undefined, desks: dir === "D" ? String(f.CHCINT ?? "").trim() || undefined : undefined,
     scheduled: due, estimated: !done && !cancelled && now !== due ? now : undefined, done, cancelled: cancelled || undefined,
   };
 }

@@ -5943,5 +5943,31 @@
   "ko": "실시간 및 예상 여행 예산({s})",
   "pt-BR": "ORÇAMENTO AO VIVO E ESTIMADO ({s})",
   "zh-Hans": "实时与估算行程预算（{s}）"
+ },
+ "Matching hotels: {0}": {
+  "it": "Hotel trovati: {0}",
+  "ar": "الفنادق المطابقة: {0}",
+  "ja": "該当ホテル：{0}軒",
+  "id": "Hotel yang cocok: {0}",
+  "fa": "هتل‌های منطبق: {0}",
+  "zh-Hans": "符合条件的酒店：{0}",
+  "pt-BR": "Hotéis encontrados: {0}",
+  "ko": "일치하는 호텔: {0}개",
+  "es": "Hoteles que coinciden: {0}",
+  "fr": "Hôtels correspondants : {0}",
+  "de": "Passende Hotels: {0}"
+ },
+ "Show {0} More": {
+  "it": "Mostra altri {0}",
+  "ar": "عرض {0} أخرى",
+  "ja": "さらに{0}件表示",
+  "id": "Tampilkan {0} Lagi",
+  "fa": "نمایش {0} مورد دیگر",
+  "zh-Hans": "再显示 {0} 个",
+  "pt-BR": "Mostrar mais {0}",
+  "ko": "{0}개 더 보기",
+  "es": "Mostrar {0} más",
+  "fr": "Afficher {0} de plus",
+  "de": "{0} weitere anzeigen"
  }
 }

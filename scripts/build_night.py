@@ -198,8 +198,16 @@ class Night:
 # what the roles cannot know
 HAND = """
 :root{color-scheme:dark;--muted:#C4B9AD}
-/* a hotel brand's logo is drawn for white paper: it keeps a small white plate, as in the app */
-img[src*="/brand-logos/"],img[src*="/hotel-logos/"],img[src*="airline-logos"],img[src*="flight-logos"]{background:#fff;border-radius:7px;padding:3px 6px;box-sizing:border-box}
+/* a hotel brand's logo is drawn for white paper: it keeps a small plate the size of the logo, in the night palette's own white */
+img[src*="/brand-logos/"],img[src*="/hotel-logos/"],img[src*="airline-logos"],img[src*="flight-logos"]{background:#f5f2ec;border-radius:9px;padding:4px 8px;box-sizing:border-box}
+html .so2-brand-logo{padding:7px 11px;max-height:52px;max-width:172px}
+html .so2-brand-logo.is-pale{background:#141210}
+/* already on a plate of its own: one plate, not two */
+html .cmap-plate,html .hl-logo{background:#f5f2ec}html .cmap-plate::before{background:#f5f2ec}html .cmap-plate::after{border-top-color:#f5f2ec}
+html .gi-brandstrip span,html .so-btab-ring:not(.is-all){background:#f5f2ec}
+html .cmap-plate img,html .hl-logo img,html .gi-brandstrip img,html .so-btab-ring img{background:none;padding:0;border-radius:0}
+/* the "better in the app" bar is a box like the others */
+html .so-appbar{background:#26211d;border-bottom:1px solid #3f362f}
 /* numbers on a sunny or watery block keep dark words */
 html #soWx .w-t i{color:#14110E}
 html #soYear{--lowT:#4cc79e;--highT:#f0b35a}
@@ -210,18 +218,20 @@ html #soYear{--lowT:#4cc79e;--highT:#f0b35a}
 """
 
 
-def one_orange(dist: Path) -> None:
-    """the shared styles come from the video site with its own orange (#FF5D22): on StayOdds ours is #E8501A, as in the app"""
+def one_palette(dist: Path) -> None:
+    """The shared styles come from the video site with its own orange (#FF5D22) and older greens and teals: on StayOdds our
+    orange is #E8501A and the one green, for guests and good news, is #0F7A5C, as in the app (DESIGN.md)."""
     for p in [*dist.rglob("*.html"), *dist.rglob("*.css"), *(dist / "assets").glob("*.js")]:
         s = p.read_text(encoding="utf-8", errors="ignore")
         t = re.sub(r"#ff5d22|#e8743b", "#E8501A", s, flags=re.I)
+        t = re.sub(r"#(?:16a34a|15803d|166534|0f766e)\b", "#0F7A5C", t, flags=re.I)
         if t != s:
             p.write_text(t, encoding="utf-8")
 
 
 def apply(dist: Path) -> int:
     n = Night()
-    one_orange(dist)
+    one_palette(dist)
     pages = [p for p in dist.rglob("*.html")]
     sheets = [p for p in dist.rglob("*.css")]
     scripts = [p for p in (dist / "assets").glob("*.js")]

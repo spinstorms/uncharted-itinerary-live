@@ -1,5 +1,5 @@
 /* Higher or Lower, the website's version of the app's game (components/HigherLowerScreen.tsx): same deck rules, same words. */
-import { esc, shortHotel, word } from "./stayodds-compare-map.js?v=1";
+import { esc, shortHotel, word } from "./stayodds-compare-map.js?v=2";
 
 const BEST = "stayodds_higher_lower_best_v1";
 const el = document.getElementById("hlGame");

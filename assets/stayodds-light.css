@@ -16,7 +16,9 @@ html .site-header,html .site-header.stayodds-site-header{background:#FAF6F0!impo
 html .site-header>.container.header-inner{max-width:1380px;gap:12px}
 html .site-header .stayodds-wordmark-lg{color:var(--so-ink)!important;font-weight:900!important}
 html .site-header .stayodds-dot{color:var(--so-coral)!important}
-html .site-header .nav-links{min-width:0;overflow:hidden;gap:4px!important}
+/* a link that does not fit wraps out of sight whole: never half a word */
+html .site-header .nav-links{min-width:0;overflow:hidden;flex-wrap:wrap;height:36px;align-content:flex-start;gap:4px!important;row-gap:20px!important}
+html .site-header .nav-links a{min-height:36px;box-sizing:border-box;display:inline-flex;align-items:center}
 html .site-header .nav-links a,html .site-header .stayodds-clean-nav a{color:var(--so-ink)!important;padding-left:10px!important;padding-right:10px!important;white-space:nowrap;flex-shrink:0;border-radius:999px!important;font-weight:700!important}
 html .site-header .nav-links a svg,html .site-header .stayodds-clean-nav a svg{color:var(--so-deep)!important;stroke:currentColor}
 html .site-header .nav-links a.active{background:var(--so-apricot)!important;color:var(--so-deep)!important;border:1px solid var(--so-line)!important}
@@ -32,11 +34,12 @@ html .site-header .header-actions + div > button svg{stroke:var(--so-ink)!import
 html .site-header .mobile-nav,html .mobile-nav{background:var(--so-sand)!important;border-top:1px solid var(--so-line)}
 html .mobile-nav a{color:var(--so-ink)!important}
 html .mobile-nav a.active{color:var(--so-coral)!important}
-@media (max-width:1860px){html .site-header .nav-links a svg{display:none!important}html .site-header .nav-links a{padding-left:8px!important;padding-right:8px!important}html .site-header .nav-links{gap:2px!important}}
+@media (max-width:1860px){html .site-header .nav-links a svg{display:none!important}html .site-header .nav-links a{padding-left:8px!important;padding-right:8px!important}html .site-header .nav-links{column-gap:2px!important}}
 /* Uncharted Videos pill hidden: the "by The Uncharted Itinerary" line under the logo already links there, and the menu
    ran out of room on iPad (8 Dec 2026). It stays in the mobile menu. */
 html .site-header .nav-uncharted-pill{display:none!important}
 @media (min-width:1501px){html .site-header>.container.header-inner{max-width:1480px}}@media (min-width:1861px){html .site-header>.container.header-inner{max-width:1820px}}
+@media (max-width:1500px){html .site-header .nav-links a{padding-left:6px!important;padding-right:6px!important}}
 @media (max-width:1360px){html .site-header .nav-links,html .site-header .header-actions .nav-deals-btn{display:none!important}html .site-header .mobile-menu-btn{display:inline-flex!important}}
 html .site-header .header-actions,html .site-header .stayodds-brand-group,html #so-lang{flex-shrink:0}
 
@@ -461,7 +464,7 @@ html .cmap-cell span,html .cmap-cell em{font-size:13px;font-style:normal;line-he
 html .cmap-cell em{font-weight:800}
 html .cmap-cell.is-win{background:var(--c);color:#fff}
 html .cmap-cell.is-on{border-color:#141210}
-html .cmap button:focus-visible{outline:3px solid #0B7A7A;outline-offset:2px}
+html .cmap button:focus-visible{outline:3px solid #C2410C;outline-offset:2px}
 html .cmap-wait{margin:0;font:inherit;font-size:14.5px;color:#4A443C;display:flex;align-items:center;gap:10px;padding:4px 2px}
 html .cmap-wait i{width:18px;height:18px;border-radius:50%;border:3px solid #F2C5A7;border-top-color:#E8501A;animation:cmapspin .9s linear infinite}
 html .cmap-wait.is-retry{background:#fff;border:1px solid #E9DDCF;border-radius:14px;padding:12px;font-weight:700;cursor:pointer}
@@ -526,15 +529,15 @@ html .so-ar-near a{display:flex;align-items:center;gap:12px;background:#fff;bord
 html .so-ar-near strong{display:block;font-size:19px;line-height:1.15;font-weight:800;color:#C8400E}
 html .so-ar-near b{display:block;font-size:14.5px;line-height:1.3;font-weight:700}
 html .so-ar-near small{font-size:13px;color:#5E554B}
-html .so-ar-sights{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:10px 0 12px}
+html .so-ar-sights{display:grid;grid-template-columns:repeat(var(--n,4),minmax(0,1fr));gap:14px;margin:10px 0 12px}
 html .so-ar-sights a{position:relative;color:#141210;text-decoration:none;display:flex;flex-direction:column;gap:2px}
 html .so-ar-sights img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:16px;margin-bottom:5px;background:#F1E7DB}
 html .so-ar-sights strong{font-size:15.5px;line-height:1.3;font-weight:800}
 html .so-ar-sights small{font-size:13.5px;line-height:1.35;color:#5E554B}
 html .so-ar-km{position:absolute;left:9px;top:9px;background:#fff;border-radius:999px;padding:3px 10px;font-size:13px;font-weight:800;box-shadow:0 1px 6px rgba(0,0,0,.25)}
 html .so-around a:hover strong{text-decoration:underline}
-html .so-around a:focus-visible,html .so-dates :focus-visible,html .hl-game :focus-visible,html .so-mean button:focus-visible{outline:3px solid #0B7A7A;outline-offset:2px}
-@media (max-width:760px){html .so-ar-sights{grid-template-columns:1fr 1fr}html .so-ar-near{grid-template-columns:1fr 1fr}html .so-ar-near a{flex-direction:column;align-items:flex-start;gap:8px}html .so-ar-near .cmap-icon{width:36px;height:36px}}
+html .so-around a:focus-visible,html .so-dates :focus-visible,html .hl-game :focus-visible,html .so-mean button:focus-visible{outline:3px solid #C2410C;outline-offset:2px}
+@media (max-width:760px){html .so-ar-sights{grid-template-columns:1fr 1fr}html .so-ar-sights a:last-child:nth-child(odd){grid-column:1/-1}html .so-ar-sights a:last-child:nth-child(odd) img{aspect-ratio:2/1}html .so-ar-near{grid-template-columns:1fr 1fr}html .so-ar-near a{flex-direction:column;align-items:flex-start;gap:8px}html .so-ar-near .cmap-icon{width:36px;height:36px}}
 /* did you mean */
 html .so-mean{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:12px 0 2px;font-size:15px;color:#141210}
 html .so-mean button{font:inherit;font-weight:700;color:#A63A0C;background:#FFEFE4;border:1px solid #F2C5A7;border-radius:999px;padding:9px 15px;cursor:pointer}
@@ -582,3 +585,4 @@ html .so-price-pin.is-dot b{display:none}
 
 /* small orange words on cream take the deeper orange, as in the app (lib/palette.ts TAP) */
 .footer-brand,.footer-links .so-request-footer-link,.partner-deal-cta{color:#C2410C!important}
+@media (max-width:640px){.so-ar-near>a:last-child:nth-child(odd){grid-column:1/-1}}

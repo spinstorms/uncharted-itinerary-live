@@ -1,7 +1,7 @@
 // Run: deno test --no-check --allow-env supabase/functions/_shared/airports.test.ts   (nothing here goes online)
 import test from "node:test";
 import assert from "node:assert/strict";
-import { airportSays, fromHamburg, withAirports } from "./airports.ts";
+import { airportSays, fromHamburg, fromTelAviv, withAirports } from "./airports.ts";
 
 // the airport's own example on the front page of portal.api.hamburg-airport.de, word for word but for the date
 const muc = {
@@ -49,6 +49,18 @@ test("Hamburg: laid over the rest, a gate the paid data has stays", () => {
   const out = withAirports(real, null, says({ expectedArrivalTime: "2026-12-17T22:31:00.000+01:00[Europe/Berlin]" }), "MUC", "HAM");
   assert.equal(out.arrive.terminal, "2"); assert.equal(out.arrive.gate, "A4"); assert.equal(out.arrive.baggage, "3"); assert.equal(out.arrive.delay, 26); assert.equal(out.flightStatus, "scheduled");
   assert.deepEqual(out.airports, [{ by: "Hamburg Airport", url: "https://www.hamburg-airport.de/en" }]);
+});
+
+test("Tel Aviv: no gates or belts in its list, so the looks for those go on, until it has left or is cancelled", () => {
+  const row = (dir: "D" | "A", says: string) => [{ CHOPER: "LY", CHFLTN: "315", CHAORD: dir, CHSTOL: "2026-12-17T10:00:00", CHPTOL: "2026-12-17T10:12:00", CHTERM: 3, CHCINT: "A-B", CHRMINE: says }];
+  const tlv = (dir: "D" | "A", says: string) => fromTelAviv(row(dir, says), "LY315", dir, Date.parse("2026-12-17T08:00:00Z"))!;
+  const early = tlv("D", "ON TIME");
+  assert.equal(early.thin, true); assert.equal(early.terminal, "3"); assert.equal(early.gate, undefined); assert.equal(early.estimated, "2026-12-17T10:12");
+  const left = tlv("D", "DEPARTED");
+  assert.equal(left.thin, undefined); assert.equal(left.done, "2026-12-17T10:12");
+  const down = tlv("A", "LANDED"); // it says landed itself; the belt still has to come from somewhere
+  assert.equal(down.thin, true); assert.equal(down.done, "2026-12-17T10:12"); assert.equal(down.belt, undefined);
+  for (const d of ["D", "A"] as const) { const off = tlv(d, "CANCELED"); assert.equal(off.cancelled, true); assert.equal(off.thin, undefined); }
 });
 
 /** airportSays with a pretend internet: what was asked for, and with which key */

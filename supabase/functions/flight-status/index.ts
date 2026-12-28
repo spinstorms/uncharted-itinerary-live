@@ -559,7 +559,7 @@ Deno.serve(async (req: Request) => {
       M: departUtc + 0.4 * (isFinite(span) ? span : 0), E: (air?.gateAt ?? (isFinite(arriveUtc) ? arriveUtc : departUtc)) - 10 * MIN,
     }[window];
 
-    // the airport itself has told us, fresher than a paid look could: nothing is spent. Hamburg has no gates or belts, so there the looks go on
+    // the airport itself has told us, fresher than a paid look could: nothing is spent. Hamburg and Tel Aviv have no gates or belts, so there the looks go on
     const told0 = window === "E" || window === "M" ? saysA : window !== "A" ? saysD : null;
     if (answer && told0 && !told0.thin) return send({ status: "live", ...answer, fetchedAt: new Date().toISOString() });
 

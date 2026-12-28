@@ -1,7 +1,7 @@
 /* Compare: where the two or three hotels are. The website's version of the app's comparison map (CompareMapSheet.tsx):
    the hotels on their brand logos, how far each is from the airport, town, shops, beach and sights, which is closest,
    and a line from every hotel to the place you pick. The distances come from the app's own code (stayodds-near-core.js). */
-import { WORDS, distanceKm, flightBetween, fmtNearKm, fmtRoadKm, greatCircle, hotelsTogether, instantRows, nearbyRows } from "./stayodds-near-core.js?v=1";
+import { WORDS, distanceKm, flightBetween, fmtNearKm, fmtRoadKm, greatCircle, hotelsTogether, instantRows, nearbyRows } from "./stayodds-near-core.js?v=2";
 
 const COLORS = ["#E8501A", "#0B7A7A", "#6D4BC3"];
 const P = (d) => `<svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
@@ -12,6 +12,7 @@ export const KIND = {
   centre: { bg: "#3A3530", label: "Town centre", icon: P('<path d="M4 21V6l8-3v18M12 9h8v12M2 21h20M8 8v.01M8 12v.01M8 16v.01M16 13v.01M16 17v.01"/>') },
   shopping: { bg: "#A8327A", label: "Shopping", icon: P('<path d="M5 8h14l1 13H4zM8.5 8V6.5a3.5 3.5 0 0 1 7 0V8"/>') },
   beach: { bg: "#0E86A8", label: "Nearest beach", icon: P('<path d="M12 3v18M3.5 12a8.5 8.5 0 0 1 17 0zM6 21h12"/>') },
+  island: { bg: "#0E86A8", label: "Private island", icon: P('<path d="M3 17h18l-2 4H5zM12 14V3l7 11zM9 14V7l-4 7z"/>') },
   sight: { bg: "#7A5A12", label: "Worth seeing", icon: P('<path d="M4 8h3.5L9 5.5h6L16.5 8H20v11H4z"/><circle cx="12" cy="13" r="3.4"/>') },
 };
 export const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);

@@ -1,5 +1,5 @@
 /* "Did you mean": when a search finds nothing, the places and hotels spelt most like it (the app's rule, lib/onDeviceAI.ts). */
-import { esc, word } from "./stayodds-compare-map.js?v=1";
+import { esc, word } from "./stayodds-compare-map.js?v=2";
 
 const norm = (s) => String(s || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
 /** Letters to change to turn a into b; two letters swapped count as one. */

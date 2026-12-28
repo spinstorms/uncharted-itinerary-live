@@ -13,6 +13,7 @@ StayOdds Static SEO & Directory Builder (250+ Verified Luxury Hotels from Supaba
 from __future__ import annotations
 
 from brand_logo_map import logo_for_hotel
+from sharp_photos import OCCASION
 import html
 import json
 from urllib.parse import urlparse
@@ -149,6 +150,8 @@ def so_photo_strip(h: dict, raw_thumb: str, hero_src: str = "") -> str:
     """Photo-first hotel pages: a row of the hotel's own photos under the hero. Every photo opens full size."""
     lead = {so_photo_key(raw_thumb), so_photo_key(hero_src)} - {""}
     pics = [p["u"] for p in so_gallery(h["id"]) if p.get("u") and p["u"] != raw_thumb and so_photo_key(p["u"]) not in lead]
+    plain = [u for u in pics if not OCCASION.search(u.split("/")[-1])]  # a party or an offer banner says nothing about the hotel
+    pics = plain if len(plain) >= 2 else pics
     if len(pics) < 2:
         return ""
     allp = ([hero_src] if hero_src else []) + pics
@@ -168,6 +171,83 @@ def so_photo_strip(h: dict, raw_thumb: str, hero_src: str = "") -> str:
     credit = (f'<p class="so2-phcredit" style="font-size:12px;opacity:.7;margin:6px 2px 0">Photos: {esc("; ".join(creds))}, via Wikimedia Commons</p>'
               if creds else "")
     return f"<div class=\"so2-photos\" data-photos='{esc(big)}' data-name=\"{esc(h['name'])}\">{''.join(btns)}</div>{credit}"
+
+
+_SHARP: dict[str, dict[str, str]] | None = None
+
+
+def _webp_width(path: Path) -> int:
+    """Width of one of our own .webp photos, from its first bytes (0: not a .webp we have)."""
+    try:
+        with path.open("rb") as f:
+            b = f.read(30)
+    except OSError:
+        return 0
+    if b[12:16] == b"VP8X":
+        return 1 + int.from_bytes(b[24:27], "little")
+    if b[12:16] == b"VP8 ":
+        return int.from_bytes(b[26:28], "little") & 0x3FFF
+    if b[12:16] == b"VP8L":
+        return 1 + (int.from_bytes(b[21:25], "little") & 0x3FFF)
+    return 0
+
+
+def hero_photo(hid: str, raw_thumb: str, img_src: str) -> tuple[str, str, int]:
+    """The big photo on a hotel's page, by the app's rule (data/sharp-photos.json, made by sharp_photos.py): the full-size
+    original of its cover first, else another sharp photo of the hotel. Gives (the <img> attributes, the photo for the
+    viewer, the widest it may be drawn: 0 for no limit). The small copy stays for screens it is sharp enough for, and
+    takes over if the hotel's own site does not answer."""
+    global _SHARP
+    if _SHARP is None:
+        try:
+            _SHARP = json.loads((ROOT / "data" / "sharp-photos.json").read_text(encoding="utf-8"))
+        except Exception:
+            _SHARP = {}
+    small = f'src="{esc(img_src)}"'
+    width = _webp_width(ROOT / raw_thumb) if raw_thumb.startswith("assets/") else 0
+    back = f"""referrerpolicy="no-referrer" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='{esc(img_src)}'\""""
+    same = (_SHARP.get("same") or {}).get(hid)
+    if same and width:
+        # a computer screen draws it about 520 wide, so an 800 copy is enough there; phones and fine screens take the original
+        return (f'{small} srcset="{esc(img_src)} {width}w, {esc(same).replace(",", "%2C").replace(" ", "%20")} 2400w" sizes="(max-width: 980px) 92vw, 540px" {back}', same, 0)
+    if same:
+        return f'src="{esc(same)}" {back}', same, 0
+    other = (_SHARP.get("other") or {}).get(hid)
+    if other and width < 1000:
+        return f'src="{esc(other)}" {back}', other, 0
+    return small, "", width
+
+
+# logos drawn in white: on a light plate or the light page nobody can see them, so they get a dark one, day and night
+PALE_LOGOS = {"the-ungasan-bali", "posada-ayana", "lime-wood-hotel", "ozen-reserve-bolifushi", "pensione-america", "hotel-santa-maria-briones",
+              "the-blackpine", "the-frances-modern-inn", "art-legacy-hotel-baixa-chiado"}
+
+
+def no_lone_tile(tiles: list[str]) -> list[str]:
+    """The wall of scores never ends in one tile stretched right across the page (Oliver, 28 Dec 2026). Our own tile counts
+    as two. Computers show four a row: one left over makes the end three and two instead (t3, t2). Tablets show two a row:
+    an odd one makes the last row three (m3). On phones the last one lies down: number beside words (p1). A hotel's only
+    tile always lies down (t1)."""
+    def add(i: int, cls: str) -> None:
+        tiles[i] = tiles[i].replace('class="so-t ', f'class="so-t {cls} ', 1)
+
+    ours = 1 if tiles and "is-ours" in tiles[0] else 0
+    rest = len(tiles) - ours
+    if rest == 1 and not ours:
+        add(0, "t1")
+        return tiles
+    if (rest + 2 * ours) % 4 == 1 and rest + 2 * ours >= 5:
+        last = len(tiles)
+        for i in (last - 2, last - 1):
+            add(i, "t2")
+        for i in range(0 if rest + 2 * ours == 5 else last - 5, last - 2):
+            add(i, "t3")
+    if rest % 2:
+        add(len(tiles) - 1, "p1")
+        if rest >= 3:
+            for i in range(len(tiles) - 3, len(tiles)):
+                add(i, "m3")
+    return tiles
 
 
 def _marriott_camref() -> str:
@@ -1531,6 +1611,8 @@ def render_seo_page(
         img_src = "../../assets/placeholders/default-stayodds.webp?v=169"
         img_abs = f"{SITE_URL}/assets/placeholders/default-stayodds.webp"
 
+    hero_attrs, hero_big, hero_max = hero_photo(h["id"], raw_thumb, img_src)
+
     # Build JSON-LD structured data (Hotel + Review if First-Hand Verified)
     ld: dict[str, Any] = {
         "@context": "https://schema.org",
@@ -2580,6 +2662,7 @@ def render_seo_page(
         _raw = str(e.get("rawScore") or "")
         _m = re.match(r"\s*([\d.]+/\d+)\s*(?:\((.+)\))?", _raw)
         _wall.append(_tile("is-critic", _m.group(1) if _m else f'{e["normalized100"]}/100', e["sourceName"], (_m.group(2) or "") if _m else "", href=e.get("sourceUrl") or ""))
+    _wall = no_lone_tile(_wall)
     so_critics_html = (f'<section class="so-wall-sec" id="critics"><h2 class="so2-h2">Critics &amp; awards</h2><div class="so-wall">{"".join(_wall)}</div></section>'
                        if _wall else "")
 
@@ -2624,7 +2707,7 @@ def render_seo_page(
   <script>if(window.self!==window.top||location.search.includes("embed=1"))document.documentElement.classList.add("is-embedded");</script>
   <style>.site-header{{background:#071323!important;}}html.is-embedded .site-header,html.is-embedded .site-footer,html.is-embedded .hub-back-link{{display:none!important;}}</style>
   <link rel="stylesheet" href="../../assets/styles.min.css?v=48" />
-  <link rel="stylesheet" href="../../assets/stayodds-hotel.css?v=24" />
+  <link rel="stylesheet" href="../../assets/stayodds-hotel.css?v=25" />
   <script data-goatcounter="https://stayodds.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
   <script type="text/javascript">
       (function(c,l,a,r,i,t,y){{
@@ -2660,12 +2743,12 @@ def render_seo_page(
 
       <section class="detail-hero">
         <div class="detail-hero-media">
-          <div class="yt-stage"{' data-yt-host' if h.get('videoId') else ''}>
-            <img src="{esc(img_src)}" alt="{esc(h['name'])}" fetchpriority="high" decoding="async" />
+          <div class="yt-stage"{' data-yt-host' if h.get('videoId') else ''}{f' style="max-width:{hero_max}px"' if hero_max else ''}>
+            <img {hero_attrs} alt="{esc(h['name'])}" fetchpriority="high" decoding="async" />
             {so_gap_photo}
             {yt_overlay(h, inline=True)}
           </div>
-          {so_photo_strip(h, raw_thumb, img_src if img_src.startswith('http') else '/' + img_src.lstrip('./').lstrip('/'))}
+          {so_photo_strip(h, raw_thumb, hero_big or img_src if hero_big or img_src.startswith('http') else '/' + img_src.lstrip('./').lstrip('/'))}
           {(f'<p class="photo-credit" style="font-size:11.5px;color:var(--ink-muted,#76736c);margin:6px 2px 0;"><a href="{esc(h["photoCredit"]["url"])}" target="_blank" rel="noopener" style="color:inherit;">{esc(h["photoCredit"]["text"])}</a></p>') if h.get("photoCredit") else ""}
           {f'<div class="detail-hero-badges"><span class="tag {ps_tag_cls}">{esc(ps_badge_lbl)}</span></div>' if ps_box_cls in ('is-danger', 'is-warn') else ''}
         </div>
@@ -2673,7 +2756,7 @@ def render_seo_page(
           <div class="so2-hero-eyebrow">
             <span class="so2-hero-eyebrow-lbl so-ourmark">{score_mark(_tier, 44 if _tier else 34, True)}{f'<a class="so-tiername" href="/lists/stayodds-gold/">{TIER_NAMES[_tier]}</a>' if _tier else 'StayOdds<em>.</em>'}</span>
           </div>
-          {(lambda lg: f'<img class="so2-brand-logo" src="../..{esc(lg[0])}" alt="{esc(lg[1])}" title="{esc(lg[1])}" />' if lg else '')(logo_for_hotel(h.get("brand"), h.get("id"), h.get("name") or ""))}
+          {(lambda lg: f'<img class="so2-brand-logo{" is-pale" if Path(lg[0]).stem in PALE_LOGOS else ""}" src="../..{esc(lg[0])}" alt="{esc(lg[1])}" title="{esc(lg[1])}" />' if lg else '')(logo_for_hotel(h.get("brand"), h.get("id"), h.get("name") or ""))}
           <h1 class="detail-title">{esc(h['name'])}</h1>
           <div class="meta-line">
             <span>{esc(h['location'])}, {esc(h['country'])}</span>
@@ -2701,7 +2784,7 @@ def render_seo_page(
 
       <section class="so2-section" id="before-book"><h2 class="so2-h2">Before you book</h2>{trip_context_html}{so_more_facts}</section>
 
-      {f"""<section class="so2-section so-around" id="soAround" data-id="{esc(h['id'])}" data-name="{esc(h['name'])}" data-country="{esc(h.get('country') or '')}" data-lat="{h['lat']}" data-lng="{h['lng']}" hidden></section>""" if h.get('lat') and h.get('lng') else ''}
+      {f"""<section class="so2-section so-around" id="soAround" data-id="{esc(h['id'])}" data-name="{esc(h['name'])}" data-location="{esc(h.get('location') or '')}" data-country="{esc(h.get('country') or '')}" data-lat="{h['lat']}" data-lng="{h['lng']}" hidden></section>""" if h.get('lat') and h.get('lng') else ''}
       <section class="so2-tabs" data-so2-tabs id="more-reviews">
         <div class="so2-tablist" role="tablist">
           <button type="button" role="tab" aria-selected="true" data-tab="comments">Guest comments</button>
@@ -2813,7 +2896,7 @@ def render_seo_page(
 
   <script src="../../assets/stayodds-feedback.js?v=4" defer></script>
   <script src="../../assets/stayodds-video.js?v=2" defer></script>
-  <script src="../../assets/stayodds-price-watch.js?v=1" defer></script>
+  <script src="../../assets/stayodds-price-watch.js?v=2" defer></script>
   <script src="../../assets/stayodds-rate-scout.js?v=1" defer></script>
   <script>
     document.querySelectorAll("[data-open-tab]").forEach(function (a) {{
@@ -3339,7 +3422,7 @@ def render_seo_page(
 
     const shareCardState = {json.dumps(share_card_payload, ensure_ascii=False)};
     document.getElementById("shareHotelCardBtn")?.addEventListener("click", async () => {{
-      const mod = await import("../../assets/stayodds-share-card.js?v=15");
+      const mod = await import("../../assets/stayodds-share-card.js?v=16");
       mod.openSingleHotelShareModal(shareCardState.hotel, shareCardState.odds);
       if (typeof window.trackEvent === "function") {{
         window.trackEvent("open_share_card", "single_hotel", shareCardState.hotel.name);
@@ -3665,7 +3748,7 @@ def render_destination_page(
               <a class="btn btn-primary" href="../../stayodds/{esc(h['id'])}/">Full Breakdown &rarr;</a>
               <a class="btn btn-outline" href="../../compare/?a={esc(h['id'])}">Compare VS</a>
               <button type="button" class="btn btn-outline shortlist-btn" data-shortlist-id="{esc(h['id'])}" data-shortlist-compact="1" data-resort-name="{esc(h['name'])}" aria-pressed="false">&#9825; Save</button>
-              <a class="btn btn-primary check-prices-btn" style="background:#16a34a;border-color:#16a34a;color:#fff;font-weight:700" href="{esc(tp_wrap(h['bookingUrl']))}" target="_blank" rel="sponsored noopener noreferrer">Check prices{(" · from £" + format(int((h.get("priceSnapshot") or {}).get("nightlyGbp")), ",")) if (h.get("priceSnapshot") or {}).get("nightlyGbp") else ""} &nearr;</a>
+              <a class="btn btn-primary check-prices-btn" style="background:#E8501A;border-color:#E8501A;color:#fff;font-weight:700" href="{esc(tp_wrap(h['bookingUrl']))}" target="_blank" rel="sponsored noopener noreferrer">Check prices{(" · from £" + format(int((h.get("priceSnapshot") or {}).get("nightlyGbp")), ",")) if (h.get("priceSnapshot") or {}).get("nightlyGbp") else ""} &nearr;</a>
             </div>
           </div>
         </article>"""
@@ -3851,7 +3934,7 @@ def render_destination_page(
 
   <script src="../../assets/stayodds-feedback.js?v=4" defer></script>
   <script src="../../assets/stayodds-video.js?v=2" defer></script>
-  <script src="../../assets/stayodds-price-watch.js?v=1" defer></script>
+  <script src="../../assets/stayodds-price-watch.js?v=2" defer></script>
   <script src="../../assets/stayodds-rate-scout.js?v=1" defer></script>
 </body>
 </html>

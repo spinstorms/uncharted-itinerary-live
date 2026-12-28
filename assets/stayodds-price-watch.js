@@ -51,8 +51,8 @@
 
   var css = document.createElement("style");
   css.textContent =
-    ".so-pw-btn{display:inline-flex;align-items:center;gap:6px;margin-top:10px;font:inherit;font-size:14px;font-weight:800;padding:9px 14px;border-radius:999px;border:1px solid #16A34A;background:#fff;color:#166534;cursor:pointer}" +
-    ".so-pw-btn[aria-pressed=true]{background:#16A34A;color:#fff}" +
+    ".so-pw-btn{display:inline-flex;align-items:center;gap:6px;margin-top:10px;font:inherit;font-size:14px;font-weight:800;padding:9px 14px;border-radius:999px;border:1px solid #E8501A;background:#fff;color:#C2410C;cursor:pointer}" +
+    ".so-pw-btn[aria-pressed=true]{background:#E8501A;color:#fff}" +
     ".so-pw-bar{position:relative;z-index:50;max-width:1040px;margin:12px auto;padding:0 16px}" +
     ".so-pw-card{display:flex;gap:14px;align-items:center;background:#ECFDF3;border:1px solid #BBF7D0;border-radius:18px;overflow:hidden;text-decoration:none;color:#14271B;box-shadow:0 4px 16px rgba(22,101,52,.12)}" +
     ".so-pw-card img{width:120px;height:96px;object-fit:cover;flex:none;background:#D1FAE5}" +
