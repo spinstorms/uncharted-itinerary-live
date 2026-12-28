@@ -243,14 +243,14 @@ PAGES: dict[str, dict[str, str]] = {
     },
     "terms": {
         "title": "Terms of Use & Affiliate Disclosure | StayOdds",
-        "description": "Terms of Use, editorial independence statement, pricing disclaimer, and affiliate disclosure for stayodds.com.",
+        "description": "Terms of Use, editorial independence statement, pricing disclaimer, and affiliate disclosure for the StayOdds app and stayodds.com.",
         "schema_type": "WebPage",
         "body": """
     <div class="so-trust-wrap">
       <section class="so-trust-hero">
         <span class="so-trust-kicker">Terms of Use</span>
         <h1>StayOdds Terms of Use &amp; Disclosures</h1>
-        <p>Effective date: December 2026 &bull; By accessing <strong>stayodds.com</strong>, you agree to these terms.</p>
+        <p>Effective date: 28 December 2026 &bull; These terms cover the <strong>StayOdds app</strong> (iPhone, iPad, Apple Watch, Android and Wear OS) and <strong>stayodds.com</strong>. By using either, you agree to them.</p>
       </section>
 
       <section class="so-trust-card">
@@ -260,21 +260,32 @@ PAGES: dict[str, dict[str, str]] = {
 
       <section class="so-trust-card">
         <h2>2. Affiliate &amp; Advertising Disclosure</h2>
-        <p>StayOdds is free to use. We earn revenue through display advertising (Google AdSense) and affiliate commissions when visitors book hotels, flights, tours, eSIMs, or travel products through partner links on this site. This comes at zero extra cost to you and <strong>never</strong> influences our StayOdds percentages, brand rankings, or first-hand hotel scores.</p>
+        <p>StayOdds is free to use. The app shows no ads; the website shows display advertising (Google AdSense). We also earn affiliate commissions when people book hotels, flights, tours, eSIMs, or travel products through partner links in the app or on the website. This comes at zero extra cost to you and <strong>never</strong> influences our StayOdds percentages, brand rankings, or first-hand hotel scores.</p>
       </section>
 
       <section class="so-trust-card">
-        <h2>3. Intellectual Property</h2>
+        <h2>3. The StayOdds App</h2>
+        <p>You may install the app on your own devices and use it for your own travel. The app is free. If we ever add a paid feature, the price will be shown before you pay, and Apple or Google will take the payment under their own terms.</p>
+        <p><strong>Flights:</strong> times, gates, delays and plane positions come from airlines, airports and public flight receivers. They can be late, wrong or missing. Always check with your airline or the airport screens, and never rely on the app alone to catch a flight.</p>
+        <p><strong>Prices:</strong> a &ldquo;usual price&rdquo; is a guide, not an offer. The price you pay is the one shown by the hotel or booking site when you book.</p>
+        <p><strong>Alerts, widgets and maps:</strong> these depend on your phone, its settings and your connection, so they may arrive late or not at all.</p>
+        <p><strong>Shared trips:</strong> anyone with the link to a trip you share can see and change it. Only share it with people you trust, and only add details you are happy for them to see.</p>
+        <p><strong>Fair use:</strong> do not copy our data in bulk, break into the service or use it for anything unlawful.</p>
+        <p>How the app handles your data is in our <a href="/privacy/">Privacy Policy</a>. If you got the app from Apple, Apple&rsquo;s <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">standard licence agreement</a> applies as well.</p>
+      </section>
+
+      <section class="so-trust-card">
+        <h2>4. Intellectual Property</h2>
         <p>Original StayOdds copy, scoring methodology presentation, custom graphics, and first-hand reviews belong to The Uncharted Itinerary / StayOdds. Third-party hotel names, brand trademarks, and official award designations (such as MICHELIN Keys or Forbes Five-Star) belong to their respective owners and are referenced strictly for editorial identification.</p>
       </section>
 
       <section class="so-trust-card">
-        <h2>4. Limitation of Liability</h2>
-        <p>We strive for accuracy across all hotel profiles, but StayOdds is provided &ldquo;as is&rdquo; without warranties of any kind. We are not a travel agency or booking merchant and are not responsible for reservations, cancellations, or experiences fulfilled by third-party hotels or booking platforms.</p>
+        <h2>5. Limitation of Liability</h2>
+        <p>We strive for accuracy across all hotel profiles, but StayOdds is provided &ldquo;as is&rdquo; without warranties of any kind. We are not a travel agency or booking merchant and are not responsible for reservations, cancellations, or experiences fulfilled by third-party hotels or booking platforms. Nothing in these terms limits rights you have under consumer law.</p>
       </section>
 
       <section class="so-trust-card">
-        <h2>5. Contact</h2>
+        <h2>6. Contact</h2>
         <p>Questions about these terms can be sent to <a href="mailto:hello@uncharteditinerary.com">hello@uncharteditinerary.com</a>.</p>
       </section>
     </div>

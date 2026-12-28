@@ -25,6 +25,7 @@ on:
       - "scripts/build_credits.py"
       - "scripts/build_holidays.py"
       - "scripts/build_stayodds_domain.py"
+      - "scripts/build_stayodds_trust_pages.py"
       - "scripts/translate_site.py"
       - "scripts/i18n_manual.py"
       - "scripts/build_stayodds_site.py"
