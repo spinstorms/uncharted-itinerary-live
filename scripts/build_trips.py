@@ -15,7 +15,7 @@ TRIPS_CSS = """
 .tb-trip-pill{display:inline-flex;align-items:center;gap:7px;padding:9px 15px;border-radius:999px;border:1px solid #F2D7C3;background:#FFEFE4;color:#1B1A17;font-weight:800;font-size:13.5px;cursor:pointer}
 .tb-trip-pill.on{background:#E8501A;border-color:#E8501A;color:#FFFFFF}
 .tb-cnt{background:#FFFFFF;color:#C2410C;padding:1px 7px;border-radius:999px;font-size:11.5px;font-weight:800}
-.tb-trip-pill.on .tb-cnt{background:rgba(255,255,255,.22);color:#FFFFFF}
+.tb-trip-pill.on .tb-cnt{background:#FFFFFF;color:#C2410C}
 .tb-trip-new{padding:9px 15px;border-radius:999px;border:1.5px solid #E8501A;background:#FFFFFF;color:#E8501A;font-weight:800;font-size:13.5px;cursor:pointer}
 .tb-summary{background:#FFEFE4;border:1px solid #F2D7C3;border-radius:24px;padding:20px;margin-bottom:18px;display:grid;gap:12px}
 .tb-sum-top{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}

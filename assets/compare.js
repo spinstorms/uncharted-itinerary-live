@@ -779,7 +779,7 @@ function renderH2H() {
     pickEl.innerHTML =
       renderPickBox(compared) +
       `<div data-h2h-gen-out></div>
-       <button type="button" data-h2h-gen style="display:flex;align-items:center;justify-content:center;gap:8px;width:100%;margin:0 0 18px;padding:13px 16px;border:0;border-radius:14px;background:#0b1b2e;color:#fff;font-weight:800;font-size:15px;cursor:pointer;">✨ Generate insights for these ${compared.length} hotels</button>`;
+       <button type="button" data-h2h-gen style="display:flex;align-items:center;justify-content:center;gap:8px;width:100%;margin:0 0 18px;padding:13px 16px;border:1.5px solid #E8501A;border-radius:14px;background:#fff;color:#C2410C;font-weight:800;font-size:15px;cursor:pointer;">✨ Generate insights for these ${compared.length} hotels</button>`;
     const outEl = pickEl.querySelector("[data-h2h-gen-out]");
     const btn = pickEl.querySelector("[data-h2h-gen]");
     btn?.addEventListener("click", () => {

@@ -2711,7 +2711,7 @@ def render_seo_page(
   <script>if(window.self!==window.top||location.search.includes("embed=1"))document.documentElement.classList.add("is-embedded");</script>
   <style>.site-header{{background:#071323!important;}}html.is-embedded .site-header,html.is-embedded .site-footer,html.is-embedded .hub-back-link{{display:none!important;}}</style>
   <link rel="stylesheet" href="../../assets/styles.min.css?v=48" />
-  <link rel="stylesheet" href="../../assets/stayodds-hotel.css?v=25" />
+  <link rel="stylesheet" href="../../assets/stayodds-hotel.css?v=26" />
   <script data-goatcounter="https://stayodds.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
   <script type="text/javascript">
       (function(c,l,a,r,i,t,y){{
@@ -2901,7 +2901,7 @@ def render_seo_page(
   <script src="../../assets/stayodds-feedback.js?v=4" defer></script>
   <script src="../../assets/stayodds-video.js?v=2" defer></script>
   <script src="../../assets/stayodds-price-watch.js?v=2" defer></script>
-  <script src="../../assets/stayodds-rate-scout.js?v=1" defer></script>
+  <script src="../../assets/stayodds-rate-scout.js?v=2" defer></script>
   <script>
     document.querySelectorAll("[data-open-tab]").forEach(function (a) {{
       a.addEventListener("click", function (e) {{
@@ -3939,7 +3939,7 @@ def render_destination_page(
   <script src="../../assets/stayodds-feedback.js?v=4" defer></script>
   <script src="../../assets/stayodds-video.js?v=2" defer></script>
   <script src="../../assets/stayodds-price-watch.js?v=2" defer></script>
-  <script src="../../assets/stayodds-rate-scout.js?v=1" defer></script>
+  <script src="../../assets/stayodds-rate-scout.js?v=2" defer></script>
 </body>
 </html>
 """

@@ -479,7 +479,7 @@ def write_collections(dist: Path, hotels: list[dict[str, Any]], template: str, c
         '.soc-txt{position:absolute;left:12px;right:12px;bottom:11px;z-index:1;display:flex;flex-direction:column}'
         '.soc-txt b{font-size:16px;line-height:1.2}.soc-txt small{font-size:12px;color:#E7DFD6;font-weight:700;margin-top:2px}</style>'
         '<div class="soc" aria-label="Collections"><div class="soc-head"><h2>Collections</h2>'
-        '<a href="/collections/">See all &rarr;</a></div>'
+        '<a href="/collections/" style="color:#C2410C">See all &rarr;</a></div>'
         f'<ol class="soc-row">{strip_cards}</ol></div>'
     )
     home = dist / "index.html"

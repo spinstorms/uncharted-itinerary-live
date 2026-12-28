@@ -14,6 +14,12 @@ import colorsys
 import re
 from pathlib import Path
 
+# Oliver, 28 Dec 2026: "I don't want a dark website, I want a light website." Everybody gets the light site, whatever their
+# phone or computer is set to. True again brings back the night palette below for devices set to dark.
+NIGHT = False
+LIGHT_PAGE = "#F7F0E3"
+DARK_MEDIA = re.compile(r"@media\s*\(\s*prefers-color-scheme\s*:\s*dark\s*\)\s*\{")
+
 PAGE, BOX, TINT = "#141312", "#26211d", "#2c231d"
 INK, SOFT, LINE, TAP, DARK_BTN = "#f5f2ec", "#c4b9ad", "#3f362f", "#ff8b5e", "#3a342f"
 COL = re.compile(r"#[0-9a-fA-F]{8}\b|#[0-9a-fA-F]{6}\b|#[0-9a-fA-F]{3}\b|rgba?\([^()]*\)|\bwhite\b|\bblack\b")
@@ -229,9 +235,44 @@ def one_palette(dist: Path) -> None:
             p.write_text(t, encoding="utf-8")
 
 
+def no_dark_rules(css: str) -> str:
+    """the text without its @media (prefers-color-scheme: dark) blocks"""
+    out, i = [], 0
+    while m := DARK_MEDIA.search(css, i):
+        out.append(css[i : m.start()])
+        i, depth = m.end(), 1
+        while depth and i < len(css):
+            depth += {"{": 1, "}": -1}.get(css[i], 0)
+            i += 1
+    return "".join(out) + css[i:]
+
+
+def light_only(dist: Path) -> int:
+    """Light for everybody: no dark rule is left in a page or a sheet, and the browser is told so (form boxes, scroll bars, its own bar)."""
+    n = 0
+    for p in [*dist.rglob("*.html"), *dist.rglob("*.css")]:
+        s = p.read_text(encoding="utf-8", errors="ignore")
+        t = no_dark_rules(s)
+        if p.suffix == ".html" and "</head>" in t:
+            own = re.search(r'<meta name="theme-color" content="(#[0-9a-fA-F]{6})"', t)  # the sky page keeps its own light blue
+            bar = own[1] if own and lum(*rgb(own[1])[:3]) > 0.7 else LIGHT_PAGE
+            metas = '<meta name="color-scheme" content="light only" />\n  <meta name="theme-color" content="%s" />' % bar
+            t = re.sub(r'[ \t]*<meta name="(?:color-scheme|theme-color)"[^>]*>[ \t]*\n?', "", t)
+            t = re.sub(r"(<head[^>]*>(?:\s*<meta charset=[^>]*>)?)", lambda m: m[1] + "\n  " + metas, t, count=1, flags=re.I)
+        if t != s:
+            p.write_text(t, encoding="utf-8")
+            n += 1
+    for p in (dist / "assets").rglob("*.js"):
+        if "prefers-color-scheme" in p.read_text(encoding="utf-8", errors="ignore"):
+            raise SystemExit("%s follows the device's dark setting: the site is light for everybody (scripts/build_night.py)" % p)
+    return n
+
+
 def apply(dist: Path) -> int:
-    n = Night()
     one_palette(dist)
+    if not NIGHT:
+        return light_only(dist)
+    n = Night()
     pages = [p for p in dist.rglob("*.html")]
     sheets = [p for p in dist.rglob("*.css")]
     scripts = [p for p in (dist / "assets").glob("*.js")]
@@ -281,4 +322,4 @@ def apply(dist: Path) -> int:
 
 if __name__ == "__main__":
     import sys
-    print("night colours:", apply(Path(sys.argv[1])))
+    print("pages changed:", apply(Path(sys.argv[1])))
