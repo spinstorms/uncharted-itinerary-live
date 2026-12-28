@@ -137,7 +137,7 @@ def agree(mid: float, sources: list[dict[str, float]]) -> bool:
 
 def believable(w: list[float | None], known: float | None, sources: list[dict[str, float]] = []) -> list[float | None] | None:
     """Odd prices out (25 Dec 2026: the index had a £8,362 night in Indianapolis). None when the hotel can't be trusted:
-    more than a few odd weeks, or a year nowhere near the price we already know for it. That known price is from a few
+    more than a few odd weeks (one in five), or a year nowhere near the price we already know for it. That known price is from a few
     dates in one month, so a summer or ski hotel can be far from it: two sources that agree count for more (26 Dec 2026:
     The Bodrum EDITION, St. Regis Aspen and about 40 others had no chart because of it)."""
     have = [v for v in w if v]
@@ -148,7 +148,12 @@ def believable(w: list[float | None], known: float | None, sources: list[dict[st
         return None
     out = [v if v and mid / FAR_OUT <= v <= mid * FAR_OUT else None for v in w]
     kept = sum(1 for v in out if v)
-    return out if kept >= MIN_WEEKS and len(have) - kept <= 4 else None
+    if len(have) - kept > 4:  # a feed that makes up prices for shut weeks: anything over 3.5 times the middle goes too
+        out = [v if v and mid / 3.5 <= v <= mid * 3.5 else None for v in out]
+        kept = sum(1 for v in out if v)
+    # four odd weeks, or about one in five of a long year: Banyan Tree Ringha is shut in winter and its feed gives the same
+    # £1,305 for those five weeks, beside 39 good ones (28 Dec 2026)
+    return out if kept >= MIN_WEEKS and len(have) - kept <= max(4, len(have) * 0.2) else None
 
 
 def publish(today: date | None = None) -> dict:
