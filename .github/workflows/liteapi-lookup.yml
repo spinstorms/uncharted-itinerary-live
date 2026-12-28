@@ -6,6 +6,9 @@ on:
       ids:
         description: Booking feed ids, comma separated
         required: true
+      names:
+        description: 'Names to search, "name:country code" separated by semicolons'
+        default: ""
 
 permissions:
   contents: read
@@ -24,4 +27,5 @@ jobs:
       - run: python3 -u scripts/liteapi_lookup.py
         env:
           IDS: ${{ inputs.ids }}
+          NAMES: ${{ inputs.names }}
           NUITEE_API_KEY: ${{ secrets.NUITEE_API_KEY }}

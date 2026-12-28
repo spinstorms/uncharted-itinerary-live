@@ -19,3 +19,14 @@ for i in ids:
         print(i, "|", d.get("name"), "|", d.get("address"), d.get("city"), d.get("country"), "|", json.dumps(d.get("location")), "| £", prices.get(i), flush=True)
     except Exception as e:
         print(i, "failed", type(e).__name__)
+# NAMES="Sher Bagh:IN;The Serai:IN" lists what the feed calls by that name in that country
+for q in [x for x in os.environ.get("NAMES", "").split(";") if ":" in x]:
+    name, cc = q.rsplit(":", 1)
+    try:
+        u = "https://api.liteapi.travel/v3.0/data/hotels?" + urllib.parse.urlencode({"hotelName": name.strip(), "countryCode": cc.strip(), "limit": 8})
+        r = json.load(urllib.request.urlopen(urllib.request.Request(u, headers={"X-API-Key": key, "Accept": "application/json"}), timeout=30)).get("data") or []
+        print("?", q, len(r))
+        for h in r:
+            print("  ", h.get("id"), "|", h.get("name"), "|", h.get("address"), h.get("city"), "|", h.get("latitude"), h.get("longitude"), flush=True)
+    except Exception as e:
+        print("?", q, "failed", type(e).__name__)
