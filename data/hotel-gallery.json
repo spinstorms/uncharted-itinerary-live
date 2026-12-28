@@ -1,20 +1,7 @@
 {
- "updatedAt": "2026-12-28T18:55:13+00:00",
+ "updatedAt": "2026-12-28T21:18:34+00:00",
  "note": "LiteAPI (Nuitee) hotel photos, licensed for display with bookings. Max 8 per hotel.",
- "matchedByName": [
-  {
-   "id": "the-wellesley-knightsbridge-a-luxury-collection-hotel-london",
-   "name": "The Wellesley Knightsbridge, a Luxury Collection Hotel, London",
-   "liteapiName": "The Wellesley Knightsbridge, a Luxury Collection Hotel, London",
-   "liteapiId": "lp67b67"
-  },
-  {
-   "id": "w-bogota",
-   "name": "W Bogota",
-   "liteapiName": "W Bogota",
-   "liteapiId": "lp72a13"
-  }
- ],
+ "matchedByName": [],
  "hotels": {
   "1-hotel-brooklyn-bridge": {
    "src": "liteapi",
@@ -117796,6 +117783,44 @@
     }
    ]
   },
+  "riad-fes": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://riadfes.com/_novaimg/5500016-1566270_0_2097_3200_2400_1200_900.jpg",
+     "c": "Salon"
+    },
+    {
+     "u": "https://riadfes.com/_novaimg/4631608-1447560_229_0_1851_1388_1200_900.jpg",
+     "c": "Bedroom"
+    },
+    {
+     "u": "https://riadfes.com/_novaimg/4631616-1447558_240_0_4264_3200_1200_900.jpg",
+     "c": "Restaurant"
+    }
+   ]
+  },
+  "riad-kniza-marrakech": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://www.riadkniza.com/images/gallery/high/Riad-1_retina.jpg",
+     "c": "Pool"
+    },
+    {
+     "u": "https://www.riadkniza.com/images/gallery/high/Riad-3_retina.jpg",
+     "c": "Courtyard"
+    },
+    {
+     "u": "https://www.riadkniza.com/images/gallery/high/Riad-8_retina.jpg",
+     "c": "Patio"
+    },
+    {
+     "u": "https://www.riadkniza.com/images/gallery/high/Riad-5_retina.jpg",
+     "c": "Suite"
+    }
+   ]
+  },
   "riad-laaroussa": {
    "src": "liteapi",
    "liteapiId": "lp58165",
@@ -172039,44 +172064,6 @@
     {
      "u": "https://static.cupid.travel/hotels/414226710.jpg",
      "c": ""
-    }
-   ]
-  },
-  "riad-kniza-marrakech": {
-   "src": "official",
-   "photos": [
-    {
-     "u": "https://www.riadkniza.com/images/gallery/high/Riad-1_retina.jpg",
-     "c": "Pool"
-    },
-    {
-     "u": "https://www.riadkniza.com/images/gallery/high/Riad-3_retina.jpg",
-     "c": "Courtyard"
-    },
-    {
-     "u": "https://www.riadkniza.com/images/gallery/high/Riad-8_retina.jpg",
-     "c": "Patio"
-    },
-    {
-     "u": "https://www.riadkniza.com/images/gallery/high/Riad-5_retina.jpg",
-     "c": "Suite"
-    }
-   ]
-  },
-  "riad-fes": {
-   "src": "official",
-   "photos": [
-    {
-     "u": "https://riadfes.com/_novaimg/5500016-1566270_0_2097_3200_2400_1200_900.jpg",
-     "c": "Salon"
-    },
-    {
-     "u": "https://riadfes.com/_novaimg/4631608-1447560_229_0_1851_1388_1200_900.jpg",
-     "c": "Bedroom"
-    },
-    {
-     "u": "https://riadfes.com/_novaimg/4631616-1447558_240_0_4264_3200_1200_900.jpg",
-     "c": "Restaurant"
     }
    ]
   }
