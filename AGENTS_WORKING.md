@@ -185,3 +185,5 @@ Compare in the share card layout shipped OTA (Mac Claude, 24 Dec)
 - 2026-12-28 01:44 · Claude Code (Mac) "app main": DONE, released: guide, press page (reviews, colours, weather, nearby, deals), data/i18n-manual. released
 - 2026-12-28 · Claude Code (Mac) "app main": DONE, released: website day and night palettes (scripts/build_night.py), award tiles, StayOdds Gold page and logo rule (scripts/score_logo.py, same rule as the app lib/scoreLogo.ts), guide and press lines
 - 2026-12-28 03:22 · Claude Code (Mac) "app main": DONE, released: 292 written reviews (data/editorial-overlay.json, no scores), Hamburg Airport landings (supabase/functions/_shared/airports.ts, flight-status), privacy line. released
+
+- 2026-12-28 03:57 · Claude Code (Mac) "app main": DONE, released: Top 10, StayOdds Gold and Our picks as three separate lists (scripts/build_award_lists.py, build_top_lists.py text, score_logo.py css, data/i18n-manual). released

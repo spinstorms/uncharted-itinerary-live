@@ -8,7 +8,7 @@ the city airports?"). Source: github.com/vradarserver/standing-data, CC0 (public
 A second argument is the notes of flight_seen.py (branch "flight-seen"): a number not heard flying for five weeks is left out.
 Writes assets/flight/routes/<first two letters>.json = {"LHR": {"SIN": "BA11 QF2 SQ305", "SYD": "QF2/SIN"}} ("/SIN": stops at
 Singapore) and assets/flight/cities.json = [[code, city, airport name, country, number of flights], ...], busiest first.
-Only numbers people see on a ticket: passenger airlines whose logo we have, no letters after the number (radio names only), no
+Then build_flight_stops.py writes assets/flight/stops (the numbers that stop on the way). Only numbers people see on a ticket: passenger airlines whose logo we have, no letters after the number (radio names only), no
 positioning or charter numbers. Some are out of date or missing, and the pages say so."""
 import collections, csv, datetime, glob, json, math, os, re, sys
 
@@ -123,3 +123,6 @@ cities = [[c, ours[c][5], ours[c][2], ours[c][3], n] for c, n in busy.most_commo
 s = json.dumps(cities, ensure_ascii=False, separators=(",", ":"))
 open(os.path.join(ROOT, "assets/flight/cities.json"), "w").write(s)
 print(len(files), "files", size // 1024, "KB, biggest", max(os.path.getsize(os.path.join(OUT, f)) for f in os.listdir(OUT)) // 1024, "KB;", len(cities), "airports; left out as not flying:", len(drop), ";", len(s) // 1024, "KB;", len(lines), "airlines")
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import build_flight_stops
+build_flight_stops.build()

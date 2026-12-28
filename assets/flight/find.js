@@ -45,24 +45,119 @@
   function marks() { document.querySelectorAll('.day').forEach(function (b, i) { var on = $('d').value === dayName(i); b.classList.toggle('on', on); b.setAttribute('aria-pressed', on); }); }
   // codes keep their place in Arabic and Farsi sentences
   var iso = function (x) { return '\u2068' + x + '\u2069'; };
+  /* One number, one or more flights (QF1: Sydney to Singapore, then on to London). "legs" are its parts in order, "at" the one
+     chosen, "air" the plane if it is heard on one of them now: { i: part, day: the day it left there, n: how far it is } */
+  var legs = [], at = 0, air = null, tapped = false, typedT = false, turn = 0;
+  var pair = function (l) { return $('a').value === l[0] && $('b').value === l[1]; };
+  function stops(f) {
+    return get('/assets/flight/stops/' + f.slice(0, 2) + '.json').then(function (d) { return d && d[f.slice(2)] ? d[f.slice(2)].split('|').map(function (x) { return x.split(' '); }) : []; });
+  }
+  /* the parts of a number: o to d is what the free lookup says, which knows only one of them */
+  function partsOf(trips, o, d) {
+    var way = trips.filter(function (t) { var i = t.indexOf(o); return !o || (i >= 0 && t.indexOf(d, i + 1) > i); })[0] || (o ? [o, d] : []);
+    return way.slice(1).map(function (x, i) { return [way[i], x]; });
+  }
+  function dayBefore(d) { return new Date(Date.parse(d + 'T12:00:00Z') - 864e5).toISOString().slice(0, 10); }
+  /* the plane up there now, on whichever part it is flying. Our server only measures the part it knows, so for the others it is
+     asked about that part by itself (free, the same answer the flight page uses) */
+  function plane(f, j) {
+    var n = j && j.now, i = -1;
+    if (!n) return Promise.resolve(null);
+    if (n.on) { legs.forEach(function (l, k) { if (l[0] === j.from.code && l[1] === j.to.code) i = k; }); return Promise.resolve(i < 0 ? null : up(i, n)); }
+    if (legs.length < 2) return Promise.resolve(null);
+    var here = [n.lat, n.lng], mine = legs;
+    return Promise.all(mine.map(function (l) { return Promise.all([airport(l[0]), airport(l[1])]); })).then(function (p) {
+      var fits = p.map(function (e, k) { return k; }).filter(function (k) { var a = p[k][0], b = p[k][1]; return a && b && !(j.from && mine[k][0] === j.from.code && mine[k][1] === j.to.code) && km(a, here) + km(here, b) <= km(a, b) * 1.25 + 250; });
+      return fits.reduce(function (was, k) {
+        return was.then(function (got) {
+          if (got) return got;
+          var a = p[k][0], b = p[k][1];
+          return get(SB + 'plane-position?flight=' + f + '&ax=' + a[0] + '&ay=' + a[1] + '&bx=' + b[0] + '&by=' + b[1]).then(function (x) {
+            if (!x || x.status !== 'live' || Math.abs(x.at - n.at) > 15 * MIN) return null;
+            return up(k, { on: true, ground: x.ground, at: x.at, type: x.type || n.type, done: Math.round(km(a, [x.lat, x.lng])), left: Math.round(km([x.lat, x.lng], b)), gateAt: gate(x, km([x.lat, x.lng], b)) }, a[4]);
+          });
+        });
+      }, Promise.resolve(null));
+    });
+    function up(k, now, zone) { return Promise.resolve(zone || airport(legs[k][0]).then(function (a) { return a && a[4]; })).then(function (z) { return z ? { i: k, n: now, day: ymd(now.at - (now.done / 850 + .25) * 36e5, z) } : null; }); }
+  }
+  /* when it should be at the gate: the same sum as gateAt in supabase/functions/_shared/air.ts */
+  function gate(x, left) {
+    if (x.ground || !(x.kmh >= 150) || left > 1500 || (x.climbM > 120 && left > 90)) return null;
+    return x.at + ((left > 250 ? left * 60 / Math.max(300, x.kmh) + 9 : left * 60 / 560 + 4) + 8) * MIN;
+  }
+  /* is the plane heard now the flight of the day and part chosen? */
+  function aloft() { return air && air.i === at && !air.n.ground && $('d').value === air.day ? air.n : null; }
   function card(f, j) {
     var a = port.a, b = port.b, c = $('card'); c.textContent = ''; c.hidden = !(a && b); $('when').hidden = false;
     if (c.hidden) return;
-    var pl = el('div', 'plate'), img = new Image(); img.alt = (j && j.airline) || ''; img.src = '/assets/flight/airlines/' + f.slice(0, 2) + '.png'; img.onerror = function () { pl.remove(); }; pl.appendChild(img); c.appendChild(pl);
-    c.appendChild(el('h2', '', a[5] + ' ' + T('to') + ' ' + b[5]));
-    c.appendChild(el('p', '', iso(f.slice(0, 2) + ' ' + f.slice(2)) + ', ' + iso($('a').value) + ' ' + T('to') + ' ' + iso($('b').value)));
-    var n = j && j.now && j.from && j.from.code === $('a').value && j.to.code === $('b').value ? j.now : null, unit = /^en-US/.test(navigator.language || '') || LANG === 'en-GB' ? 'mile' : 'kilometer';
-    if (!n || !n.on) return;
-    var far = function (k) { return new Intl.NumberFormat(LANG, { style: 'unit', unit: unit, maximumFractionDigits: 0 }).format(unit === 'mile' ? k / 1.609344 : k); };
-    if (!n.ground) {
+    var pl = el('div', 'plate'), img = new Image(), many = legs.length > 1; img.alt = (j && j.airline) || ''; img.src = '/assets/flight/airlines/' + f.slice(0, 2) + '.png'; img.onerror = function () { pl.remove(); }; pl.appendChild(img); c.appendChild(pl);
+    if (many) {
+      c.appendChild(el('h2', '', iso(f.slice(0, 2) + ' ' + f.slice(2))));
+      c.appendChild(el('p', '', T('Which part of the flight?')));
+      Promise.all(legs.map(function (l) { return Promise.all([airport(l[0]), airport(l[1])]); })).then(function (p) {
+        legs.forEach(function (l, i) {
+          if (!p[i] || !p[i][0] || !p[i][1]) return;
+          var k = el('button', 'part' + (i === at ? ' on' : '')); k.type = 'button'; k.setAttribute('aria-pressed', i === at);
+          k.appendChild(el('b', '', p[i][0][5] + ' ' + T('to') + ' ' + p[i][1][5]));
+          k.appendChild(el('small', '', iso(l[0]) + ' ' + T('to') + ' ' + iso(l[1]) + (air && air.i === i && !air.n.ground && !aloft() ? ', ' + T('In the air now') : '')));
+          k.onclick = function () { tapped = true; if (!touched) $('d').value = air && air.i === i ? air.day : dayName(0); marks(); part(i).then(function () { card(f, j); look(); }); };
+          rows.appendChild(k);
+        });
+      });
+      var rows = el('div', 'parts'); c.appendChild(rows);
+    } else {
+      c.appendChild(el('h2', '', a[5] + ' ' + T('to') + ' ' + b[5]));
+      c.appendChild(el('p', '', iso(f.slice(0, 2) + ' ' + f.slice(2)) + ', ' + iso($('a').value) + ' ' + T('to') + ' ' + iso($('b').value)));
+    }
+    var x = !typedT && times(), n = aloft(), unit = /^en-US/.test(navigator.language || '') || LANG === 'en-GB' ? 'mile' : 'kilometer';
+    if (x) {
+      var two = el('div', 'clocks');
+      [['Leaves', $('t').value, x.dep, a[4]], ['Lands', $('u').value, x.arr, b[4]]].forEach(function (y) {
+        var e = el('div'); e.appendChild(el('small', '', T(y[0]))); e.appendChild(el('b', '', y[1]));
+        e.appendChild(el('small', '', new Intl.DateTimeFormat(LANG, { timeZone: y[3], weekday: 'short', day: 'numeric', month: 'short' }).format(y[2]))); two.appendChild(e);
+      });
+      c.appendChild(two); c.appendChild(el('p', '', T('Times are local to each airport.')));
+    }
+    if (n) {
+      var far = function (k) { return new Intl.NumberFormat(LANG, { style: 'unit', unit: unit, maximumFractionDigits: 0 }).format(unit === 'mile' ? k / 1.609344 : k); };
       c.appendChild(el('div', 'up', T('In the air now')));
       var bar = el('div', 'bar'), i = el('i'); i.style.width = Math.round(100 * n.done / Math.max(1, n.done + n.left)) + '%'; bar.appendChild(i); c.appendChild(bar);
       c.appendChild(el('p', '', T('{n} flown').replace('{n}', far(n.done)) + ', ' + T('{n} to go').replace('{n}', far(n.left))));
       if (n.gateAt) c.appendChild(el('p', '', T('Should land about {t}, local time').replace('{t}', new Intl.DateTimeFormat('en-GB', { timeZone: b[4], hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).format(Math.round(n.gateAt / 3e5) * 3e5))));
-      // the plane up there now may have left yesterday: the day it left is filled in, unless one was chosen
-      if (!touched) { $('d').value = ymd(n.at - (n.done / 850 + .25) * 36e5, a[4]); marks(); }
     }
-    if (n.type && TYPES[n.type]) c.appendChild(el('p', '', T('Plane') + ': ' + TYPES[n.type]));
+    if (n && n.type && TYPES[n.type]) c.appendChild(el('p', '', T('Plane') + ': ' + TYPES[n.type]));
+  }
+  function part(i) {
+    at = i; $('a').value = legs[i][0]; $('b').value = legs[i][1]; $('t').value = $('u').value = ''; typedT = false; lacking(false);
+    return Promise.all([check('a'), check('b')]);
+  }
+  /* the times of the part and day chosen, if we have them: shown in the card. If not, that is said, and Track works all the same */
+  function lacking(on) { $('none').hidden = !on; $('add').hidden = false; if (port.a && port.b) more(false); }
+  function look() {
+    var f = asked, day = $('d').value, i = at, my = ++turn, old = function () { return my !== turn || f !== asked || day !== $('d').value || i !== at; };
+    if (!f || !day || !legs[i] || !port.a || !port.b || typedT || times()) return Promise.resolve();
+    // the airline's day is the day the first part leaves: a later part can be under the day before
+    return Promise.all([timetable(f, day), i ? timetable(f, dayBefore(day)) : null]).then(function (r) {
+      if (old()) return;
+      var all = [];
+      r.forEach(function (j, k) {
+        if (!j || j.status !== 'schedule') return;
+        if (j.departTime && j.arriveTime && !(j.legs || []).some(function (l) { return l.fromCode === j.fromCode && l.toCode === j.toCode; })) all.push({ fromCode: j.fromCode, toCode: j.toCode, departTime: j.departTime, arriveTime: j.arriveTime, date: k ? dayBefore(day) : day });
+        all = all.concat(j.legs || []);
+      });
+      all = all.filter(function (l) { return l.fromCode && l.toCode && l.departTime && l.arriveTime; });
+      var hit = all.filter(function (l) { return l.date === day && pair([l.fromCode, l.toCode]); })[0];
+      // the airline's own answer for that day beats the free list, which can be out of date
+      var other = all.filter(function (l) { return l.date === day && !legs.some(function (x) { return x[0] === l.fromCode && x[1] === l.toCode; }); });
+      if (!hit && other.length && !tapped && !(chose && chose.f === f)) { legs = other.map(function (l) { return [l.fromCode, l.toCode]; }); air = null; return part(0).then(function () { card(f, info); return look(); }); }
+      if (hit) {
+        // the plane up there now can't be the one that leaves tonight: it left the day before
+        if (!touched && air && air.i === i && !air.n.ground && air.day === day && moment(day, hit.departTime, port.a[4]) > Date.now() + 30 * MIN) { air.day = dayBefore(day); $('d').value = air.day; marks(); card(f, info); return look(); }
+        $('t').value = hit.departTime; $('u').value = hit.arriveTime;
+      }
+      card(f, info); lacking(!hit);
+    });
   }
 
   function free(path) { return fetch('https://api.adsbdb.com/v0/' + path, { referrerPolicy: 'no-referrer' }).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }); }
@@ -73,52 +168,21 @@
     var k = f + '|' + day;
     if (days[k]) return days[k];
     var key = 'sb_publishable_uOxstpHWaiYEhRUnmKY4hg_o_30iq0U';
-    return days[k] = fetch('https://yfupehkygkkccybefuam.supabase.co/functions/v1/flight-status?mode=schedule&free=1&flight=' + f + '&date=' + day, { headers: { apikey: key, Authorization: 'Bearer ' + key } })
-      .then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; });
+    return days[k] = fetch(SB + 'flight-status?mode=schedule&free=1&flight=' + f + '&date=' + day, { headers: { apikey: key, Authorization: 'Bearer ' + key } })
+      .then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }).then(function (j) { if (!j) delete days[k]; return j; });
   }
-  /* no times known, but the plane is up there now: followed by its real position alone. When it left is not shown (e=1) */
-  function flying(f, day) {
-    return number(f).then(function (j) {
-      if (j && j.now) return j;
-      // the free service sometimes has nothing for a moment: once more, past any kept answer
-      return new Promise(function (go) { setTimeout(go, 1500); }).then(function () { return get(SB + 'plane-position?mode=number&flight=' + f + '&r=' + Date.now()); }).then(function (x) { return x && x.now ? x : j; });
-    }).then(function (j) {
-      var n = j && j.now, a = $('a').value.trim().toUpperCase(), b = $('b').value.trim().toUpperCase();
-      if (!n || !n.on || n.ground || !port.a || !port.b || !j.from || j.from.code !== a || j.to.code !== b) return null;
-      var left = n.at - (n.done / 850 + .25) * 36e5;
-      if (day !== ymd(left, port.a[4])) return null;
-      return { f: f, a: a, b: b, t: Math.round(left / MIN) * MIN, u: Math.round((n.gateAt || n.at + (n.left / 850 + .3) * 36e5) / MIN) * MIN, p: port.a[5], q: port.b[5], z: port.a[4], w: 1, e: 1 };
-    });
-  }
-  function more(on) { $('more').hidden = !on; }
-  /* one number, two flights (QF1: Sydney to Singapore, then on to London): which one? */
-  function pick(legs) {
-    return Promise.all(legs.map(function (l) { return Promise.all([airport(l.fromCode), airport(l.toCode)]); })).then(function (p) {
-      return new Promise(function (done) {
-        $('legs').textContent = ''; say('Which part of the flight?'); $('card').hidden = true;
-        legs.forEach(function (l, i) {
-          if (!p[i][0] || !p[i][1]) return;
-          var b = document.createElement('button'), n = document.createElement('b'), s = document.createElement('small');
-          b.type = 'button'; b.className = 'leg'; n.textContent = p[i][0][5] + ' ' + T('to') + ' ' + p[i][1][5];
-          s.textContent = new Intl.DateTimeFormat(LANG, { timeZone: 'UTC', weekday: 'short', day: 'numeric', month: 'short' }).format(Date.parse(l.date + 'T12:00:00Z')) + ', ' + l.departTime + ' - ' + l.arriveTime;
-          b.appendChild(n); b.appendChild(s); b.onclick = function () { $('legs').textContent = ''; say(''); done(l); }; $('legs').appendChild(b);
-        });
-      });
-    });
-  }
-  function fill(l) { $('a').value = l.fromCode; $('b').value = l.toCode; if (l.date) $('d').value = l.date; if (l.departTime && l.arriveTime) { $('t').value = l.departTime; $('u').value = l.arriveTime; } return Promise.all([check('a'), check('b')]); }
+  function more(on, known) { $('more').hidden = !on; $('fromto').hidden = !!known; }
 
   // codes several airlines share: the one people mean (the same list as supabase/functions/plane-position)
   var MAIN = { "4C": "ARE", "4Y": "OCN", "5Y": "GTI", "7C": "JJA", "7G": "SFJ", "AD": "AZU", "AF": "AFR", "AZ": "ITY", "B8": "ERT", "BF": "FBU", "BX": "ABL", "CA": "CCA", "CV": "CLX", "D7": "XAX", "D8": "NSZ", "EC": "EJU", "FY": "FFM", "G3": "GLO", "GF": "GFA", "GL": "GRL", "GR": "AUR", "J9": "JZR", "JJ": "TAM", "JX": "SJX", "LH": "DLH", "LX": "SWR", "MH": "MAS", "MM": "APJ", "MS": "MSR", "MX": "MXY", "NZ": "ANZ", "OB": "BOV", "OD": "MXD", "OZ": "AAR", "PC": "PGT", "PK": "PIA", "PO": "PAC", "QF": "QFA", "QG": "CTV", "QS": "TVS", "SA": "SAA", "SN": "BEL", "SQ": "SIA", "SU": "AFL", "TB": "TUB", "TH": "RMY", "TN": "THT", "TO": "TVF", "TR": "TGW", "TW": "TWB", "VJ": "VJC", "W6": "WZZ", "WK": "EDW", "WY": "OMA", "X3": "TUI", "YP": "APZ", "Z2": "APG", "ZE": "ESR" };
   // chosen between two cities: that part of the flight is the one shown (BA15 also goes on to Sydney)
-  var asked = '', routes = {}, chose = null, busy = Promise.resolve();
+  var asked = '', routes = {}, chose = null, info = null, busy = Promise.resolve();
   function route() {
     var f = flightNo();
     if (!f) return Promise.resolve();
     if (f === asked) return busy; // still looking: Track waits for it
-    asked = f; $('legs').textContent = ''; $('t').value = $('u').value = '';
-    $('card').hidden = true;
-    var all = null;
+    asked = f; $('t').value = $('u').value = ''; typedT = tapped = false; legs = []; at = 0; air = info = null; port.a = port.b = null;
+    $('card').hidden = $('none').hidden = $('more').hidden = true; say('Finding your flight…');
     routes[f] = routes[f] || number(f).then(function (x) {
       if (x && x.from && x.to) return { response: { flightroute: { origin: { iata_code: x.from.code }, destination: { iata_code: x.to.code } } } };
       return free('callsign/' + f);
@@ -132,14 +196,24 @@
         return l.length ? free('callsign/' + l[0].icao + f.slice(2)) : null;
       });
     });
-    return busy = Promise.all([routes[f], number(f)]).then(function (both) {
+    return busy = Promise.all([routes[f], number(f), stops(f)]).then(function (all) {
       if (asked !== f) return;
-      var j = both[0]; all = both[1]; $('when').hidden = false;
+      var j = all[0]; info = all[1]; $('when').hidden = false;
       var r = j && j.response && j.response.flightroute, o = r && r.origin && r.origin.iata_code, d = r && r.destination && r.destination.iata_code;
       if (chose && chose.f === f) { o = chose.a; d = chose.b; }
-      if (!o || !d) { delete routes[f]; $('a').value = $('b').value = ''; port.a = port.b = null; $('ah').textContent = $('bh').textContent = ''; return; }
-      $('a').value = o; $('b').value = d;
-      return Promise.all([check('a'), check('b')]).then(function () { if (asked === f) card(f, all); });
+      if (!r) delete routes[f];
+      legs = partsOf(all[2], o, o && d);
+      if (!legs.length) { $('a').value = $('b').value = ''; $('ah').textContent = $('bh').textContent = ''; say("We couldn't find that flight. Type the airport codes from your booking.", true); more(true); return; }
+      return plane(f, info).then(function (got) {
+        if (asked !== f) return;
+        air = got;
+        // the part somebody picked between two cities, else the one it is flying now, else the first
+        legs.forEach(function (l, i) { if (chose && chose.f === f && l[0] === o) at = i; });
+        if (air && !air.n.ground && !(chose && chose.f === f)) at = air.i;
+        // the plane up there now may have left yesterday: the day it left is filled in, unless one was chosen
+        if (!touched && air && air.i === at && !air.n.ground) { $('d').value = air.day; marks(); }
+        return part(at).then(function () { if (asked !== f) return; say(''); if (!port.a || !port.b) { more(true); return; } card(f, info); return look(); });
+      });
     });
   }
 
@@ -228,7 +302,7 @@
 
   function saved() { try { var l = JSON.parse(localStorage.getItem(SAVED) || '[]'); return Array.isArray(l) ? l.filter(function (x) { return x && x.f && x.u > Date.now() - 2 * 864e5; }) : []; } catch (e) { return []; } }
   function keep(l) { try { localStorage.setItem(SAVED, JSON.stringify(l.slice(0, 12))); } catch (e) {} }
-  function link(x) { return '/flight/?f=' + x.f + '&a=' + x.a + '&b=' + x.b + '&t=' + Math.round(x.t / MIN).toString(36) + '&u=' + Math.round(x.u / MIN).toString(36) + '&w=' + (x.w === 1 ? 1 : 2) + (x.e ? '&e=1' : ''); }
+  function link(x) { return x.n ? '/flight/?n=' + x.f + '&a=' + x.a + '&b=' + x.b + '&d=' + x.d : '/flight/?f=' + x.f + '&a=' + x.a + '&b=' + x.b + '&t=' + Math.round(x.t / MIN).toString(36) + '&u=' + Math.round(x.u / MIN).toString(36) + '&w=' + (x.w === 1 ? 1 : 2) + (x.e ? '&e=1' : ''); }
   var FREE = 2, COUNT = 'stayodds-live-flights';
   /* is this one of the month's live flights? */
   function live(x) {
@@ -246,7 +320,7 @@
     l.forEach(function (x) {
       var row = document.createElement('div'), a = document.createElement('a'), pl = document.createElement('span'), img = new Image(), s = document.createElement('span'), b = document.createElement('b'), sm = document.createElement('small'), del = document.createElement('button');
       row.className = 'mine'; a.href = link(x); pl.className = 'plate'; img.alt = ''; img.src = '/assets/flight/airlines/' + x.f.slice(0, 2) + '.png'; img.onerror = function () { pl.remove(); }; pl.appendChild(img);
-      b.textContent = x.p + ' ' + T('to') + ' ' + x.q; sm.textContent = x.f.slice(0, 2) + ' ' + x.f.slice(2) + ', ' + new Intl.DateTimeFormat(LANG, { timeZone: x.z, weekday: 'short', day: 'numeric', month: 'short', hour: x.e ? undefined : '2-digit', minute: x.e ? undefined : '2-digit' }).format(x.t);
+      b.textContent = x.p + ' ' + T('to') + ' ' + x.q; sm.textContent = x.f.slice(0, 2) + ' ' + x.f.slice(2) + ', ' + new Intl.DateTimeFormat(LANG, { timeZone: x.z, weekday: 'short', day: 'numeric', month: 'short', hour: x.e || x.n ? undefined : '2-digit', minute: x.e || x.n ? undefined : '2-digit' }).format(x.t);
       s.appendChild(b); s.appendChild(sm); a.appendChild(pl); a.appendChild(s);
       del.type = 'button'; del.textContent = '×'; del.setAttribute('aria-label', T('Remove') + ' ' + x.f); del.onclick = function () { keep(saved().filter(function (y) { return !same(x, y); })); list(); };
       row.appendChild(a); row.appendChild(del); $('list').appendChild(row);
@@ -258,18 +332,18 @@
     var f = flightNo();
     if (!f) { say("That flight number doesn't look right. Try one like BA 117.", true); $('f').focus(); return; }
     say('Finding your flight…');
-    route().then(function () { return Promise.all([check('a'), check('b')]); }).then(function () {
-      if (times() || !$('d').value) return;
-      return timetable(f, $('d').value).then(function (j) {
-        if (!j || j.status !== 'schedule' || !j.fromCode || !j.toCode) return;
-        return j.legs && j.legs.length > 1 ? pick(j.legs).then(fill) : fill(j);
-      });
-    }).then(function () { return times() ? null : flying(f, $('d').value); }).then(function (up) {
-      if (up) { keep([up].concat(saved().filter(function (y) { return !(y.f === f && (y.e || same(y, up))); }))); location.href = link(up); return; }
-      if (!port.a || !port.b || !times()) more(true);
-      if (!port.a || !port.b) { say("We couldn't find that flight. Type the airport codes from your booking.", true); $(port.a ? 'b' : 'a').focus(); return; }
-      var miss = ['d', 't', 'u'].filter(function (i) { return !$(i).value; })[0];
-      if (miss) { say(miss === 'd' ? 'Add the date and both times from your booking.' : "There may be no flight on this date. Try another date, or add the times from your booking.", true); $(miss).focus(); return; }
+    route().then(function () { return Promise.all([check('a'), check('b')]); }).then(look).then(function () {
+      say('');
+      if (!port.a || !port.b) { more(true); say("We couldn't find that flight. Type the airport codes from your booking.", true); $(port.a ? 'b' : 'a').focus(); return; }
+      if (!$('d').value) { say('Add the date and both times from your booking.', true); $('d').focus(); return; }
+      // no times: the route is enough. The page shows it on the map, and the plane as soon as it is heard (Oliver, 28 Dec 2026)
+      if (!$('t').value && !$('u').value) {
+        var noon = moment($('d').value, '12:00', port.a[4]);
+        var bare = { n: 1, f: f, a: $('a').value.trim().toUpperCase(), b: $('b').value.trim().toUpperCase(), d: $('d').value, t: noon, u: noon + 36 * 36e5, p: port.a[5], q: port.b[5], z: port.a[4] };
+        keep([bare].concat(saved().filter(function (y) { return !(y.f === f && y.a === bare.a && (y.e || same(y, bare))); }))); location.href = link(bare); return;
+      }
+      var miss = ['t', 'u'].filter(function (i) { return !$(i).value; })[0];
+      if (miss) { more(true, true); say('Add the date and both times from your booking.', true); $(miss).focus(); return; }
       var x = times();
       if (!x) { say("Those times don't fit this route. Check them with your booking.", true); return; }
       var one = { f: f, a: $('a').value.trim().toUpperCase(), b: $('b').value.trim().toUpperCase(), t: x.dep, u: x.arr, p: port.a[5], q: port.b[5], z: port.a[4] };
@@ -279,23 +353,24 @@
       location.href = link(one);
     });
   });
+  $('add').onclick = function () { $('add').hidden = true; more(true, true); $('t').focus(); };
   $('city').onclick = function () { var on = $('bycity').hidden; $('bycity').hidden = !on; $('city').setAttribute('aria-expanded', on); if (on) $('ca').focus(); };
   ['ca', 'cb'].forEach(function (i) { $(i).addEventListener('input', function () { ends[i] = null; $('nums').textContent = ''; $(i + 'h').textContent = ''; suggest(i); }); $(i).addEventListener('keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); var b = $(i + 's').querySelector('button'); if (b) b.click(); } }); });
   $('f').addEventListener('change', route);
   // no need to press anything: half a second after the last letter the flight shows by itself
   var wait = 0;
   $('f').addEventListener('input', function () {
-    clearTimeout(wait); say('');
-    if (flightNo() !== asked) { $('card').hidden = true; asked = ''; $('a').value = $('b').value = ''; port.a = port.b = null; if (!touched) { $('d').value = dayName(0); marks(); } }
+    clearTimeout(wait);
+    if (flightNo() !== asked) { say(''); $('card').hidden = $('none').hidden = $('more').hidden = true; asked = ''; $('a').value = $('b').value = ''; port.a = port.b = null; if (!touched) { $('d').value = dayName(0); marks(); } }
     if (flightNo()) wait = setTimeout(route, 500);
   });
   document.querySelectorAll('.day').forEach(function (b, i) { b.onclick = function () { $('d').value = dayName(i); $('d').dispatchEvent(new Event('change')); }; });
   ['a', 'b'].forEach(function (i) { $(i).addEventListener('input', function () { check(i); }); });
-  ['d', 't', 'u'].forEach(function (i) { $(i).addEventListener('input', preview); });
+  ['t', 'u'].forEach(function (i) { $(i).addEventListener('input', function () { typedT = true; preview(); }); });
   // another day: its own times
-  $('d').addEventListener('change', function () { touched = true; marks(); $('legs').textContent = ''; $('t').value = $('u').value = ''; });
+  $('d').addEventListener('change', function () { touched = true; marks(); $('t').value = $('u').value = ''; typedT = false; if (asked && legs.length && port.a && port.b) { lacking(false); card(asked, info); look(); } });
   $('d').value = dayName(0); marks();
-  (CODES.indexOf(LANG) < 0 ? Promise.resolve() : get('/assets/flight/words.json?v=9').then(function (d) {
+  (CODES.indexOf(LANG) < 0 ? Promise.resolve() : get('/assets/flight/words.json?v=14').then(function (d) {
     W = (d && d[LANG]) || {}; document.documentElement.lang = LANG; if (LANG === 'ar' || LANG === 'fa') document.documentElement.dir = 'rtl';
     document.title = T('Track a flight') + ' · StayOdds'; document.querySelectorAll('[data-t]').forEach(function (e) { e.textContent = T(e.textContent.trim()); });
   })).then(function () {
