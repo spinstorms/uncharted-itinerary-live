@@ -484,10 +484,36 @@ def _unbacked_verdict(r: dict[str, Any]) -> bool:
             and "youtube.com/watch" not in str(r.get("source_url") or "") and "youtu.be/" not in str(r.get("source_url") or ""))
 
 
+def _with_editorial_overlay(table: str, rows: list[dict[str, Any]], select: str) -> list[dict[str, Any]]:
+    """Checked additions and removals kept in the repo (data/editorial-overlay.json), so nothing has to be written to
+    Supabase: "add" holds written reviews (editorial_ratings rows), "remove" holds wrong YouTube matches (property id ->
+    video ids). A review without a printed score has normalized_100 null and never counts in a score. A publication
+    already listed for a hotel is not added again."""
+    overlay = _load_json("editorial-overlay.json")
+    if table == "youtube_reviews":
+        wrong = (overlay.get("remove") or {}).get(table) or {}
+        return [r for r in rows if not any(v in str(r.get("source_url") or "") for v in wrong.get(r.get("property_id")) or [])]
+    if table != "editorial_ratings" or select != "*":
+        return rows
+
+    def keys(r: dict[str, Any]) -> set[tuple[str, str]]:
+        host = urlparse(str(r.get("source_url") or "")).netloc.lower().removeprefix("www.")
+        return {(r["property_id"], host), (r["property_id"], str(r.get("source_name") or "").strip().lower())}
+
+    have = {k for r in rows for k in keys(r)}
+    out = list(rows)
+    for r in (overlay.get("add") or {}).get(table) or []:
+        if not keys(r) & have:
+            have |= keys(r)
+            out.append(r)
+    return out
+
+
 def sb_get_all(sb_url: str, key: str, table: str, select: str = "*") -> list[dict[str, Any]]:
     rows = _sb_get_all_cached(sb_url, key, table, select)
     if table == "editorial_ratings":
         rows = [r for r in rows if not _unbacked_verdict(r)]
+    rows = _with_editorial_overlay(table, rows, select)
     if table == "properties":
         # Oliver 22 Dec 2026: Street View faced the back of the Four Seasons Bangkok because its pin was 200 m off.
         # Checked pin fixes live in data/pin-overrides.json (Supabase writes are on hold), for the site and the apps.
