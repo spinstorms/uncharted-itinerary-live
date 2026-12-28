@@ -8441,3 +8441,6 @@ html.yt-modal-open { overflow: hidden; }
   .site-header.stayodds-site-header .stayodds-clean-nav a.nav-uncharted-pill { display: none; }
   .site-header.stayodds-site-header .stayodds-brand-by { display: none; }
 }
+
+/* phones: the site name takes two lines, so Subscribe never covers it (28 Dec 2026) */
+@media (max-width:480px){.brand-text{min-width:0}.brand-name{white-space:normal;font-size:15px;line-height:1.12}.brand-sub{display:none}}

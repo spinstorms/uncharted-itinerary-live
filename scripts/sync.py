@@ -901,7 +901,7 @@ def our_site_links() -> list:
         total = int(json.loads((ROOT / "data" / "stayodds-index.json").read_text()).get("totalProperties") or 0)
     except Exception:
         total = 0
-    count = f"{total // 100 * 100:,}+" if total >= 200 else "thousands of"
+    count = f"over {total // 1000 * 1000:,}" if total >= 1000 else "thousands of"  # "over 4,000", never a pinned number (Oliver)
     base = {"source": "site", "section": "From us", "featured": False, "category": "Our sites", "promoCode": "",
             "inCurated": False, "mentionedIn": []}
     return [

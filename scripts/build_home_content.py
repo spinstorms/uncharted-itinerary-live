@@ -49,8 +49,8 @@ CSS = """<style id="home-content-css">
 .hc-all:hover{text-decoration:underline}
 .hc-reviews{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:20px}
 .hc-rev{display:flex;flex-direction:column;background:#fff;border:1px solid #ece0d3;border-radius:20px;overflow:hidden;box-shadow:0 8px 22px rgba(31,26,22,.06)}
-.hc-rev .ph{position:relative;aspect-ratio:16/9;background:#eadfd3}
-.hc-rev .ph img{width:100%;height:100%;object-fit:cover;display:block}
+.hc-rev .ph{position:relative;aspect-ratio:16/9;background:#eadfd3;overflow:hidden}
+.hc-rev .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
 .hc-rev .sc{position:absolute;right:12px;top:12px;background:#fff;color:#c2410c;font-weight:800;font-size:15px;border-radius:999px;padding:5px 12px;box-shadow:0 4px 12px rgba(0,0,0,.15)}
 .hc-rev .tx{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
 .hc-rev .where{font-size:12.5px;font-weight:700;color:#e8501a;text-transform:uppercase;letter-spacing:.05em}
@@ -235,7 +235,7 @@ def intro_html() -> str:
     qr = (
         f'<a class="hc-qr" href="{APP_URL}" aria-label="Download the StayOdds app">'
         '<img src="/assets/stayodds-app-qr.png" alt="QR code: download the StayOdds app" width="132" height="132" loading="lazy">'
-        '<span class="t"><b>Download the StayOdds app</b><small>Scan with your phone camera. Free on iPhone, iPad, Mac and Apple Watch.</small></span></a>'
+        '<span class="t"><b>Download the StayOdds app</b><small>Scan with your phone camera. Free on iPhone, iPad, Mac, Apple Watch and Android.</small></span></a>'
         f'<a class="hc-app-btn" href="{APP_URL}">Download the StayOdds app &rarr;</a>'
     )
     return (

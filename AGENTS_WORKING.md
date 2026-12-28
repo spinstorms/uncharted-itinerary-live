@@ -15,6 +15,8 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 ## Now
 
+- 2026-12-28 20:30 · Claude Code (Mac) "stayodds app": DONE Deals page with the app's own pictures (assets/links.js, links/index.html, assets/deals/at/), home page cards level, phone header, "over 4,000" on the deals page. Files free
+
 - 2026-12-28 14:20 · Claude Code (Mac) "stayodds app": Android 1.7.12. stayscore-app: components/HomeFull.tsx, WideHome.tsx, lib/widgetSync.ts, liveFlight.ts, planePhotos.ts, flightBoardWidget.ts, modules/stayodds-widget-bridge, targets/*, plugins, promo-artwork/play-next. Website: supabase/functions/live-activity-push, privacy/index.html
 
 - 2026-12-28 13:05 · cloud scheduled task "Google Play check": DONE. 1.6.9 (with Wear OS) is live on Google Play; app page, guide and press kit say out now. Files free

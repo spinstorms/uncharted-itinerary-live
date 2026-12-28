@@ -216,7 +216,6 @@ const SHELVES = [
   { id: "other", title: "Other perks", sub: "Useful offers that aren't about travel.", test: () => true },
 ];
 const OWN_SITE = /(^|\/\/)([a-z0-9-]+\.)?(uncharteditinerary\.com|stayodds\.com)(\/|$)/i;
-const MONO_COLOURS = ["#E8501A", "#1F3A5F", "#0F766E", "#7C3AED", "#B45309", "#BE185D", "#334155"];
 
 // "Agoda Hotel Partner (via Travelpayouts)" reads like our admin notes: show the plain name to visitors
 function cleanTitle(t) {
@@ -227,11 +226,129 @@ function cleanTitle(t) {
     .trim();
 }
 
-function monogram(title) {
-  const t = String(title || "?").replace(/^the\s+/i, "");
-  let h = 0;
-  for (const ch of t) h = (h * 31 + ch.charCodeAt(0)) >>> 0;
-  return { letter: (t.match(/[A-Za-z0-9]/) || ["?"])[0].toUpperCase(), colour: MONO_COLOURS[h % MONO_COLOURS.length] };
+// The same pictures as the Deals tab in the app (Oliver, 28 Dec 2026: "you can use the same icons or the same logos as you're using
+// on the app"). bg = a real place or hotel (assets/deals/at), pic = the maker's own product picture (assets/deals, sources in SOURCES.json).
+// Written from components/DealWall.tsx in the app; a new deal with no picture yet gets a plain card with its name.
+const FACES = {
+  "sheet-1": {"n": "Holafly", "s": "Unlimited phone data", "bg": "hong-kong"},
+  "trending-5": {"n": "Airalo", "s": "Phone data in 200+ places", "bg": "japan"},
+  "trending-22": {"n": "Saily", "s": "Phone data by Nord Security", "bg": "singapore"},
+  "trending-8": {"n": "Klook", "s": "Transfers and day trips", "bg": "vietnam"},
+  "trending-7": {"n": "GetYourGuide", "s": "Tours and tickets", "bg": "peru"},
+  "trending-9": {"n": "Viator", "s": "Tours by Tripadvisor", "bg": "egypt"},
+  "trending-10": {"n": "Wise", "s": "Spend at the real rate", "bg": "thailand"},
+  "sheet-2": {"n": "Amex Gold", "s": "Bonus points", "bg": "capella-hanoi"},
+  "sheet-3": {"n": "Bonvoy debit card", "s": "Up to 2,000 bonus points", "bg": "st-regis-maldives"},
+  "trending-1": {"n": "Booking.com", "s": "Hotels", "bg": "belmond-caruso-amalfi"},
+  "trending-2": {"n": "Agoda", "s": "Hotels, strong in Asia", "bg": "six-senses-yao-noi"},
+  "trending-3": {"n": "Trip.com", "s": "Hotels and flights", "bg": "joali-maldives"},
+  "trending-4": {"n": "Expedia", "s": "Hotels and flights", "bg": "argos-in-cappadocia"},
+  "trending-34": {"n": "Hotels.com", "s": "Hotels and resorts", "bg": "sofitel-legend-old-cataract-aswan"},
+  "trending-35": {"n": "Kiwi.com", "s": "Flights", "bg": "norway"},
+  "sheet-8": {"n": "Luna Ultra", "s": "Insta360, standard kit", "bg": "japan", "pic": 1},
+  "sheet-9": {"n": "Luna Ultra", "s": "Creator kit, black", "bg": "italy", "pic": 1},
+  "sheet-10": {"n": "Luna Ultra", "s": "Creator kit, white", "bg": "morocco", "pic": 1},
+  "sheet-11": {"n": "Wide lens", "s": "For the Luna Ultra", "bg": "new-zealand", "pic": 1},
+  "sheet-12": {"n": "Battery handle", "s": "For the Luna Ultra", "bg": "turkey", "pic": 1},
+  "sheet-13": {"n": "Osmo Pocket 4P", "s": "DJI vlog combo", "bg": "france", "pic": 1},
+  "sheet-14": {"n": "Osmo Pocket 4P", "s": "DJI, pearl white", "bg": "greece", "pic": 1},
+  "trending-11": {"n": "Osmo Pocket 3", "s": "DJI creator combo", "bg": "portugal", "pic": 1},
+  "trending-32": {"n": "Drone and card", "s": "DJI Mini 4 Pro, SanDisk", "bg": "norway", "pic": 1},
+  "trending-33": {"n": "Mic Mini 2", "s": "DJI wireless mic", "bg": "jamaica", "pic": 1},
+  "trending-12": {"n": "AirTags", "s": "Find your bags, pack of 4", "bg": "united-kingdom", "pic": 1},
+  "trending-13": {"n": "AirFly Pro", "s": "Your earbuds on the plane", "bg": "iceland", "pic": 1},
+  "trending-14": {"n": "3-in-1 charger", "s": "Anker, folds flat", "bg": "singapore", "pic": 1},
+  "trending-15": {"n": "Power bank", "s": "Anker, fine on planes", "bg": "south-korea", "pic": 1},
+  "trending-16": {"n": "Travel adapter", "s": "One plug for everywhere", "bg": "thailand", "pic": 1},
+  "trending-17": {"n": "Headphones", "s": "Sony or Bose", "bg": "switzerland", "pic": 1},
+  "trending-18": {"n": "Earplugs", "s": "Loop, for sleeping", "bg": "sri-lanka", "pic": 1},
+  "trending-19": {"n": "Neck pillow", "s": "Trtl, for the flight", "bg": "canada", "pic": 1},
+  "trending-24": {"n": "Packing cubes", "s": "Peak Design", "bg": "austria", "pic": 1},
+  "trending-25": {"n": "Carry-on case", "s": "Antler, Level8, Samsonite", "bg": "spain", "pic": 1},
+  "trending-26": {"n": "Sunscreen", "s": "Stream2Sea or Sun Bum", "bg": "maldives", "pic": 1},
+  "trending-27": {"n": "Bug spray", "s": "No DEET", "bg": "vietnam", "pic": 1},
+  "trending-28": {"n": "Dry bag", "s": "10 litres, floating pouch", "bg": "french-polynesia", "pic": 1},
+  "trending-29": {"n": "Steamer", "s": "Small, works anywhere", "bg": "indonesia", "pic": 1},
+  "trending-30": {"n": "Luggage scale", "s": "Hangs from your hand", "bg": "united-states", "pic": 1},
+  "trending-31": {"n": "Kindle and wallet", "s": "Waterproof Paperwhite", "bg": "seychelles", "pic": 1},
+  "sheet-4": {"n": "Fuse Energy", "s": "£100 credit, UK"},
+  "sheet-5": {"n": "Epidemic Sound", "s": "Music for films, free trial"},
+  "sheet-6": {"n": "TubeBuddy", "s": "Grow on YouTube"},
+  "sheet-7": {"n": "Freetrade", "s": "Free share, £3 to £200"}
+};
+
+// the live sheet numbers its rows by position, so a deal is found by its name, never by its number
+const titleKey = (t) => String(t || "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+const OWN_FACES = {
+  "stayodds": { n: "StayOdds", s: "Hotel scores and flights", bg: "st-regis-maldives" },
+  "stayodds iphone app": { n: "The StayOdds app", s: "iPhone, iPad and Android", bg: "french-polynesia" },
+  "our hotel map": { n: "Our hotel map", s: "Everywhere we have stayed", bg: "indonesia" },
+  "travel camera comparison": { n: "Travel cameras", s: "The ones we film with", bg: "iceland", pic: "sheet-13" },
+};
+const FACE_BY_TITLE = {
+  "holafly unlimited travel esim": "sheet-1",
+  "american express preferred rewards gold uk": "sheet-2",
+  "marriott bonvoy currensea debit card": "sheet-3",
+  "insta360 luna ultra standard kit": "sheet-8",
+  "fuse energy uk": "sheet-4",
+  "epidemic sound royalty free travel music": "sheet-5",
+  "tubebuddy youtube seo growth": "sheet-6",
+  "freetrade commission free investing": "sheet-7",
+  "insta360 luna ultra creator kit black": "sheet-9",
+  "insta360 luna ultra creator kit white": "sheet-10",
+  "insta360 luna ultra wide angle lens": "sheet-11",
+  "insta360 luna ultra battery handle": "sheet-12",
+  "dji osmo pocket 4p vlog combo dual lens vlog camera cinematic 4k": "sheet-13",
+  "dji osmo pocket 4p vlog combo pearl white dual lens vlog cinematic 4k": "sheet-14",
+  "booking com via travelpayouts": "trending-1",
+  "agoda hotel partner via travelpayouts": "trending-2",
+  "trip com hotels flights": "trending-3",
+  "expedia hotels com partner program": "trending-4",
+  "airalo global regional esim": "trending-5",
+  "getyourguide partner program": "trending-7",
+  "klook travel activities transfers": "trending-8",
+  "viator tripadvisor experiences": "trending-9",
+  "wise multi currency travel card": "trending-10",
+  "dji osmo pocket 3 creator combo": "trending-11",
+  "apple airtag 4 pack luggage trackers": "trending-12",
+  "twelve south airfly pro flight bluetooth adapter": "trending-13",
+  "anker maggo qi2 3 in 1 foldable travel charger": "trending-14",
+  "anker prime 20 000mah airline safe power bank": "trending-15",
+  "universal gan travel adapter usb c pd 65w": "trending-16",
+  "sony wh 1000xm5 bose quietcomfort ultra": "trending-17",
+  "loop quiet 2 switch travel earplugs": "trending-18",
+  "trtl travel pillow plus ergonomic neck pillow": "trending-19",
+  "saily esim by nord security": "trending-22",
+  "peak design packing cubes travel tech pouch": "trending-24",
+  "antler level8 samsonite carry on suitcase": "trending-25",
+  "reef safe sunscreen stream2sea sun bum": "trending-26",
+  "deet free tropical mosquito repellent incognito picaridin": "trending-27",
+  "waterproof 10l dry bag floating phone pouch": "trending-28",
+  "dual voltage compact travel steamer": "trending-29",
+  "digital hanging luggage scale": "trending-30",
+  "kindle paperwhite waterproof bellroy travel wallet": "trending-31",
+  "sandisk extreme pro microsd dji mini 4 pro drone": "trending-32",
+  "dji mic mini 2 wireless microphone": "trending-33",
+  "hotels com hotels resorts": "trending-34",
+  "kiwi com flights": "trending-35"
+};
+const faceOf = (deal) => FACES[faceId(deal)] || OWN_FACES[titleKey(deal.title)];
+const faceId = (deal) => FACE_BY_TITLE[titleKey(deal.title)] || "";
+
+function face(deal) {
+  const id = faceId(deal), f = faceOf(deal);
+  const name = f ? f.n : cleanTitle(deal.title);
+  const line = f ? f.s : deal.badge || "";
+  const bg = f && f.bg ? `<img class="dl-bg" src="/assets/deals/at/${f.bg}.webp" alt="" loading="lazy" width="720" height="450" />` : "";
+  const pic = f && f.pic ? `<img class="dl-pic" src="/assets/deals/${f.pic === 1 ? id : f.pic}.webp" alt="${escapeHtml(cleanTitle(deal.title))}" loading="lazy" />` : "";
+  const kind = pic ? "is-thing" : bg ? "is-place" : "is-plain";
+  return `<a class="dl-face ${kind}" href="${escapeHtml(deal.url)}" target="_blank" rel="sponsored noopener noreferrer">${bg}${pic}<span class="dl-name"><b>${escapeHtml(name)}</b><small>${escapeHtml(line)}</small></span></a>`;
+}
+
+// the full name only where it says more than the picture does, so a card never says "Agoda" twice
+function fullTitle(deal) {
+  const f = faceOf(deal), full = cleanTitle(deal.title);
+  return f && full.length > f.n.length + 12 ? `<h3>${escapeHtml(full)}</h3>` : "";
 }
 
 function seenIn(deal) {
@@ -241,37 +358,18 @@ function seenIn(deal) {
   return `<a class="dl-seen" href="https://www.youtube.com/watch?v=${encodeURIComponent(m.id)}" target="_blank" rel="noopener noreferrer">▶ Seen in: ${escapeHtml(m.title.length > 54 ? m.title.slice(0, 54) + "…" : m.title)}${more}</a>`;
 }
 
-function renderTicket(deal) {
-  const mono = monogram(deal.title);
-  return `
-    <article class="dl-ticket">
-      <div class="dl-ticket-top">
-        <span class="dl-mono" style="background:${mono.colour}">${escapeHtml(mono.letter)}</span>
-        <div>
-          <div class="dl-ticket-benefit">${escapeHtml(deal.badge || "Offer code")}</div>
-          <div class="dl-ticket-title">${escapeHtml(deal.title)}</div>
-        </div>
-      </div>
-      <hr />
-      <div class="dl-code"><code>${escapeHtml(deal.promoCode)}</code><button class="dl-copy" data-copy-code="${escapeHtml(deal.promoCode)}">Copy</button></div>
-      <a class="dl-ticket-link" href="${escapeHtml(deal.url)}" target="_blank" rel="sponsored noopener noreferrer">${escapeHtml(deal.buttonLabel || "Use code")} ↗</a>
-    </article>`;
-}
-
 function renderRow(deal) {
-  const mono = monogram(deal.title);
-  const cta = deal.promoCode ? "Use code" : deal.section === "Shopping & Gear" ? "See it" : "Get offer";
+  const cta = OWN_SITE.test(deal.url || "") || deal.category === "Our sites" ? "Open" : deal.promoCode ? "Use code" : deal.section === "Shopping & Gear" ? "See it" : "Get offer";
   return `
     <article class="dl-card">
-      <div class="dl-card-top">
-        <span class="dl-mono" style="background:${mono.colour}" aria-hidden="true">${escapeHtml(mono.letter)}</span>
-        ${deal.badge ? `<span class="dl-badge">${escapeHtml(deal.badge)}</span>` : ""}
-      </div>
-      <h3>${escapeHtml(cleanTitle(deal.title))}</h3>
+      ${face(deal)}
+      <div class="dl-body">
+      ${fullTitle(deal)}
       ${deal.description ? `<p>${escapeHtml(deal.description)}</p>` : ""}
       ${deal.promoCode ? `<div class="dl-code dl-code-row"><span>Code</span><code>${escapeHtml(deal.promoCode)}</code><button class="dl-copy" data-copy-code="${escapeHtml(deal.promoCode)}">Copy</button></div>` : ""}
       ${seenIn(deal)}
       <a class="dl-get" href="${escapeHtml(deal.url)}" target="_blank" rel="sponsored noopener noreferrer">${escapeHtml(cta)} ↗</a>
+      </div>
     </article>`;
 }
 
