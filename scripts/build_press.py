@@ -96,7 +96,7 @@ NEW_DEC = [  # late December 2026 (1.7.x), newest first
     ("Follow any flight by its number", "Gate, delays, landing time and the plane's position on a map. Updates keep arriving on the free messaging Wi-Fi many airlines offer. Friends can follow from a web link without the app."),
     ("A passport that opens like a book", "A page for each country, with your flights and a stamp for every hotel. Past trips can come from the places in your photos, or from Flighty, myFlightradar24 and OpenFlights. The Passport stays on your phone and in your own iCloud."),
     ("Ask about weather and prices", "Ask StayOdds uses the same monthly weather and prices in its answers, on the phone, with Apple Intelligence or Gemini Nano. People who use Claude or ChatGPT can connect StayOdds there too."),
-    ("Photos without internet", "From version 1.7.9, 1,000 hotel photos are built into the app, so they show on the plane."),
+    ("Photos without internet", "On iPhone, from version 1.7.9, 1,000 hotel photos are built into the app, so they show on the plane."),
 ]
 
 NEW_146 = [
@@ -213,7 +213,7 @@ SHOTS_141 = [  # iPhone Duo captures, 14 Dec 2026, in Apple's official iPhone Du
 CHANGES = [  # one list, newest first, with the version each arrived in
     ("1.6.9", "Android 1.6.9 and Wear OS, out on Google Play", "the Wear OS watch app with 12 complications and 7 Tiles, a comparison map widget, and Google Wallet passes added without leaving the app"),
     ("Update", "Reviews, colours and weather", "scores side by side with award logos, one meaning for each colour by day and by night, the best months marked, places near each hotel and deals in pictures"),
-    ("1.7.11", "Where the plane is, on the Lock Screen", "in the air the flight card adds where the plane is, its height, its speed and how far is left, on the Lock Screen, Dynamic Island, widgets and watch"),
+    ("1.7.11", "Where the plane is, on the iPhone Lock Screen", "in the air the flight card adds where the plane is, its height, its speed and how far is left, on the Lock Screen, Dynamic Island, widgets and Apple Watch. It comes to Android in the next update"),
     ("Update", "Snow, warm seas and sticky heat", "the snowiest places, the warmest sea, humidity, blue skies, cool nights and daylight in Insights"),
     ("1.7.9", "Photos without internet, and Quick view", "1,000 hotel photos built into the app, a Quick view of Home, Trips, Explore, Compare and Insights, a simpler Settings page and a six-step tour"),
     ("Update", "Weather and prices through the year", "the usual heat, rain and price for every month, on hotel pages, in Compare, in Insights and in the answers from Ask StayOdds"),
@@ -325,8 +325,9 @@ def write_press(dist: Path, hotels: list[dict[str, Any]], template: str) -> list
         f'<div class="pk-feat">{"".join(f"<div><strong>{esc(t)}</strong><p>{esc(d)}</p></div>" for t, d in NEW_UPDATE)}</div>'
         "<h2>Widgets, a hotel vote and the entrance</h2>"
         f'<div class="pk-shots">{"".join(f"<figure><a href=/assets/app-page/framed-146/full/{f[:-5]}.jpg target=_blank rel=noopener><img src=/assets/app-page/framed-146/{f}?v=1 width={w} height={h} loading=lazy alt=\"{esc(c)}\"><figcaption>{esc(c)}<small>Full size</small></figcaption></a></figure>" for f, w, h, c in SHOTS_146)}</div>'
-        "<h2>On Android</h2>"
+        "<h2 id=\"android\">On Android</h2>"
         '<p>Out now on Google Play for Android phones, tablets and foldables. Shown on a Pixel 10 Pro Fold, open and folded, in Google\'s own device frames.</p>'
+        '<p>On a plane with free messaging Wi-Fi, delays, gate changes, new landing times and the baggage belt reach the flight card on your phone. The next Android update adds where the plane is, and keeps the widgets and the watch up to date in the air too.</p>'
         f'<div class="pk-shots">{"".join(f"<figure><a href=/assets/app-page/store-next/full/{f[:-5]}.jpg target=_blank rel=noopener><img src=/assets/app-page/store-next/{f}?v=1 width={w} height={h} loading=lazy alt=\"{esc(c)}\"><figcaption>{esc(c)}<small>Full size</small></figcaption></a></figure>" for f, w, h, c in SHOTS_NEXT_BIG)}</div>'
         "<h2>On Wear OS</h2>"
         '<p>The Wear OS watch app is out now on Google Play with StayOdds 1.6.9: trips, flights, hotels near you, a taxi card, a bedside clock, Tiles and watch-face complications. Shown on a Google Pixel Watch 5.</p>'
