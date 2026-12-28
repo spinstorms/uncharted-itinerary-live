@@ -11,7 +11,7 @@
 //   3b. FREE FIRST (Oliver, 26 Dec 2026): from the timetable departure on, the plane itself is looked for on adsb.lol. Once
 //      it is heard in the air there is no paid look for the take-off or half way; its position gives the landing time, and
 //      the one paid look left is the belt, near the real landing. Before take-off gates and delays still need the paid data.
-//   3c. THE AIRPORT ITSELF (Oliver, 27 Dec 2026): Norway's, Finland's and Sweden's airports, Taipei, Tel Aviv and Amsterdam publish their own boards free (_shared/airports.ts).
+//   3c. THE AIRPORT ITSELF (Oliver, 27 Dec 2026): Norway's, Finland's and Sweden's airports, Taipei, Tel Aviv, Amsterdam, Lyon and Hamburg (landings) publish their own boards free (_shared/airports.ts).
 //      Where one answers, its gate, desks, belt and times win, and only the first paid look (A) is still made. American
 //      airports: the FAA's word on delays there comes back as "holds", about the whole airport, never this one flight.
 //   4. No key / cap reached / outside window → { status: "estimate" } and the app keeps its free estimate.
@@ -559,8 +559,9 @@ Deno.serve(async (req: Request) => {
       M: departUtc + 0.4 * (isFinite(span) ? span : 0), E: (air?.gateAt ?? (isFinite(arriveUtc) ? arriveUtc : departUtc)) - 10 * MIN,
     }[window];
 
-    // the airport itself has told us, fresher than a paid look could: nothing is spent
-    if (answer && (window === "E" || window === "M" ? saysA : window !== "A" && saysD)) return send({ status: "live", ...answer, fetchedAt: new Date().toISOString() });
+    // the airport itself has told us, fresher than a paid look could: nothing is spent. Hamburg has no gates or belts, so there the looks go on
+    const told0 = window === "E" || window === "M" ? saysA : window !== "A" ? saysD : null;
+    if (answer && told0 && !told0.thin) return send({ status: "live", ...answer, fetchedAt: new Date().toISOString() });
 
     // G: if the gate is already known, the earlier answer stands (no new call)
     const gateKnown = !!cached?.payload?.depart?.gate;
