@@ -1,6 +1,6 @@
 # Free check of the flight list against planes really in the air (Oliver, 26 Dec 2026: "do a free daily check ... in the
 # cloud"). Every three hours: which flight numbers are flying (scripts/flight_seen.py), noted on the branch "flight-seen".
-# Once a day: the newest public route list, without the numbers that have stopped flying, goes on the site if it changed.
+# Once a day: the newest public route list, with numbers heard that it does not have, without the numbers that have stopped flying, goes on the site if it changed.
 name: Flight list check
 
 on:
@@ -24,7 +24,7 @@ concurrency:
 jobs:
   check:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 30
     env:
       GH_TOKEN: ${{ github.token }}
     steps:
@@ -56,8 +56,10 @@ jobs:
           curl -sfL --retry 3 -o /tmp/v.zip https://github.com/vradarserver/standing-data/archive/refs/heads/main.zip
           mkdir -p /tmp/v && unzip -q /tmp/v.zip -d /tmp/v
           python3 scripts/build_flight_routes.py /tmp/v/standing-data-main /tmp/seen/seen.json
+          # numbers heard in the air that the list does not have; if this fails, the list itself still goes out
+          python3 scripts/learn_flight_numbers.py /tmp/seen/seen.json 300 && python3 scripts/build_flight_numbers.py || echo "nothing learned today"
           git config user.name "github-actions[bot]" && git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/flight/routes assets/flight/numbers assets/flight/cities.json
+          git add assets/flight/routes assets/flight/numbers assets/flight/cities.json assets/flight/learned.json
           if git diff --cached --quiet; then echo "no change"; exit 0; fi
           git commit -qm "Flight list: today's routes, checked against planes in the air"
           for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && { echo "pushed=yes" >> "$GITHUB_OUTPUT"; exit 0; }; sleep 10; done

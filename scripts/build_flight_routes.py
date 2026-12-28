@@ -38,14 +38,16 @@ best = {}
 for r in rows("airlines"):
     if r["IATA"] and flown[r["Code"]] > flown[best.get(r["IATA"], "")]:
         best[r["IATA"]] = r["Code"]
-lines = {}
+lines, plainer = {}, {}
 for r in rows("airlines"):
     c = r["IATA"]
-    if c in logos and c not in CARGO | OTHER and r["ICAO"] and (main.get(c) or best.get(c)) == r["ICAO"]:
-        lines[r["Code"]] = (c, [re.compile(p) for p in (r["PositioningFlightPattern"], r["CharterFlightPattern"]) if p])
+    if re.fullmatch(r"[A-Z0-9]{2}", c or "") and c not in CARGO | OTHER and r["ICAO"] and (main.get(c) or best.get(c)) == r["ICAO"]:
+        # no logo: not in the search by city, but its numbers can be looked up (28 Dec 2026)
+        (lines if c in logos else plainer)[r["Code"]] = (c, [re.compile(p) for p in (r["PositioningFlightPattern"], r["CharterFlightPattern"]) if p])
 pairs = collections.defaultdict(lambda: collections.defaultdict(set))
+every = collections.defaultdict(set)  # for build_flight_numbers.py: each number with its whole trip
 for r in rows("routes"):
-    line = lines.get(r["AirlineCode"])
+    line = lines.get(r["AirlineCode"]) or plainer.get(r["AirlineCode"])
     n = r["Number"]
     if not line or not re.fullmatch(r"[1-9]\d{0,3}", n) or any(p.match(n) for p in line[1]):
         continue
@@ -53,6 +55,10 @@ for r in rows("routes"):
     if line[0] == "TK" and 6000 <= int(n) < 7000:  # Turkish Cargo
         continue
     if None in stops or len(stops) > 4:
+        continue
+    if len(stops) > 1:
+        every[f"{line[0]}{int(n)}"].add(tuple(stops))
+    if r["AirlineCode"] not in lines:
         continue
     for i, a in enumerate(stops):
         for j in range(i + 1, len(stops)):
@@ -125,4 +131,4 @@ open(os.path.join(ROOT, "assets/flight/cities.json"), "w").write(s)
 print(len(files), "files", size // 1024, "KB, biggest", max(os.path.getsize(os.path.join(OUT, f)) for f in os.listdir(OUT)) // 1024, "KB;", len(cities), "airports; left out as not flying:", len(drop), ";", len(s) // 1024, "KB;", len(lines), "airlines")
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import build_flight_numbers
-build_flight_numbers.build()
+build_flight_numbers.build(every)

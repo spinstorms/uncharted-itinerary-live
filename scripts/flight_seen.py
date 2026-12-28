@@ -6,7 +6,8 @@
 Asks adsb.lol (free, open data, ODbL 1.0) which planes are near the world's busy airports now and notes the day each radio
 name (BAW11) was last heard. Run every three hours in the cloud by .github/workflows/flight-seen.yml, about 350 questions a
 day; the notes live on the branch "flight-seen". build_flight_routes.py then leaves out numbers not heard for five weeks.
-No people, no positions: only radio names, days and counts."""
+No people: only radio names, days, counts and roughly where each name was last heard, so that learn_flight_numbers.py can tell
+whether a route it is given for a new number is right."""
 import datetime, json, os, random, re, sys, time, urllib.error, urllib.request
 
 PLACES = """51.5,-0.3 53.4,-2.2 50.0,8.5 48.9,2.4 40.4,-3.6 41.6,12.4 52.3,4.8 59.6,17.9 47.5,19.2 41.0,28.9 37.9,23.9 55.6,37.5
@@ -32,6 +33,8 @@ def note(old, planes, day):
             continue
         if not m[3]:
             seen[m[1] + m[2]] = day; n += 1
+            if x.get("lat") is not None and x.get("lon") is not None:
+                old.setdefault("where", {})[m[1] + m[2]] = [round(x["lat"], 1), round(x["lon"], 1)]
         k = "big" if WIDE.match(x.get("t") or "") else "small"
         c = mix.setdefault(m[1], {"big": [0, 0], "small": [0, 0]})[k]
         c[1 if m[3] else 0] += 1
@@ -41,6 +44,7 @@ def note(old, planes, day):
 def tidy(old, day):
     cut = (datetime.date.fromisoformat(day) - datetime.timedelta(days=KEEP)).isoformat()
     old["seen"] = {k: v for k, v in sorted(old["seen"].items()) if v >= cut}
+    old["where"] = {k: v for k, v in sorted(old.get("where", {}).items()) if k in old["seen"]}
 
 
 if __name__ == "__main__":
