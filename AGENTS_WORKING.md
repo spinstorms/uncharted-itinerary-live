@@ -173,3 +173,5 @@ Compare in the share card layout shipped OTA (Mac Claude, 24 Dec)
 - 2026-12-28 00:37 · Claude Code (Mac) "app main": DONE, released: assets/deals/ (new: makers own product pictures for the app Deals page)
 
 - 2026-12-28 00:50 · Claude Code (Mac) "app main": DONE, released: assets/places/ (new: bright photos of the cities you land in, for the app)
+
+- 2026-12-28 01:05 · Claude Code (Mac) "app main": DONE, released: assets/awards/ (new: award logos for the app), assets/deals/ (five more product pictures)
