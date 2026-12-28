@@ -44,10 +44,13 @@ def main(app: Path) -> None:
     read = lambda name: json.loads((data / f"{name}.json").read_text(encoding="utf-8"))
     soft = {k: int(w) * 100 for w, keys in read("soft-photos")["widths"].items() for k in keys.split("|")}
 
+    skip = read("people-photos")  # people posing, logos, bank cards: checked by eye (the app's scripts/people-photos.py)
+    not_hotel = set((skip["people"] + "|" + skip["other"]).split("|"))
+
     def good(u: str) -> bool:
         named = re.search(r"_[RW]_(\d{3,4})_\d{3,4}", u, re.I)
         width = int(named[1]) if named else soft.get(photo_key(u))
-        return (not width or width >= 1000) and not OCCASION.search(u.split("/")[-1])
+        return (not width or width >= 1000) and not OCCASION.search(u.split("/")[-1]) and photo_key(u) not in not_hotel
 
     same: dict[str, str] = {}
     for name in ("hero-photos", "collection-photos", "gallery-sharp"):

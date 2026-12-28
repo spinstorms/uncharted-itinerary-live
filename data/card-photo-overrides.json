@@ -727,10 +727,9 @@
       "note": "exterior"
     },
     "londolozi-game-reserve": {
-      "url": "https://cdn.londolozi.com/wp-content/uploads/2021/09/Nature-Reunion-Twk_Elsa-Young_Londolozi-100-1386x924.jpg",
+      "url": "https://media.londolozi.com/wp-content/uploads/2026/11/29145303/SZ-Elephants-at-Old-Elephant-Crossing-SZ-464A0275.jpg",
       "source": "official",
-      "site": "https://www.londolozi.com/",
-      "note": "hotel's official website (checked by eye)"
+      "note": "the hotel, not people (28 Dec 2026, checked by eye)"
     },
     "singita-kruger": {
       "url": "https://images.ctfassets.net/wds1hqrprqxb/1QDz1bsYcVVHTXHr0f6got/22149a85eaf7d3e507c65c293be14160/Singita_Lebombo_Suite_Bedroom_Emma_Jackson_2.jpg",
@@ -775,10 +774,9 @@
       "note": "hotel's official website (checked by eye)"
     },
     "capella-lodge": {
-      "url": "https://cdn-ianad.nitrocdn.com/gnEGRmqmclMoPHlZEkAoZwUwJrlCxLDN/assets/images/optimized/rev-6fdd4ce/capellalodge.com.au/wp-content/uploads/2024/10/CAP-Lodge-News-CNT-1.jpg",
+      "url": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1463423.jpg",
       "source": "official",
-      "site": "https://capellalodge.com.au/",
-      "note": "hotel's official website (checked by eye)"
+      "note": "the hotel, not people (28 Dec 2026, checked by eye)"
     },
     "casa-maria-luigia-modena": {
       "url": "https://casamarialuigia.com/wp-content/uploads/2023/06/casa_maria_luigia_slider_home_credit-Marco-Poderi.jpg",
@@ -907,10 +905,9 @@
       "note": "hotel's official website (checked by eye)"
     },
     "la-reserve-ramatuelle-hotel-spa-and-villas": {
-      "url": "https://www.lareserve-ramatuelle.com/wp-content/uploads/2021/05/la_reserve_ramatuelle_exterior_rooftop.jpg",
+      "url": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1377020.jpg",
       "source": "official",
-      "site": "http://www.lareserve-ramatuelle.com/?utm_source=google&utm_medium=local&utm_campaign=lrr",
-      "note": "hotel's official website (checked by eye)"
+      "note": "the hotel, not people (28 Dec 2026, checked by eye)"
     },
     "kamenoi-besso": {
       "url": "https://www.kamenoi-bessou.jp/assets/img/orig/d_2020.01.23_009.jpg",
@@ -1297,10 +1294,9 @@
       "note": "hotel's official website (checked by eye; no Wikimedia Commons photo of Amanwana)"
     },
     "andbeyond-bateleur-camp": {
-      "url": "https://www.andbeyond.com/wp-content/uploads/sites/5/Kenya-Bateleur-Camp-Guest-delight-room-sundowners-with-butler.jpg",
+      "url": "https://www.andbeyond.com/wp-content/uploads/sites/5/Kenya-Bateleur-Camp-aerial-of-swimming-pool_c_cropw_3070h_3070x_759y_0ar_1_1-scaled.jpg",
       "source": "official",
-      "site": "https://www.andbeyond.com/our-lodges/africa/kenya/masai-mara-national-reserve/andbeyond-bateleur-camp/",
-      "note": "hotel's official website (checked by eye)"
+      "note": "the hotel, not people (28 Dec 2026, checked by eye)"
     },
     "gibb-s-farm": {
       "url": "https://www.gibbsfarm.com/wp-content/uploads/Gibbs-Farm-restaurant-path-1.jpg",
@@ -1532,9 +1528,9 @@
       "note": "room with highland view"
     },
     "jabulani-safari": {
-      "url": "https://static.cupid.travel/hotels/ex_fdedd1e9_z.jpg",
-      "source": "liteapi",
-      "note": "lodge across the waterhole"
+      "url": "https://jabulanisafari.com/app/uploads/2021/10/banner-21.jpg",
+      "source": "official",
+      "note": "the hotel, not people (28 Dec 2026, checked by eye)"
     },
     "1-hotel-melbourne": {
       "url": "https://static.cupid.travel/hotels/ex_w1777h1080x3y0-b5a9930d_z.jpg",
@@ -1790,6 +1786,191 @@
       "source": "commons",
       "license_source": "wikimedia|CC BY-SA 3.0|angelius1979|https://commons.wikimedia.org/wiki/File:The_official_hotel_of_the_State_Hermitage_Museum_in_St._Petersburg_1912-1913_-_panoramio.jpg",
       "note": "hotel front (checked by eye)"
+    },
+    "w-algarve": {
+      "url": "https://marriott.scene7.com/is/image/marriotts7prod/wh-faowh-wet-area-32225:Classic-Hor?wid=1920&fit=constrain",
+      "source": "official",
+      "note": "the hotel, not people (28 Dec 2026, checked by eye)"
+    },
+    "invisible-forest-lodge": {
+      "url": "https://invisibleforestlodge.com/img/dsc02965-scaled.webp",
+      "source": "official",
+      "note": "the hotel, not people (28 Dec 2026, checked by eye)"
+    },
+    "palladium-hotel-mykonos": {
+      "url": "https://www.hotelpalladium.gr/wp-content/uploads/2025/07/header-img-gall.jpg",
+      "source": "official",
+      "note": "the hotel, not people (28 Dec 2026, checked by eye)"
+    },
+    "wickaninnish-inn-tofino": {
+      "url": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1419748.jpg",
+      "source": "official",
+      "note": "the hotel, not people (28 Dec 2026, checked by eye)"
+    },
+    "ser-casasandra-holbox": {
+      "url": "https://static.cupid.travel/hotels/ex_a52c78bb_z.jpg",
+      "source": "liteapi",
+      "note": "the hotel, not people (28 Dec 2026, checked by eye)"
+    },
+    "rio-hotel-casino": {
+      "url": "https://cf.bstatic.com/xdata/images/hotel/max1920x1080/932122819.jpg?k=30c47c564807595edd5c51226511fd94fc2c9890325999c3f8ec4aed75d7beff",
+      "source": "liteapi",
+      "note": "the hotel, not people (28 Dec 2026, checked by eye)"
+    },
+    "club-med-seychelles": {
+      "url": "https://production.media.dcx.clubmed/?url=https%3A%2F%2Fassets.dream.clubmed%2Fpm_7531_898_898365-essh0l8mxi-swhr.jpg&format=webp&width=1960&height=1238&quality=50",
+      "source": "official",
+      "note": "the hotel, not people (28 Dec 2026, checked by eye)"
+    },
+    "w-koh-samui": {
+      "url": "https://static.cupid.travel/hotels/592616653.jpg",
+      "source": "liteapi",
+      "note": "the hotel, not people (28 Dec 2026, checked by eye)"
+    },
+    "shangri-la-rasa-ria": {
+      "url": "https://static.cupid.travel/hotels/205301578.jpg",
+      "source": "liteapi",
+      "note": "the hotel, not people (28 Dec 2026, checked by eye)"
+    },
+    "hotel-christopher": {
+      "url": "https://static.cupid.travel/hotels/443014381.jpg",
+      "source": "liteapi",
+      "note": "the hotel, not people (28 Dec 2026, checked by eye)"
+    },
+    "the-maybourne-riviera": {
+      "url": "https://static.cupid.travel/hotels/ex_ea83f7c8_z.jpg",
+      "source": "liteapi",
+      "note": "the hotel, not people (28 Dec 2026, checked by eye)"
+    },
+    "you-me-by-cocoon-maldives": {
+      "url": "https://static.wixstatic.com/media/6aa3f8_80c09d589f1940cb9d2957f86ea297e8~mv2.jpg/v1/fill/w_2500,h_1785,al_c/6aa3f8_80c09d589f1940cb9d2957f86ea297e8~mv2.jpg",
+      "source": "official",
+      "note": "the hotel, not people (28 Dec 2026, checked by eye)"
+    },
+    "diamonds-thudufushi": {
+      "url": "https://static.cupid.travel/hotels/327636143.jpg",
+      "source": "liteapi",
+      "note": "the hotel, not people (28 Dec 2026, checked by eye)"
+    },
+    "eco-palms-house-sapa-retreat": {
+      "url": "https://static.cupid.travel/hotels/343024982.jpg",
+      "source": "liteapi",
+      "note": "the hotel, not people (28 Dec 2026, checked by eye)"
+    },
+    "the-ibiza-twiins": {
+      "url": "https://static.cupid.travel/hotels/ex_84be70f7_z.jpg",
+      "source": "liteapi",
+      "note": "the hotel, not people (28 Dec 2026, checked by eye)"
+    },
+    "cayo-espanto-belize": {
+      "url": "https://aprivateisland.com/wp-content/uploads/2017/07/Overhead-ESP14-11-13_230.jpg",
+      "source": "official",
+      "note": "the hotel, not people (28 Dec 2026, checked by eye)"
+    },
+    "sequoia-lodge": {
+      "url": "https://static.cupid.travel/hotels/318427232.jpg",
+      "source": "liteapi",
+      "note": "the hotel, not people (28 Dec 2026, checked by eye)"
+    },
+    "margaritaville-island-reserve-riviera-maya": {
+      "url": "https://cf.bstatic.com/xdata/images/hotel/max1920x1080/592128397.jpg?k=f0701cbbb66be7a80a8cc095ec686cc1956c17fc6c58ddfeb052b0a8c8b1188a",
+      "source": "liteapi",
+      "note": "the hotel, not people (28 Dec 2026, checked by eye)"
+    },
+    "villa-haven-maldives": {
+      "url": "https://hotelcms-production.imgix.net/villaresorts.com/wp-content/uploads/2024/08/Zf41o7dD-Villa-Haven-Influencer-Hero-Shot-2-Large.jpg?auto=format%2Ccompress&w=1600",
+      "source": "official",
+      "note": "the hotel, not people (28 Dec 2026, checked by eye)"
+    },
+    "salamander-middleburg": {
+      "url": "https://www.salamanderresort.com/images/content/tourgallery/resort_12.jpg",
+      "source": "official",
+      "note": "the hotel, not people (28 Dec 2026, checked by eye)"
+    },
+    "the-oberoi-beach-resort-bali": {
+      "url": "https://static.cupid.travel/hotels/483869203.jpg",
+      "source": "liteapi",
+      "note": "the hotel, not people (28 Dec 2026, checked by eye)"
+    },
+    "iberostar-selection-santa-eulalia-ibiza": {
+      "url": "https://cf.bstatic.com/xdata/images/hotel/max1920x1080/384228751.jpg?k=7f56e7e1e7f799c75f96ee6657f503f41c91767c47b1e0df4e2349ae0201f211",
+      "source": "liteapi",
+      "note": "the hotel, not people (28 Dec 2026, checked by eye)"
+    },
+    "ellerman-house-cape-town": {
+      "url": "https://static.cupid.travel/hotels/610586326.jpg",
+      "source": "liteapi",
+      "note": "the hotel, not people (28 Dec 2026, checked by eye)"
+    },
+    "explora-rapa-nui": {
+      "url": "https://static.cupid.travel/hotels/22471542.jpg",
+      "source": "liteapi",
+      "note": "the hotel, not people (28 Dec 2026, checked by eye)"
+    },
+    "grace-bay-club-turks-caicos": {
+      "url": "https://gracebayresorts.com/grace-bay-club/wp-content/uploads/sites/2/2026/10/GBC_AdultsOnlyPool-1.jpg",
+      "source": "official",
+      "note": "the hotel, not people (28 Dec 2026, checked by eye)"
+    },
+    "satoyama-jujo": {
+      "url": "https://www.satoyama-jujo.com/gallery/home-lobby.webp",
+      "source": "official",
+      "note": "the hotel, not people (28 Dec 2026, checked by eye)"
+    },
+    "melia-punta-cana-beach-wellness-inclusive-adults-only": {
+      "url": "https://static.cupid.travel/hotels/ex_75e1d300_z.jpg",
+      "source": "liteapi",
+      "note": "the hotel, not people (28 Dec 2026, checked by eye)"
+    },
+    "park-hyatt-sanya-sunny-bay-resort": {
+      "url": "https://static.cupid.travel/hotels/257131683.jpg",
+      "source": "liteapi",
+      "note": "the hotel, not people (28 Dec 2026, checked by eye)"
+    },
+    "clos-vauban": {
+      "url": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1638035.jpg",
+      "source": "official",
+      "note": "the hotel, not people (28 Dec 2026, checked by eye)"
+    },
+    "singureni-manor-equestrian-retreat": {
+      "url": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1361265.jpg",
+      "source": "official",
+      "note": "the hotel, not people (28 Dec 2026, checked by eye)"
+    },
+    "the-inn-at-little-washington": {
+      "url": "https://cdn.prod.website-files.com/667483af802841cad9ff7fd7/6797c68012d670593891882d_inn-at-little-washington.jpg",
+      "source": "official",
+      "note": "the hotel, not people (28 Dec 2026, checked by eye)"
+    },
+    "element-by-westin-ubud": {
+      "url": "https://cache.marriott.com/content/dam/marriott-renditions/DPSEL/dpsel-swimming-pool-6723-hor-wide.jpg?output-quality=70&interpolation=progressive-bilinear&downsize=1318px:*",
+      "source": "official",
+      "note": "the hotel, not people (28 Dec 2026, checked by eye)"
+    },
+    "biohotel-schwanen": {
+      "url": "https://static.cupid.travel/hotels/596390195.jpg",
+      "source": "liteapi",
+      "note": "the hotel, not people (28 Dec 2026, checked by eye)"
+    },
+    "shangri-la-tokyo": {
+      "url": "https://static.cupid.travel/hotels/29854776.jpg",
+      "source": "liteapi",
+      "note": "the hotel, not people (28 Dec 2026, checked by eye)"
+    },
+    "l-auberge-de-sedona": {
+      "url": "https://static.cupid.travel/hotels/89353852.jpg",
+      "source": "liteapi",
+      "note": "the hotel, not people (28 Dec 2026, checked by eye)"
+    },
+    "the-temple-house-chengdu": {
+      "url": "https://static.cupid.travel/hotels/339604478.jpg",
+      "source": "liteapi",
+      "note": "the hotel, not people (28 Dec 2026, checked by eye)"
+    },
+    "four-seasons-hotel-alexandria-at-san-stefano": {
+      "url": "https://static.cupid.travel/hotels/309415020.jpg",
+      "source": "liteapi",
+      "note": "the hotel, not people (28 Dec 2026, checked by eye); cut above the woman in the pool"
     }
   }
 }
