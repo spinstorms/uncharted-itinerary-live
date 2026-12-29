@@ -2053,10 +2053,9 @@
       "note": "hotel's official website (checked by eye, 29 Dec 2026)"
     },
     "hotel-d-inghilterra-roma": {
-      "url": "https://x3jh6o6w.cdn.imgeng.in/assets/uploads/Starhotels-Collezione/Hotel-d-inghilterra/GALLERY/hir-exterior-2023.jpg?imgeng=/w_1200/h_630/m_cropbox",
-      "source": "official",
-      "site": "https://www.starhotelscollezione.com/en/our-hotels/hotel-d-inghilterra-rome/",
-      "note": "hotel's official website (checked by eye, 29 Dec 2026)"
+      "url": "https://static.cupid.travel/hotels/482717560.jpg",
+      "source": "liteapi",
+      "note": "overview"
     },
     "the-waterside-inn": {
       "url": "https://www.waterside-inn.co.uk/wp-content/uploads/2026/05/JamieLau-WI0821-LowRes-8096-1920x860.jpg",
@@ -2103,6 +2102,41 @@
       "url": "https://ak-d.tripcdn.com/images/220k0z000000n78r22C5C_R_960_660_R5_D.jpg",
       "source": "trip",
       "note": "the ivy-covered house itself (checked by eye, 29 Dec 2026); the old card was a hotel at the Seaport in New York"
+    },
+    "conrad-jiuzhaigou": {
+      "url": "https://static.cupid.travel/hotels/ex_e5d263b5_z.jpg",
+      "source": "liteapi",
+      "note": "overview"
+    },
+    "conrad-koh-samui": {
+      "url": "https://static.cupid.travel/hotels/495772199.jpg",
+      "source": "liteapi",
+      "note": "overview"
+    },
+    "fairmont-baku-flame-towers": {
+      "url": "https://m.ahstatic.com/is/image/accorhotels/aja_p_5791-77:4by3?fmt=jpg&wid=1600&qlt=85",
+      "source": "liteapi",
+      "note": "overview"
+    },
+    "grand-hyatt-macau": {
+      "url": "https://static.cupid.travel/hotels/ex_fdd056e4_z.jpg",
+      "source": "liteapi",
+      "note": "overview"
+    },
+    "banyan-tree-doha": {
+      "url": "https://static.cupid.travel/hotels/297625061.jpg",
+      "source": "liteapi",
+      "note": "overview"
+    },
+    "banyan-tree-dubai": {
+      "url": "https://static.cupid.travel/hotels/507834268.jpg",
+      "source": "liteapi",
+      "note": "overview"
+    },
+    "williamsburg-inn": {
+      "url": "https://static.cupid.travel/hotels/96829972.jpg",
+      "source": "liteapi",
+      "note": "overview"
     }
   }
 }
