@@ -94,7 +94,7 @@ TILES = [
 
 def _tile(t: tuple[str, ...]) -> str:
     i, ios, android, name, line = t
-    img = lambda f, c: f'<img class="{c}" src="/assets/app-page/tiles/{f}.webp?v=5" width="960" height="768" loading="lazy" alt="">'
+    img = lambda f, c: f'<img class="{c}" src="/assets/app-page/tiles/{f}.webp?v=6" width="960" height="768" loading="lazy" alt="">'
     return f'<a class="pk-tile" href="/guide/#{i}">{img(ios, "i")}{img(android, "a")}<span><b>{esc(name)}</b>{esc(line)}</span></a>'
 
 
@@ -109,7 +109,7 @@ def _row(title: str, inner: str) -> str:
 def _shots(folder: str, rows: list[tuple[str, str]], full: bool = True) -> str:
     out = []
     for f, c in rows:
-        fig = f'<img src="/assets/app-page/{folder}/{f}?v=5" loading="lazy" alt="{esc(c)}"><figcaption>{esc(c)}</figcaption>'
+        fig = f'<img src="/assets/app-page/{folder}/{f}?v=6" loading="lazy" alt="{esc(c)}"><figcaption>{esc(c)}</figcaption>'
         out.append(f'<figure><a href="/assets/app-page/{folder}/full/{f[:-5]}.jpg" target="_blank" rel="noopener">{fig}</a></figure>' if full else f"<figure>{fig}</figure>")
     return f'<div class="pk-store">{"".join(out)}</div>'
 
@@ -194,15 +194,15 @@ SHOTS_ANDROID = [  # StayOdds 1.4.9 captures, 18 Dec 2026, Pixel 10 and Pixel 10
     ("fold-folded-hotel.webp", 600, 1122, "Pixel 10 Pro Fold folded: Capella Bangkok on the outer screen"),
 ]
 
-SHOTS_WEAR = [  # StayOdds 1.4.9 Wear OS captures (18 Dec 2026) in Google's own Pixel Watch 5 render (Stephen Curry Edition, from
+SHOTS_WEAR = [  # Wear OS captures of 29 Dec 2026 (the watch face: 1.4.9, 18 Dec) in Google's own Pixel Watch 5 render (Stephen Curry Edition, from
     # Google's product pages); sources in stayscore-app promo-artwork/wear-pixelwatch, site copies in assets/app-page/wear-149
     ("face-photo.webp", "Pixel Watch 5 face: StayOdds complications with hotel photos, the flight board and trip weather"),
-    ("flight.webp", "Pixel Watch 5: the flight board for TG 108, Bangkok to Koh Samui, in the air"),
-    ("tile-stay.webp", "Pixel Watch 5 tile: staying now at Capella Bangkok, 97%"),
-    ("scorecard.webp", "Pixel Watch 5: Capella Bangkok's scorecard, guests 98%, critics 95%"),
+    ("flight.webp", "Pixel Watch 5: flight TG917 from London to Bangkok, in the air"),
+    ("tile-stay.webp", "Pixel Watch 5 tile: staying now at Capella Bangkok, 92%"),
+    ("scorecard.webp", "Pixel Watch 5: Capella Bangkok's scorecard, 92% with guests at 97%"),
     ("nearby.webp", "Pixel Watch 5: the best hotels near you"),
     ("taxi.webp", "Pixel Watch 5: the taxi card in Thai"),
-    ("tile-flight.webp", "Pixel Watch 5 tile: the flight with gate and seat"),
+    ("tile-flight.webp", "Pixel Watch 5 tile: the flight with terminal and gate"),
     ("tile-weather.webp", "Pixel Watch 5 tile: Bangkok's weather"),
     ("bedside.webp", "Pixel Watch 5: the bedside clock in hotel time"),
     ("shortlist.webp", "Pixel Watch 5: your shortlist"),
@@ -392,7 +392,7 @@ def write_press(dist: Path, hotels: list[dict[str, Any]], template: str) -> list
         f'<h2>What it does</h2><div class="pk-tiles">{"".join(_tile(t) for t in TILES)}</div>'
         '<div class="pk-both"><section class="pk-ios">'
         "<h2>On iPhone</h2>"
-        f'<div class="pk-store">{"".join(f"<img src=/assets/app-page/store-next/{f}?v=5 width=720 height=1564 loading=lazy alt=\"{esc(c)}\">" for f, c in SHOTS_NEXT)}</div>'
+        f'<div class="pk-store">{"".join(f"<img src=/assets/app-page/store-next/{f}?v=6 width=720 height=1564 loading=lazy alt=\"{esc(c)}\">" for f, c in SHOTS_NEXT)}</div>'
         '</section><section class="pk-and">'
         "<h2 id=\"android\">On Android</h2>"
         f'<div class="pk-store">{"".join(f"<img src=/assets/app-page/store-next/{f}?v=1 width=720 height=1280 loading=lazy alt=\"{esc(c)}\">" for f, c in SHOTS_PLAY)}</div>'
