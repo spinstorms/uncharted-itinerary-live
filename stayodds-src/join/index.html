@@ -22,7 +22,7 @@
     .score { display: inline-block; background: var(--orange); color: #fff; font-weight: 900; border-radius: 12px; padding: 4px 10px; font-size: 18px; }
     .list { margin: 18px 0; display: grid; gap: 10px; }
     .hotel { display: flex; gap: 12px; align-items: center; background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 10px; text-decoration: none; color: inherit; }
-    .hotel img { width: 64px; height: 64px; object-fit: cover; border-radius: 12px; background: #F3E3D6; }
+    .hotel img { flex: none; width: 64px; height: 64px; object-fit: cover; border-radius: 12px; background: #F3E3D6; }
     .hotel .n { font-weight: 800; }
     .hotel .w { color: var(--sub); font-size: 13px; margin-top: 2px; }
     .hotel .s { margin-left: auto; font-weight: 900; color: var(--orange); font-size: 20px; }
@@ -88,7 +88,7 @@
           if (typeof f.s === 'number') scores.push(f.s);
           var img = f.p ? '/' + f.p : '';
           return '<a class="hotel" href="/stayodds/' + encodeURIComponent(id) + '/">' +
-            (img ? '<img src="' + esc(img) + '" alt="" loading="lazy">' : '<img alt="">') +
+            (img ? '<img src="' + esc(img) + '" alt="">' : '<img alt="">') +
             '<div><div class="n">' + esc(f.n || id) + '</div><div class="w">' + esc(f.w || '') + '</div></div>' +
             '<div class="s">' + (typeof f.s === 'number' ? f.s + '%' : '') + '</div></a>';
         }).join('');
