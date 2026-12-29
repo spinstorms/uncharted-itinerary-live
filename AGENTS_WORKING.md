@@ -216,3 +216,5 @@ Compare in the share card layout shipped OTA (Mac Claude, 24 Dec)
 - 2026-12-29 11:10 · Claude Code (Mac) "app main": DONE, released: data/hotel-logos*.json, assets/hotel-logos (203 wrong or empty logos off), scripts/find_hotel_logos.py and fetch_listed_logos.py (refuse badges and empty pictures)
 
 - 2026-12-29 12:26 · Claude Code (Mac) "app main": DONE, released: scripts/build_stayodds_site.py (awards_as_on_site), data/app-tables.json, data/data-version.json: the apps now get every award the website shows
+
+- 2026-12-29 15:50 · Claude Code (Mac) "app main": DONE, released: photos for hotels added 29 Dec (data/gallery-manual.json, hotel-gallery.json)
