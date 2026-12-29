@@ -13,6 +13,7 @@
 // Optional: APNS_SANDBOX=1 for development builds (TestFlight and the App Store use production).
 
 import { startSlots } from "./slots.ts";
+import { dataClockMove } from "./dataClock.ts";
 import { createClient } from "https://esm.sh/@supabase/supabase-js@2";
 import { facts, packed } from "../_shared/onboard.ts";
 
@@ -101,7 +102,10 @@ async function refreshFromFlightData(row: Row): Promise<{ row: Row; alert?: { ti
   const arrDelay = l.flightStatus !== "landed" && l.arrive?.by !== "plane" && delay >= 15 ? Math.max(fromData, delay - 20, 0) : fromData;
   const term = l.arrive?.terminal ? String(l.arrive.terminal).trim() : "";
   // "12:55 at home" moves with the landing (BA612 18 Dec: the card said 14:05 in Tromsø but still 12:55 at home)
-  const landLate = arrDelay;
+  // a trip that already holds the new time goes onto the data's timetable first, or the minutes count twice (AM 8, 29 Dec 2026:
+  // the card printed 03:29 and counted down to 02:19)
+  const depMove = dataClockMove(st.departDue, l.depart?.scheduled), arrMove = dataClockMove(st.landDue, l.arrive?.scheduled);
+  const landLate = arrDelay + arrMove;
   const homeBase = typeof st.homeArriveBase === "string" ? st.homeArriveBase : typeof st.homeArrive === "string" ? st.homeArrive : "";
   const hm = /^(\d{1,2}):(\d{2})/.exec(homeBase);
   const homeMoved = hm ? homeBase.replace(hm[0], (() => { const t = (((+hm[1] * 60 + +hm[2] + landLate) % 1440) + 1440) % 1440; return `${String(Math.floor(t / 60)).padStart(2, "0")}:${String(t % 60).padStart(2, "0")}`; })()) : "";
@@ -109,10 +113,10 @@ async function refreshFromFlightData(row: Row): Promise<{ row: Row; alert?: { ti
     delayMinutes: delay >= 5 ? delay : 0,
     departNew: delay >= 5 ? hhmm(l.depart?.actual || l.depart?.estimated) : "",
     // only the airport it leaves from has spoken: the timetable's landing, as the app sent it (29 Dec 2026)
-    arriveNew: Math.abs(arrDelay) >= 5 && (l.arrive?.scheduled || st.landDue) ? new Date(Date.parse((l.arrive?.scheduled || st.landDue) + "Z") + arrDelay * MIN).toISOString().slice(11, 16) : "",
+    arriveNew: (Math.abs(arrDelay) >= 5 || arrMove) && (l.arrive?.scheduled || st.landDue) ? new Date(Date.parse((l.arrive?.scheduled || st.landDue) + "Z") + (Math.abs(arrDelay) >= 5 ? arrDelay : 0) * MIN).toISOString().slice(11, 16) : "",
     // the stage from the flight data, so the card never says "Landed" while the flight is in the air (and never stays
     // "in the air" more than 20 minutes past the landing time if the data stops)
-    phase: l.flightStatus === "landed" ? "landed" : tookOff && Number.isFinite(schedArr) && Date.now() < schedArr + (arrDelay + 20) * MIN ? "air" : "",
+    phase: l.flightStatus === "landed" ? "landed" : tookOff && Number.isFinite(schedArr) && Date.now() < schedArr + (landLate + 20) * MIN ? "air" : "",
     ...(l.depart?.gate ? { gate: String(l.depart.gate) } : {}),
     ...(l.arrive?.baggage ? { baggage: String(l.arrive.baggage) } : {}),
     ...(term ? { arriveTerminal: /^\d+[A-Z]?$/i.test(term) ? `T${term}` : term } : {}),
@@ -125,8 +129,8 @@ async function refreshFromFlightData(row: Row): Promise<{ row: Row; alert?: { ti
   if (!changed.length) return { row };
   const ch = Object.fromEntries(changed);
   const state = { ...st, ...(homeBase && !st.homeArriveBase ? { homeArriveBase: homeBase } : {}), ...next };
-  const depart_at = new Date(schedDep + (delay >= 5 ? delay * MIN : 0)).toISOString();
-  const arrive_at = Number.isFinite(schedArr) ? new Date(schedArr + (Math.abs(arrDelay) >= 5 ? arrDelay * MIN : 0)).toISOString() : row.arrive_at;
+  const depart_at = new Date(schedDep + (depMove + (delay >= 5 ? delay : 0)) * MIN).toISOString();
+  const arrive_at = Number.isFinite(schedArr) ? new Date(schedArr + (arrMove + (Math.abs(arrDelay) >= 5 ? arrDelay : 0)) * MIN).toISOString() : row.arrive_at;
   const code = flight.replace(/^([A-Z0-9]{2})(\d)/, "$1 $2");
   let alert: { title: string; body: string } | undefined;
   if (ch.cancelled === true) alert = { title: `${code} is cancelled`, body: "Check the airline app for your new flight" };

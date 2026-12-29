@@ -15,6 +15,7 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 ## Now
 
+- 2026-12-29 23:40 · Claude Code (Mac) "app main": DONE, files free: supabase/functions/live-activity-push (index.ts, new dataClock.ts): early minutes never taken off twice
 - 2026-12-29 23:25 · Claude Code (Mac) "app main": DONE, files free: supabase/functions plane-position, live-activity-push, _shared/air.ts and air.test.ts (b8ac5c93, a4cf1d8b, live)
 - 2026-12-29 13:40 · Claude Code (Mac) "app main": DONE, released: photo of Blantyre (data/card-photo-overrides.json, data/hotel-gallery.json, assets/card-photos, assets/thumbs), was a hotel in New York
 
