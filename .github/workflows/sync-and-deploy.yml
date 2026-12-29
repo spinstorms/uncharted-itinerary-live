@@ -67,8 +67,12 @@ jobs:
           if ! git diff --quiet data/ sitemap.xml index.html best-hotels/; then
             git add data/videos.json data/affiliates.json data/hotels.json data/pending-reviews.json sitemap.xml index.html best-hotels/
             git commit -m "chore: auto-sync YouTube videos, hotel map & affiliates"
-            git pull --rebase -X ours origin main
-            git push origin main
+            # two runs saving at once: take the other's work and try again, or the deploy below is skipped (29 Dec 2026)
+            for n in 1 2 3 4 5; do
+              git pull --rebase -X ours origin main && git push origin main && break
+              [ $n = 5 ] && exit 1
+              sleep $((n * 5))
+            done
           else
             echo "No data changes to commit."
           fi
