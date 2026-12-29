@@ -62,6 +62,12 @@ export const tagged = (url: string, campaign: string, content?: string) =>
     return [n, `${base}?utm_source=${n}&utm_medium=social&utm_campaign=${campaign}${content ? `&utm_content=${content}` : ""}${hash ? `#${hash}` : ""}`];
   }));
 
+/** our own score is the total of the five parts, never an average; a part we did not score takes its 5 points off the total too */
+const ownTotal = (h: Hotel) => {
+  const v = Object.values(h.scores || {}).filter((x): x is number => typeof x === "number");
+  return v.length ? { total: Math.round(v.reduce((x, z) => x + z, 0) * 100) / 100, outOf: v.length * 5 } : null;
+};
+
 // ---- 1. pictures ----
 export function cardsOf(id: string, sharp: boolean) {
   return Object.fromEntries(Object.entries(SIZES).map(([k, [f]]) => [k, `${CARDS}/${id}-${f}${sharp ? "-sharp" : ""}.jpg`]));
@@ -207,9 +213,9 @@ export const makePosts = (t: Tools) => {
         add("guests_against_critics", 40 + 2 * Math.abs(gap), `${named ? `${named} gives` : "Critics give"} ${h.name} ${s.c}/100. Guests give it ${s.g}/100, from ${n.toLocaleString("en-GB")} reviews.`,
           { field: "Insights, Where critics and guests disagree (h4a)", criticScore: s.c, guestScore: s.g, guestReviews: n, gap, critics: scored.map((e: any) => ({ source: e.sourceName, score: e.normalized100, url: e.sourceUrl })), url: `${SITE}/insights/#h4a` });
       }
-      const o = ours.get(h.id);
-      if (o && Math.abs(o.gap) >= 8) {
-        add("our_stay_against_guests", 42 + 2 * Math.abs(o.gap), `We stayed at ${h.name} and gave it ${o.ours}/100. Other guests give it ${o.g}/100.`, { field: "Insights, Where we and other guests disagree most (h10a)", ourScore: o.ours, guestScore: o.g, guestReviews: o.rc, url: `${SITE}/insights/#our-stays` });
+      const o = ours.get(h.id), mine = ownTotal(h);
+      if (o && mine && Math.abs(o.gap) >= 8) {
+        add("our_stay_against_guests", 42 + 2 * Math.abs(o.gap), `We stayed at ${h.name} and gave it ${mine.total} out of ${mine.outOf}. Other guests give it ${o.g}/100.`, { field: "Insights, Where we and other guests disagree most (h10a)", ourTotal: mine.total, ourTotalOutOf: mine.outOf, ourScoreAsOnInsights: o.ours, guestScore: o.g, guestReviews: o.rc, url: `${SITE}/insights/#our-stays` });
       }
       if (guest >= 99 && n >= 500) add("guest_favourite", guest === 100 ? 78 : 62, `Guests give ${h.name} ${guest}/100, from ${n.toLocaleString("en-GB")} reviews.`, { field: "guestRatings.verifiedBookingGuests (get_hotel)", guestScore: guest, guestReviews: n });
       const v = value.get(h.id);
@@ -345,6 +351,7 @@ export const makePosts = (t: Tools) => {
     return {
       stayOddsAwards: [...tier(h, d), ...(cols.find((c) => c.slug === "top-10")?.ids.includes(h.id) ? ["Top 10"] : [])],
       ourVideo: film?.[h.id] ?? null,
+      ourScore: ownTotal(h),
       social: { hotel: social?.hotels?.[h.id] ?? null, brand: brand && social?.brands?.[brand] ? { name: brand, ...social.brands[brand] } : null, checked: social?.checked ?? null, note: "Only names found on the official website or listed as official on Wikidata. A missing one is not known to us: do not guess it." },
       photos, cards: cardsOf(h.id, !!sharp?.[h.id]),
       shareLinks: tagged(`${SITE}/stayodds/${slug}/`, "spotlight", h.id),
