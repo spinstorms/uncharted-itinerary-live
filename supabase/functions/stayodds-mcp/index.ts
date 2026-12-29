@@ -7,6 +7,8 @@
 //   https://yfupehkygkkccybefuam.supabase.co/functions/v1/stayodds-mcp
 // Public, so it is deployed with Verify JWT off (the NO_VERIFY_JWT file next to this one).
 
+import { makePosts, POST_TOOLS } from "./posts.ts";
+
 const SITE = "https://stayodds.com";
 const PROTOCOLS = ["2025-06-18", "2025-03-26", "2024-11-05"];
 const CORS = {
@@ -116,8 +118,10 @@ async function hotelsByMonth(a: any) {
   const country = fold(a.country), place = fold(a.place);
   const minHigh = num(a.min_high_c), maxHigh = num(a.max_high_c), maxRain = num(a.max_rain_mm), maxPrice = num(a.max_price_gbp), minScore = num(a.min_score) ?? 0;
   const limit = Math.max(1, Math.min(25, num(a.limit) ?? 10));
+  const skip = without(a.exclude_ids);
   const rows = idx.hotels.flatMap((h) => {
     const c = y.climate[h.id];
+    if (skip.has(h.id)) return [];
     if (!c || (num(h.stayOdds) ?? 0) < minScore) return [];
     if (country && !fold(h.country).includes(country)) return [];
     if (place && !fold([h.location, h.region, h.country].join(" ")).includes(place)) return [];
@@ -140,6 +144,7 @@ async function hotelsByMonth(a: any) {
 
 const fold = (s: unknown) =>
   String(s ?? "").normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/ø/g, "o").replace(/æ/g, "ae").toLowerCase();
+const without = (v: unknown) => new Set((Array.isArray(v) ? v : []).map(String));
 const num = (v: unknown) => (v === null || v === undefined || v === "" ? null : Number(v));
 const pageUrl = (id: string) => `${SITE}/stayodds/${id}/`;
 
@@ -177,7 +182,9 @@ async function searchHotels(a: any) {
   const minScore = num(a.min_score) ?? 0;
   const maxPrice = num(a.max_price_gbp);
   const limit = Math.max(1, Math.min(25, num(a.limit) ?? 10));
+  const skip = without(a.exclude_ids);
   const rows = idx.hotels
+    .filter((h) => !skip.has(h.id))
     .map((h) => {
       const hay = fold([h.name, h.location, h.country, h.region, h.brand, h.standout, h.watchOut].join(" "));
       const hit = words.filter((w) => hay.includes(w)).length;
@@ -229,9 +236,18 @@ async function hotelDetails(a: any) {
     recentGuestQuotes: quotes,
     stayOddsVerdict: d.verdict || null,
     bookingSearch: h.bookingUrl || null,
-    throughTheYear: await yearOf(h.id),
+    ...(await Promise.all([yearOf(h.id), posts.hotelExtras(h, d)]).then(([throughTheYear, more]) => ({ throughTheYear, ...more }))),
   };
 }
+
+const posts = makePosts({
+  index: loadIndex,
+  find: async (ref) => findHotel(await loadIndex(), ref),
+  year: async (id) => priceYear((await loadYears()).prices, id),
+  climate: async () => (await loadYears()).climate,
+  collections: async () => (await loadCollections()).list,
+  fold,
+});
 
 async function compareHotels(a: any) {
   const idx = await loadIndex();
@@ -271,7 +287,7 @@ const TOOLS = [
     name: "search_hotels",
     title: "Search StayOdds hotels",
     description:
-      "Search about 4,300 hotels scored by StayOdds (luxury, boutique and design hotels worldwide). Matches words in the name, town, country, region, brand and highlights, and ranks by the StayOdds score (0-100). Use it for requests like 'igloo hotel in Lapland', 'Aman in Japan' or 'Maldives under £1000'.",
+      "Search over 4,000 hotels scored by StayOdds (luxury, boutique and design hotels worldwide). Matches words in the name, town, country, region, brand and highlights, and ranks by the StayOdds score (0-100). Use it for requests like 'igloo hotel in Lapland', 'Aman in Japan' or 'Maldives under £1000'.",
     inputSchema: {
       type: "object",
       properties: {
@@ -281,6 +297,7 @@ const TOOLS = [
         brand: { type: "string", description: "Hotel brand, e.g. Aman, Four Seasons, EDITION" },
         min_score: { type: "number", description: "Lowest StayOdds score to include (0-100)" },
         max_price_gbp: { type: "number", description: "Highest typical nightly price in GBP" },
+        exclude_ids: { type: "array", items: { type: "string" }, description: "Hotel ids to leave out, e.g. ones already used" },
         limit: { type: "number", description: "How many to return (1-25, default 10)" },
       },
     },
@@ -290,7 +307,7 @@ const TOOLS = [
     name: "get_hotel",
     title: "StayOdds hotel details",
     description:
-      "Everything StayOdds knows about one hotel: StayOdds score, verified guest and Tripadvisor ratings, critics (Telegraph, Condé Nast and others), awards, creator YouTube stays with their verdicts, independent blog reviews, recent guest quotes, standout points and things to watch out for. Pass the hotel's id or name.",
+      "Everything StayOdds knows about one hotel: StayOdds score, verified guest and Tripadvisor ratings, critics (Telegraph, Condé Nast and others), awards, creator YouTube stays with their verdicts, independent blog reviews, recent guest quotes, standout points and things to watch out for, plus photos with their size, source and credit, our own film of it, checked social media names, share cards and links for each network. Pass the hotel's id or name.",
     inputSchema: { type: "object", properties: { hotel: { type: "string", description: "Hotel id (from search_hotels) or name" } }, required: ["hotel"] },
     annotations: RO,
   },
@@ -318,6 +335,7 @@ const TOOLS = [
         max_price_gbp: { type: "number", description: "Highest typical nightly price in that month, in GBP" },
         min_score: { type: "number", description: "Lowest StayOdds score (0-100)" },
         sort: { type: "string", enum: ["score", "value"], description: "score (default), or value: furthest under the hotel's own usual price first" },
+        exclude_ids: { type: "array", items: { type: "string" }, description: "Hotel ids to leave out, e.g. ones already used" },
         limit: { type: "number", description: "How many to return (1-25, default 10)" },
       },
       required: ["month"],
@@ -338,6 +356,7 @@ const TOOLS = [
     inputSchema: { type: "object", properties: { collection: { type: "string" }, limit: { type: "number" } }, required: ["collection"] },
     annotations: RO,
   },
+  ...POST_TOOLS(RO),
 ];
 const HANDLERS: Record<string, (a: any) => Promise<unknown>> = {
   search_hotels: searchHotels,
@@ -346,13 +365,19 @@ const HANDLERS: Record<string, (a: any) => Promise<unknown>> = {
   find_hotels_by_month: hotelsByMonth,
   list_collections: listCollections,
   get_collection: getCollection,
+  get_share_card: posts.getShareCard,
+  get_insight_card: posts.getInsightCard,
+  get_insights: posts.getInsights,
+  spotlight_ideas: posts.spotlightIdeas,
+  whats_new: posts.whatsNew,
 };
 
 const INSTRUCTIONS =
   "StayOdds scores hotels from guest ratings, critics, awards and creator videos (0-100: how likely you are to love the stay). " +
   "Search first, then get_hotel for the detail. Quote the StayOdds score and link each hotel's StayOdds page. Prices are typical " +
   "nightly prices in GBP, not live quotes: send people to the page or the StayOdds app for live prices. " +
-  "For a month, the weather or the cheapest time to go, use find_hotels_by_month, or throughTheYear in get_hotel.";
+  "For a month, the weather or the cheapest time to go, use find_hotels_by_month, or throughTheYear in get_hotel. " +
+  "To write a post: spotlight_ideas or get_insights for the fact, get_share_card or get_insight_card for the picture, whats_new for news.";
 
 async function handle(msg: any): Promise<any | null> {
   const { id, method, params } = msg || {};
@@ -365,7 +390,7 @@ async function handle(msg: any): Promise<any | null> {
       return ok({
         protocolVersion: PROTOCOLS.includes(asked) ? asked : PROTOCOLS[0],
         capabilities: { tools: { listChanged: false } },
-        serverInfo: { name: "stayodds", title: "StayOdds", version: "1.1.0", websiteUrl: SITE },
+        serverInfo: { name: "stayodds", title: "StayOdds", version: "1.2.0", websiteUrl: SITE },
         instructions: INSTRUCTIONS,
       });
     }
