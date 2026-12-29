@@ -146,7 +146,8 @@ html body #giMosaic span b{color:#FFFFFF!important}
 .gi .note{border-top:1px solid var(--line);margin-top:16px;padding-top:12px;font-size:14px;color:var(--ink2)}
 .gi .note b{color:var(--ink)}
 .gi .foot{font-size:12px;color:var(--muted);margin-top:10px}
-.gi .chart{overflow-x:auto}
+.gi .chart{overflow:hidden}
+.gi .gi-all{display:block;width:100%;margin-top:12px;min-height:46px;border:0;border-radius:14px;background:var(--tone);color:#fff;font-family:inherit;font-size:15px;font-weight:700;cursor:pointer}
 .gi svg text{font-family:var(--body)}
 .gi .tip{position:fixed;pointer-events:none;background:var(--ink);color:var(--panel);font-size:12.5px;padding:7px 10px;border-radius:8px;max-width:260px;z-index:20;line-height:1.4}
 .gi .ideas{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
@@ -487,39 +488,77 @@ document.getElementById('disappoint').innerHTML = D.disappoint.map((r) => {
 }).join('');
 
 
-// shared dot + range chart (Ideas 3 and 5)
+// shared dot + range chart (Ideas 3 and 5). On a phone the name goes above its bar, so the whole chart fits the card (nothing to scroll sideways to)
+const CHARTS = {};
 function rangeChart(id, rows, opts){
-  const box = document.getElementById(id); box.innerHTML = '';
-  const W = 760, rowH = 30, top = 26, left = opts.left, right = 84, H = top + rows.length * rowH + 30;
-  const svg = el('svg', {viewBox:`0 0 ${W} ${H}`, width:'100%', role:'img', 'aria-label': opts.label, style:'min-width:560px;display:block'}, box);
+  const box = document.getElementById(id);
+  CHARTS[id] = (into, width, limit) => drawRange(into, id, rows, opts, width, limit);
+  fitChart(box, (w) => {
+    const few = w < 560 && rows.length > 24 && !box.dataset.all;
+    drawRange(box, id, rows, opts, w, few ? 15 : 0);
+    if (!few) return;
+    const more = document.createElement('button');
+    more.type = 'button'; more.className = 'gi-all'; more.textContent = `Show all ${rows.length}`;
+    more.onclick = () => { box.dataset.all = 1; drawRange(box, id, rows, opts, w, 0); };
+    box.appendChild(more);
+  });
+}
+// draws again when the card's width changes: turning the phone, unfolding it, opening a hidden tab
+function fitChart(box, draw){
+  let last = 0;
+  const go = () => { const w = Math.floor(box.clientWidth); if (w && w !== last && (!last || w < 560 || last < 560)) { last = w; draw(w); } };
+  go();
+  if (window.ResizeObserver) new ResizeObserver(go).observe(box); else addEventListener('resize', go);
+}
+function drawRange(box, id, allRows, opts, width, limit){
+  box.innerHTML = '';
+  const rows = limit ? allRows.slice(0, limit) : allRows, small = width < 560;
+  const W = small ? width : 760, rowH = small ? 52 : 30, top = 26, left = small ? 12 : opts.left, right = small ? 12 : 84, H = top + rows.length * rowH + 30;
+  const svg = el('svg', {viewBox:`0 0 ${W} ${H}`, width:'100%', role:'img', 'aria-label': opts.label, style:'display:block'}, box);
   const tone = getComputedStyle(box.closest('.panel') || box).getPropertyValue('--tone').trim() || css('--accent');
-  const gid = 'grad-' + id;
+  const gid = 'grad-' + id + (box.id === id ? '' : '-share');
   const defs = el('defs', {}, svg); const lgr = el('linearGradient', {id:gid, x1:0, x2:1, y1:0, y2:0}, defs);
   el('stop', {offset:'0%', 'stop-color':tone, 'stop-opacity':.18}, lgr); el('stop', {offset:'100%', 'stop-color':tone, 'stop-opacity':.55}, lgr);
   const x0 = opts.min, x1 = 100, sx = (v) => left + (v - x0) / (x1 - x0) * (W - left - right);
   for (let v = x0; v <= x1; v += 5){
-    el('line', {x1:sx(v), x2:sx(v), y1:top-6, y2:H-26, stroke:css('--line'), 'stroke-width':1}, svg);
-    el('text', {x:sx(v), y:H-8, 'text-anchor':'middle', 'font-size':11, fill:css('--muted')}, svg, v);
+    if (!small) el('line', {x1:sx(v), x2:sx(v), y1:top-6, y2:H-26, stroke:css('--line'), 'stroke-width':1}, svg);
+    el('text', {x:sx(v), y:H-8, 'text-anchor':'middle', 'font-size':small ? 12 : 11, fill:css('--muted')}, svg, v);
   }
-  el('text', {x:W-right+6, y:top-10, 'font-size':10.5, 'font-weight':700, fill:css('--muted')}, svg, 'score');
-  el('text', {x:W-right+40, y:top-10, 'font-size':10.5, fill:css('--muted')}, svg, opts.nLabel);
+  if (small) el('text', {x:W-8, y:top-10, 'text-anchor':'end', 'font-size':12, fill:css('--muted')}, svg, `${opts.nLabel} · score`);
+  else {
+    el('text', {x:W-right+6, y:top-10, 'font-size':10.5, 'font-weight':700, fill:css('--muted')}, svg, 'score');
+    el('text', {x:W-right+40, y:top-10, 'font-size':10.5, fill:css('--muted')}, svg, opts.nLabel);
+  }
   rows.forEach((r, i) => {
-    const y = top + i * rowH + rowH / 2;
+    const yTop = top + i * rowH, y = small ? yTop + 37 : yTop + rowH / 2, yText = small ? yTop + 19 : y + 4;
     const g = el('g', {tabindex:0}, svg);
-    el('rect', {x:0, y:y-rowH/2, width:W, height:rowH, rx:8, fill: i % 2 ? 'transparent' : tone, 'fill-opacity': i % 2 ? 0 : .045}, g);
-    el('text', {x:left-10, y:y+4, 'text-anchor':'end', 'font-size':12.5, 'font-weight': i < 3 ? 700 : 400, fill:css('--ink')}, g, r.label);
-    if (r.logo){ const im = el('image', {x:2, y:y-10, width:64, height:20, preserveAspectRatio:'xMinYMid meet'}, g); im.setAttributeNS('http://www.w3.org/1999/xlink', 'href', r.logo); im.setAttribute('href', r.logo); }
-    if (r.min != null) el('line', {x1:sx(r.min), x2:sx(r.max), y1:y, y2:y, stroke:css('--muted'), 'stroke-opacity':.55, 'stroke-width':2, 'stroke-linecap':'round'}, g);
-    el('rect', {x:sx(r.q1), y:y-6, width:Math.max(6, sx(r.q3)-sx(r.q1)), height:12, rx:6, fill:`url(#${gid})`}, g);
-    el('circle', {cx:sx(r.median), cy:y, r:10, fill:tone, 'fill-opacity':.16}, g);
-    el('circle', {cx:sx(r.median), cy:y, r:6.5, fill:tone, stroke:'#FFFFFF', 'stroke-width':2.5}, g);
-    el('text', {x:W-right+6, y:y+4, 'font-size':12.5, 'font-weight':800, fill:tone}, g, Math.round(r.median));
-    el('text', {x:W-right+40, y:y+4, 'font-size':11, fill:css('--muted')}, g, r.n);
+    el('rect', {x:0, y:yTop, width:W, height:rowH, rx:8, fill: i % 2 ? 'transparent' : tone, 'fill-opacity': i % 2 ? 0 : .045}, g);
+    if (small) for (let v = x0; v <= x1; v += 5) el('line', {x1:sx(v), x2:sx(v), y1:y-9, y2:y+9, stroke:css('--line'), 'stroke-width':1}, g); // short lines, so none crosses a name
+    const logoW = small ? 52 : 64;
+    if (r.logo){ const im = el('image', {x:small ? 8 : 2, y:small ? yTop + 5 : y-10, width:logoW, height:small ? 18 : 20, preserveAspectRatio:'xMinYMid meet'}, g); im.setAttributeNS('http://www.w3.org/1999/xlink', 'href', r.logo); im.setAttribute('href', r.logo); }
+    if (small){
+      const nx = r.logo ? 8 + logoW + 8 : 8;
+      const t = el('text', {x:nx, y:yText, 'font-size':14, 'font-weight': i < 3 ? 700 : 500, fill:css('--ink')}, g, r.label);
+      const room = W - nx - 84, len = t.getComputedTextLength ? t.getComputedTextLength() : 0;
+      if (len > room) t.setAttribute('font-size', Math.max(10, 14 * room / len).toFixed(1));
+      el('text', {x:W-36, y:yText, 'text-anchor':'end', 'font-size':12, fill:css('--muted')}, g, r.n);
+      el('text', {x:W-8, y:yText, 'text-anchor':'end', 'font-size':15, 'font-weight':800, fill:tone}, g, Math.round(r.median));
+    } else {
+      el('text', {x:left-10, y:yText, 'text-anchor':'end', 'font-size':12.5, 'font-weight': i < 3 ? 700 : 400, fill:css('--ink')}, g, r.label);
+      el('text', {x:W-right+6, y:yText, 'font-size':12.5, 'font-weight':800, fill:tone}, g, Math.round(r.median));
+      el('text', {x:W-right+40, y:yText, 'font-size':11, fill:css('--muted')}, g, r.n);
+    }
+    const at = (v) => sx(Math.max(x0, v));
+    if (r.min != null) el('line', {x1:at(r.min), x2:at(r.max), y1:y, y2:y, stroke:css('--muted'), 'stroke-opacity':.55, 'stroke-width':2, 'stroke-linecap':'round'}, g);
+    el('rect', {x:at(r.q1), y:y-6, width:Math.max(6, at(r.q3)-at(r.q1)), height:12, rx:6, fill:`url(#${gid})`}, g);
+    el('circle', {cx:at(r.median), cy:y, r:10, fill:tone, 'fill-opacity':.16}, g);
+    el('circle', {cx:at(r.median), cy:y, r:6.5, fill:tone, stroke:'#FFFFFF', 'stroke-width':2.5}, g);
     const enter = (e) => showTip(e, r.tip);
     g.addEventListener('mousemove', enter); g.addEventListener('mouseleave', hideTip);
-    g.addEventListener('focus', () => { const b = g.getBoundingClientRect(); showTip({clientX:b.left+left, clientY:b.top}, r.tip); }); g.addEventListener('blur', hideTip);
+    g.addEventListener('focus', () => { const b = g.getBoundingClientRect(); showTip({clientX:b.left + Math.min(left, 190), clientY:b.top}, r.tip); }); g.addEventListener('blur', hideTip);
   });
 }
+window.giCharts = CHARTS;
 function drawAll(){
   rangeChart('brands', D.brands.map((b) => ({label:b.brand, logo:b.logo, n:b.n, median:b.median, q1:b.q1, q3:b.q3, min:b.min, max:b.max,
     tip:`<b>${esc(b.brand)}</b><br>Typical hotel ${b.median}/100 · ${b.n} hotels<br>Best: ${esc(b.best)}<br>Lowest: ${esc(b.worst)}`})),
@@ -529,9 +568,10 @@ function drawAll(){
     tip:`<b>${esc(k)}</b><br>Typical guest score ${D.tiers[k].median}/100<br>Middle half: ${D.tiers[k].q1.toFixed(0)}–${D.tiers[k].q3.toFixed(0)} · ${D.tiers[k].n} hotels`})),
     {left:190, min:85, nLabel:'hotels', label:'Guest score by award'});
   // Idea 4 scatter
-  const box = document.getElementById('scatter'); box.innerHTML = '';
-  const W = 760, H = 460, L = 54, R = 20, T = 16, B = 46;
-  const svg = el('svg', {viewBox:`0 0 ${W} ${H}`, width:'100%', role:'img', 'aria-label':'Critic score against guest score', style:'min-width:520px;display:block'}, box);
+  const drawScatter = (box, width) => {
+  box.innerHTML = '';
+  const small = width < 560, W = small ? width : 760, H = small ? 380 : 460, L = small ? 42 : 54, R = small ? 12 : 20, T = 16, B = 46;
+  const svg = el('svg', {viewBox:`0 0 ${W} ${H}`, width:'100%', role:'img', 'aria-label':'Critic score against guest score', style:'display:block'}, box);
   const xs = (v) => L + (v - 20) / 80 * (W - L - R), ys = (v) => T + (100 - v) / 40 * (H - T - B);
   for (let v = 20; v <= 100; v += 10){ el('line',{x1:xs(v),x2:xs(v),y1:T,y2:H-B,stroke:css('--line')},svg); el('text',{x:xs(v),y:H-B+18,'text-anchor':'middle','font-size':11,fill:css('--muted')},svg,v); }
   for (let v = 60; v <= 100; v += 10){ el('line',{x1:L,x2:W-R,y1:ys(v),y2:ys(v),stroke:css('--line')},svg); el('text',{x:L-8,y:ys(v)+4,'text-anchor':'end','font-size':11,fill:css('--muted')},svg,v); }
@@ -553,10 +593,14 @@ function drawAll(){
   const placed = [];
   labelled.sort((a, b) => a.g - b.g).forEach((p) => {
     const y = ys(p.g) + 4, x = xs(p.c) - 9;
-    if (placed.some((q) => Math.abs(q.y - y) < 15 && Math.abs(q.x - x) < 140)) return;
+    if (placed.some((q) => Math.abs(q.y - y) < 15 && Math.abs(q.x - x) < (small ? W : 140))) return;
+    const t = el('text',{x,y,'text-anchor':'end','font-size':11.5,'font-weight':600,fill:css('--ink')},svg,p.n);
+    if (t.getComputedTextLength && t.getComputedTextLength() > x - L) { t.remove(); return; } // it would run off the left edge
     placed.push({x, y});
-    el('text',{x,y,'text-anchor':'end','font-size':11.5,'font-weight':600,fill:css('--ink')},svg,p.n);
   });
+  };
+  CHARTS.scatter = drawScatter;
+  fitChart(document.getElementById('scatter'), (w) => drawScatter(document.getElementById('scatter'), w));
   // price levels
   if (D.price && D.price.length){
     rangeChart('price', D.price.map((b) => ({label:b.band, n:b.n, median:b.median, q1:b.q1, q3:b.q3, min:b.min, max:b.max,
