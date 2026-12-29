@@ -130,7 +130,8 @@
     "moor-hall": {
       "nuitee_hotel_id": null,
       "lat": 53.54185,
-      "lng": -2.88964
+      "lng": -2.88964,
+      "hero_image_url": "assets/card-photos/moor-hall.webp"
     },
     "melia-fuerteventura": {
       "nuitee_hotel_id": null,
@@ -1803,7 +1804,9 @@
     "harbor-house-inn": {
       "lat": 39.13635,
       "lng": -123.71955,
-      "nuitee_hotel_id": null
+      "nuitee_hotel_id": null,
+      "hero_image_url": "assets/card-photos/harbor-house-inn.webp",
+      "image_license_source": "hotel_official_site"
     },
     "the-merrion": {
       "lat": 53.33849,
@@ -1839,8 +1842,8 @@
       "lat": 31.81354,
       "lng": 130.75711,
       "nuitee_hotel_id": null,
-      "hero_image_url": "",
-      "image_license_source": ""
+      "hero_image_url": "assets/card-photos/gajoen.webp",
+      "image_license_source": "hotel_official_site"
     },
     "the-mulia": {
       "nuitee_hotel_id": "lp67378",
@@ -9365,6 +9368,13 @@
       "property_id": "the-mulia",
       "partner_source": "nuitee_connect",
       "why": "the score of Mulia Resort next door, until the next check of The Mulia itself"
+    },
+    {
+      "table": "official_awards",
+      "property_id": "crown-sydney",
+      "award_body": "LaListe",
+      "label": "LaListe Top 1000 2026: 91.5/100",
+      "why": "the whole resort; shown on Crown Towers, which has its own 93.5"
     }
   ],
   "award_links": {

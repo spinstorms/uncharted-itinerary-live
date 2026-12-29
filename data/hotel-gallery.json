@@ -177545,6 +177545,118 @@
    "src": "liteapi",
    "liteapiId": "lp6555c8b5",
    "liteapiName": "Hoiana Hotel & Suites"
+  },
+  "wymara-villas": {
+   "photos": [
+    {
+     "u": "https://lirp.cdn-website.com/1ce73612/dms3rep/multi/opt/Wymara+Resort+and+Villas+Turks+and+Caicos-1920w.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://irp.cdn-website.com/1ce73612/dms3rep/multi/opt/Wymara+Resort+and+Villas+Beach-2d-c7d1daf6-1920w.jpg",
+     "c": ""
+    }
+   ],
+   "src": "official"
+  },
+  "hotel-d-inghilterra-roma": {
+   "photos": [
+    {
+     "u": "https://x3jh6o6w.cdn.imgeng.in/assets/uploads/Starhotels-Collezione/Hotel-d-inghilterra/GALLERY/hir-exterior-2023.jpg?imgeng=/w_1200/h_630/m_cropbox",
+     "c": ""
+    }
+   ],
+   "src": "official"
+  },
+  "the-waterside-inn": {
+   "photos": [
+    {
+     "u": "https://www.waterside-inn.co.uk/wp-content/uploads/2026/05/JamieLau-WI0821-LowRes-8096-1920x860.jpg",
+     "c": ""
+    }
+   ],
+   "src": "official"
+  },
+  "st-julien-hotel-spa": {
+   "photos": [
+    {
+     "u": "https://stjulien.com/wp-content/uploads/2022/09/StJulien-ediface-w-flatirons.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://stjulien.com/wp-content/uploads/2025/12/New-Lobby-1600x900.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://stjulien.com/wp-content/uploads/2022/07/Mountain-view-balcony.jpg",
+     "c": ""
+    }
+   ],
+   "src": "official"
+  },
+  "tributary-hotel": {
+   "photos": [
+    {
+     "u": "https://cdn.prod.website-files.com/67e22bcd91c7b0d3f0e1d1ad/68f7af8159ca2312a061868f_Tributary-McKenzie_254914.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://cdn.prod.website-files.com/67e22bcd91c7b0d3f0e1d1ad/67fb222614dc5b7fe31bf8c8_05_Tributary_0478.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://cdn.prod.website-files.com/67e22bcd91c7b0d3f0e1d1ad/67fb2226e93dc9d9b235cb89_Tributary_0600.jpg",
+     "c": ""
+    }
+   ],
+   "src": "official"
+  },
+  "the-lodge-at-glendorn": {
+   "photos": [
+    {
+     "u": "https://glendorn.wpenginepowered.com/wp-content/uploads/2016/02/150727-124-1-1024x683.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://glendorn.wpenginepowered.com/wp-content/uploads/2016/11/2015110204_Glendorn_15-1024x655.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://glendorn.wpenginepowered.com/wp-content/uploads/2016/11/2015110204_Glendorn_12-1024x655.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://glendorn.wpenginepowered.com/wp-content/uploads/2016/11/2015110204_Glendorn_09-1024x410.jpg",
+     "c": ""
+    }
+   ],
+   "src": "official"
+  },
+  "gajoen": {
+   "photos": [
+    {
+     "u": "https://gajoen.jp/assets/images/index/visual01.jpg",
+     "c": ""
+    },
+    {
+     "u": "http://gajoen.jp/assets/images/ogp.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://gajoen.jp/assets/images/index/visual03.jpg",
+     "c": ""
+    }
+   ],
+   "src": "official"
+  },
+  "harbor-house-inn": {
+   "photos": [
+    {
+     "u": "https://static.wixstatic.com/media/72db9d_23813373b2a248f28607e95bd50dd6e2%7Emv2.jpg/v1/fit/w_2500,h_1330,al_c/72db9d_23813373b2a248f28607e95bd50dd6e2%7Emv2.jpg",
+     "c": ""
+    }
+   ],
+   "src": "official"
   }
  }
 }
