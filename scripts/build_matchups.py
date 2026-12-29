@@ -365,8 +365,8 @@ def write_matchups(dist: Path, hotels: list[dict[str, Any]], template: str, comp
         rows = (
             _row("StayOdds score", f"{pa}%", f"{pb}%", _cmp(pa, pb))
             + _row("Score basis", esc(sa.get("formula") or ""), esc(sb.get("formula") or ""))
-            + _row("Uncharted Stay", f"{sa.get('ours100')}/100" if sa.get("ours100") else "—",
-                   f"{sb.get('ours100')}/100" if sb.get("ours100") else "—", _cmp(sa.get("ours100"), sb.get("ours100")))
+            + _row("Uncharted Stay", f"{sa['ours100'] / 4:g}/25" if sa.get("ours100") else "—",
+                   f"{sb['ours100'] / 4:g}/25" if sb.get("ours100") else "—", _cmp(sa.get("ours100"), sb.get("ours100")))
             + _row("Consensus", f"{sa.get('marketOdds')}%" if sa.get("marketOdds") is not None else "—",
                    f"{sb.get('marketOdds')}%" if sb.get("marketOdds") is not None else "—", _cmp(sa.get("marketOdds"), sb.get("marketOdds")))
             + _row("Verified guests", fmt_g(ga, gca), fmt_g(gb, gcb), _cmp(ga, gb))

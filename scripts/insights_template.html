@@ -291,7 +291,7 @@ html body #giMosaic span b{color:#FFFFFF!important}
 <section class="panel t-red" aria-labelledby="h10a">
   <div class="eyebrow" id="our-stays">Our stays vs guests</div>
   <h2 id="h10a">Where we and other guests disagree most</h2>
-  <p class="sub">Our filmed-stay score next to the guest score for the hotels we've stayed in. Below zero: guests liked it more than we did.</p>
+  <p class="sub">Our own score from the stay next to the guests' score.</p>
   <div id="ours" style="display:grid;gap:8px"></div>
 </section>
 
@@ -629,9 +629,9 @@ function drawAll(){
     const w = Math.min(100, Math.abs(o.gap) * 3);
     const neg = o.gap < 0;
     return `<div style="display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr) 54px;gap:10px;align-items:center;font-size:14px">
-      <span class="gi-row">${ph(o.id, 'sm')}<span>${link(o)}<br><span style="color:var(--muted);font-size:12px">Us ${o.ours} · Guests ${o.g}</span></span></span>
+      <span class="gi-row">${ph(o.id, 'sm')}<span>${link(o)}<br><span style="color:var(--muted);font-size:12px">Guests ${o.g}%</span></span></span>
       <span style="display:flex;justify-content:${neg ? 'flex-end' : 'flex-start'};${neg ? 'border-right' : 'border-left'}:2px solid var(--line)"><i style="display:block;height:10px;width:${w}%;border-radius:99px;background:${neg ? 'var(--ink2)' : 'var(--accent)'}"></i></span>
-      <b style="text-align:right">${o.gap > 0 ? '+' : ''}${o.gap}</b></div>`;
+      <b style="text-align:right;color:var(--accent)">${o.ours / 4}/25</b></div>`;
   }).join('');
   document.getElementById('telSub').textContent = `${D.telN} hotels have a published Telegraph review score. These are the ones where the critic and ${'guests'} disagree most.`;
   const telCard = (t, over) => `<div class="idea"><span class="tag">${over ? 'Telegraph rates it higher' : 'Guests rate it higher'}</span><h3 class="gi-row" style="margin-top:6px">${ph(t.id, 'sm')}<span>${link(t)}</span></h3><p>Telegraph <b>${t.t}</b> · Guests <b style="color:var(--accent)">${t.g}</b> from ${t.rc.toLocaleString('en-GB')} reviews</p></div>`;
