@@ -139,7 +139,7 @@
     head.innerHTML = '<div style="display:flex;align-items:center;gap:8px"><img src="/assets/stayodds-favicon-128.png?v=5" alt="" style="width:26px;height:26px"><span style="font-weight:800;font-size:27px;line-height:1.2">StayOdds<span style="color:#E8501A">.</span></span></div>' +
       '<span style="font-weight:700;font-size:14px;color:#C2410C">Guest insights</span>';
     var body = sec.cloneNode(true);
-    [].forEach.call(body.querySelectorAll(".eyebrow"), function (n) { n.style.setProperty("letter-spacing", "0", "important"); n.style.setProperty("font-size", "13px", "important"); });
+    [].forEach.call(body.querySelectorAll(".eyebrow"), function (n) { n.textContent = n.textContent.trim().toUpperCase(); n.style.setProperty("text-transform", "none", "important"); n.style.setProperty("font-family", "Poppins, sans-serif", "important"); n.style.setProperty("padding", "5px 13px", "important"); n.style.setProperty("white-space", "nowrap", "important"); n.style.setProperty("letter-spacing", "0", "important"); n.style.setProperty("font-size", "13px", "important"); });
     // the rank on a photo is a button on the page: in a picture it is just the words
     [].forEach.call(body.querySelectorAll(".so-rl-btn"), function (b) {
       var t = document.createElement("span"), small = b.querySelector("small");
