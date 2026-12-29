@@ -1,0 +1,1 @@
+{"at": "2026-12-29T10:59:55Z", "method": "PATCH", "path": "/rest/v1/properties?id=eq.white-exclusive-suites-villas", "headers": {"Accept": "application/json", "Content-type": "application/json", "Prefer": "return=minimal"}, "body": "{\"hero_image_url\": \"assets/card-photos/white-exclusive-suites-villas.webp\"}", "workflow": "Set hand-picked hotel photos and brand logos"}
