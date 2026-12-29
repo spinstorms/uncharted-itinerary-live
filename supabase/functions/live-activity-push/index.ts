@@ -108,7 +108,8 @@ async function refreshFromFlightData(row: Row): Promise<{ row: Row; alert?: { ti
   const next: Record<string, unknown> = {
     delayMinutes: delay >= 5 ? delay : 0,
     departNew: delay >= 5 ? hhmm(l.depart?.actual || l.depart?.estimated) : "",
-    arriveNew: Math.abs(arrDelay) >= 5 && l.arrive?.scheduled ? new Date(Date.parse(l.arrive.scheduled + "Z") + arrDelay * MIN).toISOString().slice(11, 16) : "",
+    // only the airport it leaves from has spoken: the timetable's landing, as the app sent it (29 Dec 2026)
+    arriveNew: Math.abs(arrDelay) >= 5 && (l.arrive?.scheduled || st.landDue) ? new Date(Date.parse((l.arrive?.scheduled || st.landDue) + "Z") + arrDelay * MIN).toISOString().slice(11, 16) : "",
     // the stage from the flight data, so the card never says "Landed" while the flight is in the air (and never stays
     // "in the air" more than 20 minutes past the landing time if the data stops)
     phase: l.flightStatus === "landed" ? "landed" : tookOff && Number.isFinite(schedArr) && Date.now() < schedArr + (arrDelay + 20) * MIN ? "air" : "",
