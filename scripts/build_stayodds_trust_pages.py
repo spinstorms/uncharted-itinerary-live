@@ -250,7 +250,7 @@ PAGES: dict[str, dict[str, str]] = {
       <section class="so-trust-hero">
         <span class="so-trust-kicker">Terms of Use</span>
         <h1>StayOdds Terms of Use &amp; Disclosures</h1>
-        <p>Effective date: 28 December 2026 &bull; These terms cover the <strong>StayOdds app</strong> (iPhone, iPad, Apple Watch, Android and Wear OS) and <strong>stayodds.com</strong>. By using either, you agree to them.</p>
+        <p>Effective date: 29 December 2026 &bull; These terms cover the <strong>StayOdds app</strong> (iPhone, iPad, Apple Watch, Android and Wear OS) and <strong>stayodds.com</strong>. By using either, you agree to them.</p>
       </section>
 
       <section class="so-trust-card">
@@ -286,6 +286,7 @@ PAGES: dict[str, dict[str, str]] = {
 
       <section class="so-trust-card">
         <h2>6. Contact</h2>
+        <p>StayOdds is run by Oliver Khademi, trading as The Uncharted Itinerary, 3-5 Carlisle Road, Eastbourne BN21 4BT, United Kingdom.</p>
         <p>Questions about these terms can be sent to <a href="mailto:hello@uncharteditinerary.com">hello@uncharteditinerary.com</a>.</p>
       </section>
     </div>
