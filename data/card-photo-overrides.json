@@ -2014,6 +2014,11 @@
       "source": "official",
       "site": "https://riadfes.com/",
       "note": "the salon; the hotel's own site (28 Dec 2026, checked by eye)"
+    },
+    "white-exclusive-suites-villas": {
+      "url": "https://static.cupid.travel/hotels/361570825.jpg",
+      "source": "liteapi",
+      "note": "the lobby and its stone arch, instead of the shore from the air"
     }
   }
 }
