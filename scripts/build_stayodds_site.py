@@ -394,7 +394,7 @@ def _fill_written_takeaways(props: list[dict[str, Any]], facts: dict[str, dict[s
 
 # "None mentioned" under Know before you book (17 hotels), "Loyal Marriott member" as Why guests love it (29 Dec 2026)
 _SAYS_NOTHING = re.compile(
-    r"^(none( (mentioned|reported|noted|specified|given))?(\s*•.*)?$|no negative (aspects|points|comments) mentioned|(loyal|long-?time|returning) [\w ]*(member|guest|visitor)\b)", re.I)
+    r"^(none( (mentioned|reported|noted|specified|given))?(\s*•.*)?$|no negative (aspects|points|comments) mentioned|(loyal|long-?time|returning) [\w ]*\b(member|guest|visitor)\b)", re.I)
 
 
 def _non_latin(s: str) -> bool:
