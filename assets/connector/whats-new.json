@@ -1,7 +1,7 @@
 {
 "recordsFrom": "2026-12-08",
-"upTo": "8275c6f3d6d30ba23004e21f73a1a0f84252bac0",
-"upToDate": "2026-12-29T13:30:06Z",
+"upTo": "5d9a47e8145c507becc58a1c090efbdc5e5b3bb9",
+"upToDate": "2026-12-29T18:54:18Z",
 "scoringChanged": ["2026-12-10", "2026-12-11"],
 "changes": [
 {"date": "2026-12-29", "kind": "score_change", "id": "villa-cordevigo", "from": 95, "to": 97, "because": {"criticScores": {"from": 0, "to": 1}}},
