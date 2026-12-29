@@ -103,10 +103,21 @@ function reads(x: any, now: number): Plane | null {
     type: typeof x.t === "string" && x.t ? x.t : null, reg: typeof x.r === "string" && x.r ? x.r : null, hex: /^[0-9a-f]{6}$/i.test(x.hex ?? "") ? x.hex : undefined, ...extras(x, ground),
   };
 }
-/** what this flight calls itself on the radio: "QF2" -> ["QFA2"] */
-export async function callsOf(flight: string): Promise<string[]> {
+// Airlines that fly their short numbers with zeros in front: AM 8 is AMX008, BR 68 is EVA068, IB 169 is IBE0169 (heard on
+// adsb.lol, 29 Dec 2026: Oliver's AM 8 was over the Midlands while we listened for AMX8)
+const THREE = new Set(["AEA", "AFR", "AHY", "AMX", "CEB", "CPA", "ELY", "EVA", "GFA", "GTI", "KAL", "SJX", "SKY"]), FOUR = new Set(["IBE", "MXY"]);
+/** the names one number can go by on the radio, the likeliest first: every airline's two-digit numbers can wear zeros */
+export function radioNames(code: string, number: string): string[] {
+  const plain = `${code}${number}`, n = number.replace(/\D/g, "").length, more = number.slice(n);
+  const zeros = (to: number) => `${code}${number.slice(0, n).padStart(to, "0")}${more}`;
+  if (FOUR.has(code) && n < 4) return [zeros(4), plain];
+  if (n > 2) return [plain];
+  return THREE.has(code) ? [zeros(3), plain] : [plain, zeros(3)];
+}
+/** what this flight calls itself on the radio: "QF2" -> ["QFA2"], and with `zeros` ["QFA2", "QFA002"] (plane-position asks for both) */
+export async function callsOf(flight: string, zeros = false): Promise<string[]> {
   const f = split(flight);
-  return f ? (await icao(f[0])).map((code) => `${code}${f[1]}`) : [];
+  return f ? (await icao(f[0])).flatMap((code) => (zeros ? radioNames(code, f[1]) : [`${code}${f[1]}`])) : [];
 }
 const heard = new Map<string, { at: number; all: Plane[] }>();
 /** the plane last flying this number, so the next look can ask for that one plane */
@@ -115,7 +126,7 @@ let day = "", used = 0;
 /** every plane using this flight's callsign now (nearly always none or one). adsb.lol first; when it hears nothing, or can't
  * be asked, the other networks in heard.ts. Throws only when nobody could answer */
 /** `soon`: this plane is coming in to land, so it is looked for again after a minute, not four (while the day's requests last) */
-export async function planesOf(flight: string, to?: string, soon?: (p: Plane) => boolean): Promise<Plane[]> {
+export async function planesOf(flight: string, to?: string, soon?: (p: Plane) => boolean, zeros = false): Promise<Plane[]> {
   const f = split(flight), now = Date.now();
   if (!f) return [];
   const id = f.join(""), had = heard.get(id);
@@ -126,7 +137,7 @@ export async function planesOf(flight: string, to?: string, soon?: (p: Plane) =>
   const today = new Date(now).toISOString().slice(0, 10);
   if (day !== today) { day = today; used = 0; }
   let all: Plane[] = [], failed: unknown = null;
-  const calls = await callsOf(flight);
+  const calls = await callsOf(flight, zeros);
   try {
     for (const call of calls) {
       if (used >= DAY_CAP) throw new Error("cap");

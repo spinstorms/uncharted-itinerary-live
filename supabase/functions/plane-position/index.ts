@@ -44,7 +44,7 @@ async function saved(id: string, answer?: Said): Promise<Said | undefined> {
 
 async function number(flight: string): Promise<Response> {
   let busy = false;
-  const [route, planes] = await Promise.all([routeOf(flight).catch(() => null), planesOf(flight).catch(() => { busy = true; return []; })]);
+  const [route, planes] = await Promise.all([routeOf(flight).catch(() => null), planesOf(flight, undefined, undefined, true).catch(() => { busy = true; return []; })]);
   const p = (route && planes.find((x) => onRoute(x, route.from, route.to))) || planes[0] || null;
   if (!route && !p) return json({ status: "none" });
   const on = !!(p && route && onRoute(p, route.from, route.to));
@@ -67,17 +67,17 @@ Deno.serve(async (req) => {
   if (!split(flight) || ![ax, bx].every((v) => Math.abs(v) <= 90) || ![ay, by].every((v) => Math.abs(v) <= 180)) return json({ error: "flight, ax, ay, bx and by are needed" }, 400);
   try {
     const a = { lat: ax, lng: ay }, b = { lat: bx, lng: by };
-    const p = (await planesOf(flight, undefined, (x) => km(x, b) < 150)).find((x) => onRoute(x, a, b));
+    const p = (await planesOf(flight, undefined, (x) => km(x, b) < 150, true)).find((x) => onRoute(x, a, b));
     const id = [flight, ...[ax, ay, bx, by].map((v) => v.toFixed(1))].join("|");
     if (!p) {
       const before = last.get(id) ?? await saved(id).catch(() => undefined);
       if (before && Date.now() - before.at < LAST) {
         last.set(id, before);
-        return json({ status: "live", ...before, calls: await callsOf(flight).catch(() => []) });
+        return json({ status: "live", ...before, calls: await callsOf(flight, true).catch(() => []) });
       }
     }
     // "calls": what the app listens for if it asks OpenSky itself
-    if (!p) return json({ status: "none", calls: await callsOf(flight).catch(() => []) });
+    if (!p) return json({ status: "none", calls: await callsOf(flight, true).catch(() => []) });
     const { hex: _hex, by: _by, ...said } = p;
     const past = await historyOf(p, a, b).catch(() => ({ trail: [] as [number, number][] }));
     // the line flown is always adsb.lol's, so both are named when another network heard it last
