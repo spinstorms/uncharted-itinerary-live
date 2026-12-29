@@ -303,6 +303,38 @@
 "lang":"zh",
 "name":"上海外滩华尔道夫酒店",
 "sources":"Wikidata Q25112766 (zh label); OpenStreetMap only had the bare brand."
+},
+"halekulani-okinawa":{
+"lang":"ja",
+"name":"ハレクラニ沖縄",
+"sources":"The hotel's own local name, as on the map (checked by hand 29 Dec 2026)"
+},
+"zaborin-niseko":{
+"lang":"ja",
+"name":"坐忘林",
+"sources":"The hotel's own local name, as on the map (checked by hand 29 Dec 2026)"
+},
+"ryokan-onomichi-nishiyama":{
+"lang":"ja",
+"name":"西山別館",
+"sources":"The hotel's own local name, as on the map (checked by hand 29 Dec 2026)"
+},
+"bab-samhan-a-luxury-collection-hotel-diriyah":{
+"lang":"ar",
+"name":"فندق باب سمحان",
+"sources":"The hotel's own local name, as on the map (checked by hand 29 Dec 2026)"
+},
+"conrad-macao":{
+"name":null,
+"sources":"The map gives a bare brand or another hotel's name (29 Dec 2026)"
+},
+"corinthia-grand-hotel-du-boulevard-bucharest":{
+"name":null,
+"sources":"The map gives a bare brand or another hotel's name (29 Dec 2026)"
+},
+"hyatt-place-kuala-lumpur-bukit-jalil":{
+"name":null,
+"sources":"The map gives a bare brand or another hotel's name (29 Dec 2026)"
 }
 }
 }

@@ -205,3 +205,5 @@ Compare in the share card layout shipped OTA (Mac Claude, 24 Dec)
 - 2026-12-28 18:50 · Claude Code (Mac) "app main": DONE, released: Recommended only counts stays (scripts/score_logo.py STAYED), list photos use the chosen cover (build_award_lists.py), gallery clean-up (data/hotel-gallery.json), EDITION review, satellite credit. released
 
 - 2026-12-29 · Claude Code (Mac) "app main": DONE, released: Time Out stars counted as a critic for 13 hotels (data/editorial-overlay.json, Oliver yes 29 Dec); rebuild-site-data run follows
+
+- 2026-12-29 05:09 · Claude Code (Mac) "app main": DONE, released: scripts/fill_hotel_local_names.py, data/hotel-local-names*.json (a taxi address only uses the road the map gives for the hotel itself), data/pin-overrides.json (35 pins)

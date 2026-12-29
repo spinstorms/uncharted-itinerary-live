@@ -172,6 +172,22 @@ def is_the_hotel(p, h) -> bool:
     return dist_m(p, h) < 300
 
 
+def name_share(p, h) -> float:
+    """How much of our name the map's name for this place has, 0 to 1."""
+    words = [w for w in fold(h["name"]).split() if len(w) >= 3 and w not in SKIP_WORDS]
+    names = " | ".join(fold(str(v)) for k, v in ((p or {}).get("namedetails") or {}).items() if k.startswith("name") or k == "int_name")
+    return sum(1 for w in words if w in names) / len(words) if words else 0.0
+
+
+def same_name(p, h) -> bool:
+    """One of the map's names has exactly our name's real words, so it is this hotel even when our pin is a few hundred
+    metres out. Both ways, or Four Seasons Bogotá became its sister hotel Casa Medina (29 Dec 2026)."""
+    def words(t: str) -> list:
+        return sorted(w for w in fold(t).split() if len(w) >= 2 and w not in SKIP_WORDS)  # The Venice Venice Hotel
+    ours = words(h["name"])
+    return bool(ours) and any(words(str(v)) == ours for k, v in ((p or {}).get("namedetails") or {}).items() if k.startswith("name") or k == "int_name")
+
+
 def local_name_from(nd: dict | None, lang: str, english: str, traditional: bool) -> str | None:
     if not nd:
         return None
@@ -226,16 +242,21 @@ def lookup(osm: Osm, h: dict, lang: str) -> dict | None:
                 f"&limit=3&bounded=1&viewbox={box}&accept-language={al}")
     p = next((x for x in j if is_the_hotel(x, h)), None) if isinstance(j, list) else None
     name = local_name_from((p or {}).get("namedetails"), lang, h["name"], traditional)
-    # the street and district in the local language: from the hotel itself when the map has it, otherwise from the
-    # coordinates (works even when the hotel isn't on the map). Skipping the second request when it isn't needed
-    # halves the run.
-    ad = p.get("address") if p and (p.get("address") or {}).get("road") and dist_m(p, h) < 300 else None
-    if ad is None:
+    # The street only ever comes from the hotel's own entry on the map. The road nearest to our pin is a guess, and this is
+    # shown to a taxi driver: The St. Regis Bali said "Mayaloka Residence III", the houses next door (29 Dec 2026). A hotel
+    # that isn't on the map gets its district and town.
+    ad = p.get("address") if p and (same_name(p, h) or (dist_m(p, h) < 300 and name_share(p, h) >= 0.5)) else None
+    if not (ad or {}).get("road"):
         rj = osm.get(f"https://nominatim.openstreetmap.org/reverse?lat={lat}&lon={lng}&format=jsonv2&zoom=18"
                      f"&addressdetails=1&namedetails=1&accept-language={al}")
-        if not name and isinstance(rj, dict) and is_the_hotel(rj, h):
+        rj = rj if isinstance(rj, dict) else {}
+        same = is_the_hotel(rj, h) and name_share(rj, h) >= 0.5  # not the hotel next door
+        if not name and same:
             name = local_name_from(rj.get("namedetails"), lang, h["name"], traditional)
-        ad = (rj.get("address") if isinstance(rj, dict) else None) or (p or {}).get("address")
+        if same and not ad:
+            ad = rj.get("address")
+        if not ad:
+            ad = {k: v for k, v in (rj.get("address") or (p or {}).get("address") or {}).items() if k not in ("road", "house_number")}
     address = address_from(ad, lang)
     if not name and not address:
         return None
