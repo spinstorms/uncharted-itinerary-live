@@ -490,6 +490,17 @@ Deno.serve(async (req: Request) => {
     const cacheRes = await rest(sbUrl, sbKey,
       `flight_status_cache?flight_iata=eq.${flight}&flight_date=eq.${date}&select=payload,lookups,fetched_at`);
     let cached = cacheRes.ok ? (await cacheRes.json())[0] : undefined;
+    // one number can be two flights in a day (QF1 is Sydney to Singapore, then Singapore to London). The saved answer was
+    // whichever leg was asked first, so London was given Singapore's landing time (28 Dec 2026). An app that says where it
+    // leaves from gets its own leg, kept in a row of its own when the shared one is about the other
+    const iata3 = (v: unknown) => (/^[A-Z]{3}$/.test(String(v ?? "").toUpperCase()) ? String(v).toUpperCase() : null);
+    const leaves = iata3(u.searchParams.get("from"));
+    let row = flight;
+    if (leaves && cached?.payload?.depart?.iata && iata3(cached.payload.depart.iata) !== leaves) {
+      row = `${flight}:${leaves}`;
+      const mine = await rest(sbUrl, sbKey, `flight_status_cache?flight_iata=eq.${row}&flight_date=eq.${date}&select=payload,lookups,fetched_at`);
+      cached = mine.ok ? (await mine.json())[0] : undefined;
+    }
     // somebody pressed "Check again": one paid look outside the usual times, at most twice for a flight and never within
     // 30 minutes of the last one
     const again = u.searchParams.get("fresh") === "1";
@@ -513,7 +524,7 @@ Deno.serve(async (req: Request) => {
       // fetched_at stays the last PAID look: the windows below go by it
       await rest(sbUrl, sbKey, "flight_status_cache", {
         method: "POST", headers: { Prefer: "resolution=merge-duplicates" },
-        body: JSON.stringify({ flight_iata: flight, flight_date: date, payload, lookups: cached?.lookups ?? 0, fetched_at: cached?.fetched_at ?? new Date(departUtc - 9 * HOUR).toISOString() }),
+        body: JSON.stringify({ flight_iata: row, flight_date: date, payload, lookups: cached?.lookups ?? 0, fetched_at: cached?.fetched_at ?? new Date(departUtc - 9 * HOUR).toISOString() }),
       });
       cached = { ...(cached ?? { lookups: 0, fetched_at: new Date(departUtc - 9 * HOUR).toISOString() }), payload };
     }
@@ -597,7 +608,10 @@ Deno.serve(async (req: Request) => {
     const api = quota?.allowed ? await fetch(`https://api.aviationstack.com/v1/flights?access_key=${encodeURIComponent(apiKey)}&flight_iata=${flight}&limit=10`).catch(() => null) : null;
     const body = api?.ok ? await api.json() : null;
     const rows: any[] = Array.isArray(body?.data) ? body.data : [];
-    const match = rows.find((r) => r?.flight_date === date) ?? null;
+    // the leg that was asked for, by the date it leaves its own airport; never another leg's times
+    const match = (leaves
+      ? rows.find((r) => iata3(r?.departure?.iata) === leaves && String(r?.departure?.scheduled ?? r?.flight_date ?? "").slice(0, 10) === date)
+      : rows.find((r) => r?.flight_date === date)) ?? null;
     let payload: any = match ? normalise(match) : null;
     // Near departure AeroDataBox is asked as well (its free feed often has the airport's gate first). One call, 2 units. It
     // also stands alone when Aviationstack has nothing (Oliver, 26 Dec 2026: Iceland and Norway were flown with no gate; its
@@ -608,8 +622,8 @@ Deno.serve(async (req: Request) => {
         const r = await adbGet(`/flights/number/${flight}/${date}?dateLocalRole=Departure&withAircraftImage=false&withLocation=false`, sbUrl, sbKey, pass);
         second = r.ok;
         const rowsA: any[] = r.ok && Array.isArray(r.body) ? r.body : [];
-        const own = rowsA.find((y: any) => adbLocal(y?.departure)?.slice(0, 10) === date && adbNo(y?.number) === flight);
-        const x = own ?? rowsA[0];
+        const own = rowsA.find((y: any) => adbLocal(y?.departure)?.slice(0, 10) === date && adbNo(y?.number) === flight && (!leaves || iata3(y?.departure?.airport?.iata) === leaves));
+        const x = own ?? (leaves ? null : rowsA[0]);
         const at = (t: any) => (typeof t?.local === "string" && t.local.length >= 16 ? t.local.slice(0, 16).replace(" ", "T") : null);
         if (!payload && own) {
           const d = own.departure ?? {}, a = own.arrival ?? {};
@@ -657,7 +671,7 @@ Deno.serve(async (req: Request) => {
     await rest(sbUrl, sbKey, "flight_status_cache", {
       method: "POST",
       headers: { Prefer: "resolution=merge-duplicates" },
-      body: JSON.stringify({ flight_iata: flight, flight_date: date, payload: air || checks || extra ? { ...(payload ?? {}), ...(air ? { air } : {}), ...(checks || extra ? { checks: checks + (extra ? 1 : 0) } : {}) } : payload, lookups: (cached?.lookups ?? 0) + 1, fetched_at: fetchedAt }),
+      body: JSON.stringify({ flight_iata: row, flight_date: date, payload: air || checks || extra ? { ...(payload ?? {}), ...(air ? { air } : {}), ...(checks || extra ? { checks: checks + (extra ? 1 : 0) } : {}) } : payload, lookups: (cached?.lookups ?? 0) + 1, fetched_at: fetchedAt }),
     });
 
     return told

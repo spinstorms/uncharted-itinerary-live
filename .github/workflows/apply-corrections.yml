@@ -4,6 +4,11 @@ name: Apply hand corrections (write-only)
 # straight away. PATCH/DELETE only: it reads nothing from Supabase, so it uses no egress. Manual only.
 on:
   workflow_dispatch:
+    inputs:
+      since:
+        description: "Commit of the last run: write only what was added after it. Empty = the whole file"
+        required: false
+        default: ""
 
 permissions:
   contents: read
@@ -25,8 +30,11 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: main
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - name: Hand corrections (data/property-corrections.json)
+        env:
+          CORRECTIONS_SINCE: ${{ inputs.since }}
         run: python3 scripts/apply_corrections.py
