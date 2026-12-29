@@ -1,32 +1,7 @@
 {
- "updatedAt": "2026-12-29T15:31:01+00:00",
+ "updatedAt": "2026-12-29T15:35:16+00:00",
  "note": "LiteAPI (Nuitee) hotel photos, licensed for display with bookings. Max 8 per hotel.",
- "matchedByName": [
-  {
-   "id": "conrad-jiuzhaigou",
-   "name": "Conrad Jiuzhaigou",
-   "liteapiName": "Conrad Jiuzhaigou",
-   "liteapiId": "lp655742f3"
-  },
-  {
-   "id": "conrad-koh-samui",
-   "name": "Conrad Koh Samui",
-   "liteapiName": "Conrad Koh Samui",
-   "liteapiId": "lp5b93a"
-  },
-  {
-   "id": "fairmont-baku-flame-towers",
-   "name": "Fairmont Baku, Flame Towers",
-   "liteapiName": "Fairmont Baku, Flame Towers",
-   "liteapiId": "lp1033bb"
-  },
-  {
-   "id": "grand-hyatt-macau",
-   "name": "Grand Hyatt Macau",
-   "liteapiName": "Grand Hyatt Macau",
-   "liteapiId": "lp5159d"
-  }
- ],
+ "matchedByName": [],
  "hotels": {
   "1-hotel-brooklyn-bridge": {
    "src": "liteapi",
@@ -15198,6 +15173,84 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/400642389.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "banyan-tree-doha": {
+   "src": "liteapi",
+   "liteapiId": "lp6556ba0f",
+   "liteapiName": "Banyan Tree Doha At La Cigale Mushaireb",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/297625061.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/294561384.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/294561360.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/600906219.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/558307779.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/294562532.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/294561281.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/531455225.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "banyan-tree-dubai": {
+   "src": "liteapi",
+   "liteapiId": "lp18cf24",
+   "liteapiName": "Banyan Tree Dubai at Bluewaters",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/507834268.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/589257356.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/589257815.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/665748858.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/589249470.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/665748778.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/665747778.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/537410825.jpg",
      "c": ""
     }
    ]
@@ -64928,6 +64981,45 @@
     {
      "u": "https://prod-media.redcarnationhotels.com/media/1z2puea5/hotel-d-angleterre-bellevue-suite.jpg?width=1920&height=1080&format=webp&quality=80&v=1d664c232bb3150",
      "c": ""
+    }
+   ]
+  },
+  "hotel-d-inghilterra-roma": {
+   "src": "liteapi",
+   "liteapiId": "lp1f046",
+   "liteapiName": "Hotel d'Inghilterra",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/482717560.jpg",
+     "c": "building"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/514491293.jpg",
+     "c": "bathroom"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/514491963.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/464004179.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/464008966.jpg",
+     "c": "bedroom"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/464001387.jpg",
+     "c": "bathroom"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/482717651.jpg",
+     "c": "dining"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/414732630.jpg",
+     "c": "bathroom"
     }
    ]
   },
@@ -175791,6 +175883,45 @@
     {
      "u": "https://static.cupid.travel/hotels/224935485.jpg",
      "c": "activities & amenities"
+    }
+   ]
+  },
+  "williamsburg-inn": {
+   "src": "liteapi",
+   "liteapiId": "lp989e6",
+   "liteapiName": "Williamsburg Inn, an official Colonial Williamsburg Hotel",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/96829972.jpg",
+     "c": "building"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/497060416.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/157555251.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/603922203.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/603922712.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/497060431.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/603921627.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/603922201.jpg",
+     "c": ""
     }
    ]
   },
