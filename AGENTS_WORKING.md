@@ -15,6 +15,8 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 ## Now
 
+- 2026-12-29 22:35 · Claude Code (Mac) "press emails": every page type on stayodds.com in the app's look (not the hotel pages). scripts/site_look.py (new), build_best_pages.py, build_matchups.py, build_award_lists.py, build_collections.py (headers, destinations index), build_holidays.py, build_credits.py, build_perks_page.py, build_press.py (header), build_stayodds_trust_pages.py, write_404_page in build_stayodds_domain.py, destination guides in build_stayodds_site.py, stayodds-src/ join, link, vote, app, rate-scout, connect, hotels, brands
+
 - 2026-12-29 13:40 · Claude Code (Mac) "app main": DONE, released: photo of Blantyre (data/card-photo-overrides.json, data/hotel-gallery.json, assets/card-photos, assets/thumbs), was a hotel in New York
 
 - 2026-12-29 12:55 · Claude Code (Mac) "app main": DONE, released: card photo of The Manor House Castle Combe (data/card-photo-overrides.json, assets/card-photos), a wrong hotel in Wales
