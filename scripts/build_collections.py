@@ -535,6 +535,7 @@ def write_destinations_index(dist: Path, hotels: list[dict[str, Any]], template:
             return 0
 
     cards = []
+    used: set[str] = set()  # Bali and Asia, or Greece and Europe, never show the same hotel
     for g in DESTINATION_GUIDES:
         if not (dist / "destinations" / g["slug"] / "index.html").is_file():
             continue
@@ -542,14 +543,14 @@ def write_destinations_index(dist: Path, hotels: list[dict[str, Any]], template:
         pics = [h for h in rows if _imgs(h, photos)]
         if not pics:
             continue
-        cover = max(pics, key=score)
-        name = g["headline"].replace(" — StayOdds Guide", "")
+        cover = max([h for h in pics if h["id"] not in used] or pics, key=score)
+        used.add(cover["id"])
         cards.append(
             f'<li class="co-card co-big"><a href="/destinations/{g["slug"]}/">'
             f'{_img_tag(cover, photos, "")}'
             '<span class="co-shade"></span>'
-            f'<span class="co-txt"><div class="co-name">{esc(g["title"])}</div><div class="co-loc">{esc(name)}</div>'
-            f'<div class="co-count">{len(rows)} hotels &rarr;</div></span></a></li>')
+            f'<span class="co-txt"><div class="co-name">{esc(g["title"])}</div>'
+            f'<div class="co-count">{len(rows):,} hotels</div></span></a></li>')
     if not cards:
         return []
     page = (

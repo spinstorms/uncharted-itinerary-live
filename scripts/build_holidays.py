@@ -14,6 +14,7 @@ from pathlib import Path
 from typing import Any
 
 from build_award_lists import PAGE_CSS, _shell, michelin_keys, w50_rank
+from site_look import small_photo
 
 SITE = "https://stayodds.com"
 
@@ -54,8 +55,6 @@ def _tags(h: dict[str, Any]) -> list[str]:
 def _row(h: dict[str, Any]) -> str:
     g, rc = _g(h)
     price = (h.get("priceSnapshot") or {}).get("nightlyGbp")
-    thumb = h.get("thumbnail") or ""
-    img = f'<img src="/{esc(thumb)}" alt="" loading="lazy" width="96" height="72">' if thumb else '<span class="hd-noimg"></span>'
     badges = []
     if h.get("visitedByUs"):
         badges.append('<span class="al-badge hd-film">&#9654; We filmed it</span>')
@@ -66,14 +65,13 @@ def _row(h: dict[str, Any]) -> str:
         badges.append(f'<span class="al-badge">{k} MICHELIN Key{"s" if k > 1 else ""}</span>')
     if st:
         badges.append(f'<span class="al-badge">{st}-star restaurant</span>')
-    score = f"<strong>{g}</strong>guest score" if g is not None else "<strong>—</strong>no guest score yet"
+    score = f'<span class="pt-plate"><b>{g}</b><small>guests</small></span>' if g is not None else ""
     from_txt = f'<span class="hd-from">from £{int(price):,}/nt</span>' if price else ""
     return (
-        f'<li class="hd-row" data-region="{esc(h.get("region"))}" data-tags="{" ".join(_tags(h))}">{img}'
-        f'<div><a class="al-name" href="/stayodds/{esc(h["id"])}/">{esc(h["name"])}</a>'
-        f'<div class="al-meta">{esc(h.get("location"))}, {esc(h.get("country"))}</div>'
-        f'<div class="al-badges">{"".join(badges)}</div></div>'
-        f'<div class="hd-side"><div class="al-score">{score}</div>{from_txt}'
+        f'<li class="hd-row" data-region="{esc(h.get("region"))}" data-tags="{" ".join(_tags(h))}"><a class="pt" href="/stayodds/{esc(h["id"])}/">{small_photo(h)}{score}'
+        f'<span class="pt-in"><span class="pt-t">{esc(h["name"])}</span><span class="pt-s">{esc(h.get("location"))}, {esc(h.get("country"))}</span></span></a>'
+        f'<div class="al-badges">{"".join(badges[:2])}</div>'
+        f'<div class="hd-side">{from_txt}'
         f'<a class="hd-cta" data-hotel="{esc(h["id"])}" href="/stayodds/{esc(h["id"])}/">Check <span class="hd-occ">live</span> prices &rarr;</a></div></li>'
     )
 
@@ -81,27 +79,34 @@ def _row(h: dict[str, Any]) -> str:
 CSS = """
 <style>
 .hd-quick{display:flex;gap:8px;overflow-x:auto;padding:2px 0 8px;margin:0 0 14px}
-.hd-q{flex:none;display:flex;flex-direction:column;align-items:flex-start;gap:1px;background:#fff;border:1px solid #D1D5DB;border-radius:12px;padding:9px 14px;cursor:pointer;font:inherit;color:#0F172A;min-height:44px}
-.hd-q b{font-size:14px}.hd-q span{font-size:12px;color:#475569}
+.hd-q{flex:none;display:flex;flex-direction:column;align-items:flex-start;gap:1px;background:#fff;border:0;border-radius:18px;padding:11px 18px;cursor:pointer;font:inherit;color:#0F172A;min-height:44px}
+.hd-q b{font-size:17px;font-weight:800}.hd-q span{font-size:14px;color:#4A443C}
 .hd-q[aria-pressed="true"]{background:#E8501A;border-color:#E8501A;color:#fff}.hd-q[aria-pressed="true"] span{color:#fff}
 .hd-filters{display:flex;gap:8px;overflow-x:auto;padding:2px 0 6px;margin:0 0 10px}
-.hd-filters button{flex:none;font:inherit;font-size:13.5px;font-weight:700;padding:9px 14px;border-radius:999px;border:1px solid #FDBA74;background:#FFF7ED;color:#9A3412;cursor:pointer;min-height:40px}
+.hd-filters button{flex:none;font:inherit;font-size:15px;font-weight:700;padding:9px 16px;border-radius:999px;border:0;background:#fff;color:#0F2B33;cursor:pointer;min-height:44px}
 .hd-filters button[aria-pressed="true"]{background:#FF5D22;border-color:#FF5D22;color:#fff}
 .hd-more{display:block;margin:16px auto 0;font:inherit;font-weight:700;padding:10px 18px;border-radius:999px;border:1px solid rgba(100,110,130,.4);background:transparent;color:inherit;cursor:pointer}
 .hd-regions{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 16px}
-.hd-regions button{font:inherit;font-size:12.5px;font-weight:600;padding:6px 12px;border-radius:999px;border:1px solid rgba(100,110,130,.35);background:transparent;color:inherit;cursor:pointer}
+.hd-regions button{font:inherit;font-size:15px;font-weight:700;min-height:44px;padding:6px 14px;border-radius:999px;border:0;background:transparent;color:#C2410C;cursor:pointer}
 .hd-regions button[aria-pressed="true"]{background:#E8501A;color:#fff;border-color:#E8501A}
 .hd-wrap h2{font-size:21px;margin:26px 0 4px}.hd-wrap h2+p{margin:0 0 10px;color:var(--muted,#5b6472);font-size:14px}
-.hd-list{list-style:none;margin:0;padding:0;border-top:1px solid rgba(100,110,130,.25)}
-.hd-row{display:grid;grid-template-columns:96px 1fr auto;gap:14px;align-items:center;padding:12px 2px;border-bottom:1px solid rgba(100,110,130,.25)}
-.hd-row img,.hd-noimg{width:96px;height:72px;object-fit:cover;border-radius:10px;background:#E5E7EB;display:block}
-.hd-side{display:flex;flex-direction:column;align-items:flex-end;gap:4px;text-align:right}
-.hd-from{font-size:12px;color:var(--muted,#5b6472)}
-.hd-cta{display:inline-block;background:#E8501A;color:#fff!important;font-weight:700;font-size:13.5px;padding:9px 14px;border-radius:10px;text-decoration:none;white-space:nowrap}
+.hd-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:16px}
+.hd-row{display:flex;flex-direction:column;overflow:hidden;border-radius:24px;background:#fff;box-shadow:0 8px 24px rgba(27,26,23,.07)}
+.hd-row[hidden]{display:none}
+.hd-row .pt{min-height:230px;border-radius:24px 24px 0 0;box-shadow:none}
+.hd-row .pt-t{font-size:21px}
+.hd-row .pt-plate{position:absolute;top:12px;inset-inline-end:12px;border-radius:16px}
+.hd-row .pt-plate b{padding:8px 12px 1px;font-size:26px;color:#0F7A5C}.hd-row .pt-plate small{padding:0 10px 7px;font-size:12.5px;font-weight:700;color:#4A443C}
+.hd-row .al-badges{margin:12px 16px 0}.hd-row .al-badges:empty{display:none}
+.hd-row .al-badge{font-size:13px;padding:4px 10px;background:#F7F0E3;color:#0F2B33}
+.hd-side{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:auto;padding:12px 16px 16px}
+.hd-from{font-size:15px;font-weight:700;color:#0F2B33}
+.hd-cta{display:inline-flex;align-items:center;min-height:44px;background:#E8501A;color:#fff!important;font-weight:800;font-size:15px;padding:0 16px;border-radius:999px;text-decoration:none;margin-inline-start:auto}
 .hd-cta:hover{background:#C2410C}
 .hd-film{background:#FFE4D6!important;color:#9A3412}
 .hd-picked{font-weight:700;color:#15803D;font-size:14px;margin:-6px 0 12px}
-@media (max-width:620px){.hd-row{grid-template-columns:72px 1fr}.hd-row img,.hd-noimg{width:72px;height:56px}.hd-side{grid-column:1/-1;flex-direction:row;flex-wrap:wrap;align-items:center;justify-content:space-between;text-align:left}.hd-side .al-score strong{display:inline;margin-right:4px}.hd-cta{flex-basis:100%;text-align:center}}
+.hd-wrap h2{font-size:28px!important;font-weight:800;letter-spacing:-.03em}
+@media (max-width:620px){.hd-list{grid-template-columns:minmax(0,1fr)}}
 </style>
 """
 
@@ -192,8 +197,7 @@ def write_holidays(dist: Path, hotels: list[dict[str, Any]], template: str) -> l
     body = (
         '<main><div class="al-wrap hd-wrap"><div class="al-eyebrow">Holiday dates</div>'
         "<h1>Where to stay for the next holidays</h1>"
-        '<p class="al-sub">Pick your holiday. Every hotel below then opens with those dates already chosen, '
-        "and the live price for them is checked for you.</p>"
+        '<p class="al-sub">Pick your holiday. Every hotel then opens with those dates and a live price.</p>'
         '<div class="hd-quick" id="hdQuick" role="group" aria-label="Holiday dates"></div>'
         '<p class="hd-picked" id="hdPicked"></p>'
         '<div class="hd-filters" id="hdFilters" role="group" aria-label="Show">'

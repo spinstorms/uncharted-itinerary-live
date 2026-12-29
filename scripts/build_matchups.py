@@ -23,6 +23,7 @@ from typing import Any, Callable
 from award_labels import award_list_href, award_short_label
 from build_award_lists import PAGE_CSS, _shell
 from build_collections import SITE, _logos, _meta, _photos, _img_tag
+from site_look import pair
 
 ROOT = Path(__file__).resolve().parent.parent
 MAX_PAIRS = 250
@@ -273,6 +274,10 @@ def write_matchups(dist: Path, hotels: list[dict[str, Any]], template: str, comp
     for a, b, ar in pairs:
         by_area[ar].append((a, b))
     paths: list[str] = []
+
+    def card_of(x: dict[str, Any], y: dict[str, Any]) -> str:
+        return pair(f"/compare/{pair_slug(x, y)}/", x, y, (score(x) or {}).get("greatStayOdds"), (score(y) or {}).get("greatStayOdds"))
+
     for a, b, ar in pairs:
         slug = pair_slug(a, b)
         sa, sb = score(a) or {}, score(b) or {}
@@ -379,7 +384,7 @@ def write_matchups(dist: Path, hotels: list[dict[str, Any]], template: str, comp
             + _row("Awards", _awards_html(a), _awards_html(b), _cmp(len(aw_a), len(aw_b)))
         )
         related = [p for p in by_area[ar] if pair_slug(*p) != slug][:6]
-        rel_html = "".join(f'<li><a href="/compare/{pair_slug(x, y)}/">{esc(x["name"])} vs {esc(y["name"])}</a></li>' for x, y in related)
+        rel_html = "".join(card_of(x, y) for x, y in related)
         win_html = (
             f'<div><h3>Where {esc(a["name"])} wins</h3><ul>' + ("".join(f"<li>{esc(w)}</li>" for w in wins_a) or "<li>Level or behind on every measure</li>") + "</ul></div>"
             f'<div><h3>Where {esc(b["name"])} wins</h3><ul>' + ("".join(f"<li>{esc(w)}</li>" for w in wins_b) or "<li>Level or behind on every measure</li>") + "</ul></div>"
@@ -397,7 +402,7 @@ def write_matchups(dist: Path, hotels: list[dict[str, Any]], template: str, comp
             f'<a class="al-btn" href="/stayodds/{esc(a["id"])}/">{esc(a["name"])} scorecard &rarr;</a> '
             f'<a class="al-btn" href="/stayodds/{esc(b["id"])}/">{esc(b["name"])} scorecard &rarr;</a> '
             f'<a class="al-btn ghost" href="/?a={esc(a["id"])}&amp;b={esc(b["id"])}">Compare live &rarr;</a></p>'
-            + (f"<h2>More {esc(ar)} matchups</h2><ul class=\"mu-rel\">{rel_html}</ul>" if rel_html else "")
+            + (f"<h2>More {esc(ar)} matchups</h2><ul class=\"prs\">{rel_html}</ul>" if rel_html else "")
             + '<h2>Questions</h2><dl class="mu-faq">' + "".join(f"<dt>{esc(q)}</dt><dd>{esc(t)}</dd>" for q, t in faq_items) + "</dl>"
             '<p class="al-note" style="margin-top:22px">StayOdds score: 70% Uncharted Stay + 30% Consensus where we filmed a stay; '
             'otherwise verified guest reviews and published critics combined. <a href="/methodology/">How StayOdds scores hotels &rarr;</a></p>'
@@ -419,10 +424,14 @@ def write_matchups(dist: Path, hotels: list[dict[str, Any]], template: str, comp
         paths.append(f"/compare/{slug}/")
     # index of every matchup, grouped by destination
     groups = sorted(by_area.items(), key=lambda kv: (-len(kv[1]), kv[0]))
-    idx_body = "".join(
-        f"<h2>{esc(ar)}</h2><ul class=\"mu-rel\">"
-        + "".join(f'<li><a href="/compare/{pair_slug(x, y)}/">{esc(x["name"])} vs {esc(y["name"])}</a></li>' for x, y in ps)
-        + "</ul>" for ar, ps in groups)
+    anchor = lambda s: re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")  # noqa: E731
+    # every place as a pill, then its matchups; a place with many shows six and keeps the rest behind a tap
+    idx_body = '<nav class="al-tabs" aria-label="Places">' + "".join(f'<a href="#{anchor(ar)}">{esc(ar)}</a>' for ar, _ in groups) + "</nav>"
+    for ar, ps in groups:
+        first, rest = (ps[:6], ps[6:]) if len(ps) > 7 else (ps, [])
+        idx_body += (f'<section id="{anchor(ar)}" class="pg-sec"><h2>{esc(ar)}</h2><ul class="prs">{"".join(card_of(x, y) for x, y in first)}</ul>'
+                     + (f'<details class="pg-more"><summary>Show {len(rest)} more</summary><ul class="prs">{"".join(card_of(x, y) for x, y in rest)}</ul></details>' if rest else "")
+                     + "</section>")
     page = (
         _meta(head, "Luxury hotel matchups: head-to-head comparisons",
               f"{len(pairs)} head-to-head comparisons of luxury hotels in the same destination, with StayOdds, guest and critic scores side by side.",

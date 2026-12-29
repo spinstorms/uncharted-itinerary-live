@@ -268,7 +268,7 @@ function renderBrandsTable() {
                 <td>${b.michelinKeysTotal ? `<span class="table-rank-pill is-key">${b.michelinKeysTotal} Keys</span><div class="table-sub">${b.michelinHotels} hotel${b.michelinHotels === 1 ? "" : "s"}</div>` : "—"}</td>
                 <td>${b.w50Count ? `<span class="table-rank-pill is-50">${b.w50Count}</span>` : "—"}</td>
                 <td>${b.forbes5Count ? `<span class="table-rank-pill is-forbes">${b.forbes5Count}</span>` : "—"}</td>
-                <td>${perkBadges || `<span class="table-sub">Independent perks</span>`}</td>
+                <td>${perkBadges || "—"}</td>
                 <td style="white-space:nowrap;">
                   <a class="btn btn-primary" style="padding:6px 12px;font-size:12px;" href="../compare/?brand=${encodeURIComponent(b.brand)}">View ${b.count} Hotels &rarr;</a>
                 </td>
@@ -480,7 +480,7 @@ async function boot() {
     if (statEl) {
       const majorCount = state.brands.filter((b) => !b.isGroup && b.count >= 3).length;
       const groupCount = state.brands.filter((b) => b.isGroup && b.count >= 3).length;
-      statEl.textContent = `${majorCount} Luxury Brands • ${groupCount} Parent Groups • ${state.hotels.length} Hotels`;
+      statEl.textContent = `${majorCount} luxury brands and ${groupCount} parent groups, ranked by the scores of their hotels.`;
     }
     renderBrandsTable();
     renderPillarLeaderboard();

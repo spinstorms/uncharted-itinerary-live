@@ -37,7 +37,7 @@ def _app_photos() -> str:
             for what, by, lic, page in data.get(key, [])
         )
         if rows:
-            out.append(f'<h2 id="{key}" style="margin-top:34px">{head}</h2><ul class="al-sub" style="padding-left:20px;line-height:1.7">{rows}</ul>')
+            out.append(f'<details class="pg-more is-card" id="{key}"><summary>{head} ({rows.count("<li>")})</summary><ul class="cr-list">{rows}</ul></details>')
     return "".join(out)
 
 
@@ -54,7 +54,7 @@ def write_credits(dist: Path, template: str) -> list[str]:
         place = key.replace("region-", "").replace("-", " ").title()
         title = re.sub(r"^File:", "", c.get("title", "")).rsplit(".", 1)[0]
         rows.append(
-            f'<li class="al-row" style="grid-template-columns:1fr auto"><div><strong>{esc(place)}</strong>'
+            f'<li class="cr-row"><div><strong>{esc(place)}</strong>'
             f'<div class="al-meta"><a href="{esc(c.get("page"))}" target="_blank" rel="noopener">{esc(title)}</a></div></div>'
             f'<div class="al-score" style="text-align:right">{esc(c.get("author"))}<br>{esc(c.get("licence"))}</div></li>'
         )
@@ -64,15 +64,15 @@ def write_credits(dist: Path, template: str) -> list[str]:
         '<p class="al-sub">Hotel photos come from each hotel or our own stays. The destination photos the StayOdds apps show '
         "when a hotel has no photo of its own are by these Wikimedia Commons photographers, used under the licence shown "
         "(cropped and resized). Thank you.</p>"
-        f'<ol class="al-list">{"".join(rows)}</ol>{more}'
-        '<h2 id="data" style="margin-top:34px">Data</h2><ul class="al-sub" style="padding-left:20px;line-height:1.7">'
+        f'<details class="pg-more is-card"><summary>Destinations ({len(rows)})</summary><ol class="cr-list">{"".join(rows)}</ol></details>{more}'
+        '<div class="pg-card" id="data"><h2>Data</h2><ul>'
         '<li>Usual weather: <a href="https://www.chelsa-climate.org/datasets/chelsa_climatologies" target="_blank" rel="noopener">CHELSA V2.1</a> (CC0), '
         'set to nearby weather stations from the <a href="https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/" target="_blank" rel="noopener">WMO Climatological Normals 1991-2020</a> and GHCN, both from NOAA.</li>'
         '<li><span>Sea, snow, humidity and clear sky:</span> <span translate="no">NOAA, NASA POWER, MeteoSwiss, GeoSphere Austria (CC BY 4.0), Finnish Meteorological Institute (CC BY 4.0), Japan Meteorological Agency</span></li>'
         '<li>Live planes: <a href="https://adsb.lol" target="_blank" rel="noopener">adsb.lol</a>, open data under the <a href="https://opendatacommons.org/licenses/odbl/1-0/" target="_blank" rel="noopener">ODbL 1.0</a>.</li>'
         '<li>Flight routes: <a href="https://www.adsbdb.com" target="_blank" rel="noopener">adsbdb.com</a>.</li>'
         '<li>Satellite pictures on the flight maps in the StayOdds app: <a href="https://cloudless.eox.at" target="_blank" rel="noopener">Sentinel-2 cloudless by EOX</a> (Contains modified Copernicus Sentinel data 2025), <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener">CC BY-NC-SA 4.0</a>.</li>'
-        '<li>The Earth at night in the StayOdds app: NASA Earth Observatory, Black Marble 2016.</li></ul></div></main>'
+        '<li>The Earth at night in the StayOdds app: NASA Earth Observatory, Black Marble 2016.</li></ul></div></div></main>'
     )
     out = dist / "credits"
     out.mkdir(parents=True, exist_ok=True)

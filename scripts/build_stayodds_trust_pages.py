@@ -7,6 +7,7 @@ and Poppins typography stay 100% consistent with the rest of stayodds.com.
 from __future__ import annotations
 
 from count_sync import over_thousands
+from site_look import hero, page_photo
 
 import re
 from pathlib import Path
@@ -14,23 +15,22 @@ from pathlib import Path
 TRUST_CSS = """
 <style>
 .so-trust-wrap{max-width:920px;margin:0 auto;padding:32px 20px 68px}
-.so-trust-hero{background:var(--surface,#fff);border:1px solid var(--border,#e2e8f0);border-radius:24px;padding:30px 28px;margin-bottom:24px;box-shadow:0 12px 32px rgba(15,23,42,.06)}
-.so-trust-kicker{display:inline-block;font-size:11.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#e8501a;margin-bottom:8px}
-.so-trust-hero h1{margin:0 0 10px;font-size:clamp(26px,4vw,38px);font-weight:800;letter-spacing:-.025em;line-height:1.15;color:var(--text,#0f172a)}
-.so-trust-hero p{margin:0;font-size:15.5px;line-height:1.65;color:var(--text-muted,#475569)}
-.so-trust-card{background:var(--surface,#fff);border:1px solid var(--border,#e2e8f0);border-radius:20px;padding:24px 26px;margin-bottom:18px}
-.so-trust-card h2{margin:0 0 10px;font-size:20px;font-weight:800;letter-spacing:-.015em;color:var(--text,#0f172a)}
-.so-trust-card h3{margin:16px 0 6px;font-size:16px;font-weight:700;color:var(--text,#0f172a)}
-.so-trust-card p,.so-trust-card li{font-size:14.8px;line-height:1.7;color:var(--text-muted,#334155)}
-.so-trust-card ul,.so-trust-card ol{margin:8px 0 0;padding-left:20px;display:grid;gap:6px}
-.so-trust-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:14px}
-@media (max-width:720px){.so-trust-grid{grid-template-columns:1fr}}
-.so-cat-box{background:var(--surface-2,#faf6f0);border:1px solid var(--border,#f2d7c3);border-radius:16px;padding:15px 16px}
-.so-cat-box strong{display:block;font-size:15px;font-weight:800;color:#c2410c;margin-bottom:4px}
-.so-cat-box span{display:block;font-size:13.8px;line-height:1.55;color:var(--text-muted,#475569)}
-.so-trust-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
-.so-trust-links a{display:inline-flex;align-items:center;gap:6px;padding:9px 15px;border-radius:999px;border:1px solid var(--border,#e2e8f0);background:var(--surface-2,#faf6f0);color:var(--text,#0f172a);font-size:13.5px;font-weight:700;text-decoration:none}
-.so-trust-links a:hover{border-color:#e8501a;color:#e8501a}
+.so-trust-wrap .pg-hero{margin-bottom:16px}
+.so-trust-card{background:#fff;border-radius:24px;padding:26px 28px;margin-bottom:14px}
+.so-trust-card h2{margin:0 0 10px;font-size:26px;font-weight:800;letter-spacing:-.03em;line-height:1.15;color:#0F2B33}
+.so-trust-card h3{margin:18px 0 6px;font-size:19px;font-weight:800;color:#0F2B33}
+.so-trust-card p,.so-trust-card li{font-size:17px;line-height:1.6;color:#3B352E}
+.so-trust-card ul,.so-trust-card ol{margin:8px 0 0;padding-left:20px;display:grid;gap:10px}
+.so-trust-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:16px}
+.so-cat-box{border-radius:20px;padding:18px;background:#FBDCC4}
+.so-cat-box:nth-child(2){background:#CFE7F5}.so-cat-box:nth-child(3){background:#CDEBE6}.so-cat-box:nth-child(4){background:#FFE3B8}.so-cat-box:nth-child(5){background:#F9D3D3}.so-cat-box:nth-child(6){background:#DDF0D2}
+.so-cat-box strong{display:block;font-size:21px;font-weight:800;letter-spacing:-.02em;line-height:1.15;color:#0F2B33;margin-bottom:6px}
+.so-cat-box span{display:block;font-size:15.5px;line-height:1.45;color:#2B3A3E}
+.so-trust-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.so-trust-links a{display:inline-flex;align-items:center;min-height:44px;box-sizing:border-box;padding:9px 18px;border-radius:999px;background:#FFEFE4;color:#C2410C;font-size:16px;font-weight:800;text-decoration:none}
+.so-trust-links a:hover{background:#E8501A;color:#fff}
+@media (max-width:760px){.so-trust-wrap{padding:16px 16px 48px}.so-trust-grid{grid-template-columns:1fr 1fr}.so-trust-card{padding:22px 20px}.so-trust-card h2{font-size:23px}}
+@media (max-width:430px){.so-trust-grid{grid-template-columns:1fr}}
 </style>
 """
 
@@ -76,7 +76,7 @@ PAGES: dict[str, dict[str, str]] = {
 
       <section class="so-trust-card">
         <h2>The StayOdds app and The Uncharted Itinerary</h2>
-        <p>StayOdds is available on the web at <a href="https://stayodds.com/">stayodds.com</a> and in the <a href="https://apps.apple.com/app/id6839838086" target="_blank" rel="noopener noreferrer">iPhone app</a> (Android coming soon). For full room tours and written reviews, visit <a href="https://uncharteditinerary.com/">uncharteditinerary.com</a>.</p>
+        <p>StayOdds is available on the web at <a href="https://stayodds.com/">stayodds.com</a> and in the <a href="https://apps.apple.com/app/id6839838086" target="_blank" rel="noopener noreferrer">iPhone app</a> and the <a href="https://play.google.com/store/apps/details?id=com.stayodds.app" target="_blank" rel="noopener noreferrer">Android app</a>. For full room tours and written reviews, visit <a href="https://uncharteditinerary.com/">uncharteditinerary.com</a>.</p>
         <div class="so-trust-links">
           <a href="/methodology/">Read Our Scoring Methodology &rarr;</a>
           <a href="/hotels/">Explore the World Map &rarr;</a>
@@ -384,6 +384,10 @@ def write_stayodds_trust_pages(
             .replace("{{TOTAL_HOTELS}}", over_thousands(total_hotels))
             .replace("{{VISITED_HOTELS}}", f"{visited_hotels:,}")
         )
+        # the plain title box becomes a photo with the same words
+        img, credit = page_photo(slug)
+        body = re.sub(r'<section class="so-trust-hero">\s*<span class="so-trust-kicker">(.*?)</span>\s*<h1>(.*?)</h1>\s*<p>(.*?)</p>\s*</section>',
+                      lambda m: hero(img, m[1], m[2], m[3], credit=credit), body, count=1, flags=re.S)
         page_html = f"{h}\n  <main>\n{body}\n  </main>\n\n  {foot_tpl}"
         out_dir = dist / slug
         out_dir.mkdir(parents=True, exist_ok=True)

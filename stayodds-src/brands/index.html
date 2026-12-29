@@ -115,21 +115,11 @@
   </header>
 
   <main>
-    <section class="compare-mode-banner brands-banner">
-      <div class="container">
-        <div class="compare-mode-banner-inner">
-          <div>
-            <span class="compare-mode-eyebrow">Brand Consistency Leaderboard</span>
-            <h1 class="compare-mode-title">Which luxury brands deliver every time?</h1>
-            <p class="compare-mode-sub">Aggregated strictly from verified StayOdds %, Uncharted Stay scorecards, official MICHELIN Keys, World&rsquo;s 50 Best and Forbes awards. <span id="brandsSummaryStat">Loading Verified Brands&hellip;</span></p>
-          </div>
-          <div class="compare-mode-actions">
-            <a class="btn btn-primary" href="../compare/?mode=compare">Compare up to 3 Hotels &rarr;</a>
-            <a class="btn btn-outline" href="/insights/#brands-chart">Guest scores by brand (chart) &rarr;</a>
-          </div>
-        </div>
-      </div>
-    </section>
+    <section class="pg-dest"><div class="container"><div class="pt pg-hero"><img class="pt-ph" src="/assets/pages/brands.webp" alt="The Ritz, London" fetchpriority="high" decoding="async" onerror="this.remove()">
+      <div class="pt-in"><span class="pg-k">Hotel brands</span><h1 class="pt-t">Which luxury brands deliver every time?</h1>
+      <p class="pg-s"><span id="brandsSummaryStat">Loading the brands&hellip;</span></p>
+      <div class="pg-btns"><a class="pt-btn" href="../compare/?mode=compare">Compare hotels</a><a class="pt-btn is-soft" href="/insights/#brands-chart">See the chart</a></div></div><span class="pg-credit">The Ritz, London</span>
+    </div></div></section>
 
     <section class="leaderboard-section" style="padding-top:16px;">
       <div class="container">
@@ -150,26 +140,24 @@
           </div>
         </div>
 
-        <p style="font-size:13px;color:#475569;margin-bottom:14px;">
-          <strong>Tip:</strong> Click any column header below to rank brands by <strong>Avg StayOdds %</strong>, <strong>Consistency (% &ge; 85%)</strong>, <strong>MICHELIN Keys</strong>, <strong>World's 50 Best</strong>, <strong>Forbes 5-Star</strong>, or <strong>My Stay</strong>. Sub-brands (like <strong>W Hotels</strong> or <strong>St. Regis</strong>) appear individually <em>and</em> roll up under <strong>Parent Hotel Groups</strong> (like <strong>Marriott Bonvoy</strong>).
-        </p>
+        <p class="pg-note">Tap a column heading to rank the brands by it. Smaller brands also count towards their parent group, so W Hotels is part of Marriott Bonvoy.</p>
 
         <div class="comparison-table-wrap" id="brandsTableWrap" style="margin-bottom:36px;"></div>
 
         <!-- First-Hand Pillar Leaders Section (Hard Product vs Service vs Food vs Vibe vs Value) -->
         <div class="section-header" style="margin-top:42px;margin-bottom:16px;">
           <div>
-            <h2 class="section-title">First-Hand Stay Pillar Leaders (Hard Product vs. Service vs. Food)</h2>
-            <p class="section-subtitle">Based strictly on our real, personally scored <strong>/5</strong> stays — switch between Rooms (Hard Product), Service, Food, Vibe, and Value.</p>
+            <h2 class="section-title">The best of our own stays</h2>
+            <p class="section-subtitle">Every one is a stay we paid for and scored out of 5.</p>
           </div>
         </div>
 
         <div class="scope-tabs-bar" id="pillarTabsBar" role="tablist" aria-label="Rank first-hand stays by category pillar">
-          <button type="button" class="scope-pill active" data-pillar="rooms">Hard Product (Rooms)</button>
-          <button type="button" class="scope-pill" data-pillar="service">Best Service</button>
-          <button type="button" class="scope-pill" data-pillar="food">Best Food &amp; Breakfast</button>
-          <button type="button" class="scope-pill" data-pillar="grounds">Best Vibe &amp; Layout</button>
-          <button type="button" class="scope-pill" data-pillar="value">Best Value</button>
+          <button type="button" class="scope-pill active" data-pillar="rooms">Best rooms</button>
+          <button type="button" class="scope-pill" data-pillar="service">Best service</button>
+          <button type="button" class="scope-pill" data-pillar="food">Best food</button>
+          <button type="button" class="scope-pill" data-pillar="grounds">Best feel</button>
+          <button type="button" class="scope-pill" data-pillar="value">Best value</button>
         </div>
 
         <div class="comparison-table-wrap" id="pillarLeaderboardWrap" style="margin-bottom:44px;"></div>
@@ -283,6 +271,6 @@
 
   <script src="../assets/stayodds-feedback.js?v=4" defer></script>
   <script src="../assets/stayodds-video.js?v=2" defer></script>
-  <script type="module" src="../assets/brands.js?v=18"></script>
+  <script type="module" src="../assets/brands.js?v=19"></script>
 </body>
 </html>

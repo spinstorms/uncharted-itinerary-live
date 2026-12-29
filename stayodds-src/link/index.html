@@ -23,12 +23,13 @@
     .stores a { flex: 1; text-align: center; border: 1.5px solid var(--ink); color: var(--ink); border-radius: 14px; padding: 11px; font-weight: 700; text-decoration: none; font-size: 14px; }
     .muted { font-size: 13px; }
   </style>
+  <link rel="stylesheet" href="/assets/stayodds-tiles.css?v=3" />
 </head>
-<body>
+<body class="pg-solo pg-small">
   <main>
-    <div class="brand">StayOdds<span>.</span></div>
-    <h1>Link this device</h1>
-    <p id="intro">Open StayOdds on this phone or tablet and it will join your other device, so your trips and saved hotels stay the same on both.</p>
+    <header class="pg-top"><a class="pg-brand" href="/"><img src="/assets/stayodds-logo.png?v=5" alt="" width="40" height="40" /><span translate="no">StayOdds<i>.</i></span></a></header>
+    <div class="pt pg-hero"><img class="pt-ph" src="/assets/pages/join.webp" alt="Four Seasons Bora Bora, French Polynesia" fetchpriority="high" decoding="async" onerror="this.remove()"><div class="pt-in"><h1 class="pt-t">Link this device</h1><p class="pg-s" id="intro">Open StayOdds on this phone or tablet and it will join your other device, so your trips and saved hotels stay the same on both.</p></div></div>
+    
     <a class="open" id="open" href="#">Open StayOdds and link</a>
     <button class="copy" id="copy" type="button">Copy the link instead</button>
     <p class="muted" id="copied" hidden>Copied. In StayOdds, go to Settings › Sync my devices and paste it into the box.</p>

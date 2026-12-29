@@ -262,8 +262,9 @@ def rewrite_html_for_stayodds(html: str, page_kind: str) -> str:
             html,
         )
     # Ensure every stayodds.com footer links to /methodology/ and /terms/ locally
-    if 'href="/privacy/"' in html and 'href="/methodology/"' not in html:
-        html = html.replace(
+    if 'href="/privacy/"' in html and 'href="/methodology/"' not in html[max(html.find("<footer"), 0):]:
+        cut = max(html.find("<footer"), 0)
+        html = html[:cut] + html[cut:].replace(
             '<a href="/privacy/">Privacy Policy</a>',
             '<a href="/methodology/">Methodology</a>\n          <a href="/privacy/">Privacy Policy</a>\n          <a href="/terms/">Terms of Use</a>',
             1,
@@ -432,6 +433,8 @@ def write_compare_alias_redirect(out_dir: Path) -> None:
 
 
 def write_404_page(out_dir: Path) -> None:
+    from site_look import hero, page_photo
+
     (out_dir / "404.html").write_text(
         f"""<!DOCTYPE html>
 <html lang="en">
@@ -446,18 +449,13 @@ def write_404_page(out_dir: Path) -> None:
   <link rel="stylesheet" href="/assets/stayodds-light.css?v=37" />
   <script src="/assets/stayodds-i18n.js?v=10" defer></script>
 </head>
-<body style="background:#f8f6f1;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px;">
-  <div style="max-width:520px;background:#fff;border:1px solid #e2e8f0;border-radius:20px;padding:32px;text-align:center;box-shadow:0 14px 36px rgba(15,23,42,0.08);">
-    <div style="font-size:28px;font-weight:800;color:#071323;margin-bottom:8px;">StayOdds<span style="color:#ff5d22;">.</span></div>
-    <h1 style="font-size:22px;margin:0 0 10px;color:#0f172a;">That hotel page wasn&rsquo;t found</h1>
-    <p style="font-size:14.5px;color:#475569;margin:0 0 22px;line-height:1.6;">Compare over 4,000 luxury hotels, explore the interactive world map, or head back to The Uncharted Itinerary.</p>
-    <div style="display:flex;flex-wrap:wrap;gap:10px;justify-content:center;">
-      <a class="btn btn-primary" href="/">Open StayOdds Compare</a>
-      <a class="btn btn-outline" href="/hotels/">World Map</a>
-      <a class="btn btn-outline" href="/brands/">Brand Leaderboard</a>
-      <a class="btn btn-outline" href="{HUB_URL}/">The Uncharted Itinerary &nearr;</a>
-    </div>
-  </div>
+<body>
+  <main class="pg-lost">
+    <header class="pg-top"><a class="pg-brand" href="/"><img src="/assets/stayodds-logo.png?v=5" alt="" width="40" height="40" /><span translate="no">StayOdds<i>.</i></span></a></header>
+    {hero(page_photo("lost")[0], "", "This page isn&rsquo;t here", "The link may be old, or the hotel may have a new name.",
+          '<div class="pg-btns"><a class="pt-btn" href="/">Find a hotel</a><a class="pt-btn is-soft" href="/hotels/">Open the map</a></div>', credit=page_photo("lost")[1])}
+    <nav class="al-tabs" aria-label="More pages"><a href="/top-10/">Top 10</a><a href="/collections/">Collections</a><a href="/destinations/">Destinations</a><a href="/brands/">Brands</a><a href="/flight-tracker/">Track a flight</a><a href="/guide/">App guide</a></nav>
+  </main>
 </body>
 </html>
 """,
@@ -711,10 +709,15 @@ def main() -> None:
         if pfile.is_file():
             page = rewrite_html_for_stayodds(pfile.read_text(encoding="utf-8"), "detail")
             pfile.write_text(with_weather_year(with_price_year(page, h["id"], price_year), h, climate), encoding="utf-8")
+    from build_stayodds_site import compute_stayodds_py
+    from site_look import destination_page, photo_header
+
+    by_id = {h["id"]: h for h in hotels}
     for dslug in dest_slugs:
         dfile = DIST / "destinations" / dslug / "index.html"
         if dfile.is_file():
-            dfile.write_text(rewrite_html_for_stayodds(dfile.read_text(encoding="utf-8"), "destination"), encoding="utf-8")
+            page = rewrite_html_for_stayodds(dfile.read_text(encoding="utf-8"), "destination")
+            dfile.write_text(destination_page(page, dslug, by_id, lambda h: compute_stayodds_py(h)["greatStayOdds"]), encoding="utf-8")
 
     # 6b. Ordered award list pages (World's 50 Best 1-100, MICHELIN 3 Keys / 2 Keys)
     from build_award_lists import write_award_lists
@@ -855,7 +858,7 @@ def main() -> None:
         _forward(DIST / "hotels" / pslug, new_url)
     for lp in list_paths:
         lfile = DIST / lp.strip("/") / "index.html"
-        lfile.write_text(rewrite_html_for_stayodds(lfile.read_text(encoding="utf-8"), "destination"), encoding="utf-8")
+        lfile.write_text(photo_header(rewrite_html_for_stayodds(lfile.read_text(encoding="utf-8"), "destination"), lp), encoding="utf-8")
 
     # 7. Dedicated stayodds.com sitemap.xml
     today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
@@ -1057,7 +1060,7 @@ def main() -> None:
     app_bar = (
         '<style id="so-appbar-css">.so-appbar{display:flex;align-items:center;gap:10px;justify-content:center;flex-wrap:wrap;'
         'background:#FFEFE4;border-bottom:1px solid #F2D7C3;color:#1B1A17;padding:8px 44px 8px 16px;position:relative;font:600 15px/1.3 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;z-index:60}'
-        '.so-appbar[hidden]{display:none}.so-appbar .so-appbar-t{margin-right:4px}.so-appbar .so-appbar-t b{font-weight:800}'
+        '.so-appbar{box-sizing:border-box;max-width:100vw}.so-appbar[hidden]{display:none}.so-appbar .so-appbar-t{margin-right:4px}.so-appbar .so-appbar-t b{font-weight:800}'
         '.so-appbar .so-appbar-t span{color:#4A443C;font-weight:600}'
         '.so-appbar a.so-appbar-more{display:inline;line-height:inherit;color:#C2410C;font-weight:800;text-decoration:underline;'
         'text-underline-offset:3px;white-space:nowrap;margin-left:6px}.so-appbar a.so-appbar-more:hover{color:#1B1A17}'
@@ -1066,6 +1069,7 @@ def main() -> None:
         'background:transparent;color:#1B1A17;opacity:.75;font-size:22px;line-height:1;cursor:pointer}.so-appbar button:hover{opacity:1}'
         '@media (max-width:640px){.so-appbar{justify-content:space-between;flex-wrap:nowrap;font-size:14px;padding-left:12px}.so-appbar .so-appbar-t span{display:none}'
         '.so-appbar .so-appbar-t{display:flex;flex-direction:column;gap:2px}.so-appbar a.so-appbar-more{margin-left:0;font-size:13px}}'
+        '@media (max-width:640px){.so-appbar{gap:8px!important;padding-right:38px}.so-appbar .so-appbar-t{min-width:0}.so-appbar img{height:34px}}'
         '</style>'
         '<div class="so-appbar" id="soAppBar" role="region" aria-label="Get the StayOdds app" hidden>'
         '<span class="so-appbar-t"><b>StayOdds is better in the app.</b> <span>Free on iPhone, iPad and Android.</span>'

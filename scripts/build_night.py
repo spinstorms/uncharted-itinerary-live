@@ -252,7 +252,7 @@ def with_tiles(t: str) -> str:
     m = re.search(r'<link rel="stylesheet" href="/assets/stayodds-light\.css[^>]*>', t)
     if not m or "stayodds-tiles.css" in t:
         return t
-    t = t[:m.end()] + '\n  <link rel="stylesheet" href="/assets/stayodds-tiles.css?v=2" />' + t[m.end():]
+    t = t[:m.end()] + '\n  <link rel="stylesheet" href="/assets/stayodds-tiles.css?v=3" />' + t[m.end():]
     return t.replace("</body>", '  <script src="/assets/stayodds-tiles.js?v=1" defer></script>\n</body>', 1)
 
 

@@ -438,22 +438,26 @@ def write_award_lists(dist: Path, hotels: list[dict[str, Any]], template: str) -
     (old / "index.html").write_text('<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Moved</title><link rel="canonical" href="' + SITE + '/lists/recommended/"><meta http-equiv="refresh" content="0; url=/lists/recommended/"><meta name="robots" content="noindex"></head><body><a href="/lists/recommended/">This page has moved here</a></body></html>\n', encoding="utf-8")
     # index page
     idx = dist / "lists"
-    cards = "".join(
-        f'<li class="al-row is-list"><div>{banner(x["slug"], "", "")}<br><a class="al-name" href="/lists/{x["slug"]}/">{esc(x["h1"])}</a>'
-        f'<div class="al-meta">{esc(x["sub"])}</div>'
-        f'<div class="al-badges"><a class="al-badge" href="/lists/{x["slug"]}/">See the list</a>'
-        f'<a class="al-badge" href="/hotels/?scope={MAP_SCOPE[x["slug"]]}">Show on map</a></div></div>'
-        f'<div class="al-score"><strong>{len(select(x, hotels))}</strong>hotels</div></li>'
-        for x in LISTS
-    )
+    # each award: its logo on a photo of one of its hotels, never the same hotel twice
+    from site_look import small_photo, tile
+    shown: set[str] = set()
+    cards = ""
+    for x in LISTS:
+        rows = select(x, hotels)
+        face = next((h for h in rows if h["id"] not in shown and small_photo(h)), rows[0])
+        shown.add(face["id"])
+        cards += tile(f'/lists/{x["slug"]}/', small_photo(face, sharp=True), x["h1"], f"{len(rows):,} hotels", mark=banner(x["slug"], "", ""), cls="is-award")
     h2 = re.sub(r"<title>.*?</title>", "<title>Hotel Award Lists | StayOdds</title>", head, flags=re.S)
     h2 = re.sub(r'(<link rel="canonical" href=")[^"]*(")', lambda m: m.group(1) + f"{SITE}/lists/" + m.group(2), h2)
     page = (
         h2.replace("</head>", PAGE_CSS + "</head>", 1)
         + '<main><div class="al-wrap"><div class="al-eyebrow">Award lists</div><h1>Hotel award lists</h1>'
-        '<p class="al-sub">The World\'s 50 Best Hotels and the MICHELIN Keys, ordered and linked to full StayOdds scorecards.</p>'
+        '<p class="al-sub">Every hotel in the big awards, with what guests say about it.</p>'
         # recognised awards first, ours last (Oliver, 28 Dec 2026)
-        f'<ol class="al-list">{cards}<li class="al-row"><div class="al-rank">{score_mark("", 44, always=True)}</div><div><a class="al-name" href="/top-10/">StayOdds Top 10</a><div class="al-meta">The ten best of StayOdds Gold</div></div></li><li class="al-row"><div class="al-rank">{score_mark("gold", 44)}</div><div><a class="al-name" href="/lists/stayodds-gold/">StayOdds Gold</a><div class="al-meta">97% or more, with an expert award and lots of reviews</div></div></li><li class="al-row"><div class="al-rank">{score_mark("ours", 44)}</div><div><a class="al-name" href="/lists/recommended/">StayOdds Recommended</a><div class="al-meta">We stayed there ourselves, and it scores 90% or more</div></div></li></ol>'
+        f'<div class="pg-tiles">{cards}</div><h2>Our own lists</h2><div class="ht-awards pg-ours">'
+        f'<a class="pt" href="/top-10/">{score_mark("", 84, always=True)}<span class="pt-in"><span class="pt-t">StayOdds Top 10</span><span class="pt-s">The ten best of StayOdds Gold</span></span></a>'
+        f'<a class="pt is-gold" href="/lists/stayodds-gold/">{score_mark("gold", 84)}<span class="pt-in"><span class="pt-t">StayOdds Gold</span><span class="pt-s">97% or more, with an expert award and lots of reviews</span></span></a>'
+        f'<a class="pt is-ours" href="/lists/recommended/">{score_mark("ours", 84)}<span class="pt-in"><span class="pt-t">StayOdds Recommended</span><span class="pt-s">We stayed there ourselves, and it scores 90% or more</span></span></a></div>'
         '<p class="al-actions" style="margin-top:18px"><a class="al-btn" href="/insights/">How guests rate award winners →</a></p>'
         f'<section class="al-about">{MICHELIN_ABOUT}</section>'
         f'<section class="al-about">{W50_ABOUT}</section></div></main>' + foot + "</body>\n</html>\n"

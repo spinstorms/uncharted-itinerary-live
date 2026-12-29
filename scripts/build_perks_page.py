@@ -37,18 +37,18 @@ REGION_ORDER = ["Europe", "Asia", "Maldives & Indian Ocean", "Caribbean & Mexico
 
 EXTRA_CSS = """
 <style>
-.pk-how{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:8px 0 22px}
-.pk-how div{background:#FFF7F0;border:1px solid #F3D9C6;border-radius:16px;padding:14px 16px}
-.pk-how strong{display:block;font-size:15px;margin-bottom:4px;color:#1D1916}
-.pk-how p{margin:0;font-size:13.5px;line-height:1.5;color:#4A3F38}
-.pk-partner{border:1.5px solid #E8501A;border-radius:18px;padding:16px 18px;margin:0 0 18px;background:#fff}
-.pk-partner h2{margin:0 0 2px;font-size:22px}
-.pk-partner .pk-by{font-size:13px;color:#6B5E55;margin:0 0 8px}
-.pk-partner p{margin:6px 0 0;font-size:14px;line-height:1.5;color:#3B302A}
+.pk-how{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px;margin:8px 0 22px}
+.pk-how div{background:#fff;border-radius:24px;padding:20px 22px}.pk-how div:nth-child(2){background:#E2F3EA}.pk-how div:nth-child(3){background:#FFE3B8}
+.pk-how strong{display:block;font-size:20px;font-weight:800;letter-spacing:-.02em;line-height:1.2;margin-bottom:6px;color:#0F2B33}
+.pk-how p{margin:0;font-size:16px;line-height:1.5;color:#3B352E}
+.pk-partner{border-radius:24px;padding:22px 24px;margin:0 0 18px;background:#fff}
+.pk-partner h2{margin:0 0 2px;font-size:28px;font-weight:800;letter-spacing:-.03em}
+.pk-partner .pk-by{font-size:15px;color:#4A443C;margin:0 0 8px}
+.pk-partner p{margin:6px 0 0;font-size:16px;line-height:1.5;color:#3B352E}.pk-region h3{font-size:26px;font-weight:800;letter-spacing:-.03em;margin:26px 0 12px}
 .pk-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 4px}
-.pk-tabs a{padding:7px 14px;border-radius:999px;border:1px solid #E7D5C8;font-size:13px;font-weight:700;text-decoration:none;color:#3B302A;background:#fff}
+.pk-tabs a{display:inline-flex;align-items:center;min-height:44px;box-sizing:border-box;padding:7px 16px;border-radius:999px;font-size:15px;font-weight:700;text-decoration:none;color:#0F2B33;background:#fff}
 .pk-region{scroll-margin-top:90px}
-.pk-soon{font-size:13.5px;color:#6B5E55;border:1px dashed #D9C6B8;border-radius:14px;padding:12px 14px;margin:26px 0 0}
+.pk-soon{font-size:16px;line-height:1.5;color:#4A443C;border-radius:24px;padding:18px 22px;margin:26px 0 0;background:#fff}
 </style>
 """
 
