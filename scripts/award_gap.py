@@ -115,7 +115,7 @@ def send(live: bool) -> int:
     props = [{"id": h["id"], "name": h["name"], "brand": h["brand"], "city": h["city"], "country": h["country"],
               "region": resolve_macro_region(h["country"], ""), "lat": h["lat"], "lng": h["lng"], "tier": "global_directory",
               "visited_by_founder": False, "price_tier": "", "nuitee_hotel_id": h.get("nuitee_hotel_id"),
-              "hero_image_url": h.get("photo", ""), "image_license_source": "nuitee_connect" if h.get("photo") else ""}
+              "hero_image_url": h.get("photo", ""), "image_license_source": h.get("photo_source") or ("nuitee_connect" if h.get("photo") else "")}
              for h in src["hotels"]]
     bad = [p["id"] for p in props if not re.fullmatch(r"[a-z0-9-]+", p["id"]) or not p["name"] or not p["country"]]
     assert not bad, bad

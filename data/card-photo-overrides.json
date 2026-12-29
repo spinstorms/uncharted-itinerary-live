@@ -2019,6 +2019,32 @@
       "url": "https://static.cupid.travel/hotels/361570825.jpg",
       "source": "liteapi",
       "note": "the lobby and its stone arch, instead of the shore from the air"
+    },
+    "thyme": {
+      "url": "https://static.cupid.travel/hotels/186193438.jpg",
+      "source": "liteapi",
+      "note": "the right hotel, checked by eye 29 Dec 2026"
+    },
+    "the-merrion": {
+      "url": "https://static.cupid.travel/hotels/501566337.jpg",
+      "source": "liteapi",
+      "note": "the right hotel, checked by eye 29 Dec 2026"
+    },
+    "casamolle": {
+      "url": "https://static.cupid.travel/hotels/156567935.jpg",
+      "source": "liteapi",
+      "note": "the right hotel, checked by eye 29 Dec 2026"
+    },
+    "the-mulia": {
+      "url": "https://static.cupid.travel/hotels/ex_0b0bc7ad_z.jpg",
+      "source": "liteapi",
+      "note": "the right hotel, checked by eye 29 Dec 2026"
+    },
+    "moor-hall": {
+      "url": "https://cdn.sanity.io/images/jwvdtspk/production/0df9b58d335f84c92c8fb302efcb5a5a658abfa2-5000x3335.jpg?w=2560&fm=webp&q=70&fit=crop",
+      "source": "official",
+      "site": "https://moorhall.com/",
+      "note": "the house and gardens, from the hotel's own site (29 Dec 2026)"
     }
   }
 }

@@ -119,7 +119,40 @@ def _mid(rows: list[list[float | None]], n: int) -> list[float | None]:
 
 
 # the hotel whose photo stands for the place, where the best rated one's photo shows little of it
-PLACE_PHOTO = {"San Miguel de Allende": "rosewood-san-miguel-de-allende"}  # was mostly a curtain
+PLACE_PHOTO = {
+    "San Miguel de Allende": "rosewood-san-miguel-de-allende",  # was mostly a curtain
+    # chosen by eye, 29 Dec 2026: a view of the place, not a wall, a lobby or a bedroom
+    "Jeddah": "the-ritz-carlton-jeddah",
+    "Riyadh": "mandarin-oriental-al-faisaliah-riyadh",
+    "Munich": "koenigshof-a-luxury-collection-hotel-munich",
+    "Florence": "the-st-regis-florence",
+    "Mykonos": "myconian-o",
+    "Bodrum": "mandarin-oriental-bodrum",
+    "Madrid": "mandarin-oriental-ritz-madrid",
+    "Kuala Lumpur": "the-st-regis-kuala-lumpur",
+    "Dubai": "w-dubai-the-palm",
+    "Austin": "four-seasons-hotel-austin",
+    "Los Angeles": "pendry-west-hollywood",
+    "Mexico City": "ritz-carlton-mexico-city",
+    "Capri": "la-palma-capri-an-oetker-collection-hotel",
+    "Nashville": "southall-farm-and-inn",
+    "New York": "w-new-york-union-square",
+    "Osaka": "conrad-osaka",
+    "Prague": "four-seasons-hotel-prague",
+    "Queenstown": "rosewood-matakauri-queenstown",
+    "Venice": "the-gritti-palace-a-luxury-collection-hotel-venice",
+    "Rome": "six-senses-rome",
+    "Vienna": "rosewood-vienna",
+    "Mallorca": "jumeirah-mallorca",
+    "Amsterdam": "pulitzer-amsterdam",
+    "Mérida": "hotel-cigno",
+    "Tulum": "la-zebra",
+    "Bali": "the-ungasan-bali",
+    "Bangkok": "waldorf-astoria-bangkok",
+    "Las Vegas": "wynn-las-vegas",
+    "Dublin": "the-shelbourne-autograph-collection",
+    "Lisbon": "pousada-de-lisboa-praca-do-comercio",
+}
 
 
 def year_insights(hotels: list[dict[str, Any]], guest) -> dict[str, Any]:

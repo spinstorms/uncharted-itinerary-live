@@ -1,5 +1,5 @@
 {
-  "note": "Hand corrections applied to the database on every data run. Keys are Supabase table -> property id -> fields to set. google_place_id null = the Google listing we had matched was a different place (e.g. Sundays Beach Club). merge: duplicate id -> the id we keep. nuitee_hotel_id null = the LiteAPI id we had pointed at a different hotel; delete = rows to remove. hero_image_url '' = the photo we had was not of this hotel (stock image, another hotel, or another site's branded image).",
+  "note": "Hand corrections applied to the database on every data run. Keys are Supabase table -> property id -> fields to set. google_place_id null = the Google listing we had matched was a different place (e.g. Sundays Beach Club). merge: duplicate id -> the id we keep. nuitee_hotel_id null = the LiteAPI id we had pointed at a different hotel; delete = rows to remove. hero_image_url '' = the photo we had was not of this hotel (stock image, another hotel, or another site's branded image). hide = rows another hotel owns, left out when the site data is built (the database is untouched). award_links = where Forbes moved a page to. apps_too = the corrected booking id and photo reach the apps as well.",
   "properties": {
     "heights-melasti-bali": {
       "name": "The Heights Melasti",
@@ -106,7 +106,11 @@
       "nuitee_hotel_id": null
     },
     "thyme": {
-      "nuitee_hotel_id": null
+      "nuitee_hotel_id": "lp655acbc2",
+      "lat": 51.72929,
+      "lng": -1.70939,
+      "hero_image_url": "https://static.cupid.travel/hotels/186193438.jpg",
+      "image_license_source": "nuitee_connect"
     },
     "bahia-del-duque-tenerife": {
       "nuitee_hotel_id": null
@@ -124,7 +128,9 @@
       "nuitee_hotel_id": null
     },
     "moor-hall": {
-      "nuitee_hotel_id": null
+      "nuitee_hotel_id": null,
+      "lat": 53.54185,
+      "lng": -2.88964
     },
     "melia-fuerteventura": {
       "nuitee_hotel_id": null,
@@ -241,7 +247,10 @@
     },
     "alila-yangshuo": {
       "name": "Yangshuo Sugar House",
-      "brand": "Independent"
+      "brand": "Independent",
+      "lat": 24.78241,
+      "lng": 110.51784,
+      "nuitee_hotel_id": "lpc2242"
     },
     "lumiere-with-inspirato": {
       "name": "Lumière by Dunton",
@@ -1790,6 +1799,53 @@
       "nuitee_hotel_id": null,
       "hero_image_url": "https://riadfes.com/_novaimg/5500016-1566270_0_2097_3200_2400_1200_900.jpg",
       "image_license_source": "hotel_official_site"
+    },
+    "harbor-house-inn": {
+      "lat": 39.13635,
+      "lng": -123.71955,
+      "nuitee_hotel_id": null
+    },
+    "the-merrion": {
+      "lat": 53.33849,
+      "lng": -6.25296,
+      "nuitee_hotel_id": "lp22746",
+      "hero_image_url": "https://static.cupid.travel/hotels/501566337.jpg",
+      "image_license_source": "nuitee_connect"
+    },
+    "the-samling-hotel": {
+      "lat": 54.41466,
+      "lng": -2.9508
+    },
+    "the-kumaon": {
+      "lat": 29.6607,
+      "lng": 79.67194
+    },
+    "the-lodge-at-primland-auberge-collection": {
+      "lat": 36.66197,
+      "lng": -80.43185
+    },
+    "casamolle": {
+      "lat": -29.98271,
+      "lng": -70.94231,
+      "nuitee_hotel_id": "lp655b8122",
+      "hero_image_url": "https://static.cupid.travel/hotels/156567935.jpg",
+      "image_license_source": "nuitee_connect"
+    },
+    "awasi-mendoza": {
+      "lat": -33.119188,
+      "lng": -68.9267973
+    },
+    "gajoen": {
+      "lat": 31.81354,
+      "lng": 130.75711,
+      "nuitee_hotel_id": null,
+      "hero_image_url": "",
+      "image_license_source": ""
+    },
+    "the-mulia": {
+      "nuitee_hotel_id": "lp67378",
+      "hero_image_url": "https://static.cupid.travel/hotels/ex_0b0bc7ad_z.jpg",
+      "image_license_source": "nuitee_connect"
     }
   },
   "property_facts": {
@@ -2113,6 +2169,27 @@
       "red_flag_tags": [],
       "pool_heating": "",
       "transfer_logistics": ""
+    },
+    "thyme": {
+      "standout": "Beautiful hotel • Friendly staff",
+      "watch_out": "Poor service in some interactions • Limited breakfast options"
+    },
+    "the-merrion": {
+      "standout": "Excellent service • Beautiful clean rooms",
+      "watch_out": "High price for room without breakfast",
+      "red_flag_tags": []
+    },
+    "the-mulia": {
+      "standout": "Luxurious accommodations • Exceptional staff",
+      "watch_out": "Mixed opinions on value for money • Lack of spa services"
+    },
+    "moor-hall": {
+      "standout": "Has two Michelin Keys and a 4.8 out of 5 Google rating from 898 reviews.",
+      "watch_out": ""
+    },
+    "gajoen": {
+      "standout": "Has two Michelin Keys and a 4.3 out of 5 Google rating from 217 reviews.",
+      "watch_out": ""
     }
   },
   "first_hand_reviews": {
@@ -4435,6 +4512,9 @@
   "skip_sources": {
     "palazzo-fiuggi": {
       "tripadvisor": "Listing d233363 is the old Grand Hotel Palazzo della Fonte page; old and new reviews mixed (Oliver, 6 Dec 2026)"
+    },
+    "moor-hall": {
+      "tripadvisor": "Listing d300498 is Moor Hall Hotel & Spa in Sutton Coldfield, not Moor Hall in Aughton (29 Dec 2026)"
     }
   },
   "upsert": [
@@ -9238,5 +9318,78 @@
     "thompson-miami-beach": "unframed-miami-beach-autograph-collection",
     "arctic-lodges-hotelli-utsjoki": "hotel-utsjoki",
     "glass-resort": "glass-resort-rovaniemi"
-  }
+  },
+  "hide": [
+    {
+      "table": "official_awards",
+      "property_id": "grand-velas-boutique-los-cabos",
+      "award_body": "Forbes Travel Guide",
+      "label": "Forbes Five-Star",
+      "why": "that star is Grand Velas Los Cabos; the Boutique has Four"
+    },
+    {
+      "table": "official_awards",
+      "property_id": "amanyara-turks-caicos",
+      "award_body": "Forbes Travel Guide",
+      "label": "Forbes Five-Star",
+      "why": "2025; Four-Star in 2026"
+    },
+    {
+      "table": "official_awards",
+      "property_id": "eden-rock-st-barths",
+      "award_body": "MICHELIN Guide",
+      "label": "3 MICHELIN Keys",
+      "why": "not on the MICHELIN list"
+    },
+    {
+      "table": "official_awards",
+      "property_id": "crown-towers-sydney",
+      "award_body": "LaListe",
+      "label": "LaListe Top 1000 2026: 91.5/100",
+      "why": "that is Crown Sydney, the whole resort; 93.5 is Crown Towers"
+    },
+    {
+      "table": "licensed_guest_scores",
+      "property_id": "moor-hall",
+      "partner_source": "tripadvisor",
+      "why": "Moor Hall Hotel & Spa, Sutton Coldfield"
+    },
+    {
+      "table": "licensed_guest_scores",
+      "property_id": "gajoen",
+      "partner_source": "nuitee_connect",
+      "why": "Hotel Gajoen Tokyo"
+    },
+    {
+      "table": "licensed_guest_scores",
+      "property_id": "the-mulia",
+      "partner_source": "nuitee_connect",
+      "why": "the score of Mulia Resort next door, until the next check of The Mulia itself"
+    }
+  ],
+  "award_links": {
+    "airelles-courchevel": "https://www.forbestravelguide.com/hotels/courchevel-france/airelles-courchevel-les-airelles",
+    "cheval-blanc-courchevel": "https://www.forbestravelguide.com/hotels/courchevel-france/cheval-blanc-courchevel",
+    "hotel-barriere-les-neiges": "https://www.forbestravelguide.com/hotels/courchevel-france/hotel-barriere-les-neiges",
+    "airelles-val-d-isere": "https://www.forbestravelguide.com/hotels/val-disere-france/airelles-val-disere",
+    "mandarin-oriental-costa-navarino": "https://www.forbestravelguide.com/hotels/messenia-greece/mandarin-oriental-costa-navarino",
+    "the-chedi-andermatt": "https://www.forbestravelguide.com/hotels/andermatt-switzerland/the-chedi-andermatt",
+    "kempinski-palace-engelberg": "https://www.forbestravelguide.com/hotels/lucerne-switzerland/kempinski-palace-engelberg",
+    "the-alpina-gstaad": "https://www.forbestravelguide.com/hotels/gstaad-switzerland/the-alpina-gstaad",
+    "le-grand-bellevue": "https://www.forbestravelguide.com/hotels/gstaad-switzerland/le-grand-bellevue",
+    "mandarin-oriental-palace-luzern": "https://www.forbestravelguide.com/hotels/lucerne-switzerland/mandarin-oriental-palace-luzern",
+    "badrutts-palace": "https://www.forbestravelguide.com/hotels/st-moritz-switzerland/badrutts-palace-hotel",
+    "carlton-hotel-st-moritz": "https://www.forbestravelguide.com/hotels/st-moritz-switzerland/carlton-hotel-st-moritz",
+    "kulm-hotel-st-moritz": "https://www.forbestravelguide.com/hotels/st-moritz-switzerland/kulm-hotel-st-moritz",
+    "park-hotel-vitznau": "https://www.forbestravelguide.com/hotels/lucerne-switzerland/park-hotel-vitznau",
+    "bulgari-resort-dubai": "https://www.forbestravelguide.com/hotels/dubai-united-arab-emirates/bvlgari-resort-and-residences-dubai",
+    "sensei-lanai-four-seasons": "https://www.forbestravelguide.com/hotels/lanai-hawaii/four-seasons-resort-lanai-at-koele"
+  },
+  "apps_too": [
+    "thyme",
+    "the-merrion",
+    "casamolle",
+    "the-mulia",
+    "alila-yangshuo"
+  ]
 }

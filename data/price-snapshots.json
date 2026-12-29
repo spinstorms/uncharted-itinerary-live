@@ -1453,14 +1453,6 @@
       "sampleCheckin": "2027-02-11",
       "checkedAt": "2026-12-28"
     },
-    "the-mulia": {
-      "nightlyGbp": 250,
-      "label": "From £250/nt",
-      "currency": "GBP",
-      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
-      "sampleCheckin": "2027-02-11",
-      "checkedAt": "2026-12-28"
-    },
     "nolinski": {
       "nightlyGbp": 535,
       "label": "From £535/nt",
@@ -5501,14 +5493,6 @@
       "sampleCheckin": "2027-02-11",
       "checkedAt": "2026-12-28"
     },
-    "gajoen": {
-      "nightlyGbp": 515,
-      "label": "From £515/nt",
-      "currency": "GBP",
-      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
-      "sampleCheckin": "2027-02-11",
-      "checkedAt": "2026-12-28"
-    },
     "the-amauris-vienna": {
       "nightlyGbp": 330,
       "label": "From £330/nt",
@@ -5616,14 +5600,6 @@
     "four-seasons-hotel-montreal": {
       "nightlyGbp": 425,
       "label": "From £425/nt",
-      "currency": "GBP",
-      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
-      "sampleCheckin": "2027-02-11",
-      "checkedAt": "2026-12-28"
-    },
-    "casamolle": {
-      "nightlyGbp": 1210,
-      "label": "From £1,210/nt",
       "currency": "GBP",
       "source": "LiteAPI indicative price (middle of the sample dates with a room)",
       "sampleCheckin": "2027-02-11",
@@ -22768,14 +22744,6 @@
     "rosewood-amsterdam": {
       "nightlyGbp": 600,
       "label": "From £600/nt",
-      "currency": "GBP",
-      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
-      "sampleCheckin": "2027-02-11",
-      "checkedAt": "2026-12-28"
-    },
-    "the-merrion": {
-      "nightlyGbp": 100,
-      "label": "From £100/nt",
       "currency": "GBP",
       "source": "LiteAPI indicative price (middle of the sample dates with a room)",
       "sampleCheckin": "2027-02-11",

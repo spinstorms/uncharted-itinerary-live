@@ -636,6 +636,14 @@ def sb_get_all(sb_url: str, key: str, table: str, select: str = "*") -> list[dic
         _po = _load_json("pin-overrides.json").get("hotels") or {}
         if _po:
             rows = [({**r, "lat": _po[r["id"]]["lat"], "lng": _po[r["id"]]["lng"]} if r.get("id") in _po else r) for r in rows]
+    if select == "*" and table in ("official_awards", "licensed_guest_scores"):
+        # rows that belong to another hotel, and Forbes pages that moved (data/property-corrections.json, 29 Dec 2026):
+        # left out here, for the site and the apps; the database is not touched
+        _pc = _load_json("property-corrections.json") or {}
+        _hide = [{k: v for k, v in x.items() if k not in ("table", "why")} for x in _pc.get("hide") or [] if x["table"] == table]
+        rows = [r for r in rows if not any(all(r.get(k) == v for k, v in x.items()) for x in _hide)]
+        _fl = (_pc.get("award_links") or {}) if table == "official_awards" else {}
+        rows = [({**r, "source_url": _fl[r["property_id"]]} if r["property_id"] in _fl and r.get("award_body") == "Forbes Travel Guide" else r) for r in rows]
     rows = third_person_rows(table, rows)  # reviewers' words never read as ours (Oliver 24 Dec 2026)
     if select == "*":
         for _r in rows:  # "Aman&#x27;s" reads "Aman's", for the website and the apps (Oliver, 28 Dec 2026, Amanpuri)
@@ -4311,7 +4319,7 @@ def main() -> None:
         # apps that hotel's prices, guest score and photo until the database was corrected. Dropped here as on the website.
         _APP_TABLES["properties"] = [
             ({**r, **{f: v for f, v in corr["properties"][r["id"]].items() if f in ("nuitee_hotel_id", "hero_image_url", "image_license_source")}}
-             if r["id"] in wrong_lite else r) for r in _APP_TABLES["properties"]]
+             if r["id"] in wrong_lite or r["id"] in (corr.get("apps_too") or []) else r) for r in _APP_TABLES["properties"]]
         _APP_TABLES["licensed_guest_scores"] = [r for r in _APP_TABLES["licensed_guest_scores"]
                                                 if not (r["property_id"] in wrong_lite and r.get("partner_source") == "nuitee_connect")]
         # Oliver 7 Dec 2026: 558 hotels (the newer ones, e.g. most "Budget gems") had no hero_image_url in Supabase,

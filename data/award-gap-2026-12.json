@@ -29,7 +29,9 @@
    "brand": "",
    "lat": 34.7007884,
    "lng": 135.5196843,
-   "address": "1-chōme-8-50 Tenmabashi, Kita Ward, Osaka"
+   "address": "1-chōme-8-50 Tenmabashi, Kita Ward, Osaka",
+   "nuitee_hotel_id": "lp1e36b",
+   "photo": "https://static.cupid.travel/hotels/145425381.jpg"
   },
   {
    "id": "park-hyatt-new-york",
@@ -39,7 +41,9 @@
    "brand": "Park Hyatt",
    "lat": 40.7653375,
    "lng": -73.9790406,
-   "address": "153 W 57th St, New York"
+   "address": "153 W 57th St, New York",
+   "nuitee_hotel_id": "lp6e44f",
+   "photo": "https://static.cupid.travel/hotels/489199049.jpg"
   },
   {
    "id": "el-palace-hotel-barcelona",
@@ -49,7 +53,9 @@
    "brand": "",
    "lat": 41.3915035,
    "lng": 2.1715182,
-   "address": "Gran Via de les Corts Catalanes, 668, Barcelona"
+   "address": "Gran Via de les Corts Catalanes, 668, Barcelona",
+   "nuitee_hotel_id": "lp2a6bb",
+   "photo": "https://static.cupid.travel/hotels/125342544.jpg"
   },
   {
    "id": "lux-le-morne",
@@ -59,7 +65,9 @@
    "brand": "",
    "lat": -20.4570272,
    "lng": 57.3115376,
-   "address": "Coastal Road, Le Morne"
+   "address": "Coastal Road, Le Morne",
+   "nuitee_hotel_id": "lp43234",
+   "photo": "https://static.cupid.travel/hotels/ex_f45f076b_z.jpg"
   },
   {
    "id": "four-seasons-hotel-san-francisco",
@@ -69,7 +77,9 @@
    "brand": "Four Seasons",
    "lat": 37.7865894,
    "lng": -122.4043878,
-   "address": "757 Market St, San Francisco"
+   "address": "757 Market St, San Francisco",
+   "nuitee_hotel_id": "lp2fb2a",
+   "photo": "https://static.cupid.travel/hotels/137961667.jpg"
   },
   {
    "id": "chateau-de-bagnols",
@@ -79,7 +89,9 @@
    "brand": "",
    "lat": 45.9162826,
    "lng": 4.6084414,
-   "address": "118 Pl. de la Mairie, Bagnols"
+   "address": "118 Pl. de la Mairie, Bagnols",
+   "nuitee_hotel_id": "lp2cc66",
+   "photo": "https://static.cupid.travel/hotels/238775610.jpg"
   },
   {
    "id": "park-hyatt-abu-dhabi-hotel-and-villas",
@@ -89,7 +101,9 @@
    "brand": "Park Hyatt",
    "lat": 24.5448261,
    "lng": 54.4349041,
-   "address": "Al Saadiyat Island"
+   "address": "Al Saadiyat Island",
+   "nuitee_hotel_id": "lp60896",
+   "photo": "https://static.cupid.travel/hotels/ex_5b0c3b89_z.jpg"
   },
   {
    "id": "mulia-resort-nusa-dua-bali",
@@ -99,7 +113,9 @@
    "brand": "",
    "lat": -8.8164617,
    "lng": 115.2226229,
-   "address": "Kawasan Sawangan, Jl. Raya Nusa Dua Selatan, Benoa, Kabupaten Badung"
+   "address": "Kawasan Sawangan, Jl. Raya Nusa Dua Selatan, Benoa, Kabupaten Badung",
+   "nuitee_hotel_id": "lp6760c",
+   "photo": "https://static.cupid.travel/hotels/ex_4aa0ecbd_z.jpg"
   },
   {
    "id": "wymara-villas",
@@ -119,7 +135,9 @@
    "brand": "",
    "lat": 18.1778865,
    "lng": -63.1167034,
-   "address": "Rendezvous Bay"
+   "address": "Rendezvous Bay",
+   "nuitee_hotel_id": "lp3859a",
+   "photo": "https://static.cupid.travel/hotels/451737637.jpg"
   },
   {
    "id": "quintessence-hotel-anguilla",
@@ -129,7 +147,9 @@
    "brand": "",
    "lat": 18.1903584,
    "lng": -63.131260499999996,
-   "address": "Long Bay"
+   "address": "Long Bay",
+   "nuitee_hotel_id": "lp2242ee",
+   "photo": "https://static.cupid.travel/hotels/ex_059e892b_z.jpg"
   },
   {
    "id": "faena-buenos-aires",
@@ -139,7 +159,9 @@
    "brand": "",
    "lat": -34.6135608,
    "lng": -58.3618974,
-   "address": "Martha Salotti 445"
+   "address": "Martha Salotti 445",
+   "nuitee_hotel_id": "lp35948",
+   "photo": "https://static.cupid.travel/hotels/10953633.jpg"
   },
   {
    "id": "crown-towers-perth",
@@ -149,7 +171,9 @@
    "brand": "",
    "lat": -31.95903749999999,
    "lng": 115.89385300000004,
-   "address": "Great Eastern Highway, Burswood, WA 6100, Australia"
+   "address": "Great Eastern Highway, Burswood, WA 6100, Australia",
+   "nuitee_hotel_id": "lpf0feb",
+   "photo": "https://static.cupid.travel/hotels/603945533.jpg"
   },
   {
    "id": "fairmont-baku-flame-towers",
@@ -169,7 +193,9 @@
    "brand": "",
    "lat": 26.3013963,
    "lng": 50.64367679999999,
-   "address": "Diyar Al Muharraq, Block 264, Road 6407, Building 355, PO Box 50098, Bahrain"
+   "address": "Diyar Al Muharraq, Block 264, Road 6407, Building 355, PO Box 50098, Bahrain",
+   "nuitee_hotel_id": "lp655850a9",
+   "photo": "https://static.cupid.travel/hotels/466992197.jpg"
   },
   {
    "id": "the-ritz-carlton-bahrain",
@@ -179,7 +205,9 @@
    "brand": "The Ritz-Carlton",
    "lat": 26.2441563,
    "lng": 50.53723200000002,
-   "address": "Bldg. 112, King Mohammed VI Ave, Block 428 Al Seef District"
+   "address": "Bldg. 112, King Mohammed VI Ave, Block 428 Al Seef District",
+   "nuitee_hotel_id": "lp20e00",
+   "photo": "https://static.cupid.travel/hotels/ex_883518b4_z.jpg"
   },
   {
    "id": "anantara-angkor-resort",
@@ -189,7 +217,9 @@
    "brand": "Anantara",
    "lat": 13.3758998,
    "lng": 103.8333733,
-   "address": "6 National Road"
+   "address": "6 National Road",
+   "nuitee_hotel_id": "lp4b6df",
+   "photo": "https://static.cupid.travel/hotels/183722965.jpg"
   },
   {
    "id": "fairmont-hotel-vancouver",
@@ -199,7 +229,9 @@
    "brand": "Fairmont",
    "lat": 49.2838725,
    "lng": -123.1209622,
-   "address": "900 West Georgia Street"
+   "address": "900 West Georgia Street",
+   "nuitee_hotel_id": "lp29640",
+   "photo": "https://static.cupid.travel/hotels/593300562.jpg"
   },
   {
    "id": "paradox-vancouver",
@@ -209,7 +241,9 @@
    "brand": "",
    "lat": 49.2868581,
    "lng": -123.1243106,
-   "address": "1161 West Georgia Street"
+   "address": "1161 West Georgia Street",
+   "nuitee_hotel_id": "lp914a4",
+   "photo": "https://static.cupid.travel/hotels/461573123.jpg"
   },
   {
    "id": "the-bruce-hotel",
@@ -219,7 +253,9 @@
    "brand": "",
    "lat": 43.3716886,
    "lng": -80.96570849999999,
-   "address": "89 Parkview Drive"
+   "address": "89 Parkview Drive",
+   "nuitee_hotel_id": "lp96d67",
+   "photo": "https://static.cupid.travel/hotels/78432168.jpg"
   },
   {
    "id": "china-world-summit-wing-beijing-a-shangri-la-hotel",
@@ -229,7 +265,9 @@
    "brand": "Shangri-La",
    "lat": 39.911599,
    "lng": 116.43683,
-   "address": "1 Jianguomenwai Avenue"
+   "address": "1 Jianguomenwai Avenue",
+   "nuitee_hotel_id": "lp51f47",
+   "photo": "https://static.cupid.travel/hotels/603826579.jpg"
   },
   {
    "id": "intercontinental-beijing-sanlitun",
@@ -239,7 +277,9 @@
    "brand": "InterContinental",
    "lat": 39.94606599999999,
    "lng": 116.45518400000003,
-   "address": "No. 1 South Sanlitun Road Chaoyang District"
+   "address": "No. 1 South Sanlitun Road Chaoyang District",
+   "nuitee_hotel_id": "lp8d1bc",
+   "photo": "https://static.cupid.travel/hotels/ex_5e370442_z.jpg"
   },
   {
    "id": "jw-marriott-hotel-changsha",
@@ -249,7 +289,9 @@
    "brand": "JW Marriott",
    "lat": 28.150967,
    "lng": 112.986075,
-   "address": "No.567, Furong Middle Road, Yuhua District"
+   "address": "No.567, Furong Middle Road, Yuhua District",
+   "nuitee_hotel_id": "lp65580b25",
+   "photo": "https://static.cupid.travel/hotels/521187554.jpg"
   },
   {
    "id": "the-ritz-carlton-haikou",
@@ -259,7 +301,9 @@
    "brand": "The Ritz-Carlton",
    "lat": 19.913769,
    "lng": 110.31111,
-   "address": "No.39 Yangshan Boulevard, Longhua District"
+   "address": "No.39 Yangshan Boulevard, Longhua District",
+   "nuitee_hotel_id": "lpa0be0",
+   "photo": "https://static.cupid.travel/hotels/475186073.jpg"
   },
   {
    "id": "grand-hyatt-hong-kong",
@@ -269,7 +313,9 @@
    "brand": "Grand Hyatt",
    "lat": 22.281125,
    "lng": 114.1729836,
-   "address": "1 Harbour Road"
+   "address": "1 Harbour Road",
+   "nuitee_hotel_id": "lp1d5e1",
+   "photo": "https://static.cupid.travel/hotels/528734721.jpg"
   },
   {
    "id": "kowloon-shangri-la",
@@ -279,7 +325,9 @@
    "brand": "Shangri-La",
    "lat": 22.29707,
    "lng": 114.177063,
-   "address": "64 Mody Road"
+   "address": "64 Mody Road",
+   "nuitee_hotel_id": "lp19b80",
+   "photo": "https://static.cupid.travel/hotels/295683727.jpg"
   },
   {
    "id": "conrad-jiuzhaigou",
@@ -309,7 +357,9 @@
    "brand": "",
    "lat": 22.18954,
    "lng": 113.54474200000004,
-   "address": "Avenida de Lisboa"
+   "address": "Avenida de Lisboa",
+   "nuitee_hotel_id": "lp4ba42",
+   "photo": "https://static.cupid.travel/hotels/533406106.jpg"
   },
   {
    "id": "hotel-okura-macau",
@@ -319,7 +369,9 @@
    "brand": "Okura",
    "lat": 22.149499,
    "lng": 113.552178,
-   "address": "Galaxy Macau, Cotai"
+   "address": "Galaxy Macau, Cotai",
+   "nuitee_hotel_id": "lp657c0b8b",
+   "photo": "https://static.cupid.travel/hotels/409135276.jpg"
   },
   {
    "id": "nuwa-macau",
@@ -329,7 +381,9 @@
    "brand": "",
    "lat": 22.141043,
    "lng": 113.562002,
-   "address": "Estrada do Istmo, Cotai"
+   "address": "Estrada do Istmo, Cotai",
+   "nuitee_hotel_id": "lp5d137",
+   "photo": "https://static.cupid.travel/hotels/495483178.jpg"
   },
   {
    "id": "paiza-grand",
@@ -337,8 +391,8 @@
    "city": "Macau",
    "country": "Macau",
    "brand": "",
-   "lat": null,
-   "lng": null,
+   "lat": 22.14585,
+   "lng": 113.56538,
    "address": "Estrada do Istmo. s/n, Cotai"
   },
   {
@@ -359,7 +413,9 @@
    "brand": "The Ritz-Carlton",
    "lat": 32.042683,
    "lng": 118.78415,
-   "address": "No.18 Zhongshan Road, Xuanwu District"
+   "address": "No.18 Zhongshan Road, Xuanwu District",
+   "nuitee_hotel_id": "lp396497",
+   "photo": "https://static.cupid.travel/hotels/500441708.jpg"
   },
   {
    "id": "bellagio-shanghai",
@@ -369,7 +425,9 @@
    "brand": "",
    "lat": 31.2555204,
    "lng": 121.49350460000005,
-   "address": "No. 188 Bei Suzhou Road, Hongkou District"
+   "address": "No. 188 Bei Suzhou Road, Hongkou District",
+   "nuitee_hotel_id": "lpaa746",
+   "photo": "https://static.cupid.travel/hotels/ex_28c0f6ae_z.jpg"
   },
   {
    "id": "mgm-shanghai-west-bund",
@@ -379,7 +437,9 @@
    "brand": "",
    "lat": 31.169514316775366,
    "lng": 121.46471700993973,
-   "address": "No.688 Yunjin Road, Xuhui District"
+   "address": "No.688 Yunjin Road, Xuhui District",
+   "nuitee_hotel_id": "lp656d0721",
+   "photo": "https://static.cupid.travel/hotels/611288069.jpg"
   },
   {
    "id": "the-ritz-carlton-shenzhen",
@@ -389,7 +449,9 @@
    "brand": "The Ritz-Carlton",
    "lat": 22.53345433891729,
    "lng": 114.06157299555791,
-   "address": "116 Fuhua San Road, Futian District"
+   "address": "116 Fuhua San Road, Futian District",
+   "nuitee_hotel_id": "lp4b1a0",
+   "photo": "https://static.cupid.travel/hotels/ex_92c9b0ea_z.jpg"
   },
   {
    "id": "jumeirah-guangzhou",
@@ -397,9 +459,11 @@
    "city": "Guangzhou",
    "country": "China",
    "brand": "Jumeirah",
-   "lat": null,
-   "lng": null,
-   "address": "No.12 Zhujiang East Road, Tianhe District, Guangzhou, China"
+   "lat": 23.11949,
+   "lng": 113.326345,
+   "address": "No.12 Zhujiang East Road, Tianhe District, Guangzhou, China",
+   "nuitee_hotel_id": "lp33abce",
+   "photo": "https://static.cupid.travel/hotels/299690341.jpg"
   },
   {
    "id": "conrad-xiamen",
@@ -409,7 +473,9 @@
    "brand": "Conrad",
    "lat": 24.4352647,
    "lng": 118.0890854,
-   "address": "No. 186, Yanwuxi Road, Siming District"
+   "address": "No. 186, Yanwuxi Road, Siming District",
+   "nuitee_hotel_id": "lp90415",
+   "photo": "https://static.cupid.travel/hotels/483807294.jpg"
   },
   {
    "id": "w-prague",
@@ -419,7 +485,9 @@
    "brand": "W Hotels",
    "lat": 50.0820377,
    "lng": 14.4271534,
-   "address": "Evropa Praha, s.r.o. V\\u00e1clavsk\\u00e9 n\\u00e1m\\u011bst\\u00ed 826/25 Praha 1 Nov\\u00e9 m\\u011bsto"
+   "address": "Evropa Praha, s.r.o. V\\u00e1clavsk\\u00e9 n\\u00e1m\\u011bst\\u00ed 826/25 Praha 1 Nov\\u00e9 m\\u011bsto",
+   "nuitee_hotel_id": "lp657af650",
+   "photo": "https://static.cupid.travel/hotels/600062129.jpg"
   },
   {
    "id": "cayo-levantado-resort",
@@ -429,7 +497,9 @@
    "brand": "",
    "lat": 19.1668536,
    "lng": -69.2765786,
-   "address": "Isla Cayo Levantado, s/n; PO Box 32000"
+   "address": "Isla Cayo Levantado, s/n; PO Box 32000",
+   "nuitee_hotel_id": "lp51663",
+   "photo": "https://static.cupid.travel/hotels/464990269.jpg"
   },
   {
    "id": "four-seasons-hotel-cairo-at-the-first-residence",
@@ -439,7 +509,9 @@
    "brand": "Four Seasons",
    "lat": 30.0239956,
    "lng": 31.2176393,
-   "address": "35 Giza Street"
+   "address": "35 Giza Street",
+   "nuitee_hotel_id": "lp2a26c",
+   "photo": "https://static.cupid.travel/hotels/155362452.jpg"
   },
   {
    "id": "address-marassi-golf-resort",
@@ -449,7 +521,9 @@
    "brand": "",
    "lat": 30.9752404,
    "lng": 28.7528736,
-   "address": "Marassi, Sidi Abd El Rahman, Kilo 129, Matrouh Road, Egypt"
+   "address": "Marassi, Sidi Abd El Rahman, Kilo 129, Matrouh Road, Egypt",
+   "nuitee_hotel_id": "lp6555b1f9",
+   "photo": "https://static.cupid.travel/hotels/ex_0c1d9397_z.jpg"
   },
   {
    "id": "dolphin-island",
@@ -459,7 +533,9 @@
    "brand": "",
    "lat": -17.3049817,
    "lng": 178.2274191,
-   "address": "Ellington Wharf"
+   "address": "Ellington Wharf",
+   "nuitee_hotel_id": "lpdd7ee",
+   "photo": "https://static.cupid.travel/hotels/ex_394082c6_z.jpg"
   },
   {
    "id": "hotel-lancaster",
@@ -469,7 +545,9 @@
    "brand": "",
    "lat": 48.8723438,
    "lng": 2.3033378,
-   "address": "7 Rue de Berri"
+   "address": "7 Rue de Berri",
+   "nuitee_hotel_id": "lp1df34",
+   "photo": "https://static.cupid.travel/hotels/ex_73ad542c_z.jpg"
   },
   {
    "id": "prince-de-galles-a-luxury-collection-hotel",
@@ -479,7 +557,9 @@
    "brand": "The Luxury Collection",
    "lat": 48.8691631,
    "lng": 2.3004411,
-   "address": "33 Avenue George V"
+   "address": "33 Avenue George V",
+   "nuitee_hotel_id": "lp2278d",
+   "photo": "https://static.cupid.travel/hotels/433326997.jpg"
   },
   {
    "id": "summer-senses-luxury-resort",
@@ -489,7 +569,9 @@
    "brand": "",
    "lat": 37.030061,
    "lng": 25.24992,
-   "address": "Punda Beach, Paros, 84400, Greece"
+   "address": "Punda Beach, Paros, 84400, Greece",
+   "nuitee_hotel_id": "lpfa4ba",
+   "photo": "https://static.cupid.travel/hotels/526068890.jpg"
   },
   {
    "id": "andronis-luxury-suites",
@@ -499,7 +581,9 @@
    "brand": "",
    "lat": 36.461807,
    "lng": 25.3801809,
-   "address": "Oia"
+   "address": "Oia",
+   "nuitee_hotel_id": "lp41ba5",
+   "photo": "https://static.cupid.travel/hotels/ex_fa6c8874_z.jpg"
   },
   {
    "id": "al-habtoor-palace-budapest",
@@ -509,7 +593,9 @@
    "brand": "",
    "lat": 47.4975228,
    "lng": 19.0532149,
-   "address": "Erzs\\u00e9bet t\\u00e9r 9-10"
+   "address": "Erzs\\u00e9bet t\\u00e9r 9-10",
+   "nuitee_hotel_id": "lp2965b",
+   "photo": "https://static.cupid.travel/hotels/463036213.jpg"
   },
   {
    "id": "itc-grand-central-a-luxury-collection-hotel-mumbai",
@@ -519,7 +605,9 @@
    "brand": "The Luxury Collection",
    "lat": 18.9981731,
    "lng": 72.8388143,
-   "address": "Dr Babasaheb Ambedkar Road, Parel"
+   "address": "Dr Babasaheb Ambedkar Road, Parel",
+   "nuitee_hotel_id": "lp36e5c",
+   "photo": "https://static.cupid.travel/hotels/465558636.jpg"
   },
   {
    "id": "itc-maratha-a-luxury-collection-hotel-mumbai",
@@ -529,7 +617,9 @@
    "brand": "The Luxury Collection",
    "lat": 19.1040234,
    "lng": 72.86963759999999,
-   "address": "Sahar, Andheri (E)"
+   "address": "Sahar, Andheri (E)",
+   "nuitee_hotel_id": "lp2f410",
+   "photo": "https://static.cupid.travel/hotels/ex_w4000h2662x0y0-6377ff81_z.jpg"
   },
   {
    "id": "ayana-villas-bali",
@@ -539,7 +629,9 @@
    "brand": "",
    "lat": -8.788007,
    "lng": 115.136668,
-   "address": "Jl. Karang Mas Sejahtera Jimbaran"
+   "address": "Jl. Karang Mas Sejahtera Jimbaran",
+   "nuitee_hotel_id": "lp7a741",
+   "photo": "https://static.cupid.travel/hotels/622136458.jpg"
   },
   {
    "id": "hanging-gardens-of-bali",
@@ -549,7 +641,9 @@
    "brand": "",
    "lat": -8.4127542,
    "lng": 115.238639,
-   "address": "Buahan, Payangan, Gianyar Regency"
+   "address": "Buahan, Payangan, Gianyar Regency",
+   "nuitee_hotel_id": "lp39354",
+   "photo": "https://static.cupid.travel/hotels/476894434.jpg"
   },
   {
    "id": "mulia-villas-nusa-dua-bali",
@@ -557,9 +651,11 @@
    "city": "Nusa Dua, Bali",
    "country": "Indonesia",
    "brand": "",
-   "lat": null,
-   "lng": null,
-   "address": "Jl. Raya Nusa Dua Selatan Kawasan Sawangan"
+   "lat": -8.81526,
+   "lng": 115.222051,
+   "address": "Jl. Raya Nusa Dua Selatan Kawasan Sawangan",
+   "nuitee_hotel_id": "lp673eb",
+   "photo": "https://static.cupid.travel/hotels/ex_be308539_z.jpg"
   },
   {
    "id": "conrad-dublin",
@@ -569,7 +665,9 @@
    "brand": "Conrad",
    "lat": 53.33496299999999,
    "lng": -6.257677,
-   "address": "Earlsfort Terrace"
+   "address": "Earlsfort Terrace",
+   "nuitee_hotel_id": "lp1dd1f",
+   "photo": "https://static.cupid.travel/hotels/483775245.jpg"
   },
   {
    "id": "conrad-chia-laguna-sardinia",
@@ -579,7 +677,9 @@
    "brand": "Conrad",
    "lat": 38.8971157,
    "lng": 8.8696035,
-   "address": "Viale dei Fenicotteri 52, 09010 Domus de Maria, Italy"
+   "address": "Viale dei Fenicotteri 52, 09010 Domus de Maria, Italy",
+   "nuitee_hotel_id": "lp5e02c",
+   "photo": "https://static.cupid.travel/hotels/432592038.jpg"
   },
   {
    "id": "palazzo-vecchietti",
@@ -589,7 +689,9 @@
    "brand": "",
    "lat": 43.7715917,
    "lng": 11.2532935,
-   "address": "Via degli Strozzi, 4, 50123 Firenze, Italy"
+   "address": "Via degli Strozzi, 4, 50123 Firenze, Italy",
+   "nuitee_hotel_id": "lp9c26d",
+   "photo": "https://static.cupid.travel/hotels/ex_9b37f8cd_z.jpg"
   },
   {
    "id": "armani-hotel-milano",
@@ -599,7 +701,9 @@
    "brand": "Armani",
    "lat": 45.470532,
    "lng": 9.193019999999933,
-   "address": "Via Alessandro Manzoni, 31"
+   "address": "Via Alessandro Manzoni, 31",
+   "nuitee_hotel_id": "lp5fc47",
+   "photo": "https://static.cupid.travel/hotels/13457149.jpg"
   },
   {
    "id": "hotel-d-inghilterra-roma",
@@ -619,7 +723,9 @@
    "brand": "Gran Meliá",
    "lat": 41.8988805,
    "lng": 12.4608829,
-   "address": "Via del Gianicolo, 3"
+   "address": "Via del Gianicolo, 3",
+   "nuitee_hotel_id": "lp5d5c1",
+   "photo": "https://static.cupid.travel/hotels/511440569.jpg"
   },
   {
    "id": "verdura-resort-a-rocco-forte-hotel",
@@ -629,7 +735,9 @@
    "brand": "Rocco Forte",
    "lat": 37.46940573432509,
    "lng": 13.197192386097733,
-   "address": "SS 115, Km 131"
+   "address": "SS 115, Km 131",
+   "nuitee_hotel_id": "lp5f551",
+   "photo": "https://static.cupid.travel/hotels/283697958.jpg"
   },
   {
    "id": "grand-hyatt-tokyo",
@@ -639,7 +747,9 @@
    "brand": "Grand Hyatt",
    "lat": 35.6604621,
    "lng": 139.7292786,
-   "address": "6-10-3 Roppongi, Minato-Ku"
+   "address": "6-10-3 Roppongi, Minato-Ku",
+   "nuitee_hotel_id": "lp33a25",
+   "photo": "https://static.cupid.travel/hotels/611697615.jpg"
   },
   {
    "id": "hotel-chinzanso-tokyo",
@@ -649,7 +759,9 @@
    "brand": "",
    "lat": 35.7123527,
    "lng": 139.7259712,
-   "address": "10-8, Sekiguchi 2-chome, Bunkyo-ku 112-8680"
+   "address": "10-8, Sekiguchi 2-chome, Bunkyo-ku 112-8680",
+   "nuitee_hotel_id": "lp661e3",
+   "photo": "https://static.cupid.travel/hotels/474826466.jpg"
   },
   {
    "id": "hotel-new-otani-tokyo-the-main",
@@ -659,7 +771,9 @@
    "brand": "",
    "lat": 35.6810358,
    "lng": 139.73400370000002,
-   "address": "4-1 Kioicho, Chiyoda-ku"
+   "address": "4-1 Kioicho, Chiyoda-ku",
+   "nuitee_hotel_id": "lp1b8d5",
+   "photo": "https://static.cupid.travel/hotels/452607638.jpg"
   },
   {
    "id": "imperial-hotel-tokyo",
@@ -669,7 +783,9 @@
    "brand": "",
    "lat": 35.6721277,
    "lng": 139.7589121,
-   "address": "1-1-1, Uchisaiwaicho, Chiyoda-ku"
+   "address": "1-1-1, Uchisaiwaicho, Chiyoda-ku",
+   "nuitee_hotel_id": "lp1ced2",
+   "photo": "https://static.cupid.travel/hotels/ex_1f0ca816_z.jpg"
   },
   {
    "id": "the-prince-sakura-tower-tokyo-autograph-collection",
@@ -679,7 +795,9 @@
    "brand": "Autograph Collection",
    "lat": 35.630053,
    "lng": 139.73348999999996,
-   "address": "3-13-1, Takanawa, Minato-ku"
+   "address": "3-13-1, Takanawa, Minato-ku",
+   "nuitee_hotel_id": "lp23823",
+   "photo": "https://static.cupid.travel/hotels/171405970.jpg"
   },
   {
    "id": "jumeirah-messilah-beach",
@@ -689,7 +807,9 @@
    "brand": "Jumeirah",
    "lat": 29.268889,
    "lng": 48.088881,
-   "address": "Al Ta\\u2019awun Street"
+   "address": "Al Ta\\u2019awun Street",
+   "nuitee_hotel_id": "lp5efea",
+   "photo": "https://static.cupid.travel/hotels/205151306.jpg"
   },
   {
    "id": "genting-grand-at-resorts-world-genting",
@@ -699,7 +819,9 @@
    "brand": "",
    "lat": 3.401046,
    "lng": 101.7827251,
-   "address": "69000, Genting Highlands, Pahang Darul Makmur, Malaysia"
+   "address": "69000, Genting Highlands, Pahang Darul Makmur, Malaysia",
+   "nuitee_hotel_id": "lp5cb44",
+   "photo": "https://static.cupid.travel/hotels/69856000.jpg"
   },
   {
    "id": "shangri-la-hotel-kuala-lumpur",
@@ -709,7 +831,9 @@
    "brand": "Shangri-La",
    "lat": 3.15421,
    "lng": 101.70627,
-   "address": "11 Jalan Sultan Ismail"
+   "address": "11 Jalan Sultan Ismail",
+   "nuitee_hotel_id": "lp1c072",
+   "photo": "https://static.cupid.travel/hotels/559614445.jpg"
   },
   {
    "id": "corinthia-palace-malta",
@@ -719,7 +843,9 @@
    "brand": "Corinthia",
    "lat": 35.89420399999999,
    "lng": 14.449199,
-   "address": "De Paule Avenue"
+   "address": "De Paule Avenue",
+   "nuitee_hotel_id": "lp38cfe",
+   "photo": "https://static.cupid.travel/hotels/273425548.jpg"
   },
   {
    "id": "hilton-los-cabos-beach-golf-resort",
@@ -729,7 +855,9 @@
    "brand": "Hilton",
    "lat": 22.9813514,
    "lng": -109.7645103,
-   "address": "Carretera Transpeninsular Km 19.5, Fraccionamiento Cabo Real, San Jose Del Cabo, Baja California Sur, 23400"
+   "address": "Carretera Transpeninsular Km 19.5, Fraccionamiento Cabo Real, San Jose Del Cabo, Baja California Sur, 23400",
+   "nuitee_hotel_id": "lp324ab",
+   "photo": "https://static.cupid.travel/hotels/491881573.jpg"
   },
   {
    "id": "casa-velas",
@@ -739,7 +867,9 @@
    "brand": "Velas Resorts",
    "lat": 20.653407,
    "lng": -105.2253316,
-   "address": "Pelicanos #311 Fracc. Marina Vallarta"
+   "address": "Pelicanos #311 Fracc. Marina Vallarta",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/0/08/Casa_Velas_Hotel_Boutique.jpg",
+   "photo_source": "wikimedia|CC BY-SA 3.0|JRodriguezPV|https://commons.wikimedia.org/wiki/File:Casa_Velas_Hotel_Boutique.jpg"
   },
   {
    "id": "solaz-a-luxury-collection-resort-los-cabos",
@@ -749,7 +879,9 @@
    "brand": "The Luxury Collection",
    "lat": 22.9730558,
    "lng": -109.78303210000001,
-   "address": "Corredor Tur\\u00edstico Km 18.5 Cabo Real"
+   "address": "Corredor Tur\\u00edstico Km 18.5 Cabo Real",
+   "nuitee_hotel_id": "lpc3f2c",
+   "photo": "https://static.cupid.travel/hotels/592996905.jpg"
   },
   {
    "id": "live-aqua-urban-resort-san-miguel-de-allende",
@@ -759,7 +891,9 @@
    "brand": "",
    "lat": 20.9199891,
    "lng": -100.73893229999999,
-   "address": "85 Calzada De La Presa"
+   "address": "85 Calzada De La Presa",
+   "nuitee_hotel_id": "lpef48c",
+   "photo": "https://static.cupid.travel/hotels/436599391.jpg"
   },
   {
    "id": "nuwa-manila-at-city-of-dreams",
@@ -769,7 +903,9 @@
    "brand": "",
    "lat": 14.525159,
    "lng": 120.992645,
-   "address": "Asean Avenue and Roxas Boulevard, Paranaque City"
+   "address": "Asean Avenue and Roxas Boulevard, Paranaque City",
+   "nuitee_hotel_id": "lp7bb4f",
+   "photo": "https://static.cupid.travel/hotels/450206026.jpg"
   },
   {
    "id": "nobu-hotel-manila",
@@ -779,7 +915,9 @@
    "brand": "Nobu Hotels",
    "lat": 14.524225,
    "lng": 120.993168,
-   "address": "Asean Avenue at Roxas Boulevard, Paranaque City"
+   "address": "Asean Avenue at Roxas Boulevard, Paranaque City",
+   "nuitee_hotel_id": "lp77633",
+   "photo": "https://static.cupid.travel/hotels/437124964.jpg"
   },
   {
    "id": "shangri-la-at-the-fort-manila",
@@ -789,7 +927,9 @@
    "brand": "Shangri-La",
    "lat": 14.5524583,
    "lng": 121.0471534,
-   "address": "30th Street and Fifth Avenue, Bonifacio Global City"
+   "address": "30th Street and Fifth Avenue, Bonifacio Global City",
+   "nuitee_hotel_id": "lp8b58a",
+   "photo": "https://static.cupid.travel/hotels/211857252.jpg"
   },
   {
    "id": "solaire-resort-quezon-city",
@@ -799,7 +939,9 @@
    "brand": "",
    "lat": 14.6494984,
    "lng": 121.0349906,
-   "address": "1 Solaire Way, Vertis North Bagong Pag-Asa, Quezon City, 1105 Metro"
+   "address": "1 Solaire Way, Vertis North Bagong Pag-Asa, Quezon City, 1105 Metro",
+   "nuitee_hotel_id": "lp657ecbc3",
+   "photo": "https://static.cupid.travel/hotels/566715844.jpg"
   },
   {
    "id": "marco-polo-ortigas-manila",
@@ -809,7 +951,9 @@
    "brand": "",
    "lat": 14.583771,
    "lng": 121.05967529999998,
-   "address": "Meralco Avenue and Sapphire Road, Ortigas Center"
+   "address": "Meralco Avenue and Sapphire Road, Ortigas Center",
+   "nuitee_hotel_id": "lp6c309",
+   "photo": "https://static.cupid.travel/hotels/419365625.jpg"
   },
   {
    "id": "conrad-algarve",
@@ -819,7 +963,9 @@
    "brand": "Conrad",
    "lat": 37.0632425,
    "lng": -8.0289784,
-   "address": "Estrada da Quinta do Lago, 8135 \\u2013 106"
+   "address": "Estrada da Quinta do Lago, 8135 \\u2013 106",
+   "nuitee_hotel_id": "lp5b938",
+   "photo": "https://static.cupid.travel/hotels/484065434.jpg"
   },
   {
    "id": "intercontinental-cascais-estoril",
@@ -829,7 +975,9 @@
    "brand": "InterContinental",
    "lat": 38.7041392,
    "lng": -9.4058204,
-   "address": "Avenida Marginal 8023"
+   "address": "Avenida Marginal 8023",
+   "nuitee_hotel_id": "lp82379",
+   "photo": "https://static.cupid.travel/hotels/265597384.jpg"
   },
   {
    "id": "condado-vanderbilt-hotel",
@@ -839,7 +987,9 @@
    "brand": "",
    "lat": 18.4585004,
    "lng": -66.0759291,
-   "address": "1055 Ashford Avenue"
+   "address": "1055 Ashford Avenue",
+   "nuitee_hotel_id": "lp7483f",
+   "photo": "https://www.condadovanderbilt.com/images/hero/full/header-condado-vanderbilt.jpg"
   },
   {
    "id": "banyan-tree-doha",
@@ -859,7 +1009,9 @@
    "brand": "The Ritz-Carlton",
    "lat": 25.3790534,
    "lng": 51.5317047,
-   "address": "PO Box 23400, West Bay Lagoon"
+   "address": "PO Box 23400, West Bay Lagoon",
+   "nuitee_hotel_id": "lp30679",
+   "photo": "https://static.cupid.travel/hotels/ex_413f2ef2_z.jpg"
   },
   {
    "id": "marriott-riyadh-diplomatic-quarter",
@@ -889,7 +1041,9 @@
    "brand": "Gran Meliá",
    "lat": 40.426415,
    "lng": -3.6893190000000686,
-   "address": "Calle de Hermosilla 2"
+   "address": "Calle de Hermosilla 2",
+   "nuitee_hotel_id": "lp1ca14",
+   "photo": "https://static.cupid.travel/hotels/320471984.jpg"
   },
   {
    "id": "jw-marriott-hotel-madrid",
@@ -899,7 +1053,9 @@
    "brand": "JW Marriott",
    "lat": 40.4168934,
    "lng": -3.7000976,
-   "address": "Calle Sevilla, 2 \\u2013 28014"
+   "address": "Calle Sevilla, 2 \\u2013 28014",
+   "nuitee_hotel_id": "lp1ca3f",
+   "photo": "https://static.cupid.travel/hotels/470960017.jpg"
   },
   {
    "id": "w-taipei",
@@ -909,7 +1065,9 @@
    "brand": "W Hotels",
    "lat": 25.040545,
    "lng": 121.565873,
-   "address": "10 Zhongxiao East Road Sec. 5, Xinyi District"
+   "address": "10 Zhongxiao East Road Sec. 5, Xinyi District",
+   "nuitee_hotel_id": "lp5a34d",
+   "photo": "https://static.cupid.travel/hotels/467713600.jpg"
   },
   {
    "id": "conrad-koh-samui",
@@ -929,7 +1087,9 @@
    "brand": "",
    "lat": 41.0045914,
    "lng": 29.0713029,
-   "address": "\\u00dcnalan Mahallesi, Libadiye Caddesi No: 80, G Blok, \\u00dcsk\\u00fcdar"
+   "address": "\\u00dcnalan Mahallesi, Libadiye Caddesi No: 80, G Blok, \\u00dcsk\\u00fcdar",
+   "nuitee_hotel_id": "lp65572390",
+   "photo": "https://static.cupid.travel/hotels/360149588.jpg"
   },
   {
    "id": "jw-marriott-hotel-istanbul-marmara-sea",
@@ -939,7 +1099,9 @@
    "brand": "JW Marriott",
    "lat": 40.9746959,
    "lng": 28.8527185,
-   "address": "Atak\\u00f6y 2-5-6. K\\u0131s\\u0131m Mah. Rauf Orbay Cad. No:2/1 L B, Bak\\u0131rk\\u00f6y"
+   "address": "Atak\\u00f6y 2-5-6. K\\u0131s\\u0131m Mah. Rauf Orbay Cad. No:2/1 L B, Bak\\u0131rk\\u00f6y",
+   "nuitee_hotel_id": "lp6557b58f",
+   "photo": "https://static.cupid.travel/hotels/ex_6bdcf2c7_z.jpg"
   },
   {
    "id": "park-hyatt-istanbul-macka-palas",
@@ -949,7 +1111,9 @@
    "brand": "Park Hyatt",
    "lat": 41.0474459,
    "lng": 28.9938652,
-   "address": "Te\\u015fvikiye, Bronz Sk. No:4, 34367 \\u015ei\\u015fli/\\u0130stanbul, Turkey"
+   "address": "Te\\u015fvikiye, Bronz Sk. No:4, 34367 \\u015ei\\u015fli/\\u0130stanbul, Turkey",
+   "nuitee_hotel_id": "lp420ba",
+   "photo": "https://static.cupid.travel/hotels/616786587.jpg"
   },
   {
    "id": "seven-stars-resort-spa",
@@ -959,7 +1123,9 @@
    "brand": "",
    "lat": 21.7997149,
    "lng": -72.1682693,
-   "address": "Grace Bay Road"
+   "address": "Grace Bay Road",
+   "nuitee_hotel_id": "lp410c9",
+   "photo": "https://static.cupid.travel/hotels/ex_e2e1a69a_z.jpg"
   },
   {
    "id": "fairmont-bab-al-bahr",
@@ -967,9 +1133,11 @@
    "city": "Abu Dhabi",
    "country": "United Arab Emirates",
    "brand": "Fairmont",
-   "lat": null,
-   "lng": null,
-   "address": "Khor Al Maqta, PO Box 114304"
+   "lat": 24.414974,
+   "lng": 54.490486,
+   "address": "Khor Al Maqta, PO Box 114304",
+   "nuitee_hotel_id": "lp4fda1",
+   "photo": "https://static.cupid.travel/hotels/ex_6a67365e_z.jpg"
   },
   {
    "id": "shangri-la-qaryat-al-beri-abu-dhabi",
@@ -977,9 +1145,11 @@
    "city": "Abu Dhabi",
    "country": "United Arab Emirates",
    "brand": "Shangri-La",
-   "lat": null,
-   "lng": null,
-   "address": "Khor Al Maqta, PO Box 128881"
+   "lat": 24.40667,
+   "lng": 54.490944,
+   "address": "Khor Al Maqta, PO Box 128881",
+   "nuitee_hotel_id": "lp3e686",
+   "photo": "https://static.cupid.travel/hotels/ex_dbfa6047_z.jpg"
   },
   {
    "id": "address-creek-harbour",
@@ -989,7 +1159,9 @@
    "brand": "",
    "lat": 25.209088,
    "lng": 55.3434709,
-   "address": "Dubai Creek Harbour, PO Box 62544"
+   "address": "Dubai Creek Harbour, PO Box 62544",
+   "nuitee_hotel_id": "lp65589d33",
+   "photo": "https://static.cupid.travel/hotels/ex_4f0b921f_z.jpg"
   },
   {
    "id": "address-downtown",
@@ -999,7 +1171,9 @@
    "brand": "",
    "lat": 25.1936328,
    "lng": 55.27907099999999,
-   "address": "Sheikh Mohammed Bin Rashed Boulevard"
+   "address": "Sheikh Mohammed Bin Rashed Boulevard",
+   "nuitee_hotel_id": "lp42928",
+   "photo": "https://static.cupid.travel/hotels/ex_c4849fea_z.jpg"
   },
   {
    "id": "address-dubai-mall",
@@ -1009,7 +1183,9 @@
    "brand": "",
    "lat": 25.1948261,
    "lng": 55.2828596,
-   "address": "Sheikh Mohammed Bin Rashed Boulevard Downtown, PO Box 27443"
+   "address": "Sheikh Mohammed Bin Rashed Boulevard Downtown, PO Box 27443",
+   "nuitee_hotel_id": "lp1d500f",
+   "photo": "https://static.cupid.travel/hotels/ex_849efead_z.jpg"
   },
   {
    "id": "address-sky-view",
@@ -1019,7 +1195,9 @@
    "brand": "",
    "lat": 25.201724768037707,
    "lng": 55.2705800802511,
-   "address": "Sheikh Mohammed Bin Rashed Boulevard, Downtown Dubai, PO Box 111969"
+   "address": "Sheikh Mohammed Bin Rashed Boulevard, Downtown Dubai, PO Box 111969",
+   "nuitee_hotel_id": "lp1e3405",
+   "photo": "https://static.cupid.travel/hotels/ex_d2c2e97f_z.jpg"
   },
   {
    "id": "al-habtoor-palace-dubai",
@@ -1029,7 +1207,9 @@
    "brand": "",
    "lat": 25.1832212,
    "lng": 55.2540214,
-   "address": "Al Habtoor City, Sheikh Zayed Road"
+   "address": "Al Habtoor City, Sheikh Zayed Road",
+   "nuitee_hotel_id": "lp88cf3",
+   "photo": "https://static.cupid.travel/hotels/490846322.jpg"
   },
   {
    "id": "banyan-tree-dubai",
@@ -1049,7 +1229,9 @@
    "brand": "Fairmont",
    "lat": 25.1124317,
    "lng": 55.13897799999995,
-   "address": "Palm Jumeirah"
+   "address": "Palm Jumeirah",
+   "nuitee_hotel_id": "lp671f8",
+   "photo": "https://static.cupid.travel/hotels/ex_4aa84867_z.jpg"
   },
   {
    "id": "jumeirah-mina-al-salam",
@@ -1059,7 +1241,9 @@
    "brand": "Jumeirah",
    "lat": 25.1330986,
    "lng": 55.18346599999995,
-   "address": "Madinat Jumeirah, Al Sufouh Road, PO Box 75157"
+   "address": "Madinat Jumeirah, Al Sufouh Road, PO Box 75157",
+   "nuitee_hotel_id": "lp34c40",
+   "photo": "https://static.cupid.travel/hotels/ex_994df658_z.jpg"
   },
   {
    "id": "palace-downtown",
@@ -1069,7 +1253,9 @@
    "brand": "",
    "lat": 25.1936928,
    "lng": 55.2757276,
-   "address": "Sheikh Mohammed bin Rashid Blvd, Downtown"
+   "address": "Sheikh Mohammed bin Rashid Blvd, Downtown",
+   "nuitee_hotel_id": "lp3ede4",
+   "photo": "https://static.cupid.travel/hotels/ex_d9ab9ef4_z.jpg"
   },
   {
    "id": "palace-dubai-creek-harbour",
@@ -1079,7 +1265,9 @@
    "brand": "",
    "lat": 25.2042234,
    "lng": 55.3471528,
-   "address": "Dubai Creek Harbour"
+   "address": "Dubai Creek Harbour",
+   "nuitee_hotel_id": "lp656d3880",
+   "photo": "https://static.cupid.travel/hotels/ex_6b60405c_z.jpg"
   },
   {
    "id": "address-beach-resort-fujairah",
@@ -1089,7 +1277,9 @@
    "brand": "",
    "lat": 25.4769796,
    "lng": 56.361586,
-   "address": "Al Aqah"
+   "address": "Al Aqah",
+   "nuitee_hotel_id": "lp6556fe08",
+   "photo": "https://static.cupid.travel/hotels/ex_8dc9b5b3_z.jpg"
   },
   {
    "id": "the-waterside-inn",
@@ -1109,7 +1299,9 @@
    "brand": "InterContinental",
    "lat": 51.5037981,
    "lng": -0.1501662,
-   "address": "One Hamilton Place"
+   "address": "One Hamilton Place",
+   "nuitee_hotel_id": "lp19f05",
+   "photo": "https://static.cupid.travel/hotels/349759131.jpg"
   },
   {
    "id": "jumeirah-carlton-tower",
@@ -1119,7 +1311,9 @@
    "brand": "Jumeirah",
    "lat": 51.4986384,
    "lng": -0.1584378,
-   "address": "Cadogan Place, SW1X 9PY"
+   "address": "Cadogan Place, SW1X 9PY",
+   "nuitee_hotel_id": "lp19e32",
+   "photo": "https://static.cupid.travel/hotels/371701580.jpg"
   },
   {
    "id": "the-kensington-london",
@@ -1129,7 +1323,9 @@
    "brand": "",
    "lat": 51.4925141,
    "lng": -0.1780433,
-   "address": "109-113 Queen\\u2019s Gate"
+   "address": "109-113 Queen\\u2019s Gate",
+   "nuitee_hotel_id": "lp2ca11",
+   "photo": "https://static.cupid.travel/hotels/56135227.jpg"
   },
   {
    "id": "the-ned",
@@ -1139,7 +1335,9 @@
    "brand": "",
    "lat": 51.5138264,
    "lng": -0.08991579999999999,
-   "address": "27 Poultry"
+   "address": "27 Poultry",
+   "nuitee_hotel_id": "lpe4329",
+   "photo": "https://static.cupid.travel/hotels/471088543.jpg"
   },
   {
    "id": "sofitel-london-st-james",
@@ -1149,7 +1347,9 @@
    "brand": "Sofitel",
    "lat": 51.5076355,
    "lng": -0.13236689999996543,
-   "address": "6 Waterloo Place"
+   "address": "6 Waterloo Place",
+   "nuitee_hotel_id": "lp30cd0",
+   "photo": "https://static.cupid.travel/hotels/422088699.jpg"
   },
   {
    "id": "the-phoenician-a-luxury-collection-resort-scottsdale",
@@ -1159,7 +1359,9 @@
    "brand": "The Luxury Collection",
    "lat": 33.5047034,
    "lng": -111.9501368,
-   "address": "6000 East Camelback Road"
+   "address": "6000 East Camelback Road",
+   "nuitee_hotel_id": "lp22771",
+   "photo": "https://static.cupid.travel/hotels/ex_6f6cd510_z.jpg"
   },
   {
    "id": "enchantment-resort",
@@ -1169,7 +1371,9 @@
    "brand": "",
    "lat": 34.9146566,
    "lng": -111.8542968,
-   "address": "525 Boynton Canyon Road"
+   "address": "525 Boynton Canyon Road",
+   "nuitee_hotel_id": "lpd71a3",
+   "photo": "https://www.enchantmentresort.com/wp-content/uploads/2022/02/KHaydenEnchantmentCasita2_web-1440x700.jpg"
   },
   {
    "id": "hotel-nikko-san-francisco",
@@ -1179,7 +1383,9 @@
    "brand": "",
    "lat": 37.7860672,
    "lng": -122.4092521,
-   "address": "222 Mason Street"
+   "address": "222 Mason Street",
+   "nuitee_hotel_id": "lp1c8fb",
+   "photo": "https://static.cupid.travel/hotels/47249789.jpg"
   },
   {
    "id": "yaamava-resort-casino",
@@ -1189,7 +1395,9 @@
    "brand": "",
    "lat": 34.1504981,
    "lng": -117.229242,
-   "address": "777 San Manuel Boulevard"
+   "address": "777 San Manuel Boulevard",
+   "nuitee_hotel_id": "lp655782cb",
+   "photo": "https://static.cupid.travel/hotels/ex_d9f19c0a_z.jpg"
   },
   {
    "id": "fairmont-century-plaza",
@@ -1199,7 +1407,9 @@
    "brand": "Fairmont",
    "lat": 34.0575352,
    "lng": -118.4157956,
-   "address": "2025 Avenue of the Stars"
+   "address": "2025 Avenue of the Stars",
+   "nuitee_hotel_id": "lp19b58",
+   "photo": "https://static.cupid.travel/hotels/376431875.jpg"
   },
   {
    "id": "carneros-resort-and-spa",
@@ -1209,7 +1419,9 @@
    "brand": "",
    "lat": 38.256599,
    "lng": -122.3341498,
-   "address": "4048 Sonoma Highway"
+   "address": "4048 Sonoma Highway",
+   "nuitee_hotel_id": "lp34bc8",
+   "photo": "https://static.cupid.travel/hotels/193526337.jpg"
   },
   {
    "id": "balboa-bay-resort",
@@ -1219,7 +1431,9 @@
    "brand": "",
    "lat": 33.615623,
    "lng": -117.9149959,
-   "address": "1221 West Coast Highway"
+   "address": "1221 West Coast Highway",
+   "nuitee_hotel_id": "lp20efd",
+   "photo": "https://static.cupid.travel/hotels/295151107.jpg"
   },
   {
    "id": "casa-palmero-at-pebble-beach",
@@ -1259,7 +1473,9 @@
    "brand": "",
    "lat": 33.814947,
    "lng": -116.408241,
-   "address": "32-250 Bob Hope Drive"
+   "address": "32-250 Bob Hope Drive",
+   "nuitee_hotel_id": "lp41544",
+   "photo": "https://static.cupid.travel/hotels/598491342.jpg"
   },
   {
    "id": "terranea-resort",
@@ -1269,7 +1485,9 @@
    "brand": "",
    "lat": 33.7414741,
    "lng": -118.3959923,
-   "address": "100 Terranea Way"
+   "address": "100 Terranea Way",
+   "nuitee_hotel_id": "lp4bbae",
+   "photo": "https://q-xx.bstatic.com/xdata/images/hotel/max500/771994252.jpg?k=724231b910d0bb0d6bb14a23274d3fe3b19d959ea9357ead9d6f290148b04f3b&o=&a=2002366"
   },
   {
    "id": "the-us-grant-a-luxury-collection-hotel",
@@ -1279,7 +1497,9 @@
    "brand": "The Luxury Collection",
    "lat": 32.716068,
    "lng": -117.161533,
-   "address": "326 Broadway"
+   "address": "326 Broadway",
+   "nuitee_hotel_id": "lp1b655",
+   "photo": "https://static.cupid.travel/hotels/459593015.jpg"
   },
   {
    "id": "hotel-californian",
@@ -1289,7 +1509,9 @@
    "brand": "",
    "lat": 34.413249,
    "lng": -119.68995469999999,
-   "address": "36 State Street"
+   "address": "36 State Street",
+   "nuitee_hotel_id": "lpa96bb",
+   "photo": "https://static.cupid.travel/hotels/106681016.jpg"
   },
   {
    "id": "macarthur-place-hotel-spa",
@@ -1299,7 +1521,9 @@
    "brand": "",
    "lat": 38.2840558,
    "lng": -122.45682210000001,
-   "address": "29 East MacArthur Street"
+   "address": "29 East MacArthur Street",
+   "nuitee_hotel_id": "lp35382",
+   "photo": "https://static.cupid.travel/hotels/ex_b7fdb6ca_z.jpg"
   },
   {
    "id": "alila-napa-valley",
@@ -1309,7 +1533,9 @@
    "brand": "Alila",
    "lat": 38.508887,
    "lng": -122.4788682,
-   "address": "1915 Main Street"
+   "address": "1915 Main Street",
+   "nuitee_hotel_id": "lp9d955",
+   "photo": "https://assets.hyatt.com/content/dam/hyatt/hyattdam/images/2021/07/20/1112/APCAL-P0055-Hotel-Exterior.jpg/APCAL-P0055-Hotel-Exterior.16x9.jpg"
   },
   {
    "id": "the-ritz-carlton-lake-tahoe",
@@ -1319,7 +1545,9 @@
    "brand": "The Ritz-Carlton",
    "lat": 39.2679485,
    "lng": -120.1283443,
-   "address": "13031 Ritz-Carlton Highlands Court"
+   "address": "13031 Ritz-Carlton Highlands Court",
+   "nuitee_hotel_id": "lp4eef2",
+   "photo": "https://q-xx.bstatic.com/xdata/images/hotel/max500/770314487.jpg?k=554317d4dafe6c9d8d79cb8bd8a0c2f8a94142c3d9728199680c0bfb84429f82&o=&a=2002366"
   },
   {
    "id": "st-julien-hotel-spa",
@@ -1339,7 +1567,9 @@
    "brand": "The Ritz-Carlton",
    "lat": 38.903232,
    "lng": -77.0618189,
-   "address": "3100 South Street Northwest, Washington, District of Columbia 20007"
+   "address": "3100 South Street Northwest, Washington, District of Columbia 20007",
+   "nuitee_hotel_id": "lp328ba",
+   "photo": "https://cache.marriott.com/content/dam/marriott-renditions/WASGO/wasgo-exterior-0026-hor-wide.jpg?output-quality=70&interpolation=progressive-bilinear&downsize=1336px:*"
   },
   {
    "id": "the-st-regis-washington-d-c",
@@ -1349,7 +1579,9 @@
    "brand": "St. Regis",
    "lat": 38.9021295,
    "lng": -77.0361522,
-   "address": "923 16th Street Northwest, Washington, District of Columbia 20006"
+   "address": "923 16th Street Northwest, Washington, District of Columbia 20006",
+   "nuitee_hotel_id": "lp2277d",
+   "photo": "https://static.cupid.travel/hotels/449945773.jpg"
   },
   {
    "id": "waldorf-astoria-washington-dc",
@@ -1359,7 +1591,9 @@
    "brand": "Waldorf Astoria",
    "lat": 38.8940974,
    "lng": -77.02762159999997,
-   "address": "1100 Pennsylvania Avenue NW"
+   "address": "1100 Pennsylvania Avenue NW",
+   "nuitee_hotel_id": "lp96740",
+   "photo": "https://static.cupid.travel/hotels/474983296.jpg"
   },
   {
    "id": "camp-creek-inn",
@@ -1369,7 +1603,9 @@
    "brand": "",
    "lat": 30.2972555,
    "lng": -86.0401065,
-   "address": "684 Fazio Drive"
+   "address": "684 Fazio Drive",
+   "nuitee_hotel_id": "lp656c8549",
+   "photo": "https://static.cupid.travel/hotels/469108903.jpg"
   },
   {
    "id": "the-ritz-carlton-naples-tiburon",
@@ -1379,7 +1615,9 @@
    "brand": "The Ritz-Carlton",
    "lat": 26.2489046,
    "lng": -81.7666936,
-   "address": "2600 Tiburon Drive"
+   "address": "2600 Tiburon Drive",
+   "nuitee_hotel_id": "lp2fdcc",
+   "photo": "https://cache.marriott.com/is/image/marriotts7prod/rz-rswgr-exterior-17243:Wide-Hor?wid=1336&fit=constrain"
   },
   {
    "id": "waldorf-astoria-atlanta-buckhead",
@@ -1389,7 +1627,9 @@
    "brand": "Waldorf Astoria",
    "lat": 33.85006586797661,
    "lng": -84.36668546844459,
-   "address": "3376 Peachtree Road Northeast"
+   "address": "3376 Peachtree Road Northeast",
+   "nuitee_hotel_id": "lp40dd7",
+   "photo": "https://static.cupid.travel/hotels/484124378.jpg"
   },
   {
    "id": "inn-at-perry-cabin",
@@ -1399,7 +1639,9 @@
    "brand": "",
    "lat": 38.7904322,
    "lng": -76.2218968,
-   "address": "308 Watkins Lane"
+   "address": "308 Watkins Lane",
+   "nuitee_hotel_id": "lp1ec68",
+   "photo": "https://innatperrycabin.com/site/assets/files/22432/aerial_image_inn_at_perry_cabin_st_michaels_maryland-1.1920x0-srcset.webp"
   },
   {
    "id": "wequassett-resort-and-golf-club",
@@ -1409,7 +1651,9 @@
    "brand": "",
    "lat": 41.722225,
    "lng": -69.996604,
-   "address": "2173 Head of the Bay Road, Route 28 02645"
+   "address": "2173 Head of the Bay Road, Route 28 02645",
+   "nuitee_hotel_id": "lp4f8fa",
+   "photo": "https://static.cupid.travel/hotels/40233651.jpg"
   },
   {
    "id": "encore-boston-harbor",
@@ -1419,7 +1663,9 @@
    "brand": "",
    "lat": 42.3949805,
    "lng": -71.06696310000001,
-   "address": "1 Broadway"
+   "address": "1 Broadway",
+   "nuitee_hotel_id": "lp2238f4",
+   "photo": "https://static.cupid.travel/hotels/ex_a1d3b824_z.jpg"
   },
   {
    "id": "mirbeau-inn-spa-plymouth",
@@ -1429,7 +1675,9 @@
    "brand": "",
    "lat": 41.8811881,
    "lng": -70.59808299999997,
-   "address": "35 Landmark Drive"
+   "address": "35 Landmark Drive",
+   "nuitee_hotel_id": "lp7525e",
+   "photo": "https://static.cupid.travel/hotels/595454108.jpg"
   },
   {
    "id": "the-ritz-carlton-st-louis",
@@ -1439,7 +1687,9 @@
    "brand": "The Ritz-Carlton",
    "lat": 38.6484456,
    "lng": -90.3324609,
-   "address": "100 Carondelet Plaza"
+   "address": "100 Carondelet Plaza",
+   "nuitee_hotel_id": "lp430e0",
+   "photo": "https://static.cupid.travel/hotels/606149436.jpg"
   },
   {
    "id": "crockfords-las-vegas-lxr-hotels-resorts",
@@ -1449,7 +1699,9 @@
    "brand": "LXR Hotels & Resorts",
    "lat": 36.1346936,
    "lng": -115.1656691,
-   "address": "333 Resorts World Avenue"
+   "address": "333 Resorts World Avenue",
+   "nuitee_hotel_id": "lp6556e115",
+   "photo": "https://static.cupid.travel/hotels/486016042.jpg"
   },
   {
    "id": "the-palazzo-at-the-venetian-resort-las-vegas",
@@ -1459,7 +1711,9 @@
    "brand": "",
    "lat": 36.1242284,
    "lng": -115.1684696,
-   "address": "3325 Las Vegas Boulevard South"
+   "address": "3325 Las Vegas Boulevard South",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/c/ca/The_Palazzo_at_the_Venetian_Resort.jpg",
+   "photo_source": "wikimedia|CC0|Julian Lupyan|https://commons.wikimedia.org/wiki/File:The_Palazzo_at_the_Venetian_Resort.jpg"
   },
   {
    "id": "the-venetian-resort-las-vegas",
@@ -1469,7 +1723,9 @@
    "brand": "",
    "lat": 36.1214517,
    "lng": -115.1696112,
-   "address": "3355 Las Vegas Boulevard South"
+   "address": "3355 Las Vegas Boulevard South",
+   "nuitee_hotel_id": "lp2408a",
+   "photo": "https://www.venetianlasvegas.com/adobe/dynamicmedia/deliver/dm-aid--12d80027-ef82-45b8-9ad3-969f1cb8755c/venetian-exterior-3-2000x1500.jpg?preferwebp=true&width=2560&quality=64"
   },
   {
    "id": "the-villas-at-caesars-palace",
@@ -1489,7 +1745,9 @@
    "brand": "Conrad",
    "lat": 40.7149855,
    "lng": -74.0158408,
-   "address": "102 North End Avenue"
+   "address": "102 North End Avenue",
+   "nuitee_hotel_id": "lp2957f",
+   "photo": "https://static.cupid.travel/hotels/484399376.jpg"
   },
   {
    "id": "the-dominick",
@@ -1499,7 +1757,9 @@
    "brand": "",
    "lat": 40.7254587,
    "lng": -74.0054881,
-   "address": "246 Spring Street"
+   "address": "246 Spring Street",
+   "nuitee_hotel_id": "lp4f867",
+   "photo": "https://static.cupid.travel/hotels/237838-b966bf1f.jpg"
   },
   {
    "id": "mirbeau-inn-spa-rhinebeck",
@@ -1509,7 +1769,9 @@
    "brand": "",
    "lat": 41.9259299,
    "lng": -73.914718,
-   "address": "46 West Market Street"
+   "address": "46 West Market Street",
+   "nuitee_hotel_id": "lp219a5f",
+   "photo": "https://static.cupid.travel/hotels/ex_315f82a6_z.jpg"
   },
   {
    "id": "mirbeau-inn-spa-skaneateles",
@@ -1519,7 +1781,9 @@
    "brand": "",
    "lat": 42.94525,
    "lng": -76.443007,
-   "address": "851 West Genesee Street Road"
+   "address": "851 West Genesee Street Road",
+   "nuitee_hotel_id": "lp776ad",
+   "photo": "https://static.cupid.travel/hotels/594560442.jpg"
   },
   {
    "id": "the-lodge-at-turning-stone-resort-casino",
@@ -1529,7 +1793,9 @@
    "brand": "",
    "lat": 43.115301,
    "lng": -75.5888479,
-   "address": "5218 Patrick Road"
+   "address": "5218 Patrick Road",
+   "nuitee_hotel_id": "lp6587b7f7",
+   "photo": "https://static.cupid.travel/hotels/ex_277212ae_z.jpg"
   },
   {
    "id": "old-edwards-inn-and-spa",
@@ -1569,7 +1835,9 @@
    "brand": "",
    "lat": 32.7810976,
    "lng": -79.9323927,
-   "address": "205 Meeting Street"
+   "address": "205 Meeting Street",
+   "nuitee_hotel_id": "lp4e9b8",
+   "photo": "https://q-xx.bstatic.com/xdata/images/hotel/max500/345861963.jpg?k=92dd84b85ef93a9654388f229f23c1477d9edbba15fd5cf2822c465834c66a09&o=&a=2002366"
   },
   {
    "id": "the-inn-club-at-harbour-town",
@@ -1589,7 +1857,9 @@
    "brand": "The Luxury Collection",
    "lat": 36.156582,
    "lng": -86.774732,
-   "address": "401 Korean Veterans Boulevard"
+   "address": "401 Korean Veterans Boulevard",
+   "nuitee_hotel_id": "lp65565b9f",
+   "photo": "https://static.cupid.travel/hotels/483136367.jpg"
   },
   {
    "id": "archer-hotel-austin",
@@ -1599,7 +1869,9 @@
    "brand": "",
    "lat": 30.402273,
    "lng": -97.72132299999998,
-   "address": "3121 Palm Way"
+   "address": "3121 Palm Way",
+   "nuitee_hotel_id": "lp8c97c",
+   "photo": "https://static.cupid.travel/hotels/410140162.jpg"
   },
   {
    "id": "the-ritz-carlton-dallas",
@@ -1609,7 +1881,9 @@
    "brand": "The Ritz-Carlton",
    "lat": 32.792433,
    "lng": -96.803742,
-   "address": "2121 McKinney Avenue"
+   "address": "2121 McKinney Avenue",
+   "nuitee_hotel_id": "lp3eb63",
+   "photo": "https://q-xx.bstatic.com/xdata/images/hotel/max500/525544157.jpg?k=a61b204aa0b4eb786fecc27c2d86892c437177fbd65475321a9f402a32073bc4&o=&a=2002366"
   },
   {
    "id": "hotel-granduca-houston",
@@ -1619,7 +1893,9 @@
    "brand": "",
    "lat": 29.757721,
    "lng": -95.45835,
-   "address": "1080 Uptown Park Boulevard"
+   "address": "1080 Uptown Park Boulevard",
+   "nuitee_hotel_id": "lp3e9c0",
+   "photo": "https://static.cupid.travel/hotels/566947061.jpg"
   },
   {
    "id": "the-houstonian-hotel-club-spa",
@@ -1629,7 +1905,9 @@
    "brand": "",
    "lat": 29.7690712,
    "lng": -95.4607201,
-   "address": "111 North Post Oak Lane"
+   "address": "111 North Post Oak Lane",
+   "nuitee_hotel_id": "lp20080",
+   "photo": "https://static.cupid.travel/hotels/ex_6c751cf0_z.jpg"
   },
   {
    "id": "mokara-hotel-spa",
@@ -1639,7 +1917,9 @@
    "brand": "",
    "lat": 29.4247278,
    "lng": -98.4905092,
-   "address": "212 West Crockett Street"
+   "address": "212 West Crockett Street",
+   "nuitee_hotel_id": "lp3506a",
+   "photo": "https://static.cupid.travel/hotels/ex_6fc7d2bd_z.jpg"
   },
   {
    "id": "the-chateaux-deer-valley",
@@ -1649,7 +1929,9 @@
    "brand": "",
    "lat": 40.6228125,
    "lng": -111.488588,
-   "address": "7815 Royal Street East"
+   "address": "7815 Royal Street East",
+   "nuitee_hotel_id": "lp40faa",
+   "photo": "https://static.cupid.travel/hotels/134058019.jpg"
   },
   {
    "id": "waldorf-astoria-park-city",
@@ -1659,7 +1941,9 @@
    "brand": "Waldorf Astoria",
    "lat": 40.6904346,
    "lng": -111.5505332,
-   "address": "2100 Frostwood Boulevard"
+   "address": "2100 Frostwood Boulevard",
+   "nuitee_hotel_id": "lp4b777",
+   "photo": "https://static.cupid.travel/hotels/562613809.jpg"
   },
   {
    "id": "nicewonder-farm-vineyards",
@@ -1669,7 +1953,9 @@
    "brand": "",
    "lat": 36.63010359938236,
    "lng": -82.09479469870928,
-   "address": "21500 Nicewonder Drive"
+   "address": "21500 Nicewonder Drive",
+   "nuitee_hotel_id": "lp6588c45e",
+   "photo": "https://static.cupid.travel/hotels/ex_eac0ab1b_z.jpg"
   },
   {
    "id": "williamsburg-inn",
@@ -1689,7 +1975,9 @@
    "brand": "",
    "lat": 43.48162,
    "lng": -110.766585,
-   "address": "175 North Jackson Street"
+   "address": "175 North Jackson Street",
+   "nuitee_hotel_id": "lp3548e",
+   "photo": "https://static.cupid.travel/hotels/528549564.jpg"
   },
   {
    "id": "hoiana-hotel-suites",
@@ -1699,7 +1987,9 @@
    "brand": "",
    "lat": 15.8307927,
    "lng": 108.4071223,
-   "address": "Tay Son Tay Hamlet, Duy Hai Commune, Duy Xuyen District"
+   "address": "Tay Son Tay Hamlet, Duy Hai Commune, Duy Xuyen District",
+   "nuitee_hotel_id": "lp6555c8b5",
+   "photo": "https://static.cupid.travel/hotels/275940294.jpg"
   }
  ],
  "awards": [
@@ -5015,5 +5305,2030 @@
   "awasi-mendoza": "lp658822ba",
   "harbor-house-inn": "lp9a00e",
   "gajoen": "lp8bbee"
- }
+ },
+ "guest": [
+  {
+   "property_id": "imperial-hotel-osaka",
+   "partner_source": "nuitee_connect",
+   "rating": 9,
+   "scale": 10,
+   "normalized_100": 90,
+   "review_count": 2172,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "park-hyatt-new-york",
+   "partner_source": "nuitee_connect",
+   "rating": 9.2,
+   "scale": 10,
+   "normalized_100": 92,
+   "review_count": 278,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "el-palace-hotel-barcelona",
+   "partner_source": "nuitee_connect",
+   "rating": 9.3,
+   "scale": 10,
+   "normalized_100": 93,
+   "review_count": 2292,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "four-seasons-hotel-san-francisco",
+   "partner_source": "nuitee_connect",
+   "rating": 8.9,
+   "scale": 10,
+   "normalized_100": 89,
+   "review_count": 190,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "chateau-de-bagnols",
+   "partner_source": "nuitee_connect",
+   "rating": 9.1,
+   "scale": 10,
+   "normalized_100": 91,
+   "review_count": 172,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "park-hyatt-abu-dhabi-hotel-and-villas",
+   "partner_source": "nuitee_connect",
+   "rating": 9.2,
+   "scale": 10,
+   "normalized_100": 92,
+   "review_count": 107,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "mulia-resort-nusa-dua-bali",
+   "partner_source": "nuitee_connect",
+   "rating": 9,
+   "scale": 10,
+   "normalized_100": 90,
+   "review_count": 112,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "aurora-anguilla-resort-golf-club",
+   "partner_source": "nuitee_connect",
+   "rating": 9.6,
+   "scale": 10,
+   "normalized_100": 96,
+   "review_count": 263,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "quintessence-hotel-anguilla",
+   "partner_source": "nuitee_connect",
+   "rating": 9.8,
+   "scale": 10,
+   "normalized_100": 98,
+   "review_count": 20,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "faena-buenos-aires",
+   "partner_source": "nuitee_connect",
+   "rating": 8.8,
+   "scale": 10,
+   "normalized_100": 88,
+   "review_count": 376,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "crown-towers-perth",
+   "partner_source": "nuitee_connect",
+   "rating": 8.7,
+   "scale": 10,
+   "normalized_100": 87,
+   "review_count": 5204,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "address-beach-resort-bahrain",
+   "partner_source": "nuitee_connect",
+   "rating": 9.2,
+   "scale": 10,
+   "normalized_100": 92,
+   "review_count": 1513,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "anantara-angkor-resort",
+   "partner_source": "nuitee_connect",
+   "rating": 9.8,
+   "scale": 10,
+   "normalized_100": 98,
+   "review_count": 225,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "fairmont-hotel-vancouver",
+   "partner_source": "nuitee_connect",
+   "rating": 8.6,
+   "scale": 10,
+   "normalized_100": 86,
+   "review_count": 2118,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "paradox-vancouver",
+   "partner_source": "nuitee_connect",
+   "rating": 9.2,
+   "scale": 10,
+   "normalized_100": 92,
+   "review_count": 3268,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "the-bruce-hotel",
+   "partner_source": "nuitee_connect",
+   "rating": 9.8,
+   "scale": 10,
+   "normalized_100": 98,
+   "review_count": 197,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "china-world-summit-wing-beijing-a-shangri-la-hotel",
+   "partner_source": "nuitee_connect",
+   "rating": 9.8,
+   "scale": 10,
+   "normalized_100": 98,
+   "review_count": 214,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "intercontinental-beijing-sanlitun",
+   "partner_source": "nuitee_connect",
+   "rating": 9.4,
+   "scale": 10,
+   "normalized_100": 94,
+   "review_count": 60,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "jw-marriott-hotel-changsha",
+   "partner_source": "nuitee_connect",
+   "rating": 9.2,
+   "scale": 10,
+   "normalized_100": 92,
+   "review_count": 30,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "the-ritz-carlton-haikou",
+   "partner_source": "nuitee_connect",
+   "rating": 9.7,
+   "scale": 10,
+   "normalized_100": 97,
+   "review_count": 30,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "grand-hyatt-hong-kong",
+   "partner_source": "nuitee_connect",
+   "rating": 9.4,
+   "scale": 10,
+   "normalized_100": 94,
+   "review_count": 2452,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "kowloon-shangri-la",
+   "partner_source": "nuitee_connect",
+   "rating": 9.4,
+   "scale": 10,
+   "normalized_100": 94,
+   "review_count": 2818,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "grand-lisboa-hotel",
+   "partner_source": "nuitee_connect",
+   "rating": 7,
+   "scale": 10,
+   "normalized_100": 70,
+   "review_count": 102,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "hotel-okura-macau",
+   "partner_source": "nuitee_connect",
+   "rating": 9.4,
+   "scale": 10,
+   "normalized_100": 94,
+   "review_count": 127,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "nuwa-macau",
+   "partner_source": "nuitee_connect",
+   "rating": 9.7,
+   "scale": 10,
+   "normalized_100": 97,
+   "review_count": 238,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "the-ritz-carlton-nanjing",
+   "partner_source": "nuitee_connect",
+   "rating": 9.3,
+   "scale": 10,
+   "normalized_100": 93,
+   "review_count": 55,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "mgm-shanghai-west-bund",
+   "partner_source": "nuitee_connect",
+   "rating": 9.5,
+   "scale": 10,
+   "normalized_100": 95,
+   "review_count": 59,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "the-ritz-carlton-shenzhen",
+   "partner_source": "nuitee_connect",
+   "rating": 9.2,
+   "scale": 10,
+   "normalized_100": 92,
+   "review_count": 104,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "jumeirah-guangzhou",
+   "partner_source": "nuitee_connect",
+   "rating": 9.4,
+   "scale": 10,
+   "normalized_100": 94,
+   "review_count": 667,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "conrad-xiamen",
+   "partner_source": "nuitee_connect",
+   "rating": 8.6,
+   "scale": 10,
+   "normalized_100": 86,
+   "review_count": 59,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "w-prague",
+   "partner_source": "nuitee_connect",
+   "rating": 9.7,
+   "scale": 10,
+   "normalized_100": 97,
+   "review_count": 205,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "cayo-levantado-resort",
+   "partner_source": "nuitee_connect",
+   "rating": 9.8,
+   "scale": 10,
+   "normalized_100": 98,
+   "review_count": 168,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "four-seasons-hotel-cairo-at-the-first-residence",
+   "partner_source": "nuitee_connect",
+   "rating": 9.2,
+   "scale": 10,
+   "normalized_100": 92,
+   "review_count": 1630,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "address-marassi-golf-resort",
+   "partner_source": "nuitee_connect",
+   "rating": 10,
+   "scale": 10,
+   "normalized_100": 100,
+   "review_count": 6,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "hotel-lancaster",
+   "partner_source": "nuitee_connect",
+   "rating": 9.5,
+   "scale": 10,
+   "normalized_100": 95,
+   "review_count": 144,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "prince-de-galles-a-luxury-collection-hotel",
+   "partner_source": "nuitee_connect",
+   "rating": 8.7,
+   "scale": 10,
+   "normalized_100": 87,
+   "review_count": 108,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "summer-senses-luxury-resort",
+   "partner_source": "nuitee_connect",
+   "rating": 9.4,
+   "scale": 10,
+   "normalized_100": 94,
+   "review_count": 378,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "andronis-luxury-suites",
+   "partner_source": "nuitee_connect",
+   "rating": 9.9,
+   "scale": 10,
+   "normalized_100": 99,
+   "review_count": 108,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "al-habtoor-palace-budapest",
+   "partner_source": "nuitee_connect",
+   "rating": 9.4,
+   "scale": 10,
+   "normalized_100": 94,
+   "review_count": 1422,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "itc-grand-central-a-luxury-collection-hotel-mumbai",
+   "partner_source": "nuitee_connect",
+   "rating": 8.8,
+   "scale": 10,
+   "normalized_100": 88,
+   "review_count": 1836,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "itc-maratha-a-luxury-collection-hotel-mumbai",
+   "partner_source": "nuitee_connect",
+   "rating": 8.2,
+   "scale": 10,
+   "normalized_100": 82,
+   "review_count": 114,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "hanging-gardens-of-bali",
+   "partner_source": "nuitee_connect",
+   "rating": 9.4,
+   "scale": 10,
+   "normalized_100": 94,
+   "review_count": 453,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "mulia-villas-nusa-dua-bali",
+   "partner_source": "nuitee_connect",
+   "rating": 9.6,
+   "scale": 10,
+   "normalized_100": 96,
+   "review_count": 52,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "conrad-dublin",
+   "partner_source": "nuitee_connect",
+   "rating": 8.7,
+   "scale": 10,
+   "normalized_100": 87,
+   "review_count": 684,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "conrad-chia-laguna-sardinia",
+   "partner_source": "nuitee_connect",
+   "rating": 8.6,
+   "scale": 10,
+   "normalized_100": 86,
+   "review_count": 152,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "armani-hotel-milano",
+   "partner_source": "nuitee_connect",
+   "rating": 9.2,
+   "scale": 10,
+   "normalized_100": 92,
+   "review_count": 435,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "villa-agrippina-gran-melia",
+   "partner_source": "nuitee_connect",
+   "rating": 9.1,
+   "scale": 10,
+   "normalized_100": 91,
+   "review_count": 637,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "verdura-resort-a-rocco-forte-hotel",
+   "partner_source": "nuitee_connect",
+   "rating": 9.5,
+   "scale": 10,
+   "normalized_100": 95,
+   "review_count": 324,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "grand-hyatt-tokyo",
+   "partner_source": "nuitee_connect",
+   "rating": 9.2,
+   "scale": 10,
+   "normalized_100": 92,
+   "review_count": 591,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "hotel-chinzanso-tokyo",
+   "partner_source": "nuitee_connect",
+   "rating": 9.3,
+   "scale": 10,
+   "normalized_100": 93,
+   "review_count": 1257,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "hotel-new-otani-tokyo-the-main",
+   "partner_source": "nuitee_connect",
+   "rating": 8.6,
+   "scale": 10,
+   "normalized_100": 86,
+   "review_count": 1425,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "imperial-hotel-tokyo",
+   "partner_source": "nuitee_connect",
+   "rating": 9.6,
+   "scale": 10,
+   "normalized_100": 96,
+   "review_count": 184,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "the-prince-sakura-tower-tokyo-autograph-collection",
+   "partner_source": "nuitee_connect",
+   "rating": 9,
+   "scale": 10,
+   "normalized_100": 90,
+   "review_count": 343,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "jumeirah-messilah-beach",
+   "partner_source": "nuitee_connect",
+   "rating": 9.2,
+   "scale": 10,
+   "normalized_100": 92,
+   "review_count": 2836,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "genting-grand-at-resorts-world-genting",
+   "partner_source": "nuitee_connect",
+   "rating": 8.1,
+   "scale": 10,
+   "normalized_100": 81,
+   "review_count": 18,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "shangri-la-hotel-kuala-lumpur",
+   "partner_source": "nuitee_connect",
+   "rating": 9,
+   "scale": 10,
+   "normalized_100": 90,
+   "review_count": 4604,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "corinthia-palace-malta",
+   "partner_source": "nuitee_connect",
+   "rating": 9.1,
+   "scale": 10,
+   "normalized_100": 91,
+   "review_count": 1681,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "hilton-los-cabos-beach-golf-resort",
+   "partner_source": "nuitee_connect",
+   "rating": 8.7,
+   "scale": 10,
+   "normalized_100": 87,
+   "review_count": 64,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "solaz-a-luxury-collection-resort-los-cabos",
+   "partner_source": "nuitee_connect",
+   "rating": 9.1,
+   "scale": 10,
+   "normalized_100": 91,
+   "review_count": 177,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "live-aqua-urban-resort-san-miguel-de-allende",
+   "partner_source": "nuitee_connect",
+   "rating": 9.3,
+   "scale": 10,
+   "normalized_100": 93,
+   "review_count": 264,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "nuwa-manila-at-city-of-dreams",
+   "partner_source": "nuitee_connect",
+   "rating": 9.5,
+   "scale": 10,
+   "normalized_100": 95,
+   "review_count": 244,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "nobu-hotel-manila",
+   "partner_source": "nuitee_connect",
+   "rating": 8.8,
+   "scale": 10,
+   "normalized_100": 88,
+   "review_count": 369,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "shangri-la-at-the-fort-manila",
+   "partner_source": "nuitee_connect",
+   "rating": 8.9,
+   "scale": 10,
+   "normalized_100": 89,
+   "review_count": 925,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "marco-polo-ortigas-manila",
+   "partner_source": "nuitee_connect",
+   "rating": 9.4,
+   "scale": 10,
+   "normalized_100": 94,
+   "review_count": 1080,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "conrad-algarve",
+   "partner_source": "nuitee_connect",
+   "rating": 9.1,
+   "scale": 10,
+   "normalized_100": 91,
+   "review_count": 687,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "intercontinental-cascais-estoril",
+   "partner_source": "nuitee_connect",
+   "rating": 9.2,
+   "scale": 10,
+   "normalized_100": 92,
+   "review_count": 307,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "condado-vanderbilt-hotel",
+   "partner_source": "nuitee_connect",
+   "rating": 9,
+   "scale": 10,
+   "normalized_100": 90,
+   "review_count": 1005,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "hotel-fenix-a-gran-melia-hotel",
+   "partner_source": "nuitee_connect",
+   "rating": 9.2,
+   "scale": 10,
+   "normalized_100": 92,
+   "review_count": 559,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "jw-marriott-hotel-madrid",
+   "partner_source": "nuitee_connect",
+   "rating": 9,
+   "scale": 10,
+   "normalized_100": 90,
+   "review_count": 343,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "w-taipei",
+   "partner_source": "nuitee_connect",
+   "rating": 9.2,
+   "scale": 10,
+   "normalized_100": 92,
+   "review_count": 1524,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "address-istanbul",
+   "partner_source": "nuitee_connect",
+   "rating": 9.6,
+   "scale": 10,
+   "normalized_100": 96,
+   "review_count": 3079,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "jw-marriott-hotel-istanbul-marmara-sea",
+   "partner_source": "nuitee_connect",
+   "rating": 9.6,
+   "scale": 10,
+   "normalized_100": 96,
+   "review_count": 133,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "park-hyatt-istanbul-macka-palas",
+   "partner_source": "nuitee_connect",
+   "rating": 9.4,
+   "scale": 10,
+   "normalized_100": 94,
+   "review_count": 672,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "seven-stars-resort-spa",
+   "partner_source": "nuitee_connect",
+   "rating": 9.6,
+   "scale": 10,
+   "normalized_100": 96,
+   "review_count": 209,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "shangri-la-qaryat-al-beri-abu-dhabi",
+   "partner_source": "nuitee_connect",
+   "rating": 9.4,
+   "scale": 10,
+   "normalized_100": 94,
+   "review_count": 359,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "address-creek-harbour",
+   "partner_source": "nuitee_connect",
+   "rating": 9,
+   "scale": 10,
+   "normalized_100": 90,
+   "review_count": 53,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "address-downtown",
+   "partner_source": "nuitee_connect",
+   "rating": 9.6,
+   "scale": 10,
+   "normalized_100": 96,
+   "review_count": 287,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "address-dubai-mall",
+   "partner_source": "nuitee_connect",
+   "rating": 9.4,
+   "scale": 10,
+   "normalized_100": 94,
+   "review_count": 187,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "address-sky-view",
+   "partner_source": "nuitee_connect",
+   "rating": 9.2,
+   "scale": 10,
+   "normalized_100": 92,
+   "review_count": 133,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "al-habtoor-palace-dubai",
+   "partner_source": "nuitee_connect",
+   "rating": 8.9,
+   "scale": 10,
+   "normalized_100": 89,
+   "review_count": 2098,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "fairmont-the-palm",
+   "partner_source": "nuitee_connect",
+   "rating": 8.8,
+   "scale": 10,
+   "normalized_100": 88,
+   "review_count": 140,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "jumeirah-mina-al-salam",
+   "partner_source": "nuitee_connect",
+   "rating": 9.3,
+   "scale": 10,
+   "normalized_100": 93,
+   "review_count": 121,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "palace-downtown",
+   "partner_source": "nuitee_connect",
+   "rating": 9.5,
+   "scale": 10,
+   "normalized_100": 95,
+   "review_count": 131,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "palace-dubai-creek-harbour",
+   "partner_source": "nuitee_connect",
+   "rating": 8.6,
+   "scale": 10,
+   "normalized_100": 86,
+   "review_count": 8,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "address-beach-resort-fujairah",
+   "partner_source": "nuitee_connect",
+   "rating": 9.1,
+   "scale": 10,
+   "normalized_100": 91,
+   "review_count": 42,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "intercontinental-london-park-lane",
+   "partner_source": "nuitee_connect",
+   "rating": 8.4,
+   "scale": 10,
+   "normalized_100": 84,
+   "review_count": 673,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "jumeirah-carlton-tower",
+   "partner_source": "nuitee_connect",
+   "rating": 10,
+   "scale": 10,
+   "normalized_100": 100,
+   "review_count": 307,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "the-kensington-london",
+   "partner_source": "nuitee_connect",
+   "rating": 9.4,
+   "scale": 10,
+   "normalized_100": 94,
+   "review_count": 862,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "the-ned",
+   "partner_source": "nuitee_connect",
+   "rating": 8.7,
+   "scale": 10,
+   "normalized_100": 87,
+   "review_count": 1220,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "sofitel-london-st-james",
+   "partner_source": "nuitee_connect",
+   "rating": 9.6,
+   "scale": 10,
+   "normalized_100": 96,
+   "review_count": 1582,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "the-phoenician-a-luxury-collection-resort-scottsdale",
+   "partner_source": "nuitee_connect",
+   "rating": 8.8,
+   "scale": 10,
+   "normalized_100": 88,
+   "review_count": 176,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "enchantment-resort",
+   "partner_source": "nuitee_connect",
+   "rating": 9.2,
+   "scale": 10,
+   "normalized_100": 92,
+   "review_count": 517,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "hotel-nikko-san-francisco",
+   "partner_source": "nuitee_connect",
+   "rating": 8.7,
+   "scale": 10,
+   "normalized_100": 87,
+   "review_count": 4870,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "yaamava-resort-casino",
+   "partner_source": "nuitee_connect",
+   "rating": 9.6,
+   "scale": 10,
+   "normalized_100": 96,
+   "review_count": 74,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "fairmont-century-plaza",
+   "partner_source": "nuitee_connect",
+   "rating": 9.2,
+   "scale": 10,
+   "normalized_100": 92,
+   "review_count": 520,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "carneros-resort-and-spa",
+   "partner_source": "nuitee_connect",
+   "rating": 9,
+   "scale": 10,
+   "normalized_100": 90,
+   "review_count": 217,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "balboa-bay-resort",
+   "partner_source": "nuitee_connect",
+   "rating": 8.4,
+   "scale": 10,
+   "normalized_100": 84,
+   "review_count": 373,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "agua-caliente-resort-casino-spa-rancho-mirage",
+   "partner_source": "nuitee_connect",
+   "rating": 9,
+   "scale": 10,
+   "normalized_100": 90,
+   "review_count": 728,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "terranea-resort",
+   "partner_source": "nuitee_connect",
+   "rating": 8.4,
+   "scale": 10,
+   "normalized_100": 84,
+   "review_count": 109,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "the-us-grant-a-luxury-collection-hotel",
+   "partner_source": "nuitee_connect",
+   "rating": 8.6,
+   "scale": 10,
+   "normalized_100": 86,
+   "review_count": 297,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "hotel-californian",
+   "partner_source": "nuitee_connect",
+   "rating": 8.3,
+   "scale": 10,
+   "normalized_100": 83,
+   "review_count": 410,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "macarthur-place-hotel-spa",
+   "partner_source": "nuitee_connect",
+   "rating": 9.4,
+   "scale": 10,
+   "normalized_100": 94,
+   "review_count": 118,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "alila-napa-valley",
+   "partner_source": "nuitee_connect",
+   "rating": 9.2,
+   "scale": 10,
+   "normalized_100": 92,
+   "review_count": 167,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "the-ritz-carlton-lake-tahoe",
+   "partner_source": "nuitee_connect",
+   "rating": 8.6,
+   "scale": 10,
+   "normalized_100": 86,
+   "review_count": 186,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "the-ritz-carlton-georgetown-washington-d-c",
+   "partner_source": "nuitee_connect",
+   "rating": 9.2,
+   "scale": 10,
+   "normalized_100": 92,
+   "review_count": 165,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "the-st-regis-washington-d-c",
+   "partner_source": "nuitee_connect",
+   "rating": 9,
+   "scale": 10,
+   "normalized_100": 90,
+   "review_count": 228,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "waldorf-astoria-washington-dc",
+   "partner_source": "nuitee_connect",
+   "rating": 9,
+   "scale": 10,
+   "normalized_100": 90,
+   "review_count": 304,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "camp-creek-inn",
+   "partner_source": "nuitee_connect",
+   "rating": 9.8,
+   "scale": 10,
+   "normalized_100": 98,
+   "review_count": 167,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "the-ritz-carlton-naples-tiburon",
+   "partner_source": "nuitee_connect",
+   "rating": 9,
+   "scale": 10,
+   "normalized_100": 90,
+   "review_count": 180,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "waldorf-astoria-atlanta-buckhead",
+   "partner_source": "nuitee_connect",
+   "rating": 8.9,
+   "scale": 10,
+   "normalized_100": 89,
+   "review_count": 188,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "inn-at-perry-cabin",
+   "partner_source": "nuitee_connect",
+   "rating": 9.3,
+   "scale": 10,
+   "normalized_100": 93,
+   "review_count": 247,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "wequassett-resort-and-golf-club",
+   "partner_source": "nuitee_connect",
+   "rating": 9,
+   "scale": 10,
+   "normalized_100": 90,
+   "review_count": 172,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "encore-boston-harbor",
+   "partner_source": "nuitee_connect",
+   "rating": 9.6,
+   "scale": 10,
+   "normalized_100": 96,
+   "review_count": 505,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "mirbeau-inn-spa-plymouth",
+   "partner_source": "nuitee_connect",
+   "rating": 9.3,
+   "scale": 10,
+   "normalized_100": 93,
+   "review_count": 247,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "the-ritz-carlton-st-louis",
+   "partner_source": "nuitee_connect",
+   "rating": 9,
+   "scale": 10,
+   "normalized_100": 90,
+   "review_count": 171,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "crockfords-las-vegas-lxr-hotels-resorts",
+   "partner_source": "nuitee_connect",
+   "rating": 9.1,
+   "scale": 10,
+   "normalized_100": 91,
+   "review_count": 317,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "the-venetian-resort-las-vegas",
+   "partner_source": "nuitee_connect",
+   "rating": 9.2,
+   "scale": 10,
+   "normalized_100": 92,
+   "review_count": 981,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "conrad-new-york-downtown",
+   "partner_source": "nuitee_connect",
+   "rating": 9,
+   "scale": 10,
+   "normalized_100": 90,
+   "review_count": 959,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "the-dominick",
+   "partner_source": "nuitee_connect",
+   "rating": 8.5,
+   "scale": 10,
+   "normalized_100": 85,
+   "review_count": 1693,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "mirbeau-inn-spa-rhinebeck",
+   "partner_source": "nuitee_connect",
+   "rating": 9.2,
+   "scale": 10,
+   "normalized_100": 92,
+   "review_count": 152,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "the-lodge-at-turning-stone-resort-casino",
+   "partner_source": "nuitee_connect",
+   "rating": 7,
+   "scale": 10,
+   "normalized_100": 70,
+   "review_count": 4,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "the-charleston-place",
+   "partner_source": "nuitee_connect",
+   "rating": 9.4,
+   "scale": 10,
+   "normalized_100": 94,
+   "review_count": 817,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "the-joseph-a-luxury-collection-hotel-nashville",
+   "partner_source": "nuitee_connect",
+   "rating": 9.6,
+   "scale": 10,
+   "normalized_100": 96,
+   "review_count": 640,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "archer-hotel-austin",
+   "partner_source": "nuitee_connect",
+   "rating": 9.2,
+   "scale": 10,
+   "normalized_100": 92,
+   "review_count": 518,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "the-ritz-carlton-dallas",
+   "partner_source": "nuitee_connect",
+   "rating": 9,
+   "scale": 10,
+   "normalized_100": 90,
+   "review_count": 161,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "hotel-granduca-houston",
+   "partner_source": "nuitee_connect",
+   "rating": 8.6,
+   "scale": 10,
+   "normalized_100": 86,
+   "review_count": 343,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "mokara-hotel-spa",
+   "partner_source": "nuitee_connect",
+   "rating": 9.4,
+   "scale": 10,
+   "normalized_100": 94,
+   "review_count": 195,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "the-chateaux-deer-valley",
+   "partner_source": "nuitee_connect",
+   "rating": 9.3,
+   "scale": 10,
+   "normalized_100": 93,
+   "review_count": 201,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "waldorf-astoria-park-city",
+   "partner_source": "nuitee_connect",
+   "rating": 8.8,
+   "scale": 10,
+   "normalized_100": 88,
+   "review_count": 87,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "rusty-parrot-lodge-spa",
+   "partner_source": "nuitee_connect",
+   "rating": 9.8,
+   "scale": 10,
+   "normalized_100": 98,
+   "review_count": 218,
+   "attribution": "Verified Guest Score"
+  },
+  {
+   "property_id": "hoiana-hotel-suites",
+   "partner_source": "nuitee_connect",
+   "rating": 9.3,
+   "scale": 10,
+   "normalized_100": 93,
+   "review_count": 53,
+   "attribution": "Verified Guest Score"
+  }
+ ],
+ "facts": [
+  {
+   "property_id": "imperial-hotel-osaka",
+   "standout": "Cleanliness • Service",
+   "watch_out": "Location concerns • Value for Money issues",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "park-hyatt-new-york",
+   "standout": "Exceptional staff care • Well-maintained property",
+   "watch_out": "Slow service response • Issues with room setup",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "el-palace-hotel-barcelona",
+   "standout": "Very friendly, helpful and attentive staff (specific praise for several employees) • Excellent location—close to sights but in a quieter, less touristy area",
+   "watch_out": "Some amenities issues: small gym, paid spa for some guests, noisy/defective minibar • Occasional service/operational issues: breakfast not available early, refusal to use room shower after spa at checkout",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "lux-le-morne",
+   "standout": "Family-friendly atmosphere • Excellent service",
+   "watch_out": "Hotel appearance is tired • Average food quality in general",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "four-seasons-hotel-san-francisco",
+   "standout": "Friendly, helpful staff • Great location",
+   "watch_out": "Amenities: noisy public gym/spa, no jacuzzi, cold sport pool • Poor pool access for disabled guests",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "chateau-de-bagnols",
+   "standout": "Beautiful location • Comfortable rooms",
+   "watch_out": "Poor breakfast quality • Inconsistent service",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "park-hyatt-abu-dhabi-hotel-and-villas",
+   "standout": "Excellent service • Great food",
+   "watch_out": "",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "mulia-resort-nusa-dua-bali",
+   "standout": "Stunning resort and facilities • Friendly staff",
+   "watch_out": "Chaotic dining experience • High dining costs",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "aurora-anguilla-resort-golf-club",
+   "standout": "Amazing staff • Beautiful and clean hotel",
+   "watch_out": "",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "quintessence-hotel-anguilla",
+   "standout": "Spacious and lovely rooms • Amazing and private beach",
+   "watch_out": "Limited pictures of room type on booking site",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "faena-buenos-aires",
+   "standout": "Location and pool • Unique style and decoration",
+   "watch_out": "Inconsistent service • Poor food quality",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "crown-towers-perth",
+   "standout": "Clean • Nice staff",
+   "watch_out": "Room not ready on time • Service issues",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "address-beach-resort-bahrain",
+   "standout": "Excellent, friendly and helpful staff (reception and room service) • Great location: private beach and direct mall connection",
+   "watch_out": "Perceived as overpriced / poor value for money • Cleanliness issues: room odor, dirty carpet, stained bedding reported",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "the-ritz-carlton-bahrain",
+   "standout": "Exceptional service • Beautiful amenities",
+   "watch_out": "",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "anantara-angkor-resort",
+   "standout": "Attentive staff • Quiet location",
+   "watch_out": "Noise from the road • Need for refurbishment in some areas",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "fairmont-hotel-vancouver",
+   "standout": "Great central location • Attentive, friendly staff",
+   "watch_out": "Some rooms feel old/tired and need refresh • Beds/pillows uncomfortable for some guests",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "paradox-vancouver",
+   "standout": "Excellent location / central • Friendly, professional and helpful staff",
+   "watch_out": "Pool issues: closed, limited hours, or used as a nightclub (noise) • Parking and valet complications / expensive parking",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "the-bruce-hotel",
+   "standout": "Tesla charging station • Beautiful garden view",
+   "watch_out": "",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "china-world-summit-wing-beijing-a-shangri-la-hotel",
+   "standout": "Luxurious amenities • Great location",
+   "watch_out": "Room cleanliness issues • Limited healthy food options",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "intercontinental-beijing-sanlitun",
+   "standout": "Excellent location near shopping and food • Exceptional, attentive service (staff helped recover lost phone)",
+   "watch_out": "Occasional unfriendly front-desk staff reported • Some room layout issues (narrow single bed in twin room)",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "jw-marriott-hotel-changsha",
+   "standout": "Great staff interaction • Helpful manager",
+   "watch_out": "None mentioned",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "the-ritz-carlton-haikou",
+   "standout": "Luxury • Comfortable",
+   "watch_out": "Distance from town",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "grand-hyatt-hong-kong",
+   "standout": "Comfortable stay • Friendly staff",
+   "watch_out": "Delayed check-in due to busy season",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "kowloon-shangri-la",
+   "standout": "Fantastic staff • Great location",
+   "watch_out": "Check-in process can be slow • Older furnishings in some areas",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "hotel-okura-macau",
+   "standout": "Friendly service • Cleanliness",
+   "watch_out": "No separate soap provided",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "nuwa-macau",
+   "standout": "Great Service • Beautiful Room Quality",
+   "watch_out": "Some Issues with Cleanliness • Access to Lobby",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "the-ritz-carlton-nanjing",
+   "standout": "Exceptional service • Excellent food quality",
+   "watch_out": "Overpriced services • Soundproofing issues",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "bellagio-shanghai",
+   "standout": "Great location • Excellent views",
+   "watch_out": "",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "mgm-shanghai-west-bund",
+   "standout": "Cleanliness • Friendly staff",
+   "watch_out": "Food may not suit everyone",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "the-ritz-carlton-shenzhen",
+   "standout": "Friendliest staff ever • Great location",
+   "watch_out": "",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "jumeirah-guangzhou",
+   "standout": "Great service • Clean and luxurious rooms",
+   "watch_out": "Limited options for halal food • Occasional access issues to certain amenities",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "conrad-xiamen",
+   "standout": "Attentive, dedicated staff and excellent service • Great location and stunning views",
+   "watch_out": "Mold and cleanliness issues in bathrooms • Room maintenance problems (lighting failure, noise, dripping shower, curtain issues)",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "w-prague",
+   "standout": "Convenient location • Friendly and helpful staff",
+   "watch_out": "Room view was poor for some • Issues with SPA and restaurant availability",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "cayo-levantado-resort",
+   "standout": "High quality of service • Beautiful location",
+   "watch_out": "Extra charges for amenities • Food variety issues",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "four-seasons-hotel-cairo-at-the-first-residence",
+   "standout": "Great staff • Spacious rooms",
+   "watch_out": "Location issues • Food quality concerns",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "address-marassi-golf-resort",
+   "standout": "Beautiful property • Amazing staff",
+   "watch_out": "Disappointing room service • Poor resolution of complaints",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "hotel-lancaster",
+   "standout": "Excellent central Champs-Élysées location • Exceptionally friendly, professional and helpful staff",
+   "watch_out": "Housekeeping erratic on weekends (occasional lack of replenishment) • Not inexpensive — premium price",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "prince-de-galles-a-luxury-collection-hotel",
+   "standout": "Excellent location near major landmarks • Impeccable, beautifully appointed rooms and suites",
+   "watch_out": "Concierge/reception understaffed or abrupt in some instances • Late suite access (example: not available until 6 pm for paid suite)",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "summer-senses-luxury-resort",
+   "standout": "Exceptional staff • Beautiful property",
+   "watch_out": "High drink prices • Location may require transportation",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "andronis-luxury-suites",
+   "standout": "Exceptional service • Breathtaking views",
+   "watch_out": "",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "al-habtoor-palace-budapest",
+   "standout": "Friendly staff • Great location",
+   "watch_out": "Noise issues • High pricing",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "itc-grand-central-a-luxury-collection-hotel-mumbai",
+   "standout": "Excellent and compassionate staff/concierge • Great location",
+   "watch_out": "Slow or inattentive breakfast service at times • Isolated instances of rude or poorly trained staff",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "itc-maratha-a-luxury-collection-hotel-mumbai",
+   "standout": "Attentive, friendly staff / excellent service • Excellent food and dining options (Pesawari mentioned)",
+   "watch_out": "Strong cigarette smoke smell on some floors • Rooms dated in places (old carpets, archaic TVs)",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "ayana-villas-bali",
+   "standout": "Wonderful service • Fantastic location",
+   "watch_out": "Inconsistent food quality",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "hanging-gardens-of-bali",
+   "standout": "Stunning location • Exceptional service",
+   "watch_out": "Insect presence • Insecticide smell",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "mulia-villas-nusa-dua-bali",
+   "standout": "Great service • Delicious food",
+   "watch_out": "",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "conrad-dublin",
+   "standout": "Exceptional, attentive staff and personal touches • Excellent location near St Stephen’s Green / park",
+   "watch_out": "Occasional housekeeping lapses (missed room service) • Deposit/payment handling delay (deposit not refunded promptly)",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "conrad-chia-laguna-sardinia",
+   "standout": "Spacious rooms • Friendly staff",
+   "watch_out": "Food options limited • Minor cleanliness issues",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "palazzo-vecchietti",
+   "standout": "Great location • Friendly staff",
+   "watch_out": "",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "armani-hotel-milano",
+   "standout": "Great location • Friendly staff",
+   "watch_out": "Service inconsistencies • Value for money concerns",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "villa-agrippina-gran-melia",
+   "standout": "Excellent, attentive staff • Great location near the Vatican / historic centre",
+   "watch_out": "Perceived poor value — high price and extra charges • Spa access limited/included time criticisms",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "verdura-resort-a-rocco-forte-hotel",
+   "standout": "Beautiful location • Terrific service",
+   "watch_out": "Breakfast hours • Check-out times",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "grand-hyatt-tokyo",
+   "standout": "Excellent service • Great location",
+   "watch_out": "Value for money concerns • Room size may not meet expectations",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "hotel-chinzanso-tokyo",
+   "standout": "Beautiful, well-maintained garden • Outstanding, attentive staff and hospitality",
+   "watch_out": "Breakfast limited (mainly American/continental) and occasionally mediocre • Restaurant service can be slow with long wait times",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "hotel-new-otani-tokyo-the-main",
+   "standout": "Central location, easy access to public transport • Beautiful Japanese garden",
+   "watch_out": "Inconsistent service: some staff described as rude or inflexible • Hallway/mold odor reported by multiple guests",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "imperial-hotel-tokyo",
+   "standout": "Exceptional service • Prime location",
+   "watch_out": "Noise from trains",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "the-prince-sakura-tower-tokyo-autograph-collection",
+   "standout": "Great location • Comfortable beds",
+   "watch_out": "Poor service • Value concerns",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "jumeirah-messilah-beach",
+   "standout": "Great hospitality • Friendly staff",
+   "watch_out": "Old furniture • Poor cleanliness",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "genting-grand-at-resorts-world-genting",
+   "standout": "Central location • Rooms and casino experience",
+   "watch_out": "Unprofessional/front desk check-in service • Confusion/firm denial about complimentary parking",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "shangri-la-hotel-kuala-lumpur",
+   "standout": "Excellent location • Comfortable accommodations",
+   "watch_out": "Inconsistent service • Maintenance issues",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "corinthia-palace-malta",
+   "standout": "Excellent service • Great location",
+   "watch_out": "High breakfast cost • Additional security deposit",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "hilton-los-cabos-beach-golf-resort",
+   "standout": "Exceptional, attentive staff and butler service • Beautiful facilities and pools",
+   "watch_out": "High prices and poor value for money • Restaurants expensive and sometimes average quality",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "solaz-a-luxury-collection-resort-los-cabos",
+   "standout": "Exceptional, named staff service (Santiago, Rafael, Benjamin, Sarai, Octavio, Santi, Wendy, Ares) • Immaculate property and great views",
+   "watch_out": "High-pressure timeshare sales approach at the lobby • At least one guest felt the timeshare solicitation hurt perceived value",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "live-aqua-urban-resort-san-miguel-de-allende",
+   "standout": "Friendly staff • Beautiful facilities",
+   "watch_out": "Cleaning issues • High prices",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "nuwa-manila-at-city-of-dreams",
+   "standout": "Friendly Staff • Luxurious Rooms",
+   "watch_out": "Cleanliness Issues • Casino Accessibility",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "nobu-hotel-manila",
+   "standout": "Great location • Helpful staff",
+   "watch_out": "Housekeeping issues • Limited amenities",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "shangri-la-at-the-fort-manila",
+   "standout": "Excellent, attentive staff/service • Prime, convenient location (heart of BGC)",
+   "watch_out": "Recurring sewage/drain smell reported in sinks • Noise issues (generators, ducted AC) affecting sleep for some guests",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "solaire-resort-quezon-city",
+   "standout": "Friendly staff • Good location",
+   "watch_out": "Food quality • Room condition issues",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "marco-polo-ortigas-manila",
+   "standout": "Friendly Staff • Spacious Rooms",
+   "watch_out": "Cleanliness Issues • Outdated Furniture",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "conrad-algarve",
+   "standout": "Exceptional staff and service • Beautiful grounds, pools and surroundings",
+   "watch_out": "Slightly expensive for some guests • Dinner menu could be more varied",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "intercontinental-cascais-estoril",
+   "standout": "Outstanding, attentive staff (multiple named employees praised) • Excellent location and sea views",
+   "watch_out": "Food and beverage quality and variety (especially breakfast) criticized • Breakfast menu repetitive and no self-espresso option",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "condado-vanderbilt-hotel",
+   "standout": "Exceptional service • Beautiful location",
+   "watch_out": "",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "the-ritz-carlton-doha",
+   "standout": "Friendly staff • Luxurious atmosphere",
+   "watch_out": "Remote location • Awkward check-in experience",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "hotel-fenix-a-gran-melia-hotel",
+   "standout": "Excellent location • Friendly and professional staff",
+   "watch_out": "Small room size • High price for amenities",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "jw-marriott-hotel-madrid",
+   "standout": "Friendly staff • Great location",
+   "watch_out": "Cleaning issues • Poor breakfast",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "w-taipei",
+   "standout": "Friendly staff • Great location",
+   "watch_out": "Limited food variety",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "address-istanbul",
+   "standout": "Great service • Delicious breakfast",
+   "watch_out": "Distance from major attractions • Lack of window ventilation in rooms",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "jw-marriott-hotel-istanbul-marmara-sea",
+   "standout": "Friendly staff • Excellent amenities",
+   "watch_out": "",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "park-hyatt-istanbul-macka-palas",
+   "standout": "Great location • Friendly staff",
+   "watch_out": "Parking fees were not mentioned at booking • Noisy windows",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "seven-stars-resort-spa",
+   "standout": "Great service • Beautiful location",
+   "watch_out": "Hot water issue • Certain staff not friendly",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "fairmont-bab-al-bahr",
+   "standout": "Friendly service • Great location",
+   "watch_out": "Inconsistent cleanliness • Outdated rooms",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "shangri-la-qaryat-al-beri-abu-dhabi",
+   "standout": "Great staff • Wonderful location",
+   "watch_out": "",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "address-creek-harbour",
+   "standout": "Wonderfully clean rooms • Excellent location",
+   "watch_out": "Slow check-in process • Breakfast management issues",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "address-downtown",
+   "standout": "Exceptional, friendly and attentive staff (Arup, Vijay, Joseph, Melvin, Hasan, Josef, Kimza, Gerly, Moon) • Outstanding housekeeping and very clean rooms",
+   "watch_out": "",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "address-dubai-mall",
+   "standout": "Friendly & attentive staff (Leila, Yahya, Dhina, Hanifah, Ranjith, Mehmet, Maria) • Excellent housekeeping and clean rooms",
+   "watch_out": "In-room dental kit/toiletry not provided unless requested • Isolated poor check-in experience reported (guest kicked out)",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "address-sky-view",
+   "standout": "Stellar location next to Dubai Mall and near Burj Khalifa • Spectacular rooftop/infinity pool with city views",
+   "watch_out": "Occasional service lapses reported (one 'awful service' mention) • Spa booking responsiveness problems",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "al-habtoor-palace-dubai",
+   "standout": "Excellent location (frequently praised) • Spacious, classic-style rooms and elegant building design",
+   "watch_out": "Noisy air conditioning and poor soundproofing (traffic noise) • Occasional rude or slow reception and reservations issues",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "fairmont-the-palm",
+   "standout": "Friendly staff • Great facilities",
+   "watch_out": "Limited in-room dining options • Noise from beach clubs",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "jumeirah-mina-al-salam",
+   "standout": "Friendly, attentive staff • Spotless and clean rooms",
+   "watch_out": "Too many kids / desire for kid-free zones • Some on-site restaurants closed unexpectedly",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "palace-downtown",
+   "standout": "Excellent and attentive service • Perfect location near Dubai Mall and Burj Khalifa",
+   "watch_out": "Fountain view was unavailable/under construction despite premium pricing • Extra guest setup (rollaway bed) when booking for 3 people",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "palace-dubai-creek-harbour",
+   "standout": "Beautiful",
+   "watch_out": "",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "address-beach-resort-fujairah",
+   "standout": "Clean, modern and spacious rooms • Friendly and helpful staff (several staff named positively)",
+   "watch_out": "Food and beverage quality frequently reported as underwhelming or below expected standard • Service inconsistencies and lack of staff training (slow pool service, poor first-aid response)",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "intercontinental-london-park-lane",
+   "standout": "Excellent central location near Hyde Park and attractions • Comfortable beds and high-quality bedding/pillows",
+   "watch_out": "Undisclosed construction/renovation noise and poor handling by staff • Perceived poor value for money / overpriced",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "jumeirah-carlton-tower",
+   "standout": "Great service • Excellent location",
+   "watch_out": "High pricing • Gym equipment issues",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "the-kensington-london",
+   "standout": "Great location • Friendly staff",
+   "watch_out": "Confusing billing details",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "the-ned",
+   "standout": "Comfortable rooms • Great amenities",
+   "watch_out": "Service issues • Food temperature",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "sofitel-london-st-james",
+   "standout": "Exceptional location • Friendly and professional staff",
+   "watch_out": "View from the room could be improved",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "the-phoenician-a-luxury-collection-resort-scottsdale",
+   "standout": "Clean and comfortable rooms • Outstanding service from staff",
+   "watch_out": "Issues with cleanliness in common areas • Problems with room readiness and view",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "enchantment-resort",
+   "standout": "Exceptional location • Outstanding amenities",
+   "watch_out": "Inconsistent service • Noise between adjoining rooms",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "hotel-nikko-san-francisco",
+   "standout": "Excellent central location • Friendly and attentive staff (upgrades, special touches)",
+   "watch_out": "High on-site prices (drinks, F&B) • Expensive parking (~$85/day)",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "yaamava-resort-casino",
+   "standout": "Great dining options • Convenient location within the hotel",
+   "watch_out": "Limited nearby attractions",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "fairmont-century-plaza",
+   "standout": "Good location • Clean rooms / spotless housekeeping",
+   "watch_out": "Poor value for money / unexpected charges • Expensive parking and valet tipping; ATM fee issues",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "carneros-resort-and-spa",
+   "standout": "Nice location • Beautiful resort layout",
+   "watch_out": "Poor service and inconsistent management • Food quality was disappointing",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "balboa-bay-resort",
+   "standout": "Helpful/attentive staff (manager and valet singled out) • Beautiful harbor/ocean and private beach views",
+   "watch_out": "Serious cleanliness issue: cockroach sightings and infestation at dining/patio • Widespread renovation/construction causing noise and navigation problems",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "agua-caliente-resort-casino-spa-rancho-mirage",
+   "standout": "Beautiful rooms • Great location",
+   "watch_out": "Construction noise • Smoking in casino",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "terranea-resort",
+   "standout": "Great location for conference",
+   "watch_out": "Not enough staff at pool bar • Chaotic luggage transfers",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "the-us-grant-a-luxury-collection-hotel",
+   "standout": "Friendly staff • Beautiful lobby and bar area",
+   "watch_out": "Inconsistent room cleaning • Plumbing issues in the room",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "hotel-californian",
+   "standout": "Excellent central location • Stylish, recently renovated rooms",
+   "watch_out": "Value for money concerns / overpayment • Inconsistent staff friendliness and initiative",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "macarthur-place-hotel-spa",
+   "standout": "Friendly staff • Beautiful property",
+   "watch_out": "Housekeeping issues • Breakfast options limited",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "alila-napa-valley",
+   "standout": "Great service • Beautiful property",
+   "watch_out": "Impersonal guest experience • Missed hospitality touches",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "the-ritz-carlton-lake-tahoe",
+   "standout": "Exceptional frontline service (Joanna highlighted) • Thoughtful personalized touches (handwritten card, s’mores kit, bubble bath)",
+   "watch_out": "Inflexible reservation/cancellation policy (large $750 fee) • Management refusal to accommodate illness-driven changes",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "the-ritz-carlton-georgetown-washington-d-c",
+   "standout": "Great location • Friendly staff",
+   "watch_out": "Dated rooms • High price for value",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "the-st-regis-washington-d-c",
+   "standout": "Good location and design • Some initial service interactions were positive",
+   "watch_out": "Poor room quality • Unresponsive service team",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "waldorf-astoria-washington-dc",
+   "standout": "Exceptional, personalized service (multiple named staff praised) • Historic, architecturally striking building",
+   "watch_out": "Stairs to front entrance (access issue) • Long wait for room on arrival (reported 2+ hours)",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "camp-creek-inn",
+   "standout": "Excellent Service • Family Friendly Activities",
+   "watch_out": "",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "the-ritz-carlton-naples-tiburon",
+   "standout": "Great staff • Excellent amenities",
+   "watch_out": "Sewer leak in room • Service felt understaffed at times",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "waldorf-astoria-atlanta-buckhead",
+   "standout": "Exceptional, personalized service (multiple staff called out by name) • Clean and comfortable rooms",
+   "watch_out": "No outdoor pool or terrace (missed by some guests) • Bar/restaurant closes early (around 10pm)",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "inn-at-perry-cabin",
+   "standout": "Friendly staff • Beautiful location",
+   "watch_out": "Room cleanliness issues • Noise from exit door",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "wequassett-resort-and-golf-club",
+   "standout": "Great service • Beautiful property",
+   "watch_out": "Small reception area",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "encore-boston-harbor",
+   "standout": "Clean and beautiful hotel • Friendly guest services",
+   "watch_out": "Expensive pricing • Unfriendly drugstore cashier",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "mirbeau-inn-spa-plymouth",
+   "standout": "Good room quality • Great amenities",
+   "watch_out": "Management issues • Service inconsistencies",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "the-ritz-carlton-st-louis",
+   "standout": "Room was very spacious • Property was immaculate",
+   "watch_out": "Terrible customer service • Elevators smelled terrible",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "crockfords-las-vegas-lxr-hotels-resorts",
+   "standout": "Excellent cleanliness and well-maintained rooms • Spacious, luxurious rooms with great city/Strip views",
+   "watch_out": "Room service is difficult to reach — automated app makes personalized requests harder • Minimal EV charging availability",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "the-venetian-resort-las-vegas",
+   "standout": "Very clean rooms (many explicit praises) • Spacious rooms and comfortable beds",
+   "watch_out": "High resort fees and expensive parking/overall cost • Room service mistakes and some cold/wrong deliveries",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "conrad-new-york-downtown",
+   "standout": "Stunning river views (recommend booking river-facing room) • Prime central location near One World Trade Center/Battery Park",
+   "watch_out": "Confusing/limiting breakfast credit system • Occasional cleanliness issues (carpet stains reported)",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "the-dominick",
+   "standout": "Excellent Soho location • Spectacular views (Hudson River / Empire State Building)",
+   "watch_out": "Severe elevator delays (15–30+ minute waits) • Aging rooms/bathrooms and maintenance issues (closet doors, blinds)",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "mirbeau-inn-spa-rhinebeck",
+   "standout": "Friendly staff • Excellent spa services",
+   "watch_out": "Cleanliness issues • Room size and amenities complaints",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "mirbeau-inn-spa-skaneateles",
+   "standout": "Friendly staff • Beautiful property",
+   "watch_out": "Dark rooms • Hot tub maintenance",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "the-lodge-at-turning-stone-resort-casino",
+   "standout": "Comfortable bed • Great view",
+   "watch_out": "",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "the-charleston-place",
+   "standout": "Great location • Friendly and accommodating staff",
+   "watch_out": "Old facilities needing renovation • Loud HVAC system",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "the-joseph-a-luxury-collection-hotel-nashville",
+   "standout": "Friendly and helpful staff • Clean and comfortable rooms",
+   "watch_out": "",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "archer-hotel-austin",
+   "standout": "Excellent central location in The Domain (shops and restaurants within walking distance) • Friendly, helpful staff and attentive service (valet and front desk praised)",
+   "watch_out": "Noisy at night (guests reported noise until midnight) • Inconsistent and sometimes noisy housekeeping/service staff",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "the-ritz-carlton-dallas",
+   "standout": "Excellent service • Clean rooms",
+   "watch_out": "Food offerings could be improved",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "hotel-granduca-houston",
+   "standout": "Friendly and helpful staff • Clean and comfortable rooms",
+   "watch_out": "Slow service at breakfast • Limited amenities for the price",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "the-houstonian-hotel-club-spa",
+   "standout": "Great service • Beautiful grounds",
+   "watch_out": "",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "mokara-hotel-spa",
+   "standout": "Excellent River Walk location • Spacious, clean rooms with separate tub and shower",
+   "watch_out": "Inconsistent execution and follow-through (delayed check-in, luggage delays, missed housekeeping, lack of response to complaints) • Slow restaurant service (long waits for food)",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "the-chateaux-deer-valley",
+   "standout": "Beautiful, large property and attractive atmosphere • Exceptional, dedicated staff and concierge service (Temple, Patrick, Judy)",
+   "watch_out": "Opaque/expensive parking fees and add-ons (unexpected $40/night parking) • Small rooms (some guests) and outdated fixtures",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "waldorf-astoria-park-city",
+   "standout": "Comfortable, spacious rooms with high-end finishes mentioned (Mahogany accents, Viking appliances) • Multiple staff members singled out for excellent, attentive service (Oscar, Stacie, Bryan, Nathalie, Anna, and others)",
+   "watch_out": "Understaffing observed (staff moonlighting, role-shifting) leading to inconsistent service and slow room service • Deferred maintenance and exterior paint peeling",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "rusty-parrot-lodge-spa",
+   "standout": "Friendly staff • Immaculate cleanliness",
+   "watch_out": "",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  },
+  {
+   "property_id": "hoiana-hotel-suites",
+   "standout": "Excellent staff • Beautiful location",
+   "watch_out": "Poor breakfast value • Transport issues causing stress",
+   "source_note": "Nuitée Connect verified facilities & guest themes"
+  }
+ ],
+ "patch": [],
+ "delete": []
 }
