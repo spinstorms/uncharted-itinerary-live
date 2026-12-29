@@ -15,6 +15,8 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 ## Now
 
+- 2026-12-29 13:40 · Claude Code (Mac) "app main": DONE, released: photo of Blantyre (data/card-photo-overrides.json, data/hotel-gallery.json, assets/card-photos, assets/thumbs), was a hotel in New York
+
 - 2026-12-29 12:55 · Claude Code (Mac) "app main": DONE, released: card photo of The Manor House Castle Combe (data/card-photo-overrides.json, assets/card-photos), a wrong hotel in Wales
 
 - 2026-12-29 12:10 · Claude Code (Mac) "app main": DONE, released: award lists complete (scripts/award_gap.py, data/award-gap-2026-12*.json, property-corrections.json, hotel-gallery.json, year_insights.py)
