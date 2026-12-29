@@ -94,7 +94,7 @@ TILES = [
 
 def _tile(t: tuple[str, ...]) -> str:
     i, ios, android, name, line = t
-    img = lambda f, c: f'<img class="{c}" src="/assets/app-page/tiles/{f}.webp?v=2" width="960" height="768" loading="lazy" alt="">'
+    img = lambda f, c: f'<img class="{c}" src="/assets/app-page/tiles/{f}.webp?v=3" width="960" height="768" loading="lazy" alt="">'
     return f'<a class="pk-tile" href="/guide/#{i}">{img(ios, "i")}{img(android, "a")}<span><b>{esc(name)}</b>{esc(line)}</span></a>'
 
 
@@ -109,7 +109,7 @@ def _row(title: str, inner: str) -> str:
 def _shots(folder: str, rows: list[tuple[str, str]], full: bool = True) -> str:
     out = []
     for f, c in rows:
-        fig = f'<img src="/assets/app-page/{folder}/{f}?v=2" loading="lazy" alt="{esc(c)}"><figcaption>{esc(c)}</figcaption>'
+        fig = f'<img src="/assets/app-page/{folder}/{f}?v=3" loading="lazy" alt="{esc(c)}"><figcaption>{esc(c)}</figcaption>'
         out.append(f'<figure><a href="/assets/app-page/{folder}/full/{f[:-5]}.jpg" target="_blank" rel="noopener">{fig}</a></figure>' if full else f"<figure>{fig}</figure>")
     return f'<div class="pk-store">{"".join(out)}</div>'
 
@@ -392,7 +392,7 @@ def write_press(dist: Path, hotels: list[dict[str, Any]], template: str) -> list
         f'<h2>What it does</h2><div class="pk-tiles">{"".join(_tile(t) for t in TILES)}</div>'
         '<div class="pk-both"><section class="pk-ios">'
         "<h2>On iPhone</h2>"
-        f'<div class="pk-store">{"".join(f"<img src=/assets/app-page/store-next/{f}?v=2 width=720 height=1564 loading=lazy alt=\"{esc(c)}\">" for f, c in SHOTS_NEXT)}</div>'
+        f'<div class="pk-store">{"".join(f"<img src=/assets/app-page/store-next/{f}?v=3 width=720 height=1564 loading=lazy alt=\"{esc(c)}\">" for f, c in SHOTS_NEXT)}</div>'
         '</section><section class="pk-and">'
         "<h2 id=\"android\">On Android</h2>"
         f'<div class="pk-store">{"".join(f"<img src=/assets/app-page/store-next/{f}?v=1 width=720 height=1280 loading=lazy alt=\"{esc(c)}\">" for f, c in SHOTS_PLAY)}</div>'
