@@ -92,7 +92,7 @@ const KEEP = 4 * MIN, DAY_CAP = 450; // adsb.lol allows 500 requests a day for e
 /** one plane as the volunteer networks send it (the readsb format: adsb.lol and FlyItalyADSB) */
 function reads(x: any, now: number): Plane | null {
   if (typeof x?.lat !== "number" || typeof x.lon !== "number" || !((x.seen_pos ?? 999) < 300)) return null;
-  const ground = x.alt_baro === "ground", feet = ground ? 0 : x.alt_geom ?? x.alt_baro;
+  const ground = x.alt_baro === "ground", feet = ground ? 0 : x.alt_baro ?? x.alt_geom; // by air pressure, as pilots, Flightradar24 and our own height chart say it (AM 8: 36,000 ft against 34,200 by satellite, 29 Dec 2026)
   return {
     lat: x.lat, lng: x.lon, ground,
     altM: typeof feet === "number" ? Math.max(0, Math.round(feet * 0.3048)) : null,

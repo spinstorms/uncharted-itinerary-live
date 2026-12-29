@@ -146,6 +146,7 @@ async function refreshFromFlightData(row: Row): Promise<{ row: Row; alert?: { ti
 }
 
 // ---- N250 messaging Wi-Fi (Oliver 27 Dec 2026): where the plane is, how high and how fast, in every push while it is up.
+// The height is the one by air pressure, as pilots say it.
 // Free: our own plane-position answer (volunteer networks), never a paid look-up. Nothing about the plane's place is saved
 // with the phone's row; everyone on the same flight shares one look in a tick.
 type Facts = Record<string, unknown> | null;

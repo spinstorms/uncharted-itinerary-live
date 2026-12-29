@@ -8,6 +8,7 @@
 //   -> { status: "live", lat, lng, altM, kmh, track, ground, at, type, reg, trail: [[lat, lng], …] the line flown so far,
 //        profile: [[minutes since 1970, metres, km/h], …], name, built, and what the plane sends itself: callsign, squawk, mach, airKmh,
 //        outC, windFrom, windKmh, aimM, climbM, turn } or { status: "none" }
+//   altM is the height by air pressure (the flight level), as in profile
 //   GET ?mode=number&flight=QF1    everything free about a number, shown as soon as it is typed (no date needed)
 //   -> { status: "found", airline, from, to, now: null | { ground, altM, kmh, at, type, reg, on, done, left, gateAt } }
 //      on: it is on the from-to leg (a number can have two: QF1 goes on from Singapore to London)
