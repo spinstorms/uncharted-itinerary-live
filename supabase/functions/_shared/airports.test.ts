@@ -1,7 +1,7 @@
 // Run: deno test --no-check --allow-env supabase/functions/_shared/airports.test.ts   (nothing here goes online)
 import test from "node:test";
 import assert from "node:assert/strict";
-import { airportSays, fromHamburg, fromTelAviv, withAirports } from "./airports.ts";
+import { airportSays, fromGeneva, fromHamburg, fromTelAviv, withAirports } from "./airports.ts";
 
 // the airport's own example on the front page of portal.api.hamburg-airport.de, word for word but for the date
 const muc = {
@@ -71,9 +71,15 @@ async function ask(code: string, dir: "D" | "A", keys: Record<string, string>) {
   for (const k of ["HAMBURG_KEY", "GENEVA_KEY"]) keys[k] ? env.set(k, keys[k]) : env.delete(k);
   try { return { asked, says: await airportSays(code, "LH2084", dir, soon) }; } finally { globalThis.fetch = real; }
 }
-test("Hamburg: not asked without the key, nor for departures, and Geneva not at all", async () => {
-  for (const [c, d, k] of [["HAM", "A", {}], ["HAM", "D", { HAMBURG_KEY: "test" }], ["GVA", "A", { GENEVA_KEY: "test" }], ["GVA", "D", { GENEVA_KEY: "test" }]] as const) {
-    const r = await ask(c, d, k as any); assert.equal(r.says, null); assert.equal(r.asked.length, 0);
+test("Hamburg and Geneva: not asked without their key", async () => {
+  for (const c of ["HAM", "GVA"]) for (const d of ["A", "D"] as const) { const r = await ask(c, d, {}); assert.equal(r.says, null); assert.equal(r.asked.length, 0); }
+});
+test("Hamburg departures and Geneva: asked at the airport's own address, with the key only in the header", async () => {
+  const h = await ask("HAM", "D", { HAMBURG_KEY: "test" });
+  assert.deepEqual(h.asked, [{ url: "https://rest.api.hamburg-airport.de/v2/flights/departures", key: "test" }]);
+  for (const [d, w] of [["A", "Arrivals"], ["D", "Departures"]] as const) {
+    const g = await ask("GVA", d, { GENEVA_KEY: "test" }); assert.equal(g.asked.length, 1); assert.equal(g.asked[0].key, "test");
+    assert.match(g.asked[0].url, new RegExp(`^https://apim-nch-it-prd-apimv2\\.azure-api\\.net/ao/open/api/v1/Flights/${w}\\?dayOffset=[01]$`));
   }
 });
 test("Hamburg: landings are asked for once for everybody, with the key in the header and never in the address", async () => {
@@ -83,9 +89,27 @@ test("Hamburg: landings are asked for once for everybody, with the key in the he
   assert.equal((await ask("HAM", "A", { HAMBURG_KEY: "test" })).asked.length, 0);
 });
 
-// ---- departures, switched off: field names from saved answers other people published, not from the airport's own documentation ----
-test("Hamburg departures: read, for the day they are switched on", () => {
+// ---- departures: the portal lists no field names, so they come from saved answers other people published ----
+test("Hamburg departures: terminal, timetable and a new time", () => {
   const row = { plannedDepartureTime: "2026-12-17T22:05:00.000+01:00[Europe/Berlin]", expectedDepartureTime: "2026-12-17T22:20:00.000+01:00[Europe/Berlin]", departureTerminal: "1", flightnumber: "LH 2085", flightStatusDeparture: "DEP", cancelled: false, diverted: false };
   const s = fromHamburg([row], "LH2085", "D", due, before)!;
   assert.equal(s.scheduled, "2026-12-17T22:05"); assert.equal(s.estimated, "2026-12-17T22:20"); assert.equal(s.terminal, "1"); assert.equal(s.done, undefined);
+});
+
+const gva = (dir: "D" | "A", more: object = {}, end: object = {}) => ({ flightStatus: "Scheduled", isCanceled: false, flightNumber: { airlineCode: "LX", trackNumber: "0354", suffix: "" }, codeShares: [{ airlineCode: "LH", trackNumber: "5740", suffix: "" }],
+  [dir === "D" ? "departure" : "arrival"]: { scheduled: "2026-12-17T10:00:00Z", terminal: "1", ...end }, ...more });
+const gdue = Date.parse("2026-12-17T10:00:00Z");
+test("Geneva departures: gate, desks, terminal and a new time, UTC turned into the airport's clock", () => {
+  const s = fromGeneva([gva("D", {}, { publishedGate: "A3", publishedEstimated: "2026-12-17T10:20:00", checkInInfo: { checkInRange: "40-46" } })], "LX354", "D", gdue)!;
+  assert.equal(s.scheduled, "2026-12-17T11:00"); assert.equal(s.estimated, "2026-12-17T11:20"); assert.equal(s.gate, "A3"); assert.equal(s.desks, "40-46"); assert.equal(s.terminal, "1"); assert.equal(s.done, undefined);
+});
+test("Geneva landings: belt and landed, also by the number of a partner airline", () => {
+  const s = fromGeneva([gva("A", { flightStatus: "Landed" }, { actual: "2026-12-17T09:55:00Z", baggageClaim: { carousel: "5" } })], "LH5740", "A", gdue)!;
+  assert.equal(s.belt, "5"); assert.equal(s.done, "2026-12-17T10:55"); assert.equal(s.estimated, undefined);
+});
+test("Geneva: cancelled only by its status word; diverted, another day or a broken answer say nothing", () => {
+  assert.equal(fromGeneva([gva("D", { flightStatus: "Cancelled", isCanceled: true })], "LX354", "D", gdue)!.cancelled, true);
+  assert.equal(fromGeneva([gva("D", { flightStatus: "Diverted", isCanceled: true })], "LX354", "D", gdue), null);
+  assert.equal(fromGeneva([gva("D")], "LX354", "D", gdue + 24 * 3600_000), null);
+  for (const v of [null, {}, [], [null], [{}]]) assert.equal(fromGeneva(v as any, "LX354", "D", gdue), null);
 });

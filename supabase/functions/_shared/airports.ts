@@ -13,15 +13,15 @@
 //              terminal, desks and times. It has no gates and no belts
 //   Lyon       (LYS) Aéroports de Lyon's list on the city's open data site, free, Licence Mobilités (name the source); the login
 //              LYON_USER and LYON_PASSWORD are Supabase secrets, and without them it is left out. New every minute or so
-//   Hamburg    (HAM) landings only for now: the airport's free Open API, two days back and one ahead, Creative Commons BY-ND 4.0
+//   Hamburg    (HAM) both ways: the airport's free Open API, two days back and one ahead, Creative Commons BY-ND 4.0
 //              (name the source, never change their data); the key HAMBURG_KEY is a Supabase secret, and without it it is left out.
 //              It has the terminal, the timetable and a new time. It has no gate, no desks and no belt
-//   Geneva     (GVA) NOT asked: the key GENEVA_KEY is saved, but the names of the fields can only be read signed in at
-//              portal.api.gva.ch (Airport Operations Open API, "P1: Discovery api ticket", at most 10 looks a minute). Never a guess
+//   Geneva     (GVA) the airport's free Airport Operations Open API, today and seven days ahead, ten looks a minute at most; the key
+//              GENEVA_KEY is a Supabase secret, and without it it is left out. Terminal, gate, desks, belt and times
 // and FAA NAS Status: delays for a whole American airport, with the reason. That is never said to be about one flight.
 const MIN = 60_000;
 export type Says = {
-  /** who says so */ by: "Avinor" | "Taoyuan Airport" | "Amsterdam Airport" | "Finavia" | "Swedavia" | "Israel Airports Authority" | "Lyon Airport" | "Hamburg Airport" | "Air France" | "KLM"; url: string;
+  /** who says so */ by: "Avinor" | "Taoyuan Airport" | "Amsterdam Airport" | "Finavia" | "Swedavia" | "Israel Airports Authority" | "Lyon Airport" | "Hamburg Airport" | "Geneva Airport" | "Air France" | "KLM"; url: string;
   gate?: string; belt?: string; terminal?: string; /** check-in desks */ desks?: string;
   /** airport's own clock, "2026-12-27T14:05" */ scheduled?: string; /** a new time */ estimated?: string; /** left, or landed */ done?: string;
   cancelled?: boolean;
@@ -222,10 +222,8 @@ export function fromLyon(list: any[], flight: string, dir: "D" | "A", dueMs: num
 }
 
 // ---- Hamburg: one list for a direction, times with their offset and the zone's name behind, "2019-12-17T22:05:00.000+01:00[Europe/Berlin]" ----
-// Landings: the address and the fields are on the front page of portal.api.hamburg-airport.de. Departures: their address and fields
-// are only shown signed in, so they are read here as other people's saved answers have them, and stay off until someone has checked
-// them there. The status words (ONB, TFO, DEP and more) are explained nowhere public: they are never used, so never "left" or "landed"
-const HAM_ASKS: Record<"D" | "A", boolean> = { A: true, D: false };
+// Landings: the address and the fields are on the front page of portal.api.hamburg-airport.de. Departures: the address was
+// checked signed in on 29 Dec 2026; the portal lists no fields, so a flight is only told when its answer has the names read here. The status words (ONB, TFO, DEP and more) are explained nowhere public: they are never used, so never "left" or "landed"
 export function fromHamburg(list: any[], flight: string, dir: "D" | "A", dueMs: number, now = Date.now()): Says | null {
   const ZONE = "Europe/Berlin", out = dir === "D", at = (v: number) => (Number.isFinite(v) ? clock(v, ZONE) : undefined);
   const ms = (v: unknown) => { const t = String(v ?? "").replace(/\[.*$/, ""); return /T\d\d:\d\d.*(Z|[+-]\d\d:\d\d)$/.test(t) ? Date.parse(t) : NaN; };
@@ -240,6 +238,25 @@ export function fromHamburg(list: any[], flight: string, dir: "D" | "A", dueMs: 
     by: "Hamburg Airport", url: "https://www.hamburg-airport.de/en", thin: true, terminal: String((out ? f.departureTerminal : f.arrivalTerminal) ?? "").trim() || undefined, scheduled: at(due),
     // a new time already gone by is no longer news: without the status words nobody can say whether it landed then
     estimated: soon > now && Math.abs(soon - due) > MIN ? at(soon) : undefined,
+  };
+}
+
+// ---- Geneva: one list for a direction and a UTC day, every time in UTC. Fields as its own portal gives them (29 Dec 2026) ----
+export function fromGeneva(list: any[], flight: string, dir: "D" | "A", dueMs: number): Says | null {
+  const out = dir === "D", at = (v: number) => (Number.isFinite(v) ? clock(v, "Europe/Zurich") : undefined);
+  const ms = (v: unknown) => { const t = String(v ?? ""); return /T\d\d:\d\d/.test(t) ? Date.parse(/(Z|[+-]\d\d:\d\d)$/.test(t) ? t : `${t}Z`) : NaN; };
+  const txt = (v: unknown) => String(v ?? "").trim() || undefined;
+  const names = (f: any) => [f?.flightNumber, ...(f?.codeShares ?? [])].filter(Boolean).map((n: any) => same(`${n.airlineCode ?? ""}${n.trackNumber ?? ""}${n.suffix ?? ""}`));
+  const x = (Array.isArray(list) ? list : []).filter((f) => names(f).includes(same(flight))).map((f) => ({ f, due: ms(out ? f.departure?.scheduled : f.arrival?.scheduled) }))
+    .filter((r) => Math.abs(r.due - dueMs) <= 6 * 60 * MIN).sort((a, b) => Math.abs(a.due - dueMs) - Math.abs(b.due - dueMs))[0];
+  // "isCanceled" is also true for a diverted flight: only its status word says cancelled. Diverted: the other data tells that story
+  const status = String(x?.f.flightStatus ?? "");
+  if (!x || /^(deleted|diverted)$/i.test(status) || (x.f.isCanceled && !/^cancell?ed$/i.test(status))) return null;
+  const { f, due } = x, e = (out ? f.departure : f.arrival) ?? {}, cancelled = /^cancell?ed$/i.test(status) || undefined;
+  const done = cancelled ? NaN : ms(e.actual), soon = ms(out ? e.publishedEstimated ?? e.estimated : e.latestKnownTimeOfArrival ?? e.estimated);
+  return {
+    by: "Geneva Airport", url: "https://www.gva.ch/en", gate: txt(out ? e.publishedGate : e.gate), terminal: txt(e.terminal), desks: out ? txt(e.checkInInfo?.checkInRange) : undefined, belt: out ? undefined : txt(e.baggageClaim?.carousel),
+    scheduled: at(due), estimated: !cancelled && !Number.isFinite(done) && Math.abs(soon - due) > MIN ? at(soon) : undefined, done: at(done), cancelled,
   };
 }
 
@@ -280,8 +297,14 @@ export async function airportSays(code: string | null | undefined, flight: strin
       const pass = btoa(String.fromCharCode(...new TextEncoder().encode(ly.join(":"))));
       return fromLyon(await keep(`LYS ${dir}`, 3, async () => JSON.parse(await text(`https://data.grandlyon.com/fr/datapusher/ws/rdata/adl_aeroport_lyon.adlvoloperationnel${dir === "D" ? "depart" : "arrivee"}/all.json?maxfeatures=1000&start=1`, "utf-8", 9000, { Authorization: `Basic ${pass}`, Accept: "application/json" }))?.values ?? []), flight, dir, dueMs);
     }
-    const hh = code === "HAM" && HAM_ASKS[dir] ? Deno.env.get("HAMBURG_KEY")?.trim() : "";
+    const hh = code === "HAM" ? Deno.env.get("HAMBURG_KEY")?.trim() : "";
     if (hh) return fromHamburg(await keep(`HAM ${dir}`, 5, async () => JSON.parse(await text(`https://rest.api.hamburg-airport.de/v2/flights/${dir === "D" ? "departures" : "arrivals"}`, "utf-8", 7000, { "Ocp-Apim-Subscription-Key": hh, Accept: "application/json" }))), flight, dir, dueMs);
+    const ge = code === "GVA" ? Deno.env.get("GENEVA_KEY")?.trim() : "";
+    if (ge) {
+      const day = Math.floor(dueMs / 86400_000) - Math.floor(Date.now() / 86400_000); // its days are UTC days, and it has none that have gone
+      if (day < 0) return null;
+      return fromGeneva(await keep(`GVA ${dir} ${new Date(dueMs).toISOString().slice(0, 10)}`, 3, async () => JSON.parse(await text(`https://apim-nch-it-prd-apimv2.azure-api.net/ao/open/api/v1/Flights/${dir === "D" ? "Departures" : "Arrivals"}?dayOffset=${day}`, "utf-8", 9000, { "Ocp-Apim-Subscription-Key": ge, Accept: "application/json" }))), flight, dir, dueMs);
+    }
     if (code === "TLV") {
       const q = new URLSearchParams({ resource_id: "e83f763b-b7d7-479e-b172-ae981ddc6de5", limit: "5000", filters: JSON.stringify({ CHAORD: dir }), fields: "CHOPER,CHFLTN,CHSTOL,CHPTOL,CHAORD,CHTERM,CHCINT,CHRMINE" });
       return fromTelAviv(await keep(`TLV ${dir}`, 8, async () => JSON.parse(await text(`https://data.gov.il/api/3/action/datastore_search?${q}`))?.result?.records ?? []), flight, dir, dueMs);
