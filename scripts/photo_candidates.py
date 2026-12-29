@@ -64,6 +64,29 @@ def main() -> int:
             sheet.save(out / f"cur-{sidx // per:02d}.jpg", quality=60)
         (out / "index.json").write_text(json.dumps(order), encoding="utf-8")
         return 0
+    if "--all" in sys.argv:  # every LiteAPI photo of each hotel on numbered sheets (free: never asks Google)
+        from PIL import ImageDraw
+        out.mkdir(parents=True, exist_ok=True)
+        for pid in ids:
+            d = json.loads(get(f"https://api.liteapi.travel/v3.0/data/hotel?hotelId={urllib.parse.quote((hs.get(pid) or {})['nuiteeHotelId'])}",
+                               {"X-API-Key": lk, "Accept": "application/json"}))["data"]
+            imgs = [i for i in d.get("hotelImages") or [] if isinstance(i, dict)]
+            index[pid] = [{"url": i.get("urlHd") or i.get("url"), "caption": i.get("caption") or ""} for i in imgs]
+            for s0 in range(0, len(imgs), 30):
+                sheet = Image.new("RGB", (5 * 300, 6 * 216), "white")
+                dr = ImageDraw.Draw(sheet)
+                for k, i in enumerate(index[pid][s0:s0 + 30]):
+                    try:
+                        im = Image.open(io.BytesIO(get(i["url"], {"User-Agent": "Mozilla/5.0"}))).convert("RGB")
+                        i["w"], i["h"] = im.size
+                        im.thumbnail((294, 200))
+                        sheet.paste(im, ((k % 5) * 300, (k // 5) * 216))
+                    except Exception as e:  # noqa: BLE001
+                        print(pid, s0 + k, e)
+                    dr.text(((k % 5) * 300 + 2, (k // 5) * 216 + 202), f"{s0 + k} {i['caption'][:40]}", fill="black")
+                sheet.save(out / f"all-{pid}-{s0 // 30:02d}.jpg", quality=75)
+        (out / "index.json").write_text(json.dumps(index, indent=1, ensure_ascii=False), encoding="utf-8")
+        return 0
     if "--best" in sys.argv:  # top 3 overview-looking LiteAPI photos per hotel, as review sheets
         from PIL import ImageDraw
         GOOD = ("aerial", "exterior", "building", "facade", "view from property", "beach", "property grounds", "garden",
