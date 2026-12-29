@@ -15,6 +15,8 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 ## Now
 
+- 2026-12-29 12:55 · Claude Code (Mac) "app main": DONE, released: card photo of The Manor House Castle Combe (data/card-photo-overrides.json, assets/card-photos), a wrong hotel in Wales
+
 - 2026-12-29 12:10 · Claude Code (Mac) "app main": DONE, released: award lists complete (scripts/award_gap.py, data/award-gap-2026-12*.json, property-corrections.json, hotel-gallery.json, year_insights.py)
 - 2026-12-29 01:00 · Claude Code (Mac) "share cards helper": DONE, files free (2026-12-29, commits 2bc6bc9c and 9d32d32b, live) assets/stayodds-share-card.js, assets/stayodds-insights-share.js, scripts/insights_template.html (charts cut off on phones), the share card version numbers in assets/compare.js, stayodds-src/compare/index.html, scripts/build_stayodds_site.py, scripts/build_stayodds_domain.py (share-facts only)
 - 2026-12-29 · Claude Code (Mac) "press emails": DONE, released: new Apple pictures on /press and /guide (assets/app-page/guide-182, store-next, tiles, assets/press), captions and button names to match the app
