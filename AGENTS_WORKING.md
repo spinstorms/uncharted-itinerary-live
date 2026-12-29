@@ -210,3 +210,5 @@ Compare in the share card layout shipped OTA (Mac Claude, 24 Dec)
 - 2026-12-29 05:09 · Claude Code (Mac) "app main": DONE, released: scripts/fill_hotel_local_names.py, data/hotel-local-names*.json (a taxi address only uses the road the map gives for the hotel itself), data/pin-overrides.json (35 pins)
 
 - 2026-12-29 11:10 · Claude Code (Mac) "app main": DONE, released: data/hotel-logos*.json, assets/hotel-logos (203 wrong or empty logos off), scripts/find_hotel_logos.py and fetch_listed_logos.py (refuse badges and empty pictures)
+
+- 2026-12-29 12:26 · Claude Code (Mac) "app main": DONE, released: scripts/build_stayodds_site.py (awards_as_on_site), data/app-tables.json, data/data-version.json: the apps now get every award the website shows

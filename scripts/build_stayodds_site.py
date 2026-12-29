@@ -625,6 +625,22 @@ def _with_editorial_overlay(table: str, rows: list[dict[str, Any]], select: str)
     return out
 
 
+def awards_as_on_site(rows: list[dict[str, Any]], directory: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    """The apps' award rows, with every award the website shows for a hotel. A duplicate's awards move to the hotel it was
+    merged into on the site only, so 24 hotels (Le Royal Monceau, La Bastide de Gordes...) missed 28 awards in the apps."""
+    have = {(r.get("property_id"), r.get("label")) for r in rows}
+    extra = []
+    for h in directory:
+        for a in h.get("officialAwards") or []:
+            key = (h.get("id"), a.get("label"))
+            if not a.get("label") or key in have:
+                continue
+            have.add(key)
+            extra.append({"id": f"site-{key[0]}-{len(extra)}", "property_id": key[0], "award_body": a.get("awardBody"), "label": a["label"],
+                          "award_year": a.get("year"), "normalized_100": a.get("normalized100"), "source_url": a.get("sourceUrl")})
+    return rows + extra
+
+
 def sb_get_all(sb_url: str, key: str, table: str, select: str = "*") -> list[dict[str, Any]]:
     rows = _sb_get_all_cached(sb_url, key, table, select)
     if table == "editorial_ratings":
@@ -4338,6 +4354,8 @@ def main() -> None:
         for _t in _need:
             if _t != "properties":
                 _APP_TABLES[_t] = [r for r in _APP_TABLES[_t] if r.get("property_id") in _site_ids]
+        # 29 Dec 2026: the awards of a duplicate that was merged into its hotel are on the site, and were cut off the apps
+        _APP_TABLES["official_awards"] = awards_as_on_site(_APP_TABLES["official_awards"], directory)
         # Oliver 25 Dec 2026: a corrected stay (e.g. The Sebali's full video in place of its Short) reaches the apps too
         _APP_TABLES["first_hand_reviews"] = [_corr("first_hand_reviews", r, r["property_id"]) for r in _APP_TABLES["first_hand_reviews"]]
         _APP_TABLES["property_facts"] = [_corr("property_facts", r, r["property_id"]) for r in _APP_TABLES["property_facts"]]
