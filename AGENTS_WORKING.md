@@ -15,8 +15,6 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 ## Now
 
-- 2026-12-29 22:35 · Claude Code (Mac) "press emails": every page type on stayodds.com in the app's look (not the hotel pages). scripts/site_look.py (new), build_best_pages.py, build_matchups.py, build_award_lists.py, build_collections.py (headers, destinations index), build_holidays.py, build_credits.py, build_perks_page.py, build_press.py (header), build_stayodds_trust_pages.py, write_404_page in build_stayodds_domain.py, destination guides in build_stayodds_site.py, stayodds-src/ join, link, vote, app, rate-scout, connect, hotels, brands
-
 - 2026-12-29 13:40 · Claude Code (Mac) "app main": DONE, released: photo of Blantyre (data/card-photo-overrides.json, data/hotel-gallery.json, assets/card-photos, assets/thumbs), was a hotel in New York
 
 - 2026-12-29 12:55 · Claude Code (Mac) "app main": DONE, released: card photo of The Manor House Castle Combe (data/card-photo-overrides.json, assets/card-photos), a wrong hotel in Wales
@@ -72,6 +70,7 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 ## Done
 - 2026-12-29 · Claude Code (Mac) "connector 1.2.0": DONE. StayOdds connector 1.2.0 and the stayodds-card function are live; daily job mcp-connector-data.yml. Details in PROJECT_HANDOFF.md.
+- 2026-12-29 · Claude Code (Mac) "press emails": DONE, live: every page type on stayodds.com in the app's look. Shared pieces are in scripts/site_look.py (photo header, tile, pair) and the "Pages" part of assets/stayodds-tiles.css; header photos in assets/pages/
 - 2026-12-25 08:20 · Claude Code (Mac) "payment check": DONE. flight-plus, flight-status and live-activity-push are on Supabase (5c0efa8b). Paywall still off; monthly lookup limits stay at 95 and 195 while it is off. Android selling still needs the secret PLAY_BILLING_SA_JSON from Oliver.
 - 2026-12-25 04:15 · Claude Code (Mac) "next build 1.7.0": DONE. 1.7.1 is on TestFlight and Google's testing tracks (phone and Wear), fixes sent over the air, guide updated. 25 Dec 13:50: iPhone 1.7.1 (build 90) sent to App Store review; Passport sync and white flight lines sent over the air. Google production untouched. Files free.
 - 2026-12-25 01:25 · Claude Code (Mac) "website parity": done. Compare map and cards, Around the hotel, Higher or Lower, Did you mean, prices for your dates on the /hotels/ map.
