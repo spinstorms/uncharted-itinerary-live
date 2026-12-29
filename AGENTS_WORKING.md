@@ -202,3 +202,5 @@ Compare in the share card layout shipped OTA (Mac Claude, 24 Dec)
 - 2026-12-28 06:20 · Claude Code (Mac) "app main": released. Photo tiles on home, hotel page, lists, Top 10, Compare and Insights (assets/stayodds-tiles.*, scripts/build_home.py, data/logo-plates.json); 130 wrong videos out
 - 2026-12-28 11:05 · Claude Code (Mac) "app main": daily free price search (scripts/price_keepup.py, .github/workflows/price-keepup.yml), charts from 16 weeks (price_year_build.py, assets/stayodds-price-year.js), 10 pins and 7 price IDs corrected (pin-overrides, property-corrections, live-rate-coverage). DONE, released
 - 2026-12-28 18:50 · Claude Code (Mac) "app main": DONE, released: Recommended only counts stays (scripts/score_logo.py STAYED), list photos use the chosen cover (build_award_lists.py), gallery clean-up (data/hotel-gallery.json), EDITION review, satellite credit. released
+
+- 2026-12-29 · Claude Code (Mac) "app main": DONE, released: Time Out stars counted as a critic for 13 hotels (data/editorial-overlay.json, Oliver yes 29 Dec); rebuild-site-data run follows
