@@ -15,7 +15,6 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 ## Now
 
-- 2026-12-29 02:30 · Claude Code (Mac) "connector 1.2.0": StayOdds connector: supabase/functions/stayodds-mcp/*, new scripts/mcp_*.py|mjs, data/mcp/*, assets/insight-cards/*, .github/workflows/mcp-*.yml, stayodds-src/connect (tool list only)
 - 2026-12-29 01:00 · Claude Code (Mac) "share cards helper": DONE, files free (2026-12-29, commits 2bc6bc9c and 9d32d32b, live) assets/stayodds-share-card.js, assets/stayodds-insights-share.js, scripts/insights_template.html (charts cut off on phones), the share card version numbers in assets/compare.js, stayodds-src/compare/index.html, scripts/build_stayodds_site.py, scripts/build_stayodds_domain.py (share-facts only)
 - 2026-12-29 · Claude Code (Mac) "press emails": DONE, released: new Apple pictures on /press and /guide (assets/app-page/guide-182, store-next, tiles, assets/press), captions and button names to match the app
 
@@ -65,6 +64,7 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 
 ## Done
+- 2026-12-29 · Claude Code (Mac) "connector 1.2.0": DONE. StayOdds connector 1.2.0 and the stayodds-card function are live; daily job mcp-connector-data.yml. Details in PROJECT_HANDOFF.md.
 - 2026-12-25 08:20 · Claude Code (Mac) "payment check": DONE. flight-plus, flight-status and live-activity-push are on Supabase (5c0efa8b). Paywall still off; monthly lookup limits stay at 95 and 195 while it is off. Android selling still needs the secret PLAY_BILLING_SA_JSON from Oliver.
 - 2026-12-25 04:15 · Claude Code (Mac) "next build 1.7.0": DONE. 1.7.1 is on TestFlight and Google's testing tracks (phone and Wear), fixes sent over the air, guide updated. 25 Dec 13:50: iPhone 1.7.1 (build 90) sent to App Store review; Passport sync and white flight lines sent over the air. Google production untouched. Files free.
 - 2026-12-25 01:25 · Claude Code (Mac) "website parity": done. Compare map and cards, Around the hotel, Higher or Lower, Did you mean, prices for your dates on the /hotels/ map.
