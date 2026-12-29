@@ -489,7 +489,20 @@
         "u": "https://riadfes.com/_novaimg/4631616-1447558_240_0_4264_3200_1200_900.jpg",
         "c": "Restaurant"
       }
-    ]
+    ],
+    "casa-brera": "https://marriott.scene7.com/is/image/marriotts7prod/lc-milcb-facade-31337:Wide-Hor?wid=2400&fit=constrain",
+    "marriott-riyadh-dq": "https://marriott.scene7.com/is/image/marriotts7prod/mc-ruhdq-exterior--day-time-10541:Wide-Hor?wid=2400&fit=constrain",
+    "capella-at-galaxy-macau": "https://capellahotels.com/assets/img/site_images/macau/CPMAC_4BedrmPenthouse-resize.jpg",
+    "old-edwards-inn": "https://symphony.cdn.tambourine.com/old-edwards-inn/media/oldedwardsinn-gallery-32-67eed1660270e.jpg",
+    "royal-hideaway-corales-beach": "https://static-dm.barcelo.com/is/image/barcelo/CORALES_2023_177-1:Landscape?wid=2400",
+    "the-inn-club-at-harbour-town": "https://www.seapines.com/sites/default/files/styles/hero_desktop/public/media/images/Inn%20%26%20Club%20main%20nav%20%281%29.jpeg",
+    "the-palazzo": "https://www.venetianlasvegas.com/adobe/dynamicmedia/deliver/dm-aid--ddf664a7-833c-4425-987d-4b4e315a781b/palazzo-pool-gr2024.jpg",
+    "conrad-singapore-orchard": "https://assets.hiltonstatic.com/hilton-asset-cache/image/upload/c_fill,w_1920,h_1080,q_70,f_auto,g_auto/Imagery/Property%20Photography/Conrad/S/SINODCI/SINOD_PoolExterior_03.jpg",
+    "anantara-hua-hin": "https://assets.anantara.com/image/upload/q_auto,f_auto,c_limit,w_1920/media/minor/anantara/images/anantara-hua-hin-resort/gallery/accom/new-2025/resort-overview-1920-x-1037.png",
+    "casa-velas": "https://assets.milestoneinternet.com/grand-velas-parent/casa-velas/hotel-cv/motor-lobby-velas-velas-resorts.jpg",
+    "octola": "https://octola.com/wp-content/uploads/2025/08/Octola_website_ENTRY_16x9.jpg",
+    "the-oberoi-new-delhi": "https://www.oberoihotels.com/-/media/oberoi-hotel/the-oberoi-new-delhi/tondelhi_25july24/gallery/desktop__fullsize_1640x1292/08.jpg",
+    "paiza-grand": "https://assets.sandsresortsmacao.cn/content/londonermacao/hotels/londoner-grand/hotel-pools/2025/LG-Reign_2000x666_1.jpg"
   },
   "galleries": {
     "aluka-bingin": [
@@ -4206,6 +4219,436 @@
       {
         "u": "https://www.foyerslodge.co.uk/_webedit/cached-images/121.jpg",
         "c": "Room"
+      }
+    ],
+    "casa-brera": [
+      {
+        "u": "https://marriott.scene7.com/is/image/marriotts7prod/lc-milcb-facade-31337:Wide-Hor?wid=2400&fit=constrain",
+        "c": "Building from above"
+      },
+      {
+        "u": "https://marriott.scene7.com/is/image/marriotts7prod/lc-milcb-hotel-front-entranc-20578-32213:Wide-Hor?wid=2400&fit=constrain",
+        "c": "Garden entrance"
+      },
+      {
+        "u": "https://marriott.scene7.com/is/image/marriotts7prod/ak-milak-milanese-suite-terrace-41156:Wide-Hor?wid=2400&fit=constrain",
+        "c": "Suite terrace"
+      },
+      {
+        "u": "https://marriott.scene7.com/is/image/marriotts7prod/ak-milak-brera-suite-terrace-25530:Wide-Hor?wid=2400&fit=constrain",
+        "c": "Suite terrace"
+      },
+      {
+        "u": "https://marriott.scene7.com/is/image/marriotts7prod/ak-milak-etereo-skybar-41263:Wide-Hor?wid=2400&fit=constrain",
+        "c": "Rooftop bar"
+      },
+      {
+        "u": "https://marriott.scene7.com/is/image/marriotts7prod/ak-milak-living-external-terrace-13222:Wide-Hor?wid=2400&fit=constrain",
+        "c": "Garden terrace"
+      },
+      {
+        "u": "https://marriott.scene7.com/is/image/marriotts7prod/lc-milcb-overview-premier-room-42521:Wide-Hor?wid=2400&fit=constrain",
+        "c": "Room"
+      },
+      {
+        "u": "https://marriott.scene7.com/is/image/marriotts7prod/lc-milcb-overview-junior-suite-21005:Wide-Hor?wid=2400&fit=constrain",
+        "c": "Junior suite"
+      }
+    ],
+    "marriott-riyadh-dq": [
+      {
+        "u": "https://marriott.scene7.com/is/image/marriotts7prod/mc-ruhdq-exterior--day-time-10541:Wide-Hor?wid=2400&fit=constrain",
+        "c": "Front by day"
+      },
+      {
+        "u": "https://marriott.scene7.com/is/image/marriotts7prod/ruhdq-pool-0940:Wide-Hor?wid=2400&fit=constrain",
+        "c": "Pool and building"
+      },
+      {
+        "u": "https://marriott.scene7.com/is/image/marriotts7prod/mc-ruhdq-outdoor-swimming-11627-14469:Wide-Hor?wid=2400&fit=constrain",
+        "c": "Pool and building"
+      },
+      {
+        "u": "https://marriott.scene7.com/is/image/marriotts7prod/mc-ruhdq-lobby-lounge-15139:Wide-Hor?wid=2400&fit=constrain",
+        "c": "Lobby lounge"
+      },
+      {
+        "u": "https://marriott.scene7.com/is/image/marriotts7prod/mc-ruhdq-deluxe-room---king-17891-66535:Wide-Hor?wid=2400&fit=constrain",
+        "c": "Deluxe room"
+      },
+      {
+        "u": "https://marriott.scene7.com/is/image/marriotts7prod/mc-ruhdq-royal-suite-room-41679:Wide-Hor?wid=2400&fit=constrain",
+        "c": "Royal suite bedroom"
+      },
+      {
+        "u": "https://marriott.scene7.com/is/image/marriotts7prod/mc-ruhdq-royal-suite-living-25884-12379:Wide-Hor?wid=2400&fit=constrain",
+        "c": "Royal suite living room"
+      },
+      {
+        "u": "https://marriott.scene7.com/is/image/marriotts7prod/mc-ruhdq--goji-kitchen-20168:Wide-Hor?wid=2400&fit=constrain",
+        "c": "Goji Kitchen"
+      }
+    ],
+    "aurora-safari-camp": [
+      {
+        "u": "https://www.aurorasafaris.com/wp-content/uploads/Tipi-Cabin.jpg",
+        "c": "Tipi cabin in the snow"
+      },
+      {
+        "u": "https://www.aurorasafaris.com/wp-content/uploads/Dining-Cabin.jpg",
+        "c": "Dining cabin in the forest"
+      },
+      {
+        "u": "https://www.aurorasafaris.com/wp-content/uploads/Cone-Room-by-Thomas-Jonsson.jpg",
+        "c": "Cone room with glass"
+      },
+      {
+        "u": "https://www.aurorasafaris.com/wp-content/uploads/Tipi-Cabin-by-Thomas-Jonsson.jpg",
+        "c": "Tipi cabin inside"
+      },
+      {
+        "u": "https://www.aurorasafaris.com/wp-content/uploads/Credit-Asaf-Kliger-01.jpg",
+        "c": "Glass room"
+      },
+      {
+        "u": "https://www.aurorasafaris.com/wp-content/uploads/Aurora-Safari-Camp-Winter.jpg",
+        "c": "Snowy forest from above"
+      }
+    ],
+    "capella-at-galaxy-macau": [
+      {
+        "u": "https://capellahotels.com/assets/img/site_images/macau/CPMAC_4BedrmPenthouse-resize.jpg",
+        "c": "Penthouse pool at dusk"
+      },
+      {
+        "u": "https://capellahotels.com/assets/img/site_images/macau/One_Bedroom_Suite-tna.jpg",
+        "c": "Suite living room"
+      },
+      {
+        "u": "https://capellahotels.com/assets/img/site_images/macau/Two_Bedroom_Suite-tna.jpg",
+        "c": "Suite bedroom"
+      },
+      {
+        "u": "https://capellahotels.com/assets/img/site_images/macau/IMG_0959-2_%281%29.jpg",
+        "c": "Bedroom"
+      },
+      {
+        "u": "https://capellahotels.com/assets/img/site_images/macau/Two_Bedroom_Capella_Penthouse.jpg",
+        "c": "Penthouse bedroom"
+      },
+      {
+        "u": "https://capellahotels.com/assets/img/site_images/macau/Estuary_by_Vicky_Cheng-01.jpg",
+        "c": "Restaurant"
+      }
+    ],
+    "old-edwards-inn": [
+      {
+        "u": "https://symphony.cdn.tambourine.com/old-edwards-inn/media/oldedwardsinn-gallery-32-67eed1660270e.jpg",
+        "c": "Pool and grounds from above"
+      },
+      {
+        "u": "https://symphony.cdn.tambourine.com/old-edwards-inn/media/oldedwardsinnandspa-gallery-11-6827b5728c458.jpg",
+        "c": "Historic brick inn with flower balconies"
+      },
+      {
+        "u": "https://symphony.cdn.tambourine.com/old-edwards-inn/media/oldedwardsinn-gallery-14-67eed114e9e75.jpg",
+        "c": "Cottages"
+      },
+      {
+        "u": "https://symphony.cdn.tambourine.com/old-edwards-inn/media/oldedwardsinn-gallery-6-67eed1043df09.jpg",
+        "c": "Bedroom"
+      },
+      {
+        "u": "https://symphony.cdn.tambourine.com/old-edwards-inn/media/oldedwardsinn-gallery-5-67eed101bde3a.jpg",
+        "c": "Suite living room"
+      },
+      {
+        "u": "https://symphony.cdn.tambourine.com/old-edwards-inn/media/oei-hickory-pool-2405-edit-web-resized-6ad12a7b9a59d.jpg",
+        "c": "Pool at dusk"
+      },
+      {
+        "u": "https://symphony.cdn.tambourine.com/old-edwards-inn/media/oldedwardsinn-gallery-11-67eed10ee73f9.jpg",
+        "c": "Terrace tables"
+      },
+      {
+        "u": "https://symphony.cdn.tambourine.com/old-edwards-inn/media/oldedwardsinn-gallery-7-67eed1067e5e8.jpg",
+        "c": "Bathroom"
+      }
+    ],
+    "royal-hideaway-corales-beach": [
+      {
+        "u": "https://static-dm.barcelo.com/is/image/barcelo/CORALES_2023_177-1:Landscape?wid=2400",
+        "c": "Building and palms"
+      },
+      {
+        "u": "https://static-dm.barcelo.com/is/image/barcelo/RHCS_EXT_02-2?wid=2400",
+        "c": "Resort building"
+      },
+      {
+        "u": "https://static-dm.barcelo.com/is/image/barcelo/RHCS_VIEW_013-1?wid=2400",
+        "c": "Pool and sea"
+      },
+      {
+        "u": "https://static-dm.barcelo.com/is/image/barcelo/RHCB_ROOM_013-1?wid=2400",
+        "c": "Room with sea view"
+      },
+      {
+        "u": "https://static-dm.barcelo.com/is/image/barcelo/RHCB_ROOM_041-1?wid=2400",
+        "c": "Room"
+      },
+      {
+        "u": "https://static-dm.barcelo.com/is/image/barcelo/RHCB_ROOM_044?wid=2400",
+        "c": "Room with sea view"
+      },
+      {
+        "u": "https://static-dm.barcelo.com/is/image/barcelo/RHCB_ROOM_048?wid=2400",
+        "c": "Terrace with hot tub"
+      },
+      {
+        "u": "https://static-dm.barcelo.com/is/image/barcelo/RHCB_ROOM_051-1?wid=2400",
+        "c": "Bathroom"
+      }
+    ],
+    "the-inn-club-at-harbour-town": [
+      {
+        "u": "https://www.seapines.com/sites/default/files/styles/hero_desktop/public/media/images/Inn%20%26%20Club%20main%20nav%20%281%29.jpeg",
+        "c": "Inn from above"
+      },
+      {
+        "u": "https://www.seapines.com/sites/default/files/styles/hero_desktop/public/media/images/Inn%20%26%20Club%20.jpeg",
+        "c": "Entrance"
+      },
+      {
+        "u": "https://www.seapines.com/sites/default/files/styles/hero_desktop/public/media/images/inn-fairway-porch.jpg",
+        "c": "Fairway suite porch"
+      },
+      {
+        "u": "https://www.seapines.com/sites/default/files/styles/hero_desktop/public/media/images/Inn-SEP21-C30A8284.jpg",
+        "c": "Pool"
+      },
+      {
+        "u": "https://www.seapines.com/sites/default/files/styles/hero_desktop/public/media/images/Inn-foyer-AUG22-AB3A1514.jpg",
+        "c": "Foyer"
+      },
+      {
+        "u": "https://www.seapines.com/sites/default/files/styles/hero_desktop/public/media/images/inn-fairway.jpg",
+        "c": "Fairway suite living room"
+      },
+      {
+        "u": "https://www.seapines.com/sites/default/files/styles/hero_desktop/public/media/images/Inn-rooms-JUL23-AB3A2771.jpg",
+        "c": "King room"
+      },
+      {
+        "u": "https://www.seapines.com/sites/default/files/styles/hero_desktop/public/media/images/Inn-rooms-JUL23-AB3A2757.jpg",
+        "c": "Two-bed room"
+      }
+    ],
+    "the-palazzo": [
+      {
+        "u": "https://www.venetianlasvegas.com/adobe/dynamicmedia/deliver/dm-aid--ddf664a7-833c-4425-987d-4b4e315a781b/palazzo-pool-gr2024.jpg",
+        "c": "Pool by day"
+      },
+      {
+        "u": "https://www.venetianlasvegas.com/adobe/dynamicmedia/deliver/dm-aid--dcaf38fd-57f2-49f6-8e2c-a19ae8ccfb3b/palazzo-pool-aerial-gr2024.jpg",
+        "c": "Pool from above"
+      },
+      {
+        "u": "https://www.venetianlasvegas.com/adobe/dynamicmedia/deliver/dm-aid--981e40f4-5fe0-48a1-8e1e-0a0d1e5ad7a5/king_bed_1_1200x800.jpg",
+        "c": "Bedroom"
+      },
+      {
+        "u": "https://www.venetianlasvegas.com/adobe/dynamicmedia/deliver/dm-aid--02f52f39-c381-44af-b565-3d2a01e3af51/rm39716_3PalLUXURY.jpg",
+        "c": "Suite"
+      },
+      {
+        "u": "https://www.venetianlasvegas.com/adobe/dynamicmedia/deliver/dm-aid--4fb0b81c-82eb-4e9c-aca4-876550b4877c/living_room_2_1200x800.jpg",
+        "c": "Large suite living room"
+      },
+      {
+        "u": "https://www.venetianlasvegas.com/adobe/dynamicmedia/deliver/dm-aid--83a2db8a-e02d-4897-89e9-f43b31a23815/sphere-view-1-1200x800.jpg",
+        "c": "Suite with Sphere view"
+      },
+      {
+        "u": "https://www.venetianlasvegas.com/adobe/dynamicmedia/deliver/dm-aid--d7c861b9-b427-46a9-8eaf-8a0562aa13b3/palazzo-art-1-2000x1000.jpg",
+        "c": "Lobby"
+      }
+    ],
+    "conrad-singapore-orchard": [
+      {
+        "u": "https://assets.hiltonstatic.com/hilton-asset-cache/image/upload/c_fill,w_1920,h_1080,q_70,f_auto,g_auto/Imagery/Property%20Photography/Conrad/S/SINODCI/SINOD_PoolExterior_03.jpg",
+        "c": "Pool and garden by day"
+      },
+      {
+        "u": "https://assets.hiltonstatic.com/hilton-asset-cache/image/upload/c_fill,w_1920,h_1080,q_70,f_auto,g_auto/Imagery/Property%20Photography/Conrad/S/SINODCI/SINODCI_AtriumHero_NewFile.jpg",
+        "c": "Atrium"
+      },
+      {
+        "u": "https://assets.hiltonstatic.com/hilton-asset-cache/image/upload/c_fill,w_1920,h_1080,q_70,f_auto,g_auto/Imagery/Property%20Photography/Conrad/S/SINODCI/SINOD_Entrance_Evening_02.jpg",
+        "c": "Entrance in the evening"
+      },
+      {
+        "u": "https://assets.hiltonstatic.com/hilton-asset-cache/image/upload/c_fill,w_1920,h_1080,q_70,f_auto,g_auto/Imagery/Property%20Photography/Conrad/S/SINODCI/SINOD_PoolExterior_04.jpg",
+        "c": "Pool from above"
+      },
+      {
+        "u": "https://assets.hiltonstatic.com/hilton-asset-cache/image/upload/c_fill,w_1920,h_1080,q_70,f_auto,g_auto/Imagery/Property%20Photography/Conrad/S/SINODCI/SINOD_ConradSuite_LivingRoom03.jpg",
+        "c": "Suite living room"
+      },
+      {
+        "u": "https://assets.hiltonstatic.com/hilton-asset-cache/image/upload/c_fill,w_1920,h_1080,q_70,f_auto,g_auto/Imagery/Property%20Photography/Conrad/S/SINODCI/SINOD_ConradSuite_Bedroom.jpg",
+        "c": "Suite bedroom"
+      },
+      {
+        "u": "https://assets.hiltonstatic.com/hilton-asset-cache/image/upload/c_fill,w_1920,h_1080,q_70,f_auto,g_auto/Imagery/Property%20Photography/Conrad/S/SINODCI/SINOD_KingPremiumBalcony_01.jpg",
+        "c": "King room"
+      },
+      {
+        "u": "https://assets.hiltonstatic.com/hilton-asset-cache/image/upload/c_fill,w_1920,h_1080,q_70,f_auto,g_auto/Imagery/Property%20Photography/Conrad/S/SINODCI/SINOD_TeaLounge.jpg",
+        "c": "Tea lounge"
+      }
+    ],
+    "anantara-hua-hin": [
+      {
+        "u": "https://assets.anantara.com/image/upload/q_auto,f_auto,c_limit,w_1920/media/minor/anantara/images/anantara-hua-hin-resort/gallery/accom/new-2025/resort-overview-1920-x-1037.png",
+        "c": "Resort and pool from above"
+      },
+      {
+        "u": "https://assets.anantara.com/image/upload/q_auto,f_auto,c_limit,w_1920/media/minor/anantara/images/anantara-hua-hin-resort/gallery/leisure/main-pool_-1920-x-1037.png",
+        "c": "Main pool from above"
+      },
+      {
+        "u": "https://assets.anantara.com/image/upload/q_auto,f_auto,c_limit,w_1920/media/minor/anantara/images/anantara-hua-hin-resort/gallery/accom/new-2025/lagoon-pool.png",
+        "c": "Lagoon pool"
+      },
+      {
+        "u": "https://assets.anantara.com/image/upload/q_auto,f_auto,c_limit,w_1920/media/minor/anantara/images/anantara-hua-hin-resort/gallery/accom/new-2025/issara-cafe_outdoor-zone.png",
+        "c": "Cafe by the pool"
+      },
+      {
+        "u": "https://assets.anantara.com/image/upload/q_auto,f_auto,c_limit,w_1920/media/minor/anantara/images/anantara-hua-hin-resort/gallery/accom/new-2025/club-anantara-seaview-suite-1.png",
+        "c": "Sea view suite"
+      },
+      {
+        "u": "https://assets.anantara.com/image/upload/q_auto,f_auto,c_limit,w_1920/media/minor/anantara/images/anantara-hua-hin-resort/gallery/accom/new-2025/deluxe-pool-access_interior.png",
+        "c": "Pool access room"
+      },
+      {
+        "u": "https://assets.anantara.com/image/upload/q_auto,f_auto,c_limit,w_1920/media/minor/anantara/images/anantara-hua-hin-resort/gallery/accom/new-2025/club-anantara-sea-view-suite.png",
+        "c": "Suite terrace"
+      },
+      {
+        "u": "https://assets.anantara.com/image/upload/q_auto,f_auto,c_limit,w_1920/media/minor/anantara/images/anantara-hua-hin-resort/gallery/dining/rim-nam_new-01_-1920-x-1037.png",
+        "c": "Restaurant terrace"
+      }
+    ],
+    "casa-velas": [
+      {
+        "u": "https://assets.milestoneinternet.com/grand-velas-parent/casa-velas/suites-cv/presidential-suite-405-casa-velas-velas-resorts-1.jpg",
+        "c": "Presidential suite"
+      },
+      {
+        "u": "https://assets.milestoneinternet.com/grand-velas-parent/casa-velas/suites-cv/grand-class-suite-casa-velas-velas-resorts-3.jpg",
+        "c": "Grand class suite"
+      },
+      {
+        "u": "https://assets.milestoneinternet.com/grand-velas-parent/casa-velas/hotel-cv/exclusive-beach-club-amenity-for-guests.jpg",
+        "c": "Beach club"
+      }
+    ],
+    "octola": [
+      {
+        "u": "https://octola.com/wp-content/uploads/2025/08/Octola_website_ENTRY_16x9.jpg",
+        "c": "Lodge in snow at sunrise"
+      },
+      {
+        "u": "https://octola.com/wp-content/uploads/2026/06/20260109-Octola-II-Sunny-Winter-Aerials-Petri-Teppo-1.jpg",
+        "c": "Lodge from above"
+      },
+      {
+        "u": "https://octola.com/wp-content/uploads/2026/06/20260109-Octola-II-Sunny-Winter-Aerials-Petri-Teppo-30.jpg",
+        "c": "Lodge at sunset"
+      },
+      {
+        "u": "https://octola.com/wp-content/uploads/2026/11/Octola-3-14.jpg",
+        "c": "Lounge"
+      },
+      {
+        "u": "https://octola.com/wp-content/uploads/2026/11/Octola-3-13.jpg",
+        "c": "Bedroom"
+      },
+      {
+        "u": "https://octola.com/wp-content/uploads/2025/08/Octola_website_INFINITY_16x9.jpg",
+        "c": "Lodge under northern lights"
+      },
+      {
+        "u": "https://octola.com/wp-content/uploads/2026/06/7_Drone-Northern-Light.jpg",
+        "c": "Lodge and northern lights from above"
+      }
+    ],
+    "harbor-house-inn": [
+      {
+        "u": "https://static.wixstatic.com/media/72db9d_86f05357957a490ea48bbc9e8b92fdf2~mv2.jpeg/v1/fit/w_1600,h_1600,q_85/72db9d_86f05357957a490ea48bbc9e8b92fdf2~mv2.jpeg",
+        "c": "Sea view at sunset"
+      },
+      {
+        "u": "https://static.wixstatic.com/media/72db9d_46d55ea2299143aea54f363fbc33e60bf000.jpg/v1/fit/w_1600,h_1600,q_85/72db9d_46d55ea2299143aea54f363fbc33e60bf000.jpg",
+        "c": "Coast garden"
+      },
+      {
+        "u": "https://static.wixstatic.com/media/72db9d_e546f7473f924dfeae53c28c20a239bb~mv2.jpg/v1/fit/w_1600,h_1600,q_85/72db9d_e546f7473f924dfeae53c28c20a239bb~mv2.jpg",
+        "c": "Room"
+      },
+      {
+        "u": "https://static.wixstatic.com/media/72db9d_e009d757f5214b72805ba23bc3d7b01d~mv2.jpg/v1/fit/w_1600,h_1600,q_85/72db9d_e009d757f5214b72805ba23bc3d7b01d~mv2.jpg",
+        "c": "Room with fireplace"
+      },
+      {
+        "u": "https://static.wixstatic.com/media/72db9d_43f1eaf90c864c9cb9473a396525bdeb~mv2.jpg/v1/fit/w_1600,h_1600,q_85/72db9d_43f1eaf90c864c9cb9473a396525bdeb~mv2.jpg",
+        "c": "Corner room"
+      },
+      {
+        "u": "https://static.wixstatic.com/media/72db9d_5edb34a503c9478d89b592463b2968bc~mv2.jpg/v1/fit/w_1600,h_1600,q_85/72db9d_5edb34a503c9478d89b592463b2968bc~mv2.jpg",
+        "c": "Room with sea window"
+      },
+      {
+        "u": "https://static.wixstatic.com/media/72db9d_a103e1ac613f444e9bedd31d386c6dd4~mv2.jpg/v1/fit/w_1600,h_1600,q_85/72db9d_a103e1ac613f444e9bedd31d386c6dd4~mv2.jpg",
+        "c": "Sitting area"
+      },
+      {
+        "u": "https://static.wixstatic.com/media/72db9d_7d1de6080dd34597bb98a860f1ab6483~mv2.jpg/v1/fit/w_1600,h_1600,q_85/72db9d_7d1de6080dd34597bb98a860f1ab6483~mv2.jpg",
+        "c": "Room"
+      }
+    ],
+    "the-waterside-inn": [
+      {
+        "u": "https://www.waterside-inn.co.uk/wp-content/uploads/2026/05/JamieLau-WI0821-LowRes-8096.jpg",
+        "c": "Inn from the river jetty"
+      },
+      {
+        "u": "https://www.waterside-inn.co.uk/wp-content/uploads/2026/05/IMG-20260505-WA0001-scaled.jpg",
+        "c": "Blue room"
+      },
+      {
+        "u": "https://www.waterside-inn.co.uk/wp-content/uploads/2026/05/IMG-20260505-WA0003-scaled.jpg",
+        "c": "Yellow room"
+      },
+      {
+        "u": "https://www.waterside-inn.co.uk/wp-content/uploads/2024/10/Riviere_Bedroom-1-2.jpg",
+        "c": "Suite sitting room"
+      }
+    ],
+    "paiza-grand": [
+      {
+        "u": "https://assets.sandsresortsmacao.cn/content/londonermacao/hotels/londoner-grand/hotel-pools/2025/LG-Reign_2000x666_1.jpg",
+        "c": "Pool and tower by day"
+      },
+      {
+        "u": "https://assets.sandsresortsmacao.cn/content/londonermacao/paiza-grand/paiza-grand_banner_1920x950.jpg",
+        "c": "Suite"
+      },
+      {
+        "u": "https://assets.sandsresortsmacao.cn/content/londonermacao/hotels/londoner-grand/hotel-pools/2025/LG-Reign_1000x667_1.jpg",
+        "c": "Pool deck and tower"
       }
     ]
   }
