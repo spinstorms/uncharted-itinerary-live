@@ -39,34 +39,161 @@
   }
   function slug(t) { return (t || "insight").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 50); }
 
+  // Everything a picture needs is waited for: letters, photos and logos (a chart drawn too early came out empty)
+  function dataUrl(src) {
+    return fetch(src).then(function (r) { if (!r.ok) throw 0; return r.blob(); }).then(function (b) {
+      return new Promise(function (ok, bad) { var f = new FileReader(); f.onload = function () { ok(f.result); }; f.onerror = bad; f.readAsDataURL(b); });
+    });
+  }
+  var FONT = null; // our letters, put inside each chart: a chart turned into a picture cannot see the page's fonts
+  function chartFont() {
+    if (!FONT) FONT = fetch("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700;800&display=swap").then(function (r) { return r.text(); }).then(function (t) {
+      var faces = t.split("@font-face").slice(1).filter(function (f) { return /U\+0000-00FF|U\+0100/.test(f); });
+      return Promise.all(faces.map(function (f) {
+        var u = (f.match(/url\(([^)]+)\)/) || [])[1];
+        return dataUrl(u).then(function (d) { return "@font-face" + f.replace(u, d).replace(/\}[^}]*$/, "}"); });
+      })).then(function (l) { return l.join("\n"); });
+    }).catch(function () { return ""; });
+    return FONT;
+  }
+  function ready(body) {
+    var jobs = [].map.call(body.querySelectorAll("img"), function (im) {
+      im.loading = "eager";
+      return new Promise(function (ok) {
+        if (im.complete && im.naturalWidth) return ok();
+        im.onload = ok; im.onerror = function () { im.remove(); ok(); };
+        setTimeout(ok, 6000);
+      });
+    });
+    [].forEach.call(body.querySelectorAll("svg image"), function (im) {
+      jobs.push(dataUrl(im.getAttribute("href")).then(function (d) {
+        im.setAttribute("href", d); im.setAttributeNS("http://www.w3.org/1999/xlink", "href", d);
+      }).catch(function () { im.remove(); }));
+    });
+    if (body.querySelector("svg[viewBox] text")) jobs.push(chartFont().then(function (css) {
+      [].forEach.call(body.querySelectorAll("svg"), function (svg) {
+        if (!svg.querySelector("text")) return;
+        var st = document.createElementNS("http://www.w3.org/2000/svg", "style");
+        st.textContent = css + " text{font-family:Poppins,Arial,sans-serif}";
+        svg.insertBefore(st, svg.firstChild);
+        var vb = svg.getAttribute("viewBox").split(" "), w = svg.getBoundingClientRect().width;
+        svg.setAttribute("width", w); svg.setAttribute("height", w * vb[3] / vb[2]);
+      });
+    }));
+    if (document.fonts && document.fonts.ready) jobs.push(document.fonts.ready);
+    return Promise.all(jobs).then(function () { return new Promise(function (ok) { requestAnimationFrame(function () { requestAnimationFrame(ok); }); }); });
+  }
+
+  // The picture library squashes a photo that should fill its box: the same photo as a background keeps its shape
+  function covers(body) {
+    [].forEach.call(body.querySelectorAll("img"), function (im) {
+      var cs = getComputedStyle(im), w = im.offsetWidth, h = im.offsetHeight;
+      if (cs.objectFit !== "cover" || !w || !h) return;
+      var d = document.createElement("div"), css = "width:" + w + "px;height:" + h + "px;border-radius:" + cs.borderRadius + ";background:url('" + im.src + "') center/cover no-repeat;flex:none;position:" + cs.position;
+      if (cs.position === "absolute") css += ";left:" + im.offsetLeft + "px;top:" + im.offsetTop + "px;z-index:" + cs.zIndex;
+      d.className = im.className;
+      d.style.cssText = css.split(";").map(function (r) { return r + "!important"; }).join(";");
+      im.replaceWith(d);
+    });
+  }
+
+  // The picture library does not know the newer way of writing mixed colours, and gives up on the whole picture
+  function plainColours(card) {
+    var props = ["color", "backgroundColor", "backgroundImage", "boxShadow", "borderTopColor", "borderRightColor", "borderBottomColor", "borderLeftColor"];
+    [card].concat([].slice.call(card.querySelectorAll("*"))).forEach(function (el) {
+      var cs = getComputedStyle(el);
+      props.forEach(function (p) {
+        if (!/color\(srgb/.test(cs[p] || "")) return;
+        var name = p.replace(/[A-Z]/g, function (c) { return "-" + c.toLowerCase(); });
+        el.style.setProperty(name, cs[p].replace(/color\(srgb ([\d.e-]+) ([\d.e-]+) ([\d.e-]+)(?: \/ ([\d.]+))?\)/g, function (m, r, g, b, a) {
+          return "rgba(" + [r, g, b].map(function (v) { return Math.round(v * 255); }).join(",") + "," + (a == null ? 1 : a) + ")";
+        }), "important");
+      });
+    });
+  }
+
   // The card: the insight itself on a white panel, with the StayOdds name above and the link below.
+  // Laid out as wide as a phone and drawn at twice the size, so the words can be read in a feed.
+  var WIDE = 540, SCALE = 2, MAX_ROWS = 8;
   function buildCard(sec) {
     var card = document.createElement("div");
-    card.style.cssText = "position:fixed;left:-10000px;top:0;width:1080px;padding:56px;box-sizing:border-box;background:#F6EFE6;font-family:inherit;color:#1B1A17";
+    card.className = "gi so-share-shot";
+    card.style.cssText = "position:fixed;left:-10000px;top:0;width:" + WIDE + "px;padding:26px 24px 24px;box-sizing:border-box;background:#FFE6D6;color:#1B1A17";
+    var fam = getComputedStyle(sec).fontFamily;
+    card.style.fontFamily = fam;
+    var still = document.createElement("style");
+    still.textContent = ".so-share-shot *,.so-share-shot *::before,.so-share-shot *::after{animation:none!important;transition:none!important}" +
+      ".so-share-shot .so-wait,.so-share-shot .so-rise{opacity:1!important;transform:none!important}" +
+      // the picture library measures letters with a tiny image; the site's own rule for images pushed every word down
+      "img[src^='data:image/gif;base64,R0lGOD']{display:inline!important}" +
+      ".so-share-shot #disappoint{grid-template-columns:1fr!important}.so-share-shot .pt{min-height:270px!important;z-index:0}.so-share-shot .so-shot-rank{display:block;padding:9px 14px;line-height:1.1;font-weight:800;font-size:19px;color:#E8501A}.so-share-shot .mod{max-width:none!important}" +
+      ".so-share-shot .panel::before{background:var(--tone)!important}" +
+      ".so-share-shot .panel>h2,.so-share-shot .panel>.eyebrow{padding-right:0!important}" +
+      ".so-share-shot .panel>h2{font-size:27px!important;line-height:1.18!important}.so-share-shot .panel>.sub{font-size:15px!important}" +
+      ".so-share-shot .gi-brandstrip{display:flex!important;flex-wrap:nowrap!important;gap:10px!important;padding:0!important;margin:0 0 16px!important}" +
+      ".so-share-shot .gi-brandstrip>*{flex:1 1 0!important;min-width:0!important;height:46px!important;padding:8px 12px!important;display:flex!important;align-items:center!important;justify-content:center!important;box-shadow:none!important}" +
+      ".so-share-shot .gi-brandstrip img{max-width:100%!important;height:auto!important;max-height:28px!important;width:auto!important}";
+    card.appendChild(still);
     var head = document.createElement("div");
-    head.style.cssText = "display:flex;align-items:center;justify-content:space-between;margin-bottom:24px";
-    head.innerHTML = '<div style="display:flex;align-items:center;gap:12px"><img src="/assets/stayodds-favicon-128.png?v=5" alt="" style="width:34px;height:34px"><span style="font-weight:800;font-size:40px;letter-spacing:-0.5px">StayOdds<span style="color:#E8501A">.</span></span></div>' +
-      '<span style="font-weight:700;font-size:16px;letter-spacing:2px;color:#C2410C">GUEST INSIGHTS</span>';
+    head.style.cssText = "display:flex;align-items:center;justify-content:space-between;margin-bottom:16px";
+    head.innerHTML = '<div style="display:flex;align-items:center;gap:8px"><img src="/assets/stayodds-favicon-128.png?v=5" alt="" style="width:26px;height:26px"><span style="font-weight:800;font-size:27px;line-height:1.2">StayOdds<span style="color:#E8501A">.</span></span></div>' +
+      '<span style="font-weight:700;font-size:14px;color:#C2410C">Guest insights</span>';
     var body = sec.cloneNode(true);
-    [].forEach.call(body.querySelectorAll(".so-share, script, button"), function (n) { n.remove(); });
-    body.style.cssText += ";margin:0;box-shadow:none;max-width:none;background:#FFFFFF;border-radius:24px;padding:36px;border:0";
+    [].forEach.call(body.querySelectorAll(".eyebrow"), function (n) { n.style.setProperty("letter-spacing", "0", "important"); n.style.setProperty("font-size", "13px", "important"); });
+    // the rank on a photo is a button on the page: in a picture it is just the words
+    [].forEach.call(body.querySelectorAll(".so-rl-btn"), function (b) {
+      var t = document.createElement("span"), small = b.querySelector("small");
+      if (small) small.remove();
+      t.className = "so-shot-rank"; t.textContent = b.textContent.trim();
+      b.replaceWith(t);
+    });
+    [].forEach.call(body.querySelectorAll(".so-share, script, button, select, label, .note"), function (n) { n.remove(); });
+    [].forEach.call(body.querySelectorAll("[class]"), function (n) { n.classList.remove("so-wait", "so-rise"); });
+    body.classList.remove("so-wait", "so-rise");
+    // at most four logos in one tidy row, and none where the chart shows them already
+    [].forEach.call(body.querySelectorAll(".gi-brandstrip"), function (st) {
+      if (sec.querySelector("svg image")) return st.remove();
+      [].slice.call(st.children, 4).forEach(function (n) { n.remove(); });
+    });
+    // photos from other sites cannot go into a picture: use our own copy, named in the photo's fallback
+    [].forEach.call(body.querySelectorAll("img"), function (im) {
+      var src = im.getAttribute("src") || "", own = ((im.getAttribute("onerror") || "").match(/this\.src='([^']+)'/) || [])[1];
+      im.removeAttribute("onerror");
+      if (/^https?:/i.test(src) && src.indexOf(location.origin) !== 0) { if (own) im.src = own; else im.remove(); }
+    });
+    body.style.cssText += ";margin:0!important;box-shadow:none;max-width:none;width:auto;background:#FFFFFF;border-radius:22px;padding:22px!important;border:0";
     var foot = document.createElement("div");
-    foot.style.cssText = "display:flex;justify-content:space-between;align-items:center;margin-top:22px;font-size:17px;font-weight:600;color:#4A443C";
-    var date = (document.body.textContent.match(/updated\s+(\d{1,2}\s+\w+\s+\d{4})/i) || [])[1] || "";
-    foot.innerHTML = "<span>stayodds.com/insights</span><span>" + (date ? "Guest scores from 20+ reviews · " + date : "Guest scores from 20+ reviews") + "</span>";
+    foot.style.cssText = "display:flex;justify-content:space-between;align-items:center;margin-top:16px;font-size:15px;font-weight:700;color:#1B1A17";
+    foot.innerHTML = '<span>stayodds.com/insights</span><span style="font-weight:600;color:#4A443C">Over 4,000 hotels rated</span>';
     card.appendChild(head); card.appendChild(body); card.appendChild(foot);
     document.body.appendChild(card);
-    return card;
+    // charts are drawn again for this width; long lists show their first eight, boxes with several hotels in each their first four
+    [].forEach.call(body.querySelectorAll(".chart[id]"), function (box) {
+      var draw = window.giCharts && window.giCharts[box.id];
+      if (draw) draw(box, Math.floor(box.clientWidth), MAX_ROWS);
+    });
+    [].forEach.call(body.querySelectorAll("div,ol,ul"), function (list) {
+      if (list.closest("svg") || list.children.length <= 4 || list.classList.contains("yi-year") || list.classList.contains("yi-strip")) return;
+      var box = list.querySelector(":scope > .idea, :scope > .pt, :scope > li .gi-thumb");
+      [].slice.call(list.children, box ? 4 : MAX_ROWS).forEach(function (n) { n.remove(); });
+    });
+    // "hover" and "click" mean nothing in a picture
+    [].forEach.call(body.querySelectorAll(".sub"), function (n) {
+      n.textContent = n.textContent.replace(/;\s*(hover|tap|click)[^.]*\./gi, ".").replace(/\s*[^.]*\b(hover|tap|click)\b[^.]*\./gi, "").trim();
+    });
+    plainColours(card);
+    return ready(body).then(function () { covers(body); return card; });
   }
   function makeImage(sec) {
-    return loadLib().then(function (h2c) {
-      var card = buildCard(sec);
-      return h2c(card, { scale: 1, backgroundColor: "#F6EFE6", useCORS: true, logging: false }).then(function (canvas) {
+    return Promise.all([loadLib(), buildCard(sec)]).then(function (all) {
+      var card = all[1];
+      return all[0](card, { scale: SCALE, backgroundColor: "#FFE6D6", useCORS: true, logging: false }).then(function (canvas) {
         card.remove();
         return new Promise(function (ok) { canvas.toBlob(ok, "image/png"); });
       }, function (e) { card.remove(); throw e; });
     });
   }
+  window.soInsightImage = makeImage;
 
   function addShare(sec, i, baseUrl) {
     if (sec.querySelector(".so-share")) return;
@@ -91,7 +218,7 @@
       makeImage(sec).then(function (blob) {
         var name = "stayodds-" + slug(title) + ".png";
         var file = new File([blob], name, { type: "image/png" });
-        var text = title + " — StayOdds guest insights";
+        var text = title + ", from StayOdds guest insights";
         if (navigator.canShare && navigator.canShare({ files: [file] })) {
           return navigator.share({ files: [file], title: text, text: text + " " + url }).catch(function () {});
         }

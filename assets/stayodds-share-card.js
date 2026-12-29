@@ -1038,7 +1038,7 @@ function statusPillColors(tone) {
 }
 
 /* ==================== Render VS Card (1:1 or 9:16) ==================== */
-function legacy_renderVsCanvas(canvas, hotelA, hotelB, oddsA, oddsB, format = "1:1") {
+function legacy_renderVsCanvas(canvas, hotelA, hotelB, oddsA, oddsB, format = "4:5") {
   const isStory = format === "9:16";
   const W = 1080;
   const H = isStory ? 1920 : 1080;
@@ -1649,10 +1649,14 @@ function ensureModalDom() {
         <button type="button" class="so-share-close" id="soShareCloseBtn" aria-label="Close share dialog">&times;</button>
       </div>
 
-      <div class="so-share-format-row" role="tablist" aria-label="Choose export aspect ratio">
-        <button type="button" class="so-format-pill active" data-so-format="1:1" role="tab" aria-selected="true">
-          <strong>1:1 Feed</strong>
-          <small>1080 &times; 1080 (X / IG / Reddit)</small>
+      <div class="so-share-format-row" style="grid-template-columns:repeat(auto-fit,minmax(130px,1fr))!important" role="tablist" aria-label="Choose export aspect ratio">
+        <button type="button" class="so-format-pill active" data-so-format="4:5" role="tab" aria-selected="true">
+          <strong>4:5 Feed</strong>
+          <small>1080 &times; 1350 (Instagram / Facebook)</small>
+        </button>
+        <button type="button" class="so-format-pill" data-so-format="1:1" role="tab" aria-selected="false">
+          <strong>1:1 Square</strong>
+          <small>1080 &times; 1080 (X / Reddit)</small>
         </button>
         <button type="button" class="so-format-pill" data-so-format="16:9" role="tab" aria-selected="false">
           <strong>16:9 Wide</strong>
@@ -1725,7 +1729,7 @@ async function copyText(str) {
 
 function openModalInternal({ title, filePrefix, deepLink, tweetText, redditMarkdown, preloadHotels = [], renderFn }) {
   const wrap = ensureModalDom();
-  let currentFormat = "1:1";
+  let currentFormat = "4:5";
   const canvas = wrap.querySelector("#soShareCanvas");
   wrap.querySelector("#soShareModalTitle").textContent = title;
 
@@ -1746,14 +1750,14 @@ function openModalInternal({ title, filePrefix, deepLink, tweetText, redditMarkd
 
   wrap.querySelectorAll("[data-so-format]").forEach((btn) => {
     btn.onclick = () => {
-      currentFormat = btn.dataset.soFormat || "1:1";
+      currentFormat = btn.dataset.soFormat || "4:5";
       rerender();
     };
   });
 
   wrap.querySelector("#soDownloadPngBtn").onclick = async () => {
     await imagesReady.catch(() => {});
-    const filename = `${filePrefix}-${currentFormat === "9:16" ? "story-9x16" : currentFormat === "16:9" ? "wide-16x9" : "square-1x1"}.png`;
+    const filename = `${filePrefix}-${{ "4:5": "feed-4x5", "9:16": "story-9x16", "16:9": "wide-16x9" }[currentFormat] || "square-1x1"}.png`;
     canvas.toBlob(async (blob) => {
       if (!blob) {
         showToast("Could not generate PNG.");
@@ -1810,7 +1814,7 @@ function openModalInternal({ title, filePrefix, deepLink, tweetText, redditMarkd
 export function openVsShareModal(hotelA, hotelB, oddsA, oddsB) {
   const verdict = buildFactualVsVerdict(hotelA, hotelB, oddsA, oddsB);
   const deepLink = buildVsDeepLink(hotelA, hotelB);
-  const tweetText = `${hotelA.name} vs ${hotelB.name} on StayOdds (stayodds.com): ${verdict.headline}. Verified scores & key facts — zero made-up numbers:`;
+  const tweetText = `${hotelA.name} vs ${hotelB.name} on StayOdds (stayodds.com): ${verdict.headline}. Guest reviews, critics and awards side by side:`;
   openModalInternal({
     title: `${hotelA.name} vs ${hotelB.name}`,
     filePrefix: `stayodds-${hotelA.id}-vs-${hotelB.id}`,
@@ -1823,7 +1827,7 @@ export function openVsShareModal(hotelA, hotelB, oddsA, oddsB) {
 }
 
 /* ==================== Render 3-Hotel Comparison Card (1:1 or 9:16) ==================== */
-function legacy_renderThreeWayCanvas(canvas, hotelA, hotelB, hotelC, oddsA, oddsB, oddsC, format = "1:1") {
+function legacy_renderThreeWayCanvas(canvas, hotelA, hotelB, hotelC, oddsA, oddsB, oddsC, format = "4:5") {
   const isStory = format === "9:16";
   const W = 1080;
   const H = isStory ? 1920 : 1080;
@@ -2171,7 +2175,7 @@ function legacy_renderThreeWayCanvas(canvas, hotelA, hotelB, hotelC, oddsA, odds
 export function openThreeWayShareModal(hotelA, hotelB, hotelC, oddsA, oddsB, oddsC) {
   const verdict = buildFactualThreeWayVerdict(hotelA, hotelB, hotelC, oddsA, oddsB, oddsC);
   const deepLink = buildThreeWayDeepLink(hotelA, hotelB, hotelC);
-  const tweetText = `${hotelA.name} vs ${hotelB.name} vs ${hotelC.name} on StayOdds (stayodds.com): ${verdict.headline}. Verified 3-hotel breakdown — zero made-up numbers:`;
+  const tweetText = `${hotelA.name} vs ${hotelB.name} vs ${hotelC.name} on StayOdds (stayodds.com): ${verdict.headline}. Guest reviews, critics and awards side by side:`;
   openModalInternal({
     title: `${hotelA.name} vs ${hotelB.name} vs ${hotelC.name}`,
     filePrefix: `stayodds-${hotelA.id}-vs-${hotelB.id}-vs-${hotelC.id}`,
@@ -2185,10 +2189,10 @@ export function openThreeWayShareModal(hotelA, hotelB, hotelC, oddsA, oddsB, odd
 
 export function openSingleHotelShareModal(hotel, odds) {
   const deepLink = buildSingleDeepLink(hotel);
-  const scorePart = odds.greatStayOdds != null ? ` (${odds.greatStayOdds}% StayOdds)` : "";
-  const tweetText = `${hotel.name}${scorePart} — ${odds.statusBadge} on StayOdds (stayodds.com). Real verified guest ratings, official awards & property status:`;
+  const scorePart = odds.greatStayOdds != null ? `: ${odds.greatStayOdds}% on StayOdds` : " on StayOdds";
+  const tweetText = `${hotel.name}${scorePart}, from real guest reviews, critics and awards.`;
   openModalInternal({
-    title: `${hotel.name} — StayOdds Card`,
+    title: hotel.name,
     filePrefix: `stayodds-${hotel.id}`,
     deepLink,
     tweetText,
@@ -2212,6 +2216,7 @@ const V2 = {
   bg0: "#FFF8F2",
   bg1: "#FFE6D6",
 };
+const V2_COUNT = "Over 4,000 hotels rated";
 let SHARE_FACTS = null;
 let SHARE_FACTS_P = null;
 function loadShareFacts() {
@@ -2234,8 +2239,58 @@ function loadV2Fonts() {
   if (!document.fonts || !document.fonts.load) return Promise.resolve();
   return Promise.all([800, 700, 600, 400].map((w) => document.fonts.load(`${w} 40px Poppins`).catch(() => {}))).catch(() => {});
 }
+/* The hotel's own logo, else its brand's: the same list the Compare map uses */
+let LOGOS_P = null;
+const V2_LOGO = new Map();
+function v2LoadLogo(h) {
+  if (!h || !h.id || V2_LOGO.has(h.id)) return Promise.resolve();
+  if (!LOGOS_P) LOGOS_P = fetch("/data/compare-logos.json").then((r) => (r.ok ? r.json() : {})).catch(() => ({}));
+  return LOGOS_P.then((j) => {
+    const file = j.l && j.h && j.h[h.id] != null ? j.l[j.h[h.id]] : "";
+    return file ? loadImgOnce(file) : null;
+  }).then((img) => V2_LOGO.set(h.id, img ? v2TrimLogo(img) : null));
+}
+/** Cuts the empty edge off a logo and says whether it is drawn in a pale colour (then its plate is dark). */
+function v2TrimLogo(img) {
+  try {
+    const k = Math.min(1, 700 / Math.max(img.naturalWidth, img.naturalHeight));
+    const w = Math.max(1, Math.round(img.naturalWidth * k)), h = Math.max(1, Math.round(img.naturalHeight * k));
+    const c = document.createElement("canvas");
+    c.width = w;
+    c.height = h;
+    const x = c.getContext("2d", { willReadFrequently: true });
+    x.drawImage(img, 0, 0, w, h);
+    const d = x.getImageData(0, 0, w, h).data;
+    let x0 = w, x1 = -1, y0 = h, y1 = -1, light = 0, n = 0, clear = 0;
+    for (let i = 0; i < d.length; i += 4) {
+      const lum = 0.299 * d[i] + 0.587 * d[i + 1] + 0.114 * d[i + 2];
+      if (d[i + 3] < 40) clear++;
+      if (d[i + 3] < 40 || lum > 250) {
+        if (d[i + 3] >= 40) light++, n++;
+        continue;
+      }
+      n++;
+      if (lum > 205) light++;
+    }
+    const pale = clear > (d.length / 4) * 0.2 && n > 0 && light / n > 0.8;
+    for (let i = 0, p = 0; i < d.length; i += 4, p++) {
+      const white = !pale && d[i] > 250 && d[i + 1] > 250 && d[i + 2] > 250;
+      if (d[i + 3] < 40 || white) continue;
+      const px = p % w, py = (p - px) / w;
+      if (px < x0) x0 = px;
+      if (px > x1) x1 = px;
+      if (py < y0) y0 = py;
+      if (py > y1) y1 = py;
+    }
+    if (x1 - x0 < 8 || y1 - y0 < 8) return null;
+    return { img, pale, sx: x0 / k, sy: y0 / k, sw: (x1 - x0 + 1) / k, sh: (y1 - y0 + 1) / k };
+  } catch (_) {
+    return null;
+  }
+}
+let AWARD_KEY = null;
 export function v2Prep(hotels) {
-  return Promise.all([loadShareFacts(), loadKeyImg(), loadV2Fonts(), ...hotels.map((h) => v2LoadPhoto(h))]);
+  return Promise.all([loadShareFacts(), loadKeyImg(), loadV2Fonts(), loadImgOnce("/assets/awards/michelin-key.webp").then((i) => (AWARD_KEY = i)), ...hotels.map((h) => v2LoadLogo(h)), ...hotels.map((h) => v2LoadPhoto(h))]);
 }
 const V2_PHOTO = new Map();
 function v2LoadPhoto(h) {
@@ -2280,6 +2335,25 @@ const fmtRating = (r, scale) => {
 };
 const srcName = (n) => (/booking/i.test(n || "") ? "verified booking guests" : n || "guests");
 
+/** The strongest recognised award, as { big, small, icon }; the label says exactly what the award calls itself. */
+function v2Award(f, o) {
+  const all = [...((o && o.officialAwards) || []).map((a) => a && a.label), ...(f.c || [])].filter(Boolean).map(String);
+  const rules = [
+    [/^3 MICHELIN Keys/, "3 Keys", "from the MICHELIN Guide", "michelin-key"],
+    [/^No\. (\d+).*50 Best/i, "No. $1", "in The World's 50 Best Hotels"],
+    [/World's 50 Best Hotels/i, "50 Best", "in The World's 50 Best Hotels"],
+    [/Forbes Five-Star/, "Five-Star", "from Forbes Travel Guide"],
+    [/^2 MICHELIN Keys/, "2 Keys", "from the MICHELIN Guide", "michelin-key"],
+    [/^1 MICHELIN Key/, "1 Key", "from the MICHELIN Guide", "michelin-key"],
+    [/Forbes Four-Star/, "Four-Star", "from Forbes Travel Guide"],
+  ];
+  for (const [re, big, small, icon] of rules) {
+    const hit = all.find((t) => re.test(t));
+    if (hit) return { big: big.replace("$1", (hit.match(re) || [])[1] || ""), small, icon };
+  }
+  return null;
+}
+
 /** Facts for one hotel: the share-facts file first, then whatever the page passed in. */
 function v2Facts(h, o) {
   const f = (SHARE_FACTS && SHARE_FACTS[h.id]) || {};
@@ -2305,7 +2379,7 @@ function v2Facts(h, o) {
   const gbp = f.gbp || (h.priceSnapshot && h.priceSnapshot.nightlyGbp) || null;
   const where = f.w || [h.location, h.country].filter(Boolean).join(", ");
   const st = getPropertyStatusMeta(h);
-  return { name: f.n || h.name, where, brand: f.b || "", score, g, reviews, guest100, crit, ours, visited, ar: f.ar, pr: f.pr, gbp, bm: f.bm, st };
+  return { name: f.n || h.name, where, brand: f.b || "", score, g, reviews, guest100, crit, ours, visited, aw: v2Award(f, o), ar: f.ar, pr: f.pr, gbp, bm: f.bm, st };
 }
 
 /* ---------- drawing helpers ---------- */
@@ -2357,8 +2431,9 @@ function v2Pills(ctx, pills, x, y, maxW, fs, draw) {
   const h = fs + padY * 2;
   let cx = x, cy = y;
   for (const p of pills) {
-    let w = v2Runs(ctx, p, fs, false) + padX * 2;
-    if (w > maxW) w = maxW;
+    let pf = fs;
+    while (pf > fs * 0.6 && v2Runs(ctx, p, pf, false) + padX * 2 > maxW) pf -= 0.5;
+    const w = Math.min(maxW, v2Runs(ctx, p, pf, false) + padX * 2);
     if (cx > x && cx + w > x + maxW) {
       cx = x;
       cy += h + gap;
@@ -2369,7 +2444,7 @@ function v2Pills(ctx, pills, x, y, maxW, fs, draw) {
       roundRectPath(ctx, cx, cy, w, h, h / 2);
       ctx.clip();
       ctx.textBaseline = "middle";
-      v2Runs(ctx, p, fs, true, cx + padX, cy + h / 2 + 1);
+      v2Runs(ctx, p, pf, true, cx + padX, cy + h / 2 + 1);
       ctx.textBaseline = "alphabetic";
       ctx.restore();
     }
@@ -2432,22 +2507,6 @@ function v2PhotoBox(ctx, img, x, y, w, h, r, opts = {}) {
     ctx.fillStyle = g;
     ctx.fillRect(x, y, w, h);
   }
-  if (opts.footer) {
-    const fs = opts.fs || 19;
-    if (img) {
-      const g = ctx.createLinearGradient(0, y + h - fs * 4, 0, y + h);
-      g.addColorStop(0, "rgba(0,0,0,0)");
-      g.addColorStop(1, "rgba(0,0,0,0.58)");
-      ctx.fillStyle = g;
-      ctx.fillRect(x, y + h - fs * 4, w, fs * 4);
-    }
-    ctx.font = v2Font(600, fs);
-    ctx.fillStyle = img ? "#FFFFFF" : V2.deep;
-    const by = y + h - fs * 0.95;
-    ctx.fillText("stayodds.com", x + fs * 1.15, by);
-    const t = tr("Real ratings only, nothing made up");
-    ctx.fillText(t, x + w - fs * 1.15 - ctx.measureText(t).width, by);
-  }
   if (opts.badge) {
     const fs = opts.badgeFs || 17;
     ctx.font = v2Font(800, fs);
@@ -2464,7 +2523,7 @@ function v2Footer(ctx, x, y, w, fs) {
   ctx.font = v2Font(600, fs);
   ctx.fillStyle = V2.muted;
   ctx.fillText("stayodds.com", x, y);
-  const t = tr("Real ratings only, nothing made up");
+  const t = tr(V2_COUNT);
   ctx.fillText(t, x + w - ctx.measureText(t).width, y);
 }
 
@@ -2474,109 +2533,271 @@ const T = (t) => ({ t });
 function v2SourcePill(s) {
   return [B(fmtRating(s[1], s[2])), T(` ${srcName(s[0])}${s[3] ? ` · ${num(s[3])} ${tr("reviews")}` : ""}`)];
 }
+// "the Maldives & Indian Ocean", "the United States": the places that take "the" in a sentence
+const v2Place = (p) =>
+  /^(Maldives|Caribbean|Middle East|Americas|United |Bahamas|Philippines|Netherlands|Seychelles|Dominican Republic|Czech Republic|Turks and Caicos|Cook Islands|Cayman Islands|British Virgin|US Virgin|Azores)/.test(p || "") ? `the ${p}` : p;
+/** "£1,000+" -> "hotels over £1,000 a night". The bands are what a night usually costs (scripts/build_insights.py, _price_band). */
+const v2PriceGroup = (b) => {
+  const m = String(b || "").match(/£[\d,]+/g) || [];
+  if (/^under/i.test(b)) return `hotels under ${m[0]} a night`;
+  if (/\+$/.test(b)) return `hotels over ${m[0]} a night`;
+  return m.length > 1 ? `hotels at ${m[0]} to ${m[1]} a night` : "hotels at this price";
+};
 function v2RankPills(F) {
   const out = [];
-  if (F.ar && F.ar[0]) out.push([B(ord(F.ar[0])), T(` of ${F.ar[1]} in ${F.ar[2]}`)]);
-  if (F.pr && F.pr[0]) out.push([B(ord(F.pr[0])), T(` of ${F.pr[1]} ${F.pr[2]} in ${F.pr[3]}`)]);
+  if (F.ar && F.ar[0]) out.push([B(ord(F.ar[0])), T(` of ${F.ar[1]} hotels in ${v2Place(F.ar[2])}`)]);
+  if (F.pr && F.pr[0]) out.push([B(ord(F.pr[0])), T(` of ${F.pr[1]} ${v2PriceGroup(F.pr[2])}${F.pr[3] ? ` in ${v2Place(F.pr[3])}` : ""}`)]);
   return out;
 }
-function v2SinglePills(F) {
-  const p = F.g.slice(0, 2).map(v2SourcePill);
-  if (F.crit.length) p.push([B(tr("Critics")), T(` ${F.crit[0]}`)]);
-  if (F.ours) p.push([B(tr("Our stay")), T(` ${F.ours}`)]);
-  p.push(...v2RankPills(F));
-  const pb = [];
-  if (F.gbp) pb.push(T(`${tr("From")} `), B(`£${num(F.gbp)}`), T(` ${tr("a night")}`));
-  if (F.bm) pb.push(T(`${pb.length ? " · " : ""}${tr("best")} ${F.bm}`));
-  if (pb.length) p.push(pb);
-  return p;
-}
-function v2BuiltFrom(F) {
-  const parts = [];
-  if (F.reviews) parts.push(`Built from ${num(F.reviews)} guest reviews (${F.g.map((s) => srcName(s[0]).replace(/^verified /, "verified ")).join(", ")})`);
-  else if (F.g.length) parts.push(`Built from guest ratings on ${F.g.map((s) => srcName(s[0])).join(", ")}`);
-  const extra = [];
-  if (F.crit.length) extra.push(`critics (${F.crit.slice(0, 2).join(", ")})`);
-  if (F.ours) extra.push("our own stay");
-  // Oliver 16 Dec: say what the score is built from, never who hasn't reviewed it yet
-  if (!parts.length) return extra.length ? `Built from ${extra.join(" and ")}.` : "";
-  return parts[0] + (extra.length ? `, plus ${extra.join(" and ")}.` : ".");
-}
 function v2ScoreText(F) {
-  return F.score != null ? `${F.score}%` : "—";
+  return F.score != null ? `${F.score}%` : "";
 }
 
 /* ---------- single hotel ---------- */
-export function renderSingleHotelCanvas(canvas, hotel, odds, format = "1:1") {
-  const W = format === "16:9" ? 1920 : 1080;
-  const H = format === "9:16" ? 1920 : 1080;
+/** Every word, on as many lines as it takes */
+function v2WrapAll(ctx, text, w) {
+  const out = [];
+  let line = "";
+  for (const word of String(text).split(/\s+/)) {
+    const t = line ? `${line} ${word}` : word;
+    if (!line || ctx.measureText(t).width <= w) line = t;
+    else {
+      out.push(line);
+      line = word;
+    }
+  }
+  if (line) out.push(line);
+  return out;
+}
+/** The same number of lines, made even in length (no single word left on its own) */
+function v2Even(ctx, text, maxW) {
+  let best = v2WrapAll(ctx, text, maxW);
+  const n = best.length;
+  for (let w = maxW - 6; n > 1 && w > maxW * 0.45; w -= 6) {
+    const l = v2WrapAll(ctx, text, w);
+    if (l.length !== n || l.some((t) => ctx.measureText(t).width > w)) break;
+    best = l;
+  }
+  return best;
+}
+/** Biggest size at which the whole name fits: two lines if it can, else three (four only for the very longest). Never cut. */
+function v2FitName(ctx, name, maxW, big, small, tries) {
+  let fs = big;
+  for (const [lines, floor] of tries || [[2, big * 0.8], [3, small], [4, 20], [6, 12]]) {
+    for (fs = big; fs >= floor; fs -= 1) {
+      ctx.font = v2Font(800, fs);
+      const l = v2WrapAll(ctx, name, maxW);
+      if (l.length <= lines && l.every((t) => ctx.measureText(t).width <= maxW)) break;
+    }
+    if (fs >= floor) break;
+  }
+  ctx.font = v2Font(800, fs);
+  return { fs, lines: v2Even(ctx, name, maxW), lh: Math.round(fs * 1.1) };
+}
+/** At most three facts: a recognised award, where guests rank it, how many reviews, our own stay last. */
+function v2BigFacts(F, max) {
+  const out = [];
+  if (F.aw) out.push(F.aw);
+  const ratio = (r) => (r && r[0] && r[1] ? r[0] / r[1] : 1);
+  // the rank among its neighbours; the price rank only where that one is clearly better. Neither when it is in the lower half
+  const byPrice = F.pr && ratio(F.pr) < ratio(F.ar) * 0.6 && !(F.ar && F.ar[0] === 1);
+  const r = byPrice ? F.pr : F.ar;
+  if (r && ratio(r) <= 0.5) {
+    out.push({
+      big: ord(r[0]),
+      small: byPrice ? `of ${r[1]} ${v2PriceGroup(r[2])}${r[3] ? ` in ${v2Place(r[3])}` : ""}` : `of ${r[1]} hotels in ${v2Place(r[2])}`,
+    });
+  }
+  const rev = F.reviews ? { big: num(F.reviews), small: tr("real guest reviews") } : null;
+  const our = F.ours ? { big: String(F.ours).replace(/\s+/g, ""), small: tr("from our own stay") } : null;
+  if (rev && out.length + (our ? 1 : 0) < max) out.push(rev);
+  if (our) out.push(our);
+  if (out.length < 2 && F.gbp) out.push({ big: `£${num(F.gbp)}`, small: tr("usual price a night") });
+  return out.slice(0, max);
+}
+/** The row of white fact blocks. Returns its height; draws when draw is true. */
+function v2FactRow(ctx, facts, x, y, w, bigFs, smallFs, draw) {
+  if (!facts.length) return 0;
+  const gap = 18, padX = Math.round(smallFs * 0.75), padY = Math.round(smallFs * 0.72);
+  const long = facts.map((f) => (f.small.length > 34 ? 1.7 : 1));
+  const unit = (w - gap * (facts.length - 1)) / long.reduce((a, b) => a + b, 0);
+  const cells = facts.map((f, i) => {
+    const cw = unit * long[i], icon = f.icon === "michelin-key" && AWARD_KEY ? bigFs * 0.86 : 0;
+    let fs = bigFs;
+    ctx.font = v2Font(800, fs);
+    while (fs > 24 && ctx.measureText(f.big).width + (icon ? icon + 10 : 0) > cw - padX * 2) ctx.font = v2Font(800, (fs -= 2));
+    ctx.font = v2Font(600, smallFs);
+    return { f, cw, fs, icon, lines: v2Even(ctx, f.small, cw - padX * 2) };
+  });
+  const n = Math.max(...cells.map((c) => c.lines.length)), lh = Math.round(smallFs * 1.22);
+  const h = padY * 2 + bigFs + 6 + n * lh;
+  if (draw) {
+    let cx = x;
+    for (const c of cells) {
+      fillRoundRect(ctx, cx, y, c.cw, h, 24, "#FFFFFF");
+      let tx = cx + padX;
+      const base = y + padY + bigFs * 0.84;
+      if (c.icon) {
+        const iw = (c.icon * AWARD_KEY.naturalWidth) / AWARD_KEY.naturalHeight;
+        ctx.drawImage(AWARD_KEY, tx, base - c.icon * 0.88, iw, c.icon);
+        tx += iw + 10;
+      }
+      ctx.font = v2Font(800, c.fs);
+      ctx.fillStyle = V2.ink;
+      ctx.fillText(c.f.big, tx, base);
+      ctx.font = v2Font(600, smallFs);
+      ctx.fillStyle = V2.sub;
+      c.lines.forEach((t, i) => ctx.fillText(t, cx + padX, y + padY + bigFs + 6 + lh * (i + 0.8)));
+      cx += c.cw + gap;
+    }
+  }
+  return h;
+}
+function v2Cover(ctx, img, x, y, w, h) {
+  const ir = img.naturalWidth / img.naturalHeight, br = w / h;
+  let sx = 0, sy = 0, sw = img.naturalWidth, sh = img.naturalHeight;
+  if (ir > br) sx = (sw - (sw = sh * br)) / 2;
+  else sy = (sh - (sh = sw / br)) / 2;
+  ctx.imageSmoothingEnabled = true;
+  ctx.imageSmoothingQuality = "high";
+  ctx.drawImage(img, sx, sy, sw, sh, x, y, w, h);
+}
+/** The hotel's logo on its plate, right-aligned to xr and standing on yb. */
+function v2LogoPlate(ctx, logo, xr, yb, maxW, h, centre) {
+  if (!logo) return;
+  const pad = h * 0.2, inH = h - pad * 2, ar = logo.sw / logo.sh;
+  let lh = inH, lw = lh * ar;
+  if (lw > maxW - pad * 3) (lw = maxW - pad * 3), (lh = lw / ar);
+  const w = Math.max(h, lw + pad * 3), x = centre ? xr - w / 2 : xr - w, y = yb - h;
+  fillRoundRect(ctx, x, y, w, h, Math.min(24, h * 0.24), logo.pale ? "#0F2B33" : "#FFFFFF", logo.pale ? "rgba(255,255,255,0.35)" : null, 2);
+  ctx.imageSmoothingQuality = "high";
+  ctx.drawImage(logo.img, logo.sx, logo.sy, logo.sw, logo.sh, x + (w - lw) / 2, y + (h - lh) / 2, lw, lh);
+}
+const V2_DEEP = "15, 43, 51"; // #0F2B33, the ink the photo fades into
+export function renderSingleHotelCanvas(canvas, hotel, odds, format = "4:5") {
+  const wide = format === "16:9", story = format === "9:16", square = format === "1:1";
+  const W = wide ? 1920 : 1080, H = story ? 1920 : wide || square ? 1080 : 1350;
   canvas.width = W;
   canvas.height = H;
   const ctx = canvas.getContext("2d");
-  const F = v2Facts(hotel, odds);
-  const img = v2Photo(hotel);
-  v2Bg(ctx, W, H);
-  const pills = v2SinglePills(F);
-  const sub = [F.where, F.brand].filter(Boolean).join(" · ");
-  const status = F.st && F.st.tone === "danger" ? `${F.st.operatingStatus}` : "";
+  const F = v2Facts(hotel, odds), img = v2Photo(hotel), logo = V2_LOGO.get(hotel.id) || null;
+  const pad = wide ? 72 : 56, cw = wide ? 980 : W - pad * 2;
+  // stories: the app's own buttons cover the top 250 and the bottom 340 pixels
+  const topY = story ? 262 : pad, botY = story ? H - 352 : H - (square ? 44 : 52);
+  const footFs = square ? 28 : 30, bigFs = square ? 50 : story ? 62 : 58, smallFs = square ? 26 : story ? 32 : 30;
+  const scoreFs = square ? 124 : story ? 180 : wide ? 156 : 164;
 
-  if (format === "16:9") {
-    const pad = 64, colW = 900;
-    v2Header(ctx, pad, pad, colW, 40, tr("STAYODDS SCORE"));
-    // measure the left column, then centre it
-    const block = (draw, y0) => {
-      let y = y0;
-      ctx.font = v2Font(800, 210);
-      if (draw) {
-        ctx.fillStyle = V2.orange;
-        ctx.fillText(v2ScoreText(F), pad - 6, y + 175);
-      }
-      y += 200;
-      y += v2Text(ctx, F.name, pad, y, colW, 60, 800, V2.ink, 64, 2, draw) + 4;
-      y += v2Text(ctx, sub, pad, y, colW, 25, 400, V2.sub, 32, 1, draw) + 22;
-      if (status) y += v2Text(ctx, status, pad, y, colW, 24, 700, "#B91C1C", 30, 1, draw) + 10;
-      y += v2Pills(ctx, pills, pad, y, colW, 23, draw) + 20;
-      y += v2Text(ctx, v2BuiltFrom(F), pad, y, colW, 20, 400, V2.muted, 28, 3, draw);
-      return y - y0;
+  // from the bottom up: footer, facts, place, name, score
+  const facts = v2BigFacts(F, 3);
+  const factsH = v2FactRow(ctx, facts, pad, 0, cw, bigFs, smallFs, false);
+  const factsY = botY - footFs - (square ? 24 : 32) - factsH;
+  const closed = F.st && F.st.tone === "danger" ? F.st.operatingStatus : "";
+  const placeFs = square ? 30 : story ? 38 : 36;
+  let y = factsY - (square ? 26 : 34);
+  const closedY = y;
+  if (closed) y -= placeFs * 1.9;
+  const placeBase = y - placeFs * 0.2;
+  y -= placeFs * 1.25;
+  const name = v2FitName(ctx, F.name, cw, square ? 70 : story ? 90 : 84, square ? 46 : 52);
+  const nameTop = y - name.lines.length * name.lh;
+  const labFs = Math.round(scoreFs * 0.19), scoreH = Math.round(scoreFs * 1.36), scoreY = nameTop - (square ? 20 : 28) - scoreH;
+
+  // the photo, edge to edge, fading into deep ink behind the words
+  ctx.fillStyle = `rgb(${V2_DEEP})`;
+  ctx.fillRect(0, 0, W, H);
+  // no taller than it needs to be: the less it is blown up, the sharper it stays
+  const photoH = wide ? H : Math.min(factsY + 10, nameTop + Math.round(name.lh * 1.6));
+  let middle = null;
+  if (img) v2Cover(ctx, img, 0, 0, W, photoH);
+  else {
+    // no photo: our own orange, with rings of light round the hotel's logo
+    const g = ctx.createLinearGradient(0, 0, W, photoH);
+    g.addColorStop(0, "#FFB27A");
+    g.addColorStop(0.55, V2.orange);
+    g.addColorStop(1, V2.deep);
+    ctx.fillStyle = g;
+    ctx.fillRect(0, 0, W, photoH);
+    const cx = wide ? 1480 : W / 2, cy = wide ? H / 2 : (topY + 70 + scoreY) / 2;
+    ctx.save();
+    ctx.beginPath();
+    ctx.rect(0, 0, W, photoH);
+    ctx.clip();
+    [620, 460, 320, 200].forEach((r) => {
+      ctx.fillStyle = "rgba(255,255,255,0.10)";
+      ctx.beginPath();
+      ctx.arc(cx, cy, r, 0, Math.PI * 2);
+      ctx.fill();
+    });
+    ctx.restore();
+    middle = () => {
+      if (logo) v2LogoPlate(ctx, logo, cx, cy + (square ? 60 : 100), wide ? 640 : 620, square ? 120 : 200, true);
+      else if (KEY_IMG) ctx.drawImage(KEY_IMG, cx - (square ? 64 : 95), cy - (square ? 64 : 95), square ? 128 : 190, square ? 128 : 190);
     };
-    const top = pad + 40 + 30, avail = H - pad - top;
-    const hgt = block(false, 0);
-    block(true, top + Math.max(0, (avail - hgt) / 2));
-    v2PhotoBox(ctx, img, pad + colW + 56, pad, W - (pad + colW + 56) - pad, H - pad * 2, 32, { footer: true, fs: 20 });
-    return;
+  }
+  const fade = (x0, y0, x1, y1, stops) => {
+    const g = ctx.createLinearGradient(x0, y0, x1, y1);
+    stops.forEach(([p, a]) => g.addColorStop(p, `rgba(${V2_DEEP}, ${a})`));
+    ctx.fillStyle = g;
+    ctx.fillRect(0, 0, W, photoH + 1);
+  };
+  if (wide) fade(0, 0, 1500, 0, [[0, 0.94], [0.45, 0.8], [0.75, 0.3], [1, 0]]);
+  else {
+    const f0 = scoreY + scoreH * 0.1, at = (v) => Math.max(0, Math.min(1, (v - f0) / (photoH - f0)));
+    fade(0, f0, 0, photoH, [[0, 0], [at(nameTop), 0.62], [at(nameTop + name.lh), 0.86], [1, 1]]);
   }
 
-  const story = format === "9:16";
-  const pad = story ? 64 : 52;
-  const cw = W - pad * 2;
-  let y = story ? 80 : 52;
-  v2Header(ctx, pad, y, cw, story ? 40 : 34, tr("STAYODDS SCORE"));
-  y += (story ? 40 : 34) + (story ? 36 : 20);
-  if (story) {
-    ctx.font = v2Font(800, 250);
+  if (middle) middle();
+
+  // our name, top left
+  const hs = story ? 46 : 42;
+  ctx.font = v2Font(800, hs);
+  const ww = ctx.measureText("StayOdds.").width;
+  fillRoundRect(ctx, pad, topY, hs + ww + 58, hs + 34, 22, "#FFFFFF");
+  ctx.textBaseline = "middle";
+  if (KEY_IMG) ctx.drawImage(KEY_IMG, pad + 20, topY + 17, hs, hs);
+  ctx.fillStyle = V2.ink;
+  ctx.fillText("StayOdds", pad + hs + 32, topY + 17 + hs / 2 + 2);
+  const sw0 = ctx.measureText("StayOdds").width;
+  ctx.fillStyle = V2.orange;
+  ctx.fillText(".", pad + hs + 32 + sw0, topY + 17 + hs / 2 + 2);
+  ctx.textBaseline = "alphabetic";
+
+  // the score on its white plate, the hotel's logo level with it on the right
+  if (F.score != null) {
+    ctx.font = v2Font(800, scoreFs);
+    const t = v2ScoreText(F), sw = ctx.measureText(t).width;
+    fillRoundRect(ctx, pad, scoreY, sw + scoreFs * 0.42, scoreH, 30, "#FFFFFF");
     ctx.fillStyle = V2.orange;
-    ctx.fillText(v2ScoreText(F), pad - 8, y + 210);
-    y += 240;
-    y += v2Text(ctx, F.name, pad, y, cw, 70, 800, V2.ink, 74, 2, true) + 6;
-    y += v2Text(ctx, sub, pad, y, cw, 28, 400, V2.sub, 34, 1, true) + 26;
-  } else {
-    ctx.font = v2Font(800, 160);
-    const sw = ctx.measureText(v2ScoreText(F)).width;
-    ctx.fillStyle = V2.orange;
-    ctx.fillText(v2ScoreText(F), pad - 6, y + 134);
-    const nx = pad + sw + 22, nw = W - pad - nx;
-    const nh = v2Text(ctx, F.name, nx, 0, nw, 48, 800, V2.ink, 52, 2, false);
-    const ny = y + 134 - nh - 34;
-    v2Text(ctx, F.name, nx, ny, nw, 48, 800, V2.ink, 52, 2, true);
-    v2Text(ctx, sub, nx, ny + nh + 2, nw, 21, 400, V2.sub, 26, 1, true);
-    y += 156;
+    ctx.fillText(t, pad + scoreFs * 0.2, scoreY + scoreFs * 0.9);
+    let lf = labFs;
+    ctx.font = v2Font(700, lf);
+    while (lf > 14 && ctx.measureText(tr("StayOdds score")).width > sw) ctx.font = v2Font(700, (lf -= 1));
+    ctx.fillStyle = V2.ink;
+    ctx.fillText(tr("StayOdds score"), pad + scoreFs * 0.23, scoreY + scoreFs * 1.18);
   }
-  if (status) y += v2Text(ctx, status, pad, y, cw, story ? 26 : 21, 700, "#B91C1C", 30, 1, true) + 8;
-  const pfs = story ? 26 : 21;
-  y += v2Pills(ctx, pills, pad, y, cw, pfs, true) + (story ? 24 : 16);
-  y += v2Text(ctx, v2BuiltFrom(F), pad, y, cw, story ? 23 : 18, 400, V2.muted, story ? 32 : 25, 3, true) + (story ? 24 : 14);
-  const bottom = H - (story ? 64 : 40);
-  v2PhotoBox(ctx, img, pad, y, cw, Math.max(120, bottom - y), story ? 34 : 28, { footer: true, fs: story ? 22 : 19 });
+  if (logo && img) v2LogoPlate(ctx, logo, pad + cw, scoreY + scoreH, square ? 330 : 400, Math.round(scoreH * 0.66));
+
+  ctx.fillStyle = "#FFFFFF";
+  ctx.font = v2Font(800, name.fs);
+  name.lines.forEach((t, i) => ctx.fillText(t, pad, nameTop + name.lh * (i + 0.8)));
+  let pf = placeFs;
+  ctx.font = v2Font(600, pf);
+  while (pf > 20 && ctx.measureText(F.where).width > cw) ctx.font = v2Font(600, (pf -= 1));
+  ctx.fillText(F.where, pad, placeBase);
+  if (closed) {
+    ctx.font = v2Font(700, placeFs * 0.8);
+    const w = ctx.measureText(closed).width + 44;
+    fillRoundRect(ctx, pad, closedY - placeFs * 1.5, w, placeFs * 1.5, 16, "#B91C1C");
+    ctx.fillStyle = "#FFFFFF";
+    ctx.fillText(closed, pad + 22, closedY - placeFs * 0.47);
+  }
+  v2FactRow(ctx, facts, pad, factsY, cw, bigFs, smallFs, true);
+  ctx.font = v2Font(700, footFs);
+  ctx.fillStyle = "#FFFFFF";
+  ctx.fillText("stayodds.com", pad, botY);
+  ctx.font = v2Font(600, footFs);
+  const ft = tr(V2_COUNT);
+  ctx.fillText(ft, pad + cw - ctx.measureText(ft).width, botY);
 }
 
 /* ---------- comparisons ---------- */
@@ -2660,17 +2881,19 @@ function v2Verdict(list) {
   out.runs.push(...tailRun);
   return out;
 }
-function v2ColPills(F, max) {
+const AWARD_RE = /MICHELIN|Forbes|50 Best|World's Best|LaListe/;
+/** card: on a picture the words must stay big, so the long ones (sources, the price rank) stay on the Compare page */
+function v2ColPills(F, max, card) {
   const p = [];
   if (F.g.length === 1) {
     const s = F.g[0];
     p.push([B(`${srcName(s[0]).replace(/^./, (c) => c.toUpperCase())} ${fmtRating(s[1], s[2])}`), T(s[3] ? ` · ${num(s[3])} ${tr("reviews")}` : "")]);
   } else if (F.g.length > 1) {
-    p.push([B(`${tr("Guests")} ${F.guest100}%`), T(` · ${num(F.reviews)} ${tr("reviews")}, ${F.g.length} ${tr("sources")}`)]);
+    p.push([B(`${tr("Guests")} ${F.guest100}%`), T(` · ${num(F.reviews)} ${tr("reviews")}${card ? "" : `, ${F.g.length} ${tr("sources")}`}`)]);
   }
-  if (F.crit.length) p.push([B(tr("Critics")), T(` ${F.crit[0]}`)]);
+  if (F.crit.length) p.push(AWARD_RE.test(F.crit[0]) ? [B(F.crit[0])] : [B(tr("Critics")), T(` ${F.crit[0]}`)]);
   if (F.ours) p.push([B(tr("Our stay")), T(` ${F.ours}`)]);
-  p.push(...v2RankPills(F));
+  p.push(...(card ? v2RankPills({ ar: F.ar && F.ar[0] / F.ar[1] <= 0.5 ? F.ar : null }) : v2RankPills(F)));
   return p.slice(0, max);
 }
 function v2Column(ctx, e, x, y, w, photoH, s, verdict, draw, row) {
@@ -2683,10 +2906,12 @@ function v2Column(ctx, e, x, y, w, photoH, s, verdict, draw, row) {
   if (row) {
     const pw = Math.round(w * 0.46);
     if (draw) v2PhotoBox(ctx, v2Photo(e.h), x, y, pw, photoH, fs(22), { badge, badgeFs: fs(16) });
+    if (draw) v2LogoPlate(ctx, V2_LOGO.get(e.h.id), x + pw - fs(12), y + photoH - fs(12), pw * 0.5, fs(62));
     ix = x + pw + fs(26);
     iw = w - pw - fs(26);
   } else {
     if (draw) v2PhotoBox(ctx, v2Photo(e.h), x, y, w, photoH, fs(22), { badge, badgeFs: fs(16) });
+    if (draw) v2LogoPlate(ctx, V2_LOGO.get(e.h.id), x + w - fs(12), y + photoH - fs(12), w * 0.5, fs(62));
     iy = y + photoH + fs(18);
   }
   // info block
@@ -2698,16 +2923,33 @@ function v2Column(ctx, e, x, y, w, photoH, s, verdict, draw, row) {
       ctx.fillStyle = quiet ? V2.quiet : V2.orange;
       ctx.fillText(v2ScoreText(F), ix - 2, yy + sfs * 0.82);
     }
-    yy += sfs * 0.9 + fs(6);
-    yy += v2Text(ctx, F.name, ix, yy, iw, fs(28), 800, V2.ink, fs(32), 2, d);
-    const sub = `${F.where}${F.gbp ? ` · ${tr("from")} £${num(F.gbp)} ${tr("a night")}` : ""}`;
-    yy += v2Text(ctx, sub, ix, yy, iw, fs(17), 400, V2.sub, fs(22), 2, d) + fs(10);
+    yy += fs(96) * 0.9 + fs(6);
+    // the whole name, and every column's next line at the same height
+    const nm = v2FitName(ctx, F.name, iw, fs(28), fs(20), [[2, fs(23)], [3, fs(19)], [4, fs(16)], [6, 10]]);
+    if (d) {
+      ctx.fillStyle = V2.ink;
+      nm.lines.forEach((t, i) => ctx.fillText(t, ix, yy + nm.lh * (i + 0.82)));
+    }
+    e.nameH = nm.lines.length * nm.lh;
+    yy += (row ? e.nameH : Math.max(e.nameH, e.rowNameH || 0)) + fs(4);
+    let wf = fs(18);
+    for (const t of [F.where, F.gbp ? `${tr("from")} £${num(F.gbp)} ${tr("a night")}` : ""]) {
+      wf = fs(18);
+      ctx.font = v2Font(500, wf);
+      while (wf > fs(12) && ctx.measureText(t).width > iw) ctx.font = v2Font(500, (wf -= 0.5));
+      if (d && t) {
+        ctx.fillStyle = V2.sub;
+        ctx.fillText(t, ix, yy + fs(18));
+      }
+      yy += fs(24);
+    }
+    yy += fs(8);
     if (F.st && F.st.tone === "danger") yy += v2Text(ctx, F.st.operatingStatus, ix, yy, iw, fs(17), 700, "#B91C1C", fs(22), 1, d) + fs(6);
-    yy += v2Pills(ctx, v2ColPills(F, row ? 3 : 4), ix, yy, iw, fs(17), d);
+    yy += v2Pills(ctx, v2ColPills(F, e.pills || 4, true), ix, yy, iw, fs(17), d);
     return yy - y0;
   };
   if (row) {
-    const h = info(false, 0);
+    const h = (e.infoH = info(false, 0));
     info(draw, y + Math.max(0, (photoH - h) / 2));
     return photoH;
   }
@@ -2715,10 +2957,12 @@ function v2Column(ctx, e, x, y, w, photoH, s, verdict, draw, row) {
 }
 function v2Compare(canvas, entries, format) {
   const W = format === "16:9" ? 1920 : 1080;
-  const H = format === "9:16" ? 1920 : 1080;
+  const tall = format === "4:5";
+  const H = format === "9:16" ? 1920 : tall ? 1350 : 1080;
   canvas.width = W;
   canvas.height = H;
   const ctx = canvas.getContext("2d");
+  ctx.imageSmoothingQuality = "high";
   const list = entries.map(([h, o]) => ({ h, F: v2Facts(h, o) }));
   const verdict = v2Verdict(list);
   const n = list.length;
@@ -2727,18 +2971,21 @@ function v2Compare(canvas, entries, format) {
   const story = format === "9:16", wide = format === "16:9";
   const pad = wide ? 64 : story ? 56 : 48;
   const cw = W - pad * 2;
-  let y = wide ? 56 : story ? 72 : 48;
-  const hs = wide ? 38 : story ? 40 : 32;
+  let y = wide ? 56 : story ? 262 : 48; // stories: the app covers the top 250 and the bottom 340 pixels
+  const hs = wide ? 38 : story ? 40 : tall ? 40 : 32;
   v2Header(ctx, pad, y, cw, hs, tag);
   y += hs + (story ? 30 : 20);
-  const tfs = wide ? 44 : story ? 52 : 34;
-  y += v2Text(ctx, verdict.title, pad, y, cw, tfs, 800, V2.ink, tfs * 1.1, 2, true) + (story ? 24 : 16);
+  const tfs = wide ? 44 : story ? 52 : tall ? 46 : 34;
+  const head = v2FitName(ctx, verdict.title, cw, tfs, 20, [[1, tfs * 0.84], [2, tfs * 0.6], [3, 16]]);
+  ctx.fillStyle = V2.ink;
+  head.lines.forEach((t, i) => ctx.fillText(t, pad, y + head.lh * (i + 0.86)));
+  y += head.lines.length * head.lh + (story ? 30 : 22);
   // bottom: verdict box + footer
-  const vfs = wide ? 22 : story ? 25 : 19;
+  const vfs = wide ? 22 : story ? 25 : tall ? 26 : 19;
   const vpadX = Math.round(vfs * 1.2), vpadY = Math.round(vfs * 0.9);
   const vh = v2Para(ctx, verdict.runs, 0, 0, cw - vpadX * 2, vfs, vfs * 1.38, false) + vpadY * 2;
-  const ffs = wide ? 19 : story ? 21 : 17;
-  const footY = H - (story ? 52 : wide ? 44 : 36);
+  const ffs = wide ? 19 : story ? 21 : tall ? 25 : 17;
+  const footY = H - (story ? 352 : wide ? 44 : 36);
   const vy = footY - ffs - (story ? 26 : 18) - vh;
   fillRoundRect(ctx, pad, vy, cw, vh, 18, "#FFFFFF");
   v2Para(ctx, verdict.runs, pad + vpadX, vy + vpadY - 2, cw - vpadX * 2, vfs, vfs * 1.38, true);
@@ -2746,9 +2993,12 @@ function v2Compare(canvas, entries, format) {
   // middle: hotels
   const top = y, bottom = vy - (story ? 30 : 20), avail = bottom - top;
   if (story) {
-    const gap = n === 2 ? 44 : 28;
+    const gap = n === 2 ? 34 : 22;
     const rowH = Math.min(n === 2 ? 560 : 400, (avail - gap * (n - 1)) / n);
-    const s = n === 2 ? 1.15 : 1.0;
+    let s = n === 2 ? 1.22 : 1.04;
+    list.forEach((e) => (e.pills = n === 2 ? 3 : 2));
+    const tallest = () => Math.max(...list.map((e) => (v2Column(ctx, e, pad, 0, cw, rowH, s, verdict, false, true), e.infoH)));
+    while (s > 0.6 && tallest() > rowH) s -= 0.02; // no words over the hotel below
     const total = rowH * n + gap * (n - 1);
     let ry = top + (avail - total) / 2;
     for (const e of list) {
@@ -2759,10 +3009,18 @@ function v2Compare(canvas, entries, format) {
   }
   const gap = wide ? 40 : n === 2 ? 28 : 20;
   const colW = (cw - gap * (n - 1)) / n;
-  const s = wide ? (n === 2 ? 1.35 : 1.08) : n === 2 ? 1.0 : 0.82;
+  let s = wide ? (n === 2 ? 1.35 : 1.08) : tall ? (n === 2 ? 1.32 : 1.05) : n === 2 ? 1.0 : 0.82;
   // photo height: as tall as fits after the tallest info block
-  const infoH = Math.max(...list.map((e) => v2Column(ctx, e, 0, 0, colW, 0, s, verdict, false, false)));
-  const photoH = Math.max(160, Math.min(wide ? 470 : 400, avail - infoH));
+  let infoH = 0;
+  for (; ; s -= 0.02) {
+    list.forEach((e) => (e.rowNameH = 0));
+    list.forEach((e) => v2Column(ctx, e, 0, 0, colW, 0, s, verdict, false, false));
+    const rowNameH = Math.max(...list.map((e) => e.nameH));
+    list.forEach((e) => (e.rowNameH = rowNameH));
+    infoH = Math.max(...list.map((e) => v2Column(ctx, e, 0, 0, colW, 0, s, verdict, false, false)));
+    if (infoH + 240 <= avail || s < 0.6) break;
+  }
+  const photoH = Math.max(160, Math.min(wide ? 470 : tall ? 560 : 400, avail - infoH));
   let cx = pad;
   const colTotal = photoH + infoH;
   const cy = top + Math.max(0, (avail - colTotal) / 2);
@@ -2771,10 +3029,10 @@ function v2Compare(canvas, entries, format) {
     cx += colW + gap;
   }
 }
-export function renderVsCanvas(canvas, hotelA, hotelB, oddsA, oddsB, format = "1:1") {
+export function renderVsCanvas(canvas, hotelA, hotelB, oddsA, oddsB, format = "4:5") {
   v2Compare(canvas, [[hotelA, oddsA], [hotelB, oddsB]], format);
 }
-export function renderThreeWayCanvas(canvas, hotelA, hotelB, hotelC, oddsA, oddsB, oddsC, format = "1:1") {
+export function renderThreeWayCanvas(canvas, hotelA, hotelB, hotelC, oddsA, oddsB, oddsC, format = "4:5") {
   v2Compare(canvas, [[hotelA, oddsA], [hotelB, oddsB], [hotelC, oddsC]], format);
 }
 

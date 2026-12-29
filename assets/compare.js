@@ -85,7 +85,7 @@ import {
 import { TRAVEL_STYLES, matchesTravelStyle } from "./stayodds-categories.js?v=4";
 import { isKind } from "./stayodds-kinds.js?v=1";
 import { awardLinkAttrs, awardListHref, awardShortLabel, awardTag } from "./stayodds-awards.js?v=1";
-import { compareFactPills, compareFacts, compareVerdict, extractTopKeyFacts, loadShareFacts } from "./stayodds-share-card.js?v=16";
+import { compareFactPills, compareFacts, compareVerdict, extractTopKeyFacts, loadShareFacts } from "./stayodds-share-card.js?v=17";
 import { didYouMeanHtml } from "./stayodds-suggest.js?v=2";
 import { mountCompareWeather } from "./stayodds-compare-weather.js?v=3";
 import { mountCompareMap, neighboursHtml, word } from "./stayodds-compare-map.js?v=2";
@@ -2094,7 +2094,7 @@ async function boot() {
         state.hotels.find((h) => h.id === state.idC) ||
         state.hotels.find((h) => h.id !== ha.id && h.id !== hb.id);
       if (hc) {
-        const { openThreeWayShareModal } = await import("./stayodds-share-card.js?v=16");
+        const { openThreeWayShareModal } = await import("./stayodds-share-card.js?v=17");
         openThreeWayShareModal(ha, hb, hc, getOdds(ha), getOdds(hb), getOdds(hc));
         if (typeof window.trackEvent === "function") {
           window.trackEvent("open_share_card", "vs_three_hotel", `${ha.name} vs ${hb.name} vs ${hc.name}`);
@@ -2102,7 +2102,7 @@ async function boot() {
         return;
       }
     }
-    const { openVsShareModal } = await import("./stayodds-share-card.js?v=16");
+    const { openVsShareModal } = await import("./stayodds-share-card.js?v=17");
     openVsShareModal(ha, hb, getOdds(ha), getOdds(hb));
     if (typeof window.trackEvent === "function") {
       window.trackEvent("open_share_card", "vs_pair", `${ha.name} vs ${hb.name}`);
