@@ -283,6 +283,8 @@ async function push(row: Row, jwt: string, alert?: { title: string; body: string
   // (Oliver 11 Dec, BA800: the island and the Lock Screen disagreed after a push)
   if (typeof st.delayMinutes === "number") contentState.delayMinutes = st.delayMinutes;
   for (const k of ["departNew", "arriveNew", "baggage", "arriveTerminal", "wxTemp", "wxSymbol", "wxWords", "homeTz", "homeName"]) if (typeof st[k] === "string" && st[k]) contentState[k] = st[k];
+  // in the air the card puts its own T in front of the terminal ("TT2", Oliver 29 Dec 2026), and only shows it with no weather
+  if (contentState.arriveTerminal && !contentState.wxTemp && st.phase !== "landed") delete contentState.arriveTerminal;
   // 1.5.3: the live home clock on the card (Oliver 20 Dec: home time visible at all times); a push must not drop it
   if (typeof st.homeAway === "boolean") contentState.homeAway = st.homeAway;
   if (st.cancelled === true) contentState.cancelled = true;
