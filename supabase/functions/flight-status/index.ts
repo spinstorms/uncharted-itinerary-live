@@ -88,17 +88,18 @@ async function consume(sbUrl: string, sbKey: string, pass: string | null): Promi
 }
 
 
-// ---- AeroDataBox (RapidAPI free Basic plan: 400 units a month, hard limit; Oliver 17 Dec 2026) ----
+// ---- AeroDataBox (RapidAPI Pro plan, $8 a month: 5,000 units, hard limit, commercial use allowed; Oliver 29 Dec 2026) ----
 // Used for timetables (the flight list on a route and date, a flight number's times on a date); Aviationstack stays
 // for the day-of-flight looks (gate, delay, belt). Each reads the other's answers from the shared cache and takes
 // over when the other has run out. Times are the airline's timetable for that exact date, never another day's.
-// Secret: AERODATABOX_RAPIDAPI_KEY. Calls cost 2 units each (Tier 2), so the cap counts calls (190 = 380 units).
+// Secret: AERODATABOX_RAPIDAPI_KEY. Calls cost 2 units each (Tier 2), so the cap counts calls (2,400 = 4,800 units).
+// The limit has a new name (it was AERODATABOX_MONTHLY_CALLS), so an old number saved for the free plan cannot hold it down.
 const ADB = "https://aerodatabox.p.rapidapi.com";
 async function adbConsume(sbUrl: string, sbKey: string, pass: string | null): Promise<boolean> {
-  const rawCap = Number(Deno.env.get("AERODATABOX_MONTHLY_CALLS") ?? "190");
-  const cap = Number.isFinite(rawCap) ? Math.min(Math.max(Math.floor(rawCap), 0), 1_000_000) : 190;
+  const rawCap = Number(Deno.env.get("AERODATABOX_PRO_MONTHLY_CALLS") ?? "2400");
+  const cap = Number.isFinite(rawCap) ? Math.min(Math.max(Math.floor(rawCap), 0), 2400) : 2400;
   const q = await rest(sbUrl, sbKey, "rpc/try_consume_monthly_quota", {
-    method: "POST", body: JSON.stringify({ p_service: "aerodatabox", p_monthly_cap: await capFor(cap, pass, 195) }),
+    method: "POST", body: JSON.stringify({ p_service: "aerodatabox", p_monthly_cap: await capFor(cap, pass, 2400) }),
   });
   return q.ok ? Boolean((await q.json())[0]?.allowed) : false;
 }
@@ -107,8 +108,8 @@ async function adbGet(path: string, sbUrl: string, sbKey: string, pass: string |
   const key = Deno.env.get("AERODATABOX_RAPIDAPI_KEY");
   if (!key) return { ok: false, status: 0, body: null };
   if (!(await adbConsume(sbUrl, sbKey, pass))) return { ok: false, status: 429, body: null };
-  // the free plan allows one request a second
-  const wait = adbLast + 1100 - Date.now();
+  // the Pro plan allows two requests a second
+  const wait = adbLast + 550 - Date.now();
   if (wait > 0) await new Promise((r) => setTimeout(r, wait));
   adbLast = Date.now();
   const r = await fetch(`${ADB}${path}`, { headers: { "X-RapidAPI-Key": key, "X-RapidAPI-Host": "aerodatabox.p.rapidapi.com" } });
@@ -597,9 +598,9 @@ Deno.serve(async (req: Request) => {
       method: "POST", body: JSON.stringify({ p_service: SERVICE, p_monthly_cap: await capFor(cap, pass, 95) }),
     });
     const quota = q.ok ? (await q.json())[0] : null;
-    // Aviationstack used up for the month: near departure AeroDataBox is still asked, so the two really share the load
+    // Aviationstack used up for the month: AeroDataBox is asked instead, before departure, in the air and for the belt
     const near = window === "C" || window === "G" || window === "H" || window === "D";
-    if (!quota?.allowed && !(near && Deno.env.get("AERODATABOX_RAPIDAPI_KEY"))) {
+    if (!quota?.allowed && !Deno.env.get("AERODATABOX_RAPIDAPI_KEY")) {
       return answer
         ? send({ status: "live", ...answer, fetchedAt: asOf })
         : send({ status: "estimate", reason: "cap_reached" });
@@ -617,7 +618,7 @@ Deno.serve(async (req: Request) => {
     // also stands alone when Aviationstack has nothing (Oliver, 26 Dec 2026: Iceland and Norway were flown with no gate; its
     // gate used to be thrown away then).
     let second = false;
-    if (near && (!payload || !payload.depart?.gate || !payload.depart?.runway)) {
+    if (!quota?.allowed || (near && (!payload || !payload.depart?.gate || !payload.depart?.runway))) {
       try {
         const r = await adbGet(`/flights/number/${flight}/${date}?dateLocalRole=Departure&withAircraftImage=false&withLocation=false`, sbUrl, sbKey, pass);
         second = r.ok;
@@ -642,6 +643,13 @@ Deno.serve(async (req: Request) => {
           const best = mine && gate && mine !== gate ? (newB && !newA ? gate : newA ? mine : old ?? mine) : mine ?? gate ?? old;
           payload.depart = { ...(payload.depart ?? {}), gate: best, gates: { a: mine ?? had.a ?? null, b: gate ?? had.b ?? null }, terminal: payload.depart?.terminal ?? term };
           if (x?.arrival?.gate && payload.arrive && !payload.arrive.gate) payload.arrive.gate = x.arrival.gate;
+          // the only one asked: what it says of the arrival and of the flight itself counts too
+          if (own && !quota?.allowed) {
+            const said = ({ EnRoute: "active", Departed: "active", Approaching: "active", Arrived: "landed", Canceled: "cancelled", Diverted: "diverted" } as Record<string, string>)[String(own.status)];
+            if (said) payload.flightStatus = said;
+            const lands = at(own.arrival?.revisedTime) ?? at(own.arrival?.predictedTime);
+            payload.arrive = { ...(payload.arrive ?? {}), baggage: own.arrival?.baggageBelt ?? payload.arrive?.baggage ?? null, terminal: own.arrival?.terminal ?? payload.arrive?.terminal ?? null, estimated: lands ?? payload.arrive?.estimated ?? null };
+          }
           // a new departure time from AeroDataBox when Aviationstack still says on time
           const sch = Date.parse(x?.departure?.scheduledTime?.utc ?? "");
           const rev = Date.parse(x?.departure?.revisedTime?.utc ?? x?.departure?.runwayTime?.utc ?? "");
