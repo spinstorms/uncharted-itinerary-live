@@ -1,0 +1,53 @@
+name: Fill the gaps in the awards lists (free)
+
+# Oliver, 29 Dec 2026: "I don't want any of the lists missing hotels ... I give permission to add them and access supabase.
+# But only do this once". fill = LiteAPI only (free). send = one run of writes, reads nothing from Supabase. Manual only.
+on:
+  workflow_dispatch:
+    inputs:
+      step:
+        type: choice
+        options: [fill, send-dry-run, send]
+        default: fill
+
+permissions:
+  contents: write
+
+concurrency:
+  group: award-gap
+  cancel-in-progress: false
+
+jobs:
+  gap:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Match the hotels (LiteAPI, no Supabase)
+        if: inputs.step == 'fill'
+        env:
+          NUITEE_API_KEY: ${{ secrets.NUITEE_API_KEY }}
+        run: python3 scripts/award_gap.py fill
+      - name: Save the matches
+        if: inputs.step == 'fill'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/award-gap-2026-12-fill.json
+          git commit -m "Award hotels: free matches to check" || exit 0
+          git pull --rebase origin main && git push
+      - name: Send dry run
+        if: inputs.step == 'send-dry-run'
+        run: python3 scripts/award_gap.py send
+      - name: Send once
+        if: inputs.step == 'send'
+        env:
+          SUPABASE_FLUSHING: "1"
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
+        run: python3 scripts/award_gap.py send --live

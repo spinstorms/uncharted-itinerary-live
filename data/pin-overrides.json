@@ -1,6 +1,11 @@
 {
  "_note": "Map pin fixes (Oliver 22 Dec 2026: Street View showed the back of the Four Seasons Bangkok because its pin was 200 m off). The build puts these over the Supabase pins for the website and the apps; Supabase is untouched. From the free pin check of 30 Nov (data/pin-audit-full.json, LiteAPI + OpenStreetMap) where the pin was still the old one.",
  "hotels": {
+  "adler-ritten": {
+   "lat": 46.5345776,
+   "lng": 11.4394461,
+   "source": "openstreetmap (ADLER Ritten), exactly the same name, 613 m from the old pin, 29 Dec 2026"
+  },
   "al-maha-dubai": {
    "lat": 24.823288,
    "lng": 55.66253,
@@ -9,6 +14,20 @@
     24.8325,
     55.6644
    ]
+  },
+  "alila-yangshuo": {
+   "lat": 24.78241,
+   "lng": 110.51784,
+   "source": "award page: MICHELIN, OpenStreetMap and our Google Maps check (pin-audit.json) agree",
+   "was": [
+    24.8630286,
+    110.4871831
+   ]
+  },
+  "altapura": {
+   "lat": 45.2972881,
+   "lng": 6.5744262,
+   "source": "openstreetmap (Altapura), exactly the same name, 803 m from the old pin, 29 Dec 2026"
   },
   "amangiri-utah": {
    "lat": 37.0146238,
@@ -46,6 +65,11 @@
     -9.272081
    ]
   },
+  "atami-izusan-karaku": {
+   "lat": 35.1129304,
+   "lng": 139.0867221,
+   "source": "openstreetmap (Atami Izusan Karaku), exactly the same name, 1070 m from the old pin, 29 Dec 2026"
+  },
   "atlantis-sanya": {
    "lat": 18.3587774,
    "lng": 109.7408281,
@@ -53,6 +77,15 @@
    "was": [
     18.357786,
     109.74189
+   ]
+  },
+  "awasi-mendoza": {
+   "lat": -33.119188,
+   "lng": -68.9267973,
+   "source": "award page: LA LISTE position used (address Costa Flores, Lujan de Cuyo); MICHELIN is 3.7 km from that",
+   "was": [
+    -33.242858,
+    -68.909098
    ]
   },
   "ballyvolane-house": {
@@ -81,6 +114,11 @@
     18.667284,
     -68.400475
    ]
+  },
+  "barcelo-maya-riviera": {
+   "lat": 20.4841517,
+   "lng": -87.2489906,
+   "source": "openstreetmap (Barceló Maya Riviera), exactly the same name, 939 m from the old pin, 29 Dec 2026"
   },
   "baumaniere-les-baux-de-provence": {
    "lat": 43.746874,
@@ -145,6 +183,15 @@
     2.726635
    ]
   },
+  "casamolle": {
+   "lat": -29.98271,
+   "lng": -70.94231,
+   "source": "award page: MICHELIN puts it at El Molle, which is also the town we show; no second source",
+   "was": [
+    -30.032095,
+    -70.708094
+   ]
+  },
   "cavallo-point-lodge": {
    "lat": 37.834908,
    "lng": -122.479836,
@@ -153,6 +200,11 @@
     37.8376806,
     -122.4794021
    ]
+  },
+  "chateau-de-vignee": {
+   "lat": 50.1578142,
+   "lng": 5.0746265,
+   "source": "openstreetmap (Château de Vignée), exactly the same name, 312 m from the old pin, 29 Dec 2026"
   },
   "cheval-blanc-st-barth": {
    "lat": 17.9191396,
@@ -190,6 +242,21 @@
     25.719852
    ]
   },
+  "das-james": {
+   "lat": 54.8121606,
+   "lng": 9.4556786,
+   "source": "openstreetmap (Das James), exactly the same name, 394 m from the old pin, 29 Dec 2026"
+  },
+  "der-oschberghof": {
+   "lat": 47.9655528,
+   "lng": 8.5476838,
+   "source": "openstreetmap (Der Öschberghof), exactly the same name, 564 m from the old pin, 29 Dec 2026"
+  },
+  "dimora-delle-balze": {
+   "lat": 37.0301028,
+   "lng": 14.9907562,
+   "source": "openstreetmap (Dimora delle Balze), exactly the same name, 354 m from the old pin, 29 Dec 2026"
+  },
   "domaine-des-etangs": {
    "lat": 45.7758818,
    "lng": 0.6426941,
@@ -207,6 +274,11 @@
     -15.7817,
     128.71728
    ]
+  },
+  "fairmont-peace-hotel": {
+   "lat": 31.2410848,
+   "lng": 121.485078,
+   "source": "openstreetmap (Fairmont Peace Hotel), exactly the same name, 428 m from the old pin, 29 Dec 2026"
   },
   "fairmont-riyadh": {
    "lat": 24.8085111,
@@ -280,6 +352,15 @@
     108.306456
    ]
   },
+  "gajoen": {
+   "lat": 31.81354,
+   "lng": 130.75711,
+   "source": "award page: Pin is in Meguro, Tokyo, where Hotel Gajoen Tokyo stands. The Tripadvisor link is the right hotel (Kirishima); the booking-guest score (323 reviews, i",
+   "was": [
+    35.631434,
+    139.713973
+   ]
+  },
   "gilpin-hotel-and-lake-house": {
    "lat": 54.3419963,
    "lng": -2.8815793,
@@ -316,6 +397,20 @@
     -156.440463
    ]
   },
+  "hacienda-bambusa": {
+   "lat": 4.4217227,
+   "lng": -75.7610525,
+   "source": "openstreetmap (Haciënda Bambusa), exactly the same name, 2924 m from the old pin, 29 Dec 2026"
+  },
+  "harbor-house-inn": {
+   "lat": 39.13635,
+   "lng": -123.71955,
+   "source": "award page: MICHELIN and OpenStreetMap agree on Elk, California; our pin is in Maine",
+   "was": [
+    43.850697,
+    -69.630306
+   ]
+  },
   "harbour-village-beach-club-bonaire": {
    "lat": 12.163278,
    "lng": -68.286137,
@@ -334,6 +429,21 @@
     135.6683
    ]
   },
+  "hotel-del-parque": {
+   "lat": -2.1449691,
+   "lng": -79.8694933,
+   "source": "openstreetmap (Hotel del parque), exactly the same name, 385 m from the old pin, 29 Dec 2026"
+  },
+  "hotel-otavalo": {
+   "lat": 0.2248229,
+   "lng": -78.2625393,
+   "source": "openstreetmap (Hotel Otavalo), exactly the same name, 1065 m from the old pin, 29 Dec 2026"
+  },
+  "hotel-villino": {
+   "lat": 47.5675452,
+   "lng": 9.6728799,
+   "source": "openstreetmap (Villino), exactly the same name, 391 m from the old pin, 29 Dec 2026"
+  },
   "hyatt-regency-delhi": {
    "lat": 28.5692867,
    "lng": 77.1852278,
@@ -342,6 +452,26 @@
     28.68782,
     77.15251
    ]
+  },
+  "ikos-aria": {
+   "lat": 36.7552256,
+   "lng": 26.9886369,
+   "source": "openstreetmap (Ikos Aria), exactly the same name, 2877 m from the old pin, 29 Dec 2026"
+  },
+  "intercontinental-khao-yai-resort": {
+   "lat": 14.5099546,
+   "lng": 101.5329985,
+   "source": "openstreetmap (InterContinental Khao Yai Resort), exactly the same name, 395 m from the old pin, 29 Dec 2026"
+  },
+  "intercontinental-lijiang-ancient-town-resort": {
+   "lat": 26.8697302,
+   "lng": 100.2362448,
+   "source": "openstreetmap (InterContinental Lijiang Ancient Town Resort), exactly the same name, 526 m from the old pin, 29 Dec 2026"
+  },
+  "intercontinental-quanzhou": {
+   "lat": 24.8748008,
+   "lng": 118.634171,
+   "source": "openstreetmap (InterContinental Quanzhou), exactly the same name, 576 m from the old pin, 29 Dec 2026"
   },
   "j-hotel-shanghai-tower": {
    "lat": 31.235435,
@@ -370,6 +500,21 @@
     23.019332
    ]
   },
+  "la-monastica-resort-spa": {
+   "lat": 43.8926376,
+   "lng": 10.7301204,
+   "source": "openstreetmap (La Monastica Resort & Spa), exactly the same name, 572 m from the old pin, 29 Dec 2026"
+  },
+  "le-phebus": {
+   "lat": 43.9293122,
+   "lng": 5.2562362,
+   "source": "openstreetmap (Le Phebus & Spa), exactly the same name, 544 m from the old pin, 29 Dec 2026"
+  },
+  "loire-valley-lodges": {
+   "lat": 47.3201795,
+   "lng": 0.7926439,
+   "source": "openstreetmap (Loire Valley Lodges), exactly the same name, 1374 m from the old pin, 29 Dec 2026"
+  },
   "longitude-131-uluru": {
    "lat": -25.241805,
    "lng": 130.985319,
@@ -395,6 +540,20 @@
    "was": [
     48.851195,
     2.327153
+   ]
+  },
+  "mett-barcelona": {
+   "lat": 41.4254096,
+   "lng": 2.1207108,
+   "source": "openstreetmap (METT Barcelona), exactly the same name, 409 m from the old pin, 29 Dec 2026"
+  },
+  "moor-hall": {
+   "lat": 53.54185,
+   "lng": -2.88964,
+   "source": "award page: Name, town and award are right, but the pin and Tripadvisor score belong to Moor Hall Hotel & Spa (BW Premier Collection), Sutton Coldfield",
+   "was": [
+    52.582508,
+    -1.811488
    ]
   },
   "nala-maldives-by-jawakara": {
@@ -424,6 +583,11 @@
     -68.57606
    ]
   },
+  "niehku-mountain-villa": {
+   "lat": 68.4307382,
+   "lng": 18.1086182,
+   "source": "openstreetmap (Niehku Mountain Villa), exactly the same name, 688 m from the old pin, 29 Dec 2026"
+  },
   "nobu-hotel-marbella": {
    "lat": 36.5040648,
    "lng": -4.9250537,
@@ -433,6 +597,11 @@
     -4.9192157
    ]
   },
+  "northern-lights-ranch": {
+   "lat": 67.9318969,
+   "lng": 24.8052792,
+   "source": "openstreetmap (Northern Lights Ranch), exactly the same name, 546 m from the old pin, 29 Dec 2026"
+  },
   "o2-beach-club-barbados": {
    "lat": 13.06668,
    "lng": -59.569368,
@@ -441,6 +610,11 @@
     13.0659,
     -59.5665
    ]
+  },
+  "olea-all-suite-hotel": {
+   "lat": 37.8073658,
+   "lng": 20.8724261,
+   "source": "openstreetmap (Olea All Suite Hotel), exactly the same name, 650 m from the old pin, 29 Dec 2026"
   },
   "one-and-only-the-palm": {
    "lat": 25.0992694,
@@ -523,6 +697,21 @@
     151.34537
    ]
   },
+  "regent-chongqing": {
+   "lat": 29.5740074,
+   "lng": 106.5668725,
+   "source": "openstreetmap (Regent Chongqing), exactly the same name, 487 m from the old pin, 29 Dec 2026"
+  },
+  "riad-fes": {
+   "lat": 34.0615569,
+   "lng": -4.9794653,
+   "source": "openstreetmap (Riad Fes), exactly the same name, 3125 m from the old pin, 29 Dec 2026"
+  },
+  "rio-perdido": {
+   "lat": 10.5927493,
+   "lng": -85.2015624,
+   "source": "openstreetmap (Hôtel Lodge Rio Perdido), exactly the same name, 3485 m from the old pin, 29 Dec 2026"
+  },
   "saltmoore": {
    "lat": 54.4922495,
    "lng": -0.661524,
@@ -531,6 +720,11 @@
     54.496465,
     -0.65536
    ]
+  },
+  "scheiblhofer-the-resort": {
+   "lat": 47.7842301,
+   "lng": 17.030597,
+   "source": "openstreetmap (The Resort - Scheiblhofer), exactly the same name, 726 m from the old pin, 29 Dec 2026"
   },
   "six-senses-krabey-island": {
    "lat": 10.5098411,
@@ -541,6 +735,11 @@
     103.56456
    ]
   },
+  "six-senses-vana": {
+   "lat": 30.3735754,
+   "lng": 78.0764832,
+   "source": "openstreetmap (Six Senses Vana), exactly the same name, 362 m from the old pin, 29 Dec 2026"
+  },
   "soneva-fushi": {
    "lat": 5.112082,
    "lng": 73.080304,
@@ -549,6 +748,16 @@
     5.1117,
     73.0778
    ]
+  },
+  "spatia-comporta": {
+   "lat": 38.2715972,
+   "lng": -8.6404728,
+   "source": "openstreetmap (Spatia Comporta), exactly the same name, 958 m from the old pin, 29 Dec 2026"
+  },
+  "st-regis-bahia-beach-puerto-rico": {
+   "lat": 18.4126128,
+   "lng": -65.8197776,
+   "source": "openstreetmap (Four Seasons Resort and Residences Puerto Rico), exactly the same name, 686 m from the old pin, 29 Dec 2026"
   },
   "sublime-comporta-portugal": {
    "lat": 38.278937,
@@ -613,6 +822,33 @@
     113.571996
    ]
   },
+  "the-kumaon": {
+   "lat": 29.6607,
+   "lng": 79.67194,
+   "source": "award page: MICHELIN and OpenStreetMap agree",
+   "was": [
+    29.705091,
+    79.755102
+   ]
+  },
+  "the-lodge-at-primland-auberge-collection": {
+   "lat": 36.66197,
+   "lng": -80.43185,
+   "source": "award page: MICHELIN and LA LISTE give the same position",
+   "was": [
+    36.68532,
+    -80.36085
+   ]
+  },
+  "the-merrion": {
+   "lat": 53.33849,
+   "lng": -6.25296,
+   "source": "award page: MICHELIN, Forbes and LA LISTE agree on Merrion Street Upper; our pin is on a place called The Merrion in Ballsbridge",
+   "was": [
+    53.3189208,
+    -6.2139781
+   ]
+  },
   "the-oberoi-marrakech": {
    "lat": 31.6116181,
    "lng": -7.8963844,
@@ -622,6 +858,11 @@
     -7.904374
    ]
   },
+  "the-ritz-carlton-beijing": {
+   "lat": 39.9092066,
+   "lng": 116.474722,
+   "source": "openstreetmap (The Ritz-Carlton Beijing), exactly the same name, 531 m from the old pin, 29 Dec 2026"
+  },
   "the-romanos-costa-navarino": {
    "lat": 36.9972842,
    "lng": 21.6496542,
@@ -629,6 +870,15 @@
    "was": [
     36.996135,
     21.652068
+   ]
+  },
+  "the-samling-hotel": {
+   "lat": 54.41466,
+   "lng": -2.9508,
+   "source": "award page: MICHELIN and OpenStreetMap agree",
+   "was": [
+    54.386388,
+    -2.916
    ]
   },
   "the-shore-club-turks-and-caicos": {
@@ -649,6 +899,16 @@
     100.530484
    ]
   },
+  "the-st-regis-sanya-yalong-bay-resort": {
+   "lat": 18.2185779,
+   "lng": 109.6120139,
+   "source": "openstreetmap (Sanya St. Regis Yalong Bay Resort), exactly the same name, 556 m from the old pin, 29 Dec 2026"
+  },
+  "the-st-regis-shenzhen-bao-an": {
+   "lat": 22.5539267,
+   "lng": 113.8756296,
+   "source": "openstreetmap (The St. Regis Shenzhen Bao'an), exactly the same name, 626 m from the old pin, 29 Dec 2026"
+  },
   "the-sukhothai-bangkok": {
    "lat": 13.7232135,
    "lng": 100.5410908,
@@ -658,6 +918,11 @@
     100.54047
    ]
   },
+  "the-tokyo-station-hotel": {
+   "lat": 35.6810035,
+   "lng": 139.7658621,
+   "source": "openstreetmap (Tokyo Station Hotel), exactly the same name, 321 m from the old pin, 29 Dec 2026"
+  },
   "the-venice-venice-hotel": {
    "lat": 45.4397557,
    "lng": 12.3359917,
@@ -665,6 +930,15 @@
    "was": [
     45.4320873,
     12.3354477
+   ]
+  },
+  "thyme": {
+   "lat": 51.72929,
+   "lng": -1.70939,
+   "source": "award page: MICHELIN, LA LISTE and our own Google Maps check (pin-audit.json) agree on Southrop",
+   "was": [
+    54.442425,
+    -0.570165
    ]
   },
   "villa-bokeh": {
@@ -711,181 +985,6 @@
     42.904616,
     140.677359
    ]
-  },
-  "rio-perdido": {
-   "lat": 10.5927493,
-   "lng": -85.2015624,
-   "source": "openstreetmap (Hôtel Lodge Rio Perdido), exactly the same name, 3485 m from the old pin, 29 Dec 2026"
-  },
-  "riad-fes": {
-   "lat": 34.0615569,
-   "lng": -4.9794653,
-   "source": "openstreetmap (Riad Fes), exactly the same name, 3125 m from the old pin, 29 Dec 2026"
-  },
-  "hacienda-bambusa": {
-   "lat": 4.4217227,
-   "lng": -75.7610525,
-   "source": "openstreetmap (Haciënda Bambusa), exactly the same name, 2924 m from the old pin, 29 Dec 2026"
-  },
-  "ikos-aria": {
-   "lat": 36.7552256,
-   "lng": 26.9886369,
-   "source": "openstreetmap (Ikos Aria), exactly the same name, 2877 m from the old pin, 29 Dec 2026"
-  },
-  "loire-valley-lodges": {
-   "lat": 47.3201795,
-   "lng": 0.7926439,
-   "source": "openstreetmap (Loire Valley Lodges), exactly the same name, 1374 m from the old pin, 29 Dec 2026"
-  },
-  "atami-izusan-karaku": {
-   "lat": 35.1129304,
-   "lng": 139.0867221,
-   "source": "openstreetmap (Atami Izusan Karaku), exactly the same name, 1070 m from the old pin, 29 Dec 2026"
-  },
-  "hotel-otavalo": {
-   "lat": 0.2248229,
-   "lng": -78.2625393,
-   "source": "openstreetmap (Hotel Otavalo), exactly the same name, 1065 m from the old pin, 29 Dec 2026"
-  },
-  "spatia-comporta": {
-   "lat": 38.2715972,
-   "lng": -8.6404728,
-   "source": "openstreetmap (Spatia Comporta), exactly the same name, 958 m from the old pin, 29 Dec 2026"
-  },
-  "barcelo-maya-riviera": {
-   "lat": 20.4841517,
-   "lng": -87.2489906,
-   "source": "openstreetmap (Barceló Maya Riviera), exactly the same name, 939 m from the old pin, 29 Dec 2026"
-  },
-  "altapura": {
-   "lat": 45.2972881,
-   "lng": 6.5744262,
-   "source": "openstreetmap (Altapura), exactly the same name, 803 m from the old pin, 29 Dec 2026"
-  },
-  "scheiblhofer-the-resort": {
-   "lat": 47.7842301,
-   "lng": 17.030597,
-   "source": "openstreetmap (The Resort - Scheiblhofer), exactly the same name, 726 m from the old pin, 29 Dec 2026"
-  },
-  "niehku-mountain-villa": {
-   "lat": 68.4307382,
-   "lng": 18.1086182,
-   "source": "openstreetmap (Niehku Mountain Villa), exactly the same name, 688 m from the old pin, 29 Dec 2026"
-  },
-  "st-regis-bahia-beach-puerto-rico": {
-   "lat": 18.4126128,
-   "lng": -65.8197776,
-   "source": "openstreetmap (Four Seasons Resort and Residences Puerto Rico), exactly the same name, 686 m from the old pin, 29 Dec 2026"
-  },
-  "olea-all-suite-hotel": {
-   "lat": 37.8073658,
-   "lng": 20.8724261,
-   "source": "openstreetmap (Olea All Suite Hotel), exactly the same name, 650 m from the old pin, 29 Dec 2026"
-  },
-  "the-st-regis-shenzhen-bao-an": {
-   "lat": 22.5539267,
-   "lng": 113.8756296,
-   "source": "openstreetmap (The St. Regis Shenzhen Bao'an), exactly the same name, 626 m from the old pin, 29 Dec 2026"
-  },
-  "adler-ritten": {
-   "lat": 46.5345776,
-   "lng": 11.4394461,
-   "source": "openstreetmap (ADLER Ritten), exactly the same name, 613 m from the old pin, 29 Dec 2026"
-  },
-  "intercontinental-quanzhou": {
-   "lat": 24.8748008,
-   "lng": 118.634171,
-   "source": "openstreetmap (InterContinental Quanzhou), exactly the same name, 576 m from the old pin, 29 Dec 2026"
-  },
-  "la-monastica-resort-spa": {
-   "lat": 43.8926376,
-   "lng": 10.7301204,
-   "source": "openstreetmap (La Monastica Resort & Spa), exactly the same name, 572 m from the old pin, 29 Dec 2026"
-  },
-  "der-oschberghof": {
-   "lat": 47.9655528,
-   "lng": 8.5476838,
-   "source": "openstreetmap (Der Öschberghof), exactly the same name, 564 m from the old pin, 29 Dec 2026"
-  },
-  "the-st-regis-sanya-yalong-bay-resort": {
-   "lat": 18.2185779,
-   "lng": 109.6120139,
-   "source": "openstreetmap (Sanya St. Regis Yalong Bay Resort), exactly the same name, 556 m from the old pin, 29 Dec 2026"
-  },
-  "northern-lights-ranch": {
-   "lat": 67.9318969,
-   "lng": 24.8052792,
-   "source": "openstreetmap (Northern Lights Ranch), exactly the same name, 546 m from the old pin, 29 Dec 2026"
-  },
-  "le-phebus": {
-   "lat": 43.9293122,
-   "lng": 5.2562362,
-   "source": "openstreetmap (Le Phebus & Spa), exactly the same name, 544 m from the old pin, 29 Dec 2026"
-  },
-  "the-ritz-carlton-beijing": {
-   "lat": 39.9092066,
-   "lng": 116.474722,
-   "source": "openstreetmap (The Ritz-Carlton Beijing), exactly the same name, 531 m from the old pin, 29 Dec 2026"
-  },
-  "intercontinental-lijiang-ancient-town-resort": {
-   "lat": 26.8697302,
-   "lng": 100.2362448,
-   "source": "openstreetmap (InterContinental Lijiang Ancient Town Resort), exactly the same name, 526 m from the old pin, 29 Dec 2026"
-  },
-  "regent-chongqing": {
-   "lat": 29.5740074,
-   "lng": 106.5668725,
-   "source": "openstreetmap (Regent Chongqing), exactly the same name, 487 m from the old pin, 29 Dec 2026"
-  },
-  "fairmont-peace-hotel": {
-   "lat": 31.2410848,
-   "lng": 121.485078,
-   "source": "openstreetmap (Fairmont Peace Hotel), exactly the same name, 428 m from the old pin, 29 Dec 2026"
-  },
-  "mett-barcelona": {
-   "lat": 41.4254096,
-   "lng": 2.1207108,
-   "source": "openstreetmap (METT Barcelona), exactly the same name, 409 m from the old pin, 29 Dec 2026"
-  },
-  "intercontinental-khao-yai-resort": {
-   "lat": 14.5099546,
-   "lng": 101.5329985,
-   "source": "openstreetmap (InterContinental Khao Yai Resort), exactly the same name, 395 m from the old pin, 29 Dec 2026"
-  },
-  "das-james": {
-   "lat": 54.8121606,
-   "lng": 9.4556786,
-   "source": "openstreetmap (Das James), exactly the same name, 394 m from the old pin, 29 Dec 2026"
-  },
-  "hotel-villino": {
-   "lat": 47.5675452,
-   "lng": 9.6728799,
-   "source": "openstreetmap (Villino), exactly the same name, 391 m from the old pin, 29 Dec 2026"
-  },
-  "hotel-del-parque": {
-   "lat": -2.1449691,
-   "lng": -79.8694933,
-   "source": "openstreetmap (Hotel del parque), exactly the same name, 385 m from the old pin, 29 Dec 2026"
-  },
-  "six-senses-vana": {
-   "lat": 30.3735754,
-   "lng": 78.0764832,
-   "source": "openstreetmap (Six Senses Vana), exactly the same name, 362 m from the old pin, 29 Dec 2026"
-  },
-  "dimora-delle-balze": {
-   "lat": 37.0301028,
-   "lng": 14.9907562,
-   "source": "openstreetmap (Dimora delle Balze), exactly the same name, 354 m from the old pin, 29 Dec 2026"
-  },
-  "the-tokyo-station-hotel": {
-   "lat": 35.6810035,
-   "lng": 139.7658621,
-   "source": "openstreetmap (Tokyo Station Hotel), exactly the same name, 321 m from the old pin, 29 Dec 2026"
-  },
-  "chateau-de-vignee": {
-   "lat": 50.1578142,
-   "lng": 5.0746265,
-   "source": "openstreetmap (Château de Vignée), exactly the same name, 312 m from the old pin, 29 Dec 2026"
   }
  }
 }
