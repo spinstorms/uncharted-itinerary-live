@@ -15,6 +15,7 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 ## Now
 
+- 2026-12-29 02:30 · Claude Code (Mac) "connector 1.2.0": StayOdds connector: supabase/functions/stayodds-mcp/*, new scripts/mcp_*.py|mjs, data/mcp/*, assets/insight-cards/*, .github/workflows/mcp-*.yml, stayodds-src/connect (tool list only)
 - 2026-12-29 01:00 · Claude Code (Mac) "share cards helper": DONE, files free (2026-12-29, commits 2bc6bc9c and 9d32d32b, live) assets/stayodds-share-card.js, assets/stayodds-insights-share.js, scripts/insights_template.html (charts cut off on phones), the share card version numbers in assets/compare.js, stayodds-src/compare/index.html, scripts/build_stayodds_site.py, scripts/build_stayodds_domain.py (share-facts only)
 - 2026-12-29 · Claude Code (Mac) "press emails": DONE, released: new Apple pictures on /press and /guide (assets/app-page/guide-182, store-next, tiles, assets/press), captions and button names to match the app
 
