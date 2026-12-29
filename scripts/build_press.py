@@ -94,7 +94,7 @@ TILES = [
 
 def _tile(t: tuple[str, ...]) -> str:
     i, ios, android, name, line = t
-    img = lambda f, c: f'<img class="{c}" src="/assets/app-page/tiles/{f}.webp?v=4" width="960" height="768" loading="lazy" alt="">'
+    img = lambda f, c: f'<img class="{c}" src="/assets/app-page/tiles/{f}.webp?v=5" width="960" height="768" loading="lazy" alt="">'
     return f'<a class="pk-tile" href="/guide/#{i}">{img(ios, "i")}{img(android, "a")}<span><b>{esc(name)}</b>{esc(line)}</span></a>'
 
 
@@ -109,7 +109,7 @@ def _row(title: str, inner: str) -> str:
 def _shots(folder: str, rows: list[tuple[str, str]], full: bool = True) -> str:
     out = []
     for f, c in rows:
-        fig = f'<img src="/assets/app-page/{folder}/{f}?v=3" loading="lazy" alt="{esc(c)}"><figcaption>{esc(c)}</figcaption>'
+        fig = f'<img src="/assets/app-page/{folder}/{f}?v=4" loading="lazy" alt="{esc(c)}"><figcaption>{esc(c)}</figcaption>'
         out.append(f'<figure><a href="/assets/app-page/{folder}/full/{f[:-5]}.jpg" target="_blank" rel="noopener">{fig}</a></figure>' if full else f"<figure>{fig}</figure>")
     return f'<div class="pk-store">{"".join(out)}</div>'
 
@@ -328,7 +328,7 @@ SHOTS_PLAY = [  # the Google Play set, 28 Dec 2026; made by stayscore-app press-
 # the Android press emails) shows Android first on any device.
 PHONE_JS = """<script>(function(){var q=new URLSearchParams(location.search).get('p'),u=navigator.userAgent,p=q==='and'||q==='ios'?q:location.hash==='#android'||/Android/i.test(u)?'and':/iPhone|iPad/i.test(u)?'ios':'';
 if(!p)return;document.documentElement.classList.add('pk-'+p+'-first');var h=document.getElementById('pk-hero');
-h.src=p==='and'?'/assets/press/stayodds-press-hero-android.webp?v=1':'/assets/press/stayodds-press-hero.webp?v=4';
+h.src=p==='and'?'/assets/press/stayodds-press-hero-android.webp?v=1':'/assets/press/stayodds-press-hero.webp?v=5';
 h.alt=p==='and'?'StayOdds on an open Pixel Fold and a Pixel phone: a Qantas flight live over India, and W Koh Samui with its 88% score':'StayOdds on two iPhones: a Thai Airways flight from Bangkok to London, and W Maldives with its 94% score'})()</script>"""
 SHOTS_NEXT_BIG = [
     ("fold-live.webp", 1200, 1230, "Open Pixel Fold: a flight in the air beside its map"),
@@ -392,7 +392,7 @@ def write_press(dist: Path, hotels: list[dict[str, Any]], template: str) -> list
         f'<h2>What it does</h2><div class="pk-tiles">{"".join(_tile(t) for t in TILES)}</div>'
         '<div class="pk-both"><section class="pk-ios">'
         "<h2>On iPhone</h2>"
-        f'<div class="pk-store">{"".join(f"<img src=/assets/app-page/store-next/{f}?v=3 width=720 height=1564 loading=lazy alt=\"{esc(c)}\">" for f, c in SHOTS_NEXT)}</div>'
+        f'<div class="pk-store">{"".join(f"<img src=/assets/app-page/store-next/{f}?v=4 width=720 height=1564 loading=lazy alt=\"{esc(c)}\">" for f, c in SHOTS_NEXT)}</div>'
         '</section><section class="pk-and">'
         "<h2 id=\"android\">On Android</h2>"
         f'<div class="pk-store">{"".join(f"<img src=/assets/app-page/store-next/{f}?v=1 width=720 height=1280 loading=lazy alt=\"{esc(c)}\">" for f, c in SHOTS_PLAY)}</div>'
@@ -420,7 +420,7 @@ def write_press(dist: Path, hotels: list[dict[str, Any]], template: str) -> list
         + _row("Every version", f'<ul class="pk-changes">{"".join(f"<li><span>{esc(v)}</span><b>{esc(t)}:</b> {esc(d)}.</li>" for v, t, d in CHANGES)}</ul>') +
         '<h2 id="downloads">Downloads</h2>'
         '<div class="pk-dl">'
-        '<a href="/assets/press/stayodds-banner-2400.jpg?v=2" target="_blank" rel="noopener">Banner (2400×1029 JPG)</a>'
+        '<a href="/assets/press/stayodds-banner-2400.jpg?v=3" target="_blank" rel="noopener">Banner (2400×1029 JPG)</a>'
         '<a href="/assets/press/stayodds-banner-android-2400.jpg" target="_blank" rel="noopener">Android banner (2400×1029 JPG)</a>'
         '<a href="/assets/press/stayodds-iphone-screenshots.zip" download>iPhone screenshots (full size, ZIP)</a>'
         '<a href="/assets/press/stayodds-ipad-screenshots.zip" download>iPad screenshots (full size, ZIP)</a>'
