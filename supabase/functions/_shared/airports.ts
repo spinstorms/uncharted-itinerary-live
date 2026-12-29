@@ -18,10 +18,13 @@
 //              It has the terminal, the timetable and a new time. It has no gate, no desks and no belt
 //   Geneva     (GVA) the airport's free Airport Operations Open API, today and seven days ahead, ten looks a minute at most; the key
 //              GENEVA_KEY is a Supabase secret, and without it it is left out. Terminal, gate, desks, belt and times
+//   Taiwan     every other airport in Taiwan (Taipei Songshan, Kaohsiung, Taichung and the islands), and Taoyuan when its own list is
+//              down: the Ministry of Transportation's TDX service, Open Government Data Licence v1 (name the source); the keys TDX_ID
+//              and TDX_SECRET are Supabase secrets, and without them it is left out. One look at an airport every 5 minutes at most
 // and FAA NAS Status: delays for a whole American airport, with the reason. That is never said to be about one flight.
 const MIN = 60_000;
 export type Says = {
-  /** who says so */ by: "Avinor" | "Taoyuan Airport" | "Amsterdam Airport" | "Finavia" | "Swedavia" | "Israel Airports Authority" | "Lyon Airport" | "Hamburg Airport" | "Geneva Airport" | "Air France" | "KLM"; url: string;
+  /** who says so */ by: "Avinor" | "Taoyuan Airport" | "Taiwan TDX" | "Amsterdam Airport" | "Finavia" | "Swedavia" | "Israel Airports Authority" | "Lyon Airport" | "Hamburg Airport" | "Geneva Airport" | "Air France" | "KLM"; url: string;
   gate?: string; belt?: string; terminal?: string; /** check-in desks */ desks?: string;
   /** airport's own clock, "2026-12-27T14:05" */ scheduled?: string; /** a new time */ estimated?: string; /** left, or landed */ done?: string;
   cancelled?: boolean;
@@ -260,6 +263,54 @@ export function fromGeneva(list: any[], flight: string, dir: "D" | "A", dueMs: n
   };
 }
 
+// ---- Taiwan: a key good for a day is asked for with ours; one list for an airport and a direction, on the clock there ----
+const TAIWAN = new Set("TSA KHH RMQ TNN HUN TTT CYI PIF HCN MZG KNH LZN MFK GNI KYD CMJ WOT".split(" "));
+let twKey: { token: string; till: number } | null = null, twOff = 0;
+async function taiwanKey(): Promise<string | null> {
+  const id = Deno.env.get("TDX_ID")?.trim() ?? "", secret = Deno.env.get("TDX_SECRET")?.trim() ?? "";
+  if (!id || !secret || Date.now() < twOff) return null;
+  if (twKey && Date.now() < twKey.till) return twKey.token;
+  const r = await fetch("https://tdx.transportdata.tw/auth/realms/TDXConnect/protocol/openid-connect/token", {
+    method: "POST", signal: AbortSignal.timeout(6000), headers: { "Content-Type": "application/x-www-form-urlencoded" },
+    body: new URLSearchParams({ grant_type: "client_credentials", client_id: id, client_secret: secret }),
+  });
+  const j = await r.json().catch(() => null);
+  // their word for what is wrong ("invalid_client"), never the key
+  if (!r.ok || !j?.access_token) { twOff = Date.now() + 10 * MIN; console.log("Taiwan: key refused", r.status, String(j?.error ?? "").slice(0, 40)); return null; }
+  twKey = { token: j.access_token, till: Date.now() + (Number(j.expires_in ?? 3600) - 60) * 1000 };
+  return twKey.token;
+}
+async function askTaiwan(code: string, dir: "D" | "A"): Promise<any[]> {
+  const key = await taiwanKey();
+  if (!key) return [];
+  const q = new URLSearchParams({ $format: "JSON", $top: "2000" });
+  const r = await fetch(`https://tdx.transportdata.tw/api/basic/v2/Air/FIDS/Airport/${dir === "D" ? "Departure" : "Arrival"}/${code}?${q}`, { signal: AbortSignal.timeout(8000), headers: { Authorization: `Bearer ${key}`, Accept: "application/json" } });
+  if (r.ok) { const l = await r.json(); console.log("Taiwan", code, dir, Array.isArray(l) ? l.length : "no list"); return Array.isArray(l) ? l : []; }
+  await r.body?.cancel();
+  if (r.status === 401) twKey = null;
+  twOff = Date.now() + 5 * MIN;
+  console.log("Taiwan: look refused", r.status);
+  return [];
+}
+export function fromTaiwan(list: any[], flight: string, dir: "D" | "A", dueMs: number, now = Date.now()): Says | null {
+  const ZONE = "Asia/Taipei", out = dir === "D", part = out ? "Departure" : "Arrival";
+  const ms = (v: unknown) => fromClock(v, ZONE), at = (v: number) => (Number.isFinite(v) ? clock(v, ZONE) : undefined);
+  // "-" and "--" stand for nothing
+  const txt = (v: unknown) => { const t = String(v ?? "").trim(); return /[A-Z0-9]/i.test(t) ? t : undefined; };
+  const names = (f: any) => [f, ...(Array.isArray(f?.CodeShare) ? f.CodeShare : [])].map((n: any) => same(`${n?.AirlineID ?? ""}${n?.FlightNumber ?? ""}`));
+  const x = (Array.isArray(list) ? list : []).filter((f) => f && !f.IsCargo && names(f).includes(same(flight))).map((f) => ({ f, due: ms(f[`Schedule${part}Time`]) }))
+    .filter((r) => Math.abs(r.due - dueMs) <= 6 * 60 * MIN).sort((a, b) => Math.abs(a.due - dueMs) - Math.abs(b.due - dueMs))[0];
+  if (!x) return null;
+  const { f, due } = x, says = `${f[`${part}Remark`] ?? ""} ${f[`${part}RemarkEn`] ?? ""}`;
+  const cancelled = /cancel|取消/i.test(says) || undefined, went = ms(f[`Actual${part}Time`]), soon = ms(f[`Estimated${part}Time`]);
+  // some airports fill in the "actual" time before it has happened: only one that has gone by, on a flight they say has left or come
+  const done = !cancelled && went <= now && /depart|arriv|landed|出發|離站|起飛|已飛|抵達|已到/i.test(says) ? went : NaN;
+  return {
+    by: "Taiwan TDX", url: "https://tdx.transportdata.tw", gate: txt(f.Gate), terminal: txt(f.Terminal), desks: out ? txt(f.CheckCounter) : undefined, belt: out ? undefined : txt(f.BaggageClaim),
+    scheduled: at(due), estimated: !cancelled && !Number.isFinite(done) && Math.abs(soon - due) > MIN ? at(soon) : undefined, done: at(done), cancelled,
+  };
+}
+
 // ---- Tel Aviv: one list for a direction, from yesterday to three days ahead, on the airport's own clock ----
 const TLV = "Asia/Jerusalem";
 export function fromTelAviv(list: any[], flight: string, dir: "D" | "A", dueMs: number): Says | null {
@@ -290,7 +341,11 @@ export async function airportSays(code: string | null | undefined, flight: strin
       const day = clock(dueMs, "Europe/Stockholm").slice(2, 10).replaceAll("-", ""), q = new URLSearchParams({ filter: `airport eq '${code}' and scheduled eq '${day}' and flightType eq '${dir}'`, count: "1000" });
       return fromSwedavia(await keep(`${code} ${dir} ${day}`, 4, async () => JSON.parse(await text(`https://api.swedavia.se/flightinfo/v2/query?${q}`, "utf-8", 7000, { "Ocp-Apim-Subscription-Key": se, Accept: "application/json" }))?.flights ?? []), flight, dir, dueMs);
     }
-    if (code === "TPE") return fromTaoyuan(await keep("TPE", 5, () => text("https://www.taoyuan-airport.com/uploads/flightx/a_flight_v4.txt", "big5")), flight, dir, dueMs);
+    if (code === "TPE") {
+      const own = await keep("TPE", 5, () => text("https://www.taoyuan-airport.com/uploads/flightx/a_flight_v4.txt", "big5")).then((l) => fromTaoyuan(l, flight, dir, dueMs)).catch(() => null);
+      if (own) return own;
+    }
+    if (code === "TPE" || TAIWAN.has(code)) return fromTaiwan(await keep(`TW ${code} ${dir}`, 5, () => askTaiwan(code, dir)), flight, dir, dueMs);
     if (code === "AMS") return fromAmsterdam(await keep(`AMS ${dir} ${same(flight)} ${Math.round(dueMs / (6 * 60 * MIN))}`, 3, () => askAmsterdam(flight, dir, dueMs)), flight, dir, dueMs);
     const ly = code === "LYS" ? [Deno.env.get("LYON_USER")?.trim(), Deno.env.get("LYON_PASSWORD")?.trim()] : [];
     if (ly[0] && ly[1]) {

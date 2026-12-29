@@ -1,7 +1,7 @@
 // Run: deno test --no-check --allow-env supabase/functions/_shared/airports.test.ts   (nothing here goes online)
 import test from "node:test";
 import assert from "node:assert/strict";
-import { airportSays, fromGeneva, fromHamburg, fromTelAviv, withAirports } from "./airports.ts";
+import { airportSays, fromGeneva, fromHamburg, fromTaiwan, fromTelAviv, withAirports } from "./airports.ts";
 
 // the airport's own example on the front page of portal.api.hamburg-airport.de, word for word but for the date
 const muc = {
@@ -112,4 +112,28 @@ test("Geneva: cancelled only by its status word; diverted, another day or a brok
   assert.equal(fromGeneva([gva("D", { flightStatus: "Diverted", isCanceled: true })], "LX354", "D", gdue), null);
   assert.equal(fromGeneva([gva("D")], "LX354", "D", gdue + 24 * 3600_000), null);
   for (const v of [null, {}, [], [null], [{}]]) assert.equal(fromGeneva(v as any, "LX354", "D", gdue), null);
+});
+
+// the fields as TDX's own description has them (FIDSDeparture, FIDSArrival); times are the clock in Taiwan, with no offset
+const khh = { FlightDate: "2026-12-30", FlightNumber: "0104", AirlineID: "CI", DepartureAirportID: "KHH", ArrivalAirportID: "NRT", ScheduleDepartureTime: "2026-12-30T07:20", EstimatedDepartureTime: "2026-12-30T07:20", Gate: "25", Terminal: "I", CheckCounter: "12-15", DepartureRemark: "準時", DepartureRemarkEn: "ON TIME", CodeShare: [{ AirlineID: "JL", FlightNumber: "5120" }], IsCargo: false };
+const tw = Date.parse("2026-12-29T23:20:00Z"), tsays = (more: object, flight = "CI104", dir: "D" | "A" = "D", now = tw - 3600_000) => fromTaiwan([{ ...khh, ...more }], flight, dir, tw, now);
+test("Taiwan: gate, terminal and desks, by its own number or a shared one", () => {
+  const want = { by: "Taiwan TDX", url: "https://tdx.transportdata.tw", gate: "25", terminal: "I", desks: "12-15", scheduled: "2026-12-30T07:20" };
+  assert.deepEqual(JSON.parse(JSON.stringify(tsays({}))), want);
+  assert.deepEqual(JSON.parse(JSON.stringify(tsays({}, "JL5120"))), want);
+  assert.equal(tsays({}, "CI105"), null);
+  assert.equal(tsays({ IsCargo: true }), null);
+});
+test("Taiwan: late, left, cancelled", () => {
+  assert.equal(tsays({ EstimatedDepartureTime: "2026-12-30T08:05" })!.estimated, "2026-12-30T08:05");
+  assert.equal(tsays({ ActualDepartureTime: "2026-12-30T07:31", DepartureRemarkEn: "DEPARTED" }, "CI104", "D", tw + 3600_000)!.done, "2026-12-30T07:31");
+  // filled in before it has happened, or not said to have left
+  assert.equal(tsays({ ActualDepartureTime: "2026-12-30T07:31", DepartureRemarkEn: "DEPARTED" })!.done, undefined);
+  assert.equal(tsays({ ActualDepartureTime: "2026-12-30T07:31" }, "CI104", "D", tw + 3600_000)!.done, undefined);
+  const c = tsays({ DepartureRemark: "取消", DepartureRemarkEn: "CANCELLED", EstimatedDepartureTime: "2026-12-30T09:00" })!;
+  assert.equal(c.cancelled, true); assert.equal(c.estimated, undefined);
+});
+test("Taiwan: the belt for a landing, and dashes are nothing", () => {
+  const s = fromTaiwan([{ AirlineID: "CX", FlightNumber: "430", ScheduleArrivalTime: "2026-12-30T07:20", BaggageClaim: "3", Gate: "--", Terminal: "" }], "CX430", "A", tw, tw)!;
+  assert.equal(s.belt, "3"); assert.equal(s.gate, undefined); assert.equal(s.terminal, undefined);
 });
