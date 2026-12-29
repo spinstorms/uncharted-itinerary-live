@@ -4984,13 +4984,36 @@
    "country": "Japan",
    "lat": 31.81354,
    "lng": 130.75711
+  },
+  {
+   "id": "the-mulia",
+   "name": "The Mulia",
+   "city": "Nusa Dua, Bali",
+   "country": "Indonesia",
+   "lat": -8.8168059,
+   "lng": 115.2234972
   }
  ],
  "reject": {
   "conrad-singapore-orchard": "Orchard Hotel is another hotel",
-  "the-kensington-london": "The Cura is another hotel",
   "marriott-riyadh-diplomatic-quarter": "the Courtyard is another hotel",
   "the-villas-at-caesars-palace": "the score is for the whole of Caesars Palace",
   "the-palazzo-at-the-venetian-resort-las-vegas": "the record is The Venetian"
+ },
+ "chosen": {
+  "conrad-xiamen": "lp90415",
+  "hilton-los-cabos-beach-golf-resort": "lp324ab",
+  "nobu-hotel-manila": "lp77633",
+  "the-kensington-london": "lp2ca11",
+  "mulia-villas-nusa-dua-bali": "lp673eb",
+  "mulia-resort-nusa-dua-bali": "lp6760c",
+  "alila-yangshuo": "lpc2242",
+  "the-mulia": "lp67378",
+  "the-samling-hotel": "lp655af99e",
+  "the-kumaon": "lpaf0ee",
+  "the-lodge-at-primland-auberge-collection": "lp233b2b",
+  "awasi-mendoza": "lp658822ba",
+  "harbor-house-inn": "lp9a00e",
+  "gajoen": "lp8bbee"
  }
 }
