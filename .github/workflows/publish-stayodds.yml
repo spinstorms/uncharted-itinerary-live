@@ -41,6 +41,8 @@ concurrency:
 jobs:
   publish-stayodds:
     runs-on: ubuntu-latest
+    # a run that hangs must not hold the queue (29 Dec 2026: a clone froze for 61 minutes)
+    timeout-minutes: 45
     steps:
       - name: Checkout uncharted-itinerary-live
         uses: actions/checkout@v4
@@ -66,8 +68,13 @@ jobs:
           printf '%s\n' "$DEPLOY_KEY" > ~/.ssh/stayodds_deploy
           chmod 600 ~/.ssh/stayodds_deploy
           ssh-keyscan -H github.com >> ~/.ssh/known_hosts 2>/dev/null
-          export GIT_SSH_COMMAND="ssh -i ~/.ssh/stayodds_deploy -o IdentitiesOnly=yes"
-          git clone --depth 1 git@github.com:spinstorms/stayodds-live.git /tmp/stayodds-live
+          export GIT_SSH_COMMAND="ssh -i ~/.ssh/stayodds_deploy -o IdentitiesOnly=yes -o ServerAliveInterval=15 -o ServerAliveCountMax=4"
+          for i in 1 2 3; do
+            rm -rf /tmp/stayodds-live
+            timeout 300 git clone --depth 1 git@github.com:spinstorms/stayodds-live.git /tmp/stayodds-live && break
+            echo "The copy did not come down in 5 minutes, trying again ($i)"
+          done
+          [ -d /tmp/stayodds-live/.git ]
           rsync -a --delete --exclude='.git' .stayodds-dist/ /tmp/stayodds-live/
           cd /tmp/stayodds-live
           git config user.name "github-actions[bot]"
@@ -75,7 +82,7 @@ jobs:
           git add -A
           if ! git diff --cached --quiet; then
             git commit -m "chore: sync stayodds.com bundle from uncharted-itinerary-live@${GITHUB_SHA::8}"
-            git push origin main
+            timeout 600 git push origin main || timeout 600 git push origin main
           else
             echo "No changes to publish to spinstorms/stayodds-live (already up to date)."
           fi
