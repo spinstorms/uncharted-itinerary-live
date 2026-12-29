@@ -106,6 +106,7 @@
     .gshot img { display: block; width: 100%; height: auto; margin: 0 auto; border-radius: 22px; }
     .side { display: grid; grid-template-columns: 1fr 230px; gap: 28px; align-items: start; }
     .shots { display: flex; flex-wrap: wrap; gap: 18px; justify-content: center; }
+    .shots.trio { display: grid; grid-template-columns: repeat(3, 1fr); align-items: center; margin-top: 18px; } @media (max-width: 680px) { .shots.trio { grid-template-columns: minmax(0, 260px); } }
     .shots.car { display: grid; grid-template-columns: 1fr 1fr; margin-top: 18px; } .shots.car .gshot:first-child { grid-column: 1 / -1; } .shots.car .gshot img { border-radius: 16px; } @media (max-width: 680px) { .shots.car { grid-template-columns: 1fr; } }
     .side .shots { padding-top: 8px; } .side::after { display: none !important; }
     .strip .shots { margin-top: 18px; } .strip .gshot { flex: 0 1 220px; } .strip .gshot.wide { flex: 1 1 340px; max-width: 560px; } .shots.strip-one .gshot { flex: 0 1 230px; } .gshot.up, .strip .gshot.up { flex: 0 1 380px; }
@@ -706,7 +707,6 @@
 <li>Google Wallet opens with the pass. Tap <b>Save</b>.</li>
 </ol>
 <p class="need"><b>You need:</b> StayOdds from Google Play, Google Wallet on your phone and an internet connection while the pass is made.</p>
-<p><b>Your hotel and airline status.</b> Tap <b>Hotel loyalty</b> or <b>Airline loyalty</b>: both are in <b>Trips</b> › your trip › <b>Tools</b>, at the bottom of <b>My Flights</b>, and in <b>Settings</b> if you search for your programme, such as Bonvoy or Avios. Choose your tier and add your membership number. It stays on your phone and shows on the passes you make for that hotel group or airline.</p>
 </div><div class="ios-only">
 <p>Each hotel stay in a trip can become a pass in Apple Wallet, with the hotel's photo and logo, check-in and check-out in the hotel's own time, the StayOdds %, where it is, and your booking reference on the back. On check-in day, and when you're near the hotel, it comes up on your Lock Screen by itself.</p>
 <p><b>Where:</b> <b>Trips</b>, under each stay in the trip: the black <b>Add to Apple Wallet</b> button.</p>
@@ -718,6 +718,17 @@
 </ol>
 <p class="need"><b>You need:</b> StayOdds 1.3.5 or later on iPhone, and an internet connection while the pass is made. On Android the same passes go to Google Wallet.</p>
 </div></div><div class="shots"><figure class="gshot phone ios-only"><a href="/assets/app-page/guide-182/full/ios-wallet-passport.webp"><img alt="The StayOdds Flight Passport as an Apple Wallet pass, with a world map and the totals for 2026" height="1133" loading="lazy" src="/assets/app-page/guide-182/ios-wallet-passport.webp?v=1" width="600"/></a><figcaption>Your Flight Passport in Apple Wallet</figcaption></figure><figure class="gshot phone and-only"><a href="/assets/app-page/guide-182/full/and-wallet-flight.jpg"><img alt="A flight from Bangkok to Bali on Android, with the Add to Google Wallet button under the weather" height="1165" loading="lazy" src="/assets/app-page/guide-182/and-wallet-flight.webp?v=1" width="600"/></a><figcaption>The button is under the flight's details</figcaption></figure></div></div>
+<div class="and-only">
+<details class="row" open><summary><h4 id="gwallet-status">Your status cards in Google Wallet</h4></summary><div class="in-row"><p>Keep your airline and hotel status in Google Wallet, on a card in the colour of your tier with the programme's own logo.</p>
+<ol>
+<li>Tap <b>Airline loyalty</b> or <b>Hotel loyalty</b>: both are in <b>Trips</b> › your trip › <b>Tools</b>, at the bottom of <b>My Flights</b>, and in <b>Settings</b> if you search for your programme, such as Avios or Bonvoy.</li>
+<li>Find your programme and choose your tier. Add your name and membership number if you want them on the card.</li>
+<li>Tap <b>Add to Google Wallet</b>, then <b>Save</b>.</li>
+</ol>
+<p>The button on the card opens the airline or hotel group. Your status also shows on the passes you make for their hotels and flights.</p>
+<p>It's your own card, made in StayOdds. The airline or hotel group didn't issue it, so show their own card or app when you need to prove your status.</p>
+<div class="shots trio"><figure class="gshot phone and-only"><a href="/assets/app-page/guide-182/full/and-loyalty-air.jpg"><img alt="Airline loyalty on Android: a British Airways Club Gold card with the Add to Google Wallet button, and more airlines below" height="1122" loading="lazy" src="/assets/app-page/guide-182/and-loyalty-air.webp?v=1" width="600"/></a><figcaption>Choose your airline and tier</figcaption></figure><figure class="gshot phone and-only"><a href="/assets/app-page/guide-182/full/and-gw-air.jpg"><img alt="A British Airways Gold status card in Google Wallet, with the British Airways Club crest and oneworld Emerald" height="974" loading="lazy" src="/assets/app-page/guide-182/and-gw-air.webp?v=1" width="800"/></a><figcaption>British Airways Gold in Google Wallet</figcaption></figure><figure class="gshot phone and-only"><a href="/assets/app-page/guide-182/full/and-gw-hotel.jpg"><img alt="A Marriott Bonvoy Titanium Elite status card in Google Wallet" height="974" loading="lazy" src="/assets/app-page/guide-182/and-gw-hotel.webp?v=1" width="800"/></a><figcaption>Marriott Bonvoy in Google Wallet</figcaption></figure></div></div></details>
+</div>
 <div class="ios-only">
 <details class="row"><summary><h4 id="wallet-status">Hotel status on your pass</h4></summary><div class="in-row strip"><div class="tx">
 <p>Got status with a hotel programme? Add it once and it goes on the pass for every hotel in that programme: something like <b>BONVOY Titanium</b> at the top, with your membership number on the back. More than 30 hotel programmes are in the list, with their own tier names, including Marriott Bonvoy, Hilton Honors, World of Hyatt, IHG One Rewards and ALL Accor. Each card is in the colour of your tier.</p>
