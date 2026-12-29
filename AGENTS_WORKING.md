@@ -15,6 +15,8 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 ## Now
 
+- 2026-12-29 00:15 · Claude Code (Mac) "press emails": new Apple pictures on /press and /guide. scripts/build_press.py, stayodds-src/guide/index.html (picture links only), assets/app-page/store-next (iphone, duo, ipad), assets/app-page/tiles, assets/press heroes and banner
+
 
 
 - 2026-12-28 20:30 · Claude Code (Mac) "stayodds app": DONE Deals page with the app's own pictures (assets/links.js, links/index.html, assets/deals/at/), home page cards level, phone header, "over 4,000" on the deals page. Files free
