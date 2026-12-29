@@ -25,7 +25,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
-from build_reviews import parse_frontmatter, site_scores  # noqa: E402
+from build_reviews import parse_frontmatter, site_scores, total_score  # noqa: E402
 from check_film_reviews import missing_reviews  # noqa: E402
 
 INDEX = ROOT / "index.html"
@@ -130,10 +130,9 @@ def verdict(body: str, lo: int = 3, hi: int = 4) -> str:
     return " ".join(out[:hi])
 
 
-def _score(stayodds_slug: str) -> float | None:
-    own = site_scores(stayodds_slug)
-    vals = [float(own[k]) for k in ("value", "rooms", "grounds", "food", "service") if own.get(k) is not None]
-    return round(sum(vals) / len(vals), 1) if vals else None
+def _score(stayodds_slug: str) -> str | None:
+    total = total_score(site_scores(stayodds_slug))
+    return total[0] if total else None
 
 
 def _photo(slug: str) -> str:
@@ -252,7 +251,7 @@ def reviews_html(rows: list[dict], total: int) -> str:
         tab = ' target="_blank" rel="noopener noreferrer"' if film else ""
         img = (f'<img src="{esc(r["photo"])}" alt="{esc(r["name"])}" width="640" height="360" loading="lazy" decoding="async">'
                if r["photo"] else "")
-        sc = f'<span class="sc">{r["score"]:g} / 5</span>' if r["score"] is not None else ""
+        sc = f'<span class="sc">{r["score"]}</span>' if r["score"] is not None else ""
         vid = (f' <a class="vid" href="https://www.youtube.com/watch?v={esc(r["yt"])}" target="_blank" rel="noopener noreferrer">'
                "Watch the stay on YouTube &nearr;</a>") if r["yt"] else ""
         go = "Read the full review &rarr;"
@@ -270,7 +269,7 @@ def reviews_html(rows: list[dict], total: int) -> str:
     return (
         '<section class="hc-sec" id="written-reviews" aria-labelledby="hc-rev-h"><div class="container">'
         '<div class="hc-head"><div><h2 id="hc-rev-h">Our latest hotel reviews</h2>'
-        "<p>Newest first, each with the score we gave the hotel out of five.</p></div>"
+        "<p>Newest first, each with our own score out of 25.</p></div>"
         f'<a class="hc-all" href="/reviews/">See all {total} written reviews &rarr;</a></div>'
         f'<div class="hc-reviews">{"".join(cards)}</div></div></section>'
     )

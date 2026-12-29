@@ -31,6 +31,7 @@ REVIEW_CSS = """
 .rev-score-box{background:#faf6f0;border:1px solid #f2d7c3;border-radius:14px;padding:12px 14px}
 .rev-score-box span{display:block;font-size:12px;font-weight:700;color:#64748b}
 .rev-score-box strong{display:block;font-size:20px;font-weight:800;color:#e8501a;margin-top:2px}
+.rev-score-box.is-total{background:#c2410c;border-color:#c2410c}.rev-score-box.is-total span,.rev-score-box.is-total strong{color:#fff}
 .rev-video-wrap{position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:16px;background:#0f172a;margin:16px 0}
 .rev-video-wrap iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .rev-logistics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:12px}
@@ -296,6 +297,13 @@ def site_scores(hid: str) -> dict[str, Any]:
     return {}
 
 
+def total_score(own: dict[str, Any]) -> tuple[str, float, int] | None:
+    """Our score is the TOTAL of the five parts, "24 / 25", as in StayOdds, never an average out of 5 (Oliver, 29 Dec 2026).
+    A part we didn't score (no food at Aluka) takes its 5 points off the total too: "16 / 20"."""
+    vals = [float(own[k]) for k in ("value", "rooms", "grounds", "food", "service") if own.get(k) is not None]
+    return (f"{sum(vals):g} / {5 * len(vals)}", sum(vals), 5 * len(vals)) if vals else None
+
+
 def build_post(md_path: Path) -> dict[str, Any]:
     raw = md_path.read_text(encoding="utf-8")
     if "[CONFIRM" in raw:
@@ -320,16 +328,16 @@ def build_post(md_path: Path) -> dict[str, Any]:
         ("Service", "service"),
     ]
     score_boxes = []
-    numeric_vals = []
     for label, key in cat_map:
         val = own_scores.get(key)
         if val is not None:
             fval = float(val)
-            numeric_vals.append(fval)
             score_boxes.append(
                 f'<div class="rev-score-box"><span>{label}</span><strong>{fval:g} / 5</strong></div>'
             )
-    avg_score = round(sum(numeric_vals) / len(numeric_vals), 1) if numeric_vals else None
+    total = total_score(own_scores)
+    if total:
+        score_boxes.insert(0, f'<div class="rev-score-box is-total"><span>Our score</span><strong>{total[0]}</strong></div>')
 
     # map of the places the review mentions (frontmatter `places:` "Name | lat | lng"), same as the travel guides
     from build_guides import places_map  # local import: build_guides imports this module
@@ -385,12 +393,12 @@ def build_post(md_path: Path) -> dict[str, Any]:
         "itemReviewed": {"@type": "Hotel", "name": hotel_name, "url": stayodds_url},
         "url": url,
     }
-    if avg_score is not None:
+    if total:
         ld_obj["reviewRating"] = {
             "@type": "Rating",
-            "ratingValue": avg_score,
-            "bestRating": 5,
-            "worstRating": 1,
+            "ratingValue": total[1],
+            "bestRating": total[2],
+            "worstRating": 0,
         }
 
     body_html = f"""
@@ -447,7 +455,7 @@ def build_post(md_path: Path) -> dict[str, Any]:
         "destination": dest,
         "summary": summary,
         "published_date": pub_date,
-        "avg_score": avg_score,
+        "score": total[0] if total else "",
         "stayodds_url": stayodds_url,
         # card photo for the /reviews/ index (one level up from the post page)
         "hero": (hero[3:] if hero.startswith("../../") else hero),
@@ -463,7 +471,7 @@ def build_index(posts: list[dict[str, Any]]) -> None:
     if posts:
         cards = []
         for p in sorted(posts, key=lambda x: x["published_date"], reverse=True):
-            score = f'{p["avg_score"]}/5' if p["avg_score"] is not None else ""
+            score = p["score"]
             img = (f'<img src="{html.escape(p["hero"])}" alt="{html.escape(p["hotel_name"])}" loading="lazy" decoding="async">'
                    if p.get("hero") else "")
             cards.append(
