@@ -40,12 +40,39 @@ def fill() -> int:
     if not (probe or {}).get("data"):
         return 1
 
+    old = json.loads(FILL.read_text(encoding="utf-8")) if FILL.exists() else {}
+    reject = src.get("reject", {})
+    keep = {k: v for k, v in old.items() if v.get("match") and k not in reject}
+    used |= {v["match"] for v in keep.values()}
+
+    def near(h):
+        """What LiteAPI has around the pin and under the name, for choosing by hand."""
+        seen = {}
+        qs = [{"hotelName": re.split(r"[,(]| - ", h["name"])[0].strip(), "limit": 15}]
+        if h.get("lat"):
+            qs.append({"latitude": h["lat"], "longitude": h["lng"], "radius": 1500, "limit": 60})
+        for q in qs:
+            res = nuitee_get("/v3.0/data/hotels?" + urllib.parse.urlencode(q), key)
+            if res is None:
+                seen["error " + str(len(q))] = "no answer from LiteAPI"
+            for c in (res or {}).get("data") or []:
+                la, ln = c.get("latitude"), c.get("longitude")
+                d = round(km(h["lat"], h["lng"], la, ln), 2) if h.get("lat") and la else None
+                seen[str(c.get("id"))] = f"{c.get('name')} | {c.get('city')} | {d} km" + (" | already used" if str(c.get("id")) in used else "")
+        return seen
+
     def one(h):
+        if h["id"] in keep:
+            return h["id"], keep[h["id"]]
+        if h["id"] in reject:
+            return h["id"], {"match": None, "why": "rejected by eye: " + reject[h["id"]], "iso": "", "near": near(h)}
+        if h["id"] in src.get("chosen", {}):
+            h = {**h, "chosen": src["chosen"][h["id"]]}
         cn = strip_accents(h["country"]).lower().strip()
         iso = COUNTRY_TO_ISO2.get(cn) or EXTRA_ISO.get(cn, "")
-        m, why = best_match(h, iso, key, used)
+        m, why = ({"id": h["chosen"]}, "chosen by eye") if h.get("chosen") else best_match(h, iso, key, used)
         if not m:
-            return h["id"], {"match": None, "why": why, "iso": iso}
+            return h["id"], {"match": None, "why": why, "iso": iso, "near": near(h)}
         d = (nuitee_get(f"/v3.0/data/hotel?hotelId={urllib.parse.quote(str(m['id']))}", key) or {}).get("data") or {}
         loc = d.get("location") or {}
         la, ln = loc.get("latitude"), loc.get("longitude")
@@ -57,13 +84,17 @@ def fill() -> int:
                          "facts": kf, "photos": [p for p in dict.fromkeys(photos) if p.startswith("http")][:16]}
 
     todo = src["hotels"] + src.get("repair", [])
-    with ThreadPoolExecutor(max_workers=5) as ex:
+    with ThreadPoolExecutor(max_workers=3) as ex:
         out = dict(ex.map(one, todo))
     FILL.write_text(json.dumps(out, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     got = [v for v in out.values() if v["match"]]
     print(f"{len(got)} of {len(todo)} matched; {sum(1 for v in got if v['photos'])} with photos; {sum(1 for v in got if v['rating'])} with a score")
     for k, v in out.items():
+        if k in keep:
+            continue
         print(f"  {k}: " + (f"{v['name']} | {v['km']} km | {v['rating']} ({v['reviewCount']})" if v["match"] else "NO MATCH " + v["why"] + " " + v["iso"]))
+        for i, n in (v.get("near") or {}).items():
+            print(f"      ~ {i} {n}")
     return 0
 
 

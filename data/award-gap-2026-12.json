@@ -4985,5 +4985,12 @@
    "lat": 31.81354,
    "lng": 130.75711
   }
- ]
+ ],
+ "reject": {
+  "conrad-singapore-orchard": "Orchard Hotel is another hotel",
+  "the-kensington-london": "The Cura is another hotel",
+  "marriott-riyadh-diplomatic-quarter": "the Courtyard is another hotel",
+  "the-villas-at-caesars-palace": "the score is for the whole of Caesars Palace",
+  "the-palazzo-at-the-venetian-resort-las-vegas": "the record is The Venetian"
+ }
 }
