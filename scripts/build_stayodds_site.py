@@ -392,6 +392,11 @@ def _fill_written_takeaways(props: list[dict[str, Any]], facts: dict[str, dict[s
                 row[f] = w[f]
 
 
+# "None mentioned" under Know before you book (17 hotels), "Loyal Marriott member" as Why guests love it (29 Dec 2026)
+_SAYS_NOTHING = re.compile(
+    r"^(none( (mentioned|reported|noted|specified|given))?(\s*•.*)?$|no negative (aspects|points|comments) mentioned|(loyal|long-?time|returning) [\w ]*(member|guest|visitor)\b)", re.I)
+
+
 def _non_latin(s: str) -> bool:
     import unicodedata
     return any(c.isalpha() and not unicodedata.name(c, "").startswith("LATIN") for c in s)
@@ -666,6 +671,9 @@ def sb_get_all(sb_url: str, key: str, table: str, select: str = "*") -> list[dic
             for _k in ("takeaway", "liked", "disliked", "standout", "watch_out"):
                 if isinstance(_r.get(_k), str) and "&" in _r[_k]:
                     _r[_k] = html.unescape(html.unescape(_r[_k]))
+            for _k in ("standout", "watch_out"):  # nothing to say, or about the reviewer and not the hotel
+                if _SAYS_NOTHING.match(str(_r.get(_k) or "").strip()):
+                    _r[_k] = ""
         _APP_TABLES[table] = rows
     return rows
 

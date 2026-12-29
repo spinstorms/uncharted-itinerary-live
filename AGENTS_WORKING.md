@@ -220,3 +220,4 @@ Compare in the share card layout shipped OTA (Mac Claude, 24 Dec)
 - 2026-12-29 15:50 · Claude Code (Mac) "app main": DONE, released: photos for hotels added 29 Dec (data/gallery-manual.json, hotel-gallery.json)
 
 - 2026-12-29 16:51 · Claude Code (Mac) "app main": DONE, released: photos from 16 hotels' own websites (data/gallery-manual.json, assets/card-photos)
+- 2026-12-29 19:05 · Claude Code (Mac) "app main": DONE, released: scripts/build_stayodds_site.py and data/written-takeaways.json (lines that say nothing, like "None mentioned", are left out for the site and the apps)
