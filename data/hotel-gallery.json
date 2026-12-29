@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T15:35:16+00:00",
+ "updatedAt": "2026-12-29T16:52:41+00:00",
  "note": "LiteAPI (Nuitee) hotel photos, licensed for display with bookings. Max 8 per hotel.",
  "matchedByName": [],
  "hotels": {
@@ -13386,6 +13386,35 @@
     }
    ]
   },
+  "aurora-safari-camp": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://www.aurorasafaris.com/wp-content/uploads/Tipi-Cabin.jpg",
+     "c": "Tipi cabin in the snow"
+    },
+    {
+     "u": "https://www.aurorasafaris.com/wp-content/uploads/Dining-Cabin.jpg",
+     "c": "Dining cabin in the forest"
+    },
+    {
+     "u": "https://www.aurorasafaris.com/wp-content/uploads/Cone-Room-by-Thomas-Jonsson.jpg",
+     "c": "Cone room with glass"
+    },
+    {
+     "u": "https://www.aurorasafaris.com/wp-content/uploads/Tipi-Cabin-by-Thomas-Jonsson.jpg",
+     "c": "Tipi cabin inside"
+    },
+    {
+     "u": "https://www.aurorasafaris.com/wp-content/uploads/Credit-Asaf-Kliger-01.jpg",
+     "c": "Glass room"
+    },
+    {
+     "u": "https://www.aurorasafaris.com/wp-content/uploads/Aurora-Safari-Camp-Winter.jpg",
+     "c": "Snowy forest from above"
+    }
+   ]
+  },
   "aurora-village-ivalo": {
    "src": "official",
    "photos": [
@@ -23358,6 +23387,35 @@
     }
    ]
   },
+  "capella-at-galaxy-macau": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://capellahotels.com/assets/img/site_images/macau/CPMAC_4BedrmPenthouse-resize.jpg",
+     "c": "Penthouse pool at dusk"
+    },
+    {
+     "u": "https://capellahotels.com/assets/img/site_images/macau/One_Bedroom_Suite-tna.jpg",
+     "c": "Suite living room"
+    },
+    {
+     "u": "https://capellahotels.com/assets/img/site_images/macau/Two_Bedroom_Suite-tna.jpg",
+     "c": "Suite bedroom"
+    },
+    {
+     "u": "https://capellahotels.com/assets/img/site_images/macau/IMG_0959-2_%281%29.jpg",
+     "c": "Bedroom"
+    },
+    {
+     "u": "https://capellahotels.com/assets/img/site_images/macau/Two_Bedroom_Capella_Penthouse.jpg",
+     "c": "Penthouse bedroom"
+    },
+    {
+     "u": "https://capellahotels.com/assets/img/site_images/macau/Estuary_by_Vicky_Cheng-01.jpg",
+     "c": "Restaurant"
+    }
+   ]
+  },
   "capella-bangkok": {
    "src": "liteapi",
    "liteapiId": "lp65561e38",
@@ -25678,6 +25736,23 @@
     {
      "u": "https://static.cupid.travel/hotels/565033572.jpg",
      "c": ""
+    }
+   ]
+  },
+  "casa-velas": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://assets.milestoneinternet.com/grand-velas-parent/casa-velas/suites-cv/presidential-suite-405-casa-velas-velas-resorts-1.jpg",
+     "c": "Presidential suite"
+    },
+    {
+     "u": "https://assets.milestoneinternet.com/grand-velas-parent/casa-velas/suites-cv/grand-class-suite-casa-velas-velas-resorts-3.jpg",
+     "c": "Grand class suite"
+    },
+    {
+     "u": "https://assets.milestoneinternet.com/grand-velas-parent/casa-velas/hotel-cv/exclusive-beach-club-amenity-for-guests.jpg",
+     "c": "Beach club"
     }
    ]
   },
@@ -33243,6 +33318,43 @@
     {
      "u": "https://static.cupid.travel/hotels/555934032.jpg",
      "c": ""
+    }
+   ]
+  },
+  "conrad-singapore-orchard": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://assets.hiltonstatic.com/hilton-asset-cache/image/upload/c_fill,w_1920,h_1080,q_70,f_auto,g_auto/Imagery/Property%20Photography/Conrad/S/SINODCI/SINOD_PoolExterior_03.jpg",
+     "c": "Pool and garden by day"
+    },
+    {
+     "u": "https://assets.hiltonstatic.com/hilton-asset-cache/image/upload/c_fill,w_1920,h_1080,q_70,f_auto,g_auto/Imagery/Property%20Photography/Conrad/S/SINODCI/SINODCI_AtriumHero_NewFile.jpg",
+     "c": "Atrium"
+    },
+    {
+     "u": "https://assets.hiltonstatic.com/hilton-asset-cache/image/upload/c_fill,w_1920,h_1080,q_70,f_auto,g_auto/Imagery/Property%20Photography/Conrad/S/SINODCI/SINOD_Entrance_Evening_02.jpg",
+     "c": "Entrance in the evening"
+    },
+    {
+     "u": "https://assets.hiltonstatic.com/hilton-asset-cache/image/upload/c_fill,w_1920,h_1080,q_70,f_auto,g_auto/Imagery/Property%20Photography/Conrad/S/SINODCI/SINOD_PoolExterior_04.jpg",
+     "c": "Pool from above"
+    },
+    {
+     "u": "https://assets.hiltonstatic.com/hilton-asset-cache/image/upload/c_fill,w_1920,h_1080,q_70,f_auto,g_auto/Imagery/Property%20Photography/Conrad/S/SINODCI/SINOD_ConradSuite_LivingRoom03.jpg",
+     "c": "Suite living room"
+    },
+    {
+     "u": "https://assets.hiltonstatic.com/hilton-asset-cache/image/upload/c_fill,w_1920,h_1080,q_70,f_auto,g_auto/Imagery/Property%20Photography/Conrad/S/SINODCI/SINOD_ConradSuite_Bedroom.jpg",
+     "c": "Suite bedroom"
+    },
+    {
+     "u": "https://assets.hiltonstatic.com/hilton-asset-cache/image/upload/c_fill,w_1920,h_1080,q_70,f_auto,g_auto/Imagery/Property%20Photography/Conrad/S/SINODCI/SINOD_KingPremiumBalcony_01.jpg",
+     "c": "King room"
+    },
+    {
+     "u": "https://assets.hiltonstatic.com/hilton-asset-cache/image/upload/c_fill,w_1920,h_1080,q_70,f_auto,g_auto/Imagery/Property%20Photography/Conrad/S/SINODCI/SINOD_TeaLounge.jpg",
+     "c": "Tea lounge"
     }
    ]
   },
@@ -59511,13 +59623,41 @@
    ]
   },
   "harbor-house-inn": {
+   "src": "official",
    "photos": [
     {
-     "u": "https://static.wixstatic.com/media/72db9d_23813373b2a248f28607e95bd50dd6e2%7Emv2.jpg/v1/fit/w_2500,h_1330,al_c/72db9d_23813373b2a248f28607e95bd50dd6e2%7Emv2.jpg",
-     "c": ""
+     "u": "https://static.wixstatic.com/media/72db9d_86f05357957a490ea48bbc9e8b92fdf2~mv2.jpeg/v1/fit/w_1600,h_1600,q_85/72db9d_86f05357957a490ea48bbc9e8b92fdf2~mv2.jpeg",
+     "c": "Sea view at sunset"
+    },
+    {
+     "u": "https://static.wixstatic.com/media/72db9d_46d55ea2299143aea54f363fbc33e60bf000.jpg/v1/fit/w_1600,h_1600,q_85/72db9d_46d55ea2299143aea54f363fbc33e60bf000.jpg",
+     "c": "Coast garden"
+    },
+    {
+     "u": "https://static.wixstatic.com/media/72db9d_e546f7473f924dfeae53c28c20a239bb~mv2.jpg/v1/fit/w_1600,h_1600,q_85/72db9d_e546f7473f924dfeae53c28c20a239bb~mv2.jpg",
+     "c": "Room"
+    },
+    {
+     "u": "https://static.wixstatic.com/media/72db9d_e009d757f5214b72805ba23bc3d7b01d~mv2.jpg/v1/fit/w_1600,h_1600,q_85/72db9d_e009d757f5214b72805ba23bc3d7b01d~mv2.jpg",
+     "c": "Room with fireplace"
+    },
+    {
+     "u": "https://static.wixstatic.com/media/72db9d_43f1eaf90c864c9cb9473a396525bdeb~mv2.jpg/v1/fit/w_1600,h_1600,q_85/72db9d_43f1eaf90c864c9cb9473a396525bdeb~mv2.jpg",
+     "c": "Corner room"
+    },
+    {
+     "u": "https://static.wixstatic.com/media/72db9d_5edb34a503c9478d89b592463b2968bc~mv2.jpg/v1/fit/w_1600,h_1600,q_85/72db9d_5edb34a503c9478d89b592463b2968bc~mv2.jpg",
+     "c": "Room with sea window"
+    },
+    {
+     "u": "https://static.wixstatic.com/media/72db9d_a103e1ac613f444e9bedd31d386c6dd4~mv2.jpg/v1/fit/w_1600,h_1600,q_85/72db9d_a103e1ac613f444e9bedd31d386c6dd4~mv2.jpg",
+     "c": "Sitting area"
+    },
+    {
+     "u": "https://static.wixstatic.com/media/72db9d_7d1de6080dd34597bb98a860f1ab6483~mv2.jpg/v1/fit/w_1600,h_1600,q_85/72db9d_7d1de6080dd34597bb98a860f1ab6483~mv2.jpg",
+     "c": "Room"
     }
-   ],
-   "src": "official"
+   ]
   },
   "harbour-village-beach-club-bonaire": {
    "src": "liteapi",
@@ -110619,6 +110759,23 @@
     }
    ]
   },
+  "paiza-grand": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://assets.sandsresortsmacao.cn/content/londonermacao/hotels/londoner-grand/hotel-pools/2025/LG-Reign_2000x666_1.jpg",
+     "c": "Pool and tower by day"
+    },
+    {
+     "u": "https://assets.sandsresortsmacao.cn/content/londonermacao/paiza-grand/paiza-grand_banner_1920x950.jpg",
+     "c": "Suite"
+    },
+    {
+     "u": "https://assets.sandsresortsmacao.cn/content/londonermacao/hotels/londoner-grand/hotel-pools/2025/LG-Reign_1000x667_1.jpg",
+     "c": "Pool deck and tower"
+    }
+   ]
+  },
   "paiza-lofts": {
    "src": "official",
    "photos": [
@@ -148330,6 +148487,43 @@
     }
    ]
   },
+  "the-inn-club-at-harbour-town": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://www.seapines.com/sites/default/files/styles/hero_desktop/public/media/images/Inn%20%26%20Club%20main%20nav%20%281%29.jpeg",
+     "c": "Inn from above"
+    },
+    {
+     "u": "https://www.seapines.com/sites/default/files/styles/hero_desktop/public/media/images/Inn%20%26%20Club%20.jpeg",
+     "c": "Entrance"
+    },
+    {
+     "u": "https://www.seapines.com/sites/default/files/styles/hero_desktop/public/media/images/inn-fairway-porch.jpg",
+     "c": "Fairway suite porch"
+    },
+    {
+     "u": "https://www.seapines.com/sites/default/files/styles/hero_desktop/public/media/images/Inn-SEP21-C30A8284.jpg",
+     "c": "Pool"
+    },
+    {
+     "u": "https://www.seapines.com/sites/default/files/styles/hero_desktop/public/media/images/Inn-foyer-AUG22-AB3A1514.jpg",
+     "c": "Foyer"
+    },
+    {
+     "u": "https://www.seapines.com/sites/default/files/styles/hero_desktop/public/media/images/inn-fairway.jpg",
+     "c": "Fairway suite living room"
+    },
+    {
+     "u": "https://www.seapines.com/sites/default/files/styles/hero_desktop/public/media/images/Inn-rooms-JUL23-AB3A2771.jpg",
+     "c": "King room"
+    },
+    {
+     "u": "https://www.seapines.com/sites/default/files/styles/hero_desktop/public/media/images/Inn-rooms-JUL23-AB3A2757.jpg",
+     "c": "Two-bed room"
+    }
+   ]
+  },
   "the-inn-on-biltmore-estate": {
    "src": "liteapi",
    "liteapiId": "lp7cf9e",
@@ -163527,13 +163721,25 @@
    ]
   },
   "the-waterside-inn": {
+   "src": "official",
    "photos": [
     {
-     "u": "https://www.waterside-inn.co.uk/wp-content/uploads/2026/05/JamieLau-WI0821-LowRes-8096-1920x860.jpg",
-     "c": ""
+     "u": "https://www.waterside-inn.co.uk/wp-content/uploads/2026/05/JamieLau-WI0821-LowRes-8096.jpg",
+     "c": "Inn from the river jetty"
+    },
+    {
+     "u": "https://www.waterside-inn.co.uk/wp-content/uploads/2026/05/IMG-20260505-WA0001-scaled.jpg",
+     "c": "Blue room"
+    },
+    {
+     "u": "https://www.waterside-inn.co.uk/wp-content/uploads/2026/05/IMG-20260505-WA0003-scaled.jpg",
+     "c": "Yellow room"
+    },
+    {
+     "u": "https://www.waterside-inn.co.uk/wp-content/uploads/2024/10/Riviere_Bedroom-1-2.jpg",
+     "c": "Suite sitting room"
     }
-   ],
-   "src": "official"
+   ]
   },
   "the-wauwinet": {
    "src": "official",
