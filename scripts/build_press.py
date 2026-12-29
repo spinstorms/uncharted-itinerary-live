@@ -94,7 +94,7 @@ TILES = [
 
 def _tile(t: tuple[str, ...]) -> str:
     i, ios, android, name, line = t
-    img = lambda f, c: f'<img class="{c}" src="/assets/app-page/tiles/{f}.webp?v=6" width="960" height="768" loading="lazy" alt="">'
+    img = lambda f, c: f'<img class="{c}" src="/assets/app-page/tiles/{f}.webp?v=7" width="960" height="768" loading="lazy" alt="">'
     return f'<a class="pk-tile" href="/guide/#{i}">{img(ios, "i")}{img(android, "a")}<span><b>{esc(name)}</b>{esc(line)}</span></a>'
 
 
