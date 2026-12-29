@@ -392,6 +392,45 @@
    "https://static.cupid.travel/hotels/ex_bee5076d_z.jpg"
   ]
  },
+ "mulia-resort-nusa-dua-bali": {
+  "match": "lp6760c",
+  "name": "Mulia Resort",
+  "address": "Jalan Raya Nusa Dua Selatan, Kawasan Sawangan, Nusa Dua, Bali, 80363",
+  "city": "Nusa Dua",
+  "why": "chosen by eye",
+  "lat": -8.816536,
+  "lng": 115.218503,
+  "km": 0.45,
+  "rating": 9,
+  "reviewCount": 112,
+  "stars": 5,
+  "facts": {
+   "pool_heating": "Outdoor pool (heating not listed)",
+   "beach_or_reef": "Private beach area",
+   "transfer_logistics": "Nearest airport code: DPS",
+   "guest_standout": "Stunning resort and facilities • Friendly staff",
+   "guest_watch_out": "Chaotic dining experience • High dining costs",
+   "red_flag_tags": []
+  },
+  "photos": [
+   "https://static.cupid.travel/hotels/ex_ce56da69_z.jpg",
+   "https://static.cupid.travel/hotels/ex_83a0f060_z.jpg",
+   "https://static.cupid.travel/hotels/ex_500b67f7_z.jpg",
+   "https://static.cupid.travel/hotels/ex_4aa0ecbd_z.jpg",
+   "https://static.cupid.travel/hotels/ex_92a22d2e_z.jpg",
+   "https://static.cupid.travel/hotels/ex_753f8201_z.jpg",
+   "https://static.cupid.travel/hotels/ex_d79606bd_z.jpg",
+   "https://static.cupid.travel/hotels/ex_a57fffab_z.jpg",
+   "https://static.cupid.travel/hotels/ex_1fdca611_z.jpg",
+   "https://static.cupid.travel/hotels/ex_0ea3c705_z.jpg",
+   "https://static.cupid.travel/hotels/ex_76cd3b41_z.jpg",
+   "https://static.cupid.travel/hotels/ex_a99e0085_z.jpg",
+   "https://static.cupid.travel/hotels/ex_b77f1ac2_z.jpg",
+   "https://static.cupid.travel/hotels/ex_05e17392_z.jpg",
+   "https://static.cupid.travel/hotels/ex_24e1ed5f_z.jpg",
+   "https://static.cupid.travel/hotels/ex_05985f31_z.jpg"
+  ]
+ },
  "wymara-villas": {
   "match": null,
   "why": "no candidates",
@@ -1559,6 +1598,49 @@
    "https://static.cupid.travel/hotels/417669404.jpg"
   ]
  },
+ "conrad-xiamen": {
+  "match": "lp90415",
+  "name": "厦门康莱德酒店",
+  "address": "186 Yanwuxi Road, Siming District",
+  "city": "Xiamen",
+  "why": "chosen by eye",
+  "lat": 24.437032,
+  "lng": 118.085468,
+  "km": 0.42,
+  "rating": 8.6,
+  "reviewCount": 59,
+  "stars": 5,
+  "facts": {
+   "pool_heating": "Heated pool confirmed",
+   "beach_or_reef": "Direct beachfront access",
+   "transfer_logistics": "Nearest airport code: XMN",
+   "guest_standout": "Attentive, dedicated staff and excellent service • Great location and stunning views",
+   "guest_watch_out": "Mold and cleanliness issues in bathrooms • Room maintenance problems (lighting failure, noise, dripping shower, curtain issues)",
+   "red_flag_tags": [
+    "High On-Property Pricing",
+    "Aging Finish Noted",
+    "Noise / Crowds Noted"
+   ]
+  },
+  "photos": [
+   "https://static.cupid.travel/hotels/483807294.jpg",
+   "https://static.cupid.travel/hotels/506472700.jpg",
+   "https://static.cupid.travel/hotels/490838382.jpg",
+   "https://static.cupid.travel/hotels/490838499.jpg",
+   "https://static.cupid.travel/hotels/506473238.jpg",
+   "https://static.cupid.travel/hotels/490838481.jpg",
+   "https://static.cupid.travel/hotels/490838462.jpg",
+   "https://static.cupid.travel/hotels/490838493.jpg",
+   "https://static.cupid.travel/hotels/490838380.jpg",
+   "https://static.cupid.travel/hotels/532700869.jpg",
+   "https://static.cupid.travel/hotels/506472691.jpg",
+   "https://static.cupid.travel/hotels/536154740.jpg",
+   "https://static.cupid.travel/hotels/490838391.jpg",
+   "https://static.cupid.travel/hotels/490838450.jpg",
+   "https://static.cupid.travel/hotels/490838413.jpg",
+   "https://static.cupid.travel/hotels/506472845.jpg"
+  ]
+ },
  "w-prague": {
   "match": "lp657af650",
   "name": "W Prague",
@@ -2103,6 +2185,45 @@
    "https://static.cupid.travel/hotels/476889272.jpg",
    "https://static.cupid.travel/hotels/476883874.jpg",
    "https://static.cupid.travel/hotels/113148236.jpg"
+  ]
+ },
+ "mulia-villas-nusa-dua-bali": {
+  "match": "lp673eb",
+  "name": "Mulia Villas",
+  "address": "Jalan Raya Nusa Dua Selatan, Kawasan Sawangan, Nusa Dua, Bali, 80363",
+  "city": "Nusa Dua",
+  "why": "chosen by eye",
+  "lat": -8.81526,
+  "lng": 115.222051,
+  "km": null,
+  "rating": 9.6,
+  "reviewCount": 52,
+  "stars": 5,
+  "facts": {
+   "pool_heating": "",
+   "beach_or_reef": "Private beach area",
+   "transfer_logistics": "Nearest airport code: DPS",
+   "guest_standout": "Great service • Delicious food",
+   "guest_watch_out": "",
+   "red_flag_tags": []
+  },
+  "photos": [
+   "https://static.cupid.travel/hotels/ex_73576d23_z.jpg",
+   "https://static.cupid.travel/hotels/ex_45300d1e_z.jpg",
+   "https://static.cupid.travel/hotels/ex_be308539_z.jpg",
+   "https://static.cupid.travel/hotels/ex_2341963c_z.jpg",
+   "https://static.cupid.travel/hotels/ex_21e80e2e_z.jpg",
+   "https://static.cupid.travel/hotels/ex_4f53a792_z.jpg",
+   "https://static.cupid.travel/hotels/ex_8460c194_z.jpg",
+   "https://static.cupid.travel/hotels/ex_7e90372b_z.jpg",
+   "https://static.cupid.travel/hotels/ex_2db25fe7_z.jpg",
+   "https://static.cupid.travel/hotels/ex_085c31ba_z.jpg",
+   "https://static.cupid.travel/hotels/ex_59101034_z.jpg",
+   "https://static.cupid.travel/hotels/ex_1682eee1_z.jpg",
+   "https://static.cupid.travel/hotels/ex_8cf7029f_z.jpg",
+   "https://static.cupid.travel/hotels/ex_83e0af81_z.jpg",
+   "https://static.cupid.travel/hotels/ex_bcc589fe_z.jpg",
+   "https://static.cupid.travel/hotels/ex_634197d3_z.jpg"
   ]
  },
  "conrad-dublin": {
@@ -2779,6 +2900,47 @@
    "https://static.cupid.travel/hotels/507645006.jpg"
   ]
  },
+ "hilton-los-cabos-beach-golf-resort": {
+  "match": "lp324ab",
+  "name": "Hilton Los Cabos",
+  "address": "Carretera Transp. Km. 19.5",
+  "city": "Cabo San Lucas",
+  "why": "chosen by eye",
+  "lat": 22.981617,
+  "lng": -109.764782,
+  "km": 0.04,
+  "rating": 8.7,
+  "reviewCount": 64,
+  "stars": 5,
+  "facts": {
+   "pool_heating": "Heated pool confirmed",
+   "beach_or_reef": "Beachfront with snorkeling/diving",
+   "transfer_logistics": "Nearest airport code: SJD",
+   "guest_standout": "Exceptional, attentive staff and butler service • Beautiful facilities and pools",
+   "guest_watch_out": "High prices and poor value for money • Restaurants expensive and sometimes average quality",
+   "red_flag_tags": [
+    "High On-Property Pricing"
+   ]
+  },
+  "photos": [
+   "https://static.cupid.travel/hotels/491881573.jpg",
+   "https://static.cupid.travel/hotels/491881874.jpg",
+   "https://static.cupid.travel/hotels/491881782.jpg",
+   "https://static.cupid.travel/hotels/491881870.jpg",
+   "https://static.cupid.travel/hotels/491881685.jpg",
+   "https://static.cupid.travel/hotels/491881819.jpg",
+   "https://static.cupid.travel/hotels/491881741.jpg",
+   "https://static.cupid.travel/hotels/531281206.jpg",
+   "https://static.cupid.travel/hotels/491881735.jpg",
+   "https://static.cupid.travel/hotels/491881891.jpg",
+   "https://static.cupid.travel/hotels/491881739.jpg",
+   "https://static.cupid.travel/hotels/491881725.jpg",
+   "https://static.cupid.travel/hotels/491881811.jpg",
+   "https://static.cupid.travel/hotels/491881747.jpg",
+   "https://static.cupid.travel/hotels/491881781.jpg",
+   "https://static.cupid.travel/hotels/491881797.jpg"
+  ]
+ },
  "casa-velas": {
   "match": null,
   "why": "no candidates",
@@ -2965,6 +3127,45 @@
    "https://static.cupid.travel/hotels/386013933.jpg",
    "https://static.cupid.travel/hotels/107772494.jpg",
    "https://static.cupid.travel/hotels/386014550.jpg"
+  ]
+ },
+ "nobu-hotel-manila": {
+  "match": "lp77633",
+  "name": "City of Dreams - Nobu Hotel Manila",
+  "address": "Asean Avenue cor. Roxas Boulevard, Brgy. Tambo",
+  "city": "Manila",
+  "why": "chosen by eye",
+  "lat": 14.523875,
+  "lng": 120.992781,
+  "km": 0.06,
+  "rating": 8.8,
+  "reviewCount": 369,
+  "stars": 5,
+  "facts": {
+   "pool_heating": "Outdoor pool (heating not listed)",
+   "beach_or_reef": "",
+   "transfer_logistics": "Nearest airport code: MNL",
+   "guest_standout": "Great location • Helpful staff",
+   "guest_watch_out": "Housekeeping issues • Limited amenities",
+   "red_flag_tags": []
+  },
+  "photos": [
+   "https://static.cupid.travel/hotels/437124964.jpg",
+   "https://static.cupid.travel/hotels/379935456.jpg",
+   "https://static.cupid.travel/hotels/379936855.jpg",
+   "https://static.cupid.travel/hotels/62286544.jpg",
+   "https://static.cupid.travel/hotels/62287526.jpg",
+   "https://static.cupid.travel/hotels/71816448.jpg",
+   "https://static.cupid.travel/hotels/379935226.jpg",
+   "https://static.cupid.travel/hotels/379935364.jpg",
+   "https://static.cupid.travel/hotels/379936301.jpg",
+   "https://static.cupid.travel/hotels/62286548.jpg",
+   "https://static.cupid.travel/hotels/379936331.jpg",
+   "https://static.cupid.travel/hotels/379935948.jpg",
+   "https://static.cupid.travel/hotels/198190195.jpg",
+   "https://static.cupid.travel/hotels/193958462.jpg",
+   "https://static.cupid.travel/hotels/379935233.jpg",
+   "https://static.cupid.travel/hotels/62287519.jpg"
   ]
  },
  "shangri-la-at-the-fort-manila": {
@@ -4316,6 +4517,45 @@
    "https://static.cupid.travel/hotels/306445699.jpg",
    "https://static.cupid.travel/hotels/318755801.jpg",
    "https://static.cupid.travel/hotels/318755281.jpg"
+  ]
+ },
+ "the-kensington-london": {
+  "match": "lp2ca11",
+  "name": "The Kensington Hotel",
+  "address": "109-113 Queen's Gate",
+  "city": "London",
+  "why": "chosen by eye",
+  "lat": 51.492475,
+  "lng": -0.178202,
+  "km": 0.01,
+  "rating": 9.4,
+  "reviewCount": 862,
+  "stars": 5,
+  "facts": {
+   "pool_heating": "",
+   "beach_or_reef": "",
+   "transfer_logistics": "Nearest airport code: LGW",
+   "guest_standout": "Great location • Friendly staff",
+   "guest_watch_out": "Confusing billing details",
+   "red_flag_tags": []
+  },
+  "photos": [
+   "https://static.cupid.travel/hotels/56135227.jpg",
+   "https://static.cupid.travel/hotels/438314045.jpg",
+   "https://static.cupid.travel/hotels/588949054.jpg",
+   "https://static.cupid.travel/hotels/438308746.jpg",
+   "https://static.cupid.travel/hotels/588949057.jpg",
+   "https://static.cupid.travel/hotels/295988140.jpg",
+   "https://static.cupid.travel/hotels/283726864.jpg",
+   "https://static.cupid.travel/hotels/201215389.jpg",
+   "https://static.cupid.travel/hotels/549374945.jpg",
+   "https://static.cupid.travel/hotels/283727460.jpg",
+   "https://static.cupid.travel/hotels/283727717.jpg",
+   "https://static.cupid.travel/hotels/549374944.jpg",
+   "https://static.cupid.travel/hotels/283727730.jpg",
+   "https://static.cupid.travel/hotels/295988135.jpg",
+   "https://static.cupid.travel/hotels/588952655.jpg",
+   "https://static.cupid.travel/hotels/295988102.jpg"
   ]
  },
  "the-ned": {
@@ -6542,6 +6782,45 @@
    "https://static.cupid.travel/hotels/480175062.jpg"
   ]
  },
+ "harbor-house-inn": {
+  "match": "lp9a00e",
+  "name": "Harbor House Inn",
+  "address": "80 Mckown Street",
+  "city": "Boothbay Harbor",
+  "why": "chosen by eye",
+  "lat": 43.850697,
+  "lng": -69.630306,
+  "km": 4454.8,
+  "rating": 9.4,
+  "reviewCount": 0,
+  "stars": 4,
+  "facts": {
+   "pool_heating": "",
+   "beach_or_reef": "Direct beachfront access",
+   "transfer_logistics": "Nearest airport code: PWM",
+   "guest_standout": "",
+   "guest_watch_out": "",
+   "red_flag_tags": []
+  },
+  "photos": [
+   "https://static.cupid.travel/hotels/78444823.jpg",
+   "https://static.cupid.travel/hotels/78720354.jpg",
+   "https://static.cupid.travel/hotels/78530480.jpg",
+   "https://static.cupid.travel/hotels/78798871.jpg",
+   "https://static.cupid.travel/hotels/78720951.jpg",
+   "https://static.cupid.travel/hotels/103208607.jpg",
+   "https://static.cupid.travel/hotels/103229380.jpg",
+   "https://static.cupid.travel/hotels/87607240.jpg",
+   "https://static.cupid.travel/hotels/74741891.jpg",
+   "https://static.cupid.travel/hotels/78799093.jpg",
+   "https://static.cupid.travel/hotels/103229153.jpg",
+   "https://static.cupid.travel/hotels/78649930.jpg",
+   "https://static.cupid.travel/hotels/78649760.jpg",
+   "https://static.cupid.travel/hotels/103233150.jpg",
+   "https://static.cupid.travel/hotels/103228559.jpg",
+   "https://static.cupid.travel/hotels/103213393.jpg"
+  ]
+ },
  "the-merrion": {
   "match": "lp22746",
   "name": "The Merrion Hotel",
@@ -6583,6 +6862,162 @@
    "https://static.cupid.travel/hotels/568818940.jpg"
   ]
  },
+ "the-samling-hotel": {
+  "match": "lp655af99e",
+  "name": "The Samling Hotel",
+  "address": "Ambleside Road",
+  "city": "Windermere",
+  "why": "chosen by eye",
+  "lat": 54.386388,
+  "lng": -2.916,
+  "km": 3.87,
+  "rating": 9.6,
+  "reviewCount": 204,
+  "stars": 4,
+  "facts": {
+   "pool_heating": "",
+   "beach_or_reef": "",
+   "transfer_logistics": "",
+   "guest_standout": "Beautiful hotel • Stunning views",
+   "guest_watch_out": "Walking from room to main building is outside • Hot tub could do with cover",
+   "red_flag_tags": []
+  },
+  "photos": [
+   "https://static.cupid.travel/hotels/615131283.jpg",
+   "https://static.cupid.travel/hotels/168625025.jpg",
+   "https://static.cupid.travel/hotels/168625037.jpg",
+   "https://static.cupid.travel/hotels/168624986.jpg",
+   "https://static.cupid.travel/hotels/615131221.jpg",
+   "https://static.cupid.travel/hotels/168624960.jpg",
+   "https://static.cupid.travel/hotels/168624930.jpg",
+   "https://static.cupid.travel/hotels/168624926.jpg",
+   "https://static.cupid.travel/hotels/168624958.jpg",
+   "https://static.cupid.travel/hotels/168625001.jpg",
+   "https://static.cupid.travel/hotels/168624928.jpg",
+   "https://static.cupid.travel/hotels/168625007.jpg",
+   "https://static.cupid.travel/hotels/615131184.jpg",
+   "https://static.cupid.travel/hotels/168624980.jpg",
+   "https://static.cupid.travel/hotels/168624937.jpg",
+   "https://static.cupid.travel/hotels/168624944.jpg"
+  ]
+ },
+ "the-kumaon": {
+  "match": "lpaf0ee",
+  "name": "The Kumaon",
+  "address": "Vill. Gadholi, Binsar Road, Near Kasar Devi Temple Near Kasar Devi Temple",
+  "city": "Binsar",
+  "why": "chosen by eye",
+  "lat": 29.705091,
+  "lng": 79.755102,
+  "km": 9.43,
+  "rating": 9.6,
+  "reviewCount": 13,
+  "stars": 4,
+  "facts": {
+   "pool_heating": "",
+   "beach_or_reef": "",
+   "transfer_logistics": "Airport shuttle / transfer service listed",
+   "guest_standout": "The view • Heated bed",
+   "guest_watch_out": "Poor service • Overhyped property",
+   "red_flag_tags": []
+  },
+  "photos": [
+   "https://static.cupid.travel/hotels/567790397.jpg",
+   "https://static.cupid.travel/hotels/97585472.jpg",
+   "https://static.cupid.travel/hotels/567790633.jpg",
+   "https://static.cupid.travel/hotels/567791958.jpg",
+   "https://static.cupid.travel/hotels/238570551.jpg",
+   "https://static.cupid.travel/hotels/100235668.jpg",
+   "https://static.cupid.travel/hotels/97585468.jpg",
+   "https://static.cupid.travel/hotels/102437957.jpg",
+   "https://static.cupid.travel/hotels/238571521.jpg",
+   "https://static.cupid.travel/hotels/96954740.jpg",
+   "https://static.cupid.travel/hotels/567793123.jpg",
+   "https://static.cupid.travel/hotels/567790525.jpg",
+   "https://static.cupid.travel/hotels/97587225.jpg",
+   "https://static.cupid.travel/hotels/567791957.jpg",
+   "https://static.cupid.travel/hotels/567790451.jpg",
+   "https://static.cupid.travel/hotels/100235671.jpg"
+  ]
+ },
+ "alila-yangshuo": {
+  "match": "lpc2242",
+  "name": "Yangshuo SugarHouse",
+  "address": "102 Dongling Road, Guilin, 541900",
+  "city": "Guilin",
+  "why": "chosen by eye",
+  "lat": 24.7823,
+  "lng": 110.51781,
+  "km": 0.01,
+  "rating": 9.6,
+  "reviewCount": 44,
+  "stars": 4,
+  "facts": {
+   "pool_heating": "",
+   "beach_or_reef": "",
+   "transfer_logistics": "",
+   "guest_standout": "Great hotel • Free photo shoot service",
+   "guest_watch_out": "",
+   "red_flag_tags": []
+  },
+  "photos": [
+   "https://static.cupid.travel/hotels/ex_2b9d4bf4_z.jpg",
+   "https://static.cupid.travel/hotels/ex_7619c96c_z.jpg",
+   "https://static.cupid.travel/hotels/ex_6f960e37_z.jpg",
+   "https://static.cupid.travel/hotels/ex_90a7efb7_z.jpg",
+   "https://static.cupid.travel/hotels/ex_45b15b64_z.jpg",
+   "https://static.cupid.travel/hotels/ex_ae70718e_z.jpg",
+   "https://static.cupid.travel/hotels/ex_4753d39b_z.jpg",
+   "https://static.cupid.travel/hotels/ex_64e53e74_z.jpg",
+   "https://static.cupid.travel/hotels/ex_b58621a9_z.jpg",
+   "https://static.cupid.travel/hotels/ex_8c5eed65_z.jpg",
+   "https://static.cupid.travel/hotels/ex_ad41432f_z.jpg",
+   "https://static.cupid.travel/hotels/ex_353d18d0_z.jpg",
+   "https://static.cupid.travel/hotels/ex_b70d34f6_z.jpg",
+   "https://static.cupid.travel/hotels/ex_22160872_z.jpg",
+   "https://static.cupid.travel/hotels/ex_2aad8e4c_z.jpg",
+   "https://static.cupid.travel/hotels/ex_4499158d_z.jpg"
+  ]
+ },
+ "the-lodge-at-primland-auberge-collection": {
+  "match": "lp233b2b",
+  "name": "The Lodge at Primland, Auberge Collection",
+  "address": "2000 Busted Rock Rd, Meadows Of Dan, Virginia, 24120",
+  "city": "Meadows Of Dan",
+  "why": "chosen by eye",
+  "lat": 36.68532,
+  "lng": -80.36085,
+  "km": 6.84,
+  "rating": 9,
+  "reviewCount": 16,
+  "stars": 5,
+  "facts": {
+   "pool_heating": "Outdoor pool (heating not listed)",
+   "beach_or_reef": "",
+   "transfer_logistics": "Nearest airport code: ROA",
+   "guest_standout": "Beautiful location • Luxurious rooms",
+   "guest_watch_out": "Mixed cleanliness feedback • Varied service quality",
+   "red_flag_tags": []
+  },
+  "photos": [
+   "https://static.cupid.travel/hotels/ex_4b78c1aa_z.jpg",
+   "https://static.cupid.travel/hotels/ex_1515cfa7_z.jpg",
+   "https://static.cupid.travel/hotels/ex_f490cdca_z.jpg",
+   "https://static.cupid.travel/hotels/ex_49c5be75_z.jpg",
+   "https://static.cupid.travel/hotels/ex_b282d762_z.jpg",
+   "https://static.cupid.travel/hotels/ex_b7374b96_z.jpg",
+   "https://static.cupid.travel/hotels/ex_d422b806_z.jpg",
+   "https://static.cupid.travel/hotels/ex_f0c8c560_z.jpg",
+   "https://static.cupid.travel/hotels/ex_2b7a1b98_z.jpg",
+   "https://static.cupid.travel/hotels/ex_b95fd199_z.jpg",
+   "https://static.cupid.travel/hotels/ex_95b9d111_z.jpg",
+   "https://static.cupid.travel/hotels/ex_b680e7b0_z.jpg",
+   "https://static.cupid.travel/hotels/ex_de3e5330_z.jpg",
+   "https://static.cupid.travel/hotels/ex_600d0b28_z.jpg",
+   "https://static.cupid.travel/hotels/ex_3d9701fb_z.jpg",
+   "https://static.cupid.travel/hotels/ex_ef3bc626_z.jpg"
+  ]
+ },
  "casamolle": {
   "match": "lp655b8122",
   "name": "CasaMolle",
@@ -6622,6 +7057,35 @@
    "https://static.cupid.travel/hotels/157817904.jpg"
   ]
  },
+ "awasi-mendoza": {
+  "match": "lp658822ba",
+  "name": "Awasi Mendoza",
+  "address": "Calle Costa Flores s/n",
+  "city": "Ugarteche",
+  "why": "chosen by eye",
+  "lat": -33.242858,
+  "lng": -68.909098,
+  "km": 13.85,
+  "rating": 0,
+  "reviewCount": 0,
+  "stars": 3,
+  "facts": {
+   "pool_heating": "",
+   "beach_or_reef": "",
+   "transfer_logistics": "",
+   "guest_standout": "",
+   "guest_watch_out": "",
+   "red_flag_tags": []
+  },
+  "photos": [
+   "https://static.cupid.travel/hotels/ex_c84778e3_z.jpg",
+   "https://static.cupid.travel/hotels/ex_dafa6cae_z.jpg",
+   "https://static.cupid.travel/hotels/ex_af49db82_z.jpg",
+   "https://static.cupid.travel/hotels/ex_fdc084ac_z.jpg",
+   "https://static.cupid.travel/hotels/ex_9ee7ab85_z.jpg",
+   "https://static.cupid.travel/hotels/ex_af728a03_z.jpg"
+  ]
+ },
  "moor-hall": {
   "match": null,
   "why": "no candidates",
@@ -6630,5 +7094,83 @@
    "error 2": "no answer from LiteAPI",
    "lp656b8259": "Mickering Barn | Aughton | 1.32 km"
   }
+ },
+ "gajoen": {
+  "match": "lp8bbee",
+  "name": "Gajoen Tokyo",
+  "address": "Meguro Shimomeguro 1-8-1",
+  "city": "Tokyo",
+  "why": "chosen by eye",
+  "lat": 35.631434,
+  "lng": 139.713973,
+  "km": 930.27,
+  "rating": 9.6,
+  "reviewCount": 323,
+  "stars": 5,
+  "facts": {
+   "pool_heating": "",
+   "beach_or_reef": "",
+   "transfer_logistics": "Nearest airport code: HND",
+   "guest_standout": "Well-preserved, impressive artworks in public spaces • Great location",
+   "guest_watch_out": "Room window did not open (felt stuffy)",
+   "red_flag_tags": []
+  },
+  "photos": [
+   "https://static.cupid.travel/hotels/76720718.jpg",
+   "https://static.cupid.travel/hotels/97317288.jpg",
+   "https://static.cupid.travel/hotels/121193699.jpg",
+   "https://static.cupid.travel/hotels/110625299.jpg",
+   "https://static.cupid.travel/hotels/79495131.jpg",
+   "https://static.cupid.travel/hotels/131117507.jpg",
+   "https://static.cupid.travel/hotels/208153851.jpg",
+   "https://static.cupid.travel/hotels/162137793.jpg",
+   "https://static.cupid.travel/hotels/520240741.jpg",
+   "https://static.cupid.travel/hotels/288750500.jpg",
+   "https://static.cupid.travel/hotels/121193675.jpg",
+   "https://static.cupid.travel/hotels/288014760.jpg",
+   "https://static.cupid.travel/hotels/131117433.jpg",
+   "https://static.cupid.travel/hotels/288014770.jpg",
+   "https://static.cupid.travel/hotels/216503887.jpg",
+   "https://static.cupid.travel/hotels/363385904.jpg"
+  ]
+ },
+ "the-mulia": {
+  "match": "lp67378",
+  "name": "The Mulia Bali",
+  "address": "Jalan Raya Nusa Dua Selatan, Kawasan Sawangan, Nusa Dua, Bali, 80363",
+  "city": "Nusa Dua",
+  "why": "chosen by eye",
+  "lat": -8.815216,
+  "lng": 115.225038,
+  "km": 0.24,
+  "rating": 9.6,
+  "reviewCount": 102,
+  "stars": 5,
+  "facts": {
+   "pool_heating": "",
+   "beach_or_reef": "Private beach area",
+   "transfer_logistics": "Nearest airport code: DPS",
+   "guest_standout": "Luxurious accommodations • Exceptional staff",
+   "guest_watch_out": "Mixed opinions on value for money • Lack of spa services",
+   "red_flag_tags": []
+  },
+  "photos": [
+   "https://static.cupid.travel/hotels/ex_fc4ca6bc_z.jpg",
+   "https://static.cupid.travel/hotels/ex_df407aea_z.jpg",
+   "https://static.cupid.travel/hotels/ex_dcfd2a9f_z.jpg",
+   "https://static.cupid.travel/hotels/ex_6ef33dc1_z.jpg",
+   "https://static.cupid.travel/hotels/ex_edff24fd_z.jpg",
+   "https://static.cupid.travel/hotels/ex_58130226_z.jpg",
+   "https://static.cupid.travel/hotels/ex_e9fb3d5f_z.jpg",
+   "https://static.cupid.travel/hotels/ex_0b0bc7ad_z.jpg",
+   "https://static.cupid.travel/hotels/ex_b40667ff_z.jpg",
+   "https://static.cupid.travel/hotels/ex_cbe8aeff_z.jpg",
+   "https://static.cupid.travel/hotels/ex_ef4ed0dd_z.jpg",
+   "https://static.cupid.travel/hotels/ex_44db2f7c_z.jpg",
+   "https://static.cupid.travel/hotels/ex_ae0f3fbe_z.jpg",
+   "https://static.cupid.travel/hotels/ex_0f0d2a29_z.jpg",
+   "https://static.cupid.travel/hotels/ex_7178919d_z.jpg",
+   "https://static.cupid.travel/hotels/ex_edd5aaa8_z.jpg"
+  ]
  }
 }
