@@ -12,6 +12,7 @@
 // Deploy with "Verify JWT" OFF (the cron call carries no key; the app sends the publishable key).
 // Optional: APNS_SANDBOX=1 for development builds (TestFlight and the App Store use production).
 
+import { startSlots } from "./slots.ts";
 import { createClient } from "https://esm.sh/@supabase/supabase-js@2";
 import { facts, packed } from "../_shared/onboard.ts";
 
@@ -319,11 +320,19 @@ async function push(row: Row, jwt: string, alert?: { title: string; body: string
 
 // ---- N137 push-to-start (Oliver 13 Dec, "like Flighty"): the flight card appears on the Lock Screen by itself ----
 // Rows for this live in the same table, token "start:<push-to-start token>:<n>", state {kind:"start", payload}, and
-// target_at = when to send (12 hours before take-off; for flights over 7 hours a second one 7 hours after take-off,
-// because Apple ends a card after 8 hours). Each row is sent once, then deleted.
+// target_at = when to send: 12 hours before take-off, then every 7.5 hours until it lands (startSlots), because Apple
+// ends a card after 8 hours (29 Dec 2026: the card of T-12 h was gone from the island four hours before take-off). Each row is sent once, then deleted.
 const START_FIELDS = ["tripName", "title", "flightCode", "mode", "deepLink", "fromCode", "toCode", "fromCity", "toCity", "departTime",
   "arriveTime", "imageKey", "regionKey", "nights", "seat", "terminal", "arrival", "airlineLogoKey", "aircraftLogoKey", "aircraft",
   "hotelName", "hotelLogoKey", "destFlag"];
+
+/** how the alert reads: true at any hour, the evening before too */
+function startTitle(flight: string, depart: number | null, now: number): string {
+  const name = flight || "Your flight";
+  if (!depart) return name;
+  const h = Math.round((depart - now) / (60 * MIN));
+  return h >= 2 ? `${name} leaves in ${h} hours` : depart > now ? `${name} leaves soon` : `${name} is on its way`;
+}
 
 async function pushStart(row: Row, jwt: string): Promise<number> {
   const now = Date.now();
@@ -356,7 +365,7 @@ async function pushStart(row: Row, jwt: string): Promise<number> {
     attributes,
     "content-state": contentState,
     "stale-date": Math.floor(Math.min(arrive ?? target, Math.max(now, depart ?? now) + 15 * MIN) / 1000),
-    alert: { title: flight ? `${flight} today` : "Your flight today", body: p.departTime ? `${route} leaves ${p.departTime}` : route },
+    alert: { title: startTitle(flight, depart, now), body: p.departTime ? `${route} leaves ${p.departTime}` : route },
   };
   const host = Deno.env.get("APNS_SANDBOX") === "1" ? "api.sandbox.push.apple.com" : "api.push.apple.com";
   const res = await fetch(`https://${host}/3/device/${device}`, {
@@ -479,17 +488,20 @@ Deno.serve(async (req) => {
     let prevLand: number | null = null;
     for (const f of sorted) {
       const dep = Number(f?.departAt), arr = f?.arriveAt == null ? null : Number(f.arriveAt);
-      if (!Number.isFinite(dep) || dep < now - 6 * 60 * MIN || dep > now + 8 * 24 * 60 * MIN || typeof f?.payload !== "object") continue;
+      if (!Number.isFinite(dep) || dep > now + 8 * 24 * 60 * MIN || typeof f?.payload !== "object") continue;
       const land = arr && Number.isFinite(arr) && arr > dep ? arr : dep + 3 * 60 * MIN;
       // a connection (the flight before lands within 12 hours of this one leaving): its card starts when that flight
       // lands, not 12 hours ahead with both cards on the Lock Screen at once (Oliver 19 Dec, TOS → WAW → LHR)
       const after = prevLand != null && prevLand < dep && prevLand > dep - 12 * 60 * MIN ? prevLand + 5 * MIN : null;
       prevLand = land;
-      // only cards still to come: a flight leaving within 30 minutes (or gone) has the app's own card
-      if (dep < now + 30 * MIN) continue;
+      if (land < now) continue;
       const base = { state: { kind: "start", payload: f.payload }, depart_at: new Date(dep).toISOString(), arrive_at: arr && Number.isFinite(arr) && arr > dep ? new Date(arr).toISOString() : null };
-      rows.push({ ...base, token: `start:${token}:${n++}`, target_at: new Date(Math.max(now, after ?? dep - 12 * 60 * MIN)).toISOString() });
-      if (arr && arr - dep > 7 * 60 * MIN) rows.push({ ...base, token: `start:${token}:${n++}`, target_at: new Date(dep + 7 * 60 * MIN).toISOString() });
+      // a time already gone needs no push: the app is open as it signs up, and shows the card itself. Kept as "sent" so a
+      // card can still find its flight's details
+      for (const at of startSlots(after ?? dep - 12 * 60 * MIN, land)) {
+        const past = at < now;
+        rows.push({ ...base, state: { kind: past ? "sent" : "start", payload: f.payload }, token: `start:${token}:${n++}`, target_at: new Date(at).toISOString() });
+      }
     }
     if (rows.length) {
       const { error } = await db().from("live_activity_pushes").insert(rows);
