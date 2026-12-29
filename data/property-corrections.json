@@ -1241,7 +1241,8 @@
     },
     "ka-la-i-waikiki-beach-lxr-hotels-resorts": {
       "lat": 21.279426,
-      "lng": -157.832077
+      "lng": -157.832077,
+      "nuitee_hotel_id": "lp4f72f"
     },
     "ponte-vedra-inn-club": {
       "lat": 30.242357,
@@ -1274,7 +1275,8 @@
     },
     "trump-international-hotel-tower-new-york": {
       "lat": 40.769147,
-      "lng": -73.98154
+      "lng": -73.98154,
+      "nuitee_hotel_id": "lp1e42b"
     },
     "klaserie-drift-safari-camps": {
       "lat": -24.16037,
@@ -1428,7 +1430,8 @@
     },
     "lotte-hotel-st-petersburg": {
       "lat": 59.931515,
-      "lng": 30.310698
+      "lng": 30.310698,
+      "nuitee_hotel_id": "lpa8544"
     },
     "the-lodge-at-sea-island-golf-club": {
       "lat": 31.138384,
@@ -1504,7 +1507,8 @@
     },
     "peppers-noosa-resort-villas": {
       "lat": -26.391699,
-      "lng": 153.092956
+      "lng": 153.092956,
+      "nuitee_hotel_id": "lp5547a"
     },
     "beana-laponia": {
       "lat": 66.907055,
@@ -1849,6 +1853,12 @@
       "nuitee_hotel_id": "lp67378",
       "hero_image_url": "https://static.cupid.travel/hotels/ex_0b0bc7ad_z.jpg",
       "image_license_source": "nuitee_connect"
+    },
+    "le-place-darmes": {
+      "nuitee_hotel_id": "lp58937"
+    },
+    "hotel-d-inghilterra-roma": {
+      "nuitee_hotel_id": "lp1f046"
     }
   },
   "property_facts": {
