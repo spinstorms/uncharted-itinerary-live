@@ -207,3 +207,5 @@ Compare in the share card layout shipped OTA (Mac Claude, 24 Dec)
 - 2026-12-29 · Claude Code (Mac) "app main": DONE, released: Time Out stars counted as a critic for 13 hotels (data/editorial-overlay.json, Oliver yes 29 Dec); rebuild-site-data run follows
 
 - 2026-12-29 05:09 · Claude Code (Mac) "app main": DONE, released: scripts/fill_hotel_local_names.py, data/hotel-local-names*.json (a taxi address only uses the road the map gives for the hotel itself), data/pin-overrides.json (35 pins)
+
+- 2026-12-29 11:10 · Claude Code (Mac) "app main": DONE, released: data/hotel-logos*.json, assets/hotel-logos (203 wrong or empty logos off), scripts/find_hotel_logos.py and fetch_listed_logos.py (refuse badges and empty pictures)

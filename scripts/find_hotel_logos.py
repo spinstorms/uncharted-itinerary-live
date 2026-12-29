@@ -113,6 +113,9 @@ def looks_like_logo(im) -> bool:
     if w < 24 or h < 12 or w / h > 14 or h / w > 3:
         return False
     alpha = im.getchannel("A")
+    seen = [c for c in im.convert("RGBA").getdata() if c[3] > 128]
+    if not seen or max(sum(1 for c in seen if max(abs(c[k] - m[k]) for k in range(3)) < 12) for m in [seen[len(seen) // 2]]) > 0.985 * len(seen) and len(seen) > 0.7 * w * h:
+        return False  # a plain box or circle with nothing drawn on it
     transparent = sum(1 for a in alpha.getdata() if a < 20) / (w * h) > 0.15
     colours = len(set(im.convert("RGB").getdata()))
     return transparent or colours < 2500

@@ -100,7 +100,20 @@ BAD = ("tripadvisor", "booking", "expedia", "relais", "slh", "lhw", "leading", "
        "facebook", "instagram", "twitter", "youtube", "linkedin", "pinterest", "tiktok", "whatsapp", "award", "cookie",
        "onetrust", "cookiebot", "gha", "preferred", "condé", "conde", "travelers", "google", "apple", "payment", "partner",
        "sponsor", "flag", "icon-", "spinner", "loader", "virtuoso", "amex", "fine-hotels", "50best", "50-best", "tw50",
-       "telegraph", "greenkey", "green-key", "sustainab", "certif", "badge", "member", "design-hotels", "small-luxury")
+       "telegraph", "greenkey", "green-key", "sustainab", "certif", "badge", "member", "design-hotels", "small-luxury",
+       # caught on real hotels, 29 Dec 2026 (146 wrong logos taken off)
+       "bcom", "leaders", "cntravel", "cnt-u", "bestofthebest", "best-of-the-best", "mr-and-mrs", "mrandmrs", "101beste",
+       "101-besten", "collectionneur", "serandipian", "myclimate", "netaffinity", "net-affinity", "falstaff", "foodandwine",
+       "biosphere", "verbier", "h10rw", "thai-select", "trust-logo", "historic-hotels", "swiss-bike", "select-red", "freebookers",
+       "egalite", "logo-as.png", "tripi", "mediasoul")
+BAD_URL = tuple(b for b in BAD if b not in ("google", "apple", "flag", "icon-", "gha", "visa", "loader", "member", "preferred")) + ("favicon-square",)
+
+
+def not_a_logo(u: str) -> bool:
+    """Another company's logo, a badge or a template icon. Only the file name counts: a hotel's own address may hold any word."""
+    if u.startswith(("svgtext:", "svgdata:")):
+        return False
+    return any(b in urllib.parse.unquote(u.split("?")[0]).lower().rsplit("/", 1)[-1] for b in BAD_URL)
 
 
 def auto_candidates(site: str) -> list[str]:
@@ -162,7 +175,7 @@ def auto_candidates(site: str) -> list[str]:
             out.append(urllib.parse.urljoin(site, href))
     seen, res = set(), []
     for u in out:
-        if u not in seen and not any(b in u.lower()[:300] for b in ("tripadvisor", "booking.com", "facebook")):
+        if u not in seen and not not_a_logo(u):
             seen.add(u)
             res.append(u)
     return [wrap(u) for u in res[:10]]

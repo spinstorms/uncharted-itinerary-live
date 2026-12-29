@@ -71,28 +71,6 @@
       "match": 1.1,
       "checked": true
     },
-    "22-summits-boutique-hotel": {
-      "none": "largest copy of the same logo is (147, 70), not clearly bigger than (147, 70)",
-      "old_size": [
-        147,
-        70
-      ],
-      "checked": true
-    },
-    "25hours-hotel-paper-island": {
-      "hd": "assets/hotel-logos-hd/25hours-hotel-paper-island.png",
-      "size": [
-        240,
-        240
-      ],
-      "old_size": [
-        96,
-        96
-      ],
-      "from": "inline SVG on https://25hourspaperisland.hotel-copenhagen.com/en/",
-      "match": 0.0,
-      "checked": true
-    },
     "28-degrees-byron-bay": {
       "hd": "assets/hotel-logos-hd/28-degrees-byron-bay.png",
       "size": [
@@ -105,14 +83,6 @@
       ],
       "from": "https://www.28byronbay.com.au/wp-content/uploads/2024/07/logo.png",
       "match": 0.0,
-      "checked": true
-    },
-    "3hb-faro": {
-      "none": "largest copy of the same logo is (143, 52), not clearly bigger than (143, 52)",
-      "old_size": [
-        143,
-        52
-      ],
       "checked": true
     },
     "7132-hotel": {
@@ -199,20 +169,6 @@
       "match": 0.0,
       "checked": true
     },
-    "acqualina-resort-residences-on-the-beach": {
-      "hd": "assets/hotel-logos-hd/acqualina-resort-residences-on-the-beach.png",
-      "size": [
-        241,
-        240
-      ],
-      "old_size": [
-        96,
-        96
-      ],
-      "from": "https://acqualinaresort.com/wp-content/uploads/2026/02/logo-decor.svg",
-      "match": 0.1,
-      "checked": true
-    },
     "acro-suites": {
       "hd": "assets/hotel-logos-hd/acro-suites.png",
       "size": [
@@ -275,14 +231,6 @@
       ],
       "from": "https://www.bergfried.at/Websline-ABM/File/MediaOpen/114-374ebe649366da38e14da957fcd272656edc6b41/Abm",
       "match": 0.0,
-      "checked": true
-    },
-    "al-moudira-hotel": {
-      "none": "largest copy of the same logo is (201, 24), not clearly bigger than (201, 24)",
-      "old_size": [
-        201,
-        24
-      ],
       "checked": true
     },
     "alavya": {
@@ -395,34 +343,6 @@
       ],
       "from": "https://irp.cdn-website.com/7bfff4d9/dms3rep/multi/alliumdikey.svg",
       "match": 0.9,
-      "checked": true
-    },
-    "alma-barcelona": {
-      "hd": "assets/hotel-logos-hd/alma-barcelona.png",
-      "size": [
-        240,
-        240
-      ],
-      "old_size": [
-        96,
-        96
-      ],
-      "from": "inline SVG on https://alma-barcelona.hotelbcn-barcelona.com/",
-      "match": 0.0,
-      "checked": true
-    },
-    "almanac-barcelona": {
-      "hd": "assets/hotel-logos-hd/almanac-barcelona.png",
-      "size": [
-        240,
-        240
-      ],
-      "old_size": [
-        96,
-        96
-      ],
-      "from": "inline SVG on https://almanac.barcelonahotel.org/",
-      "match": 0.0,
       "checked": true
     },
     "alpen-wellness-resort-hochfirst": {
@@ -1541,20 +1461,6 @@
       ],
       "from": "https://www.gardena.it/img/layout/logo-3.svg",
       "match": 0.6,
-      "checked": true
-    },
-    "genieer-romantikhotel-das-schiff": {
-      "hd": "assets/hotel-logos-hd/genieer-romantikhotel-das-schiff.png",
-      "size": [
-        352,
-        160
-      ],
-      "old_size": [
-        211,
-        96
-      ],
-      "from": "https://www.schiff-hittisau.com/_next/image?url=https%3A%2F%2Fcms.schiff-hittisau.com%2Fmedia%2Fpages%2Fglobal-images%2Fd46e7dbf56-1697633720%2Flogo_romantik_hotel-x160.png&w=768&q=75",
-      "match": 0.0,
       "checked": true
     },
     "genji-kyoto": {
@@ -2817,14 +2723,6 @@
       "match": 0.2,
       "checked": true
     },
-    "quinta-de-sao-bernardo-winery-farmhouse": {
-      "none": "largest copy of the same logo is (189, 106), not clearly bigger than (171, 96)",
-      "old_size": [
-        171,
-        96
-      ],
-      "checked": true
-    },
     "quisisana-resort": {
       "hd": "assets/hotel-logos-hd/quisisana-resort.png",
       "size": [
@@ -3089,14 +2987,6 @@
       "match": 0.4,
       "checked": true
     },
-    "singer-palace-hotel-roma": {
-      "none": "download failed: cannot identify image file <_io.BytesIO object at 0x7f24d037ede0>",
-      "old_size": [
-        240,
-        67
-      ],
-      "checked": true
-    },
     "siri-sala-private-thai-villa": {
       "none": "largest copy of the same logo is (48, 53), not clearly bigger than (48, 53)",
       "old_size": [
@@ -3337,20 +3227,6 @@
       ],
       "from": "https://roltek.com/wp-content/uploads/2018/01/ClientLogo_Hazelton.jpg",
       "match": 0.0,
-      "checked": true
-    },
-    "the-heywood-hotel": {
-      "hd": "assets/hotel-logos-hd/the-heywood-hotel.png",
-      "size": [
-        237,
-        240
-      ],
-      "old_size": [
-        95,
-        96
-      ],
-      "from": "https://www.heywoodhotel.com/wp-content/uploads/2021/08/cropped-small-156-1568032_heart-png-gold-foil-vintage-black-heart-png.png",
-      "match": 0.7,
       "checked": true
     },
     "the-ivy-hotel": {
