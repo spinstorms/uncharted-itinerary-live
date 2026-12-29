@@ -221,3 +221,5 @@ Compare in the share card layout shipped OTA (Mac Claude, 24 Dec)
 
 - 2026-12-29 16:51 · Claude Code (Mac) "app main": DONE, released: photos from 16 hotels' own websites (data/gallery-manual.json, assets/card-photos)
 - 2026-12-29 19:05 · Claude Code (Mac) "app main": DONE, released: scripts/build_stayodds_site.py and data/written-takeaways.json (lines that say nothing, like "None mentioned", are left out for the site and the apps)
+
+- 2026-12-29 21:45 · Claude Code (Mac) "app main": CLAIMED: supabase/functions/_shared/airports.ts and airports.test.ts (Taiwan airports), privacy line
