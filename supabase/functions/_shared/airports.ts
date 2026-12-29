@@ -303,7 +303,7 @@ export async function airportSays(code: string | null | undefined, flight: strin
     if (ge) {
       const day = Math.floor(dueMs / 86400_000) - Math.floor(Date.now() / 86400_000); // its days are UTC days, and it has none that have gone
       if (day < 0) return null;
-      return fromGeneva(await keep(`GVA ${dir} ${new Date(dueMs).toISOString().slice(0, 10)}`, 3, async () => JSON.parse(await text(`https://apim-nch-it-prd-apimv2.azure-api.net/ao/open/api/v1/Flights/${dir === "D" ? "Departures" : "Arrivals"}?dayOffset=${day}`, "utf-8", 9000, { "Ocp-Apim-Subscription-Key": ge, Accept: "application/json" }))), flight, dir, dueMs);
+      return fromGeneva(await keep(`GVA ${dir} ${new Date(dueMs).toISOString().slice(0, 10)}`, 3, async () => JSON.parse(await text(`https://api.gva.ch/ao/open/api/v1/Flights/${dir === "D" ? "Departures" : "Arrivals"}?dayOffset=${day}`, "utf-8", 9000, { "Ocp-Apim-Subscription-Key": ge, Accept: "application/json" }))), flight, dir, dueMs);
     }
     if (code === "TLV") {
       const q = new URLSearchParams({ resource_id: "e83f763b-b7d7-479e-b172-ae981ddc6de5", limit: "5000", filters: JSON.stringify({ CHAORD: dir }), fields: "CHOPER,CHFLTN,CHSTOL,CHPTOL,CHAORD,CHTERM,CHCINT,CHRMINE" });

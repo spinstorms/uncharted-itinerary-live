@@ -79,7 +79,7 @@ test("Hamburg departures and Geneva: asked at the airport's own address, with th
   assert.deepEqual(h.asked, [{ url: "https://rest.api.hamburg-airport.de/v2/flights/departures", key: "test" }]);
   for (const [d, w] of [["A", "Arrivals"], ["D", "Departures"]] as const) {
     const g = await ask("GVA", d, { GENEVA_KEY: "test" }); assert.equal(g.asked.length, 1); assert.equal(g.asked[0].key, "test");
-    assert.match(g.asked[0].url, new RegExp(`^https://apim-nch-it-prd-apimv2\\.azure-api\\.net/ao/open/api/v1/Flights/${w}\\?dayOffset=[01]$`));
+    assert.match(g.asked[0].url, new RegExp(`^https://api\\.gva\\.ch/ao/open/api/v1/Flights/${w}\\?dayOffset=[01]$`));
   }
 });
 test("Hamburg: landings are asked for once for everybody, with the key in the header and never in the address", async () => {
