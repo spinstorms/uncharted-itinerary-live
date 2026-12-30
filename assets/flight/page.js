@@ -30,7 +30,7 @@
   var T = function (k) { return W[k] || k; };
   function words() {
     if (CODES.indexOf(LANG) < 0) return Promise.resolve();
-    return get('/assets/flight/words.json?v=15').then(function (d) {
+    return get('/assets/flight/words.json?v=16').then(function (d) {
       W = (d && d[LANG]) || {};
       document.documentElement.lang = LANG; if (LANG === 'ar' || LANG === 'fa') document.documentElement.dir = 'rtl';
       document.title = T(document.title);
@@ -38,7 +38,15 @@
     });
   }
   function get(u) { return fetch(u).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }); }
-  function bad() { words().then(function () { $('bad').hidden = false; }); }
+  function bad() {
+    words().then(function () { $('bad').hidden = false; });
+    // still a place worth flying to, with its credit under the words
+    var img = new Image(), c = $('credit'), l = document.createElement('a'); img.onload = function () {
+      $('photo').style.backgroundImage = 'url(' + img.src + ')'; $('photo').classList.add('on'); sky = img; tint();
+      l.href = 'https://commons.wikimedia.org/wiki/File:Santorini_Oia.jpg'; l.target = '_blank'; l.rel = 'noopener'; l.textContent = 'Wikimedia Commons';
+      c.textContent = 'Santorini, Danbu14, CC BY-SA 3.0 '; c.appendChild(l); c.style.marginTop = '18px'; $('bad').after(c); c.hidden = false;
+    }; img.src = '/assets/flight/places/GR.webp';
+  }
   if (!okFlight || !/^[A-Z]{3}$/.test(A) || !/^[A-Z]{3}$/.test(B) || (!bare && (!(arr0 > dep0) || arr0 - dep0 > 30 * HOUR))) return bad();
   var URL_BASE = 'https://yfupehkygkkccybefuam.supabase.co/functions/v1/flight-status', KEY = 'sb_publishable_uOxstpHWaiYEhRUnmKY4hg_o_30iq0U';
   var HERE = Intl.DateTimeFormat().resolvedOptions().timeZone;
@@ -208,17 +216,14 @@
     return { flag: o.iso ? flag(o.iso) : '🌊', name: LANG.slice(0, 2) === 'en' ? O.placeName(p, T, land) : o.iso ? land(o.iso) : T(o.sea) };
   }
   /* everything the plane sends (Oliver, 27 Dec 2026: "data rich but beautiful"). What it does not send has no box */
-  var factsKey = '', wide = matchMedia('(min-width: 900px)');
-  var seat = function () { if (wide.matches) document.querySelector('.top').appendChild($('facts')); else $('side').insertBefore($('facts'), $('stay')); };
-  seat(); wide.addEventListener('change', seat);
+  var factsKey = '';
   function facts(s) {
     var O = window.SOOver, box = $('facts'), r = real, age = r ? s.n - r.at : 0, u = s.pos && under(s.pos);
     // nobody has heard it for a while (low and circling, or out at sea): what it last sent stays, with how old it is. It all
     // vanished from the page while QF2 waited to land (Oliver, 27 Dec 2026). Once landed: the plane and the way it came
     var p = s.pos || (r && !s.o.cancelled && (s.up || s.down) && age < 3 * HOUR ? r : null), old = !!p && !s.pos && !s.down, flying = !!p && !s.down && !r.ground;
     $('overnow').hidden = !u; if (u) put('overnow', u.flag + ' ' + T('Over {place} now').replace('{place}', u.name));
-    document.querySelector('main').classList.toggle('rich', !!(p && O));
-    box.hidden = !p || !O; if (box.hidden) return;
+    box.hidden = $('figs').hidden = !p || !O; if (box.hidden) return;
     var key = r.at + '|' + (r.profile || []).length + '|' + flying + '|' + (old ? Math.round(age / MIN) : 0); if (key === factsKey) return; factsKey = key;
     var N = function (v, st) { return new Intl.NumberFormat(LANG).format(Math.round(v / st) * st); }, F = /-US$/i.test(navigator.language || '');
     var L = function (x) { return '\u2066' + x + '\u2069'; }; // a figure and its unit stay together, minus first, in Arabic and Farsi
@@ -232,11 +237,15 @@
     if (r.reg) list.push(['This plane', r.reg, [O.aircraftName(r.type), r.built ? T('built {y}').replace('{y}', r.built) : ''].filter(Boolean).join(', ')]);
     var el = function (cls, text, to) { var e = document.createElement('div'); e.className = cls; if (text) e.textContent = text; to.appendChild(e); return e; };
     var row = function (a, b, to) { var k = el('k', '', to), s = document.createElement('span'), t = document.createElement('b'); s.textContent = a; t.textContent = b; k.appendChild(s); k.appendChild(t); };
-    box.textContent = '';
-    if (old) el('old', T('Last heard {n} minutes ago').replace('{n}', Math.round(age / MIN)), box);
-    // one panel, so it is seen at once: beside the countdown on a wide screen, under the map on a phone (Oliver: "a lot of scrolling")
+    var figs = $('figs'), first = list.filter(function (x) { return x[0] === 'Height' || x[0] === 'Speed'; });
+    list = list.filter(function (x) { return first.indexOf(x) < 0; });
+    box.textContent = figs.textContent = '';
+    if (old) el('old', T('Last heard {n} minutes ago').replace('{n}', Math.round(age / MIN)), figs);
+    first.forEach(function (x) { var e = el('fact', '', figs); el('k', T(x[0]), e); el('v', x[1], e); if (x[2]) el('s', x[2], e); });
+    figs.hidden = !figs.firstChild;
+    // the smaller things the plane sends wait under "More details"
     var cells = el('cells', '', box);
-    list.forEach(function (x, i) { var e = el('fact' + (i === list.length - 1 && list.length % 2 ? ' odd' : '') + (i >= list.length - list.length % 3 ? ' last' + list.length % 3 : ''), '', cells); el('k', T(x[0]), e); el('v', x[1], e); if (x[2]) el('s', x[2], e); });
+    list.forEach(function (x, i) { var e = el('fact' + (i === list.length - 1 && list.length % 2 ? ' odd' : ''), '', cells); el('k', T(x[0]), e); el('v', x[1], e); if (x[2]) el('s', x[2], e); });
     var h = r.profile || [];
     if (h.length >= 8) {
       var top = Math.max(r.altM || 0, Math.max.apply(null, h.map(function (x) { return x[1]; }))), e = el('fact', '', box), m = h[h.length - 1][0] - h[0][0];
@@ -292,8 +301,8 @@
     $('tiles').setAttribute('aria-label', text);
     $('tiles').textContent = '';
     parts.forEach(function (x) {
-      String(x[0]).padStart(x[1] === 'm' && parts.length > 1 ? 2 : 1, '0').split('').forEach(function (c) { var e = document.createElement('span'); e.className = 'tile'; e.textContent = c; e.setAttribute('translate', 'no'); $('tiles').appendChild(e); });
-      var u = document.createElement('span'); u.className = 'unit'; u.textContent = x[1]; u.setAttribute('translate', 'no'); $('tiles').appendChild(u);
+      var u = document.createElement('small'); u.textContent = x[1]; u.setAttribute('translate', 'no');
+      $('tiles').appendChild(document.createTextNode(String(x[0]).padStart(x[1] === 'm' && parts.length > 1 ? 2 : 1, '0'))); $('tiles').appendChild(u);
     });
   }
   function put(id, text) { var e = $(id); if (e.textContent !== text) e.textContent = text; }
@@ -328,7 +337,7 @@
     var d = function (k) { return new Intl.NumberFormat(LANG, { maximumFractionDigits: 0 }).format(MILES ? k / 1.609344 : k) + (MILES ? ' mi' : ' km'); }, say = function (k, n) { return T(k).replace('{n}', d(n)); };
     put('far0', s.up || s.down ? say('{n} flown', km * s.part) : say('{n} to fly', km));
     put('far1', s.up ? say('{n} to go', km * (1 - s.part)) : '');
-    $('bar').firstElementChild.style.width = s.part * 100 + '%'; $('bar').firstElementChild.style.background = tone(s);
+    $('bar').firstElementChild.style.width = s.part * 100 + '%'; $('bar').lastElementChild.style.insetInlineStart = 'clamp(16px, ' + s.part * 100 + '%, calc(100% - 16px))';
     $('far').hidden = s.o.cancelled || s.o.diverted; $('how').hidden = s.o.cancelled;
     // in the air, asked, and nobody near enough to hear it (QF2 over central Asia): say so, as nothing else can be shown
     var H = bare || (est && !s.pos && !s.down) ? 'The plane shows here by itself as soon as it is heard.' : s.up && realAsked && !asking2 ? 'No receiver can hear the plane just now, so the map shows where its times put it.' : 'The plane\'s place is worked out from its times.';
@@ -337,15 +346,35 @@
       put('how', (ago < 1 ? T('Sent by the plane just now, heard by {source}.') : T(ago === 1 ? 'Sent by the plane 1 minute ago, heard by {source}.' : 'Sent by the plane {n} minutes ago, heard by {source}.').replace('{n}', ago)).replace('{source}', real.source || 'adsb.lol') + ' ' + T('On the map, the solid colour is the way it really flew, the paler part is where nobody could hear it, and white is the likely way ahead.') + (live && live.arrive.by === 'plane' ? ' ' + T('Landing time worked out from where the plane is.') : ''));
     } else put('how', T(H));
   }
+  /* the photo: this very kind of plane in this airline's colours, else where it is going. Never another airline's or another kind */
+  var show = null, craft = '', planes = null, sky = null;
+  function photo() {
+    var O = window.SOOver, type = (real && real.type) || (live && live.aircraft); if (!type || !show) return;
+    if (!O) return overCode();
+    var key = fl.slice(0, 2) + '-' + String(O.aircraftName(type) || '').toLowerCase().replace(/[^a-z0-9]+/g, '-'); if (key === craft || planes === 0) return;
+    if (!planes) { planes = 0; get('/assets/flight/planes.json').then(function (d) { planes = d || {}; photo(); }); return; }
+    // a big screen gets the sharp one
+    if (planes[key]) { craft = key; show('/assets/planes/' + key + '.webp', planes[key], O.aircraftName(type), innerWidth * (window.devicePixelRatio || 1) > 1300 ? '/assets/planes/wide/' + key + '.webp' : ''); }
+  }
+  /* the strip behind the name takes the colour of the sky along the photo's top edge */
+  function tint() {
+    if (!sky || !sky.naturalWidth) return;
+    var e = $('photo'), W = e.clientWidth, H = e.clientHeight, k = Math.max(W / sky.naturalWidth, H / sky.naturalHeight), y = parseFloat(getComputedStyle(e).backgroundPositionY) / 100;
+    var top = Math.max(0, (sky.naturalHeight * k - H) * y / k), c = document.createElement('canvas'), g = c.getContext('2d', { willReadFrequently: true }); c.width = 24; c.height = 1;
+    try { g.drawImage(sky, 0, top, sky.naturalWidth, 3, 0, 0, 24, 1); } catch (x) { return; }
+    var d = g.getImageData(0, 0, 24, 1).data, s = [0, 0, 0]; for (var i = 0; i < d.length; i += 4) for (var n = 0; n < 3; n++) s[n] += d[i + n] / 24;
+    var rgb = 'rgb(' + s.map(Math.round).join(',') + ')'; $('sky').style.backgroundColor = rgb; $('sky').classList.toggle('pale', s[0] * .299 + s[1] * .587 + s[2] * .114 > 140);
+    var m = document.querySelector('meta[name=theme-color]'); if (m) m.content = rgb;
+  }
   var km = 0, globe = false;
   /* the satellite globe, loaded after the page is up; the dotted map stays when it can't be drawn */
   function bigMap() {
     var C = window.SOFlight, p = [{ lat: a[0], lng: a[1] }, { lat: b[0], lng: b[1] }];
     km = C.distKm(p[0], p[1]); // airport to airport, the same figure as the app
     far(where());
-    var s = document.createElement('script'); s.src = '/assets/flight/globe.js?v=5';
+    var s = document.createElement('script'); s.src = '/assets/flight/globe.js?v=6';
     s.onload = function () {
-      window.SOGlobe($('globe'), { a: p[0], b: p[1], codes: [A, B], t: T, state: function () { var s = where(), u = s.pos && under(s.pos); s.color = tone(s); s.over = u ? T('Over {place}').replace('{place}', u.name) : ''; return s; } }).then(function () {
+      window.SOGlobe($('globe'), { a: p[0], b: p[1], codes: [a[5], b[5]], t: T, state: function () { var s = where(), u = s.pos && under(s.pos); s.color = tone(s); s.over = u ? T('Over {place}').replace('{place}', u.name) : ''; return s; } }).then(function () {
         globe = true; $('globe').classList.add('on'); $('map').classList.add('off');
         setInterval(function () { if (!document.hidden) far(where()); }, 1000);
       }).catch(function () { $('globe').remove(); });
@@ -446,7 +475,7 @@
     var L = live || { depart: {}, arrive: {} };
     side(0, o.dep, dep0, a, down ? [] : [L.depart.terminal && T('Terminal') + ' ' + L.depart.terminal, L.depart.gate && T('Gate') + ' ' + L.depart.gate, L.depart.desks && !up && T('Check-in desks {n}').replace('{n}', L.depart.desks)]);
     side(1, o.arr, arr0, b, [est && !down && !o.told && T('Worked out from where the plane is'), L.arrive.terminal && T('Terminal') + ' ' + L.arrive.terminal, L.arrive.gate && T('Gate') + ' ' + L.arrive.gate, L.arrive.baggage && T('Bags at belt') + ' ' + L.arrive.baggage, o.told && !down && T('From the plane\'s own screen at {t}').replace('{t}', clock(o.told, HERE))]);
-    map(s0.part); far(s0); facts(s0); news(down || o.cancelled);
+    map(s0.part); far(s0); facts(s0); photo(); news(down || o.cancelled);
     put('about', T(est || (few && !live && !down && !o.cancelled) ? 'Times are local to each airport. Delays, the gate and the bag belt are in the free app.' : typed ? 'Times are local to each airport. This is the timetable you typed in. Delays, the gate and the bag belt are in the free app.' : down || o.cancelled ? 'Times are local to each airport.' : live ? 'Times are local to each airport and update by themselves.' : 'Times are local to each airport. Delays, the gate and the bag belt show here from 8 hours before it leaves.'));
   }
 
@@ -465,20 +494,29 @@
     document.title = num + ' ' + a[5] + ' ' + T('to') + ' ' + b[5] + ' · StayOdds';
     $('logo').onload = function () { $('plate').hidden = false; };
     $('logo').src = '/assets/flight/airlines/' + air + '.png';
-    var show = function (src, c, place) {
-      var img = new Image(); img.onload = function () { $('photo').style.backgroundImage = 'url(' + src + ')'; $('photo').classList.add('on'); }; img.src = src;
-      if (place) $('photo').setAttribute('aria-label', place);
-      if (!c || !c.author) return;
-      $('credit').textContent = [place, c.author.replace(/&amp;/g, '&'), c.licence].filter(Boolean).join(', ') + ' ';
-      if (/^https:\/\/commons\.wikimedia\.org\//.test(c.page || '')) { var l = document.createElement('a'); l.href = c.page; l.target = '_blank'; l.rel = 'noopener'; l.textContent = 'Wikimedia Commons'; $('credit').appendChild(l); }
-      $('credit').hidden = false;
+    show = function (src, c, place, big) {
+      var img = new Image(); if (big) img.onerror = function () { show(src, c, place); };
+      img.onload = function () {
+        $('photo').style.backgroundImage = 'url(' + (big || src) + ')'; $('photo').classList.add('on'); sky = img; tint();
+        if (place) $('photo').setAttribute('aria-label', place);
+        $('credit').textContent = ''; $('credit').hidden = !(c && c.author); if ($('credit').hidden) return;
+        $('credit').textContent = [place, c.author.replace(/&amp;/g, '&'), c.licence].filter(Boolean).join(', ') + ' ';
+        if (/^https:\/\/commons\.wikimedia\.org\//.test(c.page || '')) { var l = document.createElement('a'); l.href = c.page; l.target = '_blank'; l.rel = 'noopener'; l.textContent = 'Wikimedia Commons'; $('credit').appendChild(l); }
+      }; img.src = big || src;
     };
-    get('/assets/flight/places.json').then(function (d) {
-      if (d && d[b[3]]) return show('/assets/flight/places/' + b[3] + '.webp', d[b[3]]);
-      return get('/data/country-photos.json').then(function (w) { if (w && w[b[3]]) show('/assets/country-photos/' + b[3] + '.jpg', w[b[3]], w[b[3]].place); });
-    });
+    window.addEventListener('resize', tint);
+    var there = function () {
+      if (craft) return; // the plane itself is up already
+      get('/assets/flight/places.json').then(function (d) {
+        if (craft) return;
+        if (d && d[b[3]]) return show('/assets/flight/places/' + b[3] + '.webp', d[b[3]]);
+        return get('/data/country-photos.json').then(function (w) { if (w && w[b[3]] && !craft) show('/assets/country-photos/' + b[3] + '.jpg', w[b[3]], w[b[3]].place); });
+      });
+    };
+    // in the air the plane is known in a moment: wait for it, so the photo does not change under your eyes
+    setTimeout(there, !bare && where().up ? 2500 : 0);
     opens(); parts();
-    $('state').hidden = $('side').hidden = false;
+    ['state', 'when', 'where', 'acts', 'deep'].forEach(function (x) { $(x).hidden = false; });
     $('share').onclick = function () {
       var u = location.origin + location.pathname + location.search, t = document.title;
       if (navigator.share) return void navigator.share({ title: t, url: u }).catch(function () {});

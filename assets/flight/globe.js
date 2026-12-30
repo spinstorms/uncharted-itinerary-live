@@ -1,4 +1,4 @@
-/* The moving map on stayodds.com/flight/: a satellite globe with the route, day and night, and the plane.
+/* The moving map on stayodds.com/flight/: a bright satellite map with the route, day and night, and the plane.
    The plane stands where adsb.lol last heard it (state().pos), else its place is worked out from its times, and the page
    says so. window.SOGlobe(box, {a, b, codes, t, state, done}) is loaded by page.js; if the globe can't be drawn the
    dotted map underneath stays. */
@@ -15,7 +15,7 @@
       document.head.appendChild(c); document.head.appendChild(s);
     });
   }
-  var DARK = 140 / 255, dim = function (alt) { var k = Math.min(1, Math.max(0, (2 - alt) / 14)); return DARK * k * k * (3 - 2 * k); };
+  var DARK = 40 / 255, dim = function (alt) { var k = Math.min(1, Math.max(0, (2 - alt) / 14)); return DARK * k * k * (3 - 2 * k); };
   // night, as one soft tile over the whole world (a tile also covers the poles, an image stops at 85 degrees): dark where the sun is 12 degrees down, clear where it is up
   function night(ms) {
     var n = 256, c = document.createElement('canvas'); c.width = c.height = n;
@@ -59,24 +59,19 @@
       };
       // the whole route in view, on a round world
       var whole = function () {
-        var W = box.clientWidth, H = box.clientHeight, c = at(.5), la = c[1] * R, mx = .001, my = .001;
-        xy.forEach(function (p) {
-          var dl = (p[0] - c[0]) * R, u = p[1] * R;
-          mx = Math.max(mx, Math.abs(Math.cos(u) * Math.sin(dl)));
-          my = Math.max(my, Math.abs(Math.cos(la) * Math.sin(u) - Math.sin(la) * Math.cos(u) * Math.cos(dl)));
-        });
-        var r = Math.min((W / 2 - (W > 520 ? 84 : 58)) / mx, (H / 2 - 62) / my);
-        return { center: c, zoom: Math.max(.2, Math.min(6.5, Math.log2(r * 2 * Math.PI * Math.cos(la) / 512))) };
+        var W = box.clientWidth, H = box.clientHeight, lo = [1e9, 1e9], hi = [-1e9, -1e9], my = function (la) { return Math.log(Math.tan(Math.PI / 4 + la * R / 2)) / R; };
+        xy.forEach(function (p) { var q = [p[0], my(p[1])]; for (var n = 0; n < 2; n++) { lo[n] = Math.min(lo[n], q[n]); hi[n] = Math.max(hi[n], q[n]); } });
+        var y = (lo[1] + hi[1]) / 2, k = Math.min((W - (W > 520 ? 150 : 116)) / Math.max(.5, hi[0] - lo[0]), (H - 130) / Math.max(.5, hi[1] - lo[1]));
+        return { center: [(lo[0] + hi[0]) / 2, Math.atan(Math.sinh(y * R)) / R], zoom: Math.max(0, Math.min(6.5, Math.log2(k * 360 / 512))) };
       };
       var first = whole(), T = o.t;
       box.textContent = '';
       var map = new ml.Map({
-        container: box, center: still ? first.center : [first.center[0] - 50, first.center[1] * .6], zoom: still ? first.zoom : Math.max(.2, first.zoom - 1.2),
-        attributionControl: false, cooperativeGestures: true, dragRotate: false, pitchWithRotate: false, maxZoom: 9, minZoom: .2,
+        container: box, center: first.center, zoom: still ? first.zoom : Math.max(0, first.zoom - .5),
+        attributionControl: false, cooperativeGestures: true, dragRotate: false, pitchWithRotate: false, maxZoom: 9, minZoom: 0,
         locale: { 'CooperativeGesturesHandler.WindowsHelpText': T('Hold Ctrl and scroll to zoom'), 'CooperativeGesturesHandler.MacHelpText': T('Hold ⌘ and scroll to zoom'), 'CooperativeGesturesHandler.MobileHelpText': T('Use two fingers to move the map') },
         style: {
-          version: 8, projection: { type: 'globe' },
-          sky: { 'atmosphere-blend': ['interpolate', ['linear'], ['zoom'], 0, 1, 5, 1, 7, 0] },
+          version: 8, projection: { type: 'mercator' },
           sources: {
             sat: { type: 'raster', tileSize: 256, maxzoom: 17, tiles: ['https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}'], attribution: 'Esri, Maxar' },
             names: { type: 'raster', tileSize: 256, maxzoom: 18, tiles: ['a', 'b', 'c'].map(function (s) { return 'https://' + s + '.basemaps.cartocdn.com/dark_only_labels/{z}/{x}/{y}@2x.png?key=' + KEY; }), attribution: 'CARTO, OpenStreetMap' },
@@ -84,12 +79,13 @@
             rest: { type: 'geojson', data: line(0, 1) }, done: { type: 'geojson', data: line(0, .0001) }
           },
           layers: [
-            { id: 'space', type: 'background', paint: { 'background-color': '#0A1D38' } },
-            { id: 'sat', type: 'raster', source: 'sat', paint: { 'raster-fade-duration': 200 } },
+            { id: 'space', type: 'background', paint: { 'background-color': '#2F7F95' } },
+            { id: 'sat', type: 'raster', source: 'sat', paint: { 'raster-fade-duration': 200, 'raster-brightness-min': .2, 'raster-saturation': .18 } },
             { id: 'night', type: 'raster', source: 'night', paint: { 'raster-fade-duration': 0 } },
             { id: 'names', type: 'raster', source: 'names', paint: { 'raster-opacity': .85 } },
-            { id: 'edge', type: 'line', source: 'rest', layout: { 'line-cap': 'round', 'line-join': 'round' }, paint: { 'line-color': '#04102A', 'line-width': 8, 'line-opacity': .4, 'line-blur': 3 } },
-            { id: 'rest', type: 'line', source: 'rest', layout: { 'line-cap': 'round', 'line-join': 'round' }, paint: { 'line-color': '#FFFFFF', 'line-width': 3 } },
+            { id: 'edge', type: 'line', source: 'rest', layout: { 'line-cap': 'round', 'line-join': 'round' }, paint: { 'line-color': '#04102A', 'line-width': 7, 'line-opacity': .22, 'line-blur': 4 } },
+            { id: 'rest', type: 'line', source: 'rest', layout: { 'line-cap': 'round', 'line-join': 'round' }, paint: { 'line-color': '#FFFFFF', 'line-width': 4, 'line-dasharray': [.1, 2.1] } },
+            { id: 'rim', type: 'line', source: 'done', layout: { 'line-cap': 'round', 'line-join': 'round' }, paint: { 'line-color': '#FFFFFF', 'line-width': 9 } },
             { id: 'done', type: 'line', source: 'done', layout: { 'line-cap': 'round', 'line-join': 'round' }, paint: { 'line-color': ['coalesce', ['get', 'c'], '#34C76F'], 'line-width': 5 } }
           ]
         }
@@ -98,9 +94,9 @@
       map.addControl(new ml.AttributionControl({ compact: true }), 'bottom-right');
       map.addControl(new ml.FullscreenControl({ pseudo: true }), 'top-right');
       if (matchMedia('(pointer: fine)').matches) map.addControl(new ml.NavigationControl({ showCompass: false }), 'top-left');
-      // flying mostly north or south, the code of the lower airport goes under it, clear of the line
-      var ports = [], p0 = xy[0], p1 = xy[xy.length - 1], steep = Math.abs(p1[1] - p0[1]) > Math.abs(p1[0] - p0[0]) * Math.cos((p0[1] + p1[1]) / 2 * R);
-      [[p0, o.codes[0], steep && p0[1] < p1[1]], [p1, o.codes[1], steep && p1[1] < p0[1]]].forEach(function (e, n) {
+      // the name of the lower airport goes under it, clear of the line
+      var ports = [], p0 = xy[0], p1 = xy[xy.length - 1];
+      [[p0, o.codes[0], p0[1] < p1[1]], [p1, o.codes[1], p1[1] <= p0[1]]].forEach(function (e, n) {
         var d = document.createElement('div'); d.className = 'gport' + (e[2] ? ' under' : ''); d.setAttribute('translate', 'no');
         d.setAttribute('aria-label', e[1]); d.innerHTML = '<b></b><i></i>'; d.firstChild.textContent = e[1]; ports[n] = d;
         new ml.Marker({ element: d, anchor: e[2] ? 'top' : 'bottom', offset: [0, e[2] ? -7 : 7], opacityWhenCovered: '0' }).setLngLat(e[0]).addTo(map);

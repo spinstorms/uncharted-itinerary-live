@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <!-- one light design: the place in full colour, white cards on it (Oliver, 27 Dec 2026: the dark one was "just a bit dark") -->
+  <!-- one light design: a clean photo of the plane, plain ink on cream (Oliver and Novi chose it, 30 Dec 2026) -->
   <meta name="color-scheme" content="light only" />
-  <meta name="theme-color" content="#EAF1FA" />
+  <meta name="theme-color" content="#6FA3D0" />
   <meta name="robots" content="noindex" />
   <meta name="referrer" content="no-referrer" />
   <meta name="apple-itunes-app" content="app-id=6839838086, app-clip-bundle-id=com.stayodds.app.Clip, app-clip-display=card" />
@@ -16,184 +16,167 @@
   <meta property="og:image" content="https://stayodds.com/assets/flight/share.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
   <style>
-    :root { --bg: #EAF1FA; --ink: #14204F; --sub: #55617F; --line: #DDE5F1; --card: #FFFFFF; --orange: #D9470F; --green: #0F7A43; --amber: #9A5200; --red: #C02323; --lift: 0 10px 30px rgba(20,32,79,.14); }
+    /* one colour, one meaning, as in the app (lib/palette.ts): cream page, dark ink, teal for the journey, green for on time, orange for what you tap */
+    :root { --page: #F7F0E3; --box: #FFFFFF; --ink: #0F2B33; --soft: #4A443C; --line: #E4DAC8; --teal: #0B6E73; --orange: #E8501A; --tap: #C2410C; --green: #0F7A5C; --sky: #6FA3D0; }
     * { box-sizing: border-box; }
-    html { background: var(--bg); }
-    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--ink); -webkit-text-size-adjust: 100%; }
-    .photo { position: absolute; inset: 0 0 auto 0; height: var(--photo, 480px); background-size: cover; background-position: center; opacity: 0; transition: opacity .6s; }
-    .photo.on { opacity: 1; }
-    .photo::after { content: ""; position: absolute; inset: 0 0 -1px 0; background: linear-gradient(to bottom, rgba(10,16,36,.38) 0%, rgba(10,16,36,0) 28%, rgba(10,16,36,.5) 78%, rgba(10,16,36,.5) 100%); }
-    main { position: relative; max-width: 560px; margin: 0 auto; padding: max(18px, env(safe-area-inset-top)) 18px 40px; }
-    header { display: flex; align-items: center; justify-content: space-between; min-height: 40px; }
-    .brand { display: inline-flex; align-items: center; gap: 10px; font-weight: 900; letter-spacing: -.02em; font-size: 21px; color: #fff; text-decoration: none; text-shadow: 0 1px 8px rgba(0,0,0,.45); }
-    .brand span { color: #FF7A45; } .brand img { display: block; }
-    .more { display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 999px; background: rgba(10,16,36,.55); color: #fff; font-weight: 700; font-size: 16px; text-decoration: none; }
-    .sharef { width: 100%; min-height: 56px; margin-top: 10px; border: 0; border-radius: 18px; background: var(--card); box-shadow: var(--lift); color: var(--ink); font-family: inherit; font-size: 17px; font-weight: 800; cursor: pointer; }
-    .top { padding-top: 150px; color: #fff; } .top .note { color: #fff; }
-    .flight { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; font-weight: 700; font-size: 16px; text-shadow: 0 1px 8px rgba(0,0,0,.6); }
-    .plate { background: #fff; border-radius: 10px; padding: 7px 11px; display: inline-flex; align-items: center; }
-    .plate img { display: block; height: 20px; width: auto; max-width: 130px; object-fit: contain; }
-    h1 { font-size: clamp(32px, 9.4vw, 46px); line-height: 1.04; letter-spacing: -.025em; margin: 12px 0 0; font-weight: 900; text-shadow: 0 2px 16px rgba(0,0,0,.5); overflow-wrap: anywhere; }
-    .parts { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 14px; } .parts a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 999px; background: #fff; color: #14204F; font-size: 16px; font-weight: 800; text-decoration: none; box-shadow: 0 4px 16px rgba(0,0,0,.25); }
-    .bare .gplane, .bare .plane { visibility: hidden; } .bare .label, .big { max-width: 15em; }
-    .free { margin: 0; font-size: 18px; line-height: 1.4; font-weight: 800; }
-    .state { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 14px; margin-top: 20px; }
-    .label { font-size: 16px; font-weight: 700; color: #fff; text-shadow: 0 1px 8px rgba(0,0,0,.6); }
-    .tiles { display: flex; align-items: flex-end; gap: 4px; margin-top: 8px; direction: ltr; }
-    .tile { position: relative; width: 36px; height: 50px; border-radius: 8px; background: linear-gradient(to bottom, #FFFFFF 0 50%, #EDF2FA 50% 100%); color: #14204F; display: grid; place-items: center; font: 800 35px/1 ui-monospace, Menlo, monospace; box-shadow: 0 6px 18px rgba(0,0,0,.35); }
-    .tile::after { content: ""; position: absolute; left: 0; right: 0; top: calc(50% - .75px); height: 1.5px; background: #C9D4E6; }
-    .unit { font-weight: 800; font-size: 20px; color: #fff; text-shadow: 0 1px 8px rgba(0,0,0,.6); margin: 0 9px 5px 2px; }
-    .big { font-size: 34px; font-weight: 900; margin-top: 6px; }
-    .chip { font-weight: 800; font-size: 16px; border-radius: 999px; padding: 9px 15px; background: var(--card); color: var(--ink); }
-    .chip.ok { background: #DDF6E7; color: var(--green); } .chip.late { background: #FFEFCF; color: var(--amber); } .chip.bad { background: #FFE1E1; color: var(--red); }
-    .card { border-radius: 24px; overflow: hidden; margin-top: 18px; background: var(--card); box-shadow: var(--lift); }
-    .maps { position: relative; height: 340px; direction: ltr; background: radial-gradient(circle at 50% 45%, #F4F9FF, #B9D6F5 80%); }
-    .map { position: absolute; inset: 0; overflow: hidden; background: linear-gradient(to bottom left, #3F62CF 0%, #223C8C 45%, #14204F 100%); transition: opacity .6s; }
-    .map.off { opacity: 0; }
-    .globe { position: absolute !important; inset: 0; opacity: 0; transition: opacity .8s; font-family: inherit !important; color: #fff; }
+    html { background: var(--page); }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--page); color: var(--ink); -webkit-text-size-adjust: 100%; -webkit-font-smoothing: antialiased; }
+    a { color: inherit; }
+    [hidden] { display: none !important; }
+    /* the photo's own sky runs on up behind the name, so nothing is ever written on the plane */
+    .sky { background: var(--sky); color: #fff; transition: background-color .5s; padding-top: env(safe-area-inset-top); } .sky.pale { color: var(--ink); }
+    header { display: flex; align-items: center; justify-content: space-between; min-height: 64px; max-width: 1184px; margin: 0 auto; padding: 0 20px; }
+    .brand { display: inline-flex; align-items: center; gap: 9px; font-weight: 900; letter-spacing: -.03em; font-size: 21px; text-decoration: none; min-height: 44px; }
+    .brand i { font-style: normal; color: #FF7A45; } .brand img { display: block; border-radius: 10px; }
+    .more { display: inline-flex; align-items: center; min-height: 44px; padding: 0 17px; border-radius: 999px; background: #fff; color: var(--tap); font-weight: 800; font-size: 16px; text-decoration: none; }
+    .photo { height: 56.25vw; max-height: 400px; background-size: cover; background-position: 50% 50%; opacity: 0; transition: opacity .35s; } .photo.on { opacity: 1; }
+    main { max-width: 600px; margin: 0 auto; padding: 22px 20px 44px; display: grid; gap: 24px; }
+    main > * { min-width: 0; }
+    .flight { display: flex; align-items: center; gap: 6px 12px; flex-wrap: wrap; font-weight: 800; font-size: 17px; }
+    .flight #day { font-weight: 600; color: var(--soft); }
+    .plate { display: inline-flex; } .plate img { display: block; height: 20px; width: auto; max-width: 140px; object-fit: contain; mix-blend-mode: multiply; }
+    h1 { font-size: clamp(34px, 9.6vw, 44px); line-height: 1; letter-spacing: -.035em; margin: 12px 0 0; font-weight: 900; overflow-wrap: anywhere; }
+    .parts { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 14px; } .parts a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 999px; background: #fff; color: var(--tap); font-size: 16px; font-weight: 800; text-decoration: none; }
+    .state .line { display: flex; align-items: center; justify-content: space-between; gap: 14px; min-height: 38px; }
+    .label { font-size: 18px; font-weight: 600; color: var(--soft); }
+    .big { font-size: 34px; line-height: 1.08; font-weight: 900; letter-spacing: -.03em; max-width: 13em; }
+    .tiles { direction: ltr; text-align: start; font-size: clamp(74px, 21.5vw, 92px); line-height: .95; font-weight: 900; letter-spacing: -.05em; margin-top: 4px; white-space: nowrap; }
+    [dir=rtl] .tiles { text-align: right; }
+    .tiles small { font-size: .42em; letter-spacing: -.02em; margin: 0 .24em 0 .06em; }
+    .chip { flex: none; font-weight: 800; font-size: 16px; border-radius: 999px; padding: 9px 16px; background: #fff; color: var(--ink); }
+    .chip.ok { background: var(--green); color: #fff; } .chip.late { background: #FFA31A; color: #2B1A00; } .chip.bad { background: #C02323; color: #fff; }
+    .bar { position: relative; height: 6px; border-radius: 9px; background: #D5E3E0; margin: 13px 0 16px; }
+    .bar i { display: block; height: 100%; border-radius: 9px; background: var(--teal); min-width: 4px; }
+    .bar span { position: absolute; top: 50%; inset-inline-start: 0; width: 32px; height: 32px; margin: -16px 0 0; margin-inline-start: -16px; }
+    .bar svg { display: block; width: 32px; height: 32px; fill: var(--teal); stroke: var(--page); stroke-width: 1.8; paint-order: stroke; } [dir=rtl] .bar svg { transform: scaleX(-1); }
+    .fars { display: flex; justify-content: space-between; gap: 12px; font-size: 16px; font-weight: 700; color: var(--soft); margin-bottom: 18px; }
+    .ends { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; } .end { min-width: 0; } .end + .end { text-align: end; }
+    .place { font-weight: 800; font-size: 17px; line-height: 1.2; overflow-wrap: anywhere; }
+    .time { font-size: 38px; font-weight: 900; letter-spacing: -.035em; line-height: 1.1; margin-top: 3px; font-variant-numeric: tabular-nums; }
+    .was { color: var(--soft); font-size: 16px; font-weight: 700; }
+    .small { color: var(--soft); font-size: 16px; line-height: 1.4; margin-top: 3px; }
+    .figs { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 18px; margin-top: 24px; } .figs .old { grid-column: 1 / -1; }
+    .k { color: var(--soft); font-size: 16px; font-weight: 600; } .v { font-size: 27px; font-weight: 900; letter-spacing: -.03em; line-height: 1.15; } .s { color: var(--soft); font-size: 15px; line-height: 1.35; margin-top: 2px; }
+    .old { font-size: 16px; font-weight: 800; color: #5A2E05; background: #FFE3B8; border-radius: 14px; padding: 10px 14px; margin-bottom: 8px; }
+    .overnow { font-size: 26px; font-weight: 900; letter-spacing: -.03em; line-height: 1.15; margin-bottom: 13px; }
+    .maps { position: relative; height: 320px; direction: ltr; border-radius: 24px; overflow: hidden; background: #BFD9EA; }
+    .map { position: absolute; inset: 0; overflow: hidden; background: #0C3F69; transition: opacity .6s; } .map.off { opacity: 0; }
+    .globe { position: absolute !important; inset: 0; opacity: 0; transition: opacity .8s; font-family: inherit !important; }
     .globe.on { opacity: 1; }
-    .globe.maplibregl-pseudo-fullscreen { position: fixed !important; inset: 0; z-index: 50; background: radial-gradient(circle at 50% 45%, #F4F9FF, #B9D6F5 80%); }
+    .globe.maplibregl-pseudo-fullscreen { position: fixed !important; inset: 0; z-index: 50; background: #BFD9EA; }
     .maplibregl-pseudo-fullscreen .maplibregl-ctrl-top-right { top: env(safe-area-inset-top); } .maplibregl-pseudo-fullscreen .gbtn { bottom: max(18px, env(safe-area-inset-bottom)); }
     .gport { display: flex; flex-direction: column; align-items: center; gap: 4px; pointer-events: none; }
-    .gport.here b { margin-bottom: 14px; } .gport.under.here b { margin: 14px 0 0; }
+    .gport.here b { margin-bottom: 16px; } .gport.under.here b { margin: 16px 0 0; }
     .gport.under { flex-direction: column-reverse; }
-    .gport b { background: #fff; color: #0A1024; font-size: 15px; font-weight: 900; border-radius: 9px; padding: 3px 9px; box-shadow: 0 2px 10px rgba(0,0,0,.45); }
-    .gport i { width: 13px; height: 13px; border-radius: 50%; background: #fff; border: 3px solid var(--orange); }
-    .gplane { width: 38px; height: 38px; display: grid; place-items: center; pointer-events: none; }
+    .gport b { background: #fff; color: var(--ink); font-size: 15px; font-weight: 900; border-radius: 9px; padding: 4px 10px; box-shadow: 0 2px 8px rgba(0,0,0,.3); white-space: nowrap; }
+    .gport i { width: 14px; height: 14px; border-radius: 50%; background: #fff; border: 3.5px solid var(--orange); }
+    .gplane { width: 46px; height: 46px; display: grid; place-items: center; pointer-events: none; }
     .gplane > * { grid-area: 1 / 1; }
-    .gplane svg { width: 38px; height: 38px; fill: #fff; stroke: #0A1024; stroke-width: 2.2; paint-order: stroke; stroke-linejoin: round; overflow: visible; filter: drop-shadow(0 3px 5px rgba(0,0,0,.55)); }
-    .gplane span { width: 38px; height: 38px; border-radius: 50%; background: rgba(255,255,255,.45); opacity: 0; }
-    .gover { color: #fff; font-size: 15px; font-weight: 900; white-space: nowrap; pointer-events: none; text-shadow: 0 0 4px #000, 0 0 4px #000, 0 1px 2px #000; }
+    .gplane svg { width: 46px; height: 46px; fill: #fff; stroke: var(--ink); stroke-width: 1.8; paint-order: stroke; stroke-linejoin: round; overflow: visible; filter: drop-shadow(0 4px 5px rgba(0,0,0,.45)); }
+    .gplane span { width: 42px; height: 42px; border-radius: 50%; background: rgba(255,255,255,.45); opacity: 0; }
+    /* the words above the map say where it is: on the map itself only when it fills the screen */
+    .gover { display: none; color: #fff; font-size: 16px; font-weight: 900; white-space: nowrap; pointer-events: none; text-shadow: 0 0 4px #000, 0 0 4px #000, 0 1px 2px #000; } .maplibregl-pseudo-fullscreen .gover { display: block; }
     .gplane.on span { animation: ping 2.4s ease-out infinite; }
     @keyframes ping { from { transform: scale(.5); opacity: .8; } to { transform: scale(2); opacity: 0; } }
-    .gbtn { position: absolute; left: 12px; bottom: 12px; z-index: 3; min-height: 44px; border: 0; border-radius: 999px; padding: 0 17px; background: #fff; color: #0A1024; font-family: inherit; font-size: 16px; font-weight: 800; box-shadow: 0 4px 16px rgba(0,0,0,.4); cursor: pointer; }
-    .globe .maplibregl-ctrl-group button { width: 40px; height: 40px; }
+    .gbtn { position: absolute; left: 12px; bottom: 12px; z-index: 3; min-height: 44px; border: 0; border-radius: 999px; padding: 0 17px; background: #fff; color: var(--tap); font-family: inherit; font-size: 16px; font-weight: 800; box-shadow: 0 2px 10px rgba(0,0,0,.25); cursor: pointer; }
+    /* a narrow map: the button sits above the map's credit line, never on it and never on a city's name at the top */
+    @media (max-width: 519px), (min-width: 760px) and (max-width: 1100px) { .globe:not(.maplibregl-pseudo-fullscreen) .gbtn { bottom: 50px; } }
+    .globe .maplibregl-ctrl-group button { width: 44px; height: 44px; } .globe .maplibregl-ctrl-group { border-radius: 14px; overflow: hidden; }
     .globe .maplibregl-ctrl-attrib { color: #333; font-size: 12px; }
     .globe .maplibregl-cooperative-gesture-screen { font-size: 17px; }
-    .far { padding: 15px 18px 14px; border-bottom: 1px solid var(--line); }
-    .bar { height: 7px; border-radius: 9px; background: #E3EAF4; overflow: hidden; }
-    .bar i { display: block; height: 100%; border-radius: 9px; background: #34C76F; }
-    .overnow { font-size: 24px; font-weight: 900; letter-spacing: -.02em; line-height: 1.15; margin-bottom: 11px; }
-    .fars { display: flex; justify-content: space-between; gap: 12px; margin-top: 9px; font-weight: 800; font-size: 16px; font-variant-numeric: tabular-nums; }
-    .why { margin-top: 10px; text-align: center; } .how { margin-top: 4px; }
     .map > * { position: absolute; }
     .world { opacity: .5; }
-    .code { font-size: 14px; font-weight: 900; width: 44px; text-align: center; }
+    .code { font-size: 14px; font-weight: 900; width: 44px; text-align: center; color: #fff; }
     .ring { width: 12px; height: 12px; border-radius: 50%; background: #fff; border: 2.5px solid var(--orange); }
-    .plane { width: 32px; height: 32px; display: grid; place-items: center; }
-    .plane svg { width: 30px; height: 30px; fill: #fff; stroke: #0A1024; stroke-width: 2.2; paint-order: stroke; stroke-linejoin: round; overflow: visible; }
-    /* what the plane itself is sending */
-    .facts { margin-top: 14px; border-radius: 22px; background: var(--card); color: var(--ink); box-shadow: var(--lift); overflow: hidden; }
-    .cells { display: grid; grid-template-columns: 1fr 1fr; gap: 1px; }
-    .cells .fact { box-shadow: 0 0 0 1px var(--line); } .cells .odd { grid-column: 1 / -1; }
-    .old { padding: 11px 14px; font-size: 15px; font-weight: 700; color: var(--amber); border-bottom: 1px solid var(--line); }
-    .facts > .fact { border-top: 1px solid var(--line); }
-    .fact { padding: 10px 15px 11px; min-width: 0; }
-    .fact .k { display: flex; justify-content: space-between; gap: 10px; color: var(--sub); font-size: 14px; font-weight: 700; }
-    .fact .k b { color: var(--ink); font-weight: 800; }
-    .fact .v { font-size: 22px; font-weight: 900; letter-spacing: -.02em; line-height: 1.15; margin-top: 2px; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
-    .fact .s { color: var(--sub); font-size: 14px; line-height: 1.3; margin-top: 2px; }
-    .climb { display: flex; align-items: flex-end; gap: 1.5px; height: 44px; margin-top: 8px; direction: ltr; }
-    .climb i { flex: 1; min-width: 1px; border-radius: 3px 3px 0 0; background: #8FB0F2; } .climb i:last-child { background: var(--orange); }
-    .climb + .k { direction: ltr; margin-top: 4px; font-weight: 600; }
-    .news { margin-top: 14px; border-radius: 22px; background: var(--card); box-shadow: var(--lift); border-inline-start: 5px solid #FFA31A; padding: 13px 16px; font-size: 15px; line-height: 1.4; color: var(--sub); } .news b { display: block; color: var(--ink); font-size: 17px; font-weight: 800; }
-    .lands { display: flex; flex-wrap: wrap; gap: 2px 14px; margin: 4px 0 3px; font-size: 15px; font-weight: 800; }
-    .ends { display: grid; grid-template-columns: 1fr 1fr; }
-    .end { padding: 16px 18px 18px; min-width: 0; }
-    .end + .end { border-inline-start: 1px solid var(--line); }
-    .end .place { font-weight: 800; font-size: 16px; overflow-wrap: anywhere; }
-    .end .time { font-size: 38px; font-weight: 900; letter-spacing: -.02em; line-height: 1.1; margin-top: 6px; font-variant-numeric: tabular-nums; }
-    .was { color: var(--sub); font-size: 16px; font-weight: 700; } .was s { font-variant-numeric: tabular-nums; }
-    .small { color: var(--sub); font-size: 15px; line-height: 1.45; margin-top: 4px; }
-    .small b { color: var(--ink); }
-    .stay { display: flex; align-items: stretch; margin-top: 14px; border-radius: 22px; overflow: hidden; background: var(--card); box-shadow: var(--lift); color: inherit; text-decoration: none; }
-    .stay img { width: 122px; min-height: 108px; object-fit: cover; background: #DDE5F1; }
-    .stay > div { padding: 14px 16px; align-self: center; min-width: 0; }
-    .stay .n { font-weight: 800; font-size: 18px; line-height: 1.2; }
-    .btn { display: block; text-align: center; background: var(--orange); color: #fff; font-weight: 800; font-size: 18px; text-decoration: none; border-radius: 18px; padding: 17px; margin-top: 18px; }
-    .row { display: flex; gap: 10px; margin-top: 10px; }
-    .row a { flex: 1; text-align: center; border: 1.5px solid #C6D1E3; border-radius: 16px; padding: 13px 8px; color: var(--ink); font-weight: 700; font-size: 16px; text-decoration: none; }
-    .note { color: var(--sub); font-size: 15px; line-height: 1.5; margin: 18px 0 0; }
-    .note a, .credit a { color: inherit; }
-    .foot { margin-top: 14px; border-radius: 22px; background: var(--card); box-shadow: var(--lift); padding: 16px 18px 18px; } .foot .note { margin-top: 12px; } .foot .why { margin-top: 0; }
-    .credit { color: var(--sub); font-size: 13px; margin: 10px 0 0; }
-    a:focus-visible, button:focus-visible { outline: 3px solid var(--orange); outline-offset: 3px; }
-    [hidden] { display: none !important; }
-    @media (min-width: 900px) {
-      .photo { height: 100vh; position: fixed; }
-      .photo::after { background: linear-gradient(to right, rgba(10,16,36,.46) 0%, rgba(10,16,36,.1) 50%, rgba(10,16,36,0) 100%), linear-gradient(to bottom, rgba(10,16,36,.25), rgba(10,16,36,0) 30%); }
-      main { max-width: 1320px; min-height: 100vh; display: grid; grid-template-columns: 1fr minmax(460px, 1.15fr); grid-template-rows: auto 1fr; column-gap: 56px; padding: 30px 32px 48px; }
-      header { grid-column: 1 / -1; }
-      .top { padding: 0; align-self: center; }
-      h1 { font-size: 66px; }
-      .side { align-self: center; }
-      .tile { width: 52px; height: 72px; font-size: 50px; }
-      /* the plane's own data fills the left side, so it is all in view beside the map */
-      main.rich { column-gap: 40px; row-gap: 14px; padding-top: 22px; }
-      main.rich .top { align-self: start; position: sticky; top: 16px; } main.rich .side { align-self: start; } main.rich .card { margin-top: 0; }
-      main.rich h1 { font-size: clamp(34px, 4.1vw, 60px); margin-top: 10px; } main.rich .state { margin-top: 12px; }
-      main.rich .tile { width: 40px; height: 54px; font-size: 38px; }
-      .facts { margin-top: 16px; } .cells { grid-template-columns: repeat(6, 1fr); } .cells .fact { padding: 9px 12px 10px; } .cells .v { font-size: 20px; } .cells .fact { grid-column: span 2; } .cells .last1 { grid-column: 1 / -1; } .cells .last2 { grid-column: span 3; }
-      .maps { height: min(48vh, 480px); min-height: 340px; }
-      .state { justify-content: flex-start; gap: 28px; }
+    .plane { width: 32px; height: 32px; display: grid; place-items: center; } .plane svg { width: 30px; height: 30px; fill: #fff; stroke: var(--ink); stroke-width: 1.6; paint-order: stroke; }
+    .bare .gplane, .bare .plane, .bare .bar { visibility: hidden; }
+    .news { border-radius: 22px; background: #FFE3B8; color: #5A2E05; padding: 14px 18px; font-size: 16px; line-height: 1.4; } .news b { display: block; font-size: 18px; font-weight: 800; }
+    .stay { display: block; border-radius: 24px; overflow: hidden; background: var(--box); text-decoration: none; }
+    .stay img { display: block; width: 100%; aspect-ratio: 16 / 8.6; object-fit: cover; background: #DCE7E5; }
+    .stay > div { padding: 14px 18px 17px; } .stay .small { margin: 0; } .stay .n { font-weight: 800; font-size: 21px; line-height: 1.2; letter-spacing: -.01em; }
+    .acts { display: grid; gap: 12px; align-content: start; }
+    .btn, .sharef { display: grid; place-items: center; text-align: center; min-height: 58px; border: 0; border-radius: 18px; padding: 10px 16px; font-family: inherit; font-size: 18px; font-weight: 800; text-decoration: none; cursor: pointer; }
+    .btn { background: var(--orange); color: #fff; } .sharef { background: var(--box); color: var(--tap); }
+    .row { display: flex; justify-content: center; gap: 12px; margin-top: 4px; } .row img { display: block; height: 48px; width: auto; }
+    .free { margin: 0; font-size: 18px; line-height: 1.4; font-weight: 800; } .note { color: var(--soft); font-size: 16px; line-height: 1.45; margin: 0; }
+    details { border-top: 1.5px solid var(--line); }
+    summary { list-style: none; display: flex; justify-content: space-between; align-items: center; min-height: 62px; font-size: 19px; font-weight: 800; cursor: pointer; } summary::-webkit-details-marker { display: none; }
+    summary::after { content: ""; width: 10px; height: 10px; margin-inline-end: 6px; border: solid var(--tap); border-width: 0 3px 3px 0; transform: translateY(-3px) rotate(45deg); transition: transform .2s; } details[open] summary::after { transform: translateY(3px) rotate(225deg); }
+    .cells { display: grid; grid-template-columns: 1fr 1fr; gap: 20px 18px; } .cells .odd { grid-column: 1 / -1; } .cells .v { font-size: 23px; }
+    .facts > .fact { margin-top: 26px; } .facts .k b { color: var(--ink); } .facts > .fact > .k { display: flex; justify-content: space-between; gap: 12px; }
+    .climb { display: flex; align-items: flex-end; gap: 2px; height: 72px; margin: 8px 0 5px; direction: ltr; }
+    .climb i { flex: 1; min-width: 1px; border-radius: 3px 3px 0 0; background: #A9CBC8; } .climb i:last-child { background: var(--teal); }
+    .climb + .k { direction: ltr; }
+    .lands { display: flex; flex-wrap: wrap; gap: 4px 16px; margin: 5px 0 6px; font-size: 17px; font-weight: 800; }
+    .foot { display: grid; gap: 12px; padding: 24px 0 6px; }
+    .credit { color: var(--soft); font-size: 14px; margin: 0; }
+    a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px solid var(--orange); outline-offset: 3px; }
+    @media (min-width: 760px) {
+      header { padding: 0 32px; min-height: 72px; }
+      .photo { height: 27vw; max-height: 520px; background-position: 50% var(--y, 47%); }
+      main { max-width: 1184px; padding: 32px 32px 56px; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: 48px; row-gap: 26px; grid-template-areas: "who state" "news news" "when where" "stay where" "stay acts" "more more"; align-items: start; }
+      .who { grid-area: who; } .state { grid-area: state; } .news { grid-area: news; } .when { grid-area: when; } .where { grid-area: where; } .stay { grid-area: stay; } .acts { grid-area: acts; } .deep { grid-area: more; }
+      h1 { font-size: clamp(36px, 3.9vw, 52px); } .tiles { font-size: clamp(76px, 8.6vw, 108px); }
+      .maps { height: 400px; }
+      .cells { grid-template-columns: repeat(4, 1fr); } .cells .odd { grid-column: auto; }
     }
-    @media (prefers-reduced-motion: reduce) { .photo, .map, .globe { transition: none; } .gplane.on span { animation: none; } }
+    @media (min-width: 760px) and (max-width: 899px) { .cells { grid-template-columns: 1fr 1fr; } }
+    @media (prefers-reduced-motion: reduce) { .photo, .map, .globe, .sky, summary::after { transition: none; } .gplane.on span { animation: none; } }
   </style>
 </head>
 <body>
-  <div class="photo" id="photo" role="img"></div>
+  <div class="sky" id="sky">
+    <header><a class="brand" href="/"><img src="/assets/stayodds-logo.png?v=5" alt="" width="36" height="36" /><b translate="no" dir="ltr">StayOdds<i>.</i></b></a><a class="more" href="/flight-tracker/" data-t>Track a flight</a></header>
+    <div class="photo" id="photo" role="img"></div>
+  </div>
   <main>
-    <header><a class="brand" href="/"><img src="/assets/stayodds-logo.png?v=5" alt="" width="36" height="36" /><b translate="no">StayOdds<span>.</span></b></a><a class="more" href="/flight-tracker/" data-t>Track a flight</a></header>
-    <section class="top">
+    <section class="who">
       <div class="flight"><span class="plate" id="plate" hidden><img id="logo" alt="" /></span><span id="num"></span><span id="day"></span></div>
       <h1 id="title" data-t>Follow this flight</h1>
       <div class="parts" id="parts" hidden></div>
-      <div class="state" id="state" hidden>
-        <div><div class="label" id="label"></div><div class="tiles" id="tiles" role="timer"></div></div>
-        <div class="chip" id="chip"></div>
-      </div>
       <p class="note" id="bad" hidden data-t>This link is missing part of the flight. Ask for it to be sent again.</p>
     </section>
-    <section class="side" id="side" hidden>
-      <div class="card">
-        <div class="maps">
-          <div class="map" id="map" aria-hidden="true"></div>
-          <div class="globe" id="globe"></div>
-        </div>
-        <div class="far" id="far" hidden><div class="overnow" id="overnow" hidden></div><div class="bar" id="bar"><i></i></div><div class="fars"><span id="far0"></span><span id="far1"></span></div></div>
-        <div class="ends">
-          <div class="end"><div class="place" id="p0"></div><div class="time" id="t0"></div><div class="was" id="w0" hidden></div><div class="small" id="s0"></div></div>
-          <div class="end"><div class="place" id="p1"></div><div class="time" id="t1"></div><div class="was" id="w1" hidden></div><div class="small" id="s1"></div></div>
-        </div>
+    <section class="state" id="state" hidden>
+      <div class="line"><div class="label" id="label"></div><div class="chip" id="chip"></div></div>
+      <div class="tiles" id="tiles" role="timer"></div>
+    </section>
+    <div class="news" id="news" hidden></div>
+    <section class="when" id="when" hidden>
+      <div id="far" hidden><div class="bar" id="bar"><i></i><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12c0-.8-.7-1.5-1.5-1.5H14L8.5 2h-2l2.8 8.5H4.6L2.8 8H1.4l1 4-1 4h1.4l1.800-2.500h4.700L6.500 22h2l5.500-8.500h6.500c.8 0 1.500-.7 1.500-1.500z"/></svg></span></div><div class="fars"><span id="far0"></span><span id="far1"></span></div></div>
+      <div class="ends">
+        <div class="end"><div class="place" id="p0"></div><div class="time" id="t0"></div><div class="was" id="w0" hidden></div><div class="small" id="s0"></div></div>
+        <div class="end"><div class="place" id="p1"></div><div class="time" id="t1"></div><div class="was" id="w1" hidden></div><div class="small" id="s1"></div></div>
       </div>
-      <div class="news" id="news" hidden></div>
-      <div class="facts" id="facts" hidden></div>
-      <a class="stay" id="stay" hidden><img id="hp" alt="" /><div><div class="small" data-t>Staying at</div><div class="n" id="hn" translate="no"></div></div></a>
+      <div class="figs" id="figs" hidden></div>
+    </section>
+    <section class="where" id="where" hidden>
+      <div class="overnow" id="overnow" hidden></div>
+      <div class="maps"><div class="map" id="map" aria-hidden="true"></div><div class="globe" id="globe"></div></div>
+    </section>
+    <a class="stay" id="stay" hidden><img id="hp" alt="" /><div><div class="small" data-t>Staying at</div><div class="n" id="hn" translate="no"></div></div></a>
+    <section class="acts" id="acts" hidden>
+      <p class="free" id="free" hidden data-t>This website only uses free flight searches. The app can look up the times and gate for this flight.</p>
       <a class="btn" id="open" href="#" data-t>Follow it in the StayOdds app</a>
       <button class="sharef" id="share" type="button" data-t>Share this flight</button>
-      <div class="foot">
-      <p class="free" id="free" hidden data-t>This website only uses free flight searches. The app can look up the times and gate for this flight.</p>
-      <p class="note why" id="why" data-t>In the app it joins your Family flights and your Home Screen widget.</p>
       <div class="row">
-        <a href="https://apps.apple.com/app/id6839838086" target="_blank" rel="noopener">App Store</a>
-        <a href="https://play.google.com/store/apps/details?id=com.stayodds.app" target="_blank" rel="noopener">Google Play</a>
-      </div>
-      <p class="note" id="about"></p>
-      <p class="note how" id="how" data-t hidden>The plane's place is worked out from its times.</p>
-      <p class="note how" id="from" hidden></p>
-      <p class="note" id="others" hidden><span data-t>See this flight on</span> <a id="fr24" target="_blank" rel="noopener" translate="no">Flightradar24</a> · <a id="fa" target="_blank" rel="noopener" translate="no">FlightAware</a></p>
-      <p class="credit" id="credit" translate="no" hidden></p>
+        <a href="https://apps.apple.com/app/id6839838086" target="_blank" rel="noopener"><img src="/assets/app-page/store/badge-app-store.webp" alt="App Store" width="144" height="48" /></a>
+        <a href="https://play.google.com/store/apps/details?id=com.stayodds.app" target="_blank" rel="noopener"><img src="/assets/app-page/store/badge-google-play.webp" alt="Google Play" width="161" height="48" /></a>
       </div>
     </section>
+    <details class="deep" id="deep" hidden>
+      <summary data-t>More details</summary>
+      <div class="facts" id="facts" hidden></div>
+      <div class="foot">
+        <p class="note" id="about"></p>
+        <p class="note" id="how" data-t hidden>The plane's place is worked out from its times.</p>
+        <p class="note" id="from" hidden></p>
+        <p class="note" id="why" data-t>In the app it joins your Family flights and your Home Screen widget.</p>
+        <p class="note" id="others" hidden><span data-t>See this flight on</span> <a id="fr24" target="_blank" rel="noopener" translate="no">Flightradar24</a> <a id="fa" target="_blank" rel="noopener" translate="no" style="margin-inline-start:10px">FlightAware</a></p>
+        <p class="credit" id="credit" translate="no" hidden></p>
+      </div>
+    </details>
   </main>
-  <script>
-    // the photo always ends just below the countdown, however many lines the title takes
-    (function () {
-      var top = document.querySelector('.top'), fit = function () { document.documentElement.style.setProperty('--photo', Math.max(440, top.offsetTop + top.offsetHeight + 48) + 'px'); };
-      if (window.ResizeObserver) new ResizeObserver(fit).observe(top); else addEventListener('load', fit);
-    })();
-  </script>
   <script src="/assets/flight/core.js?v=4"></script>
-  <script src="/assets/flight/page.js?v=19"></script>
+  <script src="/assets/flight/page.js?v=20"></script>
 </body>
 </html>
