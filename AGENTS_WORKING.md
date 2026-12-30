@@ -231,3 +231,5 @@ Compare in the share card layout shipped OTA (Mac Claude, 24 Dec)
 - 2026-12-29 21:45 · Claude Code (Mac) "app main": CLAIMED: supabase/functions/_shared/airports.ts and airports.test.ts (Taiwan airports), privacy line
 
 - 2026-12-29 22:05 · Claude Code (Mac) "app main": DONE, released: Taiwan airports reader, live-activity-push (landing time with news from one airport only), privacy line
+
+- 2026-12-30 15:26 · Claude Code (Mac) "app main": DONE, released: privacy/index.html (one line: the app asks adsb.lol for the plane you have open)
