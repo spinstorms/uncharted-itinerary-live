@@ -2137,6 +2137,12 @@
       "url": "https://static.cupid.travel/hotels/96829972.jpg",
       "source": "liteapi",
       "note": "overview"
+    },
+    "anantara-hua-hin-resort-spa": {
+      "url": "https://assets.anantara.com/image/upload/q_auto,f_jpg,c_limit,w_1920/media/minor/anantara/images/anantara-hua-hin-resort/gallery/accom/new-2025/resort-overview-1920-x-1037.png",
+      "source": "official",
+      "site": "https://www.anantara.com/en/hua-hin",
+      "note": "the resort, its pool and the sea; the hotel's own site (30 Dec 2026, checked by eye)"
     }
   }
 }

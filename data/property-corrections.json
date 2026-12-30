@@ -141,6 +141,8 @@
       "nuitee_hotel_id": null
     },
     "aman-summer-palace-beijing": {
+      "lat": 39.99805,
+      "lng": 116.27603,
       "name": "Beijing Yihe Hotel (formerly Aman Summer Palace)",
       "brand": "Independent",
       "nuitee_hotel_id": null,
@@ -1766,9 +1768,11 @@
       "image_license_source": ""
     },
     "anantara-hua-hin-resort-spa": {
+      "lat": 12.61654,
+      "lng": 99.95288,
       "nuitee_hotel_id": null,
-      "hero_image_url": "",
-      "image_license_source": ""
+      "hero_image_url": "https://assets.anantara.com/image/upload/q_auto,f_jpg,c_limit,w_1920/media/minor/anantara/images/anantara-hua-hin-resort/gallery/accom/new-2025/resort-overview-1920-x-1037.png",
+      "image_license_source": "hotel_official_site"
     },
     "airelles-val-d-isere": {
       "nuitee_hotel_id": null,
