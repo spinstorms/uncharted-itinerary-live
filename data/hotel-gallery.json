@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T16:52:41+00:00",
+ "updatedAt": "2026-12-30T08:55:07+00:00",
  "note": "LiteAPI (Nuitee) hotel photos, licensed for display with bookings. Max 8 per hotel.",
  "matchedByName": [],
  "hotels": {
@@ -7807,6 +7807,39 @@
     {
      "u": "https://static.cupid.travel/hotels/118281528.jpg",
      "c": ""
+    }
+   ]
+  },
+  "anantara-hua-hin-resort-spa": {
+   "src": "official",
+   "photos": [
+    {
+     "u": "https://assets.anantara.com/image/upload/q_auto,f_jpg,c_limit,w_1920/media/minor/anantara/images/anantara-hua-hin-resort/gallery/accom/new-2025/resort-overview-1920-x-1037.png",
+     "c": "The resort and the sea"
+    },
+    {
+     "u": "https://assets.anantara.com/image/upload/q_auto,f_jpg,c_limit,w_1920/media/minor/anantara/images/anantara-hua-hin-resort/gallery/leisure/main-pool_-1920-x-1037.png",
+     "c": "Main pool"
+    },
+    {
+     "u": "https://assets.anantara.com/image/upload/q_auto,f_jpg,c_limit,w_1920/media/minor/anantara/images/anantara-hua-hin-resort/gallery/accom/new-2025/lagoon-pool.png",
+     "c": "Lagoon pool"
+    },
+    {
+     "u": "https://assets.anantara.com/image/upload/q_auto,f_jpg,c_limit,w_1920/media/minor/anantara/images/anantara-hua-hin-resort/gallery/accom/new-2025/club-anantara-sea-view-suite.png",
+     "c": "Sea view suite"
+    },
+    {
+     "u": "https://assets.anantara.com/image/upload/q_auto,f_jpg,c_limit,w_1920/media/minor/anantara/images/anantara-hua-hin-resort/gallery/accom/new-2025/sea-fire-salt-overview.png",
+     "c": "Sea Fire Salt restaurant"
+    },
+    {
+     "u": "https://assets.anantara.com/image/upload/q_auto,f_jpg,c_limit,w_1920/media/minor/anantara/images/anantara-hua-hin-resort/gallery/dining/rim-nam_new-01_-1920-x-1037.png",
+     "c": "Rim Nam restaurant"
+    },
+    {
+     "u": "https://assets.anantara.com/image/upload/q_auto,f_jpg,c_limit,w_1920/media/minor/anantara/images/anantara-hua-hin-resort/gallery/leisure/entrance--1920-x-1037.png",
+     "c": "Entrance"
     }
    ]
   },
@@ -178180,39 +178213,6 @@
     {
      "u": "https://static.cupid.travel/hotels/414226710.jpg",
      "c": ""
-    }
-   ]
-  },
-  "anantara-hua-hin-resort-spa": {
-   "src": "official",
-   "photos": [
-    {
-     "u": "https://assets.anantara.com/image/upload/q_auto,f_jpg,c_limit,w_1920/media/minor/anantara/images/anantara-hua-hin-resort/gallery/accom/new-2025/resort-overview-1920-x-1037.png",
-     "c": "The resort and the sea"
-    },
-    {
-     "u": "https://assets.anantara.com/image/upload/q_auto,f_jpg,c_limit,w_1920/media/minor/anantara/images/anantara-hua-hin-resort/gallery/leisure/main-pool_-1920-x-1037.png",
-     "c": "Main pool"
-    },
-    {
-     "u": "https://assets.anantara.com/image/upload/q_auto,f_jpg,c_limit,w_1920/media/minor/anantara/images/anantara-hua-hin-resort/gallery/accom/new-2025/lagoon-pool.png",
-     "c": "Lagoon pool"
-    },
-    {
-     "u": "https://assets.anantara.com/image/upload/q_auto,f_jpg,c_limit,w_1920/media/minor/anantara/images/anantara-hua-hin-resort/gallery/accom/new-2025/club-anantara-sea-view-suite.png",
-     "c": "Sea view suite"
-    },
-    {
-     "u": "https://assets.anantara.com/image/upload/q_auto,f_jpg,c_limit,w_1920/media/minor/anantara/images/anantara-hua-hin-resort/gallery/accom/new-2025/sea-fire-salt-overview.png",
-     "c": "Sea Fire Salt restaurant"
-    },
-    {
-     "u": "https://assets.anantara.com/image/upload/q_auto,f_jpg,c_limit,w_1920/media/minor/anantara/images/anantara-hua-hin-resort/gallery/dining/rim-nam_new-01_-1920-x-1037.png",
-     "c": "Rim Nam restaurant"
-    },
-    {
-     "u": "https://assets.anantara.com/image/upload/q_auto,f_jpg,c_limit,w_1920/media/minor/anantara/images/anantara-hua-hin-resort/gallery/leisure/entrance--1920-x-1037.png",
-     "c": "Entrance"
     }
    ]
   }
