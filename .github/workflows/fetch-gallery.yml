@@ -47,9 +47,12 @@ jobs:
           git add data/hotel-gallery.json assets/card-photos
           if ! git diff --cached --quiet; then
             git commit -m "chore: hotel photo galleries"
-            git pull --rebase -X ours origin main
-            git push origin main
-            echo "pushed=true" >> "$GITHUB_OUTPUT"
+            # two jobs saving in the same second: the second one tries again
+            for i in 1 2 3 4 5; do
+              git pull --rebase -X ours origin main && git push origin main && { echo "pushed=true" >> "$GITHUB_OUTPUT"; exit 0; }
+              sleep $((i * 10))
+            done
+            exit 1
           fi
       - name: Rebuild the app photo list (data/app-photos.json) and publish stayodds.com
         if: steps.commit.outputs.pushed == 'true'
