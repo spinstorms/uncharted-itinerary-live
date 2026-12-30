@@ -49,6 +49,7 @@ CSS = """
 .pk-store>img{flex:none;height:440px;width:auto;border-radius:24px;scroll-snap-align:start}
 .pk-store figure{flex:none;margin:0;scroll-snap-align:start;background:#fff;border-radius:24px;padding:14px;display:flex;flex-direction:column;justify-content:space-between}
 .pk-store figure img{display:block;height:330px;width:auto;margin:0 auto;border-radius:14px}
+.pk-store figure.w img{height:250px}
 .pk-store figcaption{font-size:15px;font-weight:700;line-height:1.3;width:0;min-width:100%;padding:10px 4px 0;color:#0F2B33}
 .pk-store a{color:inherit;text-decoration:none}
 .pk-note{font-size:16.5px;line-height:1.5;margin:6px 0 0;max-width:820px;color:#0F2B33}
@@ -75,7 +76,7 @@ CSS = """
 .pk-end h2{margin:0 0 8px;color:inherit}.pk-end p{margin:0 0 10px}
 .pk-tile:focus-visible,.pk-row>summary:focus-visible,.pk-dl a:focus-visible{outline:3px solid #E8501A;outline-offset:3px}
 @media(max-width:900px){.pk-tiles{grid-template-columns:1fr 1fr}.pk-end{grid-template-columns:1fr}}
-@media(max-width:600px){.pk-lead{font-size:17.5px}.pk-facts{grid-template-columns:1fr 1fr}.pk-fact{min-height:118px;padding:16px}.pk-fact span{font-size:15px}.pk-tile span{padding:12px;font-size:0}.pk-tile b{font-size:18px;margin:0}.pk-store>img{height:390px}.pk-store figure img{height:270px}.pk-feat{grid-template-columns:1fr}.pk-row>summary{padding:0 18px}.pk-in{padding:0 18px 18px}}
+@media(max-width:600px){.pk-lead{font-size:17.5px}.pk-facts{grid-template-columns:1fr 1fr}.pk-fact{min-height:118px;padding:16px}.pk-fact span{font-size:15px}.pk-tile span{padding:12px;font-size:0}.pk-tile b{font-size:18px;margin:0}.pk-store>img{height:390px}.pk-store figure img{height:270px}.pk-store figure.w img{height:132px}.pk-feat{grid-template-columns:1fr}.pk-row>summary{padding:0 18px}.pk-in{padding:0 18px 18px}}
 </style>
 """
 
@@ -347,6 +348,27 @@ SHOTS_WIDE = [("duo-open-live.webp", "iPhone Duo open: a flight in the air"), ("
               ("ipad-home.webp", "iPad: Home"), ("ipad-hotel.webp", "iPad: W Maldives"), ("ipad-live.webp", "iPad: a flight in the air")]
 
 
+# The newest guide pictures (assets/app-page/guide-182, 29 Dec 2026) that the rows above do not show yet (Oliver, 30 Dec 2026)
+GUIDE_SCREENS = [("lock-live", "Lock Screen: the flight, live"), ("island-checkin", "Dynamic Island: check-in countdown"), ("widgets", "Home Screen: the trip widget")]
+GUIDE_WATCH = [("watch-faces", "Apple Watch: StayOdds on the face"), ("watch-flight", "Apple Watch: your flight in the air"), ("watch-taxi", "Taxi card in Thai"), ("watch-bedside", "Bedside clock"), ("watch-choose", "Pick what the face shows")]
+GUIDE_CAR = [("ios-carplay-dash", "CarPlay: your flight next to the map"), ("ios-carplay-flight", "CarPlay: your trip and next flight"), ("ios-carplay-watch", "CarPlay: your watchlist and a price"), ("mac-explore", "The full app on a Mac")]
+GUIDE_MORE = [("ios-map-prices", "Prices on the map for your dates"), ("ios-year-prices", "A year of prices for one hotel"), ("ios-ask", "Ask in your own words"), ("ios-postcard", "A postcard made in the app"),
+              ("ios-wallet-flight", "A flight in Apple Wallet"), ("ios-loyalty-hotel", "Hotel cards, with example details"), ("ios-share-live", "Share a live flight"), ("ios-higher-lower", "The Higher or Lower game"), ("ios-app-clip", "App Clip: nothing to install")]
+GUIDE_DUO = [("duo-arrival-board", "iPhone Duo: the arrival board"), ("duo-weather", "iPhone Duo: weather for each stop"), ("duo-around-you", "iPhone Duo: around your hotel"), ("duo-passport", "iPhone Duo: your passport")]
+GUIDE_AND = [("and-widgets", "Trip and film widgets"), ("and-map-prices", "Prices on the map for your dates"), ("and-year-prices", "A year of prices for one hotel"), ("and-ask", "Search in your own words"),
+             ("and-gw-hotel", "A hotel card in Google Wallet"), ("and-phrases", "Local phrases, read aloud"), ("and-share-live", "Share a live flight"), ("and-higher-lower", "The Higher or Lower game")]
+
+
+def _guide(rows: list[tuple[str, str]]) -> str:
+    """Same row as _shots; each picture opens its full-size copy, which is a .webp or a .jpg."""
+    d, out = Path(__file__).resolve().parents[1] / "assets/app-page/guide-182", []
+    for f, c in rows:
+        full = next(x for x in (f"{f}.jpg", f"{f}.webp") if (d / "full" / x).exists())
+        wide = " class=w" if f == "mac-explore" or "carplay" in f else ""
+        out.append(f'<figure{wide}><a href="/assets/app-page/guide-182/full/{full}" target="_blank" rel="noopener"><img src="/assets/app-page/guide-182/{f}.webp?v=3" loading="lazy" alt="{esc(c)}"><figcaption>{esc(c)}</figcaption></a></figure>')
+    return f'<div class="pk-store">{"".join(out)}</div>'
+
+
 def write_press(dist: Path, hotels: list[dict[str, Any]], template: str) -> list[str]:
     head, foot = _shell(template)
     head, foot = head.replace('"../../', '"/').replace("'../../", "'/"), foot.replace('"../../', '"/').replace("'../../", "'/")
@@ -393,17 +415,23 @@ def write_press(dist: Path, hotels: list[dict[str, Any]], template: str) -> list
         '<div class="pk-both"><section class="pk-ios">'
         "<h2>On iPhone</h2>"
         f'<div class="pk-store">{"".join(f"<img src=/assets/app-page/store-next/{f}?v=6 width=720 height=1564 loading=lazy alt=\"{esc(c)}\">" for f, c in SHOTS_NEXT)}</div>'
+        "<h2 id=\"watch\">Lock Screen, widgets and Apple Watch</h2>" + _guide(GUIDE_SCREENS + GUIDE_WATCH) +
+        "<h2 id=\"carplay\">In CarPlay and on the Mac</h2>" + _guide(GUIDE_CAR) +
+        "<h2>More on iPhone</h2>" + _guide(GUIDE_MORE) +
+        '<p class="pk-note">There is a picture of nearly every feature in the <a href="/guide/">user guide</a>. You can use any of them.</p>'
         '</section><section class="pk-and">'
         "<h2 id=\"android\">On Android</h2>"
         f'<div class="pk-store">{"".join(f"<img src=/assets/app-page/store-next/{f}?v=1 width=720 height=1280 loading=lazy alt=\"{esc(c)}\">" for f, c in SHOTS_PLAY)}</div>'
         '<p class="pk-note">On a plane with free messaging Wi-Fi, delays, gate changes, new landing times and the baggage belt reach the flight card on your phone. The next Android update adds where the plane is, and keeps the widgets and the watch up to date in the air too.</p>'
+        "<h2>More on Android</h2>" + _guide(GUIDE_AND) +
+        '<p class="pk-note">These show the newest version. Some of them arrive with the next Android update.</p>'
         "<h2>On open Android foldables</h2>"
         + _shots("store-next", [(f, c) for f, _, _, c in SHOTS_NEXT_BIG if f.startswith("fold-")]) +
         "<h2>On Wear OS</h2>"
         + _shots("wear-149", SHOTS_WEAR) +
         '</section></div>'
         "<h2>iPhone Duo and iPad</h2>"
-        + _shots("store-next", SHOTS_WIDE, full=False) +
+        + _shots("store-next", SHOTS_WIDE, full=False) + _guide(GUIDE_DUO) +
         "<h2>For your story</h2>"
         + _row("Try it in two minutes",
         'Open the app and take the six-step tour. For a trip to look at, open <b>Settings › Help, tour and contact › Demo and try-outs</b> and show the <b>demo trip</b> (Grand Asia &amp; Maldives), which comes with its flights. '
@@ -425,6 +453,7 @@ def write_press(dist: Path, hotels: list[dict[str, Any]], template: str) -> list
         '<a href="/assets/press/stayodds-iphone-screenshots.zip" download>iPhone screenshots (full size, ZIP)</a>'
         '<a href="/assets/press/stayodds-ipad-screenshots.zip" download>iPad screenshots (full size, ZIP)</a>'
         '<a href="/assets/press/stayodds-duo-screenshots.zip" download>iPhone Duo screenshots (full size, ZIP)</a>'
+        '<a href="/assets/press/stayodds-more-apple-screenshots.zip" download>Apple Watch, CarPlay, Mac and widget screenshots (full size, ZIP)</a>'
         '<a href="https://github.com/spinstorms/stayscore-app/tree/8c466bc111e533c6cbffce09516c181b82b7c892/promo-artwork/play-next/phone" target="_blank" rel="noopener">Android screenshots (full size)</a>'
         '<a href="https://github.com/spinstorms/stayscore-app/tree/8c466bc111e533c6cbffce09516c181b82b7c892/promo-artwork/play-next/foldable" target="_blank" rel="noopener">Android foldable screenshots (full size)</a>'
         f'<a href="{RAW}/youtube/stayodds-app-qr.png" target="_blank" rel="noopener">App QR code</a>'
