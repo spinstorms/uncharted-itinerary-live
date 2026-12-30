@@ -267,6 +267,7 @@ SHOTS_141 = [  # iPhone Duo captures, 14 Dec 2026, in Apple's official iPhone Du
 ]
 
 CHANGES = [  # one list, newest first, with the version each arrived in
+    ("1.8.9", "A new Apple Watch app", "big buttons, one thing on each screen, the gate in very large letters, and a delay you can change or cancel"),
     ("1.6.9", "Android 1.6.9 and Wear OS, out on Google Play", "the Wear OS watch app with 12 complications and 7 Tiles, a comparison map widget, and Google Wallet passes added without leaving the app"),
     ("Update", "Reviews, colours and weather", "scores side by side with award logos, one meaning for each colour by day and by night, the best months marked, places near each hotel and deals in pictures"),
     ("1.7.11", "Where the plane is, on the iPhone Lock Screen", "in the air the flight card adds where the plane is, its height, its speed and how far is left, on the Lock Screen, Dynamic Island, widgets and Apple Watch. It comes to Android in the next update"),
@@ -350,7 +351,8 @@ SHOTS_WIDE = [("duo-open-live.webp", "iPhone Duo open: a flight in the air"), ("
 
 # The newest guide pictures (assets/app-page/guide-182, 29 Dec 2026) that the rows above do not show yet (Oliver, 30 Dec 2026)
 GUIDE_SCREENS = [("lock-live", "Lock Screen: the flight, live"), ("island-checkin", "Dynamic Island: check-in countdown"), ("widgets", "Home Screen: the trip widget")]
-GUIDE_WATCH = [("watch-faces", "Apple Watch: StayOdds on the face"), ("watch-flight", "Apple Watch: your flight in the air"), ("watch-taxi", "Taxi card in Thai"), ("watch-bedside", "Bedside clock"), ("watch-choose", "Pick what the face shows")]
+GUIDE_WATCH = [("aw-home", "The first page"), ("aw-face-bangkok", "Your next flight on the watch face"), ("aw-flight-gate", "Your gate"), ("aw-flight-air", "In the air: both clocks and where you are"), ("aw-flight-departs", "The countdown"),
+               ("aw-near-fairmont", "Near me, with directions"), ("aw-shortlist-colima", "Your shortlist"), ("aw-compare-map", "Two hotels compared"), ("aw-taxi", "Taxi card in Thai"), ("aw-bedside", "Bedside clock"), ("aw-choose-pick", "Pick what the face shows")]  # Oliver's own watch, 30 Dec 2026, app 1.8.9 (gate and in the air: simulator)
 GUIDE_CAR = [("ios-carplay-dash", "CarPlay: your flight next to the map"), ("ios-carplay-flight", "CarPlay: your trip and next flight"), ("ios-carplay-watch", "CarPlay: your watchlist and a price"), ("mac-explore", "The full app on a Mac")]
 GUIDE_MORE = [("ios-map-prices", "Prices on the map for your dates"), ("ios-year-prices", "A year of prices for one hotel"), ("ios-ask", "Ask in your own words"), ("ios-postcard", "A postcard made in the app"),
               ("ios-wallet-flight", "A flight in Apple Wallet"), ("ios-loyalty-hotel", "Hotel cards, with example details"), ("ios-share-live", "Share a live flight"), ("ios-higher-lower", "The Higher or Lower game"), ("ios-app-clip", "App Clip: nothing to install")]
@@ -415,7 +417,9 @@ def write_press(dist: Path, hotels: list[dict[str, Any]], template: str) -> list
         '<div class="pk-both"><section class="pk-ios">'
         "<h2>On iPhone</h2>"
         f'<div class="pk-store">{"".join(f"<img src=/assets/app-page/store-next/{f}?v=6 width=720 height=1564 loading=lazy alt=\"{esc(c)}\">" for f, c in SHOTS_NEXT)}</div>'
-        "<h2 id=\"watch\">Lock Screen, widgets and Apple Watch</h2>" + _guide(GUIDE_SCREENS + GUIDE_WATCH) +
+        "<h2 id=\"watch\">The new Apple Watch app</h2>"
+        '<p class="pk-note" style="margin-bottom:16px">Out now, in StayOdds 1.8.9. It has big buttons and shows one thing on each screen: the countdown, then your gate in very large letters, then the time left in the air. Hotels near you come up one at a time, each on its own photo.</p>' + _guide(GUIDE_WATCH) +
+        "<h2>Lock Screen and widgets</h2>" + _guide(GUIDE_SCREENS) +
         "<h2 id=\"carplay\">In CarPlay and on the Mac</h2>" + _guide(GUIDE_CAR) +
         "<h2>More on iPhone</h2>" + _guide(GUIDE_MORE) +
         '<p class="pk-note">There is a picture of nearly every feature in the <a href="/guide/">user guide</a>. You can use any of them.</p>'
@@ -453,7 +457,7 @@ def write_press(dist: Path, hotels: list[dict[str, Any]], template: str) -> list
         '<a href="/assets/press/stayodds-iphone-screenshots.zip" download>iPhone screenshots (full size, ZIP)</a>'
         '<a href="/assets/press/stayodds-ipad-screenshots.zip" download>iPad screenshots (full size, ZIP)</a>'
         '<a href="/assets/press/stayodds-duo-screenshots.zip" download>iPhone Duo screenshots (full size, ZIP)</a>'
-        '<a href="/assets/press/stayodds-more-apple-screenshots.zip" download>Apple Watch, CarPlay, Mac and widget screenshots (full size, ZIP)</a>'
+        '<a href="/assets/press/stayodds-more-apple-screenshots.zip?v=2" download>Apple Watch, CarPlay, Mac and widget screenshots (full size, ZIP)</a>'
         '<a href="https://github.com/spinstorms/stayscore-app/tree/8c466bc111e533c6cbffce09516c181b82b7c892/promo-artwork/play-next/phone" target="_blank" rel="noopener">Android screenshots (full size)</a>'
         '<a href="https://github.com/spinstorms/stayscore-app/tree/8c466bc111e533c6cbffce09516c181b82b7c892/promo-artwork/play-next/foldable" target="_blank" rel="noopener">Android foldable screenshots (full size)</a>'
         f'<a href="{RAW}/youtube/stayodds-app-qr.png" target="_blank" rel="noopener">App QR code</a>'
