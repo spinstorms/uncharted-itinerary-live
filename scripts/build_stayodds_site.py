@@ -958,7 +958,7 @@ def compute_stayodds_py(h: dict[str, Any]) -> dict[str, Any]:
             status_badge, status_tone = "Opinions Differ", "amber"
 
     left100 = ours100 if first_hand else critic100
-    right100 = market_odds if first_hand else guest100
+    right100 = guest100  # guests alone: mixed with critics it said "Guests 90" when guests gave 96 (30 Dec 2026)
     delta100 = (left100 - right100) if (left100 is not None and right100 is not None) else None
 
     if delta100 is not None:
@@ -2456,7 +2456,7 @@ def render_seo_page(
         so_sub = f"Built from our filmed stay ({o['weights']['firstHand']}%)" + (
             (f" and {so_n_reviews:,} guest reviews" + (f" plus {len(scored_ed)} critic{'s' if len(scored_ed) != 1 else ''}" if o["critic100"] is not None else "")
              + f" ({100 - o['weights']['firstHand']}%).") if so_n_reviews else ".")
-        so_gap_title, so_left_lbl, so_right_lbl = "Our score vs guests", "Us", ("Guests" if o["critic100"] is None else "Guests & critics")
+        so_gap_title, so_left_lbl, so_right_lbl = "Our score vs guests", "Us", "Guests"
     elif so_left is not None and so_right is not None:
         so_verdict = f"{so_band}."
         so_sub = f"Built from {so_n_reviews:,} guest reviews ({o['weights']['guests']}%) and {len(scored_ed)} published critic{'s' if len(scored_ed) != 1 else ''} ({o['weights']['critics']}%)."
