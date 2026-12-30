@@ -48,12 +48,16 @@ function local(v: unknown): string | null {
   return typeof v === "string" && v.length >= 16 ? v.slice(0, 16) : null;
 }
 
+/** a registration as painted on the plane, or nothing */
+const regOf = (v: unknown): string | null => (typeof v === "string" && /^[A-Z0-9]{1,3}-?[A-Z0-9]{2,6}$/i.test(v.trim()) ? v.trim().toUpperCase() : null);
 function normalise(f: any) {
   const d = f?.departure ?? {}, a = f?.arrival ?? {};
   return {
     flightStatus: f?.flight_status ?? null,
     // aircraft type when Aviationstack knows it (e.g. "B789", "A359"); the app shows it with the maker's logo
     aircraft: f?.aircraft?.iata ?? f?.aircraft?.icao ?? null,
+    // which plane it will be ("G-XWBJ"), in the same answer: before take-off the app looks for it on the free network (30 Dec 2026)
+    reg: regOf(f?.aircraft?.registration),
     depart: {
       iata: d.iata ?? null, terminal: d.terminal ?? null, gate: d.gate ?? null,
       delay: typeof d.delay === "number" ? d.delay : null,
@@ -642,6 +646,7 @@ Deno.serve(async (req: Request) => {
           const newA = !!mine && mine !== had.a, newB = !!gate && gate !== had.b;
           const best = mine && gate && mine !== gate ? (newB && !newA ? gate : newA ? mine : old ?? mine) : mine ?? gate ?? old;
           payload.depart = { ...(payload.depart ?? {}), gate: best, gates: { a: mine ?? had.a ?? null, b: gate ?? had.b ?? null }, terminal: payload.depart?.terminal ?? term };
+          if (!payload.reg) payload.reg = regOf(x?.aircraft?.reg);
           if (x?.arrival?.gate && payload.arrive && !payload.arrive.gate) payload.arrive.gate = x.arrival.gate;
           // the only one asked: what it says of the arrival and of the flight itself counts too
           if (own && !quota?.allowed) {
@@ -669,6 +674,7 @@ Deno.serve(async (req: Request) => {
     }
     // a gate once known is kept when a later answer leaves it out
     if (payload?.depart && !payload.depart.gate && real?.depart?.gate) payload.depart = { ...payload.depart, gate: real.depart.gate, gates: real.depart.gates };
+    if (payload && !payload.reg && real?.reg) payload.reg = real.reg;
     // neither could be asked (both used up): nothing is saved as a look
     if (!api && !second) return answer ? send({ status: "live", ...answer, fetchedAt: asOf }) : send({ status: "estimate", reason: "cap_reached" });
     const fetchedAt = new Date().toISOString();
