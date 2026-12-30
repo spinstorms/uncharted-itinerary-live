@@ -65,8 +65,9 @@
           mx = Math.max(mx, Math.abs(Math.cos(u) * Math.sin(dl)));
           my = Math.max(my, Math.abs(Math.cos(la) * Math.sin(u) - Math.sin(la) * Math.cos(u) * Math.cos(dl)));
         });
-        var r = Math.min((W / 2 - (W > 520 ? 84 : 62)) / mx, (H / 2 - 62) / my);
-        return { center: c, zoom: Math.max(.2, Math.min(6.5, Math.log2(r * 2 * Math.PI * Math.cos(la) / 512))) };
+        var r = Math.min((W / 2 - (W > 520 ? 84 : 62)) / mx, (W < 520 ? H / 2 - 81 : H / 2 - 62) / my);
+        // (a narrow map: the route sits a little higher, so the lower city's name clears the button)
+        return { center: c, offset: [0, W < 520 ? -19 : 0], zoom: Math.max(.2, Math.min(6.5, Math.log2(r * 2 * Math.PI * Math.cos(la) / 512))) };
       };
       var first = whole(), T = o.t;
       box.textContent = '';
@@ -113,7 +114,7 @@
       var overAt = new ml.Marker({ element: over, anchor: 'top', offset: [0, 18], opacityWhenCovered: '0' }).setLngLat(xy[0]).addTo(map);
       var btn = document.createElement('button'); btn.type = 'button'; btn.className = 'gbtn'; btn.hidden = true; box.appendChild(btn);
       var near = false, shade = Date.now(), last = -1, ready = false;
-      var view = function (ms) { var v = near ? { center: (function (s) { return s.pos ? [s.pos.lng, s.pos.lat] : at(s.part); })(o.state()), zoom: Math.max(4.6, first.zoom + 1) } : (first = whole()); map.easeTo({ center: v.center, zoom: v.zoom, duration: still ? 0 : ms, essential: false }); };
+      var view = function (ms) { var v = near ? { center: (function (s) { return s.pos ? [s.pos.lng, s.pos.lat] : at(s.part); })(o.state()), zoom: Math.max(4.6, first.zoom + 1) } : (first = whole()); map.easeTo({ center: v.center, zoom: v.zoom, offset: v.offset || [0, 0], duration: still ? 0 : ms, essential: false }); };
       btn.onclick = function () { near = !near; view(1400); tick(); };
       // moved by hand: stop following, so the map does not jump back
       map.on('dragstart', function (e) { if (e.originalEvent && near) { near = false; tick(); } });
@@ -164,7 +165,7 @@
           ready = true; clearTimeout(slow); last = -1; tick(); view(2600);
           setInterval(tick, 1000);
           // the credits fold into their button after a while
-          setTimeout(function () { var c = box.querySelector('.maplibregl-compact-show'); if (c) { c.classList.remove('maplibregl-compact-show'); c.removeAttribute('open'); } }, 6000);
+          setTimeout(function () { var c = box.querySelector('.maplibregl-compact-show'); if (c) { c.classList.remove('maplibregl-compact-show'); c.removeAttribute('open'); } }, box.clientWidth < 520 ? 1500 : 6000);
           var w = box.clientWidth, h = box.clientHeight;
           map.on('resize', function () { if (box.clientWidth !== w || box.clientHeight !== h) { w = box.clientWidth; h = box.clientHeight; view(300); } });
           ok({ km: km, map: map });

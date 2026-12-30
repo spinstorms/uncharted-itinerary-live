@@ -372,7 +372,7 @@
     var C = window.SOFlight, p = [{ lat: a[0], lng: a[1] }, { lat: b[0], lng: b[1] }];
     km = C.distKm(p[0], p[1]); // airport to airport, the same figure as the app
     far(where());
-    var s = document.createElement('script'); s.src = '/assets/flight/globe.js?v=7';
+    var s = document.createElement('script'); s.src = '/assets/flight/globe.js?v=8';
     s.onload = function () {
       window.SOGlobe($('globe'), { a: p[0], b: p[1], codes: [a[5], b[5]], t: T, state: function () { var s = where(), u = s.pos && under(s.pos); s.color = tone(s); s.over = u ? T('Over {place}').replace('{place}', u.name) : ''; return s; } }).then(function () {
         globe = true; $('globe').classList.add('on'); $('map').classList.add('off');
