@@ -59,11 +59,11 @@
     .k { color: var(--soft); font-size: 16px; font-weight: 600; } .v { font-size: 27px; font-weight: 900; letter-spacing: -.03em; line-height: 1.15; } .s { color: var(--soft); font-size: 15px; line-height: 1.35; margin-top: 2px; }
     .old { font-size: 16px; font-weight: 800; color: #5A2E05; background: #FFE3B8; border-radius: 14px; padding: 10px 14px; margin-bottom: 8px; }
     .overnow { font-size: 26px; font-weight: 900; letter-spacing: -.03em; line-height: 1.15; margin-bottom: 13px; }
-    .maps { position: relative; height: 320px; direction: ltr; border-radius: 24px; overflow: hidden; background: #BFD9EA; }
+    .maps { position: relative; height: 350px; direction: ltr; border-radius: 24px; overflow: hidden; background: #CFE3F2; }
     .map { position: absolute; inset: 0; overflow: hidden; background: #0C3F69; transition: opacity .6s; } .map.off { opacity: 0; }
     .globe { position: absolute !important; inset: 0; opacity: 0; transition: opacity .8s; font-family: inherit !important; }
     .globe.on { opacity: 1; }
-    .globe.maplibregl-pseudo-fullscreen { position: fixed !important; inset: 0; z-index: 50; background: #BFD9EA; }
+    .globe.maplibregl-pseudo-fullscreen { position: fixed !important; inset: 0; z-index: 50; background: #CFE3F2; }
     .maplibregl-pseudo-fullscreen .maplibregl-ctrl-top-right { top: env(safe-area-inset-top); } .maplibregl-pseudo-fullscreen .gbtn { bottom: max(18px, env(safe-area-inset-bottom)); }
     .gport { display: flex; flex-direction: column; align-items: center; gap: 4px; pointer-events: none; }
     .gport.here b { margin-bottom: 16px; } .gport.under.here b { margin: 16px 0 0; }
@@ -100,9 +100,9 @@
     .btn { background: var(--orange); color: #fff; } .sharef { background: var(--box); color: var(--tap); }
     .row { display: flex; justify-content: center; gap: 12px; margin-top: 4px; } .row img { display: block; height: 48px; width: auto; }
     .free { margin: 0; font-size: 18px; line-height: 1.4; font-weight: 800; } .note { color: var(--soft); font-size: 16px; line-height: 1.45; margin: 0; }
-    details { border-top: 1.5px solid var(--line); }
-    summary { list-style: none; display: flex; justify-content: space-between; align-items: center; min-height: 62px; font-size: 19px; font-weight: 800; cursor: pointer; } summary::-webkit-details-marker { display: none; }
-    summary::after { content: ""; width: 10px; height: 10px; margin-inline-end: 6px; border: solid var(--tap); border-width: 0 3px 3px 0; transform: translateY(-3px) rotate(45deg); transition: transform .2s; } details[open] summary::after { transform: translateY(3px) rotate(225deg); }
+    .deep { border-top: 1.5px solid var(--line); }
+    .deep summary { list-style: none; display: flex; justify-content: space-between; align-items: center; min-height: 62px; font-size: 19px; font-weight: 800; cursor: pointer; } .deep summary::-webkit-details-marker { display: none; }
+    .deep summary::after { content: ""; width: 10px; height: 10px; margin-inline-end: 6px; border: solid var(--tap); border-width: 0 3px 3px 0; transform: translateY(-3px) rotate(45deg); transition: transform .2s; } .deep[open] summary::after { transform: translateY(3px) rotate(225deg); }
     .cells { display: grid; grid-template-columns: 1fr 1fr; gap: 20px 18px; } .cells .odd { grid-column: 1 / -1; } .cells .v { font-size: 23px; }
     .facts > .fact { margin-top: 26px; } .facts .k b { color: var(--ink); } .facts > .fact > .k { display: flex; justify-content: space-between; gap: 12px; }
     .climb { display: flex; align-items: flex-end; gap: 2px; height: 72px; margin: 8px 0 5px; direction: ltr; }
@@ -118,7 +118,7 @@
       main { max-width: 1184px; padding: 32px 32px 56px; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: 48px; row-gap: 26px; grid-template-areas: "who state" "news news" "when where" "stay where" "stay acts" "more more"; align-items: start; }
       .who { grid-area: who; } .state { grid-area: state; } .news { grid-area: news; } .when { grid-area: when; } .where { grid-area: where; } .stay { grid-area: stay; } .acts { grid-area: acts; } .deep { grid-area: more; }
       h1 { font-size: clamp(36px, 3.9vw, 52px); } .tiles { font-size: clamp(76px, 8.6vw, 108px); }
-      .maps { height: 400px; }
+      .maps { height: 440px; }
       .cells { grid-template-columns: repeat(4, 1fr); } .cells .odd { grid-column: auto; }
     }
     @media (min-width: 760px) and (max-width: 899px) { .cells { grid-template-columns: 1fr 1fr; } }
@@ -152,7 +152,7 @@
     </section>
     <section class="where" id="where" hidden>
       <div class="overnow" id="overnow" hidden></div>
-      <div class="maps"><div class="map" id="map" aria-hidden="true"></div><div class="globe" id="globe"></div></div>
+      <div class="maps"><div class="map off" id="map" aria-hidden="true"></div><div class="globe" id="globe"></div></div>
     </section>
     <a class="stay" id="stay" hidden><img id="hp" alt="" /><div><div class="small" data-t>Staying at</div><div class="n" id="hn" translate="no"></div></div></a>
     <section class="acts" id="acts" hidden>
@@ -178,6 +178,6 @@
     </details>
   </main>
   <script src="/assets/flight/core.js?v=4"></script>
-  <script src="/assets/flight/page.js?v=20"></script>
+  <script src="/assets/flight/page.js?v=21"></script>
 </body>
 </html>

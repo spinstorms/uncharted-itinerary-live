@@ -372,14 +372,19 @@
     var C = window.SOFlight, p = [{ lat: a[0], lng: a[1] }, { lat: b[0], lng: b[1] }];
     km = C.distKm(p[0], p[1]); // airport to airport, the same figure as the app
     far(where());
-    var s = document.createElement('script'); s.src = '/assets/flight/globe.js?v=6';
+    var s = document.createElement('script'); s.src = '/assets/flight/globe.js?v=7';
     s.onload = function () {
       window.SOGlobe($('globe'), { a: p[0], b: p[1], codes: [a[5], b[5]], t: T, state: function () { var s = where(), u = s.pos && under(s.pos); s.color = tone(s); s.over = u ? T('Over {place}').replace('{place}', u.name) : ''; return s; } }).then(function () {
         globe = true; $('globe').classList.add('on'); $('map').classList.add('off');
         setInterval(function () { if (!document.hidden) far(where()); }, 1000);
-      }).catch(function () { $('globe').remove(); });
+      }).catch(again);
     };
-    document.head.appendChild(s);
+    // a bad connection: try again, twice, before the plain dotted map
+    var tries = 0, again = function () {
+      if (++tries < 3) return setTimeout(function () { if (window.SOGlobe) s.onload(); else { var n = document.createElement('script'); n.src = s.src; n.onload = s.onload; n.onerror = again; document.head.appendChild(n); } }, 3000 * tries);
+      $('globe').remove(); $('map').classList.remove('off');
+    };
+    s.onerror = again; document.head.appendChild(s);
   }
 
   var path = null, lastW = 0;

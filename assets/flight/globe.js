@@ -1,7 +1,7 @@
-/* The moving map on stayodds.com/flight/: a bright satellite map with the route, day and night, and the plane.
+/* The moving map on stayodds.com/flight/: a real satellite globe with the route, day and night, and the plane.
    The plane stands where adsb.lol last heard it (state().pos), else its place is worked out from its times, and the page
-   says so. window.SOGlobe(box, {a, b, codes, t, state, done}) is loaded by page.js; if the globe can't be drawn the
-   dotted map underneath stays. */
+   says so. window.SOGlobe(box, {a, b, codes, t, state, done}) is loaded by page.js; only a browser that can't
+   draw a globe at all gets the dotted map. */
 (function () {
   var LIB = 'https://cdn.jsdelivr.net/npm/maplibre-gl@5.24.2/dist/maplibre-gl', R = Math.PI / 180;
   var KEY = 'cb1_5db3_1_c3957b21042bb79553569521';
@@ -15,7 +15,7 @@
       document.head.appendChild(c); document.head.appendChild(s);
     });
   }
-  var DARK = 40 / 255, dim = function (alt) { var k = Math.min(1, Math.max(0, (2 - alt) / 14)); return DARK * k * k * (3 - 2 * k); };
+  var DARK = 80 / 255, dim = function (alt) { var k = Math.min(1, Math.max(0, (2 - alt) / 14)); return DARK * k * k * (3 - 2 * k); };
   // night, as one soft tile over the whole world (a tile also covers the poles, an image stops at 85 degrees): dark where the sun is 12 degrees down, clear where it is up
   function night(ms) {
     var n = 256, c = document.createElement('canvas'); c.width = c.height = n;
@@ -59,19 +59,24 @@
       };
       // the whole route in view, on a round world
       var whole = function () {
-        var W = box.clientWidth, H = box.clientHeight, lo = [1e9, 1e9], hi = [-1e9, -1e9], my = function (la) { return Math.log(Math.tan(Math.PI / 4 + la * R / 2)) / R; };
-        xy.forEach(function (p) { var q = [p[0], my(p[1])]; for (var n = 0; n < 2; n++) { lo[n] = Math.min(lo[n], q[n]); hi[n] = Math.max(hi[n], q[n]); } });
-        var y = (lo[1] + hi[1]) / 2, k = Math.min((W - (W > 520 ? 150 : 116)) / Math.max(.5, hi[0] - lo[0]), (H - 130) / Math.max(.5, hi[1] - lo[1]));
-        return { center: [(lo[0] + hi[0]) / 2, Math.atan(Math.sinh(y * R)) / R], zoom: Math.max(0, Math.min(6.5, Math.log2(k * 360 / 512))) };
+        var W = box.clientWidth, H = box.clientHeight, c = at(.5), la = c[1] * R, mx = .001, my = .001;
+        xy.forEach(function (p) {
+          var dl = (p[0] - c[0]) * R, u = p[1] * R;
+          mx = Math.max(mx, Math.abs(Math.cos(u) * Math.sin(dl)));
+          my = Math.max(my, Math.abs(Math.cos(la) * Math.sin(u) - Math.sin(la) * Math.cos(u) * Math.cos(dl)));
+        });
+        var r = Math.min((W / 2 - (W > 520 ? 84 : 62)) / mx, (H / 2 - 62) / my);
+        return { center: c, zoom: Math.max(.2, Math.min(6.5, Math.log2(r * 2 * Math.PI * Math.cos(la) / 512))) };
       };
       var first = whole(), T = o.t;
       box.textContent = '';
       var map = new ml.Map({
-        container: box, center: first.center, zoom: still ? first.zoom : Math.max(0, first.zoom - .5),
-        attributionControl: false, cooperativeGestures: true, dragRotate: false, pitchWithRotate: false, maxZoom: 9, minZoom: 0,
+        container: box, center: still ? first.center : [first.center[0] - 50, first.center[1] * .6], zoom: still ? first.zoom : Math.max(.2, first.zoom - 1.2),
+        attributionControl: false, cooperativeGestures: true, dragRotate: false, pitchWithRotate: false, maxZoom: 9, minZoom: .2,
         locale: { 'CooperativeGesturesHandler.WindowsHelpText': T('Hold Ctrl and scroll to zoom'), 'CooperativeGesturesHandler.MacHelpText': T('Hold ⌘ and scroll to zoom'), 'CooperativeGesturesHandler.MobileHelpText': T('Use two fingers to move the map') },
         style: {
-          version: 8, projection: { type: 'mercator' },
+          version: 8, projection: { type: 'globe' },
+          sky: { 'atmosphere-blend': ['interpolate', ['linear'], ['zoom'], 0, 1, 5, 1, 7, 0] },
           sources: {
             sat: { type: 'raster', tileSize: 256, maxzoom: 17, tiles: ['https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}'], attribution: 'Esri, Maxar' },
             names: { type: 'raster', tileSize: 256, maxzoom: 18, tiles: ['a', 'b', 'c'].map(function (s) { return 'https://' + s + '.basemaps.cartocdn.com/dark_only_labels/{z}/{x}/{y}@2x.png?key=' + KEY; }), attribution: 'CARTO, OpenStreetMap' },
@@ -153,8 +158,9 @@
         if (ready && Date.now() - shade > 300000) { shade = Date.now(); map.getSource('night').setTiles([night(shade)]); }
       };
       return new Promise(function (ok, no) {
-        var slow = setTimeout(function () { if (!ready) { map.remove(); no(); } }, 15000);
-        map.on('load', function () {
+        var slow = setTimeout(function () { if (!ready) { map.remove(); no(); } }, 20000);
+        // as soon as it can be drawn: 'load' waits for every picture, and a slow phone gave up on the globe before that (Oliver, 30 Dec 2026)
+        map.once('style.load', function () {
           ready = true; clearTimeout(slow); last = -1; tick(); view(2600);
           setInterval(tick, 1000);
           // the credits fold into their button after a while
