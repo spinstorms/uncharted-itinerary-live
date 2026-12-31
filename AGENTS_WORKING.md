@@ -247,3 +247,4 @@ Compare in the share card layout shipped OTA (Mac Claude, 24 Dec)
 - 2026-12-31 04:20 · Claude Code (Mac) PostRelay main chat: DONE, released: postrelay/privacy/index.html (what the AI limits keep, and for how long)
 
 - 2026-12-31 11:59 · Claude Code (Mac) "app main": CLAIMED: stayscore-app components/BookingImportModal.tsx (Read this text button) DONE 31 Dec 2026, released.
+- 2026-12-31 12:59 · Claude Code (Mac) "app main": CLAIMED: supabase/functions/airport-board, _shared/board.ts, _shared/airports.ts (exports only); stayscore-app components/flights/AirportBoard*, lib/airportBoard.ts, server/boards (airport boards)

@@ -30,14 +30,14 @@ export type Says = {
   cancelled?: boolean;
   /** it can never give the gate or the belt (Hamburg: nor "landed"): the looks for those are still made */ thin?: true;
 };
-async function text(url: string, how = "utf-8", ms = 7000, more: Record<string, string> = {}): Promise<string> {
+export async function text(url: string, how = "utf-8", ms = 7000, more: Record<string, string> = {}): Promise<string> {
   const r = await fetch(url, { signal: AbortSignal.timeout(ms), headers: { "User-Agent": "StayOdds", ...more } });
   if (!r.ok) { await r.body?.cancel(); throw new Error(String(r.status)); }
   return new TextDecoder(how).decode(await r.arrayBuffer());
 }
 const kept = new Map<string, { at: number; v: Promise<any> }>();
 /** one look for everybody, kept for a few minutes; a failed one is tried again after one minute */
-function keep<T>(key: string, mins: number, ask: () => Promise<T>): Promise<T> {
+export function keep<T>(key: string, mins: number, ask: () => Promise<T>): Promise<T> {
   const had = kept.get(key);
   if (had && Date.now() - had.at < mins * MIN) return had.v;
   const v = ask();
@@ -46,13 +46,13 @@ function keep<T>(key: string, mins: number, ask: () => Promise<T>): Promise<T> {
   v.catch(() => { const k = kept.get(key); if (k?.v === v) k.at = Date.now() - (mins - 1) * MIN; });
   return v;
 }
-const same = (v: string) => v.toUpperCase().replace(/\s/g, "").replace(/^([A-Z0-9]{2})0+(?=\d)/, "$1");
-const clock = (ms: number, zone: string) => {
+export const same = (v: string) => v.toUpperCase().replace(/\s/g, "").replace(/^([A-Z0-9]{2})0+(?=\d)/, "$1");
+export const clock = (ms: number, zone: string) => {
   const p = Object.fromEntries(new Intl.DateTimeFormat("en-GB", { timeZone: zone, year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", hourCycle: "h23" }).formatToParts(ms).map((x) => [x.type, x.value]));
   return `${p.year}-${p.month}-${p.day}T${p.hour}:${p.minute}`;
 };
 
-const NORWAY = new Set("AES ALF ANX BDU BGO BJF BNN BOO BVG EVE FAN FDE FRO HAA HAU HFT HMR HOV HVG KKN KRS KSU LAK LKL LKN LYR MEH MJF MOL MQN OSL OSY RET RRS RVK SDN SKN SOG SSJ SVG SVJ TOS TRD TRF VAW VDB VDS VRY".split(" "));
+export const NORWAY = new Set("AES ALF ANX BDU BGO BJF BNN BOO BVG EVE FAN FDE FRO HAA HAU HFT HMR HOV HVG KKN KRS KSU LAK LKL LKN LYR MEH MJF MOL MQN OSL OSY RET RRS RVK SDN SKN SOG SSJ SVG SVJ TOS TRD TRF VAW VDB VDS VRY".split(" "));
 export type Avinor = { flight: string; dir: string; at: number; gate?: string; belt?: string; desks?: string; code?: string; time?: number };
 export function readAvinor(xml: string): Avinor[] {
   return [...xml.matchAll(/<flight uniqueID[^>]*>([\s\S]*?)<\/flight>/g)].map((m) => {
@@ -92,7 +92,7 @@ export function fromTaoyuan(list: string, flight: string, dir: "D" | "A", dueMs:
 
 // ---- Amsterdam: a key good for 30 minutes is asked for with ours, then used for every look ----
 let amsKey: { token: string; till: number } | null = null, amsOff = 0;
-async function amsterdamKey(): Promise<string | null> {
+export async function amsterdamKey(): Promise<string | null> {
   const id = Deno.env.get("SCHIPHOL_ID")?.trim() ?? "", secret = Deno.env.get("SCHIPHOL_SECRET")?.trim() ?? "";
   // no keys yet (or only a stand-in), or they were refused a moment ago
   if (id.length < 20 || secret.length < 30 || Date.now() < amsOff) return null;
@@ -143,7 +143,7 @@ export function fromAmsterdam(list: any[], flight: string, dir: "D" | "A", dueMs
 }
 
 // ---- Finland: one list for an airport and a direction, times in UTC ----
-const FINLAND = new Set("HEL IVL JOE JYV KAJ KAO KEM KOK KTT KUO MHQ OUL POR RVN TKU TMP VAA".split(" "));
+export const FINLAND = new Set("HEL IVL JOE JYV KAJ KAO KEM KOK KTT KUO MHQ OUL POR RVN TKU TMP VAA".split(" "));
 export type Finavia = { names: string[]; at: number; gate?: string; belt?: string; desks?: string; says?: string; soon?: number; done?: number };
 export function readFinavia(xml: string, dir: "D" | "A"): Finavia[] {
   return [...xml.matchAll(/<flight>([\s\S]*?)<\/flight>/g)].map((m) => {
@@ -171,7 +171,7 @@ export function fromFinavia(rows: Finavia[], flight: string, dueMs: number): Say
 }
 
 // ---- Sweden: one list for an airport, a direction and a Swedish day ----
-const SWEDEN = new Set("ARN GOT BMA MMX LLA UME OSD VBY RNB KRN".split(" "));
+export const SWEDEN = new Set("ARN GOT BMA MMX LLA UME OSD VBY RNB KRN".split(" "));
 export function fromSwedavia(list: any[], flight: string, dir: "D" | "A", dueMs: number): Says | null {
   const ZONE = "Europe/Stockholm", ms = (v: unknown) => (typeof v === "string" ? Date.parse(v) : NaN), at = (v: number) => (Number.isFinite(v) ? clock(v, ZONE) : undefined);
   const x = (Array.isArray(list) ? list : []).map((f) => (dir === "D" ? f?.departure : f?.arrival)).filter((f) => f
@@ -196,7 +196,7 @@ export function fromSwedavia(list: any[], flight: string, dir: "D" | "A", dueMs:
 }
 
 /** "2026-12-27T18:25:00" with no offset: what the clock there says, turned into a moment, summer time and all */
-function fromClock(v: unknown, zone: string): number {
+export function fromClock(v: unknown, zone: string): number {
   if (typeof v !== "string" || !/^\d{4}-\d\d-\d\d[T ]\d\d:\d\d/.test(v)) return NaN;
   const as = Date.parse(`${v.slice(0, 10)}T${v.slice(11, 16)}Z`), at = (g: number) => as - (Date.parse(`${clock(g, zone)}Z`) - g);
   return at(at(as));
@@ -264,7 +264,7 @@ export function fromGeneva(list: any[], flight: string, dir: "D" | "A", dueMs: n
 }
 
 // ---- Taiwan: a key good for a day is asked for with ours; one list for an airport and a direction, on the clock there ----
-const TAIWAN = new Set("TSA KHH RMQ TNN HUN TTT CYI PIF HCN MZG KNH LZN MFK GNI KYD CMJ WOT".split(" "));
+export const TAIWAN = new Set("TSA KHH RMQ TNN HUN TTT CYI PIF HCN MZG KNH LZN MFK GNI KYD CMJ WOT".split(" "));
 let twKey: { token: string; till: number } | null = null, twOff = 0;
 async function taiwanKey(): Promise<string | null> {
   const id = Deno.env.get("TDX_ID")?.trim() ?? "", secret = Deno.env.get("TDX_SECRET")?.trim() ?? "";
@@ -280,7 +280,7 @@ async function taiwanKey(): Promise<string | null> {
   twKey = { token: j.access_token, till: Date.now() + (Number(j.expires_in ?? 3600) - 60) * 1000 };
   return twKey.token;
 }
-async function askTaiwan(code: string, dir: "D" | "A"): Promise<any[]> {
+export async function askTaiwan(code: string, dir: "D" | "A"): Promise<any[]> {
   const key = await taiwanKey();
   if (!key) return [];
   const q = new URLSearchParams({ $format: "JSON", $top: "2000" });
@@ -312,7 +312,7 @@ export function fromTaiwan(list: any[], flight: string, dir: "D" | "A", dueMs: n
 }
 
 // ---- Tel Aviv: one list for a direction, from yesterday to three days ahead, on the airport's own clock ----
-const TLV = "Asia/Jerusalem";
+export const TLV = "Asia/Jerusalem";
 export function fromTelAviv(list: any[], flight: string, dir: "D" | "A", dueMs: number): Says | null {
   const ms = (v: unknown) => fromClock(v, TLV);
   const x = (Array.isArray(list) ? list : []).filter((f) => f?.CHAORD === dir && same(`${f.CHOPER}${f.CHFLTN}`) === same(flight)).map((f) => ({ f, due: ms(f.CHSTOL) }))
