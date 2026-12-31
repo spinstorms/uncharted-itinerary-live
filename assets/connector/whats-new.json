@@ -1,9 +1,17 @@
 {
 "recordsFrom": "2026-12-08",
-"upTo": "8863211c806d80d89b99025b6e192b1d6c705c2b",
+"upTo": "96568dc45c6bbe2c6171020fe7bac1ad0e637464",
 "upToDate": "2026-12-30T08:57:03Z",
 "scoringChanged": ["2026-12-10", "2026-12-11"],
 "changes": [
+{"date": "2026-12-31", "kind": "price_drop", "id": "wakax-hacienda", "checkIn": "2027-03-22", "fromGbp": 455, "fromChecked": "2026-12-26", "toGbp": 320, "toChecked": "2026-12-31", "percent": -30},
+{"date": "2026-12-31", "kind": "price_drop", "id": "the-ridge-bali", "checkIn": "2027-10-04", "fromGbp": 520, "fromChecked": "2026-12-26", "toGbp": 365, "toChecked": "2026-12-31", "percent": -30},
+{"date": "2026-12-31", "kind": "price_drop", "id": "renaissance-sao-paulo-hotel", "checkIn": "2027-05-10", "fromGbp": 290, "fromChecked": "2026-12-26", "toGbp": 210, "toChecked": "2026-12-31", "percent": -28},
+{"date": "2026-12-31", "kind": "price_drop", "id": "park-lane-copenhagen", "checkIn": "2027-10-04", "fromGbp": 320, "fromChecked": "2026-12-26", "toGbp": 225, "toChecked": "2026-12-31", "percent": -30},
+{"date": "2026-12-31", "kind": "price_drop", "id": "hotel-topazz-lamee", "checkIn": "2027-03-22", "fromGbp": 180, "fromChecked": "2026-12-26", "toGbp": 130, "toChecked": "2026-12-31", "percent": -28},
+{"date": "2026-12-31", "kind": "price_drop", "id": "four-seasons-hotel-houston", "checkIn": "2027-11-22", "fromGbp": 690, "fromChecked": "2026-12-26", "toGbp": 440, "toChecked": "2026-12-31", "percent": -36},
+{"date": "2026-12-31", "kind": "price_drop", "id": "clayton-hotel-members-club-cherry-creek-denver", "checkIn": "2027-05-10", "fromGbp": 435, "fromChecked": "2026-12-26", "toGbp": 295, "toChecked": "2026-12-31", "percent": -32},
+{"date": "2026-12-31", "kind": "price_drop", "id": "beverly-wilshire-four-seasons", "checkIn": "2027-11-22", "fromGbp": 1015, "fromChecked": "2026-12-26", "toGbp": 745, "toChecked": "2026-12-31", "percent": -27},
 {"date": "2026-12-30", "kind": "price_drop", "id": "terre-blanche", "checkIn": "2027-05-03", "fromGbp": 610, "fromChecked": "2026-12-26", "toGbp": 380, "toChecked": "2026-12-30", "percent": -38},
 {"date": "2026-12-30", "kind": "price_drop", "id": "rosewood-little-dix-bay", "checkIn": "2027-06-21", "fromGbp": 1290, "fromChecked": "2026-12-26", "toGbp": 900, "toChecked": "2026-12-30", "percent": -30},
 {"date": "2026-12-30", "kind": "price_drop", "id": "la-zebra", "checkIn": "2027-09-27", "fromGbp": 330, "fromChecked": "2026-12-26", "toGbp": 175, "toChecked": "2026-12-30", "percent": -47},
