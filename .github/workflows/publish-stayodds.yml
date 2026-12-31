@@ -81,8 +81,11 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
           if ! git diff --cached --quiet; then
-            git commit -m "chore: sync stayodds.com bundle from uncharted-itinerary-live@${GITHUB_SHA::8}"
-            timeout 600 git push origin main || timeout 600 git push origin main
+            # one version only: each publish replaces the last one, so old copies no longer pile up
+            # (they had reached 35 GB; Oliver, 31 Dec 2026). To go back, revert in this repo and publish again.
+            WAS=$(git rev-parse HEAD)
+            NEW=$(git commit-tree "$(git write-tree)" -m "stayodds.com from uncharted-itinerary-live@${GITHUB_SHA::8}")
+            timeout 600 git push --force-with-lease=main:"$WAS" origin "$NEW":refs/heads/main || timeout 600 git push --force-with-lease=main:"$WAS" origin "$NEW":refs/heads/main
           else
             echo "No changes to publish to spinstorms/stayodds-live (already up to date)."
           fi
