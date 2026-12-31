@@ -52,6 +52,14 @@ export function onTime(list: One[], now: number, zone: string): [number, number]
 
 type Feed = { zone: string; by: string; url: string; ask: (dir: "D" | "A", now: number) => Promise<any[]>; one: (raw: any, dir: "D" | "A", now: number) => One };
 const secret = (k: string) => Deno.env.get(k)?.trim() ?? "";
+/** Sweden says no (429) to two questions in the same moment: one after the other, and once more after a breath */
+let line: Promise<unknown> = Promise.resolve();
+function inTurn<T>(ask: () => Promise<T>): Promise<T> {
+  const rest = (ms: number) => new Promise((ok) => setTimeout(ok, ms));
+  const mine = line.catch(() => null).then(async () => { try { return await ask(); } catch (e) { if (!/429/.test(String(e))) throw e; await rest(2500); return await ask(); } });
+  line = mine.catch(() => null).then(() => rest(700));
+  return mine;
+}
 const JSONs = { Accept: "application/json" };
 
 function feed(code: string): Feed | null {
@@ -78,7 +86,7 @@ function feed(code: string): Feed | null {
     // 10,001 looks in 30 days, shared with people's own flights: today's list, and tomorrow's only in the evening
     ask: async (dir, now) => (await Promise.all([now, ...(Number(clock(now, "Europe/Stockholm").slice(11, 13)) >= 18 ? [now + 24 * HOUR] : [])].map((at) => {
       const d = clock(at, "Europe/Stockholm").slice(2, 10).replaceAll("-", ""), q = new URLSearchParams({ filter: `airport eq '${code}' and scheduled eq '${d}' and flightType eq '${dir}'`, count: "1000" });
-      return keep(`${code} ${dir} ${d}`, 10, async () => JSON.parse(await text(`https://api.swedavia.se/flightinfo/v2/query?${q}`, "utf-8", 9000, { "Ocp-Apim-Subscription-Key": secret("SWEDAVIA_KEY"), ...JSONs }))?.flights ?? []);
+      return keep(`${code} ${dir} ${d}`, 10, () => inTurn(async () => JSON.parse(await text(`https://api.swedavia.se/flightinfo/v2/query?${q}`, "utf-8", 9000, { "Ocp-Apim-Subscription-Key": secret("SWEDAVIA_KEY"), ...JSONs }))?.flights ?? []));
     }))).flat(),
     one: (r, dir) => {
       const f = dir === "D" ? r?.departure : r?.arrival, due = Date.parse((f?.departureTime ?? f?.arrivalTime)?.scheduledUtc ?? ""), id = f?.flightLegIdentifier ?? {};
@@ -191,9 +199,4 @@ export async function board(code: string, now = Date.now()): Promise<Board | nul
 }
 /** the first row as the airport sends it, to check the names of its fields while building */
 export async function firstRow(code: string): Promise<unknown> {
-  if (SWEDEN.has(code)) {
-    const d = clock(Date.now(), "Europe/Stockholm").slice(2, 10).replaceAll("-", ""), q = new URLSearchParams({ filter: `airport eq '${code}' and scheduled eq '${d}' and flightType eq 'D'`, count: "1000" });
-    const r = await fetch(`https://api.swedavia.se/flightinfo/v2/query?${q}`, { headers: { "Ocp-Apim-Subscription-Key": secret("SWEDAVIA_KEY"), ...JSONs } });
-    return [r.status, r.headers.get("retry-after"), (await r.text()).slice(0, 900)];
-  }
   const f = feed(code); return f ? [(await f.ask("D", Date.now()))[0], (await f.ask("A", Date.now()))[0]] : null; }
