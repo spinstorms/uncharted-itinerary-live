@@ -242,4 +242,4 @@ Compare in the share card layout shipped OTA (Mac Claude, 24 Dec)
 
 - 2026-12-31 03:54 · Claude Code (Mac) "app main": CLAIMED: privacy/index.html, stayodds-src/guide/index.html, data/i18n-manual/ (trips by email) DONE 31 Dec 2026, released.
 
-- 2026-12-31 04:20 · Claude Code (Mac) PostRelay main chat: CLAIMED: postrelay/privacy/index.html
+- 2026-12-31 04:20 · Claude Code (Mac) PostRelay main chat: DONE, released: postrelay/privacy/index.html (what the AI limits keep, and for how long)
