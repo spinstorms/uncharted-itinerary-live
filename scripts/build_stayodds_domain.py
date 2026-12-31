@@ -622,6 +622,8 @@ def main() -> None:
     # what's inside the big airports (scripts/build_airport_places.py): the apps' "Lounges, coffee and shops"
     if (ROOT / "data" / "airports").is_dir():
         shutil.copytree(ROOT / "data" / "airports", DIST / "data" / "airports", dirs_exist_ok=True)
+    if (ROOT / "data" / "airport-maps").is_dir():
+        shutil.copytree(ROOT / "data" / "airport-maps", DIST / "data" / "airport-maps", dirs_exist_ok=True)
 
     # 3. Rewrite JS files inside .stayodds-dist/assets/ for stayodds.com
     rewrite_js_for_stayodds(DIST / "assets")
