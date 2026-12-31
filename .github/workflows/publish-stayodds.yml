@@ -9,6 +9,7 @@ on:
       - "assets/**"
       - "data/stayodds-*.json"
       - "data/airports/**"
+      - "data/airport-maps/**"
       - "data/country-photos.json"
       - "data/app-flags.json"
       - "data/price-snapshots.json"
