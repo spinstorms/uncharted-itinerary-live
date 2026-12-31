@@ -15,7 +15,7 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 ## Now
 
-- 2026-12-31 18:10 · Claude Code (Mac) "audit chat": usage warnings, automatic cut-back and more pushes: supabase/functions/flight-status/index.ts, live-activity-push/index.ts, _shared/plus.ts, new _shared/budget.ts; independence wording: scripts/build_perks_page.py, scripts/build_press.py (independence line only)
+- 2026-12-31 18:10 · Claude Code (Mac) "audit chat": DONE, files free: usage warnings, automatic cut-back and more pushes: supabase/functions/flight-status/index.ts, live-activity-push/index.ts, _shared/plus.ts, new _shared/budget.ts; independence wording: scripts/build_perks_page.py, scripts/build_press.py (independence line only)
 
 - 2026-12-31 05:05 · Claude Code (Mac) "app main": DONE, files free: newest pictures on /guide, /press and /app (stayodds-src/guide, stayodds-src/app, scripts/build_press.py, assets/app-page, assets/press, 3 captions in data/i18n-manual)
 

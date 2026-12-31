@@ -4,6 +4,14 @@
 
 A summary for the next agent. Read this first; only open the files it points to.
 
+> **31 Dec 2026: paid flight look-ups: warnings, automatic cut-back, room for a bigger plan (commit 2876f250).**
+> - Rules in `supabase/functions/_shared/budget.ts` (tests beside it). Free sources never stop. Using it faster than the month goes by: fewer paid looks. Nearly gone: only the gate, the take-off and one look halfway.
+> - `.github/workflows/flight-budget.yml` asks every 6 hours (spends nothing). A FAILED run is the warning: 50, 75, 90, 100% or cutting back, once each.
+> - TO GO UP A PLAN: upgrade AeroDataBox on RapidAPI, then set the Supabase secret `AERODATABOX_PRO_MONTHLY_CALLS` to 24000. No code change.
+> - AeroDataBox down: nobody asks for 10 minutes (row `X:ADBPAUSE` in flight_status_cache). One address: 60 paid looks an hour.
+> - live-activity-push now reaches every phone (it stopped at 500 rows), ten flights at a time.
+> - Perks and press pages say hotels and partners have no say in the scores.
+
 > **31 Dec 2026: pictures left off stayodds.com, and where every backup is. CHECK THIS FIRST if a picture is missing (404) in the app or on a website.**
 > - 106 old app screenshots and four old YouTube banners (18 MB) are no longer copied to the live site, because its packed size (994 MB) is close to GitHub's 1 GB limit. Nothing was deleted: the files are still in `uncharted-itinerary-live` under `assets/`, and the exact list is `data/not-on-site.txt` there.
 > - Checked before doing it: no page, script, app version, email or saved post uses them. No hotel, plane, country or logo picture is on the list.
