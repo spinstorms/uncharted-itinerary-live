@@ -1,0 +1,47 @@
+# Warns Oliver as the month's paid flight look-ups run down (Oliver, 31 Dec 2026). A run that fails is the warning: GitHub emails it.
+# One warning for each step (50, 75, 90 and 100 per cent) and one when the app starts cutting back; nothing in between.
+# It spends nothing: ?mode=budget only reads our own counter.
+name: Flight look-up budget
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ask how much is left
+        id: ask
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_KEY: ${{ secrets.SUPABASE_ANON_KEY || secrets.SUPABASE_PUBLISHABLE_KEY }}
+        run: |
+          j=$(curl -sS --fail --retry 3 --max-time 30 -H "apikey: $SUPABASE_KEY" -H "Authorization: Bearer $SUPABASE_KEY" "${SUPABASE_URL%/}/functions/v1/flight-status?mode=budget")
+          echo "$j"
+          echo "$j" | jq -e '.status == "budget"' >/dev/null
+          for k in month step saving plan; do echo "$k=$(echo "$j" | jq -r ".$k")" >> "$GITHUB_OUTPUT"; done
+      - name: Already warned about this?
+        id: told
+        if: steps.ask.outputs.step != '0' || steps.ask.outputs.saving != '0'
+        uses: actions/cache/restore@v4
+        with:
+          path: told
+          key: flight-budget-${{ steps.ask.outputs.month }}-${{ steps.ask.outputs.step }}-${{ steps.ask.outputs.saving }}
+      - name: Remember this warning
+        if: (steps.ask.outputs.step != '0' || steps.ask.outputs.saving != '0') && steps.told.outputs.cache-hit != 'true'
+        run: date > told
+      - uses: actions/cache/save@v4
+        if: (steps.ask.outputs.step != '0' || steps.ask.outputs.saving != '0') && steps.told.outputs.cache-hit != 'true'
+        with:
+          path: told
+          key: flight-budget-${{ steps.ask.outputs.month }}-${{ steps.ask.outputs.step }}-${{ steps.ask.outputs.saving }}
+      - name: Warn
+        if: (steps.ask.outputs.step != '0' || steps.ask.outputs.saving != '0') && steps.told.outputs.cache-hit != 'true'
+        run: |
+          echo "::error::Paid flight look-ups: ${{ steps.ask.outputs.step }}% or more of ${{ steps.ask.outputs.plan }} used in ${{ steps.ask.outputs.month }}. Cutting back: level ${{ steps.ask.outputs.saving }} of 2. To go up a plan: upgrade AeroDataBox on RapidAPI, then set the Supabase secret AERODATABOX_PRO_MONTHLY_CALLS to 24000."
+          exit 1

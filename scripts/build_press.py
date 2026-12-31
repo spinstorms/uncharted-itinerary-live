@@ -474,7 +474,9 @@ def write_press(dist: Path, hotels: list[dict[str, Any]], template: str) -> list
         '<div class="pk-end"><div><h2>About us</h2>'
         "<p>StayOdds is made by <strong>The Uncharted Itinerary</strong>, a UK-based YouTube channel reviewing luxury hotels around the world. "
         "We built it because review sites, critics and awards rarely agree, and we wanted one honest number we'd trust ourselves.</p>"
-        "<p>StayOdds is designed by Oliver and built with Claude, Anthropic's AI, which wrote much of the app's code.</p></div>"
+        "<p>StayOdds is designed by Oliver and built with Claude, Anthropic's AI, which wrote much of the app's code.</p>"
+        "<p>Hotels, booking partners and travel agencies have no say in our scores or rankings. We may earn commission if you book through our links.</p>"
+        "<p>Photos, calendar entries and booking emails you paste into the app are read on your phone and never uploaded. Your past flights are never saved on our server.</p></div>"
         '<div class="or"><h2>Contact</h2>'
         f'<p>Interviews, review access and partnerships: <a href="mailto:{EMAIL}">{EMAIL}</a></p>'
         "<p>&ldquo;Every score shows its working: what guests say, what critics say, and what we found when we stayed.&rdquo;</p>"

@@ -119,6 +119,7 @@ def write_perks_page(dist: Path, hotels: list[dict[str, Any]], template: str, co
         "which agency gives which perks at each hotel.</p>"
         '<p class="al-note" style="margin-top:18px">Bookings made through these links can earn StayOdds a commission from '
         "the agency, at no extra cost to you. Perks depend on the hotel and the rate, and are shown before you pay.</p>"
+        '<p class="al-note">Hotels, booking partners and travel agencies, including WhataHotel!, have no say in our scores or rankings.</p>'
         "</div></main>"
     )
     ld = ('<script type="application/ld+json">' + json.dumps({

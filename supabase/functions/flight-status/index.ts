@@ -22,14 +22,15 @@
 //      cached for everyone for 60 days; each flight found is saved as its schedule too, so picking it costs nothing.
 // Secrets (added by Oliver in Supabase → Edge Functions → Secrets): AVIATIONSTACK_KEY, AERODATABOX_RAPIDAPI_KEY (timetables, 17 Dec 2026)
 
-import { capFor } from "../_shared/plus.ts";
+import { capFor, passOk } from "../_shared/plus.ts";
+import { againAfter, monthlyCalls, MOST_CALLS, saving, step, tooMany, worthIt } from "../_shared/budget.ts";
 import { gateAt, km, tookOffAt, onRoute, planesOf, routeOf } from "../_shared/air.ts";
 import { airportSays, holds, withAirports } from "../_shared/airports.ts";
 import { airlineSays, clockAt } from "../_shared/airline.ts";
 
 const CORS = {
   "Access-Control-Allow-Origin": "*",
-  "Access-Control-Allow-Headers": "authorization, x-client-info, apikey, content-type, x-stayodds-pass",
+  "Access-Control-Allow-Headers": "authorization, x-client-info, apikey, content-type, x-stayodds-pass, x-stayodds-own",
   "Access-Control-Allow-Methods": "GET, OPTIONS",
 };
 const SERVICE = "aviationstack";
@@ -99,24 +100,60 @@ async function consume(sbUrl: string, sbKey: string, pass: string | null): Promi
 // Secret: AERODATABOX_RAPIDAPI_KEY. Calls cost 2 units each (Tier 2), so the cap counts calls (2,400 = 4,800 units).
 // The limit has a new name (it was AERODATABOX_MONTHLY_CALLS), so an old number saved for the free plan cannot hold it down.
 const ADB = "https://aerodatabox.p.rapidapi.com";
+const adbCap = () => monthlyCalls(Deno.env.get("AERODATABOX_PRO_MONTHLY_CALLS"));
 async function adbConsume(sbUrl: string, sbKey: string, pass: string | null): Promise<boolean> {
-  const rawCap = Number(Deno.env.get("AERODATABOX_PRO_MONTHLY_CALLS") ?? "2400");
-  const cap = Number.isFinite(rawCap) ? Math.min(Math.max(Math.floor(rawCap), 0), 2400) : 2400;
   const q = await rest(sbUrl, sbKey, "rpc/try_consume_monthly_quota", {
-    method: "POST", body: JSON.stringify({ p_service: "aerodatabox", p_monthly_cap: await capFor(cap, pass, 2400) }),
+    method: "POST", body: JSON.stringify({ p_service: "aerodatabox", p_monthly_cap: await capFor(adbCap(), pass, MOST_CALLS) }),
   });
   return q.ok ? Boolean((await q.json())[0]?.allowed) : false;
+}
+/** calls used so far this month, asked at most once a minute (one tiny row). Unknown = the last answer, else none */
+let spent: { at: number; n: number } | null = null;
+async function used(sbUrl: string, sbKey: string): Promise<number> {
+  if (spent && Date.now() - spent.at < MIN) return spent.n;
+  try {
+    const r = await rest(sbUrl, sbKey, `api_monthly_usage?service=eq.aerodatabox&usage_month=eq.${new Date().toISOString().slice(0, 7)}-01&select=request_count`);
+    if (r.ok) spent = { at: Date.now(), n: Number((await r.json())[0]?.request_count ?? 0) };
+  } catch { /* the last answer */ }
+  return spent?.n ?? 0;
+}
+// The data company is down or says "slow down": nobody asks it again for a while, so failed calls can't use up the month
+// (each one counts). Kept in the shared table too, because every copy of this function has its own memory.
+const PAUSE = "X:ADBPAUSE";
+let pausedTill = 0, pauseRead = 0;
+async function paused(sbUrl: string, sbKey: string): Promise<boolean> {
+  if (Date.now() < pausedTill) return true;
+  if (Date.now() - pauseRead < 30_000) return false;
+  pauseRead = Date.now();
+  try {
+    const r = await rest(sbUrl, sbKey, `flight_status_cache?flight_iata=eq.${PAUSE}&flight_date=eq.1970-01-01&select=payload`);
+    if (r.ok) pausedTill = Math.max(pausedTill, Number((await r.json())[0]?.payload?.till ?? 0));
+  } catch { /* carry on */ }
+  return Date.now() < pausedTill;
+}
+async function pause(sbUrl: string, sbKey: string, ms: number) {
+  pausedTill = Date.now() + ms;
+  await rest(sbUrl, sbKey, "flight_status_cache", {
+    method: "POST", headers: { Prefer: "resolution=merge-duplicates" },
+    body: JSON.stringify({ flight_iata: PAUSE, flight_date: "1970-01-01", payload: { till: pausedTill }, lookups: 0, fetched_at: new Date().toISOString() }),
+  }).catch(() => null);
 }
 let adbLast = 0;
 async function adbGet(path: string, sbUrl: string, sbKey: string, pass: string | null): Promise<{ ok: boolean; status: number; body: any }> {
   const key = Deno.env.get("AERODATABOX_RAPIDAPI_KEY");
   if (!key) return { ok: false, status: 0, body: null };
+  if (await paused(sbUrl, sbKey)) return { ok: false, status: 503, body: null };
   if (!(await adbConsume(sbUrl, sbKey, pass))) return { ok: false, status: 429, body: null };
   // the Pro plan allows two requests a second
   const wait = adbLast + 550 - Date.now();
   if (wait > 0) await new Promise((r) => setTimeout(r, wait));
   adbLast = Date.now();
-  const r = await fetch(`${ADB}${path}`, { headers: { "X-RapidAPI-Key": key, "X-RapidAPI-Host": "aerodatabox.p.rapidapi.com" } });
+  const r = await fetch(`${ADB}${path}`, { headers: { "X-RapidAPI-Key": key, "X-RapidAPI-Host": "aerodatabox.p.rapidapi.com" }, signal: AbortSignal.timeout(12_000) }).catch(() => null);
+  if (!r || r.status === 429 || r.status >= 500) {
+    await r?.body?.cancel().catch(() => null);
+    await pause(sbUrl, sbKey, r?.status === 429 ? MIN : 10 * MIN);
+    return { ok: false, status: r?.status ?? 503, body: null };
+  }
   const text = await r.text();
   let body: any = null;
   try { body = text ? JSON.parse(text) : null; } catch { body = null; }
@@ -461,6 +498,15 @@ Deno.serve(async (req: Request) => {
     // gets what the app has already found out, and the plane itself, which is free. A browser always says which site it is
     // on (Origin); the app never does. So pages kept from before this rule are covered as well.
     const site = !!req.headers.get("origin") || u.searchParams.get("free") === "1";
+    // how far through the month's paid looks we are, in steps only (50, 75, 90, 100), for the warning that goes to Oliver
+    if (u.searchParams.get("mode") === "budget") {
+      const sbUrl = (Deno.env.get("SUPABASE_URL") ?? "").replace(/\/$/, ""), sbKey = Deno.env.get("SUPABASE_SERVICE_ROLE_KEY") ?? "";
+      const n = await used(sbUrl, sbKey), cap = adbCap();
+      return json({ status: "budget", month: new Date().toISOString().slice(0, 7), step: step(n, cap), plan: cap, saving: saving(n, cap), paused: await paused(sbUrl, sbKey) });
+    }
+    // one address can't spend everybody's month; our own push sender, which asks for every phone, says who it is
+    const own0 = await passOk(req.headers.get("x-stayodds-own"));
+    const who = own0 ? null : (req.headers.get("x-forwarded-for") ?? "").split(",")[0].trim() || null;
     if (u.searchParams.get("mode") === "schedule") return await schedule(flight, u.searchParams.get("date"), pass, u.searchParams.get("fresh") === "1", site);
     if (u.searchParams.get("mode") === "route") {
       if (site) return json({ status: "estimate", reason: "app_only" });
@@ -583,10 +629,12 @@ Deno.serve(async (req: Request) => {
     const gateKnown = !!cached?.payload?.depart?.gate;
     // G with no gate yet: look again every 15 min until departure (Oliver 18 Dec, BA612: boarded with "Gate TBC"
     // because G looked once at 44 min out, before Heathrow had published it, and never again)
+    // the less there is left, the fewer paid looks; the free ones above carry on as always
+    const level = saving(await used(sbUrl, sbKey), adbCap()), every = againAfter(level);
     const gRetry = (window === "G" && gateKnown && !!cached && toGo <= 25 * MIN && Date.parse(cached.fetched_at) < departUtc - 25 * MIN) // the gate can change: one more look
-      || (window === "G" && !gateKnown && cached && now - Date.parse(cached.fetched_at) >= 15 * MIN)
+      || (window === "G" && !gateKnown && cached && now - Date.parse(cached.fetched_at) >= every)
       // at or past the timetable departure with no take-off yet (a delay): look again every 15 min until it leaves
-      || ((window === "H" || window === "D") && cached && !cached.payload?.depart?.runway && cached.payload?.flightStatus !== "active" && !air?.up && now - Date.parse(cached.fetched_at) >= 15 * MIN);
+      || ((window === "H" || window === "D") && cached && !cached.payload?.depart?.runway && cached.payload?.flightStatus !== "active" && !air?.up && now - Date.parse(cached.fetched_at) >= every);
     if (cached && !gRetry && !extra && (Date.parse(cached.fetched_at) >= windowStart || (window === "G" && gateKnown))) {
       return answer
         ? send({ status: "live", ...answer, fetchedAt: asOf })
@@ -594,6 +642,10 @@ Deno.serve(async (req: Request) => {
     }
     if (cached && cached.lookups >= 12) {
       return answer ? send({ status: "live", ...answer, fetchedAt: asOf }) : send({ status: "estimate", reason: "not_found" });
+    }
+
+    if ((!worthIt(window, level) && !(extra && level < 2)) || tooMany(who)) {
+      return answer ? send({ status: "live", ...answer, fetchedAt: asOf }) : send({ status: "estimate", reason: "cap_reached" });
     }
 
     const rawCap = Number(Deno.env.get("AVIATIONSTACK_MONTHLY_CAP") ?? "90");

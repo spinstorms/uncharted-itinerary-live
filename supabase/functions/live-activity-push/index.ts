@@ -14,8 +14,10 @@
 
 import { startSlots } from "./slots.ts";
 import { dataClockMove } from "./dataClock.ts";
+import { byFlight, inTurns, pages } from "./turns.ts";
 import { createClient } from "https://esm.sh/@supabase/supabase-js@2";
 import { facts, packed } from "../_shared/onboard.ts";
+import { makePass } from "../_shared/plus.ts";
 
 const CORS = {
   "Access-Control-Allow-Origin": "*",
@@ -68,6 +70,14 @@ type Row = {
 // Apple's 4 KB. A real change also lights the screen with a short alert. The phone needs no internet of its own.
 const hhmm = (iso: string | null | undefined) => (iso && iso.length >= 16 ? iso.slice(11, 16) : "");
 const isoMin = (x: string | null | undefined) => (x && x.length >= 16 ? Date.UTC(+x.slice(0, 4), +x.slice(5, 7) - 1, +x.slice(8, 10), +x.slice(11, 13), +x.slice(14, 16)) / MIN : null);
+let ownPass: { at: number; v: string } | null = null;
+/** says to flight-status that this is our own push sender, which asks for every phone from one address */
+async function ownHeader(): Promise<Record<string, string>> {
+  try {
+    if (!ownPass || Date.now() - ownPass.at > 30 * MIN) ownPass = { at: Date.now(), v: await makePass(Date.now() + 60 * MIN) };
+    return { "x-stayodds-own": ownPass.v };
+  } catch { return {}; }
+}
 async function refreshFromFlightData(row: Row): Promise<{ row: Row; alert?: { title: string; body: string }; changed?: boolean }> {
   const st = (row.state ?? {}) as Record<string, any>;
   // a flight without live updates (the paywall, off for now): its card keeps the timetable countdown
@@ -81,7 +91,7 @@ async function refreshFromFlightData(row: Row): Promise<{ row: Row; alert?: { ti
   let l: any = null;
   try {
     const u = `${base}/functions/v1/flight-status?flight=${flight}&date=${date}&departUtc=${encodeURIComponent(new Date(schedDep).toISOString())}${Number.isFinite(schedArr) ? `&arriveUtc=${encodeURIComponent(new Date(schedArr).toISOString())}` : ""}${/^[A-Z]{3}$/.test(String(st.fromCode ?? "")) && /^[A-Z]{3}$/.test(String(st.toCode ?? "")) ? `&from=${st.fromCode}&to=${st.toCode}` : ""}`;
-    const r = await fetch(u, { headers: { apikey: key, Authorization: `Bearer ${key}`, ...(typeof st.plusPass === "string" ? { "x-stayodds-pass": st.plusPass } : {}) } });
+    const r = await fetch(u, { headers: { apikey: key, Authorization: `Bearer ${key}`, ...(await ownHeader()), ...(typeof st.plusPass === "string" ? { "x-stayodds-pass": st.plusPass } : {}) } });
     const j = r.ok ? await r.json() : null;
     if (j?.status === "live") l = j;
   } catch { /* keep what we have */ }
@@ -227,7 +237,7 @@ async function pushAndroid(row: Row, alert?: { title: string; body: string }, pl
     method: "POST",
     headers: { authorization: `Bearer ${auth.token}`, "Content-Type": "application/json" },
     // high priority only when something changed (Android limits high-priority messages that show nothing)
-    body: JSON.stringify({ message: { token: row.token.slice(4), data, android: { priority: alert ? "high" : "normal", ttl: "600s" } } }),
+    body: JSON.stringify({ message: { token: row.token.slice(4), data, android: { priority: alert ? "high" : "normal", ttl: alert ? "3600s" : "600s" } } }),
   });
   if (r.status === 404 || r.status === 400) await db().from("live_activity_pushes").delete().eq("token", row.token);
   return r.status;
@@ -395,7 +405,7 @@ async function enrichFromStart(state: Record<string, any>, flightCode: unknown, 
   if (state.flightNumber && state.flightDate) return state;
   const code = typeof flightCode === "string" ? flightCode.trim() : "";
   if (!code) return state;
-  const { data } = await db().from("live_activity_pushes").select("state,depart_at,arrive_at").like("token", "start:%").limit(200);
+  const { data } = await db().from("live_activity_pushes").select("state,depart_at,arrive_at").like("token", "start:%").eq("state->payload->>flightCode", code).limit(200);
   const hit = ((data ?? []) as Row[]).find((r) => {
     const p = (r.state as any)?.payload;
     if (!p || String(p.flightCode ?? "").trim() !== code) return false;
@@ -526,21 +536,23 @@ Deno.serve(async (req) => {
     await db().from("live_activity_ticks").upsert({ id: 1, last_at: new Date(now).toISOString() });
     const jwt = await apnsJwt();
     if (!jwt) return json({ ok: false, reason: "APNs key not set" });
-    const { data, error } = await db().from("live_activity_pushes").select("*").limit(500);
-    if (error) return json({ error: error.message }, 500);
-    let sent = 0;
-    let started = 0;
+    // every card on show, and only the starts that are due: it used to take the first 500 rows of any kind, and phones past
+    // that heard nothing (31 Dec 2026)
+    const cards = await pages((a, b) => db().from("live_activity_pushes").select("*").not("token", "like", "start:%").order("token").range(a, b));
+    const due = await pages((a, b) => db().from("live_activity_pushes").select("*").like("token", "start:%").lte("target_at", new Date(now).toISOString()).order("token").range(a, b));
+    if (!cards || !due) return json({ error: "could not read the list" }, 500);
+    let sent = 0, started = 0, late = 0;
     const asked = new Map<string, Promise<unknown>>();
-    for (const row of (data ?? []) as Row[]) {
-      if (row.token.startsWith("start:")) {
-        // N137: due, and the flight hasn't landed yet
-        const due = Date.parse(row.target_at) <= now;
-        const over = (row.arrive_at ? Date.parse(row.arrive_at) : Date.parse(row.depart_at ?? row.target_at) + 3 * 60 * MIN) < now;
-        if (over) await db().from("live_activity_pushes").delete().eq("token", row.token);
-        else if ((row.state as any)?.kind === "sent") { /* already started; kept for register's look-up */ }
-        else if (due && (await pushStart(row, jwt).catch(() => 0)) === 200) started++;
-        continue;
-      }
+    const until = now + 120_000; // the next tick starts afresh, with the flights in another order
+    await inTurns(due, 10, async (row) => {
+      if (Date.now() > until) { late++; return; }
+      // N137: due, and the flight hasn't landed yet
+      const over = (row.arrive_at ? Date.parse(row.arrive_at) : Date.parse(row.depart_at ?? row.target_at) + 3 * 60 * MIN) < now;
+      if (over) await db().from("live_activity_pushes").delete().eq("token", row.token);
+      else if ((row.state as any)?.kind === "sent") { /* already started; kept for register's look-up */ }
+      else if ((await pushStart(row, jwt).catch(() => 0)) === 200) started++;
+    });
+    const one = async (row: Row) => {
       if (!(row.state as any)?.flightNumber && (row.state as any)?.flightCode) {
         const st = await enrichFromStart(row.state as Record<string, any>, (row.state as any).flightCode, row.depart_at ? Date.parse(row.depart_at) : null).catch(() => null);
         if (st && st.flightNumber) { await db().from("live_activity_pushes").update({ state: st }).eq("token", row.token); row.state = st; }
@@ -549,15 +561,20 @@ Deno.serve(async (req) => {
       const plane = await planeFacts(fresh.row, asked).catch(() => null);
       if (row.token.startsWith("fcm:")) {
         if ((await pushAndroid(fresh.row, fresh.alert, plane).catch(() => 0)) === 200) sent++;
-        continue;
+        return;
       }
       const s = await push(fresh.row, jwt, fresh.alert ?? (await boardingSoon(fresh.row)), plane).catch(() => 0);
       const wt = (fresh.row.state as Record<string, any>)?.widgetToken;
       // a moment after the card's push, so the card has drawn and saved its new times for the widgets
       if (fresh.changed && typeof wt === "string") { await new Promise((r) => setTimeout(r, 3000)); await pushWidgets(wt, jwt).catch(() => 0); }
       if (s === 200) sent++;
-    }
-    return json({ ok: true, flights: data?.length ?? 0, sent, started });
+    };
+    // ten flights at a time; phones on the same flight one after another, so the first one's look-up serves them all
+    await inTurns(byFlight(cards), 10, async (rows) => {
+      for (const row of rows) { if (Date.now() > until) { late++; continue; } await one(row).catch(() => null); }
+    });
+    if (late) console.error(`tick ran out of time: ${late} rows left for the next one`);
+    return json({ ok: true, flights: cards.length, sent, started, late });
   }
 
   return json({ error: "unknown action" }, 400);
