@@ -237,3 +237,5 @@ Compare in the share card layout shipped OTA (Mac Claude, 24 Dec)
 - 2026-12-30 15:26 · Claude Code (Mac) "app main": DONE, released: privacy/index.html (one line: the app asks adsb.lol for the plane you have open)
 
 - 2026-12-30 16:11 · Claude Code (Mac) "app main": DONE, released: flight-status (passes on the plane registration already in the same answer) and one privacy line
+
+- 2026-12-31 03:16 · Claude Code (Mac) "app main": CLAIMED: stayodds-src/app/index.html, stayodds-src/guide/index.html, scripts/build_press.py, data/i18n-manual/, assets/app-page/dec31/ (app page, guide and press page brought up to date)
