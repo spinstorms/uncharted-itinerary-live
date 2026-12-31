@@ -1,0 +1,17 @@
+name: Site and certificate watch
+on:
+  schedule:
+    - cron: "20 7 * * *"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: scripts/site_watch.sh
+          sparse-checkout-cone-mode: false
+      - run: bash scripts/site_watch.sh
