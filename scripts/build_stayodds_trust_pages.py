@@ -204,7 +204,7 @@ PAGES: dict[str, dict[str, str]] = {
       <section class="so-trust-hero">
         <span class="so-trust-kicker">Privacy Policy</span>
         <h1>StayOdds Privacy &amp; Cookie Policy</h1>
-        <p>Effective date: 25 December 2026 &bull; Applies to <strong>stayodds.com</strong> and the <strong>StayOdds app</strong> (operated by The Uncharted Itinerary).</p>
+        <p>Effective date: 31 December 2026 &bull; Applies to <strong>stayodds.com</strong> and the <strong>StayOdds app</strong> (operated by The Uncharted Itinerary).</p>
       </section>
 
       <section class="so-trust-card">
