@@ -87,7 +87,7 @@ TILES = [
     ("compare", "compare-ios", "compare-and", "Which hotel wins?", "Two or three, side by side"),
     ("best-month", "month-ios", "month-and", "The best month", "Weather and prices through the year"),
     ("trips", "trip-ios", "trip-and", "The whole trip", "Hotels and flights in one place"),
-    ("flightboard", "board-ios", "board-and", "A board on your tray", "Stand a foldable half open"),
+    ("flightboard", "board-ios", "board-and", "A board on your tray", "Stand a foldable like a tent"),
     ("taxicard", "taxi", "taxi", "Show the driver", "The address in their language"),
     ("passport", "passport-ios", "passport", "Your Passport", "Every flight and stay"),
 ]
@@ -127,10 +127,10 @@ FEATURES = [
     ("Price watch on booked stays", "StayOdds tells you when the hotel you've booked is cheaper than what you paid."),
     ("Price-drop alerts", "Switch on an alert under any live price and StayOdds tells you when it falls for your dates."),
     ("Weather for the whole trip", "A page for each stop like Apple Weather: the forecast hour by hour, the sea, air quality, sunshine and golden hour, or the usual weather for dates further off."),
-    ("Everywhere you are", "Home Screen, Lock Screen, StandBy and CarPlay widgets (or describe your own), Apple Watch app and complications, Siri, Messages, iPad, Mac, Android phones and tablets, Wear OS watches (from 1.6.9), and foldables: iPhone Duo and Android foldables (Galaxy Z Fold, Pixel Fold and others). 12 languages."),
+    ("Everywhere you are", "Home Screen, Lock Screen, StandBy and CarPlay widgets (or describe your own), Apple Watch app and complications, Siri, Messages, iPad, Mac, Android phones and tablets, Wear OS watches, and foldables: iPhone Duo and Android foldables (Galaxy Z Fold, Pixel Fold and others). 12 languages."),
     ("Taxi card and bedside clock", "The taxi card shows the driver your hotel's name and street in the local script, Thai for example. At night, stand a foldable half open for a dim amber clock with the sunrise time and tomorrow's weather."),
     ("Live flights", "Flights draw along a realistic route with boarding-pass cards, local and home times, and a Live Activity on the Lock Screen, Dynamic Island and Apple Watch (live notification on Android). Every flight sits on one Flights screen with the weather where you land, and a Family tab follows other people's flights."),
-    ("A flight board that uses the hinge", "Half-open a foldable such as iPhone Duo or an Android foldable (Galaxy Z Fold, Pixel Fold and others) on a flight day for a full-screen flight board with your hotel in it. The map stays on your plane, then zooms to the airport and your hotel after landing, with the hotel's StayOdds %, the drive time and your baggage belt. In the air, open the phone wider to see where the plane will be later."),
+    ("A flight board that uses the hinge", "Stand a foldable such as iPhone Duo or an Android foldable (Galaxy Z Fold, Pixel Fold and others) up like a tent on a flight day for a full-screen flight board with your hotel in it. The map stays on your plane, then zooms to the airport and your hotel after landing, with the hotel's StayOdds %, the drive time and your baggage belt. In the air, open the phone wider to see where the plane will be later."),
     ("Made by travellers", "From The Uncharted Itinerary, the luxury hotel YouTube channel: our own hotel films are linked to each score, and we say where we disagree with guests."),
 ]
 
@@ -138,7 +138,12 @@ FEATURES = [
 # from "soon" at the same time)
 LIVE_146 = True
 
-NEW_DEC = [  # late December 2026 (1.7.x), newest first
+NEW_DEC = [  # late December 2026, newest first
+    ("The plane itself, live", "While a flight is in the air, its page shows how high and how fast the plane is going, the wind around it and the country below. The figures come from volunteers' receivers on the ground, so there are gaps over oceans."),
+    ("A new Apple Watch app", "Big buttons and one thing on each screen: the countdown, then the gate in very large numbers, then the time left in the air."),
+    ("Folding phones, in every position", "Half open an iPhone Duo or an Android foldable like a laptop and every page splits at the fold. Stand it up like a tent and it becomes a flight board."),
+    ("Past flights", "Add a flight you have already flown by its number, and it goes straight into your Passport."),
+    ("Press and hold", "Hold the flight on Home to archive or delete it."),
     ("Hotels in pictures", "A hotel page opens with big photos for our stay, prices, weather, reviews and what is nearby. A tap opens the detail behind each one, on every phone, folded or open, and on iPad."),
     ("Type any flight number", "The list behind the search holds about 360,000 flight numbers from more than 800 airlines and is refreshed every day. If a number isn't there, StayOdds asks where you fly from and to."),
     ("Every review at a glance", "A hotel's page puts its scores side by side: our own filmed stay, guests, critics, and awards from the MICHELIN Guide, Forbes Travel Guide, LA LISTE, The World's 50 Best Hotels and Travel + Leisure."),
@@ -169,7 +174,7 @@ NEW_146 = [
 ]
 
 NEW_UPDATE = [
-    ("Out on Android", "StayOdds is out on Google Play for Android phones, tablets and foldables, with home screen widgets, live flight notifications, Google Wallet passes and the flight board on Android foldables (Galaxy Z Fold, Pixel Fold and others). Version 1.6.9, out now, adds StayOdds for Wear OS: your next flight, trip countdown and hotels on your watch, with 7 Tiles and 12 watch face complications."),
+    ("Out on Android", "StayOdds is out on Google Play for Android phones, tablets and foldables, with home screen widgets, live flight notifications, Google Wallet passes and the flight board on Android foldables (Galaxy Z Fold, Pixel Fold and others). StayOdds for Wear OS adds your next flight, trip countdown and hotels on your watch, with 7 Tiles and 12 watch face complications."),
     ("Top score today", "Each time you open StayOdds, a different top-scoring hotel greets you with its photo and its score counting up while the app loads."),
     ("Easier for everyone", "Clearer VoiceOver and TalkBack labels, text that grows with your text size setting, and calmer screens when Reduce Motion is on."),
     ("Prices for your dates, on the map and in search", "Pick your dates and every hotel on the map shows its live price a night, on its pin and its card, with the total for the stay. Filter to the hotels under a price, and see the same prices on search results. In Bangkok for 23 to 27 December, Capella scores 92% at £3,487 a night, and the Bangkok Marriott Hotel The Surawongse scores 95% at £197. Looking at Rovaniemi for 18 to 20 December, it showed that only 3 of 9 hotels had rooms left, from £664 a night. Out now on every version through an in-app update."),
@@ -267,6 +272,11 @@ SHOTS_141 = [  # iPhone Duo captures, 14 Dec 2026, in Apple's official iPhone Du
 ]
 
 CHANGES = [  # one list, newest first, with the version each arrived in
+    ("Update", "The plane itself, live", "the flight page shows the plane's height, speed and wind, and the country below it, from volunteers' receivers on the ground"),
+    ("Update", "Flights you have already flown", "add one by its number and it goes straight into the Passport"),
+    ("Update", "Press and hold a flight on Home", "archive it or delete it without opening it"),
+    ("Update", "Every page splits at the fold", "half open a folding phone like a laptop and the picture stands up while the controls lie flat. Stood up like a tent, it is a flight board"),
+    ("Update", "Data saving", "smaller photos and less loading on roaming or slow Wi-Fi"),
     ("1.8.9", "A new Apple Watch app", "big buttons, one thing on each screen, the gate in very large letters, and a delay you can change or cancel"),
     ("1.6.9", "Android 1.6.9 and Wear OS, out on Google Play", "the Wear OS watch app with 12 complications and 7 Tiles, a comparison map widget, and Google Wallet passes added without leaving the app"),
     ("Update", "Reviews, colours and weather", "scores side by side with award logos, one meaning for each colour by day and by night, the best months marked, places near each hotel and deals in pictures"),
@@ -302,13 +312,13 @@ NEW_SHOTS = [  # iPhone Duo captures, 11 Dec 2026, in Apple's official iPhone Du
 ]
 
 SHOTS_NEXT = [  # 29 Dec 2026, newest design (1.8.2), real flight in the air; made by stayscore-app press-kit-apple/make_press_shots.py
-    ("01-home.webp", "Home in Quick view: hotels, flights and trips"),
-    ("02-live-flight.webp", "TG910 from Bangkok to London, in the air"),
-    ("03-hotel.webp", "W Maldives with its 94% StayOdds score"),
+    ("../dec31/01-home.webp", "Home: the flight in the air, the score of the day and a price"),
+    ("../dec31/02-flight.webp", "BA15 from London to Singapore, in the air"),
+    ("../dec31/03-hotel.webp", "W Maldives with its 94% StayOdds score"),
     ("04-weather.webp", "W Maldives in March, with the best months in colour"),
-    ("05-compare.webp", "Two hotels on one map, with both scores"),
+    ("../dec31/05-compare.webp", "Two Koh Samui hotels, side by side"),
     ("06-prices.webp", "Where hotels cost least in January"),
-    ("07-top-10.webp", "The StayOdds Top 10"),
+    ("../dec31/07-awards.webp", "Every MICHELIN three Key hotel, in order of guest score"),
     ("08-explore.webp", "Explore: hotels with their scores"),
     ("09-trip.webp", "A trip through Asia and the Maldives, flights included"),
     ("10-passport.webp", "The passport: every flight and stay"),
@@ -344,7 +354,7 @@ SHOTS_NEXT_BIG = [
     ("android-live.webp", 600, 1133, "Android phone: a flight in the air"),
     ("android-trip.webp", 600, 1133, "Android phone: a trip"),
 ]
-SHOTS_WIDE = [("duo-open-live.webp", "iPhone Duo open: a flight in the air"), ("duo-open-hotel.webp", "iPhone Duo open: W Maldives"), ("duo-open-ex.webp", "iPhone Duo open: Explore"),
+SHOTS_WIDE = [("../dec31/duo-flight.webp", "iPhone Duo open: a flight in the air"), ("../dec31/duo-hotel.webp", "iPhone Duo open: W Maldives"), ("../dec31/duo-home.webp", "iPhone Duo open: Home"), ("../dec31/duo-cmp.webp", "iPhone Duo open: two hotels compared"), ("duo-open-ex.webp", "iPhone Duo open: Explore"),
               ("duo-open-board.webp", "iPhone Duo half open: the flight board"),
               ("ipad-home.webp", "iPad: Home"), ("ipad-hotel.webp", "iPad: W Maldives"), ("ipad-live.webp", "iPad: a flight in the air")]
 
@@ -418,7 +428,7 @@ def write_press(dist: Path, hotels: list[dict[str, Any]], template: str) -> list
         "<h2>On iPhone</h2>"
         f'<div class="pk-store">{"".join(f"<img src=/assets/app-page/store-next/{f}?v=6 width=720 height=1564 loading=lazy alt=\"{esc(c)}\">" for f, c in SHOTS_NEXT)}</div>'
         "<h2 id=\"watch\">The new Apple Watch app</h2>"
-        '<p class="pk-note" style="margin-bottom:16px">Out now, in StayOdds 1.8.9. It has big buttons and shows one thing on each screen: the countdown, then your gate in very large letters, then the time left in the air. Hotels near you come up one at a time, each on its own photo.</p>' + _guide(GUIDE_WATCH) +
+        '<p class="pk-note" style="margin-bottom:16px">Out now on the App Store. It has big buttons and shows one thing on each screen: the countdown, then your gate in very large letters, then the time left in the air. Hotels near you come up one at a time, each on its own photo.</p>' + _guide(GUIDE_WATCH) +
         "<h2>Lock Screen and widgets</h2>" + _guide(GUIDE_SCREENS) +
         "<h2 id=\"carplay\">In CarPlay and on the Mac</h2>" + _guide(GUIDE_CAR) +
         "<h2>More on iPhone</h2>" + _guide(GUIDE_MORE) +
@@ -441,13 +451,13 @@ def write_press(dist: Path, hotels: list[dict[str, Any]], template: str) -> list
         'Open the app and take the six-step tour. For a trip to look at, open <b>Settings › Help, tour and contact › Demo and try-outs</b> and show the <b>demo trip</b> (Grand Asia &amp; Maldives), which comes with its flights. '
         'Tap the plane on the map for every flight on a globe (a map on Android), open any hotel to see <b>how its score was made</b>, and use the same Settings page '
         'to play the <b>demo flight</b> on your Lock Screen and Dynamic Island (in your notifications on Android). Hide the demo there any time, or bring it back.')
-        + _row("New this month", "<p>StayOdds got simpler and learned about weather and prices. The app needs iOS 16.4 or newer; the Apple Intelligence features need an iPhone 15 Pro or newer.</p>" + _list(NEW_DEC))
+        + _row("New this month", "<p>StayOdds now shows the plane itself in the air, and it got simpler. The app needs iOS 16.4 or newer; the Apple Intelligence features need an iPhone 15 Pro or newer.</p>" + _list(NEW_DEC))
         + _row("Every feature", _list([(t.replace("{n:,}", f"{n // 1000:,},000"), d) for t, d in FEATURES]))
         + _row("A real example: £364 less for the same dates",
         'Luxury hotel prices move by hundreds of pounds from one week to the next, and the rate with breakfast included is sometimes cheaper than the room on its own. Finding that means checking every date on two sites. '
         '<b>Rate Scout</b> does the checking: on 9 December 2026 it found 4 nights at Four Seasons Resort Koh Samui (20 to 24 January 2027) at £7,349 on the WhataHotel! VIP perks rate with breakfast, £364 less than the standard rate of £7,713 for the same dates. '
         '<b>Ask StayOdds</b> runs on the phone with Apple Intelligence on iPhone 15 Pro and newer, and Gemini Nano on recent Pixel and Galaxy phones, so it is free and private. <a href="/rate-scout/">How Rate Scout works</a>')
-        + _row("Out on Android", "<p>Free on Google Play since 17 December 2026, for Android phones, tablets and foldables. StayOdds 1.6.9 is out now, with the Wear OS watch app: trips, flights, hotels near you, a taxi card, a bedside clock, Tiles and watch-face complications. The phone pictures here show a Pixel 10 Pro Fold, folded, and the watch is a Google Pixel Watch 5.</p>" + _list(NEW_UPDATE))
+        + _row("Out on Android", "<p>Free on Google Play since 17 December 2026, for Android phones, tablets and foldables. The Wear OS watch app comes with it: trips, flights, hotels near you, a taxi card, a bedside clock, Tiles and watch-face complications. The phone pictures here show a Pixel 10 Pro Fold, folded, and the watch is a Google Pixel Watch 5.</p>" + _list(NEW_UPDATE))
         + _row("Earlier this month, in 1.4.6", _list(NEW_146))
         + _row("Every version", f'<ul class="pk-changes">{"".join(f"<li><span>{esc(v)}</span><b>{esc(t)}:</b> {esc(d)}.</li>" for v, t, d in CHANGES)}</ul>') +
         '<h2 id="downloads">Downloads</h2>'
