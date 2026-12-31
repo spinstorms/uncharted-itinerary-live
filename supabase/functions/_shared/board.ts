@@ -181,6 +181,9 @@ async function amsterdamBoard(dir: "D" | "A", now: number): Promise<any[]> {
   return got.filter((f) => (!f.mainFlight || f.mainFlight === f.flightName) && !["F", "H", "M"].includes(f.serviceType));
 }
 
+/** airlines that only carry freight: some airports list them with everyone else */
+const CARGO = /^(CV|C8|5X|FX|5Y|QY|3S|RU|D0|M6|PO|K4|7L|KZ|MP|GTI|UPS|FDX|CLX|BCS|DHK|TAY|3V|GEC)\d/;
+
 /** on time is counted from leaving the stand. Tel Aviv and Taiwan do not say whether theirs is that or take-off, a quarter of an hour later */
 const OFF_STAND = (code: string) => code !== "TLV" && code !== "TPE" && !TAIWAN.has(code);
 export const hasBoard = (code: string) => !OFF.has(code) && !!feed(code);
@@ -191,13 +194,10 @@ export async function board(code: string, now = Date.now()): Promise<Board | nul
   const both = await Promise.all((["D", "A"] as const).map(async (dir) => {
     const list = await f.ask(dir, now);
     listed += Array.isArray(list) ? list.length : 0;
-    return fold((Array.isArray(list) ? list : []).map((r) => { try { return f.one(r, dir, now); } catch { return null; } }).filter((o): o is One => !!o?.f));
+    return fold((Array.isArray(list) ? list : []).map((r) => { try { return f.one(r, dir, now); } catch { return null; } }).filter((o): o is One => !!o?.f && !CARGO.test(o.f)));
   }));
   const out = { code, by: f.by, url: f.url, zone: f.zone, at: now, D: pick(both[0], now), A: pick(both[1], now), left: OFF_STAND(code) ? onTime(both[0], now, f.zone) : undefined };
   // a small airport with nothing left today is still a board; a list that came back with nothing at all is not (Norway's and
   // Finland's lists fail out loud, so an empty one from them is true)
   return listed || NORWAY.has(code) || FINLAND.has(code) ? out : null;
 }
-/** the first row as the airport sends it, to check the names of its fields while building */
-export async function firstRow(code: string): Promise<unknown> {
-  const f = feed(code); return f ? [(await f.ask("D", Date.now()))[0], (await f.ask("A", Date.now()))[0]] : null; }
