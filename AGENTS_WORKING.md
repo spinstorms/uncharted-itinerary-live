@@ -15,6 +15,8 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 ## Now
 
+- 2026-12-31 05:05 · Claude Code (Mac) "app main": DONE, files free: newest pictures on /guide, /press and /app (stayodds-src/guide, stayodds-src/app, scripts/build_press.py, assets/app-page, assets/press, 3 captions in data/i18n-manual)
+
 - 2026-12-30 22:43 · Claude Code (Mac) "app main": DONE, released: live flight share page redesign (Oliver chose B): stayodds-src/flight/index.html, assets/flight/page.js, globe.js, words.json
 
 - 2026-12-30 · Claude Code (Mac) "press emails": DONE, files free: the new Apple Watch app (1.8.9) on /press, /guide and /app (assets/app-page/guide-182/aw-*, watch-ultra.webp, tiles/watch.webp, press ZIP)

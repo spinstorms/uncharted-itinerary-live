@@ -95,7 +95,7 @@ TILES = [
 
 def _tile(t: tuple[str, ...]) -> str:
     i, ios, android, name, line = t
-    img = lambda f, c: f'<img class="{c}" src="/assets/app-page/tiles/{f}.webp?v=7" width="960" height="768" loading="lazy" alt="">'
+    img = lambda f, c: f'<img class="{c}" src="/assets/app-page/tiles/{f}.webp?v=8" width="960" height="768" loading="lazy" alt="">'
     return f'<a class="pk-tile" href="/guide/#{i}">{img(ios, "i")}{img(android, "a")}<span><b>{esc(name)}</b>{esc(line)}</span></a>'
 
 
@@ -110,7 +110,7 @@ def _row(title: str, inner: str) -> str:
 def _shots(folder: str, rows: list[tuple[str, str]], full: bool = True) -> str:
     out = []
     for f, c in rows:
-        fig = f'<img src="/assets/app-page/{folder}/{f}?v=6" loading="lazy" alt="{esc(c)}"><figcaption>{esc(c)}</figcaption>'
+        fig = f'<img src="/assets/app-page/{folder}/{f}?v=7" loading="lazy" alt="{esc(c)}"><figcaption>{esc(c)}</figcaption>'
         out.append(f'<figure><a href="/assets/app-page/{folder}/full/{f[:-5]}.jpg" target="_blank" rel="noopener">{fig}</a></figure>' if full else f"<figure>{fig}</figure>")
     return f'<div class="pk-store">{"".join(out)}</div>'
 
@@ -194,7 +194,7 @@ SHOTS_ANDROID = [  # StayOdds 1.4.9 captures, 18 Dec 2026, Pixel 10 and Pixel 10
     ("pixel10-flights.webp", 600, 1165, "Pixel 10: London to Bangkok on the Flights map"),
     ("pixel10-compare.webp", 600, 1165, "Pixel 10: head to head, TA'AKTANA against The St. Regis Bali"),
     ("fold-open-hotel.webp", 1200, 1230, "Pixel 10 Pro Fold open: Fairmont Windsor Park as a two-page spread"),
-    ("fold-half-open-flight-board.webp", 1200, 1230, "Pixel 10 Pro Fold half open: the flight board on the way to Bangkok"),
+    ("fold-half-open-flight-board.webp", 1200, 1230, "Pixel Fold: the flight board on the way to Mexico City"),
     ("fold-open-home.webp", 1200, 1230, "Pixel 10 Pro Fold open: Home with the trip map and hotels near you"),
     ("fold-open-trip.webp", 1200, 1230, "Pixel 10 Pro Fold open: a trip beside the map"),
     ("fold-folded-hotel.webp", 600, 1122, "Pixel 10 Pro Fold folded: Capella Bangkok on the outer screen"),
@@ -326,26 +326,26 @@ SHOTS_NEXT = [  # 29 Dec 2026, newest design (1.8.2), real flight in the air; ma
     ("12-vote.webp", "A hotel vote in Messages"),
     ("13-look-around.webp", "The Savoy: Look Around at the hotel's entrance"),
 ]
-SHOTS_PLAY = [  # the Google Play set, 28 Dec 2026; made by stayscore-app press-kit-android/make_press_heroes.py
+SHOTS_PLAY = [  # the Android posters, 31 Dec 2026; made by stayscore-app press-kit-android/make_press_heroes.py
     ("play-01-home.webp", "Android: Home, with a flight in the air, hotels and trips"),
-    ("play-02-live.webp", "Android: QF1 from Singapore to London, live over India"),
-    ("play-03-hotel.webp", "Android: W Koh Samui with its 88% StayOdds score"),
+    ("play-02-live.webp", "Android: a flight from London to Mexico City, live on the map"),
+    ("play-03-hotel.webp", "Android: W Maldives with its 94% StayOdds score"),
     ("play-04-cmp.webp", "Android: two Koh Samui hotels on one map"),
     ("play-05-cheap.webp", "Android: where hotels cost least in January"),
-    ("play-06-top.webp", "Android: the MICHELIN three-Key hotels"),
-    ("play-07-ex.webp", "Android: searching the Maldives"),
+    ("play-06-top.webp", "Android: the StayOdds Top 10"),
+    ("play-07-ex.webp", "Android: Explore, hotels with their scores"),
     ("play-08-trip.webp", "Android: a trip through Asia and the Maldives, flights included"),
 ]
 # The top picture is one iPhone and one Android phone. Someone on a phone sees their own kind, and /press/?p=and (the link in
 # the Android press emails) shows Android first on any device.
 PHONE_JS = """<script>(function(){var q=new URLSearchParams(location.search).get('p'),u=navigator.userAgent,p=q==='and'||q==='ios'?q:location.hash==='#android'||/Android/i.test(u)?'and':/iPhone|iPad/i.test(u)?'ios':'';
 if(!p)return;document.documentElement.classList.add('pk-'+p+'-first');var h=document.getElementById('pk-hero');
-h.src=p==='and'?'/assets/press/stayodds-press-hero-android.webp?v=1':'/assets/press/stayodds-press-hero.webp?v=5';
-h.alt=p==='and'?'StayOdds on an open Pixel Fold and a Pixel phone: a Qantas flight live over India, and W Koh Samui with its 88% score':'StayOdds on two iPhones: a Thai Airways flight from Bangkok to London, and W Maldives with its 94% score'})()</script>"""
+h.src=p==='and'?'/assets/press/stayodds-press-hero-android.webp?v=2':'/assets/press/stayodds-press-hero.webp?v=6';
+h.alt=p==='and'?'StayOdds on an open Pixel Fold and a Pixel phone: a flight from London to Mexico City, live on the map, and W Maldives with its 94% score':'StayOdds on two iPhones: a British Airways flight from London to Singapore, and W Maldives with its 94% score'})()</script>"""
 SHOTS_NEXT_BIG = [
     ("fold-live.webp", 1200, 1230, "Open Pixel Fold: a flight in the air beside its map"),
     ("fold-hotel.webp", 1200, 1230, "Open Pixel Fold: W Maldives in photo tiles"),
-    ("fold-ex.webp", 1200, 1230, "Open Pixel Fold: searching the Maldives"),
+    ("fold-ex.webp", 1200, 1230, "Open Pixel Fold: what kind of stay do you want?"),
     ("fold-trip.webp", 1200, 1230, "Open Pixel Fold: a trip beside its map"),
     ("fold-cmp.webp", 1200, 1230, "Open Pixel Fold: two hotels, and where they are"),
     ("fold-top.webp", 1200, 1230, "Open Pixel Fold: the StayOdds Top 10"),
@@ -354,8 +354,8 @@ SHOTS_NEXT_BIG = [
     ("android-live.webp", 600, 1133, "Android phone: a flight in the air"),
     ("android-trip.webp", 600, 1133, "Android phone: a trip"),
 ]
-SHOTS_WIDE = [("../dec31/duo-flight.webp", "iPhone Duo open: a flight in the air"), ("../dec31/duo-hotel.webp", "iPhone Duo open: W Maldives"), ("../dec31/duo-home.webp", "iPhone Duo open: Home"), ("../dec31/duo-cmp.webp", "iPhone Duo open: two hotels compared"), ("duo-open-ex.webp", "iPhone Duo open: Explore"),
-              ("duo-open-board.webp", "iPhone Duo half open: the flight board"),
+SHOTS_WIDE = [("../dec31/duo-flight.webp", "iPhone Duo open: a flight in the air"), ("../dec31/duo-hotel.webp", "iPhone Duo open: W Maldives"), ("../dec31/duo-home.webp", "iPhone Duo open: Home"), ("../dec31/duo-cmp.webp", "iPhone Duo open: two hotels compared"), ("duo-ex.webp", "iPhone Duo open: Explore"),
+              ("duo-board.webp", "iPhone Duo: the flight board"),
               ("ipad-home.webp", "iPad: Home"), ("ipad-hotel.webp", "iPad: W Maldives"), ("ipad-live.webp", "iPad: a flight in the air")]
 
 
@@ -414,7 +414,7 @@ def write_press(dist: Path, hotels: list[dict[str, Any]], template: str) -> list
         '<main><div class="al-wrap pk-wrap"><div class="al-eyebrow">Press kit</div>'
         "<h1>StayOdds: Hotel + Flight Tracker</h1>"
         '<p class="pk-lead">One honest score for every luxury hotel, and your flight live on a map. Free on iPhone and Android.</p>'
-        '<div class="pk-hero"><img id="pk-hero" src="/assets/press/stayodds-press-hero-both.webp?v=2" width="1920" height="823" alt="StayOdds on an iPhone and an Android phone: a flight live on the map, and a hotel with its score"></div>'
+        '<div class="pk-hero"><img id="pk-hero" src="/assets/press/stayodds-press-hero-both.webp?v=3" width="1920" height="823" alt="StayOdds on an iPhone and an Android phone: a flight live on the map, and a hotel with its score"></div>'
         + PHONE_JS +
         '<div class="pk-dl" style="margin:0 0 14px">'
         f'<a class="solid" href="{APP_STORE}" target="_blank" rel="noopener">Download on the App Store</a>'
@@ -464,12 +464,11 @@ def write_press(dist: Path, hotels: list[dict[str, Any]], template: str) -> list
         '<div class="pk-dl">'
         '<a href="/assets/press/stayodds-banner-2400.jpg?v=3" target="_blank" rel="noopener">Banner (2400×1029 JPG)</a>'
         '<a href="/assets/press/stayodds-banner-android-2400.jpg" target="_blank" rel="noopener">Android banner (2400×1029 JPG)</a>'
-        '<a href="/assets/press/stayodds-iphone-screenshots.zip" download>iPhone screenshots (full size, ZIP)</a>'
-        '<a href="/assets/press/stayodds-ipad-screenshots.zip" download>iPad screenshots (full size, ZIP)</a>'
-        '<a href="/assets/press/stayodds-duo-screenshots.zip" download>iPhone Duo screenshots (full size, ZIP)</a>'
+        '<a href="/assets/press/stayodds-iphone-screenshots.zip?v=2" download>iPhone screenshots (full size, ZIP)</a>'
+        '<a href="/assets/press/stayodds-ipad-screenshots.zip?v=2" download>iPad screenshots (full size, ZIP)</a>'
+        '<a href="/assets/press/stayodds-duo-screenshots.zip?v=2" download>iPhone Duo screenshots (full size, ZIP)</a>'
         '<a href="/assets/press/stayodds-more-apple-screenshots.zip?v=2" download>Apple Watch, CarPlay, Mac and widget screenshots (full size, ZIP)</a>'
-        '<a href="https://github.com/spinstorms/stayscore-app/tree/8c466bc111e533c6cbffce09516c181b82b7c892/promo-artwork/play-next/phone" target="_blank" rel="noopener">Android screenshots (full size)</a>'
-        '<a href="https://github.com/spinstorms/stayscore-app/tree/8c466bc111e533c6cbffce09516c181b82b7c892/promo-artwork/play-next/foldable" target="_blank" rel="noopener">Android foldable screenshots (full size)</a>'
+        '<a href="/assets/press/stayodds-android-screenshots.zip" download>Android phone and foldable screenshots (full size, ZIP)</a>'
         f'<a href="{RAW}/youtube/stayodds-app-qr.png" target="_blank" rel="noopener">App QR code</a>'
         '<a href="/assets/stayodds-logo.png" target="_blank" rel="noopener">Logo (PNG)</a></div>'
         '<div class="pk-end"><div><h2>About us</h2>'
