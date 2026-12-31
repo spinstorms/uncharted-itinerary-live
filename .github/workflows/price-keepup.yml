@@ -7,6 +7,11 @@ on:
   schedule:
     - cron: "20 1 * * *"
   workflow_dispatch:
+    inputs:
+      missing:
+        description: "Only the hotels with no prices yet, all of them now"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -19,7 +24,7 @@ concurrency:
 jobs:
   ask:
     runs-on: ubuntu-latest
-    timeout-minutes: 75
+    timeout-minutes: 110
     strategy:
       fail-fast: false
       matrix:
@@ -31,9 +36,16 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: python3 -u scripts/price_keepup.py ${{ matrix.source }} ${{ matrix.source }}.json
+      - if: ${{ !inputs.missing }}
+        run: python3 -u scripts/price_keepup.py ${{ matrix.source }} ${{ matrix.source }}.json
         env:
           NUITEE_API_KEY: ${{ matrix.source == 'feed' && secrets.NUITEE_API_KEY || '' }}
+      - if: ${{ matrix.source == 'feed' }}
+        run: python3 -u scripts/price_keepup.py gaps feed.json ${{ inputs.missing && 'all' || '' }}
+        env:
+          NUITEE_API_KEY: ${{ secrets.NUITEE_API_KEY }}
+      - if: ${{ inputs.missing && matrix.source == 'partner' }}
+        run: python3 -u scripts/price_keepup.py partner partner.json all
       - uses: actions/upload-artifact@v4
         if: always()
         with:

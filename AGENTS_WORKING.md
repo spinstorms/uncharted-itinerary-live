@@ -253,3 +253,5 @@ Compare in the share card layout shipped OTA (Mac Claude, 24 Dec)
 
 - 2026-12-31 15:28 · Claude Code (Mac) "app main": DONE, released: supabase/functions/airport-board, _shared/board.ts, board.test.ts (which flights left late, for the late plane warning)
 - 2026-12-31 17:28 · Claude Code (Mac) "app main": DONE, released: data/airport-maps/ (new, drawn from OpenStreetMap), scripts/build_stayodds_domain.py (copies them), privacy/index.html (Apple Watch line)
+
+- 2026-12-31 23:57 · Claude Code (Mac) "app main": CLAIMED: scripts/price_keepup.py, .github/workflows/price-keepup.yml, data/price-*.json, data/booking-price*.json (missing hotel prices)

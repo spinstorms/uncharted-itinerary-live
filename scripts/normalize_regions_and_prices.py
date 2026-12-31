@@ -274,7 +274,7 @@ def normalize_regions(sb_url: str, sb_key: str, props: list[dict[str, Any]]) -> 
     print(f"Normalized {len(changes)} region records cleanly!")
 
 
-def fetch_liteapi_batch(hotel_ids: list[str], checkin: str, checkout: str, api_key: str) -> dict[str, int]:
+def fetch_liteapi_batch(hotel_ids: list[str], checkin: str, checkout: str, api_key: str, nights: int = 2) -> dict[str, int]:
     payload = json.dumps(
         {
             "hotelIds": hotel_ids,
@@ -332,8 +332,8 @@ def fetch_liteapi_batch(hotel_ids: list[str], checkin: str, checkout: str, api_k
                     except Exception:
                         pass
             if totals:
-                # 2-night benchmark window -> indicative nightly rate rounded to nearest £5
-                per_night = min(totals) / 2.0
+                # a two-night stay unless told otherwise -> indicative nightly rate rounded to nearest £5
+                per_night = min(totals) / nights
                 rounded = max(50, int(round(per_night / 5.0) * 5))
                 out[hid] = rounded
     except Exception as e:
