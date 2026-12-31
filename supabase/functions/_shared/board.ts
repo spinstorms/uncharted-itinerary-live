@@ -10,7 +10,7 @@ export type Row = {
   /** a new time */ e?: string; /** left, or landed */ d?: string; /** gate */ g?: string; /** terminal */ t?: string; /** belt */ b?: string; /** cancelled */ x?: 1;
   /** other airlines' numbers for the same plane */ n?: string[];
 };
-export type Board = { code: string; by: string; url: string; zone: string; /** when this was read */ at: number; D: Row[]; A: Row[]; /** of today's flights that have left: how many, and how many within 15 minutes */ left?: [number, number] };
+export type Board = { code: string; by: string; url: string; zone: string; /** when this was read */ at: number; D: Row[]; A: Row[]; /** of today's flights that have left: how many, and how many within 15 minutes */ left?: [number, number]; /** flights that left late and are off the board by now: a plane that stops on the way will be late at its next airport too */ late?: Row[] };
 /** one flight as its airport lists it: its number, when it is due, the other airport, and what the airport says about it */
 type One = { f: string; due: number; to?: string; n?: string[]; says: Says | null; /** a partner airline's number for somebody else's plane */ partner?: boolean };
 
@@ -42,6 +42,14 @@ export function pick(list: One[], now: number, ahead = 14 * HOUR, most = 260): R
     .filter((o) => { const k = `${o.f} ${o.due}`; return seen.has(k) ? false : (seen.add(k), true); })
     .map(rowOf).filter((r): r is Row => !!r).slice(0, most)
     .map((r) => JSON.parse(JSON.stringify(r, (_k, v) => (Array.isArray(v) && !v.length && _k === "n" ? undefined : v))));
+}
+/** flights that left 20 minutes late or more, from one to sixteen hours ago */
+export function leftLate(list: One[], now: number): Row[] {
+  return list.filter((o) => {
+    if (!o.says?.done || !o.says.scheduled || !Number.isFinite(o.due)) return false;
+    const by = Date.parse(`${o.says.done}Z`) - Date.parse(`${o.says.scheduled}Z`), at = o.due + by;
+    return by >= 20 * MIN && at <= now - HOUR && at > now - 16 * HOUR;
+  }).sort((a, b) => a.due - b.due).slice(0, 150).map((o) => ({ f: o.f, to: o.to, s: o.says!.scheduled!, d: o.says!.done }));
 }
 /** today's flights that have really left: how many, and how many within 15 minutes of the timetable */
 export function onTime(list: One[], now: number, zone: string): [number, number] | undefined {
@@ -196,7 +204,7 @@ export async function board(code: string, now = Date.now()): Promise<Board | nul
     listed += Array.isArray(list) ? list.length : 0;
     return fold((Array.isArray(list) ? list : []).map((r) => { try { return f.one(r, dir, now); } catch { return null; } }).filter((o): o is One => !!o?.f && !CARGO.test(o.f)));
   }));
-  const out = { code, by: f.by, url: f.url, zone: f.zone, at: now, D: pick(both[0], now), A: pick(both[1], now), left: OFF_STAND(code) ? onTime(both[0], now, f.zone) : undefined };
+  const out = { code, by: f.by, url: f.url, zone: f.zone, at: now, D: pick(both[0], now), A: pick(both[1], now), left: OFF_STAND(code) ? onTime(both[0], now, f.zone) : undefined, late: leftLate(both[0], now) };
   // a small airport with nothing left today is still a board; a list that came back with nothing at all is not (Norway's and
   // Finland's lists fail out loud, so an empty one from them is true)
   return listed || NORWAY.has(code) || FINLAND.has(code) ? out : null;

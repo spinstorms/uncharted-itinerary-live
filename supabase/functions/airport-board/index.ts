@@ -16,3 +16,4 @@ Deno.serve(async (req) => {
 });
 // 31 Dec 2026: checked with every kind of airport, Sweden one question at a time
 // cargo flights are left out
+// `late`: flights that left late in the last hours, for the warning on a flight that stops on the way
