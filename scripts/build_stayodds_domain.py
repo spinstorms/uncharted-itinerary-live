@@ -597,6 +597,12 @@ def main() -> None:
 
     write_browser_map()
     shutil.copytree(ROOT / "assets", DIST / "assets")
+    # pictures nothing uses stay in this repository but off the live site, which is close to GitHub's 1 GB limit
+    off_site = ROOT / "data" / "not-on-site.txt"
+    if off_site.exists():
+        for line in off_site.read_text(encoding="utf-8").splitlines():
+            if line.startswith("assets/"):
+                (DIST / line.strip()).unlink(missing_ok=True)
     # the old "SO." badge files still sit at their old addresses (the Uncharted Itinerary site uses them); on
     # stayodds.com those addresses now give the key too, so anything that cached the old address sees the new logo
     for old_name, new_name in (

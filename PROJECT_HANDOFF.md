@@ -4,6 +4,15 @@
 
 A summary for the next agent. Read this first; only open the files it points to.
 
+> **31 Dec 2026: pictures left off stayodds.com, and where every backup is. CHECK THIS FIRST if a picture is missing (404) in the app or on a website.**
+> - 106 old app screenshots and four old YouTube banners (18 MB) are no longer copied to the live site, because its packed size (994 MB) is close to GitHub's 1 GB limit. Nothing was deleted: the files are still in `uncharted-itinerary-live` under `assets/`, and the exact list is `data/not-on-site.txt` there.
+> - Checked before doing it: no page, script, app version, email or saved post uses them. No hotel, plane, country or logo picture is on the list.
+> - TO PUT ONE BACK: delete its line in `data/not-on-site.txt`, commit, push. `publish-stayodds.yml` puts it back at the same address in about 15 minutes. To put them all back, empty the file.
+> - The publish stops by itself, before anything goes live, if a page uses a picture on the list. It also prints the packed size and warns above 1020 MB.
+> - `stayodds-live` now keeps one version only. All 908 older ones: `~/StayOddsBackups/stayodds-live-all-versions-31dec2026.git` on Oliver's Mac (36 GB, the only full copy: never delete it).
+> - techinthecar.com and gazedice.com moved from Bluehost to GitHub Pages (`spinstorms/techinthecar`, `spinstorms/gazedice`). Their old versions: private repository `spinstorms/old-websites-backup`, plus `~/website-moves` and `~/StayOddsBackups/old-websites` on the Mac. Every change is in `CHANGES.md` there.
+> - The Mac has no Time Machine backup.
+
 > ## 25 Dec 2026 (Claude Code Mac "website parity"): app features now on stayodds.com
 > 1. Shared rules: `assets/stayodds-near-core.js` is BUILT from the app (stayscore-app `scripts/web-shared/build.mjs`); never edit it by hand. Words come from the app's i18n-dict through `words-list.json`.
 > 2. Compare (`/?mode=compare`): map, distances, neighbours, large cards (assets/stayodds-compare-map.js, compare.js). Hotel pages: Around the hotel (stayodds-around.js). `/higher-or-lower/` (scripts/build_higher_lower.py, data/higher-lower.json). Did you mean (stayodds-suggest.js). `/hotels/`: Prices for your dates, 20 hotels a tap, 4 calls, only on a tap; shares the live-hotel-rates daily allowance with the app.
