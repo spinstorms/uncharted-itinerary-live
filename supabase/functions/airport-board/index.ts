@@ -13,5 +13,5 @@ Deno.serve(async (req) => {
     if (q.get("raw") === "1") return json(await firstRow(code));
     const b = await board(code);
     return b ? json(b) : json({ error: "no board" }, 404);
-  } catch (e) { console.log("board", code, String(e).slice(0, 120)); return json({ error: "the airport does not answer" }, 502); }
+  } catch (e) { console.log("board", code, String(e).slice(0, 120)); return json({ error: "the airport does not answer", ...(q.get("raw") === "1" ? { why: String(e).slice(0, 80) } : {}) }, 502); }
 });

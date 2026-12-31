@@ -118,7 +118,7 @@ function feed(code: string): Feed | null {
     }),
     one: (r, dir, now) => {
       const no = r?.flightnumbers_iataflightnumber || r?.flightnumbers_operatoriataflightnumber, due = fromClock(dir === "D" ? r?.timestamps_sobt : r?.timestamps_sibt, "Europe/Paris");
-      return { f: number(no), due, to: placeOf(r, code), says: fromLyon([r], String(no ?? ""), dir, due, now) };
+      return { f: number(no), due, to: iata(dir === "D" ? r?.airports_destination_iatacode : r?.airports_origin_iatacode), says: fromLyon([r], String(no ?? ""), dir, due, now) };
     },
   };
   if (code === "HAM" && secret("HAMBURG_KEY")) return {
@@ -127,7 +127,7 @@ function feed(code: string): Feed | null {
     one: (r, dir, now) => {
       const raw = String(r?.flightnumber ?? ""), no = /^[A-Z]{3}\s*\d/.test(raw) && r.airline2LCode ? r.airline2LCode + raw.slice(3) : raw;
       const due = Date.parse(String((dir === "D" ? r?.plannedDepartureTime : r?.plannedArrivalTime) ?? "").replace(/\[.*$/, ""));
-      return { f: number(no), due, to: placeOf(r, code), says: fromHamburg([r], raw, dir, due, now) };
+      return { f: number(no), n: (r?.codeShareInfoFlightNumbers ?? r?.codeShareInfoFlightnumber ?? []).map(number), due, to: iata(dir === "D" ? r?.destinationAirport3LCode : r?.originAirport3LCode), says: fromHamburg([r], raw, dir, due, now) };
     },
   };
   if (code === "GVA" && secret("GENEVA_KEY")) return {
@@ -138,7 +138,7 @@ function feed(code: string): Feed | null {
     one: (r, dir) => {
       const name = (n: any) => number(`${n?.airlineCode ?? ""}${n?.trackNumber ?? ""}${n?.suffix ?? ""}`), f = name(r?.flightNumber), t = String((dir === "D" ? r?.departure : r?.arrival)?.scheduled ?? "");
       const due = Date.parse(/(Z|[+-]\d\d:\d\d)$/.test(t) ? t : `${t}Z`);
-      return { f, n: (r?.codeShares ?? []).map(name), due, to: placeOf(r, code), says: fromGeneva([r], f, dir, due) };
+      return { f, n: (r?.codeShares ?? []).map(name), due, to: iata(dir === "D" ? r?.arrivalAirport : r?.departureAirport), says: fromGeneva([r], f, dir, due) };
     },
   };
   if (code === "TLV") return {
@@ -150,16 +150,6 @@ function feed(code: string): Feed | null {
     one: (r, dir) => { const f = number(`${r?.CHOPER ?? ""}${r?.CHFLTN ?? ""}`), due = fromClock(r?.CHSTOL, TLV); return { f, due, to: iata(r?.CHLOC1), says: fromTelAviv([r], f, dir, due) }; },
   };
   return null;
-}
-/** the other airport where a list has it under a name of its own: the one three-letter place in an airport's field that is not this one */
-export function placeOf(r: any, here: string): string | undefined {
-  const found: string[] = [];
-  const look = (o: any, name: string, deep: number) => {
-    if (o && typeof o === "object" && deep < 4) { for (const [k, v] of Object.entries(o)) look(v, `${name} ${k}`, deep + 1); return; }
-    if (typeof o === "string" && /airport|origin|destination|route|station|depart|arriv/i.test(name) && !/airline|terminal|status|icao|gate|carrier|country/i.test(name)) { const c = iata(o); if (c && c !== here && !found.includes(c)) found.push(c); }
-  };
-  look(r, "", 0);
-  return found[0];
 }
 /** Amsterdam gives twenty flights a page, partner numbers included: the next few hours, a few pages at a time */
 async function amsterdamBoard(dir: "D" | "A", now: number): Promise<any[]> {

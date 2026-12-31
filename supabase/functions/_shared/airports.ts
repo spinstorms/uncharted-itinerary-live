@@ -47,8 +47,12 @@ export function keep<T>(key: string, mins: number, ask: () => Promise<T>): Promi
   return v;
 }
 export const same = (v: string) => v.toUpperCase().replace(/\s/g, "").replace(/^([A-Z0-9]{2})0+(?=\d)/, "$1");
+// one for each zone, made once: a new one for every time used up the server's two seconds on a whole airport's list (31 Dec 2026)
+const clocks = new Map<string, Intl.DateTimeFormat>();
 export const clock = (ms: number, zone: string) => {
-  const p = Object.fromEntries(new Intl.DateTimeFormat("en-GB", { timeZone: zone, year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", hourCycle: "h23" }).formatToParts(ms).map((x) => [x.type, x.value]));
+  let made = clocks.get(zone);
+  if (!made) clocks.set(zone, made = new Intl.DateTimeFormat("en-GB", { timeZone: zone, year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", hourCycle: "h23" }));
+  const p = Object.fromEntries(made.formatToParts(ms).map((x) => [x.type, x.value]));
   return `${p.year}-${p.month}-${p.day}T${p.hour}:${p.minute}`;
 };
 

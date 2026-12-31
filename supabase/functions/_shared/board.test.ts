@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { fold, onTime, pick, placeOf } from "./board.ts";
+import { fold, onTime, pick } from "./board.ts";
 const now = Date.parse("2026-12-31T12:00:00Z");
 const one = (f: string, mins: number, more: any = {}) => { const due = now + mins * 60_000; const c = (m: number) => new Date(due + m * 60_000 + 3600_000).toISOString().slice(0, 16); const { late, done, ...says } = more; return { f, due, to: "LHR", says: { by: "Avinor" as const, url: "", scheduled: c(0), estimated: late != null && !done ? c(late) : undefined, done: done ? c(late ?? 0) : undefined, ...says } }; };
 test("a late flight stays on the board until it has gone; one that left over an hour ago does not", () => {
@@ -18,7 +18,4 @@ test("two airlines' own planes at the same minute to the same place both stay", 
 test("on time: within 15 minutes, only flights that left today, and nothing from fewer than ten", () => {
   const l = Array.from({ length: 12 }, (_, i) => one(`AA${i + 1}`, -200 + i, { late: i < 3 ? 15 : 14, done: true }));
   assert.deepEqual(onTime(l, now, "Europe/Oslo"), [12, 9]); assert.equal(onTime(l.slice(0, 9), now, "Europe/Oslo"), undefined);
-});
-test("the other airport is found by its field, never an airline or this airport itself", () => {
-  assert.equal(placeOf({ airlineCode: "SWR", departureAirport: "GVA", arrivalAirport: { iata: "JFK" } }, "GVA"), "JFK"); assert.equal(placeOf({ status: "DEP" }, "GVA"), undefined);
 });
