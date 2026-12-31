@@ -16,3 +16,4 @@ Deno.serve(async (req) => {
   } catch (e) { console.log("board", code, String(e).slice(0, 120)); return json({ error: "the airport does not answer", ...(q.get("raw") === "1" ? { why: String(e).slice(0, 80) } : {}) }, 502); }
 });
 // 31 Dec 2026: checked with every kind of airport, Sweden one question at a time
+// cargo flights are left out

@@ -177,7 +177,8 @@ async function amsterdamBoard(dir: "D" | "A", now: number): Promise<any[]> {
     got.push(...got8.flatMap((g) => g.list));
     if (got8.some((g) => g.last)) break;
   }
-  return got.filter((f) => !f.mainFlight || f.mainFlight === f.flightName);
+  // passengers only: F, H and M are freight and mail
+  return got.filter((f) => (!f.mainFlight || f.mainFlight === f.flightName) && !["F", "H", "M"].includes(f.serviceType));
 }
 
 /** on time is counted from leaving the stand. Tel Aviv and Taiwan do not say whether theirs is that or take-off, a quarter of an hour later */
