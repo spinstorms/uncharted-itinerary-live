@@ -8749,5 +8749,7 @@
 "Say where your booking is:": "予約がどこにあるかを選ぶ：",
 "One question at a time.": "質問は1つずつ。",
 "One question at a time:": "質問は1つずつ：",
-"To open another trip, tap the trip's name at the top. “Edit trips” lets you rename or delete one.": "別の旅行を開くには、上にある旅行の名前をタップします。「旅行を編集」では、名前の変更や削除ができます。"
+"To open another trip, tap the trip's name at the top. “Edit trips” lets you rename or delete one.": "別の旅行を開くには、上にある旅行の名前をタップします。「旅行を編集」では、名前の変更や削除ができます。",
+"Deleting your copy:": "コピーの削除:",
+"Settings, then Sync my devices, has a button that deletes your trips, flights and saved hotels from our server straight away and switches sync off. They stay on your phone. An older version of the app on another of your devices can send them again until it is updated. Shared trips are not part of it. Our database host keeps its own backups for about a week.": "「設定」の「端末を同期」にあるボタンを押すと、旅行、フライト、保存したホテルがサーバーからすぐに削除され、同期がオフになります。スマートフォンには残ります。ほかのデバイスに古いバージョンのアプリがある場合、更新するまで再び送信されることがあります。共有した旅行は対象外です。データベースの提供会社は独自のバックアップを約1週間保管します。"
 }

@@ -8749,5 +8749,7 @@
 "Say where your booking is:": "选择您的预订在哪里：",
 "One question at a time.": "一次一个问题。",
 "One question at a time:": "一次一个问题：",
-"To open another trip, tap the trip's name at the top. “Edit trips” lets you rename or delete one.": "要打开另一个行程，点顶部的行程名称。在“编辑行程”中可以重命名或删除行程。"
+"To open another trip, tap the trip's name at the top. “Edit trips” lets you rename or delete one.": "要打开另一个行程，点顶部的行程名称。在“编辑行程”中可以重命名或删除行程。",
+"Deleting your copy:": "删除你的副本：",
+"Settings, then Sync my devices, has a button that deletes your trips, flights and saved hotels from our server straight away and switches sync off. They stay on your phone. An older version of the app on another of your devices can send them again until it is updated. Shared trips are not part of it. Our database host keeps its own backups for about a week.": "在“设置”的“同步我的设备”中，有一个按钮可立即从我们的服务器删除你的行程、航班和收藏的酒店，并关闭同步。它们仍保留在你的手机上。如果你的其他设备上装有旧版应用，在更新之前可能会再次发送这些内容。共享行程不包括在内。我们的数据库服务商会保留自己的备份约一周。"
 }

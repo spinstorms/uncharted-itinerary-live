@@ -1212,5 +1212,7 @@
 "Say where your booking is:": "Di dónde está tu reserva:",
 "One question at a time.": "Una pregunta cada vez.",
 "One question at a time:": "Una pregunta cada vez:",
-"To open another trip, tap the trip's name at the top. “Edit trips” lets you rename or delete one.": "Para abrir otro viaje, toca el nombre del viaje arriba. Con «Editar viajes» puedes cambiar el nombre de un viaje o eliminarlo."
+"To open another trip, tap the trip's name at the top. “Edit trips” lets you rename or delete one.": "Para abrir otro viaje, toca el nombre del viaje arriba. Con «Editar viajes» puedes cambiar el nombre de un viaje o eliminarlo.",
+"Deleting your copy:": "Borrar tu copia:",
+"Settings, then Sync my devices, has a button that deletes your trips, flights and saved hotels from our server straight away and switches sync off. They stay on your phone. An older version of the app on another of your devices can send them again until it is updated. Shared trips are not part of it. Our database host keeps its own backups for about a week.": "En Ajustes, dentro de Sincronizar mis dispositivos, hay un botón que borra al momento tus viajes, vuelos y hoteles guardados de nuestro servidor y desactiva la sincronización. Siguen en tu teléfono. Una versión antigua de la app en otro de tus dispositivos puede volver a enviarlos hasta que se actualice. Los viajes compartidos no se incluyen. El proveedor de nuestra base de datos guarda sus propias copias de seguridad durante una semana aproximadamente."
 }

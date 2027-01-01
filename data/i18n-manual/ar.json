@@ -1523,5 +1523,7 @@
 "Say where your booking is:": "حدّد أين حجزك:",
 "One question at a time.": "سؤال واحد في كل مرة.",
 "One question at a time:": "سؤال واحد في كل مرة:",
-"To open another trip, tap the trip's name at the top. “Edit trips” lets you rename or delete one.": "لفتح رحلة أخرى، المس اسم الرحلة في الأعلى. من «تعديل الرحلات» يمكنك إعادة تسمية رحلة أو حذفها."
+"To open another trip, tap the trip's name at the top. “Edit trips” lets you rename or delete one.": "لفتح رحلة أخرى، المس اسم الرحلة في الأعلى. من «تعديل الرحلات» يمكنك إعادة تسمية رحلة أو حذفها.",
+"Deleting your copy:": "حذف نسختك:",
+"Settings, then Sync my devices, has a button that deletes your trips, flights and saved hotels from our server straight away and switches sync off. They stay on your phone. An older version of the app on another of your devices can send them again until it is updated. Shared trips are not part of it. Our database host keeps its own backups for about a week.": "في الإعدادات، ضمن مزامنة أجهزتي، يوجد زر يحذف رحلاتك ورحلاتك الجوية وفنادقك المحفوظة من خادمنا فورًا ويوقف المزامنة. وتبقى على هاتفك. قد ترسلها نسخة أقدم من التطبيق على جهاز آخر لك مرة أخرى إلى أن يتم تحديثها. ولا يشمل ذلك الرحلات المشتركة. ويحتفظ مزود قاعدة بياناتنا بنسخه الاحتياطية لمدة أسبوع تقريبًا."
 }
