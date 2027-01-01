@@ -1,0 +1,24 @@
+name: Good hotels under £300 to choose from (read only, free)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  candidates:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - env:
+          NUITEE_API_KEY: ${{ secrets.NUITEE_API_KEY }}
+        run: python3 -u scripts/good_value_candidates.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: good-value
+          path: expansion/good-value.json
