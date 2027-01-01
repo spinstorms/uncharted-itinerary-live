@@ -9,7 +9,7 @@
 
 A newer check moves its week: the index is the hotel's average price and a check is its cheapest room, so each check is
 first put on the index's scale (the hotel's own usual gap between the two). A week nobody has a price for stays empty:
-nothing is guessed. After the index's year runs out, the same week a year earlier stands in until a check replaces it.
+nothing is guessed. A hotel with even one real week is published, its other weeks empty. After the index's year runs out, the same week a year earlier stands in until a check replaces it.
 """
 from __future__ import annotations
 import json, math, statistics as st, sys
@@ -29,7 +29,8 @@ WRONG_HOTEL: set[str] = {"hoshinoya-karuizawa"}  # £310 a night against £700+ 
 # single index weeks that cannot be a price: £20 beside three weeks of £1
 WRONG_WEEKS = {"gem-forest-hotel-nairobi-mgallery": {"2027-11-01"}}
 HALF = 26  # with fewer weeks than this a source is too thin to set the year's level
-MIN_WEEKS = 16  # about four months: the least a chart is drawn from, and it says how many months it has (Oliver, 28 Dec 2026)
+FEW = 16  # about four months. Under this a hotel is still published (Oliver, 1 Jan 2027: "It's better to have partial dates than
+# leave hotels out"), but its few prices are checked more strictly: see believable_few. Nobody may call a week the cheapest from so few
 D36 = "0123456789abcdefghijklmnopqrstuvwxyz"
 LO, HI = 20.0, 50000.0  # two base-36 characters, evenly spaced on a log scale: within 0.4% of the real price
 
@@ -125,7 +126,13 @@ def fill_partner(w: list[float | None], partner: dict[str, float], start: date) 
     gap = min(2.0, max(0.5, st.median(both))) if len(both) >= 3 else None
     if sum(1 for v in w if v) >= HALF:
         return [v or (a / gap if a and gap else None) for a, v in zip(p, w)]
-    return [a or (v * gap if v and gap else None) for a, v in zip(p, w)] if sum(1 for a in p if a) >= 4 else w
+    if sum(1 for a in p if a) >= 4 or weeks_in(p) > weeks_in(w):
+        return [a or (v * gap if v and gap else None) for a, v in zip(p, w)]
+    return w
+
+
+def weeks_in(w: list[float | None] | None) -> int:
+    return sum(1 for v in w or [] if v)
 
 
 def agree(mid: float, sources: list[dict[str, float]]) -> bool:
@@ -141,8 +148,8 @@ def believable(w: list[float | None], known: float | None, sources: list[dict[st
     dates in one month, so a summer or ski hotel can be far from it: two sources that agree count for more (26 Dec 2026:
     The Bodrum EDITION, St. Regis Aspen and about 40 others had no chart because of it)."""
     have = [v for v in w if v]
-    if len(have) < MIN_WEEKS:
-        return None
+    if len(have) < FEW:
+        return believable_few(w, known)
     mid = st.median(have)
     if known and not 0.4 <= mid / known <= 2.5 and not agree(mid, sources):
         return None
@@ -153,7 +160,25 @@ def believable(w: list[float | None], known: float | None, sources: list[dict[st
         kept = sum(1 for v in out if v)
     # four odd weeks, or about one in five of a long year: Banyan Tree Ringha is shut in winter and its feed gives the same
     # £1,305 for those five weeks, beside 39 good ones (28 Dec 2026)
-    return out if kept >= MIN_WEEKS and len(have) - kept <= max(4, len(have) * 0.2) else None
+    return out if kept and len(have) - kept <= max(4, len(have) * 0.2) else None
+
+
+def believable_few(w: list[float | None], known: float | None) -> list[float | None] | None:
+    """The same question for a hotel with under 16 weeks, where a middle week means little. With a known price every week is held
+    against it; the whole hotel goes when the middle is nowhere near it, or when more than one in five weeks is far out (one
+    odd week is allowed from three up). With no known price the weeks must at least agree with each other."""
+    have = [v for v in w if v]
+    if not have:
+        return None
+    mid = st.median(have)
+    if known and not 0.4 <= mid / known <= 2.5:
+        return None
+    by = known or mid
+    out = [v if v and by / FAR_OUT <= v <= by * FAR_OUT else None for v in w]
+    kept = [v for v in out if v]
+    if not kept or len(have) - len(kept) > (max(1, len(have) * 0.2) if len(have) >= 3 else 0):
+        return None
+    return out if known or max(kept) <= FAR_OUT * min(kept) else None
 
 
 def publish(today: date | None = None) -> dict:
@@ -183,10 +208,12 @@ def publish(today: date | None = None) -> dict:
         # weeks are left out, then the live ones too
         usual, own = (known.get(slug) or {}).get("nightlyGbp"), merge(base.get(slug), checks.get(slug) or {}, start)
         src = [(base.get(slug) or {}).get("w") or {}, {k: c[0] for k, c in (checks.get(slug) or {}).items()}, partner.get(slug) or {}]
-        w = believable(fill_partner(own, partner.get(slug) or {}, start), usual, src) or believable(own, usual, src) or believable(merge(base.get(slug), {}, start), usual, src)
+        ways = [believable(x, usual, src) for x in (fill_partner(own, partner.get(slug) or {}, start), own, merge(base.get(slug), {}, start), merge({}, checks.get(slug) or {}, start))]  # last: the live prices alone
+        # the first with four months or more; when none has, the one that knows the most weeks
+        w = next((x for x in ways if weeks_in(x) >= FEW), None) or max(ways, key=weeks_in)
         if w and slug in WRONG_FROM:
             w = [v if (start + timedelta(days=7 * n)).isoformat() < WRONG_FROM[slug] else None for n, v in enumerate(w)]
-            w = w if sum(1 for v in w if v) >= MIN_WEEKS else None
+            w = w if weeks_in(w) else None
         if not w:
             continue
         s = "".join(enc(v) for v in w)
