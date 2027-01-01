@@ -1,11 +1,13 @@
 #!/usr/bin/env python3
-"""The app's "A year of prices" (stayodds.com/data/price-year.json), from two sources:
+"""The app's "A year of prices" (stayodds.com/data/price-year.json), from these sources:
 
   data/price-year-base.json   weekly prices from the one paid price-index run (25 Dec 2026), kept as the pattern
   data/price-checks.json      prices the free Monday job has seen since, any date (normalize_regions_and_prices.py)
+  data/price-partner-weeks.json   WhataHotel! rates, and data/price-booking-weeks.json: Booking.com's own calendar on the
+                              hotel's page. Each only fills weeks the ones before it miss, brought to the same level first
 
   python3 scripts/price_year_build.py base RAW.json USD_TO_GBP   raw index run -> data/price-year-base.json
-  python3 scripts/price_year_build.py publish                    both -> data/price-year.json
+  python3 scripts/price_year_build.py publish                    all of them -> data/price-year.json
 
 A newer check moves its week: the index is the hotel's average price and a check is its cheapest room, so each check is
 first put on the index's scale (the hotel's own usual gap between the two). A week nobody has a price for stays empty:
@@ -192,6 +194,7 @@ def publish(today: date | None = None) -> dict:
             return {}
 
     base, checks, partner = load("price-year-base.json"), load("price-checks.json"), load("price-partner-weeks.json")
+    booking = {k: v["w"] for k, v in load("price-booking-weeks.json").items()}
     for slug in WRONG_HOTEL:
         base.pop(slug, None)
         checks.pop(slug, None)
@@ -203,12 +206,13 @@ def publish(today: date | None = None) -> dict:
     except FileNotFoundError:
         known = {}
     h = {}
-    for slug in sorted(set(base) | set(checks) | set(partner)):
+    for slug in sorted(set(base) | set(checks) | set(partner) | set(booking)):
         # new prices never cost a hotel its chart (five lost theirs on 26 Dec 2026): when the mix looks odd, the partner's
         # weeks are left out, then the live ones too
         usual, own = (known.get(slug) or {}).get("nightlyGbp"), merge(base.get(slug), checks.get(slug) or {}, start)
-        src = [(base.get(slug) or {}).get("w") or {}, {k: c[0] for k, c in (checks.get(slug) or {}).items()}, partner.get(slug) or {}]
-        ways = [believable(x, usual, src) for x in (fill_partner(own, partner.get(slug) or {}, start), own, merge(base.get(slug), {}, start), merge({}, checks.get(slug) or {}, start))]  # last: the live prices alone
+        src = [(base.get(slug) or {}).get("w") or {}, {k: c[0] for k, c in (checks.get(slug) or {}).items()}, partner.get(slug) or {}, booking.get(slug) or {}]
+        known_weeks = fill_partner(own, partner.get(slug) or {}, start)
+        ways = [believable(x, usual, src) for x in (fill_partner(known_weeks, booking.get(slug) or {}, start), known_weeks, own, merge(base.get(slug), {}, start), merge({}, checks.get(slug) or {}, start), fill_partner([None] * WEEKS, booking.get(slug) or {}, start))]  # last: the live prices alone, then Booking.com alone
         # the first with four months or more; when none has, the one that knows the most weeks
         w = next((x for x in ways if weeks_in(x) >= FEW), None) or max(ways, key=weeks_in)
         if w and slug in WRONG_FROM:
