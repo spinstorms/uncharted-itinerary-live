@@ -20,7 +20,7 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 - 2027-01-01 18:45 · Claude Code (Mac) "free API prices helper": scripts/price_keepup.py, scripts/whatahotel_weeks.py, .github/workflows/price-keepup.yml, data/price-checks.json, data/price-partner-weeks.json, data/whatahotel-names.json, data/property-corrections.json (nuitee_hotel_id only)
 
-- 2027-01-01 18:40 · Claude Code (Mac) "Booking year prices helper": NOW data/price-booking-weeks.json (new), scripts/price_year_build.py, data/price-year.json
+- 2027-01-01 18:40 · Claude Code (Mac) "Booking year prices helper": DONE, released: data/price-booking-weeks.json (new), data/price-own-site-weeks.json (new), scripts/price_year_build.py, data/price-year.json
 
 - 2027-01-01 17:30 · Claude Code (Mac) "press emails": DONE, files free: new live flight pictures on /guide (#landing) and /press (#landing); the 1.9.2 watch pictures wait until it is in the App Store: stayodds-src/guide/index.html, scripts/build_press.py, assets/app-page/jan1, assets/press/stayodds-duo-screenshots.zip, a few captions in data/i18n-manual
 
@@ -274,7 +274,7 @@ Compare in the share card layout shipped OTA (Mac Claude, 24 Dec)
 - 2027-01-01 15:11 · Claude Code (Mac) "app main": DONE, released: data/added-hotels.json (new), scripts/build_stayodds_site.py, data/app-tables.json, stayodds-directory.json, stayodds-index.json, hotel-gallery.json, google-ratings.json, price-snapshots.json, app-photos.json (Moxy Tokyo Kinshicho)
 - 2027-01-01 · Claude Code (Mac) "app main": DONE, released: supabase/functions/plane-position/index.ts (short answer for the watch)
 - 2027-01-01 18:00 · Claude Code (Mac) "app main": DONE, released: KLM's answer shared 5 to 15 min and the plane's place shared between copies of the server (supabase/functions/_shared/airline.ts + test, plane-position/index.ts); flight-status redeployed (Oliver's yes, 1 Jan: cut unnecessary calls).
-- 2027-01-01 18:35 · Claude Code (Mac) "own-website price helper": CLAIMED: data/booking-prices.json, and priceSnapshot in data/stayodds-directory.json, stayodds-index.json, stayodds-visited.json through scripts/price_extra.py (prices from hotels' own websites)
+- 2027-01-01 18:35 · Claude Code (Mac) "own-website price helper": DONE, released: data/booking-prices.json, and priceSnapshot in data/stayodds-directory.json, stayodds-index.json, stayodds-visited.json through scripts/price_extra.py (prices from hotels' own websites)
 - 2027-01-01 19:05 · Claude Code (Mac) "awards, critics and films helper": DONE, released: data/added-hotels.json and the awards, critics and films of its 95 hotels in data/app-tables.json, stayodds-directory.json, stayodds-index.json
 - 2027-01-01 20:36 · Claude Code (Mac) "press and guide helper": CLAIMED: stayodds-src/guide/index.html, data/i18n-manual/, assets/app-page/guide-182/, scripts/build_press.py (the new one-question menus: New trip, trip Tools, filters, Save, bookings, change a flight)
 - 2027-01-01 21:13 · Claude Code (Mac) "press and guide helper": RELEASED the guide, i18n-manual, guide-182 and build_press.py. Live in 2843a605.
