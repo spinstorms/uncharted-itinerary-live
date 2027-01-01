@@ -15,6 +15,8 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 ## Now
 
+- 2027-01-01 18:40 · Claude Code (Mac) "Booking year prices helper": NOW data/price-booking-weeks.json (new), scripts/price_year_build.py, data/price-year.json
+
 - 2027-01-01 17:30 · Claude Code (Mac) "press emails": DONE, files free: new live flight pictures on /guide (#landing) and /press (#landing); the 1.9.2 watch pictures wait until it is in the App Store: stayodds-src/guide/index.html, scripts/build_press.py, assets/app-page/jan1, assets/press/stayodds-duo-screenshots.zip, a few captions in data/i18n-manual
 
 - 2027-01-01 16:10 · Claude Code (Mac) "app main": DONE, files free: 94 good-value hotels Oliver picked (data/added-hotels.json, hotel-gallery.json, price-snapshots.json, built data files, assets/thumbs); no Supabase write
