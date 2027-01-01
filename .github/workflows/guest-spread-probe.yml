@@ -1,0 +1,25 @@
+name: How guests' scores are spread (free, read only)
+
+on:
+  workflow_dispatch:
+    inputs:
+      n:
+        description: How many hotels
+        default: "60"
+
+permissions:
+  contents: read
+
+jobs:
+  look:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python3 -u scripts/guest_spread_probe.py
+        env:
+          N: ${{ inputs.n }}
+          NUITEE_API_KEY: ${{ secrets.NUITEE_API_KEY }}
