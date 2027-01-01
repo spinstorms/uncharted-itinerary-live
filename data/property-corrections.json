@@ -1891,6 +1891,10 @@
     },
     "hostellerie-cedre": {
       "name": "Cèdre Beaune"
+    },
+    "jw-marriott-mauritius": {
+      "name": "The St. Regis Le Morne Resort, Mauritius",
+      "brand": "St. Regis"
     }
   },
   "property_facts": {
@@ -2242,6 +2246,11 @@
       "status_source_url": "https://www.majorcadailybulletin.com/holiday/hotels/2026/11/25/147729/this-mallorca-hotel-closing-until-2028-for-million-transformation.html",
       "status_source_note": "Majorca Daily Bulletin, 25 November 2026",
       "status_verified_at": "2027-01-01T09:00:00+00:00"
+    },
+    "jw-marriott-mauritius": {
+      "operating_status": "Open",
+      "renovations_extensions": "Went back to its old name, The St. Regis Le Morne Resort, in May 2025 after a renovation. It was the JW Marriott Mauritius Resort before that.",
+      "watch_out": "The breezy southwest Le Morne peninsula is famous for wind and kitesurfing"
     }
   },
   "first_hand_reviews": {
@@ -4535,7 +4544,8 @@
     "cheval-old-town-chambers": "https://thecaterer.com/news/marriott-announces-trio-of-hotel-signings-in-edinburgh",
     "maia-resort-quy-nhon": "https://luxuryescapes.com/au/offer/mia-quy-nhon-vietnam-asia/006RF00000hocPVYAY",
     "kirkenes-snowhotel": "https://www.snowresortkirkenes.com/reception",
-    "hostellerie-cedre": "https://www.booking.com/hotel/fr/hostellerie-cedre-et-spa-beaune.en-gb.html"
+    "hostellerie-cedre": "https://www.booking.com/hotel/fr/hostellerie-cedre-et-spa-beaune.en-gb.html",
+    "jw-marriott-mauritius": "https://onemileatatime.com/news/st-regis-mauritius/"
   },
   "remove": {
     "mandarin-oriental-miami": "Closed 31 May 2025 and imploded 12 April 2026; Swire is building a new Mandarin Oriental hotel and residences on Brickell Key, due 2030 (Travel Weekly, WLRN). Spotted by Greg at WhataHotel, 10 Dec 2026",

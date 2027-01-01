@@ -4286,6 +4286,70 @@
    "bookingUrl": "https://www.booking.com/hotel/au/le-mas-barossa-valley.en-gb.html",
    "checkedAt": "2027-01-01",
    "source": "Booking.com price a night over 3 nights, 2 adults"
+  },
+  "the-lindis-ahuriri": {
+   "nightlyGbp": 1866,
+   "checkin": "2027-05-11",
+   "exactDate": true,
+   "bookingUrl": "https://www.booking.com/hotel/nz/the-lindis.en-gb.html",
+   "checkedAt": "2027-01-01",
+   "source": "Booking.com price a night over 3 nights, 2 adults"
+  },
+  "the-hornibrook-mansion": {
+   "nightlyGbp": 215,
+   "checkin": "2027-05-11",
+   "exactDate": true,
+   "bookingUrl": "https://www.booking.com/hotel/us/the-empress-of-little-rock.en-gb.html",
+   "checkedAt": "2027-01-01",
+   "source": "Booking.com price a night over 3 nights, 2 adults"
+  },
+  "the-oberoi-vindhyavilas-wildlife-resort-bandhavgarh": {
+   "nightlyGbp": 597,
+   "checkin": "2027-05-11",
+   "exactDate": true,
+   "bookingUrl": "https://www.booking.com/hotel/in/the-oberoi-vindhyavilas-wildlife-resort-bandhavgarh.en-gb.html",
+   "checkedAt": "2027-01-01",
+   "source": "Booking.com price a night over 3 nights, 2 adults"
+  },
+  "lovango-resort-and-beach-club": {
+   "nightlyGbp": 930,
+   "checkin": "2027-06-15",
+   "exactDate": true,
+   "bookingUrl": "https://www.booking.com/hotel/vi/lovango-resort-and-beach-club.en-gb.html",
+   "checkedAt": "2027-01-01",
+   "source": "Booking.com price a night over 3 nights, 2 adults"
+  },
+  "thatch-caye-a-muyono-resort": {
+   "nightlyGbp": 646,
+   "checkin": "2027-06-15",
+   "exactDate": true,
+   "bookingUrl": "https://www.booking.com/hotel/bz/thatch-caye-resort.en-gb.html",
+   "checkedAt": "2027-01-01",
+   "source": "Booking.com price a night over 3 nights, 2 adults"
+  },
+  "jw-marriott-mauritius": {
+   "nightlyGbp": 549,
+   "checkin": "2027-06-15",
+   "exactDate": true,
+   "bookingUrl": "https://www.booking.com/hotel/mu/the-st-regis-mauritius-resort.en-gb.html",
+   "checkedAt": "2027-01-01",
+   "source": "Booking.com price a night over 3 nights, 2 adults"
+  },
+  "ran-baas-the-palace": {
+   "nightlyGbp": 437,
+   "checkin": "2027-03-09",
+   "exactDate": true,
+   "bookingUrl": "https://www.booking.com/hotel/in/ran-baas-the-palace.en-gb.html",
+   "checkedAt": "2027-01-01",
+   "source": "Booking.com price a night over 3 nights, 2 adults"
+  },
+  "shamwari-private-game-reserve": {
+   "nightlyGbp": 1727,
+   "checkin": "2027-05-11",
+   "exactDate": true,
+   "bookingUrl": "https://www.booking.com/hotel/za/shamwari-long-lee-manor.en-gb.html",
+   "checkedAt": "2027-01-01",
+   "source": "Booking.com price a night over 3 nights, 2 adults"
   }
  }
 }
