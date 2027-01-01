@@ -17,6 +17,8 @@ for i in ids:
         u = "https://api.liteapi.travel/v3.0/data/hotel?" + urllib.parse.urlencode({"hotelId": i})
         d = json.load(urllib.request.urlopen(urllib.request.Request(u, headers={"X-API-Key": key, "Accept": "application/json"}), timeout=30)).get("data") or {}
         print(i, "|", d.get("name"), "|", d.get("address"), d.get("city"), d.get("country"), "|", json.dumps(d.get("location")), "| £", prices.get(i), flush=True)
+        print("  rating", d.get("rating"), "from", d.get("reviewCount"), "| stars", d.get("starRating"), "| photos",
+              json.dumps([[x.get("url"), x.get("caption")] for x in (d.get("hotelImages") or [])[:30]], ensure_ascii=False), flush=True)
     except Exception as e:
         print(i, "failed", type(e).__name__)
 # NAMES="Sher Bagh:IN;The Serai:IN" lists what the feed calls by that name in that country

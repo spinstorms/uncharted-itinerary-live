@@ -16,6 +16,7 @@ OUT = ROOT / "expansion"
 NAMES = ROOT / "data" / "good-value-names.txt"
 SWEEP = ("US CA MX GT BZ CR PA CO EC PE BR BO CL AR UY DO JM BB LC GD AG CW AW BS PR ZA NA BW ZM ZW MZ KE TZ UG RW ET GH SN "
          "MA TN EG MU MG CV AU NZ FJ PF CK WS VU GB IE").split()
+SWEEP = os.environ.get("COUNTRIES", "").split() or SWEEP  # e.g. COUNTRIES="JP KR TW" for one part of the world
 
 
 def keep(h: dict, have_ids: set, have_names: set, pts: list) -> bool:

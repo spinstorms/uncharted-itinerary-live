@@ -2,6 +2,10 @@ name: Good hotels under £300 to choose from (read only, free)
 
 on:
   workflow_dispatch:
+    inputs:
+      countries:
+        description: Country codes with spaces between (empty = the Americas, Africa, Australia, the Pacific, UK and Ireland)
+        default: ""
 
 permissions:
   contents: read
@@ -17,6 +21,7 @@ jobs:
           python-version: "3.12"
       - env:
           NUITEE_API_KEY: ${{ secrets.NUITEE_API_KEY }}
+          COUNTRIES: ${{ inputs.countries }}
         run: python3 -u scripts/good_value_candidates.py
       - uses: actions/upload-artifact@v4
         with:
