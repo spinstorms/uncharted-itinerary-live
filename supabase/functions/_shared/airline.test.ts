@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { keepFor } from "./airline.ts";
+import { fromAirline, keepFor } from "./airline.ts";
 
 const MIN = 60_000, HOUR = 60 * MIN, dep = Date.parse("2027-01-01T15:45:00Z"), arr = dep + 75 * MIN;
 const iso = (ms: number) => new Date(ms).toISOString().replace("Z", "+00:00");
@@ -34,4 +34,13 @@ test("fewer looks for one flight, nothing older than five minutes when it matter
   }
   console.log(`one flight: ${old} looks before, ${now_} now`);
   assert.ok(now_ < old * 0.6, `${now_} of ${old}`);
+});
+
+test("sent somewhere else: where it is really going", () => {
+  const leg = (to: string, more: object) => ({ departureInformation: { airport: { code: "AMS" }, times: { scheduled: iso(dep) } }, arrivalInformation: { airport: { code: to }, times: { scheduled: iso(arr) } }, ...more });
+  const f = (flightLegs: object[]) => fromAirline([{ airline: { code: "KL" }, flightNumber: 1013, flightLegs }], "KL1013", "AMS", "LHR", dep);
+  const two = f([leg("LHR", { irregularity: { cancelled: "Y" } }), leg("STN", {})])!;
+  assert.equal(two.diverted, true); assert.equal(two.divertedTo, "STN"); assert.equal(two.d.cancelled, undefined);
+  assert.equal(f([leg("LHR", { legStatusPublic: "DIVERTED" })])!.divertedTo, undefined);
+  assert.equal(f([leg("LHR", {})])!.diverted, undefined);
 });

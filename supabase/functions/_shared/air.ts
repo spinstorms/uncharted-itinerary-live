@@ -233,3 +233,12 @@ export function tookOffAt(p: Plane, a: P): number | null {
   const d = km(a, p);
   return p.ground || d > 1200 ? null : Math.round(p.at - ((Math.min(d, 150) * 60) / 520 + 2 + (Math.max(0, d - 150) * 60) / 830) * MIN);
 }
+
+/** an answer plane-position saved, if it is about this flight today: heard in the last hour, since it left, and not the plane of the flight
+ * before still standing where this one lands */
+// deno-lint-ignore no-explicit-any
+export function heardOf(x: any, b: P, departUtc: number, arriveUtc: number, now: number): Plane | null {
+  if (!x || ![x.lat, x.lng, x.at].every(Number.isFinite) || x.at < departUtc - 15 * 60_000 || now - x.at > 3600_000) return null;
+  if (x.ground && km(x, b) < 12 && Number.isFinite(arriveUtc) && x.at < departUtc + 0.4 * (arriveUtc - departUtc)) return null;
+  return { ...x, altM: x.altM ?? null, kmh: x.kmh ?? null, track: x.track ?? null, climb: x.climb ?? null, type: x.type ?? null, reg: x.reg ?? null, ground: !!x.ground };
+}

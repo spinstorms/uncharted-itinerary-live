@@ -31,6 +31,10 @@ export function saving(used: number, cap: number, now = Date.now()): 0 | 1 | 2 {
 export function worthIt(window: string, level: 0 | 1 | 2): boolean {
   return level === 0 || (level === 1 ? window !== "B" : ["C", "D", "M"].includes(window));
 }
+/** the one look for the belt: 5 minutes to an hour after it lands (ms until it lands; less than 0 once it is down) */
+export const belts = (toLand: number) => toLand <= -5 * 60_000 && toLand > -3600_000;
+/** the quarter of an hour before that: nothing is paid for, the look is about to come */
+export const soonDown = (toLand: number) => toLand <= 10 * 60_000 && toLand > -5 * 60_000;
 /** how long until the same question is paid for again while a gate or a take-off is still missing */
 export const againAfter = (level: 0 | 1 | 2) => [15, 30, 60][level] * 60_000;
 

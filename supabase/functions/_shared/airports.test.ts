@@ -137,3 +137,12 @@ test("Taiwan: the belt for a landing, and dashes are nothing", () => {
   const s = fromTaiwan([{ AirlineID: "CX", FlightNumber: "430", ScheduleArrivalTime: "2026-12-30T07:20", BaggageClaim: "3", Gate: "--", Terminal: "" }], "CX430", "A", tw, tw)!;
   assert.equal(s.belt, "3"); assert.equal(s.gate, undefined); assert.equal(s.terminal, undefined);
 });
+
+test("off its stand is not in the air: a quarter of an hour for driving to the runway", () => {
+  const dep = Date.parse("2026-12-18T09:00:00Z"), d = { by: "Finavia" as const, url: "", scheduled: "2026-12-18T11:00", done: "2026-12-18T11:20" };
+  const at = (min: number, real: any = null) => withAirports(real, d, null, "HEL", "LHR", dep, dep + min * 60_000).flightStatus;
+  assert.deepEqual([at(21), at(34), at(35), at(200)], ["scheduled", "scheduled", "active", "active"]);
+  assert.equal(at(21, { flightStatus: "scheduled", depart: { runway: "2026-12-18T11:21" }, arrive: {} }), "active");
+  assert.equal(at(21, { flightStatus: "active", depart: {}, arrive: {} }), "active");
+  assert.equal(withAirports(null, d, null, "HEL", "LHR").flightStatus, "active"); // no time given: as it was
+});

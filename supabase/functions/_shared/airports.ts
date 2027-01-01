@@ -401,7 +401,7 @@ export async function holds(from: string | null, to: string | null): Promise<Hol
 const mark = (v: string | null | undefined) => (v && v.length >= 16 ? Date.parse(`${v.slice(0, 16)}Z`) / MIN : null);
 /** the airports' own words on top of the rest. Theirs win for gate, desks, belt, a new departure time, "left", "landed" and
  * "cancelled"; the landing time stays the plane's own while it is in the air, which is newer. Never saved with the paid data */
-export function withAirports(payload: any, d: Says | null, a: Says | null, from: string | null, to: string | null): any {
+export function withAirports(payload: any, d: Says | null, a: Says | null, from: string | null, to: string | null, departMs = NaN, nowMs = Date.now()): any {
   if (!d && !a) return payload;
   const out = structuredClone(payload ?? { flightStatus: "scheduled", aircraft: null, depart: {}, arrive: {} });
   out.depart = { iata: from, terminal: null, gate: null, delay: null, scheduled: null, estimated: null, actual: null, runway: null, ...(out.depart ?? {}) };
@@ -411,7 +411,12 @@ export function withAirports(payload: any, d: Says | null, a: Says | null, from:
     const due = d.scheduled ?? out.depart.scheduled, now = d.done ?? d.estimated;
     Object.assign(out.depart, { scheduled: due, gate: d.gate ?? out.depart.gate, terminal: d.terminal ?? out.depart.terminal, ...(d.desks ? { desks: d.desks } : {}) });
     if (now) Object.assign(out.depart, { delay: Math.max(0, late(now, due) ?? 0), estimated: now });
-    if (d.done) { out.depart.actual = out.depart.actual ?? d.done; if (!/landed|diverted/.test(out.flightStatus ?? "")) out.flightStatus = "active"; }
+    if (d.done) {
+      out.depart.actual = out.depart.actual ?? d.done;
+      // off its stand is not in the air: for the first quarter of an hour it may still be driving to the runway (BA612, 25 minutes)
+      const driving = nowMs < departMs + ((late(d.done, due) ?? 0) + 15) * MIN && !out.depart.runway;
+      if (!/landed|diverted|active/.test(out.flightStatus ?? "")) out.flightStatus = driving ? "scheduled" : "active";
+    }
   }
   if (a) {
     const due = a.scheduled ?? out.arrive.scheduled, now = a.done ?? (out.arrive.by === "plane" ? undefined : a.estimated);

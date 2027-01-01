@@ -1,5 +1,5 @@
 import { assertEquals } from "jsr:@std/assert@1";
-import { againAfter, monthlyCalls, PER_HOUR, saving, step, tooMany, worthIt } from "./budget.ts";
+import { againAfter, belts, monthlyCalls, PER_HOUR, saving, soonDown, step, tooMany, worthIt } from "./budget.ts";
 const day = (d: number) => Date.UTC(2027, 0, d);
 Deno.test("the cap: today's plan, a bigger one, never silly", () => {
   assertEquals([undefined, "2400", "20000", "999999", "-5", "x"].map(monthlyCalls), [2400, 2400, 20000, 24000, 0, 2400]);
@@ -25,4 +25,8 @@ Deno.test("one address: sixty an hour, then it waits", () => {
   assertEquals(Array.from({ length: PER_HOUR + 2 }, () => tooMany("1.2.3.4", t)).filter(Boolean).length, 2);
   assertEquals(tooMany("1.2.3.4", t + 3600_001), false);
   assertEquals(tooMany(null, t), false);
+});
+Deno.test("the belt's one look: from 5 minutes after landing, never while it is about to come", () => {
+  const M = 60_000, at = (after: number) => [belts(-after * M), soonDown(-after * M)];
+  assertEquals([-11, -10, 0, 4, 5, 59, 60].map(at), [[false, false], [false, true], [false, true], [false, true], [true, false], [true, false], [false, false]]);
 });

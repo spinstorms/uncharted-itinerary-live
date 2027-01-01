@@ -23,8 +23,8 @@
 // Secrets (added by Oliver in Supabase → Edge Functions → Secrets): AVIATIONSTACK_KEY, AERODATABOX_RAPIDAPI_KEY (timetables, 17 Dec 2026)
 
 import { capFor, passOk } from "../_shared/plus.ts";
-import { againAfter, monthlyCalls, MOST_CALLS, saving, step, tooMany, worthIt } from "../_shared/budget.ts";
-import { gateAt, km, tookOffAt, onRoute, planesOf, routeOf } from "../_shared/air.ts";
+import { againAfter, belts, monthlyCalls, MOST_CALLS, saving, soonDown, step, tooMany, worthIt } from "../_shared/budget.ts";
+import { gateAt, heardOf, km, tookOffAt, onRoute, type Plane, planesOf, routeOf } from "../_shared/air.ts";
 import { airportSays, holds, withAirports } from "../_shared/airports.ts";
 import { airlineSays, clockAt } from "../_shared/airline.ts";
 
@@ -429,19 +429,27 @@ async function route(from: string, to: string, date: string | null, pass: string
 type Air = { to: string; at: number; asked: number; up: boolean; down: boolean; gateAt: number | null; /** about when it took off, when it was heard early enough to say */ off?: number | null; type: string | null; reg: string | null };
 const placeFiles = new Map<string, Promise<any>>();
 /** an airport's position and time zone, from the website's own list */
-async function place(code: string | null | undefined): Promise<{ lat: number; lng: number; zone: string } | null> {
+async function place(code: string | null | undefined): Promise<{ lat: number; lng: number; zone: string; city?: string } | null> {
   if (!code || !/^[A-Z]{3}$/.test(code)) return null;
   const k = code[0];
   if (!placeFiles.has(k)) placeFiles.set(k, fetch(`https://stayodds.com/assets/flight/airports/${k}.json`, { signal: AbortSignal.timeout(4000) }).then((r) => (r.ok ? r.json() : Promise.reject(new Error(String(r.status))))));
   try {
     const x = (await placeFiles.get(k)!)[code];
-    return Array.isArray(x) ? { lat: x[0], lng: x[1], zone: x[4] } : null;
+    return Array.isArray(x) ? { lat: x[0], lng: x[1], zone: x[4], city: x[5] } : null;
   } catch { placeFiles.delete(k); return null; }
 }
 const localMin = (v: string | null | undefined) => (v && v.length >= 16 ? Date.parse(`${v.slice(0, 16)}Z`) / MIN : null);
 const lastAsked = new Map<string, number>();
 /** how far out the landing time can be: five minutes, or 3% of the time left (the wind further on is not known) */
 const give = (left: number) => Math.max(5 * MIN, left * 0.03);
+
+/** what plane-position last heard of this flight, if it was since this one left and within the last hour */
+async function lastHeard(flight: string, a: { lat: number; lng: number }, b: { lat: number; lng: number }, departUtc: number, arriveUtc: number): Promise<Plane | null> {
+  const sbUrl = (Deno.env.get("SUPABASE_URL") ?? "").replace(/\/$/, ""), sbKey = Deno.env.get("SUPABASE_SERVICE_ROLE_KEY") ?? "";
+  const id = [flight, ...[a.lat, a.lng, b.lat, b.lng].map((v) => v.toFixed(1))].join("|");
+  const r = await rest(sbUrl, sbKey, `flight_status_cache?flight_iata=eq.${encodeURIComponent(`pos:${id}`)}&flight_date=eq.1970-01-01&select=payload`).catch(() => null);
+  return r?.ok ? heardOf((await r.json())[0]?.payload, b, departUtc, arriveUtc, Date.now()) : null;
+}
 
 /** look for the plane when it is due another look: seldom far out, often near landing. Null: not heard, nothing changes */
 async function lookUp(flight: string, date: string, from: string | null, to: string | null, departUtc: number, arriveUtc: number, had: Air | null, again = false): Promise<Air | null> {
@@ -456,7 +464,10 @@ async function lookUp(flight: string, date: string, from: string | null, to: str
   if (!a || !b) return had;
   try {
     // it can't have flown further than its own departure allows: yesterday's late plane, or another leg, is not this flight
-    const p = (await planesOf(flight, to ?? undefined)).find((x) => onRoute(x, a, b) && km(a, x) <= Math.max(0, (x.at - departUtc) / HOUR + 0.35) * 1080 + 30);
+    const ours = (x: Plane) => onRoute(x, a, b) && km(a, x) <= Math.max(0, (x.at - departUtc) / HOUR + 0.35) * 1080 + 30;
+    // not on the air under its number: our own plane-position knows it by its other name (KL 1013 is KLM77C), and what it last heard is
+    // saved. Read from there, so nobody is asked again (1 Jan 2027)
+    const p = (await planesOf(flight, to ?? undefined).catch(() => [] as Plane[])).find(ours) ?? await lastHeard(flight, a, b, departUtc, arriveUtc).then((x) => (x && ours(x) ? x : undefined));
     if (!p) return had;
     const near = km(p, b) < 10 && km(a, b) > 40;
     if (p.ground) return had?.up || near ? { ...(had ?? { up: true, gateAt: null, type: null, reg: null }), to: to!, at: p.at, asked: now, down: near, gateAt: near ? Math.min(had?.gateAt ?? Infinity, now) : had?.gateAt ?? null, type: p.type ?? had?.type ?? null, reg: p.reg ?? had?.reg ?? null } : had;
@@ -478,7 +489,7 @@ async function withAir(payload: any, air: Air | null, from: string | null, to: s
   });
   out.air = air;
   out.aircraft = out.aircraft ?? air.type;
-  if (out.flightStatus !== "landed" && out.flightStatus !== "diverted") out.flightStatus = air.down ? "landed" : "active";
+  if (!["landed", "diverted", "cancelled"].includes(out.flightStatus)) out.flightStatus = air.down ? "landed" : "active";
   if (air.gateAt && b && out.arrive) {
     const est = clockAt(air.gateAt, b.zone), sch = localMin(out.arrive.scheduled);
     const late = sch == null ? null : Math.round(localMin(est)! - sch);
@@ -524,14 +535,15 @@ Deno.serve(async (req: Request) => {
     // Four looks per flight (Oliver 11 Dec, happy to use more calls): A 8 h-2 h (times, terminal, any delay),
     // B 2 h-60 min (fresh delay), C last 60 min (the gate), D 15-90 min after the timetable departure (took off,
     // actual departure, new landing estimate). Each window answers once for every device.
-    // E: from 10 min before landing to 1 h after (baggage belt, arrival terminal), when the app sends arriveUtc
+    // E: from 5 min after landing to 1 h after (baggage belt, arrival terminal), when the app sends arriveUtc
     const arriveUtc = Date.parse(u.searchParams.get("arriveUtc") ?? "");
     const toLand = isFinite(arriveUtc) ? arriveUtc - now : NaN;
-    let inE = isFinite(toLand) && toLand <= 10 * MIN && toLand > -60 * MIN;
+    // (1 Jan 2027: from 5 minutes after landing. Belts come later than that one look did, and a belt nobody had yet was never asked for again)
+    let inE = belts(toLand), nearE = soonDown(toLand);
     // M: halfway through the flight (40-60% of the way), still on time or late? (Oliver 11 Dec)
     const span = isFinite(arriveUtc) ? Math.max(1, arriveUtc - departUtc) : NaN;
     const flown = isFinite(span) ? (now - departUtc) / span : NaN;
-    const inM = !inE && isFinite(flown) && flown >= 0.4 && flown <= 0.6;
+    const inM = !inE && !nearE && isFinite(flown) && flown >= 0.4 && flown <= 0.6;
     const apiKey = Deno.env.get("AVIATIONSTACK_KEY");
     const sbUrl = (Deno.env.get("SUPABASE_URL") ?? "").replace(/\/$/, "");
     const sbKey = Deno.env.get("SUPABASE_SERVICE_ROLE_KEY") ?? "";
@@ -591,25 +603,28 @@ Deno.serve(async (req: Request) => {
     const gone = left || !!saysD?.done || !!real?.depart?.runway, held = all.filter((h) => !gone || (h.code === to && (h.kind === "land" || h.kind === "closed")));
     const send = (body: Record<string, unknown>, status = 200) => json(held.length ? { ...body, holds: held } : body, status);
     if (own) {
-      const told = withAirports(null, own.d, own.a, from, to), plane = air ?? before;
-      if (own.diverted) told.flightStatus = "diverted";
+      const told = withAirports(null, own.d, own.a, from, to, departUtc), plane = air ?? before;
+      if (own.diverted) { told.flightStatus = "diverted"; const z = own.divertedTo ? await place(own.divertedTo) : null; if (own.divertedTo) Object.assign(told, { divertedTo: own.divertedTo, ...(z?.city ? { divertedCity: z.city } : {}) }); }
       if (own.off) told.depart.runway = own.off;
       // where the plane is, seen by receivers on the ground, is its own thing beside the airline's words. Not put in the shared table, and nothing is spent
       return send({ status: "live", ...told, aircraft: own.aircraft, ...(plane ? { air: plane } : {}), fetchedAt: new Date().toISOString() });
     }
-    const answer = withAirports(await withAir(real, air ?? before, from, to, departUtc, arriveUtc), saysD, saysA, from, to);
+    const answer = withAirports(await withAir(real, air ?? before, from, to, departUtc, arriveUtc), saysD, saysA, from, to, departUtc);
     const asOf = air ? new Date(air.at).toISOString() : cached?.fetched_at;
     if (site) return answer ? send({ status: "live", ...answer, fetchedAt: asOf }) : send({ status: "estimate", reason: "not_found" });
     if (air?.up) {
-      // the belt is worth one paid look, from 10 min before the plane is really there (a late flight used to spend it early)
+      // the belt is worth one paid look, from 5 min after the plane is really there (a late flight used to spend it early)
       const gate = air.gateAt ?? (isFinite(arriveUtc) ? arriveUtc : NaN);
-      inE = isFinite(gate) && now >= gate - 10 * MIN && now < gate + 60 * MIN;
+      inE = belts(gate - now); nearE = soonDown(gate - now);
       // it left late and the airline's data hasn't said so: one paid look for the real departure time (an on-time flight
       // never needs it, and it is never guessed from the plane)
       const late = air.off != null && air.off > departUtc + 35 * MIN && toGo > -3 * HOUR && !real?.depart?.actual && !saysD?.done && !(Number(real?.depart?.delay) >= 5);
-      if (!inE && !late && !extra) return send({ status: "live", ...answer, fetchedAt: asOf });
+      if (!inE && (!late || nearE) && !extra) return send({ status: "live", ...answer, fetchedAt: asOf });
     }
-    if (!inE && !inM && !air?.up && !extra && toGo <= -90 * MIN) return air ? send({ status: "live", ...answer, fetchedAt: asOf }) : send({ status: "estimate", reason: "departed" });
+    // about to land, or just down: the one look for the belt comes in a few minutes, so nothing is paid for until then
+    if (nearE && !inE && !extra) return answer ? send({ status: "live", ...answer, fetchedAt: saysD || saysA ? new Date().toISOString() : asOf }) : send({ status: "estimate", reason: "not_found" });
+    // (an airport that has just spoken is always passed on: a delay of hours, a cancellation and a late flight's belt were dropped here)
+    if (!inE && !inM && !air?.up && !extra && toGo <= -90 * MIN) return air || saysD || saysA ? send({ status: "live", ...answer, fetchedAt: saysD || saysA ? new Date().toISOString() : asOf }) : send({ status: "estimate", reason: "departed" });
     if (!apiKey) return send({ status: "estimate", reason: "not_configured" });
     // H: from the timetable departure until 15 min after it, still at the gate or taxiing. It used to answer
     // nothing here, so a delay announced after the last pre-departure look never showed (Oliver 18 Dec, BA612).
@@ -618,7 +633,7 @@ Deno.serve(async (req: Request) => {
     const window = inE ? "E" : inM && !air?.up ? "M" : toGo > 2 * HOUR ? "A" : toGo > 90 * MIN ? "B" : toGo > 45 * MIN ? "C" : toGo > 0 ? "G" : toGo > -15 * MIN ? "H" : "D";
     const windowStart = {
       A: departUtc - 8 * HOUR, B: departUtc - 2 * HOUR, C: departUtc - 90 * MIN, G: departUtc - 45 * MIN, H: departUtc, D: departUtc + 15 * MIN,
-      M: departUtc + 0.4 * (isFinite(span) ? span : 0), E: (air?.gateAt ?? (isFinite(arriveUtc) ? arriveUtc : departUtc)) - 10 * MIN,
+      M: departUtc + 0.4 * (isFinite(span) ? span : 0), E: (air?.gateAt ?? (isFinite(arriveUtc) ? arriveUtc : departUtc)) + 5 * MIN,
     }[window];
 
     // the airport itself has told us, fresher than a paid look could: nothing is spent. Hamburg and Tel Aviv have no gates or belts, so there the looks go on
@@ -732,7 +747,7 @@ Deno.serve(async (req: Request) => {
     const fetchedAt = new Date().toISOString();
     // nothing found this time: keep what was known
     payload = payload ?? real;
-    const told = withAirports(await withAir(payload, air, from, to, departUtc, arriveUtc), saysD, saysA, from, to);
+    const told = withAirports(await withAir(payload, air, from, to, departUtc, arriveUtc), saysD, saysA, from, to, departUtc);
 
     await rest(sbUrl, sbKey, "flight_status_cache", {
       method: "POST",

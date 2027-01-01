@@ -9,7 +9,7 @@
 //   6.1       their names are the credit next to the data, and are not used in anything that advertises StayOdds
 import type { Says } from "./airports.ts";
 const MIN = 60_000, HOUR = 60 * MIN;
-export type Own = { d: Says; a: Says; aircraft: string | null; /** off the runway */ off?: string; diverted?: boolean };
+export type Own = { d: Says; a: Says; aircraft: string | null; /** off the runway */ off?: string; diverted?: boolean; /** where it is really going */ divertedTo?: string };
 const WHO: Record<string, { by: "Air France" | "KLM"; url: string }> = { AF: { by: "Air France", url: "https://www.airfrance.com" }, KL: { by: "KLM", url: "https://www.klm.com" } };
 
 /** a moment as that airport's own clock, "2026-12-26T20:15" */
@@ -52,6 +52,8 @@ export function fromAirline(list: any[], flight: string, from: string | null, to
   if (!x) return null;
   // sent to another airport: they list the planned leg as cancelled, with a second one from the same place to somewhere else
   const diverted = x.l.legStatusPublic === "DIVERTED" || !!x.l.irregularity?.divertedTo || (off(x) && legs.some((l) => l !== x && l.from === x.from && l.to !== x.to && l.at === x.at && !off(l)));
+  const code3 = (v: any) => [v, v?.code, v?.airport?.code].find((c) => typeof c === "string" && /^[A-Z]{3}$/.test(c));
+  const real = diverted ? code3(x.l.irregularity?.divertedTo) ?? legs.find((l) => l !== x && l.from === x.from && l.to !== x.to && l.at === x.at && !off(l))?.to : undefined;
   const dt = x.dep.times ?? {}, at = x.arr.times ?? {}, dp = x.dep.airport?.places ?? {}, ap = x.arr.airport?.places ?? {};
   const dl = (v: unknown) => local(v, zones[x.from]), al = (v: unknown) => local(v, zones[x.to]);
   const dDue = dl(dt.scheduled), aDue = al(at.scheduled);
@@ -61,7 +63,7 @@ export function fromAirline(list: any[], flight: string, from: string | null, to
   return {
     d: { ...who, gate: sign(txt(dp.gateNumber)), terminal: sign(first(dp.boardingTerminal, dp.departureTerminal, dp.terminalCode)), desks: row(txt(dp.checkInZone)), scheduled: dDue, estimated: !left && dSoon !== dDue ? dSoon : undefined, done: left, cancelled },
     a: { ...who, gate: sign(txt(ap.gateNumber)), terminal: sign(first(ap.arrivalTerminal, ap.terminalCode)), belt: sign(txt(ap.baggageBelt)), scheduled: aDue, estimated: !down && aSoon !== aDue ? aSoon : undefined, done: diverted ? undefined : down, cancelled },
-    aircraft: /boeing|airbus|embraer/i.test(type.typeName ?? "") ? plane(String(type.typeName)) : first(type.typeCode) ?? null, off: dl(dt.actualTakeOffTime), diverted: diverted || undefined,
+    aircraft: /boeing|airbus|embraer/i.test(type.typeName ?? "") ? plane(String(type.typeName)) : first(type.typeCode) ?? null, off: dl(dt.actualTakeOffTime), diverted: diverted || undefined, ...(real ? { divertedTo: real } : {}),
   };
 }
 
