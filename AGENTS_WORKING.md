@@ -15,7 +15,7 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 ## Now
 
-- 2027-01-01 19:00 · Claude Code (Mac) "press emails": NOW guide, press page and app page brought up to date (Add a flight, prices by month, why this score, airport boards and maps, what Android has now): stayodds-src/guide/index.html, stayodds-src/app/index.html, scripts/build_press.py, assets/app-page/jan1b (new), assets/press/*.zip, new captions in data/i18n-manual
+- 2027-01-01 20:10 · Claude Code (Mac) "press emails": DONE, files free: guide, press page and app page match the app (Add a flight, airport boards and maps, prices by month, Why this score, Android plane line), commit 24ef3f15. Pictures are in assets/app-page/guide-182 and tiles. Waiting: New trip, Save to a trip, filters, Change a flight, trip Tools, watch pictures.
 - 2027-01-01 19:00 · Claude Code (Mac) "New hotels list": DONE, files free: /collections/new-hotels/ and the apps' New hotels list (scripts/build_collections.py, two lines at the end of each data/i18n-manual language). It fills itself from created_at in data/app-tables.json, newest first, 60 days
 
 - 2027-01-01 18:45 · Claude Code (Mac) "free API prices helper": scripts/price_keepup.py, scripts/whatahotel_weeks.py, .github/workflows/price-keepup.yml, data/price-checks.json, data/price-partner-weeks.json, data/whatahotel-names.json, data/property-corrections.json (nuitee_hotel_id only)
