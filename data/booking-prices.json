@@ -425,6 +425,14 @@
    "bookingUrl": "https://www.booking.com/hotel/ma/angsana-riad-bab-firdaus.en-gb.html",
    "checkedAt": "2026-12-08"
   },
+  "arakur-ushuaia-resort-and-spa": {
+   "nightlyGbp": 215,
+   "checkin": "2027-03-30",
+   "exactDate": true,
+   "bookingUrl": "https://be.synxis.com/?adult=2&level=hotel&chain=24447&hotel=7055",
+   "checkedAt": "2027-01-01",
+   "source": "The hotel's own website: lowest price a night for two (taxes included, converted from USD)"
+  },
   "aranwa-cusco-boutique-hotel": {
    "nightlyGbp": 135,
    "checkin": "2027-02-01",
@@ -584,6 +592,14 @@
    "bookingUrl": "https://www.booking.com/hotel/au/basq-house.en-gb.html",
    "checkedAt": "2026-12-08"
   },
+  "batty-langleys": {
+   "nightlyGbp": 225,
+   "checkin": "2027-01-24",
+   "exactDate": true,
+   "bookingUrl": "https://book.battylangleys.com/",
+   "checkedAt": "2027-01-01",
+   "source": "The hotel's own website: lowest price a night for two (taxes included)"
+  },
   "bawah-reserve": {
    "nightlyGbp": 1560,
    "checkin": "2027-04-07",
@@ -615,6 +631,14 @@
    "bookingUrl": "https://www.berghoferin.it/en",
    "checkedAt": "2027-01-01",
    "source": "The hotel's own website: lowest price a night for two"
+  },
+  "bethlen-estates-transylvania": {
+   "nightlyGbp": 255,
+   "checkin": "2027-01-29",
+   "exactDate": true,
+   "bookingUrl": "https://be.synxis.com/?adult=2&level=hotel&chain=22402&hotel=47720",
+   "checkedAt": "2027-01-01",
+   "source": "The hotel's own website: lowest price a night for two (taxes included, converted from EUR)"
   },
   "biohotel-schwanen": {
    "nightlyGbp": 411,
@@ -818,6 +842,14 @@
    "checkedAt": "2027-01-01",
    "source": "The hotel's own website: lowest price a night for two"
   },
+  "cataloochee-ranch": {
+   "nightlyGbp": 460,
+   "checkin": "2027-01-03",
+   "exactDate": true,
+   "bookingUrl": "https://be.synxis.com/?adult=2&level=hotel&chain=8565&hotel=45522",
+   "checkedAt": "2027-01-01",
+   "source": "The hotel's own website: lowest price a night for two (taxes included, converted from USD)"
+  },
   "cayo-levantado-resort": {
    "nightlyGbp": 1022,
    "checkin": "2027-03-10",
@@ -890,6 +922,14 @@
    "exactDate": false,
    "bookingUrl": "https://www.booking.com/hotel/nl/chateau-neercanne-oostwegel-collection-member-of-relais-chateaux.en-gb.html",
    "checkedAt": "2026-12-08"
+  },
+  "chatham-inn-relais-chateaux": {
+   "nightlyGbp": 465,
+   "checkin": "2027-01-27",
+   "exactDate": true,
+   "bookingUrl": "https://be.synxis.com/?adult=2&level=hotel&chain=8565&hotel=15646",
+   "checkedAt": "2027-01-01",
+   "source": "The hotel's own website: lowest price a night for two (taxes included, converted from USD)"
   },
   "cheval-blanc-randheli": {
    "nightlyGbp": 5085,
@@ -1017,6 +1057,30 @@
    "bookingUrl": "https://www.booking.com/hotel/us/crosby-street.en-gb.html",
    "checkedAt": "2026-12-08"
   },
+  "dakota-glasgow": {
+   "nightlyGbp": 145,
+   "checkin": "2027-01-27",
+   "exactDate": true,
+   "bookingUrl": "https://secure.dakotahotels.co.uk/convert/site/Dakota%20Glasgow/en/index.html",
+   "checkedAt": "2027-01-01",
+   "source": "The hotel's own website: lowest price a night for two (taxes included)"
+  },
+  "dakota-manchester": {
+   "nightlyGbp": 155,
+   "checkin": "2027-02-03",
+   "exactDate": true,
+   "bookingUrl": "https://secure.dakotahotels.co.uk/convert/site/Dakota%20Manchester/en/index.html",
+   "checkedAt": "2027-01-01",
+   "source": "The hotel's own website: lowest price a night for two (taxes included)"
+  },
+  "dar-tantora-the-house-hotel": {
+   "nightlyGbp": 295,
+   "checkin": "2027-09-01",
+   "exactDate": true,
+   "bookingUrl": "https://be.synxis.com/?adult=2&level=hotel&chain=27327&hotel=101241",
+   "checkedAt": "2027-01-01",
+   "source": "The hotel's own website: lowest price a night for two (taxes included, converted from SAR)"
+  },
   "das-edelweiss": {
    "nightlyGbp": 698,
    "checkin": "2027-01-21",
@@ -1083,6 +1147,14 @@
    "bookingUrl": "https://www.booking.com/hotel/fr/domaine-de-rochevilaine.en-gb.html",
    "checkedAt": "2026-12-08"
   },
+  "domaine-le-mouflon-dor": {
+   "nightlyGbp": 310,
+   "checkin": "2027-09-26",
+   "exactDate": true,
+   "bookingUrl": "https://be.synxis.com/?adult=2&level=hotel&chain=8565&hotel=47641",
+   "checkedAt": "2027-01-01",
+   "source": "The hotel's own website: lowest price a night for two (taxes included, converted from EUR)"
+  },
   "donna-coraly-country-boutique-hotel": {
    "nightlyGbp": 353,
    "checkin": "2027-06-17",
@@ -1119,12 +1191,28 @@
    "bookingUrl": "https://www.booking.com/hotel/es/dunas-de-formentera.en-gb.html",
    "checkedAt": "2026-12-08"
   },
+  "dunton-hot-springs": {
+   "nightlyGbp": 1105,
+   "checkin": "2027-05-01",
+   "exactDate": true,
+   "bookingUrl": "https://be.synxis.com/?adult=2&level=hotel&chain=8565&hotel=63185",
+   "checkedAt": "2027-01-01",
+   "source": "The hotel's own website: lowest price a night for two (taxes included, converted from USD)"
+  },
   "eco-palms-house-sapa-retreat": {
    "nightlyGbp": 70,
    "checkin": "2027-01-21",
    "exactDate": false,
    "bookingUrl": "https://www.booking.com/hotel/vn/eco-palms-house-sapa.en-gb.html",
    "checkedAt": "2026-12-08"
+  },
+  "eilert-smith-hotel": {
+   "nightlyGbp": 385,
+   "checkin": "2027-01-11",
+   "exactDate": true,
+   "bookingUrl": "https://be.synxis.com/?adult=2&level=hotel&chain=9083&hotel=10904",
+   "checkedAt": "2027-01-01",
+   "source": "The hotel's own website: lowest price a night for two (taxes included, converted from NOK)"
   },
   "elva-hotel": {
    "nightlyGbp": 326,
@@ -1155,6 +1243,14 @@
    "exactDate": false,
    "bookingUrl": "https://www.booking.com/hotel/jp/enowa-da-fen-xian-you-bu-shi-tang-bu-yuan-ting.en-gb.html",
    "checkedAt": "2026-12-08"
+  },
+  "eolo-patagonias-spirit": {
+   "nightlyGbp": 1390,
+   "checkin": "2027-01-19",
+   "exactDate": true,
+   "bookingUrl": "https://be.synxis.com/?adult=2&level=hotel&chain=8565&hotel=27573",
+   "checkedAt": "2027-01-01",
+   "source": "The hotel's own website: lowest price a night for two (taxes included, converted from USD)"
   },
   "eriro": {
    "nightlyGbp": 1290,
@@ -1619,6 +1715,14 @@
    "checkedAt": "2027-01-01",
    "source": "Booking.com price a night, 2 adults"
   },
+  "harveys-point": {
+   "nightlyGbp": 165,
+   "checkin": "2027-10-25",
+   "exactDate": true,
+   "bookingUrl": "https://bookings.harveyspoint.com/convert/site/Harveys%20Point/en/index.html",
+   "checkedAt": "2027-01-01",
+   "source": "The hotel's own website: lowest price a night for two (taxes included, converted from EUR)"
+  },
   "heights-house-hotel": {
    "nightlyGbp": 304,
    "checkin": "2027-01-21",
@@ -1633,6 +1737,14 @@
    "bookingUrl": "https://www.hemingways-collection.com/ol-seki-mara/",
    "checkedAt": "2027-01-01",
    "source": "The hotel's own website: lowest price a night for two"
+  },
+  "here-baa-atoll": {
+   "nightlyGbp": 9135,
+   "checkin": "2027-05-01",
+   "exactDate": true,
+   "bookingUrl": "https://be.synxis.com/?adult=2&level=hotel&chain=5154&hotel=97139",
+   "checkedAt": "2027-01-01",
+   "source": "The hotel's own website: lowest price a night for two (taxes included, converted from USD)"
   },
   "hermitage-bay-antigua": {
    "nightlyGbp": 2235,
@@ -1725,6 +1837,14 @@
    "bookingUrl": "https://www.booking.com/hotel/it/cala-di-volpe.en-gb.html",
    "checkedAt": "2027-01-01",
    "source": "Booking.com price a night, 2 adults"
+  },
+  "hotel-colline-de-france": {
+   "nightlyGbp": 165,
+   "checkin": "2027-02-24",
+   "exactDate": true,
+   "bookingUrl": "https://book.omnibees.com/hotelresults?q=6755",
+   "checkedAt": "2027-01-01",
+   "source": "The hotel's own website: lowest price a night for two (taxes included, converted from BRL)"
   },
   "hotel-daphne": {
    "nightlyGbp": 261,
@@ -1906,6 +2026,14 @@
    "bookingUrl": "https://www.booking.com/hotel/it/quelle-s-natur-spa-resort.en-gb.html",
    "checkedAt": "2027-01-01",
    "source": "Booking.com price a night, 2 adults"
+  },
+  "hotel-ritta-hoppner": {
+   "nightlyGbp": 75,
+   "checkin": "2027-08-11",
+   "exactDate": true,
+   "bookingUrl": "https://book.omnibees.com/hotelresults?c=4214&q=7508",
+   "checkedAt": "2027-01-01",
+   "source": "The hotel's own website: lowest price a night for two (taxes included, converted from BRL)"
   },
   "hotel-sainte-victoire-vauvenargues": {
    "nightlyGbp": 163,
@@ -2249,6 +2377,14 @@
    "checkedAt": "2027-01-01",
    "source": "The hotel's own website: lowest price a night for two (taxes included)"
   },
+  "kokomo-private-island-fiji": {
+   "nightlyGbp": 2495,
+   "checkin": "2027-04-24",
+   "exactDate": true,
+   "bookingUrl": "https://be.synxis.com/?adult=2&level=hotel&chain=27082&hotel=31239",
+   "checkedAt": "2027-01-01",
+   "source": "The hotel's own website: lowest price a night for two (taxes included, converted from USD)"
+  },
   "komandoo-island-resort": {
    "nightlyGbp": 1521,
    "checkin": "2027-03-10",
@@ -2464,6 +2600,14 @@
    "bookingUrl": "https://www.booking.com/hotel/pf/le-taha-a-island-resort-amp-spa.en-gb.html",
    "checkedAt": "2026-12-08"
   },
+  "lecrans-hotel-spa": {
+   "nightlyGbp": 715,
+   "checkin": "2027-03-09",
+   "exactDate": true,
+   "bookingUrl": "https://be.synxis.com/?adult=2&level=hotel&chain=24447&hotel=6808",
+   "checkedAt": "2027-01-01",
+   "source": "The hotel's own website: lowest price a night for two (taxes included, converted from CHF)"
+  },
   "les-lumieres-versailles": {
    "nightlyGbp": 491,
    "checkin": "2027-03-10",
@@ -2532,6 +2676,14 @@
    "checkedAt": "2027-01-01",
    "source": "Booking.com price a night, 2 adults"
   },
+  "little-palm-island-florida-keys": {
+   "nightlyGbp": 1425,
+   "checkin": "2027-08-02",
+   "exactDate": true,
+   "bookingUrl": "https://be.synxis.com/?adult=2&level=hotel&chain=8565&hotel=46279",
+   "checkedAt": "2027-01-01",
+   "source": "The hotel's own website: lowest price a night for two (taxes included, converted from USD)"
+  },
   "lon-retreat-spa": {
    "nightlyGbp": 333,
    "checkin": "2027-03-10",
@@ -2577,6 +2729,14 @@
    "exactDate": false,
    "bookingUrl": "https://www.booking.com/hotel/mv/lux-south-ari-atoll-resort-amb-villas.en-gb.html",
    "checkedAt": "2026-12-08"
+  },
+  "macakizi-bodrum": {
+   "nightlyGbp": 375,
+   "checkin": "2027-05-06",
+   "exactDate": true,
+   "bookingUrl": "https://be.synxis.com/?adult=2&level=hotel&chain=29979&hotel=40579",
+   "checkedAt": "2027-01-01",
+   "source": "The hotel's own website: lowest price a night for two (taxes included, converted from EUR)"
   },
   "macarthur-place-hotel-spa": {
    "nightlyGbp": 713,
@@ -2727,6 +2887,14 @@
    "bookingUrl": "https://www.booking.com/hotel/cn/shang-hai-xi-an-mei-gao-mei-jiu-dian.en-gb.html",
    "checkedAt": "2027-01-01",
    "source": "Booking.com price a night, 2 adults"
+  },
+  "mii-amo": {
+   "nightlyGbp": 1830,
+   "checkin": "2027-07-11",
+   "exactDate": true,
+   "bookingUrl": "https://be.synxis.com/?adult=2&level=hotel&chain=8565&hotel=42087",
+   "checkedAt": "2027-01-01",
+   "source": "The hotel's own website: lowest price a night for two (taxes included, converted from USD)"
   },
   "miiro-the-mansard": {
    "nightlyGbp": 384,
@@ -2918,6 +3086,14 @@
    "exactDate": false,
    "bookingUrl": "https://www.booking.com/hotel/ph/nustar-cebu.en-gb.html",
    "checkedAt": "2026-12-08"
+  },
+  "ocean-house": {
+   "nightlyGbp": 545,
+   "checkin": "2027-04-01",
+   "exactDate": true,
+   "bookingUrl": "https://be.synxis.com/?adult=2&level=hotel&chain=8565&hotel=55390",
+   "checkedAt": "2027-01-01",
+   "source": "The hotel's own website: lowest price a night for two (taxes included, converted from USD)"
   },
   "okapuka-safari-lodge": {
    "nightlyGbp": 169,
@@ -3649,6 +3825,14 @@
    "bookingUrl": "https://www.booking.com/hotel/ad/sport-hermitage-spa.en-gb.html",
    "checkedAt": "2026-12-08"
   },
+  "st-julien-hotel-spa": {
+   "nightlyGbp": 260,
+   "checkin": "2027-01-02",
+   "exactDate": true,
+   "bookingUrl": "https://be.synxis.com/?adult=2&level=hotel&chain=10237&hotel=27175",
+   "checkedAt": "2027-01-01",
+   "source": "The hotel's own website: lowest price a night for two (taxes included, converted from USD)"
+  },
   "stary-niedzwiedz": {
    "nightlyGbp": 187,
    "checkin": "2027-01-21",
@@ -3806,6 +3990,14 @@
    "checkedAt": "2027-01-01",
    "source": "Booking.com price a night over 3 nights, 2 adults"
   },
+  "the-caves-jamaica": {
+   "nightlyGbp": 340,
+   "checkin": "2027-04-23",
+   "exactDate": true,
+   "bookingUrl": "https://be.synxis.com/?adult=2&level=hotel&chain=7576&hotel=19283",
+   "checkedAt": "2027-01-01",
+   "source": "The hotel's own website: lowest price a night for two (taxes included, converted from USD)"
+  },
   "the-celestine-new-orleans": {
    "nightlyGbp": 381,
    "checkin": "2027-01-21",
@@ -3841,6 +4033,14 @@
    "exactDate": false,
    "bookingUrl": "https://www.booking.com/hotel/nz/the-clements-cambridge1.en-gb.html",
    "checkedAt": "2026-12-08"
+  },
+  "the-douglas": {
+   "nightlyGbp": 410,
+   "checkin": "2027-01-04",
+   "exactDate": true,
+   "bookingUrl": "https://be.synxis.com/?adult=2&level=hotel&chain=33281&hotel=48320",
+   "checkedAt": "2027-01-01",
+   "source": "The hotel's own website: lowest price a night for two (taxes included, converted from USD)"
   },
   "the-feathers-hotel-at-woodstock": {
    "nightlyGbp": 305,
@@ -3940,6 +4140,14 @@
    "bookingUrl": "https://www.booking.com/hotel/ca/the-lodge-at-bow-lake.en-gb.html",
    "checkedAt": "2026-12-08"
   },
+  "the-lodge-at-glendorn": {
+   "nightlyGbp": 590,
+   "checkin": "2027-01-06",
+   "exactDate": true,
+   "bookingUrl": "https://be.synxis.com/?adult=2&level=hotel&chain=8565&hotel=22611",
+   "checkedAt": "2027-01-01",
+   "source": "The hotel's own website: lowest price a night for two (taxes included, converted from USD)"
+  },
   "the-manse": {
    "nightlyGbp": 485,
    "checkin": null,
@@ -4008,6 +4216,22 @@
    "bookingUrl": "https://www.booking.com/hotel/us/the-pinch-charleston-charleston.en-gb.html",
    "checkedAt": "2026-12-08"
   },
+  "the-potlatch-club-boutique-hotel": {
+   "nightlyGbp": 775,
+   "checkin": "2027-06-01",
+   "exactDate": true,
+   "bookingUrl": "https://be.synxis.com/?adult=2&level=hotel&chain=32758&hotel=47134",
+   "checkedAt": "2027-01-01",
+   "source": "The hotel's own website: lowest price a night for two (taxes included, converted from USD)"
+  },
+  "the-ranch-at-rock-creek": {
+   "nightlyGbp": 2460,
+   "checkin": "2027-01-13",
+   "exactDate": true,
+   "bookingUrl": "https://be.synxis.com/?adult=2&level=hotel&chain=24447&hotel=101153",
+   "checkedAt": "2027-01-01",
+   "source": "The hotel's own website: lowest price a night for two (taxes included, converted from USD)"
+  },
   "the-reserve-hotel": {
    "nightlyGbp": 970,
    "checkin": "2027-06-15",
@@ -4055,6 +4279,14 @@
    "bookingUrl": "https://www.booking.com/hotel/us/ritz-carlton-naples.en-gb.html",
    "checkedAt": "2026-12-08"
   },
+  "the-ross": {
+   "nightlyGbp": 105,
+   "checkin": "2027-01-29",
+   "exactDate": true,
+   "bookingUrl": "https://secure.theross.ie/convert/site/The%20Ross%20Hotel/en/index.html",
+   "checkedAt": "2027-01-01",
+   "source": "The hotel's own website: lowest price a night for two (taxes included)"
+  },
   "the-royal-madikwe-luxury-safari-villas": {
    "nightlyGbp": 1770,
    "checkin": "2027-01-21",
@@ -4069,6 +4301,22 @@
    "bookingUrl": "https://www.booking.com/hotel/au/the-sanctuary-at-alba-thermal-springs-amp-spa.en-gb.html",
    "checkedAt": "2026-12-08"
   },
+  "the-sanctuary-at-kiawah-island-golf-resort": {
+   "nightlyGbp": 265,
+   "checkin": "2027-01-07",
+   "exactDate": true,
+   "bookingUrl": "https://be.synxis.com/?adult=2&level=hotel&chain=10237&hotel=27284",
+   "checkedAt": "2027-01-01",
+   "source": "The hotel's own website: lowest price a night for two (taxes included, converted from USD)"
+  },
+  "the-shinmonzen-kyoto": {
+   "nightlyGbp": 730,
+   "checkin": "2027-09-01",
+   "exactDate": true,
+   "bookingUrl": "https://be.synxis.com/?adult=2&level=hotel&chain=29146&hotel=39011",
+   "checkedAt": "2027-01-01",
+   "source": "The hotel's own website: lowest price a night for two (taxes included, converted from JPY)"
+  },
   "the-siam-bangkok": {
    "nightlyGbp": 554,
    "checkin": "2027-03-10",
@@ -4076,6 +4324,14 @@
    "bookingUrl": "https://www.booking.com/hotel/th/the-siam.en-gb.html",
    "checkedAt": "2027-01-01",
    "source": "Booking.com price a night, 2 adults"
+  },
+  "the-social-house-nairobi": {
+   "nightlyGbp": 120,
+   "checkin": "2027-01-15",
+   "exactDate": true,
+   "bookingUrl": "https://be.synxis.com/?adult=2&level=hotel&chain=10237&hotel=10283",
+   "checkedAt": "2027-01-01",
+   "source": "The hotel's own website: lowest price a night for two (taxes included, converted from USD)"
   },
   "the-st-regis-al-mouj-muscat-resort": {
    "nightlyGbp": 332,
@@ -4237,6 +4493,14 @@
    "bookingUrl": "https://www.booking.com/hotel/pt/tivoli-kopke-porto-gaia.en-gb.html",
    "checkedAt": "2026-12-08"
   },
+  "toa-hotel-and-spa-zanzibar": {
+   "nightlyGbp": 185,
+   "checkin": "2027-03-15",
+   "exactDate": true,
+   "bookingUrl": "https://be.synxis.com/?adult=2&level=hotel&chain=10237&hotel=37671",
+   "checkedAt": "2027-01-01",
+   "source": "The hotel's own website: lowest price a night for two (taxes included, converted from USD)"
+  },
   "toile-blanche": {
    "nightlyGbp": 213,
    "checkin": "2027-01-21",
@@ -4259,6 +4523,22 @@
    "bookingUrl": "https://www.booking.com/hotel/us/tourists.en-gb.html",
    "checkedAt": "2026-12-08"
   },
+  "treasury-on-collins": {
+   "nightlyGbp": 175,
+   "checkin": "2027-04-14",
+   "exactDate": true,
+   "bookingUrl": "https://bookings.travelclick.com/96972",
+   "checkedAt": "2027-01-01",
+   "source": "The hotel's own website: lowest price a night for two (taxes included, converted from AUD)"
+  },
+  "tributary-hotel": {
+   "nightlyGbp": 695,
+   "checkin": "2027-01-11",
+   "exactDate": true,
+   "bookingUrl": "https://be.synxis.com/?adult=2&level=hotel&chain=8565&hotel=41301",
+   "checkedAt": "2027-01-01",
+   "source": "The hotel's own website: lowest price a night for two (taxes included, converted from USD)"
+  },
   "trs-yucatan-hotel": {
    "nightlyGbp": 736,
    "checkin": "2027-01-21",
@@ -4273,6 +4553,14 @@
    "bookingUrl": "https://www.booking.com/hotel/bz/turtle-inn.en-gb.html",
    "checkedAt": "2027-01-01",
    "source": "Booking.com price a night, 2 adults"
+  },
+  "twin-farms-vermont": {
+   "nightlyGbp": 2530,
+   "checkin": "2027-01-05",
+   "exactDate": true,
+   "bookingUrl": "https://be.synxis.com/?adult=2&level=hotel&chain=8565&hotel=56636",
+   "checkedAt": "2027-01-01",
+   "source": "The hotel's own website: lowest price a night for two (taxes included, converted from USD)"
   },
   "umaid-bhawan-palace-jodhpur": {
    "nightlyGbp": 764,
@@ -4371,6 +4659,14 @@
    "checkedAt": "2027-01-01",
    "source": "Booking.com price a night, 2 adults"
   },
+  "villa-korta-katarina-winery": {
+   "nightlyGbp": 1500,
+   "checkin": "2027-03-01",
+   "exactDate": true,
+   "bookingUrl": "https://be.synxis.com/?adult=2&level=hotel&chain=8565&hotel=32258",
+   "checkedAt": "2027-01-01",
+   "source": "The hotel's own website: lowest price a night for two (taxes included, converted from EUR)"
+  },
   "villa-orsula-dubrovnik": {
    "nightlyGbp": 1086,
    "checkin": "2027-05-11",
@@ -4455,6 +4751,14 @@
    "bookingUrl": "https://www.booking.com/hotel/lk/water-garden-sigiriya.en-gb.html",
    "checkedAt": "2026-12-08"
   },
+  "weekapaug-inn": {
+   "nightlyGbp": 320,
+   "checkin": "2027-01-18",
+   "exactDate": true,
+   "bookingUrl": "https://be.synxis.com/?adult=2&level=hotel&chain=8565&hotel=59662",
+   "checkedAt": "2027-01-01",
+   "source": "The hotel's own website: lowest price a night for two (taxes included, converted from USD)"
+  },
   "welcomhotel-by-itc-hotels-pine-n-peak-pahalgam-premium-resort-overlook": {
    "nightlyGbp": 298,
    "checkin": "2027-05-11",
@@ -4506,6 +4810,14 @@
    "bookingUrl": "https://www.wildernessdestinations.com/africa/rwanda/volcanoes-national-park/bisate-lodge",
    "checkedAt": "2027-01-01",
    "source": "The hotel's own website: lowest price a night for two"
+  },
+  "winvian": {
+   "nightlyGbp": 790,
+   "checkin": "2027-01-02",
+   "exactDate": true,
+   "bookingUrl": "https://be.synxis.com/?adult=2&level=hotel&chain=8565&hotel=22911",
+   "checkedAt": "2027-01-01",
+   "source": "The hotel's own website: lowest price a night for two (taxes included, converted from USD)"
   },
   "wymara-resort-villas-turks-and-caicos": {
    "nightlyGbp": 1119,
