@@ -20,17 +20,24 @@
     if (add(f, 6) >= today) weeks.push({ from: f, gbp: dec(y.slice(i * 2, i * 2 + 2)) });
   }
   var have = weeks.filter(function (w) { return w.gbp; });
-  if (have.length < 16) { box.remove(); return; }
-  // fewer than half the weeks: only the stretch we know is drawn, and it says how many months that is (Oliver, 28 Dec 2026)
+  if (have.length < 3) { box.remove(); return; }
+  // fewer than half the weeks (from three up: Oliver, 1 Jan 2027, partial dates are better than none): one column a month, a bar for
+  // each week we know, empty months left empty. It says how many months it has, and never what is usual, cheapest or best
   var part = have.length < 26, title = "A year of prices";
   if (part) {
-    weeks = weeks.slice(weeks.indexOf(have[0]), weeks.indexOf(have[have.length - 1]) + 1);
     var seen = {}; have.forEach(function (w) { seen[add(w.from, 3).slice(0, 7)] = 1; });
-    title = "Prices for " + Object.keys(seen).length + " months";
+    var some = Object.keys(seen).length;
+    title = "Prices for " + some + (some === 1 ? " month" : " months");
+    // the known weeks in order, and a gap for each month between them that has none
+    var byMonth = {}, line = [], m0 = add(have[0].from, 3).slice(0, 7), mEnd = add(have[have.length - 1].from, 3).slice(0, 7);
+    have.forEach(function (w) { var k = add(w.from, 3).slice(0, 7); (byMonth[k] = byMonth[k] || []).push(w); });
+    for (var mk = m0; mk <= mEnd; mk = add(mk + "-28", 7).slice(0, 7)) line = line.concat(byMonth[mk] || [{ from: mk + "-01", gap: 1 }]);
+    weeks = line;
   }
   var sorted = have.map(function (w) { return w.gbp; }).sort(function (a, b) { return a - b; }), h = sorted.length >> 1;
   var usual = sorted.length % 2 ? sorted[h] : (sorted[h - 1] + sorted[h]) / 2, max = sorted[sorted.length - 1];
   function band(v) { return v < usual * 0.95 ? "low" : v > usual * 1.12 ? "high" : "usual"; }
+  function monthOf(w) { return w.gap ? w.from.slice(0, 7) : add(w.from, 3).slice(0, 7); }
   var ahead = have.filter(function (w) { return w.from >= today; });
   var low = ahead.reduce(function (a, b) { return b.gbp < a.gbp ? b : a; }), high = ahead.reduce(function (a, b) { return b.gbp > a.gbp ? b : a; });
   // the Prices tile at the top of the page says the same
@@ -51,7 +58,7 @@
   if (known < 4) vip = {};
   var months = [];
   weeks.forEach(function (w) {
-    var k = add(w.from, 3).slice(0, 7), last = months[months.length - 1];
+    var k = monthOf(w), last = months[months.length - 1];
     if (last && last.k === k) last.n++; else months.push({ k: k, n: 1 });
   });
   var hasVip = Object.keys(vip).length > 0;
@@ -75,21 +82,29 @@
     "#soYear .y-ends button:hover{border-color:var(--high)}#soYear .y-ends button:focus-visible{outline:3px solid var(--high);outline-offset:2px}" +
     "#soYear .y-ends small{display:block;font-size:14px;color:var(--sub)}#soYear .y-ends b{display:block;font-size:23px;line-height:1.2;font-weight:900}#soYear .y-ends .l b{color:var(--lowT)}#soYear .y-ends .h b{color:var(--highT)}#soYear .y-ends span{font-size:15px;font-weight:600}" +
     "#soYear .y-note{margin:12px 0 0;font-size:13.5px;line-height:1.45;color:var(--sub)}" +
+    "#soYear .y-bars span{flex:1;min-width:0;height:100%;display:flex;gap:2px}#soYear .y-bars u{position:relative;text-decoration:none}#soYear .y-bars s{position:absolute;bottom:100%;left:50%;transform:translateX(-50%);margin-bottom:3px;font-size:13px;font-style:normal;font-weight:800;text-decoration:none;white-space:nowrap;color:var(--ink)}" +
+    "#soYear .y-live{display:block;margin-top:14px;padding:13px 16px;border-radius:14px;background:#E8501A;color:#fff;font-size:19px;font-weight:800;text-align:center;text-decoration:none}#soYear .y-live:focus-visible{outline:3px solid var(--high);outline-offset:2px}" +
     "@media (min-width:900px){#soYear .y-bars{height:180px}}";
   document.head.appendChild(css);
-  var spread = high.gbp / low.gbp >= 1.15;
+  var spread = !part && low && high.gbp / low.gbp >= 1.15, tall = part && weeks.length <= 8 ? 82 : 100;
+  function bar(w) {
+    var h = (w.gbp / max) * tall;
+    return "<i>" + (w.gbp ? '<u class="' + (part ? "usual" : band(w.gbp)) + '" style="height:' + h.toFixed(1) + '%">' + (tall < 100 ? "<s>" + money(w.gbp) + "</s>" : "") + "</u>" : "") + "</i>";
+  }
   box.innerHTML =
-    '<div class="y-top"><div><h3>' + title + '</h3><div class="y-read" aria-live="off"></div></div><div class="y-us"><b>' + money(usual) + "</b><span>usual night</span></div></div>" +
+    '<div class="y-top"><div><h3>' + title + '</h3><div class="y-read" aria-live="off"></div></div><div class="y-us"><b>' + (!part ? money(usual) : money(sorted[0]) + (money(sorted[0]) === money(max) ? "" : " - " + money(max))) + "</b><span>" + (part ? "a night" : "usual night") + "</span></div></div>" +
     '<div class="y-bars" role="img" aria-label="' + title + '">' +
-    weeks.map(function (w) { return "<i>" + (w.gbp ? '<u class="' + band(w.gbp) + '" style="height:' + ((w.gbp / max) * 100).toFixed(1) + '%"></u>' : "") + "</i>"; }).join("") +
-    '<div class="y-line" style="bottom:' + ((usual / max) * 100).toFixed(1) + '%"></div></div>' +
-    (hasVip ? '<div class="y-row y-vip" aria-hidden="true">' + months.map(function (m) { return '<span style="flex-grow:' + m.n + '"' + (vip[m.k] ? ' class="v"' : "") + ">" + (vip[m.k] && m.n > 2 ? "VIP" : "") + "</span>"; }).join("") + "</div>" : "") +
-    '<div class="y-row" aria-hidden="true">' + months.map(function (m) { return '<span style="flex-grow:' + m.n + '">' + (m.n > 1 ? MON[Number(m.k.slice(5)) - 1].charAt(0) : "") + "</span>"; }).join("") + "</div>" +
-    '<div class="y-key"><span><em class="low"></em>Below usual</span><span><em class="usual"></em>Usual</span><span><em class="high"></em>Above usual</span>' + (hasVip ? '<span><em class="v">VIP</em>VIP perks rate cheaper</span>' : "") + "</div>" +
+    (part
+      ? months.map(function (m) { return "<span>" + weeks.filter(function (w) { return monthOf(w) === m.k; }).map(bar).join("") + "</span>"; }).join("")
+      : weeks.map(bar).join("") + '<div class="y-line" style="bottom:' + ((usual / max) * 100).toFixed(1) + '%"></div>') + "</div>" +
+    (hasVip ? '<div class="y-row y-vip" aria-hidden="true">' + months.map(function (m) { return '<span style="flex-grow:' + (part ? 1 : m.n) + '"' + (vip[m.k] ? ' class="v"' : "") + ">" + (vip[m.k] && (part || m.n > 2) ? "VIP" : "") + "</span>"; }).join("") + "</div>" : "") +
+    '<div class="y-row" aria-hidden="true">' + months.map(function (m) { return '<span style="flex-grow:' + (part ? 1 : m.n) + '">' + (part || m.n > 1 ? MON[Number(m.k.slice(5)) - 1].charAt(0) : "") + "</span>"; }).join("") + "</div>" +
+    '<div class="y-key">' + (part ? "" : '<span><em class="low"></em>Below usual</span><span><em class="usual"></em>Usual</span><span><em class="high"></em>Above usual</span>') + (hasVip ? '<span><em class="v">VIP</em>VIP perks rate cheaper</span>' : "") + "</div>" +
     (spread ? '<div class="y-ends">' + [["l", "Cheapest week", low], ["h", "Most expensive week", high]].map(function (x) {
       return '<button type="button" class="' + x[0] + '" data-from="' + x[2].from + '"><small>' + x[1] + "</small><b>" + money(x[2].gbp) + "</b><span>" + span(x[2]) + "</span></button>";
     }).join("") + "</div>" : "") +
-    '<p class="y-note">Typical prices a night for two, checked every week.' + (part ? '</p><p class="y-note">We look for the other months every day.' : have.length < weeks.length ? " A gap means no price was found." : "") + "</p>";
+    '<p class="y-note">Typical prices a night for two, checked every week.' + (part ? '</p><p class="y-note">We look for the other months every day.' : have.length < weeks.length ? " A gap means no price was found." : "") + "</p>" +
+    (part ? '<a class="y-live" href="#so2-dates">Prices for your dates</a>' : "");
 
   // point at a week (or slide a finger along the bars) to read its price
   var bars = box.querySelector(".y-bars"), read = box.querySelector(".y-read"), cells = bars.querySelectorAll("i"), at = -1;
@@ -101,9 +116,13 @@
     if (n < 0) { read.textContent = ""; return; }
     cells[n].classList.add("at");
     var w = weeks[n];
-    read.innerHTML = "<span>" + span(w) + "</span> <b>" + (w.gbp ? money(w.gbp) : "-") + "</b>";
+    read.innerHTML = "<span>" + (w.gap ? MON[Number(w.from.slice(5, 7)) - 1] : span(w)) + "</span> <b>" + (w.gbp ? money(w.gbp) : "-") + "</b>";
   }
-  function move(e) { var r = bars.getBoundingClientRect(); show(Math.max(0, Math.min(weeks.length - 1, Math.floor(((e.clientX - r.left) / r.width) * weeks.length)))); }
+  function move(e) { var r = bars.getBoundingClientRect(); if (!part) { show(Math.max(0, Math.min(weeks.length - 1, Math.floor(((e.clientX - r.left) / r.width) * weeks.length)))); return; }
+    var n = 0;
+    cells.forEach(function (c, k) { if (e.clientX >= c.getBoundingClientRect().left) n = k; });
+    show(n);
+  }
   bars.addEventListener("pointermove", move);
   bars.addEventListener("pointerdown", move);
   bars.addEventListener("pointerleave", function (e) { if (e.pointerType === "mouse") show(-1); });
