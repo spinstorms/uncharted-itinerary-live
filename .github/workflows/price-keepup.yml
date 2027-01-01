@@ -1,7 +1,8 @@
 name: Hotel prices, every day (free)
 
 # Oliver, 28 Dec 2026: "Keep doing this pricing search, using WhataHotel, using the LiteAPI continuously. We don't want to
-# have any gaps." Every hotel and every week of the year is asked again once a week, a seventh of it each night. Free: the
+# have any gaps." Every hotel and every week of the year is asked again once a week, a seventh of it each night, and every
+# empty week again in other ways, hotels with the fewest weeks first (1 Jan 2027). Free: the
 # LiteAPI live lookups and our own WhataHotel! function. The PAID index (price-year.yml) is never started from here.
 on:
   schedule:
@@ -9,7 +10,7 @@ on:
   workflow_dispatch:
     inputs:
       missing:
-        description: "Only the hotels with no prices yet, all of them now"
+        description: "Only the weeks with no price yet, all hotels, all of them now (up to three hours)"
         type: boolean
         default: false
 
@@ -24,11 +25,11 @@ concurrency:
 jobs:
   ask:
     runs-on: ubuntu-latest
-    timeout-minutes: 110
+    timeout-minutes: 175
     strategy:
       fail-fast: false
       matrix:
-        source: [feed, partner]
+        source: ${{ fromJSON(inputs.missing && '["feed0", "feed1", "partner"]' || '["feed0", "partner"]') }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -36,16 +37,16 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - if: ${{ !inputs.missing }}
-        run: python3 -u scripts/price_keepup.py ${{ matrix.source }} ${{ matrix.source }}.json
-        env:
-          NUITEE_API_KEY: ${{ matrix.source == 'feed' && secrets.NUITEE_API_KEY || '' }}
-      - if: ${{ matrix.source == 'feed' }}
-        run: python3 -u scripts/price_keepup.py gaps feed.json ${{ inputs.missing && 'all' || '' }}
+      - if: ${{ !inputs.missing && matrix.source == 'feed0' }}
+        run: python3 -u scripts/price_keepup.py feed feed0.json
         env:
           NUITEE_API_KEY: ${{ secrets.NUITEE_API_KEY }}
-      - if: ${{ inputs.missing && matrix.source == 'partner' }}
-        run: python3 -u scripts/price_keepup.py partner partner.json all
+      - if: ${{ matrix.source != 'partner' }}
+        run: python3 -u scripts/price_keepup.py gaps ${{ matrix.source }}.json ${{ inputs.missing && 'all' || '' }} ${{ inputs.missing && (matrix.source == 'feed0' && '0/2' || '1/2') || '' }}
+        env:
+          NUITEE_API_KEY: ${{ secrets.NUITEE_API_KEY }}
+      - if: ${{ matrix.source == 'partner' }}
+        run: python3 -u scripts/price_keepup.py partner partner.json ${{ inputs.missing && 'all' || '' }}
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -70,7 +71,7 @@ jobs:
         with:
           path: ${{ runner.temp }}/found
           merge-multiple: true
-      - run: python3 -u scripts/price_keepup.py save "$RUNNER_TEMP/found/feed.json" "$RUNNER_TEMP/found/partner.json"
+      - run: python3 -u scripts/price_keepup.py save "$RUNNER_TEMP/found/feed0.json" "$RUNNER_TEMP/found/feed1.json" "$RUNNER_TEMP/found/partner.json"
       - name: Keep them and publish
         env:
           GH_TOKEN: ${{ github.token }}
