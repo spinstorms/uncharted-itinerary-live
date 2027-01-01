@@ -28076,6 +28076,758 @@
       "source": "LiteAPI indicative price (middle of the sample dates with a room)",
       "sampleCheckin": "2027-01-31",
       "checkedAt": "2027-01-01"
+    },
+    "yangshuo-li-river-resort": {
+      "nightlyGbp": 80,
+      "label": "From £80/nt",
+      "currency": "GBP",
+      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
+      "sampleCheckin": "2027-02-10",
+      "checkedAt": "2027-01-01"
+    },
+    "mondrian-hong-kong": {
+      "nightlyGbp": 180,
+      "label": "From £180/nt",
+      "currency": "GBP",
+      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
+      "sampleCheckin": "2027-02-10",
+      "checkedAt": "2027-01-01"
+    },
+    "the-arca": {
+      "nightlyGbp": 100,
+      "label": "From £100/nt",
+      "currency": "GBP",
+      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
+      "sampleCheckin": "2027-02-10",
+      "checkedAt": "2027-01-01"
+    },
+    "shore-amora-canggu": {
+      "nightlyGbp": 100,
+      "label": "From £100/nt",
+      "currency": "GBP",
+      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
+      "sampleCheckin": "2027-02-10",
+      "checkedAt": "2027-01-01"
+    },
+    "the-sebali-resort": {
+      "nightlyGbp": 110,
+      "label": "From £110/nt",
+      "currency": "GBP",
+      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
+      "sampleCheckin": "2027-02-10",
+      "checkedAt": "2027-01-01"
+    },
+    "kaamala-resort-ubud": {
+      "nightlyGbp": 100,
+      "label": "From £100/nt",
+      "currency": "GBP",
+      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
+      "sampleCheckin": "2027-02-10",
+      "checkedAt": "2027-01-01"
+    },
+    "padma-resort-ubud": {
+      "nightlyGbp": 185,
+      "label": "From £185/nt",
+      "currency": "GBP",
+      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
+      "sampleCheckin": "2027-02-10",
+      "checkedAt": "2027-01-01"
+    },
+    "wapa-di-ume-sidemen": {
+      "nightlyGbp": 115,
+      "label": "From £115/nt",
+      "currency": "GBP",
+      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
+      "sampleCheckin": "2027-02-10",
+      "checkedAt": "2027-01-01"
+    },
+    "beehouse-dijiwa-ubud": {
+      "nightlyGbp": 80,
+      "label": "From £80/nt",
+      "currency": "GBP",
+      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
+      "sampleCheckin": "2027-02-10",
+      "checkedAt": "2027-01-01"
+    },
+    "the-kayon-resort": {
+      "nightlyGbp": 170,
+      "label": "From £170/nt",
+      "currency": "GBP",
+      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
+      "sampleCheckin": "2027-02-10",
+      "checkedAt": "2027-01-01"
+    },
+    "aksari-resort-ubud": {
+      "nightlyGbp": 130,
+      "label": "From £130/nt",
+      "currency": "GBP",
+      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
+      "sampleCheckin": "2027-02-10",
+      "checkedAt": "2027-01-01"
+    },
+    "atalaya-villas-nusa-penida": {
+      "nightlyGbp": 120,
+      "label": "From £120/nt",
+      "currency": "GBP",
+      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
+      "sampleCheckin": "2027-02-10",
+      "checkedAt": "2027-01-01"
+    },
+    "ubud-valley-boutique-resort": {
+      "nightlyGbp": 120,
+      "label": "From £120/nt",
+      "currency": "GBP",
+      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
+      "sampleCheckin": "2027-02-10",
+      "checkedAt": "2027-01-01"
+    },
+    "lina-boutique-villas-and-spa": {
+      "nightlyGbp": 125,
+      "label": "From £125/nt",
+      "currency": "GBP",
+      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
+      "sampleCheckin": "2027-02-10",
+      "checkedAt": "2027-01-01"
+    },
+    "munduk-moding-plantation-nature-resort": {
+      "nightlyGbp": 235,
+      "label": "From £235/nt",
+      "currency": "GBP",
+      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
+      "sampleCheckin": "2027-02-10",
+      "checkedAt": "2027-01-01"
+    },
+    "tandjung-sari-hotel": {
+      "nightlyGbp": 215,
+      "label": "From £215/nt",
+      "currency": "GBP",
+      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
+      "sampleCheckin": "2027-02-10",
+      "checkedAt": "2027-01-01"
+    },
+    "komaneka-at-bisma-ubud": {
+      "nightlyGbp": 245,
+      "label": "From £245/nt",
+      "currency": "GBP",
+      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
+      "sampleCheckin": "2027-02-10",
+      "checkedAt": "2027-01-01"
+    },
+    "kelapa-retreat-and-spa": {
+      "nightlyGbp": 125,
+      "label": "From £125/nt",
+      "currency": "GBP",
+      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
+      "sampleCheckin": "2027-02-10",
+      "checkedAt": "2027-01-01"
+    },
+    "the-chandi-boutique-resort-and-spa": {
+      "nightlyGbp": 70,
+      "label": "From £70/nt",
+      "currency": "GBP",
+      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
+      "sampleCheckin": "2027-02-10",
+      "checkedAt": "2027-01-01"
+    },
+    "theanna-villa-and-spa-canggu": {
+      "nightlyGbp": 105,
+      "label": "From £105/nt",
+      "currency": "GBP",
+      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
+      "sampleCheckin": "2027-02-10",
+      "checkedAt": "2027-01-01"
+    },
+    "uma-sapna-seminyak": {
+      "nightlyGbp": 95,
+      "label": "From £95/nt",
+      "currency": "GBP",
+      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
+      "sampleCheckin": "2027-02-10",
+      "checkedAt": "2027-01-01"
+    },
+    "mana-eco-retreat": {
+      "nightlyGbp": 100,
+      "label": "From £100/nt",
+      "currency": "GBP",
+      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
+      "sampleCheckin": "2027-02-10",
+      "checkedAt": "2027-01-01"
+    },
+    "ratan-vilas": {
+      "nightlyGbp": 95,
+      "label": "From £95/nt",
+      "currency": "GBP",
+      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
+      "sampleCheckin": "2027-04-11",
+      "checkedAt": "2027-01-01"
+    },
+    "itc-windsor": {
+      "nightlyGbp": 215,
+      "label": "From £215/nt",
+      "currency": "GBP",
+      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
+      "sampleCheckin": "2027-04-11",
+      "checkedAt": "2027-01-01"
+    },
+    "taj-west-end": {
+      "nightlyGbp": 255,
+      "label": "From £255/nt",
+      "currency": "GBP",
+      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
+      "sampleCheckin": "2027-04-11",
+      "checkedAt": "2027-01-01"
+    },
+    "forte-kochi": {
+      "nightlyGbp": 115,
+      "label": "From £115/nt",
+      "currency": "GBP",
+      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
+      "sampleCheckin": "2027-04-11",
+      "checkedAt": "2027-01-01"
+    },
+    "daspan-house": {
+      "nightlyGbp": 170,
+      "label": "From £170/nt",
+      "currency": "GBP",
+      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
+      "sampleCheckin": "2027-04-11",
+      "checkedAt": "2027-01-01"
+    },
+    "brijrama-palace": {
+      "nightlyGbp": 270,
+      "label": "From £270/nt",
+      "currency": "GBP",
+      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
+      "sampleCheckin": "2027-06-15",
+      "checkedAt": "2027-01-01"
+    },
+    "albergo-il-monastero": {
+      "nightlyGbp": 260,
+      "label": "From £260/nt",
+      "currency": "GBP",
+      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
+      "sampleCheckin": "2027-06-15",
+      "checkedAt": "2027-01-01"
+    },
+    "hotel-kanazawa-zoushi": {
+      "nightlyGbp": 255,
+      "label": "From £255/nt",
+      "currency": "GBP",
+      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
+      "sampleCheckin": "2027-02-10",
+      "checkedAt": "2027-01-01"
+    },
+    "bna-alter-museum": {
+      "nightlyGbp": 95,
+      "label": "From £95/nt",
+      "currency": "GBP",
+      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
+      "sampleCheckin": "2027-02-10",
+      "checkedAt": "2027-01-01"
+    },
+    "22-pieces": {
+      "nightlyGbp": 135,
+      "label": "From £135/nt",
+      "currency": "GBP",
+      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
+      "sampleCheckin": "2027-02-10",
+      "checkedAt": "2027-01-01"
+    },
+    "the-machiya-hotel-takayama": {
+      "nightlyGbp": 105,
+      "label": "From £105/nt",
+      "currency": "GBP",
+      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
+      "sampleCheckin": "2027-06-15",
+      "checkedAt": "2027-01-01"
+    },
+    "iroriyado-hidaya": {
+      "nightlyGbp": 190,
+      "label": "From £190/nt",
+      "currency": "GBP",
+      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
+      "sampleCheckin": "2027-02-10",
+      "checkedAt": "2027-01-01"
+    },
+    "eightfold-urban-resort": {
+      "nightlyGbp": 210,
+      "label": "From £210/nt",
+      "currency": "GBP",
+      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
+      "sampleCheckin": "2027-02-10",
+      "checkedAt": "2027-01-01"
+    },
+    "golden-temple-retreat": {
+      "nightlyGbp": 60,
+      "label": "From £60/nt",
+      "currency": "GBP",
+      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
+      "sampleCheckin": "2027-04-11",
+      "checkedAt": "2027-01-01"
+    },
+    "viroths-hotel": {
+      "nightlyGbp": 135,
+      "label": "From £135/nt",
+      "currency": "GBP",
+      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
+      "sampleCheckin": "2027-04-11",
+      "checkedAt": "2027-01-01"
+    },
+    "two-seasons-siem-reap-hotel": {
+      "nightlyGbp": 70,
+      "label": "From £70/nt",
+      "currency": "GBP",
+      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
+      "sampleCheckin": "2027-02-10",
+      "checkedAt": "2027-01-01"
+    },
+    "the-belle-rive-boutique-hotel": {
+      "nightlyGbp": 80,
+      "label": "From £80/nt",
+      "currency": "GBP",
+      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
+      "sampleCheckin": "2027-04-11",
+      "checkedAt": "2027-01-01"
+    },
+    "anantara-peace-haven-tangalle-resort": {
+      "nightlyGbp": 295,
+      "label": "From £295/nt",
+      "currency": "GBP",
+      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
+      "sampleCheckin": "2027-02-10",
+      "checkedAt": "2027-01-01"
+    },
+    "agnus-unawatuna": {
+      "nightlyGbp": 125,
+      "label": "From £125/nt",
+      "currency": "GBP",
+      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
+      "sampleCheckin": "2027-04-11",
+      "checkedAt": "2027-01-01"
+    },
+    "anantara-kalutara-resort": {
+      "nightlyGbp": 270,
+      "label": "From £270/nt",
+      "currency": "GBP",
+      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
+      "sampleCheckin": "2027-02-10",
+      "checkedAt": "2027-01-01"
+    },
+    "yara-galle-fort": {
+      "nightlyGbp": 80,
+      "label": "From £80/nt",
+      "currency": "GBP",
+      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
+      "sampleCheckin": "2027-06-15",
+      "checkedAt": "2027-01-01"
+    },
+    "noordin-mews": {
+      "nightlyGbp": 205,
+      "label": "From £205/nt",
+      "currency": "GBP",
+      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
+      "sampleCheckin": "2027-02-10",
+      "checkedAt": "2027-01-01"
+    },
+    "the-barracks-hotel-sentosa": {
+      "nightlyGbp": 230,
+      "label": "From £230/nt",
+      "currency": "GBP",
+      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
+      "sampleCheckin": "2027-02-10",
+      "checkedAt": "2027-01-01"
+    },
+    "the-inside-house": {
+      "nightlyGbp": 145,
+      "label": "From £145/nt",
+      "currency": "GBP",
+      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
+      "sampleCheckin": "2027-02-10",
+      "checkedAt": "2027-01-01"
+    },
+    "na-nirand-romantic-boutique-resort": {
+      "nightlyGbp": 120,
+      "label": "From £120/nt",
+      "currency": "GBP",
+      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
+      "sampleCheckin": "2027-02-10",
+      "checkedAt": "2027-01-01"
+    },
+    "sea-dance-resort": {
+      "nightlyGbp": 110,
+      "label": "From £110/nt",
+      "currency": "GBP",
+      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
+      "sampleCheckin": "2027-02-10",
+      "checkedAt": "2027-01-01"
+    },
+    "avani-plus-khao-lak-resort": {
+      "nightlyGbp": 185,
+      "label": "From £185/nt",
+      "currency": "GBP",
+      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
+      "sampleCheckin": "2027-02-10",
+      "checkedAt": "2027-01-01"
+    },
+    "the-oriental-jade-hotel": {
+      "nightlyGbp": 145,
+      "label": "From £145/nt",
+      "currency": "GBP",
+      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
+      "sampleCheckin": "2027-02-10",
+      "checkedAt": "2027-01-01"
+    },
+    "meritel-hanoi": {
+      "nightlyGbp": 130,
+      "label": "From £130/nt",
+      "currency": "GBP",
+      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
+      "sampleCheckin": "2027-02-10",
+      "checkedAt": "2027-01-01"
+    },
+    "allegro-hoi-an": {
+      "nightlyGbp": 90,
+      "label": "From £90/nt",
+      "currency": "GBP",
+      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
+      "sampleCheckin": "2027-02-10",
+      "checkedAt": "2027-01-01"
+    },
+    "little-riverside-hoi-an": {
+      "nightlyGbp": 100,
+      "label": "From £100/nt",
+      "currency": "GBP",
+      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
+      "sampleCheckin": "2027-02-10",
+      "checkedAt": "2027-01-01"
+    },
+    "arakur-ushuaia-resort-and-spa": {
+      "nightlyGbp": 165,
+      "label": "From £165/nt",
+      "currency": "GBP",
+      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
+      "sampleCheckin": "2027-02-10",
+      "checkedAt": "2027-01-01"
+    },
+    "emporium-hotel-south-bank": {
+      "nightlyGbp": 230,
+      "label": "From £230/nt",
+      "currency": "GBP",
+      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
+      "sampleCheckin": "2027-06-15",
+      "checkedAt": "2027-01-01"
+    },
+    "treasury-on-collins": {
+      "nightlyGbp": 250,
+      "label": "From £250/nt",
+      "currency": "GBP",
+      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
+      "sampleCheckin": "2027-04-11",
+      "checkedAt": "2027-01-01"
+    },
+    "the-florance": {
+      "nightlyGbp": 155,
+      "label": "From £155/nt",
+      "currency": "GBP",
+      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
+      "sampleCheckin": "2027-02-10",
+      "checkedAt": "2027-01-01"
+    },
+    "hotel-ritta-hoppner": {
+      "nightlyGbp": 120,
+      "label": "From £120/nt",
+      "currency": "GBP",
+      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
+      "sampleCheckin": "2027-02-10",
+      "checkedAt": "2027-01-01"
+    },
+    "hotel-colline-de-france": {
+      "nightlyGbp": 215,
+      "label": "From £215/nt",
+      "currency": "GBP",
+      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
+      "sampleCheckin": "2027-02-10",
+      "checkedAt": "2027-01-01"
+    },
+    "bara-hotel": {
+      "nightlyGbp": 155,
+      "label": "From £155/nt",
+      "currency": "GBP",
+      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
+      "sampleCheckin": "2027-02-10",
+      "checkedAt": "2027-01-01"
+    },
+    "auberge-j-a-moisan": {
+      "nightlyGbp": 160,
+      "label": "From £160/nt",
+      "currency": "GBP",
+      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
+      "sampleCheckin": "2027-02-10",
+      "checkedAt": "2027-01-01"
+    },
+    "the-great-george": {
+      "nightlyGbp": 160,
+      "label": "From £160/nt",
+      "currency": "GBP",
+      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
+      "sampleCheckin": "2027-02-10",
+      "checkedAt": "2027-01-01"
+    },
+    "hotel-desertica": {
+      "nightlyGbp": 280,
+      "label": "From £280/nt",
+      "currency": "GBP",
+      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
+      "sampleCheckin": "2027-06-15",
+      "checkedAt": "2027-01-01"
+    },
+    "hotel-boutique-casona-del-colegio": {
+      "nightlyGbp": 175,
+      "label": "From £175/nt",
+      "currency": "GBP",
+      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
+      "sampleCheckin": "2027-06-15",
+      "checkedAt": "2027-01-01"
+    },
+    "maui-palms": {
+      "nightlyGbp": 100,
+      "label": "From £100/nt",
+      "currency": "GBP",
+      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
+      "sampleCheckin": "2027-06-15",
+      "checkedAt": "2027-01-01"
+    },
+    "the-bristol-hotel": {
+      "nightlyGbp": 175,
+      "label": "From £175/nt",
+      "currency": "GBP",
+      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
+      "sampleCheckin": "2027-06-15",
+      "checkedAt": "2027-01-01"
+    },
+    "dakota-manchester": {
+      "nightlyGbp": 150,
+      "label": "From £150/nt",
+      "currency": "GBP",
+      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
+      "sampleCheckin": "2027-02-10",
+      "checkedAt": "2027-01-01"
+    },
+    "dakota-glasgow": {
+      "nightlyGbp": 150,
+      "label": "From £150/nt",
+      "currency": "GBP",
+      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
+      "sampleCheckin": "2027-02-10",
+      "checkedAt": "2027-01-01"
+    },
+    "batty-langleys": {
+      "nightlyGbp": 285,
+      "label": "From £285/nt",
+      "currency": "GBP",
+      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
+      "sampleCheckin": "2027-02-10",
+      "checkedAt": "2027-01-01"
+    },
+    "the-old-mill-inn": {
+      "nightlyGbp": 260,
+      "label": "From £260/nt",
+      "currency": "GBP",
+      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
+      "sampleCheckin": "2027-02-10",
+      "checkedAt": "2027-01-01"
+    },
+    "the-raeburn": {
+      "nightlyGbp": 210,
+      "label": "From £210/nt",
+      "currency": "GBP",
+      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
+      "sampleCheckin": "2027-02-10",
+      "checkedAt": "2027-01-01"
+    },
+    "knockendarroch-hotel": {
+      "nightlyGbp": 300,
+      "label": "From £300/nt",
+      "currency": "GBP",
+      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
+      "sampleCheckin": "2027-02-10",
+      "checkedAt": "2027-01-01"
+    },
+    "harveys-point": {
+      "nightlyGbp": 250,
+      "label": "From £250/nt",
+      "currency": "GBP",
+      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
+      "sampleCheckin": "2027-02-10",
+      "checkedAt": "2027-01-01"
+    },
+    "the-ross": {
+      "nightlyGbp": 185,
+      "label": "From £185/nt",
+      "currency": "GBP",
+      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
+      "sampleCheckin": "2027-04-11",
+      "checkedAt": "2027-01-01"
+    },
+    "the-social-house-nairobi": {
+      "nightlyGbp": 170,
+      "label": "From £170/nt",
+      "currency": "GBP",
+      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
+      "sampleCheckin": "2027-02-10",
+      "checkedAt": "2027-01-01"
+    },
+    "riad-noir-divoire": {
+      "nightlyGbp": 155,
+      "label": "From £155/nt",
+      "currency": "GBP",
+      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
+      "sampleCheckin": "2027-02-10",
+      "checkedAt": "2027-01-01"
+    },
+    "riad-melhoun-and-spa": {
+      "nightlyGbp": 300,
+      "label": "From £300/nt",
+      "currency": "GBP",
+      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
+      "sampleCheckin": "2027-02-10",
+      "checkedAt": "2027-01-01"
+    },
+    "riad-olema-et-spa": {
+      "nightlyGbp": 135,
+      "label": "From £135/nt",
+      "currency": "GBP",
+      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
+      "sampleCheckin": "2027-02-10",
+      "checkedAt": "2027-01-01"
+    },
+    "riad-dar-bayane": {
+      "nightlyGbp": 155,
+      "label": "From £155/nt",
+      "currency": "GBP",
+      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
+      "sampleCheckin": "2027-02-10",
+      "checkedAt": "2027-01-01"
+    },
+    "puerta-del-cielo-hotel-origen-bacalar": {
+      "nightlyGbp": 145,
+      "label": "From £145/nt",
+      "currency": "GBP",
+      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
+      "sampleCheckin": "2027-02-10",
+      "checkedAt": "2027-01-01"
+    },
+    "hotel-san-fernando": {
+      "nightlyGbp": 260,
+      "label": "From £260/nt",
+      "currency": "GBP",
+      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
+      "sampleCheckin": "2027-02-10",
+      "checkedAt": "2027-01-01"
+    },
+    "the-dairy-hotel-queenstown": {
+      "nightlyGbp": 230,
+      "label": "From £230/nt",
+      "currency": "GBP",
+      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
+      "sampleCheckin": "2027-04-11",
+      "checkedAt": "2027-01-01"
+    },
+    "villa-del-lago": {
+      "nightlyGbp": 280,
+      "label": "From £280/nt",
+      "currency": "GBP",
+      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
+      "sampleCheckin": "2027-06-15",
+      "checkedAt": "2027-01-01"
+    },
+    "aranwa-cusco-boutique-hotel": {
+      "nightlyGbp": 180,
+      "label": "From £180/nt",
+      "currency": "GBP",
+      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
+      "sampleCheckin": "2027-02-10",
+      "checkedAt": "2027-01-01"
+    },
+    "toa-hotel-and-spa-zanzibar": {
+      "nightlyGbp": 205,
+      "label": "From £205/nt",
+      "currency": "GBP",
+      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
+      "sampleCheckin": "2027-02-10",
+      "checkedAt": "2027-01-01"
+    },
+    "noelle": {
+      "nightlyGbp": 255,
+      "label": "From £255/nt",
+      "currency": "GBP",
+      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
+      "sampleCheckin": "2027-02-10",
+      "checkedAt": "2027-01-01"
+    },
+    "colton-house-hotel": {
+      "nightlyGbp": 255,
+      "label": "From £255/nt",
+      "currency": "GBP",
+      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
+      "sampleCheckin": "2027-02-10",
+      "checkedAt": "2027-01-01"
+    },
+    "avila-la-fonda-hotel": {
+      "nightlyGbp": 215,
+      "label": "From £215/nt",
+      "currency": "GBP",
+      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
+      "sampleCheckin": "2027-02-10",
+      "checkedAt": "2027-01-01"
+    },
+    "van-der-stel-manor": {
+      "nightlyGbp": 150,
+      "label": "From £150/nt",
+      "currency": "GBP",
+      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
+      "sampleCheckin": "2027-02-10",
+      "checkedAt": "2027-01-01"
+    },
+    "the-hawthorn-boutique-hotel": {
+      "nightlyGbp": 145,
+      "label": "From £145/nt",
+      "currency": "GBP",
+      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
+      "sampleCheckin": "2027-02-10",
+      "checkedAt": "2027-01-01"
+    },
+    "villa-coloniale": {
+      "nightlyGbp": 200,
+      "label": "From £200/nt",
+      "currency": "GBP",
+      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
+      "sampleCheckin": "2027-04-11",
+      "checkedAt": "2027-01-01"
+    },
+    "stellenbosch-manor": {
+      "nightlyGbp": 170,
+      "label": "From £170/nt",
+      "currency": "GBP",
+      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
+      "sampleCheckin": "2027-04-11",
+      "checkedAt": "2027-01-01"
+    },
+    "hunters-country-house": {
+      "nightlyGbp": 215,
+      "label": "From £215/nt",
+      "currency": "GBP",
+      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
+      "sampleCheckin": "2027-02-10",
+      "checkedAt": "2027-01-01"
+    },
+    "the-vineyard-country-house": {
+      "nightlyGbp": 100,
+      "label": "From £100/nt",
+      "currency": "GBP",
+      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
+      "sampleCheckin": "2027-02-10",
+      "checkedAt": "2027-01-01"
     }
   }
 }
