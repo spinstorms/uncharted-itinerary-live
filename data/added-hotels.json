@@ -1,0 +1,92 @@
+{
+ "note": "Hotels added in the repo, never written to Supabase (Oliver, 1 Jan 2027: the Moxy in Tokyo). Table -> rows, exactly as the database holds them; a row whose id is already there is left alone. Photos, Google rating and price sit in their own files.",
+ "properties": [
+  {
+   "id": "moxy-tokyo-kinshicho",
+   "name": "Moxy Tokyo Kinshicho",
+   "brand": "Moxy",
+   "city": "Kinshicho, Tokyo",
+   "country": "Japan",
+   "region": "Asia",
+   "lat": 35.69354,
+   "lng": 139.81351,
+   "google_place_id": null,
+   "nuitee_hotel_id": "lpb7911",
+   "hero_image_url": "assets/thumbs/moxy-tokyo-kinshicho.webp",
+   "image_license_source": "nuitee_connect",
+   "price_tier": "£125–£205/night",
+   "tier": "global_directory",
+   "visited_by_founder": false,
+   "created_at": "2027-01-01T15:25:00+00:00",
+   "updated_at": "2027-01-01T15:25:00+00:00"
+  }
+ ],
+ "property_facts": [
+  {
+   "property_id": "moxy-tokyo-kinshicho",
+   "standout": "Five minutes' walk from Kinshicho station • Lounge open 24 hours",
+   "watch_out": "Small rooms, about 17 m²",
+   "beach_or_reef": "",
+   "pool_heating": "",
+   "red_flag_tags": [],
+   "renovation_year": null,
+   "renovations_extensions": null,
+   "nearby_construction": null,
+   "operating_status": null,
+   "status_source_note": null,
+   "status_source_url": null,
+   "status_verified_at": null,
+   "transfer_logistics": "",
+   "source_note": "Booking.com hotel page, 1 Jan 2027",
+   "verified_at": "2027-01-01T15:25:00+00:00"
+  }
+ ],
+ "booking_links": [
+  {
+   "id": "9d67334e-19e5-5913-80b2-c5e8074e8215",
+   "property_id": "moxy-tokyo-kinshicho",
+   "channel_type": "ota_affiliate",
+   "partner_name": "Booking.com",
+   "perks_summary": "",
+   "priority": 1,
+   "mobile_allowed": false,
+   "url": "https://www.booking.com/hotel/jp/moxy-tokyo-kinshicho.en-gb.html",
+   "updated_at": "2027-01-01T15:25:00+00:00"
+  },
+  {
+   "id": "be8ab4ff-f841-5e1c-8a9f-c33981382aa6",
+   "property_id": "moxy-tokyo-kinshicho",
+   "channel_type": "direct_brand",
+   "partner_name": "StayOdds Web Rates",
+   "perks_summary": "Compare live rates & verified reviews on StayOdds.com",
+   "priority": 2,
+   "mobile_allowed": true,
+   "url": "https://stayodds.com/stayodds/moxy-tokyo-kinshicho/",
+   "updated_at": "2027-01-01T15:25:00+00:00"
+  }
+ ],
+ "licensed_guest_scores": [
+  {
+   "id": "4b2112ad-d371-5ef7-873a-fe3992177a14",
+   "property_id": "moxy-tokyo-kinshicho",
+   "partner_source": "nuitee_connect",
+   "attribution": "Verified Guest Score",
+   "rating": 8.8,
+   "scale": 10.0,
+   "normalized_100": 88,
+   "review_count": 166,
+   "verified_at": "2027-01-01T15:25:00+00:00"
+  },
+  {
+   "id": "25122e3b-db70-550c-bcf3-acd90af1086d",
+   "property_id": "moxy-tokyo-kinshicho",
+   "partner_source": "google",
+   "attribution": "Google",
+   "rating": 4.2,
+   "scale": 5.0,
+   "normalized_100": 84,
+   "review_count": 1680,
+   "verified_at": "2027-01-01T15:25:00+00:00"
+  }
+ ]
+}

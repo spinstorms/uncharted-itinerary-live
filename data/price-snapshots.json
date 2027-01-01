@@ -28068,6 +28068,14 @@
       "source": "LiteAPI indicative price, summer dates (closed or full on the winter dates)",
       "sampleCheckin": "2027-09-10",
       "checkedAt": "2026-12-07"
+    },
+    "moxy-tokyo-kinshicho": {
+      "nightlyGbp": 135,
+      "label": "From £135/nt",
+      "currency": "GBP",
+      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
+      "sampleCheckin": "2027-01-31",
+      "checkedAt": "2027-01-01"
     }
   }
 }

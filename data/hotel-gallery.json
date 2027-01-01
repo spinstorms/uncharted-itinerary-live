@@ -178215,6 +178215,45 @@
      "c": ""
     }
    ]
+  },
+  "moxy-tokyo-kinshicho": {
+   "src": "liteapi",
+   "liteapiId": "lpb7911",
+   "liteapiName": "MOXY Tokyo Kinshicho",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/600557346.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/600557343.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/600557322.jpg",
+     "c": "building"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/600557292.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/600557288.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/459585500.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/600557396.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/600557358.jpg",
+     "c": ""
+    }
+   ]
   }
  }
 }

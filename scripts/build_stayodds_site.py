@@ -651,6 +651,10 @@ def sb_get_all(sb_url: str, key: str, table: str, select: str = "*") -> list[dic
     if table == "editorial_ratings":
         rows = [r for r in rows if not _unbacked_verdict(r)]
     rows = _with_editorial_overlay(table, rows, select)
+    if select == "*":  # hotels added in the repo (data/added-hotels.json), for the site and the apps, with no Supabase write
+        _key = "id" if rows and "id" in rows[0] else "property_id"
+        _have = {r.get(_key) for r in rows}
+        rows = rows + [dict(r) for r in _load_json("added-hotels.json").get(table) or [] if r.get(_key) not in _have]
     if table == "properties":
         # Oliver 22 Dec 2026: Street View faced the back of the Four Seasons Bangkok because its pin was 200 m off.
         # Checked pin fixes live in data/pin-overrides.json (Supabase writes are on hold), for the site and the apps.
