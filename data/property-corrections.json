@@ -1878,6 +1878,19 @@
     },
     "marriott-riyadh-diplomatic-quarter": {
       "nuitee_hotel_id": "lp1c6b2d"
+    },
+    "cheval-old-town-chambers": {
+      "name": "Old Town Chambers, Autograph Collection",
+      "brand": "Autograph Collection"
+    },
+    "maia-resort-quy-nhon": {
+      "name": "Mia Quy Nhon"
+    },
+    "kirkenes-snowhotel": {
+      "name": "Snow Resort Kirkenes"
+    },
+    "hostellerie-cedre": {
+      "name": "Cèdre Beaune"
     }
   },
   "property_facts": {
@@ -2222,6 +2235,13 @@
     "gajoen": {
       "standout": "Has two Michelin Keys and a 4.3 out of 5 Google rating from 217 reviews.",
       "watch_out": ""
+    },
+    "jumeirah-mallorca": {
+      "operating_status": "Temporarily Closed",
+      "renovations_extensions": "Closed for a €31 million refurbishment of its 121 rooms and suites and its shared areas. Due to reopen for the 2028 season.",
+      "status_source_url": "https://www.majorcadailybulletin.com/holiday/hotels/2026/11/25/147729/this-mallorca-hotel-closing-until-2028-for-million-transformation.html",
+      "status_source_note": "Majorca Daily Bulletin, 25 November 2026",
+      "status_verified_at": "2027-01-01T09:00:00+00:00"
     }
   },
   "first_hand_reviews": {
@@ -4511,7 +4531,11 @@
     "st-regis-bahia-beach-puerto-rico": "https://www.caribjournal.com/2025/11/25/four-seasons-puerto-rico-open/",
     "thompson-miami-beach": "https://www.hoteldive.com/news/thompson-miami-beach-drops-hyatt-affiliation/761095/",
     "snowman-world-glass-igloos": "https://www.visitfinland.com/en/product/eba58150-e055-4f7f-9b99-e27b2de5cecb/glass-resort/",
-    "arctic-lodges-hotelli-utsjoki": "https://www.utsjoki.fi/yritysrekisteri/en/kohde/hotel-utsjoki-en/"
+    "arctic-lodges-hotelli-utsjoki": "https://www.utsjoki.fi/yritysrekisteri/en/kohde/hotel-utsjoki-en/",
+    "cheval-old-town-chambers": "https://thecaterer.com/news/marriott-announces-trio-of-hotel-signings-in-edinburgh",
+    "maia-resort-quy-nhon": "https://luxuryescapes.com/au/offer/mia-quy-nhon-vietnam-asia/006RF00000hocPVYAY",
+    "kirkenes-snowhotel": "https://www.snowresortkirkenes.com/reception",
+    "hostellerie-cedre": "https://www.booking.com/hotel/fr/hostellerie-cedre-et-spa-beaune.en-gb.html"
   },
   "remove": {
     "mandarin-oriental-miami": "Closed 31 May 2025 and imploded 12 April 2026; Swire is building a new Mandarin Oriental hotel and residences on Brickell Key, due 2030 (Travel Weekly, WLRN). Spotted by Greg at WhataHotel, 10 Dec 2026",
