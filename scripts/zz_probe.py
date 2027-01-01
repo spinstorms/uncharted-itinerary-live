@@ -28,32 +28,38 @@ def ask(ids,ci,co,size,**kw):
                 else: notes['row without offer']+=1
     print(f"  {ci} size {size} {kw}: {len(out)}/{len(ids)} in {time.time()-t0:.0f}s of {len(bs)} requests {dict(notes)}",flush=True);return out
 ids=feed_ids();ck=load('price-checks.json')['hotels'];snap=load('price-snapshots.json')['prices'];base=load('price-year-base.json')['hotels']
-random.seed(4)
+random.seed(9)
 def n(nid): return max(len(ck.get(s,{})) for s in ids[nid])
-none=sorted(i for i in ids if n(i)==0);few=sorted(i for i in ids if 0<n(i)<20);many=sorted(i for i in ids if n(i)>=40)
-print(len(none),len(few),len(many))
-G={'none':random.sample(none,175),'few':random.sample(few,140),'many':random.sample(many,140)}
+few=sorted(i for i in ids if 0<n(i)<20);mid=sorted(i for i in ids if 20<=n(i)<40);none=sorted(i for i in ids if n(i)==0)
+added=[x['nuitee_hotel_id'] for x in load('added-hotels.json')['properties'] if x.get('nuitee_hotel_id') in ids]
+G={'added':added,'few':random.sample(few,105),'mid':random.sample(mid,105),'none':random.sample(none,210)}
+res={}
+def workers(k):
+    global ThreadPoolExecutor
+    import concurrent.futures as f;ThreadPoolExecutor=(lambda n:f.ThreadPoolExecutor(k))
+def minr(ids,ci,co):
+    t0=time.time();out={};notes=C.Counter()
+    for i in range(0,len(ids),35):
+        d=post({"hotelIds":ids[i:i+35],"checkin":ci,"checkout":co,"currency":"GBP","guestNationality":"GB","occupancies":[{"adults":2}],"timeout":25},'/hotels/min-rates')
+        if d.get('err') or d.get('error'): notes[str(d)[:150]]+=1
+        for r in d.get('data') or []: out[r['hotelId']]=r.get('price')
+    print(f"  {ci} min-rates {len(out)}/{len(ids)} {time.time()-t0:.0f}s {dict(notes)}",flush=True);return out
 for g,l in G.items():
-    print(g)
-    for ci,co in(('2027-03-17','2027-03-19'),('2027-06-16','2027-06-18')):
-        a=ask(l,ci,co,35);b=ask(l,ci,co,35,timeout=25);b2=ask(l,ci,co,35,timeout=25,maxRatesPerHotel=1)
-        c=ask(l,ci,co,5,timeout=25);u=ask(l,ci,co,35,timeout=25,guestNationality='US')
-        if g!='many': s=ask(l[:50],ci,co,1,timeout=25);print('   solo extra over batch35 default',len(set(s)-set(a)),'over t25',len(set(s)-set(b)))
-        allv=set(a)|set(b)|set(c)|set(u)
-        print('   union',len(allv),{k:len(allv-set(v)) for k,v in dict(default=a,t25=b,max1=b2,five=c,us=u).items()})
-        print('   max1 differs in price from t25:',sum(abs(b2[x]/b[x]-1)>.03 for x in b2 if x in b),'default vs t25',sum(abs(a[x]/b[x]-1)>.03 for x in a if x in b),'us',sum(abs(u[x]/b[x]-1)>.03 for x in u if x in b),flush=True)
-# what LiteAPI says about the silent ones
-d=post({"hotelIds":none[:1],"checkin":'2027-03-17',"checkout":'2027-03-19',"currency":"GBP","guestNationality":"GB","occupancies":[{"adults":2}]});print('raw empty:',json.dumps(d)[:400])
-def info(i):
-    for a in range(4):
-        try:
-            with urllib.request.urlopen(urllib.request.Request('https://api.liteapi.travel/v3.0/data/hotel?'+urllib.parse.urlencode({'hotelId':i}),headers=H),timeout=30) as r: return i,json.load(r).get('data') or {}
-        except urllib.error.HTTPError as e:
-            if e.code in(429,500,502,503,504): time.sleep(3*(a+1));continue
-            return i,{'http':e.code}
-        except Exception: time.sleep(2)
-    return i,{'http':'failed'}
-with ThreadPoolExecutor(3) as ex: I=dict(ex.map(info,none+few))
-out={i:{k:v.get(k) for k in('http','name','address','city','country','location','deletedAt','starRating','reviewCount','rating')}|{'ours':ids[i]} for i,v in I.items()}
-json.dump(out,open('feed.json','w'));print('info',len(out),C.Counter(str(v['http']) for v in out.values()),'deleted',sum(bool(v['deletedAt']) for v in out.values()))
-print('errors',errs,samples)
+    print(g,len(l))
+    for ci,co in(('2027-05-12','2027-05-14'),('2027-10-06','2027-10-08')):
+        V={}
+        workers(1)
+        V['d1']=ask(l,ci,co,35);V['d2']=ask(l,ci,co,35);V['d3']=ask(l,ci,co,35)
+        V['m1']=ask(l,ci,co,35,timeout=25,maxRatesPerHotel=1);V['m2']=ask(l,ci,co,35,timeout=25,maxRatesPerHotel=1)
+        V['c1']=ask(l,ci,co,len(l),timeout=25,maxRatesPerHotel=5);V['min']=minr(l,ci,co)
+        V['t1']=ask(l,ci,co,35,timeout=25);time.sleep(20);V['t2']=ask(l,ci,co,35,timeout=25);V['ten']=ask(l,ci,co,10,timeout=25)
+        u=set().union(*V.values());print('  union',len(u),{k:len(v) for k,v in V.items()})
+        seen=C.Counter(sum(x in v for v in V.values()) for x in u);print('  times a hotel answered, out of',len(V),sorted(seen.items()))
+        # hotels that answered only once or twice: asked alone, three times
+        rare=[x for x in u if sum(x in v for v in V.values())<=3][:25]
+        a=[ask(rare,ci,co,1,timeout=25) for _ in range(3)] if rare else []
+        for x in rare[:25]: print('   ',x,ids[x][0],{k:round(float(v[x]))for k,v in V.items() if v.get(x)},'alone',[round(q[x]) if x in q else None for q in a])
+        both=[x for x in u if sum(x in v for v in V.values())>=4]
+        for x in both[:12]: print('    =',ids[x][0],{k:round(float(v[x])) for k,v in V.items() if v.get(x)})
+        sys.stdout.flush()
+print('errors',errs,samples);json.dump({},open('feed.json','w'))
