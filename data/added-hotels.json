@@ -8496,6 +8496,116 @@
    "source_url": "https://www.oyster.com/bali/hotels/the-kayon-resort/",
    "takeaway": "Oyster likes the secluded riverside jungle setting, free yoga and hourly shuttle, but notes the small pool gets crowded and nothing is within walking distance.",
    "verified_at": "2027-01-01T19:00:00+00:00"
+  },
+  {
+   "id": "c0efa1a4-db23-5371-955c-c221628614ca",
+   "normalized_100": null,
+   "property_id": "the-chandi-boutique-resort-and-spa",
+   "published_at": null,
+   "raw_score": "Review",
+   "source_name": "Oyster",
+   "source_url": "https://www.oyster.com/senggigi/hotels/the-chandi-boutique-resort-and-spa/",
+   "takeaway": "Oyster likes the 15 stand-alone villas, outdoor showers and beachside infinity pool, but notes the sea is rocky for swimming.",
+   "verified_at": "2027-01-01T19:00:00+00:00"
+  },
+  {
+   "id": "3871f04a-af5a-5597-aa01-c97486cad112",
+   "normalized_100": null,
+   "property_id": "na-nirand-romantic-boutique-resort",
+   "published_at": null,
+   "raw_score": "Review",
+   "source_name": "Oyster",
+   "source_url": "https://www.oyster.com/chiang-mai/hotels/na-nirand-romantic-boutique-resort/",
+   "takeaway": "Oyster likes the calm spot on the Ping River, colonial-style rooms and rooftop bar, but notes thin soundproofing.",
+   "verified_at": "2027-01-01T19:00:00+00:00"
+  },
+  {
+   "id": "64a6bcc7-04c7-5174-b9c3-e35b5f33f5ea",
+   "normalized_100": null,
+   "property_id": "sea-dance-resort",
+   "published_at": null,
+   "raw_score": "Review",
+   "source_name": "Oyster",
+   "source_url": "https://www.oyster.com/choeng-mon/hotels/sea-dance-resort/",
+   "takeaway": "Oyster likes the quiet beach, stylish villas with plunge pools and attentive service, but notes few restaurants within walking distance.",
+   "verified_at": "2027-01-01T19:00:00+00:00"
+  },
+  {
+   "id": "f3475702-27f9-50d4-bb44-ac8223d4c694",
+   "normalized_100": null,
+   "property_id": "hotel-ritta-hoppner",
+   "published_at": null,
+   "raw_score": "Review",
+   "source_name": "Oyster",
+   "source_url": "https://www.oyster.com/gramado/hotels/hotel-ritta-hoppner/",
+   "takeaway": "Oyster likes the spot beside Mini Mundo, the kids' club, playground and chalets with private pools, but notes it is a little way from the centre.",
+   "verified_at": "2027-01-01T19:00:00+00:00"
+  },
+  {
+   "id": "2b23390b-90a9-5e3e-92be-9b4120442fd5",
+   "normalized_100": null,
+   "property_id": "the-old-mill-inn",
+   "published_at": null,
+   "raw_score": "Review",
+   "source_name": "Oyster",
+   "source_url": "https://www.oyster.com/pitlochry/hotels/the-old-mill-inn/",
+   "takeaway": "Oyster likes the converted 18th-century mill, modern rooms, local food and weekend live music, but notes there is no gym.",
+   "verified_at": "2027-01-01T19:00:00+00:00"
+  },
+  {
+   "id": "85f3599d-74d6-590d-a466-f3c3a7deede4",
+   "normalized_100": null,
+   "property_id": "the-raeburn",
+   "published_at": null,
+   "raw_score": "Review",
+   "source_name": "Oyster",
+   "source_url": "https://www.oyster.com/stockbridge/hotels/the-raeburn/",
+   "takeaway": "Oyster likes the renovated Georgian house, marble bathrooms, restaurant and family-friendly bar, but notes most of Edinburgh's sights are not close by.",
+   "verified_at": "2027-01-01T19:00:00+00:00"
+  },
+  {
+   "id": "6147216e-656a-5c31-950c-4859f10f250c",
+   "normalized_100": null,
+   "property_id": "harveys-point",
+   "published_at": null,
+   "raw_score": "Review",
+   "source_name": "Oyster",
+   "source_url": "https://www.oyster.com/lough-eske/hotels/harveys-point/",
+   "takeaway": "Oyster likes the lakeside calm, huge suites with deep tubs and the local cooking, but notes there is no pool or gym.",
+   "verified_at": "2027-01-01T19:00:00+00:00"
+  },
+  {
+   "id": "57892bf9-061e-5824-a834-3629b2de5a14",
+   "normalized_100": null,
+   "property_id": "riad-noir-divoire",
+   "published_at": null,
+   "raw_score": "Review",
+   "source_name": "Oyster",
+   "source_url": "https://www.oyster.com/medina/hotels/riad-noir-divoire/",
+   "takeaway": "Oyster likes the nine individual rooms, two pools, hammam and food served anywhere in the riad, but notes the spa books up early.",
+   "verified_at": "2027-01-01T19:00:00+00:00"
+  },
+  {
+   "id": "74d0285c-96d0-53b6-850c-177d60aae305",
+   "normalized_100": null,
+   "property_id": "villa-del-lago",
+   "published_at": null,
+   "raw_score": "Review",
+   "source_name": "Oyster",
+   "source_url": "https://www.oyster.com/kelvin-heights-road/hotels/villa-del-lago/",
+   "takeaway": "Oyster likes the spacious lakefront apartments, mountain views, private beach and jetty, but notes there is no restaurant or bar.",
+   "verified_at": "2027-01-01T19:00:00+00:00"
+  },
+  {
+   "id": "f577435d-36f7-5ee9-9fe6-c74a212ad593",
+   "normalized_100": null,
+   "property_id": "the-ross",
+   "published_at": null,
+   "raw_score": "Review",
+   "source_name": "Oyster",
+   "source_url": "https://www.oyster.com/killarney/hotels/the-ross/",
+   "takeaway": "Oyster likes the central spot, colourful decor, lively bar and use of its sister hotel's pool and spa, but notes some rooms hear the street and bar.",
+   "verified_at": "2027-01-01T19:00:00+00:00"
   }
  ]
 }
