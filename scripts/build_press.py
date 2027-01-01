@@ -143,6 +143,7 @@ FEATURES = [
 LIVE_146 = True
 
 NEW_DEC = [  # late December 2026 and 1 January 2027, newest first
+    ("One question at a time", "New trips, filters, saving, bookings and changes all ask one thing per screen, with big buttons."),
     ("Add a flight, one question at a time", "Type the number, pick the day, then put it in a trip or keep it on its own."),
     ("Airport boards", "See every flight leaving and landing at an airport, with its gate or baggage belt. It covers airports in Norway, Finland, Sweden and Taiwan, and Amsterdam, Geneva, Lyon, Hamburg and Tel Aviv. The times come from the airports themselves."),
     ("Airport maps", "Find your gate, and the food, shops, lounges and toilets on the way. It covers 16 big airports, including Singapore, London Heathrow, Dubai and Hong Kong. Your gate has an orange flag. A map you have opened works without internet too."),
@@ -281,6 +282,7 @@ SHOTS_141 = [  # iPhone Duo captures, 14 Dec 2026, in Apple's official iPhone Du
 ]
 
 CHANGES = [  # one list, newest first, with the version each arrived in
+    ("Update", "One question at a time", "new trips, filters, saving, bookings and changes, with big buttons"),
     ("Update", "Airport boards and airport maps", "every flight leaving and landing at the airport, and a map with your gate, food, shops and lounges"),
     ("Update", "Add a flight, one question at a time", "the number, the day, then a trip for it or none"),
     ("Update", "The plane itself, live", "the flight page shows the plane's height, speed and wind, and the country below it, from volunteers' receivers on the ground"),
@@ -377,11 +379,11 @@ GUIDE_SCREENS = [("lock-live", "Lock Screen: the flight, live"), ("island-checki
 GUIDE_WATCH = [("aw-home", "The first page"), ("aw-face-bangkok", "Your next flight on the watch face"), ("aw-flight-gate", "Your gate"), ("aw-flight-air", "In the air: both clocks and where you are"), ("aw-flight-departs", "The countdown"),
                ("aw-near-fairmont", "Near me, with directions"), ("aw-shortlist-colima", "Your shortlist"), ("aw-compare-map", "Two hotels compared"), ("aw-taxi", "Taxi card in Thai"), ("aw-bedside", "Bedside clock"), ("aw-choose-pick", "Pick what the face shows")]  # Oliver's own watch, 30 Dec 2026, app 1.8.9 (gate and in the air: simulator)
 GUIDE_CAR = [("ios-carplay-dash", "CarPlay: your flight next to the map"), ("ios-carplay-flight", "CarPlay: your trip and next flight"), ("ios-carplay-watch", "CarPlay: your watchlist and a price"), ("mac-explore", "The full app on a Mac")]
-GUIDE_MORE = [("ios-airport-board", "Every flight leaving Oslo"), ("ios-airport-map", "Your gate, flagged"), ("ios-add-flight-trip", "Put it in a trip, or keep it on its own"), ("ios-months", "Prices by month"),
+GUIDE_MORE = [("ios-new-trip", "New trip: one question to start"), ("ios-filters", "Filters: what matters most?"), ("ios-change-flight", "Change one thing at a time"), ("ios-trip-tools", "Tools: what do you need?"), ("ios-airport-board", "Every flight leaving Oslo"), ("ios-airport-map", "Your gate, flagged"), ("ios-add-flight-trip", "Put it in a trip, or keep it on its own"), ("ios-months", "Prices by month"),
               ("ios-map-prices", "Prices on the map for your dates"), ("ios-year-prices", "A year of prices for one hotel"), ("ios-ask", "Ask in your own words"), ("ios-postcard", "A postcard made in the app"),
               ("ios-wallet-flight", "A flight in Apple Wallet"), ("ios-loyalty-hotel", "Hotel cards, with example details"), ("ios-share-live", "Share a live flight"), ("ios-higher-lower", "The Higher or Lower game"), ("ios-app-clip", "App Clip: nothing to install")]
 GUIDE_DUO = [("duo-arrival-board", "iPhone Duo: the arrival board"), ("duo-weather", "iPhone Duo: weather for each stop"), ("duo-around-you", "iPhone Duo: around your hotel"), ("duo-passport", "iPhone Duo: your passport")]
-GUIDE_AND = [("and-airport-board", "Every flight leaving Oslo"), ("and-airport-map", "Your gate, flagged"), ("and-add-flight-trip", "Put it in a trip, or keep it on its own"), ("and-months", "Prices by month"),
+GUIDE_AND = [("and-new-trip", "New trip: one question to start"), ("and-filters", "Filters: what matters most?"), ("and-change-flight", "Change one thing at a time"), ("and-trip-tools", "Tools: what do you need?"), ("and-airport-board", "Every flight leaving Oslo"), ("and-airport-map", "Your gate, flagged"), ("and-add-flight-trip", "Put it in a trip, or keep it on its own"), ("and-months", "Prices by month"),
               ("and-widgets", "Trip and film widgets"), ("and-map-prices", "Prices on the map for your dates"), ("and-year-prices", "A year of prices for one hotel"), ("and-ask", "Search in your own words"),
              ("and-gw-hotel", "A hotel card in Google Wallet"), ("and-phrases", "Local phrases, read aloud"), ("and-share-live", "Share a live flight"), ("and-higher-lower", "The Higher or Lower game")]
 
@@ -484,8 +486,8 @@ def write_press(dist: Path, hotels: list[dict[str, Any]], template: str) -> list
         '<a href="/assets/press/stayodds-iphone-screenshots.zip?v=2" download>iPhone screenshots (full size, ZIP)</a>'
         '<a href="/assets/press/stayodds-ipad-screenshots.zip?v=2" download>iPad screenshots (full size, ZIP)</a>'
         '<a href="/assets/press/stayodds-duo-screenshots.zip?v=2" download>iPhone Duo screenshots (full size, ZIP)</a>'
-        '<a href="/assets/press/stayodds-more-apple-screenshots.zip?v=4" download>Apple Watch, CarPlay, Mac and widget screenshots (full size, ZIP)</a>'
-        '<a href="/assets/press/stayodds-android-screenshots.zip?v=2" download>Android phone and foldable screenshots (full size, ZIP)</a>'
+        '<a href="/assets/press/stayodds-more-apple-screenshots.zip?v=5" download>Apple Watch, CarPlay, Mac and widget screenshots (full size, ZIP)</a>'
+        '<a href="/assets/press/stayodds-android-screenshots.zip?v=3" download>Android phone and foldable screenshots (full size, ZIP)</a>'
         f'<a href="{RAW}/youtube/stayodds-app-qr.png" target="_blank" rel="noopener">App QR code</a>'
         '<a href="/assets/stayodds-logo.png" target="_blank" rel="noopener">Logo (PNG)</a></div>'
         '<div class="pk-end"><div><h2>About us</h2>'
