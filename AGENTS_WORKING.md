@@ -255,3 +255,4 @@ Compare in the share card layout shipped OTA (Mac Claude, 24 Dec)
 - 2026-12-31 17:28 · Claude Code (Mac) "app main": DONE, released: data/airport-maps/ (new, drawn from OpenStreetMap), scripts/build_stayodds_domain.py (copies them), privacy/index.html (Apple Watch line)
 
 - 2026-12-31 23:57 · Claude Code (Mac) "app main": DONE, released: scripts/price_keepup.py, scripts/price_extra.py, .github/workflows/price-keepup.yml, data/price-*.json, data/booking-price*.json (missing hotel prices)
+- 2027-01-01 03:15 · Claude Code (Mac) "price helper": CLAIMED: data/booking-prices.json and priceSnapshot in data/stayodds-directory.json, stayodds-index.json, stayodds-visited.json (hand-found hotel prices)
