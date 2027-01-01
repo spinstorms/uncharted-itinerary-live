@@ -5,6 +5,7 @@
 // minute for a plane within 150 km of landing, so the map shows it going round), so everyone following the same flight shares one look. The last answer of each flight number is saved (one row, written
 // over each time; Oliver, 27 Dec 2026: "make sure that the last data is saved"). Nothing about who asks is kept.
 //   GET ?flight=EK4&ax=25.25&ay=55.36&bx=51.47&by=-0.45   (a = from, b = to; x = latitude, y = longitude)
+//       &dep=…&arr=…   its take-off and landing (ms since 1970), to find a plane that flies under another name
 //   -> { status: "live", lat, lng, altM, kmh, track, ground, at, type, reg, trail: [[lat, lng], …] the line flown so far,
 //        profile: [[minutes since 1970, metres, km/h], …], name, built, and what the plane sends itself: callsign, squawk, mach, airKmh,
 //        outC, windFrom, windKmh, aimM, climbM, turn } or { status: "none" }
@@ -14,6 +15,7 @@
 //      on: it is on the from-to leg (a number can have two: QF1 goes on from Singapore to London)
 
 import { callsOf, gateAt, historyOf, km, onRoute, planesOf, routeOf, split } from "../_shared/air.ts";
+import { planeByRoute } from "../_shared/byRoute.ts";
 
 const CORS = {
   "Access-Control-Allow-Origin": "*",
@@ -68,7 +70,11 @@ Deno.serve(async (req) => {
   if (!split(flight) || ![ax, bx].every((v) => Math.abs(v) <= 90) || ![ay, by].every((v) => Math.abs(v) <= 180)) return json({ error: "flight, ax, ay, bx and by are needed" }, 400);
   try {
     const a = { lat: ax, lng: ay }, b = { lat: bx, lng: by };
-    const p = (await planesOf(flight, undefined, (x) => km(x, b) < 150, true)).find((x) => onRoute(x, a, b));
+    let down: unknown = null, p = (await planesOf(flight, undefined, (x) => km(x, b) < 150, true).catch((e) => { down = e; return []; })).find((x) => onRoute(x, a, b)) ?? null;
+    // not on the air under its number: most European flights have another name (KL 1013 is KLM77C), found by route and time
+    const [dep, arr] = ["dep", "arr"].map((k) => Number(q.get(k))), name = split(flight);
+    if (!p && name && dep > 1e12 && arr > dep) p = await planeByRoute(name[0], name[1], a, b, { dep, arr }).catch(() => null);
+    if (!p && down) throw down;
     const id = [flight, ...[ax, ay, bx, by].map((v) => v.toFixed(1))].join("|");
     if (!p) {
       const before = last.get(id) ?? await saved(id).catch(() => undefined);
