@@ -15,6 +15,8 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 ## Now
 
+- 2027-01-01 19:00 · Claude Code (Mac) "press emails": NOW guide, press page and app page brought up to date (Add a flight, prices by month, why this score, airport boards and maps, what Android has now): stayodds-src/guide/index.html, stayodds-src/app/index.html, scripts/build_press.py, assets/app-page/jan1b (new), assets/press/*.zip, new captions in data/i18n-manual
+
 - 2027-01-01 18:45 · Claude Code (Mac) "free API prices helper": scripts/price_keepup.py, scripts/whatahotel_weeks.py, .github/workflows/price-keepup.yml, data/price-checks.json, data/price-partner-weeks.json, data/whatahotel-names.json, data/property-corrections.json (nuitee_hotel_id only)
 
 - 2027-01-01 18:40 · Claude Code (Mac) "Booking year prices helper": NOW data/price-booking-weeks.json (new), scripts/price_year_build.py, data/price-year.json
