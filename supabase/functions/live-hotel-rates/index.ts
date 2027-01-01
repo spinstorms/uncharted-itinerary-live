@@ -4,7 +4,7 @@
 // Guardrails:
 //   1. Short-TTL in-memory cache (20 minutes) keyed by (hotelIds, checkin, checkout, adults, currency).
 //   2. Atomic daily quota cap via Supabase Postgres `try_consume_api_quota` RPC
-//      (default LITEAPI_RATES_DAILY_CAP = 400 calls/day; 1 call fetches up to 3 compared hotels at once).
+//      (default LITEAPI_RATES_DAILY_CAP = 2000 calls/day, raised from 400 by Oliver on 1 Jan 2027: it had run out by 18:35; 1 call fetches up to 3 compared hotels at once).
 //   3. Zero per-pageview auto-fetching — only invoked on explicit user action.
 
 const CORS_HEADERS = {
@@ -112,7 +112,7 @@ Deno.serve(async (req: Request) => {
     const nuiteeKey = Deno.env.get("NUITEE_API_KEY") || Deno.env.get("LITEAPI_KEY");
     const supabaseUrl = Deno.env.get("SUPABASE_URL");
     const serviceRoleKey = Deno.env.get("SUPABASE_SERVICE_ROLE_KEY");
-    const dailyCap = Math.max(50, Number(Deno.env.get("LITEAPI_RATES_DAILY_CAP") ?? "400") || 400);
+    const dailyCap = Math.max(50, Number(Deno.env.get("LITEAPI_RATES_DAILY_CAP") ?? "2000") || 2000);
 
     if (!nuiteeKey) {
       return jsonResponse({ status: "unavailable", rates: {} });
