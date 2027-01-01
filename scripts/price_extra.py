@@ -32,7 +32,8 @@ def no_placeholder(weeks: dict) -> dict:
     return weeks
 
 
-def extra(pid: str) -> dict | None:
+def extra(pid: str, skip: tuple = ()) -> dict | None:
+    """skip: sources not to trust for this hotel ("LiteAPI", "WhataHotel!"), so that the next one is used instead of none."""
     from price_year_build import WRONG_HOTEL
     if pid in WRONG_HOTEL:
         return None
@@ -40,12 +41,12 @@ def extra(pid: str) -> dict | None:
     row = lambda v, src, ci, at: {"nightlyGbp": int(v), "label": f"From £{int(v):,}/nt", "currency": "GBP", "source": src, "sampleCheckin": ci, "checkedAt": at}
     live = {w: c for w, c in (_load("price-checks.json", "hotels").get(pid) or {}).items() if w >= str(today) and c[1] >= str(today - timedelta(60))}
     live = no_placeholder(live)
-    if live:
+    if live and "LiteAPI" not in skip:
         mid = st.median_low([c[0] for c in live.values()])
         w, c = next((w, c) for w, c in sorted(live.items()) if c[0] == mid)
         return row(mid, "LiteAPI indicative price (middle of the weeks with a room)", str(date.fromisoformat(w) + timedelta(2)), max(c[1] for c in live.values()))
     part = {w: v for w, v in (_load("price-partner-weeks.json", "hotels").get(pid) or {}).items() if w >= str(today)}
-    if part:
+    if part and "WhataHotel!" not in skip:
         mid = st.median_low(list(part.values()))
         return row(round(mid / 5) * 5, "WhataHotel! indicative price (middle of the weeks with a room)", str(date.fromisoformat(next(w for w, v in sorted(part.items()) if v == mid)) + timedelta(2)), str(today))
     b = _load("booking-prices.json", "prices").get(pid)
@@ -68,9 +69,7 @@ def main() -> None:
         for h in d["hotels"]:
             if (h.get("priceSnapshot") or {}).get("nightlyGbp"):
                 continue
-            x = extra(h["id"])
-            if x and h["id"] in shut and not x["source"].startswith(("Booking", "The hotel")):
-                continue
+            x = extra(h["id"], ("LiteAPI", "WhataHotel!") if h["id"] in shut else ())
             if x:
                 h["priceSnapshot"] = x if f != "stayodds-index.json" else {a: x[a] for a in ("nightlyGbp", "label", "checkedAt")}
                 k += 1

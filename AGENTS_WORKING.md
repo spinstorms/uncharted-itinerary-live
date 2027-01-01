@@ -256,3 +256,4 @@ Compare in the share card layout shipped OTA (Mac Claude, 24 Dec)
 
 - 2026-12-31 23:57 · Claude Code (Mac) "app main": DONE, released: scripts/price_keepup.py, scripts/price_extra.py, .github/workflows/price-keepup.yml, data/price-*.json, data/booking-price*.json (missing hotel prices)
 - 2027-01-01 03:15 · Claude Code (Mac) "price helper": DONE, released: data/booking-prices.json and priceSnapshot in data/stayodds-directory.json, stayodds-index.json, stayodds-visited.json (hand-found hotel prices)
+- 2027-01-01 08:43 · Claude Code (Mac) "app main": DONE, released: data/booking-prices.json, priceSnapshot in data/stayodds-directory.json and stayodds-index.json, scripts/price_extra.py, scripts/build_stayodds_site.py (67 more hotel prices)

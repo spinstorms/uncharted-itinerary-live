@@ -4169,8 +4169,8 @@ def main() -> None:
         # hotels the weekly sample has nothing for: the daily search's weeks, then a price read in the browser (price_extra.py)
         if not price_snap:
             from price_extra import extra as _extra_price
-            _x = _extra_price(pid)
-            if _x and not (pid in wrong_lite and _x["source"].startswith("LiteAPI")):
+            _x = _extra_price(pid, ("LiteAPI",) if pid in wrong_lite else ())
+            if _x:
                 price_snap = _x
 
         rec = {
