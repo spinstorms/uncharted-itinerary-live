@@ -86,7 +86,11 @@ TILES = [
     ("flights", "flights-ios", "flights-and", "Your flight, live", "Gate, delays and landing time"),
     ("compare", "compare-ios", "compare-and", "Which hotel wins?", "Two or three, side by side"),
     ("best-month", "month-ios", "month-and", "The best month", "Weather and prices through the year"),
+    ("map", "map-ios", "map-and", "Every hotel on a map", "With prices for your dates"),
+    ("award-lists", "awards-ios", "awards-and", "The best hotels", "Top 10, Gold and MICHELIN Keys"),
     ("trips", "trip-ios", "trip-and", "The whole trip", "Hotels and flights in one place"),
+    ("airport-boards", "boards-ios", "boards-and", "Airport boards", "Every flight leaving and landing"),
+    ("airport-maps", "gates-ios", "gates-and", "Find your gate", "Food, shops and lounges too"),
     ("flightboard", "board-ios", "board-and", "A board on your tray", "Stand a foldable like a tent"),
     ("taxicard", "taxi", "taxi", "Show the driver", "The address in their language"),
     ("passport", "passport-ios", "passport", "Your Passport", "Every flight and stay"),
@@ -138,7 +142,11 @@ FEATURES = [
 # from "soon" at the same time)
 LIVE_146 = True
 
-NEW_DEC = [  # late December 2026, newest first
+NEW_DEC = [  # late December 2026 and 1 January 2027, newest first
+    ("Add a flight, one question at a time", "Type the number, pick the day, then put it in a trip or keep it on its own."),
+    ("Airport boards", "See every flight leaving and landing at an airport, with its gate or baggage belt. It covers airports in Norway, Finland, Sweden and Taiwan, and Amsterdam, Geneva, Lyon, Hamburg and Tel Aviv. The times come from the airports themselves."),
+    ("Airport maps", "Find your gate, and the food, shops, lounges and toilets on the way. It covers 16 big airports, including Singapore, London Heathrow, Dubai and Hong Kong. Your gate has an orange flag. A map you have opened works without internet too."),
+    ("Prices by month", "Some hotels only have prices for part of the year. They show “Prices by month” instead. Tap a month for the live price."),
     ("Watch it land", "The map follows the plane down to the runway, and the card counts the last minutes. It says Landed once a receiver hears the plane on the ground. Some flights have another name on the radio. KL 1013, for example, is KLM77C. StayOdds looks for both."),
     ("The plane itself, live", "While a flight is in the air, its page shows how high and how fast the plane is going, the wind around it and the country below. The figures come from volunteers' receivers on the ground, so there are gaps over oceans."),
     ("A new Apple Watch app", "Big buttons and one thing on each screen: the countdown, then the gate in very large numbers, then the time left in the air."),
@@ -151,7 +159,7 @@ NEW_DEC = [  # late December 2026, newest first
     ("StayOdds Gold", "StayOdds Gold is for hotels with an expert award, over 1,000 guest reviews and a score of 97% or more, and the Top 10 is the ten best of them. An orange logo marks hotels we stayed in ourselves and recommend."),
     ("Every colour means one thing", "Orange is StayOdds and anything you tap, green is guests, near-black is critics, yellow is sunshine and blue is water. The app shows its own palette, for day and for night, in Settings."),
     ("Quick view, or the full pages", "Home, Trips, Explore, Compare and Insights now open on one question and a few big photos. One tap shows the full page with all the maps, prices and scores, and each page remembers which one you chose."),
-    ("A year of prices", "A chart on about 2,900 hotel pages shows what a usual night costs in every week of the year, with the cheapest and most expensive weeks, and the festivals and holidays behind the busy ones."),
+    ("A year of prices", "A chart on over 3,400 hotel pages shows what a usual night costs in every week of the year, with the cheapest and most expensive weeks, and the festivals and holidays behind the busy ones."),
     ("Where is warm, dry and good value", "Pick a month, or any of 126 places, and see the usual afternoon heat, the rain and how far prices sit above or below normal. In Bali, May has dry weather at the lowest price; July costs 19% more than usual."),
     ("Snow, warm seas and sticky heat", "Insights lists the snowiest places (Saariselkä in Finland has snow on the ground 206 days a year), the warmest sea, humidity, blue skies, cool nights and daylight, from public weather records."),
     ("Compare two or three hotels", "Scores, price and weather month by month, and one map with the distance to the airport, the town and the beach. One line says which hotel wins and why. If friends need to decide, send them a voting link that opens in any browser."),
@@ -273,6 +281,8 @@ SHOTS_141 = [  # iPhone Duo captures, 14 Dec 2026, in Apple's official iPhone Du
 ]
 
 CHANGES = [  # one list, newest first, with the version each arrived in
+    ("Update", "Airport boards and airport maps", "every flight leaving and landing at the airport, and a map with your gate, food, shops and lounges"),
+    ("Update", "Add a flight, one question at a time", "the number, the day, then a trip for it or none"),
     ("Update", "The plane itself, live", "the flight page shows the plane's height, speed and wind, and the country below it, from volunteers' receivers on the ground"),
     ("Update", "Flights you have already flown", "add one by its number and it goes straight into the Passport"),
     ("Update", "Press and hold a flight on Home", "archive it or delete it without opening it"),
@@ -281,7 +291,7 @@ CHANGES = [  # one list, newest first, with the version each arrived in
     ("1.8.9", "A new Apple Watch app", "big buttons, one thing on each screen, the gate in very large letters, and a delay you can change or cancel"),
     ("1.6.9", "Android 1.6.9 and Wear OS, out on Google Play", "the Wear OS watch app with 12 complications and 7 Tiles, a comparison map widget, and Google Wallet passes added without leaving the app"),
     ("Update", "Reviews, colours and weather", "scores side by side with award logos, one meaning for each colour by day and by night, the best months marked, places near each hotel and deals in pictures"),
-    ("1.7.11", "Where the plane is, on the iPhone Lock Screen", "in the air the flight card adds where the plane is, its height, its speed and how far is left, on the Lock Screen, Dynamic Island, widgets and Apple Watch. It comes to Android in the next update"),
+    ("1.7.11", "Where the plane is, on the iPhone Lock Screen", "in the air the flight card adds where the plane is, its height, its speed and how far is left, on the Lock Screen, Dynamic Island, widgets and Apple Watch. Android has it on the flight notification and the widgets"),
     ("Update", "Snow, warm seas and sticky heat", "the snowiest places, the warmest sea, humidity, blue skies, cool nights and daylight in Insights"),
     ("1.7.9", "Photos without internet, and Quick view", "1,000 hotel photos built into the app, a Quick view of Home, Trips, Explore, Compare and Insights, a simpler Settings page and a six-step tour"),
     ("Update", "Weather and prices through the year", "the usual heat, rain and price for every month, on hotel pages, in Compare, in Insights and in the answers from Ask StayOdds"),
@@ -367,10 +377,12 @@ GUIDE_SCREENS = [("lock-live", "Lock Screen: the flight, live"), ("island-checki
 GUIDE_WATCH = [("aw-home", "The first page"), ("aw-face-bangkok", "Your next flight on the watch face"), ("aw-flight-gate", "Your gate"), ("aw-flight-air", "In the air: both clocks and where you are"), ("aw-flight-departs", "The countdown"),
                ("aw-near-fairmont", "Near me, with directions"), ("aw-shortlist-colima", "Your shortlist"), ("aw-compare-map", "Two hotels compared"), ("aw-taxi", "Taxi card in Thai"), ("aw-bedside", "Bedside clock"), ("aw-choose-pick", "Pick what the face shows")]  # Oliver's own watch, 30 Dec 2026, app 1.8.9 (gate and in the air: simulator)
 GUIDE_CAR = [("ios-carplay-dash", "CarPlay: your flight next to the map"), ("ios-carplay-flight", "CarPlay: your trip and next flight"), ("ios-carplay-watch", "CarPlay: your watchlist and a price"), ("mac-explore", "The full app on a Mac")]
-GUIDE_MORE = [("ios-map-prices", "Prices on the map for your dates"), ("ios-year-prices", "A year of prices for one hotel"), ("ios-ask", "Ask in your own words"), ("ios-postcard", "A postcard made in the app"),
+GUIDE_MORE = [("ios-airport-board", "Every flight leaving Oslo"), ("ios-airport-map", "Your gate, flagged"), ("ios-add-flight-trip", "Put it in a trip, or keep it on its own"), ("ios-months", "Prices by month"),
+              ("ios-map-prices", "Prices on the map for your dates"), ("ios-year-prices", "A year of prices for one hotel"), ("ios-ask", "Ask in your own words"), ("ios-postcard", "A postcard made in the app"),
               ("ios-wallet-flight", "A flight in Apple Wallet"), ("ios-loyalty-hotel", "Hotel cards, with example details"), ("ios-share-live", "Share a live flight"), ("ios-higher-lower", "The Higher or Lower game"), ("ios-app-clip", "App Clip: nothing to install")]
 GUIDE_DUO = [("duo-arrival-board", "iPhone Duo: the arrival board"), ("duo-weather", "iPhone Duo: weather for each stop"), ("duo-around-you", "iPhone Duo: around your hotel"), ("duo-passport", "iPhone Duo: your passport")]
-GUIDE_AND = [("and-widgets", "Trip and film widgets"), ("and-map-prices", "Prices on the map for your dates"), ("and-year-prices", "A year of prices for one hotel"), ("and-ask", "Search in your own words"),
+GUIDE_AND = [("and-airport-board", "Every flight leaving Oslo"), ("and-airport-map", "Your gate, flagged"), ("and-add-flight-trip", "Put it in a trip, or keep it on its own"), ("and-months", "Prices by month"),
+              ("and-widgets", "Trip and film widgets"), ("and-map-prices", "Prices on the map for your dates"), ("and-year-prices", "A year of prices for one hotel"), ("and-ask", "Search in your own words"),
              ("and-gw-hotel", "A hotel card in Google Wallet"), ("and-phrases", "Local phrases, read aloud"), ("and-share-live", "Share a live flight"), ("and-higher-lower", "The Higher or Lower game")]
 
 
@@ -441,9 +453,9 @@ def write_press(dist: Path, hotels: list[dict[str, Any]], template: str) -> list
         '</section><section class="pk-and">'
         "<h2 id=\"android\">On Android</h2>"
         f'<div class="pk-store">{"".join(f"<img src=/assets/app-page/store-next/{f}?v=1 width=720 height=1280 loading=lazy alt=\"{esc(c)}\">" for f, c in SHOTS_PLAY)}</div>'
-        '<p class="pk-note">On a plane with free messaging Wi-Fi, delays, gate changes, new landing times and the baggage belt reach the flight card on your phone. The next Android update adds where the plane is, and keeps the widgets and the watch up to date in the air too.</p>'
+        '<p class="pk-note">On a plane with free messaging Wi-Fi, delays, gate changes, new landing times and the baggage belt reach the flight card on your phone. The card also shows where the plane is, its height and its speed.</p>'
         "<h2>More on Android</h2>" + _guide(GUIDE_AND) +
-        '<p class="pk-note">These show the newest version. Some of them arrive with the next Android update.</p>'
+        '<p class="pk-note">These show the newest version.</p>'
         "<h2>On open Android foldables</h2>"
         + _shots("store-next", [(f, c) for f, _, _, c in SHOTS_NEXT_BIG if f.startswith("fold-")]) +
         "<h2>On Wear OS</h2>"
@@ -472,8 +484,8 @@ def write_press(dist: Path, hotels: list[dict[str, Any]], template: str) -> list
         '<a href="/assets/press/stayodds-iphone-screenshots.zip?v=2" download>iPhone screenshots (full size, ZIP)</a>'
         '<a href="/assets/press/stayodds-ipad-screenshots.zip?v=2" download>iPad screenshots (full size, ZIP)</a>'
         '<a href="/assets/press/stayodds-duo-screenshots.zip?v=2" download>iPhone Duo screenshots (full size, ZIP)</a>'
-        '<a href="/assets/press/stayodds-more-apple-screenshots.zip?v=3" download>Apple Watch, CarPlay, Mac and widget screenshots (full size, ZIP)</a>'
-        '<a href="/assets/press/stayodds-android-screenshots.zip" download>Android phone and foldable screenshots (full size, ZIP)</a>'
+        '<a href="/assets/press/stayodds-more-apple-screenshots.zip?v=4" download>Apple Watch, CarPlay, Mac and widget screenshots (full size, ZIP)</a>'
+        '<a href="/assets/press/stayodds-android-screenshots.zip?v=2" download>Android phone and foldable screenshots (full size, ZIP)</a>'
         f'<a href="{RAW}/youtube/stayodds-app-qr.png" target="_blank" rel="noopener">App QR code</a>'
         '<a href="/assets/stayodds-logo.png" target="_blank" rel="noopener">Logo (PNG)</a></div>'
         '<div class="pk-end"><div><h2>About us</h2>'
