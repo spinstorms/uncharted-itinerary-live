@@ -76,6 +76,8 @@ def main() -> None:
         if k:
             p.write_text(json.dumps(d, ensure_ascii=False, **sep) + raw[len(raw.rstrip("\n")):], encoding="utf-8")
         print(f, k, "prices added;", sum(1 for h in d["hotels"] if not (h.get("priceSnapshot") or {}).get("nightlyGbp")), "still without")
+    from bump_data_version import bump
+    bump()  # or phones keep the list they have
 
 
 if __name__ == "__main__":
