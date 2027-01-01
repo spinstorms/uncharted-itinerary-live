@@ -1,0 +1,26 @@
+name: How guests' scores are spread, every hotel (free)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  count:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python3 -u scripts/fetch_guest_spread.py
+        env:
+          NUITEE_API_KEY: ${{ secrets.NUITEE_API_KEY }}
+      - run: |
+          git config user.name spinstorms
+          git config user.email spinstorms@users.noreply.github.com
+          git add data/guest-spread.json
+          git commit -m "How guests' scores are spread at each hotel" || exit 0
+          for i in 1 2 3 4 5; do git pull --rebase && git push && exit 0; sleep 5; done; exit 1
