@@ -4,8 +4,6 @@ name: Hotel prices, every day (free)
 # have any gaps." Every hotel and every week of the year is asked again once a week, a seventh of it each night. Free: the
 # LiteAPI live lookups and our own WhataHotel! function. The PAID index (price-year.yml) is never started from here.
 on:
-  schedule:
-    - cron: "20 1 * * *"
   workflow_dispatch:
     inputs:
       missing:
@@ -14,11 +12,10 @@ on:
         default: false
 
 permissions:
-  contents: write
-  actions: write
+  contents: read
 
 concurrency:
-  group: price-keepup
+  group: price-probe
   cancel-in-progress: false
 
 jobs:
@@ -28,24 +25,17 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        source: [feed, partner]
+        source: [feed]
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: main
+          ref: ${{ github.ref }}
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - if: ${{ !inputs.missing }}
-        run: python3 -u scripts/price_keepup.py ${{ matrix.source }} ${{ matrix.source }}.json
-        env:
-          NUITEE_API_KEY: ${{ matrix.source == 'feed' && secrets.NUITEE_API_KEY || '' }}
-      - if: ${{ matrix.source == 'feed' }}
-        run: python3 -u scripts/price_keepup.py gaps feed.json ${{ inputs.missing && 'all' || '' }}
+      - run: python3 -u scripts/zz_probe.py
         env:
           NUITEE_API_KEY: ${{ secrets.NUITEE_API_KEY }}
-      - if: ${{ inputs.missing && matrix.source == 'partner' }}
-        run: python3 -u scripts/price_keepup.py partner partner.json all
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -54,30 +44,3 @@ jobs:
           if-no-files-found: ignore
           retention-days: 7
 
-  save:
-    needs: ask
-    if: always()
-    runs-on: ubuntu-latest
-    timeout-minutes: 15
-    steps:
-      - uses: actions/checkout@v4
-        with:
-          ref: main
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
-      - uses: actions/download-artifact@v4
-        with:
-          path: ${{ runner.temp }}/found
-          merge-multiple: true
-      - run: python3 -u scripts/price_keepup.py save "$RUNNER_TEMP/found/feed.json" "$RUNNER_TEMP/found/partner.json"
-      - name: Keep them and publish
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/price-checks.json data/price-partner-weeks.json data/price-year.json
-          git diff --cached --quiet && exit 0
-          git commit -qm "Prices looked for today (free)"
-          for i in 1 2 3 4 5; do git pull --rebase --autostash -X theirs origin main && git push origin HEAD:main && break; sleep $((i * 7)); done
-          gh workflow run publish-stayodds.yml --ref main
