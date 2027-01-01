@@ -6,3 +6,9 @@ export function startSlots(first: number, land: number): number[] {
   for (let at = first; at < land - 30 * 60000 && out.length < 6; at += SLOT) out.push(at);
   return out;
 }
+/** the next times after that, up to 6 hours past the timetable's landing: used only when the flight is so late that it is still to land */
+export function spareSlots(first: number, land: number): number[] {
+  const all = startSlots(first, land), out: number[] = [];
+  for (let at = all.length ? all[all.length - 1] + SLOT : first; at <= land + 6 * 3600000 && out.length < 2; at += SLOT) if (at >= land - 30 * 60000) out.push(at);
+  return out;
+}
