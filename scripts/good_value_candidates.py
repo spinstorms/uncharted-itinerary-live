@@ -5,7 +5,8 @@ Free LiteAPI hotel lists and prices only. Writes nothing to Supabase or the site
   2. a sweep by country: 4 stars or more, guests 9.0+ from 500+ reviews, a price of £300 or less
 Output: expansion/good-value.json (a workflow artifact). Env: NUITEE_API_KEY"""
 from __future__ import annotations
-import json, os, re
+import json, math, os, re
+from concurrent.futures import ThreadPoolExecutor
 from datetime import date, timedelta
 from pathlib import Path
 from expansion_candidates import NOT_HOTEL, compact, get, km, norm
@@ -17,6 +18,23 @@ NAMES = ROOT / "data" / "good-value-names.txt"
 SWEEP = ("US CA MX GT BZ CR PA CO EC PE BR BO CL AR UY DO JM BB LC GD AG CW AW BS PR ZA NA BW ZM ZW MZ KE TZ UG RW ET GH SN "
          "MA TN EG MU MG CV AU NZ FJ PF CK WS VU GB IE").split()
 SWEEP = os.environ.get("COUNTRIES", "").split() or SWEEP  # e.g. COUNTRIES="JP KR TW" for one part of the world
+
+# the big roadside, airport and business chains, flats and holiday homes: clean and fine, but nobody's special trip
+# (Oliver, 1 Jan 2027: "It looks like a very nice, clean budget hotel, but that's not what we're going for")
+PLAIN = re.compile(r"\b(holiday inn|hampton|ibis|premier inn|travelodge|best western|comfort|quality inn|sleep inn|la quinta|days inn|super 8|ramada|wyndham|"
+                   r"hilton garden|doubletree|homewood|home2|tru by|embassy suites|courtyard|fairfield|residence inn|springhill|towneplace|staybridge|candlewood|"
+                   r"avid|drury|hyatt place|hyatt house|mercure|novotel|adagio|aparthotel|apart|apartamentos|apartments?|suites? apart|hostel|motel|motor inn|motor lodge|"
+                   r"holiday park|caravan|country inn|four points|aloft|element|crowne plaza|radisson|ac hotel|park inn|leonardo|jurys|maldron|village hotel|casino|"
+                   r"extended stay|microtel|cottages|guest ?house|bed and breakfast|b b|airport|convention|conference|toyoko|apa hotel|dormy|route inn|super hotel)\b")
+BIG = {"US": 70, "GB": 60, "AU": 45, "NZ": 30, "CA": 30, "MX": 45, "BR": 30, "ZA": 45, "MA": 45, "EG": 15, "IE": 20, "JP": 50, "TH": 50, "VN": 50, "ID": 50,
+       "IN": 50, "CN": 20, "KR": 20, "TW": 20, "MY": 20, "PH": 20}
+
+
+def best(rows: list, cc: str) -> list:
+    """The best liked first: the score, with a small lift for many reviews; at most BIG (or 20) a country."""
+    rows = [h for h in rows if not PLAIN.search(norm(f"{h.get('name')} {h.get('chain')}"))]
+    rows.sort(key=lambda h: -(float(h["rating"]) + 0.15 * math.log10(h["reviewCount"])))
+    return rows[:BIG.get(cc, 20)]
 
 
 def keep(h: dict, have_ids: set, have_names: set, pts: list) -> bool:
@@ -57,7 +75,7 @@ def main() -> int:
         else:
             found[str(ok[0]["id"])] = row(ok[0], why)
     print("from lists:", len(found))
-    for cc in SWEEP:
+    def country(cc: str) -> list:
         data, off = [], 0
         while off < 20000:
             page = (get("/data/hotels", {"countryCode": cc, "minRating": 9, "minReviewsCount": 500, "limit": 1000, "offset": off}, key) or {}).get("data") or []
@@ -67,14 +85,18 @@ def main() -> int:
                 break
         good = [h for h in data if float(h.get("stars") or 0) >= 4 and float(h.get("rating") or 0) >= 9 and (h.get("reviewCount") or 0) >= 500]
         new = [h for h in good if str(h["id"]) not in found and keep(h, ids, names, pts)]
-        for h in new:
-            found[str(h["id"])] = row(h, "")
-        print(cc, "listed", len(data), "good", len(good), "new", len(new), flush=True)
+        take = best(new, cc)
+        print(cc, "listed", len(data), "good", len(good), "new", len(new), "taken", len(take), flush=True)
+        return take
+
+    with ThreadPoolExecutor(5) as pool:
+        for rows in pool.map(country, SWEEP):
+            found.update({str(h["id"]): row(h, "") for h in rows})
     todo, prices = list(found), {}
-    for days in (40, 100, 165):
-        d = date.today() + timedelta(days)
-        for i in range(0, len(todo), 100):
-            for k, v in fetch_liteapi_batch(todo[i:i + 100], d.isoformat(), (d + timedelta(2)).isoformat(), key).items():
+    jobs = [(todo[i:i + 50], (date.today() + timedelta(d))) for d in (40, 100, 165) for i in range(0, len(todo), 50)]
+    with ThreadPoolExecutor(5) as pool:
+        for (_, d), got in zip(jobs, pool.map(lambda j: fetch_liteapi_batch(j[0], j[1].isoformat(), (j[1] + timedelta(2)).isoformat(), key), jobs)):
+            for k, v in got.items():
                 prices.setdefault(k, {})[d.isoformat()] = v
     for k, h in found.items():
         h["prices"] = prices.get(k, {})
