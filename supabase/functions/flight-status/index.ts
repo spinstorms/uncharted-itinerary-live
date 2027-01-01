@@ -426,7 +426,7 @@ async function route(from: string, to: string, date: string | null, pass: string
 }
 
 // ---- the plane itself, free (see 3b) ----
-type Air = { to: string; at: number; asked: number; up: boolean; down: boolean; gateAt: number | null; /** about when it took off, when it was heard early enough to say */ off?: number | null; type: string | null; reg: string | null };
+type Air = { to: string; at: number; asked: number; up: boolean; down: boolean; gateAt: number | null; /** about when it took off, when it was heard early enough to say */ off?: number | null; type: string | null; reg: string | null; /** known only by its other name, from what plane-position saved */ other?: boolean };
 const placeFiles = new Map<string, Promise<any>>();
 /** an airport's position and time zone, from the website's own list */
 async function place(code: string | null | undefined): Promise<{ lat: number; lng: number; zone: string; city?: string } | null> {
@@ -467,14 +467,15 @@ async function lookUp(flight: string, date: string, from: string | null, to: str
     const ours = (x: Plane) => onRoute(x, a, b) && km(a, x) <= Math.max(0, (x.at - departUtc) / HOUR + 0.35) * 1080 + 30;
     // not on the air under its number: our own plane-position knows it by its other name (KL 1013 is KLM77C), and what it last heard is
     // saved. Read from there, so nobody is asked again (1 Jan 2027)
-    const p = (await planesOf(flight, to ?? undefined).catch(() => [] as Plane[])).find(ours) ?? await lastHeard(flight, a, b, departUtc, arriveUtc).then((x) => (x && ours(x) ? x : undefined));
+    const own = (await planesOf(flight, to ?? undefined).catch(() => [] as Plane[])).find(ours), other = !own;
+    const p = own ?? await lastHeard(flight, a, b, departUtc, arriveUtc).then((x) => (x && ours(x) ? x : undefined));
     if (!p) return had;
     const near = km(p, b) < 10 && km(a, b) > 40;
-    if (p.ground) return had?.up || near ? { ...(had ?? { up: true, gateAt: null, type: null, reg: null }), to: to!, at: p.at, asked: now, down: near, gateAt: near ? Math.min(had?.gateAt ?? Infinity, now) : had?.gateAt ?? null, type: p.type ?? had?.type ?? null, reg: p.reg ?? had?.reg ?? null } : had;
+    if (p.ground) return had?.up || near ? { ...(had ?? { up: true, gateAt: null, type: null, reg: null }), to: to!, at: p.at, asked: now, down: near, gateAt: near ? Math.min(had?.gateAt ?? Infinity, now) : had?.gateAt ?? null, type: p.type ?? had?.type ?? null, reg: p.reg ?? had?.reg ?? null, other } : had;
     let g = gateAt(p, b);
     // small wobbles are not news: a new time only when it moved by more than the sum can be out (see give)
     if (g != null && had?.gateAt && Math.abs(g - had.gateAt) < give(g - p.at)) g = had.gateAt;
-    return { to: to!, at: p.at, asked: now, up: true, down: false, off: had?.off ?? tookOffAt(p, a), gateAt: g ?? had?.gateAt ?? null, type: p.type, reg: p.reg };
+    return { to: to!, at: p.at, asked: now, up: true, down: false, off: had?.off ?? tookOffAt(p, a), gateAt: g ?? had?.gateAt ?? null, type: p.type, reg: p.reg, other };
   } catch { return had; }
 }
 /** the flight's data with the plane's own news on top. The airline's data and the plane cross-check each other: what the
@@ -612,15 +613,31 @@ Deno.serve(async (req: Request) => {
     const answer = withAirports(await withAir(real, air ?? before, from, to, departUtc, arriveUtc), saysD, saysA, from, to, departUtc);
     const asOf = air ? new Date(air.at).toISOString() : cached?.fetched_at;
     if (site) return answer ? send({ status: "live", ...answer, fetchedAt: asOf }) : send({ status: "estimate", reason: "not_found" });
+    // one belt look for a flight, not one at the timetable landing and another when it is really there: had it been paid for already?
+    let landing = arriveUtc;
+    const spent = !!cached && isFinite(arriveUtc) && Date.parse(cached.fetched_at) >= arriveUtc + 5 * MIN;
     if (air?.up) {
       // the belt is worth one paid look, from 5 min after the plane is really there (a late flight used to spend it early)
       const gate = air.gateAt ?? (isFinite(arriveUtc) ? arriveUtc : NaN);
-      inE = belts(gate - now); nearE = soonDown(gate - now);
+      landing = gate;
+      // heard just now and too far out to say when it lands: it is not landing, whatever the timetable says
+      const far = air.gateAt == null && !air.down && now - air.at < 30 * MIN;
+      inE = !far && !spent && belts(gate - now); nearE = !far && soonDown(gate - now);
       // it left late and the airline's data hasn't said so: one paid look for the real departure time (an on-time flight
       // never needs it, and it is never guessed from the plane)
-      const late = air.off != null && air.off > departUtc + 35 * MIN && toGo > -3 * HOUR && !real?.depart?.actual && !saysD?.done && !(Number(real?.depart?.delay) >= 5);
+      const late = !air.other && air.off != null && air.off > departUtc + 35 * MIN && toGo > -3 * HOUR && !real?.depart?.actual && !saysD?.done && !(Number(real?.depart?.delay) >= 5);
       if (!inE && (!late || nearE) && !extra) return send({ status: "live", ...answer, fetchedAt: asOf });
+    } else {
+      // the airline has said it lands later than the timetable: the belt look waits for that
+      const [sch, est] = [localMin(real?.arrive?.scheduled), localMin(real?.arrive?.estimated)];
+      const by = Math.max(0, sch != null && est != null ? est - sch : 0, Number(real?.arrive?.delay) || 0, Number(real?.depart?.delay) || 0);
+      if (by >= 15 && by < 16 * 60 && isFinite(arriveUtc) && toLand <= 10 * MIN) {
+        landing = arriveUtc + by * MIN;
+        inE = belts(landing - now) && !spent; nearE = landing - now > -5 * MIN;
+      }
     }
+    // a cancelled flight has no belt
+    if (inE && real?.flightStatus === "cancelled" && !extra) return send({ status: "live", ...answer, fetchedAt: asOf });
     // about to land, or just down: the one look for the belt comes in a few minutes, so nothing is paid for until then
     if (nearE && !inE && !extra) return answer ? send({ status: "live", ...answer, fetchedAt: saysD || saysA ? new Date().toISOString() : asOf }) : send({ status: "estimate", reason: "not_found" });
     // (an airport that has just spoken is always passed on: a delay of hours, a cancellation and a late flight's belt were dropped here)
@@ -633,7 +650,7 @@ Deno.serve(async (req: Request) => {
     const window = inE ? "E" : inM && !air?.up ? "M" : toGo > 2 * HOUR ? "A" : toGo > 90 * MIN ? "B" : toGo > 45 * MIN ? "C" : toGo > 0 ? "G" : toGo > -15 * MIN ? "H" : "D";
     const windowStart = {
       A: departUtc - 8 * HOUR, B: departUtc - 2 * HOUR, C: departUtc - 90 * MIN, G: departUtc - 45 * MIN, H: departUtc, D: departUtc + 15 * MIN,
-      M: departUtc + 0.4 * (isFinite(span) ? span : 0), E: (air?.gateAt ?? (isFinite(arriveUtc) ? arriveUtc : departUtc)) + 5 * MIN,
+      M: departUtc + 0.4 * (isFinite(span) ? span : 0), E: (isFinite(landing) ? landing : departUtc) + 5 * MIN,
     }[window];
 
     // the airport itself has told us, fresher than a paid look could: nothing is spent. Hamburg and Tel Aviv have no gates or belts, so there the looks go on

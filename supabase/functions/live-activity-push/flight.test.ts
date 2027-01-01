@@ -137,6 +137,25 @@ test("S11 a belt half an hour after landing still reaches the card, which goes a
   assert(end.at >= ARR + 55 * MIN && end.at <= ARR + 65 * MIN, `${(end.at - ARR) / MIN}`);
 });
 
+test("one paid look for the belt, and only when it can be there: not at the timetable landing of a late flight, not for a cancelled one", async () => {
+  const paid = (from: number) => world.paid.map((t) => Math.round((t - DEP) / MIN)).filter((m) => m >= from);
+  const ask = (no: string) => status(new Request(`https://x.test/?flight=${no}&date=2027-01-10&departUtc=${iso(DEP).slice(0, 19)}Z&arriveUtc=${iso(ARR).slice(0, 19)}Z&from=LHR&to=FCO`)).then((r) => r.json());
+  // over three hours late, known to the receivers only by its other name
+  world.feed = feed({ late: [[0, 200]] }); world.position = sky(200, 160);
+  clock.now = DEP - H; await sign({ flightNumber: "BA791" });
+  await play(-55, LAND + 250, () => {});
+  const late = paid(LAND - 10); assertEquals(late.length, 1, late.join(" ")); assert(late[0] >= LAND + 160, `${late}`);
+  // still climbing when the timetable says it lands: no landing time to be had from it yet, and nobody has any data
+  reset(); world.feed = feed({ silent: true }); world.plane = (t) => { const p = sky(140, 140)(t); return lol(p) && { ...lol(p), baro_rate: p!.ground ? 0 : 1500 }; }; world.position = sky(140, 140);
+  clock.now = DEP - H; await sign({ flightNumber: "BA792" });
+  await play(-55, LAND + 40, () => {});
+  assertEquals(paid(LAND + 5), []);
+  // cancelled, and the app goes on asking
+  reset(); world.feed = feed({ cancelled: 20 });
+  for (const m of [-30, 0, 20, 40, LAND - 5, LAND + 10, LAND + 30]) { clock.now = DEP + m * MIN; await ask("BA793"); }
+  assertEquals((await ask("BA793")).flightStatus, "cancelled"); assertEquals(paid(LAND - 10), []);
+});
+
 test("S12 cancelled: told once, no time in the air, and gone an hour later", async () => {
   world.feed = feed({ cancelled: -170 });
   clock.now = DEP - 7 * H; await sign(); await droid();
