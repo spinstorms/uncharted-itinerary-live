@@ -81,14 +81,21 @@ Deno.serve(async (req) => {
   if (!split(flight) || ![ax, bx].every((v) => Math.abs(v) <= 90) || ![ay, by].every((v) => Math.abs(v) <= 180)) return json({ error: "flight, ax, ay, bx and by are needed" }, 400);
   try {
     const a = { lat: ax, lng: ay }, b = { lat: bx, lng: by };
+    const id = [flight, ...[ax, ay, bx, by].map((v) => v.toFixed(1))].join("|");
+    // somebody else asked a moment ago, perhaps another copy of this function: the same answer, and nobody is asked again (1 Jan 2027).
+    // Four minutes as in _shared/air.ts, one when it is about to land
+    const just = last.get(id) ?? await saved(id).catch(() => undefined);
+    if (just && typeof just.lat === "number" && Date.now() - just.at < (km(just as unknown as { lat: number; lng: number }, b) < 150 ? 60_000 : 4 * 60_000)) {
+      last.set(id, just);
+      return brief ? short(flight, just, a, b, Number(q.get("dep"))) : json({ status: "live", ...just });
+    }
     let down: unknown = null, p = (await planesOf(flight, undefined, (x) => km(x, b) < 150, true).catch((e) => { down = e; return []; })).find((x) => onRoute(x, a, b)) ?? null;
     // not on the air under its number: most European flights have another name (KL 1013 is KLM77C), found by route and time
     const [dep, arr] = ["dep", "arr"].map((k) => Number(q.get(k))), name = split(flight);
     if (!p && name && dep > 1e12 && arr > dep) p = await planeByRoute(name[0], name[1], a, b, { dep, arr }).catch(() => null);
     if (!p && down) throw down;
-    const id = [flight, ...[ax, ay, bx, by].map((v) => v.toFixed(1))].join("|");
     if (!p) {
-      const before = last.get(id) ?? await saved(id).catch(() => undefined);
+      const before = just;
       if (before && Date.now() - before.at < LAST) {
         last.set(id, before);
         if (brief) return short(flight, before, a, b, dep);
@@ -110,7 +117,7 @@ Deno.serve(async (req) => {
   } catch (_) {
     const id = [flight, ...[ax, ay, bx, by].map((v) => v.toFixed(1))].join("|");
     const before = last.get(id) ?? await saved(id).catch(() => undefined);
-    if (before && Date.now() - before.at < LAST) return json({ status: "live", ...before });
+    if (before && Date.now() - before.at < LAST) return brief ? short(flight, before, { lat: ax, lng: ay }, { lat: bx, lng: by }, Number(q.get("dep"))) : json({ status: "live", ...before });
     // the free services are down, busy or used up for today: the page goes by the flight's times, as before
     return json({ status: "none", why: "busy" });
   }

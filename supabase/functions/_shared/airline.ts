@@ -3,7 +3,7 @@
 // Their terms (developer.airfranceklm.com, Terms of Use, read 27 Dec 2026), kept here:
 //   8.2, 8.5  their data is never changed and never blended with anybody else's: when they answer, their answer stands alone,
 //             with nothing from an airport or a paid service in it. Where the plane is stays a separate thing beside it
-//   5.6       never past the limit on looks: one look for everybody, kept 5 minutes, and none for a while after a refusal
+//   5.6       never past the limit on looks: one look for everybody, kept for as long as keepFor says (100 looks a day is all we get), and none for a while after a refusal
 //   10.3      not kept in the shared flight table, only in memory for those minutes. A Lock Screen card that is running holds its
 //             own gate, delay and times until it ends (live-activity-push)
 //   6.1       their names are the credit next to the data, and are not used in anything that advertises StayOdds
@@ -65,7 +65,27 @@ export function fromAirline(list: any[], flight: string, from: string | null, to
   };
 }
 
-const kept = new Map<string, { at: number; v: Promise<any[]> }>();
+/**
+ * How long one answer serves everybody: the phone, the watch and our own Lock Screen sender all ask about the same flight, and two
+ * flights used 93 of the day's 100 looks (1 Jan 2027). 5 minutes while things change (the hour before it leaves until it is up, and
+ * from half an hour before it lands until the belt is known), 15 minutes the rest of the time, and no more once it is over.
+ */
+export function keepFor(list: any[], flight: string, departMs: number, now: number): number {
+  const code = flight.slice(0, 2), no = Number(/\d+/.exec(flight.slice(2))?.[0]), t = (...v: unknown[]) => { for (const x of v) { const n = Date.parse(String(x ?? "")); if (Number.isFinite(n)) return n; } return NaN; };
+  const leg = (Array.isArray(list) ? list : []).filter((f) => f?.airline?.code === code && Number(f.flightNumber) === no)
+    .flatMap((f) => (Array.isArray(f.flightLegs) ? f.flightLegs : []) as any[])
+    .map((l) => ({ l, d: l?.departureInformation?.times ?? {}, a: l?.arrivalInformation?.times ?? {} }))
+    .sort((x, y) => Math.abs(t(x.d.scheduled) - departMs) - Math.abs(t(y.d.scheduled) - departMs))[0];
+  if (!leg) return 5 * MIN;
+  const down = t(leg.a.actualTouchDownTime, leg.a.actual), up = t(leg.d.actualTakeOffTime);
+  if (Number.isFinite(down)) return txt(leg.l.arrivalInformation?.airport?.places?.baggageBelt) || now - down > 30 * MIN ? 6 * HOUR : 5 * MIN;
+  const lands = t(leg.a.estimatedPublic, leg.a.estimatedArrival, leg.a.modified, leg.a.scheduled), leaves = t(leg.d.estimatedPublic, leg.d.modified, leg.d.scheduled);
+  const next = Number.isFinite(up) ? lands - 30 * MIN : Math.min(leaves, t(leg.d.scheduled)) - HOUR;
+  // never kept past the moment things start to change
+  return Number.isFinite(next) ? Math.max(5 * MIN, Math.min(15 * MIN, next - now)) : 5 * MIN;
+}
+
+const kept = new Map<string, { at: number; flight: string; dep: number; till: number; v: Promise<any[]> }>();
 let quiet = 0;
 async function ask(flight: string, departMs: number, key: string): Promise<any[]> {
   const at = (ms: number) => new Date(ms).toISOString().slice(0, 19) + "Z";
@@ -81,13 +101,16 @@ async function ask(flight: string, departMs: number, key: string): Promise<any[]
 export async function airlineSays(flight: string, from: string | null, to: string | null, departMs: number, zone: (code: string) => Promise<string | null | undefined>): Promise<Own | null> {
   const key = Deno.env.get("AFKLM_KEY")?.trim() ?? "";
   if (!WHO[flight.slice(0, 2)] || key.length < 10) return null;
-  const name = `${flight} ${new Date(departMs).toISOString().slice(0, 13)}`, had = kept.get(name);
-  let v = had && Date.now() - had.at < 5 * MIN ? had.v : null;
+  // the phone, the watch and the sender can be a few minutes apart about when it leaves: it is the same flight
+  const now = Date.now(), had = [...kept.values()].find((x) => x.flight === flight && Math.abs(x.dep - departMs) < 2 * HOUR && now < x.till);
+  let v = had?.v ?? null;
   if (!v) {
-    if (Date.now() < quiet) return null;
+    if (now < quiet) return null;
     v = ask(flight, departMs, key).catch(() => []);
-    for (const [k, x] of kept) if (Date.now() - x.at > 5 * MIN) kept.delete(k);
-    kept.set(name, { at: Date.now(), v });
+    for (const [k, x] of kept) if (now >= x.till) kept.delete(k);
+    const one = { at: now, flight, dep: departMs, till: now + 5 * MIN, v };
+    kept.set(`${flight} ${departMs}`, one);
+    v.then((l) => { one.till = now + keepFor(l, flight, departMs, Date.now()); });
   }
   const list = await v, zones: Record<string, string> = {};
   const codes = new Set<string>(list.flatMap((f: any) => (f?.flightLegs ?? []).flatMap((l: any) => [l?.departureInformation?.airport?.code, l?.arrivalInformation?.airport?.code])).filter(Boolean));
