@@ -21,6 +21,17 @@ def _load(n: str, k: str) -> dict:
     return _c[n]
 
 
+def no_placeholder(weeks: dict) -> dict:
+    """Without a figure a hotel types in when it is not selling: the same price five weeks or more, four times the usual one
+    (Marriott Riyadh, 1 Jan 2027: about £200 in winter, then £1,765 every week until November)."""
+    vals = [c[0] for c in weeks.values()]
+    for v in {v for v in vals if vals.count(v) >= 5}:
+        rest = [x for x in vals if x != v]
+        if len(rest) >= 5 and v >= 4 * st.median(rest):
+            weeks = {w: c for w, c in weeks.items() if c[0] < v}
+    return weeks
+
+
 def extra(pid: str) -> dict | None:
     from price_year_build import WRONG_HOTEL
     if pid in WRONG_HOTEL:
@@ -28,6 +39,7 @@ def extra(pid: str) -> dict | None:
     today = date.today()
     row = lambda v, src, ci, at: {"nightlyGbp": int(v), "label": f"From £{int(v):,}/nt", "currency": "GBP", "source": src, "sampleCheckin": ci, "checkedAt": at}
     live = {w: c for w, c in (_load("price-checks.json", "hotels").get(pid) or {}).items() if w >= str(today) and c[1] >= str(today - timedelta(60))}
+    live = no_placeholder(live)
     if live:
         mid = st.median_low([c[0] for c in live.values()])
         w, c = next((w, c) for w, c in sorted(live.items()) if c[0] == mid)
