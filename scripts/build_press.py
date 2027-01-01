@@ -139,6 +139,7 @@ FEATURES = [
 LIVE_146 = True
 
 NEW_DEC = [  # late December 2026, newest first
+    ("Watch it land", "The map follows the plane down to the runway, and the card counts the last minutes. It says Landed once a receiver hears the plane on the ground. Some flights have another name on the radio. KL 1013, for example, is KLM77C. StayOdds looks for both."),
     ("The plane itself, live", "While a flight is in the air, its page shows how high and how fast the plane is going, the wind around it and the country below. The figures come from volunteers' receivers on the ground, so there are gaps over oceans."),
     ("A new Apple Watch app", "Big buttons and one thing on each screen: the countdown, then the gate in very large numbers, then the time left in the air."),
     ("Folding phones, in every position", "Half open an iPhone Duo or an Android foldable like a laptop and every page splits at the fold. Stand it up like a tent and it becomes a flight board."),
@@ -354,6 +355,8 @@ SHOTS_NEXT_BIG = [
     ("android-live.webp", 600, 1133, "Android phone: a flight in the air"),
     ("android-trip.webp", 600, 1133, "Android phone: a trip"),
 ]
+SHOTS_JAN1 = [  # two real flights followed on 1 Jan 2027, KL 1013 and KL 1023; made by stayscore-app press-kit-next/make_jan1_shots.py
+    ("ios-coming-in.webp", "iPhone: a KLM flight coming in to London, 16 minutes to go"), ("duo-four-minutes.webp", "iPhone Duo folded: four minutes from landing in Leeds"), ("duo-landed.webp", "iPhone Duo folded: landed in Leeds, six minutes early")]
 SHOTS_WIDE = [("../dec31/duo-flight.webp", "iPhone Duo open: a flight in the air"), ("../dec31/duo-hotel.webp", "iPhone Duo open: W Maldives"), ("../dec31/duo-home.webp", "iPhone Duo open: Home"), ("../dec31/duo-cmp.webp", "iPhone Duo open: two hotels compared"), ("duo-ex.webp", "iPhone Duo open: Explore"),
               ("duo-board.webp", "iPhone Duo: the flight board"),
               ("ipad-home.webp", "iPad: Home"), ("ipad-hotel.webp", "iPad: W Maldives"), ("ipad-live.webp", "iPad: a flight in the air")]
@@ -427,6 +430,8 @@ def write_press(dist: Path, hotels: list[dict[str, Any]], template: str) -> list
         '<div class="pk-both"><section class="pk-ios">'
         "<h2>On iPhone</h2>"
         f'<div class="pk-store">{"".join(f"<img src=/assets/app-page/store-next/{f}?v=6 width=720 height=1564 loading=lazy alt=\"{esc(c)}\">" for f, c in SHOTS_NEXT)}</div>'
+        "<h2 id=\"landing\">Down to the runway</h2>"
+        '<p class="pk-note" style="margin-bottom:16px">The map follows the plane down to the runway, and the card counts the last minutes. It says Landed once a receiver hears the plane on the ground.</p>' + _shots("jan1", SHOTS_JAN1) +
         "<h2 id=\"watch\">The new Apple Watch app</h2>"
         '<p class="pk-note" style="margin-bottom:16px">Out now on the App Store. It has big buttons and shows one thing on each screen: the countdown, then your gate in very large letters, then the time left in the air. Hotels near you come up one at a time, each on its own photo.</p>' + _guide(GUIDE_WATCH) +
         "<h2>Lock Screen and widgets</h2>" + _guide(GUIDE_SCREENS) +
@@ -467,7 +472,7 @@ def write_press(dist: Path, hotels: list[dict[str, Any]], template: str) -> list
         '<a href="/assets/press/stayodds-iphone-screenshots.zip?v=2" download>iPhone screenshots (full size, ZIP)</a>'
         '<a href="/assets/press/stayodds-ipad-screenshots.zip?v=2" download>iPad screenshots (full size, ZIP)</a>'
         '<a href="/assets/press/stayodds-duo-screenshots.zip?v=2" download>iPhone Duo screenshots (full size, ZIP)</a>'
-        '<a href="/assets/press/stayodds-more-apple-screenshots.zip?v=2" download>Apple Watch, CarPlay, Mac and widget screenshots (full size, ZIP)</a>'
+        '<a href="/assets/press/stayodds-more-apple-screenshots.zip?v=3" download>Apple Watch, CarPlay, Mac and widget screenshots (full size, ZIP)</a>'
         '<a href="/assets/press/stayodds-android-screenshots.zip" download>Android phone and foldable screenshots (full size, ZIP)</a>'
         f'<a href="{RAW}/youtube/stayodds-app-qr.png" target="_blank" rel="noopener">App QR code</a>'
         '<a href="/assets/stayodds-logo.png" target="_blank" rel="noopener">Logo (PNG)</a></div>'

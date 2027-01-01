@@ -1146,5 +1146,20 @@
 "{s} {0}% more": "{s} : {0} % de plus",
 "{s}: {0} mm": "{s} : {0} mm",
 "{s}: {0}°C": "{s}: {0}°C",
-"“Hotel passport” puts every hotel you have stayed in on one card.": "« Passeport d'hôtels » réunit sur une carte tous les hôtels où vous avez séjourné."
+"“Hotel passport” puts every hotel you have stayed in on one card.": "« Passeport d'hôtels » réunit sur une carte tous les hôtels où vous avez séjourné.",
+"Watch it land": "Suivre l'atterrissage",
+"Watch it land.": "Suivre l'atterrissage.",
+"See the plane on the map all the way down to the runway.": "L'avion sur la carte, jusqu'à la piste.",
+"The map follows the plane down to the runway, and the card counts the last minutes.": "La carte suit l'avion jusqu'à la piste, et la fiche du vol compte les dernières minutes.",
+"It says Landed once a receiver hears the plane on the ground.": "Elle indique « Atterri » dès qu'un récepteur capte l'avion au sol.",
+"Some flights have another name on the radio.": "Certains vols portent un autre nom à la radio.",
+"KL 1013, for example, is KLM77C.": "Le KL 1013, par exemple, s'appelle KLM77C.",
+"StayOdds looks for both.": "StayOdds cherche les deux.",
+"Coming in to London": "En approche de Londres",
+"Four minutes from Leeds": "À quatre minutes de Leeds",
+"Landed, six minutes early": "Atterri, six minutes en avance",
+"iPhone: a KLM flight coming in to London, 16 minutes to go": "iPhone : un vol KLM en approche de Londres, encore 16 minutes",
+"iPhone Duo folded: four minutes from landing in Leeds": "iPhone Duo fermé : à quatre minutes de l'atterrissage à Leeds",
+"iPhone Duo folded: landed in Leeds, six minutes early": "iPhone Duo fermé : atterri à Leeds, six minutes en avance",
+"Down to the runway": "Jusqu'à la piste"
 }

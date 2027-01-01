@@ -8573,5 +8573,20 @@
 "“Score/points awarded — unable to verify exact figure”": "\"점수·포인트 부여됨 — 정확한 수치는 확인 불가\"",
 "€{0}/night (Peak)": "€{0}/박 (성수기)",
 "▶ {0} video reviews": "▶ 영상 리뷰 {0}개",
-"✎ Rename": "✎ 이름 바꾸기"
+"✎ Rename": "✎ 이름 바꾸기",
+"Watch it land": "착륙까지 지켜보기",
+"Watch it land.": "착륙까지 지켜보기.",
+"See the plane on the map all the way down to the runway.": "활주로에 내릴 때까지 지도에서 비행기를 볼 수 있습니다.",
+"The map follows the plane down to the runway, and the card counts the last minutes.": "지도는 활주로까지 비행기를 따라가고, 카드는 남은 시간을 보여줍니다.",
+"It says Landed once a receiver hears the plane on the ground.": "수신기가 지상에 있는 비행기를 감지하면 ‘착륙함’으로 바뀝니다.",
+"Some flights have another name on the radio.": "무선에서 다른 이름을 쓰는 항공편도 있습니다.",
+"KL 1013, for example, is KLM77C.": "예를 들어 KL 1013은 KLM77C입니다.",
+"StayOdds looks for both.": "StayOdds는 둘 다 찾습니다.",
+"Coming in to London": "런던 접근 중",
+"Four minutes from Leeds": "리즈까지 4분",
+"Landed, six minutes early": "6분 일찍 착륙",
+"iPhone: a KLM flight coming in to London, 16 minutes to go": "iPhone: 런던에 접근 중인 KLM 항공편, 16분 남음",
+"iPhone Duo folded: four minutes from landing in Leeds": "접은 iPhone Duo: 리즈 착륙 4분 전",
+"iPhone Duo folded: landed in Leeds, six minutes early": "접은 iPhone Duo: 리즈에 6분 일찍 착륙",
+"Down to the runway": "활주로까지"
 }

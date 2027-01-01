@@ -8573,5 +8573,20 @@
 "“Score/points awarded — unable to verify exact figure”": "「スコア・ポイントは付与されているが、正確な数値は確認できず」",
 "€{0}/night (Peak)": "€{0}/泊(繁忙期)",
 "▶ {0} video reviews": "▶ 動画レビュー{0}本",
-"✎ Rename": "✎ 名前を変更"
+"✎ Rename": "✎ 名前を変更",
+"Watch it land": "着陸まで見守る",
+"Watch it land.": "着陸まで見守る。",
+"See the plane on the map all the way down to the runway.": "滑走路に降りるまで、飛行機を地図で追えます。",
+"The map follows the plane down to the runway, and the card counts the last minutes.": "地図は滑走路まで飛行機を追い、カードは残りの時間を表示します。",
+"It says Landed once a receiver hears the plane on the ground.": "受信機が地上の飛行機をとらえると「着陸済み」と表示されます。",
+"Some flights have another name on the radio.": "無線では別の名前を使う便があります。",
+"KL 1013, for example, is KLM77C.": "たとえばKL 1013はKLM77Cです。",
+"StayOdds looks for both.": "StayOddsは両方を探します。",
+"Coming in to London": "ロンドンに接近中",
+"Four minutes from Leeds": "リーズまであと4分",
+"Landed, six minutes early": "6分早く着陸",
+"iPhone: a KLM flight coming in to London, 16 minutes to go": "iPhone：ロンドンに接近中のKLM便、あと16分",
+"iPhone Duo folded: four minutes from landing in Leeds": "閉じたiPhone Duo：リーズ着陸の4分前",
+"iPhone Duo folded: landed in Leeds, six minutes early": "閉じたiPhone Duo：リーズに6分早く着陸",
+"Down to the runway": "滑走路まで"
 }
