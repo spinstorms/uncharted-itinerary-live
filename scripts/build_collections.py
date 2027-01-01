@@ -211,12 +211,39 @@ COLLECTIONS.append(
      "sub": "Affordable hotels guests rate like luxury ones: 88% or more from at least 200 reviews.",
      "test": lambda h, t: _budget_gem(h)})
 
-from datetime import date as _date  # noqa: E402
+from datetime import date as _date, timedelta as _days  # noqa: E402
 
 if _date.today().month in (11, 12, 1, 2):
     COLLECTIONS.sort(key=lambda c: not c.get("winter"))
 
 MIN_IN_COLLECTION = 4
+
+# New hotels (Oliver, 1 Jan 2027: "are they in a new hotel list as well?"). It fills itself from the date every hotel row
+# carries (created_at in data/app-tables.json): latest day first, best score first within a day, off the list after
+# NEW_DAYS days, and no list at all when nothing is new. The hotels StayOdds was first filled with (to 29 Dec 2026) are
+# not "new", so the list starts with the ones added from NEW_FROM on.
+NEW_DAYS = 60
+NEW_FROM = "2027-01-01"
+NEW: dict[str, Any] = {"slug": "new-hotels", "title": "New hotels", "short": "New hotels",
+                       "sub": "Just added to StayOdds, newest first.", "newest": True}
+
+
+def _added() -> dict[str, str]:
+    """hotel id -> the day it was added"""
+    try:
+        rows = json.loads((ROOT / "data" / "app-tables.json").read_text(encoding="utf-8"))["properties"]
+    except (OSError, ValueError, KeyError):
+        return {}
+    return {p["id"]: str(p.get("created_at") or "")[:10] for p in rows}
+
+
+def new_hotels(hotels: list[dict[str, Any]], added: dict[str, str], score: Callable[[dict[str, Any]], int | None],
+               today: _date | None = None) -> list[dict[str, Any]]:
+    since = max(NEW_FROM, ((today or _date.today()) - _days(days=NEW_DAYS)).isoformat())
+    rows = [h for h in hotels if added.get(h["id"], "") >= since and score(h) is not None]
+    rows.sort(key=lambda h: (-(score(h) or 0), h["name"].lower()))
+    rows.sort(key=lambda h: added[h["id"]], reverse=True)  # keeps the score order within a day
+    return rows
 
 
 def esc(s: Any) -> str:
@@ -260,6 +287,9 @@ def select(hotels: list[dict[str, Any]], score: Callable[[dict[str, Any]], int |
             rows = rows[: c["cap"]]
         if len(rows) >= MIN_IN_COLLECTION:
             out[c["slug"]] = rows
+    fresh = new_hotels(live, _added(), score)
+    if fresh:
+        out[NEW["slug"]] = fresh
     return out
 
 
@@ -384,14 +414,14 @@ def _logo_for(h: dict[str, Any], logos: dict[str, str]) -> str:
     return ""
 
 
-def _card(i: int, h: dict[str, Any], pct: int, photos: dict[str, list[str]], logos: dict[str, str]) -> str:
+def _card(i: int | None, h: dict[str, Any], pct: int, photos: dict[str, list[str]], logos: dict[str, str]) -> str:
     src = _img(h, photos)
     logo = _logo_for(h, logos)
     return (
         f'<li class="co-card"><a href="/stayodds/{esc(h["id"])}/">'
         + _img_tag(h, photos, h["name"])
         + '<span class="co-shade"></span>'
-        f'<span class="co-rank">{i}</span><span class="co-pct">{pct}%</span>'
+        + (f'<span class="co-rank">{i}</span>' if i else "") + f'<span class="co-pct">{pct}%</span>'
         + f'<span class="co-txt">'
         + (f'<span class="co-logo"><img src="{esc(logo)}" alt="{esc(h.get("brand"))}" loading="lazy"></span>' if logo else "")
         + f'<div class="co-name">{esc(h["name"])}</div>'
@@ -426,14 +456,16 @@ def write_collections(dist: Path, hotels: list[dict[str, Any]], template: str, c
 
     photos, logos = _photos(), _logos()
     sel = select(hotels, score)
-    live = [c for c in COLLECTIONS if c["slug"] in sel]
+    live = [c for c in [NEW, *COLLECTIONS] if c["slug"] in sel]
     paths = ["/collections/"]
     tabs = lambda cur: "".join(  # noqa: E731
         f'<a href="/collections/{c["slug"]}/"{" class=on" if c["slug"] == cur else ""}>{esc(c["short"])}</a>' for c in live)
     for c in live:
         rows = sel[c["slug"]]
         url = f"{SITE}/collections/{c['slug']}/"
-        desc = f"{c['sub']} {len(rows)} hotels ranked by StayOdds score, with guest and critic scores and video reviews."
+        newest = bool(c.get("newest"))  # in order of date, so no numbers on the cards
+        desc = (f"{c['sub']} {len(rows)} hotels, each with its StayOdds score, photos and prices." if newest else
+                f"{c['sub']} {len(rows)} hotels ranked by StayOdds score, with guest and critic scores and video reviews.")
         ld = ('<script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":%s,"url":%s,'
               '"numberOfItems":%d,"itemListElement":[%s]}</script>' % (
                   json.dumps(c["title"]), json.dumps(url), len(rows),
@@ -443,18 +475,26 @@ def write_collections(dist: Path, hotels: list[dict[str, Any]], template: str, c
             f'<main><div class="al-wrap"><div class="al-eyebrow">Collections</div><h1>{esc(c["title"])}</h1>'
             f'<p class="al-sub">{esc(c["sub"])} {len(rows)} hotels.</p>'
             f'<nav class="co-tabs" aria-label="Collections">{tabs(c["slug"])}</nav>'
-            f'{_guide_html(c, rows, score)}'
-            f'<ol class="co-grid">{"".join(_card(i, h, score(h), photos, logos) for i, h in enumerate(rows, 1))}</ol>'
-            '<p class="al-note" style="margin-top:22px">Ranked by StayOdds score (verified guests, published critics and our own filmed stays). '
-            'A hotel is listed when its own description or location places it in this collection. '
-            '<a href="/methodology/">How StayOdds scores hotels &rarr;</a></p></div></main>'
+            f'{_guide_html(c, sorted(rows, key=lambda h: -(score(h) or 0)) if newest else rows, score)}'
+            f'<ol class="co-grid">{"".join(_card(None if newest else i, h, score(h), photos, logos) for i, h in enumerate(rows, 1))}</ol>'
+            '<p class="al-note" style="margin-top:22px">'
+            + ("" if newest else 'Ranked by StayOdds score (verified guests, published critics and our own filmed stays). '
+               'A hotel is listed when its own description or location places it in this collection. ')
+            + '<a href="/methodology/">How StayOdds scores hotels &rarr;</a></p></div></main>'
         )
         out = dist / "collections" / c["slug"]
         out.mkdir(parents=True, exist_ok=True)
         (out / "index.html").write_text(
-            _meta(head, f"{c['title']} {2026}", desc, url).replace("</head>", PAGE_CSS + CSS + ld + "</head>", 1) + body + foot + "</body>\n</html>\n",
+            _meta(head, c["title"] if newest else f"{c['title']} {2026}", desc, url).replace("</head>", PAGE_CSS + CSS + ld + "</head>", 1) + body + foot + "</body>\n</html>\n",
             encoding="utf-8")
         paths.append(f"/collections/{c['slug']}/")
+    if NEW["slug"] not in sel:  # nothing new: an old link goes to all collections
+        gone = dist / "collections" / NEW["slug"]
+        gone.mkdir(parents=True, exist_ok=True)
+        (gone / "index.html").write_text(
+            '<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Collections | StayOdds</title>'
+            '<meta name="robots" content="noindex"><meta http-equiv="refresh" content="0;url=/collections/">'
+            '</head><body><a href="/collections/">Collections</a></body></html>\n', encoding="utf-8")
     # index
     cards = "".join(
         f'<li class="co-card co-big"><a href="/collections/{c["slug"]}/">'
@@ -514,6 +554,7 @@ def write_collections(dist: Path, hotels: list[dict[str, Any]], template: str, c
                                 "ids": [h["id"] for h in _pk]})
     except (OSError, ValueError):
         pass
+    app_cols.sort(key=lambda c: c["slug"] != NEW["slug"])  # right after the Top 10 and Guest Favourites (build_top_lists.py)
     (dist / "data" / "stayodds-collections.json").write_text(json.dumps({
         "collections": app_cols},
         separators=(",", ":"), ensure_ascii=False), encoding="utf-8")
