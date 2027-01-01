@@ -425,6 +425,14 @@
    "bookingUrl": "https://www.booking.com/hotel/ma/angsana-riad-bab-firdaus.en-gb.html",
    "checkedAt": "2026-12-08"
   },
+  "aranwa-cusco-boutique-hotel": {
+   "nightlyGbp": 135,
+   "checkin": "2027-02-01",
+   "exactDate": true,
+   "bookingUrl": "https://reservations.aranwahotels.com/aranwa-cusco-botique-hotel/book/dates-of-stay",
+   "checkedAt": "2027-01-01",
+   "source": "The hotel's own website: lowest price a night for two (taxes included, converted from USD)"
+  },
   "archer-hotel-austin": {
    "nightlyGbp": 305,
    "checkin": "2027-03-10",
@@ -1967,6 +1975,14 @@
    "checkedAt": "2027-01-01",
    "source": "Booking.com price a night, 2 adults"
   },
+  "hunters-country-house": {
+   "nightlyGbp": 190,
+   "checkin": "2027-05-04",
+   "exactDate": true,
+   "bookingUrl": "https://www.hunterhotels.com/",
+   "checkedAt": "2027-01-01",
+   "source": "The hotel's own website: lowest price a night for two (taxes included, converted from ZAR)"
+  },
   "hyakuna-garan": {
    "nightlyGbp": 585,
    "checkin": "2027-05-11",
@@ -2224,6 +2240,14 @@
    "exactDate": false,
    "bookingUrl": "https://www.booking.com/hotel/jp/kinugawa-keisui-ri-guang-shi1.en-gb.html",
    "checkedAt": "2026-12-08"
+  },
+  "knockendarroch-hotel": {
+   "nightlyGbp": 250,
+   "checkin": "2027-01-20",
+   "exactDate": true,
+   "bookingUrl": "https://s006374.officialbookings.com/",
+   "checkedAt": "2027-01-01",
+   "source": "The hotel's own website: lowest price a night for two (taxes included)"
   },
   "komandoo-island-resort": {
    "nightlyGbp": 1521,
@@ -2850,6 +2874,14 @@
    "bookingUrl": "https://www.nobnocket.com/",
    "checkedAt": "2027-01-01",
    "source": "The hotel's own website: lowest price a night for two"
+  },
+  "noelle": {
+   "nightlyGbp": 220,
+   "checkin": "2027-08-01",
+   "exactDate": true,
+   "bookingUrl": "https://www.noelle-nashville.com/",
+   "checkedAt": "2027-01-01",
+   "source": "The hotel's own website: lowest price a night for two (taxes included, converted from USD)"
   },
   "noku-maldives": {
    "nightlyGbp": 569,
@@ -4256,6 +4288,14 @@
    "bookingUrl": "https://www.booking.com/hotel/br/uxua-casa-amp-spa.en-gb.html",
    "checkedAt": "2027-01-01",
    "source": "Booking.com price a night, 2 adults"
+  },
+  "van-der-stel-manor": {
+   "nightlyGbp": 115,
+   "checkin": "2027-05-01",
+   "exactDate": true,
+   "bookingUrl": "https://vanderstelmanor.com/",
+   "checkedAt": "2027-01-01",
+   "source": "The hotel's own website: lowest price a night for two (taxes included, converted from ZAR)"
   },
   "vazisubani-estate": {
    "nightlyGbp": 166,
