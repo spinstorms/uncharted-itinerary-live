@@ -174,7 +174,8 @@ async function planeFacts(row: Row, asked: Map<string, Promise<unknown>>): Promi
   if (st.noLive === true || st.cancelled === true || st.phase === "landed" || !/^[A-Z0-9]{2}\d{1,4}[A-Z]?$/.test(flight) || !(now > depart) || now > arrive + 30 * MIN) return null;
   const [a, b] = await Promise.all([airport(st.fromCode), airport(st.toCode)]);
   if (!a || !b) return null;
-  const q = `flight=${flight}&ax=${a.lat}&ay=${a.lng}&bx=${b.lat}&by=${b.lng}`;
+  // its times, to find a plane that flies under another name (KL 1013 is KLM77C on the radio, 1 Jan 2027)
+  const q = `flight=${flight}&ax=${a.lat}&ay=${a.lng}&bx=${b.lat}&by=${b.lng}${arrive > depart ? `&dep=${depart}&arr=${arrive}` : ""}`;
   if (!asked.has(q)) {
     const key = Deno.env.get("SUPABASE_ANON_KEY") ?? Deno.env.get("SUPABASE_SERVICE_ROLE_KEY") ?? "";
     asked.set(q, fetch(`${(Deno.env.get("SUPABASE_URL") ?? "").replace(/\/$/, "")}/functions/v1/plane-position?${q}`, { headers: { apikey: key, Authorization: `Bearer ${key}` }, signal: AbortSignal.timeout(12_000) })
