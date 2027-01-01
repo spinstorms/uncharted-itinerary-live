@@ -25,7 +25,7 @@ WRONG_FROM = {"wedgewood": "2027-11-01", "the-bodrum-edition": "2027-10-25", "ha
 # priced under another hotel's ID, so the index and live prices belong to that other hotel (27 Dec 2026, see
 # data/reports/price-check-2026-12-27.md). WhataHotel! has its own IDs and still counts. Once a hotel has the right ID and
 # fresh prices, take it off this list.
-WRONG_HOTEL: set[str] = set()  # Biarritz, Mandarin Oriental Paris and W Santiago got their own IDs on 28 Dec 2026
+WRONG_HOTEL: set[str] = {"hoshinoya-karuizawa"}  # £310 a night against £700+ stated, 1 Jan 2027. Biarritz, Mandarin Oriental Paris and W Santiago got their own IDs on 28 Dec 2026
 # single index weeks that cannot be a price: £20 beside three weeks of £1
 WRONG_WEEKS = {"gem-forest-hotel-nairobi-mgallery": {"2027-11-01"}}
 HALF = 26  # with fewer weeks than this a source is too thin to set the year's level

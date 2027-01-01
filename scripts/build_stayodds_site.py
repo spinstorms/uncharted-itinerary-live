@@ -4166,22 +4166,12 @@ def main() -> None:
                 else {}
             )
         price_snap = None if pid in wrong_lite else globals()["_price_snaps_loaded"].get(pid)
-        # Oliver 8 Dec 2026: hotels LiteAPI can't price get the Booking.com price for one night (2 adults), checked in the
-        # browser (data/booking-prices.json, kept 60 days). LiteAPI's price wins whenever there is one.
+        # hotels the weekly sample has nothing for: the daily search's weeks, then a price read in the browser (price_extra.py)
         if not price_snap:
-            if "_bk_prices_loaded" not in globals():
-                _bkp = ROOT / "data" / "booking-prices.json"
-                globals()["_bk_prices_loaded"] = (json.loads(_bkp.read_text(encoding="utf-8")).get("prices") or {}) if _bkp.exists() else {}
-            _bk = globals()["_bk_prices_loaded"].get(pid)
-            if _bk and _bk.get("nightlyGbp") and str(_bk.get("checkedAt") or "") >= (datetime.now(timezone.utc) - timedelta(days=60)).strftime("%Y-%m-%d"):
-                price_snap = {
-                    "nightlyGbp": int(_bk["nightlyGbp"]),
-                    "label": f"From £{int(_bk['nightlyGbp']):,}/nt",
-                    "currency": "GBP",
-                    "source": "Booking.com price for one night, 2 adults",
-                    "sampleCheckin": _bk.get("checkin"),
-                    "checkedAt": _bk.get("checkedAt"),
-                }
+            from price_extra import extra as _extra_price
+            _x = _extra_price(pid)
+            if _x and not (pid in wrong_lite and _x["source"].startswith("LiteAPI")):
+                price_snap = _x
 
         rec = {
             "id": pid,

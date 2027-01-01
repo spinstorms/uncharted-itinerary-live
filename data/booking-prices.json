@@ -22,6 +22,38 @@
    "bookingUrl": "https://www.booking.com/hotel/sk/ac-bratislava-marriott-old-town.en-gb.html",
    "checkedAt": "2026-12-08"
   },
+  "address-creek-harbour": {
+   "nightlyGbp": 298,
+   "checkin": "2027-03-10",
+   "exactDate": false,
+   "bookingUrl": "https://www.booking.com/hotel/ae/address-grand-creek-harbour.en-gb.html",
+   "checkedAt": "2027-01-01",
+   "source": "Booking.com price a night, 2 adults"
+  },
+  "address-downtown": {
+   "nightlyGbp": 714,
+   "checkin": "2027-03-10",
+   "exactDate": false,
+   "bookingUrl": "https://www.booking.com/hotel/ae/the-address-downtown-burj-dubai.en-gb.html",
+   "checkedAt": "2027-01-01",
+   "source": "Booking.com price a night, 2 adults"
+  },
+  "address-dubai-mall": {
+   "nightlyGbp": 464,
+   "checkin": "2027-06-16",
+   "exactDate": false,
+   "bookingUrl": "https://www.booking.com/hotel/ae/address-fountain-views.en-gb.html",
+   "checkedAt": "2027-01-01",
+   "source": "Booking.com price a night, 2 adults"
+  },
+  "address-sky-view": {
+   "nightlyGbp": 673,
+   "checkin": "2027-03-10",
+   "exactDate": false,
+   "bookingUrl": "https://www.booking.com/hotel/ae/address-sky-view.en-gb.html",
+   "checkedAt": "2027-01-01",
+   "source": "Booking.com price a night, 2 adults"
+  },
   "adler": {
    "nightlyGbp": 727,
    "checkin": "2027-01-21",
@@ -42,6 +74,14 @@
    "exactDate": false,
    "bookingUrl": "https://www.booking.com/hotel/ch/aida-amp-spa.en-gb.html",
    "checkedAt": "2026-12-08"
+  },
+  "alila-napa-valley": {
+   "nightlyGbp": 699,
+   "checkin": "2027-03-10",
+   "exactDate": false,
+   "bookingUrl": "https://www.booking.com/hotel/us/las-alcobas-napa-valley-a-luxury-collection.en-gb.html",
+   "checkedAt": "2027-01-01",
+   "source": "Booking.com price a night, 2 adults"
   },
   "allinge-badehotel": {
    "nightlyGbp": 257,
@@ -70,6 +110,14 @@
    "exactDate": false,
    "bookingUrl": "https://www.booking.com/hotel/ma/amanjena.en-gb.html",
    "checkedAt": "2026-12-08"
+  },
+  "ambergris-cay-turks-caicos": {
+   "nightlyGbp": 2788,
+   "checkin": "2027-03-10",
+   "exactDate": false,
+   "bookingUrl": "https://www.booking.com/hotel/tc/ambergris-cay-all-inclusive.en-gb.html",
+   "checkedAt": "2027-01-01",
+   "source": "Booking.com price a night, 2 adults"
   },
   "amyth-of-nicosia": {
    "nightlyGbp": 206,
@@ -113,6 +161,22 @@
    "bookingUrl": "https://www.booking.com/hotel/ma/angsana-riad-bab-firdaus.en-gb.html",
    "checkedAt": "2026-12-08"
   },
+  "archer-hotel-austin": {
+   "nightlyGbp": 305,
+   "checkin": "2027-03-10",
+   "exactDate": false,
+   "bookingUrl": "https://www.booking.com/hotel/us/archer-austin.en-gb.html",
+   "checkedAt": "2027-01-01",
+   "source": "Booking.com price a night, 2 adults"
+  },
+  "arctic-panorama-lodge": {
+   "nightlyGbp": 753,
+   "checkin": "2027-03-10",
+   "exactDate": false,
+   "bookingUrl": "https://www.booking.com/hotel/no/arctic-panorama-lodge.en-gb.html",
+   "checkedAt": "2027-01-01",
+   "source": "Booking.com price a night, 2 adults"
+  },
   "areias-do-seixo": {
    "nightlyGbp": 345,
    "checkin": "2027-01-21",
@@ -134,12 +198,28 @@
    "bookingUrl": "https://www.booking.com/hotel/gr/aristi-mountain-resort.en-gb.html",
    "checkedAt": "2026-12-08"
   },
+  "aristide-hotel": {
+   "nightlyGbp": 364,
+   "checkin": "2027-06-16",
+   "exactDate": false,
+   "bookingUrl": "https://www.booking.com/hotel/gr/aristide.en-gb.html",
+   "checkedAt": "2027-01-01",
+   "source": "Booking.com price a night, 2 adults"
+  },
   "atemporal-by-andean": {
    "nightlyGbp": 298,
    "checkin": "2027-01-21",
    "exactDate": false,
    "bookingUrl": "https://www.booking.com/hotel/pe/atemporal.en-gb.html",
    "checkedAt": "2026-12-08"
+  },
+  "atmosphere-kanifushi-maldives": {
+   "nightlyGbp": 799,
+   "checkin": "2027-06-16",
+   "exactDate": false,
+   "bookingUrl": "https://www.booking.com/hotel/mv/atmosphere-kanifushi-maldives.en-gb.html",
+   "checkedAt": "2027-01-01",
+   "source": "Booking.com price a night, 2 adults"
   },
   "atrio-caceres": {
    "nightlyGbp": 460,
@@ -154,6 +234,30 @@
    "exactDate": false,
    "bookingUrl": "https://www.booking.com/hotel/us/atticus.en-gb.html",
    "checkedAt": "2026-12-08"
+  },
+  "awasi-atacama-chile": {
+   "nightlyGbp": 2618,
+   "checkin": "2027-03-10",
+   "exactDate": false,
+   "bookingUrl": "https://www.booking.com/hotel/cl/awasi-atacama.en-gb.html",
+   "checkedAt": "2027-01-01",
+   "source": "Booking.com price a night, 2 adults"
+  },
+  "ayana-villas-bali": {
+   "nightlyGbp": 754,
+   "checkin": "2027-03-10",
+   "exactDate": false,
+   "bookingUrl": "https://www.booking.com/hotel/id/the-villas-at-ayana-resort-and-spa-bali.en-gb.html",
+   "checkedAt": "2027-01-01",
+   "source": "Booking.com price a night, 2 adults"
+  },
+  "azuma-farm-koiwai": {
+   "nightlyGbp": 1422,
+   "checkin": "2027-03-10",
+   "exactDate": false,
+   "bookingUrl": "https://www.booking.com/hotel/jp/azuma-farm-koiwai.en-gb.html",
+   "checkedAt": "2027-01-01",
+   "source": "Booking.com price a night, 2 adults"
   },
   "bahia-del-duque-tenerife": {
    "nightlyGbp": 403,
@@ -175,6 +279,14 @@
    "exactDate": false,
    "bookingUrl": "https://www.booking.com/hotel/au/basq-house.en-gb.html",
    "checkedAt": "2026-12-08"
+  },
+  "beana-laponia": {
+   "nightlyGbp": 540,
+   "checkin": "2027-03-10",
+   "exactDate": false,
+   "bookingUrl": "https://www.booking.com/hotel/fi/beana-laponia.en-gb.html",
+   "checkedAt": "2027-01-01",
+   "source": "Booking.com price a night, 2 adults"
   },
   "biohotel-schwanen": {
    "nightlyGbp": 411,
@@ -218,12 +330,28 @@
    "bookingUrl": "https://www.booking.com/hotel/es/brach-madrid-evok-collection.en-gb.html",
    "checkedAt": "2026-12-08"
   },
+  "bucuti-tara-beach-resort-aruba": {
+   "nightlyGbp": 618,
+   "checkin": "2027-06-16",
+   "exactDate": false,
+   "bookingUrl": "https://www.booking.com/hotel/aw/aruba-bucuti-beach-resort-tara-beach-suites.en-gb.html",
+   "checkedAt": "2027-01-01",
+   "source": "Booking.com price a night, 2 adults"
+  },
   "byblos-art-hotel-villa-amista": {
    "nightlyGbp": 306,
    "checkin": "2027-06-17",
    "exactDate": false,
    "bookingUrl": "https://www.booking.com/hotel/it/byblos-art-villa-amista.en-gb.html",
    "checkedAt": "2026-12-08"
+  },
+  "cap-menorca": {
+   "nightlyGbp": 944,
+   "checkin": "2027-06-16",
+   "exactDate": false,
+   "bookingUrl": "https://www.booking.com/hotel/es/cap-menorca.en-gb.html",
+   "checkedAt": "2027-01-01",
+   "source": "Booking.com price a night, 2 adults"
   },
   "cap-rocat": {
    "nightlyGbp": 558,
@@ -273,6 +401,22 @@
    "exactDate": false,
    "bookingUrl": "https://www.booking.com/hotel/tr/casa-lavanda-boutique.en-gb.html",
    "checkedAt": "2026-12-08"
+  },
+  "casamolle": {
+   "nightlyGbp": 1856,
+   "checkin": "2027-03-10",
+   "exactDate": false,
+   "bookingUrl": "https://www.booking.com/hotel/cl/casamolle-villa-amp-golf-unico-en-chile-y-esta-en-el-valle-de-elqui.en-gb.html",
+   "checkedAt": "2027-01-01",
+   "source": "Booking.com price a night, 2 adults"
+  },
+  "cayo-levantado-resort": {
+   "nightlyGbp": 1022,
+   "checkin": "2027-03-10",
+   "exactDate": false,
+   "bookingUrl": "https://www.booking.com/hotel/do/cayo-levantado-resort-in-the-unbound-collection-by-hyatt.en-gb.html",
+   "checkedAt": "2027-01-01",
+   "source": "Booking.com price a night, 2 adults"
   },
   "chakrabongse-villas": {
    "nightlyGbp": 170,
@@ -364,6 +508,22 @@
    "exactDate": false,
    "bookingUrl": "https://www.booking.com/hotel/mv/maalifushi-by-como.en-gb.html",
    "checkedAt": "2026-12-08"
+  },
+  "condado-vanderbilt-hotel": {
+   "nightlyGbp": 650,
+   "checkin": "2027-03-10",
+   "exactDate": false,
+   "bookingUrl": "https://www.booking.com/hotel/pr/condado-vanderbilt-san-juan2.en-gb.html",
+   "checkedAt": "2027-01-01",
+   "source": "Booking.com price a night, 2 adults"
+  },
+  "conrad-jiuzhaigou": {
+   "nightlyGbp": 184,
+   "checkin": "2027-03-10",
+   "exactDate": false,
+   "bookingUrl": "https://www.booking.com/hotel/cn/conrad-jiuzhaigou.en-gb.html",
+   "checkedAt": "2027-01-01",
+   "source": "Booking.com price a night, 2 adults"
   },
   "corinthia-grand-hotel-du-boulevard-bucharest": {
    "nightlyGbp": 317,
@@ -470,6 +630,14 @@
    "bookingUrl": "https://www.booking.com/hotel/vn/eco-palms-house-sapa.en-gb.html",
    "checkedAt": "2026-12-08"
   },
+  "elva-hotel": {
+   "nightlyGbp": 326,
+   "checkin": "2027-03-10",
+   "exactDate": false,
+   "bookingUrl": "https://www.booking.com/hotel/no/elva.en-gb.html",
+   "checkedAt": "2027-01-01",
+   "source": "Booking.com price a night, 2 adults"
+  },
   "encore-wynn-vegas": {
    "nightlyGbp": 789,
    "checkin": "2027-01-21",
@@ -505,6 +673,14 @@
    "bookingUrl": "https://www.booking.com/hotel/ma/essaadi-palace-villas.en-gb.html",
    "checkedAt": "2026-12-08"
   },
+  "esiweni-luxury-safari-lodge": {
+   "nightlyGbp": 1648,
+   "checkin": "2027-03-10",
+   "exactDate": false,
+   "bookingUrl": "https://www.booking.com/hotel/za/esiweni-luxury-safari-lodge.en-gb.html",
+   "checkedAt": "2027-01-01",
+   "source": "Booking.com price a night, 2 adults"
+  },
   "esperanza-lake-resort": {
    "nightlyGbp": 266,
    "checkin": "2027-01-21",
@@ -533,6 +709,30 @@
    "bookingUrl": "https://www.booking.com/hotel/gr/ethereum-mykonos.en-gb.html",
    "checkedAt": "2026-12-08"
   },
+  "explora-atacama": {
+   "nightlyGbp": 1796,
+   "checkin": "2027-03-10",
+   "exactDate": false,
+   "bookingUrl": "https://www.booking.com/hotel/cl/exploraatacama.en-gb.html",
+   "checkedAt": "2027-01-01",
+   "source": "Booking.com price a night, 2 adults"
+  },
+  "explora-rapa-nui": {
+   "nightlyGbp": 1937,
+   "checkin": "2027-03-10",
+   "exactDate": false,
+   "bookingUrl": "https://www.booking.com/hotel/cl/explora-rapa-nui.en-gb.html",
+   "checkedAt": "2027-01-01",
+   "source": "Booking.com price a night, 2 adults"
+  },
+  "explora-torres-del-paine": {
+   "nightlyGbp": 3355,
+   "checkin": "2027-03-10",
+   "exactDate": false,
+   "bookingUrl": "https://www.booking.com/hotel/cl/explora-patagonia.en-gb.html",
+   "checkedAt": "2027-01-01",
+   "source": "Booking.com price a night, 2 adults"
+  },
   "explora-valle-sagrado": {
    "nightlyGbp": 457,
    "checkin": "2027-01-21",
@@ -546,6 +746,22 @@
    "exactDate": false,
    "bookingUrl": "https://www.booking.com/hotel/us/fairmont-gold-experience.en-gb.html",
    "checkedAt": "2026-12-08"
+  },
+  "fairmont-baku-flame-towers": {
+   "nightlyGbp": 184,
+   "checkin": "2027-03-10",
+   "exactDate": false,
+   "bookingUrl": "https://www.booking.com/hotel/az/fairmont-baku.en-gb.html",
+   "checkedAt": "2027-01-01",
+   "source": "Booking.com price a night, 2 adults"
+  },
+  "faustino-gran": {
+   "nightlyGbp": 464,
+   "checkin": "2027-06-16",
+   "exactDate": false,
+   "bookingUrl": "https://www.booking.com/hotel/es/can-faustino.en-gb.html",
+   "checkedAt": "2027-01-01",
+   "source": "Booking.com price a night, 2 adults"
   },
   "fausto-by-andean": {
    "nightlyGbp": 246,
@@ -610,6 +826,14 @@
    "bookingUrl": "https://www.booking.com/hotel/es/four-seasons-resort-mallorca-at-formentor.en-gb.html",
    "checkedAt": "2026-12-08"
   },
+  "fowlescombe-farm": {
+   "nightlyGbp": 546,
+   "checkin": "2027-06-16",
+   "exactDate": false,
+   "bookingUrl": "https://www.booking.com/hotel/gb/fowlescombe-farm.en-gb.html",
+   "checkedAt": "2027-01-01",
+   "source": "Booking.com price a night, 2 adults"
+  },
   "fusion-resort-cam-ranh": {
    "nightlyGbp": 258,
    "checkin": "2027-01-21",
@@ -637,6 +861,22 @@
    "exactDate": false,
    "bookingUrl": "https://www.booking.com/hotel/eg/giza-palace.en-gb.html",
    "checkedAt": "2026-12-08"
+  },
+  "glass-resort": {
+   "nightlyGbp": 1265,
+   "checkin": "2027-03-10",
+   "exactDate": false,
+   "bookingUrl": "https://www.booking.com/hotel/fi/snowman-world-glass.en-gb.html",
+   "checkedAt": "2027-01-01",
+   "source": "Booking.com price a night, 2 adults"
+  },
+  "gloria-palace-royal-gran-canaria": {
+   "nightlyGbp": 230,
+   "checkin": "2027-03-10",
+   "exactDate": false,
+   "bookingUrl": "https://www.booking.com/hotel/es/gloria-palace-royal-hotel-spa.en-gb.html",
+   "checkedAt": "2027-01-01",
+   "source": "Booking.com price a night, 2 adults"
   },
   "goto-retreat-by-onko-chishin": {
    "nightlyGbp": 515,
@@ -687,6 +927,14 @@
    "bookingUrl": "https://www.booking.com/hotel/in/grand-hyatt.en-gb.html",
    "checkedAt": "2026-12-08"
   },
+  "grand-hyatt-tokyo": {
+   "nightlyGbp": 713,
+   "checkin": "2027-03-10",
+   "exactDate": false,
+   "bookingUrl": "https://www.booking.com/hotel/jp/grand-hyatt-tokyo.en-gb.html",
+   "checkedAt": "2027-01-01",
+   "source": "Booking.com price a night, 2 adults"
+  },
   "grand-resort-bad-ragaz": {
    "nightlyGbp": 601,
    "checkin": "2027-01-21",
@@ -708,12 +956,36 @@
    "bookingUrl": "https://www.booking.com/hotel/gb/gravetye-manor.en-gb.html",
    "checkedAt": "2026-12-08"
   },
+  "grootbos-private-nature-reserve": {
+   "nightlyGbp": 1441,
+   "checkin": "2027-03-10",
+   "exactDate": false,
+   "bookingUrl": "https://www.booking.com/hotel/za/grootbos-private-nature-reserve.en-gb.html",
+   "checkedAt": "2027-01-01",
+   "source": "Booking.com price a night, 2 adults"
+  },
   "halekulani": {
    "nightlyGbp": 1228,
    "checkin": "2027-01-21",
    "exactDate": false,
    "bookingUrl": "https://www.booking.com/hotel/us/halekulani.en-gb.html",
    "checkedAt": "2026-12-08"
+  },
+  "hanging-gardens-of-bali": {
+   "nightlyGbp": 1106,
+   "checkin": "2027-06-16",
+   "exactDate": false,
+   "bookingUrl": "https://www.booking.com/hotel/id/ubud-hanging-gardens.en-gb.html",
+   "checkedAt": "2027-01-01",
+   "source": "Booking.com price a night, 2 adults"
+  },
+  "harbour-village-beach-club-bonaire": {
+   "nightlyGbp": 643,
+   "checkin": "2027-03-10",
+   "exactDate": false,
+   "bookingUrl": "https://www.booking.com/hotel/bq/harbour-village-beach-club.en-gb.html",
+   "checkedAt": "2027-01-01",
+   "source": "Booking.com price a night, 2 adults"
   },
   "heights-house-hotel": {
    "nightlyGbp": 304,
@@ -750,6 +1022,14 @@
    "bookingUrl": "https://www.booking.com/hotel/fr/du-castellet.en-gb.html",
    "checkedAt": "2026-12-08"
   },
+  "hotel-cala-di-volpe-a-luxury-collection-hotel-costa-smeralda": {
+   "nightlyGbp": 2536,
+   "checkin": "2027-06-16",
+   "exactDate": false,
+   "bookingUrl": "https://www.booking.com/hotel/it/cala-di-volpe.en-gb.html",
+   "checkedAt": "2027-01-01",
+   "source": "Booking.com price a night, 2 adults"
+  },
   "hotel-daphne": {
    "nightlyGbp": 261,
    "checkin": "2027-01-21",
@@ -763,6 +1043,14 @@
    "exactDate": false,
    "bookingUrl": "https://www.booking.com/hotel/fr/ha-tel-de-la-plage-plona-c-vez-porzay.en-gb.html",
    "checkedAt": "2026-12-08"
+  },
+  "hotel-de-tourrel": {
+   "nightlyGbp": 416,
+   "checkin": "2027-06-16",
+   "exactDate": false,
+   "bookingUrl": "https://www.booking.com/hotel/fr/d-39-almeran.en-gb.html",
+   "checkedAt": "2027-01-01",
+   "source": "Booking.com price a night, 2 adults"
   },
   "hotel-de-witte-lelie": {
    "nightlyGbp": 443,
@@ -806,6 +1094,22 @@
    "bookingUrl": "https://www.booking.com/hotel/de/exquisit.en-gb.html",
    "checkedAt": "2026-12-08"
   },
+  "hotel-fenix-a-gran-melia-hotel": {
+   "nightlyGbp": 534,
+   "checkin": "2027-06-16",
+   "exactDate": false,
+   "bookingUrl": "https://www.booking.com/hotel/es/hotel-fenix-gran-melia.en-gb.html",
+   "checkedAt": "2027-01-01",
+   "source": "Booking.com price a night, 2 adults"
+  },
+  "hotel-granduca-houston": {
+   "nightlyGbp": 349,
+   "checkin": "2027-06-16",
+   "exactDate": false,
+   "bookingUrl": "https://www.booking.com/hotel/us/granduca.en-gb.html",
+   "checkedAt": "2027-01-01",
+   "source": "Booking.com price a night, 2 adults"
+  },
   "hotel-gut-immenhof": {
    "nightlyGbp": 163,
    "checkin": "2027-01-21",
@@ -834,6 +1138,14 @@
    "bookingUrl": "https://www.booking.com/hotel/id/indigo-bintan-lagoi-beach-an-ihg.en-gb.html",
    "checkedAt": "2026-12-08"
   },
+  "hotel-katarina": {
+   "nightlyGbp": 432,
+   "checkin": "2027-03-10",
+   "exactDate": false,
+   "bookingUrl": "https://www.booking.com/hotel/hr/katarina-orebic.en-gb.html",
+   "checkedAt": "2027-01-01",
+   "source": "Booking.com price a night, 2 adults"
+  },
   "hotel-kronelamm-im-schwarzwald": {
    "nightlyGbp": 409,
    "checkin": "2027-01-21",
@@ -854,6 +1166,14 @@
    "exactDate": false,
    "bookingUrl": "https://www.booking.com/hotel/es/miramar-barcelona.en-gb.html",
    "checkedAt": "2026-12-08"
+  },
+  "hotel-new-otani-tokyo-the-main": {
+   "nightlyGbp": 495,
+   "checkin": "2027-03-10",
+   "exactDate": false,
+   "bookingUrl": "https://www.booking.com/hotel/jp/new-otani-tokyo.en-gb.html",
+   "checkedAt": "2027-01-01",
+   "source": "Booking.com price a night, 2 adults"
   },
   "hotel-perk": {
    "nightlyGbp": 114,
@@ -883,6 +1203,14 @@
    "bookingUrl": "https://www.booking.com/hotel/ar/pulitzer-buenos-aires.en-gb.html",
    "checkedAt": "2026-12-08"
   },
+  "hotel-sainte-victoire-vauvenargues": {
+   "nightlyGbp": 163,
+   "checkin": "2027-03-10",
+   "exactDate": false,
+   "bookingUrl": "https://www.booking.com/hotel/fr/sainte-victoire-vauvenargues.en-gb.html",
+   "checkedAt": "2027-01-01",
+   "source": "Booking.com price a night, 2 adults"
+  },
   "hotel-schone-aussicht": {
    "nightlyGbp": 600,
    "checkin": "2027-01-21",
@@ -910,6 +1238,14 @@
    "exactDate": false,
    "bookingUrl": "https://www.booking.com/hotel/de/weingut-meintzinger.en-gb.html",
    "checkedAt": "2026-12-08"
+  },
+  "hotel-welschen": {
+   "nightlyGbp": 357,
+   "checkin": "2027-06-16",
+   "exactDate": false,
+   "bookingUrl": "https://www.booking.com/hotel/ch/welschen.en-gb.html",
+   "checkedAt": "2027-01-01",
+   "source": "Booking.com price a night, 2 adults"
   },
   "hyatt-centric-malta": {
    "nightlyGbp": 70,
@@ -960,12 +1296,36 @@
    "bookingUrl": "https://www.booking.com/hotel/mx/secrets-impression-moxche-playa-del-carmen.en-gb.html",
    "checkedAt": "2026-12-08"
   },
+  "intercontinental-london-park-lane": {
+   "nightlyGbp": 612,
+   "checkin": "2027-06-16",
+   "exactDate": false,
+   "bookingUrl": "https://www.booking.com/hotel/gb/intercontinental-london-park-lane.en-gb.html",
+   "checkedAt": "2027-01-01",
+   "source": "Booking.com price a night, 2 adults"
+  },
   "intercontinental-resort-mauritius": {
    "nightlyGbp": 233,
    "checkin": "2027-01-21",
    "exactDate": false,
    "bookingUrl": "https://www.booking.com/hotel/mu/intercontinental-mauritius.en-gb.html",
    "checkedAt": "2026-12-08"
+  },
+  "itc-grand-central-a-luxury-collection-hotel-mumbai": {
+   "nightlyGbp": 196,
+   "checkin": "2027-03-10",
+   "exactDate": false,
+   "bookingUrl": "https://www.booking.com/hotel/in/itc-grand-central-mumbai.en-gb.html",
+   "checkedAt": "2027-01-01",
+   "source": "Booking.com price a night, 2 adults"
+  },
+  "izza-marrakech": {
+   "nightlyGbp": 424,
+   "checkin": "2027-03-10",
+   "exactDate": false,
+   "bookingUrl": "https://www.booking.com/hotel/ma/izza.en-gb.html",
+   "checkedAt": "2027-01-01",
+   "source": "Booking.com price a night, 2 adults"
   },
   "juliana-hotel-brussels": {
    "nightlyGbp": 278,
@@ -988,12 +1348,44 @@
    "bookingUrl": "https://www.booking.com/hotel/cn/jumeirah-himalayas-shanghai.en-gb.html",
    "checkedAt": "2026-12-08"
   },
+  "jumeirah-mina-al-salam": {
+   "nightlyGbp": 680,
+   "checkin": "2027-03-10",
+   "exactDate": false,
+   "bookingUrl": "https://www.booking.com/hotel/ae/mina-a-salam-madinat-jumeirah.en-gb.html",
+   "checkedAt": "2027-01-01",
+   "source": "Booking.com price a night, 2 adults"
+  },
+  "jw-marriott-hotel-istanbul-marmara-sea": {
+   "nightlyGbp": 174,
+   "checkin": "2027-03-10",
+   "exactDate": false,
+   "bookingUrl": "https://www.booking.com/hotel/tr/jw-marriott-istanbul-marmara-sea.en-gb.html",
+   "checkedAt": "2027-01-01",
+   "source": "Booking.com price a night, 2 adults"
+  },
+  "jw-marriott-hotel-madrid": {
+   "nightlyGbp": 476,
+   "checkin": "2027-06-16",
+   "exactDate": false,
+   "bookingUrl": "https://www.booking.com/hotel/es/jw-marriott.en-gb.html",
+   "checkedAt": "2027-01-01",
+   "source": "Booking.com price a night, 2 adults"
+  },
   "k5": {
    "nightlyGbp": 1456,
    "checkin": "2027-01-21",
    "exactDate": false,
    "bookingUrl": "https://www.booking.com/hotel/jp/k5.en-gb.html",
    "checkedAt": "2026-12-08"
+  },
+  "karpaha-sands": {
+   "nightlyGbp": 221,
+   "checkin": "2027-03-10",
+   "exactDate": false,
+   "bookingUrl": "https://www.booking.com/hotel/lk/karpaha-sands-batticaloa.en-gb.html",
+   "checkedAt": "2027-01-01",
+   "source": "Booking.com price a night, 2 adults"
   },
   "kimpton-bem-budapest": {
    "nightlyGbp": 181,
@@ -1009,6 +1401,14 @@
    "bookingUrl": "https://www.booking.com/hotel/jp/kinugawa-keisui-ri-guang-shi1.en-gb.html",
    "checkedAt": "2026-12-08"
   },
+  "komandoo-island-resort": {
+   "nightlyGbp": 1521,
+   "checkin": "2027-03-10",
+   "exactDate": false,
+   "bookingUrl": "https://www.booking.com/hotel/mv/komandoo-island-resort-amp-spa.en-gb.html",
+   "checkedAt": "2027-01-01",
+   "source": "Booking.com price a night, 2 adults"
+  },
   "kurulu-bay": {
    "nightlyGbp": 242,
    "checkin": "2027-01-21",
@@ -1022,6 +1422,14 @@
    "exactDate": false,
    "bookingUrl": "https://www.booking.com/hotel/fr/auberge-basque.en-gb.html",
    "checkedAt": "2026-12-08"
+  },
+  "la-almunia-del-valle": {
+   "nightlyGbp": 125,
+   "checkin": "2027-03-10",
+   "exactDate": false,
+   "bookingUrl": "https://www.booking.com/hotel/es/almuniadelvalle.en-gb.html",
+   "checkedAt": "2027-01-01",
+   "source": "Booking.com price a night, 2 adults"
   },
   "la-bahia-hotel-spa": {
    "nightlyGbp": 356,
@@ -1043,6 +1451,14 @@
    "exactDate": false,
    "bookingUrl": "https://www.booking.com/hotel/fr/la-grenouillere.en-gb.html",
    "checkedAt": "2026-12-08"
+  },
+  "la-lancha": {
+   "nightlyGbp": 207,
+   "checkin": "2027-06-16",
+   "exactDate": false,
+   "bookingUrl": "https://www.booking.com/hotel/gt/la-lancha.en-gb.html",
+   "checkedAt": "2027-01-01",
+   "source": "Booking.com price a night, 2 adults"
   },
   "la-posta-vecchia-hotel-ladispoli": {
    "nightlyGbp": 868,
@@ -1079,6 +1495,14 @@
    "bookingUrl": "https://www.booking.com/hotel/de/landhaus-flotbek.en-gb.html",
    "checkedAt": "2026-12-08"
   },
+  "landhaus-severin-s-morsum-kliff": {
+   "nightlyGbp": 366,
+   "checkin": "2027-06-16",
+   "exactDate": false,
+   "bookingUrl": "https://www.booking.com/hotel/de/morsum-kliff.en-gb.html",
+   "checkedAt": "2027-01-01",
+   "source": "Booking.com price a night, 2 adults"
+  },
   "le-blanc-spa-resort-cancun-all-inclusive-adults-only": {
    "nightlyGbp": 1184,
    "checkin": "2027-01-21",
@@ -1106,6 +1530,14 @@
    "exactDate": false,
    "bookingUrl": "https://www.booking.com/hotel/fr/le-clos-des-sens.en-gb.html",
    "checkedAt": "2026-12-08"
+  },
+  "le-mas-de-peint": {
+   "nightlyGbp": 288,
+   "checkin": "2027-06-16",
+   "exactDate": false,
+   "bookingUrl": "https://www.booking.com/hotel/fr/mas-de-peint.en-gb.html",
+   "checkedAt": "2027-01-01",
+   "source": "Booking.com price a night, 2 adults"
   },
   "le-mas-les-eydins": {
    "nightlyGbp": 399,
@@ -1142,6 +1574,14 @@
    "bookingUrl": "https://www.booking.com/hotel/fr/les-roches-le-lavandou.en-gb.html",
    "checkedAt": "2026-12-08"
   },
+  "lieperts-cafe-dinner-rooms": {
+   "nightlyGbp": 214,
+   "checkin": "2027-06-16",
+   "exactDate": false,
+   "bookingUrl": "https://www.booking.com/hotel/at/liepert-39-s-kulinarium.en-gb.html",
+   "checkedAt": "2027-01-01",
+   "source": "Booking.com price a night, 2 adults"
+  },
   "lindner-hotel-prague-castle": {
    "nightlyGbp": 75,
    "checkin": "2027-01-21",
@@ -1156,6 +1596,14 @@
    "bookingUrl": "https://www.booking.com/hotel/at/lindner-am-belvedere-wien.en-gb.html",
    "checkedAt": "2026-12-08"
   },
+  "lion-sands-game-reserve": {
+   "nightlyGbp": 2686,
+   "checkin": "2027-03-10",
+   "exactDate": false,
+   "bookingUrl": "https://www.booking.com/hotel/za/lion-sands-private-game-reserve.en-gb.html",
+   "checkedAt": "2027-01-01",
+   "source": "Booking.com price a night, 2 adults"
+  },
   "luisenhohe": {
    "nightlyGbp": 396,
    "checkin": "2027-01-21",
@@ -1163,12 +1611,36 @@
    "bookingUrl": "https://www.booking.com/hotel/de/luisenhohe-gesundheitsresort-schwarzwald-horben.en-gb.html",
    "checkedAt": "2026-12-08"
   },
+  "lume": {
+   "nightlyGbp": 448,
+   "checkin": "2027-03-10",
+   "exactDate": false,
+   "bookingUrl": "https://www.booking.com/hotel/it/lume-siracusa1.en-gb.html",
+   "checkedAt": "2027-01-01",
+   "source": "Booking.com price a night, 2 adults"
+  },
+  "lux-le-morne": {
+   "nightlyGbp": 467,
+   "checkin": "2027-03-10",
+   "exactDate": false,
+   "bookingUrl": "https://www.booking.com/hotel/mu/lux-le-morne-resort.en-gb.html",
+   "checkedAt": "2027-01-01",
+   "source": "Booking.com price a night, 2 adults"
+  },
   "lux-south-ari-atoll": {
    "nightlyGbp": 1337,
    "checkin": "2027-01-21",
    "exactDate": false,
    "bookingUrl": "https://www.booking.com/hotel/mv/lux-south-ari-atoll-resort-amb-villas.en-gb.html",
    "checkedAt": "2026-12-08"
+  },
+  "macarthur-place-hotel-spa": {
+   "nightlyGbp": 713,
+   "checkin": "2027-03-10",
+   "exactDate": false,
+   "bookingUrl": "https://www.booking.com/hotel/us/macarthur-place-inn-spa.en-gb.html",
+   "checkedAt": "2027-01-01",
+   "source": "Booking.com price a night, 2 adults"
   },
   "maison-maubreuil": {
    "nightlyGbp": 197,
@@ -1198,6 +1670,14 @@
    "bookingUrl": "https://www.booking.com/hotel/es/mandarinoriental-punta-negra-mallorca.en-gb.html",
    "checkedAt": "2026-12-08"
   },
+  "manor-house-castle-combe": {
+   "nightlyGbp": 276,
+   "checkin": "2027-03-10",
+   "exactDate": false,
+   "bookingUrl": "https://www.booking.com/hotel/gb/themnorhousehotel1.en-gb.html",
+   "checkedAt": "2027-01-01",
+   "source": "Booking.com price a night, 2 adults"
+  },
   "margaritaville-island-reserve-riviera-maya": {
    "nightlyGbp": 450,
    "checkin": "2027-01-21",
@@ -1218,6 +1698,14 @@
    "exactDate": false,
    "bookingUrl": "https://www.booking.com/hotel/ke/masai-mara-sopa-lodge.en-gb.html",
    "checkedAt": "2026-12-08"
+  },
+  "mauritzhof-hotel-munster": {
+   "nightlyGbp": 185,
+   "checkin": "2027-03-10",
+   "exactDate": false,
+   "bookingUrl": "https://www.booking.com/hotel/de/mauritzhof-munster.en-gb.html",
+   "checkedAt": "2027-01-01",
+   "source": "Booking.com price a night, 2 adults"
   },
   "meneghetti-wine-hotel-and-winery": {
    "nightlyGbp": 574,
@@ -1240,6 +1728,14 @@
    "bookingUrl": "https://www.booking.com/hotel/sg/mett-singapore.en-gb.html",
    "checkedAt": "2026-12-08"
   },
+  "mgm-shanghai-west-bund": {
+   "nightlyGbp": 235,
+   "checkin": "2027-03-10",
+   "exactDate": false,
+   "bookingUrl": "https://www.booking.com/hotel/cn/shang-hai-xi-an-mei-gao-mei-jiu-dian.en-gb.html",
+   "checkedAt": "2027-01-01",
+   "source": "Booking.com price a night, 2 adults"
+  },
   "miiro-the-mansard": {
    "nightlyGbp": 384,
    "checkin": "2027-01-21",
@@ -1247,12 +1743,52 @@
    "bookingUrl": "https://www.booking.com/hotel/ch/the-mansard-boutique.en-gb.html",
    "checkedAt": "2026-12-08"
   },
+  "mirbeau-inn-spa-plymouth": {
+   "nightlyGbp": 351,
+   "checkin": "2027-03-10",
+   "exactDate": false,
+   "bookingUrl": "https://www.booking.com/hotel/us/mirbeau-inn-and-spa-plymouth.en-gb.html",
+   "checkedAt": "2027-01-01",
+   "source": "Booking.com price a night, 2 adults"
+  },
   "montage-kapalua-bay": {
    "nightlyGbp": 2018,
    "checkin": "2027-01-21",
    "exactDate": false,
    "bookingUrl": "https://www.booking.com/hotel/us/the-resort-at-kapalua-bay-maui.en-gb.html",
    "checkedAt": "2026-12-08"
+  },
+  "moxy-troms": {
+   "nightlyGbp": 338,
+   "checkin": "2027-03-10",
+   "exactDate": false,
+   "bookingUrl": "https://www.booking.com/hotel/no/moxy-tromso.en-gb.html",
+   "checkedAt": "2027-01-01",
+   "source": "Booking.com price a night, 2 adults"
+  },
+  "mt-mulligan-lodge": {
+   "nightlyGbp": 1662,
+   "checkin": "2027-03-10",
+   "exactDate": false,
+   "bookingUrl": "https://www.booking.com/hotel/au/mount-mulligan.en-gb.html",
+   "checkedAt": "2027-01-01",
+   "source": "Booking.com price a night, 2 adults"
+  },
+  "museum-hotel-cappadocia": {
+   "nightlyGbp": 532,
+   "checkin": "2027-03-10",
+   "exactDate": false,
+   "bookingUrl": "https://www.booking.com/hotel/tr/museum.en-gb.html",
+   "checkedAt": "2027-01-01",
+   "source": "Booking.com price a night, 2 adults"
+  },
+  "nala-maldives-by-jawakara": {
+   "nightlyGbp": 714,
+   "checkin": "2027-06-16",
+   "exactDate": false,
+   "bookingUrl": "https://www.booking.com/hotel/mv/nala-maldives-by-jawakara.en-gb.html",
+   "checkedAt": "2027-01-01",
+   "source": "Booking.com price a night, 2 adults"
   },
   "narendra-bhawan": {
    "nightlyGbp": 204,
@@ -1274,6 +1810,22 @@
    "exactDate": false,
    "bookingUrl": "https://www.booking.com/hotel/cn/niccolo-chengdu.en-gb.html",
    "checkedAt": "2026-12-08"
+  },
+  "nicewonder-farm-vineyards": {
+   "nightlyGbp": 272,
+   "checkin": "2027-03-10",
+   "exactDate": false,
+   "bookingUrl": "https://www.booking.com/hotel/us/nicewonder-farm-amp-vineyards.en-gb.html",
+   "checkedAt": "2027-01-01",
+   "source": "Booking.com price a night, 2 adults"
+  },
+  "niyama-private-islands-maldives": {
+   "nightlyGbp": 1164,
+   "checkin": "2027-03-10",
+   "exactDate": false,
+   "bookingUrl": "https://www.booking.com/hotel/mv/niyama-private-islands-maldives.en-gb.html",
+   "checkedAt": "2027-01-01",
+   "source": "Booking.com price a night, 2 adults"
   },
   "nujuma-ritz-carlton-reserve": {
    "nightlyGbp": 2168,
@@ -1309,6 +1861,14 @@
    "exactDate": false,
    "bookingUrl": "https://www.booking.com/hotel/na/okapuka-safari-lodge.en-gb.html",
    "checkedAt": "2026-12-08"
+  },
+  "otahuna-lodge-christchurch": {
+   "nightlyGbp": 1177,
+   "checkin": "2027-06-16",
+   "exactDate": false,
+   "bookingUrl": "https://www.booking.com/hotel/nz/otahuna-lodge.en-gb.html",
+   "checkedAt": "2027-01-01",
+   "source": "Booking.com price a night, 2 adults"
   },
   "paac-ciekocinko-hotel-resort-wellness": {
    "nightlyGbp": 125,
@@ -1352,6 +1912,14 @@
    "bookingUrl": "https://www.booking.com/hotel/it/palazzo-portinari-salviati.en-gb.html",
    "checkedAt": "2026-12-08"
   },
+  "palazzo-vecchietti": {
+   "nightlyGbp": 674,
+   "checkin": "2027-03-10",
+   "exactDate": false,
+   "bookingUrl": "https://www.booking.com/hotel/it/palazzo-vecchietti-residenza-d-epoca.en-gb.html",
+   "checkedAt": "2027-01-01",
+   "source": "Booking.com price a night, 2 adults"
+  },
   "pale-hall-hotel": {
    "nightlyGbp": 386,
    "checkin": "2027-01-21",
@@ -1365,6 +1933,14 @@
    "exactDate": false,
    "bookingUrl": "https://www.booking.com/hotel/kr/paradise-city.en-gb.html",
    "checkedAt": "2026-12-08"
+  },
+  "paradox-vancouver": {
+   "nightlyGbp": 295,
+   "checkin": "2027-03-10",
+   "exactDate": false,
+   "bookingUrl": "https://www.booking.com/hotel/ca/vancouver-hotel.en-gb.html",
+   "checkedAt": "2027-01-01",
+   "source": "Booking.com price a night, 2 adults"
   },
   "park-hyatt-london-river-thames": {
    "nightlyGbp": 387,
@@ -1450,12 +2026,28 @@
    "bookingUrl": "https://www.booking.com/hotel/pk/ramada-lahore-gulberg-ii.en-gb.html",
    "checkedAt": "2026-12-08"
   },
+  "relais-blu": {
+   "nightlyGbp": 428,
+   "checkin": "2027-06-16",
+   "exactDate": false,
+   "bookingUrl": "https://www.booking.com/hotel/it/relais-blu.en-gb.html",
+   "checkedAt": "2027-01-01",
+   "source": "Booking.com price a night, 2 adults"
+  },
   "residence-inn-by-marriott-munich-central": {
    "nightlyGbp": 102,
    "checkin": "2027-01-21",
    "exactDate": false,
    "bookingUrl": "https://www.booking.com/hotel/de/residence-inn-by-marriott-munich-central.en-gb.html",
    "checkedAt": "2026-12-08"
+  },
+  "riad-dar-al-dall-this-time-tomorrow-in-marrakech": {
+   "nightlyGbp": 776,
+   "checkin": "2027-03-10",
+   "exactDate": false,
+   "bookingUrl": "https://www.booking.com/hotel/ma/this-time-tomorrow-in-marrakech.en-gb.html",
+   "checkedAt": "2027-01-01",
+   "source": "Booking.com price a night, 2 adults"
   },
   "rio-hotel-casino": {
    "nightlyGbp": 105,
@@ -1477,6 +2069,14 @@
    "exactDate": false,
    "bookingUrl": "https://www.booking.com/hotel/sk/tulip-house-boutique-hotel-bratislava.en-gb.html",
    "checkedAt": "2026-12-08"
+  },
+  "rosewood-courchevel-le-jardin-alpin": {
+   "nightlyGbp": 4004,
+   "checkin": "2027-03-10",
+   "exactDate": false,
+   "bookingUrl": "https://www.booking.com/hotel/fr/les-ducs-de-savoie.en-gb.html",
+   "checkedAt": "2027-01-01",
+   "source": "Booking.com price a night, 2 adults"
   },
   "royal-malewane-south-africa": {
    "nightlyGbp": 5365,
@@ -1520,6 +2120,14 @@
    "bookingUrl": "https://www.booking.com/hotel/de/schlosshotel-burg-schlitz-relais-chateaux.en-gb.html",
    "checkedAt": "2026-12-08"
   },
+  "schlosshotel-fiss": {
+   "nightlyGbp": 814,
+   "checkin": "2027-03-10",
+   "exactDate": false,
+   "bookingUrl": "https://www.booking.com/hotel/at/schlosshotel-fiss.en-gb.html",
+   "checkedAt": "2027-01-01",
+   "source": "Booking.com price a night, 2 adults"
+  },
   "secrets-la-romana-resort-and-spa": {
    "nightlyGbp": 630,
    "checkin": "2027-01-21",
@@ -1561,6 +2169,14 @@
    "exactDate": false,
    "bookingUrl": "https://www.booking.com/hotel/jp/song-lai-zhuang.en-gb.html",
    "checkedAt": "2026-12-08"
+  },
+  "siena-house": {
+   "nightlyGbp": 369,
+   "checkin": "2027-06-16",
+   "exactDate": false,
+   "bookingUrl": "https://www.booking.com/hotel/it/siena-house.en-gb.html",
+   "checkedAt": "2027-01-01",
+   "source": "Booking.com price a night, 2 adults"
   },
   "silvestre-nosara-hotel-residences": {
    "nightlyGbp": 1604,
@@ -1604,6 +2220,14 @@
    "bookingUrl": "https://www.booking.com/hotel/lk/sola.en-gb.html",
    "checkedAt": "2026-12-08"
   },
+  "solaire-resort-quezon-city": {
+   "nightlyGbp": 170,
+   "checkin": "2027-03-10",
+   "exactDate": false,
+   "bookingUrl": "https://www.booking.com/hotel/ph/solaire-resort-north.en-gb.html",
+   "checkedAt": "2027-01-01",
+   "source": "Booking.com price a night, 2 adults"
+  },
   "solring-hof": {
    "nightlyGbp": 668,
    "checkin": "2027-03-11",
@@ -1611,12 +2235,28 @@
    "bookingUrl": "https://www.booking.com/hotel/de/sol-ring-hof-sylt1.en-gb.html",
    "checkedAt": "2026-12-08"
   },
+  "song-saa-private-island": {
+   "nightlyGbp": 1354,
+   "checkin": "2027-03-10",
+   "exactDate": false,
+   "bookingUrl": "https://www.booking.com/hotel/kh/song-saa-private-island.en-gb.html",
+   "checkedAt": "2027-01-01",
+   "source": "Booking.com price a night, 2 adults"
+  },
   "sonnenalp-resort": {
    "nightlyGbp": 792,
    "checkin": "2027-01-21",
    "exactDate": false,
    "bookingUrl": "https://www.booking.com/hotel/de/sonnenalp-resort-ofterschwang.en-gb.html",
    "checkedAt": "2026-12-08"
+  },
+  "sophie-s-gasthaus": {
+   "nightlyGbp": 312,
+   "checkin": "2027-06-16",
+   "exactDate": false,
+   "bookingUrl": "https://www.booking.com/hotel/us/sophies-gasthaus-new-braunfels.en-gb.html",
+   "checkedAt": "2027-01-01",
+   "source": "Booking.com price a night, 2 adults"
   },
   "sport-hotel-hermitage-spa": {
    "nightlyGbp": 610,
@@ -1639,6 +2279,14 @@
    "bookingUrl": "https://www.booking.com/hotel/se/stockholm-stadshotell.en-gb.html",
    "checkedAt": "2026-12-08"
   },
+  "storfjord-hotel-norway": {
+   "nightlyGbp": 465,
+   "checkin": "2027-03-10",
+   "exactDate": false,
+   "bookingUrl": "https://www.booking.com/hotel/no/storfjord.en-gb.html",
+   "checkedAt": "2027-01-01",
+   "source": "Booking.com price a night, 2 adults"
+  },
   "story-hotel-malmo": {
    "nightlyGbp": 102,
    "checkin": "2027-01-21",
@@ -1653,12 +2301,28 @@
    "bookingUrl": "https://www.booking.com/hotel/de/dunenmeer-spa.en-gb.html",
    "checkedAt": "2026-12-08"
   },
+  "sujan-jawai-india": {
+   "nightlyGbp": 1948,
+   "checkin": "2027-03-10",
+   "exactDate": false,
+   "bookingUrl": "https://www.booking.com/hotel/in/jawai.en-gb.html",
+   "checkedAt": "2027-01-01",
+   "source": "Booking.com price a night, 2 adults"
+  },
   "sujan-the-serai": {
    "nightlyGbp": 960,
    "checkin": "2027-01-21",
    "exactDate": false,
    "bookingUrl": "https://www.booking.com/hotel/in/the-serai-jaisalmer.en-gb.html",
    "checkedAt": "2026-12-08"
+  },
+  "summer-senses-luxury-resort": {
+   "nightlyGbp": 364,
+   "checkin": "2027-06-16",
+   "exactDate": false,
+   "bookingUrl": "https://www.booking.com/hotel/gr/summer-senses-luxury-resort.en-gb.html",
+   "checkedAt": "2027-01-01",
+   "source": "Booking.com price a night, 2 adults"
   },
   "sunny-valley-mountain-lodge": {
    "nightlyGbp": 586,
@@ -1674,12 +2338,28 @@
    "bookingUrl": "https://www.booking.com/hotel/id/ta-aktana-a-luxury-collection-resort-spa-labuan-bajo.en-gb.html",
    "checkedAt": "2026-12-08"
   },
+  "tainaron-blue-retreat": {
+   "nightlyGbp": 305,
+   "checkin": "2027-06-16",
+   "exactDate": false,
+   "bookingUrl": "https://www.booking.com/hotel/gr/tainaron-blue-retreat.en-gb.html",
+   "checkedAt": "2027-01-01",
+   "source": "Booking.com price a night, 2 adults"
+  },
   "taj-cape-town-south-africa": {
    "nightlyGbp": 213,
    "checkin": "2027-06-17",
    "exactDate": false,
    "bookingUrl": "https://www.booking.com/hotel/za/taj-cape-town.en-gb.html",
    "checkedAt": "2026-12-08"
+  },
+  "takanawa-hanakohro": {
+   "nightlyGbp": 921,
+   "checkin": "2027-03-10",
+   "exactDate": false,
+   "bookingUrl": "https://www.booking.com/hotel/jp/grand-prince-takanawa-hanakohro.en-gb.html",
+   "checkedAt": "2027-01-01",
+   "source": "Booking.com price a night, 2 adults"
   },
   "tenir-eco-hotel-shymbulak-mountain-resort": {
    "nightlyGbp": 569,
@@ -1708,6 +2388,14 @@
    "exactDate": false,
    "bookingUrl": "https://www.booking.com/hotel/us/the-celestine.en-gb.html",
    "checkedAt": "2026-12-08"
+  },
+  "the-charleston-place": {
+   "nightlyGbp": 961,
+   "checkin": "2027-06-16",
+   "exactDate": false,
+   "bookingUrl": "https://www.booking.com/hotel/us/charleston-place.en-gb.html",
+   "checkedAt": "2027-01-01",
+   "source": "Booking.com price a night, 2 adults"
   },
   "the-charlie": {
    "nightlyGbp": 346,
@@ -1793,6 +2481,14 @@
    "bookingUrl": "https://www.booking.com/hotel/cn/the-middle-house.en-gb.html",
    "checkedAt": "2026-12-08"
   },
+  "the-oberoi-new-delhi": {
+   "nightlyGbp": 278,
+   "checkin": "2027-06-16",
+   "exactDate": false,
+   "bookingUrl": "https://www.booking.com/hotel/in/the-oberoi-new-delhi.en-gb.html",
+   "checkedAt": "2027-01-01",
+   "source": "Booking.com price a night, 2 adults"
+  },
   "the-okura-tokyo": {
    "nightlyGbp": 486,
    "checkin": "2027-01-21",
@@ -1806,6 +2502,38 @@
    "exactDate": false,
    "bookingUrl": "https://www.booking.com/hotel/us/the-pinch-charleston-charleston.en-gb.html",
    "checkedAt": "2026-12-08"
+  },
+  "the-ritz-carlton-dallas": {
+   "nightlyGbp": 897,
+   "checkin": "2027-03-10",
+   "exactDate": false,
+   "bookingUrl": "https://www.booking.com/hotel/us/ritz-carlton-dallas.en-gb.html",
+   "checkedAt": "2027-01-01",
+   "source": "Booking.com price a night, 2 adults"
+  },
+  "the-ritz-carlton-doha": {
+   "nightlyGbp": 497,
+   "checkin": "2027-03-10",
+   "exactDate": false,
+   "bookingUrl": "https://www.booking.com/hotel/qa/the-ritz-carlton-doha.en-gb.html",
+   "checkedAt": "2027-01-01",
+   "source": "Booking.com price a night, 2 adults"
+  },
+  "the-ritz-carlton-georgetown-washington-d-c": {
+   "nightlyGbp": 924,
+   "checkin": "2027-06-16",
+   "exactDate": false,
+   "bookingUrl": "https://www.booking.com/hotel/us/the-ritz-carlton-georgetown.en-gb.html",
+   "checkedAt": "2027-01-01",
+   "source": "Booking.com price a night, 2 adults"
+  },
+  "the-ritz-carlton-haikou": {
+   "nightlyGbp": 172,
+   "checkin": "2027-03-10",
+   "exactDate": false,
+   "bookingUrl": "https://www.booking.com/hotel/cn/the-ritz-carlton-haikou.en-gb.html",
+   "checkedAt": "2027-01-01",
+   "source": "Booking.com price a night, 2 adults"
   },
   "the-ritz-carlton-naples": {
    "nightlyGbp": 1221,
@@ -1855,6 +2583,14 @@
    "exactDate": false,
    "bookingUrl": "https://www.booking.com/hotel/ae/the-st-regis-dubai-the-palm.en-gb.html",
    "checkedAt": "2026-12-08"
+  },
+  "the-st-regis-washington-d-c": {
+   "nightlyGbp": 705,
+   "checkin": "2027-03-10",
+   "exactDate": false,
+   "bookingUrl": "https://www.booking.com/hotel/us/st-regis-washington-d-c.en-gb.html",
+   "checkedAt": "2027-01-01",
+   "source": "Booking.com price a night, 2 adults"
   },
   "the-standard-singapore": {
    "nightlyGbp": 212,
@@ -1947,6 +2683,14 @@
    "bookingUrl": "https://www.booking.com/hotel/fr/toile-blanche.en-gb.html",
    "checkedAt": "2026-12-08"
   },
+  "tokoriki-island-resort": {
+   "nightlyGbp": 1227,
+   "checkin": "2027-06-16",
+   "exactDate": false,
+   "bookingUrl": "https://www.booking.com/hotel/fj/tokoriki-island-resort.en-gb.html",
+   "checkedAt": "2027-01-01",
+   "source": "Booking.com price a night, 2 adults"
+  },
   "tourists": {
    "nightlyGbp": 188,
    "checkin": "2027-01-21",
@@ -1961,12 +2705,36 @@
    "bookingUrl": "https://www.booking.com/hotel/mx/the-royal-suites-yucatan-by-palladium.en-gb.html",
    "checkedAt": "2026-12-08"
   },
+  "turtle-inn-belize": {
+   "nightlyGbp": 839,
+   "checkin": "2027-03-10",
+   "exactDate": false,
+   "bookingUrl": "https://www.booking.com/hotel/bz/turtle-inn.en-gb.html",
+   "checkedAt": "2027-01-01",
+   "source": "Booking.com price a night, 2 adults"
+  },
   "umaid-bhawan-palace-jodhpur": {
    "nightlyGbp": 764,
    "checkin": "2027-01-21",
    "exactDate": false,
    "bookingUrl": "https://www.booking.com/hotel/in/umaid-bhawan-place.en-gb.html",
    "checkedAt": "2026-12-08"
+  },
+  "uxua-casa-hotel-spa": {
+   "nightlyGbp": 523,
+   "checkin": "2027-06-16",
+   "exactDate": false,
+   "bookingUrl": "https://www.booking.com/hotel/br/uxua-casa-amp-spa.en-gb.html",
+   "checkedAt": "2027-01-01",
+   "source": "Booking.com price a night, 2 adults"
+  },
+  "vestige-son-ermita": {
+   "nightlyGbp": 637,
+   "checkin": "2027-06-16",
+   "exactDate": false,
+   "bookingUrl": "https://www.booking.com/hotel/es/vestige-son-ermita.en-gb.html",
+   "checkedAt": "2027-01-01",
+   "source": "Booking.com price a night, 2 adults"
   },
   "vigilius-mountain-resort": {
    "nightlyGbp": 345,
@@ -1995,6 +2763,14 @@
    "exactDate": false,
    "bookingUrl": "https://www.booking.com/hotel/it/villa-cimbrone.en-gb.html",
    "checkedAt": "2026-12-08"
+  },
+  "villa-cordevigo": {
+   "nightlyGbp": 383,
+   "checkin": "2027-06-16",
+   "exactDate": false,
+   "bookingUrl": "https://www.booking.com/hotel/it/villa-cordevigo-wine-relais.en-gb.html",
+   "checkedAt": "2027-01-01",
+   "source": "Booking.com price a night, 2 adults"
   },
   "villa-dahlia": {
    "nightlyGbp": 121,
@@ -2030,6 +2806,22 @@
    "exactDate": false,
    "bookingUrl": "https://www.booking.com/hotel/co/w-bogota.en-gb.html",
    "checkedAt": "2026-12-08"
+  },
+  "w-taipei": {
+   "nightlyGbp": 324,
+   "checkin": "2027-06-16",
+   "exactDate": false,
+   "bookingUrl": "https://www.booking.com/hotel/tw/w-taipei.en-gb.html",
+   "checkedAt": "2027-01-01",
+   "source": "Booking.com price a night, 2 adults"
+  },
+  "waldorf-astoria-washington-dc": {
+   "nightlyGbp": 856,
+   "checkin": "2027-03-10",
+   "exactDate": false,
+   "bookingUrl": "https://www.booking.com/hotel/us/waldorf-astoria-washington.en-gb.html",
+   "checkedAt": "2027-01-01",
+   "source": "Booking.com price a night, 2 adults"
   },
   "wallingford-homestead": {
    "nightlyGbp": 633,
