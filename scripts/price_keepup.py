@@ -182,20 +182,20 @@ def feed(out: Path) -> None:
 
 
 def partner_jobs(today: date, every: bool = False) -> list[tuple[str, date]]:
-    """`every`: all the weeks of the hotels with under FEW weeks. Otherwise today's seventh of the questions: hotels with under FEW weeks first, then the empty weeks, then the weeks we know"""
+    """`every`: all the empty weeks, hotels with under FEW weeks first. Otherwise today's seventh of the questions: hotels with under FEW weeks first, then the empty weeks, then the weeks we know"""
     year, ids = load("price-year.json"), {**load("whatahotel-ids.json"), **load("whatahotel-ask.json")}
     known = {p["id"] for p in load("app-tables.json")["properties"]}
     first, jobs, partner_has = date.fromisoformat(year["from"]), [], load("price-partner-weeks.json")["hotels"]
-    for slug in ids:
-        if slug not in known:
+    for slug, one in ids.items():
+        if slug not in known or (isinstance(one, dict) and not one["id"]):  # no id: the listing linked is another hotel
             continue
         s, few = year["h"].get(slug), priced(year["h"].get(slug)) < FEW
         for w in mondays(today):
             n = (w - first).days // 7
             empty = not s or n > 51 or s[n * 2 : n * 2 + 2] == "--"
             if every:
-                if few and empty and str(w) not in partner_has.get(slug, {}):
-                    jobs.append((0, zlib.crc32(f"{slug} {w}".encode()), slug, w + timedelta(2)))
+                if empty and str(w) not in partner_has.get(slug, {}):
+                    jobs.append((0 if few else 1, zlib.crc32(f"{slug} {w}".encode()), slug, w + timedelta(2)))
                 continue
             h = zlib.crc32(f"{slug} {w}".encode())
             if h % 7 != today.toordinal() % 7 or (not empty and h // 7 % 6):
@@ -206,7 +206,7 @@ def partner_jobs(today: date, every: bool = False) -> list[tuple[str, date]]:
 
 def partner(out: Path, every: bool) -> None:
     from whatahotel_weeks import ask_jobs
-    ask_jobs(out, partner_jobs(date.today(), every), 3, stop_at=time.time() + 50 * 60)
+    ask_jobs(out, partner_jobs(date.today(), every), 3, stop_at=time.time() + (150 if every else 80) * 60)
 
 
 def save(found: list[Path], partner_file: Path) -> None:

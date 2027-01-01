@@ -7,7 +7,7 @@
       "google_place_id": null
     },
     "four-seasons-hotel-new-york": {
-      "nuitee_hotel_id": null,
+      "nuitee_hotel_id": "lp20296",
       "hero_image_url": ""
     },
     "splendido-belmond-portofino": {
@@ -16,7 +16,7 @@
     "pendry-west-hollywood": {
       "name": "The Sun Rose West Hollywood",
       "brand": "Independent",
-      "nuitee_hotel_id": null
+      "nuitee_hotel_id": "lp6556c0eb"
     },
     "rosewood-le-guanahani-st-barth": {
       "name": "Airelles Le Guanahani",
@@ -25,7 +25,7 @@
     "montage-kapalua-bay": {
       "name": "The Resort at Kapalua Bay",
       "brand": "Independent",
-      "nuitee_hotel_id": null
+      "nuitee_hotel_id": "lp68c89"
     },
     "four-seasons-yacht-i": {
       "google_place_id": null
@@ -85,10 +85,10 @@
       "nuitee_hotel_id": null
     },
     "cataloochee-ranch": {
-      "nuitee_hotel_id": null
+      "nuitee_hotel_id": "lp65892381"
     },
     "carlton-hotel-st-moritz": {
-      "nuitee_hotel_id": null
+      "nuitee_hotel_id": "lp5f46c"
     },
     "w-algarve": {
       "nuitee_hotel_id": null
@@ -100,7 +100,7 @@
       "nuitee_hotel_id": null
     },
     "ashford-castle": {
-      "nuitee_hotel_id": null
+      "nuitee_hotel_id": "lp62bb2"
     },
     "blackberry-farm-tennessee": {
       "nuitee_hotel_id": null
@@ -116,13 +116,13 @@
       "nuitee_hotel_id": null
     },
     "halekulani": {
-      "nuitee_hotel_id": null
+      "nuitee_hotel_id": "lp2adc7"
     },
     "taj-cape-town-south-africa": {
       "nuitee_hotel_id": null
     },
     "sandy-lane-barbados": {
-      "nuitee_hotel_id": null
+      "nuitee_hotel_id": "lp72253"
     },
     "airelles-courchevel": {
       "nuitee_hotel_id": null
@@ -134,11 +134,11 @@
       "hero_image_url": "assets/card-photos/moor-hall.webp"
     },
     "melia-fuerteventura": {
-      "nuitee_hotel_id": null,
+      "nuitee_hotel_id": "lp2d910",
       "name": "Paradisus by Meliá Fuerteventura"
     },
     "the-siam-bangkok": {
-      "nuitee_hotel_id": null
+      "nuitee_hotel_id": "lp606f5"
     },
     "aman-summer-palace-beijing": {
       "lat": 39.99805,
@@ -240,7 +240,8 @@
       "google_place_id": null
     },
     "como-maalifushi": {
-      "google_place_id": "ChIJhRtuljcGSDsR83tPR1nk8hk"
+      "google_place_id": "ChIJhRtuljcGSDsR83tPR1nk8hk",
+      "nuitee_hotel_id": "lp6ac53"
     },
     "raffles-maldives-meradhoo": {
       "name": "The Halcyon Private Isles Maldives, Autograph Collection",
@@ -277,7 +278,7 @@
       "nuitee_hotel_id": null
     },
     "fouquets-saint-barth": {
-      "nuitee_hotel_id": null
+      "nuitee_hotel_id": "lp23604d"
     },
     "element-by-westin-ubud": {
       "name": "Element by Marriott Bali Ubud",
@@ -395,7 +396,7 @@
       "nuitee_hotel_id": "lp6e48b"
     },
     "maison-soclo": {
-      "nuitee_hotel_id": "lp65883d79"
+      "nuitee_hotel_id": "lp65576472"
     },
     "purs-luxury-boutique-hotel-and-restaurant": {
       "nuitee_hotel_id": "lp1f2f9b"
@@ -508,7 +509,7 @@
       "nuitee_hotel_id": "lp6556e458"
     },
     "doubletree-by-hilton-bodrum-isil-club-all-inclusive-resort": {
-      "nuitee_hotel_id": "lp6578ece1"
+      "nuitee_hotel_id": "lp31938"
     },
     "dreams-bahia-mita-surf-spa-resort": {
       "nuitee_hotel_id": "lp6556e5e5"
@@ -906,7 +907,8 @@
       "name": "The Brecon"
     },
     "karpaha-sands": {
-      "name": "Karpaha Sands"
+      "name": "Karpaha Sands",
+      "nuitee_hotel_id": "lpe5a7c"
     },
     "zannier-le-chalet": {
       "name": "Zannier Le Chalet"
@@ -951,7 +953,8 @@
       "name": "The Place Firenze"
     },
     "hotel-casa-santo-origen": {
-      "name": "Hotel Casa Santo Origen"
+      "name": "Hotel Casa Santo Origen",
+      "nuitee_hotel_id": "lp65550eec"
     },
     "royal-savoy-hotel-spa": {
       "name": "Royal Savoy Hotel & Spa"
@@ -990,7 +993,8 @@
       "name": "The Adria"
     },
     "the-idle-rocks": {
-      "name": "The Idle Rocks"
+      "name": "The Idle Rocks",
+      "nuitee_hotel_id": "lpa7e48"
     },
     "la-reserve-eden-au-lac-zurich": {
       "name": "La Réserve Eden au Lac Zurich"
@@ -1239,7 +1243,8 @@
     },
     "eau-palm-beach-resort-spa": {
       "lat": 26.583029,
-      "lng": -80.038519
+      "lng": -80.038519,
+      "nuitee_hotel_id": "lp1ec65"
     },
     "ka-la-i-waikiki-beach-lxr-hotels-resorts": {
       "lat": 21.279426,
@@ -1368,7 +1373,8 @@
     },
     "hotel-barriere-le-fouquet-s": {
       "lat": 48.871481,
-      "lng": 2.301301
+      "lng": 2.301301,
+      "nuitee_hotel_id": "lp3ba49"
     },
     "trump-international-hotel-tower-chicago": {
       "lat": 41.888863,
@@ -1447,12 +1453,13 @@
     },
     "acqualina-resort-residences-on-the-beach": {
       "lat": 25.940795,
-      "lng": -80.120495
+      "lng": -80.120495,
+      "nuitee_hotel_id": "lp369d9"
     },
     "welcomhotel-by-itc-hotels-pine-n-peak-pahalgam-premium-resort-overlook": {
       "lat": 34.024114,
       "lng": 75.312319,
-      "nuitee_hotel_id": "lp655a7265"
+      "nuitee_hotel_id": "lp4f700"
     },
     "hotel-amade-chateau": {
       "lat": 47.938101,
@@ -1884,17 +1891,246 @@
       "brand": "Autograph Collection"
     },
     "maia-resort-quy-nhon": {
-      "name": "Mia Quy Nhon"
+      "name": "Mia Quy Nhon",
+      "nuitee_hotel_id": "lp6556570e"
     },
     "kirkenes-snowhotel": {
-      "name": "Snow Resort Kirkenes"
+      "name": "Snow Resort Kirkenes",
+      "nuitee_hotel_id": "lp1b4fc1"
     },
     "hostellerie-cedre": {
-      "name": "Cèdre Beaune"
+      "name": "Cèdre Beaune",
+      "nuitee_hotel_id": "lp54a92"
     },
     "jw-marriott-mauritius": {
       "name": "The St. Regis Le Morne Resort, Mauritius",
-      "brand": "St. Regis"
+      "brand": "St. Regis",
+      "nuitee_hotel_id": "lp63905"
+    },
+    "dar-tantora-the-house-hotel": {
+      "nuitee_hotel_id": "lp65776617"
+    },
+    "nayara-bocas-del-toro": {
+      "nuitee_hotel_id": "lp655b016a"
+    },
+    "song-saa-private-island": {
+      "nuitee_hotel_id": "lp65176"
+    },
+    "hotel-dangleterre-copenhagen": {
+      "nuitee_hotel_id": "lp6554c3c4"
+    },
+    "hotel-il-pellicano-tuscany": {
+      "nuitee_hotel_id": "lp6581599c"
+    },
+    "royal-malewane-south-africa": {
+      "nuitee_hotel_id": "lp655bf317"
+    },
+    "tierra-atacama-hotel-and-spa": {
+      "nuitee_hotel_id": "lp6583068e"
+    },
+    "miiro-the-mansard": {
+      "nuitee_hotel_id": "lp65874c2b"
+    },
+    "can-alberti-1740-hotel-boutique": {
+      "nuitee_hotel_id": "lp656eb91f"
+    },
+    "alexander-house-and-utopia-spa-an-slh-hotel": {
+      "nuitee_hotel_id": "lp655bd83d"
+    },
+    "six-senses-southern-dunes-the-red-sea": {
+      "nuitee_hotel_id": "lp656d8532"
+    },
+    "villa-orsula-dubrovnik": {
+      "nuitee_hotel_id": "lp63fbf"
+    },
+    "lecrans-hotel-spa": {
+      "nuitee_hotel_id": "lp52a5e"
+    },
+    "tokoriki-island-resort": {
+      "nuitee_hotel_id": "lp41ed5"
+    },
+    "uxua-casa-hotel-spa": {
+      "nuitee_hotel_id": "lp6e5e2"
+    },
+    "hotel-sainte-victoire-vauvenargues": {
+      "nuitee_hotel_id": "lp2243d9"
+    },
+    "elewana-serengeti-migration-camp": {
+      "nuitee_hotel_id": "lp6559392c"
+    },
+    "moxy-troms": {
+      "nuitee_hotel_id": "lp656d9461"
+    },
+    "the-pinch-charleston": {
+      "nuitee_hotel_id": "lp65578c9a"
+    },
+    "k5": {
+      "nuitee_hotel_id": "lp6555ab6a"
+    },
+    "l-auberge-basque": {
+      "nuitee_hotel_id": "lp655b0f14"
+    },
+    "mercer-barcelona": {
+      "nuitee_hotel_id": "lp64f35"
+    },
+    "limestone-santorini": {
+      "nuitee_hotel_id": "lpd149e"
+    },
+    "les-lumieres-versailles": {
+      "nuitee_hotel_id": "lp656ca4d2"
+    },
+    "la-reserve-knokke-heist": {
+      "nuitee_hotel_id": "lpc0d02"
+    },
+    "aida-hotel-spa": {
+      "nuitee_hotel_id": "lp6557b470"
+    },
+    "royal-palms-resort-and-spa": {
+      "nuitee_hotel_id": "lp1e2e4"
+    },
+    "hotel-deimann": {
+      "nuitee_hotel_id": "lp5969b"
+    },
+    "21-nettleton-boutique-hotel": {
+      "nuitee_hotel_id": "lpa0eb5"
+    },
+    "giza-palace-hotel-spa": {
+      "nuitee_hotel_id": "lp658715ea"
+    },
+    "the-clements-hotel": {
+      "nuitee_hotel_id": "lp657d5724"
+    },
+    "casa-cook-el-gouna": {
+      "nuitee_hotel_id": "lp655d5baa"
+    },
+    "pleta-de-mar-luxury-hotel-by-nature": {
+      "nuitee_hotel_id": "lp9eda3"
+    },
+    "kilindi-zanzibar": {
+      "nuitee_hotel_id": "lpa3a16"
+    },
+    "palazzo-portinari-salviati-residenza-depoca": {
+      "nuitee_hotel_id": "lp6557c419"
+    },
+    "sun-siyam-vilu-reef": {
+      "nuitee_hotel_id": "lp685b1"
+    },
+    "v-villas-maldives-at-mirihi": {
+      "nuitee_hotel_id": "lp655d6df7"
+    },
+    "so-maldives": {
+      "nuitee_hotel_id": "lp656da77e"
+    },
+    "anantara-dhigu-maldives": {
+      "nuitee_hotel_id": "lp4c6b4"
+    },
+    "rixos-premium-saadiyat-island": {
+      "nuitee_hotel_id": "lpf82e2"
+    },
+    "corinthia-grand-hotel-du-boulevard-bucharest": {
+      "nuitee_hotel_id": "lp65863456"
+    },
+    "the-chedi-hegra-alula": {
+      "nuitee_hotel_id": "lp6585b984"
+    },
+    "narendra-bhawan": {
+      "nuitee_hotel_id": "lp9cc7f"
+    },
+    "salt-of-palmar-an-adult-only-boutique-hotel": {
+      "nuitee_hotel_id": "lp3b64a"
+    },
+    "rural-sant-ignasi": {
+      "nuitee_hotel_id": "lp657a0435"
+    },
+    "contessina-suites-spa": {
+      "nuitee_hotel_id": "lp655a63ff"
+    },
+    "gran-hotel-mas-d-en-bruno": {
+      "nuitee_hotel_id": "lp65718e1e"
+    },
+    "donna-coraly-country-boutique-hotel": {
+      "nuitee_hotel_id": "lp8474c"
+    },
+    "thatch-caye-a-muyono-resort": {
+      "nuitee_hotel_id": "lp7c01d"
+    },
+    "steenberg-hotel": {
+      "nuitee_hotel_id": "lp65727167"
+    },
+    "pale-hall-hotel": {
+      "nuitee_hotel_id": "lpa3e15"
+    },
+    "denis-private-island-seychelles": {
+      "nuitee_hotel_id": "lp8d4fe"
+    },
+    "hotel-camiral": {
+      "nuitee_hotel_id": "lp3d45b"
+    },
+    "niyama-private-islands-maldives": {
+      "nuitee_hotel_id": "lp60558"
+    },
+    "grand-park-kodhipparu-maldives": {
+      "nuitee_hotel_id": "lpa52bc"
+    },
+    "the-goring-hotel": {
+      "nuitee_hotel_id": "lp2a91b"
+    },
+    "capella-tufu-bay": {
+      "nuitee_hotel_id": "lp655d5d52"
+    },
+    "bandos-maldives": {
+      "nuitee_hotel_id": "lp4c0f6"
+    },
+    "noku-maldives": {
+      "nuitee_hotel_id": "lp65873094"
+    },
+    "fairmont-baku-flame-towers": {
+      "nuitee_hotel_id": "lp1033bb"
+    },
+    "hotel-and-spa-du-castellet": {
+      "nuitee_hotel_id": "lp320f4"
+    },
+    "the-andros-boutique-hotel": {
+      "nuitee_hotel_id": "lp5b2e8"
+    },
+    "la-bastide-de-marie": {
+      "nuitee_hotel_id": "lp655ba924"
+    },
+    "das-graseck-mountain-hideaway-healthcare": {
+      "nuitee_hotel_id": "lp93f81"
+    },
+    "mauritzhof-hotel-munster": {
+      "nuitee_hotel_id": "lp27256b"
+    },
+    "mason-pattaya": {
+      "nuitee_hotel_id": "lp1d448c"
+    },
+    "bergblick": {
+      "nuitee_hotel_id": "lp6574c1d2"
+    },
+    "dolkhar-ladakh": {
+      "nuitee_hotel_id": "lp655a7feb"
+    },
+    "la-bahia-hotel-spa": {
+      "nuitee_hotel_id": "lp6587691a"
+    },
+    "alavya": {
+      "nuitee_hotel_id": "lp7b655"
+    },
+    "widder-hotel": {
+      "nuitee_hotel_id": "lp6635d"
+    },
+    "komandoo-island-resort": {
+      "nuitee_hotel_id": "lp3c54a"
+    },
+    "loft-hotel-wilson-palace": {
+      "nuitee_hotel_id": "lp6012f"
+    },
+    "grand-hyatt-macau": {
+      "nuitee_hotel_id": "lp5159d"
+    },
+    "conrad-koh-samui": {
+      "nuitee_hotel_id": "lp5b93a"
     }
   },
   "property_facts": {
