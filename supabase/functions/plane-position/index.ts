@@ -10,12 +10,14 @@
 //        profile: [[minutes since 1970, metres, km/h], …], name, built, and what the plane sends itself: callsign, squawk, mach, airKmh,
 //        outC, windFrom, windKmh, aimM, climbM, turn } or { status: "none" }
 //   altM is the height by air pressure (the flight level), as in profile
+//   &brief=1   for a watch: { plane: { at, over, altM, kmh, left, … } | null, landed: ms | null }, the place in words and no lines
 //   GET ?mode=number&flight=QF1    everything free about a number, shown as soon as it is typed (no date needed)
 //   -> { status: "found", airline, from, to, now: null | { ground, altM, kmh, at, type, reg, on, done, left, gateAt } }
 //      on: it is on the from-to leg (a number can have two: QF1 goes on from Singapore to London)
 
 import { callsOf, gateAt, historyOf, km, onRoute, planesOf, routeOf, split } from "../_shared/air.ts";
 import { planeByRoute } from "../_shared/byRoute.ts";
+import { facts } from "../_shared/onboard.ts";
 
 const CORS = {
   "Access-Control-Allow-Origin": "*",
@@ -60,12 +62,21 @@ async function number(flight: string): Promise<Response> {
   }, 200, busy);
 }
 
+/** the few facts a watch shows (the lines and charts stay out: its memory is small) */
+// deno-lint-ignore no-explicit-any
+function short(flight: string, p: any, a: { lat: number; lng: number }, b: { lat: number; lng: number }, dep: number) {
+  const f = facts(flight, { ...p, status: "live" }, a, b, dep || p.at, Date.now());
+  const plane = f && Object.fromEntries(["at", "over", "altM", "kmh", "climbM", "left"].filter((k) => f[k] != null).map((k) => [k, f[k]]));
+  return json({ status: "live", plane: plane ?? null, landed: p.ground && km(p, b) < 12 && Date.now() - p.at < 3600_000 ? p.at : null });
+}
+
 Deno.serve(async (req) => {
   if (req.method === "OPTIONS") return new Response("ok", { headers: CORS });
   if (req.method !== "GET") return json({ error: "GET only" }, 405);
   const q = new URL(req.url).searchParams;
   const flight = (q.get("flight") ?? "").toUpperCase().replace(/\s/g, "");
   if (split(flight) && q.get("mode") === "number") return await number(flight);
+  const brief = q.get("brief") === "1";
   const [ax, ay, bx, by] = ["ax", "ay", "bx", "by"].map((k) => (q.get(k) ? Number(q.get(k)) : NaN));
   if (!split(flight) || ![ax, bx].every((v) => Math.abs(v) <= 90) || ![ay, by].every((v) => Math.abs(v) <= 180)) return json({ error: "flight, ax, ay, bx and by are needed" }, 400);
   try {
@@ -80,6 +91,7 @@ Deno.serve(async (req) => {
       const before = last.get(id) ?? await saved(id).catch(() => undefined);
       if (before && Date.now() - before.at < LAST) {
         last.set(id, before);
+        if (brief) return short(flight, before, a, b, dep);
         return json({ status: "live", ...before, calls: await callsOf(flight, true).catch(() => []) });
       }
     }
@@ -93,6 +105,7 @@ Deno.serve(async (req) => {
     // saved every few minutes at most: the planes are only looked for that often
     if (last.get(id)?.at !== answer.at) await saved(id, answer).catch(() => undefined);
     last.set(id, answer);
+    if (brief) return short(flight, answer, a, b, dep);
     return json({ status: "live", ...answer });
   } catch (_) {
     const id = [flight, ...[ax, ay, bx, by].map((v) => v.toFixed(1))].join("|");
