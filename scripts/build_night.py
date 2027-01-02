@@ -214,7 +214,7 @@ html .cmap-plate,html .hl-logo{background:#f5f2ec}html .cmap-plate::before{backg
 html .gi-brandstrip span,html .so-btab-ring:not(.is-all){background:#f5f2ec}
 html .cmap-plate img,html .hl-logo img,html .gi-brandstrip img,html .so-btab-ring img{background:none;padding:0;border-radius:0}
 /* the "better in the app" bar is a box like the others */
-html .so-appbar{background:#26211d;border-bottom:1px solid #3f362f}
+html .so-appbar{background:#0b6e73;color:#fff;border-bottom:0}
 /* numbers on a sunny or watery block keep dark words */
 html #soWx .w-t i{color:#14110E}
 html #soYear{--lowT:#4cc79e;--highT:#f0b35a}

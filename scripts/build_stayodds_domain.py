@@ -1087,16 +1087,17 @@ def main() -> None:
     # the best experience is the app). Phones see only their own store's badge, computers both; iPhone Safari already
     # shows Apple's own Smart App Banner (apple-itunes-app above), so the bar stays hidden there. Hidden in ?embed=1
     # views (the app opens some pages inside itself) and for the rest of the visit once closed.
+    # Its own colour, so it reads as a second thing above the orange menu bar (Oliver, 2 Jan 2027: "not like all molded into one")
     app_bar = (
         '<style id="so-appbar-css">.so-appbar{display:flex;align-items:center;gap:10px;justify-content:center;flex-wrap:wrap;'
-        'background:#FFEFE4;border-bottom:1px solid #F2D7C3;color:#1B1A17;padding:8px 44px 8px 16px;position:relative;font:600 15px/1.3 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;z-index:60}'
+        'background:#0B6E73;color:#fff;padding:10px 44px 10px 16px;position:relative;font:600 15px/1.3 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;z-index:60}'
         '.so-appbar{box-sizing:border-box;max-width:100vw}.so-appbar[hidden]{display:none}.so-appbar .so-appbar-t{margin-right:4px}.so-appbar .so-appbar-t b{font-weight:800}'
-        '.so-appbar .so-appbar-t span{color:#4A443C;font-weight:600}'
-        '.so-appbar a.so-appbar-more{display:inline;line-height:inherit;color:#C2410C;font-weight:800;text-decoration:underline;'
-        'text-underline-offset:3px;white-space:nowrap;margin-left:6px}.so-appbar a.so-appbar-more:hover{color:#1B1A17}'
+        '.so-appbar .so-appbar-t span{color:#fff;font-weight:600}'
+        '.so-appbar a.so-appbar-more{display:inline;line-height:inherit;color:#fff;font-weight:800;text-decoration:underline;'
+        'text-underline-offset:3px;white-space:nowrap;margin-left:6px}.so-appbar a.so-appbar-more:hover{color:#FFE3D3}'
         '.so-appbar a{display:block;line-height:0;border-radius:7px}.so-appbar img{display:block;height:40px;width:auto}'
         '.so-appbar button{position:absolute;right:8px;top:50%;transform:translateY(-50%);width:32px;height:32px;border:0;border-radius:999px;'
-        'background:transparent;color:#1B1A17;opacity:.75;font-size:22px;line-height:1;cursor:pointer}.so-appbar button:hover{opacity:1}'
+        'background:transparent;color:#fff;opacity:.9;font-size:22px;line-height:1;cursor:pointer}.so-appbar button:hover{opacity:1}'
         '@media (max-width:640px){.so-appbar{justify-content:space-between;flex-wrap:nowrap;font-size:14px;padding-left:12px}.so-appbar .so-appbar-t span{display:none}'
         '.so-appbar .so-appbar-t{display:flex;flex-direction:column;gap:2px}.so-appbar a.so-appbar-more{margin-left:0;font-size:13px}}'
         '@media (max-width:640px){.so-appbar{gap:8px!important;padding-right:38px}.so-appbar .so-appbar-t{min-width:0}.so-appbar img{height:34px}}'
