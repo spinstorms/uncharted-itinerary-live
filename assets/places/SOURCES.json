@@ -1,7 +1,7 @@
 {
   "bangkok.webp": {
     "what": "Wat Arun from the river",
-    "by": "\u0e01\u0e2a\u0e34\u0e13\u0e18\u0e23 \u0e23\u0e32\u0e0a\u0e42\u0e2d\u0e23\u0e2a",
+    "by": "กสิณธร ราชโอรส",
     "licence": "CC BY-SA 4.0",
     "page": "https://commons.wikimedia.org/wiki/File:(2023)_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%AD%E0%B8%A3%E0%B8%B8%E0%B8%93%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%A7%E0%B8%A3%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%A1%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%A7%E0%B8%A3%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%A7%E0%B8%B4%E0%B8%AB%E0%B8%B2%E0%B8%A3_%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%9A%E0%B8%B2%E0%B8%87%E0%B8%81%E0%B8%AD%E0%B8%81%E0%B9%83%E0%B8%AB%E0%B8%8D%E0%B9%88_%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3_(14).jpg"
   },
@@ -30,7 +30,7 @@
     "page": "https://www.youtube.com/shorts/d6gKrBj7hm0"
   },
   "lyon.webp": {
-    "what": "Lyon across the Sa\u00f4ne",
+    "what": "Lyon across the Saône",
     "by": "Herbert Frank from Wien (Vienna), AT",
     "licence": "CC BY 2.0",
     "page": "https://commons.wikimedia.org/wiki/File:Lyon,_an_der_Sa%C3%B4ne,_Cath%C3%A9drale_Saint-Jean-Baptiste_(12.),_hinten_Notre-Dame_de_Fourvi%C3%A8re_(19.)_(41976210304).jpg"
@@ -41,7 +41,8 @@
     "licence": "CC BY-SA 4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Arc-en-ciel_sur_le_jet_d%27eau_de_Gen%C3%A8ve_-_GT_2025.jpg"
   },
-  "tel-aviv.webp": {"place": "Tel Aviv", 
+  "tel-aviv.webp": {
+    "place": "Tel Aviv",
     "what": "The beachfront, Tel Aviv",
     "by": "israeltourism from Israel",
     "licence": "CC BY-SA 2.0",
@@ -52,5 +53,11 @@
     "by": "Dietmar Rabich",
     "licence": "CC BY-SA 4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Hamburg,_Schwedische_Gustaf-Adolfs-Kirche_(und_Elbphilharmonie)_--_2016_--_3171.jpg"
+  },
+  "edinburgh.webp": {
+    "what": "Edinburgh Castle and the Old Town",
+    "by": "Saffron Blaze",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Edinburgh_Castle_Rock.jpg"
   }
 }

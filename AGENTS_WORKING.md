@@ -282,4 +282,4 @@ Compare in the share card layout shipped OTA (Mac Claude, 24 Dec)
 - 2027-01-01 19:05 · Claude Code (Mac) "awards, critics and films helper": DONE, released: data/added-hotels.json and the awards, critics and films of its 95 hotels in data/app-tables.json, stayodds-directory.json, stayodds-index.json
 - 2027-01-01 20:36 · Claude Code (Mac) "press and guide helper": CLAIMED: stayodds-src/guide/index.html, data/i18n-manual/, assets/app-page/guide-182/, scripts/build_press.py (the new one-question menus: New trip, trip Tools, filters, Save, bookings, change a flight)
 - 2027-01-01 21:13 · Claude Code (Mac) "press and guide helper": RELEASED the guide, i18n-manual, guide-182 and build_press.py. Live in 2843a605.
-- 2027-01-01 22:38 · Claude Code (Mac) "app main": CLAIMED: data/guest-spread.json, scripts/fetch_guest_spread.py, .github/workflows/guest-spread.yml (new: how guests' scores are spread)
+- 2027-01-02 04:18 · Claude Code (Mac) "app main": DONE, released: data/guest-spread.json, scripts/fetch_guest_spread.py, .github/workflows/guest-spread.yml; added assets/places/edinburgh.webp
