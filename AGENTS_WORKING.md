@@ -15,6 +15,8 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 ## Now
 
+- 2027-01-02 04:25 · Claude Code (Mac) "Booking year prices helper": NOW: map pins of about 23 hotels (data/pin-overrides.json) and their prices (data/price-booking-weeks.json, data/price-year.json)
+
 - 2027-01-02 03:20 · Claude Code (Mac) "press emails": DONE, files free: one sentence on the guide (#flightlive) and its key in data/i18n-manual
 - 2027-01-02 01:55 · Claude Code (Mac) "press emails": DONE, files free: the stages of a flight on the guide: stayodds-src/guide/index.html, assets/app-page/guide-182/stage-*, a few keys in data/i18n-manual/*.json
 - 2027-01-01 20:10 · Claude Code (Mac) "press emails": DONE, files free: guide, press page and app page match the app (Add a flight, airport boards and maps, prices by month, Why this score, Android plane line), commit 24ef3f15. Pictures are in assets/app-page/guide-182 and tiles. Waiting: New trip, Save to a trip, filters, Change a flight, trip Tools, watch pictures.
