@@ -376,7 +376,7 @@ SHOTS_WIDE = [("../dec31/duo-flight.webp", "iPhone Duo open: a flight in the air
 
 # The newest guide pictures (assets/app-page/guide-182, 29 Dec 2026) that the rows above do not show yet (Oliver, 30 Dec 2026)
 GUIDE_SCREENS = [("lock-live", "Lock Screen: the flight, live"), ("island-checkin", "Dynamic Island: check-in countdown"), ("widgets", "Home Screen: the trip widget")]
-GUIDE_WATCH = [("aw-home", "The first page"), ("aw-face-bangkok", "Your next flight on the watch face"), ("aw-flight-gate", "Your gate"), ("aw-flight-air", "In the air: both clocks and where you are"), ("aw-flight-departs", "The countdown"),
+GUIDE_WATCH = [("aw-home", "The first page"), ("aw-face-bangkok", "Your next flight on the watch face"), ("aw-face-air", "In the air: the time left and where the plane is"), ("aw-face-landing", "Coming in to land"), ("aw-flight-gate", "Your gate"), ("aw-flight-air", "In the air: both clocks and where you are"), ("aw-flight-departs", "The countdown"),
                ("aw-near-fairmont", "Near me, with directions"), ("aw-shortlist-colima", "Your shortlist"), ("aw-compare-map", "Two hotels compared"), ("aw-taxi", "Taxi card in Thai"), ("aw-bedside", "Bedside clock"), ("aw-choose-pick", "Pick what the face shows")]  # Oliver's own watch, 30 Dec 2026, app 1.8.9 (gate and in the air: simulator)
 GUIDE_CAR = [("ios-carplay-dash", "CarPlay: your flight next to the map"), ("ios-carplay-flight", "CarPlay: your trip and next flight"), ("ios-carplay-watch", "CarPlay: your watchlist and a price"), ("mac-explore", "The full app on a Mac")]
 GUIDE_MORE = [("ios-new-trip", "New trip: one question to start"), ("ios-filters", "Filters: what matters most?"), ("ios-change-flight", "Change one thing at a time"), ("ios-trip-tools", "Tools: what do you need?"), ("ios-airport-board", "Every flight leaving Oslo"), ("ios-airport-map", "Your gate, flagged"), ("ios-add-flight-trip", "Put it in a trip, or keep it on its own"), ("ios-months", "Prices by month"),
@@ -486,7 +486,7 @@ def write_press(dist: Path, hotels: list[dict[str, Any]], template: str) -> list
         '<a href="/assets/press/stayodds-iphone-screenshots.zip?v=2" download>iPhone screenshots (full size, ZIP)</a>'
         '<a href="/assets/press/stayodds-ipad-screenshots.zip?v=2" download>iPad screenshots (full size, ZIP)</a>'
         '<a href="/assets/press/stayodds-duo-screenshots.zip?v=2" download>iPhone Duo screenshots (full size, ZIP)</a>'
-        '<a href="/assets/press/stayodds-more-apple-screenshots.zip?v=5" download>Apple Watch, CarPlay, Mac and widget screenshots (full size, ZIP)</a>'
+        '<a href="/assets/press/stayodds-more-apple-screenshots.zip?v=6" download>Apple Watch, CarPlay, Mac and widget screenshots (full size, ZIP)</a>'
         '<a href="/assets/press/stayodds-android-screenshots.zip?v=3" download>Android phone and foldable screenshots (full size, ZIP)</a>'
         f'<a href="{RAW}/youtube/stayodds-app-qr.png" target="_blank" rel="noopener">App QR code</a>'
         '<a href="/assets/stayodds-logo.png" target="_blank" rel="noopener">Logo (PNG)</a></div>'
