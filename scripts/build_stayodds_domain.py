@@ -1019,7 +1019,7 @@ def main() -> None:
                '@media (max-width:640px){.nav-app-pill{padding:8px 11px;font-size:13px;margin-right:6px}.nav-app-pill .t-long{display:none}}'
                '@media (min-width:641px) and (max-width:1399px){.nav-app-pill .t-long{display:none}}@media (min-width:1400px),(max-width:640px){.nav-app-pill .t-short{display:none}}'
                '.so-foot-app{display:flex;flex-wrap:wrap;gap:10px 18px;justify-content:center;margin:14px auto 0;font-weight:700}'
-               '.so-foot-app a{color:inherit}</style>')
+               '.so-foot-app a{color:inherit}</style>\n  <link rel="stylesheet" href="/assets/stayodds-bar.css?v=1" />')
     # Android phones see the Google Play logo (cut from Google's official badge), everyone else Apple's (Oliver, 19 Dec 2026)
     play = '<img class="so-play-ic" src="/assets/app-page/store/google-play-logo.webp?v=1" width="43" height="48" alt="" />'
     pill = (f'<a class="nav-app-pill" href="/app/"><span class="so-apple-ic">{apple}</span>{play}<span class="t-long">Get the app</span><span class="t-short">App</span></a>'

@@ -8444,3 +8444,16 @@ html.yt-modal-open { overflow: hidden; }
 
 /* phones: the site name takes two lines, so Subscribe never covers it (28 Dec 2026) */
 @media (max-width:480px){.brand-text{min-width:0}.brand-name{white-space:normal;font-size:15px;line-height:1.12}.brand-sub{display:none}}
+
+/* The StayOdds app, in the orange bar of every page (Oliver, 2 Jan 2027): the one solid white button; Subscribe beside it in outline */
+.ui-app-btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px 0 12px;border-radius:999px;background:#fff;color:#c2410c;font-weight:700;font-size:15px;white-space:nowrap;text-decoration:none;box-shadow:0 4px 14px rgba(27,26,23,.24);transition:background .15s,color .15s}
+.ui-app-btn:hover{background:#1b1a17;color:#fff}
+.ui-app-btn img{border-radius:6px;display:block}
+.ui-app-btn i{font-style:normal}
+.site-header .header-actions .btn-primary{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.8);box-shadow:none}
+.site-header .header-actions .btn-primary:hover{background:rgba(255,255,255,.2);color:#fff;border-color:#fff}
+@media (max-width:1439px){.ui-app-btn i{display:none}}
+/* (an iPad on its side: the name on one line; FAQ and Contact are in the row below and at the foot of every page) */
+.site-header .brand-name{white-space:nowrap}
+@media (min-width:1001px) and (max-width:1500px){.site-header .nav-links{gap:2px}.site-header .nav-links a{padding-left:9px;padding-right:9px}.site-header .nav-links a[href$="faq/"],.site-header .nav-links a[href$="contact/"]{display:none}}
+@media (max-width:640px){.ui-app-btn{min-height:38px;padding:0 12px 0 8px;font-size:13px;gap:6px}.ui-app-btn img{width:20px;height:20px}.site-header .brand-name{white-space:normal;line-height:1.15}.site-header .header-actions:has(.mobile-menu-btn) .btn-primary{display:none}}

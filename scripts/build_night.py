@@ -18,6 +18,7 @@ from pathlib import Path
 # phone or computer is set to. True again brings back the night palette below for devices set to dark.
 NIGHT = False
 LIGHT_PAGE = "#F7F0E3"
+ORANGE_BAR = "#E8501A"  # pages with the orange menu bar (assets/stayodds-bar.css): the browser's own bar takes its colour
 DARK_MEDIA = re.compile(r"@media\s*\(\s*prefers-color-scheme\s*:\s*dark\s*\)\s*\{")
 
 PAGE, BOX, TINT = "#141312", "#26211d", "#2c231d"
@@ -265,6 +266,8 @@ def light_only(dist: Path) -> int:
         if p.suffix == ".html" and "</head>" in t:
             own = re.search(r'<meta name="theme-color" content="(#[0-9a-fA-F]{6})"', t)  # the sky page keeps its own light blue
             bar = own[1] if own and lum(*rgb(own[1])[:3]) > 0.7 else LIGHT_PAGE
+            if re.search(r'<header class="(?:site-header|top")', t):
+                bar = ORANGE_BAR
             metas = '<meta name="color-scheme" content="light only" />\n  <meta name="theme-color" content="%s" />' % bar
             t = re.sub(r'[ \t]*<meta name="(?:color-scheme|theme-color)"[^>]*>[ \t]*\n?', "", t)
             t = re.sub(r"(<head[^>]*>(?:\s*<meta charset=[^>]*>)?)", lambda m: m[1] + "\n  " + metas, t, count=1, flags=re.I)

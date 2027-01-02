@@ -1,0 +1,33 @@
+/* The orange menu bar (Oliver, 2 Jan 2027, like uncharteditinerary.com's): loaded last on every StayOdds page by scripts/build_stayodds_domain.py.
+   The app button is the one solid white button on it, so it is the first thing you see. */
+html body .site-header,html body .site-header.stayodds-site-header,html body>header.top{background:#E8501A!important;border-bottom:0!important;box-shadow:0 3px 14px rgba(27,26,23,.16)!important}
+html body .site-header .stayodds-wordmark-lg,html body .site-header .stayodds-dot,html body .site-header .stayodds-brand-by,html body>header.top .brand,html body>header.top .brand span{color:#fff!important}
+html body .site-header .stayodds-header-emblem{border-radius:10px;box-shadow:0 2px 8px rgba(27,26,23,.18)}
+html body .site-header .nav-links a,html body .site-header .stayodds-clean-nav a,html body>header.top nav a{color:#fff!important}
+html body .site-header .nav-links a svg,html body .site-header .stayodds-clean-nav a svg{color:#fff!important;stroke:currentColor}
+html body .site-header .nav-links a.active,html body .site-header .nav-links a.active:hover{background:#fff!important;color:#C2410C!important;border-color:#fff!important}
+html body .site-header .nav-links a:not(.active):hover,html body>header.top nav a:hover{background:rgba(255,255,255,.2)!important;color:#fff!important}
+html body .site-header .nav-deals-btn,html body .site-header .nav-trips-pill,html body #so-lang #so-lang-btn{background:transparent!important;color:#fff!important;border:1.5px solid rgba(255,255,255,.75)!important;box-shadow:none!important}
+html body .site-header .nav-deals-btn:hover,html body .site-header .nav-trips-pill:hover,html body .site-header .nav-trips-pill.active,html body #so-lang #so-lang-btn:hover{background:rgba(255,255,255,.2)!important;color:#fff!important}
+html body .site-header .header-actions + div > button svg,html body #so-lang #so-lang-btn svg{stroke:#fff!important;color:#fff!important}
+html body .site-header .mobile-menu-btn{background:rgba(255,255,255,.16)!important;border:1.5px solid rgba(255,255,255,.75)!important}
+html body .site-header .mobile-menu-btn svg,html body .site-header .mobile-menu-btn svg *{stroke:#fff!important;color:#fff!important}
+html body .site-header .nav-app-pill,html body>header.top nav a.app,html body>header.top .nav-app-pill{background:#fff!important;color:#C2410C!important;font-size:15px;padding:11px 18px;box-shadow:0 4px 14px rgba(27,26,23,.24)!important}
+html body .site-header .nav-app-pill:hover,html body>header.top nav a.app:hover,html body>header.top .nav-app-pill:hover{background:#1B1A17!important;color:#fff!important}
+html body .site-header a:focus-visible,html body .site-header button:focus-visible,html body>header.top a:focus-visible{outline:3px solid #fff;outline-offset:2px}
+/* "Get the app" under the search box: a button, not a word in the small print */
+html body .ai-app-note a{display:inline-flex;align-items:center;min-height:36px;margin:8px 0 0;padding:0 16px;border-radius:999px;background:#1B1A17!important;color:#fff!important;font-weight:800!important;text-decoration:none!important}
+/* with room, the words in full */
+@media (min-width:641px) and (max-width:1399px){html body .nav-app-pill .t-long{display:inline}html body .nav-app-pill .t-short{display:none}}
+@media (max-width:640px){html body .site-header .nav-app-pill,html body>header.top .nav-app-pill{font-size:14px;padding:9px 14px}}
+html body>header.top nav{align-items:center}
+html body>header.top nav a.app{font-size:14px;padding:9px 15px;box-shadow:none!important}
+/* an iPad on its side: room for every link and the full button */
+@media (max-width:1500px){html body .site-header .nav-app-pill{font-size:14px;padding:10px 14px;margin-right:0}html body .site-header .header-actions{gap:8px!important}html body .site-header .nav-deals-btn,html body .site-header .nav-trips-pill{padding-left:12px!important;padding-right:12px!important}html body .site-header .nav-links a{padding-left:5px!important;padding-right:5px!important}html body .site-header .nav-links a.active{padding-left:10px!important;padding-right:10px!important}html body #so-lang{margin-left:4px!important}}
+/* phones: the button says App beside its logo (it was a bare logo), and the language button is its globe */
+@media (max-width:640px){html body .site-header .nav-app-pill .t-short{display:inline!important}html body .site-header .header-actions{gap:8px!important}}
+@media (max-width:430px){html body .site-header #so-lang-btn span{display:none}}
+@media (max-width:384px){html body .site-header .stayodds-wordmark-lg{font-size:20px!important}html body .site-header .stayodds-brand-group{gap:7px!important}html body .site-header .nav-app-pill{padding:8px 11px}html body .site-header .header-actions{gap:6px!important}html body #so-lang{margin-left:0!important}}
+@media (max-width:344px){html body .site-header .nav-app-pill .t-short{display:none!important}}
+/* an iPad held upright: the buttons keep to the right, by the language */
+@media (max-width:1360px){html body .site-header .header-actions{margin-left:auto}}

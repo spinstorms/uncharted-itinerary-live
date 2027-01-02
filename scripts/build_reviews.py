@@ -201,11 +201,12 @@ def page_shell(title: str, desc: str, canonical: str, ld_json: str, body: str, d
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
   <noscript><link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" /></noscript>
   <style>.site-header{{background:#ff5d22!important;}}</style>
-  <link rel="stylesheet" href="{prefix}assets/styles.min.css?v=41" />
+  <link rel="stylesheet" href="{prefix}assets/styles.min.css?v=42" />
   {REVIEW_CSS}
   <script data-goatcounter="https://stayodds.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-K119RR6RC7"></script>
   <script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag('js',new Date());gtag('config','G-K119RR6RC7');</script>
+  <meta name="apple-itunes-app" content="app-id=6839838086" />
 </head>
 <body>
   <header class="site-header">
@@ -228,6 +229,7 @@ def page_shell(title: str, desc: str, canonical: str, ld_json: str, body: str, d
         <a href="{prefix}contact/">Contact</a>
       </nav>
       <div class="header-actions">
+        <a class="ui-app-btn" href="https://stayodds.com/app/"><img src="/assets/stayodds-key-icon-48.png?v=5" alt="" width="24" height="24" /><span>Get the <i>StayOdds </i>app</span></a>
         <a class="btn btn-primary" href="https://www.youtube.com/@TheUnchartedItinerary?sub_confirmation=1" target="_blank" rel="noopener noreferrer">Subscribe</a>
       </div>
     </div>
