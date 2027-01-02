@@ -8,7 +8,8 @@ What this script does:
    - Points StayOdds navigation links straight to https://stayodds.com/,
      https://stayodds.com/hotels/, and https://stayodds.com/brands/.
    - Installs Uncharted Itinerary GA4 tag (G-K119RR6RC7).
-   - Updates Travelpayouts Drive/Emerald script to https://emrld.ltd/NjA0NzQ2.js?t=604746.
+   - (Oliver, 2 Jan 2027: the "Live" project, the only one Booking.com, Hotels.com, Expedia, Agoda and Trip.com accepted)
+   - Updates Travelpayouts Drive/Emerald script to https://emrld.ltd/NjA0NzQ3.js?t=604747.
    - Bumps styles.min.css cache version to v=39.
 2. Replaces legacy StayOdds routes on uncharteditinerary.com (/compare/, /hotels/,
    /brands/, /stayodds/<slug>/, /destinations/<slug>/) with fast, query-preserving
@@ -43,7 +44,7 @@ HUB_DRIVE_SNIPPET = """  <script nowprocket data-noptimize="1" data-cfasync="fal
         var script = document.createElement("script");
         script.async = 1;
         script.setAttribute("data-cmp-ab","2");
-        script.src = 'https://emrld.ltd/NjA0NzQ2.js?t=604746';
+        script.src = 'https://emrld.ltd/NjA0NzQ3.js?t=604747';
         document.head.appendChild(script);
     })();
   </script>"""
@@ -113,7 +114,7 @@ def update_hub_page(path: Path) -> None:
     txt = re.sub(r'href="(?:\.\./)?destinations/', f'href="{STAYODDS_URL}/destinations/', txt)
     txt = re.sub(r'styles\.min\.css\?v=\d+', 'styles.min.css?v=41', txt)
 
-    # 2. Swap Travelpayouts Drive/Emerald script to Uncharted Itinerary project (NjA0NzQ2.js?t=604746)
+    # 2. Swap Travelpayouts Drive/Emerald script to the Live project (NjA0NzQ3.js?t=604747)
     if EMRLD_SCRIPT_RE.search(txt):
         txt = EMRLD_SCRIPT_RE.sub(HUB_DRIVE_SNIPPET.strip(), txt, count=1)
     elif "</head>" in txt:
@@ -193,7 +194,7 @@ def main() -> None:
 
     print(
         f"APPLIED HUB CUTOVER:\n"
-        f"  Hub pages updated: {len(hub_pages)} (GA4 {HUB_GA4_ID} + Drive NjA0NzQ2 + StayOdds.com nav)\n"
+        f"  Hub pages updated: {len(hub_pages)} (GA4 {HUB_GA4_ID} + Drive NjA0NzQ3 + StayOdds.com nav)\n"
         f"  Legacy redirects written: 3 core + {len(dir_hotels)} hotels + {dest_cnt} destinations\n"
         f"  Hub-only sitemap.xml: {len(hub_urls)} URLs"
     )

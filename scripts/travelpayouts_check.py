@@ -29,5 +29,5 @@ for project, trs in PROJECTS.items():
             no[key] = str(e)[:160]
         time.sleep(0.4)
     out[project] = {"trs": trs, "ready": ok, "not": no}
-    print(project, "ready:", ", ".join(ok), "\n  not:", no)
+    print(project, "ready:", json.dumps(ok), "\n  not:", no)
 Path(__file__).resolve().parent.parent.joinpath("data", "travelpayouts-projects.json").write_text(json.dumps(out, indent=1) + "\n")
