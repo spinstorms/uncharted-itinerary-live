@@ -2131,6 +2131,30 @@
     },
     "conrad-koh-samui": {
       "nuitee_hotel_id": "lp5b93a"
+    },
+    "hyatt-place-bangkok-sukhumvit": {
+      "nuitee_hotel_id": "lpb76cf"
+    },
+    "hyatt-place-bangkok-sukhumvit-1": {
+      "nuitee_hotel_id": "lp63fe6"
+    },
+    "nobis-hotel-stockholm": {
+      "nuitee_hotel_id": "lp56cfe"
+    },
+    "stein-eriksen-lodge": {
+      "nuitee_hotel_id": "lp253b6"
+    },
+    "me-dubai": {
+      "nuitee_hotel_id": "lp6554ba8e"
+    },
+    "nekajui-ritz-carlton-reserve-costa-rica": {
+      "nuitee_hotel_id": "lp65863f1b"
+    },
+    "the-londoner-hotel-macau": {
+      "nuitee_hotel_id": "lp657d3919"
+    },
+    "palacio-principe-real": {
+      "nuitee_hotel_id": null
     }
   },
   "property_facts": {
@@ -2487,6 +2511,35 @@
       "operating_status": "Open",
       "renovations_extensions": "Went back to its old name, The St. Regis Le Morne Resort, in May 2025 after a renovation. It was the JW Marriott Mauritius Resort before that.",
       "watch_out": "The breezy southwest Le Morne peninsula is famous for wind and kitesurfing"
+    },
+    "hyatt-place-bangkok-sukhumvit": {
+      "standout": "Great location • Friendly staff",
+      "watch_out": "Small pool • Dusty carpets",
+      "pool_heating": "Outdoor pool (heating not listed)"
+    },
+    "hyatt-place-bangkok-sukhumvit-1": {
+      "standout": "Friendly staff • Convenient location",
+      "watch_out": "No bar service on the roof",
+      "pool_heating": ""
+    },
+    "nobis-hotel-stockholm": {
+      "standout": "",
+      "watch_out": ""
+    },
+    "stein-eriksen-lodge": {
+      "standout": "",
+      "watch_out": "",
+      "pool_heating": ""
+    },
+    "the-londoner-hotel-macau": {
+      "standout": "",
+      "watch_out": "",
+      "pool_heating": ""
+    },
+    "palacio-principe-real": {
+      "standout": "",
+      "watch_out": "",
+      "red_flag_tags": []
     }
   },
   "first_hand_reviews": {
@@ -9674,6 +9727,24 @@
       "award_body": "LaListe",
       "label": "LaListe Top 1000 2026: 91.5/100",
       "why": "the whole resort; shown on Crown Towers, which has its own 93.5"
+    },
+    {
+      "table": "licensed_guest_scores",
+      "property_id": "hyatt-place-bangkok-sukhumvit-1",
+      "partner_source": "nuitee_connect",
+      "why": "the score of Hyatt Place Bangkok Sukhumvit 24, until the next check of this hotel itself"
+    },
+    {
+      "table": "licensed_guest_scores",
+      "property_id": "nobis-hotel-stockholm",
+      "partner_source": "nuitee_connect",
+      "why": "the score of Blique by Nobis, until the next check of this hotel itself"
+    },
+    {
+      "table": "licensed_guest_scores",
+      "property_id": "the-londoner-hotel-macau",
+      "partner_source": "nuitee_connect",
+      "why": "the score of Londoner Grand next door, until the next check of this hotel itself"
     }
   ],
   "award_links": {
@@ -9699,6 +9770,13 @@
     "the-merrion",
     "casamolle",
     "the-mulia",
-    "alila-yangshuo"
+    "alila-yangshuo",
+    "hyatt-place-bangkok-sukhumvit",
+    "hyatt-place-bangkok-sukhumvit-1",
+    "nobis-hotel-stockholm",
+    "stein-eriksen-lodge",
+    "me-dubai",
+    "nekajui-ritz-carlton-reserve-costa-rica",
+    "the-londoner-hotel-macau"
   ]
 }

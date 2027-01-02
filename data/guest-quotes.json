@@ -75908,55 +75908,6 @@
   "waterChecked": 2
  },
  "hyatt-place-bangkok-sukhumvit": {
-  "fetched": "2026-12-02",
-  "provider": "LiteAPI (Nuitée)",
-  "reviewsInFeed": 10,
-  "quotes": [
-   {
-    "date": "2025-09-23",
-    "source": "Verified booking guest",
-    "score": 10.0,
-    "travellerType": "",
-    "headline": "",
-    "liked": "Staff is very friendly. Convenient to Bumrungrad They’ll bring a wheelchair right to your room. Good location close to many malls restaurants BTS. The rooftop pool was very nice. No bar service on the roof.",
-    "disliked": "",
-    "language": "en"
-   },
-   {
-    "date": "2025-09-18",
-    "source": "Verified booking guest",
-    "score": 10.0,
-    "travellerType": "partner",
-    "headline": "",
-    "liked": "It was a wonderful place in the middle busy city!",
-    "disliked": "",
-    "language": "en"
-   },
-   {
-    "date": "2025-07-02",
-    "source": "Verified booking guest",
-    "score": 6.0,
-    "travellerType": "",
-    "headline": "Okay",
-    "liked": "The pillows and bed very uncomfortable, the AC is very noisy and doesn’t work proper, can’t sleep due to noises from outside",
-    "disliked": "",
-    "language": "en"
-   },
-   {
-    "date": "2025-07-01",
-    "source": "Verified booking guest",
-    "score": 10.0,
-    "travellerType": "",
-    "headline": "Excellent service",
-    "liked": "Excellent service ; was there to support a friend who was hospitalized nearby . Standard Hyatt hotel, reasonable food ; great service",
-    "disliked": "",
-    "language": "en"
-   }
-  ],
-  "waterMentions": [],
-  "waterChecked": 2
- },
- "hyatt-place-bangkok-sukhumvit-1": {
   "fetched": "2026-12-11",
   "provider": "LiteAPI (Nuitée)",
   "reviewsInFeed": 1137,
@@ -75999,6 +75950,55 @@
     "headline": "Great place to stay",
     "liked": "Great location, close to a mall and the BTS line.. The pool and views where fab. The main bed was really comfortable.",
     "disliked": "We arrived fairly late at night after travelling from the UK and unfortunately the sofa bed wasn't made up so had to wait for it to be sorted before our children could go.to bed.",
+    "language": "en"
+   }
+  ],
+  "waterMentions": [],
+  "waterChecked": 2
+ },
+ "hyatt-place-bangkok-sukhumvit-1": {
+  "fetched": "2026-12-02",
+  "provider": "LiteAPI (Nuitée)",
+  "reviewsInFeed": 10,
+  "quotes": [
+   {
+    "date": "2025-09-23",
+    "source": "Verified booking guest",
+    "score": 10.0,
+    "travellerType": "",
+    "headline": "",
+    "liked": "Staff is very friendly. Convenient to Bumrungrad They’ll bring a wheelchair right to your room. Good location close to many malls restaurants BTS. The rooftop pool was very nice. No bar service on the roof.",
+    "disliked": "",
+    "language": "en"
+   },
+   {
+    "date": "2025-09-18",
+    "source": "Verified booking guest",
+    "score": 10.0,
+    "travellerType": "partner",
+    "headline": "",
+    "liked": "It was a wonderful place in the middle busy city!",
+    "disliked": "",
+    "language": "en"
+   },
+   {
+    "date": "2025-07-02",
+    "source": "Verified booking guest",
+    "score": 6.0,
+    "travellerType": "",
+    "headline": "Okay",
+    "liked": "The pillows and bed very uncomfortable, the AC is very noisy and doesn’t work proper, can’t sleep due to noises from outside",
+    "disliked": "",
+    "language": "en"
+   },
+   {
+    "date": "2025-07-01",
+    "source": "Verified booking guest",
+    "score": 10.0,
+    "travellerType": "",
+    "headline": "Excellent service",
+    "liked": "Excellent service ; was there to support a friend who was hospitalized nearby . Standard Hyatt hotel, reasonable food ; great service",
+    "disliked": "",
     "language": "en"
    }
   ],
@@ -104880,14 +104880,6 @@
   "waterMentions": [],
   "waterChecked": 2
  },
- "me-dubai": {
-  "fetched": "2026-12-01",
-  "provider": "LiteAPI (Nuitée)",
-  "reviewsInFeed": 0,
-  "quotes": [],
-  "waterMentions": [],
-  "waterChecked": 2
- },
  "meadowood-napa-valley": {
   "fetched": "2026-11-25",
   "provider": "LiteAPI (Nuitée)",
@@ -109278,14 +109270,6 @@
   "waterMentions": [],
   "waterChecked": 2
  },
- "nekajui-ritz-carlton-reserve-costa-rica": {
-  "fetched": "2026-11-25",
-  "provider": "LiteAPI (Nuitée)",
-  "reviewsInFeed": 0,
-  "quotes": [],
-  "waterMentions": [],
-  "waterChecked": 2
- },
  "nemacolin": {
   "fetched": "2026-12-01",
   "provider": "LiteAPI (Nuitée)",
@@ -110694,55 +110678,6 @@
     "headline": "Beautiful Short break",
     "liked": "Stunning hotel & excellent facilities",
     "disliked": "",
-    "language": "en"
-   }
-  ],
-  "waterMentions": [],
-  "waterChecked": 2
- },
- "nobis-hotel-stockholm": {
-  "fetched": "2026-12-01",
-  "provider": "LiteAPI (Nuitée)",
-  "reviewsInFeed": 6802,
-  "quotes": [
-   {
-    "date": "2026-11-28",
-    "source": "Verified booking guest",
-    "score": 9.0,
-    "travellerType": "couple",
-    "headline": "",
-    "liked": "Beautiful design inspired by the industrial past of the hotel building. Excellent breakfast, very friendly staff. We had a room with small kitchen integrated. And a very comfy corner with a bench and a chair. Perfect for spending some time in the room and getting work done. Would chose this hotel any time on my next visit to Stockholm! Great experience!",
-    "disliked": "The view from my room was not great, but I didn't care.",
-    "language": "en"
-   },
-   {
-    "date": "2026-11-22",
-    "source": "Verified booking guest",
-    "score": 10.0,
-    "travellerType": "solo traveller",
-    "headline": "Perfect, nice spa and gym",
-    "liked": "Nice and modern, details that are thought through",
-    "disliked": "",
-    "language": "en"
-   },
-   {
-    "date": "2026-11-22",
-    "source": "Verified booking guest",
-    "score": 10.0,
-    "travellerType": "solo traveller",
-    "headline": "Good location, excellent staffs and amazing breakfast. I would return again.",
-    "liked": "Clean and excellent location.",
-    "disliked": "",
-    "language": "en"
-   },
-   {
-    "date": "2026-11-21",
-    "source": "Verified booking guest",
-    "score": 10.0,
-    "travellerType": "couple",
-    "headline": "cosy beds and worlds best breakfast",
-    "liked": "great architecture, silent Sauna, the best breakfast in the world",
-    "disliked": "ß",
     "language": "en"
    }
   ],
@@ -115564,55 +115499,6 @@
     "headline": "Best hotel I have ever stayed at!",
     "liked": "Oh my goodness, I would give this hotel 10 stars if I could. We only stayed here one night and I wish we could have stayed here for much longer. The room was incredible with all of the amenities and such a great turndown service, including bed warmers, and a make your own pisco sour bar. The meals were amazing at the restaurant and the pool service as well. The staff was so friendly and helpful, always greeting us by…",
     "disliked": "",
-    "language": "en"
-   }
-  ],
-  "waterMentions": [],
-  "waterChecked": 2
- },
- "palacio-principe-real": {
-  "fetched": "2026-12-01",
-  "provider": "LiteAPI (Nuitée)",
-  "reviewsInFeed": 4810,
-  "quotes": [
-   {
-    "date": "2026-11-25",
-    "source": "Verified booking guest",
-    "score": 8.0,
-    "travellerType": "couple",
-    "headline": "",
-    "liked": "Good bed, breakfast very good, staff nice and helpful",
-    "disliked": "Maintanance due, for exemple concerning electricity plug, the toiletpaper holder was broken, curtains were falling down.",
-    "language": "en"
-   },
-   {
-    "date": "2026-11-25",
-    "source": "Verified booking guest",
-    "score": 9.0,
-    "travellerType": "family with children",
-    "headline": "Excellent hotel",
-    "liked": "The room was spacious, clean and comfortable. It was very quiet - no noise from outside or other rooms. The shower was great - hot and powerful. Breakfast was excellent. Location was great - easy access to the Metro and buses. Lots of restaurants within just a few minutes walk.",
-    "disliked": "Nothing really. One light bulb flickered a bit, so we kept it turned off. Not a bug deal though.",
-    "language": "en"
-   },
-   {
-    "date": "2026-11-15",
-    "source": "Verified booking guest",
-    "score": 9.0,
-    "travellerType": "solo traveller",
-    "headline": "A nice hotel near the Gulbenkian and El Corte Ingles.",
-    "liked": "It's in a great location.",
-    "disliked": "It's a bit hard to find.",
-    "language": "en"
-   },
-   {
-    "date": "2026-11-12",
-    "source": "Verified booking guest",
-    "score": 2.0,
-    "travellerType": "couple",
-    "headline": "Noisy",
-    "liked": "Where the hotel was in the city",
-    "disliked": "Air conditioning was making noise all night. Have to pay for tea bag if used, I never had to pay for tea bags making tea in my room before",
     "language": "en"
    }
   ],
@@ -144387,55 +144273,6 @@
   "waterMentions": [],
   "waterChecked": 2
  },
- "stein-eriksen-lodge": {
-  "fetched": "2026-12-01",
-  "provider": "LiteAPI (Nuitée)",
-  "reviewsInFeed": 50,
-  "quotes": [
-   {
-    "date": "2026-01-19",
-    "source": "Verified booking guest",
-    "score": 10.0,
-    "travellerType": "couple",
-    "headline": "",
-    "liked": "Me and my wife stayed for our first night after our wedding and we couldn’t have made a better choice. The facility, the staff, the process, and the food were all far nor exceptional than we could have ever asked for.",
-    "disliked": "Not a single thing",
-    "language": "en"
-   },
-   {
-    "date": "2025-06-14",
-    "source": "Verified booking guest",
-    "score": 10.0,
-    "travellerType": "young couple",
-    "headline": "Elegant and jaw dropping views!",
-    "liked": "The view from the pool area!",
-    "disliked": "The residences, Stein Erickson, Do not have any aesthetic or nuance. It’s like a glorified holiday Inn at the airport. That being said, the staff is beyond accommodating!!! However, I found that no room service and having to take a shuttle to the spa at Steins Lodge very inconvenient. Will be staying at Stein‘s Lodge in the future.",
-    "language": "en"
-   },
-   {
-    "date": "2025-02-10",
-    "source": "Verified booking guest",
-    "score": 10.0,
-    "travellerType": "partner",
-    "headline": "",
-    "liked": "Increibles instalaciones, la alberca volada esta increible y la vista desde los jacuzzis. El servicio expectacular y el que te reciban despues de esquiar con un chocolate calietne y bombones son un gran detalle. Lo mejor es el poder salir esquiando desde el hotel directo a las pistas",
-    "disliked": "",
-    "language": "en"
-   },
-   {
-    "date": "2024-07-25",
-    "source": "Verified booking guest",
-    "score": 10.0,
-    "travellerType": "",
-    "headline": "Endless mountain views",
-    "liked": "Amazing infinity pool overlooking the mountains!",
-    "disliked": "",
-    "language": "en"
-   }
-  ],
-  "waterMentions": [],
-  "waterChecked": 2
- },
  "stella-d-italia": {
   "fetched": "2026-12-01",
   "provider": "LiteAPI (Nuitée)",
@@ -157186,55 +157023,6 @@
     "text": "We went out for the evening, came back to water glasses, bottled water and chocolate on the night stand."
    }
   ],
-  "waterChecked": 2
- },
- "the-londoner-hotel-macau": {
-  "fetched": "2026-12-01",
-  "provider": "LiteAPI (Nuitée)",
-  "reviewsInFeed": 713,
-  "quotes": [
-   {
-    "date": "2026-11-27",
-    "source": "Verified booking guest",
-    "score": 10.0,
-    "travellerType": "family with children",
-    "headline": "Super nice hotel in Macau",
-    "liked": "this hotel has been just renovated everything brandh new and luxury the hotel stuff so friendly and helpful inside the building decorations like a London so much restaurant and bar and food court inside the the hotel location of the hotel right in the central of Cotai street Parisian Macau and Venetian hotel and city of dreams hotel and studio City hotel MGM resorts and Wynn palace and much more... endless entertainm…",
-    "disliked": "from 33 floor Up so noisy because of the aircon pipe next to the window",
-    "language": "en"
-   },
-   {
-    "date": "2026-11-23",
-    "source": "Verified booking guest",
-    "score": 10.0,
-    "travellerType": "couple",
-    "headline": "Would highly recommend it!",
-    "liked": "The environment is absolutely fabulous, comfortable and welcoming. The staff are exceptionally kind, friendly and considerate. In particular, when I accidentally went to the wrong location and left all my luggage there, Jackson (if I remember his name correctly) kindly went out of his way to collect my luggage and deliver it to our hotel. I really appreciated his help and thoughtfulness. Additionally, the hotel thoug…",
-    "disliked": "",
-    "language": "en"
-   },
-   {
-    "date": "2026-11-21",
-    "source": "Verified booking guest",
-    "score": 10.0,
-    "travellerType": "extended group",
-    "headline": "excellence",
-    "liked": "the professional registration services and friendly bellboy services!",
-    "disliked": "breakfast if offered with the rate we pay will be great",
-    "language": "en"
-   },
-   {
-    "date": "2026-11-21",
-    "source": "Verified booking guest",
-    "score": 10.0,
-    "travellerType": "family with children",
-    "headline": "",
-    "liked": "Phenomenal stay and an amazing staff. They will take care of each and every need and they even helped us with a proper map and best routes to go through the city. Loved it.",
-    "disliked": "",
-    "language": "en"
-   }
-  ],
-  "waterMentions": [],
   "waterChecked": 2
  },
  "the-loren-pink-beach-bermuda": {

@@ -4670,8 +4670,8 @@
       "checkedAt": "2026-12-28"
     },
     "hyatt-place-bangkok-sukhumvit": {
-      "nightlyGbp": 90,
-      "label": "From £90/nt",
+      "nightlyGbp": 75,
+      "label": "From £75/nt",
       "currency": "GBP",
       "source": "LiteAPI indicative price (middle of the sample dates with a room)",
       "sampleCheckin": "2027-02-11",
@@ -4752,14 +4752,6 @@
     "bardessono-hotel-and-spa": {
       "nightlyGbp": 710,
       "label": "From £710/nt",
-      "currency": "GBP",
-      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
-      "sampleCheckin": "2027-02-11",
-      "checkedAt": "2026-12-28"
-    },
-    "nekajui-ritz-carlton-reserve-costa-rica": {
-      "nightlyGbp": 2480,
-      "label": "From £2,480/nt",
       "currency": "GBP",
       "source": "LiteAPI indicative price (middle of the sample dates with a room)",
       "sampleCheckin": "2027-02-11",
@@ -7464,14 +7456,6 @@
     "the-ritz-carlton-shanghai-pudong": {
       "nightlyGbp": 280,
       "label": "From £280/nt",
-      "currency": "GBP",
-      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
-      "sampleCheckin": "2027-02-11",
-      "checkedAt": "2026-12-28"
-    },
-    "me-dubai": {
-      "nightlyGbp": 270,
-      "label": "From £270/nt",
       "currency": "GBP",
       "source": "LiteAPI indicative price (middle of the sample dates with a room)",
       "sampleCheckin": "2027-02-11",
@@ -13741,14 +13725,6 @@
       "sampleCheckin": "2027-02-11",
       "checkedAt": "2026-12-28"
     },
-    "nobis-hotel-stockholm": {
-      "nightlyGbp": 85,
-      "label": "From £85/nt",
-      "currency": "GBP",
-      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
-      "sampleCheckin": "2027-02-11",
-      "checkedAt": "2026-12-28"
-    },
     "riad-due": {
       "nightlyGbp": 235,
       "label": "From £235/nt",
@@ -16061,14 +16037,6 @@
       "sampleCheckin": "2027-02-11",
       "checkedAt": "2026-12-28"
     },
-    "stein-eriksen-lodge": {
-      "nightlyGbp": 1095,
-      "label": "From £1,095/nt",
-      "currency": "GBP",
-      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
-      "sampleCheckin": "2027-02-11",
-      "checkedAt": "2026-12-28"
-    },
     "hotel-continental": {
       "nightlyGbp": 260,
       "label": "From £260/nt",
@@ -17360,14 +17328,6 @@
     "the-st-regis-hong-kong": {
       "nightlyGbp": 570,
       "label": "From £570/nt",
-      "currency": "GBP",
-      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
-      "sampleCheckin": "2027-02-11",
-      "checkedAt": "2026-12-28"
-    },
-    "the-londoner-hotel-macau": {
-      "nightlyGbp": 120,
-      "label": "From £120/nt",
       "currency": "GBP",
       "source": "LiteAPI indicative price (middle of the sample dates with a room)",
       "sampleCheckin": "2027-02-11",
@@ -20520,14 +20480,6 @@
     "six-senses-la-sagesse": {
       "nightlyGbp": 880,
       "label": "From £880/nt",
-      "currency": "GBP",
-      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
-      "sampleCheckin": "2027-02-11",
-      "checkedAt": "2026-12-28"
-    },
-    "palacio-principe-real": {
-      "nightlyGbp": 85,
-      "label": "From £85/nt",
       "currency": "GBP",
       "source": "LiteAPI indicative price (middle of the sample dates with a room)",
       "sampleCheckin": "2027-02-11",
@@ -24886,8 +24838,8 @@
       "checkedAt": "2026-12-28"
     },
     "hyatt-place-bangkok-sukhumvit-1": {
-      "nightlyGbp": 75,
-      "label": "From £75/nt",
+      "nightlyGbp": 90,
+      "label": "From £90/nt",
       "currency": "GBP",
       "source": "LiteAPI indicative price (middle of the sample dates with a room)",
       "sampleCheckin": "2027-02-11",

@@ -2859,6 +2859,14 @@
    "checkedAt": "2027-01-01",
    "source": "Booking.com price a night, 2 adults"
   },
+  "me-dubai": {
+   "nightlyGbp": 284,
+   "checkin": "2027-01-20",
+   "exactDate": true,
+   "bookingUrl": "https://www.booking.com/hotel/ae/me-dubai.en-gb.html",
+   "checkedAt": "2027-01-02",
+   "source": "Booking.com price, 2 adults (middle of the weeks with a room)"
+  },
   "meneghetti-wine-hotel-and-winery": {
    "nightlyGbp": 574,
    "checkin": "2027-06-17",
@@ -3004,6 +3012,14 @@
    "bookingUrl": "https://www.booking.com/hotel/mv/the-nautilus-maldives.en-gb.html",
    "checkedAt": "2026-12-08"
   },
+  "nekajui-ritz-carlton-reserve-costa-rica": {
+   "nightlyGbp": 2374,
+   "checkin": "2027-11-10",
+   "exactDate": true,
+   "bookingUrl": "https://www.booking.com/hotel/cr/nekajui-a-ritz-carlton-reserve.en-gb.html",
+   "checkedAt": "2027-01-02",
+   "source": "Booking.com price, 2 adults (middle of the weeks with a room)"
+  },
   "niccolo-chengdu": {
    "nightlyGbp": 158,
    "checkin": "2027-01-21",
@@ -3034,6 +3050,14 @@
    "bookingUrl": "https://www.booking.com/hotel/mv/niyama-private-islands-maldives.en-gb.html",
    "checkedAt": "2027-01-01",
    "source": "Booking.com price a night, 2 adults"
+  },
+  "nobis-hotel-stockholm": {
+   "nightlyGbp": 272,
+   "checkin": "2027-08-04",
+   "exactDate": true,
+   "bookingUrl": "https://www.booking.com/hotel/se/nobis.en-gb.html",
+   "checkedAt": "2027-01-02",
+   "source": "Booking.com price, 2 adults (middle of the weeks with a room)"
   },
   "nobnocket-boutique-inn": {
    "nightlyGbp": 195,
@@ -3840,6 +3864,14 @@
    "bookingUrl": "https://www.booking.com/hotel/pl/stary-niedzwiedz.en-gb.html",
    "checkedAt": "2026-12-08"
   },
+  "stein-eriksen-lodge": {
+   "nightlyGbp": 637,
+   "checkin": "2027-06-09",
+   "exactDate": true,
+   "bookingUrl": "https://www.booking.com/hotel/us/steineriksenlodgedeervalley.en-gb.html",
+   "checkedAt": "2027-01-02",
+   "source": "Booking.com price, 2 adults (middle of the weeks with a room)"
+  },
   "stillpoint-lodge": {
    "nightlyGbp": 5160,
    "checkin": null,
@@ -4147,6 +4179,14 @@
    "bookingUrl": "https://be.synxis.com/?adult=2&level=hotel&chain=8565&hotel=22611",
    "checkedAt": "2027-01-01",
    "source": "The hotel's own website: lowest price a night for two (taxes included, converted from USD)"
+  },
+  "the-londoner-hotel-macau": {
+   "nightlyGbp": 414,
+   "checkin": "2027-06-23",
+   "exactDate": true,
+   "bookingUrl": "https://www.booking.com/hotel/mo/the-londoner.en-gb.html",
+   "checkedAt": "2027-01-02",
+   "source": "Booking.com price, 2 adults (middle of the weeks with a room)"
   },
   "the-manse": {
    "nightlyGbp": 485,
