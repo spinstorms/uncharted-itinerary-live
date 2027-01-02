@@ -15,6 +15,8 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 ## Now
 
+- 2027-01-02 04:50 · Claude Code (Mac) "Booking year prices helper": NOW: wrong LiteAPI listings of 8 hotels (data/property-corrections.json), Phuket Marriott pin (data/pin-overrides.json), then year prices (data/price-booking-weeks.json, data/price-own-site-weeks.json, data/price-year.json)
+
 - 2027-01-02 04:45 · Claude Code (Mac) "Booking year prices helper": DONE, released: 12 map pins corrected (data/pin-overrides.json), prices for 21 hotels whose pin was in doubt, Hotel Byblos from its own website, Bahia Vik (data/price-own-site-weeks.json, data/price-booking-weeks.json, data/price-year.json)
 
 - 2027-01-02 03:20 · Claude Code (Mac) "press emails": DONE, files free: one sentence on the guide (#flightlive) and its key in data/i18n-manual
