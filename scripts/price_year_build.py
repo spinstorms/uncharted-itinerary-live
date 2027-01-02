@@ -25,7 +25,7 @@ DATA = ROOT / "data"
 WEEKS = 52
 FAR_OUT = 4.0  # a week this many times over or under the hotel's middle week is a wrong or last-suite price
 # looked at by eye and wrong from this week on (another room, or a closed season): left out until a new check replaces it
-WRONG_FROM = {"wedgewood": "2027-11-01", "the-bodrum-edition": "2027-10-25", "hacienda-pena-pobre": "2026-01-01"}
+WRONG_FROM = {"nixe-boutiquehotel-spa": "2027-11-01", "wedgewood": "2027-11-01", "the-bodrum-edition": "2027-10-25", "hacienda-pena-pobre": "2026-01-01"}
 # priced under another hotel's ID, so the index and live prices belong to that other hotel (27 Dec 2026, see
 # data/reports/price-check-2026-12-27.md). WhataHotel! has its own IDs and still counts. Once a hotel has the right ID and
 # fresh prices, take it off this list.
@@ -198,6 +198,13 @@ def publish(today: date | None = None) -> dict:
     base, checks, partner = load("price-year-base.json"), load("price-checks.json"), load("price-partner-weeks.json")
     booking = {k: v["w"] for k, v in load("price-booking-weeks.json").items()}
     site = {k: v["w"] for k, v in load("price-own-site-weeks.json").items()}
+    from price_extra import no_placeholder
+    for src, one in ((checks, lambda c: c), (booking, lambda c: [c])):  # a stand-in price typed in for weeks not on sale yet
+        for slug, w in src.items():
+            kept = no_placeholder({k: one(c) for k, c in w.items()})
+            if len(kept) < len(w):
+                top = min(one(c)[0] for k, c in w.items() if k not in kept)
+                src[slug] = {k: c for k, c in w.items() if one(c)[0] < 0.95 * top}
     for slug in WRONG_HOTEL:
         base.pop(slug, None)
         checks.pop(slug, None)
