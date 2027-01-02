@@ -14,7 +14,7 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 6. Lines older than 12 hours with no commit from that session can be treated as finished.
 
 ## Now
-- 2027-01-02 20:25 · Claude Code (Mac) "app main": NOW: the guide gets Airline Globe and Worth it?: stayodds-src/guide/index.html, assets/app-page/globe/, data/i18n-manual/*.json
+- 2027-01-02 20:25 · Claude Code (Mac) "app main": DONE, files free: the guide has Airline Globe and Worth it?: stayodds-src/guide/index.html, assets/app-page/globe/, data/i18n-manual/*.json
 - 2027-01-02 20:20 · Claude Code (Mac) "Booking year prices helper": NOW: year prices for hotels with 0 to 25 weeks, from their own websites, WhataHotel! and LiteAPI (data/price-*.json, data/booking-prices.json, a new data/price-none.json with the hotels that publish no prices and why), and Myconian O's three wrong films (data/property-corrections.json and its rows)
 - 2027-01-02 19:45 · Claude Code (Mac) "app main": DONE, files free: three hotels from the Flip-Flop Traveller's films (Hyatt Centric Kuala Lumpur, Hyatt House Paris CDG, La Siesta Premium Hang Be), his score off Coral Bay, critics and films of merged duplicates in the app tables, built data files; no Supabase read or write
 
