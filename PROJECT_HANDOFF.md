@@ -1656,3 +1656,11 @@ Left: Claude Code on Oliver's Mac works through spinstorms/stayscore-app TEST_PL
 - `.github/workflows/mcp-connector-data.yml` (05:30 and 17:30 UTC, free, no Supabase tables) refreshes `assets/connector/*.json` and `assets/insight-cards/` (about 36 MB; only findings whose numbers changed are drawn again), and copies the card code if the site's changed. `scripts/mcp_social_handles.py` is run by hand now and then.
 - If a finding is added to or changed on /insights, change `SECTIONS` in `insights.js` too: both the connector and the pictures use it.
 - Records for whats_new start on 8 Dec 2026. Days when the scoring itself changed (10 and 11 Dec) are left out.
+
+### 2 Jan 2027 (19:30): The Flip-Flop Traveller's map and films checked again (Oliver asked)
+- His map (https://maps.app.goo.gl/fv4gf6C68JDg3Ray8, KML: google.com/maps/d/kml?mid=1xikNd7WytA54Na2tdcavkc3g5ATDDxc&forcekml=1) is unchanged since
+  6 Dec: 349 pins, same scores. He puts scores on the map before the film is out. Never mention the map on the site or in the apps.
+- All 575 public videos of youtube.com/@tfft matched by name: 236 of his 244 scored hotels open their own film (was 123). Kept in
+  data/editorial-overlay.json "films" (no Supabase write); 11 newest also say what he thought, in our words. InterContinental Bali (Jimbaran) had the
+  Sanur film. Without a film: Centara Reserve Samui (he says it is next), Waldorf Astoria Bangkok, Crowne Plaza Changi, Ana Mandara Cam Ranh,
+  JW Marriott Saigon, Sofitel Bangkok Sukhumvit, Coral Bay Phu Quoc, Aliana Sapa.

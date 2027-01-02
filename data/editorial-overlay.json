@@ -1,5 +1,5 @@
 {
- "note": "Written reviews checked by hand, added to the editorial_ratings table when the site is built (scripts/build_stayodds_site.py), and wrong YouTube matches left out. Nothing here is written to Supabase. normalized_100 stays null unless the reviewer printed a score. Takeaways are in our own words.",
+ "note": "Written reviews checked by hand, added to the editorial_ratings table when the site is built (scripts/build_stayodds_site.py), and wrong YouTube matches left out. Nothing here is written to Supabase. normalized_100 stays null unless the reviewer printed a score. Takeaways are in our own words. \"films\" points a creator's score at their own video for that hotel (and says what they thought, in our words); \"verdict\" corrects the word on a creator's film.",
  "add": {
   "editorial_ratings": [
    {
@@ -4163,6 +4163,384 @@
     "mR-3BtYqdao",
     "eAqXNsC_pMA"
    ]
+  }
+ },
+ "films": {
+  "The Flip-Flop Traveller": {
+   "an-lam-retreats-ninh-van-bay": {
+    "video": "SA3GLW-4Qro"
+   },
+   "anantara-bophut-koh-samui-resort": {
+    "video": "EHmPv05uKXo",
+    "published_at": "2027-01-02",
+    "takeaway": "Verified Flip-Flop Traveller Score: 90/100 • Breakfast Score: 7/10 • Impressive service, mature gardens and a short walk to Fisherman’s Village, but the pool and beach feel busy for the number of rooms"
+   },
+   "andaz-bali-by-hyatt": {
+    "video": "bEHmPmbVwMU"
+   },
+   "andaz-capital-gate-abu-dhabi-by": {
+    "video": "ctDNfIkvQAY"
+   },
+   "arlo-midtown-building-skydb": {
+    "video": "mH3-KJt8PVE"
+   },
+   "athens-capital-hotel-mgallery-collection": {
+    "video": "ZicMFFvobno"
+   },
+   "avani-quy-nhon-resort": {
+    "video": "A6E7GLf0e1o"
+   },
+   "ayana-komodo-waecicu-beach": {
+    "video": "_IZoU-530nU"
+   },
+   "banyan-tree-phuket": {
+    "video": "t-sbMOCn7q8"
+   },
+   "barcelo-maya-riviera": {
+    "video": "kYycnpfAE-U"
+   },
+   "barcelo-portinatx-adults-only": {
+    "video": "QR2OqVXNVRY"
+   },
+   "canopy-by-hilton-paris-eiffel-tower": {
+    "video": "gfZBOpEAtBk"
+   },
+   "caravelle-hotel": {
+    "video": "3q4SaTBPiNM"
+   },
+   "chen-sea-resort-spa-phu-quoc": {
+    "video": "SZzfKScb7gU"
+   },
+   "crown-retreat-resort-quy-nhon": {
+    "video": "X4eym0blJVI"
+   },
+   "crowne-plaza-phu-quoc-starbay": {
+    "video": "AzqEaQmfhz0"
+   },
+   "dreams-bahia-mita-surf-spa-resort": {
+    "video": "7aAI1PONyoU"
+   },
+   "eco-palms-house-sapa-retreat": {
+    "video": "Rta13CFKCN4"
+   },
+   "fairmont-jaipur": {
+    "video": "jQYSsABKuHM"
+   },
+   "fiesta-americana-condesa-cancun-all-inclusive": {
+    "video": "60F3DRqfGss"
+   },
+   "four-seasons-hotel-casa-medina-bogota": {
+    "video": "ks5cp-RcBVk"
+   },
+   "fusion-resort-cam-ranh": {
+    "video": "XaUhJkQqSIs"
+   },
+   "garrya-tongsai-bay-samui": {
+    "video": "X7861mg9fDY",
+    "published_at": "2026-12-26",
+    "takeaway": "Verified Flip-Flop Traveller Score: 94/100 • Breakfast Score: 7/10 • One of the best resort meals he has had in Thailand, superb housekeeping and a quiet private bay; reception was more reserved"
+   },
+   "grand-hyatt-athens": {
+    "video": "QippQdtJjKE"
+   },
+   "grand-hyatt-bali": {
+    "video": "y5XxB5PnSLg"
+   },
+   "grand-hyatt-kuala-lumpur": {
+    "video": "KqUETGXX7y0",
+    "published_at": "2026-11-26",
+    "takeaway": "Verified Flip-Flop Traveller Score: 84/100 • Breakfast Score: 8/10 • Big rooms, a strong club lounge and a great spot by KLCC Park, though the finishes are starting to look dated"
+   },
+   "grand-hyatt-sao-paulo": {
+    "video": "dwEn6nRO_58"
+   },
+   "green-bay-phu-quoc-resort-spa": {
+    "video": "ZMoaIpK6wPI"
+   },
+   "h-hotel-los-angeles-curio-collection-by-hilton": {
+    "video": "_qrznVf3KG8"
+   },
+   "hansar-bangkok": {
+    "video": "iKVtGbuwn3s"
+   },
+   "heritage-le-telfair-golf-and-wellness": {
+    "video": "F657BaJtMBg"
+   },
+   "hilton-cancun-an-all-inclusive-resort": {
+    "video": "VisA61Srj28"
+   },
+   "hilton-rio-de-janeiro-copacabana": {
+    "video": "g275d9nuCrY"
+   },
+   "hilton-vallarta-riviera-all-inclusive-resort": {
+    "video": "boSrVc6DMKc"
+   },
+   "hotel-chapter-roma": {
+    "video": "bXsNbdbYnSY"
+   },
+   "hotel-indigo-bali-seminyak-beach": {
+    "video": "-w2I2EtQygQ"
+   },
+   "hotel-indigo-bintan-lagoi-beach-by": {
+    "video": "ti8Tc5vSsOs"
+   },
+   "hotel-indigo-london-kensington": {
+    "video": "UIKBzN0_edY"
+   },
+   "hotel-riu-plaza-espana": {
+    "video": "g7uWpJTGLSk"
+   },
+   "hotel-unique": {
+    "video": "E5V7m6H268Q"
+   },
+   "hyatt-regency-koh-samui": {
+    "video": "dZzpORMp_t4"
+   },
+   "hyatt-regency-phuket-resort": {
+    "video": "XydXS6sTiVg"
+   },
+   "hyatt-union-square-new-york": {
+    "video": "g9exJDOhVdc"
+   },
+   "hyatt-zilara-cancun-google-hoteles": {
+    "video": "2kIz7KYxxUQ"
+   },
+   "hyatt-ziva-los-cabos": {
+    "video": "6Kjy7-KU4iY"
+   },
+   "iberostar-selection-santa-eulalia-ibiza": {
+    "video": "vHUAJMhqJYE"
+   },
+   "intercontinental-bali-resort-by-ihg": {
+    "video": "1blsK2BNdLw"
+   },
+   "intercontinental-bali-sanur-resort": {
+    "video": "qEy14PoLg_c"
+   },
+   "intercontinental-fiji-golf-resort-spa": {
+    "video": "0WIryi6y370"
+   },
+   "intercontinental-phu-quoc": {
+    "video": "zw9gtGW7X14"
+   },
+   "intercontinental-resort-mauritius": {
+    "video": "w3cj4Gg7lxM"
+   },
+   "jw-marriott-crete-resort-spa": {
+    "video": "_wYNH47Awww"
+   },
+   "jw-marriott-phu-quoc": {
+    "video": "RQEjVjMLn2Q"
+   },
+   "jw-marriott-phuket-resort-spa": {
+    "video": "_mwgUB62ndA"
+   },
+   "kimpton-naluria-kuala-lumpur-by-ihg": {
+    "video": "Jn94PD2IGWU"
+   },
+   "kk-sapa-hotel": {
+    "video": "DaC8h6MJ3vA"
+   },
+   "la-reserve-1785-canggu-adults-only": {
+    "video": "lBROI4aijd0"
+   },
+   "lalya-ninh-van-bay": {
+    "video": "dvWhoEHvjaU"
+   },
+   "le-meridien-phuket-mai-khao-beach-resort": {
+    "video": "SoT3FhepvVI"
+   },
+   "margaritaville-island-reserve-riviera-maya": {
+    "video": "-UFmGMI0QnU"
+   },
+   "marriott-puerto-vallarta-resort-spa": {
+    "video": "oyBfAOyNczw"
+   },
+   "melia-phuket-mai-khao": {
+    "video": "-3r9JR3hZBU"
+   },
+   "melia-punta-cana-beach-wellness-inclusive-adults-only": {
+    "video": "7s7p-k-wodM"
+   },
+   "nh-collection-buenos-aires-centro-historico": {
+    "video": "HSVjmbhuvyw"
+   },
+   "oberoi-udaivilas": {
+    "video": "PiZhqMdSFoU"
+   },
+   "palladio-hotel-buenos-aires-mgallery": {
+    "video": "w-dzQ-a_080"
+   },
+   "park-hyatt-kuala-lumpur": {
+    "video": "mMfbv_iZHuA"
+   },
+   "park-hyatt-saigon": {
+    "video": "nNjW7hAkSoE"
+   },
+   "park-terrace-hotel": {
+    "video": "Wa2uIVhFwCY"
+   },
+   "phuket-marriott-resort-and-spa-nai-yang-beach": {
+    "video": "po9srkACnCo"
+   },
+   "pullman-lombok-merujani-mandalika-beach-resort": {
+    "video": "8FJxh2WMW_0"
+   },
+   "pullman-phu-quoc-beach-resort": {
+    "video": "E0He1HKx3Yg"
+   },
+   "pullman-phuket-arcadia-naithon-beach": {
+    "video": "t9DoYfJHzPk"
+   },
+   "raas-devigarh": {
+    "video": "2v8fHGgj1A0",
+    "published_at": "2026-10-17",
+    "takeaway": "Verified Flip-Flop Traveller Score: 99/100 • Breakfast Score: 8/10 • Excellent service, dinner and breakfast in an 18th-century palace; only the bedding kept it from a perfect score"
+   },
+   "raas-jodhpur": {
+    "video": "JlDS1Jcp3lw",
+    "published_at": "2026-10-03",
+    "takeaway": "Verified Flip-Flop Traveller Score: 98/100 • Breakfast Score: 8/10 • Spotless rooms, a balcony facing Mehrangarh Fort and standout food; only the bedding kept it from a perfect score"
+   },
+   "radisson-blu-resort-cam-ranh": {
+    "video": "syz9whZegiM"
+   },
+   "rambagh-palace-jaipur": {
+    "video": "2RAOF-Cm7ng"
+   },
+   "refinery-hotel": {
+    "video": "PmjuByAN-D0"
+   },
+   "regent-bali-canggu": {
+    "video": "UC_b9LeYfl0"
+   },
+   "regent-taipei": {
+    "video": "arD87M8VvS4"
+   },
+   "renaissance-sao-paulo-hotel": {
+    "video": "wzWQEN3xsSs"
+   },
+   "ritz-carlton-langkawi": {
+    "video": "wzB9YxS4CZA"
+   },
+   "saii-koh-samui-villas-adult-only": {
+    "video": "Fmqe9_RbJjc"
+   },
+   "salinda-resort-phu-quoc-island": {
+    "video": "kmBkUbXQroE"
+   },
+   "salvio-parque-93-bogota-curio-collection-by-hilton": {
+    "video": "1cO_prVvw5c"
+   },
+   "sapa-clay-house": {
+    "video": "OmhZOdec5p4"
+   },
+   "sapa-jade-hill": {
+    "video": "47EGY__xknE"
+   },
+   "secrets-cap-cana": {
+    "video": "dI_qSSIBIME"
+   },
+   "secrets-la-romana-resort-and-spa": {
+    "video": "bNgFLR1Pflk"
+   },
+   "shangri-la-yanuca-island-fiji": {
+    "video": "4-AyWOsb2aQ"
+   },
+   "sheraton-senggigi-beach-resort": {
+    "video": "0VkKgillFaw"
+   },
+   "shinta-mani-angkor-and-bensley-collection": {
+    "video": "BKK2-W_bBII"
+   },
+   "silk-path-grand-sapa-resort-spa": {
+    "video": "0tO92uX3gF4"
+   },
+   "sindhorn-midtown-hotel-bangkok": {
+    "video": "0cO87w7zSP0"
+   },
+   "six-senses-fort-barwara": {
+    "video": "HQlb9Pe94dE"
+   },
+   "sofitel-fiji-resort-and-spa": {
+    "video": "U3-85546Udg"
+   },
+   "sunscape-cancun-resort-and-spa": {
+    "video": "vB-ysZrBinA"
+   },
+   "taj-falaknuma-palace-hyderabad": {
+    "video": "2RU_ychUm7Y",
+    "published_at": "2026-09-18",
+    "takeaway": "Verified Flip-Flop Traveller Score: 90/100 • Breakfast Score: 4/10 • A grand palace at a fair price with exceptional housekeeping, but dinner was very slow and breakfast weaker"
+   },
+   "taj-fateh-prakash-palace": {
+    "video": "P5QeZ9umxHc",
+    "published_at": "2026-11-05",
+    "takeaway": "Verified Flip-Flop Traveller Score: 71/100 • Breakfast Score: 4/10 • Excellent dinner and an extraordinary City Palace setting, let down by a poorly kept first room, a weak breakfast and cold service"
+   },
+   "taj-lalit-bagh-udaipur": {
+    "video": "GolWu3lAwDA",
+    "published_at": "2026-11-07",
+    "takeaway": "Verified Flip-Flop Traveller Score: 90/100 • Breakfast Score: 6/10 • Modern and colourful, with very good food and a better breakfast than its sister palace; it is 45 minutes from central Udaipur"
+   },
+   "terrass-hotel": {
+    "video": "RNOaYJak7tk"
+   },
+   "the-anam-cam-ranh": {
+    "video": "hvFK0IETGTE"
+   },
+   "the-apurva-kempinski-bali": {
+    "video": "9b0tND1R5ak"
+   },
+   "the-bernic-hotel-new-york-city": {
+    "video": "t_du7IgaAcY"
+   },
+   "the-ibiza-twiins": {
+    "video": "h8nFFt864Mo"
+   },
+   "the-leela-hyderabad": {
+    "video": "Ee2yduoKyw4",
+    "published_at": "2026-09-19",
+    "takeaway": "Verified Flip-Flop Traveller Score: 90/100 • Breakfast Score: 8/10 • The Library lounge, dinner at Adi and breakfast were the highlights; less of the usual Leela character elsewhere"
+   },
+   "the-myst-dong-khoi": {
+    "video": "xLZKXoSDwVM"
+   },
+   "the-standard-bangkok-mahanakhon": {
+    "video": "LxDQ0H9ekmE"
+   },
+   "the-westin-palace-milan": {
+    "video": "l4A4OXBA4KI"
+   },
+   "trs-yucatan-hotel": {
+    "video": "aLrQyIOzgJw"
+   },
+   "twa-hotel": {
+    "video": "h0NY-OCnm6c"
+   },
+   "umaid-bhawan-palace-jodhpur": {
+    "video": "fQO1O04KP7Q",
+    "published_at": "2026-10-01",
+    "takeaway": "Verified Flip-Flop Traveller Score: 78/100 • Breakfast Score: 8/10 • The palace has all the scale and history he hoped for, but a dirty carpet and uneven service let it down"
+   },
+   "voco-dubai-the-palm": {
+    "video": "X6CuhCb7LEc"
+   },
+   "voco-orchard-singapore": {
+    "video": "rt8WUOSK6oI"
+   },
+   "waldorf-astoria-riviera-maya": {
+    "video": "rlw-mQ2rS7A"
+   },
+   "zoetry-casa-del-mar-los-cabos": {
+    "video": "eWh1aYZ8nro"
+   }
+  }
+ },
+ "verdict": {
+  "The Flip-Flop Traveller": {
+   "jumana-bali-ungasan": "Pass",
+   "capella-bangkok": "Mixed"
   }
  }
 }

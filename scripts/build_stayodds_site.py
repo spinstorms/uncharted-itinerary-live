@@ -613,6 +613,9 @@ def _with_editorial_overlay(table: str, rows: list[dict[str, Any]], select: str)
     overlay = _load_json("editorial-overlay.json")
     if table == "youtube_reviews":
         wrong = (overlay.get("remove") or {}).get(table) or {}
+        verdict = overlay.get("verdict") or {}
+        rows = [({**r, "sentiment": verdict[r["creator_name"]][r["property_id"]]}
+                 if r.get("property_id") in (verdict.get(r.get("creator_name")) or {}) else r) for r in rows]
         return [r for r in rows if not any(v in str(r.get("source_url") or "") for v in wrong.get(r.get("property_id")) or [])]
     if table != "editorial_ratings" or select != "*":
         return rows
@@ -621,6 +624,10 @@ def _with_editorial_overlay(table: str, rows: list[dict[str, Any]], select: str)
         host = urlparse(str(r.get("source_url") or "")).netloc.lower().removeprefix("www.")
         return {(r["property_id"], host), (r["property_id"], str(r.get("source_name") or "").strip().lower())}
 
+    # a creator's score opens their own film of that hotel, not just their channel (Oliver, 2 Jan 2027)
+    films = overlay.get("films") or {}
+    rows = [({**r, "source_url": f"https://www.youtube.com/watch?v={f['video']}", **{k: f[k] for k in ("takeaway", "published_at") if f.get(k)}}
+             if (f := (films.get(r.get("source_name")) or {}).get(r.get("property_id"))) else r) for r in rows]
     have = {k for r in rows for k in keys(r)}
     out = list(rows)
     for r in (overlay.get("add") or {}).get(table) or []:
@@ -4317,7 +4324,8 @@ def main() -> None:
     import hashlib as _hl
     _sig = _hl.sha1(json.dumps([[h.get("id"), h.get("lat"), h.get("lng"), h.get("thumbnail"), h.get("overall"), h.get("scores"),
                                  h.get("name"), h.get("visitedByUs")] for h in directory]
-                                + [len(_APP_TABLES.get(t) or []) for t in ("editorial_ratings", "youtube_reviews", "first_hand_reviews")],
+                                + [len(_APP_TABLES.get(t) or []) for t in ("editorial_ratings", "youtube_reviews", "first_hand_reviews")]
+                                + [_load_json("editorial-overlay.json").get(k) for k in ("films", "verdict")],  # a new film or words: phones look again
                                 sort_keys=True, default=str).encode()).hexdigest()[:16]
     # (review counts are in the version too: a review taken away, like the unbacked Flip-Flop verdicts on 16 Dec,
     # has to reach the apps, and the hotel list alone didn't change)
