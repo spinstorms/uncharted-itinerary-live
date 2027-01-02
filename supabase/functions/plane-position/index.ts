@@ -14,8 +14,10 @@
 //   GET ?mode=number&flight=QF1    everything free about a number, shown as soon as it is typed (no date needed)
 //   -> { status: "found", airline, from, to, now: null | { ground, altM, kmh, at, type, reg, on, done, left, gateAt } }
 //      on: it is on the from-to leg (a number can have two: QF1 goes on from Singapore to London)
+//      toBy: "position" only when "to" is not the route list's airport but the one the plane is really flying to (leg.ts)
 
-import { callsOf, gateAt, historyOf, km, onRoute, planesOf, routeOf, split } from "../_shared/air.ts";
+import { callsOf, historyOf, km, onRoute, planesOf, routeOf, split } from "../_shared/air.ts";
+import { numberBody, othersOf } from "./leg.ts";
 import { planeByRoute } from "../_shared/byRoute.ts";
 import { facts } from "../_shared/onboard.ts";
 
@@ -50,16 +52,12 @@ async function saved(id: string, answer?: Said): Promise<Said | undefined> {
 async function number(flight: string): Promise<Response> {
   let busy = false;
   const [route, planes] = await Promise.all([routeOf(flight).catch(() => null), planesOf(flight, undefined, undefined, true).catch(() => { busy = true; return []; })]);
-  const p = (route && planes.find((x) => onRoute(x, route.from, route.to))) || planes[0] || null;
-  if (!route && !p) return json({ status: "none" });
-  const on = !!(p && route && onRoute(p, route.from, route.to));
-  return json({
-    status: "found", airline: route?.airline ?? null, from: route?.from ?? null, to: route?.to ?? null,
-    now: p ? {
-      ground: p.ground, altM: p.altM, kmh: p.kmh, at: p.at, type: p.type, reg: p.reg, lat: p.lat, lng: p.lng, on,
-      ...(on ? { done: Math.round(km(route!.from, p)), left: Math.round(km(p, route!.to)), gateAt: gateAt(p, route!.to) } : {}),
-    } : null, source: `${p?.by ?? "adsb.lol"}, adsbdb.com`,
-  }, 200, busy);
+  // the free route list can be out of date (UA 2202, 2 Jan 2027: it said Chicago to Newark, the plane was flying Chicago to
+  // Washington): when a plane is heard, our own list's legs from the same airport are checked against where it is (leg.ts)
+  const f = split(flight);
+  const others = route && f && planes.length ? await othersOf(f[0], f[1], route.from.code, route.to.code).catch(() => []) : [];
+  const body = numberBody(route, planes, others);
+  return body.status === "none" ? json(body) : json(body, 200, busy);
 }
 
 /** the few facts a watch shows (the lines and charts stay out: its memory is small) */
