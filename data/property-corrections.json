@@ -2133,16 +2133,22 @@
       "nuitee_hotel_id": "lp5b93a"
     },
     "hyatt-place-bangkok-sukhumvit": {
-      "nuitee_hotel_id": "lpb76cf"
+      "nuitee_hotel_id": "lpb76cf",
+      "hero_image_url": "https://static.cupid.travel/hotels/131353595.jpg",
+      "image_license_source": "nuitee_connect"
     },
     "hyatt-place-bangkok-sukhumvit-1": {
       "nuitee_hotel_id": "lp63fe6"
     },
     "nobis-hotel-stockholm": {
-      "nuitee_hotel_id": "lp56cfe"
+      "nuitee_hotel_id": "lp56cfe",
+      "hero_image_url": "https://static.cupid.travel/hotels/35955304.jpg",
+      "image_license_source": "nuitee_connect"
     },
     "stein-eriksen-lodge": {
-      "nuitee_hotel_id": "lp253b6"
+      "nuitee_hotel_id": "lp253b6",
+      "hero_image_url": "https://static.cupid.travel/hotels/226869047.jpg",
+      "image_license_source": "nuitee_connect"
     },
     "me-dubai": {
       "nuitee_hotel_id": "lp6554ba8e"
@@ -2154,7 +2160,9 @@
       "nuitee_hotel_id": "lp657d3919"
     },
     "palacio-principe-real": {
-      "nuitee_hotel_id": null
+      "nuitee_hotel_id": null,
+      "hero_image_url": "https://www.palacioprincipereal.com/media/palacio-principe-real-hotelamib6707.webp",
+      "image_license_source": "hotel_official_site"
     }
   },
   "property_facts": {

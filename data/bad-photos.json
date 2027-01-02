@@ -2,7 +2,11 @@
  "note": "Hotels whose saved photo shows the wrong place. The site uses the hotel's own LiteAPI gallery photo instead (data/hotel-gallery.json).",
  "ids": [
   "gajoen",
+  "hyatt-place-bangkok-sukhumvit",
   "macakizi-bodrum",
-  "moor-hall"
+  "moor-hall",
+  "nobis-hotel-stockholm",
+  "palacio-principe-real",
+  "stein-eriksen-lodge"
  ]
 }
