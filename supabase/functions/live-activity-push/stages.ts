@@ -226,6 +226,10 @@ export const sayEnd = (since: number, now: number) => now - since < HOUR || Math
  * landing time itself, the newest one known. Once that has passed with the plane still up: when "Landing now" has had its five minutes.
  */
 export function staleAt(row: Row, now: number): number {
+  // before it leaves that one redraw is at take-off: the card then shows the flight under way and no countdown standing at 0 (2 Jan 2027).
+  // The first push after take-off moves it on to the landing time
+  const dep = Date.parse(row.depart_at ?? "");
+  if (Number.isFinite(dep) && now < dep) return dep;
   const arr = Date.parse(row.arrive_at ?? ""), land = Number.isFinite(arr) ? arr : Date.parse(row.target_at);
   return land <= now && stageNow(row, now) === "air" ? num(row.state.heardUp) + 5 * MIN : land;
 }

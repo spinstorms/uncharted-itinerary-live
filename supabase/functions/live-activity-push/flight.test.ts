@@ -49,11 +49,14 @@ const test = (name: string, fn: () => Promise<void>) => Deno.test({ name, saniti
   const to = Deno.env.get("SAVE"); if (to) await Deno.writeTextFile(`${to}/${name.replace(/[^a-z0-9]+/gi, "-").slice(0, 60)}.json`, JSON.stringify({ name, apns: world.apns, fcm: world.fcm }));
 } });
 const LAND = (ARR - DEP) / MIN;
-/** no card, of today or tomorrow, says it is in the air once it is down; and the stale date, Apple's one drawing with no internet, is the landing time */
+/** no card, of today or tomorrow, says it is in the air once it is down; and the stale date, Apple's one drawing with no internet, is take-off before it leaves and the landing time after */
 function honest(m: number, p: Phone, down: number) {
   if (!p.shown) return;
   for (const app of ["shops", "next"] as const) if (clock.now >= down + 5 * MIN) assert(!/air|landing now|due/.test(p.says(app)), `${app} at ${m}: ${p.says(app)}`);
-  if (clock.now < swift(p.card.arriveAt)) assert(Math.abs(p.card.stale - swift(p.card.arriveAt)) < 1000, `stale at ${m}`);
+  // sent before it left: take-off, so a phone with no internet shows the flight under way; sent after: the landing time
+  const dep = p.card.departAt == null ? NaN : swift(p.card.departAt), sent = p.card.pushedAt == null ? NaN : swift(p.card.pushedAt);
+  const due = sent < dep ? dep : swift(p.card.arriveAt);
+  if (clock.now < swift(p.card.arriveAt) && Number.isFinite(sent)) assert(Math.abs(p.card.stale - due) < 1000, `stale at ${m}`);
 }
 
 test("S1 S5 S7 S11 a whole flight with news: every stage in turn, one alert for each thing, and gone an hour after landing", async () => {

@@ -62,8 +62,9 @@ test("when the card goes", () => {
   assert.equal(endsAt(row({ diverted: true, divertedAt: DEP, divertedTo: "OPO", facts: true }), DEP) - DEP, H);
   assert.equal(endsAt(row({ diverted: true, divertedAt: DEP, divertedTo: "OPO" }), DEP) - DEP, 4 * MIN);
 });
-test("out of date at the landing time, whatever it is now, and not before", () => {
-  for (const now of [DEP - 9 * H, DEP - 2 * H, DEP + H, ARR - 5 * MIN]) for (const shortStale of [true, false]) assert.equal(staleAt(row({ shortStale }), now), ARR);
+test("out of date at take-off before it leaves, then at the landing time, and not before", () => {
+  for (const now of [DEP - 9 * H, DEP - 2 * H, DEP - 1]) assert.equal(staleAt(row({}), now), DEP);
+  for (const now of [DEP, DEP + H, ARR - 5 * MIN]) for (const shortStale of [true, false]) assert.equal(staleAt(row({ shortStale }), now), ARR);
   assert.equal(staleAt(row({}, DEP, ARR + 25 * MIN), DEP + H), ARR + 25 * MIN);
   // heard up past its time: when "Landing now" is over
   assert.equal(staleAt(row({ phase: "air", heardUp: ARR + 2 * MIN }), ARR + 3 * MIN), ARR + 7 * MIN);
