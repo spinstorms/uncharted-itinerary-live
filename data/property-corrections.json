@@ -2169,6 +2169,11 @@
     "the-sanya-edition": {
       "hero_image_url": "https://static.cupid.travel/hotels/564071931.jpg",
       "image_license_source": "nuitee_connect"
+    },
+    "myconian-o": {
+      "nuitee_hotel_id": "lp65570690",
+      "hero_image_url": "https://www.omyconian.gr/wp-content/uploads/2025/07/O-by-Myconian_4047-scaled.jpg",
+      "image_license_source": "hotel_official_site"
     }
   },
   "property_facts": {
@@ -2554,6 +2559,10 @@
       "standout": "",
       "watch_out": "",
       "red_flag_tags": []
+    },
+    "myconian-o": {
+      "standout": "",
+      "watch_out": ""
     }
   },
   "first_hand_reviews": {
@@ -9759,6 +9768,12 @@
       "property_id": "the-londoner-hotel-macau",
       "partner_source": "nuitee_connect",
       "why": "the score of Londoner Grand next door, until the next check of this hotel itself"
+    },
+    {
+      "table": "licensed_guest_scores",
+      "property_id": "myconian-o",
+      "partner_source": "nuitee_connect",
+      "why": "the score of Myconian Ambassador, until the next check of this hotel itself"
     }
   ],
   "award_links": {
@@ -9791,6 +9806,7 @@
     "stein-eriksen-lodge",
     "me-dubai",
     "nekajui-ritz-carlton-reserve-costa-rica",
-    "the-londoner-hotel-macau"
+    "the-londoner-hotel-macau",
+    "myconian-o"
   ]
 }

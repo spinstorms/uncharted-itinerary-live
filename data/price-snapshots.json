@@ -27485,14 +27485,6 @@
       "sampleCheckin": "2027-06-20",
       "checkedAt": "2026-12-28"
     },
-    "myconian-o": {
-      "nightlyGbp": 225,
-      "label": "From £225/nt",
-      "currency": "GBP",
-      "source": "LiteAPI indicative price, later dates (closed or full in the next few months)",
-      "sampleCheckin": "2027-06-20",
-      "checkedAt": "2026-12-28"
-    },
     "santavenere": {
       "nightlyGbp": 565,
       "label": "From £565/nt",

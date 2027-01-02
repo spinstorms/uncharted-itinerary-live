@@ -2148,6 +2148,12 @@
       "url": "https://static.cupid.travel/hotels/564071931.jpg",
       "source": "liteapi",
       "note": "overview"
+    },
+    "myconian-o": {
+      "url": "https://www.omyconian.gr/wp-content/uploads/2025/07/O-by-Myconian_4047-scaled.jpg",
+      "source": "official",
+      "site": "https://www.omyconian.gr/",
+      "note": "hotel's official website (checked by eye)"
     }
   }
 }

@@ -108405,61 +108405,6 @@
   "waterMentions": [],
   "waterChecked": 2
  },
- "myconian-o": {
-  "fetched": "2026-12-01",
-  "provider": "LiteAPI (Nuitée)",
-  "reviewsInFeed": 122,
-  "quotes": [
-   {
-    "date": "2025-10-09",
-    "source": "Verified booking guest",
-    "score": 10.0,
-    "travellerType": "partner",
-    "headline": "",
-    "liked": "Top notch hotel. Beautiful facility and view. Only 15 min from Mykonos town.",
-    "disliked": "",
-    "language": "en"
-   },
-   {
-    "date": "2025-09-12",
-    "source": "Verified booking guest",
-    "score": 8.0,
-    "travellerType": "partner",
-    "headline": "",
-    "liked": "Absolutely one of the best hotels in Mykonos. Second time returning here and loved it even more. Hotel is 2 minute walk to Platis Gialos beach which is super nice. Efisia restaurant in the hotel is phenomenal and George’s bar makes amazing cocktails all day and well into the evening. Staff at the hotel are incredibly friendly and welcoming. Breakfast buffet is beyond anything i’ve seen in a hotel breakfast. Stayed in…",
-    "disliked": "",
-    "language": "en"
-   },
-   {
-    "date": "2025-09-09",
-    "source": "Verified booking guest",
-    "score": 10.0,
-    "travellerType": "partner",
-    "headline": "",
-    "liked": "Everything about this property from the moment you walk in was a five star experience. Very attentive staff, very polite and professional.",
-    "disliked": "",
-    "language": "en"
-   },
-   {
-    "date": "2025-09-02",
-    "source": "Verified booking guest",
-    "score": 10.0,
-    "travellerType": "partner",
-    "headline": "",
-    "liked": "Clean, comfy, modern room. Attentive staff. Amazing ocean and beach view",
-    "disliked": "",
-    "language": "en"
-   }
-  ],
-  "waterMentions": [
-   {
-    "date": "2023-07-11",
-    "source": "Verified booking guest",
-    "text": "The front desk manager yanked a bottle of water from my husband's hand in the lobby and said he got 2 already given to him in the room."
-   }
-  ],
-  "waterChecked": 2
- },
  "myconian-panoptis-escape": {
   "fetched": "2026-12-01",
   "provider": "LiteAPI (Nuitée)",

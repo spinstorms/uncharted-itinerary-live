@@ -2982,6 +2982,14 @@
    "checkedAt": "2027-01-01",
    "source": "The hotel's own website: lowest price a night for two"
   },
+  "myconian-o": {
+   "nightlyGbp": 488,
+   "checkin": "2027-06-07",
+   "exactDate": true,
+   "bookingUrl": "https://www.booking.com/hotel/gr/myconian-o.en-gb.html",
+   "checkedAt": "2027-01-02",
+   "source": "Booking.com price, 2 adults (middle of the weeks with a room)"
+  },
   "nala-maldives-by-jawakara": {
    "nightlyGbp": 714,
    "checkin": "2027-06-16",
