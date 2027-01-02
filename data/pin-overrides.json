@@ -1093,6 +1093,69 @@
     8.088362,
     98.297916
    ]
+  },
+  "melia-fuerteventura": {
+   "lat": 28.137073,
+   "lng": -14.245119,
+   "source": "openstreetmap (Paradisus by Meliá Fuerteventura), 40 m from the Booking.com pin, 13.7 km from the old pin, 2 Jan 2027",
+   "was": [
+    28.049508,
+    -14.343216
+   ]
+  },
+  "castel-monastero": {
+   "lat": 43.350899,
+   "lng": 11.560152,
+   "source": "openstreetmap (Castel Monastero, Monastero d'Ombrone, the address on the hotel's own site), 30 m from the Booking.com pin, 4.5 km from the old pin, 2 Jan 2027",
+   "was": [
+    43.34735,
+    11.50439
+   ]
+  },
+  "como-castello-del-nero": {
+   "lat": 43.552109,
+   "lng": 11.187805,
+   "source": "openstreetmap (Castello del Nero), 30 m from the Booking.com pin, 1.7 km from the old pin, 2 Jan 2027",
+   "was": [
+    43.56282,
+    11.1725
+   ]
+  },
+  "halekulani": {
+   "lat": 21.277971,
+   "lng": -157.831944,
+   "source": "openstreetmap (Halekulani, 2199 Kalia Road, the address on the hotel's own site), 10 m from the Wikidata pin, 150 m from the old pin, which was Halepuna next door, 2 Jan 2027",
+   "was": [
+    21.278125,
+    -157.830537
+   ]
+  },
+  "the-retreat-costa-rica-wellness-resort-spa": {
+   "lat": 9.9668,
+   "lng": -84.44138,
+   "source": "the hotel's own website, 20 m from openstreetmap, 2.1 km from the old pin, 2 Jan 2027",
+   "was": [
+    9.95633,
+    -84.42556
+   ]
+  },
+  "andaz-one-bangkok-by-hyatt": {
+   "lat": 13.727579,
+   "lng": 100.545491,
+   "source": "openstreetmap (Andaz, One Bangkok), 5 m from the Booking.com pin, 1.3 km from the old pin, 2 Jan 2027",
+   "was": [
+    13.7394504547119,
+    100.546493530273
+   ]
+  },
+  "domaine-de-primard-fontenille-collection": {
+   "lat": 48.911022,
+   "lng": 1.460514,
+   "source": "openstreetmap (Domaine de Primard), 110 m from the Booking.com pin, 1.6 km from the old pin, 2 Jan 2027",
+   "was": [
+    48.91917,
+    1.44311
+   ]
   }
  }
 }
