@@ -2142,8 +2142,8 @@
     },
     "nobis-hotel-stockholm": {
       "nuitee_hotel_id": "lp56cfe",
-      "hero_image_url": "https://static.cupid.travel/hotels/35955304.jpg",
-      "image_license_source": "nuitee_connect"
+      "hero_image_url": "https://nobis-2.imgix.net/Nobis%20Hotel%20Stockholm/Hotel/NobisStockholm_Enre_RachelPagen.jpg?auto=format%2Ccompress&crop=focalpoint&cs=srgb&fit=crop&fp-x=0.5&fp-y=0.5&h=1280&q=60&w=1920",
+      "image_license_source": "hotel_official_site"
     },
     "stein-eriksen-lodge": {
       "nuitee_hotel_id": "lp253b6",
@@ -2157,7 +2157,9 @@
       "nuitee_hotel_id": "lp65863f1b"
     },
     "the-londoner-hotel-macau": {
-      "nuitee_hotel_id": "lp657d3919"
+      "nuitee_hotel_id": "lp657d3919",
+      "hero_image_url": "https://static.cupid.travel/hotels/385685130.jpg",
+      "image_license_source": "nuitee_connect"
     },
     "palacio-principe-real": {
       "nuitee_hotel_id": null,

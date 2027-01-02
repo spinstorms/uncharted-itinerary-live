@@ -73946,23 +73946,11 @@
    "liteapiName": "Hyatt Place Bangkok Sukhumvit 1",
    "photos": [
     {
-     "u": "https://static.cupid.travel/hotels/ex_53087c79_z.jpg",
+     "u": "https://static.cupid.travel/hotels/ex_17ed2890_z.jpg",
      "c": "recepcion & lobby"
     },
     {
-     "u": "https://static.cupid.travel/hotels/ex_7b0296ac_z.jpg",
-     "c": "other"
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/ex_980878e8_z.jpg",
-     "c": "hotel room"
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/ex_8c4fbea4_z.jpg",
-     "c": "lounge"
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/ex_44d62a4f_z.jpg",
+     "u": "https://static.cupid.travel/hotels/ex_4a514900_z.jpg",
      "c": "hotel room"
     },
     {
@@ -73974,8 +73962,20 @@
      "c": "hotel room"
     },
     {
-     "u": "https://static.cupid.travel/hotels/ex_d6a8ec21_z.jpg",
-     "c": "lounge"
+     "u": "https://static.cupid.travel/hotels/ex_939b0fff_z.jpg",
+     "c": "dining"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_029e7580_z.jpg",
+     "c": "pool"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_3bfe2570_z.jpg",
+     "c": "activities & amenities"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_3f5e3718_z.jpg",
+     "c": "bathroom"
     }
    ]
   },
@@ -106565,6 +106565,10 @@
    "liteapiName": "Nobis Hotel Stockholm",
    "photos": [
     {
+     "u": "https://nobis-2.imgix.net/Nobis%20Hotel%20Stockholm/Hotel/NobisStockholm_Enre_RachelPagen.jpg?auto=format%2Ccompress&crop=focalpoint&cs=srgb&fit=crop&fp-x=0.5&fp-y=0.5&h=1280&q=60&w=1920",
+     "c": "entrance"
+    },
+    {
      "u": "https://static.cupid.travel/hotels/35955304.jpg",
      "c": ""
     },
@@ -106590,10 +106594,6 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/6787571.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/6787722.jpg",
      "c": ""
     }
    ]

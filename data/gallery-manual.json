@@ -4698,6 +4698,142 @@
         "u": "https://static.guestcentric.net/bin/81f31d5a3e814cf5/palacio-principe-real-imageLinkpalaciopr04701.jpg",
         "c": "bathroom"
       }
+    ],
+    "nobis-hotel-stockholm": [
+      {
+        "u": "https://nobis-2.imgix.net/Nobis%20Hotel%20Stockholm/Hotel/NobisStockholm_Enre_RachelPagen.jpg?auto=format%2Ccompress&crop=focalpoint&cs=srgb&fit=crop&fp-x=0.5&fp-y=0.5&h=1280&q=60&w=1920",
+        "c": "entrance"
+      },
+      {
+        "u": "https://static.cupid.travel/hotels/35955304.jpg",
+        "c": ""
+      },
+      {
+        "u": "https://static.cupid.travel/hotels/136180904.jpg",
+        "c": ""
+      },
+      {
+        "u": "https://static.cupid.travel/hotels/135362412.jpg",
+        "c": ""
+      },
+      {
+        "u": "https://static.cupid.travel/hotels/135362461.jpg",
+        "c": ""
+      },
+      {
+        "u": "https://static.cupid.travel/hotels/191541134.jpg",
+        "c": ""
+      },
+      {
+        "u": "https://static.cupid.travel/hotels/136180875.jpg",
+        "c": ""
+      },
+      {
+        "u": "https://static.cupid.travel/hotels/6787571.jpg",
+        "c": ""
+      }
+    ],
+    "the-londoner-hotel-macau": [
+      {
+        "u": "https://static.cupid.travel/hotels/385685130.jpg",
+        "c": "building"
+      },
+      {
+        "u": "https://static.cupid.travel/hotels/385685108.jpg",
+        "c": ""
+      },
+      {
+        "u": "https://static.cupid.travel/hotels/329582882.jpg",
+        "c": ""
+      },
+      {
+        "u": "https://static.cupid.travel/hotels/332746078.jpg",
+        "c": ""
+      },
+      {
+        "u": "https://static.cupid.travel/hotels/482700165.jpg",
+        "c": ""
+      },
+      {
+        "u": "https://static.cupid.travel/hotels/482704931.jpg",
+        "c": ""
+      },
+      {
+        "u": "https://static.cupid.travel/hotels/329781632.jpg",
+        "c": ""
+      },
+      {
+        "u": "https://static.cupid.travel/hotels/329582881.jpg",
+        "c": ""
+      }
+    ],
+    "hyatt-place-bangkok-sukhumvit": [
+      {
+        "u": "https://static.cupid.travel/hotels/131353595.jpg",
+        "c": "roof"
+      },
+      {
+        "u": "https://static.cupid.travel/hotels/133920431.jpg",
+        "c": "roof"
+      },
+      {
+        "u": "https://static.cupid.travel/hotels/163698320.jpg",
+        "c": "roof"
+      },
+      {
+        "u": "https://static.cupid.travel/hotels/133920395.jpg",
+        "c": "balance & terrace"
+      },
+      {
+        "u": "https://static.cupid.travel/hotels/133920354.jpg",
+        "c": "roof"
+      },
+      {
+        "u": "https://static.cupid.travel/hotels/131353168.jpg",
+        "c": "recepcion & lobby"
+      },
+      {
+        "u": "https://static.cupid.travel/hotels/133920428.jpg",
+        "c": "hotel room"
+      },
+      {
+        "u": "https://static.cupid.travel/hotels/131353210.jpg",
+        "c": "dining"
+      }
+    ],
+    "hyatt-place-bangkok-sukhumvit-1": [
+      {
+        "u": "https://static.cupid.travel/hotels/ex_17ed2890_z.jpg",
+        "c": "recepcion & lobby"
+      },
+      {
+        "u": "https://static.cupid.travel/hotels/ex_4a514900_z.jpg",
+        "c": "hotel room"
+      },
+      {
+        "u": "https://static.cupid.travel/hotels/ex_4624c398_z.jpg",
+        "c": "kitchen"
+      },
+      {
+        "u": "https://static.cupid.travel/hotels/ex_af46f556_z.jpg",
+        "c": "hotel room"
+      },
+      {
+        "u": "https://static.cupid.travel/hotels/ex_939b0fff_z.jpg",
+        "c": "dining"
+      },
+      {
+        "u": "https://static.cupid.travel/hotels/ex_029e7580_z.jpg",
+        "c": "pool"
+      },
+      {
+        "u": "https://static.cupid.travel/hotels/ex_3bfe2570_z.jpg",
+        "c": "activities & amenities"
+      },
+      {
+        "u": "https://static.cupid.travel/hotels/ex_3f5e3718_z.jpg",
+        "c": "bathroom"
+      }
     ]
   }
 }
