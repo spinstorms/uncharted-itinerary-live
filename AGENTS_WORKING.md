@@ -15,6 +15,8 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 ## Now
 
+- 2027-01-02 18:58 · Claude Code (Mac) "app main": NOW: orange menu bar and a stronger app button on stayodds.com, an app button on uncharteditinerary.com: assets/stayodds-light.css, assets/styles(.min).css, scripts/build_stayodds_domain.py (pill, theme colour), scripts/build_night.py (bar colour), the menu bar in every Uncharted page and its templates
+
 
 - 2027-01-02 14:45 · Claude Code (Mac) "Booking year prices helper": NOW: Myconian O's wrong listing (its rows, photos and prices in the data files), year prices for hotels with 0 to 25 weeks (data/price-*.json, data/booking-prices.json), then ten map pins (data/pin-overrides.json)
 - 2027-01-02 14:25 · Claude Code (Mac) "Booking year prices helper": DONE, released: real Booking prices for 453 hotels that had 26 to 40 weeks (338 charts fuller), and a daylight photo for The Sanya EDITION
