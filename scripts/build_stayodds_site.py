@@ -653,6 +653,30 @@ def awards_as_on_site(rows: list[dict[str, Any]], directory: list[dict[str, Any]
     return rows + extra
 
 
+def press_as_on_site(rows: list[dict[str, Any]], directory: list[dict[str, Any]], table: str, kept: set[str]) -> list[dict[str, Any]]:
+    """The same for critics and films (2 Jan 2027): the ones a merged duplicate brought were on the website and never in the apps,
+    so those hotels had another score in the apps. Sites found in the browser are left out: the apps read those by themselves."""
+    critics = table == "editorial_ratings"
+    have = {(r.get("property_id"), r.get("source_url")) for r in rows}
+    extra = []
+    for h in directory:
+        pid = h.get("id")
+        if pid not in kept:
+            continue
+        own = {c["sourceUrl"] for c in _extra_critics(pid)} if critics else set()
+        for a in h.get("editorialRatings" if critics else "youtubeReviews") or []:
+            url = a.get("sourceUrl")
+            if not url or url in own or (pid, url) in have:
+                continue
+            have.add((pid, url))
+            row = {"id": f"site-{pid}-{len(extra)}", "property_id": pid, "source_url": url, "takeaway": a.get("takeaway"),
+                   "published_at": a.get("publishedAt"), "verified_at": a.get("verifiedAt")}
+            row.update({"source_name": a.get("sourceName"), "raw_score": a.get("rawScore"), "normalized_100": a.get("normalized100")} if critics
+                       else {"creator_name": a.get("creatorName"), "sentiment": a.get("sentiment")})
+            extra.append(row)
+    return rows + extra
+
+
 def sb_get_all(sb_url: str, key: str, table: str, select: str = "*") -> list[dict[str, Any]]:
     rows = _sb_get_all_cached(sb_url, key, table, select)
     if table == "editorial_ratings":
@@ -668,7 +692,7 @@ def sb_get_all(sb_url: str, key: str, table: str, select: str = "*") -> list[dic
         _po = _load_json("pin-overrides.json").get("hotels") or {}
         if _po:
             rows = [({**r, "lat": _po[r["id"]]["lat"], "lng": _po[r["id"]]["lng"]} if r.get("id") in _po else r) for r in rows]
-    if select == "*" and table in ("official_awards", "licensed_guest_scores"):
+    if select == "*" and table in ("official_awards", "licensed_guest_scores", "editorial_ratings"):
         # rows that belong to another hotel, and Forbes pages that moved (data/property-corrections.json, 29 Dec 2026):
         # left out here, for the site and the apps; the database is not touched
         _pc = _load_json("property-corrections.json") or {}
@@ -4366,6 +4390,8 @@ def main() -> None:
                 _APP_TABLES[_t] = [r for r in _APP_TABLES[_t] if r.get("property_id") in _site_ids]
         # 29 Dec 2026: the awards of a duplicate that was merged into its hotel are on the site, and were cut off the apps
         _APP_TABLES["official_awards"] = awards_as_on_site(_APP_TABLES["official_awards"], directory)
+        for _t in ("editorial_ratings", "youtube_reviews"):
+            _APP_TABLES[_t] = press_as_on_site(_APP_TABLES[_t], directory, _t, set((corr.get("merge") or {}).values()))
         # Oliver 25 Dec 2026: a corrected stay (e.g. The Sebali's full video in place of its Short) reaches the apps too
         _APP_TABLES["first_hand_reviews"] = [_corr("first_hand_reviews", r, r["property_id"]) for r in _APP_TABLES["first_hand_reviews"]]
         _APP_TABLES["property_facts"] = [_corr("property_facts", r, r["property_id"]) for r in _APP_TABLES["property_facts"]]

@@ -181000,6 +181000,123 @@
      "c": ""
     }
    ]
+  },
+  "hyatt-centric-city-centre-kuala-lumpur": {
+   "src": "liteapi",
+   "liteapiId": "lp6579e85d",
+   "liteapiName": "Hyatt Centric City Centre Kuala Lumpur",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/12666603-720195351.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/12666603-720195304.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/12666603-720196211.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/12666603-720195617.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/12666603-720196235.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/12666603-720195502.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/12666603-720195845.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/12666603-720195397.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "hyatt-house-paris-charles-de-gaulle-airport": {
+   "src": "liteapi",
+   "liteapiId": "lp6554d1f8",
+   "liteapiName": "Hyatt House Paris Charles de Gaulle Airport",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/ex_c77337c2_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_b1ca44e8_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_62e42796_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_3a5a5d57_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_0e7043f5_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_fdcd9edd_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_01bf0ae6_z.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/ex_c6565d58_z.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "la-siesta-premium-hang-be": {
+   "src": "liteapi",
+   "liteapiId": "lp7b8b2",
+   "liteapiName": "La Siesta Premium Hang Be",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/196606279.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/214873556.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/214884770.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/196336319.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/214871870.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/192448217.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/199260578.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/577693655.jpg",
+     "c": ""
+    }
+   ]
   }
  }
 }

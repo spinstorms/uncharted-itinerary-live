@@ -14,11 +14,12 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 6. Lines older than 12 hours with no commit from that session can be treated as finished.
 
 ## Now
+- 2027-01-02 19:45 · Claude Code (Mac) "app main": DONE, files free: three hotels from the Flip-Flop Traveller's films (Hyatt Centric Kuala Lumpur, Hyatt House Paris CDG, La Siesta Premium Hang Be), his score off Coral Bay, critics and films of merged duplicates in the app tables, built data files; no Supabase read or write
 
 - 2027-01-02 18:58 · Claude Code (Mac) "app main": DONE, files free: orange menu bar and a stronger app button on stayodds.com, an app button on uncharteditinerary.com: assets/stayodds-light.css, assets/styles(.min).css, scripts/build_stayodds_domain.py (pill, theme colour), scripts/build_night.py (bar colour), the menu bar in every Uncharted page and its templates
 
 
-- 2027-01-02 14:45 · Claude Code (Mac) "Booking year prices helper": NOW: Myconian O's wrong listing (its rows, photos and prices in the data files), year prices for hotels with 0 to 25 weeks (data/price-*.json, data/booking-prices.json), then ten map pins (data/pin-overrides.json)
+- 2027-01-02 14:45 · Claude Code (Mac) "Booking year prices helper": DONE, released. Myconian O has its own listing, photos and price (4e09a7bd), seven map pins corrected (7f169d25, data/pin-overrides.json), and real Booking prices for 230 more hotels found by name (7f475d90, f979e795, e4cd2079, b381495f and the last one).
 - 2027-01-02 14:25 · Claude Code (Mac) "Booking year prices helper": DONE, released: real Booking prices for 453 hotels that had 26 to 40 weeks (338 charts fuller), and a daylight photo for The Sanya EDITION
 - 2027-01-02 08:10 · Claude Code (Mac) "Booking year prices helper": DONE, released: 8 hotels with a wrong LiteAPI listing (data/property-corrections.json and their rows, photos and prices), Phuket Marriott pin, covers of The Londoner, Nobis and Hyatt Place Sukhumvit 1 (data/gallery-manual.json), Street View points, year prices for hotels with 16 to 25 weeks
 

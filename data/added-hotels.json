@@ -1805,6 +1805,63 @@
    "visited_by_founder": false,
    "created_at": "2027-01-01T16:05:00+00:00",
    "updated_at": "2027-01-01T16:05:00+00:00"
+  },
+  {
+   "id": "hyatt-centric-city-centre-kuala-lumpur",
+   "name": "Hyatt Centric City Centre Kuala Lumpur",
+   "brand": "Hyatt Centric",
+   "city": "Kuala Lumpur",
+   "country": "Malaysia",
+   "region": "Asia",
+   "lat": 3.15326,
+   "lng": 101.70804,
+   "google_place_id": null,
+   "nuitee_hotel_id": "lp6579e85d",
+   "hero_image_url": "assets/thumbs/hyatt-centric-city-centre-kuala-lumpur.webp",
+   "image_license_source": "nuitee_connect",
+   "price_tier": "£100–£120/night",
+   "tier": "global_directory",
+   "visited_by_founder": false,
+   "created_at": "2027-01-02T19:30:00+00:00",
+   "updated_at": "2027-01-02T19:30:00+00:00"
+  },
+  {
+   "id": "hyatt-house-paris-charles-de-gaulle-airport",
+   "name": "Hyatt House Paris Charles de Gaulle Airport",
+   "brand": "Hyatt House",
+   "city": "Roissy-en-France, Paris",
+   "country": "France",
+   "region": "Europe",
+   "lat": 48.98612,
+   "lng": 2.51025,
+   "google_place_id": null,
+   "nuitee_hotel_id": "lp6554d1f8",
+   "hero_image_url": "assets/thumbs/hyatt-house-paris-charles-de-gaulle-airport.webp",
+   "image_license_source": "nuitee_connect",
+   "price_tier": "£80–£100/night",
+   "tier": "global_directory",
+   "visited_by_founder": false,
+   "created_at": "2027-01-02T19:30:00+00:00",
+   "updated_at": "2027-01-02T19:30:00+00:00"
+  },
+  {
+   "id": "la-siesta-premium-hang-be",
+   "name": "La Siesta Premium Hang Be",
+   "brand": "",
+   "city": "Hanoi",
+   "country": "Vietnam",
+   "region": "Asia",
+   "lat": 21.0331,
+   "lng": 105.85397,
+   "google_place_id": null,
+   "nuitee_hotel_id": "lp7b8b2",
+   "hero_image_url": "assets/thumbs/la-siesta-premium-hang-be.webp",
+   "image_license_source": "nuitee_connect",
+   "price_tier": "£80–£165/night",
+   "tier": "global_directory",
+   "visited_by_founder": false,
+   "created_at": "2027-01-02T19:30:00+00:00",
+   "updated_at": "2027-01-02T19:30:00+00:00"
   }
  ],
  "property_facts": [
@@ -3517,6 +3574,60 @@
    "transfer_logistics": "",
    "source_note": "Booking.com hotel page, 1 Jan 2027",
    "verified_at": "2027-01-01T16:05:00+00:00"
+  },
+  {
+   "property_id": "hyatt-centric-city-centre-kuala-lumpur",
+   "standout": "Rooftop pool with city views • Walk to Bukit Bintang and KLCC",
+   "watch_out": "Open bathroom in some rooms • No sauna or steam room",
+   "beach_or_reef": "",
+   "pool_heating": "",
+   "red_flag_tags": [],
+   "renovation_year": null,
+   "renovations_extensions": null,
+   "nearby_construction": null,
+   "operating_status": null,
+   "status_source_note": null,
+   "status_source_url": null,
+   "status_verified_at": null,
+   "transfer_logistics": "",
+   "source_note": "Booking.com hotel page, 2 Jan 2027",
+   "verified_at": "2027-01-02T19:30:00+00:00"
+  },
+  {
+   "property_id": "hyatt-house-paris-charles-de-gaulle-airport",
+   "standout": "Big rooms with their own small kitchen • Indoor pool • Good breakfast",
+   "watch_out": "An airport hotel: you need the shuttle or a car • Guests give the value 8 out of 10",
+   "beach_or_reef": "",
+   "pool_heating": "",
+   "red_flag_tags": [],
+   "renovation_year": null,
+   "renovations_extensions": null,
+   "nearby_construction": null,
+   "operating_status": null,
+   "status_source_note": null,
+   "status_source_url": null,
+   "status_verified_at": null,
+   "transfer_logistics": "",
+   "source_note": "Booking.com hotel page, 2 Jan 2027",
+   "verified_at": "2027-01-02T19:30:00+00:00"
+  },
+  {
+   "property_id": "la-siesta-premium-hang-be",
+   "standout": "Old Quarter, a short walk from Hoan Kiem Lake • Rooftop bar • Excellent staff",
+   "watch_out": "The cheapest rooms have no window • On a street that is closed to cars at times",
+   "beach_or_reef": "",
+   "pool_heating": "",
+   "red_flag_tags": [],
+   "renovation_year": null,
+   "renovations_extensions": null,
+   "nearby_construction": null,
+   "operating_status": null,
+   "status_source_note": null,
+   "status_source_url": null,
+   "status_verified_at": null,
+   "transfer_logistics": "",
+   "source_note": "Booking.com hotel page, 2 Jan 2027",
+   "verified_at": "2027-01-02T19:30:00+00:00"
   }
  ],
  "booking_links": [
@@ -5598,6 +5709,83 @@
    "mobile_allowed": true,
    "url": "https://stayodds.com/stayodds/the-vineyard-country-house/",
    "updated_at": "2027-01-01T16:05:00+00:00"
+  },
+  {
+   "id": "ef522745-d150-552f-bd14-fd8b132cad60",
+   "property_id": "hyatt-centric-city-centre-kuala-lumpur",
+   "channel_type": "ota_affiliate",
+   "partner_name": "Booking.com",
+   "perks_summary": "",
+   "priority": 1,
+   "mobile_allowed": false,
+   "url": "https://www.booking.com/hotel/my/hyatt-centric-city-centre-kuala-lumpur.en-gb.html",
+   "updated_at": "2027-01-02T19:30:00+00:00"
+  },
+  {
+   "id": "f6031b3f-9f37-577b-96d1-64d5993122d6",
+   "property_id": "hyatt-centric-city-centre-kuala-lumpur",
+   "channel_type": "direct_brand",
+   "partner_name": "StayOdds Web Rates",
+   "perks_summary": "Compare live rates & verified reviews on StayOdds.com",
+   "priority": 2,
+   "mobile_allowed": true,
+   "url": "https://stayodds.com/stayodds/hyatt-centric-city-centre-kuala-lumpur/",
+   "updated_at": "2027-01-02T19:30:00+00:00"
+  },
+  {
+   "id": "b02017bc-7e55-57f3-8dcb-f01150d5fa97",
+   "property_id": "hyatt-house-paris-charles-de-gaulle-airport",
+   "channel_type": "ota_affiliate",
+   "partner_name": "Booking.com",
+   "perks_summary": "",
+   "priority": 1,
+   "mobile_allowed": false,
+   "url": "https://www.booking.com/hotel/fr/hyatt-house-paris-charles-de-gaulle-airport.en-gb.html",
+   "updated_at": "2027-01-02T19:30:00+00:00"
+  },
+  {
+   "id": "00b01fd0-5dcc-5f52-a34e-37d0466b0ec9",
+   "property_id": "hyatt-house-paris-charles-de-gaulle-airport",
+   "channel_type": "direct_brand",
+   "partner_name": "StayOdds Web Rates",
+   "perks_summary": "Compare live rates & verified reviews on StayOdds.com",
+   "priority": 2,
+   "mobile_allowed": true,
+   "url": "https://stayodds.com/stayodds/hyatt-house-paris-charles-de-gaulle-airport/",
+   "updated_at": "2027-01-02T19:30:00+00:00"
+  },
+  {
+   "id": "707c625b-920e-514e-a5e9-6246b170ca83",
+   "property_id": "la-siesta-premium-hang-be",
+   "channel_type": "ota_affiliate",
+   "partner_name": "Booking.com",
+   "perks_summary": "",
+   "priority": 1,
+   "mobile_allowed": false,
+   "url": "https://www.booking.com/hotel/vn/la-siesta-classic-hang-be.en-gb.html",
+   "updated_at": "2027-01-02T19:30:00+00:00"
+  },
+  {
+   "id": "ff8d013c-3c15-5bb7-b67b-14ea408199f1",
+   "property_id": "la-siesta-premium-hang-be",
+   "channel_type": "direct_brand",
+   "partner_name": "StayOdds Web Rates",
+   "perks_summary": "Compare live rates & verified reviews on StayOdds.com",
+   "priority": 2,
+   "mobile_allowed": true,
+   "url": "https://stayodds.com/stayodds/la-siesta-premium-hang-be/",
+   "updated_at": "2027-01-02T19:30:00+00:00"
+  },
+  {
+   "id": "ccefbb9d-7658-5f6e-a0a1-4648f96fae22",
+   "property_id": "caravelle-hotel",
+   "channel_type": "ota_affiliate",
+   "partner_name": "Booking.com",
+   "perks_summary": "",
+   "priority": 1,
+   "mobile_allowed": false,
+   "url": "https://www.booking.com/hotel/vn/caravelle.en-gb.html",
+   "updated_at": "2027-01-02T19:30:00+00:00"
   }
  ],
  "licensed_guest_scores": [
@@ -6656,6 +6844,50 @@
    "normalized_100": 95,
    "review_count": 580,
    "verified_at": "2027-01-01T16:05:00+00:00"
+  },
+  {
+   "id": "b24a54d5-0c66-565d-975d-84341f3b271b",
+   "property_id": "hyatt-centric-city-centre-kuala-lumpur",
+   "partner_source": "nuitee_connect",
+   "attribution": "Verified Guest Score",
+   "rating": 9.1,
+   "scale": 10.0,
+   "normalized_100": 91,
+   "review_count": 1412,
+   "verified_at": "2027-01-02T19:30:00+00:00"
+  },
+  {
+   "id": "77675a7d-429d-535d-9e47-930c4b06d99a",
+   "property_id": "hyatt-house-paris-charles-de-gaulle-airport",
+   "partner_source": "nuitee_connect",
+   "attribution": "Verified Guest Score",
+   "rating": 7.8,
+   "scale": 10.0,
+   "normalized_100": 78,
+   "review_count": 1884,
+   "verified_at": "2027-01-02T19:30:00+00:00"
+  },
+  {
+   "id": "134d6d79-9d26-5674-960c-d8f3873ae1bc",
+   "property_id": "la-siesta-premium-hang-be",
+   "partner_source": "nuitee_connect",
+   "attribution": "Verified Guest Score",
+   "rating": 9.5,
+   "scale": 10.0,
+   "normalized_100": 95,
+   "review_count": 624,
+   "verified_at": "2027-01-02T19:30:00+00:00"
+  },
+  {
+   "id": "39be6780-0504-5fe1-8600-717a363cacd1",
+   "property_id": "caravelle-hotel",
+   "partner_source": "nuitee_connect",
+   "attribution": "Verified Guest Score",
+   "rating": 9.0,
+   "scale": 10.0,
+   "normalized_100": 90,
+   "review_count": 1849,
+   "verified_at": "2027-01-02T19:30:00+00:00"
   }
  ],
  "youtube_reviews": [
@@ -7988,6 +8220,96 @@
    "source_url": "https://www.youtube.com/watch?v=vgRr5YCtNsE",
    "takeaway": "Video: \"Our Stay at Colton House Hotel\"",
    "verified_at": "2027-01-01T19:00:00+00:00"
+  },
+  {
+   "creator_name": "Wander-Wonder-Winder",
+   "id": "c8b45164-ca5f-5168-b0c1-26c56df4f656",
+   "property_id": "hyatt-centric-city-centre-kuala-lumpur",
+   "published_at": null,
+   "sentiment": "Review",
+   "source_url": "https://www.youtube.com/watch?v=o30P3ypX3xM",
+   "takeaway": "Video: \"Hyatt Centric Kuala Lumpur | Newest Hyatt in the city | High floor King Room with Balcony\"",
+   "verified_at": "2027-01-02T19:30:00+00:00"
+  },
+  {
+   "creator_name": "Wiktoria Wanders",
+   "id": "9a2600da-14da-5ed1-940c-37700df48283",
+   "property_id": "hyatt-centric-city-centre-kuala-lumpur",
+   "published_at": null,
+   "sentiment": "Review",
+   "source_url": "https://www.youtube.com/watch?v=C62tCz2lhns",
+   "takeaway": "Video: \"Why Is This 5-Star Hotel So Cheap? | Testing Hyatt Centric\"",
+   "verified_at": "2027-01-02T19:30:00+00:00"
+  },
+  {
+   "creator_name": "IH Aviation and Travel",
+   "id": "ed02699e-2650-5fcb-bff3-da5a3490dc54",
+   "property_id": "hyatt-centric-city-centre-kuala-lumpur",
+   "published_at": null,
+   "sentiment": "Review",
+   "source_url": "https://www.youtube.com/watch?v=4YuxRGyAKmA",
+   "takeaway": "Video: \"Hyatt Centric City Centre Kuala Lumpur - Full Tour & Review\"",
+   "verified_at": "2027-01-02T19:30:00+00:00"
+  },
+  {
+   "creator_name": "Crash Course Hotels",
+   "id": "a3381510-7ce5-58a4-8261-91f7eabc9e9b",
+   "property_id": "hyatt-centric-city-centre-kuala-lumpur",
+   "published_at": null,
+   "sentiment": "Review",
+   "source_url": "https://www.youtube.com/watch?v=yUUV3xyoSGs",
+   "takeaway": "Video: \"Hyatt Centric Kuala Lumpur City Centre Review | Balcony Views, Infinity Pool & KLCC Walkability\"",
+   "verified_at": "2027-01-02T19:30:00+00:00"
+  },
+  {
+   "creator_name": "Living The Vacation Life",
+   "id": "a5150aca-9957-5dbd-b138-a6a80f9300c5",
+   "property_id": "hyatt-house-paris-charles-de-gaulle-airport",
+   "published_at": null,
+   "sentiment": "Review",
+   "source_url": "https://www.youtube.com/watch?v=uqnlg5Z8RXo",
+   "takeaway": "Video: \"Hyatt House Paris Charles de Gaulle Airport Review\"",
+   "verified_at": "2027-01-02T19:30:00+00:00"
+  },
+  {
+   "creator_name": "Koool Finds 酷发现",
+   "id": "5dbdc17c-2ac3-5fda-bc14-435537e9a427",
+   "property_id": "hyatt-house-paris-charles-de-gaulle-airport",
+   "published_at": null,
+   "sentiment": "Review",
+   "source_url": "https://www.youtube.com/watch?v=GjmrvvWkGWo",
+   "takeaway": "Video: \"Hyatt House Paris Charles de Gaulle Airport: Luxury, Comfort, and Convenience\"",
+   "verified_at": "2027-01-02T19:30:00+00:00"
+  },
+  {
+   "creator_name": "Best Hotel Review Channel",
+   "id": "408bddf2-c4f1-505b-af45-a32a2bc42cd4",
+   "property_id": "la-siesta-premium-hang-be",
+   "published_at": null,
+   "sentiment": "Review",
+   "source_url": "https://www.youtube.com/watch?v=eIENIq8UKbU",
+   "takeaway": "Video: \"Find Out Why THIS Hotel Was the Best Bang for your Buck in Vietnam!\"",
+   "verified_at": "2027-01-02T19:30:00+00:00"
+  },
+  {
+   "creator_name": "Hippo Cat",
+   "id": "9ff06a6b-9640-50e8-8435-ebeec2164636",
+   "property_id": "la-siesta-premium-hang-be",
+   "published_at": null,
+   "sentiment": "Review",
+   "source_url": "https://www.youtube.com/watch?v=_S5TsXiyJM4",
+   "takeaway": "Video: \"We Stayed At Vietnam Top TripAdvisor Reviewed Hotel! La Siesta Premium Hang Be Hanoi\"",
+   "verified_at": "2027-01-02T19:30:00+00:00"
+  },
+  {
+   "creator_name": "Jason Rowe",
+   "id": "62093684-6e98-5170-9567-c2f47cb57150",
+   "property_id": "la-siesta-premium-hang-be",
+   "published_at": null,
+   "sentiment": "Review",
+   "source_url": "https://www.youtube.com/watch?v=kUPWsoRfrwA",
+   "takeaway": "Video: \"La Siesta Premium Hang Be Hotel\"",
+   "verified_at": "2027-01-02T19:30:00+00:00"
   }
  ],
  "editorial_ratings": [
@@ -8606,6 +8928,28 @@
    "source_url": "https://www.oyster.com/killarney/hotels/the-ross/",
    "takeaway": "Oyster likes the central spot, colourful decor, lively bar and use of its sister hotel's pool and spa, but notes some rooms hear the street and bar.",
    "verified_at": "2027-01-01T19:00:00+00:00"
+  },
+  {
+   "id": "cf00d6d5-6cf6-5157-8d0f-60a2d5c58ed6",
+   "normalized_100": 93,
+   "property_id": "la-siesta-premium-hang-be",
+   "published_at": "2021-07-22T11:30:46+00:00",
+   "raw_score": "93/100",
+   "source_name": "The Flip-Flop Traveller",
+   "source_url": "https://www.youtube.com/watch?v=gbeiYelWLN4",
+   "takeaway": "Flip-Flop Traveller score: 93/100 • Best: Old Quarter location, like-new rooms and outstanding value. • Worst: The pedestrian-only streets around it are hard for anyone with mobility issues. • from his YouTube channel",
+   "verified_at": "2027-01-02T19:30:00+00:00"
+  },
+  {
+   "id": "1ae39e00-59ea-540d-844b-566d01379bad",
+   "normalized_100": null,
+   "property_id": "hyatt-centric-city-centre-kuala-lumpur",
+   "published_at": "2026-02-17T00:00:00+00:00",
+   "raw_score": "Review",
+   "source_name": "Live and Let's Fly",
+   "source_url": "https://liveandletsfly.com/hyatt-centric-kuala-lumpur-review/",
+   "takeaway": "Live and Let's Fly likes the fair price, central spot, spacious room and balcony, but finds the bathroom too open and misses a sauna or steam room.",
+   "verified_at": "2027-01-02T19:30:00+00:00"
   }
  ]
 }

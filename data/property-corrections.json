@@ -9774,6 +9774,12 @@
       "property_id": "myconian-o",
       "partner_source": "nuitee_connect",
       "why": "the score of Myconian Ambassador, until the next check of this hotel itself"
+    },
+    {
+      "table": "editorial_ratings",
+      "property_id": "coral-bay-resort-phu-quoc",
+      "source_name": "The Flip-Flop Traveller",
+      "why": "His map pins Nam Nghi Coral Peninsula (83/100, its Rock Bar, slow dinner) as Coral Bay by mistake: his film of Nam Nghi ends with the same 83/100. Nam Nghi has been closed since May 2023."
     }
   ],
   "award_links": {

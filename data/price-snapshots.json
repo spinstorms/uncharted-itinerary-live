@@ -28772,6 +28772,30 @@
       "source": "LiteAPI indicative price (middle of the sample dates with a room)",
       "sampleCheckin": "2027-02-10",
       "checkedAt": "2027-01-01"
+    },
+    "hyatt-centric-city-centre-kuala-lumpur": {
+      "nightlyGbp": 100,
+      "label": "From £100/nt",
+      "currency": "GBP",
+      "source": "Booking.com lowest room, average of 2 nights, 2 adults",
+      "sampleCheckin": "2027-03-10",
+      "checkedAt": "2027-01-02"
+    },
+    "hyatt-house-paris-charles-de-gaulle-airport": {
+      "nightlyGbp": 85,
+      "label": "From £85/nt",
+      "currency": "GBP",
+      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
+      "sampleCheckin": "2027-02-10",
+      "checkedAt": "2027-01-02"
+    },
+    "la-siesta-premium-hang-be": {
+      "nightlyGbp": 85,
+      "label": "From £85/nt",
+      "currency": "GBP",
+      "source": "LiteAPI indicative price (middle of the sample dates with a room)",
+      "sampleCheckin": "2027-02-10",
+      "checkedAt": "2027-01-02"
     }
   }
 }

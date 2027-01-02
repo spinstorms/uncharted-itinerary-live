@@ -27,7 +27,8 @@ def no_placeholder(weeks: dict) -> dict:
     vals = [c[0] for c in weeks.values()]
     for v in {v for v in vals if vals.count(v) >= 5}:
         rest = [x for x in vals if x != v]
-        if len(rest) >= 5 and v >= 4 * st.median(rest):
+        low = [x for x in vals if x < v]  # later in the year the false figures outnumber the real ones: look at the cheaper weeks alone
+        if (len(rest) >= 5 and v >= 4 * st.median(rest)) or (len(low) >= 15 and v >= 7 * st.median(low)):
             weeks = {w: c for w, c in weeks.items() if c[0] < v}
     return weeks
 
