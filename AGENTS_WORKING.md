@@ -15,6 +15,8 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 ## Now
 
+- 2027-01-02 11:40 · Claude Code (Mac) "app main": NOW: daily flight prices: scripts/flight_prices.py, .github/workflows/flight-prices.yml, data/flight-price-places.json, data/flight-prices/**, one line in publish-stayodds.yml, privacy/index.html
+
 - 2027-01-02 08:55 · Claude Code (Mac) "Booking year prices helper": NOW: year prices for hotels with 26 to 40 weeks (data/price-booking-weeks.json, data/price-year.json, data/price-own-site-weeks.json)
 - 2027-01-02 08:10 · Claude Code (Mac) "Booking year prices helper": DONE, released: 8 hotels with a wrong LiteAPI listing (data/property-corrections.json and their rows, photos and prices), Phuket Marriott pin, covers of The Londoner, Nobis and Hyatt Place Sukhumvit 1 (data/gallery-manual.json), Street View points, year prices for hotels with 16 to 25 weeks
 

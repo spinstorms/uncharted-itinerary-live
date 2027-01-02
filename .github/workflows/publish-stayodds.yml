@@ -14,6 +14,7 @@ on:
       - "data/app-flags.json"
       - "data/price-snapshots.json"
       - "data/price-year.json"
+      - "data/flight-prices/**"
       - "data/climate-year.json"
       - "data/climate-more.json"
       - "data/i18n-cache/**"
