@@ -1,0 +1,1 @@
+Radio names of flights heard in the air and the last day each was heard. Data: adsb.lol, ODbL 1.0 (opendatacommons.org/licenses/odbl). Written by .github/workflows/flight-seen.yml; only ever one commit.
