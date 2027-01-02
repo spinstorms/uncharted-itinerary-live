@@ -362,9 +362,9 @@
    ]
   },
   "gilpin-hotel-and-lake-house": {
-   "lat": 54.3419963,
-   "lng": -2.8815793,
-   "source": "openstreetmap+liteapi agree",
+   "lat": 54.3552661,
+   "lng": -2.8805494,
+   "source": "the hotel's own website map link; openstreetmap agrees (the earlier fix used the separate Lake House), 1.5 km from the old pin, 2 Jan 2027",
    "was": [
     54.354893,
     -2.880328
@@ -984,6 +984,105 @@
    "was": [
     42.904616,
     140.677359
+   ]
+  },
+  "sujan-jawai-india": {
+   "lat": 25.0169,
+   "lng": 73.1643,
+   "source": "the hotel's own Relais & Châteaux page, and openstreetmap marks a leopard camp at the same spot, 9.3 km from the old pin, 2 Jan 2027",
+   "was": [
+    25.09579,
+    73.195095
+   ]
+  },
+  "conrad-koh-samui": {
+   "lat": 9.4192,
+   "lng": 99.92963,
+   "source": "openstreetmap (Conrad Koh Samui), same street address as Booking.com, 220 m from its pin, 13.8 km from the old pin, 2 Jan 2027",
+   "was": [
+    9.5120168,
+    100.0135929
+   ]
+  },
+  "conrad-jiuzhaigou": {
+   "lat": 33.30666,
+   "lng": 103.81457,
+   "source": "openstreetmap (Conrad Jiuzhaigou), exactly the same name, 0.9 km from the old pin, 2 Jan 2027",
+   "was": [
+    33.31099,
+    103.823265
+   ]
+  },
+  "grand-hyatt-macau": {
+   "lat": 22.14875,
+   "lng": 113.56764,
+   "source": "openstreetmap (Grand Hyatt Macau), exactly the same name, 270 m from the Booking.com pin, 6.1 km from the old pin, 2 Jan 2027",
+   "was": [
+    22.198745,
+    113.543873
+   ]
+  },
+  "casa-velas": {
+   "lat": 20.6669133,
+   "lng": -105.2564514,
+   "source": "the hotel's own website map link; openstreetmap agrees, 3.6 km from the old pin, 2 Jan 2027",
+   "was": [
+    20.653407,
+    -105.2253316
+   ]
+  },
+  "la-torre-del-visco": {
+   "lat": 40.85845,
+   "lng": 0.07634,
+   "source": "openstreetmap (La Torre del Visco); the hotel's own website coordinates agree, 3.1 km from the old pin, 2 Jan 2027",
+   "was": [
+    40.84446,
+    0.10861
+   ]
+  },
+  "grootbos-private-nature-reserve": {
+   "lat": -34.543243,
+   "lng": 19.411929,
+   "source": "the hotel's own website coordinates, 2.7 km from the old pin, 2 Jan 2027",
+   "was": [
+    -34.533919,
+    19.4393209
+   ]
+  },
+  "domaine-de-locguenole": {
+   "lat": 47.769695,
+   "lng": -3.2823978,
+   "source": "the hotel's own website map link; openstreetmap agrees, 2.2 km from the old pin, 2 Jan 2027",
+   "was": [
+    47.77498,
+    -3.25472
+   ]
+  },
+  "grand-hyatt-mumbai-hotel-residences": {
+   "lat": 19.07749,
+   "lng": 72.85139,
+   "source": "openstreetmap (Grand Hyatt Mumbai), 80 m from the Booking.com pin, 1.7 km from the old pin, 2 Jan 2027",
+   "was": [
+    19.09254,
+    72.84868
+   ]
+  },
+  "como-le-montrachet": {
+   "lat": 46.94478,
+   "lng": 4.75396,
+   "source": "openstreetmap (Le Montrachet, Puligny-Montrachet), 120 m from the Booking.com pin, 1.7 km from the old pin, 2 Jan 2027",
+   "was": [
+    46.93719,
+    4.73508
+   ]
+  },
+  "so-maldives": {
+   "lat": 4.123173,
+   "lng": 73.481056,
+   "source": "Booking.com pin in Emboodhoo Lagoon, the place the hotel's own website gives; the old pin was on Embudu Village, another resort's island (openstreetmap), 5.5 km from the old pin, 2 Jan 2027",
+   "was": [
+    4.084127,
+    73.511988
    ]
   }
  }

@@ -15,7 +15,7 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 
 ## Now
 
-- 2027-01-02 04:25 · Claude Code (Mac) "Booking year prices helper": NOW: map pins of about 23 hotels (data/pin-overrides.json) and their prices (data/price-booking-weeks.json, data/price-year.json)
+- 2027-01-02 04:45 · Claude Code (Mac) "Booking year prices helper": DONE, released: 12 map pins corrected (data/pin-overrides.json), prices for 21 hotels whose pin was in doubt, Hotel Byblos from its own website, Bahia Vik (data/price-own-site-weeks.json, data/price-booking-weeks.json, data/price-year.json)
 
 - 2027-01-02 03:20 · Claude Code (Mac) "press emails": DONE, files free: one sentence on the guide (#flightlive) and its key in data/i18n-manual
 - 2027-01-02 01:55 · Claude Code (Mac) "press emails": DONE, files free: the stages of a flight on the guide: stayodds-src/guide/index.html, assets/app-page/guide-182/stage-*, a few keys in data/i18n-manual/*.json
