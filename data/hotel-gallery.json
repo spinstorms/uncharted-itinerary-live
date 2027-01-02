@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T08:56:39+00:00",
+ "updatedAt": "2027-01-02T06:01:08+00:00",
  "note": "LiteAPI (Nuitee) hotel photos, licensed for display with bookings. Max 8 per hotel.",
  "matchedByName": [],
  "hotels": {
@@ -736,6 +736,29 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/203793273.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "22-pieces": {
+   "src": "liteapi",
+   "liteapiId": "lpa85fb",
+   "liteapiName": "22 PIECES",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/359182080.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/122314248.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/120668246.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/122446502.jpg",
      "c": ""
     }
    ]
@@ -2341,6 +2364,41 @@
     }
    ]
   },
+  "agnus-unawatuna": {
+   "src": "liteapi",
+   "liteapiId": "lp191517",
+   "liteapiName": "Agnus Unawatuna",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/190643012.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/474619366.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/600708345.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/237280995.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/474625424.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/474619270.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/474619375.jpg",
+     "c": ""
+    }
+   ]
+  },
   "agua-caliente-resort-casino-spa-rancho-mirage": {
    "photos": [
     {
@@ -2870,6 +2928,37 @@
     }
    ]
   },
+  "aksari-resort-ubud": {
+   "src": "liteapi",
+   "liteapiId": "lp1f84d5",
+   "liteapiName": "Aksari Resort & Spa Ubud by Ini Vie Hospitality",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/496493212.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/249980321.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/496497712.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/496495548.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/496494335.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/496476626.jpg",
+     "c": ""
+    }
+   ]
+  },
   "aktiv-and-wellnesshotel-bergfried": {
    "src": "liteapi",
    "liteapiId": "lp21e50d",
@@ -3217,6 +3306,41 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/170509114.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "albergo-il-monastero": {
+   "src": "liteapi",
+   "liteapiId": "lp655b6e4d",
+   "liteapiName": "Albergo Il Monastero",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/58542734.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/59126448.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/172965602.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/502044332.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/502044244.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/502044235.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/502044256.jpg",
      "c": ""
     }
    ]
@@ -4044,6 +4168,37 @@
     {
      "u": "https://alimatha.nakairesorts.com/data/1920/----Nakai-Resort-Maldive-Alimatha--Beach-bungalow--9--.jpg",
      "c": "beach"
+    }
+   ]
+  },
+  "allegro-hoi-an": {
+   "src": "liteapi",
+   "liteapiId": "lpc3cc8",
+   "liteapiName": "Allegro Hoi An . A Little Luxury Hotel & Spa",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/526017852.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/355979932.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/175723599.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/355971013.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/214739136.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/355970344.jpg",
+     "c": ""
     }
    ]
   },
@@ -7882,6 +8037,33 @@
     }
    ]
   },
+  "anantara-kalutara-resort": {
+   "src": "liteapi",
+   "liteapiId": "lp9006e",
+   "liteapiName": "Anantara Kalutara Resort",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/298457025.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/185039525.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/298457098.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/177744995.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/178173243.jpg",
+     "c": ""
+    }
+   ]
+  },
   "anantara-kihavah-maldives": {
    "src": "liteapi",
    "liteapiId": "lp5236e",
@@ -8190,6 +8372,41 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/580043976.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "anantara-peace-haven-tangalle-resort": {
+   "src": "liteapi",
+   "liteapiId": "lp80d4c",
+   "liteapiName": "Anantara Peace Haven Tangalle Resort",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/607591178.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/113821843.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/113819459.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/113820648.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/65697362.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/65697250.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/113826830.jpg",
      "c": ""
     }
    ]
@@ -10881,6 +11098,68 @@
     }
    ]
   },
+  "arakur-ushuaia-resort-and-spa": {
+   "src": "liteapi",
+   "liteapiId": "lp700df",
+   "liteapiName": "Arakur Ushuaia Resort & Spa",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/50930346.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/61092687.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/36398640.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/31127689.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/61092640.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/471525067.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "aranwa-cusco-boutique-hotel": {
+   "src": "liteapi",
+   "liteapiId": "lp5ad01",
+   "liteapiName": "Aranwa Cusco Boutique Hotel",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/220577783.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/220428340.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/42990316.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/348980526.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/43124658.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/220577810.jpg",
+     "c": ""
+    }
+   ]
+  },
   "araya-totoan": {
    "src": "liteapi",
    "liteapiId": "lp9a88c",
@@ -12579,6 +12858,41 @@
     }
    ]
   },
+  "atalaya-villas-nusa-penida": {
+   "src": "liteapi",
+   "liteapiId": "lp655d61a3",
+   "liteapiName": "Atalaya Villas Nusa Penida - Adults only",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/554268069.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/359396287.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/554257682.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/554273782.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/554284771.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/554282483.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/554275925.jpg",
+     "c": ""
+    }
+   ]
+  },
   "atami-izusan-karaku": {
    "src": "liteapi",
    "liteapiId": "lp656c45d4",
@@ -13160,6 +13474,37 @@
     }
    ]
   },
+  "auberge-j-a-moisan": {
+   "src": "liteapi",
+   "liteapiId": "lp656b4dcd",
+   "liteapiName": "Auberge J.A Moisan",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/338484235.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/338484237.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/338484232.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/338484521.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/338648168.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/425951497.jpg",
+     "c": ""
+    }
+   ]
+  },
   "auberge-la-feniere": {
    "src": "official",
    "photos": [
@@ -13602,6 +13947,41 @@
     }
    ]
   },
+  "avani-plus-khao-lak-resort": {
+   "src": "liteapi",
+   "liteapiId": "lp65577f7c",
+   "liteapiName": "Avani Plus Khao Lak Resort",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/530255789.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/327581681.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/342809677.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/342809631.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/342809687.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/342809664.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/342809682.jpg",
+     "c": ""
+    }
+   ]
+  },
   "avani-quy-nhon-resort": {
    "src": "liteapi",
    "liteapiId": "lp4fe35",
@@ -13637,6 +14017,29 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/249683546.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "avila-la-fonda-hotel": {
+   "src": "liteapi",
+   "liteapiId": "lp3b6b3",
+   "liteapiName": "Avila La Fonda Hotel",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/21510190.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/21509438.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/21509520.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/21509459.jpg",
      "c": ""
     }
    ]
@@ -15824,6 +16227,29 @@
     }
    ]
   },
+  "bara-hotel": {
+   "src": "liteapi",
+   "liteapiId": "lp655911dd",
+   "liteapiName": "BA'RA Hotel",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/463161876.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/586230573.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/463155058.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/519963713.jpg",
+     "c": ""
+    }
+   ]
+  },
   "barcelo-bavaro-palace": {
    "src": "liteapi",
    "liteapiId": "lp4b5b0",
@@ -16403,6 +16829,37 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/ex_11c0aa01_z.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "batty-langleys": {
+   "src": "liteapi",
+   "liteapiId": "lp8cbeb",
+   "liteapiName": "Batty Langley's",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/374504915.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/374489588.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/86719790.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/374481544.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/374474790.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/46013968.jpg",
      "c": ""
     }
    ]
@@ -17066,6 +17523,33 @@
     },
     {
      "u": "https://images.squarespace-cdn.com/content/v1/65b388ae1fb18442c5c91c5a/1789375547267-S9XY1EP7PETP8OKLZO20/unsplash-image-QGIJUqnEpCY.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "beehouse-dijiwa-ubud": {
+   "src": "liteapi",
+   "liteapiId": "lp209ff5",
+   "liteapiName": "Beehouse Dijiwa Ubud",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/210966985.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/311351745.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/210970722.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/210760501.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/210760606.jpg",
      "c": ""
     }
    ]
@@ -18890,6 +19374,33 @@
     }
    ]
   },
+  "bna-alter-museum": {
+   "src": "liteapi",
+   "liteapiId": "lp1f75fe",
+   "liteapiName": "BnA Alter Museum",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/195720823.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/195720833.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/255897486.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/296842092.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/296841803.jpg",
+     "c": ""
+    }
+   ]
+  },
   "bo-phut-resort": {
    "src": "liteapi",
    "liteapiId": "lp39256",
@@ -20663,6 +21174,37 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/483138507.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "brijrama-palace": {
+   "src": "liteapi",
+   "liteapiId": "lp90a22",
+   "liteapiName": "BrijRama Palace, Varanasi - By the Ganges",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/229515276.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/86031904.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/229516403.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/233935511.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/86024148.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/229517492.jpg",
      "c": ""
     }
    ]
@@ -31440,6 +31982,17 @@
     }
    ]
   },
+  "colton-house-hotel": {
+   "src": "liteapi",
+   "liteapiId": "lp65557c81",
+   "liteapiName": "Colton House Hotel",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/445360144.jpg",
+     "c": ""
+    }
+   ]
+  },
   "columns": {
    "src": "official",
    "photos": [
@@ -36123,6 +36676,68 @@
     }
    ]
   },
+  "dakota-glasgow": {
+   "src": "liteapi",
+   "liteapiId": "lp8d047",
+   "liteapiName": "Dakota Glasgow",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/69588287.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/298396214.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/69588744.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/69594593.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/69588644.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "dakota-manchester": {
+   "src": "liteapi",
+   "liteapiId": "lp1c9fd2",
+   "liteapiName": "Dakota Manchester",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/203097454.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/172307523.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/203099849.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/203089120.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/203097422.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/203090195.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/203099796.jpg",
+     "c": ""
+    }
+   ]
+  },
   "danieli-venezia-a-four-seasons-hotel": {
    "src": "liteapi",
    "liteapiId": "lp22763",
@@ -36677,6 +37292,33 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/345193030.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "daspan-house": {
+   "src": "liteapi",
+   "liteapiId": "lp655a83f9",
+   "liteapiName": "Daspan House",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/467502720.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/467502551.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/467502664.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/467502471.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/467502875.jpg",
      "c": ""
     }
    ]
@@ -40429,6 +41071,45 @@
     }
    ]
   },
+  "eightfold-urban-resort": {
+   "src": "liteapi",
+   "liteapiId": "lp655d7aea",
+   "liteapiName": "Eightfold Urban Resort",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/409566347.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/409564216.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/409566368.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/409566511.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/584330548.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/584330562.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/409566203.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/425750084.jpg",
+     "c": ""
+    }
+   ]
+  },
   "eilert-smith-hotel": {
    "src": "liteapi",
    "liteapiId": "lp1c58d5",
@@ -41720,6 +42401,45 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/ex_4c44cdcd_z.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "emporium-hotel-south-bank": {
+   "src": "liteapi",
+   "liteapiId": "lpe174a",
+   "liteapiName": "Emporium Hotel South Bank",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/165155149.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/483851800.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/160943449.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/483856247.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/605562832.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/605562822.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/165155150.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/313428666.jpg",
      "c": ""
     }
    ]
@@ -47139,6 +47859,41 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/262818823.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "forte-kochi": {
+   "src": "liteapi",
+   "liteapiId": "lpd7178",
+   "liteapiName": "Forte Kochi",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/138998754.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/138998265.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/138998727.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/137438556.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/371909570.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/138998733.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/138998024.jpg",
      "c": ""
     }
    ]
@@ -54925,6 +55680,37 @@
     }
    ]
   },
+  "golden-temple-retreat": {
+   "src": "liteapi",
+   "liteapiId": "lp9fef0",
+   "liteapiName": "Golden Temple Retreat",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/174012132.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/91978250.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/189238675.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/156675302.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/492471301.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/173935189.jpg",
+     "c": ""
+    }
+   ]
+  },
   "golden-well-hotel-prague": {
    "src": "liteapi",
    "liteapiId": "lp3b186",
@@ -59807,6 +60593,29 @@
     }
    ]
   },
+  "harveys-point": {
+   "src": "liteapi",
+   "liteapiId": "lp55317",
+   "liteapiName": "Harvey's Point",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/152184655.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/461485328.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/38293465.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/461506076.jpg",
+     "c": ""
+    }
+   ]
+  },
   "hassler-roma": {
    "src": "liteapi",
    "liteapiId": "lpaab61",
@@ -63830,6 +64639,45 @@
     }
    ]
   },
+  "hotel-boutique-casona-del-colegio": {
+   "src": "liteapi",
+   "liteapiId": "lp1b2b88",
+   "liteapiName": "Hotel Boutique Casona del Colegio",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/184364758.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/177262849.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/184365163.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/215117075.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/184365134.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/184364629.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/184367008.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/184365104.jpg",
+     "c": ""
+    }
+   ]
+  },
   "hotel-breitenburg": {
    "src": "liteapi",
    "liteapiId": "lp655756b4",
@@ -64909,6 +65757,41 @@
     }
    ]
   },
+  "hotel-colline-de-france": {
+   "src": "liteapi",
+   "liteapiId": "lpd729c",
+   "liteapiName": "Hotel Colline de France",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/302369668.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/217218548.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/365042771.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/491631561.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/587207148.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/579745276.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/233181330.jpg",
+     "c": ""
+    }
+   ]
+  },
   "hotel-colonnade-coral-gables-autograph-collection": {
    "src": "liteapi",
    "liteapiId": "lp1c2d1",
@@ -65914,6 +66797,41 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/ex_bcf002d9_z.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "hotel-desertica": {
+   "src": "liteapi",
+   "liteapiId": "lpf5da5",
+   "liteapiName": "Hotel Desertica",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/173783477.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/154808838.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/172957157.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/173783562.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/172956458.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/154808822.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/154808793.jpg",
      "c": ""
     }
    ]
@@ -67876,6 +68794,37 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/315722204.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "hotel-kanazawa-zoushi": {
+   "src": "liteapi",
+   "liteapiId": "lp655764a8",
+   "liteapiName": "Hotel Kanazawa Zoushi",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/319665975.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/319666065.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/319681140.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/362951607.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/319681091.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/319666129.jpg",
      "c": ""
     }
    ]
@@ -70890,6 +71839,25 @@
     }
    ]
   },
+  "hotel-ritta-hoppner": {
+   "src": "liteapi",
+   "liteapiId": "lpa4f1e",
+   "liteapiName": "Hotel Ritta Höppner",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/264535641.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/490149862.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/483531320.jpg",
+     "c": ""
+    }
+   ]
+  },
   "hotel-riu-atoll": {
    "src": "liteapi",
    "liteapiId": "lp1ceaf7",
@@ -71276,6 +72244,17 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/ex_9b4dbe6c_z.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "hotel-san-fernando": {
+   "src": "liteapi",
+   "liteapiId": "lpa8229",
+   "liteapiName": "Hotel San Fernando",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/463502525.jpg",
      "c": ""
     }
    ]
@@ -73166,6 +74145,41 @@
     }
    ]
   },
+  "hunters-country-house": {
+   "src": "liteapi",
+   "liteapiId": "lp6a4f1",
+   "liteapiName": "Hunter's Country House",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/129739012.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/462361707.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/517342327.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/462361462.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/36027821.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/35972602.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/129748251.jpg",
+     "c": ""
+    }
+   ]
+  },
   "hurawalhi-island-resort": {
    "src": "liteapi",
    "liteapiId": "lp93e1c",
@@ -73902,9 +74916,7 @@
    ]
   },
   "hyatt-place-bangkok-sukhumvit": {
-   "src": "liteapi",
-   "liteapiId": "lpb76cf",
-   "liteapiName": "Hyatt Place Bangkok Sukhumvit 24",
+   "src": "official",
    "photos": [
     {
      "u": "https://static.cupid.travel/hotels/131353595.jpg",
@@ -73941,9 +74953,7 @@
    ]
   },
   "hyatt-place-bangkok-sukhumvit-1": {
-   "src": "liteapi",
-   "liteapiId": "lp63fe6",
-   "liteapiName": "Hyatt Place Bangkok Sukhumvit 1",
+   "src": "official",
    "photos": [
     {
      "u": "https://static.cupid.travel/hotels/ex_17ed2890_z.jpg",
@@ -78636,6 +79646,41 @@
     }
    ]
   },
+  "iroriyado-hidaya": {
+   "src": "liteapi",
+   "liteapiId": "lp6583b6d9",
+   "liteapiName": "Iroriyado Hidaya",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/454254568.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/462365903.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/462366815.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/462367502.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/457391696.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/454254808.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/457389811.jpg",
+     "c": ""
+    }
+   ]
+  },
   "ishara-masai-mara": {
    "src": "official",
    "photos": [
@@ -78959,6 +80004,37 @@
    "src": "liteapi",
    "liteapiId": "lp2f410",
    "liteapiName": "ITC Maratha Mumbai, a Luxury Collection Hotel, Mumbai"
+  },
+  "itc-windsor": {
+   "src": "liteapi",
+   "liteapiId": "lp19d8d",
+   "liteapiName": "ITC Windsor, a Luxury Collection Hotel, Bengaluru",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/469196136.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/469196310.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/469196215.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/469196183.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/469196256.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/469196147.jpg",
+     "c": ""
+    }
+   ]
   },
   "izumo-hotel-the-cliff": {
    "src": "liteapi",
@@ -82385,6 +83461,33 @@
     }
    ]
   },
+  "kaamala-resort-ubud": {
+   "src": "liteapi",
+   "liteapiId": "lp6554f436",
+   "liteapiName": "Kaamala Resort & Spa Ubud by Ini Vie Hospitality",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/506718982.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/506726686.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/506719269.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/622533570.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/506726608.jpg",
+     "c": ""
+    }
+   ]
+  },
   "kagi-maldives-spa-island": {
    "src": "liteapi",
    "liteapiId": "lp65558426",
@@ -83485,6 +84588,33 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/239650155.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "kelapa-retreat-and-spa": {
+   "src": "liteapi",
+   "liteapiId": "lp58f91",
+   "liteapiName": "Kelapa Retreat and Spa",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/117748309.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/554368140.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/117750060.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/235318425.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/554366623.jpg",
      "c": ""
     }
    ]
@@ -84892,6 +86022,41 @@
     }
    ]
   },
+  "knockendarroch-hotel": {
+   "src": "liteapi",
+   "liteapiId": "lp43b9b",
+   "liteapiName": "Knockendarroch Hotel",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/48765560.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/43566221.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/472779340.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/43566375.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/472779473.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/95573337.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/472779496.jpg",
+     "c": ""
+    }
+   ]
+  },
   "koenigshof-a-luxury-collection-hotel-munich": {
    "src": "liteapi",
    "liteapiId": "lp656c3cd8",
@@ -85111,6 +86276,37 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/80209178.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "komaneka-at-bisma-ubud": {
+   "src": "liteapi",
+   "liteapiId": "lp50181",
+   "liteapiName": "Komaneka at Bisma Ubud",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/18176258.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/51108090.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/18176276.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/18176240.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/301230928.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/301230813.jpg",
      "c": ""
     }
    ]
@@ -93551,6 +94747,37 @@
     }
    ]
   },
+  "lina-boutique-villas-and-spa": {
+   "src": "liteapi",
+   "liteapiId": "lp656d7202",
+   "liteapiName": "Lina Boutique Villas and Spa",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/597161184.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/597161741.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/501236805.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/597161747.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/540163214.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/554046879.jpg",
+     "c": ""
+    }
+   ]
+  },
   "lindner-hotel-prague-castle": {
    "src": "booking",
    "photos": [
@@ -93799,6 +95026,37 @@
     {
      "u": "https://static.cupid.travel/hotels/ex_bb54aede_z.jpg",
      "c": "hotel room"
+    }
+   ]
+  },
+  "little-riverside-hoi-an": {
+   "src": "liteapi",
+   "liteapiId": "lpdc250",
+   "liteapiName": "Little Riverside Hoi An . A Luxury Hotel & Spa",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/439295971.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/158151192.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/355973287.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/355980630.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/406702455.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/158300883.jpg",
+     "c": ""
     }
    ]
   },
@@ -97142,6 +98400,41 @@
     }
    ]
   },
+  "mana-eco-retreat": {
+   "src": "liteapi",
+   "liteapiId": "lp6558533f",
+   "liteapiName": "Mana Eco Retreat",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/373484682.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/278582988.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/423956606.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/375991017.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/178375265.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/278570657.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/351268729.jpg",
+     "c": ""
+    }
+   ]
+  },
   "manami-resort": {
    "src": "liteapi",
    "liteapiId": "lp656d35c3",
@@ -100399,6 +101692,41 @@
     }
    ]
   },
+  "maui-palms": {
+   "src": "liteapi",
+   "liteapiId": "lp53d5e",
+   "liteapiName": "Maui Palms",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/84794942.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/84800870.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/151904749.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/476522756.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/84801010.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/84795053.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/84825491.jpg",
+     "c": ""
+    }
+   ]
+  },
   "mauna-kea-beach-hotel-hawaii": {
    "src": "liteapi",
    "liteapiId": "lp1f459",
@@ -101525,6 +102853,37 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/515829291.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "meritel-hanoi": {
+   "src": "liteapi",
+   "liteapiId": "lp655831c4",
+   "liteapiName": "Meritel Hanoi",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/397907838.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/453504797.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/397907874.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/385438113.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/385438125.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/408745552.jpg",
      "c": ""
     }
    ]
@@ -102929,6 +104288,37 @@
     }
    ]
   },
+  "mondrian-hong-kong": {
+   "src": "liteapi",
+   "liteapiId": "lp38aed",
+   "liteapiName": "Mondrian Hong Kong",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/530372043.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/10588287-ec49441c.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/518500129.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/530372051.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/10588287-bab4ce99.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/10588287-61d9ad9e.jpg",
+     "c": ""
+    }
+   ]
+  },
   "monsieur-george": {
    "src": "liteapi",
    "liteapiId": "lp396001",
@@ -103923,6 +105313,45 @@
     }
    ]
   },
+  "moxy-tokyo-kinshicho": {
+   "src": "liteapi",
+   "liteapiId": "lpb7911",
+   "liteapiName": "MOXY Tokyo Kinshicho",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/600557346.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/600557343.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/600557322.jpg",
+     "c": "building"
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/600557292.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/600557288.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/459585500.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/600557396.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/600557358.jpg",
+     "c": ""
+    }
+   ]
+  },
   "moxy-troms": {
    "src": "official",
    "photos": [
@@ -104228,6 +105657,37 @@
    "src": "liteapi",
    "liteapiId": "lp673eb",
    "liteapiName": "Mulia Villas"
+  },
+  "munduk-moding-plantation-nature-resort": {
+   "src": "liteapi",
+   "liteapiId": "lp61c20",
+   "liteapiName": "Munduk Moding Plantation Nature Resort",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/593514989.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/593101483.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/593101484.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/556483991.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/593514992.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/556483181.jpg",
+     "c": ""
+    }
+   ]
   },
   "museum-hotel-cappadocia": {
    "src": "michelin",
@@ -104618,6 +106078,33 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/622490105.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "na-nirand-romantic-boutique-resort": {
+   "src": "liteapi",
+   "liteapiId": "lp9b11e",
+   "liteapiName": "Na Nirand Romantic Boutique Resort",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/154405279.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/502820565.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/154059053.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/85005028.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/81861584.jpg",
      "c": ""
     }
    ]
@@ -106560,9 +108047,7 @@
    ]
   },
   "nobis-hotel-stockholm": {
-   "src": "liteapi",
-   "liteapiId": "lp56cfe",
-   "liteapiName": "Nobis Hotel Stockholm",
+   "src": "official",
    "photos": [
     {
      "u": "https://nobis-2.imgix.net/Nobis%20Hotel%20Stockholm/Hotel/NobisStockholm_Enre_RachelPagen.jpg?auto=format%2Ccompress&crop=focalpoint&cs=srgb&fit=crop&fp-x=0.5&fp-y=0.5&h=1280&q=60&w=1920",
@@ -106898,6 +108383,41 @@
     }
    ]
   },
+  "noelle": {
+   "src": "liteapi",
+   "liteapiId": "lpb5fc3",
+   "liteapiName": "Noelle",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/471555094.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/471555059.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/471555119.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/471555084.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/471555086.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/471555147.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/471555054.jpg",
+     "c": ""
+    }
+   ]
+  },
   "noku-maldives": {
    "src": "liteapi",
    "liteapiId": "lp42751",
@@ -107206,6 +108726,45 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/ex_23e8a329_z.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "noordin-mews": {
+   "src": "liteapi",
+   "liteapiId": "lp6ae19",
+   "liteapiName": "Noordin Mews",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/124129616.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/123787096.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/575559696.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/124487955.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/123787108.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/575559710.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/124128739.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/575559778.jpg",
      "c": ""
     }
    ]
@@ -110749,6 +112308,37 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/ex_0b9b39c1_z.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "padma-resort-ubud": {
+   "src": "liteapi",
+   "liteapiId": "lp800d7",
+   "liteapiName": "Padma Resort Ubud",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/526872472.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/526884332.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/526883826.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/225689290.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/526873007.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/526872346.jpg",
      "c": ""
     }
    ]
@@ -118186,6 +119776,17 @@
     }
    ]
   },
+  "puerta-del-cielo-hotel-origen-bacalar": {
+   "src": "liteapi",
+   "liteapiId": "lp77005",
+   "liteapiName": "Puerta del Cielo Hotel Origen Bacalar - Adults Only",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/392343640.jpg",
+     "c": ""
+    }
+   ]
+  },
   "pug-seal-allan-poe": {
    "src": "liteapi",
    "liteapiId": "lp89388",
@@ -120902,6 +122503,41 @@
     }
    ]
   },
+  "ratan-vilas": {
+   "src": "liteapi",
+   "liteapiId": "lp1df647",
+   "liteapiName": "Ratan Vilas, Jodhpur",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/190640416.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/190643678.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/31139826.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/31139810.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/190642710.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/123474898.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/190640650.jpg",
+     "c": ""
+    }
+   ]
+  },
   "raya-heritage": {
    "src": "liteapi",
    "liteapiId": "lpd4448",
@@ -122033,6 +123669,17 @@
     }
    ]
   },
+  "riad-dar-bayane": {
+   "src": "liteapi",
+   "liteapiId": "lp656d3e15",
+   "liteapiName": "Riad Dar Bayane",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/618799931.jpg",
+     "c": ""
+    }
+   ]
+  },
   "riad-due": {
    "src": "liteapi",
    "liteapiId": "lp8e47c",
@@ -122188,6 +123835,37 @@
     }
    ]
   },
+  "riad-melhoun-and-spa": {
+   "src": "liteapi",
+   "liteapiId": "lp7d81f",
+   "liteapiName": "Riad Melhoun & Spa",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/317179773.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/441818860.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/441774721.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/318370267.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/596855580.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/441818882.jpg",
+     "c": ""
+    }
+   ]
+  },
   "riad-no-37": {
    "src": "official",
    "photos": [
@@ -122237,6 +123915,48 @@
     },
     {
      "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1462479.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "riad-noir-divoire": {
+   "src": "liteapi",
+   "liteapiId": "lp1934c4",
+   "liteapiName": "Riad Noir d'Ivoire",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/67604410.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/156509124.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/177354925.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/156512704.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/156512729.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/177376238.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "riad-olema-et-spa": {
+   "src": "liteapi",
+   "liteapiId": "lp7d867",
+   "liteapiName": "Riad Olema et Spa",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/79693276.jpg",
      "c": ""
     }
    ]
@@ -129927,6 +131647,37 @@
     }
    ]
   },
+  "sea-dance-resort": {
+   "src": "liteapi",
+   "liteapiId": "lp6dc52",
+   "liteapiName": "Sea Dance Resort",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/97596088.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/97605972.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/483377303.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/97606065.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/505492574.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/97596068.jpg",
+     "c": ""
+    }
+   ]
+  },
   "seaham-hall-hotel": {
    "src": "liteapi",
    "liteapiId": "lp657cc914",
@@ -132803,6 +134554,37 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/578146751.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "shore-amora-canggu": {
+   "src": "liteapi",
+   "liteapiId": "lp20c102",
+   "liteapiName": "Shore Amora Canggu",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/486700571.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/599472090.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/334494160.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/334494256.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/224635821.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/486701669.jpg",
      "c": ""
     }
    ]
@@ -139205,6 +140987,41 @@
     }
    ]
   },
+  "stellenbosch-manor": {
+   "src": "liteapi",
+   "liteapiId": "lp265147",
+   "liteapiName": "Stellenbosch Manor",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/187089674.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/187089598.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/383846168.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/187091447.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/187089649.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/187091461.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/187090140.jpg",
+     "c": ""
+    }
+   ]
+  },
   "sticky-rice-villas": {
    "src": "liteapi",
    "liteapiId": "lp75c39",
@@ -141646,6 +143463,41 @@
     }
    ]
   },
+  "taj-west-end": {
+   "src": "liteapi",
+   "liteapiId": "lp30702",
+   "liteapiName": "Taj West End, Bengaluru",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/384047275.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/384044983.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/545828906.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/384045800.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/352974664.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/384052219.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/545831131.jpg",
+     "c": ""
+    }
+   ]
+  },
   "takanawa-hanakohro": {
    "src": "official",
    "photos": [
@@ -141851,6 +143703,41 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/507495662.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "tandjung-sari-hotel": {
+   "src": "liteapi",
+   "liteapiId": "lp6b095",
+   "liteapiName": "Tandjung Sari Hotel",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/26158791.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/116290547.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/233439710.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/191734304.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/233439769.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/158600377.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/26158155.jpg",
      "c": ""
     }
    ]
@@ -142817,6 +144704,41 @@
     }
    ]
   },
+  "the-arca": {
+   "src": "liteapi",
+   "liteapiId": "lp6557951c",
+   "liteapiName": "the Arca",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/579858806.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/470015520.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/295862896.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/295738545.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/296145843.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/295863170.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/295867299.jpg",
+     "c": ""
+    }
+   ]
+  },
   "the-armstrong-hotel": {
    "src": "liteapi",
    "liteapiId": "lpbd482",
@@ -143205,6 +145127,17 @@
     }
    ]
   },
+  "the-barracks-hotel-sentosa": {
+   "src": "liteapi",
+   "liteapiId": "lp1fc61e",
+   "liteapiName": "The Barracks Hotel Sentosa by Far East Hospitality",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/232524223.jpg",
+     "c": ""
+    }
+   ]
+  },
   "the-battery": {
    "src": "michelin",
    "photos": [
@@ -143332,6 +145265,41 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/1639775-a1fd4cac.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "the-belle-rive-boutique-hotel": {
+   "src": "liteapi",
+   "liteapiId": "lpa7b56",
+   "liteapiName": "The Belle Rive Boutique Hotel",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/237631301.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/71284035.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/71284234.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/71284257.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/71284169.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/315496052.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/71283868.jpg",
      "c": ""
     }
    ]
@@ -143993,6 +145961,37 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/613394872.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "the-bristol-hotel": {
+   "src": "liteapi",
+   "liteapiId": "lp333b6",
+   "liteapiName": "The Bristol Hotel",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/305833142.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/87982604.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/458554738.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/387685195.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/337522110.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/56464567.jpg",
      "c": ""
     }
    ]
@@ -144771,6 +146770,33 @@
     {
      "u": "https://static.cupid.travel/hotels/ex_e48c14d0_z.jpg",
      "c": "building"
+    }
+   ]
+  },
+  "the-chandi-boutique-resort-and-spa": {
+   "src": "liteapi",
+   "liteapiId": "lp655d5a54",
+   "liteapiName": "The Chandi Boutique Resort & Spa",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/98014147.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/98009190.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/98009208.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/390644300.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/98009089.jpg",
+     "c": ""
     }
    ]
   },
@@ -145864,6 +147890,33 @@
     }
    ]
   },
+  "the-dairy-hotel-queenstown": {
+   "src": "liteapi",
+   "liteapiId": "lp44090",
+   "liteapiName": "The Dairy Hotel Queenstown, A Naumi Chapter",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/563571087.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/266152764.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/270272782.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/267226751.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/270272794.jpg",
+     "c": ""
+    }
+   ]
+  },
   "the-darling": {
    "src": "liteapi",
    "liteapiId": "lpac2ef",
@@ -146879,6 +148932,41 @@
     }
    ]
   },
+  "the-florance": {
+   "src": "liteapi",
+   "liteapiId": "lpe1dfc",
+   "liteapiName": "The Florance",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/143469340.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/143472953.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/143469302.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/143484547.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/143469331.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/143470136.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/143469377.jpg",
+     "c": ""
+    }
+   ]
+  },
   "the-florentin-by-althoff-collection": {
    "src": "liteapi",
    "liteapiId": "lp6588c0a4",
@@ -147304,6 +149392,17 @@
     }
    ]
   },
+  "the-great-george": {
+   "src": "liteapi",
+   "liteapiId": "lp37bb5",
+   "liteapiName": "The Great George",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/516776232.jpg",
+     "c": ""
+    }
+   ]
+  },
   "the-green-o": {
    "src": "official",
    "photos": [
@@ -147601,6 +149700,17 @@
     },
     {
      "u": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1525517.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "the-hawthorn-boutique-hotel": {
+   "src": "liteapi",
+   "liteapiId": "lp6558dd07",
+   "liteapiName": "The Hawthorn Boutique Hotel",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/407648926.jpg",
      "c": ""
     }
    ]
@@ -148578,6 +150688,41 @@
     }
    ]
   },
+  "the-inside-house": {
+   "src": "liteapi",
+   "liteapiId": "lpc4a48",
+   "liteapiName": "The Inside House",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/170154035.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/319788108.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/319787925.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/319787590.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/167660224.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/162912450.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/331475600.jpg",
+     "c": ""
+    }
+   ]
+  },
   "the-islington-hotel": {
    "src": "liteapi",
    "liteapiId": "lp66019",
@@ -149001,6 +151146,33 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/495478902.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "the-kayon-resort": {
+   "src": "liteapi",
+   "liteapiId": "lp71110",
+   "liteapiName": "The Kayon Resort",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/384502644.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/384503679.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/145882432.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/384502941.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/231734211.jpg",
      "c": ""
     }
    ]
@@ -150948,9 +153120,7 @@
    ]
   },
   "the-londoner-hotel-macau": {
-   "src": "liteapi",
-   "liteapiId": "lp657d3919",
-   "liteapiName": "The Londoner Hotel",
+   "src": "official",
    "photos": [
     {
      "u": "https://static.cupid.travel/hotels/385685130.jpg",
@@ -151177,6 +153347,41 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/53269777.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "the-machiya-hotel-takayama": {
+   "src": "liteapi",
+   "liteapiId": "lp655736a7",
+   "liteapiName": "THE MACHIYA HOTEL TAKAYAMA",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/309401785.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/334090398.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/334090232.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/335670827.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/334090518.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/334089418.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/334090393.jpg",
      "c": ""
     }
    ]
@@ -153423,6 +155628,29 @@
     }
    ]
   },
+  "the-old-mill-inn": {
+   "src": "liteapi",
+   "liteapiId": "lp4f800",
+   "liteapiName": "The Old Mill Inn",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/568791139.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/215038909.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/568791137.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/135365161.jpg",
+     "c": ""
+    }
+   ]
+  },
   "the-old-rectory": {
    "src": "liteapi",
    "liteapiId": "lp656af21f",
@@ -153692,6 +155920,29 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/502555354.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "the-oriental-jade-hotel": {
+   "src": "liteapi",
+   "liteapiId": "lp1e36ec",
+   "liteapiName": "The Oriental Jade Hotel",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/536983683.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/538394095.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/536977773.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/536975278.jpg",
      "c": ""
     }
    ]
@@ -155168,6 +157419,41 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/390673124.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "the-raeburn": {
+   "src": "liteapi",
+   "liteapiId": "lp6ee72",
+   "liteapiName": "The Raeburn",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/339798321.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/466595732.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/449071749.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/421460342.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/449071649.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/231870712.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/449071535.jpg",
      "c": ""
     }
    ]
@@ -159071,6 +161357,33 @@
     }
    ]
   },
+  "the-ross": {
+   "src": "liteapi",
+   "liteapiId": "lp41ea8",
+   "liteapiName": "The Ross",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/550012961.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/550013064.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/550013045.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/326385144.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/326385147.jpg",
+     "c": ""
+    }
+   ]
+  },
   "the-royal-crescent-hotel-and-spa": {
    "src": "liteapi",
    "liteapiId": "lp2c75a",
@@ -159584,6 +161897,37 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/487983775.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "the-sebali-resort": {
+   "src": "liteapi",
+   "liteapiId": "lp65590055",
+   "liteapiName": "The Sebali Resort",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/376231291.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/379093417.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/592240324.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/379093049.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/379093536.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/592236462.jpg",
      "c": ""
     }
    ]
@@ -160106,6 +162450,37 @@
     {
      "u": "https://static.cupid.travel/hotels/526416573.jpg",
      "c": "lounge"
+    }
+   ]
+  },
+  "the-social-house-nairobi": {
+   "src": "liteapi",
+   "liteapiId": "lp65546f10",
+   "liteapiName": "The Social House Nairobi, a Preferred Lifestyle Hotel",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/273799692.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/243094700.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/273806065.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/489216325.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/489215468.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/243102819.jpg",
+     "c": ""
     }
    ]
   },
@@ -163657,6 +166032,37 @@
     }
    ]
   },
+  "the-vineyard-country-house": {
+   "src": "liteapi",
+   "liteapiId": "lpa0eaa",
+   "liteapiName": "The Vineyard Country House",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/10381049.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/424541638.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/437340705.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/306012002.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/437343311.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/437338385.jpg",
+     "c": ""
+    }
+   ]
+  },
   "the-vineyard-hotel": {
    "src": "liteapi",
    "liteapiId": "lpafa2b",
@@ -164634,6 +167040,37 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/ex_b669e743_z.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "theanna-villa-and-spa-canggu": {
+   "src": "liteapi",
+   "liteapiId": "lp951e0",
+   "liteapiName": "Theanna Villa and Spa Canggu",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/81019253.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/79498243.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/75365637.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/86887437.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/81782739.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/499015234.jpg",
      "c": ""
     }
    ]
@@ -165845,6 +168282,45 @@
     }
    ]
   },
+  "toa-hotel-and-spa-zanzibar": {
+   "src": "liteapi",
+   "liteapiId": "lp6557a73c",
+   "liteapiName": "TOA Hotel & Spa Zanzibar",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/433834865.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/433834519.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/433839252.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/433838443.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/433833826.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/383424127.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/433841565.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/383276866.jpg",
+     "c": ""
+    }
+   ]
+  },
   "tobira-onsen-myojinkan": {
    "src": "liteapi",
    "liteapiId": "lpa77d2",
@@ -166706,6 +169182,45 @@
     }
    ]
   },
+  "treasury-on-collins": {
+   "src": "liteapi",
+   "liteapiId": "lp6db66",
+   "liteapiName": "Treasury on Collins Melbourne",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/120659792.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/195246633.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/104235131.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/144668209.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/18448415.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/149955589.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/120537197.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/30963688.jpg",
+     "c": ""
+    }
+   ]
+  },
   "treehotel": {
    "src": "official",
    "photos": [
@@ -167556,6 +170071,33 @@
     }
    ]
   },
+  "two-seasons-siem-reap-hotel": {
+   "src": "liteapi",
+   "liteapiId": "lp65589430",
+   "liteapiName": "Two Seasons Siem Reap Hotel",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/617635309.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/581460784.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/581460766.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/546424563.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/546424623.jpg",
+     "c": ""
+    }
+   ]
+  },
   "txai-resort": {
    "src": "liteapi",
    "liteapiId": "lp3d7a5",
@@ -167591,6 +170133,41 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/ex_077ad175_z.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "ubud-valley-boutique-resort": {
+   "src": "liteapi",
+   "liteapiId": "lpdd35e",
+   "liteapiName": "Ubud Valley Boutique Resort",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/153352909.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/240705342.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/407976197.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/189086501.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/289977648.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/190875739.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/240707871.jpg",
      "c": ""
     }
    ]
@@ -167747,6 +170324,41 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/ex_276e2e62_z.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "uma-sapna-seminyak": {
+   "src": "liteapi",
+   "liteapiId": "lp39c23",
+   "liteapiName": "Uma Sapna Seminyak",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/454009152.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/195729226.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/454009143.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/195729242.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/195729248.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/454008941.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/195729241.jpg",
      "c": ""
     }
    ]
@@ -168255,6 +170867,17 @@
     {
      "u": "https://static.cupid.travel/hotels/303055757.jpg",
      "c": "living_space"
+    }
+   ]
+  },
+  "van-der-stel-manor": {
+   "src": "liteapi",
+   "liteapiId": "lpae191",
+   "liteapiName": "Van der Stel Manor",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/298825721.jpg",
+     "c": ""
     }
    ]
   },
@@ -169684,6 +172307,17 @@
     }
    ]
   },
+  "villa-coloniale": {
+   "src": "liteapi",
+   "liteapiId": "lp58e99",
+   "liteapiName": "Villa Coloniale Schumacher, Adults Only",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/609028115.jpg",
+     "c": ""
+    }
+   ]
+  },
   "villa-contessa": {
    "src": "liteapi",
    "liteapiId": "lp176848",
@@ -169992,6 +172626,41 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/607337590.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "villa-del-lago": {
+   "src": "liteapi",
+   "liteapiId": "lp51b2a",
+   "liteapiName": "Villa Del Lago",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/277524426.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/31548960.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/31488631.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/17397446.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/204574037.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/17397471.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/229806520.jpg",
      "c": ""
     }
    ]
@@ -171769,6 +174438,45 @@
     {
      "u": "https://static.cupid.travel/hotels/545241350.jpg",
      "c": "bathroom"
+    }
+   ]
+  },
+  "viroths-hotel": {
+   "src": "liteapi",
+   "liteapiId": "lp82f6d",
+   "liteapiName": "Viroth's Hotel",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/597681988.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/592541746.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/592299190.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/589236859.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/579909287.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/592298305.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/592521283.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/592301635.jpg",
+     "c": ""
     }
    ]
   },
@@ -174785,6 +177493,37 @@
     }
    ]
   },
+  "wapa-di-ume-sidemen": {
+   "src": "liteapi",
+   "liteapiId": "lpcd0ee",
+   "liteapiName": "Wapa di Ume Sidemen",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/214855968.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/617217323.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/161373753.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/161373213.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/617213784.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/351735713.jpg",
+     "c": ""
+    }
+   ]
+  },
   "warehouse-by-the-stay": {
    "src": "liteapi",
    "liteapiId": "lpd84c0",
@@ -177160,6 +179899,72 @@
     }
    ]
   },
+  "yangshuo-li-river-resort": {
+   "src": "liteapi",
+   "liteapiId": "lpa4843",
+   "liteapiName": "Yangshuo Li River Resort",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/151332605.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/88980327.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/308765416.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/308786653.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/308773909.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/308754869.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/308743947.jpg",
+     "c": ""
+    }
+   ]
+  },
+  "yara-galle-fort": {
+   "src": "liteapi",
+   "liteapiId": "lpfabc9",
+   "liteapiName": "Yara Galle Fort",
+   "photos": [
+    {
+     "u": "https://static.cupid.travel/hotels/460048849.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/166730335.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/172416791.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/166730333.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/172413079.jpg",
+     "c": ""
+    },
+    {
+     "u": "https://static.cupid.travel/hotels/166730330.jpg",
+     "c": ""
+    }
+   ]
+  },
   "yotelair-singapore-changi": {
    "src": "booking",
    "photos": [
@@ -178194,2819 +180999,6 @@
     },
     {
      "u": "https://static.cupid.travel/hotels/414226710.jpg",
-     "c": ""
-    }
-   ]
-  },
-  "moxy-tokyo-kinshicho": {
-   "src": "liteapi",
-   "liteapiId": "lpb7911",
-   "liteapiName": "MOXY Tokyo Kinshicho",
-   "photos": [
-    {
-     "u": "https://static.cupid.travel/hotels/600557346.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/600557343.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/600557322.jpg",
-     "c": "building"
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/600557292.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/600557288.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/459585500.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/600557396.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/600557358.jpg",
-     "c": ""
-    }
-   ]
-  },
-  "yangshuo-li-river-resort": {
-   "src": "liteapi",
-   "liteapiId": "lpa4843",
-   "liteapiName": "Yangshuo Li River Resort",
-   "photos": [
-    {
-     "u": "https://static.cupid.travel/hotels/151332605.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/88980327.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/308765416.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/308786653.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/308773909.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/308754869.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/308743947.jpg",
-     "c": ""
-    }
-   ]
-  },
-  "mondrian-hong-kong": {
-   "src": "liteapi",
-   "liteapiId": "lp38aed",
-   "liteapiName": "Mondrian Hong Kong",
-   "photos": [
-    {
-     "u": "https://static.cupid.travel/hotels/530372043.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/10588287-ec49441c.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/518500129.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/530372051.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/10588287-bab4ce99.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/10588287-61d9ad9e.jpg",
-     "c": ""
-    }
-   ]
-  },
-  "the-arca": {
-   "src": "liteapi",
-   "liteapiId": "lp6557951c",
-   "liteapiName": "the Arca",
-   "photos": [
-    {
-     "u": "https://static.cupid.travel/hotels/579858806.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/470015520.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/295862896.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/295738545.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/296145843.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/295863170.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/295867299.jpg",
-     "c": ""
-    }
-   ]
-  },
-  "shore-amora-canggu": {
-   "src": "liteapi",
-   "liteapiId": "lp20c102",
-   "liteapiName": "Shore Amora Canggu",
-   "photos": [
-    {
-     "u": "https://static.cupid.travel/hotels/486700571.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/599472090.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/334494160.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/334494256.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/224635821.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/486701669.jpg",
-     "c": ""
-    }
-   ]
-  },
-  "the-sebali-resort": {
-   "src": "liteapi",
-   "liteapiId": "lp65590055",
-   "liteapiName": "The Sebali Resort",
-   "photos": [
-    {
-     "u": "https://static.cupid.travel/hotels/376231291.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/379093417.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/592240324.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/379093049.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/379093536.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/592236462.jpg",
-     "c": ""
-    }
-   ]
-  },
-  "kaamala-resort-ubud": {
-   "src": "liteapi",
-   "liteapiId": "lp6554f436",
-   "liteapiName": "Kaamala Resort & Spa Ubud by Ini Vie Hospitality",
-   "photos": [
-    {
-     "u": "https://static.cupid.travel/hotels/506718982.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/506726686.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/506719269.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/622533570.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/506726608.jpg",
-     "c": ""
-    }
-   ]
-  },
-  "padma-resort-ubud": {
-   "src": "liteapi",
-   "liteapiId": "lp800d7",
-   "liteapiName": "Padma Resort Ubud",
-   "photos": [
-    {
-     "u": "https://static.cupid.travel/hotels/526872472.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/526884332.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/526883826.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/225689290.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/526873007.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/526872346.jpg",
-     "c": ""
-    }
-   ]
-  },
-  "wapa-di-ume-sidemen": {
-   "src": "liteapi",
-   "liteapiId": "lpcd0ee",
-   "liteapiName": "Wapa di Ume Sidemen",
-   "photos": [
-    {
-     "u": "https://static.cupid.travel/hotels/214855968.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/617217323.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/161373753.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/161373213.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/617213784.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/351735713.jpg",
-     "c": ""
-    }
-   ]
-  },
-  "beehouse-dijiwa-ubud": {
-   "src": "liteapi",
-   "liteapiId": "lp209ff5",
-   "liteapiName": "Beehouse Dijiwa Ubud",
-   "photos": [
-    {
-     "u": "https://static.cupid.travel/hotels/210966985.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/311351745.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/210970722.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/210760501.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/210760606.jpg",
-     "c": ""
-    }
-   ]
-  },
-  "the-kayon-resort": {
-   "src": "liteapi",
-   "liteapiId": "lp71110",
-   "liteapiName": "The Kayon Resort",
-   "photos": [
-    {
-     "u": "https://static.cupid.travel/hotels/384502644.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/384503679.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/145882432.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/384502941.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/231734211.jpg",
-     "c": ""
-    }
-   ]
-  },
-  "aksari-resort-ubud": {
-   "src": "liteapi",
-   "liteapiId": "lp1f84d5",
-   "liteapiName": "Aksari Resort & Spa Ubud by Ini Vie Hospitality",
-   "photos": [
-    {
-     "u": "https://static.cupid.travel/hotels/496493212.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/249980321.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/496497712.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/496495548.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/496494335.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/496476626.jpg",
-     "c": ""
-    }
-   ]
-  },
-  "atalaya-villas-nusa-penida": {
-   "src": "liteapi",
-   "liteapiId": "lp655d61a3",
-   "liteapiName": "Atalaya Villas Nusa Penida - Adults only",
-   "photos": [
-    {
-     "u": "https://static.cupid.travel/hotels/554268069.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/359396287.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/554257682.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/554273782.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/554284771.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/554282483.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/554275925.jpg",
-     "c": ""
-    }
-   ]
-  },
-  "ubud-valley-boutique-resort": {
-   "src": "liteapi",
-   "liteapiId": "lpdd35e",
-   "liteapiName": "Ubud Valley Boutique Resort",
-   "photos": [
-    {
-     "u": "https://static.cupid.travel/hotels/153352909.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/240705342.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/407976197.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/189086501.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/289977648.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/190875739.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/240707871.jpg",
-     "c": ""
-    }
-   ]
-  },
-  "lina-boutique-villas-and-spa": {
-   "src": "liteapi",
-   "liteapiId": "lp656d7202",
-   "liteapiName": "Lina Boutique Villas and Spa",
-   "photos": [
-    {
-     "u": "https://static.cupid.travel/hotels/597161184.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/597161741.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/501236805.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/597161747.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/540163214.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/554046879.jpg",
-     "c": ""
-    }
-   ]
-  },
-  "munduk-moding-plantation-nature-resort": {
-   "src": "liteapi",
-   "liteapiId": "lp61c20",
-   "liteapiName": "Munduk Moding Plantation Nature Resort",
-   "photos": [
-    {
-     "u": "https://static.cupid.travel/hotels/593514989.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/593101483.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/593101484.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/556483991.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/593514992.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/556483181.jpg",
-     "c": ""
-    }
-   ]
-  },
-  "tandjung-sari-hotel": {
-   "src": "liteapi",
-   "liteapiId": "lp6b095",
-   "liteapiName": "Tandjung Sari Hotel",
-   "photos": [
-    {
-     "u": "https://static.cupid.travel/hotels/26158791.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/116290547.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/233439710.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/191734304.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/233439769.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/158600377.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/26158155.jpg",
-     "c": ""
-    }
-   ]
-  },
-  "komaneka-at-bisma-ubud": {
-   "src": "liteapi",
-   "liteapiId": "lp50181",
-   "liteapiName": "Komaneka at Bisma Ubud",
-   "photos": [
-    {
-     "u": "https://static.cupid.travel/hotels/18176258.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/51108090.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/18176276.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/18176240.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/301230928.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/301230813.jpg",
-     "c": ""
-    }
-   ]
-  },
-  "kelapa-retreat-and-spa": {
-   "src": "liteapi",
-   "liteapiId": "lp58f91",
-   "liteapiName": "Kelapa Retreat and Spa",
-   "photos": [
-    {
-     "u": "https://static.cupid.travel/hotels/117748309.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/554368140.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/117750060.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/235318425.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/554366623.jpg",
-     "c": ""
-    }
-   ]
-  },
-  "the-chandi-boutique-resort-and-spa": {
-   "src": "liteapi",
-   "liteapiId": "lp655d5a54",
-   "liteapiName": "The Chandi Boutique Resort & Spa",
-   "photos": [
-    {
-     "u": "https://static.cupid.travel/hotels/98014147.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/98009190.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/98009208.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/390644300.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/98009089.jpg",
-     "c": ""
-    }
-   ]
-  },
-  "theanna-villa-and-spa-canggu": {
-   "src": "liteapi",
-   "liteapiId": "lp951e0",
-   "liteapiName": "Theanna Villa and Spa Canggu",
-   "photos": [
-    {
-     "u": "https://static.cupid.travel/hotels/81019253.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/79498243.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/75365637.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/86887437.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/81782739.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/499015234.jpg",
-     "c": ""
-    }
-   ]
-  },
-  "uma-sapna-seminyak": {
-   "src": "liteapi",
-   "liteapiId": "lp39c23",
-   "liteapiName": "Uma Sapna Seminyak",
-   "photos": [
-    {
-     "u": "https://static.cupid.travel/hotels/454009152.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/195729226.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/454009143.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/195729242.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/195729248.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/454008941.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/195729241.jpg",
-     "c": ""
-    }
-   ]
-  },
-  "mana-eco-retreat": {
-   "src": "liteapi",
-   "liteapiId": "lp6558533f",
-   "liteapiName": "Mana Eco Retreat",
-   "photos": [
-    {
-     "u": "https://static.cupid.travel/hotels/373484682.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/278582988.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/423956606.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/375991017.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/178375265.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/278570657.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/351268729.jpg",
-     "c": ""
-    }
-   ]
-  },
-  "ratan-vilas": {
-   "src": "liteapi",
-   "liteapiId": "lp1df647",
-   "liteapiName": "Ratan Vilas, Jodhpur",
-   "photos": [
-    {
-     "u": "https://static.cupid.travel/hotels/190640416.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/190643678.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/31139826.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/31139810.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/190642710.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/123474898.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/190640650.jpg",
-     "c": ""
-    }
-   ]
-  },
-  "itc-windsor": {
-   "src": "liteapi",
-   "liteapiId": "lp19d8d",
-   "liteapiName": "ITC Windsor, a Luxury Collection Hotel, Bengaluru",
-   "photos": [
-    {
-     "u": "https://static.cupid.travel/hotels/469196136.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/469196310.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/469196215.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/469196183.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/469196256.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/469196147.jpg",
-     "c": ""
-    }
-   ]
-  },
-  "taj-west-end": {
-   "src": "liteapi",
-   "liteapiId": "lp30702",
-   "liteapiName": "Taj West End, Bengaluru",
-   "photos": [
-    {
-     "u": "https://static.cupid.travel/hotels/384047275.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/384044983.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/545828906.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/384045800.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/352974664.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/384052219.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/545831131.jpg",
-     "c": ""
-    }
-   ]
-  },
-  "forte-kochi": {
-   "src": "liteapi",
-   "liteapiId": "lpd7178",
-   "liteapiName": "Forte Kochi",
-   "photos": [
-    {
-     "u": "https://static.cupid.travel/hotels/138998754.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/138998265.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/138998727.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/137438556.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/371909570.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/138998733.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/138998024.jpg",
-     "c": ""
-    }
-   ]
-  },
-  "daspan-house": {
-   "src": "liteapi",
-   "liteapiId": "lp655a83f9",
-   "liteapiName": "Daspan House",
-   "photos": [
-    {
-     "u": "https://static.cupid.travel/hotels/467502720.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/467502551.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/467502664.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/467502471.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/467502875.jpg",
-     "c": ""
-    }
-   ]
-  },
-  "brijrama-palace": {
-   "src": "liteapi",
-   "liteapiId": "lp90a22",
-   "liteapiName": "BrijRama Palace, Varanasi - By the Ganges",
-   "photos": [
-    {
-     "u": "https://static.cupid.travel/hotels/229515276.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/86031904.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/229516403.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/233935511.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/86024148.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/229517492.jpg",
-     "c": ""
-    }
-   ]
-  },
-  "albergo-il-monastero": {
-   "src": "liteapi",
-   "liteapiId": "lp655b6e4d",
-   "liteapiName": "Albergo Il Monastero",
-   "photos": [
-    {
-     "u": "https://static.cupid.travel/hotels/58542734.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/59126448.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/172965602.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/502044332.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/502044244.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/502044235.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/502044256.jpg",
-     "c": ""
-    }
-   ]
-  },
-  "hotel-kanazawa-zoushi": {
-   "src": "liteapi",
-   "liteapiId": "lp655764a8",
-   "liteapiName": "Hotel Kanazawa Zoushi",
-   "photos": [
-    {
-     "u": "https://static.cupid.travel/hotels/319665975.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/319666065.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/319681140.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/362951607.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/319681091.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/319666129.jpg",
-     "c": ""
-    }
-   ]
-  },
-  "bna-alter-museum": {
-   "src": "liteapi",
-   "liteapiId": "lp1f75fe",
-   "liteapiName": "BnA Alter Museum",
-   "photos": [
-    {
-     "u": "https://static.cupid.travel/hotels/195720823.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/195720833.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/255897486.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/296842092.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/296841803.jpg",
-     "c": ""
-    }
-   ]
-  },
-  "22-pieces": {
-   "src": "liteapi",
-   "liteapiId": "lpa85fb",
-   "liteapiName": "22 PIECES",
-   "photos": [
-    {
-     "u": "https://static.cupid.travel/hotels/359182080.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/122314248.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/120668246.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/122446502.jpg",
-     "c": ""
-    }
-   ]
-  },
-  "the-machiya-hotel-takayama": {
-   "src": "liteapi",
-   "liteapiId": "lp655736a7",
-   "liteapiName": "THE MACHIYA HOTEL TAKAYAMA",
-   "photos": [
-    {
-     "u": "https://static.cupid.travel/hotels/309401785.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/334090398.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/334090232.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/335670827.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/334090518.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/334089418.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/334090393.jpg",
-     "c": ""
-    }
-   ]
-  },
-  "iroriyado-hidaya": {
-   "src": "liteapi",
-   "liteapiId": "lp6583b6d9",
-   "liteapiName": "Iroriyado Hidaya",
-   "photos": [
-    {
-     "u": "https://static.cupid.travel/hotels/454254568.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/462365903.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/462366815.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/462367502.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/457391696.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/454254808.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/457389811.jpg",
-     "c": ""
-    }
-   ]
-  },
-  "eightfold-urban-resort": {
-   "src": "liteapi",
-   "liteapiId": "lp655d7aea",
-   "liteapiName": "Eightfold Urban Resort",
-   "photos": [
-    {
-     "u": "https://static.cupid.travel/hotels/409566347.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/409564216.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/409566368.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/409566511.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/584330548.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/584330562.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/409566203.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/425750084.jpg",
-     "c": ""
-    }
-   ]
-  },
-  "golden-temple-retreat": {
-   "src": "liteapi",
-   "liteapiId": "lp9fef0",
-   "liteapiName": "Golden Temple Retreat",
-   "photos": [
-    {
-     "u": "https://static.cupid.travel/hotels/174012132.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/91978250.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/189238675.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/156675302.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/492471301.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/173935189.jpg",
-     "c": ""
-    }
-   ]
-  },
-  "viroths-hotel": {
-   "src": "liteapi",
-   "liteapiId": "lp82f6d",
-   "liteapiName": "Viroth's Hotel",
-   "photos": [
-    {
-     "u": "https://static.cupid.travel/hotels/597681988.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/592541746.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/592299190.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/589236859.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/579909287.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/592298305.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/592521283.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/592301635.jpg",
-     "c": ""
-    }
-   ]
-  },
-  "two-seasons-siem-reap-hotel": {
-   "src": "liteapi",
-   "liteapiId": "lp65589430",
-   "liteapiName": "Two Seasons Siem Reap Hotel",
-   "photos": [
-    {
-     "u": "https://static.cupid.travel/hotels/617635309.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/581460784.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/581460766.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/546424563.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/546424623.jpg",
-     "c": ""
-    }
-   ]
-  },
-  "the-belle-rive-boutique-hotel": {
-   "src": "liteapi",
-   "liteapiId": "lpa7b56",
-   "liteapiName": "The Belle Rive Boutique Hotel",
-   "photos": [
-    {
-     "u": "https://static.cupid.travel/hotels/237631301.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/71284035.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/71284234.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/71284257.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/71284169.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/315496052.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/71283868.jpg",
-     "c": ""
-    }
-   ]
-  },
-  "anantara-peace-haven-tangalle-resort": {
-   "src": "liteapi",
-   "liteapiId": "lp80d4c",
-   "liteapiName": "Anantara Peace Haven Tangalle Resort",
-   "photos": [
-    {
-     "u": "https://static.cupid.travel/hotels/607591178.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/113821843.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/113819459.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/113820648.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/65697362.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/65697250.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/113826830.jpg",
-     "c": ""
-    }
-   ]
-  },
-  "agnus-unawatuna": {
-   "src": "liteapi",
-   "liteapiId": "lp191517",
-   "liteapiName": "Agnus Unawatuna",
-   "photos": [
-    {
-     "u": "https://static.cupid.travel/hotels/190643012.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/474619366.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/600708345.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/237280995.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/474625424.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/474619270.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/474619375.jpg",
-     "c": ""
-    }
-   ]
-  },
-  "anantara-kalutara-resort": {
-   "src": "liteapi",
-   "liteapiId": "lp9006e",
-   "liteapiName": "Anantara Kalutara Resort",
-   "photos": [
-    {
-     "u": "https://static.cupid.travel/hotels/298457025.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/185039525.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/298457098.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/177744995.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/178173243.jpg",
-     "c": ""
-    }
-   ]
-  },
-  "yara-galle-fort": {
-   "src": "liteapi",
-   "liteapiId": "lpfabc9",
-   "liteapiName": "Yara Galle Fort",
-   "photos": [
-    {
-     "u": "https://static.cupid.travel/hotels/460048849.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/166730335.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/172416791.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/166730333.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/172413079.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/166730330.jpg",
-     "c": ""
-    }
-   ]
-  },
-  "noordin-mews": {
-   "src": "liteapi",
-   "liteapiId": "lp6ae19",
-   "liteapiName": "Noordin Mews",
-   "photos": [
-    {
-     "u": "https://static.cupid.travel/hotels/124129616.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/123787096.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/575559696.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/124487955.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/123787108.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/575559710.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/124128739.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/575559778.jpg",
-     "c": ""
-    }
-   ]
-  },
-  "the-barracks-hotel-sentosa": {
-   "src": "liteapi",
-   "liteapiId": "lp1fc61e",
-   "liteapiName": "The Barracks Hotel Sentosa by Far East Hospitality",
-   "photos": [
-    {
-     "u": "https://static.cupid.travel/hotels/232524223.jpg",
-     "c": ""
-    }
-   ]
-  },
-  "the-inside-house": {
-   "src": "liteapi",
-   "liteapiId": "lpc4a48",
-   "liteapiName": "The Inside House",
-   "photos": [
-    {
-     "u": "https://static.cupid.travel/hotels/170154035.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/319788108.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/319787925.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/319787590.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/167660224.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/162912450.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/331475600.jpg",
-     "c": ""
-    }
-   ]
-  },
-  "na-nirand-romantic-boutique-resort": {
-   "src": "liteapi",
-   "liteapiId": "lp9b11e",
-   "liteapiName": "Na Nirand Romantic Boutique Resort",
-   "photos": [
-    {
-     "u": "https://static.cupid.travel/hotels/154405279.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/502820565.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/154059053.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/85005028.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/81861584.jpg",
-     "c": ""
-    }
-   ]
-  },
-  "sea-dance-resort": {
-   "src": "liteapi",
-   "liteapiId": "lp6dc52",
-   "liteapiName": "Sea Dance Resort",
-   "photos": [
-    {
-     "u": "https://static.cupid.travel/hotels/97596088.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/97605972.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/483377303.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/97606065.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/505492574.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/97596068.jpg",
-     "c": ""
-    }
-   ]
-  },
-  "avani-plus-khao-lak-resort": {
-   "src": "liteapi",
-   "liteapiId": "lp65577f7c",
-   "liteapiName": "Avani Plus Khao Lak Resort",
-   "photos": [
-    {
-     "u": "https://static.cupid.travel/hotels/530255789.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/327581681.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/342809677.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/342809631.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/342809687.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/342809664.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/342809682.jpg",
-     "c": ""
-    }
-   ]
-  },
-  "the-oriental-jade-hotel": {
-   "src": "liteapi",
-   "liteapiId": "lp1e36ec",
-   "liteapiName": "The Oriental Jade Hotel",
-   "photos": [
-    {
-     "u": "https://static.cupid.travel/hotels/536983683.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/538394095.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/536977773.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/536975278.jpg",
-     "c": ""
-    }
-   ]
-  },
-  "meritel-hanoi": {
-   "src": "liteapi",
-   "liteapiId": "lp655831c4",
-   "liteapiName": "Meritel Hanoi",
-   "photos": [
-    {
-     "u": "https://static.cupid.travel/hotels/397907838.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/453504797.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/397907874.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/385438113.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/385438125.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/408745552.jpg",
-     "c": ""
-    }
-   ]
-  },
-  "allegro-hoi-an": {
-   "src": "liteapi",
-   "liteapiId": "lpc3cc8",
-   "liteapiName": "Allegro Hoi An . A Little Luxury Hotel & Spa",
-   "photos": [
-    {
-     "u": "https://static.cupid.travel/hotels/526017852.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/355979932.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/175723599.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/355971013.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/214739136.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/355970344.jpg",
-     "c": ""
-    }
-   ]
-  },
-  "little-riverside-hoi-an": {
-   "src": "liteapi",
-   "liteapiId": "lpdc250",
-   "liteapiName": "Little Riverside Hoi An . A Luxury Hotel & Spa",
-   "photos": [
-    {
-     "u": "https://static.cupid.travel/hotels/439295971.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/158151192.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/355973287.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/355980630.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/406702455.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/158300883.jpg",
-     "c": ""
-    }
-   ]
-  },
-  "arakur-ushuaia-resort-and-spa": {
-   "src": "liteapi",
-   "liteapiId": "lp700df",
-   "liteapiName": "Arakur Ushuaia Resort & Spa",
-   "photos": [
-    {
-     "u": "https://static.cupid.travel/hotels/50930346.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/61092687.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/36398640.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/31127689.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/61092640.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/471525067.jpg",
-     "c": ""
-    }
-   ]
-  },
-  "emporium-hotel-south-bank": {
-   "src": "liteapi",
-   "liteapiId": "lpe174a",
-   "liteapiName": "Emporium Hotel South Bank",
-   "photos": [
-    {
-     "u": "https://static.cupid.travel/hotels/165155149.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/483851800.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/160943449.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/483856247.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/605562832.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/605562822.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/165155150.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/313428666.jpg",
-     "c": ""
-    }
-   ]
-  },
-  "treasury-on-collins": {
-   "src": "liteapi",
-   "liteapiId": "lp6db66",
-   "liteapiName": "Treasury on Collins Melbourne",
-   "photos": [
-    {
-     "u": "https://static.cupid.travel/hotels/120659792.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/195246633.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/104235131.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/144668209.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/18448415.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/149955589.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/120537197.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/30963688.jpg",
-     "c": ""
-    }
-   ]
-  },
-  "the-florance": {
-   "src": "liteapi",
-   "liteapiId": "lpe1dfc",
-   "liteapiName": "The Florance",
-   "photos": [
-    {
-     "u": "https://static.cupid.travel/hotels/143469340.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/143472953.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/143469302.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/143484547.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/143469331.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/143470136.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/143469377.jpg",
-     "c": ""
-    }
-   ]
-  },
-  "hotel-ritta-hoppner": {
-   "src": "liteapi",
-   "liteapiId": "lpa4f1e",
-   "liteapiName": "Hotel Ritta Höppner",
-   "photos": [
-    {
-     "u": "https://static.cupid.travel/hotels/264535641.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/490149862.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/483531320.jpg",
-     "c": ""
-    }
-   ]
-  },
-  "hotel-colline-de-france": {
-   "src": "liteapi",
-   "liteapiId": "lpd729c",
-   "liteapiName": "Hotel Colline de France",
-   "photos": [
-    {
-     "u": "https://static.cupid.travel/hotels/302369668.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/217218548.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/365042771.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/491631561.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/587207148.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/579745276.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/233181330.jpg",
-     "c": ""
-    }
-   ]
-  },
-  "bara-hotel": {
-   "src": "liteapi",
-   "liteapiId": "lp655911dd",
-   "liteapiName": "BA'RA Hotel",
-   "photos": [
-    {
-     "u": "https://static.cupid.travel/hotels/463161876.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/586230573.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/463155058.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/519963713.jpg",
-     "c": ""
-    }
-   ]
-  },
-  "auberge-j-a-moisan": {
-   "src": "liteapi",
-   "liteapiId": "lp656b4dcd",
-   "liteapiName": "Auberge J.A Moisan",
-   "photos": [
-    {
-     "u": "https://static.cupid.travel/hotels/338484235.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/338484237.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/338484232.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/338484521.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/338648168.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/425951497.jpg",
-     "c": ""
-    }
-   ]
-  },
-  "the-great-george": {
-   "src": "liteapi",
-   "liteapiId": "lp37bb5",
-   "liteapiName": "The Great George",
-   "photos": [
-    {
-     "u": "https://static.cupid.travel/hotels/516776232.jpg",
-     "c": ""
-    }
-   ]
-  },
-  "hotel-desertica": {
-   "src": "liteapi",
-   "liteapiId": "lpf5da5",
-   "liteapiName": "Hotel Desertica",
-   "photos": [
-    {
-     "u": "https://static.cupid.travel/hotels/173783477.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/154808838.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/172957157.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/173783562.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/172956458.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/154808822.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/154808793.jpg",
-     "c": ""
-    }
-   ]
-  },
-  "hotel-boutique-casona-del-colegio": {
-   "src": "liteapi",
-   "liteapiId": "lp1b2b88",
-   "liteapiName": "Hotel Boutique Casona del Colegio",
-   "photos": [
-    {
-     "u": "https://static.cupid.travel/hotels/184364758.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/177262849.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/184365163.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/215117075.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/184365134.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/184364629.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/184367008.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/184365104.jpg",
-     "c": ""
-    }
-   ]
-  },
-  "maui-palms": {
-   "src": "liteapi",
-   "liteapiId": "lp53d5e",
-   "liteapiName": "Maui Palms",
-   "photos": [
-    {
-     "u": "https://static.cupid.travel/hotels/84794942.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/84800870.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/151904749.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/476522756.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/84801010.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/84795053.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/84825491.jpg",
-     "c": ""
-    }
-   ]
-  },
-  "the-bristol-hotel": {
-   "src": "liteapi",
-   "liteapiId": "lp333b6",
-   "liteapiName": "The Bristol Hotel",
-   "photos": [
-    {
-     "u": "https://static.cupid.travel/hotels/305833142.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/87982604.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/458554738.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/387685195.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/337522110.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/56464567.jpg",
-     "c": ""
-    }
-   ]
-  },
-  "dakota-manchester": {
-   "src": "liteapi",
-   "liteapiId": "lp1c9fd2",
-   "liteapiName": "Dakota Manchester",
-   "photos": [
-    {
-     "u": "https://static.cupid.travel/hotels/203097454.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/172307523.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/203099849.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/203089120.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/203097422.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/203090195.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/203099796.jpg",
-     "c": ""
-    }
-   ]
-  },
-  "dakota-glasgow": {
-   "src": "liteapi",
-   "liteapiId": "lp8d047",
-   "liteapiName": "Dakota Glasgow",
-   "photos": [
-    {
-     "u": "https://static.cupid.travel/hotels/69588287.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/298396214.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/69588744.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/69594593.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/69588644.jpg",
-     "c": ""
-    }
-   ]
-  },
-  "batty-langleys": {
-   "src": "liteapi",
-   "liteapiId": "lp8cbeb",
-   "liteapiName": "Batty Langley's",
-   "photos": [
-    {
-     "u": "https://static.cupid.travel/hotels/374504915.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/374489588.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/86719790.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/374481544.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/374474790.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/46013968.jpg",
-     "c": ""
-    }
-   ]
-  },
-  "the-old-mill-inn": {
-   "src": "liteapi",
-   "liteapiId": "lp4f800",
-   "liteapiName": "The Old Mill Inn",
-   "photos": [
-    {
-     "u": "https://static.cupid.travel/hotels/568791139.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/215038909.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/568791137.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/135365161.jpg",
-     "c": ""
-    }
-   ]
-  },
-  "the-raeburn": {
-   "src": "liteapi",
-   "liteapiId": "lp6ee72",
-   "liteapiName": "The Raeburn",
-   "photos": [
-    {
-     "u": "https://static.cupid.travel/hotels/339798321.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/466595732.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/449071749.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/421460342.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/449071649.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/231870712.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/449071535.jpg",
-     "c": ""
-    }
-   ]
-  },
-  "knockendarroch-hotel": {
-   "src": "liteapi",
-   "liteapiId": "lp43b9b",
-   "liteapiName": "Knockendarroch Hotel",
-   "photos": [
-    {
-     "u": "https://static.cupid.travel/hotels/48765560.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/43566221.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/472779340.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/43566375.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/472779473.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/95573337.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/472779496.jpg",
-     "c": ""
-    }
-   ]
-  },
-  "harveys-point": {
-   "src": "liteapi",
-   "liteapiId": "lp55317",
-   "liteapiName": "Harvey's Point",
-   "photos": [
-    {
-     "u": "https://static.cupid.travel/hotels/152184655.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/461485328.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/38293465.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/461506076.jpg",
-     "c": ""
-    }
-   ]
-  },
-  "the-ross": {
-   "src": "liteapi",
-   "liteapiId": "lp41ea8",
-   "liteapiName": "The Ross",
-   "photos": [
-    {
-     "u": "https://static.cupid.travel/hotels/550012961.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/550013064.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/550013045.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/326385144.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/326385147.jpg",
-     "c": ""
-    }
-   ]
-  },
-  "the-social-house-nairobi": {
-   "src": "liteapi",
-   "liteapiId": "lp65546f10",
-   "liteapiName": "The Social House Nairobi, a Preferred Lifestyle Hotel",
-   "photos": [
-    {
-     "u": "https://static.cupid.travel/hotels/273799692.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/243094700.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/273806065.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/489216325.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/489215468.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/243102819.jpg",
-     "c": ""
-    }
-   ]
-  },
-  "riad-noir-divoire": {
-   "src": "liteapi",
-   "liteapiId": "lp1934c4",
-   "liteapiName": "Riad Noir d'Ivoire",
-   "photos": [
-    {
-     "u": "https://static.cupid.travel/hotels/67604410.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/156509124.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/177354925.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/156512704.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/156512729.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/177376238.jpg",
-     "c": ""
-    }
-   ]
-  },
-  "riad-melhoun-and-spa": {
-   "src": "liteapi",
-   "liteapiId": "lp7d81f",
-   "liteapiName": "Riad Melhoun & Spa",
-   "photos": [
-    {
-     "u": "https://static.cupid.travel/hotels/317179773.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/441818860.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/441774721.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/318370267.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/596855580.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/441818882.jpg",
-     "c": ""
-    }
-   ]
-  },
-  "riad-olema-et-spa": {
-   "src": "liteapi",
-   "liteapiId": "lp7d867",
-   "liteapiName": "Riad Olema et Spa",
-   "photos": [
-    {
-     "u": "https://static.cupid.travel/hotels/79693276.jpg",
-     "c": ""
-    }
-   ]
-  },
-  "riad-dar-bayane": {
-   "src": "liteapi",
-   "liteapiId": "lp656d3e15",
-   "liteapiName": "Riad Dar Bayane",
-   "photos": [
-    {
-     "u": "https://static.cupid.travel/hotels/618799931.jpg",
-     "c": ""
-    }
-   ]
-  },
-  "puerta-del-cielo-hotel-origen-bacalar": {
-   "src": "liteapi",
-   "liteapiId": "lp77005",
-   "liteapiName": "Puerta del Cielo Hotel Origen Bacalar - Adults Only",
-   "photos": [
-    {
-     "u": "https://static.cupid.travel/hotels/392343640.jpg",
-     "c": ""
-    }
-   ]
-  },
-  "hotel-san-fernando": {
-   "src": "liteapi",
-   "liteapiId": "lpa8229",
-   "liteapiName": "Hotel San Fernando",
-   "photos": [
-    {
-     "u": "https://static.cupid.travel/hotels/463502525.jpg",
-     "c": ""
-    }
-   ]
-  },
-  "the-dairy-hotel-queenstown": {
-   "src": "liteapi",
-   "liteapiId": "lp44090",
-   "liteapiName": "The Dairy Hotel Queenstown, A Naumi Chapter",
-   "photos": [
-    {
-     "u": "https://static.cupid.travel/hotels/563571087.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/266152764.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/270272782.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/267226751.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/270272794.jpg",
-     "c": ""
-    }
-   ]
-  },
-  "villa-del-lago": {
-   "src": "liteapi",
-   "liteapiId": "lp51b2a",
-   "liteapiName": "Villa Del Lago",
-   "photos": [
-    {
-     "u": "https://static.cupid.travel/hotels/277524426.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/31548960.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/31488631.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/17397446.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/204574037.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/17397471.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/229806520.jpg",
-     "c": ""
-    }
-   ]
-  },
-  "aranwa-cusco-boutique-hotel": {
-   "src": "liteapi",
-   "liteapiId": "lp5ad01",
-   "liteapiName": "Aranwa Cusco Boutique Hotel",
-   "photos": [
-    {
-     "u": "https://static.cupid.travel/hotels/220577783.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/220428340.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/42990316.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/348980526.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/43124658.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/220577810.jpg",
-     "c": ""
-    }
-   ]
-  },
-  "toa-hotel-and-spa-zanzibar": {
-   "src": "liteapi",
-   "liteapiId": "lp6557a73c",
-   "liteapiName": "TOA Hotel & Spa Zanzibar",
-   "photos": [
-    {
-     "u": "https://static.cupid.travel/hotels/433834865.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/433834519.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/433839252.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/433838443.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/433833826.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/383424127.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/433841565.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/383276866.jpg",
-     "c": ""
-    }
-   ]
-  },
-  "noelle": {
-   "src": "liteapi",
-   "liteapiId": "lpb5fc3",
-   "liteapiName": "Noelle",
-   "photos": [
-    {
-     "u": "https://static.cupid.travel/hotels/471555094.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/471555059.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/471555119.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/471555084.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/471555086.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/471555147.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/471555054.jpg",
-     "c": ""
-    }
-   ]
-  },
-  "colton-house-hotel": {
-   "src": "liteapi",
-   "liteapiId": "lp65557c81",
-   "liteapiName": "Colton House Hotel",
-   "photos": [
-    {
-     "u": "https://static.cupid.travel/hotels/445360144.jpg",
-     "c": ""
-    }
-   ]
-  },
-  "avila-la-fonda-hotel": {
-   "src": "liteapi",
-   "liteapiId": "lp3b6b3",
-   "liteapiName": "Avila La Fonda Hotel",
-   "photos": [
-    {
-     "u": "https://static.cupid.travel/hotels/21510190.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/21509438.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/21509520.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/21509459.jpg",
-     "c": ""
-    }
-   ]
-  },
-  "van-der-stel-manor": {
-   "src": "liteapi",
-   "liteapiId": "lpae191",
-   "liteapiName": "Van der Stel Manor",
-   "photos": [
-    {
-     "u": "https://static.cupid.travel/hotels/298825721.jpg",
-     "c": ""
-    }
-   ]
-  },
-  "the-hawthorn-boutique-hotel": {
-   "src": "liteapi",
-   "liteapiId": "lp6558dd07",
-   "liteapiName": "The Hawthorn Boutique Hotel",
-   "photos": [
-    {
-     "u": "https://static.cupid.travel/hotels/407648926.jpg",
-     "c": ""
-    }
-   ]
-  },
-  "villa-coloniale": {
-   "src": "liteapi",
-   "liteapiId": "lp58e99",
-   "liteapiName": "Villa Coloniale Schumacher, Adults Only",
-   "photos": [
-    {
-     "u": "https://static.cupid.travel/hotels/609028115.jpg",
-     "c": ""
-    }
-   ]
-  },
-  "stellenbosch-manor": {
-   "src": "liteapi",
-   "liteapiId": "lp265147",
-   "liteapiName": "Stellenbosch Manor",
-   "photos": [
-    {
-     "u": "https://static.cupid.travel/hotels/187089674.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/187089598.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/383846168.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/187091447.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/187089649.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/187091461.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/187090140.jpg",
-     "c": ""
-    }
-   ]
-  },
-  "hunters-country-house": {
-   "src": "liteapi",
-   "liteapiId": "lp6a4f1",
-   "liteapiName": "Hunter's Country House",
-   "photos": [
-    {
-     "u": "https://static.cupid.travel/hotels/129739012.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/462361707.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/517342327.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/462361462.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/36027821.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/35972602.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/129748251.jpg",
-     "c": ""
-    }
-   ]
-  },
-  "the-vineyard-country-house": {
-   "src": "liteapi",
-   "liteapiId": "lpa0eaa",
-   "liteapiName": "The Vineyard Country House",
-   "photos": [
-    {
-     "u": "https://static.cupid.travel/hotels/10381049.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/424541638.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/437340705.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/306012002.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/437343311.jpg",
-     "c": ""
-    },
-    {
-     "u": "https://static.cupid.travel/hotels/437338385.jpg",
      "c": ""
     }
    ]
