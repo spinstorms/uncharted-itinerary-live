@@ -9780,6 +9780,24 @@
       "property_id": "coral-bay-resort-phu-quoc",
       "source_name": "The Flip-Flop Traveller",
       "why": "His map pins Nam Nghi Coral Peninsula (83/100, its Rock Bar, slow dinner) as Coral Bay by mistake: his film of Nam Nghi ends with the same 83/100. Nam Nghi has been closed since May 2023."
+    },
+    {
+      "table": "youtube_reviews",
+      "property_id": "myconian-o",
+      "source_url": "https://www.youtube.com/watch?v=FlOKit62Sqw",
+      "why": "The film shows Myconian Imperial, another hotel of the same family and not one of ours (2 Jan 2027)."
+    },
+    {
+      "table": "youtube_reviews",
+      "property_id": "myconian-o",
+      "source_url": "https://www.youtube.com/watch?v=t7hCxv5fOLE",
+      "why": "The film shows Myconian Korali, another hotel of the same family and not one of ours (2 Jan 2027)."
+    },
+    {
+      "table": "youtube_reviews",
+      "property_id": "myconian-o",
+      "source_url": "https://www.youtube.com/watch?v=j4P-h_cWtl4",
+      "why": "The film shows Myconian Utopia, another hotel of the same family and not one of ours (2 Jan 2027)."
     }
   ],
   "award_links": {
