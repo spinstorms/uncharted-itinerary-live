@@ -7,14 +7,14 @@
   <meta name="color-scheme" content="light only" />
   <link rel="icon" type="image/svg+xml" href="/assets/stayodds-favicon.svg?v=5" />
   <link rel="apple-touch-icon" href="/assets/stayodds-apple-touch-icon.png?v=5" />
-  <title>Connect StayOdds to Claude, ChatGPT, Gemini or Grok · StayOdds</title>
+  <title>Connect StayOdds to Claude, ChatGPT, Gemini, Grok or Muse · StayOdds</title>
   <meta name="description" content="Add StayOdds to your AI assistant in about a minute. It can then search StayOdds hotel scores, compare hotels and read our lists for you. Read only: it can't change anything." />
   <link rel="canonical" href="https://stayodds.com/connect/" />
   <meta name="apple-itunes-app" content="app-id=6839838086" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://stayodds.com/connect/" />
   <meta property="og:title" content="Connect StayOdds to your AI assistant" />
-  <meta property="og:description" content="Claude, ChatGPT, Gemini or Grok can check StayOdds hotel scores for you. About a minute to set up." />
+  <meta property="og:description" content="Claude, ChatGPT, Gemini, Grok or Muse can check StayOdds hotel scores for you. About a minute to set up." />
   <meta property="og:image" content="https://stayodds.com/assets/app-page/store/header.webp?v=2" />
   <style>
     :root { --orange: #E8501A; --ink: #1F1A16; --sub: #6B6158; --sand: #FBF7F2; --card: #FFFFFF; --line: #E6D6C5; --soft: #FFF4EC; }
@@ -73,13 +73,13 @@
 <body class="pg-solo">
   <header class="top"><div class="in">
     <a class="brand" href="/">StayOdds<span>.</span></a>
-    <nav><a href="#claude">Claude</a><a href="#chatgpt">ChatGPT</a><a href="#gemini">Gemini</a><a href="#grok">Grok</a><a href="/app/">The app</a></nav>
+    <nav><a href="#claude">Claude</a><a href="#chatgpt">ChatGPT</a><a href="#gemini">Gemini</a><a href="#grok">Grok</a><a href="#muse">Muse</a><a href="/app/">The app</a></nav>
   </div></header>
 
   <main>
     <div class="pt pg-hero"><img class="pt-ph" src="/assets/pages/connect.webp" alt="Fairmont Chateau Lake Louise, Canada" fetchpriority="high" decoding="async" onerror="this.remove()">
-      <div class="pt-in"><div class="logos"><img class="logo claude" src="/assets/ai-logos/claude.png" alt="Claude" /><img class="logo chatgpt" src="/assets/ai-logos/chatgpt.png" alt="ChatGPT" /><img class="logo gemini" src="/assets/ai-logos/gemini.png" alt="Gemini" /><img class="logo grok" src="/assets/ai-logos/grok.png" alt="Grok" /></div><h1 class="pt-t">Connect StayOdds to your AI</h1>
-      <p class="pg-s">Then Claude, ChatGPT, Gemini or Grok can check hotel scores, prices and what guests say while you plan. It takes about a minute.</p></div><span class="pg-credit">Fairmont Chateau Lake Louise, Canada</span>
+      <div class="pt-in"><div class="logos"><img class="logo claude" src="/assets/ai-logos/claude.png" alt="Claude" /><img class="logo chatgpt" src="/assets/ai-logos/chatgpt.png" alt="ChatGPT" /><img class="logo gemini" src="/assets/ai-logos/gemini.png" alt="Gemini" /><img class="logo grok" src="/assets/ai-logos/grok.png" alt="Grok" /><img class="logo muse" src="/assets/ai-logos/muse.png" alt="Muse" /></div><h1 class="pt-t">Connect StayOdds to your AI</h1>
+      <p class="pg-s">Then Claude, ChatGPT, Gemini, Grok or Muse can check hotel scores, prices and what guests say while you plan. It takes about a minute.</p></div><span class="pg-credit">Fairmont Chateau Lake Louise, Canada</span>
     </div>
 
     <div class="addr">
@@ -135,6 +135,16 @@
         </ol>
         <div class="row"><button class="copy" type="button" data-copy>Copy address</button><a class="btn ghost" href="https://grok.com/connectors" target="_blank" rel="noopener">Open Grok connectors</a></div>
       </section>
+      <section class="app" id="muse">
+        <div class="head"><img class="logo muse" src="/assets/ai-logos/muse.png" alt="" /><h2>Muse</h2></div>
+        <p class="who">Meta's assistant, in the US for now.</p>
+        <ol>
+          <li><span>Tap <b>Copy message</b>, then <b>Open Muse</b>.</span></li>
+          <li><span>Paste it into a new chat and send it. Muse sets StayOdds up by itself.</span></li>
+          <li><span>If it asks, answer HTTP, and no sign-in.</span></li>
+        </ol>
+        <div class="row"><button class="copy" type="button" data-copy="Build a custom integration to the StayOdds MCP server at {url}. It uses HTTP and needs no sign-in. Save it as a skill called StayOdds and use it whenever I ask about hotels.">Copy message</button><a class="btn ghost" href="https://muse.ai/" target="_blank" rel="noopener">Open Muse</a></div>
+      </section>
     </div>
 
     <h3>Then try asking</h3>
@@ -145,7 +155,7 @@
       <li>What do guests say about Capella Bangkok?</li>
     </ul>
 
-    <p class="safe"><b>Read only and private.</b> Your assistant sees the same public scores as stayodds.com. It can't change or delete anything, and it never sees your trips. ChatGPT, Claude, Gemini and Grok are trademarks of their owners.</p>
+    <p class="safe"><b>Read only and private.</b> Your assistant sees the same public scores as stayodds.com. It can't change or delete anything, and it never sees your trips. ChatGPT, Claude, Gemini, Grok and Muse are trademarks of their owners.</p>
 
     <footer>StayOdds · <a href="/guide/">User guide</a> · <a href="/app/">The app</a> · <a href="/">stayodds.com</a></footer>
   </main>
@@ -154,10 +164,11 @@
       var url = document.getElementById('mcp').textContent.trim();
       document.querySelectorAll('[data-copy]').forEach(function (b) {
         var label = b.textContent;
+        var text = (b.getAttribute('data-copy') || '{url}').replace('{url}', url);
         b.addEventListener('click', function () {
           var done = function () { b.textContent = 'Copied'; b.classList.add('done'); setTimeout(function () { b.textContent = label; b.classList.remove('done'); }, 2200); };
-          if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(url).then(done, function () { window.prompt('Copy the address:', url); });
-          else window.prompt('Copy the address:', url);
+          if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(done, function () { window.prompt(label + ':', text); });
+          else window.prompt(label + ':', text);
         });
       });
     })();

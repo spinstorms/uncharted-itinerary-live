@@ -72,11 +72,33 @@ STAYODDS_DRIVE_SNIPPET += """
         [/(^|\\.)hotels\\.com$/, "9123", "637"], [/(^|\\.)expedia\\.[a-z.]+$/, "8645", "594"],
         [/(^|\\.)trip\\.com$/, "8980", "121"], [/(^|\\.)klook\\.com$/, "4110", "137"],
         [/(^|\\.)getyourguide\\.[a-z.]+$/, "3965", "108"], [/(^|\\.)airalo\\.com$/, "8310", "541"],
-        [/(^|\\.)kiwitaxi\\.[a-z.]+$/, "647", "1"]];
+        [/(^|\\.)kiwitaxi\\.[a-z.]+$/, "647", "1"],
+        [/(^|\\.)aviasales\\.com$/, "4114", "100"],
+        [/(^|\\.)airhelp\\.com$/, "9139", "120"],
+        [/(^|\\.)compensair\\.com$/, "4129", "86"],
+        [/(^|\\.)viator\\.com$/, "1922", "47"],
+        [/(^|\\.)tiqets\\.com$/, "2074", "89"],
+        [/(^|\\.)tripadvisor\\.[a-z.]+$/, "4456", "149"],
+        [/(^|\\.)yesim\\.(app|tech)$/, "5998", "224"],
+        [/(^|\\.)welcomepickups\\.com$/, "8919", "627"],
+        [/(^|\\.)gettransfer\\.com$/, "4439", "147"],
+        [/(^|\\.)discovercars\\.com$/, "3555", "117"],
+        [/(^|\\.)localrent\\.com$/, "2043", "87"],
+        [/(^|\\.)economybookings\\.com$/, "2018", "10"],
+        [/(^|\\.)omio\\.[a-z.]+$/, "2078", "91"],
+        [/(^|\\.)12go\\.(asia|com)$/, "1764", "44"],
+        [/(^|\\.)kiwi\\.com$/, "4136", "111"],
+        [/(^|\\.)radicalstorage\\.com$/, "5867", "209"],
+        [/(^|\\.)hostelworld\\.com$/, "3518", "93"],
+        [/(^|\\.)vrbo\\.com$/, "4398", "145"],
+        [/(^|\\.)wegotrip\\.com$/, "4487", "150"],
+        [/(^|\\.)gocity\\.com$/, "1942", "62"],
+        [/(^|\\.)traveloka\\.com$/, "9048", "632"]];
       document.addEventListener("click", function (e) {
         var a = e.target && e.target.closest ? e.target.closest("a[href]") : null;
         if (!a || !/^https?:/i.test(a.href)) return;
         var h = a.hostname.toLowerCase();
+        if (/(^|\\.)tpx\\.lu$/.test(h)) return; // tracked already
         for (var i = 0; i < P.length; i++) if (P[i][0].test(h)) {
           a.href = "https://tp.media/r?marker=" + M + "&trs=" + T + "&p=" + P[i][1] + "&campaign_id=" + P[i][2] + "&u=" + encodeURIComponent(a.href);
           return;

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T21:58:31+00:00",
+  "updated": "2027-01-02T17:30:00+00:00",
   "how": "Affiliate link = https://tp.media/r?marker&trs&p&campaign_id + &u=<url-encoded target URL>",
   "programs": {
     "booking": {
@@ -55,6 +55,132 @@
       "trs": "604747",
       "p": "647",
       "campaign_id": "1"
+    },
+    "aviasales": {
+      "marker": "809581",
+      "trs": "604747",
+      "p": "4114",
+      "campaign_id": "100"
+    },
+    "airhelp": {
+      "marker": "809581",
+      "trs": "604747",
+      "p": "9139",
+      "campaign_id": "120"
+    },
+    "compensair": {
+      "marker": "809581",
+      "trs": "604747",
+      "p": "4129",
+      "campaign_id": "86"
+    },
+    "viator": {
+      "marker": "809581",
+      "trs": "604747",
+      "p": "1922",
+      "campaign_id": "47"
+    },
+    "tiqets": {
+      "marker": "809581",
+      "trs": "604747",
+      "p": "2074",
+      "campaign_id": "89"
+    },
+    "tripadvisor": {
+      "marker": "809581",
+      "trs": "604747",
+      "p": "4456",
+      "campaign_id": "149"
+    },
+    "yesim": {
+      "marker": "809581",
+      "trs": "604747",
+      "p": "5998",
+      "campaign_id": "224"
+    },
+    "welcomepickups": {
+      "marker": "809581",
+      "trs": "604747",
+      "p": "8919",
+      "campaign_id": "627"
+    },
+    "gettransfer": {
+      "marker": "809581",
+      "trs": "604747",
+      "p": "4439",
+      "campaign_id": "147"
+    },
+    "discovercars": {
+      "marker": "809581",
+      "trs": "604747",
+      "p": "3555",
+      "campaign_id": "117"
+    },
+    "localrent": {
+      "marker": "809581",
+      "trs": "604747",
+      "p": "2043",
+      "campaign_id": "87"
+    },
+    "economybookings": {
+      "marker": "809581",
+      "trs": "604747",
+      "p": "2018",
+      "campaign_id": "10"
+    },
+    "omio": {
+      "marker": "809581",
+      "trs": "604747",
+      "p": "2078",
+      "campaign_id": "91"
+    },
+    "12go": {
+      "marker": "809581",
+      "trs": "604747",
+      "p": "1764",
+      "campaign_id": "44"
+    },
+    "kiwi": {
+      "marker": "809581",
+      "trs": "604747",
+      "p": "4136",
+      "campaign_id": "111"
+    },
+    "radicalstorage": {
+      "marker": "809581",
+      "trs": "604747",
+      "p": "5867",
+      "campaign_id": "209"
+    },
+    "hostelworld": {
+      "marker": "809581",
+      "trs": "604747",
+      "p": "3518",
+      "campaign_id": "93"
+    },
+    "vrbo": {
+      "marker": "809581",
+      "trs": "604747",
+      "p": "4398",
+      "campaign_id": "145"
+    },
+    "wegotrip": {
+      "marker": "809581",
+      "trs": "604747",
+      "p": "4487",
+      "campaign_id": "150"
+    },
+    "gocity": {
+      "marker": "809581",
+      "trs": "604747",
+      "p": "1942",
+      "campaign_id": "62"
+    },
+    "traveloka": {
+      "marker": "809581",
+      "trs": "604747",
+      "p": "9048",
+      "campaign_id": "632"
     }
   },
   "notJoined": {}

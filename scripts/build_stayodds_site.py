@@ -4622,7 +4622,8 @@ def tp_wrap(url: str) -> str:
         return url
     for needle, key in _TP_HOSTS:
         pr = TP_PROGRAMS.get(key)
-        if pr and needle in host:
+        # a link that is tracked already (expedia.tpx.lu) was wrapped a second time here, which broke it (found 2 Jan 2027)
+        if pr and not host.endswith("tpx.lu") and needle in host:
             return (f"https://tp.media/r?marker={pr['marker']}&trs={pr['trs']}&p={pr['p']}&campaign_id={pr['campaign_id']}"
                     f"&u={quote(url, safe='')}")
     return url
