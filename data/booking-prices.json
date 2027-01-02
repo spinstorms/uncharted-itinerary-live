@@ -3169,6 +3169,14 @@
    "bookingUrl": "https://www.booking.com/hotel/es/residence-palacio-de-los-angeles-a-member-of-lhw.en-gb.html",
    "checkedAt": "2026-12-08"
   },
+  "palacio-principe-real": {
+   "nightlyGbp": 496,
+   "checkin": "2027-06-16",
+   "exactDate": true,
+   "bookingUrl": "https://www.palacioprincipereal.com/",
+   "checkedAt": "2027-01-02",
+   "source": "The hotel's own website: lowest price a night for two"
+  },
   "palazzo-portinari-salviati-residenza-depoca": {
    "nightlyGbp": 514,
    "checkin": "2027-01-21",
