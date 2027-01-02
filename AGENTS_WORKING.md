@@ -16,6 +16,7 @@ Several Claude sessions work on StayOdds at the same time (cloud chats, Claude C
 ## Now
 
 
+- 2027-01-02 14:45 · Claude Code (Mac) "Booking year prices helper": NOW: Myconian O's wrong listing (its rows, photos and prices in the data files), year prices for hotels with 0 to 25 weeks (data/price-*.json, data/booking-prices.json), then ten map pins (data/pin-overrides.json)
 - 2027-01-02 14:25 · Claude Code (Mac) "Booking year prices helper": DONE, released: real Booking prices for 453 hotels that had 26 to 40 weeks (338 charts fuller), and a daylight photo for The Sanya EDITION
 - 2027-01-02 08:10 · Claude Code (Mac) "Booking year prices helper": DONE, released: 8 hotels with a wrong LiteAPI listing (data/property-corrections.json and their rows, photos and prices), Phuket Marriott pin, covers of The Londoner, Nobis and Hyatt Place Sukhumvit 1 (data/gallery-manual.json), Street View points, year prices for hotels with 16 to 25 weeks
 
