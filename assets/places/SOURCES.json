@@ -137,5 +137,281 @@
     "by": "Diliff",
     "licence": "CC BY 2.5",
     "page": "https://commons.wikimedia.org/wiki/File:Frauenkirche_Munich_-_View_from_Peterskirche_Tower2.jpg"
+  },
+  "berlin.webp": {
+    "what": "Berlin Cathedral",
+    "by": "Gerbin Ley Pic",
+    "licence": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Facade_of_the_Berlin_Cathedral.jpg"
+  },
+  "frankfurt.webp": {
+    "what": "Frankfurt skyline and the River Main",
+    "by": "Dr. Thomas Liptak",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Frankfurt_am_Main,_Skyline_mit_Fl%C3%B6%C3%9Ferbr%C3%BCcke_3.jpg"
+  },
+  "osaka.webp": {
+    "what": "Osaka Castle among cherry blossom",
+    "by": "Luka Peternel",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Osaka-Castle-cherry-blossom-2018-Luka-Peternel.jpg"
+  },
+  "birmingham.webp": {
+    "what": "Council House in Victoria Square, Birmingham",
+    "by": "Alex Liivet from Chester, United Kingdom",
+    "licence": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Birmingham_(35635950696).jpg"
+  },
+  "delhi.webp": {
+    "what": "Humayun's Tomb, Delhi",
+    "by": "Himeshrahi",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Humayun%27s_Tomb_Monument.jpg"
+  },
+  "milan.webp": {
+    "what": "Milan Cathedral and the Galleria in Piazza del Duomo",
+    "by": "kuhnmi",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Piazza_del_Duomo_-_kuhnmi.jpg"
+  },
+  "marseille.webp": {
+    "what": "Old Port of Marseille with Notre-Dame de la Garde on the hill",
+    "by": "Marianne Casamance",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Marseille_vieux_port_et_ND_de_la_Garde.jpg"
+  },
+  "naples.webp": {
+    "what": "Castel dell'Ovo on the seafront, Naples",
+    "by": "Bernard Gagnon",
+    "licence": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Castel_dell%27Ovo_(Naples)_01.jpg"
+  },
+  "dublin.webp": {
+    "what": "Ha'penny Bridge over the River Liffey, Dublin",
+    "by": "Sean MacEntee from Monaghan, Ireland",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Dublin_(14353065274).jpg"
+  },
+  "palma.webp": {
+    "what": "Palma Cathedral, Mallorca",
+    "by": "Adam Jones from Kelowna, BC, Canada",
+    "licence": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cathedral_-_Palma_de_Mallorca_-_Mallorca_-_Spain_-_04_(14305029617).jpg"
+  },
+  "athens.webp": {
+    "what": "Acropolis, Athens, seen from Philopappos Hill",
+    "by": "Wolfgang Moroder",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Acropolis_from_Filopappou_Hill.jpg"
+  },
+  "antalya.webp": {
+    "what": "Old harbour and cliffs of Antalya",
+    "by": "Mike like0708",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Antalya_bay_west.jpg"
+  },
+  "lisbon.webp": {
+    "what": "Alfama rooftops and the São Vicente de Fora monastery, Lisbon",
+    "by": "Ingo Mehling",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Lissabon_-_Santa_Luzia_-_Alfama_-_3.jpg"
+  },
+  "beijing.webp": {
+    "what": "Forbidden City seen from Jingshan Park, Beijing",
+    "by": "Windmemories",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:2017-05-07_The_Forbidden_City.jpg"
+  },
+  "bengaluru.webp": {
+    "what": "Bangalore Palace, Bengaluru",
+    "by": "Bikashrd",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bangalore_Palace_,_Main_Entrance.jpg"
+  },
+  "auckland.webp": {
+    "what": "Auckland skyline and Sky Tower across the harbour",
+    "by": "DXR",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Auckland_Skyline_as_seen_from_Devonport_20100128_3.jpg"
+  },
+  "sao-paulo.webp": {
+    "what": "Octávio Frias de Oliveira cable bridge, São Paulo",
+    "by": "Wilfredo Rodríguez (Wilfredor)",
+    "licence": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Oct%C3%A1vio_Frias_de_Oliveira_Bridge,_2014.jpg"
+  },
+  "san-francisco.webp": {
+    "what": "Golden Gate Bridge, San Francisco",
+    "by": "Christoph Strässler",
+    "licence": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Golden_Gate_Bridge_seen_from_Battery_Spencer.jpg"
+  },
+  "washington.webp": {
+    "what": "United States Capitol, Washington",
+    "by": "Ralf Roletschek",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:12-07-13-washington-by-RalfR-10.jpg"
+  },
+  "vancouver.webp": {
+    "what": "Vancouver skyline, False Creek and the mountains",
+    "by": "La Citta Vita",
+    "licence": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Beautiful_view_of_Vancouver_%26_Granville_Island_(7802578282).jpg"
+  },
+  "ho-chi-minh-city.webp": {
+    "what": "Ho Chi Minh City Hall",
+    "by": "Steffen Schmitz",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_City,_City_Hall,_2020-01_CN-03.jpg"
+  },
+  "hanoi.webp": {
+    "what": "Turtle Tower on Hoan Kiem Lake, Hanoi",
+    "by": "xiquinhosilva",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:04489-Hanoi_(32954159775).jpg"
+  },
+  "marrakesh.webp": {
+    "what": "Koutoubia Mosque, Marrakesh",
+    "by": "Pedro from Maia (Porto), Portugal",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Go_with_the_crowds_(49906687931).jpg"
+  },
+  "riyadh.webp": {
+    "what": "Riyadh skyline with the King Abdullah Financial District",
+    "by": "Ahmed",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:KAFD_20230411_114853.jpg"
+  },
+  "cancun.webp": {
+    "what": "Hotel zone and turquoise sea, Cancún",
+    "by": "alyssa BLACK. from toronto, canada",
+    "licence": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Skyline_cancun_mexico._(24209557802).jpg"
+  },
+  "warsaw.webp": {
+    "what": "Old Town Market Square, Warsaw",
+    "by": "1312anna97",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Marcowe_Stare_Miasto.jpg"
+  },
+  "orlando.webp": {
+    "what": "Lake Eola and its fountain, downtown Orlando",
+    "by": "Benoît Prieur",
+    "licence": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:High-rises_in_Orlando_from_Lake_Eola_Park_(May_2023)_-_2.jpg"
+  },
+  "venice.webp": {
+    "what": "Rialto Bridge over the Grand Canal, Venice",
+    "by": "Saffron Blaze",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rialto_Gondoliers.jpg"
+  },
+  "malaga.webp": {
+    "what": "Málaga and its port seen from Gibralfaro Castle",
+    "by": "Kiban",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Da_Gibralfaro_(cropped)2.jpg"
+  },
+  "brisbane.webp": {
+    "what": "Story Bridge and the Brisbane skyline",
+    "by": "Chris Olszewski",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Brisbane_CBD_and_Brisbane_River_views_from_Bowen_Terrace_01.jpg"
+  },
+  "faro.webp": {
+    "what": "Faro marina and old town",
+    "by": "Bextrel",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Marina-de-Faro.jpg"
+  },
+  "montreal.webp": {
+    "what": "Montreal skyline from the Old Port",
+    "by": "Jiaqian AirplaneFan",
+    "licence": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Montreal_downtown_-_panoramio.jpg"
+  },
+  "chicago.webp": {
+    "what": "Chicago skyline across Lake Michigan",
+    "by": "xiquinhosilva, edited by Georgfotoart",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Chicago_Skyline_in_April_2024_b.jpg"
+  },
+  "vienna.webp": {
+    "what": "Schönbrunn Palace and its gardens, Vienna",
+    "by": "Thomas Wolf, www.foto-tw.de",
+    "licence": "CC BY-SA 3.0 de",
+    "page": "https://commons.wikimedia.org/wiki/File:Schloss_Sch%C3%B6nbrunn_Wien_2014_(Zuschnitt_2).jpg"
+  },
+  "brussels.webp": {
+    "what": "Grand-Place, Brussels",
+    "by": "Francisco Anzola",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Grote_Markt_(9379072012).jpg"
+  },
+  "abu-dhabi.webp": {
+    "what": "Abu Dhabi skyline across the water",
+    "by": "Wadiia",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Abu_dhabi_skylines_2014.jpg"
+  },
+  "langkawi.webp": {
+    "what": "Langkawi Sky Bridge above the rainforest",
+    "by": "Marufish from Alor Setar, Malaysia",
+    "licence": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:DSC_4313_(2867827324).jpg"
+  },
+  "penang.webp": {
+    "what": "George Town and the hills of Penang",
+    "by": "HundenvonPenang",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Panorama_of_George_Town_from_the_air,_Dec_2023.jpg"
+  },
+  "koh-samui.webp": {
+    "what": "Chaweng Noi beach, Koh Samui",
+    "by": "Roma Neus",
+    "licence": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Chaweng-Noi_Samui_2013_may_-_panoramio_(12).jpg"
+  },
+  "las-vegas.webp": {
+    "what": "Bellagio lake on the Las Vegas Strip",
+    "by": "chensiyuan",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bellagio_caesar%27s_palace_2010.JPG"
+  },
+  "boston.webp": {
+    "what": "Boston skyline from the harbour",
+    "by": "Nkon21",
+    "licence": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Skyline_of_Downtown_Boston_20240702.jpg"
+  },
+  "toronto.webp": {
+    "what": "Toronto skyline and CN Tower across Lake Ontario",
+    "by": "Dillan Payne",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Toronto_Skyline_from_Snake_Island,_September_11_2026_(01).jpg"
+  },
+  "mexico-city.webp": {
+    "what": "Palacio de Bellas Artes, Mexico City",
+    "by": "Xavier Quetzalcoatl Contreras Castillo",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bellas_Artes_01.jpg"
+  },
+  "amsterdam.webp": {
+    "what": "Canal bridge and canal houses, Amsterdam",
+    "by": "Alf van Beem",
+    "licence": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Brug_127_in_de_Lijnbaansgracht_over_de_Egelantiersgracht_foto_4.jpg"
+  },
+  "manila.webp": {
+    "what": "Rizal Monument in Rizal Park, Manila",
+    "by": "Ernest Malsin",
+    "licence": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rizal_Monument_(Manila,_2024).jpg"
+  },
+  "jeddah.webp": {
+    "what": "Carved wooden balconies in the old town of Al-Balad, Jeddah",
+    "by": "Francisco Anzola",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Old_Jeddah_(Al_Balad)_architecture_3_Feb_2022.jpg"
   }
 }
